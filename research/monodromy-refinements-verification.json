@@ -1,24 +1,22 @@
 {
-  "status": "pass",
+  "affine_full_enumerations": [
+    {"d": 2, "group_size": 432, "half_support_elements": 0, "minimum_support": 6, "points": 9, "q": 3},
+    {"d": 2, "group_size": 12000, "half_support_elements": 0, "minimum_support": 20, "points": 25, "q": 5},
+    {"d": 3, "group_size": 1344, "half_support_elements": 42, "minimum_support": 4, "points": 8, "q": 2}
+  ],
   "assertions": 13861,
-  "scope": "finite exact group permutations, F4 semilinear fixed counts, Q cubic fiber and Artin-Schreier controls",
-  "projective_actions": [
-    {"d": 2, "q": 2, "semilinear": false, "points": 3, "group_size": 6, "minimum_nonidentity_support": 2, "strict_half_exception": false},
-    {"d": 3, "q": 2, "semilinear": false, "points": 7, "group_size": 168, "minimum_nonidentity_support": 4, "strict_half_exception": false},
-    {"d": 2, "q": 3, "semilinear": false, "points": 4, "group_size": 24, "minimum_nonidentity_support": 2, "strict_half_exception": true},
-    {"d": 3, "q": 3, "semilinear": false, "points": 13, "group_size": 5616, "minimum_nonidentity_support": 8, "strict_half_exception": false},
-    {"d": 2, "q": 4, "semilinear": false, "points": 5, "group_size": 60, "minimum_nonidentity_support": 3, "strict_half_exception": false},
-    {"d": 2, "q": 5, "semilinear": false, "points": 6, "group_size": 120, "minimum_nonidentity_support": 4, "strict_half_exception": false},
-    {"d": 2, "q": 4, "semilinear": true, "points": 5, "group_size": 120, "minimum_nonidentity_support": 2, "strict_half_exception": true}
+  "holomorph_S3": {"half_support_normal_closure_size": 9, "orbit_size_of_first_point": 3, "size": 36},
+  "independent_review": false,
+  "original_cubic_checks": "triple local length 3 and generic double-plus-simple factorization",
+  "projective_full_enumerations": [
+    {"d": 2, "group_size": 6, "minimum_support": 2, "points": 3, "q": 2},
+    {"d": 3, "group_size": 168, "minimum_support": 4, "points": 7, "q": 2},
+    {"d": 2, "group_size": 24, "minimum_support": 2, "points": 4, "q": 3},
+    {"d": 3, "group_size": 5616, "minimum_support": 8, "points": 13, "q": 3},
+    {"d": 2, "group_size": 60, "minimum_support": 3, "points": 5, "q": 4},
+    {"d": 2, "group_size": 120, "minimum_support": 4, "points": 6, "q": 5}
   ],
-  "affine_actions": [
-    {"d": 2, "q": 3, "points": 9, "group_size": 432, "minimum_nonidentity_support": 6, "half_support_elements": 0},
-    {"d": 2, "q": 5, "points": 25, "group_size": 12000, "minimum_nonidentity_support": 20, "half_support_elements": 0},
-    {"d": 3, "q": 2, "points": 8, "group_size": 1344, "minimum_nonidentity_support": 4, "half_support_elements": 42}
-  ],
-  "holomorph": {"underlying_group": "S3", "degree": 6, "holomorph_order": 36, "half_support_count": 9, "chosen_inertia_normal_closure_order": 9, "chosen_inertia_orbit_size": 3},
-  "semilinear_PG2_F4_Frobenius": {"points": 21, "fixed": 7},
+  "scope": "Exact finite regression only. The universal plane geometric proofs are not reduced to these enumerations.",
   "script_sha256": "ae3c4fe5d242054eada17b415bf5b11250a8e6ca508386571952a473779cab59",
-  "universal_proof": "written geometry and all-degree group arguments; not this enumeration",
-  "independent_review": false
+  "semilinear_F4_degree_five": {"group_size": 120, "is_exception": true, "minimum_support": 2}
 }

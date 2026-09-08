@@ -57,14 +57,14 @@ def pw(u,k,p):
     return out
 for p in [2,3,5,7]:
     for m in [0,1,2]:
-        actual=pw({(m,1):1},p)
+        actual=pw({(m,1):1},p,p)
         expected={(m*p,p):1}
         restricted=1
         for j in range(p):restricted=restricted*(1+j*(m-1))%p
         exp=1+p*(m-1)
         if restricted:
             assert exp>=0
-            expected[(exp-1,1)]=restricted
+            expected[(exp,1)]=restricted
         assert actual==expected,(p,m,actual,expected)
         n+=1
 result={"status":"pass","assertions":n,"coefficient_field":"Q and exact prime fields; full PBW products","scope":"AS polynomial identities, original negative control, triangular positive control, four inverses, faithful restricted p-powers","script_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),"universal_proof":"written paper, not finite checks","independent_review":False}
