@@ -1,6 +1,6 @@
 # Every affine target section of the original three-variable control
 
-9 September 2026. PROVED HERE with a complete author argument; independent review pending. This is an all-parameter obstruction to one concrete dimension-reduction mechanism, not a plane counterexample, not a proof of JC2, and not a claim of historical priority.
+9 September 2026. Complete author reconstruction; independent review pending. This is an all-parameter obstruction to one concrete dimension-reduction mechanism, not a plane counterexample or a proof of JC2. Refreshed upstream audit found the current DC2 FE theorem in docs/nonlinear-coordinate-reduction-obstruction.md already covers this exclusion and more. The standalone argument is retained for its exact interface, not claimed as novel progress or historical priority.
 
 ## Theorem AS
 
@@ -20,7 +20,7 @@ An irreducible component of V is isomorphic to A^2 if and only if alpha=beta=d=0
     (y,z) |-> (a,b)=(z+4y^2,y),
     (a,b) |-> (y,z)=(b,a-4b^2).
 
-In particular NO affine target plane, including singular or exceptional levels and individual components of reducible fibers, extracts a degree-greater-than-one plane Keller map from T. Arbitrary polynomial parametrizations of a fiber component do not evade the statement: the obstruction is its isomorphism type, not the degree of a proposed parametrization.
+In particular NO affine target plane, including exceptional levels and individual components of reducible fibers, extracts a degree-greater-than-one plane Keller map by identifying one of these source components with A^2. Arbitrary polynomial coordinate identifications of a component do not evade the statement: the obstruction is its isomorphism type, not the degree of its parametrization.
 
 This does not exclude nonlinear target surfaces, quotients, or an unrelated original plane construction. A dominant non-isomorphic parametrization by A^2 would require its own Keller identity and degree/descent proof; it is not a coordinate identification of this source fiber.
 
@@ -112,4 +112,4 @@ The theorem is about the exact source surfaces required to obtain an ORIGINAL tw
 
 The cubic degree-three field certificate of T remains valid, as do its determinant -2 and its three-point collision. No alteration of T, approximation, characteristic-p polynomial representation, or assumed normality of an auxiliary cover occurs.
 
-Imported inputs are the original formula and exact field identities in control-normalization.md (attributed there to Gao, arXiv:2608.00222v1), the elementary smoothness criterion, the Nullstellensatz, and additivity of complex algebraic Euler characteristic. The universal proof is the exhaustive symbolic case analysis above. A local exact checker for (AS1)-(AS3), the Jacobian, collisions, exceptional factors, and the plane inverse was run together with positive and faithful-PBW controls: 47 exact assertions, script SHA256 2600682d1eccd0ae2d05c1e5f7de8032602817eeda924996695d63f1f4019ccf. The checker is an identity regression, not a finite substitute for the all-parameter argument. Its source and detailed result are to be integrated in the next coherent checkpoint. There was no independent reviewer or formal proof run.
+Imported inputs are the original formula and exact field identities in control-normalization.md (attributed there to Gao, arXiv:2608.00222v1), the elementary smoothness criterion, the Nullstellensatz, and additivity of complex algebraic Euler characteristic. The universal proof is the exhaustive symbolic case analysis above. The current canonical research/check_section_and_center.py gives 46 exact assertions, SHA256 7eaac6105ec0b43be423c26ff41fee7a0e91b0556921c61d02d6de24c89d0791, Git blob 4758a67ed4ff32a51bebe3e14df0fdddf7e4fb8f. Both isolated fresh replays matched. The earlier 47-assertion/source metadata and mismatched initial publication were superseded by bd454d6f8f96a1c8af691ac21539c1567d918676; see notes/decision-log.md. The checker is an identity regression, not a finite substitute for the all-parameter argument. No independent reviewer or formal proof run is claimed.

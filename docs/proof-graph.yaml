@@ -1,0 +1,46 @@
+target:
+  id: JC2-C-original
+  status: OPEN
+  statement_file: docs/target.md
+  independent_review: false
+  historical_priority_certified: false
+nodes:
+  - id: normalization-and-four-identities
+    status: PROVED-HERE-STANDARD-RECONSTRUCTION
+    file: docs/proof.md
+    result: finite flat normalization and all four inverse identities from mu=1
+  - id: entire-boundary-budget
+    status: PROVED-HERE-PREEXISTING-INPUT
+    file: docs/normalization-boundary-budget.md
+    provenance: aefe00365db9bca5362ea36f7b8d8eb8d5db5ca8
+    depends_on: [normalization-and-four-identities]
+  - id: contractible-curve-classification
+    status: QUOTED-AND-CHECKED
+    source: Palka arXiv 1405.5391v2 Theorem A
+  - id: pointwise-no-total-fiber-half-sheet
+    status: PROVED-HERE
+    file: docs/uniform-small-support-monodromy.md
+    depends_on: [entire-boundary-budget, contractible-curve-classification]
+  - id: all-degree-action-exclusions
+    status: PROVED-HERE
+    file: docs/projective-and-holomorph-exclusion.md
+    depends_on: [pointwise-no-total-fiber-half-sheet]
+  - id: unramified-boundary-rigidity
+    status: PROVED-HERE
+    file: docs/unramified-boundary-refinement.md
+    depends_on: [entire-boundary-budget, normalization-and-four-identities]
+  - id: keller-operator-bridge
+    status: PROVED-HERE-REUSED-DC2
+    file: docs/keller-lift-and-operator-boundary.md
+    depends_on: [normalization-and-four-identities]
+  - id: first-universal-producer
+    status: OPEN
+    result: exclude realizable small-support ramification for the original plane source, or otherwise prove mu=1
+    missing_not_assumed: true
+terminal_dependency:
+  required: [first-universal-producer, normalization-and-four-identities]
+  note: no edge from action exclusions or finite index alone to unrestricted JC2
+negative_controls:
+  original_three_variable: docs/control-normalization.md
+  affine_section_exclusion: docs/all-affine-target-sections.md
+  first_failures: docs/obstructions.md
