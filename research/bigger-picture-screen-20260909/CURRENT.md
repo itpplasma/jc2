@@ -20,19 +20,21 @@ hypothesis-to-inertia argument cannot hold. A1 has no active allocation.
 The replacement A5+ is a genuinely different conjecture about POSITIVE
 POLYNOMIAL KAHLER METRICS on the standard C2. It refines the discarded
 topology-only idea A5, not the false theorem about arbitrary factorial surfaces.
-The final three are A2/HG, A5+/PCY2, and A3/MC. There were ten initial
+The original final three were A2/HG, A5+/PCY2, and A3/MC.
+The subsequent reviewed quartic counterexample retires A2/HG. There were ten initial
 frameworks; one additional refined candidate was tested after a survivor died.
 This history is retained instead of claiming that the original three survived.
 
-## Current three-candidate pilot
+## Pilot after the HG counterexample
 
 | Priority | Candidate | Pilot share | First genuinely new obligation |
 |---|---|---:|---|
-| 1 | A2/HG: global Hamiltonian presentations compatible with equivalence-relation composition | 45% | Show that both generators of the known nontrivial relation cannot be replaced by globally commuting, everywhere independent polynomial generators, or exhibit such generators and retire HG. |
+| Retired | A2/HG | 0% | The reviewed quartic counterexample satisfies every hypothesis; see research/hg-quartic-groupoid-counterexample-20260909.md. |
 | 2 | A5+/PCY2: completeness of polynomial Ricci-flat Kahler metrics on C2 | 35% | Prove an intrinsic length/proper-exhaustion theorem under all polynomial, positivity and integrability hypotheses, or give a genuine counterexample with all three. |
 | 3 | A3/MC: cubic stabilization with two active coordinate directions retained | 20% | Find an intrinsic mark-sensitive finite invariant or inverse-producing rewrite that is not merely undoing the degree-reduction history. |
 
-These shares are judgments for THIS pilot, not proof percentages, probabilities,
+The remaining shares are historical allocations, not a new redistribution.
+These shares were judgments for THIS pilot, not proof percentages, probabilities,
 or a claim of agents running unattended. Other teams' assignments in PLAN.md
 are preserved. A retained candidate means no exact falsifier of its COMPLETE
 stated hypotheses was found here, not that its central implication is proved.
@@ -56,8 +58,11 @@ and h,g give a GLOBAL polynomial submersion. However
 
 is not the zero polynomial. The note proves the full polynomial centralizer
 of h is C[h,r,s]. Therefore no commuting replacement of g with h FIXED can
-define precisely this relation, in ANY polynomial degree. The remaining HG
-test must change both generators and retain the whole zero scheme. The prior
+define precisely this relation, in ANY polynomial degree. The subsequent reviewed quartic counterexample changes both generators
+and retains the whole zero scheme: A=ks+qr(1-s²), B=qk-q²rs.
+Their bracket vanishes globally and their Jacobian minors generate the unit
+ideal. Thus the HG test is now completed negatively, with full composition.
+See `../hg-quartic-groupoid-counterexample-20260909.md`. The prior
 degree-three gate and explicit integrable counterexample remain valid, but
 are no longer the best available description of this exact control.
 

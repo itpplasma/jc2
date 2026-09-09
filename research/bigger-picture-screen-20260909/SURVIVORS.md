@@ -123,7 +123,7 @@ itself a JC2 counterexample unless both are affine planes.
 
 ## A2. Globally presented Hamiltonian equivalence relations (HG)
 
-### Proposed general statement -- OPEN
+### Proposed general statement -- REFUTED
 
 Let V=A2 with its constant symplectic form. Put W=V x V with the difference
 symplectic form. Let H=(H1,H2):W->A2 be a polynomial map such that:
@@ -228,16 +228,18 @@ not just the diagonal there; their Jacobian rank at the origin is only one.
 Thus producing commuting equations which vanish on R is not enough: the
 ENTIRE zero scheme and global nonsingularity must survive the repair.
 
-### Next task and stop condition
+### Completed falsifier and scope
 
-The FIRST job is to settle the known control, not assert HG. Seek generators
-of its full ideal whose bracket vanishes globally and whose Jacobian minors
-generate the unit ideal. Any exact such presentation refutes HG immediately.
-A degree cutoff must be labelled as a cutoff. In parallel derive a genuinely
-global restriction of composition on the Hamiltonian presentation. First jets
-or formal neighborhoods of the diagonal alone cannot see a disjoint factor.
-If composition only reconstructs another polynomial pair without imposing a
-new global constraint, record that as a reencoding and stop this route.
+The independently reviewed [quartic counterexample](../hg-quartic-groupoid-counterexample-20260909.md)
+settles this test negatively. In the Darboux coordinates above, put
+k=q²p-2, A=ks+qr(1-s²), B=qk-q²rs. These commute globally, their Jacobian
+minors generate the unit ideal, and (A,B)=(q,s) intersection (r,k).
+Their entire zero scheme is the diagonal plus the closed involution graph,
+with all equivalence-groupoid maps retained. Thus HG as stated is REFUTED.
+The endpoint-difference hypothesis of an actual Keller pair is not supplied
+by these generalized assumptions. The earlier fixed-generator obstruction
+remains valid, but changing both generators succeeds in constructing the
+counterexample. No claim about JC2 follows.
 
 ## A3. Marked cubic stabilization and reversible polynomial circuits (MC)
 
@@ -328,7 +330,7 @@ alpha,beta is invoked without proof. Do not launch unmarked cubic case tables.
 ## Proposed pilot order; not an overwrite of PLAN.md
 
 A1 (retired): Kulikov refutes the stated surface-rigidity hypotheses.
-Second A2 (35%): test global Hamiltonian presentations of the known groupoid.
+A2 (retired): the reviewed quartic presentation refutes HG with all hypotheses.
 Third A3 (20%): intrinsic co-rank-two marked cubic invariant and inverse rewrites.
-These are allocation suggestions, not success probabilities. No independent
-agent/reviewer ran here. A completed screen is not a completed JC2 branch.
+These are allocation suggestions, not success probabilities. The original pilot had no independent review; the subsequent A1 correction
+and A2 counterexample have now received independent review. A completed screen is not a completed JC2 branch.

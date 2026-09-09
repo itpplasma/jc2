@@ -649,7 +649,7 @@ The incoming A1 FSR statement in
 Kulikov surface. Independent Sol review and controller primary-source
 inspection verify its exact hypotheses. The conditional Galois adapter is
 retained; A1's proposed hypothesis-to-inertia step is not a viable producer.
-A2's global Hamiltonian presentation is being tested separately. No JC2
+A2's global Hamiltonian presentation has subsequently been refuted below. No JC2
 claim follows from this external surface counterexample.
 
 ## Global Hamiltonian presentation test — 9 September 2026
@@ -659,6 +659,9 @@ gives two generators of the entire symplectic control relation and an explicit
 unit Jacobian-minor certificate. They define a global submersion but do not
 Poisson commute. The polynomial centralizer of the first generator proves
 that no replacement of the second, in any degree, can repair commutation
-and still define the full relation. Arbitrary pairs of new generators remain
-open. The HG conjecture is neither proved nor refuted by this fixed-generator
-result.
+and still define the full relation. The subsequent independently reviewed
+`research/hg-quartic-groupoid-counterexample-20260909.md` changes both
+generators and refutes HG: global commutation, a unit minor certificate,
+and the exact full nontrivial equivalence relation all hold. Retire HG as
+stated. Endpoint differences of an actual Keller pair remain an additional
+hypothesis; unrestricted JC2 is OPEN.

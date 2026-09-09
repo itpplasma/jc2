@@ -15,7 +15,7 @@ identities. A reformulation may be useful, but is not itself a closed gap.
 | ID | Broader framework and precise proposal | Decision | Decisive check |
 |---|---|---|---|
 | A1 | Etale rigidity for rational factorial simply-connected affine surfaces | REFUTED | Kulikov satisfies every listed hypothesis and maps etale with degree three to A2. See the reviewed correction and primary source in SURVIVORS.md. The conditional Galois adapter is retained. |
-| A2 | Globally nonsingular polynomial Hamiltonian systems whose zero fiber is a genuine finite-class etale equivalence relation | KEEP, second | A new four-dimensional integrable counterexample kills the version without composition. The existing genuine groupoid cannot admit a degree-at-most-three submersion presentation; natural higher generators either fail commutation or acquire spurious components. General HG is unproved. |
+| A2 | Globally nonsingular polynomial Hamiltonian systems whose zero fiber is a genuine finite-class etale equivalence relation | REFUTED | The independently reviewed quartic presentation satisfies global commutation, the unit minor condition, and the full nontrivial equivalence relation. See ../hg-quartic-groupoid-counterexample-20260909.md. |
 | A3 | Many-variable cubic maps with a transported co-rank-two coordinate mark; reversible arithmetic-circuit/relative algebra theory | KEEP, third | The finite degree-lowering reduction and inverse transport are exact. Running the same process on the three-variable control gives a noninjective cubic map in 47 variables. Forgetting the mark is therefore fatal. A mark-sensitive inverse invariant remains missing. |
 | A4 | Formal deformation quantization turns a Poisson embedding into an automorphism | PARK as a terminal method | Formal polynomial-coefficient quantum lifts exist to all orders, but quantum automorphy is equivalent to the classical inverse. No finite h-algebraization or reverse DC1 implication is available. |
 | A5 | Contractibility, rational homology or simple connectivity forces etale maps to be proper | REJECT those hypotheses alone | The known control already lives on contractible affine three-space; [DP] gives rational simply-connected surface counterexamples and Q-homology-plane counterexamples. Integral Z-acyclicity in negative log-Kodaira dimension collapses back to A2, not a helpful enlarged class. |
@@ -81,7 +81,7 @@ and equal values. Its higher-dimensional status does not settle JC2.
 
 ## Pilot priority and evidence boundary
 
-The original A1 allocation is retired by the Kulikov counterexample. A2 and A3 remain proposed approaches. This is a proposal for this pilot; the canonical
+A1 is retired by Kulikov; A2 is retired by the quartic HG counterexample. A3 remains a proposed approach. This is a proposal for this pilot; the canonical
 PLAN.md remains authoritative for concurrent work. Each route must produce a
 new global theorem or a falsifier satisfying all its hypotheses before its
 success is counted. No unattended/background work is running.
