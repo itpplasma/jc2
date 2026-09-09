@@ -47,6 +47,12 @@ argument in `docs/keller-gauss-manin-poles.md` identifies each local pole
 space with the image of the full monodromy operator `T_a-I`. This includes
 the unipotent part; excluding nonintegral exponents alone is insufficient.
 The Keller two-form identity has not forced these spaces to vanish.
+The coupled calculation in `docs/coupled-shear-rank.md` retains the same
+normalization under `P+lambda h(Q)` and proves exact generic Betti-rank
+growth under high shears. Its full relative module is flat over the shear
+parameter, yet has a downward rank jump at zero if `mu>1`. Finite generation
+over the two-parameter base therefore does not follow from the polynomial
+frame and parameter flatness. No pole-space vanishing was obtained.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
 The source-line producer now has an explicit global polynomial potential
