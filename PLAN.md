@@ -665,3 +665,23 @@ generators and refutes HG: global commutation, a unit minor certificate,
 and the exact full nontrivial equivalence relation all hold. Retire HG as
 stated. Endpoint differences of an actual Keller pair remain an additional
 hypothesis; unrestricted JC2 is OPEN.
+
+## Polynomial metric proposal: completed tests — 9 September 2026
+
+PCY2 remains OPEN. Independent review passed its stated inverse/developing-map
+adapters; none proves completeness. The new
+`research/pcy2-quadratic-transverse-20260909.md` closes the proposed nonflat
+search among polynomial potentials quadratic in one fixed complex direction:
+the full determinant equations force an explicit triangular developing
+polynomial automorphism, hence a complete flat metric. No reduction of general
+potentials to this family is available. Pan–Zhang's primary paper supplies the
+ansatz and coefficient context, not a universal smooth flatness theorem.
+
+The independently reviewed
+`research/polynomial-metric-nonsemialgebraic-escape-20260909.md` refutes generic
+semialgebraic arc selection for positive polynomial Hermitian metrics: an
+explicit determinant-one metric has a length-one logarithmic escape, while
+every escaping semialgebraic arc has infinite length. This metric is not
+Kähler. Thus an arc-selection argument for PCY2 must use Kähler integrability
+before the reduction; polynomiality alone does not justify it. These tests
+supply no unrestricted JC2 proof or counterexample.

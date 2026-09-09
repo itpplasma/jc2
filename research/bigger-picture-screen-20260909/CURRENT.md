@@ -90,6 +90,17 @@ one nonpolynomial metric has another; complete polynomial shears have no
 uniform Euclidean lower bound; their potentials need not be real convex; and
 the original three-variable control prevents a dimension-free assertion.
 
+### Subsequent reviewed metric tests
+
+The polynomial quadratic-transverse family is now completely classified in
+[the triangular normal-form proof](../pcy2-quadratic-transverse-20260909.md).
+Its metrics are complete and flat; it supplies no nonflat PCY2 counterexample.
+The [logarithmic escape control](../polynomial-metric-nonsemialgebraic-escape-20260909.md)
+refutes semialgebraic arc selection from polynomial Hermitian coefficients
+alone, retaining positivity and unit determinant but failing Kähler
+integrability. PCY2 itself and Kähler-specific arc selection remain open.
+Both new proofs received independent review on frozen inputs.
+
 ## A3: an explicit equivalence boundary, not a new automatic restriction
 
 The co-rank-two marked cubic statement is in fact EQUIVALENT to JC2 over C.
