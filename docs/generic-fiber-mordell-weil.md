@@ -280,8 +280,32 @@ The inputs (Noether's formula for elliptic fibrations, invariance of the
 Euler number under passage to the Jacobian fibration, the canonical bundle
 formula) are standard and were not re-proved here. The bound is exact but
 does not force `N=0`; it caps the boundary count by `8+nu_P+1-n_inf` when the
-fibers of `P` are elliptic. For `g>=2` no comparable fixed cap exists: the
-Picard number of a pencil on a rational surface is unbounded.
+fibers of `P` are elliptic. For `g>=2` the Picard number of a pencil on a rational surface is
+unbounded, but the slope inequality still gives a cap in terms of `g`.
+
+**Proposition 6.3 (genus at least two; QUOTED-AND-ADAPTED input).** If
+`g>=2` then
+
+    N + n_inf - nu_P - 1 <= 4g + 4,
+
+hence, with Proposition 6.1,
+
+    N + n_inf <= nu_P + 9 - 2mu - 2 sum_b deg(b) + 2 sum_j (e_j-1) f_j delta_{i(j)}.
+
+Proof. Let `W_min` be a relatively minimal model of the fibration `Ptilde`
+(contract `(-1)`-curves in fibers). The rank of `Pic^0(Xbar_eta)` depends
+only on the generic fiber, and the Shioda-Tate count on `W_min` gives
+`rank<=rho(W_min)-2`. `W_min` is rational, so Noether's formula gives
+`rho(W_min)=10-K^2`. Xiao's slope inequality for a relatively minimal
+fibration of genus `g>=2` over `P^1` (Xiao, Math. Ann. 276 (1987), Theorem
+2: `K_f^2>=(4-4/g) chi_f`) with `chi_f=chi(O)+(g-1)=g` and
+`K_f^2=K^2+8(g-1)` gives `K^2>=4-4g`, so `rho(W_min)<=4g+6` and
+`rank<=4g+4`. QED
+
+This is the only `N`-free upper bound found in this wave (producer B). It
+is not terminal: `g` is controlled by the target degrees `delta_i` through
+Proposition 6.1, and no bound on `delta_i` or on `nu_P` in terms of `mu`
+alone is available; each attempt reintroduces `N`.
 
 ## 7. The retained companion is an étale replica of the target curve
 
@@ -319,6 +343,52 @@ it coincides with 2. 4. In the local conservation (B5) of the budget paper,
 their number equals the sum of the local degrees over the branch `t` of the
 branches of `Cbar_i` through `z` above that branch, i.e. the displayed sum.
 QED
+
+**Proposition 7.3 (per-line Euler characteristic; QUOTED input).** For
+every value `c`, with `U_c={P=c}` and `X_c=pi^{-1}(r=c)`,
+
+    chi(U_c) = mu - sum_{z in X_c cap Z} ell(z),
+
+where `ell(z)` is the local fiber length of `pi` at `z`. For generic `c`
+this reads `chi_gen=mu-sum_j e_j d_j`. Suzuki's inequality
+`chi(U_c)>=chi_gen` for every fiber of a primitive polynomial on `C^2`
+(Suzuki, J. Math. Soc. Japan 26 (1974), the nonnegativity of the Milnor
+number at infinity; also Hà-Lê 1984; QUOTED, not re-proved here) then gives,
+for every `c`,
+
+    sum_{z in X_c cap Z} [ e_j k_j(t_z) (m_z - 1) - b_j(t_z) ] >= 0,      (7.4)
+
+where `z=nu_j(t_z)` and `m_z` is the intersection multiplicity at `pi(z)`
+of the line `r=c` with the branch of `D_{i(j)}` selected by `psi_j(t_z)`.
+
+Proof. Integrate the constructible function `ell` over the finite flat
+`X_c->A^1_s` as in docs/normalization-boundary-budget.md Section 6:
+every fiber sums to `mu`, `ell=1` on `U_c` because `F` is étale, and
+`chi_c=chi` for complex varieties. For generic `c` the boundary points of
+`X_c` are the `d_j` generic points of `E_j`, where `ell=e_j`. For arbitrary
+`c`, `ord_z(P|E_j-c)=k_j(t_z) m_z` and `ell(z)=e_j k_j(t_z)+b_j(t_z)`; sum
+over `z` and compare with `sum_j e_j d_j=sum_j e_j sum_z k_j(t_z) m_z`. QED
+
+**Corollary 7.5 (pointwise bound on the corrections).** Fix a target point
+`v` and choose the direction of the pencil generic among lines through `v`.
+Then every other intersection of that line with the nonproper curves is a
+transverse smooth point with `b=0`, and (7.4) localizes to
+
+    sum_{z in pi^{-1}(v) cap Z} b_j(t_z) <= sum_{z in pi^{-1}(v) cap Z} e_j k_j(t_z) (m_z - 1),
+
+where now `m_z` is the multiplicity of the selected image branch at `v`.
+In particular, if every selected branch over `v` is smooth then all
+corrections over `v` vanish (a cheap partial form of ZC), and a singular
+selected branch of multiplicity `m` with `k=1` alone over `v` has
+`1<=b<=e(m-1)`. SR (`b=m-1`, `e=2`) and QSE (`b=n(m-1)-1`, `e=n+1`) satisfy
+the bound with slack `m-1` and `m` respectively.
+
+REFUTED (producer A, Section 4, Corollary 4.3): the stronger claim that
+`b` vanishes at EVERY boundary point. Its argument assumed that a generic
+line through `v` meets every selected branch with multiplicity one; a
+singular branch of multiplicity `m>=2` meets every line through `v` with
+multiplicity at least `m`, and by ZC the points with `b>0` are exactly the
+singular selected branches. The corrected statement is Corollary 7.5.
 
 **Corollary 7.2 (Hurwitz on the companion).** Write `Chat_i=sqcup_l Chat_{i,l}`
 with genera `g_{i,l}` and degrees `n_{i,l}` over `A^1_{t_i}`,
@@ -371,6 +441,27 @@ lower bound on `nu_P`. Neither is supplied here. In particular:
 The genus-zero case is the sharp form of the gap: there (MW) is an equality
 `nu_P=N+n_inf-1`, so a nontrivial boundary forces reducible fibers of `P`,
 but reducible fibers are not excluded by any banked theorem.
+
+Producer results of this wave (archived in
+`research/checkpoints/2026-09-09-fibration/`, attempt records):
+
+- A: a fiber component whose closure in `X` meets no ramified boundary line
+  is a smooth closed curve isomorphic to `A^1` on which `Q` is an
+  isomorphism (PROVED, using UR); if it is closed in `U` it is an embedded
+  line, and finishing from there is equivalent, for the given map, to the
+  injectivity-on-a-line theorem of Gwoździewicz (QUOTED-UNCHECKED). The
+  existence of such a component is therefore a reformulation of the target,
+  not a producer; moreover the Picard datum `ord_{E_j}(h)` of a fiber
+  component does not determine whether its closure meets `E_j`.
+- B: the identity was re-derived by the Shioda-Tate count with no
+  discrepancy; on the Danielewski surface `xz=y^2-1` it fails by exactly
+  `rank Pic=1`, isolating Theorem 2.1 as the plane input. The only `N`-free
+  cap is Proposition 6.3.
+- C: at the unique point where the closure of `E_j` meets the preimage of
+  the target line at infinity, adjunction gives
+  `e_j Ebar_j^2 + a_{G_j} + sum a_{C_l} = -2` with `Ebar_j^2<=-1`, and
+  `e_j-1` is the source discrepancy of `Ebar_j`; a numerical tree satisfying
+  every identity with `e_j=2` shows these identities cannot force `e_j=1`.
 
 ## 9. Controls
 

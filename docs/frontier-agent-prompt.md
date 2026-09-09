@@ -17,7 +17,11 @@ noninvertibility also settles the target. A formal inverse, rational inverse
 without polynomial descent, special class, or uninstantiated hypothesis does
 not settle it. Do not promise success or label an unresolved implication proved.
 
-Start from the failed producer steps in
+Read `docs/generic-fiber-mordell-weil.md` and its Section 8 first: the exact
+identity rank Pic^0 = N + n_inf - nu_P - 1 is the sharpest current form of
+the global gap, and the next producer must supply an N-free bound on the
+genus or on the number of reducible fibers of P. Then start from the failed
+producer steps in
 `docs/paper-producer-obstructions.md` and the archived attempts in
 `research/checkpoints/2026-09-09-resumed/`. Those reports are evidence of
 attempts, not newly admitted premises. In particular:

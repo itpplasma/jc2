@@ -54,9 +54,16 @@ nodes:
     depends_on: [suffix]
     premise: no lifted-coordinate-derivation poles, or equivalently a supplied finite-etale normalization
     result: mu=1 and all four polynomial inverse identities
+  - id: generic-fiber
+    status: PROVED-HERE
+    file: docs/generic-fiber-mordell-weil.md
+    depends_on: [suffix, boundary]
+    inputs: [Tsen-C1, Lefschetz-duality, Hurwitz-over-field, Shioda-rational-elliptic-rank, Xiao-slope-inequality, Suzuki-fiber-inequality]
+    result: rank Pic^0 of the generic fiber of P over C(r) equals N + n_inf - nu_P - 1; genus-zero equality and Razar-type corollary; caps 8 and 4g+4; pointwise correction bound; companion is an etale replica
+    warning: sign constraint only; no N-free bound on genus or reducible fibers
   - id: global-producer
     status: OPEN
-    depends_on: [local-classification, replicated-budget, boundary, conductor-companion, same-normalization-infinity]
+    depends_on: [local-classification, replicated-budget, boundary, conductor-companion, same-normalization-infinity, generic-fiber]
     missing: additional simultaneous constraint on the fixed resolved map and retained companions excluding nonempty boundary; canonical degree alone balances exactly
     must_feed: terminal-consumer
   - id: cubic-residue
