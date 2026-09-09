@@ -29,6 +29,14 @@ For both greater than one, the cancelling binomial is not a coordinate.
 Use this information if it contributes an actual step to your independent
 inversion mechanism.
 
+The subsequent author calculation in `target-coordinate-minimum.md` proves
+that, for `d,e>1`, no polynomial target coordinate improves the smaller
+component degree, even through temporary degree increases. Its boundary
+weighted minimum is explicit as well. A proposed nonlinear reduction must
+therefore use more than target-coordinate optimization in this fixed
+nondividing-degree presentation. Source transformations, another complexity,
+or a direct inverse construction are not excluded by this calculation.
+
 Do not duplicate boundary classifications, scalar budgets, Mordell-Weil
 caps, or the relative-module integration-by-parts calculation. The latter
 has already reached the exact unproved polynomial remainder described in

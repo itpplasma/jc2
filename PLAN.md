@@ -8,6 +8,11 @@ obstructions and checked literature. The rank route is reopened, not solved.
 Chau's checked Theorem 1 now supplies shared leading coefficients and slope
 on every boundary image. This repairs a missing input in the degree
 optimization attempt; the required further polynomial descent is still open.
+The completed follow-through, `docs/target-coordinate-minimum.md`, computes
+the exact minimum over ALL polynomial target coordinates when `d,e>1`.
+Temporary degree increases do not lower it. The remaining geometric task is
+to bound that explicit minimum from the actual normalization, rather than
+continue searching for a better target coordinate.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
 
