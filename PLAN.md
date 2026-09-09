@@ -82,10 +82,11 @@ for follow-through. Concurrent commits `d776554` and `9780de8` then supplied
 target has produced an independently reviewed obstruction in
 `research/inverse-certificate-exponent-obstruction-20260909.md`: direct
 ideal membership fails for every d>=3, and any power certificate for a
-specified coefficient requires exponent at least floor((d+1)/2). Astra-max
-is pursuing the surviving degree-dependent radical construction. The S9
-global incidence lemma is in Astra-low follow-through after the Sol-low
-screen found no admissible counterexample. The independently reviewed result in
+specified coefficient requires exponent at least floor((d+1)/2). The
+degree-dependent radical construction remains open after bounded Astra-max
+follow-through. The S9 global incidence lemma has reached Astra-max work on
+the source-coordinate hypothesis after the Sol-low screen found no admissible
+counterexample and Astra-low proved the sufficient cases below. The independently reviewed result in
 `research/incidence-invariant-integrality-20260909.md` proves integrality
 when J(b,Q)=0 or J(a,P)=0, and polynomial descent in the primitive
 quadratic-in-z case. The source-line integrality argument is independent
@@ -101,7 +102,19 @@ the open producers. S10 overlaps the dynamical work already stopped at
 missing boundary regularity. No failed implication is reopened merely by
 its inclusion in the new screen.
 
-**JC2 remains OPEN; the refreshed S8 and S9 paper tasks are active.** The source correction is pushed
+The follow-through of HC4 `36a8e80` and QIso–PIso `43cd295` produced the
+reviewed obstruction in
+`research/canonical-euclidean-localization-obstruction-20260909.md`.
+Canonical Euclidean reduction can destroy closedness even for determinant-one
+rational Jacobian rows. For original polynomial inputs a generic source
+direction removes denominators, but the required curvature vanishing is
+still unproved. Neither new repository result supplies that equation.
+S8's weighted degeneration stopped at possible extra normalization sheets;
+the literature's homogeneous tree cancellation does not extend verbatim to
+mixed degrees. Its provenance and exact scope are recorded in the certificate
+note. No all-degree mixed-tree radical rule was obtained in the bounded pass.
+
+**JC2 remains OPEN; the coordinate-fiber investigation is still active.** The source correction is pushed
 at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
 obstructions and checked literature. The rank route is reopened, not solved.
 Chau's checked Theorem 1 now supplies shared leading coefficients and slope

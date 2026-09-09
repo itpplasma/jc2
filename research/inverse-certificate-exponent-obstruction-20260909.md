@@ -107,3 +107,39 @@ The universal problem is the project definition in
 all displayed formulas were derived independently here. No external
 theorem, code, or proof text is used, and no finite-degree experiment is
 claimed as evidence for the all-degree statement.
+
+## Literature scope and mixed-degree obstruction
+
+The inverse-coefficient ideal/radical formulation is established prior work:
+David Wright, *The Jacobian conjecture: ideal membership questions and recent
+advances*, Contemporary Mathematics 369 (2005), 261–276,
+[DOI 10.1090/conm/369/06817](https://doi.org/10.1090/conm/369/06817).
+The [primary institutional abstract](https://openscholarship.wustl.edu/math_facpubs/6/)
+explicitly records that formulation and specialized direct-membership questions.
+That abstract and the author's bibliography were checked on 9 September 2026;
+the full paper was not obtained in this check. No theorem-number attribution
+or new-reduction claim is made from the abstract.
+
+Mario DeFranco's [arXiv:2111.10739v1](https://arxiv.org/pdf/2111.10739)
+was inspected at Definition 1, Theorem 1, Lemma 3 and Theorem 2 (pp.1–8).
+It supplies tree-sum ideal cancellations for two-variable power-linear maps:
+each nonlinear component is a fixed-degree power of one linear form.
+Its common vertex arity and factored coefficient tensors are additional
+hypotheses, absent from the general S8 input. The earlier
+[arXiv:2111.03771v1](https://arxiv.org/abs/2111.03771) abstract was inspected
+for context only; no additional theorem is used from it.
+
+A direct mixed-degree nilpotency extension already fails on the polynomial
+automorphism F=(x+y^2,y+(x+y^2)^2). Put u=x+y^2 and H=F-id. Then
+
+    DH = [[0,2y],[2u,4yu]],
+    tr(DH)=4yu,  det(DH)=-4yu.
+
+Thus det(I+DH)=1 although DH is not nilpotent. The inverse is
+(r-(s-r^2)^2,s-r^2), verified by substitution. Homogeneous degree separation
+cannot be used to set the displayed trace and determinant separately to zero.
+Sol low independently checked this transfer obstruction and its scope.
+It does not disprove a new cancellation across different homogeneous layers
+or a degree-dependent radical certificate rule. No such rule is supplied
+by the cited restricted theorem. All formulas here are independently derived;
+no external proof prose or code was copied.
