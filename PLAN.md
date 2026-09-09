@@ -2,7 +2,7 @@
 
 ## Resumed paper producers — 9 September 2026
 
-**JC2 remains OPEN; production is active.** The source correction is pushed
+**JC2 remains OPEN; research stopped at the user's request.** The source correction is pushed
 at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
 obstructions and checked literature. The rank route is reopened, not solved.
 Chau's checked Theorem 1 now supplies shared leading coefficients and slope
@@ -13,6 +13,16 @@ the exact minimum over ALL polynomial target coordinates when `d,e>1`.
 Temporary degree increases do not lower it. The remaining geometric task is
 to bound that explicit minimum from the actual normalization, rather than
 continue searching for a better target coordinate.
+The recovered argument in `docs/source-degree-ratio.md` also preserves
+the coprime nondividing ratio under every source automorphism. Mixed
+source/target degree minimization reduces to minimizing the common source
+scale; no contradiction at that minimum was obtained.
+The stopped ruling argument and its precise Wright source comparison are
+preserved in `research/stopped-global-ruling-20260909.md`; its proposed
+full-normalization ruling remains unverified. The focused exact-curve source
+search is in `research/exact-curve-sources-20260909.md` and supplies no missing
+genus theorem. All workers returned handoffs and stopped. No final inverse
+or Keller counterexample was obtained.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
 The source-line producer now has an explicit global polynomial potential
