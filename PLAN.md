@@ -41,6 +41,16 @@ The next production targets are nonlinear inverse termination, the actual finite
 boundary obstruction, and a universal constraint on image self-identifications.
 No intermediate review or formalization round is active.
 
+The subsequent resumed attempts also closed no terminal gap. Their exact
+reports and source provenance are archived in
+`research/checkpoints/2026-09-09-resumed/`, with byte hashes in its manifest.
+They remain unreviewed attempt records, not additional proved graph inputs.
+The coefficient approach still needs common-leading-zero exclusion and a
+source-coordinate-integrality producer; the image approach still needs a
+map-level collision restriction; elementary peeling still needs an integrable
+degree-lowering step. The next-run instructions are in
+`docs/frontier-agent-prompt.md`.
+
 ## Current refresh: conductor and infinity — 2026-09-09
 
 Current mathematical input: `d6e9cc01bddc3afba2d7fe79141f37140ecddc82`.
