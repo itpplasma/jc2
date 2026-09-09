@@ -53,9 +53,17 @@ no extension of composition across missing endpoints.
 The reviewed `research/stafford-jc2-compatible-polarization-obstruction-20260909.md`
 excludes the linear Stafford repair preserving the known Koszul operator
 plane: the full momentum fiber remains in Bernstein characteristic support.
-Changes outside that stabilizer need new twisted acyclicity. A quadratic-twist
-calculation and explicit finite-relation countercontrols are being screened;
-neither is promoted here before its review completes.
+Changes outside that stabilizer need new twisted acyclicity. The quadratic-twist calculation remains under review.
+
+The reviewed `research/symplectic-finite-groupoid-control-20260909.md` supplies
+an explicit nontrivial closed symplectic finite-class relation on the source
+plane with every stated direction-fiber property. It is the kernel pair of
+a surjective etale map onto the smooth affine surface
+B^2=A^2 D+A/4. This quotient is nonfactorial, hence is not the target plane.
+Thus smooth affine quotient realization, area preservation, and the current
+global direction adapter together do not force vanishing. A next general
+principle must use the target-plane hypothesis or prove a stronger substitute;
+no sufficiency of factoriality is inferred.
 
 The independently reviewed all-degree Catalan specialization in
 `research/catalan-collision-certificate-obstruction-20260909.md` shows that
