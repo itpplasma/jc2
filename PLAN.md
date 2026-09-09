@@ -59,15 +59,20 @@ to lifting an invariant puncture divisor with its Gysin class. Constant
 generic units force that class to be nonzero; polarization does not split
 the mixed extension. Briancon's actual smooth irreducible plane fibration
 already has the ambient module properties without a Keller companion.
-The next independent producer tests exact Liouville differentials on
-smooth closed plane curves with constant units; it must supply a new
-genus constraint or an explicit counterexample satisfying both hypotheses.
-The tangent-field test in `docs/exact-plane-curve-obstruction.md` shows
-that the same primitive allows arbitrary tangent restrictions and that
-every smooth plane curve admits all finite transverse divergence jets.
-Neither local indices nor formal solvability gives a genus bound. The
-remaining construction test concerns the actual unit group of a closed
-exact curve, not a formal model.
+The complete construction in
+`research/exact-constant-unit-curve-20260909.md` now disproves the
+standalone constant-unit genus principle: a smooth closed affine plane
+curve of genus two has constant units and an ambient polynomial primitive
+of `y dx`. Its full eleven-point boundary-divisor independence proof passed
+an independent audit, including exact arithmetic and primary-source checks;
+see `research/exact-constant-unit-curve-audit-20260909.md`. The proof file is
+preserved byte-for-byte at the reviewed SHA-256
+`f8674b21ca4d2b032846f407a72b457f47e666254cef38df2372a8f2a499047b`.
+This is not an actual generic Keller fiber or a Keller counterexample.
+The next producer must use the original-source polynomial family and its
+coupled companion, rather than the two standalone curve properties.
+The tangent-field and finite-jet obstructions remain valid in
+`docs/exact-plane-curve-obstruction.md`.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
 The source-line producer now has an explicit global polynomial potential
@@ -86,9 +91,10 @@ global sheet connectivity, actual source-line geometry, and polynomial
 integration. Failed producer packets have reached Astra-medium escalation.
 The exact-curve test now has smooth closed plane counterexamples of every
 positive genus with polynomial primitives for `Y dX`:
-`docs/exact-plane-curve-obstruction.md`. They have nonconstant units, so the
-constant-unit condition of the actual reduced generic fiber remains essential
-to the narrower proposed route. Exactness alone cannot prove rationality.
+`docs/exact-plane-curve-obstruction.md`. Those earlier examples have nonconstant units. The independently audited
+genus-two construction above removes that limitation and refutes even the
+standalone constant-unit version. Neither construction realizes the actual
+polynomial Keller family.
 
 The independent inversion packet is merged at `c4c62ac`; its branch was
 removed after the push was verified. All 634 exact regression assertions
