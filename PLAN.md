@@ -651,3 +651,14 @@ inspection verify its exact hypotheses. The conditional Galois adapter is
 retained; A1's proposed hypothesis-to-inertia step is not a viable producer.
 A2's global Hamiltonian presentation is being tested separately. No JC2
 claim follows from this external surface counterexample.
+
+## Global Hamiltonian presentation test — 9 September 2026
+
+The independently reviewed `research/hg-control-global-presentation-20260909.md`
+gives two generators of the entire symplectic control relation and an explicit
+unit Jacobian-minor certificate. They define a global submersion but do not
+Poisson commute. The polynomial centralizer of the first generator proves
+that no replacement of the second, in any degree, can repair commutation
+and still define the full relation. Arbitrary pairs of new generators remain
+open. The HG conjecture is neither proved nor refuted by this fixed-generator
+result.
