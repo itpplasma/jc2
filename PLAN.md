@@ -1,5 +1,61 @@
 # JC2 — sole live dashboard
 
+## Active direct attack — 2026-09-09
+
+The user has authorized execution and regular pushes. Concentrate the three
+available worker slots on complete original JC2: same-map global boundary
+exclusion, vanishing of the finite-normalization defect, and inversion of the
+doubled rank-seven sector. Stop once a complete unrestricted result reaches
+the target in `docs/target.md`. Do not divert into broader conjectures,
+formalization, or intermediate review rounds before that candidate exists.
+
+The completed conductor/infinity attempts recovered the canonical and
+intersection identities, including the full infinity correction; they did
+not prove boundary exclusion. The global-boundary gap has advanced through
+Luna-high and Sol-low to Astra-low. The two distinct direct alternatives
+start with Luna-high. Escalate failed production through Sol-low, Astra-low,
+then Astra-medium with the exact unresolved implication. No intermediate
+candidate or model agreement is a terminal proof.
+
+Record each used literature theorem's source/version, hypotheses and actual
+adapter alongside the argument. Pull formal and library updates at coherent
+integration checkpoints, importing only results that shorten this JC2 proof.
+Push coherent mathematical changes with explicit paths and preserve concurrent
+work; do not turn routine failed attempts into separate status commits.
+
+## Current refresh: conductor and infinity — 2026-09-09
+
+Current mathematical input: `d6e9cc01bddc3afba2d7fe79141f37140ecddc82`.
+The earlier wave records below retain their historical pins. JC2 remains OPEN.
+The proof graph now indexes the conductor paper already present at the previous
+input, the newly pulled infinity calculation, and the Section 7 results.
+
+`docs/conductor-companion-intersection.md` supplies an author proof of the
+actual retained-companion intersection ideal `(H_i(psi_j)/psi_j')` on each
+boundary line. Its length is `N_j=f_j(deg H_i-1)+1`; the full reduced target
+conductor includes cross-component intersections. Scheme lengths and rational
+quotient intersections are different quantities. The boundary Hamiltonian
+acts as zero on the finite intersection algebra. This is not a Weyl module.
+The paper cites `research/check_conductor_companions.py`, which is absent at
+this input; no replay of that missing checker is claimed.
+
+`docs/same-normalization-infinity-balance.md` resolves a compactification of
+the SAME field extension. The resolved map is proper and generically finite,
+not necessarily finite. All exceptional divisors enter the logarithmic
+two-form divisor. On the completed boundary line, the residue has infinity
+order `N_j-2`, and its dual Hamiltonian has order `2-N_j`. Positive affine
+zeros therefore give no degree-only contradiction. These are author-paper
+results; the upstream conductor and quotient-classification proofs still
+require independent review.
+
+**First global gap:** prove an additional compatibility constraint on the
+fixed map's valuations, retained companions and resolved boundary that
+excludes the simultaneous allowed poles. Neither affine class relations nor
+canonical degree alone supply it. The conductor incidence task is no longer
+an unspecified local producer; use the printed ideals and their infinity
+correction. The conditional normalization/trace and four-identity suffixes
+remain available, without a new terminal producer.
+
 Updated 9 September 2026. This wave started at 8d7ee2556d224eb3357cce7a5a01cfe34fa4e8a0 and published the mathematics through c4b7b4133b0e82e3e661be4c6335ea2681cc4b36 and exact evidence at 25944a93a935c5e28b49483ab72030de1f891e95. Refresh main before continuing; pins are provenance, not assumed-current heads.
 
 **ORIGINAL UNRESTRICTED JC2 IS NOT PROVED OR REFUTED.** There is no arbitrary polynomial inverse and no genuine plane Keller counterexample. The previous local equality obstruction is now closed, with stronger universal boundary and singularity theorems. These are complete author paper arguments, not independent mathematical certification or a historical-priority claim. No formalization project has been started.

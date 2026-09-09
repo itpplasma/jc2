@@ -56,6 +56,33 @@ nodes:
     result: mu=1 and all four polynomial inverse identities
   - id: global-producer
     status: OPEN
-    depends_on: [local-classification, replicated-budget, boundary]
-    missing: same-map global exclusion of allowed ramification and gluing using the actual A2 open; no protected curve-support descent or operator degree-one producer proved
+    depends_on: [local-classification, replicated-budget, boundary, conductor-companion, same-normalization-infinity]
+    missing: additional simultaneous constraint on the fixed resolved map and retained companions excluding nonempty boundary; canonical degree alone balances exactly
     must_feed: terminal-consumer
+  - id: cubic-residue
+    status: AUTHOR-PROOF-review-pending
+    file: docs/cubic-ramification-and-residue-cover-bound.md
+    depends_on: [local-classification, replicated-budget]
+    result: index three forces residue degree one or two, with further restrictions in degree two; not boundary exclusion
+  - id: conductor-companion
+    status: AUTHOR-PROOF-review-pending
+    file: docs/conductor-companion-intersection.md
+    depends_on: [local-classification, boundary]
+    result: retained-companion scheme on each boundary line is cut out by h=H(psi)/psi-prime with length f(deg H-1)+1; rational quotient corrections are separate
+    boundary: full target conductor includes cross-component intersections; Hamiltonian action on the finite algebra is zero; no Weyl action or affine intersection pairing follows
+    evidence_gap: research/check_conductor_companions.py is cited but absent at d6e9cc01bddc3afba2d7fe79141f37140ecddc82
+  - id: same-normalization-infinity
+    status: AUTHOR-PROOF-review-pending
+    file: docs/same-normalization-infinity-balance.md
+    depends_on: [conductor-companion]
+    result: same resolved field extension gives residue infinity order N-2 and boundary vector-field order 2-N
+    boundary: resolved map is proper generically finite; include every exceptional divisor; no extra inequality or infinity regularity is proved
+  - id: nonlinear-control-fibers
+    status: AUTHOR-PROOF-review-pending
+    file: docs/nonlinear-triangular-target-fibers.md
+    result: all fibers b-a*theta(c)=d of the fixed three-variable control fail to be A2; arbitrary coordinate changes remain outside scope
+  - id: doubled-hessian-boundary
+    status: AUTHOR-PROOF-review-pending
+    file: docs/hc4-dc2-frontier-transfer.md
+    result: doubled plane maps have Hessian span at most seven, attained by an automorphism; maximal apolar ideal (c,d)^2 has height two
+    boundary: H6 and the height-three rank-seven embedding-dimension bound do not close this branch
