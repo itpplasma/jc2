@@ -26,8 +26,16 @@ of divisorial or infinitely singular type; divisorial type requires μ=λ_1.
 Neither remaining type is excluded. Escaped boundary valuations remain
 on affine curve orbits with constant normal index, and eventual degree-one
 normalization transitions do not contradict the known curve data.
-A new Gaussian weighted-Poincaré candidate is undergoing a fast blocker
-screen; the proposed subquadratic estimate is not established.
+The reviewed transfer obstruction is in
+`research/keller-fiber-degree-obstruction-20260909.md`. Original source
+degree need not descend to a valuation on a Keller fiber, even for an
+automorphism. The proposed replacement by all normalized infinity orders
+is nonnegative exactly when the omitted finite points are absent, so this
+repair assumes the boundary exclusion it was intended to prove.
+The Gaussian weighted-Poincaré estimate remains unproved; a pointwise
+inverse-Levi bound fails on polynomial shears. The Euler-field uniqueness
+candidate is now undergoing deeper work after two blocker screens; neither
+candidate is an established producer.
 
 **JC2 remains OPEN; eight-worker paper research has resumed.** The source correction is pushed
 at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
