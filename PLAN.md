@@ -53,6 +53,15 @@ growth under high shears. Its full relative module is flat over the shear
 parameter, yet has a downward rank jump at zero if `mu>1`. Finite generation
 over the two-parameter base therefore does not follow from the polynomial
 frame and parameter flatness. No pole-space vanishing was obtained.
+The Hodge follow-through in
+`research/hodge-boundary-extension-20260909.md` identifies the obstruction
+to lifting an invariant puncture divisor with its Gysin class. Constant
+generic units force that class to be nonzero; polarization does not split
+the mixed extension. Briancon's actual smooth irreducible plane fibration
+already has the ambient module properties without a Keller companion.
+The next independent producer tests exact Liouville differentials on
+smooth closed plane curves with constant units; it must supply a new
+genus constraint or an explicit counterexample satisfying both hypotheses.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
 The source-line producer now has an explicit global polynomial potential
