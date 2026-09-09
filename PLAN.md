@@ -33,6 +33,17 @@ map to exclude this ruling. The strengthened X_d control in
 `docs/paper-producer-obstructions.md` has a finite free plane map and all
 the earlier exactness properties, but explicit interior critical curves.
 Finiteness alone therefore does not exclude the ruling.
+The reviewed extension in
+`research/source-cross-direction-20260909.md` proves that the full
+normalization maps to the original source projective plane for every
+quasi-finite polynomial plane map. It unifies the generic source rulings;
+the source morphism is not proper. The complete finite surfaces X_(m,d)
+show that all affine-linear valuations can stay fixed while nonlinear
+cancellation and canonical orders vary. For m=d+1 the boundary canonical
+identity also holds, but an explicit interior critical curve remains.
+Thus compatibility of all linear directions does not close the Keller gap.
+The independent review and exact parameter-space and pole-persistence
+repairs are recorded with the proof; no terminal theorem is claimed.
 The earlier stopped argument and its Wright source comparison remain in
 `research/stopped-global-ruling-20260909.md`. The focused exact-curve source
 search is in `research/exact-curve-sources-20260909.md` and supplies no missing
