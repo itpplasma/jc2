@@ -32,9 +32,17 @@ The consumer in `SCREEN.md` then gives F(G_[d])=identity in all degrees, and for
 
 ### Next concrete experiment
 
-Build the full d=3 coefficient problem, not a selected triangular ansatz. There are fourteen coefficients: seven monomials of degrees two and three in each component. Compute the inverse jet through degree three and retain every coefficient of the residual through degree nine. Test direct ideal membership first, retaining exact quotient certificates rather than only a Boolean remainder flag. If a Gröbner method needs branch decomposition, record a complete covering of the coefficient space, including every zero-denominator branch.
+The direct-membership pilot is now refuted for every d>=3 by
+`../inverse-certificate-exponent-obstruction-20260909.md`, with independent
+review. An explicit nilpotent-ring specialization forces a selected residual
+coefficient to require exponent at least floor((d+1)/2). Neither direct
+membership nor a fixed exponent can supply the proposed all-degree rule.
 
-The goal of that calculation is to expose a binary determinant syzygy or an elimination recurrence that generalizes in d. A d=3 result alone is a pilot, not unrestricted progress. After the pilot, attack the uniform recurrence directly; do not consume an entire run building successively larger fixed-degree tables without a proposed all-degree mechanism.
+The surviving task is a degree-dependent radical certificate construction,
+or a proof of residual vanishing on the reduced coefficient scheme together
+with controlled certificates. No positive recurrence has been obtained.
+Do not run the superseded cubic direct-membership pilot or successive
+fixed-degree tables without a mechanism addressing this obstruction.
 
 A plausible positive return consists of an explicit family of coefficient identities indexed by d and the residual monomial, with a well-founded proof of the recurrence. Its decrease must concern an actual finite algebraic measure; increasing vanishing order of a local inverse is not a decreasing global polynomial complexity.
 

@@ -75,9 +75,23 @@ collision plane; its third iterate there has degree at most three. All nine
 ambient sheets are retained at the test value, so the restriction-degree
 argument does not assume properness. This excludes only that plane and
 those two iterates as a way around the known degree-two/three obstruction.
-Fresh Astra-max discovery continues with these failed mechanisms retained.
+The preceding Astra-max discovery pass ended without a surviving proof
+mechanism, and its independent Sol-low handoff check found no candidate ready
+for follow-through. Concurrent commits `d776554` and `9780de8` then supplied
+`research/strategy-screen-20260909/SCREEN.md`. Its S8 coefficient-certificate
+target has produced an independently reviewed obstruction in
+`research/inverse-certificate-exponent-obstruction-20260909.md`: direct
+ideal membership fails for every d>=3, and any power certificate for a
+specified coefficient requires exponent at least floor((d+1)/2). Astra-max
+is pursuing the surviving degree-dependent radical construction. The S9
+global incidence lemma is in Astra-low follow-through after the Sol-low
+screen found no admissible counterexample. Its new sufficient integrality
+lemma is under independent review; its extra hypothesis remains unproved. Their listed criteria and low-degree starters are not proofs of
+the open producers. S10 overlaps the dynamical work already stopped at
+missing boundary regularity. No failed implication is reopened merely by
+its inclusion in the new screen.
 
-**JC2 remains OPEN; eight-worker paper research has resumed.** The source correction is pushed
+**JC2 remains OPEN; the refreshed S8 and S9 paper tasks are active.** The source correction is pushed
 at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
 obstructions and checked literature. The rank route is reopened, not solved.
 Chau's checked Theorem 1 now supplies shared leading coefficients and slope
