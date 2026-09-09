@@ -1,17 +1,26 @@
 # The exact horizontal infinity budget of a compatible Liouville primitive
 
-9 September 2026. Bounded DISCOVER return; author proof, independent review
-pending. Frozen input: `jc2@471923f5be4240a2b697aa7d7f3c00e65fc0fc79`.
-Only this scratch evidence file is written. The controller owns promotion.
+9 September 2026. Author proof with independent audit in the accompanying
+`family-liouville-infinity-audit-20260909.md`. Original input:
+`jc2@471923f5be4240a2b697aa7d7f3c00e65fc0fc79`. The scope clarification
+and iteration consequence below were added after focused hypothesis checks.
 
 ## Scope and result
 
-Let `P∈C[x,y]` have every fiber smooth and irreducible, and suppose that
-`[y dx]=0` in the relative de Rham group of its actual generic fiber over
-`k=C(P)`. The already established relative-primitive descent in
-`docs/exact-plane-curve-obstruction.md` supplies a polynomial `Q` with
-`dP∧dQ=dx∧dy`. That descent is an input here, not a new conclusion.
+Let `P,Q∈C[x,y]` be an actual polynomial Keller pair, with
+`dP∧dQ=c dx∧dy` for `c∈C*`. Rescale Q by c to use the normalized
+identity `dP∧dQ=dx∧dy` below. This leaves the target ring, field degree,
+and all pole orders unchanged. Its generic P-fiber is geometrically
+irreducible by the project's noncompositeness lemma, also used in
+`docs/coupled-shear-rank.md`. No irreducibility of special fibers is needed.
 Write `μ=[C(x,y):C(P,Q)]` and `d=deg P`.
+
+The original presentation supplied Q from relative exactness and
+all-fibers irreducibility via `docs/exact-plane-curve-obstruction.md`.
+That construction is unnecessary when Q is already given. This dependency
+removal is explicitly recorded in
+`research/family-liouville-infinity-audit-20260909.md`, Dependencies and
+comparison, and was checked again for the iteration application.
 
 Resolve `P` on a smooth projective surface obtained by point blowups of
 the ORIGINAL projective plane at infinity. For EVERY boundary divisor `D`
@@ -191,3 +200,34 @@ only project theorem used to pass from the relative Liouville class to
 external source theorem, code, or proof prose was imported; no historical
 novelty claim is made. This is a two-dimensional differential calculation,
 not a claimed exclusion of the project's three-variable control.
+
+
+## Degree growth under Keller iteration
+
+Let F be a polynomial plane Keller self-map, let μ be its function-field
+degree, and put D_n=deg(F^n), the maximum of the two component degrees.
+The field tower gives deg_field(F^n)=μ^n: the pullback field embedding
+identifies each successive extension with the original extension.
+Choose an invertible target-linear coordinate change after F^n, and let
+P_n be its first component. It is again a Keller coordinate and has
+geometrically irreducible generic fiber. Its degree is at most D_n.
+Applying (5) to this actual Keller pair gives
+
+    μ^n <= 2 deg(P_n)-r_(infty,n) <= 2D_n.
+
+These coordinate changes are linear; no degree-increasing Kaliman
+reduction is used. Submultiplicativity D_(n+m)<=D_n D_m implies existence
+of λ_1(F)=lim D_n^(1/n) by the subadditive limit theorem for log D_n.
+Taking n-th roots therefore yields
+
+    μ <= λ_1(F).
+
+In particular, if μ>1 then μ<λ_1(F)^2. This degree-growth consequence
+does not exclude a noninvertible Keller map. Any further eigenvaluation
+argument must verify its own hypotheses and supply the missing exclusion.
+
+The initial fast screen identified the stronger special-fiber hypothesis
+in the old preamble. A focused check of the complete proof and its existing
+independent audit removed that unused dependency. The iteration argument
+uses only the actual Keller pair, generic fiber, and original-plane pole
+calculation; it does not use the reduced-fiber condition ν_P=0.
