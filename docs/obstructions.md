@@ -69,7 +69,7 @@ No argument turns local cyclic divisor torsion into global torsion in the free b
 
 SURVIVES: QS, QSE and SR are complete author local/universal-component arguments with their stated inputs. The replicated budget forces only an immersion or one ordinary cusp in the natural binary-affine residual, with the exact number of unramified removed components. Neither remaining global pattern is excluded. All four inverse identities still follow if a valid global producer supplies mu=1.
 
-## 8. Generic-fiber identities balance; three shortcuts refuted
+## 8. Generic-fiber identities balance; rank-bound exclusion corrected
 
 PROVED (docs/generic-fiber-mordell-weil.md): `rank Pic^0(Xbar_eta) = N + n_inf - nu_P - 1 >= 0` for the generic fiber of `P` over `C(r)`. It is a genuine plane input (it fails on Danielewski surfaces), but the sign constraint alone does not force `N=0`.
 
@@ -77,7 +77,15 @@ REFUTED as inferences:
 
 - "A generic direction makes every boundary intersection transverse, so the per-line Suzuki inequality forces `b=0` everywhere." A singular selected image branch of multiplicity `m` meets every line through its point with multiplicity at least `m`, and by ZC these are exactly the points with `b>0`. The surviving statement is the pointwise bound `sum b <= sum e k (m-1)` over each target point.
 - "Adjunction at the point where a boundary line meets the preimage of the line at infinity forces `e_j=1`." The identity `e_j Ebar_j^2 + a_{G_j} + sum a_{C_l} = -2` with `Ebar_j^2 <= -1` is a blowup-calculus identity; a numerical tree with `e_j=2` satisfies it together with nefness, `M^2=mu`, connectedness of `D_inf` and the budget.
-- "The Mordell-Weil rank is bounded by the branch data of the `Q`-cover (degree, genus, cycle types, rational residue fields)." The curves `y^2 = x^3 + r^m`, `6|m`, share these data and have rank 0 for `m=3` and rank 68 for `m=360`.
 - "A fiber component whose closure avoids the ramified boundary lines can be produced by general position." Its existence is equivalent, for the given map, to injectivity of `F` on a line, i.e. to the target itself.
+
+WITHDRAWN: the earlier assertion that `y^2=x^3+r^m` refutes a rank bound
+from the branch data. When `m=6k`, `x=r^(2k)X`, `y=r^(3k)Y` identifies it
+over `C(r)` with `Y^2=X^3+1`. Its full constant-point group must not be
+confused with the finitely generated quotient by the constant trace.
+Shioda's actual family is `y^2=x^3+r^m+1`, with rank at most 68 in
+characteristic zero, not unbounded rank. The cited example therefore proves
+no impossibility of the desired Keller-specific bound. Exact source and
+scope are recorded in the generic-fiber paper's correction below.
 
 SURVIVES: the `N`-free caps `rank <= 8` (`g=1`) and `rank <= 4g+4` (`g>=2`), the genus-zero equality, and the pointwise correction bound. What is missing is an `N`-free bound on the genus (equivalently on the target degrees `delta_i`) or on `nu_P`.

@@ -38,9 +38,14 @@ REFUTED in this wave: the claim that the Suzuki bound forces `b=0` at every
 boundary point (a singular selected branch meets every line through its
 point with multiplicity at least its own multiplicity); the claim that
 adjunction at the point at infinity of a boundary line forces `e_j=1`
-(numerical tree with `e_j=2` satisfies every identity, producer C); the
-claim that a Mordell-Weil rank bound follows from the branch data of the
-`Q`-cover alone (`y^2=x^3+r^m` has fixed data and unbounded rank).
+(numerical tree with `e_j=2` satisfies every identity, producer C).
+
+The proposed exclusion of rank bounds from `Q`-cover data has been withdrawn:
+its printed Shioda example was incorrect. For `6|m`, `y^2=x^3+r^m` is a
+constant curve after rescaling. Shioda's actual family has an additional
+`+1` and rank bounded by 68. See the source correction in
+`docs/generic-fiber-mordell-weil.md`; a bound for the actual Keller family
+is still unproved, but this example does not refute its existence.
 
 **FIRST MISSING IMPLICATION (unchanged in kind, sharper in form):** an
 `N`-free upper bound on `rank Pic^0(Xbar_eta)` smaller than

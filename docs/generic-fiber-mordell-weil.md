@@ -4,6 +4,40 @@
 independent review, formal verification or historical-priority claim is made.
 Original unrestricted JC2 remains OPEN. Base input: `17e5e6f`.
 
+## Source correction needed for the rank producer — 9 September 2026
+
+The archived producer B, Section 2.1, and the former dashboard conflated two
+elliptic families. This changes which attempted rank bounds have actually
+been excluded. The archive is preserved as an attempt record, with this
+correction controlling its use.
+
+For `m=6k`, substitution `x=r^(2k)X`, `y=r^(3k)Y` transforms
+`y^2=x^3+r^m` into `Y^2=X^3+1` over `C(r)`. Thus this family is constant
+over the stated field. Every `C(r)`-point of the constant elliptic curve
+defines a morphism `P1_C -> E` by properness, and this morphism is constant:
+a nonconstant one contradicts Riemann-Hurwitz (`-2` would be a nonnegative
+ramification degree). Consequently `E(C(r))=E(C)`. This full group is not
+finitely generated; its quotient by the constant trace is zero. It cannot
+be used as a rank-68, trace-free member of the displayed family.
+
+The primary source actually inspected is T. Shioda,
+[*Some remarks on elliptic curves over function fields*](https://numdam.org/item/AST_1992__209__99_0.pdf),
+Astérisque 209 (1992), Example 1, equation (3.3), printed p.109, and the
+remark on p.110. Its family is `Y^2=X^3+t^m+1`. The characteristic-zero
+remark bounds its rank over `C(t)` by 68, with equality when `360|m`.
+It supplies neither unbounded ranks in characteristic zero nor the former
+claim of three rational finite branch points for this corrected family.
+The positive-characteristic construction on p.109 has different hypotheses
+and is not an input for complex JC2.
+
+The rank-bound route is therefore OPEN, not refuted by the archived
+example. This correction supplies no new upper bound for the actual Keller
+Jacobian. The exact Picard identity and the need for a genuinely independent
+bound remain. The same paper's Section 4, equation (4.2), p.110, records the
+rational elliptic-surface cap 8 under its rational elliptic-surface
+hypotheses; it does not supply a bound independent of genus for the
+unrestricted case.
+
 This paper couples the banked same-map normalization boundary (the N disjoint
 affine lines `E_j` of `docs/normalization-boundary-budget.md`) to the
 polynomial ring structure of the ORIGINAL source `S=C[x,y]` through the
