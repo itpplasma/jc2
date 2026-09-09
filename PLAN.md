@@ -1,5 +1,32 @@
 # JC2 — sole live dashboard
 
+## Ten-strategy screen — 9 September 2026
+
+The user-requested screen is in
+`research/strategy-screen-20260909/SCREEN.md`. Seven specified mechanisms
+are eliminated or parked; the three surviving OPEN producers, in priority
+order for the next packet, are S8 (all-degree inverse-tail coefficient
+certificates), S9 (global incidence coefficient propagation), and S10
+(full-boundary/eigenvaluation coupling). This is one independent inversion
+producer and two targeted continuations, not a claim of ten novel methods.
+The existing teams' mathematical work and entries below are preserved.
+
+New author-level starters are the universal quadratic coefficient-ideal
+inverse, autonomous inverse-gradient/ruled-pencil descent, and divisorial
+saturation with an exact residue eigen-equation. New negative screens show
+that inverse-frame p-curvature vanishing is automatic and that a uniform
+pointwise inverse-Levi bound fails even for shears. Local total ramification
+and the residue equation are compatible, not a dynamical contradiction.
+The precise next obligations, experiments and kill tests are in
+`research/strategy-screen-20260909/FOLLOW_THROUGH.md`.
+
+The committed `check_screen.py` in that directory passed 166 exact
+assertions in two fresh processes with identical JSON; `evidence.json`
+pins its SHA-256. The fetched script blob matches the executed local file.
+These checks are not independent review or a universal proof. The all-degree
+certificate, global incidence lemma and both global dynamical exclusions
+remain unproved. **Original unrestricted JC2 remains OPEN.**
+
 ## Resumed paper producers — 9 September 2026
 
 The completed Lie-algebra candidate is resolved as an exact reconstruction,
@@ -357,7 +384,6 @@ For EVERY original complex plane Keller map, keep its SAME finite normalization 
 **PROVED HERE: ZC.** At every boundary point, b=0 is equivalent to the smooth cyclic germ (u,w)->(u^e,w). Thus the previous first gap b=0=>k=1 and smoothness is discharged for the ACTUAL plane source. Conversely, a smooth SELECTED INDIVIDUAL image branch gives this model, so b>0 occurs exactly at intrinsically singular image branches. Smooth branches can still meet or be tangent; a whole multibranch germ is not being called smooth.
 
 **PROVED HERE, with credited structural predecessors: QS.** Every reduced boundary component is a smooth affine line. It contains at most one singular point of X. At such a point its actual analytic pair is
-
     (C^2,{u=0})/mu_n,   (u,v)->(zeta*u,zeta^q*v),
     1<n<e,   gcd(n,e)=1,   q=-e mod n.
 
