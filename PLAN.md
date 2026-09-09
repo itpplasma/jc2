@@ -29,6 +29,11 @@ two. A reducible-fiber lower bound alone
 must exceed `N+n_inf-1` to close the old identity. Current producers attack
 global sheet connectivity, actual source-line geometry, and polynomial
 integration. Failed producer packets have reached Astra-medium escalation.
+The exact-curve test now has smooth closed plane counterexamples of every
+positive genus with polynomial primitives for `Y dX`:
+`docs/exact-plane-curve-obstruction.md`. They have nonconstant units, so the
+constant-unit condition of the actual reduced generic fiber remains essential
+to the narrower proposed route. Exactness alone cannot prove rationality.
 
 The independent inversion packet is merged at `c4c62ac`; its branch was
 removed after the push was verified. All 634 exact regression assertions
