@@ -43,6 +43,27 @@ retains exactly the original flat inversion problem. Thus the source
 factorization theorem for actual automorphisms does not by itself supply
 a JC2 adapter. Its theorem is not contradicted or independently promoted.
 
+The global adapter in `research/offdiagonal-direction-completion-20260909.md`
+passed independent review. In the same full normalization, its off-diagonal
+completion has a direction morphism; outside finitely many directions the
+fibers lie in the original relation and project finitely to both source
+planes. This supplies no finiteness over the transverse line parameter and
+no extension of composition across missing endpoints.
+
+The reviewed `research/stafford-jc2-compatible-polarization-obstruction-20260909.md`
+excludes the linear Stafford repair preserving the known Koszul operator
+plane: the full momentum fiber remains in Bernstein characteristic support.
+Changes outside that stabilizer need new twisted acyclicity. A quadratic-twist
+calculation and explicit finite-relation countercontrols are being screened;
+neither is promoted here before its review completes.
+
+The independently reviewed all-degree Catalan specialization in
+`research/catalan-collision-certificate-obstruction-20260909.md` shows that
+Jacobian coefficient generators through transverse degree d-2 cannot yield
+a collision unit certificate for degree d. Its first omitted coefficient
+at degree d-1 is nonzero. This excludes that truncated generator set with
+arbitrary multipliers; it does not obstruct the full universal ideal.
+
 ## Ten-strategy screen — 9 September 2026
 
 The user-requested screen is in
