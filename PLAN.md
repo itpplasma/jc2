@@ -23,6 +23,16 @@ integration checkpoints, importing only results that shorten this JC2 proof.
 Push coherent mathematical changes with explicit paths and preserve concurrent
 work; do not turn routine failed attempts into separate status commits.
 
+The first production wave has not supplied the unrestricted inverse.
+`docs/paper-producer-obstructions.md` records two complete author arguments
+that change the next producer: full Jacobian span rules out every constant
+linear canonical graph polarization, and an explicit smooth affine
+completion of the original plane has positive, globally exact canonical
+boundary. The finite Keller morphism remains essential. Current production
+therefore targets nonlinear inverse termination, the actual finite-algebra
+boundary obstruction, and a universal constraint on image self-identifications.
+No intermediate review or formalization round is active.
+
 ## Current refresh: conductor and infinity — 2026-09-09
 
 Current mathematical input: `d6e9cc01bddc3afba2d7fe79141f37140ecddc82`.

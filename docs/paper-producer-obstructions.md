@@ -1,0 +1,267 @@
+# Two failed producer mechanisms for the paper proof
+
+9 September 2026. Complete author arguments; no independent review or
+unrestricted JC2 conclusion is claimed. These results prevent repeating two
+failed steps while the actual inverse producers remain open. They are not
+new conditional inverse consumers.
+
+Mathematical input: `d6e9cc01bddc3afba2d7fe79141f37140ecddc82`;
+integration base: `5fec3d0a8cb0d5120d96959a093f19c6db8d6892`.
+The target remains all four polynomial identities in `docs/target.md`.
+
+## 2. Every constant linear Lagrangian polarization is obstructed
+
+Let `F=(P,Q)` have determinant one and `j_F=4`. Write source coordinates as
+the column `z=(x,y)` and independent target coordinates as `w=(r,s)`. Equip
+the ambient four-space with
+
+    omega = dx wedge dy - dr wedge ds.
+
+The graph `w=F(z)` is Lagrangian, since its pullback of omega is zero.
+
+A constant linear choice of two base coordinates has the form
+
+    q = A z + B w,                  A,B in M_2(C).
+
+For these to be the base coordinates of linear canonical coordinates, their
+Poisson bracket must vanish. Directly taking the bracket in the two separate
+coordinate planes gives the necessary identity
+
+    det A = det B.                                      (1)
+
+Translations have no effect on this condition or on any following derivative.
+
+**Proposition.** Under (1), the graph projection
+
+    z |-> q(z)=A z+B F(z)
+
+cannot have nonzero constant Jacobian determinant when `j_F=4`.
+
+**Proof.** For any two-by-two matrix M,
+
+    det(A+B M)
+      = det A + det B det M + tr(adj(A) B M).             (2)
+
+This follows by expanding the determinant into its terms using zero, one,
+or two entries of `BM`; the one-entry terms are
+`tr(adj(A)BM)`. Put `M=JF(z)`, whose determinant is one. If the left side
+of (2) is constant, subtract its value at zero. The resulting identity is
+
+    tr(adj(A) B (JF(z)-JF(0)))=0 for every z.
+
+The varying matrices span all of `M_2(C)`. The trace pairing on that space
+is nondegenerate, so
+
+    adj(A) B=0.                                        (3)
+
+If A is invertible, (3) gives B=0. Equation (1) then contradicts the
+invertibility of A.
+
+If A has rank one, `ker adj(A)=im A` is a one-dimensional space.
+Equation (3) says `im B` lies in that same space. Consequently
+`im(A+BM)` lies in `im A` for every M, and its determinant is zero.
+
+If A=0, equation (1) gives `det B=0`, so `det(A+BM)=0` again. These cases
+exhaust A and contradict a nonzero constant determinant. QED.
+
+**Corollary.** No constant linear canonical coordinate change on the ambient
+symplectic four-space turns the whole graph of F into the graph of the
+differential of a polynomial in its two base coordinates.
+
+Indeed, in a global polynomial generating-function representation the graph
+is parametrized by `q |-> (q,dT(q))` in canonical coordinates. Returning by
+the inverse constant coordinate change yields a polynomial inverse to its
+projection to q. A polynomial automorphism has nonzero constant Jacobian:
+the chain rule makes its determinant a unit of `C[x,y]`. The proposition
+forbids that determinant here.
+
+This conclusion is about a global generating-function graph. Local analytic
+generating functions, implicit equations, and generating families with extra
+variables are not asserted to be impossible. None of those weaker objects
+supplies polynomial inversion without a further elimination or descent proof.
+
+It also does not assert that F is noninvertible. Full varying Jacobian span
+already occurs for the banked polynomial automorphism in the transfer paper.
+The proposition concerns a restrictive representation of its symplectic graph.
+
+## 3. Direct mixed-coordinate calculation exposes the descent requirement
+
+The simplest choice of mixed base coordinates is `(x,Q)`. A polynomial
+primitive G in the original source coordinates always exists with
+
+    dG = y dx + P dQ,                                  (4)
+
+because
+
+    d(y dx + P dQ) = -dx wedge dy + dP wedge dQ = 0.
+
+Polynomial exactness here can be proved without any global theorem: integrate
+the dx coefficient with respect to x; closedness says that the difference
+between its y derivative and the dy coefficient depends only on y, which can
+then be integrated and subtracted. Characteristic zero permits these
+polynomial integrations.
+
+Suppose `Q_y` is not the zero polynomial and G descends as `G=T(x,Q)` with
+polynomial T. Comparing dy coefficients in (4) gives
+
+    T_Q(x,Q) Q_y = P Q_y,
+
+so `T_Q(x,Q)=P`. Comparison of dx coefficients then gives
+
+    T_x(x,Q)=y.
+
+Differentiate the last identity with respect to y:
+
+    T_xQ(x,Q) Q_y=1.                                   (5)
+
+Both factors are polynomials, so `Q_y` must be a nonzero constant. Conversely,
+if `Q_y=a` is a nonzero constant, then `Q=a y+b(x)` and the substitution
+`y=(Q-b(x))/a` makes every polynomial G descend to `C[x,Q]`.
+
+Thus, whenever this projection is generically nonsingular, polynomial descent
+of the universally available primitive is equivalent to the elementary
+condition `Q=a y+b(x)`. It is not a consequence of exactness. If `Q_y=0`,
+the mixed projection is singular and cannot be a generating-function chart;
+the cancellation of `Q_y` used above is deliberately not applied.
+
+The proposition in Section 2 simultaneously treats every constant canonical
+polarization, including ones mixing both source coordinates with both target
+coordinates. It does not require guessing which mixed coordinate to try.
+
+
+## 1. An actual global affine surface with the positive canonical boundary
+
+Fix any integer d>=2. On W=P1_t times P1_y, let S_d be the graph of the
+morphism t -> t^d and let Ebar be the fiber t=infinity. Put
+
+    X_d = W minus S_d,
+    E = Ebar minus S_d,
+    U = X_d minus E.
+
+These are explicit algebraic varieties, not prescribed intersection data.
+The graph is a smooth section of the first projection. Its divisor has
+bidegree (d,1). The Segre-Veronese embedding associated with O(d,1) realizes
+it as a hyperplane section. Consequently X_d is closed in the affine
+complement of that hyperplane and is affine. It is smooth because W is.
+
+For finite t, set
+
+    z = 1/(y-t^d).
+
+The value z=0 denotes y=infinity. The inverse is the everywhere defined
+projective-coordinate formula y=[z : t^d*z+1], where the entries are the
+homogeneous denominator and numerator. Thus
+
+    U = Spec C[t,z] = A2,
+    E = A1_y.
+
+In particular this control has an actual original A2 open, unlike the local
+quotient covers that fail that premise. It does not carry a claimed finite
+Keller morphism to the target A2.
+
+There is a second polynomial chart over finite s=1/t. Write
+
+    xi = 1/(1/y-s^d).
+
+At s=0 this is the coordinate y on E. On the overlap,
+
+    z = -s^(2d)*xi-s^d.                                  (A1)
+
+Both base charts therefore give affine planes; the displayed transition
+constructs their actual gluing. The projection X_d -> P1 is an affine-line
+bundle, and E is one of its fibers.
+
+The full boundary of the ORIGINAL U inside W is Ebar union S_d. The section
+and fiber meet transversely once. In that order, its intersection matrix is
+
+    M = [[0,1],[1,2d]],       det M=-1.                   (A2)
+
+This is already an SNC rational tree. No exceptional component or unresolved
+tangency is hidden in (A2). The original-plane unimodular lattice condition
+therefore holds on an actual smooth completion.
+
+## 2. The canonical form is effective and globally exact
+
+The original volume form on U is omega=dt wedge dz. Differentiating (A1)
+gives, throughout the second chart,
+
+    omega = s^(2d-2) ds wedge dxi.                       (A3)
+
+Hence on the affine surface
+
+    div_(X_d)(omega) = (2d-2) E.                         (A4)
+
+On the complete W, the pole along the graph has order two, so the complete
+divisor is
+
+    div_W(omega) = (2d-2) Ebar - 2 S_d.                  (A5)
+
+The canonical coefficient vector kappa=(2d-2,-2) satisfies exactly
+
+    M*kappa = (-2,-2d-2),
+
+the two adjunction rows -2-B_i^2. Thus the positive affine canonical
+coefficient coexists with the whole canonical lattice equation.
+
+Even global algebraic exactness does not exclude this example. The primitive
+alpha=-z dt, initially defined on U, becomes
+
+    alpha = -s^(2d-2)*xi ds - s^(d-2) ds.                (A6)
+
+Both terms are regular on the infinity chart for EVERY d>=2. Therefore
+alpha is a global regular one-form on X_d and
+
+    d alpha = omega.                                    (A7)
+
+The frequently available exactness of dP wedge dQ is consequently insufficient
+as an extra condition on the canonical form. The calculation is sensitive to
+the exponent: for d=1 the second term in (A6) is -ds/s, so this particular
+extension fails. The positive-canonical range d>=2 avoids that pole.
+
+Also z is a global regular function on X_d and ord_E(z)=d, directly from
+(A1). It remains one of the polynomial coordinates of the actual open U.
+Thus a source coordinate regular on the global surface, a vertical missing
+divisor for that coordinate, positive canonical boundary, and exactness of
+the canonical form all coexist. If a finite target morphism existed, z
+would then be integral over its target ring; no target ring is constructed
+here.
+
+For completeness, the divisor class group is freely generated by E. Every
+class restricts trivially to U because C[t,z] is factorial. A relation mE
+would be the divisor of a rational function whose restriction is an
+invertible regular function on U; it must be a nonzero constant, forcing m=0.
+Since X_d is smooth, this is also its Picard group. The canonical class in
+(A4) is therefore nonzero for d>=2 despite the exactness in (A7).
+
+
+## Remaining producer and provenance
+
+For the inverse route, a successful nonlinear transformation must supply its
+polynomial inverse and a terminating construction. Constant canonical graph
+polarizations are excluded by the proposition above in the full `j_F=4`
+sector. Exactness of a primitive alone supplies no polynomial descent.
+
+For the boundary route, the missing premise is the actual finite morphism
+`X -> A2` restricting to the original Keller map. The displayed `X_d`
+constructs no such morphism. Original-plane topology, positive canonical
+boundary and global exactness alone cannot replace that finite-map premise.
+
+The matrix identities, two explicit surface charts, canonical calculation,
+and primitive are independently derived here; no external proof prose or
+implementation is copied. The project source for `j_F=4`, its occurrence for
+an actual automorphism, and the H6 transfer limit is
+[the exact transfer note](https://github.com/itpplasma/jc2/blob/d6e9cc01bddc3afba2d7fe79141f37140ecddc82/docs/hc4-dc2-frontier-transfer.md),
+Sections 2–4. Its hypothesis is the full varying Jacobian coefficient span;
+the proposition above uses that literal span through the trace pairing.
+The surface argument uses the explicit Segre–Veronese embedding of
+`P1 × P1` by `O(d,1)` to establish affineness, then the written charts for
+every differential and divisor calculation. No classification theorem or
+historical priority claim is needed.
+
+The controller also consulted Dubouloz–Kishimoto,
+[*Families of affine ruled surfaces: existence of cylinders*](https://doi.org/10.1017/nmj.2016.22),
+§1.1 (publisher text accessed 9 September 2026), for the smooth-affine,
+algebraically closed characteristic-zero negative-log-Kodaira/A1-ruled
+interface. That theorem is not used in either proof above and is not imported
+for a possibly singular normalization. No A1-fibration or canonical-torsion
+conclusion is silently assumed.
