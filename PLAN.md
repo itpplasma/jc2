@@ -17,6 +17,12 @@ The recovered argument in `docs/source-degree-ratio.md` also preserves
 the coprime nondividing ratio under every source automorphism. Mixed
 source/target degree minimization reduces to minimizing the common source
 scale; no contradiction at that minimum was obtained.
+The cyclic-root calculation in
+`research/source-root-obstruction-20260909.md` proves why its apparently
+quadratic numerator cannot give a source reduction: it lies outside the
+original function field, and its other conjugates retain high degree.
+Trace returns a target shear without reducing degree. The classical
+rectangular coefficient problem remains open.
 The full-normalization ruling construction is now proved at author level
 in `docs/full-normalization-ruling.md`: a generic linear source projection
 extends to `tau:X->P1` on the same full normalization, with `tau^-1(A1)=U`.
