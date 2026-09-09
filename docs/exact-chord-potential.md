@@ -42,6 +42,35 @@ Along the straight source segment from `q` to `p`, the same formula is
 The image segment is a closed path. Complex symplectic action has no
 positivity implication that would force its endpoints to agree.
 
+## Coordinate invariance and composition
+
+The potential is unchanged by every polynomial target automorphism. To
+see this, write that automorphism as `alpha=(A(u,v),B(u,v))`, with constant
+Jacobian `c != 0`. The polynomial target form
+
+    B dA/c - v du
+
+is closed, so equals `dT` for a polynomial `T`. For the transformed Keller
+pair the constant Jacobian is `c kappa`, and its source primitive satisfies
+
+    R'/ (c kappa) - R/kappa = T(F)/kappa + constant.
+
+The right side takes equal values at collision endpoints. Thus `h'=h` on
+the same fiber product. In particular, a Kaliman target change preserves
+this potential as well as the finite normalization.
+
+There is also an exact composition law. Put `S=R/kappa+xy/2` and
+`omega(p,q)=x_p y_q-y_p x_q`. Then
+
+    h(p,q) = S(p)-S(q) + omega(p,q)/2,
+    h(p,q)+h(q,r)-h(p,r) = det(q-p,r-p)/2
+
+whenever all three endpoints have the same image. The second identity
+follows by cancellation of the three `S` terms. The defect from an additive
+cocycle is precisely the oriented source triangle area. Subtracting the
+area term already gives the polynomial coboundary `S(p)-S(q)`; an unknown
+additive primitive is therefore not the remaining obstruction.
+
 ## Escaping endpoint valuations
 
 Consider a component of the off-diagonal fiber product and the normalization
@@ -95,9 +124,9 @@ remain valid descriptions of this gap.
 
 ## Provenance
 
-The controller derived the primitive directly from the polynomial Jacobian
-identity; the Astra-low endpoint worker derived the valuation and trace
-formulas from that primitive. The scratch evidence is
+The controller derived the primitive and target invariance directly from
+the polynomial Jacobian identity; the Astra-low endpoint worker derived
+the composition, valuation, and trace formulas from that primitive. The scratch evidence is
 `meta-audit-evidence/exact-chord-potential-astra.md` in the parent workspace.
 No external literature theorem or proof text is imported for these
 calculations. No historical novelty or independent certification is claimed.
