@@ -1,5 +1,23 @@
 # JC2 — sole live dashboard
 
+## Resumed paper producers — 9 September 2026
+
+**JC2 remains OPEN; production is active.** The source correction is pushed
+at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
+obstructions and checked literature. The rank route is reopened, not solved.
+
+The proposed Kaliman setup preserves the same normalization and removes
+`nu_P` after a target automorphism; all fibration invariants must be
+recomputed. Its primary verification was reported by the other team; this
+controller's AMS access was blocked. A reducible-fiber lower bound alone
+must exceed `N+n_inf-1` to close the old identity. Current producers attack
+global sheet connectivity, actual source-line geometry, and polynomial
+integration. Failed producer packets have reached Astra-medium escalation.
+
+An independent team should own nonlinear polynomial inversion, following
+`docs/parallel-inversion-assignment.md`. The global team owns dashboard
+integration. The concluded waves below are historical snapshots.
+
 ## Generic-fiber wave — 2026-09-09 (concluded at the user's request)
 
 **JC2 REMAINS OPEN.** No unrestricted polynomial inverse and no plane Keller
