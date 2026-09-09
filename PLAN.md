@@ -19,9 +19,15 @@ C[z,w^d] has every coefficient moment zero although the functional is
 nonzero on the full normalization. The first target is an original source
 coordinate; changing generators can make both individually noncomposite.
 Thus finiteness and these moment identities do not force boundary exclusion.
-The active new producer tests discrepancy transport under iterates of the
-actual Keller self-map, including the hypotheses needed for dynamics at
-infinity. No eigenvaluation or properness conclusion is assumed.
+The independently reviewed iteration argument is in
+`research/keller-iteration-discrepancy-20260909.md`. For a hypothetical
+counterexample it gives μ≤λ_1, integer λ_1, and a zero-thinness eigenvaluation
+of divisorial or infinitely singular type; divisorial type requires μ=λ_1.
+Neither remaining type is excluded. Escaped boundary valuations remain
+on affine curve orbits with constant normal index, and eventual degree-one
+normalization transitions do not contradict the known curve data.
+A new Gaussian weighted-Poincaré candidate is undergoing a fast blocker
+screen; the proposed subquadratic estimate is not established.
 
 **JC2 remains OPEN; eight-worker paper research has resumed.** The source correction is pushed
 at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
