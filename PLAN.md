@@ -699,5 +699,31 @@ an assumed rank-one frame condition are not new JC2 producers.
 HC4's new `docs/nonsingular-dual-quadratic-inversion.md` proves inversion
 for every quadratic-dual potential with det G not identically zero, by
 producing a constant principal minor. The doubled JC2 potential has G=0
-and is outside that result. The singular-block producer is being pursued;
-there is still no unrestricted JC2 proof or original-dimensional counterexample.
+and is outside that result. The nonzero singular-block extension has also been proved, as recorded
+below. There is still no unrestricted JC2 proof or original-dimensional
+counterexample.
+
+## HC4 nonzero-block closure and the exact JC2 transfer obstruction — 9 September 2026
+
+HC4 main through `03e8038` now proves inversion for every potential
+quadratic along a fixed two-plane with quadratic matrix G not identically
+zero, including singular G. Its reusable Theorem A0 proves in all dimensions
+that a nonzero codimension-one principal Hessian minor depending only on
+the complementary variable is a unit, without any HC premise. The proof
+extracts a finite determinant certificate from a formal inverse; it does
+not assume formal termination. Full inversion still requires the verified
+HC3 input in the four-variable application.
+
+The reviewed
+`research/doubled-keller-affine-quadratic-polarization-obstruction-20260909.md`
+shows why this does not close JC2 automatically. For the explicit plane
+automorphisms (x+y^r,y+(x+y^r)^r), r>=4, the doubled potential's entire
+cubic-annihilator cone is its original dual plane. Every affine polarization
+with total dual degree at most two therefore still has G=0. A nonlinear
+source automorphism does not automatically preserve the Hessian-unit equation,
+as the exact control in the note demonstrates.
+
+The next JC2 transfer would need a genuinely different construction with
+verified polynomiality, constant Hessian determinant, and inverse transport.
+Neither generic deformation nor affine repolarization supplies it. The
+nonzero-block producer is complete; this separate transfer remains OPEN.
