@@ -85,8 +85,12 @@ ideal membership fails for every d>=3, and any power certificate for a
 specified coefficient requires exponent at least floor((d+1)/2). Astra-max
 is pursuing the surviving degree-dependent radical construction. The S9
 global incidence lemma is in Astra-low follow-through after the Sol-low
-screen found no admissible counterexample. Its new sufficient integrality
-lemma is under independent review; its extra hypothesis remains unproved. Their listed criteria and low-degree starters are not proofs of
+screen found no admissible counterexample. The independently reviewed result in
+`research/incidence-invariant-integrality-20260909.md` proves integrality
+when J(b,Q)=0 or J(a,P)=0, and polynomial descent in the primitive
+quadratic-in-z case. The source-line integrality argument is independent
+of degree. Neither invariant condition follows from the general hypotheses;
+the next producer must handle mixed retained and missing branches. Their listed criteria and low-degree starters are not proofs of
 the open producers. S10 overlaps the dynamical work already stopped at
 missing boundary regularity. No failed implication is reopened merely by
 its inclusion in the new screen.

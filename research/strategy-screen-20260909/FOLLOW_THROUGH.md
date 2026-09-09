@@ -64,7 +64,11 @@ A falsifier of GI need not be Keller and is not automatically a JC2 counterexamp
 
 ### Next concrete experiment
 
-Start beyond the now-proved autonomous and affine-in-z cases. Use at least quadratic dependence on z, keeping general coefficients in t rather than fixing a convenient leading monomial. Attempt to construct a non-Keller falsifier satisfying J|P_z and J|Q_z in the whole ring C[t,z], a primitive t, and unit coefficient ideal. Every candidate must pass these exact tests before it can challenge GI.
+The primitive quadratic-in-z case is now proved, with independent review,
+in `../incidence-invariant-integrality-20260909.md`. The same packet gives
+a degree-independent integrality mechanism when J(b,Q)=0 or J(a,P)=0.
+Neither condition is automatic. Work beyond these cases, keeping general
+coefficients rather than fixing a convenient leading monomial. Attempt to construct a non-Keller falsifier satisfying J|P_z and J|Q_z in the whole ring C[t,z], a primitive t, and unit coefficient ideal. Every candidate must pass these exact tests before it can challenge GI.
 
 In parallel with that constructive attack, seek a global identity connecting a divisor of the leading coefficient to a source prime where one inverse derivative must have a pole. The known witness P=z, Q=t^2 z+t illustrates the required cross-divisor link: the selected retained divisor is harmless, but a different source divisor is critical.
 
