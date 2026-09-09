@@ -20,6 +20,15 @@ must have a proved polynomial inverse and a transport argument back to the
 original pair. A finite calculation may test a proposed mechanism but cannot
 establish universal termination.
 
+New geometric input from our team: Chau (2004), Theorem 1, gives shared
+leading parametrizations `(A t^(md)+..., B t^(me)+...)` of all boundary
+images, where `deg P=Kd`, `deg Q=Ke`, `gcd(d,e)=1`. See the checked source
+and exact adapter in `paper-frontier-checkpoint.md`. It supplies simultaneous
+shear cancellation if `d=1` or `e=1`; it does not establish that divisibility.
+For both greater than one, the cancelling binomial is not a coordinate.
+Use this information if it contributes an actual step to your independent
+inversion mechanism.
+
 Do not duplicate boundary classifications, scalar budgets, Mordell-Weil
 caps, or the relative-module integration-by-parts calculation. The latter
 has already reached the exact unproved polynomial remainder described in

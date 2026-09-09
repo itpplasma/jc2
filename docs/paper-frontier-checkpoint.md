@@ -76,6 +76,69 @@ by `Q` does not define an action on `M`: if it did, the identity
 identities do not remove this obstruction. A separate team should seek
 nonlinear polynomial termination, rather than repeat the displayed sum.
 
+The completed commutative-algebra attempt sharpens this failure. Set
+`I=delta S` and `J={a in S : aS subset I}`, where `S=C[x,y]`. Both frame
+derivations preserve `I`. Leibniz shows they preserve the ideal `J`, and
+`partial_x=P_x nabla+Q_x delta`, `partial_y=P_y nabla+Q_y delta` then show
+that both ordinary partial derivatives preserve `J`. Differentiating a
+nonzero element of minimal degree proves `J=0` or `J=S`. Consequently,
+if `M!=0`, then
+
+    J=0,    {h in S : hI subset I}=C[P].
+
+For the second equality, `hI subset I` implies
+`(delta h)f=delta(hf)-h delta(f) in I` for every `f`, hence `delta h in J`.
+The converse follows from Leibniz. Thus finite algebra generation of `S`
+cannot simply be passed to this quotient by multiplication by source
+generators. This is an obstruction calculation, not a proof that `M=0`.
+
+## Shared boundary leading terms
+
+Chau's Theorem 1 supplies genuine compatibility beyond the scalar counts.
+After a generic linear change of source coordinates, write
+`deg P=deg_y P=Kd`, `deg Q=deg_y Q=Ke`, with `gcd(d,e)=1` and leading
+`y` coefficients `A,B`. Every nonproper-image component has a polynomial
+parametrization
+
+    (A t^(md)+lower terms, B t^(me)+lower terms).
+
+The same `A,B,d,e` work for all components; `m` can vary. These are the
+boundary images of the same finite normalization. The primary theorem and
+its proof were inspected. It corrects the earlier exploratory claim that
+no compatible leading coefficients were available.
+
+If `d=1`, the target shear `v -> v-(B/A^e)u^e` cancels the displayed leading
+term simultaneously on every component; the symmetric statement holds if
+`e=1`. Its inverse is the opposite shear. If both exceed one, the common
+binomial `B^d u^e-A^e v^d` still cancels, but is not a target coordinate:
+its gradient vanishes at the origin. Replacing a coordinate by this
+binomial therefore does not give a Keller-preserving reduction. A
+universally valid further descent remains unproved. The coefficient order
+here follows direct substitution into Theorem 1, not the reversed order
+printed in the paper's corollary.
+
+## Local monodromy retained by the quotient
+
+The completed braid producer identifies another precise limitation. With
+the project's UR and ZC inputs, the actual permutation representation of
+`pi_1(A2 minus D)` factors through the Orevkov quotient exactly when `B=0`.
+That quotient kills the commutator subgroups of local curve-complement
+groups at singular points.
+
+Indeed, if `b>0`, UR gives `e>1`. The connected local normal summand has
+`ell=e k+b` sheets. Its selected-branch meridian has nontrivial `e`-cycles
+and `b` fixed sheets. A transitive abelian permutation group has no
+nonidentity element fixing a sheet, so this local image is nonabelian.
+The target point must be singular in `D`: a smooth local divisor has cyclic
+complement group. Thus a local commutator survives in the actual action.
+Conversely, `B=0` and ZC make every boundary summand a smooth cyclic cover;
+retained summands are local isomorphisms. The full local image lies in a
+product of cyclic groups, so all local commutators act trivially.
+
+Consequently an abelian Orevkov quotient cannot replace the full monodromy
+in positive-correction cases. Its erased actions and their conjugates must
+be retained in any proof of the proposed global edge bound.
+
 ## Sources and work allocation
 
 - T. Shioda, *Some remarks on elliptic curves over function fields*,
@@ -96,6 +159,12 @@ nonlinear polynomial termination, rather than repeat the displayed sum.
   [DOI](https://doi.org/10.1090/S0002-9939-1993-1106179-7).
   Primary verification reported by the other team; controller access was
   blocked. The same-ring adapter above is a direct algebraic calculation.
+- Nguyen Van Chau, *Note on the Jacobian condition and the non-proper value
+  set*, Ann. Polon. Math. 84.3 (2004), 203–210, Theorem 1, pp.203–204,
+  proof pp.205–209.
+  [Primary PDF](https://www.impan.pl/shop/en/publication/transaction/download/product/85283).
+  Checked for the shared leading parametrizations; no degree-divisibility
+  theorem is supplied by that statement.
 
 The global team retains coupled geometry, full braid transport, and the
 current commutative-algebra producer. The other team receives

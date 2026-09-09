@@ -5,6 +5,11 @@
 **JC2 remains OPEN; production is active.** The source correction is pushed
 at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
 obstructions and checked literature. The rank route is reopened, not solved.
+Chau's checked Theorem 1 now supplies shared leading coefficients and slope
+on every boundary image. This repairs a missing input in the degree
+optimization attempt; the required further polynomial descent is still open.
+The completed algebra and braid escalations identify respectively the exact
+multiplier obstruction and failure of Orevkov factorization when `B>0`.
 
 The proposed Kaliman setup preserves the same normalization and removes
 `nu_P` after a target automorphism; all fibration invariants must be
