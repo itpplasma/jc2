@@ -2,6 +2,17 @@
 
 ## Resumed paper producers — 9 September 2026
 
+The nonlinear-moment finiteness bridge is now refuted in
+`research/finite-subring-zero-moments-20260909.md`, with independent review.
+On the complete surface X_(d+1,d), the finite free polynomial target ring
+C[z,w^d] has every coefficient moment zero although the functional is
+nonzero on the full normalization. The first target is an original source
+coordinate; changing generators can make both individually noncomposite.
+Thus finiteness and these moment identities do not force boundary exclusion.
+The active new producer tests discrepancy transport under iterates of the
+actual Keller self-map, including the hypotheses needed for dynamics at
+infinity. No eigenvaluation or properness conclusion is assumed.
+
 **JC2 remains OPEN; eight-worker paper research has resumed.** The source correction is pushed
 at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
 obstructions and checked literature. The rank route is reopened, not solved.
