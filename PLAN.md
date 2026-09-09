@@ -15,7 +15,25 @@ polynomial-descent failure, conormal geometry of the entire incidence family,
 and a distinct algebraic descent principle. A usable return must prove a
 broader theorem and derive its hypotheses from the actual Keller map; the
 known three-variable countercontrol requires a real plane-specific gate.
-No generalized vanishing theorem or JC2 adapter is yet proved.
+The actual defect-module adapter is now proved in
+`research/stafford-jc2-defect-module-20260909.md`, with independent Sol review:
+N=S/R is holonomic, has rank mu-1, and has acyclic total de Rham complex.
+A missing boundary branch contributes e*f to its conormal cycle, including
+its trivial monodromy character. A nonlinear boundary curve prevents the
+original-polarization fibre-only symbol hypothesis. A compatible polarization
+or a stronger support theorem remains unproved; no vanishing follows.
+
+The concurrent universal collision packet at `17a7f08` is in
+`research/stafford-generalization-20260909/DIAGONAL.md` and `ATTEMPT.md`.
+Independent Sol review passed for the arbitrary-ring splitting, universal
+inversion equivalence, nilpotent repair, coefficient-adic intersection, and
+Laurent scaling identity. The controller replay passed 92 exact assertions
+with SymPy 1.14.0. The universal unit certificate remains open. Its
+coefficient-adic blindness differs from source diagonal-adic blindness;
+neither formal completion detects the off-diagonal factor. Current workers
+seek a plane-specific certificate, a compatible support argument, or a global
+constraint on the off-diagonal correspondence. No generalized vanishing
+theorem or unrestricted JC2 proof is established.
 
 The new QIso–PIso input `3514eba` was pulled and screened. The independently
 reviewed control in `research/surface-affine-automorphism-prerequisite-20260909.md`
