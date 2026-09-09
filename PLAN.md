@@ -1,5 +1,63 @@
 # JC2 — sole live dashboard
 
+## Current research workflow — 10 September 2026
+
+User-approved execution policy; this supersedes older allocation and stopping
+notes, not mathematical proof statements. The target remains a complete
+unrestricted proof or a checked counterexample in the original dimension.
+HC4 currently receives the main sustained proof effort. Keep fresh independent
+Astra-max seed searches for JC2 and DC2, and one counterexample/construction
+lane, so the productive HC4 route does not become the only source of ideas.
+
+1. **Clean discovery.** Give Astra max the exact target, a short list of
+   established inputs, and at most three structurally different seeds. At
+   least one run starts without the accumulated failed-route narrative.
+   Ask for a concrete first lemma or construction, not a list of subjects.
+2. **Sustained solving.** Assign a surviving seed to a dedicated solver.
+   Permit several linked deductions and repairs before judging the route.
+   An unproved key lemma is an obligation, not evidence that the idea is false.
+   After the first derivation, compare against the existing obstruction record
+   to avoid rediscovering a known failed implication.
+3. **Exact pruning.** Sol low looks for a specific invalid inference or an
+   exact counterexample satisfying the proposed hypotheses. A weaker control
+   does not refute a stronger global claim. Astra low handles uncertain
+   objections and technical follow-through; escalate unresolved mathematical
+   issues to Astra max. Confidence, eloquence and majority votes are not proof.
+4. **Repair and generalize.** Preserve valid deductions after a failed bridge.
+   Change the object, category, coordinates or abstraction when that addresses
+   the obstruction. Once a calculation works, seek the broadest statement
+   with a proved adapter to the terminal target. Do not accumulate special
+   cases whose union has no exhaustion argument.
+5. **Review and integrate.** Freeze the base commit and candidate digest.
+   Independently check the mathematics and cited hypotheses. Use exact
+   computation as an oracle for identities or constructions, not as an
+   all-degree proof. One controller promotes results, updates this plan,
+   commits explicit paths and pushes ordinary fast-forwards. Workers return
+   scratch evidence and do not edit authoritative status.
+
+Use up to eight concurrent workers plus the controller when tasks are
+independent. Refresh paper, formal and shared-library repositories at
+integration checkpoints. Preserve unrelated changes. Paper proof remains
+primary; formalization and repository polish do not replace missing producers.
+No prompt or model setting guarantees a breakthrough, and completion requires
+the original theorem and its inverse identities, not a scoped result.
+
+**Provenance and evidence boundary.** OpenAI's *First Proof?*, Appendix A
+(pp.69–72, 20 February 2026), describes seed generation, dedicated solves,
+proof/reference verification and targeted revision:
+https://cdn.openai.com/pdf/26177a73-3b75-4828-8c91-e8f1cf27aaa0/oai_first_proof.pdf .
+Its accompanying report acknowledges human selection and an initially
+accepted attempt later judged incorrect:
+https://openai.com/index/first-proof-submissions/ .
+The Astra documentation recommends explicit delegation and clear persistence
+instructions: https://developers.openai.com/api/docs/guides/latest-model .
+Google's Co-Scientist reports separate generation, critique and evolution:
+https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/ .
+These are source-backed workflow examples, not controlled evidence that this
+allocation solves HC4/JC2/DC2. Clean-context trials, exact-pruning thresholds
+and the current HC4 priority are this project's chosen adaptations. All sources
+were opened on 10 September 2026 local time; no external prompt text is copied.
+
 ## Stafford-inspired generalization — 9 September 2026
 
 The user requested a broader setting modeled on the successful Stafford38
