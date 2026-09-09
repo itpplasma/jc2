@@ -2,7 +2,7 @@
 
 9 September 2026. Original plane input, complete author proof, independent review pending. This continues the same normalization used by ZC and SR, not a new auxiliary inverse problem. No historical priority is certified. The endpoint-chain and finite-cover/smoothness inputs are precisely those audited in zero-correction-cyclic-germs.md and simple-ramification-and-replicated-budget.md.
 
-The underlying cyclic-quotient/at-most-one-point description also appears in A. Borisov's *On the Stein factorization of resolutions of two-dimensional Keller maps*, Theorem 3.4 (author-hosted text: https://people.math.binghamton.edu/borisov/documents/papers/ampleramification.pdf). That structural precedent is explicitly credited; it is not presented as a new discovery here. The proof below reconstructs the precise PAIR needed for the character and index bound instead of importing the paper's other assertions about tangent covers or compactifications. The additional conclusions are the exact restriction n<e, the character q=-e modulo n, smoothness of the reduced curve through the quotient point, and the all-index sharpness family, at the author-proof level stated above. Historical novelty of these refinements has not been certified.
+The underlying cyclic-quotient/at-most-one-point description also appears in A. Borisov's *On the Stein factorization of resolutions of two-dimensional Keller maps*, Theorem 3.4 (author-hosted text: https://people.math.binghamton.edu/borisov/documents/papers/ampleramification.pdf). That structural precedent is explicitly credited; it is not presented as a new discovery here. The proof below reconstructs the precise PAIR needed for the character and index bound instead of importing the paper's other assertions about tangent covers or compactifications. The additional conclusions are the exact restriction n<e, the character q=-e modulo n, smoothness of the reduced curve through the quotient point, the extremal local branch and correction classification, and the all-index sharpness family, at the author-proof level stated above. Historical novelty of these refinements has not been certified.
 
 ## 1. A universal statement for ALL boundary indices
 
@@ -25,6 +25,12 @@ In particular index one or two components have no singular normalization points.
     { 1/n(1,(-e mod n)) : 2<=n<=e-1, gcd(n,e)=1 }.     (QS2)
 
 This is a universal necessary theorem, not an assumption on the singularities or a claim that any of the permitted types occurs for an original Keller map. The upper bound n<=e-1 is sharp for local finite normal covers, as demonstrated by a whole exact family in Section 4. The remaining global original-plane obstruction is not discarded.
+
+**Extremal correction theorem QSE.** At a singular point attaining n=e-1, the map from E to its image normalization is locally unramified: k=1. For some integer m>=2, the selected target branch has precisely one Puiseux pair (m,n*m-1), and
+
+    ell=n*m,       b=n*(m-1)-1 >= n-1=e-2.             (QS12)
+
+Thus n divides ell, b is -1 modulo n, and the original generic degree obeys mu>=2e-1. The case e=3 has an ordinary A1 surface quotient point, branch pair (m,2m-1), even local length 2m and odd correction 2m-3. The family in Section 4 realizes EVERY pair of integers n>=2, m>=2 as an exact finite normal local model, and m=2 attains the correction bound. None of those models has an original A2 Keller source. The branch multiplicity m is not the polynomial degree of F. The Puiseux assertion specifies the branch equisingularity type, not a claim of a unique analytic normal form for the entire finite map.
 
 ## 2. Recover the ACTUAL analytic pair before counting weights
 
@@ -72,9 +78,68 @@ Equations (QS5)-(QS6) prove (QS1)-(QS2). This coefficient argument is independen
 
 For e=3 only n=2 survives; for e=4 only n=3 survives after imposing coprimality. These examples illustrate the formula and do not replace it. The proof determines the analytic quotient pair but not the analytic finite map pi at its positive-correction point.
 
+### 3.1 A smooth selected image branch already gives the cyclic germ
+
+At ANY boundary point, consider its finite normal local summand pi_z and the one analytic image branch C of E through the target value. All ramification of this summand has image in C; this follows from boundary separation and trace-cokernel purity. If C is smooth, choose a small bidisc in which C is a coordinate axis. The connected complement of its full reduced preimage in the irreducible normal source germ is a finite etale cover of the punctured bidisc. Its fundamental group is cyclic, so its connected cover has one cyclic monodromy orbit of size ell. Uniqueness of the finite normal extension identifies the entire local map with (u,w)->(u^ell,w). In particular the source is smooth, its only preimage curve is E, k=1 and ell=e. No prior assumption that there were no extra retained preimage curves was needed: the covering is taken after deleting the FULL preimage, and uniqueness then excludes them.
+
+Together with ZC this proves, in every ramification index,
+
+    b=0  iff  the selected individual target branch is smooth.
+
+In particular a singular source point or a positive-correction point has an intrinsically singular selected branch, of multiplicity m>=2. Different smooth branches can still meet or be tangent at the same target point. This does not identify the entire multibranch germ with a smooth curve.
+
+### 3.2 At the extremal group order, a node calculation gives the exact cost
+
+Assume n=e-1>=2. Then q=n-1. In the lowest Jacobian coefficient calculation, r+s=e=n+1, n|r and s>=1 force r=n and s=1. Hence some target-coordinate linear combination has a nonzero uv quadratic coefficient.
+
+For n>=3 the ONLY invariant quadratic monomial for diag(zeta,zeta^(-1)) is uv. A generic linear combination of the two coordinate functions consequently has a nondegenerate quadratic part. For n=2 all quadratic forms are invariant, but their pencil still contains a nondegenerate form: otherwise every form in that linear pencil has rank at most one, which forces the two forms to be proportional squares and their Jacobian to be zero. One elementary verification is to write one nonzero rank-one form as u^2 and the other as A u^2+B uv+C v^2. The coefficient of the first parameter power in the determinant of the pencil forces C=0; the quadratic coefficient then forces B=0. This contradicts the nonzero degree-two Jacobian term u^2. Thus the asserted nondegenerate choice exists for every n>=2.
+
+Choose a target linear coordinate f with that property and also with generic vanishing order along C. These are nonempty open conditions on the same two-dimensional coefficient space. Its germ upstairs is a node: the nondegenerate quadratic part has two distinct tangent lines; the implicit-function/Weierstrass factorization gives two smooth transverse factors a,b and, after absorbing a unit, f=a*b in analytic source coordinates. Complete f to the two target coordinates (f,g). The upstairs map h is finite of generic degree n*ell. Its source is a smooth surface and its target is regular, so the same local finite-flatness argument used earlier gives
+
+    I_0(f,g)=n*ell.
+
+This is NOT an assumption that the quotient cover is flat over the singular intermediate surface. Finiteness, the product of GENERIC degrees, and flatness over the regular target are what give this intersection length.
+
+In the coordinates f=a*b, its Jacobian with g is b*g_b-a*g_a. Finiteness ensures g is not identically zero on either axis. Characteristic zero differentiation therefore gives
+
+    I_0(f,Jac(f,g))
+      = ord_a(a*g_a(a,0))+ord_b(b*g_b(0,b))
+      = ord_a g(a,0)+ord_b g(0,b)
+      = I_0(f,g)=n*ell.                                 (QS13)
+
+Intersection multiplicity is unchanged by analytic coordinates or multiplication by units. The actual Jacobian in (QS4) is u^n times a unit. Also the order of f on the smooth upstairs E' is n*k*m: the quotient E'->E has degree n, the tangent-normalization map has local degree k, and a generic linear target coordinate has order m on the selected branch. Consequently
+
+    I_0(f,Jac(f,g))=n*I_0(f,u)=n^2*k*m.                (QS14)
+
+Comparing (QS13)-(QS14) proves the intermediate equality ell=n*k*m and b=k*(n*m-n-1). Section 3.1 gives m>=2; hence b>=n-1. The next paragraph proves the stronger assertion k=1 and the branch type in (QS12). The exact original boundary budget has mu-1>=e*f_E+b>=e+b, so mu>=2e-1. More generally it retains the sharper inequality mu-1>=e*f_E+k*(n*m-n-1) with the ACTUAL residue degree f_E. No unspecified singularity classification or Milnor-number formula is needed for this node intersection calculation.
+
+### 3.3 Resonance excludes the first tangent order and determines the branch pair
+
+The node coordinates in Section 3.2 can be chosen equivariantly. Its two smooth branches are preserved by the cyclic group because their distinct tangent lines are preserved. Average a defining function a for the branch with tangent u=0 into the character zeta, and set b=f/a after absorbing the invariant unit. Then a,b are analytic coordinates and the action is (a,b)->(zeta*a,zeta^(-1)*b), with f=a*b.
+
+The smooth curve E' is tangent to the a=0 branch and is a graph a=H(b), with ord H=l>=2. For n>=3 this follows from the uv quadratic part. For n=2, write the quadratic parts as A u^2+B uv+C v^2 and D u^2+E uv+F v^2. Their Jacobian is a nonzero multiple of u^2. Its v^2 and uv coefficients give B*F=C*E and A*F=C*D. If (C,F) were nonzero, these equations would make the forms proportional, contradicting the u^2 coefficient. Thus both quadratic forms have the common tangent factor u, proving the asserted tangency. The function H is not identically zero because f was chosen with nonconstant restriction to the image branch.
+
+Equivariance gives H(zeta^(-1)*b)=zeta*H(b). Therefore l+1 is a positive multiple n*t of n. Put H(b)=c*b^l+terms of higher order, c!=0. In these coordinates
+
+    b*g_b-a*g_a=(a-H(b))^n A(a,b),   A(0,0)!=0.          (QS15)
+
+Assign weights l to a and 1 to b. The lowest weighted part on the right is A(0,0)*(a-c*b^l)^n. The operator on the left kills every diagonal monomial a^j*b^j. If t=1, so l=n-1, the lowest right-hand part contains the NONZERO diagonal term a^(n-1)*b^(n-1). No higher-weight term can cancel it. This is impossible. Hence t>=2 and l=n*t-1.
+
+Subtract the convergent diagonal series sum_j g_(j,j)*(a*b)^j from g by a target change g->g-G(f); this leaves the Jacobian unchanged. Its remaining first weighted part is now uniquely determined by (QS15). The monomial a^j*b^(l*(n-j)) has Euler eigenvalue l*n-(l+1)*j. None is zero because t>=2. On E', substituting a=c*b^l therefore gives a nonzero coefficient at order n*l. Nonvanishing can be checked without a sign assumption: the sum is a nonzero scalar multiple of
+
+    sum_(j=0)^n (-1)^j binom(n,j)/(z+j)
+       = n!/[z*(z+1)*...*(z+n)],
+    z=-n+1/t,
+
+whose denominator factors are all nonzero. All higher-weight terms have strictly higher order on E'. Thus the two target coordinates restricted to E' have exact orders
+
+    l+1=n*t,              n*l=n*(n*t-1).              (QS16)
+
+Their gcd is n. The group action on E' already makes its map factor through b^n, so its tangent-normalization degree upstairs is exactly n; downstairs it is k=1. In that downstairs parameter the two orders are t and n*t-1, which are coprime. The selected branch has one Puiseux pair (t,n*t-1), with multiplicity m=t. Together with Section 3.2 this proves all of QSE. No bounded-jet termination or polynomial inverse is extracted from these convergent local coordinate changes.
+
 ## 4. Exact sharpness family; why these are NOT plane Keller maps
 
-For every n>=2, let mu_n act on C^2_(u,v) by (u,v)->(zeta*u,zeta^(-1)*v). Its invariant normal surface is
+For every n>=2 and m>=2, put l=n*m-1. Let mu_n act on C^2_(u,v) by (u,v)->(zeta*u,zeta^(-1)*v). Its invariant normal surface is
 
     X_n=Spec C[A,B,C]/(AB-C^n),
     A=u^n, B=v^n, C=u*v.
@@ -82,48 +147,47 @@ For every n>=2, let mu_n act on C^2_(u,v) by (u,v)->(zeta*u,zeta^(-1)*v). Its in
 The surface has the isolated cyclic quotient singularity 1/n(1,n-1) at its origin. Define invariant polynomials
 
     s=u*v,
-    r=sum_(j=0)^n [binom(n,j)/(2j-2n+1)]
-                     u^j v^((2n-1)(n-j)).              (QS7)
+    r=sum_(j=0)^n [binom(n,j)/(m*j-l)]
+                     u^j v^(l*(n-j)).                 (QS7)
 
-All denominators are nonzero odd integers. Each monomial has character exponent n(2j-2n+1), so the formula descends to an actual map pi_n:X_n -> A^2_(r,s).
+All denominators m*(j-n)+1 are nonzero. Each monomial has character exponent n*(m*j-l), so the formula descends to an actual map pi_(n,m):X_n -> A^2_(r,s).
 
 The Jacobian on the smooth uniformizing plane is exact:
 
-    det D(r,s)=u r_u-v r_v=n(u+v^(2n-1))^n.             (QS8)
+    det D(r,s)=u*r_u-v*r_v=n*(u+v^l)^n.                (QS8)
 
-This follows term by term: the Euler operator multiplies the j-th monomial by n(2j-2n+1), cancelling its denominator. Thus the sole reduced ramification curve downstairs is the image E_n of u+v^(2n-1)=0, with generic index e=n+1. That curve is a smooth A^1 with parameter B=v^n:
+This follows term by term: the Euler operator multiplies the j-th monomial by n*(m*j-l), cancelling its denominator. Thus the sole reduced ramification curve downstairs is the image E_(n,m) of u+v^l=0, with generic index e=n+1. That curve is a smooth A^1 with parameter B=v^n:
 
-    A=(-1)^n B^(2n-1),       C=-B^2.
+    A=(-1)^n B^l,              C=-B^m.
 
-Write d_j=binom(n,j)/(2j-2n+1). Then (QS7) in the invariant ring reads
+Write d_j=binom(n,j)/(m*j-l). In the invariant ring (QS7) reads
 
-    r=A+sum_(j=0)^(n-1) d_j C^j B^(2n-1-2j),   s=C.
+    r=A+sum_(j=0)^(n-1) d_j C^j B^(l-m*j),     s=C.
 
-Eliminate A from AB=C^n to obtain the EXACT monic equation
+All exponents are nonnegative. Eliminating A from AB=C^n gives the EXACT monic equation
 
-    G_n(B)=(2n-1)r B
-       -sum_(j=0)^(n-1) (2n-1)d_j s^j B^(2n-2j)
-       -(2n-1)s^n=0.                                   (QS9)
+    G_(n,m)(B)=l*r*B
+       -sum_(j=0)^(n-1) l*d_j*s^j*B^(l+1-m*j)
+       -l*s^n=0.                                      (QS9)
 
-Its leading coefficient is one, since d_0=-1/(2n-1). Eliminating A and C in both directions identifies the full coordinate ring of X_n with C[r,s,B]/(G_n). Thus pi_n is finite flat and globally free of degree 2n, not just a generic or local finite order. Its domain is the stated normal surface, so it is also the full normalization in its function field.
+Its leading coefficient is one, since d_0=-1/l, and its degree in B is l+1=n*m. Eliminating A and C in both directions identifies the full coordinate ring of X_n with C[r,s,B]/(G_(n,m)). Thus pi_(n,m) is finite flat and globally free of degree n*m, not just a generic or local finite order. The domain is normal, so it is also the full normalization in its function field.
 
-On E_n the target coordinates are
+On E_(n,m) the target coordinates are
 
-    (r,s)=(kappa_n B^(2n-1),-B^2),
-    kappa_n=(-1)^n 4^n/binom(2n,n) != 0.                (QS10)
+    (r,s)=(kappa_(n,m)*B^l,-B^m),
+    kappa_(n,m)=(-1)^n m^n*n! / product_(i=1)^n (m*i-1) !=0. (QS10)
 
-To check the constant, use the elementary partial-fraction identity
-sum_j (-1)^j binom(n,j)/(z+j)=n!/[z(z+1)...(z+n)] at z=1/2-n and divide by two. This gives the sum of the coefficients in (QS7) after u=-v^(2n-1). Hence the target branch is the cusp with Puiseux pair (2,2n-1); its tangent-normalization degree downstairs is one. At r=s=0 equation (QS9) becomes B^(2n)=0, so
+The same elementary partial-fraction identity used in Section 3.3 gives the coefficient after u=-v^l. In particular m=2 gives kappa=(-1)^n*4^n/binom(2n,n), recovering the initially published family. Since gcd(m,n*m-1)=1, the target branch has precisely the Puiseux pair (m,n*m-1) and tangent-normalization degree one downstairs. At r=s=0 equation (QS9) is B^(n*m)=0, so
 
-    ell=2n,    e=n+1,    k=1,    b=n-1.                 (QS11)
+    ell=n*m,   e=n+1,   k=1,   b=n*(m-1)-1.            (QS11)
 
-The local uniformizing group order is n=e-1, attaining the upper bound for EVERY n>=2. These are genuine finite normal covers with positive corrections; no numerical or formal approximation is used.
+The local group order n=e-1 attains QS for every n. Every branch multiplicity allowed by QSE occurs in this family, and m=2 attains b=n-1. These are genuine finite normal covers; no numerical or formal approximation is used.
 
-They are NOT original plane Keller counterexamples. The invariant polynomial (u+v^(2n-1))^n has reduced zero set exactly E_n. It is a nonconstant unit on the unramified open X_n minus E_n. Were a dense open A^2 contained in that unramified locus, its restriction would be a unit in C[x,y], hence constant, and density would make it constant on X_n, a contradiction. Thus there is no such original affine-plane source. In addition pi_n has a totally concentrated fiber of length 2n, forbidden by the proved NT theorem for an original plane Keller map. The first failed source premise is explicit, not hidden in a localization.
+They are NOT original plane Keller counterexamples. The invariant polynomial (u+v^l)^n has reduced zero set exactly E_(n,m). It is a nonconstant unit on the unramified open X_n minus E_(n,m). A dense open A^2 in that locus would make this function a unit in C[x,y], hence constant; density would make it constant on X_n, a contradiction. There is no such original affine-plane source. Also pi_(n,m) has a totally concentrated fiber of length n*m, forbidden by NT for an original plane Keller map. The failed source premise is explicit, not hidden in a localization.
 
 ## 5. Remaining implication and dimension boundary
 
-QS replaces arbitrary unknown normalization singularities by the finite list (QS2) at each fixed ramification index, proves the boundary itself smooth in all indices, and limits singular surface points to at most one per component. SR additionally excludes that point when e<=2 and determines all index-two tangential and intrinsic-cusp data. Neither theorem eliminates positive-correction germs in higher index: (QS7)-(QS11) show that the local bounds are sharp.
+QS replaces arbitrary unknown normalization singularities by the finite list (QS2) at each fixed ramification index, proves the boundary itself smooth in all indices, and limits singular surface points to at most one per component. SR additionally excludes that point when e<=2 and determines all index-two tangential and intrinsic-cusp data. Neither theorem eliminates positive-correction germs in higher index. QSE additionally charges at least e-2 correction units at each extremal quotient point n=e-1; (QS7)-(QS11) attain both local bounds. The exact correction is supported precisely at singular INDIVIDUAL image branches, not at every multibranch collision.
 
 The remaining producer must couple these allowed local finite algebras to the GLOBAL original A^2 open, the torsion-free global boundary divisor class group, all target identifications, and the finite-normalization multiplication. The sharp local models have torsion boundary phenomena and a nonconstant unramified-locus unit; they cannot be promoted into counterexamples by calling that locus A^2. Conversely local cyclicity does not force global torsion in Cl(X). No same-map protected support descent is proved.
 
