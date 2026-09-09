@@ -73,6 +73,20 @@ The next producer must use the original-source polynomial family and its
 coupled companion, rather than the two standalone curve properties.
 The tangent-field and finite-jet obstructions remain valid in
 `docs/exact-plane-curve-obstruction.md`.
+The full-family infinity calculation in
+`research/family-liouville-infinity-20260909.md` retains every horizontal
+boundary divisor of the actual P-fibration, its residue degree f_D and
+volume-form order k_D. It proves k_D != -1 and the exact identity
+mu = sum f_D max(-k_D-1,0), hence mu <= 2 deg(P)-r_infty.
+This remains degree-dependent and does not force mu=1 or genus zero.
+The complete author proof is frozen at SHA-256
+`54bca3c60a569753d169d547168419a01584dcfca552c8dd6ebdda93c858c711`;
+its independent frozen-input check passed, including regular-Q components;
+see `research/family-liouville-infinity-audit-20260909.md`.
+No novelty claim is made:
+[Makar-Limanov, arXiv:2106.06869v1](https://arxiv.org/pdf/2106.06869v1),
+printed p.10, states a stronger estimate in reduced Newton coordinates.
+That source was opened for comparison; its separate proof is not an input.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
 The source-line producer now has an explicit global polynomial potential
