@@ -41,6 +41,13 @@ not transfer through that deformation. Other compatible deformations remain
 open. The Gaussian operator-domain repair stopped at unremoved boundary
 flux; the estimate remains unproved. The bounded Euler-field construction
 pass also ended without a proof or counterexample to its uniqueness claim.
+The independently reviewed certificate in
+`research/cubic-control-iterate-plane-20260909.md` proves that the second
+iterate of the actual three-variable control is birational on the chosen
+collision plane; its third iterate there has degree at most three. All nine
+ambient sheets are retained at the test value, so the restriction-degree
+argument does not assume properness. This excludes only that plane and
+those two iterates as a way around the known degree-two/three obstruction.
 Fresh Astra-max discovery continues with these failed mechanisms retained.
 
 **JC2 remains OPEN; eight-worker paper research has resumed.** The source correction is pushed
