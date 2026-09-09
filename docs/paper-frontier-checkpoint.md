@@ -18,7 +18,7 @@ of reducible fibers. A lower bound on `nu_P` closes this identity only if it
 exceeds `N+n_inf-1`, or combines with an independent restriction on `r_P`.
 An unspecified bound independent of `N` is not enough.
 
-Kaliman's target-automorphism reduction is the proposed common setup:
+Kaliman's target-automorphism reduction supplies the common setup:
 `(P',Q')=alpha(P,Q)` with every `P'` fiber irreducible. The algebraic adapter
 is immediate: `C[P',Q']=C[P,Q]`, so the finite normalization algebra, original
 open plane, `N`, and `mu` remain the same. Provided the final coordinate is
@@ -26,13 +26,13 @@ nonconstant on every boundary image, the generic-fiber identity becomes
 
     r_P' = N + n_inf' - 1.
 
-Genus, infinity points, and projection degrees must be recomputed. In
-particular, genus zero would close the existing argument. The other team
-reports checking Kaliman's original theorem and final generic choice; this
-controller's AMS primary-PDF fetch returned HTTP 403. That source check is
-not claimed as independently reproduced here. Friedland's primary paper
-also records the reduction's role. This checkpoint does not promote a new
-unconditional rationality statement.
+Genus, infinity points, and projection degrees must be recomputed. The
+published Kaliman scan has now been checked at pp.45,48–50 using the mirror
+provided by the inversion team. The finite-exception choice accommodates
+nonverticality on every boundary image. `irreducible-fiber-genus.md` gives
+the adapter and a direct unit-group proof of the historical genus-one
+exclusion. Genus zero closes the existing argument; the reduced case still
+open has genus at least two. No unconditional rationality is established.
 
 ## Global sheet connectivity
 
@@ -177,8 +177,10 @@ The remaining question is global boundary exclusion, not exactness.
   Checked full braid words and the explicitly nonalgebraic scope above.
 - S. Kaliman, *On the Jacobian conjecture*, Proc. AMS 117 (1993), 45–51,
   [DOI](https://doi.org/10.1090/S0002-9939-1993-1106179-7).
-  Primary verification reported by the other team; controller access was
-  blocked. The same-ring adapter above is a direct algebraic calculation.
+  The controller subsequently checked the
+  [published-paper mirror](https://scispace.com/pdf/on-the-jacobian-conjecture-2ke8cndajk.pdf),
+  pp.45,48–50. See `irreducible-fiber-genus.md` for the completed adapter
+  and Friedland's 1999 provenance for the genus exclusion.
 - Nguyen Van Chau, *Note on the Jacobian condition and the non-proper value
   set*, Ann. Polon. Math. 84.3 (2004), 203–210, Theorem 1, pp.203–204,
   proof pp.205–209.

@@ -20,17 +20,26 @@ on the collision space: `docs/exact-chord-potential.md`. Its exactness gap
 is closed by direct calculation. Boundary regularity remains open; unequal
 positive endpoint pole orders force a pole in that potential.
 
-The proposed Kaliman setup preserves the same normalization and removes
+Kaliman's checked setup preserves the same normalization and removes
 `nu_P` after a target automorphism; all fibration invariants must be
-recomputed. Its primary verification was reported by the other team; this
-controller's AMS access was blocked. A reducible-fiber lower bound alone
+recomputed. `docs/irreducible-fiber-genus.md` proves the nonvertical adapter
+and rederives the historical genus-one exclusion using the unit group and
+the exact differential `dQ`. The remaining reduced case has genus at least
+two. A reducible-fiber lower bound alone
 must exceed `N+n_inf-1` to close the old identity. Current producers attack
 global sheet connectivity, actual source-line geometry, and polynomial
 integration. Failed producer packets have reached Astra-medium escalation.
 
-The user confirmed that an independent team owns nonlinear polynomial inversion, following
-`docs/parallel-inversion-assignment.md`. The global team owns dashboard
-integration. The concluded waves below are historical snapshots.
+The independent inversion packet is merged at `c4c62ac`; its branch was
+removed after the push was verified. All 634 exact regression assertions
+passed with SymPy 1.14.0. See `research/nonlinear-inversion-20260909/HANDOFF.md`.
+It constructs polynomial first-jet cancellation, but higher jet order does
+not imply decreasing polynomial degree. Its all-coefficient critical-length
+theorem also excludes lower-weight repairs of the cancelling binomial.
+The next inversion producer must justify factor selection and termination
+or a source/mixed reduction. No unrestricted inverse is supplied.
+The global team owns dashboard integration. The concluded waves below are
+historical snapshots.
 
 ## Generic-fiber wave — 2026-09-09 (concluded at the user's request)
 
