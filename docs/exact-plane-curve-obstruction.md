@@ -80,7 +80,69 @@ rationality. Any use of exact plane curves must retain additional information
 such as the generic-fiber unit group or the simultaneous polynomial
 companion on the original source plane.
 
-## Provenance
+## Relative primitives reconstruct a polynomial companion
+
+Let `P` be any nonconstant polynomial in `S=C[x,y]`, put `k=C(P)`, and
+let `B=(C[P] minus {0})^(-1)S`. Suppose `B*=k*`. Then
+
+    y dx is exact in Omega^1_(B/k)
+      if and only if
+    there is Q in S with Jac(P,Q)=1.
+
+No submersion hypothesis is needed for this equivalence. In particular,
+the forward implication includes removal of denominators from a genuinely
+localized primitive.
+
+First, `B*=k*` is equivalent to irreducibility of every polynomial `P-c`.
+If these polynomials are irreducible, unique factorization proves the unit
+statement. Conversely, every irreducible factor `f` of `P-c` is a unit in
+`B`, and hence lies in `k intersect S=C[P]`. To check that intersection,
+write a member as `a(P)/b(P)` with coprime `a,b`; their Bezout identity
+makes `b(P)` a unit of `S`, so `b` is constant. The quotient `(P-c)/f`
+also lies in the intersection. Factorization in `C[P]` now forces `f` to
+be a scalar multiple of `P-c`. This excludes nonreduced fiber polynomials
+as well as reducible ones.
+
+Assume a relative primitive `R` belongs to `B`. The exact sequence of
+differentials identifies `Omega^1_(B/k)` with
+`(B dx direct-sum B dy)/(B dP)`. There is therefore `H` in `B` such that
+
+    dR-y dx=H dP.
+
+Taking the absolute exterior derivative gives `Jac(P,H)=-1`. Write
+`-H=A/s(P)` with `A` polynomial and `s` a nonzero polynomial in one
+variable. Then `Jac(P,A)=s(P)`.
+
+For a root `c` of `s`, the derivation `D=Jac(P,-)` induces a nonzero
+derivation on the fraction field of the integral curve `P=c`. Indeed,
+the irreducible polynomial `P-c` cannot divide both partial derivatives
+of `P`, whose nonzero members have smaller degree. The constants of this
+derivation are exactly `C`: a nonconstant element in its kernel would
+make the curve's function field a finite separable extension of a field
+on which the derivation is zero, forcing the whole derivation to vanish.
+
+Since `D(A)` vanishes modulo `P-c`, the residue of `A` is a constant
+`a_c`. Thus `A-a_c=(P-c)A_1` with `A_1` polynomial, and
+
+    D(A_1)=s(P)/(P-c).
+
+Repeating for every factor, including multiplicities, produces a polynomial
+`A_final` with `D(A_final)=lambda` for some nonzero constant `lambda`.
+Then `Q=A_final/lambda` is the required polynomial companion. This argument
+also works when an intermediate integral fiber is singular.
+
+Conversely, `Jac(P,Q)=1` makes the polynomial form `y dx-Q dP` closed.
+Polynomial integration gives its polynomial primitive; reduction modulo
+`dP` proves relative exactness.
+
+Consequently, on actual generic fibers the constant-unit exactness
+conditions already recover a Keller pair with irreducible fibers.
+Proving rationality from them still requires the missing global argument;
+the reformulation has not weakened that requirement. A theorem for curves
+over `C` alone would also need care over `C(P)`: constant units over the
+ground field need not remain constant after algebraic extension.
+
+## Derivation record
 
 The Luna worker constructed the genus-one example with `f=X^3-X` and
 `B=z+1/f'`. The controller extended the same calculation to every `g>=1`
@@ -88,3 +150,7 @@ and supplied the ambient polynomial representative. All formulas and their
 verification are derived here. No external proof prose or code is imported,
 and no historical novelty is claimed. The genus calculation uses only
 Riemann-Hurwitz for the displayed double cover.
+The Astra-low worker and controller derived the reverse reduction using
+the differential sequence, unique factorization and separability, with
+the complete denominator argument written above. It is an author proof,
+not independent certification or a proof of JC2.
