@@ -154,6 +154,13 @@ be retained in any proof of the proposed global edge bound.
 
 ## Sources and work allocation
 
+The source-line calculation in `exact-chord-potential.md` constructs a
+global regular potential on the actual collision space. This withdraws the
+scratch attempt's alleged primitive and residue obstructions. At an
+escaping endpoint with unequal positive coordinate pole orders, the same
+potential necessarily has a pole on the finite endpoint normalization.
+The remaining question is global boundary exclusion, not exactness.
+
 - T. Shioda, *Some remarks on elliptic curves over function fields*,
   Astérisque 209 (1992), 99–114, equation (3.3) and remark, pp.109–110.
   [Primary PDF](https://numdam.org/item/AST_1992__209__99_0.pdf).

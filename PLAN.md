@@ -15,6 +15,10 @@ to bound that explicit minimum from the actual normalization, rather than
 continue searching for a better target coordinate.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
+The source-line producer now has an explicit global polynomial potential
+on the collision space: `docs/exact-chord-potential.md`. Its exactness gap
+is closed by direct calculation. Boundary regularity remains open; unequal
+positive endpoint pole orders force a pole in that potential.
 
 The proposed Kaliman setup preserves the same normalization and removes
 `nu_P` after a target automorphism; all fibration invariants must be
@@ -24,7 +28,7 @@ must exceed `N+n_inf-1` to close the old identity. Current producers attack
 global sheet connectivity, actual source-line geometry, and polynomial
 integration. Failed producer packets have reached Astra-medium escalation.
 
-An independent team should own nonlinear polynomial inversion, following
+The user confirmed that an independent team owns nonlinear polynomial inversion, following
 `docs/parallel-inversion-assignment.md`. The global team owns dashboard
 integration. The concluded waves below are historical snapshots.
 
