@@ -2,7 +2,7 @@
 
 ## Resumed paper producers — 9 September 2026
 
-**JC2 remains OPEN; research stopped at the user's request.** The source correction is pushed
+**JC2 remains OPEN; eight-worker paper research has resumed.** The source correction is pushed
 at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
 obstructions and checked literature. The rank route is reopened, not solved.
 Chau's checked Theorem 1 now supplies shared leading coefficients and slope
@@ -17,12 +17,20 @@ The recovered argument in `docs/source-degree-ratio.md` also preserves
 the coprime nondividing ratio under every source automorphism. Mixed
 source/target degree minimization reduces to minimizing the common source
 scale; no contradiction at that minimum was obtained.
-The stopped ruling argument and its precise Wright source comparison are
-preserved in `research/stopped-global-ruling-20260909.md`; its proposed
-full-normalization ruling remains unverified. The focused exact-curve source
+The full-normalization ruling construction is now proved at author level
+in `docs/full-normalization-ruling.md`: a generic linear source projection
+extends to `tau:X->P1` on the same full normalization, with `tau^-1(A1)=U`.
+It retains all boundary components and singular points. Infinity-fiber
+multiplicities are source pole orders, not target residue degrees. The
+remaining producer must use the finite target map to exclude this ruling;
+the construction alone does not give degree one.
+The earlier stopped argument and its Wright source comparison remain in
+`research/stopped-global-ruling-20260909.md`. The focused exact-curve source
 search is in `research/exact-curve-sources-20260909.md` and supplies no missing
-genus theorem. All workers returned handoffs and stopped. No final inverse
-or Keller counterexample was obtained.
+genus theorem. The previous workers returned handoffs before stopping; the
+new wave has eight independent assignments, including the Keller-specific
+Gauss-Manin exponent test requested by the user. No final inverse or Keller
+counterexample has been obtained.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
 The source-line producer now has an explicit global polynomial potential
