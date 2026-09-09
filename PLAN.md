@@ -53,7 +53,14 @@ no extension of composition across missing endpoints.
 The reviewed `research/stafford-jc2-compatible-polarization-obstruction-20260909.md`
 excludes the linear Stafford repair preserving the known Koszul operator
 plane: the full momentum fiber remains in Bernstein characteristic support.
-Changes outside that stabilizer need new twisted acyclicity. The quadratic-twist calculation remains under review.
+Changes outside that stabilizer need new twisted acyclicity. The independently reviewed
+`research/stafford-jc2-quadratic-twist-obstruction-20260909.md` proves that
+nonsingular mixed quadratic twists have top defect cohomology of dimension
+at least mu-1 over C(hbar). The finite critical scheme gives the bound via
+the hbar-Koszul exact sequence; no tameness or finite generation over the
+parameter ring is assumed. Thus this family outside the stabilizer also
+fails the required acyclicity. Exceptional mixed complexes or a different
+support theorem would require a new argument.
 
 The reviewed `research/symplectic-finite-groupoid-control-20260909.md` supplies
 an explicit nontrivial closed symplectic finite-class relation on the source
