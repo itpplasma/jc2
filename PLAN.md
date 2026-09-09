@@ -2,6 +2,16 @@
 
 ## Resumed paper producers — 9 September 2026
 
+The completed Lie-algebra candidate is resolved as an exact reconstruction,
+not an inverse construction: `research/keller-sl2-reencoding-20260909.md`
+proves that divergence-free sl₂ fields with generic rank two, no rank-drop
+divisor, and a common fixed point reconstruct a polynomial Keller pair.
+The UFD argument passed independent review. Local finiteness remains
+unproved; the strong hypotheses do not add an independent restriction to
+JC2. The Regeta comparison records the related existing algebraicity
+criteria. New candidates use Astra-max discovery followed by fast Sol-low
+screening, Astra-low checks for uncertainty, and deeper work on survivors.
+
 The nonlinear-moment finiteness bridge is now refuted in
 `research/finite-subring-zero-moments-20260909.md`, with independent review.
 On the complete surface X_(d+1,d), the finite free polynomial target ring
