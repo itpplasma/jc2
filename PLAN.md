@@ -2,6 +2,11 @@
 
 ## Active direct attack — 2026-09-09
 
+**Session concluded at the user's request.** All workers are stopped. JC2
+remains OPEN; no unrestricted polynomial inverse or counterexample was
+obtained. The instructions below describe the authorized research scope and
+the next gaps, not work continuing unattended.
+
 The user has authorized execution and regular pushes. Concentrate the three
 available worker slots on complete original JC2: same-map global boundary
 exclusion, vanishing of the finite-normalization defect, and inversion of the
@@ -24,12 +29,15 @@ Push coherent mathematical changes with explicit paths and preserve concurrent
 work; do not turn routine failed attempts into separate status commits.
 
 The first production wave has not supplied the unrestricted inverse.
-`docs/paper-producer-obstructions.md` records two complete author arguments
+`docs/paper-producer-obstructions.md` records complete author arguments
 that change the next producer: full Jacobian span rules out every constant
 linear canonical graph polarization, and an explicit smooth affine
 completion of the original plane has positive, globally exact canonical
 boundary. The finite Keller morphism remains essential. Current production
-therefore targets nonlinear inverse termination, the actual finite-algebra
+also identifies the primitive-presentation conductor exactly as
+`f'(h) A^vee = (R[h]:A)`: ramification forces presentation collisions on the
+retained affine plane, defeating the proposed scalar winding shortcut.
+The next production targets are nonlinear inverse termination, the actual finite-algebra
 boundary obstruction, and a universal constraint on image self-identifications.
 No intermediate review or formalization round is active.
 
