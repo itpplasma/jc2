@@ -641,3 +641,13 @@ or proof promotion. See the [cross-repository infrastructure note](https://githu
 The universal boundary-exclusion producer remains OPEN; Phase I/II and
 Palomar submission remain not started. Seven Luna workers inspected distinct
 frontier/infrastructure scopes; this is not independent mathematical review.
+
+## Broader surface proposal screened — 9 September 2026
+
+The incoming A1 FSR statement in
+`research/bigger-picture-screen-20260909/SURVIVORS.md` is refuted by the
+Kulikov surface. Independent Sol review and controller primary-source
+inspection verify its exact hypotheses. The conditional Galois adapter is
+retained; A1's proposed hypothesis-to-inertia step is not a viable producer.
+A2's global Hamiltonian presentation is being tested separately. No JC2
+claim follows from this external surface counterexample.

@@ -7,7 +7,7 @@ The canonical PLAN.md and other workers' allocations are not overwritten.
 
 ## A1. Factorial simply-connected surface rigidity (FSR)
 
-### Proposed general statement -- OPEN
+### Proposed general statement -- REFUTED
 
 Let X,Y be smooth connected rational affine COMPLEX SURFACES, with only
 constant units, trivial divisor class groups, and trivial topological
@@ -25,6 +25,24 @@ algebraic two-form omega_Y. Similarly choose omega_X. Etaleness and the unit
 hypothesis imply f*omega_Y=c omega_X, c in C*. Thus volume preservation is
 already present without assuming a polynomial coordinate pair. Exactness of
 these forms is NOT asserted for all surfaces in this larger class.
+
+### Exact counterexample to FSR — 9 September 2026
+
+Independent Sol screening and controller source inspection identify the
+Kulikov surface as a counterexample to the statement above. Adjamagbo,
+[arXiv:1210.5281v1](https://arxiv.org/pdf/1210.5281), Theorem 1 on printed
+page 4 and the preceding construction, supplies a smooth rational affine
+factorial simply-connected surface S with only constant units and an
+unramified map S -> A2 of degree three. Between smooth complex surfaces
+this map is etale. Factoriality gives Cl(S)=0; the target plane satisfies
+the same hypotheses. Degree three excludes an isomorphism. Thus FSR is
+false as stated. No acyclicity or contractibility of S is assumed or inferred.
+This is not a JC2 counterexample: S is not the source plane.
+
+The conditional Galois/inertia adapter below is preserved. Its hypotheses
+cannot be deduced from FSR's listed assumptions. The former A1 pilot is
+retired; adding a new premise would define a different conjecture requiring
+its own justification and source check.
 
 ### Completed adapter: divisor visibility plus uniform inertia
 
@@ -85,7 +103,7 @@ The literature also says that a Z-homology plane of NEGATIVE logarithmic
 Kodaira dimension is A2 [DP, Introduction]. Accordingly, proposing only a
 self-map theorem in that smaller class would not truly enlarge the hard case.
 FSR does not impose negative logarithmic Kodaira dimension or restrict to
-endomorphisms. It remains a conjectural enlargement, not a proved improvement.
+endomorphisms. Those choices do not exclude the Kulikov counterexample above.
 
 A transposition in S3 fixes one sheet and exchanges two others. Hence the
 visibility lemma plus transitivity of monodromy does not imply semiregularity.
@@ -309,7 +327,7 @@ alpha,beta is invoked without proof. Do not launch unmarked cubic case tables.
 
 ## Proposed pilot order; not an overwrite of PLAN.md
 
-First A1 (45%): integral class/torsor obstruction to mixed inertia.
+A1 (retired): Kulikov refutes the stated surface-rigidity hypotheses.
 Second A2 (35%): test global Hamiltonian presentations of the known groupoid.
 Third A3 (20%): intrinsic co-rank-two marked cubic invariant and inverse rewrites.
 These are allocation suggestions, not success probabilities. No independent
