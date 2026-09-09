@@ -89,3 +89,66 @@ no impossibility of the desired Keller-specific bound. Exact source and
 scope are recorded in the generic-fiber paper's correction below.
 
 SURVIVES: the `N`-free caps `rank <= 8` (`g=1`) and `rank <= 4g+4` (`g>=2`), the genus-zero equality, and the pointwise correction bound. What is missing is an `N`-free bound on the genus (equivalently on the target degrees `delta_i`) or on `nu_P`.
+
+## O-2026-09-09. The global producer is reduced to the resolved boundary at infinity
+
+Agent-produced, independent review pending. This records a reduction and two
+refutations, not a proof of JC2.
+
+PROVED, and new relative to this repository: the boundary Hamiltonian is the
+Hamiltonian vector field of a single polynomial on the ACTUAL source plane. With
+the dual Keller frame D_1, D_2 and V_d as in the conductor paper,
+
+    V_d = c^{-1} ( -G_y d_x + G_x d_y ) = c^{-1} X_G,   G := d(P,Q) in C[x,y],
+
+so V_d(G) = 0. The foliation of the boundary Hamiltonian is therefore the
+fibration of the original A^2 by the level curves of G, the affine companion curve
+is the reduced zero fibre {G = 0}, and every boundary component lies in the zero
+fibre with multiplicity e_j.
+
+PROVED: a Zariski/Camacho-Sad relation on the resolved model. Each completed
+boundary line lies in a single fibre of the pencil, that fibre meets A^2, so the
+boundary components form a proper subconfiguration of a connected fibre and their
+intersection matrix is negative definite. Hence
+
+    e_j (Ehat_j)^2 + (Cbar . Ehat_j) + sum_B a_B (B . Ehat_j) = 0,
+    (Ehat_j)^2 <= -N_j / e_j,
+
+with N_j = deg h_j >= 2 whenever X is smooth along E_j, hence throughout the whole
+binary family. This IS a genuine extra constraint beyond the canonical
+degree/residue identity, and it is NOT the inference falsified by the infinity
+balance: it involves the transverse eigenvalue, not only the tangential order.
+
+IT NEVERTHELESS DOES NOT CLOSE, and the reason is exact: the inequality bounds
+(Ehat_j)^2 from ABOVE, and closing requires a bound from BELOW. The quantities
+(Ehat_j)^2 and the fibre multiplicities a_B are NOT invariants of the finite
+normalization: X is affine and carries no intersection form, every banked
+invariant (e, f, k, ell, b, the quotient type, the conductor ideal and its length)
+is insensitive to the compactification, and a single further blow-up lowers
+(Ehat_j)^2 by one. The one genuine global consequence of the actual A^2 open,
+O(U)^* = C^*, gives the class group statements of the finite boundary carrier,
+all of which live on the AFFINE X; there is no proved bridge from those to a
+self-intersection on a compactification, and constructing that bridge IS the
+missing producer.
+
+The missing datum is exactly one object: the resolved boundary at infinity of the
+source plane, equivalently the three numbers (Ehat_j)^2, the zero-fibre
+multiplicities a_B at infinity adjacent to Ehat_j, and the Camacho-Sad index of
+the level-set foliation of G at infty_j.
+
+REFUTED FAMILY: the Euler-characteristic / Suzuki route is spent. Since F
+restricts to a finite etale covering A^2 \ {G=0} -> A^2 \ Delta of degree mu,
+Suzuki's formula on both sides gives
+
+    chi(C_aff) = 1 - mu (1 - chi(Delta)),
+
+and expanding this over the stratification of Delta reduces IDENTICALLY to the
+banked pointwise budget plus finite flatness. No producer can be built from Euler
+characteristics, Suzuki's formula, Milnor numbers of G, or sheet counting over
+Delta. Caution: the identity must be written with the AFFINE companion curve, not
+its closure in X; using the closure spuriously yields an empty intersection with
+the boundary.
+
+REFUTED: the class group and the finite conductor algebra reach none of the three
+numbers. The surjection from the class group to a local quotient class group is
+realizable with no contradiction, exactly as PLAN section 4 warns.
