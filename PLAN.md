@@ -727,3 +727,22 @@ The next JC2 transfer would need a genuinely different construction with
 verified polynomiality, constant Hessian determinant, and inverse transport.
 Neither generic deformation nor affine repolarization supplies it. The
 nonzero-block producer is complete; this separate transfer remains OPEN.
+
+## Quadratic deformation: first order is available, shear integration fails — 10 September 2026
+
+The reviewed `research/quadratic-deformation-obstruction-20260910.md`
+derives the full first-variation equations for an arbitrary Keller pair.
+For every constant C, G=JC+C^T J^T solves them; choosing C=J(x0)^(-1)
+even gives a generically invertible quadratic direction. The first-order
+existence problem is therefore closed.
+
+At second order, the dual-quadratic determinant error depends only on G;
+first-order linear/base corrections and every permitted second-order
+quadratic correction cannot alter it. For the actual automorphism
+(x+y²,y+(x+y²)²), four exact coefficients force C=0. Thus every nonzero
+constant-shear direction fails on that input, despite its invertibility.
+This retires the universal shear kernel as an automatic deformation
+producer, not all polynomial directions G. The next candidate must solve
+the first and second-order equations beyond that kernel and prove actual
+integration. A possible rank bound for the entire nonzero-block sector is
+being tested as an independent falsifier of the broader deformation route.
