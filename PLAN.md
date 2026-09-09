@@ -87,6 +87,18 @@ No novelty claim is made:
 [Makar-Limanov, arXiv:2106.06869v1](https://arxiv.org/pdf/2106.06869v1),
 printed p.10, states a stronger estimate in reduced Newton coordinates.
 That source was opened for comparison; its separate proof is not an input.
+The Sol Max incidence proposal is tested in
+`research/incidence-coefficient-propagation-20260909.md` (author derivation,
+independent review pending). The actual Keller adapter to a finite projective
+incidence hypersurface and unit coefficient ideal is valid. However, local
+coefficient propagation fails: the explicit pair P=z, Q=t^2 z+t has unit
+coefficient ideal and derivatives regular above the selected divisor r=0,
+yet its leading coefficient r vanishes and its next coefficient is 1.
+This is not a global falsifier: the derivatives have another source pole.
+The exact leading-coefficient valuation counts missing-root poles, where
+polynomiality on the retained plane permits inverse-derivative poles.
+The full weakened lemma remains OPEN; global regularity must supply a new
+argument linking these different divisors. No integrality or inverse follows.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
 The source-line producer now has an explicit global polynomial potential
