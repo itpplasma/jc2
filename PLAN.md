@@ -104,3 +104,46 @@ Verified mathematical commits in this wave:
     25944a93a935c5e28b49483ab72030de1f891e95  byte-verified exact controls
 
 Every commit was fetched remotely; all writes were ordinary fast-forwards. The final integration hash is determined by remote history rather than a self-referential field. Continue from the actual producer in Section 4, not the closed equality-case gap. Historical novelty and independent review remain unverified.
+
+
+## 7. C3, nonlinear fibers, and refreshed formal preparation — 2026-09-09
+
+Integration input: `0e0a782f863b5958dff580e38585d4b689fda45d`. The three
+new mathematical files remain complete author arguments with independent
+review pending:
+
+- `docs/cubic-ramification-and-residue-cover-bound.md`: e=3 implies residue
+  degree f=1 or 2. The f=2 case has its printed smoothness, cusp and replicated
+  budget restrictions; it forces mu>=11 when that component is present.
+  This does not exclude all boundary configurations.
+- `docs/nonlinear-triangular-target-fibers.md`: every component of every
+  b-a*theta(c)=d fiber of the fixed three-variable control is not A^2, for
+  arbitrary polynomial theta. Arbitrary nonlinear coordinates and stronger
+  Weyl-embedding obstructions are outside this theorem.
+- `docs/hc4-dc2-frontier-transfer.md`: the doubled map has Hessian span
+  h_F+j_F<=7, with an actual polynomial automorphism attaining seven and
+  maximal-case apolar ideal (c,d)^2. This prevents an automatic H6 transfer.
+
+The checker cited by these papers was absent at 165acdb and supplied by
+0e0a782 during refresh. The actual committed
+`python -I research/check_cubic_shear_bridge.py` passed 338 assertions in one
+fresh process here. `research/cross-repo-replay-2026-09-09.json` pins this
+replay separately from the earlier executed-local/published-byte discrepancy.
+Finite checks do not audit the universal topology or prove JC2.
+
+Current cross-references: [HC4 H6 and rank-seven frontier](https://github.com/itpplasma/hc4/blob/6cb7a63f3c289d65045ea44af0674808aa785401/PLAN.md)
+and [DC2 recovery and remaining saturation gap](https://github.com/itpplasma/dc2/blob/fd55101e468462729224fdb41f9d739c6e58db1b/PLAN.md).
+Historical input pins inside the new papers remain historical evidence.
+No reverse implication JC2=>DC2 is introduced.
+
+At the user's explicit request, private [jc2-formal](https://github.com/itpplasma/jc2-formal)
+now provides a pinned Lean dependency bootstrap and its own readiness queue.
+The shared package is algebraic-analysis at
+`add0a80d865c88fe9cbc6901bda08a636ce188f9`, with Lean v4.33.0 and Mathlib
+`db584cd6d46c92f209a44c0f1c829460d327499d`. The first dependency check concerns
+finite generation of a fraction field as a field, with its finite-type-domain
+hypothesis explicit. This is infrastructure preparation, not JC2 formalization
+or proof promotion. See the [cross-repository infrastructure note](https://github.com/itpplasma/dc2/blob/main/docs/shared-lean-infrastructure-2026-09-09.md).
+The universal boundary-exclusion producer remains OPEN; Phase I/II and
+Palomar submission remain not started. Seven Luna workers inspected distinct
+frontier/infrastructure scopes; this is not independent mathematical review.
