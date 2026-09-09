@@ -32,10 +32,16 @@ degree need not descend to a valuation on a Keller fiber, even for an
 automorphism. The proposed replacement by all normalized infinity orders
 is nonnegative exactly when the omitted finite points are absent, so this
 repair assumes the boundary exclusion it was intended to prove.
-The Gaussian weighted-Poincaré estimate remains unproved; a pointwise
-inverse-Levi bound fails on polynomial shears. The Euler-field uniqueness
-candidate is now undergoing deeper work after two blocker screens; neither
-candidate is an established producer.
+The reviewed first-order obstruction in
+`research/squareline-twisted-tangent-obstruction-20260909.md` excludes the
+specified flat deformation from the doubled squareline to the twisted cubic:
+an uncancellable determinant coefficient persists even on an invertible
+full-span-seven input. Thus the new HC4 reduced-leading-triple theorem does
+not transfer through that deformation. Other compatible deformations remain
+open. The Gaussian operator-domain repair stopped at unremoved boundary
+flux; the estimate remains unproved. The bounded Euler-field construction
+pass also ended without a proof or counterexample to its uniqueness claim.
+Fresh Astra-max discovery continues with these failed mechanisms retained.
 
 **JC2 remains OPEN; eight-worker paper research has resumed.** The source correction is pushed
 at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
