@@ -744,5 +744,23 @@ constant-shear direction fails on that input, despite its invertibility.
 This retires the universal shear kernel as an automatic deformation
 producer, not all polynomial directions G. The next candidate must solve
 the first and second-order equations beyond that kernel and prove actual
-integration. A possible rank bound for the entire nonzero-block sector is
-being tested as an independent falsifier of the broader deformation route.
+integration. The subsequent rank theorem below now supplies an exact obstruction to
+the broader bounded-degree deformation route on full-span-seven inputs.
+
+## Retire the bounded-degree nonzero-block deformation route — 10 September 2026
+
+HC4 `e3cc55eaa67e947608b81fec3c3847aae1269cba` proves that every nonzero
+dual-quadratic constant-Hessian input has Hesse span at most six, with
+separate reviews of all structural branches and the QG6 dependency. Hence
+no finite-degree polynomial family of such inputs can specialize to a
+span-seven doubled potential. The three-shear automorphism in the proof
+already supplies an exact span-seven control, with coefficient minor 4096.
+
+This is now an exclusion of the proposed universal deformation mechanism,
+not only of its constant-shear tangent directions. The paired paper
+`research/quadratic-deformation-obstruction-20260910.md` records the stronger
+result and the exact HC4 source. Stop searching for this bounded-degree
+adapter on full-span-seven doubled maps. The next JC2 producer must be
+direct or must leave the excluded class while proving polynomiality and
+inverse transport; no generic smoothing or formal-series shortcut supplies it.
+JC2 remains OPEN.

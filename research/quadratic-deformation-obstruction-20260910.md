@@ -282,3 +282,23 @@ The controller independently formed the operator from J inverse and the
 component Hessians and reproduced all four coefficients. Integration combined
 the two proofs and replaced scratch references; no mathematical claim changed.
 No external theorem is used beyond the elementary displayed identities.
+
+## Stronger subsequent obstruction for span-seven inputs
+
+The independently reviewed HC4 theorem at
+[e3cc55e, nonzero-dual-quadratic-span-six.md](https://github.com/itpplasma/hc4/blob/e3cc55eaa67e947608b81fec3c3847aae1269cba/docs/nonzero-dual-quadratic-span-six.md)
+proves that every nonzero dual-quadratic block has varying Hesse span at
+most six, including singular blocks and arbitrary polynomial linear terms.
+Thus every seven-by-seven coefficient minor vanishes along a polynomial
+family whose generic fiber is in that sector. With finitely many source
+monomials, those polynomial minors also vanish at the special fiber.
+
+For P=x+y², Q=y+P², the actual automorphism F=(P+Q²,Q) has doubled potential
+f0=u(P+Q²)+vQ of span seven. The cited proof exhibits a coefficient minor
+4096 and an explicit polynomial inverse. Therefore no bounded-source-degree
+polynomial deformation from that input can enter the nonzero-block sector.
+This retires that universal deformation route beyond the constant-shear
+kernel considered above. It does not assert that every arbitrary polynomial
+G fails the infinitesimal equations, or cover unbounded-degree formal series.
+Those series cannot be treated as a polynomial family without an additional
+algebraization argument. Unrestricted JC2 remains open.
