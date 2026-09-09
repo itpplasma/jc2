@@ -1,5 +1,30 @@
 # JC2 — sole live dashboard
 
+## Stafford-inspired generalization — 9 September 2026
+
+The user requested a broader setting modeled on the successful Stafford38
+change of method. The source is the canonical proof guide in
+`../stafford38-formal/docs/proof-guide.md`, checked against the historical
+noncharacteristic candidate and research history. That proof combines a
+canonical quotient, independent coordinate surjectivity, a monic symbol,
+and general coisotropic asymptotic geometry. Increasing the Weyl rank alone
+was not the mechanism.
+
+Three Astra-max discovery lanes are testing new objects: a D-module measuring
+polynomial-descent failure, conormal geometry of the entire incidence family,
+and a distinct algebraic descent principle. A usable return must prove a
+broader theorem and derive its hypotheses from the actual Keller map; the
+known three-variable countercontrol requires a real plane-specific gate.
+No generalized vanishing theorem or JC2 adapter is yet proved.
+
+The new QIso–PIso input `3514eba` was pulled and screened. The independently
+reviewed control in `research/surface-affine-automorphism-prerequisite-20260909.md`
+has a correct complete moment triple and commuting coefficients, but a root
+derivation that is not locally nilpotent. The constant-moment extension also
+retains exactly the original flat inversion problem. Thus the source
+factorization theorem for actual automorphisms does not by itself supply
+a JC2 adapter. Its theorem is not contradicted or independently promoted.
+
 ## Ten-strategy screen — 9 September 2026
 
 The user-requested screen is in
