@@ -117,6 +117,19 @@ universally valid further descent remains unproved. The coefficient order
 here follows direct substitution into Theorem 1, not the reversed order
 printed in the paper's corollary.
 
+The follow-through is now an exact author calculation in
+`target-coordinate-minimum.md`. With normalized degrees
+`deg(P|D_i^nu)=m_i d`, `deg(Q|D_i^nu)=m_i e` and `d,e>1`, every polynomial
+target coordinate has a pure monomial leading form for weights `(d,e)`.
+Consequently, for any nonnegative image weights `c_i`,
+
+    min_H sum_i c_i deg(H|D_i^nu) = min(d,e) sum_i c_i m_i.
+
+The minimum includes arbitrary sequences with temporary degree increases.
+It is already attained by the coordinate of smaller weight. Thus another
+target-coordinate search cannot reduce this number; the global producer
+must constrain its explicit value using the actual finite normalization.
+
 ## Local monodromy retained by the quotient
 
 The completed braid producer identifies another precise limitation. With
@@ -140,6 +153,13 @@ in positive-correction cases. Its erased actions and their conjugates must
 be retained in any proof of the proposed global edge bound.
 
 ## Sources and work allocation
+
+The source-line calculation in `exact-chord-potential.md` constructs a
+global regular potential on the actual collision space. This withdraws the
+scratch attempt's alleged primitive and residue obstructions. At an
+escaping endpoint with unequal positive coordinate pole orders, the same
+potential necessarily has a pole on the finite endpoint normalization.
+The remaining question is global boundary exclusion, not exactness.
 
 - T. Shioda, *Some remarks on elliptic curves over function fields*,
   Astérisque 209 (1992), 99–114, equation (3.3) and remark, pp.109–110.
@@ -165,6 +185,12 @@ be retained in any proof of the proposed global edge bound.
   [Primary PDF](https://www.impan.pl/shop/en/publication/transaction/download/product/85283).
   Checked for the shared leading parametrizations; no degree-divisibility
   theorem is supplied by that statement.
+- Nguyen Van Chau, *A Simple Proof of Jung's Theorem on Polynomial
+  Automorphisms of C2*, arXiv:math/0408077v1 (5 August 2004), p.1,
+  [primary PDF](https://arxiv.org/pdf/math/0408077v1).
+  The automorphism-generation theorem is used only for actual target
+  automorphisms in `target-coordinate-minimum.md`, never for the unknown
+  Keller map.
 
 The global team retains coupled geometry, full braid transport, and the
 current commutative-algebra producer. The other team receives
