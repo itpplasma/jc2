@@ -43,3 +43,41 @@ The cubic control P=t+z^3,Q=z^2 has J=2z,a=3z/2,b=1 and primitive monic equation
 ## Scope
 
 These are sufficient cases only. No general GI proof or counterexample is supplied. No missing normalization valuation has been removed: polynomial descent or integrality directly gives nonnegative t valuation at every prime of the full finite normalization over the target, including every residue degree and ramification index.
+
+## The essential source-coordinate hypothesis
+
+Author derivation, independently reviewed by Sol low at frozen SHA-256
+`bfde3aa919ee3321a1b41a5f762e49fa1a85ab0c00b1412523ef053c827afae1`.
+This is not a counterexample to GI. Source coordinates are x,z. Set
+
+ r=P=x, s=Q=z+xz^2, y=1+2xz,
+ tau=3z+6xz^2+4x^2z^3=(y^3-1)/(2x).
+
+The target map Jacobian is y, a nonzero polynomial that vanishes on y=0. Its function-field degree is two, since y^2=1+4rs and 1+4rs is not a square in C(r,s). The element tau is primitive: y=(2r tau+1)/(1+4rs), and z=(y-1)/(2r).
+
+The primitive irreducible tau equation is
+
+ H(T;r,s)=rT^2+T+[1-(1+4rs)^3]/(4r)
+         =rT^2+T-3s-12rs^2-16r^2s^3.
+
+Its discriminant is (1+4rs)^3, so it is irreducible. Its coefficient ideal is the unit ideal, since its linear coefficient is 1. Its leading coefficient r is nonconstant.
+
+Both lifted target derivatives are polynomial on the entire original source plane:
+
+ partial_r tau = z^2(y+2),
+ partial_s tau = 3y.
+
+Indeed tau_z=3y^2, tau_x=6z^2+8xz^3, while partial_r=partial_x-(z^2/y)partial_z and partial_s=(1/y)partial_z. The displayed cancellations remove the poles along the actual critical divisor y=0.
+
+The excluded GI hypothesis is exactly that tau be an original polynomial source coordinate. It is not: tau=z(3+6xz+4x^2z^2). The quadratic 3+6u+4u^2 has two distinct nonzero complex roots, so tau=0 has three nonempty components: the line z=0 and two hyperbolas xz=c_+,xz=c_-. A polynomial coordinate has irreducible affine-line fibers.
+
+Full normalization bookkeeping over d=r: the two places satisfy e=f=1 and y=+1 or -1. On the retained y=+1 branch, z is finite and tau is finite. On the missing y=-1 branch, z has a simple pole and tau has a simple pole. Therefore v_r(h_2)=1 equals the sum of f*max(-v(tau),0) over both places. At the missing branch partial_r tau=z^2(y+2) has pole order two, whereas partial_s tau=3y is regular. The exact derivative pole formula is satisfied. No branch or residue degree has been removed.
+
+Thus global polynomiality of target derivatives and the unit coefficient ideal DO permit mixed retained/missing behavior for a primitive polynomial function on A^2. The remaining source-coordinate hypothesis is essential to any general GI producer. This is stronger than the earlier localized witness but is not a counterexample to the actual lemma.
+
+The function tau is even a polynomial submersion. Indeed tau_z=3y^2,
+so a critical point would have y=0 and xz=-1/2. There
+ tau_x=2z^2(3+4xz)=2z^2 is nonzero. Its zero fiber is therefore smooth
+but disconnected. This extension was checked separately by the same
+independent reviewer. Smoothness of the function does not repair the
+missing source-coordinate hypothesis either.

@@ -90,7 +90,13 @@ screen found no admissible counterexample. The independently reviewed result in
 when J(b,Q)=0 or J(a,P)=0, and polynomial descent in the primitive
 quadratic-in-z case. The source-line integrality argument is independent
 of degree. Neither invariant condition follows from the general hypotheses;
-the next producer must handle mixed retained and missing branches. Their listed criteria and low-degree starters are not proofs of
+the next producer must handle mixed retained and missing branches.
+The same note now gives a reviewed control with both target derivatives
+polynomial and unit coefficient ideal, but a nonintegral primitive source
+function. That function is a submersion with a disconnected special fiber;
+it is not a coordinate. Thus the remaining coordinate hypothesis cannot
+be weakened merely to smoothness. The constructive lane tests coordinate
+repairs while Astra-max seeks a global use of affine-line fibers. Their listed criteria and low-degree starters are not proofs of
 the open producers. S10 overlaps the dynamical work already stopped at
 missing boundary regularity. No failed implication is reopened merely by
 its inclusion in the new screen.
