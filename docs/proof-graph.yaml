@@ -1,46 +1,61 @@
-target:
-  id: JC2-C-original
-  status: OPEN
-  statement_file: docs/target.md
-  independent_review: false
-  historical_priority_certified: false
+terminal: original-unrestricted-JC2-four-polynomial-identities
+terminal_status: OPEN
+review: author-proofs-independent-review-pending
+owner: PLAN.md
 nodes:
-  - id: normalization-and-four-identities
-    status: PROVED-HERE-STANDARD-RECONSTRUCTION
+  - id: suffix
+    status: PROVED-HERE-reconstructed-standard
     file: docs/proof.md
-    result: finite flat normalization and all four inverse identities from mu=1
-  - id: entire-boundary-budget
-    status: PROVED-HERE-PREEXISTING-INPUT
-    file: docs/normalization-boundary-budget.md
-    provenance: aefe00365db9bca5362ea36f7b8d8eb8d5db5ca8
-    depends_on: [normalization-and-four-identities]
-  - id: contractible-curve-classification
+    result: actual normalization and finite flatness; S intersect K equals R; mu=1 gives all four identities
+  - id: boundary
+    status: PROVED-HERE-preexisting
+    files: [docs/finite-boundary-carrier.md, docs/normalization-boundary-budget.md]
+    depends_on: [suffix]
+    result: fixed entire-boundary carrier and exact nonnegative point budget
+  - id: endpoint-inputs
     status: QUOTED-AND-CHECKED
-    source: Palka arXiv 1405.5391v2 Theorem A
-  - id: pointwise-no-total-fiber-half-sheet
+    files: [docs/zero-correction-cyclic-germs.md, docs/simple-ramification-and-replicated-budget.md]
+    inputs: [Orevkov-unrestricted-endpoint-chain, normal-base-finite-analytic-cover-extension, analytic-Mumford-criterion, plane-branch-Milnor-fibration]
+    boundary: precise source interfaces, not independent reproving of the imported theorems
+  - id: local-classification
     status: PROVED-HERE
-    file: docs/uniform-small-support-monodromy.md
-    depends_on: [entire-boundary-budget, contractible-curve-classification]
-  - id: all-degree-action-exclusions
-    status: PROVED-HERE
-    file: docs/projective-and-holomorph-exclusion.md
-    depends_on: [pointwise-no-total-fiber-half-sheet]
-  - id: unramified-boundary-rigidity
-    status: PROVED-HERE
+    files: [docs/zero-correction-cyclic-germs.md, docs/simple-ramification-and-replicated-budget.md, docs/ramification-controls-normalization-singularities.md]
+    depends_on: [boundary, endpoint-inputs]
+    result: ZC smooth cyclic equality; SR all index-two components; QS all boundary curves and quotient bounds; QSE extremal branch pairs and exact costs
+  - id: half-sheet
+    status: PROVED-HERE-preexisting
+    files: [docs/uniform-small-support-monodromy.md, docs/projective-and-holomorph-exclusion.md]
+    depends_on: [boundary]
+    inputs: [Palka-contractible-plane-curve-classification]
+    result: pointwise formula; NT; IB; generic inertia of support at most half; scoped natural-action exclusions
+  - id: unramified
+    status: PROVED-HERE-preexisting
     file: docs/unramified-boundary-refinement.md
-    depends_on: [entire-boundary-budget, normalization-and-four-identities]
-  - id: keller-operator-bridge
-    status: PROVED-HERE-REUSED-DC2
+    depends_on: [boundary]
+    result: e=1 components everywhere etale, f=1, b=0; not eliminated
+  - id: replicated-budget
+    status: PROVED-HERE
+    file: docs/simple-ramification-and-replicated-budget.md
+    depends_on: [local-classification, half-sheet, unramified]
+    result: repeated e=2 components pay identical intrinsic cusp cost; binary residual is an immersion or exactly one ordinary cusp with forced unramified-component count
+  - id: exact-negative-controls
+    status: PROVED-HERE-scoped
+    files: [docs/control-normalization.md, docs/ramification-controls-normalization-singularities.md, research/check_boundary_germs.py]
+    result: original three-variable failure; sharp finite quotient covers in all n,m; nonendpoint and higher-index local countermodels
+    warning: finite regressions do not prove universal geometric statements
+  - id: operator-bridge
+    status: PROVED-HERE-reused-upstream
     file: docs/keller-lift-and-operator-boundary.md
-    depends_on: [normalization-and-four-identities]
-  - id: first-universal-producer
+    depends_on: [suffix]
+    result: full CCR; both division indices mu; actual vacuum defect; faithful four-variable p-center and fixed-map specialization
+  - id: terminal-consumer
+    status: CONDITIONAL
+    file: docs/proof.md
+    depends_on: [suffix]
+    premise: no lifted-coordinate-derivation poles, or equivalently a supplied finite-etale normalization
+    result: mu=1 and all four polynomial inverse identities
+  - id: global-producer
     status: OPEN
-    result: exclude realizable small-support ramification for the original plane source, or otherwise prove mu=1
-    missing_not_assumed: true
-terminal_dependency:
-  required: [first-universal-producer, normalization-and-four-identities]
-  note: no edge from action exclusions or finite index alone to unrestricted JC2
-negative_controls:
-  original_three_variable: docs/control-normalization.md
-  affine_section_exclusion: docs/all-affine-target-sections.md
-  first_failures: docs/obstructions.md
+    depends_on: [local-classification, replicated-budget, boundary]
+    missing: same-map global exclusion of allowed ramification and gluing using the actual A2 open; no protected curve-support descent or operator degree-one producer proved
+    must_feed: terminal-consumer

@@ -1,92 +1,106 @@
 # JC2 — sole live dashboard
 
-Updated 9 September 2026, after the verified mathematical commits through bd454d6f8f96a1c8af691ac21539c1567d918676. Refresh remote main before continuing; these hashes are provenance, not assumed-current heads.
+Updated 9 September 2026. This wave started at 8d7ee2556d224eb3357cce7a5a01cfe34fa4e8a0 and published the mathematics through c4b7b4133b0e82e3e661be4c6335ea2681cc4b36 and exact evidence at 25944a93a935c5e28b49483ab72030de1f891e95. Refresh main before continuing; pins are provenance, not assumed-current heads.
 
-**ORIGINAL UNRESTRICTED JC2 IS NOT PROVED OR REFUTED.** There is no unrestricted polynomial inverse and no genuine plane counterexample here. There are complete author proofs of new-to-this-repository universal restrictions and unbounded monodromy-family exclusions. Independent mathematical review and historical priority certification remain pending. Paper proofs, not the graph or the finite checks, carry the conclusions.
+**ORIGINAL UNRESTRICTED JC2 IS NOT PROVED OR REFUTED.** There is no arbitrary polynomial inverse and no genuine plane Keller counterexample. The previous local equality obstruction is now closed, with stronger universal boundary and singularity theorems. These are complete author paper arguments, not independent mathematical certification or a historical-priority claim. No formalization project has been started.
 
-## 1. Strongest current universal theorem
+## 1. The new universal boundary theorem
 
-Read docs/uniform-small-support-monodromy.md, then docs/projective-and-holomorph-exclusion.md and docs/unramified-boundary-refinement.md.
+Read, in order:
 
-For EVERY original complex plane Keller map of generic field degree mu>1, some nonidentity GENERIC BRANCH INERTIA permutation satisfies
+    docs/zero-correction-cyclic-germs.md
+    docs/simple-ramification-and-replicated-budget.md
+    docs/ramification-controls-normalization-singularities.md
 
-    2 <= #supp(sigma) <= floor(mu/2).                  [HS]
+For EVERY original complex plane Keller map, keep its SAME finite normalization pi:X->A^2, the original open U=A^2, and the entire boundary. The local notation is e (divisorial index), f (residue-cover degree), k (local degree between curve normalizations), ell (local finite fiber length), and b=ell-e*k. None is the polynomial degree of F. The global generic field degree is mu.
 
-This is uniform in mu and polynomial degree, and does not assume favorable monodromy. Its actual normal-closure sheet action is used; the normal closure need not be inside the source field and is not assigned an affine-plane source.
+**PROVED HERE: ZC.** At every boundary point, b=0 is equivalent to the smooth cyclic germ (u,w)->(u^e,w). Thus the previous first gap b=0=>k=1 and smoothness is discharged for the ACTUAL plane source. Conversely, a smooth SELECTED INDIVIDUAL image branch gives this model, so b>0 occurs exactly at intrinsically singular image branches. Smooth branches can still meet or be tangent; a whole multibranch germ is not being called smooth.
 
-The proof gives more concrete universal geometry:
+**PROVED HERE, with credited structural predecessors: QS.** Every reduced boundary component is a smooth affine line. It contains at most one singular point of X. At such a point its actual analytic pair is
 
-- PF: at EVERY closed target point, #F^(-1)(v)=mu-sum_D m_D r_D(v)-B_v, retaining distinct boundary images, all normalization branches and all nonnegative point corrections. An omitted value requires a self-identification of an individual boundary-image curve; intersections between individually unibranch image curves alone are insufficient.
-- NT: every local finite-normalization fiber length is at most mu-1. Thus every fiber of the entire finite normalization has at least two distinct points when mu>1. This does NOT assert that every original F-fiber is nonempty.
-- IB: a sole irreducible branch curve cannot have injective normalization. The exact imported contractible-curve classification and the local-to-global covering argument are in the proof.
-- UR: every removed component with e=1 is everywhere etale, has residue degree f=1, and has zero point correction. The components themselves are not eliminated. All positive exceptional corrections occur on ramified components.
+    (C^2,{u=0})/mu_n,   (u,v)->(zeta*u,zeta^q*v),
+    1<n<e,   gcd(n,e)=1,   q=-e mod n.
 
-HS removes entire all-degree permutation classes, not only a finite degree range. Excluded actual actions include all transitive subgroups of natural AGL_d(F_p) for odd p; natural PGL_d(F_q), except the proof exception (d,q)=(2,3); natural PΓL_d(F_q), except (2,3) and (2,4); natural Hol(N) when N has zero or exactly one index-two subgroup; and the printed product-action wreath constructions whose base action has a strict half-support bound. The linear subgroups need not be solvable. These are statements about actions, not abstract group names. The degree-four/five projective proof exceptions are not claimed to be Keller examples. No blanket generic-degree-at-least-six assertion is imported.
+Here n is the LOCAL quotient-group order, not mu. The previously known cyclic-quotient/one-point structure is credited to Orevkov/Borisov; the exact character and n<e argument are written out. In particular e<=2 permits no normalization singularity; e=3 permits only 1/2(1,1), and e=4 only 1/3(1,2).
 
-## 2. Mathematical inputs preserved and credited
+**PROVED HERE: QSE.** At any singular point attaining n=e-1, k=1. Its selected image branch has one Puiseux pair (m,n*m-1), m>=2, and exactly
 
-PROVED HERE / RECONSTRUCTED STANDARD SUFFIX: docs/proof.md proves algebraic independence, etaleness, finite separable L/K, S intersect K=R, the actual finite normalization and open immersion, automatic finite local freeness in dimension two, an explicit finite-etale open, trace compatibility, and ALL FOUR inverse identities from mu=1. Its derivation-preservation consumer remains CONDITIONAL.
+    ell=n*m,   b=n*(m-1)-1 >= e-2,   mu>=2e-1.
 
-PRE-EXISTING PAPER INPUT: docs/finite-boundary-carrier.md constructs the fixed pure curve module C_F=(A^vee/A) direct-sum A/I_Z, exact generic missing-sheet lengths, logarithmic action and canonical-divisor coordinates. docs/plane-boundary-and-fibers.md retains the resolved-map canonical and curve-fiber arguments. These were not rediscovered as new results in the current wave.
+This is a local equisingularity and exact correction theorem, not an analytic normal form for the whole map or a polynomial inverse. The proof constructs a genuine nodal target pullback and then uses its intersection length and the Euler resonance obstruction; it does not infer the result from a finite jet sample.
 
-CONCURRENT INPUT PRESERVED: aefe00365db9bca5362ea36f7b8d8eb8d5db5ca8, docs/normalization-boundary-budget.md, proves that the entire source boundary has pairwise disjoint, finite bijective A^1 normalizations and
+**PROVED HERE: SR.** On EVERY e=2 component, X is smooth, E=A^1 and f=1. At a selected branch of multiplicity m,
 
-    mu=1+sum_j e_j f_j+sum_(j,t) b_j(t),  b_j(t)>=0.
+    k=1,   ell=m+1,   b=m-1.
 
-The new HS chain consumes this actual plane theorem. It does not infer a sheet budget from Cohen-Macaulayness alone. A degree-six precedent for IB in alok/jacobian-two is explicitly credited; historical novelty of the uniform extension has not been exhaustively audited.
+For m>=2 the Puiseux pair is (m,m+1), and local monodromy is S_(m+1). No other component is assumed to have index two. UR remains valid on e=1 components and now also gives an immersed image normalization because E itself is smooth.
 
-REUSED OPERATOR BRIDGE: docs/keller-lift-and-operator-boundary.md gives full CCR, actual differential-order frame expansions, both exact division indices equal to mu, the generic defect Delta_t^(mu-1), its explicit Fourier slice kernel/cokernel, the faithful FOUR-variable p-center frame, and fixed-map exact index specialization. These package the DC2 Theorem P/graph arguments; they are not new producers of mu=1.
+## 2. The point corrections must replicate on repeated simple branches
 
-RECONSTRUCTED NEGATIVE TRANSFER: docs/all-affine-target-sections.md excludes every affine target-plane extraction from the exact three-variable map except x=0 over c=0, where the restriction is an explicit degree-one triangular automorphism. The refreshed DC2 FE theorem already covers this mechanism and more. AS is retained as an exact standalone reconstruction, not credited as a novel discovery or a plane counterexample.
+Let N_D count the e=2 components mapping to a DISTINCT image curve D, and let tau(D) be the sum of (m-1) over the individual branches selected by its A^1 normalization. Each of those N_D components encounters the same singularities exactly once, since f=1. If u counts all removed e=1 components, then
 
-## 3. The FIRST remaining universal implications
+    mu-1 = u + sum_D N_D*(2+tau(D))
+             + sum_(j:e_j>=3) [e_j*f_j+sum_t b_j(t)].
 
-The main geometric gap is now **realizability or exclusion of the SMALL-SUPPORT ramification forced by HS**, with the original source A^2 retained. Symmetric and alternating actions with small cycles, binary-affine actions and other small-support actions remain. More group cataloguing is not the primary next producer.
+This is a theorem for every original plane Keller map, not a choice to redistribute the correction budget. Higher-index components and every unramified missing sheet remain present.
 
-The binary-affine residual is precise: mu=2^d, d>=2; exactly one branch curve; generic inertia an affine transvection moving mu/2 sheets; every normalization collision has exactly two preimages, zero point correction, no other boundary-image curve at that value, and an EMPTY original fiber. This is not excluded. In particular b=0 at a ramified point does not prove k=1, smoothness of its image branch, or an ordinary node. The proof does not silently make an intermediate normalization surface another plane Keller source.
+For the previously unresolved NATURAL binary-affine action, put mu=2^d=4N, d>=2. HS gives a sole branch curve, with N transpositions in generic inertia. SR makes these exactly N ramified components, all e=2,f=1. There are now only two possible intrinsic-branch patterns:
 
-Protected support route: no SAME-MAP operation deleting a curve while controlling all new components and preserving finite tests has been proved. Logarithmic derivations preserve the branch ideal. A transverse scalar pencil can have at most one good scalar, not cofinitely many. The actual finite carrier is already available; do not replace this gap by a request for another carrier.
+    tau=0,  u=2N-1: the branch normalization is an immersion;
+    tau=1,  u=N-1: exactly one ordinary (2,3) cusp.
 
-Operator route: derive an EXTRA original-plane property excluding Delta_t^(mu-1), or actual adapted slice surjectivity together with its required noncharacteristic condition. Holonomicity/cyclicity and generic slicing do not do this.
+X is smooth everywhere, and every removed component is A^1. At any forced self-identification of the branch normalization, both selected branches are smooth and the entire normalization fiber consists of 2N double folds; the original fiber is empty. Their tangency is NOT excluded. A cusp cannot self-identify with another point of the same normalization, but may meet another unramified boundary-image curve. Its full pointwise sheet count must retain all normalization preimages of that other curve.
 
-Characteristic-p route: prove degree one for the actual structured four-variable cotangent/frame center map with a spread fixed before p. Exact preservation of the integer mu alone is not progress toward bounding it.
+Neither binary pattern is excluded globally. Symmetric, alternating and other small-support monodromy actions also remain. No low-degree literature bound is silently substituted for a universal theorem.
 
-Negative route: affine target sections of the fixed control are closed. A nonlinear transfer must prove the actual plane source, the full constant Jacobian, and a noninvertibility certificate; a localized surface, a normal closure or a Hamiltonian quotient is not that certificate.
+## 3. Exact local sharpness: the remaining germs really exist
 
-## 4. Exact plane gate and higher-dimensional failure
+The QS paper constructs, for EVERY n,m>=2, an actual finite normal free cover of degree n*m on the quotient surface AB=C^n. Its only reduced ramification curve is a smooth A^1; e=n+1, the quotient order is n=e-1, the selected cusp pair is (m,n*m-1), and its local length and correction attain QSE exactly. The complete monic algebra equation and both presentation eliminations are proved, not just a formal or generic order.
 
-The ORIGINAL three-variable control has det JT=-2, the supplied three-point collision, and generic degree three. Its normalization is smooth and globally free of rank three, yet its lifted coordinate derivation has a pole. At (a,b,c)=(4/27,4/3,1), the actual normalization fiber polynomial is (t-2/3)^3: one point has local length THREE. This violates the would-be higher-dimensional NT theorem. Its generic inertia is a transposition on three sheets, moving two>3/2, and its natural S_3=AGL_1(F_3) action violates the would-be dimension-independent HS/AF conclusion.
+These are NOT Keller counterexamples. Their unramified opens have a nonconstant unit, so cannot contain a dense original A^2. They also have a wholly concentrated fiber, forbidden by NT for an original plane map. Thus the local classification cannot itself finish JC2: the decisive missing information is global compatibility with the original A^2 open.
 
-The first failed plane input is the positive finite POINT-correction budget: in the three-dimensional control the jump lies on a C* hyperbola with Euler characteristic zero. Smoothness, finite freeness or automatic CMness cannot replace that surface/curve argument. UR is vacuous on its ramified-only boundary, not a contradiction to it.
+Other exact falsifiers are retained: w^2=r^3-s^2 has b=0 and a singular source but lacks the endpoint-pair premise; (x^2-(4/3)y^6,xy+y^4) has smooth source, e=3,k=2,ell=8,b=2 and nonconstant Jacobian; complementary binary affine transvections can have different linear parts and a nontranslation product; disjoint smooth folds may have tangent branch images. These are scoped controls, not original plane Keller maps.
 
-## 5. Source and upstream audit boundary
+## 4. FIRST remaining universal producer
 
-Read notes/literature.md and notes/decision-log.md for exact hypotheses and provenance. The relevant current heads inspected were symplectic-stafford 6d544c3dbf658d0bb6c49654f0deb8f1fdf9787e, dc2 87fa7057989f915851574957a599e941041906b0, and hc4 66c7e866922987ae93f38c0783cc0f5cf2d47243. The new all-dimensional Stafford main paper and parts I-III were read; its exact common-colon and lower-index mechanism was audited without calling the candidate independently settled. The older rational-orbit gap mentioned in the previous PLAN has been repaired upstream; it is NOT retained as a current gap.
+The former LOCAL equality and simple-ramification producers are no longer open. What is OPEN is exclusion of the remaining allowed finite local algebras and their global gluing for the SAME original source. One must use the actual finite-algebra multiplication, global boundary valuations/class group, or realizable data at infinity. A local cyclic quotient or torsion divisor does not imply global torsion in Cl(X), and cannot be promoted into a nonconstant unit on U without proof.
 
-The old plane Stafford claim and the pinned formal guide were read only for the slice interface. No upstream repository was changed. JC2 implies automorphy of its Keller lifts and the HC4 null-pivot class, not arbitrary DC2 or unrestricted no-pivot HC4. All implications remain in the printed direction.
+A concrete geometric attack is to prove a global regularity or unit obstruction to the forced unramified removed components and their intersections with retained preimage curves, while preserving the full pointwise formula. In the binary family their number is now fixed by the two patterns above. This does not yet supply a universal all-monodromy exclusion. Another actual proof forcing Q_F=A^vee/A to vanish would feed the banked finite-etale consumer directly.
 
-## 6. Executed checks, publication correction and verified checkpoints
+Protected support: no SAME-MAP operation lowering curve support while carrying all old and new tests has been proved. Logarithmic derivations preserve the branch ideal; transverse pencils may have at most one good scalar. The fixed carrier already exists; do not replace this gap by another unspecified module.
 
-Current canonical evidence is:
+Operator: the exact generic defect is Delta_t^(mu-1). An extra original-plane property excluding it, or actual slice surjectivity compatible with the noncharacteristic condition, is still missing. Cyclicity, holonomicity and both division-index equalities do not supply it.
 
-    research/check_section_and_center.py          46 assertions
-    SHA256 7eaac6105ec0b43be423c26ff41fee7a0e91b0556921c61d02d6de24c89d0791
-    Git blob 4758a67ed4ff32a51bebe3e14df0fdddf7e4fb8f
+Characteristic p: the fixed lift has its faithful FOUR-variable cotangent/frame center and exact index mu after a fixed spread. A degree-one producer is still missing; preserving an integer is not bounding it.
 
-    research/check_monodromy_refinements.py       13861 assertions
-    SHA256 ae3c4fe5d242054eada17b415bf5b11250a8e6ca508386571952a473779cab59
-    Git blob ea6e4a7a5742b859db41a10fa12b2d094e353744
+Negative construction: the sharp quotient models fail the original A^2 source, and the fixed three-variable control's affine target sections remain exhausted by AS/DC2 FE. Any further nonlinear parametrization or unrelated construction must prove its actual plane source, full constant Jacobian, and rigorous noninvertibility. No localization or merely analytic germ counts.
 
-Both canonical scripts were run twice in fresh isolated processes with matching outputs; their source Git blobs were compared with the fetched remote correction tree. These are exact finite polynomial/PBW/permutation regressions, NOT universal geometric proofs. The old 90-assertion suite was preserved but was not rerun in this final wave. No independent mathematical reviewer, parallel agents, Lean kernel, formalization project or complete-suite replay is claimed.
+## 5. Banked suffixes and exact dimension gate
 
-Publication correction: f08b82d copied nonexecuted checker revisions. The section file had a power-call arity error and a restricted-power exponent error; the monodromy file did not match the executed source. bd454d6 corrected the source bytes and result records. Earlier 47-assertion/source metadata is superseded by the 46-assertion canonical record above. No paper theorem depended on that finite checker pass.
+The earlier proofs remain unchanged: S intersect Frac(R)=R; mu=1 gives ALL FOUR polynomial inverse equations; finite normalization and open immersion; plane finite flatness; the fixed pure boundary carrier; the full boundary budget and pointwise formula; NT/IB/HS and the printed natural-action exclusions; UR; and the reused Keller-lift/Ore/p-center and vacuum-slice bridges. The terminal derivation-preservation consumer is CONDITIONAL, with its premise still unproved.
 
-Verified ordinary fast-forward checkpoints, each reread remotely:
+No new Stafford or DC2 theorem is a premise of ZC/SR/QS. The prior upstream interfaces remain at their recorded pins; they were not independently re-certified by this wave. JC2 would imply automorphy of its Keller lifts and the HC4 null-pivot class, not arbitrary DC2 or the no-pivot HC4 branch.
 
-- dbaee67053f5a0c7fe35faaad20f8665533f6822 — exact affine target sections;
-- a648e798e80971648125c38a9e0b790132b4bb6a — universal pointwise/half-sheet theorem;
-- 13ee75d8603f4afaf655430e48f15e2200b9cda7 — projective/holomorph/product exclusions and UR;
-- f08b82d1f36632cdc18516313daa11cdea95231f — reused operator bridge and initial evidence integration;
-- bd454d6f8f96a1c8af691ac21539c1567d918676 — corrected byte-verified evidence.
+The plane-specific new input is the ACTUAL endpoint rational-chain resolution, its cyclic local complement, and the two-dimensional normal-cover/Mumford and Jacobian calculations. The global budget uses positive corrections on a finite set of points. The ORIGINAL three-variable control instead has a boundary surface, with its degree-three jump along a C* stratum of Euler characteristic zero. Its smooth free normalization and genuine poles persist. It is not excluded by the new surface/curve hypotheses.
 
-The final integration commit containing this PLAN is identified by ordinary remote Git history, not a self-referential assumed hash. Continue with prompts/continue-frontier.md and attack the geometric implication in Section 3, not the already completed suffixes.
+## 6. Sources, evidence and publication
+
+Orevkov's unrestricted Lemma 2.1 and endpoint plumbing in Lemma 5.2 were checked in the actual PDF, including graph/formula pages. The singularity adapter explicitly uses normal-base codimension-two finite analytic-cover extension and the analytic Mumford criterion, not a smooth-base extension theorem on a singular base. Borisov's cyclic-quotient structural precedent and the alok index-two precursor are credited. Orevkov's nodal-complement theorem has hypotheses at infinity and its Jacobian reduction was corrected in 2003; those missing hypotheses were NOT supplied by our local census. See notes/literature.md and the full proof source sections.
+
+New executed evidence: python -I research/check_boundary_germs.py, twice in fresh processes, 440 exact assertions each, byte-identical stdout. The source and result blobs were compared with the fetched tree BEFORE its branch update.
+
+    script SHA256 add67986142f4c4506e3b08010b085a3d14605391de3c34e1a85add76df94764
+    script Git blob 35e2eb6660be0ccee9bd4954d254f2df3ad9638d
+    stdout SHA256 e56486d0b17eeddfb04e2e75b5f8f344fe0fcbfca75d1ad961ce68440d8c3b13
+
+The checker tests only named exact models, with pure-power initial-ideal bounds before colength counts. It includes the ORIGINAL three-variable map and all four positive inverse identities. It does not certify the universal topology/classification theorem. No unchanged checker replay, independent reviewer, parallel agents, formal kernel or full-suite run is claimed.
+
+Verified mathematical commits in this wave:
+
+    34205cb74e1de8528ca1d161adb506243a17740c  zero-correction cyclic germs
+    ecb1080802cf17a6013127c6d60ffbe7abc74381  all e=2 components and replicated cusp cost
+    40ff77c10dd57060d965b9d01c5596b1f67fa16f  all-index singularity bound and initial sharpness
+    c4b7b4133b0e82e3e661be4c6335ea2681cc4b36  extremal branch classification and two-parameter sharpness
+    25944a93a935c5e28b49483ab72030de1f891e95  byte-verified exact controls
+
+Every commit was fetched remotely; all writes were ordinary fast-forwards. The final integration hash is determined by remote history rather than a self-referential field. Continue from the actual producer in Section 4, not the closed equality-case gap. Historical novelty and independent review remain unverified.

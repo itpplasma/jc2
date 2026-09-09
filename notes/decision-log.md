@@ -38,3 +38,28 @@ Both canonical files were placed in an isolated directory and each executed twic
 Earlier 47-assertion/source metadata is superseded. The correction is an author-execution and publication-byte audit, NOT independent mathematical review. None of the universal surface statements was inferred from a finite test pass. The old 90-assertion control suite was retained but not rerun in this final wave.
 
 Every listed commit was an ordinary fast-forward update and was fetched again from the remote. Main was refreshed before remote writes. No upstream repository changed; no reviewer team, parallel agents, Lean, Palomar or formalization project ran. The final endpoint integration records the proofs and their still-open universal implication, rather than replacing them with a plan.
+
+## Continuation: the local gap is closed, with a stronger singularity theorem
+
+The continuation refreshed main at 8d7ee2556d224eb3357cce7a5a01cfe34fa4e8a0. The preceding account of the local gap is historical and is superseded by the following proofs, not erased. The original terminal four-identity problem is still open.
+
+**34205cb74e1de8528ca1d161adb506243a17740c.** ZC proves that zero correction on the actual plane boundary forces k=1, smooth source and selected image branch, and the local cyclic map. The new load-bearing premise is Orevkov's actual endpoint chain, checked in its unrestricted form. The whole-preimage assertion is proved before using the complement covering. The normal cusp double cover is retained as a countermodel to omission of the endpoint premise.
+
+**ecb1080802cf17a6013127c6d60ffbe7abc74381.** SR proves every index-two component is a smooth A^1 on the smooth normalization locus, with f=1 and local data ell=m+1,b=m-1 and Puiseux pair (m,m+1). The cyclic uniformizing-cover adapter uses finite extension over a NORMAL base and analytic Mumford smoothness. Every repeated component over one target curve pays the same intrinsic singularity cost. In the binary-affine case this leaves an immersion or one ordinary cusp and forces respectively 2N-1 or N-1 unramified removed components. Neither pattern is globally excluded. The low-degree/one-dicritical local precursor in alok/jacobian-two is credited.
+
+**40ff77c10dd57060d965b9d01c5596b1f67fa16f.** QS proves every reduced boundary curve is a smooth A^1, and every singular point has a cyclic quotient pair 1/n(1,q) with 1<n<e, q=-e modulo n and gcd(n,e)=1. There is at most one such point per component. The structural cyclic-quotient/one-point predecessor in Borisov is explicitly credited. The Jacobian character and its nonzero pure-normal coefficient give the additional exact bound. An all-index sharpness family of actual finite normal covers was proved, with an explicit failure of the original A^2 source.
+
+**c4b7b4133b0e82e3e661be4c6335ea2681cc4b36.** QSE classifies every extremal quotient point n=e-1: k=1, branch pair (m,n*m-1), ell=n*m and b=n*(m-1)-1. The proof first produces a nodal target pullback and its intersection identity, then excludes an Euler resonance and reads the exact branch orders. It also proves the smooth-selected-branch converse to ZC. The sharpness family was extended to EVERY n,m>=2 with a full monic finite free presentation of degree n*m. Its local bounds are attained, so a further purely local tightening at this endpoint is false. Its unramified locus has a nonconstant unit and is not an original plane source.
+
+The first remaining implication is now GLOBAL: couple the permitted local algebras, all target identifications and retained preimage curves to the same original A^2 open. Local quotient torsion does not produce global boundary-class torsion or a nonconstant unit on U. Smooth individual branches do not imply transverse collisions or a cyclic global complement. The exact complementary-transvection and tangent-fold falsifiers were preserved. Orevkov's 2003 correction prevents importing a false nodal-curve reduction to close this gap.
+
+## Continuation evidence and publication verification
+
+**25944a93a935c5e28b49483ab72030de1f891e95.** Published the exact current research/check_boundary_germs.py and its verification record. The source was run twice in fresh isolated processes with 440 exact assertions each and byte-identical stdout. It checks only the printed finite scopes, including the ORIGINAL three-variable control, exact local colengths, the two-parameter quotient family for n=2..7,m=2..4, binary/tangency falsifiers and all four positive inverse equations.
+
+    source SHA256 add67986142f4c4506e3b08010b085a3d14605391de3c34e1a85add76df94764
+    source Git blob 35e2eb6660be0ccee9bd4954d254f2df3ad9638d
+    stdout SHA256 e56486d0b17eeddfb04e2e75b5f8f344fe0fcbfca75d1ad961ce68440d8c3b13
+    record Git blob dd03c4ce419d58a047b8c135a9db79d5d6f0645d
+
+The created tree was fetched and its source/record blobs compared with the local files BEFORE the ref update. All four paper commits were also fetched and their current file blobs compared. No unchanged checker, upstream formalization or complete-suite replay is included in these counts. No independent reviewer or parallel agents ran. Historical novelty is not certified. A final additional fresh-process replay before endpoint integration again passed all 440 assertions and reproduced the same stdout hash; it does not change the two-pass record already published. The following integration updates PLAN and the continuation prompt to this global, rather than the now-closed local, gap.

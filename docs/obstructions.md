@@ -29,7 +29,7 @@ HS proves the existence of ONE generic branch inertia with support at most half.
 
 The projective results concern natural actions. PGL_2(F_3) on four points and PΓL_2(F_4) on five points really fail the strict half-support count. They are exceptions to this argument, not affirmative Keller examples. Product-action inheritance requires a strict bound on the base and base size at least three; it is not automatically applicable to the HO2 conclusion or binary actions.
 
-In the binary-affine residual, b_j(t)=0 says ell_j(t)=e_j k_j(t). It does NOT say k_j(t)=1 at ramified points, nor that the branch germ is smooth or a node. UR proves k=1 only on removed e=1 components after actual etaleness. Applying that conclusion to ramified components would be the first failed inference in a premature binary closure.
+The earlier local gap b=0=>k=1 and smoothness has NOW BEEN CLOSED for the ACTUAL plane boundary, in zero-correction-cyclic-germs.md and the smooth-image converse of ramification-controls-normalization-singularities.md. It is not a consequence of ell=e*k alone: the proof supplies the endpoint-complement and whole-preimage interfaces. Applying UR directly to e>1 would still be unjustified, but ZC is a separate proved theorem which supplies the conclusion there. Two smooth selected branches can nevertheless be tangent; the entire multibranch germ need not be a node.
 
 The plane no-total-normalization-fiber statement is false on the original degree-three control: at target (4/27,4/3,1), its cubic is (t-2/3)^3. The finite positive point budget, not mere finite flatness, is essential.
 
@@ -50,3 +50,21 @@ Both division indices of the actual Keller lift equal mu. This is a bridge, not 
 All affine target sections of the fixed three-variable map are exhausted in AS and in the earlier/stronger current DC2 FE theorem. The first failed extraction premise is that the source component is an affine plane. The only such component is x=0 over c=0, and its restriction is an explicit automorphism. Do not advertise repeating this exclusion as new progress or replace C* times A^1 by A^2 after localization.
 
 DC2's earlier rational-orbit proof gap was repaired at 435e2259 and retained by 87fa7057. That scoped result is not currently refuted, but it does not imply recurrence for arbitrary original coordinates. Upstream author proofs and exact computational replays are not independent mathematical certification.
+
+## 7. New local controls and the first global failure
+
+**Without the endpoint pair.** The finite free normal double cover w^2=r^3-s^2 has e=2,k=1,ell=2,b=0 at its origin, but its source is singular and its branch cuspidal. Its local boundary complement is not cyclic. This refutes a blanket normal-surface b=0 smoothness claim while preserving ZC with its actual original-plane endpoint input.
+
+**Without the index-two condition.** The finite smooth-source map (x^2-(4/3)y^6,xy+y^4) has Jacobian 2(x+2y^3)^2, e=3, tangent-normalization degree k=2, local fiber length ell=8 and b=2. It has an endpoint-type smooth critical curve, but its Jacobian is not constant. Thus SR's k=1 cannot be extended to every ramification index using only that local pair. It does not refute a stronger original-plane result with an additional global premise.
+
+**Without transversality.** Disjoint local finite fold summands (u,t)->(u^2,t) and (v,s)->(v^2+s^a,s), a>=2, have smooth but tangent branch images. Their local cyclic forms do not prove that a collision of image normalizations is an ordinary node.
+
+**Without a proved linear-part comparison.** On F_2^3 the affine transvections (a,b,c)->(a,b+a,c) and (a,b,c)->(a,b,c+1+a) have disjoint complementary half supports and commute. Their linear parts differ, and their fixed-point-free product is not a translation. An attempted global binary exclusion assuming the contrary is false. This permutation example is not a Keller map.
+
+**Without the original global A^2 open.** The explicit quotient covers in ramification-controls-normalization-singularities.md realize EVERY extremal branch pair (m,n*m-1), n,m>=2, with e=n+1, k=1, ell=n*m and b=n*(m-1)-1. Their rings are normal and finite free over the target, not merely formal orders. The nonconstant invariant (u+v^(n*m-1))^n is a unit on the unramified locus, so that locus cannot contain a dense original A^2. Their totally concentrated fibers also fail NT. Local classification alone cannot rule out these germs; it must be coupled to the actual global source.
+
+No argument turns local cyclic divisor torsion into global torsion in the free boundary class group of the actual X. In particular no nonconstant unit on U has been constructed for the original map. This is the FIRST missing global implication, not a consequence of the smoothness or quotient normal forms.
+
+**Without the hypotheses at infinity.** Orevkov's fundamental-group theorem for nodal curves has additional conditions on the resolved divisor at infinity, and the author added a 2003 correction withdrawing its claimed reduction of JC2. The present local immersion/one-cusp census does not prove those conditions. Nor does deformation to a generic nodal curve preserve the original cover without an explicit comparison theorem.
+
+SURVIVES: QS, QSE and SR are complete author local/universal-component arguments with their stated inputs. The replicated budget forces only an immersion or one ordinary cusp in the natural binary-affine residual, with the exact number of unramified removed components. Neither remaining global pattern is excluded. All four inverse identities still follow if a valid global producer supplies mu=1.
