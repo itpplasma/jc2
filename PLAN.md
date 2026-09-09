@@ -685,3 +685,19 @@ every escaping semialgebraic arc has infinite length. This metric is not
 Kähler. Thus an arc-selection argument for PCY2 must use Kähler integrability
 before the reduction; polynomiality alone does not justify it. These tests
 supply no unrestricted JC2 proof or counterexample.
+
+## Coupled-frame transfer screen — 9 September 2026
+
+The reviewed `research/keller-coupled-frame-graph-obstruction-20260909.md`
+refutes two proposed adapters from the HC4 closed inverse-graph argument:
+a plane automorphism has full Gauss rank, and another has a nonclosed
+source-free coupled-frame image. Adding the target does not itself supply
+a plane-specific exclusion: the actual three-variable control's target-plus-
+first-jet algebra equals its entire source ring. Thus closedness alone and
+an assumed rank-one frame condition are not new JC2 producers.
+
+HC4's new `docs/nonsingular-dual-quadratic-inversion.md` proves inversion
+for every quadratic-dual potential with det G not identically zero, by
+producing a constant principal minor. The doubled JC2 potential has G=0
+and is outside that result. The singular-block producer is being pursued;
+there is still no unrestricted JC2 proof or original-dimensional counterexample.
