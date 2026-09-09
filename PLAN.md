@@ -96,8 +96,11 @@ The same note now gives a reviewed control with both target derivatives
 polynomial and unit coefficient ideal, but a nonintegral primitive source
 function. That function is a submersion with a disconnected special fiber;
 it is not a coordinate. Thus the remaining coordinate hypothesis cannot
-be weakened merely to smoothness. The constructive lane tests coordinate
-repairs while Astra-max seeks a global use of affine-line fibers. Their listed criteria and low-degree starters are not proofs of
+be weakened merely to smoothness. The same note now proves, with independent
+review, that when either target is a source coordinate, any coordinate
+with polynomial target derivatives is integral over the target ring. This excludes every coordinate repair of the triangular-target control.
+The general attempt stopped at an unproved degeneration-to-affine-envelope
+implication; its conductor calculation supplies no new exclusion. Their listed criteria and low-degree starters are not proofs of
 the open producers. S10 overlaps the dynamical work already stopped at
 missing boundary regularity. No failed implication is reopened merely by
 its inclusion in the new screen.
@@ -114,7 +117,16 @@ the literature's homogeneous tree cancellation does not extend verbatim to
 mixed degrees. Its provenance and exact scope are recorded in the certificate
 note. No all-degree mixed-tree radical rule was obtained in the bounded pass.
 
-**JC2 remains OPEN; the coordinate-fiber investigation is still active.** The source correction is pushed
+The bounded S8, S9 and HC4/QIso follow-through wave is complete. An independent
+Sol-low readiness check found no remaining nonconditional mechanism in these
+returns. S8 needs a new mixed-degree radical recurrence; S9 needs a global
+cross-divisor consequence of the actual coordinate fibers; canonical
+Euclidean reduction needs curvature vanishing; S10 still needs a global
+constraint beyond its compatible local models. These are missing mathematical
+inputs, not unfinished inverse assembly. No worker remains assigned to a
+proof step in this completed wave.
+
+**JC2 remains OPEN; no complete proof or counterexample was obtained.** The source correction is pushed
 at `fd6f190`. See `docs/paper-frontier-checkpoint.md` for the current exact
 obstructions and checked literature. The rank route is reopened, not solved.
 Chau's checked Theorem 1 now supplies shared leading coefficients and slope

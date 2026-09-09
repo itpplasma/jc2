@@ -81,3 +81,72 @@ so a critical point would have y=0 and xz=-1/2. There
 but disconnected. This extension was checked separately by the same
 independent reviewer. Smoothness of the function does not repair the
 missing source-coordinate hypothesis either.
+
+## All-degree exclusion when a target is a source coordinate
+
+The following complete argument passed independent Sol-low review at
+SHA-256 `9ed6e279466f2654738aa233b7e98597676aa2c30d3e30ada74162a2f3005d33`.
+It uses no external classification theorem. In particular no Jung
+decomposition is needed.
+
+**Theorem.** Let S=C[r,z], let Q in S have Q_z nonzero, and let τ be a
+polynomial coordinate of S. Suppose the target derivatives of τ for the
+generically finite pair (r,Q) are polynomial on S. Then τ is integral
+over C[r,Q]. Neither a unit coefficient ideal nor primitiveness is needed.
+
+**Coordinate leading-coefficient fact.** If deg_z τ>0, the leading
+z-coefficient of τ belongs to C*. Indeed the closed curve C={τ=0} is
+isomorphic to A1. The function r|C is nonconstant: otherwise r−c belongs
+to the prime ideal (τ), forcing τ to be a scalar multiple of r−c and
+contradicting deg_z τ>0. Write C[C]=C[u]. The nonconstant polynomial
+r(u) makes u integral over C[r], so z|C is integral over C[r]. Its monic
+minimal polynomial over C(r) belongs to C[r][Z], because C[r] is
+integrally closed. The irreducible equation τ(r,Z) is associated to this
+monic equation over C[r][Z], by Gauss's lemma. Hence its leading
+z-coefficient is a nonzero constant.
+
+**Proof of the theorem.** The lifted target derivatives are
+
+    D_s τ=τ_z/Q_z,
+    D_r τ=τ_r−Q_r τ_z/Q_z.
+
+Their polynomiality is equivalent to Q_z dividing τ_z in S. If
+deg_z τ>0, the leading z-coefficient of τ_z is a nonzero constant. In
+the product τ_z=Q_z·g, the two leading z-coefficients belong to C[r]
+and multiply to that constant. Both therefore belong to C*. It follows
+that Q has a nonzero constant leading z-coefficient. Dividing the
+equation Q(r,Z)−s by that coefficient makes a monic equation for z over
+C[r,Q]. Thus S, and in particular τ, is integral over C[r,Q].
+
+If deg_z τ=0, then τ=f(r). Since τ is a coordinate, f has degree one:
+for larger degree a generic fiber f(r)=c is a disjoint union of at least
+two affine lines. Hence τ=αr+β with α nonzero, and already belongs to
+C[r,Q]. This proves the theorem in every case.
+
+The same conclusion holds whenever either target polynomial is an actual
+source coordinate: take it as r and choose its polynomial coordinate
+companion z. The identity expressing dτ in the span of the two target
+differentials is unchanged by this source automorphism.
+
+### The complete exclusion for the displayed control
+
+Take targets r and Q=z+rz². If a coordinate τ has polynomial target
+derivatives and τ_z is nonzero, then 1+2rz divides τ_z. This is impossible:
+the leading z-coefficient 2r of that divisor would divide the constant
+leading z-coefficient of τ_z. Therefore every coordinate τ with polynomial
+target derivatives is αr+β.
+
+Such a τ cannot be primitive for C(r,z)/C(r,Q). The extension has degree
+two, since z satisfies rZ²+Z−Q and its discriminant 1+4rQ is not a square
+in C(r,Q), whereas τ already belongs to C(r,Q). Thus this target pair
+admits no coordinate primitive satisfying the derivative hypothesis.
+This excludes every coordinate candidate for this pair, not only the
+previously tested τ_f family. It does not assert that arbitrary smooth
+polynomials satisfying the derivative hypothesis are coordinates.
+
+
+For general S9, neither target need be a source coordinate. The attempted
+argument that a missing t=infinity branch forces an affine zero of the
+transverse normal velocity remains unproved. The generic-fiber conductor
+calculation specializes the identities already banked in the conductor
+notes; it supplies no new pole bound. General S9 and JC2 remain open.
