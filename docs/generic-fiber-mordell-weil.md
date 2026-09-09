@@ -260,6 +260,29 @@ Combining with Theorem 4.1 gives, for every plane Keller map,
 
 with `n_inf <= sum_b deg(b) <= mu`. Both are exact; neither forces `N=0`.
 
+**Proposition 6.2 (genus one; QUOTED-AND-ADAPTED input).** If `g=1` then
+
+    N + n_inf - nu_P - 1 <= 8.
+
+Proof. `Jac(Xbar_eta)` is an elliptic curve `E/k`. Let `W_min` be a
+relatively minimal model of the genus-one fibration `Ptilde` and `J->P^1`
+the relatively minimal elliptic surface with section whose generic fiber is
+`E` (the Jacobian fibration). It has the same Euler number as `W_min`,
+namely `12 chi(O_{W_min})=12`, so `chi(O_J)=1`; the canonical bundle formula
+then gives `K_J=-F`, so `p_g(J)=P_2(J)=0` and `q(J)=0`, and `J` is a
+rational elliptic surface with section, `rho(J)=10`. The Shioda-Tate formula
+for elliptic surfaces with section gives `rank E(k)=8-sum_v(m_v-1)<=8`
+(Shioda, Comment. Math. Univ. St. Pauli 39 (1990), Theorem 1.3 and Section
+10 for rational elliptic surfaces). Theorem 4.1 and Remark 4.3 identify the
+left side. QED
+
+The inputs (Noether's formula for elliptic fibrations, invariance of the
+Euler number under passage to the Jacobian fibration, the canonical bundle
+formula) are standard and were not re-proved here. The bound is exact but
+does not force `N=0`; it caps the boundary count by `8+nu_P+1-n_inf` when the
+fibers of `P` are elliptic. For `g>=2` no comparable fixed cap exists: the
+Picard number of a pencil on a rational surface is unbounded.
+
 ## 7. The retained companion is an étale replica of the target curve
 
 **Proposition 7.1 (E).** Let `C_i=F^{-1}(D_i) subset U` be the retained
