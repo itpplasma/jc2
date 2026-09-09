@@ -22,8 +22,11 @@ in `docs/full-normalization-ruling.md`: a generic linear source projection
 extends to `tau:X->P1` on the same full normalization, with `tau^-1(A1)=U`.
 It retains all boundary components and singular points. Infinity-fiber
 multiplicities are source pole orders, not target residue degrees. The
-remaining producer must use the finite target map to exclude this ruling;
-the construction alone does not give degree one.
+remaining producer must use the constant Jacobian of the finite target
+map to exclude this ruling. The strengthened X_d control in
+`docs/paper-producer-obstructions.md` has a finite free plane map and all
+the earlier exactness properties, but explicit interior critical curves.
+Finiteness alone therefore does not exclude the ruling.
 The earlier stopped argument and its Wright source comparison remain in
 `research/stopped-global-ruling-20260909.md`. The focused exact-curve source
 search is in `research/exact-curve-sources-20260909.md` and supplies no missing
@@ -31,6 +34,13 @@ genus theorem. The previous workers returned handoffs before stopping; the
 new wave has eight independent assignments, including the Keller-specific
 Gauss-Manin exponent test requested by the user. No final inverse or Keller
 counterexample has been obtained.
+The returned flow lane is integrated in
+`research/unconventional-flow-dmodule-20260909.md`: Q-preserving transport
+may escape to infinity, so completeness cannot be assumed. The actual-module
+argument in `docs/keller-gauss-manin-poles.md` identifies each local pole
+space with the image of the full monodromy operator `T_a-I`. This includes
+the unipotent part; excluding nonintegral exponents alone is insufficient.
+The Keller two-form identity has not forced these spaces to vanish.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
 The source-line producer now has an explicit global polynomial potential
