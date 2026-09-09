@@ -62,6 +62,12 @@ already has the ambient module properties without a Keller companion.
 The next independent producer tests exact Liouville differentials on
 smooth closed plane curves with constant units; it must supply a new
 genus constraint or an explicit counterexample satisfying both hypotheses.
+The tangent-field test in `docs/exact-plane-curve-obstruction.md` shows
+that the same primitive allows arbitrary tangent restrictions and that
+every smooth plane curve admits all finite transverse divergence jets.
+Neither local indices nor formal solvability gives a genus bound. The
+remaining construction test concerns the actual unit group of a closed
+exact curve, not a formal model.
 The completed algebra and braid escalations identify respectively the exact
 multiplier obstruction and failure of Orevkov factorization when `B>0`.
 The source-line producer now has an explicit global polynomial potential
