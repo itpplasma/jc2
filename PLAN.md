@@ -127,3 +127,20 @@ review. This excludes gcd two from a globally minimal counterexample; it does
 not assume the shear preserves the gcd or claim a complete JC2 inverse.
 The next investigation is a positive-weight extension of this actual reduction,
 not further specialization of lower Magnus parameters to zero.
+
+
+### Positive-weight follow-through
+
+The [positive-weight argument](research/tail-compatibility-20260910/positive-weight-reduction.md)
+extends the actual reduction to every reciprocal extremal slope 1/v, v>1,
+with an explicit polynomial inverse source shear and strict decrease of both
+component degrees. Weighted Euler pole removal excludes the other slopes
+strictly below one. All Magnus parameters remain present.
+
+Thus a globally minimal counterexample in this normal form must have ordinary
+slope one; its primitive leading form has two distinct linear factors with
+positive, unequal multiplicities. This is a recovered classical leading-form
+restriction, not a complete JC2 proof or a novelty claim. The remaining task
+is to use the complete lower coefficients in that unbalanced two-line sector
+to prove a simultaneous polynomial reduction or the original radical identity.
+The weighted argument provides no such final reduction yet.
