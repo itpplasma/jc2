@@ -1,5 +1,12 @@
 # Independent review of the two scoped lemmas
 
+Subsequent correction: this review missed the overbroad sentence suggesting
+automatic transfer of the remaining-factor interval to the Q side. The
+finite-source norm and interpolation arguments survive; the Smith lower
+bound requires a divisibility hypothesis that fails after swapping. See
+../../../positive-continuation/critical/joint-critical.md. The hash below
+records the original reviewed input, not the corrected current file.
+
 Review base: `d813b92afc0f9b56055f10fe8e68be5798f02370`.
 Reviewed file SHA-256:
 `797900ba059567af4d4cc0bee62b237dc0a89e3b309fd60a553786ae067e230c`.

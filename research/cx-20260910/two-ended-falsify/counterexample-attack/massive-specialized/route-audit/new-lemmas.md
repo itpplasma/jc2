@@ -50,8 +50,11 @@ A(0,kappa)=0. The remaining root factor has rank n-s-r. Therefore
 The bounds follow by passing the identities B_w in x E_root and
 V B_w=c x^H, with V in x E_root, to the remaining monic factor. All these
 statements are about the actual critical algebra; none identifies it with
-the finite normalization of the inverse-sheet extension. Apply the symmetric
-argument using Q_y to obtain a second necessary interval.
+the finite normalization of the inverse-sheet extension. The finite-source
+norm formula applies symmetrically using Q_y. The lower Smith bound in
+(A2) does NOT transfer automatically: A0' divides B0', but the reverse
+divisibility is unavailable. The later correction and exact common-cokernel
+calculation are in ../../../positive-continuation/critical/joint-critical.md.
 
 What this adds: the earlier Hensel result distinguished roots of A0 from
 nonroots. (A1) removes a rigorously identified FINITE ORIGINAL SOURCE part

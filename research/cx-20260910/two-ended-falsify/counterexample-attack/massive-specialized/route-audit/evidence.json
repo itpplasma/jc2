@@ -14,5 +14,5 @@
   },
   "shared_parameter_control": "three exact samples inconsistent despite pointwise full-high-tail solutions",
   "interpolation_control": "all allowed Magnus columns retained; scaled degree bounds and exact Vandermonde determinant checked",
-  "source_sha256": "797900ba059567af4d4cc0bee62b237dc0a89e3b309fd60a553786ae067e230c"
+  "source_sha256": "e08d5d634a7185f75322e6087a47038112cd4f99cc1b88f2893e10cd714783f6"
 }

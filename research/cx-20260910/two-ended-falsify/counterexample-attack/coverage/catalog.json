@@ -30,6 +30,22 @@
       "finite_verified_count": 256,
       "coverage_file": "target-minimal-three-v1.json",
       "status": "pilot excluded within mate rectangle; remainder open"
+    },
+    {
+      "id": "tail-integer-high-complex-low-v1",
+      "high_families": 8503056,
+      "status": "computed exclusion with all six low coefficients and allowed Magnus constants over C; scope fixed q9 ansatz",
+      "evidence": "../massive-specialized/intersection-result.json",
+      "independent_replay": "354 rational gcd exceptions; modular bulk not independently fully replayed"
+    },
+    {
+      "id": "tail-rational-high-tempered-v1",
+      "visited_states": 131072,
+      "exhaustive": false,
+      "exact_characteristic_zero_family_exclusions": 1,
+      "status": "32 bounded pilots completed; flat exact score; one modular exception excluded exactly",
+      "coverage_file": "../massive-specialized/continuation/tempered-results.json",
+      "nonclaim": "No characteristic-zero exclusion inferred for modular nonsurvivors"
     }
   ],
   "no_double_counting": "local target-two cases are a subset of cluster domain; theorem coverage is not added to finite counts",
