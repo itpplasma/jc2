@@ -79,7 +79,9 @@ degree from 628--632 to 80--87 and made the remaining factorisation and
 terminal-line check finish in about 1.3 seconds per slice. All 20 corrected
 `p8q12` slices, including both signed directions, returned
 `ALL_COMPLEX_LINE_EXCLUDED` in a fresh `uv`/python-flint replay. The compact
-SHA-recorded ledger is `fast-replay.json`.
+SHA-recorded ledger is `fast-replay.json`. A 16-worker acluster replay with
+3,600-second task budgets (job `21750309`) independently verified all 20 task
+receipts and all 20 output exclusions; the raw outputs remain on the cluster.
 
 This is an exact acceleration of the same necessary complex affine-line
 calculation. It adds no new source-descent or Keller conclusion; the excluded

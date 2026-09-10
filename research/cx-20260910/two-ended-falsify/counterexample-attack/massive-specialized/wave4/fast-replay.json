@@ -415,5 +415,47 @@
         "FULL_TERMINAL_LINE_EXCLUDED"
       ]
     }
-  ]
+  ],
+  "cluster_replay": {
+    "host": "acluster",
+    "job_id": "21750309",
+    "manifest_sha256": "6fad87bcaea8def3019c1c44ab8c96662a2ba0003a81de18ed218bfafc8bd79e",
+    "task_count": 20,
+    "task_seconds": 3600,
+    "receipt_status": "VERIFIED_COMPLETE",
+    "solver_sha256": "f80bf22c85ab3dc44169c7520b82e2135223346515e7065eac81f65473b37c2f",
+    "remote_output_summary": {
+      "output_count": 20,
+      "output_statuses": {
+        "ALL_COMPLEX_LINE_EXCLUDED": 20
+      },
+      "output_sha256": {
+        "p8q12-a9b13-j10-v-1.json": "51ac79142b92e54d2c6f8522e5e8e40ddc3e6cbcf1c2220bcc171bb6e6c8afb9",
+        "p8q12-a9b13-j10-v1.json": "f443c418300720221edef4a12952e50b970b08a90165b2636a3b5ec78329668e",
+        "p8q12-a9b13-j11-v-1.json": "259ca1af2364c69407c20755c6545a8f38b8aab18b531668e8492886ad0c018b",
+        "p8q12-a9b13-j11-v1.json": "7cec7318b1242cf8d4559fc94269e3a267414894105c9b9f6b1513afbfb9e568",
+        "p8q12-a9b13-j2-v-1.json": "bc8b64b7f808b9d06d3b9cc0c447b7cc9731342f8094e9a9daf150f9062aa7e8",
+        "p8q12-a9b13-j2-v1.json": "fde9721764358053579687296a46754a4e5b4b6e58ddaeb319131d72349c17b3",
+        "p8q12-a9b13-j3-v-1.json": "fded3c104c4ee5bd89afcaad0e5b33484921a7bbae0a4f3b1a8b4ad09fb6baa3",
+        "p8q12-a9b13-j3-v1.json": "1ec1f2adc96ccf362cac45ab0638a27ae658fa92cfe217fec67dcd9505b8ec11",
+        "p8q12-a9b13-j4-v-1.json": "c4c68c0fd1da4e595d19f085684f07c4fdc737a60af87ccb686a23514b605110",
+        "p8q12-a9b13-j4-v1.json": "2b76af0f4800819b959024e5404f568e74047d50ecbe6ec41794789bc25b93de",
+        "p8q12-a9b13-j5-v-1.json": "0a82b44df294a78332f692fb5714222191487aaf7a4e6731f5310cf929fbac77",
+        "p8q12-a9b13-j5-v1.json": "48c83bdc33762d97bd87dc08272a781026edb9ebd273006e6dad4cc5a861d473",
+        "p8q12-a9b13-j6-v-1.json": "7846c2a6815cc20a2cbb6167386cc84a720e5c317c1a66ffaeaf108624cb5f4d",
+        "p8q12-a9b13-j6-v1.json": "54679a137801a80127698d3ad261ae49b45c1d7ee70bad2c6f3327f2a3045b2c",
+        "p8q12-a9b13-j7-v-1.json": "6a9c0c7cfac61a14f90bed3dfdb6d282ef93df3c6c3d7303c78d28e92a28d2e8",
+        "p8q12-a9b13-j7-v1.json": "9ba2ce50be8d90b3166138f125c9424fb297570551b0984d7e4e9fd51920a89c",
+        "p8q12-a9b13-j8-v-1.json": "6a4db7ac50c0eface8ac1e6633cbf71921c85557036c1fe726c8c9a4c2f7654f",
+        "p8q12-a9b13-j8-v1.json": "40b111a548c4bbe14f08d5d623cf3832ef54f25b2279e48ef56c53dd83e84959",
+        "p8q12-a9b13-j9-v-1.json": "706e05765d98cd3fdef58381d9ec465372d5ebcf3d3caae4152aaa6149e21770",
+        "p8q12-a9b13-j9-v1.json": "ddd705e2f940066a679260405c18df3151084769bb96c42356507c31dcf61e84"
+      },
+      "receipt_count": 20,
+      "receipt_statuses": {
+        "VERIFIED_COMPLETE": 20
+      }
+    },
+    "note": "Remote outputs are artifact-verified by the batch controller; raw run files remain on the cluster and are not committed."
+  }
 }
