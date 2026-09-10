@@ -4,6 +4,12 @@ This directory indexes coverage. It does not replace PLAN.md as the live
 research dashboard. A missing case is never inferred from a completion
 percentage, and a time limit never becomes an exclusion.
 
+`external-results.json` records published and concurrent exclusions at exact
+versions. Its trust grade and scope are part of each no-retry decision: an
+external claim may suppress duplicate computation without becoming a theorem
+proved in this repository. Validate its structure with
+`python coverage/check_external_results.py`.
+
 The canonical domain `target-two-interior-v1` contains exactly 3,264,012
 coefficient-labeled first components. Its specification, inclusive intervals
 of independently verified case IDs, and evidence hashes are recorded in
