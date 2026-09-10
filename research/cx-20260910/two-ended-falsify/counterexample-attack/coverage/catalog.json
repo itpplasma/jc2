@@ -55,6 +55,14 @@
       "coverage_file": "../massive-specialized/continuation/locus-results.json",
       "independent_review": "Repaired method and axis5 example; aggregate not independently replayed",
       "status": "bounded wave complete; no plane candidate; full C6 high space remains open"
+    },
+    {
+      "id": "wave2-finite-field-planes",
+      "scheduled_states": 32267367360,
+      "verified_coverage_count": 0,
+      "status": "submitted; no result counts imported yet",
+      "manifest": "../massive-specialized/wave2/launch.json",
+      "scope": "two nonzero high coefficients,15planes,16configs,2fields; no general complex-plane exclusion"
     }
   ],
   "no_double_counting": "local target-two cases are a subset of cluster domain; theorem coverage is not added to finite counts",

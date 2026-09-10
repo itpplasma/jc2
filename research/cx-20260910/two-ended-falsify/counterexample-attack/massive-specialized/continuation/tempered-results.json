@@ -19,7 +19,8 @@
       "seed": 202609102000,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 1
     },
     {
       "path": "returned/acluster/21749972-1/status.json",
@@ -28,7 +29,8 @@
       "seed": 202609102001,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 0
     },
     {
       "path": "returned/acluster/21749972-10/status.json",
@@ -37,7 +39,8 @@
       "seed": 202609102010,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 11
     },
     {
       "path": "returned/acluster/21749972-11/status.json",
@@ -46,7 +49,8 @@
       "seed": 202609102011,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 10
     },
     {
       "path": "returned/acluster/21749972-12/status.json",
@@ -55,7 +59,8 @@
       "seed": 202609102012,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 13
     },
     {
       "path": "returned/acluster/21749972-13/status.json",
@@ -64,7 +69,8 @@
       "seed": 202609102013,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 12
     },
     {
       "path": "returned/acluster/21749972-14/status.json",
@@ -73,7 +79,8 @@
       "seed": 202609102014,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 15
     },
     {
       "path": "returned/acluster/21749972-15/status.json",
@@ -82,7 +89,8 @@
       "seed": 202609102015,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 14
     },
     {
       "path": "returned/acluster/21749972-2/status.json",
@@ -91,7 +99,8 @@
       "seed": 202609102002,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 3
     },
     {
       "path": "returned/acluster/21749972-3/status.json",
@@ -100,7 +109,8 @@
       "seed": 202609102003,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 2
     },
     {
       "path": "returned/acluster/21749972-4/status.json",
@@ -109,7 +119,8 @@
       "seed": 202609102004,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 5
     },
     {
       "path": "returned/acluster/21749972-5/status.json",
@@ -118,7 +129,8 @@
       "seed": 202609102005,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 4
     },
     {
       "path": "returned/acluster/21749972-6/status.json",
@@ -127,7 +139,8 @@
       "seed": 202609102006,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 7
     },
     {
       "path": "returned/acluster/21749972-7/status.json",
@@ -136,7 +149,8 @@
       "seed": 202609102007,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 6
     },
     {
       "path": "returned/acluster/21749972-8/status.json",
@@ -145,7 +159,8 @@
       "seed": 202609102008,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 9
     },
     {
       "path": "returned/acluster/21749972-9/status.json",
@@ -154,7 +169,8 @@
       "seed": 202609102009,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 8
     },
     {
       "path": "returned/scluster/2600933-0/status.json",
@@ -163,7 +179,8 @@
       "seed": 202609101000,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 1
     },
     {
       "path": "returned/scluster/2600933-1/status.json",
@@ -172,7 +189,8 @@
       "seed": 202609101001,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 0
     },
     {
       "path": "returned/scluster/2600933-10/status.json",
@@ -181,7 +199,8 @@
       "seed": 202609101010,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 11
     },
     {
       "path": "returned/scluster/2600933-11/status.json",
@@ -190,7 +209,8 @@
       "seed": 202609101011,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 10
     },
     {
       "path": "returned/scluster/2600933-12/status.json",
@@ -199,7 +219,8 @@
       "seed": 202609101012,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 13
     },
     {
       "path": "returned/scluster/2600933-13/status.json",
@@ -208,7 +229,8 @@
       "seed": 202609101013,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 12
     },
     {
       "path": "returned/scluster/2600933-14/status.json",
@@ -217,7 +239,8 @@
       "seed": 202609101014,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 15
     },
     {
       "path": "returned/scluster/2600933-15/status.json",
@@ -226,7 +249,8 @@
       "seed": 202609101015,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 14
     },
     {
       "path": "returned/scluster/2600933-2/status.json",
@@ -235,7 +259,8 @@
       "seed": 202609101002,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 3
     },
     {
       "path": "returned/scluster/2600933-3/status.json",
@@ -244,7 +269,8 @@
       "seed": 202609101003,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 2
     },
     {
       "path": "returned/scluster/2600933-5/status.json",
@@ -253,7 +279,8 @@
       "seed": 202609101005,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 4
     },
     {
       "path": "returned/scluster/2600933-6/status.json",
@@ -262,7 +289,8 @@
       "seed": 202609101006,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 7
     },
     {
       "path": "returned/scluster/2600933-7/status.json",
@@ -271,7 +299,8 @@
       "seed": 202609101007,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 6
     },
     {
       "path": "returned/scluster/2600933-8/status.json",
@@ -280,7 +309,8 @@
       "seed": 202609101008,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 9
     },
     {
       "path": "returned/scluster/2600933-9/status.json",
@@ -289,7 +319,8 @@
       "seed": 202609101009,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 0
+      "exact_exclusions": 0,
+      "actual_config": 8
     },
     {
       "path": "returned/scluster/2600952-4/status.json",
@@ -298,7 +329,8 @@
       "seed": 202609101004,
       "reason": "FLAT_EXACT_SCORE_STOP",
       "visited": 4096,
-      "exact_exclusions": 1
+      "exact_exclusions": 1,
+      "actual_config": 5
     }
   ],
   "exact_family_exclusions": [
@@ -337,5 +369,12 @@
   "independent_exact_replay": {
     "engine": "SymPy 1.14.0",
     "gcd_one_verified": 1
+  },
+  "configuration_correction": {
+    "actual_config_rule": "reported config XOR1",
+    "reason": "old native core b sign opposite wrapper metadata",
+    "immutable_records": "Original specs/visits retained; apply this overlay when interpreting their configurations",
+    "modular_exception": "Actual config5 b+1 also excluded by exact gcd1; prior config4 gcd1 remains a separate valid exclusion",
+    "followup": "../wave2/tempered-config-correction.json"
   }
 }
