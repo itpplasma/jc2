@@ -1,12 +1,10 @@
 // I_hat sector 2_3_2_3: alpha=2 beta=3 p=2 q=3 Delta=1 n=6 m=9
 // centered-chart descent-parameterized construction
+// grading: std, engine: slimgb
 // variables (73): a_0_0,a_0_1,a_0_2,a_0_3,a_1_0,a_1_1,a_1_2,a_1_3,a_1_4,a_2_0,a_2_1,a_2_2,a_2_3,a_2_4,a_3_0,a_3_1,a_3_2,a_3_3,a_4_0,a_4_1,a_4_2,a_5_0,a_5_1,a_6_0,b_0_0,b_0_1,b_0_2,b_0_3,b_0_4,b_0_5,b_1_0,b_1_1,b_1_2,b_1_3,b_1_4,b_1_5,b_1_6,b_2_0,b_2_1,b_2_2,b_2_3,b_2_4,b_2_5,b_2_6,b_3_0,b_3_1,b_3_2,b_3_3,b_3_4,b_3_5,b_3_6,b_4_0,b_4_1,b_4_2,b_4_3,b_4_4,b_4_5,b_5_0,b_5_1,b_5_2,b_5_3,b_5_4,b_6_0,b_6_1,b_6_2,b_6_3,b_7_0,b_7_1,b_7_2,b_8_0,b_8_1,b_9_0,kappa
 // generators: 119
-option(prot);
 int t0;
-
-// --- standard grading (all weights 1), char 32003 ---
-ring R_std = 32003, (a_0_0,a_0_1,a_0_2,a_0_3,a_1_0,a_1_1,a_1_2,a_1_3,a_1_4,a_2_0,a_2_1,a_2_2,a_2_3,a_2_4,a_3_0,a_3_1,a_3_2,a_3_3,a_4_0,a_4_1,a_4_2,a_5_0,a_5_1,a_6_0,b_0_0,b_0_1,b_0_2,b_0_3,b_0_4,b_0_5,b_1_0,b_1_1,b_1_2,b_1_3,b_1_4,b_1_5,b_1_6,b_2_0,b_2_1,b_2_2,b_2_3,b_2_4,b_2_5,b_2_6,b_3_0,b_3_1,b_3_2,b_3_3,b_3_4,b_3_5,b_3_6,b_4_0,b_4_1,b_4_2,b_4_3,b_4_4,b_4_5,b_5_0,b_5_1,b_5_2,b_5_3,b_5_4,b_6_0,b_6_1,b_6_2,b_6_3,b_7_0,b_7_1,b_7_2,b_8_0,b_8_1,b_9_0,kappa), dp;
+ring R = 32003, (a_0_0,a_0_1,a_0_2,a_0_3,a_1_0,a_1_1,a_1_2,a_1_3,a_1_4,a_2_0,a_2_1,a_2_2,a_2_3,a_2_4,a_3_0,a_3_1,a_3_2,a_3_3,a_4_0,a_4_1,a_4_2,a_5_0,a_5_1,a_6_0,b_0_0,b_0_1,b_0_2,b_0_3,b_0_4,b_0_5,b_1_0,b_1_1,b_1_2,b_1_3,b_1_4,b_1_5,b_1_6,b_2_0,b_2_1,b_2_2,b_2_3,b_2_4,b_2_5,b_2_6,b_3_0,b_3_1,b_3_2,b_3_3,b_3_4,b_3_5,b_3_6,b_4_0,b_4_1,b_4_2,b_4_3,b_4_4,b_4_5,b_5_0,b_5_1,b_5_2,b_5_3,b_5_4,b_6_0,b_6_1,b_6_2,b_6_3,b_7_0,b_7_1,b_7_2,b_8_0,b_8_1,b_9_0,kappa), dp;
 ideal I = 
     -6*a_5_1*b_9_0 + 4*a_6_0*b_8_1,
     -12*a_4_2*b_9_0 - 2*a_5_1*b_8_1 + 8*a_6_0*b_7_2,
@@ -128,68 +126,23 @@ ideal I =
     -10*a_0_0*b_0_1*kappa^4 + 4*a_0_0*b_0_2*kappa^5 + 15*a_0_1*b_0_0*kappa^4 - a_0_1*b_0_1*kappa^5 - 6*a_0_2*b_0_0*kappa^5,
     2*a_0_0*b_0_1*kappa^5 - 3*a_0_1*b_0_0*kappa^5;
 t0 = timer;
-ideal SB = std(I);
+ideal SB = slimgb(I);
 int gbtime = timer - t0;
 int nvars_ = nvars(basering);
 int ngens_orig = ncols(I);
 int ngens_sb = ncols(SB);
 int isunit = (ngens_sb==1 && SB[1]==1);
-"===RESULT_BEGIN===";
+"===RESULT_std_BEGIN===";
 "nvars:", nvars_;
 "ngens_orig:", ngens_orig;
 "gb_time_std:", gbtime;
 "ngens_sb_std:", ngens_sb;
-"is_unit_ideal:", isunit;
+"is_unit_ideal_std:", isunit;
 if (isunit == 0) {
   "dim_std:", dim(SB);
   "mult_std:", mult(SB);
   intvec hv = hilb(SB,1);
   "hilb_std:", hv;
 }
-"===RESULT_END===";
-
-// --- weight grading A, char 32003 ---
-ring R_A = 32003, (a_0_0,a_0_1,a_0_2,a_0_3,a_1_0,a_1_1,a_1_2,a_1_3,a_1_4,a_2_0,a_2_1,a_2_2,a_2_3,a_2_4,a_3_0,a_3_1,a_3_2,a_3_3,a_4_0,a_4_1,a_4_2,a_5_0,a_5_1,a_6_0,b_0_0,b_0_1,b_0_2,b_0_3,b_0_4,b_0_5,b_1_0,b_1_1,b_1_2,b_1_3,b_1_4,b_1_5,b_1_6,b_2_0,b_2_1,b_2_2,b_2_3,b_2_4,b_2_5,b_2_6,b_3_0,b_3_1,b_3_2,b_3_3,b_3_4,b_3_5,b_3_6,b_4_0,b_4_1,b_4_2,b_4_3,b_4_4,b_4_5,b_5_0,b_5_1,b_5_2,b_5_3,b_5_4,b_6_0,b_6_1,b_6_2,b_6_3,b_7_0,b_7_1,b_7_2,b_8_0,b_8_1,b_9_0,kappa), wp(1,1,1,1,1,1,1,1,1,2,2,2,2,2,3,3,3,3,4,4,4,5,5,6,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,3,3,3,3,3,3,3,4,4,4,4,4,4,5,5,5,5,5,6,6,6,6,7,7,7,8,8,9,1);
-
-ideal I = imap(R_std, I);
-t0 = timer;
-ideal SB = std(I);
-int gbtime = timer - t0;
-int ngens_sb = ncols(SB);
-int isunit = (ngens_sb==1 && SB[1]==1);
-"===RESULT_A_BEGIN===";
-"gb_time_A:", gbtime;
-"ngens_sb_A:", ngens_sb;
-"is_unit_ideal_A:", isunit;
-if (isunit == 0) {
-  "dim_A:", dim(SB);
-  "mult_A:", mult(SB);
-  intvec hv = hilb(SB,1);
-  "hilb_A:", hv;
-}
-"===RESULT_A_END===";
-setring R_std;
-
-// --- weight grading B, char 32003 ---
-ring R_B = 32003, (a_0_0,a_0_1,a_0_2,a_0_3,a_1_0,a_1_1,a_1_2,a_1_3,a_1_4,a_2_0,a_2_1,a_2_2,a_2_3,a_2_4,a_3_0,a_3_1,a_3_2,a_3_3,a_4_0,a_4_1,a_4_2,a_5_0,a_5_1,a_6_0,b_0_0,b_0_1,b_0_2,b_0_3,b_0_4,b_0_5,b_1_0,b_1_1,b_1_2,b_1_3,b_1_4,b_1_5,b_1_6,b_2_0,b_2_1,b_2_2,b_2_3,b_2_4,b_2_5,b_2_6,b_3_0,b_3_1,b_3_2,b_3_3,b_3_4,b_3_5,b_3_6,b_4_0,b_4_1,b_4_2,b_4_3,b_4_4,b_4_5,b_5_0,b_5_1,b_5_2,b_5_3,b_5_4,b_6_0,b_6_1,b_6_2,b_6_3,b_7_0,b_7_1,b_7_2,b_8_0,b_8_1,b_9_0,kappa), wp(6,5,4,3,6,5,4,3,2,6,5,4,3,2,6,5,4,3,6,5,4,6,5,6,9,8,7,6,5,4,9,8,7,6,5,4,3,9,8,7,6,5,4,3,9,8,7,6,5,4,3,9,8,7,6,5,4,9,8,7,6,5,9,8,7,6,9,8,7,9,8,9,1);
-
-ideal I = imap(R_std, I);
-t0 = timer;
-ideal SB = std(I);
-int gbtime = timer - t0;
-int ngens_sb = ncols(SB);
-int isunit = (ngens_sb==1 && SB[1]==1);
-"===RESULT_B_BEGIN===";
-"gb_time_B:", gbtime;
-"ngens_sb_B:", ngens_sb;
-"is_unit_ideal_B:", isunit;
-if (isunit == 0) {
-  "dim_B:", dim(SB);
-  "mult_B:", mult(SB);
-  intvec hv = hilb(SB,1);
-  "hilb_B:", hv;
-}
-"===RESULT_B_END===";
-setring R_std;
-
+"===RESULT_std_END===";
 $;

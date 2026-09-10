@@ -11,12 +11,20 @@
       "orig": {
         "num_vars": 124,
         "num_gens": 187,
-        "script": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_2_4_6_orig.sing"
+        "scripts": {
+          "std": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_2_4_6_orig_std.sing",
+          "A": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_2_4_6_orig_A.sing",
+          "B": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_2_4_6_orig_B.sing"
+        }
       },
       "hat": {
         "num_vars": 104,
         "num_gens": 209,
-        "script": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_2_4_6_hat.sing"
+        "scripts": {
+          "std": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_2_4_6_hat_std.sing",
+          "A": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_2_4_6_hat_A.sing",
+          "B": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_2_4_6_hat_B.sing"
+        }
       },
       "validation": {
         "seed": 20260910,
@@ -56,7 +64,7 @@
           }
         }
       },
-      "build_time_sec": 20.338653564453125
+      "build_time_sec": 22.429773330688477
     },
     "2_3_2_3": {
       "alpha": 2,
@@ -69,12 +77,20 @@
       "orig": {
         "num_vars": 93,
         "num_gens": 137,
-        "script": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_2_3_2_3_orig.sing"
+        "scripts": {
+          "std": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_2_3_2_3_orig_std.sing",
+          "A": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_2_3_2_3_orig_A.sing",
+          "B": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_2_3_2_3_orig_B.sing"
+        }
       },
       "hat": {
         "num_vars": 73,
         "num_gens": 119,
-        "script": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_2_3_2_3_hat.sing"
+        "scripts": {
+          "std": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_2_3_2_3_hat_std.sing",
+          "A": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_2_3_2_3_hat_A.sing",
+          "B": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_2_3_2_3_hat_B.sing"
+        }
       },
       "validation": {
         "seed": 20260910,
@@ -114,7 +130,7 @@
           }
         }
       },
-      "build_time_sec": 5.775202751159668
+      "build_time_sec": 6.5233683586120605
     },
     "1_3_2_3": {
       "alpha": 1,
@@ -127,12 +143,20 @@
       "orig": {
         "num_vars": 54,
         "num_gens": 69,
-        "script": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_3_2_3_orig.sing"
+        "scripts": {
+          "std": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_3_2_3_orig_std.sing",
+          "A": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_3_2_3_orig_A.sing",
+          "B": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_3_2_3_orig_B.sing"
+        }
       },
       "hat": {
         "num_vars": 51,
         "num_gens": 119,
-        "script": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_3_2_3_hat.sing"
+        "scripts": {
+          "std": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_3_2_3_hat_std.sing",
+          "A": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_3_2_3_hat_A.sing",
+          "B": "/home/ert/proj/jc2/research/cx-20260910/hilbert/sector_1_3_2_3_hat_B.sing"
+        }
       },
       "validation": {
         "seed": 20260910,
@@ -172,7 +196,7 @@
           }
         }
       },
-      "build_time_sec": 5.352628469467163
+      "build_time_sec": 6.0317323207855225
     }
   }
 }

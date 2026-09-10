@@ -227,3 +227,39 @@ programme is CLOSED. Its durable outputs are the exact counterexample anatomy
 universal input refuted (necessity-audit), and the family theorem with its
 etaleness mechanism. The live direction is the two-ended geometry of Section 2,
 which no lane in this programme assessed.
+
+## 9. Hilbert lane outcome, and two process errors by this controller
+
+The Hilbert lane completed. Its result confirms Section 7 empirically: of 18
+Singular attempts plus 2 Macaulay2 cross-checks, exactly ONE finished, on
+I_orig for sector (1,3,2,3) under a custom weight grading, in 12 seconds, with
+Groebner basis of size 1. That is the unit ideal, exactly what the necessity
+audit predicted from the published bounds without computing. Every attempt on
+I_hat, the actual object of interest, failed on memory or wall clock for all
+three sectors, so no Hilbert series, dimension or complete-intersection data
+was obtained for any ideal. The lane's construction work is nevertheless
+sound: it built both ideals, validated support, corner and leading-row
+reconstruction, and verified that the centered-chart log-Jacobian equation is
+equivalent to the original bracket, for all three sectors. Those validations
+are worth keeping even though the experiment is void.
+
+ERROR 1, RESOURCE. An uncapped first attempt drove one process to roughly 40 GB
+of resident memory on a shared machine within three minutes, requiring a
+safety kill; the lane then capped itself at 6 GB. This controller specified the
+experiment without a memory cap or a machine-load constraint. Any future
+computer-algebra assignment in this repository MUST carry an explicit memory
+ceiling and a wall-clock limit in the task text, not leave them to the worker
+to discover after nearly exhausting the host.
+
+ERROR 2, VERSION CONTROL. Commit a00bc8c staged the whole CX directory with
+`git add research/cx-20260910` while four lanes were still writing into it.
+That swept mid-flight files into history, which is why the lane later reported
+its own outputs as modified and six of its intermediate files as deleted.
+Nothing was lost, because the worker ran no git commands and the earlier blobs
+remain in history, but the commit does not represent a coherent state of any
+lane. Future integration must stage explicit final paths from lanes that have
+REPORTED, never a directory with live writers in it.
+
+Both errors are recorded because the repository's discipline depends on
+integration commits being coherent and on assignments being executable without
+endangering the host.

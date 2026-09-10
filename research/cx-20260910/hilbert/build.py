@@ -326,76 +326,57 @@ def sympy_to_singular(expr):
 
 
 def write_singular_script(path, ring_vars, generators, weight_a, weight_b,
-                           title, timeout_note):
-    """Write a Singular script computing, in char 32003, a standard basis
-    of the ideal and Hilbert series data under three gradings: standard
-    (all weights 1), weight_a, weight_b (both lists parallel to
-    ring_vars)."""
+                           title, timeout_note, grading='std', weights=None,
+                           engine='slimgb'):
+    """Write a Singular script computing, in char 32003, a Groebner
+    (standard) basis of the ideal in ONE grading (grading='std' for the
+    all-ones standard grading, 'A' or 'B' for a weighted wp() grading
+    using the given weights list parallel to ring_vars), reporting timing,
+    unit-ideal status, and -- only if not the unit ideal -- dimension,
+    multiplicity and Hilbert vector. Kept to one grading per file so each
+    attempt can be run and time-budgeted independently; standard-grading
+    unit-ideal status is the primary question, weighted gradings are only
+    computed by writing a separate script (see write_weighted_scripts)."""
     nv = len(ring_vars)
     varlist = ",".join(ring_vars)
-
-    def wp_ring(name, weights):
-        wl = ",".join(str(wv) for wv in weights)
-        return (
-            f'ring {name} = 32003, ({varlist}), wp({wl});\n'
-        )
-
     gens_str = ",\n    ".join(sympy_to_singular(g) for g in generators)
 
     lines = []
     lines.append(f'// {title}')
     lines.append(f'// {timeout_note}')
+    lines.append(f'// grading: {grading}, engine: {engine}')
     lines.append(f'// variables ({nv}): {varlist}')
     lines.append(f'// generators: {len(generators)}')
-    lines.append('option(prot);')
-    lines.append(f'int t0;')
-    lines.append('')
-    lines.append('// --- standard grading (all weights 1), char 32003 ---')
-    lines.append(f'ring R_std = 32003, ({varlist}), dp;')
+    lines.append('int t0;')
+    if grading == 'std':
+        lines.append(f'ring R = 32003, ({varlist}), dp;')
+    else:
+        wl = ",".join(str(wv) for wv in weights)
+        lines.append(f'ring R = 32003, ({varlist}), wp({wl});')
     lines.append(f'ideal I = \n    {gens_str};')
     lines.append('t0 = timer;')
-    lines.append('ideal SB = std(I);')
+    if engine == 'slimgb':
+        lines.append('ideal SB = slimgb(I);')
+    else:
+        lines.append('ideal SB = std(I);')
     lines.append('int gbtime = timer - t0;')
     lines.append('int nvars_ = nvars(basering);')
     lines.append('int ngens_orig = ncols(I);')
     lines.append('int ngens_sb = ncols(SB);')
     lines.append('int isunit = (ngens_sb==1 && SB[1]==1);')
-    lines.append('"===RESULT_BEGIN===";')
+    lines.append(f'"===RESULT_{grading}_BEGIN===";')
     lines.append('"nvars:", nvars_;')
     lines.append('"ngens_orig:", ngens_orig;')
-    lines.append('"gb_time_std:", gbtime;')
-    lines.append('"ngens_sb_std:", ngens_sb;')
-    lines.append('"is_unit_ideal:", isunit;')
+    lines.append(f'"gb_time_{grading}:", gbtime;')
+    lines.append(f'"ngens_sb_{grading}:", ngens_sb;')
+    lines.append(f'"is_unit_ideal_{grading}:", isunit;')
     lines.append('if (isunit == 0) {')
-    lines.append('  "dim_std:", dim(SB);')
-    lines.append('  "mult_std:", mult(SB);')
+    lines.append(f'  "dim_{grading}:", dim(SB);')
+    lines.append(f'  "mult_{grading}:", mult(SB);')
     lines.append('  intvec hv = hilb(SB,1);')
-    lines.append('  "hilb_std:", hv;')
+    lines.append(f'  "hilb_{grading}:", hv;')
     lines.append('}')
-    lines.append('"===RESULT_END===";')
-    lines.append('')
-    for label, weights in (("A", weight_a), ("B", weight_b)):
-        lines.append(f'// --- weight grading {label}, char 32003 ---')
-        lines.append(wp_ring(f'R_{label}', weights))
-        lines.append(f'ideal I = imap(R_std, I);')
-        lines.append('t0 = timer;')
-        lines.append('ideal SB = std(I);')
-        lines.append('int gbtime = timer - t0;')
-        lines.append('int ngens_sb = ncols(SB);')
-        lines.append('int isunit = (ngens_sb==1 && SB[1]==1);')
-        lines.append(f'"===RESULT_{label}_BEGIN===";')
-        lines.append(f'"gb_time_{label}:", gbtime;')
-        lines.append(f'"ngens_sb_{label}:", ngens_sb;')
-        lines.append(f'"is_unit_ideal_{label}:", isunit;')
-        lines.append('if (isunit == 0) {')
-        lines.append(f'  "dim_{label}:", dim(SB);')
-        lines.append(f'  "mult_{label}:", mult(SB);')
-        lines.append('  intvec hv = hilb(SB,1);')
-        lines.append(f'  "hilb_{label}:", hv;')
-        lines.append('}')
-        lines.append(f'"===RESULT_{label}_END===";')
-        lines.append('setring R_std;')
-        lines.append('')
+    lines.append(f'"===RESULT_{grading}_END===";')
     lines.append('$;')
     with open(path, 'w') as f:
         f.write("\n".join(lines) + "\n")
@@ -451,27 +432,29 @@ def main():
             weight_a_orig.append(i if i > 0 else 1)
             weight_b_orig.append((side_bp - j) if (side_bp - j) > 0 else 1)
 
-        orig_path = f"{HERE}/sector_{name}_orig.sing"
-        hat_path = f"{HERE}/sector_{name}_hat.sing"
-
-        write_singular_script(
-            orig_path,
-            [str(v) for v in orig['free_vars']],
-            orig['generators'],
-            weight_a_orig, weight_b_orig,
-            title=(f"I_orig sector {name}: alpha={alpha} beta={beta} "
-                   f"p={p} q={q}"),
-            timeout_note="baseline direct-coordinate construction",
-        )
-        write_singular_script(
-            hat_path,
-            [str(v) for v in hat['free_vars']],
-            hat['generators'],
-            weight_a_hat, weight_b_hat,
-            title=(f"I_hat sector {name}: alpha={alpha} beta={beta} "
-                   f"p={p} q={q} Delta={Delta} n={n} m={m}"),
-            timeout_note="centered-chart descent-parameterized construction",
-        )
+        orig_vars = [str(v) for v in orig['free_vars']]
+        hat_vars = [str(v) for v in hat['free_vars']]
+        scripts = {}
+        for ideal_label, ring_vars, gens, wa, wb, title, note in (
+            ('orig', orig_vars, orig['generators'],
+             weight_a_orig, weight_b_orig,
+             f"I_orig sector {name}: alpha={alpha} beta={beta} p={p} q={q}",
+             "baseline direct-coordinate construction"),
+            ('hat', hat_vars, hat['generators'],
+             weight_a_hat, weight_b_hat,
+             f"I_hat sector {name}: alpha={alpha} beta={beta} p={p} q={q} "
+             f"Delta={Delta} n={n} m={m}",
+             "centered-chart descent-parameterized construction"),
+        ):
+            scripts[ideal_label] = {}
+            for grading, weights in (('std', None), ('A', wa), ('B', wb)):
+                path = f"{HERE}/sector_{name}_{ideal_label}_{grading}.sing"
+                write_singular_script(
+                    path, ring_vars, gens, wa, wb, title=title,
+                    timeout_note=note, grading=grading, weights=weights,
+                    engine='slimgb',
+                )
+                scripts[ideal_label][grading] = path
 
         elapsed = time.time() - t_start
         summary['sectors'][name] = dict(
@@ -479,12 +462,12 @@ def main():
             orig=dict(
                 num_vars=len(orig['free_vars']),
                 num_gens=len(orig['generators']),
-                script=orig_path,
+                scripts=scripts['orig'],
             ),
             hat=dict(
                 num_vars=len(hat['free_vars']),
                 num_gens=len(hat['generators']),
-                script=hat_path,
+                scripts=scripts['hat'],
             ),
             validation=val,
             build_time_sec=elapsed,
