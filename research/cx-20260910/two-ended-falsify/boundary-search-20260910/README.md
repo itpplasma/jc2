@@ -12,12 +12,13 @@ filter. A finite-field inconsistency is recorded as search evidence only,
 since a rational solution can have a denominator divisible by the search
 prime; a consistent sample is only a lead and is never called a survivor.
 
-The initial run uses both dense and one-monomial sparse samples. The full
-case ledger, including exact inputs and digests, is in `evidence.json`.
+The initial run uses both dense and one-monomial sparse samples. Its compact
+ledger and deterministic record digest are in `evidence.json`.
 The exhaustive one-lower-monomial family, with both signs for every nonzero
 coefficient, was then replayed over exact `QQ`: 9,492 cases across both
-sectors, with zero consistent tail systems. Its
-ledger is `evidence-exact.json`. This is computational evidence only. The
+sectors, with zero consistent tail systems. Its compact ledger and replay
+digest are in `evidence-exact.json`; the enumerator regenerates the individual
+cases. This is computational evidence only. The
 changed regime still requires a new polynomial-part/carry proof retaining the
 terms that become polynomial when `2s>=beta`.
 
