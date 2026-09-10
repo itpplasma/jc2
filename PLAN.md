@@ -41,6 +41,41 @@ The prior boundary/ramification packet remains at
 No unreviewed argument is promoted to an independently reviewed result here.
 Unrestricted HC4 is not a prerequisite of the active direct route.
 
+### Cross-repository assessment and the final attack — 10 September 2026, evening
+
+The three repositories were read together. Outcome, with the mathematics
+recorded in dc2 (docs/keller-lift-seed-specialization-20260910.md, commit
+46b660a) and hc4 (docs/doubled-net-rank-seven-no-escape-20260910.md, commit
+2e4670a):
+
+- DC2 contains the plane residual sector as a closed stratum: on Keller
+  lifts the Weyl seed is N! times a formal-inverse coefficient, independent
+  of the potential; all of DC2's real certificates (NT, OS, VN, QT) live over
+  trivially invertible plane pairs and reduce to DC1. With JC3 false, JC4 and
+  DC3 are false, JC4 => DC2 is vacuous, and the known ladder is
+  DC2 => JC2 => DC1 with nothing above DC2. Not a JC2 producer.
+- HC4's rank-seven pivot branch is JC2 with an explicit dictionary: the
+  doubled annihilator is the double line (c,d)^2, not a (2,2,2) complete
+  intersection; its inverse system is linearity in the momenta; and the
+  Legendre transform of the doubled potential of F is the doubled potential
+  of F^-1. Not a JC2 escape. H6 is worth a paper on its own after a
+  full-chain audit and a PDF-level literature comparison.
+- JC2: (SECTOR) is the target; every further chart or normalization
+  restates it. Kappa-saturation sweeps are not sanctioned.
+
+The final attack is [the CX programme](prompts/final-attack-cx.md): extract
+the dimension-three ingredients of the explicit three-variable counterexample
+F (verified this session: det -2, F_1=(1+xy).A, the restriction to 1+xy=0 is
+an open immersion of C^* x C onto {F_1=0, F_2!=0}, three-point collision,
+generic fiber size 3), prove which are necessary for every counterexample in
+every dimension, and prove which are impossible in the plane with a named
+dimension-two step. One wave, an explicit stopping rule, and one sanctioned
+Hilbert-function experiment on the full coefficient ideal of three small
+sectors. It is the only direction found this session that is neither a
+restatement nor a special case; its probability of success is unknown and
+not claimed. The scalar-tail packet above continues to be recorded on its own
+terms; it is not part of the final attack.
+
 ### QUOTED AND CHECKED: tighter arithmetic allocation
 
 [The primary-source intake](research/scalar-tail-descent-20260910/arithmetic-intake.md)

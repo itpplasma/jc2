@@ -1,3 +1,6 @@
+# Current next-run instruction (10 September 2026, evening): use prompts/final-attack-cx.md.
+# The text below is the previous frontier prompt, retained for its recorded obstructions.
+
 # Prompt for the next frontier run
 
 Work in `itpplasma/jc2` on the unrestricted complex plane Jacobian problem.
