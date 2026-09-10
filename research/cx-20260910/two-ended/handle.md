@@ -148,3 +148,50 @@ that the strip bound delta<=alpha is unused; neither is a producer by itself.
 STILL OPEN, and untouched by this refutation: whether the FULL coupled
 equations, rather than one integer exponent, constrain the boundary valuations
 or tie the corrections at the two ends together.
+
+## 7. Independent falsifier lane: same verdict, sharper, with the structural reason
+
+The falsifier lane (research/cx-20260910/two-ended-falsify/, 3134 exact
+assertions, byte-identical in two processes) reached the refutation
+independently of Section 6 and improves on it in four ways.
+
+DECISIVE NOTATION TEST, verified again here. On this packet's own control
+W=t^2-v^-2, A=W^2+vt, B=W^3+(3/2)vtW+(3/8)v^2:
+
+    Res(A,B)      = -(3v^8+256)/4096      NOT a Laurent monomial
+    Res(A_t,B_t)  = -1728 v^5             a Laurent monomial
+
+Only the derivative reading makes the packet's own statement true. This settles
+the notation beyond the two textual arguments already recorded.
+
+CHECK 1 REPAIRED, NOT MERELY CORRECTED. With weight (n-1)(m-1) the step is
+PROVED, and the subtlety this note flagged as load-bearing is a non-issue: the
+resultant is ISOBARIC, not merely filtered, so its top-weight part is the whole
+polynomial and specialisation to the symbol is monomialwise; a vanishing a_j is
+not a special case. The lane also verified deg_z v_r <= delta*r does hold, and
+that Section 4 of the source silently uses both delta>0 and epsilon<0.
+
+CORRECTION TO SECTION 2 OF THIS NOTE. Because the Laurent unit is the resultant
+of the DERIVATIVES, the relevant degeneration is gcd(A_*',B_*')=D^(a-1)D' of
+degree n-1, not the divisibility A_*|B_*. The divisibility is true and its
+bookkeeping is confirmed, but it is not what the argument needs.
+
+SHARPENED AND STILL EMPTY. The drop lemma
+ord_x Res_w(F,G) >= deg gcd(F(0,.),G(0,.)) gives a drop of at least n-1 per end,
+attained, hence n-1 <= N <= (n-1)(m-2). Over 323718 sectors with beta<=40,
+alpha coprime, p<q<=40 nondividing, ZERO are excluded in the literal,
+weight-corrected or sharpened forms; 264781 pass the published filters and
+50547 also pass Moskowicz, with zero excluded among them. The literal condition
+is vacuous, the corrected one removes two endpoints, the sharpened one leaves
+at least (n-1)(m-3)+1 >= 10 admissible values.
+
+THE STRUCTURAL REASON, which is the durable output. Emptying the interval needs
+a total drop exceeding (n-1)(m-1); the degeneration supplies only 2(n-1). The
+shortfall is a factor (m-1)/2. The resultant's weight is quadratic in the
+degrees while the drop available from a common derivative factor is linear, so
+NO squeeze of this shape can close, at any degree, however the endpoints are
+sharpened. Any future proposal comparing a weighted degree at infinity with an
+order at zero must beat that quadratic-versus-linear gap or it is dead on
+arrival.
+
+Both independent refutations agree. The handle is closed.

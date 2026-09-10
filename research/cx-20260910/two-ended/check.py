@@ -532,6 +532,18 @@ SCAN = {
     "N": "0..(n-1)(m-1)",
 }
 
+def count_open_interval(lo_excl_num, hi_excl_num, beta, C, Nmax):
+    """Number of integers N in [0, Nmax] with lo_excl_num < beta*N - C < hi_excl_num.
+    All arguments are integers; the two outer bounds are strict."""
+    # beta*N > lo_excl_num + C  ->  N >= floor((lo+C)/beta) + 1
+    lo = (lo_excl_num + C) // beta + 1
+    # beta*N < hi_excl_num + C  ->  N <= ceil((hi+C)/beta) - 1
+    hi = -((-(hi_excl_num + C)) // beta) - 1
+    lo = max(lo, 0)
+    hi = min(hi, Nmax)
+    return max(0, hi - lo + 1), lo, hi
+
+
 tot = 0
 excl_literal = 0
 excl_corrected = 0
@@ -540,9 +552,12 @@ tot_pub = 0
 excl_sharp_pub = 0
 tot_intake = 0
 excl_sharp_intake = 0
+excl_literal_pub = 0
+excl_corrected_pub = 0
 examples = {"literal": [], "corrected": [], "sharp": [],
             "sharp_published": [], "sharp_intake": []}
 witness = []
+min_slack_sharp = None
 
 for beta in range(2, 41):
     for alpha in range(1, beta):
@@ -556,56 +571,61 @@ for beta in range(2, 41):
                 n, m = beta * p, beta * q
                 W = (n - 1) * (m - 1)
                 tot += 1
-                # r = beta*N - L*(n-1)*(m-1)
-                # (TE-literal, handle.md as written, weight n*m, with the only
-                #  available two-sided bounds eps >= -L and delta <= alpha):
-                lit = [N for N in range(0, W + 1)
-                       if -L * n * m < beta * N - L * W < alpha * n * m]
-                # (TE-corrected): weight (n-1)(m-1) instead of n*m
-                cor = [N for N in range(0, W + 1)
-                       if -L * W < beta * N - L * W < alpha * W]
-                # (TE-sharp): symbol drop >= n-1 at both ends, in the x=z^beta
-                # chart:  n-1 <= N <= (n-1)*(m-2)
-                shp_lo, shp_hi = n - 1, (n - 1) * (m - 2)
-                shp_nonempty = shp_lo <= min(shp_hi, W)
-                if not lit:
+                C = L * W                      # r = beta*N - C
+                # (TE) literally as written in handle.md Section 4 (weight n*m),
+                # closed with the only two-sided bounds available, eps >= -L and
+                # delta <= alpha:   -L*n*m < r < alpha*n*m
+                cl, _, _ = count_open_interval(-L * n * m, alpha * n * m, beta, C, W)
+                # (TE) with the weight repaired to (n-1)(m-1):
+                #   -L*W < r < alpha*W
+                cc, _, _ = count_open_interval(-L * W, alpha * W, beta, C, W)
+                # (TE) sharpened by the drop lemma, stated directly on N:
+                #   n-1 <= N <= (n-1)*(m-2)
+                slo, shi = n - 1, min((n - 1) * (m - 2), W)
+                cs = max(0, shi - slo + 1)
+                if cl == 0:
                     excl_literal += 1
                     if len(examples["literal"]) < 5:
                         examples["literal"].append([alpha, beta, p, q])
-                if not cor:
+                if cc == 0:
                     excl_corrected += 1
                     if len(examples["corrected"]) < 5:
                         examples["corrected"].append([alpha, beta, p, q])
-                if not shp_nonempty:
+                if cs == 0:
                     excl_sharp += 1
                     if len(examples["sharp"]) < 5:
                         examples["sharp"].append([alpha, beta, p, q])
-                # published filters
+                if min_slack_sharp is None or cs < min_slack_sharp[0]:
+                    min_slack_sharp = (cs, [alpha, beta, p, q])
                 degP, degQ = (alpha + beta) * p, (alpha + beta) * q
-                G = (alpha + beta) * gcd(p, q)
-                pub = (max(degP, degQ) >= 108 and G >= 16 and
-                       not (G % 2 == 0 and is_prime(G // 2)))
+                Gd = (alpha + beta) * gcd(p, q)
+                pub = (max(degP, degQ) >= 108 and Gd >= 16 and
+                       not (Gd % 2 == 0 and is_prime(Gd // 2)))
                 if pub:
                     tot_pub += 1
-                    if not shp_nonempty:
+                    if cs == 0:
                         excl_sharp_pub += 1
                         if len(examples["sharp_published"]) < 5:
                             examples["sharp_published"].append([alpha, beta, p, q])
-                # Moskowicz intake filter from arithmetic-intake.md
+                    if cl == 0:
+                        excl_literal_pub += 1
+                    if cc == 0:
+                        excl_corrected_pub += 1
                 intake = (gcd(p, q) >= 3 and p not in (1, 4) and q not in (1, 4)
                           and not is_prime(p) and not is_prime(q))
                 if pub and intake:
                     tot_intake += 1
-                    if not shp_nonempty:
+                    if cs == 0:
                         excl_sharp_intake += 1
-                if len(witness) < 12 and pub and intake:
-                    witness.append({"alpha": alpha, "beta": beta, "p": p, "q": q,
-                                    "n": n, "m": m, "W": W,
-                                    "sharp_range": [shp_lo, min(shp_hi, W)],
-                                    "n_admissible_N_literal": len(lit),
-                                    "n_admissible_N_corrected": len(cor),
-                                    "n_admissible_N_sharp":
-                                        max(0, min(shp_hi, W) - shp_lo + 1)})
+                        if len(examples["sharp_intake"]) < 5:
+                            examples["sharp_intake"].append([alpha, beta, p, q])
+                    if len(witness) < 12:
+                        witness.append({"alpha": alpha, "beta": beta, "p": p, "q": q,
+                                        "n": n, "m": m, "N_max_(n-1)(m-1)": W,
+                                        "sharp_N_range": [slo, shi],
+                                        "n_admissible_N_literal": cl,
+                                        "n_admissible_N_corrected": cc,
+                                        "n_admissible_N_sharpened": cs})
 
 G_records = {
     "scan_ranges": SCAN,
@@ -615,6 +635,10 @@ G_records = {
     "excluded_by_TE_sharpened": excl_sharp,
     "sectors_passing_published_filters": tot_pub,
     "excluded_by_TE_sharpened_among_published": excl_sharp_pub,
+    "excluded_by_TE_literal_among_published": excl_literal_pub,
+    "excluded_by_TE_weight_corrected_among_published": excl_corrected_pub,
+    "min_number_of_admissible_N_sharpened": min_slack_sharp[0],
+    "min_number_of_admissible_N_sharpened_at": min_slack_sharp[1],
     "sectors_passing_published_and_moskowicz": tot_intake,
     "excluded_among_those": excl_sharp_intake,
     "examples_excluded": examples,
@@ -630,6 +654,69 @@ check("G.corrected_vacuous", excl_corrected == 0, excl_corrected)
 check("G.sharp_vacuous", excl_sharp == 0, excl_sharp)
 
 # ----------------------------------------------------------------------------
+# GROUP H : the explicit ramified control of theorems.md Section 3.1
+# ----------------------------------------------------------------------------
+print("== GROUP H : the v-control W=t^2-v^-2 ==", file=sys.stderr)
+v = sp.Symbol("v")
+Wc = t**2 - v**-2
+Ac = sp.expand(Wc**2 + v * t)
+Bc = sp.expand(Wc**3 + sp.Rational(3, 2) * v * t * Wc + sp.Rational(3, 8) * v**2)
+brk = sp.simplify(sp.diff(Ac, v) * sp.diff(Bc, t) - sp.diff(Ac, t) * sp.diff(Bc, v))
+check("H.bracket", sp.simplify(brk + sp.Rational(3, 4) * v**2) == 0, brk)
+Rder = sp.simplify(sp.resultant(sp.diff(Ac, t), sp.diff(Bc, t), t))
+Rplain = sp.simplify(sp.resultant(Ac, Bc, t))
+check("H.res_der_is_monomial_1728v5",
+      sp.simplify(sp.Abs(Rder) - 1728 * v**5) == 0 or
+      sp.simplify(Rder + 1728 * v**5) == 0 or
+      sp.simplify(Rder - 1728 * v**5) == 0, Rder)
+check("H.res_plain_is_NOT_a_monomial",
+      len(sp.Poly(sp.numer(sp.cancel(Rplain)), v).monoms()) > 1, Rplain)
+nH, mH = 4, 6
+uH = {2: sp.cancel(Ac.coeff(t, 2)), 3: sp.cancel(Ac.coeff(t, 1)),
+      4: sp.cancel(Ac.coeff(t, 0))}
+
+
+def laurent_deg_ord_lc(e):
+    num, den = sp.fraction(sp.cancel(e))
+    pn, pd = sp.Poly(num, v), sp.Poly(den, v)
+    d = int(pn.degree() - pd.degree())
+    o = int(min(mo[0] for mo in pn.monoms()) - min(mo[0] for mo in pd.monoms()))
+    lc = sp.LC(pn, v) / sp.LC(pd, v)
+    return d, o, lc
+
+
+degs, ords, lcs = {}, {}, {}
+for j, e in uH.items():
+    degs[j], ords[j], lcs[j] = laurent_deg_ord_lc(e)
+delta_c = max(Fraction(degs[j], j) for j in uH)
+eps_c = min(Fraction(ords[j], j) for j in uH)
+WH = (nH - 1) * (mH - 1)
+rH = laurent_deg_ord_lc(Rder)[0]
+check("H.r_equals_delta_times_weight", Fraction(rH) == delta_c * WH,
+      "r=%d, delta*(n-1)(m-1)=%s" % (rH, delta_c * WH))
+check("H.r_differs_from_delta_times_nm", Fraction(rH) != delta_c * nH * mH,
+      "delta*n*m=%s" % (delta_c * nH * mH))
+asym = {j: (lcs[j] if Fraction(degs[j], j) == delta_c else sp.Integer(0)) for j in uH}
+Astar_c = sp.expand(gen_A(nH, asym))
+mults = [e for (_, e) in sp.factor_list(Astar_c, t)[1]]
+check("H.symbol_squarefree", max(mults) == 1,
+      "A_* = %s has repeated factors" % sp.factor(Astar_c))
+note("control: delta=%s, eps=%s, r=deg_v Res(A_t,B_t)=%d = delta*(n-1)(m-1)=%s "
+     "(delta*n*m would be %s); A_* = %s is squarefree, so no degeneration and no drop"
+     % (delta_c, eps_c, rH, delta_c * WH, delta_c * nH * mH, sp.factor(Astar_c)))
+H_records = {"u_laurent_degrees": degs, "u_laurent_orders": ords,
+             "delta": str(delta_c), "eps": str(eps_c),
+             "Res_A_t_B_t": str(sp.factor(Rder)),
+             "Res_A_B": str(sp.factor(Rplain)),
+             "r": rH, "weight_(n-1)(m-1)": WH,
+             "delta_times_weight": str(delta_c * WH),
+             "delta_times_nm": str(delta_c * nH * mH),
+             "A_star": str(sp.factor(Astar_c)),
+             "comment": ("Res(A_t,B_t) is the Laurent monomial of theorems.md 3.1 while "
+                         "Res(A,B) is not a monomial at all: this fixes A_t,B_t as "
+                         "DERIVATIVES and gives r = delta*(n-1)(m-1), not delta*n*m")}
+
+# ----------------------------------------------------------------------------
 out = {
     "passed": PASS,
     "failed": len(FAIL),
@@ -641,6 +728,7 @@ out = {
     "E_drop_lemma": E_records,
     "F_bookkeeping": F_records,
     "G_arithmetic_scan": G_records,
+    "H_control": H_records,
     "notes": NOTES,
 }
 print(json.dumps(out, indent=1, sort_keys=True))
