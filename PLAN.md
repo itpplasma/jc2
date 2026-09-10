@@ -36,3 +36,15 @@ A separate all-degree non-Keller family satisfies the tested leading equations b
 The native checker passed 329 exact assertions in two fresh processes with identical output. Its executed bytes match committed blob 09310f41023bf94e0670c9b5a172ed7004877654; [evidence](research/coefficient-jc2-20260910/evidence.json) and [outcome](research/coefficient-jc2-20260910/OUTCOME.md) record the boundary. No cluster searches, recursive dependency download, archive replay, Lean build, or independent review are claimed in this run.
 
 New deductions remain AUTHOR PROOF, independent review pending. The original unrestricted JC2 theorem is NOT closed. Do not restart the false translated-top bridge, demand termwise absence of rational slices, or treat more finite-degree computations as the missing arbitrary-degree theorem.
+
+
+### Integrated research and current allocation
+
+See [branch intake](research/coefficient-jc2-20260910/branch-intake.md) for all
+remaining JC2/HC4 research branches, evidence limits, and the newer pinned HC4
+source. The active mathematical investigation is the exact Magnus dictionary
+and Laurent recurrence, with Newton/Wronskian fusion owned by a separate agent.
+Do not assume the narrow-vertex theorem orders all remainder coefficients.
+Existing bounded cluster jobs 2594876 (scluster) and 21749576 (acluster) continue;
+[their frozen inputs and retrieval paths](research/cluster-certificate-search-20260910/README.md)
+are preserved. Their outputs are experiments until exact replay and lifting.

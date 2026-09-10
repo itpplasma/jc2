@@ -4,10 +4,11 @@
   "source_snapshots": [
     {
       "repository": "itpplasma/hc4",
-      "commit": "a6e5159ca69d3de8ee281bf4c29314b38abfd845",
+      "commit": "4a8821bc20992122f5d7056af79c75f8acdae510",
       "path": "external/hc4-paper-source",
       "transport": "Git submodule, exact original source revision",
-      "scope": "Complete original paper repository including binary certificates, scripts, reviews and provenance; NOT an ordinary-file copy of the archive into JC2"
+      "scope": "Complete original paper repository including binary certificates, scripts, reviews and provenance; NOT an ordinary-file copy of the archive into JC2",
+      "original_transfer_commit": "a6e5159ca69d3de8ee281bf4c29314b38abfd845"
     },
     {
       "repository": "itpplasma/hc4-formal",
@@ -28,6 +29,20 @@
     "outputs_identical": true
   },
   "permissions": "Explicit user-directed same-owner internal transfer. No new public license inferred or assigned.",
-  "not_executed": ["recursive source checkout", "binary certificate archive replay", "Lean build", "cluster jobs", "independent mathematical review"],
-  "terminal_status": "Original unrestricted JC2 remains unproved; exact mixed-degree polynomial-compatibility blocker recorded."
+  "not_executed": [
+    "recursive source checkout",
+    "binary certificate archive replay",
+    "Lean build",
+    "cluster jobs",
+    "independent mathematical review"
+  ],
+  "terminal_status": "Original unrestricted JC2 remains unproved; exact mixed-degree polynomial-compatibility blocker recorded.",
+  "integration_replay": {
+    "native_assertions": 329,
+    "source_checkouts": "both initialized",
+    "hc4_boundary_assertions": [
+      178,
+      124
+    ]
+  }
 }
