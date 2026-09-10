@@ -263,3 +263,12 @@ REPORTED, never a directory with live writers in it.
 Both errors are recorded because the repository's discipline depends on
 integration commits being coherent and on assignments being executable without
 endangering the host.
+
+## 10. The staging error recurred in the commit that documented it
+
+Commit bcc85da, whose message records Error 2, itself staged
+`research/cx-20260910/` with `git add -A` while the two-ended lane was still
+writing. Its check.py and logs were captured mid-flight. Nothing is lost and
+the tree is consistent, but the snapshot is again not a reported lane state,
+and the final version must be committed when that lane reports. Documenting a
+process rule in the same action that violates it is worth recording plainly.
