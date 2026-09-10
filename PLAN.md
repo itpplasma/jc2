@@ -186,3 +186,43 @@ The local standard-library checker passed 3410 exact rational assertions in
 two byte-identical fresh-process runs, with separate binomial expansions of
 four old matrices. This is self-replay, not independent review. No cluster
 jobs or prior search counts were changed by this packet.
+
+## Paper tail-block continuation — 10 September 2026
+
+[The paper packet](research/tail-block-overlap-20260910/README.md) preserves
+concurrent `0e78ed6` and its distinct-order improvement. Proof commits are
+`a5f01ef7c369f612516482c681ffe878626d6247` and
+`52d55b982cf0df410189108b54632db10752837a`. All new general results remain
+AUTHOR PROOFS; independent review pending.
+
+**PROVED HERE at stated hypotheses:** for p=6,q=9, monic D of degree beta,
+and deg R<=beta, an explicit ordinary normalized-tail ideal identity gives
+T_(6beta-1) in (T_1,...,T_(6beta-2)). This first statement is valid over
+nonreduced Q-algebras and does not require invertible column minors.
+The subsequent field arguments exclude beta<deg R<4beta/3; resolve the
+first resonance beta=3s, deg R=4s by forced composition for s>=2; and exclude
+beta/3<s<2beta/5 by the nonzero next-block coefficient 243/(1600 a_5^2).
+
+Together, for beta>=4,
+
+    A=D^6+R, deg R<7beta/5
+
+cannot satisfy the nonzero forced scalar-tail system. All coefficients of
+D,R and every effective Magnus parameter are retained. This covers deg R
+up to 12 at beta9 and up to 15 at beta11, including the requested overlap
+families (9,12) and (11,15). It is not exclusion of an entire Keller degree
+sector or a proof of the original unrestricted inverse-residual certificate.
+
+**EXACT BOUNDARY / OPEN:** the next carry W=J-Hq(L) can no longer be discarded
+when 5s>=2beta. Its upper degree bound is 5s-2beta. A beta5,s2 control
+satisfies the first two coupled quotient equations with W=243/2 but fails
+the full tails; this refutes only the unsupported zero-carry extension.
+Next uncovered campaign degrees are 13 and 16, with carry bounds two and
+three. No universal small-remainder bound or original descent theorem was
+proved. Actual scalar survivors outside the stated range remain controls.
+
+The new checkers passed 101 exact rational assertions and 11 universal
+symbolic identities. Two fresh runs of each gave byte-identical outputs;
+source hashes and scopes are in the packet evidence files. Self-replay and
+alternative expansion algorithms are not independent mathematical review.
+Earlier cluster records, counts, files and evidence were not modified.
