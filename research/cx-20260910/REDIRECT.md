@@ -162,3 +162,68 @@ classically excluded, which by those same bounds means total degree at least
 108 and gcd at least 16, far beyond Groebner reach. The honest conclusion is
 that the experiment as conceived cannot be run at all, and the Hilbert lane
 should be closed rather than retargeted.
+
+## 8. Family lane: independent confirmation, one correction, and the closure
+
+The family lane (research/cx-20260910/family/, 107 exact checks, SymPy 1.14.0)
+completed. It confirms this controller's Phase 1 independently and by a
+different route, and it sharpens the mechanism.
+
+CONFIRMATIONS. The trace discriminant equals Disc_T(g) exactly and is
+irreducible, so the branch locus has one component; over it two of three
+sheets escape with S_3 monodromy and transposition inertia; over a triple root
+all three escape and the value is omitted; the boundary data is one component
+Z isomorphic to C^* x C with e=2, f=1, budget 3=1+2+0. It adds the structural
+reason behind the field certificate: t=y+1/x is MINUS the root of the linear
+factor L, and x=1/C'(u_L) gives g'(t)=2/x. It also supplies the identity
+Disc_T(g)=g'(t)^2 disc(q), whence the deep stratum is {3ct=2}, a C^* mapping
+onto the omitted curve (4/27c^2, 4/3c, c).
+
+CORRECTION TO THIS PACKET. README.md Section 1 states the generic degree of
+the sliced multiplication map as binomial(a+b,a). The correct value is
+|b-a|*binomial(a+b,a); the slice is one point per orbit only when |b-a|=1,
+otherwise it is a mu_{|b-a|}-cover of the quotient. The deeper point is that
+a!=b matters through ETALENESS, not through mere existence of a normalization:
+the kernel of the Sylvester differential is the orbit tangent C.(L,-Q) and
+dRes(L,-Q)=(b-a)Res, so the slice is transverse exactly when a!=b.
+
+WHY THE FAMILY NEEDS THREE VARIABLES. Target dimension two is reachable: the
+family does produce etale noninjective maps of degree at least three onto a
+plane. What fails is the SOURCE. For (1,2) the sliced source has chi_c=4,
+against chi(A^2)=1, and chi_c!=1 for every a<b with a+b<=11. This reproduces,
+by a different decomposition, the value already obtained in
+docs/all-affine-target-sections.md. The sharpest formulation the lane reached
+is that the ingredients are the coincidence stratification of the discriminant
+of a binary form, whose deepest stratum has dimension n-2, positive exactly
+when n>=3. That is Tao's informal remark made precise, for this family only.
+
+THE LAST SURVIVING INGREDIENT, AND ITS FAILURE. The lane's table leaves one
+candidate alive: a nonempty deep coalescence stratum with chi_c=0, which the
+plane forbids because BUDGET and QS put corrections at finitely many points on
+affine-line normalizations. This controller notes that it is stronger than the
+lane knew: the quartic counterexample's omitted locus {(a,-4/a,1/(2a^2)):a!=0}
+is ALSO a C^* with chi_c=0. So both known counterexamples satisfy it, unlike
+the omitted-unibranch property that the necessity audit refuted. It
+nevertheless fails universality on the same rock: it presupposes a NONEMPTY
+omitted locus, and non-injectivity gives only non-properness, never
+emptiness of some fiber. Nothing forces a counterexample to omit a value.
+
+A GENUINE DIMENSION-FREE IDENTITY, recorded because it is worth keeping and
+because it shows why counting cannot separate. Let V_k be the set of targets
+with exactly k preimages. Additivity on the target gives sum_k chi_c(V_k)=1
+and on the source sum_k k*chi_c(V_k)=1, hence
+
+    chi_c(V_0) = sum_{k>=2} (k-1) chi_c(V_k).
+
+On the cubic, chi_c(V_0)=chi_c(C^*)=0 forces chi_c(Sigma)=1, matching the
+controller's earlier computation. The identity holds in every dimension and
+therefore separates nothing by itself; it is a constraint, not a producer.
+
+CLOSURE. The stopping rule of prompts/final-attack-cx.md is now met: every
+extracted ingredient is either not universal, or plane-realizable, or refuted
+outright, and no new universal statement T(n) emerged from any lane. The CX
+programme is CLOSED. Its durable outputs are the exact counterexample anatomy
+(controller, jelonek, sheets, family), the plane omitted-point gate with its
+universal input refuted (necessity-audit), and the family theorem with its
+etaleness mechanism. The live direction is the two-ended geometry of Section 2,
+which no lane in this programme assessed.
