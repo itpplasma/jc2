@@ -266,3 +266,53 @@ If the survivor Laurent/descent problem merely restates the existing residual
 boundary condition without producing a new invariant or equation, STOP and
 reassess rather than promoting the renamed hard core as a final lemma. Do not
 replace the missing theorem by an assumed universal small-remainder bound.
+
+## Nonzero-carry classification — 10 September 2026
+
+[The new paper packet](research/nonzero-carry-20260910/README.md) retains and
+classifies the carry in the previously open (beta,deg R)=(9,13),(11,16)
+families. Proof commit `34df608dcd8da50ca7c2e1b555780f8ba6dda175` and replay
+commit `cade3f81f5a65b2a4e8612b2420e4aa7880b040b` preserve the prior history.
+All general claims remain AUTHOR PROOFS; independent review pending.
+
+**PROVED HERE at stated hypotheses:** for beta/3<s<beta/2, R=LD+E,
+deg L=s, deg E=2s, the actual carry is
+
+    W=-(9/(20a_5))*[H^2/L]_+.
+
+It is not discarded. The exact sixth-block syzygy F6=-(L/6)F1 closes the
+fifth polynomial-part equation. Eliminating the carry from the third and
+fifth equations gives
+
+    B2 L^2+B1 L+BH H+B0=0,
+    BH-(8/3)B2=5a_5/27 !=0.
+
+All B coefficients depend only on the Magnus parameters. Since
+0<deg H=3s-beta<s, distinct degrees force B2=BH=0, a contradiction.
+The zero-a_5 stratum was separately excluded by the first tails. This is
+an all-coefficient field argument, not a generic rank calculation.
+
+Together with the previous low-band and constant-H composition proofs:
+
+    p=6,q=9,beta>=4,A=D^6+R,deg R<3beta/2
+
+is excluded from the nonzero forced scalar system. Coverage is now deg R
+up to 13 for beta9 and up to 16 for beta11. The earlier 7beta/5 cutoff and
+its next-degree labels above are retained as history, not the latest scope.
+No full scalar survivor occurs in the two requested families; partial
+solutions of the first two quotient equations do not trigger the descent
+switch. Exact nonzero-W partial controls fail at T19=-153/128 and T23=729/2.
+
+**OPEN / CHANGED REGIME:** next campaign degrees are 14 and 17. At and beyond
+2s=beta, the fixed quadratic contribution gains a polynomial part, so the
+first-stratum lemma and present block cutoffs cannot be reused unchanged.
+The exact beta2 scalar survivor remains accepted. No general p,q theorem,
+universal small-remainder bound, actual Keller descent exclusion, or
+original-plane radical certificate was produced. The survivor-first guardrail
+remains binding; this result does not justify universal scalar emptiness.
+
+The symbolic checker passed 56 assertions and the independent direct-series
+checker passed 27, each in two fresh processes with byte-identical outputs.
+Remote source blob hashes match the executed local files. These are exact
+self-checks, not independent mathematical review, Lean verification, or a
+rerun of any previous cluster campaign. All earlier data remain unchanged.
