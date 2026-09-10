@@ -151,3 +151,38 @@ proof. General ring, field-degree, valuation and interval arguments are the
 written author proofs. Earlier scalar-tail 1374 checks and signed-strip 7303
 checks remain their own evidence and were not rerun by this intake. No Lean,
 new cluster run, independent reviewer or terminal JC2 proof is claimed.
+
+## Row-template restoration and adaptive certificates — 10 September 2026
+
+[The packet](research/row-template-restoration-20260910/README.md), proof commit
+`0c9ee54f653872939c89c7772abc0af951cbd7da`, preserves concurrent main `e9f4238`
+and its wave3 interior-deformation and cluster records. Its general arguments
+are AUTHOR PROOFS, independent mathematical review pending.
+
+**REFUTED at structural scope:** the fixed 13-row template remains invertible
+under arbitrary restoration of support/descent-compatible interior coefficients.
+An explicit blind-factor identity and original-polynomial controls defeat that
+claim, including controls with all six high slots nonzero. Their full tail
+matrices still have rank13. They are not Keller pairs or points of the full
+residual solution scheme; the saved pilot-factor certificates remain valid.
+
+**PROVED HERE at stated hypotheses:** for p=6,q=9, any monic degree-beta D,
+A=D^6+rho*t^2+sigma*t+tau, and beta>=5, the five rows
+
+    beta-2, beta, 2beta-2, 2beta, 3beta-4
+
+have effective determinant (5/24)*rho^4. The adjugate gives an explicit
+rho^4 membership in the normalized high-tail ideal, retaining all Magnus
+parameters. Combining with the prior linear-remainder theorem excludes the
+whole deg(R)<=2 family from the nonzero forced scalar system. More generally,
+A=D^p+R is excluded for positive deg(R) and beta>ceil(q/p)*deg(R), by distinct
+first negative orders and a triangular full-column minor.
+
+**OPEN:** forcing an arbitrary residual polynomial into that low-remainder
+range, or handling the remaining colliding-order strata. The unrestricted
+restored-coefficient ideal was not solved. No general JC2 exclusion follows.
+
+The local standard-library checker passed 3410 exact rational assertions in
+two byte-identical fresh-process runs, with separate binomial expansions of
+four old matrices. This is self-replay, not independent review. No cluster
+jobs or prior search counts were changed by this packet.
