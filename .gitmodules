@@ -1,0 +1,6 @@
+[submodule "hc4-paper-source"]
+	path = external/hc4-paper-source
+	url = https://github.com/itpplasma/hc4.git
+[submodule "hc4-formal-source"]
+	path = external/hc4-formal-source
+	url = https://github.com/itpplasma/hc4-formal.git
