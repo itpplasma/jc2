@@ -1,0 +1,228 @@
+{
+  "status": "REPLAY_PASS",
+  "cases": 24,
+  "factor_statuses": {
+    "FULL_TERMINAL_LINE_EXCLUDED": 24,
+    "EXCLUDED_BY_PRELIMINARY_EQUATIONS": 36,
+    "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR": 12
+  },
+  "scope": "24 fixed one-monomial coefficient slices in the first three colliding degrees; no simultaneous deformation or universal theorem",
+  "records": [
+    {
+      "case": "p6q9-a5b11-j6-v-1.json",
+      "sha256": "a4f0d352061826d66b8d0af3bbef7e6ac6cc77c1529a4ed0d8ab9bb746c6e9f2",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a5b11-j6-v1.json",
+      "sha256": "5d1f7d29e2edf9fcab7fff033785be6b3a9ec980affcfe4295d00aa21e5b59a0",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a5b11-j7-v-1.json",
+      "sha256": "97bb07ce0c83c5904db3cae43ef3c67be66c4c6c658bc1a0702dbe71bb171c96",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a5b11-j7-v1.json",
+      "sha256": "cd946d1dbd8a53a441cac8d72fc938a3df6e9e13ceaeb765dc963857de9feb00",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a5b11-j8-v-1.json",
+      "sha256": "3642cd782d9a9c1f0e31062e6f93961534f36f70d3f7f019d2198d9637abe089",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a5b11-j8-v1.json",
+      "sha256": "8609433250560875764e8df1742ca97d55cdc7133abe6cfe34729009b25f017b",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a5b9-j5-v-1.json",
+      "sha256": "57d363a9aee056a6773cb2b3f9ad5d36435ff5bcc0bdbba7304da62e78f7944c",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a5b9-j5-v1.json",
+      "sha256": "3486acc0f0cb5a4494fbeb83ea372e87e0e04d5b8f7a2f86bb7fbcbfe553cc0a",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a5b9-j6-v-1.json",
+      "sha256": "e01b11ecff4272e1bc9ffeb13b6521238c5d1543263ee118815bbd3e8c27d756",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a5b9-j6-v1.json",
+      "sha256": "f6d444bdd37827ebb5414de7c6ed3c28185b0d2d0bf9e0df11d5e855316b62e2",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a5b9-j7-v-1.json",
+      "sha256": "3e71f124cca8de20fbf6c757636f282745bffe9948304407b256c77da95b182a",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a5b9-j7-v1.json",
+      "sha256": "94af79202bfdb18e457bc9bbdc820ef6018fc377d04883a871937e1f411f250a",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a7b11-j6-v-1.json",
+      "sha256": "443f25e7db52d58898e98ea678558071081f1d99df75d97353b9b4dd9597282b",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a7b11-j6-v1.json",
+      "sha256": "3b21fc8a067681001b59c46e7d14ac4031c07752213863fd9c9539692de405a6",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a7b11-j7-v-1.json",
+      "sha256": "273f4bd018e95ac365f98624b009424e03eda749d4941e00282354e4b8459e88",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a7b11-j7-v1.json",
+      "sha256": "87a3403b594cfc15c18d10033b4648fc8782acf47ce569ddc17441fcc7bf320e",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a7b11-j8-v-1.json",
+      "sha256": "e712fcc5369b4a52475bc85e08d743492b1335f85295a7642d74d99015279d6a",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a7b11-j8-v1.json",
+      "sha256": "13ba3d7751bf278482392e30b164edb15ae8f30dfb175e9a4408bd28d784e2e8",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS"
+      ]
+    },
+    {
+      "case": "p6q9-a7b9-j5-v-1.json",
+      "sha256": "a21780d6be1140480e315c3d7fd262bcef6a8ba3feb43ecfa1a9bfe17cdcd939",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a7b9-j5-v1.json",
+      "sha256": "b3e6c4b14d63514d29ff9335f79fc2487b5bf28ec5b2d06ae98e2066d45fa308",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a7b9-j6-v-1.json",
+      "sha256": "b9b38d375db7836ce5537415ea441c14401625c7290fbf2a3491feca93fb49a8",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a7b9-j6-v1.json",
+      "sha256": "1039c9bd87883489d47465f281cdf929d8c9c9530ceaece8e988808a6591337a",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a7b9-j7-v-1.json",
+      "sha256": "9cb182fa73400da2d8e7eaa322e0a31e1f0192aa530da0c9c04eb1b1bb87b2df",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    },
+    {
+      "case": "p6q9-a7b9-j7-v1.json",
+      "sha256": "aee84042e9500f13943e10f2b128aa8ebe19f0de1f4e6dc62fc264bb170e06c5",
+      "factor_statuses": [
+        "FULL_TERMINAL_LINE_EXCLUDED",
+        "EXCLUDED_BY_PRELIMINARY_EQUATIONS",
+        "FULL_TAIL_EXCLUDED_BY_UNIT_MINOR"
+      ]
+    }
+  ]
+}
