@@ -49,6 +49,6 @@
     "controls_per_host": 226,
     "per_task_seconds": 60,
     "concurrency_per_host": 48,
-    "status": "submitted; mathematical promotion pending independent audit"
+    "status": "completed all96 classifications:60 computed whole-line exclusions,36 unresolved; no live jobs remaining"
   }
 }

@@ -3,6 +3,16 @@
 This packet records one research wave; PLAN.md remains the sole dashboard.
 Original unrestricted JC2 remains open. No plane Keller candidate was found.
 
+Final execution result: all 96 line tasks and their postprocessing finished.
+The repaired method computes 60 whole complex-line exclusions; 36 lines
+remain unresolved after their budgets. The repaired algorithm and the first
+axis example passed independent review, but all 96 classifications were not
+independently replayed. `locus-results.json` records the exact distinction.
+Bulk projection coefficients remain at the recorded cluster paths with SHA
+receipts; compact classifications and full-tail certificates are committed.
+No cluster jobs remain active from this wave. The next positive-proof agent
+has a bounded [handoff](../../../positive-continuation/NEXT-AGENT.md).
+
 ## Counterexample computation
 
 The tempered stochastic optimizer was actually submitted to both clusters.

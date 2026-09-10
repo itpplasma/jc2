@@ -30,5 +30,16 @@
     "exceptional_locus": 499,
     "positive_controls": "Both exact SymPy control packets passed"
   },
-  "nonclaim": "Independent agent review is not formal verification or a terminal JC2 proof."
+  "nonclaim": "Independent agent review is not formal verification or a terminal JC2 proof.",
+  "exceptional_locus_review": {
+    "reviewer": "audit_finite_order",
+    "verdict": "Scoped PASS for repaired method and axis5 replay",
+    "scope": "Projection retains drops; invertible full13 minor good-prime exclusion; constant-translation invariance; highzero theorem. Aggregate96 not independently replayed.",
+    "source_hashes": {
+      "slice_v2.py": "c851f1d36b6fe53ba7ca4c85ed57f66ab05ef519a6296a2d8840a70e84a13869",
+      "full_tail_locus.py": "4c6a011ea1e4112903f0c17c01e8889755f72c165dec0eb157678d10f931fac1",
+      "postprocess.py": "41c4d3d1ab316f35965ae5d771e051994e06b8df05b8197b38b0474664fcce1e"
+    },
+    "maintenance_note": "Future full_tail_locus changes require invalidating postprocess caches; current frozen source unchanged."
+  }
 }

@@ -46,6 +46,15 @@
       "status": "32 bounded pilots completed; flat exact score; one modular exception excluded exactly",
       "coverage_file": "../massive-specialized/continuation/tempered-results.json",
       "nonclaim": "No characteristic-zero exclusion inferred for modular nonsurvivors"
+    },
+    {
+      "id": "tail-complex-high-axes-v1",
+      "declared_complex_lines": 96,
+      "computed_excluded_lines": 60,
+      "unresolved_lines": 36,
+      "coverage_file": "../massive-specialized/continuation/locus-results.json",
+      "independent_review": "Repaired method and axis5 example; aggregate not independently replayed",
+      "status": "bounded wave complete; no plane candidate; full C6 high space remains open"
     }
   ],
   "no_double_counting": "local target-two cases are a subset of cluster domain; theorem coverage is not added to finite counts",
