@@ -12,7 +12,7 @@
   ],
   "source_sha256": {
     "verify_tuple.py": "489f77ad137663d0691afe5733f9c2bc81796b06494f54fb3621ca1b72c8063d",
-    "followup.py": "264cbe9305c8716d7662bd0689befb98a1e6c046580763f530341d6beb149ccc",
+    "followup.py": "c716a898d44a063491b47284c7f5a4dc0824208f194de2773de94dc919799719",
     "refine.py": "c1b66653d59b5057b3664859faddfd3edc1d2d1487c8c59f7ac038c5f93183ff",
     "check_followup.py": "b55c18608c60d05f721cda54b2ed4069726465e57c1d9fcd5eb1bcc3ce80314a"
   }

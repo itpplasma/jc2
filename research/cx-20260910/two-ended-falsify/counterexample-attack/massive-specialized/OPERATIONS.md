@@ -77,3 +77,15 @@ polynomials over C. The external ledger's accepted no-retry sectors are
 avoided by the declared post-125 degree choices. All complex Magnus constants
 are covered by a successful cell certificate, but the companion degree is
 the declared q=9 sector; this does not exclude arbitrarily higher companions.
+
+The controller approved the linear-remainder lemma as a provisional locally
+proved skip predicate, with independent mathematical review still pending.
+`followup.py` skips high-zero cells accordingly. Preserve the original run
+records and generate a separate theorem overlay with
+
+    python3 apply_predicate.py runs --output predicate-overlay.json
+
+This records exact resolved cell IDs/weights and any remaining cells, without
+turning theorem applications into extra enumerated or independently reviewed
+cases. Re-run the overlay after new chunks arrive; the output is a derived
+snapshot of immutable input records.

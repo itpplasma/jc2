@@ -29,7 +29,11 @@ def main():
     counts={'exact_excluded_tuples':0,'unresolved_tuples':0,'plane_keller_candidates':0}
     for pending in sorted(source.glob('*.unresolved.json')):
         for cell_result in json.loads(pending.read_text()):
-            cell=cell_result['cell'];out=root/f'cell-{cell}.jsonl';done={}
+            cell=cell_result['cell']
+            if not any(decode(cell)[0]):
+                print(json.dumps({'event':'CONTROLLER_APPROVED_PREDICATE_SKIP','cell':cell,'predicate':'linear-remainder-beta-at-least3-v1','tuple_weight':weight(cell),'review':'independent mathematical review pending'}),flush=True)
+                continue
+            out=root/f'cell-{cell}.jsonl';done={}
             if out.exists():
                 for line in out.read_text().splitlines():
                     result=json.loads(line);done[result['tuple_id']]=result
