@@ -142,3 +142,63 @@ here.
 
 This correction is recorded rather than silently patched because Section 1 was
 committed and the two lanes were dispatched against it.
+
+## 6. OUTCOME: both lanes refuted the route, for one shared reason
+
+Both lanes completed. Both refute the question of Section 2, independently and
+by different methods, and their reasons agree.
+
+DICTIONARY LANE (Theorem N, proved and script-verified). Neither chart end is a
+dicritical place, for EVERY admissible (alpha,beta,p,q) — stronger than the
+controller's Section 5 correction, which left it as a support-dependent
+dichotomy. Three independent proofs: deck invariance forces every monomial of
+A,B to satisfy r+alpha*s = 0 mod beta, and regularity at z=0 then makes the
+z^(beta-alpha-1) coefficient of the bracket vanish, contradicting
+[A,B]=c*beta*z^(beta-alpha-1); separately ord(dx^dy) at z=infinity is negative,
+which would force a negative index; separately a dicritical z=0 makes the germ
+the cyclic quotient 1/beta(1,alpha), where QS's conditions gcd(n,e)=1 and
+q=-e mod n hold identically but n<e fails identically. Also proved: every
+dicritical place has v(x)v(y)<0, and no monomial place is dicritical. So the
+boundary components are infinitely-near places INVISIBLE to the toric picture,
+and BUDGET/SR/ZC/UR/HS become untestable once the ends are gone. mu is only
+bounded: 3 <= mu <= 2*alpha*beta*p*q - (alpha+beta)min(p,q).
+
+GENUS LANE (Theorem F, proved and exhaustively verified). The generic-fiber
+rank cap can never bite. A forced violation needs E(Delta) >= 4I(Delta)+6 for
+the Newton polygon Delta, but E <= v <= 4I+5 always, using Scott's inequality.
+Verified over all 1788530 convex lattice polygons with bounding box in [0,N]^2
+for N=3..6, and over 2328 sector-admissible polygons. An explicit feasible
+configuration exists for all eight minimal sectors. Scanning alpha+beta<=24,
+6<=p<q<=60 with every recorded filter: 24162 sectors survive, ZERO excluded.
+The exclusion never bites, so it does not even inherit the caps' QUOTED status.
+The lane also handled the coordinate caveat properly (Lemma 0.1: P+bQ stays in
+the sector shape) rather than ignoring that (MW) needs generic coordinates, and
+it recorded a self-correction after its own script refuted a stronger claim.
+
+THE SHARED REASON, which is the durable output. Both lanes say the same thing
+from opposite sides: the two-line normal form controls the LEADING data — the
+Newton polygon, the corner, the aligned rows — while the boundary of the
+normalization is determined by the INTERIOR coefficients, which the rectangle
+and aligned-row theorems deliberately leave free and which carry the entire
+Puiseux data. That is why Descriptions A and B never met, and it explains this
+session's pattern rather than adding another dead end to it.
+
+POSITIVE BY-PRODUCTS RETAINED.
+- Prop N6 (genus lane): a pole-free place, i.e. a boundary line, must lie over
+  a valuation direction with alpha*u1+beta*u2<=0, the closed half-plane bounded
+  by the chart direction (beta,-alpha), unless a facial polynomial of Q cancels
+  exactly. So the chart direction is still the right one; it is the ENDS that
+  are wrong, not the direction.
+- Lemma G1 (genus lane): N+n_inf is the number of places at infinity of the
+  generic fiber, so (MW) reads rank Pic^0 = n_aff - nu_P - 1 and N counts the
+  places at infinity where Q stays finite. The first gap becomes exactly:
+  show Q has a pole at EVERY place at infinity of the generic fiber of P,
+  equivalently N=0.
+
+WHERE THIS LEAVES THE ATTACK. The interior coefficients are now identified as
+the load-bearing free data, by two independent routes. The one condition this
+repository has that acts directly on them is that grad P vanishes nowhere, from
+research/counterexample-target-20260910/critical-point-filter.md. That is the
+proposal to pursue: impose nowhere-vanishing grad P on the normal form,
+determine what it forces on the interior, and feed the result into N=0. It is
+not one of the refuted shapes, and it is a proposal, not a result.
