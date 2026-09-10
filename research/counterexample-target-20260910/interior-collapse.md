@@ -71,3 +71,52 @@ route joins the refuted list and should be reported as such.
 NON-CLAIMS: no sector is excluded here; Section 2's sector has total degrees
 (6,9) and is already classically excluded, so it is a method demonstration and
 not a new exclusion; no independent review.
+
+## 5. CORRECTION: Section 2 is WRONG. The collapse is 7 -> 4, not 7 -> 2
+
+Reported by the user with the explicit counterexample P=x^2y^4+y, which
+satisfies every support condition of Section 2 and has nowhere-vanishing
+gradient, yet is not of the form x^2y^4+ax+b. Verified here.
+
+THE ERROR. Section 2 asserts "a critical point on y=0 is avoided only if
+c10!=0". False. P_x(x,0)=c10, so if c10=0 then P_x vanishes on the WHOLE line
+y=0, and one instead needs P_y(x,0)=c11*x+c01 to be nowhere zero, i.e.
+
+    c11=0  and  c01!=0.
+
+That branch is admissible and Section 2 dropped it, then ran a cascade that
+silently presupposed c10!=0.
+
+THE CORRECTED CLASSIFICATION. With g=c13y^3+c12y^2+c11y+c10, eliminating x on
+y!=0 gives, after clearing, E(y) of y-degrees 0..6 with [y^0]=2c10^2. There are
+exactly two branches.
+
+BRANCH A, c10!=0. The lowest term of E is the constant 2c10^2, so every higher
+coefficient must vanish, and the cascade of Section 2 is then valid:
+c11=c12=c13=c01=c02=0 and
+
+    P = x^2y^4 + a x + b,   a!=0.                          (two parameters)
+
+BRANCH B, c10=0, hence c11=0 and c01!=0. Then g=c13y^3+c12y^2 and
+
+    E = y^5 [ (4c02-c13^2) y + (2c01-c12c13) ].
+
+E has no root with y!=0 exactly when precisely ONE of the two brackets
+vanishes; if both vanish then E is identically zero, P_x and P_y share a
+component, and critical points exist. So branch B is
+
+    P = x^2y^4 + c13 x y^3 + c12 x y^2 + c02 y^2 + c01 y + c00,  c01!=0,
+    with exactly one of  4c02=c13^2,  2c01=c12c13.             (four parameters)
+
+Verified: P=x^2y^4+y lies in the first case with 4c02-c13^2=0 and
+2c01-c12c13=2, and has zero critical points; two further generic members of
+each case were checked and also have none.
+
+CONSEQUENCE. The reduction is from seven free interior coefficients to a union
+of a two-parameter and a FOUR-parameter family, not to two parameters. The
+constraint is real but far weaker than Section 2 claimed, and the phrase
+"collapses almost completely" in the surrounding commit message is wrong.
+Section 3's honest verdict is unaffected: sector (1,2,3) remains open, and
+whether the constraint strengthens as alpha*p grows is still the decisive
+question. Section 2's caveat that the linear-in-x structure makes this sector
+special now cuts even harder, since even there the collapse is partial.
