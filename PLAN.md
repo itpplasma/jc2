@@ -157,3 +157,21 @@ The literal leading-Hamiltonian lift fails its divergence condition; bounded
 weight-lift degree and formal linearization do not supply local finiteness.
 Continue the full two-line lower-coefficient compatibility and resultant
 constraints; do not count this handoff as a completed symmetry producer.
+
+
+### Two-line lower-coefficient producer
+
+The [double-residue compiler](research/two-line-compatibility-20260910/residue-certificates.md)
+gives explicit finite polynomial cofactors in the ORIGINAL Jacobian generators
+for every scalar and mixed Laurent residue on the fixed monic two-line chart.
+All lower coefficients are retained. Its scoped independent review passed.
+These are genuine lower-layer ideal consequences, not sufficient conditions
+for inversion: an exact smooth-Q control has every residue zero but retains a
+holomorphic differential obstruction. Keep the full lower Jacobian equations.
+
+The active exact prototype has P_top=x^4 y^2 and Q_top=x^6 y^3. A reversible
+rational-constant elimination retained all 87 Jacobian equations and removed
+42 of 64 coefficient variables. Subsequent radical steps are being tracked
+separately, including perfect powers of polynomial combinations. The goal is
+a transferable nilpotence/degree-reduction rule; a fixed prototype success
+would not prove unrestricted JC2.
