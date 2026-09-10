@@ -84,3 +84,61 @@ recertified. Everything in Description B is likewise unreviewed, and the
 scalar-tail Section 7 that the two-ended language comes from passed exactly
 one scoped audit. A contradiction derived from both would inherit both
 statuses and would NOT be a proof of JC2 until each side is reviewed.
+
+## 5. CORRECTION by the controller, before any lane built on Section 1
+
+Section 1 is true as stated: both chart ends are places at infinity of the
+original source. But it slid, without checking, into treating them as BOUNDARY
+COMPONENTS in the sense of BUDGET. That extra step is FALSE in general, and the
+condition deciding it is explicit.
+
+BUDGET's boundary components are DICRITICAL places: those at infinity of the
+source at which P and Q remain FINITE. At the z->infinity end the valuation is
+the monomial weight v(x)=-beta, v(y)=+alpha, so
+
+    v(P) = -max over supp(P) of (beta*i - alpha*j).
+
+The corner (alpha p, beta p) lies ON the diagonal beta*i=alpha*j and contributes
+0. A support point STRICTLY BELOW that diagonal, beta*i>alpha*j, contributes a
+positive value and makes v(P)<0, i.e. P blows up and the place is NOT dicritical.
+Hence
+
+    the z->infinity chart end is a boundary component
+      <=>  supp(P) and supp(Q) have NO point strictly below the diagonal.
+
+Verified on explicit supports obeying the aligned rows: with alpha=1, beta=2,
+p=2, adding the single monomial x (the point (1,0), strictly below) gives
+v(P)=-2 and the place is not dicritical, while a support with points only on or
+above the diagonal gives v(P)=0 and it is.
+
+This meshes exactly with Theorem A of
+research/resonance-regularity-reformulation-20260910/reformulation.md, from the
+opposite side. That theorem's condition (ii), "every monomial satisfies
+beta*i>=alpha*j", says every support point is ON OR BELOW the diagonal, and it is
+equivalent to regularity of the chart coefficients. Dicriticality at
+z->infinity says every support point is ON OR ABOVE it. The two conditions
+therefore EXCLUDE EACH OTHER except in the degenerate case where every support
+point lies exactly ON the diagonal; there P and Q both lie in C[x^alpha y^beta],
+so they are algebraically dependent and the Jacobian vanishes.
+
+CONSEQUENCE FOR THE LANES. The dichotomy must be handled, not assumed away:
+
+(a) If some support point lies strictly below the diagonal, the chart ends are
+    ordinary points of the divisor at infinity where the map blows up. The
+    dicritical places lie elsewhere, at t->infinity in the chart, along the
+    balancing directions t ~ z^delta. The dictionary then has to be built for
+    THOSE places, not for the chart ends, and Section 2's question stands with
+    that substitution.
+
+(b) If no support point lies strictly below the diagonal, the chart ends are
+    genuine boundary components and Section 2's question applies literally. In
+    that case Corollary A' still forces a point strictly ABOVE the diagonal, so
+    the configuration is not degenerate.
+
+Determining which branch an actual counterexample in this sector must occupy is
+itself a question worth answering, and it may be decidable from the strip bound
+j-i <= (beta-alpha)p together with the aligned rows. Neither branch is assumed
+here.
+
+This correction is recorded rather than silently patched because Section 1 was
+committed and the two lanes were dispatched against it.
