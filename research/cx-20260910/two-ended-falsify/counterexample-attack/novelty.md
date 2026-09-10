@@ -38,3 +38,24 @@ approximate-root work, not the fact that our exact terminology is absent
 from a search result.
 
 No external code, proof text, diagrams, or formalizations were reused.
+
+## Subsequent decisive comparison
+
+The primary full text of Gwoździewicz's 1993
+[Injectivity on one line](https://arxiv.org/html/alg-geom/9305008v1)
+was subsequently read. Its Theorem 1.1 implies that a Keller map with a
+component of degree at most one on a source line is an automorphism.
+For a constant restriction, the Jacobian identity makes the other
+component affine on that line; the nonconstant linear case is immediate.
+
+This is stronger than a merely similar search idea. It supplies an old
+theorem excluding most of the exact sparse shapes we were enumerating.
+Our diagonal and mixed-support no-mate statements also follow from it:
+their relevant fiber polynomial is divisible by x with a nonconstant
+cofactor, whereas an automorphism coordinate minus a constant must be
+irreducible. Their independent short Laurent proofs may be useful, but
+their statements should not be presented as historically new exclusions.
+
+The resulting axis gates and support lower bound are useful search
+engineering and elementary consequences of existing mathematics. No
+improvement of the published general JC2 degree bounds has been proved.

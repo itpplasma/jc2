@@ -5,6 +5,14 @@ found. This packet records exact construction obstructions and exhaustive
 searches of explicitly bounded sparse families, not an exclusion of all
 polynomials in a degree sector.
 
+The subsequent [coverage and strategy packet](coverage/README.md) closes
+the entire two-lower cluster family mathematically and records cancellation
+of those jobs. Its replacement has a proved minimum support shape; the
+first 256 cases passed the line and axis gates but were excluded by exact
+mate certificates. See [the next search specification](strategy/NEXT-SEARCH.md).
+The original manifest remains the frozen first-wave record at commit
+0b3f3cd; later integration records pin their own inputs.
+
 Integration base: remote main `182b240`, pulled and read before publication.
 Its new boundary analysis rejects identifying the two chart ends with the
 removed normalization boundary and proposes constraints on interior

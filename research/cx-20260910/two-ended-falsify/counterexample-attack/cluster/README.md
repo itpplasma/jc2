@@ -1,4 +1,13 @@
-# Distributed exact search: submitted, results pending
+# Distributed exact search: canceled after mathematical exclusion
+
+Both arrays were canceled after the independently reviewed
+[family proof](../strategy/axis-residual.md) excluded every case from
+counterexample search. Completed and partial outputs remain at the remote
+paths below. `stopped-snapshot.json` records execution checkpoints; its
+counts are NOT imported independent certificate coverage. Do not restart
+this closed counterexample domain merely to complete its enumeration.
+
+The remaining text records the submitted job specification.
 
 Explicitly requested by the user on 10 September 2026. These jobs extend
 the locally completed and independently verified bounded search; they do
