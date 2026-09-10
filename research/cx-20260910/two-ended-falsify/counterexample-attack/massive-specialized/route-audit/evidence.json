@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": 19,
+  "new_proof_status": "author proofs; independent mathematical review pending",
+  "smith_control": {
+    "jacobian": -1,
+    "four_inverse_identities": true,
+    "smith": [
+      6,
+      6,
+      9
+    ],
+    "finite_source_sum": 21
+  },
+  "shared_parameter_control": "three exact samples inconsistent despite pointwise full-high-tail solutions",
+  "interpolation_control": "all allowed Magnus columns retained; scaled degree bounds and exact Vandermonde determinant checked",
+  "source_sha256": "797900ba059567af4d4cc0bee62b237dc0a89e3b309fd60a553786ae067e230c"
+}

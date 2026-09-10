@@ -1,0 +1,16 @@
+{
+  "schema": "jc2-route-audit/1",
+  "base_commit_read": "d813b92afc0f9b56055f10fe8e68be5798f02370",
+  "status": "author route audit; two scoped author lemmas passed independent agent review",
+  "files": {
+    "audit.md": "0018f662542df36d3ab4508a73d72dadaec047a42b39ff8f34b391052299af92",
+    "check.py": "3b294e2031956014bb8cf5980cdc3b3bdbf4910f96424ad1a3b0c34db8e39c7f",
+    "evidence.json": "b61b5901b55128bdc887c2cdf52bcb05a1b7e63e7e701a0f4cf161e1fb53cc18",
+    "new-lemmas.md": "797900ba059567af4d4cc0bee62b237dc0a89e3b309fd60a553786ae067e230c",
+    "independent-review.md": "0e0a1021b1882cb0f2c3b6445f6bcc48b5e401f9aa760db5c3f2acec7301c1e9"
+  },
+  "verification_command": "uv run --with sympy python research/cx-20260910/two-ended-falsify/counterexample-attack/massive-specialized/route-audit/check.py",
+  "new_cluster_jobs": [],
+  "search_action": "No replay of the closed family; first solve and stratify the complex high-coefficient exceptional locus",
+  "promotion": "controller only; no commit or push by worker"
+}
