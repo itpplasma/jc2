@@ -103,3 +103,48 @@ CRITICAL, in order:
 
 NON-CLAIMS: no exclusion of any sector, no JC2 result, no assertion that (TE)
 is nonempty or empty, and no independent review of this note.
+
+## 6. REFUTED — this handle is dead, and the error is the controller's
+
+10 September 2026, later. Merged at ea23315 / ed457c6.
+
+ERROR. Section 4 above treats Res_t(A_t,B_t) as the resultant of A and B as
+polynomials in t, and assigns it weighted degree n*m. That is wrong. In
+research/scalar-tail-descent-20260910/theorems.md the subscript is a PARTIAL
+DERIVATIVE: line 49 divides by "the monic polynomial A_t/n", which is monic
+only if A_t=dA/dt has leading coefficient n; line 71 gives the Bezout identity
+(A_z/(n s'))B_t-(B_z/(n s'))A_t=1 in A_z=dA/dz. So the Laurent unit is the
+resultant of the DERIVATIVES, of degrees n-1 and m-1, with weighted degree
+
+    D=(n-1)(m-1),   not n*m.
+
+The packet's own rescaling exponent L(n-1)(m-1) should have made this obvious
+to the controller and did not. Every numerical consequence in Section 4 above
+is void.
+
+REFUTATION OF THE CORRECTED VERSION. The concurrent work did not stop at the
+correction. It rebuilt the inequality with the full common derivative factor at
+both ends, obtaining with h=n-1 and reduced fractions epsilon<0<delta
+
+    epsilon*D + h/e_0  <=  beta*N - ell*D  <=  delta*D - h/e_infinity,
+
+and then proved, for all degrees rather than by scan, that the admissible
+interval for N has length at least
+
+    2(n-1)(m-2)/(beta*n) >= 3.
+
+This controller verified that bound independently: over beta<60, p<40, q<60 in
+the nondividing sector the minimum is exactly 3, attained at (beta,p,q)=(2,2,3),
+with zero violations. An interval of length at least one always contains an
+integer, so an admissible N always exists and the squeeze can never yield a
+contradiction.
+
+This is precisely the outcome Section 5 item 3 of this note named in advance as
+a refutation rather than a support, so it is recorded as such. The two-ended
+handle is REFUTED as a producer. What survives from the audit that motivated it
+is only the observation that the two ends are not related in the source text and
+that the strip bound delta<=alpha is unused; neither is a producer by itself.
+
+STILL OPEN, and untouched by this refutation: whether the FULL coupled
+equations, rather than one integer exponent, constrain the boundary valuations
+or tie the corrections at the two ends together.
