@@ -102,3 +102,28 @@ The 60 calibration checks and quartic replay passed repeated fresh-process
 runs, and their executed blobs match the committed sources. Self-replay is
 not independent review. This intake does not alter the current all-degree
 Magnus/Laurent allocation or justify additional bounded searches by default.
+
+
+### All-parameter tail attack: finite adapter and actual source reduction
+
+The [tail compatibility packet](research/tail-compatibility-20260910/degree-adapter.md)
+proves that the first n−1 tail equations and finite bounds deg_y p_j<=j
+already reconstruct [P,Q]=n and force every later Laurent degree bound.
+The next differential identities are consequences, not additional hypotheses.
+
+The [zero-block argument](research/tail-compatibility-20260910/recurrence-lane.md)
+excludes every coprime n,m in this system with ALL constant Magnus parameters
+retained. Its scoped independent review passed; 234 bounded binomial controls
+passed after integration. This recovers a classical degree obstruction rather
+than claiming new unrestricted progress. For noncoprime degrees, the maximal
+slope denominator is at most gcd(n,m), and the leading polynomial is a proper
+power of degree bounded by that gcd.
+
+For gcd two, [the complete split](research/tail-compatibility-20260910/gcd-two-reduction.md)
+excludes the squarefree-quadratic slope-one branch and gives an explicit
+polynomial source shear lowering BOTH degrees in the slope-one-half branch.
+The proof retains all rational-slice resonances and passed a scoped independent
+review. This excludes gcd two from a globally minimal counterexample; it does
+not assume the shear preserves the gcd or claim a complete JC2 inverse.
+The next investigation is a positive-weight extension of this actual reduction,
+not further specialization of lower Magnus parameters to zero.
