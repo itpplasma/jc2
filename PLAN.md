@@ -183,9 +183,43 @@ These are genuine lower-layer ideal consequences, not sufficient conditions
 for inversion: an exact smooth-Q control has every residue zero but retains a
 holomorphic differential obstruction. Keep the full lower Jacobian equations.
 
-The active exact prototype has P_top=x^4 y^2 and Q_top=x^6 y^3. A reversible
-rational-constant elimination retained all 87 Jacobian equations and removed
-42 of 64 coefficient variables. Subsequent radical steps are being tracked
-separately, including perfect powers of polynomial combinations. The goal is
-a transferable nilpotence/degree-reduction rule; a fixed prototype success
-would not prove unrestricted JC2.
+The fixed P_top=x^4 y^2, Q_top=x^6 y^3 prototype is now excluded by the
+[exact certificate](research/two-line-compatibility-20260910/degree-6-9-certificate/statement.md).
+Independent mathematical coverage review and algebraic replay passed. All 87
+original Jacobian rows are retained through 51 constant pivots, 13 radical
+steps and an invertible row operation; the final three-row combination is 1.
+The geometric exclusion and translation coverage are separate from the replay:
+this is not an ordinary unit certificate in the original coefficient ring.
+
+The [outer-face theorem](research/two-line-compatibility-20260910/outer-face-elimination.md)
+now removes every exterior coefficient for arbitrary aligned two-line
+multiplicities, by first-weight transition and polynomial Hamiltonian
+classification. Its independent review passed. Every actual pair is supported
+inside the two northeast-corner rectangles. This is an all-degree radical
+consequence, without an explicit exponent or cofactor, and no novelty claim.
+
+The [zero-weight extension](research/two-line-compatibility-20260910/zero-weight-boundary.md),
+also independently reviewed, removes both outer boundary rows by source
+translations when the primitive multiplicities and component powers satisfy
+the stated coprimality hypotheses. The noncoprime-power resonance is retained.
+Neither theorem permits reapplying the Keller hypothesis to interior remainders.
+
+Next producer: use full polynomial compatibility inside the rectangles. The
+prototype suggests a pole-regularity argument for depressed polynomials over
+C(x); seek a uniform mechanism, not more fixed-degree exclusions. Positive
+weights see only the same northeast corner once exterior terms are gone.
+
+### Polynomial compatibility in one variable
+
+The [quadratic-variable producer](research/two-line-compatibility-20260910/quadratic-variable/proof.md)
+has now passed independent review: every Keller pair with one component
+quadratic in a source variable is polynomially inverted, with unrestricted
+degree in the other variable. It also excludes degrees (2,2r+1), r>=1, in
+that variable. The proof uses simultaneous polynomiality to remove finite
+poles of a rational completed-square shift, then a polynomial degree identity.
+All target reductions and four inverse identities are retained. The 67+5
+exact supporting checks passed; no novelty or unrestricted JC2 claim is made.
+Together with the rectangle theorem this explains and extends the prototype
+without its large elimination chain. Follow the same pole-regularity mechanism
+for higher depressed degree; do not replace the terminal all-degree goal by a
+catalogue of bounded examples.
