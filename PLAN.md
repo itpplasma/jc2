@@ -3,222 +3,151 @@
 ## Immutable terminal target
 
 Original unrestricted JC2 over C, with all four polynomial inverse identities
-in [docs/target.md](docs/target.md), or an exact genuine plane Keller
-counterexample. The positive original-ideal target remains r_d in radical(I_d)
-for EVERY d, with ALL original coefficients of det DF-1 retained. Formal
-inverses, exact recurrences, generic finite algebras, and scoped chart
-exclusions are not this theorem.
+in docs/target.md, or an exact genuine plane Keller counterexample. The
+positive original-ideal target remains r_d in radical(I_d) for EVERY d, with
+ALL original coefficients of det DF-1 retained. A recurrence, formal inverse,
+conditional criterion or bounded certificate is not that theorem.
 
-The immediately preceding dashboard, including the concurrent residual-sector
-audit, is preserved VERBATIM in
-[the snapshot](docs/history/PLAN-before-scalar-tail-descent-20260910.md),
-using its Git blob d21eabda25b0f942783485e729847b7128c37054. Earlier snapshots,
-all research files, prior reviews, controls, and provenance remain unchanged.
+The immediately preceding dashboard is preserved VERBATIM in
+[the snapshot](docs/history/PLAN-before-residual-escape-globalization-20260910.md),
+Git blob 352e38ab08ea8a2e9e0c3d045cc9b1062ba03542. All earlier research,
+reviews, source pins, controls and snapshots remain unchanged. This dashboard
+integrates the mathematical packets 2869b7b and ea23315, preserving concurrent
+main through 4ef4c83 and its CX closure. No independent review is manufactured.
 
 ## Current mathematical position — 10 September 2026
 
-### The residual sector is the main unresolved problem
+**Original unrestricted JC2 remains OPEN. No new residual sector was excluded
+by the residual-escape comparison.** The regularity reformulation remains
+valid at its recorded scope: forcing normalization regularity contradicts
+the original Jacobian, so the proposed regularity/degree-lowering alternative
+still requires exclusion of the classical residual sector itself.
 
-Retain the conclusion of
-[the concurrent reformulation audit](research/resonance-regularity-reformulation-20260910/reformulation.md):
-normalization regularity forces a support cone which already contradicts the
-original nonzero Jacobian. Together with the relative-finiteness bridge,
-proving the proposed regularity alternative means proving residual-sector
-emptiness. It is not a routine final lemma or an already closed proof.
-Its symmetric two-chart Magnus/support equivalence is a reformulation, not
-a uniform exclusion. Keep its recorded scope, applied repairs and review
-limitations. This intake has not rerun or independently reviewed that packet.
-
-The active direct-JC2 sector uses primitive unbalanced two-line top forms,
-rectangle supports and aligned leading y rows
+The retained direct route has primitive unbalanced two-line top forms,
+rectangle supports and aligned extreme rows:
 
     P_top=(x^alpha y^beta)^p, Q_top=(x^alpha y^beta)^q,
     0<alpha<beta, gcd(alpha,beta)=1,
-    n=beta*p, m=beta*q, and p,q nondividing in a minimal counterexample.
+    n=beta*p, m=beta*q, with p,q nondividing.
 
-The prior boundary/ramification packet remains at
-[its original path](research/pole-local-resonance-20260910/README.md).
-No unreviewed argument is promoted to an independently reviewed result here.
-Unrestricted HC4 is not a prerequisite of the active direct route.
+Retain all Magnus constants, original descent jets and full Jacobian equations.
+The signed-strip packet supplies w=xy+kappa, x=z^beta, L=beta-alpha,
+k=kappa*z^-L and Ahat=x^(L*p)P(x,(w-kappa)/x), with the analogous Bhat.
+The arithmetic intake requires gcd(p,q)>=3 and neither p nor q equal to
+one, four, or a prime, without claiming these are the only literature filters.
+The full details and published degree bounds remain in the saved dashboard
+and research/scalar-tail-descent-20260910/arithmetic-intake.md.
 
-### CX closed; the live direction is the two-ended geometry — 10 September 2026, late
+## Executed residual-escape comparison
 
-The counterexample-guided programme ran to its stopping rule and is CLOSED.
-Full record in [the redirect note](research/cx-20260910/REDIRECT.md); lanes in
-research/cx-20260910/{controller,jelonek,sheets,family,necessity-audit,hilbert}.
+[Packet](research/residual-escape-globalization-20260910/README.md), with full
+arguments in [bridge.md](research/residual-escape-globalization-20260910/bridge.md).
+All new general arguments are AUTHOR PROOFS, independent review pending.
 
-PROVED / COMPUTED (author level, cross-checked between lanes): the cubic
-control's non-properness set is the single irreducible trace discriminant,
-equal to Disc_T(g); a preimage escapes exactly at a multiple root of g, so two
-of three sheets escape over its generic point and all three over the
-triple-root curve, whose image is the omitted locus, a C^*; {c=0} is NOT a
-component and the collision image is NOT on it; the boundary datum is one
-component with e=2, f=1, b=0, so 3=1+2+0.
+**PROVED HERE, at stated hypotheses:** Theorem CR upgrades the exact coefficient
+field to the ring identity
 
-REFUTED AS SEPARATING INGREDIENTS: the boundary budget and the Euler
-characteristic (both plane-permissible, controller/report.md); the omitted
-unibranch point (a second genuine Keller counterexample, Gao's quartic with
-det=2, has a nodal omitted locus; necessity-audit/, verified independently by
-this controller); the divisorial open immersion (an automorphism has it).
-Universal but plane-true: monodromy generated by generic inertia. Sole-branch
-inertia of support above mu/2 is plane-impossible by HS but not universal.
+    C[u_2(z),...,u_n(z)]=C[z,z^-1].
 
-The decisive structural reason is that Gao's construction is a FAMILY of
-unbounded degree, so any property mined from one member can be broken by
-another; the cubic and quartic already disagree at the first two members.
-A dimension-free identity worth keeping, with V_k the targets having exactly
-k preimages: chi_c(V_0) = sum_{k>=2}(k-1)chi_c(V_k). It constrains in every
-dimension and therefore separates nothing.
+It assumes the full high-tail equations, exact field C(z), Laurent-unit tail
+Jacobian and a coefficient pole at zero. The image is an entire open-and-closed
+C-star component of the high-tail scheme. Application to the residual sector
+retains the upstream scalar-tail and signed-strip proof qualifications.
+This does not prove that the component cannot occur.
 
-LIVE DIRECTION. [The two-ended handle](research/cx-20260910/two-ended/handle.md):
-an independent audit of the concurrent scalar-tail Section 7 returned PASS and
-reported that it never relates the two ends and never uses the signed-weight
-strip bound. Combining those, at both ends the smaller symbol DIVIDES the
-larger, so every subresultant vanishes, while the resultant is a nonzero
-Laurent monomial whose exponent is pinned by the rescaling. Comparing its
-degree at infinity with its order at zero squeezes one integer from both
-sides. Its load-bearing weighted-degree step is NOT yet verified, and a scan
-finding the condition satisfiable everywhere would REFUTE the handle rather
-than support it. This is a reshaping of the residual sector, not a smaller
-theorem.
+**PROVED DISTINCTION:** The coefficient cover C(z)/C(s), source-root cover
+C(z,t)/C(x,y), and Keller extension C(x,y)/C(P,Q) have different bases and
+degrees. The natural coefficient cyclic action cannot fix both original
+targets. The beta-invariant coefficient ring is C[x,x^-1], the punctured
+SOURCE line, not the finite target normalization. A full-tail Laurent control
+has coefficient degree three and geometric degree eight. It is not an
+original-polynomial Keller counterexample and does not remove descent hypotheses.
 
-### Cross-repository assessment and the final attack — 10 September 2026, evening
+**EXACT BOUNDARY COMPARISON:** A joint valuation of the ORIGINAL source field
+has finite target and no affine-source center precisely when
 
-The three repositories were read together. Outcome, with the mathematics
-recorded in dc2 (docs/keller-lift-seed-specialization-20260910.md, commit
-46b660a) and hc4 (docs/doubled-net-rank-seven-no-escape-20260910.md, commit
-2e4670a):
+    v(Ahat)>=L*p*v(x), v(Bhat)>=L*q*v(x),
+    v(x)<0 OR v(w-kappa)<v(x).
 
-- DC2 contains the plane residual sector as a closed stratum: on Keller
-  lifts the Weyl seed is N! times a formal-inverse coefficient, independent
-  of the potential; all of DC2's real certificates (NT, OS, VN, QT) live over
-  trivially invertible plane pairs and reduce to DC1. With JC3 false, JC4 and
-  DC3 are false, JC4 => DC2 is vacuous, and the known ladder is
-  DC2 => JC2 => DC1 with nothing above DC2. Not a JC2 producer.
-- HC4's rank-seven pivot branch is JC2 with an explicit dictionary: the
-  doubled annihilator is the double line (c,d)^2, not a (2,2,2) complete
-  intersection; its inverse system is linearity in the momenta; and the
-  Legendre transform of the doubled potential of F is the doubled potential
-  of F^-1. Not a JC2 escape. H6 is worth a paper on its own after a
-  full-chain audit and a PDF-level literature comparison.
-- JC2: (SECTOR) is the target; every further chart or normalization
-  restates it. Kappa-saturation sweeps are not sanctioned.
+Keep all marked-root slopes and the w=infinity chart. A coefficient end alone
+determines neither such a valuation nor a geometric inertia permutation.
+A separate original-polynomial control has identical unmarked proper-power
+limits at both ends but fails the full Keller equations. An explicit weighted
+compactification is required; the initial common-power variety is not the
+ambient full coefficient curve. This is a comparison, not boundary exclusion.
 
-The final attack is [the CX programme](prompts/final-attack-cx.md): extract
-the dimension-three ingredients of the explicit three-variable counterexample
-F (verified this session: det -2, F_1=(1+xy).A, the restriction to 1+xy=0 is
-an open immersion of C^* x C onto {F_1=0, F_2!=0}, three-point collision,
-generic fiber size 3), prove which are necessary for every counterexample in
-every dimension, and prove which are impossible in the plane with a named
-dimension-two step. One wave, an explicit stopping rule, and one sanctioned
-Hilbert-function experiment on the full coefficient ideal of three small
-sectors. It is the only direction found this session that is neither a
-restatement nor a special case; its probability of success is unknown and
-not claimed. The scalar-tail packet above continues to be recorded on its own
-terms; it is not part of the final attack.
+## The proposed two-ended integer squeeze is insufficient
 
-### QUOTED AND CHECKED: tighter arithmetic allocation
+[The executed handle check](research/residual-escape-globalization-20260910/resultant-handle-audit.md)
+reads the concurrent handle at blob b30791571b6ed9d67116d02f0d63a997d5dfd51c.
+Its FIRST ERROR is conflating Res(A,B), of weight nm, with the actual unit
+Res(A_t,B_t), of weight D=(n-1)(m-1). Correct the rescaled derivatives as well.
 
-[The primary-source intake](research/scalar-tail-descent-20260910/arithmetic-intake.md)
-checks Moskowicz arXiv:1810.08202v2, Theorems 2.6 and 2.7, in precisely the
-aligned equal-ratio chart. Her two degree/leading-coefficient invariants are
-p and q. A remaining counterexample must therefore satisfy
+After repair and the full elementary Sylvester-corank improvement, writing
+h=n-1, epsilon=-a0/e0<0 and delta=ainf/einf>0 in lowest terms gives
 
-    gcd(p,q)>=3, and neither p nor q is 1, 4, or prime.
+    epsilon*D+h/e0 <= beta*N-L*D <= delta*D-h/einf.
 
-This supersedes the broader S1/S2 allocation in the preceding dashboard;
-it does NOT claim that every pair passing these tests remains unexcluded by
-other literature. Preserve the other published degree bounds and references
-from the concurrent audit. Coprime component powers are not coprime vertical
-degrees: both vertical degrees here contain beta.
+The paper proves that the corresponding N interval has length AT LEAST THREE
+for all beta>=2, 2<=p<q and the recorded signed-strip bounds. Thus an allowed
+integer N always exists, even with that stronger drop. This is an all-degree
+feasibility proof, not a scan that merely failed to find a contradiction.
+It refutes this squeeze as a sufficient producer, not the two-ended initial
+form theorem, nor a possible stronger constraint from the full coupled system.
+The previous live-handle description is superseded by this result; its
+historical source file and the separately reported upstream audit are retained.
 
-### AUTHOR PROOFS: signed strip and exact descent jets
+## External intake and closed CX work
 
-The concurrent
-[signed-weight packet](research/signed-weight-resonance-20260910/README.md)
-proves j-i<=(beta-alpha)*p for the support of P, and similarly for Q. After
-its permitted constant y translation,
+[The scoped intake](research/residual-escape-globalization-20260910/external-intake.md)
+records Gao's paper and the actual public anatomy/weighted-recipe sources.
+The cubic, its S3 monodromy and missing curve are public mathematics, not our
+discoveries. The inspected cyclic-complement assertion conflicts with the
+verified S3 monodromy; the one-channel theorem requires its stated weight-sum
+hypothesis and does not remove x-dependent residual layers. An eliminant
+can have an extra discriminant factor without a geometric branch divisor.
+No external code or proof text was copied and no historical novelty is claimed.
 
-    L=beta-alpha, x=z^beta, k=kappa*z^-L, w=xy+kappa,
-    Ahat=x^(L*p)P(x,(w-kappa)/x), Bhat=x^(L*q)Q(x,(w-kappa)/x).
+Preserve research/cx-20260910/REDIRECT.md and its controller, family,
+necessity-audit and other completed lanes. The broad property-mining programme
+and the original small Hilbert experiment remain CLOSED. The specific budget,
+Euler, omitted-unibranch and divisorial-immersion proposals remain rejected
+at their recorded scopes. An unbounded family does NOT logically prove that
+every conceivable property can be broken by another member; no blanket
+exhaustion theorem is asserted. The prior DC2/HC4 comparison is retained in
+the saved dashboard, not newly audited or promoted by this wave.
 
-Ahat,Bhat are polynomials with exact original descent divisibilities in powers
-of w-kappa, not unrestricted auxiliary polynomial pairs. The full log-Jacobian
-and the marked initial root D0=(w-kappa)^(L*d)E, deg E=alpha*d,
-d=gcd(p,q), remain compulsory. The strip bounds poles; it does not remove them.
-Its 7303 checks and author-review boundary are its own evidence, not a replay
-by the present scalar-tail packet.
+## First unresolved mathematical task
 
-### AUTHOR DERIVATIONS: full scalar-tail determinant and finite branches
+The current continuation is
+[prompts/residual-escape-globalization.md](prompts/residual-escape-globalization.md).
+It replaces the retired CX assignment, not the immutable terminal theorem.
 
-[The new packet](research/scalar-tail-descent-20260910/README.md) retains all
-Magnus constants and proves
+Use ALL original descent and coupled equations to obtain a NEW restriction on
+the actual joint boundary valuations or their resolved global configuration,
+a valid decreasing polynomial transformation, or the all-degree original
+radical certificate. A stronger relation between the corrections at both ends
+could qualify; initial gcds, the unit resultant and the signed strip alone do
+not supply it. The full finite scalar-tail algebra, exact cyclic coefficient
+field and two-ended initial systems remain available with their original
+proof/review boundaries. No such universal exclusion has been proved here.
 
-    n^(m+n-2) det D_u(T_1,...,T_(n-1)) - Res_t(A_t,B_t)
-      belongs to (T_1,...,T_(n-3)),
-
-with explicit cofactor matrices over arbitrary Q-algebras. The ideal on the
-right is zero for n=2,3. This is a normalized-tail identity; no untracked
-original-ideal certificate is claimed.
-
-For fixed constants and a nonconstant scalar tail s, the FULL system
-T_1=...=T_(n-2)=0, T_(n-1)=s is finite etale over the function field C(s),
-for every n,m. The derivative-Bezout finiteness mechanism is credited to
-Guccione--Guccione--Valqui, Theorem 2.3, Corollary 2.4, Remark 2.5, not
-claimed as new. The determinant gives a closed rational coefficient ODE. For actual Laurent
-branches the resultant is a Laurent unit; after signed-strip rescaling it
-is a monomial in x. The exact pole control still has a unit resultant.
-Finiteness OVER A FIELD does not establish integrality at a normalization pole.
-The earlier positive-dimensional initial scheme and relative finite model
-remain relevant to escaping branches; they are not functionally free
-parameters in the full generic scalar system.
-
-In the actual chart s=eta*z^L, eta=c/(p*L), genuine original polynomial
-descent forces the marked field C(s,u_2,...,u_n,k) to equal C(z): a nontrivial
-stabilizer would make both original polynomials invariant under a diagonal
-cyclic action, killing their Jacobian at the origin. The signed strip gives
-k in C(s), hence the UNMARKED tail field has cyclic degree exactly L as well.
-That last combination retains the signed packet's author-proof dependency.
-
-A separate uniform leading-exponent argument proves
-
-    max_j(deg_z u_j/j)*(m+n-1) > L.
-
-Balanced infinity growth is impossible. An admissible Laurent branch in the
-nondividing sector would thus approach proper-power composition loci at both
-zero and infinity. This is a necessary condition, NOT an exclusion of all
-such branches.
-
-The all-parameter vertical-(4,6) and (6,9) computations give exact cubic and
-Laurent-unit contradictions. Their component powers (2,3) are already in a
-classically solved arithmetic sector. Keep them as calibration, not new
-special-case JC2 achievements or a reason for further bounded searches.
-
-## OPEN: what a genuine next result must accomplish
-
-Uniformly exclude the degree-L cyclic factors of the full scalar-tail algebra
-which are Laurent in z, satisfy the forced deck characters, ALL original
-support/descent jets, ALL remaining parameters and coupled equations, and
-have resonant degenerations at both ends; or construct an admissible polynomial
-source/target reduction with a genuinely decreasing measure. No such theorem
-is supplied in this packet. The arbitrary-degree original radical certificate
-remains an alternative terminal route, also unproved.
-
-Do not turn generic finite etaleness into integral finiteness, infer pole
-regularity from the field resultant, impose arbitrary extra ramification,
-discard surviving Magnus constants or mixed rows, or substitute polynomiality
-on a ramified cover for original descent. The exact unit-bracket non-descent
-control and all earlier controls remain active. A restored description of
-JC2 as one residual-sector statement is not evidence that most of its
-mathematical difficulty has been removed.
+Do not reopen the closed small-sector Hilbert jobs, repeat the nm-weight
+squeeze, identify the three covers, or call a newly named equivalent criterion
+a breakthrough. Normalization finiteness over a field is still not pole
+regularity over an integral base. Preserve every original coefficient and all
+Magnus parameters. A source/target coordinate change is not automatically a
+transformation of the actual finite normalization or its resolved boundary.
 
 ## Evidence boundary
 
-The scalar-tail checker passed 1374 exact assertions in two fresh processes
-with byte-identical JSON. SHA-256:
-cd606a1b75fd4740321c0207c7e79e4c6ad5b74215b66ac4dfeca583c39a7421.
-See [evidence](research/scalar-tail-descent-20260910/evidence.json).
-Counts are bounded self-checks, including 30 determinant/cofactor instances;
-the general proofs and the marked-field argument are author derivations.
-No independent review, Lean verification, new cluster result, universal
-inverse-residual certificate, or unrestricted JC2 proof is claimed.
+The comparison checker passed 61 exact assertions twice; the handle checker
+passed 58 twice. Each pair of fresh-process outputs was byte-identical under
+SymPy 1.14.0. Source hashes and actual test groups are in
+[evidence.json](research/residual-escape-globalization-20260910/evidence.json)
+and [evidence-handle.json](research/residual-escape-globalization-20260910/evidence-handle.json).
+These are 119 bounded identity checks, not independent review or an all-degree
+proof. General ring, field-degree, valuation and interval arguments are the
+written author proofs. Earlier scalar-tail 1374 checks and signed-strip 7303
+checks remain their own evidence and were not rerun by this intake. No Lean,
+new cluster run, independent reviewer or terminal JC2 proof is claimed.
