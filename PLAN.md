@@ -226,3 +226,43 @@ symbolic identities. Two fresh runs of each gave byte-identical outputs;
 source hashes and scopes are in the packet evidence files. Self-replay and
 alternative expansion algorithms are not independent mathematical review.
 Earlier cluster records, counts, files and evidence were not modified.
+
+## Survivor-first guardrail and active proof ranking — 10 September 2026
+
+[The guardrail](research/tail-block-overlap-20260910/strategy-guardrail.md)
+records the mandatory regime switch for the approximate-root programme.
+The normalized scalar-tail system must NOT be assumed universally empty:
+abstract scalar solutions are known in the canonical nondividing-degree
+setup. Therefore extending deg R < c beta is useful only while the carry
+recursion yields a new ideal certificate, forced composition/algebraic
+dependence, or a finite classification of genuine scalar survivor components.
+
+**MANDATORY SWITCH:** once a genuine survivor component appears, stop trying
+to erase it pointwise. Retain ONE fixed set of Magnus constants and ask whether
+that component admits the actual residual Keller data: Laurent coefficients
+u_j(z) in C[z,z^-1], prescribed s=eta z^(beta-alpha), the proved exact
+coefficient-field/Kummer degree at its stated scope, cyclic characters,
+original polynomial descent, marked-root data, and both endpoint systems.
+The target is contradiction or a genuine polynomial complexity reduction.
+A scalar survivor is not a Keller branch, and a Laurent branch is not yet a
+boundary valuation of the original finite normalization.
+
+**ACTIVE POSITIVE RANKING:**
+
+1. Carry recursion -> classify first genuine scalar survivors -> fixed-Magnus
+   Laurent realization -> original descent/Kummer/character/endpoints. This is
+   the preferred exploratory proof programme because it has a concrete exact
+   recursive algebra and a planned switch to constraints specific to actual
+   residual Keller maps rather than universal scalar emptiness.
+2. Same-branch critical-value/valuation route on the ORIGINAL source field.
+   This remains the strongest independent direct attack on nonproperness, but
+   still lacks the bridge controlling both target values on one escaping branch.
+3. Universal original-coefficient radical certificate r_d in radical(I_d).
+   This remains a complete terminal consumer, but no currently proved producer
+   makes it the first active attack.
+
+This ranking is research prioritization, not a percentage-complete proof claim.
+If the survivor Laurent/descent problem merely restates the existing residual
+boundary condition without producing a new invariant or equation, STOP and
+reassess rather than promoting the renamed hard core as a final lemma. Do not
+replace the missing theorem by an assumed universal small-remainder bound.
