@@ -79,3 +79,26 @@ formula, single-frame lemma, and fixed-mate proposition; see
 Newton argument and general JC2 producer are not certified by that verdict.
 The separate agent has begun `research/gm-symmetry-lift-20260910`; its initial
 commit a198504 is an active handoff, not silently promoted by this intake.
+
+### Checked external intake and exact finite lower certificates
+
+The [external paper intake](research/external-inputs-20260910/README.md) is
+committed through 22c1a64, with an HC4 companion at 7195a6b. The newer Matysiak
+SSRN leads 7229458 and 7229398 were not retrievable; their exact 5''_s premise
+and plane proof are quarantined, not accepted or declared disproved. The
+independently written divisor-block argument proves strong square-free
+extraction automatic for all complex Keller maps and gives an exact split-
+factor countercontrol. The constant-cofactor-to-inverse adapter retains its
+unproved premise; it is not a new solved producer.
+
+The external modular-to-rational method was implemented on our full native
+ideal. A 5-term functional proves r_4 not in I_4; a 48-term functional proves
+r_4^2 not in I_4, with exact pairings 6 and 72. The separate Taylor/support
+replay checks all 27 original generators and every possibly nonzero monomial
+multiple. These are full ordinary nonmembership certificates, NOT failure of
+radical membership; an eventual exponent must be at least three. A bounded
+exponent-three attempt gave no result. No job from that packet remains active.
+The 60 calibration checks and quartic replay passed repeated fresh-process
+runs, and their executed blobs match the committed sources. Self-replay is
+not independent review. This intake does not alter the current all-degree
+Magnus/Laurent allocation or justify additional bounded searches by default.
