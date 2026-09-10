@@ -8,6 +8,55 @@ The preceding dashboard is preserved VERBATIM in [the historical snapshot](docs/
 
 ## Current mathematical position — 10 September 2026
 
+### The remaining theorem is the residual sector itself — 10 September 2026
+
+[The reformulation note](research/resonance-regularity-reformulation-20260910/reformulation.md)
+proves that full regularity of the chart-Y normalization at z=0 is equivalent
+to every monomial x^i y^l of P and Q satisfying beta*i>=alpha*l (Theorem A),
+and that this already contradicts [P,Q]=c at x=0 (Corollary A'). Together
+with the reviewed relative-finiteness bridge of the noncoprime resonance
+algebra, the "regular" alternative of the boxed producer is EMPTY, and the
+producer is equivalent, modulo the reductions already recorded here, to
+
+    (SECTOR) no P,Q with rectangle supports, monic corners, aligned leading
+             y rows, [P,Q]=c!=0, and p,q not dividing each other.
+
+(SECTOR) is the plane Jacobian conjecture in its classical residual form
+(Abhyankar-Moh, Heitmann, Lee-Li Conjecture D). It is the target, not a
+lemma inside a proof of the target. In the signed-weight packet's centered
+chart this is the statement that its equation (11) can never be satisfied
+by an actual Keller pair, so proving (11) means proving (SECTOR).
+
+The same note gives the symmetric two-chart Magnus identity (Theorem B): under
+both row alignments there is one finite combination S of fractional powers
+P^(l/p), 1-p<=l<=q, whose positive-quadrant part is Q, whose remainder lies
+in the corner quadrant {i<=1-alpha p, l<=1-beta p}, and whose corner
+coefficient is c/(p(alpha-beta)); the chart-X and chart-Y Magnus constants
+agree. The converse (Theorem B') needs no chart. (SECTOR) is thereby the
+support condition (STRIP) on one finite linear combination of fractional
+powers of P, with no differential equation left. This is a restatement, not
+a producer.
+
+Sector accounting from the reviewed coprime vertical-degree theorem: with
+a=min, b=max of the two-line exponents, the case min(a,b)=1, gcd(p,q)=1 is
+excluded; what remains is (S1) min(a,b)>=2 or (S2) min(a,b)=1 with
+gcd(p,q)>=2. Published bounds any uniform theorem must exceed: maximal
+degree >=108 (Moh 100; Guccione-Guccione-Horruitiner-Valqui arXiv:2204.14178),
+gcd of degrees >=16 and not twice a prime (Heitmann 1990; Guccione-Guccione-Valqui
+arXiv:1401.1784), prime gcd and (prime)(prime)-degree automorphism theorems
+(Appelgate-Onishi, Nagata, Nakai-Baba). The repository's own sector
+exclusions (coprime vertical degrees, quadratic variable, degree (6,9)) are
+strictly weaker than these. The three-variable counterexample used as the
+dimension control leaves the plane case open (Tao, 21 July 2026).
+
+Evidence: `check.py` in that directory, 145 exact assertions in two fresh
+processes with identical stdout, SymPy 1.14.0; hashes in `evidence.json`.
+The independent audit in `audit.md` passed Theorems A, A', B, B' and
+failed the first version's claim that the bridge was unnecessary; the note
+was repaired as prescribed and not re-audited. No new exclusion, no degree-lowering transformation, no
+counterexample, and no unrestricted JC2 result.
+
+
 The active route is still direct JC2, not completion of unrestricted HC4 first. Retain the two-line reduction, the rectangle theorem, the all-parameter Magnus system, the coprime finite-algebra result, the relative finite algebra for noncoprime degrees, and all original support and mixed equations. The quadratic-variable theorem and degree-(6,9) exclusion remain scoped results, not an all-degree proof.
 
 ### PROVED HERE, author proof / independent review pending

@@ -75,3 +75,47 @@ Refreshed main at 17e5e6fa. The three archived producers (coefficient/inverse, i
 The genus-zero case is an equality (Tsen), which reproves a Razar-type criterion in three lines: rational generic fiber and irreducible fibers force N=0 and mu=1. The retained companion of each nonproper-value curve is an etale replica of that curve, and the budget correction b_j(t) is the local degree of its completed normalization above the boundary point. Genus one caps the left side by 8 through the rational Jacobian surface.
 
 The identity uses U=A^2 through unique factorization with trivial units and through H^1(U)=H^2(U)=0; it is not a consequence of finite-map topology alone. Its first missing implication is an independent upper bound on the Mordell-Weil rank, or a lower bound on the number of reducible fibers of P; the sign constraint alone does not force N=0. The exact literature statements of Razar (1979), Heitmann (1990) and Le-Weber (1995) were not checked; no priority is claimed.
+
+## Resonance-regularity reformulation — 10 September 2026
+
+Refreshed main at 2af76efc2afc0b57ccb71775ba80d6bea960f0f4. The user's summary
+described one remaining theorem: the resonance parameters k,d_2,...,d_(g-1)
+of the ramified two-line chart are regular at z=0, or the equations yield a
+degree-lowering polynomial transformation.
+
+`research/resonance-regularity-reformulation-20260910/reformulation.md`
+proves (Theorem A) that full regularity of the chart-Y normalization is
+equivalent to every monomial of P and Q satisfying beta*i>=alpha*l, and
+(Corollary A') that this already contradicts the nonzero Jacobian at x=0.
+No relative-finiteness bridge is needed. The regular alternative is therefore
+empty, and the remaining theorem is equivalent, modulo the repository's own
+reductions, to emptiness of the residual sector (SECTOR): the plane Jacobian
+conjecture in its classical Abhyankar-Moh / Heitmann / Lee-Li residual form.
+
+The same note gives the symmetric two-chart Magnus identity (Theorem B):
+under both row alignments, one finite combination S of fractional powers of P
+has Q as its positive-quadrant part, remainder in the corner quadrant
+{i<=1-alpha p, l<=1-beta p}, corner coefficient c/(p(alpha-beta)), with the
+chart-X and chart-Y Magnus constants agreeing. Its converse (Theorem B')
+needs no chart. Together they restate (SECTOR) as the support condition
+(STRIP) on a finite linear combination of fractional powers, with no
+differential equation left. This is a restatement, not a producer.
+
+Decision: the live dashboard must describe the gap as (SECTOR)/(STRIP), not
+as a regularity lemma, and must carry the published calibration (max degree
+>=108; gcd of degrees >=16 and not twice a prime; prime-gcd and
+(prime)(prime)-degree automorphism theorems), all of which exceed the
+repository's own sector exclusions. The sector accounting using the reviewed
+coprime vertical-degree theorem leaves (S1) min(a,b)>=2 and (S2) min(a,b)=1
+with gcd(p,q)>=2.
+
+Evidence: `check.py` in the same directory, 145 exact assertions, two fresh
+processes with identical stdout, SymPy 1.14.0; source SHA256
+151de3611c08713253d6bb7aa44885e58129e9c8f72fb874e59a140ef507b024 is recorded
+in `evidence.json` together with the note digest. One scoped independent
+audit is recorded in `audit.md`: PASS on Theorems A, A', B, B'; FAIL on the
+first version's claim that the relative-finiteness bridge was unnecessary for
+the boxed statement. The note now cites that reviewed bridge as an input; the
+repaired version was not re-audited. No new exclusion, no
+degree-lowering transformation, no counterexample, and no unrestricted JC2
+claim.
