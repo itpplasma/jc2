@@ -43,8 +43,39 @@ New deductions remain AUTHOR PROOF, independent review pending. The original unr
 See [branch intake](research/coefficient-jc2-20260910/branch-intake.md) for all
 remaining JC2/HC4 research branches, evidence limits, and the newer pinned HC4
 source. The active mathematical investigation is the exact Magnus dictionary
-and Laurent recurrence, with Newton/Wronskian fusion owned by a separate agent.
+and Laurent recurrence, including Newton/Wronskian fusion; the separate agent owns full G_m equivariance.
 Do not assume the narrow-vertex theorem orders all remainder coefficients.
 Existing bounded cluster jobs 2594876 (scluster) and 21749576 (acluster) continue;
 [their frozen inputs and retrieval paths](research/cluster-certificate-search-20260910/README.md)
 are preserved. Their outputs are experiments until exact replay and lifting.
+
+
+### Magnus follow-through: exact recurrence, missing coupled descent
+
+The [dictionary](research/magnus-adapter-20260910/dictionary.md) gives an exact
+Hamiltonian-operator expression for the inverse representative, rather than an
+unproved equivalence with inner-remainder vanishing. One pointwise representative
+can always be made zero by conjugation; the full orbit condition is essential.
+Lee–Li's narrow region constrains the NE corner, not every support monomial.
+
+The [general recurrence](research/magnus-adapter-20260910/recurrence.md) eliminates
+Laurent coefficients over arbitrary Q-algebras while retaining every Magnus
+parameter. Its 614 exact bounded checks passed. The source's zero-lower-parameter
+specialization is not imposed on general Keller inputs.
+
+The [corner follow-through](research/magnus-adapter-20260910/newton-wronskian-descent.md)
+retains the nonzero mixed-bracket term. Merely deleting an inner corner breaks
+the constant-Jacobian identity; with the higher-degree mate fixed, every
+degree-nonincreasing same-Jacobian change of the smaller component is constant.
+A coefficient-ideal proof need not perform such a deletion, but it still must
+control that mixed term. Next target: the all-parameter tail equations plus
+polynomial degree constraints, or a simultaneous polynomial transformation with
+a genuinely decreasing measure. These notes are author derivations, not JC2.
+The other agent owns the full G_m-equivariance bridge.
+
+A separate scoped adversarial review accepted the operator/normalization
+formula, single-frame lemma, and fixed-mate proposition; see
+[review scope](research/magnus-adapter-20260910/scoped-review.txt). The broader
+Newton argument and general JC2 producer are not certified by that verdict.
+The separate agent has begun `research/gm-symmetry-lift-20260910`; its initial
+commit a198504 is an active handoff, not silently promoted by this intake.
