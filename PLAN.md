@@ -72,3 +72,10 @@ control that mixed term. Next target: the all-parameter tail equations plus
 polynomial degree constraints, or a simultaneous polynomial transformation with
 a genuinely decreasing measure. These notes are author derivations, not JC2.
 The other agent owns the full G_m-equivariance bridge.
+
+A separate scoped adversarial review accepted the operator/normalization
+formula, single-frame lemma, and fixed-mate proposition; see
+[review scope](research/magnus-adapter-20260910/scoped-review.txt). The broader
+Newton argument and general JC2 producer are not certified by that verdict.
+The separate agent has begun `research/gm-symmetry-lift-20260910`; its initial
+commit a198504 is an active handoff, not silently promoted by this intake.
