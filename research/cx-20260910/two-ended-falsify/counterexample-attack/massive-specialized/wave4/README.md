@@ -49,6 +49,14 @@ binomial products in three sectors and includes a genuine common-power control.
 unresolved larger-sector computation remains unresolved; timeout is not an
 exclusion.
 
+The first four local `(p,q,beta)=(8,12,13)` attempts reached exact algebraic
+factors but timed out during lifting after 600 seconds. They remain unresolved.
+Two consolidated 16-CPU jobs now run the corrected open-range manifest with
+1,200-second task budgets: scluster job `2601461` contains 40 unfinished
+`(6,9)` slices, and acluster job `21750307` contains 20 `(8,12)` slices.
+`launch.json` records the source and manifest hashes. Submission is not
+computed coverage.
+
 No slice has produced a surviving full tail system, so original `Q` descent,
 the complete plane Jacobian identities, and noninvertibility have not been
 reached. A modular rank event or a zero of one determinant is not a Keller
