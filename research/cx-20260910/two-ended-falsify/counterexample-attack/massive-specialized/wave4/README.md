@@ -6,6 +6,14 @@ This wave incorporates `research/row-template-restoration-20260910` at main
 route to a universal statement, but it does not settle colliding first-order
 rows outside that inequality.
 
+`distinct-orders.md` sharpens the sufficient inequality to the exact condition
+used in the proof: distinct first negative orders inside the tail range. It
+proves that for `p<q<=2p-2`, odd `beta`, every positive approximate-root
+remainder degree below `beta` is excluded. This covers all sub-`beta`
+remainders for `(6,9,beta=9,11)` and `(8,12,beta=13)`. The actual
+approximate-root remainder must be computed after retaining the terminal
+coefficient; the visible degree of one restored monomial is not enough.
+
 ## Completed evidence
 
 All 90 wave3 one-coefficient certificates were downloaded and replayed. Every
