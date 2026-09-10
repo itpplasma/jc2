@@ -58,14 +58,29 @@ unresolved larger-sector computation remains unresolved; timeout is not an
 exclusion.
 
 The first four local `(p,q,beta)=(8,12,13)` attempts reached exact algebraic
-factors but timed out during lifting after 600 seconds. They remain unresolved.
-Two consolidated 16-CPU jobs now run the corrected open-range manifest with
-1,200-second task budgets: scluster job `2601461` contains 40 unfinished
-`(6,9)` slices, and acluster job `21750307` contains 20 `(8,12)` slices.
-`launch.json` records the source and manifest hashes. Submission is not
-computed coverage.
+factors but timed out during lifting after 600 seconds. The original
+consolidated jobs then closed all 40 `(6,9)` slices and left the 20 `(8,12)`
+slices in lifting or unresolved states under the old solver. `launch.json`
+records their source and manifest hashes; submission itself is not computed
+coverage.
 
 No slice has produced a surviving full tail system, so original `Q` descent,
 the complete plane Jacobian identities, and noninvertibility have not been
 reached. A modular rank event or a zero of one determinant is not a Keller
 counterexample.
+
+## Fast lifting replay
+
+The original constrained solver can spend its whole budget factoring a
+degree-about-630 repeated resultant before using the remaining tail minors.
+`constrained_fast.py` performs two additional exact minor-resultant gcds first.
+For the timed-out `(p,q,beta)=(8,12,13)` slices, this reduced the projection
+degree from 628--632 to 80--87 and made the remaining factorisation and
+terminal-line check finish in about 1.3 seconds per slice. All 20 corrected
+`p8q12` slices, including both signed directions, returned
+`ALL_COMPLEX_LINE_EXCLUDED` in a fresh `uv`/python-flint replay. The compact
+SHA-recorded ledger is `fast-replay.json`.
+
+This is an exact acceleration of the same necessary complex affine-line
+calculation. It adds no new source-descent or Keller conclusion; the excluded
+slices remain fixed restored-coefficient families.
