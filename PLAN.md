@@ -144,3 +144,16 @@ restriction, not a complete JC2 proof or a novelty claim. The remaining task
 is to use the complete lower coefficients in that unbalanced two-line sector
 to prove a simultaneous polynomial reduction or the original radical identity.
 The weighted argument provides no such final reduction yet.
+
+
+### Completed symmetry handoff integrated
+
+The branch `research/gm-symmetry-lift-20260910` through f1345cc is merged.
+Its [outcome](research/gm-symmetry-lift-20260910/OUTCOME.md) retains author-proof
+review boundaries; all 112 exact checks replayed here. The finite scalar-Euler
+annihilator coefficient ideal equals the inverse-residual ideal over arbitrary
+Q-algebras. This changes the representation, not the missing nilpotence theorem.
+The literal leading-Hamiltonian lift fails its divergence condition; bounded
+weight-lift degree and formal linearization do not supply local finiteness.
+Continue the full two-line lower-coefficient compatibility and resultant
+constraints; do not count this handoff as a completed symmetry producer.
