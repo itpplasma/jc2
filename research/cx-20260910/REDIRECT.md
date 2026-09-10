@@ -98,3 +98,67 @@ research/scalar-tail-descent-20260910/ Section 7, which is a concurrent
 author derivation this session has NOT reviewed. The two-ended condition is
 load-bearing for the entire redirect, and it must not be built on until it
 has been checked.
+
+## 6. Necessity audit: the redirect is confirmed by a second counterexample
+
+Merged at 178eea0 from research/cx-necessity-audit-20260910. Its load-bearing
+claim was independently re-verified by this controller before merging, with
+SymPy 1.14.0: for Gao's quartic map with gamma=2-4xy-x^2z, w=gamma(1+xy),
+p(w)=w^3-6w^2+6w, q(w)=3w^4/8-2w^3+3w^2/2 and
+G=(gamma*x, (p(w)+2gamma)/(gamma*x), (q(w)+gamma*w)/(gamma*x)^2),
+both quotients ARE polynomials, of degrees 11 and 12 with deg G_1=4;
+det DG=2 exactly; (1/2,0,0) and (-1/18,24,8208) both map to (1,0,0); and the
+dictionary identities X=p(W)-2gamma, W'(w)=p(w)-X and W(W_expr)=0 hold
+identically. The perfect-square locus of W is exactly the single point
+X=-4, Y=1/2 with W=(w^2-4w-2)^2/4 and the two distinct double roots 2+/-sqrt6.
+
+So there are now TWO genuine plane-independent Keller counterexamples with
+DIFFERENT omitted-point structure: the cubic's omitted locus is the
+triple-root curve (unibranch), the quartic's is nodal. The candidate universal
+property "every Keller counterexample has an omitted unibranch point" is
+therefore false, and the plane gate derived from BUDGET, though valid, has no
+universal input to consume.
+
+This kills CX property-mining more decisively than the controller's own
+plane-permissibility argument in controller/report.md, and by a different
+route. The redirect of Section 2 stands and is reinforced.
+
+CALIBRATION. The plane gate is a short corollary of the pointwise budget the
+repository already had, not a major new theorem, and it inherits BUDGET's
+unreviewed author-proof status. The correct weight to give it is: a valid
+plane-impossible property, with its universal input refuted.
+
+STRUCTURAL LESSON, stronger than either refutation. Gao's construction is a
+FAMILY, not two isolated maps; the factorization mechanism produces
+counterexamples of unbounded degree. Any property extracted from one member
+can be broken by another, as the cubic-versus-quartic omitted-point structure
+already demonstrates at the first two members. A universal necessity theorem
+proved by inspecting examples would have to survive the whole family. That is
+the general reason CX was the wrong shape, and it applies to any future
+proposal of the same form regardless of which invariant it picks.
+
+SCOPE NOTE. The audit did not review the two-ended geometry of Section 2 or
+the scalar-tail Section 7 it rests on, and correctly says so. Those remain
+governed by their own audit, which returned PASS separately.
+
+RECORD CORRECTION. The audit's prose cited its work as
+"research/cx-necessity-audit-20260910", which is the BRANCH name; the
+committed directory is research/cx-20260910/necessity-audit/.
+
+## 7. The sanctioned Hilbert experiment was badly designed
+
+The audit is right that the three specified sectors have ordinary degree pairs
+(12,18), (10,15) and (8,12), whose gcds 6, 5 and 4 all fall under the classical
+exclusions already recorded here (Heitmann's gcd>=16; the prime-gcd theorems).
+With the Jacobian constant fixed, the full coefficient ideal is therefore the
+unit ideal, its initial ideal is the unit ideal, and its Hilbert function is
+zero. The complete-intersection question the experiment was meant to answer is
+vacuous on those inputs.
+
+This is a design error by this controller, not a worker failure, and the audit
+was right to reason from the theorem rather than run a computation whose
+answer was determined in advance. Any redesign must use sectors NOT already
+classically excluded, which by those same bounds means total degree at least
+108 and gcd at least 16, far beyond Groebner reach. The honest conclusion is
+that the experiment as conceived cannot be run at all, and the Hilbert lane
+should be closed rather than retargeted.
