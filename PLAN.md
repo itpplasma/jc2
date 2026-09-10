@@ -223,3 +223,28 @@ Together with the rectangle theorem this explains and extends the prototype
 without its large elimination chain. Follow the same pole-regularity mechanism
 for higher depressed degree; do not replace the terminal all-degree goal by a
 catalogue of bounded examples.
+
+### Current producer: noncoprime resonance and the nonzero scalar row
+
+The [uniform pole-initial theorem](research/two-line-compatibility-20260910/universal-pole-initial.md)
+now proves the highest compatibility algebra finite for EVERY coprime vertical
+degree pair. Its independent audit includes the full Magnus-constant adapter,
+normalization descent and weight cutoff (n-1)(m-1). Four exact power certificates
+were compiled and independently expanded. This recovers the coprime obstruction
+through a uniform certificate mechanism; it does not supply unrestricted r_d
+nilpotence.
+
+For g>1, [the same algebra](research/two-line-compatibility-20260910/noncoprime-resonance-algebra.md)
+is finite over an explicit g-1-dimensional affine parameter algebra, including
+nilpotents. Its positive-dimensional support is proved to survive, so do not
+relaunch an origin-only certificate search on that unchanged ideal. The full
+nonzero scalar Jacobian row must control these resonance parameters or produce
+an admissible polynomial reduction. A polynomial bracket-zero control satisfies
+all higher equations while retaining parameter poles.
+
+When h is polynomial, [the scalar row](research/two-line-compatibility-20260910/terminal-scalar-row.md)
+forces all possible normalization poles to one point. For general noncoprime
+inputs h may be algebraic: obtain the exact ramified-base adapter, retaining
+its derivation poles, rather than assuming the rational argument applies.
+These are the next distinct critical paths. No unrestricted JC2 proof exists;
+no claim of novelty is made for the recovered degree obstructions.
