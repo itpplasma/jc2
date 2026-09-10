@@ -17,12 +17,22 @@ Start with [research/coefficient-jc2-20260910/README.md](research/coefficient-jc
 * Collision bridge: nilpotence of the residual ideal kills the off-diagonal idempotent, so there is no additional collision-support obligation after the certificate is obtained.
 * Formal evidence: the pinned HC4-formal snapshot contains the generic radical consumer and the specific checked cubic certificate reported at 5abd8f5. It is NOT a formal proof of arbitrary-degree representative nilpotence. No Lean build is claimed in this transfer.
 
-### Current producer and guardrail
+### Guardrail
 
 The exact missing input is r_d in radical(I_d) for EVERY d, where I_d contains ALL coefficients of det DF-1. Neither a fixed exponent nor ordinary ideal membership is presumed. The formal inverse alone is not a polynomial inverse.
 
 The previously suggested translated-HIGHEST-layer propagation is invalid as a source of new equations: (F_z)_d=DF(z)^(-1)F_d. Its two-row coefficient minors and binary Wronskian are multiplied only by det DF(z)^(-1), a constant on an actual Keller map. This correction is already recorded on the pinned HC4 main. Inverse-jet translation remains useful and valid; it is a different operation on different data.
 
-Current follow-through: derive an exact unequal-degree top-layer power identity; test whether it actually provides a polynomial degree-lowering operation. Retain full mixed lower equations, nilpotents, and a clear distinction between a full Keller counterexample and a control that only satisfies the tested leading equations. Do not restart Fourier-completion, radial, or canonical-freeness arguments without new hypotheses.
+### Completed native follow-through and first real blocker
 
-Paper arguments and exact computations will be saved in coherent fast-forward commits. New derivations are author proofs pending independent review. No unrestricted JC2 conclusion is currently claimed.
+The [unequal-degree theorem](research/coefficient-jc2-20260910/unequal-degree-power-and-translation.md) extends the imported Wronskian inclusion: for m,n, ell=lcm(m,n)>=2, the ideal N of coefficient minors of A^(ell/m),B^(ell/n) satisfies N^(ell-1) contained in the ORIGINAL coefficient ideal of {A,B}. A chain-rule convolution compiles the equal-degree certificates into these identities. All coefficient strata and nilpotents are retained; no parameter is inverted.
+
+The [mixed-layer continuation](research/coefficient-jc2-20260910/mixed-layers-and-rational-slice.md) uses the actual next two Jacobian equations and proves their precise nonresonant formulas. It follows the full constant bracket through a finite fractional-root subtraction in the degree-completed rational ring to an exact rational homogeneous slice {R_(2-n),H^q}=c. A pole-order argument recovers a polynomial quadratic Hamiltonian S=R_(2-n)H^q and the classical two-linear-factor shape of H. These are necessary conditions over fields, NOT radical certificates over the universal coefficient ring.
+
+Two exact controls identify the stopping point. A rational non-polynomial pair of positive degrees nine and six satisfies both the full rational Jacobian identity and the endpoint. Conversely, the actual two-shear polynomial automorphism has a nonzero negative-degree rational slice in the same expansion, so banning individual rational terms would also reject invertible inputs. The unproved step is global cancellation/compatibility of all those pieces inside the original polynomial ring, sufficient for a polynomial degree reduction or r_d^N in I_d for arbitrary d. Neither a root nor a negative power of Q is an admissible polynomial target shear.
+
+A separate all-degree non-Keller family satisfies the tested leading equations but has explicitly nonzero r_d, showing that even radical consequences of the top ideal alone cannot finish the proof. This is a control against that inference, NOT a plane Keller counterexample.
+
+The native checker passed 329 exact assertions in two fresh processes with identical output. Its executed bytes match committed blob 09310f41023bf94e0670c9b5a172ed7004877654; [evidence](research/coefficient-jc2-20260910/evidence.json) and [outcome](research/coefficient-jc2-20260910/OUTCOME.md) record the boundary. No cluster searches, recursive dependency download, archive replay, Lean build, or independent review are claimed in this run.
+
+New deductions remain AUTHOR PROOF, independent review pending. The original unrestricted JC2 theorem is NOT closed. Do not restart the false translated-top bridge, demand termwise absence of rational slices, or treat more finite-degree computations as the missing arbitrary-degree theorem.
