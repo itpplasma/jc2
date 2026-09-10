@@ -316,3 +316,59 @@ checker passed 27, each in two fresh processes with byte-identical outputs.
 Remote source blob hashes match the executed local files. These are exact
 self-checks, not independent mathematical review, Lean verification, or a
 rerun of any previous cluster campaign. All earlier data remain unchanged.
+
+## Polynomial-part crossing completed — 10 September 2026
+
+[The completed packet](research/polynomial-part-crossing-20260910/README.md)
+retains the new nonconstant polynomial part C and both a_5 strata. The
+initial reduction d03236a and restricted three-power theorem 7946bce were
+followed by the full mixed-power obstruction 50a7ef9 and exact replay
+83d32b7. Concurrent work through 852d51b and 9eaaab6 was preserved and was
+not used as proof evidence. All general claims remain AUTHOR PROOFS;
+independent mathematical review pending.
+
+**PROVED HERE at stated hypotheses:** write R=LD+E, deg L=s, deg E<beta.
+For beta/2<s<3beta/5, the full p=6,q=9 high-tail system has no solution.
+The corrected fifth equation is M D=F5-CL/6+Chi, not the old zero-C form.
+A quotient syzygy linear in E,L,H forces a nonconstant Z of degree 2s-beta
+and separately bounds Chi to zero. Two expressions for E-ZL have opposite
+quadratic coefficients +20a_5/9 and -20a_5/9, so the equations force a_5=0.
+No division by a_5 or deletion of its zero chart is used.
+
+On that forced stratum the third and fourth residuals satisfy
+
+    A3 L+B3(Z)=0, A4(Z)L+B4(Z)=0,
+    [Z^4]B3=12xi!=0, deg_Z B4<=4, [Z]A4=A3.
+
+If A3=0 the quartic is impossible. Otherwise L is quartic in Z, but A4 L
+has degree five and cannot cancel B4. This proves the entire interval
+
+    3beta/2 < deg R < 8beta/5.
+
+Combining with the predecessor gives, for ODD beta>=5, exclusion of the
+forced scalar system whenever deg R<8beta/5. All coefficients and effective
+Magnus parameters remain arbitrary over characteristic-zero fields,
+including C(z). Campaign coverage is now deg R<=14 at beta9 and <=17 at
+beta11; both requested first-crossing families are excluded. The even-beta
+exact degree 3beta/2 is NOT covered by these strict interval arguments.
+No all-p,q theorem, nonreduced universal ideal certificate, or original JC2
+proof is claimed. The initial reduction's provisional OPEN outcome is
+superseded for these families, not its equations or controls.
+
+**EXACT BOUNDARY / OPEN:** next uncovered campaign degrees are 15 and 18.
+At 5s=3beta, equivalently s=3(2s-beta), polynomial corrections previously
+excluded by strict degree inequalities can reappear. The new argument does
+not eliminate them. General approximate-root remainder degrees still reach
+5beta-1, and no theorem forces all residual Keller maps into the excluded
+range. No genuine scalar survivor occurs in the two families settled here,
+so a Laurent/descent test of such a survivor was not performed or claimed.
+The survivor-first guardrail and all original-source distinctions remain.
+
+The rational checker passed 102 functional assertions plus 14,625 bounded
+integer cutoff checks. The symbolic checker passed 33 algebraic/specified-case
+assertions plus 1,880 bounded degree checks. Both scripts ran twice in fresh
+processes with byte-identical outputs; remote checker blobs match the tested
+local bytes. Bounded bookkeeping is not independent theorem evidence. The
+known beta2 scalar survivor remains accepted; early-tail controls with a_5=0
+fail later at T39 or T48 rather than being misclassified as full survivors.
+No independent reviewer, Lean build, or new cluster execution is asserted.
