@@ -64,65 +64,68 @@ The first intermediate band has `R in C[t^beta]`, strong degree collapse, a
 square-resultant invariant, beta-step integral identities, and a spectral/Picard
 reduction.
 
-For squarefree fixed R, the relation `U | V^2-R` defines a divisor class on
-`y^2=R(t)`. Picard rigidity and source symmetry exclude genus-bounded nonzero
-residue classes. For linear spectral remainders `R=c*t^beta+c0`, Cantor/Mumford
-reduction leaves only finite cyclic beta-torsion classes.
+The complete beta=5,s=12,degR=5 squarefree branch is CLOSED. The beta=5,s=12,
+degR=10 zero-root non-square family
 
-The complete beta=5,s=12,degR=5 squarefree branch is now CLOSED:
+    R=t^5(c10*t^5+c5), c10*c5!=0
 
-- Cantor e=1: closed with all zero strata audited;
-- Cantor e=2: closed by the full resultant certificate in
-  `primitive-zero-lambda-beta5-s12-r5-e2.md` and
-  `check_beta5_s12_r5_e2_certificate.py`.
-
-A uniform low-order bracket lemma for any finite Cantor class
-
-    R-V^2=lambda t^e U,  1<=e<beta
-
-proves
-
-    v0^2=c0,
-    v1=...=v_(e-1)=0,
-    v_e!=0,
-    U(0)!=0.
-
-Use this before any division or saturation.
+is also CLOSED: normalized Cantor e=0 and e=1 are both excluded by exact
+characteristic-zero augmented-minor gcd certificates.
 
 ### Cheapest live case
 
-The next exact discriminator is now
-
-    beta=5, s=12, deg R=10,
-    R=t^5(c10*t^5+c5), c10*c5!=0,
-    normalized Cantor e=0.
-
-The normalization of the singular spectral curve and reduction to e=0/e=1 are
-already proved in
-`primitive-zero-lambda-beta5-r10-singular-normalization.md`.
-Do not reopen the closed degree-five torsion classes.
-
-After e=0, attack e=1 and the two perfect-square overlaps
+Only the perfect-square overlaps remain in beta=5,s=12,r=10:
 
     R=c10*t^10,
     R=c*(t^5-tau)^2.
+
+`primitive-zero-lambda-perfect-square-split.md` rewrites either case with R=S^2
+as
+
+    Q=Q_-Q_+,
+    N-S=AQ_-,
+    N+S=BQ_+,
+    H=AB,
+    BQ_+-AQ_-=2S.
+
+Up to sign exchange only split degrees e=deg Q_- in {0,1,2} remain. The e=0
+systems are the cheapest exact discriminators. Prefer low-degree identities,
+source-character arguments or descent over blind large Groebner searches.
+
+### Scalar-R terminal leverage
+
+The old statement “lower-degree Keller descent still needs minimality/lift” is
+now sharpened.
+
+- **SCALAR-DESCENT:** `scalar-remainder-lift-pde.md` proves that once the lower
+  pair `(N,Q)` is an original-plane polynomial coordinate pair, the lift is
+  impossible automatically: `H=h(N,Q)` satisfies `h h_N+2N h_Q=0`, so h is
+  constant. The only missing part is original-plane polynomial descent /
+  coordinate recognition.
+- **SCALAR-DEGREE:** `scalar-remainder-quartic-field.md` proves every scalar-R
+  branch has an exact quartic intermediate field
+  `C(N,Q)=C(A,B,H)` and forces `4 | mu`. This can be attacked independently by
+  the finite-normalization/boundary route.
+
+Do not treat a coefficient-field lower Keller pair or a source-root invariant
+pair as an original-plane polynomial pair.
 
 ## Two simultaneous research frontiers
 
 ### Cheap discriminator
 
-Attack the least expensive exact case that separates live mechanisms or closes
-the immediate first gap. Currently: beta=5,s=12,r=10 zero-root normalized e=0.
+Attack the least expensive exact case that separates live mechanisms. Currently:
+`beta=5,s=12,r=10` perfect-square split e=0, then e=1,e=2. Closed normalized
+e=0/e=1 Cantor classes are regression controls only.
 
 ### Terminal leverage
 
 Continuously seek universal statements that delete whole families:
 
-1. an all-beta torsion/scalar-bracket obstruction (the low-order bracket lemma is
-   the first uniform piece);
+1. an all-beta torsion/scalar-bracket obstruction;
 2. a uniform normalization/generalized-Jacobian treatment of singular
    `R in C[t^beta]`;
-3. a terminal scalar-R descent/lift theorem;
+3. SCALAR-DESCENT or SCALAR-DEGREE closure;
 4. mechanisms for primitive `lambda!=0` and nonprimitive perfect-power
    endpoints;
 5. the arbitrary-p,q tail-to-digit-defect producer.
@@ -132,8 +135,7 @@ these mechanisms. Cost ordering must never redefine the terminal mission.
 
 ## Permanent diagnostic guardrails
 
-The corrected p=6,q=9 carry calculations remain useful controls but are not the
-current first gap. Never:
+The corrected p=6,q=9 carry calculations remain useful controls. Never:
 
 - restore the beta=9 `R3` `s-1` degree drop;
 - set sixth/seventh or later post-scalar polynomial parts to zero;
@@ -141,10 +143,9 @@ current first gap. Never:
 - infer Laurent order from leading D-degree;
 - discard zero strata by saturation;
 - identify coefficient/source-root/Keller-sheet covers;
-- apply smooth Picard rigidity directly to a singular spectral curve.
-
-Lower-degree Keller descent is not terminal until the minimality/lift argument
-is proved.
+- infer global square-convolution from endpoint square-convolution;
+- apply smooth Picard rigidity directly to a singular spectral curve;
+- promote coefficient-field descent to plane polynomial descent.
 
 The finite-normalization/boundary route remains an independent second line. The
 original-coefficient radical certificate remains a terminal consumer without a
