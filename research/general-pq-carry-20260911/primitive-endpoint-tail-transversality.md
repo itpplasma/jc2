@@ -1,158 +1,178 @@
-# Tail transversality to the square-convolution endpoint
+# CORRECTION: delayed normal tail at a primitive 2:3 endpoint
 
-11 September 2026. AUTHOR PROOF; independent review pending. This is a linearized theorem at a primitive 2:3 proper-power endpoint with nonzero first genuine Magnus coefficient. It proves that the zero-tail equations kill exactly the normal digit directions to the gcd-root square locus.
+11 September 2026. This file corrects the first version committed at `7ceb18f95b0905a28a3f4b85959bd9cb0c8f1777`. The old claim that the ACTUAL x=0 endpoint digit-tail Jacobian has rank `beta*d` is RETRACTED. The error was mixing the unscaled normalized Laurent variation with the hatted endpoint filtration.
 
-## 1. Endpoint and normalized positive Magnus part
+Original unrestricted JC2 remains OPEN. The corrected nonlinear statement below is an AUTHOR PROOF; independent review pending.
+
+## 1. First failed inference
 
 Let
 
-    p=2d,
-    q=3d,
-    n=beta*p=2 beta d,
+    p=2d, q=3d,
 
-and suppose at a proper-power endpoint
+and suppose the actual proper-power endpoint is
 
-    A_0=G^2,
-    B_0=G^3,                                             (1)
+    Ahat(0,w)=G(w)^2,
+    Bhat(0,w)=G(w)^3,
 
-with G primitive (not a proper power), monic of degree
+with G primitive and monic of degree g=beta*d.
 
-    g=beta*d=n/2.                                       (2)
+After target shears the first genuine lower positive Magnus coefficient is
 
-By `primitive-endpoint-magnus-gap.md`, after polynomial target shears the positive Magnus part through the first genuine mode is
+    lambda=a_d.
 
-    A^(3/2)+lambda A^(1/2),                              (3)
+The unscaled formal identity
 
-where
+    delta(lambda A^(1/2))=(lambda/2) delta A/G
 
-    lambda=a_d.                                          (4)
+is algebraically correct at A=G^2. However the ACTUAL hatted Magnus expansion contains the factor
+
+    lambda x^((q-d)Delta)=lambda x^(2d Delta).
+
+Therefore the linear normal contribution of the A^(1/2) column is DELAYED by `2d Delta` powers of x. It is zero in the literal x=0 fiber. The previous file invoked the higher-x disappearance of columns below A^(1/2) but omitted this same scaling factor on A^(1/2). That was the first unsupported inference.
+
+Consequently the statements
+
+    ker(endpoint digit-tail Jacobian)=square-locus tangent,
+    rank=beta*d
+
+are not established for the actual hatted endpoint and must not be used.
+
+## 2. Exact square-root normal form
+
+There is nevertheless a useful corrected endpoint coordinate system. Let
+
+    Ahat=H(x,w)^2+N(x,w),
+
+where H is the unique monic approximate square root of Ahat of w-degree g and
+
+    deg_w N < g.
+
+At x=0,
+
+    H(0,w)=G(w),
+    N(0,w)=0.
+
+This decomposition absorbs every tangent deformation of the square locus into H. Thus N is the exact normal defect.
 
 Assume
 
-    **lambda!=0.**                                       (5)
+    ord_x N=r>=1,
+    N=x^r N_r(w)+O(x^(r+1)),
+    N_r!=0.
 
-All columns with exponent below 1/2 start at higher x-order and do not enter the endpoint fiber linearization considered here.
+## 3. The top A^(3/2) column is quadratic in the normal defect
 
-## 2. Linearized negative tail
+In the formal Laurent field at w=infinity,
 
-Vary A at the endpoint by a polynomial delta A while keeping the approximate p-th root D fixed. The top column varies as
+    Ahat^(3/2)
+      =H^3 +(3/2)H N +(3/8)N^2/H
+        -(1/16)N^3/H^3+... .
 
-    delta(A^(3/2))=(3/2)G delta A,                       (6)
+The first two displayed terms are polynomials in w. Hence the FIRST possible negative-tail contribution of the top Magnus column is quadratic in N:
 
-which is polynomial in t and has no negative Laurent tail.
+    [x^(2r)] (Ahat^(3/2))_-
+       =(3/8)(N_r^2/G)_- .
 
-The first genuine lower positive column varies as
+This is the actual endpoint normal behavior which the first version missed.
 
-    delta(lambda A^(1/2))
-      =(lambda/2) delta A/G.                             (7)
+## 4. The A^(1/2) normal detector is delayed
 
-Therefore the linearized negative tail in the endpoint fiber is exactly
+Similarly
 
-    **delta S_-=(lambda/2)(delta A/G)_-.**               (8)
+    Ahat^(1/2)
+      =H +(1/2)N/H -(1/8)N^2/H^3+... .
 
-No lower Magnus column contributes at this endpoint x-order.
+Since the hatted A^(1/2) Magnus column carries the prefactor x^(2d Delta), its first normal-tail contribution is
 
-## 3. The first high tails detect every nonzero proper remainder
+    [x^(2d Delta+r)]
+      lambda x^(2d Delta)(Ahat^(1/2))_-
+       =(lambda/2)(N_r/G)_- .
 
-Divide
+Thus `lambda!=0` DOES give a linear normal detector, but only at the delayed x-order
 
-    delta A=G Q+R,
-    deg R<g.                                              (9)
+    2d Delta+r,
+
+not in the x=0 tangent map.
+
+Positive columns with r_index<d begin still later, at x-order at least
+
+    (2d+1)Delta,
+
+before their dependence on N is counted. Negative Magnus columns begin later again in the same hatted filtration.
+
+## 5. A valid early-normal obstruction
+
+Suppose
+
+    r <= d Delta.
 
 Then
 
-    (delta A/G)_-= (R/G)_-.                              (10)
+    2r < 2d Delta+r
 
-If R is nonzero, the Laurent expansion of the proper rational function R/G has a nonzero coefficient among its first g negative powers. Indeed, if
+and
 
-    R/G=O(t^(-g-1)),
+    2r < (2d+1)Delta.
 
-then multiplying by the monic degree-g polynomial G would give the polynomial R=O(t^-1), forcing R=0.
+Therefore at x-order 2r the ONLY possible normal negative-tail contribution is the quadratic top-column term
 
-The zero-root tail system contains the first
+    (3/8)(N_r^2/G)_-.
 
-    n-2=2g-2                                             (11)
+The actual high-tail equations vanish through order n-2=2g-2 in t. If G does not divide N_r^2, divide
 
-negative coefficients, and g<=2g-2 for g>=2. Hence all linearized pre-scalar tails vanish if and only if
+    N_r^2=GQ+R,
+    0<deg R<g.
 
-    R=0.                                                  (12)
+Then the proper rational function R/G has a nonzero coefficient among its first g negative Laurent powers. Since
 
-Using lambda!=0,
+    g <= 2g-2
 
-    **delta(high tails)=0  iff  G divides delta A.**      (13)
+for g>=2, that coefficient lies inside the zero high-tail window. Hence it cannot occur.
 
-## 4. Kernel equals the square-locus tangent space
+Therefore
 
-Because characteristic zero,
+    **G divides N_r^2**
 
-    G divides delta A
+for every first normal defect with r<=d Delta.
 
-is equivalent to writing
+Equivalently, if
 
-    delta A=2G delta G.                                  (14)
+    G=prod_i f_i^(m_i)
 
-Holding D fixed, digit variations satisfy
+is the irreducible factorization, then
 
-    deg delta A < n-beta=2g-beta.                        (15)
+    ord_(f_i)(N_r) >= ceil(m_i/2)
 
-Therefore (14) implies
+for every i.
 
-    deg delta G<g-beta.                                  (16)
+This is a genuine nonlinear restriction on the first normal endpoint slice.
 
-But this is exactly the tangent space to the gcd-root digit representation
+## 6. Consequences and controls
 
-    G=D^d+sum_(j=0)^(d-2) g_jD^j,
-    deg g_j<beta.                                        (17)
+If G is squarefree, `G|N_r^2` implies `G|N_r`. But deg N_r<deg G, so N_r=0, contradicting its definition. Thus a squarefree primitive endpoint cannot leave the square locus at x-order r<=dDelta.
 
-Thus
+In the residual signed-strip problem G is generally NOT squarefree because original descent supplies the marked factor
 
-    **ker(d tail/d digits at the endpoint)
-       = tangent space to the square-convolution digit variety.** (18)
+    (w-kappa)^(Delta*d) | G.
 
-Its dimension is
+The theorem then forces at least
 
-    beta(d-1).                                            (19)
+    (w-kappa)^ceil(Delta*d/2) | N_r,
 
-The full digit space for p=2d has dimension
+plus the corresponding half-multiplicity conditions at every other repeated factor of G.
 
-    beta(2d-1).                                           (20)
+This does not yet force N_r=0 in the marked repeated-root case.
 
-Hence the endpoint digit-tail Jacobian has exact rank
+## 7. What remains open
 
-    **beta*d=g.**                                        (21)
+At later x-orders, quadratic contributions involving higher N-slices and fixed lower Magnus columns can interact. In particular the delayed linear lambda term cannot simply be isolated without accounting for the already determined nonlinear top-column forcing.
 
-So every normal direction to the square-convolution endpoint is detected linearly by the zero high tails.
+The next valid producer is therefore a Hensel-type recursion for the normal defect N using:
 
-## 5. Genuine examples
+1. the early condition G|N_r^2;
+2. the delayed linear detector `(lambda/2)(N/G)_-` at order 2dDelta+r;
+3. the fixed-Magnus endpoint jet recursion;
+4. original marked descent and the opposite endpoint.
 
-### (alpha,beta,p,q)=(4,5,8,12)
-
-Here d=4,g=20. The digit space has dimension
-
-    5*(8-1)=35.
-
-The square-convolution tangent space has dimension
-
-    5*(4-1)=15,
-
-and the endpoint digit-tail Jacobian has exact rank
-
-    **20.**                                               (22)
-
-### (alpha,beta,p,q)=(5,7,6,9)
-
-Here d=3,g=21. The digit space has dimension 35, the square tangent has dimension 14, and the endpoint rank is
-
-    **21.**                                               (23)
-
-## 6. Geometric interpretation
-
-On the primitive endpoint with lambda!=0, the proper-power digit locus is not an arbitrary singular part of the zero-tail system. The zero-tail equations are TRANSVERSE to it in every normal digit direction; the only first-order freedoms are actual deformations of the common gcd root G.
-
-Consequently any residual branch approaching such an endpoint can leave the square-convolution locus only at second or higher x-order in the normal defect variables. The two-ended digit defects of `two-ended-digit-defects.md` therefore acquire positive vanishing order for structural, not merely degree-counting, reasons.
-
-This supplies the missing linear producer at the endpoint. A full contradiction still requires controlling the higher-order normal forcing or showing that the endpoint transversality propagates globally.
-
-## 7. The lambda=0 branch
-
-If lambda=a_d=0, equation (8) vanishes and the linear normal detection disappears. The primitive Magnus-gap argument then extends farther because no genuine mode has appeared at k=2d. That branch requires a higher-order analysis and is not claimed here.
+No rank-beta*d endpoint transversality or nonlinear termination theorem is claimed here.
