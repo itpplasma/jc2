@@ -36,9 +36,8 @@ For the full monic approximate-root state
 
     A=D^p+sum_(h=0)^(p-2) C_h D^h,   deg C_h<beta,
 
-the repository has author proofs for the finite D-adic block calculus,
-differential/mixed ladders, Euclidean/Hankel recursions, actual-Laurent order
-bounds, and the canonical forced tail
+the repository has the finite D-adic block calculus, differential/mixed
+ladders, Euclidean/Hankel recursions, actual-Laurent bounds, and canonical tail
 
     R_1=...=R_(p-1)=0,
     R_p=sigma*t+rho,   rho in C,
@@ -46,66 +45,66 @@ bounds, and the canonical forced tail
 with no claim that later `R_k` vanish.
 
 At proper-power endpoints the p-root digits compress to gcd-root digits. For
-the 2:3 branch this gives explicit two-ended square-convolution defects. If all
-of those defects vanished globally the nonzero scalar Jacobian would be
-contradicted. The universal producer still missing is a theorem forcing defect
-vanishing or strict degree loss from the canonical pre-scalar equations.
+the 2:3 branch this gives explicit two-ended square-convolution defects. Global
+vanishing of all such defects would force A=G^2 globally and contradict the
+nonzero scalar Jacobian. The universal producer still missing is a theorem
+forcing defect vanishing or strict degree loss from the canonical pre-scalar
+equations.
 
 ## Current direct frontier: primitive 2:3, lambda=0
 
 For `p=2d,q=3d` the primitive endpoint splits into `lambda!=0`, `lambda=0`, and
-nonprimitive `G=J^e` branches. In the `lambda=0` branch
+nonprimitive `G=J^e` branches. In the lambda=0 branch
 
     A=H^2+N,
     N^2=H Q+R,
     [N,Q]-2[H,R]=(8/3)J !=0.
 
-The first intermediate band has `R in C[t^beta]`, strong degree collapse, a
-square-resultant invariant, beta-step integral identities, and a spectral/Picard
+The first intermediate band has `R in C[t^beta]`, strong degree collapse,
+square-resultant parity, beta-step integral identities, and spectral/Picard
 reduction.
 
-The complete beta=5,s=12,degR=5 squarefree branch is CLOSED. The beta=5,s=12,
-degR=10 zero-root non-square family
+Closed at beta=5,s=12:
 
-    R=t^5(c10*t^5+c5), c10*c5!=0
+- complete degree-five squarefree torsion branch;
+- degree-ten zero-root nonsquare normalized Cantor e=0/e=1 branch;
+- at the genuine cheapest tuple `(alpha,beta,p,q)=(4,5,8,12)`, every degree-ten
+  perfect-square remainder branch by the universal endpoint valuation theorem.
 
-is also CLOSED: normalized Cantor e=0 and e=1 are both excluded by exact
-characteristic-zero augmented-minor gcd certificates.
+The perfect-square theorem is
+
+    d*Delta < ord_x(Nhat) <= ((4*d-2)/3)*Delta,
+    Delta=beta-alpha,
+
+for every primitive 2:3 lambda=0 branch with `d>=3` and
+`R=gamma^2(t^beta-tau)^2`. It is independent of spectral split degree. It also
+closes every degree-fourteen perfect-square branch at the next genuine tuple
+`(5,7,6,9)`. The other six recorded tuples reduce to finite endpoint-order
+sets.
 
 ### Cheapest live case
 
-Only the perfect-square overlaps remain in beta=5,s=12,r=10:
+The next exact discriminator is now
 
-    R=c10*t^10,
-    R=c*(t^5-tau)^2.
+    beta=7, d=3, g=21, s=13, deg R=7,
+    R=c7*t^7+c0, c7*c0!=0,
+    Cantor e=2,
 
-`primitive-zero-lambda-perfect-square-split.md` rewrites either case with R=S^2
-as
-
-    Q=Q_-Q_+,
-    N-S=AQ_-,
-    N+S=BQ_+,
-    H=AB,
-    BQ_+-AQ_-=2S.
-
-Up to sign exchange only split degrees e=deg Q_- in {0,1,2} remain. The e=0
-systems are the cheapest exact discriminators. Prefer low-degree identities,
-source-character arguments or descent over blind large Groebner searches.
+at the next genuine tuple `(alpha,beta,p,q)=(5,7,6,9)`. The universal low-order
+bracket already gives `v1=0`, `v2!=0`, `U(0)!=0`. After this comes Cantor e=3.
+Use these classes to seek an all-beta torsion/scalar-bracket obstruction rather
+than merely repeat beta5 elimination.
 
 ### Scalar-R terminal leverage
 
-The old statement “lower-degree Keller descent still needs minimality/lift” is
-now sharpened.
-
-- **SCALAR-DESCENT:** `scalar-remainder-lift-pde.md` proves that once the lower
-  pair `(N,Q)` is an original-plane polynomial coordinate pair, the lift is
-  impossible automatically: `H=h(N,Q)` satisfies `h h_N+2N h_Q=0`, so h is
-  constant. The only missing part is original-plane polynomial descent /
-  coordinate recognition.
+- **SCALAR-DESCENT:** `scalar-remainder-lift-pde.md` proves that once `(N,Q)` is
+  an original-plane polynomial coordinate pair, `H=h(N,Q)` satisfies
+  `h h_N+2N h_Q=0` and is constant. Only original-plane polynomial descent /
+  coordinate recognition remains.
 - **SCALAR-DEGREE:** `scalar-remainder-quartic-field.md` proves every scalar-R
-  branch has an exact quartic intermediate field
-  `C(N,Q)=C(A,B,H)` and forces `4 | mu`. This can be attacked independently by
-  the finite-normalization/boundary route.
+  branch has exact quartic intermediate field `C(N,Q)=C(A,B,H)` and forces
+  `4 | mu`. Attack this independently through finite-normalization/boundary
+  data.
 
 Do not treat a coefficient-field lower Keller pair or a source-root invariant
 pair as an original-plane polynomial pair.
@@ -114,9 +113,13 @@ pair as an original-plane polynomial pair.
 
 ### Cheap discriminator
 
-Attack the least expensive exact case that separates live mechanisms. Currently:
-`beta=5,s=12,r=10` perfect-square split e=0, then e=1,e=2. Closed normalized
-e=0/e=1 Cantor classes are regression controls only.
+1. beta=7,s=13,r=7 Cantor e=2;
+2. beta=7,s=13,r=7 Cantor e=3;
+3. beta=7,s=13,r=14 zero-root nonsquare singular branch (squarefree and the
+   perfect-square part are already closed at `(5,7,6,9)`);
+4. beta=5,s=13 singular/torsion branches.
+
+Closed beta=5,s=12 cases are regression controls only.
 
 ### Terminal leverage
 
@@ -126,16 +129,17 @@ Continuously seek universal statements that delete whole families:
 2. a uniform normalization/generalized-Jacobian treatment of singular
    `R in C[t^beta]`;
 3. SCALAR-DESCENT or SCALAR-DEGREE closure;
-4. mechanisms for primitive `lambda!=0` and nonprimitive perfect-power
-   endpoints;
-5. the arbitrary-p,q tail-to-digit-defect producer.
+4. primitive `lambda!=0` and nonprimitive perfect-power endpoint closure;
+5. arbitrary-p,q tail-to-digit-defect divisibility/degree loss;
+6. marked-factor/opposite-end closure of the finite perfect-square order sets
+   left at the other six tuples.
 
 A cheap case should be preferred when it tests, falsifies, or generates one of
 these mechanisms. Cost ordering must never redefine the terminal mission.
 
 ## Permanent diagnostic guardrails
 
-The corrected p=6,q=9 carry calculations remain useful controls. Never:
+Never:
 
 - restore the beta=9 `R3` `s-1` degree drop;
 - set sixth/seventh or later post-scalar polynomial parts to zero;
@@ -145,7 +149,9 @@ The corrected p=6,q=9 carry calculations remain useful controls. Never:
 - identify coefficient/source-root/Keller-sheet covers;
 - infer global square-convolution from endpoint square-convolution;
 - apply smooth Picard rigidity directly to a singular spectral curve;
-- promote coefficient-field descent to plane polynomial descent.
+- promote coefficient-field descent to plane polynomial descent;
+- treat an empty perfect-square endpoint-order window at one tuple as a theorem
+  for all tuples.
 
 The finite-normalization/boundary route remains an independent second line. The
 original-coefficient radical certificate remains a terminal consumer without a
