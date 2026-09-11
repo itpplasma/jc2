@@ -23,6 +23,7 @@
     "for p=2d the square-convolution digit defects are exactly the Euclidean square-remainder coefficients, so the digit-defect and square-normal-defect routes coincide in the 2:3 branch",
     "the beta5,s14 balances a=3,6,9,12 are forced onto q^3=36*G*r^2 and n=q^2/(6r), hence form one saturated next-jet problem",
     "at a nonprimitive G=J^e endpoint, valid target normalizations leave exactly 3e-3 positive fractional columns; beta5 e=2 retains indices 10,6,2",
+    "on the fixed resolved normalization an infinity contact obeys k_Z+(D-3)a_Z-b_Z=N_j-2; the equality survives blowups and even regularity leaves N_j=2",
     "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
     "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
@@ -94,8 +95,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "55a49e1613112f99031a6515026cc02e0e51af71"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "55a49e1613112f99031a6515026cc02e0e51af71"}
+    {"path": "PLAN.md", "last_commit": "60b72419c984909b403617bded2c8b355c83d1e1"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "60b72419c984909b403617bded2c8b355c83d1e1"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
