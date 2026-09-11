@@ -6,65 +6,47 @@
   "terminal": "original-unrestricted-JC2-four-polynomial-identities",
   "terminal_claim": "Prove original unrestricted JC2 over C with all four polynomial inverse identities, or exhibit an exact genuine Keller counterexample.",
   "established": [
-    "the full approximate-root remainder is a finite D-adic state A=D^p+sum_{h=0}^{p-2} C_h D^h with deg C_h<beta",
-    "canonical forced-tail boundary: R_1=...=R_(p-1)=0 and R_p=sigma*t+rho with rho in C; post-scalar blocks are not zero",
-    "proper-power endpoints compress to d-1 gcd-root digits and give explicit two-ended digit defects",
-    "primitive 2:3 lambda=0 branches obey N^2=H*Q+R and [N,Q]-2[H,R]=(8/3)J",
-    "in g/2<s<2g/3, R lies in C[t^beta]; scalar R gives a lower-degree coefficient-field Keller pair",
-    "the entire primitive lambda=0 first-intermediate band g/2<s<2g/3 is empty by an AUTHOR PROOF; independent review is pending",
-    "for nonconstant first-intermediate remainders, d*Delta<rho<=((4d-k)/3)*Delta and the boundary orders are quantized by the leading equation",
-    "non-descent nonconstant R obeys degR<=3s-g and deg(H_z)<=3s-g-degR",
-    "in higher bands R=P(t^beta)+R_var with deg R_var<=3s-2g; if the top R degree is above that tail, H has the corresponding low variable tail",
-    "in higher bands the AUTHOR-PROOF top-two integral rows force K_j=0 unless beta divides (3s-j); beta5,s14 forces r2,r1 and beta7,s15 forces r3,r2, while the j=2 row remains open",
-    "at beta5,s14, sub-scalar signed-strip orders reduce to a=3rho with a in {3,6,9,12,15,18}, except a=16 with constant leading hatted remainder coefficient; a>=20 remains open",
-    "the beta-step top integral ladder has at least beta-1 homogeneous equations per source-character block",
-    "Res(H,R)=Res(H,N)^2 in C(x)^2 and all x-valuations are even",
-    "smooth squarefree spectral branches with degQ<=genus and beta not dividing degQ are impossible by Picard/Mumford rigidity plus source symmetry",
-    "squarefree linear spectral remainders reduce to finite cyclic beta-torsion classes",
-    "universal Cantor low-order bracket: v1=...=v_(e-1)=0 but v_e!=0 and U(0)!=0",
-    "beta=5,s=12,r=5 is completely closed",
-    "beta=5,s=12,r=10 zero-root nonsquare normalized Cantor e=0/e=1 are closed by exact augmented-minor gcd certificates",
-    "for any primitive 2:3 lambda=0 degree-2beta perfect-square remainder with d>=3, the signed-strip normal order obeys d*Delta<r<=((4d-2)/3)*Delta, independent of spectral split degree",
-    "the perfect-square window is empty at (4,5,8,12) and (5,7,6,9), closing the corresponding degree-ten and degree-fourteen square overlaps",
-    "therefore the full beta=5,s=12,r=10 spectral branch is closed at the cheapest (4,5,8,12) tuple",
-    "beta=7,s=13,r=7 Cantor e=2 and e=3 are both closed by parameter-free source-invariant augmented-determinant gcd certificates",
-    "therefore the complete squarefree beta=7,s=13,degree-seven spectral branch is closed",
-    "the beta7 closures expose a reusable mechanism: forbidden high row plus four homogeneous beta-step rows linearize in short auxiliary monomials and give parameter-free augmented determinants",
-    "for scalar R, original-plane polynomial coordinate descent of (N,Q) forces H constant by h*h_N+2N*h_Q=0; scalar R is closed by the complete descent AUTHOR PROOF",
-    "for scalar R, C(N,Q)=C(A,B,H) is an exact degree-four intermediate field, forcing 4|mu",
-    "at beta=7,d=3,g=21,s=14, an AUTHOR-PROOF descent gives H,N,Q in C[x,y] and R=r(x) in x*C[x], leaving a one-variable-determinant symmetric polynomial system",
-    "the complete beta=7,d=3,g=21,s=14 primitive lambda=0 branch is closed by an AUTHOR PROOF using odd resultant parity, Mason-Stothers and endpoint UFD factorization; independent review is pending",
-    "retracted beta9 R3 degree-drop, post-scalar zero rows, immediate endpoint-linear detector, cover-identification shortcuts and coefficient-field-to-plane descent remain permanent negative controls"
+    "the full approximate-root remainder is a finite D-adic state and the canonical forced tail has R_1=...=R_(p-1)=0, R_p=sigma*t+rho with later blocks retained",
+    "proper-power endpoints compress to gcd-root digits and explicit two-ended digit defects",
+    "primitive 2:3 lambda=0 obeys N^2=H*Q+R and [N,Q]-2[H,R]=(8/3)J",
+    "every scalar-R branch including R=0 is closed by integral plane descent, strict degree descent and the lift PDE",
+    "the entire primitive lambda=0 first-intermediate band g/2<s<2g/3 is empty by an AUTHOR PROOF",
+    "higher bands have R=P(t^beta)+R_var with deg R_var<=3s-2g",
+    "only the j=0,1 higher-band coefficient rows integrate uniformly; commit 250cb5a freezes that the j=2 Wronskian falsifies a uniform higher-row recursion",
+    "universal endpoint trichotomy: with delta=d*(beta-alpha), every sub-scalar survivor is either a balance a=3rho or the constant-tail resonance a=4delta; every delayed a>=5delta requires 3rho=5delta",
+    "therefore delayed branches are impossible whenever 3 does not divide delta; in particular beta5,s14 has no a>=20 branch",
+    "universal balance cube-defect: outside 4delta/3<=rho<=3delta/2, G=T^3*D with D|r^2 and deg D<=2 deg r",
+    "for beta5,s14 balance orders rho=1..5 are nonresonant, rho=6 is the sole resonance endpoint; at a=3,6,9,12 one has G=T^3*D2 with deg D2=2 and D2|r^2",
+    "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
+    "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
+    "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
   ],
   "first_gap": {
-    "statement": "Use the forced top-two rows and beta5,s14 endpoint-order split to attack the invariant r0, then close the beta=5,s=14 and beta=7,s>=15 higher-band systems; in parallel attack the all-beta digit-defect producer and the remaining endpoint mechanisms.",
+    "statement": "Kill the bounded cube defect D in the universal balanced endpoint factorization G=T^3D using the marked factor and opposite endpoint; then treat the narrow normal-order resonance 4delta/3<=rho<=3delta/2 and the sole constant-tail resonance a=4delta. Do not resume unbounded coefficient-row recursion.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-first-intermediate-band-closure.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-universal-endpoint-order-trichotomy.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-balance-cube-defect.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-variable-tail.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-top-two-integrals.md",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s14-endpoint-orders.md",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-plane-descent.md",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-closure.md",
       "research/general-pq-carry-20260911/two-ended-digit-defects.md"
     ]
   },
-  "falsifier": "An exact admissible residual/Keller configuration violating a proposed universal step, or a dependency trace showing that a proposed producer assumes unresolved JC2. For the singular r14 lane, a genuine normalized zero-root nonsquare solution surviving source symmetry, the scalar bracket and all square equations falsifies an exclusion mechanism.",
+  "falsifier": "An exact admissible primitive lambda=0 balanced endpoint satisfying the square relation, scalar leading balance, marked/original descent and opposite endpoint with a noncubic bounded defect D; or a dependency trace showing the cube-defect theorem used an unresolved JC2 premise.",
   "forbidden_inferences": [
     "set any post-scalar canonical D-adic coefficient R_k with k>p to zero",
     "reuse the retracted R3 s-1 degree drop",
     "infer Laurent order from leading D-degree",
     "discard zero-coefficient strata by saturation",
-    "reopen closed beta5,s12 or beta7,s13,r7 branches without falsifying their exact author proofs/certificates",
     "use local marked divisibility alone to kill fixed Magnus modes",
     "identify coefficient, source-root and Keller-sheet covers",
     "infer global square-convolution from endpoint square-convolution without a producer",
     "use smooth Picard rigidity on singular spectral curves without normalization/generalized-Jacobian analysis",
     "promote coefficient-field lower Keller descent to original-plane polynomial descent",
-    "treat 4|mu as a contradiction without a separate boundary/normalization theorem excluding it",
-    "generalize an empty perfect-square order window from one tuple to all tuples",
-    "promote finite computation to unrestricted JC2"
+    "generalize tuple-specific empty windows without their hypotheses",
+    "repair the falsified higher-row recursion by merely continuing j=3,j=4,...",
+    "promote finite computation or modular search to unrestricted JC2"
   ],
   "check": "python3 research/game/run.py fast",
   "program_composition": {
@@ -72,28 +54,27 @@
     "upstream_workflow": "krystophny/prompts:skills/math-frontier/SKILL.md",
     "modes": ["DISCOVER", "FALSIFY", "REPAIR", "REVIEW", "INTEGRATE"],
     "controller_rule": "One controller owns authoritative edits, promotion and serial integration; workers return evidence only.",
-    "scheme_layer": "Mechanisms/models make structured predictions; frozen controls are observations; candidate cases are exact discriminators; replay is falsification/regression; integration remains outside the game.",
+    "scheme_layer": "Mechanisms make falsifiable predictions; frozen controls are observations; exact cases are discriminators; replay is regression/falsification; integration remains outside the game.",
     "promotion_rule": "Game success never promotes mathematical evidence by itself."
   },
   "frontier_selection": {
     "cheap_discriminator": "beta5-s14-higher-band",
     "terminal_leverage": [
-      "use the top-two integral rows and the j=2 Wronskian row to close the beta5 s14 higher-band slice",
-      "exploit higher-band variable-tail confinement beginning at beta7 s15",
-      "promote the beta7 augmented-determinant pattern to an all-beta finite-torsion obstruction",
-      "replace singular-R casework by a uniform normalization/generalized-Jacobian theorem",
-      "extend singular normalization/generalized-Jacobian control beyond the classified degree-2beta/cubic cases",
-      "close primitive lambda!=0 and nonprimitive G=J^e endpoint branches without truncating later positive columns",
-      "prove tail-to-digit-defect divisibility or degree loss for arbitrary admissible p,q",
-      "combine the universal perfect-square window with marked-factor and opposite-end data for the remaining six tuples"
+      "prove bounded cube-defect D incompatible with marked factor plus opposite endpoint",
+      "prove a uniform theorem for the narrow balance resonance 4delta/3<=rho<=3delta/2",
+      "prove a universal next-jet obstruction for the constant-tail resonance a=4delta",
+      "apply the universal endpoint trichotomy before any beta7 s>=15 coefficient expansion",
+      "close primitive lambda!=0 and nonprimitive G=J^e endpoints while retaining later columns",
+      "prove arbitrary-p,q tail-to-digit-defect divisibility or degree loss",
+      "retain the independent normalization/boundary global-producer route"
     ],
-    "selection_rule": "Use the cheapest exact case to discriminate live mechanisms, but prioritize a universal mechanism whenever it deletes a family of future cases."
+    "selection_rule": "Prefer universal family deletion. Use a finite case only when it discriminates or exposes the missing universal mechanism."
   },
   "mechanism_diversity": {
     "routes_are_priorities_not_whitelist": true,
     "novel_mechanisms_from_any_mathematical_area_encouraged": true,
     "diversify_after_serious_no_delta_cycles": 2,
-    "diversification_action": "Generate at least three genuinely different mechanisms or abstractions and choose using the cheapest exact discriminating case."
+    "diversification_action": "Generate at least three genuinely different mechanisms and choose with an exact discriminator; do not continue a falsified recursion under a new name."
   },
   "mission_loop": {
     "stop_after_first_delta": false,
@@ -105,8 +86,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "460b7745783d08551236ab66fbd0687c4f65abfb"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "460b7745783d08551236ab66fbd0687c4f65abfb"}
+    {"path": "PLAN.md", "last_commit": "cdc3f8e79ac1fb7910b092aaacbd5f370c4d748b"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "9334f390ba12a916e9e73c4c37ff573adf7ad604"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
