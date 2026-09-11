@@ -80,7 +80,10 @@ For `p=2d,q=3d`:
    translation `A'=A+2lambda/3`, which sends `lambda` to zero while retaining
    every later column and preserving all residual hypotheses;
 2. primitive `lambda=0`: globally `B=(A^(3/2))_+` after the endpoint gap;
-3. nonprimitive `G=J^e`, `e>1`: OPEN.
+3. nonprimitive `G=J^e`, `e>1`: OPEN. After polynomial shears and the same
+   constant target translation, exactly `3e-3` possible positive fractional
+   columns remain. For beta5 `e=2` they are `A^(5/4),A^(3/4),A^(1/4)`; all
+   must be retained.
 
 In the primitive lambda=0 branch write
 

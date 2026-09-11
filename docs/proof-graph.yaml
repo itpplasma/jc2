@@ -124,6 +124,12 @@ nodes:
     depends_on: [direct-full-d-adic-state]
     result: for p=2d,q=3d the target translation A'=A+2lambda/3 changes a_d to zero; lower columns cannot contribute upward and all residual hypotheses and inverse identities transport
     boundary: reduces primitive lambda-nonzero to lambda-zero but does not close the remaining lambda-zero higher bands
+  - id: direct-nonprimitive-positive-normal-form
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/nonprimitive-positive-mode-normal-form.md, research/general-pq-carry-20260911/check_nonprimitive_positive_modes.py]
+    depends_on: [direct-primitive-lambda-translation]
+    result: for G=J^e, e|d, shears and constant target translation leave exactly 3e-3 possible positive fractional columns; beta5 e=2 leaves indices 10,6,2
+    boundary: no retained-column equation yet couples these modes to the canonical negative tail
   - id: direct-nonconstant-remainder-window
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-nonconstant-remainder-valuation-window.md

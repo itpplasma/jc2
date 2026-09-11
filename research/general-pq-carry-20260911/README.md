@@ -52,6 +52,9 @@ Read in this order:
     defects with the Euclidean square normal remainder.
 17. `primitive-zero-lambda-beta5-low-balance-saturation.md` — forces all four
     low beta5 balances onto one exact saturated divisor locus.
+18. `nonprimitive-positive-mode-normal-form.md` — retains and counts the
+    fractional Magnus columns left at a nonprimitive endpoint after all valid
+    polynomial target normalizations.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is
