@@ -243,6 +243,20 @@ Therefore all failure of cubicity is supported on the zero set of r:
       D | r^2,
       deg D <= 2 deg r.**                                (CUBE-DEFECT)
 
+The complete leading balance is now known to be saturated. For arbitrary
+polynomial data with the displayed quotients polynomial,
+
+    n=q^2/(6r),  G=q^3/(36r^2)
+
+satisfy both `n^2=Gq` and the full balanced bracket identically for every
+`delta,rho`. The beta5 degree-sharp primitive example
+
+    r=w^2,  q=c*w^3*(w^5+1),  G=w^5*(w^5+1)^3,  c^3=36
+
+also satisfies the marked factor. Thus the leading balance plus one-end marked
+descent cannot kill `D`; this route is a permanent negative control. A next
+jet, genuine opposite-end transport, or a different global producer is needed.
+
 The only normal-order interval where this conclusion need not hold is
 
     4delta/3 <= rho <= 3delta/2.
@@ -290,9 +304,9 @@ higher-band theorem.
 
 ### Cheap discriminator
 
-1. **beta5,d=4,g=20,s=14**: use CUBE-DEFECT to attack the four
-   nonresonant low-degree balance orders simultaneously; then treat `a=15`,
-   the resonance `a=18`, and the constant-tail resonance `a=16`;
+1. **beta5,d=4,g=20,s=14**: the leading nonresonant CUBE-DEFECT system is
+   saturated; test a next-jet or genuine opposite-end obstruction, then treat
+   `a=15`, the resonance `a=18`, and the constant-tail resonance `a=16`;
 2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
    variable-tail confinement before any further coefficient recursion;
 3. primitive `lambda!=0` and nonprimitive perfect-power endpoint branches at
@@ -300,8 +314,8 @@ higher-band theorem.
 
 ### Terminal leverage
 
-A. upgrade CUBE-DEFECT + marked factor + opposite endpoint to a theorem killing
-   all nonresonant higher-band balance orders;
+A. couple the saturated CUBE-DEFECT family to a next jet or to genuine global
+   opposite-end transport; do not reapply the leading balance/marked factor;
 B. prove a universal next-jet theorem for the sole constant-tail resonance
    `a=4delta`;
 C. analyze the narrow normal-order resonance
@@ -316,9 +330,9 @@ F. extend plane/integral descent mechanisms to higher bands without reviving
 `research/game/` is an executable projection, not a proof graph and not a
 promotion mechanism. Start each cycle with
 
-    python3 research/game/run.py status
-    python3 research/game/run.py fast
-    python3 research/game/run.py priorities
+    uv run python research/game/run.py status
+    uv run python research/game/run.py fast
+    uv run python research/game/run.py priorities
 
 After every durable theorem or obstruction: refresh main, integrate, run the
 applicable replay/check, commit/push, recompute the first gap, and continue.

@@ -39,6 +39,9 @@ Read in this order:
 12. `../next-69-remainder-20260911/` — retained p=6,q=9 diagnostic lane and
     source of permanent forced-scalar/retracted-degree controls; it is not the
     current first gap.
+13. `primitive-zero-lambda-balanced-leading-saturation.md` — exact negative
+    control showing that the nonresonant balanced leading system and one-end
+    marked factor do not by themselves eliminate the bounded cube defect.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is
