@@ -1,180 +1,115 @@
-# Actual first-negative-order theorem
+# REFUTED: leading degree is not the first Laurent-tail order
 
-11 September 2026. AUTHOR PROOF; independent review pending. This strengthens
-the earlier distinct-D-order criterion by locating the first genuinely
-negative t-power, not merely the first negative power of D. Original
-unrestricted JC2 remains OPEN.
+11 September 2026. This file records and retires a false proposed strengthening
+of `distinct-orders.md`. It was committed before the error was found and is
+preserved here with the FIRST FAILED INFERENCE. None of its campaign exclusions
+may be used. Original unrestricted JC2 remains OPEN.
 
-## 1. General theorem
+## 1. The false proposal
 
-Let
+For
 
     A=D^p+R,
 
-with D monic of degree beta>=2, 0<delta=deg R<p*beta, and leading coefficient
-rho of R. Put
+with D monic of degree beta and delta=deg R, put g=p*beta-delta. The proposed
+proxy examined the j-th binomial term
 
-    g=p*beta-delta>0.
+    binom(r/p,j) D^(r-pj) R^j
 
-For an effective normalized Magnus numerator r (columns with p|r are
-polynomial and omitted), define
+only through its LEADING t-degree
 
-    j_r=0                                      if r<0,
-    j_r=floor(r*beta/g)+1                     if r>0,
+    r*beta-j*g.                                           (1)
 
-and
+It then selected the first j for which (1) became negative and declared the
+corresponding positive number to be the first negative tail row.
 
-    e_r=-r*beta                               if r<0,
-    e_r=j_r*g-r*beta                          if r>0.      (1)
+That inference is false once r-pj<0.
 
-Then e_r is exactly the first negative t-order in the column A^(r/p).
-For r<0 its coefficient is 1. For r>0 its coefficient is
+## 2. First failed inference
 
-    binom(r/p,j_r)*rho^j_r !=0.                           (2)
+A negative power of a nonmonomial D is already an infinite Laurent series at
+infinity. Therefore
 
-Consequently, if all effective e_r are pairwise distinct and lie in
-1,...,p*beta-2, the selected rows e_r form a triangular full-column matrix.
-No normalized tail relation with fixed leading Magnus coefficient can exist.
-Over the universal coefficient ring, the adjugate gives the corresponding
-power-of-rho membership in the selected tail ideal.
+    leading t-degree >= 0
 
-### Proof
+DOES NOT imply that the term has no negative t-powers. It merely says that the
+series begins at a nonnegative degree. Its lower Laurent coefficients can enter
+the tail much earlier than the first j whose leading degree is negative.
 
-For r>0,
+The older `distinct-orders.md` theorem avoids this mistake: it uses the first
+negative D-power and a range in which its leading order itself supplies the
+triangular certificate. The attempted all-remainder extrapolation silently
+replaced polynomiality by nonnegative leading degree.
 
-    A^(r/p)=D^r sum_(j>=0) binom(r/p,j)(R/D^p)^j.
+## 3. Exact countercontrol
 
-The leading t-degree of the j-th term is
+Take
 
-    r*beta-j*(p*beta-delta)=r*beta-j*g.                  (3)
+    p=6, beta=9, D=t^9+1, R=t^16,
 
-By definition of j_r, this degree is nonnegative for j<j_r and strictly
-negative for j=j_r. The first negative order is therefore e_r in (1), with
-leading coefficient (2). Because r/p is not a nonnegative integer for an
-effective positive column, the binomial coefficient does not vanish.
-Later terms decrease their leading degree by the positive amount g.
+and inspect the effective positive column r=5. Already its j=1 term contains
 
-For r<0, the j=0 term D^r begins with t^(r beta), so its first negative order
-is -r beta with coefficient one. Sorting columns by distinct e_r makes the
-matrix triangular: a column vanishes on every selected row before its first
-negative order and has nonzero entry on its own first row. This proves the
-claim.
+    (5/6) D^(-1) R
+      =(5/6) t^7/(1+t^(-9))
+      =(5/6)(t^7-t^(-2)+t^(-11)-...).                    (2)
 
-The older `distinct-orders.md` formula j_r=ceil(r/p) is recovered only in the
-range where that D-negative term is already t-negative. Formula (1) is the
-actual all-remainder version.
+Thus this single binomial term contributes at tail row 2.
 
-## 2. Arithmetic form of collisions
+The false proxy instead looks at leading degrees
 
-For positive r, e_r is the least positive representative of -r beta modulo g,
-with residue zero represented by g. Let
+    j=1:  5*9-(6*9-16)=7 >=0,
+    j=2:  5*9-2*(6*9-16)=-31,
 
-    d0=gcd(beta,g)=gcd(beta,delta).
+and incorrectly reports row 31. Equation (2) is an exact counterexample to the
+claimed first-order formula.
 
-Thus two positive columns can collide only if
+It follows that the proposed triangular matrices for (beta,delta)=(9,16) and
+(11,20), and the claimed collision classifications for beta11 and p8q12,
+are NOT proved by this method.
 
-    g/d0 divides r-s.                                    (4)
+## 4. Retracted conclusions
 
-A positive column r can collide with a negative column -k, 1<=k<=p-1,
-only if
+The following statements from the previous version are RETRACTED:
 
-    g/d0 divides r+k.                                    (5)
+* scalar-tail exclusion of p=6,q=9,beta=9,deg R=16;
+* scalar-tail exclusion of p=6,q=9,beta=11,deg R=20;
+* the claim that beta11 has only collision degrees 11,22,33,44;
+* the claim that p=8,q=12,beta=13 has only the six collision degrees that are
+  multiples of 13;
+* every deduction based on the proxy formula
+  j=floor(r*beta/g)+1 as an actual first-tail row.
 
-These divisibility conditions are necessary and make the collision arithmetic
-finite in the small numerator range. Negative-negative rows are automatically
-distinct.
+These families return to OPEN unless covered by another independent theorem.
 
-## 3. Immediate 6,9 consequences
+## 5. What survives
 
-For p=6,q=9,beta=9,delta=16 one has g=38. The effective first rows are
+The following results in this directory are unaffected:
 
-    2,4,9,11,13,18,20,27,29,31,33,36,45,
+1. the universal block rule
 
-all distinct and inside 1,...,52. Therefore the entire all-coefficient
-remainder family
+       k=(p-1)i+p*j-r;
 
-    beta=9, deg R=16
+2. the universal exact syzygy
 
-is excluded at scalar-tail level. No source descent is needed.
+       F_p=-(L/p)F_1;
 
-For p=6,q=9,beta=11,delta=20 one has g=46. The first rows are
+3. the universal differential chain
 
-    2,4,11,13,15,22,24,33,35,37,39,44,55,
+       partial_L F_k = partial_E F_(k+1);
 
-all distinct and inside 1,...,64. Hence
+4. the exact placement of the fixed A^(3/2) quadratic chain for p=2d,q=3d.
 
-    beta=11, deg R=20
+Those statements are coefficient identities in the D-block expansion and do
+not rely on the false leading-degree-to-tail inference.
 
-is likewise excluded at scalar-tail level.
+The correct next p=6,q=9 work must retain the Laurent tails of every negative
+D-power and continue the quotient/carry equations. In particular the
+(beta,deg R)=(9,16),(11,20) families remain the next campaign targets at the
+scope recorded before this refuted proposal.
 
-More strongly, throughout the complete approximate-sixth-root range
-1<=delta<=54 at beta=11, every delta not divisible by 11 has distinct first
-orders. Indeed then gcd(11,g)=1. A positive-positive collision would force
-g|(r-s), impossible because g>=12 while |r-s|<=8. A positive-negative
-collision would force g|(r+k), with r+k<=14. Only g=12,13,14 could remain;
-the equality would then require j_r=11, whereas
-floor(11r/g)+1<=9 for r<=9. Thus no collision occurs.
+## 6. Evidence discipline
 
-So at beta=11 the only first-order collision degrees in the full approximate
-root range are
-
-    delta=11,22,33,44.                                   (6)
-
-Combining this theorem with the existing carry/descent work through delta=19,
-the next genuinely unresolved beta=11 remainder degree is now 22, not 20.
-
-## 4. 8,12 consequence and what the completed search was telling us
-
-For p=8,q=12,beta=13 the approximate-root remainder satisfies delta<7beta,
-so 1<=delta<=90. If 13 does not divide delta, then gcd(13,g)=1 and g>=14.
-Positive-positive collisions would require g|(r-s) with |r-s|<=11, impossible.
-For a positive-negative collision one needs g|(r+k), where r<=12,k<=7, so
-r+k<=19. If g>=20 this is impossible. For 14<=g<=19 equality would force
-j_r=13, but floor(13r/g)+1<=12. Therefore no collision occurs.
-
-Hence the actual first-order theorem excludes EVERY all-coefficient
-p=8,q=12,beta=13 remainder degree except
-
-    delta=13,26,39,52,65,78.                              (7)
-
-The twenty completed exact affine-line searches had delta<beta and were
-already covered by the earlier low-degree corollary. Their real strategic
-value was therefore to point toward a mechanism that is much broader than
-those slices: after using the actual t-orders, 84 of the 90 possible positive
-remainder degrees in the complete approximate-root range are excluded by one
-triangular theorem.
-
-This is an all-coefficient normalized-tail result. It does not by itself
-exclude the six collision degrees (7), impose original polynomial descent,
-or prove JC2.
-
-## 5. Remaining 6,9 collision set after combining mechanisms
-
-At beta=9 the generalized first-order criterion fails at
-
-    9,15,18,21,24,27,30,33,36,39,42,44.
-
-The existing carry/descent packets already cover every remainder degree through
-15. Thus the remaining beta=9 collision degrees are
-
-    18,21,24,27,30,33,36,39,42,44.                       (8)
-
-At beta=11 the corresponding unresolved set after the existing work is only
-
-    22,33,44.                                             (9)
-
-This is a substantial reduction of the p=6,q=9 campaign but not a universal
-solution: collision degrees require a different mechanism, and other beta and
-other p,q sectors remain.
-
-## 6. Evidence and scope
-
-The accompanying checker computes j_r,e_r directly, verifies triangular
-rows for the two newly closed campaign families, checks the complete beta=11
-and p=8,q=12,beta=13 collision classifications, and preserves known collision
-controls. The finite arithmetic replay is supporting evidence; the general
-statement is the proof from (3).
-
-No historical novelty is claimed. No finite-field search count is used as
-proof, no abstract scalar survivor is called a Keller branch, and the
-survivor-first descent guardrail remains binding on the collision strata.
+`check_actual_orders.py` is rewritten as a REFUTATION checker. It verifies the
+arithmetic proxy itself and the explicit discrepancy (2); it must not be cited
+as evidence for a positive theorem. Recording this countercontrol is more
+important than preserving the apparent range extension.
