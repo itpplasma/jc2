@@ -129,6 +129,21 @@ claimed by this run.
 
 ## Controls, remaining boundary, and research discipline
 
+## p,q block-pattern campaign — 11 September 2026
+
+The new [general p,q search packet](research/general-pq-carry-20260911/search/README.md)
+completed both cluster shards (1,392 tasks, 33,408 finite-field samples) and
+reverified every artifact by its SHA-256 sidecar. Every sampled matrix had
+rank (p+q-3); no sample was modularly consistent. This is conjecture-mining
+evidence only. The retained [pattern report](research/general-pq-carry-20260911/search/pattern-report.md)
+records a candidate first-tail-order lower bound and modal formula that matched
+all 14,504 dense column/settings and had no violation among 376,320 dense
+records. It suggests a block-triangular leading-symbol calculation for a
+p,q-independent syzygy, but it is not yet an identity or a characteristic-zero
+exclusion. The report also records the exact source and launch provenance and
+the replay checker. The separate actual-order refutation remains binding:
+leading degree alone does not determine a Laurent-tail order.
+
 The eta=0 boundary has explicit abstract high-tail points with ZERO forced
 scalar; they are retained. Giving their leading coefficient the source
 character makes a Magnus coefficient z-dependent. They demonstrate why
