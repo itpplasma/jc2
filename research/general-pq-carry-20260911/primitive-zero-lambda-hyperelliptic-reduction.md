@@ -2,8 +2,8 @@
 
 11 September 2026. AUTHOR PROOF using the standard reduced-divisor/Mumford
 representation theorem for a smooth hyperelliptic curve; independent review
-pending. This is a new mechanism, independent of the coefficient-elimination
-and resultant-parity lanes. Original unrestricted JC2 remains OPEN.
+pending. This is a mechanism independent of coefficient elimination and
+resultant parity. Original unrestricted JC2 remains OPEN.
 
 ## 1. Setup
 
@@ -24,19 +24,18 @@ Let
 
     u=lc_t(N),
 
-so the monic H gives
+so monicity of H gives
 
     lc_t(Q)=u^2.                                         (3)
 
-Assume in this note:
+Assume only:
 
 1. R is squarefree as a polynomial in t;
-2. gcd(H,Q)=1 in C(z)[t];
-3. q<=gamma, where gamma=floor((r-1)/2) is the genus of the smooth
+2. q<=gamma, where gamma=floor((r-1)/2) is the genus of the smooth
    hyperelliptic curve y^2=R(t);
-4. 2<=q<beta.                                             (4)
+3. 2<=q<beta.                                             (4)
 
-We prove that these four conditions are incompatible with (1).
+No coprimality hypothesis between H and Q is needed.
 
 ## 2. The reduced Mumford pair
 
@@ -52,53 +51,44 @@ Equation N^2-HQ=R implies
 
     U | V^2-R.                                           (7)
 
-Write
+Thus the pair (U,V) satisfies the Mumford criteria on the fixed smooth
+hyperelliptic curve
 
-    W=(V^2-R)/U.                                         (8)
+    C_R: y^2=R(t).                                       (8)
 
-Expanding (6) in N^2-R=H u^2 U gives
+For a smooth hyperelliptic curve, a monic U together with deg V<deg U and
+U|(V^2-R) defines a semireduced affine divisor.  No extra condition
+`gcd(U,(V^2-R)/U)=1` is required for the Mumford representation.  Since
 
-    u^2 H=K^2 U+2 K V+W.                                 (9)
+    deg U=q<=gamma,                                      (9)
 
-Hence modulo U,
-
-    u^2 H == W,
-
-so
-
-    gcd(U,W)=gcd(U,H)=1                                  (10)
-
-by hypothesis gcd(H,Q)=1.
-
-Thus (U,V) is a semireduced Mumford pair on the fixed smooth hyperelliptic
-curve
-
-    C_R: y^2=R(t).                                       (11)
-
-Its degree q is at most the genus gamma.  The standard hyperelliptic reduction
-theorem says that such a semireduced divisor of degree <=gamma is a reduced
-representative of its divisor class; equivalently the low-degree semireduced
-representative in a fixed class is unique (with the usual harmless balancing
-choice at infinity in the even-degree model).
+this semireduced divisor is already reduced.
 
 The coefficients U,V belong to C(z), so the family determines a rational map
-from the z-line to Pic^0(C_R), after subtracting a fixed divisor at infinity.
-The Jacobian Pic^0(C_R) is proper, hence this rational map extends across the
-missing points of P^1.  An abelian variety contains no rational curves, so the
-map P^1 -> Pic^0(C_R) is constant.  Uniqueness of the reduced semireduced
-representative then gives
+from the z-line to Pic^0(C_R), after subtracting the fixed divisor at infinity
+(or the standard balanced divisor at the two points at infinity in the
+even-degree model).  Pic^0(C_R) is proper, so the rational map extends to P^1.
+An abelian variety contains no rational curves; hence the map
 
-    **U,V in C[t].**                                      (12)
+    P^1 -> Pic^0(C_R)
+
+is constant.  A divisor class on a hyperelliptic curve has a unique reduced
+Mumford representative. Therefore
+
+    **U,V in C[t].**                                      (10)
 
 No use of the bracket equation has yet been made.
 
-A standard reference for the facts used here is the reduced
-Mumford-representation/Cantor reduction theorem: every hyperelliptic divisor
-class has a unique reduced representative (u,v), with u monic,
-`deg v<deg u<=genus`, and `u | v^2-f`.  See, e.g., D. Cantor,
-*Computing in the Jacobian of a hyperelliptic curve*, Math. Comp. 48 (1987),
-and standard modern treatments of Mumford representation.  No external proof
-text or code is copied here.
+The standard inputs are the Mumford representation and reduction theorem.  In
+particular, standard hyperelliptic-arithmetic references state both directions:
+a pair (U,V) with U monic, deg V<deg U and U|(V^2-R) defines a semireduced
+divisor, and every divisor class has a unique reduced representative of degree
+at most the genus.  See D. Cantor, *Computing in the Jacobian of a
+hyperelliptic curve*, Math. Comp. 48 (1987), and standard expositions of
+Mumford representation/Cantor reduction.  The previous draft imposed an
+unnecessary gcd(H,Q)=1 condition; this revision removes it rather than using
+that condition as a hidden semireducedness premise.  No external proof text or
+code is copied here.
 
 ## 3. Source symmetry forces U=t^q
 
@@ -106,31 +96,31 @@ The square-root construction and monic Euclidean division are unique, so Q
 inherits the actual source-root action
 
     Q(zeta z,zeta^alpha t)=Q(z,t),
-    zeta^beta=1.                                         (13)
+    zeta^beta=1.                                         (11)
 
 The leading coefficient u of N has character
 
-    u(zeta z)=zeta^(-alpha s) u(z),
+    u(zeta z)=zeta^(-alpha s)u(z),
 
 hence
 
     u^2(zeta z)=zeta^(-2alpha s)u^2(z)
-                =zeta^(-alpha q)u^2(z),                  (14)
+                =zeta^(-alpha q)u^2(z),                  (12)
 
 because q=2s-g and g=beta*d is divisible by beta.
 
-Using Q=u^2U and (12)-(14),
+Using Q=u^2U and (10)-(12),
 
-    U(zeta^alpha t)=zeta^(alpha q)U(t).                  (15)
+    U(zeta^alpha t)=zeta^(alpha q)U(t).                  (13)
 
-Every constant-coefficient monomial t^j occurring in U must therefore satisfy
+Every constant-coefficient monomial t^j occurring in U therefore satisfies
 
-    j == q mod beta.                                     (16)
+    j == q mod beta.                                     (14)
 
-But U is monic of degree q and 0<=j<=q<beta.  Thus only j=q is possible:
+But U is monic of degree q and 0<=j<=q<beta. Hence only j=q is possible:
 
     **U=t^q,**
-    **Q=u^2 t^q.**                                       (17)
+    **Q=u^2 t^q.**                                       (15)
 
 ## 4. Evaluation at t=0 contradicts the scalar bracket
 
@@ -138,23 +128,20 @@ Because q>=2,
 
     Q(z,0)=0,
     Q_t(z,0)=0,
-    Q_z(z,0)=0.                                          (18)
+    Q_z(z,0)=0.                                          (16)
 
 Therefore
 
-    [N,Q](z,0)=0.                                        (19)
+    [N,Q](z,0)=0.                                        (17)
 
-Also R belongs to C[t^beta] with beta>=2, so
-
-    R_t(0)=0.
-
-Since R has z-constant coefficients,
+Also R belongs to C[t^beta] with beta>=2, so R_t(0)=0.  Since R has
+z-constant coefficients,
 
     [H,R]=H_z R_t,
 
-and hence
+hence
 
-    [H,R](z,0)=0.                                        (20)
+    [H,R](z,0)=0.                                        (18)
 
 Evaluating (1) at t=0 gives
 
@@ -164,13 +151,14 @@ contradicting J!=0.
 
 Therefore:
 
-**Smooth-reduced spectral obstruction.**  No primitive lambda=0 square-core
+**Smooth reduced spectral obstruction.** No primitive lambda=0 square-core
 branch can satisfy simultaneously
 
     R squarefree,
-    gcd(H,Q)=1,
     2<=deg Q<=genus(y^2=R),
-    deg Q<beta.                                          (21)
+    deg Q<beta.                                          (19)
+
+There is no gcd(H,Q) exception.
 
 ## 5. Immediate genuine-frontier consequences
 
@@ -182,15 +170,20 @@ Here
     genus(y^2=R)=4,
     2<=q=4<beta=5.
 
-Thus the entire squarefree/coprime stratum is impossible.  The only remaining
-parts of this degree-10 branch are explicit degeneracy strata:
+Thus **every squarefree degree-10 remainder branch is impossible**, including
+branches with gcd(H,Q)!=1. The only remaining degree-10 branches have singular
+R.
 
-- R is singular as a polynomial in t; or
-- gcd(H,Q)!=1.
+Write
 
-Since R=c10 t^10+c5 t^5+c0 is a quadratic in T=t^5, singularity means either
-`c0=0` (the zero root has multiplicity at least five in t) or the quadratic in
-T has repeated root.
+    R=c10 t^10+c5 t^5+c0,
+    c10!=0.
+
+As a quadratic in T=t^5, R is singular as a t-polynomial exactly when
+
+- c0=0, so t=0 is a multiple root; or
+- c5^2-4c10 c0=0, so the nonzero T-root is repeated (the perfect-square
+  quadratic case, including overlaps with c0=0).
 
 ### beta=7,d=3,g=21,s=13,deg R=14
 
@@ -200,18 +193,19 @@ Here
     genus(y^2=R)=6,
     2<=q=5<beta=7.
 
-Again the complete squarefree/coprime stratum is impossible, leaving only the
-singular-R or gcd(H,Q)!=1 degeneracies.
+Again **every squarefree degree-14 remainder branch is impossible**, with no
+coprimality exception. Only singular R remains.
 
 ## 6. Scope and next target
 
-The theorem deliberately does not discard its complement.  The two remaining
-degeneracies are now the cheapest exact discriminators:
+For the frontier degree-two polynomial in T=t^beta, the hyperelliptic theorem
+reduces the whole degree-2beta branch to explicit singular remainders:
 
-1. singular R: for the frontier degree-two polynomial in T=t^beta, split
-   `R=t^beta(c_1 t^beta+c_0)` from the perfect-square case
-   `R=c(t^beta-tau)^2`;
-2. gcd(H,Q)!=1: use the fixed common factor together with
-   `N^2=HQ+R` and the scalar bracket to seek strict degree/composition descent.
+1. `c0=0`, giving a large square factor at t=0;
+2. `c1^2=4c2c0`, giving `R=c2(t^beta-tau)^2` over C.
 
-The smooth hyperelliptic argument is a paper theorem, not a finite computation.
+These are now the cheapest exact discriminators.  They should be attacked by
+normalization/factorization or by substituting the singular relations into the
+finite square Euclidean system.
+
+The theorem is a paper argument, not a finite computation.
