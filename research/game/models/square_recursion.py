@@ -29,8 +29,9 @@ CANDIDATE = {
     },
     "beta5-s14-higher-band": {
         "route": "square_recursion",
-        "expects_immediate_exclusion": True,
-        "next_exact_target": "continue coefficient recursion through corrected j=2 row",
+        "expects_immediate_exclusion": False,
+        "next_exact_target": "j=2 leaves r0 and a Wronskian; recursion alone returns to the hard core",
+        "falsified_by": "check_higher_band_top_two.py",
     },
     "lambda-nonzero-812": {
         "route": "square_recursion",
