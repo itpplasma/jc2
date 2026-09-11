@@ -71,7 +71,8 @@ check(sp.expand(sp.Poly(Q, t).coeff_monomial(t) - c0 * ell**4) == 0,
 
 # ---------------------------------------------------------------------------
 # 3. Finite exact checks of the affine E6 = (9B/8)R3-gamma*T3+G identity
-#    and its degree-8/7 leading reduction.
+#    and the GENERAL degree-8/7 reductions.  The paper theorem subsequently
+#    applies the valid first-five consequence deg R2<=7 to the degree-8 line.
 # ---------------------------------------------------------------------------
 rng = random.Random(20260911)
 for case in range(8):
@@ -132,31 +133,35 @@ for case in range(8):
     rhs = sp.expand(sp.Rational(9, 8) * B * R3c - gamma * T3c + G)
     check(sp.expand(E6 - rhs) == 0, f"affine R3 identity case {case}")
 
-    # The high-degree reductions use the Euclidean Hankel defects, whose
-    # degrees are <=6 here. Hence the t^8 and t^7 coefficients are exact.
     P6 = sp.Poly(E6, t)
     r3p = sp.Poly(R3c, t)
     lqp = sp.Poly(Lc * Qc, t)
     r2p = sp.Poly(R2c, t)
+
+    # General identities before imposing the first-five consequence
+    # deg(R2)<=7.  Under that hypothesis the R2 t^8 term vanishes and the
+    # paper's degree-eight equation follows.
     check(sp.expand(
         P6.coeff_monomial(t**8)
-        - sp.Rational(9, 8) * (
-            B * r3p.coeff_monomial(t**8)
-            + C * lqp.coeff_monomial(t**8))) == 0,
-        f"degree8 reduction case {case}")
+        - ((3 * A + sp.Rational(16, 27) * a8)
+           * r2p.coeff_monomial(t**8)
+           + sp.Rational(9, 8) * B * r3p.coeff_monomial(t**8)
+           + sp.Rational(9, 8) * C * lqp.coeff_monomial(t**8))) == 0,
+        f"general degree8 reduction case {case}")
     check(sp.expand(
         P6.coeff_monomial(t**7)
         - ((3 * A + sp.Rational(16, 27) * a8)
            * r2p.coeff_monomial(t**7)
            + sp.Rational(9, 8) * B * r3p.coeff_monomial(t**7)
            + sp.Rational(9, 8) * C * lqp.coeff_monomial(t**7))) == 0,
-        f"degree7 reduction case {case}")
+        f"general degree7 reduction case {case}")
 
 print(json.dumps({
     "status": "PASS",
     "checks": checks,
     "scope": (
         "exact triangular polynomial division, symbolic top-coefficient formula, "
-        "and finite exact replay of corrected E6/R3 identities; not independent review"
+        "and finite exact replay of corrected E6/R3 identities; first-five "
+        "degree hypotheses remain written-proof inputs, not random-sample assumptions"
     )
 }, sort_keys=True, indent=2))
