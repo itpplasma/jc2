@@ -113,6 +113,36 @@ nodes:
     depends_on: [direct-full-d-adic-state]
     result: primitive 2:3 lambda=0 branch satisfies N^2=HQ+R and [N,Q]-2[H,R]=(8/3)J with R in C[t^beta] in the first intermediate band, degree collapse, beta-step integrals and square-resultant parity
     boundary: scalar R is now closed by direct-scalar-complete-descent; every survivor has deg R>0
+  - id: direct-nonconstant-remainder-window
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-nonconstant-remainder-valuation-window.md
+    depends_on: [direct-lambda-zero-square-core]
+    result: for any nonconstant first-intermediate remainder deg R=beta*k, the actual signed-strip normal order obeys d*Delta<rho<=((4d-k)/3)*Delta, without squarefreeness or spectral factorization
+    boundary: the statement is restricted to the first intermediate band and remains an author proof
+  - id: direct-remainder-endpoint-quantization
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-remainder-endpoint-quantization.md
+    depends_on: [direct-nonconstant-remainder-window]
+    result: strict-window orders are quantized by the leading square equation, while boundary equality gives the explicit endpoint bracket equation and multiplicity constraints
+    boundary: finite arithmetic replay is in research/general-pq-carry-20260911/check_endpoint_quantization.py; it does not verify the geometric hypotheses
+  - id: direct-first-intermediate-band-closure
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-first-intermediate-band-closure.md
+    depends_on: [direct-nonconstant-remainder-window, direct-remainder-endpoint-quantization, direct-scalar-complete-descent]
+    result: the entire primitive lambda=0 band g/2<s<2g/3 is empty for arbitrary admissible d, alpha and beta
+    boundary: higher bands, primitive lambda-nonzero, nonprimitive endpoints and the arbitrary-p,q producer remain open
+  - id: direct-higher-band-variable-tail
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-variable-tail.md
+    depends_on: [direct-lambda-zero-square-core, direct-first-intermediate-band-closure]
+    result: in every higher lambda=0 band R=P(t^beta)+R_var with deg R_var<=3s-2g, and if deg R exceeds that tail then H has the stated low-degree variable tail
+    boundary: this confines variation but does not force R_var=0 or close any higher band
+  - id: direct-beta7-s14-plane-descent
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-plane-descent.md
+    depends_on: [direct-higher-band-variable-tail, direct-scalar-complete-descent]
+    result: at (alpha,beta,p,q)=(5,7,6,9), s=14, the fixed positive remainder terms and negative Laurent coefficient powers are excluded, giving H,N,Q in C[x,y] and R=r(x) in x*C[x]
+    boundary: the remaining one-variable-determinant symmetric polynomial system is not closed and is not asserted to be a Keller pair
   - id: direct-spectral-picard
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-spectral-residue-obstruction.md, research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md]
@@ -171,7 +201,8 @@ nodes:
     result: quartic integrality plus normality of C[x,y] forces H,N,Q into the original polynomial ring; strict y-degree descent makes (N,Q) an automorphism in the standing minimal-counterexample argument; the PDE then forces H constant, excluding every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-spectral-picard, direct-beta5-r10-normalized-closure, direct-perfect-square-window, direct-beta7-r7-torsion-closure, direct-beta7-r14-zero-root-closure, direct-beta5-r15-singular-normalization, direct-scalar-complete-descent]
-    missing: all-beta finite-torsion obstruction; closure of four beta5,s13,r15 normalized singular classes; broader singular/generalized-Jacobian closure; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets
+    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-nonconstant-remainder-window, direct-remainder-endpoint-quantization, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-beta7-s14-plane-descent, direct-spectral-picard, direct-beta5-r10-normalized-closure, direct-perfect-square-window, direct-beta7-r7-torsion-closure, direct-beta7-r14-zero-root-closure, direct-scalar-complete-descent]
+    missing: higher-band closure beginning at s=14 in the beta5 and beta7 cheapest tuples; all-beta finite-torsion obstruction; broader singular/generalized-Jacobian closure; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets
     rule: cheap finite cases are discriminators for universal producers, not substitutes for them
+    missing_current: beta7 s14 symmetric-matrix/Poisson closure; beta5 s14 higher-band closure; all-beta finite-torsion obstruction; broader singular/generalized-Jacobian closure; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets
     result_if_closed: eliminate the residual counterexample mechanisms while preserving unrestricted quantifiers and feed the standard terminal inversion suffix

@@ -28,7 +28,7 @@ def check_ladder(p, q, k, a, b):
     global checks
     m = a+b
     lhs = block_terms(p, q, k+a*(p-1)+b*p, 12)
-    rhs = block_terms(p, q, k, 10)
+    rhs = block_terms(p, q, k, 12-m)
     dl = {}
     for (r, i, j), coeff in lhs.items():
         if i >= a and j >= b:

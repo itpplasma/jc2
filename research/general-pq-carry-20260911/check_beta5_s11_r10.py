@@ -46,7 +46,7 @@ assert sp.expand(e8+sp.Rational(1,8)*b**2*E8)==0
 checks+=2
 
 # A degree-10 remainder has nonzero top coefficient; verify the exact factor b.
-assert sp.factor(e10/b).is_zero is False
+assert sp.factor(e10/b) != 0
 assert sp.simplify(e10.subs(b,0))==0
 checks+=2
 

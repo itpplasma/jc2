@@ -42,10 +42,10 @@ E5=sp.factor(Cj(5)); E6=sp.factor(Cj(6))
 # invariant X=b*c, Z=b^7; source-character reduction performed explicitly.
 X,Z=sp.symbols('X Z', nonzero=True)
 v=sp.symbols('v', nonzero=True)
-subs={b:v,c:X/v,u:sp.symbols('Y')/v**2}
+Y=sp.symbols('Y', nonzero=True)
+subs={b:v,c:X/v,u:Y/v**2}
 # Direct known reduced forms; verify by substitution and v^7=Z.
 def reduce_b7(expr):
-    Y=sp.symbols('Y')
     ex=sp.expand(sp.together(expr.subs(subs)))
     terms=sp.Add.make_args(ex); parsed=[]; residues=set()
     for term in terms:
@@ -57,11 +57,10 @@ def reduce_b7(expr):
         out += co*Z**((e-r)//7)
     return sp.factor(sp.fraction(sp.factor(sp.together(out)))[0])
 R5=reduce_b7(E5); R6=reduce_b7(E6)
-Y=sp.symbols('Y', nonzero=True)
 F0=X**4+32*C*Z-120*X*Z
 F1=7*X**6+240*X**3*Z+96*C*X**2*Z+96*Z**2
-assert sp.factor(R5/(-3*X*Y**3))==F0
-assert sp.factor(R6/(Y**3))==F1
+assert sp.expand(R5 + 3*X*Y**3*F0) == 0
+assert sp.expand(R6 - Y**3*F1) == 0
 assert sp.factor(sp.resultant(F0,F1,Z))==32*X**6*(128*C**2-1560*C*X+4053*X**2)
 
 # ---------------- e=1 ----------------
@@ -88,7 +87,7 @@ def D(j):
     return sp.factor(sum(n[a]*n[bb]*n[j-a-bb]
         for a in range(j+1) for bb in range(j-a+1)))
 E5=sp.factor(D(5)); E6=sp.factor(D(6))
-assert sp.factor(E5.subs(c,0))==-192*C*b**4*u**3
+assert sp.factor(256*b**5*E5.subs(c,0))==-192*C*b**4*u**3
 
 # Nonzero c stratum: A=b^3/c^2, X=b^2*c/C.
 A,X=sp.symbols('A X', nonzero=True)

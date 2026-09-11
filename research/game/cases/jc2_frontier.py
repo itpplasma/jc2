@@ -1,8 +1,26 @@
 CASES = [
     {
+        "id": "beta7-s14-plane-polynomial-system",
+        "kind": "minimality-descent",
+        "cost": 1,
+        "purpose": "Cheapest current live slice after descent: attack the original-plane symmetric polynomial matrix with determinant -r(x) and inherited scalar bracket.",
+        "alpha": 5, "beta": 7, "p": 6, "q": 9, "d": 3, "g": 21,
+        "s": 14,
+        "hypotheses": ["primitive", "lambda=0", "H,N,Q in C[x,y]", "R=r(x) in x*C[x]"],
+    },
+    {
+        "id": "beta5-s14-higher-band",
+        "kind": "lambda-zero-square-band",
+        "cost": 2,
+        "purpose": "First beta5 higher-band discriminator with the complete variable remainder tail retained through t^2.",
+        "alpha": 4, "beta": 5, "p": 8, "q": 12, "d": 4, "g": 20,
+        "s": 14, "variable_tail_degree": 2,
+        "hypotheses": ["primitive", "lambda=0", "higher band", "deg R_var<=2"],
+    },
+    {
         "id": "beta5-s13-r15-genus0-e0",
         "kind": "lambda-zero-singular-normalization",
-        "cost": 1,
+        "cost": 20,
         "purpose": "Cheapest normalized r15 class after maximal square removal: Y^2=t, trivial reduced class. Pull back through S*V0=V mod U and test degree-collapse/bracket equations.",
         "beta": 5, "d": 4, "g": 20, "s": 13, "degR": 15,
         "hypotheses": ["primitive", "lambda=0", "singular cubic R=P(t^5)", "normalized curve Y^2=t", "reduced class e=0"],
@@ -10,7 +28,7 @@ CASES = [
     {
         "id": "beta5-s13-r15-genus2-e0",
         "kind": "lambda-zero-singular-normalization",
-        "cost": 2,
+        "cost": 21,
         "purpose": "Genus-two normalized trivial class on Y^2=t^5-a.",
         "beta": 5, "d": 4, "g": 20, "s": 13, "degR": 15,
         "hypotheses": ["primitive", "lambda=0", "normalized curve Y^2=t^5-a", "reduced class e=0"],
@@ -18,7 +36,7 @@ CASES = [
     {
         "id": "beta5-s13-r15-genus2-e1",
         "kind": "lambda-zero-singular-normalization",
-        "cost": 3,
+        "cost": 22,
         "purpose": "Genus-two normalized 5-torsion class e=1.",
         "beta": 5, "d": 4, "g": 20, "s": 13, "degR": 15,
         "hypotheses": ["primitive", "lambda=0", "normalized curve Y^2=t^5-a", "reduced class e=1"],
@@ -26,7 +44,7 @@ CASES = [
     {
         "id": "beta5-s13-r15-genus2-e2",
         "kind": "lambda-zero-singular-normalization",
-        "cost": 4,
+        "cost": 23,
         "purpose": "Genus-two normalized 5-torsion class e=2.",
         "beta": 5, "d": 4, "g": 20, "s": 13, "degR": 15,
         "hypotheses": ["primitive", "lambda=0", "normalized curve Y^2=t^5-a", "reduced class e=2"],
@@ -34,7 +52,7 @@ CASES = [
     {
         "id": "beta5-s13-r5-torsion",
         "kind": "lambda-zero-cantor-torsion",
-        "cost": 5,
+        "cost": 24,
         "purpose": "Finite beta5 torsion classes for the s13 degree-five spectral family; test the augmented-determinant mechanism uniformly.",
         "beta": 5, "d": 4, "g": 20, "s": 13, "degR": 5,
         "hypotheses": ["primitive", "lambda=0", "R=c5*t^5+c0 squarefree"],
@@ -42,7 +60,7 @@ CASES = [
     {
         "id": "beta5-s13-r10",
         "kind": "lambda-zero-square-band",
-        "cost": 6,
+        "cost": 25,
         "purpose": "Remaining beta5 s13 degree-ten branch; deg Q exceeds the first smooth spectral genus bound.",
         "beta": 5, "d": 4, "g": 20, "s": 13, "degR": 10,
         "hypotheses": ["primitive", "lambda=0", "R nonconstant"],

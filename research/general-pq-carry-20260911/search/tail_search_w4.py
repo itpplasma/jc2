@@ -81,7 +81,7 @@ def power(a, exponent, prime):
     while exponent:
         if exponent & 1:
             out = mul(out, a, prime)
-        a = mul(a, a)
+        a = mul(a, a, prime)
         exponent >>= 1
     return out
 
@@ -373,8 +373,8 @@ def main():
                        for key, value in vars(args).items()},
         "unknown_indices": list(indices(args.p, args.q)[0]),
         "consistent_mod_prime": sum(r["consistent_mod_prime"] for r in records),
-        "deep_solvable_mod_p1": sum(r["consistent_deep_p1"]["s"] for r in records),
-        "deep_solvable_mod_p2": sum(r["consistent_deep_p2"]["s"] for r in records),
+        "deep_solvable_mod_p1": sum(r["consistent_deep_p1"] for r in records),
+        "deep_solvable_mod_p2": sum(r["consistent_deep_p2"] for r in records),
         "model_disagreements": sum(1 for r in records if not r["model_agrees"]),
         "prime_disagreements": sum(1 for r in records if not r["primes_agree"]),
         "records": records,

@@ -90,6 +90,41 @@ In the first intermediate band:
 - the beta-step integral ladder supplies beta-1 homogeneous equations per
   source-character block except for one allowed constant congruence.
 
+The combined universal endpoint-window and scalar-descent argument is an
+AUTHOR PROOF (independent review pending): the entire primitive lambda=0 band
+
+    g/2 < s < 2g/3
+
+is empty. It uses no squarefreeness, singularity or finite Cantor-class
+assumption. The result is recorded in
+`primitive-zero-lambda-first-intermediate-band-closure.md`; it does not close
+the higher band `2g/3 <= s < g`.
+
+For the higher band, the current AUTHOR-PROOF replacement is
+`primitive-zero-lambda-higher-band-variable-tail.md`:
+
+    R=P(t^beta)+R_var(z,t),  deg_t R_var <= 3s-2g.
+
+If `r=deg_t R > 3s-2g`, it also gives
+
+    deg_t H_var <= 3s-g-r.
+
+These are confinement statements, not closure. At the first higher-band
+slice, beta=5,d=4,g=20,s=14 has `deg R_var<=2`, while beta=7,d=3,g=21,s=14
+has `deg R_var<=0`.
+
+The beta=7,d=3,g=21,s=14 slice has a further AUTHOR-PROOF reduction in
+`primitive-zero-lambda-beta7-s14-plane-descent.md`: the fixed positive
+`t^7` and `t^14` parts of R are excluded, negative Laurent powers of the
+remaining coefficient are excluded, and quartic integrality gives
+
+    H,N,Q in C[x,y],  R=r(x) in x C[x].
+
+This does not close the slice. Its remaining object is the original-plane
+polynomial system `N^2-HQ=r(x)` with the inherited scalar Poisson-bracket
+constraint, equivalently a symmetric polynomial matrix with one-variable
+determinant. The next calculation should target that matrix/Poisson system.
+
 ## Scalar remainders — CLOSED
 
 The former SCALAR-DESCENT / SCALAR-DEGREE split is no longer open.
@@ -220,7 +255,7 @@ parameter-free augmented determinants with gcd one.
 Thus the entire beta7,s=13,r14 spectral branch is closed at the second-cheapest
 tuple.
 
-## Beta5,s=13,r=15 singular normalization
+## Beta5,s=13,r=15 singular normalization — regression control
 
 The squarefree degree-fifteen branch is already closed. For singular
 
@@ -253,29 +288,38 @@ classes:
 3. genus-two e=1;
 4. genus-two e=2.
 
-There is no arbitrary singular cubic divisor-class family left. These four
-classes are the next local discriminator.
+There is no arbitrary singular cubic divisor-class family left. The universal
+first-intermediate-band closure now makes this packet a preserved regression
+control rather than the next live allocation.
 
 ## Current first unresolved dependencies
 
 ### Cheap-discriminator lane
 
-1. **beta=5,s=13,r=15 normalized singular classes**: genus-zero e=0 and
-   genus-two e=0,e=1,e=2;
-2. beta=5,s=13,r=5 finite torsion classes;
-3. beta=5,s=13,r=10.
+1. **beta=7,d=3,g=21,s=14 plane-polynomial system**: attack the symmetric
+   matrix `[[H,N],[N,Q]]` with determinant `-r(x)` and the inherited bracket;
+2. **beta=5,d=4,g=20,s=14 higher band**: retain the full low variable tail
+   `deg R_var<=2` and classify the first admissible remainder degrees from the
+   square-core, endpoint and scalar-bracket equations;
+3. primitive `lambda!=0` at `(alpha,beta,p,q)=(4,5,8,12)`, alongside the
+   nonprimitive proper-power endpoint branch.
 
-Closed beta5,s12 and beta7,s13 r7/r14 cases are regression controls only.
+The beta5 s12 and beta7 s13 r7/r14 packets, including the beta5 s13
+normalization packet, are regression controls only. The endpoint-order
+arithmetic over all eight recorded tuples is replayed by
+`check_endpoint_quantization.py`.
 
 ### Terminal-leverage lane
 
-A. prove a uniform all-beta finite-torsion augmented-determinant theorem;
-B. extend singular normalization/generalized-Jacobian control beyond the
+A. attack the beta7 s14 original-plane symmetric-matrix/Poisson system;
+B. exploit higher-band variable-tail confinement in a uniform
+   torsion/scalar-bracket obstruction;
+C. extend singular normalization/generalized-Jacobian control beyond the
    classified degree-2beta/cubic cases;
-C. close primitive lambda!=0 and nonprimitive perfect-power endpoints;
-D. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss; the W4
+D. close primitive lambda!=0 and nonprimitive perfect-power endpoints;
+E. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss; the W4
    deep-tail dual-prime oracle is computational support only, not evidence;
-E. combine PS-WINDOW with marked-factor/opposite-end data for the finite order
+F. combine PS-WINDOW with marked-factor/opposite-end data for the finite order
    sets at the other six tuples.
 
 ## Game and integration rules

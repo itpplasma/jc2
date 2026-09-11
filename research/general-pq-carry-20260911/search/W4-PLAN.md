@@ -1,8 +1,10 @@
 # W4 compute plan — exact-discriminator campaign (live task record)
 
 11 September 2026. Computational lane only; the paper lane (author proofs,
-mechanism selection, promotion) belongs to the other agent. This file is the
-restart-relevant task record for cluster work under `PLAN.md` priorities A–E.
+mechanism selection, promotion) remains separate. This file is the
+restart-relevant task record for local execution under `PLAN.md` priorities.
+Cluster launch instructions below are retained as historical operational notes;
+the current controller has no cluster access and must use local calibration.
 
 ## Standing verdicts (do not repeat)
 
@@ -105,12 +107,22 @@ scripts, not sweeps.
 
 ## Open TODO (execution order)
 
-- [x] `tail_search_w4.py` draft exists (deep-tail + dual-prime + strata);
-      NOT yet validated; likely obsolete if a Lane E oracle subsumes it.
-- [ ] Build `check_w4_oracle.py`: (a) bicornial-recurrence cross-check vs an
+- [x] `tail_search_w4.py` draft exists (deep-tail + dual-prime + strata) and
+      passes the local CLI calibration below.
+- [x] Build `check_w4_oracle.py`: (a) bicornial-recurrence cross-check vs an
       independent char-0 series path; (b) controls = beta=3 family reproducing
-      the order-25 failure; (c) timing probe. Gate: controls must reproduce
-      the known exact failures before any cluster time is spent.
+      the order-25 failure; (c) local calibration. Gate passed: the checker
+      reproduces the archived c=1,2,3,5 controls, with truncated-only
+      survivors, no deep survivors, agreement at primes 1009 and 10007, and
+      an independent rational recurrence audit.
+- [x] Run the corrected CLI locally on the exhaustive beta=3 box `box=1`:
+      184 records, 4 truncated-only survivors, 0 deep survivors, 4 model
+      disagreements, and 0 cross-prime disagreements.
+- [x] Repair the modular power accumulator, summary boolean aggregation, and
+      the exact checker-side truncation/symbol-assumption defects found during
+      the local audit.
+- [x] Run the exact endpoint-window arithmetic replay over all eight recorded
+      2:3 tuples: `check_endpoint_quantization.py`.
 - [ ] Lane E-data instrument (`defect_map.py`): per-tuple two-ended defect
       computation over structured digit states; single manifest task list;
       ~45 min sCluster job + smaller aCluster mirror shard.
@@ -121,7 +133,7 @@ scripts, not sweeps.
 - [ ] Streaming reducer + merged `w4` summary JSON + this folder's README
       update; one integration commit per wave.
 
-## Live capacity snapshot (11 Sep 2026, ~19:00 CEST)
+## Historical capacity snapshot (11 Sep 2026, ~19:00 CEST)
 
 - sCluster: 20 nodes mixed/alloc, ~928/1824 free CPUs, ~785 TB-scale RAM
   headroom (free per node >= 785 GB); BeeGFS `/home` 133 TB free; queue

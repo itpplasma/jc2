@@ -7,7 +7,7 @@ OBSERVATIONS = {
     "rho-not-r0": {"rho_in_C": True, "r0_in_C_proved": False},
     "r0-two-sided-band": {"lower": "-14*Delta+3", "upper": "18*alpha-1", "band_empty_proved": False},
     "primitive-endpoint-delayed-tail": {"immediate_linear_detector": False, "first_normal_top_term": "quadratic_at_2r", "half_power_linear_detector_order": "2*d*Delta+r", "early_divisibility": "G|N_r^2"},
-    "lambda-zero-intermediate-band": {"R_coefficients_z_constant": True, "R_ring": "C[t^beta]", "nonconstant_coefficients_at_most": "d-1", "scalar_R_gives_lower_degree_Keller_pair": True, "branch_closed": False},
+    "lambda-zero-intermediate-band": {"R_coefficients_z_constant": True, "R_ring": "C[t^beta]", "nonconstant_coefficients_at_most": "d-1", "scalar_R_gives_lower_degree_Keller_pair": True, "branch_closed": True, "band": "g/2<s<2g/3"},
     "full-d-adic-finite-state": {"digits": "p-1", "digit_degree_bound": "<beta", "unbounded_remainder_degree_campaign_needed": False, "general_pq": True},
     "canonical-forced-root-block": {"pre_scalar_blocks_zero": "R_1..R_(p-1)", "forced_block": "R_p=sigma*t+rho", "rho_in_C": True, "post_scalar_blocks_zero": False},
     "lambda-zero-degree-collapse": {"non_descent_remainder_degree_bound": "degR<=3s-g", "H_variable_degree_bound": "deg(H_z)<=3s-g-degR", "finite_low_degree_variable_part": True},
@@ -33,6 +33,11 @@ OBSERVATIONS = {
     "beta7-s13-r14-zero-root-closed": {"normalized_e0_empty": True, "normalized_e1_empty": True, "e1_c_zero_empty": True, "full_r14_branch_closed_at_5769": True},
     "beta5-s13-r15-singular-normalization": {"repeated_factors_invertible_mod_U": True, "normalized_curves": ["Y^2=t", "Y^2=t^5-a"], "normalized_classes": ["genus0-e0", "genus2-e0", "genus2-e1", "genus2-e2"]},
     "scalar-R-complete-closed": {"quartic_integrality_forces_plane_polynomiality": True, "lower_pair_original_plane_Keller": True, "strict_degree_descent": True, "minimal_lower_pair_automorphism": True, "PDE_contradiction": True, "scalar_R_branch_empty": True},
+    "nonconstant-remainder-window": {"window": "d*Delta<rho<=((4d-k)/3)*Delta", "squarefreeness_needed": False, "first_intermediate_only": True},
+    "remainder-endpoint-quantization": {"strict_orders_quantized": True, "boundary_equation_retained": True, "all_eight_tuple_arithmetic_replayed": True},
+    "first-intermediate-band-closed": {"band": "g/2<s<2g/3", "primitive_lambda_zero_empty": True, "finite_spectral_casework_needed": False},
+    "higher-band-variable-tail": {"R_form": "P(t^beta)+R_var(z,t)", "deg_R_var": "<=3s-2g", "H_variable_tail_when_top_R_above_tail": True, "higher_band_closed": False},
+    "beta7-s14-plane-descent": {"tuple": [5, 7, 6, 9], "s": 14, "H_N_Q_in_Cxy": True, "R_form": "r(x) in x*C[x]", "remaining_system_closed": False, "Keller_pair_asserted": False},
 }
 
 
