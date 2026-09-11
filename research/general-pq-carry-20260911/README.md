@@ -42,6 +42,9 @@ Read in this order:
 13. `primitive-zero-lambda-balanced-leading-saturation.md` — exact negative
     control showing that the nonresonant balanced leading system and one-end
     marked factor do not by themselves eliminate the bounded cube defect.
+14. `primitive-zero-lambda-constant-tail-resonance.md` — universal strict
+    normal-order bound for the exceptional constant tail and the beta7,s14
+    constant-term repair.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

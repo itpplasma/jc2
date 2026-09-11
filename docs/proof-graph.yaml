@@ -162,6 +162,12 @@ nodes:
     depends_on: [direct-balance-cube-defect]
     result: the full balanced leading system is identically saturated by n=q^2/(6r), G=q^3/(36r^2); a primitive beta5 degree-sharp marked example survives
     boundary: this is not a Keller branch; next jets, opposite-end transport or a genuinely different global producer are required
+  - id: direct-constant-tail-resonance
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-constant-tail-resonance.md
+    depends_on: [direct-universal-endpoint-order-trichotomy]
+    result: every a=4delta constant-tail survivor has rho>4delta/3; this forces T(0)=0 and repairs the beta7,s14 constant-term step
+    boundary: beta5 a=16 is concentrated at rho>=6 but not closed; beta7 closure remains an author proof overall
   - id: direct-beta5-s14-endpoint-orders
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s14-endpoint-orders.md
@@ -235,7 +241,7 @@ nodes:
     result: quartic integrality forces original-plane polynomial descent; strict degree descent plus PDE excludes every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
+    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-constant-tail-resonance, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
     missing: next-jet or opposite-end closure of the saturated cube-defect family; narrow endpoint resonance closure; constant-tail next-jet theorem; beta7 s>=15 higher-band closure; primitive lambda-nonzero; nonprimitive perfect-power; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
     rule: prioritize universal family theorems; finite cases are discriminators only
     result_if_closed: eliminate residual counterexample mechanisms while preserving unrestricted quantifiers and feed terminal inversion suffix

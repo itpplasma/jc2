@@ -42,6 +42,7 @@ OBSERVATIONS = {
     "higher-band-beta7-s15-corrected-row": {"tuple": [5, 7, 6, 9], "s": 15, "top_rows_j0_j1": "exact_derivative", "forced_coefficients": ["r3", "r2"], "j2_integrated": False, "j2_r1prime_coefficient": "42", "j4_r1prime_coefficient": "38*h2", "r1prime_eliminated_without_division": True, "r1_surviving_combination_term": "-2*r1*h2'", "eliminated_relation_terms": 36},
     "beta5-s14-endpoint-order-reduction": {"tuple": [4, 5, 8, 12], "s": 14, "hatted_orders": {"H": 4, "R_shift": 16, "scalar": 20}, "boundary_orders": [3, 6, 9, 12, 15, 18], "exceptional_subscalar_case": {"a": 16, "leading_R_degree": 0}, "delayed_case": "a>=20", "closure": False},
     "balanced-leading-saturation": {"universal_identity": True, "cube_defect_killed_by_leading_balance": False, "beta5_exact_degree_control": True, "marked_factor_compatible": True, "opposite_endpoint_or_next_jet_needed": True},
+    "constant-tail-resonance-refinement": {"normal_order_bound": "rho>4*delta/3", "beta5_min_rho": 6, "beta7_s14_constant_term_repaired": True, "beta5_closed": False},
     "beta7-s14-plane-descent": {"tuple": [5, 7, 6, 9], "s": 14, "H_N_Q_in_Cxy": True, "R_form": "r(x) in x*C[x]", "remaining_system_closed": False, "Keller_pair_asserted": False},
     "beta7-s14-closure": {"tuple": [5, 7, 6, 9], "s": 14, "branch_empty": True, "mechanisms": ["odd resultant parity", "Mason-Stothers", "endpoint UFD factorization"], "evidence_class": "AUTHOR_PROOF", "independent_review": False},
 }

@@ -278,6 +278,16 @@ it must be a cube. Success would kill all nonresonant balance orders at once.
 The second target is the single constant-tail resonance `a=4delta`; analyze its
 first nonconstant next jet rather than adding more coefficient rows.
 
+The constant-tail resonance has been sharpened universally: if
+`a=4delta` and its leading remainder is a nonzero scalar, every survivor has
+
+    rho > 4delta/3.
+
+Thus beta5 `a=16` has `rho>=6` and meets the narrow normal-order frontier. The
+same theorem repairs the beta7,s14 constant-term step: a hypothetical `T(0)!=0`
+would give `a=24,rho<=8`, contradicting the strict bound `rho>8`; hence
+`T(0)=0`. This repair remains an AUTHOR PROOF pending independent review.
+
 ## Closed/regression packets
 
 The following remain valid checkpoints but are no longer the live allocation:
@@ -306,7 +316,7 @@ higher-band theorem.
 
 1. **beta5,d=4,g=20,s=14**: the leading nonresonant CUBE-DEFECT system is
    saturated; test a next-jet or genuine opposite-end obstruction, then treat
-   `a=15`, the resonance `a=18`, and the constant-tail resonance `a=16`;
+   `a=15` and the now-concentrated `rho>=6` resonance/constant-tail frontier;
 2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
    variable-tail confinement before any further coefficient recursion;
 3. primitive `lambda!=0` and nonprimitive perfect-power endpoint branches at
@@ -316,8 +326,8 @@ higher-band theorem.
 
 A. couple the saturated CUBE-DEFECT family to a next jet or to genuine global
    opposite-end transport; do not reapply the leading balance/marked factor;
-B. prove a universal next-jet theorem for the sole constant-tail resonance
-   `a=4delta`;
+B. continue the sole constant-tail resonance `a=4delta` from the proved bound
+   `rho>4delta/3` to its first nonconstant next jet;
 C. analyze the narrow normal-order resonance
    `4delta/3<=rho<=3delta/2` uniformly;
 D. close primitive `lambda!=0` and nonprimitive perfect-power endpoints;
