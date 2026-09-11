@@ -144,6 +144,12 @@ exclusion. The report also records the exact source and launch provenance and
 the replay checker. The separate actual-order refutation remains binding:
 leading degree alone does not determine a Laurent-tail order.
 
+The pilot is superseded by an active massive follow-up: 1,704 tasks with
+2,400 samples each (4,089,600 systems, 122 times the pilot sample count),
+split between scluster job 2617935 and acluster job 21750374. Complete order
+vectors are retained in gzip artifacts and the reducer is streaming; this is
+finite-field conjecture-mining evidence, not a terminal theorem.
+
 The eta=0 boundary has explicit abstract high-tail points with ZERO forced
 scalar; they are retained. Giving their leading coefficient the source
 character makes a Magnus coefficient z-dependent. They demonstrate why
