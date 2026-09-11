@@ -163,6 +163,27 @@ For beta=7,d=3,g=21,s=15 one has h=3. The same theorem determines r3 and r2 from
 
 Higher-band complexity should be counted after applying (10), not by the raw tail degree h. In the cheapest beta5 s=14 case, the two-function nontrivial-character tail `(r2,r1)` is forced, leaving one invariant function r0 plus the fixed beta-step coefficients. The next valid attack is to substitute (17)-(18) into the first endpoint/original-descent equations or derive the j=2 corrected integral; treating r2,r1 as independent search variables is obsolete.
 
-## 9. Non-claims
+## 9. Corrected `j=2` row at beta=5,s=14
+
+At the cheapest slice, the corrected `j=2` row can be written explicitly. Put
+
+    L=5 c5 h3+10 c10 h8+15 c15 h13,
+    T=5 c5 h5+10 c10 h10+15 c15 h15.
+
+The `j=0` identity gives `r2=u^3/6+L/20`. If
+
+    E2=(20/3)C2+2T-40r0,
+
+then the positive-degree `j=2` scalar-bracket row is exactly
+
+    E2'=(40/3)(u^3 h2)'+(9/5)h2 L'-(1/5)L h2'.             (20)
+
+The unequal coefficients in the last two terms are the explicit Wronskian
+remainder; no total-derivative claim is made for them. The bounded symbolic
+replay `check_higher_band_top_two.py` verifies the two exact derivative rows,
+the unreduced `j=2` coefficient and (20). It is an exact regression only, not
+independent mathematical review.
+
+## 10. Non-claims
 
 This theorem does not integrate the j=2 row, where h_2 and r_h produce a genuine Wronskian term. It does not close beta5 s=14 or beta7 s=15 by itself.
