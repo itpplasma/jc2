@@ -96,6 +96,9 @@ Read in this order:
     specialization.
 34. `balanced-twisted-cubic-cone.md` — the equivalent twisted-cubic cone and
     its normal-deformation interpretation for the higher-jet problem.
+35. `balance-degree-quantization.md` and `primitive-balance-factor-degree-lattice.md`
+    — finite degree and factor-type ladders for every primitive higher-band
+    balance, including the beta5 and beta7,s15 collapses.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

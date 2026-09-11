@@ -238,6 +238,20 @@ nodes:
     result: the saturated coordinates (G,n,q,6r_eff) lie on the affine twisted-cubic cone cut out by three Hankel 2x2 minors
     consequences: next-jet analysis is a normal-deformation problem between two endpoint cones, with odd-balance parity giving even T-multiplicities away from D
     boundary: cone singularity and allowed normal deformations are not yet controlled globally
+  - id: direct-balance-degree-quantization
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/balance-degree-quantization.md, research/general-pq-carry-20260911/check_balance_factor_degree_lattice.py]
+    depends_on: [direct-balanced-leading-first-integral]
+    result: every primitive pre-scalar balance has the finite degree ladder deg(r)=h-3k, deg(n)=s-k, deg(q)=2s-g-2k for h=3s-2g
+    consequences: beta5,s14 has only deg(r,n,q)=(2,14,8), so the fixed t^5 mode cannot lead a=15; beta7,s15 has only the k=0 type after primitivity removes deg(r)=0
+    boundary: the finite ladder does not exclude its surviving rows or lift them through higher jets
+  - id: direct-primitive-balance-factor-degree-lattice
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-balance-factor-degree-lattice.md, research/general-pq-carry-20260911/check_balance_factor_degree_lattice.py]
+    depends_on: [direct-saturated-balance-ufd-parametrization, direct-balance-degree-quantization]
+    result: primitive UFD factor degrees form the finite triangular lattice 0<=k<=m<=floor((h-1)/3), with deg(D)=h-3m>0 and deg(T)=g-s+m
+    consequences: h<=3 has one primitive factor type; beta5,s14 gives deg(D,T,S)=(2,6,0), beta7,s15 gives (3,6,0)
+    boundary: the common defect D and cubic core T remain to be lifted through both endpoint cones
   - id: direct-odd-balance-sixth-power-defect
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/odd-balance-sixth-power-defect.md, research/general-pq-carry-20260911/check_odd_balance_sixth_power_defect.py]

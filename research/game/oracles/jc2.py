@@ -10,6 +10,8 @@ FULL_COMMANDS = [
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_beta5_s14_endpoint_orders.py"],
     ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_balanced_leading_saturation.py"],
     ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_balanced_leading_first_integral.py"],
+    ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_saturated_balance_ufd_parametrization.py"],
+    ["uv", "run", "python", "research/general-pq-carry-20260911/check_balance_factor_degree_lattice.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_odd_balance_sixth_power_defect.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_constant_tail_next_order_quantization.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_constant_tail_absorption.py"],

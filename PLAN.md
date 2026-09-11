@@ -336,6 +336,29 @@ rank-one minors for `(G,n,q,6r_eff)`. This is a structural target for the
 next-jet deformation and two-ended support problem, not a closure: the cone is
 singular and a lifted polynomial path may leave it.
 
+`balance-degree-quantization.md` turns the saturated equations into a finite
+degree ladder. If `h=3s-2g` and `k` is a nonnegative integer, every primitive
+pre-scalar balance has
+
+    **deg r=h-3k,
+    deg n=s-k,
+    deg q=2s-g-2k,**
+
+with `0<=k<=floor(h/3)`. In particular a fixed high-degree beta-step mode
+cannot lead a balance when it lies above `h`.
+
+The stronger `primitive-balance-factor-degree-lattice.md` combines this with
+the UFD factors. Writing `ell=deg S` and `m=k+ell`, the primitive types are the
+finite triangular set `0<=k<=m<=floor((h-1)/3)`, with
+`deg D=h-3m>0` and `deg T=g-s+m`. The positivity of `deg D` removes the
+apparent `deg r=0` row, since otherwise `G` would be a proper cube.
+
+Consequences: beta5,s14 (`g=20,s=14,h=2`) has only
+`deg(r,D,T,S)=(2,2,6,0)`, so `a=15` cannot be led by its fixed `t^5` mode;
+beta7,s15 (`g=21,s=15,h=3`) likewise has only `(3,3,6,0)` after the
+degree-zero row is removed. The exact replay is
+`check_balance_factor_degree_lattice.py`.
+
 At beta5,s14 the four low balances `a=3,6,9,12` are forced, not merely allowed,
 onto this exact saturation locus: degree and divisor comparison give
 `deg(r,q,n)=(2,8,14)`, `q^3=36Gr^2`, and `n=q^2/(6r)`. They are one next-jet
@@ -409,10 +432,11 @@ has degree at most two, so
     **G=T^3 D2, deg T=6, deg D2=2, D2|r^2.**
 
 Thus four formerly distinct beta5 endpoint cases have collapsed to one
-low-degree cubic-core/quadratic-defect model. At `a=15` one still has
-`G=T^3D`, `D|r^2`, `deg D<=10`. The `a=18` case is the narrow resonance and
-must be handled separately; the exceptional `a=16` constant-tail branch is
-absorbed or empty by the next-order theorem below.
+low-degree cubic-core/quadratic-defect model. The degree ladder now adds
+`a=15` to the same `deg r=2` model (its fixed `t^5` mode cannot lead), while
+`a=18` is the narrow resonance and must be handled separately; the exceptional
+`a=16` constant-tail branch is absorbed or empty by the next-order theorem
+below.
 
 **Current universal target:** start from the forced saturation family and prove
 that its bounded defect is incompatible with the marked factor and opposite
@@ -532,11 +556,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Cheap discriminator
 
-1. **beta5,d=4,g=20,s=14**: `a=3` is closed by its first next jet; the leading
-   nonresonant CUBE-DEFECT system for `a=6,9,12` is saturated, while odd
-   `a=9` (and `a=15`) now have a sixth-power defect; test a next-jet or genuine
-   opposite-end obstruction, then treat `a=15` and the scalar equality
-   `a=18,rho=6` (the `a=16` constant-tail branch is absorbed or empty);
+1. **beta5,d=4,g=20,s=14**: `a=3` is closed by its first next jet; all
+   remaining pre-scalar balances `a=6,9,12,15,18` share the forced quadratic
+   defect/cubic-core factor type, with odd `a=9,15` receiving the sixth-power
+   refinement. Test a next-jet or genuine opposite-end obstruction; scalar
+   equality and the `a=16` constant-tail branch are already eliminated;
 2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
    variable-tail confinement before any further coefficient recursion;
 3. nonprimitive perfect-power endpoint branches at the cheapest tuple; the
@@ -547,11 +571,10 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 A. couple the saturated CUBE-DEFECT family (and the odd-balance sixth-power
    refinement) to a next jet or to genuine global opposite-end transport; do not
    reapply the leading balance/marked factor;
-B. close the remaining scalar equality `3rho=5delta` using the infinity Newton
-   or spectral Kummer mechanism; constant-tail branches away from equality are
-   already absorbed into balance or excluded;
-C. analyze the narrow normal-order resonance
-   `4delta/3<=rho<=3delta/2` uniformly;
+B. analyze the narrow normal-order resonance
+   `4delta/3<=rho<=3delta/2` uniformly, including beta5 `a=18,rho=6`;
+C. apply the infinity Newton or spectral Kummer mechanism to the forced
+   saturated factor lattice at both proper-power endpoints;
 D. close nonprimitive perfect-power endpoints; primitive `lambda!=0` has been
    reduced to `lambda=0` by target translation;
 E. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss;
