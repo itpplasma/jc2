@@ -46,3 +46,20 @@ each saved factor); [interior-launch.json](interior-launch.json) pins these
 submissions. Both initial xi*x*y^2 pilots give degree-four determinants and
 a failed preliminary minor at xi=1. The algebraic inference and pilot were
 independently reviewed at the source hash in [review.json](review.json).
+
+## Completion audit — 11 September 2026
+
+The cluster queue is empty. The two plane allocations on each architecture
+finished at the batch level. Their returned artifacts contain 292 plane
+records and 14,684,143,840 visited finite-field states: 176 bounded-prefix
+records on acluster, and 56 interval-complete plus 60 bounded-prefix records on
+scluster. The 44 exact-line tasks all returned `PROJECTED_LOCUS_COMPUTED`.
+The scheduler and artifact counts are frozen in
+[cluster-completion-20260911.json](cluster-completion-20260911.json).
+
+The later wave-4 continuation returned `ALL_COMPLEX_LINE_EXCLUDED` for all 40
+p6q9 slices on scluster. The old acluster solver left four p8q12 slices
+`UNRESOLVED`; the accelerated replay then returned
+`ALL_COMPLEX_LINE_EXCLUDED` for all 20 corrected p8q12 slices. These are exact
+affine-line exclusions in the specified normalized families. They produce no
+original-plane Keller candidate and do not prove the unrestricted JC2.
