@@ -403,6 +403,19 @@ blockers are these exact `r1` alignments or a branch whose first relative jet
 vanishes identically; a second-jet identity or opposite-end transport is
 still required. Replay: `check_beta5_a6_first_jet_alignment.py`.
 
+The aligned `a=6` cases now close. At the marked root, the relative order-two
+square equation is
+
+    **s^2+2ns2=Gv2+hv+h2q+r.**
+
+The alignment list forces `S>=2M`, `H>=3M`, `V>=M` for every nonzero first
+jet, while `(ord G,ord n,ord q,ord r)=(3M+1,2M+1,M+1,1)`. Every term except
+`r` therefore has order at least two, but `r` has the unique order-one term.
+If the first relative jet vanishes identically, the same comparison is
+immediate. Thus all three marked/depressed two-root configurations
+`(7,13),(13,7),(19,1)` are impossible: **beta5 `a=6,rho=2` is closed**.
+Replay: `check_beta5_a6_closure.py`.
+
 The square resultant now supplies a genuine higher-jet invariant without any
 fixed-remainder hypothesis. For every balance
 
@@ -590,10 +603,10 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Cheap discriminator
 
-1. **beta5,d=4,g=20,s=14**: `a=3` is closed by its first next jet; all
-   remaining pre-scalar balances `a=6,9,12,15,18` share the forced quadratic
-   defect/cubic-core factor type, with odd `a=9,15` receiving the sixth-power
-   refinement. Test a next-jet or genuine opposite-end obstruction; scalar
+1. **beta5,d=4,g=20,s=14**: `a=3` and `a=6` are closed by exact square jets;
+   the remaining pre-scalar balances `a=9,12,15,18` share the forced
+   quadratic defect/cubic-core factor type. The odd `a=9,15`
+   quadratic-times-sixth-power reduction is explicit.
    equality and the `a=16` constant-tail branch are already eliminated;
 2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
    variable-tail confinement before any further coefficient recursion;

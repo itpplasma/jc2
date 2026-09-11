@@ -64,6 +64,7 @@ OBSERVATIONS = {
     "beta5-a6-two-root-trichotomy": {"multiplicity_pairs": [[7, 13], [13, 7], [19, 1]], "second_root_ratios": ["-7/13", "-13/7", "-19"], "kappa_nonzero": True, "branch_closed": False},
     "beta5-a6-first-jet-alignment": {"a": 6, "rho": 2, "marked_M": [2, 4, 6], "nonaligned_patterns_excluded": True, "case_I_II_alignment": "S=2M+W", "case_III_alignment": "V=M+W", "marked_M6_cases": ["II", "III"], "first_jet_zero_stratum_retained": True, "branch_closed": False},
     "beta5-odd-balance-core": {"tuple": [4, 5, 8, 12], "odd_rho": [3, 5], "D_squarefree": True, "T_square": True, "factor_form": "G=D*U^6,r=D,q=gamma*D*U^2,n=(gamma^2/6)*D*U^4", "deg_D": 2, "deg_U": 3, "marked_root_in_U": True, "branch_closed": False},
+    "beta5-a6-closure": {"tuple": [4, 5, 8, 12], "a": 6, "rho": 2, "marked_multiplicity_pairs": [[7, 13], [13, 7], [19, 1]], "order_two_square_jet": "s^2+2*n*s2=G*v2+h*v+h2*q+r", "unique_r_order_one": True, "branch_empty": True},
     "two-ended-normal-support": {"support_count": "max(0,k-rho_0-floor(theta*k))", "nonmonomial_slope_denominator_bound": "h<=g", "pure_monomial_infinity_separate": True, "global_N_zero": False},
     "newton-endpoint-trichotomy": {"primitive_types": ["balance", "constant-tail", "scalar-level"], "applies_at_infinity": True, "nonprimitive_modulus": "kappa/gcd(kappa,e)", "global_closure": False},
     "two-ended-nonprimitive-intersection": {"global_lattice_parameter": "gcd(d,e_0,e_inf)", "c_star_one_extra_modes": 0, "c_star_gt_one_count": "3*c_star-3", "branch_closed": False},

@@ -106,6 +106,9 @@ Read in this order:
     sixth-power defect with the beta5 UFD family: both odd balances reduce to
     squarefree quadratic `D` times a cubic sixth power, with the marked root
     carried by the cubic factor.
+38. `primitive-zero-lambda-beta5-a6-closure.md` — combines the first-jet
+    alignment list with the exact relative order-two square equation to close
+    all three beta5 `a=6` two-root multiplicity configurations.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

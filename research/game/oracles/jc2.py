@@ -24,6 +24,7 @@ FULL_COMMANDS = [
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_beta5_a6_two_root_trichotomy.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_beta5_a6_first_jet_alignment.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_beta5_odd_balance_core.py"],
+    ["uv", "run", "python", "research/general-pq-carry-20260911/check_beta5_a6_closure.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_endpoint_quantization.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/search/check_w4_oracle.py"],
 ]
