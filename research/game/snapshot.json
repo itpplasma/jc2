@@ -6,32 +6,32 @@
   "terminal": "original-unrestricted-JC2-four-polynomial-identities",
   "terminal_claim": "Prove original unrestricted JC2 over C with all four polynomial inverse identities, or exhibit an exact genuine Keller counterexample.",
   "established": [
-    "the full approximate-root remainder is the finite D-adic state A=D^p+sum_{h=0}^{p-2} C_h D^h with deg C_h<beta",
+    "the full approximate-root remainder is a finite D-adic state A=D^p+sum_{h=0}^{p-2} C_h D^h with deg C_h<beta",
     "canonical forced-tail boundary: R_1=...=R_(p-1)=0 and R_p=sigma*t+rho with rho in C; post-scalar blocks are not zero",
     "proper-power endpoints compress to d-1 gcd-root digits and give explicit two-ended digit defects",
     "primitive 2:3 lambda=0 branches obey N^2=H*Q+R and [N,Q]-2[H,R]=(8/3)J",
     "in g/2<s<2g/3, R lies in C[t^beta]; scalar R gives a lower-degree Keller pair",
     "non-descent nonconstant R obeys degR<=3s-g and deg(H_z)<=3s-g-degR",
     "the beta-step top integral ladder has at least beta-1 homogeneous equations per source-character block",
-    "Res(H,R)=Res(H,N)^2 in C(x)^2 and all its x-valuations are even",
+    "Res(H,R)=Res(H,N)^2 in C(x)^2 and all x-valuations are even",
     "smooth squarefree spectral branches with degQ<=genus and beta not dividing degQ are impossible by Picard/Mumford rigidity plus source symmetry",
-    "beta=5,s=12,r10; beta=7,s=13,r14; and beta=5,s=13,r15 have no squarefree branches; only singular R remains",
     "squarefree linear spectral remainders reduce to finite cyclic beta-torsion classes",
-    "the complete beta=5,s=12,r=5 Cantor e=1 class is empty, including v1=0 and v2=0 zero strata and all weighted-normalized exceptional factors",
-    "beta=5,s=12,r5 now has only Cantor e=2",
-    "beta=7,s=13,r7 reduces to Cantor e=2 or e=3",
-    "beta=5,s=12,r10 zero-root singular branch reduces after normalization to Cantor degree e=0 or e=1",
+    "universal Cantor low-order bracket: v1=...=v_(e-1)=0 but v_e!=0 and U(0)!=0",
+    "the complete beta=5,s=12,r=5 Cantor e=1 class is empty with all zero strata audited",
+    "the complete beta=5,s=12,r=5 Cantor e=2 class is empty by a full resultant coefficient-gcd certificate",
+    "therefore beta=5,s=12,r=5 is completely closed",
+    "beta=7,s=13,r=7 reduces to Cantor e=2 or e=3",
+    "beta=5,s=12,r=10 zero-root singular branch reduces after normalization to Cantor e=0 or e=1",
     "retracted beta9 R3 degree-drop, post-scalar zero rows, and immediate endpoint-linear detector remain permanent negative controls"
   ],
   "first_gap": {
-    "statement": "Close beta=5,s=12,r=5 Cantor e=2. Then close the finite singular r=10 classes. In parallel seek an all-beta torsion/scalar-bracket obstruction, a uniform singular/generalized-Jacobian theorem, terminal scalar-R descent lifting, the other endpoint branches, and the arbitrary-p,q digit-defect producer.",
+    "statement": "Close beta=5,s=12,r=10 zero-root singular normalized Cantor e=0, then e=1 and the perfect-square overlaps. In parallel seek uniform singular/generalized-Jacobian, scalar-descent-lift, endpoint and arbitrary-p,q defect producers.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-low-r-cantor-cases.md",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s12-r5-e1.md",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-r10-singular-normalization.md"
+      "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-r10-singular-normalization.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-torsion-low-order-bracket.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md"
     ]
   },
   "falsifier": "An exact admissible residual/Keller configuration violating a proposed universal step, or a dependency trace showing the proposed producer assumes the unresolved JC2 hard core.",
@@ -40,7 +40,7 @@
     "reuse the retracted R3 s-1 degree drop",
     "infer Laurent order from leading D-degree",
     "discard zero-coefficient strata by saturation",
-    "reopen the closed beta5,s12,r5 Cantor e=1 branch without falsifying its exact author proof/certificate",
+    "reopen the closed beta5,s12,r5 Cantor e=1 or e=2 branches without falsifying their exact author proofs/certificates",
     "use local marked divisibility alone to kill fixed Magnus modes",
     "identify coefficient, source-root and Keller-sheet covers",
     "infer global square-convolution from endpoint square-convolution without a producer",
@@ -57,7 +57,7 @@
     "promotion_rule": "Game success never promotes mathematical evidence by itself."
   },
   "frontier_selection": {
-    "cheap_discriminator": "beta5-s12-r5-cantor-e2",
+    "cheap_discriminator": "beta5-s12-r10-zero-root-cantor-e0",
     "terminal_leverage": [
       "derive an all-beta torsion/scalar-bracket obstruction from finite spectral classes",
       "replace singular-R casework by a uniform normalization/generalized-Jacobian theorem",
@@ -83,7 +83,7 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "1115923988a92b69d642fc76dd9e96e44cd605d5"},
+    {"path": "PLAN.md", "last_commit": "57e5d1ba019d3ab7ef9e3831927d362b06d99665"},
     {"path": "docs/proof-graph.yaml", "last_commit": "b9a402baa23af8bc12300146efda274a8283e41f"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
