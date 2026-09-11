@@ -390,6 +390,19 @@ with the second root `lambda` equal to `-7kappa/13`, `-13kappa/7`, or
 `-19kappa`. In all cases `D` and `r` are supported squarefreely on the two
 roots and `kappa!=0`. These three next-jet/opposite-end cases remain OPEN.
 
+The new first-jet alignment lemma sharpens this blocker without overclaiming
+closure. At a root of `D` with `M=2,4,6`, write the first relative jets as
+`h,s,v,r1` and their local orders as `H,S,V,W`. The square jet has exactly
+three valuation alternatives. The order-seven bracket excludes every
+non-aligned alternative: cases I/II require `S=2M+W`, while case III requires
+`V=M+W`. Individual leading multipliers cannot vanish at integral orders
+because `M` is even. With `deg(r1)<=2` and `deg(v)<=8`, the marked `M=6`
+configuration is further restricted to cases II/III with `V=6+W` and
+`W<=2` (case I would force `V>8`). Thus the only remaining `a=6` local
+blockers are these exact `r1` alignments or a branch whose first relative jet
+vanishes identically; a second-jet identity or opposite-end transport is
+still required. Replay: `check_beta5_a6_first_jet_alignment.py`.
+
 The square resultant now supplies a genuine higher-jet invariant without any
 fixed-remainder hypothesis. For every balance
 

@@ -99,6 +99,9 @@ Read in this order:
 35. `balance-degree-quantization.md` and `primitive-balance-factor-degree-lattice.md`
     — finite degree and factor-type ladders for every primitive higher-band
     balance, including the beta5 and beta7,s15 collapses.
+36. `primitive-zero-lambda-beta5-a6-first-jet-alignment.md` — excludes every
+    non-aligned first-jet valuation at the marked roots of the beta5 `a=6`
+    two-root trichotomy and records the exact `r1`-alignment/later-jet blocker.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

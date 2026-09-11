@@ -62,6 +62,7 @@ OBSERVATIONS = {
     "beta5-a3-next-jet": {"tuple": [4, 5, 8, 12], "s": 14, "a": 3, "rho": 1, "next_jet": "2*n*m=G*k+h*q+r", "branch_empty": True},
     "beta5-a6-root-support": {"a": 6, "rho": 2, "local_coefficient": "-(35/3)*M*s0*q0", "rad_T_divides_r": True, "max_distinct_T_roots": 2, "branch_closed": False},
     "beta5-a6-two-root-trichotomy": {"multiplicity_pairs": [[7, 13], [13, 7], [19, 1]], "second_root_ratios": ["-7/13", "-13/7", "-19"], "kappa_nonzero": True, "branch_closed": False},
+    "beta5-a6-first-jet-alignment": {"a": 6, "rho": 2, "marked_M": [2, 4, 6], "nonaligned_patterns_excluded": True, "case_I_II_alignment": "S=2M+W", "case_III_alignment": "V=M+W", "marked_M6_cases": ["II", "III"], "first_jet_zero_stratum_retained": True, "branch_closed": False},
     "two-ended-normal-support": {"support_count": "max(0,k-rho_0-floor(theta*k))", "nonmonomial_slope_denominator_bound": "h<=g", "pure_monomial_infinity_separate": True, "global_N_zero": False},
     "newton-endpoint-trichotomy": {"primitive_types": ["balance", "constant-tail", "scalar-level"], "applies_at_infinity": True, "nonprimitive_modulus": "kappa/gcd(kappa,e)", "global_closure": False},
     "two-ended-nonprimitive-intersection": {"global_lattice_parameter": "gcd(d,e_0,e_inf)", "c_star_one_extra_modes": 0, "c_star_gt_one_count": "3*c_star-3", "branch_closed": False},
