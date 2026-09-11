@@ -78,7 +78,30 @@ at `ell=1`. The complete list is
 This five-item list does not include the triple continuum `y=1/2`, which must
 be retained.
 
-## 4. Exact remaining blocker
+## 4. Nonlinear minimal triple control
+
+The continuum resonance is not merely formal. At a simple core root, normalize
+
+    G=t^3, n=t^2, q=t, r=1/6.                           (10)
+
+For a parameter `b`, the exact truncated jets
+
+    H=t^3+(3b/2)xt^2+(3b^2/4)x^2t+(b^3/8)x^3,
+    N=x^4(t^2+bxt+(b^2/4)x^2),
+    Q=x^8(t+(b/2)x), R=x^12/6                          (11)
+
+satisfy every square row through relative order three and every subscalar
+bracket row. They realize `y=1/2`. At relative square order four,
+
+    s2^2=h3*v1=b^4/16,                                  (12)
+
+so these terms cancel and the residual is exactly `-r=-1/6`.
+
+Thus the minimal nonlinear triple cascade dies precisely when the remainder
+enters. This is an exact discriminator, not a universal closure: general
+second and third jets have not been eliminated.
+
+## 5. Exact remaining blocker
 
 The `a=12` branch is reduced to the alignments (7), the five strict arithmetic
 resonances (9), the triple coefficient resonance `y=1/2`, and the later-first-

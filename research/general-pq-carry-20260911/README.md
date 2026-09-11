@@ -114,10 +114,16 @@ Read in this order:
     oriented shared-root multiplicity types.
 40. `primitive-zero-lambda-beta5-a12-jet-discriminator.md` — records the exact
     aligned strata, five strict arithmetic resonances and triple coefficient
-    continuum that survive before the remainder-bearing fourth square jet.
+    continuum, plus the minimal nonlinear triple cascade killed at the
+    remainder-bearing fourth square jet.
 41. `primitive-zero-lambda-beta5-a18-scalar-bezout.md` — integrates the narrow
     scalar row to its affine Bezout identity and gives a local countercontrol
     to premature defect divisibility.
+42. `primitive-zero-lambda-beta5-a9-closure.md` — excludes multiplicity at
+    least two at every shared `U,D` root and closes the complete `a=9` branch.
+43. `primitive-zero-lambda-beta5-a15-scalar-jet.md` — integrates the simultaneous
+    fifth scalar jet and isolates the fresh `h5 mod U` residue invisible to the
+    remainder-bearing square row.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

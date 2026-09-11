@@ -418,11 +418,24 @@ For the odd `a=9,rho=3` core, the first two square jets have the exact form
 
 At a root of `U` outside `D`, the remainder-bearing third square jet makes
 `l,q1` units, while the first bracket has the unique nonzero lowest coefficient
-`-16M gamma`. Hence `rad(U)|D`. The branch is reduced to the same two-root
-multiplicity geometry `(7,13),(13,7),(19,1)` up to orientation. Shared-root
-jets remain open. For `a=15,rho=5`, the third square jet has no remainder and
-only forces `U|l^2q1`, so a deeper mechanism is required. Replay:
-`check_beta5_a9_root_support.py`.
+`-16M gamma`. Hence `rad(U)|D`. At a shared root, the same third square jet
+forces `ord(l)=ord(q1)=0`; for multiplicity `M>=2`, the first bracket then has
+the unique nonzero lowest coefficient `(-48M-2)/3`. Thus every shared root
+would have `M=1`, impossible for a cubic `U` supported on the two roots of
+squarefree quadratic `D`. Therefore **beta5 `a=9,rho=3` is closed**. Replays:
+`check_beta5_a9_root_support.py`, `check_beta5_a9_closure.py`.
+
+At `a=15,rho=5`, the remainder-bearing square row and scalar bracket row both
+arrive at relative jet five. The scalar row integrates exactly to
+
+    F15=sum_(i+j=5)(i-3)n_iq_j
+       -2 sum_(i+j=5)(i-4)h_ir_j=cw+c0, c!=0.
+
+But the fresh `h5` appears in the square row as `gamma D U^2 h5` and in `F15`
+as `-2D h5`. At roots of `U` outside `D`, the square row cannot see `h5 mod U`
+while the scalar carrier can. This is an exact negative control: closure now
+requires an opposite-end or degree constraint on that residue, not more raw
+jet expansion. Replay: `check_beta5_a15_scalar_jet.py`.
 
 For the ordinary even `a=12,rho=4` branch, an exact pre-remainder discriminator
 shows why the `a=6` proof does not immediately repeat. Outside the usual
@@ -432,7 +445,10 @@ shows why the `a=6` proof does not immediately repeat. Outside the usual
     ell=3: (M,S)=(4,11),       (M,V)=(4,7),
 
 and a genuine triple-tie continuum `y=1/2`. These are the exact strata to
-propagate through relative square jet four. Replay:
+propagate through relative square jet four. The minimal nonlinear triple
+cascade satisfies every earlier square/bracket row but dies at jet four with
+residual `-r=-1/6`; proving this residual invariant under all general lower
+jets is the live local target. Replay:
 `check_beta5_a12_jet_discriminator.py`.
 
 At `a=18,rho=6`, the leading factor type is again `G=DT^3,r=D`; the narrow
@@ -633,9 +649,9 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Cheap discriminator
 
-1. **beta5,d=4,g=20,s=14**: `a=3` and `a=6` are closed by exact square jets;
-   `a=9` is reduced further to three oriented shared-root types; `a=12` has an
-   exact aligned/five-strict/triple-continuum jet list; `a=15` remains the
+1. **beta5,d=4,g=20,s=14**: `a=3`, `a=6`, and `a=9` are closed by exact square
+   and bracket jets; `a=12` has an exact aligned/five-strict/triple-continuum
+   jet list and a killed minimal triple cascade; `a=15` remains the
    deeper odd sixth-power core; and `a=18` has the affine scalar-Bezout
    identity. Scalar equality and the `a=16` constant-tail branch are already
    eliminated;
@@ -646,8 +662,8 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Terminal leverage
 
-A. close the three shared-root `a=9` types, or use them to prove the uniform
-   odd-core opposite-end obstruction; then attack the deeper `a=15` jet;
+A. constrain the fresh `h5 mod U` carrier in the `a=15` affine scalar identity
+   by opposite-end support or a global degree theorem;
 B. propagate the exact `a=12` resonance list through square jet four and the
    `a=18` affine scalar-Bezout identity through square jet six;
 C. apply the infinity Newton or spectral Kummer mechanism to the forced

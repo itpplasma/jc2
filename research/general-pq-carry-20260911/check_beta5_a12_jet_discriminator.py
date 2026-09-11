@@ -41,4 +41,34 @@ for ell_v in range(1, 4):
         for w_v in range(3):
             assert 8 * w_v != 6 * (4 - ell_v) * m_v
 
+# Exact nonlinear minimal triple-tie cascade.
+x, t, b = sp.symbols("x t b")
+H_poly = t**3 + sp.Rational(3, 2) * b * x * t**2 + sp.Rational(3, 4) * b**2 * x**2 * t + sp.Rational(1, 8) * b**3 * x**3
+N_poly = x**4 * (t**2 + b * x * t + sp.Rational(1, 4) * b**2 * x**2)
+Q_poly = x**8 * (t + sp.Rational(1, 2) * b * x)
+R_poly = x**12 / 6
+square = sp.expand(N_poly**2 - H_poly * Q_poly - R_poly)
+for k in range(4):
+    assert sp.expand(square).coeff(x, 8 + k) == 0
+assert sp.expand(square).coeff(x, 12) == -sp.Rational(1, 6)
+
+def bracket_term(i, j, f, g, left_shift, right_shift):
+    return ((i - left_shift) * f * sp.diff(g, t)
+            + (right_shift - j) * sp.diff(f, t) * g)
+
+hs = [sp.expand(H_poly).coeff(x, i) for i in range(4)]
+ns = [sp.expand(N_poly).coeff(x, 4 + i) for i in range(3)]
+qs = [sp.expand(Q_poly).coeff(x, 8 + i) for i in range(2)]
+for k in range(8):
+    row = 0
+    for i in range(3):
+        j = k - i
+        if 0 <= j < 2:
+            row += bracket_term(4 + i, 8 + j, ns[i], qs[j], 8, 12)
+    for i in range(4):
+        j = k - i
+        if j == 0:
+            row -= 2 * bracket_term(i, 12, hs[i], sp.Rational(1, 6), 4, 16)
+    assert sp.expand(row) == 0
+
 print("beta5 a=12 jet discriminator: exact replay passed")

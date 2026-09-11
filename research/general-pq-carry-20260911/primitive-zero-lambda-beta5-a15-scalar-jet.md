@@ -1,0 +1,61 @@
+# Scalar-jet obstruction for the beta5 a=15 odd balance
+
+12 September 2026. AUTHOR PROOF / EXACT NEGATIVE CONTROL; independent review
+pending. Original unrestricted JC2 remains OPEN.
+
+At `a=15,rho=5`, the remainder-bearing square row and the scalar bracket row
+arrive simultaneously. The scalar row integrates exactly, but a fresh `h5`
+residue is invisible to the square equation at roots of `U` and can carry the
+scalar affine term. This isolates the need for an opposite-end or degree
+constraint rather than more undirected jet expansion.
+
+## 1. Simultaneous fifth jets
+
+Write
+
+    Hhat=sum x^i h_i,
+    Nhat=x^5 sum x^i n_i,
+    Qhat=x^10 sum x^i q_i,
+    Rhat=x^15 sum x^i r_i.                              (1)
+
+The square rows with `k<5` are homogeneous in the leading core. At `k=5`,
+
+    sum_(i+j=5)n_i n_j=sum_(i+j=5)h_i q_j+r_0.          (2)
+
+This is also total x-order 20, the scalar bracket order.
+
+## 2. Exact affine scalar primitive
+
+For `i+j=5`, both coefficients of
+`B_NQ(5+i,10+j;n_i,q_j)` equal `i-3`; both coefficients of
+`B_HR(i,15+j;h_i,r_j)` equal `i-4`. Hence the scalar row is exactly
+
+    **dF15/dw=(8/3)J,**                                 (3)
+
+where
+
+    **F15=sum_(i+j=5)(i-3)n_iq_j
+       -2 sum_(i+j=5)(i-4)h_ir_j.**                    (4)
+
+Thus `F15=cw+c0` with `c!=0`, up to the fixed hatted normalization.
+
+## 3. The fresh h5 obstruction
+
+For the odd core `q0=gamma D U^2` and `r0=D`. In (2), the fresh coefficient
+`h5` appears only as
+
+    h5 q0=gamma D U^2 h5.                               (5)
+
+At a root of `U` outside `D`, this vanishes modulo `U`. In (4), however, its
+coefficient is
+
+    -2(5-4)h5 r0=-2D h5,                                (6)
+
+a unit multiple of the unrestricted residue of `h5` modulo `U`. Therefore the
+remainder-bearing square row cannot control the very residue that can supply
+the affine scalar carrier.
+
+This is an exact obstruction to transferring the `a=9` root-support proof.
+Closing `a=15` requires an opposite-end or global degree constraint on the
+fresh `h5` residue. Continuing raw rows without that input merely renames the
+same freedom.
