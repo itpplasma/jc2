@@ -1,199 +1,166 @@
 # Provenance and novelty boundary — general p,q carry programme
 
-11 September 2026. This file records the mathematical and computational
-lineage of the current programme. It deliberately separates inherited prior
-art, repository derivations, computational conjecture mining, and novelty
-status. It is not an independent review and not a historical novelty proof.
-See `LITERATURE.md` for the scoped bibliography.
+11 September 2026. This file separates inherited prior art, repository author
+proofs, computational conjecture mining, retracted inferences, and novelty
+status. It is not independent review or a historical novelty proof. See
+`LITERATURE.md` for the scoped bibliography.
 
 ## 1. Inherited mathematical inputs
 
-The following are prior art and must not be presented as repository novelty:
+The repository does NOT claim as new:
 
-* approximate roots, generalized Tschirnhausen transformations and
-  Newton-Puiseux/root-configuration methods (Abhyankar--Moh, Moh, Russell);
-* degree reduction and valuation/root-configuration techniques in the plane
-  Jacobian problem (Moh and successors);
-* reduction of the plane Jacobian problem to canonical polynomial systems and
-  analysis of those systems (Guccione--Guccione--Valqui);
-* the modern degree-pair frontier and the `(72,108)` residual sector
-  (Guccione--Guccione--Horruitiner--Valqui);
-* Groebner/exact-algebra analysis of special canonical systems
-  (Ramirez--Valqui);
-* exact certificate and computer-assisted exclusion culture for the 2026
-  `(72,108)` frontier (Helali and independent contemporary implementations).
+- Abhyankar--Moh/Moh/Russell approximate roots, Tschirnhausen changes,
+  Newton-Puiseux/root configurations and degree-reduction methods;
+- the Guccione--Guccione--Valqui canonical polynomial systems and their
+  counterexample equivalence/finiteness framework;
+- Guccione--Guccione--Horruitiner--Valqui degree-frontier work;
+- Ramirez--Valqui Groebner analysis of special canonical systems;
+- contemporary exact/computer-assisted work on the `(72,108)` frontier.
 
-The repository uses these as context and upstream constraints, not as evidence
-that any new identity below is historically novel.
+These are context and upstream inputs only.
 
-## 2. Repository derivation lineage
+## 2. Repository universal block lineage
 
-All statements in this section are AUTHOR PROOFS unless a separate independent
-review record says otherwise.
+For
 
-### Universal block structure
+    A=D^p+LD+E,
+    S=sum_r a_r A^(r/p),
 
-The normalized expansion
+the repository independently derived the block rule
 
-    A = D^p + L D + E,
-    S = sum_r a_r A^(r/p)
+    k=(p-1)i+p j-r.
 
-was reorganized into block numerators `F_k`, with monomials indexed by
+No novelty claim is made for this elementary binomial bookkeeping. The current
+AUTHOR-PROOF package then derives:
 
-    k = (p-1)i + p j - r.
+- `generating-function.md`: one Laurent generating function for all `F_k`;
+- `differential-chain.md`: `partial_L F_k=partial_E F_(k+1)`;
+- `proof.md`: `F_p=-(L/p)F_1`;
+- `ladder-operator.md`: the mixed higher differential/block-shift ladder;
+- `quotient-hankel.md`: Euclidean quotient and Hankel-defect recursion;
+- `order-lower-bound.md`: the safe actual-Laurent first-order lower bound;
+- `tail-differential-recursion.md`: the post-scalar differential recursion,
+  in particular `T'_n=0` for depressed `A` and fixed Magnus constants.
 
-This all-column rule is a direct binomial derivation; the repository does not
-claim that the formula itself is historically new.
+Representative commits on the live lineage include `0eccb012`, `65070248`,
+`74db43ce`, `38e0375c`, `0d6a6d0a`, and `004839c5`.
 
-The following exact structures were then derived in this repository:
-
-* `generating-function.md`: one formal Laurent generating function packages all
-  normalized blocks;
-* `differential-chain.md`: `partial_L F_k = partial_E F_(k+1)`;
-* `proof.md`: the p,q-independent boundary syzygy
-  `F_p = -(L/p) F_1`;
-* `ladder-operator.md`: a mixed higher differential/block-shift operator that
-  contains the previous differential relations as low-order cases;
-* `order-lower-bound.md`: a safe actual-Laurent first-tail lower-bound theorem,
-  written specifically to avoid the false leading-degree proxy recorded in
-  `actual-first-orders.md`;
-* `quotient-hankel.md`: the Euclidean quotient chain and degree drop for Hankel
-  defects of consecutive quotient polynomials.
-
-Relevant reachable commits on the current lineage include:
-
-* `0eccb012570f9eb758cd9f023eed3298bcb14df2` — package the universal block
-  generating function;
-* `65070248d8571c74e6f202f0292fa0e1c2d3a88f` — extract the Euclidean
-  quotient-Hankel skeleton;
-* `74db43ce1a3e95b2391d606dc58a484b5a8c9581` — prove the universal mixed
-  block ladder operator;
-* `38e0375c368d0eb3d83bdd9ee5598e69128f9474` — prove the safe p,q first-tail
-  lower bound;
-* `0d6a6d0a524eb6ba6647c93488cf48904704b035` — exact replay for the ladder
-  and safe-order theorem.
-
-### Current p=6,q=9 frontier
-
-The later hard-coded `6,9` work is retained as a testbed, not confused with the
-universal theorem. The current sequence is:
-
-* `d0c81b2b43db868a2cb317f771eccdd987ebe5e0` — derive the first genuinely new
-  remainder equation beyond the redundant quotient boundary;
-* `91a22304ade3ce538c3dfc757f3f6c14a1d81c45` — exact replay of the relevant
-  block identities;
-* `ff0a3149af4ef409739b1d740cfe143830bb9386` — isolate the third Euclidean
-  remainder `R3=LN-DQ` as the only new state at that stage and prove a
-  tail-forced sub-beta degree drop;
-* `3a04df03d21870c0dc0df1b2fdc7f13745ce6dc0` — record the dual-track frontier
-  and guardrails.
-
-The key scoped conclusion is NOT a JC2 theorem. It is that, at the current
-`(beta,s)=(9,7)` frontier, the quotient state has collapsed to
-
-    Pi, N, Q + one new remainder R3,
-
-and the tail equations force an additional degree drop unavailable from
-ordinary Euclidean division alone.
-
-## 3. Computational-data provenance
-
-The finite-field block-pattern searches are conjecture-mining only.
-
-The completed pilot retained 33,408 sampled systems over prime 1009, with full
-rank and no modularly consistent tail relation in the sampled grid. The raw
-campaign artifacts are receipt/hash controlled. Its purpose is to identify
-candidate order patterns and exceptional strata, not to prove
-characteristic-zero exclusions.
-
-The larger 4,089,600-system campaign completed on scluster job 2617935 and
-acluster job 21750374. All 1,704 compressed artifacts passed sidecar/hash
-verification. The merged bounded summary is committed in
-`search/massive-summary-20260911.json`; raw order vectors remain at the
-cluster roots recorded in `search/massive-launch.json`. The reducer found two
-modularly consistent records, both in the same sparse beta=3 family. The exact
-replay checks their finite search rows and then finds the first omitted
-negative-tail coefficient at order 25, \(-7/384\), for every exact test value
-of \(c\). They are therefore truncated-tail controls, not full scalar
-survivors; no source-descent branch remains to test. No finite-field result is
-promoted to characteristic-zero or JC2 evidence.
-
-The repository explicitly preserves the false leading-degree proxy in
-`actual-first-orders.md` as a refutation control. That failure is binding:
-negative powers of nonmonomial `D` have infinite Laurent tails, so nonnegative
-leading t-degree does not imply absence of earlier negative coefficients.
-
-## 4. Targeted novelty audit performed 11 September 2026
-
-A targeted search was performed against:
-
-* Abhyankar--Moh and Moh approximate-root/root-configuration literature;
-* Russell and later approximate-root treatments;
-* Guccione--Guccione--Valqui canonical-system papers;
-* Guccione--Guccione--Horruitiner--Valqui degree-frontier work;
-* Ramirez--Valqui Groebner analysis;
-* the 2026 `(72,108)` exact-exclusion literature/artifacts.
-
-No exact published match was located in those sources for the combined package
-
-    universal block generating function
-      + differential chain
-      + mixed ladder operator
-      + Euclidean Hankel defect recursion
-      + tail-forced extra remainder degree drop.
-
-Nor was an exact match located for the current statement that `R3=LN-DQ` is
-the only new Euclidean state at the specified `6,9` boundary together with the
-specific tail-forced sub-beta drop.
-
-This finding must be reported only as:
+No exact published match for the combined package above was located in the
+scoped literature search. The permitted wording is only:
 
 > No exact match was located in the scoped literature search performed on
 > 11 September 2026.
 
-It must NOT be promoted to:
+Do not promote this to a historical novelty claim.
 
-> This is historically new.
+## 3. Computational provenance
 
-Before publication, the load-bearing identities require a lemma-by-lemma audit
-against the full Moh 1980--83 papers and adjacent approximate-root literature,
-preferably by a human expert independent of the derivation.
+The finite-field campaigns are conjecture-mining only.
+
+The massive campaign contains 1,704 verified artifacts and 4,089,600 sampled
+systems. Exactly two records were modularly consistent. Both reduce to the
+same p=6,q=9,beta=3,s=2 sparse family. Exact characteristic-zero replay shows
+24 zero negative tails followed by
+
+    [t^-25]S=-7/384.
+
+`search/truncated-survivor-theorem.md` proves the corresponding all-c family
+exactly. These are truncated-tail controls, not scalar survivors or Keller
+maps. No finite-field result is promoted to characteristic-zero proof.
+
+The false leading-degree first-tail proxy remains preserved in
+`actual-first-orders.md`; negative powers of a nonmonomial `D` have infinite
+Laurent tails, so leading t-degree is not the actual first-tail order.
+
+## 4. p=6,q=9 frontier lineage and CORRECTION
+
+The valid first-five quotient/carry work reaches the beta=9,s=7
+(deg R=16) boundary with
+
+    Pi=(3/8)[L^2/D]_+, N=[L Pi/D]_+, Q=[L N/D]_+,
+    R3=L N-DQ.
+
+The first-five equations express the previous Euclidean remainders in the old
+finite state and express `J` linearly in `R3`, so `R3` is the only new
+Euclidean remainder at this level.
+
+### Retracted inference
+
+Commits `d0c81b2` and `ff0a314` originally continued by calling the sixth and
+seventh polynomial parts zero and inferred an extra `s-1` degree drop. This is
+WRONG for the forced scalar system. The target is
+
+    T_1=...=T_(6 beta-2)=0,
+    T_(6 beta-1)=sigma!=0,
+
+so
+
+    [D^6S_-]_+=sigma t+rho,
+
+not zero. The first failed inference and corrected equations are frozen in
+`research/next-69-remainder-20260911/forced-scalar-correction.md`.
+`degree-drop.md` now labels the old suffix RETRACTED.
+
+The structural prefix (`R3` is the only new Euclidean remainder entering `J`)
+remains valid; the claimed tail-forced sub-beta degree drop does not.
+
+### Corrected live result
+
+The corrected sixth carrier is
+
+    E6=18 Omega D+LH+E Pi+X1+Y1-18Z7
+      =-18(sigma t+rho).
+
+`top-remainder-constraints.md` proves that the degree-eight equation forces a
+nonzero cross-block coefficient `B` and fixes the leading coefficient of R3.
+`triangular-r3.md` proves by monic long division that the zero coefficients of
+E6 determine `r8,...,r2` successively and the linear forced-scalar coefficient
+determines `r1`. Only the constant-in-t carry `r0` remains at that Euclidean
+level.
+
+`tail-differential-recursion.md` further proves `rho=T_(6 beta) in C` because
+`A` is depressed. This is a valid full-Jacobian constraint; it does not yet
+force `r0` itself to be constant.
+
+The beta=9,deg R=16 family therefore remains OPEN. The current finite state is
+
+    Pi, N, Q + one scalar carry r0,
+
+not a free degree-eight polynomial remainder and not a proved contradiction.
 
 ## 5. Claim-status table
 
-| Object | Status in this repository | Prior-art boundary |
+| Object | Current status | Prior-art boundary |
 |---|---|---|
-| Approximate-root decomposition | inherited/classical | Abhyankar--Moh, Moh |
-| Canonical scalar polynomial system | inherited | Guccione--Guccione--Valqui |
-| Block rule `k=(p-1)i+pj-r` | independently rederived | elementary expansion; no novelty claim |
-| Universal block generating function packaging | author proof | no exact match located in scoped search |
-| Differential block chain | author proof | no exact match located in scoped JC search |
-| `F_p=-(L/p)F_1` block syzygy | author proof | no exact match located in scoped search |
-| Mixed ladder operator | author proof + exact replay | no exact match located in scoped search |
-| Euclidean quotient/Hankel degree-drop framework | author proof | generic Euclidean identities are elementary; JC packaging no exact match located |
-| Safe p,q tail-order theorem | author proof + refutation control | specifically replaces a false proxy |
-| `R3`-only current state and tail-forced extra drop | scoped author proof | no exact match located in scoped search |
-| Universal JC2 consequence | NOT proved | original problem remains open |
+| approximate-root/canonical-system framework | inherited | Abhyankar--Moh, Moh, GGV |
+| block rule | independently rederived | elementary expansion; no novelty claim |
+| generating-function packaging | author proof | no exact match located in scoped search |
+| differential block chain | author proof | no exact match located in scoped JC search |
+| `F_p=-(L/p)F_1` | author proof | no exact match located in scoped search |
+| mixed ladder operator | author proof + replay | no exact match located in scoped search |
+| Euclidean/Hankel framework | author proof | elementary Euclidean identities; JC packaging no exact match located |
+| safe p,q tail-order theorem | author proof + countercontrol | replaces refuted proxy |
+| post-scalar tail differential recursion / `T'_n=0` | author proof | novelty not established |
+| old R3 `s-1` degree drop | **RETRACTED** | crossed forced scalar row |
+| R3-only structural state | scoped author proof | valid first-five prefix |
+| triangular determination of nonconstant R3 coefficients | scoped author proof | corrected forced-scalar analysis |
+| universal JC2 consequence | **NOT PROVED** | JC2 remains open |
 
-## 6. Authorship, automation and verification boundary
+## 6. Verification/authorship boundary
 
-The research was developed in repository-owner-directed AI-assisted sessions and
-committed through the connected GitHub workflow. AI assistance does not count as
-independent mathematical review. Exact symbolic or rational checkers are
-self-replay unless explicitly authored and audited independently from the proof
-source.
+The work was developed in repository-owner-directed AI-assisted sessions.
+AI assistance and symbolic replay are not independent mathematical review.
+Unsigned commits are provenance records, not cryptographic proof of authorship.
+The commit graph, source hashes, controls and explicit retractions are retained
+so later review can reconstruct the exact claim history.
 
-Unsigned Git commits are transport/provenance records, not cryptographic proof
-of mathematical authorship. The commit graph, source hashes, checker outputs and
-frozen countercontrols are retained so that a later paper can reconstruct which
-claims existed at which point.
+Before publication, every load-bearing identity should receive a lemma-by-lemma
+human prior-art audit against Moh 1980--83 and adjacent approximate-root work,
+and an independent mathematical proof review.
 
-## 7. Copyright and source-use rule
+## 7. Copyright/source-use rule
 
-External papers and repositories may be read and cited. Their proof prose,
-source code, tables and copyrighted manuscript material must not be copied into
-this repository unless the applicable license explicitly permits the intended
-reuse and attribution is recorded. Mathematical facts may be independently
-rederived and cited to their original sources. Public computational artifacts
-are controls unless their licensed code is deliberately imported with a clear
-license/provenance record.
+External papers and repositories may be read and cited. Do not copy unlicensed
+proof prose, code, tests, tables or figures. Independently rederived
+mathematical facts should cite the relevant prior source. Licensed imports must
+record revision, license, attribution and scope.
