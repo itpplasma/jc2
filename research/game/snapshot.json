@@ -116,8 +116,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "637f5bae89027294b89b7d0593f39548666e8779"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "637f5bae89027294b89b7d0593f39548666e8779"}
+    {"path": "PLAN.md", "last_commit": "3401879289e9fe8d59447931c71b7c243b62c922"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "3401879289e9fe8d59447931c71b7c243b62c922"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
