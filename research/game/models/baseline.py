@@ -72,7 +72,7 @@ OBSERVATIONS = {
     "universal-scalar-defect-escape": {"escape_depth": "5*delta-3*rho", "left_escape": True, "right_escape": True, "one_sided_stability_implies_deg_D_le_1": True},
     "beta5-a15-scalar-jet": {"tuple": [4, 5, 8, 12], "a": 15, "rho": 5, "fresh_h5_square_factor": "D*U^2", "leading_two_ended_support_discriminates": False, "mod_U_full_scalar_ideal_nonempty": True},
     "beta5-a18-scalar-bezout": {"tuple": [4, 5, 8, 12], "a": 18, "rho": 6, "affine_identity": "-2*n*q2-n1*q1+8*G*r2+6*h1*r1+4*h2*r=c*w+c0", "missing_convolution": "n2*q", "six_square_rows_force_T_divisibility": False, "branch_closed": False},
-    "nonprimitive-beta5-e2-first-tail": {"retained_modes": [10, 6, 2], "a2_nonzero_C_divisibility": "J^3", "a6_first_C_divisibility": "J", "a10_first_C_divisibility": "none", "all_order_fourth_root_regular": False},
+    "nonprimitive-beta5-e2-first-tail": {"retained_modes": [10, 6, 2], "a2_nonzero_C_divisibility": "J^3", "a6_first_C_divisibility": "J", "a10_first_C_divisibility": "none", "pre_scalar_fourth_root_regular": True, "global_fourth_power_descent": False},
     "two-ended-normal-support": {"support_count": "max(0,k-rho_0-floor(theta*k))", "nonmonomial_slope_denominator_bound": "h<=g", "pure_monomial_infinity_separate": True, "global_N_zero": False},
     "newton-endpoint-trichotomy": {"primitive_types": ["balance", "constant-tail", "scalar-level"], "applies_at_infinity": True, "nonprimitive_modulus": "kappa/gcd(kappa,e)", "global_closure": False},
     "two-ended-nonprimitive-intersection": {"global_lattice_parameter": "gcd(d,e_0,e_inf)", "c_star_one_extra_modes": 0, "c_star_gt_one_count": "3*c_star-3", "branch_closed": False},

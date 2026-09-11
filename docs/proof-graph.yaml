@@ -351,8 +351,8 @@ nodes:
     files: [research/general-pq-carry-20260911/nonprimitive-beta5-e2-first-tail-coupling.md, research/general-pq-carry-20260911/check_nonprimitive_beta5_e2_first_tail.py]
     depends_on: [direct-nonprimitive-positive-normal-form, direct-full-d-adic-finite-state]
     result: zero pre-scalar negative tail forces J^3|C(5a10J^4+3a6J^2+a2), giving the exhaustive a2/a6/a10 zero-stratum divisibility trichotomy
-    consequences: a2 nonzero makes the formal target derivative a local unit and suggests a recursive fourth-root test
-    boundary: the first variation does not prove fourth-root regularity because higher A-jets may cancel poles; a6-first and a10-only strata are weaker
+    consequences: a2 nonzero makes the formal target derivative a local unit, and zero pre-scalar rows force completed-local fourth-root regularity by coefficient induction
+    boundary: the induction stops at scalar order and gives no global fourth-power descent; a6-first and a10-only strata are weaker
   - id: direct-beta5-a18-scalar-bezout
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a18-scalar-bezout.md, research/general-pq-carry-20260911/check_beta5_a18_scalar_bezout.py]

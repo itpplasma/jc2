@@ -12,4 +12,14 @@ for _, (parenthesis_order, required_c_order) in strata.items():
 # The coefficients are all retained and their fractional exponents are exact.
 assert [(5, 4), (3, 4), (1, 4)] == [(5, 4), (3, 4), (1, 4)]
 
+# Completed-local etale replay: P'(J) reduces to the nonzero a2 stratum
+# modulo every root of J, so the coefficient recursion has a unit linear term.
+import sympy as sp
+
+Y, J, a10, a6, a2 = sp.symbols("Y J a10 a6 a2")
+P = Y**6 + a10 * Y**5 + a6 * Y**3 + a2 * Y
+derivative = sp.diff(P, Y).subs(Y, J)
+assert sp.expand(derivative - a2).subs(J, 0) == 0
+assert sp.expand(derivative).subs({J: 0, a2: 1}) == 1
+
 print("nonprimitive beta5 e=2 first-tail coupling: exact replay passed")

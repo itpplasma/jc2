@@ -39,7 +39,32 @@ according to its first nonzero retained constant. Hence exactly:
     a2=a6=0, a10!=0:  no J-divisibility at first order;
     a2=a6=a10=0:       the square-core lane.             (5)
 
-No stratum is saturated away. The `a2!=0` case suggests fourth-root Hensel
-lifting, but (4) alone does not prove it: higher A-jets can cancel binomial
-poles and must be retained. The next exact target is a finite recursive test
-of whether the zero-tail rows force `A=X^4` through scalar order.
+No stratum is saturated away. In the `a2!=0` case there is a completed-local
+pre-scalar regularity lemma, provided the zero-tail condition is imposed at
+each pre-scalar row. It remains local and does not control the scalar carrier.
+
+## 3. Completed-local regularity when `a2!=0`
+
+Let `pi` be an irreducible factor of `J`, let `O=C[w]_(pi)`, and write the
+formal fourth root in the fraction-field power-series ring as
+
+    Y=J+sum_(k>=1) epsilon^k y_k.                         (6)
+
+Put `P(Y)=Y^6+a10 Y^5+a6 Y^3+a2 Y`. The pre-scalar zero-tail equations say
+that every coefficient of `P(Y)` before the scalar row belongs to `O`.
+Moreover,
+
+    P'(J)=6J^5+5a10J^4+3a6J^2+a2 == a2 (mod pi),
+
+so `P'(J)` is a unit when `a2!=0`. If `y_1,...,y_(k-1)` are in `O`, the
+coefficient of `epsilon^k` has the form
+
+    P'(J)y_k + Phi_k(y_1,...,y_(k-1)),                   (7)
+
+with `Phi_k` in `O`. Its left side is in `O`, hence the unit equation forces
+`y_k` into `O`. Induction proves regularity of every pre-scalar fourth-root
+jet at every root of `J`.
+
+At scalar order the tail is allowed to carry an affine obstruction, so the
+induction stops there. This is completed-local regularity only; it is not a
+global fourth-power descent.

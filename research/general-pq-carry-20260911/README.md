@@ -133,7 +133,8 @@ Read in this order:
     one-sided stability would imply degree loss.
 46. `nonprimitive-beta5-e2-first-tail-coupling.md` — couples all three retained
     fractional columns to zero negative tail, with an exhaustive zero-stratum
-    divisibility trichotomy; all-order fourth-root regularity remains open.
+    divisibility trichotomy; the `a2!=0` stratum has a completed-local
+    pre-scalar fourth-root regularity lemma, but no global descent.
 47. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
     and runs modular Gröbner reconnaissance in Singular; these are discovery
     discriminators and never mathematical certification by themselves.
