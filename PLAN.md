@@ -120,10 +120,12 @@ remaining coefficient are excluded, and quartic integrality gives
 
     H,N,Q in C[x,y],  R=r(x) in x C[x].
 
-This does not close the slice. Its remaining object is the original-plane
-polynomial system `N^2-HQ=r(x)` with the inherited scalar Poisson-bracket
-constraint, equivalently a symmetric polynomial matrix with one-variable
-determinant. The next calculation should target that matrix/Poisson system.
+The follow-up AUTHOR-PROOF note
+`primitive-zero-lambda-beta7-s14-closure.md` closes this remaining system.
+It uses odd resultant parity to write `r=s^2`, a polynomial Catalan equation
+for the top coefficient, Mason--Stothers to force its constant to zero, and an
+endpoint UFD factorization to contradict primitive `G`. Independent review is
+still pending; beta7 `s>=15` remains open.
 
 ## Scalar remainders — CLOSED
 
@@ -296,11 +298,11 @@ control rather than the next live allocation.
 
 ### Cheap-discriminator lane
 
-1. **beta=7,d=3,g=21,s=14 plane-polynomial system**: attack the symmetric
-   matrix `[[H,N],[N,Q]]` with determinant `-r(x)` and the inherited bracket;
-2. **beta=5,d=4,g=20,s=14 higher band**: retain the full low variable tail
+1. **beta=5,d=4,g=20,s=14 higher band**: retain the full low variable tail
    `deg R_var<=2` and classify the first admissible remainder degrees from the
    square-core, endpoint and scalar-bracket equations;
+2. **beta=7,d=3,g=21,s>=15 higher band**: apply the variable-tail theorem
+   afresh and identify the next exact descent or obstruction;
 3. primitive `lambda!=0` at `(alpha,beta,p,q)=(4,5,8,12)`, alongside the
    nonprimitive proper-power endpoint branch.
 
@@ -311,8 +313,8 @@ arithmetic over all eight recorded tuples is replayed by
 
 ### Terminal-leverage lane
 
-A. attack the beta7 s14 original-plane symmetric-matrix/Poisson system;
-B. exploit higher-band variable-tail confinement in a uniform
+A. close the beta5 s14 higher-band slice;
+B. exploit higher-band variable-tail confinement beginning at beta7 s15;
    torsion/scalar-bracket obstruction;
 C. extend singular normalization/generalized-Jacobian control beyond the
    classified degree-2beta/cubic cases;

@@ -38,6 +38,7 @@ OBSERVATIONS = {
     "first-intermediate-band-closed": {"band": "g/2<s<2g/3", "primitive_lambda_zero_empty": True, "finite_spectral_casework_needed": False},
     "higher-band-variable-tail": {"R_form": "P(t^beta)+R_var(z,t)", "deg_R_var": "<=3s-2g", "H_variable_tail_when_top_R_above_tail": True, "higher_band_closed": False},
     "beta7-s14-plane-descent": {"tuple": [5, 7, 6, 9], "s": 14, "H_N_Q_in_Cxy": True, "R_form": "r(x) in x*C[x]", "remaining_system_closed": False, "Keller_pair_asserted": False},
+    "beta7-s14-closure": {"tuple": [5, 7, 6, 9], "s": 14, "branch_empty": True, "mechanisms": ["odd resultant parity", "Mason-Stothers", "endpoint UFD factorization"], "evidence_class": "AUTHOR_PROOF", "independent_review": False},
 }
 
 

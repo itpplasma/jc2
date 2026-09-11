@@ -2,8 +2,8 @@ CASES = [
     {
         "id": "beta7-s14-plane-polynomial-system",
         "kind": "minimality-descent",
-        "cost": 1,
-        "purpose": "Cheapest current live slice after descent: attack the original-plane symmetric polynomial matrix with determinant -r(x) and inherited scalar bracket.",
+        "cost": 30,
+        "purpose": "Regression checkpoint for the now-closed beta7 s14 original-plane symmetric polynomial system.",
         "alpha": 5, "beta": 7, "p": 6, "q": 9, "d": 3, "g": 21,
         "s": 14,
         "hypotheses": ["primitive", "lambda=0", "H,N,Q in C[x,y]", "R=r(x) in x*C[x]"],
@@ -11,11 +11,21 @@ CASES = [
     {
         "id": "beta5-s14-higher-band",
         "kind": "lambda-zero-square-band",
-        "cost": 2,
+        "cost": 1,
         "purpose": "First beta5 higher-band discriminator with the complete variable remainder tail retained through t^2.",
         "alpha": 4, "beta": 5, "p": 8, "q": 12, "d": 4, "g": 20,
         "s": 14, "variable_tail_degree": 2,
         "hypotheses": ["primitive", "lambda=0", "higher band", "deg R_var<=2"],
+    },
+    {
+        "id": "beta7-s15-higher-band",
+        "kind": "lambda-zero-square-band",
+        "cost": 2,
+        "purpose": "Next beta7 higher-band slice after the complete s14 closure; recompute the variable-tail degree and seek a new exact descent.",
+        "alpha": 5, "beta": 7, "p": 6, "q": 9, "d": 3, "g": 21,
+        "s": 15,
+        "variable_tail_degree": 3,
+        "hypotheses": ["primitive", "lambda=0", "higher band", "s>=15"],
     },
     {
         "id": "beta5-s13-r15-genus0-e0",
