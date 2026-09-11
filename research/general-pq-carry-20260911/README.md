@@ -61,6 +61,8 @@ Read in this order:
     saturated beta5 balance using the first square-equation jet.
 21. `primitive-zero-lambda-beta5-a6-root-support.md` — confines the next
     balance to cubic cores supported on at most two roots.
+22. `primitive-zero-lambda-beta5-a6-two-root-trichotomy.md` — classifies the
+    remaining marked/depressed two-root multiplicities and root ratios.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

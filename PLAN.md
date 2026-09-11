@@ -283,6 +283,15 @@ At `a=6,rho=2`, the next square and bracket jets prove `rad(T)|r` in
 General marked/depressed two-root configurations remain and must not be
 silently normalized to `kappa=0`.
 
+Combining `rad(T)|r` with `q^3=36Gr^2`, markedness, primitivity and
+depressedness leaves exactly three `a=6` two-root multiplicity types:
+
+    (7,13), (13,7), (19,1),
+
+with the second root `lambda` equal to `-7kappa/13`, `-13kappa/7`, or
+`-19kappa`. In all cases `D` and `r` are supported squarefreely on the two
+roots and `kappa!=0`. These three next-jet/opposite-end cases remain OPEN.
+
 The square resultant now supplies a genuine higher-jet invariant without any
 fixed-remainder hypothesis. For every balance
 

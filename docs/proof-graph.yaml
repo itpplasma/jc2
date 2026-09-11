@@ -210,6 +210,12 @@ nodes:
     depends_on: [direct-beta5-low-balance-saturation]
     result: the x^7 weighted bracket at a root of T away from r has coefficient -(35/3)M*s0*q0, hence rad(T)|r and T has at most two roots
     boundary: general marked/depressed two-root configurations remain open
+  - id: direct-beta5-a6-two-root-trichotomy
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a6-two-root-trichotomy.md, research/general-pq-carry-20260911/check_beta5_a6_two_root_trichotomy.py]
+    depends_on: [direct-beta5-a6-root-support]
+    result: markedness, primitivity, depressedness and divisor integrality leave only G-root multiplicities (7,13),(13,7),(19,1), with explicit second-root ratios
+    boundary: all three configurations require a further next jet or opposite endpoint
   - id: direct-constant-tail-resonance
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-constant-tail-resonance.md
