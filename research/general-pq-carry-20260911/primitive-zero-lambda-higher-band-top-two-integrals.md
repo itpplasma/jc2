@@ -184,6 +184,13 @@ replay `check_higher_band_top_two.py` verifies the two exact derivative rows,
 the unreduced `j=2` coefficient and (20). It is an exact regression only, not
 independent mathematical review.
 
+The intervening `j=3` row is also worth retaining. After the forced `r2,r1`
+substitution it contains neither `r0` nor `r0'`, but its 22-term expression is
+not the derivative of the corresponding fixed-tail top expression. Thus the
+three-row package is `j=2` (the only row carrying `r0'`), an independent
+`r0`-free `j=3` constraint, and `j=4` (the second `r0'` occurrence). The
+replay records this negative integrability result explicitly.
+
 The positive-degree `j=4` row contains `36 h2 r0'`, whereas the actual `j=2`
 row contains `40 r0'`. Therefore the combination
 
@@ -219,4 +226,6 @@ is a reusable corrected-row pattern, not a closure of beta7 `s=15`.
 
 ## 11. Non-claims
 
-This theorem does not integrate the j=2 row, where h_2 and r_h produce a genuine Wronskian term. It does not close beta5 s=14 or beta7 s=15 by itself.
+This theorem does not integrate the j=2 or j=3 rows, where the low variable
+tail produces genuine non-derivative terms. It does not close beta5 s=14 or
+beta7 s=15 by itself.

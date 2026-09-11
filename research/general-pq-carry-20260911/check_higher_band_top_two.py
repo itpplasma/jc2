@@ -89,21 +89,34 @@ assert sp.simplify(rows[2].subs(r2, forced_r2) - reduced_j2) == 0
 # The j=4 row gives a second occurrence of r0'. Eliminate it without dividing
 # by h2; the surviving relation is intentionally not simplified or promoted.
 actual_e2 = actual_rows[2].subs({r2: forced_r2, r1: forced_r1})
+actual_e3 = sp.expand(coeff(bracket(N, Qtop) - 2 * bracket(H, R), M - 3).subs({r2: forced_r2, r1: forced_r1}))
 actual_e4 = coeff(bracket(N, Qtop) - 2 * bracket(H, R), M - 4).subs({r2: forced_r2, r1: forced_r1})
 eliminated = sp.expand(actual_e4 - sp.Rational(9, 10) * h[2] * actual_e2)
 assert sp.simplify(actual_e2.coeff(sp.diff(r0, z))) == 40
+F3 = sp.Rational(g, 3) * sum(
+    ns[a] * ns[b] * ns[3 - a - b]
+    for a in range(4)
+    for b in range(4 - a)
+) + 2 * (5 * c5 * h[6] + 10 * c10 * h[11] + 15 * c15 * h[16])
+assert not actual_e3.has(r0)
+assert not actual_e3.has(sp.diff(r0, z))
+assert len(actual_e3.as_ordered_terms()) == 22
+assert sp.simplify(actual_e3 + sp.diff(F3, z)) != 0
 assert sp.simplify(actual_e4.coeff(sp.diff(r0, z))) == 36 * h[2]
 assert not eliminated.has(r0)
 assert not eliminated.has(sp.diff(r0, z))
 
 print(json.dumps({
     "status": "PASS",
-    "checks": 7,
+    "checks": 11,
     "tuple": [4, 5, 8, 12],
     "s": 14,
     "top_rows_j0_j1": "exact_derivative",
     "forced_r2": "u^3/6 + (5*c5*h3+10*c10*h8+15*c15*h13)/20",
     "j2_integrated": False,
+    "j3_r0_free": True,
+    "j3_integrated": False,
+    "j3_terms": 22,
     "j2_residual_after_r2": "(40/3)*(u^3*h2)' + (9/5)*h2*L' - (1/5)*L*h2'",
     "j4_r0prime_coefficient": "36*h2",
     "r0prime_eliminated_without_division": True,
