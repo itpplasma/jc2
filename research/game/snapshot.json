@@ -38,6 +38,7 @@
     "the beta5,s14 balance a=3 is empty by its first square-equation jet, which forces q|r against degrees 8>2",
     "at beta5,s14 a=6 the next weighted bracket forces rad(T)|r, so the degree-six cubic core has at most two distinct roots",
     "at beta5,s14 a=6 every nonzero first jet at a marked M=2,4,6 root must satisfy the exact r1 alignments S=2M+W (square cases I/II) or V=M+W (case III); non-aligned valuations are excluded and marked M=6 has only II/III",
+    "for beta5 odd balances rho=3,5 the sixth-power defect plus saturation forces squarefree D, T=U^2 with deg U=3, and G=D*U^6; the marked root lies in U",
     "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
     "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
@@ -63,6 +64,7 @@
       "research/general-pq-carry-20260911/odd-balance-sixth-power-defect.md",
       "research/general-pq-carry-20260911/balanced-spectral-kummer-class.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a6-first-jet-alignment.md"
+      ,"research/general-pq-carry-20260911/primitive-zero-lambda-beta5-odd-balance-core.md"
     ]
   },
   "falsifier": "An exact higher-jet/opposite-end lift of the forced saturated UFD factor family through both proper-power endpoints, or an exact identity proving every such lift impossible; for the distinct route, a nonprimitive perfect-power endpoint surviving all retained columns.",
@@ -92,7 +94,7 @@
   "frontier_selection": {
     "cheap_discriminator": "beta5-s14-higher-band",
     "terminal_leverage": [
-      "close the forced beta5 quadratic-defect/cubic-core family through the exact a=6 first-jet alignment blocker and genuinely discriminating higher jets or opposite-end transport for a=6,9,12,15,18",
+      "close the forced beta5 quadratic-defect/cubic-core family through the exact a=6 first-jet alignment blocker, the odd sixth-power core reduction, and genuinely discriminating higher jets or opposite-end transport for a=6,9,12,15,18",
       "prove a uniform theorem for the narrow balance resonance 4delta/3<=rho<=3delta/2",
       "couple the forced UFD/twisted-cubic factor lattice to the global spectral Kummer class and both endpoint cones",
       "apply the universal endpoint trichotomy before any beta7 s>=15 coefficient expansion",
@@ -118,8 +120,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "deb17aa627673e277822a969f13c9fa2f15486aa"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "deb17aa627673e277822a969f13c9fa2f15486aa"}
+    {"path": "PLAN.md", "last_commit": "a0f84af2faa543d9204a58d32c65823741bea377"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "a0f84af2faa543d9204a58d32c65823741bea377"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
