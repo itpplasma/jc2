@@ -18,35 +18,38 @@
     "squarefree linear spectral remainders reduce to finite cyclic beta-torsion classes",
     "universal Cantor low-order bracket: v1=...=v_(e-1)=0 but v_e!=0 and U(0)!=0",
     "beta=5,s=12,r=5 is completely closed",
-    "beta=5,s=12,r=10 zero-root nonsquare normalized Cantor e=0 and e=1 are closed by exact augmented-minor gcd certificates",
+    "beta=5,s=12,r=10 zero-root nonsquare normalized Cantor e=0/e=1 are closed by exact augmented-minor gcd certificates",
     "for any primitive 2:3 lambda=0 degree-2beta perfect-square remainder with d>=3, the signed-strip normal order obeys d*Delta<r<=((4d-2)/3)*Delta, independent of spectral split degree",
-    "the perfect-square window is empty at (alpha,beta,p,q)=(4,5,8,12) and (5,7,6,9), closing the corresponding degree-ten and degree-fourteen square overlaps",
+    "the perfect-square window is empty at (4,5,8,12) and (5,7,6,9), closing the corresponding degree-ten and degree-fourteen square overlaps",
     "therefore the full beta=5,s=12,r=10 spectral branch is closed at the cheapest (4,5,8,12) tuple",
+    "beta=7,s=13,r=7 Cantor e=2 and e=3 are both closed by parameter-free source-invariant augmented-determinant gcd certificates",
+    "therefore the complete squarefree beta=7,s=13,degree-seven spectral branch is closed",
+    "the beta7 closures expose a reusable mechanism: forbidden high row plus four homogeneous beta-step rows linearize in short auxiliary monomials and give parameter-free augmented determinants",
     "for scalar R, original-plane polynomial coordinate descent of (N,Q) would force H constant by h*h_N+2N*h_Q=0; the lift half is resolved but polynomial descent remains open",
     "for scalar R, C(N,Q)=C(A,B,H) is an exact degree-four intermediate field, forcing 4|mu",
-    "beta=7,s=13,r=7 reduces to Cantor e=2 or e=3",
     "retracted beta9 R3 degree-drop, post-scalar zero rows, immediate endpoint-linear detector, cover-identification shortcuts and coefficient-field-to-plane descent remain permanent negative controls"
   ],
   "first_gap": {
-    "statement": "Close beta=7,s=13,r=7 Cantor e=2, then e=3, using them to seek an all-beta torsion/scalar-bracket obstruction. In parallel attack SCALAR-DESCENT or SCALAR-DEGREE and the arbitrary-p,q tail-to-digit-defect producer.",
+    "statement": "Close beta=7,s=13,r=14 zero-root nonsquare singular branch R=t^7(c14*t^7+c7), with c14*c7!=0. Its squarefree and perfect-square subbranches are already closed at (5,7,6,9). In parallel promote the augmented-determinant torsion mechanism, attack SCALAR-DESCENT/SCALAR-DEGREE and the arbitrary-p,q tail-to-digit-defect producer.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-torsion-low-order-bracket.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-spectral-residue-obstruction.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-perfect-square-valuation-window.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s13-r7-e2.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s13-r7-e3.md",
       "research/general-pq-carry-20260911/scalar-remainder-lift-pde.md",
       "research/general-pq-carry-20260911/scalar-remainder-quartic-field.md",
       "research/general-pq-carry-20260911/two-ended-digit-defects.md"
     ]
   },
-  "falsifier": "An exact admissible residual/Keller configuration violating a proposed universal step, or a dependency trace showing that the proposed producer assumes the unresolved JC2 hard core. For the torsion lane, a genuine beta7 Cantor e=2/e=3 solution surviving the full square and scalar-bracket equations falsifies an exclusion mechanism.",
+  "falsifier": "An exact admissible residual/Keller configuration violating a proposed universal step, or a dependency trace showing that a proposed producer assumes unresolved JC2. For the singular r14 lane, a genuine normalized zero-root nonsquare solution surviving source symmetry, the scalar bracket and all square equations falsifies an exclusion mechanism.",
   "forbidden_inferences": [
     "set any post-scalar canonical D-adic coefficient R_k with k>p to zero",
     "reuse the retracted R3 s-1 degree drop",
     "infer Laurent order from leading D-degree",
     "discard zero-coefficient strata by saturation",
-    "reopen closed beta5,s12 branches without falsifying their exact author proofs/certificates",
+    "reopen closed beta5,s12 or beta7,s13,r7 branches without falsifying their exact author proofs/certificates",
     "use local marked divisibility alone to kill fixed Magnus modes",
     "identify coefficient, source-root and Keller-sheet covers",
     "infer global square-convolution from endpoint square-convolution without a producer",
@@ -66,9 +69,9 @@
     "promotion_rule": "Game success never promotes mathematical evidence by itself."
   },
   "frontier_selection": {
-    "cheap_discriminator": "beta7-s13-r7-cantor-e2",
+    "cheap_discriminator": "beta7-s13-r14-singular-zero-root",
     "terminal_leverage": [
-      "derive an all-beta torsion/scalar-bracket obstruction from finite spectral classes",
+      "promote the beta7 augmented-determinant pattern to an all-beta finite-torsion obstruction",
       "replace singular-R casework by a uniform normalization/generalized-Jacobian theorem",
       "prove SCALAR-DESCENT or exclude the forced quartic intermediate field via SCALAR-DEGREE",
       "close primitive lambda!=0 and nonprimitive G=J^e endpoint branches without truncating later positive columns",
@@ -93,8 +96,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "49b39930dd6e60aa7d66710b3e571030f32f7ce6"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "b2b264f859c8ea0e9fc8618dac9936e5e7419f67"}
+    {"path": "PLAN.md", "last_commit": "fff87218684970def8967284b0840c150aadb5ce"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "187cdb3874c0819a0056055760b9627e7c022b5e"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
