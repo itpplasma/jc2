@@ -63,6 +63,11 @@ Read in this order:
     balance to cubic cores supported on at most two roots.
 22. `primitive-zero-lambda-beta5-a6-two-root-trichotomy.md` — classifies the
     remaining marked/depressed two-root multiplicities and root ratios.
+23. `two-ended-normal-defect-support.md` — gives the finite Newton-support
+    polytope for the same global normal defect.
+24. `newton-valuation-endpoint-trichotomy.md` — transports the endpoint
+    trichotomy to arbitrary strict proper-power Newton valuations, including
+    infinity.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

@@ -72,6 +72,19 @@ square remainder `N` in `A=H^2+N`. Thus forcing the square defects to vanish and
 forcing the square-core normal defect to vanish are the same 2:3 producer, not
 independent mechanisms.
 
+The same global normal defect has exact two-ended support. Writing its
+coefficient exponents as `e=alpha*k+beta*m`, zero-end order `rho_0` and
+infinity slope `theta=(alpha-sigma)/beta` give
+
+    rho_0-k <= m < -theta*k,
+    M_k=max(0,k-rho_0-floor(theta*k)).
+
+Outside the pure-monomial infinity root, `theta=a/h` has `h<=g`, so each tuple
+has a finite Newton-support list. The endpoint order trichotomy also holds at
+the infinity Newton valuation, with nonprimitive divisibility modulus
+`kappa/gcd(kappa,e)`. These are AUTHOR PROOFS, not yet a support-emptiness
+theorem.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:
