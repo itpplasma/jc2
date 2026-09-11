@@ -22,9 +22,8 @@ Permanent negative controls:
 - never infer global square-convolution from endpoint square-convolution without
   a producer;
 - never apply smooth Picard rigidity directly to a singular spectral curve;
-- lower-degree Keller descent is not terminal merely from the coefficient-field
-  pair. The lift half is now solved conditionally; the remaining gate is
-  original-plane polynomial descent / coordinate recognition.
+- never promote a coefficient-field lower Keller pair to an original-plane
+  polynomial pair without explicit descent.
 
 ## Retained residual setting
 
@@ -34,9 +33,16 @@ The active reduction has primitive two-line top forms
     Q_top=(x^alpha y^beta)^q,
     0<alpha<beta, gcd(alpha,beta)=1,
 
-with the recorded rectangle/strip, arithmetic, marked descent, two-endpoint and
-full Jacobian constraints. All Magnus constants and zero-coefficient strata are
-retained unless a proved equation removes them.
+with the recorded rectangle/strip, arithmetic, marked descent, both proper-power
+endpoints and the full Jacobian constraints. All Magnus constants and
+zero-coefficient strata are retained unless a proved equation removes them.
+
+The eight recorded tuples realizing the minimal surviving total-degree pair
+(72,108) remain those in `research/counterexample-target-20260910/TARGET.md`.
+The two computationally cheapest are
+
+    (alpha,beta,p,q)=(4,5,8,12),
+    (alpha,beta,p,q)=(5,7,6,9).
 
 ## Full D-adic finite state — universal framework
 
@@ -45,16 +51,8 @@ For the monic approximate p-th root D, deg D=beta,
     A=D^p+sum_(h=0)^(p-2) C_h D^h,  deg C_h<beta.
 
 The complete approximate-root remainder is a finite state of p-1 digit
-polynomials. The exact block calculus includes
-
-    k=sum_h (p-h)nu_h-r,
-    partial_(C_h)F_k=partial_(C_j)F_(k+h-j),
-
-and
-
-    F_p=-(1/p)sum_(h=1)^(p-2) h C_h F_h.
-
-The canonical negative-tail expansion
+polynomials. The exact block calculus and differential/mixed ladders are
+retained. The canonical negative-tail expansion
 
     S_-=sum_(k>=1) R_k D^-k,  deg R_k<beta
 
@@ -79,7 +77,7 @@ Let d=gcd(p,q), p=d a, q=d b. At either proper-power endpoint
 The endpoint p-root is the d-th approximate root of G, so p-1 digits collapse
 to d-1 gcd-root digits. For p:q=2:3 this is a square-convolution locus with
 explicit homogeneous two-ended defects. If all square defects vanished
-globally, then A=G^2 globally and at a root of G one has A_z=A_t=0,
+globally, then A=G^2 globally and a root of G would have A_z=A_t=0,
 contradicting the nonzero scalar Jacobian.
 
 **Universal producer target:** force all two-ended digit defects to vanish, or
@@ -90,8 +88,8 @@ admissible p,q.
 
 For p=2d,q=3d and primitive endpoint root G:
 
-1. `lambda!=0`: a genuine A^(1/2) mode appears; this finite D-adic branch is
-   OPEN and later positive columns may receive nonlinear forcing;
+1. `lambda!=0`: a genuine A^(1/2) mode appears; OPEN, with later positive
+   columns retained;
 2. `lambda=0`: all lower positive effective columns vanish globally and
 
        B=(A^(3/2))_+;
@@ -113,8 +111,8 @@ Then exactly
 Retained all-degree consequences:
 
 - s<g/2 and s=g/2 are impossible;
-- R=0 or t-constant R in the first intermediate band gives the strict
-  lower-degree Keller pair `[N,Q]=(8/3)J`;
+- scalar R gives the strict lower coefficient-field Keller pair
+  `[N,Q]=(8/3)J`;
 - for g/2<s<2g/3, `R in C[t^beta]`;
 - in a non-descent branch with r=deg R>0,
 
@@ -122,76 +120,40 @@ Retained all-degree consequences:
       deg H_z<=3s-g-r,
       H=P(t^beta)+U,  deg U<=3s-g-r;
 
-- square-resultant invariant
-
-      Res_t(H,R)=Res_t(H,N)^2 in C(x)^2;
-
-- beta-step top-integral ladder: with
-
-      N=sum n_i t^(s-i),
-      C_j=sum_(a+b+c=j)n_a n_b n_c,
-      h=3s-g-r,
-      M=3s-g-1,
-
-  every 0<=j<beta with M-j>0 satisfies
-
-      (g/3)C_j+2 r c [t^(h-j)]H=K_j in C,
-
-  and source character forces K_j=0 unless `j == 3s (mod beta)`.
+- `Res_t(H,R)=Res_t(H,N)^2 in C(x)^2`;
+- the beta-step top-integral ladder supplies beta-1 homogeneous equations per
+  source-character block, except for the one congruence where a constant is
+  allowed.
 
 ## Scalar-R terminal interfaces
 
-Two new author proofs sharpen the old lower-degree warning.
+### SCALAR-DESCENT: lift half solved
 
-### SCALAR-DESCENT: lift half is solved
-
-`scalar-remainder-lift-pde.md` proves: if the scalar-R lower pair `(N,Q)` is
-recognized as a polynomial coordinate pair in the same original polynomial
-ring, then writing `H=h(N,Q)` gives
+`scalar-remainder-lift-pde.md` proves that if the scalar-R lower pair `(N,Q)` is
+recognized as polynomial coordinates in the same original polynomial ring, then
+`H=h(N,Q)` obeys
 
     h h_N+2N h_Q=0.
 
-A degree-in-Q argument forces h constant, contradicting deg H>0. Therefore no
-extra inverse-lifting theorem is needed after polynomial descent. The remaining
-statement is exactly:
-
-    prove original-plane polynomial descent / coordinate recognition of (N,Q).
-
-Source-root invariance or coefficient-field invertibility alone is not enough.
+A degree-in-Q argument forces h constant, contradicting deg H>0. Thus there is
+no remaining inverse-lift problem after polynomial descent. The exact missing
+statement is original-plane polynomial descent / coordinate recognition of
+`(N,Q)`.
 
 ### SCALAR-DEGREE: exact quartic intermediate field
 
-`scalar-remainder-quartic-field.md` gives, without polynomial descent,
+`scalar-remainder-quartic-field.md` proves for R=c in C
 
-    H^4-6 A H^2+8 B H-3 A^2+3c=0
+    H^4-6 A H^2+8 B H-3 A^2+3c=0,
 
-for R=c in C. This quartic is irreducible over C(A,B), and
+irreducibly over C(A,B), with
 
     C(N,Q)=C(A,B,H),
     [C(N,Q):C(A,B)]=4.
 
-Hence every scalar-R branch satisfies
-
-    4 | mu,
-
-where mu=[C(x,y):C(A,B)]. This does not yet exclude multiples of four, but it is
-a second global interface to the finite-normalization/boundary route.
-
-## Closed first-band strata before spectral compression
-
-### beta=5,d=4,g=20
-
-- s=10: impossible;
-- s=11,r=10 and r=5: impossible;
-- s=12,r=15: impossible.
-
-### beta=7,d=3,g=21
-
-- s=11,r=7: impossible;
-- s=12,r=14 and r=7: impossible, including all audited zero strata.
-
-Exact elimination used in these statements is retained in the corresponding
-proof/check files under `research/general-pq-carry-20260911/`.
+Hence every scalar-R branch forces `4 | mu`. This is a second global interface
+to the finite-normalization/boundary route; multiples of four are not yet
+excluded.
 
 ## Spectral / Picard rigidity
 
@@ -202,10 +164,10 @@ Put
     U=Q/u^2,
     N=K U+V,  deg V<deg U.
 
-Then `U | V^2-R`. For squarefree fixed R this is a divisor on the fixed
-hyperelliptic curve `y^2=R(t)`. Picard rigidity of a rational P^1_z-family and
-uniqueness of reduced Mumford representatives make its reduced divisor class
-constant. Source symmetry then constrains the reduced U-polynomial.
+Then `U | V^2-R`. For squarefree fixed R this gives a divisor on the fixed
+hyperelliptic curve `y^2=R(t)`. Picard rigidity and uniqueness of reduced
+Mumford representatives make its reduced class constant. Source symmetry then
+constrains U.
 
 **Spectral residue obstruction.** If
 
@@ -213,173 +175,136 @@ constant. Source symmetry then constrains the reduced U-polynomial.
     deg Q <= genus(y^2=R),
     beta does not divide deg Q,
 
-then no branch exists. Hence the squarefree parts of
+then no branch exists. In particular the squarefree parts of
 
     beta=5,s=12,r=10,
     beta=7,s=13,r=14,
     beta=5,s=13,r=15
 
-are closed; only singular R remains there.
+are closed.
 
-## Linear spectral remainders and finite Cantor torsion
+For odd beta and `R=c t^beta+c0`, the reduced class lies in the finite cyclic
+beta-torsion group generated by the branch point over t=0. The permanent
+low-order bracket guardrail is
 
-For odd beta and
-
-    R=c t^beta+c0,  c*c0!=0,
-
-the reduced class lies in the finite cyclic beta-torsion subgroup generated by
-the branch point over t=0. One Cantor step plus degree comparison gives
-
-    beta=5,s=12,r=5: e in {1,2},
-    beta=7,s=13,r=7: e in {2,3}.
-
-Each class satisfies
-
-    R-V^2=lambda t^e U,
-    N=K U+V,
-    Q=u^2 U,
-
-plus (SQ).
-
-### Universal low-order bracket guardrail
-
-For every such torsion class with 1<=e<beta, write
-
-    V=v0+v1 t+v2 t^2+... .
-
-Then
-
-    v0^2=c0,
     v1=...=v_(e-1)=0,
-    lambda U(0)=-2v0 v_e,
     v_e!=0,
     U(0)!=0.
 
-Use this before any division or saturation.
+## Closed beta=5,s=12 spectral branches
 
-## Complete beta=5,s=12,r=5 closure
+### Degree-five remainder — CLOSED
 
-The complete squarefree degree-five spectral branch is empty.
+Both Cantor torsion classes e=1 and e=2 are closed, with all zero strata
+retained. Exact proof/check files:
 
-- Cantor e=1: closed with all zero strata audited in
-  `primitive-zero-lambda-beta5-s12-r5-e1-v2zero.md`,
-  `primitive-zero-lambda-beta5-s12-r5-e1.md`, and its exact checker.
-- Cantor e=2: closed by the full resultant certificate in
-  `primitive-zero-lambda-beta5-s12-r5-e2.md` and
-  `check_beta5_s12_r5_e2_certificate.py`.
+- `primitive-zero-lambda-beta5-s12-r5-e1-v2zero.md`;
+- `primitive-zero-lambda-beta5-s12-r5-e1.md`;
+- `check_beta5_s12_r5_e1_certificate.py`;
+- `primitive-zero-lambda-beta5-s12-r5-e2.md`;
+- `check_beta5_s12_r5_e2_certificate.py`.
 
-## Complete normalized zero-root beta=5,s=12,r=10 closure
+### Degree-ten zero-root nonsquare branch — CLOSED
 
-For
+For `R=t^5(c10*t^5+c5)`, `c10*c5!=0`, normalization gives genus two and Cantor
+e=0/e=1. Both are empty by exact characteristic-zero augmented-minor gcd
+certificates:
 
-    R=t^5(c10 t^5+c5),  c10*c5!=0,
+    e=0 minor degrees (20,13), (21,14), gcd 1;
+    e=1 minor degrees (20,5),  (21,5),  gcd 1.
 
-the singular normalization reduces to genus two and Cantor e=0 or e=1. Both
-classes are now closed.
+Files: `primitive-zero-lambda-beta5-s12-r10-e0.md`,
+`primitive-zero-lambda-beta5-s12-r10-e1.md` and their exact checkers.
 
-### Normalized e=0 — CLOSED
+## Perfect-square spectral branches: universal valuation obstruction
 
-`primitive-zero-lambda-beta5-s12-r10-e0.md` reduces four forbidden high rows to
-a linear system in two auxiliary quantities. Two exact augmented minors have
-degrees
+`primitive-zero-lambda-perfect-square-split.md` first factors a beta=5 degree-ten
+square remainder into canonical plus/minus factors. The stronger
+`primitive-zero-lambda-perfect-square-valuation-window.md` removes the need for
+split-degree casework.
 
-    (deg_X,deg_Z)=(20,13), (21,14)
+For every primitive 2:3 lambda=0 branch with d>=3 and
 
-and gcd one over Q[X,Z]. The resulting finite invariant image contradicts the
-nontrivial source character. Exact replay:
-`check_beta5_s12_r10_e0_certificate.py`.
+    R=gamma^2 (t^beta-tau)^2,
 
-### Normalized e=1 — CLOSED
+put `Delta=beta-alpha` and let `r=ord_x Nhat` be the first normal-defect order
+in the actual signed-strip square decomposition. Then
 
-`primitive-zero-lambda-beta5-s12-r10-e1.md` gives the analogous exact
-certificate with minor degrees
+    **d Delta < r <= ((4d-2)/3) Delta.**                 (PS-WINDOW)
 
-    (20,5), (21,5)
+The lower bound comes from the leading N,Q log-bracket plus
+`n^2=G q0`; the upper bound comes from the H,R log-bracket and primitivity of
+G. No spectral split degree is used.
 
-and gcd one. Again source covariance excludes the branch. Exact replay:
-`check_beta5_s12_r10_e1_certificate.py`.
+Consequences for the two cheapest genuine tuples:
 
-Therefore the entire zero-root non-square family `c10*c5!=0` is empty.
+- `(alpha,beta,p,q)=(4,5,8,12)`: `4<r<=14/3`, no integer. Therefore **all
+  beta=5,s=12,r=10 perfect-square overlaps are empty**, for every split e.
+- `(5,7,6,9)`: `6<r<=20/3`, no integer. Therefore the **beta=7 degree-14
+  perfect-square overlap is empty** at the next tuple.
 
-## Remaining beta=5,s=12,r=10 perfect-square overlaps
+For the other six recorded tuples PS-WINDOW leaves only the finite order sets
+listed in the theorem. The earlier e=0-specific valuation note is retained as a
+special-case derivation but is superseded for frontier allocation by the
+universal theorem.
 
-The only degree-ten survivors are
+Thus, for the cheapest `(4,5,8,12)` tuple, the entire beta=5,s=12,r=10 branch
+(squarefree, zero-root nonsquare, and perfect-square singular parts) is closed.
 
-    R=c10 t^10,
-    R=c (t^5-tau)^2.
+## Other closed first-band strata
 
-`primitive-zero-lambda-perfect-square-split.md` proves a structural reduction.
-Write R=S^2 with S=t^5 or S=t^5-tau. Then gcd(Q,S)=1 and there are canonical
-coprime factors
-
-    Q=Q_- Q_+,
-    N-S=A Q_-,
-    N+S=B Q_+,
-    H=A B,
-    B Q_+-A Q_-=2S.
-
-If e=deg Q_-, sign exchange sends e to 4-e, so only
-
-    e=0,1,2
-
-remain for each square family. For e=0 one has the explicit parametrization
-
-    N=TQ +/- S,
-    H=T^2 Q +/- 2TS.
-
-This finite factorization system, with the scalar bracket, degree collapse and
-source characters retained, is the cheapest live discriminator. A large blind
-Groebner elimination is not the preferred next move; seek a low-degree identity
-or descent first.
+- beta=5,d=4,g=20: s=10 impossible; s=11,r=10 and r=5 impossible;
+  s=12,r=15 impossible.
+- beta=7,d=3,g=21: s=11,r=7 impossible; s=12,r=14 and r=7 impossible,
+  including audited zero strata.
 
 ## Current first unresolved dependencies
 
 ### Cheap-discriminator lane
 
-1. **beta=5,s=12,r=10 perfect-square split e=0** for S=t^5 and
-   S=t^5-tau;
-2. the same perfect-square overlaps at split e=1;
-3. the same perfect-square overlaps at split e=2;
-4. beta=7,s=13,r=7 Cantor e=2 and e=3;
-5. beta=7,s=13,r=14 singular branches;
-6. beta=5,s=13,r=15 singular branches;
-7. beta=5,s=13,r=5 torsion classes and r=10.
+The previous beta=5,s=12,r=10 priority is retired for the cheapest genuine
+tuple. The next exact cases are:
 
-Closed beta=5,s=12,r=10 normalized e=0/e=1 cases are regression controls only.
+1. **beta=7,s=13,r=7 Cantor e=2** at the next genuine tuple;
+2. beta=7,s=13,r=7 Cantor e=3;
+3. beta=7,s=13,r=14 singular zero-root nonsquare branch (its perfect-square
+   subbranch is closed by PS-WINDOW at `(5,7,6,9)`);
+4. beta=5,s=13,r=15 singular branches;
+5. beta=5,s=13,r=5 torsion classes and r=10.
+
+Closed beta=5,s=12 cases remain regression controls only.
 
 ### Terminal-leverage lane
 
 Run in parallel with cheap closure:
 
-A. extract an all-beta torsion/scalar-bracket obstruction from finite spectral
-   classes;
+A. extend the low-order Cantor bracket to an all-beta torsion/scalar-bracket
+   obstruction;
 B. replace singular-R casework by a uniform normalization/generalized-Jacobian
    theorem;
-C. close scalar-R branches through either **SCALAR-DESCENT** (original-plane
-   polynomial descent, after which the PDE kills the branch) or
-   **SCALAR-DEGREE** (exclude the forced quartic intermediate field / 4|mu in
-   the boundary-normalization data);
+C. close scalar-R through **SCALAR-DESCENT** or **SCALAR-DEGREE**;
 D. close primitive lambda!=0 and nonprimitive perfect-power endpoints while
-   retaining all later positive-column data;
-E. prove tail-to-digit-defect divisibility/degree loss for arbitrary p,q.
+   retaining later positive-column data;
+E. prove tail-to-digit-defect divisibility/degree loss for arbitrary p,q;
+F. extend PS-WINDOW with marked-factor/opposite-end data to delete the finite
+   perfect-square order sets at the other six tuples.
 
-A local case has priority when it discriminates or generates one of A-E. A
-universal producer supersedes remaining local casework immediately.
+A universal producer supersedes remaining local casework immediately.
 
 ## Game and integration rules
 
-`research/game/` is an executable projection, not a proof graph and not a
-promotion mechanism. Start each cycle with `status`, `fast`, and `priorities`.
-After every durable theorem/obstruction: refresh main, integrate, check,
-commit/push, recompute the first gap, continue.
+`research/game/` is an executable projection, not a proof graph or promotion
+mechanism. Start each cycle with `status`, `fast`, and `priorities`. After every
+durable theorem/obstruction: refresh main, integrate, check, commit/push,
+recompute the first gap, continue.
 
 Mandatory:
 
 - preserve all zero strata;
-- exact modular reductions may certify characteristic-zero nondivisibility only
-  when relevant degrees/leading coefficients survive;
-- do not apply smooth Picard rigidity directly to singular spectral curves;
-- do not treat a coefficient-field lower Keller pair as an original-plane pair;
+- exact modular reductions certify characteristic-zero nondivisibility only when
+  relevant degrees/leading coefficients survive;
+- do not use smooth Picard rigidity on singular curves before normalization;
+- do not treat coefficient-field descent as original-plane polynomial descent;
 - after two serious no-delta cycles on one mechanism, diversify;
 - local closure is a checkpoint, never the terminal mission.
 
