@@ -126,6 +126,13 @@ Source character forces `K_j=0` unless `beta | (3s-j)`. Thus beta=5,s=14
 identities do not close either higher-band slice and remain AUTHOR PROOF,
 pending independent review.
 
+The beta5 `s=14` endpoint-order refinement
+`primitive-zero-lambda-beta5-s14-endpoint-orders.md` now reduces the
+sub-scalar signed-strip orders. Apart from the exceptional `a=16` constant
+leading tail, a primitive endpoint must balance at `a=3*rho`, hence only
+`a=3,6,9,12,15,18` remain below scalar order. The `a>=20` delayed branch and
+the exceptional next-jet problem remain open; this is not a closure.
+
 The beta=7,d=3,g=21,s=14 slice has a further AUTHOR-PROOF reduction in
 `primitive-zero-lambda-beta7-s14-plane-descent.md`: the fixed positive
 `t^7` and `t^14` parts of R are excluded, negative Laurent powers of the

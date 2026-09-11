@@ -109,6 +109,14 @@ this stage. For beta7,d=3,g=21,s=15 the analogous rows determine `r3` and
 `r2`. The `j=2` row has a Wronskian term and is not integrated. Neither
 beta5,s=14 nor beta7,s=15 is closed; independent review remains pending.
 
+The beta5 `s=14` endpoint-order refinement
+`primitive-zero-lambda-beta5-s14-endpoint-orders.md` gives a further
+AUTHOR-PROOF split. Below scalar order, every nonexceptional leading remainder
+order must balance at `a=3*rho`, so only `a in {3,6,9,12,15,18}` remains;
+the retained exceptional case is `a=16` with constant leading hatted
+remainder coefficient. The delayed case `a>=20` remains open. This is a
+reduction, not a closure.
+
 ## Earlier singular local frontier: beta5,s13,r15
 
 The squarefree degree-fifteen branch is already closed. For singular
