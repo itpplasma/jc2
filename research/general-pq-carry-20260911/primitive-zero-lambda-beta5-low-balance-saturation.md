@@ -218,7 +218,8 @@ are now one **saturated next-jet/opposite-end problem**. They must not be reopen
 The remaining beta5 endpoint types are:
 
 1. the saturated family (27)-(28), requiring a next-jet or opposite-end theorem;
-2. `a=15,rho=5`, where the fixed t^5 mode can enter;
+2. `a=15,rho=5`, whose raw fixed t^5 candidate is excluded by balance-degree
+   quantization before the common next-jet model;
 3. the constant-tail resonance `a=16`, now known to require `rho>=6`;
 4. the narrow balance resonance `a=18,rho=6`.
 

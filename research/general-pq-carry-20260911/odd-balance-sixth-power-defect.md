@@ -116,7 +116,9 @@ For beta5,s14 the balance orders have `rho=a/3`.
 
   can occur.
 
-- `a=15,rho=5` is also odd and nonresonant. The fixed t^5 mode can enlarge the leading remainder degree, but the same sixth-power-defect theorem applies with its actual `deg r`.
+- `a=15,rho=5` is also odd and nonresonant. Balance-degree quantization
+  excludes the raw fixed `t^5` candidate from the leading remainder, so the
+  same degree-two sixth-power model applies as at `rho=3`.
 
 Thus odd beta5 balances are reduced to bounded sixth-power defects rather than another coefficient recursion.
 

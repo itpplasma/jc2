@@ -96,8 +96,10 @@ Since `a<20` and `rho` is positive, the only orders are
     **a in {3,6,9,12,15,18}.**                           (11)
 
 At `a=3,6,9,12,18` the leading remainder coefficient comes only from the
-degree-at-most-two variable tail. At `a=15` it may also contain the fixed
-`c5 w^5` mode. In each balance case, (4) and the leading scalar equation are
+degree-at-most-two variable tail. The raw `a=15` slice can display the fixed
+`c5 w^5` mode, but balance-degree quantization forces the actual leading
+remainder degree to two, hence excludes `c5` for a surviving balance. In each
+balance case, (4) and the leading scalar equation are
 
     n^2=Gq,
     (rho-8)nq' +(12-2rho)n'q
@@ -117,9 +119,10 @@ The beta5 `s=14` attack is therefore split into:
 3. the delayed case `a>=20`.
 
 The fixed modes at orders 13,14,15 cannot themselves be a unique
-sub-scalar leading obstruction without forcing a proper-power endpoint, but
-they remain in the balance equation whenever `a=15` or in later jets. No
-fixed Magnus coefficient has been discarded.
+sub-scalar leading obstruction without forcing a proper-power endpoint. The
+degree equation removes the raw `c5` candidate at `a=15`; later canonical
+tail columns remain retained, and no coefficient is discarded without an
+equation.
 
 ## 4. Non-claims
 

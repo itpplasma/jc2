@@ -31,6 +31,9 @@ def build(rho: int, precision: int, multiplicity: int, prime: int, groebner: boo
         raise ValueError("precision and multiplicity must be positive")
 
     scalar_jet = 20 - 3 * rho
+    # The remainder enters the square convolution at relative row rho. Keep
+    # rows through both that contact and the (possibly earlier) scalar row.
+    square_jet = max(scalar_jet, rho)
     stored_degree = precision
     u = sp.Symbol("u")
     gamma = cube_root_36(prime)
@@ -53,10 +56,10 @@ def build(rho: int, precision: int, multiplicity: int, prime: int, groebner: boo
             result.append(sum(coeff[j] * u**j for j in range(stored_degree + 1)))
         return result
 
-    h = [truncate(D * T**3, u, stored_degree)] + unknown_series("h", scalar_jet)[1:]
-    n = [truncate(sp.Rational(gamma * gamma, 6) * D * T**2, u, stored_degree)] + unknown_series("n", scalar_jet)[1:]
-    q = [truncate(gamma * D * T, u, stored_degree)] + unknown_series("q", scalar_jet)[1:]
-    r = [D] + unknown_series("r", scalar_jet)[1:]
+    h = [truncate(D * T**3, u, stored_degree)] + unknown_series("h", square_jet)[1:]
+    n = [truncate(sp.Rational(gamma * gamma, 6) * D * T**2, u, stored_degree)] + unknown_series("n", square_jet)[1:]
+    q = [truncate(gamma * D * T, u, stored_degree)] + unknown_series("q", square_jet)[1:]
+    r = [D] + unknown_series("r", square_jet)[1:]
 
     equations: list[sp.Expr] = [d_coeff[0] * dinv - 1, jac * jinv - 1]
 
@@ -64,7 +67,7 @@ def build(rho: int, precision: int, multiplicity: int, prime: int, groebner: boo
         expanded = sp.expand(expr)
         equations.extend(expanded.coeff(u, j) for j in range(precision))
 
-    for jet in range(scalar_jet + 1):
+    for jet in range(square_jet + 1):
         square = sum(n[a] * n[jet - a] for a in range(jet + 1))
         square -= sum(h[a] * q[jet - a] for a in range(jet + 1))
         if jet >= rho:
@@ -92,7 +95,7 @@ def build(rho: int, precision: int, multiplicity: int, prime: int, groebner: boo
 
     lines = [
         f"ring R={prime},({','.join(variable_names)}),dp;",
-        f"// rho={rho}, scalar_jet={scalar_jet}, precision={precision}, T-root multiplicity={multiplicity}",
+        f"// rho={rho}, square_jet={square_jet}, scalar_jet={scalar_jet}, precision={precision}, T-root multiplicity={multiplicity}",
         f"// gamma={gamma} mod {prime}; D(0)!=0 and scalar!=0 are explicit inverse equations",
         "ideal I=" + ",\n  ".join(singular(eq) for eq in equations) + ";",
         'print("variables="+string(nvars(basering)));',
@@ -117,9 +120,10 @@ def main() -> None:
     parser.add_argument("--prime", type=int, default=1013)
     parser.add_argument("--emit", action="store_true")
     parser.add_argument("--run", action="store_true")
+    parser.add_argument("--groebner", action="store_true", help="ask Singular to compute slimgb after loading the ideal")
     parser.add_argument("--timeout", type=int, default=30)
     args = parser.parse_args()
-    program = build(args.rho, args.precision, args.multiplicity, args.prime, args.run)
+    program = build(args.rho, args.precision, args.multiplicity, args.prime, args.groebner)
     if args.emit or not args.run:
         print(program, end="")
     if args.run:

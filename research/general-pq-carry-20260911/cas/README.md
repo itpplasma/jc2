@@ -9,10 +9,12 @@ complementary branch must be run separately.
 The default reconnaissance prime is `1013` (`2 mod 3`), so cubing is bijective
 and the required coefficient `gamma^3=36` exists uniquely.
 
-`beta5_local_jet_ideal.py` builds the complete square and bracket rows through
-the scalar order for beta5 balances `rho=4,5,6` in the finite local ring at a
-`T`-root disjoint from `D`. It stores one extra `u` coefficient before
-differentiating and then reduces equations modulo `u^precision`.
+`beta5_local_jet_ideal.py` builds square rows through the first remainder
+contact and bracket rows through scalar order for beta5 balances `rho=4,5,6`
+in the finite local ring at a `T`-root disjoint from `D`. (For `rho=6` the
+square contact is later than the scalar row.) It stores one extra `u`
+coefficient before differentiating and then reduces equations modulo
+`u^precision`.
 
 Examples:
 
@@ -29,3 +31,8 @@ branches require a separate generator invocation/schema; they are never
 discarded by saturation. Precision one is reconnaissance only because local
 derivative variables remain free. A proof candidate must survive increasing
 precision and exact characteristic-zero reconstruction.
+
+The corrected `rho=6`, precision-one ideal has 53 variables and 9 equations;
+the bounded `slimgb` smoke run timed out at 20 seconds. This is a complexity
+diagnostic, not evidence of emptiness. Use `--run` for loading/counting and
+add `--groebner` only for bounded reconnaissance.

@@ -157,9 +157,11 @@ The only nonnegative possibility in (22) is therefore
 
 Thus four formerly separate endpoint-order cases share one universal low-degree endpoint model: a cubic degree-eighteen core times a quadratic defect supported on the degree-at-most-two leading remainder.
 
-At a=15 (rho=5), the fixed `c5 w^5` mode may occur in r, so the universal conclusion is the weaker but still finite
+At a=15 (rho=5), balance-degree quantization forces the leading `r` degree
+to two, so the raw fixed `c5 w^5` candidate cannot survive. The universal
+conclusion is therefore the same finite model
 
-    G=T^3D,  D|r^2,  deg D<=10.                          (24)
+    G=T^3D,  D|r^2,  deg D=2.                             (24)
 
 The a=18 case rho=6 lies at the endpoint of the resonance window and is intentionally not included in (16).
 

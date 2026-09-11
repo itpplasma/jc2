@@ -44,12 +44,14 @@ assert nq_unique_zero_candidates == [
 boundary_orders = [3 * rho for rho in range(1, 7)]
 assert boundary_orders == [3, 6, 9, 12, 15, 18]
 
-# At the boundary, the variable tail contributes degree at most two. The
-# a=15 stratum can also contain the fixed c5*w^5 mode.
+# At the raw endpoint slice, a=15 can display the fixed c5*w^5 mode. The
+# independent balance-degree quantization excludes it from a surviving
+# leading balance, so this is retained only as a pre-quantization candidate.
 boundary_support = {
-    a: ("variable_degree<=2" if a != 15 else "c5*w^5+variable_degree<=2")
+    a: ("variable_degree<=2" if a != 15 else "raw c5*w^5 candidate; quantized degree<=2")
     for a in boundary_orders
 }
+assert boundary_support[15].startswith("raw c5")
 
 # The only sub-scalar order not forced into a=3*rho or a proper-power
 # contradiction is a=16 with a constant leading Rhat coefficient; its next
