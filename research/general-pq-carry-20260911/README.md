@@ -57,6 +57,8 @@ Read in this order:
     polynomial target normalizations.
 19. `higher-band-resultant-square-contact.md` — extends the square resultant to
     variable higher-band remainders and extracts the balanced contact identity.
+20. `primitive-zero-lambda-beta5-a3-next-jet.md` — excludes the lowest
+    saturated beta5 balance using the first square-equation jet.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

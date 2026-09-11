@@ -49,6 +49,7 @@ OBSERVATIONS = {
     "nonprimitive-positive-normal-form": {"remaining_mode_count": "3*e-3", "beta5_e2_indices": [10, 6, 2], "half_power_removed": True, "branch_closed": False},
     "boundary-contact-compatibility": {"contact_coefficient": "N_j-2", "shared_infinity_divisor_equal_lengths": True, "blowup_gives_extra_inequality": False, "regularity_residual_case": "N_j=2"},
     "higher-band-resultant-contact": {"identity": "x^(rho*g)*Res(Hhat,V)=Res(Hhat,U)^2", "beta5_contact_parity": "even", "zero_resultant_retained": True, "branch_closed": False},
+    "beta5-a3-next-jet": {"tuple": [4, 5, 8, 12], "s": 14, "a": 3, "rho": 1, "next_jet": "2*n*m=G*k+h*q+r", "branch_empty": True},
     "beta7-s14-plane-descent": {"tuple": [5, 7, 6, 9], "s": 14, "H_N_Q_in_Cxy": True, "R_form": "r(x) in x*C[x]", "remaining_system_closed": False, "Keller_pair_asserted": False},
     "beta7-s14-closure": {"tuple": [5, 7, 6, 9], "s": 14, "branch_empty": True, "mechanisms": ["odd resultant parity", "Mason-Stothers", "endpoint UFD factorization"], "evidence_class": "AUTHOR_PROOF", "independent_review": False},
 }

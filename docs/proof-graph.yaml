@@ -198,6 +198,12 @@ nodes:
     depends_on: [direct-lambda-zero-square-core, direct-beta5-low-balance-saturation]
     result: universally Res(Hhat,Rhat)=Res(Hhat,Nhat)^2; at a balance x^(rho*g)Res(Hhat,V)=Res(Hhat,U)^2
     boundary: beta5 requires even positive contact order in the nonzero-resultant stratum, but that order is not yet computed; common-factor strata remain
+  - id: direct-beta5-a3-next-jet
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a3-next-jet.md, research/general-pq-carry-20260911/check_beta5_a3_next_jet.py]
+    depends_on: [direct-beta5-low-balance-saturation]
+    result: the x^3 square-equation jet forces q|r while deg(q,r)=(8,2), excluding beta5,s14 a=3,rho=1
+    boundary: saturated balances a=6,9,12 have intermediate jets and remain open
   - id: direct-constant-tail-resonance
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-constant-tail-resonance.md

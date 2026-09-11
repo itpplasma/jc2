@@ -272,6 +272,11 @@ onto this exact saturation locus: degree and divisor comparison give
 `deg(r,q,n)=(2,8,14)`, `q^3=36Gr^2`, and `n=q^2/(6r)`. They are one next-jet
 problem and must not be reopened as four leading coefficient systems.
 
+The first square-equation jet now closes the lowest member: at `a=3,rho=1`,
+the saturation divisor identity gives `q|G,n`, while the `x^3` equation
+`2nm=Gk+hq+r` forces `q|r`, contradicting `deg q=8>deg r=2`. Hence `a=3` is
+empty. The remaining saturated low balances are `a=6,9,12`.
+
 The square resultant now supplies a genuine higher-jet invariant without any
 fixed-remainder hypothesis. For every balance
 
@@ -353,7 +358,7 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Cheap discriminator
 
-1. **beta5,d=4,g=20,s=14**: the leading nonresonant CUBE-DEFECT system is
+1. **beta5,d=4,g=20,s=14**: `a=3` is closed by its first next jet; the leading nonresonant CUBE-DEFECT system for `a=6,9,12` is
    saturated; test a next-jet or genuine opposite-end obstruction, then treat
    `a=15` and the now-concentrated `rho>=6` resonance/constant-tail frontier;
 2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
