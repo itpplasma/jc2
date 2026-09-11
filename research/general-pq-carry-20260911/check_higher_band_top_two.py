@@ -34,14 +34,17 @@ def coeff(poly, degree: int):
 # Only these H coefficients can enter the three displayed top rows.
 h = {a: fn(f"h{a}") for a in range(2, g)}
 H = t**g + sum(h[a] * t ** (g - a) for a in h)
-u, n1, n2 = fn("u"), fn("n1"), fn("n2")
-N = u * t**sdeg + n1 * t ** (sdeg - 1) + n2 * t ** (sdeg - 2)
+ns = [fn(f"n{i}") for i in range(5)]
+u, n1, n2 = ns[:3]
+N = sum(ns[i] * t ** (sdeg - i) for i in range(5))
 
-# The top three quotient coefficients, using that H is monic and depressed.
-q0 = u**2
-q1 = 2 * u * n1
-q2 = n1**2 + 2 * u * n2 - h[2] * u**2
-Qtop = q0 * t**m + q1 * t ** (m - 1) + q2 * t ** (m - 2)
+# The top five quotient coefficients, using that H is monic and depressed.
+q = []
+for j in range(5):
+    n_squared = sum(ns[a] * ns[j - a] for a in range(j + 1))
+    hq = sum(h[a] * q[j - a] for a in range(2, j + 1))
+    q.append(sp.expand(n_squared - hq))
+Qtop = sum(q[j] * t ** (m - j) for j in range(5))
 
 c5, c10, c15 = sp.symbols("c5 c10 c15")
 r2, r1, r0 = fn("r2"), fn("r1"), fn("r0")
@@ -57,8 +60,10 @@ F1 = sp.Rational(g, 3) * C1 + 2 * (5 * c5 * h[4] + 10 * c10 * h[9] + 15 * c15 * 
 F2 = sp.Rational(g, 3) * C2 + 2 * T - 2 * g * r0
 
 rows = []
+actual_rows = []
 for j, F in enumerate((F0, F1, F2)):
     E = coeff(bracket(N, Qtop) - 2 * bracket(H, R), M - j)
+    actual_rows.append(E)
     rows.append(sp.simplify(E + sp.diff(F, z)))
 
 assert rows[0] == 0
@@ -73,6 +78,7 @@ raw_j2 = (
 assert sp.simplify(rows[2] - raw_j2) == 0
 
 forced_r2 = u**3 / 6 + L / 20
+forced_r1 = u**2 * n1 / 2 + (10 * c5 * h[4] + 20 * c10 * h[9] + 30 * c15 * h[14]) / 40
 reduced_j2 = (
     sp.Rational(40, 3) * sp.diff(u**3 * h[2], z)
     + sp.Rational(9, 5) * h[2] * sp.diff(L, z)
@@ -80,14 +86,27 @@ reduced_j2 = (
 )
 assert sp.simplify(rows[2].subs(r2, forced_r2) - reduced_j2) == 0
 
+# The j=4 row gives a second occurrence of r0'. Eliminate it without dividing
+# by h2; the surviving relation is intentionally not simplified or promoted.
+actual_e2 = actual_rows[2].subs({r2: forced_r2, r1: forced_r1})
+actual_e4 = coeff(bracket(N, Qtop) - 2 * bracket(H, R), M - 4).subs({r2: forced_r2, r1: forced_r1})
+eliminated = sp.expand(actual_e4 - sp.Rational(9, 10) * h[2] * actual_e2)
+assert sp.simplify(actual_e2.coeff(sp.diff(r0, z))) == 40
+assert sp.simplify(actual_e4.coeff(sp.diff(r0, z))) == 36 * h[2]
+assert not eliminated.has(r0)
+assert not eliminated.has(sp.diff(r0, z))
+
 print(json.dumps({
     "status": "PASS",
-    "checks": 4,
+    "checks": 7,
     "tuple": [4, 5, 8, 12],
     "s": 14,
     "top_rows_j0_j1": "exact_derivative",
     "forced_r2": "u^3/6 + (5*c5*h3+10*c10*h8+15*c15*h13)/20",
     "j2_integrated": False,
     "j2_residual_after_r2": "(40/3)*(u^3*h2)' + (9/5)*h2*L' - (1/5)*L*h2'",
+    "j4_r0prime_coefficient": "36*h2",
+    "r0prime_eliminated_without_division": True,
+    "eliminated_relation_terms": len(eliminated.as_ordered_terms()),
     "scope": "bounded symbolic replay; theorem hypotheses and closure remain open",
 }, indent=2, sort_keys=True))

@@ -184,6 +184,16 @@ replay `check_higher_band_top_two.py` verifies the two exact derivative rows,
 the unreduced `j=2` coefficient and (20). It is an exact regression only, not
 independent mathematical review.
 
+The positive-degree `j=4` row contains `36 h2 r0'`, whereas the actual `j=2`
+row contains `40 r0'`. Therefore the combination
+
+    E4-(9/10)h2 E2
+
+eliminates `r0'` without dividing by `h2`. With all three fixed coefficients
+retained, the resulting first-order relation has 40 expanded terms in the
+generic top-coefficient ring. This is a new exact constraint, not a closure;
+the replay records it without promoting the relation to an author theorem.
+
 ## 10. Non-claims
 
 This theorem does not integrate the j=2 row, where h_2 and r_h produce a genuine Wronskian term. It does not close beta5 s=14 or beta7 s=15 by itself.
