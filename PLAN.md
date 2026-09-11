@@ -117,10 +117,12 @@ and all constants `a10,a6,a2` retained,
     J^3 | C(5a10J^4+3a6J^2+a2).
 
 Thus `a2!=0` forces `J^3|C`, `a2=0,a6!=0` forces `J|C`, and the `a10`-only
-stratum imposes no first-jet divisibility. Although `a2!=0` makes the formal
-target derivative a unit at roots of `J`, the first variation alone does not
-prove fourth-root regularity: higher input jets may cancel binomial poles.
-Replay: `check_nonprimitive_beta5_e2_first_tail.py`.
+stratum imposes no first-jet divisibility. In the `a2!=0` stratum, the
+completed-local coefficient recursion has unit derivative
+`P'(J)==a2 (mod J)`, so the zero pre-scalar tail forces fourth-root jets to be
+regular at every root of `J` through scalar order. This is local and
+pre-scalar only; it is not global fourth-power descent, and the other strata
+remain open. Replay: `check_nonprimitive_beta5_e2_first_tail.py`.
 
 In the primitive lambda=0 branch write
 
