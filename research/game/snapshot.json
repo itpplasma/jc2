@@ -22,6 +22,7 @@
     "primitive lambda is removable: A'=A+2lambda/3 sends the sole A^(1/2) coefficient to zero while retaining later columns and transporting all four inverse identities",
     "for p=2d the square-convolution digit defects are exactly the Euclidean square-remainder coefficients, so the digit-defect and square-normal-defect routes coincide in the 2:3 branch",
     "the beta5,s14 balances a=3,6,9,12 are forced onto q^3=36*G*r^2 and n=q^2/(6r), hence form one saturated next-jet problem",
+    "at a nonprimitive G=J^e endpoint, valid target normalizations leave exactly 3e-3 positive fractional columns; beta5 e=2 retains indices 10,6,2",
     "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
     "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
@@ -71,7 +72,7 @@
       "prove a uniform theorem for the narrow balance resonance 4delta/3<=rho<=3delta/2",
       "continue the constant-tail resonance from rho>4delta/3 to its first nonconstant next jet",
       "apply the universal endpoint trichotomy before any beta7 s>=15 coefficient expansion",
-      "close nonprimitive G=J^e endpoints while retaining later columns; primitive lambda!=0 is reduced to lambda=0 by target translation",
+      "couple the 3e-3 retained nonprimitive G=J^e columns to the canonical negative tail; beta5 e=2 starts with indices 10,6,2",
       "prove arbitrary-p,q tail-to-digit-defect divisibility or degree loss",
       "retain the independent normalization/boundary global-producer route"
     ],
@@ -93,8 +94,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "949924dae45de4e27a962391292ceb5fda790750"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "949924dae45de4e27a962391292ceb5fda790750"}
+    {"path": "PLAN.md", "last_commit": "55a49e1613112f99031a6515026cc02e0e51af71"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "55a49e1613112f99031a6515026cc02e0e51af71"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
