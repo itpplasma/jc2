@@ -21,6 +21,11 @@ OBSERVATIONS = {
     "beta5-s12-r5-e1-v2zero": {"v1_nonzero": True, "v2_zero_stratum_empty": True, "surviving_requires_v1_v2_nonzero": True},
     "torsion-low-order-bracket": {"v1_through_v_e_minus_1_zero": True, "v_e_nonzero": True, "U0_nonzero": True, "all_beta": True},
     "beta5-s12-r5-e2-closed": {"branch_empty": True, "full_resultant_X_degree": 210, "full_resultant_P_degree": 7, "coefficient_gcd_one": True},
+    "beta5-s12-r10-e0-closed": {"branch_empty": True, "minor_degrees": [[20, 13], [21, 14]], "coefficient_gcd_one": True},
+    "beta5-s12-r10-e1-closed": {"branch_empty": True, "minor_degrees": [[20, 5], [21, 5]], "coefficient_gcd_one": True},
+    "beta5-s12-r10-perfect-square-split": {"gcd_Q_S": 1, "canonical_factorization": True, "split_degrees_up_to_sign": [0, 1, 2], "e0_parametrization": "N=TQ+/-S; H=T^2Q+/-2TS", "branch_closed": False},
+    "scalar-R-lift-pde": {"lift_half_resolved": True, "polynomial_descent_open": True, "PDE": "h*h_N+2*N*h_Q=0", "polynomial_solutions": "constants_only", "scalar_R_branch_closed": False},
+    "scalar-R-quartic-field": {"quartic_irreducible": True, "lower_pair_field_degree": 4, "mu_divisible_by_4": True, "scalar_R_branch_closed": False},
 }
 
 
