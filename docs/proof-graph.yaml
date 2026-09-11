@@ -324,20 +324,27 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a12-jet-discriminator.md, research/general-pq-carry-20260911/check_beta5_a12_jet_discriminator.py]
     depends_on: [direct-beta5-low-balance-saturation]
-    result: before square jet four, a=12 has exact remainder alignments, five strict arithmetic resonances, and the genuine triple-tie continuum y=1/2; its minimal nonlinear triple cascade dies exactly at remainder entry
-    boundary: prove the jet-four residual invariant under all general lower jets, or use opposite-end transport
+    result: a=12 has exact remainder alignments, five strict resonances and a triple continuum; an all-orders square lift refutes square-only invariance but has nonzero bracket unit E2=-8b^2r^2
+    boundary: prove allowed tangent corrections cannot cancel the bracket normal component, or use opposite-end transport
+  - id: direct-universal-balance-scalar-integral
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/universal-balance-scalar-convolution-integral.md, research/general-pq-carry-20260911/check_universal_balance_scalar_integral.py]
+    depends_on: [direct-lambda-zero-square-core, direct-universal-endpoint-order-trichotomy]
+    result: at every balance k=5delta-3rho, the scalar row is the derivative of sum(i+j=k)(rho+i-2delta)n_iq_j-2sum(i+j=k)(i-delta)h_ir_j and hence is affine with nonzero slope
+    consequences: k=0 recovers scalar equality; beta5 rho=5,6 recover the a=15 and a=18 affine primitives
+    boundary: the finite convolution need not have a common defect factor; global support or non-scalar bracket input remains necessary
   - id: direct-beta5-a15-scalar-jet
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a15-scalar-jet.md, research/general-pq-carry-20260911/check_beta5_a15_scalar_jet.py]
     depends_on: [direct-beta5-odd-balance-core]
-    result: the simultaneous fifth scalar row integrates to an exact affine convolution primitive, but fresh h5 is multiplied by DU^2 in the square row and only D in the scalar primitive
-    boundary: constrain h5 modulo U by opposite-end support or a global degree theorem; further raw local rows repeat the same freedom
+    result: the simultaneous fifth scalar row is the universal affine convolution, but fresh h5 is multiplied by DU^2 in the square row and only D in the scalar primitive; leading two-ended support retains every monomial
+    boundary: transport factorization to the opposite endpoint or control a later normal coefficient; raw local rows and leading support are exhausted
   - id: direct-beta5-a18-scalar-bezout
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a18-scalar-bezout.md, research/general-pq-carry-20260911/check_beta5_a18_scalar_bezout.py]
     depends_on: [direct-beta5-low-balance-saturation, direct-balanced-leading-first-integral]
     result: at rho=6 the scalar jet integrates to -2nq2-n1q1+8Gr2+6h1r1+4h2r=cw+c0 with c nonzero; the n2q term vanishes exactly at rho=3delta/2
-    boundary: a local exact countercontrol refutes defect divisibility from only the first two square rows; coupled rows through jet six or opposite-end transport remain necessary
+    boundary: exact countercontrols refute defect divisibility from both the first two and all six square rows; non-scalar bracket rows or opposite-end transport remain necessary
   - id: direct-constant-tail-resonance
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-constant-tail-resonance.md
@@ -438,7 +445,7 @@ nodes:
     result: quartic integrality forces original-plane polynomial descent; strict degree descent plus PDE excludes every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-beta5-a6-closure, direct-beta5-a9-root-support, direct-beta5-a9-closure, direct-beta5-a12-jet-discriminator, direct-beta5-a15-scalar-jet, direct-beta5-a18-scalar-bezout, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
-    missing: constrain the beta5 a=15 fresh h5 residue; prove the a=12 jet-four residual invariant for all retained strata; couple the a=18 affine scalar-Bezout identity to square jets through six; beta7 s>=15 higher-band closure; nonprimitive perfect-power retained columns; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
+    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-universal-balance-scalar-integral, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-beta5-a6-closure, direct-beta5-a9-root-support, direct-beta5-a9-closure, direct-beta5-a12-jet-discriminator, direct-beta5-a15-scalar-jet, direct-beta5-a18-scalar-bezout, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
+    missing: constrain beta5 a=15 fresh h5 after leading support fails; control the a=12 bracket normal component under tangent corrections; use non-scalar bracket rows against the a=18 six-square-row countercontrol; beta7 s>=15 higher-band closure; nonprimitive perfect-power retained columns; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
     rule: prioritize universal family theorems; finite cases are discriminators only
     result_if_closed: eliminate residual counterexample mechanisms while preserving unrestricted quantifiers and feed terminal inversion suffix

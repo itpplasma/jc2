@@ -28,4 +28,9 @@ assert sp.simplify(row - sp.diff(primitive, w)) == 0
 assert 2 > 0
 assert -2 * (5 - 4) == -2
 
+# Leading two-ended support never cuts a beta5 rho=5 normal monomial.
+thresholds = [sp.Rational(35 - j, 40 - j) for j in range(15)]
+assert min(thresholds) == sp.Rational(21, 26)
+assert sp.Rational(21, 26) > sp.Rational(4, 5)
+
 print("beta5 a=15 scalar jet: exact replay passed")

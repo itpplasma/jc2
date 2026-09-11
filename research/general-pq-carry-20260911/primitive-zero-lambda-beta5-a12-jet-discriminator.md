@@ -101,10 +101,32 @@ Thus the minimal nonlinear triple cascade dies precisely when the remainder
 enters. This is an exact discriminator, not a universal closure: general
 second and third jets have not been eliminated.
 
-## 5. Exact remaining blocker
+## 5. Square-only invariance is false
+
+There is in fact an exact all-orders local square lift. With local parameter
+`u`, `gamma^3=36`, and a unit `b` satisfying `b^4=1/(gamma r)`, put
+
+    H=r(u)(u^3+bxu^2+b^2x^2u+b^3x^3),
+    N=x^4(gamma^2/6)r(u)u^2,
+    Q=x^8 gamma r(u)(u-bx),
+    R=x^12r(u).                                         (13)
+
+The geometric-product identity and `gamma^3=36` give `N^2=HQ+R` exactly.
+So no square-only jet-four residual can be universal.
+
+The bracket detects this lift. For constant `r,b` (and generally after using
+`b'/b=-r'/(4r)`), its first relative coefficients are
+
+    E0=0, E1=-52u b r^2, E2=-8b^2r^2, E3=0.            (14)
+
+The `E2` term is a nonzero unit at `u=0`. The viable local theorem must show
+that tangent corrections preserving the square divisibility cannot cancel
+this normal bracket component.
+
+## 6. Exact remaining blocker
 
 The `a=12` branch is reduced to the alignments (7), the five strict arithmetic
 resonances (9), the triple coefficient resonance `y=1/2`, and the later-first-
-jet stratum. These must be propagated through the nonlinear square rows up to
-relative order four, where `r` first appears. Claiming the immediate `a=6`
-analogue would omit a real stratum.
+jet stratum. Square algebra alone admits (13); closure must prove invariance of
+the bracket unit (14) under the allowed tangent corrections, or use the
+opposite endpoint.

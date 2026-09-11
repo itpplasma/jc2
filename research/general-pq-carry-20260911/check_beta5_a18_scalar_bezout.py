@@ -36,4 +36,17 @@ assert -sp.Rational(1, 6) * q1v - n1v + 6 * r1v + 6 * h1v == 0
 assert n1v**2 == h1v * q1v
 assert -n1v * q1v + 6 * h1v * r1v == -6
 
+# Quotient countercontrol at a simple T-root outside D.
+hs = [0, 1, 0, 0, 0, 0]
+ns = [0, 1, 0, 1, 0, 0]
+qs = [0, 1, 0, 2, 0, 0]
+for k in range(1, 6):
+    lhs = sum(ns[i] * ns[k - i] for i in range(k + 1))
+    rhs = sum(hs[i] * qs[k - i] for i in range(k + 1))
+    assert lhs == rhs
+lhs6 = sum(ns[i] * ns[6 - i] for i in range(1, 6))
+rhs6 = sum(hs[i] * qs[6 - i] for i in range(1, 6)) + 1
+assert lhs6 == rhs6 == 1
+assert -ns[1] * qs[1] == -1
+
 print("beta5 a=18 scalar Bezout identity: exact replay passed")

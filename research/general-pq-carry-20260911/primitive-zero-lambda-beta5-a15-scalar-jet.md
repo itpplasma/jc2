@@ -59,3 +59,24 @@ This is an exact obstruction to transferring the `a=9` root-support proof.
 Closing `a=15` requires an opposite-end or global degree constraint on the
 fresh `h5` residue. Continuing raw rows without that input merely renames the
 same freedom.
+
+## 4. Leading two-ended support is also non-discriminating
+
+For a monomial `w^j`, `0<=j<=14`, in the leading normal coefficient
+`Nhat=x^5 n(w)+...`, its global indices are
+
+    k=40-j, e=j-15, m=j-35.                              (7)
+
+The source character `e-4k=5m` holds identically. The opposite-end support
+condition becomes
+
+    theta < (35-j)/(40-j).                               (8)
+
+The right side decreases on this interval and has minimum `21/26`, which is
+strictly greater than every admissible beta5 slope `theta<4/5`. Therefore all
+monomials of the leading `n=DU^4` survive every admissible quantized slope; the
+monomial-infinity branch is not removed either.
+
+So leading two-ended support cannot constrain the fresh scalar carrier. A
+successful global route must transport factorization itself or control a later
+normal coefficient.

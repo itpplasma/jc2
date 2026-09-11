@@ -71,4 +71,26 @@ for k in range(8):
             row -= 2 * bracket_term(i, 12, hs[i], sp.Rational(1, 6), 4, 16)
     assert sp.expand(row) == 0
 
+# Exact all-orders square lift and its nonzero bracket normal component.
+gamma, r_unit, b_unit = sp.symbols("gamma r_unit b_unit", nonzero=True)
+H_lift = r_unit * (t**3 + b_unit * x * t**2 + b_unit**2 * x**2 * t + b_unit**3 * x**3)
+N_lift = x**4 * gamma**2 * r_unit * t**2 / 6
+Q_lift = x**8 * gamma * r_unit * (t - b_unit * x)
+R_lift = x**12 * r_unit
+square_lift = sp.expand(N_lift**2 - H_lift * Q_lift - R_lift)
+square_lift = square_lift.subs(gamma**4, 36 * gamma).subs(gamma * b_unit**4 * r_unit, 1)
+assert sp.expand(square_lift) == 0
+
+hl = [sp.expand(H_lift).coeff(x, i) for i in range(4)]
+nl = [gamma**2 * r_unit * t**2 / 6]
+ql = [gamma * r_unit * t, -gamma * r_unit * b_unit]
+expected = [0, -52 * b_unit * r_unit**2 * t, -8 * b_unit**2 * r_unit**2, 0]
+for k in range(4):
+    row = 0
+    if k < 2:
+        row += bracket_term(4, 8 + k, nl[0], ql[k], 8, 12)
+    row -= 2 * bracket_term(k, 12, hl[k], r_unit, 4, 16)
+    row = sp.expand(row).subs(gamma**3, 36)
+    assert sp.simplify(row - expected[k]) == 0
+
 print("beta5 a=12 jet discriminator: exact replay passed")

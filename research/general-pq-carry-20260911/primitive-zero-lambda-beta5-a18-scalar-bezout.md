@@ -91,10 +91,20 @@ Thus the first two square rows do not force even simple `D`-divisibility of
 the affine scalar expression.  Any closure must use the coupled square jets
 through `k=6`, an opposite-end condition, or another genuinely global input.
 
+The complete six square rows still do not force `T`-divisibility. At a simple
+root `pi|T`, `pi` not dividing `D`, reduce modulo `pi` and scale `r=D=1`.
+Then `G=n=q=0`. The assignments
+
+    n1=h1=q1=1, n3=1, h3=0, q3=2,                     (12)
+
+with all other jets through order five zero, satisfy every square row through
+`k=6`: the nonzero rows are `1=1`, `2=2`, and `1=r`. Taking `r1=0`, the affine
+primitive is nevertheless `F=-n1q1=-1`. Hence square rows plus (8) do not imply
+`T|F`; the non-scalar bracket rows or opposite endpoint are indispensable.
+
 ## 4. Exact remaining blocker
 
-The resonance is now reduced to a concrete affine Bezout identity (8) plus
-the six finite square rows through the first appearance of `r`.  The first
-unsupported implication is a theorem transporting enough factor divisibility
-through those six rows, or an opposite-end theorem incompatible with (8).
-No post-scalar row has been set to zero.
+The resonance is now reduced to a concrete affine Bezout identity (8), the six
+finite square rows, and the remaining non-scalar bracket rows. The exact
+countercontrol above refutes closure from the square rows alone. No post-scalar
+row has been set to zero.

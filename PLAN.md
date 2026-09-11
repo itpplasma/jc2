@@ -435,7 +435,9 @@ But the fresh `h5` appears in the square row as `gamma D U^2 h5` and in `F15`
 as `-2D h5`. At roots of `U` outside `D`, the square row cannot see `h5 mod U`
 while the scalar carrier can. This is an exact negative control: closure now
 requires an opposite-end or degree constraint on that residue, not more raw
-jet expansion. Replay: `check_beta5_a15_scalar_jet.py`.
+jet expansion. Leading two-ended support is also exhausted: every monomial of
+`n=DU^4` has infinity threshold at least `21/26>4/5`, so every admissible
+beta5 slope retains it. Replay: `check_beta5_a15_scalar_jet.py`.
 
 For the ordinary even `a=12,rho=4` branch, an exact pre-remainder discriminator
 shows why the `a=6` proof does not immediately repeat. Outside the usual
@@ -446,9 +448,10 @@ shows why the `a=6` proof does not immediately repeat. Outside the usual
 
 and a genuine triple-tie continuum `y=1/2`. These are the exact strata to
 propagate through relative square jet four. The minimal nonlinear triple
-cascade satisfies every earlier square/bracket row but dies at jet four with
-residual `-r=-1/6`; proving this residual invariant under all general lower
-jets is the live local target. Replay:
+cascade dies there with residual `-r=-1/6`, but square-only invariance is
+false: an exact all-orders local square lift exists. Its bracket has the
+nonzero unit normal term `E2=-8b^2r^2`; the live local target is to prove that
+allowed tangent corrections cannot cancel this component. Replay:
 `check_beta5_a12_jet_discriminator.py`.
 
 At `a=18,rho=6`, the leading factor type is again `G=DT^3,r=D`; the narrow
@@ -456,11 +459,24 @@ resonance occurs at scalar jet two. That row integrates exactly to
 
     -2nq2-n1q1+8Gr2+6h1r1+4h2r=cw+c0,  c!=0.
 
-The `n2*q` convolution disappears precisely at `rho=3delta/2`. A local exact
-countercontrol shows that the first two square rows do not force this affine
-expression to vanish at `D`; closure needs the coupled square rows through
-relative jet six or opposite-end transport. Replay:
+The `n2*q` convolution disappears precisely at `rho=3delta/2`. Exact local
+countercontrols show that neither the first two nor all six square rows force
+defect divisibility of this affine expression. Closure must use the non-scalar
+bracket rows or opposite-end transport. Replay:
 `check_beta5_a18_scalar_bezout.py`.
+
+These affine formulas are instances of a universal scalar-row integral. At
+every balance put `k=5delta-3rho`. Then exactly
+
+    F_(delta,rho)
+      =sum_(i+j=k)(rho+i-2delta)n_iq_j
+       -2sum_(i+j=k)(i-delta)h_ir_j,
+    F_(delta,rho)'=(8/3)J.
+
+Thus every balance must realize a nonconstant affine polynomial by one finite
+convolution. At `k=0` this recovers the closed scalar equality. This is not a
+claim that later rows integrate. Replay:
+`check_universal_balance_scalar_integral.py`.
 
 The square resultant now supplies a genuine higher-jet invariant without any
 fixed-remainder hypothesis. For every balance
@@ -662,10 +678,12 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Terminal leverage
 
-A. constrain the fresh `h5 mod U` carrier in the `a=15` affine scalar identity
-   by opposite-end support or a global degree theorem;
-B. propagate the exact `a=12` resonance list through square jet four and the
-   `a=18` affine scalar-Bezout identity through square jet six;
+A. constrain the fresh `h5 mod U` carrier in the `a=15` universal scalar
+   convolution by transporting factorization to the opposite endpoint or by
+   controlling later normal support (leading support is non-discriminating);
+B. prove that tangent square corrections cannot cancel the `a=12` bracket
+   unit, and use the non-scalar bracket rows against the `a=18` six-square-row
+   countercontrol;
 C. apply the infinity Newton or spectral Kummer mechanism to the forced
    saturated factor lattice at both proper-power endpoints;
 D. close nonprimitive perfect-power endpoints; primitive `lambda!=0` has been
