@@ -60,11 +60,11 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "835a4530408e90586a8df74c9961c2d7d4c17040"},
+    {"path": "PLAN.md", "last_commit": "bc32960bb4f141eaa0d9a36ff16ea835e36a47e3"},
     {"path": "research/general-pq-carry-20260911/primitive-zero-lambda-low-r-cantor-cases.md", "last_commit": "30a67e81d8dae20d65776da785a2b25c8c835080"},
     {"path": "research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md", "last_commit": "89273f1ae7fd08c7f16dc76260b0cf95218c35cd"},
     {"path": "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-r10-singular-normalization.md", "last_commit": "513f95ab83113b424f44616cdcd10fdeab73e64e"},
     {"path": "research/general-pq-carry-20260911/primitive-zero-lambda-spectral-residue-obstruction.md", "last_commit": "511d71fd75a419d0c502f513063e676998eb06fd"}
   ],
-  "note": "Generated projection only. PLAN.md remains authoritative and should be refreshed when these spectral deltas are promoted."
+  "note": "Generated projection only. PLAN.md is authoritative."
 }
