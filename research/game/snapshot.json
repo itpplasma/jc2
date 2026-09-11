@@ -47,7 +47,7 @@
     "at beta5 a=18 the affine scalar identity plus all six square rows still do not force defect divisibility; non-scalar bracket rows are indispensable",
     "universally at every balance the scalar row is the derivative of a finite convolution at relative jet k=5delta-3rho and hence has a nonconstant affine primitive",
     "every saturated balance with defect degree at least two has a left and right coefficient escape by scalar depth k=5delta-3rho; one-sided stability would force degree loss",
-    "at the nonprimitive beta5 e=2 endpoint, zero pre-scalar tail forces the exhaustive J^3/J/no-divisibility trichotomy for retained modes a2,a6,a10; all-order fourth-root regularity remains open",
+    "at the nonprimitive beta5 e=2 endpoint, zero pre-scalar tail forces the exhaustive J^3/J/no-divisibility trichotomy for retained modes a2,a6,a10; a2!=0 gives completed-local pre-scalar fourth-root regularity but no global descent",
     "the stratum-preserving beta5 local jet generator uses uv/SymPy for exact construction and Singular for modular Groebner reconnaissance; precision-one a18 is nonempty and leaves the scalar unit free",
     "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
     "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
@@ -141,7 +141,7 @@
   },
   "authoritative_sources": [
     {"path": "PLAN.md", "last_commit": "7741f5ac470e06731144ed5c7d3c8e2eb3347c10"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "7741f5ac470e06731144ed5c7d3c8e2eb3347c10"}
+    {"path": "docs/proof-graph.yaml", "last_commit": "c8a1f844d47afb9e0db22a27c21660cc63b0e036"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
