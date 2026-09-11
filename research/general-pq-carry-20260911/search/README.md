@@ -35,3 +35,6 @@ the extracted order skeleton and its exact replay checker.
 Workers now emit a receipt beside each output. `repair_receipts.py` records the
 same receipt for an older output set, and `aggregate.py` refuses artifacts
 whose receipt hash does not match.
+
+The follow-up [massive campaign](massive-README.md) raises the sample count to
+4,089,600 and keeps every order vector in compressed artifacts.

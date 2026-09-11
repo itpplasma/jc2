@@ -9,10 +9,17 @@ not a characteristic-zero proof; a consistent record is only a lead.
 from __future__ import annotations
 
 import argparse
+import gzip
 import hashlib
 import json
 import random
 from pathlib import Path
+
+
+def receipt_path(path):
+    if path.suffix == ".gz":
+        path = path.with_suffix("")
+    return path.with_suffix(".receipt.json")
 
 
 def add(a, b, prime):
@@ -200,19 +207,25 @@ def main():
         "scope": "Modular conjecture mining for the complete constant-Magnus tail system; no characteristic-zero exclusion is inferred from inconsistency.",
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(result, indent=2) + "\n")
+    serialized = (json.dumps(result, indent=2) + "\n").encode()
+    if args.output.suffix == ".gz":
+        with gzip.open(args.output, "wb", compresslevel=6) as stream:
+            stream.write(serialized)
+        output_sha256 = hashlib.sha256(serialized).hexdigest()
+    else:
+        args.output.write_bytes(serialized)
+        output_sha256 = hashlib.sha256(serialized).hexdigest()
     # The shared bounded batch runner verifies a sidecar receipt.  Keeping
     # it next to the artifact makes completion auditable independently of an
     # exit code or scheduler state.
-    output_sha256 = hashlib.sha256(args.output.read_bytes()).hexdigest()
     receipt = {
         "status": result["status"],
         "output_sha256": output_sha256,
     }
-    receipt_path = args.output.with_suffix(".receipt.json")
-    receipt_tmp = receipt_path.with_suffix(receipt_path.suffix + ".tmp")
+    receipt_file = receipt_path(args.output)
+    receipt_tmp = receipt_file.with_suffix(receipt_file.suffix + ".tmp")
     receipt_tmp.write_text(json.dumps(receipt, indent=2) + "\n")
-    receipt_tmp.replace(receipt_path)
+    receipt_tmp.replace(receipt_file)
     print(json.dumps({k: result["parameters"][k] for k in
                       ("p", "q", "beta", "s", "mode")} | {
                           "consistent_mod_prime": result["consistent_mod_prime"],

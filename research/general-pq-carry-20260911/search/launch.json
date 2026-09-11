@@ -37,5 +37,7 @@
     ],
     "repaired_outputs": 1392,
     "rerun_status": "SKIPPED_VERIFIED_COMPLETE for all 1392 tasks"
-  }
+  },
+  "later_tooling_source_sha256": "410dc1f883b27056f433fcf623fa9ea7f866773c92c2297e95ae43d1c0388edb",
+  "later_tooling_source_note": "Subsequent gzip output and streaming aggregation support for the massive follow-up; the original task source hash remains the execution provenance for the pilot."
 }

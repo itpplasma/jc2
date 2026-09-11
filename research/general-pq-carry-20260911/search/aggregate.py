@@ -6,10 +6,26 @@ interpolating a p,q-independent block syzygy.  It verifies every output
 against its sidecar receipt before using it.
 """
 import argparse
+import gzip
 import hashlib
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
+
+
+def receipt_path(path):
+    if path.suffix == ".gz":
+        path = path.with_suffix("")
+    return path.with_suffix(".receipt.json")
+
+
+def artifact_hash(path):
+    digest = hashlib.sha256()
+    opener = gzip.open if path.suffix == ".gz" else open
+    with opener(path, "rb") as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
 
 
 def histogram(values):
@@ -73,21 +89,26 @@ def main():
     parser.add_argument("--manifest", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    outputs = sorted(p for p in args.root.glob("*.json")
-                     if not p.name.endswith(".receipt.json"))
+    outputs = sorted(p for p in args.root.iterdir()
+                     if p.is_file() and
+                     (p.name.endswith(".json") or p.name.endswith(".json.gz"))
+                     and not p.name.endswith(".receipt.json"))
     records = []
     valid_outputs = []
     invalid_receipts = []
     for path in outputs:
-        data = json.loads(path.read_text())
-        receipt_path = path.with_suffix(".receipt.json")
-        valid = receipt_path.exists()
+        if path.name.endswith(".json.gz"):
+            with gzip.open(path, "rt") as stream:
+                data = json.load(stream)
+        else:
+            data = json.loads(path.read_text())
+        receipt_file = receipt_path(path)
+        valid = receipt_file.exists()
         if valid:
-            receipt = json.loads(receipt_path.read_text())
+            receipt = json.loads(receipt_file.read_text())
             valid = (data.get("status") == "SEARCH_COMPLETE" and
                      receipt.get("status") == data.get("status") and
-                     receipt.get("output_sha256") ==
-                     hashlib.sha256(path.read_bytes()).hexdigest())
+                     receipt.get("output_sha256") == artifact_hash(path))
         if not valid:
             invalid_receipts.append(path.name)
             continue
