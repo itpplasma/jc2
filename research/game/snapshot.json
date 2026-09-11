@@ -16,6 +16,7 @@
     "non-descent nonconstant R obeys degR<=3s-g and deg(H_z)<=3s-g-degR",
     "in higher bands R=P(t^beta)+R_var with deg R_var<=3s-2g; if the top R degree is above that tail, H has the corresponding low variable tail",
     "in higher bands the AUTHOR-PROOF top-two integral rows force K_j=0 unless beta divides (3s-j); beta5,s14 forces r2,r1 and beta7,s15 forces r3,r2, while the j=2 row remains open",
+    "at beta5,s14, sub-scalar signed-strip orders reduce to a=3rho with a in {3,6,9,12,15,18}, except a=16 with constant leading hatted remainder coefficient; a>=20 remains open",
     "the beta-step top integral ladder has at least beta-1 homogeneous equations per source-character block",
     "Res(H,R)=Res(H,N)^2 in C(x)^2 and all x-valuations are even",
     "smooth squarefree spectral branches with degQ<=genus and beta not dividing degQ are impossible by Picard/Mumford rigidity plus source symmetry",
@@ -36,13 +37,14 @@
     "retracted beta9 R3 degree-drop, post-scalar zero rows, immediate endpoint-linear detector, cover-identification shortcuts and coefficient-field-to-plane descent remain permanent negative controls"
   ],
   "first_gap": {
-    "statement": "Use the forced top-two rows to attack the beta=5,s=14 invariant r0, then close the beta=5,s=14 and beta=7,s>=15 higher-band systems; in parallel attack the all-beta digit-defect producer and the remaining endpoint mechanisms.",
+    "statement": "Use the forced top-two rows and beta5,s14 endpoint-order split to attack the invariant r0, then close the beta=5,s=14 and beta=7,s>=15 higher-band systems; in parallel attack the all-beta digit-defect producer and the remaining endpoint mechanisms.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
       "research/general-pq-carry-20260911/primitive-zero-lambda-first-intermediate-band-closure.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-variable-tail.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-top-two-integrals.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s14-endpoint-orders.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-plane-descent.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-closure.md",
       "research/general-pq-carry-20260911/two-ended-digit-defects.md"
@@ -103,8 +105,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "d20668aa13598b38c373658e0c8b27d2830abdd2"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "d20668aa13598b38c373658e0c8b27d2830abdd2"}
+    {"path": "PLAN.md", "last_commit": "460b7745783d08551236ab66fbd0687c4f65abfb"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "460b7745783d08551236ab66fbd0687c4f65abfb"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
