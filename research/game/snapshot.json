@@ -19,6 +19,7 @@
     "for beta5,s14 balance orders rho=1..5 are nonresonant, rho=6 is the sole resonance endpoint; at a=3,6,9,12 one has G=T^3*D2 with deg D2=2 and D2|r^2",
     "the balanced leading system is universally saturated by n=q^2/(6r), G=q^3/(36r^2), including a degree-sharp primitive beta5 marked control; leading balance plus one-end marked descent cannot kill D",
     "the constant-tail resonance a=4delta requires rho>4delta/3; beta5 has rho>=6 and the bound repairs the beta7,s14 constant-term step",
+    "primitive lambda is removable: A'=A+2lambda/3 sends the sole A^(1/2) coefficient to zero while retaining later columns and transporting all four inverse identities",
     "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
     "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
@@ -37,7 +38,7 @@
       "research/general-pq-carry-20260911/two-ended-digit-defects.md"
     ]
   },
-  "falsifier": "An exact extension of the saturated noncubic leading family through the required next jets and both proper-power endpoints, or an exact next-jet/global identity proving such extension impossible; for the distinct route, a retained-column primitive lambda-nonzero producer or obstruction.",
+  "falsifier": "An exact extension of the saturated noncubic leading family through the required next jets and both proper-power endpoints, or an exact next-jet/global identity proving such extension impossible; for the distinct route, a nonprimitive perfect-power endpoint surviving all retained columns.",
   "forbidden_inferences": [
     "set any post-scalar canonical D-adic coefficient R_k with k>p to zero",
     "reuse the retracted R3 s-1 degree drop",
@@ -68,7 +69,7 @@
       "prove a uniform theorem for the narrow balance resonance 4delta/3<=rho<=3delta/2",
       "continue the constant-tail resonance from rho>4delta/3 to its first nonconstant next jet",
       "apply the universal endpoint trichotomy before any beta7 s>=15 coefficient expansion",
-      "close primitive lambda!=0 and nonprimitive G=J^e endpoints while retaining later columns",
+      "close nonprimitive G=J^e endpoints while retaining later columns; primitive lambda!=0 is reduced to lambda=0 by target translation",
       "prove arbitrary-p,q tail-to-digit-defect divisibility or degree loss",
       "retain the independent normalization/boundary global-producer route"
     ],
@@ -90,8 +91,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "ed561d83f423005ea802b4f9d32813428a70b864"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "ed561d83f423005ea802b4f9d32813428a70b864"}
+    {"path": "PLAN.md", "last_commit": "e89a8854493814ccaf2a71390f474c8ec95c785a"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "e89a8854493814ccaf2a71390f474c8ec95c785a"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
