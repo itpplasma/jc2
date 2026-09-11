@@ -42,15 +42,16 @@
     "for beta5 odd balances rho=3,5 the sixth-power defect plus saturation forces squarefree D, T=U^2 with deg U=3, and G=D*U^6; the marked root lies in U",
     "at beta5 a=9 the first three square jets and first bracket force rad(U)|D, leaving only the three oriented shared-root multiplicity types",
     "at beta5 a=9 the shared-root third square jet and first bracket force every U-multiplicity to be one, contradicting a cubic U supported on squarefree quadratic D; a=9 is empty",
-    "at beta5 a=12 the exact pre-remainder discriminator leaves remainder alignments, five strict arithmetic resonances and the triple continuum y=1/2; the minimal triple cascade dies at square jet four",
-    "at beta5 a=15 the simultaneous fifth scalar row has an affine convolution primitive, but fresh h5 is invisible modulo U in the square row and visible in the scalar carrier",
-    "at beta5 a=18 the scalar jet integrates to -2nq2-n1q1+8Gr2+6h1r1+4h2r=cw+c0; the first two square rows do not force D-divisibility",
+    "at beta5 a=12 square-only invariance is false via an all-orders local lift, but its bracket has the nonzero unit normal component -8b^2r^2",
+    "at beta5 a=15 fresh h5 is invisible modulo U in the square row and visible in the scalar carrier; leading two-ended support retains every monomial",
+    "at beta5 a=18 the affine scalar identity plus all six square rows still do not force defect divisibility; non-scalar bracket rows are indispensable",
+    "universally at every balance the scalar row is the derivative of a finite convolution at relative jet k=5delta-3rho and hence has a nonconstant affine primitive",
     "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
     "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
   ],
   "first_gap": {
-    "statement": "With beta5 a=3,6,9 closed, constrain the fresh h5 modulo U carrier in a=15 by opposite-end/degree input, prove the a=12 jet-four residual invariant for all retained strata, and couple the a=18 affine scalar-Bezout identity to square jets through six. Do not resume unbounded coefficient-row recursion.",
+    "statement": "With beta5 a=3,6,9 closed, transport factorization or later support to constrain a=15 fresh h5; prove tangent corrections cannot cancel the a=12 bracket unit; and use non-scalar bracket rows against the a=18 six-square-row countercontrol. The universal scalar convolution is available; do not resume unbounded row recursion.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
@@ -77,6 +78,7 @@
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a12-jet-discriminator.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a15-scalar-jet.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a18-scalar-bezout.md"
+      ,"research/general-pq-carry-20260911/universal-balance-scalar-convolution-integral.md"
     ]
   },
   "falsifier": "An exact higher-jet/opposite-end lift of the forced saturated UFD factor family through both proper-power endpoints, or an exact identity proving every such lift impossible; for the distinct route, a nonprimitive perfect-power endpoint surviving all retained columns.",
@@ -106,8 +108,8 @@
   "frontier_selection": {
     "cheap_discriminator": "beta5-s14-higher-band",
     "terminal_leverage": [
-      "constrain the fresh h5 modulo U scalar carrier in beta5 a=15 by opposite-end support or a global degree theorem",
-      "propagate the exact a=12 retained resonance strata through square jet four and the a=18 affine scalar-Bezout identity through square jet six",
+      "constrain beta5 a=15 fresh h5 by factorization transport or later normal support; leading support is exhausted",
+      "control the a=12 bracket unit under tangent corrections and apply non-scalar bracket rows to the a=18 square-row countercontrol",
       "couple the forced UFD/twisted-cubic factor lattice to the global spectral Kummer class and both endpoint cones",
       "apply the universal endpoint trichotomy before any beta7 s>=15 coefficient expansion",
       "couple the 3e-3 retained nonprimitive G=J^e columns to the canonical negative tail; beta5 e=2 starts with indices 10,6,2",
@@ -132,8 +134,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "83746496f2f396a461fc97a9957d1205fa03bdc2"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "83746496f2f396a461fc97a9957d1205fa03bdc2"}
+    {"path": "PLAN.md", "last_commit": "5a2013765338beae2b9f7c0f88943ef1b8584d69"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "5a2013765338beae2b9f7c0f88943ef1b8584d69"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
