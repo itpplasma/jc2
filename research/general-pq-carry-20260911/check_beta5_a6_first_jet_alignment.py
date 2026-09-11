@@ -2,11 +2,13 @@
 """Exact replay of the corrected beta5 a=6 first-jet discriminator."""
 
 from fractions import Fraction
-import sympy as sp
 
-M_symbol, S_symbol, y = sp.symbols("M S y")
-triple = (2 * y - 1) * (35 * M_symbol - 4 * S_symbol + 9) / 3
-assert sp.factor(triple).subs(y, sp.Rational(1, 2)) == 0
+# The restored triple coefficient vanishes identically at y=1/2.
+for M in (2, 4, 6):
+    for S in range(M, 15):
+        y = Fraction(1, 2)
+        triple = (2 * y - 1) * Fraction(35 * M - 4 * S + 9, 3)
+        assert triple == 0
 
 for M in (2, 4, 6):
     # The two non-aligned two-term cancellations in (9).
