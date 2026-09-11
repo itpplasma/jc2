@@ -3,7 +3,7 @@
   "controls": [
     {
       "id": "terminal-open",
-      "models": ["baseline", "refuted_endpoint_linear"],
+      "models": ["baseline", "refuted_endpoint_linear", "square_recursion", "resultant_square", "digit_defect"],
       "case": {"id": "terminal-open", "kind": "terminal-status"},
       "observation": {"terminal_status": "OPEN", "proof_complete": false, "counterexample_complete": false},
       "evidence": "PAPER_AUTHOR_PROOF",
@@ -11,7 +11,7 @@
     },
     {
       "id": "forced-scalar-row",
-      "models": ["baseline", "refuted_endpoint_linear"],
+      "models": ["baseline", "refuted_endpoint_linear", "square_recursion", "resultant_square", "digit_defect"],
       "case": {"id": "forced-scalar-row", "kind": "beta9-forced-scalar"},
       "observation": {"rows_zero": [1, 2, 3, 4, 5], "sixth_form": "sigma*t+rho", "sigma_nonzero": true, "rho_constant": true, "seventh_forced_zero": false},
       "evidence": "PAPER_AUTHOR_PROOF",
@@ -19,7 +19,7 @@
     },
     {
       "id": "retracted-r3-degree-drop",
-      "models": ["baseline", "refuted_endpoint_linear"],
+      "models": ["baseline", "refuted_endpoint_linear", "square_recursion", "resultant_square", "digit_defect"],
       "case": {"id": "retracted-r3-degree-drop", "kind": "retraction"},
       "observation": {"s_minus_one_degree_drop_valid": false, "status": "REFUTED"},
       "evidence": "REFUTED",
@@ -27,7 +27,7 @@
     },
     {
       "id": "truncated-survivor-control",
-      "models": ["baseline", "refuted_endpoint_linear"],
+      "models": ["baseline", "refuted_endpoint_linear", "square_recursion", "resultant_square", "digit_defect"],
       "case": {"id": "truncated-survivor-control", "kind": "characteristic-zero-replay"},
       "observation": {"zero_negative_tails": 24, "first_nonzero_order": 25, "coefficient": "-7/384", "genuine_survivor": false},
       "evidence": "EXACT_COMPUTATION",
@@ -35,7 +35,7 @@
     },
     {
       "id": "fixed-endpoint-magnus-saturates-descent",
-      "models": ["baseline", "refuted_endpoint_linear"],
+      "models": ["baseline", "refuted_endpoint_linear", "square_recursion", "resultant_square", "digit_defect"],
       "case": {"id": "fixed-endpoint-magnus-saturates-descent", "kind": "endpoint-mode"},
       "observation": {"local_marked_descent_saturated": true, "local_divisibility_alone_contradiction": false, "needs_global_tail_or_opposite_endpoint": true},
       "evidence": "PAPER_AUTHOR_PROOF",
@@ -43,7 +43,7 @@
     },
     {
       "id": "rho-not-r0",
-      "models": ["baseline", "refuted_endpoint_linear"],
+      "models": ["baseline", "refuted_endpoint_linear", "square_recursion", "resultant_square", "digit_defect"],
       "case": {"id": "rho-not-r0", "kind": "scalar-carry"},
       "observation": {"rho_in_C": true, "r0_in_C_proved": false},
       "evidence": "PAPER_AUTHOR_PROOF",
@@ -51,7 +51,7 @@
     },
     {
       "id": "r0-two-sided-band",
-      "models": ["baseline", "refuted_endpoint_linear"],
+      "models": ["baseline", "refuted_endpoint_linear", "square_recursion", "resultant_square", "digit_defect"],
       "case": {"id": "r0-two-sided-band", "kind": "support-band"},
       "observation": {"lower": "-14*Delta+3", "upper": "18*alpha-1", "band_empty_proved": false},
       "evidence": "PAPER_AUTHOR_PROOF",
@@ -59,7 +59,7 @@
     },
     {
       "id": "primitive-endpoint-delayed-tail",
-      "models": ["baseline", "refuted_endpoint_linear"],
+      "models": ["baseline", "refuted_endpoint_linear", "square_recursion", "resultant_square", "digit_defect"],
       "case": {"id": "primitive-endpoint-delayed-tail", "kind": "primitive-endpoint-transversality", "r_symbol": "r", "dDelta_symbol": "d*Delta"},
       "observation": {"immediate_linear_detector": false, "first_normal_top_term": "quadratic_at_2r", "half_power_linear_detector_order": "2*d*Delta+r", "early_divisibility": "G|N_r^2"},
       "evidence": "PAPER_AUTHOR_PROOF",
@@ -67,11 +67,67 @@
     },
     {
       "id": "lambda-zero-intermediate-band",
-      "models": ["baseline", "refuted_endpoint_linear"],
+      "models": ["baseline", "refuted_endpoint_linear", "square_recursion", "resultant_square", "digit_defect"],
       "case": {"id": "lambda-zero-intermediate-band", "kind": "lambda-zero-square-band", "band": "g/2<=s<2g/3"},
       "observation": {"R_coefficients_z_constant": true, "R_ring": "C[t^beta]", "nonconstant_coefficients_at_most": "d-1", "scalar_R_gives_lower_degree_Keller_pair": true, "branch_closed": false},
       "evidence": "PAPER_AUTHOR_PROOF",
       "source": "research/general-pq-carry-20260911/primitive-zero-lambda-intermediate-band.md"
+    },
+    {
+      "id": "full-d-adic-finite-state",
+      "models": ["baseline", "square_recursion", "resultant_square", "digit_defect"],
+      "case": {"id": "full-d-adic-finite-state", "kind": "full-d-adic"},
+      "observation": {"digits": "p-1", "digit_degree_bound": "<beta", "unbounded_remainder_degree_campaign_needed": false, "general_pq": true},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/full-d-adic-block-calculus.md"
+    },
+    {
+      "id": "canonical-forced-root-block",
+      "models": ["baseline", "square_recursion", "resultant_square", "digit_defect"],
+      "case": {"id": "canonical-forced-root-block", "kind": "canonical-d-adic-tail"},
+      "observation": {"pre_scalar_blocks_zero": "R_1..R_(p-1)", "forced_block": "R_p=sigma*t+rho", "rho_in_C": true, "post_scalar_blocks_zero": false},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/canonical-d-adic-tail-normal-form.md"
+    },
+    {
+      "id": "lambda-zero-degree-collapse",
+      "models": ["baseline", "square_recursion", "resultant_square", "digit_defect"],
+      "case": {"id": "lambda-zero-degree-collapse", "kind": "lambda-zero-square-band"},
+      "observation": {"non_descent_remainder_degree_bound": "degR<=3s-g", "H_variable_degree_bound": "deg(H_z)<=3s-g-degR", "finite_low_degree_variable_part": true},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/primitive-zero-lambda-remainder-degree-collapse.md"
+    },
+    {
+      "id": "lambda-zero-leading-integral",
+      "models": ["baseline", "square_recursion", "resultant_square", "digit_defect"],
+      "case": {"id": "lambda-zero-leading-integral", "kind": "lambda-zero-square-band"},
+      "observation": {"first_integral": "(g/3)u^3+2*r*c*v=C0", "C0_in_C": true, "source_character_can_force_C0_zero": true},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/primitive-zero-lambda-leading-integral.md"
+    },
+    {
+      "id": "lambda-zero-resultant-square",
+      "models": ["baseline", "square_recursion", "resultant_square", "digit_defect"],
+      "case": {"id": "lambda-zero-resultant-square", "kind": "lambda-zero-resultant"},
+      "observation": {"identity": "Res(H,R)=Res(H,N)^2", "square_root_field": "C(x)", "all_resultant_valuations_even": true},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/primitive-zero-lambda-resultant-square.md"
+    },
+    {
+      "id": "lambda-zero-resultant-parity",
+      "models": ["baseline", "square_recursion", "resultant_square", "digit_defect"],
+      "case": {"id": "lambda-zero-resultant-parity", "kind": "lambda-zero-resultant-endpoint"},
+      "observation": {"under_G0_nonzero_and_resultant_nonzero": "d*Delta*degR_even", "odd_product_excluded": true},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/primitive-zero-lambda-resultant-endpoint-parity.md"
+    },
+    {
+      "id": "two-ended-digit-defects",
+      "models": ["baseline", "square_recursion", "resultant_square", "digit_defect"],
+      "case": {"id": "two-ended-digit-defects", "kind": "digit-defect"},
+      "observation": {"strict_zero_end_loss": true, "strict_infinity_loss": true, "global_defect_vanishing_proved": false, "global_vanishing_would_contradict_nonzero_J": true},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/two-ended-digit-defects.md"
     }
   ]
 }
