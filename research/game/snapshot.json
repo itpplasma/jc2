@@ -18,37 +18,42 @@
     "squarefree linear spectral remainders reduce to finite cyclic beta-torsion classes",
     "universal Cantor low-order bracket: v1=...=v_(e-1)=0 but v_e!=0 and U(0)!=0",
     "beta=5,s=12,r=5 is completely closed",
-    "beta=5,s=12,r=10 zero-root non-square normalized Cantor e=0 and e=1 are both closed by exact augmented-minor gcd certificates",
-    "beta=5,s=12,r=10 perfect-square overlaps reduce canonically to split degrees e=0,1,2 up to sign",
+    "beta=5,s=12,r=10 zero-root nonsquare normalized Cantor e=0 and e=1 are closed by exact augmented-minor gcd certificates",
+    "for any primitive 2:3 lambda=0 degree-2beta perfect-square remainder with d>=3, the signed-strip normal order obeys d*Delta<r<=((4d-2)/3)*Delta, independent of spectral split degree",
+    "the perfect-square window is empty at (alpha,beta,p,q)=(4,5,8,12) and (5,7,6,9), closing the corresponding degree-ten and degree-fourteen square overlaps",
+    "therefore the full beta=5,s=12,r=10 spectral branch is closed at the cheapest (4,5,8,12) tuple",
     "for scalar R, original-plane polynomial coordinate descent of (N,Q) would force H constant by h*h_N+2N*h_Q=0; the lift half is resolved but polynomial descent remains open",
     "for scalar R, C(N,Q)=C(A,B,H) is an exact degree-four intermediate field, forcing 4|mu",
     "beta=7,s=13,r=7 reduces to Cantor e=2 or e=3",
     "retracted beta9 R3 degree-drop, post-scalar zero rows, immediate endpoint-linear detector, cover-identification shortcuts and coefficient-field-to-plane descent remain permanent negative controls"
   ],
   "first_gap": {
-    "statement": "Close beta=5,s=12,r=10 perfect-square split e=0 first (S=t^5 and S=t^5-tau), then e=1/e=2. In parallel attack SCALAR-DESCENT or SCALAR-DEGREE and the arbitrary-p,q tail-to-digit-defect producer.",
+    "statement": "Close beta=7,s=13,r=7 Cantor e=2, then e=3, using them to seek an all-beta torsion/scalar-bracket obstruction. In parallel attack SCALAR-DESCENT or SCALAR-DEGREE and the arbitrary-p,q tail-to-digit-defect producer.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-perfect-square-split.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-torsion-low-order-bracket.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-perfect-square-valuation-window.md",
       "research/general-pq-carry-20260911/scalar-remainder-lift-pde.md",
       "research/general-pq-carry-20260911/scalar-remainder-quartic-field.md",
       "research/general-pq-carry-20260911/two-ended-digit-defects.md"
     ]
   },
-  "falsifier": "An exact admissible residual/Keller configuration violating a proposed universal step, or a dependency trace showing that the proposed producer assumes the unresolved JC2 hard core. For the perfect-square lane, a genuine solution of a split e=0/1/2 system surviving the full scalar bracket and source characters falsifies an exclusion mechanism.",
+  "falsifier": "An exact admissible residual/Keller configuration violating a proposed universal step, or a dependency trace showing that the proposed producer assumes the unresolved JC2 hard core. For the torsion lane, a genuine beta7 Cantor e=2/e=3 solution surviving the full square and scalar-bracket equations falsifies an exclusion mechanism.",
   "forbidden_inferences": [
     "set any post-scalar canonical D-adic coefficient R_k with k>p to zero",
     "reuse the retracted R3 s-1 degree drop",
     "infer Laurent order from leading D-degree",
     "discard zero-coefficient strata by saturation",
-    "reopen closed beta5,s12,r5 or beta5,s12,r10 normalized Cantor classes without falsifying their exact author proofs/certificates",
+    "reopen closed beta5,s12 branches without falsifying their exact author proofs/certificates",
     "use local marked divisibility alone to kill fixed Magnus modes",
     "identify coefficient, source-root and Keller-sheet covers",
     "infer global square-convolution from endpoint square-convolution without a producer",
     "use smooth Picard rigidity on singular spectral curves without normalization/generalized-Jacobian analysis",
     "promote coefficient-field lower Keller descent to original-plane polynomial descent",
     "treat 4|mu as a contradiction without a separate boundary/normalization theorem excluding it",
+    "generalize an empty perfect-square order window from one tuple to all tuples",
     "promote finite computation to unrestricted JC2"
   ],
   "check": "python3 research/game/run.py fast",
@@ -61,13 +66,14 @@
     "promotion_rule": "Game success never promotes mathematical evidence by itself."
   },
   "frontier_selection": {
-    "cheap_discriminator": "beta5-s12-r10-square-e0-zero",
+    "cheap_discriminator": "beta7-s13-r7-cantor-e2",
     "terminal_leverage": [
       "derive an all-beta torsion/scalar-bracket obstruction from finite spectral classes",
       "replace singular-R casework by a uniform normalization/generalized-Jacobian theorem",
       "prove SCALAR-DESCENT or exclude the forced quartic intermediate field via SCALAR-DEGREE",
       "close primitive lambda!=0 and nonprimitive G=J^e endpoint branches without truncating later positive columns",
-      "prove tail-to-digit-defect divisibility or degree loss for arbitrary admissible p,q"
+      "prove tail-to-digit-defect divisibility or degree loss for arbitrary admissible p,q",
+      "combine the universal perfect-square window with marked-factor and opposite-end data for the remaining six tuples"
     ],
     "selection_rule": "Use the cheapest exact case to discriminate live mechanisms, but prioritize a universal mechanism whenever it deletes a family of future cases."
   },
@@ -87,8 +93,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "a57e5f4af026348974b6d0393f2afb7a0d73ed56"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "7fcaf0075c9f74fc59f83d80480d134f62c74b26"}
+    {"path": "PLAN.md", "last_commit": "49b39930dd6e60aa7d66710b3e571030f32f7ce6"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "b2b264f859c8ea0e9fc8618dac9936e5e7419f67"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
