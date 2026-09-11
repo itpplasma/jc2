@@ -58,21 +58,16 @@ would force A=G^2 and contradict the nonzero scalar Jacobian.
 **Universal digit producer target:** force all two-ended defects to vanish or
 force strict degree loss from the canonical pre-scalar equations.
 
-## Primitive 2:3 split
+## Primitive 2:3 split and square core
 
 For p=2d,q=3d:
 
 1. primitive `lambda!=0`: OPEN; the A^(1/2) mode and later positive columns must
    be retained;
-2. primitive `lambda=0`: globally
-
-       B=(A^(3/2))_+;
-
+2. primitive `lambda=0`: globally `B=(A^(3/2))_+`;
 3. nonprimitive `G=J^e`, e>1: OPEN.
 
-### Lambda=0 square core
-
-Write
+In the lambda=0 branch write
 
     A=H^2+N,
     N^2=H Q+R,
@@ -85,8 +80,6 @@ then exactly
 In the first intermediate band:
 
 - `R in C[t^beta]`;
-- scalar R gives the strict lower coefficient-field Keller pair
-  `[N,Q]=(8/3)J`;
 - non-descent branches satisfy
 
       deg R<=3s-g,
@@ -97,33 +90,52 @@ In the first intermediate band:
 - the beta-step integral ladder supplies beta-1 homogeneous equations per
   source-character block except for one allowed constant congruence.
 
-## Scalar-R terminal interfaces
+## Scalar remainders — CLOSED
 
-### SCALAR-DESCENT
+The former SCALAR-DESCENT / SCALAR-DEGREE split is no longer open.
 
-`scalar-remainder-lift-pde.md` proves that once `(N,Q)` is recognized as a
-polynomial coordinate pair in the original polynomial ring, writing H=h(N,Q)
-gives
+`scalar-remainder-quartic-field.md` gives, for `R=c in C`, the monic quartic
 
-    h h_N+2N h_Q=0,
+    H^4-6 A H^2+8 B H-3 A^2+3c=0.                       (SC-Q)
 
-and every polynomial solution h is constant. Thus the inverse/lift half is
-solved; the missing theorem is **original-plane polynomial descent / coordinate
-recognition of (N,Q)**.
+Because `H in L=C(x,y)` and the coefficients lie in `C[A,B] subset C[x,y]`,
+(SC-Q) makes H integral over the integrally closed source ring `C[x,y]`. Hence
 
-### SCALAR-DEGREE
+    H in C[x,y].
 
-`scalar-remainder-quartic-field.md` proves for R=c in C that
+Then
 
-    H^4-6AH^2+8BH-3A^2+3c=0
+    N=A-H^2,
+    Q=(8/3)(B-H^3-(3/2)HN)
 
-is irreducible over C(A,B), with
+are also original-plane polynomials, and the source-chart bracket relation
+descends to an actual constant-Jacobian plane pair `(N,Q)`.
 
-    C(N,Q)=C(A,B,H),
-    [C(N,Q):C(A,B)]=4.
+The square-core degrees give strict descent
 
-Hence every scalar-R branch forces `4 | mu`. Multiples of four are not yet
-excluded by the retained boundary formulas.
+    deg_y N=s<g<2g=deg_y A,
+    deg_y Q=2s-g<s.
+
+Therefore in the standing minimal-counterexample ordering `(N,Q)` must be a
+polynomial automorphism. Now `H=h(N,Q)` with polynomial h, and
+`scalar-remainder-lift-pde.md` gives
+
+    h h_N+2N h_Q=0.
+
+The only polynomial solutions are constants, contradicting `deg H=g>0`.
+Therefore:
+
+    **every scalar-R branch, including R=0, is impossible in a minimal
+    counterexample.**
+
+File: `scalar-remainder-complete-descent.md`.
+
+The quartic intermediate-field theorem and its consequence `4|mu` remain valid
+independent diagnostics, but they are no longer needed for scalar exclusion.
+
+Hence every surviving lambda=0 intermediate branch has
+
+    **deg R>0.**
 
 ## Spectral / Picard machinery
 
@@ -160,124 +172,96 @@ put Delta=beta-alpha and r=ord_x Nhat in the actual signed-strip chart. Then
 
 Consequences:
 
-- `(4,5,8,12)`: `4<r<=14/3`, empty; all beta=5 degree-ten perfect-square
-  branches are closed;
-- `(5,7,6,9)`: `6<r<=20/3`, empty; all beta=7 degree-fourteen perfect-square
-  branches are closed;
+- `(4,5,8,12)`: empty window, closing all beta=5 degree-ten perfect squares;
+- `(5,7,6,9)`: empty window, closing all beta=7 degree-fourteen perfect squares;
 - the other six tuples reduce to explicit finite endpoint-order sets.
 
 ## Uniform zero-root degree-2beta normalization
 
-`primitive-zero-lambda-zero-root-degree2beta-normalization.md` proves for odd
-beta and
+For odd beta and
 
     R=t^beta(c2 t^beta+c1), c2*c1!=0,
 
-with the frontier condition `deg Q >= (beta+3)/2`, that after removing the
-forced square factor the fixed smooth curve is
+`primitive-zero-lambda-zero-root-degree2beta-normalization.md` removes the
+forced square factor, passes to the smooth curve
 
-    Y^2=t(c2 t^beta+c1).
+    Y^2=t(c2 t^beta+c1),
 
-One Cantor reduction reaches degree at most its genus, Picard rigidity makes the
-reduced class constant, and source symmetry forces only
-
-    normalized e=0 or e=1.
-
-This recovers beta5 r10 and gives the beta7 r14 reduction used below.
+and shows that in the frontier equality cases one Cantor reduction plus Picard
+rigidity/source symmetry leaves only normalized `e=0` or `e=1`.
 
 ## Closed beta5,s=12 branches at (4,5,8,12)
 
-- degree-five squarefree branch: both Cantor e=1,e=2 closed with exact replay;
+- degree-five squarefree branch: Cantor e=1,e=2 closed with exact replay;
 - degree-ten zero-root nonsquare: normalized e=0,e=1 closed by augmented-minor
   gcd certificates;
 - degree-ten perfect-square: closed by PS-WINDOW.
 
-Therefore the **entire beta=5,s=12,r=10 branch is closed** at the cheapest tuple.
+Thus the entire beta5,s=12,r=10 branch is closed at the cheapest tuple.
 
 ## Closed beta7,s=13 branches at (5,7,6,9)
 
-### Degree-seven squarefree branch — CLOSED
+### Degree-seven branch — CLOSED
 
-Finite torsion leaves Cantor e=2,e=3. Both are empty.
-
-- e=2: after safe nonvanishing, invariants
-
-      A=v2^3/v3^2, X=v2^2 v3/c7, Y=u v2 v3^2
-
-  make four homogeneous beta-step rows linear in `(Y,Y*p14,Y^4)`. Their
-  augmented determinant gives F of degrees `(13,15)`. A Cramer identity plus
-  the forbidden t^12 row eliminates `Z=c7*p14` and gives G of degrees `(10,12)`.
-  `gcd_Q[A,X](F,G)=1`.
-- e=3: invariants
-
-      A=v3^4/v4^3, X=v3 v4/c7, Y=u v4^2
-
-  yield two parameter-free augmented determinants of degrees `(4,19)` and
-  `(4,16)`, again with gcd one.
-
-In both cases the invariant image is finite, forcing a nontrivial source
-coefficient to be constant. Exact replay files:
-
-- `check_beta7_s13_r7_e2_certificate.py`;
-- `check_beta7_s13_r7_e3_certificate.py`.
-
-Thus the complete squarefree degree-seven branch is closed.
+Cantor e=2/e=3 are both empty by source-invariant augmented-determinant gcd
+certificates with exact replay. The reusable mechanism is: safe low-order
+nonvanishing, monic high-row solution, forbidden high row plus homogeneous
+beta-step rows linear in a short auxiliary-monomial vector, then two
+parameter-free augmented determinants with gcd one.
 
 ### Degree-fourteen branch — CLOSED
 
-Its three spectral pieces are all empty:
+- squarefree part: smooth spectral obstruction;
+- perfect-square part: PS-WINDOW;
+- zero-root nonsquare `R=t^7(c14 t^7+c7)`: normalized e=0/e=1, both empty by
+  the last two homogeneous beta-step rows. Exact replay:
+  `check_beta7_s13_r14_zero_root.py`.
 
-1. squarefree part: closed by the smooth spectral obstruction;
-2. perfect-square part: closed by PS-WINDOW;
-3. zero-root nonsquare
+Thus the entire beta7,s=13,r14 spectral branch is closed at the second-cheapest
+tuple.
 
-       R=t^7(c14 t^7+c7), c14*c7!=0
+## Beta5,s=13,r=15 singular normalization
 
-   reduces by the uniform normalization theorem to e=0/e=1 and both are empty
-   by `primitive-zero-lambda-beta7-s13-r14-zero-root.md`.
+The squarefree degree-fifteen branch is already closed. For singular
 
-For normalized e=0, the last two homogeneous beta-step equations reduce to
+    R=P(T),  T=t^5,  deg P=3,
 
-    X^4+32CZ-120XZ=0,
-    7X^6+240X^3Z+96CX^2Z+96Z^2=0,
+`primitive-zero-lambda-beta5-s13-r15-singular-normalization.md` proves a finite
+normalization classification.
 
-whose Z-resultant is
+If `D=t^5-a` is a repeated nonzero spectral factor, then `D` cannot divide U:
+otherwise it divides Q,N and R_t, so both terms in the scalar bracket are
+divisible by D. Likewise a zero spectral factor cannot divide U by the usual
+`t=0` scalar-bracket evaluation. Hence the maximal polynomial square factor S
+is invertible modulo U.
 
-    32X^6(128C^2-1560CX+4053X^2).
+After writing
 
-For normalized e=1, the c=0 stratum is first excluded exactly; on c!=0 the last
-two equations reduce to
+    R=S(t)^2 f(t)
 
-    28A^2X-64A^2+20AX-X=0,
-    8A^3X-420A^2X+384A^2+30AX-7X=0,
+and transporting the spectral congruence by `S^-1 mod U`, the squarefree odd
+part is only
 
-with X-resultant
+    f=t                       (genus 0),
+    f=t^5-a, a!=0             (genus 2).
 
-    64A^2(2A-1)(4A^2-124A+13).
+Therefore every singular r15 branch reduces to exactly four normalized divisor
+classes:
 
-Each finite invariant image contradicts a nontrivial mu_7 source character.
-Exact replay: `check_beta7_s13_r14_zero_root.py`.
+1. genus-zero trivial class e=0;
+2. genus-two e=0;
+3. genus-two e=1;
+4. genus-two e=2.
 
-Therefore the **entire beta=7,s=13,r=14 spectral branch is closed** at the
-second-cheapest tuple.
-
-### Mechanism extracted
-
-The beta7 work reveals two reusable producers:
-
-- finite torsion: forbidden high row + four homogeneous beta-step rows become
-  linear in a short auxiliary-monomial vector; augmented determinants remove
-  rank/constant parameters without saturation;
-- zero-root degree-2beta: normalize first, then the late beta-step rows may by
-  themselves force a finite source-invariant image.
+There is no arbitrary singular cubic divisor-class family left. These four
+classes are the next local discriminator.
 
 ## Current first unresolved dependencies
 
 ### Cheap-discriminator lane
 
-The beta7 s13 r7/r14 priorities are retired. The next exact cases are:
-
-1. **beta=5,s=13,r=15 singular branches**;
+1. **beta=5,s=13,r=15 normalized singular classes**: genus-zero e=0 and
+   genus-two e=0,e=1,e=2;
 2. beta=5,s=13,r=5 finite torsion classes;
 3. beta=5,s=13,r=10.
 
@@ -285,16 +269,13 @@ Closed beta5,s12 and beta7,s13 r7/r14 cases are regression controls only.
 
 ### Terminal-leverage lane
 
-Run in parallel with cheap closure:
-
 A. prove a uniform all-beta finite-torsion augmented-determinant theorem;
-B. prove a uniform singular normalization/generalized-Jacobian theorem beyond
-   the degree-2beta zero-root case;
-C. close scalar-R via SCALAR-DESCENT or SCALAR-DEGREE;
-D. close primitive lambda!=0 and nonprimitive perfect-power endpoints;
-E. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss; the W4
+B. extend singular normalization/generalized-Jacobian control beyond the
+   classified degree-2beta/cubic cases;
+C. close primitive lambda!=0 and nonprimitive perfect-power endpoints;
+D. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss; the W4
    deep-tail dual-prime oracle is computational support only, not evidence;
-F. combine PS-WINDOW with marked-factor/opposite-end data for the finite order
+E. combine PS-WINDOW with marked-factor/opposite-end data for the finite order
    sets at the other six tuples.
 
 ## Game and integration rules
