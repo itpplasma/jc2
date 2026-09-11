@@ -24,12 +24,15 @@
     "the beta5,s14 balances a=3,6,9,12 are forced onto q^3=36*G*r^2 and n=q^2/(6r), hence form one saturated next-jet problem",
     "at a nonprimitive G=J^e endpoint, valid target normalizations leave exactly 3e-3 positive fractional columns; beta5 e=2 retains indices 10,6,2",
     "on the fixed resolved normalization an infinity contact obeys k_Z+(D-3)a_Z-b_Z=N_j-2; the equality survives blowups and even regularity leaves N_j=2",
+    "the square resultant extends to all higher bands: at a balance x^(rho*g)Res(Hhat,V)=Res(Hhat,U)^2 with zero-resultant strata retained",
+    "the beta5,s14 balance a=3 is empty by its first square-equation jet, which forces q|r against degrees 8>2",
+    "at beta5,s14 a=6 the next weighted bracket forces rad(T)|r, so the degree-six cubic core has at most two distinct roots",
     "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
     "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
   ],
   "first_gap": {
-    "statement": "Use a next jet or genuine opposite-end/global transport to attack the universally saturated cube-defect family; continue the constant-tail case from rho>4delta/3 and treat the narrow normal-order resonance. Do not reapply the leading balance/one-end marked factor or resume unbounded coefficient-row recursion.",
+    "statement": "Continue beta5 a=6 from rad(T)|r through its marked/depressed two-root configurations, and attack saturated a=9,12 by their first discriminating square/bracket jet; continue the constant-tail and narrow resonance. Do not reapply the leading balance or resume unbounded coefficient-row recursion.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
@@ -69,7 +72,7 @@
   "frontier_selection": {
     "cheap_discriminator": "beta5-s14-higher-band",
     "terminal_leverage": [
-      "couple the saturated cube-defect family to a next jet or genuine opposite-end/global transport",
+      "close beta5 a=6 marked/depressed two-root configurations and derive the first discriminating jets for a=9,12",
       "prove a uniform theorem for the narrow balance resonance 4delta/3<=rho<=3delta/2",
       "continue the constant-tail resonance from rho>4delta/3 to its first nonconstant next jet",
       "apply the universal endpoint trichotomy before any beta7 s>=15 coefficient expansion",
@@ -95,8 +98,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "60b72419c984909b403617bded2c8b355c83d1e1"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "60b72419c984909b403617bded2c8b355c83d1e1"}
+    {"path": "PLAN.md", "last_commit": "eab666577f2b71f063409ccdbff1f8ba43198a7c"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "eab666577f2b71f063409ccdbff1f8ba43198a7c"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
