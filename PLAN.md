@@ -70,9 +70,10 @@ candidate mechanisms; it is never mathematical evidence by itself.
 
 For `p=2d,q=3d`:
 
-1. primitive `lambda!=0`: OPEN; retain the delayed `A^(1/2)` mode and all later
-   nonlinear positive columns;
-2. primitive `lambda=0`: globally `B=(A^(3/2))_+`;
+1. primitive `lambda!=0`: CLOSED AS A SEPARATE BRANCH by the constant target
+   translation `A'=A+2lambda/3`, which sends `lambda` to zero while retaining
+   every later column and preserving all residual hypotheses;
+2. primitive `lambda=0`: globally `B=(A^(3/2))_+` after the endpoint gap;
 3. nonprimitive `G=J^e`, `e>1`: OPEN.
 
 In the primitive lambda=0 branch write
@@ -319,8 +320,8 @@ higher-band theorem.
    `a=15` and the now-concentrated `rho>=6` resonance/constant-tail frontier;
 2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
    variable-tail confinement before any further coefficient recursion;
-3. primitive `lambda!=0` and nonprimitive perfect-power endpoint branches at
-   the cheapest tuple.
+3. nonprimitive perfect-power endpoint branches at the cheapest tuple; the
+   primitive `lambda!=0` split is removable by target translation.
 
 ### Terminal leverage
 
@@ -330,7 +331,8 @@ B. continue the sole constant-tail resonance `a=4delta` from the proved bound
    `rho>4delta/3` to its first nonconstant next jet;
 C. analyze the narrow normal-order resonance
    `4delta/3<=rho<=3delta/2` uniformly;
-D. close primitive `lambda!=0` and nonprimitive perfect-power endpoints;
+D. close nonprimitive perfect-power endpoints; primitive `lambda!=0` has been
+   reduced to `lambda=0` by target translation;
 E. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss;
 F. extend plane/integral descent mechanisms to higher bands without reviving
    the falsified row-recursion hypothesis.

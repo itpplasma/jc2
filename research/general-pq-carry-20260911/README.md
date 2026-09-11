@@ -45,6 +45,9 @@ Read in this order:
 14. `primitive-zero-lambda-constant-tail-resonance.md` — universal strict
     normal-order bound for the exceptional constant tail and the beta7,s14
     constant-term repair.
+15. `primitive-lambda-target-translation.md` — constant target translation
+    removes the primitive `A^(1/2)` Magnus coefficient while retaining all
+    later columns and transporting the four inverse identities.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

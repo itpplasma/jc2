@@ -112,6 +112,12 @@ nodes:
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-square-reduction.md, research/general-pq-carry-20260911/primitive-zero-lambda-intermediate-band.md, research/general-pq-carry-20260911/primitive-zero-lambda-remainder-degree-collapse.md, research/general-pq-carry-20260911/primitive-zero-lambda-resultant-square.md]
     depends_on: [direct-full-d-adic-state]
     result: primitive 2:3 lambda=0 branch satisfies N^2=HQ+R and [N,Q]-2[H,R]=(8/3)J; scalar R is closed and every survivor has deg R>0
+  - id: direct-primitive-lambda-translation
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-lambda-target-translation.md, research/general-pq-carry-20260911/check_primitive_lambda_translation.py]
+    depends_on: [direct-full-d-adic-state]
+    result: for p=2d,q=3d the target translation A'=A+2lambda/3 changes a_d to zero; lower columns cannot contribute upward and all residual hypotheses and inverse identities transport
+    boundary: reduces primitive lambda-nonzero to lambda-zero but does not close the remaining lambda-zero higher bands
   - id: direct-nonconstant-remainder-window
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-nonconstant-remainder-valuation-window.md
@@ -242,6 +248,6 @@ nodes:
   - id: direct-terminal-leverage
     status: OPEN
     depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-constant-tail-resonance, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
-    missing: next-jet or opposite-end closure of the saturated cube-defect family; narrow endpoint resonance closure; constant-tail next-jet theorem; beta7 s>=15 higher-band closure; primitive lambda-nonzero; nonprimitive perfect-power; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
+    missing: next-jet or opposite-end closure of the saturated cube-defect family; narrow endpoint resonance closure; constant-tail next-jet theorem; beta7 s>=15 higher-band closure; nonprimitive perfect-power; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
     rule: prioritize universal family theorems; finite cases are discriminators only
     result_if_closed: eliminate residual counterexample mechanisms while preserving unrestricted quantifiers and feed terminal inversion suffix
