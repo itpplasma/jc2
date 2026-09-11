@@ -19,6 +19,8 @@ OBSERVATIONS = {
     "linear-spectral-torsion": {"continuous_spectral_parameter_remaining": False, "reduced_classes": "0,+/-T,...,+/-((beta-1)/2)T for odd beta", "beta5_low_r_classes": [1, 2], "beta7_low_r_classes": [2, 3]},
     "beta5-r10-singular-normalization": {"zero_root_normalized_genus": 2, "cantor_degrees": [0, 1], "perfect_square_overlaps_separate": True},
     "beta5-s12-r5-e1-v2zero": {"v1_nonzero": True, "v2_zero_stratum_empty": True, "surviving_requires_v1_v2_nonzero": True},
+    "torsion-low-order-bracket": {"v1_through_v_e_minus_1_zero": True, "v_e_nonzero": True, "U0_nonzero": True, "all_beta": True},
+    "beta5-s12-r5-e2-closed": {"branch_empty": True, "full_resultant_X_degree": 210, "full_resultant_P_degree": 7, "coefficient_gcd_one": True},
 }
 
 
