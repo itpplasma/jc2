@@ -16,7 +16,7 @@ nodes:
     status: QUOTED-AND-CHECKED
     files: [docs/zero-correction-cyclic-germs.md, docs/simple-ramification-and-replicated-budget.md]
     inputs: [Orevkov-unrestricted-endpoint-chain, normal-base-finite-analytic-cover-extension, analytic-Mumford-criterion, plane-branch-Milnor-fibration]
-    boundary: precise source interfaces, not independent reproving of the imported theorems
+    boundary: precise source interfaces, not independent reproving of imported theorems
   - id: local-classification
     status: PROVED-HERE
     files: [docs/zero-correction-cyclic-germs.md, docs/simple-ramification-and-replicated-budget.md, docs/ramification-controls-normalization-singularities.md]
@@ -27,7 +27,7 @@ nodes:
     files: [docs/uniform-small-support-monodromy.md, docs/projective-and-holomorph-exclusion.md]
     depends_on: [boundary]
     inputs: [Palka-contractible-plane-curve-classification]
-    result: pointwise formula; NT; IB; generic inertia of support at most half; scoped natural-action exclusions
+    result: pointwise formula; NT; IB; generic inertia support at most half; scoped natural-action exclusions
   - id: unramified
     status: PROVED-HERE-preexisting
     file: docs/unramified-boundary-refinement.md
@@ -59,13 +59,13 @@ nodes:
     file: docs/generic-fiber-mordell-weil.md
     depends_on: [suffix, boundary]
     inputs: [Tsen-C1, Lefschetz-duality, Hurwitz-over-field, Shioda-rational-elliptic-rank, Xiao-slope-inequality, Suzuki-fiber-inequality]
-    result: rank Pic^0 of the generic fiber of P over C(r) equals N + n_inf - nu_P - 1; genus-zero equality and Razar-type corollary; caps 8 and 4g+4; pointwise correction bound; companion is an etale replica
+    result: rank Pic^0 of generic fiber of P equals N+n_inf-nu_P-1; genus-zero equality and Razar-type corollary; caps 8 and 4g+4; companion is an etale replica
     warning: sign constraint only; no N-free bound on genus or reducible fibers
   - id: global-producer
     status: OPEN
     route: boundary
     depends_on: [local-classification, replicated-budget, boundary, conductor-companion, same-normalization-infinity, generic-fiber]
-    missing: additional simultaneous constraint on the fixed resolved map and retained companions excluding nonempty boundary; canonical degree alone balances exactly
+    missing: simultaneous constraint on the fixed resolved map and retained companions excluding nonempty boundary; canonical degree alone balances exactly
     must_feed: terminal-consumer
   - id: cubic-residue
     status: AUTHOR-PROOF-review-pending
@@ -76,151 +76,160 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     file: docs/conductor-companion-intersection.md
     depends_on: [local-classification, boundary]
-    result: retained-companion scheme on each boundary line is cut out by h=H(psi)/psi-prime with length f(deg H-1)+1; rational quotient corrections are separate
-    boundary: full target conductor includes cross-component intersections; Hamiltonian action on the finite algebra is zero; no Weyl action or affine intersection pairing follows
+    result: retained-companion scheme on each boundary line is cut out by h=H(psi)/psi-prime with length f(deg H-1)+1; rational quotient corrections separate
+    boundary: full target conductor includes cross-component intersections; Hamiltonian action on finite algebra is zero; no Weyl action or affine intersection pairing follows
     evidence_gap: research/check_conductor_companions.py is cited but absent at d6e9cc01bddc3afba2d7fe79141f37140ecddc82
   - id: same-normalization-infinity
     status: AUTHOR-PROOF-review-pending
     file: docs/same-normalization-infinity-balance.md
     depends_on: [conductor-companion]
     result: same resolved field extension gives residue infinity order N-2 and boundary vector-field order 2-N
-    boundary: resolved map is proper generically finite; include every exceptional divisor; no extra inequality or infinity regularity is proved
+    boundary: include every exceptional divisor; no extra inequality or infinity regularity proved
   - id: nonlinear-control-fibers
     status: AUTHOR-PROOF-review-pending
     file: docs/nonlinear-triangular-target-fibers.md
-    result: all fibers b-a*theta(c)=d of the fixed three-variable control fail to be A2; arbitrary coordinate changes remain outside scope
+    result: all fibers b-a*theta(c)=d of fixed three-variable control fail to be A2; arbitrary coordinate changes outside scope
   - id: doubled-hessian-boundary
     status: AUTHOR-PROOF-review-pending
     file: docs/hc4-dc2-frontier-transfer.md
     result: doubled plane maps have Hessian span at most seven, attained by an automorphism; maximal apolar ideal (c,d)^2 has height two
-    boundary: H6 and the height-three rank-seven embedding-dimension bound do not close this branch
+    boundary: H6 and height-three rank-seven embedding-dimension bound do not close this branch
 
   # Direct residual / approximate-root route.
   - id: direct-full-d-adic-state
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/full-d-adic-block-calculus.md, research/general-pq-carry-20260911/canonical-d-adic-tail-normal-form.md]
-    result: full approximate-root remainder is p-1 digit polynomials of degree below beta; prescribed scalar boundary is R_1=...=R_(p-1)=0 and R_p=sigma*t+rho with rho in C; later tails are retained
+    result: full approximate-root remainder is p-1 digit polynomials below beta; scalar boundary is R_1=...=R_(p-1)=0 and R_p=sigma*t+rho with rho in C; later tails retained
     warning: finite D-adic state does not itself force global descent or defect vanishing
   - id: direct-two-ended-digit-defects
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/two-ended-digit-defects.md
     depends_on: [direct-full-d-adic-state]
-    result: proper-power endpoints compress to d-1 gcd-root digits; explicit two-ended defects lose support at both ends; global square-defect vanishing would contradict nonzero J in the 2:3 branch
+    result: proper-power endpoints compress to d-1 gcd-root digits; explicit two-ended defects lose support at both ends; global square-defect vanishing contradicts nonzero J in 2:3 branch
     missing: universal producer forcing global defect vanishing or strict degree loss
   - id: direct-lambda-zero-square-core
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-square-reduction.md, research/general-pq-carry-20260911/primitive-zero-lambda-intermediate-band.md, research/general-pq-carry-20260911/primitive-zero-lambda-remainder-degree-collapse.md, research/general-pq-carry-20260911/primitive-zero-lambda-resultant-square.md]
     depends_on: [direct-full-d-adic-state]
-    result: primitive 2:3 lambda=0 branch satisfies N^2=HQ+R and [N,Q]-2[H,R]=(8/3)J with R in C[t^beta] in the first intermediate band, degree collapse, beta-step integrals and square-resultant parity
-    boundary: scalar R is now closed by direct-scalar-complete-descent; every survivor has deg R>0
+    result: primitive 2:3 lambda=0 branch satisfies N^2=HQ+R and [N,Q]-2[H,R]=(8/3)J; scalar R is closed and every survivor has deg R>0
   - id: direct-nonconstant-remainder-window
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-nonconstant-remainder-valuation-window.md
     depends_on: [direct-lambda-zero-square-core]
-    result: for any nonconstant first-intermediate remainder deg R=beta*k, the actual signed-strip normal order obeys d*Delta<rho<=((4d-k)/3)*Delta, without squarefreeness or spectral factorization
-    boundary: the statement is restricted to the first intermediate band and remains an author proof
+    result: nonconstant first-intermediate remainder has d*Delta<rho<=((4d-k)/3)*Delta without squarefreeness or spectral factorization
+    boundary: restricted to first intermediate band
   - id: direct-remainder-endpoint-quantization
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-remainder-endpoint-quantization.md
     depends_on: [direct-nonconstant-remainder-window]
-    result: strict-window orders are quantized by the leading square equation, while boundary equality gives the explicit endpoint bracket equation and multiplicity constraints
-    boundary: finite arithmetic replay is in research/general-pq-carry-20260911/check_endpoint_quantization.py; it does not verify the geometric hypotheses
+    result: strict-window orders quantized; boundary equality has explicit leading differential equation and multiplicity constraints
+    boundary: arithmetic replay does not verify geometric hypotheses
   - id: direct-first-intermediate-band-closure
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-first-intermediate-band-closure.md
     depends_on: [direct-nonconstant-remainder-window, direct-remainder-endpoint-quantization, direct-scalar-complete-descent]
-    result: the entire primitive lambda=0 band g/2<s<2g/3 is empty for arbitrary admissible d, alpha and beta
-    boundary: higher bands, primitive lambda-nonzero, nonprimitive endpoints and the arbitrary-p,q producer remain open
+    result: entire primitive lambda=0 band g/2<s<2g/3 is empty for arbitrary admissible d,alpha,beta
+    boundary: higher bands and other endpoint mechanisms remain open
   - id: direct-higher-band-variable-tail
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-variable-tail.md
     depends_on: [direct-lambda-zero-square-core, direct-first-intermediate-band-closure]
-    result: in every higher lambda=0 band R=P(t^beta)+R_var with deg R_var<=3s-2g, and if deg R exceeds that tail then H has the stated low-degree variable tail
-    boundary: this confines variation but does not force R_var=0 or close any higher band
+    result: higher bands have R=P(t^beta)+R_var with deg R_var<=3s-2g; if top R degree exceeds tail, H has corresponding low variable tail
+    boundary: confinement only, not closure
   - id: direct-higher-band-top-two-integrals
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-top-two-integrals.md
     depends_on: [direct-higher-band-variable-tail]
-    result: for h=3s-2g>=0, depressedness integrates the j=0,1 scalar-bracket rows; source character forces K_j=0 unless beta divides (3s-j); beta5,s14 forces r2,r1 and beta7,s15 forces r3,r2
-    boundary: the j=2 row has a Wronskian term; beta5,s14 and beta7,s15 remain open
+    result: j=0,1 rows integrate; beta5,s14 forces r2,r1 and beta7,s15 forces r3,r2
+    boundary: j=2 contains a genuine Wronskian; commit 250cb5a freezes that continuing the row recursion is not a universal closure mechanism
+  - id: direct-universal-endpoint-order-trichotomy
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-universal-endpoint-order-trichotomy.md, research/general-pq-carry-20260911/check_universal_endpoint_order_trichotomy.py]
+    depends_on: [direct-higher-band-variable-tail]
+    result: with delta=d*Delta, every sub-scalar endpoint is either a balance a=3rho or the single constant-tail resonance a=4delta; every delayed a>=5delta requires 3rho=5delta and hence 3|delta
+    consequences: delayed branches are absent at (1,8,8,12), (2,7,8,12), (4,5,8,12); current beta5,s14 delayed a>=20 branch is completely deleted
+    boundary: balance equation, constant-tail next jet and narrow scalar resonance remain open
+  - id: direct-balance-cube-defect
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-balance-cube-defect.md
+    depends_on: [direct-universal-endpoint-order-trichotomy]
+    result: outside 4delta/3<=rho<=3delta/2, every root of G away from r has multiplicity A=3B; globally G=T^3D with D|r^2 and deg D<=2deg r
+    consequences: beta5,s14 balance orders rho=1..5 are nonresonant; for a=3,6,9,12 one has G=T^3D2 with deg T=6, deg D2=2 and D2|r^2; rho=6 is the sole resonance endpoint
+    boundary: bounded cube defect D, the resonance interval and constant-tail next jet are not yet excluded
   - id: direct-beta5-s14-endpoint-orders
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s14-endpoint-orders.md
-    depends_on: [direct-higher-band-variable-tail, direct-higher-band-top-two-integrals]
-    result: below scalar order, primitive beta5,s14 endpoint orders reduce to the six balances a=3rho with a in {3,6,9,12,15,18}, or the exceptional a=16 constant leading tail; delayed a>=20 remains open
-    boundary: the six boundary equations, the a=16 next jet and all delayed orders are not closed; exact replay does not verify geometric hypotheses
+    depends_on: [direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy]
+    result: beta5 specialization has balances a in {3,6,9,12,15,18}, exceptional a=16 constant tail; universal trichotomy now deletes all delayed a>=20
+    boundary: nonresonant balances are reduced further by direct-balance-cube-defect; a=16 and resonance a=18 remain open
   - id: direct-beta7-s14-plane-descent
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-plane-descent.md
     depends_on: [direct-higher-band-variable-tail, direct-scalar-complete-descent]
-    result: at (alpha,beta,p,q)=(5,7,6,9), s=14, the fixed positive remainder terms and negative Laurent coefficient powers are excluded, giving H,N,Q in C[x,y] and R=r(x) in x*C[x]
-    boundary: the remaining one-variable-determinant symmetric polynomial system is not closed and is not asserted to be a Keller pair
+    result: at (5,7,6,9),s=14 fixed positive remainder terms and negative Laurent powers excluded; H,N,Q descend to plane polynomials and R=r(x)
+    boundary: author proof; see closure node
   - id: direct-beta7-s14-closure
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-closure.md
     depends_on: [direct-beta7-s14-plane-descent]
-    result: the complete primitive lambda=0 s=14 branch at (alpha,beta,p,q)=(5,7,6,9) is empty by odd resultant parity, Mason-Stothers and an endpoint UFD factorization
-    boundary: beta7 s>=15, beta5 s=14, primitive lambda-nonzero, nonprimitive endpoints and arbitrary-p,q digit defects remain open
+    result: complete primitive lambda=0 s=14 branch at (5,7,6,9) claimed empty by odd resultant parity, Mason-Stothers and endpoint UFD factorization
+    boundary: independent review pending; beta7 s>=15 remains open
   - id: direct-spectral-picard
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-spectral-residue-obstruction.md, research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md]
     depends_on: [direct-lambda-zero-square-core]
-    result: squarefree genus-bounded nonzero residue branches are impossible; linear spectral remainders reduce to a finite cyclic beta-torsion subgroup with no continuous spectral parameter
-    warning: singular curves require normalization or generalized-Jacobian analysis
+    result: squarefree genus-bounded nonzero residue branches impossible; linear spectral remainders reduce to finite cyclic beta-torsion subgroup
+    warning: singular curves require normalization/generalized-Jacobian analysis
   - id: direct-beta5-r10-normalized-closure
     status: AUTHOR-PROOF-review-pending
-    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-r10-singular-normalization.md, research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s12-r10-e0.md, research/general-pq-carry-20260911/check_beta5_s12_r10_e0_certificate.py, research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s12-r10-e1.md, research/general-pq-carry-20260911/check_beta5_s12_r10_e1_certificate.py]
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-r10-singular-normalization.md, research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s12-r10-e0.md, research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s12-r10-e1.md]
     depends_on: [direct-spectral-picard]
-    result: beta5,s12,r10 zero-root nonsquare normalized e=0/e=1 are empty by exact characteristic-zero augmented-minor gcd certificates
+    result: beta5,s12,r10 zero-root nonsquare normalized e=0/e=1 empty by exact augmented-minor gcd certificates
   - id: direct-perfect-square-window
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-perfect-square-valuation-window.md
     depends_on: [direct-lambda-zero-square-core]
-    result: for any primitive 2:3 lambda=0 branch with d>=3 and R=gamma^2(t^beta-tau)^2, the signed-strip first normal order obeys d*Delta < r <= ((4d-2)/3)*Delta
-    consequences: all degree-ten perfect-square branches at (4,5,8,12) are empty; all degree-fourteen perfect-square branches at (5,7,6,9) are empty; the other six tuples reduce to explicit finite endpoint-order sets
-    missing: combine marked-factor/opposite-end data to delete the finite order sets at the other tuples
+    result: primitive perfect-square remainders have d*Delta<r<=((4d-2)/3)*Delta; two cheapest tuples have empty windows; other six reduce to finite endpoint-order sets
+    missing: combine marked-factor/opposite-end data at remaining tuples
   - id: direct-beta7-r7-torsion-closure
     status: AUTHOR-PROOF-review-pending
-    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s13-r7-e2.md, research/general-pq-carry-20260911/check_beta7_s13_r7_e2_certificate.py, research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s13-r7-e3.md, research/general-pq-carry-20260911/check_beta7_s13_r7_e3_certificate.py]
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s13-r7-e2.md, research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s13-r7-e3.md]
     depends_on: [direct-spectral-picard]
-    result: both beta7,s13,r7 torsion classes e=2 and e=3 are empty by parameter-free source-invariant augmented-determinant gcd certificates; the complete squarefree degree-seven branch is closed
-    mechanism: low-order torsion bracket plus forbidden high row and homogeneous beta-step rows linearize in auxiliary monomials and yield parameter-free augmented determinants with gcd one
+    result: beta7,s13,r7 e=2,e=3 empty by parameter-free augmented-determinant gcd certificates
   - id: direct-zero-root-degree2beta-normalization
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-zero-root-degree2beta-normalization.md
     depends_on: [direct-spectral-picard]
-    result: for odd beta zero-root degree-2beta singular branches at the frontier equality, remove the forced square factor, pass to a smooth hyperelliptic normalization and reduce by Picard/source symmetry to normalized e=0 or e=1
-    applications: beta5,s12,r10 and beta7,s13,r14
+    result: odd-beta zero-root degree-2beta branches normalize and reduce to e=0/e=1 in frontier equality cases
   - id: direct-beta7-r14-zero-root-closure
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s13-r14-zero-root.md, research/general-pq-carry-20260911/check_beta7_s13_r14_zero_root.py]
     depends_on: [direct-zero-root-degree2beta-normalization, direct-perfect-square-window, direct-spectral-picard]
-    result: normalized beta7,s13,r14 zero-root e=0/e=1 are both empty from the late j=5,j=6 beta-step equations; together with squarefree and perfect-square exclusions the full r14 branch is closed at (5,7,6,9)
+    result: beta7,s13,r14 normalized e=0/e=1 empty; full r14 branch closed at (5,7,6,9)
   - id: direct-beta5-r15-singular-normalization
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s13-r15-singular-normalization.md
     depends_on: [direct-spectral-picard]
-    result: every singular cubic R=P(t^5) has repeated square factors invertible modulo U; after maximal square removal the normalized curve is either Y^2=t (genus0) or Y^2=t^5-a (genus2), leaving exactly four reduced classes: genus0 e=0 and genus2 e=0,e=1,e=2
-    missing: pull the four normalized classes back through S*V0 == V mod U and close them with degree-collapse/scalar-bracket equations
+    result: singular cubic R=P(t^5) reduces after maximal square removal to genus0 e=0 or genus2 e=0,e=1,e=2
+    note: regression packet after universal first-intermediate closure
   - id: direct-scalar-lift-pde
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/scalar-remainder-lift-pde.md
     depends_on: [direct-lambda-zero-square-core]
-    result: once a scalar-R lower pair is original-plane polynomial coordinates, H=h(N,Q) obeys h*h_N+2N*h_Q=0 and hence is constant
+    result: once lower pair is original-plane coordinates, H=h(N,Q) obeys h*h_N+2N*h_Q=0 and is constant
   - id: direct-scalar-quartic-field
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/scalar-remainder-quartic-field.md
     depends_on: [direct-lambda-zero-square-core]
-    result: every scalar-R branch has C(N,Q)=C(A,B,H) with irreducible quartic H^4-6AH^2+8BH-3A^2+3c and exact degree [C(N,Q):C(A,B)]=4
+    result: scalar-R lower-pair field is exact quartic intermediate extension
   - id: direct-scalar-complete-descent
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/scalar-remainder-complete-descent.md
     depends_on: [direct-scalar-lift-pde, direct-scalar-quartic-field]
-    result: quartic integrality plus normality of C[x,y] forces H,N,Q into the original polynomial ring; strict y-degree descent makes (N,Q) an automorphism in the standing minimal-counterexample argument; the PDE then forces H constant, excluding every scalar-R branch including R=0
+    result: quartic integrality forces original-plane polynomial descent; strict degree descent plus PDE excludes every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-nonconstant-remainder-window, direct-remainder-endpoint-quantization, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-beta5-s14-endpoint-orders, direct-beta7-s14-plane-descent, direct-beta7-s14-closure, direct-spectral-picard, direct-beta5-r10-normalized-closure, direct-perfect-square-window, direct-beta7-r7-torsion-closure, direct-beta7-r14-zero-root-closure, direct-scalar-complete-descent]
-    missing: beta5 s14 higher-band closure; beta7 s>=15 higher-band closure; all-beta finite-torsion obstruction; broader singular/generalized-Jacobian closure; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets
-    rule: cheap finite cases are discriminators for universal producers, not substitutes for them
-    missing_current: beta5 s14 higher-band closure; beta7 s>=15 higher-band closure; all-beta finite-torsion obstruction; broader singular/generalized-Jacobian closure; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets
-    result_if_closed: eliminate the residual counterexample mechanisms while preserving unrestricted quantifiers and feed the standard terminal inversion suffix
+    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
+    missing: bounded cube-defect closure; narrow endpoint resonance closure; constant-tail next-jet theorem; beta7 s>=15 higher-band closure; primitive lambda-nonzero; nonprimitive perfect-power; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
+    rule: prioritize universal family theorems; finite cases are discriminators only
+    result_if_closed: eliminate residual counterexample mechanisms while preserving unrestricted quantifiers and feed terminal inversion suffix
