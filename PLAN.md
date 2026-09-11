@@ -213,43 +213,103 @@ certificates:
     e=0 minor degrees (20,13), (21,14), gcd 1;
     e=1 minor degrees (20,5),  (21,5),  gcd 1.
 
-Files: `primitive-zero-lambda-beta5-s12-r10-e0.md`,
-`primitive-zero-lambda-beta5-s12-r10-e1.md` and their exact checkers.
+### Degree-ten perfect-square branch — CLOSED at (4,5,8,12)
+
+The universal perfect-square valuation theorem below has an empty integer window
+for the cheapest tuple, so every degree-ten perfect-square overlap is empty.
+Thus the **entire beta=5,s=12,r=10 branch is closed** at `(4,5,8,12)`.
 
 ## Perfect-square spectral branches: universal valuation obstruction
 
-`primitive-zero-lambda-perfect-square-split.md` first factors a beta=5 degree-ten
-square remainder into canonical plus/minus factors. The stronger
-`primitive-zero-lambda-perfect-square-valuation-window.md` removes the need for
-split-degree casework.
-
-For every primitive 2:3 lambda=0 branch with d>=3 and
+`primitive-zero-lambda-perfect-square-valuation-window.md` proves that for every
+primitive 2:3 lambda=0 branch with d>=3 and
 
     R=gamma^2 (t^beta-tau)^2,
 
-put `Delta=beta-alpha` and let `r=ord_x Nhat` be the first normal-defect order
-in the actual signed-strip square decomposition. Then
+putting `Delta=beta-alpha` and `r=ord_x Nhat` gives
 
     **d Delta < r <= ((4d-2)/3) Delta.**                 (PS-WINDOW)
 
-The lower bound comes from the leading N,Q log-bracket plus
-`n^2=G q0`; the upper bound comes from the H,R log-bracket and primitivity of
-G. No spectral split degree is used.
+The theorem is independent of spectral split degree.
 
-Consequences for the two cheapest genuine tuples:
+Consequences:
 
-- `(alpha,beta,p,q)=(4,5,8,12)`: `4<r<=14/3`, no integer. Therefore **all
-  beta=5,s=12,r=10 perfect-square overlaps are empty**, for every split e.
-- `(5,7,6,9)`: `6<r<=20/3`, no integer. Therefore the **beta=7 degree-14
-  perfect-square overlap is empty** at the next tuple.
+- `(alpha,beta,p,q)=(4,5,8,12)`: `4<r<=14/3`, empty;
+- `(5,7,6,9)`: `6<r<=20/3`, empty, so the beta=7 degree-fourteen
+  perfect-square overlap is also closed at the next tuple;
+- the other six recorded tuples reduce to the finite endpoint-order sets listed
+  in the theorem.
 
-For the other six recorded tuples PS-WINDOW leaves only the finite order sets
-listed in the theorem. The earlier e=0-specific valuation note is retained as a
-special-case derivation but is superseded for frontier allocation by the
-universal theorem.
+## Complete beta=7,s=13,r=7 torsion closure
 
-Thus, for the cheapest `(4,5,8,12)` tuple, the entire beta=5,s=12,r=10 branch
-(squarefree, zero-root nonsquare, and perfect-square singular parts) is closed.
+For
+
+    beta=7,d=3,g=21,s=13,
+    R=c7 t^7+c0,
+    c7*c0!=0,
+
+the finite spectral theorem leaves only Cantor e=2 and e=3. Both are now empty.
+
+### Cantor e=2 — CLOSED
+
+`primitive-zero-lambda-beta7-s13-r7-e2.md` first retains the possible `v3=0`
+stratum. The forbidden `[t^12]H=0` row then gives
+
+    -20480*c7^6*v2^6=0
+
+on that stratum, excluding it because the universal low-order theorem already
+has `v2!=0`. With v2*v3!=0, use invariants
+
+    A=v2^3/v3^2,
+    X=v2^2 v3/c7,
+    Y=u v2 v3^2.
+
+Four homogeneous beta-step rows are linear in `(Y,Y*p14,Y^4)`. Their augmented
+determinant gives a parameter-free polynomial F of degrees `(13,15)`. A Cramer
+identity and the forbidden t^12 row are both linear in `Z=c7*p14`; eliminating
+Z gives G of degrees `(10,12)`. Exact characteristic-zero gcd:
+
+    gcd_Q[A,X](F,G)=1.
+
+Thus A,X are constant on a rational branch, forcing `v2^7` constant and
+contradicting the nontrivial mu_7 source character. Exact replay:
+`check_beta7_s13_r7_e2_certificate.py`.
+
+### Cantor e=3 — CLOSED
+
+`primitive-zero-lambda-beta7-s13-r7-e3.md` uses
+
+    V=v4 t^4+v3 t^3+v0,
+    v3*v4!=0,
+
+and invariants
+
+    A=v3^4/v4^3,
+    X=v3 v4/c7,
+    Y=u v4^2.
+
+The four homogeneous beta-step rows are again linear in `(Y,Y*p14,Y^4)`. Their
+augmented determinant gives F of degrees `(4,19)` with 55 terms. Adding the
+forbidden t^12 row as a fifth linear row gives a second augmented determinant G
+of degrees `(4,16)` with 42 terms. Exact gcd:
+
+    gcd_Q[A,X](F,G)=1.
+
+Hence A,X are constant, so `v3^7` is constant, contradicting its nontrivial
+source character. Exact replay: `check_beta7_s13_r7_e3_certificate.py`.
+
+Therefore the **entire squarefree beta=7,s=13,degree-seven spectral branch is
+closed**.
+
+### Mechanism extracted
+
+The beta7 closures expose a reusable finite-torsion mechanism: after the
+low-order bracket proves safe nonvanishing, source-invariant normalization makes
+the high forbidden row and at least four homogeneous beta-step equations linear
+in a short list of auxiliary monomials. Augmented determinants can eliminate the
+auxiliaries and constant high coefficient without dividing a rank minor. The
+next terminal-leverage question is whether this can be stated uniformly for all
+remaining finite torsion classes.
 
 ## Other closed first-band strata
 
@@ -262,23 +322,23 @@ Thus, for the cheapest `(4,5,8,12)` tuple, the entire beta=5,s=12,r=10 branch
 
 ### Cheap-discriminator lane
 
-The previous beta=5,s=12,r=10 priority is retired for the cheapest genuine
-tuple. The next exact cases are:
+The previous beta7 degree-seven torsion priority is retired. The next exact
+cases are:
 
-1. **beta=7,s=13,r=7 Cantor e=2** at the next genuine tuple;
-2. beta=7,s=13,r=7 Cantor e=3;
-3. beta=7,s=13,r=14 singular zero-root nonsquare branch (its perfect-square
-   subbranch is closed by PS-WINDOW at `(5,7,6,9)`);
-4. beta=5,s=13,r=15 singular branches;
-5. beta=5,s=13,r=5 torsion classes and r=10.
+1. **beta=7,s=13,r=14 zero-root nonsquare singular branch**
+   `R=t^7(c14*t^7+c7)`, `c14*c7!=0`; squarefree and perfect-square r14 parts
+   are already closed at `(5,7,6,9)`;
+2. beta=5,s=13,r=15 singular branches;
+3. beta=5,s=13,r=5 torsion classes;
+4. beta=5,s=13,r=10.
 
-Closed beta=5,s=12 cases remain regression controls only.
+Closed beta5,s12 and beta7,s13,r7 classes are regression controls only.
 
 ### Terminal-leverage lane
 
 Run in parallel with cheap closure:
 
-A. extend the low-order Cantor bracket to an all-beta torsion/scalar-bracket
+A. promote the beta7 augmented-determinant pattern to an all-beta finite-torsion
    obstruction;
 B. replace singular-R casework by a uniform normalization/generalized-Jacobian
    theorem;
