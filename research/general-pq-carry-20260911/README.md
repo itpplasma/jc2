@@ -59,6 +59,8 @@ Read in this order:
     variable higher-band remainders and extracts the balanced contact identity.
 20. `primitive-zero-lambda-beta5-a3-next-jet.md` — excludes the lowest
     saturated beta5 balance using the first square-equation jet.
+21. `primitive-zero-lambda-beta5-a6-root-support.md` — confines the next
+    balance to cubic cores supported on at most two roots.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

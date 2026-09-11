@@ -13,6 +13,7 @@ FULL_COMMANDS = [
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_nonprimitive_positive_modes.py"],
     ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_higher_band_resultant_square.py"],
     ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_beta5_a3_next_jet.py"],
+    ["uv", "run", "python", "research/general-pq-carry-20260911/check_beta5_a6_root_support.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_endpoint_quantization.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/search/check_w4_oracle.py"],
 ]

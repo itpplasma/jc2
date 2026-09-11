@@ -204,6 +204,12 @@ nodes:
     depends_on: [direct-beta5-low-balance-saturation]
     result: the x^3 square-equation jet forces q|r while deg(q,r)=(8,2), excluding beta5,s14 a=3,rho=1
     boundary: saturated balances a=6,9,12 have intermediate jets and remain open
+  - id: direct-beta5-a6-root-support
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a6-root-support.md, research/general-pq-carry-20260911/check_beta5_a6_root_support.py]
+    depends_on: [direct-beta5-low-balance-saturation]
+    result: the x^7 weighted bracket at a root of T away from r has coefficient -(35/3)M*s0*q0, hence rad(T)|r and T has at most two roots
+    boundary: general marked/depressed two-root configurations remain open
   - id: direct-constant-tail-resonance
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-constant-tail-resonance.md

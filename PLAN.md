@@ -277,6 +277,12 @@ the saturation divisor identity gives `q|G,n`, while the `x^3` equation
 `2nm=Gk+hq+r` forces `q|r`, contradicting `deg q=8>deg r=2`. Hence `a=3` is
 empty. The remaining saturated low balances are `a=6,9,12`.
 
+At `a=6,rho=2`, the next square and bracket jets prove `rad(T)|r` in
+`G=T^3D`. The local coefficient at any root of T away from r is exactly
+`-(35/3)M*s0*q0`, hence nonzero. Thus `T` has at most two distinct roots.
+General marked/depressed two-root configurations remain and must not be
+silently normalized to `kappa=0`.
+
 The square resultant now supplies a genuine higher-jet invariant without any
 fixed-remainder hypothesis. For every balance
 
