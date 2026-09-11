@@ -110,6 +110,18 @@ same nontrivial divisor of d at both ends. Nonprimitive order-resonance lattices
 are CONDITIONAL on the positive part already having square-core form; they are
 not applied to retained-column `c_*>1` branches.
 
+For the cheapest nonprimitive beta5 `e=2` endpoint, the first retained-column
+variation now couples directly to zero negative tail. With `A=J^4+epsilon C`
+and all constants `a10,a6,a2` retained,
+
+    J^3 | C(5a10J^4+3a6J^2+a2).
+
+Thus `a2!=0` forces `J^3|C`, `a2=0,a6!=0` forces `J|C`, and the `a10`-only
+stratum imposes no first-jet divisibility. Although `a2!=0` makes the formal
+target derivative a unit at roots of `J`, the first variation alone does not
+prove fourth-root regularity: higher input jets may cancel binomial poles.
+Replay: `check_nonprimitive_beta5_e2_first_tail.py`.
+
 In the primitive lambda=0 branch write
 
     A=H^2+N,
@@ -477,6 +489,24 @@ Thus every balance must realize a nonconstant affine polynomial by one finite
 convolution. At `k=0` this recovers the closed scalar equality. This is not a
 claim that later rows integrate. Replay:
 `check_universal_balance_scalar_integral.py`.
+
+The same affine convolution forces universal two-sided defect escape. If
+`deg D>=2`, it is impossible that `D` divide every `(n_i,h_i)` through depth
+`k`, and independently impossible that it divide every `(q_j,r_j)` through
+depth `k`, since either condition gives `D|F` for nonzero affine `F`. Thus
+every survivor escapes `D` on both convolution sides by scalar depth. Any
+independent one-sided stability theorem would force `deg D<=1`, deleting all
+factor-lattice rows with `h-3m>=2`. Replay:
+`check_universal_scalar_defect_escape.py`.
+
+A stratum-preserving CAS campaign now emits the complete beta5 square and
+bracket ideals through scalar depth at a marked `T`-root. SymPy constructs the
+exact rows under `uv`; Singular performs modular reconnaissance. Every
+nonzero assumption is an explicit inverse equation, precision is increased
+before inference, and shared-root/complementary strata remain separate. The
+first `a=18`, precision-one probe is nonempty and leaves the scalar unit free,
+as predicted by the six-square-row countercontrol; this is a negative
+discriminator, not proof evidence. See `cas/README.md`.
 
 The square resultant now supplies a genuine higher-jet invariant without any
 fixed-remainder hypothesis. For every balance

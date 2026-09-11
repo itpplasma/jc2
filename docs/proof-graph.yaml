@@ -333,12 +333,26 @@ nodes:
     result: at every balance k=5delta-3rho, the scalar row is the derivative of sum(i+j=k)(rho+i-2delta)n_iq_j-2sum(i+j=k)(i-delta)h_ir_j and hence is affine with nonzero slope
     consequences: k=0 recovers scalar equality; beta5 rho=5,6 recover the a=15 and a=18 affine primitives
     boundary: the finite convolution need not have a common defect factor; global support or non-scalar bracket input remains necessary
+  - id: direct-universal-scalar-defect-escape
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/universal-scalar-defect-escape.md, research/general-pq-carry-20260911/check_universal_scalar_defect_escape.py]
+    depends_on: [direct-universal-balance-scalar-integral, direct-saturated-balance-ufd-parametrization]
+    result: every balance with deg(D)>=2 has a left escape among n_i,h_i and a right escape among q_j,r_j by scalar depth k=5delta-3rho
+    consequences: either one-sided D-stability theorem would force deg(D)<=1 and delete all factor-lattice rows h-3m>=2
+    boundary: no one-sided stability/transport theorem is yet proved
   - id: direct-beta5-a15-scalar-jet
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a15-scalar-jet.md, research/general-pq-carry-20260911/check_beta5_a15_scalar_jet.py]
     depends_on: [direct-beta5-odd-balance-core]
     result: the simultaneous fifth scalar row is the universal affine convolution, but fresh h5 is multiplied by DU^2 in the square row and only D in the scalar primitive; leading two-ended support retains every monomial
     boundary: transport factorization to the opposite endpoint or control a later normal coefficient; raw local rows and leading support are exhausted
+  - id: direct-nonprimitive-beta5-e2-first-tail
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/nonprimitive-beta5-e2-first-tail-coupling.md, research/general-pq-carry-20260911/check_nonprimitive_beta5_e2_first_tail.py]
+    depends_on: [direct-nonprimitive-positive-normal-form, direct-full-d-adic-finite-state]
+    result: zero pre-scalar negative tail forces J^3|C(5a10J^4+3a6J^2+a2), giving the exhaustive a2/a6/a10 zero-stratum divisibility trichotomy
+    consequences: a2 nonzero makes the formal target derivative a local unit and suggests a recursive fourth-root test
+    boundary: the first variation does not prove fourth-root regularity because higher A-jets may cancel poles; a6-first and a10-only strata are weaker
   - id: direct-beta5-a18-scalar-bezout
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a18-scalar-bezout.md, research/general-pq-carry-20260911/check_beta5_a18_scalar_bezout.py]
@@ -445,7 +459,7 @@ nodes:
     result: quartic integrality forces original-plane polynomial descent; strict degree descent plus PDE excludes every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-universal-balance-scalar-integral, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-beta5-a6-closure, direct-beta5-a9-root-support, direct-beta5-a9-closure, direct-beta5-a12-jet-discriminator, direct-beta5-a15-scalar-jet, direct-beta5-a18-scalar-bezout, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
+    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-universal-balance-scalar-integral, direct-universal-scalar-defect-escape, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-beta5-a6-closure, direct-beta5-a9-root-support, direct-beta5-a9-closure, direct-beta5-a12-jet-discriminator, direct-beta5-a15-scalar-jet, direct-beta5-a18-scalar-bezout, direct-nonprimitive-beta5-e2-first-tail, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
     missing: constrain beta5 a=15 fresh h5 after leading support fails; control the a=12 bracket normal component under tangent corrections; use non-scalar bracket rows against the a=18 six-square-row countercontrol; beta7 s>=15 higher-band closure; nonprimitive perfect-power retained columns; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
     rule: prioritize universal family theorems; finite cases are discriminators only
     result_if_closed: eliminate residual counterexample mechanisms while preserving unrestricted quantifiers and feed terminal inversion suffix

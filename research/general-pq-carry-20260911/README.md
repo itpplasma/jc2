@@ -128,6 +128,15 @@ Read in this order:
 44. `universal-balance-scalar-convolution-integral.md` — proves that the scalar
     row at every balance is the derivative of one finite convolution, unifying
     scalar equality and the beta5 `a=15,18` affine identities.
+45. `universal-scalar-defect-escape.md` — forces every defect of degree at
+    least two to escape on both sides of the scalar convolution by finite depth;
+    one-sided stability would imply degree loss.
+46. `nonprimitive-beta5-e2-first-tail-coupling.md` — couples all three retained
+    fractional columns to zero negative tail, with an exhaustive zero-stratum
+    divisibility trichotomy; all-order fourth-root regularity remains open.
+47. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
+    and runs modular Gröbner reconnaissance in Singular; these are discovery
+    discriminators and never mathematical certification by themselves.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

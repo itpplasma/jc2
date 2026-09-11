@@ -33,4 +33,12 @@ thresholds = [sp.Rational(35 - j, 40 - j) for j in range(15)]
 assert min(thresholds) == sp.Rational(21, 26)
 assert sp.Rational(21, 26) > sp.Rational(4, 5)
 
+# Exact quotient survivor: B_HR(1,15;D^3,D)=0 and h1*q4+D=0.
+D = sp.Function("D")(w)
+h1 = D**3
+q4 = -D**-2
+assert sp.simplify(h1 * q4 + D) == 0
+quotient_bracket = -3 * h1 * sp.diff(D, w) + sp.diff(h1, w) * D
+assert sp.simplify(quotient_bracket) == 0
+
 print("beta5 a=15 scalar jet: exact replay passed")

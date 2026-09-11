@@ -80,3 +80,25 @@ monomial-infinity branch is not removed either.
 So leading two-ended support cannot constrain the fresh scalar carrier. A
 successful global route must transport factorization itself or control a later
 normal coefficient.
+
+## 5. The mod-U full scalar ideal has an exact survivor
+
+The reduced quotient `K=C[w]/(U)` is also too thin for a CAS closure. Since
+`D` is a unit there, take
+
+    h1=D^3, q4=-D^-2,                                   (9)
+
+and set the intervening `N,Q,H` jets to zero. Every square row below five is
+zero, while the fifth has `h1q4+D=-D+D=0`. The first bracket vanishes exactly:
+
+    B_HR(1,15;D^3,D)=-3D^3D'+(D^3)'D=0.                (10)
+
+The remaining pre-scalar rows vanish modulo `U`; in particular `n'` is still
+divisible by `U^3`. Finally choose `h5` in `K` so that
+
+    -2(h5D)'=(8/3)J.                                    (11)
+
+Thus the complete mod-`U` ideal through the scalar row is generically
+nonempty. A discriminating CAS ideal must retain at least `U`-adic thickness
+two and global degree/source coupling; quotient values alone cannot close the
+branch.

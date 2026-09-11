@@ -31,6 +31,8 @@ FULL_COMMANDS = [
     ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_beta5_a15_scalar_jet.py"],
     ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_beta5_a18_scalar_bezout.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_universal_balance_scalar_integral.py"],
+    ["uv", "run", "python", "research/general-pq-carry-20260911/check_universal_scalar_defect_escape.py"],
+    ["uv", "run", "python", "research/general-pq-carry-20260911/check_nonprimitive_beta5_e2_first_tail.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_endpoint_quantization.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/search/check_w4_oracle.py"],
 ]
