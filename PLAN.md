@@ -494,6 +494,19 @@ factor and the infinity Newton trichotomy with the bounded `E`; do not reopen
 them as coefficient-row recursions. Even balances, the narrow `rho=6`
 resonance, and the quantized constant-tail pairs remain separate.
 
+For beta5 `s=14`, the UFD factorization sharpens this further. At the odd
+orders `rho=3,5`, a double quadratic defect root would make every multiplicity
+of `G` even. With squarefree `D`, the two defect-root residues in `E` are 1
+or 4 according to the parity of the corresponding `T` multiplicity. The only
+degree possibilities are 2 or 8; the degree-8 parity pattern again makes `G`
+a square. Hence `D` is squarefree, `T=U^2` with `deg U=3`, and
+
+    **G=D U^6,  r=D,  q=gamma D U^2,  n=(gamma^2/6)D U^4.**
+
+The marked root must lie in `U`. This is one bounded odd-balance family for
+both `a=9` and `a=15`; its next jet or opposite-end exclusion remains open.
+Replay: `check_beta5_odd_balance_core.py`.
+
 The constant-tail resonance has been sharpened universally: if
 `a=4delta` and its leading remainder is a nonzero scalar, every survivor has
 

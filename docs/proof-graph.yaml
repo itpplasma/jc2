@@ -259,6 +259,12 @@ nodes:
     result: at every odd nonresonant balance, branchwise square-equation parity makes every root of G away from r have multiplicity divisible by six; globally G=S^6 E with E|r^5 and deg E<=5 deg r
     consequences: beta5,s14 a=9,rho=3 has deg E in {2,8}; a=15,rho=5 has the same bounded sixth-power defect with its actual remainder degree
     boundary: common roots with r, the bounded E, and the opposite-end/marked-factor compatibility remain open; even balances and rho=6 resonance are unaffected
+  - id: direct-beta5-odd-balance-core
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-odd-balance-core.md, research/general-pq-carry-20260911/check_beta5_odd_balance_core.py]
+    depends_on: [direct-odd-balance-sixth-power-defect, direct-primitive-balance-factor-degree-lattice]
+    result: beta5 odd balances a=9,15 force squarefree deg(D)=2, T=U^2 with deg(U)=3, and G=D*U^6 with the marked root in U
+    boundary: the common quadratic-times-sixth-power family still needs a higher-jet or opposite-end exclusion; even balances are unaffected
   - id: direct-beta5-low-balance-saturation
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta5-low-balance-saturation.md
@@ -396,7 +402,7 @@ nodes:
     result: quartic integrality forces original-plane polynomial descent; strict degree descent plus PDE excludes every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-beta5-low-balance-saturation, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
+    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
     missing: higher-jet or opposite-end closure of the forced saturated UFD/twisted-cubic factor family (the beta5 a=6 first-jet alignment lemma now leaves only exact r1 alignments or a later first jet); narrow balance resonance closure; beta7 s>=15 higher-band closure; nonprimitive perfect-power retained columns; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
     rule: prioritize universal family theorems; finite cases are discriminators only
     result_if_closed: eliminate residual counterexample mechanisms while preserving unrestricted quantifiers and feed terminal inversion suffix

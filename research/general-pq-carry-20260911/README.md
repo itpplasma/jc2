@@ -102,6 +102,10 @@ Read in this order:
 36. `primitive-zero-lambda-beta5-a6-first-jet-alignment.md` — excludes every
     non-aligned first-jet valuation at the marked roots of the beta5 `a=6`
     two-root trichotomy and records the exact `r1`-alignment/later-jet blocker.
+37. `primitive-zero-lambda-beta5-odd-balance-core.md` — combines the odd
+    sixth-power defect with the beta5 UFD family: both odd balances reduce to
+    squarefree quadratic `D` times a cubic sixth power, with the marked root
+    carried by the cubic factor.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is
