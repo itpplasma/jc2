@@ -74,6 +74,28 @@ Read in this order:
     to the common endpoint divisor `c_*`; `c_*=1` enters the square core.
 26. `nonprimitive-endpoint-order-resonances.md` — conditional finite resonance
     lattice once the positive part is already in square-core form.
+27. `odd-balance-sixth-power-defect.md` — branchwise parity at odd
+    nonresonant balances, upgrading the bounded cube defect to a sixth-power
+    defect supported on the first remainder polynomial.
+28. `balanced-spectral-kummer-class.md` — the stronger componentwise square
+    class `U^2=x^rho V` on the moving spectral curve, including all finite and
+    infinity valuations and zero-resultant components.
+29. `constant-tail-next-order-quantization.md` — the three-way arithmetic list
+    for the first nonconstant remainder order after the exceptional scalar tail.
+30. `constant-tail-absorption.md` — away from `3rho=5delta`, the exceptional
+    scalar tail is absorbed into an ordinary balance or excluded at scalar
+    order; beta5 `a=16` is consequently removed as an independent branch.
+31. `balanced-leading-first-integral.md` — an exact separable first integral
+    forcing the saturated leading family, with only the `rho=4delta/3` constant
+    shift exception.
+32. `scalar-equality-impossible.md` — the affine-integral/UFD contradiction at
+    `3rho=5delta`, deleting the last scalar equality and all primitive delayed
+    square-core branches.
+33. `saturated-balance-ufd-parametrization.md` — complete coprime-factor
+    parametrization of the forced saturation equations and the small-remainder
+    specialization.
+34. `balanced-twisted-cubic-cone.md` — the equivalent twisted-cubic cone and
+    its normal-deformation interpretation for the higher-jet problem.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

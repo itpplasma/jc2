@@ -217,6 +217,34 @@ nodes:
     depends_on: [direct-balance-cube-defect]
     result: the full balanced leading system is identically saturated by n=q^2/(6r), G=q^3/(36r^2); a primitive beta5 degree-sharp marked example survives
     boundary: this is not a Keller branch; next jets, opposite-end transport or a genuinely different global producer are required
+  - id: direct-balanced-leading-first-integral
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/balanced-leading-first-integral.md, research/general-pq-carry-20260911/check_balanced_leading_first_integral.py]
+    depends_on: [direct-balanced-leading-saturation]
+    result: the primitive balanced leading equation integrates to nq-6Gr=C*G^(5-3rho/delta); primitivity and degree force C=0 except rho=4delta/3, where only a constant remainder shift survives
+    consequences: every primitive pre-scalar balance has the exact saturation q^3=36G*r_eff^2 and n=q^2/(6*r_eff), so leading-balance classification is complete
+    boundary: higher x-jets, the opposite endpoint, spectral Kummer data and global descent remain open
+  - id: direct-saturated-balance-ufd-parametrization
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/saturated-balance-ufd-parametrization.md, research/general-pq-carry-20260911/check_saturated_balance_ufd_parametrization.py]
+    depends_on: [direct-balanced-leading-first-integral]
+    result: every polynomial solution of q^3=36G*r^2 and n=q^2/(6r) has coprime-factor form G=DT^3, r=DS^3, q=gamma DTS^2, n=(gamma^2/6)DT^2S
+    consequences: if deg r<3 then S is constant; beta5 low balances have exact G=rT^3, q=gamma*rT, n=(gamma^2/6)rT^2 with deg(r,T)=(2,6)
+    boundary: the UFD leading factorization does not lift through higher x-jets or the opposite proper-power endpoint
+  - id: direct-balanced-twisted-cubic-cone
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/balanced-twisted-cubic-cone.md
+    depends_on: [direct-saturated-balance-ufd-parametrization]
+    result: the saturated coordinates (G,n,q,6r_eff) lie on the affine twisted-cubic cone cut out by three Hankel 2x2 minors
+    consequences: next-jet analysis is a normal-deformation problem between two endpoint cones, with odd-balance parity giving even T-multiplicities away from D
+    boundary: cone singularity and allowed normal deformations are not yet controlled globally
+  - id: direct-odd-balance-sixth-power-defect
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/odd-balance-sixth-power-defect.md, research/general-pq-carry-20260911/check_odd_balance_sixth_power_defect.py]
+    depends_on: [direct-balance-cube-defect, direct-balanced-spectral-kummer-class]
+    result: at every odd nonresonant balance, branchwise square-equation parity makes every root of G away from r have multiplicity divisible by six; globally G=S^6 E with E|r^5 and deg E<=5 deg r
+    consequences: beta5,s14 a=9,rho=3 has deg E in {2,8}; a=15,rho=5 has the same bounded sixth-power defect with its actual remainder degree
+    boundary: common roots with r, the bounded E, and the opposite-end/marked-factor compatibility remain open; even balances and rho=6 resonance are unaffected
   - id: direct-beta5-low-balance-saturation
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta5-low-balance-saturation.md
@@ -229,6 +257,13 @@ nodes:
     depends_on: [direct-lambda-zero-square-core, direct-beta5-low-balance-saturation]
     result: universally Res(Hhat,Rhat)=Res(Hhat,Nhat)^2; at a balance x^(rho*g)Res(Hhat,V)=Res(Hhat,U)^2
     boundary: beta5 requires even positive contact order in the nonzero-resultant stratum, but that order is not yet computed; common-factor strata remain
+  - id: direct-balanced-spectral-kummer-class
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/balanced-spectral-kummer-class.md
+    depends_on: [direct-higher-band-resultant-contact]
+    result: on every moving spectral component Hhat=0, a balance gives U^2=x^rho V and hence v(V)==rho*v(x) mod 2 at every normalized valuation
+    consequences: even rho makes V a spectral square; odd rho makes xV a spectral square; finite, zero-end and infinity valuations are constrained while zero-resultant components are retained
+    boundary: a spectral square need not be an ambient polynomial square; marked two-ended descent and a bounded divisor/Picard argument are still required
   - id: direct-beta5-a3-next-jet
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a3-next-jet.md, research/general-pq-carry-20260911/check_beta5_a3_next_jet.py]
@@ -253,12 +288,33 @@ nodes:
     depends_on: [direct-universal-endpoint-order-trichotomy]
     result: every a=4delta constant-tail survivor has rho>4delta/3; this forces T(0)=0 and repairs the beta7,s14 constant-term step
     boundary: beta5 a=16 is concentrated at rho>=6 but not closed; beta7 closure remains an author proof overall
+  - id: direct-constant-tail-next-order-quantization
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/constant-tail-next-order-quantization.md
+    depends_on: [direct-constant-tail-resonance]
+    result: the first nonconstant remainder order after a=4delta is quantized to b=3rho, b>=5delta at 3rho=5delta, or b=5delta; square ordering also gives rho<=2delta
+    consequences: beta5,s14 a=16 leaves exactly (rho,b)=(6,18),(7,20),(8,20)
+    boundary: rho=6 is absorbed into the a=18 balance and rho=7,8 are excluded by scalar-order degree; only 3rho=5delta remains as a general equality mechanism
+  - id: direct-constant-tail-absorption
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/constant-tail-absorption.md
+    depends_on: [direct-constant-tail-next-order-quantization, direct-balanced-spectral-kummer-class]
+    result: away from the equality 3rho=5delta, a constant-tail endpoint either becomes the ordinary balance at b=3rho or is impossible at scalar order because (G*r_b)' cannot be a nonzero constant
+    consequences: beta5,s14 a=16,rho=6 is absorbed into balance a=18; rho=7,8 are empty, so a=16 is no independent frontier
+    boundary: combined with direct-scalar-equality-impossible, no constant-tail endpoint survives in the square-core branch
+  - id: direct-scalar-equality-impossible
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/scalar-equality-impossible.md, research/general-pq-carry-20260911/check_scalar_equality_impossible.py]
+    depends_on: [direct-universal-endpoint-order-trichotomy, direct-constant-tail-absorption]
+    result: at 3rho=5delta the scalar bracket integrates to 2Gr-(1/3)nq=L_affine; combining n^2=Gq forces G|L^2, impossible for deg G>2
+    consequences: all primitive delayed branches and the residual constant-tail equality are empty; every surviving primitive square-core endpoint is a genuine pre-scalar balance
+    boundary: proof is scoped to square-core branches; c_*>1 nonprimitive retained-column cases remain outside scope
   - id: direct-beta5-s14-endpoint-orders
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s14-endpoint-orders.md
     depends_on: [direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy]
-    result: beta5 specialization has balances a in {3,6,9,12,15,18}, exceptional a=16 constant tail; universal trichotomy now deletes all delayed a>=20
-    boundary: nonresonant balances are reduced further by direct-balance-cube-defect; a=16 and resonance a=18 remain open
+    result: beta5 specialization has balances a in {3,6,9,12,15,18}; constant-tail a=16 is absorbed or empty and scalar-equality impossibility deletes all delayed a>=20
+    boundary: nonresonant balances are reduced further by direct-balance-cube-defect; a=18 remains the sole narrow balance resonance
   - id: direct-beta7-s14-plane-descent
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-plane-descent.md

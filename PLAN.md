@@ -242,7 +242,9 @@ Consequences for the eight recorded minimal-degree tuples:
 
 For the current beta5,s14 frontier, `delta=4`. Hence the formerly open
 `a>=20` branch is now completely deleted. The only remaining endpoint types are
-balance orders `a=3,6,9,12,15,18` and the constant-tail resonance `a=16`.
+balance orders `a=3,6,9,12,15,18`; the constant-tail `a=16` and the scalar
+equality/delayed branches are removed by the absorption and scalar-equality
+theorems below.
 
 Exact arithmetic replay:
 `check_universal_endpoint_order_trichotomy.py`.
@@ -292,6 +294,48 @@ also satisfies the marked factor. Thus the leading balance plus one-end marked
 descent cannot kill `D`; this route is a permanent negative control. A next
 jet, genuine opposite-end transport, or a different global producer is needed.
 
+`balanced-leading-first-integral.md` proves this saturation is forced, not just
+available. With
+
+    y=nq/(Gr),
+
+the balanced bracket reduces exactly to
+
+    y'=(y-6)[(4-3rho/delta)G'/G-r'/r].
+
+Integration gives `nq-6Gr=C G^mu`, where `mu=5-3rho/delta`. Primitivity kills
+nonintegral powers of `G`, and the degree bounds kill every integer `mu>=2`.
+Thus `C=0` for every balance except the single order `rho=4delta/3`; at that
+order the only freedom is the constant shift `r -> r+C/6`. In all cases an
+effective remainder `r_eff` satisfies
+
+    **nq=6G r_eff,
+    q^3=36G r_eff^2,
+    n=q^2/(6r_eff).**
+
+The leading balanced equation therefore has no unresolved classification
+problem. The shift is only an endpoint coefficient statement, not a full-branch
+coordinate transformation.
+
+`saturated-balance-ufd-parametrization.md` gives the complete polynomial
+factorization of this forced leading family. There are coprime polynomials
+`D,T,S` and a fixed `gamma^3=36` with
+
+    **G=D T^3,
+    r=D S^3,
+    q=gamma D T S^2,
+    n=(gamma^2/6)D T^2 S.**
+
+The common factor `D` is the exact primewise minimum of `G` and `r`; `T` and
+`S` carry the two cubic excesses. If `deg r<3`, then `S` is constant, so the
+beta5 low-balance data sharpen to `G=r T^3`, `q=gamma r T`,
+`n=(gamma^2/6)r T^2` with `deg r=2,deg T=6`.
+
+`balanced-twisted-cubic-cone.md` packages the same equations as the three
+rank-one minors for `(G,n,q,6r_eff)`. This is a structural target for the
+next-jet deformation and two-ended support problem, not a closure: the cone is
+singular and a lifted polynomial path may leave it.
+
 At beta5,s14 the four low balances `a=3,6,9,12` are forced, not merely allowed,
 onto this exact saturation locus: degree and divisor comparison give
 `deg(r,q,n)=(2,8,14)`, `q^3=36Gr^2`, and `n=q^2/(6r)`. They are one next-jet
@@ -330,6 +374,30 @@ All zero-resultant strata are retained. At beta5 (`g=20`), every nonzero
 resultant survivor has even positive `ord_x Res(Hhat,V)`; computing this contact
 order on the saturated family is the next exact discriminator.
 
+## NEW: global spectral Kummer class
+
+`balanced-spectral-kummer-class.md` upgrades the resultant identity from a norm
+statement to a componentwise function-field condition. On every irreducible
+component of the moving spectral curve `Hhat=0`, a balance
+
+    Nhat=x^rho U,  Rhat=x^(3rho)V
+
+gives
+
+    **U^2=x^rho V** in `C(x)(Hhat=0)`,
+
+so `v(V) == rho*v(x) (mod 2)` at every valuation of the normalized spectral
+curve. For even `rho`, `V` is a square in the spectral function field; for odd
+`rho`, `xV` is a square. This retains components where the resultant vanishes
+and simultaneously constrains finite points, zero-end branches and infinity.
+
+The branchwise parity specializes to the sixth-power endpoint theorem at roots
+of `G` away from `r`. It is not an ambient polynomial-square claim: the moving
+spectral divisor/Picard class is the remaining obstruction. The next global
+spectral target is to combine this Kummer class with marked two-ended descent
+and the degree bounds on `V`, reducing any surviving square class to a bounded
+divisor supported at the endpoint fibers.
+
 The only normal-order interval where this conclusion need not hold is
 
     4delta/3 <= rho <= 3delta/2.
@@ -343,13 +411,45 @@ has degree at most two, so
 Thus four formerly distinct beta5 endpoint cases have collapsed to one
 low-degree cubic-core/quadratic-defect model. At `a=15` one still has
 `G=T^3D`, `D|r^2`, `deg D<=10`. The `a=18` case is the narrow resonance and
-must be handled separately.
+must be handled separately; the exceptional `a=16` constant-tail branch is
+absorbed or empty by the next-order theorem below.
 
-**Current universal target:** prove that the bounded defect D is itself
-incompatible with the marked factor and opposite proper-power endpoint, or that
-it must be a cube. Success would kill all nonresonant balance orders at once.
-The second target is the single constant-tail resonance `a=4delta`; analyze its
-first nonconstant next jet rather than adding more coefficient rows.
+**Current universal target:** start from the forced saturation family and prove
+that its bounded defect is incompatible with the marked factor and opposite
+proper-power endpoint, or that it must be a cube. Success would kill all
+nonresonant balance orders at once. The second target is now the scalar equality
+`3rho=5delta`; constant-tail branches away from that equality are absorbed or
+excluded by the next-order theorem below.
+
+## NEW: odd-balance sixth-power defect
+
+`odd-balance-sixth-power-defect.md` adds a branchwise parity obstruction to the
+nonresonant balance theorem. In the local algebra at a root of `G` which is not
+a root of the leading remainder, the square equation is
+
+    U^2=x^rho V,
+
+with `V` a unit. On every normalized branch of ramification index `e_i`,
+`2 v_i(U)=rho e_i`; therefore odd `rho` forces every `e_i` even. Summing
+ramification indices gives even multiplicity for that root, and the cubic
+defect relation upgrades it to multiplicity divisible by six.
+
+Consequently every odd nonresonant balance has the global form
+
+    **G=S^6 E,
+    E | rad(r)^5 | r^5,
+    deg E <= 5 deg r.**
+
+This retains roots common with `r` as the bounded defect support; it is not a
+claim that `E` vanishes. For beta5,s14, `a=9,rho=3` has `deg r<=2`, so `deg E`
+is forced to `{2,8}` (and `a=15,rho=5` receives the same sixth-power
+factorization with its actual remainder degree). The new exact replay is
+`check_odd_balance_sixth_power_defect.py`.
+
+The odd balances are now a sixth-power/opposite-end problem: combine the marked
+factor and the infinity Newton trichotomy with the bounded `E`; do not reopen
+them as coefficient-row recursions. Even balances, the narrow `rho=6`
+resonance, and the quantized constant-tail pairs remain separate.
 
 The constant-tail resonance has been sharpened universally: if
 `a=4delta` and its leading remainder is a nonzero scalar, every survivor has
@@ -360,6 +460,40 @@ Thus beta5 `a=16` has `rho>=6` and meets the narrow normal-order frontier. The
 same theorem repairs the beta7,s14 constant-term step: a hypothetical `T(0)!=0`
 would give `a=24,rho<=8`, contradicting the strict bound `rho>8`; hence
 `T(0)=0`. This repair remains an AUTHOR PROOF pending independent review.
+
+`constant-tail-next-order-quantization.md` further quantizes the first
+nonconstant remainder order. If `b` is the first order after `4delta` with a
+nonzero nonconstant coefficient, then exactly one of
+
+    4delta/3 < rho < 5delta/3  and  b=3rho,
+    3rho=5delta                 and  b>=5delta,
+    5delta/3 < rho <= 2delta    and  b=5delta
+
+occurs. The square equation first gives `rho<=2delta`; a uniquely leading
+later H,R jet and a uniquely leading N,Q jet are both excluded by the existing
+primitive UFD arguments. For beta5,s14 the constant-tail list is therefore
+
+    **(rho,b)=(6,18),(7,20),(8,20).**
+
+`constant-tail-absorption.md` now resolves this list. When `rho<5delta/3`,
+the coefficient at `b=3rho` is exactly the ordinary balance equation; when
+`rho>5delta/3`, the scalar-order equation would be `(G r_b)'=C` with `C!=0`,
+impossible for nonconstant polynomial `G r_b`. Only the equality
+`3rho=5delta` can remain. Thus beta5 `a=16` is not an independent branch:
+`rho=6` is absorbed into the existing balance `a=18`, while `rho=7,8` are
+empty. The new exact replay is `check_constant_tail_absorption.py`.
+
+`scalar-equality-impossible.md` closes the remaining equality itself. When
+`3rho=5delta`, the scalar bracket integrates to
+
+    2Gr-(1/3)nq=L(w),
+
+with `L` affine of nonzero slope. Using `n^2=Gq` gives
+`G q^3=9(2Gr-L)^2`; reducing modulo the nonconstant `G` forces `G|L^2`,
+impossible because `deg G>2`. Hence no primitive square-core endpoint has
+`3rho=5delta`, and all delayed branches are removed as well. The constant-tail
+mechanism now contributes no independent endpoint type. Its exact replay is
+`check_scalar_equality_impossible.py` (added with the next integration cycle).
 
 ## Closed/regression packets
 
@@ -398,9 +532,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Cheap discriminator
 
-1. **beta5,d=4,g=20,s=14**: `a=3` is closed by its first next jet; the leading nonresonant CUBE-DEFECT system for `a=6,9,12` is
-   saturated; test a next-jet or genuine opposite-end obstruction, then treat
-   `a=15` and the now-concentrated `rho>=6` resonance/constant-tail frontier;
+1. **beta5,d=4,g=20,s=14**: `a=3` is closed by its first next jet; the leading
+   nonresonant CUBE-DEFECT system for `a=6,9,12` is saturated, while odd
+   `a=9` (and `a=15`) now have a sixth-power defect; test a next-jet or genuine
+   opposite-end obstruction, then treat `a=15` and the scalar equality
+   `a=18,rho=6` (the `a=16` constant-tail branch is absorbed or empty);
 2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
    variable-tail confinement before any further coefficient recursion;
 3. nonprimitive perfect-power endpoint branches at the cheapest tuple; the
@@ -408,10 +544,12 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Terminal leverage
 
-A. couple the saturated CUBE-DEFECT family to a next jet or to genuine global
-   opposite-end transport; do not reapply the leading balance/marked factor;
-B. continue the sole constant-tail resonance `a=4delta` from the proved bound
-   `rho>4delta/3` to its first nonconstant next jet;
+A. couple the saturated CUBE-DEFECT family (and the odd-balance sixth-power
+   refinement) to a next jet or to genuine global opposite-end transport; do not
+   reapply the leading balance/marked factor;
+B. close the remaining scalar equality `3rho=5delta` using the infinity Newton
+   or spectral Kummer mechanism; constant-tail branches away from equality are
+   already absorbed into balance or excluded;
 C. analyze the narrow normal-order resonance
    `4delta/3<=rho<=3delta/2` uniformly;
 D. close nonprimitive perfect-power endpoints; primitive `lambda!=0` has been
