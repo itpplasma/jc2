@@ -26,6 +26,7 @@ OBSERVATIONS = {
     "beta5-s12-r10-perfect-square-split": {"gcd_Q_S": 1, "canonical_factorization": True, "split_degrees_up_to_sign": [0, 1, 2], "e0_parametrization": "N=TQ+/-S; H=T^2Q+/-2TS", "branch_closed": False},
     "scalar-R-lift-pde": {"lift_half_resolved": True, "polynomial_descent_open": True, "PDE": "h*h_N+2*N*h_Q=0", "polynomial_solutions": "constants_only", "scalar_R_branch_closed": False},
     "scalar-R-quartic-field": {"quartic_irreducible": True, "lower_pair_field_degree": 4, "mu_divisible_by_4": True, "scalar_R_branch_closed": False},
+    "perfect-square-valuation-window": {"window": "d*Delta<r<=((4*d-2)/3)*Delta", "split_degree_needed": False, "tuple_45812_empty": True, "tuple_5769_empty": True, "remaining_six_finite_orders": True},
 }
 
 
