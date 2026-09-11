@@ -29,6 +29,10 @@ OBSERVATIONS = {
     "perfect-square-valuation-window": {"window": "d*Delta<r<=((4*d-2)/3)*Delta", "split_degree_needed": False, "tuple_45812_empty": True, "tuple_5769_empty": True, "remaining_six_finite_orders": True},
     "beta7-s13-r7-e2-closed": {"branch_empty": True, "F_degrees": [13, 15], "F_terms": 45, "G_degrees": [10, 12], "G_terms": 30, "invariant_gcd_one": True, "v3_zero_stratum_empty": True},
     "beta7-s13-r7-e3-closed": {"branch_empty": True, "F_degrees": [4, 19], "F_terms": 55, "G_degrees": [4, 16], "G_terms": 42, "invariant_gcd_one": True},
+    "zero-root-degree2beta-normalization": {"normalized_smooth_curve": True, "beta5_genus": 2, "beta7_genus": 3, "final_classes": [0, 1]},
+    "beta7-s13-r14-zero-root-closed": {"normalized_e0_empty": True, "normalized_e1_empty": True, "e1_c_zero_empty": True, "full_r14_branch_closed_at_5769": True},
+    "beta5-s13-r15-singular-normalization": {"repeated_factors_invertible_mod_U": True, "normalized_curves": ["Y^2=t", "Y^2=t^5-a"], "normalized_classes": ["genus0-e0", "genus2-e0", "genus2-e1", "genus2-e2"]},
+    "scalar-R-complete-closed": {"quartic_integrality_forces_plane_polynomiality": True, "lower_pair_original_plane_Keller": True, "strict_degree_descent": True, "minimal_lower_pair_automorphism": True, "PDE_contradiction": True, "scalar_R_branch_empty": True},
 }
 
 
