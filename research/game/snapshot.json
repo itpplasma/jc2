@@ -20,6 +20,8 @@
     "the balanced leading system is universally saturated by n=q^2/(6r), G=q^3/(36r^2), including a degree-sharp primitive beta5 marked control; leading balance plus one-end marked descent cannot kill D",
     "the constant-tail resonance a=4delta requires rho>4delta/3; beta5 has rho>=6 and the bound repairs the beta7,s14 constant-term step",
     "primitive lambda is removable: A'=A+2lambda/3 sends the sole A^(1/2) coefficient to zero while retaining later columns and transporting all four inverse identities",
+    "for p=2d the square-convolution digit defects are exactly the Euclidean square-remainder coefficients, so the digit-defect and square-normal-defect routes coincide in the 2:3 branch",
+    "the beta5,s14 balances a=3,6,9,12 are forced onto q^3=36*G*r^2 and n=q^2/(6r), hence form one saturated next-jet problem",
     "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
     "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
@@ -91,8 +93,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "e89a8854493814ccaf2a71390f474c8ec95c785a"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "e89a8854493814ccaf2a71390f474c8ec95c785a"}
+    {"path": "PLAN.md", "last_commit": "949924dae45de4e27a962391292ceb5fda790750"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "949924dae45de4e27a962391292ceb5fda790750"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
