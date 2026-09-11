@@ -10,42 +10,46 @@
     "canonical forced-tail boundary: R_1=...=R_(p-1)=0 and R_p=sigma*t+rho with rho in C; post-scalar blocks are not zero",
     "proper-power endpoints compress to d-1 gcd-root digits and give explicit two-ended digit defects",
     "primitive 2:3 lambda=0 branches obey N^2=H*Q+R and [N,Q]-2[H,R]=(8/3)J",
-    "in g/2<s<2g/3, R lies in C[t^beta]; scalar R gives a lower-degree Keller pair",
+    "in g/2<s<2g/3, R lies in C[t^beta]; scalar R gives a lower-degree coefficient-field Keller pair",
     "non-descent nonconstant R obeys degR<=3s-g and deg(H_z)<=3s-g-degR",
     "the beta-step top integral ladder has at least beta-1 homogeneous equations per source-character block",
     "Res(H,R)=Res(H,N)^2 in C(x)^2 and all x-valuations are even",
     "smooth squarefree spectral branches with degQ<=genus and beta not dividing degQ are impossible by Picard/Mumford rigidity plus source symmetry",
     "squarefree linear spectral remainders reduce to finite cyclic beta-torsion classes",
     "universal Cantor low-order bracket: v1=...=v_(e-1)=0 but v_e!=0 and U(0)!=0",
-    "the complete beta=5,s=12,r=5 Cantor e=1 class is empty with all zero strata audited",
-    "the complete beta=5,s=12,r=5 Cantor e=2 class is empty by a full resultant coefficient-gcd certificate",
-    "therefore beta=5,s=12,r=5 is completely closed",
+    "beta=5,s=12,r=5 is completely closed",
+    "beta=5,s=12,r=10 zero-root non-square normalized Cantor e=0 and e=1 are both closed by exact augmented-minor gcd certificates",
+    "beta=5,s=12,r=10 perfect-square overlaps reduce canonically to split degrees e=0,1,2 up to sign",
+    "for scalar R, original-plane polynomial coordinate descent of (N,Q) would force H constant by h*h_N+2N*h_Q=0; the lift half is resolved but polynomial descent remains open",
+    "for scalar R, C(N,Q)=C(A,B,H) is an exact degree-four intermediate field, forcing 4|mu",
     "beta=7,s=13,r=7 reduces to Cantor e=2 or e=3",
-    "beta=5,s=12,r=10 zero-root singular branch reduces after normalization to Cantor e=0 or e=1",
-    "retracted beta9 R3 degree-drop, post-scalar zero rows, and immediate endpoint-linear detector remain permanent negative controls"
+    "retracted beta9 R3 degree-drop, post-scalar zero rows, immediate endpoint-linear detector, cover-identification shortcuts and coefficient-field-to-plane descent remain permanent negative controls"
   ],
   "first_gap": {
-    "statement": "Close beta=5,s=12,r=10 zero-root singular normalized Cantor e=0, then e=1 and the perfect-square overlaps. In parallel seek uniform singular/generalized-Jacobian, scalar-descent-lift, endpoint and arbitrary-p,q defect producers.",
+    "statement": "Close beta=5,s=12,r=10 perfect-square split e=0 first (S=t^5 and S=t^5-tau), then e=1/e=2. In parallel attack SCALAR-DESCENT or SCALAR-DEGREE and the arbitrary-p,q tail-to-digit-defect producer.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-r10-singular-normalization.md",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-torsion-low-order-bracket.md",
-      "research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md"
+      "research/general-pq-carry-20260911/primitive-zero-lambda-perfect-square-split.md",
+      "research/general-pq-carry-20260911/scalar-remainder-lift-pde.md",
+      "research/general-pq-carry-20260911/scalar-remainder-quartic-field.md",
+      "research/general-pq-carry-20260911/two-ended-digit-defects.md"
     ]
   },
-  "falsifier": "An exact admissible residual/Keller configuration violating a proposed universal step, or a dependency trace showing the proposed producer assumes the unresolved JC2 hard core.",
+  "falsifier": "An exact admissible residual/Keller configuration violating a proposed universal step, or a dependency trace showing that the proposed producer assumes the unresolved JC2 hard core. For the perfect-square lane, a genuine solution of a split e=0/1/2 system surviving the full scalar bracket and source characters falsifies an exclusion mechanism.",
   "forbidden_inferences": [
     "set any post-scalar canonical D-adic coefficient R_k with k>p to zero",
     "reuse the retracted R3 s-1 degree drop",
     "infer Laurent order from leading D-degree",
     "discard zero-coefficient strata by saturation",
-    "reopen the closed beta5,s12,r5 Cantor e=1 or e=2 branches without falsifying their exact author proofs/certificates",
+    "reopen closed beta5,s12,r5 or beta5,s12,r10 normalized Cantor classes without falsifying their exact author proofs/certificates",
     "use local marked divisibility alone to kill fixed Magnus modes",
     "identify coefficient, source-root and Keller-sheet covers",
     "infer global square-convolution from endpoint square-convolution without a producer",
     "use smooth Picard rigidity on singular spectral curves without normalization/generalized-Jacobian analysis",
-    "promote finite computation or lower-degree descent without its lift to terminal JC2"
+    "promote coefficient-field lower Keller descent to original-plane polynomial descent",
+    "treat 4|mu as a contradiction without a separate boundary/normalization theorem excluding it",
+    "promote finite computation to unrestricted JC2"
   ],
   "check": "python3 research/game/run.py fast",
   "program_composition": {
@@ -57,11 +61,11 @@
     "promotion_rule": "Game success never promotes mathematical evidence by itself."
   },
   "frontier_selection": {
-    "cheap_discriminator": "beta5-s12-r10-zero-root-cantor-e0",
+    "cheap_discriminator": "beta5-s12-r10-square-e0-zero",
     "terminal_leverage": [
       "derive an all-beta torsion/scalar-bracket obstruction from finite spectral classes",
       "replace singular-R casework by a uniform normalization/generalized-Jacobian theorem",
-      "turn scalar-R lower-degree Keller pairs into a terminal descent/lift contradiction",
+      "prove SCALAR-DESCENT or exclude the forced quartic intermediate field via SCALAR-DEGREE",
       "close primitive lambda!=0 and nonprimitive G=J^e endpoint branches without truncating later positive columns",
       "prove tail-to-digit-defect divisibility or degree loss for arbitrary admissible p,q"
     ],
@@ -83,8 +87,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "57e5d1ba019d3ab7ef9e3831927d362b06d99665"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "b9a402baa23af8bc12300146efda274a8283e41f"}
+    {"path": "PLAN.md", "last_commit": "a57e5f4af026348974b6d0393f2afb7a0d73ed56"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "7fcaf0075c9f74fc59f83d80480d134f62c74b26"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
