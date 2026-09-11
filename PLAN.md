@@ -112,13 +112,13 @@ Then exactly
 Established all-degree consequences:
 
 - `s<g/2` is impossible;
-- `s=g/2` is impossible (`primitive-zero-lambda-half-boundary.md`);
+- `s=g/2` is impossible;
 - if R=0, or R is t-constant in the first intermediate band, then
 
       [N,Q]=(8/3)J
 
-  is a strict lower-degree polynomial Keller pair (lifting/minimality remains a
-  separate terminal obligation);
+  is a strict lower-degree polynomial Keller pair; the terminal lift/minimality
+  step remains separate;
 - in `g/2<s<2g/3`, every coefficient of R is complex constant and
 
       R in C[t^beta];
@@ -133,126 +133,154 @@ Established all-degree consequences:
 
       Res_t(H,R)=Res_t(H,N)^2 in C(x)^2,
 
-  so all x-valuations are even.
+  so all x-valuations are even;
+- beta-step top-integral ladder: for
 
-### Beta-step top-integral ladder
+      N=sum n_i t^(s-i),
+      C_j=sum_(a+b+c=j)n_a n_b n_c,
+      h=3s-g-r,
+      M=3s-g-1,
 
-Write
+  every 0<=j<beta with M-j>0 satisfies
 
-    N=sum_(i>=0) n_i t^(s-i),
-    C_j=sum_(a+b+c=j)n_a n_b n_c,
-    h=3s-g-r,
-    M=3s-g-1.
+      (g/3)C_j+2 r c [t^(h-j)]H=K_j in C,
 
-For every 0<=j<beta with M-j>0,
+  and source character forces K_j=0 unless j==3s mod beta.
 
-    (g/3)C_j+2 r c [t^(h-j)]H=K_j in C,
-
-where c=lc_t(R). Source-root symmetry forces
-
-    K_j=0 unless j == 3s (mod beta).
-
-Thus at least beta-1 equations in every top source-character block are
-homogeneous. This is the main finite-recursion producer currently winning the
-game.
-
-## Game-closed first-intermediate strata — current state
+## Closed first-intermediate strata
 
 ### beta=5,d=4,g=20
 
-- `s=10`: impossible in full by the half-boundary theorem.
-- `s=11, deg R=10`: impossible by exact Euclidean elimination plus source
-  character.
-- `s=11, deg R=5`: impossible by the beta-step integrals plus exact Euclidean
-  elimination.
-- `s=12, deg R=15`: impossible. The top integrals force
-
-      b=-a^2,
-      c=(5/3)a^3,
-      d=-(10/3)a^4,
-
-  and the remaining zero rows give a nonzero multiple of a^18; the a=0
-  stratum forces the degree-15 leading remainder coefficient to vanish.
-
-Therefore the remaining nonconstant beta=5 first-band strata are
-
-    s=12: deg R in {5,10},
-    s=13: deg R in {5,10,15}.
-
-The active exact attack is `s=12,deg R=10`; after the top-integral
-substitutions it reduces to a finite invariant system. A direct Groebner basis
-was rejected as an unnecessarily expensive discriminator; the current route is
-linear auxiliary elimination / exact minors with zero-strata kept separately.
+- s=10: impossible in full;
+- s=11,r=10 and s=11,r=5: impossible;
+- s=12,r=15: impossible;
+- the remaining nonconstant s=12 branches are r=5 and singular parts of r=10;
+- s=13 retains r=5, r=10, and singular parts of r=15.
 
 ### beta=7,d=3,g=21
 
-- `s=11, deg R=7`: impossible by exact Euclidean rows.
-- `s=12, deg R=14`: impossible. The top integrals force the first correction
-  parameter a=0; exact sparsity then gives
+- s=11,r=7: impossible;
+- s=12,r=14 and s=12,r=7: impossible;
+- s=13 retains r=7 and singular parts of r=14.
 
-      N=u(t^12+(p14/2)t^5+m t^2),
-      Q=u^2 t^3,
-      u+8m^3=0,
+All zero-coefficient strata used in the exact eliminations were audited
+separately; no saturation-based branch deletion is allowed.
 
-  while the degree-14 leading remainder is 128m^7 in C*, contradicting the
-  nontrivial mu_7 source character.
-- `s=12, deg R=7`: impossible. For a!=0, exact resultant/Groebner elimination
-  makes the normalized invariants constant and the j=0 integral forces a^7 in
-  C*, contradicting source character. The a=0 stratum was audited separately
-  without saturation: three exact quartics in c^2/b^3 have gcd 1.
+## Spectral / Picard rigidity — current winning abstraction
 
-Therefore **beta=7,s=12 has no nonconstant R branch.** Remaining nonconstant
-beta=7 first-band strata are
+Put
 
-    s=13: deg R in {7,14}.
+    q=deg Q=2s-g,
+    u=lc_t(N),
+    U=Q/u^2,
+    N=K U+V,  deg V<deg U.
 
-Files for these closures:
+Then
 
-- `primitive-zero-lambda-half-boundary.md`
-- `primitive-zero-lambda-top-beta-integrals.md`
-- `primitive-zero-lambda-beta5-s11-r10.md`
-- `primitive-zero-lambda-beta5-s11-r5.md`
-- `primitive-zero-lambda-beta7-s11-r7.md`
-- `primitive-zero-lambda-beta5-s12-r15.md`
-- `primitive-zero-lambda-beta7-s12-r14.md`
-- `primitive-zero-lambda-beta7-s12-r7.md`
+    U | V^2-R.
+
+For squarefree fixed R, `(U,V)` defines a divisor on the fixed hyperelliptic
+curve `y^2=R(t)`. If `deg U<=genus`, its divisor class gives a rational map
+`P^1_z -> Pic^0`, hence is constant; uniqueness of reduced Mumford
+representatives makes the reduced coefficients constant. Source symmetry then
+forces the reduced U-polynomial into one residue class modulo beta.
+
+**Spectral residue obstruction.** If R is squarefree,
+
+    deg Q <= genus(y^2=R),
+    beta does not divide deg Q,
+
+then no branch exists. This closes the squarefree parts of
+
+    beta=5,s=12,r=10,
+    beta=7,s=13,r=14,
+    beta=5,s=13,r=15.
+
+Only singular R remains in those strata.
+
+## Linear spectral remainders: finite torsion classification
+
+For odd beta and
+
+    R=c t^beta+c0,  c*c0!=0,
+
+the reduced spectral class lies in the cyclic beta-torsion subgroup generated
+by the branch point over t=0. The possible reduced representatives are finite:
+
+    (1,0), or (t^e,+sqrt(c0)), (t^e,-sqrt(c0)),
+    1<=e<=(beta-1)/2.
+
+One Cantor step plus degree comparison sharpens the active cheap frontiers to
+only four squarefree torsion cases:
+
+    beta=5,s=12,r=5: e in {1,2},
+    beta=7,s=13,r=7: e in {2,3}.
+
+Each case is governed by
+
+    R-V^2=lambda t^e U,
+    N=K U+V,
+    Q=u^2 U,
+
+plus the scalar bracket. There is no remaining functional spectral parameter.
+
+## Singular beta=5,s=12,r=10 branch
+
+For
+
+    R=t^5(c10 t^5+c5),  c10*c5!=0,
+
+Q(0) is forced nonzero. Removing the square factor t^4 gives the smooth genus-2
+curve
+
+    Y^2=t(c10 t^5+c5).
+
+One Cantor reduction reduces the divisor to only
+
+    e=0 or e=1,
+
+represented by a constant or by t. Thus this singular branch is also finite.
+The overlaps
+
+    R=c10 t^10,
+    R=c(t^5-tau)^2
+
+are perfect-square spectral branches and remain separate.
 
 ## Current first unresolved dependencies
 
-Priority A — finish primitive lambda=0 first band:
+Priority A — cheapest finite spectral/Cantor cases:
 
-1. beta=5,s=12,r=10 (active exact-minor elimination);
-2. beta=5,s=12,r=5;
-3. beta=5,s=13,r=15,10,5;
-4. beta=7,s=13,r=14,7;
-5. convert every scalar-R/lower-degree Keller descent into a rigorously terminal
-   minimality/lift statement or record the exact missing lift.
+1. beta=5,s=12,r=5,e=1;
+2. beta=5,s=12,r=5,e=2;
+3. beta=5,s=12,r=10 zero-root normalized e=0;
+4. beta=5,s=12,r=10 zero-root normalized e=1;
+5. beta=5,s=12,r=10 perfect-square branch.
 
-Priority B — complementary square-core branches:
+Priority B — remaining first-band spectral cases:
 
-6. `Res(H,R)=0`: exploit the fixed common factor for strict
-   composition/degree descent;
-7. marked `G(0)=0`: compute the corrected endpoint valuation in the
-   resultant-square identity.
+6. beta=7,s=13,r=7,e=2 and e=3;
+7. beta=7,s=13,r=14 singular branches;
+8. beta=5,s=13,r=15 singular branches;
+9. beta=5,s=13,r=5 torsion classes and r=10.
 
-Priority C — other endpoint branches:
+Priority C — descent and other endpoint branches:
 
-8. primitive `lambda!=0`: derive the finite D-adic deformation while retaining
-   possible later nonlinear positive columns;
-9. nonprimitive G=J^e: exploit perfect-power digit relations.
+10. convert scalar-R/lower-degree Keller pairs into a terminal minimality/lift
+    statement or isolate the precise lift obstruction;
+11. Res(H,R)=0 fixed-factor branch;
+12. primitive lambda!=0 finite D-adic deformation;
+13. nonprimitive G=J^e perfect-power endpoint branch.
 
 Priority D — universal termination:
 
-10. prove tail-to-digit-defect divisibility/degree loss for arbitrary admissible
+14. prove tail-to-digit-defect divisibility/degree loss for arbitrary admissible
     p,q. Global square-defect vanishing is already terminal for the 2:3 branch.
 
 ## Game state and guardrails
 
-The executable game snapshot/controls were refreshed to the full D-adic
-frontier. They must be refreshed again whenever this dashboard advances.
-Square-recursion is currently the winning mechanism on the cheap primitive
-lambda=0 cases; resultant-square and digit-defect remain independent
-countermechanisms/discriminators.
+The executable game has been refreshed to these finite spectral cases. The
+cheapest exact discriminator is `beta5-s12-r5-cantor-e1`.
 
 Mandatory:
 - never set post-scalar tails to zero;
@@ -261,9 +289,13 @@ Mandatory:
 - never infer Laurent order from leading D-degree;
 - never discard coefficient-zero strata by saturation;
 - exact finite elimination is a theorem input only when its characteristic-zero
-  identity/certificate is retained; random modular survival is not proof;
-- local marked divisibility alone cannot kill fixed Magnus modes;
-- after two no-delta cycles on one mechanism, diversify.
+  identity/certificate is retained;
+- do not use smooth Picard rigidity on singular spectral curves without first
+  normalizing/desingularizing them or using the appropriate generalized
+  Jacobian;
+- lower-degree Keller descent is not terminal until its lift/minimality step is
+  proved;
+- after two serious no-delta cycles on one mechanism, diversify.
 
 The finite-normalization/boundary route remains independent. The
 original-coefficient radical certificate remains a valid terminal consumer but
