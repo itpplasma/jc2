@@ -32,12 +32,12 @@ conditional criterion or normalized-tail certificate is not terminal progress.
 
 ## Current universal p,q toolkit
 
-For the full monic approximate-root state
+For the monic approximate-root state
 
     A=D^p+sum_(h=0)^(p-2) C_h D^h,   deg C_h<beta,
 
-the repository has the finite D-adic block calculus, differential/mixed
-ladders, Euclidean/Hankel recursions, actual-Laurent bounds, and canonical tail
+the repository has finite D-adic block calculus, differential/mixed ladders,
+Euclidean/Hankel recursions, actual-Laurent bounds and the canonical tail
 
     R_1=...=R_(p-1)=0,
     R_p=sigma*t+rho,   rho in C,
@@ -46,10 +46,9 @@ with no claim that later `R_k` vanish.
 
 At proper-power endpoints the p-root digits compress to gcd-root digits. For
 the 2:3 branch this gives explicit two-ended square-convolution defects. Global
-vanishing of all such defects would force A=G^2 globally and contradict the
-nonzero scalar Jacobian. The universal producer still missing is a theorem
-forcing defect vanishing or strict degree loss from the canonical pre-scalar
-equations.
+vanishing of all defects would force A=G^2 and contradict the nonzero scalar
+Jacobian. The universal producer still missing is a theorem forcing defect
+vanishing or strict degree loss from the canonical pre-scalar equations.
 
 ## Current direct frontier: primitive 2:3, lambda=0
 
@@ -60,51 +59,67 @@ nonprimitive `G=J^e` branches. In the lambda=0 branch
     N^2=H Q+R,
     [N,Q]-2[H,R]=(8/3)J !=0.
 
-The first intermediate band has `R in C[t^beta]`, strong degree collapse,
-square-resultant parity, beta-step integral identities, and spectral/Picard
-reduction.
+The first intermediate band has `R in C[t^beta]`, degree collapse,
+square-resultant parity, beta-step integrals and spectral/Picard compression.
 
-Closed at beta=5,s=12:
+Closed at the two cheapest genuine tuples:
 
-- complete degree-five squarefree torsion branch;
-- degree-ten zero-root nonsquare normalized Cantor e=0/e=1 branch;
-- at the genuine cheapest tuple `(alpha,beta,p,q)=(4,5,8,12)`, every degree-ten
-  perfect-square remainder branch by the universal endpoint valuation theorem.
+- `(4,5,8,12)`: beta=5,s=12,degR=5 squarefree branch; beta=5,s=12,degR=10
+  squarefree/zero-root nonsquare/perfect-square branch, hence the entire r10
+  branch;
+- `(5,7,6,9)`: beta=7,s=13,degR=7 squarefree branch (Cantor e=2 and e=3 are
+  both closed); beta=7 degree-14 squarefree and perfect-square subbranches.
 
-The perfect-square theorem is
+### Perfect-square structural theorem
+
+For every primitive 2:3 lambda=0 branch with d>=3 and
+`R=gamma^2(t^beta-tau)^2`, the signed-strip first normal order obeys
 
     d*Delta < ord_x(Nhat) <= ((4*d-2)/3)*Delta,
-    Delta=beta-alpha,
+    Delta=beta-alpha.
 
-for every primitive 2:3 lambda=0 branch with `d>=3` and
-`R=gamma^2(t^beta-tau)^2`. It is independent of spectral split degree. It also
-closes every degree-fourteen perfect-square branch at the next genuine tuple
-`(5,7,6,9)`. The other six recorded tuples reduce to finite endpoint-order
-sets.
+The interval is empty at `(4,5,8,12)` and `(5,7,6,9)`. At the other six
+recorded tuples it leaves only finite endpoint-order sets. Do not generalize the
+empty-window conclusion beyond the tuple where the integer interval is empty.
+
+### Finite-torsion determinant mechanism
+
+For beta=7,s=13,r=7 the finite spectral classes e=2 and e=3 are both empty.
+The reusable pattern is:
+
+1. use the universal low-order bracket to prove safe nonvanishing;
+2. solve the monic high square-root rows;
+3. use the forbidden t^12 row plus four homogeneous beta-step rows;
+4. pass to source-invariant coordinates so the rows become linear in a short
+   list of auxiliary monomials such as `(Y,Y*p14,Y^4)`;
+5. take augmented determinants without dividing a rank minor;
+6. two parameter-free invariant polynomials have gcd one, forcing the
+   invariants constant and contradicting a nontrivial source character.
+
+This mechanism should be tested for uniform all-beta finite-torsion closure,
+not merely repeated as casework.
 
 ### Cheapest live case
 
-The next exact discriminator is now
+The next exact discriminator is
 
-    beta=7, d=3, g=21, s=13, deg R=7,
-    R=c7*t^7+c0, c7*c0!=0,
-    Cantor e=2,
+    beta=7,d=3,g=21,s=13,deg R=14,
+    R=t^7(c14*t^7+c7), c14*c7!=0,
 
-at the next genuine tuple `(alpha,beta,p,q)=(5,7,6,9)`. The universal low-order
-bracket already gives `v1=0`, `v2!=0`, `U(0)!=0`. After this comes Cantor e=3.
-Use these classes to seek an all-beta torsion/scalar-bracket obstruction rather
-than merely repeat beta5 elimination.
+at `(alpha,beta,p,q)=(5,7,6,9)`. Its squarefree part is closed by the smooth
+spectral obstruction and its perfect-square part by the valuation window, so
+this is the remaining zero-root nonsquare singular branch. Normalize the
+spectral curve first; do not apply smooth Picard rigidity to the singular model.
 
 ### Scalar-R terminal leverage
 
-- **SCALAR-DESCENT:** `scalar-remainder-lift-pde.md` proves that once `(N,Q)` is
-  an original-plane polynomial coordinate pair, `H=h(N,Q)` satisfies
-  `h h_N+2N h_Q=0` and is constant. Only original-plane polynomial descent /
-  coordinate recognition remains.
-- **SCALAR-DEGREE:** `scalar-remainder-quartic-field.md` proves every scalar-R
-  branch has exact quartic intermediate field `C(N,Q)=C(A,B,H)` and forces
-  `4 | mu`. Attack this independently through finite-normalization/boundary
-  data.
+- **SCALAR-DESCENT:** once `(N,Q)` is an original-plane polynomial coordinate
+  pair, `scalar-remainder-lift-pde.md` forces `H=h(N,Q)` constant via
+  `h h_N+2N h_Q=0`. Only original-plane polynomial descent/coordinate
+  recognition remains.
+- **SCALAR-DEGREE:** every scalar-R branch has exact quartic intermediate field
+  `C(N,Q)=C(A,B,H)` and forces `4 | mu`. Attack this independently with the
+  normalization/boundary route.
 
 Do not treat a coefficient-field lower Keller pair or a source-root invariant
 pair as an original-plane polynomial pair.
@@ -113,26 +128,25 @@ pair as an original-plane polynomial pair.
 
 ### Cheap discriminator
 
-1. beta=7,s=13,r=7 Cantor e=2;
-2. beta=7,s=13,r=7 Cantor e=3;
-3. beta=7,s=13,r=14 zero-root nonsquare singular branch (squarefree and the
-   perfect-square part are already closed at `(5,7,6,9)`);
-4. beta=5,s=13 singular/torsion branches.
+1. beta=7,s=13,r=14 zero-root nonsquare singular branch;
+2. beta=5,s=13,r=15 singular branches;
+3. beta=5,s=13,r=5 torsion classes;
+4. beta=5,s=13,r=10.
 
-Closed beta=5,s=12 cases are regression controls only.
+Closed beta5,s12 and beta7,s13,r7 cases are regression controls only.
 
 ### Terminal leverage
 
 Continuously seek universal statements that delete whole families:
 
-1. an all-beta torsion/scalar-bracket obstruction;
-2. a uniform normalization/generalized-Jacobian treatment of singular
+1. all-beta finite-torsion augmented-determinant obstruction;
+2. uniform normalization/generalized-Jacobian treatment of singular
    `R in C[t^beta]`;
 3. SCALAR-DESCENT or SCALAR-DEGREE closure;
 4. primitive `lambda!=0` and nonprimitive perfect-power endpoint closure;
 5. arbitrary-p,q tail-to-digit-defect divisibility/degree loss;
-6. marked-factor/opposite-end closure of the finite perfect-square order sets
-   left at the other six tuples.
+6. marked-factor/opposite-end closure of the finite perfect-square order sets at
+   the other six tuples.
 
 A cheap case should be preferred when it tests, falsifies, or generates one of
 these mechanisms. Cost ordering must never redefine the terminal mission.
@@ -150,8 +164,7 @@ Never:
 - infer global square-convolution from endpoint square-convolution;
 - apply smooth Picard rigidity directly to a singular spectral curve;
 - promote coefficient-field descent to plane polynomial descent;
-- treat an empty perfect-square endpoint-order window at one tuple as a theorem
-  for all tuples.
+- treat a tuple-specific empty perfect-square order window as universal.
 
 The finite-normalization/boundary route remains an independent second line. The
 original-coefficient radical certificate remains a terminal consumer without a
@@ -159,10 +172,9 @@ proved general producer.
 
 ## Integration and executable-game rules
 
-One controller owns authoritative edits and promotion. Workers/cluster jobs
-return evidence only. Persist only durable mathematical deltas: theorem,
-counterexample, reusable lemma, route-changing obstruction, verified premise or
-exact restart-relevant decision.
+One controller owns authoritative edits and promotion. Persist only durable
+mathematical deltas: theorem, counterexample, reusable lemma, route-changing
+obstruction, verified premise or exact restart-relevant decision.
 
 `research/game/` is an executable projection, not a second proof graph and not
 mathematical certification. Start every cycle with
@@ -171,10 +183,8 @@ mathematical certification. Start every cycle with
     python3 research/game/run.py fast
     python3 research/game/run.py priorities
 
-Candidate mechanisms make falsifiable predictions before computation. Replay
-against frozen controls. If two mechanisms survive, prefer the cheapest exact
-case on which they disagree while keeping the terminal-leverage lane live.
-Passing finite replay never promotes a theorem.
+Candidate mechanisms make falsifiable predictions before computation. Passing
+finite replay never promotes mathematical evidence.
 
 **Mandatory diversification:** after two serious cycles on the same mechanism
 ending in `NO_DELTA`, `RETURNS_TO_HARD_CORE`, or the same uncontrolled premise,
@@ -183,7 +193,7 @@ choose by an exact discriminator.
 
 **Persistent mission loop:** every theorem, obstruction, experiment, commit or
 push is a checkpoint. After each genuine mathematical delta: integrate, check,
-commit/push, recompute the first unresolved dependency from the terminal JC2
-mission, and continue. Stop only at a fully integrated proof of original JC2, a
-verified genuine Keller counterexample, or a precisely identified unavailable
-external input leaving no executable route.
+commit/push, recompute the first unresolved dependency from terminal JC2, and
+continue. Stop only at a fully integrated proof of original JC2, a verified
+genuine Keller counterexample, or a precisely identified unavailable external
+input leaving no executable route.
