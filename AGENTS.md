@@ -116,7 +116,7 @@ farther and remains OPEN.
 | p=6,q=9 polynomial-part and source-descent exclusions | Valid at stated remainder ranges; not universal | research/polynomial-part-carry-20260910/ and research/second-polynomial-quotient-20260910/ |
 | p=6,q=9 next remainder R3 | OPEN but structurally sharper | research/next-69-remainder-20260911/ |
 | Massive finite-field block search | Completed; 4,089,600 samples, 1,704 verified artifacts, exactly two modular survivors | research/general-pq-carry-20260911/search/massive-README.md |
-| Exact replay of massive survivors | Scalar-tail consistency proved for D=t^3+ct,L=t^2+c,E=0; source descent not tested | search/massive-survivor-report.md |
+| Exact replay of massive survivors | The two records pass the searched rows but fail the full tail at order 25: \([t^{-25}]S=-7/384\); no source-descent branch remains | search/massive-survivor-report.md |
 | Two-ended resultant integer squeeze | Repaired inequality still too weak; not a proof mechanism | PLAN.md and historical two-ended packet |
 | Coefficient-cover cyclicity as geometric monodromy | Refuted; coefficient, source-root, and Keller covers differ | PLAN.md and residual globalization history |
 | Fixed row-minor restoration | Fixed template fails; degree-adapted low-remainder obstruction survives only in its stated family | research/row-template-restoration-20260910/ |
@@ -171,9 +171,11 @@ The massive result is now integrated in
 research/general-pq-carry-20260911/search/massive-summary-20260911.json:
 all 1,704 artifacts are valid. Exactly two samples were modularly consistent;
 both are the same beta=3 sparse family. The exact replay is run with
-uv run --with sympy python search/replay_massive_survivor.py. It is a scalar
-control only; source descent and any relationship to a genuine Keller map are
-still open.
+uv run --with sympy python search/replay_massive_survivor.py. The replay
+checks the searched rows and then probes orders 1 through 40; each record has
+its first omitted nonzero coefficient at order 25, \(-7/384\). They are
+truncated-tail controls, so no source-descent or genuine Keller-map analysis
+is required for them.
 
 ## Formalization, proof map, overview, and Palomar plan
 

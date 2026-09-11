@@ -15,8 +15,8 @@ replay for (c=1,525,606) is in
 
     uv run --with sympy python replay_massive_survivor.py
 
-It proves the scalar-tail relation over characteristic zero for this family.
-With effective indices ordered as
+The exact replay initially proves the first 16 negative-tail equations over
+characteristic zero. With effective indices ordered as
 
     -5,-4,-3,-2,-1,1,2,3,4,5,7,8
 
@@ -26,8 +26,22 @@ the nonzero Magnus coefficients are
 a_{-4}=\frac1{16},\qquad a_4=-\frac{9c}{16},\qquad a_9=1.
 \]
 
-This is an exact scalar-tail survivor, not a JC2 counterexample. The replay
-does not establish the original polynomial source descent, and the degree
-sector is far below the current residual frontier. It must be classified as a
-composition/known excluded control or separately tested against source descent
-before it can inform the unrestricted problem.
+That finite consistency is not a full scalar-tail solution. Extending the same
+binomial recurrence through negative orders \(1,\ldots,40\) gives, for each of
+\(c=1,525,606\),
+
+\[
+ [t^{-1}]S=\cdots=[t^{-24}]S=0,
+ \qquad [t^{-25}]S=-\frac7{384}.
+\]
+
+The first nonzero coefficient is independent of \(c\). The exact replay and
+the 40-row coefficient list are stored in
+`massive-survivor-replay-20260911.json`; the checker is
+`replay_massive_survivor.py` and is run with the `uv` command above.
+
+The records therefore are truncated-tail controls, not scalar survivors. They
+also have the composition-shaped identity \(D=tL\) and \(E=0\), but no source
+descent or Keller interpretation is relevant after the order-25 failure. The
+massive campaign has produced no full scalar component requiring a separate
+Kummer/descent analysis.

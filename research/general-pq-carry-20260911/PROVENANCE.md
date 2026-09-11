@@ -111,9 +111,12 @@ acluster job 21750374. All 1,704 compressed artifacts passed sidecar/hash
 verification. The merged bounded summary is committed in
 `search/massive-summary-20260911.json`; raw order vectors remain at the
 cluster roots recorded in `search/massive-launch.json`. The reducer found two
-modularly consistent records, both in the same sparse beta=3 family. An exact
-scalar-tail replay is committed, but source descent remains untested. No
-finite-field result is promoted to characteristic-zero or JC2 evidence.
+modularly consistent records, both in the same sparse beta=3 family. The exact
+replay checks their finite search rows and then finds the first omitted
+negative-tail coefficient at order 25, \(-7/384\), for every exact test value
+of \(c\). They are therefore truncated-tail controls, not full scalar
+survivors; no source-descent branch remains to test. No finite-field result is
+promoted to characteristic-zero or JC2 evidence.
 
 The repository explicitly preserves the false leading-degree proxy in
 `actual-first-orders.md` as a refutation control. That failure is binding:

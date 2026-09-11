@@ -49,8 +49,10 @@ The pilot modular campaign completed with full rank and no modularly consistent
 sample. The massive follow-up completed with 4,089,600 sampled systems and
 1,704 verified compressed artifacts. It found exactly two modularly consistent
 records, both in the sparse beta=3 family described in the committed exact
-replay. This remains conjecture-mining evidence only; source descent and any
-JC2 interpretation are untested.
+replay. The replay now probes the omitted rows and finds the common first
+nonzero coefficient \([t^{-25}]S=-7/384\), so the records are truncated-tail
+controls rather than full scalar survivors. No source-descent or JC2
+interpretation remains attached to them.
 
 ## p=6,q=9 frontier track
 

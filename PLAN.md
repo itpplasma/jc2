@@ -149,11 +149,14 @@ The pilot was superseded by a completed massive follow-up: 1,704 tasks with
 split between scluster job 2617935 and acluster job 21750374. All 1,704
 compressed artifacts passed receipt/hash verification, and the streaming
 reducer found two modularly consistent records. Both are the sparse
-\((p,q,\beta,s)=(6,9,3,2)\) family \(D=t^3+ct,L=t^2+c,E=0\); an exact
-characteristic-zero scalar replay is recorded in
+\((p,q,\beta,s)=(6,9,3,2)\) family \(D=t^3+ct,L=t^2+c,E=0\). Exact
+characteristic-zero replay confirms the searched rows but finds
+\([t^{-25}]S=-7/384\) after 24 vanishing rows, for \(c=1,525,606\); they are
+therefore truncated-tail controls, not full scalar survivors. The result is
+recorded in
 [massive-survivor-report.md](research/general-pq-carry-20260911/search/massive-survivor-report.md).
-Source descent is untested, so this is a control/survivor classification, not
-a JC2 counterexample or a universal positive result. The merged bounded
+No source-descent analysis is needed for these records after that failure. The
+merged bounded
 summary is [massive-summary-20260911.json](research/general-pq-carry-20260911/search/massive-summary-20260911.json);
 complete order vectors remain in the cluster run roots recorded by
 [massive-launch.json](research/general-pq-carry-20260911/search/massive-launch.json).
