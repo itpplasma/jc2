@@ -4,350 +4,295 @@
 
 Target: original unrestricted plane Jacobian Conjecture over C, with all four
 polynomial inverse identities, or an exact genuine Keller counterexample.
-Original unrestricted JC2 remains **OPEN**. New paper results below are AUTHOR
-PROOFS unless an explicit independent review says otherwise. Self-checks,
-finite-field searches and normalized-tail certificates are not terminal proof.
 
-The pre-correction dashboard is preserved verbatim at
-`docs/history/PLAN-before-forced-scalar-correction-20260911.md` (original blob
-`ee6342a4198b1a38e9c13cbdde6c3e3a1e5567d4`). Earlier snapshots remain in
-`docs/history/`. The retracted beta=9 R3 degree-drop claim is historical only
-and MUST NOT be reused.
+**Original unrestricted JC2 remains OPEN.** All new arguments below are AUTHOR
+PROOFS unless an explicit independent review says otherwise. Finite computation,
+formal/localized inversion, normalized-tail certificates and generic rank
+statements are not terminal proof.
+
+Historical dashboards are retained in `docs/history/`. In particular the old
+beta=9 `R3` `s-1` degree-drop and the zero sixth/seventh post-scalar polynomial
+parts are RETRACTED and must never be reused.
 
 ## Retained residual setting
 
-The active direct reduction has primitive two-line top forms
+The active reduction has primitive two-line top forms
 
     P_top=(x^alpha y^beta)^p,
     Q_top=(x^alpha y^beta)^q,
     0<alpha<beta, gcd(alpha,beta)=1,
 
-with the recorded rectangle/strip, arithmetic and endpoint conditions. Keep all
-Magnus constants, every original descent condition, marked data and the full
-Jacobian equations. The coefficient cover, source-root cover and actual Keller
-extension remain distinct objects.
+with the recorded rectangle/strip, arithmetic and two-endpoint conditions.
+Retain every Magnus constant, every zero-coefficient stratum, the full original
+polynomial descent constraints, marked data and the full Jacobian equation.
+Coefficient, source-root and Keller-sheet covers remain distinct.
 
-## Best current p,q-independent structure
+## Full D-adic replacement for remainder-degree campaigns
 
-The active reader map is `research/general-pq-carry-20260911/README.md`;
-provenance and prior art are in `PROVENANCE.md` and `LITERATURE.md` there.
-For
+Let D be the monic approximate p-th root, deg D=beta.  The complete remainder
+has the unique finite expansion
 
-    A=D^p+LD+E,
-    S=sum_r a_r A^(r/p),
+    A=D^p+sum_(h=0)^(p-2) C_h D^h,
+    deg C_h<beta.
 
-the repository has exact author proofs for:
+Thus there are p-1 digit polynomials, not an unbounded sequence of remainder
+degrees.  The complete block compiler is
 
-1. block rule
+    k=sum_h (p-h)nu_h-r,
 
-       k=(p-1)i+p j-r;
+with generating function, multi-digit differential integrability
 
-2. one generating function for all normalized block numerators F_k;
-3. differential chain
+    partial_(C_h)F_k=partial_(C_j)F_(k+h-j),
 
-       partial_L F_k=partial_E F_(k+1);
+weighted Euler relation, and the exact full boundary syzygy
 
-4. exact boundary syzygy
+    F_p=-(1/p)sum_(h=1)^(p-2) h C_h F_h.
 
-       F_p=-(L/p)F_1;
+The canonical D-adic negative-tail expansion
 
-5. mixed higher ladder operator relating arbitrary differential/block shifts;
-6. Euclidean quotient chain and Hankel-defect degree drop;
-7. a safe actual-Laurent first-tail lower bound which explicitly avoids the
-   retracted leading-degree proxy;
-8. the post-scalar differential recursion
+    S_-=sum_(k>=1) R_k D^-k,
+    deg R_k<beta
 
-       n T'_(n+k-1)
-       + sum_j ((n+k-j-1)u'_j T_(n+k-j-1)
-                +(n-j)u_j T'_(n+k-j-1)) = 0,
+turns the forced scalar condition exactly into
 
-   hence in particular T'_n=0;
-9. the source-character constant ladder: only one new complex integration
-   constant can enter per beta-block, and only in the constant-in-t carry;
-10. the universal endpoint-mode theorem.  If A_0=H^p,B_0=H^q and r is the
-    first non-compositional x-order before the forced Jacobian order, then
+    R_1=...=R_(p-1)=0,
+    R_p=sigma t+rho,
+    rho=T_(beta p) in C
 
-       r=k Delta,
-       p b-q H^(q-p)a = c_k H^(q-k),
+on an actual depressed branch.  No post-scalar R_k is set to zero.
 
-    for 1<=k<=q;
-11. the nonlinear endpoint Magnus-jet recursion: the scalar c_k above is not a
-    new local parameter.  After earlier columns are removed, the only new
-    endpoint term at x^(k Delta) is the fixed global Magnus column
+The pre-scalar digit map is square: beta(p-1) digit coefficients versus
+beta(p-1) root-block coefficients.  Its Jacobian is not identically zero; at
+the monomial control it has determinant
 
-       a_(q-k) H^(q-k).
+    +/- (a_1/p)^(beta(p-1)).
 
-These are structural inputs, not a universal JC2 obstruction yet.
+Therefore unresolved branches lie on a genuine digit discriminant/endpoint
+locus, not on a generically positive-dimensional carry family.
 
-### Endpoint stop rule
+Relevant files:
+`research/general-pq-carry-20260911/full-d-adic-block-calculus.md`,
+`full-d-adic-boundary-syzygy.md`, `canonical-d-adic-tail-normal-form.md`,
+`generic-digit-jacobian.md`.
 
-The fixed mode
+## Endpoint compression and two-ended digit defects
 
-    x^(k Delta) H^(q-k)
+Put d=gcd(p,q), p=d a, q=d b.  At either proper-power endpoint
 
-contains exactly `(w-kappa)^(Delta(q-k))`, which is precisely the original
-polynomial-descent requirement on the x^(k Delta) target slice.  Therefore
-**local marked divisibility alone cannot eliminate fixed Magnus modes**.  Do
-not repeat that lane.  A further obstruction must use relations among modes,
-post-scalar tails, the opposite endpoint, or the actual finite normalization.
-See `endpoint-mode-descent-saturation.md`.
+    A_0=G^a,
+    B_0=G^b.
 
-## Massive p,q conjecture-mining campaign
+The specialized approximate p-th root equals the approximate d-th root H of G.
+Hence all p-1 endpoint digits are generated by only d-1 gcd-root digits.
 
-The completed massive run contains 1,704 verified artifacts and 4,089,600
-finite-field systems. Exactly two samples were modularly consistent. Both are
-reductions of the same sparse p=6,q=9,beta=3,s=2 family
+For the genuine 2:3 frontier p=2d,q=3d this is the square-convolution locus.
+Explicit homogeneous digit defects Psi are recorded for p=6 and p=8.  Every
+hatted defect is strictly smaller at BOTH ends: divisible by x at the zero end
+and with vanishing top infinity symbol.  If all square defects vanished
+globally, then A=G^2 globally and the scalar Jacobian would vanish at a root of
+G.  Hence every genuine branch must carry a nonzero two-ended digit defect.
 
-    D=t^3+c t, L=t^2+c, E=0.
+Current global hard step in this language:
 
-Exact characteristic-zero replay shows 24 zero negative tails followed by
+> prove that the pre-scalar canonical tail equations force every two-ended digit
+> defect to vanish, or classify an exact defect which survives all source,
+> endpoint and forced-scalar constraints.
 
-    [t^-25]S=-7/384,
+This is the main p,q-independent producer target.
 
-so there is no genuine scalar survivor. The all-c explanation is proved in
-`research/general-pq-carry-20260911/search/truncated-survivor-theorem.md`.
-The finite campaign remains conjecture-mining evidence only.
+## Primitive 2:3 endpoint split
 
-## Retained p=6,q=9 exclusions
+For p=2d,q=3d and primitive endpoint common root G, after target shears the
+endpoint mode theorem plus exact Magnus jets force a large positive-column gap.
+Only one genuine lower positive coefficient can occur:
 
-The earlier author proofs, at their recorded hypotheses, exclude successively
-low approximate-sixth-root remainder bands. In particular, for odd beta>=5,
-fixed Magnus constants and actual source-descending data, the combined proved
-scope reaches
+    B_positive=A^(3/2)+lambda A^(1/2),
+    lambda=a_d.
 
-    deg R < 7 beta/4.
+Thus split:
 
-The exact 5 beta/3 boundary uses source-root character/descent; adjacent open
-bands have stronger scalar exclusions. These are scoped p=6,q=9 results, not a
-whole residual-sector theorem.
+1. `lambda != 0`: one genuine positive Magnus mode remains.  This branch is
+   finite D-adic and still OPEN.
+2. `lambda = 0`: every lower positive effective Magnus column vanishes globally,
+   so
 
-## CORRECTION at beta=9, deg R=16
+       B=(A^(3/2))_+.
 
-The first continuation of `research/next-69-remainder-20260911` incorrectly
-set the sixth and seventh polynomial parts to zero. That crosses the prescribed
-nonzero scalar tail. The correction is frozen in
-`forced-scalar-correction.md` and the old `s-1` R3 degree-drop is explicitly
-RETRACTED in `degree-drop.md`.
+   This branch has the exact square reduction below.
+3. nonprimitive endpoint G=J^e, e>1: endpoint modes are more frequent but the
+   gcd-root digits have extra perfect-power structure.  This branch remains
+   OPEN and must not be folded into the primitive argument.
 
-For n=6 beta the actual target is
+Files: `proper-power-endpoint-modes.md`, `primitive-endpoint-magnus-gap.md`,
+`primitive-zero-lambda-gap.md`.
 
-    T_1=...=T_(n-2)=0,
-    T_(n-1)=sigma !=0.
+## Exact finite square system for primitive lambda=0
 
-Therefore only
+Let H be the approximate square root:
 
-    [D^j S_-]_+=0, 1<=j<=5,
+    A=H^2+N,
+    deg H=g,
+    deg N=s<g.
 
-is available. At j=6,
+Divide
 
-    P6=[D^6 S_-]_+=sigma t+rho,
-    rho=T_n in C.
+    N^2=H Q+R,
+    deg R<g.
 
-Do not use any post-scalar zero-tail equation.
+Then exactly
 
-## Correct beta=9, deg R=16 state
+    B=H^3+(3/2)HN+(3/8)Q
 
-Put beta=9,s=7. The valid first-five equations give
+and
 
-    deg Pi=5, deg N=3, deg Q=1,
-    E=A L+B Pi+C N+D0,
-    H=alpha Pi+beta1 N+gamma Q,
+    [N,Q]-2[H,R]=(8/3)J !=0.                              (SQ)
 
-with eta!=0, C=1/(6eta), and B!=0. Define
+Consequences already proved:
 
-    R1=(3/8)L^2-D Pi,
-    R2=L Pi-D N,
-    R3=L N-D Q.
+- `deg N<g/2` is impossible;
+- if R=0, then `[N,Q]=(8/3)J` is a strict lower-degree polynomial Keller pair;
+- in the first intermediate band
 
-The valid prefix puts R1,R2 in the finite span of L,Pi,N,Q,1 and expresses J
-linearly in R3. Thus R3 is the only new Euclidean remainder at this stage.
+      g/2 <= s < 2g/3,
 
-The corrected forced-scalar carrier is
+  every coefficient of R is complex constant and source symmetry gives
 
-    E6=18 Omega D+LH+E Pi+X1+Y1-18Z7
-      =-18(sigma t+rho).
+      R in C[t^beta].
 
-Its high-degree coefficients and monic Euclidean long division determine
-r_8,...,r_2 of R3 successively; r_1 is determined by sigma. The only remaining
-new coefficient-field carry is the constant term r_0.  The universal
-post-scalar recursion proves rho in C, not an arbitrary rational function.
+If R is t-constant, the same lower-degree Keller pair follows immediately.
 
-The beta=9,deg R=16 family remains OPEN.
+### New degree collapse
 
-## Zero-end reduction of the remaining carry
+For nonconstant `deg R=r`, either the lower-degree Keller pair already occurs,
+or
 
-Use the signed-strip chart
+    r <= 3s-g,
+    deg H_z <= 3s-g-r.
 
-    Delta=beta-alpha,
-    x=z^beta,
-    w=z^Delta t,
+Hence in the non-descent branch
 
-and hatted objects.  At x=0 the small remainder degree and the proper-power
-leading locus force an exact sixth power:
+    H=P(t^beta)+U(z,t),
+    P in C[T] monic,
+    deg U <= 3s-g-r.
 
-    Ahat(0,w)=H(w)^6,
-    Rhat(0,w)=0,
-    H=(w-kappa)^Delta J(w),  deg H=9.
+So all coefficient-field variation of H is confined to one explicitly small
+low-degree polynomial U.
 
-Consequences proved on main:
+### Leading first integral
 
-1. filtered monic division makes the complete quotient chain polynomial;
-2. the first-five equation boosts divisibility to
+Let `u=lc_t(N)`, `R=c t^r+...`, and suppose beta does not divide s.  Then the
+bound on H_z is sharp.  If v is the coefficient of
+`t^(3s-g-r)` in H,
 
-       x^(4Delta+2) | Nhat,
-       x^(4Delta+3) | Qhat,R3hat;
+    (g/3)u^3+2 r c v = C0 in C.
 
-3. the invariant Laurent scalar satisfies
+If beta does not divide 3s, source character forces `C0=0`, so
 
-       ord_x r0 >= -14Delta+3;
+    v=-(g/(6 r c))u^3.
 
-4. let a=ord_x Lhat and U be its first nonzero x-slice.  Then
+This starts a finite descending coefficient recursion rather than a new carry
+hierarchy.
 
-       either a>=ceil((3Delta+1)/2),
-       or deg_w U<=5;
+### Resultant-square invariant
 
-5. original marked multiplicity plus deg_w Rhat<=16 forces early remainder
-   slices to vanish.  For beta=9 the baseline orders improve to
+The same square system gives
 
-       Delta : 1 2 4 5 7 8
-       ord_x Rhat,Lhat >= 1 1 3 4 4 5
+    Res_t(H,R)=Res_t(H,N)^2.
 
-   before using extra marked-root multiplicity;
-6. in the shallow degree-five branch, if b=ord_x Pihat=2a, then
+Source-root symmetry makes `Res_t(H,N)` an element of C(x), x=z^beta.  Hence
+`Res(H,R)` is an exact square in C(x), so every zero/pole valuation is even.
 
-       ord_x Nhat=2a+4Delta,
-       ord_x R3hat=3a+4Delta,
+At the zero endpoint, if the endpoint square root G satisfies `G(0)!=0` and
+`Res(H,R)!=0`,
 
-   and the first R3hat slice has w-degree six;
-7. the highest quotient coefficients form a pure-power ladder.  Writing
-   l7=[w^7]Lhat,
+    ord_x Res(H,R)=-d Delta deg R.
 
-       [w^5]Pihat=(3/8)l7^2,
-       [w^3]Nhat=(3/8)l7^3,
-       [w^1]Qhat=(3/8)l7^4,
+Therefore the branch is impossible whenever
 
-   and the first-five relation gives
+    d*Delta*deg R
 
-       ord_x l7 >= ceil((3Delta+q(Delta))/2),
+is odd.  For beta=7,d=3 and `deg R=7k`, this excludes all odd-Delta, odd-k
+strata under the stated nonvanishing hypotheses.
 
-   with values 2,4,7,9,13,14 for Delta=1,2,4,5,7,8;
-8. if Delta>=4 and H has EXACT marked multiplicity Delta, then no remainder
-   can occur before x^Delta.  Hence every early correction forces
+Complementary branches to attack separately:
 
-       ord_(w-kappa) H >= Delta+1.
+- `G(0)=0`: compute the extra marked-root contribution to the same even
+  resultant valuation;
+- `Res(H,R)=0`: H shares a fixed factor with the constant polynomial R, a
+  candidate for direct degree/composition reduction.
 
-   In particular an early Delta=8 branch forces H=(w-kappa)^9 and therefore
-   kappa=0.
+Files: `primitive-zero-lambda-square-reduction.md`,
+`primitive-zero-lambda-intermediate-band.md`,
+`primitive-zero-lambda-remainder-degree-collapse.md`,
+`primitive-zero-lambda-leading-integral.md`,
+`primitive-zero-lambda-resultant-square.md`,
+`primitive-zero-lambda-resultant-endpoint-parity.md`.
 
-### Finite shallow endpoint shapes
+## Genuine frontier sizes now finite
 
-Combining the root-correction and marked-slice constraints gives:
+Cheapest 2:3 frontiers in the lambda=0 intermediate band:
 
-- Delta=8: first remainder order 4 is impossible; current bound is >=5, and
-  any order <8 forces H to have multiplicity 9;
-- Delta=7: at order a=4 the entire first remainder slice is
+- beta=5,d=4,g=20, 10<=s<=13;
+- beta=7,d=3,g=21, 11<=s<=13.
 
-      R_4=c(w-kappa)^14;
+The degree-collapse theorem leaves only finitely many constant t^beta
+coefficients in R and a low-degree U.  Several beta=7 degree-7 remainder slope
+strata are already removed by the resultant parity theorem.
 
-  the first quotient slice is explicitly linear,
+The full (4,5,8,12) pre-scalar problem is finite as well: seven degree<5 digits,
+canonical equations R_1=...=R_7=0 and forced block
+R_8=sigma t+rho.  The corrected raw-block cutoff is finite (through F_20).
 
-      Pi_8=(3/8)c^2(w-28kappa),
+## Legacy beta=9 low-remainder route
 
-  Nhat first appears at x^36 and R3hat at x^40;
-- Delta=5: order 3 is impossible, hence first order >=4; an order <5 forces
-  extra marked-root multiplicity;
-- Delta=4: order 2 is impossible; at order 3,
+The earlier p=6,q=9 low-remainder theorems remain valid at their stated
+hypotheses and are useful controls.  The beta=9,deg R=16 continuation was
+corrected to carry the forced scalar; only one coefficient-field scalar r0
+remained, with strict two-ended support bounds.  This is no longer the sole
+primary route because the full D-adic calculus now treats the whole remainder
+range at once.
 
-      R_3=(w-kappa)^12 K,  deg K<=2,
+Do not restore the retracted `R3 s-1` claim or zero sixth/seventh polynomial
+parts.
 
-  and any order <4 forces extra marked-root multiplicity.
+## Current first unresolved dependencies
 
-The universal endpoint-mode theorem says that the Delta=7 order-four target
-correction is composition-tangent.  The first new non-compositional direction
-is at x^7 and is exactly the fixed global Magnus mode a_8 H^8.  This mode
-saturates original local descent, so that fact alone is NOT a contradiction.
+Priority A — primitive lambda=0 square core:
 
-## Infinity reduction of r0
+1. Use the marked zero endpoint to compute the even resultant valuation when
+   G(0)=0.
+2. Analyze `Res(H,R)=0` via the fixed common factor and attempt strict degree
+   descent.
+3. Continue the coefficient recursion below the leading first integral; each
+   step should either determine the next coefficient of U/N or kill a constant
+   coefficient of R.
+4. Close the remaining finite beta=5 and beta=7 intermediate cases.
 
-Let
+Priority B — other primitive/nonprimitive branches:
 
-    delta=max_j deg_z(u_j)/j >0.
+5. Feed the single `lambda!=0` positive Magnus mode into the canonical D-adic
+   root-block system and derive its analogue of (SQ).
+6. Use the perfect-power index e>1 to reduce nonprimitive gcd-root endpoints.
 
-The existing infinity theorem gives the proper-power leading symbol
+Priority C — universal termination:
 
-    A_*=G^2.
-
-Let D_* be the leading symbol of the approximate sixth root.  Since
-
-    R_*=G^2-D_*^6,
-    deg_t R_*<=16,
-
-factorization
-
-    G^2-D_*^6=(G-D_*^3)(G+D_*^3)
-
-forces
-
-    G=D_*^3,
-    R_*=0.
-
-Monic division propagates this strict infinity-filtration drop through
-L,Pi,N,Q,R3.  Therefore
-
-    deg_z r0 <162 delta.
-
-Since r0 is source-root invariant, r0 in C(x), x=z^9, and the signed strip has
-delta<=alpha. Hence
-
-    deg_x^+(r0)<=18alpha-1.
-
-Together with the zero-end result,
-
-    supp_x(r0) subset [-14Delta+3, 18alpha-1],
-
-with a stronger lower bound `3a-14Delta` in a shallow degree-five branch.
-This is the first valid two-sided strict support improvement on the same
-remaining scalar carry.  It does not yet empty the band.
-
-## Current primary mathematical task
-
-The active p=6,beta=9 task is now finite-dimensional:
-
-    close r0 and the finite endpoint slices without reintroducing
-    arbitrary carry functions.
-
-Highest-priority attacks:
-
-1. propagate the FIRST nonzero infinity graded correction through the quotient
-   chain and identify its fixed Magnus mode, not just its support bound;
-2. use the finite shallow endpoint shapes above together with fixed Magnus
-   coefficients and the next non-saturated tail relation;
-3. combine the finite Laurent band for r0, rho in C, and the one-complex-
-   constant-per-beta-block theorem to force composition or a source-character
-   contradiction;
-4. if a local endpoint mode merely saturates original descent, STOP that local
-   lane and use global/tail information instead.
-
-Parallel p,q task: upgrade the block generating function, differential/ladder
-identities, endpoint-mode theorem and Euclidean-Hankel chain into a recursive
-statement forcing either composition, a controlled fixed-Magnus mode, or a
-source-character obstruction for arbitrary admissible p,q.
+7. Prove a tail-to-digit-defect divisibility/degree-loss theorem.  Global
+   vanishing of all square defects gives an immediate scalar-Jacobian
+   contradiction, so this would be a p,q-independent producer.
 
 ## Mandatory guardrails
 
 - Do not aim at universal scalar-tail emptiness; abstract scalar solutions are
   known.
+- Do not set any tail after the prescribed `T_(n-1)` scalar to zero.
+- Do not infer Laurent order from leading t-degree of a negative D-power.
 - Do not identify coefficient, source-root and Keller-sheet covers.
-- Do not infer actual Laurent order from leading t-degree of a negative D-power.
-- Do not call a partial/truncated tail solution a survivor.
-- Do not reuse the retracted R3 `s-1` degree-drop claim.
-- Do not set any tail after T_(n-1) to zero.
-- Preserve all zero-coefficient strata, fixed-Magnus hypotheses and original
-  descent equations.
-- Fixed endpoint Magnus modes exactly saturate local marked descent; a repeated
-  one-end divisibility check is not a producer.
-- Stop a route if its next statement merely renames the residual JC2 hard core.
+- Preserve all zero-coefficient strata and fixed-Magnus hypotheses.
+- The old derivative-resultant interval squeeze is closed/refuted; the new
+  square resultant `Res(H,R)=Res(H,N)^2` is a different invariant.
+- Local marked divisibility alone cannot kill fixed endpoint Magnus modes.
+- If two serious cycles return to the same uncontrolled premise, diversify.
 
-The independent same-branch boundary-valuation route remains the second active
-line. The universal original-coefficient radical certificate remains a valid
-terminal consumer but still lacks a proved producer.
+The finite-normalization/boundary route remains an independent second line.
+The original-coefficient radical certificate remains a valid terminal consumer
+but still lacks a universal producer.
