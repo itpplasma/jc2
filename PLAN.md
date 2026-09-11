@@ -134,7 +134,7 @@ claimed by this run.
 The new [general p,q search packet](research/general-pq-carry-20260911/search/README.md)
 completed both cluster shards (1,392 tasks, 33,408 finite-field samples) and
 reverified every artifact by its SHA-256 sidecar. Every sampled matrix had
-rank (p+q-3); no sample was modularly consistent. This is conjecture-mining
+rank \(p+q-3\); no sample was modularly consistent. This is conjecture-mining
 evidence only. The retained [pattern report](research/general-pq-carry-20260911/search/pattern-report.md)
 records a candidate first-tail-order lower bound and modal formula that matched
 all 14,504 dense column/settings and had no violation among 376,320 dense
@@ -149,7 +149,7 @@ The pilot was superseded by a completed massive follow-up: 1,704 tasks with
 split between scluster job 2617935 and acluster job 21750374. All 1,704
 compressed artifacts passed receipt/hash verification, and the streaming
 reducer found two modularly consistent records. Both are the sparse
-\((p,q,\beta,s)=(6,9,3,2)\) family (D=t^3+ct,L=t^2+c,E=0); an exact
+\((p,q,\beta,s)=(6,9,3,2)\) family \(D=t^3+ct,L=t^2+c,E=0\); an exact
 characteristic-zero scalar replay is recorded in
 [massive-survivor-report.md](research/general-pq-carry-20260911/search/massive-survivor-report.md).
 Source descent is untested, so this is a control/survivor classification, not
