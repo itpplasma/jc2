@@ -48,6 +48,10 @@ Read in this order:
 15. `primitive-lambda-target-translation.md` — constant target translation
     removes the primitive `A^(1/2)` Magnus coefficient while retaining all
     later columns and transporting the four inverse identities.
+16. `square-defects-are-euclidean-remainder.md` — identifies the 2:3 digit
+    defects with the Euclidean square normal remainder.
+17. `primitive-zero-lambda-beta5-low-balance-saturation.md` — forces all four
+    low beta5 balances onto one exact saturated divisor locus.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

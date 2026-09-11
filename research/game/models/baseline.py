@@ -44,6 +44,8 @@ OBSERVATIONS = {
     "balanced-leading-saturation": {"universal_identity": True, "cube_defect_killed_by_leading_balance": False, "beta5_exact_degree_control": True, "marked_factor_compatible": True, "opposite_endpoint_or_next_jet_needed": True},
     "constant-tail-resonance-refinement": {"normal_order_bound": "rho>4*delta/3", "beta5_min_rho": 6, "beta7_s14_constant_term_repaired": True, "beta5_closed": False},
     "primitive-lambda-target-translation": {"lambda_prime": "lambda-3*c/2", "normalizing_c": "2*lambda/3", "later_columns_retained": True, "primitive_lambda_nonzero_separate_branch": False},
+    "square-defects-euclidean-remainder": {"ratio": "2:3", "defect_ideal_equals_square_remainder_ideal": True, "independent_routes": False, "global_N_vanishing_proved": False},
+    "beta5-low-balance-saturation": {"orders": [3, 6, 9, 12], "degrees_r_q_n": [2, 8, 14], "divisor_identity": "q^3=36*G*r^2", "leading_system_closed": False},
     "beta7-s14-plane-descent": {"tuple": [5, 7, 6, 9], "s": 14, "H_N_Q_in_Cxy": True, "R_form": "r(x) in x*C[x]", "remaining_system_closed": False, "Keller_pair_asserted": False},
     "beta7-s14-closure": {"tuple": [5, 7, 6, 9], "s": 14, "branch_empty": True, "mechanisms": ["odd resultant parity", "Mason-Stothers", "endpoint UFD factorization"], "evidence_class": "AUTHOR_PROOF", "independent_review": False},
 }

@@ -66,6 +66,12 @@ admissible `p,q`.
 The W4 deep-tail/dual-prime search packet is a discriminator only. It may falsify
 candidate mechanisms; it is never mathematical evidence by itself.
 
+For every `p=2d`, the square-convolution digit defects are exactly, up to an
+invertible triangular rational change, the `d` coefficients of the Euclidean
+square remainder `N` in `A=H^2+N`. Thus forcing the square defects to vanish and
+forcing the square-core normal defect to vanish are the same 2:3 producer, not
+independent mechanisms.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:
@@ -257,6 +263,11 @@ satisfy both `n^2=Gq` and the full balanced bracket identically for every
 also satisfies the marked factor. Thus the leading balance plus one-end marked
 descent cannot kill `D`; this route is a permanent negative control. A next
 jet, genuine opposite-end transport, or a different global producer is needed.
+
+At beta5,s14 the four low balances `a=3,6,9,12` are forced, not merely allowed,
+onto this exact saturation locus: degree and divisor comparison give
+`deg(r,q,n)=(2,8,14)`, `q^3=36Gr^2`, and `n=q^2/(6r)`. They are one next-jet
+problem and must not be reopened as four leading coefficient systems.
 
 The only normal-order interval where this conclusion need not hold is
 

@@ -107,6 +107,12 @@ nodes:
     depends_on: [direct-full-d-adic-state]
     result: proper-power endpoints compress to d-1 gcd-root digits; explicit two-ended defects lose support at both ends; global square-defect vanishing contradicts nonzero J in 2:3 branch
     missing: universal producer forcing global defect vanishing or strict degree loss
+  - id: direct-square-defect-remainder-identification
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/square-defects-are-euclidean-remainder.md
+    depends_on: [direct-two-ended-digit-defects]
+    result: for p=2d the square-convolution defect ideal is generated triangularly by the d coefficients of the unique Euclidean square remainder N in A=H^2+N
+    boundary: identifies two routes but does not force the two-ended normal defect N to vanish
   - id: direct-lambda-zero-square-core
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-square-reduction.md, research/general-pq-carry-20260911/primitive-zero-lambda-intermediate-band.md, research/general-pq-carry-20260911/primitive-zero-lambda-remainder-degree-collapse.md, research/general-pq-carry-20260911/primitive-zero-lambda-resultant-square.md]
@@ -168,6 +174,12 @@ nodes:
     depends_on: [direct-balance-cube-defect]
     result: the full balanced leading system is identically saturated by n=q^2/(6r), G=q^3/(36r^2); a primitive beta5 degree-sharp marked example survives
     boundary: this is not a Keller branch; next jets, opposite-end transport or a genuinely different global producer are required
+  - id: direct-beta5-low-balance-saturation
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-beta5-low-balance-saturation.md
+    depends_on: [direct-balance-cube-defect, direct-balanced-leading-saturation]
+    result: beta5,s14 balances a=3,6,9,12 force deg(r,q,n)=(2,8,14), q^3=36Gr^2 and n=q^2/(6r)
+    boundary: all four orders reduce to one saturated next-jet/opposite-end problem, not a closure
   - id: direct-constant-tail-resonance
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-constant-tail-resonance.md
@@ -247,7 +259,7 @@ nodes:
     result: quartic integrality forces original-plane polynomial descent; strict degree descent plus PDE excludes every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-constant-tail-resonance, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
+    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-beta5-low-balance-saturation, direct-constant-tail-resonance, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
     missing: next-jet or opposite-end closure of the saturated cube-defect family; narrow endpoint resonance closure; constant-tail next-jet theorem; beta7 s>=15 higher-band closure; nonprimitive perfect-power; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
     rule: prioritize universal family theorems; finite cases are discriminators only
     result_if_closed: eliminate residual counterexample mechanisms while preserving unrestricted quantifiers and feed terminal inversion suffix
