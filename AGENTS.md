@@ -30,170 +30,134 @@ conditional criterion or normalized-tail certificate is not terminal progress.
 8. Do not start formalization/Palomar work before a paper-level unrestricted
    producer exists and has been independently reviewed.
 
-## Current universal p,q toolkit
+## Universal p,q toolkit
 
-For the monic approximate-root state
+For
 
-    A=D^p+sum_(h=0)^(p-2) C_h D^h,   deg C_h<beta,
+    A=D^p+sum_(h=0)^(p-2) C_h D^h, deg C_h<beta,
 
-the repository has finite D-adic block calculus, differential/mixed ladders,
-Euclidean/Hankel recursions, actual-Laurent bounds and the canonical tail
+the canonical D-adic negative tail satisfies
 
     R_1=...=R_(p-1)=0,
-    R_p=sigma*t+rho,   rho in C,
+    R_p=sigma*t+rho, rho in C,
 
-with no claim that later `R_k` vanish.
+and no later R_k is set to zero. Proper-power endpoints compress to gcd-root
+digits. In the 2:3 branch, global vanishing of all explicit two-ended square
+defects would force A=G^2 and contradict the nonzero scalar Jacobian.
 
-At proper-power endpoints the p-root digits compress to gcd-root digits. For
-the 2:3 branch this gives explicit two-ended square-convolution defects. Global
-vanishing of all defects would force A=G^2 and contradict the nonzero scalar
-Jacobian. The universal producer still missing is a theorem forcing defect
-vanishing or strict degree loss from the canonical pre-scalar equations.
+## Primitive 2:3 lambda=0 core
 
-## Current direct frontier: primitive 2:3, lambda=0
-
-For `p=2d,q=3d` the primitive endpoint splits into `lambda!=0`, `lambda=0`, and
-nonprimitive `G=J^e` branches. In the lambda=0 branch
+For p=2d,q=3d, the primitive lambda=0 branch satisfies
 
     A=H^2+N,
     N^2=H Q+R,
+    B=H^3+(3/2)HN+(3/8)Q,
     [N,Q]-2[H,R]=(8/3)J !=0.
 
-The first intermediate band has `R in C[t^beta]`, degree collapse,
-square-resultant parity, beta-step integrals and spectral/Picard compression.
+In the first intermediate band R is in C[t^beta], the degree-collapse and
+beta-step integral ladders apply, and the square-resultant identity is retained.
 
-Closed at the two cheapest genuine tuples:
+### Scalar R is now CLOSED
 
-- `(4,5,8,12)`: beta=5,s=12,degR=5 squarefree branch; beta=5,s=12,degR=10
-  squarefree/zero-root nonsquare/perfect-square branch, hence the entire r10
-  branch;
-- `(5,7,6,9)`: beta=7,s=13,degR=7 squarefree branch (Cantor e=2 and e=3 are
-  both closed); beta=7 degree-14 squarefree and perfect-square subbranches.
+`scalar-remainder-complete-descent.md` combines the quartic field theorem and
+the lift PDE. The monic quartic
+
+    H^4-6AH^2+8BH-3A^2+3c=0
+
+makes H integral over C[A,B] and therefore, by normality of C[x,y], an original
+plane polynomial. Then N and Q are original plane polynomials as well. Their
+constant bracket and strict y-degree descent make them an automorphism in the
+standing minimal-counterexample ordering. The PDE
+
+    h h_N+2N h_Q=0
+
+then forces H=h(N,Q) constant, contradiction. Thus every scalar-R branch,
+including R=0, is excluded. Do not list SCALAR-DESCENT or SCALAR-DEGREE as open
+frontiers any longer; the quartic degree-four field remains only a diagnostic.
 
 ### Perfect-square structural theorem
 
 For every primitive 2:3 lambda=0 branch with d>=3 and
-`R=gamma^2(t^beta-tau)^2`, the signed-strip first normal order obeys
+`R=gamma^2(t^beta-tau)^2`, the signed-strip normal order obeys
 
-    d*Delta < ord_x(Nhat) <= ((4*d-2)/3)*Delta,
-    Delta=beta-alpha.
+    d*Delta < ord_x(Nhat) <= ((4*d-2)/3)*Delta.
 
-The interval is empty at `(4,5,8,12)` and `(5,7,6,9)`. At the other six
-recorded tuples it leaves only finite endpoint-order sets. Do not generalize the
-empty-window conclusion beyond the tuple where the integer interval is empty.
+The interval is empty at `(4,5,8,12)` and `(5,7,6,9)`; the other six recorded
+tuples reduce to finite endpoint-order sets.
 
-### Finite-torsion determinant mechanism
+### Closed beta5,s12 and beta7,s13 fronts
 
-For beta=7,s=13,r=7 the finite spectral classes e=2 and e=3 are both empty.
-The reusable pattern is:
+- At `(4,5,8,12)`, beta5,s12 degree-five squarefree and the complete degree-ten
+  branch (squarefree, zero-root nonsquare, perfect-square) are closed.
+- At `(5,7,6,9)`, beta7,s13 degree-seven Cantor e=2/e=3 are both closed by
+  source-invariant augmented-determinant gcd certificates.
+- At the same tuple, beta7,s13 degree-fourteen is fully closed: squarefree by
+  Picard rigidity, perfect-square by the endpoint valuation window, and the
+  zero-root nonsquare normalized e=0/e=1 by the late beta-step equations.
 
-1. use the universal low-order bracket to prove safe nonvanishing;
-2. solve the monic high square-root rows;
-3. use the forbidden t^12 row plus four homogeneous beta-step rows;
-4. pass to source-invariant coordinates so the rows become linear in a short
-   list of auxiliary monomials such as `(Y,Y*p14,Y^4)`;
-5. take augmented determinants without dividing a rank minor;
-6. two parameter-free invariant polynomials have gcd one, forcing the
-   invariants constant and contradicting a nontrivial source character.
+## Cheapest live local frontier: beta5,s13,r15
 
-This mechanism should be tested for uniform all-beta finite-torsion closure,
-not merely repeated as casework.
+The squarefree degree-fifteen branch is already closed. For singular
 
-### Cheapest live case
+    R=P(t^5), deg P=3,
 
-The next exact discriminator is
+`primitive-zero-lambda-beta5-s13-r15-singular-normalization.md` proves that every
+repeated spectral factor is invertible modulo U. Removing the maximal square
+factor leaves only
 
-    beta=7,d=3,g=21,s=13,deg R=14,
-    R=t^7(c14*t^7+c7), c14*c7!=0,
+    Y^2=t              (genus 0),
+    Y^2=t^5-a          (genus 2, a!=0).
 
-at `(alpha,beta,p,q)=(5,7,6,9)`. Its squarefree part is closed by the smooth
-spectral obstruction and its perfect-square part by the valuation window, so
-this is the remaining zero-root nonsquare singular branch. Normalize the
-spectral curve first; do not apply smooth Picard rigidity to the singular model.
+Hence every singular r15 branch reduces to exactly four normalized divisor
+classes:
 
-### Scalar-R terminal leverage
+1. genus-zero e=0;
+2. genus-two e=0;
+3. genus-two e=1;
+4. genus-two e=2.
 
-- **SCALAR-DESCENT:** once `(N,Q)` is an original-plane polynomial coordinate
-  pair, `scalar-remainder-lift-pde.md` forces `H=h(N,Q)` constant via
-  `h h_N+2N h_Q=0`. Only original-plane polynomial descent/coordinate
-  recognition remains.
-- **SCALAR-DEGREE:** every scalar-R branch has exact quartic intermediate field
-  `C(N,Q)=C(A,B,H)` and forces `4 | mu`. Attack this independently with the
-  normalization/boundary route.
+Attack these four pullbacks, preserving their square-factor multiplicity pattern
+and every zero coefficient stratum. Do not return to an arbitrary cubic
+coefficient search.
 
-Do not treat a coefficient-field lower Keller pair or a source-root invariant
-pair as an original-plane polynomial pair.
+## Parallel terminal-leverage frontiers
 
-## Two simultaneous research frontiers
-
-### Cheap discriminator
-
-1. beta=7,s=13,r=14 zero-root nonsquare singular branch;
-2. beta=5,s=13,r=15 singular branches;
-3. beta=5,s=13,r=5 torsion classes;
-4. beta=5,s=13,r=10.
-
-Closed beta5,s12 and beta7,s13,r7 cases are regression controls only.
-
-### Terminal leverage
-
-Continuously seek universal statements that delete whole families:
-
-1. all-beta finite-torsion augmented-determinant obstruction;
-2. uniform normalization/generalized-Jacobian treatment of singular
-   `R in C[t^beta]`;
-3. SCALAR-DESCENT or SCALAR-DEGREE closure;
-4. primitive `lambda!=0` and nonprimitive perfect-power endpoint closure;
-5. arbitrary-p,q tail-to-digit-defect divisibility/degree loss;
-6. marked-factor/opposite-end closure of the finite perfect-square order sets at
-   the other six tuples.
-
-A cheap case should be preferred when it tests, falsifies, or generates one of
-these mechanisms. Cost ordering must never redefine the terminal mission.
+1. promote the beta7 augmented-determinant pattern to a uniform all-beta finite
+   torsion obstruction;
+2. extend singular normalization/generalized-Jacobian control beyond the
+   current cubic/degree-2beta cases;
+3. close primitive lambda!=0 and nonprimitive perfect-power endpoints;
+4. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss; the W4
+   deep-tail dual-prime oracle is a compute plan/oracle, not mathematical
+   evidence;
+5. combine the perfect-square valuation window with marked-factor/opposite-end
+   data for the finite order sets at the other six tuples.
 
 ## Permanent diagnostic guardrails
 
 Never:
 
 - restore the beta=9 `R3` `s-1` degree drop;
-- set sixth/seventh or later post-scalar polynomial parts to zero;
-- infer `r0 in C` from `rho in C`;
+- set unproved post-scalar rows to zero;
 - infer Laurent order from leading D-degree;
 - discard zero strata by saturation;
 - identify coefficient/source-root/Keller-sheet covers;
 - infer global square-convolution from endpoint square-convolution;
 - apply smooth Picard rigidity directly to a singular spectral curve;
 - promote coefficient-field descent to plane polynomial descent;
-- treat a tuple-specific empty perfect-square order window as universal.
-
-The finite-normalization/boundary route remains an independent second line. The
-original-coefficient radical certificate remains a terminal consumer without a
-proved general producer.
+- generalize a tuple-specific empty perfect-square window to all tuples.
 
 ## Integration and executable-game rules
 
 One controller owns authoritative edits and promotion. Persist only durable
-mathematical deltas: theorem, counterexample, reusable lemma, route-changing
-obstruction, verified premise or exact restart-relevant decision.
-
-`research/game/` is an executable projection, not a second proof graph and not
-mathematical certification. Start every cycle with
+mathematical deltas. Start every cycle with
 
     python3 research/game/run.py status
     python3 research/game/run.py fast
     python3 research/game/run.py priorities
 
-Candidate mechanisms make falsifiable predictions before computation. Passing
-finite replay never promotes mathematical evidence.
-
-**Mandatory diversification:** after two serious cycles on the same mechanism
-ending in `NO_DELTA`, `RETURNS_TO_HARD_CORE`, or the same uncontrolled premise,
-stop extending it; generate at least three genuinely different mechanisms and
-choose by an exact discriminator.
-
-**Persistent mission loop:** every theorem, obstruction, experiment, commit or
-push is a checkpoint. After each genuine mathematical delta: integrate, check,
-commit/push, recompute the first unresolved dependency from terminal JC2, and
-continue. Stop only at a fully integrated proof of original JC2, a verified
-genuine Keller counterexample, or a precisely identified unavailable external
-input leaving no executable route.
+Game replay is falsification/regression only, never proof promotion. After two
+serious no-delta cycles on one mechanism, diversify. After every genuine delta:
+integrate, check, commit/push, recompute the first unresolved dependency and
+continue. Stop only at a terminal JC2 proof, a verified genuine counterexample,
+or a precise no-route blocker.
