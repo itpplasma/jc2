@@ -27,6 +27,11 @@ CANDIDATE = {
         "expects_immediate_exclusion": False,
         "next_exact_target": "not primary mechanism",
     },
+    "beta5-s14-higher-band": {
+        "route": "square_recursion",
+        "expects_immediate_exclusion": True,
+        "next_exact_target": "continue coefficient recursion through corrected j=2 row",
+    },
     "lambda-nonzero-812": {
         "route": "square_recursion",
         "expects_immediate_exclusion": False,

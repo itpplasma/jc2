@@ -27,6 +27,12 @@ CANDIDATE = {
         "expects_immediate_exclusion": False,
         "next_exact_target": "not primary mechanism",
     },
+    "beta5-s14-higher-band": {
+        "route": "resultant_square",
+        "expects_immediate_exclusion": False,
+        "reason": "d=4 is even, so endpoint resultant parity alone is silent",
+        "next_exact_target": "combine the corrected j=2 row with fixed-factor data",
+    },
     "lambda-nonzero-812": {
         "route": "resultant_square",
         "expects_immediate_exclusion": False,
