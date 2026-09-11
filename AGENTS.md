@@ -24,10 +24,7 @@ conditional criterion or normalized-tail certificate is not terminal progress.
    distinct.
 6. Original polynomial descent must be explicit. Finite normalization over a
    fraction field is not pole regularity over an integral base.
-7. External papers/repositories may be read and cited, but unlicensed prose,
-   code, tests or figures must not be copied. Follow
-   `docs/external-source-and-copyright-policy.md`.
-8. Do not start formalization/Palomar work before a paper-level unrestricted
+7. Do not start formalization/Palomar work before a paper-level unrestricted
    producer exists and has been independently reviewed.
 
 ## Universal p,q toolkit
@@ -41,119 +38,122 @@ the canonical D-adic negative tail satisfies
     R_1=...=R_(p-1)=0,
     R_p=sigma*t+rho, rho in C,
 
-and no later R_k is set to zero. Proper-power endpoints compress to gcd-root
+and no later `R_k` is set to zero. Proper-power endpoints compress to gcd-root
 digits. In the 2:3 branch, global vanishing of all explicit two-ended square
-defects would force A=G^2 and contradict the nonzero scalar Jacobian.
+defects would force `A=G^2` and contradict the nonzero scalar Jacobian.
+
+The W4 deep-tail/dual-prime machinery is a falsification/discriminator oracle,
+not proof evidence.
 
 ## Primitive 2:3 lambda=0 core
 
-For p=2d,q=3d, the primitive lambda=0 branch satisfies
+For `p=2d,q=3d`:
 
     A=H^2+N,
     N^2=H Q+R,
     B=H^3+(3/2)HN+(3/8)Q,
     [N,Q]-2[H,R]=(8/3)J !=0.
 
-In the first intermediate band R is in C[t^beta], the degree-collapse and
-beta-step integral ladders apply, and the square-resultant identity is retained.
+Established family-level checkpoints:
 
-### Scalar R is now CLOSED
+- scalar R, including R=0, is CLOSED by quartic integral descent + minimality +
+  the lift PDE;
+- the entire first intermediate band `g/2<s<2g/3` is CLOSED universally;
+- in higher bands `R=P(t^beta)+R_var` with `deg R_var<=3s-2g`;
+- only the first two higher-band coefficient rows integrate uniformly. The
+  `j=2` row contains a genuine Wronskian.
 
-`scalar-remainder-complete-descent.md` combines the quartic field theorem and
-the lift PDE. The monic quartic
+**Permanent negative control:** commit `250cb5a` falsifies the idea that
+continuing `j=2,j=3,...` gives a uniform integrable higher-row recursion. Do
+not repair that route by simply computing more rows.
 
-    H^4-6AH^2+8BH-3A^2+3c=0
+## Universal higher-band endpoint trichotomy
 
-makes H integral over C[A,B] and therefore, by normality of C[x,y], an original
-plane polynomial. Then N and Q are original plane polynomials as well. Their
-constant bracket and strict y-degree descent make them an automorphism in the
-standing minimal-counterexample ordering. The PDE
+`primitive-zero-lambda-universal-endpoint-order-trichotomy.md` is the live
+replacement for tuple-by-tuple endpoint-order continuation.
 
-    h h_N+2N h_Q=0
+Put
 
-then forces H=h(N,Q) constant, contradiction. Thus every scalar-R branch,
-including R=0, is excluded. Do not list SCALAR-DESCENT or SCALAR-DEGREE as open
-frontiers any longer; the quartic degree-four field remains only a diagnostic.
+    delta=d*(beta-alpha),
+    a=ord_x Rhat,
+    rho=ord_x Nhat.
 
-### Perfect-square structural theorem
+For every primitive lambda=0 endpoint:
 
-For every primitive 2:3 lambda=0 branch with d>=3 and
-`R=gamma^2(t^beta-tau)^2`, the signed-strip normal order obeys
+- if `a<5delta`, every survivor is either
 
-    d*Delta < ord_x(Nhat) <= ((4*d-2)/3)*Delta.
+      a=3rho
 
-The interval is empty at `(4,5,8,12)` and `(5,7,6,9)`; the other six recorded
-tuples reduce to finite endpoint-order sets.
+  with the exact balance equation, or the sole exceptional resonance
 
-### Closed beta5,s12 and beta7,s13 fronts
+      a=4delta,  leading r(w) in C*;
 
-- At `(4,5,8,12)`, beta5,s12 degree-five squarefree and the complete degree-ten
-  branch (squarefree, zero-root nonsquare, perfect-square) are closed.
-- At `(5,7,6,9)`, beta7,s13 degree-seven Cantor e=2/e=3 are both closed by
-  source-invariant augmented-determinant gcd certificates.
-- At the same tuple, beta7,s13 degree-fourteen is fully closed: squarefree by
-  Picard rigidity, perfect-square by the endpoint valuation window, and the
-  zero-root nonsquare normalized e=0/e=1 by the late beta-step equations.
+- a uniquely leading N,Q bracket is impossible by UFD/primitivity;
+- a uniquely leading H,R bracket has no other solution;
+- if `a>=5delta`, necessarily
 
-### Current higher-band frontier
+      3rho=5delta.
 
-The next higher-band slice is beta5,d=4,g=20,s=14, with
+Hence if `3` does not divide `delta`, the entire delayed branch is empty.
+For beta5,s14, `delta=4`, so the previously open `a>=20` branch is CLOSED;
+only balances `a=3,6,9,12,15,18` and the constant-tail `a=16` resonance remain.
 
-    R=c15*t^15+c10*t^10+c5*t^5+r2(z)*t^2+r1(z)*t+r0(z).
+Exact arithmetic regression:
+`check_universal_endpoint_order_trichotomy.py`.
 
-The AUTHOR-PROOF note
-`primitive-zero-lambda-higher-band-top-two-integrals.md` integrates the first
-two variable-tail rows. Source character forces both constants to vanish here,
-so `r2` and `r1` are determined by the top H,N data; only `r0` remains free at
-this stage. For beta7,d=3,g=21,s=15 the analogous rows determine `r3` and
-`r2`. The `j=2` row has a Wronskian term and is not integrated. Neither
-beta5,s=14 nor beta7,s=15 is closed; independent review remains pending.
+## Universal balance cube-defect theorem
 
-The beta5 `s=14` endpoint-order refinement
-`primitive-zero-lambda-beta5-s14-endpoint-orders.md` gives a further
-AUTHOR-PROOF split. Below scalar order, every nonexceptional leading remainder
-order must balance at `a=3*rho`, so only `a in {3,6,9,12,15,18}` remains;
-the retained exceptional case is `a=16` with constant leading hatted
-remainder coefficient. The delayed case `a>=20` remains open. This is a
-reduction, not a closure.
+`primitive-zero-lambda-balance-cube-defect.md` attacks all nonresonant balance
+orders as one family.
 
-## Earlier singular local frontier: beta5,s13,r15
+At a root of G let
 
-The squarefree degree-fifteen branch is already closed. For singular
+    A=ord G, B=ord q, C=ord r.
 
-    R=P(t^5), deg P=3,
+Outside `r=0`, if
 
-`primitive-zero-lambda-beta5-s13-r15-singular-normalization.md` proves that every
-repeated spectral factor is invertible modulo U. Removing the maximal square
-factor leaves only
+    rho < 4delta/3  or  rho > 3delta/2,
 
-    Y^2=t              (genus 0),
-    Y^2=t^5-a          (genus 2, a!=0).
+one must have
 
-Hence every singular r15 branch reduces to exactly four normalized divisor
-classes:
+    A=3B.
 
-1. genus-zero e=0;
-2. genus-two e=0;
-3. genus-two e=1;
-4. genus-two e=2.
+Therefore globally
 
-Attack these four pullbacks, preserving their square-factor multiplicity pattern
-and every zero coefficient stratum. Do not return to an arbitrary cubic
-coefficient search.
+    **G=T^3 D,
+      D|r^2,
+      deg D<=2 deg r.**
 
-## Parallel terminal-leverage frontiers
+All failure of cubicity is confined to a bounded defect supported on the first
+remainder polynomial.
 
-1. promote the beta7 augmented-determinant pattern to a uniform all-beta finite
-   torsion obstruction;
-2. extend singular normalization/generalized-Jacobian control beyond the
-   current cubic/degree-2beta cases;
-3. close primitive lambda!=0 and nonprimitive perfect-power endpoints;
-4. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss; the W4
-   deep-tail dual-prime oracle is a compute plan/oracle, not mathematical
-   evidence;
-5. combine the perfect-square valuation window with marked-factor/opposite-end
-   data for the finite order sets at the other six tuples.
+For beta5,s14, balance orders rho=1,...,5 are nonresonant; rho=6 is the sole
+normal-order resonance. At a=3,6,9,12 the leading remainder has degree <=2,
+so all four cases reduce simultaneously to
+
+    G=T^3 D2,
+    deg T=6,
+    deg D2=2,
+    D2|r^2.
+
+Do not reopen these four as unrelated coefficient systems. The live theorem
+target is to kill the bounded defect D using marked descent and the opposite
+endpoint. Then treat the narrow resonance and the single constant-tail next
+jet separately.
+
+## Other live terminal mechanisms
+
+In parallel with the universal higher-band attack:
+
+1. close primitive `lambda!=0` retaining delayed positive columns;
+2. close nonprimitive `G=J^e` perfect-power endpoints;
+3. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss;
+4. extend singular/generalized-Jacobian and plane-descent mechanisms where they
+   produce family theorems;
+5. retain the independent normalization/boundary producer route.
+
+Earlier beta5/beta7 spectral/Cantor packets are regression controls unless they
+falsify a proposed family theorem.
 
 ## Permanent diagnostic guardrails
 
@@ -167,7 +167,8 @@ Never:
 - infer global square-convolution from endpoint square-convolution;
 - apply smooth Picard rigidity directly to a singular spectral curve;
 - promote coefficient-field descent to plane polynomial descent;
-- generalize a tuple-specific empty perfect-square window to all tuples.
+- generalize tuple-specific empty windows without the universal hypotheses;
+- treat finite replay or modular search as mathematical certification.
 
 ## Integration and executable-game rules
 
@@ -178,8 +179,11 @@ mathematical deltas. Start every cycle with
     python3 research/game/run.py fast
     python3 research/game/run.py priorities
 
-Game replay is falsification/regression only, never proof promotion. After two
-serious no-delta cycles on one mechanism, diversify. After every genuine delta:
-integrate, check, commit/push, recompute the first unresolved dependency and
-continue. Stop only at a terminal JC2 proof, a verified genuine counterexample,
+After every genuine theorem/obstruction: refresh main, integrate, run the
+applicable checks, commit/push, recompute the first unresolved dependency and
+continue.
+
+Mandatory diversification: after two serious cycles on one mechanism returning
+to the same hard core, stop extending it and select a genuinely different
+mechanism. Stop only at a terminal JC2 proof, a verified genuine counterexample,
 or a precise no-route blocker.
