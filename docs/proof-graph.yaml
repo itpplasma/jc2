@@ -142,6 +142,13 @@ nodes:
     result: for any primitive 2:3 lambda=0 branch with d>=3 and R=gamma^2(t^beta-tau)^2, the signed-strip first normal order obeys d*Delta < r <= ((4d-2)/3)*Delta; no spectral split degree is used
     consequences: all degree-ten perfect-square branches at (alpha,beta,p,q)=(4,5,8,12) are empty; all degree-fourteen perfect-square branches at (5,7,6,9) are empty; the other six tuples reduce to explicit finite endpoint-order sets
     missing: combine marked-factor/opposite-end data to delete the finite order sets at the other tuples
+  - id: direct-beta7-r7-torsion-closure
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s13-r7-e2.md, research/general-pq-carry-20260911/check_beta7_s13_r7_e2_certificate.py, research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s13-r7-e3.md, research/general-pq-carry-20260911/check_beta7_s13_r7_e3_certificate.py]
+    depends_on: [direct-spectral-picard]
+    result: both beta=7,s=13,r=7 torsion classes e=2 and e=3 are empty by parameter-free source-invariant augmented-determinant gcd certificates; the complete squarefree degree-seven branch is closed
+    mechanism: low-order torsion bracket supplies safe nonvanishing; forbidden t^12 row plus four homogeneous beta-step rows linearize in auxiliary monomials and yield two parameter-free augmented determinants with gcd one
+    next: seek a uniform all-beta finite-torsion determinant theorem and attack beta=7,s=13,r=14 zero-root nonsquare singular normalization
   - id: direct-scalar-lift-pde
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/scalar-remainder-lift-pde.md
@@ -161,7 +168,7 @@ nodes:
     result: in beta=5,s=12,r=5 Cantor e=1, v1 is nonzero and the entire v2=0 stratum is impossible; every survivor has v1*v2 nonzero
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-spectral-picard, direct-beta5-r10-normalized-closure, direct-perfect-square-window, direct-scalar-lift-pde, direct-scalar-quartic-field]
+    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-spectral-picard, direct-beta5-r10-normalized-closure, direct-perfect-square-window, direct-beta7-r7-torsion-closure, direct-scalar-lift-pde, direct-scalar-quartic-field]
     missing: all-beta torsion/scalar-bracket obstruction; uniform singular/generalized-Jacobian closure; SCALAR-DESCENT or SCALAR-DEGREE closure; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets
     rule: cheap finite cases are discriminators for universal producers, not substitutes for them
     result_if_closed: eliminate the residual counterexample mechanisms while preserving unrestricted quantifiers and feed the standard terminal inversion suffix
