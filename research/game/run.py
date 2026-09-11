@@ -43,6 +43,8 @@ def status(_args):
         "FALSIFIER": snap["falsifier"],
         "FORBIDDEN INFERENCES": snap["forbidden_inferences"],
         "CHECK": snap["check"],
+        "PROGRAM COMPOSITION": snap.get("program_composition", {}),
+        "FRONTIER SELECTION": snap.get("frontier_selection", {}),
         "MECHANISM DIVERSITY": snap["mechanism_diversity"],
         "MISSION LOOP": snap["mission_loop"],
         "authoritative_source_state": rows,
@@ -50,6 +52,20 @@ def status(_args):
     }
     write_json(payload)
     return 0 if payload["snapshot_fresh"] else 2
+
+
+def priorities(_args):
+    snap = _snapshot()
+    assert_snapshot_fresh(snap)
+    cases = load_candidate_cases()
+    selection = snap.get("frontier_selection", {})
+    write_json({
+        "cheap_discriminator": cases[0] if cases else None,
+        "terminal_leverage": selection.get("terminal_leverage", []),
+        "selection_rule": selection.get("selection_rule"),
+        "non_claim": "Priority ordering is a research heuristic, not mathematical evidence.",
+    })
+    return 0
 
 
 def do_replay(args):
@@ -69,6 +85,7 @@ def fast(_args):
         "snapshot_fresh": True,
         "baseline_replay": result.as_dict(),
         "project_fast_oracles": oracle,
+        "frontier_selection": snap.get("frontier_selection", {}),
         "mechanism_diversity": snap["mechanism_diversity"],
         "mission_loop": snap["mission_loop"],
         "mathematical_certification": False,
@@ -123,7 +140,7 @@ def check_case(args):
 def main():
     parser = argparse.ArgumentParser(description="Executable backend for JC2's math-frontier workflow.")
     sub = parser.add_subparsers(dest="command", required=True)
-    for name, fn in (("status", status), ("fast", fast), ("full", full)):
+    for name, fn in (("status", status), ("fast", fast), ("full", full), ("priorities", priorities)):
         p = sub.add_parser(name)
         p.set_defaults(func=fn)
     p = sub.add_parser("replay")

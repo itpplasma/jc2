@@ -1,9 +1,9 @@
 # General p,q carry programme — reader map
 
-Current scope: structural work on normalized approximate-root tail blocks and
-their Euclidean carry/remainder recursion. Original unrestricted JC2 remains
-open; all new general statements are author proofs unless a separate review
-record says otherwise.
+Current scope: structural work on normalized approximate-root tail blocks,
+Euclidean carry/remainder recursion, endpoint digit defects, and the primitive
+2:3 spectral reduction. Original unrestricted JC2 remains open; all new general
+statements are author proofs unless a separate review record says otherwise.
 
 Read in this order:
 
@@ -11,18 +11,38 @@ Read in this order:
    between classical approximate-root machinery and the present programme.
 2. `PROVENANCE.md` — derivation lineage, commit-level provenance, novelty
    wording, computational-data boundary, copyright/source-use rule.
-3. `proof.md` — universal block compiler and `F_p=-(L/p)F_1` syzygy.
-4. `generating-function.md` — single generating function for all blocks.
-5. `differential-chain.md` and `ladder-operator.md` — universal differential
-   and mixed block-shift identities.
-6. `quotient-hankel.md` — Euclidean quotient chain and Hankel defect degree drop.
-7. `order-lower-bound.md` together with `actual-first-orders.md` — safe Laurent
-   order theorem and the preserved counterexample to the false leading-degree
-   proxy.
-8. `search/` — finite-field conjecture-mining data; never a substitute for the
-   characteristic-zero paper arguments.
-9. `../next-69-remainder-20260911/` — current p=6,q=9 testbed where the general
-   structures meet the next genuine Euclidean remainder.
+3. `proof.md`, `generating-function.md`, `differential-chain.md`, and
+   `ladder-operator.md` — universal block compiler, generating function,
+   differential chain, mixed ladder, and the boundary syzygy.
+4. `quotient-hankel.md`, `order-lower-bound.md`, and
+   `actual-first-orders.md` — Euclidean/Hankel recursion, safe Laurent-order
+   theorem, and the preserved counterexample to the false leading-degree proxy.
+5. `full-d-adic-block-calculus.md` and `canonical-d-adic-tail-normal-form.md` —
+   finite p-1 digit state and the exact forced scalar row with later tails kept.
+6. `two-ended-digit-defects.md` — proper-power endpoint compression and the
+   current arbitrary-p,q producer target.
+7. `primitive-zero-lambda-intermediate-band.md`,
+   `primitive-zero-lambda-remainder-degree-collapse.md`, and
+   `primitive-zero-lambda-resultant-square.md` — the primitive 2:3 lambda=0
+   square core and all-degree first-band structure.
+8. `primitive-zero-lambda-spectral-residue-obstruction.md` and
+   `primitive-zero-lambda-linear-spectral-torsion.md` — Picard/Mumford rigidity
+   and finite cyclic torsion classification.
+9. `primitive-zero-lambda-beta5-r10-singular-normalization.md` — first singular
+   normalization/Cantor compression.
+10. `primitive-zero-lambda-low-r-cantor-cases.md` and
+    `primitive-zero-lambda-beta5-s12-r5-e1-v2zero.md` — the cheapest live
+    torsion cases; the e=1 branch now retains only `v1*v2!=0` and proceeds by
+    weighted normalization `X=v2/v1^2`, `Y=u/v1^2`, `Z=v1^5`.
+11. `search/` — finite-field conjecture-mining data; never a substitute for the
+    characteristic-zero paper arguments.
+12. `../next-69-remainder-20260911/` — retained p=6,q=9 diagnostic lane and
+    source of permanent forced-scalar/retracted-degree controls; it is not the
+    current first gap.
+
+The live priorities, including the cheap-discriminator and terminal-leverage
+lanes, are owned by `../../PLAN.md`. The executable projection is
+`../game/`; neither this reader map nor the game supersedes the dashboard.
 
 Novelty language is deliberately conservative. The permitted statement is:
 

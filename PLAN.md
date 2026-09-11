@@ -224,6 +224,27 @@ Each case is governed by
 
 plus the scalar bracket. There is no remaining functional spectral parameter.
 
+### Cheapest e=1 branch: zero strata now closed
+
+For beta=5,s=12,r=5,e=1 write
+
+    V=v2 t^2+v1 t+v0,   v0^2=c0.
+
+The scalar bracket first forces `v1!=0`. The beta-step top-integral equations
+then exclude the entire `v2=0` stratum without saturation. Hence every surviving
+e=1 branch satisfies
+
+    v1*v2!=0.
+
+The next exact form is the weighted normalization
+
+    X=v2/v1^2,   Y=u/v1^2,   Z=v1^5.
+
+The immediate task is to derive a finite algebraic contradiction or an exact
+survivor in `(X,Y,Z)` while retaining the original coefficient/source-character
+constraints. The zero-stratum result is recorded in
+`primitive-zero-lambda-beta5-s12-r5-e1-v2zero.md`.
+
 ## Singular beta=5,s=12,r=10 branch
 
 For
@@ -249,38 +270,63 @@ are perfect-square spectral branches and remain separate.
 
 ## Current first unresolved dependencies
 
-Priority A — cheapest finite spectral/Cantor cases:
+### Cheap-discriminator lane
 
-1. beta=5,s=12,r=5,e=1;
+1. beta=5,s=12,r=5,e=1 with `v1*v2!=0`: weighted normalization
+   `X=v2/v1^2`, `Y=u/v1^2`, `Z=v1^5`;
 2. beta=5,s=12,r=5,e=2;
 3. beta=5,s=12,r=10 zero-root normalized e=0;
 4. beta=5,s=12,r=10 zero-root normalized e=1;
-5. beta=5,s=12,r=10 perfect-square branch.
-
-Priority B — remaining first-band spectral cases:
-
+5. beta=5,s=12,r=10 perfect-square branch;
 6. beta=7,s=13,r=7,e=2 and e=3;
 7. beta=7,s=13,r=14 singular branches;
 8. beta=5,s=13,r=15 singular branches;
 9. beta=5,s=13,r=5 torsion classes and r=10.
 
-Priority C — descent and other endpoint branches:
+These cases are exact discriminators and finite frontier closures. They are not
+by themselves the terminal strategy.
 
-10. convert scalar-R/lower-degree Keller pairs into a terminal minimality/lift
-    statement or isolate the precise lift obstruction;
-11. Res(H,R)=0 fixed-factor branch;
-12. primitive lambda!=0 finite D-adic deformation;
-13. nonprimitive G=J^e perfect-power endpoint branch.
+### Terminal-leverage lane
 
-Priority D — universal termination:
+Run this lane in parallel with cheap case closure:
 
-14. prove tail-to-digit-defect divisibility/degree loss for arbitrary admissible
-    p,q. Global square-defect vanishing is already terminal for the 2:3 branch.
+A. extract an **all-beta torsion/scalar-bracket obstruction** from the finite
+   spectral classes, rather than proving beta=5 and beta=7 independently;
+B. replace repeated singular casework by a **uniform normalization/generalized-
+   Jacobian argument** for singular `R in C[t^beta]`;
+C. convert scalar-R/lower-degree Keller pairs into a **terminal descent/lift
+   theorem** or isolate the precise lift obstruction;
+D. close primitive `lambda!=0` and nonprimitive `G=J^e` endpoint branches by
+   mechanisms that preserve all later positive columns and perfect-power data;
+E. prove **tail-to-digit-defect divisibility/degree loss for arbitrary admissible
+   p,q**. Global square-defect vanishing is already terminal for the 2:3 branch.
+
+A cheap case has highest research value when it tests, falsifies, or generates
+one of A-E. If several local cases remain but a universal mechanism becomes
+available, the universal mechanism has priority.
+
+## Independent routes
+
+The finite-normalization/boundary route remains an independent second line. Its
+unresolved issue is simultaneous control of the actual retained boundary;
+coefficient-cover cyclicity is not Keller-sheet monodromy.
+
+The universal original-coefficient radical certificate remains a valid terminal
+consumer but still lacks a general producer. Closed CX/property-mining,
+resultant-squeeze and vacuous Hilbert lanes should not be reopened without a new
+theorem or exact falsifier.
 
 ## Game state and guardrails
 
-The executable game has been refreshed to these finite spectral cases. The
-cheapest exact discriminator is `beta5-s12-r5-cantor-e1`.
+`research/game/` is a generated/executable projection of this dashboard and the
+frozen theorem controls. It is compatible with the project-local
+DISCOVER/FALSIFY/REPAIR/REVIEW/INTEGRATE workflow; it is not a second proof graph
+or a source of mathematical promotion.
+
+The cheapest exact discriminator is still `beta5-s12-r5-cantor-e1`, but its
+registered hypotheses must now include `v1*v2!=0`. The game also exposes the
+terminal-leverage lane above so cost ordering cannot silently redefine the
+mission.
 
 Mandatory:
 - never set post-scalar tails to zero;
@@ -295,8 +341,6 @@ Mandatory:
   Jacobian;
 - lower-degree Keller descent is not terminal until its lift/minimality step is
   proved;
-- after two serious no-delta cycles on one mechanism, diversify.
-
-The finite-normalization/boundary route remains independent. The
-original-coefficient radical certificate remains a valid terminal consumer but
-still lacks a universal producer.
+- after two serious no-delta cycles on one mechanism, diversify;
+- a local case closure is not terminal progress unless it closes the first gap
+  or tests a named universal mechanism.

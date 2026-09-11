@@ -128,6 +128,38 @@
       "observation": {"strict_zero_end_loss": true, "strict_infinity_loss": true, "global_defect_vanishing_proved": false, "global_vanishing_would_contradict_nonzero_J": true},
       "evidence": "PAPER_AUTHOR_PROOF",
       "source": "research/general-pq-carry-20260911/two-ended-digit-defects.md"
+    },
+    {
+      "id": "spectral-residue-obstruction",
+      "models": ["baseline"],
+      "case": {"id": "spectral-residue-obstruction", "kind": "lambda-zero-spectral-picard"},
+      "observation": {"squarefree_genus_bounded_nonzero_residue_exists": false, "condition": "degQ<=genus and beta does not divide degQ", "closed_squarefree_strata": ["beta5-s12-r10", "beta7-s13-r14", "beta5-s13-r15"]},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/primitive-zero-lambda-spectral-residue-obstruction.md"
+    },
+    {
+      "id": "linear-spectral-torsion",
+      "models": ["baseline"],
+      "case": {"id": "linear-spectral-torsion", "kind": "lambda-zero-cantor-torsion"},
+      "observation": {"continuous_spectral_parameter_remaining": false, "reduced_classes": "0,+/-T,...,+/-((beta-1)/2)T for odd beta", "beta5_low_r_classes": [1, 2], "beta7_low_r_classes": [2, 3]},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md"
+    },
+    {
+      "id": "beta5-r10-singular-normalization",
+      "models": ["baseline"],
+      "case": {"id": "beta5-r10-singular-normalization", "kind": "lambda-zero-singular-normalization"},
+      "observation": {"zero_root_normalized_genus": 2, "cantor_degrees": [0, 1], "perfect_square_overlaps_separate": true},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-r10-singular-normalization.md"
+    },
+    {
+      "id": "beta5-s12-r5-e1-v2zero",
+      "models": ["baseline"],
+      "case": {"id": "beta5-s12-r5-e1-v2zero", "kind": "lambda-zero-cantor-zero-stratum"},
+      "observation": {"v1_nonzero": true, "v2_zero_stratum_empty": true, "surviving_requires_v1_v2_nonzero": true},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s12-r5-e1-v2zero.md"
     }
   ]
 }

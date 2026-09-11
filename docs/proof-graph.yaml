@@ -63,6 +63,7 @@ nodes:
     warning: sign constraint only; no N-free bound on genus or reducible fibers
   - id: global-producer
     status: OPEN
+    route: boundary
     depends_on: [local-classification, replicated-budget, boundary, conductor-companion, same-normalization-infinity, generic-fiber]
     missing: additional simultaneous constraint on the fixed resolved map and retained companions excluding nonempty boundary; canonical degree alone balances exactly
     must_feed: terminal-consumer
@@ -93,3 +94,46 @@ nodes:
     file: docs/hc4-dc2-frontier-transfer.md
     result: doubled plane maps have Hessian span at most seven, attained by an automorphism; maximal apolar ideal (c,d)^2 has height two
     boundary: H6 and the height-three rank-seven embedding-dimension bound do not close this branch
+
+  # Direct residual / approximate-root route. These nodes coexist with the
+  # boundary route above; neither route is allowed to self-promote.
+  - id: direct-full-d-adic-state
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/full-d-adic-block-calculus.md, research/general-pq-carry-20260911/canonical-d-adic-tail-normal-form.md]
+    result: full approximate-root remainder is p-1 digit polynomials of degree below beta; prescribed scalar boundary is R_1=...=R_(p-1)=0 and R_p=sigma*t+rho with rho in C; later tails are retained
+    warning: finite D-adic state does not itself force global descent or defect vanishing
+  - id: direct-two-ended-digit-defects
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/two-ended-digit-defects.md
+    depends_on: [direct-full-d-adic-state]
+    result: proper-power endpoints compress to gcd-root digits; explicit two-ended defects lose support at both ends; global square-defect vanishing would contradict nonzero J in the 2:3 branch
+    missing: universal producer forcing global defect vanishing or strict degree loss
+  - id: direct-lambda-zero-square-core
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-intermediate-band.md, research/general-pq-carry-20260911/primitive-zero-lambda-remainder-degree-collapse.md, research/general-pq-carry-20260911/primitive-zero-lambda-resultant-square.md]
+    depends_on: [direct-full-d-adic-state]
+    result: primitive 2:3 lambda=0 branch satisfies N^2=HQ+R and [N,Q]-2[H,R]=(8/3)J with R in C[t^beta] in the first intermediate band, degree collapse, beta-step integrals and square-resultant parity
+    boundary: scalar R yields a lower-degree Keller pair but terminal descent/lift is still OPEN
+  - id: direct-spectral-picard
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-spectral-residue-obstruction.md, research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md]
+    depends_on: [direct-lambda-zero-square-core]
+    result: squarefree genus-bounded nonzero residue branches are impossible; linear spectral remainders reduce to a finite cyclic beta-torsion subgroup with no continuous spectral parameter
+    warning: singular curves require normalization or generalized-Jacobian analysis
+  - id: direct-singular-normalization
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-beta5-r10-singular-normalization.md
+    depends_on: [direct-spectral-picard]
+    result: beta=5,s=12,r=10 zero-root singular branch normalizes to genus two and reduces to Cantor degree e=0 or e=1; perfect-square overlaps remain separate
+  - id: direct-beta5-e1-zero-strata
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s12-r5-e1-v2zero.md
+    depends_on: [direct-spectral-picard]
+    result: in beta=5,s=12,r=5 Cantor e=1, v1 is nonzero and the entire v2=0 stratum is impossible; every survivor has v1*v2 nonzero
+    next: weighted normalization X=v2/v1^2, Y=u/v1^2, Z=v1^5
+  - id: direct-terminal-leverage
+    status: OPEN
+    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-spectral-picard, direct-singular-normalization, direct-beta5-e1-zero-strata]
+    missing: all-beta torsion/scalar-bracket obstruction; uniform singular/generalized-Jacobian closure; terminal descent/lift; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer
+    rule: cheap finite cases are discriminators for these producers, not substitutes for them
+    result_if_closed: eliminate the residual counterexample mechanisms while preserving unrestricted quantifiers and feed the standard terminal inversion suffix

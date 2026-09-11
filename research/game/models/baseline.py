@@ -15,6 +15,10 @@ OBSERVATIONS = {
     "lambda-zero-resultant-square": {"identity": "Res(H,R)=Res(H,N)^2", "square_root_field": "C(x)", "all_resultant_valuations_even": True},
     "lambda-zero-resultant-parity": {"under_G0_nonzero_and_resultant_nonzero": "d*Delta*degR_even", "odd_product_excluded": True},
     "two-ended-digit-defects": {"strict_zero_end_loss": True, "strict_infinity_loss": True, "global_defect_vanishing_proved": False, "global_vanishing_would_contradict_nonzero_J": True},
+    "spectral-residue-obstruction": {"squarefree_genus_bounded_nonzero_residue_exists": False, "condition": "degQ<=genus and beta does not divide degQ", "closed_squarefree_strata": ["beta5-s12-r10", "beta7-s13-r14", "beta5-s13-r15"]},
+    "linear-spectral-torsion": {"continuous_spectral_parameter_remaining": False, "reduced_classes": "0,+/-T,...,+/-((beta-1)/2)T for odd beta", "beta5_low_r_classes": [1, 2], "beta7_low_r_classes": [2, 3]},
+    "beta5-r10-singular-normalization": {"zero_root_normalized_genus": 2, "cantor_degrees": [0, 1], "perfect_square_overlaps_separate": True},
+    "beta5-s12-r5-e1-v2zero": {"v1_nonzero": True, "v2_zero_stratum_empty": True, "surviving_requires_v1_v2_nonzero": True},
 }
 
 

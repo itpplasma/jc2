@@ -8,18 +8,20 @@ Every new paper argument is an AUTHOR PROOF until an explicitly independent
 review says otherwise. A finite calculation, formal/localized inverse,
 conditional criterion or normalized-tail certificate is not terminal progress.
 
-## Working rules
+## Authority and working rules
 
-1. Read `PLAN.md`, `docs/target.md`, and the relevant proof-graph node before
-   extending a route. Record the first unsupported inference when a route fails.
+1. Read `PLAN.md`, `docs/target.md`, and the relevant node in
+   `docs/proof-graph.yaml` before extending a route. Record the first unsupported
+   implication when a route fails.
 2. Refresh remote `main` before every write; preserve concurrent work; use only
    ordinary fast-forward writes; never force-push.
-3. Keep PROVED HERE, QUOTED/CHECKED, CONDITIONAL, REFUTED and OPEN separate.
-   Symbolic replay is not independent mathematical review.
+3. Keep PROVED HERE, QUOTED/CHECKED, CONDITIONAL, REFUTED, AUTHOR PROOF and OPEN
+   separate. Symbolic replay is not independent mathematical review.
 4. Do not claim historical novelty beyond the scoped comparison in
    `research/general-pq-carry-20260911/LITERATURE.md` and `PROVENANCE.md`.
 5. Retain every Magnus constant and zero-coefficient stratum unless a proved
-   equation removes it. Keep source-root, coefficient and Keller covers distinct.
+   equation removes it. Keep source-root, coefficient and Keller-sheet covers
+   distinct.
 6. Original polynomial descent must be explicit. Finite normalization over a
    fraction field is not pole regularity over an integral base.
 7. External papers/repositories may be read and cited, but unlicensed prose,
@@ -32,100 +34,101 @@ conditional criterion or normalized-tail certificate is not terminal progress.
 
 Reader map: `research/general-pq-carry-20260911/README.md`.
 
-For
+For the full monic approximate-root state
 
-    A=D^p+LD+E,   S=sum_r a_r A^(r/p),
+    A=D^p+sum_(h=0)^(p-2) C_h D^h,   deg C_h<beta,
 
-the repository currently has exact author proofs for:
+the repository has author proofs for the finite D-adic block calculus,
+differential chain, mixed ladder, Euclidean/Hankel recursions, actual-Laurent
+order lower bounds, and the canonical forced tail
 
-- block placement `k=(p-1)i+p j-r`;
-- the universal generating function for all block numerators `F_k`;
-- `partial_L F_k=partial_E F_(k+1)`;
-- `F_p=-(L/p)F_1`;
-- the mixed higher ladder operator;
-- Euclidean quotient/Hankel defect recursions;
-- a safe actual-Laurent first-tail lower bound;
-- the post-scalar differential recursion, in particular `T'_n=0`.
+    R_1=...=R_(p-1)=0,
+    R_p=sigma*t+rho,   rho in C,
 
-The old leading-degree first-tail proxy is REFUTED and remains only as a control
-in `actual-first-orders.md`.
+with no claim that later `R_k` vanish.
 
-The massive finite-field campaign is complete: 4,089,600 sampled systems and
-1,704 verified artifacts produced exactly two modular finite-row survivors.
-Exact replay shows both fail at tail order 25 with coefficient `-7/384`.
-`search/truncated-survivor-theorem.md` proves the corresponding all-c
-characteristic-zero family. These are controls, not counterexamples.
+At proper-power endpoints the p-root digits compress to gcd-root digits. For
+the 2:3 branch this gives explicit two-ended square-convolution defects. If all
+of those defects vanished globally then the nonzero scalar Jacobian would be
+contradicted. The universal producer still missing is a theorem forcing defect
+vanishing or strict degree loss from the canonical pre-scalar equations.
 
-## Current p=6,q=9 frontier
+## Current direct frontier: primitive 2:3, lambda=0
 
-The earlier low-remainder and source-character exclusions remain valid at their
-recorded hypotheses. The first open campaign family is beta=9, deg R=16
-(s=7), followed by beta=11, deg R=20.
+For `p=2d,q=3d` the primitive endpoint splits into `lambda!=0`, `lambda=0`, and
+nonprimitive `G=J^e` branches. In the `lambda=0` branch
 
-Active files are in `research/next-69-remainder-20260911/`.
+    A=H^2+N,
+    N^2=H Q+R,
+    [N,Q]-2[H,R]=(8/3)J !=0.
 
-### Mandatory correction
+The first intermediate band has `R in C[t^beta]`, strong degree collapse, a
+square-resultant invariant, and beta-step integral identities.
 
-The first version of the next-remainder continuation incorrectly set
-`[D^6 S_-]_+` and `[D^7 S_-]_+` to zero. That crosses the prescribed scalar
-row. The correction is `forced-scalar-correction.md`; the former `s-1` degree
-claim in `degree-drop.md` is explicitly RETRACTED.
+The current winning abstraction is spectral/Picard rigidity. For squarefree
+fixed `R`, the relation `U | V^2-R` defines a divisor class on `y^2=R(t)`.
+Picard rigidity and source symmetry exclude genus-bounded nonzero residue
+classes. For linear spectral remainders `R=c*t^beta+c0`, Cantor/Mumford
+reduction leaves only a finite cyclic beta-torsion set.
 
-For n=6 beta the true target is
+The cheapest live case is
 
-    T_1=...=T_(n-2)=0,   T_(n-1)=sigma!=0,
+    beta=5, s=12, deg R=5, Cantor e=1.
 
-so
+Write `V=v2*t^2+v1*t+v0`. The scalar bracket forces `v1!=0`, and the complete
+`v2=0` stratum is now excluded without saturation. Any surviving e=1 branch
+therefore has
 
-    [D^6 S_-]_+=sigma t+rho.
+    v1*v2 != 0
 
-Do not reuse any argument that calls the sixth or seventh polynomial part zero.
+and the next exact coordinates are
 
-### Surviving structure
+    X=v2/v1^2,   Y=u/v1^2,   Z=v1^5.
 
-At beta=9,s=7:
+Do not reopen `v1=0` or `v2=0`; they are frozen controls.
 
-    deg Pi=5, deg N=3, deg Q=1,
-    R1=(3/8)L^2-DPi,
-    R2=LPi-DN,
-    R3=LN-DQ.
+## Two simultaneous research frontiers
 
-The valid first-five equations express R1,R2 in the old finite state and express
-J linearly in R3, so R3 is the only new Euclidean remainder at this level.
+The game and human workflow must distinguish:
 
-The corrected sixth carrier
+### Cheap discriminator
 
-    E6=18 Omega D+LH+E Pi+X1+Y1-18Z7
-      =-18(sigma t+rho)
+Attack the least expensive exact case that separates live mechanisms or closes
+the immediate first gap. Currently this is the surviving weighted-normalized
+beta=5 e=1 stratum above.
 
-forces `B!=0` and gives a triangular long-division system. It determines
-coefficients r8,...,r2 of R3 successively, and r1 from sigma. Only r0 remains as
-a coefficient-field scalar carry.
+### Terminal leverage
 
-The universal post-scalar differential recursion gives `rho=T_n in C` because
-A is depressed. This does not yet force r0 to be constant: the other
-constant-in-t terms may still vary in the source invariant field.
+Continuously seek the universal statements that delete whole families:
 
-### Next paper task
+1. an all-beta torsion/scalar-bracket obstruction;
+2. a uniform normalization/generalized-Jacobian treatment of singular
+   `R in C[t^beta]`;
+3. a terminal scalar-R descent/lift theorem;
+4. mechanisms for primitive `lambda!=0` and nonprimitive perfect-power
+   endpoints;
+5. the arbitrary-p,q tail-to-digit-defect producer.
 
-Close r0 without renaming the residual hard core. Preferred attempts:
+A cheap case should be preferred when it tests, falsifies, or generates one of
+these mechanisms. Cost ordering must never redefine the terminal mission.
 
-1. combine `rho in C` with source-root characters and the original
-   support/descent bounds on the constant-in-t terms;
-2. derive a differential equation for r0 from the post-scalar tail recursion;
-3. force exact composition/degree reduction before introducing another quotient.
+## Retained diagnostic/independent routes
 
-A proof must preserve the deeper correction-series tails: they are not zero;
-the Jacobian equation constrains their derivatives.
+The corrected p=6,q=9 carry calculations remain useful controls and sources of
+universal identities, but they are not the current first gap. Permanent
+corrections include:
 
-## Other routes
+- never restore the beta=9 `R3` `s-1` degree-drop claim;
+- never set sixth/seventh or later post-scalar polynomial parts to zero;
+- `rho in C` does not by itself imply the coefficient-field scalar carry `r0`
+  is constant.
 
-The actual finite-normalization/boundary route remains an independent second
-line. Its unresolved issue is simultaneous control of the actual retained
-boundary; coefficient-cover cyclicity is not Keller-sheet monodromy.
+The finite-normalization/boundary route remains an independent second line. Its
+open issue is simultaneous control of the actual retained boundary; coefficient
+cover cyclicity is not Keller-sheet monodromy.
 
-The universal original-coefficient radical certificate remains a valid terminal
-consumer but has no proved general producer. Closed CX/property-mining,
+The original-coefficient radical certificate remains a valid terminal consumer
+without a proved general producer. Closed CX/property-mining,
 resultant-squeeze and vacuous Hilbert lanes should not be reopened without a new
 theorem or exact falsifier.
 
@@ -136,37 +139,56 @@ return evidence only. Preserve marked data, endpoints, boundary components and
 residue degrees. If a proposed next lemma merely restates global properness or
 normalization regularity, record that and stop instead of calling it technical.
 
+Persist only durable mathematical deltas: theorem, counterexample, reusable
+lemma, route-changing obstruction, verified external premise, or exact
+restart-relevant decision. Keep routine probes and ordinary failed attempts out
+of the authoritative state.
+
 ## Executable math-frontier game
 
 `research/game/` is an executable backend for the existing research workflow.
 It is not a second proof graph, a replacement for `PLAN.md`, or mathematical
-certification. When asked to **play the frontier game**, use the repository's
-DISCOVER / FALSIFY / REPAIR / REVIEW / INTEGRATE cycle and the authoritative
-current state rather than a prompt-specific snapshot of yesterday's blocker.
+certification.
+
+Its composition intentionally matches
+`krystophny/prompts:skills/math-frontier/SKILL.md` and the associated research
+program rules:
+
+- project-local state owns the mission;
+- DISCOVER / FALSIFY / REPAIR / REVIEW / INTEGRATE are the research modes;
+- one controller owns authoritative edits and promotion;
+- parallel workers attack genuinely different mechanisms;
+- review and computation are evidence classes, not automatic promotion;
+- after a durable integration, recompute the first gap from the terminal claim.
+
+The narrower "Scheme" game layer supplies structured mechanism predictions,
+frozen controls, replay/falsification, and cheap discriminating cases. It does
+not choose truth or promote claims.
 
 Start every executable cycle with:
 
     python3 research/game/run.py status
     python3 research/game/run.py fast
+    python3 research/game/run.py priorities
 
 Candidate mechanisms should make falsifiable predictions before new
 computation. Replay them against every applicable frozen control. If two
 mechanisms survive, prefer the cheapest exact case on which they disagree over
-a generic parameter sweep. A passing finite replay never upgrades evidence to
-a universal theorem.
+a generic parameter sweep. Simultaneously keep the terminal-leverage lane live.
+A passing finite replay never upgrades evidence to a universal theorem.
 
 Retracted claims are permanent negative controls. In particular never restore:
 
 - the beta=9 `R3` `s-1` degree-drop claim;
-- zero sixth/seventh post-scalar polynomial parts;
+- zero post-scalar polynomial parts;
 - the immediate top-endpoint linear transversality detector corrected in
-  `primitive-endpoint-tail-transversality.md`.
+  `primitive-endpoint-tail-transversality.md`;
+- any saturation that silently discards coefficient-zero strata.
 
 Current routes are priorities, not a whitelist. New mechanisms from any
-mathematical area are explicitly encouraged if they attack a load-bearing gap,
-preserve the unrestricted terminal quantifiers and original descent data, avoid
-recorded forbidden inferences, and survive the applicable controls. The
-repository should constrain known errors, not imagination.
+mathematical area are encouraged if they attack a load-bearing gap, preserve the
+unrestricted terminal quantifiers and original descent data, avoid recorded
+forbidden inferences, and survive applicable controls.
 
 **Mandatory diversification:** after two serious cycles on the same mechanism
 ending in `NO_DELTA`, `RETURNS_TO_HARD_CORE`, or the same uncontrolled premise,
@@ -182,6 +204,3 @@ commit/push, recompute the first unresolved dependency from the terminal JC2
 mission, and continue. Stop only at a fully integrated proof of original JC2,
 a verified genuine Keller counterexample, or a precisely identified external
 input that is unavailable and leaves no executable mathematical route.
-
-If execution/session limits end the run before terminal closure, push all sound
-progress and leave the authoritative frontier with the exact restart action.
