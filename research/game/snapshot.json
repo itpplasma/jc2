@@ -15,6 +15,7 @@
     "for nonconstant first-intermediate remainders, d*Delta<rho<=((4d-k)/3)*Delta and the boundary orders are quantized by the leading equation",
     "non-descent nonconstant R obeys degR<=3s-g and deg(H_z)<=3s-g-degR",
     "in higher bands R=P(t^beta)+R_var with deg R_var<=3s-2g; if the top R degree is above that tail, H has the corresponding low variable tail",
+    "in higher bands the AUTHOR-PROOF top-two integral rows force K_j=0 unless beta divides (3s-j); beta5,s14 forces r2,r1 and beta7,s15 forces r3,r2, while the j=2 row remains open",
     "the beta-step top integral ladder has at least beta-1 homogeneous equations per source-character block",
     "Res(H,R)=Res(H,N)^2 in C(x)^2 and all x-valuations are even",
     "smooth squarefree spectral branches with degQ<=genus and beta not dividing degQ are impossible by Picard/Mumford rigidity plus source symmetry",
@@ -35,12 +36,13 @@
     "retracted beta9 R3 degree-drop, post-scalar zero rows, immediate endpoint-linear detector, cover-identification shortcuts and coefficient-field-to-plane descent remain permanent negative controls"
   ],
   "first_gap": {
-    "statement": "Close the beta=5,s=14 higher-band system and the beta=7,s>=15 higher-band system; in parallel attack the all-beta digit-defect producer and the remaining endpoint mechanisms.",
+    "statement": "Use the forced top-two rows to attack the beta=5,s=14 invariant r0, then close the beta=5,s=14 and beta=7,s>=15 higher-band systems; in parallel attack the all-beta digit-defect producer and the remaining endpoint mechanisms.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
       "research/general-pq-carry-20260911/primitive-zero-lambda-first-intermediate-band-closure.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-variable-tail.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-top-two-integrals.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-plane-descent.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-closure.md",
       "research/general-pq-carry-20260911/two-ended-digit-defects.md"
@@ -74,7 +76,7 @@
   "frontier_selection": {
     "cheap_discriminator": "beta5-s14-higher-band",
     "terminal_leverage": [
-      "close the beta5 s14 higher-band slice",
+      "use the top-two integral rows and the j=2 Wronskian row to close the beta5 s14 higher-band slice",
       "exploit higher-band variable-tail confinement beginning at beta7 s15",
       "promote the beta7 augmented-determinant pattern to an all-beta finite-torsion obstruction",
       "replace singular-R casework by a uniform normalization/generalized-Jacobian theorem",
@@ -101,8 +103,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "f8e753fd899003069eebab5af8627f088d5a87c0"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "f8e753fd899003069eebab5af8627f088d5a87c0"}
+    {"path": "PLAN.md", "last_commit": "d20668aa13598b38c373658e0c8b27d2830abdd2"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "d20668aa13598b38c373658e0c8b27d2830abdd2"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
