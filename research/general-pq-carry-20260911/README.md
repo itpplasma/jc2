@@ -68,6 +68,12 @@ Read in this order:
 24. `newton-valuation-endpoint-trichotomy.md` — transports the endpoint
     trichotomy to arbitrary strict proper-power Newton valuations, including
     infinity.
+25. `nonprimitive-endpoint-mode-lattice.md`,
+    `nonprimitive-single-lattice-reduction.md`, and
+    `two-ended-nonprimitive-mode-intersection.md` — reduce global extra modes
+    to the common endpoint divisor `c_*`; `c_*=1` enters the square core.
+26. `nonprimitive-endpoint-order-resonances.md` — conditional finite resonance
+    lattice once the positive part is already in square-core form.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

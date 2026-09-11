@@ -148,6 +148,25 @@ nodes:
     depends_on: [direct-primitive-lambda-translation]
     result: for G=J^e, e|d, shears and constant target translation leave exactly 3e-3 possible positive fractional columns; beta5 e=2 leaves indices 10,6,2
     boundary: no retained-column equation yet couples these modes to the canonical negative tail
+  - id: direct-nonprimitive-mode-lattice
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/nonprimitive-endpoint-mode-lattice.md, research/general-pq-carry-20260911/nonprimitive-single-lattice-reduction.md]
+    depends_on: [direct-primitive-lambda-translation]
+    result: one-end positive indices lie in the d/gcd(d,e) lattice; after valid target normalizations at most 3gcd(d,e)-3 slots remain
+    boundary: endpoint-order resonance counts are conditional on the positive part already having square-core form
+  - id: direct-two-ended-nonprimitive-intersection
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/two-ended-nonprimitive-mode-intersection.md
+    depends_on: [direct-nonprimitive-mode-lattice]
+    result: global Magnus coefficients lie in the intersection lattice governed by c_*=gcd(d,e_0,e_inf); c_*=1 leaves no extra positive mode
+    boundary: c_*>1 retains 3c_*-3 possible modes and requires a global common-power producer
+  - id: direct-nonprimitive-order-resonances
+    status: CONDITIONAL-AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/nonprimitive-endpoint-order-resonances.md
+    depends_on: [direct-nonprimitive-mode-lattice]
+    premise: normalized positive Magnus part has already reached square-core form
+    result: unique N,Q and H,R cancellations lie on finite gcd(delta,e) power-resonance lattices
+    boundary: cannot be applied unconditionally when c_*>1 extra positive columns remain
   - id: direct-nonconstant-remainder-window
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-nonconstant-remainder-valuation-window.md

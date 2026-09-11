@@ -98,6 +98,18 @@ For `p=2d,q=3d`:
    columns remain. For beta5 `e=2` they are `A^(5/4),A^(3/4),A^(1/4)`; all
    must be retained.
 
+Two-ended mode intersection sharpens this globally. If the endpoint maximal
+power indices are `e_0,e_inf`, only the lattice with
+
+    c_*=gcd(d,e_0,e_inf)
+
+survives at both ends, leaving at most `3c_*-3` extra modes. Hence `c_*=1`
+reduces globally to the lambda-zero square core even if one or both endpoint
+roots are nonprimitive. A genuinely separate positive-mode branch requires the
+same nontrivial divisor of d at both ends. Nonprimitive order-resonance lattices
+are CONDITIONAL on the positive part already having square-core form; they are
+not applied to retained-column `c_*>1` branches.
+
 In the primitive lambda=0 branch write
 
     A=H^2+N,

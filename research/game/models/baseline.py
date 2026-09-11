@@ -54,6 +54,8 @@ OBSERVATIONS = {
     "beta5-a6-two-root-trichotomy": {"multiplicity_pairs": [[7, 13], [13, 7], [19, 1]], "second_root_ratios": ["-7/13", "-13/7", "-19"], "kappa_nonzero": True, "branch_closed": False},
     "two-ended-normal-support": {"support_count": "max(0,k-rho_0-floor(theta*k))", "nonmonomial_slope_denominator_bound": "h<=g", "pure_monomial_infinity_separate": True, "global_N_zero": False},
     "newton-endpoint-trichotomy": {"primitive_types": ["balance", "constant-tail", "scalar-level"], "applies_at_infinity": True, "nonprimitive_modulus": "kappa/gcd(kappa,e)", "global_closure": False},
+    "two-ended-nonprimitive-intersection": {"global_lattice_parameter": "gcd(d,e_0,e_inf)", "c_star_one_extra_modes": 0, "c_star_gt_one_count": "3*c_star-3", "branch_closed": False},
+    "nonprimitive-order-resonances": {"finite_lattice": True, "requires_square_core_positive_part": True, "unconditional_for_retained_columns": False},
     "beta7-s14-plane-descent": {"tuple": [5, 7, 6, 9], "s": 14, "H_N_Q_in_Cxy": True, "R_form": "r(x) in x*C[x]", "remaining_system_closed": False, "Keller_pair_asserted": False},
     "beta7-s14-closure": {"tuple": [5, 7, 6, 9], "s": 14, "branch_empty": True, "mechanisms": ["odd resultant parity", "Mason-Stothers", "endpoint UFD factorization"], "evidence_class": "AUTHOR_PROOF", "independent_review": False},
 }
