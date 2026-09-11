@@ -272,6 +272,19 @@ onto this exact saturation locus: degree and divisor comparison give
 `deg(r,q,n)=(2,8,14)`, `q^3=36Gr^2`, and `n=q^2/(6r)`. They are one next-jet
 problem and must not be reopened as four leading coefficient systems.
 
+The square resultant now supplies a genuine higher-jet invariant without any
+fixed-remainder hypothesis. For every balance
+
+    Nhat=x^rho U,  Rhat=x^(3rho)V,
+
+one has exactly
+
+    x^(rho*g) Res(Hhat,V)=Res(Hhat,U)^2.
+
+All zero-resultant strata are retained. At beta5 (`g=20`), every nonzero
+resultant survivor has even positive `ord_x Res(Hhat,V)`; computing this contact
+order on the saturated family is the next exact discriminator.
+
 The only normal-order interval where this conclusion need not hold is
 
     4delta/3 <= rho <= 3delta/2.

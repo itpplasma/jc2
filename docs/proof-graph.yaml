@@ -192,6 +192,12 @@ nodes:
     depends_on: [direct-balance-cube-defect, direct-balanced-leading-saturation]
     result: beta5,s14 balances a=3,6,9,12 force deg(r,q,n)=(2,8,14), q^3=36Gr^2 and n=q^2/(6r)
     boundary: all four orders reduce to one saturated next-jet/opposite-end problem, not a closure
+  - id: direct-higher-band-resultant-contact
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/higher-band-resultant-square-contact.md, research/general-pq-carry-20260911/check_higher_band_resultant_square.py]
+    depends_on: [direct-lambda-zero-square-core, direct-beta5-low-balance-saturation]
+    result: universally Res(Hhat,Rhat)=Res(Hhat,Nhat)^2; at a balance x^(rho*g)Res(Hhat,V)=Res(Hhat,U)^2
+    boundary: beta5 requires even positive contact order in the nonzero-resultant stratum, but that order is not yet computed; common-factor strata remain
   - id: direct-constant-tail-resonance
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-constant-tail-resonance.md

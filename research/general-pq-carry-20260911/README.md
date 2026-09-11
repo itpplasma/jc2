@@ -55,6 +55,8 @@ Read in this order:
 18. `nonprimitive-positive-mode-normal-form.md` — retains and counts the
     fractional Magnus columns left at a nonprimitive endpoint after all valid
     polynomial target normalizations.
+19. `higher-band-resultant-square-contact.md` — extends the square resultant to
+    variable higher-band remainders and extracts the balanced contact identity.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

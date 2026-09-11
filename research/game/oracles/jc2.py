@@ -11,6 +11,7 @@ FULL_COMMANDS = [
     ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_balanced_leading_saturation.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_primitive_lambda_translation.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_nonprimitive_positive_modes.py"],
+    ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_higher_band_resultant_square.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_endpoint_quantization.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/search/check_w4_oracle.py"],
 ]
