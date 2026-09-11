@@ -255,10 +255,10 @@ Consequences for the eight recorded minimal-degree tuples:
 - each of the other five tuples has at most one delayed normal order.
 
 For the current beta5,s14 frontier, `delta=4`. Hence the formerly open
-`a>=20` branch is now completely deleted. The only remaining endpoint types are
-balance orders `a=3,6,9,12,15,18`; the constant-tail `a=16` and the scalar
-equality/delayed branches are removed by the absorption and scalar-equality
-theorems below.
+`a>=20` branch is now completely deleted. The only endpoint types produced by
+the trichotomy are balance orders `a=3,6,9,12,15,18`; later jet arguments close
+`a=3,6,9,18`, while the constant-tail `a=16` and the scalar equality/delayed
+branches are removed by the absorption and scalar-equality theorems below.
 
 Exact arithmetic replay:
 `check_universal_endpoint_order_trichotomy.py`.
@@ -386,8 +386,8 @@ problem and must not be reopened as four leading coefficient systems.
 The first square-equation jet now closes the lowest member: at `a=3,rho=1`,
 the saturation divisor identity gives `q|G,n`, while the `x^3` equation
 `2nm=Gk+hq+r` forces `q|r`, contradicting `deg q=8>deg r=2`. Hence `a=3` is
-empty. The remaining saturated balances are `a=6,9,12,15,18`; the degree
-ladder shows they all use the same quadratic-defect/cubic-core type.
+empty. The remaining saturated balances at that checkpoint were
+`a=6,9,12,15,18`; later arguments close `a=6,9,18`.
 
 At `a=6,rho=2`, the next square and bracket jets prove `rad(T)|r` in
 `G=T^3D`. The local coefficient at any root of T away from r is exactly
@@ -468,16 +468,25 @@ nonzero unit normal term `E2=-8b^2r^2`; the live local target is to prove that
 allowed tangent corrections cannot cancel this component. Replay:
 `check_beta5_a12_jet_discriminator.py`.
 
-At `a=18,rho=6`, the leading factor type is again `G=DT^3,r=D`; the narrow
-resonance occurs at scalar jet two. That row integrates exactly to
+At `a=18,rho=6`, the first non-scalar bracket row closes the narrow resonance.
+With the same saturated family `G=DT^3,r=D,q=gamma DT,n=(gamma^2/6)DT^2`, the
+first square row gives
 
-    -2nq2-n1q1+8Gr2+6h1r1+4h2r=cw+c0,  c!=0.
+    h1=(gamma/3)T n1-(1/gamma)T^2 q1.
 
-The `n2*q` convolution disappears precisely at `rho=3delta/2`. Exact local
-countercontrols show that neither the first two nor all six square rows force
-defect divisibility of this affine expression. Closure must use the non-scalar
-bracket rows or opposite-end transport. Replay:
-`check_beta5_a18_scalar_bezout.py`.
+At every factor `pi|T`, valuation of the relative bracket row `k=1` shows that
+`ord_pi(n1)<ord_pi(T)` would leave the unique nonzero lowest coefficient
+`-3 gamma(4S+M+3C)`, where `M=ord_pi(T)`, `S=ord_pi(n1)` and
+`C=ord_pi(D)`. Hence `T|n1`, so `T^2|h1`. The second square row then gives
+`T|D h2`. Therefore every term of the scalar affine primitive
+
+    -2nq2-n1q1+8Gr2+6h1r1+4h2r=cw+c0,  c!=0,
+
+is divisible by `T`. Since `deg T=6`, this is impossible. Thus
+**beta5 `a=18,rho=6` is closed**, including roots shared by `D,T`. The older
+six-square-row countercontrol remains valid as a warning that the non-scalar
+bracket is essential. Replays: `check_beta5_a18_scalar_bezout.py`,
+`check_beta5_a18_closure.py`.
 
 These affine formulas are instances of a universal scalar-row integral. At
 every balance put `k=5delta-3rho`. Then exactly
@@ -501,16 +510,16 @@ independent one-sided stability theorem would force `deg D<=1`, deleting all
 factor-lattice rows with `h-3m>=2`. Replay:
 `check_universal_scalar_defect_escape.py`.
 
-A stratum-preserving CAS campaign now emits the complete beta5 square and
-bracket ideals through scalar depth at a marked `T`-root. SymPy constructs the
-exact rows under `uv`; Singular performs modular reconnaissance. Every
-nonzero assumption is an explicit inverse equation, precision is increased
-before inference, and shared-root/complementary strata remain separate. The
-first `a=18`, precision-one probe is nonempty and leaves the scalar unit free,
-as predicted by the six-square-row countercontrol; this is a negative
-discriminator, not proof evidence. See `cas/README.md`.
+A stratum-preserving CAS campaign emits the complete beta5 square and bracket
+ideals through scalar depth at a marked `T`-root. SymPy constructs exact rows
+under `uv`; Singular performs modular reconnaissance. Every nonzero assumption
+is an explicit inverse equation, precision is increased before inference, and
+shared-root/complementary strata remain separate. Its early `a=18`
+precision-one probe was nonempty because it omitted the decisive global
+valuation propagation through the first non-scalar bracket; it remains a
+negative discriminator, not proof evidence. See `cas/README.md`.
 
-The square resultant now supplies a genuine higher-jet invariant without any
+The square resultant supplies a genuine higher-jet invariant without any
 fixed-remainder hypothesis. For every balance
 
     Nhat=x^rho U,  Rhat=x^(3rho)V,
@@ -558,18 +567,18 @@ has degree at most two, so
     **G=T^3 D2, deg T=6, deg D2=2, D2|r^2.**
 
 Thus four formerly distinct beta5 endpoint cases have collapsed to one
-low-degree cubic-core/quadratic-defect model. The degree ladder now adds
-`a=15` to the same `deg r=2` model (its fixed `t^5` mode cannot lead), while
-`a=18` is the narrow resonance and must be handled separately; the exceptional
-`a=16` constant-tail branch is absorbed or empty by the next-order theorem
-below.
+low-degree cubic-core/quadratic-defect model. The degree ladder adds `a=15` to
+the same `deg r=2` model (its fixed `t^5` mode cannot lead); the narrow
+`a=18` resonance is now closed by its first non-scalar bracket row. The
+exceptional `a=16` constant-tail branch is absorbed or empty by the next-order
+theorem below.
 
 **Current universal target:** start from the forced saturation family and prove
 that its bounded defect is incompatible with the marked factor and opposite
 proper-power endpoint, or that it must be a cube. Success would kill all
-nonresonant balance orders at once. The second target is now the scalar equality
-`3rho=5delta`; constant-tail branches away from that equality are absorbed or
-excluded by the next-order theorem below.
+remaining nonresonant balance orders at once. The second target is now the
+scalar equality `3rho=5delta`; constant-tail branches away from that equality
+are absorbed or excluded by the next-order theorem below.
 
 ## NEW: odd-balance sixth-power defect
 
@@ -598,8 +607,9 @@ factorization with its actual remainder degree). The new exact replay is
 
 The odd balances are now a sixth-power/opposite-end problem: combine the marked
 factor and the infinity Newton trichotomy with the bounded `E`; do not reopen
-them as coefficient-row recursions. Even balances, the narrow `rho=6`
-resonance, and the quantized constant-tail pairs remain separate.
+them as coefficient-row recursions. Even balances and the quantized
+constant-tail pairs remain separate; the beta5 narrow `rho=6` resonance itself
+is closed.
 
 For beta5 `s=14`, the UFD factorization sharpens this further. At the odd
 orders `rho=3,5`, a double quadratic defect root would make every multiplicity
@@ -611,8 +621,8 @@ a square. Hence `D` is squarefree, `T=U^2` with `deg U=3`, and
     **G=D U^6,  r=D,  q=gamma D U^2,  n=(gamma^2/6)D U^4.**
 
 The marked root must lie in `U`. This is one bounded odd-balance family for
-both `a=9` and `a=15`; its next jet or opposite-end exclusion remains open.
-Replay: `check_beta5_odd_balance_core.py`.
+both `a=9` and `a=15`; `a=9` is closed while `a=15` still needs a next-jet or
+opposite-end exclusion. Replay: `check_beta5_odd_balance_core.py`.
 
 The constant-tail resonance has been sharpened universally: if
 `a=4delta` and its leading remainder is a nonzero scalar, every survivor has
@@ -621,10 +631,9 @@ The constant-tail resonance has been sharpened universally: if
 
 Thus beta5 `a=16` initially has `rho>=6` and meets the narrow normal-order
 frontier; the absorption and scalar-equality theorems below remove it entirely.
-The
-same theorem repairs the beta7,s14 constant-term step: a hypothetical `T(0)!=0`
-would give `a=24,rho<=8`, contradicting the strict bound `rho>8`; hence
-`T(0)=0`. This repair remains an AUTHOR PROOF pending independent review.
+The same theorem repairs the beta7,s14 constant-term step: a hypothetical
+`T(0)!=0` would give `a=24,rho<=8`, contradicting the strict bound `rho>8`;
+hence `T(0)=0`. This repair remains an AUTHOR PROOF pending independent review.
 
 `constant-tail-next-order-quantization.md` further quantizes the first
 nonconstant remainder order. If `b` is the first order after `4delta` with a
@@ -640,13 +649,13 @@ primitive UFD arguments. For beta5,s14 the constant-tail list is therefore
 
     **(rho,b)=(6,18),(7,20),(8,20).**
 
-`constant-tail-absorption.md` now resolves this list. When `rho<5delta/3`,
-the coefficient at `b=3rho` is exactly the ordinary balance equation; when
+`constant-tail-absorption.md` resolves this list. When `rho<5delta/3`, the
+coefficient at `b=3rho` is exactly the ordinary balance equation; when
 `rho>5delta/3`, the scalar-order equation would be `(G r_b)'=C` with `C!=0`,
 impossible for nonconstant polynomial `G r_b`. Only the equality
 `3rho=5delta` can remain. Thus beta5 `a=16` is not an independent branch:
-`rho=6` is absorbed into the existing balance `a=18`, while `rho=7,8` are
-empty. The new exact replay is `check_constant_tail_absorption.py`.
+`rho=6` is absorbed into the balance `a=18` (now itself closed), while
+`rho=7,8` are empty. The replay is `check_constant_tail_absorption.py`.
 
 `scalar-equality-impossible.md` closes the remaining equality itself. When
 `3rho=5delta`, the scalar bracket integrates to
@@ -658,7 +667,7 @@ with `L` affine of nonzero slope. Using `n^2=Gq` gives
 impossible because `deg G>2`. Hence no primitive square-core endpoint has
 `3rho=5delta`, and all delayed branches are removed as well. The constant-tail
 mechanism now contributes no independent endpoint type. Its exact replay is
-`check_scalar_equality_impossible.py` (added with the next integration cycle).
+`check_scalar_equality_impossible.py`.
 
 ## Closed/regression packets
 
@@ -669,6 +678,7 @@ The following remain valid checkpoints but are no longer the live allocation:
 - beta7,s13 degree-seven and degree-fourteen spectral branches at
   `(5,7,6,9)`;
 - beta5,s13,r15 singular normalization to four divisor classes;
+- beta5,s14 balance branches `a=3,6,9,18`;
 - the perfect-square valuation window at the two cheapest tuples;
 - the scalar quartic degree-four intermediate field diagnostic.
 
@@ -697,12 +707,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Cheap discriminator
 
-1. **beta5,d=4,g=20,s=14**: `a=3`, `a=6`, and `a=9` are closed by exact square
-   and bracket jets; `a=12` has an exact aligned/five-strict/triple-continuum
-   jet list and a killed minimal triple cascade; `a=15` remains the
-   deeper odd sixth-power core; and `a=18` has the affine scalar-Bezout
-   identity. Scalar equality and the `a=16` constant-tail branch are already
-   eliminated;
+1. **beta5,d=4,g=20,s=14**: `a=3`, `a=6`, `a=9`, and `a=18` are closed by
+   exact square/bracket arguments; `a=12` has an exact
+   aligned/five-strict/triple-continuum jet list and a killed minimal triple
+   cascade; `a=15` remains the deeper odd sixth-power core. Scalar equality
+   and the `a=16` constant-tail branch are also eliminated;
 2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
    variable-tail confinement before any further coefficient recursion;
 3. nonprimitive perfect-power endpoint branches at the cheapest tuple; the
@@ -714,8 +723,7 @@ A. constrain the fresh `h5 mod U` carrier in the `a=15` universal scalar
    convolution by transporting factorization to the opposite endpoint or by
    controlling later normal support (leading support is non-discriminating);
 B. prove that tangent square corrections cannot cancel the `a=12` bracket
-   unit, and use the non-scalar bracket rows against the `a=18` six-square-row
-   countercontrol;
+   unit;
 C. apply the infinity Newton or spectral Kummer mechanism to the forced
    saturated factor lattice at both proper-power endpoints;
 D. close nonprimitive perfect-power endpoints; primitive `lambda!=0` has been
