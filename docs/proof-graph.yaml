@@ -95,8 +95,7 @@ nodes:
     result: doubled plane maps have Hessian span at most seven, attained by an automorphism; maximal apolar ideal (c,d)^2 has height two
     boundary: H6 and the height-three rank-seven embedding-dimension bound do not close this branch
 
-  # Direct residual / approximate-root route. These nodes coexist with the
-  # boundary route above; neither route is allowed to self-promote.
+  # Direct residual / approximate-root route.
   - id: direct-full-d-adic-state
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/full-d-adic-block-calculus.md, research/general-pq-carry-20260911/canonical-d-adic-tail-normal-form.md]
@@ -113,7 +112,7 @@ nodes:
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-square-reduction.md, research/general-pq-carry-20260911/primitive-zero-lambda-intermediate-band.md, research/general-pq-carry-20260911/primitive-zero-lambda-remainder-degree-collapse.md, research/general-pq-carry-20260911/primitive-zero-lambda-resultant-square.md]
     depends_on: [direct-full-d-adic-state]
     result: primitive 2:3 lambda=0 branch satisfies N^2=HQ+R and [N,Q]-2[H,R]=(8/3)J with R in C[t^beta] in the first intermediate band, degree collapse, beta-step integrals and square-resultant parity
-    boundary: scalar R gives a lower-degree coefficient-field Keller pair; polynomial original-plane descent remains open, while the inverse-lift half is now solved by direct-scalar-lift-pde
+    boundary: scalar R gives a lower-degree coefficient-field Keller pair; polynomial original-plane descent remains open, while the inverse-lift half is solved by direct-scalar-lift-pde
   - id: direct-spectral-picard
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-spectral-residue-obstruction.md, research/general-pq-carry-20260911/primitive-zero-lambda-linear-spectral-torsion.md]
@@ -124,19 +123,25 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta5-r10-singular-normalization.md
     depends_on: [direct-spectral-picard]
-    result: beta=5,s=12,r=10 zero-root singular branch normalizes to genus two and reduces to Cantor degree e=0 or e=1; perfect-square overlaps remain separate
+    result: beta=5,s=12,r=10 zero-root singular branch normalizes to genus two and reduces to Cantor degree e=0 or e=1; perfect-square overlaps separate
   - id: direct-beta5-r10-normalized-closure
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s12-r10-e0.md, research/general-pq-carry-20260911/check_beta5_s12_r10_e0_certificate.py, research/general-pq-carry-20260911/primitive-zero-lambda-beta5-s12-r10-e1.md, research/general-pq-carry-20260911/check_beta5_s12_r10_e1_certificate.py]
     depends_on: [direct-singular-normalization]
     result: both normalized zero-root Cantor classes e=0 and e=1 are empty by exact characteristic-zero augmented-minor gcd certificates, so the full c10*c5!=0 zero-root degree-ten family is closed
-    warning: perfect-square overlaps are not included
   - id: direct-perfect-square-split
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-perfect-square-split.md
-    depends_on: [direct-lambda-zero-square-core, direct-beta5-r10-normalized-closure]
-    result: for beta=5,s=12,r=10 and R=S^2 with S=t^5 or t^5-tau, gcd(Q,S)=1 and Q=Q_-Q_+, N-S=AQ_-, N+S=BQ_+, H=AB, BQ_+-AQ_-=2S; up to sign only split degrees e=0,1,2 remain
-    missing: exclude or descend the six finite split systems; e=0 is the cheapest discriminator
+    depends_on: [direct-lambda-zero-square-core]
+    result: for beta=5,s=12,r=10 and R=S^2, Q=Q_-Q_+, N-S=AQ_-, N+S=BQ_+, H=AB and BQ_+-AQ_-=2S; up to sign split degrees e=0,1,2
+    note: split-degree casework is superseded at the cheapest tuples by direct-perfect-square-window
+  - id: direct-perfect-square-window
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-perfect-square-valuation-window.md
+    depends_on: [direct-lambda-zero-square-core]
+    result: for any primitive 2:3 lambda=0 branch with d>=3 and R=gamma^2(t^beta-tau)^2, the signed-strip first normal order obeys d*Delta < r <= ((4d-2)/3)*Delta; no spectral split degree is used
+    consequences: all degree-ten perfect-square branches at (alpha,beta,p,q)=(4,5,8,12) are empty; all degree-fourteen perfect-square branches at (5,7,6,9) are empty; the other six tuples reduce to explicit finite endpoint-order sets
+    missing: combine marked-factor/opposite-end data to delete the finite order sets at the other tuples
   - id: direct-scalar-lift-pde
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/scalar-remainder-lift-pde.md
@@ -156,7 +161,7 @@ nodes:
     result: in beta=5,s=12,r=5 Cantor e=1, v1 is nonzero and the entire v2=0 stratum is impossible; every survivor has v1*v2 nonzero
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-spectral-picard, direct-beta5-r10-normalized-closure, direct-perfect-square-split, direct-scalar-lift-pde, direct-scalar-quartic-field]
-    missing: all-beta torsion/scalar-bracket obstruction; uniform singular/generalized-Jacobian closure; SCALAR-DESCENT or SCALAR-DEGREE closure; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer
-    rule: cheap finite cases are discriminators for these producers, not substitutes for them
+    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-spectral-picard, direct-beta5-r10-normalized-closure, direct-perfect-square-window, direct-scalar-lift-pde, direct-scalar-quartic-field]
+    missing: all-beta torsion/scalar-bracket obstruction; uniform singular/generalized-Jacobian closure; SCALAR-DESCENT or SCALAR-DEGREE closure; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets
+    rule: cheap finite cases are discriminators for universal producers, not substitutes for them
     result_if_closed: eliminate the residual counterexample mechanisms while preserving unrestricted quantifiers and feed the standard terminal inversion suffix
