@@ -27,6 +27,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Compile game Python
         run: python3 -m py_compile research/game/core.py research/game/run.py research/game/selftest.py research/game/models/baseline.py research/game/models/refuted_endpoint_linear.py research/game/cases/jc2_frontier.py research/game/oracles/jc2.py
       - name: Replay frozen frontier controls
