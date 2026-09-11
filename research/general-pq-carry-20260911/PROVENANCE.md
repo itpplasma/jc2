@@ -106,9 +106,14 @@ campaign artifacts are receipt/hash controlled. Its purpose is to identify
 candidate order patterns and exceptional strata, not to prove
 characteristic-zero exclusions.
 
-The larger 4,089,600-system campaign was launched separately. Until a completed,
-verified aggregate is committed, no partial result from that campaign may be
-used as mathematical evidence.
+The larger 4,089,600-system campaign completed on scluster job 2617935 and
+acluster job 21750374. All 1,704 compressed artifacts passed sidecar/hash
+verification. The merged bounded summary is committed in
+`search/massive-summary-20260911.json`; raw order vectors remain at the
+cluster roots recorded in `search/massive-launch.json`. The reducer found two
+modularly consistent records, both in the same sparse beta=3 family. An exact
+scalar-tail replay is committed, but source descent remains untested. No
+finite-field result is promoted to characteristic-zero or JC2 evidence.
 
 The repository explicitly preserves the false leading-degree proxy in
 `actual-first-orders.md` as a refutation control. That failure is binding:

@@ -144,11 +144,28 @@ exclusion. The report also records the exact source and launch provenance and
 the replay checker. The separate actual-order refutation remains binding:
 leading degree alone does not determine a Laurent-tail order.
 
-The pilot is superseded by an active massive follow-up: 1,704 tasks with
+The pilot was superseded by a completed massive follow-up: 1,704 tasks with
 2,400 samples each (4,089,600 systems, 122 times the pilot sample count),
-split between scluster job 2617935 and acluster job 21750374. Complete order
-vectors are retained in gzip artifacts and the reducer is streaming; this is
-finite-field conjecture-mining evidence, not a terminal theorem.
+split between scluster job 2617935 and acluster job 21750374. All 1,704
+compressed artifacts passed receipt/hash verification, and the streaming
+reducer found two modularly consistent records. Both are the sparse
+\((p,q,\beta,s)=(6,9,3,2)\) family (D=t^3+ct,L=t^2+c,E=0); an exact
+characteristic-zero scalar replay is recorded in
+[massive-survivor-report.md](research/general-pq-carry-20260911/search/massive-survivor-report.md).
+Source descent is untested, so this is a control/survivor classification, not
+a JC2 counterexample or a universal positive result. The merged bounded
+summary is [massive-summary-20260911.json](research/general-pq-carry-20260911/search/massive-summary-20260911.json);
+complete order vectors remain in the cluster run roots recorded by
+[massive-launch.json](research/general-pq-carry-20260911/search/massive-launch.json).
+
+The current universal package has also gained the exact mixed ladder operator
+and safe actual-Laurent order theorem recorded in
+[ladder-operator.md](research/general-pq-carry-20260911/ladder-operator.md)
+and [order-lower-bound.md](research/general-pq-carry-20260911/order-lower-bound.md).
+These explain the observed order skeleton without using the refuted
+leading-degree proxy. The next positive-proof task is to combine the ladder,
+generating function, Euclidean Hankel defects, and source descent into a
+genuine p,q-independent obstruction or survivor classification.
 
 The eta=0 boundary has explicit abstract high-tail points with ZERO forced
 scalar; they are retained. Giving their leading coefficient the source

@@ -18,3 +18,9 @@ The search remains finite-field conjecture mining at prime 1009. Full rank or
 inconsistency in these samples is not a characteristic-zero proof. The exact
 generating-function and quotient-Hankel identities in the parent packet are
 the mathematical structures this corpus is intended to stress and generalize.
+
+The completed run found exactly two consistent modular records among all
+4,089,600 samples. They are the sparse
+\(p=6,q=9,\beta=3,s=2\) family \(D=t^3+ct, L=t^2+c, E=0\). An exact
+SymPy replay confirms the scalar-tail relation for \(c=1,525,606\), while
+source descent remains untested; see [massive-survivor-report.md](massive-survivor-report.md).

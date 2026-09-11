@@ -46,9 +46,11 @@ the source of a new theorem. The common structural object is now the block
 Laurent series plus Euclidean polynomial-part extraction against D.
 
 The pilot modular campaign completed with full rank and no modularly consistent
-sample. The massive follow-up (4,089,600 sampled systems) remains a running or
-not-yet-integrated conjecture-mining campaign at the time of this update; no
-partial result from it is promoted to theorem evidence.
+sample. The massive follow-up completed with 4,089,600 sampled systems and
+1,704 verified compressed artifacts. It found exactly two modularly consistent
+records, both in the sparse beta=3 family described in the committed exact
+replay. This remains conjecture-mining evidence only; source descent and any
+JC2 interpretation are untested.
 
 ## p=6,q=9 frontier track
 
