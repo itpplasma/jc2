@@ -135,3 +135,53 @@ One controller owns claim promotion and the dashboard. Workers and cluster jobs
 return evidence only. Preserve marked data, endpoints, boundary components and
 residue degrees. If a proposed next lemma merely restates global properness or
 normalization regularity, record that and stop instead of calling it technical.
+
+## Executable math-frontier game
+
+`research/game/` is an executable backend for the existing research workflow.
+It is not a second proof graph, a replacement for `PLAN.md`, or mathematical
+certification. When asked to **play the frontier game**, use the repository's
+DISCOVER / FALSIFY / REPAIR / REVIEW / INTEGRATE cycle and the authoritative
+current state rather than a prompt-specific snapshot of yesterday's blocker.
+
+Start every executable cycle with:
+
+    python3 research/game/run.py status
+    python3 research/game/run.py fast
+
+Candidate mechanisms should make falsifiable predictions before new
+computation. Replay them against every applicable frozen control. If two
+mechanisms survive, prefer the cheapest exact case on which they disagree over
+a generic parameter sweep. A passing finite replay never upgrades evidence to
+a universal theorem.
+
+Retracted claims are permanent negative controls. In particular never restore:
+
+- the beta=9 `R3` `s-1` degree-drop claim;
+- zero sixth/seventh post-scalar polynomial parts;
+- the immediate top-endpoint linear transversality detector corrected in
+  `primitive-endpoint-tail-transversality.md`.
+
+Current routes are priorities, not a whitelist. New mechanisms from any
+mathematical area are explicitly encouraged if they attack a load-bearing gap,
+preserve the unrestricted terminal quantifiers and original descent data, avoid
+recorded forbidden inferences, and survive the applicable controls. The
+repository should constrain known errors, not imagination.
+
+**Mandatory diversification:** after two serious cycles on the same mechanism
+ending in `NO_DELTA`, `RETURNS_TO_HARD_CORE`, or the same uncontrolled premise,
+stop extending it. Generate at least three genuinely different mechanisms or
+abstractions, state discriminating consequences, and use the cheapest exact
+test or theorem check to choose among them. Reopen the incumbent only when a
+new prerequisite directly addresses its recorded obstruction.
+
+**Persistent mission loop:** a theorem, scoped obstruction, counterexample to
+one route, successful experiment, commit, or push is a checkpoint, not a stop.
+After every genuine mathematical delta: integrate it, run applicable checks,
+commit/push, recompute the first unresolved dependency from the terminal JC2
+mission, and continue. Stop only at a fully integrated proof of original JC2,
+a verified genuine Keller counterexample, or a precisely identified external
+input that is unavailable and leaves no executable mathematical route.
+
+If execution/session limits end the run before terminal closure, push all sound
+progress and leave the authoritative frontier with the exact restart action.
