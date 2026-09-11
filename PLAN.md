@@ -113,6 +113,19 @@ These are confinement statements, not closure. At the first higher-band
 slice, beta=5,d=4,g=20,s=14 has `deg R_var<=2`, while beta=7,d=3,g=21,s=14
 has `deg R_var<=0`.
 
+The next AUTHOR-PROOF refinement is
+`primitive-zero-lambda-higher-band-top-two-integrals.md`. With
+`h=3s-2g`, depressedness of H integrates the `j=0,1` scalar-bracket rows:
+
+    (g/3) C_j + 2 sum_(l>h) l c_l h_(l-h+j) - 2g r_(h-j) = K_j.
+
+Source character forces `K_j=0` unless `beta | (3s-j)`. Thus beta=5,s=14
+(`h=2`) forces `r2` and `r1`, leaving only the invariant tail coefficient
+`r0` free at this stage. Beta=7,s=15 (`h=3`) similarly forces `r3` and
+`r2`. The `j=2` row has a genuine Wronskian term and is not integrated; these
+identities do not close either higher-band slice and remain AUTHOR PROOF,
+pending independent review.
+
 The beta=7,d=3,g=21,s=14 slice has a further AUTHOR-PROOF reduction in
 `primitive-zero-lambda-beta7-s14-plane-descent.md`: the fixed positive
 `t^7` and `t^14` parts of R are excluded, negative Laurent powers of the
@@ -298,11 +311,12 @@ control rather than the next live allocation.
 
 ### Cheap-discriminator lane
 
-1. **beta=5,d=4,g=20,s=14 higher band**: retain the full low variable tail
-   `deg R_var<=2` and classify the first admissible remainder degrees from the
-   square-core, endpoint and scalar-bracket equations;
-2. **beta=7,d=3,g=21,s>=15 higher band**: apply the variable-tail theorem
-   afresh and identify the next exact descent or obstruction;
+1. **beta=5,d=4,g=20,s=14 higher band**: substitute the forced `r2,r1`
+   identities and eliminate or descend the remaining invariant `r0`; retain
+   all zero strata and the fixed beta-step coefficients;
+2. **beta=7,d=3,g=21,s>=15 higher band**: apply the forced top-two rows
+   (starting with `r3,r2` at s=15), then identify the next exact descent or
+   obstruction;
 3. primitive `lambda!=0` at `(alpha,beta,p,q)=(4,5,8,12)`, alongside the
    nonprimitive proper-power endpoint branch.
 
@@ -313,9 +327,10 @@ arithmetic over all eight recorded tuples is replayed by
 
 ### Terminal-leverage lane
 
-A. close the beta5 s14 higher-band slice;
-B. exploit higher-band variable-tail confinement beginning at beta7 s15;
-   torsion/scalar-bracket obstruction;
+A. use the top-two integral rows and the corrected `j=2` equation to close
+   the beta5 s14 higher-band slice;
+B. exploit higher-band variable-tail confinement beginning at beta7 s15,
+   including its forced top-two coefficients;
 C. extend singular normalization/generalized-Jacobian control beyond the
    classified degree-2beta/cubic cases;
 D. close primitive lambda!=0 and nonprimitive perfect-power endpoints;

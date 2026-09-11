@@ -95,7 +95,21 @@ tuples reduce to finite endpoint-order sets.
   Picard rigidity, perfect-square by the endpoint valuation window, and the
   zero-root nonsquare normalized e=0/e=1 by the late beta-step equations.
 
-## Cheapest live local frontier: beta5,s13,r15
+### Current higher-band frontier
+
+The next higher-band slice is beta5,d=4,g=20,s=14, with
+
+    R=c15*t^15+c10*t^10+c5*t^5+r2(z)*t^2+r1(z)*t+r0(z).
+
+The AUTHOR-PROOF note
+`primitive-zero-lambda-higher-band-top-two-integrals.md` integrates the first
+two variable-tail rows. Source character forces both constants to vanish here,
+so `r2` and `r1` are determined by the top H,N data; only `r0` remains free at
+this stage. For beta7,d=3,g=21,s=15 the analogous rows determine `r3` and
+`r2`. The `j=2` row has a Wronskian term and is not integrated. Neither
+beta5,s=14 nor beta7,s=15 is closed; independent review remains pending.
+
+## Earlier singular local frontier: beta5,s13,r15
 
 The squarefree degree-fifteen branch is already closed. For singular
 

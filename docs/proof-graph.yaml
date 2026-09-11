@@ -137,6 +137,12 @@ nodes:
     depends_on: [direct-lambda-zero-square-core, direct-first-intermediate-band-closure]
     result: in every higher lambda=0 band R=P(t^beta)+R_var with deg R_var<=3s-2g, and if deg R exceeds that tail then H has the stated low-degree variable tail
     boundary: this confines variation but does not force R_var=0 or close any higher band
+  - id: direct-higher-band-top-two-integrals
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-top-two-integrals.md
+    depends_on: [direct-higher-band-variable-tail]
+    result: for h=3s-2g>=0, depressedness integrates the j=0,1 scalar-bracket rows; source character forces K_j=0 unless beta divides (3s-j); beta5,s14 forces r2,r1 and beta7,s15 forces r3,r2
+    boundary: the j=2 row has a Wronskian term; beta5,s14 and beta7,s15 remain open
   - id: direct-beta7-s14-plane-descent
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-beta7-s14-plane-descent.md
@@ -207,7 +213,7 @@ nodes:
     result: quartic integrality plus normality of C[x,y] forces H,N,Q into the original polynomial ring; strict y-degree descent makes (N,Q) an automorphism in the standing minimal-counterexample argument; the PDE then forces H constant, excluding every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-nonconstant-remainder-window, direct-remainder-endpoint-quantization, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-beta7-s14-plane-descent, direct-beta7-s14-closure, direct-spectral-picard, direct-beta5-r10-normalized-closure, direct-perfect-square-window, direct-beta7-r7-torsion-closure, direct-beta7-r14-zero-root-closure, direct-scalar-complete-descent]
+    depends_on: [direct-two-ended-digit-defects, direct-lambda-zero-square-core, direct-nonconstant-remainder-window, direct-remainder-endpoint-quantization, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-beta7-s14-plane-descent, direct-beta7-s14-closure, direct-spectral-picard, direct-beta5-r10-normalized-closure, direct-perfect-square-window, direct-beta7-r7-torsion-closure, direct-beta7-r14-zero-root-closure, direct-scalar-complete-descent]
     missing: beta5 s14 higher-band closure; beta7 s>=15 higher-band closure; all-beta finite-torsion obstruction; broader singular/generalized-Jacobian closure; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets
     rule: cheap finite cases are discriminators for universal producers, not substitutes for them
     missing_current: beta5 s14 higher-band closure; beta7 s>=15 higher-band closure; all-beta finite-torsion obstruction; broader singular/generalized-Jacobian closure; primitive lambda-nonzero closure; nonprimitive perfect-power closure; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets
