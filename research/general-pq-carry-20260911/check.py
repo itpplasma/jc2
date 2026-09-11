@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Exact finite self-audit for the universal block identity F_p=-(L/p)F_1.
+"""Exact finite self-audit for universal normalized-tail block identities.
 
-Standard library only. Bounded compilation checks support the paper proof;
-they are not independent review or an all-degree theorem.
+Standard library only. Bounded compilation checks support the paper proofs;
+they are not independent review or all-degree theorems.
 """
 from fractions import Fraction as Q
 from math import comb
@@ -20,7 +20,7 @@ def binom(a, n):
     return out
 
 
-def block(p, q, k, max_order=12):
+def block(p, q, k, max_order=16):
     # key=(r,i,j); value=coefficient of a_r L^i E^j
     out = {}
     for r in range(1-p, q+1):
@@ -37,6 +37,22 @@ def block(p, q, k, max_order=12):
     return {key:value for key,value in out.items() if value}
 
 
+def dL(poly):
+    out = {}
+    for (r, i, j), c in poly.items():
+        if i:
+            out[(r, i-1, j)] = out.get((r, i-1, j), Q(0))+i*c
+    return {key:value for key,value in out.items() if value}
+
+
+def dE(poly):
+    out = {}
+    for (r, i, j), c in poly.items():
+        if j:
+            out[(r, i, j-1)] = out.get((r, i, j-1), Q(0))+j*c
+    return {key:value for key,value in out.items() if value}
+
+
 checks = 0
 sectors = []
 for p in range(2, 18):
@@ -46,6 +62,11 @@ for p in range(2, 18):
         expected = {(r, i+1, j):-c/Q(p) for (r, i, j), c in F1.items()}
         assert Fp == expected
         checks += 1
+        # Differential chain on all blocks whose bounded compiler is complete
+        # for the needed monomial orders in this test range.
+        for k in range(1, min(2*p+q, 24)):
+            assert dL(block(p, q, k)) == dE(block(p, q, k+1))
+            checks += 1
         sectors.append((p, q, len(F1)))
 
 quadratic = {}
@@ -87,7 +108,7 @@ result = {
     "tested_p_range": [2, 17],
     "tested_q_rule": "p<q<2p",
     "quadratic_3over2": quadratic,
-    "scope": "bounded exact block compilation; the all-degree identity is the written proof",
+    "scope": "bounded exact block compilation; all-degree identities are the written proofs",
 }
 result["checker_sha256"] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 print(json.dumps(result, indent=2, sort_keys=True))
