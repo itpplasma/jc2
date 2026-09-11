@@ -359,6 +359,11 @@ beta7,s15 (`g=21,s=15,h=3`) likewise has only `(3,3,6,0)` after the
 degree-zero row is removed. The exact replay is
 `check_balance_factor_degree_lattice.py`.
 
+The degree-lattice statements are now the universal balance cutoff: a higher
+band with `h=3s-2g` has only `floor((h-1)/3)+1` primitive factor types, and
+the `deg D=0` row is never primitive. This finite lattice is the input for the
+next-jet/opposite-end attack below.
+
 At beta5,s14 the four low balances `a=3,6,9,12` are forced, not merely allowed,
 onto this exact saturation locus: degree and divisor comparison give
 `deg(r,q,n)=(2,8,14)`, `q^3=36Gr^2`, and `n=q^2/(6r)`. They are one next-jet
@@ -367,7 +372,8 @@ problem and must not be reopened as four leading coefficient systems.
 The first square-equation jet now closes the lowest member: at `a=3,rho=1`,
 the saturation divisor identity gives `q|G,n`, while the `x^3` equation
 `2nm=Gk+hq+r` forces `q|r`, contradicting `deg q=8>deg r=2`. Hence `a=3` is
-empty. The remaining saturated low balances are `a=6,9,12`.
+empty. The remaining saturated balances are `a=6,9,12,15,18`; the degree
+ladder shows they all use the same quadratic-defect/cubic-core type.
 
 At `a=6,rho=2`, the next square and bracket jets prove `rad(T)|r` in
 `G=T^3D`. The local coefficient at any root of T away from r is exactly
@@ -480,7 +486,9 @@ The constant-tail resonance has been sharpened universally: if
 
     rho > 4delta/3.
 
-Thus beta5 `a=16` has `rho>=6` and meets the narrow normal-order frontier. The
+Thus beta5 `a=16` initially has `rho>=6` and meets the narrow normal-order
+frontier; the absorption and scalar-equality theorems below remove it entirely.
+The
 same theorem repairs the beta7,s14 constant-term step: a hypothetical `T(0)!=0`
 would give `a=24,rho<=8`, contradicting the strict bound `rho>8`; hence
 `T(0)=0`. This repair remains an AUTHOR PROOF pending independent review.
