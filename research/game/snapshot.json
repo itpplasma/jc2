@@ -17,23 +17,27 @@
     "therefore delayed branches are impossible whenever 3 does not divide delta; in particular beta5,s14 has no a>=20 branch",
     "universal balance cube-defect: outside 4delta/3<=rho<=3delta/2, G=T^3*D with D|r^2 and deg D<=2 deg r",
     "for beta5,s14 balance orders rho=1..5 are nonresonant, rho=6 is the sole resonance endpoint; at a=3,6,9,12 one has G=T^3*D2 with deg D2=2 and D2|r^2",
+    "the balanced leading system is universally saturated by n=q^2/(6r), G=q^3/(36r^2), including a degree-sharp primitive beta5 marked control; leading balance plus one-end marked descent cannot kill D",
+    "the constant-tail resonance a=4delta requires rho>4delta/3; beta5 has rho>=6 and the bound repairs the beta7,s14 constant-term step",
     "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
     "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
   ],
   "first_gap": {
-    "statement": "Kill the bounded cube defect D in the universal balanced endpoint factorization G=T^3D using the marked factor and opposite endpoint; then treat the narrow normal-order resonance 4delta/3<=rho<=3delta/2 and the sole constant-tail resonance a=4delta. Do not resume unbounded coefficient-row recursion.",
+    "statement": "Use a next jet or genuine opposite-end/global transport to attack the universally saturated cube-defect family; continue the constant-tail case from rho>4delta/3 and treat the narrow normal-order resonance. Do not reapply the leading balance/one-end marked factor or resume unbounded coefficient-row recursion.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
       "research/general-pq-carry-20260911/primitive-zero-lambda-universal-endpoint-order-trichotomy.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-balance-cube-defect.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-balanced-leading-saturation.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-constant-tail-resonance.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-variable-tail.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-top-two-integrals.md",
       "research/general-pq-carry-20260911/two-ended-digit-defects.md"
     ]
   },
-  "falsifier": "An exact admissible primitive lambda=0 balanced endpoint satisfying the square relation, scalar leading balance, marked/original descent and opposite endpoint with a noncubic bounded defect D; or a dependency trace showing the cube-defect theorem used an unresolved JC2 premise.",
+  "falsifier": "An exact extension of the saturated noncubic leading family through the required next jets and both proper-power endpoints, or an exact next-jet/global identity proving such extension impossible; for the distinct route, a retained-column primitive lambda-nonzero producer or obstruction.",
   "forbidden_inferences": [
     "set any post-scalar canonical D-adic coefficient R_k with k>p to zero",
     "reuse the retracted R3 s-1 degree drop",
@@ -48,7 +52,7 @@
     "repair the falsified higher-row recursion by merely continuing j=3,j=4,...",
     "promote finite computation or modular search to unrestricted JC2"
   ],
-  "check": "python3 research/game/run.py fast",
+  "check": "uv run python research/game/run.py fast",
   "program_composition": {
     "project_local_state_owns_mission": true,
     "upstream_workflow": "krystophny/prompts:skills/math-frontier/SKILL.md",
@@ -60,9 +64,9 @@
   "frontier_selection": {
     "cheap_discriminator": "beta5-s14-higher-band",
     "terminal_leverage": [
-      "prove bounded cube-defect D incompatible with marked factor plus opposite endpoint",
+      "couple the saturated cube-defect family to a next jet or genuine opposite-end/global transport",
       "prove a uniform theorem for the narrow balance resonance 4delta/3<=rho<=3delta/2",
-      "prove a universal next-jet obstruction for the constant-tail resonance a=4delta",
+      "continue the constant-tail resonance from rho>4delta/3 to its first nonconstant next jet",
       "apply the universal endpoint trichotomy before any beta7 s>=15 coefficient expansion",
       "close primitive lambda!=0 and nonprimitive G=J^e endpoints while retaining later columns",
       "prove arbitrary-p,q tail-to-digit-defect divisibility or degree loss",
@@ -86,8 +90,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "cdc3f8e79ac1fb7910b092aaacbd5f370c4d748b"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "9334f390ba12a916e9e73c4c37ff573adf7ad604"}
+    {"path": "PLAN.md", "last_commit": "ed561d83f423005ea802b4f9d32813428a70b864"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "ed561d83f423005ea802b4f9d32813428a70b864"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
