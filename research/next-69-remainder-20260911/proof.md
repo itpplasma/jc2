@@ -1,10 +1,11 @@
-# The next 6,9 frontier: quotient redundancy and the first genuine remainder equation
+# The next 6,9 frontier: third quotient and forced-scalar carrier
 
-11 September 2026. AUTHOR PROOF; independent review pending. This continues
-the p=6,q=9 carry programme at the first range where the third Euclidean
-quotient is nonzero. Original unrestricted JC2 remains OPEN.
+11 September 2026. AUTHOR PROOF; independent review pending. This supersedes
+the earlier version of this file at the point where it called the sixth and
+seventh polynomial parts zero. The correction is recorded separately in
+`forced-scalar-correction.md`. Original unrestricted JC2 remains OPEN.
 
-## 1. Scope
+## 1. Scope and valid first-five prefix
 
 Let K have characteristic zero, D in K[t] monic of degree beta, and
 
@@ -13,11 +14,25 @@ Let K have characteristic zero, D in K[t] monic of degree beta, and
 
 Retain every effective Magnus coefficient in
 
-    S=sum_(r=-5)^9 a_r A^(r/6),    a_9=1.
+    S=sum_(r=-5)^9 a_r A^(r/6),    a_9=1,
 
-Write the negative-D blocks as F_k/D^k. Use the previously proved first five
-polynomial-part equations and quadratic cross-block identities at their stated
-scope. Set
+and write
+
+    S_- = sum_(ell>=1) T_ell t^-ell.
+
+The forced scalar target is
+
+    T_1=...=T_(6 beta-2)=0,
+    T_(6 beta-1)=sigma !=0.                              (1)
+
+For j<=5, j beta<=5 beta<=6 beta-2, so
+
+    [D^j S_-]_+=0,                    1<=j<=5.            (2)
+
+All first-five quotient/carry equations from the predecessor packets are
+therefore valid here.
+
+Set
 
     Pi=(3/8)[L^2/D]_+,
     N =[L Pi/D]_+,
@@ -30,219 +45,183 @@ Their expected degrees are
     deg N =3s-2beta,
     deg Q =4s-3beta>0,
 
-while [LQ/D]_+=0 in the strict range above. For beta=9,s=7 these degrees are
-5,3,1. This is the next open p=6,q=9 campaign family deg R=16.
+and [LQ/D]_+=0 in the strict range above. For beta=9,s=7 these are 5,3,1.
 
 Let
 
     H=[F2/D]_+, J=[F3/D]_+, K4=[F4/D]_+, M=[F5/D]_+.
 
-The corrected five-block chain is
+The valid five-block chain is
 
     F1=Pi D-H,
     H D=F2+J,
     J D=F3+K4,
     K4 D=F4+M-N/6,
-    M D=F5-V/6+Omega.                                   (1)
+    M D=F5-V/6+Omega.                                   (3)
 
-No quotient or remainder below is discarded.
+## 2. Three-quotient form from the valid prefix
 
-## 2. The old cross-block relation now forces a three-quotient form
+The quadratic elimination identity gives
 
-The existing quadratic elimination identity gives
+    U Pi+N/6=eta E+theta L+iota.                          (4)
 
-    U Pi+N/6=eta E+theta L+iota.                          (2)
+Here
 
-In the present range the degrees satisfy
+    s > 2s-beta > 3s-2beta >0.
 
-    s > 2s-beta > 3s-2beta > 0.
+If eta=0, degree comparison forces theta=U=0 and then makes the nonconstant N
+a scalar. Hence
 
-Hence eta=0 would force successively theta=U=0 and then make the nonconstant
-N equal a scalar. Therefore
+    eta!=0.                                              (5)
 
-    eta != 0.                                            (3)
-
-Thus, with constants in K determined by the Magnus parameters,
+Thus
 
     E=A L+B Pi+C N+D0,
-    A=-theta/eta, B=U/eta, C=1/(6eta).                   (4)
+    A=-theta/eta, B=U/eta, C=1/(6eta).                   (6)
 
-Dividing F2 by D now retains the third quotient:
+Dividing F2 by D retains the third quotient:
 
-    H=alpha Pi+beta1 N+gamma Q,                           (5)
+    H=alpha Pi+beta1 N+gamma Q,                           (7)
 
-where
+with
 
-    alpha=2A+16 a_8/27,
+    alpha=2A+16a_8/27,
     beta1=3B/4,
     gamma=3C/4=1/(8eta).
 
-This is the precise place where the previous second-quotient proof stops:
-the gamma Q term is nonzero and cannot be dropped.
+The fifth-equation correction is still explicit:
 
-The correction in the fifth equation is nevertheless explicit. Using
+    Omega=(-A/6-8a_8/243)N-(B/16)Q.                      (8)
 
-    [L H/D]_+=alpha N+beta1 Q,
-    [L^3/D^2]_+=(8/3)N,
-    [L^2 Pi/D^2]_+=Q,
-    [L^2 N/D^2]_+=0,
+The identities used here involve only the valid first-five zero-tail range.
 
-one gets
+## 3. Exact cubic block reductions
 
-    Omega=(-A/6-8a_8/243)N-(B/16)Q.                      (6)
+Before any polynomial division one has
 
-These are exact Euclidean quotient identities; no leading-degree proxy is
-used.
-
-## 3. Three exact cubic block reductions
-
-Direct binomial coefficient comparison gives the following identities before
-any polynomial division:
-
-    F7+(2/9)L F2+(1/18)E F1 = R7,                        (7)
+    F7+(2/9)L F2+(1/18)E F1 = R7,                        (9)
 
     R7=-(5a_5 E^2+8a_4 EL+3a_3 L^2
           +24a_-1 E+24a_-2 L)/216,
 
-    F8+(5/18)L F3+(1/9)E F2 = R8,                        (8)
+    F8+(5/18)L F3+(1/9)E F2 = R8,                        (10)
 
     R8=-(2a_4 E^2+3a_3 EL+a_2 L^2
           +12a_-2 E+12a_-3 L)/54,
 
-    F9+(1/3)L F4+(1/6)E F3 = R9,                         (9)
+    F9+(1/3)L F4+(1/6)E F3 = R9,                         (11)
 
     R9=-(3a_3 E^2+4a_2 EL+a_1 L^2
           +24a_-3 E+24a_-4 L)/72.
 
-Thus cubic terms in F7,F8,F9 are not independent new data: after transport by
-L and E they collapse to quadratic remainders. These identities are the p=6
-instance of the universal block-ladder structure, but (7)-(9) are written here
-explicitly so the quotient cutoffs can be audited without an integration
-argument.
+These are exact p=6 instances of the universal block-ladder structure and are
+unaffected by the forced-scalar correction.
 
-## 4. Sixth polynomial part
+## 4. The sixth polynomial part is the forced-scalar carrier
 
 Define
 
-    X1=[LJ/D]_+,    Y1=[EH/D]_+,
-    Z7=[R7/D]_+.
+    X1=[LJ/D]_+,    Y1=[EH/D]_+,    Z7=[R7/D]_+.
 
-Using (7)-(8), (1), and deg R8<2beta, the sixth zero polynomial part is exactly
+The block calculation gives exactly
 
-    18 Omega D + L H+E Pi+X1+Y1-18 Z7=0.                 (10)
+    [D^6 S_-]_+
+      =-Omega D-(LH+E Pi+X1+Y1)/18+Z7.                  (12)
 
-Proof. After the first five cancellations,
+But by (1), D^6 is monic of degree 6 beta and therefore
 
-    [D^6 S_-]_+=-Omega D+L H/6
-                 +[F7/D]_+ +[F8/D^2]_+.
+    P6:=[D^6 S_-]_+=sigma t+rho                         (13)
 
-Equation (7) gives
+for some rho in K. Consequently the correct sixth relation is
 
-    [F7/D]_+=-(2/9)LH-(1/18)E Pi
-               +(2/9)X1+(1/18)Y1+Z7,
+    E6:=18 Omega D+LH+E Pi+X1+Y1-18Z7
+       =-18(sigma t+rho).                                (14)
 
-while (8), together with F3=JD-K4 and F2=HD-J, gives
+Thus
 
-    [F8/D^2]_+=-(5/18)X1-(1/9)Y1.
+    deg E6=1,             [t]E6=-18 sigma !=0.           (15)
 
-Substitution proves (10). F9/D^3 and every later block are strictly negative
-at this stage because deg L,deg E<beta.
+The previous version incorrectly set E6=0.
 
-For beta=9,s=7 the previously proved Euclidean/Hankel calculation shows that
-this sixth equation reduces to
+For beta=9,s=7 the Euclidean/Hankel identity
 
-    [Pi^2/D]_+=(3/8)Q,
+    [Pi^2/D]_+=(3/8)Q                                    (16)
 
-which already follows from the quotient chain itself. Therefore treating the
-sixth equation as a new rank obstruction at that boundary merely reproves a
-Euclidean identity.
+still explains cancellation of the higher quotient-level part. It does NOT
+annihilate the surviving linear polynomial (14). The correct content of the
+sixth level is therefore the forced scalar itself, not a new zero-rank
+condition.
 
-## 5. Seventh polynomial part and the first genuine remainder constraint
+## 5. Seventh level and why no s-1 degree drop follows
 
 Define
 
-    X2=[L K4/D]_+,    Y2=[E J/D]_+,
-    Z8=[R8/D]_+,
+    X2=[LK4/D]_+,    Y2=[EJ/D]_+,    Z8=[R8/D]_+,
 
-and Euclidean remainders
+and remainders
 
-    r_LJ=LJ-D X1,
-    r_EH=EH-D Y1,
-    r_7 =R7-D Z7.
+    r_LJ=LJ-DX1,
+    r_EH=EH-DY1,
+    r_7=R7-DZ7.
 
-The seventh zero polynomial part is
+The same block algebra gives
 
     18 Omega D^2 +(LH+E Pi)D+LJ+EH+X2+Y2
-       -18R7-18Z8=0.                                    (11)
+       -18R7-18Z8 = -18 P7,                              (17)
 
-Indeed, after the first five equations,
+where
 
-    [D^7S_-]_+=-Omega D^2+(LH/6)D+F7
-                 +[F8/D]_+ +[F9/D^2]_+.
+    P7=[D^7S_-]_+.
 
-Equations (8)-(9) yield
+Writing D^6S_-=P6+N6 with N6 strictly negative yields
 
-    [F8/D]_+=-(5/18)LJ-(1/9)EH
-                +(5/18)X2+(1/9)Y2+Z8,
+    P7=D P6+W6,
+    W6=[D N6]_+,              deg W6<beta.               (18)
 
-    [F9/D^2]_+=-(1/3)X2-(1/6)Y2,
+Subtracting D times (14) from (17) therefore gives
 
-because R9/D^2 is strictly negative. Substituting (7) and (1) gives (11).
+    r_LJ+r_EH+X2+Y2-18r_7-18Z8 = -18W6.                 (19)
 
-Now subtract D times (10). All quotient-level terms cancel, leaving the exact
-sub-beta equation
+Equation (19) has only the generic sub-beta bound. The earlier claim that its
+right side vanished, and hence that
+`deg rem_D(LJ+EH-18R7)<=s-1`, is retracted.
 
-    r_LJ+r_EH+X2+Y2-18 r_7-18 Z8=0.                      (12)
+## 6. Surviving R3 structure
 
-Equation (12) is the first genuinely new condition after the redundant sixth
-quotient. Every term has degree < beta. It is therefore a remainder equation,
-not another disguised leading quotient.
+Set c=3/8 and the Euclidean remainders
 
-## 6. Further reduction of the known terms
+    R1=cL^2-DPi,
+    R2=LPi-DN,
+    R3=LN-DQ.                                            (20)
 
-The existing quadratic cross-block splitting gives
+The valid first-five relations put
 
-    K4=A4 J+B4 H+C4 Pi.
+    R1,R2 in Span_K{L,Pi,N,Q,1}.                         (21)
 
-Consequently
+Moreover H D=F2+J gives the exact identity
 
-    X2=A4 X1+B4[LH/D]_+ +C4 N
-      =A4 X1+(B4 alpha+C4)N+B4 beta1 Q.                  (13)
+    J=-alpha R1-beta1 R2-gamma R3
+      -(2a_4/3)E-(3D0/4+a_3/2)L-a_-2.                   (22)
 
-Moreover Z8 is explicit from (4). Since linear terms of R8 have no quotient,
+Thus R3 is still the only genuinely new Euclidean quotient-chain remainder
+entering J at this stage. Since gamma!=0, (22) can be solved for R3. What is
+retracted is only the claimed extra degree bound on R3.
 
- [E^2/D]_+=(8/3)A^2 Pi+2AB N+(2AC+(3/8)B^2)Q,
- [EL/D]_+=(8/3)A Pi+B N+C Q,
- [L^2/D]_+=(8/3)Pi,
+## 7. Correct current target
 
-so Z8 is a fixed K-linear combination of Pi,N,Q. Thus the genuinely new
-unknown content of (12) is concentrated in
+For (beta,s)=(9,7), equivalently deg R=16, the correct frontier is
 
-    r_LJ, r_EH, Y2=[EJ/D]_+, r_7,
+    quotient chain Pi,N,Q
+      + one new remainder R3
+      + the nonconstant linear forced-scalar carrier E6. (23)
 
-rather than in a growing list of arbitrary quotient functions.
+A valid continuation must now do one of the following:
 
-This is a finite remainder problem. It is the correct next target for the
-(beta,deg R)=(9,16) family and for the general interval
-3beta/4<s<4beta/5.
+1. compute the linear coefficient of E6 from (6)-(8),(20)-(22) and show it is
+   incompatible with fixed Magnus constants and the source-root character;
+2. prove a different remainder/Hankel identity using only tails below the
+   forced-scalar index;
+3. force composition/degree reduction before the sixth polynomial part.
 
-## 7. Relation to the p,q programme
-
-The pattern is now explicit:
-
-    universal block identities
-      -> Euclidean quotient chain Pi,N,Q,...
-      -> quotient equations, some automatically Hankel-redundant
-      -> a sub-beta remainder equation such as (12).
-
-The universal ladder operator and differential chain explain (7)-(9), while
-the quotient-Hankel identities explain the redundancy of the preceding
-quotient equation. A p,q-independent carry theorem should therefore control
-the remainders/Hankel defects after quotient cancellation, not attempt to make
-every successive polynomial quotient into an independent rank condition.
-
-No contradiction from (12) is claimed here. In particular (9,16) remains open
-at the end of this note. The advance is the exact identification of the first
-new equation and the elimination of a redundant proof direction. No finite
-search result, source-cover identification, or universal scalar-emptiness
-assumption is used.
+It must NOT set [D^6S_-]_+ or [D^7S_-]_+ to zero. The beta=9 degree-16 family
+remains OPEN after this correction.
