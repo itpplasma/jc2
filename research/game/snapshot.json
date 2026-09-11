@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "generated": true,
+  "authoritative": false,
+  "mode": "DISCOVER",
+  "terminal": "original-unrestricted-JC2-four-polynomial-identities",
+  "terminal_claim": "Prove original unrestricted JC2 over C with all four polynomial inverse identities, or exhibit an exact genuine Keller counterexample.",
+  "established": [
+    "corrected forced-scalar row retains only the first five zero polynomial parts",
+    "p=6,q=9,beta=9 remaining carry r0 has a finite two-sided Laurent support band but is not closed",
+    "fixed endpoint Magnus modes saturate local marked descent and require global/tail information",
+    "primitive endpoint normal-tail transversality is delayed; the prior immediate-linear detector is refuted",
+    "the lambda=0 first intermediate square band has finite constant remainder R in C[t^beta]"
+  ],
+  "first_gap": {
+    "statement": "Close the current primitive residual endpoint/carry branches by exact descent, contradiction, or a genuinely new producer without reintroducing arbitrary carry functions or a renamed JC2 hard core.",
+    "live_sources": [
+      "PLAN.md",
+      "research/general-pq-carry-20260911/primitive-endpoint-tail-transversality.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-intermediate-band.md"
+    ]
+  },
+  "falsifier": "An exact admissible residual/Keller configuration violating a proposed universal step, or a dependency trace showing the proposed producer assumes the same unresolved JC2 residual hard core.",
+  "forbidden_inferences": [
+    "set the sixth or seventh post-scalar polynomial part to zero",
+    "reuse the retracted R3 s-1 degree drop",
+    "infer actual Laurent order from leading t-degree of a negative D-power",
+    "call a finite or truncated tail solution a genuine survivor",
+    "use local marked divisibility alone to eliminate a fixed Magnus mode",
+    "restore the retracted immediate top-endpoint linear transversality detector",
+    "identify coefficient, source-root, and Keller-sheet covers",
+    "promote finite computation or normalized-tail survival to universal JC2 proof"
+  ],
+  "check": "python3 research/game/run.py fast",
+  "mechanism_diversity": {
+    "routes_are_priorities_not_whitelist": true,
+    "novel_mechanisms_from_any_mathematical_area_encouraged": true,
+    "diversify_after_serious_no_delta_cycles": 2,
+    "diversification_action": "Generate at least three genuinely different mechanisms or abstractions and choose using the cheapest exact discriminating test."
+  },
+  "mission_loop": {
+    "stop_after_first_delta": false,
+    "after_delta": "Integrate, check, commit/push, recompute from the terminal mission, and continue.",
+    "stop_only": [
+      "terminal theorem proved and integrated",
+      "genuine terminal counterexample verified",
+      "precise unavailable external input leaves no executable route"
+    ]
+  },
+  "authoritative_sources": [
+    {"path": "PLAN.md", "last_commit": "3d2bf72ba349cc8a88d61ab33dfa43f122bcf459"},
+    {"path": "docs/target.md", "last_commit": "e74ae6c2aa3c1bb237757486817333c099bba103"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "7b10daa0a7db3f764939ed4cae3afd72b2b20cc5"},
+    {"path": "research/general-pq-carry-20260911/primitive-endpoint-tail-transversality.md", "last_commit": "1f7f256244ab10de1189fb2b554e2c865e0740e9"},
+    {"path": "research/general-pq-carry-20260911/primitive-zero-lambda-intermediate-band.md", "last_commit": "198caf822c1bdb959110b5c3c5050b34f7034608"}
+  ],
+  "note": "Generated projection only. Refresh it from authoritative sources when stale; never edit mathematics to fit the snapshot."
+}

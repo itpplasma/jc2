@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "controls": [
+    {
+      "id": "terminal-open",
+      "models": ["baseline", "refuted_endpoint_linear"],
+      "case": {"id": "terminal-open", "kind": "terminal-status"},
+      "observation": {"terminal_status": "OPEN", "proof_complete": false, "counterexample_complete": false},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "docs/target.md; PLAN.md"
+    },
+    {
+      "id": "forced-scalar-row",
+      "models": ["baseline", "refuted_endpoint_linear"],
+      "case": {"id": "forced-scalar-row", "kind": "beta9-forced-scalar"},
+      "observation": {"rows_zero": [1, 2, 3, 4, 5], "sixth_form": "sigma*t+rho", "sigma_nonzero": true, "rho_constant": true, "seventh_forced_zero": false},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/next-69-remainder-20260911/forced-scalar-correction.md"
+    },
+    {
+      "id": "retracted-r3-degree-drop",
+      "models": ["baseline", "refuted_endpoint_linear"],
+      "case": {"id": "retracted-r3-degree-drop", "kind": "retraction"},
+      "observation": {"s_minus_one_degree_drop_valid": false, "status": "REFUTED"},
+      "evidence": "REFUTED",
+      "source": "research/next-69-remainder-20260911/degree-drop.md"
+    },
+    {
+      "id": "truncated-survivor-control",
+      "models": ["baseline", "refuted_endpoint_linear"],
+      "case": {"id": "truncated-survivor-control", "kind": "characteristic-zero-replay"},
+      "observation": {"zero_negative_tails": 24, "first_nonzero_order": 25, "coefficient": "-7/384", "genuine_survivor": false},
+      "evidence": "EXACT_COMPUTATION",
+      "source": "research/general-pq-carry-20260911/search/truncated-survivor-theorem.md"
+    },
+    {
+      "id": "fixed-endpoint-magnus-saturates-descent",
+      "models": ["baseline", "refuted_endpoint_linear"],
+      "case": {"id": "fixed-endpoint-magnus-saturates-descent", "kind": "endpoint-mode"},
+      "observation": {"local_marked_descent_saturated": true, "local_divisibility_alone_contradiction": false, "needs_global_tail_or_opposite_endpoint": true},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/endpoint-mode-descent-saturation.md"
+    },
+    {
+      "id": "rho-not-r0",
+      "models": ["baseline", "refuted_endpoint_linear"],
+      "case": {"id": "rho-not-r0", "kind": "scalar-carry"},
+      "observation": {"rho_in_C": true, "r0_in_C_proved": false},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "PLAN.md"
+    },
+    {
+      "id": "r0-two-sided-band",
+      "models": ["baseline", "refuted_endpoint_linear"],
+      "case": {"id": "r0-two-sided-band", "kind": "support-band"},
+      "observation": {"lower": "-14*Delta+3", "upper": "18*alpha-1", "band_empty_proved": false},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "PLAN.md"
+    },
+    {
+      "id": "primitive-endpoint-delayed-tail",
+      "models": ["baseline", "refuted_endpoint_linear"],
+      "case": {"id": "primitive-endpoint-delayed-tail", "kind": "primitive-endpoint-transversality", "r_symbol": "r", "dDelta_symbol": "d*Delta"},
+      "observation": {"immediate_linear_detector": false, "first_normal_top_term": "quadratic_at_2r", "half_power_linear_detector_order": "2*d*Delta+r", "early_divisibility": "G|N_r^2"},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/primitive-endpoint-tail-transversality.md"
+    },
+    {
+      "id": "lambda-zero-intermediate-band",
+      "models": ["baseline", "refuted_endpoint_linear"],
+      "case": {"id": "lambda-zero-intermediate-band", "kind": "lambda-zero-square-band", "band": "g/2<=s<2g/3"},
+      "observation": {"R_coefficients_z_constant": true, "R_ring": "C[t^beta]", "nonconstant_coefficients_at_most": "d-1", "scalar_R_gives_lower_degree_Keller_pair": true, "branch_closed": false},
+      "evidence": "PAPER_AUTHOR_PROOF",
+      "source": "research/general-pq-carry-20260911/primitive-zero-lambda-intermediate-band.md"
+    }
+  ]
+}
