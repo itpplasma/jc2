@@ -194,6 +194,29 @@ retained, the resulting first-order relation has 40 expanded terms in the
 generic top-coefficient ring. This is a new exact constraint, not a closure;
 the replay records it without promoting the relation to an author theorem.
 
-## 10. Non-claims
+## 10. Next-slice replay: beta=7,s=15
+
+At `(alpha,beta,p,q)=(5,7,6,9)` and `s=15`, the variable tail has degree
+`h=3`, so write
+
+    R=c14 t^14+c7 t^7+r3 t^3+r2 t^2+r1 t+r0.
+
+The two forced rows give
+
+    r3=u^3/6+(7 c7 h4+14 c14 h11)/21,
+    r2=u^2 n1/2+(7 c7 h5+14 c14 h12)/21.
+
+The next positive-degree rows contain `42 r1'` at `j=2` and `38 h2 r1'`
+at `j=4`. Thus
+
+    E4-(19/21)h2 E2
+
+eliminates `r1'` without dividing by `h2`. Unlike the beta5 `r0` row, the
+combination retains the term `-2 r1 h2'`, because `H_z R_t` now sees the
+nonconstant `r1 t` term. The exact replay
+`check_higher_band_beta7_s15.py` verifies these six identities/checks. This
+is a reusable corrected-row pattern, not a closure of beta7 `s=15`.
+
+## 11. Non-claims
 
 This theorem does not integrate the j=2 row, where h_2 and r_h produce a genuine Wronskian term. It does not close beta5 s=14 or beta7 s=15 by itself.

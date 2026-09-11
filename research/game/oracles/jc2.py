@@ -6,6 +6,7 @@ FULL_COMMANDS = [
     ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_full_d_adic.py"],
     ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_ladder_order.py"],
     ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_higher_band_top_two.py"],
+    ["uv", "run", "--with", "sympy", "python", "research/general-pq-carry-20260911/check_higher_band_beta7_s15.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/check_endpoint_quantization.py"],
     ["uv", "run", "python", "research/general-pq-carry-20260911/search/check_w4_oracle.py"],
 ]
