@@ -12,5 +12,11 @@ for M in (2, 4, 6):
     assert 3 * M >= 2
     assert M + 1 >= 2
 
-print("beta5 a=6 closure: exact replay passed")
+# Restored triple tie: S>=M, H=M+S and V=S-M, hence ord(hv)=2S.
+for M in (2, 4, 6):
+    for S in range(M, 15):
+        H = M + S
+        V = S - M
+        assert H + V == 2 * S >= 2
 
+print("beta5 a=6 closure: exact replay passed")

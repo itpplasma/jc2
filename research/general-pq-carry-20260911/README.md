@@ -99,16 +99,25 @@ Read in this order:
 35. `balance-degree-quantization.md` and `primitive-balance-factor-degree-lattice.md`
     — finite degree and factor-type ladders for every primitive higher-band
     balance, including the beta5 and beta7,s15 collapses.
-36. `primitive-zero-lambda-beta5-a6-first-jet-alignment.md` — excludes every
-    non-aligned first-jet valuation at the marked roots of the beta5 `a=6`
-    two-root trichotomy and records the exact `r1`-alignment/later-jet blocker.
+36. `primitive-zero-lambda-beta5-a6-first-jet-alignment.md` — corrected
+    first-jet discriminator retaining the genuine triple-tie `y=1/2`
+    cancellation alongside the strict `r1` alignments.
 37. `primitive-zero-lambda-beta5-odd-balance-core.md` — combines the odd
     sixth-power defect with the beta5 UFD family: both odd balances reduce to
     squarefree quadratic `D` times a cubic sixth power, with the marked root
     carried by the cubic factor.
 38. `primitive-zero-lambda-beta5-a6-closure.md` — combines the first-jet
-    alignment list with the exact relative order-two square equation to close
-    all three beta5 `a=6` two-root multiplicity configurations.
+    alternatives, including the restored triple tie, with the exact relative
+    order-two square equation to close all three beta5 `a=6` configurations.
+39. `primitive-zero-lambda-beta5-a9-root-support.md` — uses the first three
+    square jets and first bracket to force `rad(U)|D`, reducing `a=9` to three
+    oriented shared-root multiplicity types.
+40. `primitive-zero-lambda-beta5-a12-jet-discriminator.md` — records the exact
+    aligned strata, five strict arithmetic resonances and triple coefficient
+    continuum that survive before the remainder-bearing fourth square jet.
+41. `primitive-zero-lambda-beta5-a18-scalar-bezout.md` — integrates the narrow
+    scalar row to its affine Bezout identity and gives a local countercontrol
+    to premature defect divisibility.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is

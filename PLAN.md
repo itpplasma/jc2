@@ -390,31 +390,61 @@ with the second root `lambda` equal to `-7kappa/13`, `-13kappa/7`, or
 `-19kappa`. In all cases `D` and `r` are supported squarefreely on the two
 roots and `kappa!=0`. These three next-jet/opposite-end cases remain OPEN.
 
-The new first-jet alignment lemma sharpens this blocker without overclaiming
-closure. At a root of `D` with `M=2,4,6`, write the first relative jets as
-`h,s,v,r1` and their local orders as `H,S,V,W`. The square jet has exactly
-three valuation alternatives. The order-seven bracket excludes every
-non-aligned alternative: cases I/II require `S=2M+W`, while case III requires
-`V=M+W`. Individual leading multipliers cannot vanish at integral orders
-because `M` is even. With `deg(r1)<=2` and `deg(v)<=8`, the marked `M=6`
-configuration is further restricted to cases II/III with `V=6+W` and
-`W<=2` (case I would force `V>8`). Thus the only remaining `a=6` local
-blockers are these exact `r1` alignments or a branch whose first relative jet
-vanishes identically; a second-jet identity or opposite-end transport is
-still required. Replay: `check_beta5_a6_first_jet_alignment.py`.
+The corrected first-jet audit at a root of `D` with `M=2,4,6` has three
+strict valuation alternatives and one triple tie. The strict cases require
+`S=2M+W` or `V=M+W`. In the omitted triple tie
+`V=S-M,H=M+S`, the order-seven bracket has the genuine continuum cancellation
+`y=1/2`; the earlier claim that every non-aligned valuation is excluded was
+false. Replay: `check_beta5_a6_first_jet_alignment.py`.
 
 The aligned `a=6` cases now close. At the marked root, the relative order-two
 square equation is
 
     **s^2+2ns2=Gv2+hv+h2q+r.**
 
-The alignment list forces `S>=2M`, `H>=3M`, `V>=M` for every nonzero first
-jet, while `(ord G,ord n,ord q,ord r)=(3M+1,2M+1,M+1,1)`. Every term except
-`r` therefore has order at least two, but `r` has the unique order-one term.
+The strict alignment list gives the old lower bounds. In the restored triple
+tie, polynomiality gives `S>=M` and `ord(hv)=H+V=2S>=2M`; this is still enough
+to make every term except `r` have order at least two, while `r` has order one.
 If the first relative jet vanishes identically, the same comparison is
-immediate. Thus all three marked/depressed two-root configurations
+immediate. Thus the audit correction does not reopen the result: all three
+marked/depressed two-root configurations
 `(7,13),(13,7),(19,1)` are impossible: **beta5 `a=6,rho=2` is closed**.
 Replay: `check_beta5_a6_closure.py`.
+
+For the odd `a=9,rho=3` core, the first two square jets have the exact form
+
+    s1=(6/gamma^2)U^2 q1+D U l,
+    h1=(1/gamma)U^4 q1+(gamma/3)D U^3 l.
+
+At a root of `U` outside `D`, the remainder-bearing third square jet makes
+`l,q1` units, while the first bracket has the unique nonzero lowest coefficient
+`-16M gamma`. Hence `rad(U)|D`. The branch is reduced to the same two-root
+multiplicity geometry `(7,13),(13,7),(19,1)` up to orientation. Shared-root
+jets remain open. For `a=15,rho=5`, the third square jet has no remainder and
+only forces `U|l^2q1`, so a deeper mechanism is required. Replay:
+`check_beta5_a9_root_support.py`.
+
+For the ordinary even `a=12,rho=4` branch, an exact pre-remainder discriminator
+shows why the `a=6` proof does not immediately repeat. Outside the usual
+`S=2M+W` or `V=M+W` alignments, there are five strict arithmetic resonances:
+
+    ell=2: (M,S)=(2,7),(4,14), (M,V)=(2,5);
+    ell=3: (M,S)=(4,11),       (M,V)=(4,7),
+
+and a genuine triple-tie continuum `y=1/2`. These are the exact strata to
+propagate through relative square jet four. Replay:
+`check_beta5_a12_jet_discriminator.py`.
+
+At `a=18,rho=6`, the leading factor type is again `G=DT^3,r=D`; the narrow
+resonance occurs at scalar jet two. That row integrates exactly to
+
+    -2nq2-n1q1+8Gr2+6h1r1+4h2r=cw+c0,  c!=0.
+
+The `n2*q` convolution disappears precisely at `rho=3delta/2`. A local exact
+countercontrol shows that the first two square rows do not force this affine
+expression to vanish at `D`; closure needs the coupled square rows through
+relative jet six or opposite-end transport. Replay:
+`check_beta5_a18_scalar_bezout.py`.
 
 The square resultant now supplies a genuine higher-jet invariant without any
 fixed-remainder hypothesis. For every balance
@@ -604,10 +634,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 ### Cheap discriminator
 
 1. **beta5,d=4,g=20,s=14**: `a=3` and `a=6` are closed by exact square jets;
-   the remaining pre-scalar balances `a=9,12,15,18` share the forced
-   quadratic defect/cubic-core factor type. The odd `a=9,15`
-   quadratic-times-sixth-power reduction is explicit.
-   equality and the `a=16` constant-tail branch are already eliminated;
+   `a=9` is reduced further to three oriented shared-root types; `a=12` has an
+   exact aligned/five-strict/triple-continuum jet list; `a=15` remains the
+   deeper odd sixth-power core; and `a=18` has the affine scalar-Bezout
+   identity. Scalar equality and the `a=16` constant-tail branch are already
+   eliminated;
 2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
    variable-tail confinement before any further coefficient recursion;
 3. nonprimitive perfect-power endpoint branches at the cheapest tuple; the
@@ -615,11 +646,10 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Terminal leverage
 
-A. couple the saturated CUBE-DEFECT family (and the odd-balance sixth-power
-   refinement) to a next jet or to genuine global opposite-end transport; do not
-   reapply the leading balance/marked factor;
-B. analyze the narrow normal-order resonance
-   `4delta/3<=rho<=3delta/2` uniformly, including beta5 `a=18,rho=6`;
+A. close the three shared-root `a=9` types, or use them to prove the uniform
+   odd-core opposite-end obstruction; then attack the deeper `a=15` jet;
+B. propagate the exact `a=12` resonance list through square jet four and the
+   `a=18` affine scalar-Bezout identity through square jet six;
 C. apply the infinity Newton or spectral Kummer mechanism to the forced
    saturated factor lattice at both proper-power endpoints;
 D. close nonprimitive perfect-power endpoints; primitive `lambda!=0` has been

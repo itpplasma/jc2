@@ -41,16 +41,19 @@ Put
 
     H=ord_pi(h), S=ord_pi(s), V=ord_pi(v), W=ord_pi(r1).
 
-The statement below concerns a nonzero first jet; if all four coefficients in
-(2) vanish, the first nonzero later jet is a separate unresolved case.
+The statement below concerns a nonzero first jet. A 12 September audit
+corrected the first inequality below and restored an omitted triple-tie
+stratum.
 
 ## 2. Square-equation valuation alternatives
 
-Comparing the three terms in (3), with the orders from (1), leaves only:
+Comparing the three terms in (3), with the orders from (1), gives four
+disjoint alternatives:
 
-* **I:** `H=M+S` and `V>=S`;
-* **II:** `V=S-M` (so `S>=M`) and `H>=M+S`;
-* **III:** `H=2M+V` and `S>M+V`.
+* **I:** `H=M+S` and `V>S-M`;
+* **II:** `V=S-M` (so `S>=M`) and `H>M+S`;
+* **III:** `H=2M+V` and `S>M+V`;
+* **IV:** `V=S-M` and `H=M+S` (the triple tie).
 
 These are just the possible ties of the lowest order in (3); no coefficient
 was divided out. The corresponding leading-coefficient relations are,
@@ -59,6 +62,9 @@ respectively,
     h0 q0=2 n0 s0       (I),
     2 n0 s0=g0 v0       (II),
     g0 v0+h0 q0=0       (III).                           (6)
+
+In IV put `X=n0*s0`, `Y=g0*v0`, `Z=h0*q0`, `y=Y/X` and
+`z=Z/X`. Then `y+z=2`.
 
 ## 3. The first-bracket coefficients
 
@@ -101,11 +107,15 @@ alternative **r1 alignment**
 
     V=M+W.                                               (12)
 
-Consequently, at every marked root in the `a=6` trichotomy, a nonzero first
-jet must satisfy one of the two exact alignments (10) or (12). All
-non-aligned valuation patterns are excluded by the order-seven bracket.
+In IV the three internally tied terms instead combine to
 
-## 4. Degree-sharp marked-root consequence
+    **(2y-1)(35M-4S+9)/3 * (s0*q0).**                    (12a)
+
+Thus `y=1/2` is a genuine non-aligned cancellation for every integral `S`.
+The original claim excluding all non-aligned patterns was false. The strict
+cases I--III still force (10) or (12).
+
+## 4. Degree-sharp nontriple consequence
 
 The beta5 variable-tail bounds give `deg(r1)<=2` at this order and the fixed
 leading quotient bound gives `deg(v)<=8`. At the marked root of the `(19,1)`
@@ -118,20 +128,17 @@ to cases II or III with
 
     V=6+W,    W<=2,    S>=12+W.                          (13)
 
-For `M=4`, case I similarly forces `W=0,V=8`; the other cases have
-`V=4+W`. This is a finite alignment list for the two-root configurations,
-not an unproved vanishing assertion.
+For `M=4`, case I similarly forces `W=0,V=8`; the other strict cases have
+`V=4+W`. Triple case IV remains separate.
 
 ## 5. Exact remaining blocker
 
-The theorem removes every generic first-jet valuation and leaves only:
+The corrected theorem leaves:
 
 1. the aligned cases (10) and (12), whose leading coefficients can cancel
    against the `r1` term; or
-2. a branch in which all first relative jets vanish and a later jet starts.
+2. the triple tie IV, including the continuum cancellation `y=1/2`; or
+3. a branch in which all first relative jets vanish and a later jet starts.
 
-Closing either requires a genuinely second-jet identity or a two-ended
-transport statement. Continuing the order-by-order coefficient recursion
-without one of those mechanisms would repeat the repository's permanent
-negative control.
-
+The separate closure note kills IV directly with the relative order-two square
+identity, so this correction does not reopen the `a=6` branch.

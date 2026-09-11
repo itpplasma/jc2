@@ -306,8 +306,26 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a6-closure.md, research/general-pq-carry-20260911/check_beta5_a6_closure.py]
     depends_on: [direct-beta5-a6-two-root-trichotomy]
-    result: the first-jet alignment list plus the relative order-two square equation leaves r with a unique order-one term at the marked defect root, excluding all three beta5 a=6 two-root configurations
+    result: the corrected first-jet list, including the omitted triple tie, plus the relative order-two square equation leaves r uniquely order one at the marked defect root, excluding all three beta5 a=6 configurations
     boundary: independent review remains pending; beta5 a=9,12,15,18 and the other terminal routes remain open
+  - id: direct-beta5-a9-root-support
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a9-root-support.md, research/general-pq-carry-20260911/check_beta5_a9_root_support.py]
+    depends_on: [direct-beta5-odd-balance-core]
+    result: the first three square jets and first bracket exclude every U-root outside D at rho=3, so rad(U)|D and a=9 reduces to the three oriented multiplicity types (7,13),(13,7),(19,1)
+    boundary: shared U,D-root jets remain open; rho=5 has no remainder in the third square jet and is not closed by this argument
+  - id: direct-beta5-a12-jet-discriminator
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a12-jet-discriminator.md, research/general-pq-carry-20260911/check_beta5_a12_jet_discriminator.py]
+    depends_on: [direct-beta5-low-balance-saturation]
+    result: before square jet four, a=12 has exact remainder alignments, five strict arithmetic resonances, and the genuine triple-tie continuum y=1/2
+    boundary: propagate these retained strata through the nonlinear remainder-bearing fourth square jet or use opposite-end transport
+  - id: direct-beta5-a18-scalar-bezout
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a18-scalar-bezout.md, research/general-pq-carry-20260911/check_beta5_a18_scalar_bezout.py]
+    depends_on: [direct-beta5-low-balance-saturation, direct-balanced-leading-first-integral]
+    result: at rho=6 the scalar jet integrates to -2nq2-n1q1+8Gr2+6h1r1+4h2r=cw+c0 with c nonzero; the n2q term vanishes exactly at rho=3delta/2
+    boundary: a local exact countercontrol refutes defect divisibility from only the first two square rows; coupled rows through jet six or opposite-end transport remain necessary
   - id: direct-constant-tail-resonance
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/primitive-zero-lambda-constant-tail-resonance.md
@@ -408,7 +426,7 @@ nodes:
     result: quartic integrality forces original-plane polynomial descent; strict degree descent plus PDE excludes every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-beta5-a6-closure, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
-    missing: higher-jet or opposite-end closure of the forced saturated UFD/twisted-cubic factor family (the beta5 a=6 first-jet alignment lemma now leaves only exact r1 alignments or a later first jet); narrow balance resonance closure; beta7 s>=15 higher-band closure; nonprimitive perfect-power retained columns; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
+    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-beta5-a6-closure, direct-beta5-a9-root-support, direct-beta5-a12-jet-discriminator, direct-beta5-a18-scalar-bezout, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent]
+    missing: shared-root closure of beta5 a=9 and deeper rho=5 odd core; propagation of the exact a=12 retained resonance strata through square jet four; coupling the a=18 affine scalar-Bezout identity to square jets through six; beta7 s>=15 higher-band closure; nonprimitive perfect-power retained columns; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
     rule: prioritize universal family theorems; finite cases are discriminators only
     result_if_closed: eliminate residual counterexample mechanisms while preserving unrestricted quantifiers and feed terminal inversion suffix

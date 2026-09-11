@@ -32,19 +32,19 @@ Write the first two relative jets of the hatted data as
 
 The relative `x`-order-one square equation is `2ns=Gv+hq`, and the
 order-seven bracket is the equation in
-`primitive-zero-lambda-beta5-a6-first-jet-alignment.md`. If the first relative
-jet is nonzero, that lemma shows that every possible valuation pattern at a
-root with even `M` satisfies one of:
+`primitive-zero-lambda-beta5-a6-first-jet-alignment.md`. Its corrected audit
+gives the three strict possibilities
 
-    I: H=M+S, V>=S, and S=2M+W;
-    II: V=S-M, H>=M+S, and S=2M+W;
+    I: H=M+S, V>S-M, and S=2M+W;
+    II: V=S-M, H>M+S, and S=2M+W;
     III: H=2M+V, S>M+V, and V=M+W,                    (4)
 
-where `H=ord_pi(h)`, `S=ord_pi(s)`, `V=ord_pi(v)`, and
-`W=ord_pi(r1)`. Non-aligned patterns have a nonzero unique or two-term
-order-seven coefficient and are impossible. A vanishing one of the displayed
-jets is interpreted by order infinity; the only case not covered by (4) is
-when all four first jets vanish.
+and the additional triple tie
+
+    IV: V=S-M, H=M+S, S>=M.                            (4a)
+
+The order-seven bracket may cancel in IV without an `r1` alignment. This is
+why IV is retained explicitly here.
 
 ## 3. The order-six square jet is impossible
 
@@ -54,8 +54,9 @@ At relative order two the exact square equation is
 
 Assume first that the first jet is nonzero. In cases I and II, (4) gives
 `S>=2M`, `H>=3M`, and `V>=M`; in case III it gives
-`S>2M`, `H>=3M`, and `V>=M`. Using (2), every term in (5) other than `r`
-therefore has pi-order at least two:
+`S>2M`, `H>=3M`, and `V>=M`. In IV, `S>=M` and
+`H+V=2S>=2M`. Using (2), every term in (5) other than `r` therefore has
+pi-order at least two:
 
     ord(s^2)>=2,
     ord(2ns2)>=2M+1>=3,
@@ -85,6 +86,7 @@ so the contradiction at that root closes all of them. Therefore
     **the primitive beta5,s14 balance `a=6,rho=2` is empty.**
 
 The argument is a finite two-jet identity at the marked defect root, not an
-unbounded higher-row recursion. The remaining beta5 balances are `a=9,12,15,18`;
-the odd pair `a=9,15` has the separate quadratic-times-sixth-power reduction.
-
+unbounded higher-row recursion. The 12 September audit explicitly retains and
+kills the omitted triple tie, so the closure remains valid. The remaining
+beta5 balances are `a=9,12,15,18`; the odd pair `a=9,15` has the separate
+quadratic-times-sixth-power reduction.
