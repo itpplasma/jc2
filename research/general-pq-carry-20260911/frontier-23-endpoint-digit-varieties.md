@@ -72,17 +72,17 @@ Eliminating u,v,w gives explicit endpoint equations. For example
 
     **2 C3=C6 C5,**                                      (7)
 
-    **8 C2=4 C5^2+4 C6 C4-C6^3,**                       (8)
+    **8 C2=2 C5^2+4 C6 C4-C6^3,**                       (8)
 
 and, with
 
     W:=4C4-C6^2=8w,
 
-    **16 C1=C5 W,**                                      (9)
+    **8 C1=C5 W,**                                       (9)
 
     **64 C0=W^2.**                                       (10)
 
-Equations (7)-(10) give a compact polynomial description of the three-digit endpoint image inside the seven-digit full p-root state.
+Equations (7)-(10) follow by direct substitution from (6); the first committed version of this note had an extra factor two in (8) and (9), which is corrected here.
 
 The marked endpoint condition is simultaneously
 
