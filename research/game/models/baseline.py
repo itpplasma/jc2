@@ -27,6 +27,8 @@ OBSERVATIONS = {
     "scalar-R-lift-pde": {"lift_half_resolved": True, "polynomial_descent_open": True, "PDE": "h*h_N+2*N*h_Q=0", "polynomial_solutions": "constants_only", "scalar_R_branch_closed": False},
     "scalar-R-quartic-field": {"quartic_irreducible": True, "lower_pair_field_degree": 4, "mu_divisible_by_4": True, "scalar_R_branch_closed": False},
     "perfect-square-valuation-window": {"window": "d*Delta<r<=((4*d-2)/3)*Delta", "split_degree_needed": False, "tuple_45812_empty": True, "tuple_5769_empty": True, "remaining_six_finite_orders": True},
+    "beta7-s13-r7-e2-closed": {"branch_empty": True, "F_degrees": [13, 15], "F_terms": 45, "G_degrees": [10, 12], "G_terms": 30, "invariant_gcd_one": True, "v3_zero_stratum_empty": True},
+    "beta7-s13-r7-e3-closed": {"branch_empty": True, "F_degrees": [4, 19], "F_terms": 55, "G_degrees": [4, 16], "G_terms": 42, "invariant_gcd_one": True},
 }
 
 
