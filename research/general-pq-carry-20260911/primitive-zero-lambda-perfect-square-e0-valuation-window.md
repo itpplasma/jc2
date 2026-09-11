@@ -90,7 +90,44 @@ Set
 
 The leading coefficient of `Shat` at x-order `s0` is `w^5` in both square families.
 
-## 3. The e=0 split fixes the leading factors when r<s0
+## 3. Primitivity first forces r<s0
+
+Suppose instead that `r>=s0`. Then both `Nhat^2` and `Shat^2` have x-order at least `2s0`, with `Shat^2` having exact order `2s0`. Equation (4) therefore forces
+
+    ord_x Qhat >= 2s0.                                   (7)
+
+Indeed, a lower Qhat-order would make the term `Hhat Qhat` the unique lowest-order term because `Hhat(0,w)=G(w)!=0`.
+
+Consequently the un-hatted invariant functions satisfy
+
+    v_x(N)>=-8Delta+s0=-Delta,
+    v_x(Q)>=-12Delta+2s0=2Delta.                         (8)
+
+For leading terms `x^a f(w)` and `x^b g(w)`, one has
+
+    x {x^a f,x^b g}_{x,w}
+      =x^(a+b)(a f g'-b f' g).                           (9)
+
+Thus `x{N,Q}` has x-valuation at least `Delta`. By contrast the leading x-symbols of H and R are
+
+    x^(-4Delta) G(w),
+    x^(-2Delta) w^10,
+
+so `x{H,R}` has valuation `-6Delta` and leading coefficient
+
+    2Delta*w^9(wG'-20G).                                 (10)
+
+Equation (2) has a nonzero constant right side. Therefore the uniquely most singular coefficient (10) must vanish, giving
+
+    wG'=20G.
+
+Since G is monic of degree 20, `G=w^20`, a proper power, contradicting the primitive endpoint hypothesis. Hence
+
+    **r<s0=7Delta.**                                     (11)
+
+This preliminary step is what makes the factor valuations below globally legitimate; no formula derived under `r<s0` is used outside its scope.
+
+## 4. The e=0 split fixes the leading factors
 
 Define in the invariant field
 
@@ -99,21 +136,17 @@ Define in the invariant field
 Scaling (1) gives
 
     Nhat=Theta Qhat-Shat,
-    Hhat=Theta^2 Qhat-2Theta Shat.                        (7)
+    Hhat=Theta^2 Qhat-2Theta Shat.                        (12)
 
-Assume first `r<s0`. Write
+By (11), Shat starts later than Nhat. Write
 
     a=ord_x Theta,
     b=ord_x Qhat.
 
-Since `Shat` starts later than `Nhat`, the first equation in (7) gives
-
-    a+b=r.
-
-In the second equation the first term has order `2a+b=a+r`, while the second has order `a+s0>a+r`. Since `Hhat` has x-order zero by (3),
+The first equation in (12) gives `a+b=r`. In the second equation the first term has order `2a+b=a+r`, while the second has order `a+s0>a+r`. Since `Hhat` has x-order zero by (3),
 
     a=-r,
-    b=2r.                                                 (8)
+    b=2r.                                                 (13)
 
 Let the leading x-symbols be
 
@@ -124,30 +157,25 @@ Then
 
     Nhat=x^r n(w)+...,
     G=theta^2 q,
-    n=theta q.                                            (9)
+    n=theta q.                                            (14)
 
-The w-degree bounds are `deg theta<=8`, `deg q<=4`. Since `G` is monic of degree 20, (9) forces
+The w-degree bounds are `deg theta<=8`, `deg q<=4`. Since `G` is monic of degree 20, (14) forces
 
     deg theta=8,
-    deg q=4.                                              (10)
+    deg q=4.                                              (15)
 
 In particular both are nonconstant.
 
-## 4. Lower bound r>4Delta from the scalar bracket
+## 5. Lower bound r>4Delta from the scalar bracket
 
-Return to the un-hatted invariant functions. Equations (3),(8) give x-valuations
+Returning to the un-hatted invariant functions, (13) gives
 
     v_x(N)=-8Delta+r,
     v_x(Q)=-12Delta+2r,
     v_x(H)=-4Delta,
-    v_x(R)=-2Delta.                                      (11)
+    v_x(R)=-2Delta.                                      (16)
 
-For leading terms `x^a f(w)` and `x^b g(w)`,
-
-    x {x^a f,x^b g}_{x,w}
-      =x^(a+b)(a f g'-b f' g).                           (12)
-
-Suppose `r<=4Delta`. Then `r<s0`, so (9) applies. The first term in (2) has valuation
+Suppose `r<=4Delta`. The first term in (2) has valuation
 
     -20Delta+3r <= -8Delta,
 
@@ -158,68 +186,49 @@ Put
     A0=-8Delta+r,
     B0=-12Delta+2r.
 
-Using `n=theta q`, its leading coefficient is
+Using `n=theta q`, formula (9) gives the leading coefficient
 
     q[(4Delta-r) theta q'
-       +2(6Delta-r) theta' q].                            (13)
+       +2(6Delta-r) theta' q].                            (17)
 
 It cannot vanish. If `r<4Delta`, vanishing would imply
 
     d/dw [ theta^(2(6Delta-r)) q^(4Delta-r) ]=0,
 
-so a product of positive powers of the two nonconstant polynomials theta,q would be constant. If `r=4Delta`, (13) reduces to a nonzero multiple of `theta' q^2`, again impossible.
+so a product of positive powers of the two nonconstant polynomials theta,q would be constant. If `r=4Delta`, (17) reduces to a nonzero multiple of `theta' q^2`, again impossible.
 
 Therefore every e=0 perfect-square branch satisfies
 
-    **r>4Delta.**                                        (14)
+    **r>4Delta.**                                        (18)
 
-## 5. Upper bound r<=14Delta/3 from the primitive endpoint
+## 6. Upper bound r<=14Delta/3 from the primitive endpoint
 
-The leading x-symbols of `H` and `R` are
-
-    x^(-4Delta) G(w),
-    x^(-2Delta) w^10,                                    (15)
-
-for both square families. Hence by (12) the leading coefficient of `x{H,R}` is
-
-    2Delta*w^9 (w G'-20G).                               (16)
-
-The valuation of `x{H,R}` is `-6Delta`. On the other hand, from (11) the possible leading valuation of `x{N,Q}` is at least
+By (11) the valuations (16) apply to every surviving branch. The `H,R` term in (2) has valuation `-6Delta` and leading coefficient (10), while the `N,Q` term has valuation at least
 
     -20Delta+3r.
 
 If
 
-    r>14Delta/3,                                         (17)
+    r>14Delta/3,
 
-then `-20Delta+3r>-6Delta`, so the `H,R` term is uniquely most singular in (2). Its coefficient (16) must vanish. Thus
-
-    wG'=20G.
-
-Since G is monic of degree 20,
-
-    G=w^20,
-
-which is a proper power and contradicts the primitive endpoint hypothesis.
+then `-20Delta+3r>-6Delta`; the `H,R` term is uniquely most singular. Equation (2) again forces (10) to vanish, hence `G=w^20`, contradicting primitivity.
 
 Therefore
 
-    **r<=14Delta/3.**                                    (18)
+    **r<=14Delta/3.**                                    (19)
 
-Notice that Section 5 does not require `r<s0`; the bound follows directly from the original valuations of H,R and the fact that the N,Q term cannot have a lower valuation than its displayed leading-order estimate. If a cancellation raises the N,Q valuation, the conclusion is only stronger.
+## 7. Exact valuation window and cheapest-sector closure
 
-## 6. Exact valuation window and cheapest-sector closure
+Combining (18),(19):
 
-Combining (14),(18):
+    **4Delta < r <= 14Delta/3.**                          (20)
 
-    **4Delta < r <= 14Delta/3.**                          (19)
-
-Since r is an integer x-adic order, the only possible values by Delta are
+Since r is an integer x-adic order, the only possible values are
 
     Delta=1: none,
     Delta=2: r=9,
     Delta=3: r=13 or 14,
-    Delta=4: r=17 or 18.                                 (20)
+    Delta=4: r=17 or 18.                                 (21)
 
 Hence:
 
@@ -230,15 +239,15 @@ Hence:
 
 are empty.
 
-This closes the current e=0 perfect-square discriminator for the cheapest `(alpha,beta)=(4,5)` residual sector without a coefficient Groebner elimination.
+This closes the e=0 perfect-square discriminator for the cheapest `(alpha,beta)=(4,5)` residual sector without a coefficient Groebner elimination.
 
-## 7. Frontier effect and non-claims
+## 8. Frontier effect and non-claims
 
-The theorem is useful beyond Delta=1 because it reduces the remaining e=0 endpoint departure to one or two exact x-orders for each Delta>1. The next e=0 attack should use the fixed endpoint factorization at the surviving order, the marked factor `(w-kappa)^(4Delta)|G`, and the opposite endpoint rather than restart a full coefficient search.
+For Delta>1 the theorem reduces the e=0 endpoint departure to one or two exact x-orders. The next e=0 attack should use the fixed endpoint factorization at those surviving orders, the marked factor `(w-kappa)^(4Delta)|G`, and the opposite endpoint rather than restart a full coefficient search.
 
 Not claimed:
 
-- no exclusion yet of the residual Delta=2,3,4 orders in (20);
+- no exclusion yet of the residual Delta=2,3,4 orders in (21);
 - no statement for split e=1 or e=2;
 - no claim that primitive means squarefree;
 - no use of the retracted endpoint tangent-rank statement;
