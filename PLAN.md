@@ -325,6 +325,17 @@ UFD factorization. Independent review is pending; beta7 `s>=15` remains open.
 This packet is a regression/checkpoint, not a substitute for a universal
 higher-band theorem.
 
+## Boundary-route contact compatibility
+
+If the completed boundary line `Ehat_j` meets the infinity divisor `Z`, then
+
+    k_Z+(D-3)a_Z-b_Z=N_j-2.
+
+Components meeting the same `Z` have equal conductor lengths. This balances
+under blowup and gives no exclusion; even infinity regularity leaves `N_j=2`
+(`f_j=1,c_i=2`). The missing input is an inequality forbidding these contacts
+on the fixed resolved Keller map, not another canonical-degree calculation.
+
 ## Current first unresolved dependencies
 
 ### Cheap discriminator

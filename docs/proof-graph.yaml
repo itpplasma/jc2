@@ -85,6 +85,12 @@ nodes:
     depends_on: [conductor-companion]
     result: same resolved field extension gives residue infinity order N-2 and boundary vector-field order 2-N
     boundary: include every exceptional divisor; no extra inequality or infinity regularity proved
+  - id: same-normalization-contact-compatibility
+    status: AUTHOR-PROOF-review-pending
+    file: docs/same-normalization-contact-compatibility.md
+    depends_on: [same-normalization-infinity, conductor-companion]
+    result: at an infinity contact with divisor Z, k_Z+(D-3)a_Z-b_Z=N_j-2; components meeting the same Z have equal conductor lengths
+    boundary: equality survives blowups; even regularity leaves N_j=2, so no boundary exclusion follows
   - id: nonlinear-control-fibers
     status: AUTHOR-PROOF-review-pending
     file: docs/nonlinear-triangular-target-fibers.md
