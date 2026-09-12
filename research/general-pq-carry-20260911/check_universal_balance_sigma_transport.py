@@ -42,6 +42,22 @@ K = (
 ) / H
 assert sp.simplify(3 * H * B - L - K) == 0
 
+# The apparent denominator cancels after the defining relation for Sigma is
+# substituted.  This is the polynomial representative used by the scalar
+# coincidence x-adic argument.
+K_poly = (
+    x * sp.diff(H, w) * sp.diff(N, x) * Q
+    + x * sp.diff(H, w) * sp.diff(Q, x) * N
+    - k * sp.diff(H, w) * N * Q
+    - x * sp.diff(H, x) * sp.diff(N, w) * Q
+    - x * sp.diff(H, x) * sp.diff(Q, w) * N
+    - 3 * x * H * sp.diff(N, w) * sp.diff(Q, x)
+    + 2 * k * H * sp.diff(N, w) * Q
+    + 3 * x * H * sp.diff(N, x) * sp.diff(Q, w)
+    - k * H * sp.diff(Q, w) * N
+)
+assert sp.simplify(K - K_poly) == 0
+
 
 D = sp.Function("D")(w)
 T = sp.Function("T")(w)
