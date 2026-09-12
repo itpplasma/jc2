@@ -1312,6 +1312,18 @@ retaining the one-active `C_0` stratum, source-dependent moving-`D`, and
 non-common-`U` Laurent strata. It is a family-level G0 checkpoint, not
 unrestricted JC2 progress; the exact replay is the same all-column checker.
 
+The remaining one-active common-`U` monomial stratum is also closed at
+`D=t^beta`. With `C_0=lambda_0 U` only, the exact source-row formula selects
+the single Magnus index `phi(m)-j`, where `phi(m)=3m+ceil(m/beta)`. The
+`z^(beta-1)*t` coefficient in `R_4` would use `a_(3(beta-1)-3)`, but `R_1`
+at source degree `beta-2` selects the same coefficient. If its generalized
+binomial factor is polynomial-zero, the carrier is absent instead. Thus the
+full pre-scalar system rejects this family for arbitrary Magnus constants,
+without saturation. The residual producer frontier is now nonzero constant
+deformation of `D`, source-dependent moving `D`, or independent Laurent source
+monomials. Replay: `check_laurent_hatted_c0_monomial_source_closure.py`;
+details: `laurent-hatted-c0-monomial-source-closure.md`.
+
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
 `T_n,T_(n+beta),T_(n+2beta),...`; an exact depressed control `A=t^(beta*p)`
