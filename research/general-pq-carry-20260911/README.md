@@ -195,6 +195,11 @@ Read in this order:
     constant-digit `2:3` family with `R_1=...=R_(2d)=0` and a non-square
     constant shift; its first tail is at `3d`, so it has no forced scalar and
     remains a pre-scalar negative control only.
+61. `beta2-weighted-endpoint-carrier-discriminator.md` — a fully weighted
+    `p=3,q=5,beta=2` primitive cube-endpoint replay with arbitrary polynomial
+    hatted jets; for one all-nonzero retained mode vector, the pre-scalar rows
+    force the expected `x^8 w^-5` scalar slope to vanish. This is a finite
+    mode-specific discriminator, not a universal endpoint theorem.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

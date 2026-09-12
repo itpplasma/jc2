@@ -161,6 +161,12 @@ nodes:
     depends_on: [direct-full-d-adic-state, direct-arbitrary-pq-tail-digit-defect-countercontrol]
     result: exact p=3,q=5,beta=2 moving-D diagnostic has full fixed-D digit rank but mixed D/digit null tangents preserving R_1=R_2=0; one changes the scalar carrier while fixing its constant term, and complete-tail transport gives an all-order formal bracket-one lift
     boundary: formal coefficient-chart family only; source-root/endpoints/original-plane polynomial descent remain the first missing constraints preventing globalization
+  - id: direct-beta2-weighted-endpoint-carrier-discriminator
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/beta2-weighted-endpoint-carrier-discriminator.md, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier.py]
+    depends_on: [direct-full-d-adic-state, direct-varying-approximate-root-digit-compensation]
+    result: for p=3,q=5,beta=2 at the primitive cube endpoint, arbitrary polynomial hatted jets and the all-nonzero mode vector (2,3,5,7,11,13) have zero x^8 w^-5 scalar slope once all pre-scalar rows and lower scalar rows are imposed
+    boundary: finite mode-vector endpoint discriminator only; other Magnus zero strata, arbitrary p,q, opposite-end coupling and original-plane polynomial descent remain open
   - id: direct-newton-endpoint-trichotomy
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/newton-valuation-endpoint-trichotomy.md

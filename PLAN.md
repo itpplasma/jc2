@@ -177,6 +177,18 @@ step is specifically to use endpoint/source/original-plane descent to prevent
 these `D`-compensated formal branches from globalizing. Replay:
 `check_varying_approximate_root_digit_compensation.py`.
 
+A fully weighted endpoint replay now gives a useful mode-specific
+discriminator. At the primitive cube endpoint for `p=3,q=5,beta=2`, with
+arbitrary polynomial hatted `Dhat=w^2+delta(x)` and both degree-one digit
+polynomials, the all-nonzero calibration
+`(a_-2,a_-1,a_1,a_2,a_4,a_5)=(2,3,5,7,11,13)` has no nonzero scalar slope at
+the expected `x^8` row: the pre-scalar rows and the below-boundary scalar rows
+force the `x^8 w^-5` coefficient to vanish. This includes hatted arcs whose
+unscaled coefficients have poles, so it is not the retracted ordinary tangent
+detector. It remains a finite mode-vector regression only; other Magnus zero
+strata, arbitrary `p,q`, and original-plane descent are open. Replay:
+`check_beta2_weighted_endpoint_carrier.py`.
+
 On the diversified saturated-balance route, the coprime nonconstant `S=1`
 square-lift class is now closed at its first intermediate bracket row. For
 `D=T^2 E^2`, the exact one-step square lift with correction `T*E` at the
