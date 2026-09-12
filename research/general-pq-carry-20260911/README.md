@@ -54,9 +54,10 @@ Read in this order:
 16a. `canonical-carry-square-defect-countercontrol.md` and
      `check_canonical_carry_square_defect_countercontrol.py` — exact family
      refuting the naive endpoint bridge and recording the carry repair.
-16b. `first-order-balanced-deformation-cokernel.md` and
-     `check_first_order_balanced_deformation_cokernel.py` — full first-order
-     balanced square/bracket rows and the leading-pair cokernel criterion.
+16b. `first-order-balanced-deformation-cokernel.md`,
+     `check_first_order_balanced_deformation_cokernel.py`, and
+     `check_balanced_syzygy_bracket_reduction.py` — full first-order
+     balanced square/bracket rows, syzygy reduction, and cokernel criterion.
 16c. `p6-carry-corrected-endpoint-image.md` and
      `check_p6_carry_corrected_endpoint_image.py` — exact square/cubic
      carry-corrected endpoint image for `p=6,q=9`.

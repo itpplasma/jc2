@@ -67,6 +67,25 @@ Thus the bracket equation (4), after (6), is the only first-order condition
 left on the two square-row syzygy parameters `A,L` and the free remainder
 correction `b`.
 
+After expanding (4) in these coordinates and reducing `gamma^3=36`, that
+remaining equation is the following polynomial identity:
+
+    0=(7h-4delta)T S^3 A D'
+      +gamma(4delta-7h)T^2 S^2 L D'
+      +2(7h-4delta)T^3 b D'
+      +7(3h-2delta)D S^3 A T'
+      +gamma(13delta-21h)D T S^2 L T'
+      +3delta D T S^2 A S'
+      +delta D T S^3 A'
+      +6(7h-4delta)D T^2 b T'
+      -2delta gamma D T^2 S L S'
+      -delta gamma D T^2 S^2 L'
+      +2delta D T^3 b'.                                  (7)
+
+This is the reduced first-order transport equation. It retains derivatives of
+the syzygy parameters and of the free remainder correction; no factor is
+divided out.
+
 ## 3. Leading-pair tangent directions
 
 The infinitesimal changes induced by
@@ -81,7 +100,7 @@ are
     b_tan=S^3 d+3DS^2 s,
 
     u_tan=(gamma^2/6)(T^2S d+2DTS t+DT^2s),
-    v_tan=gamma(TS^2d+DS^2t+2DTSs).                     (7)
+    v_tan=gamma(TS^2d+DS^2t+2DTSs).                     (8)
 
 Using `gamma^3=36`, these tangent corrections satisfy the square row (3).
 They are the removable leading-pair directions, not an assertion that every
@@ -93,9 +112,9 @@ There exist `d,t,s` with `(a,b)=(a_tan,b_tan)` if and only if
 
     **T^2 divides a,**
     **S^2 divides b,**
-    **D divides S*(a/T^2)-T*(b/S^2).**                    (8)
+    **D divides S*(a/T^2)-T*(b/S^2).**                    (9)
 
-Indeed, after writing `A=a/T^2` and `B=b/S^2`, equations (7) become
+Indeed, after writing `A=a/T^2` and `B=b/S^2`, equations (8) become
 
     A=T d+3D t,
     B=S d+3D s.
@@ -112,17 +131,17 @@ nonconstant `D=z`, `T=z+2`, `S=z+1`, and choose
     u=(3/gamma)T S,
     b=0.
 
-Then (3) holds exactly, while (8) fails because `D` does not divide `S`.
+Then (3) holds exactly, while (9) fails because `D` does not divide `S`.
 Thus the square row does not automatically remove leading-pair directions.
 
 The full first row does not remove them either on the resonant stratum. Take
 `7h=4delta`, for example `h=4, delta=7`, and set
 
     a=u=v=0,
-    b=1.                                                 (10)
+    b=1.                                                 (11)
 
 Equation (3) vanishes. In (4) the only possible term is
-`2(7h-4delta)G'b`, so the bracket row vanishes as well. But (8) fails because
+`2(7h-4delta)G'b`, so the bracket row vanishes as well. But (9) fails because
 `S^2` does not divide `1` when `S` is nonconstant. This is a first-row
 survivor, not a full Laurent lift: the higher square rows, where the retained
 `r` and then `b` enter, remain to be solved.
@@ -142,11 +161,11 @@ coefficients of those three series are zero, the coefficient of `x^(2h)` in
 
 is
 
-    2n N_2-H_2q-G Q_2=r.                                (11)
+    2n N_2-H_2q-G Q_2=r.                                (12)
 
 Substitute (1), cancel the nonzero common factor `D`, and obtain
 
-    (gamma^2/3)T^2S N_2-gamma T S^2 H_2-T^3 Q_2=S^3.     (12)
+    (gamma^2/3)T^2S N_2-gamma T S^2 H_2-T^3 Q_2=S^3.     (13)
 
 The left side is divisible by `T`, whereas the right side is not because
 `gcd(T,S)=1`. Hence the displayed `a=u=v=0,b=1` first-row survivor is killed
@@ -158,5 +177,6 @@ first-order classes or simultaneous corrections.
 
 This is a first-order obstruction and consumer. It does not construct a full
 Laurent branch, solve resonant higher rows, handle simultaneous higher
-leading-pair corrections, or prove global polynomial descent. Exact replay:
-`check_first_order_balanced_deformation_cokernel.py`.
+leading-pair corrections, or prove global polynomial descent. Exact replays:
+`check_first_order_balanced_deformation_cokernel.py` and
+`check_balanced_syzygy_bracket_reduction.py`.

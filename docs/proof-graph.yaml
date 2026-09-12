@@ -157,7 +157,7 @@ nodes:
     boundary: first-row lemma only; simultaneous leading-pair corrections, resonant higher rows and full two-ended polynomial descent remain open
   - id: direct-first-order-balanced-deformation-cokernel
     status: AUTHOR-PROOF-review-pending
-    files: [research/general-pq-carry-20260911/first-order-balanced-deformation-cokernel.md, research/general-pq-carry-20260911/check_first_order_balanced_deformation_cokernel.py]
+    files: [research/general-pq-carry-20260911/first-order-balanced-deformation-cokernel.md, research/general-pq-carry-20260911/check_first_order_balanced_deformation_cokernel.py, research/general-pq-carry-20260911/check_balanced_syzygy_bracket_reduction.py]
     depends_on: [direct-saturated-balance-ufd-parametrization, direct-one-step-intermediate-bracket-transport]
     result: every order-x^h square-row solution has the exact syzygy form a=T*A, u=(3/gamma)S*A+T*L, v=(gamma^2/3)S*L with free A,L,b; tangent removal is equivalent to T^2|a, S^2|b, and D|(S(a/T^2)-T(b/S^2)); the resonant 7h=4delta stratum has a first-row survivor a=u=v=0,b=1 outside the tangent image, but the next square row kills it when T is nonconstant and gcd(T,S)=1
     boundary: scoped higher-row obstruction only; other first-order classes, simultaneous leading-pair transport, and global four-identity descent remain open

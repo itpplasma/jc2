@@ -938,7 +938,8 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    More generally, every order-`x^h` square-row solution has the exact
    syzygy form `a=T A`, `u=(3/gamma)S A+T L`,
    `v=(gamma^2/3)S L`, with free `A,L,b`; the bracket row is the remaining
-   first-order equation.
+   first-order equation. Its reduced 11-term polynomial form is replayed by
+   `check_balanced_syzygy_bracket_reduction.py`.
    The resonant first-row control `7h=4delta`, `a=u=v=0,b=1` satisfies both
    displayed first rows but fails this test for nonconstant `S`; the next
    square row kills that survivor when `T` is nonconstant and `gcd(T,S)=1`.
