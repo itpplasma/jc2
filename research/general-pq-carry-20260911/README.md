@@ -141,7 +141,10 @@ Read in this order:
 48. `two-ended-support-total-criterion.md` — upgrades the coefficient support
     count to a single top-index degree-loss criterion, deleting every
     nonmonomial infinity branch whose zero-end normal defect is too deep.
-49. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
+49. `pre-scalar-tail-defect-countercontrol.md` — an exact p=2 model showing
+    that zero pre-scalar rows plus a nonzero scalar carrier do not force digit
+    composition; the source monomial and both endpoints are the missing inputs.
+50. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
     and runs modular Gröbner reconnaissance in Singular; these are discovery
     discriminators and never mathematical certification by themselves.
 

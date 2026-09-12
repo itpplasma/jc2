@@ -129,6 +129,13 @@ problem is therefore the strict reverse inequality together with the separate
 pure-monomial infinity stratum. Replay:
 `check_two_ended_support_total_criterion.py`.
 
+The raw producer boundary is also explicit. An exact p=2,q=3,beta=2 block
+model has `R_1=0`, `R_2=sigma*t+rho` with `sigma!=0`, and nonzero square digit
+`C_0`; its source-compatible repair misses the required scalar monomial and
+the opposite proper-power endpoint. Thus canonical tail shape and ladder
+identities alone cannot force composition. Replay:
+`check_pre_scalar_tail_defect_countercontrol.py`.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:

@@ -131,6 +131,12 @@ nodes:
     depends_on: [direct-two-ended-normal-support, direct-square-defect-remainder-identification]
     result: because 0<=theta<1, support counts are nondecreasing in the deficit index; rho_0+floor(2g*theta)>=2g deletes every normal-defect coefficient and contradicts the scalar Jacobian
     boundary: the reverse strict inequality and pure-monomial infinity endpoint remain; no canonical-tail producer is supplied
+  - id: direct-pre-scalar-tail-defect-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/pre-scalar-tail-defect-countercontrol.md, research/general-pq-carry-20260911/check_pre_scalar_tail_defect_countercontrol.py]
+    depends_on: [direct-full-d-adic-state]
+    result: an exact p=2,q=3,beta=2 model has zero pre-scalar row and a nonzero affine scalar carrier while C0 is nonzero; source monomial and both endpoints are essential
+    boundary: this is a formal coefficient-algebra negative control, not a Keller pair; actual producer coupling remains open
   - id: direct-newton-endpoint-trichotomy
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/newton-valuation-endpoint-trichotomy.md
