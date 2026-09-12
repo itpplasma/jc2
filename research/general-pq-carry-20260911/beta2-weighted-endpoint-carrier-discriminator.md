@@ -129,6 +129,23 @@ slope `eta` at the primitive cube endpoint.
 The exact replay is
 `check_beta2_weighted_endpoint_carrier.py`.
 
+An independent exact audit now supplies a certificate rather than relying on
+the reported Groebner unit ideal.  The companion
+`check_beta2_weighted_endpoint_carrier_certificate.py` re-extracts every
+needed row with arbitrary hatted jets, verifies the branch-free power identity
+
+    7*a1^7 = a1*(70*a1^2-225*e2)*P
+               +(45*e2-9*a1^2)*Q,
+
+and verifies a degree-seven Macaulay/Bezout identity
+
+    U*F + V*G0 + W*Delta = K,   K != 0,
+
+over `Q`.  It also checks the resulting scalar-membership identity, so the
+candidate slope belongs to the radical of the finite row ideal over `C`
+without saturation.  The certificate is still a finite fixed-mode result and
+does not change the global JC2 status.
+
 ## 4. Boundary of the result
 
 This is a mode-vector-specific endpoint discriminator. It is useful evidence

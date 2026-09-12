@@ -186,8 +186,13 @@ the expected `x^8` row: the pre-scalar rows and the below-boundary scalar rows
 force the `x^8 w^-5` coefficient to vanish. This includes hatted arcs whose
 unscaled coefficients have poles, so it is not the retracted ordinary tangent
 detector. It remains a finite mode-vector regression only; other Magnus zero
-strata, arbitrary `p,q`, and original-plane descent are open. Replay:
-`check_beta2_weighted_endpoint_carrier.py`.
+strata, arbitrary `p,q`, and original-plane descent are open. An independent
+exact certificate now verifies the finite implication: a branch-free power
+identity and a degree-seven Macaulay/Bezout identity over `Q` put the
+candidate slope in the radical of the retained finite row ideal, with no
+saturation. Replay:
+`check_beta2_weighted_endpoint_carrier.py` and
+`check_beta2_weighted_endpoint_carrier_certificate.py`.
 
 On the diversified saturated-balance route, the coprime nonconstant `S=1`
 square-lift class is now closed at its first intermediate bracket row. For
