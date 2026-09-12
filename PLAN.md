@@ -910,7 +910,12 @@ of `G` away from `r`. It is not an ambient polynomial-square claim: the moving
 spectral divisor/Picard class is the remaining obstruction. The next global
 spectral target is to combine this Kummer class with marked two-ended descent
 and the degree bounds on `V`, reducing any surviving square class to a bounded
-divisor supported at the endpoint fibers.
+divisor supported at the endpoint fibers. A conductor-headroom repair is now
+explicit: if `W=U/x^floor(rho/2)` is regular away from the conductor and
+`epsilon*v_i(x)+v_i(V)>=2c_i` on every branch, then the normalized Kummer root
+lies in the singular spectral coordinate ring. The missing input is a uniform
+conductor bound and branch-gluing control; cusp, node and zero-resultant
+components show why valuation parity alone is insufficient.
 
 The only normal-order interval where this conclusion need not hold is
 

@@ -434,8 +434,8 @@ nodes:
     file: research/general-pq-carry-20260911/balanced-spectral-kummer-class.md
     depends_on: [direct-higher-band-resultant-contact]
     result: on every moving spectral component Hhat=0, a balance gives U^2=x^rho V and hence v(V)==rho*v(x) mod 2 at every normalized valuation
-    consequences: even rho makes V a spectral square; odd rho makes xV a spectral square; finite, zero-end and infinity valuations are constrained while zero-resultant components are retained
-    boundary: a spectral square need not be an ambient polynomial square; marked two-ended descent and a bounded divisor/Picard argument are still required
+    consequences: even rho makes V a spectral square; odd rho makes xV a spectral square; finite, zero-end and infinity valuations are constrained while zero-resultant components are retained; conductor headroom epsilon*v(x)+v(V)>=2c forces the corresponding Kummer root into the singular coordinate ring
+    boundary: no uniform conductor upper bound or same-map spectral-ring identification is proved; multi-branch gluing and zero-resultant components remain genuine obstructions to ambient polynomial descent
   - id: direct-beta5-a3-next-jet
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a3-next-jet.md, research/general-pq-carry-20260911/check_beta5_a3_next_jet.py]
