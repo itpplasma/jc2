@@ -117,6 +117,13 @@ products of degree-`<beta` digits carry through `D`. Exact replay:
 The actual t-polynomial `N` route remains valid and independent; the faithful
 endpoint route must use its finite carry-corrected image.
 
+The smallest repaired endpoint image is now explicit for `p=6,q=9,d=3`:
+`C4=2U`, `C3=2V+Q_D(U,U)`, `C2=R_D(U,U)+2Q_D(U,V)`,
+`C1=2R_D(U,V)+Q_D(V,V)`, `C0=R_D(V,V)`, with the cubic target obtained by
+one further carry circuit. Replay:
+`check_p6_carry_corrected_endpoint_image.py`. This is a fixed-d endpoint
+identity, not an arbitrary-p,q producer.
+
 The actual global normal defect has exact two-ended support. Writing its
 coefficient exponents as `e=alpha*k+beta*m`, zero-end order `rho_0` and
 infinity slope `theta=(alpha-sigma)/beta` give

@@ -125,6 +125,12 @@ nodes:
     depends_on: [direct-full-d-adic-state]
     result: for every beta>=2, the exact p=6 endpoint family G=D^3+u*w^(beta-1)*D has A=G^2 but nonzero naive canonical square-convolution defects because U^2 carries through D
     boundary: exact endpoint algebraic countercontrol, not a Keller pair; faithful carry-corrected endpoint equations remain open
+  - id: direct-p6-carry-corrected-endpoint-image
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/p6-carry-corrected-endpoint-image.md, research/general-pq-carry-20260911/check_p6_carry_corrected_endpoint_image.py]
+    depends_on: [direct-canonical-carry-square-defect-countercontrol]
+    result: for p=6,q=9,d=3, the canonical square digits and all cubic target digits are explicit finite Q_D,R_D carry circuits in the two gcd-root digits U,V
+    boundary: fixed-d endpoint identity only; arbitrary-p,q producer, two-ended coupling and original-plane descent remain open
   - id: direct-two-ended-normal-support
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/two-ended-normal-defect-support.md

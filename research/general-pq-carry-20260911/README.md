@@ -57,6 +57,9 @@ Read in this order:
 16b. `first-order-balanced-deformation-cokernel.md` and
      `check_first_order_balanced_deformation_cokernel.py` — full first-order
      balanced square/bracket rows and the leading-pair cokernel criterion.
+16c. `p6-carry-corrected-endpoint-image.md` and
+     `check_p6_carry_corrected_endpoint_image.py` — exact square/cubic
+     carry-corrected endpoint image for `p=6,q=9`.
 17. `primitive-zero-lambda-beta5-low-balance-saturation.md` — forces all four
     low beta5 balances onto one exact saturated divisor locus.
 18. `nonprimitive-positive-mode-normal-form.md` — retains and counts the
