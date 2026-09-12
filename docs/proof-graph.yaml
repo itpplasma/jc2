@@ -173,6 +173,12 @@ nodes:
     depends_on: [direct-arbitrary-pq-tail-digit-defect-countercontrol, direct-multiple-digit-collision-countercontrol]
     result: for q=2p-1 and beta=2, corrected exact carries at p=3,4,5 have full sampled pre-scalar rank in quadratic, linear, and constant source-digit strata, while the zero stratum retains exactly p-1 negative modes; the p=3 top-layer identity is independent of the moving quadratic D coefficients
     boundary: one rational sample per finite degree stratum is rank-open evidence only; arbitrary source jets, general p,q, endpoint coupling, nonzero scalar carrier and original-plane descent remain open
+  - id: direct-beta2-t-independent-digit-closure
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/beta2-t-independent-digit-closure.md, research/general-pq-carry-20260911/check_beta2_t_independent_digit_closure.py]
+    depends_on: [direct-full-d-adic-state, direct-moving-D-p345-source-strata]
+    result: for arbitrary p,q on the beta=2 slice with D=t^2+d(x), all t-independent digits C_h(x) and all effective Magnus constants give t-independent raw blocks, hence no D Euclidean carry; the full boundary syzygy forces R_p=0 whenever the pre-scalar rows vanish, including p=2 unconditionally
+    boundary: coefficient-field family theorem only; t-dependent digits, source-root/endpoints and original-plane polynomial descent remain open, and exact replay is not itself universal proof
   - id: direct-long-bracket-row-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/long-bracket-row-countercontrol.md, research/general-pq-carry-20260911/check_long_bracket_row_countercontrol.py]

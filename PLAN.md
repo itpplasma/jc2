@@ -1196,6 +1196,15 @@ constant-`S` resonance occurs at `(delta,rho,k)=(3,2,3)`. Thus bracket-depth
 recursion has a named kernel that must be removed by source/two-ended descent;
 finite row cancellation remains nonterminal.
 
+An exact family theorem closes the `beta=2` coefficient-field slice with all
+digits `C_h(x)` independent of the quadratic variable `t`. Every effective
+Magnus mode has `R_k=F_k` because there is no `D=t^2+d(x)` Euclidean carry, and
+the full boundary syzygy gives `F_p=-(1/p) sum(h*C_h*F_h)`. Hence the
+pre-scalar rows force `R_p=0` (unconditionally for `p=2`), so this slice cannot
+carry the required nonzero scalar slope. This is a family theorem, not merely
+the bounded replay `check_beta2_t_independent_digit_closure.py`; t-dependent
+digits, source/endpoints and original-plane descent remain open.
+
 1. **arbitrary-p,q digit producer:** prove tail-to-digit-defect
    divisibility/degree loss using the endpoint/source/descent coupling, not the
    canonical pre-scalar equations alone, without specializing to the externally
