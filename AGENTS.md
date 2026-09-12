@@ -202,3 +202,13 @@ Mandatory diversification: after two serious cycles on one mechanism returning
 to the same hard core, stop extending it and select a genuinely different
 mechanism. Stop only at a terminal JC2 proof, a verified genuine counterexample,
 or a precise no-route blocker.
+
+## Lean-game policy — supersedes bookkeeping-heavy game maintenance
+
+The game is an **adversarial instrument around `PLAN.md` and the proof graph**, not an additional state-management system. Keep and replay controls that future agents are genuinely likely to violate: known counterexamples, retracted degree drops, bad scalar-tail assumptions, cover conflations, exact residual survivors, and hard-core-return detectors. Do **not** create a new frozen control merely because a positive lemma or theorem was proved.
+
+A normal mathematical integration should be one coherent commit containing the proof/result, the authoritative PLAN/proof-graph/frontier update, and at most the new hostile control or exact discriminator that is actually reusable. Do not make separate commits solely to "freeze", "integrate", or "refresh" the same mathematical delta.
+
+`research/game/snapshot.json`, baseline models, and model-comparison helpers are compatibility/convenience infrastructure. They may be refreshed in the same mathematical commit when needed by a checker, but **snapshot freshness is not itself research progress and does not justify a standalone commit**. If a snapshot is stale, read the authoritative state directly and either regenerate it mechanically or continue the mathematical work without treating the stale projection as a blocker.
+
+Executable prediction/discrimination is mandatory only when there are genuinely competing mechanisms with different testable predictions. Otherwise use the simpler frontier discipline: state the first gap, falsifier and forbidden inference; attack it; run the relevant hostile controls; integrate only a genuine mathematical delta. The permanent JC2 value of the game is to prevent rediscovery of known-invalid shortcuts and to detect returns to the classical residual hard core early.
