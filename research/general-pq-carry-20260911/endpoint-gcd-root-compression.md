@@ -287,6 +287,17 @@ at least `beta`, or two distinct marked roots with multiplicities at least
 
 because then `R<=d*beta-m_0-m_inf+2<=(d-1)*beta+1`.
 
+Therefore an unforced first-column survivor must lie in the sharply delimited
+case
+
+    p=d,
+    deg(rad(G))>(d-1)*beta+1.
+
+With one marked root of multiplicity `Delta*d`, this requires `Delta*d<beta`
+unless additional repeated factors lower the radical degree. With two marked
+roots of one common `G`, it requires their total multiplicity to be
+`<beta+1`. These are arithmetic residual conditions, not a closure theorem.
+
 The two-mark statement requires one common `G` and distinct roots. The two
 source endpoints currently supply separate endpoint polynomials, so their
 marked multiplicities cannot be added without a new identification theorem.

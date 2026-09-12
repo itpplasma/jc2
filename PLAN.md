@@ -960,6 +960,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    multiplicities sum to at least `beta+1`. Separate source endpoint
    polynomials cannot yet be combined, and earlier nonlinear forcing remains
    the live arbitrary-p,q blocker.
+   Thus an unforced first-column survivor is reduced to the exact residual
+   `p=d` and `deg(rad(G))>(d-1)*beta+1`; with one marked root this requires
+   `Delta*d<beta`, and with two marks of one common `G` their total
+   multiplicity must be `<beta+1`. These arithmetic residuals do not cover
+   nonlinear forcing or identify the two source endpoint polynomials.
    More exactly, at first unaccounted order `s=k*Delta`, the new endpoint tail
    is `a_(q-k)*(G^((q-k)/d))_-^H` before nonlinear forcing (zero when that
    Magnus constant is zero); top-column deformation and divisor variation are
