@@ -127,6 +127,36 @@ polynomial, source invariant, and exactly descent-saturating at both ends.
 This is endpoint data only: it is not a common global plane polynomial and not
 a Keller counterexample.
 
+## 5.1. Endpoint powers do not imply a global power
+
+The missing global implication fails already for a two-boundary polynomial
+family. Take `c=2`, `d=2`, `beta=2`, `Delta=1`, and define
+
+    J_0=w*(w-1),
+    J_inf=w*(w-2),
+    G_0=J_0^2,
+    G_inf=J_inf^2,
+
+so both `J` polynomials are primitive, `deg G_epsilon=beta*d=4`, and the
+marked order at `w=0` is `ord G_epsilon=2=d*Delta`. Set
+
+    Ahat(x,w)=G_0^2+x+x^2*G_inf^2.                      (10)
+
+The source-root action fixes `x=z^beta` and `w=z^Delta*t`, so (10) is source
+invariant. Its `x=0` fiber and leading `x^2` fiber are both squares, with the
+same exact marked order data as above.
+
+Nevertheless `Ahat` is not a square in `C[x,w]`. If `Ahat=(xU+V)^2`, comparison
+of the `x^2` and `x^0` coefficients gives `U=+/-G_inf` and `V=+/-G_0`, while the
+`x^1` coefficient would require
+
+    2*U*V=1,
+
+which is impossible because `G_0*G_inf` is nonconstant. This is a purely
+endpoint-data countercontrol: it is not asserted to satisfy the full Keller
+equations, and it does not identify the two local root jets. It blocks only
+the inference from endpoint common powers to a global power.
+
 ## 6. First unsupported implication
 
 The remaining implication is genuinely global:

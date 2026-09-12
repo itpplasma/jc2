@@ -244,6 +244,12 @@ nodes:
     depends_on: [direct-two-ended-nonprimitive-intersection]
     result: source-root symmetry fixes x=z^beta and w=z^Delta*t, while every retained endpoint mode exactly saturates marked descent at both ends; an explicit endpoint family realizes the local conditions for arbitrary retained constants
     boundary: endpoint/source/marked conditions alone do not give global c-power composition or plane polynomial descent; delayed rows, nonlinear forcing, and endpoint-jet comparison remain open
+  - id: direct-original-plane-nonprimitive-scalar-hostile-family
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/original-plane-nonprimitive-scalar-hostile-family.md, research/general-pq-carry-20260911/check_original_plane_nonprimitive_scalar_hostile_family.py]
+    depends_on: [direct-two-ended-nonprimitive-equivariant-saturation, direct-universal-balance-scalar-integral]
+    result: the original-plane family T=X^alpha(Y^beta+Y^(beta-2))+Y^Delta, P=T^(2d)+X, Q=T^(3d)+Y with even d has nonprimitive endpoint powers, exact chart-wise descent, N=X, nonconstant Jacobian, and scalar diagonal F=w
+    boundary: not a Keller pair; the first nonscalar bracket/fixed-Magnus row remains uncontrolled, so endpoint/source/scalar tests do not close the branch
   - id: direct-nonprimitive-first-retained-mode-valuation
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_nonprimitive_first_retained_mode_valuation.py]
