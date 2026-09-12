@@ -89,13 +89,22 @@ requires
 This is an exact local UFD/DVR statement. It uses no squarefreeness or
 genericity.
 
+If `C` is the reduced normal coefficient after the canonical `2c`-th-root
+tangent normalization, the usual approximate-root bound is
+
+    deg_t C < (2c-1) deg_t K.                            (7)
+
+Consequently the `m=1` stratum is stronger than (6): it has
+`K^(2c-1)|C`, hence `C=0`. This kills the first normalized normal jet at that
+endpoint, but only at that jet and endpoint.
+
 ## 3. The c=2 table
 
 For `c=2`, the retained indices are `ell=1,3,5`, so the first nonzero
 retained mode gives:
 
-    m=1  ->  J^(3e') divides C,
-    m=3  ->  J^(e')  divides C,
+    m=1  ->  J^(3e') divides C, and C=0 if deg C<3 deg K,
+    m=3  ->  J^(e')  divides C, leaving C=K L with deg L<2 deg K,
     m=5  ->  no forced J-divisibility,
     m=6  ->  no forced J-divisibility.
 

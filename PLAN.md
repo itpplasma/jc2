@@ -183,6 +183,9 @@ polynomial with nonzero Magnus coefficient, then at an endpoint
 
 provided no canonical negative-tail pole can cancel that row. For `c_*=2`
 this is the `J^3/J/no-divisibility` table already seen at beta5 `e=2`.
+Under the canonical fourth-root normal degree bound, the `m=1` case further
+kills that first local normal coefficient; the `m=3` case leaves a factor-one
+normal jet and the `m=5` case is unrestricted at this order.
 The zero and infinity deformation coefficients are different local jets, so
 this does not yield a product divisibility or global power descent. Replay:
 `check_nonprimitive_first_retained_mode_valuation.py`.
