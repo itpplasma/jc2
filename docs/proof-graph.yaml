@@ -428,6 +428,24 @@ nodes:
     premise: a polynomial Keller pair and T in the original-plane fraction field with constant J(P,T), using the established generic-fiber noncompositeness theorem
     result: T=(lambda/kappa)Q+h(P); its complete affine polar divisor is exactly the vertical divisor over roots of the reduced denominator of h, so componentwise fibre regularity is equivalent to polynomiality
     boundary: does not establish complete-tail plane-field membership or its vertical pole bounds; the conditional pole calculation is not a JC2 counterexample or terminal descent
+  - id: direct-g0-linked-cancellation-moving-d-countercontrol
+    status: FALSIFIED-SCOPED
+    files: [research/general-pq-carry-20260911/g0-linked-cancellation-moving-d-countercontrol.md, research/general-pq-carry-20260911/check_g0_linked_cancellation_moving_d_countercontrol.py]
+    depends_on: [direct-source-width-isolated-carrier-obstruction, direct-scalar-carry-flux-invariant]
+    result: for every p>=3 and beta>=3, a source-compatible moving-D Laurent family has a two-path canonical source/Newton face whose exact coefficient is cancelled by a common Magnus-column choice, including scalar-row congruence cases
+    boundary: face-level control only; lower source layers, all pre-scalar rows, endpoints, and original-plane descent remain open, so isolated-face nonvanishing is not a universal producer
+  - id: direct-g0-common-magnus-moving-d-carrier-countercontrol
+    status: FALSIFIED-SCOPED
+    files: [research/general-pq-carry-20260911/g0-common-magnus-moving-d-carrier-countercontrol.md, research/general-pq-carry-20260911/check_g0_common_magnus_moving_d_carrier_countercontrol.py]
+    depends_on: [direct-g0-linked-cancellation-moving-d-countercontrol, direct-full-d-adic-state]
+    result: an algebraic source-root moving-D state from one common Magnus expression has R1=0 and a nonzero permitted R2 carrier, with all later binomial tails retained
+    boundary: not a complete pre-scalar survivor or Keller pair; later rows, endpoint coupling, and original-plane descent must eliminate the source-root component
+  - id: direct-g1-affine-kummer-pole-countercontrol
+    status: FALSIFIED-SCOPED
+    files: [research/general-pq-carry-20260911/g1-affine-kummer-pole-countercontrol.md, research/general-pq-carry-20260911/check_g1_affine_kummer_pole_countercontrol.py]
+    depends_on: [direct-auxiliary-ramification-fixed-field-obstruction, direct-dadic-infinity-not-dicritical, direct-derivation-shift-boundary-cancellation]
+    result: a source-invariant endpoint-compatible Kummer projector can have its original-plane pole on an ordinary affine fibre while the selected target-infinity place has negative orders for both target coordinates
+    boundary: cover/projector data do not attach the retained object to an original-plane dicritical divisor; actual unshifted-Q and all-affine-pole control remain open
   - id: direct-two-ended-source-kummer-projector-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/two-ended-source-kummer-projector-countercontrol.md, research/general-pq-carry-20260911/check_two_ended_source_kummer_projector_countercontrol.py]

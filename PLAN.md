@@ -1388,6 +1388,29 @@ remaining theorem is linked-cancellation control on those fibres. Replay:
 `check_source_width_isolated_carrier_obstruction.py`; details:
 `source-width-isolated-carrier-obstruction.md`.
 
+The linked-cancellation escalation now refutes promotion of an individual
+source/Newton face to a universal producer. For every `p>=3,beta>=3`, the
+genuinely moving-D Laurent family `D=t^beta+z^(-beta)`,
+`C_0=lambda*z*t^(beta-1)` has a two-path
+`z^(beta-1)*t*D^(-j)` face; choosing one common Magnus coefficient cancels it
+identically, retaining both the `lambda=0` discriminant stratum and the
+`lambda!=0` generic part. For suitable congruence cases the cancellation is
+directly in `R_p`; otherwise it lies in an earlier row. Thus the remaining
+G0 bridge must use lower source layers and the full linked pre-scalar ideal,
+not isolated width or face nonvanishing. Replay:
+`check_g0_linked_cancellation_moving_d_countercontrol.py`; details:
+`g0-linked-cancellation-moving-d-countercontrol.md`.
+
+More strongly, common Magnus origin itself does not kill the carrier. At
+`p=2,beta=3,q=3`, an algebraic source-root branch with moving Laurent `D` and
+one digit has the exact complete-series rows `R_1=0` and
+`R_2=(z^2/16)t`, while `R_3` is retained and nonzero. The carrier has the
+permitted source character, so the first pre-scalar row plus common origin
+cannot be the producer theorem. Later rows, endpoint coupling and
+original-plane descent are the required exclusions. Replay:
+`check_g0_common_magnus_moving_d_carrier_countercontrol.py`; details:
+`g0-common-magnus-moving-d-carrier-countercontrol.md`.
+
 The universal first-variation calculation now compresses every moving-`D`
 and multi-digit source-layer direction into one operator. At a base state with
 `R_1=...=R_(p-1)=0`, the first-layer rows are the `D`-adic blocks of
@@ -1543,6 +1566,20 @@ and determinant-one data for `(P,Q+S)` do not transfer to the original pair
 affine poles before shifting. Replay:
 `check_derivation_shift_boundary_cancellation.py`; details:
 `derivation-shift-boundary-cancellation.md`.
+
+The G1 pole/valuation escalation supplies a parameterized hostile control to
+the attachment bridge. For the automorphism family
+`P=x+y^(beta*p), Q=y+P^k`, adjoining `Y^beta=P` and taking
+`R=Y/(P-a)^M` gives a source-invariant, endpoint-compatible, affine-regular
+target-infinity expansion with nonzero Kummer projector `Pi_1(Q+R)=R`.
+The projector pole lies on the ordinary affine fibre `P=a`, where both target
+coordinates have order zero, while the selected target-infinity place has
+negative orders for both `P` and `Q`. Hence cover pole/projector data do not
+produce an original-plane dicritical valuation. The missing G1 input is
+actual unshifted-Q control plus all-affine-pole control and a valuation with
+nonnegative target orders and nonconstant residue. Replay:
+`check_g1_affine_kummer_pole_countercontrol.py`; details:
+`g1-affine-kummer-pole-countercontrol.md`.
 
 The smallest determinant-one test for a future original-plane attachment is
 also exact: if a boundary expansion has `x=sum X_i(xi)u^i` and
