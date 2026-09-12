@@ -250,6 +250,35 @@ canonical negative projection, carry terms, other inverse sectors or the
 opposite endpoint. Those are now the first live sources of a nonzero scalar.
 Replay: `check_formal_magnus_chain_rule.py`.
 
+On an actual source-descending branch, the endpoint recursion gives the sharper
+decomposition
+
+    Bhat=sum_r a_r x^((q-r)Delta) (Ahat^(r/p))_+,
+    Shat=sum_r a_r x^((q-r)Delta) Ahat^(r/p),
+    That=Shat-Bhat.
+
+Thus the same weighted bracket identity yields the exact projection-defect
+formula
+
+    E(Ahat,Bhat)=-E(Ahat,That).                            (22)
+
+This is an identity in the signed-strip Laurent field, not a claim that
+`That` vanishes. It says the scalar row must be supplied by the negative-tail
+projection/carry defect (and its coupling to the other inverse sectors); no
+equation on the raw normal slice alone can supply it.
+
+Writing `Ahat=sum_i A_i(w)x^i` and
+`That=sum_j T_j(w)x^j`, its exact coefficient form is
+
+    [x^n]E(Ahat,Bhat)
+      =sum_(i+j=n) ((j-v)A_i' T_j-(i-u)A_i T_j').          (23)
+
+On a normalized Keller branch this coefficient equals the prescribed scalar
+at `n=u+v` and zero at the other rows. The sum is over every tail block with
+the required total x-order; canonical `D`-adic carry coordinates only rewrite
+`That` and do not remove any summand. In particular, (23) does not isolate
+`R_p` without an additional support/order theorem.
+
 ## 5. The c=2 table
 
 For `c=2`, the retained indices are `ell=1,3,5`, so the first nonzero
