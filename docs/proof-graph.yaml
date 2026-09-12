@@ -221,6 +221,12 @@ nodes:
     depends_on: [direct-laurent-hatted-all-column-source-jet-normal-form, direct-full-d-adic-state]
     result: for beta>=3 with D=t^beta and only C0=lambda_0 z*t^(beta-1) active, every source-row coefficient selects a single Magnus index; the z^(beta-1)*t R4 carrier index is selected by R1 at source degree beta-2, so the complete pre-scalar rows reject the carrier, including the polynomial-column zero stratum
     boundary: exact monomial-D one-active family only; nonzero or source-dependent moving D and independent Laurent digit monomials remain open, as do endpoints, plane attachment, and unrestricted JC2
+  - id: direct-one-active-c0-all-q-classification
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/one-active-c0-all-q-classification.md, research/general-pq-carry-20260911/check_one_active_c0_all_q_classification.py]
+    depends_on: [direct-one-active-digit-producer-classification, direct-full-d-adic-state]
+    result: for arbitrary p,beta and effective q, the one-active D=t^beta, C0=c(z)t, one-column carrier forces m=beta*H+1 and q=H*(beta*p-1); source valuation excludes c(z)^m proportional to z
+    boundary: one effective Magnus column and monomial D only; multi-column cancellation, moving D, multiple digits, endpoint coupling and plane descent remain open
   - id: direct-determinant-one-dicritical-contact-filter
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md, research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py]

@@ -1324,6 +1324,16 @@ deformation of `D`, source-dependent moving `D`, or independent Laurent source
 monomials. Replay: `check_laurent_hatted_c0_monomial_source_closure.py`;
 details: `laurent-hatted-c0-monomial-source-closure.md`.
 
+An independent universal classification closes the remaining one-active,
+one-Magnus-column mechanism for arbitrary `p,beta,q`. For `D=t^beta` and
+`A=D^p+c(z)t`, the first positive canonical index with a source-linear carrier
+forces `m=beta*H+1` and `q=H*(beta*p-1)`. The carrier is proportional to
+`c(z)^m`, so source attachment would require `m*ord_0(c)=1`, impossible since
+`m>=3`. This retains the no-carrier zero stratum and all effective-column
+conditions; multiple Magnus columns, moving `D`, and independent Laurent
+monomials remain separate. Replay: `check_one_active_c0_all_q_classification.py`;
+details: `one-active-c0-all-q-classification.md`.
+
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
 `T_n,T_(n+beta),T_(n+2beta),...`; an exact depressed control `A=t^(beta*p)`
