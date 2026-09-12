@@ -118,6 +118,17 @@ the infinity Newton valuation, with nonprimitive divisibility modulus
 `kappa/gcd(kappa,e)`. These are AUTHOR PROOFS, not yet a support-emptiness
 theorem.
 
+The support count has now been compressed to one exact family criterion:
+because `0<=theta<1`, `M_k` is nondecreasing in `k`; hence
+
+    rho_0+floor(2g*theta)>=2g
+
+deletes every normal-defect coefficient and forces `N=0`, contradicting the
+nonzero scalar Jacobian on an actual square-core branch. The remaining support
+problem is therefore the strict reverse inequality together with the separate
+pure-monomial infinity stratum. Replay:
+`check_two_ended_support_total_criterion.py`.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:

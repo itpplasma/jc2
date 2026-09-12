@@ -138,7 +138,10 @@ Read in this order:
     fractional columns to zero negative tail, with an exhaustive zero-stratum
     divisibility trichotomy; the `a2!=0` stratum has a completed-local
     pre-scalar fourth-root regularity lemma, but no global descent.
-48. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
+48. `two-ended-support-total-criterion.md` — upgrades the coefficient support
+    count to a single top-index degree-loss criterion, deleting every
+    nonmonomial infinity branch whose zero-end normal defect is too deep.
+49. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
     and runs modular Gröbner reconnaissance in Singular; these are discovery
     discriminators and never mathematical certification by themselves.
 

@@ -125,6 +125,12 @@ nodes:
     depends_on: [direct-square-defect-remainder-identification]
     result: coefficient k of N has at most max(0,k-rho_0-floor(theta*k)) Laurent monomials; nonmonomial infinity slopes form a finite rational list with denominator at most g
     boundary: the finite support polytope is not yet empty; pure-monomial infinity root remains separate
+  - id: direct-two-ended-support-total-criterion
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/two-ended-support-total-criterion.md, research/general-pq-carry-20260911/check_two_ended_support_total_criterion.py]
+    depends_on: [direct-two-ended-normal-support, direct-square-defect-remainder-identification]
+    result: because 0<=theta<1, support counts are nondecreasing in the deficit index; rho_0+floor(2g*theta)>=2g deletes every normal-defect coefficient and contradicts the scalar Jacobian
+    boundary: the reverse strict inequality and pure-monomial infinity endpoint remain; no canonical-tail producer is supplied
   - id: direct-newton-endpoint-trichotomy
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/newton-valuation-endpoint-trichotomy.md
