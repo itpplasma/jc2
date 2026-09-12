@@ -631,6 +631,22 @@ independent one-sided stability theorem would force `deg D<=1`, deleting all
 factor-lattice rows with `h-3m>=2`. Replay:
 `check_universal_scalar_defect_escape.py`.
 
+The scalar-depth bridge is now exact at every ordinary balance, not only at
+the beta5 `a=15` specialization. With `Sigma=N^2-HQ`, `Z=NQ-6HR`, and
+`k=5delta-3rho`, direct expansion gives
+
+    3H B_(delta,rho)=L_H(Z)+K_(delta,rho),
+
+where `K` is the explicit eight-term fraction-field correction in
+`universal-balance-sigma-transport.md`. If `Sigma=x^rho R`, its first term is
+
+    [x^rho]K=(3rho-2k)r n'+k n r'-rho*n*r*G'/G.
+
+On `G=DT^3`, `r=DS^3`, `n=(gamma^2/6)DT^2S`, this becomes the polynomial
+expression (9) of that note. The identity is a reusable bridge only: it does
+not assert `K` is divisible by `G` or close the bounded defect. Replay:
+`check_universal_balance_sigma_transport.py`.
+
 A stratum-preserving CAS campaign emits the complete beta5 square and bracket
 ideals through scalar depth at a marked `T`-root. SymPy constructs exact rows
 under `uv`; Singular performs modular reconnaissance. Every nonzero assumption
@@ -838,8 +854,9 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    closed `(72,108)` degree pair. The `q=2p-1`, `beta=2` family is the hostile
    countercontrol above.
 2. **two-ended transport of the saturated balance family:** combine the UFD
-   parametrization/factor lattice, infinity Newton data and spectral Kummer
-   class to force the bounded defect to disappear or force degree descent;
+   parametrization/factor lattice, the new universal Sigma-transport bridge,
+   infinity Newton data and spectral Kummer class to force the bounded defect
+   to disappear or force degree descent;
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;
