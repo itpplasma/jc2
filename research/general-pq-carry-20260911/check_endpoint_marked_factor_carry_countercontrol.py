@@ -58,5 +58,17 @@ for beta in range(3, 13):
     assert add(multiply(G1, H), G0) == monomial(beta)
 
 
-print("endpoint marked-factor carry countercontrol: exact replay passed")
+for d in range(2, 7):
+    for beta in range(d + 1, d + 7):
+        H = monomial(beta)
+        G0 = monomial(d)
+        reconstructed = add(power(H, d), G0)
 
+        assert len(reconstructed) - 1 == beta * d
+        assert all(coefficient == 0 for coefficient in reconstructed[:d])
+        assert reconstructed[d] != 0
+        assert len(G0) - 1 == d < beta
+        assert G0[d] != 0  # w^d divides G0, but G0 is nonzero
+
+
+print("endpoint marked-factor carry countercontrol: exact replay passed")

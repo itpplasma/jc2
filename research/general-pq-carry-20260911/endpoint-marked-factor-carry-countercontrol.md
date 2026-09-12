@@ -43,6 +43,23 @@ The missing powers are supplied only after recombining the digits:
 
     G_1 H + G_0 = H-w = w^beta.
 
+## Divisibility does not imply digit vanishing
+
+Even if a separate argument establishes the marked divisibility of an
+individual digit, its degree bound does not generally force that digit to be
+zero. Fix `beta>d>=2`, take `Delta=1`, and use the monomial root
+
+    H(w)=w^beta,
+    G(w)=H(w)^d+w^d=w^d(w^(d*(beta-1))+1).
+
+The canonical digits are `G_0=w^d` and `G_j=0` for `1<=j<=d-2`. Thus
+`w^(Delta*d)` divides the nonzero digit `G_0`, while `deg(G_0)=d<beta`.
+The endpoint is primitive: the nonzero roots of
+`w^(d*(beta-1))+1` are simple, so the gcd of all root multiplicities is one.
+This is therefore not repaired by imposing primitivity. A plane realization
+with `F(X,Y)=Y^d((XY)^(d*(beta-1))+1)` and `(P,Q)=(F^a,F^b)` has zero
+Jacobian; it is a control of the inference, not a Keller counterexample.
+
 ## Scope
 
 This refutes the bridge
@@ -54,4 +71,3 @@ It does not refute gcd-root compression, the full carry-corrected endpoint
 image, the source-root action, or original-plane polynomial descent. It shows
 that any endpoint producer must retain aggregate H-adic carry/cancellation
 relations; one-end marked-factor valuation cannot be applied digit by digit.
-
