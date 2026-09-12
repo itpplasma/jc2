@@ -4,6 +4,8 @@ The immutable target is original unrestricted JC2 over `C`, with all four polyno
 
 `PLAN.md` is the sole live dashboard. Read it together with `docs/target.md`, the relevant node in `docs/proof-graph.yaml`, and only the evidence/history needed for the active question. Do not create a parallel status system.
 
+For the **direct residual / approximate-root route**, every new controller or worker must also read `research/general-pq-carry-20260911/frontier-efficiency-audit-20260912.md` and, when using external geometry or expansion results, `research/general-pq-carry-20260911/literature-transfer-audit-20260912.md`. These are route-selection/handoff audits subordinate to `PLAN.md` and the proof graph, not additional status dashboards. Their execution reset is load-bearing: prioritize the source-attached `t`-dependent multi-digit producer (G0) and the actual-pair fixed-field/globalization bridge (G1); treat nonprimitive/higher-band/fixed-tuple work as consumers or stress tests unless it creates a genuinely universal invariant. Do not reopen endpoint-only, conductor-only, fixed-row, old positive-part mode-lattice, or fixed `(72,108)` case queues without a new prerequisite that directly repairs their recorded obstruction.
+
 Keep PROVED HERE, QUOTED/CHECKED, CONDITIONAL, REFUTED, AUTHOR PROOF and OPEN separate. Finite computation, symbolic replay, formal/localized inverses and normalized-tail certificates are not terminal proof evidence.
 
 Preserve exact algebraic scope. In particular:
@@ -81,6 +83,36 @@ A durable checkpoint worth integrating and pushing is normally one of:
 - a route-changing repair, verified external premise, or frontier reassessment.
 
 At such a checkpoint, integrate the mathematical result and its authoritative frontier change in **one coherent commit** where practical, run only the checks relevant to the changed claim, commit and push, then continue immediately. If a long wave produces several independent durable deltas, checkpoint between them so useful progress is not left unpushed.
+
+### Mandatory low-churn integration gate
+
+Parallel worker output is **ephemeral by default**. The controller must synthesize overlapping results before promotion. One worker result does not imply one commit.
+
+Do **not** commit:
+
+- syntax, quoting, formatting, YAML/JSON/Markdown repair that could have been caught before push;
+- scratch experiments, temporary scripts, or bounded probes that do not become reusable evidence;
+- a single negative probe unless it decisively kills a live route or becomes a durable hostile control;
+- tiny PLAN/proof-graph edits after each worker result;
+- a restatement or renaming of an already-recorded blocker;
+- duplicate notes from parallel workers attacking the same mechanism.
+
+Before every non-emergency push, the controller MUST:
+
+1. pull/reconcile latest `main` and preserve concurrent work;
+2. collect the whole coherent research wave and deduplicate overlapping worker outputs;
+3. delete or leave untracked superseded scratch artifacts;
+4. run every directly relevant mathematical checker;
+5. parse/validate every changed YAML/JSON or other machine-readable state file;
+6. check changed Markdown/code for obvious syntax/notation breakage detectable locally;
+7. verify theorem scope, evidence class, nonclaims, and that no known dead end is being reintroduced;
+8. update `PLAN.md` and `docs/proof-graph.yaml` **once** for the wave;
+9. inspect the final diff as a single mathematical checkpoint;
+10. commit and push only then.
+
+Prefer **one coherent commit per meaningful theorem, decisive obstruction, or frontier-changing research wave**, not one commit per agent or per intermediate lemma. Immediate separate commits are justified only for a major theorem/decisive falsifier, or when concurrent work makes delaying a valuable checkpoint genuinely risky.
+
+Do not create follow-up “repair” commits for defects detectable by the mandatory gate. If a pushed checkpoint nevertheless needs repair, fix it promptly, but treat that as a process failure and tighten the relevant pre-push check rather than normalizing repair churn.
 
 Do not create commits whose only purpose is mirroring, refreshing, restating or serializing state already represented by the authoritative files. Positive lemmas do not automatically need regression controls.
 

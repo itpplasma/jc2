@@ -52,9 +52,9 @@ Read in this order:
     defects with the Euclidean square normal remainder.
 17. `primitive-zero-lambda-beta5-low-balance-saturation.md` — forces all four
     low beta5 balances onto one exact saturated divisor locus.
-18. `nonprimitive-positive-mode-normal-form.md` — retains and counts the
-    fractional Magnus columns left at a nonprimitive endpoint after all valid
-    polynomial target normalizations.
+18. `nonprimitive-positive-mode-normal-form.md` — records the proposed
+    fractional-column normal form; its endpoint-support exclusion is currently
+    suspended by `nonprimitive-positive-part-countercontrol.md`.
 19. `higher-band-resultant-square-contact.md` — extends the square resultant to
     variable higher-band remainders and extracts the balanced contact identity.
 20. `primitive-zero-lambda-beta5-a3-next-jet.md` — excludes the lowest
@@ -70,8 +70,14 @@ Read in this order:
     infinity.
 25. `nonprimitive-endpoint-mode-lattice.md`,
     `nonprimitive-single-lattice-reduction.md`, and
-    `two-ended-nonprimitive-mode-intersection.md` — reduce global extra modes
-    to the common endpoint divisor `c_*`; `c_*=1` enters the square core.
+    `two-ended-nonprimitive-mode-intersection.md` — retain the exact
+    arithmetic bookkeeping but do not currently establish a surviving-mode
+    lattice or the `c_*=1` square-core reduction. See
+    `nonprimitive-positive-part-countercontrol.md`.
+25a. `cstar-kummer-endpoint-theorem.md` — repaired `c_*>1` endpoint consumer:
+    full source/Kummer projections, zero-coefficient strata, exact stabilizer,
+    and explicit normal plane descent; all complete-tail and projector
+    hypotheses remain conditional.
 26. `nonprimitive-endpoint-order-resonances.md` — conditional finite resonance
     lattice once the positive part is already in square-core form.
 27. `odd-balance-sixth-power-defect.md` — branchwise parity at odd
@@ -96,6 +102,10 @@ Read in this order:
     specialization.
 34. `balanced-twisted-cubic-cone.md` — the equivalent twisted-cubic cone and
     its normal-deformation interpretation for the higher-jet problem.
+34a. `scalar-coincidence-sigma-divisibility.md` — at the scalar coincidence,
+    the pre-scalar transport equation forces the first Sigma correction to be
+    divisible by the primitive leading carrier, including zero-resultant
+    factors; non-scalar resonances remain separate.
 35. `balance-degree-quantization.md` and `primitive-balance-factor-degree-lattice.md`
     — finite degree and factor-type ladders for every primitive higher-band
     balance, including the beta5 and beta7,s15 collapses.
@@ -143,8 +153,9 @@ Read in this order:
     one-sided stability would imply degree loss.
 49. `nonprimitive-beta5-e2-first-tail-coupling.md` — couples all three retained
     fractional columns to zero negative tail, with an exhaustive zero-stratum
-    divisibility trichotomy; the `a2!=0` stratum has a completed-local
-    pre-scalar fourth-root regularity lemma, but no global descent.
+    divisibility trichotomy; its second/third local jets sharpen the `a6`-first
+    and `a10`-only strata, but delayed-row cancellation and global descent remain
+    open.
 50. `two-ended-support-total-criterion.md` — upgrades the coefficient support
     count to a single top-index degree-loss criterion, deleting every
     nonmonomial infinity branch whose zero-end normal defect is too deep.
@@ -160,8 +171,9 @@ Read in this order:
     obstruction; zero/infinity jets still do not yield global power descent.
 54. `arbitrary-pq-tail-digit-defect-countercontrol.md` — an infinite coprime
     `q=2p-1`, `beta=2` family with zero pre-scalar rows, nonzero scalar carrier,
-    nonzero scalar bracket locally and a surviving digit defect; it isolates
-    endpoint/source/descent coupling as the missing producer input.
+    nonzero scalar bracket locally and a surviving digit defect; its required
+    global `beta=2,alpha=1` source chart rejects the one-digit family by
+    valuation, while arbitrary endpoint/source/descent coupling remains open.
 55. `universal-balance-sigma-transport.md` — gives the exact fraction-field
     transport identity for `Sigma=N^2-HQ` and `Z=NQ-6HR` at every balance,
     including its first saturated factor correction and a conditional
@@ -172,12 +184,94 @@ Read in this order:
     infinity degree pattern and degenerate Kummer relation, but rejected by
     its first intermediate bracket row; it isolates the remaining transport
     blocker.
-57. `check_arbitrary_pq_beta2_global_source_obstruction.py` — exact source/
-    polynomial audit showing that the `q=2p-1,beta=2` coefficient-field
-    countercontrol cannot realize a global nonzero scalar bracket.
-58. `one-step-intermediate-bracket-transport.md` — first-row transport for
-    square-compatible one-step lifts of the saturated balance family, with
-    exact valuation/degree resonance and the pure-monomial replay.
+57. `varying-approximate-root-digit-compensation.md` — an exact `p=3,q=5,
+    beta=2` moving-`D` diagnostic with all normalized Magnus constants
+    retained: the fixed-`D` digit Jacobian is full rank, yet mixed `D`/digit
+    tangents preserve `R_1=R_2=0` and one changes the scalar carrier; complete
+    polynomial-part transport gives an all-order formal bracket-one lift, so
+    source-root/endpoints/original-plane descent remain the missing coupling.
+58. `one-step-saturated-square-lift-bracket.md` — a uniform logarithmic
+    obstruction for the coprime nonconstant `S=1` square-lift family: its
+    first intermediate bracket row is nonzero for every `delta>0`, before
+    scalar order, including the pure-monomial hostile family as a special
+    case; the next item extends the same frozen-`H/R` argument to general
+    `S`.
+59. `one-step-saturated-square-lift-ufd-transport.md` — extends the preceding
+    obstruction to arbitrary `S` in the saturated UFD form when the first
+    remainder is a square at `rho=2m`: primewise sign analysis forces a
+    proper-power or constant `G`, so the first intermediate row is always
+    nonzero; extra `H`/`R` jets and other timings remain open.
+60. `beta2-shifted-pre-scalar-countercontrol.md` — an exact beta-two,
+    constant-digit `2:3` family with `R_1=...=R_(2d)=0` and a non-square
+    constant shift; its first tail is at `3d`, so it has no forced scalar and
+    remains a pre-scalar negative control only.
+61. `beta2-weighted-endpoint-carrier-discriminator.md` — a fully weighted
+    `p=3,q=5,beta=2` primitive cube-endpoint replay with arbitrary polynomial
+    hatted jets; for one all-nonzero retained mode vector, the pre-scalar rows
+    force the expected `x^8 w^-5` scalar slope to vanish. This is a finite
+    mode-specific discriminator, not a universal endpoint theorem. Its
+    companion `check_beta2_weighted_endpoint_carrier_certificate.py` verifies
+    the finite implication with a branch-free power identity and an exact
+    degree-seven Bezout certificate over `Q`, retaining zero strata.
+62. `proper-power-square-syzygy-countercontrol.md` — an exact arbitrary-depth
+    proper-power/zero-resultant square lift with a non-TE first correction;
+    the square equation alone therefore does not align the first jet, while
+    the exact intermediate bracket rejects this family before scalar order.
+    Replay: `check_proper_power_square_syzygy_countercontrol.py`.
+63. `source-character-finite-support-annihilator.md` — under the actual
+    signed-strip hatted polynomiality, every normalized coefficient obeys a
+    finite Euler annihilator retaining all allowed Laurent modes. It is a
+    universal component discriminator, not a descent theorem. Replay:
+    `check_source_character_finite_support_annihilator.py`.
+64. `one-active-digit-producer-classification.md` — for one active monomial
+    digit and one retained Magnus column, the forced carrier leaves only the
+    `beta=2,q=2p-1` line, which the global source valuation excludes. Replay:
+    `check_one_active_digit_producer.py`.
+65. `higher-band-rees-descent-countercontrol.md` — an infinite higher-band
+    leading family beyond `(72,108)` satisfying saturation, scalar balance,
+    and marked multiplicity but failing the Rees/plane descent condition.
+    Replay: `check_higher_band_rees_descent_countercontrol.py`.
+66. `extra-h-jet-bracket-countercontrol.md` — an exact zero-resultant,
+    nonsquare-remainder lift whose extra `H`-jet kills the first bracket row;
+    the next defect-order row is nonzero. Replay:
+    `check_extra_h_jet_bracket_countercontrol.py`.
+67. `common-power-field-descent.md` — if the complete retained expression is
+    rational in the original plane, a gcd-of-exponents argument descends a
+    common power and reduces the nonprimitive stratum; a sixth-order pole
+    survivor records why tail rationality is the missing hypothesis. Replay:
+    `check_common_power_field_descent.py`.
+68. `delayed-r-jet-bracket-countercontrol.md` — with fixed `H`, a variable
+    nonsquare `R`-jet kills the first bracket row on a zero-resultant stratum;
+    the second row is explicitly nonzero. Replay:
+    `check_delayed_r_jet_bracket_countercontrol.py`.
+69. `deep-common-factor-bracket-countercontrol.md` — an explicit common-factor
+    lift kills bracket rows `x^0` through `x^9`; the order-ten constant part
+    is `gamma/72` and cannot be changed by fresh polynomial order-ten jets.
+    Replay: `check_deep_common_factor_bracket_countercontrol.py`.
+70. `higher-band-factor-tail-countercontrol.md` — an infinite higher-band
+    factor-lattice family with nonconstant `S` has vanishing leading scalar
+    row but a nonzero first intermediate row and an exact Rees pole. Replay:
+    `check_higher_band_factor_tail_countercontrol.py`.
+71. `higher-band-source-rees-countercontrol.md` — a source-compatible family
+    with successful marked Rees descent and pure-monomial opposite data still
+    has a nonzero pre-scalar bracket row. Replay:
+    `check_higher_band_source_rees_countercontrol.py`.
+72. `multiple-digit-collision-countercontrol.md` — an exact `p=4,q=7,beta=2`
+    state with three active digits and coincident raw blocks has
+    `R1=R2=R3=0` and `R4=t`. Replay:
+    `check_multiple_digit_collision_countercontrol.py`.
+73. `p3-source-linear-digit-rank.md` — the full degree-one source-compatible
+    p=3 digit family is eliminated by carried `R1,R2` coefficients, with the
+    all-zero digit stratum retained. Replay:
+    `check_p3_source_linear_digit_rank.py`.
+74. `long-bracket-row-countercontrol.md` — a common-factor square lift with
+    recursively chosen polynomial jets has all bracket rows through `x^60`
+    zero. Replay: `check_long_bracket_row_countercontrol.py`.
+75. `delayed-fresh-jet-rees-countercontrol.md` — an exact source-invariant
+    square-lift family has successful marked Rees descent and vanishing of
+    every bracket row, while a free delayed `c*x^3` fresh jet lies in an
+    all-order Euler kernel. Replay:
+    `check_delayed_fresh_jet_rees_countercontrol.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

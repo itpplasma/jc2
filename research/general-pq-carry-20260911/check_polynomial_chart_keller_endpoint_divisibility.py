@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Exact residual replay for the polynomial-chart Keller identity."""
+
+from fractions import Fraction
+from math import gcd
+
+
+def clean(poly):
+    return {key: value for key, value in poly.items() if value}
+
+
+def add(left, right):
+    out = dict(left)
+    for key, value in right.items():
+        out[key] = out.get(key, Fraction(0)) + value
+    return clean(out)
+
+
+def scale(poly, factor):
+    return clean({key: factor * value for key, value in poly.items()})
+
+
+def mul(left, right):
+    out = {}
+    for (i, j), left_value in left.items():
+        for (k, l), right_value in right.items():
+            key = (i + k, j + l)
+            out[key] = out.get(key, Fraction(0)) + left_value * right_value
+    return clean(out)
+
+
+def derivative(poly, variable):
+    out = {}
+    for (i, j), value in poly.items():
+        exponent = (i, j)[variable]
+        if exponent:
+            key = (i - 1, j) if variable == 0 else (i, j - 1)
+            out[key] = out.get(key, Fraction(0)) + exponent * value
+    return clean(out)
+
+
+def x_times(poly):
+    return {(i + 1, j): value for (i, j), value in poly.items()}
+
+
+def binomial(top, n):
+    value = Fraction(1)
+    for j in range(n):
+        value *= top - j
+        value /= j + 1
+    return value
+
+
+cases = 0
+for a in range(2, 10):
+    for b in range(a + 1, 5 * a):
+        if gcd(a, b) != 1:
+            continue
+        n, r = divmod(b, a)
+        for d in (1, 2, 4, 6):
+            F = {(a, 0): Fraction(1), (1, 0): Fraction(1)}
+            H = {
+                (i, b - a * i): binomial(Fraction(b, a), i)
+                for i in range(n + 1)
+            }
+            residual = add(
+                mul(
+                    add(x_times(derivative(F, 0)), scale(F, -a * d)),
+                    derivative(H, 1),
+                ),
+                scale(
+                    mul(
+                        derivative(F, 1),
+                        add(x_times(derivative(H, 0)), scale(H, -b * d)),
+                    ),
+                    -1,
+                ),
+            )
+            expected = -(a * d - 1) * r * binomial(Fraction(b, a), n)
+            assert residual.get((n + 1, r - 1), Fraction(0)) == expected
+            assert expected != 0
+            cases += 1
+
+assert cases == 432
+print("polynomial-chart Keller endpoint divisibility: exact replay passed (432 cases)")
