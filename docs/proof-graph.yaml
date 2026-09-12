@@ -183,8 +183,8 @@ nodes:
     status: PROVED-HERE-scoped
     files: [research/general-pq-carry-20260911/carry-corrected-mode-ideal-countercontrol.md, research/general-pq-carry-20260911/check_carry_corrected_mode_ideal_countercontrol.py]
     depends_on: [direct-full-d-adic-state, direct-endpoint-pre-scalar-pullback]
-    result: the exact p=8,q=12,d=4,alpha=1,beta=3 control has three nonzero H-adic carry digits while the eligible a_10 mode is polynomial, marked-descent-saturating, and has identically zero weighted bracket below scalar order at both local endpoints
-    boundary: endpoint/formal zero-scalar control, not a Keller branch; excluding d|e*r, nonlinear same-row forcing, and identifying opposite endpoint jets remain open
+    result: the exact p=8,q=12,d=4,alpha=1,beta=3 control has three nonzero H-adic carry digits while the eligible a_10 mode is polynomial, marked-descent-saturating, and has identically zero weighted bracket below scalar order; a lone polynomial scalar-row correction remains in the marked-root derivative ideal
+    boundary: endpoint/formal zero-scalar control, not a Keller branch; excluding d|e*r with full nonzero transport, nonlinear same-row forcing, and identifying opposite endpoint jets remain open
   - id: direct-signed-strip-keller-chart-application
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/signed-strip-keller-chart-application.md, research/general-pq-carry-20260911/check_signed_strip_keller_chart_bridge.py]

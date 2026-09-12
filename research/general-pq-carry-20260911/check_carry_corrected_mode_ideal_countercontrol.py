@@ -56,4 +56,19 @@ assert not perturbation
 # Marked order: J has order four at w=0, so J^5 has order twenty.
 assert min(F) == 20
 assert v - s == 20
+
+# With every other subscalar row zero, a lone scalar-row correction U,V gives
+# E40=24*(J^6 U)' - 16*(J^4 V)'. It cannot be the unit scalar row.
+J4 = power(J, 4)
+J6 = power(J, 6)
+for degree in range(81):
+    U = {degree: Fraction(1)}
+    V = {degree: Fraction(1)}
+    row = add(
+        scale(derivative(mul(J6, U)), Fraction(24)),
+        scale(derivative(mul(J4, V)), Fraction(-16)),
+    )
+    assert (not row) or min(row) >= 15
+    assert row.get(0, Fraction(0)) == 0
+
 print("carry-corrected mode ideal countercontrol: exact replay passed")

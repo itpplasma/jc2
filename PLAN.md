@@ -1079,7 +1079,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     no affine relation on the digits. Replay:
     `check_carry_corrected_mode_ideal_countercontrol.py`. The producer must
     exclude `d|e*r`, control nonlinear same-row forcing, or identify the two
-    endpoint jets through original-plane descent.
+    endpoint jets through original-plane descent. A conditional scalar-order
+    cohomology check also shows that a lone polynomial `x^40` correction gives
+    `E_40=24*(J^6 U)'-16*(J^4 V)'`, vanishing to order at least fifteen at the
+    marked root, so it cannot be the unit scalar row; lower-row cross terms,
+    a non-common slice, or the canonical negative projection are essential.
     A distinct quotient-Hankel producer is also falsified: for
     `rem_D(LJ+F)=mu*W`, solvability is exactly `gcd(D,L)|(mu*W-F)`; when
     `gcd(D,L)=1`, maximal-degree `W` is unrestricted. The exact nonprimitive

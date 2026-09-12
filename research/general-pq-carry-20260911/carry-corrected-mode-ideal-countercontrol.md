@@ -76,6 +76,22 @@ have the exact weighted bracket zero below scalar order. With
 The mode also exactly saturates marked descent:
 `ord_w(J^5)=20=q*Delta-s`.
 
+## Scalar-order lone-row obstruction
+
+Keep all other subscalar rows zero and allow only polynomial corrections
+`x^40 U(w)` in `Ahat` and `x^40 V(w)` in `Bhat`. Their scalar-row bracket is
+
+```text
+E_40=24*(J^6 U)' - 16*(J^4 V)'.
+```
+
+It vanishes to order at least fifteen at `w=0` for every polynomial `U,V`,
+whereas the Keller scalar row is the unit `1`. Thus the retained polynomial
+mode itself cannot be repaired by a lone polynomial scalar-row correction.
+Any scalar carrier must involve lower-row cross terms, a non-common normal
+slice, or the canonical negative projection. This is conditional local
+cohomology, not a global tail theorem.
+
 The same local construction can be placed independently at zero and infinity
 with the same global Magnus coefficient. The shared coefficient then multiplies
 zero finite tail at both ends, while the endpoint carry digits remain nonzero.
