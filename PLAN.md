@@ -928,6 +928,9 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    first-order cokernel calculation makes the remaining leading-pair test
    explicit: `T^2|a`, `S^2|b`, and
    `D|(S(a/T^2)-T(b/S^2))` are necessary and sufficient for tangent removal.
+   The resonant first-row control `7h=4delta`, `a=u=v=0,b=1` satisfies both
+   displayed first rows but fails this test for nonconstant `S`; higher rows
+   must decide whether it extends.
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;

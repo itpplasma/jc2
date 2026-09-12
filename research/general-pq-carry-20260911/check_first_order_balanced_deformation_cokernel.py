@@ -151,4 +151,12 @@ assert univariate_divides([Fraction(1)], [])
 # Here a/T^2=1 and b/S^2=0, so the third condition asks D|S, which fails.
 assert not univariate_divides(D_z, S_z)
 
+# Resonant first-row survivor: both the square row and bracket row vanish, but
+# b=1 is not a removable tangent because S is nonconstant.  The bracket row
+# reduces to 2*(7*h-4*delta)*G' for a= u= v=0 and b=1.
+h = 4
+delta = 7
+assert 7 * h - 4 * delta == 0
+assert not univariate_divides(univariate_mul(S_z, S_z), [Fraction(1)])
+
 print("first-order balanced deformation cokernel: exact replay passed")

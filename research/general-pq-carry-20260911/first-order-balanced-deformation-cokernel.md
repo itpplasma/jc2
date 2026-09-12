@@ -92,8 +92,22 @@ nonconstant `D=z`, `T=z+2`, `S=z+1`, and choose
 
 Then (3) holds exactly, while (6) fails because `D` does not divide `S`.
 Thus the square row does not automatically remove leading-pair directions.
-The full bracket row may further restrict this example; that restriction is
-precisely part of the unresolved transport problem.
+
+The full first row does not remove them either on the resonant stratum. Take
+`7h=4delta`, for example `h=4, delta=7`, and set
+
+    a=u=v=0,
+    b=1.                                                  (7)
+
+Equation (3) vanishes. In (4) the only possible term is
+`2(7h-4delta)G'b`, so the bracket row vanishes as well. But (6) fails because
+`S^2` does not divide `1` when `S` is nonconstant. This is a first-row
+survivor, not a full Laurent lift: the higher square rows, where the retained
+`r` and then `b` enter, remain to be solved.
+
+Thus the bracket equation may further restrict the cokernel away from the
+resonance, but it does not remove the resonant obstruction. That restriction
+is precisely part of the unresolved transport problem.
 
 ## 4. Scope
 
