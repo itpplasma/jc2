@@ -950,12 +950,14 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    `r_(1,s)=...=r_(p-1,s)=0` are recorded in
    `endpoint-gcd-root-compression.md`. Required column-range and no-pole
    hypotheses remain explicit, and normal rank is open.
-   A partial family theorem now closes sufficiently delayed primitive columns:
-   if the first active column is `ell`, `a_ell!=0`, no earlier nonlinear forcing
-   remains, and `p>=ell*(d-1)+1`, its vanishing first `p-1` rows forces
-   `G=J^(d/gcd(d,ell))`; for `gcd(d,ell)=1` all lower gcd-root digits vanish.
-   The proof is the polynomial identity `K^d=G^ell` obtained from the
-   `O(w^(-((p-1)*beta+1)))` tail gap. Short cutoffs and nonlinear forcing remain
+   A stronger partial theorem now uses the radical degree: for an isolated
+   first active column `ell` with no earlier nonlinear forcing, the first
+   `p-1` rows force `G=J^(d/gcd(d,ell))` whenever
+   `(p-1)*beta+1 >= deg(rad(G))`, via the exact logarithmic-derivative
+   polynomial `W=d(G/U)K'-ell(G'/U)K`. Hence every such case with `p>d`
+   closes; at `p=d`, two marked roots of one common `G` close it when their
+   multiplicities sum to at least `beta+1`. Separate source endpoint
+   polynomials cannot yet be combined, and earlier nonlinear forcing remains
    the live arbitrary-p,q blocker.
    More exactly, at first unaccounted order `s=k*Delta`, the new endpoint tail
    is `a_(q-k)*(G^((q-k)/d))_-^H` before nonlinear forcing (zero when that

@@ -245,44 +245,52 @@ the explicitly known nonlinear forcing from earlier active columns. Thus the
 first row is a fixed fractional-power tail of `G`, not a direct equation on
 individual digits.
 
-## 9. High-order delayed-tail power criterion
+## 9. Radical delayed-tail power criterion
 
-There is one unconditional consequence when the first active fixed column is
-far enough below the pre-scalar cutoff. Let its index be `ell`, assume
-`a_ell!=0`, and suppose no earlier nonlinear forcing remains at its first
-order. If
-
-    p >= ell*(d-1)+1
-
-and the first `p-1` canonical `H`-tail rows of `G^(ell/d)` vanish, put
+Let an isolated first active fixed column have index `ell`, coefficient
+`a_ell!=0`, and no earlier nonlinear forcing. Put
 
     F=G^(ell/d),
-    K=F_+
+    K=F_+,
+    R=deg(rad(G)),
 
-for the Laurent expansion at `w=infinity`. The missing rows imply
+where the Laurent branch is taken at `w=infinity`. If the first `p-1`
+canonical `H`-tail rows of `F` vanish, then
 
-    F-K=O(w^(-((p-1)*beta+1))).
+    F-K=O(w^(-L)),
+    L=(p-1)*beta+1.                                  (20)
 
-Since `F^d=G^ell`,
+Let `U=gcd(G,G')`, so `G/U=rad(G)`. The polynomial
 
-    K^d-G^ell=(K-F)(K^(d-1)+K^(d-2)F+...+F^(d-1)).
+    W=d(G/U)K' - ell(G'/U)K
 
-The second factor has degree `beta*ell*(d-1)`. The displayed inequality on `p`
-makes the right side `O(w^(-1))`. Its left side is a polynomial, so it is
-zero. Comparing irreducible multiplicities in
+has degree at most `R-L-1`: replacing `K` by `F` makes it zero, while
+`F-K=O(w^(-L))`. Therefore
 
-    K^d=G^ell
+    **L>=R  =>  W=0  =>  K^d=G^ell.**                  (21)
 
-then gives
+The last implication follows by logarithmic differentiation and monicity.
+Comparing irreducible multiplicities then gives
 
     G=J^(d/gcd(d,ell))
 
-for a monic polynomial `J`. In particular, if `gcd(d,ell)=1`, then
-`G=J^d`, so the canonical lower gcd-root digits all vanish.
+for a monic polynomial `J`. In particular, a primitive `G` and
+`gcd(d,ell)=1` force `G=J^d`, so all canonical lower gcd-root digits vanish.
 
-This criterion is a family-level reduction, not the arbitrary-p,q producer:
-shorter cutoffs, non-coprime columns, earlier nonlinear forcing, source
-characters, the marked aggregate jets, and the opposite endpoint remain
+Since `deg(rad(G))<=d*beta`, every unforced first-column case with `p>d`
+already satisfies `L>=R`, independently of `ell`. At the borderline `p=d`,
+the same conclusion holds if the same `G` has two distinct marked roots with
+multiplicities at least `m_0,m_inf` satisfying
+
+    m_0+m_inf >= beta+1,
+
+because then `R<=d*beta-m_0-m_inf+2<=(d-1)*beta+1`.
+
+The two-mark statement requires one common `G` and distinct roots. The two
+source endpoints currently supply separate endpoint polynomials, so their
+marked multiplicities cannot be added without a new identification theorem.
+Short cutoffs, non-coprime columns, earlier nonlinear forcing, source
+characters, the marked aggregate jets, and opposite-endpoint descent remain
 unresolved.
 
 ## 10. Scope

@@ -147,8 +147,8 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/endpoint-gcd-root-compression.md
     depends_on: [direct-endpoint-pre-scalar-pullback]
-    result: if a first active fixed column ell has a_ell!=0, no earlier nonlinear forcing remains, p>=ell*(d-1)+1, and its first p-1 H-tail rows vanish, then K^d=G^ell for K=(G^(ell/d))_+, hence G is a d/gcd(d,ell)-th power and is a full d-th power when gcd(d,ell)=1
-    boundary: high-order first-column criterion only; short cutoffs, non-coprime columns, nonlinear forcing, source characters, marked aggregate jets and opposite-endpoint descent remain open
+    result: if an isolated first active fixed column ell has a_ell!=0, no earlier nonlinear forcing remains, and its first p-1 H-tail rows vanish with (p-1)*beta+1>=deg(rad(G)), then the logarithmic-derivative polynomial W vanishes and K^d=G^ell for K=(G^(ell/d))_+, hence G is a d/gcd(d,ell)-th power; this includes every such case with p>d and a common-two-mark borderline p=d case with marked multiplicities summing at least beta+1
+    boundary: short radical gap, non-coprime columns, nonlinear forcing, separate source endpoint polynomials, source characters, marked aggregate jets and opposite-endpoint descent remain open
   - id: direct-first-transverse-endpoint-tail-control
     status: PROVED-HERE-scoped
     files: [research/general-pq-carry-20260911/first-transverse-endpoint-tail-control.md, research/general-pq-carry-20260911/check_first_transverse_endpoint_tail_control.py]
