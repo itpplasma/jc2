@@ -20,7 +20,8 @@ For a finite effective Magnus expression
 
     S=sum_r a_r A^(r/4),
 
-where the effective indices are the nonmultiples of four, define the Laurent
+where the effective indices are the nonmultiples of four, let `q` be its
+largest effective index and normalize `a_q=1`. Define the Laurent
 polynomial
 
     H(D)=sum_r a_r*binom(r/4,Delta)*D^r,
@@ -32,7 +33,7 @@ and
 Then the complete coefficient of source degree `z^Delta` in the canonical
 negative D-adic expansion satisfies, for every `j>=1`,
 
-    [z^Delta] R_j = z^Delta*t * [D^(4*Delta-j)] K(D).       (1)
+    coeff_(z^Delta)(R_j) = t * [D^(4*Delta-j)] K(D).        (1)
 
 Here `[D^n]` is Laurent coefficient extraction. In particular the source
 components of the first three pre-scalar rows and of the scalar carrier are
@@ -61,7 +62,7 @@ Substitution of (4) into (3) gives
 
 Every nonnegative power of `D` in `t*K(D)*D^(-4*Delta)` is polynomial in
 `t` and belongs to the polynomial part. Every negative power `D^(-j)` is
-strictly negative in the `t`-adic Laurent expansion because
+strictly negative in the `t^(-1)`-adic Laurent expansion at infinity because
 `D=t^beta+d`. Thus the canonical coefficient of `D^(-j)` is exactly (1).
 The argument is coefficientwise and retains zero/discriminant values of the
 `lambda_i` as limits; the displayed cancellation below uses the nonzero
@@ -149,21 +150,23 @@ Put `f=floor(m*Delta/beta)=m-ceil(m/beta)`. Equation (12) is equivalent to
 
 At source degree `z^m`, the same expansion as above gives
 
-    [z^m]S
-      =z^m*t^(m*Delta-beta*f)*(D-d)^f*M(D)^m*D^(-4m)*H_m(D),
+    coeff_(z^m)(S)
+      =t^(m*Delta-beta*f)*(D-d)^f*M(D)^m*D^(-4m)*H_m(D),
 
     H_m(D)=sum_r a_r*binom(r/4,m)*D^r.                  (14)
 
 The largest `D`-degree in the factor before `H_m` is `f+s*m`, with leading
 coefficient `lambda_s^m`. Since `q` is the largest Magnus index and
-`a_q=1`, the coefficient of `D^(q+f+s*m)=D^(4m-j)` in (14) is uniquely
+`a_q=1`, the coefficient of `D^(q+f+s*m)=D^(4m-j)` in
+`K_m=(D-d)^f*M(D)^m*H_m(D)` is uniquely
 
     binom(q/4,m)*lambda_s^m.                             (15)
 
 It is nonzero: `q/4` is nonintegral for an effective top column, so none of
-its falling factors vanishes, and `lambda_s!=0`. By (1) with `Delta` replaced
-by `m` (or directly by (14)), this is a nonzero coefficient of the `j`-th
-canonical pre-scalar row. Therefore
+its falling factors vanishes, and `lambda_s!=0`. Equivalently, after the
+displayed `D^(-4m)` factor in (14), it is the coefficient of `D^(-j)` in the
+full source component. By (1) with `Delta` replaced by `m`, this is a
+nonzero coefficient of the `j`-th canonical pre-scalar row. Therefore
 
     R_1=R_2=R_3=0
 
