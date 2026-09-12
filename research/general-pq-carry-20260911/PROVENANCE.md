@@ -1,6 +1,6 @@
 # Provenance and novelty boundary — general p,q carry programme
 
-11 September 2026. This file separates inherited prior art, repository author
+12 September 2026. This file separates inherited prior art, repository author
 proofs, computational conjecture mining, retracted inferences, and novelty
 status. It is not independent review or a historical novelty proof. See
 `LITERATURE.md` for the scoped bibliography.
@@ -15,9 +15,21 @@ The repository does NOT claim as new:
   counterexample equivalence/finiteness framework;
 - Guccione--Guccione--Horruitiner--Valqui degree-frontier work;
 - Ramirez--Valqui Groebner analysis of special canonical systems;
-- contemporary exact/computer-assisted work on the `(72,108)` frontier.
+- the 2026 exact/computer-assisted exclusion of the `(72,108)` frontier.
 
-These are context and upstream inputs only.
+The last point is now explicit. The repository tuples
+`(alpha,beta,p,q)=(4,5,8,12)` and `(5,7,6,9)` both have total-degree pair
+`(72,108)`. Guccione--Guccione--Horruitiner--Valqui (2022) identify this pair
+(up to order) as the only residual degree pair below 125, and the public 2026
+record contains exact exclusions of that residual pair. The scoped priority
+record currently used here is B. Helali, 21 July 2026,
+DOI `10.5281/zenodo.21479814`, with later independent exact treatments recorded
+in `LITERATURE.md`.
+
+Consequently, fixed beta5/beta7 closure inside these two cheapest tuples is
+**regression/example work with possible mechanism-level interest**, not a new
+global degree-frontier theorem. No repository text may claim priority for
+excluding `(72,108)` or for raising the lower degree frontier from 108 to 125.
 
 ## 2. Repository universal block lineage
 
@@ -48,12 +60,43 @@ Representative commits on the live lineage include `0eccb012`, `65070248`,
 No exact published match for the combined package above was located in the
 scoped literature search. The permitted wording is only:
 
-> No exact match was located in the scoped literature search performed on
-> 11 September 2026.
+> No exact match was located in the scoped literature and public-repository
+> search performed on 12 September 2026.
 
 Do not promote this to a historical novelty claim.
 
-## 3. Computational provenance
+## 3. Universal higher-band / endpoint lineage
+
+The current candidate novelty edge is family-level structure that is not tied
+to `(72,108)`. Repository AUTHOR-PROOF results presently include:
+
+- the primitive endpoint-order trichotomy in `(delta,a,rho)` form;
+- the forced balance first integral and saturation
+  `nq=6G r_eff`, `q^3=36G r_eff^2`;
+- the complete UFD balance parametrization
+  `G=DT^3`, `r=DS^3`, `q=gamma DTS^2`,
+  `n=(gamma^2/6)DT^2S`;
+- the finite primitive balance factor-degree lattice;
+- the universal scalar-row affine convolution and two-sided defect escape;
+- the moving-spectral componentwise Kummer condition `U^2=x^rho V`;
+- the two-ended nonprimitive positive-mode intersection based on
+  `c_*=gcd(d,e_0,e_inf)`;
+- the universal first-intermediate-band closure and variable-tail confinement.
+
+The 12 September literature audit found no exact match for these statements as
+a combined plane-Jacobian approximate-root package. This is only a scoped
+negative search result. The strongest defensible wording is therefore
+"candidate novel family-level mechanism; no exact match located in the scoped
+search", not "new theorem in the literature".
+
+The relevant adversarial external comparison is no longer `(72,108)` alone.
+The August 2026 `(75,125)` public draft by W. Strinz reaches exact root-jet
+obstructions but reports surviving positive-dimensional deeper-contact strata.
+Any claimed universal mechanism here should be tested against that next-frontier
+geometry as well as against Moh/Biggers--Moh--Fried and the modern
+standard-pair/complete-chain literature.
+
+## 4. Computational provenance
 
 The finite-field campaigns are conjecture-mining only.
 
@@ -72,7 +115,7 @@ The false leading-degree first-tail proxy remains preserved in
 `actual-first-orders.md`; negative powers of a nonmonomial `D` have infinite
 Laurent tails, so leading t-degree is not the actual first-tail order.
 
-## 4. p=6,q=9 frontier lineage and CORRECTION
+## 5. p=6,q=9 frontier lineage and CORRECTION
 
 The valid first-five quotient/carry work reaches the beta=9,s=7
 (deg R=16) boundary with
@@ -128,11 +171,13 @@ The beta=9,deg R=16 family therefore remains OPEN. The current finite state is
 
 not a free degree-eight polynomial remainder and not a proved contradiction.
 
-## 5. Claim-status table
+## 6. Claim-status table
 
 | Object | Current status | Prior-art boundary |
 |---|---|---|
 | approximate-root/canonical-system framework | inherited | Abhyankar--Moh, Moh, GGV |
+| fixed `(72,108)` exclusion / degree-125 frontier | external prior art | Helali 2026 priority record; later independent exact treatments |
+| beta5/beta7 tuple closures at `(72,108)` | repository author proofs / regression | no theorem-level priority claim |
 | block rule | independently rederived | elementary expansion; no novelty claim |
 | generating-function packaging | author proof | no exact match located in scoped search |
 | differential block chain | author proof | no exact match located in scoped JC search |
@@ -140,13 +185,15 @@ not a free degree-eight polynomial remainder and not a proved contradiction.
 | mixed ladder operator | author proof + replay | no exact match located in scoped search |
 | Euclidean/Hankel framework | author proof | elementary Euclidean identities; JC packaging no exact match located |
 | safe p,q tail-order theorem | author proof + countercontrol | replaces refuted proxy |
+| endpoint trichotomy / saturated balance / factor lattice | author proof | candidate family-level novelty; scoped negative search only |
+| scalar-row integral / defect escape / spectral Kummer mechanism | author proof | candidate family-level novelty; scoped negative search only |
 | post-scalar tail differential recursion / `T'_n=0` | author proof | novelty not established |
 | old R3 `s-1` degree drop | **RETRACTED** | crossed forced scalar row |
 | R3-only structural state | scoped author proof | valid first-five prefix |
 | triangular determination of nonconstant R3 coefficients | scoped author proof | corrected forced-scalar analysis |
 | universal JC2 consequence | **NOT PROVED** | JC2 remains open |
 
-## 6. Verification/authorship boundary
+## 7. Verification/authorship boundary
 
 The work was developed in repository-owner-directed AI-assisted sessions.
 AI assistance and symbolic replay are not independent mathematical review.
@@ -156,9 +203,10 @@ so later review can reconstruct the exact claim history.
 
 Before publication, every load-bearing identity should receive a lemma-by-lemma
 human prior-art audit against Moh 1980--83 and adjacent approximate-root work,
-and an independent mathematical proof review.
+plus the modern standard-pair/complete-chain literature and the 2026 fixed
+frontier records, and an independent mathematical proof review.
 
-## 7. Copyright/source-use rule
+## 8. Copyright/source-use rule
 
 External papers and repositories may be read and cited. Do not copy unlicensed
 proof prose, code, tests, tables or figures. Independently rederived
