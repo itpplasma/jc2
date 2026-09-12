@@ -31,6 +31,12 @@ A counterexample in this chart must satisfy
  gcd(p,q)>=3,
  p,q not in {1,4} union {prime numbers}.                     (1)
 
+In particular, the primitive `d=1` 2:3 sector has `(p,q)=(2,3)`, hence
+`A_inv=2` and `C_inv=3`; Theorem 2.7 closes it in the aligned chart. This is
+QUOTED/CHECKED external arithmetic input, not a new internal proof or a
+terminal unrestricted-JC2 result. It should be retained as a regression
+control, not reopened as a live higher-band route.
+
 In the existing minimal-counterexample sector retain also p does not divide
 q and q does not divide p. These arithmetic requirements do not eliminate
 all pairs; they are not another proof of unrestricted JC2.
