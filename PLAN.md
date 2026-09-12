@@ -1075,8 +1075,22 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    tangent. The remaining nonprimitive target must require and transport two
    nonconstant proper-power endpoint jets on isolated total-degree diagonals,
    with zero/constant and singular strata separate. Note/check:
-   `two-ended-first-defect-transform.md` and
-   `check_two_ended_first_defect_transform.py`.
+    `two-ended-first-defect-transform.md` and
+    `check_two_ended_first_defect_transform.py`.
+    The transform has an exact diagonal refinement: with
+    `D_N F(z)=sum_(i+j=N)[X^i*w^j]F z^j` and
+    `K=u+v+ubar+vbar-1`, `[tau^(K-N)]Einf=-D_N E`.
+    If one zero row `X^r*C_r(w)` is isolated, this gives its exact coefficient
+    in the infinity chart. But for a Keller pair every pre-scalar `C_r` is
+    zero, so bracket transport alone gives only `0=0`; it does not isolate the
+    residual `A` and `B` diagonals separately. Their candidate indices
+    `N_A=u+ubar-rbar` and `N_B=v+vbar-rbar` need not agree. All zero,
+    negative, repeated, and singular strata remain in scope.
+    A second exact blocker is the rank-zero first-order stratum: for
+    `A_0=G^a`, `B_0=G^b`, `b>a>1`, every `U` has the kernel choice
+    `V=(b/a)*G^(b-a)*U`, so `Phi=0`; tangent removal additionally needs
+    `G^(a-1)|U`. This divisibility must come from aggregate carry and
+    two-ended plane descent, not first-order bracket transport.
    An exact c_*=2 hostile deformation is now excluded: for
    `T=X^a(Y^b+Y^(b-2))+Y^(b-a)`, `P=T^4+lambda*X`, lambda=0 is singular at
    the origin, while lambda!=0 gives an explicit nonconstant univariate `W`

@@ -147,3 +147,59 @@ endpoint is constant. It therefore does **not** refute a theorem whose stated
 hypotheses require two nonconstant proper-power endpoints and an
 isolated-diagonal identification of their full common-root jets. That narrower
 two-ended singular/nonprimitive problem remains open.
+
+## 5. Exact diagonal transition and the missing isolation
+
+For a Laurent polynomial `F(X,w)`, define its total-degree diagonal by
+
+    D_N F(z) = sum_(i+j=N) [X^i w^j]F(X,w) z^j.
+
+Writing `K=u+v+ubar+vbar-1`, the chart identity (2) gives the exact
+coefficient transition
+
+    [tau^(K-N)] Einf(tau,zeta) = -D_N E(zeta).       (11)
+
+If total degree `N` is isolated to one zero-chart row `X^r C_r(w)`, with
+`j=N-r`, its contribution is
+
+    -[w^j]C_r(zeta) zeta^j.                           (12)
+
+For the first-defect operator
+
+    C_r = -G^(a-1)(Delta G Phi' + (r-b Delta)G' Phi),
+
+(12) is an exact coefficient of
+`G^(a-1)(Delta G Phi' + (r-b Delta)G' Phi) zeta^j`. This does not by itself
+couple a nonzero resonant `Phi` to an infinity transverse coefficient: on an
+actual Keller pair every pre-scalar `C_r` is zero, so (11) is only `0=0`.
+The bracket row also does not isolate the two residual endpoint diagonals
+separately. Their candidate indices are
+
+    N_A = u+ubar-rbar,     N_B = v+vbar-rbar,
+
+and they need not coincide. Any transport theorem must therefore supply
+separate isolation for the `A` and `B` residuals, with zero, negative, repeated,
+and singular strata retained. Division by `G`, `G'`, or a resultant is not
+licensed.
+
+## 6. Rank-zero first-order stratum
+
+There is an exact first-order kernel that survives all lower fixed-column
+conditions. Let `A_0=G^a`, `B_0=G^b`, with `b>a>1`, and write the first tail
+columns as `U,V`. The first variation has
+
+    Phi = a G^(a-1)V - b G^(b-1)U.
+
+Thus every polynomial `U` admits
+
+    V = (b/a) G^(b-a) U,                            (13)
+
+for which `Phi=0` and the first bracket defect vanishes. This is not yet a
+common-root tangent: removal of the tangent contribution requires the extra
+divisibility condition
+
+    G^(a-1) | U.                                     (14)
+
+The missing producer must obtain (14), or its two-ended analogue, from the
+aggregate carry and plane-descent equations at both endpoints. It does not
+follow from first-order bracket transport alone.
