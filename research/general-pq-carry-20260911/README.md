@@ -172,6 +172,12 @@ Read in this order:
     infinity degree pattern and degenerate Kummer relation, but rejected by
     its first intermediate bracket row; it isolates the remaining transport
     blocker.
+57. `check_arbitrary_pq_beta2_global_source_obstruction.py` — exact source/
+    polynomial audit showing that the `q=2p-1,beta=2` coefficient-field
+    countercontrol cannot realize a global nonzero scalar bracket.
+58. `one-step-intermediate-bracket-transport.md` — first-row transport for
+    square-compatible one-step lifts of the saturated balance family, with
+    exact valuation/degree resonance and the pure-monomial replay.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

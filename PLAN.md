@@ -153,12 +153,33 @@ structural outputs do not collapse the defect; the missing bridge is universal
 intermediate-bracket transport on this pure-monomial/Kummer-degenerate stratum.
 Replay: `check_pure_monomial_infinity_balance_countercontrol.py`.
 
+The first intermediate bracket row has now been computed for every
+square-compatible one-step lift of the saturated family. With correction
+order `h` and `rho=2h`, its vanishing is equivalent to the exact valuation
+equation
+
+    delta*(ord_pi(L)+2ord_pi(S))
+      =(4delta-7h)ord_pi(D)+(13delta-21h)ord_pi(T)
+
+for every irreducible `pi`; if the remainder is fixed, it also imposes the
+degree resonance in `one-step-intermediate-bracket-transport.md`. The
+pure-monomial control misses that resonance and its previous nonzero row is
+recovered exactly. This is a first-row transport lemma, not full higher-lift
+closure. Replay: `check_one_step_intermediate_bracket_transport.py`.
+
 The raw producer boundary is also explicit. An exact p=2,q=3,beta=2 block
 model has `R_1=0`, `R_2=sigma*t+rho` with `sigma!=0`, and nonzero square digit
 `C_0`; its source-compatible repair misses the required scalar monomial and
 the opposite proper-power endpoint. Thus canonical tail shape and ladder
 identities alone cannot force composition. Replay:
 `check_pre_scalar_tail_defect_countercontrol.py`.
+
+The global source audit now kills the sparse `q=2p-1,beta=2` local model as
+an actual source-compatible polynomial branch: its nonzero scalar bracket
+would force `c(z)^3` to be affine, while source invariance makes `c` odd and
+polynomial. This closes only that coefficient-field control; it does not
+provide the arbitrary-`p,q` endpoint-coupled producer. Replay:
+`check_arbitrary_pq_beta2_global_source_obstruction.py`.
 
 ## Primitive 2:3 square core
 
@@ -886,14 +907,16 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 1. **arbitrary-p,q digit producer:** prove tail-to-digit-defect
    divisibility/degree loss using the endpoint/source/descent coupling, not the
    canonical pre-scalar equations alone, without specializing to the externally
-   closed `(72,108)` degree pair. The `q=2p-1`, `beta=2` family is the hostile
-   countercontrol above.
+   closed `(72,108)` degree pair. The `q=2p-1`, `beta=2` family remains the
+   coefficient-field hostile countercontrol, although its sparse model is
+   killed by the global source audit above.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect
    to disappear or force degree descent. The pure-monomial control shows that
    intermediate bracket rows must be handled explicitly, including zero-
-   resultant components;
+   resultant components; the new one-step lemma gives the first exact
+   valuation/degree test and leaves the resonant higher-row strata.
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;

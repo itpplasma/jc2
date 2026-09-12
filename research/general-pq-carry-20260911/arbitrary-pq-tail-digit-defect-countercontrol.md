@@ -110,3 +110,34 @@ to both proper-power endpoints, the global source-root action, and explicit
 original-plane polynomial descent. Those hypotheses may still force a defect
 to vanish; this countercontrol does not address them and makes no claim about
 the unrestricted JC2 target.
+
+## 5. Global source audit of this sparse model
+
+The local choice (10) is deliberately weaker than the actual global
+source-compatible polynomial problem. For `beta=2`, coprimality forces
+`alpha=1`, so the source-root action is
+
+    (z,t) -> (-z,-t).
+
+Invariance of (1) then requires
+
+    c(-z)=-c(z).                                      (13)
+
+If the displayed bracket is required to be one global nonzero scalar
+`kappa`, (9) integrates to
+
+    binomial(lambda,3)c(z)^3
+      =kappa*z/(2p)+c_0.                               (14)
+
+Here `binomial(lambda,3)!=0` for every `p>=2`. The left side is an odd
+polynomial by (13), so (14) first forces `c_0=0`; it then asks a polynomial
+cube to equal a nonzero affine linear polynomial, which is impossible by
+degree. Therefore this sparse family has no global source-compatible
+polynomial realization with a nonzero constant bracket.
+
+This audit does not promote the local model to a Keller pair or close the
+arbitrary-`p,q` producer. It records exactly how the actual source-root and
+global polynomial hypotheses kill this particular coefficient-field
+countercontrol; the endpoint coupling and general digit-defect producer
+remain open. Exact replay:
+`check_arbitrary_pq_beta2_global_source_obstruction.py`.
