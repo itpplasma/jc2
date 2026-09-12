@@ -8,7 +8,7 @@
   "established": [
     "the full approximate-root remainder is a finite D-adic state and the canonical forced tail has R_1=...=R_(p-1)=0, R_p=sigma*t+rho with later blocks retained",
     "proper-power endpoints compress to gcd-root digits and explicit two-ended digit defects",
-    "primitive 2:3 lambda=0 obeys N^2=H*Q+R and [N,Q]-2[H,R]=(8/3)J",
+    "primitive lambda!=0 is closed as a separate branch by constant target translation; retained columns are not reopened",
     "every scalar-R branch including R=0 is closed by integral plane descent, strict degree descent and the lift PDE",
     "the entire primitive lambda=0 first-intermediate band g/2<s<2g/3 is empty by an AUTHOR PROOF",
     "higher bands have R=P(t^beta)+R_var with deg R_var<=3s-2g",
@@ -55,10 +55,14 @@
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
   ],
   "first_gap": {
-    "statement": "With beta5 a=3,6,9,18 closed, close the a=12 shared D,T roots after the off-defect theorem; constrain the a=15 fresh h5 carrier by factorization transport or later normal support. The universal scalar convolution is available; do not resume unbounded row recursion.",
+    "statement": "Global frontier: prove arbitrary-p,q tail-to-digit-defect divisibility or degree loss; turn the saturated balance/factor-lattice/spectral-Kummer package into a genuine two-ended family theorem; close nonprimitive c_*>1 modes; extend higher-band descent without the falsified row recursion; and stress-test against the public (75,125) carrier. Fixed beta5/beta7 packets are regression discriminators, not terminal dependencies.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
+      "AGENTS.md",
+      "research/general-pq-carry-20260911/full-d-adic-block-calculus.md",
+      "research/general-pq-carry-20260911/canonical-d-adic-tail-normal-form.md",
+      "research/general-pq-carry-20260911/two-ended-digit-defects.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-universal-endpoint-order-trichotomy.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-balance-cube-defect.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-balanced-leading-saturation.md",
@@ -87,7 +91,10 @@
       "research/general-pq-carry-20260911/universal-balance-scalar-convolution-integral.md",
       "research/general-pq-carry-20260911/universal-scalar-defect-escape.md",
       "research/general-pq-carry-20260911/nonprimitive-beta5-e2-first-tail-coupling.md",
-      "research/general-pq-carry-20260911/cas/README.md"
+      "research/general-pq-carry-20260911/cas/README.md",
+      "research/counterexample-target-20260910/TARGET.md",
+      "research/general-pq-carry-20260911/LITERATURE.md",
+      "research/general-pq-carry-20260911/PROVENANCE.md"
     ]
   },
   "falsifier": "An exact higher-jet/opposite-end lift of the forced saturated UFD factor family through both proper-power endpoints, or an exact identity proving every such lift impossible; for the distinct route, a nonprimitive perfect-power endpoint surviving all retained columns.",
@@ -117,12 +124,11 @@
   "frontier_selection": {
     "cheap_discriminator": "beta5-s14-higher-band",
     "terminal_leverage": [
-      "constrain beta5 a=15 fresh h5 by factorization transport or later normal support; leading support is exhausted",
-      "close the beta5 a=12 shared D,T roots after the off-defect theorem",
-      "couple the forced UFD/twisted-cubic factor lattice to the global spectral Kummer class and both endpoint cones",
-      "apply the universal endpoint trichotomy before any beta7 s>=15 coefficient expansion",
-      "couple the 3e-3 retained nonprimitive G=J^e columns to the canonical negative tail; beta5 e=2 starts with indices 10,6,2",
       "prove arbitrary-p,q tail-to-digit-defect divisibility or degree loss",
+      "turn the saturated-balance/factor-lattice/spectral-Kummer package into a genuine two-ended family theorem",
+      "close nonprimitive positive-mode lattices when c_*>1",
+      "extend higher-band plane/integral descent without reviving the falsified row recursion",
+      "stress-test family theorems against the public (75,125) deeper-contact geometry",
       "retain the independent normalization/boundary global-producer route"
     ],
     "selection_rule": "Prefer universal family deletion. Use a finite case only when it discriminates or exposes the missing universal mechanism."
@@ -143,7 +149,7 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "c8a51730ca0bc489b0ad1e852f5a429e7021c625"},
+    {"path": "PLAN.md", "last_commit": "77f16ccb8eb9f62e7a5aae2bfd6c2d48235dfa3a"},
     {"path": "docs/proof-graph.yaml", "last_commit": "c8a51730ca0bc489b0ad1e852f5a429e7021c625"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
