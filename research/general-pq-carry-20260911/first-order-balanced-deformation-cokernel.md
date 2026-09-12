@@ -45,7 +45,29 @@ normalized bracket row is
 Primes are derivatives in the base coefficient variable. Equation (4) is the
 full first-order bracket condition; square compatibility alone is insufficient.
 
-## 2. Leading-pair tangent directions
+## 2. Complete square-row syzygy coordinates
+
+After substituting (1), cancelling the nonzero factor `D T`, and using
+`gcd(T,S)=1`, equation (3) becomes
+
+    (gamma^2/3)T S u=gamma S^2 a+T^2 v.                  (5)
+
+Its complete polynomial solution is
+
+    a=T A,
+    u=(3/gamma)S A+T L,
+    v=(gamma^2/3)S L,                                    (6)
+
+for arbitrary `A,L` in `C[w]`; `b` is free at this order. To see this, reduce
+(5) modulo `T` first to get `T|a`, then reduce the divided equation modulo `T`
+to get `u-(3/gamma)SA` divisible by `T`. Substitution gives the formula for
+`v`. No division by `D`, `T`, or `S` occurs in the polynomial argument.
+
+Thus the bracket equation (4), after (6), is the only first-order condition
+left on the two square-row syzygy parameters `A,L` and the free remainder
+correction `b`.
+
+## 3. Leading-pair tangent directions
 
 The infinitesimal changes induced by
 
@@ -59,21 +81,21 @@ are
     b_tan=S^3 d+3DS^2 s,
 
     u_tan=(gamma^2/6)(T^2S d+2DTS t+DT^2s),
-    v_tan=gamma(TS^2d+DS^2t+2DTSs).                     (5)
+    v_tan=gamma(TS^2d+DS^2t+2DTSs).                     (7)
 
 Using `gamma^3=36`, these tangent corrections satisfy the square row (3).
 They are the removable leading-pair directions, not an assertion that every
 solution of (3)-(4) is tangent.
 
-## 3. Exact cokernel criterion
+## 4. Exact cokernel criterion
 
 There exist `d,t,s` with `(a,b)=(a_tan,b_tan)` if and only if
 
     **T^2 divides a,**
     **S^2 divides b,**
-    **D divides S*(a/T^2)-T*(b/S^2).**                    (6)
+    **D divides S*(a/T^2)-T*(b/S^2).**                    (8)
 
-Indeed, after writing `A=a/T^2` and `B=b/S^2`, equations (5) become
+Indeed, after writing `A=a/T^2` and `B=b/S^2`, equations (7) become
 
     A=T d+3D t,
     B=S d+3D s.
@@ -90,17 +112,17 @@ nonconstant `D=z`, `T=z+2`, `S=z+1`, and choose
     u=(3/gamma)T S,
     b=0.
 
-Then (3) holds exactly, while (6) fails because `D` does not divide `S`.
+Then (3) holds exactly, while (8) fails because `D` does not divide `S`.
 Thus the square row does not automatically remove leading-pair directions.
 
 The full first row does not remove them either on the resonant stratum. Take
 `7h=4delta`, for example `h=4, delta=7`, and set
 
     a=u=v=0,
-    b=1.                                                  (7)
+    b=1.                                                 (10)
 
 Equation (3) vanishes. In (4) the only possible term is
-`2(7h-4delta)G'b`, so the bracket row vanishes as well. But (6) fails because
+`2(7h-4delta)G'b`, so the bracket row vanishes as well. But (8) fails because
 `S^2` does not divide `1` when `S` is nonconstant. This is a first-row
 survivor, not a full Laurent lift: the higher square rows, where the retained
 `r` and then `b` enter, remain to be solved.
@@ -109,7 +131,7 @@ Thus the bracket equation may further restrict the cokernel away from the
 resonance, but it does not remove the resonant obstruction. That restriction
 is precisely part of the unresolved transport problem.
 
-## 4. Next square row kills the displayed resonant survivor
+## 5. Next square row kills the displayed resonant survivor
 
 The resonant first-row survivor does not extend through the next square row
 when `T` is nonconstant and `gcd(T,S)=1`. Allow arbitrary coefficients of
@@ -120,11 +142,11 @@ coefficients of those three series are zero, the coefficient of `x^(2h)` in
 
 is
 
-    2n N_2-H_2q-G Q_2=r.                                 (8)
+    2n N_2-H_2q-G Q_2=r.                                (11)
 
 Substitute (1), cancel the nonzero common factor `D`, and obtain
 
-    (gamma^2/3)T^2S N_2-gamma T S^2 H_2-T^3 Q_2=S^3.      (9)
+    (gamma^2/3)T^2S N_2-gamma T S^2 H_2-T^3 Q_2=S^3.     (12)
 
 The left side is divisible by `T`, whereas the right side is not because
 `gcd(T,S)=1`. Hence the displayed `a=u=v=0,b=1` first-row survivor is killed
@@ -132,7 +154,7 @@ at order `x^(2h)` for every nonconstant `T` in this coprime saturated stratum.
 This is still only a local higher-row obstruction; it does not control other
 first-order classes or simultaneous corrections.
 
-## 5. Scope
+## 6. Scope
 
 This is a first-order obstruction and consumer. It does not construct a full
 Laurent branch, solve resonant higher rows, handle simultaneous higher

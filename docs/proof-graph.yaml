@@ -159,7 +159,7 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/first-order-balanced-deformation-cokernel.md, research/general-pq-carry-20260911/check_first_order_balanced_deformation_cokernel.py]
     depends_on: [direct-saturated-balance-ufd-parametrization, direct-one-step-intermediate-bracket-transport]
-    result: the full first-order square and bracket rows are explicit; removal of leading-pair tangent directions is equivalent to T^2|a, S^2|b, and D|(S(a/T^2)-T(b/S^2)); the resonant 7h=4delta stratum has a first-row survivor a=u=v=0,b=1 outside the tangent image, but the next square row kills it when T is nonconstant and gcd(T,S)=1
+    result: every order-x^h square-row solution has the exact syzygy form a=T*A, u=(3/gamma)S*A+T*L, v=(gamma^2/3)S*L with free A,L,b; tangent removal is equivalent to T^2|a, S^2|b, and D|(S(a/T^2)-T(b/S^2)); the resonant 7h=4delta stratum has a first-row survivor a=u=v=0,b=1 outside the tangent image, but the next square row kills it when T is nonconstant and gcd(T,S)=1
     boundary: scoped higher-row obstruction only; other first-order classes, simultaneous leading-pair transport, and global four-identity descent remain open
   - id: direct-pre-scalar-tail-defect-countercontrol
     status: AUTHOR-PROOF-review-pending

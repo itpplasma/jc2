@@ -100,6 +100,13 @@ v_tan = scale(
 
 assert add(scale(mul(n, u_tan), scalar(2)), scale(mul(q, a_tan), -1), scale(mul(G, v_tan), -1)) == {}
 
+# Complete square-row syzygy coordinates: 3/gamma=gamma^2/12 and
+# gamma^2/3 is represented directly in C[gamma]/(gamma^3-36).
+a_syzygy = mul(T, d)
+u_syzygy = add(scale(mul(S, d), Gamma(0, 0, Fraction(1, 12))), mul(T, t))
+v_syzygy = scale(mul(S, t), Gamma(0, 0, Fraction(1, 3)))
+assert add(scale(mul(n, u_syzygy), scalar(2)), scale(mul(q, a_syzygy), -1), scale(mul(G, v_syzygy), -1)) == {}
+
 # Exact square-compatible correction used below: 3/gamma=gamma^2/12.
 a_example = power(T, 2)
 u_example = scale(mul(T, S), Gamma(0, 0, Fraction(1, 12)))
