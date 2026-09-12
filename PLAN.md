@@ -340,8 +340,12 @@ The corrected `j=2` row contains a genuine Wronskian. In the beta5,s14 slice,
 putting `U=u^3`, `A=200U-3L`, and `B=200U'+27L'` gives the exact row
 `A*h2' + B*h2 = 0`. Its polynomial solutions are classified by the
 squarefree/residue/logarithmic-derivative criterion, including the `A=0`
-zero/fixed-column stratum. This classifies one row but does not exclude its
-source-compatible solutions or supply the missing `j>=3`, second-endpoint, or
+zero/fixed-column stratum. On the actual `(alpha,beta,d,g,s)=(4,5,4,20,14)`
+slice, the established `H_z` degree bound and source characters force `h2=0`
+whenever a fixed `c5,c10,c15` column is nonzero; with all three zero, the row
+is `(u^3*h2)'=0` and the nonconstant source-character leading coefficient
+again forces `h2=0`. Thus the Wronskian is not a remaining obstruction in this
+slice. It still does not supply the missing `j>=3`, second-endpoint, or
 original-plane bridge. Commit `250cb5a` still freezes the negative control:
 **continuing the coefficient recursion does not provide a uniform higher-band
 closure and returns to the hard core.** Do not restart an unbounded

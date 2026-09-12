@@ -44,6 +44,29 @@ residue multiplicities; the root at zero has multiplicity congruent to
 `2alpha mod 5`. Any independent degree bound excluding that class removes the
 resonance.
 
+## Actual beta5,s14 consequence
+
+For the actual slice `(alpha,beta,d,g,s)=(4,5,4,20,14)`, the source action
+places `u` in character `4`, hence `U=u^3` and `L` in character `2`, while
+`h2` is in character `3`.
+
+If a fixed coefficient `c_l` is nonzero, let
+`r_* = max{l in {5,10,15}: c_l != 0}`. The established higher-band degree
+bound gives
+
+    deg_t H_z <= 3s-g-r_* = 22-r_* <= 17.
+
+But a nonconstant `h2` contributes `h2' t^18` to `H_z`. Therefore `h2'=0`,
+and its nontrivial character forces `h2=0`. This covers every nonempty fixed
+column stratum, including arbitrary combinations of `c5,c10,c15`.
+
+If `c5=c10=c15=0`, then `L=0` and (3) is `(U h2)'=0`. A nonzero leading
+coefficient `u` has character `4`, so `U=u^3` is nonconstant. In
+characteristic zero, a nonzero polynomial product with nonconstant `U` cannot
+have zero derivative. Hence `h2=0` here as well. Thus the degree bound and
+source action remove the nonzero Wronskian solutions on this beta5,s14 slice;
+they do not close the later rows or the full square/endpoint descent.
+
 If `A=0`, then `L=(200/3)U` and (3) becomes `2000U'h2=0`. A nontrivial source
 character therefore leaves the full zero/fixed-column stratum
 `u=L=0` with arbitrary `h2` of character `2alpha`.
