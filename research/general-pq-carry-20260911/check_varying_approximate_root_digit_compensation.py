@@ -56,6 +56,12 @@ def coefficient_pair(expression: sp.Expr) -> sp.Matrix:
     return sp.Matrix([poly.coeff_monomial(T), poly.coeff_monomial(1)])
 
 
+def directional(expr, vector, variables):
+    """Apply a constant directional derivative before specializing the state."""
+    return sum(vector[i] * sp.diff(expr, variables[i])
+               for i in range(len(variables)))
+
+
 def main() -> None:
     raw = compile_raw_blocks(-Q, 5)
     canonical, polynomial_part = canonicalize(raw, 5)
@@ -109,12 +115,72 @@ def main() -> None:
     independent_db = sp.series(delta_series,z,0,1).removeO().subs(z,1/T)
     assert sp.expand(independent_b-b0) == 0
     assert sp.expand(independent_db-db) == 0
+
+    # A source-compatible beta=2, alpha=1 Laurent coefficient u_2(sigma)
+    # can only have sigma-exponents -2, 0, and 2.  Compute the corresponding
+    # annihilator directly from the depressed carrier equations, to third
+    # order, rather than importing a precomputed derivative value.
+    carrier_equations = [rows[i] for i in range(5)]
+    carrier_jacobian = depressed_jacobian
+    first_state = carrier_jacobian.LUsolve(sp.Matrix([0, 0, 0, 0, 1]))
+    second_source = sp.Matrix([
+        directional(directional(eq, first_state, depressed_variables),
+                    first_state, depressed_variables).subs(witness)
+        for eq in carrier_equations
+    ])
+    second_state = carrier_jacobian.LUsolve(-second_source / 2)
+    third_source = sp.Matrix([
+        (
+            directional(directional(eq, first_state, depressed_variables),
+                        second_state, depressed_variables)
+            + directional(
+                directional(directional(eq, first_state, depressed_variables),
+                            first_state, depressed_variables),
+                first_state, depressed_variables
+            ) / 6
+        ).subs(witness)
+        for eq in carrier_equations
+    ])
+    third_state = carrier_jacobian.LUsolve(-third_source)
+    u2 = sp.Poly(A.subs(D1, 0), T).coeff_monomial(T**4)
+    h = sp.symbols("h")
+    u2_series = (
+        u2.subs(witness)
+        + directional(u2, first_state, depressed_variables).subs(witness) * h
+        + directional(directional(u2, first_state, depressed_variables),
+                      first_state, depressed_variables).subs(witness) * h**2 / 2
+        + directional(u2, second_state, depressed_variables).subs(witness) * h**2
+        + (
+            (
+                directional(u2, third_state, depressed_variables)
+                + directional(
+                    directional(u2, first_state, depressed_variables),
+                    second_state, depressed_variables
+                )
+                + directional(
+                    directional(directional(u2, first_state, depressed_variables),
+                                first_state, depressed_variables),
+                    first_state, depressed_variables
+                ) / 6
+            ).subs(witness) * h**3
+        )
+    )
+    sigma0 = -sp.Rational(5, 81)
+    euler = lambda expression: sp.expand((sigma0 + h) * sp.diff(expression, h))
+    support_annihilator = sp.expand(
+        (euler(euler(euler(u2_series))) - 4 * euler(u2_series)).subs(h, 0)
+    )
+    assert support_annihilator == sp.Rational(
+        122237656902332364182960,
+        44774997671276071986717,
+    )
     print("moving-D diagnostic: exact replay passed")
     print("zero-tail / fixed-D / moving-D ranks:", 4, 4, 2)
     print("depressed augmented determinant:", depressed_jacobian.det())
     print("scalar change along h2:", list(scalar_change))
     print("complete first bracket:", bracket)
     print("independent Laurent projection: base and tangent agree")
+    print("finite-support annihilator:", support_annihilator)
 
 
 if __name__ == "__main__":

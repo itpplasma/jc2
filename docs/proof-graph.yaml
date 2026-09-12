@@ -159,8 +159,8 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/varying-approximate-root-digit-compensation.md, research/general-pq-carry-20260911/check_varying_approximate_root_digit_compensation.py]
     depends_on: [direct-full-d-adic-state, direct-arbitrary-pq-tail-digit-defect-countercontrol]
-    result: corrected exact p=3,q=5,beta=2 moving-D diagnostic records depressed augmented determinant 28154/1594323, an admissible mixed tangent preserving R_1=R_2=0 with delta sigma=14077/85068 and delta rho=0, and complete-tail transport gives an all-order formal bracket-one lift
-    boundary: formal coefficient-chart family only; the formerly reported h1 changes the forbidden depressed D coefficient, while h2 is scalar-compatible, and source-root/endpoints/original-plane polynomial descent remain the first missing constraints preventing globalization
+    result: corrected exact p=3,q=5,beta=2 moving-D diagnostic records depressed augmented determinant 28154/1594323, an admissible mixed tangent preserving R_1=R_2=0 with delta sigma=14077/85068 and delta rho=0, complete-tail transport gives an all-order formal bracket-one lift, and the finite-support annihilator evaluates to 122237656902332364182960/44774997671276071986717 != 0 on that component
+    boundary: formal coefficient-chart family only; the formerly reported h1 changes the forbidden depressed D coefficient, h2 is scalar-compatible but fails the beta2 finite-support identity, and uniform source-root/endpoints/original-plane polynomial descent remain the first missing constraints
   - id: direct-beta2-weighted-endpoint-carrier-discriminator
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/beta2-weighted-endpoint-carrier-discriminator.md, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier.py, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier_certificate.py]

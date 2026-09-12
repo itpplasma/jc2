@@ -177,6 +177,15 @@ step is specifically to use endpoint/source/original-plane descent to prevent
 these `D`-compensated formal branches from globalizing. Replay:
 `check_varying_approximate_root_digit_compensation.py`.
 
+The same checker now applies the first finite-support annihilator to that
+formal component. For `alpha=1,beta=2`, the signed-strip constraint on the
+`t^4` coefficient is `E(E-2)(E+2)u_2=0`, but exact third-order implicit
+differentiation at the witness gives
+`122237656902332364182960/44774997671276071986717 != 0`. Thus this smooth
+carrier component cannot globalize with the required Laurent support. It is a
+component-specific discriminator only; the uniform support/descent theorem
+over all Magnus strata and both endpoints remains open.
+
 A fully weighted endpoint replay now gives a useful mode-specific
 discriminator. At the primitive cube endpoint for `p=3,q=5,beta=2`, with
 arbitrary polynomial hatted `Dhat=w^2+delta(x)` and both degree-one digit

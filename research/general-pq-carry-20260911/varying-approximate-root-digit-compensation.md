@@ -152,5 +152,32 @@ The first unsupported implication remains:
 > the remaining scalar-compatible moving-`D` directions cannot integrate to
 > an admissible two-ended Keller branch.
 
+## 6. Finite-support obstruction for this carrier component
+
+The source-root chart imposes more than local bracket compatibility. For
+`alpha=1,beta=2`, `sigma=eta*z`, and the coefficient `u_2` of `t^4`, the
+signed-strip bound permits only the `sigma`-exponents `-2,0,2`. Therefore
+
+    E*(E-2)*(E+2) u_2 = 0,
+    E = sigma*d/dsigma.
+
+On the depressed five-variable carrier system
+`(R_1[t],R_1[1],R_2[t],R_2[1],R_3[t])=(0,0,0,0,sigma)`, the exact Jacobian at
+the witness is invertible. Implicit differentiation through third order gives
+
+    E*(E-2)*(E+2) u_2
+      = 122237656902332364182960 /
+        44774997671276071986717,
+
+which is nonzero. Hence the entire smooth carrier component through this
+witness violates the finite Laurent-support identity. Its all-order formal
+bracket-one lift is real, but it cannot be the source-compatible coefficient
+component of an original Keller map.
+
+This is a component-specific obstruction only. It does not cover other
+Magnus zero strata, arbitrary hatted endpoint jets, the opposite endpoint, or
+marked descent back to the original polynomial plane. The reusable exact
+replay is `check_varying_approximate_root_digit_compensation.py`.
+
 Replay:
 `check_varying_approximate_root_digit_compensation.py`.
