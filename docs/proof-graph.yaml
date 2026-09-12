@@ -510,6 +510,12 @@ nodes:
     depends_on: [direct-universal-balance-scalar-integral, direct-saturated-balance-ufd-parametrization]
     result: for every balance k=5delta-3rho, the exact Sigma=N^2-HQ correction identity gives 3H*B=L_H(NQ-6HR)+K and its first x^rho coefficient on the saturated factor form; at k=rho, G-divisibility of the transport term yields the conditional T^2 factor criterion
     boundary: fraction-field identity and conditional degree criterion only; universal G-divisibility, two-ended overlap, and global polynomial descent remain open
+  - id: direct-universal-balance-sigma-valuation
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/universal-balance-sigma-transport.md, research/general-pq-carry-20260911/check_universal_balance_sigma_valuation.py]
+    depends_on: [direct-universal-balance-sigma-transport]
+    result: at every nonresonant prime of T, G-divisibility of the first Sigma correction forces ord_pi(D)>=ord_pi(T)+1; at scalar coincidence this is exactly G|K iff T|D, while a source-compatible non-scalar resonant family shows the equivalence cannot be generalized naively
+    boundary: conditional on G-divisibility of the transport term and the saturated factor form; it does not prove that hypothesis or global plane descent
   - id: direct-beta5-a15-scalar-jet
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a15-scalar-jet.md, research/general-pq-carry-20260911/check_beta5_a15_scalar_jet.py]

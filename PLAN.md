@@ -1085,7 +1085,12 @@ digit-discriminant components.
    to disappear or force degree descent. The pure-monomial control shows that
    intermediate bracket rows must be handled explicitly, including zero-
    resultant components, while the long common-factor control through row 60
-   rules out treating row-only transport as the complete producer;
+   rules out treating row-only transport as the complete producer. The Sigma
+   correction now has a conditional repeated-factor valuation: away from
+   resonant T-primes, `T*rad(T)` must divide `D` if `G|K`; at scalar
+   coincidence this sharpens to `G|K iff T|D`, while non-scalar resonances
+   defeat that extension; replay:
+   `check_universal_balance_sigma_valuation.py`;
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;
