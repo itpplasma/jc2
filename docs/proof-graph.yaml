@@ -155,6 +155,12 @@ nodes:
     depends_on: [direct-endpoint-pre-scalar-pullback]
     result: the endpoint map G -> (G^a,G^b) has injective lower-root differential, but the first tail equation Phi=aV-bG^(b-a)U has a larger kernel; the exact beta=2,d=2,a=2,b=3 control H=w^2,g=-4w+3,U=(w-1)^3,V=(3/2)GU has Phi=0, nonzero normal digit defects (w-3,3w-1), marked descent, and polynomial fractional top derivative
     boundary: the two-end extension retains nonconstant nonmonomial symbols (t^4+1)^2 and (t^4+1)^3 with lower-weight tail, but full source/descent identification beyond associated-graded endpoint data and global arbitrary-p,q degree loss remain open
+  - id: direct-endpoint-normal-original-plane-obstruction
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/endpoint-normal-original-plane-obstruction.md, research/general-pq-carry-20260911/check_endpoint_normal_original_plane_obstruction.py]
+    depends_on: [direct-endpoint-transverse-normal-discriminator]
+    result: the natural marked-chart descent of the nonmonomial endpoint control gives P=T^2+Y^3, Q=T^3+(3/2)(T-1)Y^3 with exact Jacobian -9Y^5(XY+2)(2T+Y^3); the critical line Y=0 and the nonzero x^2 hatted row exclude every polynomial Keller mate and any correction beginning at x^3
+    boundary: this kills one natural completion only; other completions with the same first endpoint jet, full source coupling and unrestricted JC2 remain open
   - id: direct-delayed-fractional-tail-power-criterion
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/endpoint-gcd-root-compression.md
@@ -203,6 +209,12 @@ nodes:
     depends_on: [direct-saturated-balance-ufd-parametrization, direct-one-step-intermediate-bracket-transport]
     result: every order-x^h square-row solution has the exact syzygy form a=T*A, u=(3/gamma)S*A+T*L, v=(gamma^2/3)S*L with free A,L,b; tangent removal is equivalent to T^2|a, S^2|b, and D|(S(a/T^2)-T(b/S^2)); the next square row imposes D*T | D*S^3-(gamma/4)S^2A^2+(gamma^2/6)T*S*A*L-T^2L^2; a retained common-factor family D=T^2*S*E^2, A=(gamma/2)T*S*E, L=S^2*E/2, b=0 has exact square identity and Xi=0 first bracket row outside the tangent image; for fixed R=r and no higher corrections, its z^2 bracket row has the complete valuation classification 3delta=5h with S,E constant or 5h/3<delta<2h with S constant and T,E shared powers, and every such exact normalized row has zero bracket/scalar and collapses after weight undoing; a nonzero w-scalar in this exact z^2 row occurs only for constant S,E and linear T off resonance, but scalar-order matching forces (h,delta)=(5m,8m) while deg(G)=5 and delta<deg(G) fails; the resonant 7h=4delta stratum has a first-row survivor a=u=v=0,b=1 outside the tangent image, but the next square row kills it when T is nonconstant and gcd(T,S)=1; a distinct constant-D family H=T^3+(gamma/3)T*x^h, N=(gamma^2/6)T^2+x^h, Q=gamma*T, R=1 at 3h=2delta satisfies all normalized square/bracket rows but has zero scalar and is degenerate
     boundary: first/second-square-row obstructions plus exact zero-scalar resonant controls only; the general common-factor family, simultaneous transport, and global four-identity descent remain open
+  - id: direct-balanced-square-congruence-survivor
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/balanced-square-congruence-survivor.md, research/general-pq-carry-20260911/check_balanced_square_congruence_survivor.py]
+    depends_on: [direct-first-order-balanced-deformation-cokernel]
+    result: under pairwise-coprime squarefree D,T,S and deg(T)>max(deg(DS),2deg(A)), the next-square divisibility D*T|D*S^3-M^2 is impossible; without that degree bound an infinite squarefree/coprime non-tangent survivor has D=1,T=w,S=w^2+c^2,A=1,L=0 and an explicit next-square lift on 2delta=3h
+    boundary: first bracket plus next-square data do not force tangent removal; higher rows, scalar coupling, both-end transport and original-plane descent remain open
   - id: direct-pre-scalar-tail-defect-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/pre-scalar-tail-defect-countercontrol.md, research/general-pq-carry-20260911/check_pre_scalar_tail_defect_countercontrol.py]

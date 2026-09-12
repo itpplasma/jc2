@@ -1016,6 +1016,12 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     Thus even nonmonomial endpoint symbols do not imply tangency; information
     beyond associated-graded endpoint data remains required. Replay:
     `check_endpoint_transverse_normal_discriminator.py`.
+    The natural marked-chart descent of that control is now excluded: it gives
+    `P=T^2+Y^3`, `Q=T^3+(3/2)(T-1)Y^3` with Jacobian
+    `-9Y^5(XY+2)(2T+Y^3)` and a collapsed critical line; its hatted `x^2` row
+    is nonzero, so corrections from `x^3` cannot repair it. Other completions
+    with the same first endpoint jet remain open. Replay:
+    `check_endpoint_normal_original_plane_obstruction.py`.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect
@@ -1064,6 +1070,13 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    for the zero stratum, not a Keller branch. Replay:
    `check_second_bracket_resonance_control.py`. Other first-order classes and
    simultaneous corrections remain.
+   A squarefree/coprime degree exclusion is now exact: if `D,T,S` are
+   pairwise coprime and squarefree, `DS` is nonconstant, and
+   `deg(T)>max(deg(DS),2deg(A))`, then `D*T|D*S^3-M^2` is impossible.
+   Without that degree bound an infinite non-tangent survivor remains:
+   `D=1,T=w,S=w^2+c^2,A=1,L=0`, with explicit `b` and next-square lift on
+   `2delta=3h`; it is outside `D=T^2*S*E^2` and has no scalar completion yet.
+   Replay: `check_balanced_square_congruence_survivor.py`.
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;
