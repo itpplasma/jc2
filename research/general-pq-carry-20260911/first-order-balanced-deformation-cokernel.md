@@ -109,7 +109,30 @@ Thus the bracket equation may further restrict the cokernel away from the
 resonance, but it does not remove the resonant obstruction. That restriction
 is precisely part of the unresolved transport problem.
 
-## 4. Scope
+## 4. Next square row kills the displayed resonant survivor
+
+The resonant first-row survivor does not extend through the next square row
+when `T` is nonconstant and `gcd(T,S)=1`. Allow arbitrary coefficients of
+`H,N,Q` at order `x^(2h)` and call them `H_2,N_2,Q_2`. Since the order-`x^h`
+coefficients of those three series are zero, the coefficient of `x^(2h)` in
+
+    N^2-HQ=x^(2h)R
+
+is
+
+    2n N_2-H_2q-G Q_2=r.                                 (8)
+
+Substitute (1), cancel the nonzero common factor `D`, and obtain
+
+    (gamma^2/3)T^2S N_2-gamma T S^2 H_2-T^3 Q_2=S^3.      (9)
+
+The left side is divisible by `T`, whereas the right side is not because
+`gcd(T,S)=1`. Hence the displayed `a=u=v=0,b=1` first-row survivor is killed
+at order `x^(2h)` for every nonconstant `T` in this coprime saturated stratum.
+This is still only a local higher-row obstruction; it does not control other
+first-order classes or simultaneous corrections.
+
+## 5. Scope
 
 This is a first-order obstruction and consumer. It does not construct a full
 Laurent branch, solve resonant higher rows, handle simultaneous higher

@@ -159,4 +159,9 @@ delta = 7
 assert 7 * h - 4 * delta == 0
 assert not univariate_divides(univariate_mul(S_z, S_z), [Fraction(1)])
 
+# At the next square row, after cancelling D, every left-hand term has a
+# factor T, while the right-hand side is S^3.  Coprime nonconstant T,S make
+# this exact extension impossible.
+assert not univariate_divides(T_z, univariate_mul(S_z, univariate_mul(S_z, S_z)))
+
 print("first-order balanced deformation cokernel: exact replay passed")
