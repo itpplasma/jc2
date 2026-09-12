@@ -1197,6 +1197,9 @@ finite row cancellation remains nonterminal.
    row-recursion route. A stronger source-compatible/Rees-success one-step
    family still has a nonzero earlier bracket row; replay:
    `check_higher_band_source_rees_countercontrol.py`;
+   the exact all-row square-lift control now adds a delayed Euler-kernel jet
+   despite successful marked Rees descent and source covariance; replay:
+   `check_delayed_fresh_jet_rees_countercontrol.py`.
 5. **external stress test beyond 72/108:** whenever a proposed family theorem
    is concrete enough, test its hypotheses/conclusion against the published
    standard-pair machinery and the public `(75,125)` carrier/deeper-contact
