@@ -87,6 +87,15 @@ The missing producer must still couple arbitrary digit states to both
 proper-power endpoints, source-root action and original-plane descent. Replay:
 `check_arbitrary_pq_tail_digit_defect_countercontrol.py`.
 
+The one-active-digit producer mechanism is now classified for the full range
+`p<q<2p` under a single retained Magnus column and `D=t^beta`. Monotonicity of
+the canonical indices forces the unique pattern
+`h=0, beta=2, a=1, q=2p-1`; its carrier is cubic in `c(z)` and is excluded by
+`3*ord_0(c)=1`. Thus this rank-one mechanism is removed, but multiple active
+digits, moving `D`, coincident-index cancellation and the digit-discriminant
+branch remain the first unresolved producer cases. Replay:
+`check_one_active_digit_producer.py`.
+
 ## Universal D-adic framework
 
 For the monic approximate p-th root D,

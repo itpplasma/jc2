@@ -149,6 +149,12 @@ nodes:
     depends_on: [direct-full-d-adic-state, direct-two-ended-digit-defects]
     result: for every p>=2 on the coprime line q=2p-1 with beta=2, A=(t^2)^p+c(z)t has R_1=...=R_(p-1)=0, nonzero R_p and later retained tails, while its polynomial part has a nonzero scalar bracket locally; the required global beta2 source chart rejects this one-digit family by z-valuation
     boundary: exact local coefficient-field countercontrol plus its global rejection, not a Keller pair; endpoint/source-root/original-plane descent coupling for arbitrary digit states remains the first unresolved producer bridge
+  - id: direct-one-active-digit-producer-classification
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/one-active-digit-producer-classification.md, research/general-pq-carry-20260911/check_one_active_digit_producer.py]
+    depends_on: [direct-full-d-adic-state, direct-arbitrary-pq-tail-digit-defect-countercontrol]
+    result: for D=t^beta, one active digit t^a*D^h, p<q<2p and one retained Magnus column, the conditions R_1=...=R_(p-1)=0 and nonzero t-carrier at R_p force beta=2, h=0, a=1, q=2p-1; source-plane valuation excludes the remaining line
+    boundary: rank-one monomial classification only; multiple digits, moving D, coincident-index cancellation, other Magnus columns and digit-discriminant/endpoints remain open
   - id: direct-beta2-shifted-pre-scalar-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/beta2-shifted-pre-scalar-countercontrol.md, research/general-pq-carry-20260911/check_beta2_shifted_pre_scalar_countercontrol.py]

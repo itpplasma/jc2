@@ -213,6 +213,10 @@ Read in this order:
     finite Euler annihilator retaining all allowed Laurent modes. It is a
     universal component discriminator, not a descent theorem. Replay:
     `check_source_character_finite_support_annihilator.py`.
+64. `one-active-digit-producer-classification.md` — for one active monomial
+    digit and one retained Magnus column, the forced carrier leaves only the
+    `beta=2,q=2p-1` line, which the global source valuation excludes. Replay:
+    `check_one_active_digit_producer.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts
