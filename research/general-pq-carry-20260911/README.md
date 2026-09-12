@@ -164,8 +164,9 @@ Read in this order:
     endpoint/source/descent coupling as the missing producer input.
 55. `universal-balance-sigma-transport.md` — gives the exact fraction-field
     transport identity for `Sigma=N^2-HQ` and `Z=NQ-6HR` at every balance,
-    including its first saturated factor correction; it is a bridge, not a
-    closure or polynomial-descent theorem.
+    including its first saturated factor correction and a conditional
+    scalar-depth factor criterion; it is a bridge, not a closure or
+    polynomial-descent theorem.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

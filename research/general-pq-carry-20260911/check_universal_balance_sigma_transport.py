@@ -79,4 +79,9 @@ assert sp.simplify(
     * (sp.diff(D, w) * U - 2 * D * sp.diff(U, w))
 ) == 0
 
+E = sp.diff(D, w) * T * S - D * sp.diff(T, w) * S + 4 * D * T * sp.diff(S, w)
+assert sp.simplify(
+    sp.diff(D * S**4 / T, w) - S**3 * E / T**2
+) == 0
+
 print("universal Sigma-transport identity: exact replay passed")

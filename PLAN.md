@@ -647,6 +647,17 @@ expression (9) of that note. The identity is a reusable bridge only: it does
 not assert `K` is divisible by `G` or close the bounded defect. Replay:
 `check_universal_balance_sigma_transport.py`.
 
+At the scalar-depth coincidence `k=rho`, the bridge gives a conditional
+factor-degree criterion. If the pre-scalar transport term is `G`-divisible,
+then `G|[x^rho]K`; on the saturated factor form this implies
+`T^2 | (D'TS-DT'S+4DTS')`. If `deg(T)>=deg(D)+deg(S)`, degree comparison forces
+that polynomial to vanish, and its rational first integral makes `S` constant,
+`T` proportional to `D`, and `G` a fourth power. The primitive non-fourth-power
+branch is therefore excluded under this explicit transport hypothesis. This
+contains the beta5 `a=15` mechanism, where the tangent normal form puts the
+transport term in the kernel, but it is not yet a universal `G`-divisibility
+theorem.
+
 A stratum-preserving CAS campaign emits the complete beta5 square and bracket
 ideals through scalar depth at a marked `T`-root. SymPy constructs exact rows
 under `uv`; Singular performs modular reconnaissance. Every nonzero assumption

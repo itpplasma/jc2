@@ -111,7 +111,42 @@ which is the correction used in the separate full a=15 closure. There the
 pre-scalar tangent mode lies in the kernel of `L_H`, and the scalar row turns
 (11) into the impossible divisibility `U^3 | D'U-2DU'`.
 
-## 5. Scope and exact frontier effect
+## 5. Conditional scalar-depth factor criterion
+
+At the coincidence `k=rho`, write
+
+    K_rho=[x^rho]K,
+    L_rho=[x^rho]L_H(Z),
+    B_rho=[x^rho]B.
+
+If the pre-scalar transport contribution satisfies `G|L_rho`, then (4) gives
+
+    K_rho=3G B_rho-L_rho,
+
+so `G|K_rho`. On the saturated factor form, (10) then implies
+
+    T^2 | E,
+    E=D'TS-DT'S+4DTS',                                   (12)
+
+because `gcd(T,S)=1`. Put `d=deg(D)`, `t=deg(T)` and `s=deg(S)`. Each term
+of `E` has degree at most `d+t+s-1`. Consequently, if
+
+    t>=d+s,                                             (13)
+
+then `deg(E)<2t`, so `T^2|E` forces `E=0`. But
+
+    d/dw(D S^4/T)=S^3 E/T^2,                             (14)
+
+and therefore `D S^4/T` is constant. Coprimality of `T,S` then makes `S`
+constant and `T` proportional to `D`, giving `G=D T^3` proportional to the
+fourth power `D^4`. Thus, in a primitive non-fourth-power branch, the
+G-divisibility hypothesis is impossible whenever (13) holds.
+
+This is conditional because the pre-scalar equations do not universally imply
+`G|L_rho`; the beta5 `a=15` tangent normal form supplies the stronger kernel
+statement in that special branch.
+
+## 6. Scope and exact frontier effect
 
 The identity is uniform in `delta,rho` and keeps the zero strata and all later
 tail coefficients. It does not assert that `L_H(Z)` vanishes, that `K` is
