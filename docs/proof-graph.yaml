@@ -172,13 +172,25 @@ nodes:
     files: [research/general-pq-carry-20260911/polynomial-chart-keller-endpoint-divisibility.md, research/general-pq-carry-20260911/check_polynomial_chart_keller_endpoint_divisibility.py]
     depends_on: [direct-two-ended-endpoint-normal-plane-jet-control]
     result: under the explicit polynomial chart A=x^(ad)P(x,w/x), B=x^(bd)Q(x,w/x), endpoint values A_0=G^a,B_0=G^b and full J(P,Q)=1, weighted Keller identities force G^(a-i)|A_i and G^(b-j)|B_j below the leading powers; the hostile A_1=w^(ad-1) is excluded; for d>1 the boundary i=a face is the shared binomial (gamma*t^m+lambda_xi*x)^a,(gamma*t^m+lambda_xi*x)^b
-    boundary: chart polynomiality and common endpoint powers are not yet derived for the full arbitrary-p,q source/descent branch; centered source descent forces lambda_0=0, and nonmonomial G glues unmarked lambda_xi to one rho*xi^(d-1), but the pure-monomial G=W^d stratum and later normal defects remain open
+    boundary: chart polynomiality and common endpoint powers are not yet derived for the full arbitrary-p,q source/descent branch; centered source descent forces lambda_0=0, but the former scalar gluing claim is refuted by direct-chart-boundary-rho-countercontrol; the pure-monomial G=W^d stratum and later normal defects remain open
+  - id: direct-chart-boundary-rho-countercontrol
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/chart-boundary-rho-countercontrol.md, research/general-pq-carry-20260911/check_chart_boundary_rho_countercontrol.py]
+    depends_on: [direct-polynomial-chart-keller-endpoint-divisibility]
+    result: an exact descended composition family retains lower chart divisibilities, centered lambda_0=0, two nonconstant proper-power endpoint pairs and arbitrary nonzero boundary rho; a six-case replay also falsifies the overstated p*Delta-i upper row bound and the claimed lambda_xi=rho*xi^(d-1) gluing
+    boundary: composition-degenerate control with J(P,Q)=0, not a Keller pair; full nonzero Keller transport, carry-corrected defect production and later normal collapse remain open
+  - id: direct-carry-corrected-mode-ideal-countercontrol
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/carry-corrected-mode-ideal-countercontrol.md, research/general-pq-carry-20260911/check_carry_corrected_mode_ideal_countercontrol.py]
+    depends_on: [direct-full-d-adic-state, direct-endpoint-pre-scalar-pullback]
+    result: the exact p=8,q=12,d=4,alpha=1,beta=3 control has three nonzero H-adic carry digits while the eligible a_10 mode is polynomial, marked-descent-saturating, and has identically zero weighted bracket below scalar order at both local endpoints
+    boundary: endpoint/formal zero-scalar control, not a Keller branch; excluding d|e*r, nonlinear same-row forcing, and identifying opposite endpoint jets remain open
   - id: direct-signed-strip-keller-chart-application
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/signed-strip-keller-chart-application.md, research/general-pq-carry-20260911/check_signed_strip_keller_chart_bridge.py]
     depends_on: [direct-aligned-signed-strip-normalization, direct-full-d-adic-state, direct-keller-forces-constant-magnus-tail, direct-polynomial-chart-keller-endpoint-divisibility]
     result: in the aligned two-line sector, the signed-weight normalization supplies polynomial Ahat,Bhat in the translated source chart; the x=0 Keller row forces Ahat_0=G^a,Bhat_0=G^b, and the scalar-tail node supplies J(P,Q)=p*Delta*eta, so chart divisibility applies with d_chart=d*Delta
-    boundary: the aligned top-form/rectangle reductions remain explicit hypotheses; marked-root lambda_0 is eliminated and nonmonomial G reduces the remaining face parameters to one rho, while the pure-monomial stratum, opposite-end coupling and later normal defects remain open
+    boundary: the aligned top-form/rectangle reductions remain explicit hypotheses; marked-root lambda_0 is eliminated, but unmarked lambda_xi need not glue to one rho, while the pure-monomial stratum, opposite-end coupling and later normal defects remain open
   - id: direct-aligned-signed-strip-normalization
     status: AUTHOR-PROOF-review-pending
     files: [research/pole-local-resonance-20260910/boundary-and-ramification.md, research/signed-weight-resonance-20260910/README.md]

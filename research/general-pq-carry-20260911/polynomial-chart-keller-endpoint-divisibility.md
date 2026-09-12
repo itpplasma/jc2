@@ -106,18 +106,16 @@ signed-strip chart. Translate `W=w-kappa`, so
 
 The exact source/descent rectangle gives, for `i<=ad` and `j<=bd`,
 
-    W^max(ad-i,0) | A_i(W),   deg_W A_i <= ad-i,
-    W^max(bd-j,0) | B_j(W),   deg_W B_j <= bd-j.           (4)
+    W^max(ad-i,0) | A_i(W),   deg_W A_i <= beta*p-i,
+    W^max(bd-j,0) | B_j(W),   deg_W B_j <= beta*q-j.      (4)
 
-At the boundary rows `i=a` and `j=b`, this forces
-
-    A_a(W)=c_A W^(a(d-1)),
-    B_b(W)=c_B W^(b(d-1))                                (5)
-
-for constants `c_A,c_B`, possibly zero. Hence if `d>1`, both coefficients
-vanish at the marked endpoint root `W=0`. The shared-binomial face above has
-`A_a(0)` and `B_b(0)` proportional to `lambda_0^a` and `lambda_0^b`, with
-nonzero face normalizations, so
+The lower divisibility is exact. The upper bounds use the separate original
+`X`-degree bounds; they are not `p*Delta-i` and `q*Delta-j` in general.
+Therefore at the boundary rows `i=a` and `j=b`, the marked divisibility still
+gives vanishing at `W=0` for `d>1`, but it does **not** force `A_a` and `B_b` to be
+scalar monomials. The shared-binomial face has `A_a(0)` and `B_b(0)`
+proportional to `lambda_0^a` and `lambda_0^b`, with nonzero face
+normalizations, so
 
     lambda_0=0.                                          (6)
 
@@ -126,23 +124,26 @@ It does not eliminate `lambda_xi` at unmarked roots, nor does it control later
 normal defects or the four inverse identities. Replay: the marked-root block
 in `check_polynomial_chart_keller_endpoint_divisibility.py`.
 
-## Gluing the unmarked boundary parameters
+## Withdrawn gluing claim and exact countercontrol
 
-Assume the same centered source/descent hypotheses, `d>1`, and that `G` has a
-nonzero root. The face normalization at a root `xi` can be chosen so that its
-common local base is `g_xi*t^m+lambda_xi*x`, where `g_xi` is the leading
-coefficient of `G` at `xi`. Therefore
+The former claim that (4) forced scalar monomials and hence
+`lambda_xi=rho*xi^(d-1)` at every nonzero root is withdrawn. The upper degree
+bound was too strong. The exact descended family in
+`chart-boundary-rho-countercontrol.md` has
 
-    lambda_xi^a=A_a(xi)=c_A*xi^(a(d-1)),
-    lambda_xi^b=B_b(xi)=c_B*xi^(b(d-1)).                  (7)
+```text
+alpha=1, beta=2, Delta=1, d=2,
+R=X^2Y^4-Y^2+rho*X*Y^2,  P=R^2,  Q=R^3.
+```
 
-The face relation gives `c_A^b=c_B^a`. Since `gcd(a,b)=1`, there is a unique
-`rho` with `rho^a=c_A` and `rho^b=c_B`; the two equations in (7) then force
+Its zero chart root is `H=W^4-W^2+rho*x*W^2`, so `A_2=rho^2 W^4` has
+degree four while `p*Delta-2=2`. At the simple roots `xi=1,-1` of
+`W^4-W^2`, the local face parameters are both `rho*xi^2=rho`; they cannot
+be represented by one scalar times `xi^(d-1)=xi` when `rho!=0`. Its infinity
+endpoint is still the nonconstant proper power `v^4`. The pair is
+compositional (`[P,Q]=0`), so this is a hostile control, not a Keller
+counterexample.
 
-    lambda_xi=rho*xi^(d-1)                                (8)
-
-at every root, including the marked root by the preceding refinement. Thus
-the unmarked parameters are one global scalar, not independent rootwise data.
-The exceptional single-root stratum `G=W^d` has no nonzero root and is not
-covered by this gluing statement. The scalar `rho` itself is not forced to
-vanish; later normal defects and the four inverse identities remain open.
+Thus centered descent still gives `lambda_0=0`, but unmarked root parameters
+and opposite-end comparison remain open. Replay:
+`check_chart_boundary_rho_countercontrol.py`.

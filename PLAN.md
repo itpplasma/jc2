@@ -1067,6 +1067,19 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     Jacobian. Thus these local/global descent data still do not force the mode
     to vanish; the nonzero scalar Jacobian and endpoint coupling remain live.
     Replay: `check_nonprimitive_original_plane_composition_control.py`.
+    A sharper carry-corrected endpoint-image obstruction now isolates the
+    non-coprime polynomial-mode stratum. For
+    `(alpha,beta,Delta,p,q,d)=(1,3,2,8,12,4)`, take
+    `J=w^4(w-1)(w-2)`, `G=J^2`, and activate `a_10`. The three lower
+    `H`-adic carry digits of `G` are all nonzero, but
+    `G^(10/4)=J^5` is polynomial and the exact hatted bracket of
+    `Ahat=G^2`, `Bhat=G^3+a_10*x^4*J^5` vanishes through every order below
+    scalar order; marked descent is saturated. The same mode can be placed at
+    both ends with one global coefficient, so the finite endpoint image gives
+    no affine relation on the digits. Replay:
+    `check_carry_corrected_mode_ideal_countercontrol.py`. The producer must
+    exclude `d|e*r`, control nonlinear same-row forcing, or identify the two
+    endpoint jets through original-plane descent.
     A distinct quotient-Hankel producer is also falsified: for
     `rem_D(LJ+F)=mu*W`, solvability is exactly `gcd(D,L)|(mu*W-F)`; when
     `gcd(D,L)=1`, maximal-degree `W` is unrestricted. The exact nonprimitive
@@ -1116,8 +1129,13 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     `check_keller_forces_constant_magnus_tail.py` and
     `check_signed_strip_keller_chart_bridge.py`. Centered source descent
     further forces the boundary face parameter `lambda_0` to vanish at the
-    marked root; when `G` has a nonzero root, the face equations glue every
-    `lambda_xi` to one scalar `rho*xi^(d-1)`. Later normal defects remain open.
+    marked root. The former claim that the source rectangle then glues every
+    unmarked `lambda_xi` to one scalar `rho*xi^(d-1)` is withdrawn: the upper
+    coefficient bound was overstated. The exact descended composition control
+    in `chart-boundary-rho-countercontrol.md` has nonzero `rho`, two
+    nonconstant proper-power endpoints, and opposite-end data that does not
+    force `rho=0`; its row `A_2=rho^2 W^4` also exceeds the false
+    `p*Delta-2` degree bound. Later normal defects remain open.
     A signed-strip hostile family retains endpoint powers, chart divisibility
     and the raw scalar row but has a nonzero post-scalar residue when its
     parameter `lambda` is nonzero, so a finite constant ladder is not by itself
@@ -1135,10 +1153,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     and strip theorem gives the polynomial signed-strip chart for arbitrary
     `p,q`, and the Keller x=0 row gives the common endpoint powers. Thus the
     remaining family-level work is opposite-end coupling and later
-    normal-defect collapse. Centered descent forces `lambda_0=0`, and when `G`
-    has a nonzero root the boundary-face equations glue every `lambda_xi` to
-    one scalar `rho*xi^(d-1)`; the exceptional pure-monomial `G=W^d` stratum
-    remains separate. The scalar `rho` is not forced to vanish.
+    normal-defect collapse. Centered descent forces `lambda_0=0`, but the
+    unmarked `lambda_xi` are not globally glued by the stated rectangle: the
+    exact `rho` countercontrol above retains arbitrary nonzero `rho` and no
+    degree drop. The pure-monomial `G=W^d` stratum and later defects remain
+    separate.
     The alignment/top-form reductions remain explicit hypotheses.
     Replay/evidence is kept with the
     signed-weight packet and is not promoted by finite checking.

@@ -117,10 +117,9 @@ for a in range(2, 8):
 
 assert face_cases == 918
 
-# In the centered signed-strip chart, source descent and the rectangle give
-# W^(ad-i) | A_i and deg_W(A_i) <= ad-i. At i=a this leaves only the scalar
-# monomial W^(a(d-1)); the same holds for B_b. Thus the shared-binomial
-# parameter on the marked root W=0 is zero whenever d>1.
+# In the centered signed-strip chart, the marked divisibility gives vanishing
+# at W=0 when d>1. Do not infer a scalar monomial: the upper W-degree bound
+# is separate and can exceed ad-i. This block checks only the vanishing.
 marked_cases = 0
 for a in range(2, 8):
     for b in range(a + 1, 4 * a):
@@ -142,25 +141,4 @@ for a in range(2, 8):
 
 assert marked_cases == 153
 
-# On a nonmonomial endpoint, the face values glue to one scalar rho:
-# lambda_xi=rho*xi^(d-1), with lambda_0=0. Keep the single-root G=W^d
-# stratum outside this replay, since it has no nonzero xi.
-glue_cases = 0
-for a in range(2, 8):
-    for b in range(a + 1, 4 * a):
-        if gcd(a, b) != 1:
-            continue
-        for d in (2, 3, 5):
-            rho = Fraction(2)
-            c_a = rho**a
-            c_b = rho**b
-            assert c_a**b == c_b**a
-            for xi in (Fraction(1), Fraction(3), Fraction(-2)):
-                lam = rho * xi ** (d - 1)
-                assert lam**a == c_a * xi ** (a * (d - 1))
-                assert lam**b == c_b * xi ** (b * (d - 1))
-                glue_cases += 1
-            assert rho * Fraction(0) ** (d - 1) == 0
-
-assert glue_cases == 459
-print("polynomial-chart Keller endpoint divisibility: exact replay passed (1962 cases)")
+print("polynomial-chart Keller endpoint divisibility: exact replay passed (1071 cases)")
