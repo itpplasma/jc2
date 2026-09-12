@@ -917,6 +917,9 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    intermediate bracket rows must be handled explicitly, including zero-
    resultant components; the new one-step lemma gives the first exact
    valuation/degree test and leaves the resonant higher-row strata.
+   On its coprime pure-monomial subfamily, the lemma now excludes the first
+   row for every positive one-step order, leaving only simultaneous
+   leading-pair corrections and genuinely higher transport as unresolved.
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;

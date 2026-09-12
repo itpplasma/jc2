@@ -141,7 +141,7 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/one-step-intermediate-bracket-transport.md, research/general-pq-carry-20260911/check_one_step_intermediate_bracket_transport.py]
     depends_on: [direct-saturated-balance-ufd-parametrization, direct-pure-monomial-infinity-balance-countercontrol]
-    result: for every square-compatible one-step correction with no order-h change in the leading pair, the first bracket row is gamma*T*S^2 times an explicit four-term polynomial; vanishing gives an exact valuation equation and, with fixed remainder, a degree resonance; the pure-monomial control misses it and is recovered exactly
+    result: for every square-compatible one-step correction with no order-h change in the leading pair, the first bracket row is gamma*T*S^2 times an explicit four-term polynomial; vanishing gives an exact valuation equation and, with fixed remainder, a degree resonance; the coprime pure-monomial subfamily has a nonzero first row for every positive h and the prior control is recovered exactly
     boundary: first-row lemma only; simultaneous leading-pair corrections, resonant higher rows and full two-ended polynomial descent remain open
   - id: direct-pre-scalar-tail-defect-countercontrol
     status: AUTHOR-PROOF-review-pending
