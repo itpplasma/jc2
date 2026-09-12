@@ -259,6 +259,25 @@ nodes:
     premise: an actual polynomial Keller pair (P,Q) and a complete retained element T in Frac(C[x,y]) with J(P,T)=J(P,Q), together with affine regularity of T
     result: the generic-fiber derivation kernel gives T-Q=h(P) with h in C(P), and affine pole regularity forces h in C[P], so the retained element is polynomial
     boundary: canonical tails do not yet construct T=B+S_- in Frac(C[x,y]) or prove its affine regularity; this is a conditional consumer, not a JC2 counterexample or unrestricted descent theorem
+  - id: direct-keller-kernel-vertical-pole-criterion
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/keller-kernel-vertical-pole-criterion.md, research/general-pq-carry-20260911/check_keller_kernel_vertical_pole_criterion.py]
+    depends_on: [generic-fiber, direct-keller-kernel-complete-tail-obstruction]
+    premise: a polynomial Keller pair and T in the original-plane fraction field with constant J(P,T), using the established generic-fiber noncompositeness theorem
+    result: T=(lambda/kappa)Q+h(P); its complete affine polar divisor is exactly the vertical divisor over roots of the reduced denominator of h, so componentwise fibre regularity is equivalent to polynomiality
+    boundary: does not establish complete-tail plane-field membership or its vertical pole bounds; the conditional pole calculation is not a JC2 counterexample or terminal descent
+  - id: direct-two-ended-source-kummer-projector-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/two-ended-source-kummer-projector-countercontrol.md, research/general-pq-carry-20260911/check_two_ended_source_kummer_projector_countercontrol.py]
+    depends_on: [direct-source-character-finite-support-annihilator, direct-full-kummer-stabilizer-descent]
+    result: a genuine polynomial Keller base with affine-regular complete T and regular selected endpoint tails satisfies source finite-support control while a nontrivial Kummer projector survives
+    boundary: auxiliary source/Kummer and Keller controls only; it does not satisfy the stronger all-divisor projector regularity hypothesis and is not a Magnus branch or plane counterexample
+  - id: direct-two-ended-endpoint-regularity-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/two-ended-endpoint-regularity-countercontrol-20260912.md, research/general-pq-carry-20260911/check_two_ended_endpoint_regularity_countercontrol.py]
+    depends_on: [direct-full-kummer-stabilizer-descent]
+    result: a nontrivial Kummer projector can be regular over both endpoint fibres and source-invariant while retaining an affine pole over an interior fibre
+    boundary: endpoint regularity does not imply all-divisor regularity; this is an auxiliary control, not a Magnus realization, Keller counterexample, or unrestricted JC2 result
   - id: direct-cstar-kummer-endpoint-theorem
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/cstar-kummer-endpoint-theorem.md, research/general-pq-carry-20260911/check_cstar_kummer_endpoint_theorem.py]

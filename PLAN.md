@@ -1211,8 +1211,18 @@ finite row cancellation remains nonterminal.
    plane fraction field and has the same Jacobian as a polynomial Keller
    coordinate, generic-fiber kernel plus affine pole regularity forces
    `T-Q=h(P)` with `h in C[P]`; constructing that complete plane element is
-   still open. Replay:
-   `check_keller_kernel_complete_tail_obstruction.py`.
+   still open. The sharper vertical-pole repair identifies the exact remaining
+   test: once `T in Frac(C[x,y])`, every affine pole is over a denominator root
+   of `h(P)`, and componentwise regularity on those fibres forces polynomiality.
+   Replay:
+   `check_keller_kernel_complete_tail_obstruction.py` and
+   `check_keller_kernel_vertical_pole_criterion.py`.
+   Two exact controls show why the missing implication cannot be supplied by
+   endpoint data alone: affine-regular `T` can retain a nontrivial Kummer
+   projector, while endpoint-regular projectors can have hidden affine poles.
+   Replays:
+   `check_two_ended_source_kummer_projector_countercontrol.py` and
+   `check_two_ended_endpoint_regularity_countercontrol.py`.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
    row-recursion route. A stronger source-compatible/Rees-success one-step
