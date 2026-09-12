@@ -337,10 +337,10 @@ nodes:
     boundary: confinement only, not closure
   - id: direct-higher-band-top-two-integrals
     status: AUTHOR-PROOF-review-pending
-    file: research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-top-two-integrals.md
+    files: [research/general-pq-carry-20260911/primitive-zero-lambda-higher-band-top-two-integrals.md, research/general-pq-carry-20260911/higher-band-wronskian-classification.md, research/general-pq-carry-20260911/check_higher_band_wronskian_classification.py]
     depends_on: [direct-higher-band-variable-tail]
-    result: j=0,1 rows integrate; beta5,s14 forces r2,r1 and beta7,s15 forces r3,r2
-    boundary: j=2 contains a genuine Wronskian; commit 250cb5a freezes that continuing the row recursion is not a universal closure mechanism
+    result: j=0,1 rows integrate; beta5,s14 forces r2,r1 and beta7,s15 forces r3,r2; beta5,s14 j=2 is exactly A*h2'+B*h2=0 with a squarefree/residue classification, including the A=0 zero stratum
+    boundary: source-compatible Wronskian solutions, j>=3, the second endpoint, and original-plane descent remain open; commit 250cb5a freezes that continuing the row recursion is not a universal closure mechanism
   - id: direct-universal-endpoint-order-trichotomy
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-universal-endpoint-order-trichotomy.md, research/general-pq-carry-20260911/check_universal_endpoint_order_trichotomy.py]
