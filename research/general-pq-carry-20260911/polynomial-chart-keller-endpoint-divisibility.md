@@ -62,6 +62,33 @@ At every simple root `xi^d=-1` of `G`, `A_1(xi)!=0`; therefore
 `G^(a-1)` does not divide `A_1`. No polynomial Keller completion can retain
 that first endpoint jet, even if its free `Y`-linear plane jet is changed.
 
+## Boundary row `i=a` when `d>1`
+
+The first omitted row has a weaker, but still exact, local consequence. Fix a
+root `xi` of `G` of multiplicity `m`, write `t=w-xi`, and use weights
+`wt(x)=m`, `wt(t)=1`. For `d>1`, the lowest-weight part of (1) at the
+boundary is
+
+    b F_t H-a F H_t=0.                                  (3)
+
+Thus the coprime factor comparison gives
+
+    F=gamma (gamma_0 t^m+lambda_xi x)^a,
+    H=gamma' (gamma_0 t^m+lambda_xi x)^b
+
+on this Newton face (with nonzero scalar normalizations absorbed into
+`gamma,gamma'`). In particular the boundary coefficients obey
+
+    A_a(xi)^b=B_b(xi)^a.
+
+This is not `G|A_a` or `G|B_b`; it is a shared-binomial constraint at each
+root. The condition `d>1` is material. For `d=1`, the sharp pair
+`P=X+Y^a+c`, `Q=Y` has `J(P,Q)=1` and chart data
+`A=w^a+c x^a+x^(a+1)`, `B=w`, so no analogous boundary relation is forced.
+
+The boundary face and this `d=1` sharpness check are replayed in
+`check_polynomial_chart_keller_endpoint_divisibility.py`.
+
 The theorem is a genuine full-Keller coupling result in this chart. Its
 remaining scope is exact: the arbitrary source/descent problem must still
 produce the chart hypotheses, and first-order tangency does not by itself

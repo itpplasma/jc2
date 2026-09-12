@@ -1055,6 +1055,14 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     bridge only under the explicit chart hypotheses; applying it to the full
     arbitrary source/descent branch and controlling later defects remain open.
     Replay: `check_polynomial_chart_keller_endpoint_divisibility.py`.
+    The chart-construction gap is now removed conditionally for every actual
+    zero-end signed-strip branch satisfying the full canonical tail boundary:
+    the strip inequality makes `Ahat,Bhat` polynomial, the endpoint rows give
+    `Ahat_0=G^a,Bhat_0=G^b`, and the scalar tail gives `J(P,Q)=p*Delta*eta`.
+    Thus the chart divisibilities apply with `d_chart=d*Delta`. The remaining
+    producer gap is full scalar-tail compatibility on the unrestricted branch,
+    opposite-end coupling, and later normal defects. Replay:
+    `check_signed_strip_keller_chart_bridge.py`.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect

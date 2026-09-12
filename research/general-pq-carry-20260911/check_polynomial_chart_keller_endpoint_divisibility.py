@@ -48,6 +48,13 @@ def binomial(top, n):
     return value
 
 
+def power(poly, exponent):
+    out = {(0, 0): Fraction(1)}
+    for _ in range(exponent):
+        out = mul(out, poly)
+    return out
+
+
 cases = 0
 for a in range(2, 10):
     for b in range(a + 1, 5 * a):
@@ -55,7 +62,7 @@ for a in range(2, 10):
             continue
         n, r = divmod(b, a)
         for d in (1, 2, 4, 6):
-            F = {(a, 0): Fraction(1), (1, 0): Fraction(1)}
+            F = {(0, a): Fraction(1), (1, 0): Fraction(1)}
             H = {
                 (i, b - a * i): binomial(Fraction(b, a), i)
                 for i in range(n + 1)
@@ -85,4 +92,29 @@ assert cases == 432
 assert 2 * 4 - 1 == 7
 assert 4 * 7 != 0
 
-print("polynomial-chart Keller endpoint divisibility: exact replay passed (432 cases)")
+# For d>1, the boundary Newton face is the shared-binomial equation
+# b*F_t*H-a*F*H_t=0. Replay it over exact rational binomials and check the
+# resulting boundary coefficient relation at t=0.
+face_cases = 0
+for a in range(2, 8):
+    for b in range(a + 1, 4 * a):
+        if gcd(a, b) != 1:
+            continue
+        for d in (2, 3, 5):
+            assert d > 1
+            for m in (1, 2, 3):
+                for lam in (Fraction(1), Fraction(2)):
+                    K = {(0, m): Fraction(1), (1, 0): lam}
+                    F = power(K, a)
+                    H = power(K, b)
+                    face = add(
+                        scale(mul(derivative(F, 1), H), b),
+                        scale(mul(F, derivative(H, 1)), -a),
+                    )
+                    assert not face
+                    assert F.get((a, 0), Fraction(0)) ** b == H.get((b, 0), Fraction(0)) ** a
+                    face_cases += 1
+
+assert face_cases == 918
+
+print("polynomial-chart Keller endpoint divisibility: exact replay passed (1350 cases)")
