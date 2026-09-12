@@ -1364,6 +1364,17 @@ claim needs a finite Magnus-algebraicity/recurrence argument coupled to the
 full polynomial equations, or a direct plane divisor budget. Replay:
 `check_formal_tail_periodic_constant_countercontrol.py`.
 
+The meromorphic contact-factorization escalation does not provide the missing
+second Sigma order. In the repository variables, the order-`rho` transport
+equation reduces for `k != rho` to
+`gcd(G_0,G_0') | K_rho`; factorization only refines the repeated-branch
+multiplicity recorded by this one row. At `k=rho` it gives the existing
+resonant condition `G_0 | K_rho`, not a second order. Thus the conditional
+two-row repair still needs two independently produced orders, and contact
+factorization is now a closed side route unless a new bridge identifies a
+contact factor with another x-order. Details:
+`research/general-pq-carry-20260911/contact-factorization-not-second-sigma-order.md`.
+
 Complete-tail algebraicity does give a finite Laurent-index differential
 recurrence for every finite Magnus expression, but it still does not annihilate
 the allowed trivial source-character constants. The exact control

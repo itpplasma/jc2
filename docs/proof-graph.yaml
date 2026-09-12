@@ -251,6 +251,12 @@ nodes:
     depends_on: [direct-one-active-c0-constant-d-closure, direct-full-d-adic-state]
     result: a p=2 beta=3 Laurent moving-D state has an exact mixed c^5*d^2 carrier that becomes source-linear for c=z,d=z^(-2), so one-variable rational-map degree cannot control source-dependent D
     boundary: method discriminator only; pre-scalar rows, affine pole regularity, endpoint coupling, several digits and original-plane descent remain open
+  - id: direct-contact-factorization-not-second-sigma-order
+    status: FALSIFIED-SCOPED
+    file: research/general-pq-carry-20260911/contact-factorization-not-second-sigma-order.md
+    depends_on: [direct-universal-balance-sigma-transport, direct-non-scalar-sigma-gcd-invariant]
+    result: meromorphic contact factorization is a factorwise refinement of the existing one-row condition gcd(G_0,G_0')|K_rho; scalar coincidence gives G_0|K_rho, but no independent second Sigma order
+    boundary: contact data alone does not produce two distinct Sigma orders or attach the retained object to an original-plane dicritical divisor; two-ended, higher-jet, source-character and plane-regularity bridges remain open
   - id: direct-determinant-one-dicritical-contact-filter
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md, research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py]
