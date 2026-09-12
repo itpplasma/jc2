@@ -155,6 +155,18 @@ nodes:
     depends_on: [direct-full-d-adic-state, direct-arbitrary-pq-tail-digit-defect-countercontrol]
     result: for D=t^beta, one active digit t^a*D^h, p<q<2p and one retained Magnus column, the conditions R_1=...=R_(p-1)=0 and nonzero t-carrier at R_p force beta=2, h=0, a=1, q=2p-1; source-plane valuation excludes the remaining line
     boundary: rank-one monomial classification only; multiple digits, moving D, coincident-index cancellation, other Magnus columns and digit-discriminant/endpoints remain open
+  - id: direct-multiple-digit-collision-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/multiple-digit-collision-countercontrol.md, research/general-pq-carry-20260911/check_multiple_digit_collision_countercontrol.py]
+    depends_on: [direct-one-active-digit-producer-classification, direct-full-d-adic-state]
+    result: an exact p=4,q=7,beta=2 coefficient-algebra state with D=t^2+1 and three active digits has coincident deficit weight-six raw blocks, R1=R2=R3=0 and R4=t; the cutoff K=(3,5,6,7) is stable under extension
+    boundary: local multiple-digit collision control only; source characters, endpoint conditions and original-plane descent remain open
+  - id: direct-long-bracket-row-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/long-bracket-row-countercontrol.md, research/general-pq-carry-20260911/check_long_bracket_row_countercontrol.py]
+    depends_on: [direct-deep-common-factor-bracket-countercontrol, direct-universal-balance-sigma-transport]
+    result: a common-factor formal square lift has recursively chosen polynomial jets with every bracket row x^0 through x^60 zero; the fresh-jet operator is nonresonant for k>=4 in the checked recurrence
+    boundary: finite-depth formal control only; source compatibility, opposite endpoint, scalar/post-scalar rows and original-plane descent remain open
   - id: direct-beta2-shifted-pre-scalar-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/beta2-shifted-pre-scalar-countercontrol.md, research/general-pq-carry-20260911/check_beta2_shifted_pre_scalar_countercontrol.py]
@@ -326,6 +338,12 @@ nodes:
     depends_on: [direct-delayed-r-jet-bracket-countercontrol, direct-extra-h-jet-bracket-countercontrol]
     result: an explicit H=w+gamma*x/6 common-factor square lift has bracket rows x^0 through x^9 zero and first unavoidable constant [x^10 w^0]B=gamma/72, independent of fresh polynomial order-ten jets
     boundary: finite formal hostile control only; all-order bracket compatibility, both endpoints, source characters and original-plane descent remain open
+  - id: direct-higher-band-factor-tail-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/higher-band-factor-tail-countercontrol.md, research/general-pq-carry-20260911/check_higher_band_factor_tail_countercontrol.py]
+    depends_on: [direct-higher-band-rees-descent-countercontrol, direct-saturated-balance-ufd-parametrization]
+    result: an infinite higher-band saturated family with nonconstant S=F^2 has vanishing leading scalar row, an exact nonzero first intermediate row, and a marked x^(-6M) Rees pole; replay covers 36 cases M<=8, f<M
+    boundary: leading/factor-lattice hostile control only; arbitrary higher jets, source-equivariant transport, opposite endpoint and full plane descent remain open
   - id: direct-balanced-leading-first-integral
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/balanced-leading-first-integral.md, research/general-pq-carry-20260911/check_balanced_leading_first_integral.py]

@@ -96,6 +96,23 @@ digits, moving `D`, coincident-index cancellation and the digit-discriminant
 branch remain the first unresolved producer cases. Replay:
 `check_one_active_digit_producer.py`.
 
+An exact multiple-digit collision control now realizes the next weaker
+survivor: at `p=4,q=7,beta=2`, `D=t^2+1` and `C_0=C_1=C_2=t`, nine retained
+Magnus columns can have `R_1=R_2=R_3=0` and `R_4=t`. The raw deficit weight six
+already has three colliding multi-indices, so an index-by-index cancellation
+argument is unavailable. This is coefficient-algebra evidence only; source
+characters, both endpoints and original-plane descent remain untested. Replay:
+`check_multiple_digit_collision_countercontrol.py`.
+
+The transport boundary is now deeper than any fixed finite row budget. With
+`H=z+gamma*x/6`, `V=gamma^2*z/6+x`, `U=H*V`, `R=H*S` and
+`Q=H*V^2-x^2*S`, an exact polynomial recurrence constructs `S` with every
+bracket row through `x^60` zero. The fresh-jet operator is
+`2z(3z*d/dz+k-3)`, nonresonant for the checked orders. This remains a finite
+formal common-factor control: it does not supply source compatibility, the
+opposite endpoint, or plane descent. Replay:
+`check_long_bracket_row_countercontrol.py`.
+
 ## Universal D-adic framework
 
 For the monic approximate p-th root D,
@@ -291,6 +308,15 @@ polynomial order-ten `V,S` jets. This is a reusable exact hostile control, not
 a Keller branch; universal transport must still use all rows, both endpoints,
 source characters and plane descent. Replay:
 `check_deep_common_factor_bracket_countercontrol.py`.
+
+A second higher-band control retains a nonconstant factor-lattice term. For
+`T=w^(2M)-1`, `E=w^(2M)(w^(3M)-2)`, `F=w^f+3`, the saturated data
+`G=T^5E^2`, `r=T^2E^2F^6`, `q=gamma*T^3E^2F^4`, and
+`n=(gamma^2/6)T^4E^2F^2` have zero leading scalar row at
+`delta=4M,rho=2M`, but their first intermediate row is the exact nonzero
+logarithmic expression in the attached note. The same family has an exact
+`x^(-6M)` Rees pole at the marked endpoint. Replay over `M<=8, f<M`:
+`check_higher_band_factor_tail_countercontrol.py`.
 
 ## Primitive 2:3 square core
 

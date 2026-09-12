@@ -238,6 +238,17 @@ Read in this order:
     lift kills bracket rows `x^0` through `x^9`; the order-ten constant part
     is `gamma/72` and cannot be changed by fresh polynomial order-ten jets.
     Replay: `check_deep_common_factor_bracket_countercontrol.py`.
+70. `higher-band-factor-tail-countercontrol.md` — an infinite higher-band
+    factor-lattice family with nonconstant `S` has vanishing leading scalar
+    row but a nonzero first intermediate row and an exact Rees pole. Replay:
+    `check_higher_band_factor_tail_countercontrol.py`.
+71. `multiple-digit-collision-countercontrol.md` — an exact `p=4,q=7,beta=2`
+    state with three active digits and coincident raw blocks has
+    `R1=R2=R3=0` and `R4=t`. Replay:
+    `check_multiple_digit_collision_countercontrol.py`.
+72. `long-bracket-row-countercontrol.md` — a common-factor square lift with
+    recursively chosen polynomial jets has all bracket rows through `x^60`
+    zero. Replay: `check_long_bracket_row_countercontrol.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts
