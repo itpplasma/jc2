@@ -76,7 +76,77 @@ while the separate Kummer deck action `Y->iY` gives
 The auxiliary and source covers still remain distinct from the Keller-sheet
 normalization.
 
-## 4. Boundary
+## 4. Smallest two-ended annihilation hypothesis
+
+The exact replacement for the informal phrase "the two endpoints kill the
+Kummer characters" is a condition on the projections, not on one displayed
+branch of `T`. Let `K` be the source-invariant coefficient field and let `C`
+be a geometrically integral proper normal model of the Kummer curve over `K`.
+For every `1<=j<N`, require
+
+    Pi_j(T) is regular at every affine divisor of C,
+    and regular at every point of both endpoint fibres.       (4)
+
+Equivalently, after the exact rational element has been identified, the
+simultaneous source-invariant/Kummer-character pole-budget space
+
+    V_j = { f : sigma(f)=zeta^j f,
+            f has no affine pole and no pole at either end }
+
+must be zero. This is the smallest direct hypothesis used by the annihilation
+argument. Indeed, properness gives `Pi_j(T) in H^0(C,O_C)=K`, while `sigma`
+fixes `K`; for `j!=0`, the equality `sigma(Pi_j(T))=zeta^j Pi_j(T)` then
+forces `Pi_j(T)=0`. Source covariance is useful because it makes each
+`Pi_j(T)` lie in the source-invariant sector and transports the endpoint test,
+but it does not itself imply `V_j=0`.
+
+The endpoint clause must be deck-complete: regularity of the negative tail on
+one chosen Kummer branch is not regularity of `Pi_j(T)` at the endpoint fibre.
+Likewise, affine discriminant/vertical pole cancellation cannot be omitted.
+
+### Exact hostile regular-on-affine family
+
+For `N>=2`, `1<=m<N`, `d>=1`, and `L>=0`, put
+
+    Y^N=x^(Nd)+1,
+    Q_L(v)=sum_(ell=0)^L binom(-m/N,ell)v^ell,
+    T=Y^m*x^(NdL)*Q_L(x^(-Nd)).                           (5)
+
+This is a polynomial in `x,Y`, so it has no affine poles. On the selected
+infinity branch, with `u=x^(-1)` and
+`Y=x^d(1+u^(Nd))^(1/N)`, the exact binomial remainder is
+
+    T=x^(NdL+dm)
+      -binom(-m/N,L+1)x^(-d(N-m))
+      +O(x^(-d(2N-m))).                                   (6)
+
+The omitted tail is an infinite Laurent series. At `x=0` the same polynomial
+function is regular, and the endpoint symbols of the radicand are `1` and
+`x^(Nd)`, both `N`th powers. Taking any source chart `x=z^beta` and the
+commuting lift that fixes `Y` makes `T` source invariant. Nevertheless
+`sigma(T)=zeta^m T`, so `Pi_m(T)=T!=0`. For example, with
+`(N,m,d,L)=(4,1,2,3)`,
+
+    T=Y*(x^24-x^16/4+5*x^8/32-15/128),
+    T=x^26-(195/2048)x^(-6)+O(x^(-14))
+
+at infinity. Thus endpoint symbols, source covariance, and even affine
+regularity do not force character annihilation; what fails is deck-complete
+endpoint regularity after subtracting a single selected-sheet polynomial part.
+
+### Exact rational-tail pole control
+
+If affine pole cancellation is dropped, the simpler rational function
+
+    R(Y)=Y/(1-Y^N)^M,       M>=1,                         (7)
+
+has `sigma(R)=zeta R`, is regular at `Y=0`, and has the infinite Laurent
+expansion `R=(-1)^M Y^(1-NM)+O(Y^(1-N(M+1)))` at infinity. It still has nontrivial
+Fourier projection `Pi_1(R)=R`, with poles at `Y^N=1`. This is a genuine
+rational Laurent tail, not a formal truncation, and shows that the affine
+part of (4) is logically independent of the two endpoint tests.
+
+## 5. Boundary
 
 The theorem does not prove the exact identity between the formal Magnus tail
 and a rational Kummer element, its plane-field membership, or its stabilizer.

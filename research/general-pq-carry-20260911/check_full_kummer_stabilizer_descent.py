@@ -2,7 +2,7 @@
 
 from math import gcd
 
-from sympy import I, cancel, symbols
+from sympy import I, Rational, binomial, cancel, limit, series, symbols
 
 
 def orbit_and_stabilizer(T, Y, N):
@@ -15,6 +15,12 @@ def orbit_and_stabilizer(T, Y, N):
         if transformed not in orbit:
             orbit.append(transformed)
     return orbit, stabilizer
+
+
+def projection(T, Y, N, j):
+    return cancel(
+        sum(I ** (-j * k) * T.xreplace({Y: I**k * Y}) for k in range(N)) / N
+    )
 
 
 def main():
@@ -51,9 +57,47 @@ def main():
     assert pi_0 == w
     assert pi_2 == Y**6
 
+    # Hostile family: regular on the affine Kummer curve, but with an
+    # infinite negative Laurent tail on one selected infinity branch.
+    N, m, d, L = 4, 1, 2, 3
+    x, u, z = symbols("x u z")
+    Q = sum(binomial(-Rational(m, N), ell) * u**ell for ell in range(L + 1))
+    T_hostile = (Y**m * x ** (N * d * L) * Q.subs(u, x ** (-N * d))).expand()
+    assert T_hostile.as_poly(x, Y) is not None
+    assert cancel(T_hostile.xreplace({Y: I * Y}) - I * T_hostile) == 0
+    infinity_branch = T_hostile.xreplace(
+        {x: 1 / u, Y: u ** (-d) * (1 + u ** (N * d)) ** Rational(1, N)}
+    )
+    infinity_series = series(
+        infinity_branch, u, 0, d * (N - m) + 1
+    ).removeO().expand()
+    assert infinity_series.coeff(u, -(N * d * L + d * m)) == 1
+    assert infinity_series.coeff(u, d * (N - m)) == -binomial(
+        -Rational(m, N), L + 1
+    )
+    zero_branch = T_hostile.xreplace(
+        {Y: (1 + x ** (N * d)) ** Rational(1, N)}
+    )
+    assert limit(zero_branch, x, 0) == binomial(-Rational(m, N), L)
+    # x=z^2 and (z,t)->(-z,-t), with Y fixed, is a commuting source lift.
+    assert cancel(T_hostile.xreplace({x: z**2}).subs(z, -z) - T_hostile.xreplace({x: z**2})) == 0
+    assert projection(T_hostile, Y, N, m) == T_hostile
+
+    # Genuine rational Laurent tail: endpoint regularity without affine pole
+    # cancellation leaves its nontrivial character intact.
+    R = Y / (1 - Y**N) ** 3
+    assert cancel(R.xreplace({Y: I * Y}) - I * R) == 0
+    assert series(R, Y, 0, 6).removeO().expand().coeff(Y, 1) == 1
+    assert series(R.xreplace({Y: 1 / u}), u, 0, 12).removeO().expand().coeff(u, 11) == -1
+    assert cancel(projection(R, Y, N, 1) - R) == 0
+    assert (1 - Y**N).subs(Y, 1) == 0
+    assert Y.subs(Y, 1) != 0
+
     print("full Kummer stabilizer descent: exact orbit replay passed")
     print("N=4 cases: stabilizer/orbit sizes (2,2), (1,4), (1,4)")
     print("source-invariant hostile example: Pi_0=w, Pi_2=Y^6")
+    print("regular-on-affine hostile tail: N=4,m=1,d=2,L=3, first infinity tail x^-6")
+    print("rational hostile tail: Y/(1-Y^4)^3, Pi_1=R, affine poles retained")
     print("finite Laurent support and exact rational-tail actions both checked")
 
 
