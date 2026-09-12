@@ -1,0 +1,90 @@
+# Resonant monomial control for the balanced square/bracket lift
+
+12 September 2026. AUTHOR PROOF; independent review pending. Original
+unrestricted JC2 remains OPEN.
+
+This is a hostile control for the non-tangent common-factor survivor in
+`first-order-balanced-deformation-cokernel.md`. It tests the next bracket row
+without promoting a normalized auxiliary solution to a plane Keller pair.
+
+## 1. Exact normalized family
+
+Use the recorded normalized bracket
+
+    B=(xN_x-(2delta-rho)N)Q_w
+      -N_w(xQ_x-(3delta-2rho)Q)
+      -2((xH_x-delta H)R_w
+         -H_w(xR_x-(4delta-3rho)R)).
+
+Set `rho=2h`, `z=x^h`, and work in `C[gamma,x,w]/(gamma^3-36)`. The
+specialization
+
+    H=w^5+(gamma/2)w^2 z,
+    N=(gamma^2/6)w^4+2w z,
+    Q=gamma w^3+(gamma^2/6)z,
+    R=w^2                                                     (1)
+
+satisfies the exact identities
+
+    N^2-HQ=z^2 R,
+    B=(gamma^2/3)(3delta-5h)z^2.                              (2)
+
+Thus the full normalized square and bracket identities both hold when
+
+    3delta=5h.                                                (3)
+
+For positive integral `h,delta`, this is `h=3k`, `delta=5k`.
+
+## 2. Next-row obstruction away from resonance
+
+Keep `R=w^2` exactly and allow a second square-row correction. Since the
+first correction has `u^2-av=r`, the homogeneous second square row has the
+complete polynomial form
+
+    H_2=w A_2,
+    N_2=(3/gamma)A_2+w L_2,
+    Q_2=(gamma^2/3)L_2,                                      (4)
+
+with `A_2,L_2 in C[w]`. The coefficient of `x^(2h)` in the bracket is
+
+    delta w^3 A_2' + 2(20h-11delta)w^2 A_2
+      -gamma delta w^4 L_2'
+      +gamma(21delta-40h)w^3 L_2
+      -(gamma^2/3)(5h-3delta).                               (5)
+
+Every correction-dependent term is divisible by `w^2`. Therefore this
+polynomial row cannot vanish unless (3) holds. At resonance, the zero second
+correction is allowed, and (1) already has no terms beyond `x^(2h)` in either
+identity; hence its normalized bracket vanishes at every order.
+
+This only controls the displayed monomial stratum with `R` fixed. It does not
+classify second corrections with a moving remainder, or the general
+`T,S,E` family.
+
+## 3. Why this is not a JC2 construction
+
+At resonance write `h=3k`, `delta=5k`, and `v=w/x^k`. Undoing the normalized
+weights gives
+
+    (H~,N~,Q~,R~)
+      =(v^5+(gamma/2)v^2,
+        (gamma^2/6)v^4+2v,
+        gamma v^3+(gamma^2/6),
+        v^2).                                                 (6)
+
+All four entries depend on the single variable `v`. The reconstructed pair
+
+    A~=H~^2+N~,
+    B~=H~^3+(3/2)H~N~+(3/8)Q~
+
+therefore has identically zero Jacobian. It cannot satisfy the four
+polynomial inverse identities.
+
+There is also an endpoint arithmetic obstruction in the primitive zero-endpoint
+setup: here the zero-endpoint leading row is `H(0,w)=w^5`, a proper power. If
+that setup is imposed with `g=beta*d=5`, primitivity forces `d=1,beta=5` and
+`delta=d(beta-alpha) in {1,2,3,4}`, incompatible with (3) for positive
+integral `h`. This is scoped to that endpoint hypothesis; it does not close
+the general retained common-factor family or the unrestricted JC2 target.
+
+The exact replay is `check_second_bracket_resonance_control.py`.

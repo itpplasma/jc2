@@ -332,7 +332,45 @@ survivor through the full square identity and first bracket row, but not a
 full four-identity or global Laurent construction: higher bracket rows,
 scalar coupling, both-end conditions, and original-plane descent remain open.
 
-## 9. Scope
+## 9. Resonant monomial control
+
+The common-factor survivor has a genuine higher-row hostile control on the
+monomial subfamily `T=w`, `S=E=1`, `D=w^2`. Set `z=x^h` and `rho=2h`:
+
+    H=w^5+(gamma/2)w^2 z,
+    U=(gamma^2/6)w^4+2w z,
+    Q=gamma w^3+(gamma^2/6)z,
+    R=w^2.                                                    (25)
+
+The exact square identity is `U^2-HQ=z^2R`. Direct expansion of the recorded
+normalized bracket gives
+
+    B=(gamma^2/3)(3delta-5h)z^2.                             (26)
+
+Thus the exact normalized square/bracket survivor persists at every bracket
+row when `3delta=5h`; for positive integral orders this is `h=3k,
+delta=5k`. With `R` fixed, arbitrary homogeneous second square corrections
+have the form `H_2=wA_2`, `U_2=(3/gamma)A_2+wL_2`,
+`Q_2=(gamma^2/3)L_2`, and their next bracket row is
+
+    delta w^3 A_2' + 2(20h-11delta)w^2 A_2
+      -gamma delta w^4 L_2'
+      +gamma(21delta-40h)w^3 L_2
+      -(gamma^2/3)(5h-3delta).                               (27)
+
+All correction-dependent terms are divisible by `w^2`, so this row kills the
+monomial class off the resonance. At resonance the zero second correction is
+allowed, and (25) has no higher terms, so this is an exact normalized control,
+not a first-order-only survivor.
+
+It remains non-terminal. At resonance, with `v=w/x^k`, undoing the normalized
+weights makes `(H,U,Q,R)` a tuple of one-variable polynomials in `v`; the
+reconstructed pair consequently has zero Jacobian. Also `H(0,w)=w^5` is a
+proper power, outside the primitive zero-endpoint setup. The exact scope and
+replay are in `second-bracket-resonance-control.md` and
+`check_second_bracket_resonance_control.py`.
+
+## 10. Scope
 
 This is a first-order obstruction and consumer. It does not construct a full
 Laurent branch, solve resonant higher rows, handle simultaneous higher
