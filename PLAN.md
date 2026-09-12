@@ -1300,6 +1300,17 @@ coefficient, not noncancellation of `H_beta`. Replay:
 `check_laurent_hatted_all_column_source_jet_normal_form.py`; details:
 `laurent-hatted-all-column-source-jet-normal-form.md`.
 
+The same all-column normal form supplies that cross-layer forcing for the exact
+constant-`d`, three-active-digit family. If `lambda_2!=0` and the effective top
+Magnus index is `q>=5`, the map `m -> m+ceil(m/beta)` guarantees a source
+degree `m` and pre-scalar row `j<=3` whose highest `D`-degree coefficient is
+uniquely the top-column term `binom(q/4,m)*lambda_2^m`. It cannot vanish, so
+`R_1=R_2=R_3=0` is impossible. This closes the complete family that generated
+the recorded `H_beta` carrier, while retaining the separate `lambda_2=0`,
+source-dependent moving-`D`, and non-common-`U` Laurent strata. It is a
+family-level G0 checkpoint, not unrestricted JC2 progress; the exact replay is
+the same all-column checker.
+
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
 `T_n,T_(n+beta),T_(n+2beta),...`; an exact depressed control `A=t^(beta*p)`

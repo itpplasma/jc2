@@ -201,8 +201,14 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/fitting-discriminant-collision-obstruction.md, research/general-pq-carry-20260911/check_fitting_discriminant_collision_obstruction.py]
     depends_on: [direct-laurent-hatted-collision-countercontrol, direct-full-d-adic-state]
-    result: for every beta>=3 the wrapped collision coefficient H_beta has a non-coordinate component meeting the digit torus; its reduced generic point is smooth, so the scalar carry-map Jacobian/Fitting support does not contain the cancellation divisor or reduce it to digit-zero strata
+    result: for every beta>=3 the wrapped collision coefficient H_beta has a non-coordinate component meeting the digit torus; its reduced generic point is smooth, so the reduced scalar carry-map Jacobian/Fitting support does not contain the cancellation divisor or reduce it to digit-zero strata
     boundary: this falsifies only the carry-map discriminant/Fitting shortcut; a full linked-column eliminant may still cut H_beta=0, and discriminant/singular/zero-resultant strata plus endpoints and plane descent remain open
+  - id: direct-laurent-hatted-all-column-source-jet-normal-form
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/laurent-hatted-all-column-source-jet-normal-form.md, research/general-pq-carry-20260911/check_laurent_hatted_all_column_source_jet_normal_form.py]
+    depends_on: [direct-laurent-hatted-collision-countercontrol, direct-full-d-adic-state]
+    result: on the z^(beta-1) source layer of the beta>=3 alpha=1 p=4 Laurent digit family, all Magnus columns combine into K_beta(D), with R1,R2,R3,R4 given by four consecutive coefficients; for beta not divisible by four, the effective r=beta-4 column changes only R4 and explicitly cancels the recorded r=2beta-5 carrier. Across all source layers, if lambda_2!=0 and the effective top index q>=5, a top-source filtration gives a unique nonzero coefficient in one of R1,R2,R3, so the complete constant-d three-active-digit family is rejected.
+    boundary: the cancellation is a source-layer coefficient control and the top-source theorem covers only the exact constant-d family with all digits proportional to U and lambda_2!=0; lambda_2=0, source-dependent moving D, non-common-U Laurent states, endpoints, a Keller pair, and original-plane descent remain open
   - id: direct-long-bracket-row-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/long-bracket-row-countercontrol.md, research/general-pq-carry-20260911/check_long_bracket_row_countercontrol.py]

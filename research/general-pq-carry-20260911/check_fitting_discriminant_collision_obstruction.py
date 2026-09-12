@@ -8,8 +8,8 @@ def collision(beta):
     delta = beta - 1
     a = sp.Rational(2 * beta - 5, 4)
     a0, a1, a2, u = sp.symbols("a0 a1 a2 u")
-    H = sum(
-        sp.prod(a - k for k in range(delta - j))
+    H = sp.binomial(a, delta) * sum(
+        sp.factorial(delta)
         * (a0 * a2) ** j
         * a1 ** (delta - 2 * j)
         / (sp.factorial(j) ** 2 * sp.factorial(delta - 2 * j))

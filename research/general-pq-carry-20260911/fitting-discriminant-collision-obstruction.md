@@ -14,15 +14,13 @@ Laurent digit `U=z*t^(beta-1)` in the `p=4` hostile block.  The colliding
 multi-indices in the column `r=2*beta-5` give
 
     H_beta(a0,a1,a2)
-      = sum_(j=0..floor(delta/2))
-          a^(falling(delta-j))
-          /(j!^2 (delta-2j)!)
+      = binom(a,delta) * sum_(j=0..floor(delta/2))
+          delta!/(j!^2 (delta-2j)!)
           (a0*a2)^j a1^(delta-2j).                    (1)
 
 This is the coefficient of the wrapped `R_4` carrier.  It is homogeneous of
-degree `delta` and is nonzero because its first and last coefficients are
-nonzero: `a` is not an integer, so no factor in either relevant falling
-factorial vanishes.
+degree `delta` and is nonzero because `a` is not an integer, so the common
+binomial factor does not vanish.
 
 ## 2. A torus collision component exists for every beta
 
