@@ -147,3 +147,26 @@ integral `h`. This is scoped to that endpoint hypothesis; it does not close
 the general retained common-factor family or the unrestricted JC2 target.
 
 The exact replay is `check_second_bracket_resonance_control.py`.
+
+## 5. Constant-defect resonant family
+
+The retained zero stratum has another exact family, distinct from the
+`D=T^2 S E^2` survivor. Let `T(w)` be any nonzero polynomial, let `h` be a
+positive even integer, and put `delta=3h/2`, `z=x^h`. With `gamma^3=36`, set
+
+    H=T^3+(gamma/3)T z,
+    N=(gamma^2/6)T^2+z,
+    Q=gamma T,
+    R=1.                                                  (12)
+
+Then direct expansion gives
+
+    N^2-HQ=z^2 R,
+
+and the full normalized bracket is zero. The first correction is
+`(a,u,v,b)=((gamma/3)T,1,0,0)`, which is non-tangent whenever `T` is
+nonconstant because the tangent criterion requires `T^2|a`. This family
+therefore survives the complete square identity and every normalized bracket
+row on the resonant `3h=2delta` slice. It has zero scalar carrier and is a
+one-variable/degenerate control after the relevant weight undoing; no JC2
+construction follows. Replay: `check_second_bracket_resonance_control.py`.

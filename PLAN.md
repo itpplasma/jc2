@@ -1056,8 +1056,14 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     endpoint/descent conditions still carry the unresolved burden.
    The resonant first-row control `7h=4delta`, `a=u=v=0,b=1` satisfies both
    displayed first rows but fails this test for nonconstant `S`; the next
-   square row kills that survivor when `T` is nonconstant and `gcd(T,S)=1`.
-   Other first-order classes and simultaneous corrections remain.
+    square row kills that survivor when `T` is nonconstant and `gcd(T,S)=1`.
+   A distinct constant-`D` resonance also survives every normalized square and
+   bracket row: for even `h`, `delta=3h/2`, arbitrary nonconstant `T`,
+   `H=T^3+(gamma/3)T*x^h`, `N=(gamma^2/6)T^2+x^h`, `Q=gamma*T`, `R=1`.
+   It has zero scalar and degenerates after weight undoing, so it is a control
+   for the zero stratum, not a Keller branch. Replay:
+   `check_second_bracket_resonance_control.py`. Other first-order classes and
+   simultaneous corrections remain.
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;

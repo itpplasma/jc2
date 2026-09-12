@@ -155,4 +155,23 @@ assert (3 * 11 - 5 * 6) + (11 - 2 * 6) * 3 == 0
 H, N, Q, R = candidate(6, t_degree=1, e_degree=3)
 assert bracket(H, N, Q, R, 6, 11) == {}
 
+# Constant-defect resonant family: D=1, T arbitrary, delta=3h/2.
+for h, T in (
+    (2, monomial(0, 1)),
+    (2, add(monomial(0, 2), add(monomial(0, 1), monomial(0, 0)))),
+    (4, add(monomial(0, 3), scale(monomial(0, 1), 2), monomial(0, 0))),
+):
+    delta = 3 * h // 2
+    H = add(mul(mul(T, T), T), scale(mul(monomial(h, 0), T), GAMMA / 3))
+    N = add(scale(mul(T, T), GAMMA2 / 6), monomial(h, 0))
+    Q = scale(T, GAMMA)
+    R = monomial(0, 0)
+    square_defect = add(
+        mul(N, N),
+        scale(mul(H, Q), -1),
+        scale(monomial(2 * h, 0), -1),
+    )
+    assert square_defect == {}
+    assert bracket(H, N, Q, R, h, delta) == {}
+
 print("second-bracket resonance control: exact replay passed")
