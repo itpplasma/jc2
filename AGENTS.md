@@ -2,7 +2,7 @@
 
 The immutable target is original unrestricted JC2 over `C`, with all four polynomial inverse identities, or an exact genuine plane Keller counterexample. The target remains OPEN.
 
-`PLAN.md` is the sole live dashboard. Read it together with `docs/target.md`, the relevant node in `docs/proof-graph.yaml`, and the evidence files it cites. Do not create a parallel status system.
+`PLAN.md` is the sole live dashboard. Read it together with `docs/target.md`, the relevant node in `docs/proof-graph.yaml`, and only the evidence/history needed for the active question. Do not create a parallel status system.
 
 Keep PROVED HERE, QUOTED/CHECKED, CONDITIONAL, REFUTED, AUTHOR PROOF and OPEN separate. Finite computation, symbolic replay, formal/localized inverses and normalized-tail certificates are not terminal proof evidence.
 
@@ -22,26 +22,72 @@ Preserve exact algebraic scope. In particular:
 
 The `(72,108)` degree pair is external prior art, not the live global frontier. Tuple-specific work there is regression/mechanism testing unless it yields a family theorem beyond that pair.
 
-## Frontier game
+## Self-contained frontier method
 
-Use DISCOVER / FALSIFY / REPAIR / REVIEW / INTEGRATE against the current first unresolved terminal dependency.
+This repository must remain usable by agents that cannot see any external prompt/skill repository. Use this method directly.
 
-- **DISCOVER:** seek genuinely different proof and counterexample mechanisms. Current routes are priorities, never a whitelist.
-- **FALSIFY:** hit a proposed universal step with the cheapest exact hostile control, known survivor, retracted inference, or counterexample geometry.
-- **REPAIR:** change the first failed bridge without silently changing the theorem.
-- **REVIEW:** freeze the candidate statement and audit every hypothesis, cover, descent step and quantifier.
-- **INTEGRATE:** only after a genuine mathematical delta; update `PLAN.md`/proof graph once and preserve provenance.
+Before substantial work, freeze a compact working packet:
 
-Predict before testing when competing mechanisms make different exact predictions. Otherwise do not invent model infrastructure merely to simulate a research game.
+```text
+TERMINAL CLAIM: exact target and quantifiers
+ESTABLISHED: only facts needed by the proposed step
+FIRST GAP: first unsupported implication or missing construction
+FALSIFIER: what would kill the proposed step/mechanism
+FORBIDDEN INFERENCES: exact recorded mistakes relevant here
+CHECK: proof obligation, counterexample, source audit, or exact computation
+```
 
-After two serious cycles that return to the same residual hard core or repeat a known failure, change mechanism materially. Generate genuinely different abstractions or routes rather than computing more variants of the same broken recursion.
+Work backward from the terminal claim to the first load-bearing gap. Prefer the smallest equivalent object/question that still closes a genuine terminal dependency.
 
-A theorem, obstruction, experiment or commit is a checkpoint, not a stopping condition. After each genuine delta: integrate it, run the directly relevant existing checker(s), commit/push, recompute the frontier from the terminal mission, and continue.
+Use one of these modes at a time:
 
-## Keep the game lean
+- **DISCOVER:** seek a genuinely different proof or counterexample mechanism for the first gap. Current routes are priorities, never a whitelist.
+- **FALSIFY:** attack the proposed universal step with the cheapest exact hostile control, known survivor, retracted inference, or counterexample geometry.
+- **REPAIR:** name the first failed implication and replace that bridge while retaining any sound downstream suffix conditionally.
+- **REVIEW:** freeze the candidate statement and adversarially audit every hypothesis, cover, descent step and quantifier.
+- **INTEGRATE:** after a durable mathematical delta, minimize dependencies, update authoritative state once, run directly relevant checks, commit/push, and recompute the frontier.
+
+Stop a proof attempt at its first unsupported inference. Do not hide a gap behind equivalent reformulations, more notation, a criterion whose input is still missing, or a larger collection of special cases.
+
+When a proposed mechanism has an exact computable consequence, state the prediction **before** running the computation. If two live mechanisms predict different exact outcomes, choose the cheapest exact test that separates them. A finite test may falsify a universal claim; surviving it is not a proof.
+
+When review defeats a route, blacklist the failed inference, not the whole mathematical area. Reopen it only if a new prerequisite directly addresses the recorded obstruction. After two serious cycles returning to the same residual hard core or same uncontrolled premise, change mechanism materially: object, representation, filtration, invariant, compactification, geometry, algebraic language, or field.
+
+Evidence discipline is strict:
+
+```text
+finite computation != universal proof
+formal proof != statement faithfulness
+conditional consumer != construction of its hypothesis
+special class != terminal theorem
+literature theorem != verified applicability
+review verdict != project promotion
+```
+
+Use CAS/search/proof tools only against a named information target. Preserve exact ranges and non-claims. One controller owns authoritative claim promotion; parallel workers, when used, return evidence and should attack genuinely different questions rather than duplicate the same lane.
+
+## Research waves, commits, and persistence
+
+Work in **coherent research waves**, not bookkeeping steps. A wave is a sustained attack on one first-gap mechanism through its dependent lemmas until a natural decision point: it advances, is repaired, is falsified, or reaches a new precise blocker.
+
+Do **not** update PLAN/proof graph, add controls, or commit after every scratch derivation or tiny supporting lemma. Keep scratch algebra, routine failed probes, bounded experiments, temporary scripts and intermediate notes ephemeral unless they become independently reusable.
+
+A durable checkpoint worth integrating and pushing is normally one of:
+
+- a theorem/lemma that materially advances or closes the current first gap;
+- an exact counterexample or obstruction that kills a live mechanism;
+- a reusable hostile control that prevents a known serious error;
+- a coherent cluster of dependent lemmas that closes a meaningful subdependency;
+- a route-changing repair, verified external premise, or frontier reassessment.
+
+At such a checkpoint, integrate the mathematical result and its authoritative frontier change in **one coherent commit** where practical, run only the checks relevant to the changed claim, commit and push, then continue immediately. If a long wave produces several independent durable deltas, checkpoint between them so useful progress is not left unpushed.
+
+Do not create commits whose only purpose is mirroring, refreshing, restating or serializing state already represented by the authoritative files. Positive lemmas do not automatically need regression controls.
+
+A theorem, obstruction, experiment or commit is a checkpoint, not a stopping condition. Continue toward the terminal mission while an executable distinct route remains.
+
+## Keep the machinery minimal
 
 There is **no generic executable game layer**. Do not recreate `research/game/`, snapshots, baseline models, generic replay/discriminate commands, or game-specific CI.
 
-Use the repository's existing exact checker scripts directly. Add a new checker/control only when it is a reusable hostile regression, exact counterexample, or discriminator that future agents are likely to violate. Positive lemmas do not automatically need controls.
-
-One mathematical delta should normally produce one coherent integration commit: proof/result + authoritative frontier update + any genuinely necessary reusable checker/control. Do not split one result into separate bookkeeping commits to integrate, freeze and refresh it.
+Use the repository's existing exact checker scripts directly. Add a new checker/control only when it is a reusable hostile regression, exact counterexample, or discriminator that future agents are genuinely likely to violate.
