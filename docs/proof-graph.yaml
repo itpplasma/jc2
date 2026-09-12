@@ -239,6 +239,13 @@ nodes:
     premise: the finite Kummer polynomial P_c(Y) is exactly the complete retained element B+S_- and lies in the original-plane fraction field
     result: gcd-of-exponents field equality descends Y^g by monic integrality and normality; c_*=2 with a nonzero odd retained mode has g=1, while g>1 reduces the common-power index
     boundary: canonical tails do not yet prove the exact finite-element identity, complete-expression rationality, or pole regularity; polynomial-part regularity alone is insufficient
+  - id: direct-full-kummer-stabilizer-descent
+    status: CONDITIONAL-AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/full-kummer-stabilizer-descent.md, research/general-pq-carry-20260911/check_full_kummer_stabilizer_descent.py]
+    depends_on: [direct-common-power-field-descent]
+    premise: the complete retained element T(Y)=B+S_- is an identified rational Kummer element in the original-plane fraction field
+    result: exact deck stabilizer gives C(A,T)=C(Y^g), and monic integrality plus plane normality descends Y^g; finite Laurent support gives g=gcd(N,E), while general rational tails require exact deck equality
+    boundary: does not prove the full-element identity, plane-field membership, or the nontrivial stabilizer needed for strict descent
   - id: direct-nonprimitive-positive-part-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/nonprimitive-positive-part-countercontrol.md, research/general-pq-carry-20260911/check_nonprimitive_positive_part_countercontrol.py]

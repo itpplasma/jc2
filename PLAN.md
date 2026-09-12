@@ -342,10 +342,11 @@ polynomial part. Therefore the advertised `3e-3` count, the two-ended
 are not currently established. Exact control:
 `check_nonprimitive_positive_part_countercontrol.py`.
 
-The conditional common-power descent remains available only after proving that
-the COMPLETE retained `B+S_-` is in the original-plane fraction field. A full
-source-equivariant Kummer-character/tail argument is the next target; no
-endpoint-support lattice is promoted in the meantime.
+The conditional common-power descent remains available only after identifying
+the COMPLETE retained `B+S_-` as a rational Kummer element and proving its
+original-plane field membership. The exact stabilizer consumer is recorded in
+`full-kummer-stabilizer-descent.md`; no endpoint-support lattice is promoted
+in the meantime.
 
 Conditionally, within a separately specified nonprimitive 2:3 stratum with a
 common endpoint exponent `c_*>1`, the lowest retained positive column has an
