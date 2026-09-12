@@ -61,7 +61,37 @@ The root-block cutoff for the four canonical rows is
 so the calculation is a finite exact block computation, not an infinite-tail
 truncation claim.
 
-## 3. Boundary
+## 3. Independent all-active calibration at p=3
+
+The same mechanism already occurs below the p=4 example, without a repeated
+factor in the polynomial being expanded. Take `p=3`, `q=5`, `beta=2`,
+
+    D=t^2+1,
+    C_0=C_1=t,
+    A=D^3+C_1D+C_0,                                    (4)
+
+and retain the modes `r=-2,-1,1,2,4,5` with
+
+    (a_-2,a_-1,a_1,a_2,a_4,a_5)
+      =(-5/243, 5/9, 0, 5/27, 0, 1).                   (5)
+
+Exact descending Euclidean carry gives
+
+    R_1=0,
+    R_2=0,
+    R_3=-136*t/2187.                                    (6)
+
+The result is stable when the raw compilation cutoff is increased from 8 to
+20. Here
+
+    A=t^6+3t^4+t^3+3t^2+2t+1,
+    disc_t(A)=-32911,                                   (7)
+
+so the collision is not explained by a repeated factor of `A`. This second
+calibration confirms that all-active digit collisions are already present in
+the smallest nontrivial full digit state.
+
+## 4. Boundary
 
 This is not a source-compatible Keller pair and is not a counterexample to
 JC2. It is an exact hostile control for the weaker implication

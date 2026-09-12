@@ -159,7 +159,7 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/multiple-digit-collision-countercontrol.md, research/general-pq-carry-20260911/check_multiple_digit_collision_countercontrol.py]
     depends_on: [direct-one-active-digit-producer-classification, direct-full-d-adic-state]
-    result: an exact p=4,q=7,beta=2 coefficient-algebra state with D=t^2+1 and three active digits has coincident deficit weight-six raw blocks, R1=R2=R3=0 and R4=t; the cutoff K=(3,5,6,7) is stable under extension
+    result: exact p=4,q=7,beta=2 and p=3,q=5,beta=2 coefficient-algebra states with all digits active have coincident raw deficit blocks and nonzero carriers after the pre-scalar rows vanish; the p=4 cutoff K=(3,5,6,7) and the p=3 replay are stable under extension, with the p=3 polynomial squarefree
     boundary: local multiple-digit collision control only; source characters, endpoint conditions and original-plane descent remain open
   - id: direct-long-bracket-row-countercontrol
     status: AUTHOR-PROOF-review-pending

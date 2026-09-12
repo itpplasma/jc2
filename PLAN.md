@@ -102,7 +102,10 @@ Magnus columns can have `R_1=R_2=R_3=0` and `R_4=t`. The raw deficit weight six
 already has three colliding multi-indices, so an index-by-index cancellation
 argument is unavailable. This is coefficient-algebra evidence only; source
 characters, both endpoints and original-plane descent remain untested. Replay:
-`check_multiple_digit_collision_countercontrol.py`.
+`check_multiple_digit_collision_countercontrol.py`. An independent `p=3,q=5`
+all-active calibration in the same replay has `R_1=R_2=0` and nonzero
+`R_3=-136t/2187` with squarefree `A`, so the collision mechanism is not tied to
+the p=4 factor pattern.
 
 The transport boundary is now deeper than any fixed finite row budget. With
 `H=z+gamma*x/6`, `V=gamma^2*z/6+x`, `U=H*V`, `R=H*S` and
