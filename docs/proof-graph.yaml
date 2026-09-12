@@ -239,6 +239,12 @@ nodes:
     premise: complete retained expression B+S_- lies in the original-plane fraction field
     result: gcd-of-exponents field equality descends Y^g by monic integrality and normality; c_*=2 with a nonzero odd retained mode has g=1, while g>1 reduces the common-power index
     boundary: canonical tails do not yet prove complete-expression rationality or pole regularity; the result is conditional and does not close c_*>1
+  - id: direct-kummer-endpoint-descent-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/kummer-endpoint-descent-countercontrol.md, research/general-pq-carry-20260911/check_kummer_endpoint_descent_countercontrol.py]
+    depends_on: [direct-common-power-field-descent]
+    result: a genuine polynomial Keller base with proper-power endpoint symbols and a regular negative Laurent tail can retain a nontrivial auxiliary Kummer character; endpoint powers do not imply B+S_- lies in the original-plane fraction field
+    boundary: auxiliary-cover control only, not a JC2 counterexample; source-equivariant two-ended annihilation of nontrivial characters remains open
   - id: direct-nonprimitive-order-resonances
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/nonprimitive-endpoint-order-resonances.md

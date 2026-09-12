@@ -1089,6 +1089,9 @@ digit-discriminant components.
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;
+   the exact Kummer endpoint control shows that two proper-power endpoint
+   symbols plus finite Laurent regularity do not supply the missing
+   `B+S_- in Frac(C[x,y])` premise.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
    row-recursion route;
