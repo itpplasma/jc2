@@ -109,3 +109,22 @@ truncations and several Laurent monomial `K` degrees.
 This closes the scalar-coupling question only for the displayed one-slice
 ansatz. Additional slices, other negative columns, nonlinear forcing and the
 opposite endpoint remain outside its scope.
+
+## Pure fixed-mode lattice extension
+
+The same cancellation is not limited to one retained mode. Let `I` be finite,
+choose `m_i` and `lambda_i`, and set
+
+    z_i=lambda_i*x^((3c-m_i)L)*K^(m_i-3c),
+    Ahat=K^(2c)*(1+sum_i z_i),
+    Bhat=K^(3c)*F(z_1,...,z_|I|),
+
+for any formal multivariate series `F`. Each mode satisfies
+`x*(z_i)_x=(3c-m_i)L*z_i` and
+`(z_i)_w=(m_i-3c)*(K'/K)*z_i`. The same weighted-bracket substitution cancels
+the coefficient of every `F_{z_i}` separately, so `E=0` identically.
+
+Therefore an all-pure-`K` fixed-mode lattice cannot carry the scalar Keller
+bracket, even with multiple retained modes. The remaining producer must use a
+normal slice outside this lattice, a genuine carry/nonlinear interaction, or
+an opposite-end relation.
