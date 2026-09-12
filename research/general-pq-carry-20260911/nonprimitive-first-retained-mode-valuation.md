@@ -108,13 +108,14 @@ At the beta5 `e=2` endpoint, `e'=1`; this recovers the already recorded
 Apply (6) at the zero and infinity endpoints. The global Magnus coefficients
 `a_ell` and hence the index `m` are shared, but the deformation terms are
 
-    C_0=[x^u]A_hat_0,
-    C_inf=[v^u]A_hat_inf,
+    C_0 and C_inf
 
-in two different local coefficient-field charts. The endpoint theorem gives
+for the first relevant local deformation coefficients of `A_hat` in the zero
+and infinity coefficient-field charts, respectively. The endpoint theorem
+gives
 
-    J_0^(e_0/c*max(0,2c-m)) | C_0,
-    J_inf^(e_inf/c*max(0,2c-m)) | C_inf,
+    J_0^((e_0/c)*max(0,2c-m)) | C_0,
+    J_inf^((e_inf/c)*max(0,2c-m)) | C_inf,
 
 when its no-cancellation hypothesis holds at both ends. It does **not** give
 `J_0^... J_inf^... | C` for one common polynomial `C`, because `C_0` and
@@ -134,4 +135,3 @@ The theorem retains every zero coefficient stratum. It neither forces a
 global `c`-th power nor closes the `c_*>1` branch. It supplies the exact local
 input needed for a future two-ended transition/descent argument and records
 why endpoint divisibility alone cannot be promoted to that argument.
-
