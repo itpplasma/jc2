@@ -1377,6 +1377,29 @@ carrier. The exact missing producer is therefore the carrier projection of
 this flux, using common-Magnus origin plus endpoint/plane constraints. Details:
 `research/general-pq-carry-20260911/scalar-carry-flux-invariant.md`.
 
+The full common-Magnus series admits a faithful Newton--Magnus bifiltration.
+With `E=sum_h C_h*D^(-(p-h))`, write
+`S=sum_m Theta_m(D)E^m`; the coefficient functions obey
+`D*partial_D Theta_m=p*(m*Theta_m+(m+1)*Theta_(m+1))`. A simultaneous hatted
+Newton initial form therefore gives a family-level elimination criterion on
+unique extremal faces, while retaining tied digit/carry paths, zero and
+discriminant strata, and later tails. The exact linked and coupled controls
+show that the tied-face moment kernel is real. The missing bridge is its
+elimination by the full pre-scalar ideal plus endpoint and plane-descent data.
+Replay: `check_g0_newton_magnus_bifiltration.py`; details:
+`g0-newton-magnus-bifiltration.md`.
+
+The common-Magnus flux bridge is now falsified by an exact coupled two-digit
+control. At `p=3,q=5,beta=2`, with `D=t^2+d`, `C_1=t`, and
+`C_0=lambda*t+mu`, a finite common support can be chosen so the complete
+pre-scalar rows satisfy `R_1=R_2=0` while `R_3=sigma*t` is generically
+nonzero. The quotient classes reproduce the same flux, so this is beyond the
+independently prescribed raw-block control. It deliberately lacks source
+character, endpoint, Keller and plane-descent hypotheses; the remaining G0
+bridge must use those constraints to eliminate coupled sums. Replay:
+`check_g0_coupled_two_digit_flux_countercontrol.py`; details:
+`g0-coupled-two-digit-flux-countercontrol.md`.
+
 The hatted Newton-width attack supplies a second symbolic filter. For every
 active digit `C_h=z^a t^b` with `h>=1`, the width
 `(p-h)n-floor(b*n/beta)` crosses any top index `q` in a row `1,...,p-1`; an
