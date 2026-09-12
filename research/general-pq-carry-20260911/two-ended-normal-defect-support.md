@@ -190,6 +190,12 @@ For the low saturated balances `rho_0=1,2,3,4`, (21) quantifies exactly how much
 
 The monomial infinity root `G_*=t^g` is a separate exact branch because the deck denominator bound `h<=g` does not constrain it. It must not be silently included in (19).
 
+The infinite pure-monomial balance control in
+`pure-monomial-infinity-balance-countercontrol.md` shows that this separate
+stratum is not deleted by endpoint support, endpoint trichotomy or spectral
+Kummer parity alone. Its first intermediate bracket row is the load-bearing
+test that rejects the displayed one-step square lift.
+
 The support theorem does not yet impose the scalar-bracket equations inside the finite polytope. The next universal target is:
 
 > combine the finite support (14) with the canonical tail/scalar equations to show that no nonzero N can occupy the two-ended polytope, or isolate the first finite support pattern which survives both ends.

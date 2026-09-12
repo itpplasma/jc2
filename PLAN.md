@@ -143,6 +143,16 @@ sub-scalar balance: `rho<5delta/3<2delta`, while `theta<alpha/beta` puts the
 support-emptying threshold above `2delta`. The saturated balance core therefore
 still needs two-ended transport or a non-scalar producer.
 
+The pure-monomial infinity stratum now has an exact infinite hostile control.
+For `(alpha,beta,d)=(4,5,4M)`, the saturated data and a one-step square lift
+meet the marked zero endpoint, strict total-degree loss at infinity, and the
+componentwise Kummer identity, including every zero-resultant component. The
+first leading bracket row vanishes, but the next row is
+`7M*gamma*T^3*E^2*(7E*T'+2T*E')`, nonzero before scalar order. Thus the recorded
+structural outputs do not collapse the defect; the missing bridge is universal
+intermediate-bracket transport on this pure-monomial/Kummer-degenerate stratum.
+Replay: `check_pure_monomial_infinity_balance_countercontrol.py`.
+
 The raw producer boundary is also explicit. An exact p=2,q=3,beta=2 block
 model has `R_1=0`, `R_2=sigma*t+rho` with `sigma!=0`, and nonzero square digit
 `C_0`; its source-compatible repair misses the required scalar monomial and
@@ -867,7 +877,9 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect
-   to disappear or force degree descent;
+   to disappear or force degree descent. The pure-monomial control shows that
+   intermediate bracket rows must be handled explicitly, including zero-
+   resultant components;
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;

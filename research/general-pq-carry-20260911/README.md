@@ -167,6 +167,11 @@ Read in this order:
     including its first saturated factor correction and a conditional
     scalar-depth factor criterion; it is a bridge, not a closure or
     polynomial-descent theorem.
+56. `pure-monomial-infinity-balance-countercontrol.md` — an infinite exact
+    square-lift family satisfying the saturated zero endpoint, pure-monomial
+    infinity degree pattern and degenerate Kummer relation, but rejected by
+    its first intermediate bracket row; it isolates the remaining transport
+    blocker.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts
