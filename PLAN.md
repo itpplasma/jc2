@@ -1237,6 +1237,18 @@ the required nonzero scalar slope. This is a family theorem, not merely the
 bounded replay `check_beta2_t_independent_digit_closure.py`; t-dependent
 digits, source/endpoints and original-plane descent remain open.
 
+The beta=2 source chart is now closed one step further, uniformly in arbitrary
+`p,q`. With `x=z^2`, `w=zt`, `D=t^2+d(x)` and every source-compatible digit
+`C_h=b_h(x)+w*a_h(x)`, the order-zero raw blocks are t-independent and the
+order-one blocks are at most linear in t, so neither jet has a quadratic
+Euclidean carry. Differentiating the full boundary syzygy and imposing all
+pre-scalar rows therefore forces the `z*t` coefficient of `R_p` to vanish;
+source parity would require that coefficient to be the first term of an odd
+`sigma(z)`. Thus the required `sigma=eta*z` is impossible. This removes beta=2
+from the source-compatible producer problem entirely; beta>=3, endpoint
+coupling and original-plane descent remain open. Replay:
+`check_beta2_source_linear_digit_closure.py`.
+
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
 `T_n,T_(n+beta),T_(n+2beta),...`; an exact depressed control `A=t^(beta*p)`

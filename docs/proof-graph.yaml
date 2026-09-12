@@ -179,6 +179,12 @@ nodes:
     depends_on: [direct-full-d-adic-state, direct-moving-D-p345-source-strata]
     result: for arbitrary p,q and every beta>=2 on the slice D=t^beta+d(x), all t-independent digits C_h(x) and all effective Magnus constants give t-independent raw blocks, hence no D Euclidean carry; the full boundary syzygy forces R_p=0 whenever the pre-scalar rows vanish, including p=2 unconditionally
     boundary: coefficient-field family theorem only; t-dependent digits, source-root/endpoints and original-plane polynomial descent remain open, and exact replay is not itself universal proof
+  - id: direct-beta2-source-linear-digit-closure
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/beta2-source-linear-digit-closure.md, research/general-pq-carry-20260911/check_beta2_source_linear_digit_closure.py]
+    depends_on: [direct-t-independent-digit-closure, direct-full-d-adic-state]
+    result: for arbitrary p,q in the depressed source chart x=z^2,w=zt,D=t^2+d(x), every source-compatible digit C_h=b_h(x)+w*a_h(x) has no Euclidean carry through source orders z^0,z^1; the full boundary syzygy and pre-scalar rows force the z*t scalar carrier in R_p to vanish
+    boundary: coefficient-field/source-chart family theorem only; beta>=3, endpoint coupling and original-plane polynomial descent remain open, and no post-scalar tail is truncated
   - id: direct-long-bracket-row-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/long-bracket-row-countercontrol.md, research/general-pq-carry-20260911/check_long_bracket_row_countercontrol.py]
