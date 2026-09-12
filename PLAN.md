@@ -1210,8 +1210,12 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     every correction term is `w^2`-divisible, so a nonzero constant row still
     cannot be cancelled by a moving remainder. `R_2` first enters full square
     compatibility at `x^(4h)`, so this is not a completed moving-remainder
-    lift; higher corrections, general moving remainders and global
-    endpoint/descent conditions still carry the unresolved burden.
+    lift. More generally, for the retained `D=T^2*S*E^2` family, the exact
+    `x^(2h)` bracket row with arbitrary homogeneous `A_2,L_2` and moving
+    `R_2` lies in the ideal `(E)`, so nonconstant `E` cannot produce a unit
+    scalar at that row. Higher corrections, later scalar order, the unit-`E`
+    slice and global endpoint/descent conditions still carry the unresolved
+    burden.
    The resonant first-row control `7h=4delta`, `a=u=v=0,b=1` satisfies both
    displayed first rows but fails this test for nonconstant `S`; the next
     square row kills that survivor when `T` is nonconstant and `gcd(T,S)=1`.

@@ -148,6 +148,42 @@ only at `3delta=5h`. This is a necessary next-row obstruction, not a completed
 moving-remainder lift; higher rows and moving remainders in the general
 `T,S,E` family remain open.
 
+## 3B. General moving-remainder ideal obstruction at `z^2`
+
+Retain the common-factor family of section 2 and allow arbitrary homogeneous
+second square corrections
+
+    a_2=T A_2,
+    u_2=(3/gamma)S A_2+T L_2,
+    v_2=(gamma^2/3)S L_2,
+
+with arbitrary `A_2,L_2 in C[w]`, together with an arbitrary moving remainder
+`R=r+z^2 B_2+...`. These are the complete polynomial solutions of the
+homogeneous `z^2` square row; `B_2` is free there. Let `B_2^br` denote the
+coefficient of `z^2` in the normalized bracket, to distinguish it from the
+remainder coefficient `B_2`.
+
+Direct expansion with `rho=2h` gives
+
+    B_2^br = K
+      -(2delta-2h)n v_2' +(4h-2delta)u_2 q'
+      +(3delta-4h)u_2' q -(6h-3delta)n'v_2
+      +2delta G B_2' -2(2h-delta)a_2 r'
+      +4(4h-2delta)G'B_2 -2(4delta-6h)a_2'r,       (10B)
+
+where `K` is the exact affine-family term in (4):
+
+    K=(gamma^2/3)S^4E * (
+      (3delta-5h)SE T' - hTE S' +(delta-2h)TS E').
+
+Every term in (10B) lies in the principal ideal `E*C[w]`: `u,v` contribute
+the factor `E`, while `n,q,G,r` have factor `E^2` and their derivatives still
+have factor `E`; the same holds for `K`. Hence, if `E` is nonconstant, this
+entire `z^2` row cannot be a nonzero scalar in `C[w]`, even with arbitrary
+`A_2,L_2` and moving `B_2`. This is an exact ideal obstruction, not a
+classification of later rows. The unit case `E in C^*`, later scalar order,
+higher corrections, endpoint matching and plane descent remain open.
+
 ## 4. Why this is not a JC2 construction
 
 At resonance write `h=3k`, `delta=5k`, and `v=w/x^k`. Undoing the normalized
