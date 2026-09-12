@@ -108,7 +108,7 @@ individual displayed row is cutoff-independent.
 `check_moving_D_p345_source_strata.py` reports:
 
 ```text
-p=3 moving-D top layer: [z^12]R1 = 5*a01^4/243
+p=3 moving-D top layer: [z^12]R1 = 5*a11^4/243
 p=3,4,5 moving-D source strata: exact rational rank replay
 p=3 layer=quadratic: shape=(44, 6), rank=6; extended_shape=(44, 6), extended_rank=6
 p=3 layer=linear: shape=(30, 6), rank=6; extended_shape=(30, 6), extended_rank=6
