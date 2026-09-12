@@ -234,6 +234,10 @@ Read in this order:
     nonsquare `R`-jet kills the first bracket row on a zero-resultant stratum;
     the second row is explicitly nonzero. Replay:
     `check_delayed_r_jet_bracket_countercontrol.py`.
+69. `deep-common-factor-bracket-countercontrol.md` — an explicit common-factor
+    lift kills bracket rows `x^0` through `x^9`; the order-ten constant part
+    is `gamma/72` and cannot be changed by fresh polynomial order-ten jets.
+    Replay: `check_deep_common_factor_bracket_countercontrol.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

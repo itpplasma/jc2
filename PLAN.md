@@ -283,6 +283,15 @@ the missing theorem must transport delayed `R` jets at the first nonzero defect
 order, retaining zero-resultant components. Replay:
 `check_delayed_r_jet_bracket_countercontrol.py`.
 
+The deeper common-factor replay pushes this boundary past nine intermediate
+rows. With `H=w+gamma*x/6`, `U=H*V`, `R=H*S`, and
+`Q=H*V^2-x^2*S`, explicit polynomial `S`-jets give
+`[x^j]B=0` for `0<=j<=9`, but `[x^10 w^0]B=gamma/72`, independently of fresh
+polynomial order-ten `V,S` jets. This is a reusable exact hostile control, not
+a Keller branch; universal transport must still use all rows, both endpoints,
+source characters and plane descent. Replay:
+`check_deep_common_factor_bracket_countercontrol.py`.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:
