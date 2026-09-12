@@ -39,7 +39,40 @@ in `research/counterexample-target-20260910/TARGET.md`; the two cheapest are
     (alpha,beta,p,q)=(4,5,8,12),
     (alpha,beta,p,q)=(5,7,6,9).
 
-Cost ordering is a research heuristic only and never narrows the terminal
+### Literature status of the cheapest tuples — updated 12 September 2026
+
+Both cheapest tuples have ordinary total-degree pair `(72,108)`:
+
+    8*(4+5)=72,   12*(4+5)=108,
+    6*(5+7)=72,    9*(5+7)=108.
+
+Guccione--Guccione--Horruitiner--Valqui, arXiv:2204.14178 (2022), discard all
+hypothetical plane-counterexample degree pairs with maximum degree below 125
+except `(72,108)` and its transpose. The public 2026 record then contains exact
+exclusions of that residual degree pair. The current scoped priority record is
+B. Helali, *Exact Computer-Assisted Exclusion of the (72,108) Frontier in the
+Two-Dimensional Jacobian Problem*, released 21 July 2026,
+DOI `10.5281/zenodo.21479814`; later independent structural/exact treatments
+include `wstrinz/plane-jacobian-72-108`, `Kakarottoooo/jacobian-2d-research`
+and the 3 August 2026 SuperMind degree-125 treatment. See
+`research/general-pq-carry-20260911/LITERATURE.md` and `PROVENANCE.md` for the
+scoped audit and explicit source-confidence boundary.
+
+**Therefore `(4,5,8,12)` / `(5,7,6,9)` beta5/beta7 work is regression,
+mechanism testing and independent structural refinement, not the live global
+JC2 degree frontier.** No fixed-tuple closure in total degree `(72,108)` may be
+advertised as the first exclusion of that degree pair or as the first raising
+of the lower degree frontier from 108 to 125.
+
+The live novelty/frontier allocation is family-level: arbitrary-`p,q`
+tail-to-digit production, universal endpoint/order structure, saturated balance
+and factor-lattice control, two-ended transport, nonprimitive endpoint closure,
+and higher-band mechanisms that apply beyond `(72,108)`. The August 2026
+`(75,125)` public draft by W. Strinz is an important next-frontier stress test:
+it reports exact root-jet obstructions but still has nonempty
+positive-dimensional deeper-contact strata and does not close `(75,125)`.
+
+Cost ordering remains a research heuristic only and never narrows the terminal
 quantifiers.
 
 ## Universal D-adic framework
@@ -110,9 +143,10 @@ same nontrivial divisor of d at both ends. Nonprimitive order-resonance lattices
 are CONDITIONAL on the positive part already having square-core form; they are
 not applied to retained-column `c_*>1` branches.
 
-For the cheapest nonprimitive beta5 `e=2` endpoint, the first retained-column
-variation now couples directly to zero negative tail. With `A=J^4+epsilon C`
-and all constants `a10,a6,a2` retained,
+For the cheapest nonprimitive beta5 `e=2` endpoint, retained now only as a
+regression/stress-test model, the first retained-column variation couples
+directly to zero negative tail. With `A=J^4+epsilon C` and all constants
+`a10,a6,a2` retained,
 
     J^3 | C(5a10J^4+3a6J^2+a2).
 
@@ -254,9 +288,9 @@ Consequences for the eight recorded minimal-degree tuples:
   `(4,5,8,12)`;
 - each of the other five tuples has at most one delayed normal order.
 
-For the current beta5,s14 frontier, `delta=4`. Hence the formerly open
-`a>=20` branch is now completely deleted. The only endpoint types produced by
-the trichotomy are balance orders `a=3,6,9,12,15,18`; later jet arguments close
+For the beta5,s14 regression model, `delta=4`. Hence the formerly open
+`a>=20` branch is completely deleted. The only endpoint types produced by the
+trichotomy are balance orders `a=3,6,9,12,15,18`; later jet arguments close
 `a=3,6,9,18`, while the constant-tail `a=16` and the scalar equality/delayed
 branches are removed by the absorption and scalar-equality theorems below.
 
@@ -538,7 +572,7 @@ one has exactly
 
 All zero-resultant strata are retained. At beta5 (`g=20`), every nonzero
 resultant survivor has even positive `ord_x Res(Hhat,V)`; computing this contact
-order on the saturated family is the next exact discriminator.
+order on the saturated family remains a useful regression discriminator.
 
 ## NEW: global spectral Kummer class
 
@@ -584,7 +618,7 @@ theorem below.
 **Current universal target:** start from the forced saturation family and prove
 that its bounded defect is incompatible with the marked factor and opposite
 proper-power endpoint, or that it must be a cube. Success would kill all
-remaining nonresonant balance orders at once. The second target is now the
+remaining nonresonant balance orders at once. The second target is the general
 scalar equality `3rho=5delta`; constant-tail branches away from that equality
 are absorbed or excluded by the next-order theorem below.
 
@@ -610,7 +644,7 @@ Consequently every odd nonresonant balance has the global form
 This retains roots common with `r` as the bounded defect support; it is not a
 claim that `E` vanishes. For beta5,s14, `a=9,rho=3` has `deg r<=2`, so `deg E`
 is forced to `{2,8}` (and `a=15,rho=5` receives the same sixth-power
-factorization with its actual remainder degree). The new exact replay is
+factorization with its actual remainder degree). The exact replay is
 `check_odd_balance_sixth_power_defect.py`.
 
 The odd balances are now a sixth-power/opposite-end problem: combine the marked
@@ -679,8 +713,11 @@ mechanism now contributes no independent endpoint type. Its exact replay is
 
 ## Closed/regression packets
 
-The following remain valid checkpoints but are no longer the live allocation:
+The following remain valid checkpoints but are not the live global allocation:
 
+- **all fixed beta5/beta7 work at `(4,5,8,12)` and `(5,7,6,9)` is now explicitly
+  regression/mechanism-testing work because both tuples lie in the externally
+  excluded `(72,108)` degree pair;**
 - beta5,s12 degree-five torsion and complete degree-ten branch at
   `(4,5,8,12)`;
 - beta7,s13 degree-seven and degree-fourteen spectral branches at
@@ -690,15 +727,16 @@ The following remain valid checkpoints but are no longer the live allocation:
 - the perfect-square valuation window at the two cheapest tuples;
 - the scalar quartic degree-four intermediate field diagnostic.
 
-## Beta7 threshold checkpoint
+## Beta7 threshold checkpoint — regression only
 
 At `(alpha,beta,p,q)=(5,7,6,9)`, the AUTHOR-PROOF packet
 `primitive-zero-lambda-beta7-s14-plane-descent.md` and
 `primitive-zero-lambda-beta7-s14-closure.md` claims the complete `s=14` branch
 empty using plane descent, odd resultant parity, Mason--Stothers and endpoint
-UFD factorization. Independent review is pending; beta7 `s>=15` remains open.
-This packet is a regression/checkpoint, not a substitute for a universal
-higher-band theorem.
+UFD factorization. Independent review is pending. This packet is retained only
+as a regression/checkpoint and test of the universal machinery; pursuing
+`beta7 s>=15` has no global-frontier priority unless it yields a family theorem
+that applies outside the externally excluded `(72,108)` degree pair.
 
 ## Boundary-route contact compatibility
 
@@ -713,30 +751,44 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ## Current first unresolved dependencies
 
-### Cheap discriminator
+### Global-frontier allocation
 
-1. **beta5,d=4,g=20,s=14**: `a=3`, `a=6`, `a=9`, and `a=18` are closed by
-   exact square/bracket arguments; `a=12` has an exact
-   aligned/five-strict/triple-continuum jet list, a killed minimal triple
-   cascade, and an off-defect local closure `rad(T)|D`; shared roots remain.
-   `a=15` remains the deeper odd sixth-power core. Scalar equality and the
-   `a=16` constant-tail branch are also eliminated;
-2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
-   variable-tail confinement before any further coefficient recursion;
-3. nonprimitive perfect-power endpoint branches at the cheapest tuple; the
-   primitive `lambda!=0` split is removable by target translation.
+1. **arbitrary-p,q digit producer:** prove tail-to-digit-defect
+   divisibility/degree loss from the canonical pre-scalar equations without
+   specializing to the externally closed `(72,108)` degree pair;
+2. **two-ended transport of the saturated balance family:** combine the UFD
+   parametrization/factor lattice, infinity Newton data and spectral Kummer
+   class to force the bounded defect to disappear or force degree descent;
+3. **nonprimitive perfect-power endpoints:** close the retained positive
+   fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
+   removable by constant target translation;
+4. **universal higher-band closure:** extend integral/plane descent or another
+   genuinely family-level mechanism without reviving the falsified unbounded
+   row-recursion route;
+5. **external stress test beyond 72/108:** whenever a proposed family theorem
+   is concrete enough, test its hypotheses/conclusion against the published
+   standard-pair machinery and the public `(75,125)` carrier/deeper-contact
+   model. Failure there is a mechanism discriminator, not a reason to weaken
+   the terminal quantifiers.
+
+### Regression discriminators
+
+The beta5 `a=12` shared-root problem left by the new off-defect closure, beta5
+`a=15` fresh `h5 mod U` carrier, beta7 higher-band continuation and
+cheapest-tuple nonprimitive jets remain useful exact laboratories. They are not
+terminal dependencies by themselves. Work on them only when they test or supply
+one of the family-level producers above.
 
 ### Terminal leverage
 
-A. constrain the fresh `h5 mod U` carrier in the `a=15` universal scalar
-   convolution by transporting factorization to the opposite endpoint or by
-   controlling later normal support (leading support is non-discriminating);
-B. close the shared `D,T` roots left by the `a=12` off-defect theorem, or
-   transport the saturated factorization to the opposite endpoint;
-C. apply the infinity Newton or spectral Kummer mechanism to the forced
-   saturated factor lattice at both proper-power endpoints;
-D. close nonprimitive perfect-power endpoints; primitive `lambda!=0` has been
-   reduced to `lambda=0` by target translation;
+A. transport factorization to the opposite endpoint or control later normal
+   support strongly enough to force bounded-defect collapse in arbitrary
+   admissible families;
+B. prove an independent one-sided stability theorem that, combined with the
+   universal scalar defect escape, forces `deg D<=1`;
+C. convert the spectral Kummer class/Picard obstruction into an actual
+   two-ended divisor theorem on the normalized moving spectral curve;
+D. close nonprimitive positive-mode lattices for `c_*>1`;
 E. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss;
 F. extend plane/integral descent mechanisms to higher bands without reviving
    the falsified row-recursion hypothesis.
