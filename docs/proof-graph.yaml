@@ -91,6 +91,12 @@ nodes:
     depends_on: [same-normalization-infinity, conductor-companion]
     result: at an infinity contact with divisor Z, k_Z+(D-3)a_Z-b_Z=N_j-2; components meeting the same Z have equal conductor lengths
     boundary: equality survives blowups; even regularity leaves N_j=2, so no boundary exclusion follows
+  - id: boundary-semigroup-contact-obstruction
+    status: FALSIFIED-SCOPED
+    files: [research/boundary-semigroup-contact-obstruction-20260912.md, research/check_boundary_semigroup_contact.py]
+    depends_on: [same-normalization-contact-compatibility]
+    result: nodal and cuspidal c=2 equality models, higher numerical semigroups, arbitrary finite transverse ramification controls, and every fixed-D positive two-ended contact split are exact
+    boundary: these controls are not Keller maps; semigroup/conductor/ramification/blowup data alone cannot yield the missing strict fixed-Keller inequality, so the determinant-one and original-plane hypotheses must enter explicitly
   - id: nonlinear-control-fibers
     status: AUTHOR-PROOF-review-pending
     file: docs/nonlinear-triangular-target-fibers.md
@@ -223,9 +229,9 @@ nodes:
   - id: direct-two-ended-nonprimitive-intersection
     status: OPEN
     file: research/general-pq-carry-20260911/two-ended-nonprimitive-mode-intersection.md
-    depends_on: [direct-nonprimitive-mode-lattice]
-    result: the lcm bookkeeping is conditional on valid one-end support restrictions; the unconditional two-ended intersection and c_*=1 reduction are not established
-    boundary: a full-element Kummer-character/tail argument is required before endpoint lattice intersection can be used
+    depends_on: [direct-cstar-kummer-endpoint-theorem]
+    result: the exact two-ended problem must use one global complete retained element, full source/Kummer projections, and explicit plane descent at both endpoint charts; the old lcm intersection is not promoted
+    boundary: construction of the exact global element, identification of the plane fixed subgroup, and two-ended projector vanishing remain open
   - id: direct-nonprimitive-first-retained-mode-valuation
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_nonprimitive_first_retained_mode_valuation.py]
@@ -246,6 +252,13 @@ nodes:
     premise: the complete retained element T(Y)=B+S_- is an identified rational Kummer element in the original-plane fraction field
     result: exact deck stabilizer gives C(A,T)=C(Y^g), and monic integrality plus plane normality descends Y^g; finite Laurent support gives g=gcd(N,E), while general rational tails require exact deck equality and all nontrivial Fourier projections must vanish for base-field membership
     boundary: does not prove the full-element identity, plane-field membership, or Kummer-character annihilation; source invariance and endpoint regularity alone are explicitly insufficient
+  - id: direct-cstar-kummer-endpoint-theorem
+    status: CONDITIONAL-AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/cstar-kummer-endpoint-theorem.md, research/general-pq-carry-20260911/check_cstar_kummer_endpoint_theorem.py]
+    depends_on: [direct-full-kummer-stabilizer-descent, direct-nonprimitive-positive-part-countercontrol]
+    premise: c_*>1 common endpoint powers, an exact complete retained Kummer element, explicit full source/Kummer projectors (or direct original-plane field membership), and a normal original plane ring containing A
+    result: zero coefficients are retained exactly; the nonzero exact support or rational deck stabilizer gives g; full character vanishing is the exact membership test; if A,T lie in the original plane fraction field, Y^g is in the original plane by monic integrality and normality
+    boundary: endpoint symbols, selected-sheet regularity, source covariance, and positive-part data do not establish the projector vanishing or exact complete-tail/plane-field hypotheses; no lattice count or c_*=1 reduction is promoted
   - id: direct-nonprimitive-positive-part-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/nonprimitive-positive-part-countercontrol.md, research/general-pq-carry-20260911/check_nonprimitive_positive_part_countercontrol.py]

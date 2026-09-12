@@ -395,6 +395,32 @@ negative tail are unproved. The exact survivor `A=J^4+epsilon J^3`, `P=Y^6+Y^5` 
 the first pole only at order six, with coefficient
 `7(64J+55)/(65536J)`. Replay: `check_common_power_field_descent.py`.
 
+The repaired theorem now states the weakest exact `c_*>1` endpoint consumer in
+`cstar-kummer-endpoint-theorem.md`. Set `N=2c_*`, keep the complete retained
+`T=B+S_-` in the exact Kummer field, and form every projection
+
+    Pi_j(T)=(1/N) sum_k zeta^(-jk) sigma^k(T).
+
+With a commuting finite source action, use the joint projectors and require
+vanishing of every character nontrivial on the explicitly identified original
+plane fixed subgroup. This is the exact field-membership condition; source
+invariance alone only commutes with the Kummer projections. For finite `T`,
+the active support is formed after deleting zero coefficients, and
+
+    g=gcd(2c_*, 3c_*, {ell:a_ell!=0}).
+
+No lattice is inferred from a fractional positive part. If `A` is polynomial
+and the exact field containment `K(A,T) subset Frac(C[x,y])` holds, then `Y^g`
+is in that field and the monic equation `(Y^g)^(2c_*/g)=A` plus normality gives
+`Y^g in C[x,y]`. The all-zero lower stratum and every zero coefficient remain
+valid cases. A pole-budget eigenspace vanishing statement is recorded only as
+a sufficient certificate for the full projector condition. Replay:
+`check_cstar_kummer_endpoint_theorem.py`.
+
+This repair does not construct the exact `T`, identify the global
+source/Kummer fixed subgroup, or prove its two-ended projector vanishing; the
+nonprimitive lane remains OPEN.
+
 For the cheapest nonprimitive beta5 `e=2` endpoint, retained now only as a
 regression/stress-test model, the first retained-column variation couples
 directly to zero negative tail. With `A=J^4+epsilon C` and all constants
@@ -1070,6 +1096,18 @@ Components meeting the same `Z` have equal conductor lengths. This balances
 under blowup and gives no exclusion; even infinity regularity leaves `N_j=2`
 (`f_j=1,c_i=2`). The missing input is an inequality forbidding these contacts
 on the fixed resolved Keller map, not another canonical-degree calculation.
+
+The boundary semigroup audit now makes this limitation exact. The irreducible
+nodal cubic `s^2-r^2-4r^3=0` and the cusp `(r,s)=(t^2,t^3)` both have affine
+conductor degree `c=2`, `delta=1`, projective degree three, one smooth place at
+infinity, and `N=2`. Higher `<a,b>` cusp semigroups give
+`c=(a-1)(b-1)` and finite controls with arbitrary generic transverse
+ramification. Independently, the two-ended contact rings realize every
+positive split `r+s=D` at fixed transition degree. Thus semigroup, conductor,
+ramification and blowup bookkeeping alone cannot supply the missing strict
+inequality; a determinant-one/fixed-original-plane input is necessary. The
+exact replay is `research/check_boundary_semigroup_contact.py`, with scope and
+non-claims in `research/boundary-semigroup-contact-obstruction-20260912.md`.
 
 ## Current first unresolved dependencies
 

@@ -74,6 +74,10 @@ Read in this order:
     arithmetic bookkeeping but do not currently establish a surviving-mode
     lattice or the `c_*=1` square-core reduction. See
     `nonprimitive-positive-part-countercontrol.md`.
+25a. `cstar-kummer-endpoint-theorem.md` — repaired `c_*>1` endpoint consumer:
+    full source/Kummer projections, zero-coefficient strata, exact stabilizer,
+    and explicit normal plane descent; all complete-tail and projector
+    hypotheses remain conditional.
 26. `nonprimitive-endpoint-order-resonances.md` — conditional finite resonance
     lattice once the positive part is already in square-core form.
 27. `odd-balance-sixth-power-defect.md` — branchwise parity at odd
