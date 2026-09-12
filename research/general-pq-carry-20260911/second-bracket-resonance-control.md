@@ -120,6 +120,32 @@ This only controls the displayed monomial stratum with `R` fixed. It does not
 classify second corrections with a moving remainder, or the general
 `T,S,E` family.
 
+## 3A. Moving-remainder extension at the scalar row
+
+For the scalar slice `T=w`, `S=E=1`, allow the homogeneous second square row
+and a moving remainder at the same order:
+
+    H_2=w A_2,
+    N_2=(3/gamma)A_2+w L_2,
+    Q_2=(gamma^2/3)L_2,
+    R_2=B_2,
+
+with `A_2,L_2,B_2 in C[w]`. Direct expansion of the same normalized bracket
+gives its `x^(2h)` coefficient as
+
+    delta w^3 A_2' + 2(20h-11delta)w^2 A_2
+      -gamma delta w^4 L_2'
+      +gamma(21delta-40h)w^3 L_2
+      +2delta w^5 B_2'
+      +40(2h-delta)w^4 B_2
+      -(gamma^2/3)(5h-3delta).                         (10A)
+
+The new `B_2` terms are divisible by `w^4`; all correction terms remain
+divisible by `w^2`. Therefore a nonzero constant scalar at this row still
+cannot be cancelled by a moving remainder: the constant obstruction vanishes
+only at `3delta=5h`. This closes the next-row scalar-slice case, not higher
+rows or moving remainders in the general `T,S,E` family.
+
 ## 4. Why this is not a JC2 construction
 
 At resonance write `h=3k`, `delta=5k`, and `v=w/x^k`. Undoing the normalized

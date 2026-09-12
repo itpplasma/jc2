@@ -134,6 +134,38 @@ def bracket(H, N, Q, R, h, delta):
     return add(nq, scale(hr, -2))
 
 
+def shift_x(poly, amount):
+    return {(i + amount, j): coefficient for (i, j), coefficient in poly.items()}
+
+
+def second_row_candidate(h, A2, L2, B2):
+    H, N, Q, R = candidate(h)
+    H2 = mul(monomial(0, 1), A2)
+    N2 = add(scale(A2, GAMMA2 / 12), mul(monomial(0, 1), L2))
+    Q2 = scale(L2, GAMMA2 / 3)
+    return (
+        add(H, shift_x(H2, 2 * h)),
+        add(N, shift_x(N2, 2 * h)),
+        add(Q, shift_x(Q2, 2 * h)),
+        add(R, shift_x(B2, 2 * h)),
+    )
+
+
+def second_row_expected(h, delta, A2, L2, B2):
+    correction = add(
+        scale(mul(monomial(0, 3), dw(A2)), delta),
+        scale(mul(monomial(0, 2), A2), 2 * (20 * h - 11 * delta)),
+        scale(mul(monomial(0, 4), dw(L2)), -GAMMA * delta),
+        scale(mul(monomial(0, 3), L2), GAMMA * (21 * delta - 40 * h)),
+        scale(mul(monomial(0, 5), dw(B2)), 2 * delta),
+        scale(mul(monomial(0, 4), B2), 40 * (2 * h - delta)),
+    )
+    return add(
+        shift_x(correction, 2 * h),
+        scale(monomial(2 * h, 0), -(GAMMA2 / 3) * (5 * h - 3 * delta)),
+    )
+
+
 for h, delta in ((1, 1), (3, 4), (3, 5)):
     H, N, Q, R = candidate(h)
     square_defect = add(
@@ -145,6 +177,21 @@ for h, delta in ((1, 1), (3, 4), (3, 5)):
     actual = bracket(H, N, Q, R, h, delta)
     expected = scale(monomial(2 * h, 0), GAMMA2 / 3 * (3 * delta - 5 * h))
     assert actual == expected, (h, delta, actual, expected)
+
+
+for h, delta in ((1, 1), (3, 4), (4, 7), (6, 11)):
+    for A2, L2, B2 in (
+        (monomial(0, 0), {}, {}),
+        (add(monomial(0, 2), monomial(0, 0)), monomial(0, 1), monomial(0, 3)),
+    ):
+        H2, N2, Q2, R2 = second_row_candidate(h, A2, L2, B2)
+        actual = {
+            exponent: coefficient
+            for exponent, coefficient in bracket(H2, N2, Q2, R2, h, delta).items()
+            if exponent[0] == 2 * h
+        }
+        expected = second_row_expected(h, delta, A2, L2, B2)
+        assert actual == expected, (h, delta, actual, expected)
 
 H, N, Q, R = candidate(3)
 assert bracket(H, N, Q, R, 3, 5) == {}
