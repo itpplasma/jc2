@@ -185,6 +185,12 @@ nodes:
     depends_on: [direct-t-independent-digit-closure, direct-full-d-adic-state]
     result: for arbitrary p,q in the depressed source chart x=z^2,w=zt,D=t^2+d(x), every source-compatible digit C_h=b_h(x)+w*a_h(x) has no Euclidean carry through source orders z^0,z^1; the full boundary syzygy and pre-scalar rows force the z*t scalar carrier in R_p to vanish
     boundary: coefficient-field/source-chart family theorem only; beta>=3, endpoint coupling and original-plane polynomial descent remain open, and no post-scalar tail is truncated
+  - id: direct-unscaled-source-polynomial-chart-closure
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/unscaled-source-polynomial-chart-closure.md, research/general-pq-carry-20260911/check_unscaled_source_polynomial_chart_closure.py]
+    depends_on: [direct-beta2-source-linear-digit-closure, direct-full-d-adic-state]
+    result: for arbitrary coprime alpha<beta and arbitrary p,q, lower D and all digits in the unscaled chart C[x,w] with x=z^beta,w=z^(beta-alpha)t have t-independent order-zero blocks and a linear first source jet with no Euclidean carry; the full boundary syzygy kills a nonzero first z^(beta-alpha)*t scalar carrier
+    boundary: closes only the unscaled nonnegative source chart; actual signed-strip branches may have Laurent/hatted coefficients, and endpoint coupling, discriminant/singular strata and original-plane fixed-field attachment remain open
   - id: direct-long-bracket-row-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/long-bracket-row-countercontrol.md, research/general-pq-carry-20260911/check_long_bracket_row_countercontrol.py]

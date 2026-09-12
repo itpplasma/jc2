@@ -1249,6 +1249,17 @@ from the source-compatible producer problem entirely; beta>=3, endpoint
 coupling and original-plane descent remain open. Replay:
 `check_beta2_source_linear_digit_closure.py`.
 
+The same first-source-jet argument now closes the entire unscaled nonnegative
+source chart for arbitrary `beta,alpha,p,q`: with `x=z^beta`,
+`w=z^(beta-alpha)t`, lower `D` and all digits in `C[x,w]`, the first possible
+t-dependent jet is linear in `t` and has no Euclidean carry. The full boundary
+syzygy and the zero pre-scalar rows therefore kill the required first
+`z^(beta-alpha)*t` carrier, including all moving-`D`, multi-digit and zero
+strata. This is a genuine family theorem but its chart is not yet known to
+contain every actual signed-strip branch; Laurent/hatted coefficients,
+discriminant components and G1 attachment remain. Replay:
+`check_unscaled_source_polynomial_chart_closure.py`.
+
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
 `T_n,T_(n+beta),T_(n+2beta),...`; an exact depressed control `A=t^(beta*p)`
