@@ -1054,6 +1054,13 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    in the 2:3 case its square defect is `N=X`. The first nonscalar bracket
    row precedes that scalar row, so endpoint/source/scalar data do not suffice.
    Replay: `check_original_plane_nonprimitive_scalar_hostile_family.py`.
+   The exact hatted row is now isolated in the pure-even-core stratum:
+   if `A_0=K_0^p`, `B_0=K_0^q` and the first odd coefficients are
+   `A_(p*Delta+1)=a`, `B_(p*Delta+1)=b`, Keller constancy forces
+   `b=(q/p)K_0^(q-p)a` unless `K_0` is a retained `Delta`-th-power stratum;
+   the hostile family has `(a,b)=(1,0)` and fails this row. This is a
+   restricted first-row syzygy, not the general simultaneous-transport lemma.
+   Replay: `check_first_nonscalar_hatted_row.py`.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
    row-recursion route;
