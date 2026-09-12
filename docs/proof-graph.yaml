@@ -252,6 +252,13 @@ nodes:
     premise: the complete retained element T(Y)=B+S_- is an identified rational Kummer element in the original-plane fraction field
     result: exact deck stabilizer gives C(A,T)=C(Y^g), and monic integrality plus plane normality descends Y^g; finite Laurent support gives g=gcd(N,E), while general rational tails require exact deck equality and all nontrivial Fourier projections must vanish for base-field membership
     boundary: does not prove the full-element identity, plane-field membership, or Kummer-character annihilation; source invariance and endpoint regularity alone are explicitly insufficient
+  - id: direct-keller-kernel-complete-tail-obstruction
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/keller-kernel-complete-tail-obstruction.md, research/general-pq-carry-20260911/check_keller_kernel_complete_tail_obstruction.py]
+    depends_on: [direct-full-kummer-stabilizer-descent]
+    premise: an actual polynomial Keller pair (P,Q) and a complete retained element T in Frac(C[x,y]) with J(P,T)=J(P,Q), together with affine regularity of T
+    result: the generic-fiber derivation kernel gives T-Q=h(P) with h in C(P), and affine pole regularity forces h in C[P], so the retained element is polynomial
+    boundary: canonical tails do not yet construct T=B+S_- in Frac(C[x,y]) or prove its affine regularity; this is a conditional consumer, not a JC2 counterexample or unrestricted descent theorem
   - id: direct-cstar-kummer-endpoint-theorem
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/cstar-kummer-endpoint-theorem.md, research/general-pq-carry-20260911/check_cstar_kummer_endpoint_theorem.py]
@@ -535,6 +542,12 @@ nodes:
     depends_on: [direct-universal-balance-sigma-transport]
     result: at every nonresonant prime of T, G-divisibility of the first Sigma correction forces ord_pi(D)>=ord_pi(T)+1; at scalar coincidence this is exactly G|K iff T|D, while a source-compatible non-scalar resonant family shows the equivalence cannot be generalized naively
     boundary: conditional on G-divisibility of the transport term and the saturated factor form; it does not prove that hypothesis or global plane descent
+  - id: direct-non-scalar-sigma-gcd-invariant
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/non-scalar-sigma-gcd-invariant-20260912.md, research/general-pq-carry-20260911/check_non_scalar_sigma_gcd_invariant.py]
+    depends_on: [direct-universal-balance-sigma-transport]
+    result: for k!=rho, the exact order-rho congruence has the coefficient-free obstruction gcd(G,G')|K_rho; a source-compatible resonant family has G|K_rho and defeats T|D, T*rad(T)|D, and every fixed-power derivative-gcd repair
+    boundary: pre-scalar transport hypotheses and saturated leading data are conditional; the control is not a Keller branch and leaves opposite-end, higher-jet, character, and original-plane descent inputs open
   - id: direct-scalar-coincidence-sigma-divisibility
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/scalar-coincidence-sigma-divisibility.md, research/general-pq-carry-20260911/check_scalar_coincidence_sigma_divisibility.py]

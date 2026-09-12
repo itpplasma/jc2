@@ -1196,12 +1196,23 @@ finite row cancellation remains nonterminal.
    coincidence this sharpens to `G|K iff T|D`, while non-scalar resonances
    defeat that extension; replay:
    `check_universal_balance_sigma_valuation.py`;
+   the exact non-scalar order-`rho` congruence weakens to
+   `gcd(G,G')|K_rho`, and a source-compatible resonant family defeats every
+   fixed-power derivative-gcd repair. Thus any non-scalar rescue must use
+   opposite-end, higher-jet, character, or plane-regularity data; replay:
+   `check_non_scalar_sigma_gcd_invariant.py`.
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;
    the exact Kummer endpoint control shows that two proper-power endpoint
    symbols plus finite Laurent regularity do not supply the missing
-   `B+S_- in Frac(C[x,y])` premise.
+   `B+S_- in Frac(C[x,y])` premise. A separate Keller-kernel reduction
+   sharpens the target: once a complete retained `T=B+S_-` is in the original
+   plane fraction field and has the same Jacobian as a polynomial Keller
+   coordinate, generic-fiber kernel plus affine pole regularity forces
+   `T-Q=h(P)` with `h in C[P]`; constructing that complete plane element is
+   still open. Replay:
+   `check_keller_kernel_complete_tail_obstruction.py`.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
    row-recursion route. A stronger source-compatible/Rees-success one-step
