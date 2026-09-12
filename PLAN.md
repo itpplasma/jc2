@@ -1348,7 +1348,17 @@ has `D_Q(S)=0`, not the `D_Q(T)=1` premise of the Keller-kernel consumer, and
 its auxiliary Kummer ramification lies over an affine source divisor rather
 than an original dicritical valuation. Thus the fixed-field attachment remains
 open. Replay:
-`check_auxiliary_ramification_fixed_field_obstruction.py`.
+check_auxiliary_ramification_fixed_field_obstruction.py.
+
+The characteristic/Puiseux lane gives a second exact G1 boundary: the selected
+D-adic place has v_infty(A)=-beta*p and v_infty(B)=-beta*q, so it is a
+target-infinity place, not an original dicritical divisor (which must have
+v(P),v(Q)>=0 and a nonconstant boundary residue map). The missing construction
+must choose a different simultaneous expansion of the original coordinates
+with a pole in x or y, nonnegative orders for both targets and varying
+residues. Auxiliary Kummer/target-infinity data do not supply that place, even
+for an automorphism base. Replay:
+check_dadic_infinity_not_dicritical.py.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
    row-recursion route. A stronger source-compatible/Rees-success one-step
