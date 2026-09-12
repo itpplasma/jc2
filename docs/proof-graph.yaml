@@ -78,7 +78,7 @@ nodes:
     depends_on: [local-classification, boundary]
     result: retained-companion scheme on each boundary line is cut out by h=H(psi)/psi-prime with length f(deg H-1)+1; rational quotient corrections separate
     boundary: full target conductor includes cross-component intersections; Hamiltonian action on finite algebra is zero; no Weyl action or affine intersection pairing follows
-    evidence_gap: research/check_conductor_companions.py is cited but absent at d6e9cc01bddc3afba2d7fe79141f37140ecddc82
+    verification: research/check_conductor_companions.py; 139 exact assertions in two fresh byte-identical runs, recorded in research/conductor-companion-verification.json
   - id: same-normalization-infinity
     status: AUTHOR-PROOF-review-pending
     file: docs/same-normalization-infinity-balance.md
