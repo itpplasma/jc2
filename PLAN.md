@@ -937,7 +937,10 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    carry/cancellation control; replay
    `check_endpoint_marked_factor_carry_countercontrol.py`. The unresolved
    producer must use aggregate endpoint image equations together with source
-   action and original-plane descent.
+   action and original-plane descent. Even genuine marked divisibility would
+   not force a digit to vanish: the primitive family `G=w^(beta*d)+w^d` has
+   nonzero marked digit `G0=w^d` with `deg(G0)=d<beta`; the same replay records
+   this degree control.
    Endpoint pullback is now sharply delimited: under the normalized positive
    column hypotheses, every carry-normalized tail row satisfies `R_k(0,w)=0`.
    The marked factor contributes only the aggregate jet system of rank

@@ -135,8 +135,8 @@ nodes:
     status: PROVED-HERE-scoped
     files: [research/general-pq-carry-20260911/endpoint-marked-factor-carry-countercontrol.md, research/general-pq-carry-20260911/check_endpoint_marked_factor_carry_countercontrol.py]
     depends_on: [direct-full-d-adic-state]
-    result: for every beta>=3, H=w^beta+w and G=H^3+H-w=H^3+w^beta has w^3|G while its canonical cubic-root digits are G1=1 and G0=-w; marked endpoint powers arise by aggregate H-adic cancellation, not coefficientwise digit divisibility
-    boundary: one-end hostile control only; full carry-corrected endpoint image, source-root coupling and original-plane descent remain open
+    result: marked endpoint powers need not divide canonical gcd-root digits coefficientwise: for every beta>=3, H=w^beta+w and G=H^3+H-w=H^3+w^beta has w^3|G with G1=1,G0=-w; even genuine divisibility need not kill a digit, since beta>d>=2 and G=w^(beta*d)+w^d has primitive nonzero marked digit G0=w^d
+    boundary: one-end hostile controls only; full carry-corrected endpoint image, source-root coupling and original-plane descent remain open
   - id: direct-endpoint-pre-scalar-pullback
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/endpoint-gcd-root-compression.md, research/general-pq-carry-20260911/endpoint-linear-modes.md, research/general-pq-carry-20260911/endpoint-magnus-jet-recursion.md]
