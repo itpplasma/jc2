@@ -176,13 +176,18 @@ nodes:
   - id: direct-signed-strip-keller-chart-application
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/signed-strip-keller-chart-application.md, research/general-pq-carry-20260911/check_signed_strip_keller_chart_bridge.py]
-    depends_on: [direct-full-d-adic-state, direct-keller-forces-constant-magnus-tail, direct-polynomial-chart-keller-endpoint-divisibility]
-    result: under the standing signed-strip rectangle, actual Keller bracket and source descent, Ahat and Bhat are polynomial in the translated source chart; the x=0 Keller row forces Ahat_0=G^a,Bhat_0=G^b, and the scalar-tail node supplies J(P,Q)=p*Delta*eta, so chart divisibility applies with d_chart=d*Delta
-    boundary: reaching the normalized signed-strip polynomial branch is not proved for every unrestricted branch; opposite-end coupling, lambda_xi vanishing and later normal defects remain open
+    depends_on: [direct-aligned-signed-strip-normalization, direct-full-d-adic-state, direct-keller-forces-constant-magnus-tail, direct-polynomial-chart-keller-endpoint-divisibility]
+    result: in the aligned two-line sector, the signed-weight normalization supplies polynomial Ahat,Bhat in the translated source chart; the x=0 Keller row forces Ahat_0=G^a,Bhat_0=G^b, and the scalar-tail node supplies J(P,Q)=p*Delta*eta, so chart divisibility applies with d_chart=d*Delta
+    boundary: the aligned top-form/rectangle reductions remain explicit hypotheses; opposite-end coupling, lambda_xi vanishing and later normal defects remain open
+  - id: direct-aligned-signed-strip-normalization
+    status: AUTHOR-PROOF-review-pending
+    files: [research/pole-local-resonance-20260910/boundary-and-ramification.md, research/signed-weight-resonance-20260910/README.md]
+    result: under the aligned two-line top-form, rectangle and leading-y-row hypotheses, boundary translation and the all-degree signed-weight theorem give j-i<=Delta*p,Delta*q for arbitrary p,q; the centered hatted A,B are polynomial, monic/depressed, source-invariant and retain original-plane descent
+    boundary: conditional on the existing aligned top-form/rectangle reduction and orientation; finite replay is evidence only, and the opposite endpoint/later normal defects remain open
   - id: direct-keller-forces-constant-magnus-tail
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/keller-forces-constant-magnus-tail.md, research/general-pq-carry-20260911/check_keller_forces_constant_magnus_tail.py]
-    depends_on: [direct-full-d-adic-state]
+    depends_on: [direct-aligned-signed-strip-normalization, direct-full-d-adic-state]
     result: on an actual normalized signed-strip Keller branch, expansion in C=A^(1/(beta*p)) and the source bracket force every finite Magnus coefficient to lie in C, source character fixes the scalar slope, and the post-scalar recursion gives rho in C; canonical D-adic form retains later rows
     boundary: source/descent without Keller admits an exact nonconstant-coefficient hostile control; branch reachability, endpoint powers, opposite-end coupling and later normal-defect collapse remain open
   - id: direct-signed-strip-post-scalar-residue-obstruction
@@ -191,6 +196,12 @@ nodes:
     depends_on: [direct-keller-forces-constant-magnus-tail, direct-signed-strip-keller-chart-application]
     result: an explicit descended two-ended family retains endpoint powers, lower chart divisibilities and the raw scalar diagonal, but lambda!=0 forces a nonzero inverse-root post-scalar residue, excluding any polynomial Keller mate
     boundary: lambda=0 is silent; the control is not a full Keller branch and does not close the lambda=0, opposite-end or later-defect cases
+  - id: direct-signed-strip-mixed-residue-obstruction
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/signed-strip-mixed-residue-obstruction.md, research/general-pq-carry-20260911/check_signed_strip_mixed_residue_obstruction.py]
+    depends_on: [direct-signed-strip-post-scalar-residue-obstruction]
+    result: in the lambda=0 limit, every scalar residue below k=beta-1 vanishes but the first mixed residue is c*u^(alpha-1)*v^(beta-1); raw scalar uv=1 and full Keller residue zero contradict a division-free unit identity
+    boundary: excludes only the displayed family; additional coefficients can change the mixed residue, so general lambda=0 and opposite-end/later-defect coupling remain open
   - id: direct-delayed-fractional-tail-power-criterion
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/endpoint-gcd-root-compression.md

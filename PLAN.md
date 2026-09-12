@@ -1073,6 +1073,21 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     parameter `lambda` is nonzero, so a finite constant ladder is not by itself
     rational scalar-tail compatibility. Replay:
     `check_signed_strip_post_scalar_residue_obstruction.py`.
+    Its `lambda=0` limit is not rescued by the lower scalar moments: all
+    moments below `k=beta-1` vanish, but the first mixed residue is
+    `c*u^(alpha-1)*v^(beta-1)`. The raw scalar condition `uv=1` and the full
+    Keller residue condition contradict a division-free unit identity. This
+    excludes that displayed family, while additional coefficients can still
+    change the mixed residue. Replay:
+    `check_signed_strip_mixed_residue_obstruction.py`.
+    The signed-weight normalization theorem supplies the missing composition in
+    the aligned two-line sector: after the boundary translation, its rectangle
+    and strip theorem gives the polynomial signed-strip chart for arbitrary
+    `p,q`, and the Keller x=0 row gives the common endpoint powers. Thus the
+    remaining family-level work is opposite-end coupling, `lambda_xi`
+    elimination, and later normal-defect collapse; the alignment/top-form
+    reductions remain explicit hypotheses. Replay/evidence is kept with the
+    signed-weight packet and is not promoted by finite checking.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect
