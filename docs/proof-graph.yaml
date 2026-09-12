@@ -263,6 +263,12 @@ nodes:
     depends_on: [direct-universal-balance-sigma-transport, direct-non-scalar-sigma-gcd-invariant]
     result: meromorphic contact factorization is a factorwise refinement of the existing one-row condition gcd(G_0,G_0')|K_rho; scalar coincidence gives G_0|K_rho, but no independent second Sigma order
     boundary: contact data alone does not produce two distinct Sigma orders or attach the retained object to an original-plane dicritical divisor; two-ended, higher-jet, source-character and plane-regularity bridges remain open
+  - id: direct-chang-wang-source-kummer-mismatch
+    status: FALSIFIED-SCOPED
+    file: research/general-pq-carry-20260911/chang-wang-source-kummer-mismatch.md
+    depends_on: [direct-source-character-finite-support-annihilator, direct-two-ended-source-kummer-projector-countercontrol]
+    result: the Laurent-invariant transfer sees only the trivial source-character sector; its source action is distinct from the Kummer deck action, and the exact T=w+Y control retains a nonzero Kummer projector
+    boundary: literature invariants do not supply Kummer-projector annihilation or original-plane membership without an action-identification and all-divisor pole-control theorem
   - id: direct-determinant-one-dicritical-contact-filter
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md, research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py]

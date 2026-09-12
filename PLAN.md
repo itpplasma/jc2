@@ -1386,6 +1386,16 @@ factorization is now a closed side route unless a new bridge identifies a
 contact factor with another x-order. Details:
 `research/general-pq-carry-20260911/contact-factorization-not-second-sigma-order.md`.
 
+The Laurent-invariant literature transfer has the same sharp boundary. Under
+the actual source normalization it recovers only the trivial source-character
+sector; the Kummer deck action acts on a separate coordinate and commutes with
+the source action. The exact `T=w+Y`, `Y^2=x^2+1` control is source-invariant,
+finite-support and affine-regular while retaining a nonzero Kummer projector.
+Therefore this transfer supplies no projector annihilation or plane-field
+membership without a new identification of actions and all-divisor pole
+control. Details:
+`research/general-pq-carry-20260911/chang-wang-source-kummer-mismatch.md`.
+
 Complete-tail algebraicity does give a finite Laurent-index differential
 recurrence for every finite Magnus expression, but it still does not annihilate
 the allowed trivial source-character constants. The exact control
