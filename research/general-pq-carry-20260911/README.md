@@ -52,9 +52,9 @@ Read in this order:
     defects with the Euclidean square normal remainder.
 17. `primitive-zero-lambda-beta5-low-balance-saturation.md` — forces all four
     low beta5 balances onto one exact saturated divisor locus.
-18. `nonprimitive-positive-mode-normal-form.md` — retains and counts the
-    fractional Magnus columns left at a nonprimitive endpoint after all valid
-    polynomial target normalizations.
+18. `nonprimitive-positive-mode-normal-form.md` — records the proposed
+    fractional-column normal form; its endpoint-support exclusion is currently
+    suspended by `nonprimitive-positive-part-countercontrol.md`.
 19. `higher-band-resultant-square-contact.md` — extends the square resultant to
     variable higher-band remainders and extracts the balanced contact identity.
 20. `primitive-zero-lambda-beta5-a3-next-jet.md` — excludes the lowest
@@ -70,8 +70,10 @@ Read in this order:
     infinity.
 25. `nonprimitive-endpoint-mode-lattice.md`,
     `nonprimitive-single-lattice-reduction.md`, and
-    `two-ended-nonprimitive-mode-intersection.md` — reduce global extra modes
-    to the common endpoint divisor `c_*`; `c_*=1` enters the square core.
+    `two-ended-nonprimitive-mode-intersection.md` — retain the exact
+    arithmetic bookkeeping but do not currently establish a surviving-mode
+    lattice or the `c_*=1` square-core reduction. See
+    `nonprimitive-positive-part-countercontrol.md`.
 26. `nonprimitive-endpoint-order-resonances.md` — conditional finite resonance
     lattice once the positive part is already in square-core form.
 27. `odd-balance-sixth-power-defect.md` — branchwise parity at odd

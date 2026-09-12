@@ -334,25 +334,23 @@ retaining `d=1,2` as regression checks.
    translation `A'=A+2lambda/3`, which sends `lambda` to zero while retaining
    every later column and preserving all residual hypotheses;
 2. primitive `lambda=0`: globally `B=(A^(3/2))_+` after the endpoint gap;
-3. nonprimitive `G=J^e`, `e>1`: OPEN. After polynomial shears and the same
-   constant target translation, exactly `3e-3` possible positive fractional
-   columns remain. For beta5 `e=2` they are `A^(5/4),A^(3/4),A^(1/4)`; all
-   must be retained.
+3. nonprimitive `G=J^e`, `e>1`: OPEN. The earlier inference that complete
+fractional endpoint powers restrict the surviving polynomial columns to a
+`d/gcd(d,e)` lattice is retracted: a fractional power can have a nonzero
+polynomial part. Therefore the advertised `3e-3` count, the two-ended
+`c_*=gcd(d,e_0,e_inf)` intersection, and the `c_*=1` square-core reduction
+are not currently established. Exact control:
+`check_nonprimitive_positive_part_countercontrol.py`.
 
-Two-ended mode intersection sharpens this globally. If the endpoint maximal
-power indices are `e_0,e_inf`, only the lattice with
+The conditional common-power descent remains available only after proving that
+the COMPLETE retained `B+S_-` is in the original-plane fraction field. A full
+source-equivariant Kummer-character/tail argument is the next target; no
+endpoint-support lattice is promoted in the meantime.
 
-    c_*=gcd(d,e_0,e_inf)
-
-survives at both ends, leaving at most `3c_*-3` extra modes. Hence `c_*=1`
-reduces globally to the lambda-zero square core even if one or both endpoint
-roots are nonprimitive. A genuinely separate positive-mode branch requires the
-same nontrivial divisor of d at both ends. Nonprimitive order-resonance lattices
-are CONDITIONAL on the positive part already having square-core form; they are
-not applied to retained-column `c_*>1` branches.
-
-For `c_*>1`, the lowest retained positive column now has an exact one-end
-valuation: if `m` is the smallest retained index in the `Y=A^(1/(2c_*))`
+Conditionally, within a separately specified nonprimitive 2:3 stratum with a
+common endpoint exponent `c_*>1`, the lowest retained positive column has an
+exact one-end valuation: if `m` is the smallest retained index in the
+`Y=A^(1/(2c_*))`
 polynomial with nonzero Magnus coefficient, then at an endpoint
 `G=J^e`, `c_*|e`, the first local deformation `C` obeys
 

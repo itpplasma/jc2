@@ -1,8 +1,12 @@
-# Two-ended intersection of nonprimitive endpoint mode lattices
+# Two-ended intersection of nonprimitive endpoint mode lattices — conditional only
 
 11 September 2026. AUTHOR PROOF; independent review pending. Original unrestricted JC2 remains OPEN.
 
-This couples the two proper-power endpoints through the GLOBAL Magnus constants. A lower positive column must be polynomially admissible at both endpoints. Therefore the two one-end nonprimitive lattices intersect in a single smaller lattice governed by the common divisor of the two endpoint power exponents with d.
+The lcm calculation below is valid as bookkeeping IF one-end restrictions on
+surviving polynomial parts have first been proved. That prerequisite is not
+available: a fractional endpoint power can have a nonzero polynomial part.
+Accordingly this note is conditional only, and its unconditional intersection
+and `c_*=1` conclusions are not promoted.
 
 ## 1. Two endpoint power decompositions
 
@@ -28,7 +32,7 @@ The corresponding one-end mode spacings from `nonprimitive-endpoint-mode-lattice
     d_0=d/c_0,
     d_inf=d/c_inf.                                       (3)
 
-## 2. A global coefficient must survive both endpoint tests
+## 2. A global coefficient — conditional support premise
 
 The Magnus coefficient `a_r` is a global complex constant. At the zero end, a positive column with index r has endpoint symbol
 
@@ -46,9 +50,12 @@ and can survive only if
 
     d_inf | r.                                            (5)
 
-If a column fails one endpoint polynomiality test, take the first such effective column in the hatted endpoint recursion. Lower composition-tangent corrections have already been absorbed into the endpoint root jet. Distinct fractional powers of a maximal primitive J cannot combine to a polynomial: after factoring their common fractional part, one obtains a nonzero polynomial in J multiplied by a genuine fractional power. Hence its global coefficient must vanish. Iterating gives (4)-(5) for every surviving positive column.
+The old step asserted that failure of a complete-power polynomiality test forces
+the global coefficient to vanish. The positive-part countercontrol shows that
+this implication is unsupported. Therefore (4)-(5) are conditional labels,
+not established restrictions on every surviving column.
 
-Thus r must be divisible by
+If a valid support theorem supplied (4)-(5), then r would be divisible by
 
     lcm(d_0,d_inf).
 
@@ -60,7 +67,7 @@ Therefore the exact two-ended eligible lattice is
 
     **r in (d/c_*) Z.**                                  (6)
 
-## 3. Global mode count
+## 3. Conditional global mode count
 
 Below the top column `q=3d`, the lattice (6) contains
 
@@ -68,40 +75,45 @@ Below the top column `q=3d`, the lattice (6) contains
 
 The A shear at `r=2d` is normalized away. The target translation removes the `r=d` slot, and the constant/top target directions are not genuine lower modes.
 
-Hence the number of globally possible lower positive mode slots is at most
+Under that missing support premise, the formerly advertised number would be
 
     **3c_*-3.**                                          (7)
 
 This is never larger than either one-end count and can be strictly smaller.
 
-## 4. Two-ended coprime reduction
+## 4. Two-ended coprime reduction — not established
 
 If
 
     **c_*=gcd(d,e_0,e_inf)=1,**                          (8)
 
-then (7) is zero. After the standard target normalizations no lower positive effective Magnus column remains anywhere on the branch.
+then the conditional count (7) is zero, but the premise needed to infer that
+no lower positive effective Magnus column remains is not established.
 
-Consequently
+The former conclusion
 
     **B=(A^(3/2))_+**                                    (9)
 
-and the branch enters the lambda=0 square-core equations globally,
+and the claim that the branch enters the lambda=0 square-core equations
+globally are NOT established. The displayed equations apply only after their
+square-core positive-part hypothesis is supplied independently:
 
     A=H^2+N,
     N^2=HQ+R,
     B=H^3+(3/2)HN+(3/8)Q,
     [N,Q]-2[H,R]=(8/3)J.
 
-Crucially, this conclusion does NOT require either endpoint root itself to be primitive. One or both may be proper powers whose exponents are individually nontrivial, provided no nontrivial divisor of d divides both exponents.
+The former claim that this conclusion does not require either endpoint root to
+be primitive is likewise conditional on the missing support theorem.
 
-Thus the genuinely separate nonprimitive-positive-mode problem requires
+The formerly advertised split of the genuinely separate nonprimitive-positive-
+mode problem was
 
-    **c_*>1,**                                           (10)
+    **c_*>1,**                                           (10, CONDITIONAL)
 
 that is, the same nontrivial divisor of d must divide the maximal power exponent at BOTH endpoints.
 
-## 5. Structural consequence
+## 5. Conditional structural consequence
 
 The former branch
 
@@ -109,10 +121,13 @@ The former branch
 
 is too coarse. It splits into:
 
-1. `c_*=1`: no separate positive-Magnus branch; use the square-core program, re-auditing only arguments which explicitly require primitive endpoint multiplicities;
-2. `c_*>1`: at most `3c_*-3` global extra modes, with both endpoint roots carrying a common c_* power.
+1. `c_*=1`: no separate positive-Magnus branch (not established);
+2. `c_*>1`: at most `3c_*-3` global extra modes (not established), with both
+   endpoint roots carrying a common c_* power.
 
-The second case is a genuine two-ended common-power phenomenon and is the only remaining positive-Magnus obstruction.
+The second case would be a genuine two-ended common-power phenomenon if the
+support theorem were repaired; it is not currently the only established
+positive-Magnus obstruction.
 
 ## 6. Next universal target
 
@@ -121,6 +136,9 @@ For `c_*>1`, write
     G_0=K_0^(c_*),
     G_inf=K_inf^(c_*).
 
-The next valid global producer is to combine this simultaneous common power with the canonical D-adic tail and source polynomial descent. A proof that the common endpoint power forces a global c_*-power/composition or a strict degree descent would close the entire remaining nonprimitive positive-mode branch by induction on c_*.
+The next valid global producer is to prove the missing full-element
+Kummer-character/tail statement, then combine it with the simultaneous common
+power and source polynomial descent. Only after that repair can a common-power
+or strict-degree descent be attempted.
 
 Finite calculations should therefore test the first stratum `c_*=2`, not enumerate separate endpoint exponents e_0,e_inf.

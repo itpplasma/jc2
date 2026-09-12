@@ -129,6 +129,15 @@ Euclidean remainder at this level.
 
 ### Retracted inference
 
+On 12 September 2026, an independent audit found a separate invalid bridge in
+the nonprimitive endpoint mode-lattice route: polynomial target columns are
+positive parts of fractional endpoint powers, not the complete powers. The
+exact model `J=t^4+t+1`, `A_0=J^4`, `A_0^(1/8)=J^(1/2)` has polynomial part
+`t^2` although `d/gcd(d,e)=2` does not divide `r=1`. The downstream one-end
+lattice, two-ended intersection, and `c_*=1` square-core reduction are
+therefore retracted pending a full-element Kummer/tail repair. Replay:
+`check_nonprimitive_positive_part_countercontrol.py`.
+
 Commits `d0c81b2` and `ff0a314` originally continued by calling the sixth and
 seventh polynomial parts zero and inferred an extra `s-1` degree drop. This is
 WRONG for the forced scalar system. The target is
