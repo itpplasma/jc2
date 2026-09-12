@@ -221,6 +221,10 @@ Read in this order:
     leading family beyond `(72,108)` satisfying saturation, scalar balance,
     and marked multiplicity but failing the Rees/plane descent condition.
     Replay: `check_higher_band_rees_descent_countercontrol.py`.
+66. `extra-h-jet-bracket-countercontrol.md` — an exact zero-resultant,
+    nonsquare-remainder lift whose extra `H`-jet kills the first bracket row;
+    the next defect-order row is nonzero. Replay:
+    `check_extra_h_jet_bracket_countercontrol.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

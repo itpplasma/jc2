@@ -265,6 +265,15 @@ universal bracket classification with extra `H/R` jets, nonsquare remainders,
 other timings and the opposite endpoint. Replay:
 `check_proper_power_square_syzygy_countercontrol.py`.
 
+The frozen-jet bracket route also has a precise negative control. With
+`T=w`, `W=w^6+4`, an extra `H`-jet and a nonsquare remainder, the exact square
+lift has zero first bracket row for every `m` and `delta`; at `m=1,delta=2`
+the next row is
+`(gamma^2/6)(w^6+4)(3w^12+2w^6+2)`, nonzero before scalar order. Hence the
+universal transport target must classify the first nonzero defect row after
+quotienting by `H`-jet tangents; raw first-row nonvanishing is false. Replay:
+`check_extra_h_jet_bracket_countercontrol.py`.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:
