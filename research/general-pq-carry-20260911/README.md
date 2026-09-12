@@ -189,6 +189,10 @@ Read in this order:
     remainder is a square at `rho=2m`: primewise sign analysis forces a
     proper-power or constant `G`, so the first intermediate row is always
     nonzero; extra `H`/`R` jets and other timings remain open.
+60. `beta2-shifted-pre-scalar-countercontrol.md` — an exact beta-two,
+    constant-digit `2:3` family with `R_1=...=R_(2d)=0` and a non-square
+    constant shift; its first tail is at `3d`, so it has no forced scalar and
+    remains a pre-scalar negative control only.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts
