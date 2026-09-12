@@ -97,9 +97,10 @@ The canonical negative tail is
     R_p=sigma*t+rho,  rho in C,
 
 and no later `R_k` is set to zero. Proper-power endpoints compress the digit
-state to gcd-root digits. In the 2:3 branch the corresponding two-ended square
-defects have strict support loss at both ends; global vanishing of all defects
-would force `A=G^2` and contradict the nonzero scalar Jacobian.
+state to gcd-root digits. In the 2:3 branch the actual t-polynomial square-core
+normal defect has strict support loss at both ends; this does not transfer to
+naive canonical-digit square-convolution defects, because Euclidean carries
+intervene.
 
 **Universal digit-producer target:** force all two-ended defects to vanish, or
 force strict degree loss, from the canonical pre-scalar equations for arbitrary
@@ -108,13 +109,15 @@ admissible `p,q`.
 The W4 deep-tail/dual-prime search packet is a discriminator only. It may falsify
 candidate mechanisms; it is never mathematical evidence by itself.
 
-For every `p=2d`, the square-convolution digit defects are exactly, up to an
-invertible triangular rational change, the `d` coefficients of the Euclidean
-square remainder `N` in `A=H^2+N`. Thus forcing the square defects to vanish and
-forcing the square-core normal defect to vanish are the same 2:3 producer, not
-independent mechanisms.
+**REFUTED BRIDGE:** For every `p=2d`, the former claim that canonical
+square-convolution digit defects are exactly, up to triangular change, the `d`
+coefficients of the Euclidean square remainder `N` in `A=H^2+N` fails because
+products of degree-`<beta` digits carry through `D`. Exact replay:
+`research/general-pq-carry-20260911/check_canonical_carry_square_defect_countercontrol.py`.
+The actual t-polynomial `N` route remains valid and independent; the faithful
+endpoint route must use its finite carry-corrected image.
 
-The same global normal defect has exact two-ended support. Writing its
+The actual global normal defect has exact two-ended support. Writing its
 coefficient exponents as `e=alpha*k+beta*m`, zero-end order `rho_0` and
 infinity slope `theta=(alpha-sigma)/beta` give
 
@@ -909,7 +912,9 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    canonical pre-scalar equations alone, without specializing to the externally
    closed `(72,108)` degree pair. The `q=2p-1`, `beta=2` family remains the
    coefficient-field hostile countercontrol, although its sparse model is
-   killed by the global source audit above.
+   killed by the global source audit above. Any endpoint implementation must
+   use the carry-corrected image; the naive square-convolution equations are
+   refuted.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect
@@ -919,7 +924,10 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    valuation/degree test and leaves the resonant higher-row strata.
    On its coprime pure-monomial subfamily, the lemma now excludes the first
    row for every positive one-step order, leaving only simultaneous
-   leading-pair corrections and genuinely higher transport as unresolved.
+   leading-pair corrections and genuinely higher transport as unresolved. The
+   first-order cokernel calculation makes the remaining leading-pair test
+   explicit: `T^2|a`, `S^2|b`, and
+   `D|(S(a/T^2)-T(b/S^2))` are necessary and sufficient for tangent removal.
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;
