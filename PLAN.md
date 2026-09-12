@@ -411,6 +411,16 @@ the resulting negative control: **continuing the coefficient recursion does not
 provide a uniform higher-band closure and returns to the hard core.** Do not
 restart an unbounded `j=3,j=4,...` campaign.
 
+An infinite higher-band hostile family makes the plane-descent boundary exact.
+For `M>=1` and `0<=k<=4M`, the leading data have
+`(deg G,deg n,deg q,deg r)=(21M,15M+k,9M+2k,3M+3k)`, satisfy the complete
+leading balanced scalar row and marked order `ord_0(G)=6M`, but
+`x^(-24M)Rhat|_(w=xy)=x^(3k)y^(3M+3k)+2x^(-3M)`. Thus leading saturation,
+factor lattice and marked multiplicity do not imply original-plane descent,
+even beyond the excluded `(72,108)` pair. The missing repair is higher-row
+`T`-adic stability or a different global descent mechanism. Replay:
+`check_higher_band_rees_descent_countercontrol.py`.
+
 ## NEW: universal endpoint-order trichotomy
 
 `primitive-zero-lambda-universal-endpoint-order-trichotomy.md` replaces the

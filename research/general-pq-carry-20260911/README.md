@@ -217,6 +217,10 @@ Read in this order:
     digit and one retained Magnus column, the forced carrier leaves only the
     `beta=2,q=2p-1` line, which the global source valuation excludes. Replay:
     `check_one_active_digit_producer.py`.
+65. `higher-band-rees-descent-countercontrol.md` — an infinite higher-band
+    leading family beyond `(72,108)` satisfying saturation, scalar balance,
+    and marked multiplicity but failing the Rees/plane descent condition.
+    Replay: `check_higher_band_rees_descent_countercontrol.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

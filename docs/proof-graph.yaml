@@ -257,6 +257,12 @@ nodes:
     depends_on: [direct-higher-band-variable-tail]
     result: j=0,1 rows integrate; beta5,s14 forces r2,r1 and beta7,s15 forces r3,r2
     boundary: j=2 contains a genuine Wronskian; commit 250cb5a freezes that continuing the row recursion is not a universal closure mechanism
+  - id: direct-higher-band-rees-descent-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/higher-band-rees-descent-countercontrol.md, research/general-pq-carry-20260911/check_higher_band_rees_descent_countercontrol.py]
+    depends_on: [direct-higher-band-variable-tail, direct-primitive-balance-factor-degree-lattice]
+    result: an infinite M,k higher-band family beyond (72,108) satisfies leading saturation, the complete leading scalar balance and marked multiplicity but has an exact x^(-3M) Rees/plane-descent pole after w=xy
+    boundary: leading higher-band data do not imply plane descent; full higher bracket rows, source-equivariant jets and opposite-end coupling remain open
   - id: direct-universal-endpoint-order-trichotomy
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-universal-endpoint-order-trichotomy.md, research/general-pq-carry-20260911/check_universal_endpoint_order_trichotomy.py]
