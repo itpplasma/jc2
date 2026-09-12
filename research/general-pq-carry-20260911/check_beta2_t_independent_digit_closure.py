@@ -60,33 +60,34 @@ def main():
     for p in range(2, 7):
         digits = [x ** (h + 2) + 2 * x + h + 1 for h in range(p - 1)]
         d = x**3 + 2 * x + 5
-        divisor = sp.Poly(t**2 + d, t, domain=sp.QQ[x])
         q_max = min(2 * p + 3, p + 5)
-        for q in range(p + 1, q_max + 1):
-            modes = [
-                mode
-                for mode in range(1 - p, q + 1)
-                if mode % p != 0
-            ]
-            for mode in modes:
-                blocks = blocks_for_mode(p, mode, digits, p)
-                # Every raw block is t-independent, and division by the
-                # monic quadratic therefore has zero quotient.
-                for value in blocks.values():
-                    assert not value.has(t)
-                    quotient, remainder = sp.div(
-                        sp.Poly(value, t, domain=sp.QQ[x]), divisor
-                    )
-                    assert quotient.is_zero
-                    assert sp.expand(remainder.as_expr() - value) == 0
+        for beta in range(2, 8):
+            divisor = sp.Poly(t**beta + d, t, domain=sp.QQ[x])
+            for q in range(p + 1, q_max + 1):
+                modes = [
+                    mode
+                    for mode in range(1 - p, q + 1)
+                    if mode % p != 0
+                ]
+                for mode in modes:
+                    blocks = blocks_for_mode(p, mode, digits, p)
+                    # Every raw block is t-independent, and division by the
+                    # monic t^beta therefore has zero quotient.
+                    for value in blocks.values():
+                        assert not value.has(t)
+                        quotient, remainder = sp.div(
+                            sp.Poly(value, t, domain=sp.QQ[x]), divisor
+                        )
+                        assert quotient.is_zero
+                        assert sp.expand(remainder.as_expr() - value) == 0
 
-                boundary = blocks[p]
-                for h in range(1, p - 1):
-                    boundary += sp.Rational(h, p) * digits[h] * blocks[h]
-                assert sp.expand(boundary) == 0
-                checked += 1
+                    boundary = blocks[p]
+                    for h in range(1, p - 1):
+                        boundary += sp.Rational(h, p) * digits[h] * blocks[h]
+                    assert sp.expand(boundary) == 0
+                    checked += 1
 
-    print("beta=2 t-independent digit closure: exact replay passed")
+    print("all beta>=2 t-independent digit closure: exact replay passed")
     print(f"mode/degree cases checked: {checked}")
     print("R_k=F_k: no quadratic Euclidean carry; F_p syzygy verified")
     print("R_1=...=R_(p-1)=0 implies R_p=0, including p=2")
