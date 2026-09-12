@@ -245,6 +245,12 @@ nodes:
     depends_on: [direct-one-active-c0-all-q-classification, direct-full-d-adic-state]
     result: for arbitrary p>=2 and beta>=2 with D=t^beta+d, d in C, every reduced one-active monomial C0=c(z)t^a has a carrier polynomial in c with no degree-one term; arbitrary finite Magnus columns therefore cannot realize sigma=eta*z by rational-map degree
     boundary: constant d and one monomial digit only; source-dependent d, intermediate t-coefficients in D, several active digits, independent Laurent monomials, endpoints and plane descent remain open
+  - id: direct-source-dependent-d-carrier-degree-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/source-dependent-d-carrier-degree-countercontrol.md, research/general-pq-carry-20260911/check_source_dependent_d_carrier_degree_countercontrol.py]
+    depends_on: [direct-one-active-c0-constant-d-closure, direct-full-d-adic-state]
+    result: a p=2 beta=3 Laurent moving-D state has an exact mixed c^5*d^2 carrier that becomes source-linear for c=z,d=z^(-2), so one-variable rational-map degree cannot control source-dependent D
+    boundary: method discriminator only; pre-scalar rows, affine pole regularity, endpoint coupling, several digits and original-plane descent remain open
   - id: direct-determinant-one-dicritical-contact-filter
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md, research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py]

@@ -1345,6 +1345,15 @@ rational-map degree again rules out `G(c(z))=eta*z`, even with arbitrary
 finite column cancellation. Replay: `check_one_active_c0_constant_d_closure.py`;
 details: `one-active-c0-constant-d-closure.md`.
 
+That one-variable degree argument fails for Laurent source-dependent `d(z)`.
+An exact discriminator with `p=2,beta=3,C_0=zt^2,D=t^3+z^(-2)` and one column
+`q=7` has carrier `-21 c^5 d^2/256`; choosing `c=z,d=z^(-2)` and scaling the
+column gives exactly `sigma=z`. This is not a full survivor, but it falsifies
+degree-only extension of the constant-`d` closure and isolates the required
+pre-row plus affine-pole/source-descent coupling. Replay:
+`check_source_dependent_d_carrier_degree_countercontrol.py`; details:
+`source-dependent-d-carrier-degree-countercontrol.md`.
+
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
 `T_n,T_(n+beta),T_(n+2beta),...`; an exact depressed control `A=t^(beta*p)`
