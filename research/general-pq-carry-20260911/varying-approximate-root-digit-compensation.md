@@ -1,8 +1,8 @@
 # Varying approximate roots can compensate digit-tail jets
 
-12 September 2026. AUTHOR PROOF; exact SymPy diagnostic; independent review
-pending. This is a local coefficient-algebra calculation, not a Keller pair
-and not progress toward a terminal unrestricted JC2 proof. Original
+12 September 2026. AUTHOR PROOF; corrected exact SymPy diagnostic; independent
+review pending. This is a local coefficient-algebra calculation, not a Keller
+pair and not progress toward a terminal unrestricted JC2 proof. Original
 unrestricted JC2 remains OPEN.
 
 ## 1. Purpose
@@ -43,10 +43,11 @@ and coefficient
 
 The checker compiles every raw block through `k=5` and repeatedly divides
 from high to low by the monic quadratic `D`. The blocks `R_1,R_2,R_3` are
-the resulting degree-less-than-two canonical remainders. Blocks `k>=6`
-cannot reach any of these three rows: the numerator degree is at most
-`floor((k+5)/2)`, whereas reaching row `j` requires degree at least
-`2*(k-j)`.
+the resulting degree-less-than-two canonical remainders. The quotient from
+the `k=1` division must be carried into the `D^0` block; omitting that carry
+changes the polynomial part. Blocks `k>=6` cannot reach any of these three
+rows: the numerator degree is at most `floor((k+5)/2)`, whereas reaching row
+`j` requires degree at least `2*(k-j)`.
 
 ## 3. A noncomposition zero-tail witness
 
@@ -99,8 +100,17 @@ vectors:
     h_2=(-4107/2363, 2775/4726, -1875/9452,
          -555/2363, 0, 1).
 
-They preserve `R_1=R_2=0` to first order while moving `D`. Along `h_2`,
-the scalar row changes by
+They preserve `R_1=R_2=0` to first order while moving `D`. The `h_1`
+direction is not admissible for the normalized approximate root because it
+changes the `t`-coefficient `d_1` of `D`; depressedness requires `d_1=0`.
+On the depressed variable set `(u_1,u_0,v_1,v_0,d_0)`, the Jacobian of
+`([t]R_1,[1]R_1,[t]R_2,[1]R_2,[t]R_3)` has determinant
+
+    28154/1594323 != 0.
+
+Thus no depressed tangent preserves the first two zero rows and fixes the
+linear scalar carrier at this witness. The admissible `h_2` instead changes
+the scalar row by
 
     (delta([t]R_3), delta([1]R_3))=(14077/85068,0).
 
@@ -108,21 +118,31 @@ So even the scalar carrier can vary while the scalar constant term remains
 fixed at first order. This is the precise local algebraic reason that a
 fixed-`D` digit determinant cannot be promoted to source-digit divisibility.
 
-## 5. Boundary of the diagnostic
+## 5. Full polynomial part and corrected boundary
+
+For the bracket calculation, the polynomial part is the complete sum of the
+negative-index blocks and the carried `D^0` block,
+
+    B = sum_(k=-5)^(-1) F_k D^(-k) + F_0^(carried).
+
+The earlier diagnostic used only the uncarried `D^0` block. Consequently its
+reported degree-seven bracket was a truncation artifact. With the complete
+polynomial part, the admissible `h_2` direction gives
+
+    [delta A,B]-[A,delta B] = 14077/14178 = 6*delta(sigma),
+
+a constant. This remains only a local tangent calculation: it does not
+integrate to a Keller branch.
 
 The witness is not claimed to satisfy the source-root character, both
-proper-power endpoint conditions, or the full Keller bracket. If the tangent
-parameter is interpreted as a source parameter, the `h_2` direction has a
-nonconstant first-order bracket polynomial; the scalar carrier alone does not
-repair that failure. The calculation therefore identifies, rather than
-removes, the missing coupling.
+proper-power endpoint conditions, or the full Keller bracket. The calculation
+therefore identifies, rather than removes, the missing coupling.
 
 The first unsupported implication remains:
 
 > use the endpoint, source and original-plane descent hypotheses to show that
-> the `D`-compensated tangent directions cannot integrate to an admissible
-> two-ended Keller branch.
+> the remaining scalar-compatible moving-`D` directions cannot integrate to
+> an admissible two-ended Keller branch.
 
 Replay:
 `check_varying_approximate_root_digit_compensation.py`.
-

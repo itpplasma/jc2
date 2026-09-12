@@ -898,6 +898,14 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Global-frontier allocation
 
+The moving-`D` diagnostic was corrected on 12 September: depressedness removes
+the formerly advertised `h1` direction, and the admissible `h2` direction has
+the complete first-order bracket `14077/14178`, not the previously reported
+degree-seven bracket. The local calculation therefore does not supply a
+nonconstant-bracket obstruction; the missing producer is the global
+source-equivariant carrier-curve/endpoint/descent theorem, including its
+digit-discriminant components.
+
 1. **arbitrary-p,q digit producer:** prove tail-to-digit-defect
    divisibility/degree loss using the endpoint/source/descent coupling, not the
    canonical pre-scalar equations alone, without specializing to the externally

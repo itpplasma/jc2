@@ -70,9 +70,16 @@ def canonicalize(raw, high: int):
     for k in range(high, 0, -1):
         quotient, remainder = sp.div(work[k], D, T, domain="EX")
         canonical[k] = sp.expand(remainder)
-        if k > 1:
-            work[k - 1] = sp.expand(work[k - 1] + quotient)
+        work[k - 1] = sp.expand(work[k - 1] + quotient)
     return canonical, sp.expand(work[0])
+
+
+def complete_polynomial_part(raw, degree_zero_part):
+    """Collect every nonnegative-D term of the finite Laurent expansion."""
+    return sp.expand(
+        degree_zero_part
+        + sum(raw[k] * D ** (-k) for k in range(-Q, 0))
+    )
 
 
 def coefficient_pair(expression: sp.Expr) -> sp.Matrix:
@@ -85,7 +92,8 @@ def coefficient_pair(expression: sp.Expr) -> sp.Matrix:
 
 def main() -> None:
     raw = compile_raw_blocks(-Q, 5)
-    canonical, polynomial_part = canonicalize(raw, 5)
+    canonical, degree_zero_part = canonicalize(raw, 5)
+    polynomial_part = complete_polynomial_part(raw, degree_zero_part)
 
     witness = {
         D1: 0,
@@ -118,6 +126,11 @@ def main() -> None:
     assert zero_tail_jacobian[:, 4:].rank() == 2
     assert zero_tail_jacobian.rank() == 4
 
+    depressed_variables = [U1, U0, V1, V0, D0]
+    depressed_rows = tail_rows[:5, :]
+    depressed_jacobian = depressed_rows.jacobian(depressed_variables).subs(witness)
+    assert depressed_jacobian.det() == sp.Rational(28154, 1594323)
+
     h1 = sp.Matrix([0, 0, 0, sp.Rational(1, 2), 1, 0])
     h2 = sp.Matrix(
         [
@@ -131,15 +144,15 @@ def main() -> None:
     )
     assert zero_tail_jacobian * h1 == sp.zeros(4, 1)
     assert zero_tail_jacobian * h2 == sp.zeros(4, 1)
+    assert h1[4] != 0  # h1 changes the forbidden t-coefficient of D.
 
     scalar_change_h2 = tail_jacobian[4:, :] * h2
     assert scalar_change_h2 == sp.Matrix(
         [sp.Rational(14077, 85068), 0]
     )
 
-    # The polynomial part is included only to check the boundary of the
-    # diagnostic: the moving-D tangent that changes the scalar carrier is not
-    # automatically a Keller tangent.
+    # Use the complete polynomial part.  The moving-D tangent that changes the
+    # scalar carrier is not automatically a Keller tangent.
     A0 = sp.expand(A.subs(witness))
     B0 = sp.expand(polynomial_part.subs(witness))
     delta_a = sum(
@@ -153,16 +166,16 @@ def main() -> None:
     first_bracket = sp.expand(
         delta_a * sp.diff(B0, T) - sp.diff(A0, T) * delta_b
     )
-    assert sp.Poly(first_bracket, T).degree() == 7
+    assert first_bracket == sp.Rational(14077, 14178)
 
     print("moving-D digit compensation: exact diagnostic replay passed")
     print("zero-tail Jacobian rank:", zero_tail_jacobian.rank())
     print("fixed-D digit rank:", zero_tail_jacobian[:, :4].rank())
     print("moving-D rank:", zero_tail_jacobian[:, 4:].rank())
+    print("depressed augmented determinant:", depressed_jacobian.det())
     print("scalar change along h2:", list(scalar_change_h2))
-    print("h2 first-bracket degree:", sp.Poly(first_bracket, T).degree())
+    print("h2 full first-bracket:", first_bracket)
 
 
 if __name__ == "__main__":
     main()
-

@@ -153,8 +153,8 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/varying-approximate-root-digit-compensation.md, research/general-pq-carry-20260911/check_varying_approximate_root_digit_compensation.py]
     depends_on: [direct-full-d-adic-state, direct-arbitrary-pq-tail-digit-defect-countercontrol]
-    result: exact p=3,q=5,beta=2 moving-D diagnostic has full fixed-D digit rank but mixed D/digit null tangents preserving R_1=R_2=0; one changes the scalar carrier while fixing its constant term
-    boundary: finite local coefficient-algebra witness only; its first-order Keller bracket is nonconstant, and endpoint/source/original-plane descent must still exclude integration of the D-compensated directions
+    result: corrected exact p=3,q=5,beta=2 diagnostic records the depressed augmented determinant 28154/1594323, an admissible mixed tangent preserving R_1=R_2=0 with delta sigma=14077/85068 and delta rho=0, and its complete first-order bracket 14077/14178
+    boundary: finite local coefficient-algebra witness only; the formerly reported h1 changes the forbidden depressed D coefficient, the corrected h2 bracket is scalar-compatible rather than nonconstant, and endpoint/source/original-plane descent must still exclude integration of the remaining direction
   - id: direct-newton-endpoint-trichotomy
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/newton-valuation-endpoint-trichotomy.md
