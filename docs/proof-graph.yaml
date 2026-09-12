@@ -236,9 +236,9 @@ nodes:
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/common-power-field-descent.md, research/general-pq-carry-20260911/check_common_power_field_descent.py]
     depends_on: [direct-nonprimitive-first-retained-mode-valuation]
-    premise: complete retained expression B+S_- lies in the original-plane fraction field
+    premise: the finite Kummer polynomial P_c(Y) is exactly the complete retained element B+S_- and lies in the original-plane fraction field
     result: gcd-of-exponents field equality descends Y^g by monic integrality and normality; c_*=2 with a nonzero odd retained mode has g=1, while g>1 reduces the common-power index
-    boundary: canonical tails do not yet prove complete-expression rationality or pole regularity; the result is conditional and does not close c_*>1
+    boundary: canonical tails do not yet prove the exact finite-element identity, complete-expression rationality, or pole regularity; polynomial-part regularity alone is insufficient
   - id: direct-nonprimitive-positive-part-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/nonprimitive-positive-part-countercontrol.md, research/general-pq-carry-20260911/check_nonprimitive_positive_part_countercontrol.py]
