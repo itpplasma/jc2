@@ -1389,6 +1389,24 @@ elimination by the full pre-scalar ideal plus endpoint and plane-descent data.
 Replay: `check_g0_newton_magnus_bifiltration.py`; details:
 `g0-newton-magnus-bifiltration.md`.
 
+The G0/G1 synthesis now identifies the smallest global object that could
+carry the tied flux. For an actual Keller pair, set
+`partial_P=kappa^(-1)J(P,-)` and let `T=Q+S_-` be the complete retained
+object in a normal extension. If `T` is in the original plane fraction field
+and is regular at every affine codimension-one place, then
+`partial_P(T-Q)=0`; the Keller-kernel and vertical-pole consumers force
+`T-Q=h(P)` with `h in C[P]`, so its negative D-adic remainder, including the
+scalar carrier, vanishes. This is a conditional radical-membership statement
+for the unsaturated upstream ideal plus an explicit attachment ideal. The
+invariant retains all source/Kummer projectors, ramification over every
+`P`-value, and affine vertical valuations---information lost by a selected
+Newton face. A vertical Kummer cover unramified at both selected endpoints
+but ramified over interior `P`-fibres shows that source character, endpoint
+powers, determinant one and auxiliary regularity do not imply attachment.
+The exact first gap is therefore the original-plane fixed-field/all-affine
+DVR bridge, not another local carry identity. Details:
+`g0-g1-vertical-kernel-invariant.md`.
+
 The common-Magnus flux bridge is now falsified by an exact coupled two-digit
 control. At `p=3,q=5,beta=2`, with `D=t^2+d`, `C_1=t`, and
 `C_0=lambda*t+mu`, a finite common support can be chosen so the complete
