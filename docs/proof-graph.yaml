@@ -277,6 +277,12 @@ nodes:
     depends_on: [direct-one-step-saturated-square-lift-bracket, direct-saturated-balance-ufd-parametrization]
     result: for arbitrary saturated S with D*S^3=T^2*E^2, gcd(T,S)=1 and primitive nonconstant G, the half-remainder one-step square lift has a universally nonzero first bracket row by primewise sign/degree analysis
     boundary: frozen H/R and rho=2m square-lift class only; extra H/R jets, other timings, nonsquare first remainders, simultaneous corrections and the opposite endpoint remain open
+  - id: direct-proper-power-square-syzygy-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/proper-power-square-syzygy-countercontrol.md, research/general-pq-carry-20260911/check_proper_power_square_syzygy_countercontrol.py]
+    depends_on: [direct-balanced-leading-saturation, direct-saturated-balance-ufd-parametrization]
+    result: on the proper-power zero-resultant stratum H=W, R=W^4, an exact arbitrary-depth square lift permits the non-TE first correction W^2+cW, but its exact first intermediate bracket row is -gamma*m*W^3*(5c+7W)*W' at delta=rho=2m and is nonzero for every nonconstant W
+    boundary: square-only first-jet alignment is falsified, while this displayed family is bracket-rejected; universal extra-jet/nonsquare/other-timing transport and two-ended original-plane descent remain open
   - id: direct-balanced-leading-first-integral
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/balanced-leading-first-integral.md, research/general-pq-carry-20260911/check_balanced_leading_first_integral.py]

@@ -235,6 +235,17 @@ transport gap is extra `H/R` jets, simultaneous corrections, nonsquare first
 remainders and the opposite endpoint. Replay:
 `check_one_step_saturated_square_lift_ufd_transport.py`.
 
+The proper-power zero-resultant boundary has an exact hostile control as well.
+For arbitrary nonconstant `W`, `m>=1`, and `R=W^4`, the square equation admits
+the first correction `s=W^2+cW`, so square-only transport cannot force the
+half-remainder (`TE`) alignment. With the exact normalized bracket at
+`delta=rho=2m`, however, the first intermediate row is
+`-gamma*m*W^3*(5c+7W)*W'`, nonzero for every constant `c`; this displayed
+proper-power family is rejected before scalar order. The remaining gap is the
+universal bracket classification with extra `H/R` jets, nonsquare remainders,
+other timings and the opposite endpoint. Replay:
+`check_proper_power_square_syzygy_countercontrol.py`.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:

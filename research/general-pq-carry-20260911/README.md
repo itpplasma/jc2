@@ -203,6 +203,11 @@ Read in this order:
     companion `check_beta2_weighted_endpoint_carrier_certificate.py` verifies
     the finite implication with a branch-free power identity and an exact
     degree-seven Bezout certificate over `Q`, retaining zero strata.
+62. `proper-power-square-syzygy-countercontrol.md` — an exact arbitrary-depth
+    proper-power/zero-resultant square lift with a non-TE first correction;
+    the square equation alone therefore does not align the first jet, while
+    the exact intermediate bracket rejects this family before scalar order.
+    Replay: `check_proper_power_square_syzygy_countercontrol.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts
