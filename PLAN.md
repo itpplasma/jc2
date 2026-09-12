@@ -1060,7 +1060,8 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    `b=(q/p)K_0^(q-p)a` unless `K_0` is a retained `Delta`-th-power stratum;
    the hostile family has `(a,b)=(1,0)` and fails this row. This is a
    restricted first-row syzygy, not the general simultaneous-transport lemma.
-   Replay: `check_first_nonscalar_hatted_row.py`.
+   Replay: `check_first_nonscalar_hatted_row.py` and
+   `check_first_nonscalar_hatted_row_controls.py`.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
    row-recursion route;
