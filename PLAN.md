@@ -109,8 +109,11 @@ the p=4 factor pattern. The same replay now closes one source-compatible
 `p=3,q=5,beta=2` six-mode deformation with `x=z^2`, `w=zt`, and
 `C_0=C_1=w`: an exact six-by-six minor of the `R_1,R_2` coefficient matrix is
 `20/531441`, stable through root-block cutoff 20, so those rows force every
-effective mode to vanish. This is a stratum closure only; arbitrary
-source-compatible multiple-digit states, moving `D`, endpoints and
+effective mode to vanish. The same replay closes the full scalar family
+`C_0=kappa_0 w`, `C_1=kappa_1 w` whenever `(kappa_0,kappa_1)!=(0,0)` using
+complementary minors `20*kappa_1^10/531441` and `20*kappa_0^6/729`; the
+all-zero digit stratum is retained. This is a bounded p=3 closure only;
+arbitrary source-compatible multiple-digit states, moving `D`, endpoints and
 original-plane descent remain open.
 
 The transport boundary is now deeper than any fixed finite row budget. With

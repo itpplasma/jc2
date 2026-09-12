@@ -99,13 +99,18 @@ def p3_canonical_remainders(max_block: int):
     return canonical
 
 
-def p3_source_basis(max_block: int):
-    """Mode-wise canonical rows for the source-compatible p=3 state."""
+def p3_source_basis(max_block: int, kappa_0=1, kappa_1=1):
+    """Mode-wise canonical rows for a scalar source-compatible p=3 state."""
     p3, q3 = 3, 5
     t_source = t
     z_source = sp.symbols("z")
     D3 = t_source**2 + 1
-    C0 = C1 = z_source * t_source
+    C0 = kappa_0 * z_source * t_source
+    C1 = kappa_1 * z_source * t_source
+    coefficient_symbols = [
+        value for value in (kappa_0, kappa_1) if isinstance(value, sp.Symbol)
+    ]
+    division_domain = sp.QQ.frac_field(z_source, *coefficient_symbols)
     modes = (-2, -1, 1, 2, 4, 5)
     basis = {}
     for r in modes:
@@ -131,7 +136,7 @@ def p3_source_basis(max_block: int):
         canonical = {}
         for block in range(max_block, 0, -1):
             quotient, remainder = sp.div(
-                work[block], D3, t_source, domain="QQ[z]"
+                work[block], D3, t_source, domain=division_domain
             )
             canonical[block] = sp.expand(remainder)
             work[block - 1] = sp.expand(work[block - 1] + quotient)
@@ -194,6 +199,70 @@ def main() -> None:
     assert source_matrix.det() == sp.Rational(20, 531441)
     assert source_matrix_extended == source_matrix
 
+    # The entire scalar source-compatible digit family is closed, not just
+    # the slice C0=C1=w.  Use complementary minors so the zero strata are
+    # retained: the first minor is nonzero when kappa_1 != 0, the second when
+    # kappa_0 != 0.
+    kappa_0, kappa_1 = sp.symbols("kappa_0 kappa_1")
+    scalar_basis = p3_source_basis(12, kappa_0, kappa_1)
+    scalar_extended = p3_source_basis(20, kappa_0, kappa_1)
+
+    def coefficient_matrix(basis, rows):
+        return sp.Matrix([
+            [
+                sp.Poly(basis[r][block], t, z_source)
+                .coeff_monomial(t**t_degree * z_source**z_degree)
+                for r in source_modes
+            ]
+            for block, (t_degree, z_degree) in rows
+        ])
+
+    kappa_1_rows = (
+        (1, (0, 0)),
+        (1, (0, 2)),
+        (1, (0, 4)),
+        (1, (1, 1)),
+        (1, (1, 3)),
+        (2, (0, 0)),
+    )
+    kappa_0_rows = (
+        (1, (0, 0)),
+        (1, (0, 2)),
+        (1, (1, 1)),
+        (2, (0, 0)),
+        (2, (0, 2)),
+        (2, (1, 1)),
+    )
+    for rows, expected in (
+        (kappa_1_rows, 20 * kappa_1**10 / 531441),
+        (kappa_0_rows, 20 * kappa_0**6 / 729),
+    ):
+        matrix = coefficient_matrix(scalar_basis, rows)
+        extended_matrix = coefficient_matrix(scalar_extended, rows)
+        assert sp.factor(matrix.det() - expected) == 0
+        assert extended_matrix == matrix
+
+    # At the all-zero digit stratum only the two negative modes are seen by
+    # R1,R2; in particular the normalized top mode remains unconstrained.
+    zero_rows = (
+        (1, (0, 0)),
+        (1, (0, 2)),
+        (1, (0, 4)),
+        (1, (1, 1)),
+        (1, (1, 3)),
+        (2, (0, 0)),
+        (2, (0, 2)),
+        (2, (0, 4)),
+        (2, (1, 1)),
+        (2, (1, 3)),
+    )
+    zero_matrix = coefficient_matrix(
+        p3_source_basis(12, 0, 0), zero_rows
+    )
+    assert zero_matrix.rank() == 2
+    assert all(zero_matrix[:, index] == sp.zeros(len(zero_rows), 1)
+               for index in (2, 3, 4, 5))
+
     print("multiple-digit collision countercontrol: exact replay passed")
     print("canonical rows: R1=R2=R3=0, R4=t")
     print("collision deficit weight: 6")
@@ -201,6 +270,8 @@ def main() -> None:
     print("p=3 all-active calibration: R1=R2=0, R3=-136*t/2187")
     print("p=3 polynomial discriminant: -32911")
     print("p=3 source-compatible minor: det=20/531441, R1=R2 forces all modes zero")
+    print("p=3 scalar source family: complementary minors force all modes when (kappa_0,kappa_1)!=(0,0)")
+    print("p=3 all-zero digit stratum: R1,R2 rank=2 and top mode retained")
 
 
 if __name__ == "__main__":

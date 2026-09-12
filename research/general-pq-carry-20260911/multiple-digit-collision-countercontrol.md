@@ -115,6 +115,22 @@ vanish, so it cannot coexist with the normalized top coefficient `a_5=1`.
 This closes this specific source-compatible deformation; it does not extend
 to arbitrary source-compatible digit states.
 
+The same calculation closes the full scalar source-compatible family
+
+    C_0=kappa_0 zt,  C_1=kappa_1 zt.                    (11)
+
+The complementary exact minors, using the same six effective modes, are
+
+    det = 20*kappa_1^10/531441,
+    det = 20*kappa_0^6/729.                             (12)
+
+The first uses rows `(R_1,1),(R_1,z^2),(R_1,z^4),(R_1,tz),
+(R_1,tz^3),(R_2,1)`; the second uses
+`(R_1,1),(R_1,z^2),(R_1,tz),(R_2,1),(R_2,z^2),(R_2,tz)`.
+Both minors are stable through root-block cutoff 20. Hence every nonzero
+pair `(kappa_0,kappa_1)` is eliminated by `R_1=R_2=0`; the all-zero digit
+stratum is retained and is not claimed closed by this control.
+
 ## 5. Boundary
 
 This is not a source-compatible Keller pair and is not a counterexample to
