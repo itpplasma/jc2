@@ -141,3 +141,9 @@ A successful tail-to-defect divisibility theorem would force (11) and hence cont
 ## 7. Scope
 
 Zero-end and infinity strictness alone do NOT force a defect to vanish; a nonzero Laurent polynomial can have room between two strict endpoint bounds. The missing producer is additional divisibility/degree loss supplied by the pre-scalar canonical tail equations. No such universal loss is asserted in this note.
+
+The infinite `q=2p-1`, `beta=2` family in
+`arbitrary-pq-tail-digit-defect-countercontrol.md` is an exact negative
+control for obtaining that loss from the canonical tail boundary and scalar
+carrier alone. Any successful producer must use the endpoint, source-root and
+original-plane descent hypotheses in addition.

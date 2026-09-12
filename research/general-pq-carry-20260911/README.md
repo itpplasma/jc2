@@ -158,6 +158,10 @@ Read in this order:
     divisibility forced by the lowest retained column at a common-power
     endpoint, and records why the zero/infinity local jets do not yet yield a
     global product-divisibility or fourth-power descent.
+54. `arbitrary-pq-tail-digit-defect-countercontrol.md` — an infinite coprime
+    `q=2p-1`, `beta=2` family with zero pre-scalar rows, nonzero scalar carrier,
+    nonzero scalar bracket locally and a surviving digit defect; it isolates
+    endpoint/source/descent coupling as the missing producer input.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

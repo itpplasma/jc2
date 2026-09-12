@@ -75,6 +75,15 @@ positive-dimensional deeper-contact strata and does not close `(75,125)`.
 Cost ordering remains a research heuristic only and never narrows the terminal
 quantifiers.
 
+The arbitrary-p,q producer has a permanent family-level negative control:
+for every `p>=2`, the coprime line `q=2p-1` with `beta=2` has
+`A=(t^2)^p+c(z)t`, zero canonical rows `R_1,...,R_(p-1)`, a nonzero
+`R_p` carrier and nonzero scalar bracket locally, while `C_0=c(z)t` remains a
+digit defect. Thus canonical tail equations plus the scalar carrier do not
+imply digit-defect divisibility. The missing producer must couple the two
+proper-power endpoints, source-root action and original-plane descent. Replay:
+`check_arbitrary_pq_tail_digit_defect_countercontrol.py`.
+
 ## Universal D-adic framework
 
 For the monic approximate p-th root D,
@@ -824,8 +833,10 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 ### Global-frontier allocation
 
 1. **arbitrary-p,q digit producer:** prove tail-to-digit-defect
-   divisibility/degree loss from the canonical pre-scalar equations without
-   specializing to the externally closed `(72,108)` degree pair;
+   divisibility/degree loss using the endpoint/source/descent coupling, not the
+   canonical pre-scalar equations alone, without specializing to the externally
+   closed `(72,108)` degree pair. The `q=2p-1`, `beta=2` family is the hostile
+   countercontrol above.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, infinity Newton data and spectral Kummer
    class to force the bounded defect to disappear or force degree descent;
