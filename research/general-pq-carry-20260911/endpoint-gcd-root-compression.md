@@ -305,6 +305,42 @@ Short cutoffs, non-coprime columns, earlier nonlinear forcing, source
 characters, the marked aggregate jets, and opposite-endpoint descent remain
 unresolved.
 
-## 10. Scope
+## 10. Hatted scalar-row upgrade
+
+The scalar carrier has a stronger exact form on the actual residual branch. The
+forced scalar-root calculation gives
+
+```text
+R_p(z,t)=eta*z^Delta*t+rho,    eta != 0, rho in C.
+```
+
+With `x=z^beta`, `w=z^Delta*t`, and the hatted normalization
+`Shat_-=x^(q*Delta)S_-`, `Dhat=x^Delta D`, coefficient comparison gives
+
+```text
+Rhat_k=x^((q+k)*Delta) R_k(z,w/z^Delta),
+Rhat_p=x^((q+p)*Delta) (eta*w+rho).
+```
+
+Hence an isolated first fixed column at order `x^(k*Delta)`, with
+`0<=k<=q` and positive column index `ell=q-k`, cannot receive a scalar-row
+contribution at row `p`: that contribution starts at order
+`x^((q+p)*Delta)`. If the earlier nonlinear forcing is absent, the first
+possible new tail row is therefore `p+1`, so the fractional-power tail has
+the stronger gap
+
+```text
+F-K=O(w^(-(p*beta+1))),    F=G^(ell/d), K=F_+.
+```
+
+Since `deg(rad(G))<=d*beta`, this gap is beyond the radical threshold for
+`p>=d`. The logarithmic-derivative criterion then gives
+`G=J^(d/gcd(d,ell))`; for `gcd(d,ell)=1`, primitivity forces all lower
+gcd-root digits of `G` to vanish. This remains conditional on the isolated
+column, the normalized no-pole hypotheses, and the absence of earlier
+nonlinear forcing. Non-coprime modes, collisions, the separate endpoint
+polynomials, and source/descent identification remain open.
+
+## 11. Scope
 
 The theorem does not say that the digit polynomials G_j vanish, nor that the proper-power endpoint is impossible. It proves an exact compression of the endpoint state and identifies the unique approximate root shared by the p-root and gcd-root descriptions.

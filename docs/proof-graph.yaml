@@ -135,7 +135,7 @@ nodes:
     status: PROVED-HERE-scoped
     files: [research/general-pq-carry-20260911/endpoint-marked-factor-carry-countercontrol.md, research/general-pq-carry-20260911/check_endpoint_marked_factor_carry_countercontrol.py]
     depends_on: [direct-full-d-adic-state]
-    result: marked endpoint powers need not divide canonical gcd-root digits coefficientwise: for every beta>=3, H=w^beta+w and G=H^3+H-w=H^3+w^beta has w^3|G with G1=1,G0=-w; even genuine divisibility need not kill a digit, since beta>d>=2 and G=w^(beta*d)+w^d has primitive nonzero marked digit G0=w^d
+    result: "marked endpoint powers need not divide canonical gcd-root digits coefficientwise: for every beta>=3, H=w^beta+w and G=H^3+H-w=H^3+w^beta has w^3|G with G1=1,G0=-w; even genuine divisibility need not kill a digit, since beta>d>=2 and G=w^(beta*d)+w^d has primitive nonzero marked digit G0=w^d"
     boundary: one-end hostile controls only; full carry-corrected endpoint image, source-root coupling and original-plane descent remain open
   - id: direct-endpoint-pre-scalar-pullback
     status: AUTHOR-PROOF-review-pending
@@ -149,6 +149,12 @@ nodes:
     depends_on: [direct-endpoint-pre-scalar-pullback]
     result: if an isolated first active fixed column ell has a_ell!=0, no earlier nonlinear forcing remains, and its first p-1 H-tail rows vanish with (p-1)*beta+1>=deg(rad(G)), then the logarithmic-derivative polynomial W vanishes and K^d=G^ell for K=(G^(ell/d))_+, hence G is a d/gcd(d,ell)-th power; this includes every such case with p>d and the p=d marked-root cases of one multiplicity >=beta or two distinct multiplicities summing >=beta+1
     boundary: short radical gap, non-coprime columns, nonlinear forcing, separate source endpoint polynomials, source characters, marked aggregate jets and opposite-endpoint descent remain open
+  - id: direct-forced-scalar-transverse-upgrade
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/endpoint-gcd-root-compression.md
+    depends_on: [direct-endpoint-pre-scalar-pullback, direct-delayed-fractional-tail-power-criterion]
+    result: the actual scalar scaling gives Rhat_p=x^((q+p)*Delta)(eta*w+rho), so an isolated first fixed positive-index column at x^(k*Delta), k<=q, has its p-th row zero too; the resulting gap O(w^(-(p*beta+1))) forces G=J^(d/gcd(d,ell)) for every such column and kills primitive coprime endpoint digits
+    boundary: does not handle non-coprime modes, collisions or earlier nonlinear forcing, separate endpoint covers, source/descent identification or original-plane polynomial regularity
   - id: direct-first-transverse-endpoint-tail-control
     status: PROVED-HERE-scoped
     files: [research/general-pq-carry-20260911/first-transverse-endpoint-tail-control.md, research/general-pq-carry-20260911/check_first_transverse_endpoint_tail_control.py]

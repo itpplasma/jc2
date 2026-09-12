@@ -977,6 +977,14 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    reaching that order. The exact family and dependency-free replay are in
    `first-transverse-endpoint-tail-control.md`; this is one-end/order-specific
    evidence, not a universal rank theorem.
+    The actual scalar carrier upgrades isolated first columns: exact hatted
+    scaling gives `Rhat_p=x^((q+p)*Delta)*(eta*w+rho)`, so a column at
+    `x^(k*Delta)`, `k<=q`, has its p-th row zero as well. The tail gap becomes
+    `O(w^(-(p*beta+1)))`; the radical criterion then forces
+    `G=J^(d/gcd(d,ell))` for every isolated positive-index column, and kills
+    primitive coprime endpoint digits. The live arbitrary-p,q cases are now
+    non-coprime modes, collisions/earlier nonlinear forcing, and separate
+    endpoint/source/descent identification.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect
