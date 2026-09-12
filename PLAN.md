@@ -1522,6 +1522,17 @@ control later normal defects, or prove unrestricted plane descent. Replays:
 `polynomial-chart-keller-endpoint-divisibility.md` and
 `signed-strip-keller-chart-application.md`.
 
+The derivation-normalization shift has an additional exact boundary. In the
+automorphism family `P=x+y^n,Q=y+P^k`, an actual `P`-root expression `S` has
+polynomial part `Q` and a complete retained tail. For the `P`-pole tail
+`S=P^k+Y+P^(-m)`, the shifted element `Q+S` is bounded with nonconstant
+residue at a genuine valuation where the actual `Q` has a pole. Thus contact
+and determinant-one data for `(P,Q+S)` do not transfer to the original pair
+`(P,Q)`; the first missing implication is control of the actual `Q` and all
+affine poles before shifting. Replay:
+`check_derivation_shift_boundary_cancellation.py`; details:
+`derivation-shift-boundary-cancellation.md`.
+
 The smallest determinant-one test for a future original-plane attachment is
 also exact: if a boundary expansion has `x=sum X_i(xi)u^i` and
 `y=sum Y_j(xi)u^j`, then `C_k=sum_(i+j=k)(i X_i Y_j'-j X_i'Y_j)=0` for every

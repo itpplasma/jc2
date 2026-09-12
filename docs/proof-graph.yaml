@@ -409,6 +409,12 @@ nodes:
     depends_on: [direct-auxiliary-ramification-fixed-field-obstruction, direct-full-d-adic-state]
     result: the selected D-adic place has v_infty(A)=-beta*p and v_infty(B)=-beta*q, so it is target infinity rather than an original dicritical place; a genuine attachment must supply a different boundary valuation with a pole in x or y, nonnegative P,Q orders and nonconstant residues
     boundary: the D-adic expansion alone supplies no simultaneous original-coordinate Newton/Puiseux expansion or dicritical residue map; no G1 fixed-field membership or JC2 resolution follows
+  - id: direct-derivation-shift-boundary-cancellation
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/derivation-shift-boundary-cancellation.md, research/general-pq-carry-20260911/check_derivation_shift_boundary_cancellation.py]
+    depends_on: [direct-auxiliary-ramification-fixed-field-obstruction, direct-determinant-one-dicritical-contact-filter]
+    result: for P=x+y^n,Q=y+P^k, a complete P-root expression with polynomial part Q can make Q+S bounded at an original-plane valuation while actual Q has a pole; determinant-one contact data for the shifted pair therefore do not attach a dicritical branch of the original pair
+    boundary: automorphism control only; residual two-ended Magnus hypotheses may still exclude it, but actual-Q and all-affine-pole control are mandatory before derivation normalization
   - id: direct-keller-kernel-vertical-pole-criterion
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/keller-kernel-vertical-pole-criterion.md, research/general-pq-carry-20260911/check_keller_kernel_vertical_pole_criterion.py]
