@@ -145,6 +145,81 @@ No strict decrease of $\mathfrak V$ is known. The exact blocker is the
 construction of the original-plane attachment/all-affine DVR control, not
 another local Magnus or carry identity.
 
+## Sharpened G1 obstruction: DVR stability does not kill vertical ramification
+
+There is a stronger obstruction to the tempting normalization argument. Take
+the actual original-plane Keller pair
+
+\[
+P=x,\qquad Q=y,
+\]
+
+and form the normal affine extension
+
+\[
+B=\mathbb C[P,Q,u]/(u^2-P^2+1),\qquad E=\operatorname{Frac}(B).
+\]
+
+The ring $B$ is smooth (the three partial derivatives of
+$u^2-P^2+1$ have no common zero on the hypersurface), hence normal. The
+Keller derivation extends by
+
+\[
+\partial_P(P)=0,\qquad \partial_P(Q)=1,\qquad \partial_P(u)=0.
+\]
+
+Therefore $\partial_P(B)\subset B$, and consequently
+$\partial_P(B_{\mathfrak p})\subset B_{\mathfrak p}$ for every height-one
+prime $\mathfrak p$ of $B$. In particular this example satisfies the natural
+meaning of all-affine codimension-one DVR stability. Put
+
+\[
+T=Q+u.
+\]
+
+Then $T$ is affine-regular on the normalization and
+
+\[
+J(P,T)=1=J(P,Q),\qquad \partial_P(T-Q)=0,
+\]
+
+but $T\notin K=\mathbb C(P,Q)$, since $u^2=P^2-1$ is not a square in
+$K$. The quadratic extension $\mathbb C(P,u)/\mathbb C(P)$ is ramified at
+$P=1$ and $P=-1$, while it is etale at $P=0$ and at $P=\infty$: at the
+finite endpoint $u^2=-1$, and at infinity $(u/P)^2=1-P^{-2}$. Thus both
+selected endpoint completions can retain their prescribed orders and proper-
+power symbols, while the nontrivial monodromy is supported on interior
+affine fibres. The source action may act trivially on $u$, so the retained
+trivial source-character sector does not remove the example.
+
+This also shows why Riemann--Hurwitz does not repair the bridge. The cover of
+the $P$-line has two simple branch points and genus zero; the Keller
+derivation is tangent to the $P$-fibres and is blind to this ramification.
+Endpoint/contact data see selected boundary completions and boundary
+determinant coefficients, not the interior vertical branch divisor.
+
+Hence the following implication is false at the exact strength currently
+available:
+
+\[
+\begin{aligned}
+&\text{source invariance} + \text{endpoint proper-power data}
+ + J(P,T)=J(P,Q)\\
+&\quad+\text{integrality and all-affine DVR stability}
+\Longrightarrow T\in\mathbb C(P,Q).
+\end{aligned}
+\]
+
+This is an actual original-plane base pair, but $T$ is deliberately an
+auxiliary vertical-cover element; it is not claimed to satisfy the complete
+Magnus coefficient ideal. The remaining G1 theorem must therefore use a new
+global input tying the complete retained object to the actual plane, such as
+full normal-closure fixed-field invariance or a divisor-budget theorem that
+forces every possible interior vertical branch to produce a forbidden
+dicritical/nonproper component. Merely proving derivation-stability of the
+normalization, or applying Riemann--Hurwitz to the vertical cover, is
+insufficient.
+
 ## Nonclaims and replay boundary
 
 This note is not a JC2 proof, a Keller counterexample, or a claim that the

@@ -1407,6 +1407,17 @@ The exact first gap is therefore the original-plane fixed-field/all-affine
 DVR bridge, not another local carry identity. Details:
 `g0-g1-vertical-kernel-invariant.md`.
 
+The G1 audit sharpens that blocker. Even for the actual plane pair
+`P=x,Q=y`, the normal extension `u^2=P^2-1`, `T=Q+u` has
+`J(P,T)=J(P,Q)`, is integral and regular, and its Keller derivation preserves
+every affine height-one localization, while the vertical cover ramifies at
+`P=+-1` and is etale at `P=0,infinity`. The trivial source-character sector
+survives. Thus derivation/DVR stability plus endpoint/contact data cannot
+exclude interior vertical ramification; the complete Magnus equations must
+supply a genuinely global fixed-field or dicritical divisor-budget input.
+This is an auxiliary obstruction only, not a Magnus realization or JC2
+counterexample.
+
 The common-Magnus flux bridge is now falsified by an exact coupled two-digit
 control. At `p=3,q=5,beta=2`, with `D=t^2+d`, `C_1=t`, and
 `C_0=lambda*t+mu`, a finite common support can be chosen so the complete
