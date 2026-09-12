@@ -149,6 +149,31 @@ ramification can coexist with the same nodal conductor/contact data in finite
 normal models. The constant-Jacobian hypothesis is not encoded by these
 numerical invariants and must enter any genuine fixed-Keller inequality.
 
+The nodal control can be made transverse-primitive, so this conclusion is not
+an artifact of an accidental tangency of the chosen (u^e)-direction. Put
+
+    R=h(t)-2u^e,
+    S=(2t-1)h(t)+(3-6t)u^e.                   (SC9')
+
+The Bezout identity
+
+    -2((2t-1)h'(t))-(3-6t)h'(t)=1
+
+gives the exact Jacobian
+
+    J=e u^(e-1)(1+12u^e).                       (SC9'')
+
+Also
+
+    2t^3-3t^2+t+(3-6t)R+2S=0,
+
+so t is integral over C[R,S], and u is integral from the first equation;
+the map is finite. Along u=0 its image is the same nodal cubic, its generic
+ramification index is e, and there is no additional critical divisor through
+the boundary. The factor (1+12u^e) is the explicit non-Keller defect.
+Consequently even the cleanest local ramification profile does not produce a
+Keller-specific inequality.
+
 ## 5. Exact two-ended contact family
 
 For arbitrary positive integers r,s put D=r+s and glue

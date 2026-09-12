@@ -124,6 +124,21 @@ def main() -> None:
         require(sp.factor(jac).as_powers_dict().get(u, 0) == e - 1,
                 f"ramified nodal control e={e} generic index")
 
+        # Bezout-normalized nodal control: no accidental t-critical divisor
+        # meets u=0, while the remaining factor records the non-Keller defect.
+        source_R = h - 2*u**e
+        source_S = (2*t - 1)*h + (3 - 6*t)*u**e
+        jac = sp.Matrix([source_R, source_S]).jacobian([u, t]).det()
+        zero(jac - e*u**(e-1)*(1 + 12*u**e),
+             f"primitive nodal control e={e} Jacobian")
+        relation = 2*t**3 - 3*t**2 + t + (3 - 6*t)*R + 2*S
+        require(sp.Poly(relation, t).LC() == 2,
+                f"primitive nodal control e={e} monic relation")
+        zero(relation.subs({R: source_R, S: source_S}, simultaneous=True),
+             f"primitive nodal control e={e} integral relation")
+        require(sp.factor(jac).as_powers_dict().get(u, 0) == e - 1,
+                f"primitive nodal control e={e} generic index")
+
     # Two-ended transition identity and all positive contact splits at fixed D.
     for left, right in [(1, 1), (1, 4), (2, 3), (3, 7), (5, 2)]:
         D = left + right
