@@ -102,11 +102,11 @@ Read in this order:
     specialization.
 34. `balanced-twisted-cubic-cone.md` — the equivalent twisted-cubic cone and
     its normal-deformation interpretation for the higher-jet problem.
-35. `scalar-coincidence-sigma-divisibility.md` — at the scalar coincidence,
+34a. `scalar-coincidence-sigma-divisibility.md` — at the scalar coincidence,
     the pre-scalar transport equation forces the first Sigma correction to be
     divisible by the primitive leading carrier, including zero-resultant
     factors; non-scalar resonances remain separate.
-36. `balance-degree-quantization.md` and `primitive-balance-factor-degree-lattice.md`
+35. `balance-degree-quantization.md` and `primitive-balance-factor-degree-lattice.md`
     — finite degree and factor-type ladders for every primitive higher-band
     balance, including the beta5 and beta7,s15 collapses.
 36. `primitive-zero-lambda-beta5-a6-first-jet-alignment.md` — corrected
@@ -263,6 +263,11 @@ Read in this order:
 73. `long-bracket-row-countercontrol.md` — a common-factor square lift with
     recursively chosen polynomial jets has all bracket rows through `x^60`
     zero. Replay: `check_long_bracket_row_countercontrol.py`.
+74. `delayed-fresh-jet-rees-countercontrol.md` — an exact source-invariant
+    square-lift family has successful marked Rees descent and vanishing of
+    every bracket row, while a free delayed `c*x^3` fresh jet lies in an
+    all-order Euler kernel. Replay:
+    `check_delayed_fresh_jet_rees_countercontrol.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

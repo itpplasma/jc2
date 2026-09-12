@@ -309,6 +309,15 @@ the missing theorem must transport delayed `R` jets at the first nonzero defect
 order, retaining zero-resultant components. Replay:
 `check_delayed_r_jet_bracket_countercontrol.py`.
 
+The nonprimitive zero-resultant boundary has an exact all-order kernel. With
+`delta=3,rho=2`, `H=w^3`, `V=gamma^2*w/6`, and
+`S=w^3+c*x^3`, the square lift is source-invariant in `x=z^2,w=zt`, has no
+marked Rees pole, and its entire normalized bracket vanishes because the
+remaining factor is the total-degree Euler operator applied to a cubic `S`.
+This is a reusable hostile control for any extension of primitive Sigma
+transport to nonprimitive carriers; replay:
+`check_delayed_fresh_jet_rees_countercontrol.py`.
+
 The deeper common-factor replay pushes this boundary past nine intermediate
 rows. With `H=w+gamma*x/6`, `U=H*V`, `R=H*S`, and
 `Q=H*V^2-x^2*S`, explicit polynomial `S`-jets give
@@ -519,6 +528,17 @@ factor lattice and marked multiplicity do not imply original-plane descent,
 even beyond the excluded `(72,108)` pair. The missing repair is higher-row
 `T`-adic stability or a different global descent mechanism. Replay:
 `check_higher_band_rees_descent_countercontrol.py`.
+
+A sharper exact discriminator now defeats even an all-row extension of that
+shortcut at the auxiliary square-lift level. For `delta=3,rho=2`, take
+`H=w^3`, `V=gamma^2*w/6`, and `S=w^3+c*x^3`. The square identity, source chart
+`x=z^2,w=z*t`, and scalar-order marked Rees transform all remain polynomial;
+the normalized bracket is exactly
+`(2/3)w^3(gamma^2*x^2+9w^2)(w*S_w+x*S_x-3S)`, hence vanishes identically.
+The delayed `c*x^3` coefficient is a genuine all-order fresh-jet kernel. This
+is not a Keller branch, but it proves that source covariance, marked Rees
+polynomiality and all rows of this bracket do not provide transversality.
+Replay: `check_delayed_fresh_jet_rees_countercontrol.py`.
 
 ## NEW: universal endpoint-order trichotomy
 
