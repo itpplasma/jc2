@@ -289,6 +289,36 @@ and prove that the surviving normal coefficient still has the raw descent
 bound. Without that theorem, the unscaled one-end valuation cannot be
 transferred to the hatted strip or coupled across the two endpoints.
 
+## 4.2. Formal positive Magnus chain-rule nullspace
+
+The weighted bracket has an even larger pre-projection nullspace than the
+pure-`K` lattice above. For arbitrary formal `Ahat(x,w)`, define
+
+    Shat=sum_(ell in S_c) a_ell x^((3c-ell)L) Ahat^(ell/(2c)),
+    u=2cL,  v=3cL.
+
+For one term `T_ell=a_ell*x^r*Ahat^theta`, with
+`r=(3c-ell)L` and `theta=ell/(2c)`, direct differentiation gives
+
+    T_ell,w = theta*T_ell*Ahat_w/Ahat,
+    (x*d/dx-v)T_ell
+      = theta*x^r*Ahat^(theta-1)*(x*Ahat_x-u*Ahat).
+
+Hence
+
+    (x*Ahat_x-u*Ahat)*Shat_w
+      -Ahat_w*(x*Shat_x-v*Shat) = 0                         (21)
+
+term-by-term, for every `Ahat`, not only a pure-`K` normal slice. The exact
+dual-number replay uses arbitrary Laurent `C_s(w)` in
+`Ahat=K^(2c)+epsilon*x^s*C_s(w)`.
+
+This is only a pre-polynomial-part identity. It removes the raw off-lattice
+normal slice as a scalar-carrier mechanism, but says nothing about the
+canonical negative projection, carry terms, other inverse sectors or the
+opposite endpoint. Those are now the first live sources of a nonzero scalar.
+Replay: `check_formal_magnus_chain_rule.py`.
+
 ## 5. The c=2 table
 
 For `c=2`, the retained indices are `ell=1,3,5`, so the first nonzero

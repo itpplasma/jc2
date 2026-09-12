@@ -1034,9 +1034,12 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     identically zero when `s=(3c-m)L`. The identity extends to any finite
     collection of pure-`K` fixed modes and arbitrary formal `F(z_1,...,z_r)`.
     Thus the pure fixed-mode lattice cannot supply the scalar carrier even
-    before plane descent; the remaining gap is a normal slice outside that
-    lattice, genuine carry/nonlinear forcing, other negative columns and
-    opposite-end coupling.
+    before plane descent. A stronger chain-rule control now shows that the
+    entire raw positive Magnus expression has zero weighted bracket for an
+    arbitrary hatted A, including an off-lattice normal slice. The remaining
+    producer must therefore enter through polynomial-part projection/carry,
+    other inverse sectors, nonlinear completion outside that raw expression,
+    or opposite-end coupling.
     Replay: `check_nonprimitive_all_c_delayed_jet_cancellation.py`.
     A new original-plane composition control realizes the residual `p=d`
     non-coprime mode with source invariance, aggregate marked jets, exact

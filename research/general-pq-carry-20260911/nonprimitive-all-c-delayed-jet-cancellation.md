@@ -126,5 +126,9 @@ the coefficient of every `F_{z_i}` separately, so `E=0` identically.
 
 Therefore an all-pure-`K` fixed-mode lattice cannot carry the scalar Keller
 bracket, even with multiple retained modes. The remaining producer must use a
-normal slice outside this lattice, a genuine carry/nonlinear interaction, or
-an opposite-end relation.
+normal slice outside this lattice together with polynomial-part/carry data, a
+genuine non-Magnus inverse-sector interaction, or an opposite-end relation.
+In fact the stronger chain-rule nullspace in
+`nonprimitive-first-retained-mode-valuation.md` shows that an arbitrary raw
+normal slice also has zero bracket before polynomial-part projection; leaving
+the pure lattice is therefore not enough by itself.
