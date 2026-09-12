@@ -186,6 +186,16 @@ carrier component cannot globalize with the required Laurent support. It is a
 component-specific discriminator only; the uniform support/descent theorem
 over all Magnus strata and both endpoints remains open.
 
+The finite-support step itself is now recorded uniformly. If
+`uhat_j=z^(Delta*j)u_j` is in `C[x]`, `x=z^beta`, with `deg_x uhat_j<=j`, then
+every normalized coefficient satisfies
+`prod_(r=0)^j(Delta*E+Delta*j-beta*r)u_j=0`, where
+`E=(z/Delta)d/dz`. This retains every allowed source-character mode and gives
+an exact component test for a nonzero residual. It does not establish the
+hatted hypotheses on a carrier component, nor handle digit-discriminant,
+singular/vertical, endpoint, or two-ended descent branches. Replay:
+`check_source_character_finite_support_annihilator.py`.
+
 A fully weighted endpoint replay now gives a useful mode-specific
 discriminator. At the primitive cube endpoint for `p=3,q=5,beta=2`, with
 arbitrary polynomial hatted `Dhat=w^2+delta(x)` and both degree-one digit

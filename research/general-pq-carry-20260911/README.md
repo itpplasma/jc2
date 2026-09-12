@@ -208,6 +208,11 @@ Read in this order:
     the square equation alone therefore does not align the first jet, while
     the exact intermediate bracket rejects this family before scalar order.
     Replay: `check_proper_power_square_syzygy_countercontrol.py`.
+63. `source-character-finite-support-annihilator.md` — under the actual
+    signed-strip hatted polynomiality, every normalized coefficient obeys a
+    finite Euler annihilator retaining all allowed Laurent modes. It is a
+    universal component discriminator, not a descent theorem. Replay:
+    `check_source_character_finite_support_annihilator.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts
