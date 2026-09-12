@@ -183,6 +183,11 @@ Read in this order:
     first intermediate bracket row is nonzero for every `delta>0`, before
     scalar order, including the pure-monomial hostile family as a special
     case; extra `H`/`R` jets and general `S` remain open.
+59. `one-step-saturated-square-lift-ufd-transport.md` — extends the preceding
+    obstruction to arbitrary `S` in the saturated UFD form when the first
+    remainder is a square at `rho=2m`: primewise sign analysis forces a
+    proper-power or constant `G`, so the first intermediate row is always
+    nonzero; extra `H`/`R` jets and other timings remain open.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

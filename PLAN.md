@@ -192,6 +192,21 @@ remainder timings and multiple corrections remain the actual transport gap.
 Replay:
 `check_one_step_saturated_square_lift_bracket.py`.
 
+The same half-remainder computation now extends to arbitrary saturated `S`.
+If `D*S^3=T^2*E^2`, `gcd(T,S)=1`, and `G=D*T^3` is primitive, the first row
+reduces primewise to
+
+    (3delta-5m)t +(delta-2m)e +(3m-2delta)s=0,
+    7m<5delta.
+
+The complete sign partition in `one-step-saturated-square-lift-ufd-transport.md`
+forces every such solution either to make `G` a proper power or to make it
+constant. Hence all frozen-`H/R` half-remainder one-step square lifts are
+rejected before scalar order, including nonconstant `S`. The remaining
+transport gap is extra `H/R` jets, simultaneous corrections, nonsquare first
+remainders and the opposite endpoint. Replay:
+`check_one_step_saturated_square_lift_ufd_transport.py`.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:

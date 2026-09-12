@@ -259,6 +259,12 @@ nodes:
     depends_on: [direct-balanced-leading-saturation, direct-saturated-balance-ufd-parametrization]
     result: for coprime nonconstant T,E and D=T^2E^2, the exact one-step square lift at rho=2m with correction TE has a universally nonzero first bracket row whenever m<5delta-6m
     boundary: conditional S=1 half-remainder one-step class only; extra H/R jets, S!=1, other timings, simultaneous corrections and the opposite endpoint remain open
+  - id: direct-one-step-saturated-square-lift-ufd-transport
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/one-step-saturated-square-lift-ufd-transport.md, research/general-pq-carry-20260911/check_one_step_saturated_square_lift_ufd_transport.py]
+    depends_on: [direct-one-step-saturated-square-lift-bracket, direct-saturated-balance-ufd-parametrization]
+    result: for arbitrary saturated S with D*S^3=T^2*E^2, gcd(T,S)=1 and primitive nonconstant G, the half-remainder one-step square lift has a universally nonzero first bracket row by primewise sign/degree analysis
+    boundary: frozen H/R and rho=2m square-lift class only; extra H/R jets, other timings, nonsquare first remainders, simultaneous corrections and the opposite endpoint remain open
   - id: direct-balanced-leading-first-integral
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/balanced-leading-first-integral.md, research/general-pq-carry-20260911/check_balanced_leading_first_integral.py]
