@@ -955,10 +955,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    Magnus constant is zero); top-column deformation and divisor variation are
    polynomial at that order. This is the next exact test target, still coupled
    to the aggregate marked jets, source character, and opposite endpoint.
-   A scoped hostile replay now tests cancellation directly: for
-   `(p,q,beta,Delta)=(6,9,3,1)` and `Ahat=G^2+x^4w^2E`, the `x^12` first row
-   is `R1=-1/16` independently of all constants reaching that order. The
-   exact identity and its dependency-free replay are in
+   A scoped hostile replay now tests cancellation directly for every
+   `beta>=3`: with `(p,q,Delta)=(6,9,1)` and
+   `Ahat=G^2+x^(beta+1)w^(beta-1)E`, the first row at order
+   `x^(3(beta+1))` is `R1=-(1/16)w^(beta-3)`, independently of all constants
+   reaching that order. The exact family and dependency-free replay are in
    `first-transverse-endpoint-tail-control.md`; this is one-end/order-specific
    evidence, not a universal rank theorem.
 2. **two-ended transport of the saturated balance family:** combine the UFD

@@ -147,8 +147,8 @@ nodes:
     status: PROVED-HERE-scoped
     files: [research/general-pq-carry-20260911/first-transverse-endpoint-tail-control.md, research/general-pq-carry-20260911/check_first_transverse_endpoint_tail_control.py]
     depends_on: [direct-endpoint-pre-scalar-pullback]
-    result: in the exact (p,q,beta,Delta)=(6,9,3,1) model with H=w^3+w, G=w^3((w^2+1)^3+1), Ahat=G^2+x^4w^2((w^2+1)^3+1), the x^12 first canonical row is R1=-1/16, independent of every Magnus constant reaching that order
-    boundary: one-end one-order hostile control only; no universal transverse-rank theorem or Keller obstruction follows
+    result: for every beta>=3 in the (p,q,Delta)=(6,9,1) family with H=w^beta+w, G=w^3((1+w^(beta-1))^3+1), Ahat=G^2+x^(beta+1)w^(beta-1)((1+w^(beta-1))^3+1), the x^(3(beta+1)) first canonical row is R1=-(1/16)w^(beta-3), independent of every Magnus constant reaching that order
+    boundary: one-end one-order hostile family only; no universal transverse-rank theorem or Keller obstruction follows
   - id: direct-two-ended-normal-support
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/two-ended-normal-defect-support.md

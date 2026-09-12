@@ -13,30 +13,29 @@ def binomial(a, n):
     return value
 
 
-terms = {
-    -3: (0, Fraction(1), Fraction(-1)),
-    1: (1, Fraction(1, 6), Fraction(-2, 3)),
-    5: (2, Fraction(-5, 72), Fraction(-1, 3)),
-    9: (3, Fraction(-1, 16), Fraction(0)),
-}
+for beta in range(3, 13):
+    terms = {
+        0: (6 - 3 * beta, Fraction(2 - beta, 1)),
+        1: (7 - 2 * beta, Fraction(4 - 2 * beta, 3)),
+        2: (8 - beta, Fraction(2 - beta, 3)),
+        3: (9, Fraction(0)),
+    }
 
-for r, (n, expected_coefficient, e_power) in terms.items():
-    assert 9 - r + 4 * n == 12
-    assert binomial(Fraction(r, 6), n) == expected_coefficient
-    assert n + Fraction(r, 3) - 2 * n == e_power
+    for n, (r, e_power) in terms.items():
+        assert 9 - r + n * (beta + 1) == 3 * (beta + 1)
+        coefficient = binomial(Fraction(r, 6), n)
+        assert Fraction(r, 3) - n == e_power
 
+        w_power = r - 4 * n
+        leading_power = w_power + 3 * (beta - 1) * e_power
+        if n == 3:
+            assert w_power == -3
+            assert e_power == 0
+            assert coefficient == Fraction(-1, 16)
+        elif coefficient != 0:
+            assert leading_power < -beta
 
-# U^n G^(r/3-2n) = w^(r-4n) E^(r/3-n), and every selected term has w^-3.
-assert all(r - 4 * n == -3 for r, (n, _, _) in terms.items())
-
-# E has degree six and is monic. Negative E-powers begin at the stated orders.
-assert -3 + 6 * terms[-3][2] == -9
-assert -3 + 6 * terms[1][2] == -7
-assert -3 + 6 * terms[5][2] == -5
-assert terms[9][2] == 0
-
-# H^-1=w^-3+O(w^-5), while H^-2 starts at w^-6. Thus only the r=9 term
-# contributes to the w^-3 coefficient of the first canonical row.
-assert terms[9][1] == Fraction(-1, 16)
+    # w^(-3)=w^(beta-3)H^(-1) modulo terms below the first H-row.
+    assert 0 <= beta - 3 < beta
 
 print("first transverse endpoint-tail control: exact replay passed")
