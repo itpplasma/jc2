@@ -1390,12 +1390,12 @@ Replay: `check_g0_newton_magnus_bifiltration.py`; details:
 `g0-newton-magnus-bifiltration.md`.
 
 The G0/G1 synthesis now identifies the smallest global object that could
-carry the tied flux. For an actual Keller pair, set
-`partial_P=kappa^(-1)J(P,-)` and let `T=Q+S_-` be the complete retained
-object in a normal extension. If `T` is in the original plane fraction field
-and is regular at every affine codimension-one place, then
-`partial_P(T-Q)=0`; the Keller-kernel and vertical-pole consumers force
-`T-Q=h(P)` with `h in C[P]`, so its negative D-adic remainder, including the
+carry the tied flux. For an actual Keller pair, write `U` for the complete
+zero-derivation Magnus expression and set `D_Q=kappa^(-1)J(P,-)`; the shifted
+consumer is `T~=Q+U`. If `U` is in the original plane fraction field and
+`T~` is regular at every affine codimension-one place, then
+`D_Q(T~-Q)=D_Q(U)=0`; the Keller-kernel and vertical-pole consumers force
+`U=h(P)` with `h in C[P]`, so its negative D-adic remainder, including the
 scalar carrier, vanishes. This is a conditional radical-membership statement
 for the unsaturated upstream ideal plus an explicit attachment ideal. The
 invariant retains all source/Kummer projectors, ramification over every
@@ -1409,12 +1409,13 @@ DVR bridge, not another local carry identity. Details:
 
 The G1 audit sharpens that blocker. Even for the actual plane pair
 `P=x,Q=y`, the normal extension `u^2=P^2-1`, `T=Q+u` has
-`J(P,T)=J(P,Q)`, is integral and regular, and its Keller derivation preserves
-every affine height-one localization, while the vertical cover ramifies at
-`P=+-1` and is etale at `P=0,infinity`. The trivial source-character sector
-survives. Thus derivation/DVR stability plus endpoint/contact data cannot
-exclude interior vertical ramification; the complete Magnus equations must
-supply a genuinely global fixed-field or dicritical divisor-budget input.
+`J(P,T)=J(P,Q)`, is integral and regular, and its fibre-direction derivation
+`D_Q` preserves every affine height-one localization, while the vertical cover
+ramifies at `P=+-1` and is etale at `P=0,infinity`. The trivial
+source-character sector survives. Thus `D_Q`-stability plus endpoint/contact
+data cannot exclude interior vertical ramification; the complete Magnus
+equations must supply a genuinely global fixed-field or dicritical
+divisor-budget input.
 This is an auxiliary obstruction only, not a Magnus realization or JC2
 counterexample.
 
@@ -1447,6 +1448,15 @@ preserves the full conjugate field, inertia/different, and order-index data
 that local Newton/carry forms lose; it does not provide that identification.
 Replay: `check_full_kummer_stabilizer_descent.py`; details:
 `g0-g1-vertical-kernel-invariant.md`.
+
+The same Kummer subcase has a sharper transverse test. With
+`D_P=kappa^(-1)(Q_y*partial_x-Q_x*partial_y)`, one has `D_P(P)=1`; for the
+normalization `V^d=P`, `D_P(V)=1/(d*V^(d-1))`. Since `P=0` is reduced for a
+Keller coordinate, transverse stability at one divisor above `P=0` forces
+`d=1`. The actual missing premise is therefore transverse stability of the
+identified complete residual object at the affine source centre; fibre-
+direction `D_Q`-stability and endpoint regularity do not supply it. This is a
+conditional inertia-to-descent bridge, not a proof of its hypothesis.
 
 The common-Magnus flux bridge is now falsified by an exact coupled two-digit
 control. At `p=3,q=5,beta=2`, with `D=t^2+d`, `C_1=t`, and
