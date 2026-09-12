@@ -528,11 +528,28 @@ arrive at relative jet five. The scalar row integrates exactly to
 
 But the fresh `h5` appears in the square row as `gamma D U^2 h5` and in `F15`
 as `-2D h5`. At roots of `U` outside `D`, the square row cannot see `h5 mod U`
-while the scalar carrier can. This is an exact negative control: closure now
-requires an opposite-end or degree constraint on that residue, not more raw
-jet expansion. Leading two-ended support is also exhausted: every monomial of
-`n=DU^4` has infinity threshold at least `21/26>4/5`, so every admissible
-beta5 slope retains it. Replay: `check_beta5_a15_scalar_jet.py`.
+while the scalar carrier can. This is an exact negative control: quotient-only
+and raw jet expansion do not constrain the residue. Leading two-ended support
+is also exhausted: every monomial of `n=DU^4` has infinity threshold at least
+`21/26>4/5`, so every admissible beta5 slope retains it. Replay:
+`check_beta5_a15_scalar_jet.py`.
+
+The missing degree constraint is supplied by an exact scalar-depth transport
+identity. With `Sigma=N^2-HQ=x^5R` and `Z=NQ-6HR`, expansion gives
+
+    3HB=L_H(Z)+K,
+
+where the `x^5` coefficient of `K` is
+`5(r n'+n r'-n r G'/G)`. The pre-scalar tangent normal form is
+`Z=lambda*x*H+x^5 z5+O(x^6)`, and `L_H(lambda*x*H)=0`; hence the nonzero scalar
+row forces
+
+    5*kappa*(D'U-2DU')=4U^3*(2J+z5').
+
+Thus `U^3 | D'U-2DU'`. Since `deg(D)=2` and `deg(U)=3`, the left side has
+degree exactly four while `U^3` has degree nine, a contradiction. Therefore
+**primitive beta5 `a=15,rho=5` is closed**. This is an AUTHOR PROOF pending
+independent review; exact replay: `check_beta5_a15_full_closure.py`.
 
 For the ordinary even `a=12,rho=4` branch, an exact pre-remainder discriminator
 shows why the `a=6` proof does not immediately repeat. Outside the usual
@@ -716,8 +733,8 @@ a square. Hence `D` is squarefree, `T=U^2` with `deg U=3`, and
     **G=D U^6,  r=D,  q=gamma D U^2,  n=(gamma^2/6)D U^4.**
 
 The marked root must lie in `U`. This is one bounded odd-balance family for
-both `a=9` and `a=15`; `a=9` is closed while `a=15` still needs a next-jet or
-opposite-end exclusion. Replay: `check_beta5_odd_balance_core.py`.
+both `a=9` and `a=15`; `a=9` is closed, and the scalar-depth transport closure
+below removes `a=15`. Replay: `check_beta5_odd_balance_core.py`.
 
 The constant-tail resonance has been sharpened universally: if
 `a=4delta` and its leading remainder is a nonzero scalar, every survivor has
@@ -826,10 +843,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Regression discriminators
 
-Beta5 `a=15` fresh `h5 mod U` carrier, beta7 higher-band continuation and
-cheapest-tuple nonprimitive jets remain useful exact laboratories. They are not
-terminal dependencies by themselves. Work on them only when they test or supply
-one of the family-level producers above.
+The beta5 `a=15` fresh `h5 mod U` calculation remains a useful exact negative
+control for quotient-only transport; beta7 higher-band continuation and
+cheapest-tuple nonprimitive jets remain exact laboratories as well. They are
+not terminal dependencies by themselves. Work on them only when they test or
+supply one of the family-level producers above.
 
 ### Terminal leverage
 
@@ -845,17 +863,12 @@ E. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss;
 F. extend plane/integral descent mechanisms to higher bands without reviving
    the falsified row-recursion hypothesis.
 
-## Game and integration rules
+## Integration rules
 
-`research/game/` is an executable projection, not a proof graph and not a
-promotion mechanism. Start each cycle with
-
-    uv run python research/game/run.py status
-    uv run python research/game/run.py fast
-    uv run python research/game/run.py priorities
-
-After every durable theorem or obstruction: refresh main, integrate, run the
-applicable replay/check, commit/push, recompute the first gap, and continue.
+Use the repository's direct exact replay/checker scripts; there is no generic
+executable game layer. After every durable theorem or obstruction: refresh
+main, integrate, run the applicable replay/check, commit/push, recompute the
+first gap, and continue.
 
 Mandatory diversification: after two serious cycles on the same mechanism that
 return to the same hard core, stop and select a genuinely different mechanism.

@@ -7,7 +7,10 @@ At `a=15,rho=5`, the remainder-bearing square row and the scalar bracket row
 arrive simultaneously. The scalar row integrates exactly, but a fresh `h5`
 residue is invisible to the square equation at roots of `U` and can carry the
 scalar affine term. This isolates the need for an opposite-end or degree
-constraint rather than more undirected jet expansion.
+constraint rather than more undirected jet expansion. The companion
+`primitive-zero-lambda-beta5-a15-full-closure.md` supplies that degree
+constraint by an exact scalar-depth transport identity; the present file
+remains the negative control for quotient-only and raw-row attempts.
 
 ## 1. Simultaneous fifth jets
 
@@ -56,9 +59,11 @@ remainder-bearing square row cannot control the very residue that can supply
 the affine scalar carrier.
 
 This is an exact obstruction to transferring the `a=9` root-support proof.
-Closing `a=15` requires an opposite-end or global degree constraint on the
-fresh `h5` residue. Continuing raw rows without that input merely renames the
-same freedom.
+At the stage isolated here, closing `a=15` requires an opposite-end or global
+degree constraint on the fresh `h5` residue. Continuing raw rows without that
+input merely renames the same freedom. The full scalar-depth transport
+argument now provides such a constraint and closes the branch; it does not
+invalidate this local obstruction.
 
 ## 4. Leading two-ended support is also non-discriminating
 

@@ -132,33 +132,36 @@ Read in this order:
     fifth scalar jet and isolates the fresh `h5 mod U` residue invisible to the
     remainder-bearing square row; leading two-ended support is exactly
     non-discriminating.
-46. `universal-balance-scalar-convolution-integral.md` — proves that the scalar
+46. `primitive-zero-lambda-beta5-a15-full-closure.md` — combines the exact
+    scalar-depth transport identity with the odd saturated core and forces
+    `U^3 | D'U-2DU'`, an impossible degree condition; beta5 `a=15` is closed.
+47. `universal-balance-scalar-convolution-integral.md` — proves that the scalar
     row at every balance is the derivative of one finite convolution, unifying
     scalar equality and the beta5 `a=15,18` affine identities.
-47. `universal-scalar-defect-escape.md` — forces every defect of degree at
+48. `universal-scalar-defect-escape.md` — forces every defect of degree at
     least two to escape on both sides of the scalar convolution by finite depth;
     one-sided stability would imply degree loss.
-48. `nonprimitive-beta5-e2-first-tail-coupling.md` — couples all three retained
+49. `nonprimitive-beta5-e2-first-tail-coupling.md` — couples all three retained
     fractional columns to zero negative tail, with an exhaustive zero-stratum
     divisibility trichotomy; the `a2!=0` stratum has a completed-local
     pre-scalar fourth-root regularity lemma, but no global descent.
-49. `two-ended-support-total-criterion.md` — upgrades the coefficient support
+50. `two-ended-support-total-criterion.md` — upgrades the coefficient support
     count to a single top-index degree-loss criterion, deleting every
     nonmonomial infinity branch whose zero-end normal defect is too deep.
-50. `pre-scalar-tail-defect-countercontrol.md` — an exact p=2 model showing
+51. `pre-scalar-tail-defect-countercontrol.md` — an exact p=2 model showing
     that zero pre-scalar rows plus a nonzero scalar carrier do not force digit
     composition; the source monomial and both endpoints are the missing inputs.
-51. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
+52. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
     and runs modular Gröbner reconnaissance in Singular; these are discovery
     discriminators and never mathematical certification by themselves.
-52. `nonprimitive-first-retained-mode-valuation.md` — gives the exact local
+53. `nonprimitive-first-retained-mode-valuation.md` — gives the exact local
     divisibility forced by the lowest retained column at a common-power
     endpoint, and records why the zero/infinity local jets do not yet yield a
     global product-divisibility or fourth-power descent.
 
-The live priorities, including the cheap-discriminator and terminal-leverage
-lanes, are owned by `../../PLAN.md`. The executable projection is
-`../game/`; neither this reader map nor the game supersedes the dashboard.
+The live priorities and terminal dependencies are owned by `../../PLAN.md`.
+There is no generic executable game layer; direct exact replay/checker scripts
+remain attached to the individual research notes.
 
 Novelty language is deliberately conservative. The permitted statement is:
 
