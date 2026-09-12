@@ -215,6 +215,12 @@ nodes:
     depends_on: [direct-source-character-finite-support-annihilator]
     result: the post-scalar differential recursion with source covariance admits an exact infinite formal family with free constants at T_n,T_(n+beta),... while all negative bracket rows vanish and the scalar bracket is nonzero
     boundary: recursion/source-only control, not a Magnus sum or Keller branch; it falsifies finite-support/rationality from those equations alone, while actual complete-tail algebraicity and plane divisor control remain open
+  - id: direct-algebraic-tail-recurrence-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/algebraic-tail-recurrence-countercontrol.md, research/general-pq-carry-20260911/check_algebraic_tail_recurrence_countercontrol.py]
+    depends_on: [direct-formal-tail-periodic-constant-countercontrol, direct-full-d-adic-state]
+    result: every finite Magnus expression is algebraic over the coefficient field and hence has a finite Laurent-index differential recurrence; the exact family A=t^(beta*p)+c has infinitely many nonzero regular trivial-character tail coefficients satisfying such a recurrence
+    boundary: algebraic recurrence reduces formal freedom but does not force its finite initial data to vanish; the control is not a Keller pair and does not satisfy the prescribed scalar carrier
   - id: direct-beta2-weighted-endpoint-carrier-discriminator
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/beta2-weighted-endpoint-carrier-discriminator.md, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier.py, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier_certificate.py]

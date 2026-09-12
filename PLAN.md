@@ -1259,6 +1259,17 @@ claim needs a finite Magnus-algebraicity/recurrence argument coupled to the
 full polynomial equations, or a direct plane divisor budget. Replay:
 `check_formal_tail_periodic_constant_countercontrol.py`.
 
+Complete-tail algebraicity does give a finite Laurent-index differential
+recurrence for every finite Magnus expression, but it still does not annihilate
+the allowed trivial source-character constants. The exact control
+`algebraic-tail-recurrence-countercontrol.md` has `A=t^(beta*p)+c` and infinitely
+many nonzero regular tail coefficients satisfying a first-order recurrence.
+Thus the next G0 bridge must use the full plane identities, both endpoint
+conditions and original-plane support to kill the finite initial data or force
+composition; recurrence, character and endpoint regularity alone are
+insufficient. Replay:
+`check_algebraic_tail_recurrence_countercontrol.py`.
+
 1. **arbitrary-p,q digit producer:** prove tail-to-digit-defect
    divisibility/degree loss using the endpoint/source/descent coupling, not the
    canonical pre-scalar equations alone, without specializing to the externally
