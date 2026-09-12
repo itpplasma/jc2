@@ -230,6 +230,21 @@ together with (18), the source character, the aggregate marked jets, and the
 opposite endpoint. No endpoint-value calculation can replace these transverse
 equations.
 
+More explicitly, suppose `s=k*Delta` is the first unaccounted positive order
+and no earlier nonlinear forcing remains. The only new fixed column at this
+order is `a_(q-k)`. Its endpoint contribution is
+
+    [x^s](S-B)_- = a_(q-k) (G^((q-k)/d))_-^H,              (19)
+
+where `( )_-^H` denotes the negative part in the canonical Laurent expansion
+at the monic divisor `H`; the contribution is zero when `a_(q-k)=0`.
+Indeed, the top-column variation is `(b/a)G^(b-a)U`, a polynomial, and
+changing the monic divisor from `H` to `H+x^s W` cannot create a negative part
+from a polynomial endpoint term. At later orders, (19) is supplemented by
+the explicitly known nonlinear forcing from earlier active columns. Thus the
+first row is a fixed fractional-power tail of `G`, not a direct equation on
+individual digits.
+
 ## 9. Scope
 
 The theorem does not say that the digit polynomials G_j vanish, nor that the proper-power endpoint is impossible. It proves an exact compression of the endpoint state and identifies the unique approximate root shared by the p-root and gcd-root descriptions.

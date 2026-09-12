@@ -950,6 +950,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    `r_(1,s)=...=r_(p-1,s)=0` are recorded in
    `endpoint-gcd-root-compression.md`. Required column-range and no-pole
    hypotheses remain explicit, and normal rank is open.
+   More exactly, at first unaccounted order `s=k*Delta`, the new endpoint tail
+   is `a_(q-k)*(G^((q-k)/d))_-^H` before nonlinear forcing (zero when that
+   Magnus constant is zero); top-column deformation and divisor variation are
+   polynomial at that order. This is the next exact test target, still coupled
+   to the aggregate marked jets, source character, and opposite endpoint.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect

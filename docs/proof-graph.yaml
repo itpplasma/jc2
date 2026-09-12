@@ -141,8 +141,8 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/endpoint-gcd-root-compression.md, research/general-pq-carry-20260911/endpoint-linear-modes.md, research/general-pq-carry-20260911/endpoint-magnus-jet-recursion.md]
     depends_on: [direct-full-d-adic-state, direct-endpoint-marked-factor-carry-countercontrol]
-    result: under the normalized positive-column range and x-adic no-pole hypotheses, every carry-normalized tail row pulls back to zero at a proper-power endpoint; the marked factor has aggregate digit rank min(beta(d-1),Delta*d), and the first faithful producer target is the transverse x-jet system with the generalized G-based mode equation
-    boundary: endpoint values give zero normal information; transverse nonlinear rows, source characters, opposite endpoint and original-plane polynomial descent remain open
+    result: under the normalized positive-column range and x-adic no-pole hypotheses, every carry-normalized tail row pulls back to zero at a proper-power endpoint; the marked factor has aggregate digit rank min(beta(d-1),Delta*d), and at first unaccounted order s=k*Delta the new tail is a_(q-k)*(G^((q-k)/d))_-^H before nonlinear forcing, with the generalized G-based mode equation
+    boundary: endpoint values give zero normal information; transverse tail rank, later nonlinear rows, source characters, opposite endpoint and original-plane polynomial descent remain open
   - id: direct-two-ended-normal-support
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/two-ended-normal-defect-support.md
