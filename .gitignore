@@ -331,5 +331,6 @@ TSWLatexianTemp*
 #*Notes.bib
 
 ## Python
+.venv/
 __pycache__/
 *.pyc

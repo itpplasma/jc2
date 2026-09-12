@@ -142,13 +142,73 @@ constant and `T` proportional to `D`, giving `G=D T^3` proportional to the
 fourth power `D^4`. Thus, in a primitive non-fourth-power branch, the
 G-divisibility hypothesis is impossible whenever (13) holds.
 
+### 5.1 Valuation refinement at repeated transport factors
+
+Dividing the exact polynomial expression (9) by `G=D*T^3` gives, up to the
+nonzero constant `5*gamma^2/6`,
+
+    K_rho/G = D*S^4/T * (
+        (rho-delta)D'/D
+        +(3rho-4delta)T'/T
+        +delta*S'/S).                                  (15)
+
+Assume `gcd(T,S)=1`. At a prime `pi|T`, write
+
+    d_pi=ord_pi(D),  t_pi=ord_pi(T),
+    c_pi=(rho-delta)d_pi+(3rho-4delta)t_pi.
+
+In characteristic zero, the logarithmic derivative residues give
+
+    ord_pi(K_rho/G)=d_pi-t_pi-1,   if c_pi != 0,
+    ord_pi(K_rho/G)>=d_pi-t_pi,    if c_pi = 0.          (16)
+
+Every prime outside `T` has nonnegative valuation in (15). Consequently, if
+`G|K_rho`, every nonresonant factor of `T` satisfies `d_pi>=t_pi+1`; in other
+words,
+
+    T_nr * rad(T_nr) | D,                                (17)
+
+where `T_nr` is the product of the nonresonant prime powers of `T`. Repeated
+factors and resonant primes are retained explicitly.
+
 This is conditional because the pre-scalar equations do not universally imply
 `G|L_rho`; the beta5 `a=15` tangent normal form supplies the stronger kernel
 statement in that special branch.
 
+At the scalar coincidence `rho=5delta/4`, (15) simplifies to
+
+    K_rho/G = (5*gamma^2*delta/24) * (D*S^4/T)'.       (18)
+
+Since `gcd(T,S)=1`, a factor of `T` whose multiplicity exceeds its multiplicity
+in `D` produces a genuine pole in this derivative. Hence, at this scalar
+coincidence,
+
+    G|K_rho  iff  T|D.                                  (19)
+
+The equivalence retains repeated factors and remains valid on the
+zero-resultant stratum; it is a conditional factor-lattice cut because the
+premise `G|K_rho` still comes from the missing transport divisibility.
+
+The scalar equivalence cannot be extended naively to arbitrary `rho`. For
+`a>=1`, `L>=4a+1`, and `gcd(L,28a)=1`, take
+
+    delta=28a,  rho=36a,
+    T=w^(8a),  D=w^(4a)(1+w^L),  S=1.                  (20)
+
+Then the `w`-prime is resonant, `T` does not divide `D`, but the exact
+expression (15) is the polynomial
+
+    (20*a*L/3) * w^(L-4a-1)
+
+after restoring the nonzero factor `gamma^2` (and so `G|K_rho`). The family is
+source-compatible with `beta=L+28a`, `alpha=L`, `x=z^beta`,
+`w=z^(28a)t`, and has marked and pure-monomial endpoint data. It is only a
+leading hostile family, not a full Keller branch; it records why the resonant
+non-scalar case must remain separate.
+
 ## 6. Scope and exact frontier effect
 
-The identity is uniform in `delta,rho` and keeps the zero strata and all later
+The identity and valuation refinement are uniform in `delta,rho` and keep the zero strata and all later
 tail coefficients. It does not assert that `L_H(Z)` vanishes, that `K` is
 divisible by `G`, or that the leading factor form lifts through both endpoint
 charts. Those are precisely the remaining transport/descent questions.

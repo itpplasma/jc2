@@ -107,7 +107,40 @@ Combined with `two-ended-normal-defect-support.md` and `newton-valuation-endpoin
 
 This is the correct higher-band analogue of the earlier fixed hyperelliptic/Picard spectral obstruction, but the spectral curve Hhat now varies with x.
 
-## 7. Scope and next target
+## 7. Conductor-headroom descent criterion
+
+Let `A` be the coordinate ring of a reduced spectral component, `Atilde` its
+normalization, and write the conductor in `Atilde` locally on the branches as
+
+    conductor*Atilde = product_i t_i^(c_i) Atilde.       (9)
+
+Set `W=U/x^floor(rho/2)` and `epsilon=rho mod 2`. In both cases (3) gives
+
+    2 v_i(W)=epsilon*v_i(x)+v_i(V).                      (10)
+
+Assume `W` is regular away from the conductor support and the endpoint fibres.
+If, at every branch in those fibres,
+
+    epsilon*v_i(x)+v_i(V) >= 2*c_i,                      (11)
+
+then `v_i(W)>=c_i`, so `W` lies in the conductor ideal of `Atilde` and hence
+
+    **W in A.**                                          (12)
+
+This is the exact local repair needed to turn the spectral square class into
+ambient descent. It is only conditional: the current reductions provide no
+uniform upper bound on the conductor exponents `c_i`, and valuation bounds do
+not encode the gluing conditions at a multi-branch singularity.
+
+The two basic hostile singularities are explicit. For the cusp
+`A=C[s^2,s^3]`, the conductor is `s^2*C[s]`; `W=s` has `W^2=s^2` but
+`v_s(W)=1<2`, so it does not descend. For the node
+`A=C[s^2-1,s(s^2-1)]`, `W=s` has `W^2=s^2` in `A` and is a unit on both
+normalization branches, but its values at `s=1` and `s=-1` do not glue, so
+`W` is not in `A`. On a zero-resultant component, `V=0` forces `U=0` and
+this invariant becomes vacuous.
+
+## 8. Scope and next target
 
 The Kummer condition does not by itself make V a polynomial square in C[x,w]. A function can be a square on the spectral curve without being a square in the ambient polynomial ring. The obstruction is precisely the divisor/Picard data of the moving spectral normalization.
 

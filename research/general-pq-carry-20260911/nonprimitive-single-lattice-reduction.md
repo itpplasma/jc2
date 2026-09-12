@@ -1,8 +1,12 @@
-# A single arithmetic lattice controls nonprimitive endpoints
+# A single arithmetic lattice controls nonprimitive endpoints — conditional only
 
 11 September 2026. AUTHOR PROOF; independent review pending. Original unrestricted JC2 remains OPEN.
 
-This combines `nonprimitive-endpoint-mode-lattice.md` and `nonprimitive-endpoint-order-resonances.md`. The two apparent gcd parameters are equal because of the coprime source-root arithmetic. Hence every nonprimitive endpoint is controlled by one divisor `c|d`.
+This combines `nonprimitive-endpoint-mode-lattice.md` and
+`nonprimitive-endpoint-order-resonances.md`. The arithmetic identity in
+Section 1 is retained, but the positive-mode conclusions in Sections 2 and 6
+are suspended: the cited endpoint lattice is not established for polynomial
+parts. See `nonprimitive-positive-part-countercontrol.md`.
 
 ## 1. Arithmetic identity
 
@@ -48,19 +52,22 @@ Then the order-lattice quantity from the endpoint-resonance theorem is
 
 Thus the positive-mode lattice and endpoint-order lattice have the same primitive spacing d0, with the order lattice multiplied only by Delta.
 
-## 2. Positive modes depend only on c
+## 2. Positive modes — formerly claimed, not established
 
-`nonprimitive-endpoint-mode-lattice.md` gives the eligible positive indices
+The retracted `nonprimitive-endpoint-mode-lattice.md` had given the eligible
+positive indices
 
     r_index in d0*Z.
 
-Below `q=3d=3c*d0`, after removing the A shear at `2d` and the translated `r=d` slot, there are at most
+The former bookkeeping claimed that below `q=3d=3c*d0`, after removing the A
+shear at `2d` and the translated `r=d` slot, there are at most
 
     **3c-3**                                             (7)
 
 potential genuine lower positive slots.
 
-For c=1 this number is zero.
+For c=1 the formerly advertised set is empty, but that support conclusion is
+not currently available.
 
 ## 3. Unique N,Q endpoint resonances depend only on c
 
@@ -83,7 +90,8 @@ The number of such integers is
 
     **floor(c/2).**                                      (9)
 
-For c=1 the set is empty.
+For c=1 the set was claimed to be empty, but that conclusion is not currently
+available.
 
 ## 4. Unique H,R endpoint resonances depend only on c
 
@@ -106,7 +114,8 @@ There are exactly
 
 such integers.
 
-Again c=1 gives no resonance.
+Again the count is conditional on the square-core positive-part hypothesis;
+it is not an unconditional nonprimitive closure.
 
 ## 5. Delayed orders
 
@@ -116,29 +125,30 @@ The delayed-order theorem leaves the finite N,Q resonance set (8), together with
 
 The latter exists only when `5c*delta0/3` is integral. Thus even the delayed branch has no continuous order freedom.
 
-## 6. Structural consequence
+## 6. Conditional structural consequence
 
-The nonprimitive branch is therefore stratified by the single divisor
+If the missing positive-support theorem were repaired, the nonprimitive branch
+would be stratified by the single divisor
 
     **c=gcd(d,e) | d.**                                  (13)
 
-For fixed c:
+Conditionally, for fixed c:
 
 - at most `3c-3` extra positive endpoint modes;
 - at most `floor(c/2)` unique N,Q resonance orders;
 - exactly `c-1` unique H,R resonance orders;
 - balances plus the one constant-tail/scalar-order mechanism already present in the primitive theory.
 
-The factors of e which are coprime to d change the multiplicities of G but do not create new mode indices or new one-end order positions.
+The factors of e which are coprime to d change the multiplicities of G, but no
+unconditional claim about surviving mode indices follows here.
 
-In particular:
-
-**c=1 endpoint reduction.** A nonprimitive endpoint with `gcd(d,e)=1` has no extra normalized positive Magnus modes and no unique-bracket endpoint-order resonances. It enters the same lambda=0 square-core equations and the same order trichotomy as a primitive endpoint; only the multiplicity structure of G remains different.
+The formerly stated `c=1` endpoint reduction is NOT promoted. A repaired
+support theorem would still be needed before it could enter the square core.
 
 ## 7. Frontier target
 
 The remaining nonprimitive problem is no longer an unrestricted `e`-campaign. It is:
 
-> for each divisor c>1, prove that the finite c-lattice of extra positive modes and power resonances forces a further common power/degree descent, or exhibit an exact full branch surviving both endpoints.
+> prove the full-element Kummer-character/tail statement, then determine whether any surviving positive-part modes force a common power/degree descent, or exhibit an exact full branch surviving both endpoints.
 
 A universal induction in c would close the entire nonprimitive endpoint family. Finite computations should discriminate the first nontrivial stratum c=2, not enumerate arbitrary e or coefficient sets.

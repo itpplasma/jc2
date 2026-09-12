@@ -1,8 +1,12 @@
-# Nonprimitive endpoint mode lattice
+# Nonprimitive endpoint mode lattice — downstream inference retracted
 
 11 September 2026. AUTHOR PROOF; independent review pending. Original unrestricted JC2 remains OPEN.
 
-This reduces the nonprimitive proper-power endpoint branch. A nonprimitive common root does not permit arbitrary new positive Magnus columns: their indices lie on an explicit finite lattice determined by `gcd(d,e)`. In the coprime case `gcd(d,e)=1`, target normalization removes every lower positive column exactly as in the primitive lambda=0 branch.
+The UFD criterion in Section 2 is retained. The downstream inference from
+that criterion to a lattice of surviving polynomial target columns is
+RETRACTED: a fractional endpoint power can have a nonzero polynomial part.
+The exact hostile control is in
+`nonprimitive-positive-part-countercontrol.md`.
 
 ## 1. Setup
 
@@ -50,25 +54,34 @@ Therefore:
 
 This is an exact UFD criterion; no genericity is used.
 
-## 3. Consequence for the endpoint Magnus recursion
+## 3. RETRACTED consequence for the endpoint Magnus recursion
 
-The hatted positive column with index r begins at its own endpoint order. Before its first appearance, all earlier composition-tangent corrections have already been absorbed into the common-root jet. Thus a newly starting noncomposition column can survive only if its endpoint symbol (3) is polynomial.
+The old argument claimed that a newly starting noncomposition column could
+survive only if its COMPLETE endpoint symbol (3) was polynomial. That is not
+valid for a polynomial-part expansion: the actual target column is
+`(A_0^(r/p))_+`, and a fractional Laurent series may have a nonzero
+polynomial part.
 
-Equation (5) therefore gives the complete eligible positive-mode lattice
+Equation (5) therefore does NOT give an eligible positive-mode lattice
 
-    **r in d0*Z.**                                       (6)
+    **r in d0*Z.**                                       (6, RETRACTED)
 
-For a primitive root e=1, one has c=1,d0=d, recovering the familiar primitive indices `r=d,2d,3d`.
+The exact control in `nonprimitive-positive-part-countercontrol.md` shows
+that this promotion from complete powers to polynomial target columns is not
+valid. The primitive endpoint arguments are separate and are not altered by
+this retraction.
 
-For a nonprimitive root the spacing can be smaller, but it is still finite and arithmetic, not an arbitrary positive-column family.
+No finite nonprimitive positive-column spacing follows from (5) alone.
 
-## 4. Counting the genuinely lower slots
+## 4. RETRACTED count of the genuinely lower slots
 
-Below the top index `q=3d=3c*d0`, the positive eligible indices are
+The following count depended on the retracted support implication. Below the
+top index `q=3d=3c*d0`, the formerly advertised positive eligible indices were
 
     d0,2d0,...,(3c-1)d0.                                (7)
 
-There are `3c-1` of them.
+There are `3c-1` of them, but this is not a proved count of surviving target
+columns.
 
 The index
 
@@ -82,31 +95,39 @@ The constant target translation from `primitive-lambda-target-translation.md` ap
 
 because its coefficient transformation uses only the Magnus indices `d` and `3d`, not primitivity of G. Choosing `A'=A+2a_d/3` therefore removes this slot as well while retaining all lower columns.
 
-Hence after the standard target normalization, the number of potentially genuine lower positive endpoint slots is at most
+Hence the formerly advertised bound on the number of potentially genuine
+lower positive endpoint slots is not established:
 
-    **3c-3.**                                            (8)
+    **3c-3.**                                            (8, NOT ESTABLISHED)
 
-Their indices are the multiples of d0 below 3d, excluding d and 2d.
+Their indices were claimed to be the multiples of d0 below 3d, excluding d
+and 2d; that claim is suspended.
 
-## 5. Coprime nonprimitive powers reduce to the lambda=0 square core
+## 5. RETRACTED coprime reduction
 
-If
+The claim that if
 
     gcd(d,e)=1,
 
-then c=1 and d0=d. The only eligible positive indices before the top are
+then c=1 and d0=d, with only the following formerly eligible indices before
+the top,
 
     r=d, 2d.
 
-The r=2d column is the A shear and r=d is removed by the target translation. Therefore no lower positive effective column remains.
+The old argument then removed the r=2d and r=d columns. It does not exclude
+an ineligible fractional power whose polynomial part is nonzero.
 
-Consequently the normalized positive part is exactly
+Consequently the former conclusion that the normalized positive part is exactly
 
     **B=(A^(3/2))_+**                                    (9)
 
 also for a nonprimitive endpoint with `gcd(d,e)=1`.
 
-Thus such a branch enters the same finite square-core equations
+The square-core entry and the claim that this removes `gcd(d,e)=1` as a
+separate branch are NOT established by this note. The displayed equations
+remain valid only when their square-core hypothesis is supplied independently.
+
+The conditional square-core equations are
 
     A=H^2+N,
     N^2=HQ+R,
@@ -115,20 +136,27 @@ Thus such a branch enters the same finite square-core equations
 
 although the endpoint root G is nonprimitive and any theorem which explicitly uses primitivity of G must still be re-audited before application.
 
-This removes `gcd(d,e)=1` as a separate positive-Magnus branch.
+## 6. Remaining nonprimitive complexity — open without the retracted step
 
-## 6. Remaining nonprimitive complexity
-
-Only
+The old statement that only
 
     **c=gcd(d,e)>1**                                     (10)
 
-can leave extra positive endpoint modes after target normalization. Even then the branch has only the finite lattice of `3c-3` eligible slots from (8), and every slot has an explicit endpoint monomial `J^m`.
+can leave extra positive endpoint modes after target normalization is not
+currently proved. The `3c-3` count and its endpoint monomial description are
+therefore not promoted.
 
-This suggests a finite filtration by c rather than a new unrestricted Magnus problem. For the recorded 2:3 tuples, c is a divisor of d once e is specified; the endpoint root degree additionally imposes `e | beta*d`.
+The exact arithmetic `e | beta*d` remains, but it does not by itself give a
+finite filtration of surviving polynomial columns.
 
 ## 7. Scope and next target
 
-This theorem classifies which positive Magnus columns can survive the first endpoint-symbol polynomiality test. It does not prove that every eligible slot actually survives the full hatted recursion, and it does not by itself close the `c>1` branch.
+Only the complete-power polynomiality criterion in Section 2 survives. It does
+not classify which polynomial Magnus columns can survive the hatted recursion,
+and it does not close any `c>1` or `c=1` nonprimitive branch.
 
-The next universal target is to use the simultaneous opposite endpoint and canonical pre-scalar tail to show that the extra `3c-3` slots either vanish or force a further common power incompatible with maximality/minimality. Finite calculations should be used only to discriminate this c-filtration, not to enumerate arbitrary coefficients.
+The next universal target is a full-element Kummer-character argument: prove
+that the complete retained `B+S_-` belongs to the original fraction field, or
+annihilate its nontrivial characters using both endpoints, source action and
+the canonical tail. Finite calculations should discriminate this route, not
+be promoted to an endpoint-support theorem.
