@@ -176,8 +176,9 @@ Read in this order:
 57. `varying-approximate-root-digit-compensation.md` — an exact `p=3,q=5,
     beta=2` moving-`D` diagnostic with all normalized Magnus constants
     retained: the fixed-`D` digit Jacobian is full rank, yet mixed `D`/digit
-    tangents preserve `R_1=R_2=0` and one changes the scalar carrier; the
-    first-order Keller bracket remains the missing coupling.
+    tangents preserve `R_1=R_2=0` and one changes the scalar carrier; complete
+    polynomial-part transport gives an all-order formal bracket-one lift, so
+    source-root/endpoints/original-plane descent remain the missing coupling.
 58. `one-step-saturated-square-lift-bracket.md` — a uniform logarithmic
     obstruction for the coprime nonconstant `S=1` square-lift family: its
     first intermediate bracket row is nonzero for every `delta>0`, before

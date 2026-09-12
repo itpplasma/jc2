@@ -169,10 +169,12 @@ producer blocker. At `p=3,q=5,beta=2`, with all normalized indices
 state has `R_1=R_2=0` and `R_3=sigma*t` with `sigma!=0`. The fixed-`D` digit
 Jacobian has rank four, but the two coefficients of a varying quadratic `D`
 create mixed null tangents; one preserves the scalar constant and changes
-`sigma`. Its first-order Keller bracket is nonconstant, so this is a
-diagnostic boundary rather than a counterexample. The missing producer step
-is specifically to use endpoint/source/original-plane descent to prevent
-these `D`-compensated tangents from integrating. Replay:
+`sigma`. After restoring the complete polynomial part, the first-order
+bracket is the constant `14077/14178`, and the exact invertible Jacobian
+recursively integrates it to an all-order formal `C[[z]]` Keller lift. This
+is a diagnostic boundary rather than a counterexample: the missing producer
+step is specifically to use endpoint/source/original-plane descent to prevent
+these `D`-compensated formal branches from globalizing. Replay:
 `check_varying_approximate_root_digit_compensation.py`.
 
 On the diversified saturated-balance route, the coprime nonconstant `S=1`
