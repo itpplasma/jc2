@@ -263,6 +263,12 @@ nodes:
     depends_on: [direct-full-d-adic-state, direct-top-layer-linearized-carry-kernel]
     result: canonical monic division and the full boundary syzygy give R_p=rem_D(Q_(p+1)+(1/p)sum_h h*C_h*Q_(h+1)) on the complete pre-scalar locus, for arbitrary p,q,beta and all retained strata
     boundary: carry recursion and the syzygy alone do not annihilate the flux; a common-Magnus, two-ended and original-plane theorem must kill its required carrier projection or force degree loss
+  - id: direct-source-width-isolated-carrier-obstruction
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/source-width-isolated-carrier-obstruction.md, research/general-pq-carry-20260911/check_source_width_isolated_carrier_obstruction.py]
+    depends_on: [direct-hatted-moving-D-characteristic-dictionary, direct-full-d-adic-state]
+    result: for every active digit with h>=1, its source width crosses an arbitrary effective top index in a pre-scalar row 1,...,p-1; an isolated fibre is obstructed by a nonzero top-column coefficient, while an exact linked collision and discriminant stratum show isolation is not universal
+    boundary: conditional isolated-fibre theorem only; linked cancellation, moving-D carry, zero/discriminant components, endpoints and original-plane attachment remain open
   - id: direct-top-layer-linearized-carry-kernel
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md

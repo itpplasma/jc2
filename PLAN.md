@@ -1377,6 +1377,17 @@ carrier. The exact missing producer is therefore the carrier projection of
 this flux, using common-Magnus origin plus endpoint/plane constraints. Details:
 `research/general-pq-carry-20260911/scalar-carry-flux-invariant.md`.
 
+The hatted Newton-width attack supplies a second symbolic filter. For every
+active digit `C_h=z^a t^b` with `h>=1`, the width
+`(p-h)n-floor(b*n/beta)` crosses any top index `q` in a row `1,...,p-1`; an
+isolated source/residue fibre then has a nonzero top-column coefficient and
+cannot satisfy the pre-scalar rows. An exact `p=4,beta=3` independent-Laurent
+state also exhibits the required linked collision and a retained quartic
+discriminant stratum, so fibre isolation cannot be assumed globally. The
+remaining theorem is linked-cancellation control on those fibres. Replay:
+`check_source_width_isolated_carrier_obstruction.py`; details:
+`source-width-isolated-carrier-obstruction.md`.
+
 The universal first-variation calculation now compresses every moving-`D`
 and multi-digit source-layer direction into one operator. At a base state with
 `R_1=...=R_(p-1)=0`, the first-layer rows are the `D`-adic blocks of
