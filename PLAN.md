@@ -1411,6 +1411,18 @@ original-plane descent are the required exclusions. Replay:
 `check_g0_common_magnus_moving_d_carrier_countercontrol.py`; details:
 `g0-common-magnus-moving-d-carrier-countercontrol.md`.
 
+The concrete common-Magnus control is nevertheless closed in its full
+two-column family. For `D=t^3+d*t`, `C_0=c*t^2+f` and
+`S=a*A^(1/2)+b*A^(3/2)` with `b*c*d!=0`, the equations `R_1=0` give
+`a/b=(3*c*d-6*f)/4` and `c^3=6*c*d*f-6*f^2`, while
+`R_2=(b*c^3*d/32)t` remains nonzero. The constant part of `R_3` then forces
+either `f=0` (contradicting `c!=0`) or `3*c*d=4*f`; in the latter case its
+`t^2` coefficient is `46*b*c*f^2/1152`, again nonzero. Thus `R_1=R_3=0`
+cannot coexist with the carrier in this entire two-column family. The live
+G0 gap is broader higher-column, multi-digit and general moving-D elimination.
+Replay: `check_g0_p2_beta3_two_column_closure.py`; details:
+`g0-p2-beta3-two-column-closure.md`.
+
 The universal first-variation calculation now compresses every moving-`D`
 and multi-digit source-layer direction into one operator. At a base state with
 `R_1=...=R_(p-1)=0`, the first-layer rows are the `D`-adic blocks of

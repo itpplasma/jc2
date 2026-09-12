@@ -440,6 +440,12 @@ nodes:
     depends_on: [direct-g0-linked-cancellation-moving-d-countercontrol, direct-full-d-adic-state]
     result: an algebraic source-root moving-D state from one common Magnus expression has R1=0 and a nonzero permitted R2 carrier, with all later binomial tails retained
     boundary: not a complete pre-scalar survivor or Keller pair; later rows, endpoint coupling, and original-plane descent must eliminate the source-root component
+  - id: direct-g0-p2-beta3-two-column-closure
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/g0-p2-beta3-two-column-closure.md, research/general-pq-carry-20260911/check_g0_p2_beta3_two_column_closure.py]
+    depends_on: [direct-g0-common-magnus-moving-d-carrier-countercontrol]
+    result: in the full p=2,beta=3 two-column moving-D family with b*c*d nonzero, R1=0 and R3=0 are incompatible with the nonzero R2 carrier
+    boundary: scoped two-column closure only; higher Magnus columns, multiple digits, general beta/moving D, endpoints, and original-plane descent remain open
   - id: direct-g1-affine-kummer-pole-countercontrol
     status: FALSIFIED-SCOPED
     files: [research/general-pq-carry-20260911/g1-affine-kummer-pole-countercontrol.md, research/general-pq-carry-20260911/check_g1_affine_kummer_pole_countercontrol.py]
