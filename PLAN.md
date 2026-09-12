@@ -172,6 +172,15 @@ structural outputs do not collapse the defect; the missing bridge is universal
 intermediate-bracket transport on this pure-monomial/Kummer-degenerate stratum.
 Replay: `check_pure_monomial_infinity_balance_countercontrol.py`.
 
+A separate moving-spectral hostile control now shows that even the nonzero-
+resultant Kummer stratum is not ambient-square rigid. For
+`(alpha,beta,d)=(3,4,10M)`, an explicit family has marked plane descent,
+separate endpoint powers, sharp remainder degree and
+`U^2=H*Qbar+x^rho*V` on every spectral component, while `V=1+w^(10M)` is
+squarefree in `C[x,w]`. The pair is not Keller; the control isolates the exact
+need for intermediate-bracket transport or an endpoint-supported divisor
+theorem. Replay: `check_moving_kummer_nonsquare_countercontrol.py`.
+
 The first intermediate bracket row has now been computed for every
 square-compatible one-step lift of the saturated family. With correction
 order `h` and `rho=2h`, its vanishing is equivalent to the exact valuation
