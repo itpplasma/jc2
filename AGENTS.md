@@ -19,12 +19,18 @@ conditional criterion or normalized-tail certificate is not terminal progress.
    separate. Symbolic replay is not independent mathematical review.
 4. Do not claim historical novelty beyond the scoped comparison in
    `research/general-pq-carry-20260911/LITERATURE.md` and `PROVENANCE.md`.
-5. Retain every Magnus constant and zero-coefficient stratum unless a proved
+5. **The degree pair `(72,108)` is external prior art, not the live global
+   frontier.** Both cheapest repository tuples `(4,5,8,12)` and `(5,7,6,9)`
+   lie in that pair. Fixed beta5/beta7 closure there is regression/mechanism
+   testing only unless it yields a family theorem that applies beyond
+   `(72,108)`. Do not claim priority for the exclusion or for the degree-125
+   lower frontier; see the literature/provenance files for the 2026 record.
+6. Retain every Magnus constant and zero-coefficient stratum unless a proved
    equation removes it. Keep source-root, coefficient and Keller-sheet covers
    distinct.
-6. Original polynomial descent must be explicit. Finite normalization over a
+7. Original polynomial descent must be explicit. Finite normalization over a
    fraction field is not pole regularity over an integral base.
-7. Do not start formalization/Palomar work before a paper-level unrestricted
+8. Do not start formalization/Palomar work before a paper-level unrestricted
    producer exists and has been independently reviewed.
 
 ## Universal p,q toolkit
@@ -61,7 +67,9 @@ Established family-level checkpoints:
 - the entire first intermediate band `g/2<s<2g/3` is CLOSED universally;
 - in higher bands `R=P(t^beta)+R_var` with `deg R_var<=3s-2g`;
 - only the first two higher-band coefficient rows integrate uniformly. The
-  `j=2` row contains a genuine Wronskian.
+  `j=2` row contains a genuine Wronskian;
+- primitive `lambda!=0` is CLOSED AS A SEPARATE BRANCH by constant target
+  translation; do not reopen it as an independent terminal split.
 
 **Permanent negative control:** commit `250cb5a` falsifies the idea that
 continuing `j=2,j=3,...` gives a uniform integrable higher-row recursion. Do
@@ -96,7 +104,8 @@ For every primitive lambda=0 endpoint:
 
 Hence if `3` does not divide `delta`, the entire delayed branch is empty.
 For beta5,s14, `delta=4`, so the previously open `a>=20` branch is CLOSED;
-only balances `a=3,6,9,12,15,18` and the constant-tail `a=16` resonance remain.
+only balances `a=3,6,9,12,15,18` and the constant-tail `a=16` resonance remain
+inside that regression model.
 
 Exact arithmetic regression:
 `check_universal_endpoint_order_trichotomy.py`.
@@ -137,23 +146,28 @@ so all four cases reduce simultaneously to
     D2|r^2.
 
 Do not reopen these four as unrelated coefficient systems. The live theorem
-target is to kill the bounded defect D using marked descent and the opposite
-endpoint. Then treat the narrow resonance and the single constant-tail next
-jet separately.
+target is the **family-level** statement: kill the bounded defect D using marked
+descent and the opposite endpoint, or derive degree loss, without specializing
+to the already excluded `(72,108)` degree pair.
 
 ## Other live terminal mechanisms
 
 In parallel with the universal higher-band attack:
 
-1. close primitive `lambda!=0` retaining delayed positive columns;
-2. close nonprimitive `G=J^e` perfect-power endpoints;
-3. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss;
+1. close nonprimitive `G=J^e` perfect-power endpoints and retained positive
+   fractional modes when `c_*>1`;
+2. prove arbitrary-p,q tail-to-digit-defect divisibility/degree loss;
+3. turn the saturated-balance / factor-lattice / spectral-Kummer package into a
+   genuine two-ended family theorem;
 4. extend singular/generalized-Jacobian and plane-descent mechanisms where they
    produce family theorems;
-5. retain the independent normalization/boundary producer route.
+5. retain the independent normalization/boundary producer route;
+6. stress-test proposed universal theorems against the public `(75,125)`
+   carrier/deeper-contact geometry, which remains open rather than treating
+   beta5/beta7 fixed-tuple closure as the global frontier.
 
-Earlier beta5/beta7 spectral/Cantor packets are regression controls unless they
-falsify a proposed family theorem.
+Earlier beta5/beta7 spectral/Cantor/jet packets are regression controls unless
+they falsify or supply a proposed family theorem.
 
 ## Permanent diagnostic guardrails
 
@@ -168,7 +182,8 @@ Never:
 - apply smooth Picard rigidity directly to a singular spectral curve;
 - promote coefficient-field descent to plane polynomial descent;
 - generalize tuple-specific empty windows without the universal hypotheses;
-- treat finite replay or modular search as mathematical certification.
+- treat finite replay or modular search as mathematical certification;
+- promote a `(72,108)` subcase closure to global frontier progress.
 
 ## Integration and executable-game rules
 
