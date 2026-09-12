@@ -282,6 +282,14 @@ Read in this order:
     every bracket row, while a free delayed `c*x^3` fresh jet lies in an
     all-order Euler kernel. Replay:
     `check_delayed_fresh_jet_rees_countercontrol.py`.
+76. `nonprimitive-first-retained-mode-valuation.md` §4.2 and
+    `check_formal_magnus_chain_rule.py` — the complete formal positive Magnus
+    sum has zero weighted bracket term-by-term; scalar production must enter
+    through projection/carry or another sector.
+77. `moving-kummer-nonsquare-countercontrol.md` and
+    `check_moving_kummer_nonsquare_countercontrol.py` — spectral-field
+    squareness can coexist with a squarefree ambient remainder, plane
+    polynomiality and separate endpoint powers; the family is not Keller.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

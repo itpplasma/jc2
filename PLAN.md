@@ -1047,6 +1047,13 @@ give base-field descent; a pole budget, degree inequality, or plane-membership
 condition must enter explicitly. Replay:
 `check_singular_spectral_kummer_character_countercontrol.py`.
 
+The moving-square countercontrol sharpens this boundary. For an exact
+nonzero-resultant family, `U^2-H*Qbar=x^rho V` makes `V` a square on every
+spectral component while `V` remains squarefree in `C[x,w]`; the associated
+plane polynomials retain separate endpoint powers but are not Keller. Thus
+Kummer parity and endpoint data do not supply ambient square or plane descent.
+Replay: `check_moving_kummer_nonsquare_countercontrol.py`.
+
 The only normal-order interval where this conclusion need not hold is
 
     4delta/3 <= rho <= 3delta/2.
@@ -1211,6 +1218,16 @@ exact replay is `research/check_boundary_semigroup_contact.py`, with scope and
 non-claims in `research/boundary-semigroup-contact-obstruction-20260912.md`.
 
 ## Current first unresolved dependencies
+
+The selective `max` port preserves three durable controls. The canonical-carry
+family is an exact refutation of naive D-adic square-defect identification,
+and the `p=6,q=9` carry circuit is the faithful fixed-degree repair; neither
+is an arbitrary-`p,q` producer. The complete formal positive Magnus sum has
+zero weighted bracket term-by-term, so any scalar carrier must enter through
+negative projection/carry or another sector. The moving Kummer control likewise
+shows that spectral-field squareness does not imply an ambient polynomial
+square, even with plane polynomiality and separate endpoint powers. These are
+scoped controls only; unrestricted JC2 remains OPEN.
 
 ### Global-frontier allocation
 

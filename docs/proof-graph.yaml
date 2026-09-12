@@ -114,27 +114,45 @@ nodes:
     result: full approximate-root remainder is p-1 digit polynomials below beta; scalar boundary is R_1=...=R_(p-1)=0 and R_p=sigma*t+rho with rho in C; later tails retained
     warning: finite D-adic state does not itself force global descent or defect vanishing
   - id: direct-two-ended-digit-defects
-    status: AUTHOR-PROOF-review-pending
+    status: REFUTED
     file: research/general-pq-carry-20260911/two-ended-digit-defects.md
     depends_on: [direct-full-d-adic-state]
-    result: proper-power endpoints compress to d-1 gcd-root digits; explicit two-ended defects lose support at both ends; global square-defect vanishing contradicts nonzero J in 2:3 branch
-    missing: universal producer forcing global defect vanishing or strict degree loss
+    result: proper-power endpoints compress to d-1 gcd-root digits, but the displayed naive square-convolution defects are not canonical because digit products carry through D
+    boundary: finite carry-state bookkeeping survives; the carry-corrected endpoint image and a universal producer remain open
   - id: direct-square-defect-remainder-identification
-    status: AUTHOR-PROOF-review-pending
-    file: research/general-pq-carry-20260911/square-defects-are-euclidean-remainder.md
-    depends_on: [direct-two-ended-digit-defects]
-    result: for p=2d the square-convolution defect ideal is generated triangularly by the d coefficients of the unique Euclidean square remainder N in A=H^2+N
-    boundary: identifies two routes but does not force the two-ended normal defect N to vanish
+    status: REFUTED
+    files: [research/general-pq-carry-20260911/square-defects-are-euclidean-remainder.md, research/general-pq-carry-20260911/canonical-carry-square-defect-countercontrol.md, research/general-pq-carry-20260911/check_canonical_carry_square_defect_countercontrol.py]
+    depends_on: [direct-full-d-adic-state]
+    result: the independent-variable Euclidean square completion remains valid, but its triangular identification with canonical D-adic digit defects is false under Euclidean carries
+    boundary: the actual t-polynomial square-core remainder remains valid; faithful endpoint equations require carry correction
+  - id: direct-canonical-carry-square-defect-countercontrol
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/canonical-carry-square-defect-countercontrol.md, research/general-pq-carry-20260911/check_canonical_carry_square_defect_countercontrol.py]
+    depends_on: [direct-full-d-adic-state]
+    result: an exact p=6,q=9 endpoint with A_0=G^2 has nonzero naive canonical square-convolution defects because U^2 carries through D; the faithful image is a finite Q_D,R_D carry circuit
+    boundary: exact false-bridge refutation only; arbitrary-p,q production, two-ended coupling and original-plane descent remain open
+  - id: direct-p6-carry-corrected-endpoint-image
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/p6-carry-corrected-endpoint-image.md, research/general-pq-carry-20260911/check_p6_carry_corrected_endpoint_image.py]
+    depends_on: [direct-canonical-carry-square-defect-countercontrol]
+    result: for p=6,q=9,d=3, the canonical square digits and cubic target digits are explicit finite Q_D,R_D carry circuits in the two gcd-root digits U,V
+    boundary: fixed-d endpoint identity only; arbitrary-p,q producer, two-ended coupling and original-plane descent remain open
+  - id: direct-endpoint-marked-factor-carry-countercontrol
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/endpoint-marked-factor-carry-countercontrol.md, research/general-pq-carry-20260911/check_endpoint_marked_factor_carry_countercontrol.py]
+    depends_on: [direct-full-d-adic-state]
+    result: marked endpoint powers need not divide canonical gcd-root digits coefficientwise, and even genuine marked divisibility need not kill a digit
+    boundary: one-end hostile controls only; source-root coupling, the full arbitrary-p,q image and original-plane descent remain open
   - id: direct-two-ended-normal-support
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/two-ended-normal-defect-support.md
-    depends_on: [direct-square-defect-remainder-identification]
+    depends_on: [direct-full-d-adic-state]
     result: coefficient k of N has at most max(0,k-rho_0-floor(theta*k)) Laurent monomials; nonmonomial infinity slopes form a finite rational list with denominator at most g
     boundary: the finite support polytope is not yet empty; pure-monomial infinity root remains separate
   - id: direct-two-ended-support-total-criterion
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/two-ended-support-total-criterion.md, research/general-pq-carry-20260911/check_two_ended_support_total_criterion.py]
-    depends_on: [direct-two-ended-normal-support, direct-square-defect-remainder-identification]
+    depends_on: [direct-two-ended-normal-support, direct-full-d-adic-state]
     result: because 0<=theta<1, support counts are nondecreasing in the deficit index; rho_0+floor(2g*theta)>=2g deletes every normal-defect coefficient and contradicts the scalar Jacobian
     boundary: the criterion is automatically false for ordinary sub-scalar balances; the reverse support inequality, saturated balance transport, and pure-monomial infinity endpoint remain; no canonical-tail producer is supplied
   - id: direct-pure-monomial-infinity-balance-countercontrol
@@ -143,6 +161,12 @@ nodes:
     depends_on: [direct-two-ended-support-total-criterion, direct-saturated-balance-ufd-parametrization, direct-balanced-spectral-kummer-class]
     result: an infinite (4,5,4M) family has a marked saturated zero endpoint, pure-monomial infinity endpoint, exact one-step square lift and degenerate retained Kummer class; its first intermediate bracket row is nonzero before scalar order
     boundary: exact hostile control, not a Keller pair; universal intermediate-bracket transport and full four-identity coupling remain open
+  - id: direct-first-order-balanced-deformation-cokernel
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/first-order-balanced-deformation-cokernel.md, research/general-pq-carry-20260911/check_first_order_balanced_deformation_cokernel.py]
+    depends_on: [direct-saturated-balance-ufd-parametrization]
+    result: every displayed order-x^h square-row correction has the exact leading-pair syzygy, while tangent removal is equivalent to T^2|a, S^2|b and D|(S*(a/T^2)-T*(b/S^2)); a square-compatible non-tangent correction survives this first test
+    boundary: first-order consumer only; full bracket restriction, higher rows, simultaneous corrections and global polynomial descent remain open
   - id: direct-pre-scalar-tail-defect-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/pre-scalar-tail-defect-countercontrol.md, research/general-pq-carry-20260911/check_pre_scalar_tail_defect_countercontrol.py]
@@ -152,7 +176,7 @@ nodes:
   - id: direct-arbitrary-pq-tail-digit-defect-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/arbitrary-pq-tail-digit-defect-countercontrol.md, research/general-pq-carry-20260911/check_arbitrary_pq_tail_digit_defect_countercontrol.py]
-    depends_on: [direct-full-d-adic-state, direct-two-ended-digit-defects]
+    depends_on: [direct-full-d-adic-state]
     result: for every p>=2 on the coprime line q=2p-1 with beta=2, A=(t^2)^p+c(z)t has R_1=...=R_(p-1)=0, nonzero R_p and later retained tails, while its polynomial part has a nonzero scalar bracket locally; the required global beta2 source chart rejects this one-digit family by z-valuation
     boundary: exact local coefficient-field countercontrol plus its global rejection, not a Keller pair; endpoint/source-root/original-plane descent coupling for arbitrary digit states remains the first unresolved producer bridge
   - id: direct-one-active-digit-producer-classification
@@ -221,6 +245,12 @@ nodes:
     depends_on: [direct-two-ended-normal-support, direct-full-d-adic-state]
     result: in a polynomial chart with coprime endpoint powers G^a,G^b and the full Keller identity, weighted lowest-form analysis forces G^(a-i) to divide A_i for i<a and G^(b-j) to divide B_j for j<b
     boundary: conditional chart theorem only; it does not construct the chart or endpoint powers from an unrestricted signed-strip branch, and it does not control later defects or four inverse identities
+  - id: direct-chart-boundary-rho-countercontrol
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/chart-boundary-rho-countercontrol.md, research/general-pq-carry-20260911/check_chart_boundary_rho_countercontrol.py]
+    depends_on: [direct-polynomial-chart-keller-endpoint-divisibility]
+    result: an exact descended composition family retains lower chart divisibilities, centered lambda_0=0, two nonconstant proper-power endpoint pairs and arbitrary nonzero boundary rho; the former unmarked scalar gluing and overstated upper row bound are false
+    boundary: composition-degenerate control with J(P,Q)=0, not a Keller pair; full nonzero Keller transport, carry-corrected production and later normal collapse remain open
   - id: direct-signed-strip-keller-chart-application
     status: CONDITIONAL-review-pending
     files: [research/general-pq-carry-20260911/signed-strip-keller-chart-application.md, research/general-pq-carry-20260911/check_signed_strip_keller_chart_bridge.py]
@@ -406,6 +436,12 @@ nodes:
     depends_on: [direct-full-d-adic-state]
     result: the unscaled first-order retained-polynomial relation is J^(e*(2c-1)/c) | C P'(J^(e/c)); factoring P' at its lowest active mode gives J^((e/c)*max(0,2c-m)) | C, and the exact hatted replacement is the delayed convolution over rows s+(3c-ell)d*Delta/c
     boundary: the unscaled relation is one-end and conditional on no canonical-tail pole cancellation; hatted modes occur in distinct delayed rows and marked descent is exactly saturated, so no global product-divisibility or c-th-power descent follows
+  - id: direct-formal-magnus-chain-rule-projection
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_formal_magnus_chain_rule.py]
+    depends_on: [direct-nonprimitive-first-retained-mode-valuation]
+    result: the complete formal positive Magnus expression has identically zero weighted bracket term-by-term for arbitrary Laurent hatted corrections; a nonzero scalar carrier must enter through negative projection, carry, another inverse sector or the opposite endpoint
+    boundary: pre-polynomial-part identity only; it does not control canonical projection, source/descent, other sectors or a Keller pair
   - id: direct-common-power-field-descent
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/common-power-field-descent.md, research/general-pq-carry-20260911/check_common_power_field_descent.py]
@@ -697,6 +733,12 @@ nodes:
     result: on every moving spectral component Hhat=0, a balance gives U^2=x^rho V and hence v(V)==rho*v(x) mod 2 at every normalized valuation
     consequences: even rho makes V a spectral square; odd rho makes xV a spectral square; finite, zero-end and infinity valuations are constrained while zero-resultant components are retained; conductor headroom epsilon*v(x)+v(V)>=2c forces the corresponding Kummer root into the singular coordinate ring
     boundary: no uniform conductor upper bound or same-map spectral-ring identification is proved; multi-branch gluing and zero-resultant components remain genuine obstructions to ambient polynomial descent
+  - id: direct-moving-spectral-kummer-nonsquare-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/moving-kummer-nonsquare-countercontrol.md, research/general-pq-carry-20260911/check_moving_kummer_nonsquare_countercontrol.py]
+    depends_on: [direct-balanced-spectral-kummer-class]
+    result: an exact nonzero-resultant moving family has U^2-H*Qbar=x^rho V with V square in every spectral function field but squarefree in C[x,w], while retaining plane polynomiality and separate endpoint powers
+    boundary: exact non-Keller countercontrol; Kummer parity alone does not supply ambient square descent, and full intermediate bracket/scalar transport remains open
   - id: direct-singular-spectral-conductor-gluing-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/singular-spectral-conductor-gluing-countercontrol.md, research/general-pq-carry-20260911/check_singular_spectral_conductor_gluing.py]
@@ -932,7 +974,7 @@ nodes:
     result: quartic integrality forces original-plane polynomial descent; strict degree descent plus PDE excludes every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-two-ended-support-total-criterion, direct-pure-monomial-infinity-balance-countercontrol, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-one-step-saturated-square-lift-bracket, direct-one-step-saturated-square-lift-ufd-transport, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-universal-balance-scalar-integral, direct-universal-scalar-defect-escape, direct-universal-balance-sigma-transport, direct-scalar-coincidence-sigma-divisibility, direct-delayed-fresh-jet-rees-countercontrol, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-beta5-a6-closure, direct-beta5-a9-root-support, direct-beta5-a9-closure, direct-beta5-a12-jet-discriminator, direct-beta5-a12-off-defect-closure, direct-beta5-a12-shared-root-closure, direct-beta5-a15-scalar-jet, direct-beta5-a15-full-closure, direct-beta5-a18-scalar-bezout, direct-nonprimitive-beta5-e2-first-tail, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent, direct-varying-approximate-root-digit-compensation, direct-multiple-digit-collision-countercontrol, direct-deep-common-factor-bracket-countercontrol, direct-long-bracket-row-countercontrol, direct-higher-band-factor-tail-countercontrol]
+    depends_on: [direct-two-ended-normal-support, direct-two-ended-support-total-criterion, direct-pure-monomial-infinity-balance-countercontrol, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-one-step-saturated-square-lift-bracket, direct-one-step-saturated-square-lift-ufd-transport, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-universal-balance-scalar-integral, direct-universal-scalar-defect-escape, direct-universal-balance-sigma-transport, direct-scalar-coincidence-sigma-divisibility, direct-delayed-fresh-jet-rees-countercontrol, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-beta5-a6-closure, direct-beta5-a9-root-support, direct-beta5-a9-closure, direct-beta5-a12-jet-discriminator, direct-beta5-a12-off-defect-closure, direct-beta5-a12-shared-root-closure, direct-beta5-a15-scalar-jet, direct-beta5-a15-full-closure, direct-beta5-a18-scalar-bezout, direct-nonprimitive-beta5-e2-first-tail, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent, direct-varying-approximate-root-digit-compensation, direct-multiple-digit-collision-countercontrol, direct-deep-common-factor-bracket-countercontrol, direct-long-bracket-row-countercontrol, direct-higher-band-factor-tail-countercontrol]
     missing: source-equivariant two-ended Kummer/plane-descent transport; intermediate rows alone are falsified by the deep/long common-factor controls; beta7 s>=15 higher-band closure; nonprimitive perfect-power retained columns; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
     rule: prioritize universal family theorems; finite cases are discriminators only
     result_if_closed: eliminate residual counterexample mechanisms while preserving unrestricted quantifiers and feed terminal inversion suffix
