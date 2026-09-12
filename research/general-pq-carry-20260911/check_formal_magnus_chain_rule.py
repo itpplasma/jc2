@@ -106,4 +106,22 @@ CASES = (
 for case in CASES:
     assert replay(*case) == ({}, {}), case
 
+
+def weighted_bracket(left, right, u, v):
+    return add(
+        mul(add(xdx(left), scale(left, -u)), dw(right)),
+        scale(mul(dw(left), add(xdx(right), scale(right, -v))), -1),
+    )
+
+
+A = {(0, 4): Fraction(1), (5, 0): Fraction(1)}
+B = {(0, 6): Fraction(1), (5, 2): Fraction(3, 2)}
+T = {(10, -2): Fraction(3, 8)}
+E_B = weighted_bracket(A, B, 4, 6)
+E_T = weighted_bracket(A, T, 4, 6)
+assert E_B.get((10, 1)) == Fraction(3)
+assert E_T.get((10, 1)) == Fraction(-3)
+assert add(E_B, E_T).get((10, 1), Fraction(0)) == 0
+
 print("formal Magnus chain-rule nullspace: exact replay passed (3 arbitrary-slice cases)")
+print("projection-defect sign control: exact scalar-row replay passed")
