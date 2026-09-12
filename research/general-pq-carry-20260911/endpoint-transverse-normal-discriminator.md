@@ -67,4 +67,18 @@ source action, marked descent, and top-column polynomiality do not imply
 endpoint-image tangency or degree loss. The opposite endpoint is not imposed in
 this control, so it is not a Keller counterexample.
 
+The same data admit a two-end monomial extension. Set
+
+    A=G^2+xU,       B=G^3+xV.                         (7)
+
+Under `x=z^2,w=zt`, the leading weighted terms are
+
+    z^(-8) A -> t^8=(t^4)^2,
+    z^(-12)B -> t^12=(t^4)^3,
+
+while the first tail terms have lower weights `5` and `9`. Thus both endpoint
+symbols are nonconstant proper powers and the source substitution remains
+polynomial, but the infinity root is pure monomial. This does not address the
+separate nonmonomial-infinity coupling problem.
+
 Replay: `check_endpoint_transverse_normal_discriminator.py`.

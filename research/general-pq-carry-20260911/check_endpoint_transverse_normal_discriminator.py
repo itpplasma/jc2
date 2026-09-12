@@ -65,4 +65,37 @@ assert v_factor_remainder == {}
 
 delta_fractional = V
 assert delta_fractional == scale(mul(G, U), Fraction(3, 2))
+
+# Two-end monomial extension in (x,w), with x=z^2 and w=z*t.
+def bivariate_add(a, b):
+    out = dict(a)
+    for key, value in b.items():
+        out[key] = out.get(key, Fraction(0)) + value
+    return {key: value for key, value in out.items() if value}
+
+
+def bivariate_mul(a, b):
+    out = {}
+    for (ix, iw), av in a.items():
+        for (jx, jw), bv in b.items():
+            key = (ix + jx, iw + jw)
+            out[key] = out.get(key, Fraction(0)) + av * bv
+    return {key: value for key, value in out.items() if value}
+
+
+def weighted_top(poly, x_weight):
+    weights = [x_weight * ix + iw for ix, iw in poly]
+    top = max(weights)
+    return top, {iw: value for (ix, iw), value in poly.items()
+                 if x_weight * ix + iw == top}
+
+
+G2 = {(0, iw): value for iw, value in power(G, 2).items()}
+G3 = {(0, iw): value for iw, value in power(G, 3).items()}
+U2 = {(1, iw): value for iw, value in U.items()}
+V2 = {(1, iw): value for iw, value in V.items()}
+A_global = bivariate_add(G2, U2)
+B_global = bivariate_add(G3, V2)
+assert weighted_top(A_global, 2) == (8, {8: Fraction(1)})
+assert weighted_top(B_global, 2) == (12, {12: Fraction(1)})
 print("endpoint transverse normal discriminator: exact replay passed")
