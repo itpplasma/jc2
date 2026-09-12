@@ -1006,6 +1006,13 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     `[x^8]=(3/128)K^(-2)` before scalar `x^10`; arbitrary added columns/tails
     remain live. Thus unqualified triangular isolation is refuted. Replay:
     `check_nonprimitive_hatted_delay_collision.py`.
+    This collision is not c=2-specific: for every `c>=2`, the formal slice
+    `Ahat=K^(2c)+x^2K^(2c-2)` with the retained `m=1` column and one delayed
+    negative column cancels the complete first `K^(-1)` detector at
+    `x^(3c+1)`, while all earlier top rows remain polynomial. Replay:
+    `check_nonprimitive_all_c_first_detector_cancellation.py`. Hence any
+    triangular isolation proof must control all same-row negative columns and
+    nonlinear forcing uniformly in `c`.
     A distinct quotient-Hankel producer is also falsified: for
     `rem_D(LJ+F)=mu*W`, solvability is exactly `gcd(D,L)|(mu*W-F)`; when
     `gcd(D,L)=1`, maximal-degree `W` is unrestricted. The exact nonprimitive
