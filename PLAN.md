@@ -283,9 +283,14 @@ Thus `a2!=0` forces `J^3|C`, `a2=0,a6!=0` forces `J|C`, and the `a10`-only
 stratum imposes no first-jet divisibility. In the `a2!=0` stratum, the
 completed-local coefficient recursion has unit derivative
 `P'(J)==a2 (mod J)`, so the zero pre-scalar tail forces fourth-root jets to be
-regular at every root of `J` through scalar order. This is local and
-pre-scalar only; it is not global fourth-power descent, and the other strata
-remain open. Replay: `check_nonprimitive_beta5_e2_first_tail.py`.
+regular at every root of `J` through scalar order. If the same local row remains
+pre-scalar at second deformation order, the remaining strata sharpen to
+`J^3|(C/J)^2` in the `a6`-first case and `J^3|C^2` in the `a10`-only case; the
+next a10 jet gives `J|L(8C_2-L^2)` after `C=J^2L`. These are conditional local
+UFD constraints, not global fourth-power descent: the hatted rows are delayed,
+canonical-tail cancellation is not yet excluded, and the zero/infinity jets
+remain distinct. Replays: `check_nonprimitive_beta5_e2_first_tail.py` and
+`check_nonprimitive_beta5_e2_second_tail.py`.
 
 In the primitive lambda=0 branch write
 
