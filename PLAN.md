@@ -1301,15 +1301,16 @@ coefficient, not noncancellation of `H_beta`. Replay:
 `laurent-hatted-all-column-source-jet-normal-form.md`.
 
 The same all-column normal form supplies that cross-layer forcing for the exact
-constant-`d`, three-active-digit family. If `lambda_2!=0` and the effective top
-Magnus index is `q>=5`, the map `m -> m+ceil(m/beta)` guarantees a source
-degree `m` and pre-scalar row `j<=3` whose highest `D`-degree coefficient is
-uniquely the top-column term `binom(q/4,m)*lambda_2^m`. It cannot vanish, so
-`R_1=R_2=R_3=0` is impossible. This closes the complete family that generated
-the recorded `H_beta` carrier, while retaining the separate `lambda_2=0`,
-source-dependent moving-`D`, and non-common-`U` Laurent strata. It is a
-family-level G0 checkpoint, not unrestricted JC2 progress; the exact replay is
-the same all-column checker.
+constant-`d`, common-`U` family whenever its highest active digit has positive
+`D`-degree. If `s=max{h:lambda_h!=0}>=1` and the effective top Magnus index is
+`q>=5`, the map `m -> (3-s)m+ceil(m/beta)` has gaps at most three and therefore
+provides a source degree `m` and pre-scalar row `j<=3` whose highest `D`-degree
+coefficient is uniquely `binom(q/4,m)*lambda_s^m`. It cannot vanish, so
+`R_1=R_2=R_3=0` is impossible. This closes the complete two- and
+three-active-digit family that generated the recorded `H_beta` carrier, while
+retaining the one-active `C_0` stratum, source-dependent moving-`D`, and
+non-common-`U` Laurent strata. It is a family-level G0 checkpoint, not
+unrestricted JC2 progress; the exact replay is the same all-column checker.
 
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
@@ -1398,6 +1399,25 @@ with a pole in x or y, nonnegative orders for both targets and varying
 residues. Auxiliary Kummer/target-infinity data do not supply that place, even
 for an automorphism base. Replay:
 check_dadic_infinity_not_dicritical.py.
+
+The hatted moving-`D` dictionary now makes the characteristic lane faithful to
+the retained equations. With `x=z^beta`, `w=z^(beta-alpha)t`, the hatted
+system is the coupled pair `U-Dhat(x,w)=0` and
+`U^p+sum Chat_h(x,w)U^h=0`; a univariate digit Newton polygon loses
+characteristic pairs introduced by moving `D`. The exact source lift, Puiseux
+pairs, tail valuations and a two-pair moving-`D` example are recorded with all
+zero/discriminant strata retained. No monotone characteristic invariant is
+forced by the pre-scalar rows, so this is a representation repair and a
+precise G0/G1 boundary, not an attachment theorem. Replay:
+`check_hatted_moving_D_characteristic_dictionary.py`.
+
+The smallest determinant-one test for a future original-plane attachment is
+also exact: if a boundary expansion has `x=sum X_i(xi)u^i` and
+`y=sum Y_j(xi)u^j`, then `C_k=sum_(i+j=k)(i X_i Y_j'-j X_i'Y_j)=0` for every
+`k<=0` whenever both target coordinates have nonnegative valuation. The
+leading pole relation and the full Laurent wedge recursion are checked, but no
+map from the coupled hatted system to such a dicritical expansion is known.
+Replay: `check_determinant_one_dicritical_contact_filter.py`.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
    row-recursion route. A stronger source-compatible/Rees-success one-step

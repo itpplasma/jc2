@@ -121,25 +121,31 @@ coefficient formula (1) still holds, and other effective `H` modes may still
 cancel the carrier; no noncancellation statement is made in that congruence
 class.
 
-## Full pre-scalar obstruction for the three-active-digit family
+## Full pre-scalar obstruction for every common-`U` family with a positive digit degree
 
 The preceding cancellation is only a single source layer. The complete
-pre-scalar system has a stronger top-source obstruction whenever
-`lambda_2!=0` and the normalized top index `q>4` is effective.
+pre-scalar system has a stronger top-source obstruction whenever the highest
+active digit has positive `D`-degree. Let
+
+    s=max{h in {0,1,2}: lambda_h!=0}.
+
+Thus `s=2` for the three-active-digit family and `s=1` on the retained
+two-active stratum `lambda_2=0, lambda_1!=0`.
 
 Define
 
-    phi(m)=m+ceil(m/beta).
+    phi_s(m)=(3-s)*m+ceil(m/beta).
 
-Since `phi(m+1)-phi(m)` is either one or two, every interval of three
-consecutive integers contains a value of `phi`. Hence for every `q>=5` there
-are `m>=1` and `j` in `{1,2,3}` such that
+Since `s>=1`, `phi_s(m+1)-phi_s(m)` is at most three. Hence every interval of
+three consecutive integers, in particular `{q+1,q+2,q+3}`, contains a value
+of `phi_s` for every `q>=5`; take the first image above `q`.
+Thus there are `m>=1` and `j` in `{1,2,3}` such that
 
-    q+j=phi(m).                                         (12)
+    q+j=phi_s(m).                                       (12)
 
 Put `f=floor(m*Delta/beta)=m-ceil(m/beta)`. Equation (12) is equivalent to
 
-    q+f+2*m=4*m-j.                                       (13)
+    q+f+s*m=4*m-j.                                       (13)
 
 At source degree `z^m`, the same expansion as above gives
 
@@ -148,30 +154,30 @@ At source degree `z^m`, the same expansion as above gives
 
     H_m(D)=sum_r a_r*binom(r/4,m)*D^r.                  (14)
 
-The largest `D`-degree in the factor before `H_m` is `f+2m`, with leading
-coefficient `lambda_2^m`. Since `q` is the largest Magnus index and
-`a_q=1`, the coefficient of `D^(q+f+2m)=D^(4m-j)` in (14) is uniquely
+The largest `D`-degree in the factor before `H_m` is `f+s*m`, with leading
+coefficient `lambda_s^m`. Since `q` is the largest Magnus index and
+`a_q=1`, the coefficient of `D^(q+f+s*m)=D^(4m-j)` in (14) is uniquely
 
-    binom(q/4,m)*lambda_2^m.                             (15)
+    binom(q/4,m)*lambda_s^m.                             (15)
 
 It is nonzero: `q/4` is nonintegral for an effective top column, so none of
-its falling factors vanishes, and `lambda_2!=0`. By (1) with `Delta` replaced
+its falling factors vanishes, and `lambda_s!=0`. By (1) with `Delta` replaced
 by `m` (or directly by (14)), this is a nonzero coefficient of the `j`-th
 canonical pre-scalar row. Therefore
 
     R_1=R_2=R_3=0
 
-is impossible for the complete Laurent family with `lambda_2!=0`, for every
+is impossible for the complete Laurent family with `s>=1`, for every
 `beta>=3` and every effective `q>=5`. This uses all Magnus columns through
 the top-source filtration and does not invert a collision polynomial or
 discard a discriminant component.
 
-The proof does not cover the separate zero stratum `lambda_2=0`, where the
-degree of `M` drops and a different top-source filtration is required. It also
-does not cover an independently moving `D` with source-dependent coefficients.
-Those are retained as distinct G0 questions; the theorem closes the exact
-constant-`d`, three-active-digit Laurent family that generated the recorded
-`H_beta` carrier.
+The proof does not cover the separate one-active zero stratum
+`lambda_2=lambda_1=0`, where `s=0` and the one-active classification applies,
+or an independently moving `D` with source-dependent coefficients. Those are
+retained as distinct G0 questions; the theorem closes the exact constant-`d`,
+common-`U` Laurent family with at least two active digits, including the family
+that generated the recorded `H_beta` carrier.
 
 ## Frontier meaning and non-claims
 
@@ -191,9 +197,10 @@ Any proof of (11) must supply a cross-source-layer invariant or use the full
 endpoint/plane identities. A carry-map Fitting ideal or a one-column
 noncancellation argument cannot supply it.
 
-For the exact family with `lambda_2!=0`, (11) is now supplied by (12)--(15):
+For the exact family with `s>=1`, (11) is now supplied by (12)--(15):
 the lower source layers cannot cancel the unique top `D`-degree term in the
-selected source layer. The residual G0 frontier moves to `lambda_2=0`,
+selected source layer. The residual G0 frontier moves to
+`lambda_2=lambda_1=0`,
 source-dependent moving `D`, or Laurent digit states not proportional to one
 common `U`.
 

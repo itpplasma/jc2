@@ -207,8 +207,20 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/laurent-hatted-all-column-source-jet-normal-form.md, research/general-pq-carry-20260911/check_laurent_hatted_all_column_source_jet_normal_form.py]
     depends_on: [direct-laurent-hatted-collision-countercontrol, direct-full-d-adic-state]
-    result: on the z^(beta-1) source layer of the beta>=3 alpha=1 p=4 Laurent digit family, all Magnus columns combine into K_beta(D), with R1,R2,R3,R4 given by four consecutive coefficients; for beta not divisible by four, the effective r=beta-4 column changes only R4 and explicitly cancels the recorded r=2beta-5 carrier. Across all source layers, if lambda_2!=0 and the effective top index q>=5, a top-source filtration gives a unique nonzero coefficient in one of R1,R2,R3, so the complete constant-d three-active-digit family is rejected.
-    boundary: the cancellation is a source-layer coefficient control and the top-source theorem covers only the exact constant-d family with all digits proportional to U and lambda_2!=0; lambda_2=0, source-dependent moving D, non-common-U Laurent states, endpoints, a Keller pair, and original-plane descent remain open
+    result: on the z^(beta-1) source layer of the beta>=3 alpha=1 p=4 Laurent digit family, all Magnus columns combine into K_beta(D), with R1,R2,R3,R4 given by four consecutive coefficients; for beta not divisible by four, the effective r=beta-4 column changes only R4 and explicitly cancels the recorded r=2beta-5 carrier. Across all source layers, if the highest active common-U digit has degree s>=1 and the effective top index q>=5, a top-source filtration gives a unique nonzero coefficient in one of R1,R2,R3, so the complete constant-d two- and three-active-digit family is rejected.
+    boundary: the cancellation is a source-layer coefficient control and the top-source theorem covers only the exact constant-d family with all digits proportional to U and highest active degree s>=1; the one-active C0 stratum, source-dependent moving D, non-common-U Laurent states, endpoints, a Keller pair, and original-plane descent remain open
+  - id: direct-hatted-moving-D-characteristic-dictionary
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/hatted-moving-D-characteristic-dictionary.md, research/general-pq-carry-20260911/check_hatted_moving_D_characteristic_dictionary.py]
+    depends_on: [direct-laurent-hatted-collision-countercontrol, direct-full-d-adic-state]
+    result: the faithful moving-D Newton object is the coupled system U-Dhat(x,w)=0 and U^p+sum Chat_h(x,w)U^h=0; exact source lifts, Puiseux pairs, tail valuations and a retained zero/discriminant example are computed
+    boundary: characteristic-pair data and conductor are not stable invariants across moving-D strata; no monotone pre-scalar invariant or original-plane attachment follows
+  - id: direct-determinant-one-dicritical-contact-filter
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md, research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py]
+    depends_on: [direct-dadic-infinity-not-dicritical, direct-auxiliary-ramification-fixed-field-obstruction]
+    result: any original-plane dicritical expansion with nonnegative target orders satisfies the exact Laurent wedge recursion C_k=0 for k<=0, including the leading pole contact relation
+    boundary: this is necessary contact data only; no coupled hatted/Kummer object has been attached to an original-plane divisor with nonconstant residue map, so G1 fixed-field membership and JC2 remain open
   - id: direct-long-bracket-row-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/long-bracket-row-countercontrol.md, research/general-pq-carry-20260911/check_long_bracket_row_countercontrol.py]

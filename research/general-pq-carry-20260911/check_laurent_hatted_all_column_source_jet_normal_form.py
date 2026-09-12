@@ -60,29 +60,35 @@ def check_beta(beta):
         )
         assert adjusted_carrier == 0
 
-    # Full-row top-source obstruction: choose m,j with q+j=m+ceil(m/beta).
-    q = 4 * beta + 1
-    choices = [
-        (m, j)
-        for m in range(1, q + 5)
-        for j in (1, 2, 3)
-        if q + j == m + (m + beta - 1) // beta
-    ]
-    assert choices
-    m, j = choices[0]
-    f = m - (m + beta - 1) // beta
-    assert q + f + 2 * m == 4 * m - j
-    top = gbinom(sp.Rational(q, 4), m) * l2**m
-    assert top != 0
+    # Full-row top-source obstruction for both positive active digit degrees.
+    # q=5 is the smallest effective top index and has a witness for every
+    # beta>=3; the proof covers arbitrary effective q>=5.
+    q = 5
+    for active_degree in (2, 1):
+        leading = l2 if active_degree == 2 else l1
+        active_M = M if active_degree == 2 else l1 * D + l0
+        s = active_degree
+        choices = [
+            (m, j)
+            for m in range(1, q + 5)
+            for j in (1, 2, 3)
+            if q + j == (3 - s) * m + (m + beta - 1) // beta
+        ]
+        assert choices
+        m, j = choices[0]
+        f = m - (m + beta - 1) // beta
+        assert q + f + s * m == 4 * m - j
+        top = gbinom(sp.Rational(q, 4), m) * leading**m
+        assert top != 0
 
-    # Direct polynomial coefficient extraction confirms that lower Magnus
-    # indices cannot enter the same highest D-degree coefficient.
-    Hm = sp.Rational(0)
-    for r in range(max(-3, q - 5), q + 1):
-        if r % 4:
-            Hm += gbinom(sp.Rational(r, 4), m) * D**r
-    Km = sp.expand((D - d) ** f * M**m * Hm)
-    assert coeff(Km, 4 * m - j) == top
+        # Direct polynomial coefficient extraction confirms that lower Magnus
+        # indices cannot enter the same highest D-degree coefficient.
+        Hm = sp.Rational(0)
+        for r in range(max(-3, q - 5), q + 1):
+            if r % 4:
+                Hm += gbinom(sp.Rational(r, 4), m) * D**r
+        Km = sp.expand((D - d) ** f * active_M**m * Hm)
+        assert coeff(Km, 4 * m - j) == top
 
 
 def main():
@@ -93,7 +99,7 @@ def main():
     print("all-column Laurent source-jet normal form: exact replay passed")
     print("beta=3..30: carrier collision and triangular cancellation checked")
     print("beta=0 mod 4: the displayed r0 witness is correctly omitted")
-    print("effective top columns: full pre-scalar top-source obstruction checked")
+    print("positive highest active digits: full pre-scalar top-source obstruction checked")
 
 
 if __name__ == "__main__":
