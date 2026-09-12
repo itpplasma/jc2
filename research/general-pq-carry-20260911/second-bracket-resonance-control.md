@@ -130,8 +130,9 @@ and a moving remainder at the same order:
     Q_2=(gamma^2/3)L_2,
     R_2=B_2,
 
-with `A_2,L_2,B_2 in C[w]`. Direct expansion of the same normalized bracket
-gives its `x^(2h)` coefficient as
+with `A_2,L_2,B_2 in C[w]`. At this displayed square-row truncation `B_2` is
+free; it first enters the full square identity at order `x^(4h)`. Direct
+expansion of the same normalized bracket gives its `x^(2h)` coefficient as
 
     delta w^3 A_2' + 2(20h-11delta)w^2 A_2
       -gamma delta w^4 L_2'
@@ -143,8 +144,9 @@ gives its `x^(2h)` coefficient as
 The new `B_2` terms are divisible by `w^4`; all correction terms remain
 divisible by `w^2`. Therefore a nonzero constant scalar at this row still
 cannot be cancelled by a moving remainder: the constant obstruction vanishes
-only at `3delta=5h`. This closes the next-row scalar-slice case, not higher
-rows or moving remainders in the general `T,S,E` family.
+only at `3delta=5h`. This is a necessary next-row obstruction, not a completed
+moving-remainder lift; higher rows and moving remainders in the general
+`T,S,E` family remain open.
 
 ## 4. Why this is not a JC2 construction
 

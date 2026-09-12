@@ -185,6 +185,16 @@ for h, delta in ((1, 1), (3, 4), (4, 7), (6, 11)):
         (add(monomial(0, 2), monomial(0, 0)), monomial(0, 1), monomial(0, 3)),
     ):
         H2, N2, Q2, R2 = second_row_candidate(h, A2, L2, B2)
+        square_row = {
+            exponent: coefficient
+            for exponent, coefficient in add(
+                mul(N2, N2),
+                scale(mul(H2, Q2), -1),
+                scale(shift_x(R2, 2 * h), -1),
+            ).items()
+            if exponent[0] == 2 * h
+        }
+        assert square_row == {}, (h, delta, square_row)
         actual = {
             exponent: coefficient
             for exponent, coefficient in bracket(H2, N2, Q2, R2, h, delta).items()
