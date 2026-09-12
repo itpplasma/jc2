@@ -137,6 +137,12 @@ nodes:
     depends_on: [direct-full-d-adic-state]
     result: for every beta>=3, H=w^beta+w and G=H^3+H-w=H^3+w^beta has w^3|G while its canonical cubic-root digits are G1=1 and G0=-w; marked endpoint powers arise by aggregate H-adic cancellation, not coefficientwise digit divisibility
     boundary: one-end hostile control only; full carry-corrected endpoint image, source-root coupling and original-plane descent remain open
+  - id: direct-endpoint-pre-scalar-pullback
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/endpoint-gcd-root-compression.md, research/general-pq-carry-20260911/endpoint-linear-modes.md, research/general-pq-carry-20260911/endpoint-magnus-jet-recursion.md]
+    depends_on: [direct-full-d-adic-state, direct-endpoint-marked-factor-carry-countercontrol]
+    result: under the normalized positive-column range and x-adic no-pole hypotheses, every carry-normalized tail row pulls back to zero at a proper-power endpoint; the marked factor has aggregate digit rank min(beta(d-1),Delta*d), and the first faithful producer target is the transverse x-jet system with the generalized G-based mode equation
+    boundary: endpoint values give zero normal information; transverse nonlinear rows, source characters, opposite endpoint and original-plane polynomial descent remain open
   - id: direct-two-ended-normal-support
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/two-ended-normal-defect-support.md

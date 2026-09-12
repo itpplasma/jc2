@@ -938,6 +938,15 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    `check_endpoint_marked_factor_carry_countercontrol.py`. The unresolved
    producer must use aggregate endpoint image equations together with source
    action and original-plane descent.
+   Endpoint pullback is now sharply delimited: under the normalized positive
+   column hypotheses, every carry-normalized tail row satisfies `R_k(0,w)=0`.
+   The marked factor contributes only the aggregate jet system of rank
+   `min(beta(d-1),Delta*d)` in the `d-1` gcd-root digits. Thus the first
+   faithful target is the first nonzero transverse `x`-jet, not endpoint
+   values; its generalized mode equation and finite rows
+   `r_(1,s)=...=r_(p-1,s)=0` are recorded in
+   `endpoint-gcd-root-compression.md`. Required column-range and no-pole
+   hypotheses remain explicit, and normal rank is open.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect

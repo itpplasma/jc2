@@ -139,6 +139,97 @@ Equations (6) and (15) are simultaneous constraints on the same G. The first is 
 
 This is the finite endpoint system that should be combined with the full D-adic root-block equations. It is strictly smaller than treating the p-root digits independently.
 
-## 6. Scope
+## 6. Zeroth endpoint pullback of the tail
+
+Add the normalized-column hypotheses used by the endpoint Magnus system: the
+effective polynomial columns satisfy `0<r<=q`, the top coefficient is
+`a_q=1`, negative-power columns have zero polynomial part, and the hatted
+expansion is `x`-adically locally finite with no `x`-poles. At the endpoint,
+
+    Ahat(0,w)=G^a,
+    Bhat(0,w)=G^b,
+    Dhat(0,w)=H.
+
+The top column is already polynomial:
+
+    (G^a)^(q/p)=(G^a)^(b/a)=G^b.
+
+Every lower effective column carries the positive factor
+`x^((q-r)*Delta)`. Its raw D-adic negative blocks therefore vanish after
+specialization at `x=0`. Monic division by `Dhat` preserves the ideal `(x)`:
+the quotient and remainder are obtained using only addition and multiplication
+by coefficients of the monic divisor. The carry recursion preserves that
+ideal as well. Hence the complete canonical tail satisfies
+
+    **R_k(0,w)=0 for every k>=1.**                         (16)
+
+Raw blocks need not vanish individually; their endpoint contributions can
+cancel through quotient carries. In particular, the pullback of
+`R_1,...,R_(p-1)` to the proper-power endpoint image is the zero ideal and has
+zero tangent rank there. This gives no restriction on an individual `G_j`.
+
+## 7. The aggregate marked-factor equations
+
+For fixed `H`, write
+
+    P=sum_(j=0)^(d-2) G_j H^j,
+    N=beta(d-1).
+
+The canonical digit bounds make the map from the `d-1` digits to `P` a linear
+isomorphism onto `C[w]_<N`. If `y=w-kappa` and `m=Delta*d`, the marked
+condition is exactly
+
+    H^d+P == 0 mod y^m.
+
+Its rank in the digits is therefore
+
+    **min(N,m).**                                          (17)
+
+If `m<=N`, the solutions for fixed `H` have dimension `N-m`. If `m>N`, the
+first `N` jets determine `P` and solvability additionally requires
+`[y^ell]H^d=0` for `N<=ell<m`. Exact multiplicity adds the open condition
+`[y^m](H^d+P)!=0`. These are aggregate jet equations, not componentwise
+divisibility statements; the hostile control above shows why.
+
+## 8. First transverse information target
+
+The first nonzero transverse order must be used. Write, after subtracting
+earlier orders,
+
+    Ahat=G^a+x^s U+...,  Bhat=G^b+x^s V+... .
+
+Before the scalar order `s=Delta*(p+q)`, the full hatted Jacobian equation
+gives, with
+
+    Phi=a V-b G^(b-a) U,
+
+the exact linear equation
+
+    **d*Delta*G*Phi' + (s-q*Delta)*G'*Phi = 0.**             (18)
+
+Thus a nonzero rational mode has the form
+
+    Phi=C G^(b-s/(d*Delta)).
+
+If `G=J^e` with maximal perfect-power index `e`, polynomiality requires
+`s<=q*Delta` and `d*Delta | e*s`. This depends on all factor multiplicities
+of `G`, not just the marked root.
+
+The smallest faithful producer target is the first positive coefficient of
+the carry-normalized tail. After earlier nonlinear and fixed-Magnus terms are
+subtracted, expand
+
+    [x^s](S-B)=sum_(k>=1) r_(k,s)(w) H^(-k).
+
+Because the zeroth tail is zero, variation of `Dhat` does not affect this
+first negative coefficient. The load-bearing finite equations are
+
+    **r_(1,s)=...=r_(p-1,s)=0,**
+
+together with (18), the source character, the aggregate marked jets, and the
+opposite endpoint. No endpoint-value calculation can replace these transverse
+equations.
+
+## 9. Scope
 
 The theorem does not say that the digit polynomials G_j vanish, nor that the proper-power endpoint is impossible. It proves an exact compression of the endpoint state and identifies the unique approximate root shared by the p-root and gcd-root descriptions.
