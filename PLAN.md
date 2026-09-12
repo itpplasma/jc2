@@ -112,9 +112,15 @@ the p=4 factor pattern. The same replay now closes one source-compatible
 effective mode to vanish. The same replay closes the full scalar family
 `C_0=kappa_0 w`, `C_1=kappa_1 w` whenever `(kappa_0,kappa_1)!=(0,0)` using
 complementary minors `20*kappa_1^10/531441` and `20*kappa_0^6/729`; the
-all-zero digit stratum is retained. This is a bounded p=3 closure only;
-arbitrary source-compatible multiple-digit states, moving `D`, endpoints and
-original-plane descent remain open.
+all-zero digit stratum is retained. The full degree-one source-compatible
+family `C_0=zt(u+v*x), C_1=zt(r+s*x)` is also closed by exact carried
+coefficient identities, with only the all-zero digit stratum retained. The
+source-compatible p=4 collision is closed by the stable exact minor
+`-2835/34359738368` across the first three blocks. Arbitrary
+source-compatible multiple-digit states, moving `D`, endpoints and
+original-plane descent remain open. Replays:
+`check_multiple_digit_collision_countercontrol.py` and
+`check_p3_source_linear_digit_rank.py`.
 
 The transport boundary is now deeper than any fixed finite row budget. With
 `H=z+gamma*x/6`, `V=gamma^2*z/6+x`, `U=H*V`, `R=H*S` and
