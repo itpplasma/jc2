@@ -131,7 +131,30 @@ Both minors are stable through root-block cutoff 20. Hence every nonzero
 pair `(kappa_0,kappa_1)` is eliminated by `R_1=R_2=0`; the all-zero digit
 stratum is retained and is not claimed closed by this control.
 
-## 5. Boundary
+## 5. Source-compatible p=4 collision is eliminated
+
+Return to the nine-mode `p=4,q=7,beta=2` collision and impose the source chart
+`x=z^2`, `w=zt`, with
+
+    D=t^2+1,       C_0=C_1=C_2=zt.                       (13)
+
+The first three canonical blocks have a nonzero exact minor on the rows
+
+    (R_1,1), (R_1,tz), (R_1,z^2), (R_1,tz^3),
+    (R_1,z^4), (R_1,tz^5), (R_2,1), (R_2,tz), (R_3,1).  (14)
+
+For the nine effective modes in the order used in the coefficient-algebra
+control, its determinant is
+
+    det = -2835/34359738368.                             (15)
+
+The minor is stable when the root-block cutoff is extended from 12 to 16.
+Consequently `R_1=R_2=R_3=0` forces every one of these nine modes to vanish.
+This closes the displayed source-compatible p=4 collision only; arbitrary
+source-compatible digits, moving `D`, and all endpoint/plane-descent
+conditions remain open.
+
+## 6. Boundary
 
 This is not a source-compatible Keller pair and is not a counterexample to
 JC2. It is an exact hostile control for the weaker implication

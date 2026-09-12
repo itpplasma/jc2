@@ -144,6 +144,51 @@ def p3_source_basis(max_block: int, kappa_0=1, kappa_1=1):
     return basis
 
 
+def p4_source_basis(max_block: int):
+    """Mode-wise canonical rows for the source-compatible p=4 collision."""
+    p4, q4 = 4, 7
+    t_source = t
+    z_source = sp.symbols("z")
+    D4 = t_source**2 + 1
+    C0 = C1 = C2 = z_source * t_source
+    modes = (-3, -2, -1, 1, 2, 3, 5, 6, 7)
+    basis = {}
+    for r in modes:
+        raw = {k: sp.Integer(0) for k in range(-q4, max_block + 1)}
+        for i0 in range(max_block + q4 + 3):
+            for i1 in range(max_block + q4 + 3):
+                for i2 in range(max_block + q4 + 3):
+                    block = 4 * i0 + 3 * i1 + 2 * i2 - r
+                    if -q4 <= block <= max_block:
+                        total = i0 + i1 + i2
+                        generalized = sp.prod(
+                            sp.Rational(r, p4) - ell
+                            for ell in range(total)
+                        ) / sp.factorial(total)
+                        multinomial = sp.factorial(total) / (
+                            sp.factorial(i0)
+                            * sp.factorial(i1)
+                            * sp.factorial(i2)
+                        )
+                        raw[block] += (
+                            generalized
+                            * multinomial
+                            * C0**i0
+                            * C1**i1
+                            * C2**i2
+                        )
+        work = {k: sp.expand(value) for k, value in raw.items()}
+        canonical = {}
+        for block in range(max_block, 0, -1):
+            quotient, remainder = sp.div(
+                work[block], D4, t_source, domain="QQ[z]"
+            )
+            canonical[block] = sp.expand(remainder)
+            work[block - 1] = sp.expand(work[block - 1] + quotient)
+        basis[r] = canonical
+    return basis
+
+
 def main() -> None:
     canonical = canonical_remainders(7)
     assert [canonical[j] for j in range(1, 5)] == [0, 0, 0, t]
@@ -263,6 +308,42 @@ def main() -> None:
     assert all(zero_matrix[:, index] == sp.zeros(len(zero_rows), 1)
                for index in (2, 3, 4, 5))
 
+    # The source-compatible p=4 version of the nine-column collision is also
+    # eliminated by the first three canonical blocks.
+    p4_basis = p4_source_basis(12)
+    p4_extended = p4_source_basis(16)
+    p4_modes = (-3, -2, -1, 1, 2, 3, 5, 6, 7)
+    p4_rows = (
+        (1, (0, 0)),
+        (1, (1, 1)),
+        (1, (0, 2)),
+        (1, (1, 3)),
+        (1, (0, 4)),
+        (1, (1, 5)),
+        (2, (0, 0)),
+        (2, (1, 1)),
+        (3, (0, 0)),
+    )
+    p4_matrix = sp.Matrix([
+        [
+            sp.Poly(p4_basis[r][block], t, z_source)
+            .coeff_monomial(t**t_degree * z_source**z_degree)
+            for r in p4_modes
+        ]
+        for block, (t_degree, z_degree) in p4_rows
+    ])
+    p4_extended_matrix = sp.Matrix([
+        [
+            sp.Poly(p4_extended[r][block], t, z_source)
+            .coeff_monomial(t**t_degree * z_source**z_degree)
+            for r in p4_modes
+        ]
+        for block, (t_degree, z_degree) in p4_rows
+    ])
+    assert p4_matrix.shape == (9, 9)
+    assert p4_matrix.det() == -sp.Rational(2835, 34359738368)
+    assert p4_extended_matrix == p4_matrix
+
     print("multiple-digit collision countercontrol: exact replay passed")
     print("canonical rows: R1=R2=R3=0, R4=t")
     print("collision deficit weight: 6")
@@ -272,6 +353,7 @@ def main() -> None:
     print("p=3 source-compatible minor: det=20/531441, R1=R2 forces all modes zero")
     print("p=3 scalar source family: complementary minors force all modes when (kappa_0,kappa_1)!=(0,0)")
     print("p=3 all-zero digit stratum: R1,R2 rank=2 and top mode retained")
+    print("p=4 source-compatible collision: det=-2835/34359738368, R1=R2=R3 force all modes zero")
 
 
 if __name__ == "__main__":

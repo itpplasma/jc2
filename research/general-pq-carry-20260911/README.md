@@ -260,10 +260,14 @@ Read in this order:
     state with three active digits and coincident raw blocks has
     `R1=R2=R3=0` and `R4=t`. Replay:
     `check_multiple_digit_collision_countercontrol.py`.
-73. `long-bracket-row-countercontrol.md` — a common-factor square lift with
+73. `p3-source-linear-digit-rank.md` — the full degree-one source-compatible
+    p=3 digit family is eliminated by carried `R1,R2` coefficients, with the
+    all-zero digit stratum retained. Replay:
+    `check_p3_source_linear_digit_rank.py`.
+74. `long-bracket-row-countercontrol.md` — a common-factor square lift with
     recursively chosen polynomial jets has all bracket rows through `x^60`
     zero. Replay: `check_long_bracket_row_countercontrol.py`.
-74. `delayed-fresh-jet-rees-countercontrol.md` — an exact source-invariant
+75. `delayed-fresh-jet-rees-countercontrol.md` — an exact source-invariant
     square-lift family has successful marked Rees descent and vanishing of
     every bracket row, while a free delayed `c*x^3` fresh jet lies in an
     all-order Euler kernel. Replay:
