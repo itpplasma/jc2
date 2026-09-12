@@ -464,9 +464,17 @@ and a genuine triple-tie continuum `y=1/2`. These are the exact strata to
 propagate through relative square jet four. The minimal nonlinear triple
 cascade dies there with residual `-r=-1/6`, but square-only invariance is
 false: an exact all-orders local square lift exists. Its bracket has the
-nonzero unit normal term `E2=-8b^2r^2`; the live local target is to prove that
-allowed tangent corrections cannot cancel this component. Replay:
+nonzero unit normal term `E2=-8b^2r^2`; replay:
 `check_beta5_a12_jet_discriminator.py`.
+
+An independently audited local factorization now excludes every `T`-root off
+the quadratic defect `D`: the first two pre-scalar bracket rows force
+`delta in (u^(2M))` and `epsilon in (u^M)`, and evaluating the square factor at
+a Weierstrass root gives an `x^6`/`x^4` valuation contradiction. Thus
+`rad(T)|D`. Primitive leading data still permit all `T`-roots to be shared
+with `D` (including the `(1,19),(7,13),(13,7),(19,1)` multiplicity types), so
+the shared-root lemma is the first unresolved implication. Replay:
+`check_beta5_a12_off_defect_closure.py`.
 
 At `a=18,rho=6`, the first non-scalar bracket row closes the narrow resonance.
 With the same saturated family `G=DT^3,r=D,q=gamma DT,n=(gamma^2/6)DT^2`, the
@@ -709,9 +717,10 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 1. **beta5,d=4,g=20,s=14**: `a=3`, `a=6`, `a=9`, and `a=18` are closed by
    exact square/bracket arguments; `a=12` has an exact
-   aligned/five-strict/triple-continuum jet list and a killed minimal triple
-   cascade; `a=15` remains the deeper odd sixth-power core. Scalar equality
-   and the `a=16` constant-tail branch are also eliminated;
+   aligned/five-strict/triple-continuum jet list, a killed minimal triple
+   cascade, and an off-defect local closure `rad(T)|D`; shared roots remain.
+   `a=15` remains the deeper odd sixth-power core. Scalar equality and the
+   `a=16` constant-tail branch are also eliminated;
 2. **beta7,d=3,g=21,s>=15**: apply the universal endpoint trichotomy and
    variable-tail confinement before any further coefficient recursion;
 3. nonprimitive perfect-power endpoint branches at the cheapest tuple; the
@@ -722,8 +731,8 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 A. constrain the fresh `h5 mod U` carrier in the `a=15` universal scalar
    convolution by transporting factorization to the opposite endpoint or by
    controlling later normal support (leading support is non-discriminating);
-B. prove that tangent square corrections cannot cancel the `a=12` bracket
-   unit;
+B. close the shared `D,T` roots left by the `a=12` off-defect theorem, or
+   transport the saturated factorization to the opposite endpoint;
 C. apply the infinity Newton or spectral Kummer mechanism to the forced
    saturated factor lattice at both proper-power endpoints;
 D. close nonprimitive perfect-power endpoints; primitive `lambda!=0` has been
