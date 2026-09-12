@@ -45,18 +45,33 @@ Thus preservation of the complete affine normalization by D_P would force the
 cover to be trivial. This is a useful route to plane-field membership if that
 preservation can be proved from the actual retained equations.
 
-## Why it does not close the Magnus object
+## The harmless derivative normalization shift
 
 For the finite Magnus expression
 
     S=sum_r a_r P^(r/p),
 
-the derivation-kernel identity is instead
+the direct derivation-kernel identity is
 
-    D_Q(S)=0,
+    D_Q(S)=0.
 
-not 1. The existing Keller-kernel consumer, which starts from an element with
-D_Q(T)=1, cannot be applied directly. Moreover, if
+The existing Keller-kernel consumer is normalized at 1, but this is not a
+separate obstruction when the actual retained polynomial part is the Keller
+coordinate Q. Define
+
+    T_tilde=Q+S=2Q+S_-.
+
+Then
+
+    D_Q(T_tilde)=1,
+    T_tilde in Frac(C[x,y]) iff S in Frac(C[x,y]),
+
+and adding the polynomial Q does not remove or create an affine pole. Thus the
+consumer can be applied to T_tilde once the exact complete S and its plane
+field membership are established. The real missing premise is that exact
+identification and pole control, not the value 0 versus 1 of the derivation.
+
+Moreover, if
 
     g=gcd(p,{r:a_r != 0}),       d=p/g,
 
@@ -68,8 +83,8 @@ valuation of the original map at infinity.
 The remaining G1 obligation is therefore sharper:
 
     construct an actual original-plane valuation from a nontrivial
-    source/Kummer projector or pole of the complete retained object, or prove
-    a Keller-specific preservation theorem for the normalized auxiliary cover.
+source/Kummer projector or pole of the complete retained object, or prove a
+Keller-specific preservation theorem for the normalized auxiliary cover.
 
 Neither endpoint regularity nor auxiliary-cover ramification supplies that
 attachment. The three-puncture control and the singular zero-resultant controls
