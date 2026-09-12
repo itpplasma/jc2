@@ -1029,6 +1029,14 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     Replay: `check_nonprimitive_all_c_delayed_jet_cancellation.py`. This is
     still a zero-scalar formal endpoint control; the full bracket system must
     exclude a required nonzero scalar carrier.
+    A new original-plane composition control realizes the residual `p=d`
+    non-coprime mode with source invariance, aggregate marked jets, exact
+    marked-descent saturation and genuine plane polynomial descent. In the
+    smallest instance the retained fractional power also has zero negative
+    `H`-tail, but the plane pair is a polynomial composition with zero
+    Jacobian. Thus these local/global descent data still do not force the mode
+    to vanish; the nonzero scalar Jacobian and endpoint coupling remain live.
+    Replay: `check_nonprimitive_original_plane_composition_control.py`.
     A distinct quotient-Hankel producer is also falsified: for
     `rem_D(LJ+F)=mu*W`, solvability is exactly `gcd(D,L)|(mu*W-F)`; when
     `gcd(D,L)=1`, maximal-degree `W` is unrestricted. The exact nonprimitive

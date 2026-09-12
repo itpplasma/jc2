@@ -309,6 +309,12 @@ nodes:
     depends_on: [direct-two-ended-nonprimitive-intersection]
     result: source-root symmetry fixes x=z^beta and w=z^Delta*t, while every retained endpoint mode exactly saturates marked descent at both ends; an explicit endpoint family realizes the local conditions for arbitrary retained constants
     boundary: endpoint/source/marked conditions alone do not give global c-power composition or plane polynomial descent; delayed rows, nonlinear forcing, and endpoint-jet comparison remain open
+  - id: direct-nonprimitive-original-plane-composition-control
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/nonprimitive-original-plane-composition-control.md, research/general-pq-carry-20260911/check_nonprimitive_original_plane_composition_control.py]
+    depends_on: [direct-two-ended-nonprimitive-equivariant-saturation]
+    result: an explicit p=d non-coprime family realizes source invariance, aggregate marked jets, exact marked-descent saturation and original-plane polynomial descent; the smallest beta=2 instance also has zero negative H-tail, but P and Q are polynomials in one common R and have zero Jacobian
+    boundary: hostile composition control, not a Keller pair; nonzero scalar Jacobian, nonlinear collisions and genuine opposite-endpoint coupling remain open
   - id: direct-original-plane-nonprimitive-scalar-hostile-family
     status: PROVED-HERE-scoped
     files: [research/general-pq-carry-20260911/original-plane-nonprimitive-scalar-hostile-family.md, research/general-pq-carry-20260911/check_original_plane_nonprimitive_scalar_hostile_family.py]
