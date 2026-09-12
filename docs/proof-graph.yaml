@@ -227,6 +227,12 @@ nodes:
     depends_on: [direct-one-active-digit-producer-classification, direct-full-d-adic-state]
     result: for arbitrary p>=2 and beta>=2 with D=t^beta, every reduced one-active monomial C0=c(z)t^a with 0<=a<beta is rejected with an arbitrary finite Magnus expression: a>1 has an uncancellable effective R1 predecessor, while a=1 gives a carrier G(c(z)) whose exponents are all >= beta+1 and cannot equal eta*z by rational-map degree
     boundary: exact one-monomial, monomial-D family only; source-dependent moving D, several active digits, independent Laurent monomials, endpoint coupling and plane descent remain open
+  - id: direct-one-active-c0-constant-d-closure
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/one-active-c0-constant-d-closure.md, research/general-pq-carry-20260911/check_one_active_c0_constant_d_closure.py]
+    depends_on: [direct-one-active-c0-all-q-classification, direct-full-d-adic-state]
+    result: for arbitrary p>=2 and beta>=2 with D=t^beta+d, d in C, every reduced one-active monomial C0=c(z)t^a has a carrier polynomial in c with no degree-one term; arbitrary finite Magnus columns therefore cannot realize sigma=eta*z by rational-map degree
+    boundary: constant d and one monomial digit only; source-dependent d, intermediate t-coefficients in D, several active digits, independent Laurent monomials, endpoints and plane descent remain open
   - id: direct-determinant-one-dicritical-contact-filter
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md, research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py]

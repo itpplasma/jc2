@@ -1319,9 +1319,9 @@ the single Magnus index `phi(m)-j`, where `phi(m)=3m+ceil(m/beta)`. The
 at source degree `beta-2` selects the same coefficient. If its generalized
 binomial factor is polynomial-zero, the carrier is absent instead. Thus the
 full pre-scalar system rejects this family for arbitrary Magnus constants,
-without saturation. The residual producer frontier is now nonzero constant
-deformation of `D`, source-dependent moving `D`, or independent Laurent source
-monomials. Replay: `check_laurent_hatted_c0_monomial_source_closure.py`;
+without saturation. The residual producer frontier is now source-dependent
+moving `D` or independent Laurent source monomials. Replay:
+`check_laurent_hatted_c0_monomial_source_closure.py`;
 details: `laurent-hatted-c0-monomial-source-closure.md`.
 
 An independent universal classification now closes the full one-active reduced
@@ -1335,6 +1335,15 @@ columns and polynomial/no-carrier strata are retained. Moving `D`, several
 active digits and independent Laurent monomials remain separate. Replay:
 `check_one_active_c0_all_q_classification.py`; details:
 `one-active-c0-all-q-classification.md`.
+
+The constant deformation is closed for the same one-active monomial family.
+For `D=t^beta+d` with `d in C`, Euclidean reduction gives an exact carrier
+polynomial `G(c(z))` after writing `t^(a*m)=t^r(D-d)^n`. The only possible
+degree-one term has `m=1,a=1,q=0`, but its coefficient is `binom(0,1)=0`.
+Every nonzero carrier polynomial therefore has degree at least two, and
+rational-map degree again rules out `G(c(z))=eta*z`, even with arbitrary
+finite column cancellation. Replay: `check_one_active_c0_constant_d_closure.py`;
+details: `one-active-c0-constant-d-closure.md`.
 
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
