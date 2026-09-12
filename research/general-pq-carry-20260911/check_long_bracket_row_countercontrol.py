@@ -33,7 +33,55 @@ def bracket(S):
     )
 
 
+def general_bracket(H, V, S, delta, rho):
+    U = H * V
+    Q = H * V**2 - x**2 * S
+    R = H * S
+    return sp.expand(
+        (x * sp.diff(U, x) - (2 * delta - rho) * U) * sp.diff(Q, z)
+        - sp.diff(U, z) * (x * sp.diff(Q, x) - (3 * delta - 2 * rho) * Q)
+        - 2
+        * (
+            (x * sp.diff(H, x) - delta * H) * sp.diff(R, z)
+            - sp.diff(H, z) * (x * sp.diff(R, x) - (4 * delta - 3 * rho) * R)
+        )
+    )
+
+
 def main() -> None:
+    # Independent fresh-jet replay for the common-factor leading data.  The
+    # h coefficient cancels, while the v/s terms have the displayed exact
+    # diagonal operators for several unrelated parameter choices.
+    h = sp.Function("h")(z)
+    v = sp.Function("v")(z)
+    s = sp.Function("s")(z)
+    for delta, rho, k in ((3, 2, 3), (3, 2, 4), (5, 2, 7), (4, 3, 6)):
+        Hk = z + h * x**k
+        Vk = gamma**2 * z / 6 + v * x**k
+        Sk = z**3 + s * x**k
+        row = reduce_gamma(
+            sp.Poly(general_bracket(Hk, Vk, Sk, delta, rho), x)
+            .coeff_monomial(x**k)
+        )
+        expected = (
+            -gamma * z**3 * (delta * z * sp.diff(v, z)
+                              + (k + 3 * rho - delta) * v)
+            + 2 * z * (delta * z * sp.diff(s, z)
+                        + (k + 3 * rho - 3 * delta) * s)
+        )
+        assert reduce_gamma(row - expected) == 0
+        assert sp.diff(row, h) == 0
+
+    # The k=3 constant S mode is an exact null direction in the full chart,
+    # not merely a zero of one truncated coefficient.
+    arbitrary_s = sp.Function("arbitrary_s")(x, z)
+    H0 = z + gamma * x / 6
+    V0 = gamma**2 * z / 6 + x
+    assert reduce_gamma(
+        general_bracket(H0, V0, arbitrary_s + sp.Symbol("c") * x**3, 3, 2)
+        - general_bracket(H0, V0, arbitrary_s, 3, 2)
+    ) == 0
+
     S = sp.expand(
         z**3
         + gamma * z**2 * x / 2
@@ -90,6 +138,8 @@ def main() -> None:
     print("long bracket-row countercontrol: exact replay passed")
     print(f"vanishing bracket rows: x^0 through x^{DEPTH}")
     print("coefficient degree bound: 3")
+    print("fresh-jet operator: exact common-factor replay passed")
+    print("exact resonance: (delta,rho,k)=(3,2,3), constant S mode")
 
 
 if __name__ == "__main__":

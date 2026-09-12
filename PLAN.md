@@ -1075,6 +1075,12 @@ nonconstant-bracket obstruction; the missing producer is the global
 source-equivariant carrier-curve/endpoint/descent theorem, including its
 digit-discriminant components.
 
+The long-row control now has an exact fresh-jet refinement: on the common-factor
+square chart the frozen-`(H,V)` operator is invertible for `k>=4`, but an exact
+constant-`S` resonance occurs at `(delta,rho,k)=(3,2,3)`. Thus bracket-depth
+recursion has a named kernel that must be removed by source/two-ended descent;
+finite row cancellation remains nonterminal.
+
 1. **arbitrary-p,q digit producer:** prove tail-to-digit-defect
    divisibility/degree loss using the endpoint/source/descent coupling, not the
    canonical pre-scalar equations alone, without specializing to the externally

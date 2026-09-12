@@ -165,8 +165,8 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/long-bracket-row-countercontrol.md, research/general-pq-carry-20260911/check_long_bracket_row_countercontrol.py]
     depends_on: [direct-deep-common-factor-bracket-countercontrol, direct-universal-balance-sigma-transport]
-    result: a common-factor formal square lift has recursively chosen polynomial jets with every bracket row x^0 through x^60 zero; the fresh-jet operator is nonresonant for k>=4 in the checked recurrence
-    boundary: finite-depth formal control only; source compatibility, opposite endpoint, scalar/post-scalar rows and original-plane descent remain open
+    result: a common-factor formal square lift has recursively chosen polynomial jets with every bracket row x^0 through x^60 zero; the exact fresh-jet operator has a frozen-(H,V) nonresonance for k>=4 but an exact constant-S resonance at (delta,rho,k)=(3,2,3)
+    boundary: finite-depth formal control plus a family-level kernel calculation; source compatibility, opposite endpoint, scalar/post-scalar rows and original-plane descent remain open
   - id: direct-beta2-shifted-pre-scalar-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/beta2-shifted-pre-scalar-countercontrol.md, research/general-pq-carry-20260911/check_beta2_shifted_pre_scalar_countercontrol.py]

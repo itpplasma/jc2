@@ -61,7 +61,44 @@ the forced polynomial `s_k` through `k=60`; every forcing term is divisible by
 The coefficient degrees remain at most three in the replay, so this is a
 small exact rational recurrence rather than a numerical or modular search.
 
-## 3. Boundary and missing hypotheses
+## 3. Fresh-jet operator and exact resonance
+
+The finite-depth recurrence has a useful family-level refinement. Write
+
+    H_k=h, V_k=v, S_k=s
+
+for the fresh coefficient at order `x^k`, and put
+
+    U=HV, Q=HV^2-x^2S, R=HS.
+
+Linearizing the full bracket at the common-factor leading data
+
+    H_0=z, V_0=gamma^2*z/6, S_0=z^3
+
+gives, for arbitrary `delta,rho`,
+
+    L_k(h,v,s)
+      =-gamma*z^3*(delta*z*v'+(k+3rho-delta)*v)
+       +2*z*(delta*z*s'+(k+3rho-3delta)*s).             (5)
+
+The fresh `h` coefficient cancels identically. For the long-row values
+`(delta,rho)=(3,2)`, the two monomial eigenvalues are
+
+    L_k(z^d)_V=-gamma*(3d+k+3)z^(d+3),
+    L_k(z^d)_S=2*(3d+k-3)z^(d+1).                       (6)
+
+Thus the frozen-`(H,V)` `S` operator is invertible from `C[z]` to `zC[z]`
+for every `k>=4`, but it has the exact constant-mode resonance `(k,d)=(3,0)`.
+Indeed, in the full square-lift chart,
+
+    B(H,V,S+c*x^3)=B(H,V,S)                              (7)
+
+identically for arbitrary `S` and `c`, after using `gamma^3=36`. This is an
+exact kernel, not a finite-depth accident. More generally, monomial kernels
+of the frozen `S` operator occur when `k=3delta-3rho-delta*d`; they must be
+handled together with source and two-ended descent data.
+
+## 4. Boundary and missing hypotheses
 
 This is not an all-order formal Keller proof, a source-compatible plane pair,
 or a terminal counterexample. It omits the independent source-root action,
