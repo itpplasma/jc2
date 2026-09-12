@@ -167,6 +167,12 @@ nodes:
     depends_on: [direct-one-active-digit-producer-classification, direct-full-d-adic-state]
     result: exact p=4,q=7,beta=2 and p=3,q=5,beta=2 coefficient-algebra states with all digits active have coincident raw deficit blocks and nonzero carriers after the pre-scalar rows vanish; the p=4 cutoff K=(3,5,6,7) and the p=3 replay are stable under extension, with the p=3 polynomial squarefree; the full scalar source-compatible p=3 family C0=kappa_0*w,C1=kappa_1*w is eliminated for nonzero (kappa_0,kappa_1) by complementary exact minors 20*kappa_1^10/531441 and 20*kappa_0^6/729 in the R1,R2 rows; the full degree-one source-compatible p=3 family C0=zt(u+v*x),C1=zt(r+s*x) is eliminated by exact carried coefficient identities outside its all-zero stratum; the displayed source-compatible p=4 collision is eliminated by the stable exact minor -2835/34359738368 across R1,R2,R3
     boundary: local multiple-digit collision control plus bounded p=3 and p=4 source-compatible stratum closures only; all-zero digit strata, arbitrary source-compatible digit states, moving D, endpoint conditions and original-plane descent remain open
+  - id: direct-moving-D-p345-source-strata
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/moving-D-p345-source-strata.md, research/general-pq-carry-20260911/check_moving_D_p345_source_strata.py]
+    depends_on: [direct-arbitrary-pq-tail-digit-defect-countercontrol, direct-multiple-digit-collision-countercontrol]
+    result: for q=2p-1 and beta=2, corrected exact carries at p=3,4,5 have full sampled pre-scalar rank in quadratic, linear, and constant source-digit strata, while the zero stratum retains exactly p-1 negative modes; the p=3 top-layer identity is independent of the moving quadratic D coefficients
+    boundary: one rational sample per finite degree stratum is rank-open evidence only; arbitrary source jets, general p,q, endpoint coupling, nonzero scalar carrier and original-plane descent remain open
   - id: direct-long-bracket-row-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/long-bracket-row-countercontrol.md, research/general-pq-carry-20260911/check_long_bracket_row_countercontrol.py]
@@ -481,6 +487,12 @@ nodes:
     result: on every moving spectral component Hhat=0, a balance gives U^2=x^rho V and hence v(V)==rho*v(x) mod 2 at every normalized valuation
     consequences: even rho makes V a spectral square; odd rho makes xV a spectral square; finite, zero-end and infinity valuations are constrained while zero-resultant components are retained; conductor headroom epsilon*v(x)+v(V)>=2c forces the corresponding Kummer root into the singular coordinate ring
     boundary: no uniform conductor upper bound or same-map spectral-ring identification is proved; multi-branch gluing and zero-resultant components remain genuine obstructions to ambient polynomial descent
+  - id: direct-singular-spectral-conductor-gluing-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/singular-spectral-conductor-gluing-countercontrol.md, research/general-pq-carry-20260911/check_singular_spectral_conductor_gluing.py]
+    depends_on: [direct-balanced-spectral-kummer-class]
+    result: on the nodal family v^2=x(x-a^2)^2 and its cuspidal limit, the Kummer root W=s has endpoint-supported divisor and W^2=x but fails the normalization-to-singular-ring conductor gluing condition
+    boundary: exact singular auxiliary control only; endpoint valuation parity does not imply plane/spectral-ring membership, and no smooth Picard rigidity or terminal JC2 conclusion is used
   - id: direct-beta5-a3-next-jet
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a3-next-jet.md, research/general-pq-carry-20260911/check_beta5_a3_next_jet.py]

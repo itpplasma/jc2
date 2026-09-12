@@ -122,6 +122,14 @@ original-plane descent remain open. Replays:
 `check_multiple_digit_collision_countercontrol.py` and
 `check_p3_source_linear_digit_rank.py`.
 
+An independently corrected moving-`D` probe samples the `q=2p-1,beta=2`
+source chart for `p=3,4,5`, with quadratic, linear, constant, and zero
+digit-degree strata. The exact carry uses the correct weight `p-h`; all three
+nonzero sampled strata have full rank on the pre-scalar rows, while the zero
+stratum retains exactly the negative-mode columns. This is rank-open finite
+evidence only, not universal closure. Replay:
+`check_moving_D_p345_source_strata.py`.
+
 The transport boundary is now deeper than any fixed finite row budget. With
 `H=z+gamma*x/6`, `V=gamma^2*z/6+x`, `U=H*V`, `R=H*S` and
 `Q=H*V^2-x^2*S`, an exact polynomial recurrence constructs `S` with every
@@ -997,6 +1005,15 @@ explicit: if `W=U/x^floor(rho/2)` is regular away from the conductor and
 lies in the singular spectral coordinate ring. The missing input is a uniform
 conductor bound and branch-gluing control; cusp, node and zero-resultant
 components show why valuation parity alone is insufficient.
+
+The singular gluing obstruction is now exact. On
+`v^2=x(x-a^2)^2`, normalization `x=s^2`, `v=s(s^2-a^2)`, the root `W=s`
+has divisor `[0]-[infinity]`, supported only at the endpoint fibers, but fails
+the node conductor condition because its values at `s=+a` and `s=-a` differ.
+The cusp limit `v^2=x^3` retains the same failure. Thus any spectral descent
+theorem must control conductor gluing characters in addition to endpoint
+valuations; replay:
+`check_singular_spectral_conductor_gluing.py`.
 
 The only normal-order interval where this conclusion need not hold is
 
