@@ -81,7 +81,37 @@ normal defect is too deep for their opposite-end slope. It also replaces the
 previously informal phrase “the support polytope may be empty” by one exact
 top-index test.
 
-## 4. Scope
+## 4. Interaction with the endpoint trichotomy
+
+The support criterion is deliberately not presented as a closure of the
+saturated balance core. For an ordinary sub-scalar balance,
+
+    a=3rho<5delta,
+
+so
+
+    rho<5delta/3.                                      (6)
+
+Since `theta<alpha/beta`,
+
+    floor(2g*theta)<2d*alpha.
+
+Therefore
+
+    rho+floor(2g*theta)
+      < 5d(beta-alpha)/3+2d*alpha
+      = d(5beta+alpha)/3
+      < 2d*beta=2g,                                     (7)
+
+where the last inequality is exactly `alpha<beta`. Thus no ordinary balance
+can satisfy the support-emptying hypothesis (3). The same calculation applies
+to the delayed equality `3rho=5delta`, which also has `rho<2delta`.
+
+The criterion therefore removes only sufficiently deep normal defects outside
+these balance orders. The two-ended transport or a non-scalar higher-jet
+producer is still required at the saturated balance core.
+
+## 5. Scope
 
 The criterion does not prove (3) for the remaining branches. It does not apply
 to the pure-monomial infinity root, where the denominator bound on `theta` is

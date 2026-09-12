@@ -58,6 +58,14 @@ def main() -> None:
                             tested += 1
     assert tested > 0
     assert criterion_cases > 0
+    # The endpoint balance window is strictly below the support-emptying
+    # threshold for every primitive alpha<beta pair.
+    for beta in range(2, 12):
+        for alpha in range(1, beta):
+            for d in range(1, 9):
+                g = beta * d
+                delta = d * (beta - alpha)
+                assert Fraction(5 * delta, 3) + 2 * d * alpha < 2 * g
     print(
         f"checked {tested} exact (alpha,beta,d,theta,rho0) cases; "
         f"criterion activated in {criterion_cases} cases"

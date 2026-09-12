@@ -129,6 +129,11 @@ problem is therefore the strict reverse inequality together with the separate
 pure-monomial infinity stratum. Replay:
 `check_two_ended_support_total_criterion.py`.
 
+The endpoint trichotomy also shows this criterion cannot delete an ordinary
+sub-scalar balance: `rho<5delta/3<2delta`, while `theta<alpha/beta` puts the
+support-emptying threshold above `2delta`. The saturated balance core therefore
+still needs two-ended transport or a non-scalar producer.
+
 The raw producer boundary is also explicit. An exact p=2,q=3,beta=2 block
 model has `R_1=0`, `R_2=sigma*t+rho` with `sigma!=0`, and nonzero square digit
 `C_0`; its source-compatible repair misses the required scalar monomial and
