@@ -107,6 +107,17 @@ u_syzygy = add(scale(mul(S, d), Gamma(0, 0, Fraction(1, 12))), mul(T, t))
 v_syzygy = scale(mul(S, t), Gamma(0, 0, Fraction(1, 3)))
 assert add(scale(mul(n, u_syzygy), scalar(2)), scale(mul(q, a_syzygy), -1), scale(mul(G, v_syzygy), -1)) == {}
 
+# The next-square forcing term has the exact syzygy reduction
+# r-u^2+a*v = D*S^3-(gamma/4)S^2*A^2+(gamma^2/6)T*S*A*L-T^2*L^2.
+rhs_direct = add(mul(D, power(S, 3)), scale(mul(u_syzygy, u_syzygy), -1), mul(a_syzygy, v_syzygy))
+rhs_reduced = add(
+    mul(D, power(S, 3)),
+    scale(mul(power(S, 2), power(d, 2)), Gamma(0, Fraction(-1, 4), 0)),
+    scale(mul(mul(T, S), mul(d, t)), Gamma(0, 0, Fraction(1, 6))),
+    scale(mul(power(T, 2), power(t, 2)), -1),
+)
+assert rhs_direct == rhs_reduced
+
 # Exact square-compatible correction used below: 3/gamma=gamma^2/12.
 a_example = power(T, 2)
 u_example = scale(mul(T, S), Gamma(0, 0, Fraction(1, 12)))

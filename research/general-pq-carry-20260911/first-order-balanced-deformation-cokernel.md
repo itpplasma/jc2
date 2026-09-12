@@ -173,7 +173,34 @@ at order `x^(2h)` for every nonconstant `T` in this coprime saturated stratum.
 This is still only a local higher-row obstruction; it does not control other
 first-order classes or simultaneous corrections.
 
-## 6. Scope
+## 6. General next-square congruence
+
+For an arbitrary first-order square-row solution in the syzygy coordinates
+(6), let `H_2,N_2,Q_2` denote the order-`x^(2h)` coefficients of `H,N,Q`.
+The coefficient of `x^(2h)` in the square equation is
+
+    2n N_2-H_2q-G Q_2=r-u^2+a v.                         (14)
+
+Substitution of (1) and (6) gives
+
+    r-u^2+a v
+      =D S^3-(gamma/4)S^2 A^2
+        +(gamma^2/6)T S A L-T^2L^2.                     (15)
+
+Every term on the left side of (14) is divisible by `D T`. Therefore every
+polynomial lift with this first-order data must satisfy the exact necessary
+congruence
+
+    **D T divides
+      D S^3-(gamma/4)S^2 A^2
+        +(gamma^2/6)T S A L-T^2L^2.**                   (16)
+
+In particular, reduction modulo `T` gives
+`T | D S^3-(gamma/4)S^2A^2`; reduction modulo `D` gives the complementary
+condition from the remaining three terms. These conditions retain common
+factors and zero strata; they are necessary only, not a higher-row closure.
+
+## 7. Scope
 
 This is a first-order obstruction and consumer. It does not construct a full
 Laurent branch, solve resonant higher rows, handle simultaneous higher
