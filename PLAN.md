@@ -996,6 +996,23 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     `[x^8]=(3/128)K^(-2)` before scalar `x^10`; arbitrary added columns/tails
     remain live. Thus unqualified triangular isolation is refuted. Replay:
     `check_nonprimitive_hatted_delay_collision.py`.
+    A distinct quotient-Hankel producer is also falsified: for
+    `rem_D(LJ+F)=mu*W`, solvability is exactly `gcd(D,L)|(mu*W-F)`; when
+    `gcd(D,L)=1`, maximal-degree `W` is unrestricted. The exact nonprimitive
+    control `D=(t+1)^3`, `L=t^2+t-2` attains the sharp Euclidean Hankel drop
+    and realizes `rem_D(LJ)=t^2`. Thus another quotient identity cannot supply
+     the needed degree loss; the missing input is source-character or explicit
+     original-plane/descent restriction on the residue space. Replay:
+     `check_quotient_hankel_remainder_control.py`.
+    The endpoint route has a separate exact discriminator: the carry-corrected
+    map `G -> (G^a,G^b)` has injective lower-root differential, but the first
+    tail kernel `Phi=aV-bG^(b-a)U=0` is strictly larger than its tangent image.
+    At `beta=2,d=2,a=2,b=3`, `H=w^2`, `g=-4w+3`,
+    `U=(w-1)^3`, `V=(3/2)G*U` satisfies source/marked descent and polynomial
+    top-column fractional variation while its normal digit defects are
+    `(w-3,3w-1)`. Thus endpoint first-tail vanishing does not imply tangency;
+    opposite-end coupling is still the required producer. Replay:
+    `check_endpoint_transverse_normal_discriminator.py`.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect
