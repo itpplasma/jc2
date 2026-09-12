@@ -205,9 +205,19 @@ this is the `J^3/J/no-divisibility` table already seen at beta5 `e=2`.
 Under the canonical fourth-root normal degree bound, the `m=1` case further
 kills that first local normal coefficient; the `m=3` case leaves a factor-one
 normal jet and the `m=5` case is unrestricted at this order.
-The zero and infinity deformation coefficients are different local jets, so
-this does not yield a product divisibility or global power descent. Replay:
+Equivalently, retaining the complete active positive polynomial gives the
+one-end UFD relation
+
+    J^((e/c_*)*(2c_*-1)) | C P'(J^(e/c_*)).
+
+After factoring `P'` at its lowest active mode, its residual factor is coprime
+to `J`, so this is exactly the displayed `m`-valuation, with no saturation of
+zero coefficient strata. It remains a first-order local statement: the next
+unsupported bridge is still a comparison/transport theorem for the zero and
+infinity local jets, and later rows may contain canonical-tail poles. Replay:
 `check_nonprimitive_first_retained_mode_valuation.py`.
+The zero and infinity deformation coefficients are different local jets, so
+this does not yield a product divisibility or global power descent.
 
 For the cheapest nonprimitive beta5 `e=2` endpoint, retained now only as a
 regression/stress-test model, the first retained-column variation couples

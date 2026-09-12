@@ -188,8 +188,8 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_nonprimitive_first_retained_mode_valuation.py]
     depends_on: [direct-two-ended-nonprimitive-intersection, direct-full-d-adic-state]
-    result: lowest retained positive column gives J^((e/c)*max(0,2c-m)) divisibility of the first local deformation; m=1 kills the normalized first normal jet under the canonical degree bound
-    boundary: zero and infinity deformation coefficients are different local jets; no global product-divisibility or c-th-power descent follows
+    result: the full first-order retained-polynomial relation is J^(e*(2c-1)/c) | C P'(J^(e/c)); factoring P' at its lowest active mode gives J^((e/c)*max(0,2c-m)) | C, and m=1 kills the normalized first normal jet under the canonical degree bound
+    boundary: the relation is one-end and conditional on no canonical-tail pole cancellation; zero and infinity deformation coefficients are different local jets, so no global product-divisibility or c-th-power descent follows
   - id: direct-nonprimitive-order-resonances
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/nonprimitive-endpoint-order-resonances.md

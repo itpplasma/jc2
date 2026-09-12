@@ -89,16 +89,40 @@ requires
 This is an exact local UFD/DVR statement. It uses no squarefreeness or
 genericity.
 
+There is an equivalent form that retains the whole active positive polynomial,
+not only its lowest mode. Put `a_(3c)=1` and
+
+    S_c={3c} union {ell in I_c : a_ell != 0}.
+
+For `m=min S_c`, factor the derivative exactly as
+
+    P'(K)=J^(e'(m-1)) U_m(J),
+
+where
+
+    U_m(J)=m*a_m+sum_(ell in S_c, ell>m) ell*a_ell J^(e'(ell-m)).
+
+Thus `U_m(J)` is congruent to the nonzero constant `m*a_m` modulo `J`, so
+`gcd(J,U_m)=1` in the coefficient UFD. The full first-order condition is
+therefore
+
+    **J^(e'(2c-1)) divides C P'(J^(e'))**                 (7)
+
+if and only if (6) holds. Equation (7) is the retained-polynomial derivative
+relation: it keeps every nonzero column and every zero stratum, while its UFD
+factorization recovers the lowest-mode valuation. It is still conditional on
+the stated absence of a canonical-tail pole cancelling this row.
+
 If `C` is the reduced normal coefficient after the canonical `2c`-th-root
 tangent normalization, the usual approximate-root bound is
 
-    deg_t C < (2c-1) deg_t K.                            (7)
+    deg_t C < (2c-1) deg_t K.                            (8)
 
 Consequently the `m=1` stratum is stronger than (6): it has
 `K^(2c-1)|C`, hence `C=0`. This kills the first normalized normal jet at that
 endpoint, but only at that jet and endpoint.
 
-## 3. The c=2 table
+## 4. The c=2 table
 
 For `c=2`, the retained indices are `ell=1,3,5`, so the first nonzero
 retained mode gives:
@@ -112,7 +136,7 @@ At the beta5 `e=2` endpoint, `e'=1`; this recovers the already recorded
 `J^3/J/no-divisibility` trichotomy for `a2,a6,a10`, with the correspondence
 `ell=1,3,5`.
 
-## 4. Why this is not yet two-ended descent
+## 5. Why this is not yet two-ended descent
 
 Apply (6) at the zero and infinity endpoints. The global Magnus coefficients
 `a_ell` and hence the index `m` are shared, but the deformation terms are
@@ -138,7 +162,7 @@ theorem comparing these two local jets (or a separate degree bound that kills
 each one). Later rows may also receive canonical-tail poles, so (6) must not
 be iterated without rechecking its no-cancellation hypothesis.
 
-## 5. Scope
+## 6. Scope
 
 The theorem retains every zero coefficient stratum. It neither forces a
 global `c`-th power nor closes the `c_*>1` branch. It supplies the exact local

@@ -1,6 +1,8 @@
-"""Exact arithmetic replay of the first retained-mode valuation formula."""
+"""Exact and symbolic replay of the first retained-mode valuation formula."""
 
 from math import gcd
+
+import sympy as sp
 
 
 def eligible(c):
@@ -25,5 +27,41 @@ assert eligible(2) == [1, 3, 5]
 assert [forced_exponent(2, 2, m) for m in [1, 3, 5, 6]] == [3, 1, 0, 0]
 assert [forced_exponent(2, 4, m) for m in [1, 3, 5, 6]] == [6, 2, 0, 0]
 
-print("nonprimitive first-retained-mode valuation: exact replay passed")
 
+# Replay the stronger full retained-polynomial relation. Give one retained
+# mode a nonzero coefficient and leave every other retained mode at zero; the
+# top coefficient is always present. The quotient after the exact J-order has
+# a nonzero constant term, hence is coprime to J.
+j, y = sp.symbols("j y")
+for c in range(2, 9):
+    for e_prime in range(1, 4):
+        for m in eligible(c) + [3 * c]:
+            active_coefficient = sp.Integer(1 if m == 3 * c else 7)
+            P = y ** (3 * c)
+            if m != 3 * c:
+                P += active_coefficient * y ** m
+            substituted_derivative = sp.expand(
+                sp.diff(P, y).subs(y, j ** e_prime)
+            )
+            valuation = e_prime * (m - 1)
+            derivative_unit = sp.cancel(substituted_derivative / j ** valuation)
+            assert derivative_unit.subs(j, 0) == m * active_coefficient
+            assert sp.Poly(derivative_unit, j).gcd(sp.Poly(j, j)).degree() == 0
+
+            denominator_exponent = e_prime * (2 * c - 1)
+            forced = max(0, denominator_exponent - valuation)
+            good_variation = sp.cancel(
+                j ** forced
+                * substituted_derivative
+                / (2 * c * j ** denominator_exponent)
+            )
+            assert sp.Poly(sp.denom(good_variation), j).degree() == 0
+            if forced:
+                bad_variation = sp.cancel(
+                    j ** (forced - 1)
+                    * substituted_derivative
+                    / (2 * c * j ** denominator_exponent)
+                )
+                assert sp.Poly(sp.denom(bad_variation), j).degree() > 0
+
+print("nonprimitive first-retained-mode valuation: exact replay passed")
