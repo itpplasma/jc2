@@ -145,13 +145,13 @@ identities alone cannot force composition. Replay:
 
 For `p=2d,q=3d`:
 
-The `d=1` sector, hence `(p,q)=(2,3)`, is already closed in this aligned
-chart by the QUOTED/CHECKED arithmetic intake: its source invariants are
-`A_inv=2` and `C_inv=3`, so Moskowicz Theorem 2.7 applies. This is external
-prior art, not a new internal producer and not a terminal unrestricted-JC2
-result. The live internal square-core work therefore concerns `d>=2` (and
-the arbitrary-`p,q` producer), while retaining the `d=1` case as a regression
-check.
+The `d=1,2` sectors, hence `(p,q)=(2,3)` and `(4,6)`, are already closed in
+this aligned chart by the QUOTED/CHECKED arithmetic intake: their source
+invariants are respectively `(A_inv,C_inv)=(2,3)` and `(4,6)`, so Moskowicz
+Theorem 2.7 applies. This is external prior art, not a new internal producer
+and not a terminal unrestricted-JC2 result. The live internal square-core
+work therefore concerns `d>=3` (and the arbitrary-`p,q` producer), while
+retaining `d=1,2` as regression checks.
 
 1. primitive `lambda!=0`: CLOSED AS A SEPARATE BRANCH by the constant target
    translation `A'=A+2lambda/3`, which sends `lambda` to zero while retaining
