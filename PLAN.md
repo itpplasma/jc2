@@ -1104,7 +1104,8 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     `check_keller_forces_constant_magnus_tail.py` and
     `check_signed_strip_keller_chart_bridge.py`. Centered source descent
     further forces the boundary face parameter `lambda_0` to vanish at the
-    marked root, but leaves unmarked `lambda_xi` and later normal defects open.
+    marked root; when `G` has a nonzero root, the face equations glue every
+    `lambda_xi` to one scalar `rho*xi^(d-1)`. Later normal defects remain open.
     A signed-strip hostile family retains endpoint powers, chart divisibility
     and the raw scalar row but has a nonzero post-scalar residue when its
     parameter `lambda` is nonzero, so a finite constant ladder is not by itself
