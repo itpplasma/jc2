@@ -39,8 +39,21 @@ def main():
     assert cancel(T_even.subs(Y, -Y) - T_even) == 0
     assert cancel(Y.subs(Y, -Y) - Y) == -2 * Y
 
+    # Independent source-root action: x=z^2, w=z*t, (z,t)->(-z,-t).
+    z, t, w = symbols("z t w")
+    source_T = w + Y**6
+    source_chart = source_T.subs(w, z * t)
+    source_transformed = source_chart.subs({z: -z, t: -t})
+    assert cancel(source_transformed - source_chart) == 0
+    deck_values = [cancel(source_T.subs(Y, I**k * Y)) for k in range(N)]
+    pi_0 = cancel(sum(deck_values) / N)
+    pi_2 = cancel(sum((-1) ** k * deck_values[k] for k in range(N)) / N)
+    assert pi_0 == w
+    assert pi_2 == Y**6
+
     print("full Kummer stabilizer descent: exact orbit replay passed")
     print("N=4 cases: stabilizer/orbit sizes (2,2), (1,4), (1,4)")
+    print("source-invariant hostile example: Pi_0=w, Pi_2=Y^6")
     print("finite Laurent support and exact rational-tail actions both checked")
 
 

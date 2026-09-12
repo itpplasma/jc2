@@ -46,7 +46,7 @@ with source action `z -> zeta*z`, `t -> zeta^4*t`, `zeta^5=1`. Every displayed
 polynomial is invariant because `x` and `w` are invariant. The opposite
 infinity leading forms are pure monomials.
 
-At marked order, set `Rhat=x^(6M)r`. Then
+At marked order, the normalization is `Rhat=x^(3rho)r=x^(6m)r`. Then
 
     x^(-16M)Rhat(x,xy)=x^(-16M+6m)r(xy).
 

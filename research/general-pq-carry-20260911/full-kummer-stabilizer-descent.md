@@ -50,7 +50,33 @@ For the actual route, the needed premise is therefore exactly
 This is stronger and more faithful than assuming a finite polynomial `P_c(Y)`
 is automatically the same object as `B+S_-`.
 
-## 3. Boundary
+## 3. Source-equivariant character condition
+
+Let `tau` be a source-root action commuting with the Kummer deck action. The
+weakest exact condition for field membership is the vanishing of every
+nontrivial Fourier projection
+
+    Pi_j(T)=(1/N) sum_(k=0)^(N-1) zeta^(-j*k) sigma^k(T)=0,
+    1<=j<N.                                           (3)
+
+A uniform sufficient formulation is the vanishing of the corresponding
+simultaneous source/Kummer eigenspaces after imposing the exact pole budgets at
+both endpoints and at every affine discriminant/vertical divisor. One selected
+endpoint branch or one source character does not suffice.
+
+The condition is genuinely stronger than source invariance alone. In the
+source chart `x=z^2`, `w=z*t`, the action `(z,t)->(-z,-t)` fixes
+
+    T=w+Y^6,
+
+while the separate Kummer deck action `Y->iY` gives
+
+    Pi_0(T)=w,  Pi_2(T)=Y^6 != 0.
+
+The auxiliary and source covers still remain distinct from the Keller-sheet
+normalization.
+
+## 4. Boundary
 
 The theorem does not prove the exact identity between the formal Magnus tail
 and a rational Kummer element, its plane-field membership, or its stabilizer.

@@ -86,6 +86,8 @@ def main():
             assert source_invariant(value)
 
         min_r_degree = min(term[0][0] for term in sp.Poly(r, w).terms())
+        # The marked remainder scaling is x^(3*rho)=x^(6*m), not x^(6*M).
+        assert 3 * rho == 6 * m
         assert -16 * M + 6 * m + min_r_degree == 4
         assert 5 * delta - 3 * rho > m
 
