@@ -530,14 +530,15 @@ even beyond the excluded `(72,108)` pair. The missing repair is higher-row
 `check_higher_band_rees_descent_countercontrol.py`.
 
 A sharper exact discriminator now defeats even an all-row extension of that
-shortcut at the auxiliary square-lift level. For `delta=3,rho=2`, take
-`H=w^3`, `V=gamma^2*w/6`, and `S=w^3+c*x^3`. The square identity, source chart
-`x=z^2,w=z*t`, and scalar-order marked Rees transform all remain polynomial;
-the normalized bracket is exactly
-`(2/3)w^3(gamma^2*x^2+9w^2)(w*S_w+x*S_x-3S)`, hence vanishes identically.
-The delayed `c*x^3` coefficient is a genuine all-order fresh-jet kernel. This
-is not a Keller branch, but it proves that source covariance, marked Rees
-polynomiality and all rows of this bracket do not provide transversality.
+shortcut at the auxiliary square-lift level. For every `m>=1`, with
+`delta=3,rho=2`, take `H=w^(3m)`, `V=gamma^2*w^m/6`, and
+`S=w^(3m)+c*x^3`. The square identity, source chart `x=z^2,w=z*t`, and
+scalar-order marked Rees transform all remain polynomial; the normalized bracket
+is exactly `(2/3)w^(4m-1)(gamma^2*x^2+9w^(2m))`
+`(w*S_w+m*x*S_x-3m*S)`, hence vanishes identically. The delayed `c*x^3`
+coefficient is a genuine all-order fresh-jet kernel. This is not a Keller
+branch, but it proves that source covariance, marked Rees polynomiality and all
+rows of this bracket do not provide transversality.
 Replay: `check_delayed_fresh_jet_rees_countercontrol.py`.
 
 ## NEW: universal endpoint-order trichotomy

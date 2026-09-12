@@ -13,12 +13,12 @@ family, not a Keller map or a counterexample to JC2.
 
 ## 1. Exact family
 
-Take
+For every integer `m>=1`, take
 
     delta=3, rho=2, gamma^3=36,
-    H=w^3,
-    V=gamma^2*w/6,
-    S=w^3+c*x^3,
+    H=w^(3m),
+    V=gamma^2*w^m/6,
+    S=w^(3m)+c*x^3,
 
 and define
 
@@ -32,10 +32,10 @@ Then
 
 identically. At `c=0`, the leading saturated data are
 
-    G=H=w^3,
-    n=U=gamma^2*w^4/6,
-    q=H*V^2=gamma^4*w^5/36,
-    r=H*w^3=w^6,
+    G=H=w^(3m),
+    n=U=gamma^2*w^(4m)/6,
+    q=H*V^2=gamma^4*w^(5m)/36,
+    r=H*w^(3m)=w^(6m),
 
 and satisfy
 
@@ -59,7 +59,8 @@ At the marked divisor use `w=x*y`. The scalar-order normalization is
 
 and the marked comparison divides by `x^(4*delta)=x^12`. Exactly,
 
-    x^(-12) Rhat(x,x*y)=y^6+c*y^3.                    (4)
+    x^(-12) Rhat(x,x*y)
+      =x^(6m-6)y^(6m)+c*x^(3m-3)y^(3m).               (4)
 
 There is no marked Rees pole, including for every value of `c`.
 
@@ -72,20 +73,22 @@ at the level of the auxiliary square system.
 For an arbitrary `S(x,w)` with the same `H,V`, direct reduction modulo
 `gamma^3-36` gives
 
-    B=(2/3)*w^3*(gamma^2*x^2+9*w^2)
-       *(w*S_w+x*S_x-3*S).                             (5)
+    B=(2/3)*w^(4m-1)*(gamma^2*x^2+9*w^(2m))
+       *(w*S_w+m*x*S_x-3m*S).                          (5)
 
-The transport invariant is therefore the ordinary total-degree Euler operator
+The transport invariant is therefore the weighted Euler operator
 
-    E=x*d/dx+w*d/dw.
+    E_m=w*d/dw+m*x*d/dx.
 
-Every homogeneous cubic `S` lies in the exact kernel `B=0`. In particular,
+Every weighted-homogeneous `S` of weight `3m` lies in the exact kernel `B=0`.
+In particular,
 
-    S=w^3+c*x^3
+    S=w^(3m)+c*x^3
 
 has a free fresh coefficient at order `x^3`, and the full bracket vanishes for
-all `x`-orders, not merely through a finite truncation. The kernel is therefore
-not removable by imposing additional rows of this bracket.
+all `x`-orders, not merely through a finite truncation. This is an infinite
+family in `m` and `c`; the kernel is therefore not removable by imposing
+additional rows of this bracket.
 
 ## 4. Boundary and non-claims
 

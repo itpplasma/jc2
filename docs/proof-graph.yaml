@@ -368,7 +368,7 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/delayed-fresh-jet-rees-countercontrol.md, research/general-pq-carry-20260911/check_delayed_fresh_jet_rees_countercontrol.py]
     depends_on: [direct-universal-balance-sigma-transport, direct-delayed-r-jet-bracket-countercontrol, direct-higher-band-source-rees-countercontrol, direct-long-bracket-row-countercontrol]
-    result: on a nonprimitive zero-resultant carrier G=w^3, a delayed cubic S-jet survives an exact all-order bracket/Euler kernel together with source covariance, pure-monomial endpoint data and marked Rees polynomiality
+    result: on the infinite nonprimitive zero-resultant carriers G=w^(3m), a delayed cubic S-jet survives an exact all-order weighted-Euler kernel together with source covariance, pure-monomial endpoint data and marked Rees polynomiality
     boundary: auxiliary square-lift control only; it does not satisfy the four Keller inverse identities and shows that primitive scalar transport cannot be extended to nonprimitive carriers without a transverse retained-column or descent hypothesis
   - id: direct-deep-common-factor-bracket-countercontrol
     status: AUTHOR-PROOF-review-pending
