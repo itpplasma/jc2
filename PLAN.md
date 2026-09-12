@@ -1040,6 +1040,12 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     producer must therefore enter through polynomial-part projection/carry,
     other inverse sectors, nonlinear completion outside that raw expression,
     or opposite-end coupling.
+    More exactly, if `That=Shat-Bhat` is the full negative projection, then
+    `E(Ahat,Bhat)=-E(Ahat,That)` and
+    `[x^n]E=sum_(i+j=n)((j-v)A_i'T_j-(i-u)A_iT_j')`.
+    Every tail block at the required total x-order remains; D-adic carry
+    coordinates only rewrite `That`. No `R_p`-only scalar reduction follows
+    without a new support/order theorem.
     Replay: `check_nonprimitive_all_c_delayed_jet_cancellation.py`.
     A new original-plane composition control realizes the residual `p=d`
     non-coprime mode with source invariance, aggregate marked jets, exact
