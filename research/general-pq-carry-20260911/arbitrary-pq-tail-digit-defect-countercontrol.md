@@ -96,17 +96,40 @@ defect remains nonzero. This is a local coefficient-field model: the cube
 root in (10) is not being promoted to a global source-root cover, Keller sheet,
 or original-plane polynomial descent.
 
-## 4. Exact boundary of the countercontrol
+## 4. The global source chart rejects this one-digit model
 
-This family satisfies the canonical pre-scalar tail boundary, retains all
-later formal tail coefficients, and can carry a nonzero scalar bracket. It
-therefore refutes the implication
+The local tuning in (10) cannot be realized by a rational coefficient function.
+For the only coprime source choice with `beta=2`, namely `alpha=1`, the global
+source chart requires the carrier coefficient to be `sigma=eta*z`. Equation
+(7) would therefore require
+
+    binomial(lambda,3)c(z)^3=eta*z.                     (12)
+
+If `c(z)` belongs to `C(z)`, take the valuation at `z=0`. The left side has
+valuation `3*ord_z(c)`, while the right side has valuation one. This is
+impossible because `ord_z(c)` is an integer. In particular no polynomial
+coefficient, and no rational coefficient-field repair, realizes the locally
+chosen cube root. The original-plane polynomial descent hypothesis is therefore
+strictly stronger than the local model and rejects this exact one-digit family
+once the required global carrier is imposed.
+
+This closes the displayed hostile family as a possible global branch for every
+`p>=2`; it does not supply the missing argument for arbitrary digit states or
+for general `p,q`.
+
+## 5. Exact boundary of the countercontrol
+
+The coefficient-field family through Section 3 satisfies the canonical
+pre-scalar tail boundary, retains all later formal tail coefficients, and can
+carry a nonzero scalar bracket. It therefore refutes the local/formal
+implication
 
     canonical zero pre-scalar rows + nonzero scalar carrier
-      => global digit-defect divisibility or vanishing.   (12)
+      => global digit-defect divisibility or vanishing.   (13)
 
-The first unsupported bridge for an actual producer is the additional coupling
-to both proper-power endpoints, the global source-root action, and explicit
-original-plane polynomial descent. Those hypotheses may still force a defect
-to vanish; this countercontrol does not address them and makes no claim about
-the unrestricted JC2 target.
+Section 4 shows that the required source chart rejects this particular
+one-digit family globally. The first unsupported bridge for a general actual
+producer is still the simultaneous coupling to both proper-power endpoints,
+the global source-root action, and explicit original-plane polynomial descent
+for arbitrary digit states. This control makes no claim about the unrestricted
+JC2 target.

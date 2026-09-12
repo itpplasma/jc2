@@ -80,7 +80,10 @@ for every `p>=2`, the coprime line `q=2p-1` with `beta=2` has
 `A=(t^2)^p+c(z)t`, zero canonical rows `R_1,...,R_(p-1)`, a nonzero
 `R_p` carrier and nonzero scalar bracket locally, while `C_0=c(z)t` remains a
 digit defect. Thus canonical tail equations plus the scalar carrier do not
-imply digit-defect divisibility. The missing producer must couple the two
+imply digit-defect divisibility. The source chart does reject this particular
+one-digit family globally: the required carrier would force
+`binomial(lambda,3)c(z)^3=eta*z`, impossible in `C(z)` by the `z`-valuation.
+The missing producer must still couple arbitrary digit states to both
 proper-power endpoints, source-root action and original-plane descent. Replay:
 `check_arbitrary_pq_tail_digit_defect_countercontrol.py`.
 

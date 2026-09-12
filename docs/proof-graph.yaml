@@ -147,8 +147,8 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/arbitrary-pq-tail-digit-defect-countercontrol.md, research/general-pq-carry-20260911/check_arbitrary_pq_tail_digit_defect_countercontrol.py]
     depends_on: [direct-full-d-adic-state, direct-two-ended-digit-defects]
-    result: for every p>=2 on the coprime line q=2p-1 with beta=2, A=(t^2)^p+c(z)t has R_1=...=R_(p-1)=0, nonzero R_p and later retained tails, while its polynomial part has a nonzero scalar bracket locally
-    boundary: exact coefficient-field countercontrol, not a Keller pair; endpoint/source-root/original-plane descent coupling remains the first unresolved producer bridge
+    result: for every p>=2 on the coprime line q=2p-1 with beta=2, A=(t^2)^p+c(z)t has R_1=...=R_(p-1)=0, nonzero R_p and later retained tails, while its polynomial part has a nonzero scalar bracket locally; the required global beta2 source chart rejects this one-digit family by z-valuation
+    boundary: exact local coefficient-field countercontrol plus its global rejection, not a Keller pair; endpoint/source-root/original-plane descent coupling for arbitrary digit states remains the first unresolved producer bridge
   - id: direct-newton-endpoint-trichotomy
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/newton-valuation-endpoint-trichotomy.md

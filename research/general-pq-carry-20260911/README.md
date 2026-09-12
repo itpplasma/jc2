@@ -160,8 +160,9 @@ Read in this order:
     obstruction; zero/infinity jets still do not yield global power descent.
 54. `arbitrary-pq-tail-digit-defect-countercontrol.md` — an infinite coprime
     `q=2p-1`, `beta=2` family with zero pre-scalar rows, nonzero scalar carrier,
-    nonzero scalar bracket locally and a surviving digit defect; it isolates
-    endpoint/source/descent coupling as the missing producer input.
+    nonzero scalar bracket locally and a surviving digit defect; its required
+    global `beta=2,alpha=1` source chart rejects the one-digit family by
+    valuation, while arbitrary endpoint/source/descent coupling remains open.
 55. `universal-balance-sigma-transport.md` — gives the exact fraction-field
     transport identity for `Sigma=N^2-HQ` and `Z=NQ-6HR` at every balance,
     including its first saturated factor correction and a conditional
