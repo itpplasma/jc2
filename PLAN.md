@@ -206,15 +206,19 @@ Under the canonical fourth-root normal degree bound, the `m=1` case further
 kills that first local normal coefficient; the `m=3` case leaves a factor-one
 normal jet and the `m=5` case is unrestricted at this order.
 Equivalently, retaining the complete active positive polynomial gives the
-one-end UFD relation
+one-end coefficient-field UFD relation
 
     J^((e/c_*)*(2c_*-1)) | C P'(J^(e/c_*)).
 
 After factoring `P'` at its lowest active mode, its residual factor is coprime
 to `J`, so this is exactly the displayed `m`-valuation, with no saturation of
-zero coefficient strata. It remains a first-order local statement: the next
-unsupported bridge is still a comparison/transport theorem for the zero and
-infinity local jets, and later rows may contain canonical-tail poles. Replay:
+zero coefficient strata. This relation is unscaled. In the hatted strip, put
+`L=d*Delta/c_*`: a normal slice `C_s` contributes the `ell`-mode in row
+`s+(3c_*-ell)L`, so all retained modes form a delayed convolution rather than
+one `C_s P'(J^(e/c_*))` row. At the marked factor every such mode exactly
+saturates the source-descent bound. The next unsupported bridge is therefore
+triangular isolation from later slices, nonlinear terms and canonical tails,
+followed by a valid comparison of the zero and infinity local jets. Replay:
 `check_nonprimitive_first_retained_mode_valuation.py`.
 The zero and infinity deformation coefficients are different local jets, so
 this does not yield a product divisibility or global power descent.

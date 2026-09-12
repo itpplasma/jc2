@@ -122,7 +122,105 @@ Consequently the `m=1` stratum is stronger than (6): it has
 `K^(2c-1)|C`, hence `C=0`. This kills the first normalized normal jet at that
 endpoint, but only at that jet and endpoint.
 
-## 4. The c=2 table
+## 4. Hatted signed-strip linearization
+
+The preceding relation is an unscaled coefficient-field calculation. It must
+not be inserted into one `x`-row of the hatted signed-strip recursion, because
+each Magnus column has its own source delay. Put
+
+    L=d*Delta/c,
+
+and let
+
+    S_c={3c} union {ell in I_c : a_ell != 0},
+    a_(3c)=1.
+
+At the endpoint define the formal positive Magnus expression before
+polynomial-part projection by
+
+    Shat=sum_(ell in S_c) a_ell x^((3c-ell)L)
+          Ahat^(ell/(2c)).
+
+With `Ahat_0=K^(2c)` and a dual-number normal slice
+
+    Ahat=K^(2c)+epsilon*x^s*C_s(w),
+    epsilon^2=0,
+
+its exact linearization is
+
+    delta Shat
+      =epsilon*x^s*C_s/(2c)
+       *sum_(ell in S_c) ell*a_ell
+          x^((3c-ell)L) K^(ell-2c).                      (9)
+
+Equivalently, with `P(Y)=sum_(ell in S_c) a_ell Y^ell`,
+
+    delta Shat
+      =epsilon*x^(s+(3c-1)L)*C_s
+         /(2c*K^(2c-1)) * P'(K/x^L).                    (10)
+
+The argument `K/x^L` is essential. Coefficientwise, the `ell`-mode occurs in
+the distinct row
+
+    n=s+(3c-ell)L
+
+and contributes
+
+    [x^n]delta Shat_ell
+      =ell*a_ell*K^(ell-2c)*C_s/(2c).                   (11)
+
+For a general normal expansion `Ahat=K^(2c)+sum_(j>=1)x^j C_j`, the linear
+contribution at row `n` is the delayed convolution
+
+    L_n=(1/(2c))*sum_(ell in S_c, n>=(3c-ell)L)
+        ell*a_ell*K^(ell-2c)*C_(n-(3c-ell)L).             (12)
+
+After root-tangent terms are removed, the actual early-tail equation has the
+form
+
+    (L_n+N_n+T_n)_-=0,                                   (13)
+
+where `N_n` consists of nonlinear binomial terms from lower normal slices and
+`T_n` consists of canonical-tail/carry contributions. The negative Laurent
+projection is taken in `w`. Neither term may be dropped without a separate
+order theorem. In particular, (7) is not a single hatted-row identity.
+
+There is an exact marked-descent compatibility, but it is also non-eliminating.
+Since `G=K^c` and the marked factor has `ord_(w-kappa) K=L`, assume the raw
+source-descent bound
+
+    (w-kappa)^(2cL-s) divides C_s                       (14)
+
+for `s<=2cL`. The `ell`-mode in (11) then has marked order at least
+
+    (ell-2c)L+(2cL-s)=ell*L-s.                          (15)
+
+At its row `n=s+(3c-ell)L`, hatted target descent requires exactly
+
+    3cL-n=ell*L-s.                                      (16)
+
+Thus every delayed fixed Magnus mode saturates the marked descent bound. The
+marked factor alone cannot remove a retained mode.
+
+For `c=2`, the modes `ell=6,5,3,1` give, from one slice,
+
+    (3/2)K^2 C_s x^s,
+    (5a5/4)K C_s x^(s+L),
+    (3a3/4)K^(-1) C_s x^(s+3L),
+    (a1/4)K^(-3) C_s x^(s+5L).                          (17)
+
+The last term is a genuine `K^(-3)` detector, but it appears five delay units
+after the top response and can meet later slices, nonlinear terms and
+canonical tails. It is not the isolated unscaled `a1*C_s/K^3` equation.
+
+The first unsupported implication for a global closure is therefore the
+triangular isolation theorem: at the first row containing the lowest retained
+mode, control all other delayed slices, nonlinear terms and canonical tails,
+and prove that the surviving normal coefficient still has the raw descent
+bound. Without that theorem, the unscaled one-end valuation cannot be
+transferred to the hatted strip or coupled across the two endpoints.
+
+## 5. The c=2 table
 
 For `c=2`, the retained indices are `ell=1,3,5`, so the first nonzero
 retained mode gives:
@@ -136,16 +234,17 @@ At the beta5 `e=2` endpoint, `e'=1`; this recovers the already recorded
 `J^3/J/no-divisibility` trichotomy for `a2,a6,a10`, with the correspondence
 `ell=1,3,5`.
 
-## 5. Why this is not yet two-ended descent
+## 6. Why this is not yet two-ended descent
 
-Apply (6) at the zero and infinity endpoints. The global Magnus coefficients
-`a_ell` and hence the index `m` are shared, but the deformation terms are
+Apply (6) only to the unscaled coefficient-field endpoint variations at the
+zero and infinity ends. The global Magnus coefficients `a_ell` and hence the
+index `m` are shared, but the deformation terms are
 
     C_0 and C_inf
 
-for the first relevant local deformation coefficients of `A_hat` in the zero
-and infinity coefficient-field charts, respectively. The endpoint theorem
-gives
+for the corresponding local coefficient-field charts, respectively. The
+hatted strip instead has the delayed convolution (12), so the endpoint
+valuation gives
 
     J_0^((e_0/c)*max(0,2c-m)) | C_0,
     J_inf^((e_inf/c)*max(0,2c-m)) | C_inf,
@@ -156,13 +255,14 @@ when its no-cancellation hypothesis holds at both ends. It does **not** give
 the source-coordinate charts and is not justified by the endpoint mode
 lattice.
 
-Thus (6) is a genuine first-order retained-column/tail coupling, but the
-first unsupported implication for a global closure is the missing transition
-theorem comparing these two local jets (or a separate degree bound that kills
-each one). Later rows may also receive canonical-tail poles, so (6) must not
-be iterated without rechecking its no-cancellation hypothesis.
+Thus (6) is a genuine unscaled first-order retained-column/tail coupling, but
+the first unsupported implication for a global closure is the missing hatted
+triangular isolation and transition theorem comparing the two local jets (or
+a separate degree bound that kills each one). Later rows may also receive
+canonical-tail poles, so (6) must not be iterated without rechecking its
+no-cancellation hypothesis.
 
-## 6. Scope
+## 7. Scope
 
 The theorem retains every zero coefficient stratum. It neither forces a
 global `c`-th power nor closes the `c_*>1` branch. It supplies the exact local

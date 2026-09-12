@@ -64,4 +64,47 @@ for c in range(2, 9):
                 )
                 assert sp.Poly(sp.denom(bad_variation), j).degree() > 0
 
+
+# Retain every delay in the hatted signed-strip linearization. The compact
+# P'(K/x^L) form and the mode-by-mode delayed form must agree exactly.
+x, K, Y = sp.symbols("x K Y")
+for c in range(2, 9):
+    for delay in range(1, 4):
+        modes = eligible(c) + [3 * c]
+        coefficients = {
+            ell: sp.Integer(1 if ell == 3 * c else ell + 2) for ell in modes
+        }
+        P = sum(coefficients[ell] * Y ** ell for ell in modes)
+        delayed = sum(
+            ell
+            * coefficients[ell]
+            * x ** ((3 * c - ell) * delay)
+            * K ** (ell - 2 * c)
+            for ell in modes
+        )
+        compact = (
+            x ** ((3 * c - 1) * delay)
+            / K ** (2 * c - 1)
+            * sp.diff(P, Y).subs(Y, K / x**delay)
+        )
+        assert sp.cancel(delayed - compact) == 0
+        for ell in modes:
+            row = (3 * c - ell) * delay
+            row_coefficient = sp.expand(delayed).coeff(x, row)
+            assert row_coefficient == (
+                ell * coefficients[ell] * K ** (ell - 2 * c)
+            )
+
+        # Check the general delayed-convolution index and the exact marked
+        # descent equality for every legal normal slice.
+        for slice_order in range(1, 2 * c * delay + 1):
+            for ell in modes:
+                row = slice_order + (3 * c - ell) * delay
+                assert row - slice_order == (3 * c - ell) * delay
+                assert (
+                    (ell - 2 * c) * delay
+                    + (2 * c * delay - slice_order)
+                    == 3 * c * delay - row
+                )
+
 print("nonprimitive first-retained-mode valuation: exact replay passed")

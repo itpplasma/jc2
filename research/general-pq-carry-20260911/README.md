@@ -155,9 +155,9 @@ Read in this order:
     and runs modular Gröbner reconnaissance in Singular; these are discovery
     discriminators and never mathematical certification by themselves.
 53. `nonprimitive-first-retained-mode-valuation.md` — gives the exact local
-    divisibility forced by the lowest retained column at a common-power
-    endpoint, and records why the zero/infinity local jets do not yet yield a
-    global product-divisibility or fourth-power descent.
+    coefficient-field divisibility forced by the retained polynomial and the
+    delayed hatted convolution, including the marked-descent saturation
+    obstruction; zero/infinity jets still do not yield global power descent.
 54. `arbitrary-pq-tail-digit-defect-countercontrol.md` — an infinite coprime
     `q=2p-1`, `beta=2` family with zero pre-scalar rows, nonzero scalar carrier,
     nonzero scalar bracket locally and a surviving digit defect; it isolates
