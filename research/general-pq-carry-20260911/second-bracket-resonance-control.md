@@ -70,6 +70,30 @@ nonzero Keller scalar. In the strict case, and also at resonance after writing
 degenerate as well. This is an exact control for the affine-`z`, fixed-`R`
 ansatz, not a classification of moving-remainder or higher-correction lifts.
 
+The only way this exact `z^2` row can instead be a nonzero scalar in `w` is
+
+    S,E in C^*,  deg(T)=1,  3delta != 5h,                    (7)
+
+in which case `K=(gamma^2/3)(3delta-5h)T'`. Indeed `S^4E` already divides
+`K`; if it is nonconstant, `K` cannot be a nonzero constant. With `S,E`
+constant, the displayed formula is a nonzero multiple of `T'`, which is
+constant exactly for linear `T`. Thus the affine fixed-`R` ansatz has one
+monomial scalar-producing slice; whether that slice can meet both endpoint
+covers and the original plane descent is a separate question.
+
+The scalar convolution occurs at relative order
+`k=5delta-3rho=5delta-6h` because this ansatz has `rho=2h`. The `z^2` row can
+therefore be the scalar row only if
+
+    2h=5delta-6h.                                          (8)
+
+Combining this with (7) gives `h=5m`, `delta=8m`. But the scalar slice has
+`deg(G)=5`, while every endpoint with `g=deg(G)` obeys
+`delta=d(beta-alpha)<beta*d=g`; here `delta>=8`. Hence the fixed-`R`, affine
+first-correction ansatz cannot supply the required nonzero scalar producer in
+the endpoint normalization. This uses only the scalar-order and endpoint
+inequality; moving remainders and higher corrections remain outside it.
+
 ## 3. Next-row obstruction away from resonance
 
 Keep `R=w^2` exactly and allow a second square-row correction. Since the
@@ -78,14 +102,14 @@ complete polynomial form
 
     H_2=w A_2,
     N_2=(3/gamma)A_2+w L_2,
-    Q_2=(gamma^2/3)L_2,                                      (4)
+    Q_2=(gamma^2/3)L_2,                                      (9)
 
 with `A_2,L_2 in C[w]`. The coefficient of `x^(2h)` in the bracket is
 
     delta w^3 A_2' + 2(20h-11delta)w^2 A_2
       -gamma delta w^4 L_2'
       +gamma(21delta-40h)w^3 L_2
-      -(gamma^2/3)(5h-3delta).                               (5)
+      -(gamma^2/3)(5h-3delta).                               (10)
 
 Every correction-dependent term is divisible by `w^2`. Therefore this
 polynomial row cannot vanish unless (3) holds. At resonance, the zero second
@@ -105,7 +129,7 @@ weights gives
       =(v^5+(gamma/2)v^2,
         (gamma^2/6)v^4+2v,
         gamma v^3+(gamma^2/6),
-        v^2).                                                 (6)
+         v^2).                                                 (11)
 
 All four entries depend on the single variable `v`. The reconstructed pair
 

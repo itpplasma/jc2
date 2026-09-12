@@ -952,8 +952,13 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     `T,E` shared powers of one polynomial. These models have zero normalized
     bracket/scalar; the monomial replay and a strict shared-power instance are
     in `check_second_bracket_resonance_control.py`. The exact families collapse
-    to one variable after undoing weights. This kills only the fixed-`R`, affine
-    first-correction ansatz. Moving remainders, higher corrections and global
+    to one variable after undoing weights. A nonzero `w`-scalar in this exact
+    `z^2` row occurs only for constant `S,E` and linear `T` off the resonance;
+    matching the scalar convolution forces `2h=5delta-6h`, hence
+    `(h,delta)=(5m,8m)`, while this slice has `deg(G)=5` and the endpoint
+    inequality `delta<deg(G)` fails. Thus the fixed-`R`, affine first-correction
+    ansatz cannot supply the nonzero scalar producer in the endpoint
+    normalization. Moving remainders, higher corrections and global
     endpoint/descent conditions still carry the unresolved burden.
    The resonant first-row control `7h=4delta`, `a=u=v=0,b=1` satisfies both
    displayed first rows but fails this test for nonconstant `S`; the next
