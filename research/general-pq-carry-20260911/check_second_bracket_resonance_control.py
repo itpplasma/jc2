@@ -103,11 +103,21 @@ def xdx(poly):
     }
 
 
-def candidate(h):
-    H = add(monomial(0, 5), scale(monomial(h, 2), GAMMA / 2))
-    N = add(scale(monomial(0, 4), GAMMA2 / 6), scale(monomial(h, 1), 2))
-    Q = add(scale(monomial(0, 3), GAMMA), scale(monomial(h, 0), GAMMA2 / 6))
-    R = monomial(0, 2)
+def candidate(h, t_degree=1, e_degree=0):
+    d_degree = 2 * t_degree + 2 * e_degree
+    H = add(
+        monomial(0, 5 * t_degree + 2 * e_degree),
+        scale(monomial(h, 2 * t_degree + e_degree), GAMMA / 2),
+    )
+    N = add(
+        scale(monomial(0, 4 * t_degree + 2 * e_degree), GAMMA2 / 6),
+        scale(monomial(h, t_degree + e_degree), 2),
+    )
+    Q = add(
+        scale(monomial(0, 3 * t_degree + 2 * e_degree), GAMMA),
+        scale(monomial(h, e_degree), GAMMA2 / 6),
+    )
+    R = monomial(0, d_degree)
     return H, N, Q, R
 
 
@@ -138,5 +148,11 @@ for h, delta in ((1, 1), (3, 4), (3, 5)):
 
 H, N, Q, R = candidate(3)
 assert bracket(H, N, Q, R, 3, 5) == {}
+
+# Strict classified case: h=6, delta=11, T=w, E=w^3, S=1.
+# Here (3*delta-5*h) + (delta-2*h)*3 = 0.
+assert (3 * 11 - 5 * 6) + (11 - 2 * 6) * 3 == 0
+H, N, Q, R = candidate(6, t_degree=1, e_degree=3)
+assert bracket(H, N, Q, R, 6, 11) == {}
 
 print("second-bracket resonance control: exact replay passed")

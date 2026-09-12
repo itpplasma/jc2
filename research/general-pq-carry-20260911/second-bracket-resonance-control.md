@@ -35,7 +35,42 @@ Thus the full normalized square and bracket identities both hold when
 
 For positive integral `h,delta`, this is `h=3k`, `delta=5k`.
 
-## 2. Next-row obstruction away from resonance
+## 2. General exact no-higher-correction row
+
+The same square-compatible affine-`z` construction works for arbitrary nonzero
+`T,S,E` with `gcd(T,S)=1` and `D=T^2 S E^2`. Since the normalized bracket is
+bilinear, the `z^0` and `z^1` rows vanish and the exact remaining term is
+`B=z^2 K`, where
+
+    K=(gamma^2/3)S^4E * (
+      (3delta-5h)SE T' - hTE S' + (delta-2h)TS E').          (4)
+
+Thus `K=0` is equivalent to the valuation equations
+
+    (3delta-5h)ord_pi(T) - h ord_pi(S)
+      +(delta-2h)ord_pi(E)=0                                 (5)
+
+for every irreducible `pi`. Under `deg(T)>0` and `gcd(T,S)=1`, the complete
+polynomial classification is:
+
+* if `delta<5h/3` or `delta>=2h`, no solution exists;
+* if `3delta=5h`, then `S,E` are constants and `T` is arbitrary;
+* if `5h/3<delta<2h`, then `S` is constant and, with
+  `a0=3delta-5h`, `q0=2h-delta`, `g0=gcd(a0,q0)`,
+
+      T=t0 P^(q0/g0),
+      E=e0 P^(a0/g0),                                      (6)
+
+  for a nonconstant polynomial `P` and nonzero constants `t0,e0`.
+
+Every classified case has `B=0` identically. Hence it supplies no required
+nonzero Keller scalar. In the strict case, and also at resonance after writing
+`h=3k`, undoing the weights reduces the tuple to one variable
+`V=P(w)/x^(g0)` (respectively `V=T(w)/x^k`), so the reconstructed pair is
+degenerate as well. This is an exact control for the affine-`z`, fixed-`R`
+ansatz, not a classification of moving-remainder or higher-correction lifts.
+
+## 3. Next-row obstruction away from resonance
 
 Keep `R=w^2` exactly and allow a second square-row correction. Since the
 first correction has `u^2-av=r`, the homogeneous second square row has the
@@ -61,7 +96,7 @@ This only controls the displayed monomial stratum with `R` fixed. It does not
 classify second corrections with a moving remainder, or the general
 `T,S,E` family.
 
-## 3. Why this is not a JC2 construction
+## 4. Why this is not a JC2 construction
 
 At resonance write `h=3k`, `delta=5k`, and `v=w/x^k`. Undoing the normalized
 weights gives

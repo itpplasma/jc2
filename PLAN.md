@@ -946,12 +946,14 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     A retained common-factor family `D=T^2*S*E^2`,
     `A=(gamma/2)T*S*E`, `L=S^2E/2`, `b=0` makes the square identity exact and
     kills the first bracket row via `Xi=0`, yet is outside tangent removal.
-    Its monomial subfamily `T=w,S=E=1,D=w^2` has an exact normalized
-    square/bracket control at the resonance `3delta=5h` (replay:
-    `check_second_bracket_resonance_control.py`); after undoing weights it is
-    one-variable with zero reconstructed Jacobian and its zero endpoint is a
-    proper power. This kills only that hostile stratum under the recorded
-    endpoint hypothesis. Higher bracket rows for the general family and global
+    With `R=r` and no higher corrections, the exact remaining bracket term is
+    `z^2 K`; its valuation equation classifies all zero rows: either
+    `3delta=5h` with `S,E` constant, or `5h/3<delta<2h` with `S` constant and
+    `T,E` shared powers of one polynomial. These models have zero normalized
+    bracket/scalar; the monomial replay and a strict shared-power instance are
+    in `check_second_bracket_resonance_control.py`. The exact families collapse
+    to one variable after undoing weights. This kills only the fixed-`R`, affine
+    first-correction ansatz. Moving remainders, higher corrections and global
     endpoint/descent conditions still carry the unresolved burden.
    The resonant first-row control `7h=4delta`, `a=u=v=0,b=1` satisfies both
    displayed first rows but fails this test for nonconstant `S`; the next
