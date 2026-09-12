@@ -50,7 +50,7 @@
     "universally at every balance the scalar row is the derivative of a finite convolution at relative jet k=5delta-3rho and hence has a nonconstant affine primitive",
     "every saturated balance with defect degree at least two has a left and right coefficient escape by scalar depth k=5delta-3rho; one-sided stability would force degree loss",
     "at the nonprimitive beta5 e=2 endpoint, zero pre-scalar tail forces the exhaustive J^3/J/no-divisibility trichotomy for retained modes a2,a6,a10; a2!=0 gives completed-local pre-scalar fourth-root regularity but no global descent",
-    "at a common-power endpoint c_*>1, the lowest retained positive mode forces J^((e/c_*)*max(0,2c_*-m)) divisibility of the first local deformation under the no-cancellation hypothesis; zero/infinity jets do not combine automatically",
+    "at a common-power endpoint c_*>1, the lowest retained positive mode forces J^((e/c_*)*max(0,2c_*-m)) divisibility of the first local deformation; m=1 kills that normalized normal jet under the canonical degree bound, but zero/infinity jets do not combine automatically",
     "the two-ended normal-defect support count is monotone in the deficit index; rho_0+floor(2g*theta)>=2g deletes every nonmonomial-infinity normal defect and contradicts the scalar Jacobian",
     "an exact p=2,q=3,beta=2 coefficient-algebra model has R1=0 and a nonzero affine R2 carrier with nonzero C0; source monomial and both endpoints are essential producer inputs",
     "the stratum-preserving beta5 local jet generator uses uv/SymPy for exact construction and Singular for modular Groebner reconnaissance; finite probes are discovery discriminators only",
@@ -160,8 +160,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "920c48b4cbd9296305f5ae9be82eebb94f0a2272"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "920c48b4cbd9296305f5ae9be82eebb94f0a2272"}
+    {"path": "PLAN.md", "last_commit": "e24431c875cf741cdaa5aa909bec44628300cd99"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "e24431c875cf741cdaa5aa909bec44628300cd99"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
