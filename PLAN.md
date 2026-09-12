@@ -174,6 +174,19 @@ same nontrivial divisor of d at both ends. Nonprimitive order-resonance lattices
 are CONDITIONAL on the positive part already having square-core form; they are
 not applied to retained-column `c_*>1` branches.
 
+For `c_*>1`, the lowest retained positive column now has an exact one-end
+valuation: if `m` is the smallest retained index in the `Y=A^(1/(2c_*))`
+polynomial with nonzero Magnus coefficient, then at an endpoint
+`G=J^e`, `c_*|e`, the first local deformation `C` obeys
+
+    J^((e/c_*)*max(0,2c_*-m)) | C,
+
+provided no canonical negative-tail pole can cancel that row. For `c_*=2`
+this is the `J^3/J/no-divisibility` table already seen at beta5 `e=2`.
+The zero and infinity deformation coefficients are different local jets, so
+this does not yield a product divisibility or global power descent. Replay:
+`check_nonprimitive_first_retained_mode_valuation.py`.
+
 For the cheapest nonprimitive beta5 `e=2` endpoint, retained now only as a
 regression/stress-test model, the first retained-column variation couples
 directly to zero negative tail. With `A=J^4+epsilon C` and all constants

@@ -172,6 +172,12 @@ nodes:
     depends_on: [direct-nonprimitive-mode-lattice]
     result: global Magnus coefficients lie in the intersection lattice governed by c_*=gcd(d,e_0,e_inf); c_*=1 leaves no extra positive mode
     boundary: c_*>1 retains 3c_*-3 possible modes and requires a global common-power producer
+  - id: direct-nonprimitive-first-retained-mode-valuation
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_nonprimitive_first_retained_mode_valuation.py]
+    depends_on: [direct-two-ended-nonprimitive-intersection, direct-full-d-adic-state]
+    result: lowest retained positive column gives J^((e/c)*max(0,2c-m)) divisibility of the first local deformation under the no-cancellation endpoint hypothesis
+    boundary: zero and infinity deformation coefficients are different local jets; no global product-divisibility or c-th-power descent follows
   - id: direct-nonprimitive-order-resonances
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/nonprimitive-endpoint-order-resonances.md

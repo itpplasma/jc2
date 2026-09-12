@@ -147,6 +147,10 @@ Read in this order:
 50. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
     and runs modular Gröbner reconnaissance in Singular; these are discovery
     discriminators and never mathematical certification by themselves.
+51. `nonprimitive-first-retained-mode-valuation.md` — gives the exact local
+    divisibility forced by the lowest retained column at a common-power
+    endpoint, and records why the zero/infinity local jets do not yet yield a
+    global product-divisibility or fourth-power descent.
 
 The live priorities, including the cheap-discriminator and terminal-leverage
 lanes, are owned by `../../PLAN.md`. The executable projection is
