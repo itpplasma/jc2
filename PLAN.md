@@ -1124,8 +1124,15 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    tangent. The remaining nonprimitive target must require and transport two
    nonconstant proper-power endpoint jets on isolated total-degree diagonals,
    with zero/constant and singular strata separate. Note/check:
-    `two-ended-first-defect-transform.md` and
-    `check_two_ended_first_defect_transform.py`.
+     `two-ended-first-defect-transform.md` and
+     `check_two_ended_first_defect_transform.py`.
+     A distinct infinite hostile control now keeps both endpoint models
+     nonmonomial and primitive, has explicit original-plane descent and
+     `[P,Q](X,0)=1`, but has nonconstant `[P,Q](0,Y)`. Its first endpoint
+     normal satisfies `aV-bG^(b-a)U=0` while `G^(a-1)` does not divide `U`.
+     Thus endpoint normal data, source/plane descent, the scalar row and one
+     affine-line Keller identity still do not force a global Keller mate.
+     Replay: `check_two_ended_endpoint_normal_plane_jet_control.py`.
     The transform has an exact diagonal refinement: with
     `D_N F(z)=sum_(i+j=N)[X^i*w^j]F z^j` and
     `K=u+v+ubar+vbar-1`, `[tau^(K-N)]Einf=-D_N E`.

@@ -161,6 +161,12 @@ nodes:
     depends_on: [direct-endpoint-transverse-normal-discriminator]
     result: the natural marked-chart descent of the nonmonomial endpoint control gives P=T^2+Y^3, Q=T^3+(3/2)(T-1)Y^3 with exact Jacobian -9Y^5(XY+2)(2T+Y^3); the critical line Y=0 and the nonzero x^2 hatted row exclude every polynomial Keller mate and any correction beginning at x^3
     boundary: this kills one natural completion only; other completions with the same first endpoint jet, full source coupling and unrestricted JC2 remain open
+  - id: direct-two-ended-endpoint-normal-plane-jet-control
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/two-ended-endpoint-normal-plane-jet-control.md, research/general-pq-carry-20260911/check_two_ended_endpoint_normal_plane_jet_control.py]
+    depends_on: [direct-endpoint-transverse-normal-discriminator]
+    result: an infinite coprime a<b, even-d original-plane family has nonmonomial primitive endpoint models, exact endpoint normal Phi=0 with G^(a-1) not dividing U, scalar row and [P,Q](X,0)=1
+    boundary: "[P,Q](0,Y) is nonconstant, so this is a hostile non-Keller control; the missing implication is control of the Y-linear plane jet by the full global Keller equation"
   - id: direct-delayed-fractional-tail-power-criterion
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/endpoint-gcd-root-compression.md
