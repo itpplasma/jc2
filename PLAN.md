@@ -1059,10 +1059,19 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     zero-end signed-strip branch satisfying the full canonical tail boundary:
     the strip inequality makes `Ahat,Bhat` polynomial, the endpoint rows give
     `Ahat_0=G^a,Bhat_0=G^b`, and the scalar tail gives `J(P,Q)=p*Delta*eta`.
-    Thus the chart divisibilities apply with `d_chart=d*Delta`. The remaining
-    producer gap is full scalar-tail compatibility on the unrestricted branch,
-    opposite-end coupling, and later normal defects. Replay:
+    Thus the chart divisibilities apply with `d_chart=d*Delta`. The actual
+    Keller bracket now forces the finite Magnus coefficients to be constant and
+    supplies the scalar carrier on every reached normalized branch; source and
+    descent alone do not. The remaining producer gap is reaching the branch and
+    endpoint powers for unrestricted arbitrary `p,q`, opposite-end coupling,
+    and later normal defects. Replay:
+    `check_keller_forces_constant_magnus_tail.py` and
     `check_signed_strip_keller_chart_bridge.py`.
+    A signed-strip hostile family retains endpoint powers, chart divisibility
+    and the raw scalar row but has a nonzero post-scalar residue when its
+    parameter `lambda` is nonzero, so a finite constant ladder is not by itself
+    rational scalar-tail compatibility. Replay:
+    `check_signed_strip_post_scalar_residue_obstruction.py`.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect

@@ -176,9 +176,21 @@ nodes:
   - id: direct-signed-strip-keller-chart-application
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/signed-strip-keller-chart-application.md, research/general-pq-carry-20260911/check_signed_strip_keller_chart_bridge.py]
-    depends_on: [direct-full-d-adic-state, direct-polynomial-chart-keller-endpoint-divisibility]
-    result: under the standing signed-strip rectangle, common endpoint powers, constant Magnus coefficients and full canonical tail boundary, Ahat and Bhat are polynomial in the translated source chart and the scalar tail gives J(P,Q)=p*Delta*eta; hence the chart divisibility applies with d_chart=d*Delta
-    boundary: the full scalar-tail hypotheses are not yet established on every unrestricted branch; opposite-end coupling, lambda_xi vanishing and later normal defects remain open
+    depends_on: [direct-full-d-adic-state, direct-keller-forces-constant-magnus-tail, direct-polynomial-chart-keller-endpoint-divisibility]
+    result: under the standing signed-strip rectangle, actual Keller bracket, common endpoint powers and source descent, Ahat and Bhat are polynomial in the translated source chart; the scalar-tail node supplies J(P,Q)=p*Delta*eta, so chart divisibility applies with d_chart=d*Delta
+    boundary: reaching the normalized signed-strip branch and endpoint powers is not proved for every unrestricted branch; opposite-end coupling, lambda_xi vanishing and later normal defects remain open
+  - id: direct-keller-forces-constant-magnus-tail
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/keller-forces-constant-magnus-tail.md, research/general-pq-carry-20260911/check_keller_forces_constant_magnus_tail.py]
+    depends_on: [direct-full-d-adic-state]
+    result: on an actual normalized signed-strip Keller branch, expansion in C=A^(1/(beta*p)) and the source bracket force every finite Magnus coefficient to lie in C, source character fixes the scalar slope, and the post-scalar recursion gives rho in C; canonical D-adic form retains later rows
+    boundary: source/descent without Keller admits an exact nonconstant-coefficient hostile control; branch reachability, endpoint powers, opposite-end coupling and later normal-defect collapse remain open
+  - id: direct-signed-strip-post-scalar-residue-obstruction
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/signed-strip-post-scalar-residue-obstruction.md, research/general-pq-carry-20260911/check_signed_strip_post_scalar_residue_obstruction.py]
+    depends_on: [direct-keller-forces-constant-magnus-tail, direct-signed-strip-keller-chart-application]
+    result: an explicit descended two-ended family retains endpoint powers, lower chart divisibilities and the raw scalar diagonal, but lambda!=0 forces a nonzero inverse-root post-scalar residue, excluding any polynomial Keller mate
+    boundary: lambda=0 is silent; the control is not a full Keller branch and does not close the lambda=0, opposite-end or later-defect cases
   - id: direct-delayed-fractional-tail-power-criterion
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/endpoint-gcd-root-compression.md
