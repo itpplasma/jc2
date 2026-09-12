@@ -955,7 +955,8 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    `p-1` rows force `G=J^(d/gcd(d,ell))` whenever
    `(p-1)*beta+1 >= deg(rad(G))`, via the exact logarithmic-derivative
    polynomial `W=d(G/U)K'-ell(G'/U)K`. Hence every such case with `p>d`
-   closes; at `p=d`, two marked roots of one common `G` close it when their
+   closes; at `p=d`, one marked root of one common `G` closes it at
+   multiplicity `>=beta`, and two distinct marked roots close it when their
    multiplicities sum to at least `beta+1`. Separate source endpoint
    polynomials cannot yet be combined, and earlier nonlinear forcing remains
    the live arbitrary-p,q blocker.

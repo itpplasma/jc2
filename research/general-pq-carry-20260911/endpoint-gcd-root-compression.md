@@ -279,8 +279,9 @@ for a monic polynomial `J`. In particular, a primitive `G` and
 
 Since `deg(rad(G))<=d*beta`, every unforced first-column case with `p>d`
 already satisfies `L>=R`, independently of `ell`. At the borderline `p=d`,
-the same conclusion holds if the same `G` has two distinct marked roots with
-multiplicities at least `m_0,m_inf` satisfying
+the same conclusion holds if the same `G` has one marked root of multiplicity
+at least `beta`, or two distinct marked roots with multiplicities at least
+`m_0,m_inf` satisfying
 
     m_0+m_inf >= beta+1,
 
