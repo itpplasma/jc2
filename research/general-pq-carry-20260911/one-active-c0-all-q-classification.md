@@ -1,76 +1,86 @@
-# Universal one-active `C_0=c(z)t` classification
+# Universal one-active monomial `C_0` classification
 
 12 September 2026. AUTHOR PROOF with exact replay; original unrestricted plane
 JC2 remains OPEN.
 
 ## Statement
 
-Let `p>=2`, `beta>=2`, let `D=t^beta`, and consider the single active digit
+Let `p>=2`, `beta>=2`, let `D=t^beta`, and use one reduced active digit
 
-    A=D^p+c(z)t
+    C_0=c(z)t^a,       0<=a<beta,
+    A=D^p+C_0.
 
-and one effective Magnus column `a_q A^(q/p)` with `q>p`, normalized by
-`a_q!=0`. Assume the canonical negative tail has
+Allow an arbitrary finite retained Magnus expression
+
+    S=sum_q a_q A^(q/p),
+
+and call a column effective when `q/p` is not an integer. A carrier-producing
+column need not itself have `q>p`, since the expansion index can create the
+negative row. Assume the canonical
+negative tail has
 
     R_1=...=R_(p-1)=0,
     R_p=sigma(z)t+rho(z),
 
-with a nonzero `t` carrier. The `m`-th binomial term has canonical index and
-residue
+with a nonzero source-attached carrier `sigma=eta*z`, `eta!=0`. Then this
+one-active monomial mechanism is impossible over `C(z)`.
 
-    j_m=p*m-q-floor(m/beta),
-    res_m=m mod beta.                              (1)
+For a term with binomial index `m>=1`, the canonical row and residue are
 
-The index sequence is strictly increasing. Since all binomial coefficients
-are nonzero when `q/p` is nonintegral, the first positive term must be the
-forced `p`-th row and must have residue one. Its predecessor is forbidden, so
+    j_(m,q)=p*m-q-floor(a*m/beta),
+    res_m=a*m mod beta.                              (1)
 
-    j_m=p,  res_m=1,  j_(m-1)<=0.                    (2)
+If a carrier occurs in `R_p`, its residue is one. If `a>1`, then
+`a*m mod beta=1` implies
 
-Writing `m=beta*H+1`, the last inequality forces the floor increment at `m`
-to be zero, and (1) gives
+    floor(a*m/beta)-floor(a*(m-1)/beta)=1,            (2)
 
-    **q=H*(beta*p-1),       m=beta*H+1.**              (3)
+so the same column has its predecessor in `R_1`. For an effective column both
+binomial coefficients are nonzero. If `c` is nonconstant, distinct powers of
+`c(z)` are linearly independent over `C`; hence the `R_1` identity cannot
+cancel that predecessor. If `c` is constant, the carrier cannot equal `eta*z`.
+Thus a source-attached carrier forces `a=1`.
 
-Here `H>=1`; if `q` is an effective column, `p` does not divide `H`.
+For `a=1`, a positive carrier term in a column has
 
-The forced carrier is exactly
+    m=beta*H+1,       q=H*(beta*p-1),                (3)
 
-    sigma(z)=a_q*binom(q/p,m)*c(z)^m.                  (4)
+with `H>=1`. (Columns with `p|H` are polynomial/no-carrier columns.) Therefore
+the complete multi-column carrier has the form
 
-An actual source-attached carrier has `sigma=eta*z` with `eta!=0`. Taking the
-valuation at `z=0` in (4) would give
+    sigma(z)=G(c(z)),
+    G(X)=sum_H b_H X^(beta*H+1),                       (4)
 
-    m*ord_0(c)=1,                                     (5)
+where the sum is finite and every nonzero term has degree at least `beta+1`.
+If `G(c(z))=eta*z` is nonzero, both `G` and `c` are nonconstant rational maps
+on `P^1`. Their degrees multiply, so
 
-which is impossible because `ord_0(c)` is integral and `m=beta*H+1>=3`.
-Therefore this entire single-column, one-active `C_0=c(z)t` mechanism is
-closed for arbitrary `p,beta,q`; its coefficient-field version is only a
-hostile formal survivor and not a source-plane producer.
+    1=deg(eta*z)=deg(G)*deg(c)>=beta+1,
 
-## Proof of the index rule
+which is impossible. Hence arbitrary multi-column cancellation does not
+rescue this one-active monomial family.
 
-The `m`-th term is
+## Proof details and strata
 
-    a_q*binom(q/p,m)c(z)^m t^m D^(q-p*m).
+For fixed `m` and row `j`, the column index is uniquely
 
-Write `t^m=t^(m mod beta)D^floor(m/beta)`. This gives (1). The increment of
-`j_m` is at least `p-1>0`, so there is a unique first positive index. If its
-index is `p`, then
+    q=p*m-floor(a*m/beta)-j.
 
-    j_(m-1)=floor(m/beta)-floor((m-1)/beta),
+When `c` is nonconstant, a finite identity in `C(z)` involving distinct powers
+of `c(z)` is a polynomial identity in an indeterminate `X`; this justifies
+separating the `c^(m-1)` predecessor from other columns. For `a>1`, write
+`r=a*(m-1) mod beta`. The carrier congruence gives `r=beta+1-a`, hence
+`r+a=beta+1`, proving (2). A polynomial column has `q/p` integral. For a
+putative carrier, (1) gives `q/p=m-1-floor(a*m/beta)/p<m`, so its binomial
+coefficient vanishes; it is retained as the separate no-carrier stratum.
 
-and hence it must be zero. Together with `m mod beta=1`, this is exactly
-`m=beta H+1`, and substitution yields (3). No saturation or zero stratum is
-used; `c=0` is the separate no-carrier stratum.
+For `a=1`, the carrier congruence gives `m=beta*H+1`. Its predecessor has
+zero floor increment, and `j_(m,q)=p` gives (3). The carrier polynomial (4)
+includes every effective retained column; zero coefficients and cancellations
+inside `G` are not saturated away. If `G=0`, this is precisely the separate
+zero-carrier stratum and does not satisfy the required `sigma!=0` hypothesis.
 
-## Scope and non-claims
-
-This is a family theorem for one monomial digit, `D=t^beta`, and one effective
-Magnus column. It does not close a polynomial `C_0(t,z)` with several t
-monomials, moving or source-dependent `D`, multiple active digits, non-common
-Laurent characters, endpoint coupling, or original-plane descent. It supplies
-the missing C0 monomial closure after the common-`U` positive-degree theorem,
-not an unrestricted G0 producer theorem.
+No endpoint, post-scalar tail, Keller pair, moving `D`, several active digits,
+independent Laurent monomials, or original-plane descent is used here.
 
 Replay: `check_one_active_c0_all_q_classification.py`.
