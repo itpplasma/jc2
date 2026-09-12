@@ -175,6 +175,23 @@ is specifically to use endpoint/source/original-plane descent to prevent
 these `D`-compensated tangents from integrating. Replay:
 `check_varying_approximate_root_digit_compensation.py`.
 
+On the diversified saturated-balance route, the coprime nonconstant `S=1`
+square-lift class is now closed at its first intermediate bracket row. For
+`D=T^2 E^2`, the exact one-step square lift with correction `T*E` at the
+half-remainder timing `rho=2m` has row
+
+    7*gamma*T^3*E^2*((3delta-5m)*E*T'
+      +(delta-2m)*T*E').
+
+The coefficients cannot both vanish (`2A-5B0=7delta`), and coprimality of
+nonconstant `T,E` makes the logarithmic derivative impossible to integrate to
+a constant. Thus every such lift with `m<5delta-6m` is rejected before the
+scalar row. The pure-monomial family is recovered at `delta=4M,rho=2M,m=M`.
+This is a conditional one-step theorem: extra `H`/`R` jets, `S!=1`, other
+remainder timings and multiple corrections remain the actual transport gap.
+Replay:
+`check_one_step_saturated_square_lift_bracket.py`.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:

@@ -178,6 +178,11 @@ Read in this order:
     retained: the fixed-`D` digit Jacobian is full rank, yet mixed `D`/digit
     tangents preserve `R_1=R_2=0` and one changes the scalar carrier; the
     first-order Keller bracket remains the missing coupling.
+58. `one-step-saturated-square-lift-bracket.md` — a uniform logarithmic
+    obstruction for the coprime nonconstant `S=1` square-lift family: its
+    first intermediate bracket row is nonzero for every `delta>0`, before
+    scalar order, including the pure-monomial hostile family as a special
+    case; extra `H`/`R` jets and general `S` remain open.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts
