@@ -167,6 +167,12 @@ nodes:
     depends_on: [direct-endpoint-transverse-normal-discriminator]
     result: an infinite coprime a<b, even-d original-plane family has nonmonomial primitive endpoint models, exact endpoint normal Phi=0 with G^(a-1) not dividing U, scalar row and [P,Q](X,0)=1
     boundary: "[P,Q](0,Y) is nonconstant, so this is a hostile non-Keller control; the missing implication is control of the Y-linear plane jet by the full global Keller equation"
+  - id: direct-polynomial-chart-keller-endpoint-divisibility
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/polynomial-chart-keller-endpoint-divisibility.md, research/general-pq-carry-20260911/check_polynomial_chart_keller_endpoint_divisibility.py]
+    depends_on: [direct-two-ended-endpoint-normal-plane-jet-control]
+    result: under the explicit polynomial chart A=x^(ad)P(x,w/x), B=x^(bd)Q(x,w/x), endpoint values A_0=G^a,B_0=G^b and full J(P,Q)=1, weighted Keller identities force G^(a-i)|A_i and G^(b-j)|B_j below the leading powers; the hostile A_1=w^(ad-1) is excluded
+    boundary: chart polynomiality and common endpoint powers are not yet derived for the full arbitrary-p,q source/descent branch; later normal defects remain open
   - id: direct-delayed-fractional-tail-power-criterion
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/endpoint-gcd-root-compression.md
@@ -306,9 +312,9 @@ nodes:
     boundary: the unscaled relation is one-end and conditional on no canonical-tail pole cancellation; hatted modes occur in distinct delayed rows and marked descent is exactly saturated, so no global product-divisibility or c-th-power descent follows
   - id: direct-nonprimitive-hatted-delay-collision
     status: PROVED-HERE-scoped
-    files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_nonprimitive_hatted_delay_collision.py, research/general-pq-carry-20260911/nonprimitive-all-c-first-detector-cancellation.md, research/general-pq-carry-20260911/check_nonprimitive_all_c_first_detector_cancellation.py]
+    files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_nonprimitive_hatted_delay_collision.py, research/general-pq-carry-20260911/nonprimitive-all-c-first-detector-cancellation.md, research/general-pq-carry-20260911/check_nonprimitive_all_c_first_detector_cancellation.py, research/general-pq-carry-20260911/nonprimitive-all-c-delayed-jet-cancellation.md, research/general-pq-carry-20260911/check_nonprimitive_all_c_delayed_jet_cancellation.py]
     depends_on: [direct-nonprimitive-first-retained-mode-valuation]
-    result: "exact c=2 controls show the delayed row is nontriangular: a negative Magnus column cancels the first positive detector at x^7 with C2=K^2, and a top-column quadratic term cancels the simple pole at x^6 while leaving a double pole; the first finite cancellation ansatz then has the explicit pre-scalar survivor (3/128)K^(-2) at x^8 before scalar x^10; for every c>=2 an all-c first-detector control cancels the complete K^(-1) row at x^(3c+1); the generic collision is the simultaneous m-column linear and (3/8)K^(-c)C_s^2 top response at s+(3c-m)L=2s"
+    result: "exact c=2 controls show the delayed row is nontriangular: a negative Magnus column cancels the first positive detector at x^7 with C2=K^2, and a top-column quadratic term cancels the simple pole at x^6 while leaving a double pole; the first finite cancellation ansatz then has the explicit pre-scalar survivor (3/128)K^(-2) at x^8 before scalar x^10; for every c>=2 an all-c first-detector control cancels the complete K^(-1) row at x^(3c+1); for c>=3 a negative retained mode cancels all negative-tail rows through scalar depth; the generic collision is the simultaneous m-column linear and (3/8)K^(-c)C_s^2 top response at s+(3c-m)L=2s"
     boundary: formal hatted positive-expression controls only; they are not full Keller branches, and arbitrary added columns, later slices, canonical tails, carries, and nonlinear completion remain open
   - id: direct-nonprimitive-order-resonances
     status: CONDITIONAL-AUTHOR-PROOF-review-pending

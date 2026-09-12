@@ -1013,6 +1013,13 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     `check_nonprimitive_all_c_first_detector_cancellation.py`. Hence any
     triangular isolation proof must control all same-row negative columns and
     nonlinear forcing uniformly in `c`.
+    A stronger c>=3 family cancels every negative-tail row through scalar depth:
+    with `c|d`, `c<m<3c/2`, `s=(3c-m)L`, and the negative index
+    `ell_2=2m-3c`, the exact factor `F_theta` has zero z^2 and z^3
+    coefficients, while its first possible pole is z^4 beyond depth `5cL`.
+    Replay: `check_nonprimitive_all_c_delayed_jet_cancellation.py`. This is
+    still a zero-scalar formal endpoint control; the full bracket system must
+    exclude a required nonzero scalar carrier.
     A distinct quotient-Hankel producer is also falsified: for
     `rem_D(LJ+F)=mu*W`, solvability is exactly `gcd(D,L)|(mu*W-F)`; when
     `gcd(D,L)=1`, maximal-degree `W` is unrestricted. The exact nonprimitive
@@ -1039,6 +1046,15 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     is nonzero, so corrections from `x^3` cannot repair it. Other completions
     with the same first endpoint jet remain open. Replay:
     `check_endpoint_normal_original_plane_obstruction.py`.
+    A full-Keller polynomial-chart theorem now forces
+    `G^(a-i)|A_i` and `G^(b-j)|B_j` for all `i<a,j<b` whenever
+    `A=x^(ad)P(x,w/x), B=x^(bd)Q(x,w/x)` are polynomial, have endpoint values
+    `G^a,G^b`, and `J(P,Q)=1`. It therefore excludes the two-ended hostile
+    family’s `A_1=w^(ad-1)` at every simple root of `w^d+1`, including changes
+    to its free `Y`-linear plane jet. This closes the first-order tangency
+    bridge only under the explicit chart hypotheses; applying it to the full
+    arbitrary source/descent branch and controlling later defects remain open.
+    Replay: `check_polynomial_chart_keller_endpoint_divisibility.py`.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect
