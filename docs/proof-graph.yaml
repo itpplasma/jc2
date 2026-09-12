@@ -244,6 +244,12 @@ nodes:
     depends_on: [direct-two-ended-nonprimitive-intersection, direct-full-d-adic-state]
     result: the unscaled first-order retained-polynomial relation is J^(e*(2c-1)/c) | C P'(J^(e/c)); factoring P' at its lowest active mode gives J^((e/c)*max(0,2c-m)) | C, and the exact hatted replacement is the delayed convolution over rows s+(3c-ell)d*Delta/c
     boundary: the unscaled relation is one-end and conditional on no canonical-tail pole cancellation; hatted modes occur in distinct delayed rows and marked descent is exactly saturated, so no global product-divisibility or c-th-power descent follows
+  - id: direct-nonprimitive-hatted-delay-collision
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_nonprimitive_hatted_delay_collision.py]
+    depends_on: [direct-nonprimitive-first-retained-mode-valuation]
+    result: "exact c=2 controls show the delayed row is nontriangular: a negative Magnus column cancels the first positive detector at x^7 with C2=K^2, and a top-column quadratic term cancels the simple pole at x^6 while leaving a double pole; the generic collision is the simultaneous m-column linear and (3/8)K^(-c)C_s^2 top response at s+(3c-m)L=2s"
+    boundary: formal hatted positive-expression control only; it is not a full Keller branch, and later slices, canonical tails, carries, and nonlinear completion remain open
   - id: direct-nonprimitive-order-resonances
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/nonprimitive-endpoint-order-resonances.md

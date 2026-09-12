@@ -985,6 +985,15 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     primitive coprime endpoint digits. The live arbitrary-p,q cases are now
     non-coprime modes, collisions/earlier nonlinear forcing, and separate
     endpoint/source/descent identification.
+    The c_*>1 delayed strip has a concrete row-collision control: for an
+    active retained mode m and L=d*Delta/c, choose the first normal slice at
+    `s=(3c-m)*L`. At row `2s`, the m-column linear term meets the top-column
+    quadratic term `(3/8)*K^(-c)*C_s^2`; for `K=w^B` this is a nonzero
+    negative Laurent contribution. Exact c=2 controls further show a negative
+    Magnus column can cancel the first detector, and a nonlinear top term can
+    cancel a simple pole while leaving a double pole. Thus unqualified
+    triangular isolation is refuted. Replay:
+    `check_nonprimitive_hatted_delay_collision.py`.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect

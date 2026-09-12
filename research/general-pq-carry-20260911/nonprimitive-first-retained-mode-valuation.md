@@ -213,6 +213,66 @@ The last term is a genuine `K^(-3)` detector, but it appears five delay units
 after the top response and can meet later slices, nonlinear terms and
 canonical tails. It is not the isolated unscaled `a1*C_s/K^3` equation.
 
+## 4.1. Exact delayed-row collision controls
+
+The delayed convolution has a reusable hostile collision. Let `m` be any
+active retained index with `1<=m<3c`, and put
+
+    s=(3c-m)L,
+    n=2s.
+
+Take `C_s!=0` as the first nonzero normal slice (`C_j=0` for `j<s`) and set
+all later slices to zero for this local control. The `m`-column linear term
+occurs at row `n` and is
+
+    (m*a_m/(2c))*K^(m-2c)*C_s.                          (18)
+
+At the same row, the top column `a_(3c)=1` contributes its quadratic binomial
+term
+
+    binom(3/2,2)*K^(-c)*C_s^2
+      =(3/8)*K^(-c)*C_s^2.                               (19)
+
+There is no order-separation argument that removes (19): it uses the same
+first slice `C_s`, and `s+(3c-m)L=2s`. For the lowest possible retained mode,
+`m<2c`, both displayed terms have a negative Laurent part for a monomial
+`K=w^B`; their powers are distinct because `m!=c`. If `m>=2c`, the top term
+`(19)` still has a nonzero negative part.
+
+Two exact `c=2` controls show that this is not only an order-counting issue.
+Take `d=2`, `beta=3`, `Delta=L=1`, and `K=w^3+w`.
+
+First, with
+
+    Ahat=K^4+x^2K^2,
+    Shat=Ahat^(3/2)+x^5*Ahat^(1/4)-(1/4)*x^7*Ahat^(-1/4),
+
+the first delayed row is `x^7`. The positive detector from the `Ahat^(1/4)`
+column is `1/(4K)`, while the negative column contributes `-1/(4K)`.
+They cancel exactly, and the top-column terms through `x^7` are polynomial.
+Thus every canonical negative row through `x^7` vanishes although
+`C_2=K^2!=0` and `K^3` does not divide `C_2`.
+
+Second, with
+
+    Ahat=K^4+x^3*(w-K),
+    Shat=Ahat^(3/2)+x^3*Ahat^(3/4),
+
+the first delayed row is `x^6`. The mode's simple-pole part is `3w/(4K)`;
+the top quadratic term has negative part
+
+    -3w/(4K)+3w^2/(8K^2).
+
+The simple-pole row cancels, while the double-pole row remains. Earlier
+negative rows vanish. These controls satisfy `deg C_s<9` and the marked
+descent bound in this local chart; they are formal hatted-expression controls,
+not Keller branches.
+
+Therefore earlier normal-slice vanishing alone cannot justify triangular
+isolation. A valid first-retained-mode theorem must exclude these collisions or
+compute every same-row contribution, including negative columns, carries and
+nonlinear forcing.
+
 The first unsupported implication for a global closure is therefore the
 triangular isolation theorem: at the first row containing the lowest retained
 mode, control all other delayed slices, nonlinear terms and canonical tails,
