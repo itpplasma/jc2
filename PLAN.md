@@ -1434,6 +1434,20 @@ Keller-sheet fixed-field invariance. Replay:
 `check_g1_global_different_action_obstruction.py`; details:
 `g0-g1-vertical-kernel-invariant.md`.
 
+The minimal-polynomial lane adds one exact conditional separation. If a
+finite retained value lies in the exact Kummer field `C(P^(1/p))`, its deck
+stabilizer gives the full generated field and the normalized different is
+supported only at `P=0,infinity`; interior zeros of its minimal-polynomial
+discriminant are even index/collision factors. The control
+`U=Y(P-a)^M`, `Y^2=P`, has discriminant `4P(P-a)^(2M)` with arbitrary
+interior multiplicity but no interior branch. Therefore the missing premise
+is global identification of the actual complete Magnus object with the exact
+Kummer field across moving-`D`, singular and discriminant strata. This
+preserves the full conjugate field, inertia/different, and order-index data
+that local Newton/carry forms lose; it does not provide that identification.
+Replay: `check_full_kummer_stabilizer_descent.py`; details:
+`g0-g1-vertical-kernel-invariant.md`.
+
 The common-Magnus flux bridge is now falsified by an exact coupled two-digit
 control. At `p=3,q=5,beta=2`, with `D=t^2+d`, `C_1=t`, and
 `C_0=lambda*t+mu`, a finite common support can be chosen so the complete
