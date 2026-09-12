@@ -1272,6 +1272,34 @@ invariance alone. The remaining G0 task is simultaneous cancellation in the
 Laurent/hatted discriminant and singular strata. Replay:
 `check_laurent_hatted_collision_countercontrol.py`.
 
+The first L1 Fitting/discriminant proposal is now falsified at the collision
+block level. For every `beta>=3`, the exact coefficient `H_beta` of the wrapped
+multi-digit carrier has a non-coordinate component meeting the digit torus
+`(C*)^3`; after square-free reduction its generic point is smooth. Hence the
+reduced Jacobian/Fitting support of the natural complete `p=4` pre-scalar carry
+map does not contain the generic `H_beta=0` cancellation divisor, and the
+digit-zero boundary cannot absorb it. A useful eliminant must impose `H_beta=0` together
+with the full linked pre-scalar equations, retaining its torus and singular
+components; no carry-map discriminant relation supplies that elimination.
+This is a universal obstruction, not a complete pre-scalar survivor or Keller
+pair. Replay: `check_fitting_discriminant_collision_obstruction.py`; details:
+`fitting-discriminant-collision-obstruction.md`.
+
+The all-column source-layer calculation now sharpens this obstruction. For the
+same Laurent digit family, every Magnus column at source degree `z^(beta-1)`
+combines into one Laurent polynomial `K_beta(D)`, and the source components of
+`R_1,R_2,R_3,R_4` are four consecutive coefficients of it. The recorded
+`r=2*beta-5` carrier is only one summand. Whenever `beta` is not divisible by
+four, the effective column `r=beta-4` has maximum `D`-degree exactly at the
+carrier coefficient and therefore cancels that summand without changing the
+three preceding source-layer rows. This is an exact non-saturation control,
+not a complete pre-scalar survivor: lower source layers, the normalized top
+mode, post-scalar rows, endpoints and plane attachment remain. The first
+missing theorem is consequently cross-source-layer forcing of this fourth
+coefficient, not noncancellation of `H_beta`. Replay:
+`check_laurent_hatted_all_column_source_jet_normal_form.py`; details:
+`laurent-hatted-all-column-source-jet-normal-form.md`.
+
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
 `T_n,T_(n+beta),T_(n+2beta),...`; an exact depressed control `A=t^(beta*p)`
@@ -1338,16 +1366,16 @@ insufficient. Replay:
 `check_two_ended_source_kummer_projector_countercontrol.py` and
 `check_two_ended_endpoint_regularity_countercontrol.py`.
 
-The G1 escalation also corrected the derivation interface. For a putative
-algebraic attached `T` with `D_Q(T)=c`, minimal-polynomial differentiation
-reduces its residual extension to a finite cover of the `P`-line; any finite
-ramification produces a pole of `D_P` on the normalized pullback. This would
-prove plane-field membership if preservation of the full affine normalization
-were established. The actual finite Magnus object `S=sum a_r P^(r/p)` instead
-has `D_Q(S)=0`, not the `D_Q(T)=1` premise of the Keller-kernel consumer, and
-its auxiliary Kummer ramification lies over an affine source divisor rather
-than an original dicritical valuation. Thus the fixed-field attachment remains
-open. Replay:
+The G1 escalation gives a finite-ramification interface: for an algebraic
+attached `T` with `D_Q(T)=c`, minimal-polynomial differentiation reduces its
+residual extension to a finite cover of the `P`-line; any finite ramification
+produces a pole of `D_P` on the normalized pullback. The apparent normalization
+issue for the Magnus object is harmless when its polynomial part is the Keller
+coordinate `Q`: if `S=Q+S_-`, use `T~=Q+S`, so `D_Q(T~)=1` and plane-field
+membership/affine poles are unchanged. The true missing premise is exact
+complete-tail identification in the original plane field plus affine pole
+control; auxiliary Kummer ramification still lies over an affine source
+divisor rather than an original dicritical valuation. Replay:
 check_auxiliary_ramification_fixed_field_obstruction.py.
 
 The characteristic/Puiseux lane gives a second exact G1 boundary: the selected

@@ -197,6 +197,12 @@ nodes:
     depends_on: [direct-unscaled-source-polynomial-chart-closure, direct-full-d-adic-state]
     result: for every beta>=3, a source-invariant Laurent digit U=z*t^(beta-1) at alpha=1,p=4 creates colliding multi-digit terms in r=2*beta-5 whose canonical wrap reaches the forced R4 carrier while remaining invisible to R1,R2,R3; the hatted digits remain polynomial and strictly sub-D4 at infinity
     boundary: a partial block hostile control, not a complete pre-scalar solution, Keller pair, endpoint pair or plane descent; it falsifies carry-free extension from hatted polynomiality/source invariance alone
+  - id: direct-fitting-discriminant-collision-obstruction
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/fitting-discriminant-collision-obstruction.md, research/general-pq-carry-20260911/check_fitting_discriminant_collision_obstruction.py]
+    depends_on: [direct-laurent-hatted-collision-countercontrol, direct-full-d-adic-state]
+    result: for every beta>=3 the wrapped collision coefficient H_beta has a non-coordinate component meeting the digit torus; its reduced generic point is smooth, so the scalar carry-map Jacobian/Fitting support does not contain the cancellation divisor or reduce it to digit-zero strata
+    boundary: this falsifies only the carry-map discriminant/Fitting shortcut; a full linked-column eliminant may still cut H_beta=0, and discriminant/singular/zero-resultant strata plus endpoints and plane descent remain open
   - id: direct-long-bracket-row-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/long-bracket-row-countercontrol.md, research/general-pq-carry-20260911/check_long_bracket_row_countercontrol.py]
@@ -311,8 +317,8 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/auxiliary-ramification-fixed-field-obstruction.md, research/general-pq-carry-20260911/check_auxiliary_ramification_fixed_field_obstruction.py]
     depends_on: [direct-keller-kernel-complete-tail-obstruction, direct-full-kummer-stabilizer-descent]
-    result: an algebraic element with D_Q(T)=c reduces to a finite cover of the P-line, whose finite ramification gives a D_P pole on the normalized pullback; the actual finite Magnus object is D_Q-constant rather than a D_Q(T)=1 kernel consumer, and its auxiliary Kummer ramification is affine rather than dicritical
-    boundary: preservation of the full affine normalization and attachment of an auxiliary ramification valuation to the original plane map remain unproved; no plane-field membership or JC2 resolution follows
+    result: an algebraic element with D_Q(T)=c reduces to a finite cover of the P-line, whose finite ramification gives a D_P pole on the normalized pullback; the apparent D_Q(S)=0 versus D_Q(T)=1 mismatch for S=Q+S_- is repaired by shifting to T~=Q+S, while auxiliary Kummer ramification remains affine rather than dicritical
+    boundary: exact complete-tail identification in the original plane field, preservation of the full affine normalization and attachment of an auxiliary ramification valuation to the original plane map remain unproved; no JC2 resolution follows
   - id: direct-dadic-infinity-not-dicritical
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/dadic-infinity-not-dicritical.md, research/general-pq-carry-20260911/check_dadic_infinity_not_dicritical.py]
