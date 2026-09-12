@@ -99,9 +99,10 @@ def main():
     assert sp.degree(sp.gcd(G, r), w) > 0
     assert sp.rem(K, G, w) != 0
     assert sp.factor(sp.cancel(K / G)) == 5 * gamma**2 * (5 * w - 4) / (3 * w**3)
-    z, t, zeta = sp.symbols("z t zeta")
     for value in (G, r, q, n):
         assert source_invariant(value, beta=5, alpha=1)
+    assert reduce_gamma(n**2 - G * q) == 0
+    assert reduce_gamma(q**3 - 36 * G * r**2) == 0
 
     # Non-scalar resonant hostile family: T does not divide D although K/G
     # is polynomial.  This keeps the resonant alternative separate instead
@@ -114,6 +115,10 @@ def main():
     assert sp.rem(D, T, w) != 0
     assert sp.rem(K, G, w) == 0
     assert sp.factor(sp.cancel(K / G)) == sp.Rational(580, 3) * gamma**2 * w**24
+    assert reduce_gamma(n**2 - G * q) == 0
+    assert reduce_gamma(q**3 - 36 * G * r**2) == 0
+    for value in (G, r, q, n):
+        assert source_invariant(value, beta=57, alpha=29)
 
     print("scalar-coincidence Sigma divisibility: exact replay passed")
     print("scalar zero-resultant case: G divides K")
