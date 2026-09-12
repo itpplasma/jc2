@@ -264,6 +264,12 @@ nodes:
     premise: the complete retained element T(Y)=B+S_- is an identified rational Kummer element in the original-plane fraction field
     result: exact deck stabilizer gives C(A,T)=C(Y^g), and monic integrality plus plane normality descends Y^g; finite Laurent support gives g=gcd(N,E), while general rational tails require exact deck equality and all nontrivial Fourier projections must vanish for base-field membership
     boundary: does not prove the full-element identity, plane-field membership, or Kummer-character annihilation; source invariance and endpoint regularity alone are explicitly insufficient
+  - id: direct-two-ended-source-kummer-character-gap
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/two-ended-source-kummer-character-gap.md, research/general-pq-carry-20260911/check_two_ended_source_kummer_character_gap.py]
+    depends_on: [direct-full-kummer-stabilizer-descent, direct-source-character-finite-support-annihilator]
+    result: finite Laurent Kummer projectors with endpoint pole windows vanish whenever source invariance leaves no allowed residue class; vanishing for every nontrivial character gives Kummer invariance
+    boundary: conditional on global finite support and pole budgets for the complete tail; endpoint regularity and source covariance do not establish those premises, and original-plane fixed-field identification remains separate
   - id: direct-keller-kernel-complete-tail-obstruction
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/keller-kernel-complete-tail-obstruction.md, research/general-pq-carry-20260911/check_keller_kernel_complete_tail_obstruction.py]
@@ -499,6 +505,12 @@ nodes:
     depends_on: [direct-balanced-spectral-kummer-class]
     result: on the nodal family v^2=x(x-a^2)^2 and its cuspidal limit, the Kummer root W=s has endpoint-supported divisor and W^2=x but fails the normalization-to-singular-ring conductor gluing condition
     boundary: exact singular auxiliary control only; endpoint valuation parity does not imply plane/spectral-ring membership, and no smooth Picard rigidity or terminal JC2 conclusion is used
+  - id: direct-singular-spectral-kummer-character-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/singular-spectral-kummer-character-countercontrol-20260912.md, research/general-pq-carry-20260911/check_singular_spectral_kummer_character_countercontrol.py]
+    depends_on: [direct-singular-spectral-conductor-gluing-countercontrol]
+    result: on the cusp normalization x=s^2,v=s^3, every odd W_m=s^m with m>=3 lies in the conductor and singular ring, has endpoint-supported divisor and W_m^2=x^m, but retains a nontrivial Kummer projector; a distinct odd source action fixes W_m
+    boundary: exact hostile singular control, not a Keller pair; conductor membership, endpoint support and source invariance still do not imply base-field or original-plane descent, so a pole budget or plane-membership condition is required
   - id: direct-beta5-a3-next-jet
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a3-next-jet.md, research/general-pq-carry-20260911/check_beta5_a3_next_jet.py]
@@ -585,6 +597,12 @@ nodes:
     depends_on: [direct-universal-balance-sigma-transport]
     result: for k!=rho, the exact order-rho congruence has the coefficient-free obstruction gcd(G,G')|K_rho; a source-compatible resonant family has G|K_rho and defeats T|D, T*rad(T)|D, and every fixed-power derivative-gcd repair
     boundary: pre-scalar transport hypotheses and saturated leading data are conditional; the control is not a Keller branch and leaves opposite-end, higher-jet, character, and original-plane descent inputs open
+  - id: direct-two-sigma-order-factor-repair
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/non-scalar-sigma-gcd-invariant-20260912.md, research/general-pq-carry-20260911/check_non_scalar_sigma_gcd_invariant.py]
+    depends_on: [direct-non-scalar-sigma-gcd-invariant]
+    result: if the same saturated factor data have G-divisible first Sigma corrections at two distinct orders rho, each T-prime is nonresonant for at least one order and the valuation forces T*rad(T)|D
+    boundary: conditional on producing two independent G-divisible Sigma rows; the current one-row transport does not supply this premise, and no plane descent or unrestricted JC2 result follows
   - id: direct-scalar-coincidence-sigma-divisibility
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/scalar-coincidence-sigma-divisibility.md, research/general-pq-carry-20260911/check_scalar_coincidence_sigma_divisibility.py]

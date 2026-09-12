@@ -453,6 +453,17 @@ This repair does not construct the exact `T`, identify the global
 source/Kummer fixed subgroup, or prove its two-ended projector vanishing; the
 nonprimitive lane remains OPEN.
 
+A conditional two-ended character-gap criterion now sharpens the required
+projector step. On each normalized Kummer component, if every nontrivial
+projector has finite form `Y^j sum(c_k z^k)`, endpoint pole budgets give the
+interval `-b0-j*s0 <= k <= binf+j*sinf`, while source invariance gives
+`k+kappa*j=0 mod beta`. An empty residue-class interval annihilates that
+projector, and empty intervals for all nontrivial characters imply Kummer
+invariance. This is exact lattice counting, but the finite-support, global
+pole-budget and simultaneous fixed-field premises remain unproved for the
+actual complete tail. Replay:
+`check_two_ended_source_kummer_character_gap.py`.
+
 For the cheapest nonprimitive beta5 `e=2` endpoint, retained now only as a
 regression/stress-test model, the first retained-column variation couples
 directly to zero negative tail. With `A=J^4+epsilon C` and all constants
@@ -955,6 +966,17 @@ zero-resultant factors. The non-scalar nonresonant and resonant leading
 controls in that replay show why this implication cannot be extended by
 continuity to `k!=rho`.
 
+There is nevertheless a conditional two-row repair. For fixed saturated data,
+the primewise resonance coefficient
+`c_rho=(rho-delta)d+(3rho-4delta)t` has nonzero slope `d+3t` in `rho` at
+every prime of `T`. Thus two distinct Sigma orders for which `G|K_rho` holds
+cannot both be resonant at a given `T`-prime; the nonresonant valuation then
+forces `ord_pi(D)>=ord_pi(T)+1`, hence `T*rad(T)|D`. This is a genuine
+family-level factor cut, but its missing premise is now sharply isolated:
+produce two independent `G`-divisible Sigma rows for the same factor data.
+The resonant one-row family remains a hostile control. Replay:
+`check_non_scalar_sigma_gcd_invariant.py`.
+
 A stratum-preserving CAS campaign emits the complete beta5 square and bracket
 ideals through scalar depth at a marked `T`-root. SymPy constructs exact rows
 under `uv`; Singular performs modular reconnaissance. Every nonzero assumption
@@ -1014,6 +1036,16 @@ The cusp limit `v^2=x^3` retains the same failure. Thus any spectral descent
 theorem must control conductor gluing characters in addition to endpoint
 valuations; replay:
 `check_singular_spectral_conductor_gluing.py`.
+
+A stronger singular control survives that repair. On the cusp normalization
+`x=s^2,v=s^3`, every odd `W_m=s^m` with `m>=3` already lies in the conductor
+`s^2*C[s]` and in the singular ring `C[s^2,s^3]`, has endpoint-supported divisor
+and satisfies `W_m^2=x^m`, yet its Kummer projector is nonzero. A separate odd
+source chart fixes `W_m` while the Kummer involution changes its sign. Therefore
+conductor membership plus endpoint support plus source invariance still do not
+give base-field descent; a pole budget, degree inequality, or plane-membership
+condition must enter explicitly. Replay:
+`check_singular_spectral_kummer_character_countercontrol.py`.
 
 The only normal-order interval where this conclusion need not hold is
 

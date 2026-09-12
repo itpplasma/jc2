@@ -78,6 +78,20 @@ def main():
             assert sp.rem(D, T, domain=sp.QQ) != 0
             assert sp.rem(D, T * w, domain=sp.QQ) != 0
 
+            # A T-prime can be resonant for at most one Sigma order: the
+            # coefficient c_rho is affine with positive slope d+3*t.
+            d_pi, t_pi = 4 * a, 8 * a
+            rho_1, rho_2 = 36 * a, 37 * a
+            c1 = (rho_1 - delta) * d_pi + (3 * rho_1 - 4 * delta) * t_pi
+            c2 = (rho_2 - delta) * d_pi + (3 * rho_2 - 4 * delta) * t_pi
+            assert c1 == 0
+            assert c2 != 0
+            assert c2 - c1 == (rho_2 - rho_1) * (d_pi + 3 * t_pi)
+            # At the nonresonant order the exact valuation is d-t-1<0,
+            # so this family cannot satisfy G|K at both orders.
+            K2 = sigma_leading(D, T, delta, rho_2)
+            assert not divides(G, K2)
+
             # The natural primitive source chart fixes x and w under its
             # deck action, so these polynomial leading data are source-fixed.
             beta = Ldeg + 28 * a

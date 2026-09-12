@@ -118,3 +118,28 @@ Non-claims: no unrestricted producer theorem, no Keller pair, no polynomial
 descent, and no terminal JC2 result.
 
 Replay: `check_non_scalar_sigma_gcd_invariant.py`.
+
+## 5. Two independent Sigma orders repair the factor cut
+
+There is one clean conditional repair of the resonant obstruction. Keep the
+same fixed saturated data and suppose that `G | K_rho` is available for two
+distinct orders `rho_1` and `rho_2`. At a prime `pi | T`, with
+
+    d = ord_pi(D),  t = ord_pi(T),
+    c_rho = (rho-delta)d + (3rho-4delta)t,
+
+the resonance equation `c_rho=0` is affine in rho with nonzero slope
+`d+3t`, because `t>0`. Hence a given `T`-prime is resonant for at most one
+Sigma order. At least one of the two orders is nonresonant, and (16) then gives
+
+    ord_pi(K_rho/G) = d-t-1.
+
+The assumed divisibility makes this order nonnegative, so `d >= t+1` at every
+prime of `T`. Consequently
+
+    T * rad(T) | D.                                    (21)
+
+This is a family-level transport repair, but it is conditional on producing
+two independent `G`-divisible Sigma rows for the same factor data. The current
+single-row equations do not provide that premise, and the resonant family in
+Section 3 shows why one row cannot be substituted for it.
