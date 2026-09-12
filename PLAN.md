@@ -337,6 +337,16 @@ followed by a valid comparison of the zero and infinity local jets. Replay:
 The zero and infinity deformation coefficients are different local jets, so
 this does not yield a product divisibility or global power descent.
 
+A conditional repair isolates the exact nonprimitive missing premise. If the
+complete retained expression `B+S_-` lies in the original-plane fraction
+field, the gcd of the common-power exponents descends `Y^g` by field equality
+and normality. In particular, a `c_*=2` branch with any odd retained mode
+descends the fourth root; larger gcd reduces to a smaller stratum. This cannot
+yet be applied because rationality and pole cancellation of the negative tail
+are unproved. The exact survivor `A=J^4+epsilon J^3`, `P=Y^6+Y^5` develops
+the first pole only at order six, with coefficient
+`7(64J+55)/(65536J)`. Replay: `check_common_power_field_descent.py`.
+
 For the cheapest nonprimitive beta5 `e=2` endpoint, retained now only as a
 regression/stress-test model, the first retained-column variation couples
 directly to zero negative tail. With `A=J^4+epsilon C` and all constants

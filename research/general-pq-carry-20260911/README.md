@@ -225,6 +225,11 @@ Read in this order:
     nonsquare-remainder lift whose extra `H`-jet kills the first bracket row;
     the next defect-order row is nonzero. Replay:
     `check_extra_h_jet_bracket_countercontrol.py`.
+67. `common-power-field-descent.md` — if the complete retained expression is
+    rational in the original plane, a gcd-of-exponents argument descends a
+    common power and reduces the nonprimitive stratum; a sixth-order pole
+    survivor records why tail rationality is the missing hypothesis. Replay:
+    `check_common_power_field_descent.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

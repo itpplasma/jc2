@@ -220,6 +220,13 @@ nodes:
     depends_on: [direct-two-ended-nonprimitive-intersection, direct-full-d-adic-state]
     result: the unscaled first-order retained-polynomial relation is J^(e*(2c-1)/c) | C P'(J^(e/c)); factoring P' at its lowest active mode gives J^((e/c)*max(0,2c-m)) | C, and the exact hatted replacement is the delayed convolution over rows s+(3c-ell)d*Delta/c
     boundary: the unscaled relation is one-end and conditional on no canonical-tail pole cancellation; hatted modes occur in distinct delayed rows and marked descent is exactly saturated, so no global product-divisibility or c-th-power descent follows
+  - id: direct-common-power-field-descent
+    status: CONDITIONAL-AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/common-power-field-descent.md, research/general-pq-carry-20260911/check_common_power_field_descent.py]
+    depends_on: [direct-two-ended-nonprimitive-intersection, direct-nonprimitive-first-retained-mode-valuation]
+    premise: complete retained expression B+S_- lies in the original-plane fraction field
+    result: gcd-of-exponents field equality descends Y^g by monic integrality and normality; c_*=2 with a nonzero odd retained mode has g=1, while g>1 reduces the common-power index
+    boundary: canonical tails do not yet prove complete-expression rationality or pole regularity; the result is conditional and does not close c_*>1
   - id: direct-nonprimitive-order-resonances
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/nonprimitive-endpoint-order-resonances.md
