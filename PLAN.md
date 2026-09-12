@@ -105,7 +105,13 @@ characters, both endpoints and original-plane descent remain untested. Replay:
 `check_multiple_digit_collision_countercontrol.py`. An independent `p=3,q=5`
 all-active calibration in the same replay has `R_1=R_2=0` and nonzero
 `R_3=-136t/2187` with squarefree `A`, so the collision mechanism is not tied to
-the p=4 factor pattern.
+the p=4 factor pattern. The same replay now closes one source-compatible
+`p=3,q=5,beta=2` six-mode deformation with `x=z^2`, `w=zt`, and
+`C_0=C_1=w`: an exact six-by-six minor of the `R_1,R_2` coefficient matrix is
+`20/531441`, stable through root-block cutoff 20, so those rows force every
+effective mode to vanish. This is a stratum closure only; arbitrary
+source-compatible multiple-digit states, moving `D`, endpoints and
+original-plane descent remain open.
 
 The transport boundary is now deeper than any fixed finite row budget. With
 `H=z+gamma*x/6`, `V=gamma^2*z/6+x`, `U=H*V`, `R=H*S` and
@@ -894,6 +900,22 @@ branch is therefore excluded under this explicit transport hypothesis. This
 contains the beta5 `a=15` mechanism, where the tangent normal form puts the
 transport term in the kernel, but it is not yet a universal `G`-divisibility
 theorem.
+
+The scalar coincidence can now be repaired uniformly. If `k=rho` and the
+pre-scalar rows satisfy `B in x^rho`, then the indicial equation for
+`Z=NQ-6HR` is
+
+    -delta*G*z_m' +(rho-m)*G'*z_m=0.
+
+Primitivity of `G` eliminates every fractional power, leaving only the exact
+tangent mode `Z=lambda*x^(rho-delta)H (mod x^rho)`. Therefore
+`G|[x^rho]L_H(Z)` and the transport identity forces
+`G|[x^rho]K` without using the opposite endpoint. This is recorded and
+replayed in `scalar-coincidence-sigma-divisibility.md` and
+`check_scalar_coincidence_sigma_divisibility.py`. It retains repeated and
+zero-resultant factors. The non-scalar nonresonant and resonant leading
+controls in that replay show why this implication cannot be extended by
+continuity to `k!=rho`.
 
 A stratum-preserving CAS campaign emits the complete beta5 square and bracket
 ideals through scalar depth at a marked `T`-root. SymPy constructs exact rows

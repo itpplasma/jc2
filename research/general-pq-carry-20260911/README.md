@@ -102,7 +102,11 @@ Read in this order:
     specialization.
 34. `balanced-twisted-cubic-cone.md` — the equivalent twisted-cubic cone and
     its normal-deformation interpretation for the higher-jet problem.
-35. `balance-degree-quantization.md` and `primitive-balance-factor-degree-lattice.md`
+35. `scalar-coincidence-sigma-divisibility.md` — at the scalar coincidence,
+    the pre-scalar transport equation forces the first Sigma correction to be
+    divisible by the primitive leading carrier, including zero-resultant
+    factors; non-scalar resonances remain separate.
+36. `balance-degree-quantization.md` and `primitive-balance-factor-degree-lattice.md`
     — finite degree and factor-type ladders for every primitive higher-band
     balance, including the beta5 and beta7,s15 collapses.
 36. `primitive-zero-lambda-beta5-a6-first-jet-alignment.md` — corrected

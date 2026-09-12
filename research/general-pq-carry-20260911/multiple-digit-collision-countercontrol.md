@@ -91,7 +91,31 @@ so the collision is not explained by a repeated factor of `A`. This second
 calibration confirms that all-active digit collisions are already present in
 the smallest nontrivial full digit state.
 
-## 4. Boundary
+## 4. Source-compatible p=3 variant is eliminated
+
+For the same `p=3,q=5,beta=2` state, impose the source chart
+`x=z^2`, `w=zt` and replace the coefficient-algebra digits by
+
+    D=t^2+1,
+    C_0=C_1=zt=w.                                     (8)
+
+This makes `A` source-invariant and gives polynomial hatted digits
+`x^(3-h)w`. Using all effective modes `r=-2,-1,1,2,4,5`, the coefficient
+matrix of the first two canonical blocks has an exact nonzero minor with rows
+
+    (R_1,1), (R_1,z^2), (R_1,z^4),
+    (R_1,tz), (R_1,tz^3), (R_2,1),                     (9)
+
+and columns in the displayed mode order:
+
+    det = 20/531441.                                   (10)
+
+Consequently `R_1=R_2=0` forces all six effective Magnus coefficients to
+vanish, so it cannot coexist with the normalized top coefficient `a_5=1`.
+This closes this specific source-compatible deformation; it does not extend
+to arbitrary source-compatible digit states.
+
+## 5. Boundary
 
 This is not a source-compatible Keller pair and is not a counterexample to
 JC2. It is an exact hostile control for the weaker implication
