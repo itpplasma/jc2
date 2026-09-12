@@ -1354,6 +1354,29 @@ pre-row plus affine-pole/source-descent coupling. Replay:
 `check_source_dependent_d_carrier_degree_countercontrol.py`; details:
 `source-dependent-d-carrier-degree-countercontrol.md`.
 
+A valuation-cone theorem now deletes that one-active moving-`D` stratum before
+the scalar row. For `p=2,beta=3,C_0=c(z)t^2,D=t^3+d(z)`, if
+`3*ord(c)+2*ord(d)<0` and `3*ord(c)-4*ord(d)>0`, the lowest `R_1` coefficient
+of each positive odd Magnus column is triangular in the column index. Thus
+`R_1=0` kills all positive odd columns, while even and negative columns cannot
+contribute the relevant `t` terms; consequently `[t]R_2=0`. The source
+countercontrol lies inside this strict cone and is rejected once the full
+`R_1` equations are imposed. This is a family-level valuation deletion, not a
+general moving-`D` theorem. Replay:
+`check_source_dependent_d_p2_beta3_valuation_closure.py`; details:
+`source-dependent-d-p2-beta3-valuation-closure.md`.
+
+The canonical carry recursion also has a universal scalar-flux form. On the
+complete pre-scalar locus, `R_p` is the monic remainder of
+`Q_(p+1)+(1/p)sum_h h*C_h*Q_(h+1)`, with the quotient classes coming from the
+single full Magnus generating series. This works for arbitrary `p,q,beta`,
+moving `D`, independent digits and all zero/discriminant strata. An explicit
+source-invariant moving/non-squarefree raw-block control shows that carry
+recursion plus the boundary syzygy alone is split-surjective onto the scalar
+carrier. The exact missing producer is therefore the carrier projection of
+this flux, using common-Magnus origin plus endpoint/plane constraints. Details:
+`research/general-pq-carry-20260911/scalar-carry-flux-invariant.md`.
+
 The universal first-variation calculation now compresses every moving-`D`
 and multi-digit source-layer direction into one operator. At a base state with
 `R_1=...=R_(p-1)=0`, the first-layer rows are the `D`-adic blocks of

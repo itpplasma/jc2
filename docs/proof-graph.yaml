@@ -251,6 +251,18 @@ nodes:
     depends_on: [direct-one-active-c0-constant-d-closure, direct-full-d-adic-state]
     result: a p=2 beta=3 Laurent moving-D state has an exact mixed c^5*d^2 carrier that becomes source-linear for c=z,d=z^(-2), so one-variable rational-map degree cannot control source-dependent D
     boundary: method discriminator only; pre-scalar rows, affine pole regularity, endpoint coupling, several digits and original-plane descent remain open
+  - id: direct-source-dependent-d-p2-beta3-valuation-closure
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/source-dependent-d-p2-beta3-valuation-closure.md, research/general-pq-carry-20260911/check_source_dependent_d_p2_beta3_valuation_closure.py]
+    depends_on: [direct-source-dependent-d-carrier-degree-countercontrol, direct-full-d-adic-state]
+    result: in the p=2 beta=3 one-active state C_0=c(z)t^2,D=t^3+d(z), the strict valuation cone 3 ord(c)+2 ord(d)<0 and 3 ord(c)-4 ord(d)>0 makes R_1 triangular in every positive odd column and forces [t]R_2=0
+    boundary: valuation-cone, one-digit family theorem only; equality cones, several digits, arbitrary moving D, endpoints, affine pole regularity and original-plane descent remain open
+  - id: direct-scalar-carry-flux-invariant
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/scalar-carry-flux-invariant.md]
+    depends_on: [direct-full-d-adic-state, direct-top-layer-linearized-carry-kernel]
+    result: canonical monic division and the full boundary syzygy give R_p=rem_D(Q_(p+1)+(1/p)sum_h h*C_h*Q_(h+1)) on the complete pre-scalar locus, for arbitrary p,q,beta and all retained strata
+    boundary: carry recursion and the syzygy alone do not annihilate the flux; a common-Magnus, two-ended and original-plane theorem must kill its required carrier projection or force degree loss
   - id: direct-top-layer-linearized-carry-kernel
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md
