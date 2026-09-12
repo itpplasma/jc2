@@ -172,6 +172,18 @@ structural outputs do not collapse the defect; the missing bridge is universal
 intermediate-bracket transport on this pure-monomial/Kummer-degenerate stratum.
 Replay: `check_pure_monomial_infinity_balance_countercontrol.py`.
 
+The pure-monomial exception has a conditional attained-slope repair. Let
+`sigma_c=max deg_z(u_k)/k` over the first nonzero lower coefficients of the
+2:3 square-core `A=t^(2g)+sum u_k(z)t^(2g-k)`. Under the source character,
+the scalar row, and the square-core leading relation, the constant/linear
+coefficient bracket gives
+`sigma_c>=beta/(3g)>Delta/(5g-1)`. The first attained lower face is therefore
+nonmonomial, so the ordinary deck argument applies there with denominator
+`h<=g`; in the prescribed pure-monomial branch `theta_c>=1/g` and
+`M_k<=max(0,k-rho_0-floor(k/g))`. This restores a finite support polytope but
+does not empty it or replace intermediate transport. Full scope:
+`research/general-pq-carry-20260911/attained-infinity-slope-reduction.md`.
+
 A separate moving-spectral hostile control now shows that even the nonzero-
 resultant Kummer stratum is not ambient-square rigid. For
 `(alpha,beta,d)=(3,4,10M)`, an explicit family has marked plane descent,

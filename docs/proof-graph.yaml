@@ -222,10 +222,10 @@ nodes:
     boundary: one-end one-order hostile family only; no universal transverse-rank theorem or Keller obstruction follows
   - id: direct-two-ended-normal-support
     status: AUTHOR-PROOF-review-pending
-    file: research/general-pq-carry-20260911/two-ended-normal-defect-support.md
+    files: [research/general-pq-carry-20260911/two-ended-normal-defect-support.md, research/general-pq-carry-20260911/attained-infinity-slope-reduction.md]
     depends_on: [direct-full-d-adic-state]
-    result: coefficient k of N has at most max(0,k-rho_0-floor(theta*k)) Laurent monomials; nonmonomial infinity slopes form a finite rational list with denominator at most g
-    boundary: applies to the actual t-polynomial normal defect only; it is not a theorem about naive canonical digit defects; pure-monomial infinity root remains separate
+    result: coefficient k of N has at most max(0,k-rho_0-floor(theta*k)) Laurent monomials; nonmonomial infinity slopes form a finite rational list with denominator at most g; under the square-core source/scalar hypotheses, the first attained lower slope in the pure-monomial branch is nonmonomial with theta_c>=1/g and gives M_k<=max(0,k-rho_0-floor(k/g))
+    boundary: applies to the actual t-polynomial normal defect only; it is not a theorem about naive canonical digit defects; the attained-slope repair still assumes the square-core leading relation and does not empty the residual support or supply intermediate transport
   - id: direct-two-ended-support-total-criterion
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/two-ended-support-total-criterion.md, research/general-pq-carry-20260911/check_two_ended_support_total_criterion.py]
