@@ -74,3 +74,38 @@ scalar row cannot coexist with these delayed cancellations before the two
 endpoint jets can be compared.
 
 Replay: `check_nonprimitive_all_c_delayed_jet_cancellation.py`.
+
+## Exact weighted-bracket obstruction for the displayed ansatz
+
+The displayed cancellation family cannot carry the Keller scalar even
+formally. Let `r=3c-m`, `s=rL`, and write
+
+    z=lambda*x^s*K^(m-3c),
+    Ahat=K^(2c)*(1+z),
+    Bhat=K^(3c)*F(z),
+
+where `F` is any formal series. The signed hatted weights are
+`u=2cL` and `v=3cL`. With `K'=dK/dw`, direct differentiation gives
+
+    Ahat_w=K^(2c)*(K'/K)*(2c+(m-c)z),
+    Bhat_w=K^(3c)*(K'/K)*(3cF+(m-3c)zF'),
+
+and the weighted x-derivatives use `x*z_x=s*z`. Substitution into
+
+    E=(x*Ahat_x-u*Ahat)*Bhat_w
+      -Ahat_w*(x*Bhat_x-v*Bhat)
+
+leaves the factor
+
+    L*((r*z-2c*(1+z))*(3cF+(m-3c)zF')
+      -(2c+(m-c)z)*(r*z*F'-3cF)).
+
+The coefficient of `F` and the coefficient of `F'` both vanish because
+`r=3c-m`. Hence `E=0` identically for every `F` and every nonconstant `K`.
+The delayed-jet cancellation ansatz is therefore a rank-zero formal branch,
+not a possible scalar Keller carrier. The replay checks arbitrary finite `F`
+truncations and several Laurent monomial `K` degrees.
+
+This closes the scalar-coupling question only for the displayed one-slice
+ansatz. Additional slices, other negative columns, nonlinear forcing and the
+opposite endpoint remain outside its scope.

@@ -1029,6 +1029,12 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     Replay: `check_nonprimitive_all_c_delayed_jet_cancellation.py`. This is
     still a zero-scalar formal endpoint control; the full bracket system must
     exclude a required nonzero scalar carrier.
+    The same displayed one-slice ansatz now has an exact stronger obstruction:
+    for arbitrary formal `F(z)`, its weighted hatted Jacobian bracket is
+    identically zero when `s=(3c-m)L`. Thus it cannot supply the scalar carrier
+    even before plane descent; the remaining gap is additional slices,
+    nonlinear forcing, other negative columns and opposite-end coupling.
+    Replay: `check_nonprimitive_all_c_delayed_jet_cancellation.py`.
     A new original-plane composition control realizes the residual `p=d`
     non-coprime mode with source invariance, aggregate marked jets, exact
     marked-descent saturation and genuine plane polynomial descent. In the
