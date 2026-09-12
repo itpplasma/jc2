@@ -256,6 +256,12 @@ nodes:
     depends_on: [direct-original-plane-nonprimitive-scalar-hostile-family]
     result: the hatted bracket has the exact coefficient identity C_n=sum((i-u)A_iB_j'-(j-v)A_i'B_j); after lower common columns are absorbed, the first defect is -G^(a-1)(Delta*G*Phi'+(r-b*Delta)G'*Phi), with all rational and polynomial resonance strata retained; the original-plane lambda,mu family has exact E=lambda*q*X^m*K^(q-1)K_w+mu*p*alpha*X^n*K^(p-1)*(w^beta+X^2*w^(beta-2))+lambda*mu*X^M and F=lambda*mu*w, while the positive Keller pair P=Y^h+X,Q=P^k+Y has the full bracket X^(h*(k+1))
     boundary: endpoint/source/scalar data do not determine the first nonscalar row; lower odd forcing, unmatched global Magnus constants, non-even cores, moving remainders, singular spectral components, and full four-identity descent remain open
+  - id: direct-two-ended-first-defect-transform
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/two-ended-first-defect-transform.md, research/general-pq-carry-20260911/check_two_ended_first_defect_transform.py]
+    depends_on: [direct-first-nonscalar-hatted-row, direct-two-ended-nonprimitive-intersection]
+    result: the exact chart identity is Einf(tau,zeta)=-tau^(u+v+ubar+vbar-1)E(tau^(-1),zeta/tau), so a zero monomial X^r*w^j lands in an infinity row indexed by total degree r+j; the Keller automorphism P=X+Y^2,Q=P^2+Y has nonzero zero-chart resonant Phi=2w and a constant infinity endpoint
+    boundary: unrestricted two-ended polynomial descent does not force Phi to be a common-root tangent; the control does not settle the stratum with two nonconstant proper-power endpoints and isolated-diagonal transport, and zero, constant, rational-pole, and singular strata remain separate
   - id: direct-nonprimitive-first-retained-mode-valuation
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_nonprimitive_first_retained_mode_valuation.py]

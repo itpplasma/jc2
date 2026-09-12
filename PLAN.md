@@ -1062,6 +1062,19 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    restricted first-row syzygy, not the general simultaneous-transport lemma.
    Replay: `check_first_nonscalar_hatted_row.py` and
    `check_first_nonscalar_hatted_row_controls.py`.
+   The exact zero/infinity transform is now known: if the infinity pole orders
+   are `ubar,vbar`, then
+   `Einf(tau,zeta)=-tau^(u+v+ubar+vbar-1)E(tau^-1,zeta/tau)`.
+   Thus `X^r*w^j` lands in infinity row
+   `u+v+ubar+vbar-1-r-j`; a first zero row is not an infinity row invariant.
+   The polynomial Keller automorphism `P=X+Y^2,Q=P^2+Y` has zero-chart
+   resonant class `Phi=2w!=0` but a constant infinity endpoint, proving that
+   unrestricted two-ended polynomial descent does not force a common-root
+   tangent. The remaining nonprimitive target must require and transport two
+   nonconstant proper-power endpoint jets on isolated total-degree diagonals,
+   with zero/constant and singular strata separate. Note/check:
+   `two-ended-first-defect-transform.md` and
+   `check_two_ended_first_defect_transform.py`.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
    row-recursion route;
