@@ -1084,7 +1084,8 @@ digit-discriminant components.
    infinity Newton data and spectral Kummer class to force the bounded defect
    to disappear or force degree descent. The pure-monomial control shows that
    intermediate bracket rows must be handled explicitly, including zero-
-   resultant components;
+   resultant components, while the long common-factor control through row 60
+   rules out treating row-only transport as the complete producer;
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;
