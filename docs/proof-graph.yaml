@@ -143,6 +143,12 @@ nodes:
     depends_on: [direct-full-d-adic-state, direct-endpoint-marked-factor-carry-countercontrol]
     result: under the normalized positive-column range and x-adic no-pole hypotheses, every carry-normalized tail row pulls back to zero at a proper-power endpoint; the marked factor has aggregate digit rank min(beta(d-1),Delta*d), and at first unaccounted order s=k*Delta the new tail is a_(q-k)*(G^((q-k)/d))_-^H before nonlinear forcing, with the generalized G-based mode equation
     boundary: endpoint values give zero normal information; transverse tail rank, later nonlinear rows, source characters, opposite endpoint and original-plane polynomial descent remain open
+  - id: direct-first-transverse-endpoint-tail-control
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/first-transverse-endpoint-tail-control.md, research/general-pq-carry-20260911/check_first_transverse_endpoint_tail_control.py]
+    depends_on: [direct-endpoint-pre-scalar-pullback]
+    result: in the exact (p,q,beta,Delta)=(6,9,3,1) model with H=w^3+w, G=w^3((w^2+1)^3+1), Ahat=G^2+x^4w^2((w^2+1)^3+1), the x^12 first canonical row is R1=-1/16, independent of every Magnus constant reaching that order
+    boundary: one-end one-order hostile control only; no universal transverse-rank theorem or Keller obstruction follows
   - id: direct-two-ended-normal-support
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/two-ended-normal-defect-support.md
