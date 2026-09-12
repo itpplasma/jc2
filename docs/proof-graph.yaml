@@ -159,8 +159,8 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/first-order-balanced-deformation-cokernel.md, research/general-pq-carry-20260911/check_first_order_balanced_deformation_cokernel.py, research/general-pq-carry-20260911/check_balanced_syzygy_bracket_reduction.py]
     depends_on: [direct-saturated-balance-ufd-parametrization, direct-one-step-intermediate-bracket-transport]
-    result: every order-x^h square-row solution has the exact syzygy form a=T*A, u=(3/gamma)S*A+T*L, v=(gamma^2/3)S*L with free A,L,b; tangent removal is equivalent to T^2|a, S^2|b, and D|(S(a/T^2)-T(b/S^2)); the next square row imposes D*T | D*S^3-(gamma/4)S^2A^2+(gamma^2/6)T*S*A*L-T^2L^2; the resonant 7h=4delta stratum has a first-row survivor a=u=v=0,b=1 outside the tangent image, but the next square row kills it when T is nonconstant and gcd(T,S)=1
-    boundary: scoped higher-row obstruction only; other first-order classes, simultaneous leading-pair transport, and global four-identity descent remain open
+    result: every order-x^h square-row solution has the exact syzygy form a=T*A, u=(3/gamma)S*A+T*L, v=(gamma^2/3)S*L with free A,L,b; tangent removal is equivalent to T^2|a, S^2|b, and D|(S(a/T^2)-T(b/S^2)); the next square row imposes D*T | D*S^3-(gamma/4)S^2A^2+(gamma^2/6)T*S*A*L-T^2L^2; a retained common-factor family D=T^2*S*E^2, A=(gamma/2)T*S*E, L=S^2*E/2, b=0 has exact square identity and Xi=0 first bracket row outside the tangent image; the resonant 7h=4delta stratum has a first-row survivor a=u=v=0,b=1 outside the tangent image, but the next square row kills it when T is nonconstant and gcd(T,S)=1
+    boundary: scoped first/second-square-row obstruction and exact hostile survivor only; higher bracket rows, simultaneous transport, and global four-identity descent remain open
   - id: direct-pre-scalar-tail-defect-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/pre-scalar-tail-defect-countercontrol.md, research/general-pq-carry-20260911/check_pre_scalar_tail_defect_countercontrol.py]

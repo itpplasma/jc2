@@ -86,7 +86,80 @@ This is the reduced first-order transport equation. It retains derivatives of
 the syzygy parameters and of the free remainder correction; no factor is
 divided out.
 
-## 3. Leading-pair tangent directions
+## 3. Valuation cascade
+
+Put
+
+    k=7h-4delta,
+    c=3h-2delta.
+
+For an irreducible `pi|T`, assume `pi` divides neither `D` nor `S`, and write
+`e=ord_pi(T)`, `a=ord_pi(A)`, `ell=ord_pi(L)`, and `m=ord_pi(b)`. The three
+possible lowest valuation levels in (7) are
+
+    e+a-1,
+    2e+ell-1,
+    3e+m-1,
+
+with indicial coefficients
+
+    7c*e+delta*a,
+    gamma*((13delta-21h)*e-delta*ell),
+    2*(3k*e+delta*m),                                    (8)
+
+respectively. A uniquely minimal level cannot occur with a nonzero displayed
+coefficient. In particular, if `T` is squarefree and `gcd(T,D S)=1`, then
+
+    c!=0  ==>  T divides A.                             (9)
+
+Writing `A=T B`, a second reduction modulo `T` gives
+
+    21h!=13delta  ==>  T divides S B-gamma L.            (10)
+
+For an irreducible `pi|S`, assume `pi` divides neither `D` nor `T`, and write
+`e=ord_pi(S)`. The lowest levels are
+
+    3e+a-1,
+    2e+ell-1,
+    m-1,
+
+with indicial coefficients nonzero multiples of `3e+a`, `2e+ell`, and `m`.
+Therefore
+
+    m>=min(3e+a,2e+ell).                                  (11)
+
+Consequently, once `S|b` is known, the bracket equation itself gives
+`S^2|b`. The remaining support-containment step is not automatic.
+
+Reduction of (7) modulo `S` always gives
+
+    S divides delta D T b'+k(TD'+3DT')b.                  (12)
+
+If `deg S>deg D+deg T+deg b-1`, the right side must vanish. For `b!=0` this
+integrates to
+
+    b^delta D^k T^(3k) in C^*,
+
+or, valuation-by-valuation,
+
+    delta*ord_pi(b)+k*ord_pi(D)+3k*ord_pi(T)=0.           (13)
+
+Thus `k>0` and nonconstant `D T` force `b=0`; `k=0` forces `b` constant;
+`k<0` retains the integral nonnegative valuation modes. At a prime of `D`,
+when `k!=0` and `gcd(D,T)=1`, reduction gives
+
+    rad(D) divides S^3 A-gamma T S^2 L+2T^2 b.            (14)
+
+If `D` is squarefree, `A=T B`, and
+`C=(S B-gamma L)/T`, this sharpens to `D|S^2 C+2b`.
+
+The degree condition is genuinely needed. For pairwise-coprime nonconstant
+`D,T,S`, take `delta=7`, `h=1`, so `k=-21`, and set `A=L=0`,
+`b=D^3T^9`. Then (7) vanishes exactly and `S` need not divide `b`. This is
+only a first-order differential mode; the next-square congruence above kills
+the `A=L=0` class when `T` is nonconstant and `gcd(T,S)=1`.
+
+## 4. Leading-pair tangent directions
 
 The infinitesimal changes induced by
 
@@ -106,7 +179,7 @@ Using `gamma^3=36`, these tangent corrections satisfy the square row (3).
 They are the removable leading-pair directions, not an assertion that every
 solution of (3)-(4) is tangent.
 
-## 4. Exact cokernel criterion
+## 5. Exact cokernel criterion
 
 There exist `d,t,s` with `(a,b)=(a_tan,b_tan)` if and only if
 
@@ -150,7 +223,7 @@ Thus the bracket equation may further restrict the cokernel away from the
 resonance, but it does not remove the resonant obstruction. That restriction
 is precisely part of the unresolved transport problem.
 
-## 5. Next square row kills the displayed resonant survivor
+## 6. Next square row kills the displayed resonant survivor
 
 The resonant first-row survivor does not extend through the next square row
 when `T` is nonconstant and `gcd(T,S)=1`. Allow arbitrary coefficients of
@@ -173,7 +246,7 @@ at order `x^(2h)` for every nonconstant `T` in this coprime saturated stratum.
 This is still only a local higher-row obstruction; it does not control other
 first-order classes or simultaneous corrections.
 
-## 6. General next-square congruence
+## 7. General next-square congruence
 
 For an arbitrary first-order square-row solution in the syzygy coordinates
 (6), let `H_2,N_2,Q_2` denote the order-`x^(2h)` coefficients of `H,N,Q`.
@@ -187,20 +260,79 @@ Substitution of (1) and (6) gives
       =D S^3-(gamma/4)S^2 A^2
         +(gamma^2/6)T S A L-T^2L^2.                     (15)
 
+The right side is a perfect-square completion:
+
+    r-u^2+a v
+      =D S^3-(T L-(3/gamma)S A)^2.                       (16)
+
+Put `M=T L-(3/gamma)S A`. Since the left side of (14) is divisible by `D T`,
+every polynomial lift must satisfy
+
+    **D T divides D S^3-M^2.**                            (17)
+
+In particular `D|M^2`; for every irreducible `pi|D`,
+`ord_pi(M)>=ceil(ord_pi(D)/2)`. If `D` is squarefree this strengthens to
+`D|M`. These are valuation statements, not saturation: repeated factors and
+zero choices of `A,L,M` remain included.
+
 Every term on the left side of (14) is divisible by `D T`. Therefore every
 polynomial lift with this first-order data must satisfy the exact necessary
 congruence
 
     **D T divides
       D S^3-(gamma/4)S^2 A^2
-        +(gamma^2/6)T S A L-T^2L^2.**                   (16)
+        +(gamma^2/6)T S A L-T^2L^2.**                   (18)
 
 In particular, reduction modulo `T` gives
 `T | D S^3-(gamma/4)S^2A^2`; reduction modulo `D` gives the complementary
 condition from the remaining three terms. These conditions retain common
 factors and zero strata; they are necessary only, not a higher-row closure.
 
-## 7. Scope
+## 8. Non-tangent square/bracket survivor
+
+The first-order bracket equation and the complete square equation still admit
+a non-tangent common-factor family. Let nonzero `T,S,E` satisfy `gcd(T,S)=1`
+and `deg(T)>0`, and set
+
+    D=T^2 S E^2,
+    A=(gamma/2)T S E,
+    L=(1/2)S^2 E,
+    b=0.                                                  (19)
+
+Then (6) gives
+
+    a=(gamma/2)T^2 S E,
+    u=2T S^2 E,
+    v=(gamma^2/6)S^3 E.                                  (20)
+
+The square identities are
+
+    2nu=aq+Gv,
+    u^2-av=r.                                             (21)
+
+Therefore `N=n+x^h u`, `H=G+x^h a`, `Q=q+x^h v`, and `R=r` satisfy the
+square equation exactly for every `x`, with no higher square correction.
+
+Define
+
+    Xi=S^3 A-gamma T S^2 L+2T^2 b.                        (22)
+
+The reduced bracket equation (7) factors identically as
+
+    delta D T Xi'
+      +((7h-4delta)T D'+7(3h-2delta)D T')Xi.             (23)
+
+For (19), `Xi=0`, so the first bracket row vanishes for every `delta>0` and
+`h>=1`. Tangent removal would require
+
+    D divides S(a/T^2)-T(b/S^2)=(gamma/2)S^2 E,           (24)
+
+which fails at every root of nonconstant `T`. This is an exact non-tangent
+survivor through the full square identity and first bracket row, but not a
+full four-identity or global Laurent construction: higher bracket rows,
+scalar coupling, both-end conditions, and original-plane descent remain open.
+
+## 9. Scope
 
 This is a first-order obstruction and consumer. It does not construct a full
 Laurent branch, solve resonant higher rows, handle simultaneous higher

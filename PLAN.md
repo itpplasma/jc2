@@ -943,6 +943,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    At the next square row every such lift must also satisfy
    `D*T | D*S^3-(gamma/4)S^2A^2+(gamma^2/6)TSA L-T^2L^2`; this retains the
    simultaneous-correction strata without claiming closure.
+   A retained common-factor family `D=T^2*S*E^2`,
+   `A=(gamma/2)T*S*E`, `L=S^2E/2`, `b=0` makes the square identity exact and
+   kills the first bracket row via `Xi=0`, yet is outside tangent removal.
+   Higher bracket rows and global endpoint/descent conditions now carry the
+   unresolved burden.
    The resonant first-row control `7h=4delta`, `a=u=v=0,b=1` satisfies both
    displayed first rows but fails this test for nonconstant `S`; the next
    square row kills that survivor when `T` is nonconstant and `gcd(T,S)=1`.
