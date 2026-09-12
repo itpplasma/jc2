@@ -131,6 +131,12 @@ nodes:
     depends_on: [direct-canonical-carry-square-defect-countercontrol]
     result: for p=6,q=9,d=3, the canonical square digits and all cubic target digits are explicit finite Q_D,R_D carry circuits in the two gcd-root digits U,V
     boundary: fixed-d endpoint identity only; arbitrary-p,q producer, two-ended coupling and original-plane descent remain open
+  - id: direct-endpoint-marked-factor-carry-countercontrol
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/endpoint-marked-factor-carry-countercontrol.md, research/general-pq-carry-20260911/check_endpoint_marked_factor_carry_countercontrol.py]
+    depends_on: [direct-full-d-adic-state]
+    result: for every beta>=3, H=w^beta+w and G=H^3+H-w=H^3+w^beta has w^3|G while its canonical cubic-root digits are G1=1 and G0=-w; marked endpoint powers arise by aggregate H-adic cancellation, not coefficientwise digit divisibility
+    boundary: one-end hostile control only; full carry-corrected endpoint image, source-root coupling and original-plane descent remain open
   - id: direct-two-ended-normal-support
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/two-ended-normal-defect-support.md

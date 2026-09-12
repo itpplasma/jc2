@@ -124,6 +124,15 @@ one further carry circuit. Replay:
 `check_p6_carry_corrected_endpoint_image.py`. This is a fixed-d endpoint
 identity, not an arbitrary-p,q producer.
 
+**REFUTED BRIDGE:** A marked factor in a reconstructed proper-power endpoint
+does not imply coefficientwise marked-factor divisibility of the canonical
+gcd-root digits. For every `beta>=3`, `H=w^beta+w` and
+`G=H^3+w^beta=H^3+H-w` give `w^3|G` with digits `G1=1`, `G0=-w`; the
+missing powers arise by exact H-adic cancellation. Replay:
+`check_endpoint_marked_factor_carry_countercontrol.py`. The endpoint producer
+must retain aggregate carry relations; the full endpoint/source/descent bridge
+remains open.
+
 The actual global normal defect has exact two-ended support. Writing its
 coefficient exponents as `e=alpha*k+beta*m`, zero-end order `rho_0` and
 infinity slope `theta=(alpha-sigma)/beta` give
@@ -922,6 +931,13 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    killed by the global source audit above. Any endpoint implementation must
    use the carry-corrected image; the naive square-convolution equations are
    refuted.
+   A second tempting bridge is also refuted: a marked factor in the
+   reconstructed endpoint `G` need not divide the gcd-root digits
+   coefficientwise. The exact family `G=H^3+H-w` with `H=w^beta+w` is a
+   carry/cancellation control; replay
+   `check_endpoint_marked_factor_carry_countercontrol.py`. The unresolved
+   producer must use aggregate endpoint image equations together with source
+   action and original-plane descent.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
    infinity Newton data and spectral Kummer class to force the bounded defect
