@@ -275,6 +275,12 @@ nodes:
     depends_on: [direct-g0-newton-magnus-bifiltration, direct-keller-kernel-complete-tail-obstruction, direct-keller-kernel-vertical-pole-criterion]
     result: the tied carrier is reduced to a global vertical Keller-derivation constant; explicit original-plane field membership plus all-affine DVR regularity forces T-Q=h(P) with h in C[P] and kills the D-adic carrier
     boundary: source character, endpoint powers, determinant one, and auxiliary normalization regularity do not imply the attachment hypotheses; even for the actual base pair P=x,Q=y, the normal cover u^2=P^2-1 is derivation/DVR-stable, etale at P=0,infinity, and ramified over interior fibres, so Riemann-Hurwitz and normalization stability do not kill vertical ramification; the complete Magnus-to-fixed-field or dicritical divisor-budget bridge remains open
+  - id: direct-g1-global-different-action-obstruction
+    status: FALSIFIED-SCOPED
+    files: [research/general-pq-carry-20260911/g0-g1-vertical-kernel-invariant.md, research/general-pq-carry-20260911/check_g1_global_different_action_obstruction.py]
+    depends_on: [direct-g0-g1-vertical-kernel-invariant]
+    result: norm, trace and discriminant of u^m=f(P) expose arbitrary interior different support while both selected endpoint fibres are unramified; an independent source lift and Kummer cover retain commuting nontrivial actions
+    boundary: auxiliary covers do not satisfy the complete Magnus ideal; Riemann-Hurwitz, endpoint data and source action do not force full Keller-sheet fixed-field invariance or an original-plane divisor budget
   - id: direct-g0-coupled-two-digit-flux-countercontrol
     status: FALSIFIED-SCOPED
     files: [research/general-pq-carry-20260911/g0-coupled-two-digit-flux-countercontrol.md, research/general-pq-carry-20260911/check_g0_coupled_two_digit_flux_countercontrol.py]

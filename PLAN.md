@@ -1418,6 +1418,22 @@ supply a genuinely global fixed-field or dicritical divisor-budget input.
 This is an auxiliary obstruction only, not a Magnus realization or JC2
 counterexample.
 
+The changed global divisor/action mechanism now gives an exact boundary. If
+the complete vertical extension over the `P`-line were unramified away from
+the two endpoint fibres and also unramified at both endpoints, Riemann--Hurwitz
+would force degree one. But for `P=x,Q=y`, the family
+`u^m=f(P)=product_i(P-a_i)` with `f(0)=1`, squarefree interior roots and
+`deg(f)=mn` is unramified at `P=0,infinity` while its different is supported
+on the arbitrary interior fibres `P=a_i`; `Tr(u)`, `N(u)` and the discriminant
+make that support explicit. An independent source lift and Kummer cover also
+show that source and Keller-sheet actions need not identify. These controls
+retain the full branch divisor and commuting character projectors, but do not
+satisfy the complete Magnus ideal. The exact remaining theorem is to charge
+every interior different divisor to the actual plane or prove full
+Keller-sheet fixed-field invariance. Replay:
+`check_g1_global_different_action_obstruction.py`; details:
+`g0-g1-vertical-kernel-invariant.md`.
+
 The common-Magnus flux bridge is now falsified by an exact coupled two-digit
 control. At `p=3,q=5,beta=2`, with `D=t^2+d`, `C_1=t`, and
 `C_0=lambda*t+mu`, a finite common support can be chosen so the complete

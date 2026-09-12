@@ -220,6 +220,74 @@ dicritical/nonproper component. Merely proving derivation-stability of the
 normalization, or applying Riemann--Hurwitz to the vertical cover, is
 insufficient.
 
+## Global different and action-separation obstruction
+
+The norm/discriminant object gives a sharp conditional theorem. If the finite
+vertical extension $F/\mathbb C(P)$ is unramified away from the two selected
+endpoint fibres and is also unramified at both endpoints, then it is
+unramified over the whole $P$-line. Riemann--Hurwitz gives
+
+\[
+2g(F)-2=-2[F:\mathbb C(P)],
+\]
+
+so a connected extension has degree one. The missing premise is therefore
+not a better norm identity; it is exclusion of interior support of the
+different.
+
+That exclusion is false for the currently available data. Take the actual
+plane pair $P=x$, $Q=y$, choose distinct nonzero $a_i$ with
+$f(0)=1$ and $\deg f=mn$, and set
+
+\[
+u^m=f(P)=\prod_{i=1}^{mn}(P-a_i),\qquad T=Q+u.
+\]
+
+Then
+
+\[
+J(P,T)=1,\qquad \operatorname{Tr}(u)=0,\qquad
+\operatorname{N}(u)=(-1)^{m+1}f(P),
+\]
+
+and
+
+\[
+\operatorname{Disc}(u^m-f)=\pm m^m f(P)^{m-1},\qquad
+\operatorname{Diff}(F/\mathbb C(P))=(m-1)\sum_i[a_i].
+\]
+
+The cover is unramified at $P=0$ and $P=\infty$ because the local orders
+are $0$ and $-mn$, both divisible by $m$; all branch support is on the
+interior fibres $P=a_i$. The element $u$ is integral and has trivial source
+character, but is not in the original plane field. Replacing $u$ by $u^{-1}$
+keeps the same endpoint branch data and produces affine poles, so endpoint
+regularity is also a separate missing premise.
+
+The source/Keller action gap is independent. For the automorphism
+$P=x$, $Q=y+x$, use the source lift $x=z^2$, $y=zt$ with
+$\tau(z,t)=(-z,-t)$ and the independent Kummer cover
+$Y^2=x^2+1$ with $\sigma(Y)=-Y$. Set
+
+\[
+S_-=Y-x,\qquad T=Q+S_-=y+Y.
+\]
+
+The source action fixes $x,y,Y$, while $\sigma$ acts nontrivially on $T$;
+at $x=0$ and $x=\infty$ the Kummer cover is unramified and
+$S_-=1/(2x)+O(x^{-3})$. Thus the source and Keller-sheet actions are
+commuting independent factors, and the source character cannot be promoted
+to full fixed-field invariance.
+
+These controls are auxiliary: neither is claimed to satisfy the complete
+Magnus coefficient ideal or to be a plane Keller counterexample. They show
+that the next universal theorem must charge every interior different divisor
+or prove full Keller-sheet fixed-field invariance of the actual retained
+object. Selected endpoint data, norm/trace, Riemann--Hurwitz, and source
+action alone do not supply that charge.
+
+Replay: `check_g1_global_different_action_obstruction.py`.
+
 ## Nonclaims and replay boundary
 
 This note is not a JC2 proof, a Keller counterexample, or a claim that the
