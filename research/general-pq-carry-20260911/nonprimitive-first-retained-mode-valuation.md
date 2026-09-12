@@ -253,6 +253,15 @@ They cancel exactly, and the top-column terms through `x^7` are polynomial.
 Thus every canonical negative row through `x^7` vanishes although
 `C_2=K^2!=0` and `K^3` does not divide `C_2`.
 
+The same exact Laurent expansion does not continue automatically: the first
+uncancelled negative row is
+
+    [x^8]Shat = (3/128)K^(-2).                         (20a)
+
+For this `p=4,q=6,Delta=1` control the scalar row is `x^10`, so the survivor
+is still pre-scalar. An additional allowed column or tail could change this
+row; the statement only closes the displayed finite cancellation ansatz.
+
 Second, with
 
     Ahat=K^4+x^3*(w-K),

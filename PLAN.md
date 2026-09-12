@@ -991,8 +991,10 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     quadratic term `(3/8)*K^(-c)*C_s^2`; for `K=w^B` this is a nonzero
     negative Laurent contribution. Exact c=2 controls further show a negative
     Magnus column can cancel the first detector, and a nonlinear top term can
-    cancel a simple pole while leaving a double pole. Thus unqualified
-    triangular isolation is refuted. Replay:
+    cancel a simple pole while leaving a double pole. In the first control,
+    finite cancellation stops at the explicit pre-scalar row
+    `[x^8]=(3/128)K^(-2)` before scalar `x^10`; arbitrary added columns/tails
+    remain live. Thus unqualified triangular isolation is refuted. Replay:
     `check_nonprimitive_hatted_delay_collision.py`.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,

@@ -49,6 +49,37 @@ top_terms = {
     6: (0, Fraction(-1, 16)),
 }
 assert all(power >= 0 for power, _ in top_terms.values())
+# The next top-column term is the first uncancelled pre-scalar pole:
+# binom(3/2,4) K^(-2) at x^8.
+
+
+def binom(a, n):
+    value = Fraction(1)
+    for j in range(n):
+        value *= a - j
+    for j in range(1, n + 1):
+        value /= j
+    return value
+
+
+# Complete K-Laurent replay through x^8. The three displayed summands
+# contribute binom(3/2,n)x^(2n)K^(6-2n),
+# binom(1/4,n)x^(5+2n)K^(1-2n), and
+# -1/4*binom(-1/4,n)x^(7+2n)K^(-1-2n).
+laurent = {}
+for n in range(8):
+    terms = (
+        (2 * n, 6 - 2 * n, binom(Fraction(3, 2), n)),
+        (5 + 2 * n, 1 - 2 * n, binom(Fraction(1, 4), n)),
+        (7 + 2 * n, -1 - 2 * n, -Fraction(1, 4) * binom(Fraction(-1, 4), n)),
+    )
+    for order, power, coefficient in terms:
+        laurent[(order, power)] = laurent.get((order, power), Fraction(0)) + coefficient
+for order in range(8):
+    assert all(power >= 0 or coefficient == 0
+               for (row, power), coefficient in laurent.items() if row == order)
+assert laurent[(7, -1)] == 0
+assert laurent[(8, -2)] == Fraction(3, 128)
 
 # For Ahat=K^4+x^3*(w-K), the x^6 simple-pole coefficients cancel, while the
 # double-pole coefficient survives.
