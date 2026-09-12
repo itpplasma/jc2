@@ -12,10 +12,11 @@ Let \(R=\mathbb C[x,y]\), let \(P,Q\in R\) satisfy
 J(P,Q)=P_xQ_y-P_yQ_x=\kappa\in\mathbb C^*,
 \]
 
-and let \(E\) be any algebraic differential extension of
+and let \(E\supset\operatorname{Frac}(R)\) be any algebraic differential
+extension containing
 
 \[
-\operatorname{Frac}(R)\supset\mathbb C(P).
+\mathbb C(P).
 \]
 
 For \(h\in E\) algebraic over \(\mathbb C(P)\), the derivation
@@ -215,7 +216,7 @@ deep conclusions. The genuinely missing global step is the earlier one:
 \]
 
 The Kummer controls above show why endpoint symbols and selected-sheet
-regularity do not establish (12).
+regularity do not establish (13).
 
 ## 5. Scope, falsifiers, and non-claims
 
