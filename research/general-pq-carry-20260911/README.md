@@ -230,6 +230,10 @@ Read in this order:
     common power and reduces the nonprimitive stratum; a sixth-order pole
     survivor records why tail rationality is the missing hypothesis. Replay:
     `check_common_power_field_descent.py`.
+68. `delayed-r-jet-bracket-countercontrol.md` — with fixed `H`, a variable
+    nonsquare `R`-jet kills the first bracket row on a zero-resultant stratum;
+    the second row is explicitly nonzero. Replay:
+    `check_delayed_r_jet_bracket_countercontrol.py`.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

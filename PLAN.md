@@ -274,6 +274,15 @@ universal transport target must classify the first nonzero defect row after
 quotienting by `H`-jet tangents; raw first-row nonvanishing is false. Replay:
 `check_extra_h_jet_bracket_countercontrol.py`.
 
+A distinct delayed-`R` control sharpens the same transport boundary. With
+fixed `H=W`, `r=W^7`, and a variable first remainder jet, the exact square
+system has `B_m=0` at `delta=rho=2m`, while
+`B_(2m)=-(gamma^2*m/3)(3c^2+8cW-6W^5+5W^2)W^3W'`, nonzero for nonconstant
+squarefree `W`. Thus the first-row/first-square data do not force alignment;
+the missing theorem must transport delayed `R` jets at the first nonzero defect
+order, retaining zero-resultant components. Replay:
+`check_delayed_r_jet_bracket_countercontrol.py`.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:
