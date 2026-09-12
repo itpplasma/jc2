@@ -1091,6 +1091,20 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     `V=(b/a)*G^(b-a)*U`, so `Phi=0`; tangent removal additionally needs
     `G^(a-1)|U`. This divisibility must come from aggregate carry and
     two-ended plane descent, not first-order bracket transport.
+    The isolated quadratic row sharpens this only to
+    `(b/a)(b-a)G^(b-a-1)*(Delta*G*U*U' +
+    (r-a*Delta)*G'*U^2)`. Nonzero `U` therefore has the formal shape
+    `U=c*G^(a-r/Delta)` when the row is isolated, but tangent divisibility
+    still needs the extra exponent/order inequality. The exact formal control
+    `r=a*Delta,U=1,V=(b/a)*G^(b-a)` has identically zero hatted bracket and
+    violates `G^(a-1)|U`; it has scalar bracket zero, so it is a hostile
+    bracket-only control, not a Keller pair. Replay is included in
+    `check_first_nonscalar_hatted_row_controls.py`.
+    A stronger genuine Keller control is `P=X+Y^2,Q=P^4+Y`: at `(u,v)=(2,8)`
+    it has `A=w^2+X^3`, `B=A^4+X^7*w`, `E=X^10`, with the same
+    `U=1,V=4*w^6,Phi=0` and `w`-nondivisibility. Its infinity chart is
+    polynomial with constant endpoint, so it kills unrestricted two-chart
+    root extraction but leaves the two-nonconstant-endpoint theorem open.
    An exact c_*=2 hostile deformation is now excluded: for
    `T=X^a(Y^b+Y^(b-2))+Y^(b-a)`, `P=T^4+lambda*X`, lambda=0 is singular at
    the origin, while lambda!=0 gives an explicit nonconstant univariate `W`

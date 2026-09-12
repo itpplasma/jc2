@@ -107,4 +107,53 @@ for h in range(2, 6):
         B = add(power(A, k), monomial(v - 1, 1))
         assert hatted_bracket(A, B, u, v) == monomial(h * (k + 1), 0)
 
-print(f"first nonscalar hatted controls: exact replay passed ({cases} family cases)")
+# The k=4 member is a genuine Keller automorphism control for the rank-zero
+# tangent claim: its first zero-chart tail is non-tangent, although the full
+# bracket is the scalar monomial X^10.
+h, k = 2, 4
+u, v = h, h * k
+G = monomial(0, 1)
+A = add(power(G, h), monomial(h + 1, 0))
+B = add(power(A, k), monomial(v - 1, 1))
+U = row(A, h + 1)
+V = row(B, h + 1)
+assert U == {0: Fraction(1)}
+assert V == {6: Fraction(4)}
+g_power_u = row(mul(power(G, v - u),
+                    {(0, iw): value for iw, value in U.items()}), 0)
+assert add(scale(V, h), scale(g_power_u, -v)) == {}
+assert hatted_bracket(A, B, u, v) == monomial(h * (k + 1), 0)
+rank_zero_keller = 1
+
+
+quadratic_cases = 0
+for a, b, delta, r in ((2, 5, 1, 3), (3, 7, 2, 5),
+                       (2, 4, 3, 2), (4, 9, 1, 6)):
+    d = b - a
+    G = add(monomial(0, 0), add(monomial(0, 1), monomial(0, 3)))
+    U = add(monomial(0, 0, 3), add(monomial(0, 1, 2), monomial(0, 2)))
+    V = scale(mul(power(G, d), U), Fraction(b, a))
+    A = add(power(G, a), mul(monomial(r, 0), U))
+    B = add(power(G, b), mul(monomial(r, 0), V))
+    actual = row(hatted_bracket(A, B, a * delta, b * delta), 2 * r)
+    predicted = scale(
+        mul(power(G, d - 1), add(
+            scale(mul(mul(G, U), dw(U)), delta),
+            scale(mul(dw(G), power(U, 2)), r - a * delta),
+        )),
+        Fraction(b * d, a),
+    )
+    predicted_w = {iw: value for (_, iw), value in predicted.items()}
+    assert actual == predicted_w
+    quadratic_cases += 1
+
+a, b, delta = 3, 7, 2
+G = add(monomial(0, 0), add(monomial(0, 1), monomial(0, 2)))
+U = monomial(0, 0)
+r = a * delta
+V = scale(power(G, b - a), Fraction(b, a))
+A = add(power(G, a), mul(monomial(r, 0), U))
+B = add(power(G, b), mul(monomial(r, 0), V))
+assert hatted_bracket(A, B, a * delta, b * delta) == {}
+
+print(f"first nonscalar hatted controls: exact replay passed ({cases} family cases; {quadratic_cases} rank-zero quadratic cases; {rank_zero_keller} rank-zero Keller control)")
