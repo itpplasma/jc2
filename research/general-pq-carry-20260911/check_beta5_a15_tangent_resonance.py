@@ -4,6 +4,14 @@
 import sympy as sp
 
 x, w, lam, gamma = sp.symbols("x w lam gamma")
+
+
+def reduce_gamma(expr):
+    """Reduce all gamma powers modulo the exact relation gamma^3=36."""
+    relation = sp.Poly(gamma**3 - 36, gamma)
+    return sp.rem(sp.Poly(sp.expand(expr), gamma), relation).as_expr()
+
+
 H = sp.Function("H")(x, w)
 N = sp.Function("N")(x, w)
 R = sp.Function("R")(x, w)
@@ -50,13 +58,13 @@ Ns = gamma**2 * D * T**2 / 6
 Qs = gamma * D * T
 Rs = D - lam * x / 6
 
-square = sp.expand(Ns**2 - Hs * Qs).subs(gamma**3, 36)
+square = reduce_gamma(sp.expand(Ns**2 - Hs * Qs))
 assert sp.factor(square) == 0
 
-Zs = sp.expand(Ns * Qs - 6 * Hs * Rs).subs(gamma**3, 36)
+Zs = reduce_gamma(sp.expand(Ns * Qs - 6 * Hs * Rs))
 assert sp.factor(Zs - lam * x * Hs) == 0
 
-Bs = sp.expand(b_nq(Ns, Qs) - 2 * b_hr(Hs, Rs)).subs(gamma**3, 36)
+Bs = reduce_gamma(sp.expand(b_nq(Ns, Qs) - 2 * b_hr(Hs, Rs)))
 assert sp.factor(Bs) == 0
 
 print("beta5 a=15 tangent resonance: exact replay passed")
