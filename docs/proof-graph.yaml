@@ -262,6 +262,12 @@ nodes:
     depends_on: [direct-first-nonscalar-hatted-row, direct-two-ended-nonprimitive-intersection]
     result: the exact chart identity is Einf(tau,zeta)=-tau^(u+v+ubar+vbar-1)E(tau^(-1),zeta/tau), so a zero monomial X^r*w^j lands in an infinity row indexed by total degree r+j; the Keller automorphism P=X+Y^2,Q=P^2+Y has nonzero zero-chart resonant Phi=2w and a constant infinity endpoint
     boundary: unrestricted two-ended polynomial descent does not force Phi to be a common-root tangent; the control does not settle the stratum with two nonconstant proper-power endpoints and isolated-diagonal transport, and zero, constant, rational-pole, and singular strata remain separate
+  - id: direct-original-plane-first-coordinate-criticality
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/original-plane-first-coordinate-criticality.md, research/general-pq-carry-20260911/check_original_plane_first_coordinate_criticality.py]
+    depends_on: [direct-original-plane-nonprimitive-scalar-hostile-family, direct-first-nonscalar-hatted-row]
+    result: for T=X^a(Y^b+Y^(b-2))+Y^(b-a) and P=T^4+lambda*X, lambda=0 is singular and lambda!=0 has an explicit nonconstant critical-point eliminant W; thus no polynomial Q can make [P,Q] a nonzero constant, despite the aligned c_*=2 endpoint-square data
+    boundary: only the first-coordinate deformation is excluded; general first coordinates, second coordinates, negative modes, singular spectral components, and the full c_*=2 branch remain open
   - id: direct-nonprimitive-first-retained-mode-valuation
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_nonprimitive_first_retained_mode_valuation.py]
