@@ -9,7 +9,7 @@
     "the full approximate-root remainder is a finite D-adic state and the canonical forced tail has R_1=...=R_(p-1)=0, R_p=sigma*t+rho with later blocks retained",
     "proper-power endpoints compress to gcd-root digits and explicit two-ended digit defects",
     "primitive lambda!=0 is closed as a separate branch by constant target translation; retained columns are not reopened",
-    "the aligned primitive d=1 sector, with component powers (p,q)=(2,3), is closed by quoted arithmetic input and retained only as a regression control",
+    "the aligned primitive d=1,2 sectors, with component powers (p,q)=(2,3),(4,6), are closed by quoted arithmetic input and retained only as regression controls",
     "every scalar-R branch including R=0 is closed by integral plane descent, strict degree descent and the lift PDE",
     "the entire primitive lambda=0 first-intermediate band g/2<s<2g/3 is empty by an AUTHOR PROOF",
     "higher bands have R=P(t^beta)+R_var with deg R_var<=3s-2g",
@@ -157,7 +157,7 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "660083113df2624e319d3c0b7a9ebfa87d20af2e"},
+    {"path": "PLAN.md", "last_commit": "fe2c745f19e4eb91ac83dfa4e34e22ce6501923b"},
     {"path": "docs/proof-graph.yaml", "last_commit": "bdad7a45e15f983139056172434d51d115c9f356"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
