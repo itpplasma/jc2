@@ -100,6 +100,62 @@ where $I_{\mathrm{attach}}$ records (A), fixed-field membership in the full
 normal closure, affine pole-freeness, and the identification of $(P,Q)$ with
 the original plane pair.
 
+## One-generator transverse-discriminant consumer
+
+The whole-normalization derivation consumer has a sharper one-generator
+version. Let
+
+\[
+R=\mathbb C[P,Q],\qquad K=\operatorname{Frac}(R),qquad B=R[U],
+\]
+
+and suppose that $U$ is algebraic over $K$, integral over $R$, and satisfies
+
+\[
+D_Q(U)=0,\qquad D_P(U)\in B,
+\tag{B}
+\]
+
+where $D_Q(P)=0$, $D_Q(Q)=1$, $D_P(P)=1$, and $D_P(Q)=0$. Then
+
+\[
+B=R,\qquad U\in\ker(D_Q)\cap R=\mathbb C[P].
+\tag{C}
+\]
+
+Indeed, the monic minimal polynomial of $U$ over $K$ has coefficients in
+$R$: its coefficients are integral over the normal ring $R$ and lie in $K$.
+Thus $B$ is the finite free domain $R[Z]/(M_U)$, and (B) makes both
+coordinate derivations preserve $B$. The nonzero trace discriminant $\Delta$ of
+this order has
+
+\[
+D_P(\Delta),D_Q(\Delta)\in(\Delta).
+\]
+
+The ideal $(\Delta)$ is therefore stable under both partial derivatives in
+$R=\mathbb C[P,Q]$. A nonzero element of least total degree in a nonzero
+differential-stable ideal has constant derivatives, so the ideal is the unit
+ideal. Hence $B/R$ is finite etale. Since $B$ is a domain, its connected
+finite etale cover of $\mathbb A^2_{\mathbb C}$ has one sheet, proving (C).
+
+This consumer is strictly narrower than a claim about the full normalization:
+it asks for transverse closure of one algebraic integral generator only. It
+also makes the exact residual target explicit:
+
+\[
+I_{\mathrm{up}}+\text{source/endpoints/full Keller}
+\Longrightarrow
+\text{$U$ algebraic and integral over $R$, with }D_P(U)\in R[U].
+\tag{D}
+\]
+
+No part of (D) is proved here. In particular, the complete moving-$D$ object
+may still be only a formal Laurent tail, and endpoint/source data do not
+exclude interior inertia or supply (B). The auxiliary vertical Kummer
+families therefore remain valid falsifiers of any attempt to omit this
+residual-specific premise.
+
 ## First surviving obstruction
 
 The missing implication is $I_{\mathrm{up}}\Rightarrow I_{\mathrm{attach}}$. Source

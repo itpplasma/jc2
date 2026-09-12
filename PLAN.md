@@ -1625,6 +1625,22 @@ control; auxiliary Kummer ramification still lies over an affine source
 divisor rather than an original dicritical valuation. Replay:
 check_auxiliary_ramification_fixed_field_obstruction.py.
 
+The one-generator transverse-discriminant consumer sharpens this interface.
+For `R=C[P,Q]`, if the complete zero-derivation object `U` is algebraic and
+integral over `R`, satisfies `D_Q(U)=0`, and has `D_P(U) in R[U]`, then the
+monogenic order `R[U]` is stable under both coordinate derivations. Its trace
+discriminant ideal is stable under both partial derivatives, hence is the unit
+ideal; connected finite-etale descent over `A^2_C` gives `U in C[P]` and kills
+the negative D-adic carrier. This is a narrower, one-generator theorem than
+the existing full-normalization consumer, and preserves the exact
+algebraicity/integrality/transverse-closure interface. The residual programme
+does not yet prove any of these three hypotheses: the complete moving-D tail
+may be formal, and endpoint/source data do not exclude interior inertia. The
+new first gap is therefore the faithful residual implication
+`I_up + source/endpoints/full Keller => U algebraic and integral, D_P(U) in
+R[U]` (or an equivalent normalized inertia exclusion). Details:
+`g0-g1-vertical-kernel-invariant.md`.
+
 The characteristic/Puiseux lane gives a second exact G1 boundary: the selected
 D-adic place has v_infty(A)=-beta*p and v_infty(B)=-beta*q, so it is a
 target-infinity place, not an original dicritical divisor (which must have
