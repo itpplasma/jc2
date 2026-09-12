@@ -363,6 +363,12 @@ nodes:
     depends_on: [direct-higher-band-rees-descent-countercontrol, direct-saturated-balance-ufd-parametrization]
     result: an infinite higher-band saturated family with nonconstant S=F^2 has vanishing leading scalar row, an exact nonzero first intermediate row, and a marked x^(-6M) Rees pole; replay covers 36 cases M<=8, f<M
     boundary: leading/factor-lattice hostile control only; arbitrary higher jets, source-equivariant transport, opposite endpoint and full plane descent remain open
+  - id: direct-higher-band-source-rees-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/higher-band-source-rees-countercontrol.md, research/general-pq-carry-20260911/check_higher_band_source_rees_countercontrol.py]
+    depends_on: [direct-higher-band-factor-tail-countercontrol, direct-universal-balance-sigma-transport]
+    result: an infinite higher-band one-step family satisfies source-root invariance, marked support, pure-monomial opposite data and successful marked Rees descent, yet has a nonzero pre-scalar intermediate bracket row
+    boundary: exact one-step negative control, not a full Keller branch; it falsifies a source-plus-Rees closure shortcut but leaves all-order transport open
   - id: direct-balanced-leading-first-integral
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/balanced-leading-first-integral.md, research/general-pq-carry-20260911/check_balanced_leading_first_integral.py]

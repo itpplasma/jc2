@@ -1094,7 +1094,9 @@ digit-discriminant components.
    `B+S_- in Frac(C[x,y])` premise.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
-   row-recursion route;
+   row-recursion route. A stronger source-compatible/Rees-success one-step
+   family still has a nonzero earlier bracket row; replay:
+   `check_higher_band_source_rees_countercontrol.py`;
 5. **external stress test beyond 72/108:** whenever a proposed family theorem
    is concrete enough, test its hypotheses/conclusion against the published
    standard-pair machinery and the public `(75,125)` carrier/deeper-contact

@@ -244,11 +244,15 @@ Read in this order:
     factor-lattice family with nonconstant `S` has vanishing leading scalar
     row but a nonzero first intermediate row and an exact Rees pole. Replay:
     `check_higher_band_factor_tail_countercontrol.py`.
-71. `multiple-digit-collision-countercontrol.md` — an exact `p=4,q=7,beta=2`
+71. `higher-band-source-rees-countercontrol.md` — a source-compatible family
+    with successful marked Rees descent and pure-monomial opposite data still
+    has a nonzero pre-scalar bracket row. Replay:
+    `check_higher_band_source_rees_countercontrol.py`.
+72. `multiple-digit-collision-countercontrol.md` — an exact `p=4,q=7,beta=2`
     state with three active digits and coincident raw blocks has
     `R1=R2=R3=0` and `R4=t`. Replay:
     `check_multiple_digit_collision_countercontrol.py`.
-72. `long-bracket-row-countercontrol.md` — a common-factor square lift with
+73. `long-bracket-row-countercontrol.md` — a common-factor square lift with
     recursively chosen polynomial jets has all bracket rows through `x^60`
     zero. Replay: `check_long_bracket_row_countercontrol.py`.
 
