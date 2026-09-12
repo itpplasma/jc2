@@ -199,7 +199,10 @@ Read in this order:
     `p=3,q=5,beta=2` primitive cube-endpoint replay with arbitrary polynomial
     hatted jets; for one all-nonzero retained mode vector, the pre-scalar rows
     force the expected `x^8 w^-5` scalar slope to vanish. This is a finite
-    mode-specific discriminator, not a universal endpoint theorem.
+    mode-specific discriminator, not a universal endpoint theorem. Its
+    companion `check_beta2_weighted_endpoint_carrier_certificate.py` verifies
+    the finite implication with a branch-free power identity and an exact
+    degree-seven Bezout certificate over `Q`, retaining zero strata.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts

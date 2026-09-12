@@ -163,9 +163,9 @@ nodes:
     boundary: formal coefficient-chart family only; the formerly reported h1 changes the forbidden depressed D coefficient, while h2 is scalar-compatible, and source-root/endpoints/original-plane polynomial descent remain the first missing constraints preventing globalization
   - id: direct-beta2-weighted-endpoint-carrier-discriminator
     status: AUTHOR-PROOF-review-pending
-    files: [research/general-pq-carry-20260911/beta2-weighted-endpoint-carrier-discriminator.md, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier.py]
+    files: [research/general-pq-carry-20260911/beta2-weighted-endpoint-carrier-discriminator.md, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier.py, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier_certificate.py]
     depends_on: [direct-full-d-adic-state, direct-varying-approximate-root-digit-compensation]
-    result: for p=3,q=5,beta=2 at the primitive cube endpoint, arbitrary polynomial hatted jets and the all-nonzero mode vector (2,3,5,7,11,13) have zero x^8 w^-5 scalar slope once all pre-scalar rows and lower scalar rows are imposed
+    result: for p=3,q=5,beta=2 at the primitive cube endpoint, arbitrary polynomial hatted jets and the all-nonzero mode vector (2,3,5,7,11,13) have zero x^8 w^-5 scalar slope once all pre-scalar rows and lower scalar rows are imposed; a branch-free power identity and an exact degree-seven Bezout certificate verify radical membership over Q without saturation
     boundary: finite mode-vector endpoint discriminator only; other Magnus zero strata, arbitrary p,q, opposite-end coupling and original-plane polynomial descent remain open
   - id: direct-newton-endpoint-trichotomy
     status: AUTHOR-PROOF-review-pending
