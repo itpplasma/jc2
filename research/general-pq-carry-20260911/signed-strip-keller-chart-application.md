@@ -22,8 +22,26 @@ are polynomials in `C[x,w]`. After translating `W=w-kappa`,
     B(x,W)=Bhat(x,W+kappa)=x^(b*(d*Delta))Q(x,W/x).
 
 Thus the polynomial-chart theorem applies with chart parameter
-`d_chart=d*Delta`, provided the endpoint powers are the actual common powers
-`Ahat(0,w)=G^a`, `Bhat(0,w)=G^b`.
+`d_chart=d*Delta`.
+
+The common endpoint powers are forced by the full Keller equation; they are not
+an extra endpoint hypothesis. The exact hatted equation is
+
+    (x*Ahat_x-p*Delta*Ahat)Bhat_w
+      -Ahat_w(x*Bhat_x-q*Delta*Bhat)=x^((p+q)*Delta).       (3)
+
+At `x=0`, its right side vanishes and the monic endpoint rows satisfy
+
+    q*Ahat_0' * Bhat_0-p*Ahat_0 * Bhat_0'=0.                (4)
+
+Writing `p=d*a`, `q=d*b`, `gcd(a,b)=1`, integration in `w` gives
+`Ahat_0^b=Bhat_0^a`. Unique factorization and monicity therefore give a monic
+`G` with
+
+    Ahat_0=G^a,  Bhat_0=G^b.                                (5)
+
+This removes the common-endpoint-power part of the chart-construction gap once
+the signed-strip polynomiality and the full Keller equation are available.
 
 The full canonical tail boundary is essential. With constant Magnus
 coefficients and

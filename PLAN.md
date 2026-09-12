@@ -1057,14 +1057,15 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     Replay: `check_polynomial_chart_keller_endpoint_divisibility.py`.
     The chart-construction gap is now removed conditionally for every actual
     zero-end signed-strip branch satisfying the full canonical tail boundary:
-    the strip inequality makes `Ahat,Bhat` polynomial, the endpoint rows give
-    `Ahat_0=G^a,Bhat_0=G^b`, and the scalar tail gives `J(P,Q)=p*Delta*eta`.
-    Thus the chart divisibilities apply with `d_chart=d*Delta`. The actual
+    the strip inequality makes `Ahat,Bhat` polynomial, the x=0 Keller row
+    forces `Ahat_0=G^a,Bhat_0=G^b`, and the scalar tail gives
+    `J(P,Q)=p*Delta*eta`. Thus the chart divisibilities apply with
+    `d_chart=d*Delta`. The actual
     Keller bracket now forces the finite Magnus coefficients to be constant and
     supplies the scalar carrier on every reached normalized branch; source and
-    descent alone do not. The remaining producer gap is reaching the branch and
-    endpoint powers for unrestricted arbitrary `p,q`, opposite-end coupling,
-    and later normal defects. Replay:
+    descent alone do not. The remaining producer gap is reaching the
+    signed-strip polynomial branch for unrestricted arbitrary `p,q`,
+    opposite-end coupling, and later normal defects. Replay:
     `check_keller_forces_constant_magnus_tail.py` and
     `check_signed_strip_keller_chart_bridge.py`.
     A signed-strip hostile family retains endpoint powers, chart divisibility

@@ -26,6 +26,13 @@ def mul(left, right):
     return clean(out)
 
 
+def power(poly, exponent):
+    out = {(0, 0): Fraction(1)}
+    for _ in range(exponent):
+        out = mul(out, poly)
+    return out
+
+
 def derivative(poly, variable):
     out = {}
     for (i, j), value in poly.items():
@@ -60,6 +67,7 @@ Q = {(3, 0): Fraction(1), (0, 2): Fraction(1), (1, 1): Fraction(-1)}
 X = {(1, 0): Fraction(1)}
 
 checked = 0
+endpoint_cases = 0
 for alpha in range(1, 6):
     for beta in range(alpha + 1, 8):
         if gcd(alpha, beta) != 1:
@@ -94,5 +102,18 @@ for alpha in range(1, 6):
             assert left == right
             checked += 1
 
+            # The x=0 row of the full chart Keller equation forces the common
+            # endpoint powers. Replay q*A0_w*B0-p*A0*B0_w=0 exactly.
+            G = {(0, 0): Fraction(1), (0, 1): Fraction(2), (0, 3): Fraction(1)}
+            A0 = power(G, a)
+            B0 = power(G, b)
+            endpoint = add(
+                scale(mul(derivative(A0, 1), B0), q),
+                scale(mul(A0, derivative(B0, 1)), -p),
+            )
+            assert not endpoint
+            endpoint_cases += 1
+
 assert checked == 48
-print("signed-strip Keller chart bridge: exact chain-rule replay passed (48 cases)")
+assert endpoint_cases == 48
+print("signed-strip Keller chart bridge: exact chain-rule and endpoint replay passed (96 cases)")

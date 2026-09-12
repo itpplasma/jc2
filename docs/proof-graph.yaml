@@ -177,8 +177,8 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/signed-strip-keller-chart-application.md, research/general-pq-carry-20260911/check_signed_strip_keller_chart_bridge.py]
     depends_on: [direct-full-d-adic-state, direct-keller-forces-constant-magnus-tail, direct-polynomial-chart-keller-endpoint-divisibility]
-    result: under the standing signed-strip rectangle, actual Keller bracket, common endpoint powers and source descent, Ahat and Bhat are polynomial in the translated source chart; the scalar-tail node supplies J(P,Q)=p*Delta*eta, so chart divisibility applies with d_chart=d*Delta
-    boundary: reaching the normalized signed-strip branch and endpoint powers is not proved for every unrestricted branch; opposite-end coupling, lambda_xi vanishing and later normal defects remain open
+    result: under the standing signed-strip rectangle, actual Keller bracket and source descent, Ahat and Bhat are polynomial in the translated source chart; the x=0 Keller row forces Ahat_0=G^a,Bhat_0=G^b, and the scalar-tail node supplies J(P,Q)=p*Delta*eta, so chart divisibility applies with d_chart=d*Delta
+    boundary: reaching the normalized signed-strip polynomial branch is not proved for every unrestricted branch; opposite-end coupling, lambda_xi vanishing and later normal defects remain open
   - id: direct-keller-forces-constant-magnus-tail
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/keller-forces-constant-magnus-tail.md, research/general-pq-carry-20260911/check_keller_forces_constant_magnus_tail.py]
