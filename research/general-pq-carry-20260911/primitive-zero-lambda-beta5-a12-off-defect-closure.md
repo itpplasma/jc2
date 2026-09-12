@@ -12,8 +12,8 @@ root of `T` must be shared with `D`:
     **rad(T) | D.**
 
 This is a partial closure only.  Primitive leading data can have all roots of
-`T` shared with `D`, so the remaining shared-root multiplicity types require a
-separate argument.
+`T` shared with `D`; those shared-root types are closed separately in
+`primitive-zero-lambda-beta5-a12-shared-root-closure.md`.
 
 ## 1. Local a=12 setup
 
@@ -178,9 +178,7 @@ saturated leading equations with `r=D`, `q=gamma DT`, and `n=cDT^2`, while
 every root of `T` is shared with `D`.
 
 At such a shared root the leading remainder is not a unit, so `eta` in (7)
-is not a unit and the valuation contradiction does not apply.  The first
-unsupported implication after this note is a shared-root lemma for the
-primitive multiplicity types `(1,19)`, `(7,13)`, `(13,7)`, and `(19,1)`, or a
-genuinely global/opposite-end transport theorem.  This note does not close
-`a=12`, `a=15`, or unrestricted JC2.
-
+is not a unit and the valuation contradiction in this note does not apply.
+The shared-root lemma is supplied by
+`primitive-zero-lambda-beta5-a12-shared-root-closure.md`; this note by itself
+still does not close `a=12`, `a=15`, or unrestricted JC2.

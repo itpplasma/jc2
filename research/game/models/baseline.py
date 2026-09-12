@@ -68,6 +68,7 @@ OBSERVATIONS = {
     "beta5-a9-root-support": {"tuple": [4, 5, 8, 12], "a": 9, "rho": 3, "rad_U_divides_D": True, "surviving_multiplicity_pairs": [[7, 13], [13, 7], [19, 1]], "branch_closed": False},
     "beta5-a9-closure": {"tuple": [4, 5, 8, 12], "a": 9, "rho": 3, "shared_root_multiplicity_max": 1, "degree_support_contradiction": True, "branch_empty": True},
     "beta5-a12-jet-discriminator": {"tuple": [4, 5, 8, 12], "a": 12, "rho": 4, "strict_resonance_count": 5, "triple_continuum": "y=1/2", "square_only_invariant": False, "bracket_unit": "-8*b^2*r^2", "branch_closed": False},
+    "beta5-a12-shared-root-closure": {"tuple": [4, 5, 8, 12], "a": 12, "rho": 4, "shared_T_multiplicities": [4, 6], "multiplicity_types": [[1, 19], [7, 13], [13, 7], [19, 1]], "square_rows": [1, 2, 3, 4], "bracket_rows": [1], "branch_closed": True, "evidence_class": "AUTHOR_PROOF", "independent_review": "Sol"},
     "universal-balance-scalar-integral": {"relative_scalar_jet": "5*delta-3*rho", "finite_convolution_affine": True, "nonzero_slope": True, "all_balances": True, "branch_closed": False},
     "universal-scalar-defect-escape": {"escape_depth": "5*delta-3*rho", "left_escape": True, "right_escape": True, "one_sided_stability_implies_deg_D_le_1": True},
     "beta5-a15-scalar-jet": {"tuple": [4, 5, 8, 12], "a": 15, "rho": 5, "fresh_h5_square_factor": "D*U^2", "leading_two_ended_support_discriminates": False, "mod_U_full_scalar_ideal_nonempty": True},

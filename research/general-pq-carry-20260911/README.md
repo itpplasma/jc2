@@ -118,36 +118,40 @@ Read in this order:
     with a nonzero bracket normal component.
 41. `primitive-zero-lambda-beta5-a12-off-defect-closure.md` — uses the first two
     pre-scalar bracket rows and a Weierstrass square factorization to exclude
-    every `T`-root off `D`, proving `rad(T)|D`; shared roots remain open.
-42. `primitive-zero-lambda-beta5-a18-scalar-bezout.md` — integrates the narrow
+    every `T`-root off `D`, proving `rad(T)|D`; shared roots are handled by the
+    next local congruence lemma.
+42. `primitive-zero-lambda-beta5-a12-shared-root-closure.md` — uses a regular
+    determinant congruence, square rows 1–4 and the first bracket row to exclude
+    the four shared-root multiplicity types and close beta5 `a=12`.
+43. `primitive-zero-lambda-beta5-a18-scalar-bezout.md` — integrates the narrow
     scalar row to its affine Bezout identity and gives a local countercontrol
     to premature defect divisibility.
-43. `primitive-zero-lambda-beta5-a9-closure.md` — excludes multiplicity at
+44. `primitive-zero-lambda-beta5-a9-closure.md` — excludes multiplicity at
     least two at every shared `U,D` root and closes the complete `a=9` branch.
-44. `primitive-zero-lambda-beta5-a15-scalar-jet.md` — integrates the simultaneous
+45. `primitive-zero-lambda-beta5-a15-scalar-jet.md` — integrates the simultaneous
     fifth scalar jet and isolates the fresh `h5 mod U` residue invisible to the
     remainder-bearing square row; leading two-ended support is exactly
     non-discriminating.
-45. `universal-balance-scalar-convolution-integral.md` — proves that the scalar
+46. `universal-balance-scalar-convolution-integral.md` — proves that the scalar
     row at every balance is the derivative of one finite convolution, unifying
     scalar equality and the beta5 `a=15,18` affine identities.
-46. `universal-scalar-defect-escape.md` — forces every defect of degree at
+47. `universal-scalar-defect-escape.md` — forces every defect of degree at
     least two to escape on both sides of the scalar convolution by finite depth;
     one-sided stability would imply degree loss.
-47. `nonprimitive-beta5-e2-first-tail-coupling.md` — couples all three retained
+48. `nonprimitive-beta5-e2-first-tail-coupling.md` — couples all three retained
     fractional columns to zero negative tail, with an exhaustive zero-stratum
     divisibility trichotomy; the `a2!=0` stratum has a completed-local
     pre-scalar fourth-root regularity lemma, but no global descent.
-48. `two-ended-support-total-criterion.md` — upgrades the coefficient support
+49. `two-ended-support-total-criterion.md` — upgrades the coefficient support
     count to a single top-index degree-loss criterion, deleting every
     nonmonomial infinity branch whose zero-end normal defect is too deep.
-49. `pre-scalar-tail-defect-countercontrol.md` — an exact p=2 model showing
+50. `pre-scalar-tail-defect-countercontrol.md` — an exact p=2 model showing
     that zero pre-scalar rows plus a nonzero scalar carrier do not force digit
     composition; the source monomial and both endpoints are the missing inputs.
-50. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
+51. `cas/` — emits stratum-preserving finite local jet ideals with `uv`/SymPy
     and runs modular Gröbner reconnaissance in Singular; these are discovery
     discriminators and never mathematical certification by themselves.
-51. `nonprimitive-first-retained-mode-valuation.md` — gives the exact local
+52. `nonprimitive-first-retained-mode-valuation.md` — gives the exact local
     divisibility forced by the lowest retained column at a common-power
     endpoint, and records why the zero/infinity local jets do not yet yield a
     global product-divisibility or fourth-power descent.

@@ -552,10 +552,16 @@ An independently audited local factorization now excludes every `T`-root off
 the quadratic defect `D`: the first two pre-scalar bracket rows force
 `delta in (u^(2M))` and `epsilon in (u^M)`, and evaluating the square factor at
 a Weierstrass root gives an `x^6`/`x^4` valuation contradiction. Thus
-`rad(T)|D`. Primitive leading data still permit all `T`-roots to be shared
-with `D` (including the `(1,19),(7,13),(13,7),(19,1)` multiplicity types), so
-the shared-root lemma is the first unresolved implication. Replay:
-`check_beta5_a12_off_defect_closure.py`.
+`rad(T)|D`. Replay: `check_beta5_a12_off_defect_closure.py`.
+
+The remaining shared-root types are now closed as well.  A regular determinant
+congruence preserves the zero strata even when `D` and `T` share a root.  The
+first bracket row and square rows 1–4 show that a simple `D`-root with
+`M=4` or `M=6` in `T` would force the fourth square-row left side into
+`(u^2)`, while its remainder side has exact order one.  The only possible
+shared multiplicity pairs `(1,19),(7,13),(13,7),(19,1)` all contain such a
+root.  Therefore **beta5 `a=12,rho=4` is closed**.  This is AUTHOR PROOF,
+independently audited by Sol; replay: `check_beta5_a12_shared_root_closure.py`.
 
 At `a=18,rho=6`, the first non-scalar bracket row closes the narrow resonance.
 With the same saturated family `G=DT^3,r=D,q=gamma DT,n=(gamma^2/6)DT^2`, the
@@ -820,8 +826,7 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 
 ### Regression discriminators
 
-The beta5 `a=12` shared-root problem left by the new off-defect closure, beta5
-`a=15` fresh `h5 mod U` carrier, beta7 higher-band continuation and
+Beta5 `a=15` fresh `h5 mod U` carrier, beta7 higher-band continuation and
 cheapest-tuple nonprimitive jets remain useful exact laboratories. They are not
 terminal dependencies by themselves. Work on them only when they test or supply
 one of the family-level producers above.
