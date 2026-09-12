@@ -96,3 +96,53 @@ control later normal defects or the four inverse identities.
 
 The normalized simple-root residual is replayed in
 `check_polynomial_chart_keller_endpoint_divisibility.py`.
+
+## Marked-root refinement under centered source descent
+
+The boundary parameter is further constrained on the actual centered
+signed-strip chart. Translate `W=w-kappa`, so
+
+    A=x^(ad)P(x,W/x),  B=x^(bd)Q(x,W/x).
+
+The exact source/descent rectangle gives, for `i<=ad` and `j<=bd`,
+
+    W^max(ad-i,0) | A_i(W),   deg_W A_i <= ad-i,
+    W^max(bd-j,0) | B_j(W),   deg_W B_j <= bd-j.           (4)
+
+At the boundary rows `i=a` and `j=b`, this forces
+
+    A_a(W)=c_A W^(a(d-1)),
+    B_b(W)=c_B W^(b(d-1))                                (5)
+
+for constants `c_A,c_B`, possibly zero. Hence if `d>1`, both coefficients
+vanish at the marked endpoint root `W=0`. The shared-binomial face above has
+`A_a(0)` and `B_b(0)` proportional to `lambda_0^a` and `lambda_0^b`, with
+nonzero face normalizations, so
+
+    lambda_0=0.                                          (6)
+
+This eliminates the boundary translation parameter at the marked root only.
+It does not eliminate `lambda_xi` at unmarked roots, nor does it control later
+normal defects or the four inverse identities. Replay: the marked-root block
+in `check_polynomial_chart_keller_endpoint_divisibility.py`.
+
+## Gluing the unmarked boundary parameters
+
+Assume the same centered source/descent hypotheses, `d>1`, and that `G` has a
+nonzero root. The face normalization at a root `xi` can be chosen so that its
+common local base is `g_xi*t^m+lambda_xi*x`, where `g_xi` is the leading
+coefficient of `G` at `xi`. Therefore
+
+    lambda_xi^a=A_a(xi)=c_A*xi^(a(d-1)),
+    lambda_xi^b=B_b(xi)=c_B*xi^(b(d-1)).                  (7)
+
+The face relation gives `c_A^b=c_B^a`. Since `gcd(a,b)=1`, there is a unique
+`rho` with `rho^a=c_A` and `rho^b=c_B`; the two equations in (7) then force
+
+    lambda_xi=rho*xi^(d-1)                                (8)
+
+at every root, including the marked root by the preceding refinement. Thus
+the unmarked parameters are one global scalar, not independent rootwise data.
+The exceptional single-root stratum `G=W^d` has no nonzero root and is not
+covered by this gluing statement. The scalar `rho` itself is not forced to
+vanish; later normal defects and the four inverse identities remain open.

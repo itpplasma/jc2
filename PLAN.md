@@ -1102,7 +1102,9 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     signed-strip polynomial branch for unrestricted arbitrary `p,q`,
     opposite-end coupling, and later normal defects. Replay:
     `check_keller_forces_constant_magnus_tail.py` and
-    `check_signed_strip_keller_chart_bridge.py`.
+    `check_signed_strip_keller_chart_bridge.py`. Centered source descent
+    further forces the boundary face parameter `lambda_0` to vanish at the
+    marked root, but leaves unmarked `lambda_xi` and later normal defects open.
     A signed-strip hostile family retains endpoint powers, chart divisibility
     and the raw scalar row but has a nonzero post-scalar residue when its
     parameter `lambda` is nonzero, so a finite constant ladder is not by itself
@@ -1119,9 +1121,13 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     the aligned two-line sector: after the boundary translation, its rectangle
     and strip theorem gives the polynomial signed-strip chart for arbitrary
     `p,q`, and the Keller x=0 row gives the common endpoint powers. Thus the
-    remaining family-level work is opposite-end coupling, `lambda_xi`
-    elimination, and later normal-defect collapse; the alignment/top-form
-    reductions remain explicit hypotheses. Replay/evidence is kept with the
+    remaining family-level work is opposite-end coupling and later
+    normal-defect collapse. Centered descent forces `lambda_0=0`, and when `G`
+    has a nonzero root the boundary-face equations glue every `lambda_xi` to
+    one scalar `rho*xi^(d-1)`; the exceptional pure-monomial `G=W^d` stratum
+    remains separate. The scalar `rho` is not forced to vanish.
+    The alignment/top-form reductions remain explicit hypotheses.
+    Replay/evidence is kept with the
     signed-weight packet and is not promoted by finite checking.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,

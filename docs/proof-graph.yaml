@@ -172,13 +172,13 @@ nodes:
     files: [research/general-pq-carry-20260911/polynomial-chart-keller-endpoint-divisibility.md, research/general-pq-carry-20260911/check_polynomial_chart_keller_endpoint_divisibility.py]
     depends_on: [direct-two-ended-endpoint-normal-plane-jet-control]
     result: under the explicit polynomial chart A=x^(ad)P(x,w/x), B=x^(bd)Q(x,w/x), endpoint values A_0=G^a,B_0=G^b and full J(P,Q)=1, weighted Keller identities force G^(a-i)|A_i and G^(b-j)|B_j below the leading powers; the hostile A_1=w^(ad-1) is excluded; for d>1 the boundary i=a face is the shared binomial (gamma*t^m+lambda_xi*x)^a,(gamma*t^m+lambda_xi*x)^b
-    boundary: chart polynomiality and common endpoint powers are not yet derived for the full arbitrary-p,q source/descent branch; lambda_xi need not vanish and later normal defects remain open
+    boundary: chart polynomiality and common endpoint powers are not yet derived for the full arbitrary-p,q source/descent branch; centered source descent forces lambda_0=0, and nonmonomial G glues unmarked lambda_xi to one rho*xi^(d-1), but the pure-monomial G=W^d stratum and later normal defects remain open
   - id: direct-signed-strip-keller-chart-application
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/signed-strip-keller-chart-application.md, research/general-pq-carry-20260911/check_signed_strip_keller_chart_bridge.py]
     depends_on: [direct-aligned-signed-strip-normalization, direct-full-d-adic-state, direct-keller-forces-constant-magnus-tail, direct-polynomial-chart-keller-endpoint-divisibility]
     result: in the aligned two-line sector, the signed-weight normalization supplies polynomial Ahat,Bhat in the translated source chart; the x=0 Keller row forces Ahat_0=G^a,Bhat_0=G^b, and the scalar-tail node supplies J(P,Q)=p*Delta*eta, so chart divisibility applies with d_chart=d*Delta
-    boundary: the aligned top-form/rectangle reductions remain explicit hypotheses; opposite-end coupling, lambda_xi vanishing and later normal defects remain open
+    boundary: the aligned top-form/rectangle reductions remain explicit hypotheses; marked-root lambda_0 is eliminated and nonmonomial G reduces the remaining face parameters to one rho, while the pure-monomial stratum, opposite-end coupling and later normal defects remain open
   - id: direct-aligned-signed-strip-normalization
     status: AUTHOR-PROOF-review-pending
     files: [research/pole-local-resonance-20260910/boundary-and-ramification.md, research/signed-weight-resonance-20260910/README.md]
