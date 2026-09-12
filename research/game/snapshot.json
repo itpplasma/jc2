@@ -49,13 +49,14 @@
     "universally at every balance the scalar row is the derivative of a finite convolution at relative jet k=5delta-3rho and hence has a nonconstant affine primitive",
     "every saturated balance with defect degree at least two has a left and right coefficient escape by scalar depth k=5delta-3rho; one-sided stability would force degree loss",
     "at the nonprimitive beta5 e=2 endpoint, zero pre-scalar tail forces the exhaustive J^3/J/no-divisibility trichotomy for retained modes a2,a6,a10; a2!=0 gives completed-local pre-scalar fourth-root regularity but no global descent",
+    "the two-ended normal-defect support count is monotone in the deficit index; rho_0+floor(2g*theta)>=2g deletes every nonmonomial-infinity normal defect and contradicts the scalar Jacobian",
     "the stratum-preserving beta5 local jet generator uses uv/SymPy for exact construction and Singular for modular Groebner reconnaissance; finite probes are discovery discriminators only",
     "the beta7,s14 tuple-specific higher-band packet is an AUTHOR-PROOF closure using plane descent, odd resultant parity, Mason-Stothers and endpoint UFD factorization",
     "earlier beta5/beta7 spectral, torsion and singular-normalization closures remain regression controls",
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
   ],
   "first_gap": {
-    "statement": "Global frontier: prove arbitrary-p,q tail-to-digit-defect divisibility or degree loss; turn the saturated balance/factor-lattice/spectral-Kummer package into a genuine two-ended family theorem; close nonprimitive c_*>1 modes; extend higher-band descent without the falsified row recursion; and stress-test against the public (75,125) carrier. Fixed beta5/beta7 packets are regression discriminators, not terminal dependencies.",
+    "statement": "Global frontier: prove arbitrary-p,q tail-to-digit-defect divisibility or degree loss; turn the saturated balance/factor-lattice/spectral-Kummer package into a genuine two-ended family theorem; close nonprimitive c_*>1 modes; extend higher-band descent without the falsified row recursion; and stress-test against the public (75,125) carrier. The new support criterion deletes the deep-defect nonmonomial-infinity subfamily, but the reverse support inequality and pure-monomial infinity stratum remain. Fixed beta5/beta7 packets are regression discriminators, not terminal dependencies.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
@@ -63,6 +64,8 @@
       "research/general-pq-carry-20260911/full-d-adic-block-calculus.md",
       "research/general-pq-carry-20260911/canonical-d-adic-tail-normal-form.md",
       "research/general-pq-carry-20260911/two-ended-digit-defects.md",
+      "research/general-pq-carry-20260911/two-ended-support-total-criterion.md",
+      "research/general-pq-carry-20260911/check_two_ended_support_total_criterion.py",
       "research/general-pq-carry-20260911/primitive-zero-lambda-universal-endpoint-order-trichotomy.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-balance-cube-defect.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-balanced-leading-saturation.md",
@@ -149,8 +152,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "77f16ccb8eb9f62e7a5aae2bfd6c2d48235dfa3a"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "c8a51730ca0bc489b0ad1e852f5a429e7021c625"}
+    {"path": "PLAN.md", "last_commit": "dfe81daf0f66f4959469bc3beeae508a27b157ad"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "dfe81daf0f66f4959469bc3beeae508a27b157ad"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
