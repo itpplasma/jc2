@@ -182,7 +182,8 @@ Read in this order:
     obstruction for the coprime nonconstant `S=1` square-lift family: its
     first intermediate bracket row is nonzero for every `delta>0`, before
     scalar order, including the pure-monomial hostile family as a special
-    case; extra `H`/`R` jets and general `S` remain open.
+    case; the next item extends the same frozen-`H/R` argument to general
+    `S`.
 59. `one-step-saturated-square-lift-ufd-transport.md` — extends the preceding
     obstruction to arbitrary `S` in the saturated UFD form when the first
     remainder is a square at `rho=2m`: primewise sign analysis forces a
