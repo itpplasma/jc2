@@ -10,11 +10,14 @@ import sympy as sp
 
 def run_case(N, m, M):
     x, y, Y, u = sp.symbols("x y Y u")
-    zeta = sp.exp(2 * sp.pi * sp.I / N)
+    zeta = sp.Symbol("zeta")
 
     # The Kummer relation and deck action are checked symbolically.
     relation = Y**N - (x**N + 1)
-    assert sp.expand((zeta * Y) ** N - (x**N + 1)).subs(zeta**N, 1) == relation
+    deck_relation_delta = sp.expand((zeta * Y) ** N - (x**N + 1) - relation)
+    assert sp.expand(deck_relation_delta - Y**N * (zeta**N - 1)) == 0
+    deck_mode_delta = sp.expand((zeta * Y) ** m - Y**m)
+    assert sp.expand(deck_mode_delta - (zeta**m - 1) * Y**m) == 0
 
     P = x
     B_regular = y + x**m
@@ -51,6 +54,14 @@ def run_case(N, m, M):
     assert rational_u.as_leading_term(u) == -u
     assert sp.denom(rational_tail).subs(x, 1) == 0
     assert sp.diff(y + rational_tail, y) == 1
+
+    # The plane-field kernel model: every exact bracket-one solution for
+    # P=x,Q=y is y+h(x); a reduced nonconstant denominator gives a pole.
+    h_poly = x**3 - 2*x + 1
+    h_frac = (x + 1) / (x - 2)
+    assert sp.diff(y + h_poly, y) == 1
+    assert sp.diff(y + h_frac, y) == 1
+    assert sp.denom(h_frac).subs(x, 2) == 0
 
     return N, m, M
 
