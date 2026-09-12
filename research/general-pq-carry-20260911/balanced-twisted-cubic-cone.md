@@ -98,7 +98,11 @@ The beta5 `a=3` and `a=6` next-jet calculations are low-order probes of this sin
 
 ## 6. Two-ended relevance
 
-`square-defects-are-euclidean-remainder.md` identifies the global normal defect with the square-convolution digit defects. The two-ended support theorem constrains its coefficient curve between two endpoint cones.
+The former identification of the global normal defect with naive
+square-convolution digit defects is refuted by
+`canonical-carry-square-defect-countercontrol.md`. The two-ended support
+theorem constrains the actual t-polynomial normal defect between two endpoint
+cones; a carry-corrected endpoint image is a separate open object.
 
 The twisted-cubic formulation therefore provides a common algebraic target for:
 

@@ -119,7 +119,9 @@ Thus the full-D-adic reorganization has not merely matched equation and variable
 
 The unresolved residual branches can only exploit the discriminant locus where this digit Jacobian degenerates, together with the proper-power endpoint varieties and the forced-scalar carrier.
 
-This is exactly where the two-ended digit defects in `two-ended-digit-defects.md` live.
+This is where any two-ended endpoint-image producer must live. The endpoint
+image is finite but carry-corrected; the naive square-convolution defects in
+`two-ended-digit-defects.md` are refuted by its linked countercontrol.
 
 ## 6. Genuine (4,5,8,12) size
 

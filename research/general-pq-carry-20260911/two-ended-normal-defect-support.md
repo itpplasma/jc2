@@ -2,13 +2,17 @@
 
 11 September 2026. AUTHOR PROOF; independent review pending. Original unrestricted JC2 remains OPEN.
 
-This combines three already established structures:
+This records the independent t-polynomial square-core support calculation.
+It combines two already established structures:
 
 1. original signed-strip polynomial descent at the zero endpoint;
-2. the identification of square-convolution defects with the Euclidean square remainder N;
-3. strict proper-power loss at the opposite infinity endpoint.
+2. strict proper-power loss at the opposite infinity endpoint.
 
-The result is an explicit finite support count for every coefficient of the SAME global normal defect N. It does not prove N=0, but replaces an unspecified two-ended coupling by a finite Newton-support polytope.
+The result is an explicit finite support count for every coefficient of the
+global normal defect `N`. It does not prove `N=0`, but replaces an unspecified
+two-ended coupling by a finite Newton-support polytope. It makes no claim about
+the naive canonical-digit square-convolution defects; their endpoint image is
+carry-corrected (see `canonical-carry-square-defect-countercontrol.md`).
 
 ## 1. Coefficient indexing
 
@@ -158,11 +162,12 @@ Therefore, outside the separate monomial-infinity branch, theta belongs to the f
 
 For a fixed residual tuple and zero-end order rho_0, equations (14),(19) make the two-ended support of every n_k completely finite and explicit.
 
-## 6. Relation to digit defects
+## 6. Relation to digit defects (withdrawn)
 
-`square-defects-are-euclidean-remainder.md` identifies the square-convolution digit defects with the D-adic coefficient functions of N by an invertible triangular rational change.
-
-Hence (14) is simultaneously a support theorem for the global two-ended digit defects. The two previously parallel routes now have the same finite support polytope.
+The former identification with canonical square-convolution digit defects is
+refuted. The support count in (14) applies to the actual t-polynomial
+decomposition `A=H^2+N` only. A carry-corrected endpoint-image ideal and its
+support consequences remain open.
 
 ## 7. Live beta5 consequence
 

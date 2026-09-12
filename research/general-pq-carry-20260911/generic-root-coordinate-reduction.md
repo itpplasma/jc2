@@ -96,7 +96,9 @@ A hypothetical counterexample component has two possibilities:
 
 The proper-power endpoint varieties lie in the natural degeneration region of the digit map and are the place where case 2 must be analyzed.
 
-The two-ended digit defects and the endpoint gcd-root compression provide explicit equations on that degeneration.
+Endpoint gcd-root compression provides a finite carry-corrected image on that
+degeneration. Its explicit equations are not yet available: the former raw
+two-ended convolution equations are refuted.
 
 Thus the universal proof problem has sharpened to a dichotomy:
 

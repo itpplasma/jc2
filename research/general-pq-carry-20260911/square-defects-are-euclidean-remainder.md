@@ -1,14 +1,31 @@
-# Square-convolution digit defects are exactly the Euclidean square remainder
+# REFUTED: square-convolution digit defects are exactly the Euclidean square remainder
 
-11 September 2026. AUTHOR PROOF; independent review pending. Original unrestricted JC2 remains OPEN.
+11 September 2026. Historical author draft; its central bridge is refuted. Original unrestricted JC2 remains OPEN.
 
-This identifies two previously parallel-looking mechanisms in the 2:3 program. For every `p=2d`, the endpoint square-convolution digit defects are precisely the coefficients of the unique Euclidean square remainder `N` in
+**STATUS: REFUTED.** The identification asserted in this file is false when
+the canonical digit coefficients lie in `C[t]_<beta`. Products of digit
+polynomials create Euclidean quotient carries, so comparing powers of `D` as
+if `D` were an independent indeterminate is invalid. The exact countercontrol
+is `canonical-carry-square-defect-countercontrol.md` with replay
+`check_canonical_carry_square_defect_countercontrol.py`.
+
+The actual t-polynomial square-core remainder `N` remains a valid separate
+object. Nothing below is live proof of an identification with canonical digit
+defects.
+
+## Historical attempted identification (not valid)
+
+The following was the former route. It claimed that for every `p=2d`, the
+endpoint square-convolution digit defects are precisely the coefficients of the unique Euclidean square remainder `N` in
 
     A=H^2+N,   deg_D N<d.
 
-Thus the two-ended digit-defect route and the primitive lambda=0 square-core normal defect are the same algebraic object written in two coordinate systems.
+That claim is withdrawn. The displayed coefficient-ring argument is valid only
+when `D` is an independent indeterminate. Canonical digits instead lie in
+`C[t]_<beta`, so Euclidean quotient carries intervene. The square-core normal
+defect remains valid, but it is not identified with these naive digit defects.
 
-## 1. Universal square completion in the D variable
+## 1. Historical universal square completion in an independent D variable
 
 Work over any characteristic-zero coefficient ring K and write the full D-adic state as
 
@@ -24,15 +41,19 @@ such that
 
     **A=H^2+N,   deg_D N<d.**                            (3)
 
-Proof: compare coefficients from degree `2d-2` downward through degree `d`. At each step the new coefficient of H occurs linearly with coefficient 2, so characteristic zero gives a unique solution. Subtracting H^2 leaves degree below d. This is exactly monic Euclidean square completion.
+This proof is an identity in `K[D]`; it does not apply after substituting a
+polynomial `D=D(t)` with coefficient digits constrained by `deg_t<beta`.
+There, every product of digits must first be divided by `D` and reduced.
 
-Consequently the square locus in the D-adic digit space is cut out by the d coefficient functions of
+Consequently the square locus in the independent-variable D-adic space is cut
+out by the d coefficient functions of
 
     N=N_(d-1)D^(d-1)+...+N_0.                            (4)
 
-They form a triangular generating set for the ideal of square-convolution relations.
+They form a triangular generating set for that independent-variable square
+locus, not for the canonical endpoint image.
 
-## 2. Endpoint compression interpretation
+## 2. Historical endpoint compression interpretation (invalid conclusion)
 
 At a proper-power 2:3 endpoint
 
@@ -41,15 +62,18 @@ At a proper-power 2:3 endpoint
 
 with `p=2d`. The endpoint p-root digits compress to the d-root digits of G. Equivalently, the D-adic digit polynomial (1) is a perfect square in K[D].
 
-By uniqueness of (3), this is equivalent to
+Before canonical carry reduction, uniqueness of (3) would give
 
     **N_(d-1)=...=N_0=0.**                               (5)
 
-Therefore any chosen homogeneous square-convolution defect generators `Psi_i` differ from the N_i only by an invertible triangular change of generators over Q. Global vanishing of all digit defects is exactly the statement `N=0`.
+The inference to canonical digit defects is false. The exact endpoint statement
+is finite carry compression via `Q_D,R_D`; see
+`endpoint-gcd-root-compression.md` and the countercontrol named above.
 
-This makes the contradiction in `two-ended-digit-defects.md` transparent: if all defects vanish globally, then A is globally a square and the nonzero scalar Jacobian is impossible at a root of its square root.
+Thus the contradiction below cannot be transferred to the naive canonical
+defect route. The actual t-polynomial square-core route remains independent.
 
-## 3. Exact p=6 packet
+## 3. Exact p=6 packet (naive formulas only)
 
 For `p=6,d=3`, write
 
@@ -75,7 +99,7 @@ so exactly
 
     **(N_2,N_1,N_0)=(Psi_2/4,Psi_1/2,Psi_0/4).**         (7)
 
-## 4. Exact p=8 packet
+## 4. Exact p=8 packet (naive formulas only)
 
 For `p=8,d=4`, put
 
@@ -106,21 +130,26 @@ one has exactly
 
 These identities were also replayed symbolically in characteristic zero.
 
-## 5. Two-ended support is support of the normal defect
+## 5. Historical two-ended identification (refuted)
 
-After signed-strip scaling, the hatted defect polynomials `Psihat_i` are therefore the D-adic coefficient functions of the hatted Euclidean square remainder `Nhat`, up to fixed nonzero rational scalars and the triangular square-completion coordinate change.
+The former draft asserted that, after signed-strip scaling, the hatted naive
+defects `Psihat_i` were the D-adic coefficient functions of the hatted
+Euclidean square remainder `Nhat`, up to fixed scalars and triangular change.
+The countercontrol refutes this after canonical substitution `D=D(t)`.
 
 Hence:
 
-- zero-end strictness of every `Psihat_i` is the statement that `Nhat` vanishes at the proper-power zero endpoint;
-- infinity strictness is the corresponding vanishing of the top associated-graded normal defect at the opposite proper-power endpoint;
-- the first x-order at which any square defect is nonzero is precisely the first normal order `rho=ord_x Nhat` used in the endpoint transversality/trichotomy theorems.
+- these endpoint strictness statements apply to the actual `Nhat` support
+  theorem, not to the naive `Psihat_i`;
+- the first x-order of `Nhat` is not recoverable from the naive defect order
+  without carrying the digit products.
 
-Thus the universal endpoint-order trichotomy and balance cube-defect theorem are already the first-order geometry of the two-ended digit-defect producer.
+Thus the universal endpoint-order trichotomy remains valid for the square-core
+route, while the carry-corrected digit-defect producer is separate.
 
-## 6. Research consequence
+## 6. Research consequence (withdrawn)
 
-For the 2:3 program, do not treat
+For the 2:3 program, do not identify
 
     "force digit defects to vanish"
 
@@ -128,7 +157,9 @@ and
 
     "force the square-core remainder N to vanish"
 
-as independent proof routes. They are the same target.
+the naive canonical digit defects with the square-core remainder. The latter is
+an independent target; the former requires a new carry-corrected endpoint
+ideal.
 
 The hard step is now more sharply stated:
 
@@ -136,6 +167,13 @@ The hard step is now more sharply stated:
 
 The universal endpoint trichotomy classifies the first zero-end order of such an Nhat. The balanced-leading saturation control shows that one-end leading equations alone do not force it to zero. Therefore a successful universal producer must use a genuinely two-ended/global condition or a higher invariant, not duplicate square-defect and square-core calculations.
 
-## 7. Scope
+## 7. Scope of the refutation
 
-This theorem is exact algebra for p=2d. It does not prove the two-ended normal defect vanishes, does not resolve primitive lambda!=0 or nonprimitive endpoints, and does not by itself extend the identification to arbitrary ratios p:q other than the square endpoint case.
+The exact theorem that survives is the independent t-polynomial statement
+
+    A=H^2+N,    deg_t N<deg_t H,
+
+with `H` the monic approximate square root in `C(z)[t]`. Its two-ended support
+analysis must not be transferred to the naive canonical-digit relations in
+Sections 3-4. The endpoint digit state remains finite and carry-corrected,
+but its explicit defining equations and any associated producer are open.

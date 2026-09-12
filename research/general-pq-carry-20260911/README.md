@@ -48,8 +48,15 @@ Read in this order:
 15. `primitive-lambda-target-translation.md` — constant target translation
     removes the primitive `A^(1/2)` Magnus coefficient while retaining all
     later columns and transporting the four inverse identities.
-16. `square-defects-are-euclidean-remainder.md` — identifies the 2:3 digit
-    defects with the Euclidean square normal remainder.
+16. `square-defects-are-euclidean-remainder.md` — REFUTED historical
+    identification of naive 2:3 digit defects with the Euclidean square normal
+    remainder; see the exact carry countercontrol below.
+16a. `canonical-carry-square-defect-countercontrol.md` and
+     `check_canonical_carry_square_defect_countercontrol.py` — exact family
+     refuting the naive endpoint bridge and recording the carry repair.
+16b. `first-order-balanced-deformation-cokernel.md` and
+     `check_first_order_balanced_deformation_cokernel.py` — full first-order
+     balanced square/bracket rows and the leading-pair cokernel criterion.
 17. `primitive-zero-lambda-beta5-low-balance-saturation.md` — forces all four
     low beta5 balances onto one exact saturated divisor locus.
 18. `nonprimitive-positive-mode-normal-form.md` — records the proposed
@@ -64,7 +71,7 @@ Read in this order:
 22. `primitive-zero-lambda-beta5-a6-two-root-trichotomy.md` — classifies the
     remaining marked/depressed two-root multiplicities and root ratios.
 23. `two-ended-normal-defect-support.md` — gives the finite Newton-support
-    polytope for the same global normal defect.
+    polytope for the independent t-polynomial normal defect.
 24. `newton-valuation-endpoint-trichotomy.md` — transports the endpoint
     trichotomy to arbitrary strict proper-power Newton valuations, including
     infinity.

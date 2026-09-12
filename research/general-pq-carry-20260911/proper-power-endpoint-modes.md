@@ -167,12 +167,15 @@ This converts the endpoint freedom from q possible Delta-spaced modes to at most
 
 The maximal power index e is visible in the gcd-root digit state. If all gcd-root digits vanish, G=J^d and e=d; otherwise generically e is smaller, with the primitive case e=1 the most rigid.
 
-Thus the convolution-defect programme and the endpoint-mode programme measure the same phenomenon from two sides:
+Thus the convolution-defect programme and the endpoint-mode programme address
+the same endpoint geometry from two sides:
 
-- D-adic digit defects measure departure of G from a d-th power;
+- carry-corrected D-adic endpoint-image defects may measure departure of G from a d-th power;
 - smaller e sparsifies the allowed noncomposition endpoint modes by (18).
 
-A termination argument can therefore split by e and gain rigidity precisely when the gcd-root digit defects are nonzero.
+A termination argument can therefore split by e, but the needed
+carry-corrected endpoint-image equations and their nonvanishing criterion
+remain open.
 
 ## 8. Scope
 
