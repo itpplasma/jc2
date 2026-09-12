@@ -215,6 +215,18 @@ nodes:
     depends_on: [direct-laurent-hatted-collision-countercontrol, direct-full-d-adic-state]
     result: the faithful moving-D Newton object is the coupled system U-Dhat(x,w)=0 and U^p+sum Chat_h(x,w)U^h=0; exact source lifts, Puiseux pairs, tail valuations and a retained zero/discriminant example are computed
     boundary: characteristic-pair data and conductor are not stable invariants across moving-D strata; no monotone pre-scalar invariant or original-plane attachment follows
+  - id: direct-polynomial-chart-keller-endpoint-divisibility
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/polynomial-chart-keller-endpoint-divisibility.md, research/general-pq-carry-20260911/check_polynomial_chart_keller_endpoint_divisibility.py]
+    depends_on: [direct-two-ended-normal-support, direct-full-d-adic-state]
+    result: in a polynomial chart with coprime endpoint powers G^a,G^b and the full Keller identity, weighted lowest-form analysis forces G^(a-i) to divide A_i for i<a and G^(b-j) to divide B_j for j<b
+    boundary: conditional chart theorem only; it does not construct the chart or endpoint powers from an unrestricted signed-strip branch, and it does not control later defects or four inverse identities
+  - id: direct-signed-strip-keller-chart-application
+    status: CONDITIONAL-review-pending
+    files: [research/general-pq-carry-20260911/signed-strip-keller-chart-application.md, research/general-pq-carry-20260911/check_signed_strip_keller_chart_bridge.py]
+    depends_on: [direct-polynomial-chart-keller-endpoint-divisibility, direct-two-ended-normal-support, direct-determinant-one-dicritical-contact-filter]
+    result: under the actual zero-end signed-strip rectangle and proper-power endpoint hypotheses, the hatted coordinate change lands in C[x,w] and transfers the full Keller identity to the polynomial chart, fixing the normalized source carrier and importing endpoint divisibility
+    boundary: conditional on the actual branch and one endpoint; opposite-end coupling, later normal defects, fixed-field membership and original-plane descent remain open
   - id: direct-laurent-hatted-c0-monomial-source-closure
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/laurent-hatted-c0-monomial-source-closure.md, research/general-pq-carry-20260911/check_laurent_hatted_c0_monomial_source_closure.py]

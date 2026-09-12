@@ -1444,6 +1444,20 @@ forced by the pre-scalar rows, so this is a representation repair and a
 precise G0/G1 boundary, not an attachment theorem. Replay:
 `check_hatted_moving_D_characteristic_dictionary.py`.
 
+For G1, the polynomial-chart Keller identity supplies a conditional endpoint
+bridge. If an actual signed-strip branch has the rectangle bounds and genuine
+zero-end powers `Ahat(0,w)=G^a`, `Bhat(0,w)=G^b`, the hatted coordinates lie in
+`C[x,w]`; weighted lowest-form analysis of the full Keller equation forces
+`G^(a-i)|[x^i]Ahat` and `G^(b-j)|[x^j]Bhat` below the first endpoint powers.
+The signed-strip change of variables and its Jacobian identity are checked
+uniformly over coprime chart weights. This removes chart construction only
+under those actual endpoint hypotheses; it does not attach the opposite end,
+control later normal defects, or prove unrestricted plane descent. Replays:
+`check_polynomial_chart_keller_endpoint_divisibility.py` and
+`check_signed_strip_keller_chart_bridge.py`; details:
+`polynomial-chart-keller-endpoint-divisibility.md` and
+`signed-strip-keller-chart-application.md`.
+
 The smallest determinant-one test for a future original-plane attachment is
 also exact: if a boundary expansion has `x=sum X_i(xi)u^i` and
 `y=sum Y_j(xi)u^j`, then `C_k=sum_(i+j=k)(i X_i Y_j'-j X_i'Y_j)=0` for every
