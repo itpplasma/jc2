@@ -245,6 +245,46 @@ the explicitly known nonlinear forcing from earlier active columns. Thus the
 first row is a fixed fractional-power tail of `G`, not a direct equation on
 individual digits.
 
-## 9. Scope
+## 9. High-order delayed-tail power criterion
+
+There is one unconditional consequence when the first active fixed column is
+far enough below the pre-scalar cutoff. Let its index be `ell`, assume
+`a_ell!=0`, and suppose no earlier nonlinear forcing remains at its first
+order. If
+
+    p >= ell*(d-1)+1
+
+and the first `p-1` canonical `H`-tail rows of `G^(ell/d)` vanish, put
+
+    F=G^(ell/d),
+    K=F_+
+
+for the Laurent expansion at `w=infinity`. The missing rows imply
+
+    F-K=O(w^(-((p-1)*beta+1))).
+
+Since `F^d=G^ell`,
+
+    K^d-G^ell=(K-F)(K^(d-1)+K^(d-2)F+...+F^(d-1)).
+
+The second factor has degree `beta*ell*(d-1)`. The displayed inequality on `p`
+makes the right side `O(w^(-1))`. Its left side is a polynomial, so it is
+zero. Comparing irreducible multiplicities in
+
+    K^d=G^ell
+
+then gives
+
+    G=J^(d/gcd(d,ell))
+
+for a monic polynomial `J`. In particular, if `gcd(d,ell)=1`, then
+`G=J^d`, so the canonical lower gcd-root digits all vanish.
+
+This criterion is a family-level reduction, not the arbitrary-p,q producer:
+shorter cutoffs, non-coprime columns, earlier nonlinear forcing, source
+characters, the marked aggregate jets, and the opposite endpoint remain
+unresolved.
+
+## 10. Scope
 
 The theorem does not say that the digit polynomials G_j vanish, nor that the proper-power endpoint is impossible. It proves an exact compression of the endpoint state and identifies the unique approximate root shared by the p-root and gcd-root descriptions.

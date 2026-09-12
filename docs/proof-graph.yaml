@@ -143,6 +143,12 @@ nodes:
     depends_on: [direct-full-d-adic-state, direct-endpoint-marked-factor-carry-countercontrol]
     result: under the normalized positive-column range and x-adic no-pole hypotheses, every carry-normalized tail row pulls back to zero at a proper-power endpoint; the marked factor has aggregate digit rank min(beta(d-1),Delta*d), and at first unaccounted order s=k*Delta the new tail is a_(q-k)*(G^((q-k)/d))_-^H before nonlinear forcing, with the generalized G-based mode equation
     boundary: endpoint values give zero normal information; transverse tail rank, later nonlinear rows, source characters, opposite endpoint and original-plane polynomial descent remain open
+  - id: direct-delayed-fractional-tail-power-criterion
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/endpoint-gcd-root-compression.md
+    depends_on: [direct-endpoint-pre-scalar-pullback]
+    result: if a first active fixed column ell has a_ell!=0, no earlier nonlinear forcing remains, p>=ell*(d-1)+1, and its first p-1 H-tail rows vanish, then K^d=G^ell for K=(G^(ell/d))_+, hence G is a d/gcd(d,ell)-th power and is a full d-th power when gcd(d,ell)=1
+    boundary: high-order first-column criterion only; short cutoffs, non-coprime columns, nonlinear forcing, source characters, marked aggregate jets and opposite-endpoint descent remain open
   - id: direct-first-transverse-endpoint-tail-control
     status: PROVED-HERE-scoped
     files: [research/general-pq-carry-20260911/first-transverse-endpoint-tail-control.md, research/general-pq-carry-20260911/check_first_transverse_endpoint_tail_control.py]
