@@ -237,7 +237,7 @@ nodes:
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/one-active-c0-all-q-classification.md, research/general-pq-carry-20260911/check_one_active_c0_all_q_classification.py]
     depends_on: [direct-one-active-digit-producer-classification, direct-full-d-adic-state]
-    result: for arbitrary p>=2 and beta>=2 with D=t^beta, every reduced one-active monomial C0=c(z)t^a with 0<=a<beta is rejected with an arbitrary finite Magnus expression: a>1 has an uncancellable effective R1 predecessor, while a=1 gives a carrier G(c(z)) whose exponents are all >= beta+1 and cannot equal eta*z by rational-map degree
+    result: "for arbitrary p>=2 and beta>=2 with D=t^beta, every reduced one-active monomial C0=c(z)t^a with 0<=a<beta is rejected with an arbitrary finite Magnus expression: a>1 has an uncancellable effective R1 predecessor, while a=1 gives a carrier G(c(z)) whose exponents are all >= beta+1 and cannot equal eta*z by rational-map degree"
     boundary: exact one-monomial, monomial-D family only; source-dependent moving D, several active digits, independent Laurent monomials, endpoint coupling and plane descent remain open
   - id: direct-one-active-c0-constant-d-closure
     status: AUTHOR-PROOF-review-pending
