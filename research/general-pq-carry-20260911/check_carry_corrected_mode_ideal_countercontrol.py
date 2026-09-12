@@ -71,4 +71,14 @@ for degree in range(81):
     assert (not row) or min(row) >= 15
     assert row.get(0, Fraction(0)) == 0
 
+# The forced scalar tail T40=x^40*(eta*w+rho) has E(A,T40) in (J^3).
+eta, rho = Fraction(1), Fraction(2)
+tail = {1: eta, 0: rho}
+tail_row = add(
+    scale(mul(power(J, 4), derivative(tail)), Fraction(-16)),
+    scale(mul(derivative(power(J, 4)), tail), Fraction(-16)),
+)
+assert (not tail_row) or min(tail_row) >= 12
+assert tail_row.get(0, Fraction(0)) == 0
+
 print("carry-corrected mode ideal countercontrol: exact replay passed")

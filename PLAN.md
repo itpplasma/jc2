@@ -1084,6 +1084,10 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     `E_40=24*(J^6 U)'-16*(J^4 V)'`, vanishing to order at least fifteen at the
     marked root, so it cannot be the unit scalar row; lower-row cross terms,
     a non-common slice, or the canonical negative projection are essential.
+    The forced tail `T_40=x^40(eta*w+rho)` still has image in `(J^3)`, so
+    the unit class is absent in `C[w]/(J^3)` for the isolated sector. This
+    remains conditional on excluding added intermediate rows and nonlinear
+    same-row forcing.
     A distinct quotient-Hankel producer is also falsified: for
     `rem_D(LJ+F)=mu*W`, solvability is exactly `gcd(D,L)|(mu*W-F)`; when
     `gcd(D,L)=1`, maximal-degree `W` is unrestricted. The exact nonprimitive
