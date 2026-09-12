@@ -1010,10 +1010,11 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
     At `beta=2,d=2,a=2,b=3`, `H=w^2`, `g=-4w+3`,
     `U=(w-1)^3`, `V=(3/2)G*U` satisfies source/marked descent and polynomial
     top-column fractional variation while its normal digit defects are
-    `(w-3,3w-1)`. The two-end extension `A=G^2+xU,B=G^3+xV` retains
-    nonconstant proper-power monomial symbols `t^8,t^12` under `x=z^2,w=zt`.
-    Thus endpoint first-tail vanishing does not imply tangency; only the
-    nonmonomial opposite-end coupling remains a possible producer. Replay:
+    `(w-3,3w-1)`. The two-end extension `K=G+x^2,
+    A=K^2+xU,B=K^3+xV` retains nonconstant proper-power symbols
+    `(t^4+1)^2,(t^4+1)^3` under `x=z^2,w=zt`, with the tail at lower weights.
+    Thus even nonmonomial endpoint symbols do not imply tangency; information
+    beyond associated-graded endpoint data remains required. Replay:
     `check_endpoint_transverse_normal_discriminator.py`.
 2. **two-ended transport of the saturated balance family:** combine the UFD
    parametrization/factor lattice, the new universal Sigma-transport bridge,
