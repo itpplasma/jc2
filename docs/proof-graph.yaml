@@ -251,6 +251,12 @@ nodes:
     depends_on: [direct-one-active-c0-constant-d-closure, direct-full-d-adic-state]
     result: a p=2 beta=3 Laurent moving-D state has an exact mixed c^5*d^2 carrier that becomes source-linear for c=z,d=z^(-2), so one-variable rational-map degree cannot control source-dependent D
     boundary: method discriminator only; pre-scalar rows, affine pole regularity, endpoint coupling, several digits and original-plane descent remain open
+  - id: direct-top-layer-linearized-carry-kernel
+    status: AUTHOR-PROOF-review-pending
+    file: research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md
+    depends_on: [direct-full-d-adic-state, direct-source-dependent-d-carrier-degree-countercontrol]
+    result: at any zero pre-scalar state, the complete first source-layer variation of all moving-D and multi-digit rows factors through M_A*delta A; its kernel is the subspace with no D-adic blocks 1,...,p-1 and the scalar carrier is the next-block functional
+    boundary: source characters do not annihilate this kernel or control its x-adic order; endpoint/descent exclusion of carrier-bearing kernel vectors and nonlinear continuation remain open
   - id: direct-contact-factorization-not-second-sigma-order
     status: FALSIFIED-SCOPED
     file: research/general-pq-carry-20260911/contact-factorization-not-second-sigma-order.md

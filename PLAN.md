@@ -1354,6 +1354,17 @@ pre-row plus affine-pole/source-descent coupling. Replay:
 `check_source_dependent_d_carrier_degree_countercontrol.py`; details:
 `source-dependent-d-carrier-degree-countercontrol.md`.
 
+The universal first-variation calculation now compresses every moving-`D`
+and multi-digit source-layer direction into one operator. At a base state with
+`R_1=...=R_(p-1)=0`, the first-layer rows are the `D`-adic blocks of
+`M_A*delta A`, where `M_A=sum_r a_r(r/p)A^(r/p-1)` and `delta A` contains all
+root and digit motion. The producer problem at this layer is exactly whether
+the scalar-carrier functional vanishes on the kernel of those first blocks;
+moving `D` supplies no second operator. Source characters impose only a
+congruence and do not control the remaining `x`-adic order, as the infinite
+beta-two hostile family shows. Details:
+`research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md`.
+
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
 `T_n,T_(n+beta),T_(n+2beta),...`; an exact depressed control `A=t^(beta*p)`
