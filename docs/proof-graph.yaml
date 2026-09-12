@@ -78,7 +78,7 @@ nodes:
     depends_on: [local-classification, boundary]
     result: retained-companion scheme on each boundary line is cut out by h=H(psi)/psi-prime with length f(deg H-1)+1; rational quotient corrections separate
     boundary: full target conductor includes cross-component intersections; Hamiltonian action on finite algebra is zero; no Weyl action or affine intersection pairing follows
-    evidence_gap: research/check_conductor_companions.py is cited but absent at d6e9cc01bddc3afba2d7fe79141f37140ecddc82
+    verification: research/check_conductor_companions.py; 139 exact assertions in two fresh byte-identical runs, recorded in research/conductor-companion-verification.json
   - id: same-normalization-infinity
     status: AUTHOR-PROOF-review-pending
     file: docs/same-normalization-infinity-balance.md
@@ -149,12 +149,24 @@ nodes:
     depends_on: [direct-full-d-adic-state, direct-two-ended-digit-defects]
     result: for every p>=2 on the coprime line q=2p-1 with beta=2, A=(t^2)^p+c(z)t has R_1=...=R_(p-1)=0, nonzero R_p and later retained tails, while its polynomial part has a nonzero scalar bracket locally; the required global beta2 source chart rejects this one-digit family by z-valuation
     boundary: exact local coefficient-field countercontrol plus its global rejection, not a Keller pair; endpoint/source-root/original-plane descent coupling for arbitrary digit states remains the first unresolved producer bridge
+  - id: direct-beta2-shifted-pre-scalar-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/beta2-shifted-pre-scalar-countercontrol.md, research/general-pq-carry-20260911/check_beta2_shifted_pre_scalar_countercontrol.py]
+    depends_on: [direct-full-d-adic-state, direct-lambda-zero-square-core]
+    result: on the beta=2 constant-digit p=2d,q=3d slice, F=G^2-4a/3 with columns a_(3d)=1 and a_d=a has R_1=...=R_(2d)=0 while F is not square; its first tail is at 3d, so the forced scalar is zero
+    boundary: exact finite negative control, not a Keller branch; full t-dependent digits, remaining Magnus columns, nonzero scalar carrier and two-ended/source descent remain open
   - id: direct-varying-approximate-root-digit-compensation
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/varying-approximate-root-digit-compensation.md, research/general-pq-carry-20260911/check_varying_approximate_root_digit_compensation.py]
     depends_on: [direct-full-d-adic-state, direct-arbitrary-pq-tail-digit-defect-countercontrol]
-    result: corrected exact p=3,q=5,beta=2 diagnostic records the depressed augmented determinant 28154/1594323, an admissible mixed tangent preserving R_1=R_2=0 with delta sigma=14077/85068 and delta rho=0, and its complete first-order bracket 14077/14178
-    boundary: finite local coefficient-algebra witness only; the formerly reported h1 changes the forbidden depressed D coefficient, the corrected h2 bracket is scalar-compatible rather than nonconstant, and endpoint/source/original-plane descent must still exclude integration of the remaining direction
+    result: corrected exact p=3,q=5,beta=2 moving-D diagnostic records depressed augmented determinant 28154/1594323, an admissible mixed tangent preserving R_1=R_2=0 with delta sigma=14077/85068 and delta rho=0, and complete-tail transport gives an all-order formal bracket-one lift
+    boundary: formal coefficient-chart family only; the formerly reported h1 changes the forbidden depressed D coefficient, while h2 is scalar-compatible, and source-root/endpoints/original-plane polynomial descent remain the first missing constraints preventing globalization
+  - id: direct-beta2-weighted-endpoint-carrier-discriminator
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/beta2-weighted-endpoint-carrier-discriminator.md, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier.py]
+    depends_on: [direct-full-d-adic-state, direct-varying-approximate-root-digit-compensation]
+    result: for p=3,q=5,beta=2 at the primitive cube endpoint, arbitrary polynomial hatted jets and the all-nonzero mode vector (2,3,5,7,11,13) have zero x^8 w^-5 scalar slope once all pre-scalar rows and lower scalar rows are imposed
+    boundary: finite mode-vector endpoint discriminator only; other Magnus zero strata, arbitrary p,q, opposite-end coupling and original-plane polynomial descent remain open
   - id: direct-newton-endpoint-trichotomy
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/newton-valuation-endpoint-trichotomy.md
@@ -253,6 +265,18 @@ nodes:
     depends_on: [direct-balance-cube-defect]
     result: the full balanced leading system is identically saturated by n=q^2/(6r), G=q^3/(36r^2); a primitive beta5 degree-sharp marked example survives
     boundary: this is not a Keller branch; next jets, opposite-end transport or a genuinely different global producer are required
+  - id: direct-one-step-saturated-square-lift-bracket
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/one-step-saturated-square-lift-bracket.md, research/general-pq-carry-20260911/check_one_step_saturated_square_lift_bracket.py]
+    depends_on: [direct-balanced-leading-saturation, direct-saturated-balance-ufd-parametrization]
+    result: for coprime nonconstant T,E and D=T^2E^2, the exact one-step square lift at rho=2m with correction TE has a universally nonzero first bracket row whenever m<5delta-6m
+    boundary: conditional S=1 predecessor only; the next UFD node extends the frozen-H/R class to S!=1, while extra H/R jets, other timings, simultaneous corrections and the opposite endpoint remain open
+  - id: direct-one-step-saturated-square-lift-ufd-transport
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/one-step-saturated-square-lift-ufd-transport.md, research/general-pq-carry-20260911/check_one_step_saturated_square_lift_ufd_transport.py]
+    depends_on: [direct-one-step-saturated-square-lift-bracket, direct-saturated-balance-ufd-parametrization]
+    result: for arbitrary saturated S with D*S^3=T^2*E^2, gcd(T,S)=1 and primitive nonconstant G, the half-remainder one-step square lift has a universally nonzero first bracket row by primewise sign/degree analysis
+    boundary: frozen H/R and rho=2m square-lift class only; extra H/R jets, other timings, nonsquare first remainders, simultaneous corrections and the opposite endpoint remain open
   - id: direct-balanced-leading-first-integral
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/balanced-leading-first-integral.md, research/general-pq-carry-20260911/check_balanced_leading_first_integral.py]
@@ -408,11 +432,11 @@ nodes:
     boundary: AUTHOR PROOF; independent review pending; arbitrary-p,q production, nonprimitive endpoints, beta7 higher bands, and unrestricted JC2 remain open
   - id: direct-nonprimitive-beta5-e2-first-tail
     status: AUTHOR-PROOF-review-pending
-    files: [research/general-pq-carry-20260911/nonprimitive-beta5-e2-first-tail-coupling.md, research/general-pq-carry-20260911/check_nonprimitive_beta5_e2_first_tail.py]
+    files: [research/general-pq-carry-20260911/nonprimitive-beta5-e2-first-tail-coupling.md, research/general-pq-carry-20260911/check_nonprimitive_beta5_e2_first_tail.py, research/general-pq-carry-20260911/check_nonprimitive_beta5_e2_second_tail.py]
     depends_on: [direct-nonprimitive-positive-normal-form, direct-full-d-adic-state]
     result: zero pre-scalar negative tail forces J^3|C(5a10J^4+3a6J^2+a2), giving the exhaustive a2/a6/a10 zero-stratum divisibility trichotomy
-    consequences: a2 nonzero makes the formal target derivative a local unit, and zero pre-scalar rows force completed-local fourth-root regularity by coefficient induction
-    boundary: the induction stops at scalar order and gives no global fourth-power descent; a6-first and a10-only strata are weaker
+    consequences: a2 nonzero makes the formal target derivative a local unit; if the same local row remains pre-scalar one more deformation order, a6-first gives J^3|(C/J)^2 and a10-only gives J^3|C^2, with a further a10 congruence J|L(8C2-L^2)
+    boundary: second/third-jet conditions are conditional on delayed hatted rows and no canonical-tail pole cancellation; they do not identify zero/infinity jets or give global fourth-power descent
   - id: direct-beta5-a18-scalar-bezout
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a18-scalar-bezout.md, research/general-pq-carry-20260911/check_beta5_a18_scalar_bezout.py]
@@ -519,7 +543,7 @@ nodes:
     result: quartic integrality forces original-plane polynomial descent; strict degree descent plus PDE excludes every scalar-R branch including R=0
   - id: direct-terminal-leverage
     status: OPEN
-    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-two-ended-support-total-criterion, direct-pure-monomial-infinity-balance-countercontrol, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-universal-balance-scalar-integral, direct-universal-scalar-defect-escape, direct-universal-balance-sigma-transport, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-beta5-a6-closure, direct-beta5-a9-root-support, direct-beta5-a9-closure, direct-beta5-a12-jet-discriminator, direct-beta5-a12-off-defect-closure, direct-beta5-a12-shared-root-closure, direct-beta5-a15-scalar-jet, direct-beta5-a15-full-closure, direct-beta5-a18-scalar-bezout, direct-nonprimitive-beta5-e2-first-tail, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent, direct-varying-approximate-root-digit-compensation]
+    depends_on: [direct-two-ended-digit-defects, direct-square-defect-remainder-identification, direct-two-ended-normal-support, direct-two-ended-support-total-criterion, direct-pure-monomial-infinity-balance-countercontrol, direct-newton-endpoint-trichotomy, direct-lambda-zero-square-core, direct-first-intermediate-band-closure, direct-higher-band-variable-tail, direct-higher-band-top-two-integrals, direct-universal-endpoint-order-trichotomy, direct-balance-cube-defect, direct-balanced-leading-saturation, direct-one-step-saturated-square-lift-bracket, direct-one-step-saturated-square-lift-ufd-transport, direct-balanced-leading-first-integral, direct-saturated-balance-ufd-parametrization, direct-balanced-twisted-cubic-cone, direct-balance-degree-quantization, direct-primitive-balance-factor-degree-lattice, direct-balanced-spectral-kummer-class, direct-odd-balance-sixth-power-defect, direct-universal-balance-scalar-integral, direct-universal-scalar-defect-escape, direct-universal-balance-sigma-transport, direct-beta5-odd-balance-core, direct-beta5-low-balance-saturation, direct-beta5-a6-closure, direct-beta5-a9-root-support, direct-beta5-a9-closure, direct-beta5-a12-jet-discriminator, direct-beta5-a12-off-defect-closure, direct-beta5-a12-shared-root-closure, direct-beta5-a15-scalar-jet, direct-beta5-a15-full-closure, direct-beta5-a18-scalar-bezout, direct-nonprimitive-beta5-e2-first-tail, direct-constant-tail-resonance, direct-constant-tail-next-order-quantization, direct-constant-tail-absorption, direct-scalar-equality-impossible, direct-beta5-s14-endpoint-orders, direct-beta7-s14-closure, direct-scalar-complete-descent, direct-varying-approximate-root-digit-compensation]
     missing: universal intermediate-bracket transport for saturated lifts; use non-scalar bracket rows against the a=18 six-square-row countercontrol; beta7 s>=15 higher-band closure; nonprimitive perfect-power retained columns; arbitrary-p,q digit-defect producer; remaining perfect-square endpoint-order sets; global boundary producer
     rule: prioritize universal family theorems; finite cases are discriminators only
     result_if_closed: eliminate residual counterexample mechanisms while preserving unrestricted quantifiers and feed terminal inversion suffix

@@ -169,11 +169,57 @@ producer blocker. At `p=3,q=5,beta=2`, with all normalized indices
 state has `R_1=R_2=0` and `R_3=sigma*t` with `sigma!=0`. The fixed-`D` digit
 Jacobian has rank four, but the two coefficients of a varying quadratic `D`
 create mixed null tangents; one preserves the scalar constant and changes
-`sigma`. Its first-order Keller bracket is nonconstant, so this is a
-diagnostic boundary rather than a counterexample. The missing producer step
-is specifically to use endpoint/source/original-plane descent to prevent
-these `D`-compensated tangents from integrating. Replay:
+`sigma`. After restoring the complete polynomial part, the first-order
+bracket is the constant `14077/14178`, and the exact invertible Jacobian
+recursively integrates it to an all-order formal `C[[z]]` Keller lift. This
+is a diagnostic boundary rather than a counterexample: the missing producer
+step is specifically to use endpoint/source/original-plane descent to prevent
+these `D`-compensated formal branches from globalizing. Replay:
 `check_varying_approximate_root_digit_compensation.py`.
+
+A fully weighted endpoint replay now gives a useful mode-specific
+discriminator. At the primitive cube endpoint for `p=3,q=5,beta=2`, with
+arbitrary polynomial hatted `Dhat=w^2+delta(x)` and both degree-one digit
+polynomials, the all-nonzero calibration
+`(a_-2,a_-1,a_1,a_2,a_4,a_5)=(2,3,5,7,11,13)` has no nonzero scalar slope at
+the expected `x^8` row: the pre-scalar rows and the below-boundary scalar rows
+force the `x^8 w^-5` coefficient to vanish. This includes hatted arcs whose
+unscaled coefficients have poles, so it is not the retracted ordinary tangent
+detector. It remains a finite mode-vector regression only; other Magnus zero
+strata, arbitrary `p,q`, and original-plane descent are open. Replay:
+`check_beta2_weighted_endpoint_carrier.py`.
+
+On the diversified saturated-balance route, the coprime nonconstant `S=1`
+square-lift class is now closed at its first intermediate bracket row. For
+`D=T^2 E^2`, the exact one-step square lift with correction `T*E` at the
+half-remainder timing `rho=2m` has row
+
+    7*gamma*T^3*E^2*((3delta-5m)*E*T'
+      +(delta-2m)*T*E').
+
+The coefficients cannot both vanish (`2A-5B0=7delta`), and coprimality of
+nonconstant `T,E` makes the logarithmic derivative impossible to integrate to
+a constant. Thus every such lift with `m<5delta-6m` is rejected before the
+scalar row. The pure-monomial family is recovered at `delta=4M,rho=2M,m=M`.
+This is a conditional one-step theorem: extra `H`/`R` jets, `S!=1`, other
+remainder timings and multiple corrections remain the actual transport gap.
+Replay:
+`check_one_step_saturated_square_lift_bracket.py`.
+
+The same half-remainder computation now extends to arbitrary saturated `S`.
+If `D*S^3=T^2*E^2`, `gcd(T,S)=1`, and `G=D*T^3` is primitive, the first row
+reduces primewise to
+
+    (3delta-5m)t +(delta-2m)e +(3m-2delta)s=0,
+    7m<5delta.
+
+The complete sign partition in `one-step-saturated-square-lift-ufd-transport.md`
+forces every such solution either to make `G` a proper power or to make it
+constant. Hence all frozen-`H/R` half-remainder one-step square lifts are
+rejected before scalar order, including nonconstant `S`. The remaining
+transport gap is extra `H/R` jets, simultaneous corrections, nonsquare first
+remainders and the opposite endpoint. Replay:
+`check_one_step_saturated_square_lift_ufd_transport.py`.
 
 ## Primitive 2:3 square core
 
@@ -249,9 +295,14 @@ Thus `a2!=0` forces `J^3|C`, `a2=0,a6!=0` forces `J|C`, and the `a10`-only
 stratum imposes no first-jet divisibility. In the `a2!=0` stratum, the
 completed-local coefficient recursion has unit derivative
 `P'(J)==a2 (mod J)`, so the zero pre-scalar tail forces fourth-root jets to be
-regular at every root of `J` through scalar order. This is local and
-pre-scalar only; it is not global fourth-power descent, and the other strata
-remain open. Replay: `check_nonprimitive_beta5_e2_first_tail.py`.
+regular at every root of `J` through scalar order. If the same local row remains
+pre-scalar at second deformation order, the remaining strata sharpen to
+`J^3|(C/J)^2` in the `a6`-first case and `J^3|C^2` in the `a10`-only case; the
+next a10 jet gives `J|L(8C_2-L^2)` after `C=J^2L`. These are conditional local
+UFD constraints, not global fourth-power descent: the hatted rows are delayed,
+canonical-tail cancellation is not yet excluded, and the zero/infinity jets
+remain distinct. Replays: `check_nonprimitive_beta5_e2_first_tail.py` and
+`check_nonprimitive_beta5_e2_second_tail.py`.
 
 In the primitive lambda=0 branch write
 

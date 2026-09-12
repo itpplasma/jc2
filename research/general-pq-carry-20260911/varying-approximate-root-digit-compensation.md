@@ -135,8 +135,16 @@ a constant. This remains only a local tangent calculation: it does not
 integrate to a Keller branch.
 
 The witness is not claimed to satisfy the source-root character, both
-proper-power endpoint conditions, or the full Keller bracket. The calculation
-therefore identifies, rather than removes, the missing coupling.
+proper-power endpoint conditions, or original-plane polynomial descent. A
+complete polynomial-part calculation gives the first-order bracket
+
+    (delta A) B_t-A_t(delta B)=14077/14178,
+
+which is constant, and the same invertible Jacobian recursively integrates the
+witness to an all-order formal `C[[z]]` family with bracket one. Thus the
+unweighted tail equations and their complete Keller bracket do not exclude
+the moving-root compensation. The calculation identifies, rather than
+removes, the missing global coupling.
 
 The first unsupported implication remains:
 

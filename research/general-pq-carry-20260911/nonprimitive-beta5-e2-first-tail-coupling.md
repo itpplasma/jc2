@@ -68,3 +68,62 @@ jet at every root of `J`.
 At scalar order the tail is allowed to carry an affine obstruction, so the
 induction stops there. This is completed-local regularity only; it is not a
 global fourth-power descent.
+
+## 4. Second local jet in the remaining strata
+
+The first-order `a6` and `a10` alternatives can be sharpened if the same local
+row remains before the forced scalar at the next deformation order. Write
+
+    A=J^4+epsilon C_1+epsilon^2 C_2+O(epsilon^3).
+
+For
+
+    P(A)=A^(3/2)+a10 A^(5/4)+a6 A^(3/4)+a2 A^(1/4),
+
+the first two coefficients are exactly
+
+    [epsilon]P(A)
+      =C_1(6J^5+5a10J^4+3a6J^2+a2)/(4J^3),
+
+    [epsilon^2]P(A)
+      =C_2(6J^5+5a10J^4+3a6J^2+a2)/(4J^3)
+       +C_1^2(12J+5a10-3a6/J^2-3a2/J^4)/(32J^3).       (8)
+
+In the `a6`-first stratum, (5) gives `C_1=J L`. The unique most singular
+term in the second coefficient is then
+
+    -3a6 L^2/(32J^3).
+
+The linear `C_2` term and the `a10` and top-mode quadratic terms have at most a
+simple pole. Since `a6!=0`, regularity therefore forces
+
+    **J^3 | L^2,        L=C_1/J,**                      (9)
+
+at every irreducible factor of `J`.
+
+In the `a10`-only stratum, the first coefficient imposes no divisibility, but
+the second coefficient has leading pole
+
+    5a10 C_1^2/(32J^3).
+
+Thus the next exact condition is
+
+    **J^3 | C_1^2.**                                    (10)
+
+For reference, after writing `C_1=J^2L` in (10), the unique third-order pole
+has coefficient
+
+    5a10 L(8C_2-L^2)/(128J),
+
+so a further pre-scalar row would impose
+
+    **J | L(8C_2-L^2).**                                 (11)
+
+These are local UFD/DVR conditions and retain the zero strata. They require
+that the indicated second or third deformation order still precede the scalar
+boundary and that no canonical negative-tail pole cancels the displayed
+local pole. They do not identify the zero and infinity jets or provide global
+fourth-power descent.
+
+The exact symbolic replay is
+`check_nonprimitive_beta5_e2_second_tail.py`.

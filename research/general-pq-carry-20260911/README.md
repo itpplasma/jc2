@@ -143,8 +143,9 @@ Read in this order:
     one-sided stability would imply degree loss.
 49. `nonprimitive-beta5-e2-first-tail-coupling.md` — couples all three retained
     fractional columns to zero negative tail, with an exhaustive zero-stratum
-    divisibility trichotomy; the `a2!=0` stratum has a completed-local
-    pre-scalar fourth-root regularity lemma, but no global descent.
+    divisibility trichotomy; its second/third local jets sharpen the `a6`-first
+    and `a10`-only strata, but delayed-row cancellation and global descent remain
+    open.
 50. `two-ended-support-total-criterion.md` — upgrades the coefficient support
     count to a single top-index degree-loss criterion, deleting every
     nonmonomial infinity branch whose zero-end normal defect is too deep.
@@ -176,8 +177,29 @@ Read in this order:
 57. `varying-approximate-root-digit-compensation.md` — an exact `p=3,q=5,
     beta=2` moving-`D` diagnostic with all normalized Magnus constants
     retained: the fixed-`D` digit Jacobian is full rank, yet mixed `D`/digit
-    tangents preserve `R_1=R_2=0` and one changes the scalar carrier; the
-    first-order Keller bracket remains the missing coupling.
+    tangents preserve `R_1=R_2=0` and one changes the scalar carrier; complete
+    polynomial-part transport gives an all-order formal bracket-one lift, so
+    source-root/endpoints/original-plane descent remain the missing coupling.
+58. `one-step-saturated-square-lift-bracket.md` — a uniform logarithmic
+    obstruction for the coprime nonconstant `S=1` square-lift family: its
+    first intermediate bracket row is nonzero for every `delta>0`, before
+    scalar order, including the pure-monomial hostile family as a special
+    case; the next item extends the same frozen-`H/R` argument to general
+    `S`.
+59. `one-step-saturated-square-lift-ufd-transport.md` — extends the preceding
+    obstruction to arbitrary `S` in the saturated UFD form when the first
+    remainder is a square at `rho=2m`: primewise sign analysis forces a
+    proper-power or constant `G`, so the first intermediate row is always
+    nonzero; extra `H`/`R` jets and other timings remain open.
+60. `beta2-shifted-pre-scalar-countercontrol.md` — an exact beta-two,
+    constant-digit `2:3` family with `R_1=...=R_(2d)=0` and a non-square
+    constant shift; its first tail is at `3d`, so it has no forced scalar and
+    remains a pre-scalar negative control only.
+61. `beta2-weighted-endpoint-carrier-discriminator.md` — a fully weighted
+    `p=3,q=5,beta=2` primitive cube-endpoint replay with arbitrary polynomial
+    hatted jets; for one all-nonzero retained mode vector, the pre-scalar rows
+    force the expected `x^8 w^-5` scalar slope to vanish. This is a finite
+    mode-specific discriminator, not a universal endpoint theorem.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts
