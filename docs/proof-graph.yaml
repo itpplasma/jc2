@@ -203,6 +203,12 @@ nodes:
     depends_on: [direct-full-d-adic-state]
     result: under signed-strip scaling uhat_j=z^(Delta*j)u_j in C[x], x=z^beta, deg_x uhat_j<=j, every normalized coefficient obeys prod_(r=0)^j(Delta*E+Delta*j-beta*r)u_j=0 and off-support Laurent modes are excluded exactly
     boundary: necessary support identity only; establishing hatted polynomiality and using it through digit-discriminant, singular/vertical, endpoint and two-ended plane-descent components remains open
+  - id: direct-formal-tail-periodic-constant-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/formal-tail-periodic-constant-countercontrol.md, research/general-pq-carry-20260911/check_formal_tail_periodic_constant_countercontrol.py]
+    depends_on: [direct-source-character-finite-support-annihilator]
+    result: the post-scalar differential recursion with source covariance admits an exact infinite formal family with free constants at T_n,T_(n+beta),... while all negative bracket rows vanish and the scalar bracket is nonzero
+    boundary: recursion/source-only control, not a Magnus sum or Keller branch; it falsifies finite-support/rationality from those equations alone, while actual complete-tail algebraicity and plane divisor control remain open
   - id: direct-beta2-weighted-endpoint-carrier-discriminator
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/beta2-weighted-endpoint-carrier-discriminator.md, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier.py, research/general-pq-carry-20260911/check_beta2_weighted_endpoint_carrier_certificate.py]

@@ -1237,6 +1237,16 @@ the required nonzero scalar slope. This is a family theorem, not merely the
 bounded replay `check_beta2_t_independent_digit_closure.py`; t-dependent
 digits, source/endpoints and original-plane descent remain open.
 
+The post-scalar differential recursion has a separate hard boundary. Together
+with source covariance it allows new constants precisely at
+`T_n,T_(n+beta),T_(n+2beta),...`; an exact depressed control `A=t^(beta*p)`
+realizes infinitely many such constants while every negative bracket row
+vanishes and the scalar bracket remains nonzero. Therefore recursion plus
+source character cannot imply finite tail support or rationality. Any such
+claim needs a finite Magnus-algebraicity/recurrence argument coupled to the
+full polynomial equations, or a direct plane divisor budget. Replay:
+`check_formal_tail_periodic_constant_countercontrol.py`.
+
 1. **arbitrary-p,q digit producer:** prove tail-to-digit-defect
    divisibility/degree loss using the endpoint/source/descent coupling, not the
    canonical pre-scalar equations alone, without specializing to the externally
