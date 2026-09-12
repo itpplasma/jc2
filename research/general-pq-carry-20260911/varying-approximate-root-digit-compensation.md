@@ -1,0 +1,128 @@
+# Varying approximate roots can compensate digit-tail jets
+
+12 September 2026. AUTHOR PROOF; exact SymPy diagnostic; independent review
+pending. This is a local coefficient-algebra calculation, not a Keller pair
+and not progress toward a terminal unrestricted JC2 proof. Original
+unrestricted JC2 remains OPEN.
+
+## 1. Purpose
+
+The unresolved arbitrary-`p,q` producer needs to separate a source-varying
+digit defect from variation of the approximate root `D`. The fixed-`D` digit
+Jacobian is generically invertible, but that fact does not answer the actual
+moving-root question. This note gives an exact small-state witness where the
+first zero canonical tail rows have mixed `D`/digit tangent directions.
+
+The computation uses the smallest mixed-digit test
+
+    p=3, q=5, beta=2,
+
+with the complete normalized index set
+
+    r in {-2,-1,1,2,4,5}.
+
+Every displayed Magnus coefficient is retained and nonzero.
+
+## 2. Exact finite compiler and canonical normalization
+
+Write
+
+    D=t^2+d_1*t+d_0,
+    C_1=u_1*t+u_0,
+    C_0=v_1*t+v_0,
+    A=D^3+C_1*D+C_0.
+
+For a normalized column `a_r A^(r/3)`, a digit monomial
+`C_0^j C_1^i` has raw block index
+
+    k=3*j+2*i-r,
+
+and coefficient
+
+    a_r*binomial(r/3,i+j)*binomial(i+j,i).
+
+The checker compiles every raw block through `k=5` and repeatedly divides
+from high to low by the monic quadratic `D`. The blocks `R_1,R_2,R_3` are
+the resulting degree-less-than-two canonical remainders. Blocks `k>=6`
+cannot reach any of these three rows: the numerator degree is at most
+`floor((k+5)/2)`, whereas reaching row `j` requires degree at least
+`2*(k-j)`.
+
+## 3. A noncomposition zero-tail witness
+
+Specialize
+
+    D=t^2,
+    C_1=1,
+    C_0=t-1,
+
+and take
+
+    a_1=17/9,  a_2=1,  a_4=1,  a_5=1,
+    a_(-1)=-19/81,  a_(-2)=46/81.
+
+All six normalized constants are nonzero and `a_5=1` is the top column.
+Exact canonical reduction gives
+
+    R_1=0,
+    R_2=0,
+    R_3=-(5/81)*t.
+
+Thus the two pre-scalar rows vanish while the scalar row has a nonzero
+linear carrier. The digit state is not the zero/composition state:
+`C_1=1` and `C_0=t-1`.
+
+## 4. Mixed tangent calculation
+
+Order the variables as
+
+    (u_1,u_0,v_1,v_0,d_1,d_0),
+
+and the four zero-tail equations as
+
+    ([t]R_1,[1]R_1,[t]R_2,[1]R_2).
+
+At the witness, the exact Jacobian is
+
+    [  0       4/9       0      10/9    -5/9      0   ]
+    [ -10/27   0         4/9     0       0       -5/9 ]
+    [ -5/27   -10/9      0       4/9    -2/9      0   ]
+    [ -4/27   -5/27    -10/27    0       0       -2/9 ].
+
+The digit block has rank four, so the fixed-`D` map is etale at this
+witness. The two `D` columns have rank two, however, and the full matrix
+still has rank four. In particular, both vectors below are exact null
+vectors:
+
+    h_1=(0,0,0,1/2,1,0),
+
+    h_2=(-4107/2363, 2775/4726, -1875/9452,
+         -555/2363, 0, 1).
+
+They preserve `R_1=R_2=0` to first order while moving `D`. Along `h_2`,
+the scalar row changes by
+
+    (delta([t]R_3), delta([1]R_3))=(14077/85068,0).
+
+So even the scalar carrier can vary while the scalar constant term remains
+fixed at first order. This is the precise local algebraic reason that a
+fixed-`D` digit determinant cannot be promoted to source-digit divisibility.
+
+## 5. Boundary of the diagnostic
+
+The witness is not claimed to satisfy the source-root character, both
+proper-power endpoint conditions, or the full Keller bracket. If the tangent
+parameter is interpreted as a source parameter, the `h_2` direction has a
+nonconstant first-order bracket polynomial; the scalar carrier alone does not
+repair that failure. The calculation therefore identifies, rather than
+removes, the missing coupling.
+
+The first unsupported implication remains:
+
+> use the endpoint, source and original-plane descent hypotheses to show that
+> the `D`-compensated tangent directions cannot integrate to an admissible
+> two-ended Keller branch.
+
+Replay:
+`check_varying_approximate_root_digit_compensation.py`.
+

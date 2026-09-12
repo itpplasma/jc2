@@ -163,6 +163,18 @@ the opposite proper-power endpoint. Thus canonical tail shape and ladder
 identities alone cannot force composition. Replay:
 `check_pre_scalar_tail_defect_countercontrol.py`.
 
+A moving-approximate-root diagnostic now sharpens the arbitrary-`p,q`
+producer blocker. At `p=3,q=5,beta=2`, with all normalized indices
+`{-2,-1,1,2,4,5}` and all six constants nonzero, an exact noncomposition
+state has `R_1=R_2=0` and `R_3=sigma*t` with `sigma!=0`. The fixed-`D` digit
+Jacobian has rank four, but the two coefficients of a varying quadratic `D`
+create mixed null tangents; one preserves the scalar constant and changes
+`sigma`. Its first-order Keller bracket is nonconstant, so this is a
+diagnostic boundary rather than a counterexample. The missing producer step
+is specifically to use endpoint/source/original-plane descent to prevent
+these `D`-compensated tangents from integrating. Replay:
+`check_varying_approximate_root_digit_compensation.py`.
+
 ## Primitive 2:3 square core
 
 For `p=2d,q=3d`:

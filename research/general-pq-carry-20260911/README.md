@@ -173,6 +173,11 @@ Read in this order:
     infinity degree pattern and degenerate Kummer relation, but rejected by
     its first intermediate bracket row; it isolates the remaining transport
     blocker.
+57. `varying-approximate-root-digit-compensation.md` — an exact `p=3,q=5,
+    beta=2` moving-`D` diagnostic with all normalized Magnus constants
+    retained: the fixed-`D` digit Jacobian is full rank, yet mixed `D`/digit
+    tangents preserve `R_1=R_2=0` and one changes the scalar carrier; the
+    first-order Keller bracket remains the missing coupling.
 
 The live priorities and terminal dependencies are owned by `../../PLAN.md`.
 There is no generic executable game layer; direct exact replay/checker scripts
