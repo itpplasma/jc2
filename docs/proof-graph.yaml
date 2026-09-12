@@ -238,6 +238,12 @@ nodes:
     depends_on: [direct-nonprimitive-mode-lattice]
     result: global Magnus coefficients lie in the intersection lattice governed by c_*=gcd(d,e_0,e_inf); c_*=1 leaves no extra positive mode
     boundary: c_*>1 retains 3c_*-3 possible modes and requires a global common-power producer
+  - id: direct-two-ended-nonprimitive-equivariant-saturation
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/two-ended-nonprimitive-equivariant-saturation.md, research/general-pq-carry-20260911/check_two_ended_nonprimitive_equivariant_saturation.py]
+    depends_on: [direct-two-ended-nonprimitive-intersection]
+    result: source-root symmetry fixes x=z^beta and w=z^Delta*t, while every retained endpoint mode exactly saturates marked descent at both ends; an explicit endpoint family realizes the local conditions for arbitrary retained constants
+    boundary: endpoint/source/marked conditions alone do not give global c-power composition or plane polynomial descent; delayed rows, nonlinear forcing, and endpoint-jet comparison remain open
   - id: direct-nonprimitive-first-retained-mode-valuation
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_nonprimitive_first_retained_mode_valuation.py]

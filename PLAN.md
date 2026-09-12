@@ -1039,6 +1039,14 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
 3. **nonprimitive perfect-power endpoints:** close the retained positive
    fractional columns when `c_*>1`; the primitive `lambda!=0` split is already
    removable by constant target translation;
+   An AUTHOR-PROOF saturation audit shows the source-root action fixes
+   `x=z^beta,w=z^Delta*t` and adds no condition to the common retained lattice.
+   Every retained endpoint mode exactly saturates marked descent at both ends,
+   and an explicit endpoint family realizes these local conditions for arbitrary
+   retained constants. The remaining implication is global c-power/composition
+   or strict plane degree descent, after delayed rows and endpoint-jet comparison.
+   Note/check: `two-ended-nonprimitive-equivariant-saturation.md` and
+   `check_two_ended_nonprimitive_equivariant_saturation.py`.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
    row-recursion route;
