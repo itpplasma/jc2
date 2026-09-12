@@ -43,6 +43,7 @@
     "at beta5 a=9 the first three square jets and first bracket force rad(U)|D, leaving only the three oriented shared-root multiplicity types",
     "at beta5 a=9 the shared-root third square jet and first bracket force every U-multiplicity to be one, contradicting a cubic U supported on squarefree quadratic D; a=9 is empty",
     "at beta5 a=12 square-only invariance is false via an all-orders local lift, but its bracket has the nonzero unit normal component -8b^2r^2",
+    "at beta5 a=12 the first two pre-scalar bracket rows exclude every T-root off D, proving rad(T)|D; shared D,T roots remain",
     "at beta5 a=15 fresh h5 is invisible modulo U in the square row and visible in the scalar carrier; leading two-ended support retains every monomial",
     "at beta5 a=18 square rows alone do not force defect divisibility, but the first non-scalar bracket row forces T|n1 and T^2|h1; the second square row gives T|D*h2, hence the nonzero affine scalar primitive is divisible by degree-six T and the branch is empty",
     "universally at every balance the scalar row is the derivative of a finite convolution at relative jet k=5delta-3rho and hence has a nonconstant affine primitive",
@@ -54,7 +55,7 @@
     "retracted R3 degree drop, post-scalar zero rows, immediate endpoint-linear detector, cover identification, coefficient-field-to-plane descent and uniform higher-row recursion are permanent negative controls"
   ],
   "first_gap": {
-    "statement": "With beta5 a=3,6,9,18 closed, constrain the a=15 fresh h5 carrier by factorization transport or later normal support, and prove tangent square corrections cannot cancel the a=12 bracket unit. The universal scalar convolution is available; do not resume unbounded row recursion.",
+    "statement": "With beta5 a=3,6,9,18 closed, close the a=12 shared D,T roots after the off-defect theorem; constrain the a=15 fresh h5 carrier by factorization transport or later normal support. The universal scalar convolution is available; do not resume unbounded row recursion.",
     "live_sources": [
       "PLAN.md",
       "docs/proof-graph.yaml",
@@ -79,6 +80,7 @@
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a9-root-support.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a9-closure.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a12-jet-discriminator.md",
+      "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a12-off-defect-closure.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a15-scalar-jet.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a18-scalar-bezout.md",
       "research/general-pq-carry-20260911/primitive-zero-lambda-beta5-a18-closure.md",
@@ -116,7 +118,7 @@
     "cheap_discriminator": "beta5-s14-higher-band",
     "terminal_leverage": [
       "constrain beta5 a=15 fresh h5 by factorization transport or later normal support; leading support is exhausted",
-      "control the a=12 bracket unit under tangent corrections",
+      "close the beta5 a=12 shared D,T roots after the off-defect theorem",
       "couple the forced UFD/twisted-cubic factor lattice to the global spectral Kummer class and both endpoint cones",
       "apply the universal endpoint trichotomy before any beta7 s>=15 coefficient expansion",
       "couple the 3e-3 retained nonprimitive G=J^e columns to the canonical negative tail; beta5 e=2 starts with indices 10,6,2",
@@ -141,8 +143,8 @@
     ]
   },
   "authoritative_sources": [
-    {"path": "PLAN.md", "last_commit": "e420fb9d25d9a42b15374b3067c515c8831b7231"},
-    {"path": "docs/proof-graph.yaml", "last_commit": "c8a1f844d47afb9e0db22a27c21660cc63b0e036"}
+    {"path": "PLAN.md", "last_commit": "c8a51730ca0bc489b0ad1e852f5a429e7021c625"},
+    {"path": "docs/proof-graph.yaml", "last_commit": "c8a51730ca0bc489b0ad1e852f5a429e7021c625"}
   ],
   "note": "Generated projection only. PLAN.md remains authoritative."
 }
