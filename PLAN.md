@@ -1260,6 +1260,18 @@ contain every actual signed-strip branch; Laurent/hatted coefficients,
 discriminant components and G1 attachment remain. Replay:
 `check_unscaled_source_polynomial_chart_closure.py`.
 
+Sol escalation supplied the exact family-level hostile control for the missing
+chart bridge. For every `beta>=3`, the source-invariant Laurent digit
+`U=z*t^(beta-1)` with `alpha=1,p=4` gives colliding multi-digit terms in the
+effective column `r=2*beta-5`; their canonical wrap reaches `R_4` and carries a
+nonzero `z^(beta-1)*t` contribution while remaining invisible to `R_1,R_2,R_3`.
+Its hatted digits are polynomial, zero-end vanishing and strictly below the
+`D^4` infinity degree. This is not a complete pre-scalar solution, but it
+falsifies extending the unscaled closure from hatted polynomiality/source
+invariance alone. The remaining G0 task is simultaneous cancellation in the
+Laurent/hatted discriminant and singular strata. Replay:
+`check_laurent_hatted_collision_countercontrol.py`.
+
 The post-scalar differential recursion has a separate hard boundary. Together
 with source covariance it allows new constants precisely at
 `T_n,T_(n+beta),T_(n+2beta),...`; an exact depressed control `A=t^(beta*p)`
@@ -1323,8 +1335,20 @@ insufficient. Replay:
    endpoint data alone: affine-regular `T` can retain a nontrivial Kummer
    projector, while endpoint-regular projectors can have hidden affine poles.
    Replays:
-   `check_two_ended_source_kummer_projector_countercontrol.py` and
-   `check_two_ended_endpoint_regularity_countercontrol.py`.
+`check_two_ended_source_kummer_projector_countercontrol.py` and
+`check_two_ended_endpoint_regularity_countercontrol.py`.
+
+The G1 escalation also corrected the derivation interface. For a putative
+algebraic attached `T` with `D_Q(T)=c`, minimal-polynomial differentiation
+reduces its residual extension to a finite cover of the `P`-line; any finite
+ramification produces a pole of `D_P` on the normalized pullback. This would
+prove plane-field membership if preservation of the full affine normalization
+were established. The actual finite Magnus object `S=sum a_r P^(r/p)` instead
+has `D_Q(S)=0`, not the `D_Q(T)=1` premise of the Keller-kernel consumer, and
+its auxiliary Kummer ramification lies over an affine source divisor rather
+than an original dicritical valuation. Thus the fixed-field attachment remains
+open. Replay:
+`check_auxiliary_ramification_fixed_field_obstruction.py`.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
    row-recursion route. A stronger source-compatible/Rees-success one-step

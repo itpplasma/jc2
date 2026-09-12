@@ -191,6 +191,12 @@ nodes:
     depends_on: [direct-beta2-source-linear-digit-closure, direct-full-d-adic-state]
     result: for arbitrary coprime alpha<beta and arbitrary p,q, lower D and all digits in the unscaled chart C[x,w] with x=z^beta,w=z^(beta-alpha)t have t-independent order-zero blocks and a linear first source jet with no Euclidean carry; the full boundary syzygy kills a nonzero first z^(beta-alpha)*t scalar carrier
     boundary: closes only the unscaled nonnegative source chart; actual signed-strip branches may have Laurent/hatted coefficients, and endpoint coupling, discriminant/singular strata and original-plane fixed-field attachment remain open
+  - id: direct-laurent-hatted-collision-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/laurent-hatted-collision-countercontrol.md, research/general-pq-carry-20260911/check_laurent_hatted_collision_countercontrol.py]
+    depends_on: [direct-unscaled-source-polynomial-chart-closure, direct-full-d-adic-state]
+    result: for every beta>=3, a source-invariant Laurent digit U=z*t^(beta-1) at alpha=1,p=4 creates colliding multi-digit terms in r=2*beta-5 whose canonical wrap reaches the forced R4 carrier while remaining invisible to R1,R2,R3; the hatted digits remain polynomial and strictly sub-D4 at infinity
+    boundary: a partial block hostile control, not a complete pre-scalar solution, Keller pair, endpoint pair or plane descent; it falsifies carry-free extension from hatted polynomiality/source invariance alone
   - id: direct-long-bracket-row-countercontrol
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/long-bracket-row-countercontrol.md, research/general-pq-carry-20260911/check_long_bracket_row_countercontrol.py]
@@ -301,6 +307,12 @@ nodes:
     premise: an actual polynomial Keller pair (P,Q) and a complete retained element T in Frac(C[x,y]) with J(P,T)=J(P,Q), together with affine regularity of T
     result: the generic-fiber derivation kernel gives T-Q=h(P) with h in C(P), and affine pole regularity forces h in C[P], so the retained element is polynomial
     boundary: canonical tails do not yet construct T=B+S_- in Frac(C[x,y]) or prove its affine regularity; this is a conditional consumer, not a JC2 counterexample or unrestricted descent theorem
+  - id: direct-auxiliary-ramification-fixed-field-obstruction
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/auxiliary-ramification-fixed-field-obstruction.md, research/general-pq-carry-20260911/check_auxiliary_ramification_fixed_field_obstruction.py]
+    depends_on: [direct-keller-kernel-complete-tail-obstruction, direct-full-kummer-stabilizer-descent]
+    result: an algebraic element with D_Q(T)=c reduces to a finite cover of the P-line, whose finite ramification gives a D_P pole on the normalized pullback; the actual finite Magnus object is D_Q-constant rather than a D_Q(T)=1 kernel consumer, and its auxiliary Kummer ramification is affine rather than dicritical
+    boundary: preservation of the full affine normalization and attachment of an auxiliary ramification valuation to the original plane map remain unproved; no plane-field membership or JC2 resolution follows
   - id: direct-keller-kernel-vertical-pole-criterion
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/keller-kernel-vertical-pole-criterion.md, research/general-pq-carry-20260911/check_keller_kernel_vertical_pole_criterion.py]
