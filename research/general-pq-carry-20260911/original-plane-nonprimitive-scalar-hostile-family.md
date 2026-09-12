@@ -102,6 +102,14 @@ terms have odd `X`-degree while every term of `K` has even `X`-degree because
 `d` is even, and the two added terms contribute exactly `X^M*w` with
 coefficient one. Hence `F'=1`, the required raw scalar row, survives exactly.
 
+The scalar calculation is not special to the `2:3` ratio. For any coprime
+`1<=a<b` and even `d`, take `p=a*d`, `q=b*d` with the same `T`, `P`, and `Q`.
+Then (3) remains valid with these `p,q`, the endpoint pair is
+`(G_epsilon^a,G_epsilon^b)` with the same `G_epsilon`, and the same exact
+coefficient extraction gives `F=w`. The source/descent and non-global-
+`d`-th-power checks also remain valid. Thus this is an arbitrary aligned
+`p,q` scalar hostile family, not merely a `2:3` example.
+
 ## 4. Not a global d-th power or Keller pair
 
 The Jacobian is

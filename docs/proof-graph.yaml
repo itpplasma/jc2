@@ -248,7 +248,7 @@ nodes:
     status: PROVED-HERE-scoped
     files: [research/general-pq-carry-20260911/original-plane-nonprimitive-scalar-hostile-family.md, research/general-pq-carry-20260911/check_original_plane_nonprimitive_scalar_hostile_family.py]
     depends_on: [direct-two-ended-nonprimitive-equivariant-saturation, direct-universal-balance-scalar-integral]
-    result: the original-plane family T=X^alpha(Y^beta+Y^(beta-2))+Y^Delta, P=T^(2d)+X, Q=T^(3d)+Y with even d has nonprimitive endpoint powers, exact chart-wise descent, N=X, nonconstant Jacobian, and scalar diagonal F=w
+    result: for every coprime a<b and even d, the original-plane family T=X^alpha(Y^beta+Y^(beta-2))+Y^Delta, P=T^(ad)+X, Q=T^(bd)+Y has nonprimitive endpoint powers, exact chart-wise descent, nonconstant Jacobian, and scalar diagonal F=w; in the 2:3 case its square defect is N=X
     boundary: not a Keller pair; the first nonscalar bracket/fixed-Magnus row remains uncontrolled, so endpoint/source/scalar tests do not close the branch
   - id: direct-nonprimitive-first-retained-mode-valuation
     status: AUTHOR-PROOF-review-pending

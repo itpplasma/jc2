@@ -1047,11 +1047,12 @@ on the fixed resolved Keller map, not another canonical-degree calculation.
    or strict plane degree descent, after delayed rows and endpoint-jet comparison.
    Note/check: `two-ended-nonprimitive-equivariant-saturation.md` and
    `check_two_ended_nonprimitive_equivariant_saturation.py`.
-   A stronger original-plane hostile family now realizes this boundary with
-   `T=X^alpha(Y^beta+Y^(beta-2))+Y^Delta`, `P=T^(2d)+X`, `Q=T^(3d)+Y`
-   for even d: its square defect is `N=X`, its Jacobian is nonconstant, but
-   the exact scalar diagonal is still `F=w`. The first nonscalar bracket row
-   precedes that scalar row, so endpoint/source/scalar data do not suffice.
+   A stronger original-plane hostile family now realizes this boundary for
+   every coprime `a<b` and even d with `p=a*d,q=b*d`: take
+   `T=X^alpha(Y^beta+Y^(beta-2))+Y^Delta`, `P=T^p+X`, `Q=T^q+Y`.
+   Its Jacobian is nonconstant but the exact scalar diagonal is still `F=w`;
+   in the 2:3 case its square defect is `N=X`. The first nonscalar bracket
+   row precedes that scalar row, so endpoint/source/scalar data do not suffice.
    Replay: `check_original_plane_nonprimitive_scalar_hostile_family.py`.
 4. **universal higher-band closure:** extend integral/plane descent or another
    genuinely family-level mechanism without reviving the falsified unbounded
