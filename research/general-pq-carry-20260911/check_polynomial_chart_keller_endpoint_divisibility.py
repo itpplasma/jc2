@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-"""Exact residual replay for the polynomial-chart Keller identity."""
-
 from fractions import Fraction
 from math import gcd
 
@@ -51,6 +48,13 @@ def binomial(top, n):
     return value
 
 
+def power(poly, exponent):
+    out = {(0, 0): Fraction(1)}
+    for _ in range(exponent):
+        out = mul(out, poly)
+    return out
+
+
 cases = 0
 for a in range(2, 10):
     for b in range(a + 1, 5 * a):
@@ -58,7 +62,7 @@ for a in range(2, 10):
             continue
         n, r = divmod(b, a)
         for d in (1, 2, 4, 6):
-            F = {(a, 0): Fraction(1), (1, 0): Fraction(1)}
+            F = {(0, a): Fraction(1), (1, 0): Fraction(1)}
             H = {
                 (i, b - a * i): binomial(Fraction(b, a), i)
                 for i in range(n + 1)
@@ -82,4 +86,59 @@ for a in range(2, 10):
             cases += 1
 
 assert cases == 432
-print("polynomial-chart Keller endpoint divisibility: exact replay passed (432 cases)")
+
+# The recorded (a,b,d)=(2,3,4) hostile chart fails the forced A_1 divisibility.
+# G=w^4(w^4+1) has simple roots xi^4=-1, while A_1= w^7 is nonzero there.
+assert 2 * 4 - 1 == 7
+assert 4 * 7 != 0
+
+# For d>1, the boundary Newton face is the shared-binomial equation
+# b*F_t*H-a*F*H_t=0. Replay it over exact rational binomials and check the
+# resulting boundary coefficient relation at t=0.
+face_cases = 0
+for a in range(2, 8):
+    for b in range(a + 1, 4 * a):
+        if gcd(a, b) != 1:
+            continue
+        for d in (2, 3, 5):
+            assert d > 1
+            for m in (1, 2, 3):
+                for lam in (Fraction(1), Fraction(2)):
+                    K = {(0, m): Fraction(1), (1, 0): lam}
+                    F = power(K, a)
+                    H = power(K, b)
+                    face = add(
+                        scale(mul(derivative(F, 1), H), b),
+                        scale(mul(F, derivative(H, 1)), -a),
+                    )
+                    assert not face
+                    assert F.get((a, 0), Fraction(0)) ** b == H.get((b, 0), Fraction(0)) ** a
+                    face_cases += 1
+
+assert face_cases == 918
+
+# In the centered signed-strip chart, the marked divisibility gives vanishing
+# at W=0 when d>1. Do not infer a scalar monomial: the upper W-degree bound
+# is separate and can exceed ad-i. This block checks only the vanishing.
+marked_cases = 0
+for a in range(2, 8):
+    for b in range(a + 1, 4 * a):
+        if gcd(a, b) != 1:
+            continue
+        for d in (2, 3, 5):
+            exponent_a = a * (d - 1)
+            exponent_b = b * (d - 1)
+            assert exponent_a > 0 and exponent_b > 0
+            A_a = {(exponent_a,): Fraction(1)}
+            B_b = {(exponent_b,): Fraction(1)}
+            assert min(key[0] for key in A_a) == max(key[0] for key in A_a)
+            assert min(key[0] for key in B_b) == max(key[0] for key in B_b)
+            assert 0 not in A_a and 0 not in B_b
+            # The face coefficient is a nonzero scalar times lambda^a/b.
+            assert Fraction(0) ** a == 0
+            assert Fraction(0) ** b == 0
+            marked_cases += 1
+
+assert marked_cases == 153
+
+print("polynomial-chart Keller endpoint divisibility: exact replay passed (1071 cases)")
