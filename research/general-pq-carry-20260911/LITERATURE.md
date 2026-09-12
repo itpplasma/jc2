@@ -1,10 +1,10 @@
 # Literature map for the general p,q carry programme
 
-11 September 2026. This is a scoped prior-art list for the current
+12 September 2026. This is a scoped prior-art list for the current
 `general-pq-carry-20260911` and `next-69-remainder-20260911` work. It is not a
 claim of exhaustive literature coverage and it is not, by itself, a novelty
 certificate. The literature was rechecked against primary or authoritatively
-indexed sources on 11 September 2026.
+indexed sources on 12 September 2026.
 
 ## 1. Foundational approximate-root / Newton-Puiseux background
 
@@ -79,8 +79,11 @@ control against any attempted theorem of universal scalar-tail emptiness.
     Conjecture from 100 to 108*, arXiv:2204.14178 (2022).
     https://arxiv.org/abs/2204.14178
 
-This is the modern source for the degree-pair frontier below 125 and the
-surviving `(72,108)` sector prior to the 2026 exact exclusions.
+The abstract states that all degree pairs with
+`max(deg(P),deg(Q))<125` are discarded except `(72,108)` and `(108,72)`.
+Thus the two repository tuples `(4,5,8,12)` and `(5,7,6,9)`, whose total-degree
+pair is `(72,108)`, lie inside that single residual degree frontier rather than
+constituting a new global degree frontier.
 
 13. V. Ramírez and C. Valqui,
     *The Groebner basis and solution set of a polynomial system related to the
@@ -88,57 +91,140 @@ surviving `(72,108)` sector prior to the 2026 exact exclusions.
     DOI: https://doi.org/10.18800/promathematica.202401.003
     Preprint: https://arxiv.org/abs/2506.05697
 
-This is the closest located recent published comparison for exact algebraic
-analysis of special canonical polynomial systems. It does not, in the scoped
-search, state the block-generating-function, differential-chain, mixed-ladder
-or Euclidean-Hankel identities used in the current packet.
+This is a close recent published comparison for exact algebraic analysis of
+special canonical polynomial systems. It does not, in the scoped search, state
+the block-generating-function, differential-chain, mixed-ladder or
+Euclidean-Hankel package used here.
 
-## 3. 2026 exact-computational plane frontier
+## 3. 2026 exact-computational plane degree frontier
 
 14. B. Helali,
     *Exact Computer-Assisted Exclusion of the (72,108) Frontier in the
-    Two-Dimensional Jacobian Problem*, 21 July 2026.
+    Two-Dimensional Jacobian Problem*, released 21 July 2026.
     DOI: https://doi.org/10.5281/zenodo.21479814
 
-This is the public priority record for the exact `(72,108)` exclusion according
-to the independently maintained 2026 audit cited below.
+The public independent audit maintained at
+`wstrinz/plane-jacobian-72-108` identifies this record as the first published
+exact exclusion of `(72,108)`, with source/certificates at
+`bilLkarkariy/jc2-72-108-exact-certificates` commit `c530fe4`. This repository
+accepts that priority statement as external provenance; it has not independently
+reconstructed Helali's entire proof from source.
 
 15. W. Strinz et al.,
-    `wstrinz/plane-jacobian-72-108`, 2026,
-    an independent structural/computational treatment of the same sector,
-    with exact checkers and provenance inventory.
+    `wstrinz/plane-jacobian-72-108`, 2026.
     https://github.com/wstrinz/plane-jacobian-72-108
 
-These works are essential contemporary controls for exact certificate culture,
-fixed-sector elimination and provenance discipline. They are not taken as
-sources for the general p,q block identities in this repository.
+This is an independent structural/computational treatment of the same sector.
+Its README and proof notes explicitly give priority to Helali and state that the
+result is conditional on the imported Guccione--Guccione--Horruitiner--Valqui
+reduction/exhaustiveness. Its contribution is a structurally different proof
+with exact checkers, proof inventory and provenance controls, not priority for
+the `(72,108)` exclusion.
 
-## 4. What the targeted search did NOT establish
+16. `Kakarottoooo/jacobian-2d-research`, public preprint/repository, August 2026.
+    https://github.com/Kakarottoooo/jacobian-2d-research
 
-The targeted search did not locate an exact published statement of any of the
-following repository results in the plane-Jacobian approximate-root setting:
+The public README states exact exclusions of the two residual Newton-support
+configurations and records the theorem-core snapshot/tag. It explicitly scopes
+the resulting degree-125 statement as conditional on the external reduction
+chain and does not claim JC2.
+
+17. SuperMind,
+    *The degree of a possible counterexample is at least 125*, 3 August 2026.
+    https://supermindai.github.io/Jacobian-Conjecture/papers/04-degree-125.html
+
+This public research essay states an exact closure of the two residual
+Newton-support configurations by layer equations, a Bezout identity and a
+characteristic-zero determinant, again yielding the degree-125 lower frontier
+conditional on the inherited reduction. It is useful as an additional
+independent comparison, not as a peer-reviewed replacement for the primary
+reduction.
+
+18. F. Santibañez-Leal,
+    *A planar program for the two-variable Jacobian conjecture: a theorem
+    ladder, staircase transport, and machine certificates at the (72,108)
+    frontier*, Zenodo, evolving July--August 2026 record, including v0.30
+    (31 July 2026), record 21730785.
+    https://zenodo.org/records/21730785
+
+This is another contemporary exact-arithmetic campaign on `(72,108)`. Earlier
+versions explicitly described incomplete coverage; later versions advanced
+larger chart restrictions. It is recorded as nearby work, not used here as the
+priority source for the complete exclusion.
+
+### Consequence for this repository
+
+As of this audit, **fixed-tuple beta5/beta7 closure inside total degree
+`(72,108)` is regression/example work, not theorem-level novelty in the global
+JC2 degree frontier.** In particular, closing additional `s`, `a`, resonance or
+jet strata for `(4,5,8,12)` or `(5,7,6,9)` can still be mathematically useful as
+an independent mechanism or as a test bed, but cannot be advertised as the
+first exclusion of the degree pair.
+
+The live novelty target must therefore be family-level structure that applies
+beyond the already excluded `(72,108)` degree sector: arbitrary-`p,q` tail and
+digit producers, universal endpoint/order theorems, two-ended transport,
+nonprimitive endpoint control, universal higher-band descent, or another
+mechanism that changes the unrestricted proof graph.
+
+## 4. Post-125 comparison frontier
+
+19. W. Strinz,
+    *Carrier degeneration at the degree-(75,125) frontier of the plane
+    Jacobian problem*, draft dated 22 August 2026,
+    `wstrinz/plane-jacobian-75-125`.
+    https://github.com/wstrinz/plane-jacobian-75-125/blob/main/paper/MANUSCRIPT.md
+
+The manuscript reports exact root-jet obstructions in a normalized `(75,125)`
+Family-F2 model and a fixed-degree reduction to the initial corner `(5,20)`.
+Crucially, its deeper-contact strata remain nonempty and positive-dimensional;
+it does **not** claim closure of `(75,125)` or JC2. It is therefore the most
+direct public stress test located for whether our universal endpoint/balance
+machinery reaches beyond the already-dead `(72,108)` case.
+
+## 5. Repository mechanisms for which no exact match was located
+
+The 12 September 2026 scoped search did not locate an exact published/public
+statement of the following combined mechanisms in the plane-Jacobian
+approximate-root setting:
 
 * the single block generating function
   `G(z;L,E)=sum_r a_r (z^-p + L z^-1 + E)^(r/p)` as the organizing object for
   all normalized tail blocks;
-* the all-block differential chain `d_L F_k = d_E F_(k+1)` packaged in that
-  form;
-* the mixed block ladder operator proved in `ladder-operator.md`;
-* the p,q-independent syzygy `F_p=-(L/p)F_1` stated and used as part of the
-  same block calculus;
-* the Euclidean quotient/Hankel defect recursion used jointly with the block
+* the all-block differential chain `d_L F_k = d_E F_(k+1)` in that packaging;
+* the mixed block ladder operator in `ladder-operator.md`;
+* the p,q-independent syzygy `F_p=-(L/p)F_1` used as part of the same block
+  calculus;
+* the Euclidean quotient/Hankel defect recursion used jointly with that block
   calculus;
 * the safe actual-Laurent first-tail lower-bound theorem in
   `order-lower-bound.md`;
-* the p=6,q=9 result that the third Euclidean remainder is the only new state
-  at the current boundary together with the tail-forced sub-beta degree drop.
+* the universal primitive endpoint-order trichotomy in the present
+  `(delta,a,rho)` form;
+* the forced balance first integral and saturation
+  `nq=6G r_eff`, `q^3=36G r_eff^2`;
+* the UFD balance parametrization
+  `G=DT^3, r=DS^3, q=gamma DTS^2, n=(gamma^2/6)DT^2S`;
+* the finite primitive balance factor-degree lattice;
+* the universal scalar-row affine convolution and two-sided defect escape;
+* the componentwise spectral Kummer condition `U^2=x^rho V` used together
+  with the moving spectral normalization and two-ended endpoint data;
+* the two-ended nonprimitive positive-mode intersection based on
+  `c_*=gcd(d,e_0,e_inf)`.
 
-This is only a negative result of a targeted literature search. It must be
-phrased as "no exact match located in the sources searched", not as proof of
-historical novelty. A publication should still perform a lemma-by-lemma audit
-of Moh's 1980–83 papers and related approximate-root literature.
+These are **negative search results, not historical novelty proofs**. The
+permitted wording is: "no exact match was located in the scoped literature and
+public-repository search performed on 12 September 2026." A publication still
+requires a lemma-by-lemma audit against Moh/Biggers--Moh--Fried,
+Guccione--Guccione--Valqui/Horruitiner, the modern standard-pair/complete-chain
+literature, and the 2026 `(72,108)` / `(75,125)` work.
 
-## 5. Source and copyright policy
+The earlier bullet claiming a tail-forced sub-beta degree drop in the
+`p=6,q=9` R3 analysis has been removed from the novelty list: that inference was
+retracted after the forced scalar row was restored. Only the corrected
+R3-state/triangular-carry statements in `PROVENANCE.md` remain live.
+
+## 6. Source and copyright policy
 
 Only bibliographic facts, theorem-level scope summaries and public identifiers
 are recorded here. No external proof text, code, tables or certificate files
