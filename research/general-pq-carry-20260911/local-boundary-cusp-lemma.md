@@ -257,6 +257,24 @@ a Keller pair because the displayed later defect remains. The missing step
 is compatibility of the complete infinite tail with both original descent and
 the exact constant Jacobian, not another finite row or local cusp jet.
 
+The completion itself is also hostile. With `z=r*w` and `u=w*(c+z)`, the
+`z`-adic identity
+
+    w=(u/c)*sum_(n>=0)(-z/c)^n
+
+supports the formal pair
+
+    F_infty=f+alpha*w,
+    G_infty=g+alpha*(q/p)*r*w,
+
+with `J_(r,w)=-kappa*w` and `L=alpha/p != 0` for every repeated or squarefree
+`d`. It is not in `A` because `w` is not in `A`; the `S_N` above are its
+finite polynomial approximants. Therefore compatibility at every finite depth
+or in the completion does not imply global `Phi_h` divisibility: divisibility
+by `t+c` is not closed under this coefficientwise limit. A successful descent
+argument must use finite support and the rectangle bounds globally, especially
+at `t=-c`.
+
 ## Verification prediction and scope
 
 Before running check.py, the predicted outcomes are: all four symbolic coefficient formulas agree with direct differentiation; (10) has exactly the stated full determinant for symbolic coefficients in d; the one-cusp examples have all three first-row zero strata after target changes, the predicted local degrees, and nonzero sheared higher rows. The script will print PASS or FAIL and return a failing exit status for any failed equality. The universal claims above rest on the algebraic and analytic proofs, not on the finite examples.

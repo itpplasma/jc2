@@ -485,7 +485,10 @@ An original-polynomial finite-row family now retains `L!=0` while agreeing
 with the target determinant through any prescribed row depth `N+1`; its first
 later defect is explicit. Finite retained rows plus source descent therefore
 do not kill the multiplier. The remaining bridge is complete infinite-tail
-compatibility, or a genuine degree reduction.
+compatibility, or a genuine degree reduction. Formal completion does not
+close it: the all-row pair with a naked `w` has `L!=0` but fails the global
+descent ideal at `t=-c`. Finite support and the rectangle bounds must enter
+there.
 
 At d=4, GGV's B=16 corner, the squarefree leading data admit exactly
 thirteen strata: with Kummer degree two, 4*(lambda_0,lambda_+,lambda_-) in
