@@ -127,6 +127,25 @@ full source/endpoint ideal, not another fixed p,q rank sample. This route is
 independent of proving transverse regularity; the finite-packet theorem does
 not claim to close it.
 
+## Audited controls ported from `max`
+
+These controls remain on `main` because they repair false bridges or isolate
+reusable hypotheses; none advances the terminal target by itself. The
+canonical-carry family and the `p=6,q=9` image replace naive D-adic
+convolution by the exact carry circuit. The marked-factor family blocks
+coefficientwise divisibility shortcuts. The boundary-`rho` family withdraws
+unmarked scalar gluing and the overstated row bound. The complete positive
+Magnus chain-rule control leaves scalar production only to projection/carry or
+another sector. The moving Kummer family blocks spectral-field square descent
+to an ambient polynomial square. The first-order balanced note records the
+exact tangent/cokernel test. Replays are attached to each graph node.
+
+The fixed `(8,12)` carry-mode ideal control remains a scoped secondary
+countercontrol; it does not eliminate the nonprimitive branch. The E-ideal
+moving-remainder result, fixed-degree one-step transport, endpoint-only
+two-ended controls, and the uncorrected valuation/count claims remain off the
+active frontier or in history.
+
 ## Assignments that can run without inventing missing premises
 
 | Work package | Exact deliverable | Promotion boundary |

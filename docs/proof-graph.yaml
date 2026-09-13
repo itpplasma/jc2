@@ -131,3 +131,50 @@ nodes:
     file: research/general-pq-carry-20260911/check_finite_magnus_transverse_packet.py
     result: exact canonical-window, root-extraction, source-index, integral-resultant, derivative and hostile-control replay
     boundary: finite tests are neither independent proof review nor theorem-prover certification
+  - id: direct-canonical-carry-square-defect-countercontrol
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/canonical-carry-square-defect-countercontrol.md, research/general-pq-carry-20260911/check_canonical_carry_square_defect_countercontrol.py]
+    depends_on: [direct-full-d-adic-state]
+    result: an exact p=6,q=9 endpoint with A_0=G^2 has nonzero naive canonical square-convolution defects because U^2 carries through D; the faithful image is a finite Q_D,R_D carry circuit
+    boundary: exact false-bridge refutation only; arbitrary-p,q production, two-ended coupling and original-plane descent remain open
+  - id: direct-p6-carry-corrected-endpoint-image
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/p6-carry-corrected-endpoint-image.md, research/general-pq-carry-20260911/check_p6_carry_corrected_endpoint_image.py]
+    depends_on: [direct-canonical-carry-square-defect-countercontrol]
+    result: for p=6,q=9,d=3, the canonical square and cubic target digits are explicit finite Q_D,R_D carry circuits in the two gcd-root digits U,V
+    boundary: fixed-d endpoint identity only; arbitrary-p,q producer and two-ended descent remain open
+  - id: direct-endpoint-marked-factor-carry-countercontrol
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/endpoint-marked-factor-carry-countercontrol.md, research/general-pq-carry-20260911/check_endpoint_marked_factor_carry_countercontrol.py]
+    depends_on: [direct-full-d-adic-state]
+    result: marked endpoint powers need not divide canonical gcd-root digits coefficientwise, and even genuine marked divisibility need not kill a digit
+    boundary: one-end hostile control only; source-root coupling, the full arbitrary-p,q image and original-plane descent remain open
+  - id: direct-carry-corrected-mode-ideal-countercontrol
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/carry-corrected-mode-ideal-countercontrol.md, research/general-pq-carry-20260911/check_carry_corrected_mode_ideal_countercontrol.py]
+    depends_on: [direct-full-d-adic-state]
+    result: at p=8,q=12,d=4 with G=J^2 and nonzero carry digits, the isolated lone scalar correction is zero in C[w]/(J^3)
+    boundary: isolated mode and suppressed-intermediate-row control; it does not eliminate the nonprimitive branch or provide a universal producer
+  - id: direct-chart-boundary-rho-countercontrol
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/chart-boundary-rho-countercontrol.md, research/general-pq-carry-20260911/check_chart_boundary_rho_countercontrol.py]
+    depends_on: [direct-actual-signed-strip-interface]
+    result: an exact descended composition family retains centered lambda_0=0 and arbitrary nonzero boundary rho; the former unmarked scalar gluing and overstated upper row bound are false
+    boundary: composition-degenerate control with J(P,Q)=0, not a Keller pair; full nonzero Keller transport and later normal collapse remain open
+  - id: direct-formal-magnus-chain-rule-projection
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_formal_magnus_chain_rule.py]
+    depends_on: [direct-full-d-adic-state]
+    result: the complete formal positive Magnus expression has identically zero weighted bracket term-by-term for arbitrary Laurent hatted corrections; scalar production must enter through negative projection, carry, another inverse sector or the opposite endpoint
+    boundary: pre-polynomial-part identity only; it does not control canonical projection, source/descent, other sectors or a Keller pair
+  - id: direct-moving-spectral-kummer-nonsquare-countercontrol
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/moving-kummer-nonsquare-countercontrol.md, research/general-pq-carry-20260911/check_moving_kummer_nonsquare_countercontrol.py]
+    depends_on: [direct-finite-magnus-window-packet]
+    result: an exact nonzero-resultant moving family has U^2-H*Qbar=x^rho V with V square in every spectral function field but squarefree in C[x,w], while retaining plane polynomiality and separate endpoint powers
+    boundary: exact non-Keller countercontrol; Kummer parity alone does not supply ambient square descent, and full intermediate bracket/scalar transport remains open
+  - id: direct-first-order-balanced-deformation-cokernel
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/first-order-balanced-deformation-cokernel.md, research/general-pq-carry-20260911/check_first_order_balanced_deformation_cokernel.py]
+    result: every displayed order-x^h square-row correction has the exact leading-pair syzygy, while tangent removal is equivalent to T^2|a, S^2|b and D|(S*(a/T^2)-T*(b/S^2)); a square-compatible non-tangent correction survives this first test
+    boundary: first-order consumer only; full bracket restriction, higher rows, simultaneous corrections and global polynomial descent remain open
