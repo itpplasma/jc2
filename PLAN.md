@@ -739,6 +739,13 @@ original polynomial. The rational control P0=r^4+r,
 Q0=r^6-1/(2(4r^3+1)y^2), r=xy^3-y (Jacobian one, escaping end, nonpolynomial
 Q0) shows the local geometry alone does not force the demanded
 specialization.
+Three global comparisons were then tested (`g1-global-comparisons-tested.md`,
+AUTHOR PROOF, audit pending): the norm and trace of the detector, a
+whole-line residue pairing with the full-moment coefficients, and the
+integral C[P]-lattice with the complete equality [U_box]_+=Q; none closes
+(GAP), and regular character weights provably cannot detect the highest
+detector mode, so any producer must control the moving residues and the
+poles of a meromorphic character weight from the complete polynomial Q.
 
 Put `D_P=kappa^(-1)(Q_y*partial_x-Q_x*partial_y)` and
 `K=floor(q/p)+2`. The exact detector is
