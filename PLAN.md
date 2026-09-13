@@ -676,6 +676,22 @@ banked setup results; V's membership in the fixed field is not proved.
 
 ## Primary global gap P1: residual-specific transverse regularity
 
+The dicritical fixed-field bridge (NV-1 step 2) is now pinned:
+`escaping-divisor-kummer-specialization-obstruction.md` (AUTHOR PROOF,
+audit pending) proves that the transverse detector is a constant on every
+geometric generic fibre and unramified along the escaping divisor E, so its
+Kummer pole creates no extra place at infinity; that ordinary local
+specialization from E to the affine Kummer divisor F is impossible (the
+E-principal parts are t-torsion, the F-principal parts t-torsion-free, and
+invariant marked data cannot produce a forbidden character); and that the
+qualitative nonvanishing of the forbidden projector is automatic from p not
+dividing q. Any G1 producer must therefore be a global, quantitative
+comparison that uses the equality of the complete actual Q with an
+original polynomial. The rational control P0=r^4+r,
+Q0=r^6-1/(2(4r^3+1)y^2), r=xy^3-y (Jacobian one, escaping end, nonpolynomial
+Q0) shows the local geometry alone does not force the demanded
+specialization.
+
 Put `D_P=kappa^(-1)(Q_y*partial_x-Q_x*partial_y)` and
 `K=floor(q/p)+2`. The exact detector is
 
