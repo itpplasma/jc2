@@ -499,7 +499,19 @@ d=2 half-integer exclusion does not apply and no other reviewed condition
 removes a stratum. The B=16 job is therefore explicit: for each of these
 thirteen squarefree strata and for the triple-root model, use original
 descent to kill L or produce a genuine reduction at the cusp. GGV's
-Corollary 7.13 opposite edge is available there as a checked input.
+Corollary 7.13 opposite edge is NOT yet a checked input for this chart:
+`gcd16-corner-normalization-and-controls.md` (AUTHOR PROOF, audit in
+progress) records that the calibration note quotes it without its
+quantifiers and that GGV minimize the degree gcd, not the degree sum; a
+web-enabled lane is pinning the exact bridge. If both GGV faces hold in
+literal coordinates, [x^p]P=y^(3p) and only the triple-root stratum
+survives at d=4, so the bridge decides the fate of the thirteen squarefree
+strata. The same note gives conditional opposite restrictions
+(res(xy^4)=lambda0, v(R)=-v(y), sum_B b_B d_B k_B<=2) and a (32,48)
+near-Keller control that satisfies both faces, descent in both charts, the
+field identities and the row-one cusp congruence yet fails the determinant
+at w^2: the bridge must use the full determinant with the actual global
+coefficients.
 
 Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
 triple-root chart scope; independent Sol audit PASS after a scope repair.** The
