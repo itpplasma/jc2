@@ -1,6 +1,6 @@
 terminal: original-unrestricted-JC2-four-polynomial-identities
 terminal_status: OPEN
-review: per-node; new root-trace, full-coefficient, universal contact, active-gcd, source-root, left-face, cubic right-factor and unrestricted front-end claims independently audited; external characteristic consumer quoted and checked; earlier author proofs retain pending review
+review: per-node; root-trace, full-coefficient, universal contact, active-gcd, source-root, full-window left-face, cubic right-factor, horizontal cubic and unrestricted front-end claims independently audited; external characteristic and rank-zero inputs quoted and checked; earlier author proofs retain pending review
 owner: PLAN.md
 scope: compact-active-dependency-graph
 historical_catalog:
@@ -152,6 +152,24 @@ nodes:
     premise: leading term of P is x^(A*k)y^(B*k) and every generic P=s root has pole slope at most H/E with B*H-A*E<E; rectangle only for the x-degree bound
     result: the actual polynomial part (P^(1/k))_+ belongs to C[x,y]; for every actual Delta=1 source pair the primitive root D is polynomial and D(0,y) is constant without any degree-gcd restriction
     boundary: equality at the slope threshold admits an x pole; polynomiality on the original plane is not regularity on escaping divisors
+  - id: direct-full-window-left-face-power
+    status: PROVED-HERE-scoped
+    review: independent-Astra-max-PASS including the narrow literal-chart window, all retained tail rows, negative active modes and original polynomial descent
+    files: [research/general-pq-carry-20260911/full-window-left-face-power.md, research/general-pq-carry-20260911/check_full_window_left_face_power.py]
+    sections: [1, 1.1, 2, 3, 4, 5, 7]
+    depends_on: [direct-actual-signed-strip-interface]
+    premise: actual source polynomials with the stated leading-y corner and complete pre-scalar window; F=P_w is the nonmonomial maximal face containing that corner, w=(-e,h), 0<h<e and K=beta*h-alpha*e>0
+    result: the exact weighted Jacobian gives a uniform t-order bound beyond K*(p+q-1) for every retained tail row; all active initial powers are rational and F=H_w^(p/g) with H_w explicitly in C[x,y]
+    boundary: the narrow pre-scalar window is proved at literal chart hypotheses, while the broad finite-packet module retains its pending review; no later-face, full-P power, Keller mate or degree reduction follows
+  - id: direct-delta-two-complete-face-types
+    status: PROVED-HERE-scoped
+    review: independent-Astra-max-PASS including the full Type I family, pole cancellations, Type II l=0 and all repeated multiplicities
+    file: research/general-pq-carry-20260911/full-window-left-face-power.md
+    sections: [6, 7]
+    depends_on: [direct-universal-left-face-slope-obstruction, direct-full-window-left-face-power]
+    premise: the actual source-corner face and Delta=beta-alpha=2, hence K=1
+    result: exactly two rational face-ODE types have one or two nonzero u levels; both force delta=e-h odd and delta|g, and Type II forces delta*v/gcd(v,j)|g with v=p/delta and j=(r-l)/delta
+    boundary: levels are u=x^h*y^e values, not individual Z roots; this is a necessary actual-source restriction, not an exclusion of all Delta=2 pairs
   - id: direct-active-gap-two-finite-source-model
     status: PROVED-HERE-scoped
     review: independent-PASS including full-jet residue-field equality with noncoprime effective degrees and all generic norm conjugates
@@ -185,6 +203,16 @@ nodes:
     depends_on: [direct-gap-two-polynomial-root-and-cubic-slope]
     result: for every R=x*C(y)+B(y) with nonconstant C, no polynomial S has J(R,S) in C^times; highest-x cancellation modulo C[R] reduces the equation to C*T'=kappa, impossible in C[y]
     boundary: refutes the polynomial-slice proposal for the actual cubic R, not the original Keller pair; no boundary contradiction or unrestricted inversion follows
+  - id: direct-horizontal-cubic-double-root-exclusion
+    status: PROVED-HERE-with-QUOTED-CHECKED-arithmetic
+    review: independent-Astra-max-PASS including all Kummer degrees, zero multiplicities, rationality of the scale, literal cubic attachment and unconditional rank certification
+    files: [research/general-pq-carry-20260911/horizontal-cubic-double-root-exclusion.md, research/general-pq-carry-20260911/check_horizontal_cubic_controls.py]
+    sections: [1, 2, 3, 4, 5]
+    depends_on: [direct-gap-two-polynomial-root-and-cubic-slope]
+    premise: original polynomial Keller pair, p=deg_x P>=1, and monic depressed leading coefficient A(y)=[x^p]P of degree 3p; the graph dependency supplies only the source-model application
+    result: the horizontal first scalar gives a polynomial R_h=tau*C-y/2 with nonnegative rational residues of (R_h'-1)/R_h for C=(A^(1/p))_+; the full rational group of Y^2=X^3+1 excludes double-plus-simple C, and literal coefficient extraction identifies C with the actual constructed cubic
+    external_premise: LMFDB 36.a4 has full rational group Z/6 generated by (2,3); controller and reviewer reproduced PARI ellrank bounds [0,0] and the complete torsion group without BSD
+    boundary: no global minimality or right-factor premise is needed for this exclusion; squarefree and triple-root scalar controls survive, no polynomial slice or smaller Keller pair is constructed, and g*Delta>2 remains separate
   - id: direct-finite-magnus-window-packet
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
@@ -216,22 +244,22 @@ nodes:
     status: OPEN
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
     sections: [6, 7]
-    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-universal-left-face-slope-obstruction, direct-cubic-right-factor-degree-reduction]
-    missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, universal active-gcd contact, actual left-face restriction and cubic source model with C(R,P,Q)=C(x,y) where g*Delta=2; neither this field identity nor source projection decrease puts R in the target field
-    minimal_missing_lemma: for the surviving cubic source model, use original polynomial descent and attached source valuations to produce a contradiction or a different actual Keller degree reduction; the polynomial-slice alternative from main 3f6ef9d is impossible
+    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-cubic-right-factor-degree-reduction, direct-horizontal-cubic-double-root-exclusion]
+    missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, actual contact and full-window face power; for g*Delta=2 use the squarefree or triple-root cubic with C(R,P,Q)=C(x,y), which does not put R in the target field
+    minimal_missing_lemma: use further original polynomial coefficients and descent to exclude the surviving squarefree and triple-root cubic models or construct a different actual Keller reduction; the first-scalar equation alone has controls in both strata, and the polynomial-slice alternative is impossible
     boundary: boundary-valuation existence, same-field projection drop, relative-different/conductor data and the auxiliary Kummer divisor are not a contradiction; the cubic model addresses only g*Delta=2 and does not replace the arbitrary-parameter producer
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
     execution: primary-global-proof-task
   - id: direct-coupled-source-digit-producer
     status: OPEN
     files: [research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md, research/general-pq-carry-20260911/g0-newton-magnus-bifiltration.md, research/general-pq-carry-20260911/scalar-carry-flux-invariant.md]
-    depends_on: [direct-full-d-adic-state, direct-full-carry-residue-inverse, direct-finite-source-initial-fibre-reconstruction]
+    depends_on: [direct-full-d-adic-state, direct-full-carry-residue-inverse, direct-finite-source-initial-fibre-reconstruction, direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-horizontal-cubic-double-root-exclusion]
     missing: uniform scalar-flux exclusion or degree loss for the explicit multimode source ideal with all moving-D, endpoint, singular and zero/discriminant strata; full-window source-line kernel is now proved
     boundary: the primitive full-system and active-gcd family exclusions do not close arbitrary noncoprime production
     execution: independent-producer-route
     primitive_closure: direct-primitive-full-system-exclusion closes the complete stated primitive saturated system
     source_family_closure: the active-gcd consumer excludes all d=1 and the universal left-face theorem excludes every Delta=1, with no component-degree gcd restriction
-    produced_source_input: kappa0=0, monomial endpoints, 1<=g<d, Delta>=2 and 1<=beta*h-alpha*e<=Delta-1; every Delta=2 has a polynomial primitive root, while active gap two has the actual cubic source model and C(R,P,Q)=C(x,y)
+    produced_source_input: kappa0=0, monomial endpoints, 1<=g<d, Delta>=2 and F=P_w=H_w^(p/g) for the actual source-corner face with 1<=beta*h-alpha*e<=Delta-1; every Delta=2 has a polynomial primitive root and the two classified face types, while active gap two has only squarefree or triple-root cubic models with C(R,P,Q)=C(x,y)
   - id: direct-g1-one-generator-transverse-discriminant
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/g0-g1-vertical-kernel-invariant.md

@@ -7,8 +7,8 @@ Keller pair, prove all four polynomial inverse identities in `docs/target.md`,
 or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
 Evidence classes remain scoped to each claim. The new root-trace and
 source-residue, full-coefficient, finite-source, universal contact, active-gcd,
-source-root, left-face, cubic right-factor and unrestricted front-end theorems below have
-independent correctness audits; earlier
+source-root, full-window left-face, cubic right-factor, horizontal cubic and
+unrestricted front-end theorems below have independent correctness audits; earlier
 AUTHOR PROOF entries retain their pending-review status. Symbolic replay is
 not independent review, Lean certification, or a proof of unrestricted JC2.
 
@@ -202,6 +202,42 @@ is reconstructed classical Dixmier/Keller machinery, not claimed as
 historically new. `check_left_face_rational_slice.py` guards monomial
 Keller controls, repeated-root resonances and the strict root threshold.
 
+## Full-window face powers and the complete Delta=2 face types
+
+Read `research/general-pq-carry-20260911/full-window-left-face-power.md`.
+**PROVED HERE; independent Astra/max audit PASS.**
+
+For the actual maximal left face containing the source corner, the complete
+active window, including negative indices, now forces
+
+    F=P_w=H_w^(p/g), H_w in C[x,y].
+
+The proof uses the exact weighted Jacobian equation. With
+K=beta*h-alpha*e, n=beta*p and D0=K*(p+q-1), EVERY retained root-coordinate
+tail row j<=1-n is divisible by t^(D0+1). No scalar or later row is deleted.
+Successive t orders then force every active initial fractional power to be
+rational, and root multiplicities give the displayed original polynomial
+power. This controls arbitrary moving coefficients, not just an endpoint.
+The required pre-scalar window is independently reconstructed in section
+1.1 at the literal chart; the broader finite-packet module is not promoted.
+
+For Delta=2, K=1 and the necessary rational face equation has exactly two
+types: one or two distinct nonzero levels of u=x^h*y^e. Type I retains its
+full one-parameter rational-slice family, including both pole-cancellation
+strata. Type II retains its l=0 source stratum. Both force
+
+    delta=e-h odd, delta|g.
+
+In Type II the stronger condition is delta*v/gcd(v,j)|g, with
+v=p/delta and j=(r-l)/delta; equivalently p/g divides both v and j.
+The proof gives every exponent and level relation explicitly.
+
+This is not a full-P power theorem, a later-face theorem, or a general
+Delta=2 exclusion. Later faces require their own coordinate alignment and
+window argument. The reusable checker `check_full_window_left_face_power.py`
+retains nonzero infinite tails, nondepressed inverse roots and the exact
+countercontrols to dropping beta>1 or the general-K window hypothesis.
+
 ## Actual polynomial root and strict finite source projection
 
 Read `research/general-pq-carry-20260911/active-gap-two-finite-source-model.md`.
@@ -243,8 +279,10 @@ The surviving model has
 
     R=x*(y^3+A*y+B)-c*y+C, c!=0,
 
-and P,Q are regular at y=infinity on its generic rational fibre. All
-cubic discriminant strata and all x=infinity places remain in scope.
+and P,Q are regular at y=infinity on its generic rational fibre. The
+construction retains every cubic discriminant stratum and every x=infinity
+place; the horizontal theorem below now excludes the double-plus-simple
+stratum. Squarefree and triple-root cubics remain live.
 The new checker `check_active_gcd_contact_controls.py` guards constant
 versus x-dependent separation, negative-index inertia, contact versus
 equality, primitive versus effective roots, and nonzero carries.
@@ -282,6 +320,34 @@ C*. Highest-x-coefficient cancellation reduces any proposed S, modulo
 C[R], to T(y), where C*T' would have to be a nonzero constant. This
 independently audited obstruction includes all cubic strata. It rules
 out that proposed next step, not the original Keller pair.
+
+## Horizontal scalar excludes the double-plus-simple cubic
+
+Read `research/general-pq-carry-20260911/horizontal-cubic-double-root-exclusion.md`.
+**PROVED HERE with QUOTED/CHECKED arithmetic; independent Astra/max audit PASS.**
+
+For an original polynomial Keller pair with p=deg_x P and monic depressed
+A(y)=[x^p]P of degree 3p, put a=A^(1/p) and C=a_+. The horizontal first
+scalar produces a rational function R_h satisfying
+
+    R_h'-(a'/a)*R_h=1, R_h=tau*C-y/2 in C[y].
+
+Every root of R_h is simple. The residues of (R_h'-1)/R_h are the
+nonnegative rational numbers M_i/p, including zero. If C has a double root and a distinct simple
+root, these conditions force three distinct rational numbers with sum zero
+and product -2. The checked full rational group of Y^2=X^3+1 excludes them.
+The note records the primary curve data and the controller/reviewer replay
+of unconditional PARI rank bounds [0,0]; this is not a bounded point search.
+
+An explicit formal coefficient-ring calculation identifies C with the
+actual constructed source cubic, not an arbitrary member of its pencil.
+Thus the double-plus-simple source class is excluded, without degree
+minimality, a common-right-factor hypothesis or a polynomial slice.
+
+Squarefree and triple-root cubics remain. Their retained rational controls
+satisfy the first-scalar equation, so that equation alone cannot exclude
+them. The next cubic step must use further original polynomial coefficients
+and descent, or produce a different actual Keller degree reduction.
 
 ## Finite Magnus packet: banked universal construction at chart hypotheses
 
@@ -351,9 +417,12 @@ valuations into a contradiction or a different genuine Keller reduction.
 Boundary-valuation existence, same-field projection drop and conductor data
 alone are not that contradiction. This cubic task is scoped to g*Delta=2;
 the arbitrary-parameter multimode producer remains separately OPEN.
-The new left-face restriction and cubic field identity supply actual-source
-inputs; only the exceptional proper-factor case already gives a Keller
-degree decrease.
+The full-window face power, complete Delta=2 face types and cubic field
+identity supply actual-source inputs. The horizontal scalar excludes the
+double-plus-simple cubic; squarefree and triple-root cases still need a
+contradiction. Only the exceptional proper-factor case already gives a
+Keller degree decrease. The separate general families g*Delta>2 remain
+unexcluded; finishing the cubic case alone would not finish JC2.
 
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
@@ -377,10 +446,11 @@ New work must exploit the retained multimode forcing and full source ideal,
 not another finite sample or another local-rank calculation.
 The full primitive saturated 2:3 system, all coprime source powers and
 ALL Delta=1 source pairs are excluded. General production must use
-kappa0=0, monomial endpoints, the active-gcd and left-face restrictions,
+kappa0=0, monomial endpoints, the active-gcd and full-window face-power restrictions,
 primitive-root polynomiality for Delta=2 and the actual cubic source model
-where g*Delta=2. Later moving coefficients and their
-stronger divisibilities remain unproved.
+where g*Delta=2, now with only squarefree or triple-root C. The proved
+maximal-face power must not be extended to later faces or the complete P
+without a new argument using their actual alignment and lower coefficients.
 
 ### Full coefficient inverse, source-Euler exclusion and finite reconstruction
 
@@ -439,9 +509,9 @@ unreviewed extra max claims are not promoted by this update.
 | M1: root extraction | Formalize the coefficient window and source projection; audit literal A=P | No arbitrary-completion algebraicity claim |
 | M2: finite projection | Preserve the scalar window/G_low and integral cover | No inherited pole budget or plane membership |
 | M3: local detector | Formalize the product identity and one-divisor test, including K=3 | No automatic regularity producer |
-| P1: global producer | Use full active-gcd contact, actual left-face constraints and the cubic source model with C(R,P,Q)=C(x,y) for plane descent or degree loss | Source projection decrease is not a Keller degree decrease; retain all source punctures and hostile controls |
+| P1: global producer | Use full-window face powers and actual contact; for the cubic model, use C(R,P,Q)=C(x,y) and original descent to exclude squarefree/triple-root cases or obtain degree loss | The double-plus-simple class is excluded; no polynomial slice exists, and g*Delta>2 remains separate |
 | P0: primitive system | Closed by the full logarithmic root-trace theorem | Exact (S),(J),(L),(D) scope; no arbitrary-p:q claim |
-| P0: general producer | Apply the multimode Euler forcing and zero endpoint to the exact finite source-support ideal | Preserve all parameters, later motion, both endpoints and singular/zero strata |
+| P0: general producer | Apply the full-window maximal-face power and retained multimode forcing to the exact finite source-support ideal | No automatic later-face or full-P power; preserve all parameters, both endpoints and singular/zero strata |
 
 `check_finite_magnus_transverse_packet.py` supplies reusable
 `extract_root_coefficients`; its output is initially rational-function data.
