@@ -553,6 +553,13 @@ w-degrees 3m and 3n, forced top rows, row degrees deg_r F_j<=p-j and a
 top-down row recursion from the opposite end, so the determinant identity
 is a system of 3m+3n polynomial rows coupling the cusp (rows w^0,w^1) with
 the GGV corner (rows w^(3m),w^(3n)).
+Curve theory alone does not close it either: `boundary-curve-genus-budget.md`
+(AUTHOR PROOF, audit pending) gives the exact genus budget of the boundary
+curve with its cusps, nodes and infinity separations, proves that no
+opposite boundary divisor maps onto Gamma, and shows on the boundary of
+the (32,48) control (one cusp, 24 nodes, infinity pair (4,21)) that the
+missing step is a strict inequality on the infinity separations that must
+come from the complete descent ideal and the full Keller identity.
 
 Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
 triple-root chart scope; independent Sol audit PASS after a scope repair.** The

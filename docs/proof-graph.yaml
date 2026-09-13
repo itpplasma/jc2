@@ -625,3 +625,10 @@ nodes:
     depends_on: [direct-ggv-literal-chart-corner-theorem, direct-local-boundary-cusp-lemma, direct-descent-versus-boundary-cusp]
     result: the chart total degree equals the (4,-1)-weight, so at d=4 the chart polynomials have total degrees p,q, leading forms H^m,H^n with H=r(r-lambda_0 w)^3, w-degrees 3m,3n, top rows (-lambda_0)^(3m) r^m and (-lambda_0)^(3n) r^n, row degrees deg_r F_j<=p-j, a descent-forced top slice [r^i]F_(2m+i)=(-lambda_0)^(3m)C(m,i)c^(m-i), and a top-down row recursion G_(3n-1)=(n beta/(m alpha)) r^(n-m) F_(3m-1); the determinant identity is a finite system of 3m+3n rows; critical points of F are exactly the Case-B cusps
     boundary: no cusp exclusion; the finite-row hostile family survives inside the bounds at depth N<=(p-3)/2; the smallest d=4 case beyond the published degree bounds is (m,n)=(2,7), degrees (32,112)
+  - id: direct-boundary-curve-genus-budget
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-D, Astra one-shot, 332 exact checks)
+    files: [research/general-pq-carry-20260911/boundary-curve-genus-budget.md, research/general-pq-carry-20260911/check_boundary_curve_genus_budget.py]
+    depends_on: [direct-local-boundary-cusp-lemma, direct-two-ended-dictionary-global-budget, direct-gcd16-corner-normalization-and-controls]
+    result: for the primitive boundary curve Gamma=(f,g) the exact budget 2 delta_aff = sum h_a(h_a+1) + 2 I_aff = (p-1)(q-1) - sum_zeta e_zeta holds with infinity separations e_zeta>=1 of the conjugate branches; 1<=N_c<=D_0<=p-1 and h_a+2<=mu; the fold identity Gamma(F,G)=w^2 H with H(r,0)=-(kappa/2)Gamma_T(f,g)/f' gives residual multiplicity h_a(h_a+1) at a cusp; no opposite boundary divisor maps onto Gamma (Q-degree p exceeds the norm bound p-1); the boundary of the (32,48) control has one cusp, 24 nodes and infinity pair (4,21) with delta budget 1+24+30=55
+    boundary: no cusp exclusion; the missing implication is the strict inequality sum e_zeta > (p-1)(q-1) - sum h_a(h_a+1) from complete descent and the full Keller identity, which the control violates with nodes carrying the remainder
