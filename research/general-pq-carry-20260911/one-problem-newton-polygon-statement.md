@@ -138,3 +138,41 @@ but it is not yet a proof mechanism at m=3: one must show that the
 second-order faces of the remainder are forced too. Step 3 (Laurent
 Type II) is next.
 
+## 7. Step 3 (14 September, 01:00): the Laurent form of the one problem (Type II on the cover)
+
+From `alpha-greater-than-one-cover-chart-test.md` sections 5-6, at
+(m,n)=(2,3), p=8: F has rows -12..20 with the top face H^2
+(H=r^2(r-lambda w)^10 or r^2(r-lambda w)^8(r-2lambda w)^2) and the exactly
+prescribed polar face F_-=w^(-12)(r^2 w-c)^8(r^2 w-4c)^4; the root is
+F^(1/4) with polynomial projections P_j=[F^(j/4)]_+ (proved there), the
+high rows force G_+=P_6+sum_(j<=5) lambda_j P_j, and G has its own
+negative rows -18..-1 with prescribed face coefficients and support.
+
+What changes in Theorem 1: the tail is t_l=[w^(-l)](S-G) with
+S=F^(3/2)+sum lambda_j F^(j/4), so for l<=18 it is t_l=tau_l(F,c)-g_(-l)
+where g_(-l) is a FREE row of G subject only to its support, congruence and
+face conditions; for l>=19 it is the self-tail alone. The rows s>=0 are
+again Euler equations on t_l (resonances at l=5,10,15 absorbed by the
+commuting corrections nu_i F^(-i/4)), forcing t_1..t_17=0 and the two
+kappa-carrying values t_18=-kappa/(4 a_20 r^3), t_19=11 b_19 kappa/(48 a_20^2 r^2).
+Therefore, in the Laurent problem, the positive rows do NOT constrain F
+directly: they determine G_- row by row as g_(-l)=tau_l(F,c)-t_l^forced,
+l<=18, and the constraints on F are (i) that these g_(-l) satisfy G's
+prescribed support, congruence and polar face, (ii) the exact tail
+conditions tau_l(F,c)=t_l^forced for l>=19, and (iii) the negative rows
+s=-31..-1 of the determinant, which involve F_-, G_- and the tails.
+Since J(F,G) is linear in G, for fixed F the conditions (i)-(iii) are a
+LINEAR system in the roughly one hundred free coefficients of G_- and the
+constants; its consistency conditions are polynomial in the free
+coefficients of F_- (about fifty, the polar face being fixed) and the four
+root parameters a,b,e,h. That linear elimination, followed by the face
+and tail mechanism on F_-, is the concrete form of blocker H5. It is a
+computation of a few hundred linear equations per F, not new theory, but
+it has not been done; this is the wall of step 3 for a hand session.
+
+What was learned: the Laurent case is the polynomial case plus one
+absorbing block (G_-) that turns the first 18 tail conditions into
+definitions, and the polar face of F, which is completely prescribed by
+GGV's corner data on the cover, is the new rigid input that replaces the
+E-end rows of the polynomial case.
+
