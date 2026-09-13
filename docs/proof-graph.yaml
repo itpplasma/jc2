@@ -695,3 +695,10 @@ nodes:
     depends_on: [direct-ggv-literal-chart-corner-theorem, direct-chart-polygon-consequences, direct-type-one-pole-exclusion]
     result: degree-sum minimality is used in the front end only to choose the counterexample and in two degree-lowering reductions that the certificates never use; for B=16 a GGV gcd-minimal pair normalized by Propositions 4.7 and 5.20 satisfies every input of the corner theorem and of the finite chart system, with descent from the minimality-free integrality theorem (g=1) and the Type I pole exclusion (g=2); hence emptiness of the exact d=4 chart systems for all coprime (m,n) gives B!=16 and, by Corollary 7.12, B>20 directly
     boundary: conditional on the emptiness theorem, which is proved only for (2,3), (2,5) and (2,7); the inference from the degree-sum minimizer alone would be invalid
+  - id: direct-uniform-two-n-emptiness
+    status: AUTHOR-PROOF-review-pending
+    review: controller line-by-line review pending (lane L-H, Astra one-shot, 164 exact checks, n=9 replay); no further frontier-model audits by policy
+    files: [research/general-pq-carry-20260911/uniform-two-n-emptiness-author-proof.md, research/general-pq-carry-20260911/check_uniform_two_n_emptiness.py]
+    depends_on: [direct-chart-system-two-three-certificate, direct-chart-system-two-five-seven-certificates, direct-uniform-chart-reduction-n5-witness]
+    result: claimed for every odd n>=3, a squarefree leading cubic of the root excludes a nonconstant remainder (Lemma T), three weights force A linear in r, square-face comparisons force F quadratic in r, the rational completion forces a triple root of the remaining cubic, and the odd equation has incompatible pole orders except one n=5 stratum excluded by three coefficient equations
+    boundary: author proof; the new Lemma T and the coverage of repeated-root configurations are the review targets; general m remains open
