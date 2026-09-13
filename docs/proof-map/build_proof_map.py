@@ -7,7 +7,7 @@ depends_on, result/boundary/missing fields. Layout comes from graphviz
 node's section) and every section links back to the map. Trust classes are
 encoded redundantly (tag text + fill + border), never by colour alone.
 
-Usage: python3 docs/proof-map/build_proof_map.py && (cd docs/proof-map && latexmk -pdf proof-map.tex)
+Usage: python3 docs/proof-map/build_proof_map.py --build   (fails on LaTeX errors or undefined references)
 """
 import re
 import subprocess
@@ -193,7 +193,7 @@ def main():
         L.append(r"\node[%s] (%s) at (%.2f,%.2f) {\hyperref[sec:%s]{%s}};" % (style, k, x - x0, y - y0, k, label))
     for k, ds in deps.items():
         for d in ds:
-            L.append(r"\draw[dep] (%s.south) to[out=-90,in=90] (%s.north);" % (d, k))
+            L.append(r"\draw[dep] (%s.south) .. controls +(0,-1.6) and +(0,1.6) .. (%s.north);" % (d, k))
     # legend, top-left corner of the page
     L.append(r"\node[anchor=north west, align=left, text width=12cm, draw=black!40, fill=white, inner sep=5pt, font=\scriptsize] at (0.6,%.2f) {" % (H - 0.6))
     L.append(r"\textbf{JC2 proof map} from \texttt{docs/proof-graph.yaml} at commit \texttt{%s} (repository HEAD \texttt{%s}). "
@@ -251,6 +251,32 @@ def main():
     L.append(r"\end{document}")
     OUT.write_text("\n".join(L))
     print(f"wrote {OUT} ({len(ids)} nodes, {sum(len(v) for v in deps.values())} edges, map page {W:.0f}x{H:.0f} cm)")
+    if "--build" in sys.argv:
+        return build()
+    return 0
+
+
+def build():
+    """Run latexmk and fail loudly on LaTeX errors or undefined references."""
+    d = OUT.parent
+    rc = subprocess.call(["latexmk", "-pdf", "-interaction=nonstopmode", OUT.name], cwd=d,
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    logp = d / (OUT.stem + ".log")
+    log = logp.read_text(errors="replace") if logp.exists() else ""
+    errors = [l for l in log.splitlines() if l.startswith("! ")]
+    undefined = log.count("undefined")
+    subprocess.call(["latexmk", "-c", OUT.name], cwd=d, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    for f in d.glob("*.png"):
+        f.unlink()
+    for f in d.glob("build.log"):
+        f.unlink()
+    if rc != 0 or errors or undefined:
+        print(f"PROOF MAP BUILD FAILED: latexmk rc={rc}, {len(errors)} LaTeX errors, {undefined} undefined-reference lines")
+        for l in errors[:5]:
+            print("  ", l)
+        return 1
+    print("proof map built: 0 errors, 0 undefined references")
+    return 0
 
 
 if __name__ == "__main__":
