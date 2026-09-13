@@ -207,6 +207,28 @@ author-proof level with every external input named, so that the producer
 is a finite list of theorems with known statements. Until then only F-A
 to F-C run, as bounded work.
 
+Reuse and the shared library. Everything reusable and not proof-specific
+goes to `itpplasma/algebraic-analysis` (the authoritative home of shared
+declarations, pinned by jc2-formal at 8c1c96e0) and is consumed from there
+after a pin update; proof-specific modules stay in jc2-formal under
+`JC2Formal/Corner/`. Before writing a lemma, check `itpplasma/hc6-formal`
+(advanced through 14 September; H6 author proof complete, Lean
+certification in progress) and its `HessianAlgebra` library, which already
+contains the calculus the corner machine needs: weighted supports and
+weighted homogeneous components with partial derivatives
+(`WeightedSupport.lean`, `WeightedDifferential.lean`), binary Newton
+faces (`BinaryNewtonFace.lean`), the algebraic relation forced by a
+vanishing Jacobian determinant (`JacobianRelation.lean`, the formal
+counterpart of "leading forms are powers of one form"), substitution and
+quasi-translation calculus (`QuasiTranslation.lean`,
+`HomogeneousDegreeSubstitution.lean`, `InvariantFactors.lean`), degree
+bounds of partial derivatives (`GradientRelation.lean`). Lemmas of that
+kind that jc2-formal needs and hc6-formal does not yet have (Laurent
+polynomial charts, w-adic root projections, the finite-row cutoff) are
+written once in algebraic-analysis, with an oracle test, and used by both.
+All these repositories are in the `itpplasma` GitHub group and may be
+cloned by agents.
+
 ## 6. Method and gates
 
 Evidence classes PROVED HERE / QUOTED-CHECKED / CONDITIONAL / AUTHOR PROOF
