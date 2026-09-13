@@ -545,7 +545,14 @@ formal completion f+alpha*w has J=-kappa*w with any cusp but w is not in
 A; the Laurent rewrite t=r*w (constant Jacobian) admits no
 constant-Jacobian Laurent automorphism giving a strict degree loss. A
 cusp proof must therefore use the complete descent ideal globally at
-t=-c (x=0) with finite support and the rectangle bounds.
+t=-c (x=0) with finite support and the rectangle bounds. With the corner
+theorem the problem becomes finite: `chart-polygon-consequences.md`
+(controller, conditional) shows that at d=4 the chart polynomials have
+total degrees p,q with leading forms H^m,H^n, H=r(r-lambda_0 w)^3,
+w-degrees 3m and 3n, forced top rows, row degrees deg_r F_j<=p-j and a
+top-down row recursion from the opposite end, so the determinant identity
+is a system of 3m+3n polynomial rows coupling the cusp (rows w^0,w^1) with
+the GGV corner (rows w^(3m),w^(3n)).
 
 Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
 triple-root chart scope; independent Sol audit PASS after a scope repair.** The

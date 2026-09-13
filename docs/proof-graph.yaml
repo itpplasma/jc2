@@ -618,3 +618,10 @@ nodes:
     external_dependency: GGV arXiv:1401.1784v3 Theorem 7.11, Propositions 5.20, 6.1, 6.4, Corollary 7.2 (QUOTED-CHECKED)
     result: for an actual Keller pair in the literal (1,3) chart with p=4m, q=4n, the y-translation of Proposition 5.20 makes it a standard (m,n)-pair, Proposition 6.1(9) gives v_(1,1)(A_0)<=16, Theorem 7.11 forces the corner (4,12) with direction (4,-1) and gamma=3, hence ell_(4,-1)(P)=x^m(xy^4-lambda_0)^(3m), [x^p]P=y^(3p), C=y^3; all thirteen squarefree d=4 strata are excluded; the successor condition is automatic from the unique signed-strip endpoint
     boundary: excludes leading strata only; the triple-root stratum and the g=2 Type I chart survive, so gcd(deg P,deg Q)!=16 reduces to their cusp problems; the corrections C=(A_p^(1/p))_+ (not C^p) and the triple-model-only axis bound are recorded
+  - id: direct-chart-polygon-consequences
+    status: CONDITIONAL-AUTHOR-PROOF
+    review: controller note; conditional on direct-ggv-literal-chart-corner-theorem (audit in progress) and the audited descent theorem; 247 exact checks including the (32,48) control
+    files: [research/general-pq-carry-20260911/chart-polygon-consequences.md, research/general-pq-carry-20260911/check_chart_polygon_consequences.py]
+    depends_on: [direct-ggv-literal-chart-corner-theorem, direct-local-boundary-cusp-lemma, direct-descent-versus-boundary-cusp]
+    result: the chart total degree equals the (4,-1)-weight, so at d=4 the chart polynomials have total degrees p,q, leading forms H^m,H^n with H=r(r-lambda_0 w)^3, w-degrees 3m,3n, top rows (-lambda_0)^(3m) r^m and (-lambda_0)^(3n) r^n, row degrees deg_r F_j<=p-j, a descent-forced top slice [r^i]F_(2m+i)=(-lambda_0)^(3m)C(m,i)c^(m-i), and a top-down row recursion G_(3n-1)=(n beta/(m alpha)) r^(n-m) F_(3m-1); the determinant identity is a finite system of 3m+3n rows; critical points of F are exactly the Case-B cusps
+    boundary: no cusp exclusion; the finite-row hostile family survives inside the bounds at depth N<=(p-3)/2; the smallest d=4 case beyond the published degree bounds is (m,n)=(2,7), degrees (32,112)
