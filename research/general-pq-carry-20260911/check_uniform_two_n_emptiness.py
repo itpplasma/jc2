@@ -7,7 +7,7 @@ import argparse
 from functools import lru_cache
 import sympy as S
 from sympy.polys.rings import ring
-import solve_chart_system_two_five_seven as solve_higher as old
+import solve_chart_system_two_five_seven as old
 r,w,t=old.r,old.w,old.t
 a0,a1,a2,z,k,u=old.a0,old.a1,old.a2,old.z,old.k,old.u
 A,B=old.A,old.B
