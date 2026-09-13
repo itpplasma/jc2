@@ -4,7 +4,7 @@ Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 00:00 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
-`docs/proof-map/proof-map.pdf`); every result named below has a note and a
+`docs/proof-map/proof-map.pdf`, generated locally, not tracked); every result named below has a note and a
 checker in `research/general-pq-carry-20260911/`. The narrative dashboard of
 the earlier direct route is archived at
 `docs/history/PLAN-before-corner-machine-20260913.md`; its results remain
