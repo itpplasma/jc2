@@ -1,6 +1,6 @@
 terminal: original-unrestricted-JC2-four-polynomial-identities
 terminal_status: OPEN
-review: per-node; new root-trace, source-family, characteristic, full-coefficient and finite-source claims independently audited; earlier author proofs retain pending review
+review: per-node; new root-trace, source-family, characteristic, full-coefficient, finite-source and unrestricted front-end claims independently audited; earlier author proofs retain pending review
 owner: PLAN.md
 scope: compact-active-dependency-graph
 historical_catalog:
@@ -48,11 +48,12 @@ nodes:
     premise: unrestricted front-end and residual elimination have been supplied at their actual scopes
     result: complete polynomial inversion
   - id: direct-actual-signed-strip-interface
-    status: CONDITIONAL-AUTHOR-PROOF-review-pending
-    file: research/general-pq-carry-20260911/signed-strip-keller-chart-application.md
-    premise: literal A=P and B=Q under the source substitution, monic depressed A, actual source action and degree hypotheses
-    result: J_zt(A,B)=kappa*beta*z^(Delta-1)
-    boundary: the new packet does not reprove that every unrestricted counterexample enters this chart
+    status: PROVED-HERE-scoped
+    review: independent-PASS including unrestricted minimality, arbitrary-gcd alignment and signed-strip application
+    file: research/general-pq-carry-20260911/unrestricted-minimal-source-front-end.md
+    premise: an unrestricted polynomial Keller counterexample exists; choose a minimum ordinary-degree-sum representative among all counterexamples
+    result: explicit invertible source and target maps give positive unequal primitive two-line multiplicities, q>p>=2 with p not dividing q and arbitrary gcd(p,q), both full rectangles, the signed strip, literal monic depressed A=P and monic B=Q, J_zt(A,B)=kappa*beta*z^(Delta-1), and both exact marked source descent ideals
+    boundary: existential minimal-counterexample coverage is closed; chart emptiness remains unproved and no coprimality of p,q is inferred
   - id: direct-full-d-adic-state
     status: AUTHOR-PROOF-review-pending
     files: [research/general-pq-carry-20260911/full-d-adic-block-calculus.md, research/general-pq-carry-20260911/canonical-d-adic-tail-normal-form.md]
@@ -220,7 +221,7 @@ nodes:
     status: OPEN
     depends_on: [direct-residual-transverse-regularity-producer, direct-coupled-source-digit-producer, direct-actual-signed-strip-interface, terminal-consumer]
     alternatives: [direct-residual-transverse-regularity-producer, direct-coupled-source-digit-producer, global-producer]
-    missing: close a genuine arbitrary-parameter residual producer, audit unrestricted front-end coverage, and feed the original-plane inversion suffix
+    missing: close a genuine arbitrary-parameter residual producer, including noncoprime p,q, and feed the original-plane inversion suffix; unrestricted minimal-counterexample chart coverage is now independently proved
     warning: producer routes are alternatives; recording their consumers is not proving any producer
   - id: finite-magnus-packet-replay
     status: EXACT-COMPUTATION-SELF-AUDIT

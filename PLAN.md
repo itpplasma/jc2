@@ -6,7 +6,8 @@ The target is original unrestricted plane JC2 over C: for every polynomial
 Keller pair, prove all four polynomial inverse identities in `docs/target.md`,
 or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
 Evidence classes remain scoped to each claim. The new root-trace and
-source-residue, full-coefficient, finite-source and characteristic theorems below have
+source-residue, full-coefficient, finite-source, characteristic and unrestricted
+front-end theorems below have
 independent correctness audits; earlier
 AUTHOR PROOF entries retain their pending-review status. Symbolic replay is
 not independent review, Lean certification, or a proof of unrestricted JC2.
@@ -18,6 +19,33 @@ The pre-finite-Magnus dashboard and graph remain preserved byte-for-byte in
 retractions remain unchanged. The execution audits required by `AGENTS.md`
 remain applicable; this dashboard and `docs/proof-graph.yaml` select the live
 frontier rather than creating another status system.
+
+## Unrestricted minimal-counterexample chart coverage
+
+Read `research/general-pq-carry-20260911/unrestricted-minimal-source-front-end.md`.
+**PROVED HERE; independently audited, including arbitrary gcd(p,q).**
+
+If any polynomial Keller counterexample exists, one minimizing the full
+ordinary degree sum enters the literal source chart with
+
+    0<alpha<beta, gcd(alpha,beta)=1,
+    q>p>=2, p not dividing q, gcd(p,q) unrestricted,
+    top(P)=(x^alpha*y^beta)^p, top(Q)=(x^alpha*y^beta)^q,
+
+both full rectangles, aligned leading y coefficients, and the signed-strip
+support bounds. Every normalization is an explicitly invertible polynomial
+source or target map. The positive-weight argument supplies the missing Q
+degree bound; its reciprocal-slope source shear strictly lowers BOTH complete
+component degrees and is excluded by global minimality. The remaining
+transformations preserve both degrees. No degree adapter, fixed tuple or
+generic coefficient assumption is used.
+
+The resulting A=P and B=Q are literal pullbacks, with A monic depressed.
+Both marked source ideals are proved in both directions. Only afterward
+the actual-source residue theorem gives kappa0=0 and the monomial endpoints.
+Thus unrestricted front-end coverage is closed. The arbitrary-parameter
+residual producer remains open; the coprime family theorems below cannot
+be substituted for its still-required noncoprime cases.
 
 ## Primitive system excluded; actual source center fixed
 
@@ -129,7 +157,8 @@ with A monic/depressed, actual source invariance and the full Keller equation.
 A is the literal pulled-back original P, not a source-dependent multiple.
 The source theorem above now forces kappa0=0. Monomial zero endpoints
 additionally require the integral monic hatted charts stated in that theorem.
-The unrestricted front-end coverage of these hypotheses remains to be audited.
+The unrestricted minimal-counterexample front end above now supplies these
+hypotheses and both integral hatted charts, without restricting gcd(p,q).
 
 Root-coordinate differentiation and source covariance construct constants
 and a finite scalar-window representative
