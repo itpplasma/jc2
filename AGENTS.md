@@ -24,7 +24,10 @@ are history and controls, not instructions.
   merged into `max` after every chris wave.
 - `itpplasma/jc2-formal`: the Lean development (PLAN section 5), branch
   `corner-machine`, gate `bash scripts/verify.sh`; `Challenge.lean` is never
-  touched.
+  touched. Gate F: a statement is formalized only after it is PROVED HERE
+  and reviewed on paper in this repository and shown to be load-bearing
+  for the producer; reusable, non-proof-specific lemmas go to
+  `itpplasma/algebraic-analysis` and are consumed pinned.
 - Model policy: no frontier-model research lanes for the blockers of
   PLAN section 3. Bounded worker runs (Sol, Luna) only for the technical
   packages, always with an exact checker, never promoting a status.

@@ -177,6 +177,17 @@ Lean v4.33.0, Mathlib db584cd6, algebraic-analysis 8c1c96e0, Lake manifest
 committed; the gate is `lake exe cache get && bash scripts/verify.sh`.
 The corner machine supplies exactly `hProducer` and nothing else.
 
+Gate F (paper first, need first): nothing enters the Lean development
+unless (a) its statement is already PROVED HERE, independently reviewed,
+in this research repository, with the exact hypotheses the formal
+statement will carry, and (b) the corner-machine dependency chain
+(`corner-machine-route` in the proof graph) shows the statement is
+load-bearing for the producer. Intermediate case certificates that a later
+uniform theorem would make redundant are not formalized while the uniform
+theorem is in reach; obstruction records and controls are never
+formalized. Each formal module names the note and graph node it
+implements, and the formal repository's PLAN records the mapping.
+
 Work in jc2-formal starts on the branch `corner-machine` and reaches the
 formal repository's `main` only through the verify gate. `Challenge.lean`
 is never touched. Every new theorem's axioms are recorded in
@@ -187,8 +198,9 @@ is never touched. Every new theorem's axioms are recorded in
          identity J_(r,w)=-kappa*w, the descent ring as a subalgebra, the
          degree and w-depth bounds.               starts after T4/T5 data
     F-B  JC2Formal/Corner/Certificates.lean: the (2,3), (2,5), (2,7)
-         emptiness certificates as kernel-checked identities from T5.
-                                                           can start now
+         emptiness certificates as kernel-checked identities from T5, only
+         if they remain load-bearing base cases after H1 (Gate F);
+         otherwise dropped.
     F-C  JC2Formal/Corner/GGVCorner.lean: the literal-chart corner theorem
          with GGV Theorem 7.11 and Propositions 5.20, 6.1(9) as EXACT
          interface hypotheses (Phase I literature boundary); Phase II
@@ -204,8 +216,8 @@ is never touched. Every new theorem's axioms are recorded in
 
 Trigger for moving the whole effort into jc2-formal: H3 and H5 proved at
 author-proof level with every external input named, so that the producer
-is a finite list of theorems with known statements. Until then only F-A
-to F-C run, as bounded work.
+is a finite list of theorems with known statements. Until then only F-A to F-C
+run, as bounded work, each subject to Gate F.
 
 Reuse and the shared library. Everything reusable and not proof-specific
 goes to `itpplasma/algebraic-analysis` (the authoritative home of shared
