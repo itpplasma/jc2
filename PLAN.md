@@ -325,9 +325,18 @@ obstruction; the two-ended dictionary
 ## 8. Calibration
 
 Published boundary: GGV B>=16 with B=16 or B>20 (J. Algebra 2017); Moh
-deg<=100, Nguyen 2025 deg<=104 (total degree); GGHV 2022 deg>=125 except
-the shape (2,7,8,12); mu>=5 (Orevkov, Domrina); no published exclusion of
-any B=16 shape. The (2,7) certificate (degrees (32,112)) is the first
+deg<=100, Nguyen 2025 deg<=104 (total degree); GGHV 2022 (arXiv:2204.14178)
+discards every degree pair with maximum below 125 except (72,108), whose
+surviving chart shape is (2,7,8,12); mu>=5 (Orevkov, Domrina); no
+published exclusion of any B=16 shape. Package T6
+(`literature-monomial-jacobian-20260914.md`): there is no classification
+of plane pairs with a monomial Jacobian (every Keller pair pulled back by a
+monomial map has one); the fractional-power literature (generalized Magnus
+formula, Hurst-Lee-Li-Nasr, GGV arXiv:1406.0886) assumes a constant
+Jacobian and records that zero-dimensionality of such systems is not
+emptiness and that the lower Magnus constants carry the obstruction; the
+fold-map results (Farnik-Jelonek-Ruas) need properness and do not apply;
+no new complex degree bound in 2026. The (2,7) certificate (degrees (32,112)) is the first
 excluded case beyond these bounds. B>20 would be the first improvement of
 GGV's corner result since 2017 and the first output of the machine; it is
 not JC2, and nothing in this file claims otherwise.
