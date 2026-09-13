@@ -139,3 +139,21 @@ the published degree bounds (Nguyen 2025: no counterexample of degree at
 most 104) is (m,n)=(2,7), degrees (32,112): F has w-degree 6 and G
 w-degree 21, so the cusp question there is a finite algebraic system in
 the coefficients of F_0..F_6 and G_0..G_21.
+
+## 7. The system covers both surviving d=4 charts (PROVED HERE, elementary)
+
+The g=2 Type I model with a=0 (`g2-delta2-higher-root-reduction.md`
+section 4 and `type-one-pole-exclusion-moving-chart.md`, the latter now
+audited) uses the identical chart r=xy^3-cy, w=1/y, x=cw^2+rw^3 with
+c!=0, and its literal transforms F,G lie in C[r,w], are monic in r of
+degrees p,q and satisfy J_(r,w)(F,G)=-kappa*w; the a!=0 stratum is
+excluded. The descent ring is the same A, and the corner theorem applies
+to any actual Keller pair in the (1,3) chart at d=4 regardless of the
+active gcd (for Type I, [x^p]P=y^(3p) holds automatically). Hence the
+finite row system of section 2, and any inconsistency proof for it, apply
+verbatim to the g=2 Type I chart: emptiness of the d=4 chart system for all
+(m,n) would exclude gcd(deg P,deg Q)=16 for the degree-sum-minimal
+counterexample in both surviving strata, without any cusp analysis. The
+g=2 structure P=R^(p/2)+lower is additional information the system does
+not need.
+

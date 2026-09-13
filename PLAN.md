@@ -583,7 +583,10 @@ without polynomial kernel, the nonzero scalar forces W constant, and the
 last row becomes 3TT'=z for a polynomial T. Row 0 and the cusp are not
 used, so if the mechanism extends to all (2,n) (lane running) and to all
 (m,n), the d=4 chart is empty outright and gcd(deg P,deg Q)=16 is excluded
-for the degree-sum-minimal counterexample.
+for the degree-sum-minimal counterexample. The g=2 Type I chart with a=0
+is literally the same chart (r=xy^3-cy, w=1/y, c!=0, polynomial
+transforms, J=-kappa*w), so the same system and the same certificate cover
+both surviving d=4 strata (`chart-polygon-consequences.md` section 7).
 
 Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
 triple-root chart scope; independent Sol audit PASS after a scope repair.** The
