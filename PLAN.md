@@ -432,6 +432,11 @@ properness. More strongly, the actual `w=1/y` valuation gives
 `C[x,y]` is not finite over `C[P,Q,R]`; the finite-target-order option is
 closed, not the JC2 problem. The retained normalized model is a hostile
 control only, not a Keller pair or a JC2 counterexample.
+The separate boundary-divisor audit in the same note also closes the tempting
+valuation transfer: source-infinity/end-point orders do not imply
+`v_E(D_P^K(V))>=0` at the affine Kummer divisor over `P=0`. That divisor is
+generic-affine, not the `w=0` boundary; the auxiliary `P=u*v-1` model passes
+both endpoint orders while retaining the affine pole.
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
 residual nondividing-degree/two-ended hypotheses absent from that control.

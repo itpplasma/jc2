@@ -88,6 +88,41 @@ This nonfiniteness is not itself a JC2 contradiction. It closes only the
 finite-target-order option; a P1 proof still needs target-infinity control,
 direct original-plane descent, or a one-divisor regularity theorem.
 
+## Boundary valuations do not reach the affine Kummer divisor
+
+The detector requires nonnegative order at a generic divisor `E_0` over the
+affine curve `P=0` in the Kummer cover `Y^p=P`. Source-infinity divisors are
+different DVRs. Their closures may meet `E_0` in codimension two, but endpoint
+orders and intersection data do not transfer generic valuation inequalities.
+
+The exact auxiliary control is
+
+```text
+P=u*v-1,       Y^p=P,       D_P(Y)=1/(p*Y^(p-1)),
+f=D_P^K(Y).
+```
+
+With `v_{E_0}(Y)=1`, direct differentiation gives
+
+```text
+v_{E_0}(f)=1-p*K < 0.
+```
+
+At each of the two transverse boundary attachments of the closure of `P=0`
+in `P^1 x P^1`, the corresponding order is `p*K-1>0`. Thus both endpoint
+orders pass while the affine Kummer divisor still carries the pole required
+by the detector. This is not a Keller pair; it is a reusable control against
+the valuation-transfer inference.
+
+The exact missing implication is therefore
+
+```text
+nonnegative source-boundary/end-point orders
+    => v_{E_0}(D_P^K(V)) >= 0.
+```
+
+It remains unsupported for the actual cubic source.
+
 ## First unsupported implication
 
 Let `Mtilde` be the normalization of `M` in `L`, with conductor
