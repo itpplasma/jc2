@@ -511,6 +511,13 @@ vanish. In the cubic chart `n=3p, Delta=2`, and the hatted root has
 `Rhat=W^3+A*X^2*W+B*X^3-c*X*W+C*X^2`; the `-c*X*W` term has exactly the
 admissible marked order. Thus direct coefficient compatibility still needs a
 new theorem forcing `S_force=0` or a genuine plane degree decrease.
+The higher marked tests do not repair this: `Rhat` has marked order two, so
+`Rhat^p` and `Rhat^q` already lie in the required powers, while the `r=-p`
+mode is invisible to `F_1,...,F_(n-1)` and to the polynomial part. Its free
+coefficient changes `rho=a_(-p)` without changing those tests. The missing
+containment is the full canonical/source/marked ideal forcing
+`S_force=0` or genuine plane degree loss; a single exact tuple replay is not
+universal.
 
 At x=1, the n-1 first-coordinate coefficients and all packet constants
 determine a unique formal source branch on the justified Keller regular
