@@ -1,10 +1,13 @@
 # GGV corner tables beyond Table 2 for the (1,4), (1,5) and (3,5) charts
 
 14 September 2026. **QUOTED-CHECKED statements plus PROVED-HERE
-classification (Astra one-shot with the primary source, lane L-J; 14 exact
-face-certificate families, independent lattice enumeration over eleven
-bounded domains, all 19 quotation blocks verified verbatim); controller
-review pending.** Technical package T2 of the plan, first delivery.
+classification at the stated scope, controller-reviewed (Astra one-shot
+with the primary source, lane L-J; 14 exact face-certificate families,
+independent lattice enumeration over eleven bounded domains, all 19
+quotation blocks verified verbatim; independent Opus review PASS with a
+164-check oracle validated against GGV's Tables 1 and 2, two write-up
+repairs applied in the addenda at the end, recorded in
+`chris-wave-independent-reviews-20260913.md`).** Technical package T2 of the plan, first delivery.
 Necessary survivors (corner and auxiliary-face classification, not
 constructions of Keller pairs; Remark 7.14's unproved lists not used as an
 oracle):
@@ -22,9 +25,11 @@ oracle):
   R=x^3(xy^2-lambda)^15, gamma=15, via the Laurent change
   (x,y)=(X^2 Y, X^(-1)); on the cubic cover the leading form
   U^3(U-lambda V)^15 does not descend to C[U^3,V^3]. (The parallel wall
-  test at d=4 finds the corner (12,20) with direction (2,-1); the two
-  lanes' d-ranges differ because of the active-gcd parity condition used
-  there; reconcile in review.)
+  test at d=4 finds the corner (12,20) with direction (2,-1); it is not
+  excluded there because the wall test evaluates GGV's corner conditions
+  only in the literal coordinates, whereas the weight-(2,-1) map of the
+  proof of Proposition 6.9 excludes d=4 and d=5 and leaves d=6; settled by
+  the review, see the addenda.)
 
 First unresolved implication: polynomial descent of the complete
 transformed pair; face data alone do not supply it (exact control). The
@@ -914,3 +919,35 @@ A root lambda_i=0 is not a discarded stratum: it changes the monomial y factor a
 Source SHA256: `b4908fd596d555c745b3bdce9613e64c056052d7237efc1419d9c24c0e6004d5`.
 
 This was one solo run. Only this scratch directory was written; no git command, repository mutation, other model, agent, or protected host was used.
+
+## Review addenda (14 September 2026, after the Opus review)
+
+Two lemmas used above without statement, both checked in
+`controller-uniform/review_oracle_wall_opus.py`.
+
+**Corner-chain reachability.** The regular corners run counterclockwise
+from A_0=(u,v) to A_k=(1/m) en_{1,0}(P)=(U,V) with every intermediate
+normal strictly between (rho_0,sigma_0) and (1,0) (Theorem 7.6(1) with
+Remark 5.12). Hence whenever A_0 differs from A_k,
+h_0 (V-v) - rho_0 (U-u) > 0 with h_0=-sigma_0. At (3,5), d=6 this
+removes the seven raw sieve survivors (6,15), (9,15), (9,21), (9,24),
+(12,21), (12,30), (15,27) and leaves (9,12), (15,21) off the top corner
+plus the three branches at (18,30), which is the table above.
+
+**Exclusion of the transformed corner (4,12) at d=6.** For the image of
+the (3,5) pair at d=6 under (x,y)=(X^2 Y, X^(-1)) one has
+(1/m) en_{1,0} = (6,18), and Theorem 7.11 permits A_0=(4,12); the
+reachability inequality from (4,12) to a right endpoint (6,e) demands
+e >= 21 while e <= 15, so (4,12) is excluded, as are (6,12) and (5,15)
+(Theorem 7.11) and (6,18) (no admissible A_0'); the transformed sieve
+therefore gives only (6,15), as stated.
+
+**Why the transfer is specific to (2,-1).** The map (x,y)=(X^2 Y, X^(-1))
+has Jacobian 1; the analogous map for (rho,-1) with rho different from 2
+has Jacobian X^(rho-2) and is not Keller-preserving. The (1,4) and (1,5)
+tables above therefore rest on the plain sieve only.
+
+**Two rows not independently re-derived.** The (1,5) top-corner rows
+(3,1,1) and (2,2,1) use a re-parametrisation that the review did not
+match symbol by symbol; they rest on the lane checker alone.
+

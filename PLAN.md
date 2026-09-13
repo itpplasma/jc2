@@ -44,9 +44,10 @@ Route (the corner machine). Every step is a theorem about one chart.
         resonances at tail indices 3,6,..,3m-3.        PROVED HERE (author)
     R5  Residual emptiness: the 3m-1 rows with kappa!=0 have no solution.
                     (2,3),(2,5),(2,7) PROVED HERE (audited); all odd n at
-                    m=2 AUTHOR PROOF under controller review; m>=3 OPEN
+                    m=2 PROVED HERE (audited 14 September); m>=3 OPEN
     R6  Coverage: every counterexample of the corner lands in the chart
-        (the bridge lemma).                       d=4 AUTHOR PROOF (bridge)
+        (the bridge lemma).      d=4 PROVED HERE (audited), conditional on R5
+                                 for every coprime (m,n): B>20 waits for H2
 
     JC2 = R2..R6 for every GGV corner, including the charts with alpha>1
     where R3 has no root-coordinate chart (section 3, H5).
@@ -68,15 +69,23 @@ PROVED HERE, independently audited (statement, note, graph id):
 - the (2,3), (2,5), (2,7) chart-system certificates
   (`chart-system-two-three-certificate.md`,
   `chart-system-two-five-seven-certificates.md`);
+- uniform (2,n) emptiness for every odd n, m=2, alpha=1
+  (`uniform-two-n-emptiness-author-proof.md`, direct-uniform-two-n-emptiness;
+  audited 14 September, repairs recorded in its header);
+- the uniform chart reduction for all m and the n=5 witness
+  (`uniform-chart-reduction-and-n5-witness.md`; audited 14 September);
+- the bridge lemma B>20, conditional on universal d=4 emptiness
+  (`bridge-lemma-b-greater-than-20.md`; audited 14 September with the
+  Makar-Limanov active-gcd input made explicit);
+- the GGV corner tables beyond Table 2 and the (3,5) d-range
+  (`ggv-corner-tables-beyond-table-two.md`; audited 14 September);
 - the two-ended dictionary, the gcd-16 corner record, the G1
   specialization obstruction, the local cusp lemma, descent-versus-cusp,
   the d=4 squarefree strata (obstruction records; inputs, not routes).
 
 AUTHOR PROOF, review pending:
-- uniform (2,n) emptiness (`uniform-two-n-emptiness-author-proof.md`);
-- the uniform chart reduction for all m and the n=5 witness
-  (`uniform-chart-reduction-and-n5-witness.md`);
-- the bridge lemma B>20 (`bridge-lemma-b-greater-than-20.md`);
+- the wall test on the Type II (3,5) chart, scope corrected to d=6
+  (`alpha-greater-than-one-cover-chart-test.md`);
 - the chart-polygon consequences and the square-root normal form
   (`chart-polygon-consequences.md`, controller);
 - the Delta=3 face classification and polynomial primitive root
@@ -89,15 +98,26 @@ OPEN: everything in section 3.
 
 ## 3. Blockers (chris: controller and Chris)
 
-H1. Uniform (2,n). Review `uniform-two-n-emptiness-author-proof.md` line by
-    line: re-derive Lemma T (a squarefree leading cubic of the root
-    excludes a nonconstant remainder) independently, check that the three
-    weights cover every configuration of the leading cubic including
-    repeated roots, replay n=9, and express the endgame in the square-root
-    normal form (F=(A-W/(2w))^2+E, W constant, E_1=0). Exit: status
-    PROVED-HERE-scoped with a written controller review, or the exact gap.
-H2. General m at d=4. The m-th root, 57 coefficients at m=3, resonant rows
-    at tail indices 3,6,..,3m-3. Seed: `chart-system-m3-reduction.md`, the
+H1. Uniform (2,n). CLOSED 14 September: independent review PASS, status
+    PROVED-HERE-scoped (audited). Finding to carry into H2/H3: the
+    mechanism is A linear in r, F quadratic in r, the completion
+    F=s^2+D with s=Mr+T, the residue condition forcing a triple root of M,
+    and pole orders; the shape "W constant and E_1=0" of the square-root
+    normal form is only half right (E_1=rY identically, Y_0 free). The
+    s-coordinate reduction (`s-coordinate-reduction.md`) states the
+    general-m form: under r-collapse (deg_r F=m in the shifted chart) the
+    residual system is exactly m-1 scalar equations in w.
+H2. General m at d=4. Reformulated 14 September through
+    `s-coordinate-reduction.md`: (i) prove r-collapse, deg_r F=m in the
+    shifted chart, for m>=3 (Lemma S holds for all m; Lemma T must be
+    iterated because at m=3 its first order gives only M | V); (ii) then
+    the residual system is m-1 explicit equations in w whose row 1 forces
+    a triple root of M by residues (proved under (i)), and the endgame is a
+    pole-order comparison in v=w-alpha with the m=3 novelty that D_1^3 and
+    D_0^2 can cancel at leading order. Computational control: msolve on
+    the exact (3,4) and (3,5) coefficient systems. Older description: the
+    m-th root, 57 coefficients at m=3, resonant rows at tail indices
+    3,6,..,3m-3. Seed: `chart-system-m3-reduction.md`, the
     (3,4) system reduced exactly to 84 equations in 32 variables with
     kappa!=0 (Groebner exceeded its limit), the (3,5) residual rows set up;
     the cube-root analogue of the square-root normal form is the first
@@ -117,11 +137,18 @@ H5. alpha>1. Tested on the Type II (3,5) chart
     polar (ord_w F=-3p/2), so F,G are Laurent and there is no polynomial
     descent; the toric chart is Laurent as well. H5 is therefore: extend
     R4/R5 to finite LAURENT systems (the pole-cleared weighted equation with
-    Euler corrections of the external note), starting with the (3,5)
-    corner (12,20), direction (2,-1), faces x^2(T-lambda)^10 and
-    x^2(T-lambda)^8(T-2lambda)^2, where the complete (2,3) Laurent systems
-    (116 and 270 parameters) are already constructed. Exit: the residual
-    negative rows eliminated to a contradiction or a solution.
+    Euler corrections of the external note), starting with the first LIVE
+    (3,5) corner: d=6, A_0=(18,30), A_0'=(3,0), direction (2,-1),
+    R=x^3(xy^2-lambda)^15, cover leading form U^3(U-lambda V)^15 (the d=4
+    corner (12,20) and its (2,3) Laurent systems are excluded by GGV's
+    weight-(2,-1) transfer, review of 14 September; rule: a (2,-1)
+    direction is never terminal without that transfer). Shape of the
+    computation: for fixed F the negative rows of G are a linear absorbing
+    block; eliminate them and keep only the connection between the
+    top-end resonances F^(-i/4) and the polar-face data, with kappa!=0 as
+    the affine forcing; the dual residue form omega_F=w dr/F_w on the
+    fibres is the geometric version. Exit: the residual negative rows
+    eliminated to a contradiction or a solution.
 H6. Coverage per chart family (the bridge lemma redone for each family).
 H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
     (section 7).
@@ -138,9 +165,9 @@ T1. Certificate replays. Rerun `solve_chart_system_two_three.py --all`,
     versions and times in `chris-wave-independent-reviews-20260913.md`.
 T2. GGV corner tables beyond Table 2. First delivery in
     `ggv-corner-tables-beyond-table-two.md` ((1,4): d=5, A_0=(5,20);
-    (1,5): d=6, corners (6,30) and (6,15); (3,5): d=6, (18,30)); remaining:
-    reconcile the (3,5) d-range with the wall test's d=4 corner (12,20),
-    extend to coordinate sum 40, one SymPy certificate per row, both
+    (1,5): d=6, corners (6,30) and (6,15); (3,5): d=6, (18,30)), reviewed
+    14 September (PASS; the (3,5) d-range is settled: d=3,4,5 excluded,
+    d=6 first survivor). Remaining: extend to coordinate sum 40, one SymPy certificate per row, both
     branches kept where they occur, then the controller review.
 T3. Descent per chart. For the thirteen Delta=3 types with alpha=1
     (`delta-three-maximal-face-classification.md`) prove polynomiality of
@@ -151,12 +178,16 @@ T4. Finite systems for the next charts. The analogue of
     equals the corner weight, leading forms from T2, w-depths, row bounds,
     forced slices; set up the smallest (m,n) system explicitly. No
     exclusion claimed.
-T5. Formal-ready extraction. Write every identity of the three
-    certificates (the chain identities, the Nullstellensatz cofactors, the
-    row identities J(F,G)=...) into machine-readable files under
-    `research/general-pq-carry-20260911/formal/` with a checker that
-    verifies each by expansion, so that jc2-formal can kernel-check them
-    with `ring` or `linear_combination` without re-deriving anything.
+T5. Formal-ready extraction. DELIVERED 14 September (Opus):
+    `research/general-pq-carry-20260911/formal/identities/` holds the
+    (2,3), (2,5), (2,7) certificates as 218 ring identities with
+    dependency chains and Lean sketches, verified by expansion by
+    `verify_identities.py` (imports nothing from the reproducers); 26 side
+    conditions (degree and support hypotheses, exhaustiveness, pole
+    orders, the triple-root step) are listed as not expressible by
+    expansion. Per the Lean timing rule of section 5 nothing goes into
+    jc2-formal yet; the uniform (2,n) theorem, now audited, is the paper
+    statement these identities would support.
 T6. Literature. Polynomial pairs with monomial Jacobian J(F,G)=r^a w^b,
     polynomial parts of fractional powers (Magnus; Lee and Li, Magnus
     revisited IV; GGV 1406.0886): exact statements and what they do and do
@@ -200,14 +231,17 @@ is never touched. Every new theorem's axioms are recorded in
          w=1/y as substitution on MvPolynomial (Fin 2) C, the Jacobian
          identity J_(r,w)=-kappa*w, the descent ring as a subalgebra, the
          degree and w-depth bounds.               starts after T4/T5 data
-    F-B  JC2Formal/Corner/Certificates.lean: the (2,3), (2,5), (2,7)
-         emptiness certificates as kernel-checked identities from T5, only
-         if they remain load-bearing base cases after H1 (Gate F);
-         otherwise dropped.
+    F-B  DROPPED 14 September (Gate F resolved): H1 is audited and its
+         scope (m=2, every odd n) contains the (2,3), (2,5), (2,7) cases,
+         so the certificates are no longer load-bearing. T5's identity
+         files stay as regression controls and as the template for F-D
+         (the m-independent identity families, the completion F=s^2+D,
+         the residue and pole lemmas); their 26 side conditions are the
+         obligations `ring` cannot discharge.
     F-C  JC2Formal/Corner/GGVCorner.lean: the literal-chart corner theorem
          with GGV Theorem 7.11 and Propositions 5.20, 6.1(9) as EXACT
          interface hypotheses (Phase I literature boundary); Phase II
-         formalizes GGV's corner theory.         starts when H1 is reviewed
+         formalizes GGV's corner theory.  H1 reviewed; starts when H2 lands
     F-D  JC2Formal/Corner/UniformResidual.lean: H1, H2, H3 as proved.
     F-E  Front end and bridge lemma (Abhyankar-Moh inputs as interfaces),
          then the producer.                          starts after H3 and H5
@@ -327,9 +361,18 @@ obstruction; the two-ended dictionary
 ## 8. Calibration
 
 Published boundary: GGV B>=16 with B=16 or B>20 (J. Algebra 2017); Moh
-deg<=100, Nguyen 2025 deg<=104 (total degree); GGHV 2022 deg>=125 except
-the shape (2,7,8,12); mu>=5 (Orevkov, Domrina); no published exclusion of
-any B=16 shape. The (2,7) certificate (degrees (32,112)) is the first
+deg<=100, Nguyen 2025 deg<=104 (total degree); GGHV 2022 (arXiv:2204.14178)
+discards every degree pair with maximum below 125 except (72,108), whose
+surviving chart shape is (2,7,8,12); mu>=5 (Orevkov, Domrina); no
+published exclusion of any B=16 shape. Package T6
+(`literature-monomial-jacobian-20260914.md`): there is no classification
+of plane pairs with a monomial Jacobian (every Keller pair pulled back by a
+monomial map has one); the fractional-power literature (generalized Magnus
+formula, Hurst-Lee-Li-Nasr, GGV arXiv:1406.0886) assumes a constant
+Jacobian and records that zero-dimensionality of such systems is not
+emptiness and that the lower Magnus constants carry the obstruction; the
+fold-map results (Farnik-Jelonek-Ruas) need properness and do not apply;
+no new complex degree bound in 2026. The (2,7) certificate (degrees (32,112)) is the first
 excluded case beyond these bounds. B>20 would be the first improvement of
 GGV's corner result since 2017 and the first output of the machine; it is
 not JC2, and nothing in this file claims otherwise.

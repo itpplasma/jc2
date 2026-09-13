@@ -185,3 +185,15 @@ W constant and E_1=0 for every n, and (ii) the residual constraints on
 (A_2,A_1,A_0,E_0) then have no polynomial solution for kappa!=0, uniformly
 in n. Neither is proved here.
 
+*Correction (14 September, from the review of the uniform (2,n) proof):
+E_1=K+WA_2=rY identically, before and after the shift w_old=w+r. The
+uniform proof (`uniform-two-n-emptiness-author-proof.md`, now audited)
+establishes conjecture (i)'s "W constant" half for every odd n and does
+NOT establish "E_1=0": Y_0 remains free to the end, and no shift
+w->w+mu r removes rY_0. "E_1=0" holds in the fixed-n certificates only in
+their own r-dependent coordinates. The uniform mechanism is instead: A
+linear in r, F quadratic in r, the rational completion F=s^2+D with
+s=Mr+T, the residue condition on 1/M^2 forcing a triple root, and pole
+orders. H2 and H3 should generalize that shape (see
+`s-coordinate-reduction.md`), not "W constant and E_1=0".*
+
