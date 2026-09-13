@@ -107,3 +107,34 @@ weight. For the Laurent case the polar faces contribute their own
 repeated factors (the effective root's pole term -4c^3 w^(-3)). This is
 the statement to prove; the next two steps test it on the saved (3,4)
 system and on the Type II (2,3) Laurent system.
+
+## 6. Step 2 (14 September, 00:50): the mechanism on the reduced (3,4) system
+
+Scripts in `controller-uniform/` (exploratory, not certificates). Findings:
+
+1. In the lanes' shifted coordinates (w_old=w+r) the root's weighted faces
+   at m=2 are the corner cube -v^3 or a constant at every weight tested
+   except mixed weights such as (3,2), where M=e-v^3 is squarefree; the
+   m=3 tail mechanism behaves as predicted (the tail's leading remainder
+   R=rem(V^k, M^(3k-n)) vanishes exactly when M divides the digit V).
+2. On the generic stratum of the reduced (3,4) parametrization
+   (`formal/m3/final_reduced_m3n4.json`, 32 variables) the Newton polygon
+   of F has vertices (0,0),(9,0),(3,9),(0,6); the two genuine edges have
+   faces -(v^3-e)^3 (normal (3,2)) and -v^6(v+1)^3 (normal (-1,1)), both
+   cubes already, and the horizontal and vertical edges carry no Lemma S
+   condition (their face Jacobian vanishes identically; that is where the
+   row equations live). So Lemma S adds nothing on the generic stratum.
+3. Lemma T at the squarefree edge (3,2): the remainder E=AB+C has face
+   V=y_2 v (v^3-e) = y_2 v M, already divisible by M, so the top tail term
+   vanishes identically and Lemma T adds nothing at first order either.
+   The obstruction sits in the NEXT weighted orders of the remainder and
+   of the binomial tail: an iterated face analysis (the automated form of
+   the lanes' manual top-block eliminations P5..P12). Wall for a quick
+   test; the iterated procedure is the correct next tool for H2.
+
+Consequence for the conjecture of section 5: it is consistent with (2)
+and (3) (the remainder at the squarefree face is a multiple of the face)
+but it is not yet a proof mechanism at m=3: one must show that the
+second-order faces of the remainder are forced too. Step 3 (Laurent
+Type II) is next.
+
