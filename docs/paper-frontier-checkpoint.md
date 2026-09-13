@@ -1,3 +1,5 @@
+> Superseded on 14 September 2026: this is the paper-frontier checkpoint of the earlier direct route, retained as a record. The live plan is `PLAN.md` (the corner machine); the live obstruction records are the notes cited there.
+
 # Paper frontier checkpoint
 
 9 September 2026. Input `fd6f1900c69abab43d0746c3bfc4950ad52b03a7`.

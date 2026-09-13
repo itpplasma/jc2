@@ -1,10 +1,17 @@
 # Local boundary cusp lemma in the cubic chart
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot), controller line-by-line
-reconstruction PASS; independent audit in progress.** Scope: the chart
-identity J_{r,w}(F,G)=-kappa*w for polynomials F,G, i.e. the actual cubic
-chart r=xy^3-cy, w=1/y of a hypothetical counterexample, with the monic
-r-degree and depression bounds of the immersed reductions. Nothing here
+13 September 2026. **PROVED HERE at the stated chart scope; independent
+Astra/max audit PASS (541 fresh checks), recorded in
+`chris-wave-independent-reviews-20260913.md`.** Scope: the chart identity
+J_{r,w}(F,G)=-kappa*w for polynomials F,G, i.e. the actual cubic chart
+r=xy^3-cy, w=1/y of a hypothetical counterexample, with the monic r-degree
+and depression bounds of the immersed reductions. Standing hypothesis added
+at the audit's request: the boundary germ (f,g) is nonconstant at the
+common derivative zero, i.e. f' and g' are not both identically zero, so
+the common order h is finite; monic f,g of degrees p,q>=2 satisfy this
+automatically. The strict degree bound on the multiplier L uses the
+positive-row bound deg F_1<=p-2 supplied by depression of the full
+r-polynomial, not boundary depression alone. Nothing here
 excludes cusps; the lemma pins the cusp obstruction to one polynomial
 multiplier L and supplies an exact hostile chart family. Original
 unrestricted JC2 remains OPEN.
@@ -226,6 +233,24 @@ to the one-cusp example. At r=0 its new second and third rows are G_2(0)=b lambd
 
 These chart examples are not original polynomial Keller counterexamples. For example, in the single-cusp family with r=xy^3-cy and w=1/y, F becomes (xy^3-cy)^(h+1)+lambda/y, which has a pole at y=0. Original polynomial descent fails explicitly. No conclusion about actual-source admissibility follows from satisfying chart rows and r-degree bounds.
 
+## Verification prediction and scope
+
+Before running check.py, the predicted outcomes are: all four symbolic coefficient formulas agree with direct differentiation; (10) has exactly the stated full determinant for symbolic coefficients in d; the one-cusp examples have all three first-row zero strata after target changes, the predicted local degrees, and nonzero sheared higher rows. The script will print PASS or FAIL and return a failing exit status for any failed equality. The universal claims above rest on the algebraic and analytic proofs, not on the finite examples.
+
+OPEN: A condition from the original cubic source that excludes the retained L and d, or proves sufficient polynomial descent/regularity for a further reduction. Neither the local cusp lemma nor the chart degree bounds construct that condition. The finite-normalization assumption in the trace note is not among this task's hypotheses; its sharper conditional bound D0<=p-2 is therefore not available here.
+
+Verification completed: `python3 check_local_boundary_cusp_lemma.py` returned exit status 0, with **PASS: 43 checks; 0 failures**. The generic quartic divisor check is symbolic in all its lower coefficients; additional checks retain repeated roots, both vanishing first-row components, and arbitrary nonzero higher-row values. These checks do not assert original-source polynomial descent or replace the written proofs.
+
+## Ported from the max branch (commits 7d7547d and f40f40c, 13 September 2026)
+
+The following two controls were written on `origin/max` against the imported
+copy of this note and are ported verbatim; the companion checker gained the
+corresponding checks (PASS: 52 checks). They sharpen the obstruction: no
+finite row depth and no formal completion can kill the multiplier L; the
+proof must use the complete descent ideal globally, especially at
+t=r*w=-c (the line x=0), together with finite support and the rectangle
+bounds.
+
 ## Original-polynomial finite-row hostile control
 
 Original polynomiality by itself still does not kill the multiplier at any
@@ -274,11 +299,5 @@ or in the completion does not imply global `Phi_h` divisibility: divisibility
 by `t+c` is not closed under this coefficientwise limit. A successful descent
 argument must use finite support and the rectangle bounds globally, especially
 at `t=-c`.
-
-## Verification prediction and scope
-
-Before running check.py, the predicted outcomes are: all four symbolic coefficient formulas agree with direct differentiation; (10) has exactly the stated full determinant for symbolic coefficients in d; the one-cusp examples have all three first-row zero strata after target changes, the predicted local degrees, and nonzero sheared higher rows. The script will print PASS or FAIL and return a failing exit status for any failed equality. The universal claims above rest on the algebraic and analytic proofs, not on the finite examples.
-
-OPEN: A condition from the original cubic source that excludes the retained L and d, or proves sufficient polynomial descent/regularity for a further reduction. Neither the local cusp lemma nor the chart degree bounds construct that condition. The finite-normalization assumption in the trace note is not among this task's hypotheses; its sharper conditional bound D0<=p-2 is therefore not available here.
 
 Verification completed: `python3 check_local_boundary_cusp_lemma.py` returned exit status 0, with **PASS: 52 checks; 0 failures**. The generic quartic divisor check is symbolic in all its lower coefficients; additional checks retain repeated roots, both vanishing first-row components, arbitrary nonzero higher-row values, and the original-polynomial finite-row control. These checks do not assert original-source polynomial descent or replace the written proofs.

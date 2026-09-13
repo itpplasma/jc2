@@ -1,3 +1,5 @@
+> Superseded on 14 September 2026: this is the obstruction catalogue of the earlier direct route, retained as a record. The live plan is `PLAN.md` (the corner machine); the live obstruction records are the notes cited there.
+
 # Exact failed implications and surviving consumers
 
 9 September 2026. This records mathematical scope, not a proof of nonexistence of a solution. PLAN.md owns current status. The terminal four-identity statement is unchanged.

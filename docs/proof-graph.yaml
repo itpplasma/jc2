@@ -204,10 +204,10 @@ nodes:
     status: PROVED-HERE-scoped
     review: independent-PASS including all cubic multiplicities, rational-generator descent, original polynomiality and global degree-sum minimality
     files: [research/general-pq-carry-20260911/rational-cubic-right-factor-reduction.md, research/general-pq-carry-20260911/check_cubic_right_factor_controls.py]
-    sections: [1, 2, 3, 4, 5, 6]
+    sections: [1, 2, 3, 4]
     depends_on: [direct-gap-two-polynomial-root-and-cubic-slope, direct-active-gap-two-finite-source-model, direct-actual-signed-strip-interface]
     result: every proper rational right factor over C(R) is excluded or, in the quadratic triple-root case, yields a genuine polynomial Keller counterexample with degree sum strictly below 4*(p+q); global minimality therefore forces C(R,P,Q)=C(x,y)
-    boundary: no membership R in C(P,Q) or general Jac=w classification follows; the exact original descent ring is retained, the primitive critical-degree (4,10) control fails that descent, and Laurent coordinate changes or denominator clearing do not supply a strict degree reduction
+    boundary: no membership R in C(P,Q) or general Jac=w classification follows; the exact original descent ring is retained, and the primitive critical-degree (4,10) control fails that descent
   - id: direct-immersed-source-cyclic-reduction
     status: PROVED-HERE-scoped-independent-audit
     review: two independent-PASS reviews of complete cyclic invariance, composite affine orbit, nontrivial eigencharacter, pole degree, strict ordinary degree and noninvertibility; actual triple-source transfer checked
@@ -357,12 +357,6 @@ nodes:
     result: every actual finite-valued escaping divisor maps to a component of the reduced full-moment support; in the active cubic sector the split marked residue layer is explicit, and the triple-root original-y trace is kappa*dy/y, forcing an opposite missing residue at x=infinity,y=0
     obstruction: the integralized Magnus principal part is C[P]-torsion while the horizontal full-moment target is C[P]-torsion-free; only the unmarked z^(-1) packet moment cancels under conjugate trace, while distinct target poles retain the full z-dependent witness, so no direct module identification exists
     boundary: at a residue-contributing opposite place `(p-1)r+2b+l<=0`; exact equality includes a subleading unit index j>=0; regular R forces polar Q, while finite Q leaves polar R and polar x, so no transverse regularity, proper factor, degree reduction, or general g*Delta>2 exclusion follows from the trace
-  - id: direct-dicritical-contact-filter-hostile-control
-    status: PROVED-HERE-scoped
-    files: [research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md, research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py]
-    depends_on: [direct-dc2-full-moment-boundary-transfer]
-    result: an explicit cubic-like original-plane local model satisfies all negative-order determinant contact equations and has finite nonconstant target residues, while J_xy=xi is only a nonconstant generic unit
-    boundary: contact cancellation and local target regularity do not replace the full global constant-Jacobian identity; no dicritical attachment or JC2 counterexample is asserted
   - id: direct-residual-transverse-regularity-producer
     status: OPEN
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
@@ -374,17 +368,19 @@ nodes:
     conductor_obstruction: cubic-target-ring-descent-obstruction.md closes the conductor route at the target-ring bridge; finite C[x,R]-order data and its different do not imply R in C[P,Q], R in Frac(C[P,Q]), or target properness
     finite_target_obstruction: in the actual cubic model the w=1/y valuation has v(x)=2, v(R)=0, v(y)=-1 while P,Q are integral over C[x,R], so C[x,y] is not finite over C[P,Q,R]; quasi-finite unramified birationality cannot be upgraded to properness here
     boundary_transfer_obstruction: source-infinity and endpoint orders do not imply v_E(D_P^K(V))>=0 at the affine Kummer divisor over P=0; the auxiliary P=u*v-1 control has positive boundary orders and v_E(D_P^K(Y))=1-p*K<0
+    specialization_obstruction: escaping-divisor-kummer-specialization-obstruction.md (Sol audit PASS); g1-global-comparisons-tested.md (author proof, audit pending) tests the norm/trace, whole-line residue and integrality constructions and finds none closes (GAP), with the proved obstruction that regular character weights cannot detect the highest detector mode shows the detector is a constant on every geometric generic fibre and etale-unramified at E, that every local C[[Y,t]]-linear map from E-principal parts (t-torsion) to F-principal parts (t-torsion-free) is zero, and that invariant marked data cannot output a forbidden character; the missing bridge is a global, non-tautological comparison using the complete polynomial Q
     affine_modification_obstruction: reviewed surface N=C[x,xy,xy^2,xy^3-cy] has div_N(x)=F+2E, Cl(N)=Z[E], and K_N~E matching div_N(dP wedge dQ)=E; class balance supplies no cubic contradiction
     full_moment_frontier: direct Magnus module identification remains impossible by C[P]-torsion; actual reciprocal-source traces now give a primitive y equation with all missing-prime factors, while opposite first-bounded and simple-root charts have exact restrictions; eliminate surviving repeated/Q-polar configurations or construct a full smaller Keller pair
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
-    execution: primary-global-proof-task
+    execution: PARKED-FALLBACK-H7 (PLAN section 7; the corner machine bypasses G1 on the charts it covers)
   - id: direct-coupled-source-digit-producer
     status: OPEN
     files: [research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md, research/general-pq-carry-20260911/g0-newton-magnus-bifiltration.md, research/general-pq-carry-20260911/scalar-carry-flux-invariant.md]
     depends_on: [direct-full-d-adic-state, direct-full-carry-residue-inverse, direct-finite-source-initial-fibre-reconstruction, direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-all-polar-effective-root, direct-horizontal-corner-contact, direct-horizontal-cubic-double-root-exclusion, direct-immersed-source-cyclic-reduction, direct-immersed-squarefree-keller-reduction, direct-g2-delta2-higher-root-reduction, direct-balanced-squarefree-gcd-two]
     missing: uniform scalar-flux exclusion or degree loss for the explicit multimode source ideal with all moving-D, endpoint, singular and zero/discriminant strata; full-window source-line kernel is now proved
+    forcing_multiplier_obstruction: effective-root-characters-and-forcing-multiplier.md (author proof, audit pending); g0-explicit-source-ideals-and-containment.md (author proof, audit pending) writes the complete ideals explicitly and refutes the containment when zero flux is allowed (uniform control H=X^alpha Y^beta+bY, P=H^p+aH^(p-1), Q=H^q), leaving the nonzero-flux containment open isolates the exact missing equation partial_t(Q_f^(-1) S_force)=0, proves it impossible on an actual rational source pair (scalar-multiplier boundary lemma), and gives an all-p exact local hostile family along which every proposed complexity (source characters, window areas, characteristic exponents, multiplier degree) is constant
     boundary: the primitive full-system and active-gcd family exclusions do not close arbitrary noncoprime production
-    execution: independent-producer-route
+    execution: PARKED-FALLBACK-H7 (PLAN section 7; the corner machine bypasses G0 on the charts it covers)
     primitive_closure: direct-primitive-full-system-exclusion closes the complete stated primitive saturated system
     source_family_closure: the active-gcd consumer excludes all d=1 and the universal left-face theorem excludes every Delta=1, with no component-degree gcd restriction
     produced_source_input: kappa0=0, monomial endpoints, 1<=g<d, Delta>=2, all-polar local roots and R=(P^(g/p))_+ in C[x,y] with the same finite source normalization; alpha>1 or g>1 forces pure opposite leading edges; every Delta=2 has a polynomial primitive root and the two classified face types, while active gap two has only squarefree or triple-root cubic models with C(R,P,Q)=C(x,y)
@@ -545,12 +541,195 @@ nodes:
     result: in every surviving primitive balance, Phi is zero or divisible by G and the retained third minor forces T^2|D; hence 5deg(r)>2g, 5deg(n)>4g and 5deg(q)>3g; all squarefree-D and normal-degree <=4g/5 classes are excluded without a jet gap
     boundary: superseded for the full primitive system by direct-primitive-full-system-exclusion; the nonprimitive/general-p:q P0, P1 and unrestricted chart interface remain OPEN
   - id: direct-local-boundary-cusp-lemma
-    status: AUTHOR-PROOF-review-pending
-    review: controller line-by-line reconstruction PASS; independent audit in progress
+    status: PROVED-HERE-scoped
+    review: independent Astra/max audit PASS (541 checks) with a statement-scope repair (finite h); recorded in chris-wave-independent-reviews-20260913.md
     files: [research/general-pq-carry-20260911/local-boundary-cusp-lemma.md, research/general-pq-carry-20260911/check_local_boundary_cusp_lemma.py]
     depends_on: [direct-immersed-source-cyclic-reduction, direct-cubic-actual-field-trace-polynomial]
     result: in the chart J_rw(F,G)=-kappa*w a common zero of f',g' of orders h1,h2 has |h1-h2|<=1, first-row Wronskian -kappa, image branch of multiplicity h+1 with Puiseux pair (h+1,h+2) and local degree h+2; globally F_1=L*U, G_1=L*V with d=gcd(f',g'), kappa+L^2*S=2d(F_2*V-U*G_2), gcd(d,LS)=1, deg L<=deg d-1, total cusp order at most min(p-1,q-1), no common polynomial right factor of degree above one
-    boundary: the exact chart family F=f+lambda*w, G=g+lambda*(q/p)*r*w with f'=p*d, g'=q*r*d has J=-kappa*w and attains total cusp order p-1 but has the pole lambda/y in original coordinates; finite-row approximants and the all-row z-adic completion retain L!=0 while failing global A-membership, so the missing input is finite-support descent at t=-c or a genuine degree reduction
+    boundary: the exact chart family F=f+lambda*w, G=g+lambda*(q/p)*r*w with f'=p*d, g'=q*r*d has J=-kappa*w and attains total cusp order p-1 but has the pole lambda/y in original coordinates; the missing input is original polynomial descent of the multiplier L, which no chart row supplies
+  - id: direct-squarefree-leading-data-d4
+    status: PROVED-HERE-scoped
+    review: independent Sol audit PASS at the leading-data scope; recorded in chris-wave-independent-reviews-20260913.md
+    files: [research/general-pq-carry-20260911/squarefree-cubic-leading-data-d4.md, research/general-pq-carry-20260911/check_squarefree_leading_data_d4.py]
+    depends_on: [direct-low-leading-root-budget, direct-horizontal-cubic-double-root-exclusion]
+    result: at d=4 the squarefree cubic leading data admit exactly thirteen multiplicity strata, three with Kummer degree two (4*lambda in (0,2,10),(2,2,8),(0,6,6)) and ten with Kummer degree four, each with an explicit (tau,H,C,A_p,B_q) normal form and nonzero cubic discriminant; the five triples containing lambda=1 and the integral cube are excluded
+    boundary: the d=2 half-integer exclusion does not apply at d=4 and no other reviewed condition removes a stratum; cusp compatibility of every stratum remains OPEN; immersed strata are already reduced
+  - id: direct-descent-versus-boundary-cusp
+    status: PROVED-HERE-scoped
+    review: independent Sol audit PASS after one scope repair (T3 restricted to the triple-root chart); recorded in chris-wave-independent-reviews-20260913.md
+    files: [research/general-pq-carry-20260911/descent-versus-boundary-cusp.md, research/general-pq-carry-20260911/check_descent_versus_boundary_cusp.py]
+    depends_on: [direct-local-boundary-cusp-lemma, direct-cubic-right-factor-degree-reduction]
+    result: exact diagonal descent equations for weights -1,-2,-3 in the descent ring A=C[r,rw,w(c+rw),w^2(c+rw)]; A[(c+rw)^-1]=C[r,w][(c+rw)^-1], so descent imposes no local condition at the boundary cusp; W_N=w(1-(-rw/c)^N) lies in A and agrees with w to order N, so descended cusp pairs satisfy any finite number of Jacobian rows with a nonzero full remainder; every P=f(xy^3-cy)+x*B(y) with c!=0, deg f>=2, deg B<=2 has a critical point; the displayed (4,6) boundary family is excluded
+    boundary: descent has NOT been shown to force L=0; in the literal triple-root chart the unsupported step is full diagonal descent plus all Jacobian rows plus the degree budget implies no nonconstant d with d | kappa+L^2 S; the squarefree stratum needs its own chart-specific descent and coefficient-cover conditions; any proof must be global, not finite-row or local
+  - id: direct-type-one-pole-exclusion
+    status: PROVED-HERE-scoped
+    review: independent Astra-max audit PASS at the Type I scope relative to the two banked source theorems (lane R5, 90 fresh oracle checks, recorded in chris-wave-independent-reviews-20260913.md); controller arithmetic check of the resonance coefficient PASS
+    files: [research/general-pq-carry-20260911/type-one-pole-exclusion-moving-chart.md, research/general-pq-carry-20260911/check_type_one_pole_exclusion.py]
+    depends_on: [direct-g2-delta2-higher-root-reduction, direct-all-polar-effective-root]
+    result: in the moving source chart r=z/t, w=t^2 the Type I model gives monic polynomials calP,calQ in C[t,z] with calP(0,z)=(z^2+a)^(p/2) and the weighted identity t*J(calP,calQ)-p*calP*calQ_z+q*calP_z*calQ=2*kappa*t^(p+q+3); the resonant coefficient t^(p+q+3)*T^(-p-3) in the monic root coordinate T equals -3*kappa*a^2/(4p) and must vanish, so a=0 for every even p,q
+    boundary: author proof pending audit; uses the banked all-polar pole equivalence and v(Q)=(q/p)v(P); Type II's analogous resonance coefficient is zero and gives no exclusion; Type I cusps at a=0 remain OPEN
+  - id: direct-two-ended-dictionary-global-budget
+    status: PROVED-HERE-scoped
+    review: independent Sol audit PASS at the bounded scope (lane R6, fresh oracle; recorded in chris-wave-independent-reviews-20260913.md); conditional on the AUTHOR PROOF normalization-budget and Picard inputs, which the audit composed but did not re-prove
+    files: [research/general-pq-carry-20260911/two-ended-dictionary-and-global-budget.md, research/general-pq-carry-20260911/check_two_ended_dictionary.py]
+    depends_on: [direct-actual-source-finite-target-attachment, direct-actual-target-magnus-contact-budget, direct-g2-delta2-higher-root-reduction, direct-opposite-terminal-cluster-transfer, direct-cubic-actual-field-trace-polynomial]
+    result: at an x=0 escaping divisor the target ramification is rho=e+ord_t(partial_s y)>=e-h+1>=2 and the residue dictionary is delta_i=(p/g)m_i, f_i*m_i=ell_i, M_i=(d/g)m_i; the assembled budget, Hurwitz and Picard identities give stratum-wise lower bounds mu>=3 (cubic, Type I a=0), mu>=6 (Type I a!=0, Type II eta=0), mu>=9 (Type II eta!=0), N_int=0 under pure x edges, and the H-correction of ramification-two lines without finiteness
+    boundary: no contradiction follows; the proposed inequality f>=2 was false (ell=1 forces f=1) and extra finite-Q ramification cannot be removed to get mu<=p+2; the opposite-end coefficients, image degrees, covers, point corrections and nu_P remain uncontrolled; feasibility witnesses are arithmetic, not realizable maps
+  - id: direct-gcd16-corner-normalization-and-controls
+    status: PROVED-HERE-scoped
+    review: independent Sol audit PASS at the explicitly conditional, nonterminal scope (lane R7, 36 fresh oracle checks, recorded in chris-wave-independent-reviews-20260913.md); the GGV faces remain an assumption until the normalization theorem is supplied (web-enabled lane MC-10); ggv-normalization-dictionary.md (primary source) shows the minimality mismatch is void at d=4 and pins the remaining bridge to the existential Corollary 5.21 normalization
+    files: [research/general-pq-carry-20260911/gcd16-corner-normalization-and-controls.md, research/general-pq-carry-20260911/check_gcd16_corner_controls.py]
+    depends_on: [direct-squarefree-leading-data-d4, direct-local-boundary-cusp-lemma, direct-descent-versus-boundary-cusp, direct-dc2-full-moment-boundary-transfer, direct-cubic-actual-field-trace-polynomial]
+    result: the quoted GGV B=16 shape lacks its quantified hypotheses and uses a different minimality, so it is not yet attached to the chart; if both faces hold in literal coordinates then [x^p]P=y^(3p), forcing the triple-root stratum; conditional opposite restrictions res(xy^4)=lambda0, v(R)=-v(y), sum_B b_B d_B k_B<=2; two exact hostile controls, including a (32,48) near-Keller pair satisfying faces, descent, field identities and the row-one cusp congruence but failing the determinant at w^2
+    boundary: no gcd-16 exclusion and no smaller Keller pair; faces, field attachment, polynomial descent and the row-one congruence do not supply the missing bridge, which must use the full determinant with the actual trace/global coefficients
+  - id: direct-escaping-divisor-kummer-specialization-obstruction
+    status: PROVED-HERE-scoped
+    review: independent Sol audit PASS at the obstruction-and-scope level (lane R8, fresh oracle; recorded in chris-wave-independent-reviews-20260913.md); the local model (T3) is conditional on the Nguyen adapter making E finite over the P-line
+    files: [research/general-pq-carry-20260911/escaping-divisor-kummer-specialization-obstruction.md, research/general-pq-carry-20260911/check_escaping_divisor_kummer_specialization.py]
+    depends_on: [direct-finite-transverse-pole-detector, direct-finite-magnus-integral-source-cover, direct-dc2-full-moment-boundary-transfer, direct-opposite-terminal-cluster-transfer]
+    result: the transverse detector D_P^K(V) is a constant on every geometric generic fibre and has order zero at every extension of the escaping divisor E (finite etale there) while it has a pole at the Kummer divisor F, so its pole creates no extra place at infinity; target translation P->P-a transports the whole packet with b_q=a_q, b_(-p)=a_(-p) and admissible endpoints; in the common local model C[[Y,t]] every linear map from E-principal parts to F-principal parts is zero and equivariant maps of invariant marked data give no forbidden character; nonvanishing of the forbidden projector is automatic from p not dividing q and a_q!=0
+    boundary: no residual-specific G1 producer; the rational Keller control r=xy^3-y, P0=r^4+r, Q0=r^6-1/(2(4r^3+1)y^2) has Jacobian one, an escaping end with finite target values (4,6) and a marked third derivative vanishing at r=0 but nonpolynomial Q0; the first unsupported implication is a global non-tautological comparison between the marked horizontal residue along E and the Kummer character at F using the complete polynomial Q
+  - id: direct-effective-root-characters-forcing-multiplier
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (MC-9 lane, Astra one-shot, self-audited, 78 exact checks)
+    files: [research/general-pq-carry-20260911/effective-root-characters-and-forcing-multiplier.md, research/general-pq-carry-20260911/check_effective_root_forcing_multiplier.py]
+    depends_on: [direct-full-carry-residue-inverse, direct-finite-source-initial-fibre-reconstruction, direct-all-polar-effective-root]
+    result: every complete Magnus term has trivial full source-deck character and the literal effective-root window has zero Newton area, so neither is a decreasing invariant; the forcing defines a canonical polynomial multiplier M=rem_(A_t)(Q_f^(-1)S_force/c) with deck character 1 and Euler defect Delta*rem(M*A_z); under the actual rational source hypotheses with nonzero flux and 0<Delta<beta, M cannot be t-independent, so the exact extra equation partial_t(Q_f^(-1)S_force)=0 would close G0; an all-p exact local family (q=2p-1, D=t^2+b/(H_2 s^2), A=D^p+st, U=A^(q/p)+bA^(-1/p)) has full scalar window, J=2p*eta, M=(4pb/eta)tD^(p-2) and constant complexity along its source branch
+    boundary: no G0 producer; the hostile family has z=H_3 s^3/eta (no rational-source descent) and active gcd 1, so it is not an actual residual packet; the first unsupported inference is the containment of partial_t T=0 in the canonical, degree and marked ideals, or an admissible transformation lowering deg_t M
+  - id: direct-ggv-normalization-dictionary
+    status: AUTHOR-PROOF-review-pending
+    review: primary-source quotation (arXiv:1401.1784v3, PDF and TeX agree) plus exact arithmetic checks; independent audit pending
+    files: [research/general-pq-carry-20260911/ggv-normalization-dictionary.md, research/general-pq-carry-20260911/check_ggv_normalization_dictionary.py]
+    depends_on: [direct-gcd16-corner-normalization-and-controls]
+    result: GGV's B is the minimum degree gcd over counterexamples, so a literal cubic d=4 pair (gcd 16) is GGV-minimal and the minimality mismatch is void at d=4; corner dictionary m=p/d, n=q/d, A_0=(alpha d,beta d); in Corollary 7.13's own coordinates [x^(4m)]P=lambda_P y^(3p); the corollary is existential through the Corollary 5.21 normalization (Proposition 4.7's unspecified automorphism, then the y-translation of Proposition 5.20), the automorphism can change the Newton polygon and [x^p]P (exact shear example), the translation preserves root multiplicities
+    boundary: Corollary 7.13 alone does not force [x^p]P=y^(3p) in the repository chart (REFUTED as stated); OPEN whether the literal d=4 pair satisfies the Corollary 5.21 successor condition or the automorphism can be chosen as a y-translation; no squarefree stratum excluded unconditionally
+  - id: direct-delta-three-face-classification
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (MC-7 lane, Astra one-shot, self-reviewed, 214 exact checks)
+    files: [research/general-pq-carry-20260911/delta-three-maximal-face-classification.md, research/general-pq-carry-20260911/check_delta_three_face_classification.py]
+    depends_on: [direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-all-polar-effective-root]
+    result: for Delta=3 the maximal left face belongs to exactly one of ten K=1 or three K=2 resonance types (rational-slice ODE with integer pole orders and simple level zeros), alpha*delta=3h-K, beta*delta=3e-K, delta|2g for K=1 (even delta not dividing g possible) and odd delta|g for K=2; the primitive root D=(P^(1/p))_+ is polynomial in every type including the equality case (xy^4-cy^2)^p; the chart (D,1/y) is birational iff alpha=1; GGV corners (1,4),(2,5) compatible, (2,7,8,12) has Delta=5
+    boundary: face-equation and root statements only; no Keller reduction, exclusion or realization; polynomial D does not give polynomial chart transforms (control (xy^4-y^2)^2+y^3+y+1); Jacobian-zero composition controls satisfy every face statement
+  - id: direct-ggv-literal-chart-corner-theorem
+    status: PROVED-HERE-scoped
+    review: independent Astra-max adversarial audit PASS (lane R-A, fresh oracle with 386 exact assertions, every GGV statement re-quoted from the v3 TeX; verdict that no unaudited AUTHOR PROOF premise is used, since the coefficient condition [x^p y^(3p-1)]P=0 and the strict signed-strip endpoint come from independently reviewed sections of the front-end and root-trace notes); recorded in chris-wave-independent-reviews-20260913.md
+    files: [research/general-pq-carry-20260911/ggv-literal-chart-corner-theorem.md, research/general-pq-carry-20260911/check_ggv_literal_chart_corner.py]
+    depends_on: [direct-ggv-normalization-dictionary, direct-squarefree-leading-data-d4, direct-gcd16-corner-normalization-and-controls]
+    external_dependency: GGV arXiv:1401.1784v3 Theorem 7.11, Propositions 5.20, 6.1, 6.4, Corollary 7.2 (QUOTED-CHECKED)
+    result: for an actual Keller pair in the literal (1,3) chart with p=4m, q=4n, the y-translation of Proposition 5.20 makes it a standard (m,n)-pair, Proposition 6.1(9) gives v_(1,1)(A_0)<=16, Theorem 7.11 forces the corner (4,12) with direction (4,-1) and gamma=3, hence ell_(4,-1)(P)=x^m(xy^4-lambda_0)^(3m), [x^p]P=y^(3p), C=y^3; all thirteen squarefree d=4 strata are excluded; the successor condition is automatic from the unique signed-strip endpoint
+    boundary: excludes leading strata only; the triple-root stratum and the g=2 Type I chart survive, so gcd(deg P,deg Q)!=16 reduces to their cusp problems; the corrections C=(A_p^(1/p))_+ (not C^p) and the triple-model-only axis bound are recorded
+  - id: direct-chart-polygon-consequences
+    status: AUTHOR-PROOF-review-pending
+    review: controller note; its input, the literal-chart corner theorem, is now audited PASS; 247 exact checks including the (32,48) control
+    files: [research/general-pq-carry-20260911/chart-polygon-consequences.md, research/general-pq-carry-20260911/check_chart_polygon_consequences.py]
+    depends_on: [direct-ggv-literal-chart-corner-theorem, direct-local-boundary-cusp-lemma, direct-descent-versus-boundary-cusp]
+    result: the chart total degree equals the (4,-1)-weight, so at d=4 the chart polynomials have total degrees p,q, leading forms H^m,H^n with H=r(r-lambda_0 w)^3, w-degrees 3m,3n, top rows (-lambda_0)^(3m) r^m and (-lambda_0)^(3n) r^n, row degrees deg_r F_j<=p-j, a descent-forced top slice [r^i]F_(2m+i)=(-lambda_0)^(3m)C(m,i)c^(m-i), and a top-down row recursion G_(3n-1)=(n beta/(m alpha)) r^(n-m) F_(3m-1); the determinant identity is a finite system of 3m+3n rows; critical points of F are exactly the Case-B cusps
+    boundary: no cusp exclusion; the finite-row hostile family survives inside the bounds at depth N<=(p-3)/2; the smallest d=4 case beyond the published degree bounds is (m,n)=(2,7), degrees (32,112)
+  - id: direct-boundary-curve-genus-budget
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-D, Astra one-shot, 332 exact checks)
+    files: [research/general-pq-carry-20260911/boundary-curve-genus-budget.md, research/general-pq-carry-20260911/check_boundary_curve_genus_budget.py]
+    depends_on: [direct-local-boundary-cusp-lemma, direct-two-ended-dictionary-global-budget, direct-gcd16-corner-normalization-and-controls]
+    result: for the primitive boundary curve Gamma=(f,g) the exact budget 2 delta_aff = sum h_a(h_a+1) + 2 I_aff = (p-1)(q-1) - sum_zeta e_zeta holds with infinity separations e_zeta>=1 of the conjugate branches; 1<=N_c<=D_0<=p-1 and h_a+2<=mu; the fold identity Gamma(F,G)=w^2 H with H(r,0)=-(kappa/2)Gamma_T(f,g)/f' gives residual multiplicity h_a(h_a+1) at a cusp; no opposite boundary divisor maps onto Gamma (Q-degree p exceeds the norm bound p-1); the boundary of the (32,48) control has one cusp, 24 nodes and infinity pair (4,21) with delta budget 1+24+30=55
+    boundary: no cusp exclusion; the missing implication is the strict inequality sum e_zeta > (p-1)(q-1) - sum h_a(h_a+1) from complete descent and the full Keller identity, which the control violates with nodes carrying the remainder
+  - id: direct-g1-global-comparisons-tested
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-G1, Astra one-shot, 326 exact assertions; A40 and B1 survive every step)
+    files: [research/general-pq-carry-20260911/g1-global-comparisons-tested.md, research/general-pq-carry-20260911/check_g1_global_comparisons.py]
+    depends_on: [direct-escaping-divisor-kummer-specialization-obstruction, direct-finite-transverse-pole-detector]
+    result: Tr(D_P^K V)=0 and Norm=(-1)^((p-1)l) P^(l-Kp) B(P) with B(0)!=0, order zero along E; the whole-line residue pairing with a full-moment coefficient retains moving poles at the zeros of the boundary-value polynomial (residues 63/64 and -63/64 on the rational control); regular character weights cannot detect the highest detector mode; the exact relation [V]_+=PQ+kappa xy/(p Delta)+rho shows positive-part projection is not C[P]-linear
+    boundary: no global comparison closes (GAP); the first unresolved implication is a bound or vanishing for the moving residues, extra boundary contributions and meromorphic-weight poles derived from the complete polynomial Q
+  - id: direct-fold-correspondence-block-structure
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-B, Astra one-shot, 292 exact checks)
+    files: [research/general-pq-carry-20260911/fold-correspondence-block-structure.md, research/general-pq-carry-20260911/check_fold_correspondence_block_structure.py]
+    depends_on: [direct-local-boundary-cusp-lemma, direct-two-ended-dictionary-global-budget]
+    result: no opposite boundary divisor maps onto Gamma, so the Gamma meridian is a pure transposition tau; its conjugates generate a product of symmetric groups on blocks of size b with mu=ab; the fold correspondence has b-1 partners over the source and is a rational involution only for b=2; a cusp of order h forces b>=h+2 but no proper block; the block field M^(HT) may equal K; at a cusp tau does not normalize H, so the fold transposition does not act on L; the S_5 control (U,V) with J=w, three cusps and polynomial partner sums recovering the whole field shows regular partner functions need not give a smaller field
+    boundary: no immersion theorem and no smaller Keller pair; the exact remaining gate is that no fold block mixes retained source sheets with sheets escaping to an opposite divisor, to be proved from the complete Keller equations and the full descent ideal
+  - id: direct-laurent-row-system-extreme-row-control
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-C, Astra one-shot, 1396 exact checks)
+    files: [research/general-pq-carry-20260911/laurent-row-system-and-extreme-row-control.md, research/general-pq-carry-20260911/check_laurent_row_system.py]
+    depends_on: [direct-chart-polygon-consequences, direct-local-boundary-cusp-lemma, direct-descent-versus-boundary-cusp]
+    result: the slice criterion for A is proved; the (s,X) Laurent rows are exactly the w-rows (coefficient of z^j is s^j F_j(1/s), determinant row -s^(n-1) J_n(1/s)); for j>p the rows consist entirely of tails, so no Euler identity for the complete polynomial parts follows from the top rows; an exact (8,12) control with full descent, literal depression, primitive fields and a cusp with L=1 satisfies rows 0, 1 and the extreme row but fails row 2 at r=0; max's common-scalar repair ansatz is excluded by the complete determinant
+    boundary: no immersion theorem; any inference to L=0 from rows 0, 1 and the extreme rows is refuted by the control; the complete system with all mixed terms and tails is required
+  - id: direct-g0-explicit-source-ideals
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-G0, Astra one-shot, 118 exact checks)
+    files: [research/general-pq-carry-20260911/g0-explicit-source-ideals-and-containment.md, research/general-pq-carry-20260911/check_g0_source_ideals.py]
+    depends_on: [direct-effective-root-characters-forcing-multiplier, direct-finite-source-initial-fibre-reconstruction]
+    result: explicit polynomial generators of the complete marked, degree, endpoint and canonical-window ideals with nonzero flux encoded by kappa*nu-1; the identity T=n(N sigma-rem_(A_t)(A B_t)) bounds the marked coefficients of T without forcing partial_t T=0; the opposite end kills only the leading homogeneous part of the hatted numerator; a uniform zero-flux family with rational descent, both marked ideals, active gcd one and a cusp has deg_t T=n-beta-1>0
+    boundary: the containment with kappa invertible is neither proved nor refuted by an all-hypothesis finite state; with zero flux allowed it is refuted; equivalent (by the boundary lemma) to emptiness of the actual finite source ideal
+  - id: direct-chart-system-two-three-certificate
+    status: PROVED-HERE-scoped
+    review: independent Astra-max adversarial audit PASS (lane R-E; normalization, encoding fidelity via independent source-pole descent, the root-remainder decomposition, the top-down conclusion, the residual identity, the chain and the Nullstellensatz identity all re-derived; terminology clarified, A is the polynomial part of the square-root Laurent expansion at w=infinity); recorded in chris-wave-independent-reviews-20260913.md
+    files: [research/general-pq-carry-20260911/chart-system-two-three-certificate.md, research/general-pq-carry-20260911/solve_chart_system_two_three.py]
+    depends_on: [direct-chart-polygon-consequences, direct-ggv-literal-chart-corner-theorem, direct-descent-versus-boundary-cusp]
+    result: the finite d=4 chart system at (m,n)=(2,3) has no solution with kappa nonzero; F=A^2+B with the w-adic square root A (7 parameters) and remainder B forced by descent (19 parameters), rows w^5..w^14 force G=A^3+(3/2)AB+(3/8)[B^2/A]_+ up to F, A, 1, and J(F,G)=(3/8)(J(B,C)-2J(A,Sigma)); rows 4,3 kill R2,R1, rows 2,1 force W=z constant and reduce row 2 to 3TT'=z, impossible; row 0 and the cusp factorization are unused; the (2,5) and (2,7) top-down subsystems are parametrized (A^31, A^33) with explicit residual rows of w-degree at most four
+    boundary: a fixed-system certificate (also covered by Moh's bound); the mechanism, not the case, is the content; consistency of the (2,5) and (2,7) residual systems is open
+  - id: direct-uniform-chart-reduction-n5-witness
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-F, Astra one-shot, 545 exact checks)
+    files: [research/general-pq-carry-20260911/uniform-chart-reduction-and-n5-witness.md, research/general-pq-carry-20260911/check_uniform_chart_reduction.py]
+    depends_on: [direct-chart-system-two-three-certificate, direct-chart-polygon-consequences]
+    result: for arbitrary m every root projection P_j=[F^(j/m)]_+ is polynomial and descends, every high-row solution is G=P_n+sum_(j<n) lambda_j P_j, the residual rows are exactly w^0..w^(3m-2) with closed binomial-tail formulas and resonances at tail indices 3,6,..,3m-3; at n=5 the highest residual row constrains a new mixed remainder, and the exact witness A=r(r-w)^3-(w-r)^2, B=r(w-r)+1/3, G=P_5-(5/24)A has all positive rows zero with R2=r^2, so the (2,3) chain does not copy; m=3 has the two-digit form F=A^3+A B1+B0 with 57 coefficients
+    boundary: no arbitrary-odd-n exclusion; the witness fails row 0 and the nonzero row-1 scalar and is not a Keller pair; the complete mixed-tail equations with kappa nonzero must be excluded for every odd n
+  - id: direct-chart-system-two-five-seven-certificates
+    status: PROVED-HERE-scoped
+    review: independent Astra-max adversarial audit PASS (lane R-G; independent series oracle j r^2 c_j = sum ((n+2)i/2-j) f_i c_(j-i), every elimination and zero branch re-derived, the rational-primitive and pole-order steps confirmed, 144-record replay in 102 s); recorded in chris-wave-independent-reviews-20260913.md
+    files: [research/general-pq-carry-20260911/chart-system-two-five-seven-certificates.md, research/general-pq-carry-20260911/solve_chart_system_two_five_seven.py]
+    depends_on: [direct-chart-system-two-three-certificate, direct-uniform-chart-reduction-n5-witness]
+    result: the finite d=4 chart systems at (2,5) and (2,7) have no solution with kappa nonzero; at (2,5) rows w^4..w^1 force W constant nonzero and a shift reduces the rest to a linear product against a quadratic identity with nonvanishing leading coefficient (row 0 unused); at (2,7) row 0 supplies N5=kappa r/10+kappa a/4 after w->w+r, F is forced quadratic in r with W constant, the even part of G needs a rational primitive of 1/M^2 forcing a triple root, and the odd part has incompatible pole orders in every stratum
+    boundary: fixed-system certificates only; (2,7), degrees (32,112), is the first case beyond the published degree bounds; general odd n>=9 and every m>=3 remain open
+  - id: external-uniform-finite-tail-toric-charts
+    status: AUTHOR-PROOF-review-pending
+    review: external frontier-model record (473 exact checks re-run PASS); independent review pending
+    files: [research/general-pq-carry-20260911/external-uniform-finite-tail-and-toric-chart-reduction.md, research/general-pq-carry-20260911/check_external_uniform_finite_tail.py]
+    depends_on: [direct-uniform-chart-reduction-n5-witness, direct-chart-polygon-consequences]
+    result: the high-row normal form G=sum c_k H_k for an arbitrary leading coefficient A with d_0=gcd(s, orders of A), the exact tail cutoff tau_1..tau_(s-1) with resonances C r^(-h/3), the all-n m=2 consequence tau_1=tau_2=0, tau_3=ell/r, tau_4=3ell+(a ell-kappa/2)/r-ell/r^2 as the precise uniform target, and birational toric charts x=t^rho z^a, y=t^sigma z^b for every primitive direction with the exact pole-cleared weighted equation (10)
+    boundary: no new excluded pair and no uniform theorem; polynomiality and descent of the H_k and the transfer of the residual contradiction to the weighted toric system are open; the B>20 quantifier adapter is separate
+  - id: direct-bridge-lemma-b-greater-than-20
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-K, Sol one-shot, 232 exact assertions)
+    files: [research/general-pq-carry-20260911/bridge-lemma-b-greater-than-20.md, research/general-pq-carry-20260911/check_bridge_lemma_b_gt_20.py]
+    depends_on: [direct-ggv-literal-chart-corner-theorem, direct-chart-polygon-consequences, direct-type-one-pole-exclusion]
+    result: degree-sum minimality is used in the front end only to choose the counterexample and in two degree-lowering reductions that the certificates never use; for B=16 a GGV gcd-minimal pair normalized by Propositions 4.7 and 5.20 satisfies every input of the corner theorem and of the finite chart system, with descent from the minimality-free integrality theorem (g=1) and the Type I pole exclusion (g=2); hence emptiness of the exact d=4 chart systems for all coprime (m,n) gives B!=16 and, by Corollary 7.12, B>20 directly
+    boundary: conditional on the emptiness theorem, which is proved only for (2,3), (2,5) and (2,7); the inference from the degree-sum minimizer alone would be invalid
+  - id: direct-uniform-two-n-emptiness
+    status: AUTHOR-PROOF-review-pending
+    review: controller line-by-line review pending (lane L-H, Astra one-shot, 164 exact checks, n=9 replay); no further frontier-model audits by policy
+    files: [research/general-pq-carry-20260911/uniform-two-n-emptiness-author-proof.md, research/general-pq-carry-20260911/check_uniform_two_n_emptiness.py]
+    depends_on: [direct-chart-system-two-three-certificate, direct-chart-system-two-five-seven-certificates, direct-uniform-chart-reduction-n5-witness]
+    result: claimed for every odd n>=3, a squarefree leading cubic of the root excludes a nonconstant remainder (Lemma T), three weights force A linear in r, square-face comparisons force F quadratic in r, the rational completion forces a triple root of the remaining cubic, and the odd equation has incompatible pole orders except one n=5 stratum excluded by three coefficient equations
+    boundary: author proof; the new Lemma T and the coverage of repeated-root configurations are the review targets; general m remains open
+  - id: direct-alpha-greater-than-one-cover-chart-test
+    status: AUTHOR-PROOF-review-pending
+    review: controller review pending (lane L-W, Astra one-shot, 2726 exact checks)
+    files: [research/general-pq-carry-20260911/alpha-greater-than-one-cover-chart-test.md, research/general-pq-carry-20260911/check_alpha_greater_than_one_cover_chart.py]
+    depends_on: [direct-ggv-literal-chart-corner-theorem, direct-chart-polygon-consequences]
+    result: on the cubic cover y=t^3 the Type II (3,5) chart has primitive root r=x t^5, Jacobian -3 kappa w and a Z/3 symmetry, but the effective root is polar and ord_w F=-3p/2, so F,G are necessarily Laurent and no polynomial descent exists; GGV corner data at d=4 give A_0=(12,20), direction (2,-1) and two face forms x^2(T-lambda)^10, x^2(T-lambda)^8(T-2lambda)^2; the finite Laurent systems at (2,3) are constructed with the high-row reduction through [F^(j/4)]_+
+    boundary: blocker H5 is a Laurent-system problem; the residual negative rows are not eliminated; the polynomial-only variant is inconsistent but does not exclude the Type II family
+  - id: direct-ggv-corner-tables-beyond-table-two
+    status: AUTHOR-PROOF-review-pending
+    review: controller review pending (lane L-J with the primary source; 14 face-certificate families, verbatim quotations verified)
+    files: [research/general-pq-carry-20260911/ggv-corner-tables-beyond-table-two.md, research/general-pq-carry-20260911/check_ggv_corner_tables.py]
+    depends_on: [direct-ggv-literal-chart-corner-theorem, direct-ggv-normalization-dictionary]
+    result: necessary surviving starting corners and faces for (1,4) (d=5, A_0=(5,20), four multiplicity patterns), (1,5) (d=6, corners (6,30) and (6,15) with their directions and patterns) and (3,5) (d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15); polynomial descent of the transformed pair is not supplied by face data
+    boundary: classification of necessary shapes only; the d-range for (3,5) must be reconciled with the wall test's d=4 corner
+  - id: corner-machine-route
+    status: OPEN
+    file: PLAN.md
+    depends_on: [direct-ggv-literal-chart-corner-theorem, direct-chart-polygon-consequences, direct-chart-system-two-three-certificate, direct-chart-system-two-five-seven-certificates, direct-uniform-chart-reduction-n5-witness, direct-uniform-two-n-emptiness, direct-bridge-lemma-b-greater-than-20, direct-ggv-corner-tables-beyond-table-two, direct-alpha-greater-than-one-cover-chart-test, direct-type-one-pole-exclusion]
+    result: the terminal route of the programme (PLAN sections 1 and 3); every counterexample is normalized to a chart, GGV's starting corner fixes the leading forms, the adapted chart makes the Keller identity a finite row system, the root-projection normal form leaves 3m-1 residual rows, and residual emptiness for every corner gives the producer jc2_of_mu_one_producer
+    missing: H1 review of the uniform (2,n) author proof; H2 general m; H3 the residual theorem in corner terms; H4 descent in every adapted chart; H5 the Laurent systems of the alpha>1 charts; H6 coverage per family
+    alternatives: [direct-residual-transverse-regularity-producer, direct-coupled-source-digit-producer]
+    execution: primary-global-proof-task
+  - id: direct-dicritical-contact-filter-hostile-control
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md, research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py]
+    depends_on: [direct-dc2-full-moment-boundary-transfer]
+    result: an explicit cubic-like original-plane local model satisfies all negative-order determinant contact equations and has finite nonconstant target residues, while J_xy=xi is only a nonconstant generic unit
+    boundary: contact cancellation and local target regularity do not replace the full global constant-Jacobian identity; no dicritical attachment or JC2 counterexample is asserted
   - id: direct-cubic-x0-boundary-gcd-bridge
     status: PROVED-HERE-scoped
     review: exact symbolic replay PASS; Sol boundary audit and Astra-max directional-ideal audit PASS; source-cusp bridge remains unproved
@@ -558,10 +737,3 @@ nodes:
     depends_on: [direct-local-boundary-cusp-lemma, direct-gap-two-polynomial-root-and-cubic-slope]
     result: original-plane cubic descent and J_xy=kappa imply P_0'*S_Q-S_P*Q_0'=c*kappa and gcd(P(0,y)',Q(0,y)')=1; the normalized p=2,q=3 cusp has only F=r^2+a*w, G=r^3+(3/2)*a*r*w with a^2=2*kappa/3, which fails the original (c+z) descent condition
     boundary: boundary derivative coprimality does not imply gcd(f',g')=1 because finite tails alter P_0,Q_0; Sol audit reduces the exact consequence to (D,E_P',E_Q')=(1) on the disjoint x=0 divisor, and Astra gives (F_r+lambda F_w,G_r+lambda G_w)=(w,d+lambda L), so direct boundary and directional-ideal transfers are blacklisted; the global finite-support bridge remains OPEN
-  - id: direct-squarefree-leading-data-d4
-    status: AUTHOR-PROOF-review-pending
-    review: controller reconstruction PASS; independent audit in progress
-    files: [research/general-pq-carry-20260911/squarefree-cubic-leading-data-d4.md, research/general-pq-carry-20260911/check_squarefree_leading_data_d4.py]
-    depends_on: [direct-low-leading-root-budget, direct-horizontal-cubic-double-root-exclusion]
-    result: at d=4 the squarefree cubic leading data admit exactly thirteen multiplicity strata, three with Kummer degree two (4*lambda in (0,2,10),(2,2,8),(0,6,6)) and ten with Kummer degree four, each with an explicit (tau,H,C,A_p,B_q) normal form and nonzero cubic discriminant; the five triples containing lambda=1 and the integral cube are excluded
-    boundary: the d=2 half-integer exclusion does not apply at d=4 and no other reviewed condition removes a stratum; cusp compatibility of every stratum remains OPEN; immersed strata are already reduced

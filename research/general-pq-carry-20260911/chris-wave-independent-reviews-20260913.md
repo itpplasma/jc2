@@ -1,0 +1,428 @@
+# Independent reviews of the chris-wave author proofs — 13 September 2026
+
+Controller integration record, subordinate to `PLAN.md`; not a dashboard.
+Both candidates were produced by bounded Codex one-shots (gpt-6-astra, max
+reasoning) from packets recorded in `chris-wave-handoff-20260913.md`, frozen
+by SHA256, and reviewed by a different model lane with a freshly written
+SymPy oracle. Full review texts and oracles are kept in the session scratch
+directory; the verdicts, hashes and required repairs are recorded here.
+
+## local-boundary-cusp-lemma.md
+
+    candidate 54a44d98b4ba7c518daccebbf14db5fb96bdbaebad496026047579c8a8bd0bb6
+    checker   3a47ae642b4286484dceef3901ee35c8720433d104bec7144a23b02389a32f3f
+    reviewer  gpt-6-astra, max reasoning; 541 independent checks, 0 failures
+
+Verdict: PASS for the finite-order cusp theorem and its degree-bounded
+global consequences; FAIL only for the opening determinant-only wording,
+which omitted the contracted-boundary alternative (f' and g' both
+identically zero). Repair applied in the note: the standing hypothesis that
+the boundary germ is nonconstant (finite h), automatic for monic f,g of
+degrees p,q>=2. The reviewer also records that the strict bound
+deg L<=deg d-1 needs the positive-row bound from depression of the full
+r-polynomial, that the gcd divisibility holds with full multiplicities
+(control: d=r^2, U=1, V=r, L=1+r, kappa=1 fails divisibility by r^2 with
+remainder -2r), that the Puiseux pair concerns the branch from one source
+point, and that local degree h+2 supplies no global properness.
+
+Reviewer's summary table, verbatim:
+
+| Candidate claim | Verdict | Exact domain and finding |
+| --- | --- | --- |
+| (1), first-row jet identity | PASS | For finite common derivative order \(h\), \(W+\kappa=2t^h(Cv-uD)\), including the full order-\(h\) condition. |
+| (2), evaluated second Jacobian row | PASS | Correct signs; no second-row value is assumed nonzero or zero. |
+| (3), evaluated third Jacobian row | PASS | Correct signs; fourth rows disappear upon evaluation at the common derivative zero. |
+| (4), consecutive boundary orders | PASS | For finite \(h\), suitable independent linear coordinates have orders \(h+1,h+2\). |
+| (5), derivative in local source coordinates | PASS | The coordinate Jacobian and the factor relating \(w\) to \(u-\phi(t)\) are units. |
+| (6), integral description and local degree | PASS | For finite \(h\), this gives a finite germ of degree \(h+2\); global finiteness is unnecessary. |
+| (7), polynomial multiplier | PASS | With the nonzero monic gcd \(d\) and coprime reduced derivatives, Bezout gives a polynomial \(L\). |
+| (8), polynomial row-1 identity | PASS | The sign, factor 2, full multiplicities, and gcd consequences are correct. |
+| (9), multiplier degree bound | PASS | Requires \(D_0\ge1\) and the displayed bound \(\deg F_1\le p-2\). For \(D_0=0\), the conclusion is \(L=0\). Monicity alone is insufficient. |
+| (10), sharp polynomial family | PASS | For centered monic \(d\), \(D_0\ge1\), \(p=D_0+1\), \(q=D_0+2\), and \(\lambda\ne0\), the full determinant and stated degree bounds hold. |
+
+The unnumbered finite-order restrictions, Puiseux pair, tangent intersection, higher-row jets, cusp-order count, and noncomposition obstruction also **PASS** under their stated nonconstant-boundary and degree assumptions. The assertion that the determinant alone makes every common derivative zero a finite-degree cusp **FAILS** unless finite \(h\), or equivalently a nonconstant boundary germ, is made explicit.
+
+**First invalid bridge and repair.** The unrestricted passage from “\(f'(a)=g'(a)=0\)” to a factorization
+
+\[
+f'=t^h u,\qquad g'=t^h v,\qquad h<\infty,\qquad
+\min(\operatorname{ord}u,\operatorname{ord}v)=0
+\]
+
+is not automatic. Take
+
+\[
+F=w,\qquad G=7rw.
+\]
+
+Then \(J_{r,w}(F,G)=-7w\), while \(f=g=0\). Every boundary point is a common derivative zero, both derivative orders are infinite, and the local fiber ideal is
+
+\[
+(w,7rw)=(w).
+\]
+
+The local algebra is infinite dimensional. There is no image curve branch, Puiseux pair, or finite local degree. Also, \(\gcd(0,0)=0\) cannot be normalized to a monic divisor.
+
+A complete replacement under the original determinant hyp
+
+## squarefree-cubic-leading-data-d4.md
+
+    candidate b7b289244c59d79d515b49b8736e0994b1c4cc6337ad2bc094d74a58886aff7b
+    reviewer  gpt-5.6-sol, medium reasoning; fresh oracle deriving every row
+              from the multiplicities
+
+Verdict, verbatim:
+
+## Overall verdict
+
+**VERDICT: PASS.** At the expressly bounded scope of squarefree cubic leading
+data with \(d=4\) and the reviewed necessary conditions, the classification is
+exhaustive and exact: three minimal-\(h=2\) strata and ten minimal-\(h=4\)
+strata survive. All normal forms and discriminants are correct. The valid
+conditional suffix is only that these 13 strata remain candidates for the
+unresolved cusp/global compatibility problem; no unrestricted JC2 conclusion
+follows.
+
+## descent-versus-boundary-cusp.md
+
+    candidate d476f3f6bb3e0b057995f1441931fbee46fccbc36ad506b2ff8d6593cae6a542
+    reviewer  gpt-5.6-sol, medium reasoning; fresh oracle, all checks pass;
+              supplied checker 307 checks, 0 failures
+
+Verdict: REPAIR, then PASS. Claims (1)-(6) (diagonal descent equations,
+second-row solution, thin-family critical point, (4,6) boundary-family
+exclusion, the W_N control, the local ring equality) pass at their literal
+triple-root-chart scope. Claim (7), the statement of the unsupported
+implication, was corrected: the diagonal system (D) and its degree budget
+belong to the triple-root chart ring and are not transported to the
+squarefree leading stratum, which needs its own descent and
+coefficient-cover conditions. Repair applied in the note. Reviewer's
+section, verbatim:
+
+### 7. T3 and the nonclaims: FAIL AS WRITTEN; exact scope repair available
+
+For the literal triple-root chart, the first unsupported implication is
+correctly identified as
+
+    full diagonal descent (D)
+      + every Jacobian row
+      + the fixed finite r/w-degree and leading budget
+      ==> d=gcd(f',g') is constant
+
+or, equivalently at the first-row stage, that there is no nonconstant `d`
+compatible with
+
+    d | kappa+L^2(U'V-UV')
+
+and all remaining equations. The second-row parameter `T`, every higher row,
+and every zero stratum must remain. The finite-jet controls prove why failure
+of the bare term `lambda*w` to descend cannot supply this implication.
+
+The wording becomes invalid at the parenthetical “(and for the squarefree
+leading data).” System (D) is the descent system of the triple-root chart
+ring
+
+    A=C[r,rw,w(c+rw),w^2(c+rw)].
+
+The candidate itself correctly notes earlier that squarefree cubic leading
+data have nonconstant leading coefficients and a different
+coefficient-cover/descent problem. Therefore (D), and the literal degree
+budget derived from this `A`, cannot simply be transported to that stratum.
+This is a scope mismatch, not a discovered contradiction in the triple-root
+argument.
+
+**Exact repair:** replace the opening of T3 by
+
+> For arbitrary residual `p,q` in the literal triple-root chart, the first
+> unsupported implication is (D) + all Jacobian rows + the prescribed finite
+> degree/leading budget `=> d` is constant.
+
+Then add separately, if desired:
+
+> The squarefree leading stratum has an analogous open immersion problem,
+> but its correct chart-specific descent and coefficient-cover conditions
+> have not been formulated or solved here.
+
+After that edit, all listed nonclaims are accurate: no T2 pair is produced;
+no complete Keller lifting is obtained from a finite jet; no general
+squarefree, arbitrary-cusp-divisor, fixed-degree-pair, or residual-sector
+theorem is proved; and neither the chart controls nor local-ring equality
+give an original plane Keller counterexample.
+
+## Nonclaims
+
+Neither review promotes any node beyond its stated scope. The cusp lemma
+excludes no cusp; the classification excludes no stratum. The missing input
+for every cuspidal stratum remains a GLOBAL argument through the complete
+polynomials: descent adds no local condition at the cusp and finite jets
+cannot decide it (descent-versus-boundary-cusp.md). JC2 is OPEN.
+
+## gcd16-corner-normalization-and-controls.md
+
+Lane R7, gpt-5.6-sol (medium), adversarial mode, fresh oracle
+`review_oracle.py` (36 independent exact checks, SymPy 1.14), frozen inputs
+candidate `46cc980f484238dc198cc15a9ddd02e2dfc1354f7b17ff1703573d45326078b5`,
+dictionary `7a528b6fb1e4f0a1cf520f7174ceb862bbbc05f662745dda28c2a07aab7bb732`,
+checker `f8e21116e172b38f0f99833e8bac9c520c2c781a23aa0706bcb4e01fc1b0c475`.
+
+**Verdict: PASS at the candidate's explicitly conditional and nonterminal
+scope.** Per claim: (1) degree dictionary A0=(4,12), (N,M)=(16m,16n),
+gcd 16, and the minimality distinction (GGV minimize the degree gcd, the
+repository the ordinary degree sum) PASS; the available quotation of
+Corollary 7.13 lacks its quantified introduction, complete hypotheses and
+normalization, and membership in L^(1) is Laurent polynomiality, not
+original-plane polynomiality; the GGHV torus substitution X=u^(-1), Y=u^4 v
+has Jacobian -u^2 and does not repair this. (2) Literal faces force
+[x^p]P=y^(3p) and, at the finite-cubic scope, C=y^3: PASS, conditional.
+(3) Opposite restrictions theta=4, res(xy^4)=lambda0, v(R)=-v(y), the
+trace-forced place over the cluster, ell<=(p-3)b, and the norm budget
+sum_B b_B d_B k_B<=2 with Q-polar points correctly excluded from the finite
+norm numerator: PASS, conditional. (4) Composition control (H^2+1,H^3+1):
+both polygons, both face powers, terminal residues (T^2+1,T^3+1), Jacobian
+zero: PASS. (5) The (32,48) control: degrees, faces, two-chart descent,
+integrality over C[x,r] via z^3+z^2-xr^2=0 and (xy)^2=x(z+1), gcd(f',g')=r,
+C(f,g)=C(r), no proper right factor (checked at r=1), L=1, full row-one
+congruence with kappa=-108, first determinant failure at w^2 with
+coefficient -1683/8 recomputed independently, and nonconstant original
+Jacobian (values at (0,0) and (1,0) differ): PASS. (6) Bridge and
+nonclaims: PASS.
+
+**First unsupported implication (outside the asserted claims):** gcd(deg P,
+deg Q)=16, or a literal cubic d=4 model, does not yet imply that both quoted
+GGV faces hold in the same literal cubic coordinates. Repair requires a
+theorem with (i) the full hypotheses and quantifiers of Corollary 7.13,
+(ii) applicability to every gcd-minimal B=16 Keller pair including the
+standardness conditions, (iii) transformations preserving polynomiality,
+constant Jacobian and ordinary degrees, (iv) an explicit identification of
+the transformed standard coordinates with the literal cubic chart including
+both boundary divisors and the cubic/effective-root data, (v) coverage of
+the active-gcd and zero-coefficient strata. Even then the
+full-determinant/global cusp bridge remains open. Caveats: literature
+claims were audited against the frozen calibration note, not against newly
+fetched papers; the norm budget uses the finite-target-prime interpretation.
+
+## two-ended-dictionary-and-global-budget.md
+
+Lane R6, gpt-5.6-sol (medium), adversarial mode, fresh oracle
+`review_oracle.py` (independent ramification-two germ family for 0<=H<=8,
+both Type I chart calculations, all five mu/Hurwitz rows, residue-degree
+factorizations, the opposite-boundary count and the retained
+extra-ramification witness; SymPy 1.14), frozen inputs dictionary
+`bee4c899c8d52e26b158d1ec6bc93640e229f5a05cc1712541073ea6304e33e9`,
+assembled identities
+`9c6b1659588a705bf467611c11b855ed8e1a7d6dbf8235e928676d4a51c210f6`,
+checker `7011a28ba2ec4f1c5f88b97a5b32d9889296a96ef0d164b424c43b735189749e`.
+The seven requested source notes were byte-identical between the author's
+base b48be23 and the reviewed checkout cb041d4.
+
+**Verdict: PASS at the candidate's stated bounded scope; first bad bridge in
+the candidate: none.** Per claim: (1) source-place/boundary dictionary
+rho=e+ord_t(partial_s y)>=e-h+1>=2 (the leading polar coefficient is
+constant because P(0,y) is nonconstant; the rational control P=xy^2,
+Q=-1/y shows the hypothesis is needed) and the Nguyen adapter
+delta_i=(p/g)m_i, f_E m_i=ell_E, M_i=(d/g)m_i with cover degrees retained:
+PASS. (2) Stratum-wise lower bounds on mu for the triple-root cubic and
+both g=2, Delta=2 types including zero strata: PASS. (3) N_int=0 and
+N_opp<=alpha*d-1 at the pure-leading-x-edge scope with q>p, p not dividing
+q (a cubic without the pure edge must retain N_int): PASS. (4) The
+H=deg gcd(f',g') correction via the primitive-residue lemma and the open
+embedding of the smooth chart line into the actual finite normalization X,
+with no use of N=X: PASS. (5) Assembled budget, Hurwitz and Picard
+identities mu=1+W0+Wplus+B, mu+T+2G=2+R0+Rplus, rank Pic^0=N+ninf-nu-1>=0,
+sum_b q_b D_b=mu, with T (geometric polar points) and ninf (closed points
+over C(P)) kept distinct: PASS, conditional on the AUTHOR PROOF inputs.
+
+**The two failed contradiction bridges are exactly the candidate's:**
+f*M=(d/g)*ell is a product identity, and ell=1 gives f=1, m=1, M=d/g; the
+cubic Hurwitz identity mu=p+2+Rplus-T-2G gives mu<=p+2 only after
+Rplus<=T+2G, and the integer witness (p,mu,T,G,Rplus)=(12,17,3,8,22) shows
+the identities alone allow mu>p+2 (arithmetic consistency, not geometric
+realizability). Reopening condition: an independent restriction forcing
+f>=2, or a proof of Rplus<=T+2G (in particular Rplus=0) from actual
+opposite-boundary geometry. Unnecessary dependency: finiteness of the
+auxiliary two-chart surface N. Caveats: the normalization budget and
+generic-fibre Picard identities remain AUTHOR PROOF inputs composed at the
+interfaces, not re-proved; Nguyen's theorem was not re-fetched; the cubic
+row is the triple-root pure-edge model; point corrections on
+ramification-three and ramification-five lines, opposite first-dependent
+coefficients, opposite cover indices and nu_P are not determined.
+
+## type-one-pole-exclusion-moving-chart.md
+
+Lane R5, gpt-6-astra (max), adversarial mode, fresh oracle
+`review_oracle.py` (90 independent exact checks, SymPy 1.14: residue
+reconstruction [T^-3]Z=-(1/3)[z^-1]calP^(3/p) verified by truncated
+composition, (p,q)=(8,12),(12,20), arbitrary later moving coefficients, both
+Jacobian normalizations, all named controls), frozen inputs candidate
+`0432218d97a8d59ca5877caf367170ae61f99e21766fcb3e122e82a14ba20266`,
+checker `dc6abc330f3717908fd3f4afe610c80e3bc72f3c39ca579784eb5ce318056d36`;
+both banked source notes byte-identical to their versions at b48be23.
+
+**Verdict: PASS at the stated Type I scope, relative to the two banked
+source theorems; first invalid bridge: none; exact repair: none required.**
+Per claim: (1) polynomial chart, monicity, initial forms and valuation
+normalization PASS: for fixed z_0 the path x=t^4(c+z_0 t), y=t^-2 is an
+algebraic Puiseux source path, the finite Laurent substitution gives
+calP in C[t,z] with calP(0,z)=(z^2+a)^N by a polynomial-identity argument
+(no uniform convergence needed), the generic chart induces a valuation of
+C(x,y) with v(x)=4, v(y)=-2, v(r)=-1 and residue field C(z^2), monicity
+comes from the unconditional pure edges [x^p]P=y^(3p), [x^q]Q=y^(3q), and
+the zero-t Jacobian row gives calQ_0=(z^2+a)^M without squarefreeness.
+(2) Weighted Jacobian t*J-p*calP*calQ_z+q*calP_z*calQ=2kappa t^(p+q+3)
+PASS. (3) Monic inverse over C[t] and complete-tail resonance PASS: the
+coefficient of t^L T^(q-L) is annihilated, only the constant t-coefficient
+of Z_T contributes, no stratum removed. (4) Z_T(0,T)=1+a/(2T^2)+3a^2/(8T^4)
++..., resonant equation 0=-3kappa a^2/(4p), hence a=0: PASS. (5)
+Laurent-derivative reconstruction in the original chart, factor two from
+w=t^2, depressed formula rho_3=(p-3)u^2/(2p^2)-s_4/p: PASS. (6) Type II
+resonance neutral (Z(0,T)=T+cT^-1+0T^-2+0T^-3, [z^-1]sqrt(H_II)=0): PASS for
+this resonance only. (7) Composition, automorphism, rational, regular-cusp,
+r->r+e/w and low-row S=r^2+a/w controls survive at their scopes: PASS.
+Distinctions to preserve: constant algebraic paths versus the generic
+function-field valuation; unconditional pure edges for monicity.
+Nonclaims: the result excludes only the Type I nonzero pole; immersion and
+a Keller reduction on the cuspidal a=0 stratum are not proved; Type II and
+JC2 remain OPEN.
+
+## escaping-divisor-kummer-specialization-obstruction.md
+
+Lane R8, gpt-5.6-sol (medium), adversarial mode, fresh oracle
+`review_oracle.py` (reconstructs (T1), the detector pole, the (T4) support
+inequalities, J(P0,Q0)=1, (C2)-(C6), regularity over s=0, [U_box]_+=r^6,
+all four inverse compositions for representative B1 and A40 bases), frozen
+inputs candidate
+`f49c8737ca1cc9de7c26ff680ef46594b00fd5ad78cd7e054b2a01486fd4de30`,
+checker `35e5421580a0040840f11ad93026a085cf5483e7323337201b54521a0151c70a`.
+
+**Verdict: PASS at the candidate's stated obstruction-and-scope level;
+first bad bridge in the candidate: none.** Per claim: (1) geometric generic
+fibre lemma PASS, with the scope that "no boundary-budget contribution"
+means none created directly by the affine Kummer pole, not a theorem about
+every future global correspondence; (2) translation transport PASS
+(b_q=a_q; b_(-p)=a_(-p) because binom(n,n+1)=0; the detector's top
+contribution a_q prod_(j<K)(p+q-jp)/p^K Y_a^(p+q-Kp) is nonzero with negative
+exponent; the added monomial -a x^(p Delta) sits exactly on the marked
+threshold and vanishes at x=0; C[P-a,Q]=C[P,Q]); (3) local model (T3) PASS
+conditionally: it follows from the Nguyen adapter (E finite over the
+P-line, since C[z] is finite over C[s]) and would be an unsupported premise
+without it; (4) no-map theorem PASS (t-torsion versus t-torsion-free, also
+for H_E/Y^N H_E; zero generic stalk at F for boundary-supported classes;
+equivariant maps of mu_p-invariant data give no forbidden character; the
+list of what is not excluded is accurate, and multiplication by tau_F is
+tautological); (5) automatic nonvanishing PASS (deck character q mod p);
+(6) rational control PASS (J(P0,Q0)=K'(r)/K'(r)=1 structurally; (C5), (C2),
+(C3), (C6) recomputed; Q0 not polynomial since its numerator is -1 mod y;
+[U_box]_+=r^6); (7) (GAP) and nonclaims PASS; B1 and A40 are not falsely
+excluded. First unsupported programme bridge: (GAP), a global comparison
+from horizontal marked boundary data to the nonzero affine Kummer character
+with original-plane descent and a new vanishing, boundary or degree
+consequence; a repair must define the correspondence, its module category
+and equivariance, prove compatibility with the complete polynomial Q and the
+source primitive, and derive a consequence failing on A40 and B1 for the
+hypotheses they lack. Valid downstream suffix: generic-fibre base change
+creates no infinity place, ordinary local specialization cannot move a
+boundary principal part to the generic affine Kummer divisor, invariant
+inputs give no forbidden character through equivariant local operations.
+
+## ggv-literal-chart-corner-theorem.md
+
+Lane R-A, gpt-6-astra (max), adversarial mode with the GGV v3 TeX and
+text (hashes b4908fd5..., verified), fresh oracle `review_oracle.py`
+written before opening the supplied checker (386 exact assertions:
+exposed edges by half-plane enumeration, successor computation, formal
+p-th roots, translations, all thirteen strata, explicit controls), frozen
+inputs candidate
+`31fe95b9bac5bc28aa5feba8de594fc8d93b74aad9d7e57d6c014c776d428d9e`,
+checker `39d133c6d75a6463abc8cb1c2bc4c77beb1784720d9f212020236cbbed7c444b`.
+
+**Verdict: PASS at the bounded literal-chart bridge.** Per claim: the
+literal pair is an (m,n)-pair in L (v_(1,-1)(en_(1,0)P)=-2p<0, ratios m/n,
+n>m>1 from p not dividing q) PASS; Proposition 5.20 standardizes this very
+pair by one constant y-translation (its proof: phi=id if already
+standard, else phi(x)=x, phi(y)=y+lambda) PASS; B-minimality holds
+(gcd 16 and Corollary 6.6's B>=16) but is unnecessary PASS; Proposition
+6.1(9) bounds the starting corner by 16 PASS; Theorem 7.11 applies with no
+minimality, successor or Corollary 5.21 hypothesis and without algebraic
+closure PASS; the corner (4,12), gamma=3 and Propositions 2.1(2), 6.4 and
+5.16 force ell_(4,-1)(P)=x^m(xy^4-lambda_0)^(3m) PASS; the support
+inequality 4i-j<=4m at i=p forces A_p(y+tau)=y^(3p) PASS; the literal
+coefficient condition [x^p y^(3p-1)]P=0 forces tau=0 PASS (established in
+the front-end sections 5-6: the y-translation removes b in
+[y^(3p-1)]P=ax^(p-1)+bx^p, and the audited residue theorem gives the
+whole-row identity; only the coefficient is needed); the weak signed strip
+alone does not give the strict successor condition FAIL (correctly not
+used), the unique monomial endpoint from the root-trace note section 4.2
+equation (13) does PASS; both input corrections are right PASS; the GGV
+normalization of Proposition 4.7 is affine with diagonal linear part at
+the claimed scope PASS (optional second route); the thirteen squarefree
+strata are excluded PASS; the conclusion requires an unaudited AUTHOR
+PROOF premise: NO (the front-end's needed sections are recorded as
+independently reviewed at hash 3ee6313e..., the root-trace note at
+71c3556e...). The supplementary upper-face reconstruction (Corollary
+7.2, Proposition 7.1, eta=(-2,1), the exponent 4m in (7.25) with GGV's
+stray smaller powers being typographical) also PASS. Terminology
+restriction recorded: the C of the thirteen strata is the horizontal
+cubic (A_p^(1/p))_+ and must not be identified with the g=2 effective
+root (P^(2/p))_+ of y-degree six. Nonclaims: the triple-root models, B!=16
+and JC2 are not touched; a non-Keller control is never an (m,n)-pair.
+
+## chart-system-two-three-certificate.md
+
+Lane R-E, gpt-6-astra (max), adversarial mode, independent code (no
+import of the supplied reproducer), frozen inputs candidate
+`a4b6a08b621a2956c35a57784976277734529217a16668dcf12bdffe78fe1c62`,
+reproducer `5a9c883696acb179991e2ca4384b47823770f9fbff85e72e84c76f9ca22861fc`.
+
+**Verdict: PASS. First invalid step: none. Required repair: none.** The
+frozen candidate proves that the finite literal-chart system at
+(m,n)=(2,3) has no solution over C with kappa!=0. Per claim: (1) the
+normalization c=lambda_0=1 by x=ab^3 X, y=Y/b with a^2=c lambda_0 is
+legitimate (leading forms, triangular bounds, w-depths, descent
+rw+c=ab(RW+1) and the determinant's form all preserved,
+kappa_new=kappa a^(1-p-q)b^2!=0, no stratum lost); (2) the encoding is
+exactly the chart system (index sets 42 and 85, seven and ten coefficients
+fixed by the leading forms, deg_r F_j<=p-j literal and NOT the depressed
+bound, which would wrongly exclude [r^7 w]F=-6; descent re-derived
+independently from source-pole cancellation, ranks 9 and 18, free
+dimensions 26 and 57; forced slices F6=r^2, [r]F5=2, F4(0)=1, G9=-r^3,
+[r^2]G8=-3, [r]G7=-3, G6(0)=-1; all 180 matrix slots checked against fresh
+differentiation); (3) the decomposition F=A^2+B is exhaustive including
+at r=0; (4)-(6) the top-down conclusion, the identity
+J(F,G)=(3/8)(J(B,C)-2J(A,Sigma)), the chain rows 4,3 -> R2=R1=0, rows 2,1
+-> W=z constant nonzero, row 2 -> 3TT'=z impossible, and the
+Nullstellensatz identity all re-derived; only nonzero constants and z
+(after z!=0) are divided; (7) the reproducer runs and agrees; (8) the
+higher-pair formulas P5, P7, Q3, Q4, Q5 confirmed by fresh polynomial
+division and differentiation on symbolic cases with zero, constant and
+nonconstant W. Terminology: "w-adic square root" means the polynomial part
+of the square-root Laurent expansion at w=infinity with leading term
+-rw^3. Scope: the fixed system and the stated higher-pair
+parametrizations; not a re-audit of the corner theorem and no
+unrestricted claim.
+
+## chart-system-two-five-seven-certificates.md
+
+Lane R-G, gpt-6-astra (max), adversarial mode, independent oracle built
+from the recurrence j r^2 c_j = sum_i ((n+2)i/2 - j) f_i c_(j-i) for the
+fractional power (no import of the supplied scripts), frozen inputs
+candidate `468288a5652f25d16616368ef1dbfaa97b6f2941571199894e9a77bcb42c32fe`,
+reproducer `d22f3c83b835a76669023d38a23f815d9625e2aa47fdca450a3a066b18627080`.
+
+**Verdict: PASS. First invalid bridge: none. Required repair: none.**
+Per claim: frozen residual formulas agree with independently reconstructed
+polynomial parts and Jacobians; target translations and polynomial shifts
+retain every parameter stratum (for n=5, F -> F+2lambda_3/5 leaves
+lambda_1-3lambda_3^2/10; for n=7 the two lower constants transform by the
+displayed cubic formulas) and the shift w -> w+r preserves the descent ring
+itself; the rational Euler reduction including the shifted row-0 equation;
+(2,5): constant W, polynomial alignment, degree-one product and quadratic
+contradiction; (2,7): every coefficient elimination and separate zero
+branch, both leading-form square arguments including nonvanishing of the
+leading G, the quadratic completion with exhaustive even and odd
+recurrences, the fact that a rational primitive of 1/M^2 for a cubic M
+forces a triple root, and all three final pole-order comparisons; the
+144-record replay (102 s) matches the independent evidence; all ten
+numerators used for n=5,7 have only nonzero integer denominators. Scope:
+the fixed systems at (2,5) and (2,7) under the literal-chart hypotheses;
+nothing unrestricted.
+
