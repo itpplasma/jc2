@@ -574,7 +574,7 @@ exactly the w-rows, that the rows above w^p consist of tails, and that an
 satisfies rows 0, 1 and the extreme row while failing row 2, so the proof
 must use the complete finite system with all mixed terms.
 The complete finite system CAN be solved: `chart-system-two-three-certificate.md`
-(AUTHOR PROOF with an exact reproducer, audit pending) proves that at
+(PROVED HERE at the fixed-system scope; exact reproducer; Astra audit PASS) proves that at
 (m,n)=(2,3) it has no solution at all. The mechanism is the one to
 generalize: F=A^2+B with A the w-adic square root and B the descent-forced
 remainder, the top-down rows force G=[F^(3/2)]_+ up to F, A, 1, the

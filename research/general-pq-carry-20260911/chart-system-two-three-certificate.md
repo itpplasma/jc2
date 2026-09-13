@@ -1,12 +1,14 @@
 # The d=4 chart system at (m,n)=(2,3) has no solution: an exact certificate
 
-13 September 2026. **AUTHOR PROOF with an exact computer-algebra
-certificate (Astra one-shot, lane L-E; reproducer
+13 September 2026. **PROVED HERE at the fixed-system scope: exact
+computer-algebra certificate (Astra one-shot, lane L-E; reproducer
 `solve_chart_system.py --all`, 18.7 s, checks the 180 matrix equations
 against direct differentiation, the F parametrization in both directions,
 25 certificate and descent identities including an explicit Nullstellensatz
 identity, the hostile family for N=0..6 and 29 higher-pair checks);
-independent audit pending (lane R-E).** Scope: the finite literal-chart
+independent Astra-max adversarial audit PASS (lane R-E, recorded in
+`chris-wave-independent-reviews-20260913.md`; A is the polynomial part of
+the square-root Laurent expansion at w=infinity with leading term -rw^3).** Scope: the finite literal-chart
 system of `chart-polygon-consequences.md` at (m,n)=(2,3), i.e. degrees
 (32,48), with c=lambda_0=1 (invertible diagonal source and target scalings
 preserving descent). Consequence at that scope: no polynomial Keller pair

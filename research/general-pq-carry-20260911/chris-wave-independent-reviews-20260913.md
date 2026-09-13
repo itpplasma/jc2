@@ -366,3 +366,37 @@ cubic (A_p^(1/p))_+ and must not be identified with the g=2 effective
 root (P^(2/p))_+ of y-degree six. Nonclaims: the triple-root models, B!=16
 and JC2 are not touched; a non-Keller control is never an (m,n)-pair.
 
+## chart-system-two-three-certificate.md
+
+Lane R-E, gpt-6-astra (max), adversarial mode, independent code (no
+import of the supplied reproducer), frozen inputs candidate
+`a4b6a08b621a2956c35a57784976277734529217a16668dcf12bdffe78fe1c62`,
+reproducer `5a9c883696acb179991e2ca4384b47823770f9fbff85e72e84c76f9ca22861fc`.
+
+**Verdict: PASS. First invalid step: none. Required repair: none.** The
+frozen candidate proves that the finite literal-chart system at
+(m,n)=(2,3) has no solution over C with kappa!=0. Per claim: (1) the
+normalization c=lambda_0=1 by x=ab^3 X, y=Y/b with a^2=c lambda_0 is
+legitimate (leading forms, triangular bounds, w-depths, descent
+rw+c=ab(RW+1) and the determinant's form all preserved,
+kappa_new=kappa a^(1-p-q)b^2!=0, no stratum lost); (2) the encoding is
+exactly the chart system (index sets 42 and 85, seven and ten coefficients
+fixed by the leading forms, deg_r F_j<=p-j literal and NOT the depressed
+bound, which would wrongly exclude [r^7 w]F=-6; descent re-derived
+independently from source-pole cancellation, ranks 9 and 18, free
+dimensions 26 and 57; forced slices F6=r^2, [r]F5=2, F4(0)=1, G9=-r^3,
+[r^2]G8=-3, [r]G7=-3, G6(0)=-1; all 180 matrix slots checked against fresh
+differentiation); (3) the decomposition F=A^2+B is exhaustive including
+at r=0; (4)-(6) the top-down conclusion, the identity
+J(F,G)=(3/8)(J(B,C)-2J(A,Sigma)), the chain rows 4,3 -> R2=R1=0, rows 2,1
+-> W=z constant nonzero, row 2 -> 3TT'=z impossible, and the
+Nullstellensatz identity all re-derived; only nonzero constants and z
+(after z!=0) are divided; (7) the reproducer runs and agrees; (8) the
+higher-pair formulas P5, P7, Q3, Q4, Q5 confirmed by fresh polynomial
+division and differentiation on symbolic cases with zero, constant and
+nonconstant W. Terminology: "w-adic square root" means the polynomial part
+of the square-root Laurent expansion at w=infinity with leading term
+-rw^3. Scope: the fixed system and the stated higher-pair
+parametrizations; not a re-audit of the corner theorem and no
+unrestricted claim.
+
