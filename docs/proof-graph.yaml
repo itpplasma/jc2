@@ -225,3 +225,9 @@ nodes:
     depends_on: [direct-primitive-no-gap-timing-exclusion, direct-balanced-scalar-invariant-transport]
     result: in every surviving primitive balance, Phi is zero or divisible by G and the retained third minor forces T^2|D; hence 5deg(r)>2g, 5deg(n)>4g and 5deg(q)>3g; all squarefree-D and normal-degree <=4g/5 classes are excluded without a jet gap
     boundary: strict-early high-normal-degree repeated-factor states with earlier moving core jets remain; the universal P0/P1 and unrestricted chart interface are OPEN
+  - id: direct-primitive-order-one-scalar-before-square-obstruction
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/scalar-before-square-repeated-D-control.md, research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py]
+    depends_on: [direct-balanced-scalar-invariant-transport, direct-first-order-balanced-deformation-cokernel]
+    result: in the primitive degree-bounded 2:3 core, the order-one square syzygy forces F1=DT*Xi while the actual bracket coefficient is 2F1-prime, so a nonzero scalar row is impossible because deg(DT)>=2; repeated D factors and zero corrections are retained
+    boundary: scoped order-one timing (and its 5delta-3rho=1 extension) only; other timings, higher rows, unrestricted front-end coverage and JC2 remain OPEN

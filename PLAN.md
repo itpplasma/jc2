@@ -146,6 +146,25 @@ invariant or a faithful full source/endpoint ideal, not another finite sample.
 The primitive residue theorem closes genuine subfamilies of this route;
 nonprimitive and arbitrary-p:q production remain separate obligations.
 
+## Primitive order-one scalar-before-square obstruction
+
+Read `research/general-pq-carry-20260911/scalar-before-square-repeated-D-control.md`.
+For the primitive degree-bounded 2:3 square core at
+`(delta,rho,N0)=(2,3,1)`, the exact order-one square syzygy gives
+`F1=DT*Xi`, with arbitrary earlier moving `H/N/Q` jets and arbitrary `R1`.
+The actual series-order bracket coefficient is `J1=2*F1'`. Since primitive
+leading data and `deg(r)<deg(G)` force `deg(DT)>=2`, the scalar row
+`J1=kappa`, `kappa!=0`, is impossible. The UFD/degree argument retains
+repeated `D` factors, common roots and zero corrections. The same calculation
+extends to integer pairs `5*delta-3*rho=1`, namely
+`(delta,rho)=(3m+2,5m+3)`, with `J1=delta*F1'`.
+
+This closes only the scoped order-one timing. It does not remove earlier jets
+in other timings, prove higher-row compatibility, establish unrestricted
+front-end coverage, descend to a plane map, or refute JC2.
+
+Replay: `check_balanced_scalar_invariant_factor_cut.py`.
+
 ## Retained controls and allocation
 
 Audited controls ported from max stay live at their printed scopes: canonical

@@ -188,6 +188,39 @@ def sharp_controls() -> None:
     passed.append("primitive sample has a genuine second-row obstruction")
 
 
+def order_one_scalar_obstruction() -> None:
+    """Check the universal primitive 2:3 order-one obstruction identities."""
+    Df = sp.Function("D")(w)
+    Tf = sp.Function("T")(w)
+    Sf = sp.Function("S")(w)
+    alpha = sp.Function("alpha")(w)
+    lam = sp.Function("lambda")(w)
+    R1 = sp.Function("R1")(w)
+    G = Df*Tf**3
+    r = Df*Sf**3
+    q = gamma*Df*Tf*Sf**2
+    n = gamma**2*Df*Tf**2*Sf/6
+    H1 = Tf*alpha
+    N1 = 3*Sf*alpha/gamma + Tf*lam
+    Q1 = gamma**2*Sf*lam/3
+    check_zero(n*q - 6*G*r,
+               "order-one obstruction: leading invariant", gamma_relation=True)
+    check_zero(2*n*N1 - H1*q - G*Q1,
+               "order-one obstruction: complete square syzygy",
+               gamma_relation=True)
+    F1 = 2*G*R1 + 2*H1*r - (n*Q1 + N1*q)/3
+    Xi = Sf**3*alpha - gamma*Tf*Sf**2*lam + 2*Tf**2*R1
+    check_zero(F1 - Df*Tf*Xi,
+               "order-one obstruction: DT divisibility", gamma_relation=True)
+    J1 = (bracket(G + eps*H1, n + eps*N1, q + eps*Q1,
+                  r + eps*R1, eps, 1, 2, 3)
+          .expand().coeff(eps, 1))
+    check_zero(J1 - 2*sp.diff(F1, w),
+               "order-one obstruction: bracket is 2F1-prime",
+               gamma_relation=True)
+    passed.append("primitive 2:3 order-one scalar obstruction identities")
+
+
 def main() -> None:
     exact_transport()
     forced_row()
@@ -195,6 +228,7 @@ def main() -> None:
     arbitrary_second_row()
     counts = arithmetic_checks()
     sharp_controls()
+    order_one_scalar_obstruction()
     for label in passed:
         print(f"PASS: {label}")
     print(f"Symbolic/control checks: {len(passed)}")
