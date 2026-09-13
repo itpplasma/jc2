@@ -178,3 +178,23 @@ nodes:
     files: [research/general-pq-carry-20260911/first-order-balanced-deformation-cokernel.md, research/general-pq-carry-20260911/check_first_order_balanced_deformation_cokernel.py]
     result: every displayed order-x^h square-row correction has the exact leading-pair syzygy, while tangent removal is equivalent to T^2|a, S^2|b and D|(S*(a/T^2)-T*(b/S^2)); a square-compatible non-tangent correction survives this first test
     boundary: first-order consumer only; full bracket restriction, higher rows, simultaneous corrections and global polynomial descent remain open
+  - id: direct-balanced-scalar-invariant-transport
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md, research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py]
+    sections: [1, 2, 3]
+    result: an exact free-function identity transports F=2HR-NQ/3; after the unique permitted constant-remainder jet normalization, the first forced-square row is delta*Phi-prime+(4rho-5delta)*(G-prime/G)*Phi with Phi=F_rho+(5/72)*n^4/G^3
+    boundary: stated primitive saturated square-core equations and degree bounds; the jet normalization is not asserted to preserve later square rows or to be a plane coordinate change
+  - id: direct-early-balanced-factor-cut
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md, research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py]
+    sections: [1, 4]
+    depends_on: [direct-balanced-scalar-invariant-transport]
+    result: for 0<rho<=5delta/4, arbitrary lower moving jets still force T|D and strict degree bounds deg(r)>g/4, deg(n)>3g/4 and deg(q)>g/2; the early region with normal degree s<=3g/4 is excluded
+    boundary: primitive 2:3 saturated branch only; later scalar-before-square balances, higher normal degrees, nonprimitive endpoints and arbitrary-p:q production are not closed
+  - id: direct-primitive-halfstep-gap-exclusion
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md, research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py]
+    sections: [5, 6]
+    depends_on: [direct-balanced-scalar-invariant-transport, direct-first-order-balanced-deformation-cokernel]
+    result: for rho=2h, the entire primitive class with no positive H,N,Q corrections below h is impossible for every scalar timing, even with arbitrary moving R and arbitrary first/second corrections; a produced Phi2 congruence gives incompatible prime multiplicities
+    boundary: no automatic removal or absorption of earlier moving core jets is proved; proper-power leading controls remain outside the primitive hypothesis and unrestricted JC2 remains OPEN
