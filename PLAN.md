@@ -499,7 +499,12 @@ polynomials W_N=w(1-(-rw/c)^N) agree with w to any finite order: replacing
 w by W_N in the sharp cusp family gives original polynomials satisfying
 any fixed number of Jacobian rows with a nonzero remainder. Hence no
 finite-row, jet or local argument can force L=0; a cusp exclusion must use
-the complete polynomials globally. Two bounded exclusions hold:
+the complete polynomials globally. The literature record
+`nonproper-curve-singularities-20260913.md` confirms that no published
+result excludes cusps on non-proper components; Nguyen Van Chau 1999,
+Theorem 4.4, only forces every such component to be singular, so the
+immersed strata carry at least a node and the cusp question is open in
+the literature as well. Two bounded exclusions hold:
 P=f(xy^3-cy)+x*B(y) with deg B<=2 always has a critical point, and the
 displayed (4,6) boundary family with d=r^3-delta is excluded. The exact
 unsupported implication is recorded there.
