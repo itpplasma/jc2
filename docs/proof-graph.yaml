@@ -186,6 +186,8 @@ nodes:
     sections: [6, 7]
     depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-active-gap-two-finite-source-model]
     missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, universal active-gcd contact and the constructed source projection where g*Delta=2; finite source projection decrease alone is not Keller degree loss
+    minimal_missing_lemma: for the special active-gap-two R=(P^(1/p_star))_+, either {R,-} has a polynomial slice S with {R,S} in C^times, or its obstruction produces an actual original-plane boundary valuation regular on P,Q with nonconstant residue and inherited two-ended characteristic data
+    boundary: same-field projection drop, relative-different/conductor data and the auxiliary Kummer divisor do not supply the slice, the valuation, or plane descent
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
     execution: primary-global-proof-task
   - id: direct-coupled-source-digit-producer

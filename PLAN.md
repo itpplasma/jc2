@@ -267,6 +267,14 @@ producer is OPEN**:
 or an independent contradiction/strict degree drop before that conclusion.
 The active-gcd exclusions, actual Q integrality, full finite target contact
 and constructed source projection do not automatically prove this bound.
+The route-change review isolates the minimal attachment lemma in the surviving
+active-gap-two classes: for `R=(P^(1/p_star))_+`, either the Hamiltonian
+derivation `delta_R={R,-}` has a polynomial slice `S` with
+`delta_R(S) in C^times`, or its obstruction must produce an actual
+original-plane boundary valuation regular on `P,Q`, with nonconstant residue
+and the inherited two-ended characteristic data. Same-field projection drop,
+relative-different/conductor data and the auxiliary Kummer divisor do not
+provide either alternative.
 
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
