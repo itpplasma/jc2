@@ -276,6 +276,13 @@ The retained primitive Jac=w control has nondividing critical degrees
 (4,10) but fails this ring condition by an explicit y^(-2) term. Thus a
 general critical-degree assertion cannot replace original plane descent.
 
+The polynomial-slice alternative is now **REFUTED at this exact scope**:
+no R=x*C(y)+B(y) with nonconstant C has a polynomial S with J(R,S) in
+C*. Highest-x-coefficient cancellation reduces any proposed S, modulo
+C[R], to T(y), where C*T' would have to be a nonzero constant. This
+independently audited obstruction includes all cubic strata. It rules
+out that proposed next step, not the original Keller pair.
+
 ## Finite Magnus packet: banked universal construction at chart hypotheses
 
 Read `research/general-pq-carry-20260911/finite-magnus-transverse-packet.md`.
@@ -337,14 +344,13 @@ producer is OPEN**:
 or an independent contradiction/strict degree drop before that conclusion.
 The active-gcd exclusions, actual Q integrality, full finite target contact
 and constructed source projection do not automatically prove this bound.
-The route-change review isolates the minimal attachment lemma in the surviving
-active-gap-two classes: for `R=(P^(1/p_star))_+`, either the Hamiltonian
-derivation `delta_R={R,-}` has a polynomial slice `S` with
-`delta_R(S) in C^times`, or its obstruction must produce an actual
-original-plane boundary valuation regular on `P,Q`, with nonconstant residue
-and the inherited two-ended characteristic data. Same-field projection drop,
-relative-different/conductor data and the auxiliary Kummer divisor do not
-provide either alternative.
+The attachment alternative recorded in main 3f6ef9d is superseded in its
+polynomial-slice part: the constructed cubic R has no such slice. A further
+argument must turn original polynomial descent and the attached source
+valuations into a contradiction or a different genuine Keller reduction.
+Boundary-valuation existence, same-field projection drop and conductor data
+alone are not that contradiction. This cubic task is scoped to g*Delta=2;
+the arbitrary-parameter multimode producer remains separately OPEN.
 The new left-face restriction and cubic field identity supply actual-source
 inputs; only the exceptional proper-factor case already gives a Keller
 degree decrease.

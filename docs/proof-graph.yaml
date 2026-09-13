@@ -177,6 +177,14 @@ nodes:
     depends_on: [direct-gap-two-polynomial-root-and-cubic-slope, direct-active-gap-two-finite-source-model, direct-actual-signed-strip-interface]
     result: every proper rational right factor over C(R) is excluded or, in the quadratic triple-root case, yields a genuine polynomial Keller counterexample with degree sum strictly below 4*(p+q); global minimality therefore forces C(R,P,Q)=C(x,y)
     boundary: no membership R in C(P,Q) or general Jac=w classification follows; the exact original descent ring is retained, and the primitive critical-degree (4,10) control fails that descent
+  - id: direct-cubic-polynomial-slice-obstruction
+    status: REFUTED-SCOPED
+    review: independent-PASS including arbitrary B, repeated roots of C and x-degree zero
+    file: research/general-pq-carry-20260911/rational-cubic-right-factor-reduction.md
+    sections: [5]
+    depends_on: [direct-gap-two-polynomial-root-and-cubic-slope]
+    result: for every R=x*C(y)+B(y) with nonconstant C, no polynomial S has J(R,S) in C^times; highest-x cancellation modulo C[R] reduces the equation to C*T'=kappa, impossible in C[y]
+    boundary: refutes the polynomial-slice proposal for the actual cubic R, not the original Keller pair; no boundary contradiction or unrestricted inversion follows
   - id: direct-finite-magnus-window-packet
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
@@ -210,8 +218,8 @@ nodes:
     sections: [6, 7]
     depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-universal-left-face-slope-obstruction, direct-cubic-right-factor-degree-reduction]
     missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, universal active-gcd contact, actual left-face restriction and cubic source model with C(R,P,Q)=C(x,y) where g*Delta=2; neither this field identity nor source projection decrease puts R in the target field
-    minimal_missing_lemma: for the special active-gap-two R=(P^(1/p_star))_+, either {R,-} has a polynomial slice S with {R,S} in C^times, or its obstruction produces an actual original-plane boundary valuation regular on P,Q with nonconstant residue and inherited two-ended characteristic data
-    boundary: same-field projection drop, relative-different/conductor data and the auxiliary Kummer divisor do not supply the slice, the valuation, or plane descent
+    minimal_missing_lemma: for the surviving cubic source model, use original polynomial descent and attached source valuations to produce a contradiction or a different actual Keller degree reduction; the polynomial-slice alternative from main 3f6ef9d is impossible
+    boundary: boundary-valuation existence, same-field projection drop, relative-different/conductor data and the auxiliary Kummer divisor are not a contradiction; the cubic model addresses only g*Delta=2 and does not replace the arbitrary-parameter producer
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
     execution: primary-global-proof-task
   - id: direct-coupled-source-digit-producer

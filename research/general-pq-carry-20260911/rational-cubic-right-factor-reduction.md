@@ -257,11 +257,37 @@ not this finite replay, establishes the universal reduction. The
 independently written checker was frozen at SHA256
 `cf43aa654b5e48b86deafdb0afebebeff8379c20e7b751f3093ad11d1d96c1bd`.
 
+## 5. The constructed root has no polynomial slice
+
+For every R=x*C(y)+B(y) with C nonconstant, no polynomial S satisfies
+J(R,S)=kappa in C*. This includes every cubic root constructed above,
+with every discriminant stratum and every value of B.
+
+Suppose such an S exists and write S=sum_(j=0)^N s_j(y)*x^j. If N>0,
+the coefficient of x^N in the constant Jacobian must vanish:
+
+    C*s_N'-N*C'*s_N=0,
+    (s_N/C^N)'=0.
+
+The second equality is in C(y), so s_N=a_N*C^N for a_N in C. Subtract
+a_N*R^N from S. Its Jacobian with R is unchanged and its x-degree
+strictly decreases. Repeating finitely many times gives a polynomial
+T(y) with C*T'=kappa. A nonconstant polynomial C cannot divide a nonzero
+constant, a contradiction. The case N=0 is the same final step.
+
+This proof was independently reconstructed after the cubic checkpoint;
+the audit checked arbitrary B, repeated roots of C and N=0, and gave PASS.
+It is a decisive obstruction to the polynomial-slice proposal in main
+3f6ef9d, not a counterexample to JC2: the original components P,Q are
+different polynomials. The exact source valuation and the field identity
+C(R,P,Q)=C(x,y) still need a further argument to give a contradiction.
+
 ## Next genuine dependency
 
 The field-factor lane has terminated positively: all proper factors are
 eliminated, with an explicit smaller plane pair in the only exceptional
 stratum. A further argument must now use the exact original descent
 ring together with J=-kappa*w in the primitive case, or change object.
+Constructing a polynomial slice for R is excluded by section 5.
 The control forbids replacing this by a general assertion about the
 degrees of the critical curve of a Jac=w map.
