@@ -442,6 +442,31 @@ Astra’s max review also audited the affine-modification surface
 `div_N(x)=F+2E`, `Cl(N)=Z[E]`, and `K_N~E`, while the pulled-back Keller
 two-form has the same class. The balance gives no contradiction; direct
 original-coefficient compatibility remains the live cubic route.
+
+The cross-repository full-moment transfer is now exact; read
+`dc2-full-moment-boundary-transfer.md`. **PROVED at its stated transfer and
+active-cubic scopes; independently audited.** Every actual finite-valued
+escaping divisor maps to a component of the reduced support of the DC2
+full-moment class, and every such support component is an actual boundary
+value curve. A direct Magnus identification is impossible more strongly than
+the valuation mismatch: the integralized Magnus principal part is killed by
+`P^K`, whereas the horizontal full-moment target has no `C[P]`-torsion.
+
+In the active cubic sector the split marked first layer has an explicit
+Vandermonde residue basis. A packet-linked source polynomial has nonzero
+residue on every geometric branch, but its conjugate trace is identically
+zero; componentwise marking cannot be silently replaced by the descended
+full-moment class. In the triple-root stratum a different original-source
+trace gives
+
+    Tr_(C(x,y)/C(P,y))(R^(p-1)*y^2*dQ)=kappa*dy/y.
+
+It forces a compensating missing residue at `x=infinity,y=0`. The next exact
+triple-root task is to classify those opposite-boundary places, including
+whether `Q` is finite or polar there, and turn the full polynomial descent
+conditions into the existing proper-factor degree reduction or another
+genuine smaller Keller pair. This is global rank-two curve information; it
+does not address the separate `g*Delta>2` producer.
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
 residual nondividing-degree/two-ended hypotheses absent from that control.

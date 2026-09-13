@@ -240,11 +240,19 @@ nodes:
     depends_on: [direct-finite-magnus-integral-source-cover]
     result: for gcd(p,q)=1 the norm of V-PQ has exact leading t-degree (p-1)(n+m)+1, which is greater than both coordinate degrees; its polynomial Q^p coefficient is (-P)^p and its zero stratum is F(0,Q)=a_(-p)^p
     boundary: norm support cancellation is not a decreasing original-plane degree invariant; no Keller replacement or universal P-division follows
+  - id: direct-dc2-full-moment-boundary-transfer
+    status: PROVED-HERE-scoped-independent-audit
+    files: [research/general-pq-carry-20260911/dc2-full-moment-boundary-transfer.md, research/general-pq-carry-20260911/check_delta2_cubic_boundary_discriminator.py]
+    depends_on: [direct-integral-source-characteristic, direct-gap-two-polynomial-root-and-cubic-slope, direct-horizontal-cubic-double-root-exclusion]
+    external_dependency: the reviewed full-moment boundary theorem at itpplasma/dc2@982f7b2537c2f74a0a0ba3b9c33d35c1bf9a36cf
+    result: every actual finite-valued escaping divisor maps to a component of the reduced full-moment support; in the active cubic sector the split marked residue layer is explicit, and the triple-root original-y trace is kappa*dy/y, forcing an opposite missing residue at x=infinity,y=0
+    obstruction: the integralized Magnus principal part is C[P]-torsion while the horizontal full-moment target is C[P]-torsion-free, and the explicit packet-linked geometric residues cancel after conjugate trace; no direct module or unmarked-trace identification exists
+    boundary: the opposite place may be a Q-pole; no transverse regularity, proper factor, degree reduction, or general g*Delta>2 exclusion is proved
   - id: direct-residual-transverse-regularity-producer
     status: OPEN
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
     sections: [6, 7]
-    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-cubic-right-factor-degree-reduction, direct-horizontal-cubic-double-root-exclusion]
+    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-cubic-right-factor-degree-reduction, direct-horizontal-cubic-double-root-exclusion, direct-dc2-full-moment-boundary-transfer]
     missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, actual contact and full-window face power; for g*Delta=2 use the squarefree or triple-root cubic with C(R,P,Q)=C(x,y), which does not put R in the target field
     minimal_missing_lemma: use further original polynomial coefficients and descent to exclude the surviving squarefree and triple-root cubic models or construct a different actual Keller reduction; the first-scalar equation alone has controls in both strata, and the polynomial-slice alternative is impossible
     boundary: boundary-valuation existence, same-field projection drop, relative-different/conductor data and the auxiliary Kummer divisor are not a contradiction; the cubic model addresses only g*Delta=2 and does not replace the arbitrary-parameter producer
@@ -252,6 +260,7 @@ nodes:
     finite_target_obstruction: in the actual cubic model the w=1/y valuation has v(x)=2, v(R)=0, v(y)=-1 while P,Q are integral over C[x,R], so C[x,y] is not finite over C[P,Q,R]; quasi-finite unramified birationality cannot be upgraded to properness here
     boundary_transfer_obstruction: source-infinity and endpoint orders do not imply v_E(D_P^K(V))>=0 at the affine Kummer divisor over P=0; the auxiliary P=u*v-1 control has positive boundary orders and v_E(D_P^K(Y))=1-p*K<0
     affine_modification_obstruction: reviewed surface N=C[x,xy,xy^2,xy^3-cy] has div_N(x)=F+2E, Cl(N)=Z[E], and K_N~E matching div_N(dP wedge dQ)=E; class balance supplies no cubic contradiction
+    full_moment_frontier: direct module identification is impossible by C[P]-torsion; for the triple-root cubic classify the forced opposite missing residue at x=infinity,y=0 and seek an actual proper factor or degree reduction, while general g*Delta>2 remains separate
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
     execution: primary-global-proof-task
   - id: direct-coupled-source-digit-producer
