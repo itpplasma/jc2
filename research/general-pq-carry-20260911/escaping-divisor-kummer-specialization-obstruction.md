@@ -1,8 +1,10 @@
 # G1: the escaping divisor E does not specialize to the Kummer divisor F
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot, self-reviewed; 249
-exact SymPy assertions in the companion checker); independent audit
-pending.** Outcome of worker packet MC-8 (target NV-1 step 2, the
+13 September 2026. **PROVED HERE at its obstruction scope: Astra one-shot,
+self-reviewed (249 exact SymPy assertions in the companion checker);
+independent Sol audit PASS (lane R8, fresh oracle, recorded in
+`chris-wave-independent-reviews-20260913.md`); the local model (T3) is
+conditional on the Nguyen adapter.** Outcome of worker packet MC-8 (target NV-1 step 2, the
 dicritical fixed-field bridge): no residual-specific G1 producer. Durable
 content, each at its stated scope:
 

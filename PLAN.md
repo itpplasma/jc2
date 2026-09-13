@@ -699,8 +699,8 @@ banked setup results; V's membership in the fixed field is not proved.
 ## Primary global gap P1: residual-specific transverse regularity
 
 The dicritical fixed-field bridge (NV-1 step 2) is now pinned:
-`escaping-divisor-kummer-specialization-obstruction.md` (AUTHOR PROOF,
-audit pending) proves that the transverse detector is a constant on every
+`escaping-divisor-kummer-specialization-obstruction.md` (PROVED HERE at
+its obstruction scope; Sol audit PASS) proves that the transverse detector is a constant on every
 geometric generic fibre and unramified along the escaping divisor E, so its
 Kummer pole creates no extra place at infinity; that ordinary local
 specialization from E to the affine Kummer divisor F is impossible (the

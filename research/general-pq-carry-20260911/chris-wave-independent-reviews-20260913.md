@@ -284,3 +284,43 @@ Nonclaims: the result excludes only the Type I nonzero pole; immersion and
 a Keller reduction on the cuspidal a=0 stratum are not proved; Type II and
 JC2 remain OPEN.
 
+## escaping-divisor-kummer-specialization-obstruction.md
+
+Lane R8, gpt-5.6-sol (medium), adversarial mode, fresh oracle
+`review_oracle.py` (reconstructs (T1), the detector pole, the (T4) support
+inequalities, J(P0,Q0)=1, (C2)-(C6), regularity over s=0, [U_box]_+=r^6,
+all four inverse compositions for representative B1 and A40 bases), frozen
+inputs candidate
+`f49c8737ca1cc9de7c26ff680ef46594b00fd5ad78cd7e054b2a01486fd4de30`,
+checker `35e5421580a0040840f11ad93026a085cf5483e7323337201b54521a0151c70a`.
+
+**Verdict: PASS at the candidate's stated obstruction-and-scope level;
+first bad bridge in the candidate: none.** Per claim: (1) geometric generic
+fibre lemma PASS, with the scope that "no boundary-budget contribution"
+means none created directly by the affine Kummer pole, not a theorem about
+every future global correspondence; (2) translation transport PASS
+(b_q=a_q; b_(-p)=a_(-p) because binom(n,n+1)=0; the detector's top
+contribution a_q prod_(j<K)(p+q-jp)/p^K Y_a^(p+q-Kp) is nonzero with negative
+exponent; the added monomial -a x^(p Delta) sits exactly on the marked
+threshold and vanishes at x=0; C[P-a,Q]=C[P,Q]); (3) local model (T3) PASS
+conditionally: it follows from the Nguyen adapter (E finite over the
+P-line, since C[z] is finite over C[s]) and would be an unsupported premise
+without it; (4) no-map theorem PASS (t-torsion versus t-torsion-free, also
+for H_E/Y^N H_E; zero generic stalk at F for boundary-supported classes;
+equivariant maps of mu_p-invariant data give no forbidden character; the
+list of what is not excluded is accurate, and multiplication by tau_F is
+tautological); (5) automatic nonvanishing PASS (deck character q mod p);
+(6) rational control PASS (J(P0,Q0)=K'(r)/K'(r)=1 structurally; (C5), (C2),
+(C3), (C6) recomputed; Q0 not polynomial since its numerator is -1 mod y;
+[U_box]_+=r^6); (7) (GAP) and nonclaims PASS; B1 and A40 are not falsely
+excluded. First unsupported programme bridge: (GAP), a global comparison
+from horizontal marked boundary data to the nonzero affine Kummer character
+with original-plane descent and a new vanishing, boundary or degree
+consequence; a repair must define the correspondence, its module category
+and equivariance, prove compatibility with the complete polynomial Q and the
+source primitive, and derive a consequence failing on A40 and B1 for the
+hypotheses they lack. Valid downstream suffix: generic-fibre base change
+creates no infinity place, ordinary local specialization cannot move a
+boundary principal part to the generic affine Kummer divisor, invariant
+inputs give no forbidden character through equivariant local operations.
+
