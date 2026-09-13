@@ -872,6 +872,24 @@ their substantive outputs.
     are not silently promoted, and a future terminal candidate still needs
     a complete independent audit.
 
+Read `research/general-pq-carry-20260911/chris-wave-handoff-20260913.md`
+before starting work on the g*Delta>2 families, and its companion
+`obstruction-catalog-20260913.md` before proposing any producer: the
+catalog lists every recorded refuted inference and hostile control with its
+location. The handoff note records the ordinary-degree mapping
+N=(alpha+beta)*p, M=(alpha+beta)*q, gcd(N,M)=(alpha+beta)*gcd(p,q) with
+gcd(p,q)>=2 proved here, enumerates the admissible chart tuples
+(`enumerate_residual_tuples.py`), and notes that the historical (72,108)
+chart (alpha,beta,p,q)=(4,5,8,12) has Delta=1 and is now excluded, while
+that degree pair retains thirteen admissible charts with Delta>=2. The
+published degree bounds it quotes are unverified placeholders pending a
+primary-source audit. `max-branch-audit-20260913.md` audits every file on
+`origin/max` at `a7a4d2e`: nothing there advances G0/G1 or the cuspidal
+cubic; the a7a4d2e opposite-boundary control violates C(R,P,Q)=C(x,y) and is
+repaired there by the variant P0=r^p+r*w, Q0=x-r^q, which keeps ring
+membership, bidegrees, the finite-Q polar branch and the field identity while
+remaining non-Keller. These are route/handoff records, not status.
+
 `check_finite_magnus_transverse_packet.py` supplies reusable
 `extract_root_coefficients`; its output is initially rational-function data.
 Verify constantness and source compatibility rather than assuming them.

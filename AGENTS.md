@@ -8,6 +8,8 @@ For coefficient-kernel and finite-source work, read `research/general-pq-carry-2
 
 For the **direct residual / approximate-root route**, every new controller or worker must also read `research/general-pq-carry-20260911/frontier-efficiency-audit-20260912.md` and, when using external geometry or expansion results, `research/general-pq-carry-20260911/literature-transfer-audit-20260912.md`. These are route-selection/handoff audits subordinate to `PLAN.md` and the proof graph, not additional status dashboards. Their execution reset is load-bearing: prioritize the source-attached `t`-dependent multi-digit producer (G0) and the actual-pair fixed-field/globalization bridge (G1); treat nonprimitive/higher-band/fixed-tuple work as consumers or stress tests unless it creates a genuinely universal invariant. Do not reopen endpoint-only, conductor-only, fixed-row, old positive-part mode-lattice, or fixed `(72,108)` case queues without a new prerequisite that directly repairs their recorded obstruction.
 
+For work on the families with `g*Delta>2`, also read `research/general-pq-carry-20260911/chris-wave-handoff-20260913.md` and `obstruction-catalog-20260913.md` in the same directory. They are handoff/audit records subordinate to `PLAN.md` and the proof graph; the catalog is the checklist of recorded refuted inferences and hostile controls that any proposed producer must visibly survive.
+
 Keep PROVED HERE, QUOTED/CHECKED, CONDITIONAL, REFUTED, AUTHOR PROOF and OPEN separate. Finite computation, symbolic replay, formal/localized inverses and normalized-tail certificates are not terminal proof evidence.
 
 Preserve exact algebraic scope. In particular:
