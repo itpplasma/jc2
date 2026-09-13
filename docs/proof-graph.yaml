@@ -1,6 +1,6 @@
 terminal: original-unrestricted-JC2-four-polynomial-identities
 terminal_status: OPEN
-review: per-node; new root-trace and actual-source residue claims independently audited; earlier author proofs retain pending review
+review: per-node; root-trace, actual-source residue, full-coefficient and finite-source claims independently audited; earlier author proofs retain pending review
 owner: PLAN.md
 scope: compact-active-dependency-graph
 historical_catalog:
@@ -9,6 +9,33 @@ historical_catalog:
   blob: 230f310ed8daefa9b4a112de2dcb655eba8b85e2
   policy: preserved byte-for-byte; historical evidence scopes and retractions are unchanged; this file selects the active frontier
 nodes:
+  - id: direct-full-carry-residue-inverse
+    status: PROVED-HERE-scoped
+    review: independent-PASS; repeated-root, resultant-zero and scalar-flux controls
+    file: research/general-pq-carry-20260911/full-carry-residue-pairing.md
+    depends_on: [direct-finite-magnus-window-packet]
+    result: the full scalar-window moving-root Jacobian is a perfect residue pairing times multiplication by B_t modulo A_t; the actual Keller Bezout identity constructs its inverse, including repeated-root and zero-digit strata
+    boundary: requires the entire scalar-shape window; local invertibility does not prove global admissibility, and the source direction has nonzero scalar flux
+  - id: direct-source-euler-single-mode-exclusion
+    status: PROVED-HERE-scoped
+    review: independent-PASS
+    file: research/general-pq-carry-20260911/source-euler-single-mode-exclusion.md
+    depends_on: [direct-full-carry-residue-inverse, direct-actual-signed-strip-interface]
+    result: for p>=2, q>p, p not dividing q and 0<Delta<beta, no actual residual packet has only the top noncomposition Magnus exponent; all moving roots and digits are allowed
+    boundary: a Magnus-mode restriction, not a digit-count theorem; multiple noncomposition modes are not excluded, and homogeneous rigidity has acknowledged GGV prior art
+  - id: direct-finite-source-initial-fibre-reconstruction
+    status: PROVED-HERE-scoped
+    review: independent-PASS after replacing a mislabeled checker control by a genuine Keller automorphism
+    file: research/general-pq-carry-20260911/initial-fibre-finite-source-reconstruction.md
+    depends_on: [direct-full-carry-residue-inverse, direct-actual-signed-strip-interface]
+    result: for each tuple, exact source Taylor reconstruction through n+m-1 with declared degree cap m=beta*q, forbidden-coefficient and full marked-ideal tests is necessary and sufficient for a polynomial Keller branch in the stated chart/support class
+    boundary: the cutoff is source Taylor order at x=1, not endpoint bracket depth; no uniform emptiness of all initial data or unrestricted front-end coverage is proved
+  - id: direct-multimode-euler-source-ideal-producer
+    status: OPEN
+    file: research/general-pq-carry-20260911/source-euler-finite-reconstruction-20260913.md
+    depends_on: [direct-source-euler-single-mode-exclusion, direct-finite-source-initial-fibre-reconstruction, direct-actual-source-residue-rigidity]
+    missing: exclude admissible multimode initial data uniformly or obtain actual degree loss using retained Euler forcing, zero center and the exact source-support ideal
+    boundary: all packet constants and zero strata remain variables; one rejected initial packet or a full-rank local Jacobian does not discharge this producer
   - id: suffix
     status: PROVED-HERE-reconstructed-standard
     file: docs/proof.md
@@ -94,8 +121,8 @@ nodes:
   - id: direct-coupled-source-digit-producer
     status: OPEN
     files: [research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md, research/general-pq-carry-20260911/g0-newton-magnus-bifiltration.md, research/general-pq-carry-20260911/scalar-carry-flux-invariant.md]
-    depends_on: [direct-full-d-adic-state]
-    missing: uniform tied-kernel annihilation or degree loss with all moving-D, source, endpoint, singular and zero/discriminant strata
+    depends_on: [direct-full-d-adic-state, direct-full-carry-residue-inverse, direct-finite-source-initial-fibre-reconstruction]
+    missing: uniform scalar-flux exclusion or degree loss for the explicit multimode source ideal with all moving-D, endpoint, singular and zero/discriminant strata; full-window source-line kernel is now proved
     boundary: the primitive full-system exclusion does not close nonprimitive or arbitrary-p:q production
     execution: independent-producer-route
     primitive_closure: direct-primitive-full-system-exclusion closes the complete stated primitive saturated system

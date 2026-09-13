@@ -6,7 +6,8 @@ The target is original unrestricted plane JC2 over C: for every polynomial
 Keller pair, prove all four polynomial inverse identities in `docs/target.md`,
 or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
 Evidence classes remain scoped to each claim. The new root-trace and
-source-residue theorems below have independent correctness audits; earlier
+source-residue, full-coefficient and finite-source theorems below have
+independent correctness audits; earlier
 AUTHOR PROOF entries retain their pending-review status. Symbolic replay is
 not independent review, Lean certification, or a proof of unrestricted JC2.
 
@@ -59,7 +60,7 @@ These are produced source restrictions. They do not imply that the complete
 P,Q are powers or that the finite packet is in the plane field.
 
 **Next producer work:** use the forced zero center and single-root endpoint
-in the nonprimitive/general-p:q source equations, or prove residual-specific
+in the finite source reconstruction below, or prove residual-specific
 transverse regularity. Do not reopen the excluded full primitive system.
 Its uniform w-degree bounds and full square/bracket equations are essential;
 an arbitrary rational companion or truncated jet system is outside its scope.
@@ -145,13 +146,56 @@ admit universal division by P.
 
 Uniform scalar-flux annihilation or degree loss for tied, t-dependent,
 moving-D digits remains OPEN outside the stated closures. The faithful
-linearization is `delta R_pre=projection_pre(M_A*delta A)` with all root and
-digit motion and common Magnus origin. Isolated-face, fixed-D and
-pre-scalar-only rank arguments remain refuted. New work needs a monotone
-invariant or a faithful full source/endpoint ideal, not another finite sample.
+full-window linearization and its source-line kernel are now explicit;
+the source-support ideal is supplied by the finite reconstruction below.
+Isolated-face, fixed-D and pre-scalar-only rank arguments remain refuted.
+New work must exploit the retained multimode forcing and full source ideal,
+not another finite sample or another local-rank calculation.
 The full primitive saturated 2:3 system is excluded. Nonprimitive and
 arbitrary-p:q production must now use kappa0=0 and the monomial zero endpoint;
 later moving coefficients and their stronger divisibilities remain unproved.
+
+### Full coefficient inverse, source-Euler exclusion and finite reconstruction
+
+Read `research/general-pq-carry-20260911/source-euler-finite-reconstruction-20260913.md`
+and its three proof notes. **PROVED HERE at their stated scopes;
+independently audited.** The complete moving-root coefficient Jacobian is
+
+    H_jk=[t^(-j-k)] B_t/A_t,
+    det H=(-1)^((n-1)*(n-2)/2) Res(A_t,B_t)/n^(n+m_actual-2).
+
+The actual Keller Bezout identity constructs its inverse, including repeated
+roots and digit-zero strata. The pre-scalar/scalar-shape kernel is precisely
+the source line, with nonzero scalar flux; it is not zero.
+
+For p>=2, q>p, p not dividing q, an actual residual packet cannot have only
+its top q noncomposition Magnus mode. After removing polynomial composition
+terms, weighted Euler rigidity and 0<Delta<beta force A and B to share t=0,
+contradicting the nonzero Jacobian there. Arbitrary moving D and t-dependent
+digits are included. Multiple noncomposition modes remain in the exact
+forcing term; this is not a one-active-digit theorem.
+
+At x=1, the n-1 first-coordinate coefficients and all packet constants
+determine a unique formal source branch on the justified Keller regular
+locus. Reconstruct through L=n+m-1 with n=beta*p and the declared cap
+m=beta*q, including degree-drop strata. The forbidden coefficients
+u_(k,ell)=0 for n-k<ell<=L are equivalent to all required polynomial degree
+bounds: each finite canonical residual has degree at most L. The two full
+marked ideals (x,w-kappa0)^(p*Delta) and (x,w-kappa0)^(q*Delta) then test
+actual original-plane polynomiality. Passing reconstructs a polynomial
+Keller pair, not merely a regular auxiliary cover. The source theorem
+already forces kappa0=0 on any accepted depressed branch. L is source Taylor
+order, not endpoint bracket depth.
+
+The producer is now uniform emptiness or degree loss for this explicit
+multimode source ideal. All packet parameters and zero strata remain.
+The primitive exclusion and transverse-detector scopes are unchanged.
+
+Both new checkers pass: 232 pairing assertions, 3,420 source arithmetic
+cases, four genuine polynomial Keller reconstructions, and one all-active
+p=3,q=5,beta=2 initial packet rejected at forbidden Taylor order three.
+This last discriminator is not a tuple exclusion. Canonical invertibility
+and homogeneous rigidity have acknowledged GGV prior art.
 
 ## Retained controls and allocation
 
@@ -170,7 +214,7 @@ unreviewed extra max claims are not promoted by this update.
 | M3: local detector | Formalize the product identity and one-divisor test, including K=3 | No automatic regularity producer |
 | P1: global producer | Residual-specific affine/infinity comparison or actual degree loss | Must distinguish the automorphism control |
 | P0: primitive system | Closed by the full logarithmic root-trace theorem | Exact (S),(J),(L),(D) scope; no arbitrary-p:q claim |
-| P0: general producer | Exploit the produced zero center and monomial endpoint in the remaining source equations | Preserve later motion, both endpoints and singular/zero strata |
+| P0: general producer | Apply the multimode Euler forcing and zero endpoint to the exact finite source-support ideal | Preserve all parameters, later motion, both endpoints and singular/zero strata |
 
 `check_finite_magnus_transverse_packet.py` supplies reusable
 `extract_root_coefficients`; its output is initially rational-function data.
