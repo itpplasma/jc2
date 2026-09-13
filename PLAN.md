@@ -459,8 +459,10 @@ The proof produces no proper coefficient field or Keller quotient there.
 ## The cusp obstruction pinned: local lemma and the thirteen d=4 strata
 
 Read `research/general-pq-carry-20260911/local-boundary-cusp-lemma.md` and
-`squarefree-cubic-leading-data-d4.md`. **AUTHOR PROOF (Astra one-shots),
-controller reconstruction PASS; independent audits in progress.**
+`squarefree-cubic-leading-data-d4.md`. **PROVED HERE at their stated
+scopes; independent Astra and Sol audits PASS**, recorded in
+`chris-wave-independent-reviews-20260913.md`. The cusp lemma assumes a
+nonconstant boundary germ (finite h), automatic for monic degrees p,q>=2.
 
 In the chart J_(r,w)(F,G)=-kappa*w, at a common zero of f'=F_r(r,0) and
 g'=G_r(r,0) of orders h1,h2: |h1-h2|<=1, the first transverse row (F_1,G_1)

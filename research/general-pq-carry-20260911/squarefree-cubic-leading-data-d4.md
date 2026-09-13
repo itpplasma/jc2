@@ -1,7 +1,8 @@
 # Squarefree cubic leading data at d=4: the thirteen strata
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot), controller
-reconstruction PASS; independent audit in progress.** Scope: the reviewed
+13 September 2026. **PROVED HERE at the stated leading-data scope;
+independent Sol audit PASS, recorded in
+`chris-wave-independent-reviews-20260913.md`.** Scope: the reviewed
 necessary leading-data conditions of `low-leading-root-budget-and-balanced-squarefree.md`
 and `horizontal-cubic-double-root-exclusion.md` at d=gcd(p,q)=4, which is
 GGV's gcd(deg P,deg Q)=16 corner. This is a finite classification with

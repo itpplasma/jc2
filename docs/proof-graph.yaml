@@ -539,15 +539,15 @@ nodes:
     result: in every surviving primitive balance, Phi is zero or divisible by G and the retained third minor forces T^2|D; hence 5deg(r)>2g, 5deg(n)>4g and 5deg(q)>3g; all squarefree-D and normal-degree <=4g/5 classes are excluded without a jet gap
     boundary: superseded for the full primitive system by direct-primitive-full-system-exclusion; the nonprimitive/general-p:q P0, P1 and unrestricted chart interface remain OPEN
   - id: direct-local-boundary-cusp-lemma
-    status: AUTHOR-PROOF-review-pending
-    review: controller line-by-line reconstruction PASS; independent audit in progress
+    status: PROVED-HERE-scoped
+    review: independent Astra/max audit PASS (541 checks) with a statement-scope repair (finite h); recorded in chris-wave-independent-reviews-20260913.md
     files: [research/general-pq-carry-20260911/local-boundary-cusp-lemma.md, research/general-pq-carry-20260911/check_local_boundary_cusp_lemma.py]
     depends_on: [direct-immersed-source-cyclic-reduction, direct-cubic-actual-field-trace-polynomial]
     result: in the chart J_rw(F,G)=-kappa*w a common zero of f',g' of orders h1,h2 has |h1-h2|<=1, first-row Wronskian -kappa, image branch of multiplicity h+1 with Puiseux pair (h+1,h+2) and local degree h+2; globally F_1=L*U, G_1=L*V with d=gcd(f',g'), kappa+L^2*S=2d(F_2*V-U*G_2), gcd(d,LS)=1, deg L<=deg d-1, total cusp order at most min(p-1,q-1), no common polynomial right factor of degree above one
     boundary: the exact chart family F=f+lambda*w, G=g+lambda*(q/p)*r*w with f'=p*d, g'=q*r*d has J=-kappa*w and attains total cusp order p-1 but has the pole lambda/y in original coordinates; the missing input is original polynomial descent of the multiplier L, which no chart row supplies
   - id: direct-squarefree-leading-data-d4
-    status: AUTHOR-PROOF-review-pending
-    review: controller reconstruction PASS; independent audit in progress
+    status: PROVED-HERE-scoped
+    review: independent Sol audit PASS at the leading-data scope; recorded in chris-wave-independent-reviews-20260913.md
     files: [research/general-pq-carry-20260911/squarefree-cubic-leading-data-d4.md, research/general-pq-carry-20260911/check_squarefree_leading_data_d4.py]
     depends_on: [direct-low-leading-root-budget, direct-horizontal-cubic-double-root-exclusion]
     result: at d=4 the squarefree cubic leading data admit exactly thirteen multiplicity strata, three with Kummer degree two (4*lambda in (0,2,10),(2,2,8),(0,6,6)) and ten with Kummer degree four, each with an explicit (tau,H,C,A_p,B_q) normal form and nonzero cubic discriminant; the five triples containing lambda=1 and the integral cube are excluded

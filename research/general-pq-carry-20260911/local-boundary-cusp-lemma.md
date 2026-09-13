@@ -1,10 +1,17 @@
 # Local boundary cusp lemma in the cubic chart
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot), controller line-by-line
-reconstruction PASS; independent audit in progress.** Scope: the chart
-identity J_{r,w}(F,G)=-kappa*w for polynomials F,G, i.e. the actual cubic
-chart r=xy^3-cy, w=1/y of a hypothetical counterexample, with the monic
-r-degree and depression bounds of the immersed reductions. Nothing here
+13 September 2026. **PROVED HERE at the stated chart scope; independent
+Astra/max audit PASS (541 fresh checks), recorded in
+`chris-wave-independent-reviews-20260913.md`.** Scope: the chart identity
+J_{r,w}(F,G)=-kappa*w for polynomials F,G, i.e. the actual cubic chart
+r=xy^3-cy, w=1/y of a hypothetical counterexample, with the monic r-degree
+and depression bounds of the immersed reductions. Standing hypothesis added
+at the audit's request: the boundary germ (f,g) is nonconstant at the
+common derivative zero, i.e. f' and g' are not both identically zero, so
+the common order h is finite; monic f,g of degrees p,q>=2 satisfy this
+automatically. The strict degree bound on the multiplier L uses the
+positive-row bound deg F_1<=p-2 supplied by depression of the full
+r-polynomial, not boundary depression alone. Nothing here
 excludes cusps; the lemma pins the cusp obstruction to one polynomial
 multiplier L and supplies an exact hostile chart family. Original
 unrestricted JC2 remains OPEN.
