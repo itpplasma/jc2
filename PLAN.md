@@ -108,14 +108,17 @@ H3. The residual theorem in corner terms: replace the specific form
     invariant.
 H4. Descent in every adapted chart, general statement (T3 is the
     mechanical part).
-H5. alpha>1. Two candidate replacements for the non-birational
-    root-coordinate chart: the cyclic cover y=t^alpha (the (3,5) Type II
-    chart becomes a (1,5) chart with J=-3kappa w and a Z/3 symmetry) and
-    the toric chart of the external note (birational in every primitive
-    direction, weighted pole-cleared system with Euler corrections). Exit:
-    a finite system with the elimination structure of R4 for the (3,5)
-    chart at its first admissible corner (one face at d=6,
-    R=x^3(xy^2-lambda)^15), or the proof that neither replacement has it.
+H5. alpha>1. Tested on the Type II (3,5) chart
+    (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
+    chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
+    polar (ord_w F=-3p/2), so F,G are Laurent and there is no polynomial
+    descent; the toric chart is Laurent as well. H5 is therefore: extend
+    R4/R5 to finite LAURENT systems (the pole-cleared weighted equation with
+    Euler corrections of the external note), starting with the (3,5)
+    corner (12,20), direction (2,-1), faces x^2(T-lambda)^10 and
+    x^2(T-lambda)^8(T-2lambda)^2, where the complete (2,3) Laurent systems
+    (116 and 270 parameters) are already constructed. Exit: the residual
+    negative rows eliminated to a contradiction or a solution.
 H6. Coverage per chart family (the bridge lemma redone for each family).
 H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
     (section 7).
@@ -130,12 +133,12 @@ T1. Certificate replays. Rerun `solve_chart_system_two_three.py --all`,
     `solve_chart_system_two_five_seven.py --all` and
     `check_uniform_two_n_emptiness.py` on a second machine; record digests,
     versions and times in `chris-wave-independent-reviews-20260913.md`.
-T2. GGV corner tables beyond Table 2. From Propositions 6.1, 6.4, 6.5,
-    6.7, 7.8 and Theorem 7.6 of arXiv:1401.1784v3, tabulate for the charts
-    (1,4), (1,5) and (3,5) at every admissible d up to coordinate sum 40
-    the surviving starting corners, directions, face polynomials and root
-    multiplicities, one SymPy certificate per row, both surviving branches
-    kept where they occur (the lane output of 13 September is the seed).
+T2. GGV corner tables beyond Table 2. First delivery in
+    `ggv-corner-tables-beyond-table-two.md` ((1,4): d=5, A_0=(5,20);
+    (1,5): d=6, corners (6,30) and (6,15); (3,5): d=6, (18,30)); remaining:
+    reconcile the (3,5) d-range with the wall test's d=4 corner (12,20),
+    extend to coordinate sum 40, one SymPy certificate per row, both
+    branches kept where they occur, then the controller review.
 T3. Descent per chart. For the thirteen Delta=3 types with alpha=1
     (`delta-three-maximal-face-classification.md`) prove polynomiality of
     the literal transforms in the chart (D,1/y) following
