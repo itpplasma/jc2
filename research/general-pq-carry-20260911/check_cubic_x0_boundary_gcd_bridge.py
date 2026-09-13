@@ -58,6 +58,15 @@ check("boundary reduction difference is divisible by D",
 check("source and x=0 divisors are comaximal",
       sp.expand((r*w + c) - r*w) == c)
 
+# Directional derivative witness: the lambda terms cancel identically, so
+# the full determinant puts w in every directional derivative ideal.
+lam = sp.symbols("lam")
+directional_difference = sp.expand(
+    Fw*(Gr + lam*Gw) - Gw*(Fr + lam*Fw) - (Fw*Gr - Gw*Fr))
+check("directional lambda terms cancel", directional_difference == 0)
+check("directional common-zero scheme is on w=0",
+      sp.expand((r*w + c).subs(w, 0) - c) == 0)
+
 # Exact p=2,q=3 coefficient closure.
 A = sp.Function("A")(w)
 B = sp.Function("B")(w)

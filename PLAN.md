@@ -512,6 +512,18 @@ divisor `r*w+c=0` are disjoint, and `J_rw` is a unit on the latter. This
 direct boundary-to-cusp transfer is blacklisted. A future bridge must couple
 the two divisors through new finite-support data or use a different invariant.
 
+Astra's exceptional audit closes a second proposed bridge. For every scalar
+`lambda`, with `A_lambda=F_r+lambda*F_w` and
+`B_lambda=G_r+lambda*G_w`, the complete determinant and Bezout give
+
+    (A_lambda,B_lambda)=(w,d+lambda*L).
+
+Thus every directional common-zero scheme lies on `w=0` and misses
+`r*w+c=0`, including repeated roots and all zero first-row strata. Directional
+derivative ideals and flows cannot couple the two boundaries. The live gap is
+now strictly the global finite-support/original-descent constraint together
+with all determinant rows, or a genuine degree reduction.
+
 At d=4, GGV's B=16 corner, the squarefree leading data admit exactly
 thirteen strata: with Kummer degree two, 4*(lambda_0,lambda_+,lambda_-) in
 {(0,2,10),(2,2,8),(0,6,6)}; with Kummer degree four, (0,1,11),(0,3,9),

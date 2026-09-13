@@ -149,8 +149,36 @@ boundary gcd records etaleness on a different divisor. Any future bridge
 must propagate finite-support data between these loci or use a genuinely new
 invariant; repeating boundary coprimality cannot close the cusp.
 
+## Astra audit: directional derivative ideals do not bridge the divisors
+
+For every scalar `lambda`, set
+
+    A_lambda=F_r+lambda*F_w,
+    B_lambda=G_r+lambda*G_w.
+
+The full determinant gives
+
+    F_w*B_lambda-G_w*A_lambda = kappa*w,
+
+so `w` belongs to `(A_lambda,B_lambda)`. Modulo `w`, the two generators are
+
+    (d+lambda*L)*U,  (d+lambda*L)*V,
+
+where `f'=d*U`, `g'=d*V` and `gcd(U,V)=1`. Bezout therefore lifts to the exact
+ideal identity
+
+    (A_lambda,B_lambda)=(w,d+lambda*L).              (3)
+
+All multiplicities and zero first-row strata are retained. Every common-zero
+scheme of these directional derivatives lies on `w=0`, hence cannot meet the
+`x=0` divisor `r*w+c=0`. This rules out derivative-ideal or directional-flow
+variants of the blacklisted boundary transfer. The remaining live bridge is
+strictly global: finite support plus every original-descent divisibility
+condition, coupled to all determinant rows, must force `L=0` or a genuine
+degree reduction.
+
 ## Verification
 
 `check_cubic_x0_boundary_gcd_bridge.py` replays (1), the chain-rule formulas,
-the `p=2,q=3` coefficient closure, and the failed `(c+z)` descent test.
-Finite replay is not a universal proof.
+the directional witness cancellation, the `p=2,q=3` coefficient closure,
+and the failed `(c+z)` descent test. Finite replay is not a universal proof.
