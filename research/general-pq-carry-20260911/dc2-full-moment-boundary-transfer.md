@@ -288,6 +288,21 @@ restriction, not a classification of all opposite-boundary places.
 It may still be a pole of `Q`; no finite-valued-boundary contradiction
 follows.
 
+The descent ring and this valuation branch alone do not force a degree drop.
+For any `q>p`, the explicit control
+
+    P0=r^p,  Q0=x-r^q,  x=w^2*(c+r*w)
+
+lies in `A`, has `r`-degrees `p,q`, and has a branch of `Q0=0` with
+`v(r)=-3`, `v(w)=-(q-1)`, `v(y)=q-1`, and `v(x)=-3q`; `Q0` is finite there.
+Its Jacobian is
+
+    J_(r,w)(P0,Q0)=p*r^(p-1)*(2*c*w+3*r*w^2),
+
+so it deliberately fails the Keller equation. This is a reusable hostile
+control against any argument using only `A`-membership, source bidegrees and
+finite-`Q` branch data; determinant-sensitive input remains essential.
+
 The exact continuation is now to classify those opposite-boundary places
 using the complete original polynomial descent conditions and either obtain
 a proper rational right factor (feeding the existing smaller-Keller-pair

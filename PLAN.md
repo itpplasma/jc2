@@ -535,6 +535,9 @@ therefore forces polar `Q`; finite `Q` leaves the polar-`R` branch and makes
 and turn the full polynomial descent
 conditions into the existing proper-factor degree reduction or another
 genuine smaller Keller pair. This is global rank-two curve information; it
+must use the determinant: an explicit `A`-valued non-Keller control has the
+same source bidegrees and a finite-`Q` polar branch, so ring/valuation data
+alone do not force degree loss.
 does not address the separate `g*Delta>2` producer.
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
