@@ -423,6 +423,12 @@ double-plus-simple cubic; squarefree and triple-root cases still need a
 contradiction. Only the exceptional proper-factor case already gives a
 Keller degree decrease. The separate general families g*Delta>2 remain
 unexcluded; finishing the cubic case alone would not finish JC2.
+The conductor/normalization route is now explicitly closed at its first
+target-ring bridge; see
+`cubic-target-ring-descent-obstruction.md`. Finite `C[x,R]`-order data and
+the exact different do not imply `R in C[P,Q]`, `R in Frac(C[P,Q])`, or target
+properness. The retained normalized model is a hostile control only, not a
+Keller pair or a JC2 counterexample.
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
 residual nondividing-degree/two-ended hypotheses absent from that control.
