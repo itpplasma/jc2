@@ -525,10 +525,14 @@ automorphism (able to change the Newton polygon and [x^p]P) and then a
 y-translation (which preserves root multiplicities). The transfer needs a
 proof that the literal chart, which already has monomial top forms,
 satisfies the Corollary 5.21 successor condition, or that the automorphism
-can be chosen as a y-translation. If both GGV faces hold in
-literal coordinates, [x^p]P=y^(3p) and only the triple-root stratum
-survives at d=4, so the bridge decides the fate of the thirteen squarefree
-strata. The same note gives conditional opposite restrictions
+can be chosen as a y-translation. The bridge is now closed at the author-proof level:
+`ggv-literal-chart-corner-theorem.md` (Astra lane with the primary source;
+Astra audit in progress) applies GGV's universal Theorem 7.11 and
+Proposition 6.1(9) to the literal pair standardized by a y-translation
+(Proposition 5.20) and proves [x^p]P=y^(3p), C=y^3 at d=4: all thirteen
+squarefree strata are excluded for an actual Keller pair, and
+gcd(deg P,deg Q)!=16 reduces to the cusp problem in the triple-root chart
+and in the g=2 Type I chart. The same note gives conditional opposite restrictions
 (res(xy^4)=lambda0, v(R)=-v(y), sum_B b_B d_B k_B<=2) and a (32,48)
 near-Keller control that satisfies both faces, descent in both charts, the
 field identities and the row-one cusp congruence yet fails the determinant
