@@ -1,6 +1,6 @@
 terminal: original-unrestricted-JC2-four-polynomial-identities
 terminal_status: OPEN
-review: per-node; new root-trace, source-family, characteristic, full-coefficient, finite-source and unrestricted front-end claims independently audited; earlier author proofs retain pending review
+review: per-node; new root-trace, full-coefficient, universal contact, active-gcd, source-root and unrestricted front-end claims independently audited; external characteristic consumer quoted and checked; earlier author proofs retain pending review
 owner: PLAN.md
 scope: compact-active-dependency-graph
 historical_catalog:
@@ -112,13 +112,47 @@ nodes:
     boundary: arbitrary p:q allowed at the source hypotheses; not polynomial invertibility or integrality of y
   - id: direct-actual-target-magnus-contact-budget
     status: PROVED-HERE-scoped
-    review: independent-PASS including all residue-field degree factors
-    file: research/general-pq-carry-20260911/integral-characteristic-magnus-contact.md
-    sections: [3, 4, 5, 6, 7]
-    depends_on: [direct-integral-source-characteristic, direct-finite-magnus-window-packet]
-    premise: coprime q>p>=1 and the actual monic signed-strip pair; the positive budget additionally retains 0<alpha<beta and the stated source rectangles
-    result: monic Hensel factors over C[x][[s^(-1/p)]] give q0 minus its canonical finite Magnus branch only at exponents below -1; actual b_(-n)=0 while optional a_(-p) remains free; Delta-ell0=sum_E(e_E-h_E)*ell_E is at least one
-    boundary: nodal polynomial parametrization disproves promotion of finite contact and exactness to packet equality; no transverse regularity or Delta>1 exclusion follows
+    review: independent-PASS; constant-prefix and characteristic-ring proofs, original full-root orbit, negative active indices and all residue degrees
+    file: research/general-pq-carry-20260911/universal-finite-contact-active-gcd.md
+    sections: [1, 2, 3, 4, 5]
+    depends_on: [direct-integral-source-characteristic, direct-actual-signed-strip-interface]
+    premise: arbitrary gcd(p,q), actual primitive monic signed-strip pair and source rectangles; g is the gcd of p and all active pre-scalar Magnus indices
+    result: constant-prefix monic refinement without x inversion gives finite contact at every actual x=0 target branch; exact antiderivation removes the -1 coefficient; all infinity inertia indices are divisible by p/g and g*Delta-ell0=sum_E(e_E-h_E)*ell_E is at least one
+    boundary: every negative/zero stratum and later tail remains; finite contact is not packet equality, inertia may exceed p/g, and no full reduced source deck is introduced
+  - id: direct-source-polynomial-key-characteristic-consumer
+    status: PROVED-HERE-with-QUOTED-CHECKED-consumer
+    review: independent-PASS for the actual polynomial algorithm and primary-source applicability, including effective nonprimitive source exponents
+    file: research/general-pq-carry-20260911/source-key-polynomial-characteristic-consumer.md
+    sections: [1, 2, 3, 4, 6, 7]
+    depends_on: [direct-actual-signed-strip-interface, direct-actual-source-finite-target-attachment]
+    result: for coprime actual powers p,q the nonnegative-target-power reduction constructs the first key of degree beta*(p*q-p-q)+1; the published two-characteristic-pair contradiction applies for every Delta, and also after an explicitly proved restriction of all active indices to gcd(p,q)*Z
+    boundary: published exclusion is prior art; reducing a noncoprime ratio alone does not produce the required smaller Magnus lattice
+  - id: direct-unrestricted-active-gcd-obstruction
+    status: PROVED-HERE-with-QUOTED-CHECKED-consumer
+    review: independent-PASS on both contact and maximal-gcd consumer dependencies
+    file: research/general-pq-carry-20260911/universal-finite-contact-active-gcd.md
+    sections: [5, 6, 7]
+    depends_on: [direct-actual-target-magnus-contact-budget, direct-source-polynomial-key-characteristic-consumer]
+    result: any minimal unrestricted counterexample has 1<=g<d=gcd(p,q) and g*Delta>=2; all d=1 and all Delta=1 with prime d are excluded uniformly
+    boundary: no arbitrary noncoprime or composite-d closure is claimed; g is computed on each actual coefficient stratum
+  - id: direct-strict-slope-polynomial-root-producer
+    status: PROVED-HERE-scoped
+    review: independent-PASS including the strict threshold, k=1 and the arbitrary-gcd Delta=1 corollary
+    file: research/general-pq-carry-20260911/active-gap-two-finite-source-model.md
+    sections: [5, 6]
+    depends_on: [direct-actual-source-residue-rigidity]
+    premise: leading term of P is x^(A*k)y^(B*k) and every generic P=s root has pole slope at most H/E with B*H-A*E<E; rectangle only for the x-degree bound
+    result: the actual polynomial part (P^(1/k))_+ belongs to C[x,y]; for every actual Delta=1 source pair the primitive root D is polynomial and D(0,y) is constant without any degree-gcd restriction
+    boundary: equality at the slope threshold admits an x pole; polynomiality on the original plane is not regularity on escaping divisors
+  - id: direct-active-gap-two-finite-source-model
+    status: PROVED-HERE-scoped
+    review: independent-PASS including full-jet residue-field equality with noncoprime effective degrees and all generic norm conjugates
+    file: research/general-pq-carry-20260911/active-gap-two-finite-source-model.md
+    sections: [1, 2, 3, 4, 7]
+    depends_on: [direct-unrestricted-active-gcd-obstruction, direct-strict-slope-polynomial-root-producer]
+    premise: actual primitive source pair with active g*Delta=2; p_star=p/g, q_star=q/g, a=alpha*g, b=beta*g
+    result: one escaping E has e=b-1=h+1 and F_E=C(s,q0) of degree p_star; constant original-completion prefixes give polynomial P,Q transports and actual target ramification e; R=(P^(1/p_star))_+ is polynomial and P,Q are integral over C[x,R], R is integral over C[x,P], and the same-field finite projection degree strictly falls from beta*p to beta*g
+    boundary: the compared normalizations are over C[x,P] and C[x,R], not C[P,Q]; no Keller mate or plane automorphism is constructed, no x=infinity place is removed, and primitive D has an E pole when g>1
   - id: direct-finite-magnus-window-packet
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
@@ -150,8 +184,8 @@ nodes:
     status: OPEN
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
     sections: [6, 7]
-    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget]
-    missing: derive one-divisor transverse regularity or strict degree loss using the complete source deformation, actual Q integrality and controlled target contact; contact alone is not packet equality
+    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-active-gap-two-finite-source-model]
+    missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, universal active-gcd contact and the constructed source projection where g*Delta=2; finite source projection decrease alone is not Keller degree loss
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
     execution: primary-global-proof-task
   - id: direct-coupled-source-digit-producer
@@ -159,11 +193,11 @@ nodes:
     files: [research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md, research/general-pq-carry-20260911/g0-newton-magnus-bifiltration.md, research/general-pq-carry-20260911/scalar-carry-flux-invariant.md]
     depends_on: [direct-full-d-adic-state, direct-full-carry-residue-inverse, direct-finite-source-initial-fibre-reconstruction]
     missing: uniform scalar-flux exclusion or degree loss for the explicit multimode source ideal with all moving-D, endpoint, singular and zero/discriminant strata; full-window source-line kernel is now proved
-    boundary: the primitive full-system and coprime Delta=1 exclusions do not close nonprimitive or arbitrary-p:q production
+    boundary: the primitive full-system and active-gcd family exclusions do not close arbitrary noncoprime production
     execution: independent-producer-route
     primitive_closure: direct-primitive-full-system-exclusion closes the complete stated primitive saturated system
-    source_family_closure: direct-consecutive-slope-coprime-exclusion closes the stated literal coprime Delta=1 family
-    produced_source_input: direct-actual-source-residue-rigidity forces kappa0=0 and the monomial zero endpoint; use these in the remaining source equations
+    source_family_closure: direct-unrestricted-active-gcd-obstruction excludes all d=1 and Delta=1 with prime d, strengthening the retained coprime Delta=1 proof
+    produced_source_input: kappa0=0, monomial endpoints, 1<=g<d and g*Delta>=2; the active-gap-two finite source model supplies actual polynomial roots and simultaneous transports
   - id: direct-g1-one-generator-transverse-discriminant
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/g0-g1-vertical-kernel-invariant.md
