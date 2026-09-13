@@ -567,6 +567,12 @@ size b with b-1 fold partners, a cusp forces b>=h+2 but no proper block,
 and the fold transposition does not act on C(x,y) at a cusp; the exact
 gate is that no fold block mixes retained sheets with sheets escaping to
 an opposite divisor.
+The algebraic route (`laurent-row-system-and-extreme-row-control.md`,
+AUTHOR PROOF, audit pending) shows that the Laurent rows in (s,X) are
+exactly the w-rows, that the rows above w^p consist of tails, and that an
+(8,12) control with full descent, literal depression and a cusp with L=1
+satisfies rows 0, 1 and the extreme row while failing row 2, so the proof
+must use the complete finite system with all mixed terms.
 
 Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
 triple-root chart scope; independent Sol audit PASS after a scope repair.** The

@@ -646,3 +646,10 @@ nodes:
     depends_on: [direct-local-boundary-cusp-lemma, direct-two-ended-dictionary-global-budget]
     result: no opposite boundary divisor maps onto Gamma, so the Gamma meridian is a pure transposition tau; its conjugates generate a product of symmetric groups on blocks of size b with mu=ab; the fold correspondence has b-1 partners over the source and is a rational involution only for b=2; a cusp of order h forces b>=h+2 but no proper block; the block field M^(HT) may equal K; at a cusp tau does not normalize H, so the fold transposition does not act on L; the S_5 control (U,V) with J=w, three cusps and polynomial partner sums recovering the whole field shows regular partner functions need not give a smaller field
     boundary: no immersion theorem and no smaller Keller pair; the exact remaining gate is that no fold block mixes retained source sheets with sheets escaping to an opposite divisor, to be proved from the complete Keller equations and the full descent ideal
+  - id: direct-laurent-row-system-extreme-row-control
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-C, Astra one-shot, 1396 exact checks)
+    files: [research/general-pq-carry-20260911/laurent-row-system-and-extreme-row-control.md, research/general-pq-carry-20260911/check_laurent_row_system.py]
+    depends_on: [direct-chart-polygon-consequences, direct-local-boundary-cusp-lemma, direct-descent-versus-boundary-cusp]
+    result: the slice criterion for A is proved; the (s,X) Laurent rows are exactly the w-rows (coefficient of z^j is s^j F_j(1/s), determinant row -s^(n-1) J_n(1/s)); for j>p the rows consist entirely of tails, so no Euler identity for the complete polynomial parts follows from the top rows; an exact (8,12) control with full descent, literal depression, primitive fields and a cusp with L=1 satisfies rows 0, 1 and the extreme row but fails row 2 at r=0; max's common-scalar repair ansatz is excluded by the complete determinant
+    boundary: no immersion theorem; any inference to L=0 from rows 0, 1 and the extreme rows is refuted by the control; the complete system with all mixed terms and tails is required
