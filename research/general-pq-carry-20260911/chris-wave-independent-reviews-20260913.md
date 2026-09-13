@@ -460,3 +460,56 @@ rows are exactly w^0..w^(3m-2) with the closed formula; resonances at
 witness verifies in every detail including both GGV faces and
 J(F,G)=5r^2/8. Four presentational repairs recorded in the note header.
 
+## alpha-greater-than-one-cover-chart-test.md and ggv-corner-tables-beyond-table-two.md
+
+Opus review (controller-launched, 14 September), fresh oracle
+`controller-uniform/review_oracle_wall_opus.py` (164 checks, 0 failures;
+the GGV sieve validated by reproducing Tables 1 and 2 row for row);
+full text in `controller-uniform/review-wall-test-and-corner-tables-opus.md`.
+
+**Headline.** The two lanes disagreed on the (3,5) d-range; the corner
+tables are right. The literal (3,5) chart is excluded at d=3, 4 and 5 and
+the first surviving degree is d=6, A_0=(18,30), A_0'=(3,0),
+R=x^3(xy^2-lambda)^15. The deciding step is neither the active-gcd
+parity condition (the tables' own sentence blamed it, wrongly) nor any
+minimality: it is whether GGV's corner package is applied only in the
+literal coordinates (wall test) or also to the image under GGV's own
+weight-(2,-1) map (x,y)=(X^2 Y, X^(-1)) from the proof of Proposition 6.9
+(tables). At d=4 the Proposition 7.8(2) power test is silent (cover power
+gcd(4,e_i)>=2 for every admissible partition), which is exactly why d=4
+was the only disputed value; the transfer then forces the image's
+(1,0)-face to be the monomial corner (4,12), impossible for
+X^(4m)(Y^(r0)p(Y))^m with two root loci. Corroboration only: GGV's
+unproved list of Remark 7.14 contains (5,20), (6,15), (6,30), (18,30)
+and neither (9,15) nor (12,20) nor (15,25).
+
+**Wall test.** Items 1, 2, 5 PASS and are independent of d (ord_w F=-3p/2
+re-derived from the Type II support half-plane, with the compulsory
+-4c^3 w^(-3) in the effective root); item 3's d=4 corner and item 4's
+(2,3) Laurent systems are correct as conditionals but VACUOUS; the
+summary's "chain divisibility excludes (9,15)" is a mislabel (the
+Proposition 7.8(2) test excludes it). Two conditional inputs audited for
+use only: r=x t^5 and ord_w G=-3q/2. Status: AUTHOR PROOF,
+controller-reviewed, scope corrected; the blacklisted inference is
+recorded in the note header.
+
+**Corner tables.** PASS: every corner, direction, A_0', en(F), q_0, L,
+face-root equation and chart weight re-derived, including both (1,5)
+lower rows, the (3,5) d=6 face and its [F,R]=R certificate, the cubic
+cover non-descent and the chart Jacobian -kappa w^(beta-2); the source
+corrections (lambda_Q in (R existe), Theorem 7.6(8) in Corollary 7.10)
+confirmed. Two write-up defects repaired: the reconciliation sentence,
+and the unstated corner-chain reachability inequality
+h_0(V-v)-rho_0(U-u)>0 plus the exclusion of the transformed corner
+(4,12) at d=6, now stated in the note's addenda. The transfer is
+Keller-preserving only for direction (2,-1), so the (1,4), (1,5) tables
+rest on the plain sieve; the (1,5) rows (3,1,1), (2,2,1) were not
+re-derived. Status: PROVED HERE with QUOTED-CHECKED input at the stated
+scope. Naming warning: the repository's "d=4 corner" (the (1,3) chart,
+A_0=(4,12), direction (4,-1)) is untouched; it was run as a hostile
+control and survives exactly as GGV's Theorem 7.11 exception.
+
+**Consequences applied.** PLAN section 3 H5 now starts at the d=6 corner;
+section 4 T2's reconciliation item is closed; the one-problem note's
+Laurent section carries the scope correction; both graph nodes updated.
+

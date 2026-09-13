@@ -117,11 +117,18 @@ H5. alpha>1. Tested on the Type II (3,5) chart
     polar (ord_w F=-3p/2), so F,G are Laurent and there is no polynomial
     descent; the toric chart is Laurent as well. H5 is therefore: extend
     R4/R5 to finite LAURENT systems (the pole-cleared weighted equation with
-    Euler corrections of the external note), starting with the (3,5)
-    corner (12,20), direction (2,-1), faces x^2(T-lambda)^10 and
-    x^2(T-lambda)^8(T-2lambda)^2, where the complete (2,3) Laurent systems
-    (116 and 270 parameters) are already constructed. Exit: the residual
-    negative rows eliminated to a contradiction or a solution.
+    Euler corrections of the external note), starting with the first LIVE
+    (3,5) corner: d=6, A_0=(18,30), A_0'=(3,0), direction (2,-1),
+    R=x^3(xy^2-lambda)^15, cover leading form U^3(U-lambda V)^15 (the d=4
+    corner (12,20) and its (2,3) Laurent systems are excluded by GGV's
+    weight-(2,-1) transfer, review of 14 September; rule: a (2,-1)
+    direction is never terminal without that transfer). Shape of the
+    computation: for fixed F the negative rows of G are a linear absorbing
+    block; eliminate them and keep only the connection between the
+    top-end resonances F^(-i/4) and the polar-face data, with kappa!=0 as
+    the affine forcing; the dual residue form omega_F=w dr/F_w on the
+    fibres is the geometric version. Exit: the residual negative rows
+    eliminated to a contradiction or a solution.
 H6. Coverage per chart family (the bridge lemma redone for each family).
 H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
     (section 7).
@@ -138,9 +145,9 @@ T1. Certificate replays. Rerun `solve_chart_system_two_three.py --all`,
     versions and times in `chris-wave-independent-reviews-20260913.md`.
 T2. GGV corner tables beyond Table 2. First delivery in
     `ggv-corner-tables-beyond-table-two.md` ((1,4): d=5, A_0=(5,20);
-    (1,5): d=6, corners (6,30) and (6,15); (3,5): d=6, (18,30)); remaining:
-    reconcile the (3,5) d-range with the wall test's d=4 corner (12,20),
-    extend to coordinate sum 40, one SymPy certificate per row, both
+    (1,5): d=6, corners (6,30) and (6,15); (3,5): d=6, (18,30)), reviewed
+    14 September (PASS; the (3,5) d-range is settled: d=3,4,5 excluded,
+    d=6 first survivor). Remaining: extend to coordinate sum 40, one SymPy certificate per row, both
     branches kept where they occur, then the controller review.
 T3. Descent per chart. For the thirteen Delta=3 types with alpha=1
     (`delta-three-maximal-face-classification.md`) prove polynomiality of

@@ -718,18 +718,18 @@ nodes:
     boundary: author proof; the new Lemma T and the coverage of repeated-root configurations are the review targets; general m remains open
   - id: direct-alpha-greater-than-one-cover-chart-test
     status: AUTHOR-PROOF-review-pending
-    review: controller review pending (lane L-W, Astra one-shot, 2726 exact checks)
+    review: independent Opus review (164-check oracle) PASS for the cover chart, the polar effective root and ord_w F=-3p/2 (all d-independent) and for the polynomial-only inconsistency; the d=4 corner (12,20) and the (2,3) Laurent systems are VACUOUS, since GGV's weight-(2,-1) map of Proposition 6.9 excludes d=4 and d=5; scope corrected in the note header; recorded in chris-wave-independent-reviews-20260913.md
     files: [research/general-pq-carry-20260911/alpha-greater-than-one-cover-chart-test.md, research/general-pq-carry-20260911/check_alpha_greater_than_one_cover_chart.py]
     depends_on: [direct-ggv-literal-chart-corner-theorem, direct-chart-polygon-consequences]
-    result: on the cubic cover y=t^3 the Type II (3,5) chart has primitive root r=x t^5, Jacobian -3 kappa w and a Z/3 symmetry, but the effective root is polar and ord_w F=-3p/2, so F,G are necessarily Laurent and no polynomial descent exists; GGV corner data at d=4 give A_0=(12,20), direction (2,-1) and two face forms x^2(T-lambda)^10, x^2(T-lambda)^8(T-2lambda)^2; the finite Laurent systems at (2,3) are constructed with the high-row reduction through [F^(j/4)]_+
-    boundary: blocker H5 is a Laurent-system problem; the residual negative rows are not eliminated; the polynomial-only variant is inconsistent but does not exclude the Type II family
+    result: on the cubic cover y=t^3 the Type II (3,5) chart has primitive root r=x t^5, Jacobian -3 kappa w and a Z/3 symmetry, but the effective root is polar and ord_w F=-3p/2 for every d, so F,G are necessarily Laurent and no polynomial descent exists; the d=4 corner data and the (2,3) Laurent systems recorded in the note describe an excluded case
+    boundary: blocker H5 is a Laurent-system problem whose first live corner is d=6, A_0=(18,30) (see direct-ggv-corner-tables-beyond-table-two); the polynomial-only variant is inconsistent but does not exclude the Type II family; blacklisted inference, a primitive direction (2,-1) treated as terminal without the Proposition 6.9 transfer
   - id: direct-ggv-corner-tables-beyond-table-two
-    status: AUTHOR-PROOF-review-pending
-    review: controller review pending (lane L-J with the primary source; 14 face-certificate families, verbatim quotations verified)
+    status: PROVED-HERE-with-QUOTED-CHECKED-input
+    review: independent Opus review PASS (164-check oracle validated against GGV Tables 1 and 2; every corner, direction, face equation and chart weight re-derived); two write-up repairs applied (the reconciliation sentence, and the reachability and (4,12)-exclusion lemmas stated in the addenda); recorded in chris-wave-independent-reviews-20260913.md
     files: [research/general-pq-carry-20260911/ggv-corner-tables-beyond-table-two.md, research/general-pq-carry-20260911/check_ggv_corner_tables.py]
     depends_on: [direct-ggv-literal-chart-corner-theorem, direct-ggv-normalization-dictionary]
     result: necessary surviving starting corners and faces for (1,4) (d=5, A_0=(5,20), four multiplicity patterns), (1,5) (d=6, corners (6,30) and (6,15) with their directions and patterns) and (3,5) (d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15); polynomial descent of the transformed pair is not supplied by face data
-    boundary: classification of necessary shapes only; the d-range for (3,5) must be reconciled with the wall test's d=4 corner
+    boundary: classification of necessary shapes only; the (3,5) d-range is settled for d<=6 (d=3,4,5 excluded by the weight-(2,-1) transfer, d=6 first survivor); the transfer is Keller-preserving only for direction (2,-1), so the (1,4) and (1,5) tables rest on the plain sieve; the (1,5) rows (3,1,1) and (2,2,1) rest on the lane checker alone
   - id: corner-machine-route
     status: OPEN
     file: PLAN.md

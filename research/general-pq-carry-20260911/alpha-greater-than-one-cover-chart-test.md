@@ -1,8 +1,23 @@
 # The wall test: the cyclic cover gives a Laurent chart, not a polynomial one
 
-14 September 2026. **AUTHOR PROOF (Astra one-shot, lane L-W; 2726 exact
-checks); controller review pending.** Outcome of the test of blocker H5 on
-the Type II (3,5) chart. Durable content:
+14 September 2026. **AUTHOR PROOF, controller-reviewed with a scope
+correction (Astra one-shot, lane L-W; 2726 exact checks; independent
+Opus review, 164-check oracle, recorded in
+`chris-wave-independent-reviews-20260913.md`).** Outcome of the test of
+blocker H5 on the Type II (3,5) chart. Scope correction from the review:
+items 1, 2 and 5 stand and are independent of d; the d=4 corner of item 3
+and the Laurent systems of item 4 describe an EMPTY case, because GGV's
+own weight-(2,-1) map (x,y)=(X^2 Y, X^(-1)) of the proof of Proposition
+6.9 sends the (3,5) pair at degree d to a standard pair in L^(1) whose
+starting corner must again satisfy Propositions 6.5, 6.1(9) and Theorem
+7.11; at d=4 this forces the (1,0)-face of the image to be the monomial
+corner (4,12), which the face X^(4m)(Y^(r0) p(Y))^m with two distinct
+root loci cannot be after any translation. The same transfer excludes
+d=5; the first surviving degree is d=6 with A_0=(18,30), A_0'=(3,0),
+R=x^3(xy^2-lambda)^15 (`ggv-corner-tables-beyond-table-two.md`). The
+failed inference, blacklisted: a primitive direction (2,-1) may be
+treated as terminal without pushing it through that map and re-applying
+the corner package to the image. Durable content:
 
 1. **The cover chart.** With the audited Type II support and the
    strict-slope theorem ((A,B,k,E,H)=(1,5,3p,9,2)) the primitive polynomial
@@ -18,12 +33,17 @@ the Type II (3,5) chart. Durable content:
    Laurent character; blocker H5 is therefore a Laurent-system problem).
 3. **GGV corner data for (3,5).** d=2 is excluded (Theorem 7.11 with
    Proposition 6.1(9)); active g=2 forces d even; the chain divisibility
-   theorem excludes (9,15); at d=4 the corner is A_0=(12,20), A_0'=(2,0),
-   direction (2,-1), with exactly two necessary common face forms,
+   theorem establishes A_0=(9,15) at d=3 and the Proposition 7.8(2) power
+   test then excludes it (the summary of the lane text mislabels this);
+   at d=4 the necessary corner is A_0=(12,20), A_0'=(2,0), direction
+   (2,-1) (SUPERSEDED: this corner is excluded by the transfer above), with exactly two necessary common face forms,
    W=x^2(T-lambda)^10 and W=x^2(T-lambda)^8(T-2lambda)^2, T=xy^2,
    lambda!=0 (necessary shapes, not existence claims). The common cover
    form is H=W(r w^5, w^(-3)) and the leading forms of F,G are H^m, H^n.
-4. **Finite Laurent systems.** At (m,n)=(2,3), original degrees (64,96),
+4. **Finite Laurent systems (VACUOUS after the review: built over the
+   excluded d=4 corner; the construction transfers to d=6, where the rows
+   are -9m..15m and the smallest case (2,3) has original degrees (96,144)).**
+   At (m,n)=(2,3), original degrees (64,96),
    F has rows -12..20 and G rows -18..30; both complete coefficient systems
    are constructed (116 F parameters, 270 G parameters); the high rows
    reduce through [F^(j/4)]_+ with every kernel constant retained; the

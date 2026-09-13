@@ -138,7 +138,37 @@ but it is not yet a proof mechanism at m=3: one must show that the
 second-order faces of the remainder are forced too. Step 3 (Laurent
 Type II) is next.
 
+## 6b. Step 2 continued (14 September, 01:05): branch-and-reduce on the reduced (3,4) system
+
+A factor-based branch-and-reduce (`controller-uniform/branch_reduce_m34.py`:
+substitute linear single factors first, then split products, Groebner
+with a timeout on residual systems of at most ten generators) over the
+84-equation system ran for 1500 s: 28 nodes, 15 open leaves, no leaf
+closed. The deepest open branch is the stratum
+y2=e=v5=z3=x3=u3=w1=y1=v4=z2=x2=b=0 followed by u2 or v3, i.e. the
+equations split off vanishing low coefficients one by one ("absorption")
+and never reach a contradiction by factoring. Conclusion: the mechanism
+is not reached by Groebner or factor splitting in SymPy; the same
+system is now run in Singular, Macaulay2 and Maple (results recorded when
+available), and the general-m route is the pole-order bookkeeping of the
+self-tail at r=0 (the face-absorption induction), not further raw
+elimination.
+
 ## 7. Step 3 (14 September, 01:00): the Laurent form of the one problem (Type II on the cover)
+
+*Scope correction (14 September, 01:10, after the Opus review of the wall
+test): the (3,5) corner at d=4 used below is excluded (GGV's map
+(x,y)=(X^2 Y, X^(-1)) of the proof of Proposition 6.9 forces the image's
+(1,0)-face to be a monomial corner, impossible), so the (2,3) systems of
+this section describe an empty case. The structure derived here, the
+absorbing block G_- and the polar face as the rigid input, is
+d-independent and is to be rebuilt at the first surviving corner d=6,
+A_0=(18,30), R=x^3(xy^2-lambda)^15, where F has rows -9m..15m and the
+smallest case (2,3) has original degrees (96,144). A modular-rank probe
+of the d=4 system for one random F (750 equations, 271 unknowns, rank
+269, augmented rank 270) was run before the correction and carries no
+information.*
+
 
 From `alpha-greater-than-one-cover-chart-test.md` sections 5-6, at
 (m,n)=(2,3), p=8: F has rows -12..20 with the top face H^2
