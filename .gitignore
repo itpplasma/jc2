@@ -334,3 +334,11 @@ TSWLatexianTemp*
 .venv/
 __pycache__/
 *.pyc
+
+# generated artifacts: rebuild with docs/proof-map/build_proof_map.py --build
+docs/proof-map/proof-map.pdf
+docs/proof-map/*.aux
+docs/proof-map/*.log
+docs/proof-map/*.out
+docs/proof-map/*.fls
+docs/proof-map/*.fdb_latexmk
