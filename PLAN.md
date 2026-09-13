@@ -142,6 +142,51 @@ full source/endpoint ideal, not another fixed p,q rank sample. This route is
 independent of proving transverse regularity; the finite-packet theorem does
 not claim to close it.
 
+## New producer theorems: the completed scalar invariant
+
+Read `research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md`
+(13 September; AUTHOR PROOF, independent review pending). Starting from the
+full primitive saturated square/bracket equations, put
+
+    F=2*H*R-N*Q/3,
+    Phi=F_rho+(5/72)*n^4/G^3.
+
+An exact free-function transport identity controls F, including all lower
+moving jets. At the first forced-square row it gives
+
+    B_rho=delta*Phi'+(4*rho-5*delta)*(G'/G)*Phi.
+
+This produces two results, rather than assuming another regularity premise:
+
+- **Early balances, without a jet gap:** for `0<rho<=5*delta/4`, the full
+  equations force `T|D` in `G=D*T^3, r=D*S^3, gcd(T,S)=1`. Primitivity gives
+  `deg r>g/4` and `deg n>3*g/4`. Thus the entire early region with normal
+  degree bound `s<=3*g/4` is excluded, uniformly in the endpoint parameters.
+- **Half-step-gap primitive balances:** if `rho=2*h` and H,N,Q have no
+  positive corrections below h, the full class is impossible for every
+  scalar timing. R may move at every order, and the first/second corrections
+  are arbitrary. The equations produce
+  `Phi2=(D/T)*(T*J-(gamma^2/24)*S^4)` with `T^2|D`, whose prime multiplicities
+  contradict primitive homogeneous transport (or the affine scalar row).
+
+These statements retain repeated factors and zero corrections. They are not
+fixed-beta experiments or a claim that the diagonal finite-Magnus detector
+has become regular. They apply to the stated **primitive 2:3 square core**,
+not automatically to every nonprimitive or arbitrary-p:q branch.
+
+For the next primitive-producer attack, use the exact F transport identity on
+**earlier moving H/N/Q jets** and on scalar-before-square balances; do not
+reopen the proved half-step-gap class with a larger second-row matrix. An
+argument absorbing those earlier jets into polynomial saturated factors must
+be proved, not inferred from the first-order tangent criterion. The general
+P0/P1 and unrestricted front-end obligations remain open.
+
+Replay: `check_balanced_scalar_invariant_factor_cut.py` passes 25 symbolic /
+control checks, including free-function transport, arbitrary second
+corrections, the exceptional resonance and nonprimitive controls. It also
+checks 164 multiplicity and 345 degree instances. The written argument, not
+these finite counts, proves the two stated families.
+
 ## Audited controls ported from `max`
 
 These controls remain on `main` because they repair false bridges or isolate
