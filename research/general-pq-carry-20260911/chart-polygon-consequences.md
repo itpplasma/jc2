@@ -157,3 +157,31 @@ counterexample in both surviving strata, without any cusp analysis. The
 g=2 structure P=R^(p/2)+lower is additional information the system does
 not need.
 
+## 8. Controller working note: the square-root normal form (PROVED HERE, elementary)
+
+For the certified m=2 shape A=-rw^3+A_2 w^2+A_1 w+A_0, B=U+Kw+rWw^2 one has
+identically
+
+    F = A^2+B = (A - W/(2w))^2 + E,   E = E_1 w + E_0 + W A_0 w^(-1) - (W^2/4) w^(-2),
+    E_1 = K + W A_2,   E_0 = U + W A_1,
+
+so F is the square of a Laurent polynomial with a single negative term up
+to a remainder of w-degree at most one. Reading the two audited endgames
+in these variables: the (2,3) certificate ends with W=z constant, E_1=0,
+A_0=0 (after the shift v=w-L) and A=-rv^3-v^2+Tv, B=z(rv^2+v-T/2), where
+the last row says 3T^2-2zr is constant, an ODE on T whose solutions are
+square roots, never polynomials; the (2,5) certificate ends with W=z
+constant, E_1=0 (K=-A_2 z after its shift) and A_0 a nonzero constant,
+the last identities again being ODE-type constraints on the coefficient
+functions with no polynomial solution. So in both cases the obstruction is
+polynomiality in r of one forced coefficient function, and the endgame is
+"W constant and E_1=0". The tail coefficients tau_1, tau_2, tau_3 of
+{F^(n/2)}_- for n=3,5,7 are computed in `check_square_root_normal_form.py`
+in the variables (W,E_1,E_0,A_2,A_1,A_0): they are polynomials of degree
+n-2 (n=3: 2; n=5: 3; n=7: 4) in E_1, with E_1-free parts such as
+tau_1^(3) = 3Wr^3(A_1W-2E_0)/8 and tau_2^(3) = -3A_0W^2r^3/8. The uniform
+target for (2,n) is therefore the pair of conjectures (i) rows 4..0 force
+W constant and E_1=0 for every n, and (ii) the residual constraints on
+(A_2,A_1,A_0,E_0) then have no polynomial solution for kappa!=0, uniformly
+in n. Neither is proved here.
+
