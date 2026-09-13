@@ -247,3 +247,40 @@ row is the triple-root pure-edge model; point corrections on
 ramification-three and ramification-five lines, opposite first-dependent
 coefficients, opposite cover indices and nu_P are not determined.
 
+## type-one-pole-exclusion-moving-chart.md
+
+Lane R5, gpt-6-astra (max), adversarial mode, fresh oracle
+`review_oracle.py` (90 independent exact checks, SymPy 1.14: residue
+reconstruction [T^-3]Z=-(1/3)[z^-1]calP^(3/p) verified by truncated
+composition, (p,q)=(8,12),(12,20), arbitrary later moving coefficients, both
+Jacobian normalizations, all named controls), frozen inputs candidate
+`0432218d97a8d59ca5877caf367170ae61f99e21766fcb3e122e82a14ba20266`,
+checker `dc6abc330f3717908fd3f4afe610c80e3bc72f3c39ca579784eb5ce318056d36`;
+both banked source notes byte-identical to their versions at b48be23.
+
+**Verdict: PASS at the stated Type I scope, relative to the two banked
+source theorems; first invalid bridge: none; exact repair: none required.**
+Per claim: (1) polynomial chart, monicity, initial forms and valuation
+normalization PASS: for fixed z_0 the path x=t^4(c+z_0 t), y=t^-2 is an
+algebraic Puiseux source path, the finite Laurent substitution gives
+calP in C[t,z] with calP(0,z)=(z^2+a)^N by a polynomial-identity argument
+(no uniform convergence needed), the generic chart induces a valuation of
+C(x,y) with v(x)=4, v(y)=-2, v(r)=-1 and residue field C(z^2), monicity
+comes from the unconditional pure edges [x^p]P=y^(3p), [x^q]Q=y^(3q), and
+the zero-t Jacobian row gives calQ_0=(z^2+a)^M without squarefreeness.
+(2) Weighted Jacobian t*J-p*calP*calQ_z+q*calP_z*calQ=2kappa t^(p+q+3)
+PASS. (3) Monic inverse over C[t] and complete-tail resonance PASS: the
+coefficient of t^L T^(q-L) is annihilated, only the constant t-coefficient
+of Z_T contributes, no stratum removed. (4) Z_T(0,T)=1+a/(2T^2)+3a^2/(8T^4)
++..., resonant equation 0=-3kappa a^2/(4p), hence a=0: PASS. (5)
+Laurent-derivative reconstruction in the original chart, factor two from
+w=t^2, depressed formula rho_3=(p-3)u^2/(2p^2)-s_4/p: PASS. (6) Type II
+resonance neutral (Z(0,T)=T+cT^-1+0T^-2+0T^-3, [z^-1]sqrt(H_II)=0): PASS for
+this resonance only. (7) Composition, automorphism, rational, regular-cusp,
+r->r+e/w and low-row S=r^2+a/w controls survive at their scopes: PASS.
+Distinctions to preserve: constant algebraic paths versus the generic
+function-field valuation; unconditional pure edges for monicity.
+Nonclaims: the result excludes only the Type I nonzero pole; immersion and
+a Keller reduction on the cuspidal a=0 stratum are not proved; Type II and
+JC2 remain OPEN.
+

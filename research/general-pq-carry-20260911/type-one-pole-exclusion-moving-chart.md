@@ -1,11 +1,13 @@
 # Type I pole exclusion at active gcd two: a moving-chart resonance
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot, self-reviewed);
-controller arithmetic check PASS on the resonance coefficient; independent
-Astra audit in progress.** Claim at the stated scope: in the g=2, Delta=2,
+13 September 2026. **PROVED HERE at the Type I scope relative to the two
+banked source theorems (pole equivalence and the valuation ratio): Astra
+one-shot, self-reviewed; controller arithmetic check PASS; independent
+Astra-max audit PASS (lane R5, 90 fresh oracle checks, recorded in
+`chris-wave-independent-reviews-20260913.md`).** Claim at the stated scope: in the g=2, Delta=2,
 Type I family ((alpha,beta)=(1,3)) the retained pole coefficient a of the
 effective root R=D^2+Axy^2+Bxy+Cx+a*y+b must vanish, for every even p,q with
-p not dividing q. If audited, every Type I model has polynomial chart
+p not dividing q. Consequently every Type I model has polynomial chart
 transforms and the remaining Type I obstruction is the cusp of the boundary
 parametrization, exactly as for the cubic model. Type II is not touched.
 Original unrestricted JC2 remains OPEN.

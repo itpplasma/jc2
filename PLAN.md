@@ -315,13 +315,13 @@ The compulsory pole is not removed. Type I a!=0, cuspidal a=0, all
 Type II survivors, and other g,Delta remain open. Source shapes alone
 have exact Jacobian-zero controls; they do not force the Keller producer.
 
-Read also `type-one-pole-exclusion-moving-chart.md`. **AUTHOR PROOF;
-independent audit in progress.** In the moving source chart r=z/t, w=t^2
+Read also `type-one-pole-exclusion-moving-chart.md`. **PROVED HERE at the
+Type I scope; Astra audit PASS.** In the moving source chart r=z/t, w=t^2
 the Type I model becomes monic calP,calQ in C[t,z] with
 calP(0,z)=(z^2+a)^(p/2) and t*J(calP,calQ)-p*calP*calQ_z+q*calP_z*calQ
 =2*kappa*t^(p+q+3); the resonant coefficient t^(p+q+3)*T^(-p-3) in the monic
-root coordinate equals -3*kappa*a^2/(4p) and must vanish. If the audit
-passes, every Type I model has a=0 and polynomial chart transforms, so
+root coordinate equals -3*kappa*a^2/(4p) and must vanish. Every Type I
+model therefore has a=0 and polynomial chart transforms, so
 Type I reduces entirely to the boundary-cusp problem; Type II's analogous
 coefficient is zero and this mechanism does not touch it.
 
