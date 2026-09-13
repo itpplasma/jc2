@@ -603,3 +603,10 @@ nodes:
     depends_on: [direct-gcd16-corner-normalization-and-controls]
     result: GGV's B is the minimum degree gcd over counterexamples, so a literal cubic d=4 pair (gcd 16) is GGV-minimal and the minimality mismatch is void at d=4; corner dictionary m=p/d, n=q/d, A_0=(alpha d,beta d); in Corollary 7.13's own coordinates [x^(4m)]P=lambda_P y^(3p); the corollary is existential through the Corollary 5.21 normalization (Proposition 4.7's unspecified automorphism, then the y-translation of Proposition 5.20), the automorphism can change the Newton polygon and [x^p]P (exact shear example), the translation preserves root multiplicities
     boundary: Corollary 7.13 alone does not force [x^p]P=y^(3p) in the repository chart (REFUTED as stated); OPEN whether the literal d=4 pair satisfies the Corollary 5.21 successor condition or the automorphism can be chosen as a y-translation; no squarefree stratum excluded unconditionally
+  - id: direct-delta-three-face-classification
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (MC-7 lane, Astra one-shot, self-reviewed, 214 exact checks)
+    files: [research/general-pq-carry-20260911/delta-three-maximal-face-classification.md, research/general-pq-carry-20260911/check_delta_three_face_classification.py]
+    depends_on: [direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-all-polar-effective-root]
+    result: for Delta=3 the maximal left face belongs to exactly one of ten K=1 or three K=2 resonance types (rational-slice ODE with integer pole orders and simple level zeros), alpha*delta=3h-K, beta*delta=3e-K, delta|2g for K=1 (even delta not dividing g possible) and odd delta|g for K=2; the primitive root D=(P^(1/p))_+ is polynomial in every type including the equality case (xy^4-cy^2)^p; the chart (D,1/y) is birational iff alpha=1; GGV corners (1,4),(2,5) compatible, (2,7,8,12) has Delta=5
+    boundary: face-equation and root statements only; no Keller reduction, exclusion or realization; polynomial D does not give polynomial chart transforms (control (xy^4-y^2)^2+y^3+y+1); Jacobian-zero composition controls satisfy every face statement

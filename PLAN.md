@@ -243,6 +243,19 @@ The reusable checker `check_full_window_left_face_power.py`
 retains nonzero infinite tails, nondepressed inverse roots and the exact
 countercontrols to dropping beta>1 or the general-K window hypothesis.
 
+The Delta=3 analogue is classified:
+`delta-three-maximal-face-classification.md` (AUTHOR PROOF, audit pending)
+proves that the maximal left face belongs to exactly one of ten K=1 or
+three K=2 resonance types of the rational-slice equation, with
+alpha*delta=3h-K, beta*delta=3e-K, delta|2g for K=1 (even delta not
+dividing g is possible, so the Delta=2 divisibility does not transfer
+verbatim) and odd delta|g for K=2; that the primitive root
+D=(P^(1/p))_+ is polynomial in every Delta=3 type, the equality case
+(xy^4-cy^2)^p included; and that the chart (D,1/y) is birational iff
+alpha=1. This supplies the chart for a Delta=3 immersed/cuspidal analysis
+but no reduction yet: polynomial D does not make the chart transforms
+polynomial, and the composition controls satisfy every face statement.
+
 ## General polynomial effective root and all polar transitions
 
 Read `research/general-pq-carry-20260911/all-polar-window-and-effective-root.md`.
