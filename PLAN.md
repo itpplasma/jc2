@@ -456,6 +456,39 @@ All asymmetric leading-data strata in this entire family are excluded.
 The balanced cuspidal stratum, all later coefficients and d>2 remain.
 The proof produces no proper coefficient field or Keller quotient there.
 
+## The cusp obstruction pinned: local lemma and the thirteen d=4 strata
+
+Read `research/general-pq-carry-20260911/local-boundary-cusp-lemma.md` and
+`squarefree-cubic-leading-data-d4.md`. **AUTHOR PROOF (Astra one-shots),
+controller reconstruction PASS; independent audits in progress.**
+
+In the chart J_(r,w)(F,G)=-kappa*w, at a common zero of f'=F_r(r,0) and
+g'=G_r(r,0) of orders h1,h2: |h1-h2|<=1, the first transverse row (F_1,G_1)
+has Wronskian -kappa there, the image branch has multiplicity h+1 with
+Puiseux pair (h+1,h+2), and the local degree is h+2. Globally F_1=L*U,
+G_1=L*V with d=gcd(f',g'), U=f'/d, V=g'/d, S=U'V-UV', and
+
+    kappa+L^2*S=2*d*(F_2*V-U*G_2),  gcd(d,L*S)=1,  deg L<=deg d-1.
+
+The immersed argument is exactly deg d=0 forcing L=0. The total cusp order
+is at most min(p-1,q-1) and (f,g) has no common polynomial right factor of
+degree above one. The exact chart family F=f+lambda*w, G=g+lambda*(q/p)*r*w
+with f'=p*d, g'=q*r*d has J=-kappa*w and attains total cusp order p-1; in
+original coordinates it carries the pole lambda/y. Hence the missing input
+for every cusp stratum is original polynomial descent of the multiplier L,
+not another chart row or another local jet.
+
+At d=4, GGV's B=16 corner, the squarefree leading data admit exactly
+thirteen strata: with Kummer degree two, 4*(lambda_0,lambda_+,lambda_-) in
+{(0,2,10),(2,2,8),(0,6,6)}; with Kummer degree four, (0,1,11),(0,3,9),
+(0,5,7),(1,1,10),(1,2,9),(1,3,8),(1,5,6),(2,3,7),(2,5,5),(3,3,6). Each has an
+explicit (tau,H,C,A_p,B_q) normal form with nonzero cubic discriminant; the
+d=2 half-integer exclusion does not apply and no other reviewed condition
+removes a stratum. The B=16 job is therefore explicit: for each of these
+thirteen squarefree strata and for the triple-root model, use original
+descent to kill L or produce a genuine reduction at the cusp. GGV's
+Corollary 7.13 opposite edge is available there as a checked input.
+
 ## Complete cusp factors, source periods and the actual field equation
 
 Read `canonical-cusp-field-exclusion.md`,

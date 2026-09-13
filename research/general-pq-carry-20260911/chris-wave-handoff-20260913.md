@@ -617,3 +617,101 @@ CHECK: exact algebra with all residue degrees retained; a SymPy oracle on
 the cubic model with symbolic p; frozen candidate with SHA256; no PLAN or
 graph edits. Return the dictionary, the assembled identities, and either a
 new inequality with its proof or the exact reason none follows.
+
+## 13. Appendix C: worker packet MC-6 (added after the literature calibration)
+
+Base: `itpplasma/jc2` chris `a17f351`. Read `AGENTS.md`, `docs/target.md`,
+`PLAN.md` (sections on the cubic model, the immersed reductions, the
+opposite boundary, the numbered inventory, and the calibration paragraph
+that begins "Read `research/general-pq-carry-20260911/chris-wave-handoff-20260913.md`"),
+then in `research/general-pq-carry-20260911/`:
+`literature-calibration-20260913.md` items 7, 9, 23 (GGV 2017 Corollaries
+7.9, 7.12, 7.13 and Remark 7.14; GGHV Prop. 4.3), `active-gap-two-finite-source-model.md`,
+`immersed-source-cyclic-keller-reduction.md`, `nonmonic-immersed-squarefree-keller-reduction.md`,
+`low-leading-root-budget-and-balanced-squarefree.md`,
+`opposite-terminal-cluster-and-simple-face-exclusion.md`,
+`cubic-actual-field-trace-polynomial.md`, `dc2-full-moment-boundary-transfer.md`
+sections 5-6, `horizontal-corner-comparison.md`, and the obstruction
+catalog entries A6-A11, A49, A50, B1, B5.
+
+Mode: first a LITERATURE-DICTIONARY step, then DISCOVER, then FALSIFY.
+
+TERMINAL CLAIM: original unrestricted JC2. The concrete target of this lane
+is the family statement "no polynomial Keller counterexample has
+gcd(deg P, deg Q)=16", equivalently: the cubic chart (alpha,beta)=(1,3) with
+d=gcd(p,q)=4 is empty for all p=4m, q=4n, gcd(m,n)=1, including every
+cuspidal stratum. GGV 2017 prove B=16 or B>20 (Cor. 7.12), so this would
+be a new published-level statement; Zoladek's claimed B>16 has a known gap.
+
+ESTABLISHED (repository, at their audited scopes): for the actual cubic
+model, R=x*C(y)-c*y+d0 with C=y^3+A*y+B, c!=0; P,Q integral over C[x,R];
+R integral over C[x,P]; C(R,P,Q)=C(x,y); the source end has one escaping
+place E over x=0 with e=2, h=1, ell_E=1, residue field C(r_E),
+s=K0(r_E), q_E=L0(r_E), deg K0=p, deg L0=q, C(K0,L0)=C(r_E); deg_y P(0,y)=p;
+double-plus-simple C excluded; immersed squarefree and triple-root strata
+give a smaller counterexample; for d=2 the squarefree leading data are
+(0,3/2,3/2); the trace Tr_{C(x,y)/C(P,y)}(R^(p-1)y^2 dQ)=kappa*dy/y in the
+triple-root stratum forces a missing place with x=infinity, y=0; in any
+first-bounded constant-prefix chart at the opposite end with finite Q on
+one generic branch the whole chart is regular and p/d divides the residue
+P-degree (Nguyen input); deg_x P(x,0)<=p-2, deg_x Q(x,0)<=q-2; for alpha=1,
+g>1 the leading edges are pure; y is primitive over C(P,Q) with the
+primitive equation Gamma*Y^mu+A_2*Y^(mu-2)+...+A_mu=0.
+
+QUOTED INPUT TO RE-CHECK FIRST (do not use before re-reading it): GGV,
+J. Algebra 471 (2017), arXiv:1401.1784 v3, Corollary 7.13: for a standard
+(m,n)-pair with B=16 (their B=gcd(N,M)), Dir(P)=Dir(Q)={(4,-1),(-2,1),(-1,0),(0,-1)},
+l_{4,-1}(P)=lambda_P*R0^m with R0=x*(x*y^4-lambda0)^3,
+l_{-2,1}(P)=lambda_P*R1^(4m) with R1=y*(x*y^2-lambda1), en(F)=(3,9).
+Fetch the arXiv text (WebFetch) and confirm the exact statement,
+hypotheses and the normalization ("standard (m,n)-pair in L^(1)") before
+translating. FIRST TASK: prove or refute the dictionary between GGV's
+standard-pair normalization and the repository's literal chart
+(front-end note `unrestricted-minimal-source-front-end.md`): which source
+and target transformations relate them, whether the repository's cubic
+model at d=4 satisfies GGV's B=16 hypotheses, and what Cor. 7.13 then
+says in repository coordinates. Expected translation (to be verified, not
+assumed): P has Newton polygon with vertices (0,0),(m,0),(4m,12m),(0,4m),
+m=p/4; the lower-right edge from (m,0) to (4m,12m) has face polynomial
+x^m*(x*y^4-lambda0)^(3m); so P(x,0) has degree exactly p/4 with a nonzero
+leading coefficient, and the opposite end x=infinity, y=0 carries ONE
+cluster xy^4=lambda0 of multiplicity 3m together with the axis factor x^m.
+
+FIRST GAP (after the dictionary): combine the opposite-edge structure
+(a repeated cluster of multiplicity 3m at x*y^4=lambda0, plus x^m) with the
+trace-forced missing place and the field/trace equation, and either
+(1) exclude the cuspidal cubic strata at d=4 outright, or (2) construct a
+genuine smaller Keller pair there (with polynomiality, constant Jacobian,
+strict ordinary degree loss and noninvertibility all proved), or (3)
+identify the exact first unsupported inference and a hostile control that
+realizes the opposite-edge shape with a cusp and no contradiction.
+
+Named predictions to state before computing: (i) in the opposite chart
+x=lambda0*y^(-4)+..., the residue P-polynomial of the cluster has degree 3m
+and Q is either finite on it (then p/d=m divides 3m, consistent) or polar;
+(ii) the missing place forced by the trace lies on this cluster; (iii) if
+Q is finite on the cluster the whole chart is regular and the pair
+restricted to the cluster gives a polynomial parametrization of a nonproper
+component with degree ratio m:n.
+
+FALSIFIERS: the strengthened non-Keller control P0=r^p+r*w, Q0=x-r^q
+(max-branch audit), which satisfies ring membership, bidegrees, the finite-Q
+polar branch and C(R,P,Q)=C(x,y); the rational Keller pair
+P=x^3y^6-x^2y^3, Q=1/(xy^2); the Jacobian-zero composition controls; the
+automorphism P=x+y^n, Q=y+P^k wherever residual hypotheses are dropped.
+Any step that also "excludes" these is wrong.
+
+FORBIDDEN INFERENCES: assuming N=X (finiteness of the two-chart surface);
+inferring a right factor or a smaller pair from ring membership and
+valuations without the determinant (A6-A11, max-branch control); treating
+GGV's Newton polygon as ours without the proved dictionary; discarding a
+zero stratum; assuming the opposite cluster is simple (it is not).
+
+CHECK: complete argument at its exact scope; SymPy oracle on explicit
+controls (differentiate actual polynomials; never replay repository state);
+frozen candidate with SHA256; no repository edits. Deliverables in
+the lane's scratch directory::
+`dictionary.md` (GGV normalization vs repository chart, with the re-read
+statement of Cor. 7.13 quoted), `candidate.md` (working-packet header,
+predictions, argument or first unsupported inference), `check_candidate.py`,
+`report.md` (at most 600 words).
