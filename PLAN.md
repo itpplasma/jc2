@@ -497,6 +497,20 @@ terms, weighted Euler rigidity and 0<Delta<beta force A and B to share t=0,
 contradicting the nonzero Jacobian there. Arbitrary moving D and t-dependent
 digits are included. Multiple noncomposition modes remain in the exact
 forcing term; this is not a one-active-digit theorem.
+In the surviving cubic specialization, put
+`C_r=([t^(-j)]A^(r/p))_(j=1,...,n-1)` and
+`S_force=sum_(r=-p)^q beta*(q-r)*lambda_r*C_r`. The exact moving-D equations
+then give
+
+    H*((n-k)u_k)=N*sigma*e_last-S_force,
+    H*(z*u_k')=Delta*sigma*e_last,
+    H*(N*z*u_k'-Delta*(n-k)*u_k)=Delta*S_force.
+
+Since `H` is invertible, these rows absorb `S_force`; they do not force it to
+vanish. In the cubic chart `n=3p, Delta=2`, and the hatted root has
+`Rhat=W^3+A*X^2*W+B*X^3-c*X*W+C*X^2`; the `-c*X*W` term has exactly the
+admissible marked order. Thus direct coefficient compatibility still needs a
+new theorem forcing `S_force=0` or a genuine plane degree decrease.
 
 At x=1, the n-1 first-coordinate coefficients and all packet constants
 determine a unique formal source branch on the justified Keller regular
