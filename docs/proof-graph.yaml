@@ -248,7 +248,6 @@ nodes:
     missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, actual contact and full-window face power; for g*Delta=2 use the squarefree or triple-root cubic with C(R,P,Q)=C(x,y), which does not put R in the target field
     minimal_missing_lemma: use further original polynomial coefficients and descent to exclude the surviving squarefree and triple-root cubic models or construct a different actual Keller reduction; the first-scalar equation alone has controls in both strata, and the polynomial-slice alternative is impossible
     boundary: boundary-valuation existence, same-field projection drop, relative-different/conductor data and the auxiliary Kummer divisor are not a contradiction; the cubic model addresses only g*Delta=2 and does not replace the arbitrary-parameter producer
-    cubic_boundary: in R=x*(y^3+A*y+B)-c*y+C, every simple root a of the cubic gives R_x(a)=0 and R_y(c/C'(a),a)=0; squarefree and double-plus-simple strata therefore have critical points, leaving only the triple-root slice alternative
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
     execution: primary-global-proof-task
   - id: direct-coupled-source-digit-producer

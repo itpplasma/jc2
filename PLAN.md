@@ -423,13 +423,6 @@ double-plus-simple cubic; squarefree and triple-root cases still need a
 contradiction. Only the exceptional proper-factor case already gives a
 Keller degree decrease. The separate general families g*Delta>2 remain
 unexcluded; finishing the cubic case alone would not finish JC2.
-In the cubic model `R=x*(y^3+A*y+B)-c*y+C`, every simple root `a` of
-`y^3+A*y+B` gives an actual critical point of `R`:
-`R_x(a)=0` and `R_y(c/C'(a),a)=0`. Thus squarefree and double-plus-simple
-strata cannot supply a polynomial Keller mate for `R`; only the triple-root
-stratum remains for this slice alternative. This is a reduction, not a
-closure, and does not put `R` in `C[P,Q]`.
-
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
 residual nondividing-degree/two-ended hypotheses absent from that control.
