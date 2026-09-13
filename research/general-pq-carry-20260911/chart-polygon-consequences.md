@@ -1,8 +1,8 @@
 # The d=4 polygon in the cubic chart: a finite row system with known leading forms
 
-13 September 2026. **CONDITIONAL AUTHOR PROOF (controller): conditional on
-the literal-chart corner theorem `ggv-literal-chart-corner-theorem.md`
-(Astra audit in progress) and on the audited descent theorem (P,Q lie in
+13 September 2026. **AUTHOR PROOF (controller), review pending: it uses the literal-chart
+corner theorem `ggv-literal-chart-corner-theorem.md` (now independently
+audited PASS) and the audited descent theorem (P,Q lie in
 A=C[x,y] intersect C[r,w]). Companion checker
 `check_chart_polygon_consequences.py` (247 exact checks on the general
 monomial identities and on the (32,48) control, which has both GGV faces).

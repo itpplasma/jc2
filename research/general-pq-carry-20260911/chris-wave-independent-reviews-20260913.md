@@ -324,3 +324,45 @@ creates no infinity place, ordinary local specialization cannot move a
 boundary principal part to the generic affine Kummer divisor, invariant
 inputs give no forbidden character through equivariant local operations.
 
+## ggv-literal-chart-corner-theorem.md
+
+Lane R-A, gpt-6-astra (max), adversarial mode with the GGV v3 TeX and
+text (hashes b4908fd5..., verified), fresh oracle `review_oracle.py`
+written before opening the supplied checker (386 exact assertions:
+exposed edges by half-plane enumeration, successor computation, formal
+p-th roots, translations, all thirteen strata, explicit controls), frozen
+inputs candidate
+`31fe95b9bac5bc28aa5feba8de594fc8d93b74aad9d7e57d6c014c776d428d9e`,
+checker `39d133c6d75a6463abc8cb1c2bc4c77beb1784720d9f212020236cbbed7c444b`.
+
+**Verdict: PASS at the bounded literal-chart bridge.** Per claim: the
+literal pair is an (m,n)-pair in L (v_(1,-1)(en_(1,0)P)=-2p<0, ratios m/n,
+n>m>1 from p not dividing q) PASS; Proposition 5.20 standardizes this very
+pair by one constant y-translation (its proof: phi=id if already
+standard, else phi(x)=x, phi(y)=y+lambda) PASS; B-minimality holds
+(gcd 16 and Corollary 6.6's B>=16) but is unnecessary PASS; Proposition
+6.1(9) bounds the starting corner by 16 PASS; Theorem 7.11 applies with no
+minimality, successor or Corollary 5.21 hypothesis and without algebraic
+closure PASS; the corner (4,12), gamma=3 and Propositions 2.1(2), 6.4 and
+5.16 force ell_(4,-1)(P)=x^m(xy^4-lambda_0)^(3m) PASS; the support
+inequality 4i-j<=4m at i=p forces A_p(y+tau)=y^(3p) PASS; the literal
+coefficient condition [x^p y^(3p-1)]P=0 forces tau=0 PASS (established in
+the front-end sections 5-6: the y-translation removes b in
+[y^(3p-1)]P=ax^(p-1)+bx^p, and the audited residue theorem gives the
+whole-row identity; only the coefficient is needed); the weak signed strip
+alone does not give the strict successor condition FAIL (correctly not
+used), the unique monomial endpoint from the root-trace note section 4.2
+equation (13) does PASS; both input corrections are right PASS; the GGV
+normalization of Proposition 4.7 is affine with diagonal linear part at
+the claimed scope PASS (optional second route); the thirteen squarefree
+strata are excluded PASS; the conclusion requires an unaudited AUTHOR
+PROOF premise: NO (the front-end's needed sections are recorded as
+independently reviewed at hash 3ee6313e..., the root-trace note at
+71c3556e...). The supplementary upper-face reconstruction (Corollary
+7.2, Proposition 7.1, eta=(-2,1), the exponent 4m in (7.25) with GGV's
+stray smaller powers being typographical) also PASS. Terminology
+restriction recorded: the C of the thirteen strata is the horizontal
+cubic (A_p^(1/p))_+ and must not be identified with the g=2 effective
+root (P^(2/p))_+ of y-degree six. Nonclaims: the triple-root models, B!=16
+and JC2 are not touched; a non-Keller control is never an (m,n)-pair.
+

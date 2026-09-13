@@ -525,9 +525,9 @@ automorphism (able to change the Newton polygon and [x^p]P) and then a
 y-translation (which preserves root multiplicities). The transfer needs a
 proof that the literal chart, which already has monomial top forms,
 satisfies the Corollary 5.21 successor condition, or that the automorphism
-can be chosen as a y-translation. The bridge is now closed at the author-proof level:
+can be chosen as a y-translation. The bridge is now closed (PROVED HERE with GGV as quoted input):
 `ggv-literal-chart-corner-theorem.md` (Astra lane with the primary source;
-Astra audit in progress) applies GGV's universal Theorem 7.11 and
+independent Astra audit PASS, 386 fresh checks) applies GGV's universal Theorem 7.11 and
 Proposition 6.1(9) to the literal pair standardized by a y-translation
 (Proposition 5.20) and proves [x^p]P=y^(3p), C=y^3 at d=4: all thirteen
 squarefree strata are excluded for an actual Keller pair, and
@@ -547,7 +547,7 @@ constant-Jacobian Laurent automorphism giving a strict degree loss. A
 cusp proof must therefore use the complete descent ideal globally at
 t=-c (x=0) with finite support and the rectangle bounds. With the corner
 theorem the problem becomes finite: `chart-polygon-consequences.md`
-(controller, conditional) shows that at d=4 the chart polynomials have
+(controller, review pending) shows that at d=4 the chart polynomials have
 total degrees p,q with leading forms H^m,H^n, H=r(r-lambda_0 w)^3,
 w-degrees 3m and 3n, forced top rows, row degrees deg_r F_j<=p-j and a
 top-down row recursion from the opposite end, so the determinant identity

@@ -1,8 +1,15 @@
 # The GGV corner theorem in the literal chart: at d=4 only the triple root survives
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot with the primary source,
-lane L-A; 338 exact SymPy assertions); independent Astra-max audit in
-progress (lane R-A). Controller check: the two decisive GGV inputs were
+13 September 2026. **PROVED HERE at the literal-chart scope, with GGV
+arXiv:1401.1784v3 as QUOTED-CHECKED external input: Astra one-shot with
+the primary source (lane L-A; 338 exact SymPy assertions); independent
+Astra-max adversarial audit PASS (lane R-A; fresh oracle with 386 exact
+assertions; recorded in `chris-wave-independent-reviews-20260913.md`).
+The audit confirms that no unaudited AUTHOR PROOF premise is used: the
+only repository inputs are the independently reviewed front-end sections
+(rectangle, monic corner, the coefficient condition [x^p y^(3p-1)]P=0)
+and the independently audited strict signed-strip endpoint of the
+root-trace note (section 4.2, equation (13)). Controller check: the two decisive GGV inputs were
 verified verbatim in the arXiv:1401.1784v3 text: Theorem 7.11 ("Let (P,Q)
 be a standard (m,n)-pair ... We have either v_(1,1)(A_0)>20, or
 A_0=(4,12), (rho,sigma)=(4,-1), gamma=3 and en_(rho,sigma)(F)=(3,9)",
