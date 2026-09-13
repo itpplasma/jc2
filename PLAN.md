@@ -7,7 +7,8 @@ Keller pair, prove all four polynomial inverse identities in `docs/target.md`,
 or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
 Evidence classes remain scoped to each claim. The new root-trace and
 source-residue, full-coefficient, finite-source, universal contact, active-gcd,
-source-root, full-window left-face, cubic right-factor, horizontal cubic and
+source-root, full-window left-face, all-polar effective-root, common-corner,
+cubic right-factor, horizontal cubic and
 unrestricted front-end theorems below have independent correctness audits; earlier
 AUTHOR PROOF entries retain their pending-review status. Symbolic replay is
 not independent review, Lean certification, or a proof of unrestricted JC2.
@@ -232,13 +233,54 @@ In Type II the stronger condition is delta*v/gcd(v,j)|g, with
 v=p/delta and j=(r-l)/delta; equivalently p/g divides both v and j.
 The proof gives every exponent and level relation explicitly.
 
-This is not a full-P power theorem, a later-face theorem, or a general
-Delta=2 exclusion. Later faces require their own coordinate alignment and
-window argument. The reusable checker `check_full_window_left_face_power.py`
+These conclusions concern the maximal source-corner face, not the full P
+or exclusion of every Delta=2 pair. The all-polar theorem below supplies
+the separate alignment argument for later polar transitions.
+The reusable checker `check_full_window_left_face_power.py`
 retains nonzero infinite tails, nondepressed inverse roots and the exact
 countercontrols to dropping beta>1 or the general-K window hypothesis.
 
-## Actual polynomial root and strict finite source projection
+## General polynomial effective root and all polar transitions
+
+Read `research/general-pq-carry-20260911/all-polar-window-and-effective-root.md`.
+**PROVED HERE; independent Astra/max audits PASS for the algebraic and
+analytic/descent parts.** This applies uniformly to the actual source
+family, including g*Delta>2, with N=p/g.
+
+The monic characteristic and its complete constant-prefix factors are
+defined over C[x][[u]]. They evaluate at EVERY discrete source valuation
+with v(x)>=0 and v(P)<0. The full window error lies strictly beyond every
+active negative mode. The actual local Galois group then fixes P^(g/p),
+so an N-th root exists in that base completion. Every later literal
+polar chart consequently has an N-th-power initial polynomial. Moving
+prefixes, repeated roots, zero coefficients and all later tails remain.
+
+At each first-bounded root cluster, its multiplicity is divisible by N.
+Single-valued exterior roots and bounded contour integrals now prove
+
+    R=(P^(g/p))_+ in C[x,y],
+    deg_y R=beta*g, deg_x R<=alpha*g, deg_y R(0,y)=ell0.
+
+Above x=0, P and R have exactly the same bounded paths; on polar paths
+v(R)=v(P)/N. Norms over ALL source roots, with an explicit finite
+coefficient-specialization argument, give
+
+    R integral over C[x,P], P,Q integral over C[x,R],
+    (Q^(g/q))_+=R+a_(q-g)/(q/g).
+
+The two base rings have the same integral closure in C(x,y), and the
+source projection degree decreases from beta*p to beta*g when N>1.
+The residual restriction g<d supplies this strictness. No target-field
+membership, regularity at the affine Kummer divisor, polynomial Keller
+mate or Keller degree reduction follows. G0/G1 remain OPEN.
+
+The reusable checker `check_general_effective_root.py` retains the exact
+counterexample to corner-only descent: P=(x*y^5-y^3)^2+y^5 has a square
+corner but (sqrt(P))_+=x*y^5-y^3+1/(2*x). Its later polar initial form
+4*W^2+1 detects the missing square. Noncomposition norm, zero/repeated
+and genuine infinite-tail automorphism controls are also retained.
+
+## Active-gap-two geometry and the cubic source
 
 Read `research/general-pq-carry-20260911/active-gap-two-finite-source-model.md`.
 **PROVED HERE; independently audited, including noncoprime effective powers.**
@@ -260,20 +302,13 @@ gcd(p_star,q_star)=d/g>1. Its actual completion supplies constant pole
 prefixes and literal polynomial transports P_j,Q_j, with residue degrees
 p_star,q_star and C(K_j,L_j)=C(Y). The actual target ramification is e.
 
-The constructed R=(P^(1/p_star))_+ is polynomial, has degree b in y,
-and has a nonconstant linear restriction on the finite line and each
-escaping chart. Norms over ALL b generic R branches give
-
-    P,Q integral over C[x,R], R integral over C[x,P],
-    (Q^(1/q_star))_+=R+a_(q-g)/q_star.
-
-The integral closures of C[x,R] and C[x,P] in the SAME field C(x,y)
-coincide, while the finite projection degree falls from beta*p to beta*g.
-Since g<d, this decrease is strict in every surviving active-gap-two case.
-This finite projection decrease is not a Keller degree reduction: no
-Keller mate for R or equality with the normalization of C[P,Q] is asserted.
-The original model's distinction between primitive and effective roots
-remains valid; the left-face theorem now excludes its g>1 cases.
+Here R=(P^(1/p_star))_+ has degree b in y and a nonconstant linear
+restriction on the finite line and every escaping chart. The general
+theorem above now supplies its polynomiality and both finite-normalization
+directions without the active-gap-two restriction. This class retains
+the stronger explicit transports and residue-field data just stated.
+The distinction between primitive and effective roots remains valid;
+the left-face theorem excludes the active-gap-two model's g>1 cases.
 
 The surviving model has
 
@@ -320,6 +355,32 @@ C*. Highest-x-coefficient cancellation reduces any proposed S, modulo
 C[R], to T(y), where C*T' would have to be a nonzero constant. This
 independently audited obstruction includes all cubic strata. It rules
 out that proposed next step, not the original Keller pair.
+
+## Common-corner contact and the opposite source edge
+
+Read `research/general-pq-carry-20260911/horizontal-corner-comparison.md`.
+**PROVED HERE; independent audit PASS.** For alpha=1, the vertical and
+horizontal roots embed into one explicit coefficient ring in 1/x,1/y.
+Their actual Magnus coefficients satisfy
+
+    b_r-a_r in (1/y)^(beta*(p+r)-1)*C[[1/y]], 1-p<=r<=q.
+
+The horizontal Keller equation makes b_r constant for r>1-p, hence
+b_r=a_r there. At the first scalar, a_(1-p)=kappa*tau/p, where
+H=tau*C-y/(beta-1) is the horizontal reciprocal-differential polynomial.
+The horizontal Kummer degree h divides p and every other active index,
+so h|gcd(p,q) and h<p. Nonmonomial C forces a_(1-p)!=0 and g=1.
+
+Together with the noninteger horizontal-slope argument this proves
+
+    alpha>1 or g>1
+      => [x^(alpha*p)]P=y^(beta*p),
+         [x^(alpha*q)]Q=y^(beta*q).
+
+The h=1 and zero strata remain; h=1 alone does not force tau=0.
+The checker `check_horizontal_corner_comparison.py` verifies sharp
+coefficient contacts and a rational-only unbounded-genus control.
+No squarefree/triple-cubic exclusion or full-P power is asserted.
 
 ## Horizontal scalar excludes the double-plus-simple cubic
 
@@ -408,15 +469,18 @@ producer is OPEN**:
       => v_E(D_P^K(V))>=0,
 
 or an independent contradiction/strict degree drop before that conclusion.
-The active-gcd exclusions, actual Q integrality, full finite target contact
-and constructed source projection do not automatically prove this bound.
+The active-gcd exclusions, actual Q integrality, full finite target contact,
+all-polar effective root and common-corner restrictions do not automatically
+prove this bound.
 The attachment alternative recorded in main 3f6ef9d is superseded in its
 polynomial-slice part: the constructed cubic R has no such slice. A further
 argument must turn original polynomial descent and the attached source
 valuations into a contradiction or a different genuine Keller reduction.
 Boundary-valuation existence, same-field projection drop and conductor data
-alone are not that contradiction. This cubic task is scoped to g*Delta=2;
-the arbitrary-parameter multimode producer remains separately OPEN.
+alone are not that contradiction. The cubic task is scoped to g*Delta=2;
+all other residual families now have a polynomial effective root and the
+same-normalization comparison, but the arbitrary-parameter multimode
+producer remains OPEN.
 The full-window face power, complete Delta=2 face types and cubic field
 identity supply actual-source inputs. The horizontal scalar excludes the
 double-plus-simple cubic; squarefree and triple-root cases still need a
@@ -489,11 +553,13 @@ New work must exploit the retained multimode forcing and full source ideal,
 not another finite sample or another local-rank calculation.
 The full primitive saturated 2:3 system, all coprime source powers and
 ALL Delta=1 source pairs are excluded. General production must use
-kappa0=0, monomial endpoints, the active-gcd and full-window face-power restrictions,
-primitive-root polynomiality for Delta=2 and the actual cubic source model
-where g*Delta=2, now with only squarefree or triple-root C. The proved
-maximal-face power must not be extended to later faces or the complete P
-without a new argument using their actual alignment and lower coefficients.
+kappa0=0, monomial endpoints, the active-gcd restrictions, all-polar local
+roots and the general polynomial R=(P^(g/p))_+. The common-corner theorem
+forces pure opposite leading edges when alpha>1 or g>1. Primitive-root
+polynomiality for Delta=2 and the explicit squarefree/triple cubic at
+g*Delta=2 remain stronger inputs at those scopes. Later POLAR chart powers
+are now proved separately; neither they nor the maximal-face theorem make
+the complete P a power or control a transition with v(P)=0.
 In the surviving cubic chart `x=z^3, y=z^(-1)t`, the exact source equations
 retain `b_(1-n)=-kappa*z^2/(2*p)` and
 `R_p=kappa*z^2*t/(2*p)+rho=kappa*x*y/(2*p)+rho`. Hence the scalar carrier
