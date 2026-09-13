@@ -490,6 +490,20 @@ close it: the all-row pair with a naked `w` has `L!=0` but fails the global
 descent ideal at `t=-c`. Finite support and the rectangle bounds must enter
 there.
 
+The new `cubic-x0-boundary-gcd-bridge.md` record gives an exact original-plane
+boundary consequence. With `P_0=P(0,y)`, `Q_0=Q(0,y)` and
+`S_P=y*F_w(-c*y,y^(-1))`, `S_Q=y*G_w(-c*y,y^(-1))`, the full Jacobian gives
+
+    P_0'*S_Q-S_P*Q_0'=c*kappa,
+    gcd(P_0',Q_0')=1.
+
+This is not `gcd(f',g')=1`: the finite boundary tails alter `P_0,Q_0`. The
+same record closes the normalized `p=2,q=3` cusp exactly: all finite rows
+force `F=r^2+a*w`, `G=r^3+(3/2)*a*r*w`, `a^2=2*kappa/3`, whose nonzero `w`
+coefficient violates the original `(c+z)` descent condition. The general
+boundary-gcd-to-source-cusp bridge remains OPEN; this is a scoped control,
+not unrestricted JC2 progress.
+
 At d=4, GGV's B=16 corner, the squarefree leading data admit exactly
 thirteen strata: with Kummer degree two, 4*(lambda_0,lambda_+,lambda_-) in
 {(0,2,10),(2,2,8),(0,6,6)}; with Kummer degree four, (0,1,11),(0,3,9),

@@ -551,6 +551,13 @@ nodes:
     depends_on: [direct-immersed-source-cyclic-reduction, direct-cubic-actual-field-trace-polynomial]
     result: in the chart J_rw(F,G)=-kappa*w a common zero of f',g' of orders h1,h2 has |h1-h2|<=1, first-row Wronskian -kappa, image branch of multiplicity h+1 with Puiseux pair (h+1,h+2) and local degree h+2; globally F_1=L*U, G_1=L*V with d=gcd(f',g'), kappa+L^2*S=2d(F_2*V-U*G_2), gcd(d,LS)=1, deg L<=deg d-1, total cusp order at most min(p-1,q-1), no common polynomial right factor of degree above one
     boundary: the exact chart family F=f+lambda*w, G=g+lambda*(q/p)*r*w with f'=p*d, g'=q*r*d has J=-kappa*w and attains total cusp order p-1 but has the pole lambda/y in original coordinates; finite-row approximants and the all-row z-adic completion retain L!=0 while failing global A-membership, so the missing input is finite-support descent at t=-c or a genuine degree reduction
+  - id: direct-cubic-x0-boundary-gcd-bridge
+    status: PROVED-HERE-scoped
+    review: exact symbolic replay PASS; controller derivation; source-cusp bridge remains independently unproved
+    files: [research/general-pq-carry-20260911/cubic-x0-boundary-gcd-bridge.md, research/general-pq-carry-20260911/check_cubic_x0_boundary_gcd_bridge.py]
+    depends_on: [direct-local-boundary-cusp-lemma, direct-gap-two-polynomial-root-and-cubic-slope]
+    result: original-plane cubic descent and J_xy=kappa imply P_0'*S_Q-S_P*Q_0'=c*kappa and gcd(P(0,y)',Q(0,y)')=1; the normalized p=2,q=3 cusp has only F=r^2+a*w, G=r^3+(3/2)*a*r*w with a^2=2*kappa/3, which fails the original (c+z) descent condition
+    boundary: boundary derivative coprimality does not imply gcd(f',g')=1 because finite tails alter P_0,Q_0; the general finite-support bridge to L=0 or a genuine degree reduction remains OPEN
   - id: direct-squarefree-leading-data-d4
     status: AUTHOR-PROOF-review-pending
     review: controller reconstruction PASS; independent audit in progress
