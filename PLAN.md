@@ -502,8 +502,17 @@ descent to kill L or produce a genuine reduction at the cusp. GGV's
 Corollary 7.13 opposite edge is NOT yet a checked input for this chart:
 `gcd16-corner-normalization-and-controls.md` (PROVED HERE at its
 conditional scope; Sol audit PASS) records that the calibration note quotes it without its
-quantifiers and that GGV minimize the degree gcd, not the degree sum; a
-web-enabled lane is pinning the exact bridge. If both GGV faces hold in
+quantifiers and that GGV minimize the degree gcd, not the degree sum. The primary-source
+dictionary `ggv-normalization-dictionary.md` (arXiv:1401.1784v3 quoted;
+audit pending) shows that this mismatch is void at d=4, since a literal
+cubic d=4 pair has gcd(deg P,deg Q)=16=B and is GGV-minimal, and pins the
+remaining bridge exactly: Corollary 7.13 is existential through the
+Corollary 5.21 normalization, which applies Proposition 4.7's unspecified
+automorphism (able to change the Newton polygon and [x^p]P) and then a
+y-translation (which preserves root multiplicities). The transfer needs a
+proof that the literal chart, which already has monomial top forms,
+satisfies the Corollary 5.21 successor condition, or that the automorphism
+can be chosen as a y-translation. If both GGV faces hold in
 literal coordinates, [x^p]P=y^(3p) and only the triple-root stratum
 survives at d=4, so the bridge decides the fate of the thirteen squarefree
 strata. The same note gives conditional opposite restrictions
