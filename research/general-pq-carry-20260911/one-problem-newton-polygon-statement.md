@@ -1,0 +1,109 @@
+# The one problem: self-tail equals forced tail, at every weight
+
+14 September 2026 (controller, blocker H1/H3 in one statement). **PROVED
+HERE (elementary): the reformulation (Theorem 1), the forced tail at m=2
+including the row-0 value, and Lemma S (faces are m-th powers). CONJECTURE:
+the uniform mechanism (section 5). No emptiness is claimed beyond the
+audited cases. Checker: `check_one_problem_statement.py` (18 exact checks).**
+
+## 1. Setting
+
+The d=4 chart: F, G in C[r,w] (later Laurent in w), s=deg_w F=3m,
+deg_w G=3n, gcd(m,n)=1, leading forms H^m, H^n with H=r(r-lambda w)^3,
+F in the descent ring A, J_(r,w)(F,G)=-kappa w, kappa!=0. Write
+S=F^(1/m) in C(r)((w^(-1))) (Laurent series at w=infinity, coefficients
+in C[r,1/r]; for m=2, S=A+S_- with A the polynomial part). For constants
+c_k put G_full=sum_(k<=n) c_k S^k, G=[G_full]_+ (nonnegative w-powers) and
+the SELF-TAIL T={G_full}_- = sum_(h>=1) tau_h(r) w^(-h). Since
+J(F,S^k)=0, J(F,G)=-J(F,T) identically.
+
+## 2. Theorem 1 (rows are the tail): PROVED HERE
+
+For every j, [w^j]J(F,T) = -sum_(i=j+2)^(s) ((i-j-1) F_i' tau_(i-j-1) + i F_i tau_(i-j-1)')
+(checker Part 1), so the polynomial J(F,G) has w-degree at most s-2 and
+its rows 0..s-2 involve only tau_1..tau_(s-1). With the leading row
+F_s=(-lambda)^(3m) r^m the row j=s-1-h equation reads
+m(-lambda)^(3m) r^(m-1)(3r d/dr+h) tau_h + (terms in tau_1..tau_(h-1)) = -kappa [j=1].
+The operator 3r d/dr+h is injective on Laurent polynomials unless 3|h,
+where its kernel is C r^(-h/3). Hence: **J(F,G)=-kappa w if and only if
+tau_h = tau_h^forced for h=1..s-1**, where the FORCED TAIL is the unique
+solution of the triangular system with one free constant at each
+resonant h in {3,6,..,3m-3}. The forced tail depends only on the rows
+F_s..F_2, the resonance constants and kappa, and NOT on n. At m=2, with
+the normalized shifted rows of the certificates (F_6=r^2,
+F_5=-6r^3-2ar^2+2r, F_4=(ar-1)^2-2r(br^2+dr+a)):
+
+    tau_1=tau_2=0,  tau_3=ell/r,
+    tau_4=3ell+(a ell-kappa/2)/r-ell/r^2,
+    tau_5=[20a^2 ell r^2+180a ell r^3-20a ell r-15a kappa r^2+20b ell r^3
+           +20d ell r^2+270 ell r^4-180 ell r^2+20 ell-42 kappa r^3+10 kappa r]/(20 r^3)
+
+(checker Part 3; tau_1..tau_4 agree with the external finite-tail note,
+tau_5 is new). The whole d=4 problem at m=2 is therefore:
+
+> **(P_2)** No F=A^2+B of the descent shape and no constants c_k, ell,
+> kappa!=0 have self-tail (tau_1,..,tau_5)(F,c) equal to the forced tail.
+
+The three certificates are (P_2) at n=3,5,7. The n=5 witness of
+`uniform-chart-reduction-and-n5-witness.md` is an F with tau_1!=0 whose
+positive rows vanish; it shows that "row 4" is the equation tau_1(F,c)=0,
+a different polynomial equation for each n, not R2=0.
+
+## 3. Lemma S (every face is an m-th power): PROVED HERE
+
+For weights (a_w,b_w) with a_w>0 and the top weighted parts
+F_top=s^(mD)H(v), G_top=s^(nD)K(v) (D the weight of the leading form), the
+top weighted part of J(F,G) is J(F_top,G_top) (checker Part 2), of weight
+(m+n)D-a_w-b_w. Whenever that exceeds the weight of kappa w, it must
+vanish, so K^m=cH^n with gcd(m,n)=1, and H is an m-th power of a
+polynomial up to a constant. On the audited (2,3) endgame every face at
+the weights (1,0),(1,1),(2,1),(1,2),(3,1),(0,1) is a square (checker).
+Lemma S is n-independent.
+
+## 4. The Laurent version (blocker H5)
+
+For alpha>1 the chart pair is Laurent: ord_w F=-q_F<0, ord_w G=-q_G, with
+prescribed leading forms at BOTH ends (the GGV corner at the top, the
+polar effective root at the bottom, `alpha-greater-than-one-cover-chart-test.md`),
+a finite symmetry, and the descent replaced by the exact two-end pole and
+support conditions. Everything above transfers with one change: the tail
+is the part of G_full below the pole order -q_G, and the rows are the
+finitely many w-powers from -(q_F+q_G) to s-2. Theorem 1 holds verbatim
+(the operator argument only uses the top row). Lemma S holds at every
+weight whose top-weight Jacobian exceeds the Jacobian monomial, including
+weights with b_w<0 that see the polar faces. So the one problem is:
+
+> **(P)** F a Laurent polynomial in w over C[r] with all its faces m-th
+> powers of forms with the prescribed root patterns at the two ends,
+> satisfying the descent/pole conditions of its chart; show that the
+> self-tail of sum c_k F^(k/m) never equals the forced tail with kappa!=0.
+
+## 5. What was learned, and the conjectured uniform mechanism
+
+(i) The n-dependence sits entirely in the self-tail map (F,c) -> tau; the
+forced tail is universal. (ii) Every weighted face of F is an m-th power,
+independently of n. (iii) The proof of the uniform (2,n) theorem under
+review (`uniform-two-n-emptiness-author-proof.md`, Lemma T) is a WEIGHT
+argument: at a weight where the leading cubic M(v) of the root A is
+squarefree, the highest fractional mode of the self-tail has a leading
+weighted term (D M R'-kL M'R) s^(D+kL-a_w-b_w) with R=rem_M(V^k), which is
+nonzero (gcd(M,M')=1) and whose weight grows with n, while the forced tail
+has weight bounded independently of n; so the remainder digit V must vanish
+at that weight. Conjecture (the invariant):
+
+> **The remainder F-A^m is supported only on the weights of the faces of
+> the root whose polynomial M has a repeated factor.** At d=4 the repeated
+> factor is the GGV corner factor (r-lambda w)^3 (gamma=3) and the
+> E-end factor r; at every other weight the digit vanishes, which leaves a
+> finite explicit family of F, and the forced-tail equations at the two
+> remaining weights are then ODE-type constraints on coefficient
+> functions with no polynomial solution (the endgames W constant, E_1=0,
+> 3TT'=z of the certificates).
+
+For general m the same weight comparison gives, at a squarefree-face
+weight, only M | V (the digit V may have degree above 3), so the m-th root
+version needs the iterated statement V ≡ 0 modulo the face at every such
+weight. For the Laurent case the polar faces contribute their own
+repeated factors (the effective root's pole term -4c^3 w^(-3)). This is
+the statement to prove; the next two steps test it on the saved (3,4)
+system and on the Type II (2,3) Laurent system.
