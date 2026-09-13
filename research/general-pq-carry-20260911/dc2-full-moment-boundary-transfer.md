@@ -229,14 +229,26 @@ field would give `calV(r_E)=H(s)` with `H in C[s]`, `deg H<K`.  Since
 `calV(T)=H(K0(T))`, hence `p | deg(calV)=p+q`, contrary to `p` not dividing
 `q`.
 
-This nonvanishing is only **componentwise marked**.  Its conjugate sum is
+This nonvanishing is componentwise marked.  The **unmarked `z^(-1)`
+coefficient** has conjugate sum
 
     d^K/ds^K Tr_(C(r)/C(s))(calV(r))=0.                 (C7)
 
 because the trace has `s`-degree at most
 `floor((p+q)/p)=K-1`.  Thus (C6) does not manufacture a nonzero descended
-`Theta` coefficient.  It pinpoints the information lost by the unmarked
-trace and rules out another tempting bridge.
+unmarked residue coefficient.  It does **not** make the full `z`-dependent
+moment vanish.  The established field equality
+`C(K0,L0)=C(r)` makes the generic values `L0(r_i)` on the distinct roots
+`K0(r_i)=s` distinct; hence the nonzero residues in (C6) sit at distinct
+`z`-poles and give a nonzero descended `G_(h_*)`.  For example, in the
+`p=4,q=6` model,
+
+    sum_i (15/(8*r_i^2*(z-r_i))) = 15*z/(2*(z^4-s)),  r_i^4=s,
+
+while its `z^(-1)` coefficient is zero.  The correction is therefore that
+the packet witness supplies a nonzero full-moment coefficient; this remains
+a mandatory marked defect, not a contradiction or a direct bridge to
+transverse regularity.
 
 ## 6. A reviewed opposite-boundary trace in the triple-root case
 
@@ -257,7 +269,24 @@ audit.  Its residue is `-kappa` over `y=infinity`, the total trace of the
 unique escaping divisor, and `+kappa` over `y=0`.  Original affine points
 over `y=0` contribute zero because the source functions are polynomial.
 Therefore a compensating missing place with `x=infinity,y=0` is forced.
-It may be a pole of `Q`; no finite-valued-boundary contradiction follows.
+At any residue-contributing place `B` above this boundary, choose a local
+parameter `t` and write
+
+    v_B(y)=b>0,  v_B(R)=r,  Q=q_0+q_l*t^l+...,  q_l!=0.
+
+The residue term in `R^(p-1)*y^2*dQ` then has the exact order equation
+
+    (p-1)*r+2*b+l=0.                                 (T3)
+
+Thus `r>=0` forces `l<=-2*b`, so `Q` is polar at `B`. Conversely, if `Q` is
+finite (`l>0`), then `R` is polar: writing `r=-h`, one has
+`l=(p-1)*h-2*b`, and the relation `x=(R+c*y-d0)/y^3` makes `x` polar of
+order `h+3*b>3*b`. The polar-`R`, finite-`Q` branch therefore survives;
+the trace does not prove that `Q` is polar. This is a local valuation
+restriction, not a classification of all opposite-boundary places.
+
+It may still be a pole of `Q`; no finite-valued-boundary contradiction
+follows.
 
 The exact continuation is now to classify those opposite-boundary places
 using the complete original polynomial descent conditions and either obtain
@@ -302,8 +331,9 @@ nearby-specialization/descent obligation above.
 
 At active-cubic scope it additionally provides the explicit marked formulas
 (C3)--(C7) and the triple-root opposite-boundary identity (T2).  The former
-show why componentwise packet data cancel after trace; the latter opens a
-different actual-source residue classification at `x=infinity,y=0`.
+show why the unmarked `z^(-1)` moment cancels while the full packet-linked
+moment remains nonzero; the latter opens a different actual-source residue
+classification at `x=infinity,y=0`.
 
 No vanishing of `Theta`, transverse regularity, polynomial inverse, or degree
 reduction is proved here.  The squarefree and triple-root cubic models and

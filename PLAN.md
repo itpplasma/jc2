@@ -518,16 +518,21 @@ the valuation mismatch: the integralized Magnus principal part is killed by
 
 In the active cubic sector the split marked first layer has an explicit
 Vandermonde residue basis. A packet-linked source polynomial has nonzero
-residue on every geometric branch, but its conjugate trace is identically
-zero; componentwise marking cannot be silently replaced by the descended
-full-moment class. In the triple-root stratum a different original-source
-trace gives
+residue on every geometric branch. Its unmarked `z^(-1)` coefficient has
+zero conjugate trace, but distinct target poles keep the full `z`-dependent
+moment nonzero; componentwise marking must not be silently replaced by that
+single unmarked coefficient. In the triple-root stratum a different
+original-source trace gives
 
     Tr_(C(x,y)/C(P,y))(R^(p-1)*y^2*dQ)=kappa*dy/y.
 
 It forces a compensating missing residue at `x=infinity,y=0`. The next exact
-triple-root task is to classify those opposite-boundary places, including
-whether `Q` is finite or polar there, and turn the full polynomial descent
+triple-root task now has the local order relation
+`(p-1)r+2b+l=0` for every residue-contributing place with
+`v(y)=b>0`, `v(R)=r`, and a contributing `Q` term of order `l`. Regular `R`
+therefore forces polar `Q`; finite `Q` leaves the polar-`R` branch and makes
+`x` polar. Classify those opposite-boundary places, including both branches,
+and turn the full polynomial descent
 conditions into the existing proper-factor degree reduction or another
 genuine smaller Keller pair. This is global rank-two curve information; it
 does not address the separate `g*Delta>2` producer.

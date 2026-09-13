@@ -209,8 +209,8 @@ def check_transverse_detector():
 def check_marked_trace_cancellation():
     prediction(
         "p=4,q=6 marked residue trace",
-        "componentwise nonzero packet-linked residues descend to a nonzero full moment",
-        "each split residue is nonzero but their conjugate sum vanishes exactly",
+        "the unmarked trace detects the componentwise packet witness",
+        "the z^(-1) coefficient cancels, but distinct target poles keep the full z-dependent moment nonzero",
     )
 
     r = sp.symbols("r", nonzero=True)
@@ -227,8 +227,13 @@ def check_marked_trace_cancellation():
     conjugates = [xi, -xi, sp.I * xi, -sp.I * xi]
     traced = sp.simplify(sum(marked.subs(r, root) for root in conjugates))
     assert traced == 0
+    z = sp.symbols("z")
+    full = sp.factor(sum(marked.subs(r, root) / (z - root) for root in conjugates))
+    assert sp.factor(full - sp.Rational(15, 2) * z / (z**4 - xi**4)) == 0
+    assert full != 0
     print("  each branch: d_s^3(r^10)=15/(8*r^2) != 0")
-    print("  exact conjugate sum over r^4=s: 0")
+    print("  exact unmarked conjugate sum over r^4=s: 0")
+    print("  full z-dependent moment: 15*z/(2*(z^4-s)) != 0")
 
 
 def check_triple_opposite_boundary_trace():
@@ -272,7 +277,7 @@ def main():
     print("    E: v(P)=v(Q)=0 generically, residue curve z^4=P;")
     print("    F: Y=0 above P=0, with D_P^3(V) having a Y^(-2) pole.")
     print("  The horizontal scalar ODE survives squarefree and triple-root models.")
-    print("  Split packet-linked residues can be nonzero while their trace is zero.")
+    print("  Split packet-linked residues can be nonzero while their unmarked trace is zero.")
     print("  The triple-root y-trace forces an opposite missing residue at y=0.")
     print("  The full-moment class is nonzero in the local model; this is not a contradiction.")
     print("  Scope: exact local/model countercontrol only, not a global Keller pair or JC2 evidence.")
