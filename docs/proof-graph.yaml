@@ -372,7 +372,7 @@ nodes:
     affine_modification_obstruction: reviewed surface N=C[x,xy,xy^2,xy^3-cy] has div_N(x)=F+2E, Cl(N)=Z[E], and K_N~E matching div_N(dP wedge dQ)=E; class balance supplies no cubic contradiction
     full_moment_frontier: direct Magnus module identification remains impossible by C[P]-torsion; actual reciprocal-source traces now give a primitive y equation with all missing-prime factors, while opposite first-bounded and simple-root charts have exact restrictions; eliminate surviving repeated/Q-polar configurations or construct a full smaller Keller pair
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
-    execution: primary-global-proof-task
+    execution: PARKED-FALLBACK-H7 (PLAN section 7; the corner machine bypasses G1 on the charts it covers)
   - id: direct-coupled-source-digit-producer
     status: OPEN
     files: [research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md, research/general-pq-carry-20260911/g0-newton-magnus-bifiltration.md, research/general-pq-carry-20260911/scalar-carry-flux-invariant.md]
@@ -380,7 +380,7 @@ nodes:
     missing: uniform scalar-flux exclusion or degree loss for the explicit multimode source ideal with all moving-D, endpoint, singular and zero/discriminant strata; full-window source-line kernel is now proved
     forcing_multiplier_obstruction: effective-root-characters-and-forcing-multiplier.md (author proof, audit pending); g0-explicit-source-ideals-and-containment.md (author proof, audit pending) writes the complete ideals explicitly and refutes the containment when zero flux is allowed (uniform control H=X^alpha Y^beta+bY, P=H^p+aH^(p-1), Q=H^q), leaving the nonzero-flux containment open isolates the exact missing equation partial_t(Q_f^(-1) S_force)=0, proves it impossible on an actual rational source pair (scalar-multiplier boundary lemma), and gives an all-p exact local hostile family along which every proposed complexity (source characters, window areas, characteristic exponents, multiplier degree) is constant
     boundary: the primitive full-system and active-gcd family exclusions do not close arbitrary noncoprime production
-    execution: independent-producer-route
+    execution: PARKED-FALLBACK-H7 (PLAN section 7; the corner machine bypasses G0 on the charts it covers)
     primitive_closure: direct-primitive-full-system-exclusion closes the complete stated primitive saturated system
     source_family_closure: the active-gcd consumer excludes all d=1 and the universal left-face theorem excludes every Delta=1, with no component-degree gcd restriction
     produced_source_input: kappa0=0, monomial endpoints, 1<=g<d, Delta>=2, all-polar local roots and R=(P^(g/p))_+ in C[x,y] with the same finite source normalization; alpha>1 or g>1 forces pure opposite leading edges; every Delta=2 has a polynomial primitive root and the two classified face types, while active gap two has only squarefree or triple-root cubic models with C(R,P,Q)=C(x,y)
@@ -716,3 +716,11 @@ nodes:
     depends_on: [direct-ggv-literal-chart-corner-theorem, direct-ggv-normalization-dictionary]
     result: necessary surviving starting corners and faces for (1,4) (d=5, A_0=(5,20), four multiplicity patterns), (1,5) (d=6, corners (6,30) and (6,15) with their directions and patterns) and (3,5) (d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15); polynomial descent of the transformed pair is not supplied by face data
     boundary: classification of necessary shapes only; the d-range for (3,5) must be reconciled with the wall test's d=4 corner
+  - id: corner-machine-route
+    status: OPEN
+    file: PLAN.md
+    depends_on: [direct-ggv-literal-chart-corner-theorem, direct-chart-polygon-consequences, direct-chart-system-two-three-certificate, direct-chart-system-two-five-seven-certificates, direct-uniform-chart-reduction-n5-witness, direct-uniform-two-n-emptiness, direct-bridge-lemma-b-greater-than-20, direct-ggv-corner-tables-beyond-table-two, direct-alpha-greater-than-one-cover-chart-test, direct-type-one-pole-exclusion]
+    result: the terminal route of the programme (PLAN sections 1 and 3); every counterexample is normalized to a chart, GGV's starting corner fixes the leading forms, the adapted chart makes the Keller identity a finite row system, the root-projection normal form leaves 3m-1 residual rows, and residual emptiness for every corner gives the producer jc2_of_mu_one_producer
+    missing: H1 review of the uniform (2,n) author proof; H2 general m; H3 the residual theorem in corner terms; H4 descent in every adapted chart; H5 the Laurent systems of the alpha>1 charts; H6 coverage per family
+    alternatives: [direct-residual-transverse-regularity-producer, direct-coupled-source-digit-producer]
+    execution: primary-global-proof-task
