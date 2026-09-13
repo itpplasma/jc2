@@ -24,6 +24,43 @@ retractions remain unchanged. The execution audits required by `AGENTS.md`
 remain applicable; this dashboard and `docs/proof-graph.yaml` select the live
 frontier rather than creating another status system.
 
+## Conclusion of the 13 September night wave (chris, merged to main)
+
+State after the wave, by evidence class. PROVED HERE at scope (audited):
+the literal-chart corner theorem (at d=4, GGV's universal Theorem 7.11
+with Proposition 6.1(9) forces [x^p]P=y^(3p), so only the triple-root
+stratum survives and the thirteen squarefree strata are excluded; GGV is
+quoted-checked input); the (2,3) chart-system certificate (no Keller pair
+with the d=4 literal-chart hypotheses at degrees (32,48), proved without
+the cusp); the Type I pole exclusion, the two-ended dictionary, the
+gcd-16 corner record and the G1 specialization obstruction. AUTHOR PROOF,
+audit pending or in progress: the (2,5) and (2,7) certificates (the
+latter beyond the published degree bounds), the uniform chart reduction
+with the n=5 witness, the Delta=3 face classification, the G0
+forcing-multiplier and explicit-ideal records, the three tested G1 global
+comparisons, the fold-correspondence block structure, the boundary-curve
+genus budget and the Laurent row system. Controller notes: the d=4
+polygon makes the chart determinant a finite system of 3m+3n rows with
+leading forms H^m, H^n, and the same system covers the g=2 Type I chart.
+
+What this changes. The cusp problem at d=4 is displaced, not solved: the
+finite system is inconsistent in every computed case without any cusp
+argument, so gcd(deg P,deg Q)!=16 for a degree-sum-minimal counterexample
+now rests on one statement, emptiness of the d=4 chart system for all
+coprime (m,n). The chains differ with n (row 0 enters at n=7) and the
+uniform (2,n) proof is the first open task; general m is the second.
+
+Plan. Phase 1: uniform (2,n), then general m (the B>20 paper, with the
+gcd-minimal versus degree-sum-minimal bridge stated honestly). Phase 2:
+the corner machine for every chart with alpha=1 (GGV starting-corner data
+for general standard pairs, the adapted birational chart with polynomial
+descent, the uniform residual theorem in terms of corner data). Phase 3:
+the wall, charts with alpha>1 (no birational adapted chart): either GGV's
+corner data force alpha=1 for a minimal counterexample, or the machine
+must move to the degree-alpha cyclic cover. G0 and G1 remain the fallback
+universal producers only if Phase 3 fails; tonight's retries produced
+sharper obstruction records and no producer. JC2 remains OPEN.
+
 ## Unrestricted minimal-counterexample chart coverage
 
 Read `research/general-pq-carry-20260911/unrestricted-minimal-source-front-end.md`.
