@@ -55,9 +55,17 @@ gcd-minimal versus degree-sum-minimal bridge stated honestly). Phase 2:
 the corner machine for every chart with alpha=1 (GGV starting-corner data
 for general standard pairs, the adapted birational chart with polynomial
 descent, the uniform residual theorem in terms of corner data). Phase 3:
-the wall, charts with alpha>1 (no birational adapted chart): either GGV's
-corner data force alpha=1 for a minimal counterexample, or the machine
-must move to the degree-alpha cyclic cover. G0 and G1 remain the fallback
+the wall, charts with alpha>1: the root-coordinate chart is not
+birational there, but two replacements are on the table, the degree-alpha
+cyclic cover (y=t^3 turns the (3,5) chart into a (1,5) chart with
+J=-3kappa w; lane running) and the unimodular toric chart of
+`external-uniform-finite-tail-and-toric-chart-reduction.md` (birational in
+every primitive direction, with a weighted pole-cleared system and Euler
+corrections); the open question for both is whether the high-row normal
+form and the residual contradiction transfer. The precise uniform target
+at m=2 is that note's tail values tau_1=tau_2=0, tau_3=ell/r,
+tau_4=3ell+(a ell-kappa/2)/r-ell/r^2, which the self-tail of an
+admissible F must fail to realize. G0 and G1 remain the fallback
 universal producers only if Phase 3 fails; tonight's retries produced
 sharper obstruction records and no producer. JC2 remains OPEN.
 

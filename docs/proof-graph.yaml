@@ -681,3 +681,10 @@ nodes:
     depends_on: [direct-chart-system-two-three-certificate, direct-uniform-chart-reduction-n5-witness]
     result: the finite d=4 chart systems at (2,5) and (2,7) have no solution with kappa nonzero; at (2,5) rows w^4..w^1 force W constant nonzero and a shift reduces the rest to a linear product against a quadratic identity with nonvanishing leading coefficient (row 0 unused); at (2,7) row 0 supplies N5=kappa r/10+kappa a/4 after w->w+r, F is forced quadratic in r with W constant, the even part of G needs a rational primitive of 1/M^2 forcing a triple root, and the odd part has incompatible pole orders in every stratum
     boundary: fixed-system certificates only; (2,7), degrees (32,112), is the first case beyond the published degree bounds; general odd n>=9 and every m>=3 remain open
+  - id: external-uniform-finite-tail-toric-charts
+    status: AUTHOR-PROOF-review-pending
+    review: external frontier-model record (473 exact checks re-run PASS); independent review pending
+    files: [research/general-pq-carry-20260911/external-uniform-finite-tail-and-toric-chart-reduction.md, research/general-pq-carry-20260911/check_external_uniform_finite_tail.py]
+    depends_on: [direct-uniform-chart-reduction-n5-witness, direct-chart-polygon-consequences]
+    result: the high-row normal form G=sum c_k H_k for an arbitrary leading coefficient A with d_0=gcd(s, orders of A), the exact tail cutoff tau_1..tau_(s-1) with resonances C r^(-h/3), the all-n m=2 consequence tau_1=tau_2=0, tau_3=ell/r, tau_4=3ell+(a ell-kappa/2)/r-ell/r^2 as the precise uniform target, and birational toric charts x=t^rho z^a, y=t^sigma z^b for every primitive direction with the exact pole-cleared weighted equation (10)
+    boundary: no new excluded pair and no uniform theorem; polynomiality and descent of the H_k and the transfer of the residual contradiction to the weighted toric system are open; the B>20 quantifier adapter is separate
