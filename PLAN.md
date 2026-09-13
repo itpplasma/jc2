@@ -504,6 +504,14 @@ coefficient violates the original `(c+z)` descent condition. The general
 boundary-gcd-to-source-cusp bridge remains OPEN; this is a scoped control,
 not unrestricted JC2 progress.
 
+Sol's narrow audit closes the direct transfer attempt as unsupported. With
+`D(y)=d(-c*y)` and `P_0'=-c*D*U+E_P'`, `Q_0'=-c*D*V+E_Q'`, the boundary
+identity gives only `(D,E_P',E_Q')=(1)`; it does not give
+`D|E_P',E_Q'` or `d=1`. The source cusp `w=0` and the original `x=0`
+divisor `r*w+c=0` are disjoint, and `J_rw` is a unit on the latter. This
+direct boundary-to-cusp transfer is blacklisted. A future bridge must couple
+the two divisors through new finite-support data or use a different invariant.
+
 At d=4, GGV's B=16 corner, the squarefree leading data admit exactly
 thirteen strata: with Kummer degree two, 4*(lambda_0,lambda_+,lambda_-) in
 {(0,2,10),(2,2,8),(0,6,6)}; with Kummer degree four, (0,1,11),(0,3,9),

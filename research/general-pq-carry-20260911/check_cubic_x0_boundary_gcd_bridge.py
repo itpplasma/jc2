@@ -46,6 +46,18 @@ equal("boundary identity from J_xy=kappa",
       c*(P1*Q0prime - P0prime*Q1),
       P0prime*SQ - SP*Q0prime)
 
+# Modulo the source derivative gcd D, the boundary identity sees only the
+# finite boundary tails; it cannot transfer D into both tails.
+D, U, V, EP, EQ = sp.symbols("D U V EP EQ")
+P0_with_tail = -c*D*U + EP
+Q0_with_tail = -c*D*V + EQ
+mod_difference = sp.expand(
+    P0_with_tail*SQ - SP*Q0_with_tail - (EP*SQ - SP*EQ))
+check("boundary reduction difference is divisible by D",
+      sp.rem(sp.Poly(mod_difference, D), sp.Poly(D, D)).is_zero)
+check("source and x=0 divisors are comaximal",
+      sp.expand((r*w + c) - r*w) == c)
+
 # Exact p=2,q=3 coefficient closure.
 A = sp.Function("A")(w)
 B = sp.Function("B")(w)

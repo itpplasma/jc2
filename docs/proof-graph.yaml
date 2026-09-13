@@ -557,7 +557,7 @@ nodes:
     files: [research/general-pq-carry-20260911/cubic-x0-boundary-gcd-bridge.md, research/general-pq-carry-20260911/check_cubic_x0_boundary_gcd_bridge.py]
     depends_on: [direct-local-boundary-cusp-lemma, direct-gap-two-polynomial-root-and-cubic-slope]
     result: original-plane cubic descent and J_xy=kappa imply P_0'*S_Q-S_P*Q_0'=c*kappa and gcd(P(0,y)',Q(0,y)')=1; the normalized p=2,q=3 cusp has only F=r^2+a*w, G=r^3+(3/2)*a*r*w with a^2=2*kappa/3, which fails the original (c+z) descent condition
-    boundary: boundary derivative coprimality does not imply gcd(f',g')=1 because finite tails alter P_0,Q_0; the general finite-support bridge to L=0 or a genuine degree reduction remains OPEN
+    boundary: boundary derivative coprimality does not imply gcd(f',g')=1 because finite tails alter P_0,Q_0; Sol audit reduces the exact consequence to (D,E_P',E_Q')=(1) on the disjoint x=0 divisor, so direct boundary-to-cusp transfer is blacklisted and the general finite-support bridge remains OPEN
   - id: direct-squarefree-leading-data-d4
     status: AUTHOR-PROOF-review-pending
     review: controller reconstruction PASS; independent audit in progress

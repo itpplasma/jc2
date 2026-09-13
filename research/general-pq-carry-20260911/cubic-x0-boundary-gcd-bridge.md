@@ -120,6 +120,35 @@ This is only a low-degree control. The live bridge is the general statement
 
 which remains OPEN.
 
+## Sol audit: exact failure of the direct boundary transfer
+
+Put `d=gcd(f',g')`, `f'=d*U`, `g'=d*V`, and
+`D(y)=d(-c*y)`. Writing
+
+    P_0'=-c*D*U(-c*y)+E_P',
+    Q_0'=-c*D*V(-c*y)+E_Q',
+
+the boundary identity reduces modulo `D` to
+
+    E_P'*S_Q-S_P*E_Q' = c*kappa  (mod D).
+
+The exact conclusion is only
+
+    (D,E_P',E_Q')=(1).
+
+It does not imply `D` divides both boundary tails, nor does it force `d=1`
+or `L=0`. This missing inference is now explicitly blacklisted.
+
+Geometrically, the source cusp divisor is `w=0`, while the original
+`x=0` divisor is `r*w+c=0`; these are disjoint because
+
+    (r*w+c)-r*w=c.
+
+On `r*w+c=0`, `w` is invertible and `J_(r,w)=-kappa*w` is a unit. Thus the
+boundary gcd records etaleness on a different divisor. Any future bridge
+must propagate finite-support data between these loci or use a genuinely new
+invariant; repeating boundary coprimality cannot close the cusp.
+
 ## Verification
 
 `check_cubic_x0_boundary_gcd_bridge.py` replays (1), the chain-rule formulas,
