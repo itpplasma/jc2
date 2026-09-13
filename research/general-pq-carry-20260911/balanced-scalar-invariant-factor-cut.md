@@ -258,10 +258,11 @@ The second-row calculation gives
 
     B_(2h)=delta*Phi2'+(8h-5delta)*(G'/G)*Phi2.             (20)
 
-It also follows from (2)-(3): after (13), all F coefficients between h and
-2h are zero if those bracket rows are pre-scalar, by (4)-(5). Alternatively
-direct expansion of these two isolated rows proves (20), without imposing
-any condition on intermediate coefficients.
+The transport identity (2)-(3) controls intermediate `F` coefficients by
+(4)-(5), but a single exceptional mode `F_j=cG` can remain unless it is
+separately normalized. No vanishing of all intermediate coefficients is
+needed here: direct expansion of the two isolated rows proves (20) without
+imposing a condition on those intermediate coefficients.
 
 ## 6. All scalar timings, and removal of the R gap
 
