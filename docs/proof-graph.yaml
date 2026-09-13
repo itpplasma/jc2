@@ -1,6 +1,6 @@
 terminal: original-unrestricted-JC2-four-polynomial-identities
 terminal_status: OPEN
-review: per-node; root-trace, actual-source residue, full-coefficient and finite-source claims independently audited; earlier author proofs retain pending review
+review: per-node; new root-trace, source-family, characteristic, full-coefficient and finite-source claims independently audited; earlier author proofs retain pending review
 owner: PLAN.md
 scope: compact-active-dependency-graph
 historical_catalog:
@@ -83,6 +83,41 @@ nodes:
     premise: actual polynomial Keller P,Q; endpoint conclusion additionally uses the stated integral monic hatted charts of both coordinates with preserved w-degrees
     result: polynomial Psi satisfies d(Psi-sQ)=kappa*y*dx on P=s; the leading y-coefficient ratio has zero finite residues, forcing kappa0=0 in the literal chart; Ahat_0=w^(beta*p), Bhat_0=w^(beta*q) uniformly in p,q and their gcd
     boundary: endpoint monomials are not global powers; stronger later-resonance divisibilities, finite-packet fixed-field membership and unrestricted front-end coverage are not supplied
+  - id: direct-consecutive-slope-coprime-exclusion
+    status: PROVED-HERE-scoped
+    review: independent-PASS including p=1, n=2 and all zero strata
+    file: research/general-pq-carry-20260911/zero-endpoint-source-consequences.md
+    sections: [1]
+    depends_on: [direct-actual-source-residue-rigidity]
+    premise: literal monic depressed signed-strip A, monic B, integral hatted A, beta>=2, Delta=1 and coprime q>p>=1
+    result: no polynomial Keller pair satisfies these hypotheses; the zero endpoint makes every free resonance regular and the full Magnus maximal-pole argument propagates regularity to the complete pair
+    boundary: uniform family theorem without a degree cutoff; no noncoprime or Delta>1 exclusion or unrestricted front-end coverage follows
+  - id: direct-actual-source-finite-target-attachment
+    status: PROVED-HERE-scoped
+    review: independent-PASS after explicit normalization-center repair; formal one-variable Newton-Puiseux premise quoted and checked
+    file: research/general-pq-carry-20260911/zero-endpoint-source-consequences.md
+    sections: [2, 3]
+    depends_on: [direct-actual-source-residue-rigidity]
+    premise: actual polynomial Keller pair with the stated monic integral zero chart and positive leading y-coefficient x exponent
+    result: every generic P=s branch at x=0 has ord_x y greater than -1 and actual Q regular; escaping branches exist and define actual finite-normalization boundary divisors whose target curves dominate P
+    boundary: no auxiliary field is substituted and no finite target branch is identified with the finite Magnus packet
+  - id: direct-integral-source-characteristic
+    status: PROVED-HERE-scoped
+    review: independent-PASS
+    file: research/general-pq-carry-20260911/integral-characteristic-magnus-contact.md
+    sections: [2]
+    depends_on: [direct-actual-source-finite-target-attachment]
+    result: the monic characteristic polynomial product(T-Q(x,y_i)) over P(x,y_i)=s belongs to C[x,s,T], so actual Q is integral over C[x,P] and P(0,y) is nonconstant
+    boundary: arbitrary p:q allowed at the source hypotheses; not polynomial invertibility or integrality of y
+  - id: direct-actual-target-magnus-contact-budget
+    status: PROVED-HERE-scoped
+    review: independent-PASS including all residue-field degree factors
+    file: research/general-pq-carry-20260911/integral-characteristic-magnus-contact.md
+    sections: [3, 4, 5, 6, 7]
+    depends_on: [direct-integral-source-characteristic, direct-finite-magnus-window-packet]
+    premise: coprime q>p>=1 and the actual monic signed-strip pair; the positive budget additionally retains 0<alpha<beta and the stated source rectangles
+    result: monic Hensel factors over C[x][[s^(-1/p)]] give q0 minus its canonical finite Magnus branch only at exponents below -1; actual b_(-n)=0 while optional a_(-p) remains free; Delta-ell0=sum_E(e_E-h_E)*ell_E is at least one
+    boundary: nodal polynomial parametrization disproves promotion of finite contact and exactness to packet equality; no transverse regularity or Delta>1 exclusion follows
   - id: direct-finite-magnus-window-packet
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
@@ -114,8 +149,8 @@ nodes:
     status: OPEN
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
     sections: [6, 7]
-    depends_on: [direct-finite-transverse-pole-detector]
-    missing: derive one-divisor transverse regularity or strict degree loss from the full actual residual source/two-ended polynomial hypotheses
+    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget]
+    missing: derive one-divisor transverse regularity or strict degree loss using the complete source deformation, actual Q integrality and controlled target contact; contact alone is not packet equality
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
     execution: primary-global-proof-task
   - id: direct-coupled-source-digit-producer
@@ -123,9 +158,10 @@ nodes:
     files: [research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md, research/general-pq-carry-20260911/g0-newton-magnus-bifiltration.md, research/general-pq-carry-20260911/scalar-carry-flux-invariant.md]
     depends_on: [direct-full-d-adic-state, direct-full-carry-residue-inverse, direct-finite-source-initial-fibre-reconstruction]
     missing: uniform scalar-flux exclusion or degree loss for the explicit multimode source ideal with all moving-D, endpoint, singular and zero/discriminant strata; full-window source-line kernel is now proved
-    boundary: the primitive full-system exclusion does not close nonprimitive or arbitrary-p:q production
+    boundary: the primitive full-system and coprime Delta=1 exclusions do not close nonprimitive or arbitrary-p:q production
     execution: independent-producer-route
     primitive_closure: direct-primitive-full-system-exclusion closes the complete stated primitive saturated system
+    source_family_closure: direct-consecutive-slope-coprime-exclusion closes the stated literal coprime Delta=1 family
     produced_source_input: direct-actual-source-residue-rigidity forces kappa0=0 and the monomial zero endpoint; use these in the remaining source equations
   - id: direct-g1-one-generator-transverse-discriminant
     status: CONDITIONAL-AUTHOR-PROOF-review-pending

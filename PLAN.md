@@ -6,7 +6,7 @@ The target is original unrestricted plane JC2 over C: for every polynomial
 Keller pair, prove all four polynomial inverse identities in `docs/target.md`,
 or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
 Evidence classes remain scoped to each claim. The new root-trace and
-source-residue, full-coefficient and finite-source theorems below have
+source-residue, full-coefficient, finite-source and characteristic theorems below have
 independent correctness audits; earlier
 AUTHOR PROOF entries retain their pending-review status. Symbolic replay is
 not independent review, Lean certification, or a proof of unrestricted JC2.
@@ -59,9 +59,10 @@ vanishes. The same source identity forces, uniformly in p:q and their gcd,
 These are produced source restrictions. They do not imply that the complete
 P,Q are powers or that the finite packet is in the plane field.
 
-**Next producer work:** use the forced zero center and single-root endpoint
-in the finite source reconstruction below, or prove residual-specific
-transverse regularity. Do not reopen the excluded full primitive system.
+**Next producer work:** use the actual characteristic/contact and finite
+source reconstruction below to constrain multimode source deformations,
+or prove residual-specific transverse regularity. Do not reopen the
+excluded full primitive system.
 Its uniform w-degree bounds and full square/bracket equations are essential;
 an arbitrary rational companion or truncated jet system is outside its scope.
 
@@ -69,6 +70,51 @@ Replay: `check_logarithmic_root_trace.py` verifies the full weighted identity,
 moving-root periods, exact source primitives and polynomial/rational,
 simple/higher-pole controls. The written proofs and independent audits carry
 the universal statements.
+
+## Source-family exclusion and actual characteristic polynomial
+
+Read `research/general-pq-carry-20260911/zero-endpoint-source-consequences.md`
+and `integral-characteristic-magnus-contact.md` in the same directory.
+**PROVED HERE at their stated scopes; independently audited.**
+
+For every beta>=2 and coprime q>p>=1, the literal monic depressed chart with
+Delta=1 and integral hatted first coordinate admits no polynomial Keller
+pair. The zero endpoint makes every free approximate-root coefficient
+regular; a maximal-pole initial form and the full Magnus window propagate
+regularity to all coefficients. Then both original coordinates are constant
+on x=0, contradicting the Jacobian. This excludes a family without any
+degree cutoff, moving-digit restriction or deletion of zero strata.
+
+For general Delta, every generic P=s branch at x=0 satisfies
+
+    ord_x y>-1,       d_x Q=-kappa*partial_s y,
+    ord_x Q>=0.
+
+Escaping branches exist and attach to prime divisors in the actual finite
+normalization of C[P,Q] in C(x,y), with finite nonconstant target images.
+Taking all conjugates proves the monic characteristic polynomial
+
+    C(x,s,T)=product_(P(x,y_i)=s)(T-Q(x,y_i)) in C[x,s,T].
+
+Thus the actual Q is integral over C[x,P], uniformly in p:q, and P(0,y)
+is nonconstant. This statement is about the original source, not its
+auxiliary packet cover.
+
+For coprime p,q, monic Hensel factors over C[x][[s^(-1/p)]] transfer the
+finite Magnus window to the actual x=0 target branches. With the canonical
+choice a_(-p)=0, every q0(s) differs from its finite packet only at exponents
+strictly below -1. The actual root coefficient b_(-n) is proved zero by
+exact antiderivation; the optional representative a_(-p) stays free.
+
+With 0<alpha<beta and the stated source rectangles, the exact degree budget is
+
+    Delta-ell0=sum_E (e_E-h_E)*ell_E >= 1,
+    deg P(0,y)=p*ell0,  [F_E:C(s)]=p*ell_E,  0<h_E<e_E.
+
+This gives additional uniform constraints on actual branches. Contact alone
+does not identify q0 with the finite packet: an explicit nodal polynomial
+curve satisfies the proved contact with a nonzero later remainder. Work
+must use the complete Keller deformation to obtain a stricter consequence.
 
 ## Finite Magnus packet: banked universal construction at chart hypotheses
 
@@ -128,8 +174,8 @@ producer is OPEN**:
       => v_E(D_P^K(V))>=0,
 
 or an independent contradiction/strict degree drop before that conclusion.
-The primitive exclusion and source residue theorem do not automatically
-prove this bound.
+The primitive and consecutive-slope exclusions, actual Q integrality and
+finite target contact do not automatically prove this bound.
 
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
@@ -151,8 +197,9 @@ the source-support ideal is supplied by the finite reconstruction below.
 Isolated-face, fixed-D and pre-scalar-only rank arguments remain refuted.
 New work must exploit the retained multimode forcing and full source ideal,
 not another finite sample or another local-rank calculation.
-The full primitive saturated 2:3 system is excluded. Nonprimitive and
-arbitrary-p:q production must now use kappa0=0 and the monomial zero endpoint;
+The full primitive saturated 2:3 system and the stated coprime Delta=1
+source family are excluded. General production must now use kappa0=0,
+the monomial zero endpoint and actual characteristic/contact constraints;
 later moving coefficients and their stronger divisibilities remain unproved.
 
 ### Full coefficient inverse, source-Euler exclusion and finite reconstruction
@@ -212,7 +259,7 @@ unreviewed extra max claims are not promoted by this update.
 | M1: root extraction | Formalize the coefficient window and source projection; audit literal A=P | No arbitrary-completion algebraicity claim |
 | M2: finite projection | Preserve the scalar window/G_low and integral cover | No inherited pole budget or plane membership |
 | M3: local detector | Formalize the product identity and one-divisor test, including K=3 | No automatic regularity producer |
-| P1: global producer | Residual-specific affine/infinity comparison or actual degree loss | Must distinguish the automorphism control |
+| P1: global producer | Use actual Q integrality and target contact in an affine/infinity comparison or actual degree loss | Must distinguish the automorphism and nodal-contact controls |
 | P0: primitive system | Closed by the full logarithmic root-trace theorem | Exact (S),(J),(L),(D) scope; no arbitrary-p:q claim |
 | P0: general producer | Apply the multimode Euler forcing and zero endpoint to the exact finite source-support ideal | Preserve all parameters, later motion, both endpoints and singular/zero strata |
 

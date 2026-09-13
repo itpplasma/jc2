@@ -99,8 +99,11 @@ Equation (5) at the exceptional index and (6) force
     b_(1-n) = -kappa/(p*Delta) * z^Delta.                (8)
 
 Indeed integration initially adds a complex constant; its nontrivial
-character zeta^Delta forces that constant to vanish. Also b_(-n) is an
-unrestricted complex constant.
+character zeta^Delta forces that constant to vanish. Equation (5) alone
+makes b_(-n) constant. The exact-antiderivative argument now proved in
+`integral-characteristic-magnus-contact.md`, section 3, strengthens this
+to b_(-n)=0 for the actual polynomial B. The separately chosen a_(-p)
+below remains arbitrary; no scalar-representative stratum is deleted.
 
 Put Y=Z^beta, so Y^p=A and Y=t^beta+O(t^(beta-2)). For 1-p<=r<=q put
 
