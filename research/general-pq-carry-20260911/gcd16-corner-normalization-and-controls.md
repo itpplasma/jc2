@@ -1,7 +1,9 @@
 # The gcd-16 corner: normalization gap, conditional opposite restrictions and controls
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot, self-audited, 83
-behavioral checks); independent Sol audit in progress.** Outcome of worker
+13 September 2026. **PROVED HERE at its explicitly conditional scope:
+Astra one-shot, self-audited (83 behavioral checks), independent Sol audit
+PASS with 36 fresh oracle checks (lane R7, recorded in
+`chris-wave-independent-reviews-20260913.md`).** Outcome of worker
 packet MC-6: no gcd(N,M)=16 exclusion and no smaller Keller pair. Durable
 content: (i) the GGV Corollary 7.13 shape cannot yet be attached to the
 repository chart, because the calibration note quotes it without its

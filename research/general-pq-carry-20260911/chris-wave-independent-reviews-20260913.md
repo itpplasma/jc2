@@ -156,3 +156,48 @@ excludes no cusp; the classification excludes no stratum. The missing input
 for every cuspidal stratum remains a GLOBAL argument through the complete
 polynomials: descent adds no local condition at the cusp and finite jets
 cannot decide it (descent-versus-boundary-cusp.md). JC2 is OPEN.
+
+## gcd16-corner-normalization-and-controls.md
+
+Lane R7, gpt-5.6-sol (medium), adversarial mode, fresh oracle
+`review_oracle.py` (36 independent exact checks, SymPy 1.14), frozen inputs
+candidate `46cc980f484238dc198cc15a9ddd02e2dfc1354f7b17ff1703573d45326078b5`,
+dictionary `7a528b6fb1e4f0a1cf520f7174ceb862bbbc05f662745dda28c2a07aab7bb732`,
+checker `f8e21116e172b38f0f99833e8bac9c520c2c781a23aa0706bcb4e01fc1b0c475`.
+
+**Verdict: PASS at the candidate's explicitly conditional and nonterminal
+scope.** Per claim: (1) degree dictionary A0=(4,12), (N,M)=(16m,16n),
+gcd 16, and the minimality distinction (GGV minimize the degree gcd, the
+repository the ordinary degree sum) PASS; the available quotation of
+Corollary 7.13 lacks its quantified introduction, complete hypotheses and
+normalization, and membership in L^(1) is Laurent polynomiality, not
+original-plane polynomiality; the GGHV torus substitution X=u^(-1), Y=u^4 v
+has Jacobian -u^2 and does not repair this. (2) Literal faces force
+[x^p]P=y^(3p) and, at the finite-cubic scope, C=y^3: PASS, conditional.
+(3) Opposite restrictions theta=4, res(xy^4)=lambda0, v(R)=-v(y), the
+trace-forced place over the cluster, ell<=(p-3)b, and the norm budget
+sum_B b_B d_B k_B<=2 with Q-polar points correctly excluded from the finite
+norm numerator: PASS, conditional. (4) Composition control (H^2+1,H^3+1):
+both polygons, both face powers, terminal residues (T^2+1,T^3+1), Jacobian
+zero: PASS. (5) The (32,48) control: degrees, faces, two-chart descent,
+integrality over C[x,r] via z^3+z^2-xr^2=0 and (xy)^2=x(z+1), gcd(f',g')=r,
+C(f,g)=C(r), no proper right factor (checked at r=1), L=1, full row-one
+congruence with kappa=-108, first determinant failure at w^2 with
+coefficient -1683/8 recomputed independently, and nonconstant original
+Jacobian (values at (0,0) and (1,0) differ): PASS. (6) Bridge and
+nonclaims: PASS.
+
+**First unsupported implication (outside the asserted claims):** gcd(deg P,
+deg Q)=16, or a literal cubic d=4 model, does not yet imply that both quoted
+GGV faces hold in the same literal cubic coordinates. Repair requires a
+theorem with (i) the full hypotheses and quantifiers of Corollary 7.13,
+(ii) applicability to every gcd-minimal B=16 Keller pair including the
+standardness conditions, (iii) transformations preserving polynomiality,
+constant Jacobian and ordinary degrees, (iv) an explicit identification of
+the transformed standard coordinates with the literal cubic chart including
+both boundary divisors and the cubic/effective-root data, (v) coverage of
+the active-gcd and zero-coefficient strata. Even then the
+full-determinant/global cusp bridge remains open. Caveats: literature
+claims were audited against the frozen calibration note, not against newly
+fetched papers; the norm budget uses the finite-target-prime interpretation.
+

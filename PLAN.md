@@ -500,8 +500,8 @@ removes a stratum. The B=16 job is therefore explicit: for each of these
 thirteen squarefree strata and for the triple-root model, use original
 descent to kill L or produce a genuine reduction at the cusp. GGV's
 Corollary 7.13 opposite edge is NOT yet a checked input for this chart:
-`gcd16-corner-normalization-and-controls.md` (AUTHOR PROOF, audit in
-progress) records that the calibration note quotes it without its
+`gcd16-corner-normalization-and-controls.md` (PROVED HERE at its
+conditional scope; Sol audit PASS) records that the calibration note quotes it without its
 quantifiers and that GGV minimize the degree gcd, not the degree sum; a
 web-enabled lane is pinning the exact bridge. If both GGV faces hold in
 literal coordinates, [x^p]P=y^(3p) and only the triple-root stratum

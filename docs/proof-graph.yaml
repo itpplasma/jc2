@@ -575,8 +575,8 @@ nodes:
     result: at an x=0 escaping divisor the target ramification is rho=e+ord_t(partial_s y)>=e-h+1>=2 and the residue dictionary is delta_i=(p/g)m_i, f_i*m_i=ell_i, M_i=(d/g)m_i; the assembled budget, Hurwitz and Picard identities give stratum-wise lower bounds mu>=3 (cubic, Type I a=0), mu>=6 (Type I a!=0, Type II eta=0), mu>=9 (Type II eta!=0), N_int=0 under pure x edges, and the H-correction of ramification-two lines without finiteness
     boundary: no contradiction follows; the proposed inequality f>=2 was false (ell=1 forces f=1) and extra finite-Q ramification cannot be removed to get mu<=p+2; the opposite-end coefficients, image degrees, covers, point corrections and nu_P remain uncontrolled; feasibility witnesses are arithmetic, not realizable maps
   - id: direct-gcd16-corner-normalization-and-controls
-    status: AUTHOR-PROOF-review-pending
-    review: independent Sol audit in progress; GGV normalization bridge being pinned by a web-enabled lane
+    status: PROVED-HERE-scoped
+    review: independent Sol audit PASS at the explicitly conditional, nonterminal scope (lane R7, 36 fresh oracle checks, recorded in chris-wave-independent-reviews-20260913.md); the GGV faces remain an assumption until the normalization theorem is supplied (web-enabled lane MC-10)
     files: [research/general-pq-carry-20260911/gcd16-corner-normalization-and-controls.md, research/general-pq-carry-20260911/check_gcd16_corner_controls.py]
     depends_on: [direct-squarefree-leading-data-d4, direct-local-boundary-cusp-lemma, direct-descent-versus-boundary-cusp, direct-dc2-full-moment-boundary-transfer, direct-cubic-actual-field-trace-polynomial]
     result: the quoted GGV B=16 shape lacks its quantified hypotheses and uses a different minimality, so it is not yet attached to the chart; if both faces hold in literal coordinates then [x^p]P=y^(3p), forcing the triple-root stratum; conditional opposite restrictions res(xy^4)=lambda0, v(R)=-v(y), sum_B b_B d_B k_B<=2; two exact hostile controls, including a (32,48) near-Keller pair satisfying faces, descent, field identities and the row-one cusp congruence but failing the determinant at w^2
