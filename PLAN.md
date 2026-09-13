@@ -8,7 +8,7 @@ or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
 Evidence classes remain scoped to each claim. The new root-trace and
 source-residue, full-coefficient, finite-source, universal contact, active-gcd,
 source-root, full-window left-face, all-polar effective-root, common-corner,
-cubic right-factor, horizontal cubic and
+cubic right-factor, horizontal cubic, immersed-source Keller reduction and
 unrestricted front-end theorems below have independent correctness audits; earlier
 AUTHOR PROOF entries retain their pending-review status. Symbolic replay is
 not independent review, Lean certification, or a proof of unrestricted JC2.
@@ -356,6 +356,47 @@ C[R], to T(y), where C*T' would have to be a nonzero constant. This
 independently audited obstruction includes all cubic strata. It rules
 out that proposed next step, not the original Keller pair.
 
+## Constructed Keller quotients for immersed source curves
+
+Read `research/general-pq-carry-20260911/immersed-source-cyclic-keller-reduction.md`
+and `nonmonic-immersed-squarefree-keller-reduction.md` in that directory.
+**PROVED HERE at their stated scopes; independently audited.** These
+construct full polynomial Keller pairs, with strict ordinary degree loss
+and a separate noninvertibility proof. No common right factor is assumed.
+
+For the monic source model r=x*y^beta+B(y), beta>=3, with the theorem's
+source rectangles and pure leading edges, literal chart polynomiality
+and gcd(F_r(r,0),G_r(r,0))=1 produce
+
+    u=r+E(w), h=w^(beta-1), w=1/y,
+    F=F0(u,h), G=G0(u,h), J(F0,G0)=-kappa/(beta-1).
+
+The full-row argument constructs the cyclic action; an original-plane
+pole-orbit budget bounds E. At beta=3 the new degrees are at most 3p,3q;
+at beta>=4 they are at most 2p+floor(p/(beta-1)) and
+2q+floor(q/(beta-1)), below the original (beta+1)*p,(beta+1)*q.
+The actual triple-root cubic supplies every premise except immersion.
+
+The squarefree cubic no longer needs monic r-leading coefficients. Its
+immersed boundary produces a proper ORIGINAL rational coefficient field
+from a separately identified Kummer field. A strict majority-of-roots
+pole argument removes centroid poles at every zero simultaneously;
+original affine polynomiality then forces the rational factor to have
+degree two. The resulting full polynomial pair is in
+
+    u=xy^3-cy-b/y, h=1/y^2,
+    J(F0,G0)=-kappa/2,
+    deg F0<=floor(5p/2), deg G0<=floor(5q/2).
+
+In both constructions an inverse would make h=y^(-d), d>=2, a polynomial
+in the original P,Q, which is impossible. This is genuine Keller degree
+reduction at the explicit family scopes, not source projection descent.
+Consequently every globally minimal surviving gap-two cubic model has
+a common derivative zero on its escaping parametrization. Immersion
+allows nodes of the image; generic target automorphisms cannot remove
+the remaining derivative zeros. Cuspidal squarefree/triple models and
+the unrestricted g*Delta>2 producer remain OPEN.
+
 ## Common-corner contact and the opposite source edge
 
 Read `research/general-pq-carry-20260911/horizontal-corner-comparison.md`.
@@ -483,9 +524,10 @@ same-normalization comparison, but the arbitrary-parameter multimode
 producer remains OPEN.
 The full-window face power, complete Delta=2 face types and cubic field
 identity supply actual-source inputs. The horizontal scalar excludes the
-double-plus-simple cubic; squarefree and triple-root cases still need a
-contradiction. Only the exceptional proper-factor case already gives a
-Keller degree decrease. The separate general families g*Delta>2 remain
+double-plus-simple cubic. The new immersed-source theorems construct genuine
+Keller degree decreases for immersed squarefree and triple-root models,
+without assuming the old exceptional proper factor. Their cuspidal portions
+still need a contradiction or further reduction. The families g*Delta>2 remain
 unexcluded; finishing the cubic case alone would not finish JC2.
 The conductor/normalization route is now explicitly closed at its first
 target-ring bridge; see
@@ -527,7 +569,7 @@ original-source trace gives
     Tr_(C(x,y)/C(P,y))(R^(p-1)*y^2*dQ)=kappa*dy/y.
 
 It forces a compensating missing residue at `x=infinity,y=0`. The next exact
-triple-root task now has the local order relation
+triple-root task is restricted to cuspidal models and retains the local relation
 `(p-1)r+2b+l=0` for every residue-contributing place with
 `v(y)=b>0`, `v(R)=r`, and a contributing `Q` term of order `l`. Regular `R`
 therefore forces polar `Q`; finite `Q` leaves the polar-`R` branch and makes
@@ -562,7 +604,10 @@ kappa0=0, monomial endpoints, the active-gcd restrictions, all-polar local
 roots and the general polynomial R=(P^(g/p))_+. The common-corner theorem
 forces pure opposite leading edges when alpha>1 or g>1. Primitive-root
 polynomiality for Delta=2 and the explicit squarefree/triple cubic at
-g*Delta=2 remain stronger inputs at those scopes. Later POLAR chart powers
+g*Delta=2 remain stronger inputs at those scopes. The immersed-source
+reductions additionally force a common critical derivative zero in every
+globally minimal gap-two cubic model; this is an exact necessary constraint,
+not a production of the remaining source trajectory. Later POLAR chart powers
 are now proved separately; neither they nor the maximal-face theorem make
 the complete P a power or control a transition with v(P)=0.
 In the surviving cubic chart `x=z^3, y=z^(-1)t`, the exact source equations
@@ -652,7 +697,7 @@ unreviewed extra max claims are not promoted by this update.
 | M1: root extraction | Formalize the coefficient window and source projection; audit literal A=P | No arbitrary-completion algebraicity claim |
 | M2: finite projection | Preserve the scalar window/G_low and integral cover | No inherited pole budget or plane membership |
 | M3: local detector | Formalize the product identity and one-divisor test, including K=3 | No automatic regularity producer |
-| P1: global producer | Use full-window face powers and actual contact; for the cubic model, use C(R,P,Q)=C(x,y) and original descent to exclude squarefree/triple-root cases or obtain degree loss | The double-plus-simple class is excluded; no polynomial slice exists, and g*Delta>2 remains separate |
+| P1: global producer | Use original descent to reduce or exclude the cuspidal squarefree/triple-root models; retain all-polar roots and contact for the general families | Immersed cubic models now admit genuine Keller reduction; no polynomial slice exists, and g*Delta>2 remains separate |
 | P0: primitive system | Closed by the full logarithmic root-trace theorem | Exact (S),(J),(L),(D) scope; no arbitrary-p:q claim |
 | P0: general producer | Apply the full-window maximal-face power and retained multimode forcing to the exact finite source-support ideal | No automatic later-face or full-P power; preserve all parameters, both endpoints and singular/zero strata |
 

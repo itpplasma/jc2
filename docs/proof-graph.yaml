@@ -1,6 +1,6 @@
 terminal: original-unrestricted-JC2-four-polynomial-identities
 terminal_status: OPEN
-review: per-node; root-trace, full-coefficient, universal contact, active-gcd, source-root, full-window left-face, all-polar effective-root, common-corner, cubic right-factor, horizontal cubic and unrestricted front-end claims independently audited; external characteristic and rank-zero inputs quoted and checked; earlier author proofs retain pending review
+review: per-node; root-trace, full-coefficient, universal contact, active-gcd, source-root, full-window left-face, all-polar effective-root, common-corner, cubic right-factor, horizontal cubic, immersed-source Keller reductions and unrestricted front-end claims independently audited; external characteristic and rank-zero inputs quoted and checked; earlier author proofs retain pending review
 owner: PLAN.md
 scope: compact-active-dependency-graph
 historical_catalog:
@@ -206,6 +206,24 @@ nodes:
     depends_on: [direct-gap-two-polynomial-root-and-cubic-slope, direct-active-gap-two-finite-source-model, direct-actual-signed-strip-interface]
     result: every proper rational right factor over C(R) is excluded or, in the quadratic triple-root case, yields a genuine polynomial Keller counterexample with degree sum strictly below 4*(p+q); global minimality therefore forces C(R,P,Q)=C(x,y)
     boundary: no membership R in C(P,Q) or general Jac=w classification follows; the exact original descent ring is retained, and the primitive critical-degree (4,10) control fails that descent
+  - id: direct-immersed-source-cyclic-reduction
+    status: PROVED-HERE-scoped-independent-audit
+    review: two independent-PASS reviews of complete cyclic invariance, composite affine orbit, nontrivial eigencharacter, pole degree, strict ordinary degree and noninvertibility; actual triple-source transfer checked
+    files: [research/general-pq-carry-20260911/immersed-source-cyclic-keller-reduction.md, research/general-pq-carry-20260911/check_immersed_source_cyclic_reduction.py]
+    depends_on: [direct-gap-two-polynomial-root-and-cubic-slope, direct-horizontal-cubic-double-root-exclusion]
+    premise: beta>=3 monic source model r=xy^beta+B(y), original rectangles and pure leading x coefficients, literal chart polynomiality, and coprime derivatives of the w=0 parametrization
+    result: constructs full polynomial quotient in u=r+E(w),h=w^(beta-1) with constant Jacobian -kappa/(beta-1); original pole orbit gives (s-1)*deg(E)<=beta for s=(beta-1)/gcd(beta-1,deg(E)), while E=0 is retained separately
+    degree: beta=3 gives at most 3p,3q; beta>=4 gives at most 2p+floor(p/(beta-1)),2q+floor(q/(beta-1)); a polynomial inverse would make y^(-(beta-1)) an original polynomial, so the quotient is a genuine smaller Keller counterexample
+    boundary: every actual triple-root cubic supplies all premises except immersion; no production of immersion, general monomial-root model or unrestricted JC2 reduction is asserted
+  - id: direct-immersed-squarefree-keller-reduction
+    status: PROVED-HERE-scoped-independent-audit
+    review: independent-PASS of coefficient fixed-field descent, local versus global degree, simultaneous majority-cluster pole removal, all zero multiplicities, affine collapse, quartic centroid term, full polynomial quotient and inverse obstruction
+    files: [research/general-pq-carry-20260911/nonmonic-immersed-squarefree-keller-reduction.md, research/general-pq-carry-20260911/check_nonmonic_immersed_reduction.py]
+    depends_on: [direct-gap-two-polynomial-root-and-cubic-slope, direct-horizontal-cubic-double-root-exclusion, direct-actual-source-residue-rigidity]
+    premise: actual squarefree gap-two cubic source and coprime critical derivatives; leading r coefficients need not be constant
+    result: complete parity on the separate coefficient curve produces a proper ORIGINAL rational coefficient subfield; original root-pole budgets and simultaneous centroid translations force its degree to be two and construct P,Q in C[xy^3-cy-b/y,1/y^2]
+    degree: the induced full polynomial pair has Jacobian -kappa/2 and degrees at most floor(5p/2),floor(5q/2), and no polynomial inverse because it would recover 1/y^2 from original polynomials
+    boundary: together with the cyclic triple-source theorem this excludes every immersed globally minimal gap-two cubic model; cuspidal parametrizations and the general g*Delta>2 producer remain open
   - id: direct-cubic-polynomial-slice-obstruction
     status: REFUTED-SCOPED
     review: independent-PASS including arbitrary B, repeated roots of C and x-degree zero
@@ -273,9 +291,9 @@ nodes:
     status: OPEN
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
     sections: [6, 7]
-    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-all-polar-effective-root, direct-horizontal-corner-contact, direct-cubic-right-factor-degree-reduction, direct-horizontal-cubic-double-root-exclusion, direct-dc2-full-moment-boundary-transfer]
+    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-all-polar-effective-root, direct-horizontal-corner-contact, direct-cubic-right-factor-degree-reduction, direct-horizontal-cubic-double-root-exclusion, direct-immersed-source-cyclic-reduction, direct-immersed-squarefree-keller-reduction, direct-dc2-full-moment-boundary-transfer]
     missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, general polynomial effective root, all-polar local roots and common-corner restrictions; for g*Delta=2 the squarefree or triple-root cubic also has C(R,P,Q)=C(x,y), which does not put R in the target field
-    minimal_missing_lemma: use further original polynomial coefficients and descent to exclude the surviving squarefree and triple-root cubic models or construct a different actual Keller reduction; the first-scalar equation alone has controls in both strata, and the polynomial-slice alternative is impossible
+    minimal_missing_lemma: use further original polynomial coefficients and descent to exclude or genuinely reduce the cuspidal squarefree and triple-root models; both immersed subfamilies now have constructed Keller reductions, while the polynomial-slice alternative is impossible and generic target changes do not remove the derivative zeros
     boundary: boundary-valuation existence, general same-field projection drop, relative-different/conductor data and the auxiliary Kummer divisor are not a contradiction; every residual family now has a polynomial effective root, but the explicit cubic geometry addresses only g*Delta=2 and does not close the arbitrary-parameter producer
     conductor_obstruction: cubic-target-ring-descent-obstruction.md closes the conductor route at the target-ring bridge; finite C[x,R]-order data and its different do not imply R in C[P,Q], R in Frac(C[P,Q]), or target properness
     finite_target_obstruction: in the actual cubic model the w=1/y valuation has v(x)=2, v(R)=0, v(y)=-1 while P,Q are integral over C[x,R], so C[x,y] is not finite over C[P,Q,R]; quasi-finite unramified birationality cannot be upgraded to properness here
@@ -287,13 +305,14 @@ nodes:
   - id: direct-coupled-source-digit-producer
     status: OPEN
     files: [research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md, research/general-pq-carry-20260911/g0-newton-magnus-bifiltration.md, research/general-pq-carry-20260911/scalar-carry-flux-invariant.md]
-    depends_on: [direct-full-d-adic-state, direct-full-carry-residue-inverse, direct-finite-source-initial-fibre-reconstruction, direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-all-polar-effective-root, direct-horizontal-corner-contact, direct-horizontal-cubic-double-root-exclusion]
+    depends_on: [direct-full-d-adic-state, direct-full-carry-residue-inverse, direct-finite-source-initial-fibre-reconstruction, direct-full-window-left-face-power, direct-delta-two-complete-face-types, direct-all-polar-effective-root, direct-horizontal-corner-contact, direct-horizontal-cubic-double-root-exclusion, direct-immersed-source-cyclic-reduction, direct-immersed-squarefree-keller-reduction]
     missing: uniform scalar-flux exclusion or degree loss for the explicit multimode source ideal with all moving-D, endpoint, singular and zero/discriminant strata; full-window source-line kernel is now proved
     boundary: the primitive full-system and active-gcd family exclusions do not close arbitrary noncoprime production
     execution: independent-producer-route
     primitive_closure: direct-primitive-full-system-exclusion closes the complete stated primitive saturated system
     source_family_closure: the active-gcd consumer excludes all d=1 and the universal left-face theorem excludes every Delta=1, with no component-degree gcd restriction
     produced_source_input: kappa0=0, monomial endpoints, 1<=g<d, Delta>=2, all-polar local roots and R=(P^(g/p))_+ in C[x,y] with the same finite source normalization; alpha>1 or g>1 forces pure opposite leading edges; every Delta=2 has a polynomial primitive root and the two classified face types, while active gap two has only squarefree or triple-root cubic models with C(R,P,Q)=C(x,y)
+    immersed_cubic_exclusion: both actual cubic strata admit a constructed genuine Keller degree reduction when their escaping parametrization is immersed; global minimality therefore forces a common critical derivative zero, without excluding the remaining cuspidal source ideal
     cubic_flux_control: in the surviving cubic chart the actual source equations retain b_(1-n)=-kappa*z^2/(2*p), R_p=kappa*z^2*t/(2*p)+rho, and nonzero flux z^(-1)J_(z,t)(A,B)=3*kappa on all zero/repeated/discriminant strata; endpoint valuation does not annihilate it
     coefficient_forcing_obstruction: in the cubic specialization the exact moving-D rows reduce to H*((n-k)u_k)=N*sigma*e_last-S_force and H*(N*z*u_k'-Delta*(n-k)*u_k)=Delta*S_force; invertible H absorbs the retained multimode forcing, while Rhat has the admissible -c*X*W term, so no S_force=0 theorem follows
     higher_marked_obstruction: Rhat has m=(X,W)-order two, so Rhat^p and Rhat^q already lie in the required marked ideals; the r=-p mode is invisible to F_1,...,F_(n-1) and the polynomial part, leaving rho=a_(-p) free; no universal marked-ideal containment forces S_force=0 or degree loss
