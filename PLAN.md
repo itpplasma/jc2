@@ -905,6 +905,13 @@ all-p exact local family (q=2p-1, moving root D=t^2+b/(H_2 s^2)) satisfies
 the whole scalar window with constant multiplier degree 2p-3 along its
 source branch, so source transport and finite-deck splitting alone cannot
 lower it; the family fails rational-source descent and has active gcd 1.
+The complete ideals are now written explicitly
+(`g0-explicit-source-ideals-and-containment.md`, AUTHOR PROOF, audit
+pending): the containment partial_t T=0 is refuted if zero flux is
+allowed (uniform control H=X^alpha Y^beta+bY, P=H^p+aH^(p-1), Q=H^q with a
+cusp and deg_t T=n-beta-1), so any proof must use the flux inverse
+kappa*nu=1 essentially; with nonzero flux the containment is neither
+proved nor refuted.
 
 Uniform scalar-flux annihilation or degree loss for tied, t-dependent,
 moving-D digits remains OPEN outside the stated closures. The faithful
