@@ -52,6 +52,12 @@ nodes:
     depends_on: [direct-finite-magnus-integral-source-cover]
     result: for K=floor(q/p)+2, one-DVR regularity of D_P^K(V) is equivalent to V in C[P] and to original-source field membership; K=3 for p<q<2p
     boundary: the exact diagonal detector does not prove that the residual ideal implies its regularity premise
+  - id: direct-norm-v-pq-not-degree-descent
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/norm-v-pq-not-degree-descent.md, research/general-pq-carry-20260911/check_norm_v_pq_not_degree_descent.py]
+    depends_on: [direct-finite-magnus-integral-source-cover]
+    result: for gcd(p,q)=1 the norm of V-PQ has exact leading t-degree (p-1)(n+m)+1, which is greater than both coordinate degrees; its polynomial Q^p coefficient is (-P)^p and its zero stratum is F(0,Q)=a_(-p)^p
+    boundary: norm support cancellation is not a decreasing original-plane degree invariant; no Keller replacement or universal P-division follows
   - id: direct-residual-transverse-regularity-producer
     status: OPEN
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
@@ -65,8 +71,9 @@ nodes:
     files: [research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md, research/general-pq-carry-20260911/g0-newton-magnus-bifiltration.md, research/general-pq-carry-20260911/scalar-carry-flux-invariant.md]
     depends_on: [direct-full-d-adic-state]
     missing: uniform tied-kernel annihilation or degree loss with all moving-D, source, endpoint, singular and zero/discriminant strata
-    boundary: the finite packet supplies a G0-to-G1 object but does not close direct G0 annihilation
+    boundary: finite-packet construction and primitive residue closures do not close nonprimitive or arbitrary-p:q production
     execution: independent-producer-route
+    primitive_restriction: direct-primitive-no-gap-doubled-factor-cut restricts survivors to 4rho<5delta, T^2|D and deg(n)>4g/5; the half-step-gap class is also excluded
   - id: direct-g1-one-generator-transverse-discriminant
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/g0-g1-vertical-kernel-invariant.md
@@ -178,3 +185,43 @@ nodes:
     files: [research/general-pq-carry-20260911/first-order-balanced-deformation-cokernel.md, research/general-pq-carry-20260911/check_first_order_balanced_deformation_cokernel.py]
     result: every displayed order-x^h square-row correction has the exact leading-pair syzygy, while tangent removal is equivalent to T^2|a, S^2|b and D|(S*(a/T^2)-T*(b/S^2)); a square-compatible non-tangent correction survives this first test
     boundary: first-order consumer only; full bracket restriction, higher rows, simultaneous corrections and global polynomial descent remain open
+  - id: direct-balanced-scalar-invariant-transport
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md, research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py]
+    sections: [1, 2, 3]
+    result: an exact free-function identity transports F=2HR-NQ/3; after the unique permitted constant-remainder jet normalization, the first forced-square row is delta*Phi-prime+(4rho-5delta)*(G-prime/G)*Phi with Phi=F_rho+(5/72)*n^4/G^3
+    boundary: stated primitive saturated square-core equations and degree bounds; the jet normalization is not asserted to preserve later square rows or to be a plane coordinate change
+  - id: direct-early-balanced-factor-cut
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md, research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py]
+    sections: [1, 4]
+    depends_on: [direct-balanced-scalar-invariant-transport]
+    result: for 0<rho<=5delta/4, arbitrary lower moving jets still force T|D and strict degree bounds deg(r)>g/4, deg(n)>3g/4 and deg(q)>g/2; the early region with normal degree s<=3g/4 is excluded
+    boundary: this historical cut is strengthened by direct-primitive-no-gap-doubled-factor-cut; nonprimitive endpoints and arbitrary-p:q production are not closed
+  - id: direct-primitive-halfstep-gap-exclusion
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md, research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py]
+    sections: [5, 6]
+    depends_on: [direct-balanced-scalar-invariant-transport, direct-first-order-balanced-deformation-cokernel]
+    result: for rho=2h, the entire primitive class with no positive H,N,Q corrections below h is impossible for every scalar timing, even with arbitrary moving R and arbitrary first/second corrections; a produced Phi2 congruence gives incompatible prime multiplicities
+    boundary: no automatic removal or absorption of earlier moving core jets is proved; proper-power leading controls remain outside the primitive hypothesis and unrestricted JC2 remains OPEN
+  - id: direct-polynomial-residue-transport
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-residue-timing-cut.md, research/general-pq-carry-20260911/check_primitive_residue_timing_cut.py]
+    sections: [2]
+    result: the exact polynomial identity F*H_w/H-(N*C_w-2*C*N_w)/(3H)=2R*H_w+(N*Q_w-2Q*N_w)/3 produces zero finite residues coefficientwise; it handles moving and repeated roots without discriminant inversion
+    boundary: first-coefficient formulas require the preceding F and C coefficients to vanish; later scalar coefficients retain lower convolutions
+  - id: direct-primitive-no-gap-timing-exclusion
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-residue-timing-cut.md, research/general-pq-carry-20260911/check_primitive_residue_timing_cut.py]
+    sections: [3, 4, 5]
+    depends_on: [direct-balanced-scalar-invariant-transport, direct-polynomial-residue-transport]
+    result: the full primitive saturated polynomial square/bracket system forces 4rho<5delta with no H,N,Q,R gap; before the square row F_N0 and at coincidence Phi must be affine and vanish at every root of primitive G, which has at least two distinct roots
+    boundary: stated primitive 2:3 equations and coefficient bounds only; not nonprimitive or arbitrary-p:q closure, not unrestricted front-end coverage
+  - id: direct-primitive-no-gap-doubled-factor-cut
+    status: AUTHOR-PROOF-review-pending
+    files: [research/general-pq-carry-20260911/primitive-residue-timing-cut.md, research/general-pq-carry-20260911/check_primitive_residue_timing_cut.py]
+    sections: [6, 7]
+    depends_on: [direct-primitive-no-gap-timing-exclusion, direct-balanced-scalar-invariant-transport]
+    result: in every surviving primitive balance, Phi is zero or divisible by G and the retained third minor forces T^2|D; hence 5deg(r)>2g, 5deg(n)>4g and 5deg(q)>3g; all squarefree-D and normal-degree <=4g/5 classes are excluded without a jet gap
+    boundary: strict-early high-normal-degree repeated-factor states with earlier moving core jets remain; the universal P0/P1 and unrestricted chart interface are OPEN
