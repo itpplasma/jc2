@@ -1,6 +1,9 @@
 # Full D-adic block calculus for arbitrary approximate-root remainder
 
-11 September 2026. AUTHOR PROOF; independent review pending. This removes the low-remainder restriction from the universal block compiler. It is a structural theorem, not an unrestricted JC2 proof.
+11 September 2026; reviewed 13 September. PROVED HERE at the displayed
+universal algebraic scopes; see `finite-packet-and-suffix-independent-review.md`.
+This removes the low-remainder restriction from the universal block compiler.
+It is a structural theorem, not an unrestricted JC2 proof.
 
 ## 1. Finite D-adic compression of the complete remainder
 
@@ -28,7 +31,12 @@ is exactly the special case in which C_1=L, C_0=E and every C_h for h>=2 vanishe
 
 Retain the normalized Magnus series
 
-    S=sum_r a_r A^(r/p).
+    S=sum_(r<=q) a_r A^(r/p).
+
+The upper bound q is finite, as in the actual Magnus packet. The convergence
+and finite-influence estimate for its raw blocks is proved in section 5 of
+`canonical-d-adic-tail-normal-form.md`; no unbounded positive-index sum is
+being substituted into a Laurent completion.
 
 For a multi-index nu=(nu_0,...,nu_(p-2)) in N^(p-1), put
 
