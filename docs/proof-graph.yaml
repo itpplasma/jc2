@@ -204,10 +204,10 @@ nodes:
     status: PROVED-HERE-scoped
     review: independent-PASS including all cubic multiplicities, rational-generator descent, original polynomiality and global degree-sum minimality
     files: [research/general-pq-carry-20260911/rational-cubic-right-factor-reduction.md, research/general-pq-carry-20260911/check_cubic_right_factor_controls.py]
-    sections: [1, 2, 3, 4]
+    sections: [1, 2, 3, 4, 5, 6]
     depends_on: [direct-gap-two-polynomial-root-and-cubic-slope, direct-active-gap-two-finite-source-model, direct-actual-signed-strip-interface]
     result: every proper rational right factor over C(R) is excluded or, in the quadratic triple-root case, yields a genuine polynomial Keller counterexample with degree sum strictly below 4*(p+q); global minimality therefore forces C(R,P,Q)=C(x,y)
-    boundary: no membership R in C(P,Q) or general Jac=w classification follows; the exact original descent ring is retained, and the primitive critical-degree (4,10) control fails that descent
+    boundary: no membership R in C(P,Q) or general Jac=w classification follows; the exact original descent ring is retained, the primitive critical-degree (4,10) control fails that descent, and Laurent coordinate changes or denominator clearing do not supply a strict degree reduction
   - id: direct-immersed-source-cyclic-reduction
     status: PROVED-HERE-scoped-independent-audit
     review: two independent-PASS reviews of complete cyclic invariance, composite affine orbit, nontrivial eigencharacter, pole degree, strict ordinary degree and noninvertibility; actual triple-source transfer checked

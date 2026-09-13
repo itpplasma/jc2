@@ -33,6 +33,27 @@ assert max(term.as_powers_dict().get(y, 0) for term in s.Add.make_args(root_rem)
 assert s.expand((w**2 * (c + r * w)).subs({r: rxy, w: 1 / y}, simultaneous=True) - x) == 0
 assert s.expand((w * (c + r * w)).subs({r: rxy, w: 1 / y}, simultaneous=True) - x * y) == 0
 
+# Prediction: Laurent coordinate changes cannot lower the fixed source corner.
+t, Uvar, Vvar, mu, lam, z = s.symbols("t U V mu lam z")
+p, q = 2, 3
+H = z**(3 * p) + 2 * z**(3 * p - 1) + z + 1
+a_p = w**(2 * p) * H.subs(z, 1 / w)
+u_eps1 = mu * t
+v_eps1 = lam * w
+assert s.expand(s.diff(u_eps1, t) * s.diff(v_eps1, w) - s.diff(u_eps1, w) * s.diff(v_eps1, t) - mu * lam) == 0
+assert s.expand(a_p.subs(w, Vvar / lam)).coeff(Vvar, -p) != 0
+
+u_epsm1 = mu * w**2 * t
+v_epsm1 = lam / w
+assert s.expand(s.diff(u_epsm1, t) * s.diff(v_epsm1, w) - s.diff(u_epsm1, w) * s.diff(v_epsm1, t) + mu * lam) == 0
+coeff_epsm1 = s.expand(a_p / (mu * w**2)**p).subs(w, lam / Vvar)
+assert s.expand(coeff_epsm1 - mu**(-p) * H.subs(z, Vvar / lam)) == 0
+
+# Prediction: denominator clearing produces a zero Jacobian at the origin.
+P_hat = t**p
+Q_hat = t**q + w**(q + 1)
+assert s.expand(s.diff(P_hat, t) * s.diff(Q_hat, w) - s.diff(P_hat, w) * s.diff(Q_hat, t)).subs({t: 0, w: 0}) == 0
+
 # Prediction: det d(x,y)/d(r,w)=-w in the triple-root chart.
 xchart, ychart = c * w**2 + r * w**3, 1 / w
 chart_det = s.det(s.Matrix([[s.diff(xchart, r), s.diff(xchart, w)], [s.diff(ychart, r), s.diff(ychart, w)]]))
@@ -51,5 +72,5 @@ for p in range(1, 13):
                     assert 2 * (a + b) <= 5 * p
                     count += 1
 
-print("PASS: degree-three logarithmic control, critical map, descent failure,")
-print("root remainder, descent generators, chart determinant, and", count, "monomial controls.")
+print("PASS: degree-three logarithmic control, Laurent obstruction, critical map,")
+print("descent failure, root remainder, descent generators, chart determinant, and", count, "monomial controls.")

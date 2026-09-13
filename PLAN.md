@@ -383,6 +383,10 @@ C[r,r*w,w*(c+r*w),w^2*(c+r*w)], with r=x*y^3-c*y and w=1/y.
 The retained primitive Jac=w control has nondividing critical degrees
 (4,10) but fails this ring condition by an explicit y^(-2) term. Thus a
 general critical-degree assertion cannot replace original plane descent.
+The separate Laurent rewrite `t=r*w` has constant Jacobian, but every
+constant-Jacobian Laurent automorphism either leaves a coefficient pole or
+retains the original `4p,4q` degree floor; denominator clearing has zero
+Jacobian at the origin. This closes that coordinate-change subroute only.
 
 The polynomial-slice alternative is now **REFUTED at this exact scope**:
 no R=x*C(y)+B(y) with nonconstant C has a polynomial S with J(R,S) in
