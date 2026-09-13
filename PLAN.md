@@ -823,6 +823,21 @@ admit universal division by P.
 
 ## Independent route P0: coupled source-digit producer
 
+The forcing multiplier is now canonical:
+`effective-root-characters-and-forcing-multiplier.md` (AUTHOR PROOF, audit
+pending) shows that regrouping by the effective root or by source-deck
+characters cannot supply a decreasing invariant (every complete Magnus term
+is deck-invariant and the literal window has zero Newton area), defines the
+polynomial multiplier M=rem_(A_t)(Q_f^(-1) S_force/c) of the source direction,
+and proves that M cannot be independent of t on an actual rational source
+pair with nonzero flux and 0<Delta<beta. The exact missing equation is
+therefore partial_t(Q_f^(-1) S_force)=0 (equivalently S_1=...=S_(n-2)=0):
+deriving it from the canonical, degree and marked ideals closes G0. An
+all-p exact local family (q=2p-1, moving root D=t^2+b/(H_2 s^2)) satisfies
+the whole scalar window with constant multiplier degree 2p-3 along its
+source branch, so source transport and finite-deck splitting alone cannot
+lower it; the family fails rational-source descent and has active gcd 1.
+
 Uniform scalar-flux annihilation or degree loss for tied, t-dependent,
 moving-D digits remains OPEN outside the stated closures. The faithful
 full-window linearization and its source-line kernel are now explicit;
