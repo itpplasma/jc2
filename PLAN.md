@@ -5,38 +5,82 @@
 The target is original unrestricted plane JC2 over C: for every polynomial
 Keller pair, prove all four polynomial inverse identities in `docs/target.md`,
 or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
-New arguments in this wave are **AUTHOR PROOF, independent review pending**.
+New mathematical results are **AUTHOR PROOF, independent review pending**.
 Symbolic replay is not independent review, Lean certification, or a proof of
 unrestricted JC2.
 
-The accumulated pre-wave dashboard and detailed proof graph are preserved
-byte-for-byte at:
+The pre-finite-Magnus dashboard and graph remain preserved byte-for-byte in
+`docs/history/PLAN-before-finite-magnus-20260912.md` and
+`docs/history/proof-graph-before-finite-magnus-20260912.yaml`, from main
+`d9af020cb90e5d57dadf3fc64753ee639c550f0d`. Historical evidence scopes and
+retractions remain unchanged. The execution audits required by `AGENTS.md`
+remain applicable; this dashboard and `docs/proof-graph.yaml` select the live
+frontier rather than creating another status system.
 
-- `docs/history/PLAN-before-finite-magnus-20260912.md`
-- `docs/history/proof-graph-before-finite-magnus-20260912.yaml`
+## New producer: no-gap primitive residue timing exclusion
 
-Their source is main `d9af020cb90e5d57dadf3fc64753ee639c550f0d`. Historical
-proofs and retractions retain their evidence scopes. The current
-`docs/proof-graph.yaml` is the compact active dependency graph, not a deletion
-or promotion of those historical arguments. The old execution audits remain
-required reading under `AGENTS.md`; this wave refines their G0/G1 interface.
+Read `research/general-pq-carry-20260911/primitive-residue-timing-cut.md`
+(13 September), together with its upstream
+`balanced-scalar-invariant-factor-cut.md`. Under the full primitive saturated
+2:3 square/bracket equations and the recorded polynomial coefficient bounds,
+every solution must satisfy
 
-## Route-changing result: the scalar carrier has a finite algebraic packet
+    4*rho < 5*delta,
+    T^2 | D,
+    5*deg(r)>2*g,  5*deg(n)>4*g,  5*deg(q)>3*g.
+
+There is **no jet-gap assumption on H,N,Q,R**. The argument retains moving
+and repeated roots and all zero corrections. It uses the exact identity
+
+    F*H_w/H - (N*C_w-2*C*N_w)/(3H)
+      = 2R*H_w + (N*Q_w-2Q*N_w)/3,
+    C=N^2-HQ,  F=2HR-NQ/3,
+
+whose right side has polynomial w-coefficients. At scalar-before-square
+order, residues force the affine scalar invariant to vanish at every root of
+G. At coincidence the same restriction applies to
+`Phi=F_rho+(5/72)*n^4/G^3`. Primitivity supplies at least two distinct roots,
+so both timings are impossible. In the strict surviving region, the retained
+minor `W=Q^2-6NR` and `H*W+3NF+CQ=0` force `T^2|D`.
+
+**Removed primitive queues:** all scalar-before-square and scalar-coincidence
+balances, all squarefree-D balances, and every normal-degree bound
+`deg N_i<=s<=4*g/5`. This replaces the former early-only `3*g/4` cut by a
+stronger all-timing exclusion. The theorem is not a claim of unrestricted
+p:q coverage or automatic regularity of the finite Magnus packet.
+
+The old half-step-gap theorem remains valid: for `rho=2h`, a primitive tuple
+with no positive H,N,Q corrections below h is impossible even with arbitrary
+moving R and arbitrary first/second corrections. Do not reopen that class.
+
+**Next primitive target:** only strict-early, high-normal-degree,
+repeated-factor states remain: `4rho<5delta`, `T^2|D`, `deg(n)>4g/5`, with
+genuinely earlier moving H,N,Q jets. Extend the residue identity to the first
+later scalar coefficient with every lower C/F convolution retained, or prove
+an actual saturated-factor absorption theorem for this surviving class.
+Do not reuse a first-coefficient residue formula after lower coefficients
+have become nonzero.
+
+Replay: `check_primitive_residue_timing_cut.py` passes 17 symbolic/control
+checks, 1,376 primitive-exponent cases, and 360 degree cases, including an
+independent replay of the upstream full moving-jet transport identity. The
+written argument, not these finite counts, proves the stated theorem.
+
+## Finite Magnus packet: banked universal construction at chart hypotheses
 
 Read `research/general-pq-carry-20260911/finite-magnus-transverse-packet.md`.
-The exact starting hypotheses are an actual signed-strip chart
+The starting hypotheses are an actual signed-strip chart
 
     x=z^beta, y=z^(-alpha)t-kappa0*z^(-beta),
     A=P(x,y), B=Q(x,y), Delta=beta-alpha>0,
     deg_t A=beta*p, deg_t B=beta*q,
 
-with A monic/depressed, source invariance, and the full Keller equation.
-A is the pulled-back original P, **not** a source-dependent multiple of it.
-The front-end reduction supplying these hypotheses is still to be audited at
-its original scope before any terminal promotion.
+with A monic/depressed, actual source invariance and the full Keller equation.
+A is the literal pulled-back original P, not a source-dependent multiple.
+The unrestricted front-end coverage of these hypotheses remains to be audited.
 
-The root-coordinate chain rule and source covariance construct complex
-constants a_r and a finite packet
+Root-coordinate differentiation and source covariance construct constants
+and a finite scalar-window representative
 
     Y^p=P,
     U_box=sum_(r=-p)^q a_r Y^r,
@@ -44,224 +88,109 @@ constants a_r and a finite packet
     R_1=...=R_(p-1)=0,
     R_p=(kappa/(p*Delta))*z^Delta*t+rho, rho in C.
 
-This works for arbitrary moving D and all active-digit, zero and
-discriminant strata at those chart hypotheses. It does not prove that the
-digits vanish.
+All moving-D, active-digit, zero and discriminant strata are retained at these
+hypotheses. The discarded r<-p completion is retained as G_low, not set to
+zero. The new representative has its own generally infinite tail; old pole
+budgets and later prescribed completion data are not inherited without proof.
+Its complete bracket comes from J(P,U_box)=0, not from deleting later rows.
 
-Terms of a previously chosen completion with r<-p have no effect on these
-blocks. Keep them explicitly as G_low; do not assert that they vanish.
-The replacement has its own complete, generally infinite Laurent tail, and
-all its bracket equations follow exactly from J(P,U_box)=0. Later canonical
-rows are not set to zero. Arbitrary old pole budgets of the discarded
-completion are not transported without proof.
-
-Now define
+The integral packet is
 
     V=P*U_box=sum_(r=-p)^q a_r Y^(r+p).
 
-This is integral over C[P] and C[P,Q], with an explicit degree-at-most-p
-monic annihilator. The original-source cover Y^p=P is irreducible by
-Eisenstein at any component of the reduced divisor P=0. Its literal fixed
-group over C(x,y) is mu_p, and its affine branch support is exactly P=0.
-V is regular on that cover. Neither statement asserts V in C(x,y).
+It has an explicit monic annihilator of degree at most p. The literal cover
+Y^p=P is Eisenstein at a reduced P=0 component, smooth and normal, with group
+mu_p over the original source field and affine branch support P=0. Thus
+algebraicity, integralization, and identifying this cover/fixed field are
+banked setup results; V's membership in the fixed field is not proved.
 
-**Removed setup blockers for this chosen packet:** algebraicity,
-integralization, identifying the Kummer cover, and identifying its
-original-source fixed field. Algebraicity of every arbitrary formal
-completion is no longer a prerequisite for the scalar-carrier attack.
+## Primary global gap P1: residual-specific transverse regularity
 
-## Current first hard gap: residual-specific transverse regularity
-
-Let
-
-    D_P=kappa^(-1)(Q_y*partial_x-Q_x*partial_y),
-    K=floor(q/p)+2.
-
-The new exact detector is
+Put `D_P=kappa^(-1)(Q_y*partial_x-Q_x*partial_y)` and
+`K=floor(q/p)+2`. The exact detector is
 
     p^K*Y^(K*p)*D_P^K(V)
       =sum_(r=-p)^q a_r*product_(j=0)^(K-1)(r+p-j*p)*Y^(r+p).
 
-The product is zero exactly for p|r. All remaining terms of D_P^K(V) have
-distinct, strictly negative Y-valuations. Consequently
-
-    D_P^K(V) regular at one generic divisor over P=0
-      iff V in C[P]
-      iff V in C(x,y).
-
-Any of these conditions kills the nonzero scalar carrier. Throughout the
-whole band p<q<2p, **K=3**. The detector is proved; its required regularity
-is **not** proved.
-
-The exact live implication is therefore
+Its zero modes are exactly p|r; all other derivative terms have distinct
+negative Y-valuations. Thus regularity at one generic divisor over P=0 is
+equivalent to V in C[P], and to V in C(x,y). It kills the nonzero scalar
+carrier. In the band p<q<2p, K=3. The detector is proved; the **regularity
+producer is OPEN**:
 
     full actual residual/source/two-ended polynomial hypotheses
-      => v_E(D_P^K(V))>=0 at one generic divisor over P=0,
+      => v_E(D_P^K(V))>=0,
 
-or an independent contradiction/strict degree loss before that step.
-A diagonal detector or a full-rank matrix is not a proof that the upstream
-ideal implies regularity. Do not recreate the fixed-D-invertibility error.
+or an independent contradiction/strict degree drop before that conclusion.
+The primitive residue theorem above does not automatically prove this bound.
 
-A decisive hostile control is the genuine automorphism
+The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
+its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
+residual nondividing-degree/two-ended hypotheses absent from that control.
+Generic Keller identities, integrality, D_Q stability, or a diagonal full-rank
+detector alone are insufficient.
 
-    P=x+y^n, Q=y+P^k,
-    U=P^k+P^(1/n), V=P^(k+1)+P^(1+1/n).
+`norm-v-pq-not-degree-descent.md` retains a second warning: for coprime p,q,
+Norm(V-PQ) has degree `(p-1)*(n+m)+1>m>n`, Q^p coefficient `(-P)^p`, and zero
+stratum `F(0,Q)=a_(-p)^p`. It is not a lower Keller coordinate and does not
+admit universal division by P.
 
-It has a finite Magnus packet, a nonzero tail and integral V, but its
-(k+2)-nd transverse derivative has a pole at P=0. A valid producer must
-explicitly use the residual nondividing degree/two-ended hypotheses absent
-from this control. Generic Keller identities and integrality do not suffice.
+## Independent route P0: coupled source-digit producer
 
-## Norm negative control: `Norm(V-PQ)` is not degree descent
+Uniform scalar-flux annihilation or degree loss for tied, t-dependent,
+moving-D digits remains OPEN outside the stated closures. The faithful
+linearization is `delta R_pre=projection_pre(M_A*delta A)` with all root and
+digit motion and common Magnus origin. Isolated-face, fixed-D and
+pre-scalar-only rank arguments remain refuted. New work needs a monotone
+invariant or a faithful full source/endpoint ideal, not another finite sample.
+The primitive residue theorem closes genuine subfamilies of this route;
+nonprimitive and arbitrary-p:q production remain separate obligations.
 
-Read `research/general-pq-carry-20260911/norm-v-pq-not-degree-descent.md`.
-For the finite packet, `gcd(p,q)=1`, `a_q!=0`, and the selected coefficient
-`sigma!=0`, the actual Kummer norm has exact leading support
+## Retained controls and allocation
 
-    deg_t Norm(V-PQ)=(p-1)*(n+m)+1 > m > n.
+Audited controls ported from max stay live at their printed scopes: canonical
+Euclidean carry and the p=6,q=9 endpoint image; marked-factor divisibility;
+boundary-rho gluing; full-Magnus chain rule before positive-part projection;
+moving spectral Kummer nonsquares; first-order balanced tangent/cokernel;
+and the fixed (8,12) isolated carry-mode ideal control. These are not universal
+producer theorems. Endpoint-only E-ideal, one-step, valuation/count and
+unreviewed extra max claims are not promoted by this update.
 
-The norm lies in `C[P,Q]`, but its `Q^p` coefficient is `(-P)^p`, so its
-Jacobian with `P` is nonconstant; it is not a lower Keller coordinate. The
-zero stratum `F(0,Q)=a_(-p)^p` also prevents universal division by `P`.
-This is a reusable negative control against promoting norm support cancellation
-to original-plane degree descent. Replay:
-`check_norm_v_pq_not_degree_descent.py`.
-
-## Independent live route: G0 tied-kernel elimination
-
-The alternate producer goal remains uniform degree loss or scalar-flux
-annihilation for t-dependent multiple digits with moving D. The complete
-linearization has the form
-
-    delta R_pre=projection_pre(M_A*delta A),
-
-with root motion, all digit motion and common Magnus origin retained.
-Exact linked/coupled controls still refute isolated-face and pre-scalar-only
-annihilation. A new attempt must exhibit a monotone invariant or a faithful
-full source/endpoint ideal, not another fixed p,q rank sample. This route is
-independent of proving transverse regularity; the finite-packet theorem does
-not claim to close it.
-
-## New producer theorems: the completed scalar invariant
-
-Read `research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md`
-(13 September; AUTHOR PROOF, independent review pending). Starting from the
-full primitive saturated square/bracket equations, put
-
-    F=2*H*R-N*Q/3,
-    Phi=F_rho+(5/72)*n^4/G^3.
-
-An exact free-function transport identity controls F, including all lower
-moving jets. At the first forced-square row it gives
-
-    B_rho=delta*Phi'+(4*rho-5*delta)*(G'/G)*Phi.
-
-This produces two results, rather than assuming another regularity premise:
-
-- **Early balances, without a jet gap:** for `0<rho<=5*delta/4`, the full
-  equations force `T|D` in `G=D*T^3, r=D*S^3, gcd(T,S)=1`. Primitivity gives
-  `deg r>g/4` and `deg n>3*g/4`. Thus the entire early region with normal
-  degree bound `s<=3*g/4` is excluded, uniformly in the endpoint parameters.
-- **Half-step-gap primitive balances:** if `rho=2*h` and H,N,Q have no
-  positive corrections below h, the full class is impossible for every
-  scalar timing. R may move at every order, and the first/second corrections
-  are arbitrary. The equations produce
-  `Phi2=(D/T)*(T*J-(gamma^2/24)*S^4)` with `T^2|D`, whose prime multiplicities
-  contradict primitive homogeneous transport (or the affine scalar row).
-
-These statements retain repeated factors and zero corrections. They are not
-fixed-beta experiments or a claim that the diagonal finite-Magnus detector
-has become regular. They apply to the stated **primitive 2:3 square core**,
-not automatically to every nonprimitive or arbitrary-p:q branch.
-
-For the next primitive-producer attack, use the exact F transport identity on
-**earlier moving H/N/Q jets** and on scalar-before-square balances; do not
-reopen the proved half-step-gap class with a larger second-row matrix. An
-argument absorbing those earlier jets into polynomial saturated factors must
-be proved, not inferred from the first-order tangent criterion. The general
-P0/P1 and unrestricted front-end obligations remain open.
-
-Replay: `check_balanced_scalar_invariant_factor_cut.py` passes 25 symbolic /
-control checks, including free-function transport, arbitrary second
-corrections, the exceptional resonance and nonprimitive controls. It also
-checks 164 multiplicity and 345 degree instances. The written argument, not
-these finite counts, proves the two stated families.
-
-## Audited controls ported from `max`
-
-These controls remain on `main` because they repair false bridges or isolate
-reusable hypotheses; none advances the terminal target by itself. The
-canonical-carry family and the `p=6,q=9` image replace naive D-adic
-convolution by the exact carry circuit. The marked-factor family blocks
-coefficientwise divisibility shortcuts. The boundary-`rho` family withdraws
-unmarked scalar gluing and the overstated row bound. The complete positive
-Magnus chain-rule control leaves scalar production only to projection/carry or
-another sector. The moving Kummer family blocks spectral-field square descent
-to an ambient polynomial square. The first-order balanced note records the
-exact tangent/cokernel test. Replays are attached to each graph node.
-
-The fixed `(8,12)` carry-mode ideal control remains a scoped secondary
-countercontrol; it does not eliminate the nonprimitive branch. The E-ideal
-moving-remainder result, fixed-degree one-step transport, endpoint-only
-two-ended controls, and the uncorrected valuation/count claims remain off the
-active frontier or in history.
-
-## Assignments that can run without inventing missing premises
-
-| Work package | Exact deliverable | Promotion boundary |
+| Work package | Deliverable | Scope guard |
 |---|---|---|
-| M1: root extraction | Formal proof of the chain-rule coefficient window and source-character projection; audit A=P literally | No arbitrary-completion algebraicity claim |
-| M2: finite projection and integralization | Preserve R_1,...,R_p; retain G_low; construct the monic annihilator and source Kummer cover | No inherited pole budget or plane-membership assumption |
-| M3: local detector | Formalize the product identity and one-DVR equivalence, including zero modes and K=3 band | No claim that the actual residual ideal implies regularity |
-| P1: transverse producer | A residual-specific affine/infinity comparison proving the regularity bound, or a new degree-loss invariant | Must distinguish the automorphism control explicitly |
-| P0: coupled producer | A uniform theorem for the full linked source-layer kernel, including singular/discriminant strata | Finite samples and endpoint-only equations are insufficient |
+| M1: root extraction | Formalize the coefficient window and source projection; audit literal A=P | No arbitrary-completion algebraicity claim |
+| M2: finite projection | Preserve the scalar window/G_low and integral cover | No inherited pole budget or plane membership |
+| M3: local detector | Formalize the product identity and one-divisor test, including K=3 | No automatic regularity producer |
+| P1: global producer | Residual-specific affine/infinity comparison or actual degree loss | Must distinguish the automorphism control |
+| P0: primitive producer | Later-scalar residue transport or factor absorption in the surviving strict-early T^2|D range | Keep all lower moving convolutions |
+| P0: general producer | Uniform tied-kernel theorem with nonprimitive/arbitrary-p:q scope | Preserve source, endpoints and singular/zero strata |
 
-`check_finite_magnus_transverse_packet.py` includes a reusable exact
-`extract_root_coefficients` routine. It leaves coefficients as rational
-functions and does not assume they are constants or source-compatible.
-Verify those properties before using its output as a Magnus packet.
+`check_finite_magnus_transverse_packet.py` supplies reusable
+`extract_root_coefficients`; its output is initially rational-function data.
+Verify constantness and source compatibility rather than assuming them.
+Reserve P0/P1 for a new proof mechanism, not routine coefficient expansion.
 
-Do not assign P0 or P1 to agents as though they were routine coefficient
-expansions. Give smaller workers M1-M3 or a precisely bounded discriminating
-calculation; reserve P0/P1 for a genuinely new global argument.
+## Dead ends, checks, and integration
 
-## Hard and soft dead ends
+Hard refutations remain: integrality implies transverse regularity;
+first/second derivative regularity implies order stability; automatic use of
+Seidenberg across a larger algebraic field; order discriminant equals
+normalized branch support. The literal finite packet bypasses the old
+arbitrary-completion and unknown-cover setup queues without retracting their
+hostile controls. Fixed-row recursion, endpoint positive-part mode lattices,
+conductor-only bookkeeping and fixed (72,108) case accumulation remain parked.
 
-**Hard refutations:** integrality or D_Q-stability implies transverse
-regularity; first/second generator-derivative regularity replaces order
-stability; Seidenberg automatically preserves normalization in a larger
-algebraic field; a discriminant zero automatically gives normalized
-ramification. Exact counterexamples are in the new packet or its cited
-historical controls. These are marked in the active proof graph.
+The boundary-normalization route remains an independent OPEN fallback needing
+a new invariant on the fixed original map. The inversion suffix and
+one-generator discriminant theorem remain consumers, not supplied producers.
 
-**Soft dead ends, bypassed for this packet:** proving algebraicity of every
-formal completion; constructing an unknown auxiliary fixed group; charging
-arbitrary interior different divisors of a general vertical extension. The
-finite representative and literal Y^p=P cover remove these setup queues.
-They can be reopened only when a different object actually requires them.
+Run the directly relevant checkers, including the new residue checker and
+`check_balanced_scalar_invariant_factor_cut.py` when changing their shared
+transport. The finite-packet self-audit has its recorded 8 canonical-window,
+162 source/chart and 13,158 derivative checks; none is independent review.
 
-**Parked historical queues:** old endpoint positive-part mode lattices,
-fixed-row recursion, conductor-only bookkeeping, and fixed beta5/beta7
-case accumulation. Their recorded refutations and reopen conditions remain
-in the archived graph and execution audits. No mathematical area is banned;
-a new premise must address the actual failed implication.
-
-The boundary-normalization route remains a distinct OPEN fallback, but
-needs a new invariant on the fixed original map. The existing inversion
-suffix and one-generator discriminant theorem remain conditional consumers,
-not new producer tasks.
-
-## Checks and integration
-
-    uv run --with sympy python research/general-pq-carry-20260911/check_finite_magnus_transverse_packet.py
-
-The current self-audit passes 8 canonical-window states, 162 source/chart
-arithmetic cases and 13,158 exact derivative monomial checks, plus monic
-resultants, literal automorphism packets and negative controls. These counts
-are not the universal proof; the accompanying written arguments are.
-No Lean-kernel or independent-review success is claimed.
-
-Keep the low-churn gate in `AGENTS.md`: reconcile main, validate changed
-YAML/code, inspect the coherent mathematical diff, update this dashboard and
-the active proof graph once, then commit/push. Do not recreate a generic game
-or parallel status system.
+Follow the low-churn gate in AGENTS.md: reconcile current main, inspect the
+whole mathematical diff, validate changed YAML/code, update authoritative
+state once, and commit/push the coherent wave. Merge updated main into max
+without force-pushing or discarding max-only research. Do not recreate a
+generic executable game or parallel status dashboard.
