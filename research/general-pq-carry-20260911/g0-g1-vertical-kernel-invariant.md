@@ -46,43 +46,45 @@ not, by itself, put the complete retained object in the plane field.
 
 Now let $K=\mathbb C(x,y)$, let $(P,Q)$ be an actual polynomial Keller
 pair with $J(P,Q)=\kappa\neq0$, and let $L/K$ be a normal extension
-containing the complete retained object
+containing the complete zero-derivation Magnus expression $U$ (whose selected
+Laurent tail is the recorded $S_-$). It has $D_Q(U)=0$; use the shifted Keller
+consumer
 
 \[
-T=Q+S_-.
+\widetilde T=Q+U.
 \]
 
 Assume the explicit attachment hypotheses
 
 \[
-T\in K,\qquad J(P,T)=\kappa,\qquad
-T\text{ is regular at every affine codimension-one place}.
+U\in K,\qquad J(P,\widetilde T)=\kappa,\qquad
+\widetilde T\text{ is regular at every affine codimension-one place}.
 \tag{A}
 \]
 
 Define the Keller derivation
 
 \[
-\partial_P(f)=\kappa^{-1}J(P,f).
+D_Q(f)=\kappa^{-1}J(P,f).
 \]
 
-Since $\partial_P(Q)=1$ and $J(P,T)=\kappa$,
+Since $D_Q(Q)=1$, $D_Q(U)=0$, and $J(P,\widetilde T)=\kappa$,
 
 \[
-\partial_P(T-Q)=0.
+D_Q(\widetilde T-Q)=D_Q(U)=0.
 \]
 
 For a noncomposite $P$, the polynomial kernel in the original plane is
 
 \[
-\ker(\partial_P)\cap\mathbb C[x,y]=\mathbb C[P].
+\ker(D_Q)\cap\mathbb C[x,y]=\mathbb C[P].
 \]
 
 Consequently, after (A), the existing Keller-kernel and vertical-pole
 criteria give
 
 \[
-T-Q=h(P),\qquad h\in\mathbb C(P),
+U=\widetilde T-Q=h(P),\qquad h\in\mathbb C(P),
 \]
 
 and affine regularity forces $h\in\mathbb C[P]$. Since $h(P)=h(A)$ is
@@ -98,6 +100,62 @@ where $I_{\mathrm{attach}}$ records (A), fixed-field membership in the full
 normal closure, affine pole-freeness, and the identification of $(P,Q)$ with
 the original plane pair.
 
+## One-generator transverse-discriminant consumer
+
+The whole-normalization derivation consumer has a sharper one-generator
+version. Let
+
+\[
+R=\mathbb C[P,Q],\qquad K=\operatorname{Frac}(R),qquad B=R[U],
+\]
+
+and suppose that $U$ is algebraic over $K$, integral over $R$, and satisfies
+
+\[
+D_Q(U)=0,\qquad D_P(U)\in B,
+\tag{B}
+\]
+
+where $D_Q(P)=0$, $D_Q(Q)=1$, $D_P(P)=1$, and $D_P(Q)=0$. Then
+
+\[
+B=R,\qquad U\in\ker(D_Q)\cap R=\mathbb C[P].
+\tag{C}
+\]
+
+Indeed, the monic minimal polynomial of $U$ over $K$ has coefficients in
+$R$: its coefficients are integral over the normal ring $R$ and lie in $K$.
+Thus $B$ is the finite free domain $R[Z]/(M_U)$, and (B) makes both
+coordinate derivations preserve $B$. The nonzero trace discriminant $\Delta$ of
+this order has
+
+\[
+D_P(\Delta),D_Q(\Delta)\in(\Delta).
+\]
+
+The ideal $(\Delta)$ is therefore stable under both partial derivatives in
+$R=\mathbb C[P,Q]$. A nonzero element of least total degree in a nonzero
+differential-stable ideal has constant derivatives, so the ideal is the unit
+ideal. Hence $B/R$ is finite etale. Since $B$ is a domain, its connected
+finite etale cover of $\mathbb A^2_{\mathbb C}$ has one sheet, proving (C).
+
+This consumer is strictly narrower than a claim about the full normalization:
+it asks for transverse closure of one algebraic integral generator only. It
+also makes the exact residual target explicit:
+
+\[
+I_{\mathrm{up}}+\text{source/endpoints/full Keller}
+\Longrightarrow
+\text{$U$ algebraic and integral over $R$, with }D_P(U)\in R[U].
+\tag{D}
+\]
+
+No part of (D) is proved here. In particular, the complete moving-$D$ object
+may still be only a formal Laurent tail, and endpoint/source data do not
+exclude interior inertia or supply (B). The auxiliary vertical Kummer
+families therefore remain valid falsifiers of any attempt to omit this
+residual-specific premise.
+
 ## First surviving obstruction
 
 The missing implication is $I_{\mathrm{up}}\Rightarrow I_{\mathrm{attach}}$. Source
@@ -111,7 +169,7 @@ For any noncomposite $P$, choose distinct nonzero $a_i$ and set
 L=K(u),\qquad u^m=\prod_{i=1}^m(P-a_i),\qquad T=Q+u.
 \]
 
-The lifted derivation satisfies $\partial_P(u)=0$, so
+The lifted derivation satisfies $D_Q(u)=0$, so
 
 \[
 J(P,T)=J(P,Q)=\kappa,
@@ -126,11 +184,11 @@ normalization do not imply original-plane fixed-field membership.
 The exact global invariant to eliminate is therefore
 
 \[
-\mathfrak V(T)=\left(
-[\mathbb C(P)(T-Q):\mathbb C(P)],
-\operatorname{Ram}(\mathbb C(P)(T-Q)/\mathbb C(P)),
-\{v_E(T-Q)\}_{E\text{ affine}},
-\{(T-Q)_\chi\}_\chi\right).
+\mathfrak V(U)=\left(
+[\mathbb C(P)(U):\mathbb C(P)],
+\operatorname{Ram}(\mathbb C(P)(U)/\mathbb C(P)),
+\{v_E(U)\}_{E\text{ affine}},
+\{U_\chi\}_\chi\right).
 \]
 
 The tied-kernel theorem still needed is the universal implication
@@ -138,14 +196,14 @@ The tied-kernel theorem still needed is the universal implication
 \[
 \text{source character} + \text{both endpoints} + I_{\mathrm{pre}}
  + \text{full Keller identities}
-\Longrightarrow \mathfrak V(T)=(1,\varnothing,\text{regular},0).
+\Longrightarrow \mathfrak V(U)=(1,\varnothing,\text{regular},0).
 \]
 
 No strict decrease of $\mathfrak V$ is known. The exact blocker is the
 construction of the original-plane attachment/all-affine DVR control, not
 another local Magnus or carry identity.
 
-## Sharpened G1 obstruction: DVR stability does not kill vertical ramification
+## Sharpened G1 obstruction: fibre-direction DVR stability does not kill vertical ramification
 
 There is a stronger obstruction to the tempting normalization argument. Take
 the actual original-plane Keller pair
@@ -165,13 +223,13 @@ $u^2-P^2+1$ have no common zero on the hypersurface), hence normal. The
 Keller derivation extends by
 
 \[
-\partial_P(P)=0,\qquad \partial_P(Q)=1,\qquad \partial_P(u)=0.
+D_Q(P)=0,\qquad D_Q(Q)=1,\qquad D_Q(u)=0.
 \]
 
-Therefore $\partial_P(B)\subset B$, and consequently
-$\partial_P(B_{\mathfrak p})\subset B_{\mathfrak p}$ for every height-one
+Therefore $D_Q(B)\subset B$, and consequently
+$D_Q(B_{\mathfrak p})\subset B_{\mathfrak p}$ for every height-one
 prime $\mathfrak p$ of $B$. In particular this example satisfies the natural
-meaning of all-affine codimension-one DVR stability. Put
+meaning of all-affine codimension-one $D_Q$-stability. Put
 
 \[
 T=Q+u.
@@ -180,7 +238,7 @@ T=Q+u.
 Then $T$ is affine-regular on the normalization and
 
 \[
-J(P,T)=1=J(P,Q),\qquad \partial_P(T-Q)=0,
+J(P,T)=1=J(P,Q),\qquad D_Q(T-Q)=0,
 \]
 
 but $T\notin K=\mathbb C(P,Q)$, since $u^2=P^2-1$ is not a square in
@@ -193,8 +251,8 @@ affine fibres. The source action may act trivially on $u$, so the retained
 trivial source-character sector does not remove the example.
 
 This also shows why Riemann--Hurwitz does not repair the bridge. The cover of
-the $P$-line has two simple branch points and genus zero; the Keller
-derivation is tangent to the $P$-fibres and is blind to this ramification.
+the $P$-line has two simple branch points and genus zero; the fibre-direction
+derivation $D_Q$ is tangent to the $P$-fibres and is blind to this ramification.
 Endpoint/contact data see selected boundary completions and boundary
 determinant coefficients, not the interior vertical branch divisor.
 
@@ -205,7 +263,7 @@ available:
 \begin{aligned}
 &\text{source invariance} + \text{endpoint proper-power data}
  + J(P,T)=J(P,Q)\\
-&\quad+\text{integrality and all-affine DVR stability}
+&\quad+\text{integrality and all-affine }D_Q\text{-stability}
 \Longrightarrow T\in\mathbb C(P,Q).
 \end{aligned}
 \]
@@ -216,7 +274,7 @@ Magnus coefficient ideal. The remaining G1 theorem must therefore use a new
 global input tying the complete retained object to the actual plane, such as
 full normal-closure fixed-field invariance or a divisor-budget theorem that
 forces every possible interior vertical branch to produce a forbidden
-dicritical/nonproper component. Merely proving derivation-stability of the
+dicritical/nonproper component. Merely proving $D_Q$-stability of the
 normalization, or applying Riemann--Hurwitz to the vertical cover, is
 insufficient.
 
@@ -344,6 +402,29 @@ different support and the minimal-polynomial calculation cannot yield an
 endpoint-only theorem. Replay of the stabilizer suffix remains
 `check_full_kummer_stabilizer_descent.py`; this section is conditional and
 does not assert that the actual Magnus tail has the displayed Kummer form.
+
+There is nevertheless a sharp transverse-inertia test once the identification
+is supplied. For an actual Keller pair define
+
+\[
+D_P=\kappa^{-1}(Q_y\partial_x-Q_x\partial_y),
+\qquad D_P(P)=1.
+\]
+
+Because $P=0$ is reduced, the exact Kummer normalization
+$\mathbb C[x,y,V]/(V^d-P)$ is smooth and normal. Differentiating
+$V^d=P$ gives
+
+\[
+D_P(V)=\frac1{dV^{d-1}}.
+\]
+
+At a height-one divisor above $P=0$, this has a pole whenever $d>1$.
+Therefore transverse $D_P$-stability of the actual Kummer normalization at
+even one such divisor forces $d=1$. This is a valid bridge from Kummer
+inertia to plane descent, but deriving that transverse stability from the
+complete moving-$D$ residual equations remains open; $D_Q$-stability and
+endpoint regularity do not replace it.
 
 ## Nonclaims and replay boundary
 

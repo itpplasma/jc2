@@ -76,34 +76,6 @@ have the exact weighted bracket zero below scalar order. With
 The mode also exactly saturates marked descent:
 `ord_w(J^5)=20=q*Delta-s`.
 
-## Scalar-order lone-row obstruction
-
-Keep all other subscalar rows zero and allow only polynomial corrections
-`x^40 U(w)` in `Ahat` and `x^40 V(w)` in `Bhat`. Their scalar-row bracket is
-
-```text
-E_40=24*(J^6 U)' - 16*(J^4 V)'.
-```
-
-It vanishes to order at least fifteen at `w=0` for every polynomial `U,V`,
-whereas the Keller scalar row is the unit `1`. Thus the retained polynomial
-mode itself cannot be repaired by a lone polynomial scalar-row correction.
-Any scalar carrier must involve lower-row cross terms, a non-common normal
-slice, or the canonical negative projection. This is conditional local
-cohomology, not a global tail theorem.
-
-The forced scalar tail does not repair this isolated sector either. With
-`T_40=x^40(eta*w+rho)`, its exact contribution is
-
-```text
-[x^40]E(Ahat,T)=-16*J^3*(eta*J+4*J'*(eta*w+rho)).
-```
-
-Thus the scalar-row image is zero in `C[w]/(J^3)`, while the Keller unit class
-is nonzero there. No completion of the restricted form
-`Ahat=J^4`, `Bhat=J^6+a_10*x^4*J^5+x^40(eta*w+rho)` can satisfy a nonzero
-scalar row.
-
 The same local construction can be placed independently at zero and infinity
 with the same global Magnus coefficient. The shared coefficient then multiplies
 zero finite tail at both ends, while the endpoint carry digits remain nonzero.
@@ -124,9 +96,7 @@ criterion: if the first `p-1` negative-root rows vanish and
 `(p-1)*beta+1 >= deg(rad(G))`, then `G=J^(d/gcd(d,r))`. This control lies in
 the excluded non-coprime polynomial-mode stratum `d | e*r` with `e=2`.
 
-This quotient obstruction still allows added intermediate `A_i,B_j` rows,
-nonlinear same-row forcing, other Magnus columns, and other inverse sectors.
-The remaining producer must exclude that stratum using those full nonzero
-transport equations or identify the two endpoint jets through original-plane
-descent. Replay:
+The remaining producer must exclude that stratum using full nonzero Keller
+transport, control nonlinear same-row forcing, or identify the two endpoint
+jets through original-plane descent. Replay:
 `check_carry_corrected_mode_ideal_countercontrol.py`.
