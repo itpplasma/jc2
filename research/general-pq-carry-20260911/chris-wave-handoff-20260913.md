@@ -387,8 +387,10 @@ equals e_E); at x=infinity,y=0 the first-bounded finite-Q charts have
 residue P-degree divisible by p/d. Nguyen's theorem makes every nonproper
 component's P-projection degree a multiple of p/d, so the residue degree
 f_j of an x=0 escaping line over its image satisfies
-f_j * M_i = (d/g) ell_E with M_i the parametrization index; hence
-f_j M_i>=2. First gap: the interior boundary lines seen at neither end,
+f_j * M_i = (d/g) ell_E with M_i the parametrization index. (Correction
+from lane MC-3: the exact dictionary is delta_i=(p/g)m_i, f_i*m_i=ell_i,
+M_i=(d/g)m_i, so ell=1 forces f=1; the inequality f_j M_i>=2 does not
+yield f_j>=2.) First gap: the interior boundary lines seen at neither end,
 and nu_P (reducible fibres of P). Test: for the cubic model and for
 g=2, Delta=2 Type I/II, assemble mu=1+sum e_j f_j+sum b_j and the
 generic-fibre Hurwitz identity symbolically from the source data and check

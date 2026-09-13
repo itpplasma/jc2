@@ -770,6 +770,18 @@ face-power algebra and is not counted as a new frontier closure.
 The exact original-field trace equation above supplies further target
 coefficient and missing-factor restrictions. A source-forced quotient or
 contradiction for every surviving opposite configuration is still absent.
+Read also `two-ended-dictionary-and-global-budget.md`. **AUTHOR PROOF;
+independent audit in progress.** It completes the dictionary between the
+source-chart data of an x=0 escaping divisor and the finite-normalization
+boundary budget: target ramification rho=e+ord_t(partial_s y)>=2, residue
+dictionary delta_i=(p/g)m_i, f_i*m_i=ell_i, and assembles budget, Hurwitz
+and Picard identities for the cubic and both g=2, Delta=2 types. They are
+consistent: stratum-wise mu>=3, 6 or 9, N_int=0 under pure edges, and the
+H=deg gcd(f',g') correction holds without finiteness. The proposed
+contradiction fails at two named points (ell=1 forces f=1; extra finite-Q
+ramification cannot be deleted), so the global route needs the opposite-end
+coefficients, covers, point corrections and nu_P, not more bookkeeping.
+
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
 residual nondividing-degree/two-ended hypotheses absent from that control.
