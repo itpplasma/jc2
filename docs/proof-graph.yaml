@@ -682,8 +682,8 @@ nodes:
     result: the finite d=4 chart system at (m,n)=(2,3) has no solution with kappa nonzero; F=A^2+B with the w-adic square root A (7 parameters) and remainder B forced by descent (19 parameters), rows w^5..w^14 force G=A^3+(3/2)AB+(3/8)[B^2/A]_+ up to F, A, 1, and J(F,G)=(3/8)(J(B,C)-2J(A,Sigma)); rows 4,3 kill R2,R1, rows 2,1 force W=z constant and reduce row 2 to 3TT'=z, impossible; row 0 and the cusp factorization are unused; the (2,5) and (2,7) top-down subsystems are parametrized (A^31, A^33) with explicit residual rows of w-degree at most four
     boundary: a fixed-system certificate (also covered by Moh's bound); the mechanism, not the case, is the content; consistency of the (2,5) and (2,7) residual systems is open
   - id: direct-uniform-chart-reduction-n5-witness
-    status: AUTHOR-PROOF-review-pending
-    review: independent audit pending (lane L-F, Astra one-shot, 545 exact checks)
+    status: PROVED-HERE-scoped
+    review: independent Opus review PASS (fresh oracle, 75 checks, brute-force rank confirmation for (2,3),(2,5),(2,7),(3,4),(3,5)); recorded in chris-wave-independent-reviews-20260913.md
     files: [research/general-pq-carry-20260911/uniform-chart-reduction-and-n5-witness.md, research/general-pq-carry-20260911/check_uniform_chart_reduction.py]
     depends_on: [direct-chart-system-two-three-certificate, direct-chart-polygon-consequences]
     result: for arbitrary m every root projection P_j=[F^(j/m)]_+ is polynomial and descends, every high-row solution is G=P_n+sum_(j<n) lambda_j P_j, the residual rows are exactly w^0..w^(3m-2) with closed binomial-tail formulas and resonances at tail indices 3,6,..,3m-3; at n=5 the highest residual row constrains a new mixed remainder, and the exact witness A=r(r-w)^3-(w-r)^2, B=r(w-r)+1/3, G=P_5-(5/24)A has all positive rows zero with R2=r^2, so the (2,3) chain does not copy; m=3 has the two-digit form F=A^3+A B1+B0 with 57 coefficients
@@ -703,8 +703,8 @@ nodes:
     result: the high-row normal form G=sum c_k H_k for an arbitrary leading coefficient A with d_0=gcd(s, orders of A), the exact tail cutoff tau_1..tau_(s-1) with resonances C r^(-h/3), the all-n m=2 consequence tau_1=tau_2=0, tau_3=ell/r, tau_4=3ell+(a ell-kappa/2)/r-ell/r^2 as the precise uniform target, and birational toric charts x=t^rho z^a, y=t^sigma z^b for every primitive direction with the exact pole-cleared weighted equation (10)
     boundary: no new excluded pair and no uniform theorem; polynomiality and descent of the H_k and the transfer of the residual contradiction to the weighted toric system are open; the B>20 quantifier adapter is separate
   - id: direct-bridge-lemma-b-greater-than-20
-    status: AUTHOR-PROOF-review-pending
-    review: independent audit pending (lane L-K, Sol one-shot, 232 exact assertions)
+    status: PROVED-HERE-scoped
+    review: independent Opus review CONDITIONAL PASS, three repairs applied (active-gcd sector with the Makar-Limanov exclusion, attribution to Corollary 5.21 with Theorem 7.11 and Corollary 7.13, no y-translation after the face); conditional on universal emptiness and relative to the quoted GGV and Makar-Limanov inputs and the audited Type I pole exclusion; recorded in chris-wave-independent-reviews-20260913.md
     files: [research/general-pq-carry-20260911/bridge-lemma-b-greater-than-20.md, research/general-pq-carry-20260911/check_bridge_lemma_b_gt_20.py]
     depends_on: [direct-ggv-literal-chart-corner-theorem, direct-chart-polygon-consequences, direct-type-one-pole-exclusion]
     result: degree-sum minimality is used in the front end only to choose the counterexample and in two degree-lowering reductions that the certificates never use; for B=16 a GGV gcd-minimal pair normalized by Propositions 4.7 and 5.20 satisfies every input of the corner theorem and of the finite chart system, with descent from the minimality-free integrality theorem (g=1) and the Type I pole exclusion (g=2); hence emptiness of the exact d=4 chart systems for all coprime (m,n) gives B!=16 and, by Corollary 7.12, B>20 directly

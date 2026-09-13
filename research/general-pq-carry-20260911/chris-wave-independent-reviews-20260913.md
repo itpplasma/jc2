@@ -426,3 +426,37 @@ numerators used for n=5,7 have only nonzero integer denominators. Scope:
 the fixed systems at (2,5) and (2,7) under the literal-chart hypotheses;
 nothing unrestricted.
 
+## bridge-lemma-b-greater-than-20.md and uniform-chart-reduction-and-n5-witness.md
+
+Opus review (controller-launched, 14 September), fresh oracle
+`controller-uniform/review_oracle_bridge_opus.py` (75 checks, 0 failures);
+full text in `controller-uniform/review-bridge-and-uniform-reduction-opus.md`.
+All GGV citations verified against the v3 TeX (numbering offset noted).
+
+**(A) bridge lemma: CONDITIONAL PASS.** Core sound: universal emptiness of
+the d=4 chart systems gives B!=16 hence B>20 through a GGV
+degree-gcd-minimal representative; the GGV B=16 polygon supplies every
+chart input (rectangle, monomial (1,1) top form, unique strip endpoint,
+[x^p]P=y^(3p), kappa_0=0 without the residue theorem, both faces,
+ord_x y_i>-1); both descent routes are free of degree-sum minimality (the
+integrality theorem forces P,Q in C[r,w] because C[r,w] is integrally
+closed and the chart is birational). Three defects, repaired on 14
+September: (A.10, material) the active-gcd sector g in {1,2} and the
+exclusion of Type II were assumed without statement; now stated with the
+Makar-Limanov exclusion as a quoted input; (A.3) the normalization is
+re-attributed to Corollary 5.21 with Theorem 7.11 and Corollary 7.13;
+(A.5) the y-translation clause is removed (it would destroy the (4,-1)
+face). Evidence class after repair: PROVED HERE (conditional) relative to
+GGV, Makar-Limanov, the audited g=1 integrality theorem and the
+audited-AUTHOR-PROOF Type I pole exclusion.
+
+**(B) uniform reduction: PASS.** The root-projection lemma is proved for
+arbitrary m (the exchange of expansions is settled by
+deg_t q_k<=3j-k/2); the high-row solution space is exactly
+P_n+sum lambda_j P_j, confirmed by brute-force rank modulo 2^31-1 on the
+full coefficient space for (2,3),(2,5),(2,7),(3,4),(3,5); the residual
+rows are exactly w^0..w^(3m-2) with the closed formula; resonances at
+3,6,..,3m-3, the index-6 kernel realized by a descended control; the n=5
+witness verifies in every detail including both GGV faces and
+J(F,G)=5r^2/8. Four presentational repairs recorded in the note header.
+

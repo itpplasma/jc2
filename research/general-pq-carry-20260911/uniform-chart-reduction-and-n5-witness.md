@@ -1,7 +1,18 @@
 # The uniform reduction of the d=4 chart system and the n=5 witness
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot, lane L-F; 545 exact
-SymPy checks); independent audit pending.** Outcome: the arbitrary-odd-n
+13 September 2026. **PROVED HERE at the stated scope for its four
+positive items (root projections polynomial and descending for arbitrary
+m, the high-row normal form G=P_n+sum lambda_j P_j, the residual rows
+exactly w^0..w^(3m-2) with the closed formula, the resonance indices
+3,6,..,3m-3) and for the n=5 falsifier: Astra one-shot, lane L-F, 545
+exact checks; independent Opus review PASS (fresh oracle, 75 checks,
+brute-force rank confirmation of the high-row solution space for five
+(m,n); recorded in `chris-wave-independent-reviews-20260913.md`). The
+review's presentational repairs: the sharper bound deg_t phi_h <=
+min(2m-ceil(h/2), 3m-h) makes f_0 the exact m-th power; the exchange of
+expansions is settled by deg_t q_k <= 3j-k/2, giving deg_r c_l <= 6j-2l;
+the witness also satisfies both GGV faces (review oracle B9); the
+multinomial tail formula is verified through n=7.** Outcome: the arbitrary-odd-n
 exclusion at m=2 is NOT proved; the naive repetition of the (2,3)
 elimination fails at n=5 for an exactly exhibited reason. Durable content:
 

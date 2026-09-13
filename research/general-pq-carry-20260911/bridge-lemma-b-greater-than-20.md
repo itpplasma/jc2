@@ -1,7 +1,14 @@
 # The bridge lemma: emptiness of the d=4 chart systems gives B>20 directly
 
-13 September 2026. **AUTHOR PROOF (Sol one-shot, lane L-K; 232 exact
-arithmetic assertions); independent audit pending.** Outcome: the
+13 September 2026 (repaired 14 September after review). **PROVED HERE
+(conditional) at the stated scope, relative to GGV Corollaries 7.12 and
+7.13 with Theorem 7.11 (QUOTED-CHECKED), the Makar-Limanov active-gcd
+exclusion as consumed in `universal-finite-contact-active-gcd.md` section
+6 (QUOTED-CHECKED through the polynomial-key bridge), the audited g=1
+integrality theorem and the g=2 Type I pole exclusion (audited AUTHOR
+PROOF): Sol one-shot, lane L-K, 232 exact arithmetic assertions;
+independent Opus review CONDITIONAL PASS with three repairs applied below
+(recorded in `chris-wave-independent-reviews-20260913.md`).** Outcome: the
 publishable statement needs no minimality adapter.
 
 **Theorem (conditional).** If for every coprime pair (m,n) with n>m>=2
@@ -19,13 +26,24 @@ automorphism lowering both degrees, and (iv) the strict-reduction summary
 of section 8. Sections 4 to 6 (primitive top factors, rectangle,
 arbitrary-gcd alignment, signed strip, depression, marked descent
 identities) do not use it once the monomial top form is supplied. For B=16
-take instead a GGV degree-gcd-minimal pair: GGV's polynomial normalization
-(Propositions 4.7 and 5.20) supplies coprime 1<m<n, ordinary degrees
-(16m,16n), the rectangle corner (4m,12m), monic top forms and the full
-polygon data; the unique signed-strip endpoint follows from that polygon;
-[x^p y^(3p-1)]P=0 is obtained by a constant y-translation and is automatic
-after the pure highest-x face; the literal corner theorem uses no
-degree-sum minimality. Descent is the only non-formal point: for g=1 the
+take instead a GGV degree-gcd-minimal pair: Corollary 5.21 (built from
+Propositions 3.7, 4.7 and 5.20) together with Theorem 7.11 and Corollary
+7.13 supplies coprime 1<m<n, ordinary degrees (16m,16n), the rectangle
+corner (4m,12m), monic top forms and the full polygon
+conv{(0,0),(m,0),(4m,12m),(0,4m)}; the unique signed-strip endpoint, the
+identity [x^p]P=lambda_P y^(3p) (hence [x^p y^(3p-1)]P=0) and even
+[y^(3p-1)]P=0 (so kappa_0=0 without the residue theorem) are all read off
+that polygon (review oracle A1); no y-translation is used after the
+(4,-1) face is read off, since it would destroy that face; the literal
+corner theorem uses no degree-sum minimality. Active-gcd sector: for the
+GGV pair d=gcd(4m,4n)=4; the actual active gcd satisfies g | p by
+definition and g | q because the leading Magnus mode r=q is active, so
+g | d, and g<d by `universal-finite-contact-active-gcd.md` section 6 (13),
+which invokes the QUOTED-CHECKED Makar-Limanov two-characteristic-pair
+theorem through the polynomial-key bridge; hence g in {1,2}. With
+Delta=2 this is g*Delta=2 (the cubic model) or g*Delta=4 with
+(alpha,beta)=(1,3), i.e. Type I; Type II is (3,5) and is excluded by
+ell_(1,1)(P)=(xy^3)^(4m). Descent is the only non-formal point: for g=1 the
 theorem that P,Q are integral over C[x,R] does not use minimality, and for
 g=2 the Type I pole exclusion gives the identical polynomial chart;
 minimality enters `immersed-source-cyclic-keller-reduction.md` only when a
