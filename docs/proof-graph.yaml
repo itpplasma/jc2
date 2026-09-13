@@ -550,7 +550,7 @@ nodes:
     files: [research/general-pq-carry-20260911/local-boundary-cusp-lemma.md, research/general-pq-carry-20260911/check_local_boundary_cusp_lemma.py]
     depends_on: [direct-immersed-source-cyclic-reduction, direct-cubic-actual-field-trace-polynomial]
     result: in the chart J_rw(F,G)=-kappa*w a common zero of f',g' of orders h1,h2 has |h1-h2|<=1, first-row Wronskian -kappa, image branch of multiplicity h+1 with Puiseux pair (h+1,h+2) and local degree h+2; globally F_1=L*U, G_1=L*V with d=gcd(f',g'), kappa+L^2*S=2d(F_2*V-U*G_2), gcd(d,LS)=1, deg L<=deg d-1, total cusp order at most min(p-1,q-1), no common polynomial right factor of degree above one
-    boundary: the exact chart family F=f+lambda*w, G=g+lambda*(q/p)*r*w with f'=p*d, g'=q*r*d has J=-kappa*w and attains total cusp order p-1 but has the pole lambda/y in original coordinates; the missing input is original polynomial descent of the multiplier L, which no chart row supplies
+    boundary: the exact chart family F=f+lambda*w, G=g+lambda*(q/p)*r*w with f'=p*d, g'=q*r*d has J=-kappa*w and attains total cusp order p-1 but has the pole lambda/y in original coordinates; an original-polynomial finite-row family retains L!=0 through any prescribed row depth and has an explicit later determinant defect, so the missing input is complete infinite-tail descent compatibility
   - id: direct-squarefree-leading-data-d4
     status: AUTHOR-PROOF-review-pending
     review: controller reconstruction PASS; independent audit in progress

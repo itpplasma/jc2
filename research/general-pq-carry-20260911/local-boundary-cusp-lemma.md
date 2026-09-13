@@ -226,10 +226,41 @@ to the one-cusp example. At r=0 its new second and third rows are G_2(0)=b lambd
 
 These chart examples are not original polynomial Keller counterexamples. For example, in the single-cusp family with r=xy^3-cy and w=1/y, F becomes (xy^3-cy)^(h+1)+lambda/y, which has a pole at y=0. Original polynomial descent fails explicitly. No conclusion about actual-source admissibility follows from satisfying chart rows and r-degree bounds.
 
+## Original-polynomial finite-row hostile control
+
+Original polynomiality by itself still does not kill the multiplier at any
+finite row depth. Put
+
+    z=r*w=x*y^2-c,       u=w*(c+r*w)=x*y,
+    S_N=(u/c)*sum_(j=0)^N (-z/c)^j
+        =w+a_N*r^(N+1)*w^(N+2),
+    a_N=(-1)^N/c^(N+1).
+
+For centered monic `d` of degree `D`, set `p=D+1`, `q=D+2`,
+`f'=p*d`, `g'=q*r*d`, and choose `alpha^2*q/p=kappa`. Then
+
+    F_N=f+alpha*S_N,
+    G_N=g+alpha*(q/p)*r*S_N
+
+are original polynomials and retain the chart degree bounds whenever
+`D>=N+2`. Their first-row multiplier is `L=alpha/p != 0`, while
+
+    J_(r,w)(F_N,G_N)=-kappa*S_N*S_(N,w)
+
+    =-kappa*(w+(N+3)*a_N*r^(N+1)*w^(N+2)
+                +(N+2)*a_N^2*r^(2*N+2)*w^(2*N+3)).
+
+Hence every row through `w^(N+1)` agrees with the target determinant,
+including rows 0--3 when `N>=2`; the first defect is exact and visible.
+This is a hostile control against any finite full-window argument. It is not
+a Keller pair because the displayed later defect remains. The missing step
+is compatibility of the complete infinite tail with both original descent and
+the exact constant Jacobian, not another finite row or local cusp jet.
+
 ## Verification prediction and scope
 
 Before running check.py, the predicted outcomes are: all four symbolic coefficient formulas agree with direct differentiation; (10) has exactly the stated full determinant for symbolic coefficients in d; the one-cusp examples have all three first-row zero strata after target changes, the predicted local degrees, and nonzero sheared higher rows. The script will print PASS or FAIL and return a failing exit status for any failed equality. The universal claims above rest on the algebraic and analytic proofs, not on the finite examples.
 
 OPEN: A condition from the original cubic source that excludes the retained L and d, or proves sufficient polynomial descent/regularity for a further reduction. Neither the local cusp lemma nor the chart degree bounds construct that condition. The finite-normalization assumption in the trace note is not among this task's hypotheses; its sharper conditional bound D0<=p-2 is therefore not available here.
 
-Verification completed: `python3 check_local_boundary_cusp_lemma.py` returned exit status 0, with **PASS: 43 checks; 0 failures**. The generic quartic divisor check is symbolic in all its lower coefficients; additional checks retain repeated roots, both vanishing first-row components, and arbitrary nonzero higher-row values. These checks do not assert original-source polynomial descent or replace the written proofs.
+Verification completed: `python3 check_local_boundary_cusp_lemma.py` returned exit status 0, with **PASS: 52 checks; 0 failures**. The generic quartic divisor check is symbolic in all its lower coefficients; additional checks retain repeated roots, both vanishing first-row components, arbitrary nonzero higher-row values, and the original-polynomial finite-row control. These checks do not assert original-source polynomial descent or replace the written proofs.

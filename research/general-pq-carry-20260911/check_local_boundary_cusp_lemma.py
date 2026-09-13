@@ -136,6 +136,45 @@ T3 = 3*prime(A)*H+2*prime(C)*D+prime(E)*B-A*prime(H)-2*C*prime(D)-3*E*prime(B)
 equal('evaluated second-row constraint', T2.subs(r, 0), 0)
 equal('evaluated third-row constraint', T3.subs(r, 0), 0)
 
+# Original-polynomial finite-row hostile control: all rows through N+1 pass,
+# but the exact determinant has a later defect and L remains nonzero.
+N = 2
+D0 = 4
+p0, q0 = D0 + 1, D0 + 2
+alpha = sp.symbols('alpha', nonzero=True)
+d0 = r**D0 + 1
+f0 = sp.expand(p0 * (r**(D0 + 1) / (D0 + 1) + r))
+g0 = sp.expand(q0 * (r**(D0 + 2) / (D0 + 2) + r**2 / 2))
+z0 = r*w
+u0 = w*(1 + z0)
+a0 = 1
+SN = sp.expand(u0 * sum((-z0)**j for j in range(N + 1)))
+FN = sp.expand(f0 + alpha*SN)
+GN = sp.expand(g0 + alpha*sp.Rational(q0, p0)*r*SN)
+kappa0 = alpha**2*sp.Rational(q0, p0)
+equal('finite-row S_N identity', SN,
+      w + a0*r**(N + 1)*w**(N + 2))
+equal('finite-row F derivative', sp.diff(f0, r), p0*d0)
+equal('finite-row G derivative', sp.diff(g0, r), q0*r*d0)
+J_N = sp.expand(sp.diff(FN, r)*sp.diff(GN, w)
+                 - sp.diff(FN, w)*sp.diff(GN, r))
+equal('finite-row determinant factorization', J_N,
+      -kappa0*SN*sp.diff(SN, w))
+equal('finite-row multiplier', FN.coeff(w, 1), alpha)
+equal('finite-row first G coefficient', GN.coeff(w, 1),
+      alpha*sp.Rational(q0, p0)*r)
+x0, y0 = sp.symbols('x0 y0')
+rxy0 = x0*y0**3 - y0
+Fxy0 = sp.cancel(FN.subs({r: rxy0, w: 1/y0}, simultaneous=True))
+Gxy0 = sp.cancel(GN.subs({r: rxy0, w: 1/y0}, simultaneous=True))
+check('finite-row F_N original polynomial', sp.denom(Fxy0) == 1)
+check('finite-row G_N original polynomial', sp.denom(Gxy0) == 1)
+for k in range(N + 2):
+    assert sp.expand(J_N + kappa0*w).coeff(w, k) == 0
+equal('finite-row first later defect',
+      sp.expand(J_N + kappa0*w).coeff(w, N + 2),
+      -kappa0*(N + 3)*a0*r**(N + 1))
+
 print(('FAIL' if failed else 'PASS') + ': ' + str(count) + ' checks; '
       + str(len(failed)) + ' failures. Algebra replay only; see candidate.md for proofs.')
 sys.exit(1 if failed else 0)

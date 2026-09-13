@@ -481,6 +481,11 @@ with f'=p*d, g'=q*r*d has J=-kappa*w and attains total cusp order p-1; in
 original coordinates it carries the pole lambda/y. Hence the missing input
 for every cusp stratum is original polynomial descent of the multiplier L,
 not another chart row or another local jet.
+An original-polynomial finite-row family now retains `L!=0` while agreeing
+with the target determinant through any prescribed row depth `N+1`; its first
+later defect is explicit. Finite retained rows plus source descent therefore
+do not kill the multiplier. The remaining bridge is complete infinite-tail
+compatibility, or a genuine degree reduction.
 
 At d=4, GGV's B=16 corner, the squarefree leading data admit exactly
 thirteen strata: with Kummer degree two, 4*(lambda_0,lambda_+,lambda_-) in
