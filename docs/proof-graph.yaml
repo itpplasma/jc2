@@ -660,3 +660,10 @@ nodes:
     depends_on: [direct-effective-root-characters-forcing-multiplier, direct-finite-source-initial-fibre-reconstruction]
     result: explicit polynomial generators of the complete marked, degree, endpoint and canonical-window ideals with nonzero flux encoded by kappa*nu-1; the identity T=n(N sigma-rem_(A_t)(A B_t)) bounds the marked coefficients of T without forcing partial_t T=0; the opposite end kills only the leading homogeneous part of the hatted numerator; a uniform zero-flux family with rational descent, both marked ideals, active gcd one and a cusp has deg_t T=n-beta-1>0
     boundary: the containment with kappa invertible is neither proved nor refuted by an all-hypothesis finite state; with zero flux allowed it is refuted; equivalent (by the boundary lemma) to emptiness of the actual finite source ideal
+  - id: direct-chart-system-two-three-certificate
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane R-E); exact reproducer solve_chart_system_two_three.py --all (18.7 s) with an explicit Nullstellensatz identity
+    files: [research/general-pq-carry-20260911/chart-system-two-three-certificate.md, research/general-pq-carry-20260911/solve_chart_system_two_three.py]
+    depends_on: [direct-chart-polygon-consequences, direct-ggv-literal-chart-corner-theorem, direct-descent-versus-boundary-cusp]
+    result: the finite d=4 chart system at (m,n)=(2,3) has no solution with kappa nonzero; F=A^2+B with the w-adic square root A (7 parameters) and remainder B forced by descent (19 parameters), rows w^5..w^14 force G=A^3+(3/2)AB+(3/8)[B^2/A]_+ up to F, A, 1, and J(F,G)=(3/8)(J(B,C)-2J(A,Sigma)); rows 4,3 kill R2,R1, rows 2,1 force W=z constant and reduce row 2 to 3TT'=z, impossible; row 0 and the cusp factorization are unused; the (2,5) and (2,7) top-down subsystems are parametrized (A^31, A^33) with explicit residual rows of w-degree at most four
+    boundary: a fixed-system certificate (also covered by Moh's bound); the mechanism, not the case, is the content; consistency of the (2,5) and (2,7) residual systems is open

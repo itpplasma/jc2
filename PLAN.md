@@ -573,6 +573,17 @@ exactly the w-rows, that the rows above w^p consist of tails, and that an
 (8,12) control with full descent, literal depression and a cusp with L=1
 satisfies rows 0, 1 and the extreme row while failing row 2, so the proof
 must use the complete finite system with all mixed terms.
+The complete finite system CAN be solved: `chart-system-two-three-certificate.md`
+(AUTHOR PROOF with an exact reproducer, audit pending) proves that at
+(m,n)=(2,3) it has no solution at all. The mechanism is the one to
+generalize: F=A^2+B with A the w-adic square root and B the descent-forced
+remainder, the top-down rows force G=[F^(3/2)]_+ up to F, A, 1, the
+residual rows 4..1 kill the remainder coefficients through Euler operators
+without polynomial kernel, the nonzero scalar forces W constant, and the
+last row becomes 3TT'=z for a polynomial T. Row 0 and the cusp are not
+used, so if the mechanism extends to all (2,n) (lane running) and to all
+(m,n), the d=4 chart is empty outright and gcd(deg P,deg Q)=16 is excluded
+for the degree-sum-minimal counterexample.
 
 Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
 triple-root chart scope; independent Sol audit PASS after a scope repair.** The
