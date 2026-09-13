@@ -423,6 +423,12 @@ double-plus-simple cubic; squarefree and triple-root cases still need a
 contradiction. Only the exceptional proper-factor case already gives a
 Keller degree decrease. The separate general families g*Delta>2 remain
 unexcluded; finishing the cubic case alone would not finish JC2.
+In the cubic model `R=x*(y^3+A*y+B)-c*y+C`, every simple root `a` of
+`y^3+A*y+B` gives an actual critical point of `R`:
+`R_x(a)=0` and `R_y(c/C'(a),a)=0`. Thus squarefree and double-plus-simple
+strata cannot supply a polynomial Keller mate for `R`; only the triple-root
+stratum remains for this slice alternative. This is a reduction, not a
+closure, and does not put `R` in `C[P,Q]`.
 
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
@@ -451,6 +457,14 @@ primitive-root polynomiality for Delta=2 and the actual cubic source model
 where g*Delta=2, now with only squarefree or triple-root C. The proved
 maximal-face power must not be extended to later faces or the complete P
 without a new argument using their actual alignment and lower coefficients.
+In the surviving cubic chart `x=z^3, y=z^(-1)t`, the exact source equations
+retain `b_(1-n)=-kappa*z^2/(2*p)` and
+`R_p=kappa*z^2*t/(2*p)+rho=kappa*x*y/(2*p)+rho`. Hence the scalar carrier
+has nonzero flux `z^(-1)J_(z,t)(A,B)=3*kappa` on all zero, repeated-root and
+discriminant strata, including the x=infinity pole. This refutes endpoint
+flux annihilation from the current equations, not the full source ideal;
+the missing producer must tie the retained multimode coefficients to the
+special cubic `R`.
 
 ### Full coefficient inverse, source-Euler exclusion and finite reconstruction
 

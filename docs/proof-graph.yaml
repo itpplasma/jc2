@@ -248,6 +248,7 @@ nodes:
     missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, actual contact and full-window face power; for g*Delta=2 use the squarefree or triple-root cubic with C(R,P,Q)=C(x,y), which does not put R in the target field
     minimal_missing_lemma: use further original polynomial coefficients and descent to exclude the surviving squarefree and triple-root cubic models or construct a different actual Keller reduction; the first-scalar equation alone has controls in both strata, and the polynomial-slice alternative is impossible
     boundary: boundary-valuation existence, same-field projection drop, relative-different/conductor data and the auxiliary Kummer divisor are not a contradiction; the cubic model addresses only g*Delta=2 and does not replace the arbitrary-parameter producer
+    cubic_boundary: in R=x*(y^3+A*y+B)-c*y+C, every simple root a of the cubic gives R_x(a)=0 and R_y(c/C'(a),a)=0; squarefree and double-plus-simple strata therefore have critical points, leaving only the triple-root slice alternative
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
     execution: primary-global-proof-task
   - id: direct-coupled-source-digit-producer
@@ -259,6 +260,8 @@ nodes:
     execution: independent-producer-route
     primitive_closure: direct-primitive-full-system-exclusion closes the complete stated primitive saturated system
     source_family_closure: the active-gcd consumer excludes all d=1 and the universal left-face theorem excludes every Delta=1, with no component-degree gcd restriction
+    produced_source_input: kappa0=0, monomial endpoints, 1<=g<d, Delta>=2 and F=P_w=H_w^(p/g) for the actual source-corner face with 1<=beta*h-alpha*e<=Delta-1; every Delta=2 has a polynomial primitive root and the two classified face types, while active gap two has only squarefree or triple-root cubic models with C(R,P,Q)=C(x,y)
+    cubic_flux_control: in the surviving cubic chart the actual source equations retain b_(1-n)=-kappa*z^2/(2*p), R_p=kappa*z^2*t/(2*p)+rho, and nonzero flux z^(-1)J_(z,t)(A,B)=3*kappa on all zero/repeated/discriminant strata; endpoint valuation does not annihilate it
     produced_source_input: kappa0=0, monomial endpoints, 1<=g<d, Delta>=2 and F=P_w=H_w^(p/g) for the actual source-corner face with 1<=beta*h-alpha*e<=Delta-1; every Delta=2 has a polynomial primitive root and the two classified face types, while active gap two has only squarefree or triple-root cubic models with C(R,P,Q)=C(x,y)
   - id: direct-g1-one-generator-transverse-discriminant
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
