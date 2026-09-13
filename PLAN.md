@@ -560,6 +560,13 @@ opposite boundary divisor maps onto Gamma, and shows on the boundary of
 the (32,48) control (one cusp, 24 nodes, infinity pair (4,21)) that the
 missing step is a strict inequality on the infinity separations that must
 come from the complete descent ideal and the full Keller identity.
+The fold-correspondence route (`fold-correspondence-block-structure.md`,
+AUTHOR PROOF, audit pending) is pinned as well: the Gamma meridian is a
+pure transposition, its conjugates generate symmetric groups on blocks of
+size b with b-1 fold partners, a cusp forces b>=h+2 but no proper block,
+and the fold transposition does not act on C(x,y) at a cusp; the exact
+gate is that no fold block mixes retained sheets with sheets escaping to
+an opposite divisor.
 
 Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
 triple-root chart scope; independent Sol audit PASS after a scope repair.** The

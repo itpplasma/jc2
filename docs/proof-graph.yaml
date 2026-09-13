@@ -639,3 +639,10 @@ nodes:
     depends_on: [direct-escaping-divisor-kummer-specialization-obstruction, direct-finite-transverse-pole-detector]
     result: Tr(D_P^K V)=0 and Norm=(-1)^((p-1)l) P^(l-Kp) B(P) with B(0)!=0, order zero along E; the whole-line residue pairing with a full-moment coefficient retains moving poles at the zeros of the boundary-value polynomial (residues 63/64 and -63/64 on the rational control); regular character weights cannot detect the highest detector mode; the exact relation [V]_+=PQ+kappa xy/(p Delta)+rho shows positive-part projection is not C[P]-linear
     boundary: no global comparison closes (GAP); the first unresolved implication is a bound or vanishing for the moving residues, extra boundary contributions and meromorphic-weight poles derived from the complete polynomial Q
+  - id: direct-fold-correspondence-block-structure
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-B, Astra one-shot, 292 exact checks)
+    files: [research/general-pq-carry-20260911/fold-correspondence-block-structure.md, research/general-pq-carry-20260911/check_fold_correspondence_block_structure.py]
+    depends_on: [direct-local-boundary-cusp-lemma, direct-two-ended-dictionary-global-budget]
+    result: no opposite boundary divisor maps onto Gamma, so the Gamma meridian is a pure transposition tau; its conjugates generate a product of symmetric groups on blocks of size b with mu=ab; the fold correspondence has b-1 partners over the source and is a rational involution only for b=2; a cusp of order h forces b>=h+2 but no proper block; the block field M^(HT) may equal K; at a cusp tau does not normalize H, so the fold transposition does not act on L; the S_5 control (U,V) with J=w, three cusps and polynomial partner sums recovering the whole field shows regular partner functions need not give a smaller field
+    boundary: no immersion theorem and no smaller Keller pair; the exact remaining gate is that no fold block mixes retained source sheets with sheets escaping to an opposite divisor, to be proved from the complete Keller equations and the full descent ideal
