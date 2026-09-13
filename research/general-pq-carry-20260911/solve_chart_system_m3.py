@@ -9,7 +9,7 @@ import argparse, json, time
 from pathlib import Path
 import sympy as S
 from sympy.polys.rings import ring
-OUT=Path(__file__).resolve().parent
+OUT=Path(__file__).resolve().parent/'formal'/'m3'  # committed systems of chart-system-m3-reduction.md
 r,w,t=S.symbols('r w t')
 a0,a1,a2,W,K,U,Z,L,V=S.symbols('A0 A1 A2 W K U Z L V')
 lam,mu,kap,nu1,nu2=S.symbols('lambda2 lambda1 kappa nu1 nu2')
