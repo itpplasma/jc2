@@ -164,6 +164,32 @@ components whose classes balance it. This closes the affine-modification
 class-group shortcut at the stated reviewed scope; it does not exclude the
 surviving squarefree/triple cubic or prove JC2.
 
+## Higher marked support: an exact survivor
+
+In the cubic hatted chart, with `m=(X,W)`,
+
+```text
+Rhat = W^3+A*X^2*W+B*X^3-c*X*W+C*X^2,
+in_m(Rhat)=X*(C*X-c*W),
+Rhat^p in m^(2p),       Rhat^q in m^(2q).
+```
+
+Hence the two required marked ideals do not remove the cubic defect. The
+`r=-p` Magnus mode starts at `w^(-n)` with `n=3p`; it contributes to none of
+the source rows `F_1,...,F_(n-1)` or to the polynomial part. Varying its free
+coefficient `a_(-p)` therefore leaves the higher marked tests unchanged,
+although it changes `rho=a_(-p)` in `R_p`.
+
+The exact missing containment remains
+
+```text
+I_canonical + I_degree + I_mark^P + I_mark^Q
+    => S_force=0 or genuine plane degree loss.
+```
+
+No such universal containment is proved. This is a retained-mode control,
+not a tuple-level proof of emptiness and not a JC2 counterexample.
+
 ## First unsupported implication
 
 Let `Mtilde` be the normalization of `M` in `L`, with conductor
