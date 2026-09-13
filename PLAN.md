@@ -5,9 +5,11 @@
 The target is original unrestricted plane JC2 over C: for every polynomial
 Keller pair, prove all four polynomial inverse identities in `docs/target.md`,
 or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
-New mathematical results are **AUTHOR PROOF, independent review pending**.
-Symbolic replay is not independent review, Lean certification, or a proof of
-unrestricted JC2.
+Evidence classes remain scoped to each claim. The new root-trace and
+source-residue, full-coefficient, finite-source and characteristic theorems below have
+independent correctness audits; earlier
+AUTHOR PROOF entries retain their pending-review status. Symbolic replay is
+not independent review, Lean certification, or a proof of unrestricted JC2.
 
 The pre-finite-Magnus dashboard and graph remain preserved byte-for-byte in
 `docs/history/PLAN-before-finite-magnus-20260912.md` and
@@ -17,54 +19,102 @@ retractions remain unchanged. The execution audits required by `AGENTS.md`
 remain applicable; this dashboard and `docs/proof-graph.yaml` select the live
 frontier rather than creating another status system.
 
-## New producer: no-gap primitive residue timing exclusion
+## Primitive system excluded; actual source center fixed
 
-Read `research/general-pq-carry-20260911/primitive-residue-timing-cut.md`
-(13 September), together with its upstream
-`balanced-scalar-invariant-factor-cut.md`. Under the full primitive saturated
-2:3 square/bracket equations and the recorded polynomial coefficient bounds,
-every solution must satisfy
+Read `research/general-pq-carry-20260911/logarithmic-root-trace-primitive-elimination.md`
+(13 September). **PROVED HERE at its stated scopes; independently audited.**
 
-    4*rho < 5*delta,
-    T^2 | D,
-    5*deg(r)>2*g,  5*deg(n)>4*g,  5*deg(q)>3*g.
+The entire primitive saturated 2:3 system (S),(J),(L),(D) is impossible.
+This includes every scalar timing, repeated factor and earlier moving
+H,N,Q,R coefficient. The proof reconstructs the complete Laurent polynomial
+pair
 
-There is **no jet-gap assumption on H,N,Q,R**. The argument retains moving
-and repeated roots and all zero corrections. It uses the exact identity
+    A=x^(-2delta)*(H^2+x^rho N),
+    B=x^(-3delta)*(H^3+(3/2)x^rho HN+(3/8)x^(2rho)Q),
+    J_xw(A,B)=3*kappa/(8x).
 
-    F*H_w/H - (N*C_w-2*C*N_w)/(3H)
-      = 2R*H_w + (N*Q_w-2Q*N_w)/3,
-    C=N^2-HQ,  F=2HR-NQ/3,
+For any polynomial pair over C((x)) with Jacobian c/x, a monic integral
+normalization of A has only one specialization root. Polynomial
+antiderivation and Hensel-cluster traces give
 
-whose right side has polynomial w-coefficients. At scalar-before-square
-order, residues force the affine scalar invariant to vanish at every root of
-G. At coincidence the same restriction applies to
-`Phi=F_rho+(5/72)*n^4/G^3`. Primitivity supplies at least two distinct roots,
-so both timings are impossible. In the strict surviving region, the retained
-minor `W=Q^2-6NR` and `H*W+3NF+CQ=0` force `T^2|D`.
+    (U_i-U_j)'=-(c/x)*(M_i-M_j).
 
-**Removed primitive queues:** all scalar-before-square and scalar-coincidence
-balances, all squarefree-D balances, and every normal-degree bound
-`deg N_i<=s<=4*g/5`. This replaces the former early-only `3*g/4` cut by a
-stronger all-timing exclusion. The theorem is not a claim of unrestricted
-p:q coverage or automatic regularity of the finite Magnus packet.
+A Laurent derivative has zero residue, forcing the cluster centers to
+coincide. Here the reduction is G^2, whereas primitive saturated G has
+degree at least three and cannot have a single root. The former timing,
+factor, squarefree-D, high-normal-degree and half-step queues are all closed
+for this full primitive system. Their proofs remain valid but are unused.
 
-The old half-step-gap theorem remains valid: for `rho=2h`, a primitive tuple
-with no positive H,N,Q corrections below h is impossible even with arbitrary
-moving R and arbitrary first/second corrections. Do not reopen that class.
+A separate theorem uses the literal polynomial Keller pair. There is a
+polynomial Psi satisfying
 
-**Next primitive target:** only strict-early, high-normal-degree,
-repeated-factor states remain: `4rho<5delta`, `T^2|D`, `deg(n)>4g/5`, with
-genuinely earlier moving H,N,Q jets. Extend the residue identity to the first
-later scalar coefficient with every lower C/F convolution retained, or prove
-an actual saturated-factor absorption theorem for this surviving class.
-Do not reuse a first-coefficient residue formula after lower coefficients
-have become nonzero.
+    d(Psi-sQ)=kappa*y dx on P=s.
 
-Replay: `check_primitive_residue_timing_cut.py` passes 17 symbolic/control
-checks, 1,376 primitive-exponent cases, and 360 degree cases, including an
-independent replay of the upstream full moving-jet transport identity. The
-written argument, not these finite counts, proves the stated theorem.
+It forces the leading coefficient ratio [y^(n-1)]P/[y^n]P to have zero
+finite residues. Thus the actual signed-strip centering constant kappa0
+vanishes. The same source identity forces, uniformly in p:q and their gcd,
+
+    Ahat(0,w)=w^(beta*p),  Bhat(0,w)=w^(beta*q).
+
+These are produced source restrictions. They do not imply that the complete
+P,Q are powers or that the finite packet is in the plane field.
+
+**Next producer work:** use the actual characteristic/contact and finite
+source reconstruction below to constrain multimode source deformations,
+or prove residual-specific transverse regularity. Do not reopen the
+excluded full primitive system.
+Its uniform w-degree bounds and full square/bracket equations are essential;
+an arbitrary rational companion or truncated jet system is outside its scope.
+
+Replay: `check_logarithmic_root_trace.py` verifies the full weighted identity,
+moving-root periods, exact source primitives and polynomial/rational,
+simple/higher-pole controls. The written proofs and independent audits carry
+the universal statements.
+
+## Source-family exclusion and actual characteristic polynomial
+
+Read `research/general-pq-carry-20260911/zero-endpoint-source-consequences.md`
+and `integral-characteristic-magnus-contact.md` in the same directory.
+**PROVED HERE at their stated scopes; independently audited.**
+
+For every beta>=2 and coprime q>p>=1, the literal monic depressed chart with
+Delta=1 and integral hatted first coordinate admits no polynomial Keller
+pair. The zero endpoint makes every free approximate-root coefficient
+regular; a maximal-pole initial form and the full Magnus window propagate
+regularity to all coefficients. Then both original coordinates are constant
+on x=0, contradicting the Jacobian. This excludes a family without any
+degree cutoff, moving-digit restriction or deletion of zero strata.
+
+For general Delta, every generic P=s branch at x=0 satisfies
+
+    ord_x y>-1,       d_x Q=-kappa*partial_s y,
+    ord_x Q>=0.
+
+Escaping branches exist and attach to prime divisors in the actual finite
+normalization of C[P,Q] in C(x,y), with finite nonconstant target images.
+Taking all conjugates proves the monic characteristic polynomial
+
+    C(x,s,T)=product_(P(x,y_i)=s)(T-Q(x,y_i)) in C[x,s,T].
+
+Thus the actual Q is integral over C[x,P], uniformly in p:q, and P(0,y)
+is nonconstant. This statement is about the original source, not its
+auxiliary packet cover.
+
+For coprime p,q, monic Hensel factors over C[x][[s^(-1/p)]] transfer the
+finite Magnus window to the actual x=0 target branches. With the canonical
+choice a_(-p)=0, every q0(s) differs from its finite packet only at exponents
+strictly below -1. The actual root coefficient b_(-n) is proved zero by
+exact antiderivation; the optional representative a_(-p) stays free.
+
+With 0<alpha<beta and the stated source rectangles, the exact degree budget is
+
+    Delta-ell0=sum_E (e_E-h_E)*ell_E >= 1,
+    deg P(0,y)=p*ell0,  [F_E:C(s)]=p*ell_E,  0<h_E<e_E.
+
+This gives additional uniform constraints on actual branches. Contact alone
+does not identify q0 with the finite packet: an explicit nodal polynomial
+curve satisfies the proved contact with a nonzero later remainder. Work
+must use the complete Keller deformation to obtain a stricter consequence.
 
 ## Finite Magnus packet: banked universal construction at chart hypotheses
 
@@ -77,6 +127,8 @@ The starting hypotheses are an actual signed-strip chart
 
 with A monic/depressed, actual source invariance and the full Keller equation.
 A is the literal pulled-back original P, not a source-dependent multiple.
+The source theorem above now forces kappa0=0. Monomial zero endpoints
+additionally require the integral monic hatted charts stated in that theorem.
 The unrestricted front-end coverage of these hypotheses remains to be audited.
 
 Root-coordinate differentiation and source covariance construct constants
@@ -122,7 +174,8 @@ producer is OPEN**:
       => v_E(D_P^K(V))>=0,
 
 or an independent contradiction/strict degree drop before that conclusion.
-The primitive residue theorem above does not automatically prove this bound.
+The primitive and consecutive-slope exclusions, actual Q integrality and
+finite target contact do not automatically prove this bound.
 
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
@@ -139,31 +192,57 @@ admit universal division by P.
 
 Uniform scalar-flux annihilation or degree loss for tied, t-dependent,
 moving-D digits remains OPEN outside the stated closures. The faithful
-linearization is `delta R_pre=projection_pre(M_A*delta A)` with all root and
-digit motion and common Magnus origin. Isolated-face, fixed-D and
-pre-scalar-only rank arguments remain refuted. New work needs a monotone
-invariant or a faithful full source/endpoint ideal, not another finite sample.
-The primitive residue theorem closes genuine subfamilies of this route;
-nonprimitive and arbitrary-p:q production remain separate obligations.
+full-window linearization and its source-line kernel are now explicit;
+the source-support ideal is supplied by the finite reconstruction below.
+Isolated-face, fixed-D and pre-scalar-only rank arguments remain refuted.
+New work must exploit the retained multimode forcing and full source ideal,
+not another finite sample or another local-rank calculation.
+The full primitive saturated 2:3 system and the stated coprime Delta=1
+source family are excluded. General production must now use kappa0=0,
+the monomial zero endpoint and actual characteristic/contact constraints;
+later moving coefficients and their stronger divisibilities remain unproved.
 
-## Primitive order-one scalar-before-square obstruction
+### Full coefficient inverse, source-Euler exclusion and finite reconstruction
 
-Read `research/general-pq-carry-20260911/scalar-before-square-repeated-D-control.md`.
-For the primitive degree-bounded 2:3 square core at
-`(delta,rho,N0)=(2,3,1)`, the exact order-one square syzygy gives
-`F1=DT*Xi`, with arbitrary earlier moving `H/N/Q` jets and arbitrary `R1`.
-The actual series-order bracket coefficient is `J1=2*F1'`. Since primitive
-leading data and `deg(r)<deg(G)` force `deg(DT)>=2`, the scalar row
-`J1=kappa`, `kappa!=0`, is impossible. The UFD/degree argument retains
-repeated `D` factors, common roots and zero corrections. The same calculation
-extends to integer pairs `5*delta-3*rho=1`, namely
-`(delta,rho)=(3m+2,5m+3)`, with `J1=delta*F1'`.
+Read `research/general-pq-carry-20260911/source-euler-finite-reconstruction-20260913.md`
+and its three proof notes. **PROVED HERE at their stated scopes;
+independently audited.** The complete moving-root coefficient Jacobian is
 
-This closes only the scoped order-one timing. It does not remove earlier jets
-in other timings, prove higher-row compatibility, establish unrestricted
-front-end coverage, descend to a plane map, or refute JC2.
+    H_jk=[t^(-j-k)] B_t/A_t,
+    det H=(-1)^((n-1)*(n-2)/2) Res(A_t,B_t)/n^(n+m_actual-2).
 
-Replay: `check_balanced_scalar_invariant_factor_cut.py`.
+The actual Keller Bezout identity constructs its inverse, including repeated
+roots and digit-zero strata. The pre-scalar/scalar-shape kernel is precisely
+the source line, with nonzero scalar flux; it is not zero.
+
+For p>=2, q>p, p not dividing q, an actual residual packet cannot have only
+its top q noncomposition Magnus mode. After removing polynomial composition
+terms, weighted Euler rigidity and 0<Delta<beta force A and B to share t=0,
+contradicting the nonzero Jacobian there. Arbitrary moving D and t-dependent
+digits are included. Multiple noncomposition modes remain in the exact
+forcing term; this is not a one-active-digit theorem.
+
+At x=1, the n-1 first-coordinate coefficients and all packet constants
+determine a unique formal source branch on the justified Keller regular
+locus. Reconstruct through L=n+m-1 with n=beta*p and the declared cap
+m=beta*q, including degree-drop strata. The forbidden coefficients
+u_(k,ell)=0 for n-k<ell<=L are equivalent to all required polynomial degree
+bounds: each finite canonical residual has degree at most L. The two full
+marked ideals (x,w-kappa0)^(p*Delta) and (x,w-kappa0)^(q*Delta) then test
+actual original-plane polynomiality. Passing reconstructs a polynomial
+Keller pair, not merely a regular auxiliary cover. The source theorem
+already forces kappa0=0 on any accepted depressed branch. L is source Taylor
+order, not endpoint bracket depth.
+
+The producer is now uniform emptiness or degree loss for this explicit
+multimode source ideal. All packet parameters and zero strata remain.
+The primitive exclusion and transverse-detector scopes are unchanged.
+
+Both new checkers pass: 232 pairing assertions, 3,420 source arithmetic
+cases, four genuine polynomial Keller reconstructions, and one all-active
+p=3,q=5,beta=2 initial packet rejected at forbidden Taylor order three.
+This last discriminator is not a tuple exclusion. Canonical invertibility
+and homogeneous rigidity have acknowledged GGV prior art.
 
 ## Retained controls and allocation
 
@@ -180,9 +259,9 @@ unreviewed extra max claims are not promoted by this update.
 | M1: root extraction | Formalize the coefficient window and source projection; audit literal A=P | No arbitrary-completion algebraicity claim |
 | M2: finite projection | Preserve the scalar window/G_low and integral cover | No inherited pole budget or plane membership |
 | M3: local detector | Formalize the product identity and one-divisor test, including K=3 | No automatic regularity producer |
-| P1: global producer | Residual-specific affine/infinity comparison or actual degree loss | Must distinguish the automorphism control |
-| P0: primitive producer | Later-scalar residue transport or factor absorption in the surviving strict-early T^2|D range | Keep all lower moving convolutions |
-| P0: general producer | Uniform tied-kernel theorem with nonprimitive/arbitrary-p:q scope | Preserve source, endpoints and singular/zero strata |
+| P1: global producer | Use actual Q integrality and target contact in an affine/infinity comparison or actual degree loss | Must distinguish the automorphism and nodal-contact controls |
+| P0: primitive system | Closed by the full logarithmic root-trace theorem | Exact (S),(J),(L),(D) scope; no arbitrary-p:q claim |
+| P0: general producer | Apply the multimode Euler forcing and zero endpoint to the exact finite source-support ideal | Preserve all parameters, later motion, both endpoints and singular/zero strata |
 
 `check_finite_magnus_transverse_packet.py` supplies reusable
 `extract_root_coefficients`; its output is initially rational-function data.
@@ -203,9 +282,10 @@ The boundary-normalization route remains an independent OPEN fallback needing
 a new invariant on the fixed original map. The inversion suffix and
 one-generator discriminant theorem remain consumers, not supplied producers.
 
-Run the directly relevant checkers, including the new residue checker and
-`check_balanced_scalar_invariant_factor_cut.py` when changing their shared
-transport. The finite-packet self-audit has its recorded 8 canonical-window,
+Run the directly relevant checkers. The new root-trace checker is independent
+of the older timing/factor calculations; run their checkers when changing
+those historical claims or their shared transport. The finite-packet
+self-audit has its recorded 8 canonical-window,
 162 source/chart and 13,158 derivative checks; none is independent review.
 
 Follow the low-churn gate in AGENTS.md: reconcile current main, inspect the
