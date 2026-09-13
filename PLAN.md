@@ -587,6 +587,14 @@ for the degree-sum-minimal counterexample. The g=2 Type I chart with a=0
 is literally the same chart (r=xy^3-cy, w=1/y, c!=0, polynomial
 transforms, J=-kappa*w), so the same system and the same certificate cover
 both surviving d=4 strata (`chart-polygon-consequences.md` section 7).
+The uniform (2,n) proof is not yet there: `uniform-chart-reduction-and-n5-witness.md`
+(AUTHOR PROOF, audit pending) proves the uniform reduction for arbitrary m
+(root projections polynomial and descending, G=P_n+sum lambda_j P_j, residual
+rows exactly w^0..w^(3m-2), closed tail formulas, resonances at 3,6,..,3m-3)
+and exhibits an exact n=5 witness with all positive rows zero and R2!=0,
+so the (2,3) chain does not copy verbatim; the remaining task is to exclude
+the complete mixed-tail equations with kappa nonzero for every odd n and
+then for every m.
 
 Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
 triple-root chart scope; independent Sol audit PASS after a scope repair.** The
