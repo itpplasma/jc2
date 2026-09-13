@@ -552,3 +552,10 @@ nodes:
     depends_on: [direct-low-leading-root-budget, direct-horizontal-cubic-double-root-exclusion]
     result: at d=4 the squarefree cubic leading data admit exactly thirteen multiplicity strata, three with Kummer degree two (4*lambda in (0,2,10),(2,2,8),(0,6,6)) and ten with Kummer degree four, each with an explicit (tau,H,C,A_p,B_q) normal form and nonzero cubic discriminant; the five triples containing lambda=1 and the integral cube are excluded
     boundary: the d=2 half-integer exclusion does not apply at d=4 and no other reviewed condition removes a stratum; cusp compatibility of every stratum remains OPEN; immersed strata are already reduced
+  - id: direct-descent-versus-boundary-cusp
+    status: AUTHOR-PROOF-review-pending
+    review: controller review PASS on the descent equations, the W_N control and the local ring equality; independent Sol audit in progress
+    files: [research/general-pq-carry-20260911/descent-versus-boundary-cusp.md, research/general-pq-carry-20260911/check_descent_versus_boundary_cusp.py]
+    depends_on: [direct-local-boundary-cusp-lemma, direct-cubic-right-factor-degree-reduction]
+    result: exact diagonal descent equations for weights -1,-2,-3 in the descent ring A=C[r,rw,w(c+rw),w^2(c+rw)]; A[(c+rw)^-1]=C[r,w][(c+rw)^-1], so descent imposes no local condition at the boundary cusp; W_N=w(1-(-rw/c)^N) lies in A and agrees with w to order N, so descended cusp pairs satisfy any finite number of Jacobian rows with a nonzero full remainder; every P=f(xy^3-cy)+x*B(y) with c!=0, deg f>=2, deg B<=2 has a critical point; the displayed (4,6) boundary family is excluded
+    boundary: descent has NOT been shown to force L=0 in the residual or squarefree sector; the unsupported step is full diagonal descent plus all Jacobian rows plus the degree budget implies no nonconstant d with d | kappa+L^2 S; any proof must be global, not finite-row or local
