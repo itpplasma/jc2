@@ -6,8 +6,8 @@ The target is original unrestricted plane JC2 over C: for every polynomial
 Keller pair, prove all four polynomial inverse identities in `docs/target.md`,
 or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
 Evidence classes remain scoped to each claim. The new root-trace and
-source-residue, full-coefficient, finite-source, characteristic and unrestricted
-front-end theorems below have
+source-residue, full-coefficient, finite-source, universal contact, active-gcd,
+source-root and unrestricted front-end theorems below have
 independent correctness audits; earlier
 AUTHOR PROOF entries retain their pending-review status. Symbolic replay is
 not independent review, Lean certification, or a proof of unrestricted JC2.
@@ -43,9 +43,10 @@ generic coefficient assumption is used.
 The resulting A=P and B=Q are literal pullbacks, with A monic depressed.
 Both marked source ideals are proved in both directions. Only afterward
 the actual-source residue theorem gives kappa0=0 and the monomial endpoints.
-Thus unrestricted front-end coverage is closed. The arbitrary-parameter
-residual producer remains open; the coprime family theorems below cannot
-be substituted for its still-required noncoprime cases.
+Thus unrestricted front-end coverage is closed. The universal restrictions
+below now apply to a hypothetical globally minimal counterexample. The
+remaining noncoprime cases still require a residual contradiction or a
+genuine Keller degree reduction.
 
 ## Primitive system excluded; actual source center fixed
 
@@ -99,19 +100,24 @@ moving-root periods, exact source primitives and polynomial/rational,
 simple/higher-pole controls. The written proofs and independent audits carry
 the universal statements.
 
-## Source-family exclusion and actual characteristic polynomial
+## Polynomial source key and unrestricted active-gcd restrictions
 
 Read `research/general-pq-carry-20260911/zero-endpoint-source-consequences.md`
-and `integral-characteristic-magnus-contact.md` in the same directory.
-**PROVED HERE at their stated scopes; independently audited.**
+and `integral-characteristic-magnus-contact.md` for actual source attachment.
+The new proofs are `source-key-polynomial-characteristic-consumer.md` and
+`universal-finite-contact-active-gcd.md` in the same directory.
+**PROVED HERE at their stated scopes; independently audited. The final
+two-characteristic-pair exclusion is QUOTED/CHECKED prior art.**
 
-For every beta>=2 and coprime q>p>=1, the literal monic depressed chart with
-Delta=1 and integral hatted first coordinate admits no polynomial Keller
-pair. The zero endpoint makes every free approximate-root coefficient
-regular; a maximal-pole initial form and the full Magnus window propagate
-regularity to all coefficients. Then both original coordinates are constant
-on x=0, contradicting the Jacobian. This excludes a family without any
-degree cutoff, moving-digit restriction or deletion of zero strata.
+For coprime actual powers p,q, descending numerical-semigroup cancellation
+constructs a genuine polynomial H(P,Q), with no negative target powers,
+whose first forced degree is beta*(p*q-p-q)+1. Every negative Magnus mode
+and later scalar term is retained. This identifies the actual first key,
+not just a formal gcd list, and verifies the hypotheses of Makar-Limanov's
+published two-characteristic-pair contradiction. It excludes coprime p,q
+for EVERY Delta, superseding the older coprime Delta=1 family theorem.
+The same consumer excludes all-active-indices-in-d*Z for d=gcd(p,q),
+because that smaller expansion is then proved, not inferred from p:q.
 
 For general Delta, every generic P=s branch at x=0 satisfies
 
@@ -128,21 +134,77 @@ Thus the actual Q is integral over C[x,P], uniformly in p:q, and P(0,y)
 is nonconstant. This statement is about the original source, not its
 auxiliary packet cover.
 
-For coprime p,q, monic Hensel factors over C[x][[s^(-1/p)]] transfer the
-finite Magnus window to the actual x=0 target branches. With the canonical
-choice a_(-p)=0, every q0(s) differs from its finite packet only at exponents
-strictly below -1. The actual root coefficient b_(-n) is proved zero by
-exact antiderivation; the optional representative a_(-p) stays free.
+For arbitrary gcd(p,q), define the ACTUAL active gcd
 
-With 0<alpha<beta and the stated source rectangles, the exact degree budget is
+    d=gcd(p,q),
+    g=gcd(p, every r with a_r!=0 in 1-p<=r<=q).
 
-    Delta-ell0=sum_E (e_E-h_E)*ell_E >= 1,
-    deg P(0,y)=p*ell0,  [F_E:C(s)]=p*ell_E,  0<h_E<e_E.
+Constant-prefix monic Hensel refinement separates every active packet
+over C[x][[s^(-1/p)]], without x inversion or discarding merging zero
+strata. The full scalar orbit has one deficient elementary coefficient,
+proportional to x^(g*Delta); it vanishes at x=0. Thus every actual q0(s)
+agrees with its finite packet through exponent -1. Exact antiderivation
+removes the -1 coefficient. An optional a_(-p)/s representative remains
+free; the resulting difference retains -a_(-p)/s explicitly.
 
-This gives additional uniform constraints on actual branches. Contact alone
-does not identify q0 with the finite packet: an explicit nodal polynomial
-curve satisfies the proved contact with a nonzero later remainder. Work
-must use the complete Keller deformation to obtain a stricter consequence.
+All active finite-jet terms, INCLUDING negative indices, force every
+actual inertia degree above s=infinity to be divisible by p/g. The
+complete original-source divisor budget is therefore
+
+    deg P(0,y)=(p/g)*ell0,  [F_E:C(s)]=(p/g)*ell_E,
+    sum_E e_E*ell_E=beta*g-ell0,
+    sum_E h_E*ell_E=alpha*g,
+    g*Delta-ell0=sum_E(e_E-h_E)*ell_E>=1.
+
+Combining with the polynomial-key consumer gives the universal restrictions
+
+    1<=g<d,  g*Delta>=2.
+
+In particular Delta=1 with ANY prime d is excluded, as well as all d=1.
+This is not a fixed-degree computation or an assumption that negative
+modes vanish. Contact alone still does not identify q0 with the finite
+packet: the retained nodal control has a nonzero later remainder.
+
+## Actual polynomial root and strict finite source projection
+
+Read `research/general-pq-carry-20260911/active-gap-two-finite-source-model.md`.
+**PROVED HERE; independently audited, including noncoprime effective powers.**
+
+The general strict-slope producer proves (P^(1/k))_+ is an original
+polynomial if P has leading term x^(A*k)y^(B*k) and every generic P=s
+root has pole slope at most H/E with B*H-A*E<E. Equality is insufficient.
+For every actual Delta=1 source pair, the primitive root
+D=(P^(1/p))_+ is polynomial and D(0,y) is constant, for arbitrary d,g.
+
+In every surviving active-gap-two class g*Delta=2, put
+
+    p_star=p/g, q_star=q/g, a=alpha*g, b=beta*g.
+
+The refined budget gives one escaping E with e=b-1, h=a=e-1 and
+[F_E:C(s)]=p_star. The full finite jet proves F_E=C(s,q0), even though
+gcd(p_star,q_star)=d/g>1. Its actual completion supplies constant pole
+prefixes and literal polynomial transports P_j,Q_j, with residue degrees
+p_star,q_star and C(K_j,L_j)=C(Y). The actual target ramification is e.
+
+The constructed R=(P^(1/p_star))_+ is polynomial, has degree b in y,
+and has a nonconstant linear restriction on the finite line and each
+escaping chart. Norms over ALL b generic R branches give
+
+    P,Q integral over C[x,R], R integral over C[x,P],
+    (Q^(1/q_star))_+=R+a_(q-g)/q_star.
+
+The integral closures of C[x,R] and C[x,P] in the SAME field C(x,y)
+coincide, while the finite projection degree falls from beta*p to beta*g.
+Since g<d, this decrease is strict in every surviving active-gap-two case.
+It is not yet a Keller degree reduction: no Keller mate for R or equality
+with the normalization of C[P,Q] is asserted. When g>1 the primitive D
+still has an E pole, despite being polynomial on the original plane.
+
+Use this constructed source model and its simultaneous P,Q transports
+for the next degree-reduction argument; retain all x=infinity places.
+The new checker `check_active_gcd_contact_controls.py` guards constant
+versus x-dependent separation, negative-index inertia, contact versus
+equality, primitive versus effective roots, and nonzero carries.
 
 ## Finite Magnus packet: banked universal construction at chart hypotheses
 
@@ -203,8 +265,8 @@ producer is OPEN**:
       => v_E(D_P^K(V))>=0,
 
 or an independent contradiction/strict degree drop before that conclusion.
-The primitive and consecutive-slope exclusions, actual Q integrality and
-finite target contact do not automatically prove this bound.
+The active-gcd exclusions, actual Q integrality, full finite target contact
+and constructed source projection do not automatically prove this bound.
 
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
@@ -226,10 +288,11 @@ the source-support ideal is supplied by the finite reconstruction below.
 Isolated-face, fixed-D and pre-scalar-only rank arguments remain refuted.
 New work must exploit the retained multimode forcing and full source ideal,
 not another finite sample or another local-rank calculation.
-The full primitive saturated 2:3 system and the stated coprime Delta=1
-source family are excluded. General production must now use kappa0=0,
-the monomial zero endpoint and actual characteristic/contact constraints;
-later moving coefficients and their stronger divisibilities remain unproved.
+The full primitive saturated 2:3 system, all coprime source powers and
+Delta=1 with prime degree gcd are excluded. General production must use
+kappa0=0, monomial endpoints, the active-gcd restrictions and the actual
+finite-source model where g*Delta=2. Later moving coefficients and their
+stronger divisibilities remain unproved.
 
 ### Full coefficient inverse, source-Euler exclusion and finite reconstruction
 
@@ -288,7 +351,7 @@ unreviewed extra max claims are not promoted by this update.
 | M1: root extraction | Formalize the coefficient window and source projection; audit literal A=P | No arbitrary-completion algebraicity claim |
 | M2: finite projection | Preserve the scalar window/G_low and integral cover | No inherited pole budget or plane membership |
 | M3: local detector | Formalize the product identity and one-divisor test, including K=3 | No automatic regularity producer |
-| P1: global producer | Use actual Q integrality and target contact in an affine/infinity comparison or actual degree loss | Must distinguish the automorphism and nodal-contact controls |
+| P1: global producer | Use full active-gcd contact and the constructed same-field source projection for actual degree loss | Source projection decrease is not a Keller degree decrease; retain the hostile controls |
 | P0: primitive system | Closed by the full logarithmic root-trace theorem | Exact (S),(J),(L),(D) scope; no arbitrary-p:q claim |
 | P0: general producer | Apply the multimode Euler forcing and zero endpoint to the exact finite source-support ideal | Preserve all parameters, later motion, both endpoints and singular/zero strata |
 
