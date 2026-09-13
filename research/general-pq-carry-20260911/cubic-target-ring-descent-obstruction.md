@@ -59,6 +59,35 @@ Thus the Keller Jacobian records the finite-cover different, including the
 zero/discriminant and `x=0` boundary charts. This still concerns the finite
 order over `S`, not the target order `U`.
 
+## Stronger exact obstruction: the target order is not finite
+
+Let `v` be the valuation of `C(R,w)` at `w=0`, normalized by `v(w)=1`.
+The reciprocal identity gives
+
+```text
+x = w^2*(c+(R-C)*w)/(1+A*w^2+B*w^3),
+v(x)=2,       v(R)=0,       v(y)=-1.
+```
+
+The valuation ring contains `C[x,R]`. Since `P,Q` are integral over that
+ring and a valuation ring is integrally closed,
+
+```text
+v(P),v(Q) >= 0,
+C[P,Q,R] subset V_v,
+y notin V_v.
+```
+
+Therefore `C[x,y]` is **not integral**, hence not finite, over
+`C[P,Q,R]`. This is a theorem under the actual cubic source hypotheses, not
+just the normalized hostile model. It proves that the quasi-finite
+unramified birational surface map supplied by `dP,dQ` cannot be upgraded to a
+finite or proper map by this route; the omitted `w=0` divisor is real.
+
+This nonfiniteness is not itself a JC2 contradiction. It closes only the
+finite-target-order option; a P1 proof still needs target-infinity control,
+direct original-plane descent, or a one-divisor regularity theorem.
+
 ## First unsupported implication
 
 Let `Mtilde` be the normalization of `M` in `L`, with conductor
