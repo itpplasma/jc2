@@ -437,6 +437,11 @@ valuation transfer: source-infinity/end-point orders do not imply
 `v_E(D_P^K(V))>=0` at the affine Kummer divisor over `P=0`. That divisor is
 generic-affine, not the `w=0` boundary; the auxiliary `P=u*v-1` model passes
 both endpoint orders while retaining the affine pole.
+Astra’s max review also audited the affine-modification surface
+`N=C[x,xy,xy^2,xy^3-cy]`: its boundary classes satisfy
+`div_N(x)=F+2E`, `Cl(N)=Z[E]`, and `K_N~E`, while the pulled-back Keller
+two-form has the same class. The balance gives no contradiction; direct
+original-coefficient compatibility remains the live cubic route.
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
 residual nondividing-degree/two-ended hypotheses absent from that control.

@@ -123,6 +123,47 @@ nonnegative source-boundary/end-point orders
 
 It remains unsupported for the actual cubic source.
 
+## Astra max review: affine-modification route also balances
+
+The following reviewed surface packages the cubic source without identifying
+it with the target plane. Set
+
+```text
+u=x*y,       z=x*y^2,       h=x*y^3-c*y,
+N=C[x,u,z,h].
+```
+
+Its defining relations are
+
+```text
+x*z=u^2,
+x*h=u*(z-c),
+u*h=z*(z-c),
+R=h+A*u+B*x+C.
+```
+
+The displayed relations vanish under the source parametrization, and the
+boundary strata are smooth for `c != 0`. The reviewed affine-modification
+calculation has two boundary curves
+
+```text
+F={x=u=z=0},       E={x=u=0,z=c},
+div_N(x)=F+2*E,     Cl(N)=Z[E],     K_N ~ E.
+```
+
+The reciprocal determinant gives the same canonical class for the pulled-back
+Keller two-form:
+
+```text
+div_N(dP wedge dQ)=E.
+```
+
+Thus the class identities balance exactly. Factoriality of `C[P,Q]` does not
+force `E` to disappear: pullbacks of target divisors may have additional
+components whose classes balance it. This closes the affine-modification
+class-group shortcut at the stated reviewed scope; it does not exclude the
+surviving squarefree/triple cubic or prove JC2.
+
 ## First unsupported implication
 
 Let `Mtilde` be the normalization of `M` in `L`, with conductor
