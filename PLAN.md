@@ -73,6 +73,137 @@ admissible F must fail to realize. G0 and G1 remain the fallback
 universal producers only if Phase 3 fails; tonight's retries produced
 sharper obstruction records and no producer. JC2 remains OPEN.
 
+## Work plan by owner, and the formalization trigger (13 September 2026, night)
+
+Policy from this point: frontier-model research lanes (gpt-6-astra) are
+not used for the hard blockers; those are worked by the controller and
+Chris directly in this repository. Workers (Maximilian's lane, bounded
+Sol/Luna runs) take the technical list below, which is mechanical,
+verifiable and does not require new mathematics. Every item names its
+exit criterion; nothing is promoted without an exact checker and, for
+proofs, an independent replay.
+
+### A. Technical work (workers)
+
+T1. Independent replays of the three chart certificates: rerun
+    `solve_chart_system_two_three.py --all` and
+    `solve_chart_system_two_five_seven.py --all` on a clean machine, record
+    digests and elapsed times in `chris-wave-independent-reviews-20260913.md`;
+    rewrite the (2,5) chain in the square-root normal form of
+    `chart-polygon-consequences.md` section 8 and check it symbolically.
+    Exit: replay logs committed, the (2,5) endgame expressed as "W constant,
+    E_1=0" with the final identity displayed.
+T2. GGV corner tables beyond Table 2: from the general propositions
+    (6.1, 6.4, 6.5, 6.7, 7.8, Theorem 7.6) tabulate, for the charts (1,4),
+    (1,5) and (3,5) at every admissible d up to coordinate sum 40, the
+    surviving starting corners, directions (rho,sigma), face polynomials R
+    and root multiplicities, with a SymPy certificate per row (the L-J lane
+    output is the seed; both surviving branches at the quintic chart must
+    be kept). Exit: a table note with one checker, every row PROVED HERE
+    from quoted GGV statements.
+T3. Descent per chart: for every (1,beta) chart with alpha=1 and Delta=3
+    (all thirteen types of `delta-three-maximal-face-classification.md`)
+    prove that the literal transforms of P,Q in the chart (D,1/y) are
+    polynomial, following `g2-delta2-higher-root-reduction.md` section 5
+    (integrality over C[x,R] plus regularity along the escaping divisor).
+    Exit: one note per beta with the exact hypotheses, checker on a
+    control.
+T4. Finite systems for the next charts: write the analogue of
+    `chart-polygon-consequences.md` for (1,4) and (1,5) (chart total degree
+    equals the corner weight, leading forms from T2, w-degrees, row bounds,
+    forced slices) and set up the smallest (m,n) system explicitly. Exit:
+    note plus checker; no exclusion claimed.
+T5. Formal-ready extraction of the certificates: each certificate is a
+    finite set of polynomial identities over Q with named cofactors
+    (Nullstellensatz form). Restate the (2,3) chain as explicit identities
+    `1 = sum c_i * e_i` and the row identities `J(F,G) = ...` with all
+    polynomials written out in a machine-readable file (JSON or Lean
+    syntax), so that they can be kernel-checked by `ring` or
+    `linear_combination` in jc2-formal without re-deriving anything.
+    Exit: files committed under `research/general-pq-carry-20260911/formal/`
+    and replayed by a checker that verifies each identity by expansion.
+T6. Literature calibration additions: polynomial pairs with monomial
+    Jacobian J(F,G)=r^a w^b, polynomial parts of fractional powers
+    (Magnus, Lee-Li IV, GGV 1406.0886), with exact statements and what they
+    do and do not contain about the residual obstruction. Exit: items
+    appended to `literature-calibration-20260913.md` with quotations.
+T7. Port and cross-check Maximilian's cusp records (x=0 boundary gcd
+    identity and the blacklisted transfer) into the chris notes as
+    controls; keep the evidence classes; do not modify `max`. Exit: one
+    commit on chris.
+
+### B. Hard blockers (controller and Chris)
+
+H1. Uniform (2,n) at d=4: prove the five-row residual system empty for
+    every odd n. Target statement in `chart-polygon-consequences.md`
+    section 8 (rows force W constant and E_1=0; then an ODE-type constraint
+    on a coefficient function with no polynomial solution). Test every
+    candidate argument on n=3,5,7 (certified) and n=9 (computed).
+H2. General m at d=4: the same with the m-th root (57 coefficients at
+    m=3, resonant rows at tail indices 3,6,..,3m-3). With H1 and the
+    bridge lemma this is B>20.
+H3. The residual theorem in corner terms: state and prove the emptiness
+    in terms of the corner data (multiplicity pattern of the face,
+    descent) rather than the specific form r(r-w)^3, so that every alpha=1
+    chart is covered at once. Needs T2 and T4 as inputs.
+H4. Descent in every adapted chart (T3 is the mechanical part; the general
+    statement for arbitrary corners is a blocker).
+H5. alpha>1: obtain a finite system with the elimination structure on the
+    cyclic cover (y=t^alpha) or in the toric chart with Euler corrections;
+    the Type II (3,5) chart is the test case (one face at d=6,
+    R=x^3(xy^2-lambda)^15, polynomial on the cubic cover).
+H6. Coverage per chart family (the bridge lemma redone for each family).
+H7. Fallback only if H3 or H5 fail: the universal producers G0/G1.
+
+### C. Formalization track (jc2-formal, Palomar)
+
+State of `itpplasma/jc2-formal` at 57cdecb (13 September): the direct
+route is complete up to the single producer `jc2_of_mu_one_producer`
+(every Keller map has generic degree one); the doubled route is complete
+up to `HC4Formal.DoubledKellerStatement`; `Challenge.lean` freezes
+unrestricted JC2 with all four inverse identities; `Solution.lean` is
+absent by design while the endpoint is open. Lean v4.33.0, Mathlib
+db584cd6, algebraic-analysis 8c1c96e0, Lake manifest committed;
+`bash scripts/verify.sh` is the gate. The corner-machine route does not
+change the producer slot: a finished paper proof supplies `hProducer` and
+nothing else.
+
+Trigger for direct work in jc2-formal: the moment H3 and H5 are proved at
+the author-proof level with every external input named (GGV corner
+theorems, Abhyankar-Moh front end), so that the whole producer is a
+finite list of theorems with known statements. Until then only bounded,
+already-proved pieces are formalized, on a branch, never on the
+formal repository's main without the verify gate.
+
+Staged formal work packages (names are planned, not compiled):
+  F-A `JC2Formal/Corner/ChartSystem.lean`: the cubic chart r=xy^3-cy,
+      w=1/y as a substitution on `MvPolynomial (Fin 2) C`, the Jacobian
+      identity J_(r,w)=-kappa*w, the descent ring as a subalgebra, the
+      total-degree and w-degree bounds (from T4/T5 data). Phase I.
+  F-B `JC2Formal/Corner/Certificates.lean`: the (2,3), (2,5), (2,7)
+      emptiness certificates as kernel-checked polynomial identities
+      (`ring`, `linear_combination`) over the explicit coefficient
+      parametrization; input from T5. Can start now.
+  F-C `JC2Formal/Corner/GGVCorner.lean`: the literal-chart corner theorem
+      with GGV Theorem 7.11 and Propositions 5.20, 6.1(9) as EXACT
+      interface hypotheses (Phase I literature boundary), conclusion
+      [x^p]P=y^(3p). Phase II would formalize GGV's corner theory itself.
+  F-D `JC2Formal/Corner/UniformResidual.lean`: H1/H2/H3 once proved.
+  F-E front end (degree-sum-minimal chart, Abhyankar-Moh inputs as
+      interfaces) and the bridge lemma; then the producer.
+  F-F Palomar package per `dc2/docs/formalization-plan.md` section 6:
+      freeze commit and pins, Challenge/Solution split, comparator,
+      NanoDa replay in a credential-free clone, provenance metadata,
+      human-chosen license; only after the unrestricted statement is
+      proved and separately authorized.
+
+Operational instruction for the formal repository: work on a branch named
+`corner-machine`, keep `Challenge.lean` untouched, add modules under
+`JC2Formal/Corner/`, run `lake exe cache get` and `bash scripts/verify.sh`
+before every push, record axioms of every new theorem in
+`docs/verification.json`, and update `PLAN.md` there (it owns formal
+status; this file owns mathematics).
+
 ## Unrestricted minimal-counterexample chart coverage
 
 Read `research/general-pq-carry-20260911/unrestricted-minimal-source-front-end.md`.

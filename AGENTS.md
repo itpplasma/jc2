@@ -127,3 +127,10 @@ A theorem, obstruction, experiment or commit is a checkpoint, not a stopping con
 There is **no generic executable game layer**. Do not recreate `research/game/`, snapshots, baseline models, generic replay/discriminate commands, or game-specific CI.
 
 Use the repository's existing exact checker scripts directly. Add a new checker/control only when it is a reusable hostile regression, exact counterexample, or discriminator that future agents are genuinely likely to violate.
+
+Model policy since 13 September 2026, night: frontier-model research lanes
+are not used for the hard blockers (PLAN section "Work plan by owner");
+those are worked by the controller and Chris in this repository. Workers
+take only the technical list of that section, with exact checkers and
+replays, and never promote a status.
+
