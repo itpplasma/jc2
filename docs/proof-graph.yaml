@@ -688,3 +688,10 @@ nodes:
     depends_on: [direct-uniform-chart-reduction-n5-witness, direct-chart-polygon-consequences]
     result: the high-row normal form G=sum c_k H_k for an arbitrary leading coefficient A with d_0=gcd(s, orders of A), the exact tail cutoff tau_1..tau_(s-1) with resonances C r^(-h/3), the all-n m=2 consequence tau_1=tau_2=0, tau_3=ell/r, tau_4=3ell+(a ell-kappa/2)/r-ell/r^2 as the precise uniform target, and birational toric charts x=t^rho z^a, y=t^sigma z^b for every primitive direction with the exact pole-cleared weighted equation (10)
     boundary: no new excluded pair and no uniform theorem; polynomiality and descent of the H_k and the transfer of the residual contradiction to the weighted toric system are open; the B>20 quantifier adapter is separate
+  - id: direct-bridge-lemma-b-greater-than-20
+    status: AUTHOR-PROOF-review-pending
+    review: independent audit pending (lane L-K, Sol one-shot, 232 exact assertions)
+    files: [research/general-pq-carry-20260911/bridge-lemma-b-greater-than-20.md, research/general-pq-carry-20260911/check_bridge_lemma_b_gt_20.py]
+    depends_on: [direct-ggv-literal-chart-corner-theorem, direct-chart-polygon-consequences, direct-type-one-pole-exclusion]
+    result: degree-sum minimality is used in the front end only to choose the counterexample and in two degree-lowering reductions that the certificates never use; for B=16 a GGV gcd-minimal pair normalized by Propositions 4.7 and 5.20 satisfies every input of the corner theorem and of the finite chart system, with descent from the minimality-free integrality theorem (g=1) and the Type I pole exclusion (g=2); hence emptiness of the exact d=4 chart systems for all coprime (m,n) gives B!=16 and, by Corollary 7.12, B>20 directly
+    boundary: conditional on the emptiness theorem, which is proved only for (2,3), (2,5) and (2,7); the inference from the degree-sum minimizer alone would be invalid

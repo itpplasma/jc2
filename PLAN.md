@@ -50,8 +50,12 @@ now rests on one statement, emptiness of the d=4 chart system for all
 coprime (m,n). The chains differ with n (row 0 enters at n=7) and the
 uniform (2,n) proof is the first open task; general m is the second.
 
-Plan. Phase 1: uniform (2,n), then general m (the B>20 paper, with the
-gcd-minimal versus degree-sum-minimal bridge stated honestly). Phase 2:
+Plan. Phase 1: uniform (2,n), then general m. The bridge is settled at the
+author-proof level (`bridge-lemma-b-greater-than-20.md`): emptiness of the
+exact d=4 chart systems for all coprime (m,n) gives B>20 directly, because
+the front end's minimality uses are avoidable and GGV's own normalization
+of a gcd-minimal B=16 pair supplies every chart input, with descent from
+the minimality-free integrality theorem and the Type I pole exclusion. Phase 2:
 the corner machine for every chart with alpha=1 (GGV starting-corner data
 for general standard pairs, the adapted birational chart with polynomial
 descent, the uniform residual theorem in terms of corner data). Phase 3:
