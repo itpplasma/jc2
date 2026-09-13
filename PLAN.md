@@ -876,7 +876,9 @@ Read `research/general-pq-carry-20260911/chris-wave-handoff-20260913.md`
 before starting work on the g*Delta>2 families, and its companion
 `obstruction-catalog-20260913.md` before proposing any producer: the
 catalog lists every recorded refuted inference and hostile control with its
-location. The handoff note records the ordinary-degree mapping
+location. `docs/proof-map/proof-map.pdf` is a generated clickable view of
+the proof graph (regenerate with `docs/proof-map/build_proof_map.py` after
+any graph change); it is a view, not a status source. The handoff note records the ordinary-degree mapping
 N=(alpha+beta)*p, M=(alpha+beta)*q, gcd(N,M)=(alpha+beta)*gcd(p,q) with
 gcd(p,q)>=2 proved here, enumerates the admissible chart tuples
 (`enumerate_residual_tuples.py`), and notes that the historical (72,108)

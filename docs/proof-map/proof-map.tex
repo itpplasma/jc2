@@ -1,0 +1,1277 @@
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{microtype}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{0pt}
+\definecolor{paperfill}{RGB}{225,240,255}
+\definecolor{authorfill}{RGB}{255,243,214}
+\definecolor{condfill}{RGB}{240,240,255}
+\definecolor{gapfill}{RGB}{255,255,255}
+\definecolor{nogofill}{RGB}{225,225,225}
+\definecolor{checkfill}{RGB}{235,255,235}
+\tikzset{
+  every node/.style={font=\scriptsize},
+  box/.style={rectangle, align=center, text width=4.4cm, minimum height=1.35cm, inner sep=2pt},
+  cPaper/.style={box, fill=paperfill, draw=blue!60!black, line width=0.6pt},
+  cAuthor/.style={box, fill=authorfill, draw=orange!70!black, line width=0.6pt, dotted},
+  cCond/.style={box, fill=condfill, draw=violet!70!black, line width=0.5pt, dash pattern=on 3pt off 1.5pt},
+  cGap/.style={box, fill=gapfill, draw=red!70!black, line width=1.4pt, dashed},
+  cNogo/.style={box, fill=nogofill, draw=black!55, line width=0.5pt, text=black!55},
+  cCheck/.style={box, fill=checkfill, draw=green!40!black, line width=0.5pt, densely dotted},
+  cOther/.style={box, fill=white, draw=black},
+  dep/.style={-{Stealth[length=2mm]}, black!45, line width=0.35pt},
+}
+\begin{document}
+
+\pdfpagewidth=99.3cm \pdfpageheight=42.4cm
+\thispagestyle{empty}
+\phantomsection\label{fig:map}
+\begin{tikzpicture}[remember picture, overlay, x=1cm, y=1cm, shift={(current page.south west)}]
+\node[cPaper] (direct-full-carry-residue-inverse) at (44.38,23.29) {\hyperref[sec:direct-full-carry-residue-inverse]{\textbf{PAPER}\\ direct-full-carry-\\ residue-inverse}};
+\node[cPaper] (direct-source-euler-single-mode-exclusion) at (38.98,20.25) {\hyperref[sec:direct-source-euler-single-mode-exclusion]{\textbf{PAPER}\\ direct-source-euler-\\ single-mode-exclusion}};
+\node[cPaper] (direct-finite-source-initial-fibre-reconstruction) at (43.89,20.25) {\hyperref[sec:direct-finite-source-initial-fibre-reconstruction]{\textbf{PAPER}\\ direct-finite-source-\\ initial-fibre-\\ reconstruction}};
+\node[cGap] (direct-multimode-euler-source-ideal-producer) at (38.98,17.20) {\hyperref[sec:direct-multimode-euler-source-ideal-producer]{\textbf{GAP}\\ direct-multimode-euler-\\ source-ideal-producer}};
+\node[cPaper] (suffix) at (3.04,14.16) {\hyperref[sec:suffix]{\textbf{PAPER}\\ suffix}};
+\node[cCond] (terminal-consumer) at (8.33,5.04) {\hyperref[sec:terminal-consumer]{\textbf{COND}\\ terminal-consumer}};
+\node[cPaper] (direct-actual-signed-strip-interface) at (30.27,29.37) {\hyperref[sec:direct-actual-signed-strip-interface]{\textbf{PAPER}\\ direct-actual-signed-\\ strip-interface}};
+\node[cPaper] (direct-full-d-adic-state) at (69.78,29.37) {\hyperref[sec:direct-full-d-adic-state]{\textbf{PAPER}\\ direct-full-d-adic-state}};
+\node[cPaper] (direct-logarithmic-root-cluster-theorem) at (46.29,35.45) {\hyperref[sec:direct-logarithmic-root-cluster-theorem]{\textbf{PAPER}\\ direct-logarithmic-root-\\ cluster-theorem}};
+\node[cPaper] (direct-primitive-full-system-exclusion) at (48.76,32.41) {\hyperref[sec:direct-primitive-full-system-exclusion]{\textbf{PAPER}\\ direct-primitive-full-\\ system-exclusion}};
+\node[cPaper] (direct-actual-source-residue-rigidity) at (29.25,35.45) {\hyperref[sec:direct-actual-source-residue-rigidity]{\textbf{PAPER}\\ direct-actual-source-\\ residue-rigidity}};
+\node[cPaper] (direct-consecutive-slope-coprime-exclusion) at (34.08,32.41) {\hyperref[sec:direct-consecutive-slope-coprime-exclusion]{\textbf{PAPER}\\ direct-consecutive-slope-\\ coprime-exclusion}};
+\node[cPaper] (direct-actual-source-finite-target-attachment) at (18.56,32.41) {\hyperref[sec:direct-actual-source-finite-target-attachment]{\textbf{PAPER}\\ direct-actual-source-\\ finite-target-attachment}};
+\node[cPaper] (direct-integral-source-characteristic) at (13.65,29.37) {\hyperref[sec:direct-integral-source-characteristic]{\textbf{PAPER}\\ direct-integral-source-\\ characteristic}};
+\node[cPaper] (direct-actual-target-magnus-contact-budget) at (13.65,26.33) {\hyperref[sec:direct-actual-target-magnus-contact-budget]{\textbf{PAPER}\\ direct-actual-target-\\ magnus-contact-budget}};
+\node[cPaper] (direct-source-polynomial-key-characteristic-consumer) at (18.56,26.33) {\hyperref[sec:direct-source-polynomial-key-characteristic-consumer]{\textbf{PAPER}\\ direct-source-polynomial-\\ key-characteristic-\\ consumer}};
+\node[cPaper] (direct-unrestricted-active-gcd-obstruction) at (17.60,23.29) {\hyperref[sec:direct-unrestricted-active-gcd-obstruction]{\textbf{PAPER}\\ direct-unrestricted-\\ active-gcd-obstruction}};
+\node[cPaper] (direct-universal-left-face-slope-obstruction) at (24.41,26.33) {\hyperref[sec:direct-universal-left-face-slope-obstruction]{\textbf{PAPER}\\ direct-universal-left-\\ face-slope-obstruction}};
+\node[cPaper] (direct-strict-slope-polynomial-root-producer) at (6.85,23.29) {\hyperref[sec:direct-strict-slope-polynomial-root-producer]{\textbf{PAPER}\\ direct-strict-slope-\\ polynomial-root-producer}};
+\node[cPaper] (direct-full-window-left-face-power) at (35.17,14.16) {\hyperref[sec:direct-full-window-left-face-power]{\textbf{PAPER}\\ direct-full-window-left-\\ face-power}};
+\node[cPaper] (direct-delta-two-complete-face-types) at (35.17,11.12) {\hyperref[sec:direct-delta-two-complete-face-types]{\textbf{PAPER}\\ direct-delta-two-\\ complete-face-types}};
+\node[cPaper] (direct-all-polar-effective-root) at (28.36,11.12) {\hyperref[sec:direct-all-polar-effective-root]{\textbf{PAPER}\\ direct-all-polar-\\ effective-root}};
+\node[cPaper] (direct-active-gap-two-finite-source-model) at (6.85,20.25) {\hyperref[sec:direct-active-gap-two-finite-source-model]{\textbf{PAPER}\\ direct-active-gap-two-\\ finite-source-model}};
+\node[cPaper] (direct-gap-two-polynomial-root-and-cubic-slope) at (17.39,17.20) {\hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{\textbf{PAPER}\\ direct-gap-two-\\ polynomial-root-and-\\ cubic-slope}};
+\node[cPaper] (direct-cubic-right-factor-degree-reduction) at (9.84,14.16) {\hyperref[sec:direct-cubic-right-factor-degree-reduction]{\textbf{PAPER}\\ direct-cubic-right-\\ factor-degree-reduction}};
+\node[cPaper] (direct-immersed-source-cyclic-reduction) at (23.46,11.12) {\hyperref[sec:direct-immersed-source-cyclic-reduction]{\textbf{PAPER}\\ direct-immersed-source-\\ cyclic-reduction}};
+\node[cPaper] (direct-immersed-squarefree-keller-reduction) at (17.60,11.12) {\hyperref[sec:direct-immersed-squarefree-keller-reduction]{\textbf{PAPER}\\ direct-immersed-\\ squarefree-keller-\\ reduction}};
+\node[cNogo] (direct-cubic-polynomial-slice-obstruction) at (16.65,14.16) {\hyperref[sec:direct-cubic-polynomial-slice-obstruction]{\textbf{NO-GO}\\ direct-cubic-polynomial-\\ slice-obstruction}};
+\node[cPaper] (direct-g2-delta2-higher-root-reduction) at (34.08,8.08) {\hyperref[sec:direct-g2-delta2-higher-root-reduction]{\textbf{PAPER}\\ direct-g2-delta2-higher-\\ root-reduction}};
+\node[cPaper] (direct-low-leading-root-budget) at (43.85,32.41) {\hyperref[sec:direct-low-leading-root-budget]{\textbf{PAPER}\\ direct-low-leading-root-\\ budget}};
+\node[cPaper] (direct-balanced-squarefree-gcd-two) at (42.79,8.08) {\hyperref[sec:direct-balanced-squarefree-gcd-two]{\textbf{PAPER}\\ direct-balanced-\\ squarefree-gcd-two}};
+\node[cPaper] (direct-complete-cusp-field-exclusions) at (3.00,17.20) {\hyperref[sec:direct-complete-cusp-field-exclusions]{\textbf{PAPER}\\ direct-complete-cusp-\\ field-exclusions}};
+\node[cPaper] (direct-cubic-source-period) at (4.94,11.12) {\hyperref[sec:direct-cubic-source-period]{\textbf{PAPER}\\ direct-cubic-source-\\ period}};
+\node[cPaper] (direct-cubic-actual-field-trace-polynomial) at (4.94,8.08) {\hyperref[sec:direct-cubic-actual-field-trace-polynomial]{\textbf{PAPER}\\ direct-cubic-actual-\\ field-trace-polynomial}};
+\node[cPaper] (direct-opposite-terminal-cluster-transfer) at (24.66,17.20) {\hyperref[sec:direct-opposite-terminal-cluster-transfer]{\textbf{PAPER}\\ direct-opposite-terminal-\\ cluster-transfer}};
+\node[cPaper] (operator-rank-one-gaussian-defect-bound) at (51.19,35.45) {\hyperref[sec:operator-rank-one-gaussian-defect-bound]{\textbf{PAPER}\\ operator-rank-one-\\ gaussian-defect-bound}};
+\node[cPaper] (direct-horizontal-corner-contact) at (40.08,11.12) {\hyperref[sec:direct-horizontal-corner-contact]{\textbf{PAPER}\\ direct-horizontal-corner-\\ contact}};
+\node[cPaper] (direct-horizontal-cubic-double-root-exclusion) at (24.41,14.16) {\hyperref[sec:direct-horizontal-cubic-double-root-exclusion]{\textbf{PAPER}\\ direct-horizontal-cubic-\\ double-root-exclusion}};
+\node[cPaper] (direct-finite-magnus-window-packet) at (53.17,26.33) {\hyperref[sec:direct-finite-magnus-window-packet]{\textbf{PAPER}\\ direct-finite-magnus-\\ window-packet}};
+\node[cPaper] (direct-finite-magnus-integral-source-cover) at (55.60,23.29) {\hyperref[sec:direct-finite-magnus-integral-source-cover]{\textbf{PAPER}\\ direct-finite-magnus-\\ integral-source-cover}};
+\node[cPaper] (direct-finite-transverse-pole-detector) at (26.32,8.08) {\hyperref[sec:direct-finite-transverse-pole-detector]{\textbf{PAPER}\\ direct-finite-transverse-\\ pole-detector}};
+\node[cPaper] (direct-norm-v-pq-not-degree-descent) at (61.46,20.25) {\hyperref[sec:direct-norm-v-pq-not-degree-descent]{\textbf{PAPER}\\ direct-norm-v-pq-not-\\ degree-descent}};
+\node[cPaper] (direct-dc2-full-moment-boundary-transfer) at (9.84,11.12) {\hyperref[sec:direct-dc2-full-moment-boundary-transfer]{\textbf{PAPER}\\ direct-dc2-full-moment-\\ boundary-transfer}};
+\node[cGap] (direct-residual-transverse-regularity-producer) at (20.99,5.04) {\hyperref[sec:direct-residual-transverse-regularity-producer]{\textbf{GAP}\\ direct-residual-\\ transverse-regularity-\\ producer}};
+\node[cGap] (direct-coupled-source-digit-producer) at (39.87,5.04) {\hyperref[sec:direct-coupled-source-digit-producer]{\textbf{GAP}\\ direct-coupled-source-\\ digit-producer}};
+\node[cAuthor] (direct-g1-one-generator-transverse-discriminant) at (51.65,20.25) {\hyperref[sec:direct-g1-one-generator-transverse-discriminant]{\textbf{AUTHOR}\\ direct-g1-one-generator-\\ transverse-discriminant}};
+\node[cNogo] (dead-end-arbitrary-completion-algebraicity-prerequisite) at (60.50,23.29) {\hyperref[sec:dead-end-arbitrary-completion-algebraicity-prerequisite]{\textbf{NO-GO}\\ dead-end-arbitrary-\\ completion-algebraicity-\\ prerequisite}};
+\node[cNogo] (dead-end-unknown-cover-for-finite-packet) at (56.55,20.25) {\hyperref[sec:dead-end-unknown-cover-for-finite-packet]{\textbf{NO-GO}\\ dead-end-unknown-cover-\\ for-finite-packet}};
+\node[cNogo] (dead-end-integrality-implies-transverse-regularity) at (56.09,35.45) {\hyperref[sec:dead-end-integrality-implies-transverse-regularity]{\textbf{NO-GO}\\ dead-end-integrality-\\ implies-transverse-\\ regularity}};
+\node[cNogo] (dead-end-first-derivative-regularity-substitution) at (61.00,35.45) {\hyperref[sec:dead-end-first-derivative-regularity-substitution]{\textbf{NO-GO}\\ dead-end-first-\\ derivative-regularity-\\ substitution}};
+\node[cNogo] (dead-end-seidenberg-algebraic-field-extension) at (65.90,35.45) {\hyperref[sec:dead-end-seidenberg-algebraic-field-extension]{\textbf{NO-GO}\\ dead-end-seidenberg-\\ algebraic-field-\\ extension}};
+\node[cNogo] (dead-end-order-discriminant-equals-branch-support) at (70.80,35.45) {\hyperref[sec:dead-end-order-discriminant-equals-branch-support]{\textbf{NO-GO}\\ dead-end-order-\\ discriminant-equals-\\ branch-support}};
+\node[cGap] (global-producer) at (75.71,35.45) {\hyperref[sec:global-producer]{\textbf{GAP}\\ global-producer}};
+\node[cGap] (direct-terminal-leverage) at (30.66,2.00) {\hyperref[sec:direct-terminal-leverage]{\textbf{GAP}\\ direct-terminal-leverage}};
+\node[cCheck] (finite-magnus-packet-replay) at (80.61,35.45) {\hyperref[sec:finite-magnus-packet-replay]{\textbf{CHECK}\\ finite-magnus-packet-\\ replay}};
+\node[cPaper] (direct-canonical-carry-square-defect-countercontrol) at (67.31,26.33) {\hyperref[sec:direct-canonical-carry-square-defect-countercontrol]{\textbf{PAPER}\\ direct-canonical-carry-\\ square-defect-\\ countercontrol}};
+\node[cPaper] (direct-p6-carry-corrected-endpoint-image) at (67.31,23.29) {\hyperref[sec:direct-p6-carry-corrected-endpoint-image]{\textbf{PAPER}\\ direct-p6-carry-\\ corrected-endpoint-image}};
+\node[cPaper] (direct-endpoint-marked-factor-carry-countercontrol) at (72.22,26.33) {\hyperref[sec:direct-endpoint-marked-factor-carry-countercontrol]{\textbf{PAPER}\\ direct-endpoint-marked-\\ factor-carry-\\ countercontrol}};
+\node[cPaper] (direct-carry-corrected-mode-ideal-countercontrol) at (77.12,26.33) {\hyperref[sec:direct-carry-corrected-mode-ideal-countercontrol]{\textbf{PAPER}\\ direct-carry-corrected-\\ mode-ideal-\\ countercontrol}};
+\node[cPaper] (direct-chart-boundary-rho-countercontrol) at (30.27,26.33) {\hyperref[sec:direct-chart-boundary-rho-countercontrol]{\textbf{PAPER}\\ direct-chart-boundary-\\ rho-countercontrol}};
+\node[cPaper] (direct-formal-magnus-chain-rule-projection) at (82.02,26.33) {\hyperref[sec:direct-formal-magnus-chain-rule-projection]{\textbf{PAPER}\\ direct-formal-magnus-\\ chain-rule-projection}};
+\node[cAuthor] (direct-moving-spectral-kummer-nonsquare-countercontrol) at (50.70,23.29) {\hyperref[sec:direct-moving-spectral-kummer-nonsquare-countercontrol]{\textbf{AUTHOR}\\ direct-moving-spectral-\\ kummer-nonsquare-\\ countercontrol}};
+\node[cAuthor] (direct-first-order-balanced-deformation-cokernel) at (85.51,35.45) {\hyperref[sec:direct-first-order-balanced-deformation-cokernel]{\textbf{AUTHOR}\\ direct-first-order-\\ balanced-deformation-\\ cokernel}};
+\node[cAuthor] (direct-balanced-scalar-invariant-transport) at (90.91,35.45) {\hyperref[sec:direct-balanced-scalar-invariant-transport]{\textbf{AUTHOR}\\ direct-balanced-scalar-\\ invariant-transport}};
+\node[cAuthor] (direct-early-balanced-factor-cut) at (90.42,32.41) {\hyperref[sec:direct-early-balanced-factor-cut]{\textbf{AUTHOR}\\ direct-early-balanced-\\ factor-cut}};
+\node[cAuthor] (direct-primitive-halfstep-gap-exclusion) at (85.51,32.41) {\hyperref[sec:direct-primitive-halfstep-gap-exclusion]{\textbf{AUTHOR}\\ direct-primitive-\\ halfstep-gap-exclusion}};
+\node[cAuthor] (direct-polynomial-residue-transport) at (96.27,35.45) {\hyperref[sec:direct-polynomial-residue-transport]{\textbf{AUTHOR}\\ direct-polynomial-\\ residue-transport}};
+\node[cAuthor] (direct-primitive-no-gap-timing-exclusion) at (96.27,32.41) {\hyperref[sec:direct-primitive-no-gap-timing-exclusion]{\textbf{AUTHOR}\\ direct-primitive-no-gap-\\ timing-exclusion}};
+\node[cAuthor] (direct-primitive-no-gap-doubled-factor-cut) at (94.79,29.37) {\hyperref[sec:direct-primitive-no-gap-doubled-factor-cut]{\textbf{AUTHOR}\\ direct-primitive-no-gap-\\ doubled-factor-cut}};
+\draw[dep] (direct-finite-magnus-window-packet.south) to[out=-90,in=90] (direct-full-carry-residue-inverse.north);
+\draw[dep] (direct-full-carry-residue-inverse.south) to[out=-90,in=90] (direct-source-euler-single-mode-exclusion.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-source-euler-single-mode-exclusion.north);
+\draw[dep] (direct-full-carry-residue-inverse.south) to[out=-90,in=90] (direct-finite-source-initial-fibre-reconstruction.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-finite-source-initial-fibre-reconstruction.north);
+\draw[dep] (direct-source-euler-single-mode-exclusion.south) to[out=-90,in=90] (direct-multimode-euler-source-ideal-producer.north);
+\draw[dep] (direct-finite-source-initial-fibre-reconstruction.south) to[out=-90,in=90] (direct-multimode-euler-source-ideal-producer.north);
+\draw[dep] (direct-actual-source-residue-rigidity.south) to[out=-90,in=90] (direct-multimode-euler-source-ideal-producer.north);
+\draw[dep] (suffix.south) to[out=-90,in=90] (terminal-consumer.north);
+\draw[dep] (direct-logarithmic-root-cluster-theorem.south) to[out=-90,in=90] (direct-primitive-full-system-exclusion.north);
+\draw[dep] (direct-actual-source-residue-rigidity.south) to[out=-90,in=90] (direct-consecutive-slope-coprime-exclusion.north);
+\draw[dep] (direct-actual-source-residue-rigidity.south) to[out=-90,in=90] (direct-actual-source-finite-target-attachment.north);
+\draw[dep] (direct-actual-source-finite-target-attachment.south) to[out=-90,in=90] (direct-integral-source-characteristic.north);
+\draw[dep] (direct-integral-source-characteristic.south) to[out=-90,in=90] (direct-actual-target-magnus-contact-budget.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-actual-target-magnus-contact-budget.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-source-polynomial-key-characteristic-consumer.north);
+\draw[dep] (direct-actual-source-finite-target-attachment.south) to[out=-90,in=90] (direct-source-polynomial-key-characteristic-consumer.north);
+\draw[dep] (direct-actual-target-magnus-contact-budget.south) to[out=-90,in=90] (direct-unrestricted-active-gcd-obstruction.north);
+\draw[dep] (direct-source-polynomial-key-characteristic-consumer.south) to[out=-90,in=90] (direct-unrestricted-active-gcd-obstruction.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-universal-left-face-slope-obstruction.north);
+\draw[dep] (direct-actual-source-residue-rigidity.south) to[out=-90,in=90] (direct-universal-left-face-slope-obstruction.north);
+\draw[dep] (direct-integral-source-characteristic.south) to[out=-90,in=90] (direct-universal-left-face-slope-obstruction.north);
+\draw[dep] (direct-actual-source-residue-rigidity.south) to[out=-90,in=90] (direct-strict-slope-polynomial-root-producer.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-full-window-left-face-power.north);
+\draw[dep] (direct-universal-left-face-slope-obstruction.south) to[out=-90,in=90] (direct-delta-two-complete-face-types.north);
+\draw[dep] (direct-full-window-left-face-power.south) to[out=-90,in=90] (direct-delta-two-complete-face-types.north);
+\draw[dep] (direct-actual-target-magnus-contact-budget.south) to[out=-90,in=90] (direct-all-polar-effective-root.north);
+\draw[dep] (direct-unrestricted-active-gcd-obstruction.south) to[out=-90,in=90] (direct-all-polar-effective-root.north);
+\draw[dep] (direct-unrestricted-active-gcd-obstruction.south) to[out=-90,in=90] (direct-active-gap-two-finite-source-model.north);
+\draw[dep] (direct-strict-slope-polynomial-root-producer.south) to[out=-90,in=90] (direct-active-gap-two-finite-source-model.north);
+\draw[dep] (direct-universal-left-face-slope-obstruction.south) to[out=-90,in=90] (direct-gap-two-polynomial-root-and-cubic-slope.north);
+\draw[dep] (direct-strict-slope-polynomial-root-producer.south) to[out=-90,in=90] (direct-gap-two-polynomial-root-and-cubic-slope.north);
+\draw[dep] (direct-active-gap-two-finite-source-model.south) to[out=-90,in=90] (direct-gap-two-polynomial-root-and-cubic-slope.north);
+\draw[dep] (direct-gap-two-polynomial-root-and-cubic-slope.south) to[out=-90,in=90] (direct-cubic-right-factor-degree-reduction.north);
+\draw[dep] (direct-active-gap-two-finite-source-model.south) to[out=-90,in=90] (direct-cubic-right-factor-degree-reduction.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-cubic-right-factor-degree-reduction.north);
+\draw[dep] (direct-gap-two-polynomial-root-and-cubic-slope.south) to[out=-90,in=90] (direct-immersed-source-cyclic-reduction.north);
+\draw[dep] (direct-horizontal-cubic-double-root-exclusion.south) to[out=-90,in=90] (direct-immersed-source-cyclic-reduction.north);
+\draw[dep] (direct-gap-two-polynomial-root-and-cubic-slope.south) to[out=-90,in=90] (direct-immersed-squarefree-keller-reduction.north);
+\draw[dep] (direct-horizontal-cubic-double-root-exclusion.south) to[out=-90,in=90] (direct-immersed-squarefree-keller-reduction.north);
+\draw[dep] (direct-actual-source-residue-rigidity.south) to[out=-90,in=90] (direct-immersed-squarefree-keller-reduction.north);
+\draw[dep] (direct-gap-two-polynomial-root-and-cubic-slope.south) to[out=-90,in=90] (direct-cubic-polynomial-slice-obstruction.north);
+\draw[dep] (direct-delta-two-complete-face-types.south) to[out=-90,in=90] (direct-g2-delta2-higher-root-reduction.north);
+\draw[dep] (direct-all-polar-effective-root.south) to[out=-90,in=90] (direct-g2-delta2-higher-root-reduction.north);
+\draw[dep] (direct-horizontal-corner-contact.south) to[out=-90,in=90] (direct-g2-delta2-higher-root-reduction.north);
+\draw[dep] (direct-immersed-source-cyclic-reduction.south) to[out=-90,in=90] (direct-g2-delta2-higher-root-reduction.north);
+\draw[dep] (direct-logarithmic-root-cluster-theorem.south) to[out=-90,in=90] (direct-low-leading-root-budget.north);
+\draw[dep] (direct-actual-source-residue-rigidity.south) to[out=-90,in=90] (direct-low-leading-root-budget.north);
+\draw[dep] (direct-low-leading-root-budget.south) to[out=-90,in=90] (direct-balanced-squarefree-gcd-two.north);
+\draw[dep] (direct-gap-two-polynomial-root-and-cubic-slope.south) to[out=-90,in=90] (direct-balanced-squarefree-gcd-two.north);
+\draw[dep] (direct-horizontal-corner-contact.south) to[out=-90,in=90] (direct-balanced-squarefree-gcd-two.north);
+\draw[dep] (direct-horizontal-cubic-double-root-exclusion.south) to[out=-90,in=90] (direct-balanced-squarefree-gcd-two.north);
+\draw[dep] (direct-active-gap-two-finite-source-model.south) to[out=-90,in=90] (direct-complete-cusp-field-exclusions.north);
+\draw[dep] (direct-active-gap-two-finite-source-model.south) to[out=-90,in=90] (direct-cubic-source-period.north);
+\draw[dep] (suffix.south) to[out=-90,in=90] (direct-cubic-source-period.north);
+\draw[dep] (direct-cubic-source-period.south) to[out=-90,in=90] (direct-cubic-actual-field-trace-polynomial.north);
+\draw[dep] (direct-active-gap-two-finite-source-model.south) to[out=-90,in=90] (direct-cubic-actual-field-trace-polynomial.north);
+\draw[dep] (direct-dc2-full-moment-boundary-transfer.south) to[out=-90,in=90] (direct-cubic-actual-field-trace-polynomial.north);
+\draw[dep] (suffix.south) to[out=-90,in=90] (direct-cubic-actual-field-trace-polynomial.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-opposite-terminal-cluster-transfer.north);
+\draw[dep] (direct-full-window-left-face-power.south) to[out=-90,in=90] (direct-horizontal-corner-contact.north);
+\draw[dep] (direct-actual-source-residue-rigidity.south) to[out=-90,in=90] (direct-horizontal-corner-contact.north);
+\draw[dep] (direct-gap-two-polynomial-root-and-cubic-slope.south) to[out=-90,in=90] (direct-horizontal-cubic-double-root-exclusion.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-finite-magnus-window-packet.north);
+\draw[dep] (direct-full-d-adic-state.south) to[out=-90,in=90] (direct-finite-magnus-window-packet.north);
+\draw[dep] (direct-finite-magnus-window-packet.south) to[out=-90,in=90] (direct-finite-magnus-integral-source-cover.north);
+\draw[dep] (direct-finite-magnus-integral-source-cover.south) to[out=-90,in=90] (direct-finite-transverse-pole-detector.north);
+\draw[dep] (direct-finite-magnus-integral-source-cover.south) to[out=-90,in=90] (direct-norm-v-pq-not-degree-descent.north);
+\draw[dep] (direct-integral-source-characteristic.south) to[out=-90,in=90] (direct-dc2-full-moment-boundary-transfer.north);
+\draw[dep] (direct-gap-two-polynomial-root-and-cubic-slope.south) to[out=-90,in=90] (direct-dc2-full-moment-boundary-transfer.north);
+\draw[dep] (direct-horizontal-cubic-double-root-exclusion.south) to[out=-90,in=90] (direct-dc2-full-moment-boundary-transfer.north);
+\draw[dep] (direct-finite-transverse-pole-detector.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-integral-source-characteristic.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-actual-target-magnus-contact-budget.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-full-window-left-face-power.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-delta-two-complete-face-types.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-all-polar-effective-root.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-horizontal-corner-contact.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-cubic-right-factor-degree-reduction.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-horizontal-cubic-double-root-exclusion.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-immersed-source-cyclic-reduction.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-immersed-squarefree-keller-reduction.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-dc2-full-moment-boundary-transfer.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-g2-delta2-higher-root-reduction.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-balanced-squarefree-gcd-two.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-complete-cusp-field-exclusions.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-cubic-actual-field-trace-polynomial.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-opposite-terminal-cluster-transfer.south) to[out=-90,in=90] (direct-residual-transverse-regularity-producer.north);
+\draw[dep] (direct-full-d-adic-state.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-full-carry-residue-inverse.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-finite-source-initial-fibre-reconstruction.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-full-window-left-face-power.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-delta-two-complete-face-types.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-all-polar-effective-root.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-horizontal-corner-contact.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-horizontal-cubic-double-root-exclusion.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-immersed-source-cyclic-reduction.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-immersed-squarefree-keller-reduction.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-g2-delta2-higher-root-reduction.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-balanced-squarefree-gcd-two.south) to[out=-90,in=90] (direct-coupled-source-digit-producer.north);
+\draw[dep] (direct-finite-magnus-integral-source-cover.south) to[out=-90,in=90] (direct-g1-one-generator-transverse-discriminant.north);
+\draw[dep] (direct-finite-magnus-window-packet.south) to[out=-90,in=90] (dead-end-arbitrary-completion-algebraicity-prerequisite.north);
+\draw[dep] (direct-finite-magnus-integral-source-cover.south) to[out=-90,in=90] (dead-end-unknown-cover-for-finite-packet.north);
+\draw[dep] (direct-residual-transverse-regularity-producer.south) to[out=-90,in=90] (direct-terminal-leverage.north);
+\draw[dep] (direct-coupled-source-digit-producer.south) to[out=-90,in=90] (direct-terminal-leverage.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-terminal-leverage.north);
+\draw[dep] (terminal-consumer.south) to[out=-90,in=90] (direct-terminal-leverage.north);
+\draw[dep] (direct-full-d-adic-state.south) to[out=-90,in=90] (direct-canonical-carry-square-defect-countercontrol.north);
+\draw[dep] (direct-canonical-carry-square-defect-countercontrol.south) to[out=-90,in=90] (direct-p6-carry-corrected-endpoint-image.north);
+\draw[dep] (direct-full-d-adic-state.south) to[out=-90,in=90] (direct-endpoint-marked-factor-carry-countercontrol.north);
+\draw[dep] (direct-full-d-adic-state.south) to[out=-90,in=90] (direct-carry-corrected-mode-ideal-countercontrol.north);
+\draw[dep] (direct-actual-signed-strip-interface.south) to[out=-90,in=90] (direct-chart-boundary-rho-countercontrol.north);
+\draw[dep] (direct-full-d-adic-state.south) to[out=-90,in=90] (direct-formal-magnus-chain-rule-projection.north);
+\draw[dep] (direct-finite-magnus-window-packet.south) to[out=-90,in=90] (direct-moving-spectral-kummer-nonsquare-countercontrol.north);
+\draw[dep] (direct-balanced-scalar-invariant-transport.south) to[out=-90,in=90] (direct-early-balanced-factor-cut.north);
+\draw[dep] (direct-balanced-scalar-invariant-transport.south) to[out=-90,in=90] (direct-primitive-halfstep-gap-exclusion.north);
+\draw[dep] (direct-first-order-balanced-deformation-cokernel.south) to[out=-90,in=90] (direct-primitive-halfstep-gap-exclusion.north);
+\draw[dep] (direct-balanced-scalar-invariant-transport.south) to[out=-90,in=90] (direct-primitive-no-gap-timing-exclusion.north);
+\draw[dep] (direct-polynomial-residue-transport.south) to[out=-90,in=90] (direct-primitive-no-gap-timing-exclusion.north);
+\draw[dep] (direct-primitive-no-gap-timing-exclusion.south) to[out=-90,in=90] (direct-primitive-no-gap-doubled-factor-cut.north);
+\draw[dep] (direct-balanced-scalar-invariant-transport.south) to[out=-90,in=90] (direct-primitive-no-gap-doubled-factor-cut.north);
+\node[anchor=north west, align=left, text width=12cm, draw=black!40, fill=white, inner sep=5pt, font=\scriptsize] at (0.6,41.85) {
+\textbf{JC2 proof map} from \texttt{docs/proof-graph.yaml} at commit \texttt{2aecffc} (repository HEAD \texttt{82474e0}). Every arrow is one \texttt{depends\_on} edge of the graph file, pointing from a dependency to the claim that uses it. Click a node for its statement, scope and source files. Trust classes are encoded by tag text, fill and border: \textbf{PAPER} = PROVED HERE at stated scope (solid blue); \textbf{AUTHOR} = author proof, independent review pending (dotted orange); \textbf{COND} = conditional consumer (dashed violet); \textbf{GAP} = OPEN producer (thick dashed red); \textbf{NO-GO} = refuted or bypassed dead end (grey); \textbf{CHECK} = exact computation, self-audit only (dotted green). Terminal target: original unrestricted JC2, status OPEN. Nodes with status PROVED-HERE-with-QUOTED-CHECKED-* use a checked literature input; see their sections.
+};
+\end{tikzpicture}
+\mbox{}\clearpage
+\pdfpagewidth=21cm \pdfpageheight=29.7cm
+\section*{Node catalogue}
+\hyperref[fig:map]{Back to the map.} Statuses are quoted verbatim from the graph file; the map does not promote or demote any claim. Source paths link to the repository at HEAD \texttt{82474e0}.
+\tableofcontents
+\clearpage
+\section{direct-full-carry-residue-inverse}\label{sec:direct-full-carry-residue-inverse}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/full-carry-residue-pairing.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}full-carry-residue-pairing.md}
+
+\textbf{Result:} the full scalar-window moving-root Jacobian is a perfect residue pairing times multiplication by B\_t modulo A\_t; the actual Keller Bezout identity constructs its inverse, including repeated-root and zero-digit strata
+
+\textbf{Boundary:} requires the entire scalar-shape window; local invertibility does not prove global admissibility, and the source direction has nonzero scalar flux
+
+\textbf{Review:} independent-PASS; repeated-root, resultant-zero and scalar-flux controls
+
+\textbf{Depends on:} \hyperref[sec:direct-finite-magnus-window-packet]{direct-finite-magnus-window-packet}
+
+\textbf{Used by:} \hyperref[sec:direct-source-euler-single-mode-exclusion]{direct-source-euler-single-mode-exclusion}, \hyperref[sec:direct-finite-source-initial-fibre-reconstruction]{direct-finite-source-initial-fibre-reconstruction}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-source-euler-single-mode-exclusion}\label{sec:direct-source-euler-single-mode-exclusion}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/source-euler-single-mode-exclusion.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}source-euler-single-mode-exclusion.md}
+
+\textbf{Result:} for p\textgreater{}=2, q\textgreater{}p, p not dividing q and 0\textless{}Delta\textless{}beta, no actual residual packet has only the top noncomposition Magnus exponent; all moving roots and digits are allowed
+
+\textbf{Boundary:} a Magnus-mode restriction, not a digit-count theorem; multiple noncomposition modes are not excluded, and homogeneous rigidity has acknowledged GGV prior art
+
+\textbf{Review:} independent-PASS
+
+\textbf{Depends on:} \hyperref[sec:direct-full-carry-residue-inverse]{direct-full-carry-residue-inverse}, \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}
+
+\textbf{Used by:} \hyperref[sec:direct-multimode-euler-source-ideal-producer]{direct-multimode-euler-source-ideal-producer}
+
+\section{direct-finite-source-initial-fibre-reconstruction}\label{sec:direct-finite-source-initial-fibre-reconstruction}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/initial-fibre-finite-source-reconstruction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}initial-fibre-finite-source-reconstruction.md}
+
+\textbf{Result:} for each tuple, exact source Taylor reconstruction through n+m-1 with declared degree cap m=beta*q, forbidden-coefficient and full marked-ideal tests is necessary and sufficient for a polynomial Keller branch in the stated chart/\allowbreak{}support class
+
+\textbf{Boundary:} the cutoff is source Taylor order at x=1, not endpoint bracket depth; no uniform emptiness of all initial data or unrestricted front-end coverage is proved
+
+\textbf{Review:} independent-PASS after replacing a mislabeled checker control by a genuine Keller automorphism
+
+\textbf{Depends on:} \hyperref[sec:direct-full-carry-residue-inverse]{direct-full-carry-residue-inverse}, \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}
+
+\textbf{Used by:} \hyperref[sec:direct-multimode-euler-source-ideal-producer]{direct-multimode-euler-source-ideal-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-multimode-euler-source-ideal-producer}\label{sec:direct-multimode-euler-source-ideal-producer}
+\textbf{Class:} GAP \quad \textbf{Status (verbatim):} \texttt{OPEN} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/source-euler-finite-reconstruction-20260913.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}source-euler-finite-reconstruction-20260913.md}
+
+\textbf{Missing:} exclude admissible multimode initial data uniformly or obtain actual degree loss using retained Euler forcing, zero center and the exact source-support ideal
+
+\textbf{Boundary:} all packet constants and zero strata remain variables; one rejected initial packet or a full-rank local Jacobian does not discharge this producer
+
+\textbf{Depends on:} \hyperref[sec:direct-source-euler-single-mode-exclusion]{direct-source-euler-single-mode-exclusion}, \hyperref[sec:direct-finite-source-initial-fibre-reconstruction]{direct-finite-source-initial-fibre-reconstruction}, \hyperref[sec:direct-actual-source-residue-rigidity]{direct-actual-source-residue-rigidity}
+
+\section{suffix}\label{sec:suffix}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-reconstructed-standard} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/docs/proof.md}{docs/\allowbreak{}proof.md}
+
+\textbf{Result:} previously recorded finite-etale or mu=1 suffix yields all four polynomial inverse identities
+
+\textbf{Boundary:} no finite-etale or mu=1 producer is supplied by this status
+
+\textbf{Review:} independent-controller-PASS at the conditional four-identity and normalization/\allowbreak{}discriminant scopes; finite-packet-and-suffix-independent-review.md
+
+\textbf{Used by:} \hyperref[sec:terminal-consumer]{terminal-consumer}, \hyperref[sec:direct-cubic-source-period]{direct-cubic-source-period}, \hyperref[sec:direct-cubic-actual-field-trace-polynomial]{direct-cubic-actual-field-trace-polynomial}
+
+\section{terminal-consumer}\label{sec:terminal-consumer}
+\textbf{Class:} COND \quad \textbf{Status (verbatim):} \texttt{CONDITIONAL} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/docs/proof.md}{docs/\allowbreak{}proof.md}
+
+\textbf{Result:} complete polynomial inversion
+
+\textbf{Premise:} unrestricted front-end and residual elimination have been supplied at their actual scopes
+
+\textbf{Depends on:} \hyperref[sec:suffix]{suffix}
+
+\textbf{Used by:} \hyperref[sec:direct-terminal-leverage]{direct-terminal-leverage}
+
+\section{direct-actual-signed-strip-interface}\label{sec:direct-actual-signed-strip-interface}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/unrestricted-minimal-source-front-end.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}unrestricted-minimal-source-front-end.md}
+
+\textbf{Result:} explicit invertible source and target maps give positive unequal primitive two-line multiplicities, q\textgreater{}p\textgreater{}=2 with p not dividing q and arbitrary gcd(p,q), both full rectangles, the signed strip, literal monic depressed A=P and monic B=Q, J\_zt(A,B)=kappa*beta*z\textasciicircum{}(Delta-1), and both exact marked source descent ideals
+
+\textbf{Premise:} an unrestricted polynomial Keller counterexample exists; choose a minimum ordinary-degree-sum representative among all counterexamples
+
+\textbf{Boundary:} existential minimal-counterexample coverage is closed; chart emptiness remains unproved and no coprimality of p,q is inferred
+
+\textbf{Review:} independent-PASS including unrestricted minimality, arbitrary-gcd alignment and signed-strip application
+
+\textbf{Used by:} \hyperref[sec:direct-source-euler-single-mode-exclusion]{direct-source-euler-single-mode-exclusion}, \hyperref[sec:direct-finite-source-initial-fibre-reconstruction]{direct-finite-source-initial-fibre-reconstruction}, \hyperref[sec:direct-actual-target-magnus-contact-budget]{direct-actual-target-magnus-contact-budget}, \hyperref[sec:direct-source-polynomial-key-characteristic-consumer]{direct-source-polynomial-key-characteristic-consumer}, \hyperref[sec:direct-universal-left-face-slope-obstruction]{direct-universal-left-face-slope-obstruction}, \hyperref[sec:direct-full-window-left-face-power]{direct-full-window-left-face-power}, \hyperref[sec:direct-cubic-right-factor-degree-reduction]{direct-cubic-right-factor-degree-reduction}, \hyperref[sec:direct-opposite-terminal-cluster-transfer]{direct-opposite-terminal-cluster-transfer}, \hyperref[sec:direct-finite-magnus-window-packet]{direct-finite-magnus-window-packet}, \hyperref[sec:direct-terminal-leverage]{direct-terminal-leverage}, \hyperref[sec:direct-chart-boundary-rho-countercontrol]{direct-chart-boundary-rho-countercontrol}
+
+\section{direct-full-d-adic-state}\label{sec:direct-full-d-adic-state}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/full-d-adic-block-calculus.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}full-d-adic-block-calculus.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/canonical-d-adic-tail-normal-form.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}canonical-d-adic-tail-normal-form.md}
+
+\textbf{Result:} finite digit state and unique canonical negative blocks; scalar window R\_1 through R\_p
+
+\textbf{Boundary:} later rows are retained and no defect vanishing follows from this state alone
+
+\textbf{Review:} independent-controller-PASS for universal raw blocks and canonical tail; full numerator-degree convergence proved and terminal carry quotient corrected to Q\_1
+
+\textbf{Used by:} \hyperref[sec:direct-finite-magnus-window-packet]{direct-finite-magnus-window-packet}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}, \hyperref[sec:direct-canonical-carry-square-defect-countercontrol]{direct-canonical-carry-square-defect-countercontrol}, \hyperref[sec:direct-endpoint-marked-factor-carry-countercontrol]{direct-endpoint-marked-factor-carry-countercontrol}, \hyperref[sec:direct-carry-corrected-mode-ideal-countercontrol]{direct-carry-corrected-mode-ideal-countercontrol}, \hyperref[sec:direct-formal-magnus-chain-rule-projection]{direct-formal-magnus-chain-rule-projection}
+
+\section{direct-logarithmic-root-cluster-theorem}\label{sec:direct-logarithmic-root-cluster-theorem}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/logarithmic-root-trace-primitive-elimination.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}logarithmic-root-trace-primitive-elimination.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_logarithmic_root_trace.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_logarithmic\_root\_trace.py}
+ (sections 1, 5, 6)
+
+\textbf{Result:} the reduction of the normalized A has only one distinct root; Hensel-cluster traces retain all moving coefficients and repeated roots
+
+\textbf{Premise:} polynomial companions A,B over C((x)), J(A,B)=c/\allowbreak{}x with c nonzero, and a scalar normalization of A monic over C[[x]]
+
+\textbf{Boundary:} rational companions and higher Jacobian poles have exact two-cluster countercontrols; no plane descent follows
+
+\textbf{Review:} independent-PASS; full reconstruction separately replayed by controller
+
+\textbf{Used by:} \hyperref[sec:direct-primitive-full-system-exclusion]{direct-primitive-full-system-exclusion}, \hyperref[sec:direct-low-leading-root-budget]{direct-low-leading-root-budget}
+
+\section{direct-primitive-full-system-exclusion}\label{sec:direct-primitive-full-system-exclusion}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/logarithmic-root-trace-primitive-elimination.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}logarithmic-root-trace-primitive-elimination.md}
+ (sections 2, 3)
+
+\textbf{Result:} no solution exists for any scalar timing, repeated factor or earlier moving H,N,Q,R coefficient; exact full-pair reconstruction gives J(A,B)=3kappa/\allowbreak{}(8x), while its reduction G\textasciicircum{}2 cannot have a single root
+
+\textbf{Premise:} the full primitive saturated 2-to-3 system (S),(J),(L),(D), including uniform w-degree bounds
+
+\textbf{Boundary:} one-root nonprimitive and arbitrary-p:q production remain separate; no timing/\allowbreak{}factor cut or jet normalization is used
+
+\textbf{Review:} independent-PASS
+
+\textbf{Depends on:} \hyperref[sec:direct-logarithmic-root-cluster-theorem]{direct-logarithmic-root-cluster-theorem}
+
+\section{direct-actual-source-residue-rigidity}\label{sec:direct-actual-source-residue-rigidity}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/logarithmic-root-trace-primitive-elimination.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}logarithmic-root-trace-primitive-elimination.md}
+ (sections 4, 5, 6)
+
+\textbf{Result:} polynomial Psi satisfies d(Psi-sQ)=kappa*y*dx on P=s; the leading y-coefficient ratio has zero finite residues, forcing kappa0=0 in the literal chart; Ahat\_0=w\textasciicircum{}(beta*p), Bhat\_0=w\textasciicircum{}(beta*q) uniformly in p,q and their gcd
+
+\textbf{Premise:} actual polynomial Keller P,Q; endpoint conclusion additionally uses the stated integral monic hatted charts of both coordinates with preserved w-degrees
+
+\textbf{Boundary:} endpoint monomials are not global powers; stronger later-resonance divisibilities, finite-packet fixed-field membership and unrestricted front-end coverage are not supplied
+
+\textbf{Review:} independent-PASS, including trace centering corollary
+
+\textbf{Used by:} \hyperref[sec:direct-multimode-euler-source-ideal-producer]{direct-multimode-euler-source-ideal-producer}, \hyperref[sec:direct-consecutive-slope-coprime-exclusion]{direct-consecutive-slope-coprime-exclusion}, \hyperref[sec:direct-actual-source-finite-target-attachment]{direct-actual-source-finite-target-attachment}, \hyperref[sec:direct-universal-left-face-slope-obstruction]{direct-universal-left-face-slope-obstruction}, \hyperref[sec:direct-strict-slope-polynomial-root-producer]{direct-strict-slope-polynomial-root-producer}, \hyperref[sec:direct-immersed-squarefree-keller-reduction]{direct-immersed-squarefree-keller-reduction}, \hyperref[sec:direct-low-leading-root-budget]{direct-low-leading-root-budget}, \hyperref[sec:direct-horizontal-corner-contact]{direct-horizontal-corner-contact}
+
+\section{direct-consecutive-slope-coprime-exclusion}\label{sec:direct-consecutive-slope-coprime-exclusion}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/zero-endpoint-source-consequences.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}zero-endpoint-source-consequences.md}
+ (sections 1)
+
+\textbf{Result:} no polynomial Keller pair satisfies these hypotheses; the zero endpoint makes every free resonance regular and the full Magnus maximal-pole argument propagates regularity to the complete pair
+
+\textbf{Premise:} literal monic depressed signed-strip A, monic B, integral hatted A, beta\textgreater{}=2, Delta=1 and coprime q\textgreater{}p\textgreater{}=1
+
+\textbf{Boundary:} uniform family theorem without a degree cutoff; no noncoprime or Delta\textgreater{}1 exclusion or unrestricted front-end coverage follows
+
+\textbf{Review:} independent-PASS including p=1, n=2 and all zero strata
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-source-residue-rigidity]{direct-actual-source-residue-rigidity}
+
+\section{direct-actual-source-finite-target-attachment}\label{sec:direct-actual-source-finite-target-attachment}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/zero-endpoint-source-consequences.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}zero-endpoint-source-consequences.md}
+ (sections 2, 3)
+
+\textbf{Result:} every generic P=s branch at x=0 has ord\_x y greater than -1 and actual Q regular; escaping branches exist and define actual finite-normalization boundary divisors whose target curves dominate P
+
+\textbf{Premise:} actual polynomial Keller pair with the stated monic integral zero chart and positive leading y-coefficient x exponent
+
+\textbf{Boundary:} no auxiliary field is substituted and no finite target branch is identified with the finite Magnus packet
+
+\textbf{Review:} independent-PASS after explicit normalization-center repair; formal one-variable Newton-Puiseux premise quoted and checked
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-source-residue-rigidity]{direct-actual-source-residue-rigidity}
+
+\textbf{Used by:} \hyperref[sec:direct-integral-source-characteristic]{direct-integral-source-characteristic}, \hyperref[sec:direct-source-polynomial-key-characteristic-consumer]{direct-source-polynomial-key-characteristic-consumer}
+
+\section{direct-integral-source-characteristic}\label{sec:direct-integral-source-characteristic}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/integral-characteristic-magnus-contact.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}integral-characteristic-magnus-contact.md}
+ (sections 2)
+
+\textbf{Result:} the monic characteristic polynomial product(T-Q(x,y\_i)) over P(x,y\_i)=s belongs to C[x,s,T], so actual Q is integral over C[x,P] and P(0,y) is nonconstant
+
+\textbf{Boundary:} arbitrary p:q allowed at the source hypotheses; not polynomial invertibility or integrality of y
+
+\textbf{Review:} independent-PASS
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-source-finite-target-attachment]{direct-actual-source-finite-target-attachment}
+
+\textbf{Used by:} \hyperref[sec:direct-actual-target-magnus-contact-budget]{direct-actual-target-magnus-contact-budget}, \hyperref[sec:direct-universal-left-face-slope-obstruction]{direct-universal-left-face-slope-obstruction}, \hyperref[sec:direct-dc2-full-moment-boundary-transfer]{direct-dc2-full-moment-boundary-transfer}, \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}
+
+\section{direct-actual-target-magnus-contact-budget}\label{sec:direct-actual-target-magnus-contact-budget}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/universal-finite-contact-active-gcd.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}universal-finite-contact-active-gcd.md}
+ (sections 1, 2, 3, 4, 5)
+
+\textbf{Result:} constant-prefix monic refinement without x inversion gives finite contact at every actual x=0 target branch; exact antiderivation removes the -1 coefficient; all infinity inertia indices are divisible by p/\allowbreak{}g and g*Delta-ell0=sum\_E(e\_E-h\_E)*ell\_E is at least one
+
+\textbf{Premise:} arbitrary gcd(p,q), actual primitive monic signed-strip pair and source rectangles; g is the gcd of p and all active pre-scalar Magnus indices
+
+\textbf{Boundary:} every negative/\allowbreak{}zero stratum and later tail remains; finite contact is not packet equality, inertia may exceed p/\allowbreak{}g, and no full reduced source deck is introduced
+
+\textbf{Review:} independent-PASS; constant-prefix and characteristic-ring proofs, original full-root orbit, negative active indices and all residue degrees
+
+\textbf{Depends on:} \hyperref[sec:direct-integral-source-characteristic]{direct-integral-source-characteristic}, \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}
+
+\textbf{Used by:} \hyperref[sec:direct-unrestricted-active-gcd-obstruction]{direct-unrestricted-active-gcd-obstruction}, \hyperref[sec:direct-all-polar-effective-root]{direct-all-polar-effective-root}, \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}
+
+\section{direct-source-polynomial-key-characteristic-consumer}\label{sec:direct-source-polynomial-key-characteristic-consumer}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-with-QUOTED-CHECKED-consumer} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/source-key-polynomial-characteristic-consumer.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}source-key-polynomial-characteristic-consumer.md}
+ (sections 1, 2, 3, 4, 6, 7)
+
+\textbf{Result:} for coprime actual powers p,q the nonnegative-target-power reduction constructs the first key of degree beta*(p*q-p-q)+1; the published two-characteristic-pair contradiction applies for every Delta, and also after an explicitly proved restriction of all active indices to gcd(p,q)*Z
+
+\textbf{Boundary:} published exclusion is prior art; reducing a noncoprime ratio alone does not produce the required smaller Magnus lattice
+
+\textbf{Review:} independent-PASS for the actual polynomial algorithm and primary-source applicability, including effective nonprimitive source exponents
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}, \hyperref[sec:direct-actual-source-finite-target-attachment]{direct-actual-source-finite-target-attachment}
+
+\textbf{Used by:} \hyperref[sec:direct-unrestricted-active-gcd-obstruction]{direct-unrestricted-active-gcd-obstruction}
+
+\section{direct-unrestricted-active-gcd-obstruction}\label{sec:direct-unrestricted-active-gcd-obstruction}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-with-QUOTED-CHECKED-consumer} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/universal-finite-contact-active-gcd.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}universal-finite-contact-active-gcd.md}
+ (sections 5, 6, 7)
+
+\textbf{Result:} any minimal unrestricted counterexample has 1\textless{}=g\textless{}d=gcd(p,q) and g*Delta\textgreater{}=2; all d=1 and all Delta=1 with prime d are excluded uniformly
+
+\textbf{Boundary:} this active-gcd argument alone does not close composite-d Delta=1; the separate left-face theorem excludes all Delta=1, and g is still computed on each actual coefficient stratum
+
+\textbf{Review:} independent-PASS on both contact and maximal-gcd consumer dependencies
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-target-magnus-contact-budget]{direct-actual-target-magnus-contact-budget}, \hyperref[sec:direct-source-polynomial-key-characteristic-consumer]{direct-source-polynomial-key-characteristic-consumer}
+
+\textbf{Used by:} \hyperref[sec:direct-all-polar-effective-root]{direct-all-polar-effective-root}, \hyperref[sec:direct-active-gap-two-finite-source-model]{direct-active-gap-two-finite-source-model}
+
+\section{direct-universal-left-face-slope-obstruction}\label{sec:direct-universal-left-face-slope-obstruction}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/universal-left-face-slope-obstruction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}universal-left-face-slope-obstruction.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_left_face_rational_slice.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_left\_face\_rational\_slice.py}
+ (sections 1, 2, 3, 4, 6, 7)
+
+\textbf{Result:} an actual nonmonomial left face has a rational homogeneous slice and positive weight at most n-m-1; the original source supplies a face with 1\textless{}=beta*h-alpha*e\textless{}=Delta-1, excluding every Delta=1 source pair for arbitrary p,q,d,g
+
+\textbf{Boundary:} positive integer pole resonance is necessary, not sufficient; monomial initial forms and repeated-root resonances survive; no claim of historical novelty or unrestricted inversion
+
+\textbf{Review:} independent-PASS including negative-weight slice existence, every repeated-root resonance and actual-support strictness
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}, \hyperref[sec:direct-actual-source-residue-rigidity]{direct-actual-source-residue-rigidity}, \hyperref[sec:direct-integral-source-characteristic]{direct-integral-source-characteristic}
+
+\textbf{Used by:} \hyperref[sec:direct-delta-two-complete-face-types]{direct-delta-two-complete-face-types}, \hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{direct-gap-two-polynomial-root-and-cubic-slope}
+
+\section{direct-strict-slope-polynomial-root-producer}\label{sec:direct-strict-slope-polynomial-root-producer}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/active-gap-two-finite-source-model.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}active-gap-two-finite-source-model.md}
+ (sections 5, 6)
+
+\textbf{Result:} the actual polynomial part (P\textasciicircum{}(1/\allowbreak{}k))\_+ belongs to C[x,y]; for every actual Delta=1 source pair the primitive root D is polynomial and D(0,y) is constant without any degree-gcd restriction
+
+\textbf{Premise:} leading term of P is x\textasciicircum{}(A*k)y\textasciicircum{}(B*k) and every generic P=s root has pole slope at most H/\allowbreak{}E with B*H-A*E\textless{}E; rectangle only for the x-degree bound
+
+\textbf{Boundary:} equality at the slope threshold admits an x pole; polynomiality on the original plane is not regularity on escaping divisors
+
+\textbf{Review:} independent-PASS including the strict threshold, k=1 and the arbitrary-gcd Delta=1 corollary
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-source-residue-rigidity]{direct-actual-source-residue-rigidity}
+
+\textbf{Used by:} \hyperref[sec:direct-active-gap-two-finite-source-model]{direct-active-gap-two-finite-source-model}, \hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{direct-gap-two-polynomial-root-and-cubic-slope}
+
+\section{direct-full-window-left-face-power}\label{sec:direct-full-window-left-face-power}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/full-window-left-face-power.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}full-window-left-face-power.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_full_window_left_face_power.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_full\_window\_left\_face\_power.py}
+ (sections 1, 1.1, 2, 3, 4, 5, 7)
+
+\textbf{Result:} the exact weighted Jacobian gives a uniform t-order bound beyond K*(p+q-1) for every retained tail row; all active initial powers are rational and F=H\_w\textasciicircum{}(p/\allowbreak{}g) with H\_w explicitly in C[x,y]
+
+\textbf{Premise:} actual source polynomials with the stated leading-y corner and complete pre-scalar window; F=P\_w is the nonmonomial maximal face containing that corner, w=(-e,h), 0\textless{}h\textless{}e and K=beta*h-alpha*e\textgreater{}0
+
+\textbf{Boundary:} the narrow pre-scalar window is proved at literal chart hypotheses and the broader finite-packet module is now separately audited; no later-face, full-P power, Keller mate or degree reduction follows from this face theorem
+
+\textbf{Review:} independent-Astra-max-PASS including the narrow literal-chart window, all retained tail rows, negative active modes and original polynomial descent
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}
+
+\textbf{Used by:} \hyperref[sec:direct-delta-two-complete-face-types]{direct-delta-two-complete-face-types}, \hyperref[sec:direct-horizontal-corner-contact]{direct-horizontal-corner-contact}, \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-delta-two-complete-face-types}\label{sec:direct-delta-two-complete-face-types}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/full-window-left-face-power.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}full-window-left-face-power.md}
+ (sections 6, 7)
+
+\textbf{Result:} exactly two rational face-ODE types have one or two nonzero u levels; both force delta=e-h odd and delta\textbar{}g, and Type II forces delta*v/\allowbreak{}gcd(v,j)\textbar{}g with v=p/\allowbreak{}delta and j=(r-l)/\allowbreak{}delta
+
+\textbf{Premise:} the actual source-corner face and Delta=beta-alpha=2, hence K=1
+
+\textbf{Boundary:} levels are u=x\textasciicircum{}h*y\textasciicircum{}e values, not individual Z roots; this is a necessary actual-source restriction, not an exclusion of all Delta=2 pairs
+
+\textbf{Review:} independent-Astra-max-PASS including the full Type I family, pole cancellations, Type II l=0 and all repeated multiplicities
+
+\textbf{Depends on:} \hyperref[sec:direct-universal-left-face-slope-obstruction]{direct-universal-left-face-slope-obstruction}, \hyperref[sec:direct-full-window-left-face-power]{direct-full-window-left-face-power}
+
+\textbf{Used by:} \hyperref[sec:direct-g2-delta2-higher-root-reduction]{direct-g2-delta2-higher-root-reduction}, \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-all-polar-effective-root}\label{sec:direct-all-polar-effective-root}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/all-polar-window-and-effective-root.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}all-polar-window-and-effective-root.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_general_effective_root.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_general\_effective\_root.py}
+ (sections 1, 2, 3, 4, 6, 7)
+
+\textbf{Result:} at every discrete source valuation with v(x)\textgreater{}=0 and v(P)\textless{}0 the full window propagates and P has an N-th root in the base completion; all first-bounded root clusters have N-divisible multiplicity, giving R=(P\textasciicircum{}(g/\allowbreak{}p))\_+ in C[x,y], deg\_y R=beta*g, deg\_x R\textless{}=alpha*g and deg\_y R(0,y)=ell0
+
+\textbf{Premise:} actual signed-strip source pair and its monic characteristic with the complete constant pre-scalar window; N=p/\allowbreak{}g, with g recomputed on each actual coefficient stratum
+
+\textbf{Boundary:} no root in C(x,y), full-P power, power at v(P)=0, target-field membership, affine Kummer-divisor regularity, polynomial Keller mate or Keller degree reduction follows; source-infinity information is not transferred to another valuation
+
+\textbf{Review:} independent-Astra-max-PASS on separate algebraic and analytic-descent scopes, including v(x)=0, all cluster multiplicities, continuous completion embeddings, both norm directions and the restriction-degree refinement
+
+\textbf{normalization:} R is integral over C[x,P] and P,Q over C[x,R]; the two bases have the same integral closure in C(x,y), with source projection degree beta*p to beta*g, strictly smaller when N\textgreater{}1; (Q\textasciicircum{}(g/\allowbreak{}q))\_+=R+a\_(q-g)/\allowbreak{}(q/\allowbreak{}g)
+
+\textbf{hostile\_control:} a square maximal corner does not suffice, since P=(x*y\textasciicircum{}5-y\textasciicircum{}3)\textasciicircum{}2+y\textasciicircum{}5 has polynomial part x*y\textasciicircum{}5-y\textasciicircum{}3+1/\allowbreak{}(2*x) and later polar initial form 4*W\textasciicircum{}2+1
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-target-magnus-contact-budget]{direct-actual-target-magnus-contact-budget}, \hyperref[sec:direct-unrestricted-active-gcd-obstruction]{direct-unrestricted-active-gcd-obstruction}
+
+\textbf{Used by:} \hyperref[sec:direct-g2-delta2-higher-root-reduction]{direct-g2-delta2-higher-root-reduction}, \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-active-gap-two-finite-source-model}\label{sec:direct-active-gap-two-finite-source-model}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/active-gap-two-finite-source-model.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}active-gap-two-finite-source-model.md}
+ (sections 1, 2, 3, 4, 7)
+
+\textbf{Result:} one escaping E has e=b-1=h+1 and F\_E=C(s,q0) of degree p\_star; constant original-completion prefixes give polynomial P,Q transports and actual target ramification e; R=(P\textasciicircum{}(1/\allowbreak{}p\_star))\_+ is polynomial and P,Q are integral over C[x,R], R is integral over C[x,P], and the same-field finite projection degree strictly falls from beta*p to beta*g
+
+\textbf{Premise:} actual primitive source pair with active g*Delta=2; p\_star=p/\allowbreak{}g, q\_star=q/\allowbreak{}g, a=alpha*g, b=beta*g
+
+\textbf{Boundary:} the compared normalizations are over C[x,P] and C[x,R], not C[P,Q]; no Keller mate or plane automorphism is constructed, no x=infinity place is removed, and primitive D has an E pole when g\textgreater{}1
+
+\textbf{Review:} independent-PASS including full-jet residue-field equality with noncoprime effective degrees and all generic norm conjugates
+
+\textbf{Depends on:} \hyperref[sec:direct-unrestricted-active-gcd-obstruction]{direct-unrestricted-active-gcd-obstruction}, \hyperref[sec:direct-strict-slope-polynomial-root-producer]{direct-strict-slope-polynomial-root-producer}
+
+\textbf{Used by:} \hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{direct-gap-two-polynomial-root-and-cubic-slope}, \hyperref[sec:direct-cubic-right-factor-degree-reduction]{direct-cubic-right-factor-degree-reduction}, \hyperref[sec:direct-complete-cusp-field-exclusions]{direct-complete-cusp-field-exclusions}, \hyperref[sec:direct-cubic-source-period]{direct-cubic-source-period}, \hyperref[sec:direct-cubic-actual-field-trace-polynomial]{direct-cubic-actual-field-trace-polynomial}
+
+\section{direct-gap-two-polynomial-root-and-cubic-slope}\label{sec:direct-gap-two-polynomial-root-and-cubic-slope}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/universal-left-face-slope-obstruction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}universal-left-face-slope-obstruction.md}
+ (sections 4, 5)
+
+\textbf{Result:} every Delta=2 source pair has polynomial primitive root D; the actual active-gap-two leading form further forces g=alpha=1 and beta=3, with R=x*(y\textasciicircum{}3+A*y+B)-c*y+C and c nonzero
+
+\textbf{Boundary:} the active-gap-two model is used only for the cubic-slope conclusion, not all-Delta=2 polynomiality; R need not have a polynomial Keller mate
+
+\textbf{Review:} independent-PASS including original-plane root extraction and the retained rational cubic companion
+
+\textbf{Depends on:} \hyperref[sec:direct-universal-left-face-slope-obstruction]{direct-universal-left-face-slope-obstruction}, \hyperref[sec:direct-strict-slope-polynomial-root-producer]{direct-strict-slope-polynomial-root-producer}, \hyperref[sec:direct-active-gap-two-finite-source-model]{direct-active-gap-two-finite-source-model}
+
+\textbf{Used by:} \hyperref[sec:direct-cubic-right-factor-degree-reduction]{direct-cubic-right-factor-degree-reduction}, \hyperref[sec:direct-immersed-source-cyclic-reduction]{direct-immersed-source-cyclic-reduction}, \hyperref[sec:direct-immersed-squarefree-keller-reduction]{direct-immersed-squarefree-keller-reduction}, \hyperref[sec:direct-cubic-polynomial-slice-obstruction]{direct-cubic-polynomial-slice-obstruction}, \hyperref[sec:direct-balanced-squarefree-gcd-two]{direct-balanced-squarefree-gcd-two}, \hyperref[sec:direct-horizontal-cubic-double-root-exclusion]{direct-horizontal-cubic-double-root-exclusion}, \hyperref[sec:direct-dc2-full-moment-boundary-transfer]{direct-dc2-full-moment-boundary-transfer}
+
+\section{direct-cubic-right-factor-degree-reduction}\label{sec:direct-cubic-right-factor-degree-reduction}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/rational-cubic-right-factor-reduction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}rational-cubic-right-factor-reduction.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_cubic_right_factor_controls.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_cubic\_right\_factor\_controls.py}
+ (sections 1, 2, 3, 4)
+
+\textbf{Result:} every proper rational right factor over C(R) is excluded or, in the quadratic triple-root case, yields a genuine polynomial Keller counterexample with degree sum strictly below 4*(p+q); global minimality therefore forces C(R,P,Q)=C(x,y)
+
+\textbf{Boundary:} no membership R in C(P,Q) or general Jac=w classification follows; the exact original descent ring is retained, and the primitive critical-degree (4,10) control fails that descent
+
+\textbf{Review:} independent-PASS including all cubic multiplicities, rational-generator descent, original polynomiality and global degree-sum minimality
+
+\textbf{Depends on:} \hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{direct-gap-two-polynomial-root-and-cubic-slope}, \hyperref[sec:direct-active-gap-two-finite-source-model]{direct-active-gap-two-finite-source-model}, \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}
+
+\textbf{Used by:} \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}
+
+\section{direct-immersed-source-cyclic-reduction}\label{sec:direct-immersed-source-cyclic-reduction}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped-independent-audit} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/immersed-source-cyclic-keller-reduction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}immersed-source-cyclic-keller-reduction.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_immersed_source_cyclic_reduction.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_immersed\_source\_cyclic\_reduction.py}
+
+\textbf{Result:} constructs full polynomial quotient in u=r+E(w),h=w\textasciicircum{}(beta-1) with constant Jacobian -kappa/\allowbreak{}(beta-1); original pole orbit gives (s-1)*deg(E)\textless{}=beta for s=(beta-1)/\allowbreak{}gcd(beta-1,deg(E)), while E=0 is retained separately
+
+\textbf{Premise:} beta\textgreater{}=3 monic source model r=xy\textasciicircum{}beta+B(y), original rectangles and pure leading x coefficients, literal chart polynomiality, and coprime derivatives of the w=0 parametrization
+
+\textbf{Boundary:} every actual triple-root cubic supplies all premises except immersion; no production of immersion, general monomial-root model or unrestricted JC2 reduction is asserted
+
+\textbf{Review:} two independent-PASS reviews of complete cyclic invariance, composite affine orbit, nontrivial eigencharacter, pole degree, strict ordinary degree and noninvertibility; actual triple-source transfer checked
+
+\textbf{degree:} beta=3 gives at most 3p,3q; beta\textgreater{}=4 gives at most 2p+floor(p/\allowbreak{}(beta-1)),2q+floor(q/\allowbreak{}(beta-1)); a polynomial inverse would make y\textasciicircum{}(-(beta-1)) an original polynomial, so the quotient is a genuine smaller Keller counterexample
+
+\textbf{Depends on:} \hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{direct-gap-two-polynomial-root-and-cubic-slope}, \hyperref[sec:direct-horizontal-cubic-double-root-exclusion]{direct-horizontal-cubic-double-root-exclusion}
+
+\textbf{Used by:} \hyperref[sec:direct-g2-delta2-higher-root-reduction]{direct-g2-delta2-higher-root-reduction}, \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-immersed-squarefree-keller-reduction}\label{sec:direct-immersed-squarefree-keller-reduction}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped-independent-audit} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/nonmonic-immersed-squarefree-keller-reduction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}nonmonic-immersed-squarefree-keller-reduction.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_nonmonic_immersed_reduction.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_nonmonic\_immersed\_reduction.py}
+
+\textbf{Result:} complete parity on the separate coefficient curve produces a proper ORIGINAL rational coefficient subfield; original root-pole budgets and simultaneous centroid translations force its degree to be two and construct P,Q in C[xy\textasciicircum{}3-cy-b/\allowbreak{}y,1/\allowbreak{}y\textasciicircum{}2]
+
+\textbf{Premise:} actual squarefree gap-two cubic source and coprime critical derivatives; leading r coefficients need not be constant
+
+\textbf{Boundary:} together with the cyclic triple-source theorem this excludes every immersed globally minimal gap-two cubic model; cuspidal parametrizations and the general g*Delta\textgreater{}2 producer remain open
+
+\textbf{Review:} independent-PASS of coefficient fixed-field descent, local versus global degree, simultaneous majority-cluster pole removal, all zero multiplicities, affine collapse, quartic centroid term, full polynomial quotient and inverse obstruction
+
+\textbf{degree:} the induced full polynomial pair has Jacobian -kappa/\allowbreak{}2 and degrees at most floor(5p/\allowbreak{}2),floor(5q/\allowbreak{}2), and no polynomial inverse because it would recover 1/\allowbreak{}y\textasciicircum{}2 from original polynomials
+
+\textbf{Depends on:} \hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{direct-gap-two-polynomial-root-and-cubic-slope}, \hyperref[sec:direct-horizontal-cubic-double-root-exclusion]{direct-horizontal-cubic-double-root-exclusion}, \hyperref[sec:direct-actual-source-residue-rigidity]{direct-actual-source-residue-rigidity}
+
+\textbf{Used by:} \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-cubic-polynomial-slice-obstruction}\label{sec:direct-cubic-polynomial-slice-obstruction}
+\textbf{Class:} NO-GO \quad \textbf{Status (verbatim):} \texttt{REFUTED-SCOPED} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/rational-cubic-right-factor-reduction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}rational-cubic-right-factor-reduction.md}
+ (sections 5)
+
+\textbf{Result:} for every R=x*C(y)+B(y) with nonconstant C, no polynomial S has J(R,S) in C\textasciicircum{}times; highest-x cancellation modulo C[R] reduces the equation to C*T'=kappa, impossible in C[y]
+
+\textbf{Boundary:} refutes the polynomial-slice proposal for the actual cubic R, not the original Keller pair; no boundary contradiction or unrestricted inversion follows
+
+\textbf{Review:} independent-PASS including arbitrary B, repeated roots of C and x-degree zero
+
+\textbf{Depends on:} \hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{direct-gap-two-polynomial-root-and-cubic-slope}
+
+\section{direct-g2-delta2-higher-root-reduction}\label{sec:direct-g2-delta2-higher-root-reduction}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/g2-delta2-higher-root-reduction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}g2-delta2-higher-root-reduction.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_g2_delta2_higher_root_reduction.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_g2\_delta2\_higher\_root\_reduction.py}
+
+\textbf{Result:} h*ell0\textless{}=g*K leaves only slopes (alpha,beta)=(1,3),(3,5); both full primitive/\allowbreak{}effective-root forms are explicit; Type I has sole chart pole a/\allowbreak{}w, and a=0 plus immersion produces a noninvertible polynomial Keller pair with degrees at most 3p,3q below 4p,4q
+
+\textbf{Premise:} actual g=2, Delta=2, and g\textless{}gcd(p,q), with arbitrary p,q and all source coefficients retained
+
+\textbf{Boundary:} Type I a!=0 and cuspidal a=0 remain; Type II has compulsory R=-4c\textasciicircum{}3/\allowbreak{}v+H with boundary quadratic coefficient 9c\textasciicircum{}2 and no polynomial-pair descent; no all-g or unrestricted higher-root reduction
+
+\textbf{Review:} independent-Astra-max-PASS; full Type II l=0 support, actual integrality, all-row quotient, ordinary degrees and noninvertibility separately reconstructed
+
+\textbf{Depends on:} \hyperref[sec:direct-delta-two-complete-face-types]{direct-delta-two-complete-face-types}, \hyperref[sec:direct-all-polar-effective-root]{direct-all-polar-effective-root}, \hyperref[sec:direct-horizontal-corner-contact]{direct-horizontal-corner-contact}, \hyperref[sec:direct-immersed-source-cyclic-reduction]{direct-immersed-source-cyclic-reduction}
+
+\textbf{Used by:} \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-low-leading-root-budget}\label{sec:direct-low-leading-root-budget}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/low-leading-root-budget-and-balanced-squarefree.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}low-leading-root-budget-and-balanced-squarefree.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_low_leading_root_budget.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_low\_leading\_root\_budget.py}
+ (sections 1, 2)
+
+\textbf{Result:} maximal poles of order at least one align and are at most d*lambda; centroids are regular if d*lambda\textless{}2; if d*lambda\textless{}=1 all slopes are strictly below one, the actual characteristic is locally integral, and positive lambda forces d*(1-lambda)\textgreater{}=2
+
+\textbf{Premise:} actual polynomial Keller pair with positive x degrees p,q, d=gcd(p,q), and leading multiplicity ratio 0\textless{}=lambda\textless{}1 at a finite y root
+
+\textbf{Boundary:} lambda=0 retained, including trivial degree-one cases; no strict-slope or budget claim for d*lambda\textgreater{}1 and no proper coefficient field is produced
+
+\textbf{Review:} independent-Astra-max-PASS; rational pole slopes, logarithmic normalization, monic specialization, distinct inertia indices and both divisor budgets
+
+\textbf{Depends on:} \hyperref[sec:direct-logarithmic-root-cluster-theorem]{direct-logarithmic-root-cluster-theorem}, \hyperref[sec:direct-actual-source-residue-rigidity]{direct-actual-source-residue-rigidity}
+
+\textbf{Used by:} \hyperref[sec:direct-balanced-squarefree-gcd-two]{direct-balanced-squarefree-gcd-two}
+
+\section{direct-balanced-squarefree-gcd-two}\label{sec:direct-balanced-squarefree-gcd-two}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/low-leading-root-budget-and-balanced-squarefree.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}low-leading-root-budget-and-balanced-squarefree.md}
+ (sections 3, 4)
+
+\textbf{Result:} all half-multiplicity roots are excluded; the complete leading data is (0,3/\allowbreak{}2,3/\allowbreak{}2), C=y\textasciicircum{}3-(3/\allowbreak{}2)*a0\textasciicircum{}2*y and leading x coefficients (y\textasciicircum{}2-a0\textasciicircum{}2)\textasciicircum{}(3p/\allowbreak{}2), gamma*(y\textasciicircum{}2-a0\textasciicircum{}2)\textasciicircum{}(3q/\allowbreak{}2), with a0*gamma nonzero
+
+\textbf{Premise:} actual squarefree cubic source and gcd(p,q)=2, with every zero leading multiplicity retained
+
+\textbf{Boundary:} all asymmetric leading strata are excluded uniformly, but balanced cuspidal coefficients, d\textgreater{}2 and a polynomial Keller quotient remain open
+
+\textbf{Review:} independent-Astra-max-PASS; no immersion or cusp-multiplicity assumption
+
+\textbf{Depends on:} \hyperref[sec:direct-low-leading-root-budget]{direct-low-leading-root-budget}, \hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{direct-gap-two-polynomial-root-and-cubic-slope}, \hyperref[sec:direct-horizontal-corner-contact]{direct-horizontal-corner-contact}, \hyperref[sec:direct-horizontal-cubic-double-root-exclusion]{direct-horizontal-cubic-double-root-exclusion}
+
+\textbf{Used by:} \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-complete-cusp-field-exclusions}\label{sec:direct-complete-cusp-field-exclusions}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/canonical-cusp-field-exclusion.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}canonical-cusp-field-exclusion.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/affine-sheared-ordinary-cusp-field-exclusion.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}affine-sheared-ordinary-cusp-field-exclusion.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_canonical_cusp_field_exclusion.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_canonical\_cusp\_field\_exclusion.py}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_affine_sheared_cusp.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_affine\_sheared\_cusp.py}
+
+\textbf{Result:} no actual source/\allowbreak{}chart Keller target field lies inside any complete canonical consecutive-exponent cusp field; all affine shears of the ordinary cusp are excluded as well, with exact source intersections C[Z,UZ,U\textasciicircum{}2Z] at zero shear and C[H] at nonzero shear
+
+\textbf{Boundary:} no complete global intermediate field is manufactured from an arbitrary local cusp, derivative gcd or finite jet; no arbitrary cusp elimination or Keller reduction follows
+
+\textbf{Review:} independent-Astra-max-PASS for both complete-field theorems and all parameter strata; finite normal-ring descent and full tied-valuation cancellation audited
+
+\textbf{Depends on:} \hyperref[sec:direct-active-gap-two-finite-source-model]{direct-active-gap-two-finite-source-model}
+
+\textbf{Used by:} \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}
+
+\section{direct-cubic-source-period}\label{sec:direct-cubic-source-period}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/cubic-source-period-and-target-moments.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}cubic-source-period-and-target-moments.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_cubic_source_period.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_cubic\_source\_period.py}
+
+\textbf{Result:} on the actual cubic surface, H*dx wedge dy is globally exact iff L\_c(H)=0; all target polynomials have zero period while L\_c(R)=c\textasciicircum{}2/\allowbreak{}2, so R is not in C(P,Q)
+
+\textbf{Boundary:} period-kernel multiplication/\allowbreak{}localization and automatic quotients are refuted by source-owned non-Keller controls; this anti-descent is not arbitrary cusp attachment or a contradiction
+
+\textbf{Review:} independent-Astra-max-PASS; exact two-chart primitives, compact-cycle oracle, original flat intersection and both residue-order branches
+
+\textbf{Depends on:} \hyperref[sec:direct-active-gap-two-finite-source-model]{direct-active-gap-two-finite-source-model}, \hyperref[sec:suffix]{suffix}
+
+\textbf{Used by:} \hyperref[sec:direct-cubic-actual-field-trace-polynomial]{direct-cubic-actual-field-trace-polynomial}
+
+\section{direct-cubic-actual-field-trace-polynomial}\label{sec:direct-cubic-actual-field-trace-polynomial}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/cubic-actual-field-trace-polynomial.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}cubic-actual-field-trace-polynomial.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_cubic_actual_field_trace.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_cubic\_actual\_field\_trace.py}
+
+\textbf{Result:} N is open in the actual finite normalization; Tr(y\textasciicircum{}k)=G\_(y\textasciicircum{}k)(P,Q), Tr(y)=0, and y has primitive equation Gamma*Y\textasciicircum{}mu+A\_2*Y\textasciicircum{}(mu-2)+...+A\_mu with target-polynomial coefficient bounds deg\_Q\textless{}=p-1, deg\_P\textless{}=q-1 and both bounds one smaller for A\_2
+
+\textbf{Premise:} actual triple-root cubic with primitive boundary parametrization (f,g), pure leading x edges and full source/\allowbreak{}chart polynomiality
+
+\textbf{Boundary:} finite V is not finite N; maximal cusp degree forces nonfiniteness rather than contradiction; additional opposite factors and finite-Q ramification cannot be dropped
+
+\textbf{Review:} independent-Astra-max-PASS; both source projections, global target primes, primitive y, all norm factors and geometric missing-point weights
+
+\textbf{norm:} A\_mu is the finite-line image equation times every missing-prime factor with its full positive valuation and residue-degree exponent
+
+\textbf{conditional:} ONLY if N is finite over the target, mu=3+deg gcd(f',g') and deg gcd(f',g')\textless{}=p-2
+
+\textbf{Depends on:} \hyperref[sec:direct-cubic-source-period]{direct-cubic-source-period}, \hyperref[sec:direct-active-gap-two-finite-source-model]{direct-active-gap-two-finite-source-model}, \hyperref[sec:direct-dc2-full-moment-boundary-transfer]{direct-dc2-full-moment-boundary-transfer}, \hyperref[sec:suffix]{suffix}
+
+\textbf{Used by:} \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}
+
+\section{direct-opposite-terminal-cluster-transfer}\label{sec:direct-opposite-terminal-cluster-transfer}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-with-QUOTED-CHECKED-input} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/opposite-terminal-cluster-and-simple-face-exclusion.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}opposite-terminal-cluster-and-simple-face-exclusion.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_opposite_terminal_clusters.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_opposite\_terminal\_clusters.py}
+
+\textbf{Result:} in an actual escaping first-bounded constant-prefix chart, finite Q on one generic P branch forces whole-chart regularity and residue P-degree divisible by deg(P)/\allowbreak{}gcd(deg(P),deg(Q)); a simple polar root has forbidden polynomial graph at K\textgreater{}0, impossible residue at K=0, or a retained Q pole at K\textless{}0
+
+\textbf{Boundary:} covers original x-polar v(P)=0 charts without borrowing the x-nonnegative all-polar theorem; no power or active-gcd conclusion is inferred; repeated and allowed-degree clusters remain, and the degree-loss-one first-corner corollary is already banked face-power algebra
+
+\textbf{Review:} independent-Astra-max-PASS; primary published theorem, affine source adapter, nonprimitive parametrizations, symbolic-target Hensel descent and equality residue
+
+\textbf{external\_premise:} Nguyen Van Chau, Non-proper value set and the Jacobian condition, Theorem 1, Ann. Polon. Math. 84 (2004), 203-210, DOI 10.4064/\allowbreak{}ap84-3-2; original ordinary-degree ratio verified after generic invertible linear source change
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}
+
+\textbf{Used by:} \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}
+
+\section{operator-rank-one-gaussian-defect-bound}\label{sec:operator-rank-one-gaussian-defect-bound}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/rank-one-gaussian-defect-bound.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}rank-one-gaussian-defect-bound.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_rank_one_gaussian_defect.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_rank\_one\_gaussian\_defect.py}
+
+\textbf{Result:} top cohomology of epsilon*D1-(P-a), D2-lambda on the actual defect has rank at least b1(C\_a), and at least b1(C\_a)+m-1 for nonzero lambda on a connected actual fiber of Q-degree m
+
+\textbf{Premise:} actual commuting polynomial Keller frame on S and defect N=S/\allowbreak{}C[P,Q]; epsilon indeterminate, lambda fixed complex or separately independent
+
+\textbf{Boundary:} a negative constraint on automatic rank-one acyclicity, not an adapted-slice or mu=1 producer; no every-value or moving-parameter specialization, and all finite-Q punctures remain
+
+\textbf{Review:} independent-Astra-max-PASS; formal-to-rational independence, full puncture index and exact parameter scope
+
+\section{direct-horizontal-corner-contact}\label{sec:direct-horizontal-corner-contact}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/horizontal-corner-comparison.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}horizontal-corner-comparison.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_horizontal_corner_comparison.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_horizontal\_corner\_comparison.py}
+ (sections 1, 2, 3, 4, 5)
+
+\textbf{Result:} for alpha=1 the common coefficient ring gives b\_r-a\_r in (1/\allowbreak{}y)\textasciicircum{}(beta*(p+r)-1)*C[[1/\allowbreak{}y]], so b\_r=a\_r for r\textgreater{}1-p and a\_(1-p)=kappa*tau/\allowbreak{}p; horizontal Kummer degree h divides p and all higher active indices, while nonmonomial C forces the bottom mode nonzero and g=1
+
+\textbf{Boundary:} h=1 does not force tau=0; no full-P power, squarefree or triple-cubic exclusion, polynomial mate or Keller degree reduction; the rational-only reciprocal-differential controls have unbounded Kummer genus
+
+\textbf{Review:} independent-PASS including both formal embeddings, exact contact exponent, source depression, infinity constant, all Kummer degrees and zero strata
+
+\textbf{input\_scope:} only the independently reconstructed literal pre-scalar window in section 1.1 of the face-power note is used, not its face-power conclusion or the broad finite-Magnus module
+
+\textbf{opposite\_edge:} alpha\textgreater{}1 or g\textgreater{}1 forces [x\textasciicircum{}(alpha*p)]P=y\textasciicircum{}(beta*p) and [x\textasciicircum{}(alpha*q)]Q=y\textasciicircum{}(beta*q)
+
+\textbf{Depends on:} \hyperref[sec:direct-full-window-left-face-power]{direct-full-window-left-face-power}, \hyperref[sec:direct-actual-source-residue-rigidity]{direct-actual-source-residue-rigidity}
+
+\textbf{Used by:} \hyperref[sec:direct-g2-delta2-higher-root-reduction]{direct-g2-delta2-higher-root-reduction}, \hyperref[sec:direct-balanced-squarefree-gcd-two]{direct-balanced-squarefree-gcd-two}, \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-horizontal-cubic-double-root-exclusion}\label{sec:direct-horizontal-cubic-double-root-exclusion}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-with-QUOTED-CHECKED-arithmetic} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/horizontal-cubic-double-root-exclusion.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}horizontal-cubic-double-root-exclusion.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_horizontal_cubic_controls.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_horizontal\_cubic\_controls.py}
+ (sections 1, 2, 3, 4, 5)
+
+\textbf{Result:} the horizontal first scalar gives a polynomial R\_h=tau*C-y/\allowbreak{}2 with nonnegative rational residues of (R\_h'-1)/\allowbreak{}R\_h for C=(A\textasciicircum{}(1/\allowbreak{}p))\_+; the full rational group of Y\textasciicircum{}2=X\textasciicircum{}3+1 excludes double-plus-simple C, and literal coefficient extraction identifies C with the actual constructed cubic
+
+\textbf{Premise:} original polynomial Keller pair, p=deg\_x P\textgreater{}=1, and monic depressed leading coefficient A(y)=[x\textasciicircum{}p]P of degree 3p; the graph dependency supplies only the source-model application
+
+\textbf{Boundary:} no global minimality or right-factor premise is needed for this exclusion; squarefree and triple-root scalar controls survive, no polynomial slice or smaller Keller pair is constructed, and g*Delta\textgreater{}2 remains separate
+
+\textbf{Review:} independent-Astra-max-PASS including all Kummer degrees, zero multiplicities, rationality of the scale, literal cubic attachment and unconditional rank certification
+
+\textbf{external\_premise:} LMFDB 36.a4 has full rational group Z/\allowbreak{}6 generated by (2,3); controller and reviewer reproduced PARI ellrank bounds [0,0] and the complete torsion group without BSD
+
+\textbf{Depends on:} \hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{direct-gap-two-polynomial-root-and-cubic-slope}
+
+\textbf{Used by:} \hyperref[sec:direct-immersed-source-cyclic-reduction]{direct-immersed-source-cyclic-reduction}, \hyperref[sec:direct-immersed-squarefree-keller-reduction]{direct-immersed-squarefree-keller-reduction}, \hyperref[sec:direct-balanced-squarefree-gcd-two]{direct-balanced-squarefree-gcd-two}, \hyperref[sec:direct-dc2-full-moment-boundary-transfer]{direct-dc2-full-moment-boundary-transfer}, \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}
+
+\section{direct-finite-magnus-window-packet}\label{sec:direct-finite-magnus-window-packet}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/finite-magnus-transverse-packet.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}finite-magnus-transverse-packet.md}
+ (sections 1, 2, 3)
+
+\textbf{Result:} root-coordinate differentiation and source covariance construct U\_box=sum(r=-p..q)a\_r*P\textasciicircum{}(r/\allowbreak{}p), with polynomial part B and the complete nonzero scalar window; arbitrary moving D and all digit zero/\allowbreak{}discriminant strata are retained
+
+\textbf{Boundary:} U\_box is a replacement scalar-window representative, not a proof that arbitrary lower completion coefficients vanish or keep their old pole budgets
+
+\textbf{Review:} independent-controller-PASS for complete literal extraction, source covariance, free a\_(-p), scalar shape and retained lower completion
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}, \hyperref[sec:direct-full-d-adic-state]{direct-full-d-adic-state}
+
+\textbf{Used by:} \hyperref[sec:direct-full-carry-residue-inverse]{direct-full-carry-residue-inverse}, \hyperref[sec:direct-finite-magnus-integral-source-cover]{direct-finite-magnus-integral-source-cover}, \hyperref[sec:dead-end-arbitrary-completion-algebraicity-prerequisite]{dead-end-arbitrary-completion-algebraicity-prerequisite}, \hyperref[sec:direct-moving-spectral-kummer-nonsquare-countercontrol]{direct-moving-spectral-kummer-nonsquare-countercontrol}
+
+\section{direct-finite-magnus-integral-source-cover}\label{sec:direct-finite-magnus-integral-source-cover}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/finite-magnus-transverse-packet.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}finite-magnus-transverse-packet.md}
+ (sections 4)
+
+\textbf{Result:} V=P*U\_box is integral over C[P,Q]; the literal cover Y\textasciicircum{}p=P is Eisenstein over C(x,y), smooth and normal, with fixed field C(x,y), group mu\_p, and affine branch support P=0
+
+\textbf{Boundary:} regularity on this cover is not membership in its original-source fixed field
+
+\textbf{Review:} independent-controller-PASS for original-field Eisenstein degree, smooth cover, integral packet and exact fixed group
+
+\textbf{Depends on:} \hyperref[sec:direct-finite-magnus-window-packet]{direct-finite-magnus-window-packet}
+
+\textbf{Used by:} \hyperref[sec:direct-finite-transverse-pole-detector]{direct-finite-transverse-pole-detector}, \hyperref[sec:direct-norm-v-pq-not-degree-descent]{direct-norm-v-pq-not-degree-descent}, \hyperref[sec:direct-g1-one-generator-transverse-discriminant]{direct-g1-one-generator-transverse-discriminant}, \hyperref[sec:dead-end-unknown-cover-for-finite-packet]{dead-end-unknown-cover-for-finite-packet}
+
+\section{direct-finite-transverse-pole-detector}\label{sec:direct-finite-transverse-pole-detector}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/finite-magnus-transverse-packet.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}finite-magnus-transverse-packet.md}
+ (sections 5)
+
+\textbf{Result:} for K=floor(q/\allowbreak{}p)+2, one-DVR regularity of D\_P\textasciicircum{}K(V) is equivalent to V in C[P] and to original-source field membership; K=3 for p\textless{}q\textless{}2p
+
+\textbf{Boundary:} the exact diagonal detector does not prove that the residual ideal implies its regularity premise
+
+\textbf{Review:} independent-controller-PASS for exact falling factors, distinct negative valuations and equivalent one-divisor/\allowbreak{}field tests
+
+\textbf{Depends on:} \hyperref[sec:direct-finite-magnus-integral-source-cover]{direct-finite-magnus-integral-source-cover}
+
+\textbf{Used by:} \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}
+
+\section{direct-norm-v-pq-not-degree-descent}\label{sec:direct-norm-v-pq-not-degree-descent}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/norm-v-pq-not-degree-descent.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}norm-v-pq-not-degree-descent.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_norm_v_pq_not_degree_descent.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_norm\_v\_pq\_not\_degree\_descent.py}
+
+\textbf{Result:} for gcd(p,q)=1 the norm of V-PQ has exact leading t-degree (p-1)(n+m)+1, which is greater than both coordinate degrees; its polynomial Q\textasciicircum{}p coefficient is (-P)\textasciicircum{}p and its zero stratum is F(0,Q)=a\_(-p)\textasciicircum{}p
+
+\textbf{Boundary:} norm support cancellation is not a decreasing original-plane degree invariant; no Keller replacement or universal P-division follows
+
+\textbf{Depends on:} \hyperref[sec:direct-finite-magnus-integral-source-cover]{direct-finite-magnus-integral-source-cover}
+
+\section{direct-dc2-full-moment-boundary-transfer}\label{sec:direct-dc2-full-moment-boundary-transfer}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped-independent-audit} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/dc2-full-moment-boundary-transfer.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}dc2-full-moment-boundary-transfer.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_delta2_cubic_boundary_discriminator.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_delta2\_cubic\_boundary\_discriminator.py}
+
+\textbf{Result:} every actual finite-valued escaping divisor maps to a component of the reduced full-moment support; in the active cubic sector the split marked residue layer is explicit, and the triple-root original-y trace is kappa*dy/\allowbreak{}y, forcing an opposite missing residue at x=infinity,y=0
+
+\textbf{Boundary:} at a residue-contributing opposite place `(p-1)r+2b+l\textless{}=0`; exact equality includes a subleading unit index j\textgreater{}=0; regular R forces polar Q, while finite Q leaves polar R and polar x, so no transverse regularity, proper factor, degree reduction, or general g*Delta\textgreater{}2 exclusion follows from the trace
+
+\textbf{external\_dependency:} the reviewed full-moment boundary theorem at itpplasma/\allowbreak{}dc2@982f7b2537c2f74a0a0ba3b9c33d35c1bf9a36cf
+
+\textbf{obstruction:} the integralized Magnus principal part is C[P]-torsion while the horizontal full-moment target is C[P]-torsion-free; only the unmarked z\textasciicircum{}(-1) packet moment cancels under conjugate trace, while distinct target poles retain the full z-dependent witness, so no direct module identification exists
+
+\textbf{Depends on:} \hyperref[sec:direct-integral-source-characteristic]{direct-integral-source-characteristic}, \hyperref[sec:direct-gap-two-polynomial-root-and-cubic-slope]{direct-gap-two-polynomial-root-and-cubic-slope}, \hyperref[sec:direct-horizontal-cubic-double-root-exclusion]{direct-horizontal-cubic-double-root-exclusion}
+
+\textbf{Used by:} \hyperref[sec:direct-cubic-actual-field-trace-polynomial]{direct-cubic-actual-field-trace-polynomial}, \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}
+
+\section{direct-residual-transverse-regularity-producer}\label{sec:direct-residual-transverse-regularity-producer}
+\textbf{Class:} GAP \quad \textbf{Status (verbatim):} \texttt{OPEN} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/finite-magnus-transverse-packet.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}finite-magnus-transverse-packet.md}
+ (sections 6, 7)
+
+\textbf{Missing:} derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, general polynomial effective root, all-polar local roots and common-corner restrictions; for g*Delta=2 the squarefree or triple-root cubic also has C(R,P,Q)=C(x,y), which does not put R in the target field
+
+\textbf{Minimal missing lemma:} exclude or genuinely reduce arbitrary cuspidal triple-root and squarefree models, with only balanced squarefree leading data at d=2; complete cusp factors are excluded but not produced from arbitrary cusps; outside cubics the g=2,Delta=2 immersed a=0 reduction leaves its simple-pole and cuspidal strata
+
+\textbf{Boundary:} every residual family has a polynomial effective root, but source projections, periods, primitive trace equations and opposite-cluster degree restrictions do not close the arbitrary-parameter producer or supply an affine Kummer-divisor bound
+
+\textbf{Falsifier:} the genuine automorphism P=x+y\textasciicircum{}n,Q=y+P\textasciicircum{}k has a finite integral packet but a transverse pole; a proof omitting residual degree/\allowbreak{}endpoint distinctions is invalid
+
+\textbf{Execution:} primary-global-proof-task
+
+\textbf{conductor\_obstruction:} cubic-target-ring-descent-obstruction.md closes the conductor route at the target-ring bridge; finite C[x,R]-order data and its different do not imply R in C[P,Q], R in Frac(C[P,Q]), or target properness
+
+\textbf{finite\_target\_obstruction:} in the actual cubic model the w=1/\allowbreak{}y valuation has v(x)=2, v(R)=0, v(y)=-1 while P,Q are integral over C[x,R], so C[x,y] is not finite over C[P,Q,R]; quasi-finite unramified birationality cannot be upgraded to properness here
+
+\textbf{boundary\_transfer\_obstruction:} source-infinity and endpoint orders do not imply v\_E(D\_P\textasciicircum{}K(V))\textgreater{}=0 at the affine Kummer divisor over P=0; the auxiliary P=u*v-1 control has positive boundary orders and v\_E(D\_P\textasciicircum{}K(Y))=1-p*K\textless{}0
+
+\textbf{affine\_modification\_obstruction:} reviewed surface N=C[x,xy,xy\textasciicircum{}2,xy\textasciicircum{}3-cy] has div\_N(x)=F+2E, Cl(N)=Z[E], and K\_N\textasciitilde{}E matching div\_N(dP wedge dQ)=E; class balance supplies no cubic contradiction
+
+\textbf{full\_moment\_frontier:} direct Magnus module identification remains impossible by C[P]-torsion; actual reciprocal-source traces now give a primitive y equation with all missing-prime factors, while opposite first-bounded and simple-root charts have exact restrictions; eliminate surviving repeated/\allowbreak{}Q-polar configurations or construct a full smaller Keller pair
+
+\textbf{Depends on:} \hyperref[sec:direct-finite-transverse-pole-detector]{direct-finite-transverse-pole-detector}, \hyperref[sec:direct-integral-source-characteristic]{direct-integral-source-characteristic}, \hyperref[sec:direct-actual-target-magnus-contact-budget]{direct-actual-target-magnus-contact-budget}, \hyperref[sec:direct-full-window-left-face-power]{direct-full-window-left-face-power}, \hyperref[sec:direct-delta-two-complete-face-types]{direct-delta-two-complete-face-types}, \hyperref[sec:direct-all-polar-effective-root]{direct-all-polar-effective-root}, \hyperref[sec:direct-horizontal-corner-contact]{direct-horizontal-corner-contact}, \hyperref[sec:direct-cubic-right-factor-degree-reduction]{direct-cubic-right-factor-degree-reduction}, \hyperref[sec:direct-horizontal-cubic-double-root-exclusion]{direct-horizontal-cubic-double-root-exclusion}, \hyperref[sec:direct-immersed-source-cyclic-reduction]{direct-immersed-source-cyclic-reduction}, \hyperref[sec:direct-immersed-squarefree-keller-reduction]{direct-immersed-squarefree-keller-reduction}, \hyperref[sec:direct-dc2-full-moment-boundary-transfer]{direct-dc2-full-moment-boundary-transfer}, \hyperref[sec:direct-g2-delta2-higher-root-reduction]{direct-g2-delta2-higher-root-reduction}, \hyperref[sec:direct-balanced-squarefree-gcd-two]{direct-balanced-squarefree-gcd-two}, \hyperref[sec:direct-complete-cusp-field-exclusions]{direct-complete-cusp-field-exclusions}, \hyperref[sec:direct-cubic-actual-field-trace-polynomial]{direct-cubic-actual-field-trace-polynomial}, \hyperref[sec:direct-opposite-terminal-cluster-transfer]{direct-opposite-terminal-cluster-transfer}
+
+\textbf{Used by:} \hyperref[sec:direct-terminal-leverage]{direct-terminal-leverage}
+
+\section{direct-coupled-source-digit-producer}\label{sec:direct-coupled-source-digit-producer}
+\textbf{Class:} GAP \quad \textbf{Status (verbatim):} \texttt{OPEN} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/top-layer-linearized-carry-kernel.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}top-layer-linearized-carry-kernel.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/g0-newton-magnus-bifiltration.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}g0-newton-magnus-bifiltration.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/scalar-carry-flux-invariant.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}scalar-carry-flux-invariant.md}
+
+\textbf{Missing:} uniform scalar-flux exclusion or degree loss for the explicit multimode source ideal with all moving-D, endpoint, singular and zero/\allowbreak{}discriminant strata; full-window source-line kernel is now proved
+
+\textbf{Boundary:} the primitive full-system and active-gcd family exclusions do not close arbitrary noncoprime production
+
+\textbf{Execution:} independent-producer-route
+
+\textbf{primitive\_closure:} direct-primitive-full-system-exclusion closes the complete stated primitive saturated system
+
+\textbf{source\_family\_closure:} the active-gcd consumer excludes all d=1 and the universal left-face theorem excludes every Delta=1, with no component-degree gcd restriction
+
+\textbf{produced\_source\_input:} kappa0=0, monomial endpoints, 1\textless{}=g\textless{}d, Delta\textgreater{}=2, all-polar local roots and R=(P\textasciicircum{}(g/\allowbreak{}p))\_+ in C[x,y] with the same finite source normalization; alpha\textgreater{}1 or g\textgreater{}1 forces pure opposite leading edges; every Delta=2 has a polynomial primitive root and the two classified face types, while active gap two has only squarefree or triple-root cubic models with C(R,P,Q)=C(x,y)
+
+\textbf{immersed\_cubic\_exclusion:} both actual cubic strata admit a constructed genuine Keller degree reduction when their escaping parametrization is immersed; global minimality therefore forces a common critical derivative zero, without excluding the remaining cuspidal source ideal
+
+\textbf{new\_family\_restrictions:} squarefree d=2 has only balanced leading multiplicities (0,3/\allowbreak{}2,3/\allowbreak{}2); actual g=2,Delta=2 has exactly two complete root shapes and a produced genuine reduction on its immersed a=0 Type I stratum; remaining coefficients and all other families stay in the producer
+
+\textbf{cubic\_flux\_control:} in the surviving cubic chart the actual source equations retain b\_(1-n)=-kappa*z\textasciicircum{}2/\allowbreak{}(2*p), R\_p=kappa*z\textasciicircum{}2*t/\allowbreak{}(2*p)+rho, and nonzero flux z\textasciicircum{}(-1)J\_(z,t)(A,B)=3*kappa on all zero/\allowbreak{}repeated/\allowbreak{}discriminant strata; endpoint valuation does not annihilate it
+
+\textbf{coefficient\_forcing\_obstruction:} in the cubic specialization the exact moving-D rows reduce to H*((n-k)u\_k)=N*sigma*e\_last-S\_force and H*(N*z*u\_k'-Delta*(n-k)*u\_k)=Delta*S\_force; invertible H absorbs the retained multimode forcing, while Rhat has the admissible -c*X*W term, so no S\_force=0 theorem follows
+
+\textbf{higher\_marked\_obstruction:} Rhat has m=(X,W)-order two, so Rhat\textasciicircum{}p and Rhat\textasciicircum{}q already lie in the required marked ideals; the r=-p mode is invisible to F\_1,...,F\_(n-1) and the polynomial part, leaving rho=a\_(-p) free; no universal marked-ideal containment forces S\_force=0 or degree loss
+
+\textbf{Depends on:} \hyperref[sec:direct-full-d-adic-state]{direct-full-d-adic-state}, \hyperref[sec:direct-full-carry-residue-inverse]{direct-full-carry-residue-inverse}, \hyperref[sec:direct-finite-source-initial-fibre-reconstruction]{direct-finite-source-initial-fibre-reconstruction}, \hyperref[sec:direct-full-window-left-face-power]{direct-full-window-left-face-power}, \hyperref[sec:direct-delta-two-complete-face-types]{direct-delta-two-complete-face-types}, \hyperref[sec:direct-all-polar-effective-root]{direct-all-polar-effective-root}, \hyperref[sec:direct-horizontal-corner-contact]{direct-horizontal-corner-contact}, \hyperref[sec:direct-horizontal-cubic-double-root-exclusion]{direct-horizontal-cubic-double-root-exclusion}, \hyperref[sec:direct-immersed-source-cyclic-reduction]{direct-immersed-source-cyclic-reduction}, \hyperref[sec:direct-immersed-squarefree-keller-reduction]{direct-immersed-squarefree-keller-reduction}, \hyperref[sec:direct-g2-delta2-higher-root-reduction]{direct-g2-delta2-higher-root-reduction}, \hyperref[sec:direct-balanced-squarefree-gcd-two]{direct-balanced-squarefree-gcd-two}
+
+\textbf{Used by:} \hyperref[sec:direct-terminal-leverage]{direct-terminal-leverage}
+
+\section{direct-g1-one-generator-transverse-discriminant}\label{sec:direct-g1-one-generator-transverse-discriminant}
+\textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{CONDITIONAL-AUTHOR-PROOF-review-pending} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/g0-g1-vertical-kernel-invariant.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}g0-g1-vertical-kernel-invariant.md}
+
+\textbf{Result:} previously recorded derivation-stable discriminant consumer forces V in C[P]
+
+\textbf{Premise:} D\_P(V) belongs to C[P,Q,V]; V is the new integral generator, not an assumed integral arbitrary completion
+
+\textbf{Boundary:} order stability is still unproved; the bounded detector is an alternative smaller local interface
+
+\textbf{Depends on:} \hyperref[sec:direct-finite-magnus-integral-source-cover]{direct-finite-magnus-integral-source-cover}
+
+\section{dead-end-arbitrary-completion-algebraicity-prerequisite}\label{sec:dead-end-arbitrary-completion-algebraicity-prerequisite}
+\textbf{Class:} NO-GO \quad \textbf{Status (verbatim):} \texttt{SOFT-DEAD-END-BYPASSED} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/finite-magnus-transverse-packet.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}finite-magnus-transverse-packet.md}
+ (sections 2, 3)
+
+\textbf{Result:} algebraicity of every arbitrary completion is unnecessary to preserve and attack the scalar carrier
+
+\textbf{reopen\_when:} a genuinely different argument needs later prescribed completion data and proves why the finite representative cannot replace it
+
+\textbf{Depends on:} \hyperref[sec:direct-finite-magnus-window-packet]{direct-finite-magnus-window-packet}
+
+\section{dead-end-unknown-cover-for-finite-packet}\label{sec:dead-end-unknown-cover-for-finite-packet}
+\textbf{Class:} NO-GO \quad \textbf{Status (verbatim):} \texttt{SOFT-DEAD-END-BYPASSED} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/finite-magnus-transverse-packet.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}finite-magnus-transverse-packet.md}
+ (sections 4)
+
+\textbf{Result:} unknown auxiliary fixed-group and interior-different setup tasks are discharged for the explicit Y\textasciicircum{}p=P packet
+
+\textbf{Boundary:} original-plane invariance is still OPEN; old arbitrary-vertical-cover hostile controls remain correct at their broader scopes
+
+\textbf{Depends on:} \hyperref[sec:direct-finite-magnus-integral-source-cover]{direct-finite-magnus-integral-source-cover}
+
+\section{dead-end-integrality-implies-transverse-regularity}\label{sec:dead-end-integrality-implies-transverse-regularity}
+\textbf{Class:} NO-GO \quad \textbf{Status (verbatim):} \texttt{REFUTED-SCOPED} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/finite-magnus-transverse-packet.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}finite-magnus-transverse-packet.md}
+ (sections 6)
+
+\textbf{Result:} actual automorphisms with finite Magnus packets and integral V can have nonzero transverse poles
+
+\textbf{Dead end:} HARD
+
+\textbf{reopen\_when:} a new argument explicitly uses residual hypotheses absent from that automorphism control
+
+\section{dead-end-first-derivative-regularity-substitution}\label{sec:dead-end-first-derivative-regularity-substitution}
+\textbf{Class:} NO-GO \quad \textbf{Status (verbatim):} \texttt{REFUTED-SCOPED} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/finite-magnus-transverse-packet.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}finite-magnus-transverse-packet.md}
+ (sections 6)
+
+\textbf{Result:} Y\textasciicircum{}2=P,V=Y\textasciicircum{}5 has regular first and second derivatives but third derivative 15/\allowbreak{}(8Y); generator regularity is not order stability
+
+\textbf{Dead end:} HARD
+
+\section{dead-end-seidenberg-algebraic-field-extension}\label{sec:dead-end-seidenberg-algebraic-field-extension}
+\textbf{Class:} NO-GO \quad \textbf{Status (verbatim):} \texttt{REFUTED-SCOPED} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/finite-magnus-transverse-packet.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}finite-magnus-transverse-packet.md}
+ (sections 6, 8)
+
+\textbf{Result:} Seidenberg concerns normalization in the same quotient field of an already stable ring; Y\textasciicircum{}p=P immediately refutes automatic transverse stability in a larger algebraic field
+
+\textbf{Dead end:} HARD
+
+\textbf{reopen\_when:} a derivation-stable order with the required quotient field has first been constructed
+
+\section{dead-end-order-discriminant-equals-branch-support}\label{sec:dead-end-order-discriminant-equals-branch-support}
+\textbf{Class:} NO-GO \quad \textbf{Status (verbatim):} \texttt{REFUTED-SCOPED} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/finite-magnus-transverse-packet.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}finite-magnus-transverse-packet.md}
+ (sections 6)
+
+\textbf{Result:} V=Y(P-a)\textasciicircum{}M,Y\textasciicircum{}2=P has arbitrary interior discriminant multiplicity from the order index, not normalized ramification
+
+\textbf{Dead end:} HARD
+
+\section{global-producer}\label{sec:global-producer}
+\textbf{Class:} GAP \quad \textbf{Status (verbatim):} \texttt{OPEN} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/docs/same-normalization-contact-compatibility.md}{docs/\allowbreak{}same-normalization-contact-compatibility.md}
+
+\textbf{Missing:} new strict invariant on the fixed original Keller map beyond the already balanced boundary/\allowbreak{}conductor bookkeeping
+
+\textbf{Boundary:} no boundary theorem is retracted or promoted by this wave; detailed history is in the frozen catalog
+
+\textbf{Execution:} PARKED-WITH-REOPEN-CONDITION
+
+\section{direct-terminal-leverage}\label{sec:direct-terminal-leverage}
+\textbf{Class:} GAP \quad \textbf{Status (verbatim):} \texttt{OPEN} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Missing:} close a genuine arbitrary-parameter residual producer, including noncoprime p,q, and feed the original-plane inversion suffix; unrestricted minimal-counterexample chart coverage is now independently proved
+
+\textbf{Warning:} producer routes are alternatives; recording their consumers is not proving any producer
+
+\textbf{Depends on:} \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}, \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}, \hyperref[sec:terminal-consumer]{terminal-consumer}
+
+\textbf{Alternatives:} \hyperref[sec:direct-residual-transverse-regularity-producer]{direct-residual-transverse-regularity-producer}, \hyperref[sec:direct-coupled-source-digit-producer]{direct-coupled-source-digit-producer}, \hyperref[sec:global-producer]{global-producer}
+
+\section{finite-magnus-packet-replay}\label{sec:finite-magnus-packet-replay}
+\textbf{Class:} CHECK \quad \textbf{Status (verbatim):} \texttt{EXACT-COMPUTATION-SELF-AUDIT} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_finite_magnus_transverse_packet.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_finite\_magnus\_transverse\_packet.py}
+
+\textbf{Result:} exact canonical-window, root-extraction, source-index, integral-resultant, derivative and hostile-control replay
+
+\textbf{Boundary:} finite tests are neither independent proof review nor theorem-prover certification
+
+\section{direct-canonical-carry-square-defect-countercontrol}\label{sec:direct-canonical-carry-square-defect-countercontrol}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/canonical-carry-square-defect-countercontrol.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}canonical-carry-square-defect-countercontrol.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_canonical_carry_square_defect_countercontrol.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_canonical\_carry\_square\_defect\_countercontrol.py}
+
+\textbf{Result:} an exact p=6,q=9 endpoint with A\_0=G\textasciicircum{}2 has nonzero naive canonical square-convolution defects because U\textasciicircum{}2 carries through D; the faithful image is a finite Q\_D,R\_D carry circuit
+
+\textbf{Boundary:} exact false-bridge refutation only; arbitrary-p,q production, two-ended coupling and original-plane descent remain open
+
+\textbf{Depends on:} \hyperref[sec:direct-full-d-adic-state]{direct-full-d-adic-state}
+
+\textbf{Used by:} \hyperref[sec:direct-p6-carry-corrected-endpoint-image]{direct-p6-carry-corrected-endpoint-image}
+
+\section{direct-p6-carry-corrected-endpoint-image}\label{sec:direct-p6-carry-corrected-endpoint-image}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/p6-carry-corrected-endpoint-image.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}p6-carry-corrected-endpoint-image.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_p6_carry_corrected_endpoint_image.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_p6\_carry\_corrected\_endpoint\_image.py}
+
+\textbf{Result:} for p=6,q=9,d=3, the canonical square and cubic target digits are explicit finite Q\_D,R\_D carry circuits in the two gcd-root digits U,V
+
+\textbf{Boundary:} fixed-d endpoint identity only; arbitrary-p,q producer and two-ended descent remain open
+
+\textbf{Depends on:} \hyperref[sec:direct-canonical-carry-square-defect-countercontrol]{direct-canonical-carry-square-defect-countercontrol}
+
+\section{direct-endpoint-marked-factor-carry-countercontrol}\label{sec:direct-endpoint-marked-factor-carry-countercontrol}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/endpoint-marked-factor-carry-countercontrol.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}endpoint-marked-factor-carry-countercontrol.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_endpoint_marked_factor_carry_countercontrol.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_endpoint\_marked\_factor\_carry\_countercontrol.py}
+
+\textbf{Result:} marked endpoint powers need not divide canonical gcd-root digits coefficientwise, and even genuine marked divisibility need not kill a digit
+
+\textbf{Boundary:} one-end hostile control only; source-root coupling, the full arbitrary-p,q image and original-plane descent remain open
+
+\textbf{Depends on:} \hyperref[sec:direct-full-d-adic-state]{direct-full-d-adic-state}
+
+\section{direct-carry-corrected-mode-ideal-countercontrol}\label{sec:direct-carry-corrected-mode-ideal-countercontrol}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/carry-corrected-mode-ideal-countercontrol.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}carry-corrected-mode-ideal-countercontrol.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_carry_corrected_mode_ideal_countercontrol.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_carry\_corrected\_mode\_ideal\_countercontrol.py}
+
+\textbf{Result:} at p=8,q=12,d=4 with G=J\textasciicircum{}2 and nonzero carry digits, the isolated lone scalar correction is zero in C[w]/\allowbreak{}(J\textasciicircum{}3)
+
+\textbf{Boundary:} isolated mode and suppressed-intermediate-row control; it does not eliminate the nonprimitive branch or provide a universal producer
+
+\textbf{Depends on:} \hyperref[sec:direct-full-d-adic-state]{direct-full-d-adic-state}
+
+\section{direct-chart-boundary-rho-countercontrol}\label{sec:direct-chart-boundary-rho-countercontrol}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/chart-boundary-rho-countercontrol.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}chart-boundary-rho-countercontrol.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_chart_boundary_rho_countercontrol.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_chart\_boundary\_rho\_countercontrol.py}
+
+\textbf{Result:} an exact descended composition family retains centered lambda\_0=0 and arbitrary nonzero boundary rho; the former unmarked scalar gluing and overstated upper row bound are false
+
+\textbf{Boundary:} composition-degenerate control with J(P,Q)=0, not a Keller pair; full nonzero Keller transport and later normal collapse remain open
+
+\textbf{Depends on:} \hyperref[sec:direct-actual-signed-strip-interface]{direct-actual-signed-strip-interface}
+
+\section{direct-formal-magnus-chain-rule-projection}\label{sec:direct-formal-magnus-chain-rule-projection}
+\textbf{Class:} PAPER \quad \textbf{Status (verbatim):} \texttt{PROVED-HERE-scoped} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}nonprimitive-first-retained-mode-valuation.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_formal_magnus_chain_rule.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_formal\_magnus\_chain\_rule.py}
+
+\textbf{Result:} the complete formal positive Magnus expression has identically zero weighted bracket term-by-term for arbitrary Laurent hatted corrections; scalar production must enter through negative projection, carry, another inverse sector or the opposite endpoint
+
+\textbf{Boundary:} pre-polynomial-part identity only; it does not control canonical projection, source/\allowbreak{}descent, other sectors or a Keller pair
+
+\textbf{Depends on:} \hyperref[sec:direct-full-d-adic-state]{direct-full-d-adic-state}
+
+\section{direct-moving-spectral-kummer-nonsquare-countercontrol}\label{sec:direct-moving-spectral-kummer-nonsquare-countercontrol}
+\textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF-review-pending} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/moving-kummer-nonsquare-countercontrol.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}moving-kummer-nonsquare-countercontrol.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_moving_kummer_nonsquare_countercontrol.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_moving\_kummer\_nonsquare\_countercontrol.py}
+
+\textbf{Result:} an exact nonzero-resultant moving family has U\textasciicircum{}2-H*Qbar=x\textasciicircum{}rho V with V square in every spectral function field but squarefree in C[x,w], while retaining plane polynomiality and separate endpoint powers
+
+\textbf{Boundary:} exact non-Keller countercontrol; Kummer parity alone does not supply ambient square descent, and full intermediate bracket/\allowbreak{}scalar transport remains open
+
+\textbf{Depends on:} \hyperref[sec:direct-finite-magnus-window-packet]{direct-finite-magnus-window-packet}
+
+\section{direct-first-order-balanced-deformation-cokernel}\label{sec:direct-first-order-balanced-deformation-cokernel}
+\textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF-review-pending} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/first-order-balanced-deformation-cokernel.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}first-order-balanced-deformation-cokernel.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_first_order_balanced_deformation_cokernel.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_first\_order\_balanced\_deformation\_cokernel.py}
+
+\textbf{Result:} every displayed order-x\textasciicircum{}h square-row correction has the exact leading-pair syzygy, while tangent removal is equivalent to T\textasciicircum{}2\textbar{}a, S\textasciicircum{}2\textbar{}b and D\textbar{}(S*(a/\allowbreak{}T\textasciicircum{}2)-T*(b/\allowbreak{}S\textasciicircum{}2)); a square-compatible non-tangent correction survives this first test
+
+\textbf{Boundary:} first-order consumer only; full bracket restriction, higher rows, simultaneous corrections and global polynomial descent remain open
+
+\textbf{Used by:} \hyperref[sec:direct-primitive-halfstep-gap-exclusion]{direct-primitive-halfstep-gap-exclusion}
+
+\section{direct-balanced-scalar-invariant-transport}\label{sec:direct-balanced-scalar-invariant-transport}
+\textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF-review-pending} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}balanced-scalar-invariant-factor-cut.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_balanced\_scalar\_invariant\_factor\_cut.py}
+ (sections 1, 2, 3)
+
+\textbf{Result:} an exact free-function identity transports F=2HR-NQ/\allowbreak{}3; after the unique permitted constant-remainder jet normalization, the first forced-square row is delta*Phi-prime+(4rho-5delta)*(G-prime/\allowbreak{}G)*Phi with Phi=F\_rho+(5/\allowbreak{}72)*n\textasciicircum{}4/\allowbreak{}G\textasciicircum{}3
+
+\textbf{Boundary:} stated primitive saturated square-core equations and degree bounds; the jet normalization is not asserted to preserve later square rows or to be a plane coordinate change
+
+\textbf{Used by:} \hyperref[sec:direct-early-balanced-factor-cut]{direct-early-balanced-factor-cut}, \hyperref[sec:direct-primitive-halfstep-gap-exclusion]{direct-primitive-halfstep-gap-exclusion}, \hyperref[sec:direct-primitive-no-gap-timing-exclusion]{direct-primitive-no-gap-timing-exclusion}, \hyperref[sec:direct-primitive-no-gap-doubled-factor-cut]{direct-primitive-no-gap-doubled-factor-cut}
+
+\section{direct-early-balanced-factor-cut}\label{sec:direct-early-balanced-factor-cut}
+\textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF-review-pending} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}balanced-scalar-invariant-factor-cut.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_balanced\_scalar\_invariant\_factor\_cut.py}
+ (sections 1, 4)
+
+\textbf{Result:} for 0\textless{}rho\textless{}=5delta/\allowbreak{}4, arbitrary lower moving jets still force T\textbar{}D and strict degree bounds deg(r)\textgreater{}g/\allowbreak{}4, deg(n)\textgreater{}3g/\allowbreak{}4 and deg(q)\textgreater{}g/\allowbreak{}2; the early region with normal degree s\textless{}=3g/\allowbreak{}4 is excluded
+
+\textbf{Boundary:} this historical cut is strengthened by direct-primitive-no-gap-doubled-factor-cut; nonprimitive endpoints and arbitrary-p:q production are not closed
+
+\textbf{Depends on:} \hyperref[sec:direct-balanced-scalar-invariant-transport]{direct-balanced-scalar-invariant-transport}
+
+\section{direct-primitive-halfstep-gap-exclusion}\label{sec:direct-primitive-halfstep-gap-exclusion}
+\textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF-review-pending} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}balanced-scalar-invariant-factor-cut.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_balanced\_scalar\_invariant\_factor\_cut.py}
+ (sections 5, 6)
+
+\textbf{Result:} for rho=2h, the entire primitive class with no positive H,N,Q corrections below h is impossible for every scalar timing, even with arbitrary moving R and arbitrary first/\allowbreak{}second corrections; a produced Phi2 congruence gives incompatible prime multiplicities
+
+\textbf{Boundary:} no automatic removal or absorption of earlier moving core jets is proved; proper-power leading controls remain outside the primitive hypothesis and unrestricted JC2 remains OPEN
+
+\textbf{Depends on:} \hyperref[sec:direct-balanced-scalar-invariant-transport]{direct-balanced-scalar-invariant-transport}, \hyperref[sec:direct-first-order-balanced-deformation-cokernel]{direct-first-order-balanced-deformation-cokernel}
+
+\section{direct-polynomial-residue-transport}\label{sec:direct-polynomial-residue-transport}
+\textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF-review-pending} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/primitive-residue-timing-cut.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}primitive-residue-timing-cut.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_primitive_residue_timing_cut.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_primitive\_residue\_timing\_cut.py}
+ (sections 2)
+
+\textbf{Result:} the exact polynomial identity F*H\_w/\allowbreak{}H-(N*C\_w-2*C*N\_w)/\allowbreak{}(3H)=2R*H\_w+(N*Q\_w-2Q*N\_w)/\allowbreak{}3 produces zero finite residues coefficientwise; it handles moving and repeated roots without discriminant inversion
+
+\textbf{Boundary:} first-coefficient formulas require the preceding F and C coefficients to vanish; later scalar coefficients retain lower convolutions
+
+\textbf{Used by:} \hyperref[sec:direct-primitive-no-gap-timing-exclusion]{direct-primitive-no-gap-timing-exclusion}
+
+\section{direct-primitive-no-gap-timing-exclusion}\label{sec:direct-primitive-no-gap-timing-exclusion}
+\textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF-review-pending} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/primitive-residue-timing-cut.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}primitive-residue-timing-cut.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_primitive_residue_timing_cut.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_primitive\_residue\_timing\_cut.py}
+ (sections 3, 4, 5)
+
+\textbf{Result:} the full primitive saturated polynomial square/\allowbreak{}bracket system forces 4rho\textless{}5delta with no H,N,Q,R gap; before the square row F\_N0 and at coincidence Phi must be affine and vanish at every root of primitive G, which has at least two distinct roots
+
+\textbf{Boundary:} stated primitive 2:3 equations and coefficient bounds only; not nonprimitive or arbitrary-p:q closure, not unrestricted front-end coverage
+
+\textbf{Depends on:} \hyperref[sec:direct-balanced-scalar-invariant-transport]{direct-balanced-scalar-invariant-transport}, \hyperref[sec:direct-polynomial-residue-transport]{direct-polynomial-residue-transport}
+
+\textbf{Used by:} \hyperref[sec:direct-primitive-no-gap-doubled-factor-cut]{direct-primitive-no-gap-doubled-factor-cut}
+
+\section{direct-primitive-no-gap-doubled-factor-cut}\label{sec:direct-primitive-no-gap-doubled-factor-cut}
+\textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF-review-pending} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/primitive-residue-timing-cut.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}primitive-residue-timing-cut.md}; \href{https://github.com/itpplasma/jc2/blob/82474e0/research/general-pq-carry-20260911/check_primitive_residue_timing_cut.py}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}check\_primitive\_residue\_timing\_cut.py}
+ (sections 6, 7)
+
+\textbf{Result:} in every surviving primitive balance, Phi is zero or divisible by G and the retained third minor forces T\textasciicircum{}2\textbar{}D; hence 5deg(r)\textgreater{}2g, 5deg(n)\textgreater{}4g and 5deg(q)\textgreater{}3g; all squarefree-D and normal-degree \textless{}=4g/\allowbreak{}5 classes are excluded without a jet gap
+
+\textbf{Boundary:} superseded for the full primitive system by direct-primitive-full-system-exclusion; the nonprimitive/\allowbreak{}general-p:q P0, P1 and unrestricted chart interface remain OPEN
+
+\textbf{Depends on:} \hyperref[sec:direct-primitive-no-gap-timing-exclusion]{direct-primitive-no-gap-timing-exclusion}, \hyperref[sec:direct-balanced-scalar-invariant-transport]{direct-balanced-scalar-invariant-transport}
+
+\vfill\footnotesize Generated by \texttt{docs/proof-map/build\_proof\_map.py} from \texttt{docs/proof-graph.yaml} at commit \texttt{2aecffc}; repository HEAD \texttt{82474e0}. Regenerate after every graph change.
+\end{document}
