@@ -559,3 +559,10 @@ nodes:
     depends_on: [direct-local-boundary-cusp-lemma, direct-cubic-right-factor-degree-reduction]
     result: exact diagonal descent equations for weights -1,-2,-3 in the descent ring A=C[r,rw,w(c+rw),w^2(c+rw)]; A[(c+rw)^-1]=C[r,w][(c+rw)^-1], so descent imposes no local condition at the boundary cusp; W_N=w(1-(-rw/c)^N) lies in A and agrees with w to order N, so descended cusp pairs satisfy any finite number of Jacobian rows with a nonzero full remainder; every P=f(xy^3-cy)+x*B(y) with c!=0, deg f>=2, deg B<=2 has a critical point; the displayed (4,6) boundary family is excluded
     boundary: descent has NOT been shown to force L=0; in the literal triple-root chart the unsupported step is full diagonal descent plus all Jacobian rows plus the degree budget implies no nonconstant d with d | kappa+L^2 S; the squarefree stratum needs its own chart-specific descent and coefficient-cover conditions; any proof must be global, not finite-row or local
+  - id: direct-type-one-pole-exclusion
+    status: AUTHOR-PROOF-review-pending
+    review: controller arithmetic check of the resonance coefficient PASS; independent Astra audit of the moving-path transfer in progress
+    files: [research/general-pq-carry-20260911/type-one-pole-exclusion-moving-chart.md, research/general-pq-carry-20260911/check_type_one_pole_exclusion.py]
+    depends_on: [direct-g2-delta2-higher-root-reduction, direct-all-polar-effective-root]
+    result: in the moving source chart r=z/t, w=t^2 the Type I model gives monic polynomials calP,calQ in C[t,z] with calP(0,z)=(z^2+a)^(p/2) and the weighted identity t*J(calP,calQ)-p*calP*calQ_z+q*calP_z*calQ=2*kappa*t^(p+q+3); the resonant coefficient t^(p+q+3)*T^(-p-3) in the monic root coordinate T equals -3*kappa*a^2/(4p) and must vanish, so a=0 for every even p,q
+    boundary: author proof pending audit; uses the banked all-polar pole equivalence and v(Q)=(q/p)v(P); Type II's analogous resonance coefficient is zero and gives no exclusion; Type I cusps at a=0 remain OPEN
