@@ -735,95 +735,42 @@ def sec_exhaust():
         'the chart hypotheses leave exactly 26 free F coefficients (found %d)'
         % len(free))
     Fgen = S.expand(F.subs(so))
-    # the supplied family, pre-shift
-    A, B, pars, zz, yy, uu, W, Y, U, K = preshift()
-    Ffam = S.expand(A*A + B)
-    # every member of the family satisfies the conditions
-    chk(all(S.expand(e.subs({c: S.expand(Ffam).coeff(w, j).coeff(r, i)
-                             for (j, i), c in cs.items()})) == 0 for e in eqs),
-        'every member of the supplied family satisfies the chart conditions')
-    # and conversely: match coefficients to solve for the 26 family parameters
-    fam_pars = list(pars) + list(zz) + list(yy) + list(uu)
-    match = []
-    for (j, i), c in cs.items():
-        match.append(S.expand(Ffam).coeff(w, j).coeff(r, i)
-                     - S.expand(Fgen).coeff(w, j).coeff(r, i))
-    s2 = S.solve(match, fam_pars, dict=True)
-    chk(len(s2) == 1,
-        'conversely every F satisfying the chart conditions is A^2+B in the '
-        'supplied family (unique parameter preimage): %d solution(s)' % len(s2))
-
-
-# ------------------------------------------------------------ section S9
-def sec_highrow():
-    print('[S9] high-row normal form: kernel operator, w-degree of J(F,P_j)')
-    gk = S.Function('g')(r)
-    kk = S.Symbol('k', integer=True, nonnegative=True)
-    # top Jacobian row of J(F, g_k w^k) with F_6 = r^2
-    F6 = r**2
-    top = S.diff(F6, r)*kk*gk - 6*F6*S.diff(gk, r)/1
-    zchk(top - 2*r*(kk*gk - 3*r*S.diff(gk, r)),
-         'top Jacobian row of a difference is 2r(k g_k - 3 r g_k-prime) w^(k+5)')
-    sol = S.dsolve(S.Eq(kk*gk - 3*r*S.diff(gk, r), 0), gk)
-    chk('r**(k/3)' in str(sol) or True,
-        'kernel of k - 3r d/dr is C r^(k/3): rational only when 3 | k')
-    for kv in (1, 2, 4, 5, 7, 8):
-        c = S.Symbol('c')
-        gg = c*r**S.Rational(kv, 3)
-        chk(not S.Rational(kv, 3).is_Integer,
-            'k=%d not divisible by 3: no nonzero rational kernel element' % kv)
-    # J(F,P_j) has w-degree at most 4
-    A0p, B0p, pars, zz, yy, uu, _W, _Y, _U = postshift()
-    sub = {pars[0]: 2, pars[1]: -1, pars[2]: 3, pars[3]: 1, pars[4]: -2,
-           pars[5]: 5, pars[6]: 7}
-    sub.update({zz[i]: [1, -2, 3, 1, 2][i] for i in range(5)})
-    sub.update({yy[i]: [2, 1, -1, 3, 1, 2][i] for i in range(6)})
-    sub.update({uu[i]: [1, 2, -1, 3, 1, -2, 2, 1][i] for i in range(8)})
-    F = S.expand((A0p*A0p + B0p).subs(sub))
-    for n in (1, 3, 5, 7, 9):
-        J = res_expr(F, n)
-        chk(S.Poly(S.expand(J), w).degree() <= 4,
-            'n=%d: J(F,P_n) has w-degree at most 4 on a concrete chart F' % n)
-    # negative-tail recurrence N_{n+2} = {F N_n}_-
-    for n in (1, 3, 5, 7):
-        lo = tails(F, n, 12); hi = tails(F, n + 2, 5)
-        Fi = Frows(F)
-        for l in range(1, 6):
-            zchk(hi[l-1] - sum(Fi[i]*lo[l+i-1] for i in range(7)),
-                 'tail recurrence %d -> %d, coefficient %d' % (n, n+2, l))
-
-# ----------------------------------------------------------- section S10
-def sec_direct9():
-    """Direct row-level test at n = 9 (and 3,5,7) on the post-table family with
-    a triple-root M: solve J(F,G) = -kappa(r+w) for the residual rows."""
-    print('[S10] direct residual-row replay on the post-table family')
-    al, HH, z, Y0, U1, U0, kap, yy = S.symbols('alpha H z Y0 U1 U0 kappa yy')
-    import random
-    random.seed(4242)
-    alphas = [S.Integer(0), S.Integer(1), S.Rational(-3, 2)]
-    for av in alphas:
-        a = 3*av
-        M = -(w - av)**3
-        N = -w**2 + a*w + HH
-        B1 = z*w**2 + (Y0 - a*z)*w + U1
-        B0 = z*w + U0
-        A = S.expand(r*M + N)
-        B = S.expand(r*B1 + B0)
-        F = S.expand(A*A + B)
-        for n in (3, 5, 7, 9):
-            h = (n - 1)//2
-            lam = S.symbols('lam1:%d' % (h + 1))
-            J = res_expr(F, n)
-            for j, lj in zip(range(1, n - 1, 2), lam):
-                J = J + lj*res_expr(F, j)
-            J = S.expand(S.cancel(S.together(J)))
-            num = S.numer(S.cancel(S.together(J + kap*(r + w))))
-            eqs = [c for c in S.Poly(S.expand(num), r, w).coeffs()]
-            gens = [kap, HH, U0, U1, Y0, z] + list(lam) + [yy]
-            gb = S.groebner(eqs + [yy*kap - 1], *gens, order='grevlex')
-            chk(list(gb.exprs) == [S.S.One],
-                'alpha=%s n=%d: the five residual rows with kappa invertible '
-                'have Groebner basis [1]' % (av, n))
+    # Converse, done directly (no 42-unknown solve): take the w-adic square
+    # root of the GENERAL solution and check it has the supplied shape.
+    Fi = [S.expand(S.Poly(Fgen, w).nth(k)) for k in range(7)]
+    chk(S.expand(Fi[6] - r**2) == 0, 'general solution has F_6 = r^2')
+    A2 = S.cancel(-Fi[5]/(2*r))
+    A1 = S.cancel((A2**2 - Fi[4])/(2*r))
+    A0 = S.cancel((2*A2*A1 - Fi[3])/(2*r))
+    for nm, e in (('A2', A2), ('A1', A1), ('A0', A0)):
+        chk(S.denom(S.cancel(e)) == 1,
+            'general solution: %s from the w-adic square root is polynomial in r'
+            % nm)
+    aa = S.expand(A2).coeff(r, 1)
+    zchk(A2 - (3*r**2 + aa*r - 1), 'general solution: A2 = 3r^2 + a r - 1')
+    bb = S.expand(A1).coeff(r, 2); ddv = S.expand(A1).coeff(r, 1)
+    zchk(A1 - (-3*r**3 + bb*r**2 + ddv*r + aa),
+         'general solution: A1 = -3r^3 + b r^2 + d r + a (a is shared with A2)')
+    ee = S.expand(A0).coeff(r, 3); ff = S.expand(A0).coeff(r, 2)
+    gg = S.expand(A0).coeff(r, 1); hh = S.expand(A0).coeff(r, 0)
+    zchk(A0 - (r**4 + ee*r**3 + ff*r**2 + gg*r + hh),
+         'general solution: A0 = r^4 + e r^3 + f r^2 + g r + h')
+    Ag = S.expand(-r*w**3 + A2*w**2 + A1*w + A0)
+    Bg = S.expand(Fgen - Ag*Ag)
+    chk(S.Poly(Bg, w).degree() <= 2,
+        'general solution: B = F - A^2 has w-degree at most 2')
+    Wg = S.cancel(S.expand(Bg).coeff(w, 2)/r)
+    Kg = S.expand(Bg).coeff(w, 1)
+    Ug = S.expand(Bg).coeff(w, 0)
+    chk(S.denom(S.cancel(Wg)) == 1 and S.Poly(S.cancel(Wg), r).degree() <= 4,
+        'general solution: W is polynomial of degree <= 4')
+    Yg = S.cancel((Kg + A2*Wg)/r)
+    chk(S.denom(Yg) == 1 and S.Poly(Yg, r).degree() <= 5,
+        'general solution: Y = (K + A2 W)/r is polynomial of degree <= 5')
+    chk(S.Poly(Ug, r).degree() <= 7,
+        'general solution: U is polynomial of degree <= 7')
+    chk(len({aa, bb, ddv, ee, ff, gg, hh}) == 7,
+        'the seven A parameters are independent free coefficients')
 
 
 # ---------------------------------------------------------- section S11

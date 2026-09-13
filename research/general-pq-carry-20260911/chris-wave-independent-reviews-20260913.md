@@ -541,7 +541,13 @@ correction E_1=rY (the proof gives W constant, not E_1=0), the checker
 digest (post-freeze commits bce202a, a6b0cd9), the independent oracle
 (the review's), and the uniform pole step beyond the n=7 specialization.
 Status: PROVED HERE, scoped, independently audited. With the bridge lemma
-this is half of B>20; H2 (general m) remains open.
+this is half of B>20; H2 (general m) remains open. Final state of the
+review (the agent was stopped by Chris after its last update, 01:36): the
+exhaustiveness of the 26-parameter family is proved in both directions,
+the w-adic square root of the general solution of the chart conditions
+has exactly the supplied shape A=-rw^3+A_2w^2+A_1w+A_0 with B=F-A^2 of
+w-degree at most 2 (14 checks, `review-uniform-two-n-logs/exhaust.log`);
+the oracle logs are kept under `controller-uniform/review-uniform-two-n-logs/`.
 
 ## Technical package T5 (formal-ready extraction)
 

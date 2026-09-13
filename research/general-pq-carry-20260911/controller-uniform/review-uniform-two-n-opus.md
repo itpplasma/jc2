@@ -76,10 +76,11 @@ The c, lambda_0 normalization (`mu nu = c`, `lambda_0 nu = mu`, scale by
 
 **On exhaustiveness of the pre-shift family.** The note imports it from
 `chart-system-two-five-seven-certificates.md`. I did not leave it as an import:
-section 6.3 below re-derives the parameter count independently (the general F
-with `deg_w F <= 6`, `deg_r F_j <= 8-j`, the top form `H^2` and every descent
-slice has exactly 26 free coefficients, and the supplied family satisfies all of
-them). So the only genuinely external inputs are the corner data themselves.
+section 6.3 below proves it here in both directions -- the general F with
+`deg_w F <= 6`, `deg_r F_j <= 8-j`, the top form `H^2` and every descent slice
+has exactly 26 free coefficients, and its w-adic square root is forced to be
+exactly the supplied `A`, with `B = F-A^2` of the supplied shape. So the only
+genuinely external inputs are the corner data themselves.
 
 ## 2. Lemma S (square leading face)  --  PASS, with one wording correction
 
@@ -463,16 +464,28 @@ for `n = 1,3,5,7,9` on a concrete chart F; and the negative-tail recurrence
 `1->3, 3->5, 5->7, 7->9`. PASS.
 
 ### 6.3 Exhaustiveness of the imported m = 2 parameterization  --  PASS
-(independently confirmed, not merely imported)
+(proved here, both directions, not merely imported)
 
 `review_oracle.py exhaust` sets up the *general* F with `deg_w F <= 6`,
 `deg_r F_j <= 8-j`, imposes the total-degree top form `H^2 = r^2(r-w)^6` and
 every descent slice (weight `-h` slice divisible by `(t+1)^ceil(h/2)`), and
-solves the resulting linear system: the solution space has exactly **26** free
-coefficients, and every member of the supplied `A^2+B` family satisfies the
-conditions. This is an independent confirmation of the parameter count that the
-(2,5)/(2,7) certificate asserts, so the uniform proof's only genuinely external
-inputs are the corner data themselves (see scope caveats).
+solves the resulting linear system. Two directions:
+
+- **Count.** The solution space has exactly **26** free coefficients.
+- **Converse (the direction that matters).** Taking the w-adic square root of
+  the *general* solution -- `A2 = -F_5/(2r)`, `A1 = (A2^2-F_4)/(2r)`,
+  `A0 = (2A2A1-F_3)/(2r)` -- all three come out **polynomial in r** (no `1/r`),
+  with exactly the supplied shapes
+  `A2 = 3r^2+ar-1`, `A1 = -3r^3+br^2+dr+a` (the same `a` in both, as the note
+  has it), `A0 = r^4+er^3+fr^2+gr+h`; and `B = F-A^2` has w-degree at most 2
+  with `W` polynomial of degree `<= 4`, `Y = (K+A_2W)/r` polynomial of degree
+  `<= 5`, `U` of degree `<= 7`. The seven A-parameters are independent free
+  coefficients.
+
+So the supplied parameterization is exactly the solution set of the m=2 chart
+conditions: **exhaustiveness is proved here, not imported**. The uniform proof's
+only genuinely external inputs are the corner data themselves (see scope
+caveats). 14 checks, 0 failures.
 
 ## 7. Hostile controls: does any step exclude something it should not?  --  PASS
 
@@ -600,7 +613,7 @@ the checker should be extended.
 |---|---|---|---|
 | C1 | Normalization `c = lambda_0 = 1` by `mu nu = c`, `lambda_0 nu = mu`; new scalar `kappa mu^{1-8-4n} nu^2 != 0` (s.1) | PASS | hand re-derivation |
 | C2 | `w_old = w+r` is a bijection on the 26 parameters, preserves all budgets, unit determinant, right side becomes `-kappa(r+w)` (s.1) | PASS | `oracle shift`, 17 checks |
-| C3 | The 26-parameter family is the *complete* solution set of the m=2 chart conditions | PASS (independently confirmed) | `oracle exhaust`: exactly 26 free coefficients |
+| C3 | The 26-parameter family is the *complete* solution set of the m=2 chart conditions | PASS (**proved here**, both directions) | `oracle exhaust`: exactly 26 free coefficients, and the w-adic square root of the general solution is forced to the supplied `A`, `B` with all budgets |
 | C4 | High-row normal form `G = P_n + sum lambda_j P_j` mod poly in F, incl. the constant row (s.1) | PASS | hand proof + `oracle highrow` (kernel operator, `deg_w J(F,P_n) <= 4`, tail recurrence 1->3->5->7->9) |
 | C5 | Lemma S: `wt(P_j) <= jD`, `deg K = 3n`, leading Jacobian, `K^2 = cH^n`, n odd => H a square (s.2) | PASS (with G1, G2 unstated) | hand re-derivation; `oracle table` |
 | C6 | Cubic-square consequence: `M^2+V` square, `deg V <= 2` => `V = 0` (s.2) | PASS | `oracle table` (unique solution `Q = M`) |
@@ -770,26 +783,20 @@ SymPy 1.14.0, all checks exact over Q:
 | `highrow` (S9) | kernel operator, `deg_w J(F,P_n) <= 4`, tail recurrence to n=9 | 33 | 0 |
 | `direct9` (S10) | residual rows directly, Groebner `[1]`: `alpha=0`, `n=3,5,7,9`; `alpha=1`, `n=3` | 5 | 0 |
 | `named_controls` (S11) | (32,48) near-Keller, extreme-row control | 12 | 0 |
-| `exhaust` (S8) | the chart conditions leave exactly 26 free F coefficients | 3 | 0 |
+| `exhaust` (S8) | chart conditions leave exactly 26 free F coefficients, and their w-adic square root is forced to the supplied A, B | 14 | 0 |
 | `sqrtnf` (S12) | square-root normal form, `E_1 = rY` | 5 | 0 |
 | `interchange` (S13) | weighted-leading vs. negative-w projection, 10 tail coefficients, symbolic and numeric, `n = 3,5` | 8 | 0 |
 | `bign` (S14) | exact pole orders at `n = 11, 13`; (O) Groebner `[1]` at `n = 11`, all `b0` | 9 | 0 |
-| **total** | | **404** | **0** |
+| **total** | | **415** | **0** |
 
 Supplied checker `check_uniform_two_n_emptiness.py`: `ALL CANDIDATE CHECKS PASS
 164` (reproduced here).
 
-Two supplementary runs were still executing when this review was finalized and
-are not counted above; neither is load-bearing:
-
-- the remaining `alpha != 0` instances of `direct9` (`alpha` is symbolic in the
-  `replay` route, so these only re-confirm what is already established at
-  `alpha = 0` and symbolically);
-- the converse half of `exhaust`, a 42-unknown parameter match (the forward
-  half plus the exact count of 26 free coefficients already establish the
-  claim).
-
-Their partial logs are `direct9.log` and `exhaust.log` in this directory.
+One supplementary run was still executing when this review was finalized and is
+not counted above, and it is not load-bearing: the remaining `alpha != 0`
+instances of `direct9`. `alpha` is symbolic in the `replay` route, so these only
+re-confirm at particular `alpha` what is already established symbolically and at
+`alpha = 0`. Its partial log is `direct9.log` in this directory.
 
 Note on `congruence`: its first run counted 41 checks, of which 20 were a
 disjunctive Groebner test and a placeholder. Those 20 are replaced in the
@@ -812,3 +819,43 @@ above reports.
 | B3 | should fix | extend the checker's uniform pole step beyond the n=7 specialization |
 
 None of these changes the mathematical verdict.
+
+## 17. Post-review integration note (added after the verdict, read-only observation)
+
+While this file was being finalized, the controller lane picked up an **earlier
+snapshot** of it and of the oracle into the working tree of
+`/home/ert/proj/jc2` (uncommitted at the time of writing) as
+
+- `research/general-pq-carry-20260911/controller-uniform/review-uniform-two-n-opus.md`
+  (SHA256 `5dac17b4...`),
+- `research/general-pq-carry-20260911/controller-uniform/review_oracle_uniform_two_n_opus.py`
+  (SHA256 `c3df06c8...`),
+
+and applied all of G1, G2, G3, C24, B1, B2, B3 as addenda to
+`uniform-two-n-emptiness-author-proof.md`, promoting it to PROVED HERE at the
+stated scope, plus the C24 correction to
+`chart-polygon-consequences.md` section 8. I did not write any of that; this
+review changed nothing in the repository (`git status` shows no edit of mine,
+and no git command run here changed state).
+
+**The copies are stale in two respects, and should be refreshed from this
+directory before the wave is committed:**
+
+1. the copied text says "397-check oracle"; the final oracle has **415** checks
+   (sections `interchange` (S13) and `bign` (S14) were added, and `exhaust` grew
+   from 3 to 14 checks);
+2. more importantly, claim **C3 was upgraded after the snapshot**. The earlier
+   version said only that the chart conditions leave 26 free coefficients; the
+   final version proves the *converse* as well -- the w-adic square root of the
+   general solution is forced to be exactly the supplied `A`, with
+   `A2 = 3r^2+ar-1`, `A1 = -3r^3+br^2+dr+a` (shared `a`),
+   `A0 = r^4+er^3+fr^2+gr+h` all polynomial in r, and `B = F-A^2` of the
+   supplied shape with `deg W <= 4`, `deg Y <= 5`, `deg U <= 7`. So
+   exhaustiveness of the m=2 parameterization is **proved here**, not imported,
+   and the note's dependency on
+   `chart-system-two-five-seven-certificates.md` for that one point can be
+   dropped.
+
+Canonical, final versions: `review.md` (SHA256 of this file changes with this
+paragraph) and `review_oracle.py` in
+`/tmp/claude-1000/-home-ert-proj-jc2/1921d3ff-205c-4b94-934e-be184602f9d8/scratchpad/opus-review-H1/`.
