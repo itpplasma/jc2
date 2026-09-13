@@ -1,7 +1,9 @@
 # Two-ended dictionary and the assembled global budget
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot, self-audited);
-independent Sol audit in progress.** Outcome of worker packet MC-3: the
+13 September 2026. **PROVED HERE at its bounded scope: Astra one-shot,
+self-audited; independent Sol audit PASS (lane R6, fresh oracle, recorded
+in `chris-wave-independent-reviews-20260913.md`), conditional on the
+AUTHOR PROOF normalization-budget and Picard inputs.** Outcome of worker packet MC-3: the
 dictionary between the source-chart data of an x=0 escaping divisor and the
 boundary-budget data of the finite normalization is complete at the stated
 scopes, the budget, Hurwitz and Picard identities assemble consistently for

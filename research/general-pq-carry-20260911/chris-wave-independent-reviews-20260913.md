@@ -201,3 +201,49 @@ full-determinant/global cusp bridge remains open. Caveats: literature
 claims were audited against the frozen calibration note, not against newly
 fetched papers; the norm budget uses the finite-target-prime interpretation.
 
+## two-ended-dictionary-and-global-budget.md
+
+Lane R6, gpt-5.6-sol (medium), adversarial mode, fresh oracle
+`review_oracle.py` (independent ramification-two germ family for 0<=H<=8,
+both Type I chart calculations, all five mu/Hurwitz rows, residue-degree
+factorizations, the opposite-boundary count and the retained
+extra-ramification witness; SymPy 1.14), frozen inputs dictionary
+`bee4c899c8d52e26b158d1ec6bc93640e229f5a05cc1712541073ea6304e33e9`,
+assembled identities
+`9c6b1659588a705bf467611c11b855ed8e1a7d6dbf8235e928676d4a51c210f6`,
+checker `7011a28ba2ec4f1c5f88b97a5b32d9889296a96ef0d164b424c43b735189749e`.
+The seven requested source notes were byte-identical between the author's
+base b48be23 and the reviewed checkout cb041d4.
+
+**Verdict: PASS at the candidate's stated bounded scope; first bad bridge in
+the candidate: none.** Per claim: (1) source-place/boundary dictionary
+rho=e+ord_t(partial_s y)>=e-h+1>=2 (the leading polar coefficient is
+constant because P(0,y) is nonconstant; the rational control P=xy^2,
+Q=-1/y shows the hypothesis is needed) and the Nguyen adapter
+delta_i=(p/g)m_i, f_E m_i=ell_E, M_i=(d/g)m_i with cover degrees retained:
+PASS. (2) Stratum-wise lower bounds on mu for the triple-root cubic and
+both g=2, Delta=2 types including zero strata: PASS. (3) N_int=0 and
+N_opp<=alpha*d-1 at the pure-leading-x-edge scope with q>p, p not dividing
+q (a cubic without the pure edge must retain N_int): PASS. (4) The
+H=deg gcd(f',g') correction via the primitive-residue lemma and the open
+embedding of the smooth chart line into the actual finite normalization X,
+with no use of N=X: PASS. (5) Assembled budget, Hurwitz and Picard
+identities mu=1+W0+Wplus+B, mu+T+2G=2+R0+Rplus, rank Pic^0=N+ninf-nu-1>=0,
+sum_b q_b D_b=mu, with T (geometric polar points) and ninf (closed points
+over C(P)) kept distinct: PASS, conditional on the AUTHOR PROOF inputs.
+
+**The two failed contradiction bridges are exactly the candidate's:**
+f*M=(d/g)*ell is a product identity, and ell=1 gives f=1, m=1, M=d/g; the
+cubic Hurwitz identity mu=p+2+Rplus-T-2G gives mu<=p+2 only after
+Rplus<=T+2G, and the integer witness (p,mu,T,G,Rplus)=(12,17,3,8,22) shows
+the identities alone allow mu>p+2 (arithmetic consistency, not geometric
+realizability). Reopening condition: an independent restriction forcing
+f>=2, or a proof of Rplus<=T+2G (in particular Rplus=0) from actual
+opposite-boundary geometry. Unnecessary dependency: finiteness of the
+auxiliary two-chart surface N. Caveats: the normalization budget and
+generic-fibre Picard identities remain AUTHOR PROOF inputs composed at the
+interfaces, not re-proved; Nguyen's theorem was not re-fetched; the cubic
+row is the triple-root pure-edge model; point corrections on
+ramification-three and ramification-five lines, opposite first-dependent
+coefficients, opposite cover indices and nu_P are not determined.
+

@@ -569,8 +569,8 @@ nodes:
     result: in the moving source chart r=z/t, w=t^2 the Type I model gives monic polynomials calP,calQ in C[t,z] with calP(0,z)=(z^2+a)^(p/2) and the weighted identity t*J(calP,calQ)-p*calP*calQ_z+q*calP_z*calQ=2*kappa*t^(p+q+3); the resonant coefficient t^(p+q+3)*T^(-p-3) in the monic root coordinate T equals -3*kappa*a^2/(4p) and must vanish, so a=0 for every even p,q
     boundary: author proof pending audit; uses the banked all-polar pole equivalence and v(Q)=(q/p)v(P); Type II's analogous resonance coefficient is zero and gives no exclusion; Type I cusps at a=0 remain OPEN
   - id: direct-two-ended-dictionary-global-budget
-    status: AUTHOR-PROOF-review-pending
-    review: independent Sol audit in progress
+    status: PROVED-HERE-scoped
+    review: independent Sol audit PASS at the bounded scope (lane R6, fresh oracle; recorded in chris-wave-independent-reviews-20260913.md); conditional on the AUTHOR PROOF normalization-budget and Picard inputs, which the audit composed but did not re-prove
     files: [research/general-pq-carry-20260911/two-ended-dictionary-and-global-budget.md, research/general-pq-carry-20260911/check_two_ended_dictionary.py]
     depends_on: [direct-actual-source-finite-target-attachment, direct-actual-target-magnus-contact-budget, direct-g2-delta2-higher-root-reduction, direct-opposite-terminal-cluster-transfer, direct-cubic-actual-field-trace-polynomial]
     result: at an x=0 escaping divisor the target ramification is rho=e+ord_t(partial_s y)>=e-h+1>=2 and the residue dictionary is delta_i=(p/g)m_i, f_i*m_i=ell_i, M_i=(d/g)m_i; the assembled budget, Hurwitz and Picard identities give stratum-wise lower bounds mu>=3 (cubic, Type I a=0), mu>=6 (Type I a!=0, Type II eta=0), mu>=9 (Type II eta!=0), N_int=0 under pure x edges, and the H-correction of ramification-two lines without finiteness

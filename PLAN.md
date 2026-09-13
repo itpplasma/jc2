@@ -798,8 +798,8 @@ face-power algebra and is not counted as a new frontier closure.
 The exact original-field trace equation above supplies further target
 coefficient and missing-factor restrictions. A source-forced quotient or
 contradiction for every surviving opposite configuration is still absent.
-Read also `two-ended-dictionary-and-global-budget.md`. **AUTHOR PROOF;
-independent audit in progress.** It completes the dictionary between the
+Read also `two-ended-dictionary-and-global-budget.md`. **PROVED HERE at
+its bounded scope; Sol audit PASS.** It completes the dictionary between the
 source-chart data of an x=0 escaping divisor and the finite-normalization
 boundary budget: target ramification rho=e+ord_t(partial_s y)>=2, residue
 dictionary delta_i=(p/g)m_i, f_i*m_i=ell_i, and assembles budget, Hurwitz
