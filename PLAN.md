@@ -112,6 +112,21 @@ It has a finite Magnus packet, a nonzero tail and integral V, but its
 explicitly use the residual nondividing degree/two-ended hypotheses absent
 from this control. Generic Keller identities and integrality do not suffice.
 
+## Norm negative control: `Norm(V-PQ)` is not degree descent
+
+Read `research/general-pq-carry-20260911/norm-v-pq-not-degree-descent.md`.
+For the finite packet, `gcd(p,q)=1`, `a_q!=0`, and the selected coefficient
+`sigma!=0`, the actual Kummer norm has exact leading support
+
+    deg_t Norm(V-PQ)=(p-1)*(n+m)+1 > m > n.
+
+The norm lies in `C[P,Q]`, but its `Q^p` coefficient is `(-P)^p`, so its
+Jacobian with `P` is nonconstant; it is not a lower Keller coordinate. The
+zero stratum `F(0,Q)=a_(-p)^p` also prevents universal division by `P`.
+This is a reusable negative control against promoting norm support cancellation
+to original-plane degree descent. Replay:
+`check_norm_v_pq_not_degree_descent.py`.
+
 ## Independent live route: G0 tied-kernel elimination
 
 The alternate producer goal remains uniform degree loss or scalar-flux

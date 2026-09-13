@@ -52,6 +52,12 @@ nodes:
     depends_on: [direct-finite-magnus-integral-source-cover]
     result: for K=floor(q/p)+2, one-DVR regularity of D_P^K(V) is equivalent to V in C[P] and to original-source field membership; K=3 for p<q<2p
     boundary: the exact diagonal detector does not prove that the residual ideal implies its regularity premise
+  - id: direct-norm-v-pq-not-degree-descent
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/norm-v-pq-not-degree-descent.md, research/general-pq-carry-20260911/check_norm_v_pq_not_degree_descent.py]
+    depends_on: [direct-finite-magnus-integral-source-cover]
+    result: for gcd(p,q)=1 the norm of V-PQ has exact leading t-degree (p-1)(n+m)+1, which is greater than both coordinate degrees; its polynomial Q^p coefficient is (-P)^p and its zero stratum is F(0,Q)=a_(-p)^p
+    boundary: norm support cancellation is not a decreasing original-plane degree invariant; no Keller replacement or universal P-division follows
   - id: direct-residual-transverse-regularity-producer
     status: OPEN
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
