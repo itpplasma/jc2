@@ -97,9 +97,12 @@ H1. Uniform (2,n). Review `uniform-two-n-emptiness-author-proof.md` line by
     normal form (F=(A-W/(2w))^2+E, W constant, E_1=0). Exit: status
     PROVED-HERE-scoped with a written controller review, or the exact gap.
 H2. General m at d=4. The m-th root, 57 coefficients at m=3, resonant rows
-    at tail indices 3,6,..,3m-3; the lane on (3,4) is the seed. Exit: a
-    proof for all coprime (m,n), or the exact obstruction with a witness.
-    With H1 and R6 this is B>20.
+    at tail indices 3,6,..,3m-3. Seed: `chart-system-m3-reduction.md`, the
+    (3,4) system reduced exactly to 84 equations in 32 variables with
+    kappa!=0 (Groebner exceeded its limit), the (3,5) residual rows set up;
+    the cube-root analogue of the square-root normal form is the first
+    thing to try. Exit: a proof for all coprime (m,n), or the exact
+    obstruction with a witness. With H1 and R6 this is B>20.
 H3. The residual theorem in corner terms: replace the specific form
     r(r-lambda w)^3 by the corner data (face multiplicity pattern, weights,
     descent) so that R5 holds for every alpha=1 chart at once. Inputs: T2,
@@ -214,9 +217,11 @@ is never touched. Every new theorem's axioms are recorded in
          human-chosen license; only after the unrestricted statement is
          proved and separately authorized.
 
-Trigger for moving the whole effort into jc2-formal: H3 and H5 proved at
-author-proof level with every external input named, so that the producer
-is a finite list of theorems with known statements. Until then only F-A to F-C
+Trigger for moving the whole effort into jc2-formal: either the paper
+proof is completely finished, or it is so close that it is clear which
+statements it uses, i.e. H3 and H5 proved at author-proof level with every
+external input named, so that the producer is a finite list of theorems
+with known statements. Until then only F-A to F-C
 run, as bounded work, each subject to Gate F.
 
 Reuse and the shared library. Everything reusable and not proof-specific

@@ -738,3 +738,10 @@ nodes:
     missing: H1 review of the uniform (2,n) author proof; H2 general m; H3 the residual theorem in corner terms; H4 descent in every adapted chart; H5 the Laurent systems of the alpha>1 charts; H6 coverage per family
     alternatives: [direct-residual-transverse-regularity-producer, direct-coupled-source-digit-producer]
     execution: primary-global-proof-task
+  - id: direct-chart-system-m3-reduction
+    status: AUTHOR-PROOF-review-pending
+    review: reduction record (lane L-I, 206 identities, 286 provenance steps); the emptiness of the reduced (3,4) ideal is OPEN
+    files: [research/general-pq-carry-20260911/chart-system-m3-reduction.md, research/general-pq-carry-20260911/solve_chart_system_m3.py, research/general-pq-carry-20260911/check_chart_system_m3.py, research/general-pq-carry-20260911/formal/m3/final_reduced_m3n4.json, research/general-pq-carry-20260911/formal/m3/reduced_m3n5_formulas.json]
+    depends_on: [direct-uniform-chart-reduction-n5-witness, direct-chart-polygon-consequences]
+    result: the (3,4) chart system with F=A^3+AB+C (57 coefficients) and G=P_4+lambda_3 F+lambda_2 P_2+lambda_1 A+lambda_0 reduces exactly to 84 equations in 32 variables with kappa!=0 retained; the (3,5) residual equations are constructed
+    boundary: no inconsistency and no solution; the Groebner computation exceeded its limit; blocker H2 starts here
