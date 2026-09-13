@@ -1,8 +1,10 @@
 # A finite scalar-window Magnus packet and a transverse pole detector
 
-12 September 2026. **AUTHOR PROOF; independent review pending.** This is a
-repair of the producer/globalization interface, not a proof of unrestricted
-JC2. The finite checker is self-audit only.
+12 September 2026; independently reviewed 13 September. **PROVED HERE at
+the displayed chart and conditional-detector scopes**; see
+`finite-packet-and-suffix-independent-review.md`. The actual regularity
+producer and unrestricted JC2 remain OPEN. The finite checker is supplementary
+behavioral evidence, not the independent proof review.
 
 ## 0. What changes
 
@@ -311,7 +313,7 @@ D_P(V) regular on a larger normalization. Criterion (21) avoids this gap.
 
 Seidenberg's 1966 theorem is about the integral/quasi-integral closure in
 the **same quotient field** of an already derivation-stable ring. Applying
-it to R and its closure in L(Y) drops a load-bearing hypothesis. The direct
+it to R and its closure in L(Y) drops an essential hypothesis. The direct
 control Y^p=P, D_P(Y)=1/(pY^(p-1)) disproves that extension immediately.
 It can be used after an order containing the desired generator is proved
 stable, not to produce that stability for free.

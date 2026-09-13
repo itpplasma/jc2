@@ -1,6 +1,11 @@
 # Canonical D-adic normal form of the forced Laurent tail
 
-11 September 2026. AUTHOR PROOF; independent review pending. This theorem converts the high-tail conditions into a triangular statement about canonical D-adic coefficients. It is valid for the full approximate-root remainder state and does not set any post-scalar tail to zero.
+11 September 2026; reviewed 13 September. PROVED HERE at the universal
+scopes in sections 1--5 and 7; see
+`finite-packet-and-suffix-independent-review.md`. This theorem converts the
+high-tail conditions into canonical D-adic coefficients for the full
+approximate-root state. No post-scalar tail is set to zero. The fixed-tuple
+specialization in section 6 remains historical evidence, not a new frontier.
 
 ## 1. Canonical expansion
 
@@ -123,11 +128,31 @@ To obtain the canonical coefficients R_k, repeatedly divide raw coefficients by 
     G_k = D Q_k + R_k,
     deg R_k<beta,                                        (14)
 
-where the recursion is read downward from sufficiently large k and stabilizes coefficientwise in the t^-1 topology. The eventual Q_0 is precisely the polynomial part absorbed into B.
+For a finite truncation at M, set Q_(M+1)=0 and read the recursion downward
+through k=1. Exact telescoping gives
+
+    sum_(k=1)^M F_k D^-k = Q_1+sum_(k=1)^M R_k D^-k.
+
+Thus Q_1 is the polynomial part absorbed into B. The previously printed
+Q_0 was an indexing error; it does not alter any R_k or scalar identity.
+
+The actual Magnus indices are bounded above by q. In the universal block
+rule, sum_h (p-h)nu_h=k+r and p-h>=2. Therefore
+
+    deg_t F_k <= (beta-1)*floor((k+q)/2),
+    deg_t(F_k D^-k) <= (beta-1)*floor((k+q)/2)-beta*k.
+
+This tends to negative infinity and proves coefficientwise convergence.
+For the first J canonical blocks, only k satisfying
+
+    beta*k-(beta-1)*floor((k+q)/2)<=beta*J
+
+can contribute. This uses the full numerator degree, not merely the raw
+D exponent, and proves stabilization of the downward recursion.
 
 For any fixed root block j only finitely many raw F_k can affect R_1,...,R_j by degree, so (14) is a finite computation at every pre-scalar level.
 
-## 6. Genuine (4,5,8,12) frontier
+## 6. Historical (4,5,8,12) specialization
 
 For
 

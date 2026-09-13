@@ -272,15 +272,26 @@ Therefore a compensating missing place with `x=infinity,y=0` is forced.
 At any residue-contributing place `B` above this boundary, choose a local
 parameter `t` and write
 
-    v_B(y)=b>0,  v_B(R)=r,  Q=q_0+q_l*t^l+...,  q_l!=0.
+    R=t^r U(t), y=t^b V(t), b>0,
+    Q=q_0+t^l W(t), l!=0,
 
-The residue term in `R^(p-1)*y^2*dQ` then has the exact order equation
+where U,V,W are power-series units and l is the leading nonconstant Q
+order. Then the differential is `t^(e-1) Z(t) dt`, where
+`e=(p-1)r+2b+l` and `Z(0)=l U(0)^(p-1)V(0)^2 W(0)!=0`.
+Its residue is `[t^(-e)]Z(t)`. Thus the correct necessary restriction is
 
-    (p-1)*r+2*b+l=0.                                 (T3)
+    (p-1)*r+2*b+l<=0.                                (T3)
+
+The exact equation includes a unit-expansion index j>=0:
+`(p-1)r+2b+l+j=0`. The former equality without j discarded subleading
+contributions and is retracted. The literal-source control in
+`cubic-source-period-and-target-moments.md`, section 6, has nonzero residue
+with e=-1. This correction does not alter (T1), (T2), or the forced missing
+place.
 
 Thus `r>=0` forces `l<=-2*b`, so `Q` is polar at `B`. Conversely, if `Q` is
 finite (`l>0`), then `R` is polar: writing `r=-h`, one has
-`l=(p-1)*h-2*b`, and the relation `x=(R+c*y-d0)/y^3` makes `x` polar of
+`0<l<=(p-1)*h-2*b`, and the relation `x=(R+c*y-d0)/y^3` makes `x` polar of
 order `h+3*b>3*b`. The polar-`R`, finite-`Q` branch therefore survives;
 the trace does not prove that `Q` is polar. This is a local valuation
 restriction, not a classification of all opposite-boundary places.

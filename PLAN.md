@@ -8,8 +8,11 @@ or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
 Evidence classes remain scoped to each claim. The new root-trace and
 source-residue, full-coefficient, finite-source, universal contact, active-gcd,
 source-root, full-window left-face, all-polar effective-root, common-corner,
-cubic right-factor, horizontal cubic and
-unrestricted front-end theorems below have independent correctness audits; earlier
+cubic right-factor, horizontal cubic, immersed-source and active-gcd-two
+Keller reductions, squarefree leading-data, complete cusp-field, source-period,
+actual-trace, opposite-cluster and unrestricted front-end theorems below have
+independent correctness audits. The live finite-packet, cover, detector and
+universal block proofs are now independently reviewed too. Other earlier
 AUTHOR PROOF entries retain their pending-review status. Symbolic replay is
 not independent review, Lean certification, or a proof of unrestricted JC2.
 
@@ -280,6 +283,38 @@ corner but (sqrt(P))_+=x*y^5-y^3+1/(2*x). Its later polar initial form
 4*W^2+1 detects the missing square. Noncomposition norm, zero/repeated
 and genuine infinite-tail automorphism controls are also retained.
 
+## Active gcd two: full higher-root shapes and a produced reduction
+
+Read `research/general-pq-carry-20260911/g2-delta2-higher-root-reduction.md`.
+**PROVED HERE; independent Astra/max audit PASS.** This is an all-p,q
+theorem with actual g=2, Delta=2 and g<gcd(p,q), not a fixed degree pair.
+
+The source restriction on the maximal face gives h*ell0<=g*K, strictly
+when that face is divisible by x. Together with the complete face types,
+only (alpha,beta)=(1,3) and (3,5) survive. The full original roots in
+both types are determined up to their explicitly retained coefficients.
+In Type I,
+
+    D=xy^3-cy+d0,
+    R=D^2+Axy^2+Bxy+Cx+a*y+b.
+
+In r=xy^3-cy,w=1/y the entire nonpolynomial part is a/w. When a=0,
+actual integrality PRODUCES polynomial chart transforms of P,Q. If their
+boundary parametrization is immersed, the full cyclic quotient constructs
+a noninvertible polynomial Keller pair with degrees at most 3p,3q,
+strictly below the original 4p,4q. Thus genuine reduction now reaches
+this g*Delta=4 subfamily. Immersion is not inferred from the root form.
+
+Type II has (alpha,beta)=(3,5) and retains its l=0 face. In the original
+symplectic chart u=xy^2,v=1/y, its full root is
+
+    R=-4c^3/v+H(u,v),
+    H(u,0)=(-3cu+d0)^2+e12*u+e00, c!=0.
+
+The compulsory pole is not removed. Type I a!=0, cuspidal a=0, all
+Type II survivors, and other g,Delta remain open. Source shapes alone
+have exact Jacobian-zero controls; they do not force the Keller producer.
+
 ## Active-gap-two geometry and the cubic source
 
 Read `research/general-pq-carry-20260911/active-gap-two-finite-source-model.md`.
@@ -356,6 +391,116 @@ C[R], to T(y), where C*T' would have to be a nonzero constant. This
 independently audited obstruction includes all cubic strata. It rules
 out that proposed next step, not the original Keller pair.
 
+## Constructed Keller quotients for immersed source curves
+
+Read `research/general-pq-carry-20260911/immersed-source-cyclic-keller-reduction.md`
+and `nonmonic-immersed-squarefree-keller-reduction.md` in that directory.
+**PROVED HERE at their stated scopes; independently audited.** These
+construct full polynomial Keller pairs, with strict ordinary degree loss
+and a separate noninvertibility proof. No common right factor is assumed.
+
+For the monic source model r=x*y^beta+B(y), beta>=3, with the theorem's
+source rectangles and pure leading edges, literal chart polynomiality
+and gcd(F_r(r,0),G_r(r,0))=1 produce
+
+    u=r+E(w), h=w^(beta-1), w=1/y,
+    F=F0(u,h), G=G0(u,h), J(F0,G0)=-kappa/(beta-1).
+
+The full-row argument constructs the cyclic action; an original-plane
+pole-orbit budget bounds E. At beta=3 the new degrees are at most 3p,3q;
+at beta>=4 they are at most 2p+floor(p/(beta-1)) and
+2q+floor(q/(beta-1)), below the original (beta+1)*p,(beta+1)*q.
+The actual triple-root cubic supplies every premise except immersion.
+
+The squarefree cubic no longer needs monic r-leading coefficients. Its
+immersed boundary produces a proper ORIGINAL rational coefficient field
+from a separately identified Kummer field. A strict majority-of-roots
+pole argument removes centroid poles at every zero simultaneously;
+original affine polynomiality then forces the rational factor to have
+degree two. The resulting full polynomial pair is in
+
+    u=xy^3-cy-b/y, h=1/y^2,
+    J(F0,G0)=-kappa/2,
+    deg F0<=floor(5p/2), deg G0<=floor(5q/2).
+
+In both constructions an inverse would make h=y^(-d), d>=2, a polynomial
+in the original P,Q, which is impossible. This is genuine Keller degree
+reduction at the explicit family scopes, not source projection descent.
+Consequently every globally minimal surviving gap-two cubic model has
+a common derivative zero on its escaping parametrization. Immersion
+allows nodes of the image; generic target automorphisms cannot remove
+the remaining derivative zeros. Cuspidal squarefree/triple models and
+the unrestricted g*Delta>2 producer remain OPEN.
+
+## Squarefree gcd-two sources have only balanced leading data
+
+Read `research/general-pq-carry-20260911/low-leading-root-budget-and-balanced-squarefree.md`.
+**PROVED HERE; independent Astra/max audit PASS.** No immersion or cusp
+multiplicity restriction is imposed.
+
+At a leading-x-coefficient root with multiplicity ratios lambda<1,
+the actual Newton and logarithmic-root arguments give strict pole slopes
+below one when d*lambda<=1, d=gcd(p,q). The local characteristic remains
+monic after specialization; every residue-field P-degree is divisible by
+p/d. The two original divisor budgets then force d*(1-lambda)>=2 when
+lambda>0. This excludes lambda=1/2 for d=2.
+
+Consequently every actual squarefree cubic with gcd(p,q)=2 has, up to
+permutation, precisely (lambda_0,lambda_+,lambda_-)=(0,3/2,3/2), and
+
+    C=y^3-(3/2)*a0^2*y,
+    [x^p]P=(y^2-a0^2)^(3p/2),
+    [x^q]Q=gamma*(y^2-a0^2)^(3q/2), a0*gamma!=0.
+
+All asymmetric leading-data strata in this entire family are excluded.
+The balanced cuspidal stratum, all later coefficients and d>2 remain.
+The proof produces no proper coefficient field or Keller quotient there.
+
+## Complete cusp factors, source periods and the actual field equation
+
+Read `canonical-cusp-field-exclusion.md`,
+`affine-sheared-ordinary-cusp-field-exclusion.md`,
+`cubic-source-period-and-target-moments.md` and
+`cubic-actual-field-trace-polynomial.md` in the same research directory.
+**PROVED HERE at the stated scopes; independent Astra/max audits PASS.**
+
+For every complete canonical consecutive-exponent cusp factor, finite
+chart descent and the exact original polynomial intersection exclude
+containment of the actual target field. Every affine shear of the ordinary
+cusp is excluded too; for a nonzero shear the intersection has only one
+algebraically independent generator. A local cusp does not supply any of
+these complete factors. Arbitrary cusp attachment is still missing.
+
+On the actual two-chart cubic surface N, the coefficient functional
+
+    L_c(H)=-sum_i c^(i+1)*[x^i*y^(2i+1)]H/(i+1)
+
+vanishes exactly when H*dx wedge dy has a global regular primitive.
+Every target polynomial has zero period, whereas L_c(R)=c^2/2. This
+proves R notin C(P,Q) directly at the source hypotheses. It is not an
+attachment theorem; minimal counterexamples already have a nontrivial
+extension by the separate field-generation result. Full moment-null
+non-Keller controls prevent treating the period kernel as an ideal.
+
+For the TRIPLE-ROOT model, y is primitive over K=C(P,Q), and the full
+moments are exact original-field traces:
+
+    Tr_(C(x,y)/K)(y^k)=G_(y^k)(P,Q), k>=1, Tr(y)=0,
+    Gamma*Y^mu+A_2*Y^(mu-2)+...+A_mu=0.
+
+Here Gamma is the reduced escaping-curve equation. Every A_j is a target
+polynomial with deg_Q<=p-1, deg_P<=q-1; A_2 has both bounds smaller by
+one. The constant term retains the finite-line image AND every additional
+missing-divisor factor. N is open in the actual finite normalization,
+not assumed equal to it. ONLY if N is finite over the target does
+mu=3+deg gcd(f',g') and deg gcd(f',g')<=p-2 follow. The trace equation
+and these conditional bounds do not eliminate arbitrary extra factors.
+
+The single independent review record is
+`source-reduction-wave-independent-review.md`. The concurrent provenance
+audit found no exact match for the earlier immersed reductions in its
+scoped search; absence of a match is not a historical novelty certificate.
+
 ## Common-corner contact and the opposite source edge
 
 Read `research/general-pq-carry-20260911/horizontal-corner-comparison.md`.
@@ -413,6 +558,8 @@ and descent, or produce a different actual Keller degree reduction.
 ## Finite Magnus packet: banked universal construction at chart hypotheses
 
 Read `research/general-pq-carry-20260911/finite-magnus-transverse-packet.md`.
+**PROVED HERE at the stated chart, cover and conditional-detector scopes;
+independent review PASS**, recorded in `finite-packet-and-suffix-independent-review.md`.
 The starting hypotheses are an actual signed-strip chart
 
     x=z^beta, y=z^(-alpha)t-kappa0*z^(-beta),
@@ -483,10 +630,16 @@ same-normalization comparison, but the arbitrary-parameter multimode
 producer remains OPEN.
 The full-window face power, complete Delta=2 face types and cubic field
 identity supply actual-source inputs. The horizontal scalar excludes the
-double-plus-simple cubic; squarefree and triple-root cases still need a
-contradiction. Only the exceptional proper-factor case already gives a
-Keller degree decrease. The separate general families g*Delta>2 remain
-unexcluded; finishing the cubic case alone would not finish JC2.
+double-plus-simple cubic. The new immersed-source theorems construct genuine
+Keller degree decreases for immersed squarefree and triple-root models,
+without assuming the old exceptional proper factor. Their cuspidal portions
+still need a contradiction or further reduction. The new squarefree d=2
+theorem restricts its leading data to the balanced stratum, and complete
+canonical cusp factors are excluded without producing such a factor for
+an arbitrary cusp. The higher-root g=2,Delta=2 theorem produces a genuine
+reduction on its immersed a=0 Type I stratum; its other strata and the
+remaining g*Delta>2 families survive. Finishing cubics alone would not
+finish JC2.
 The conductor/normalization route is now explicitly closed at its first
 target-ring bridge; see
 `cubic-target-ring-descent-obstruction.md`. Finite `C[x,R]`-order data and
@@ -527,22 +680,40 @@ original-source trace gives
     Tr_(C(x,y)/C(P,y))(R^(p-1)*y^2*dQ)=kappa*dy/y.
 
 It forces a compensating missing residue at `x=infinity,y=0`. The next exact
-triple-root task now has the local order relation
-`(p-1)r+2b+l=0` for every residue-contributing place with
+triple-root task is restricted to cuspidal models and retains the local relation
+`(p-1)r+2b+l<=0` for every residue-contributing place with
 `v(y)=b>0`, `v(R)=r`, and a contributing `Q` term of order `l`. Regular `R`
 therefore forces polar `Q`; finite `Q` leaves the polar-`R` branch and makes
 `x` polar. Classify those opposite-boundary places, including both branches,
 and turn the full polynomial descent
 conditions into the existing proper-factor degree reduction or another
-genuine smaller Keller pair. This is global rank-two curve information; it
-must use the determinant: an explicit `A`-valued non-Keller control has the
-same source bidegrees and a finite-`Q` polar branch, so ring/valuation data
-alone do not force degree loss. A separate cubic-like original-plane local
-control satisfies every negative-order contact equation and has finite
-nonconstant target residues, but its Jacobian is the nonconstant unit `xi`;
-therefore contact cancellation still does not replace the full global Keller
-identity.
-does not address the separate `g*Delta>2` producer.
+genuine smaller Keller pair. The old equality omitted a subleading unit
+index j>=0; only `(p-1)r+2b+l+j=0` is exact. The trace and both polar
+branches survive this repair.
+
+Read also `opposite-terminal-cluster-and-simple-face-exclusion.md`.
+**PROVED HERE with QUOTED/CHECKED Nguyen input; independent audit PASS.**
+In an actual finite constant-prefix first-bounded chart, finiteness of Q
+on one generic P branch forces its WHOLE polynomial chart regularity.
+The residue-polynomial P-degree is divisible by p/gcd(p,q), even with
+original x polar and v(P)=0. For an escaping simple root in a polar
+prefix chart, K=Omega+ell+e>0 gives a forbidden polynomial graph, K=0
+gives a nonzero impossible residue, and K<0 retains a Q pole. This
+excludes those supplied charts, not every repeated opposite cluster.
+The first-corner degree-loss-one corollary is already implied by older
+face-power algebra and is not counted as a new frontier closure.
+
+The exact original-field trace equation above supplies further target
+coefficient and missing-factor restrictions. A source-forced quotient or
+contradiction for every surviving opposite configuration is still absent.
+An explicit `A`-valued non-Keller control has the same source bidegrees and a
+finite-`Q` polar branch, so ring/valuation data alone do not force degree
+loss. A separate cubic-like original-plane local control satisfies every
+negative-order contact equation and has finite nonconstant target residues,
+but its Jacobian is the nonconstant unit `xi`; contact cancellation still
+does not replace the full global Keller identity.
+These controls and the supplied-chart exclusion do not address the separate
+`g*Delta>2` producer.
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
 residual nondividing-degree/two-ended hypotheses absent from that control.
@@ -569,7 +740,10 @@ kappa0=0, monomial endpoints, the active-gcd restrictions, all-polar local
 roots and the general polynomial R=(P^(g/p))_+. The common-corner theorem
 forces pure opposite leading edges when alpha>1 or g>1. Primitive-root
 polynomiality for Delta=2 and the explicit squarefree/triple cubic at
-g*Delta=2 remain stronger inputs at those scopes. Later POLAR chart powers
+g*Delta=2 remain stronger inputs at those scopes. The immersed-source
+reductions additionally force a common critical derivative zero in every
+globally minimal gap-two cubic model; this is an exact necessary constraint,
+not a production of the remaining source trajectory. Later POLAR chart powers
 are now proved separately; neither they nor the maximal-face theorem make
 the complete P a power or control a transition with v(P)=0.
 In the surviving cubic chart `x=z^3, y=z^(-1)t`, the exact source equations
@@ -654,14 +828,57 @@ and the fixed (8,12) isolated carry-mode ideal control. These are not universal
 producer theorems. Endpoint-only E-ideal, one-step, valuation/count and
 unreviewed extra max claims are not promoted by this update.
 
-| Work package | Deliverable | Scope guard |
-|---|---|---|
-| M1: root extraction | Formalize the coefficient window and source projection; audit literal A=P | No arbitrary-completion algebraicity claim |
-| M2: finite projection | Preserve the scalar window/G_low and integral cover | No inherited pole budget or plane membership |
-| M3: local detector | Formalize the product identity and one-divisor test, including K=3 | No automatic regularity producer |
-| P1: global producer | Use full-window face powers and actual contact; for the cubic model, use C(R,P,Q)=C(x,y) and original descent to exclude squarefree/triple-root cases or obtain degree loss | The double-plus-simple class is excluded; no polynomial slice exists, and g*Delta>2 remains separate |
-| P0: primitive system | Closed by the full logarithmic root-trace theorem | Exact (S),(J),(L),(D) scope; no arbitrary-p:q claim |
-| P0: general producer | Apply the full-window maximal-face power and retained multimode forcing to the exact finite source-support ideal | No automatic later-face or full-P power; preserve all parameters, both endpoints and singular/zero strata |
+### Numbered inventory of remaining hard work
+
+These are the complete live problem categories, including alternative
+routes and verification obligations. They overlap: JC2 does not require
+eleven independent breakthroughs in sequence. One universal producer could
+discharge several entries and bypass the alternatives. The seven parallel
+Astra/max discovery lanes covered all categories; separate lanes reviewed
+their substantive outputs.
+
+1. **Triple-root cusps:** construct a smaller polynomial Keller pair or
+   contradiction for arbitrary derivative-zero multiplicities. Complete
+   canonical factors are excluded, but arbitrary cusps need not have them.
+2. **Squarefree cusps:** produce an original coefficient-field descent or
+   another reduction. For d=2 only the balanced leading stratum remains;
+   its full cuspidal coefficients and all d>2 cases remain open.
+3. **Higher effective roots:** finish all g*Delta>2 families. Even at
+   g=2,Delta=2 the Type I nonzero pole, Type I cusps and Type II compulsory
+   pole remain after the proved immersed a=0 reduction. Other Delta and g
+   are not replaced by this family theorem.
+4. **G0 multimode production:** prove uniform emptiness or genuine degree
+   loss for the complete t-dependent source ideal, retaining every Magnus
+   constant, moving root, negative mode and zero/discriminant stratum.
+5. **G1 affine regularity:** derive the actual one-divisor transverse bound
+   at the Kummer divisor over P=0, or bypass it by a full reduction. Source
+   periods, field traces and boundary integrality do not supply this bound.
+6. **Complete reduction certificates:** every proposed construction still
+   needs original/global polynomiality, constant Jacobian, strict ordinary
+   degree loss and inherited noninvertibility. All four are proved for
+   the integrated reductions; a new construction must establish its own.
+7. **Opposite-boundary elimination:** turn the first-bounded degree rule,
+   simple-root trichotomy and primitive y equation into a contradiction
+   or reduction for all surviving repeated and Q-polar configurations.
+   Extra missing-divisor factors cannot be discarded.
+8. **Fixed-map global geometry, alternative:** produce a strict invariant
+   that forces the actual full boundary defect to disappear. Periods and
+   finite-N Euler bounds are available; properness of N is not produced.
+9. **Operator route, alternative:** force mu=1 or construct an adapted
+   polynomial slice using a genuinely plane-specific property. The new
+   `rank-one-gaussian-defect-bound.md` proves that rank-one twisted defect
+   cohomology can retain b1(C_a), and b1(C_a)+m-1 with nonzero linear term;
+   automatic acyclicity is not this producer. All punctures remain.
+10. **Doubled-Hessian route, alternative:** solve the actual span-seven
+    doubled class or construct invertible two-sided changes with verified
+    lowering and inverse transport. Ruling-preserving frame removal gives
+    no such theorem; the fixed-base span-seven obstruction was already banked.
+11. **Unrestricted proof assembly and review:** a successful producer must
+    cover every residual family and feed the four-identity suffix without
+    changing fields or quantifiers. The live packet/cover/detector and
+    suffix reviews are now closed. Unused historical AUTHOR PROOF notes
+    are not silently promoted, and a future terminal candidate still needs
+    a complete independent audit.
 
 `check_finite_magnus_transverse_packet.py` supplies reusable
 `extract_root_coefficients`; its output is initially rational-function data.
@@ -688,8 +905,10 @@ those historical claims or their shared transport. The finite-packet
 self-audit has its recorded 8 canonical-window,
 162 source/chart and 13,158 derivative checks; none is independent review.
 
-Follow the low-churn gate in AGENTS.md: reconcile current main, inspect the
-whole mathematical diff, validate changed YAML/code, update authoritative
-state once, and commit/push the coherent wave. Merge updated main into max
-without force-pushing or discarding max-only research. Do not recreate a
+Follow the low-churn gate in AGENTS.md: reconcile current main and chris,
+inspect the whole mathematical diff, validate changed YAML/code, update
+authoritative state once, and commit/push the coherent wave. Work on max and
+promote independently reviewed useful advances from main or chris without
+force-pushing or discarding max-only research.
+Do not recreate a
 generic executable game or parallel status dashboard.
