@@ -491,8 +491,8 @@ thirteen squarefree strata and for the triple-root model, use original
 descent to kill L or produce a genuine reduction at the cusp. GGV's
 Corollary 7.13 opposite edge is available there as a checked input.
 
-Read also `descent-versus-boundary-cusp.md`. **AUTHOR PROOF; controller
-review PASS on its obstruction; independent audit in progress.** The
+Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
+triple-root chart scope; independent Sol audit PASS after a scope repair.** The
 descent ring localizes to A[(c+rw)^(-1)]=C[r,w][(c+rw)^(-1)], so original
 descent imposes no local condition at a boundary cusp, and the descended
 polynomials W_N=w(1-(-rw/c)^N) agree with w to any finite order: replacing
@@ -507,7 +507,8 @@ immersed strata carry at least a node and the cusp question is open in
 the literature as well. Two bounded exclusions hold:
 P=f(xy^3-cy)+x*B(y) with deg B<=2 always has a critical point, and the
 displayed (4,6) boundary family with d=r^3-delta is excluded. The exact
-unsupported implication is recorded there.
+unsupported implication is recorded there for the triple-root chart; the
+squarefree stratum still needs its own chart-specific descent conditions.
 
 ## Complete cusp factors, source periods and the actual field equation
 

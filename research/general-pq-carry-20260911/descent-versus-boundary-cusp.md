@@ -1,8 +1,9 @@
 # Descent versus a boundary cusp in the cubic chart
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot); controller review PASS
-on the descent equations, the universal control and the local ring
-equality; independent audit in progress.** Outcome of the bounded question
+13 September 2026. **PROVED HERE at the literal triple-root chart scope;
+independent Sol audit PASS after one scope repair (the unsupported
+implication T3 is stated for the triple-root chart only), recorded in
+`chris-wave-independent-reviews-20260913.md`.** Outcome of the bounded question
 "does original polynomial descent force the cusp multiplier L to vanish":
 NOT PROVED; the exact first unsupported implication is recorded (section
 "First unsupported implication"). The durable content is an obstruction:
@@ -425,11 +426,17 @@ The corresponding endpoints for G are q-1,q,q+1.
 
 ## First unsupported implication in the remaining sector
 
-**T3: OPEN.** For arbitrary residual p,q (and for the squarefree leading
-data), the unsupported step is
+**T3: OPEN.** For arbitrary residual p,q in the literal triple-root chart,
+the unsupported step is
 
     full diagonal descent (D) + all Jacobian rows + the prescribed finite
     degree/leading budget  ==>  no nonconstant d with d | kappa+L^2 S.
+
+The squarefree leading stratum has an analogous open immersion problem,
+but its chart-specific descent and coefficient-cover conditions and its
+nonmonic leading budget have not been formulated or solved here; the
+diagonal system (D) and the literal degree budget above belong to the
+triple-root chart (scope repair requested by the independent audit).
 
 Equations (J1), (D12), and (D3) specify the first coupling exactly. More
 explicitly, if M=(kappa+L^2 S)/(2d) is polynomial and sU+t0V=1, then all

@@ -83,9 +83,76 @@ conditional suffix is only that these 13 strata remain candidates for the
 unresolved cusp/global compatibility problem; no unrestricted JC2 conclusion
 follows.
 
+## descent-versus-boundary-cusp.md
+
+    candidate d476f3f6bb3e0b057995f1441931fbee46fccbc36ad506b2ff8d6593cae6a542
+    reviewer  gpt-5.6-sol, medium reasoning; fresh oracle, all checks pass;
+              supplied checker 307 checks, 0 failures
+
+Verdict: REPAIR, then PASS. Claims (1)-(6) (diagonal descent equations,
+second-row solution, thin-family critical point, (4,6) boundary-family
+exclusion, the W_N control, the local ring equality) pass at their literal
+triple-root-chart scope. Claim (7), the statement of the unsupported
+implication, was corrected: the diagonal system (D) and its degree budget
+belong to the triple-root chart ring and are not transported to the
+squarefree leading stratum, which needs its own descent and
+coefficient-cover conditions. Repair applied in the note. Reviewer's
+section, verbatim:
+
+### 7. T3 and the nonclaims: FAIL AS WRITTEN; exact scope repair available
+
+For the literal triple-root chart, the first unsupported implication is
+correctly identified as
+
+    full diagonal descent (D)
+      + every Jacobian row
+      + the fixed finite r/w-degree and leading budget
+      ==> d=gcd(f',g') is constant
+
+or, equivalently at the first-row stage, that there is no nonconstant `d`
+compatible with
+
+    d | kappa+L^2(U'V-UV')
+
+and all remaining equations. The second-row parameter `T`, every higher row,
+and every zero stratum must remain. The finite-jet controls prove why failure
+of the bare term `lambda*w` to descend cannot supply this implication.
+
+The wording becomes invalid at the parenthetical “(and for the squarefree
+leading data).” System (D) is the descent system of the triple-root chart
+ring
+
+    A=C[r,rw,w(c+rw),w^2(c+rw)].
+
+The candidate itself correctly notes earlier that squarefree cubic leading
+data have nonconstant leading coefficients and a different
+coefficient-cover/descent problem. Therefore (D), and the literal degree
+budget derived from this `A`, cannot simply be transported to that stratum.
+This is a scope mismatch, not a discovered contradiction in the triple-root
+argument.
+
+**Exact repair:** replace the opening of T3 by
+
+> For arbitrary residual `p,q` in the literal triple-root chart, the first
+> unsupported implication is (D) + all Jacobian rows + the prescribed finite
+> degree/leading budget `=> d` is constant.
+
+Then add separately, if desired:
+
+> The squarefree leading stratum has an analogous open immersion problem,
+> but its correct chart-specific descent and coefficient-cover conditions
+> have not been formulated or solved here.
+
+After that edit, all listed nonclaims are accurate: no T2 pair is produced;
+no complete Keller lifting is obtained from a finite jet; no general
+squarefree, arbitrary-cusp-divisor, fixed-degree-pair, or residual-sector
+theorem is proved; and neither the chart controls nor local-ring equality
+give an original plane Keller counterexample.
+
 ## Nonclaims
 
 Neither review promotes any node beyond its stated scope. The cusp lemma
 excludes no cusp; the classification excludes no stratum. The missing input
-for every cuspidal stratum remains original polynomial descent of the
-multiplier L (an Astra job on exactly that question is running). JC2 is OPEN.
+for every cuspidal stratum remains a GLOBAL argument through the complete
+polynomials: descent adds no local condition at the cusp and finite jets
+cannot decide it (descent-versus-boundary-cusp.md). JC2 is OPEN.
