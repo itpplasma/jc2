@@ -254,7 +254,51 @@ family (violates the leading form), the (32,48) near-Keller control
 composition controls, the automorphisms P=x+y^n, Q=y+P^k. One commit per
 checkpoint; the proof map is rebuilt with every graph change.
 
-## 7. Retired and parked routes (do not work unless H3 or H5 fail)
+## 7. Obsolete lines of work: STOP (retained as records and controls only)
+
+Agents on `max` and elsewhere must not spend time on the following. Each
+item is recorded in the proof graph with `execution: OBSOLETE-STOP`; its
+notes stay as controls and history, and nothing in them is a live task.
+The only live tasks are sections 3 (chris) and 4 (max).
+
+- **Cusp-only attempts** on the boundary parametrization of the cubic
+  chart (excluding or bounding the multiplier L, the boundary gcd, the x=0
+  boundary transfer, the fold correspondence, the genus budget of the
+  boundary curve, finite-row and completion controls, directional-ideal
+  obstructions): the machine never uses the cusp, and rows w^0..w^4 with
+  the leading-form bound decide everything the cusp was supposed to
+  decide. Stop.
+- **The universal producers G0 and G1** (multimode source ideal;
+  transverse regularity at the Kummer divisor) and every finite-Magnus,
+  full-moment, boundary-transfer or global-comparison attempt feeding
+  them: parked as fallback H7 only. Stop unless H3 or H5 fail.
+- **The two-ended global budget and boundary bookkeeping** (Euler
+  characteristic, Hurwitz and Picard identities of the normalization):
+  consistent, no contradiction; stop.
+- **Tuple-specific or degree-specific searches** (the (72,108) pair, the
+  (32,48) control as anything but a control, modular sampling): stop.
+- **Any argument that starts from the immersed reduction or from
+  minimality within a family**: the certificates and the bridge lemma do
+  not use them; stop unless H6 needs a specific coverage statement.
+- **The earlier direct-route reading lists and handoff packets**
+  (`docs/history/PLAN-before-corner-machine-20260913.md`,
+  `chris-wave-handoff-20260913.md`, `obstruction-catalog-20260913.md`,
+  `frontier-efficiency-audit-20260912.md`): history only.
+
+Records kept, by name (do not extend them): the universal producers'
+records `effective-root-characters-and-forcing-multiplier.md`,
+`g0-explicit-source-ideals-and-containment.md`,
+`escaping-divisor-kummer-specialization-obstruction.md`,
+`g1-global-comparisons-tested.md`; the cusp-only records
+`local-boundary-cusp-lemma.md`, `descent-versus-boundary-cusp.md`,
+`fold-correspondence-block-structure.md`, `boundary-curve-genus-budget.md`,
+`laurent-row-system-and-extreme-row-control.md`, and the max-branch
+records `cubic-x0-boundary-gcd-bridge.md` (the x=0 boundary gcd identity
+and the blacklisted direct transfer) and the directional-ideal
+obstruction; the two-ended dictionary
+`two-ended-dictionary-and-global-budget.md`.
+
+### Retired routes, for the record
 
 - The universal producers G0 (multimode source ideal) and G1 (transverse
   regularity at the Kummer divisor): every attempt ends at one named

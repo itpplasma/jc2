@@ -32,6 +32,15 @@ are history and controls, not instructions.
   PLAN section 3. Bounded worker runs (Sol, Luna) only for the technical
   packages, always with an exact checker, never promoting a status.
 
+## Stop list
+
+Do not work on anything listed in `PLAN.md` section 7 (cusp-only
+attempts, the universal producers G0/G1 and their feeders, the two-ended
+budget, tuple-specific searches, immersed-reduction and family-minimality
+arguments, the earlier direct-route handoffs). Their graph nodes carry
+`execution: OBSOLETE-STOP`. A task is live only if it is in PLAN section
+3 (chris) or section 4 (max).
+
 ## Evidence discipline
 
 Keep PROVED HERE, QUOTED-CHECKED, CONDITIONAL, REFUTED, AUTHOR PROOF and
