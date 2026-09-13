@@ -1,6 +1,6 @@
 terminal: original-unrestricted-JC2-four-polynomial-identities
 terminal_status: OPEN
-review: per-node; new root-trace, full-coefficient, universal contact, active-gcd, source-root and unrestricted front-end claims independently audited; external characteristic consumer quoted and checked; earlier author proofs retain pending review
+review: per-node; new root-trace, full-coefficient, universal contact, active-gcd, source-root, left-face, cubic right-factor and unrestricted front-end claims independently audited; external characteristic consumer quoted and checked; earlier author proofs retain pending review
 owner: PLAN.md
 scope: compact-active-dependency-graph
 historical_catalog:
@@ -134,7 +134,15 @@ nodes:
     sections: [5, 6, 7]
     depends_on: [direct-actual-target-magnus-contact-budget, direct-source-polynomial-key-characteristic-consumer]
     result: any minimal unrestricted counterexample has 1<=g<d=gcd(p,q) and g*Delta>=2; all d=1 and all Delta=1 with prime d are excluded uniformly
-    boundary: no arbitrary noncoprime or composite-d closure is claimed; g is computed on each actual coefficient stratum
+    boundary: this active-gcd argument alone does not close composite-d Delta=1; the separate left-face theorem excludes all Delta=1, and g is still computed on each actual coefficient stratum
+  - id: direct-universal-left-face-slope-obstruction
+    status: PROVED-HERE-scoped
+    review: independent-PASS including negative-weight slice existence, every repeated-root resonance and actual-support strictness
+    files: [research/general-pq-carry-20260911/universal-left-face-slope-obstruction.md, research/general-pq-carry-20260911/check_left_face_rational_slice.py]
+    sections: [1, 2, 3, 4, 6, 7]
+    depends_on: [direct-actual-signed-strip-interface, direct-actual-source-residue-rigidity, direct-integral-source-characteristic]
+    result: an actual nonmonomial left face has a rational homogeneous slice and positive weight at most n-m-1; the original source supplies a face with 1<=beta*h-alpha*e<=Delta-1, excluding every Delta=1 source pair for arbitrary p,q,d,g
+    boundary: positive integer pole resonance is necessary, not sufficient; monomial initial forms and repeated-root resonances survive; no claim of historical novelty or unrestricted inversion
   - id: direct-strict-slope-polynomial-root-producer
     status: PROVED-HERE-scoped
     review: independent-PASS including the strict threshold, k=1 and the arbitrary-gcd Delta=1 corollary
@@ -153,6 +161,22 @@ nodes:
     premise: actual primitive source pair with active g*Delta=2; p_star=p/g, q_star=q/g, a=alpha*g, b=beta*g
     result: one escaping E has e=b-1=h+1 and F_E=C(s,q0) of degree p_star; constant original-completion prefixes give polynomial P,Q transports and actual target ramification e; R=(P^(1/p_star))_+ is polynomial and P,Q are integral over C[x,R], R is integral over C[x,P], and the same-field finite projection degree strictly falls from beta*p to beta*g
     boundary: the compared normalizations are over C[x,P] and C[x,R], not C[P,Q]; no Keller mate or plane automorphism is constructed, no x=infinity place is removed, and primitive D has an E pole when g>1
+  - id: direct-gap-two-polynomial-root-and-cubic-slope
+    status: PROVED-HERE-scoped
+    review: independent-PASS including original-plane root extraction and the retained rational cubic companion
+    file: research/general-pq-carry-20260911/universal-left-face-slope-obstruction.md
+    sections: [4, 5]
+    depends_on: [direct-universal-left-face-slope-obstruction, direct-strict-slope-polynomial-root-producer, direct-active-gap-two-finite-source-model]
+    result: every Delta=2 source pair has polynomial primitive root D; the actual active-gap-two leading form further forces g=alpha=1 and beta=3, with R=x*(y^3+A*y+B)-c*y+C and c nonzero
+    boundary: the active-gap-two model is used only for the cubic-slope conclusion, not all-Delta=2 polynomiality; R need not have a polynomial Keller mate
+  - id: direct-cubic-right-factor-degree-reduction
+    status: PROVED-HERE-scoped
+    review: independent-PASS including all cubic multiplicities, rational-generator descent, original polynomiality and global degree-sum minimality
+    files: [research/general-pq-carry-20260911/rational-cubic-right-factor-reduction.md, research/general-pq-carry-20260911/check_cubic_right_factor_controls.py]
+    sections: [1, 2, 3, 4]
+    depends_on: [direct-gap-two-polynomial-root-and-cubic-slope, direct-active-gap-two-finite-source-model, direct-actual-signed-strip-interface]
+    result: every proper rational right factor over C(R) is excluded or, in the quadratic triple-root case, yields a genuine polynomial Keller counterexample with degree sum strictly below 4*(p+q); global minimality therefore forces C(R,P,Q)=C(x,y)
+    boundary: no membership R in C(P,Q) or general Jac=w classification follows; the exact original descent ring is retained, and the primitive critical-degree (4,10) control fails that descent
   - id: direct-finite-magnus-window-packet
     status: AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
@@ -184,8 +208,8 @@ nodes:
     status: OPEN
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md
     sections: [6, 7]
-    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-active-gap-two-finite-source-model]
-    missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, universal active-gcd contact and the constructed source projection where g*Delta=2; finite source projection decrease alone is not Keller degree loss
+    depends_on: [direct-finite-transverse-pole-detector, direct-integral-source-characteristic, direct-actual-target-magnus-contact-budget, direct-universal-left-face-slope-obstruction, direct-cubic-right-factor-degree-reduction]
+    missing: derive one-divisor transverse regularity or a genuine Keller degree reduction using the complete source deformation, universal active-gcd contact, actual left-face restriction and cubic source model with C(R,P,Q)=C(x,y) where g*Delta=2; neither this field identity nor source projection decrease puts R in the target field
     minimal_missing_lemma: for the special active-gap-two R=(P^(1/p_star))_+, either {R,-} has a polynomial slice S with {R,S} in C^times, or its obstruction produces an actual original-plane boundary valuation regular on P,Q with nonconstant residue and inherited two-ended characteristic data
     boundary: same-field projection drop, relative-different/conductor data and the auxiliary Kummer divisor do not supply the slice, the valuation, or plane descent
     falsifier: the genuine automorphism P=x+y^n,Q=y+P^k has a finite integral packet but a transverse pole; a proof omitting residual degree/endpoint distinctions is invalid
@@ -198,8 +222,8 @@ nodes:
     boundary: the primitive full-system and active-gcd family exclusions do not close arbitrary noncoprime production
     execution: independent-producer-route
     primitive_closure: direct-primitive-full-system-exclusion closes the complete stated primitive saturated system
-    source_family_closure: direct-unrestricted-active-gcd-obstruction excludes all d=1 and Delta=1 with prime d, strengthening the retained coprime Delta=1 proof
-    produced_source_input: kappa0=0, monomial endpoints, 1<=g<d and g*Delta>=2; the active-gap-two finite source model supplies actual polynomial roots and simultaneous transports
+    source_family_closure: the active-gcd consumer excludes all d=1 and the universal left-face theorem excludes every Delta=1, with no component-degree gcd restriction
+    produced_source_input: kappa0=0, monomial endpoints, 1<=g<d, Delta>=2 and 1<=beta*h-alpha*e<=Delta-1; every Delta=2 has a polynomial primitive root, while active gap two has the actual cubic source model and C(R,P,Q)=C(x,y)
   - id: direct-g1-one-generator-transverse-discriminant
     status: CONDITIONAL-AUTHOR-PROOF-review-pending
     file: research/general-pq-carry-20260911/g0-g1-vertical-kernel-invariant.md

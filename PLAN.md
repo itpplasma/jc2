@@ -7,7 +7,7 @@ Keller pair, prove all four polynomial inverse identities in `docs/target.md`,
 or verify a genuine polynomial counterexample. **The terminal target is OPEN.**
 Evidence classes remain scoped to each claim. The new root-trace and
 source-residue, full-coefficient, finite-source, universal contact, active-gcd,
-source-root and unrestricted front-end theorems below have
+source-root, left-face, cubic right-factor and unrestricted front-end theorems below have
 independent correctness audits; earlier
 AUTHOR PROOF entries retain their pending-review status. Symbolic replay is
 not independent review, Lean certification, or a proof of unrestricted JC2.
@@ -160,10 +160,47 @@ Combining with the polynomial-key consumer gives the universal restrictions
 
     1<=g<d,  g*Delta>=2.
 
-In particular Delta=1 with ANY prime d is excluded, as well as all d=1.
+This excludes all d=1; the left-face argument below now excludes ALL Delta=1.
 This is not a fixed-degree computation or an assumption that negative
 modes vanish. Contact alone still does not identify q0 with the finite
 packet: the retained nodal control has a nonzero later remainder.
+
+## Universal left-face inequality and consecutive-slope exclusion
+
+Read `research/general-pq-carry-20260911/universal-left-face-slope-obstruction.md`.
+**PROVED HERE; independently audited, with arbitrary repeated factors.**
+
+For an actual nonmonomial left face F=P_w with w=(-e,h), 0<h<e,
+gcd(h,e)=1 and positive weight omega, the original Keller algebra supplies
+a rational homogeneous tau with J(F,tau)=F. Writing
+
+    F=x^l*y^r*product_i(x^h*y^e-c_i)^S_i,
+
+the exact rational differential equation forces at least one of
+(r-l)/omega and (e-h)*S_i/omega to be a positive integer. All nonzero
+roots and their multiplicities are retained. For its upper-right corner
+(m,n), this gives 0<omega<=n-m-1.
+
+The actual monomial endpoint and nonconstant P(0,y) produce such a face
+directly from the source support, with
+
+    1<=beta*h-alpha*e<=Delta-1.
+
+Thus EVERY Delta=1 source pair is excluded, for arbitrary p,q,d,g.
+A globally minimal counterexample must have Delta>=2. For EVERY Delta=2
+pair, beta*h-alpha*e=1<e produces the original polynomial primitive root
+D=(P^(1/p))_+. No active-gcd-one hypothesis is needed for polynomiality.
+
+For active g*Delta=2, the already constructed leading form
+(x^a*y^(a+2)-c*y)^(p/g) has weight a*p/g. The same inequality forces a=1:
+
+    g*Delta=2 => g=1, alpha=1, beta=3.
+
+The surviving cubic has an actual rational companion; that companion is
+not polynomial and is explicitly retained. The rational-slice machinery
+is reconstructed classical Dixmier/Keller machinery, not claimed as
+historically new. `check_left_face_rational_slice.py` guards monomial
+Keller controls, repeated-root resonances and the strict root threshold.
 
 ## Actual polynomial root and strict finite source projection
 
@@ -173,8 +210,9 @@ Read `research/general-pq-carry-20260911/active-gap-two-finite-source-model.md`.
 The general strict-slope producer proves (P^(1/k))_+ is an original
 polynomial if P has leading term x^(A*k)y^(B*k) and every generic P=s
 root has pole slope at most H/E with B*H-A*E<E. Equality is insufficient.
-For every actual Delta=1 source pair, the primitive root
-D=(P^(1/p))_+ is polynomial and D(0,y) is constant, for arbitrary d,g.
+The new left-face theorem supplies this strict hypothesis for every
+Delta=2 source pair. The earlier Delta=1 polynomial-root result remains
+valid but is superseded by exclusion of that entire family.
 
 In every surviving active-gap-two class g*Delta=2, put
 
@@ -196,15 +234,47 @@ escaping chart. Norms over ALL b generic R branches give
 The integral closures of C[x,R] and C[x,P] in the SAME field C(x,y)
 coincide, while the finite projection degree falls from beta*p to beta*g.
 Since g<d, this decrease is strict in every surviving active-gap-two case.
-It is not yet a Keller degree reduction: no Keller mate for R or equality
-with the normalization of C[P,Q] is asserted. When g>1 the primitive D
-still has an E pole, despite being polynomial on the original plane.
+This finite projection decrease is not a Keller degree reduction: no
+Keller mate for R or equality with the normalization of C[P,Q] is asserted.
+The original model's distinction between primitive and effective roots
+remains valid; the left-face theorem now excludes its g>1 cases.
 
-Use this constructed source model and its simultaneous P,Q transports
-for the next degree-reduction argument; retain all x=infinity places.
+The surviving model has
+
+    R=x*(y^3+A*y+B)-c*y+C, c!=0,
+
+and P,Q are regular at y=infinity on its generic rational fibre. All
+cubic discriminant strata and all x=infinity places remain in scope.
 The new checker `check_active_gcd_contact_controls.py` guards constant
 versus x-dependent separation, negative-index inertia, contact versus
 equality, primitive versus effective roots, and nonzero carries.
+
+## Cubic right factors and a genuine polynomial degree reduction
+
+Read `research/general-pq-carry-20260911/rational-cubic-right-factor-reduction.md`.
+**PROVED HERE; independently audited.** Minimality here means the minimum
+ordinary degree sum among ALL genuine polynomial Keller counterexamples.
+
+For the surviving cubic R, the differential kappa*dy/(y^3+A*y+B) controls
+every common rational right factor of P,Q over C(R). A double root of the
+cubic forces field degree one. In the squarefree case, original polynomial
+descent makes both source x-derivatives vanish at any ramified root, which
+contradicts the constant Jacobian. All ramification indices are allowed.
+
+The only remaining proper factor would be quadratic in the triple-root
+case. Its actual parity gives a polynomial Keller pair in (r,h), h=1/y^2,
+of degrees at most floor(5p/2), floor(5q/2), strictly below 4p,4q. A
+polynomial inverse for it would make 1/y^2 polynomial in the original
+P,Q, so it is a genuine smaller counterexample and violates minimality.
+Consequently the original model satisfies
+
+    C(R,P,Q)=C(x,y).
+
+This does not yet put R in C(P,Q). The exact triple-root descent ring is
+C[r,r*w,w*(c+r*w),w^2*(c+r*w)], with r=x*y^3-c*y and w=1/y.
+The retained primitive Jac=w control has nondividing critical degrees
+(4,10) but fails this ring condition by an explicit y^(-2) term. Thus a
+general critical-degree assertion cannot replace original plane descent.
 
 ## Finite Magnus packet: banked universal construction at chart hypotheses
 
@@ -275,6 +345,9 @@ original-plane boundary valuation regular on `P,Q`, with nonconstant residue
 and the inherited two-ended characteristic data. Same-field projection drop,
 relative-different/conductor data and the auxiliary Kummer divisor do not
 provide either alternative.
+The new left-face restriction and cubic field identity supply actual-source
+inputs; only the exceptional proper-factor case already gives a Keller
+degree decrease.
 
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
@@ -297,9 +370,10 @@ Isolated-face, fixed-D and pre-scalar-only rank arguments remain refuted.
 New work must exploit the retained multimode forcing and full source ideal,
 not another finite sample or another local-rank calculation.
 The full primitive saturated 2:3 system, all coprime source powers and
-Delta=1 with prime degree gcd are excluded. General production must use
-kappa0=0, monomial endpoints, the active-gcd restrictions and the actual
-finite-source model where g*Delta=2. Later moving coefficients and their
+ALL Delta=1 source pairs are excluded. General production must use
+kappa0=0, monomial endpoints, the active-gcd and left-face restrictions,
+primitive-root polynomiality for Delta=2 and the actual cubic source model
+where g*Delta=2. Later moving coefficients and their
 stronger divisibilities remain unproved.
 
 ### Full coefficient inverse, source-Euler exclusion and finite reconstruction
@@ -359,7 +433,7 @@ unreviewed extra max claims are not promoted by this update.
 | M1: root extraction | Formalize the coefficient window and source projection; audit literal A=P | No arbitrary-completion algebraicity claim |
 | M2: finite projection | Preserve the scalar window/G_low and integral cover | No inherited pole budget or plane membership |
 | M3: local detector | Formalize the product identity and one-divisor test, including K=3 | No automatic regularity producer |
-| P1: global producer | Use full active-gcd contact and the constructed same-field source projection for actual degree loss | Source projection decrease is not a Keller degree decrease; retain the hostile controls |
+| P1: global producer | Use full active-gcd contact, actual left-face constraints and the cubic source model with C(R,P,Q)=C(x,y) for plane descent or degree loss | Source projection decrease is not a Keller degree decrease; retain all source punctures and hostile controls |
 | P0: primitive system | Closed by the full logarithmic root-trace theorem | Exact (S),(J),(L),(D) scope; no arbitrary-p:q claim |
 | P0: general producer | Apply the multimode Euler forcing and zero endpoint to the exact finite source-support ideal | Preserve all parameters, later motion, both endpoints and singular/zero strata |
 
