@@ -1,8 +1,10 @@
 # The d=4 chart systems at (2,5) and (2,7) have no solution: exact certificates
 
-13 September 2026. **AUTHOR PROOF with exact computer-algebra certificates
-(Astra one-shot, lane L-G; reproducer `solve_higher.py --all`, about 100 s,
-144 PASS records); independent Astra-max audit in progress (lane R-G).**
+13 September 2026. **PROVED HERE at the fixed-system scope: exact
+computer-algebra certificates (Astra one-shot, lane L-G; reproducer
+`solve_higher.py --all`, about 100 s, 144 PASS records); independent
+Astra-max adversarial audit PASS (lane R-G, recorded in
+`chris-wave-independent-reviews-20260913.md`).**
 Scope: the finite literal-chart systems of `chart-polygon-consequences.md`
 at (m,n)=(2,5) (degrees (32,80)) and (2,7) (degrees (32,112)), with
 c=lambda_0=1, using the audited high-row parametrizations

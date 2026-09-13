@@ -400,3 +400,29 @@ of the square-root Laurent expansion at w=infinity with leading term
 parametrizations; not a re-audit of the corner theorem and no
 unrestricted claim.
 
+## chart-system-two-five-seven-certificates.md
+
+Lane R-G, gpt-6-astra (max), adversarial mode, independent oracle built
+from the recurrence j r^2 c_j = sum_i ((n+2)i/2 - j) f_i c_(j-i) for the
+fractional power (no import of the supplied scripts), frozen inputs
+candidate `468288a5652f25d16616368ef1dbfaa97b6f2941571199894e9a77bcb42c32fe`,
+reproducer `d22f3c83b835a76669023d38a23f815d9625e2aa47fdca450a3a066b18627080`.
+
+**Verdict: PASS. First invalid bridge: none. Required repair: none.**
+Per claim: frozen residual formulas agree with independently reconstructed
+polynomial parts and Jacobians; target translations and polynomial shifts
+retain every parameter stratum (for n=5, F -> F+2lambda_3/5 leaves
+lambda_1-3lambda_3^2/10; for n=7 the two lower constants transform by the
+displayed cubic formulas) and the shift w -> w+r preserves the descent ring
+itself; the rational Euler reduction including the shifted row-0 equation;
+(2,5): constant W, polynomial alignment, degree-one product and quadratic
+contradiction; (2,7): every coefficient elimination and separate zero
+branch, both leading-form square arguments including nonvanishing of the
+leading G, the quadratic completion with exhaustive even and odd
+recurrences, the fact that a rational primitive of 1/M^2 for a cubic M
+forces a triple root, and all three final pole-order comparisons; the
+144-record replay (102 s) matches the independent evidence; all ten
+numerators used for n=5,7 have only nonzero integer denominators. Scope:
+the fixed systems at (2,5) and (2,7) under the literal-chart hypotheses;
+nothing unrestricted.
+

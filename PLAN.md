@@ -30,12 +30,12 @@ State after the wave, by evidence class. PROVED HERE at scope (audited):
 the literal-chart corner theorem (at d=4, GGV's universal Theorem 7.11
 with Proposition 6.1(9) forces [x^p]P=y^(3p), so only the triple-root
 stratum survives and the thirteen squarefree strata are excluded; GGV is
-quoted-checked input); the (2,3) chart-system certificate (no Keller pair
-with the d=4 literal-chart hypotheses at degrees (32,48), proved without
-the cusp); the Type I pole exclusion, the two-ended dictionary, the
+quoted-checked input); the (2,3), (2,5) and (2,7) chart-system certificates (no Keller pair
+with the d=4 literal-chart hypotheses at degrees (32,48), (32,80) and
+(32,112), proved without the cusp; the last is beyond the published
+degree bounds); the Type I pole exclusion, the two-ended dictionary, the
 gcd-16 corner record and the G1 specialization obstruction. AUTHOR PROOF,
-audit pending or in progress: the (2,5) and (2,7) certificates (the
-latter beyond the published degree bounds), the uniform chart reduction
+audit pending or in progress: the uniform chart reduction
 with the n=5 witness, the Delta=3 face classification, the G0
 forcing-multiplier and explicit-ideal records, the three tested G1 global
 comparisons, the fold-correspondence block structure, the boundary-curve
@@ -776,9 +776,9 @@ so the (2,3) chain does not copy verbatim; the remaining task is to exclude
 the complete mixed-tail equations with kappa nonzero for every odd n and
 then for every m.
 By direct computation the next two cases are also dead:
-`chart-system-two-five-seven-certificates.md` (AUTHOR PROOF with exact
-reproducers, Astra audit in progress) proves that the (2,5) and (2,7)
-systems have no solution with kappa nonzero; (2,7), degrees (32,112), is
+`chart-system-two-five-seven-certificates.md` (PROVED HERE at the fixed-system scope; exact reproducers; Astra audit
+PASS) proves that the (2,5) and (2,7) systems have no solution with kappa
+nonzero; (2,7), degrees (32,112), is
 the first case beyond the published degree bounds, and its chain uses row
 0 for the first time.
 
