@@ -1,11 +1,49 @@
 # The d=4 chart system at m=2 is empty for every odd n: author proof
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot, lane L-H; 164 counted
-exact identity checks plus support and degree assertions; both supplied
-reproducers recover the n=3,5,7 certificates; direct residual checks and
-the tail recurrence pass through n=9, final pole pairs (31,9), (21,8),
-(11,7)); controller review pending (no further frontier-model audits by
-policy).** Claim: the finite d=4 literal-chart system at m=2 has no
+13 September 2026 (reviewed 14 September). **PROVED HERE at the stated
+scope, independently audited (Astra one-shot, lane L-H; 164 counted exact
+identity checks; independent Opus review with a 397-check oracle that
+imports nothing from the lane, `controller-uniform/review_oracle_uniform_two_n_opus.py`,
+full text `controller-uniform/review-uniform-two-n-opus.md`, recorded in
+`chris-wave-independent-reviews-20260913.md`; no invalid step found; the
+n=9 case confirmed by two independent routes, one of which uses neither
+(Q) nor (O)).** Scope: the finite d=4 literal-chart system at m=2,
+alpha=1, c,lambda_0!=0, has no solution with kappa!=0 for any odd n>=3,
+conditional on the corner data of `chart-polygon-consequences.md` and the
+GGV corner theorem at their recorded status. Repairs from the review,
+applied here as addenda to the unchanged lane text:
+
+- (G1, load-bearing, used but unstated) in Lemma S the retained even part
+  E(F) satisfies deg_F E <= (n-1)/2, because deg_w F^i=6i, deg_w G=3n and
+  the top rows r^(2i)w^(6i), (-r)^n w^(3n) cannot cancel (equivalently
+  8i<=4n from the total degree); without it E(F) could dominate P_n.
+- (G2) Lemma S uses deg_w P_n <= 3n, from F^(n/2)=(-1)^n r^n w^(3n)(1+O(1/w)).
+- (G3) the abstract's "applied at three weights this forces A linear in r"
+  is to be read as: at each of the three weights the support leaves a
+  one-parameter leading cubic (-v^3+e, -v^3+bv, -v^3+f) that is squarefree
+  exactly off its zero stratum, and the zero stratum is the branch the
+  chain continues on; the body proves exactly this.
+- (C24) in the square-root normal form of `chart-polygon-consequences.md`
+  section 8, E_1=K+WA_2=rY identically; the uniform proof establishes the
+  "W constant" half (W=z) for every odd n but NOT "E_1=0": Y_0 stays free
+  to the end (in the n=5, b_0=2 stratum it is pinned to alpha z, not 0),
+  and no shift w->w+mu r repairs this. The fixed-n certificates reach
+  E_1=0 only in their own r-dependent coordinates v=w-L.
+- (B1) the checker digest: `check_uniform_two_n_emptiness.py` was edited
+  after the freeze by commits bce202a and a6b0cd9 (import plumbing only);
+  its current SHA256 is d46550911239ffbda93cd47f4821d07be440412940b38c167d360a01dbf7f594.
+- (B2, B3) the checker imports `solve_chart_system_two_five_seven` and
+  checks the uniform pole step only at n in {3,5,7,9} and through the n=7
+  specialization; the independent oracle above verifies the exact pole
+  orders (n+1)(3-b_0)+1 versus 9-b_0 symbolically with every lower
+  constant retained, the arithmetic for all odd n<=1999, and the (O)
+  equation by Groebner basis [1] for n=3,5,7,9 in all three strata.
+
+The audited (2,7) mechanism (25 versus 9, 17 versus 8, 9 versus 7) is
+reproduced verbatim at n=7; (2,3) and (2,5) agree in conclusion by other
+routes; the n=5 witness is not excluded, for the right reason (its right
+side 5r^2/8 is even in s). With the bridge lemma this is half of B>20;
+general m (H2) remains open. Claim: the finite d=4 literal-chart system at m=2 has no
 solution with kappa!=0 for every odd n>=3. With the bridge lemma and the
 still-open general m this is half of B>20.
 

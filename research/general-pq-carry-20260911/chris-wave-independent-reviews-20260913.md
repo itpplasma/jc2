@@ -513,3 +513,42 @@ control and survives exactly as GGV's Theorem 7.11 exception.
 section 4 T2's reconciliation item is closed; the one-problem note's
 Laurent section carries the scope correction; both graph nodes updated.
 
+## uniform-two-n-emptiness-author-proof.md (H1)
+
+Opus review (controller-launched, 14 September), fresh oracle
+`controller-uniform/review_oracle_uniform_two_n_opus.py` (397 checks, 0
+failures, imports nothing from the lane); full text in
+`controller-uniform/review-uniform-two-n-opus.md`. **PASS at the stated
+scope; no invalid step found.** Re-derived: the normalization and the
+shift w_old=w+r (a bijection on the 26 parameters, whose count is
+confirmed independently as the exact solution space of the chart
+conditions); Lemma S including the cubic-square consequence and all
+twelve rows of the weight table in their load-bearing order; Lemma T by
+direct differentiation for a general cubic and quadratic (formula (T)
+confirmed) and the gcd step for k=2..6; the "three weights" coverage,
+which holds because at each weight the support pins the leading cubic to
+a one-parameter family with only the squarefree and triple-root strata;
+the completion, the even/odd exhaustion and (O); residues forcing the
+triple root in all three root strata; the exact pole orders
+(n+1)(3-b_0)+1 versus 9-b_0 with every lower constant retained, equality
+only at (n,b_0)=(5,2); the n=5, b_0=2 endgame strengthened to a Groebner
+basis [1] over all six t-coefficients; n=9 confirmed by two independent
+routes (one without (Q) or (O)); seven hostile controls fail exactly the
+hypotheses they should, and the n=5 witness survives for the right
+reason. Repairs required before promotion, all applied in the note
+header: G1 (deg_F E<=(n-1)/2, load-bearing), G2, G3, the normal-form
+correction E_1=rY (the proof gives W constant, not E_1=0), the checker
+digest (post-freeze commits bce202a, a6b0cd9), the independent oracle
+(the review's), and the uniform pole step beyond the n=7 specialization.
+Status: PROVED HERE, scoped, independently audited. With the bridge lemma
+this is half of B>20; H2 (general m) remains open.
+
+## Technical package T5 (formal-ready extraction)
+
+Opus, 14 September: `formal/identities/` (README, three identity files,
+independent verifier, generators). Both reproducers replayed with
+matching digests; 218 identities verified by expansion; the oracle steps
+of the notes (Nullstellensatz cofactors, the (2,7) W3 Groebner step, the
+25 elimination steps, the square completion) made explicit; 26 side
+conditions listed as not expressible by expansion. No status promoted.
+
