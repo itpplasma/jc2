@@ -3,7 +3,7 @@
 import math,time,json,ast
 from sympy.polys.rings import ring
 import sympy as S
-import solve_m3 as M
+import solve_chart_system_m3 as M
 r,w,t=M.r,M.w,M.t
 count=0
 def check(ex,tag):
