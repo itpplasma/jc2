@@ -155,27 +155,38 @@ chart (D,1/y) is birational exactly as in the cubic. The Delta>=3 part of
 G-C has no polynomial primitive root in general and only the effective root
 R; that is where nothing at all is known beyond items 5-8.
 
-For the two calibration pairs: (72,108) at (1,3,18,27) has g in {1,2,3,6},
-hence delta in {1,3} and slopes 1/2 or 2/5; (75,125) at (1,4,15,25) has
-Delta=3 and is entirely in the unstructured part.
+For the published survivor (72,108) at (2,7,8,12), Delta=5: entirely in
+the unstructured part. The cubic chart at d=4 (GGV's B=16) has g=1 only
+(g<d, g|p with p=4m: g in {1,2}; g=2 would need Delta*g=4 with alpha=1,
+beta=3, Type I), so B=16 is covered by the cubic model plus the g=2 Type I
+family.
 
 ## 4. Calibration against the literature
 
 Mapping: N=(alpha+beta)p, M=(alpha+beta)q, gcd(N,M)=(alpha+beta)d with d>=2
-proved here. Unverified placeholders (recorded values, primary sources not yet re-read):
-Heitmann gcd(N,M)>=16; GGV gcd(N,M) != 2*prime; Moh max(N,M)>100;
-Orevkov/Domrina mu>=5; GGHV enumeration below 125 leaving (72,108).
+proved here. Verified at primary sources in `literature-calibration-20260913.md` (same
+directory): with d=gcd(p,q), GGV's corner is A0=(alpha*d,beta*d),
+B=gcd(N,M)=(alpha+beta)*d, B>=16, B=16 or B>20, B not p or 2p, alpha*d>=4,
+beta*d<=alpha*d*(alpha*d-1), d>=3; Moh max(N,M)>100, Nguyen 2025 >104, GGHV
+>=125 unless {N,M}={72,108}; Orevkov/Domrina mu>=5. The enumeration script
+still uses the older placeholder flags (gcd>=16, gcd!=2*prime, max>100).
 
 Consequences (see `enumerate_residual_tuples.py` output, section 4a):
 
 - cubic model (alpha,beta)=(1,3): gcd(N,M)=4d, so Heitmann needs d>=4 and
   GGV is automatic; Moh needs q>=26. The smallest cubic tuple surviving all
   three placeholder bounds is recorded in 4a.
-- (72,108)=(4*18,4*27): (alpha,beta)=(1,3), (p,q)=(18,27), d=9, g in {1,3}.
-  g=1 is the cubic model with its cuspidal strata still open; g=3 is a
-  g Delta=6 family with nothing beyond items 5-8.
-- (75,125)=(5*15,5*25): (alpha,beta)=(1,4), Delta=3, (p,q)=(15,25), d=5,
-  g in {1,3}. Entirely in G-C. This is the public Strinz frontier.
+- (72,108): GGHV's surviving subcase is A0=(8,28), i.e.
+  (alpha,beta,p,q)=(2,7,8,12), Delta=5, d=4, g in {1,2}, so g*Delta in
+  {5,10}, entirely in G-C; the cubic subcase (1,3,18,27) was discarded by
+  GGHV (Cor. 5.7), and the Delta=1 chart (4,5,8,12) is not admissible there.
+- The cubic chart (1,3) is GGV's B=16 corner (4,12) at d=4; GGV Cor. 7.13
+  fixes its opposite face x^m*(x*y^4-lambda0)^(3m), m=p/4. Closing the
+  cuspidal cubic strata for all p,q would prove gcd(N,M)!=16, hence
+  gcd(N,M)>20, which is beyond the published bounds.
+- (75,125): the manuscript cited in `literature-transfer-audit-20260912.md`
+  could not be located; do not use it as a premise or stress model. Its
+  arithmetic chart (1,4,15,25) is nevertheless an admissible G-C tuple.
 
 Reading: the repository's family exclusions and the published degree
 bounds are complementary, not nested. Neither implies the other. PLAN.md
@@ -278,15 +289,14 @@ decompositions of (75,125):
 Observations from the enumeration:
 
 - Under the proved restrictions alone the smallest admissible tuple has
-  ordinary degrees (16,24); the published bounds, if verified, push the
-  first survivor to max degree 105 and the first cubic-chart survivor to
-  (72,108) itself. So for the cubic chart the repository's exclusions and the
-  published bounds overlap exactly at (72,108): finishing the cubic cusps
-  would exclude the g=1 chart of that pair, but not its g=2,3,6 charts.
-- The repository's own historical (72,108) tuple (alpha,beta,p,q)=(4,5,8,12)
-  has beta-alpha=1 and is now excluded by the left-face theorem. The other
-  (72,108) charts have Delta>=2; which one the published surviving shape
-  actually uses is the question sent to the literature agent (item 23).
+  ordinary degrees (16,24); with the placeholder bounds the first survivor
+  has max degree 105. GGV's stronger corner list (Remark 7.14, B<=50) admits
+  (1,3)-type corners only at d in {4,7,8,10,11,12}; GGHV discarded the
+  (1,3,18,27) subcase of (72,108).
+- The repository's historical (72,108) tuple (alpha,beta,p,q)=(4,5,8,12)
+  has beta-alpha=1 and is excluded by the left-face theorem; GGHV list it as
+  not admissible anyway. Every corner in GGV's list has beta-alpha>=2, so
+  Delta>=2 is consistent with the literature but not new; Delta>=3 would be.
 - (75,125), the public Strinz frontier, has a single admissible chart
   family (alpha,beta)=(1,4), (p,q)=(15,25), d=5, with g=1 (g Delta=3) or
   g=3 (g Delta=9). Both are in G-C, untouched by every cubic result.

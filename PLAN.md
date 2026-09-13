@@ -883,9 +883,30 @@ N=(alpha+beta)*p, M=(alpha+beta)*q, gcd(N,M)=(alpha+beta)*gcd(p,q) with
 gcd(p,q)>=2 proved here, enumerates the admissible chart tuples
 (`enumerate_residual_tuples.py`), and notes that the historical (72,108)
 chart (alpha,beta,p,q)=(4,5,8,12) has Delta=1 and is now excluded, while
-that degree pair retains thirteen admissible charts with Delta>=2. The
-published degree bounds it quotes are unverified placeholders pending a
-primary-source audit. `max-branch-audit-20260913.md` audits every file on
+that degree pair retains thirteen admissible charts with Delta>=2.
+`literature-calibration-20260913.md` verifies the published constraints at
+their primary sources (Magnus; Nakai--Baba; Appelgate--Onishi; Nagata
+1988/89; Abhyankar 2008; Moh 1983; Nguyen 2025; Heitmann 1990; GGV
+2017/2026; GGHV; Orevkov and Domrina; Makar-Limanov; Lee--Li;
+Abhyankar--Assi; Nguyen Van Chau) and corrects three misattributions in
+earlier notes: gcd<=8 and prime gcd are Nagata/Abhyankar, not
+Appelgate--Onishi; Crelle 340 is by Moh alone; Nakai--Baba's statement is
+prime, 4, or larger degree 2p. In chart parameters, with d=gcd(p,q), GGV's
+standard corner is A0=(alpha*d,beta*d) and B=gcd(N,M)=(alpha+beta)*d with
+B>=16, B=16 or B>20, B neither p nor 2p, alpha*d>=4,
+beta*d<=alpha*d*(alpha*d-1), d>=3; max(N,M)>100 (Moh), >104 (Nguyen
+2025), >=125 unless {N,M}={72,108} (GGHV); mu>=5 (Orevkov, Domrina).
+Consequences: the proved Delta>=2 agrees with every corner of GGV's Remark
+7.14 list and is not a new exclusion (Delta>=3 would be); the proved d>=2
+is weaker than GGV's d>=3; the cubic chart (1,3) is exactly GGV's B=16
+corner (4,12) at d=4, whose Corollary 7.13 also fixes the opposite face
+x^m*(x*y^4-lambda0)^(3m), m=p/4, so closing the cuspidal cubic strata for
+all p,q would prove gcd(N,M)!=16, hence gcd(N,M)>20, beyond the published
+bounds; the surviving GGHV (72,108) shape is A0=(8,28), i.e.
+(alpha,beta,p,q)=(2,7,8,12) with Delta=5 and g in {1,2}, while the cubic
+subcase (1,3,18,27) was discarded there; the "(75,125)" manuscript cited in
+`literature-transfer-audit-20260912.md` could not be located and must not
+be used as a premise or stress model. `max-branch-audit-20260913.md` audits every file on
 `origin/max` at `a7a4d2e`: nothing there advances G0/G1 or the cuspidal
 cubic; the a7a4d2e opposite-boundary control violates C(R,P,Q)=C(x,y) and is
 repaired there by the variant P0=r^p+r*w, Q0=x-r^q, which keeps ring
