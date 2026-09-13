@@ -595,6 +595,12 @@ and exhibits an exact n=5 witness with all positive rows zero and R2!=0,
 so the (2,3) chain does not copy verbatim; the remaining task is to exclude
 the complete mixed-tail equations with kappa nonzero for every odd n and
 then for every m.
+By direct computation the next two cases are also dead:
+`chart-system-two-five-seven-certificates.md` (AUTHOR PROOF with exact
+reproducers, Astra audit in progress) proves that the (2,5) and (2,7)
+systems have no solution with kappa nonzero; (2,7), degrees (32,112), is
+the first case beyond the published degree bounds, and its chain uses row
+0 for the first time.
 
 Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
 triple-root chart scope; independent Sol audit PASS after a scope repair.** The
