@@ -269,6 +269,12 @@ nodes:
     result: every actual finite-valued escaping divisor maps to a component of the reduced full-moment support; in the active cubic sector the split marked residue layer is explicit, and the triple-root original-y trace is kappa*dy/y, forcing an opposite missing residue at x=infinity,y=0
     obstruction: the integralized Magnus principal part is C[P]-torsion while the horizontal full-moment target is C[P]-torsion-free; only the unmarked z^(-1) packet moment cancels under conjugate trace, while distinct target poles retain the full z-dependent witness, so no direct module identification exists
     boundary: at a residue-contributing opposite place `(p-1)r+2b+l=0`; regular R forces polar Q, while finite Q leaves polar R and polar x; an explicit A-valued non-Keller control shows ring/valuation data alone do not force degree loss, so no transverse regularity, proper factor, degree reduction, or general g*Delta>2 exclusion is proved
+  - id: direct-dicritical-contact-filter-hostile-control
+    status: PROVED-HERE-scoped
+    files: [research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md, research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py]
+    depends_on: [direct-dc2-full-moment-boundary-transfer]
+    result: an explicit cubic-like original-plane local model satisfies all negative-order determinant contact equations and has finite nonconstant target residues, while J_xy=xi is only a nonconstant generic unit
+    boundary: contact cancellation and local target regularity do not replace the full global constant-Jacobian identity; no dicritical attachment or JC2 counterexample is asserted
   - id: direct-residual-transverse-regularity-producer
     status: OPEN
     file: research/general-pq-carry-20260911/finite-magnus-transverse-packet.md

@@ -537,7 +537,11 @@ conditions into the existing proper-factor degree reduction or another
 genuine smaller Keller pair. This is global rank-two curve information; it
 must use the determinant: an explicit `A`-valued non-Keller control has the
 same source bidegrees and a finite-`Q` polar branch, so ring/valuation data
-alone do not force degree loss.
+alone do not force degree loss. A separate cubic-like original-plane local
+control satisfies every negative-order contact equation and has finite
+nonconstant target residues, but its Jacobian is the nonconstant unit `xi`;
+therefore contact cancellation still does not replace the full global Keller
+identity.
 does not address the separate `g*Delta>2` producer.
 The genuine automorphism P=x+y^n, Q=y+P^k has an integral finite packet but
 its (k+2)-nd transverse derivative has a pole. Any producer must visibly use
