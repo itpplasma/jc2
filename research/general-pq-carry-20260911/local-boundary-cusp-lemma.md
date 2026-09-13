@@ -240,3 +240,64 @@ Before running check.py, the predicted outcomes are: all four symbolic coefficie
 OPEN: A condition from the original cubic source that excludes the retained L and d, or proves sufficient polynomial descent/regularity for a further reduction. Neither the local cusp lemma nor the chart degree bounds construct that condition. The finite-normalization assumption in the trace note is not among this task's hypotheses; its sharper conditional bound D0<=p-2 is therefore not available here.
 
 Verification completed: `python3 check_local_boundary_cusp_lemma.py` returned exit status 0, with **PASS: 43 checks; 0 failures**. The generic quartic divisor check is symbolic in all its lower coefficients; additional checks retain repeated roots, both vanishing first-row components, and arbitrary nonzero higher-row values. These checks do not assert original-source polynomial descent or replace the written proofs.
+
+## Ported from the max branch (commits 7d7547d and f40f40c, 13 September 2026)
+
+The following two controls were written on `origin/max` against the imported
+copy of this note and are ported verbatim; the companion checker gained the
+corresponding checks (PASS: 52 checks). They sharpen the obstruction: no
+finite row depth and no formal completion can kill the multiplier L; the
+proof must use the complete descent ideal globally, especially at
+t=r*w=-c (the line x=0), together with finite support and the rectangle
+bounds.
+
+## Original-polynomial finite-row hostile control
+
+Original polynomiality by itself still does not kill the multiplier at any
+finite row depth. Put
+
+    z=r*w=x*y^2-c,       u=w*(c+r*w)=x*y,
+    S_N=(u/c)*sum_(j=0)^N (-z/c)^j
+        =w+a_N*r^(N+1)*w^(N+2),
+    a_N=(-1)^N/c^(N+1).
+
+For centered monic `d` of degree `D`, set `p=D+1`, `q=D+2`,
+`f'=p*d`, `g'=q*r*d`, and choose `alpha^2*q/p=kappa`. Then
+
+    F_N=f+alpha*S_N,
+    G_N=g+alpha*(q/p)*r*S_N
+
+are original polynomials and retain the chart degree bounds whenever
+`D>=N+2`. Their first-row multiplier is `L=alpha/p != 0`, while
+
+    J_(r,w)(F_N,G_N)=-kappa*S_N*S_(N,w)
+
+    =-kappa*(w+(N+3)*a_N*r^(N+1)*w^(N+2)
+                +(N+2)*a_N^2*r^(2*N+2)*w^(2*N+3)).
+
+Hence every row through `w^(N+1)` agrees with the target determinant,
+including rows 0--3 when `N>=2`; the first defect is exact and visible.
+This is a hostile control against any finite full-window argument. It is not
+a Keller pair because the displayed later defect remains. The missing step
+is compatibility of the complete infinite tail with both original descent and
+the exact constant Jacobian, not another finite row or local cusp jet.
+
+The completion itself is also hostile. With `z=r*w` and `u=w*(c+z)`, the
+`z`-adic identity
+
+    w=(u/c)*sum_(n>=0)(-z/c)^n
+
+supports the formal pair
+
+    F_infty=f+alpha*w,
+    G_infty=g+alpha*(q/p)*r*w,
+
+with `J_(r,w)=-kappa*w` and `L=alpha/p != 0` for every repeated or squarefree
+`d`. It is not in `A` because `w` is not in `A`; the `S_N` above are its
+finite polynomial approximants. Therefore compatibility at every finite depth
+or in the completion does not imply global `Phi_h` divisibility: divisibility
+by `t+c` is not closed under this coefficientwise limit. A successful descent
+argument must use finite support and the rectangle bounds globally, especially
+at `t=-c`.
+
+Verification completed: `python3 check_local_boundary_cusp_lemma.py` returned exit status 0, with **PASS: 52 checks; 0 failures**. The generic quartic divisor check is symbolic in all its lower coefficients; additional checks retain repeated roots, both vanishing first-row components, arbitrary nonzero higher-row values, and the original-polynomial finite-row control. These checks do not assert original-source polynomial descent or replace the written proofs.

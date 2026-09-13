@@ -533,7 +533,15 @@ strata. The same note gives conditional opposite restrictions
 near-Keller control that satisfies both faces, descent in both charts, the
 field identities and the row-one cusp congruence yet fails the determinant
 at w^2: the bridge must use the full determinant with the actual global
-coefficients.
+coefficients. Two further controls ported from `max` (f40f40c) close the
+finite-depth routes: an original-polynomial family F_N=f+alpha*S_N,
+G_N=g+alpha*(q/p)*r*S_N with S_N=(u/c)*sum_(j<=N)(-z/c)^j in A retains
+L!=0 while agreeing with the determinant through row w^(N+1), and the
+formal completion f+alpha*w has J=-kappa*w with any cusp but w is not in
+A; the Laurent rewrite t=r*w (constant Jacobian) admits no
+constant-Jacobian Laurent automorphism giving a strict degree loss. A
+cusp proof must therefore use the complete descent ideal globally at
+t=-c (x=0) with finite support and the rectangle bounds.
 
 Read also `descent-versus-boundary-cusp.md`. **PROVED HERE at the literal
 triple-root chart scope; independent Sol audit PASS after a scope repair.** The
