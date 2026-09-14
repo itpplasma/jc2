@@ -1,7 +1,20 @@
 # GGV (3.8), all d: a support obstruction and the polynomiality gap
 
 14 September 2026. Astra worker. **Status: OPEN (terminal claim).**
-The lemmas below have author proofs, not independent review or promotion.
+Reviewed 14 September (GPT Luna, max effort, own oracle from the square
+equation; log `controller-uniform/reviews/ggv-ode-all-d-astra.md`):
+CONDITIONAL-PASS with the terminal claim read as an OPEN target and the
+deliverable as the necessary/formal results for the normalized system (1):
+the factorization, the y^0-y^3 residue identities, the support Lemma 1 with
+Corollaries 1-2 (necessary), Lemma 2 (full-Laurent resonance classification
+and first integral, symbolic in t), Lemma 3 (origin recurrences, formal
+germs with mu0 != 0 for every d) all PROVED IN FULL HERE; first gap as the
+note states it (dense support, v_{d-1} != 0: polynomial termination of the
+formal origin solutions with all rows imposed). Status after review:
+PROVED HERE at that scope for the lemmas; B2 stays OPEN. The section 3.4
+"square condition" remark is a report of a source error only (S - mu2 y/6
+= q1^2/4 identically), not an unresolved premise.
+The lemmas below had author proofs before this review.
 No all-degree emptiness theorem, B>16 theorem, or JC2 theorem is claimed.
 
 ```text

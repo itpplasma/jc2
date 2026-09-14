@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 15:05 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 15:20 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -333,7 +333,15 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     for nonhomogeneous mu0 != 0 data. Per the external audit, nothing
     here is a milestone: Route B needs the all-d theorem (B2); the fixed
     d and the dictionary are supplements. The chart route's target stays
-    the uniform-in-j theorems A3, A5.
+    the uniform-in-j theorems A3, A5. 15:20: the external all-d worker
+    (Astra, `packets/ggv-ode-all-d.md`) reviewed CONDITIONAL-PASS and
+    integrated (direct-ggv-ode-all-d-support-and-germs): a necessary
+    support-semigroup condition, the full-Laurent resonances (extra ones
+    at d = 3 t^2 outside the polynomial window), and formal germs with
+    mu0 != 0 at every d, so the local theory cannot close B2; the exact
+    remaining question is polynomial termination of the dense-support
+    formal solutions at both ends. B2 OPEN; next attempt only on that
+    question (Opus, after the A3/A5 workers).
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
     (family replay, general-m endgame), both reviewed and on `main`,
