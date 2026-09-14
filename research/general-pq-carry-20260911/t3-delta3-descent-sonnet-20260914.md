@@ -1,5 +1,7 @@
 # T3: descent per chart for the thirteen Delta=3 alpha=1 types
 
+Reviewed twice 14 September (GPT Luna, max effort; logs `controller-uniform/reviews/t3-sonnet.md` FAIL on a one-witness-per-type argument, an overstated equivalence and an overgeneralized alpha>1 claim, escalated to Opus; `t3-opus.md` CONDITIONAL-PASS): Lemma 1 (the per-stratum g-forcing from the printed ranges) and the beta=4 chart arithmetic proved in full; C = y^4 on every alpha=1 stratum except (1,II, h=1) and (2,A, h=1); descent CONDITIONAL on v_0(R) >= 0 for every Delta=3, beta=4, g>=2 corner (not proved anywhere) and on the front-end hypotheses; the two g=1 strata OPEN (1 < h_K < p); alpha>1 scoped to the cited cover. Status: CONDITIONAL.
+
 14 September 2026. Worker packet T3 (`PLAN.md` section 4, feeds H4), slug
 `t3-delta3-descent`, model Sonnet, escalated to Opus the same day after
 the GPT Luna review (FAIL, `coord/reviews/t3-sonnet.md`). Status:

@@ -828,6 +828,18 @@ t2-corner-tables-coordinate-sum-40:
   provenance: gate-run
   result: PASS
   seconds: 0.06
+t3-delta3-descent-per-chart:
+  cap_seconds: 300
+  command:
+  - python3 check_t3_delta3_descent.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_t3_delta3_descent.py: 11c711466d7d5d4c4da89c712a4c3802f9f462c85a031d931ffa7d284b31f98c
+    research/general-pq-carry-20260911/t3-delta3-descent-sonnet-20260914.md: b1e2c39e217386a2bfec15fa0d9b9b23162db649c3d40fa2c441271b04663461
+  provenance: gate-run
+  result: PASS
+  seconds: 3.35
 t4b-chart-polygon-14-15:
   cap_seconds: 300
   command:
