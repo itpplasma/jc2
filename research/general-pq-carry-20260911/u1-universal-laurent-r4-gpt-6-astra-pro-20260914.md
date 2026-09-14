@@ -1,5 +1,7 @@
 # U1: two-ended root projections, rank strata, and complete Laurent moments
 
+Reviewed 14 September (Claude Opus, independent, Fraction-based oracles from the definitions, all PASS; log `controller-uniform/reviews/u1-astra-opusreview.md`): CONDITIONAL-PASS: (H1) the AUTHOR PROOF at exactly its stated scope, the finite rank-stratified equivalence (4)+(8)+(9) with every mark retained, an explicit finite union of systems, not a closed count of endpoint constants per corner; (H2) the stronger corner-only two-projection form (6) with its closed pivot count is CONDITIONAL on an opposite-endpoint type per corner (ell = -a < 0 with A_- and its divisor data), which H6's (5)-(7) do not supply, as the controls K1 = R0 + y^4 and K2 = R0 + x y^8 in the same d=4 marked support prove (D_- = 4m and m); (H3) the d=4 dictionary conditional on the audited shifted-descent bridge; (H4) the H5 dictionary inherits H5's p = 4m -> 6m support hypothesis; sections 1-7 PROVED at those scopes; section 6's all-(m,n) pivot proof closes the first gap of the H5 review (the all-n rank claim there). Status after review: PROVED HERE at scope (H1); the corner-only form CONDITIONAL (H2).
+
 14 September 2026. GPT-6 Astra Pro. **AUTHOR PROOF** for the finite
 rank-stratified normal form below. **CONDITIONAL** for the stronger
 corner-only, two-root-projection version of U1: the opposite-endpoint

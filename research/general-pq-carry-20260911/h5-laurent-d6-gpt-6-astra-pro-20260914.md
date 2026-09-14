@@ -177,7 +177,7 @@ The eight independent solutions N_1,...,N_8, with distinct bottom
 exponents, and the particular solution N_9 prove that the full block
 has rank EXACTLY 64. Equation (11) is valid for every c!=0 and every
 retained F coefficient, not just a generic point or a modular sample.
-Generally the same counting gives rank (3n-1)^2 and 3n-1 constants. [Scoped at integration, from the review: this is a conjecture; only n = 3 is certified by (11); no general pivot family or determinant argument is given.]
+Generally the same counting gives rank (3n-1)^2 and 3n-1 constants. [Scoped at integration, from the review: only n = 3 was certified by (11) here; the all-(m,n) pivot proof is section 6 of `u1-universal-laurent-r4-gpt-6-astra-pro-20260914.md` (reviewed), which closes this point.]
 
 ## 4. The complete finite residual system and explicit sizes
 
