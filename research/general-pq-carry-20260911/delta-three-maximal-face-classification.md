@@ -1,9 +1,23 @@
 # Delta=3: the complete maximal-face classification and the polynomial primitive root
 
-13 September 2026. **AUTHOR PROOF (Astra one-shot, self-reviewed; 214 exact
-SymPy checks in the companion checker, including independently solved pole
-systems, actual Jacobian identities, fifteen rejected configurations and
-529 integer multiplicity configurations); independent audit pending.**
+13 September 2026. **PROVED HERE at face scope, independently audited 14
+September (GPT Luna, max effort, own oracle: the mixed-face ODE identity
+solved from the definitions at u=x^2 y^3, p=2; log
+`controller-uniform/reviews/delta-three-audit.md`): CONDITIONAL-PASS with the
+hypotheses an actual degree-sum-minimal Keller pair, its nonmonomial actual
+maximal face, the audited full-window power theorem and source bound, and the
+strict-slope theorem; conclusions restricted to the face equation, the
+compatible arithmetic, the polynomial primitive root and the function-field
+chart statement ([C(x,y):C(D,y)]=alpha, (D,1/y) birational iff alpha=1). The
+note's first gap stands as written: nothing here infers polynomial descent of
+the transformed pair from birationality (its own control P_good becomes
+D^2+v^-3+v^-1+1). Citation defect noted by the audit: "both complete face
+proofs" names no files and full-window-left-face-power.md section 6 is Delta=2
+only; the Delta=3 face proof is this note's own. Original header: AUTHOR PROOF
+(Astra one-shot, self-reviewed; 214 exact SymPy checks in the companion
+checker, including independently solved pole systems, actual Jacobian
+identities, fifteen rejected configurations and 529 integer multiplicity
+configurations).**
 Outcome of worker packet MC-7, the first classification outside g*Delta=2.
 Durable content, each at its stated scope:
 

@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 12:10 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 12:20 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -119,6 +119,9 @@ PROVED HERE, independently audited (statement, note, graph id):
   exclusions (`m3-weighted-collapse-and-pole-endgame.md`, audited
   14 September, conditional on the descended form, the high-row normal
   form and the P11 numerator system);
+- the Delta=3 face classification and polynomial primitive root at face
+  scope (`delta-three-maximal-face-classification.md`; audited 14
+  September, no descent inferred);
 - the two-ended dictionary, the gcd-16 corner record, the G1
   specialization obstruction, the local cusp lemma, descent-versus-cusp,
   the d=4 squarefree strata (obstruction records; inputs, not routes).
@@ -128,8 +131,6 @@ AUTHOR PROOF, review pending:
   (`alpha-greater-than-one-cover-chart-test.md`);
 - the chart-polygon consequences and the square-root normal form
   (`chart-polygon-consequences.md`, controller);
-- the Delta=3 face classification and polynomial primitive root
-  (`delta-three-maximal-face-classification.md`);
 - the external finite-tail and toric-chart note
   (`external-uniform-finite-tail-and-toric-chart-reduction.md`);
 - G0 and G1 obstruction records of 13 September (parked, section 7).
@@ -310,7 +311,14 @@ H4. Owner: uniform statement chris, now (no run data); the thirteen
     at d=4 but not for alpha=1, g=1 beyond d=4: that is H4's first gap
     as a blocker, now a corner-theory (R2/H6) question, with the
     dichotomy pure edge or Laurent chart (H5 type); alpha > 1 stated as
-    the Laurent system in C[S ∩ {j >= -3p/2}], g=2, even p.
+    the Laurent system in C[S ∩ {j >= -3p/2}], g=2, even p. Review
+    (12:00) FAIL on citation scope only (Theorems 1-3 and Proposition 4
+    judged proved in full): the delta-three premise was unaudited (now
+    audited at face scope, 12:20), the g=1 stratum was misread (the
+    reviewer derives C = y^beta at h = 1 from the horizontal-corner ODE,
+    which would close the blocker-level gap), two wording errors in
+    section 7. Opus repair worker applying exactly these, then a
+    re-review; Fable only if that fails.
     Descent in every adapted chart, general statement (T3 is the
     mechanical part).
 H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
