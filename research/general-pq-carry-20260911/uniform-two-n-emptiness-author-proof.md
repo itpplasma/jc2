@@ -39,6 +39,24 @@ applied here as addenda to the unchanged lane text:
   constant retained, the arithmetic for all odd n<=1999, and the (O)
   equation by Groebner basis [1] for n=3,5,7,9 in all three strata.
 
+**T11, 14 September.** B2 and B3 above are closed, no status change.
+(B2) `scripts/frozen-checks.yaml`'s `direct-uniform-two-n-emptiness` entry
+now runs `check_uniform_two_n_emptiness.py` together with a second command
+over six sections of `controller-uniform/review_oracle_uniform_two_n_opus.py`
+(`shift table completion controls named_controls sqrtnf`; 213 checks, no
+import from the lane), so the gate itself exercises an oracle independent of
+`solve_chart_system_two_five_seven`; the pole-specific sections (`poles`,
+`bign`, `replay`, `direct9`, `congruence`, `lemmaT`) cost minutes each and are
+left out of the gate entry, but are unchanged and were run once, standalone,
+for this note. (B3) the pole-order step of section 5 is restated for general
+odd n=2h+1: ord(D)=6-2b_0, ord(D')=7-2b_0, ord(D' R_h(D))=(n+1)(3-b_0)+1,
+ord(w/M-T/M^2)=9-b_0, equality forcing n(3-b_0)=5; and verified from these
+definitions at n=9,11,13 in all three b_0 strata by
+`check_t11_two_n_independence.py`, a standalone script using neither the
+shipped checker's n<=7 specialization nor the oracle's own `pole_order()`
+technique (exact symbolic limits at two disjoint rational witnesses per
+case; 91 checks, under 2 seconds).
+
 The audited (2,7) mechanism (25 versus 9, 17 versus 8, 9 versus 7) is
 reproduced verbatim at n=7; (2,3) and (2,5) agree in conclusion by other
 routes; the n=5 witness is not excluded, for the right reason (its right
