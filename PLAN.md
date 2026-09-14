@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 21:00 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 21:20 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -92,14 +92,16 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
         (controls K1, K2); that datum is the H9/H10 input to supply
     H9  U2 universal pole lemma (collapse on the atlas). d=4 instance
         PROVED HERE twice (20:05); the Laurent extension OPEN with four
-        named obstructions (U2 note); next packet after U1 is integrated
+        named obstructions (U2 note): packet
+        `packets/r3-h9-universal-pole-lemma.md`, claimed 21:15
     H5  U3 solve the delivered (2,3), d=6 residual system (18 rows).
                                                           claimed 15:40, OPEN
     H2(iii) U4 Route B backup: dense-support termination at both ends.
               delivered and reviewed 19:40 (direct-ggv-ode-dense-middle-block):
               the gap is one statement, the middle residual R nonzero
               whenever b c != 0 uniformly in d; OPEN
-    H10 U5 universal endgame on the atlas (after U1 lands).      OPEN
+    H10 U5 universal endgame on the atlas; U1 on main since 21:00:
+        packet `packets/r3-h10-universal-endgame.md`, claimed 21:15. OPEN
     H3, H4, H6 (polynomial submachine, CD/ADAPT) stay as the cheap
     subcase and as controls; they are no longer the critical path.
     Full JC2 = U1 + U2 + U5 (+ R1, R2 as audited/quoted-checked and the
@@ -170,9 +172,11 @@ y + P^2 is an automorphism with gcd 16):
        every d, both branches mu3 = 0 and mu3 != 0 (no division by mu3,
        no y-translation).                 OPEN, rank 1B, external packet
     B3 conclusion.                                          conditional
-    A needs A3 and A5; B needs B2 alone; A5-uniform = B2 on the family
-    degrees (reviewed dictionary), so the two routes share their last
-    obligation and do not back each other up. GGHV's small-degree result
+    A needs A3 (DONE) and A5; B needs B2 alone; A5-uniform = B2 on the
+    family degrees (reviewed dictionary), so the two routes share their
+    last obligation and do not back each other up: B16 on paper is now
+    exactly this one statement, packet `packets/r3-resj-uniform.md`
+    (claimed 21:15; two models in parallel on different routes allowed). GGHV's small-degree result
     disposes of j = 1, 2 in the paper, so A3/A5 may start at j >= 3.
     Not mandatory for the B16 paper (regression controls only): the
     uniform m=2 theorem and the (2,n) certificates, the (3,5) exclusion,
@@ -532,7 +536,11 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     rational primitive on the quadratic cover; the (2,3) decision OPEN.
     Next H5 packet after review: solve the 18-row residual system, do
     not rebuild it: `packets/u3-h5-solve-23.md`, claimed 15:40 for a
-    frontier worker.
+    frontier worker; delivered (U3, in Opus review 21:15: coupled
+    two-ended resonances, a strict first pole cut, (u-lambda)^16 | f_11,
+    five source-period constraints, the decision OPEN in the nonunit-b
+    strata); the decision itself: `packets/r3-h5-decide-23.md`, to start
+    after the U3 review.
     alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
@@ -793,8 +801,18 @@ T11. DONE 14 Sep 17:10 (chris, Sonnet package): the gate runs the
 
 ## 5. Formalization track (jc2-formal, Palomar)
 
-Owner: max, now, for the whole B16 development (F-0 to F-D and the B16
-record files): the assignment of 14 September 20:15. Everything in the
+Owner: max, now, for the whole Lean development in two checkpoints
+(jc2-formal `B16/README.md`, brief and "Checkpoint and beyond"; its
+`AGENTS.md`): Checkpoint 1 = the B16 conditional theorem (modules 0-8);
+Checkpoint 2 = full JC2 Phase II on the marked-Laurent atlas (modules
+9-13: H6's chart and union theorem, U1's normal form, the open lemmas
+H9 `UniversalCollapse`, H10 `UniversalResidualEmptiness` and U1's
+opposite-endpoint datum as hypotheses, ending in `jc2_of_hypotheses`
+for the producer), started as soon as Checkpoint 1's modules exist, not
+after the paper; a sync rule discharges each hypothesis in Lean when its
+node here becomes PROVED HERE and frozen and re-aligns statements to
+repaired notes. The research lanes close the gaps in parallel: first
+(Res_j) (B16), then H9, H10. The assignment of 14 September 20:15: Everything in the
 B16 skeleton is PROVED HERE, reviewed and frozen except (Res_j) for all
 j, so the target is the conditional theorem
 `noB16_of_residueConstraints (h : ResidueConstraintsUniform) : NoB16`
