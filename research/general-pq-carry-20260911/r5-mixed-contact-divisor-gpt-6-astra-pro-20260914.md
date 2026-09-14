@@ -10,7 +10,8 @@ Both leading roots and both m=mu3 strata are retained. New arguments are
 TERMINAL: exclude every mixed contact/noncontact divisor under these hypotheses.
 ESTABLISHED: the reviewed parent/C1/C2 inputs below, with no all-degree
   inference from a finite scan. This checkpoint proves source jets, a
-  distinct-root budget and an exact weighted residue law.
+  distinct-root budget, an exact weighted residue law, and the mixed
+  two-nonzero-location exclusion at m=0 for arbitrary multiplicities.
 FIRST GAP: a global contradiction for an arbitrary complex mixed divisor.
 FALSIFIER: a complete normalized solution, or a failed displayed identity.
 FORBIDDEN: ordinary residue counts that discard q-jets; assuming q real;
@@ -143,6 +144,83 @@ For comparison, the ordinary residue identity, valid also for m!=0, is
                          +m sum_contacts Res(1/(yq)).    (2.4)
 
 It retains rather than cancels the unrestricted complex contact jets.
+
+## 3. Two nonzero root locations: m=0 (AUTHOR PROOF)
+
+**Theorem.** No mixed solution has q=y^k(y-alpha)^e(y-beta)^f,
+where alpha is a contact, beta a noncontact, alpha*beta*(alpha-beta)!=0,
+k>=2 and e,f>=1. Multiplicities are arbitrary; both leading roots survive
+until the contradiction. By (2.2), k=2. Put N=2d-1 and K=N theta, real
+and nonzero. Multiplicative rescaling of y preserves theta; no translation
+is used. In formulas below e,f denote root multiplicities, not the GGV E.
+
+If beta is regular, (2.5) has deg L=0, so
+
+    Z'=K y^5(y-alpha)^(2e-2)(y-beta)^(2f-1).
+
+The coefficient in (2.1) gives K alpha=-2e(2e-1)(alpha-beta).
+Thus beta/alpha is real. Scale beta=1, so alpha is real. But Z(1)=Z(0)=0
+would require the integral of
+K y^5(y-alpha)^(2e-2)(y-1)^(2f-1) from 0 to 1 to vanish.
+Apart from its nonzero constant K, this integrand is strictly negative
+almost everywhere. This is impossible, including alpha inside the interval.
+
+If beta is simple A, (2.5) instead gives
+
+    Z'=K y^5(y-alpha)^(2e-2)(y-beta)^(2f-2)(y-gamma).
+
+Write E0=2e(2e-1)>0 and F0=2f-1>0. The contact coefficient (2.1)
+and the residue 1 at beta give, respectively,
+
+ K alpha(alpha-gamma)=-E0(alpha-beta)^2,
+ K beta(beta-gamma)=F0(beta-alpha)^2.                    (3.1)
+
+First scale alpha=1 and write z=beta. Eliminating gamma gives
+E0 z^2+(F0-E0-K)z-F0=0. Its discriminant is
+(F0-E0-K)^2+4E0F0>0. Hence z and gamma are REAL; this is a conclusion,
+not a reality hypothesis on the original polynomial.
+
+Now scale beta=1. The integral Z(1)-Z(0)=0 says that gamma is the mean
+of y under the nonnegative weight
+
+    w(y)=y^5(1-y)^(F0-1)(y-alpha)^(2e-2),  0<y<1.
+
+Thus 0<gamma<1. The second equation (3.1) forces K>0, and the first
+forces 0<alpha<gamma. Eliminating K from (3.1), put delta=1-gamma:
+
+ gamma=(E0+F0 alpha^2)/(E0+F0 alpha),
+ F0 gamma^2-4E0 delta
+   =F0[E0(1-2alpha)-F0 alpha^2]^2/(E0+F0 alpha)^2>=0.    (3.2)
+
+The following elementary moment bound contradicts (3.2). Put n=e-1,
+p(y)=(y-alpha)^n, w0=y^5(1-y)^(F0-1), and normalize integrals by
+I=integral_0^1 w0 p^2. Then
+
+ integral_0^1 y(1-y)w0(p')^2 <= n(n+F0+5) I.            (3.3)
+
+For completeness, the operator
+L0 p=-y(1-y)p''-[6-(F0+6)y]p' is self-adjoint on polynomials of
+degree <=n for the positive w0 inner product, by integration by parts.
+Its monomial matrix is triangular with eigenvalues j(j+F0+5), 0<=j<=n.
+Its largest eigenvalue is n(n+F0+5), proving (3.3). This finite-dimensional
+argument covers every n, not merely the degrees tested by the checker.
+
+Integration of (y^6(1-y)^F0 p^2)' gives
+F0 gamma-6delta=2 integral y(1-y)w0 pp'/I. Cauchy--Schwarz,
+(3.3), and mean(y(1-y))<=gamma*delta imply, with r=gamma/delta,
+
+    F0 r <= 6+2 sqrt(n(n+F0+5)r)
+          <= 6+(F0/2)r+2n(n+F0+5)/F0.
+
+For n>=1, since F0>=1 and gamma<1,
+
+ F0 gamma^2/delta < F0 r <=12+4n(n+F0+5)/F0
+                      <=4n^2+24n+12
+                       <16n^2+24n+8=4E0.
+
+For n=0 the weight is just w0 and
+F0 gamma^2/delta=36/(F0+6)<=36/7<8=4E0.
+Both contradict (3.2). This excludes the simple-A alternative too. QED.
 
 ## First gap
 

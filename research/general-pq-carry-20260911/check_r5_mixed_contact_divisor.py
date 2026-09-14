@@ -4,6 +4,8 @@ Predictions frozen before execution: the original square gives the displayed
 origin coefficients; theta^2=d/3; no b=0 or non-normalized control is excluded.
 Additional predictions: full contact principal parts, exact contact order
 4e-1 at m=0, the distinct-root budget, and the weighted residue law.
+Two-point m=0 predictions: the real-root quadratic, the nonnegative square,
+the Jacobi energy eigenvalues and the strict weighted-moment contradiction.
 Finite examples are regressions, never all-degree certificates. No Groebner
 basis, external data, or long-running CAS. Run with Python 3 and SymPy.
 """
@@ -47,6 +49,7 @@ def origins():
         zero(f'origin row k={k}', row-((2-4*nn)*b*z-3*b*eta**2/2))
         uz = S.solve(row,z)[0]
         zero(f'origin U coefficient k={k}', uz+3*eta**2/(4*(4*k-3)))
+        # Obtain the leading numerator and denominator directly; no series oracle.
         A = y*U.subs(z,uz)
         C = q*q+4*b*y
         tc = S.expand(4*A-C).coeff(y,2*k)/(8*b)
@@ -99,6 +102,7 @@ def contacts():
                 check(f'exact Delta order e={e}',
                       all(delta.coeff(t,i)==0 for i in range(4*e-1))
                       and delta.coeff(t,4*e-1)!=0)
+            # The other shared-root branch is not folded into a contact.
             simpleT = (1-(q*q-2*m*q+4*b*marker)/(-2*b*t))/(2*marker)
             zero(f'simple-A residue e={e}, m={m}',principal_part(simpleT,t,0,1)-1/t)
     k,h,j,tt,u,ss = S.symbols('k h j tt u ss')
@@ -116,6 +120,7 @@ def profile_residues():
         H,SS = (y-rr[0])**ee[0], y-rr[1]
         forced = -2*b/(3*q*q)-2*S.diff(q,y)/q
         T = principal_part(forced,y,rr[0],2*ee[0])+1/(y-rr[1])
+        # Sum residues via coefficient at infinity, independently of root counts.
         pp1 = principal_part(1/(q*q),y,rr[0],2*ee[0])
         t = S.symbols('t')
         lcT = S.limit(y*T,y,S.oo)
@@ -128,8 +133,59 @@ def profile_residues():
              principal_part(phi,y,rr[1],1)-2*b/(3*(y-rr[1])))
         remainder = S.cancel(phi-2*b*(2*S.diff(H,y)/H+S.diff(SS,y)/SS)/3)
         check(f'weighted remainder polynomial profile {case}',S.denom(remainder).has(y)==False)
+        # These are partial-fraction profiles, deliberately NOT full solutions.
         check(f'hostile: free profile violates exact source, case {case}',
               S.cancel(T.subs(y,0))!=0 or S.cancel(S.diff(T,y).subs(y,0))!=0)
+
+def beta_moment(power, F):
+    return S.factorial(power+5)*S.factorial(F-1)/S.factorial(power+F+5)
+
+def mean_with_weight(poly, F, moment=0):
+    terms = S.Poly(S.expand(poly),y).terms()
+    return sum(c*beta_moment(power[0]+moment,F) for power,c in terms)
+
+def two_point_m0():
+    E0,F0,K,z = S.symbols('E0 F0 K z', nonzero=True)
+    gam = 1+E0*(1-z)**2/K
+    zero('two-point real-root quadratic elimination',
+         (K*z*(z-gam)-F0*(z-1)**2)/(z-1)
+         +(E0*z*z+(F0-E0-K)*z-F0))
+    zero('quadratic discriminant',
+         S.discriminant(E0*z*z+(F0-E0-K)*z-F0,z)
+         -((F0-E0-K)**2+4*E0*F0))
+    x = S.symbols('x')
+    gam = (E0+F0*x*x)/(E0+F0*x)
+    zero('moment contradiction is an exact square',
+         F0*gam*gam-4*E0*(1-gam)
+         -F0*(E0*(1-2*x)-F0*x*x)**2/(E0+F0*x)**2)
+    jj = S.symbols('jj', integer=True, positive=True)
+    F = S.symbols('F', positive=True)
+    Lp = -y*(1-y)*S.diff(y**jj,y,2)-(6-(F+6)*y)*S.diff(y**jj,y)
+    zero('energy operator symbolic eigenvalue',
+         S.powsimp(Lp/y**(jj-1))-jj*(jj+F+5)*y+jj*(jj+5))
+    nn = S.symbols('nn')
+    zero('strict all-n bound gap',
+         8*(nn+1)*(2*nn+1)-(4*nn*nn+24*nn+12)-(12*nn*nn-4))
+    # Independent Gram integration, not a call to an eigenvalue theorem.
+    for F in (1,3,7):
+        for j in range(1,5):
+            i = (j+1)%5
+            lhs = j*(j+F+5)*beta_moment(i+j,F)-j*(j+5)*beta_moment(i+j-1,F)
+            rhs = i*j*S.factorial(i+j+4)*S.factorial(F)/S.factorial(i+j+F+5)
+            zero(f'energy Gram integration F={F}, i={i}, j={j}',lhs-rhs)
+    for e in range(1,6):
+        for F in (1,3,7):
+            for alpha in (S.Rational(1,5),S.Rational(1,2),S.Rational(4,5)):
+                p2 = (y-alpha)**(2*e-2)
+                I = mean_with_weight(p2,F)
+                gam = mean_with_weight(p2,F,1)/I
+                check(f'strict moment e={e}, F={F}, alpha={alpha}',
+                      F*gam*gam/(1-gam)<8*e*(2*e-1))
+    for alpha in (S.Integer(-2),S.Rational(1,2),S.Integer(2)):
+        for e,f in ((2,1),(2,3),(3,2)):
+            integrand = S.Poly(y**5*(y-alpha)**(2*e-2)*(y-1)**(2*f-1),y)
+            integral = sum(c/S.Integer(p[0]+1) for p,c in integrand.terms())
+            check(f'regular two-point sign e={e}, f={f}, alpha={alpha}',integral<0)
 
 def controls():
     m = S.symbols('m')
@@ -150,6 +206,7 @@ def main():
     origins()
     contacts()
     profile_residues()
+    two_point_m0()
     controls()
     elapsed = time.monotonic()-START
     print(f'SUMMARY: {PASSES} PASS, {len(FAILURES)} FAIL, {elapsed:.3f} seconds')
