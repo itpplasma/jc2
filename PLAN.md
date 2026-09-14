@@ -63,8 +63,10 @@ Route (the corner machine). Every step is a theorem about one chart.
                     (m,n), m>=2, at d=4 (14 Sep, reviewed); the m>=4
                     endgame PROVED HERE (reviewed) at leading order off an
                     exact residual set whose main component is the family
-                    (2j+1,3j+1); on the family: empty for j<=5, (Res_j)
-                    for all j OPEN (= B2 on the family degrees)
+                    (2j+1,3j+1); on the family: empty for j<=3 (proved),
+                    j=4,5 char-0 unit ideals (cofactors pending on the
+                    cluster), (Res_j) for all j OPEN (= B2, i.e. mu2 = 0
+                    at d = j+1)
     R6  Coverage: every counterexample of the corner lands in the chart
         (the bridge lemma).      d=4 PROVED HERE (audited), conditional on R5
                                  for every coprime (m,n): B>20 waits for H2
@@ -125,9 +127,10 @@ general-m leading-order endgame under r-collapse
 (`h2ii-general-m-endgame-opus-20260914.md`, PROVED HERE at its scope)
 stops exactly on that family. So R5 at d=4 is needed only on the family:
 (3,4) done (audited, conditional on the inherited chart inputs), (5,7)
-excluded in the literature (GGHV 2022, max degree 112 < 125; in this
-machine still to do), (7,10) with chart degrees (112,160) the first open
-case, then (9,13), (11,16). "m=3 for all n" is no longer on the milestone
+excluded in the literature (GGHV 2022, max degree 112 < 125) and in this
+machine PROVED HERE under r-collapse (14:10, with (7,10)); (9,13),
+(11,16) char-0 unit ideals with cofactors pending; the uniform (Res_j)
+is the open step. "m=3 for all n" is no longer on the milestone
 path; the (3,5) exclusion stands as a control. B16 on paper = r-collapse
 on the family (H2(i), chris) + the equality-order endgame on the family
 under r-collapse (H2(ii), chris); both in worker ladders now.
@@ -174,8 +177,11 @@ y + P^2 is an automorphism with gcd 16):
     B1 corrected necessary reduction: B=16 gives a solution of (3.8)
        with the five corrected conditions, mu0 != 0, monicity, d = 0, 1
        handled.                                   available (reviewed)
-    B2 every polynomial solution of the normalized system has mu0 = 0,
-       every d, both branches mu3 = 0 and mu3 != 0 (no division by mu3,
+    B2 every polynomial solution of the corrected normalized system has
+       mu2 = b = 0 (the exact statement equivalent to (Res_j) at
+       d = j+1 by the reviewed dictionary and the Route B review;
+       mu0 = b c/3, so the older "mu0 = 0" is weaker when c = 0), every
+       d, both branches mu3 = 0 and mu3 != 0 (no division by mu3,
        no y-translation).                 OPEN, rank 1B, external packet;
        evening: the c = 0 separated sector (gcd(g,K) = 1) is empty for
        every d >= 3 (Route B worker, Opus CONDITIONAL-PASS,
@@ -295,6 +301,11 @@ logs in `controller-uniform/reviews/`, recorded in the reviews note):
 - (Piv_j) for every j >= 2 on the family
   (`h2ii-family-uniform-fable-20260914.md`, direct-h2ii-family-pivots-uniform;
   (Res_j) for j >= 4 OPEN);
+- the uniform alpha=1 r-collapse for every b >= 3 (deg_r F = m for
+  every coprime 2 <= m < n with b <= m+n, complete Jacobian; Opus PASS;
+  `alpha1-r-collapse-weighted-lattice-20260914.md`,
+  direct-alpha1-rcollapse-uniform-all-b; chart interface conditional on
+  H4 Theorem 2);
 - the G1 character-localization no-go (outcome C,
   `g1-character-derham-global-obstruction.md`,
   obstruction-g1-character-localization); the G1 common-Q-fibre
@@ -446,8 +457,13 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     forces d = 3r^2, r >= 3, a = -1/(4(2r-1)) and is then empty for every
     d (C1). OPEN: bc != 0 for all d, and the c = 0 contact sector
     (a common root alpha of g and K with ord_alpha K = 2k + ell); d = 7,
-    c = 0 lies in the contact sector. Route A's round-3 branch has no
-    delivery yet. Round-4 prompts on slopbox target exactly these two
+    c = 0 lies in the contact sector. C2 (6cb3e20, Opus CONDITIONAL-PASS,
+    96-check oracle, merged): 4AR = C for every c = 0 solution, the
+    contact trichotomy and the full contact principal part, and the
+    binomial-profile theorem (no m = c = 0 solution with a two-monomial
+    q at either root, every d); still open in that sector: three or more
+    monomials at m = 0 and every m != 0 contact profile. Route A's
+    round-3 branch has no delivery yet. Round-4 prompts on slopbox target exactly these two
     sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
@@ -546,6 +562,19 @@ H4. Owner: uniform statement chris, now (no run data); the thirteen
     corner-theory question, handed to H6 uniform (R2). No Fable run.
     Descent in every adapted chart, general statement (T3 is the
     mechanical part).
+    Status (chris, 14 Sep evening): the POST-B16 uniform alpha=1
+    r-collapse is PROVED HERE, reviewed PASS by Opus (own exact oracle,
+    every arrow of the seven-step audit re-derived): for every b >= 3,
+    2 <= m < n coprime, b <= m+n, ordinary tops (eps r w^b)^m,
+    (eps r w^b)^n and complete Jacobian -kappa (r+w)^(b-2), deg_r F = m
+    (`alpha1-r-collapse-weighted-lattice-20260914.md`, external GPT-5.6
+    Sol session, delivered as an additions-only patch on
+    `feature/alpha1-r-collapse-gpt56sol-20260914`, node
+    direct-alpha1-rcollapse-uniform-all-b). At b = 3 it is a third proof
+    of A3 (Lemma P at the three weights). The chart interface is
+    conditional on H4 Theorem 2 at its reviewed scope (C(y) = y^b), so
+    the H4 blocker above is unchanged; the polynomial submachine now has
+    its pole lemma for every alpha=1 chart of every depth b.
 H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     T4(a) is subsumed while the packet runs); the solving of any d=6
     finite system (msolve) chris.
@@ -586,9 +615,17 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     (f_11 = u^6 (u-lambda)^17 H_11, deg H_11 = 11), plus the
     regular-multiplier criterion and the Jacobian-zero controls that
     locate the exclusion at the sourced prefix. OPEN: q = 2..13. The
-    worker's newer tip (640f4a1: every b stratum reduced to exact order
-    27 by a source-weight Newton graph, i.e. q = 12 only) is in delta
-    review; if it passes, the decision is one stratum.
+    worker's newer tip (640f4a1) passed a second Opus delta review
+    (41-check oracle, CONDITIONAL-PASS) and is merged: the source-weight
+    Newton polygon is unique ((12,30) -> (2,0), slope 3), hence
+    ord_(u-lambda)(f_11) = 27 EXACTLY, f_11 = u^6 (u-lambda)^27 (A u + B0),
+    and the decision is the single b-order-12 stratum with all rows,
+    periods and endpoint constants retained. Reconciled ledger: U3 >= 16
+    -> old H5 >= 17 -> H9 {26,27,28} -> H5 = 27; H10's 23 labels reduce
+    to (3,1) under every cut; all under the same support hypothesis.
+    Round-4 prompt: decide the order-27 stratum (the face admits an
+    angular source solution, so the rows, periods and endpoints must be
+    used, not the face alone).
     alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
@@ -688,10 +725,20 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     left, all with E0 > 4D; section 6 identifies the d=4 specialization
     with (Res_j). H10 OPEN: E0 > 4D on every surviving label, general
     (m,n), repeated roots, the nonlinear earlier-order sum, the shared
-    infinity equation (18). The worker's newer tip (c406812: a global
+    infinity equation (18). The worker's newer tip (c406812) passed a
+    second Opus delta review (CONDITIONAL-PASS, the referee supplying
+    the proof of the global primitive) and is merged, with the 78dd508
+    note and checker kept as `-v1` files because the newer tip deletes
+    Theorems 4-5 and Corollary 6 while citing them: the GLOBAL
     polynomial source primitive on every common-power branch with
-    theta > 0, 28 slopes -> 4 uniformly in (m,n), two labels at (2,3))
-    is in delta review; merged when it passes.
+    theta > 0, the character congruence deg C = a mod q, 28 labels ->
+    four ((3,1), (4,1), (8,3), (13,5)) uniformly in coprime (m,n), and
+    with v1's Corollary 6 two labels at (2,3); slope-4 primitives
+    classified (order 26 exactly), slope 3 partly. Consistent with H9
+    and with H5's exact 27 (stronger). Round-4 prompt: impose the rows,
+    periods, negative block and the infinity equation on the two (2,3)
+    branches, then the uniform corner statement; restore or re-cite the
+    deleted theorems.
 
 ## 4. Technical work packages (owner per item)
 
