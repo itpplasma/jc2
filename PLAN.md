@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 14:10 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 15:05 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -131,6 +131,30 @@ y + P^2 is an automorphism with gcd 16):
     constants, zero strata, descent constraints. This list is also the
     load-bearing filter for the Lean track (section 5).
 
+Roadmap (chris, 14 Sep 15:05, after the second external assessment; the
+first is `docs/audits/b16-two-route-audit-20260914.md`): effort on B16
+goes mostly to A3 (uniform family r-collapse: a Claude Opus worker on
+the generalized cuts and a GPT Astra worker on a valuation/Newton-polygon
+invariant, in parallel, plus a Sonnet package extracting the coupled
+Euler/face equations at (5,7), (7,10), (9,13) for both), then to A5
+uniform ((Piv_j) is AUTHOR PROOF for every j since 14:50, Fable; (Res_j)
+for all j: a GPT Astra worker on the pattern, a Sonnet worker deciding
+(Res_4), (Res_5) exactly on the clusters), and Route B only as backup
+(next question: why a dense-support formal solution cannot terminate
+at both ends; the fixed-d batches are supplements). Post-B16, the H5
+and H6 frontier notes (in review) suggest one universal object, a
+marked finite Laurent system on H6's corner-normal atlas with the H5
+d=6 system as calibration, instead of forcing every corner into a
+polynomial chart; the polynomial alpha=1 submachine (H3, H4) stays as
+the cheap subcase. G1: an obstruction record (outcome C), integrated as
+a no-go after review, not reopened without a representative-sensitive
+mechanism. Workers: Claude (Sonnet, Opus, Fable) and GPT (Astra at max
+effort) in balance; a Claude-authored note is reviewed by GPT Luna, a
+GPT-authored note by Claude Opus with its own oracle; escalation by
+failure. Max's technical items T1, T2, T3, T4(b), T7, T10, T11 are
+claimed by chris (15:05) with Sonnet packages; max keeps the Lean
+track (section 5) as his only item.
+
 ## 2. State by evidence class
 
 PROVED HERE, independently audited (statement, note, graph id):
@@ -253,7 +277,17 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     emptiness reduces to the two fixed-j properties (Piv_j), (Res_j)
     (graded elimination pivots nonzero; surviving residue constraints
     force the [v^-3] I_1 tail to vanish); their closed form for every j
-    is the open step, on the last rung (Fable).
+    is the open step, on the last rung (Fable). 14:50: Fable delivered
+    (in review): (Piv_j) AUTHOR PROOF for every j (the next-order system
+    is the deformation of the tied configuration 1 + t + x t^2 under a
+    torus action; the pivot-minor norms factor into j, j+1, 2j+1, 3j+1,
+    3j+2, 4j+1 and two explicit quadratics, none vanishing in range;
+    the (5,7) x=1/5 anomaly explained); (Res_j) open for j >= 4, the
+    j=4 decision unfinished in ten minutes. 15:05: a Sonnet worker
+    decides (Res_4), (Res_5) exactly on the clusters; a GPT Astra worker
+    attacks (Res_j) for all j structurally; A3: the Opus worker continues,
+    a GPT Astra worker attacks it by a valuation invariant, a Sonnet
+    package extracts the coupled Euler/face data at (5,7), (7,10), (9,13).
     Status (chris, 14 Sep 10:35; replaces 08:58 and 09:40): (ii) worker
     ladder (Sonnet, then Opus, then Fable on failure; every attempt
     reviewed by GPT Luna at max effort before integration). 11:50: the
@@ -403,6 +437,17 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     (R4/R5 as a finite Laurent system at the first live (3,5) corner,
     d=6, smallest case (2,3) decided); reviewed by GPT Luna before
     integration; nobody else starts H5 or T4(a) while this line stands.
+    Status (chris, 14 Sep 15:05): delivered on
+    `origin/worker/h5-laurent-d6-astra-20260914` (67e83e8; in review):
+    the complete finite Laurent system at (2,3), d=6, with both endpoint
+    faces and the original support, the negative G-block eliminated by
+    an exact 64-pivot triangular elimination to eight endpoint constants,
+    18 residual Laurent rows/moments (nonpositive indices included, the
+    fractional powers are F^{k/(3m)}), the moment pairing complete and
+    triangular; the first residue obstruction I_1' = kappa/sqrt(B) has a
+    rational primitive on the quadratic cover; the (2,3) decision OPEN.
+    Next H5 packet after review: solve the 18-row residual system, do
+    not rebuild it.
     alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
@@ -428,8 +473,20 @@ H6. Owner: per family max via T2, after its packages; the uniform
     every GGV starting corner by tracked coordinates, the corner data
     beyond B=16, the reduction of the unrestricted statement to the
     union over corners); reviewed by GPT Luna before integration; nobody
-    else starts H6 uniform while this line stands. T2 (max) continues
-    per family and feeds it.
+    else starts H6 uniform while this line stands. T2 (chris, Sonnet)
+    continues per family and feeds it.
+    Status (chris, 14 Sep 15:05): delivered on
+    `origin/worker/h6-uniform-coverage-astra-20260914` (9801af7; in
+    review): CONDITIONAL for the bridge into the existing narrow charts
+    (obligations CD(N,c): the successor/upper-face/highest-coefficient
+    data beyond B=16, where Corollary 7.13's step v_(1,1)(m A0) = 16m is
+    B=16-specific; ADAPT(c): the transport into the narrow R4/R5 chart
+    with descent), AUTHOR PROOF for a uniform necessary corner envelope
+    per B and an explicit corner-normal marked Laurent atlas covering
+    every corner, with the implication "emptiness of all marked Laurent
+    systems => unrestricted JC2" quantified. Candidate universal
+    architecture: R4/R5 on the marked Laurent atlas (H5 d=6 as
+    calibration) instead of CD/ADAPT per corner.
     Coverage per chart family (the bridge lemma redone for each family).
 H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
     (section 7).
@@ -449,7 +506,8 @@ T9, the msolve parts of T1 and T4, the blocker steps H2(ii), H3, H4
 uniform, H6 uniform, and F-D onward once H2 and H3 land.
 Updated 14 September, 10:35.
 
-T1. Owner: max for the Python replays, chris for the msolve replay.
+T1. Owner: chris (Python replays claimed 15:05 from max, run on the
+    clusters as the second machine; Sonnet package); msolve replay chris.
     Certificate replays on a second machine: `solve_chart_system_two_three.py
     --all`, `solve_chart_system_two_five_seven.py --all`,
     `check_uniform_two_n_emptiness.py`, the two m=3 author-proof checkers
@@ -464,18 +522,20 @@ T1. Owner: max for the Python replays, chris for the msolve replay.
     seconds-long run; digests, command lines and times in
     `chris-wave-independent-reviews-20260913.md` section "Technical
     package T9 and the T1 msolve replays". Python replays open (max).
-T2. Owner: max.
+T2. Owner: chris (claimed 15:05 from max; Sonnet package to coordinate
+    sum 40).
     GGV corner tables beyond Table 2. Delivered and reviewed (PASS; the
     (3,5) d-range is settled: d=3,4,5 excluded, d=6 first survivor).
     Remaining: extend to coordinate sum 40, one SymPy certificate per row,
     both branches kept where they occur.
-T3. Owner: max.
+T3. Owner: chris (claimed 15:05 from max; Sonnet package using the H4
+    descent ring and the audited Delta=3 classification).
     Descent per chart (feeds H4). For the thirteen Delta=3 types with
     alpha=1 (`delta-three-maximal-face-classification.md`) prove
     polynomiality of the literal transforms in the chart (D,1/y) following
     `g2-delta2-higher-root-reduction.md` section 5.
-T4. Owner: max builds the systems; chris solves them (msolve). (a) is
-    subsumed by the H5 packet while its Status line stands (14 Sep).
+T4. Owner: chris ((b) claimed 15:05 from max, Sonnet package; (a)
+    subsumed by the H5 packet while its Status line stands (14 Sep)).
     Finite systems for the next charts (feeds H5 and H3). (a) The (3,5)
     chart at its first live corner d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15:
     build the finite LAURENT system in the symplectic chart u=xy^2, v=1/y
@@ -509,7 +569,7 @@ T6. Literature. DELIVERED (Opus, 14 September): monomial Jacobians and
     GGV's unproved "mu1 = mu2 = 0 implies mu0 = 0" follows from the
     residue identity at the y^3 resonance. GGHV 2022 Theorem 2.1 credits
     (3,4) and (5,7) at gcd 16 as excluded (max degree < 125).
-T7. Owner: max. Controls. Port the x=0 boundary gcd identity and the
+T7. Owner: chris (claimed 15:05 from max; Sonnet package). Controls. Port the x=0 boundary gcd identity and the
     blacklisted
     transfer from the cusp-only attempts as controls into the chris notes;
     keep evidence classes.
@@ -597,7 +657,9 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     by a Groebner basis over Q. The second-machine attempt on the full
     (3,4) system (168 polynomials, 62 variables) was stopped after
     57 minutes at F4 degree 7 and 30 GB.
-T10. Owner: max, first in its order.
+T10. Owner: chris (claimed 15:05 from max; Sonnet package; demoted to
+    a control: the family's first chart problem is (5,7) with n-m = 2,
+    where the m=3 cuts do not apply as written).
     Uniform-n cube-face table for m=3 (feeds H2(i)). Compute the top
     weighted coefficients of J(F, P_n + lower modes) at the weights of the
     table in `m3-weighted-collapse-and-pole-endgame.md` section 3 from the
@@ -608,7 +670,7 @@ T10. Owner: max, first in its order.
     `s-coordinate-reduction.md` section 7); flag
     the three Lemma T weights (3,2), (2,1), (3,1) where the two-digit lemma
     is needed. No proof claimed.
-T11. Owner: max.
+T11. Owner: chris (claimed 15:05 from max; Sonnet package).
     Checker independence for the audited (2,n) theorem: make
     `check_uniform_two_n_emptiness.py` import-free or accompany it by
     `controller-uniform/review_oracle_uniform_two_n_opus.py`, and extend
