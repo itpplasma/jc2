@@ -436,6 +436,18 @@ direct-h2i-rcollapse-uniform-d4:
   provenance: gate-run
   result: PASS
   seconds: 5.6
+direct-h2i-rcollapse-uniform-d4-second-proof:
+  cap_seconds: 300
+  command:
+  - python3 check_u2_universal_pole_lemma.py
+  date: '2026-09-14'
+  expect: PASS|OPEN
+  files:
+    research/general-pq-carry-20260911/check_u2_universal_pole_lemma.py: f35649e499c62885bdc5cc6894d17ab7efb372f22f8db995bc703cbf1e430056
+    research/general-pq-carry-20260911/u2-universal-pole-lemma-gpt-6-astra-pro-20260914.md: 501f4527ca8c58ecbc3940b3e2804ad057f3f2b625f47ceaed0a3283bbc31dd5
+  provenance: gate-run
+  result: PASS
+  seconds: 7.36
 direct-h2ii-family-equality-endgame:
   cap_seconds: 300
   command:

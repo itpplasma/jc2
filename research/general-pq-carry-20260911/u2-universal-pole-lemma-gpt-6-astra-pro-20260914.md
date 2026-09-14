@@ -1,5 +1,7 @@
 # U2: polynomial-digit pole lemma; the marked-Laurent extension remains open
 
+Reviewed 14 September (Claude Opus, independent, own oracle of 38 random instances from the definitions over 5 (m,n) pairs and all three faces; log `controller-uniform/reviews/u2-astra-opusreview.md`): CONDITIONAL-PASS under the normalized shifted d=4 chart inputs (H1)-(H3) with the literal descent conditions for F, gcd(m,n) = 1, n > m >= 2, the audited root projection transported through the shear, and the reviewed cone reduction with its r_A = infinity repair: sections 1-4 are a complete proof of Lemma P and of deg_r F = m for every coprime 1 < m < n at the chart scope (Lemma 1's free module and shear transport, the weight-preserving division, the resonant-kernel removal with every eta_p retained, the coprime no-gap lemma, the identification of the weight-lambda(n+l) part of R_l with P_{n+l}(delta) mod M, the strict separation of lower and kernel modes, the three squarefree faces); non-blocking: Theorem 2 should state wt(A) <= D explicitly. This is the second, independent proof of Lemma P (the first: `h2i-rcollapse-family-astra-20260914.md`, complete-resonance subtraction and the ODE (S)); the marked-Laurent extension (H9) stays OPEN with the obstructions the note names. Status after review: PROVED HERE at scope.
+
 14 September 2026. GPT-6 Astra Pro. **OPEN** for the universal marked-Laurent
 terminal claim. **AUTHOR PROOF**, unreviewed, for the weighted polynomial-digit
 pole lemma and uniform d=4 r-collapse under the audited chart inputs
