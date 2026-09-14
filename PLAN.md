@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 17:30 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 18:35 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -137,8 +137,10 @@ y + P^2 is an automorphism with gcd 16):
     A5 equality-order family exclusion for kappa != 0.
                             OPEN uniform in j, rank 2A, H2(ii): (5,7),
                             (7,10) PROVED HERE under r-collapse
-                            (reviewed 14:10); uniform j reduced to
-                            (Piv_j) + (Res_j), Fable rung
+                            (reviewed 14:10); (9,13), (11,16) char-0
+                            unit ideal (18:20, cofactors pending);
+                            (Piv_j) PROVED HERE for every j; (Res_j)
+                            for all j the remaining step (GPT Astra)
     A6 conclusion B != 16, then B > 20 by GGV.            conditional
     Route B (GGV's ODE, literature framework)
     B1 corrected necessary reduction: B=16 gives a solution of (3.8)
@@ -601,14 +603,22 @@ T2. DONE to coordinate sum 40, 14 Sep 17:30 (chris, Sonnet package,
     (3,5) d-range is settled: d=3,4,5 excluded, d=6 first survivor).
     Remaining: extend to coordinate sum 40, one SymPy certificate per row,
     both branches kept where they occur.
-T3. Owner: chris (claimed 15:05 from max; Sonnet package using the H4
-    descent ring and the audited Delta=3 classification).
+T3. DONE at conditional scope 14 Sep 18:35 (chris; Sonnet, escalated
+    to Opus, reviewed CONDITIONAL-PASS: t3-delta3-descent-per-chart):
+    C(y) = y^4 on every alpha=1 stratum except (1,II, h=1) and (2,A,
+    h=1); descent conditional on v_0(R) >= 0 at Delta=3, beta=4, g>=2
+    (open everywhere) and the two g=1 strata open (H4's 1 < h_K < p).
+    Follow-up for the polynomial submachine: prove or refute v_0(R) >= 0
+    at Delta=3; for the universal route it is moot (H8-H10).
     Descent per chart (feeds H4). For the thirteen Delta=3 types with
     alpha=1 (`delta-three-maximal-face-classification.md`) prove
     polynomiality of the literal transforms in the chart (D,1/y) following
     `g2-delta2-higher-root-reduction.md` section 5.
-T4. Owner: chris ((b) claimed 15:05 from max, Sonnet package; (a)
-    subsumed by the H5 packet while its Status line stands (14 Sep)).
+T4. Owner: chris. (b) DONE 14 Sep 17:50 (Sonnet package, repaired
+    once, reviewed CONDITIONAL-PASS: t4b-chart-polygon-14-15, conditional
+    on descent, the single-root branch and the lower-corner support
+    inequalities; the second lower-edge forcing computation open); (a)
+    subsumed by the H5 packet while its Status line stands (14 Sep).
     Finite systems for the next charts (feeds H5 and H3). (a) The (3,5)
     chart at its first live corner d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15:
     build the finite LAURENT system in the symplectic chart u=xy^2, v=1/y

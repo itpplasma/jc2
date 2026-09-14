@@ -828,6 +828,30 @@ t2-corner-tables-coordinate-sum-40:
   provenance: gate-run
   result: PASS
   seconds: 0.06
+t3-delta3-descent-per-chart:
+  cap_seconds: 300
+  command:
+  - python3 check_t3_delta3_descent.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_t3_delta3_descent.py: 11c711466d7d5d4c4da89c712a4c3802f9f462c85a031d931ffa7d284b31f98c
+    research/general-pq-carry-20260911/t3-delta3-descent-sonnet-20260914.md: b1e2c39e217386a2bfec15fa0d9b9b23162db649c3d40fa2c441271b04663461
+  provenance: gate-run
+  result: PASS
+  seconds: 3.35
+t4b-chart-polygon-14-15:
+  cap_seconds: 300
+  command:
+  - python3 check_t4b_chart_polygon_14_15.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_t4b_chart_polygon_14_15.py: aae3fcc3376ebfa56df8e9b13ddec943a183c1294f38b95e8b83f17a566a877f
+    research/general-pq-carry-20260911/t4b-chart-polygon-14-15-sonnet-20260914.md: 53f85c856702e5a51c4bdd2dbfbaf3590207f481f33eb829a41deb268dce44fc
+  provenance: gate-run
+  result: PASS
+  seconds: 1.23
 t7-cusp-boundary-controls:
   cap_seconds: 120
   command:
@@ -878,6 +902,22 @@ t9-family-cascade-supersystem-stalls:
   provenance: gate-run
   result: PASS
   seconds: 87.24
+t9-family-residue-constraints-j4-j5:
+  cap_seconds: 300
+  command:
+  - python3 check_h2ii_family_res_certificates.py
+  date: '2026-09-14'
+  expect: 0 failures
+  files:
+    formal/h2ii-family/certificates/res4.ms: 3cb5486b468ab37b11850e0d349bb1c44aa567ed4d11f661bc9f95f350b3767c
+    formal/h2ii-family/certificates/res4_msolve_gb.txt: 683cd41c80742869a79f59de478751612dd4658f5255c8f07496855ee08de756
+    formal/h2ii-family/certificates/res5.ms: a948bb721ac1a3e63c8b630e0ba91f919c0866bcddca60b0de4cf189ec7d61c4
+    formal/h2ii-family/certificates/res5_msolve_gb.txt: fcf3a48908e8a690c9560e548865ad5fbdf98ff25842e4617ac38796003fdc62
+    research/general-pq-carry-20260911/check_h2ii_family_res_certificates.py: ebb8f3ae4ce1c6cdf31a49460902832de1bdb1aefd7363575a8e0eda3bb451d2
+    research/general-pq-carry-20260911/h2ii-family-res-certificates-sonnet-20260914.md: dc442f4d837a947c533c883a13a07490affc1ca90a6c63297ed72e512d84dba4
+  provenance: gate-run
+  result: PASS
+  seconds: 8.37
 t9-ggv-ode-fixed-degree-certificates:
   cap_seconds: 300
   command:
