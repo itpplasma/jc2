@@ -495,7 +495,15 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     (a contact and a noncontact root, any multiplicities) is excluded in
     both m strata at both roots for every d (exact origin orders of T,
     budgets, residue identity, Jacobi eigenvalues, an inequality
-    chain); three or more locations open. Round-4 prompts on slopbox target exactly these two
+    chain); three or more locations open. R5-3 (symbolic miner,
+    ea47fe4, Opus CONDITIONAL-PASS, 65-check oracle, merged as
+    direct-resj-miner-exact-presentation-and-b-cubed): the exact
+    descending presentation of (C_d) for every d with unit divisors and
+    weights (b = 0 in radical(R_(2d..4d-4)) is the target), b^2 in the
+    ideal at j = 2, b^3 (not b^2) at j = 3 (exact) and j = 4, 5
+    (modular), the full-row-rank cubic mechanism impossible for
+    j = 7..30, a rank-two module presentation with a cubic target; no
+    uniform recurrence found; first undecided case j = 6 (d = 7). Round-4 prompts on slopbox target exactly these two
     sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes

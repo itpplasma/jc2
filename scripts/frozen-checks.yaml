@@ -868,6 +868,24 @@ direct-resj-bc-nonzero-different-budget:
   provenance: gate-run
   result: PASS
   seconds: 7.86
+direct-resj-miner-exact-presentation-and-b-cubed:
+  cap_seconds: 600
+  command:
+  - python3 check_r5_resj_miner.py
+  - python3 check_r5_resj_minors.py
+  - python3 check_r5_resj_companion.py
+  - python3 oracle_r5_resj_miner_astra_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_r5_resj_companion.py: a8147cd1666e2e8f1fe75f37cba91c2bd7c31914e26619dd8347fcf87973385f
+    research/general-pq-carry-20260911/check_r5_resj_miner.py: 9d2f62dfebd8774256be5d3d54d44e84dc167d57f91aea66ae108a44641f7eb2
+    research/general-pq-carry-20260911/check_r5_resj_minors.py: e3cf25aed20bcba79f6a0aed831ce9a432a0ce12a37aa281af90800ded52c42d
+    research/general-pq-carry-20260911/oracle_r5_resj_miner_astra_opus.py: 5d8e55aed8e49de6f437eaff254a7d6daf3266e5d71d038fffb27c6147199045
+    research/general-pq-carry-20260911/r5-resj-miner-astra-20260914-tables.md: bd2ab5ce23bf6c843ff98b3a4b02a23beb2135d3dd994b8068414dc792579485
+    research/general-pq-carry-20260911/r5-resj-miner-astra-20260914.md: 4a0accb5cca12fafdcd5778caf62363c95b186361aa0b1a90f800a5f2d81c2f4
+  provenance: gate-run
+  result: PASS
+  seconds: 69.04
 direct-resj-mixed-divisor-two-locations-excluded:
   cap_seconds: 300
   command:
