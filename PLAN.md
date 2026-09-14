@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 21:55 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 20:50 (chris; git times are authoritative, the earlier 21:xx stamps of today were a clock offset).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -426,9 +426,13 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     t9-ggv-ode-fixed-degree-certificates, evidence class EXACT for the
     fixed charts): d=6 charts 2-5 certified over Q (cofactors verified
     by expansion, generators matched against an independent rebuild);
-    d=5 chart q4 != 0, d=6 charts 0-1, d=7, d=8 are char-0 msolve unit
-    ideals only (exact for the files, not certificates; cofactor jobs
-    21750509, 2712055, 2712054, 21750516 still running); the dictionary
+    d=6 chart 1 certified cluster-side (evening: liftstd job 2712054,
+    5.7 GB cofactors, verified by the independent exact expansion job
+    2717144, PASS; file and hash on the cluster, T9 ledger); d=5 chart
+    q4 != 0, d=6 chart 0, d=7, d=8 are char-0 msolve unit ideals only
+    (exact for the files, not certificates; cofactor retries 21750567,
+    2717142 at 24 h and 21750516 running; res4/res5 liftstd timed out at
+    6 h, resubmitted at 24 h as 21750571 and 2718876); the dictionary
     d <-> (m,n) = (2d-1, 3d-2) is proved on the homogeneous branch and
     quoted-checked through GGV's own d=3 example (112, 80), not proved
     for nonhomogeneous mu0 != 0 data. Per the external audit, nothing
