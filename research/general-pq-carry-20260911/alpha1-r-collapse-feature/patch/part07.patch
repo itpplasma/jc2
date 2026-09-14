@@ -77,12 +77,12 @@
 +if args.report:
 +    args.report.write_text(json.dumps(report,indent=2)+'\n')
 +print(json.dumps(report,indent=2))
-+diff --git a/research/general-pq-carry-20260911/oracle_alpha1_r_collapse.py b/research/general-pq-carry-20260911/oracle_alpha1_r_collapse.py
-+new file mode 100644
-+index 0000000..b37dc37
-+--- /dev/null
-++++ b/research/general-pq-carry-20260911/oracle_alpha1_r_collapse.py
-+@@ -0,0 +1,134 @@
+diff --git a/research/general-pq-carry-20260911/oracle_alpha1_r_collapse.py b/research/general-pq-carry-20260911/oracle_alpha1_r_collapse.py
+new file mode 100644
+index 0000000..b37dc37
+--- /dev/null
++++ b/research/general-pq-carry-20260911/oracle_alpha1_r_collapse.py
+@@ -0,0 +1,134 @@
 +"""Independent exact Laurent-polynomial oracle; standard library only.
 +
 +This file imports neither SymPy nor the proof/checker implementation.  Negative
