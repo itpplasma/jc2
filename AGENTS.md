@@ -19,9 +19,10 @@ are history and controls, not instructions.
 - `main`: merged truth, advanced chunk by chunk. A chunk is one step of
   one item with its commits on a lane branch. A finished chunk goes to
   `main` alone, not with the rest of the branch: its commits are
-  cherry-picked onto `origin/main` in the main worktree below, the gates
-  of "Commits and gates" run there, the result is pushed to `main`, and
-  `main` is merged back into the lane branch. The chunk commit on
+  cherry-picked onto `origin/main` in the main worktree below, the gate
+  of "Commits and gates" runs there (`python3 scripts/gate.py`, with
+  `--freeze` for the chunk's finished entries), the result is pushed to
+  `main`, and `main` is merged back into the lane branch. The chunk commit on
   `main` is the checkpoint. Status commits (below) go to `main` without
   the gates.
 - `chris` (controller and Chris) and `max` (Maximilian). Both branches
@@ -191,10 +192,26 @@ a step, blacklist the failed inference, not the area.
 
 Work in coherent waves; one commit per checkpoint (a theorem, a decisive
 obstruction, a reusable control, a route-changing repair). Before every
-push except a status push: reconcile `main`, run every directly relevant checker, validate
-changed YAML/JSON, rebuild the proof map
-(`python3 docs/proof-map/build_proof_map.py --build` must report zero
-errors), update `PLAN.md` and `docs/proof-graph.yaml` once for the wave,
-inspect the diff as one mathematical checkpoint. Every note has a checker;
-every checker has an independent oracle where a proof is claimed. There is
-no generic executable game layer and no parallel dashboard.
+push except a status push: reconcile `main`, run the gate
+`python3 scripts/gate.py` (it must exit 0), update `PLAN.md` and
+`docs/proof-graph.yaml` once for the wave, inspect the diff as one
+mathematical checkpoint. The gate is graph-driven and frozen by digests
+(`scripts/frozen-checks.yaml`, `scripts/README.md`): every live node of
+`docs/proof-graph.yaml` with a checker and a status PROVED HERE, AUTHOR
+PROOF, EXACT or CONDITIONAL has an entry; an entry whose recorded files
+still hash the same and whose recorded result is PASS is reported
+FROZEN and skipped, everything whose inputs changed is rerun, changed
+YAML/JSON is validated and the proof map is rebuilt
+(`python3 docs/proof-map/build_proof_map.py --build`, zero errors). A
+frozen state runs in seconds. Whenever the final version of a note and
+its checker is committed (a new node, a promoted status, a repaired
+checker), the same commit carries its frozen digests: add the entry's
+`command` (and `expect`, `cap_seconds`, `extra_files` as needed) and
+run `python3 scripts/gate.py --freeze`; the digests are the definition
+of "finished". An `UNFROZEN` line (a qualifying node without an entry)
+is a warning that must be resolved in the chunk that created the node,
+never left on `main`. `--all` reruns everything (the old 25-minute
+loop, for a release or a suspected environment change); `--fast` is the
+smoke tier. Every note has a checker; every checker has an independent
+oracle where a proof is claimed. There is no generic executable game
+layer and no parallel dashboard.

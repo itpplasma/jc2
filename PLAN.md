@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 12:15 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 12:40 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -285,11 +285,16 @@ T7. Owner: max. Controls. Port the x=0 boundary gcd identity and the
     transfer from the cusp-only attempts as controls into the chris notes;
     keep evidence classes.
 T8. Owner: the merging lane. Maintenance.
-    Status (chris, 14 Sep 10:35): gate runner with frozen digests
-    (`scripts/gate.py`, `scripts/frozen-checks.yaml`, graph-driven):
-    unchanged audited checkers are skipped, only changed inputs rerun,
-    the 25-minute oracles are frozen at their recorded logs; agent, end
-    expected today.
+    Status (chris, 14 Sep 12:40): gate runner with frozen digests done
+    and the default push gate (`python3 scripts/gate.py`; AGENTS.md
+    "Commits and gates"): 52 of 52 qualifying graph nodes frozen after a
+    real run (all PASS, none from recorded logs; the two 2544-check
+    Opus oracles and the identities checker finished under their caps),
+    frozen state 4 s, `--all` is the old 25-minute loop; `--freeze`
+    whenever a final note and checker land. Follow-up, unassigned: the
+    three other independent-review oracles (`review_oracle_bridge_opus`,
+    `review_oracle_uniform_two_n_opus`, `review_oracle_wall_opus`) are
+    not named by any graph node and are not gated.
     Proof map rebuilt after every graph change
     (`python3 docs/proof-map/build_proof_map.py --build` must report zero
     errors; the PDF is generated locally and is NOT tracked); every note
@@ -458,8 +463,10 @@ system. Hostile controls that every argument must respect: the completion
 control f+alpha*w (satisfies everything except descent), max's finite-row
 family (violates the leading form), the (32,48) near-Keller control
 (fails J_11=0), the extreme-row control (fails row 2), the Jacobian-zero
-composition controls, the automorphisms P=x+y^n, Q=y+P^k. One commit per
-checkpoint; the proof map is rebuilt with every graph change.
+composition controls, the automorphisms P=x+y^n, Q=y+P^k, the Abhyankar
+weight-(1,0) control. One commit per checkpoint; the push gate is
+`python3 scripts/gate.py` (frozen digests: only changed inputs rerun, the
+proof map is rebuilt, `--freeze` records a finished note and checker).
 
 ## 7. Obsolete lines of work: STOP (retained as records and controls only)
 
