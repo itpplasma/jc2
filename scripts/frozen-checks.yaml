@@ -632,6 +632,29 @@ operator-rank-one-gaussian-defect-bound:
   provenance: gate-run
   result: PASS
   seconds: 1.43
+t9-cascade-elimination-transcripts:
+  cap_seconds: 900
+  command:
+  - python3 controller-uniform/cascade/check_cascade.py --selftest
+  - python3 controller-uniform/cascade/check_cascade.py controller-uniform/cascade/transcripts/m3-collapsed_n5_res.json
+    controller-uniform/cascade/transcripts/m3-collapsed_n7_res.json controller-uniform/cascade/transcripts/m3-collapsed_n8_res.json
+    controller-uniform/cascade/transcripts/m3-collapsed_n10_res.json controller-uniform/cascade/transcripts/m3-collapsed_n11_res.json
+  date: '2026-09-14'
+  expect: ALL PASS
+  files:
+    research/general-pq-carry-20260911/controller-uniform/cascade/cascade-howto.md: cbab509703e01f27150a332148405f8ecb0d915626c41bb30e6ac5671a00c5f2
+    research/general-pq-carry-20260911/controller-uniform/cascade/cascade.py: f7d7133465f08051cf33c9c8112514a55c8c8ca5fa288c7ff491ad8a1a321b1d
+    research/general-pq-carry-20260911/controller-uniform/cascade/check_cascade.py: b801c6751840777120d00dafa55a01f392d6298a12351b885e464d2684ecd9eb
+    research/general-pq-carry-20260911/controller-uniform/cascade/laurent_flint.py: 1c56aca6d2877bfc797a3b92fcd2b6e061ccb8b6d555d254355f74aaedbcfaf6
+    research/general-pq-carry-20260911/controller-uniform/cascade/transcripts/m3-collapsed_n10_res.json: ec70914f141da2fa078decf09e06628b2af7bc78c829c9308fa563d8d9c73029
+    research/general-pq-carry-20260911/controller-uniform/cascade/transcripts/m3-collapsed_n11_res.json: 2ed044fa0a2eab5a823eab3a86d670e4068fc347874d084b4442dfee7b1573e4
+    research/general-pq-carry-20260911/controller-uniform/cascade/transcripts/m3-collapsed_n4_res.json: 6151e892ca6f1c38c2db11d695ef8307bdf1e80339447679844ee22bb5573153
+    research/general-pq-carry-20260911/controller-uniform/cascade/transcripts/m3-collapsed_n5_res.json: 789dc249f9cee06b2cde18a860caffa6f81a044e40ce27adc3164b31b2d9b568
+    research/general-pq-carry-20260911/controller-uniform/cascade/transcripts/m3-collapsed_n7_res.json: 4a21f84b0bda7c2339fd2fda0ff7ce695366d508fe5cc6ed63bbac869474cfe8
+    research/general-pq-carry-20260911/controller-uniform/cascade/transcripts/m3-collapsed_n8_res.json: 42aab2540fc80187a6bc303442c70f5092c83c9629d62494f0da2762cb4f33da
+  provenance: gate-run
+  result: PASS
+  seconds: 262.81
 t9-m3-cas-pipeline-and-endgame-certificate:
   cap_seconds: 300
   command:
