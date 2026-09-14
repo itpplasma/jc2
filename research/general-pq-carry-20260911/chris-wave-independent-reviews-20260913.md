@@ -930,3 +930,23 @@ The note stays in the worktree (not integrated); its findings (the
 coupled Euler relation m H K' - n H' K = 0, the 148-coefficient
 principal-pole issue) and the review were forwarded to the Opus worker on
 the uniform family r-collapse, which is the escalation.
+
+## h2ii-family-equality-endgame-opus-20260914.md (equality-order endgame on the family)
+
+14 September 2026. Author: Opus worker (packet h2ii-family-equality-endgame).
+Reviewer: GPT Luna, max effort, log
+`controller-uniform/reviews/h2ii-equality-opus.md`. Verdict CONDITIONAL-PASS
+under r-collapse, the audited root-projection, high-row and finite-moment
+inputs, and the two all-j properties (Piv_j), (Res_j); two repairs applied
+at integration (a third exceptional source term -alpha kappa/2 at [v^-2] I_1,
+removed from the homogeneous-pivot assertion and kept as a separate
+constraint; (Res_j) defined over every surviving post-pivot constraint).
+Proved: Lemma 2.1 (regularity at infinity) for all coprime m < n, the graded
+structure, Theorem 4.3 (emptiness follows from (Piv_j) + (Res_j)), and the
+(5,7), (7,10) exclusions at both roots x of c_4 by linear pivots, resultant
+and gcd certificates and the source coefficient kappa/3 at [v^-3] I_1. The
+reviewer's own oracle from the definitions: [v^-5] I_2 = 7 delta^5
+(250 x^2 - 125 x + 16)/3125, [v^-4] I_4 = -7 delta^4 (5x-1)(5x-2)/125 at
+(5,7). Checker 44/44, 10 s. Status: PROVED HERE at (5,7), (7,10) under
+r-collapse (graph node direct-h2ii-family-equality-endgame); uniform in j
+OPEN, reduced to (Piv_j) + (Res_j), escalated to the last rung.

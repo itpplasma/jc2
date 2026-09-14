@@ -5,7 +5,14 @@ Status of the terminal claim (uniform in j): **OPEN, first gap named in section 
 fixed-j properties (Piv_j) and (Res_j) of Theorem 4.3, verified exactly at j = 2, 3, not proved
 for all j). Proved here for every j (AUTHOR PROOF, unreviewed): the regularity-at-infinity
 Lemma 2.1, the graded structure of the next-order system (section 3) and the reduction
-Theorem 4.3. **AUTHOR PROOF at (5,7) and (7,10), conditional on r-collapse and the audited
+Theorem 4.3. Reviewed 14 September (GPT Luna, max effort, own oracle from the
+definitions: [v^-5] I_2 = 7 delta^5 (250 x^2 - 125 x + 16)/3125 and [v^-4] I_4 =
+-7 delta^4 (5x-1)(5x-2)/125 at (5,7); log `controller-uniform/reviews/h2ii-equality-opus.md`):
+CONDITIONAL-PASS under r-collapse, the audited inputs and the two all-j properties, with
+two repairs applied at integration (the third exceptional source term at [v^-2] I_1; (Res_j)
+defined over every surviving post-pivot constraint); sections 5-6, the (5,7) and (7,10)
+exclusions at both roots, proved; (Piv_j), (Res_j) for all j unsupported, next rung of
+the ladder. **AUTHOR PROOF at (5,7) and (7,10), conditional on r-collapse and the audited
 inputs**: the residual system has no solution with kappa != 0 (sections 5, 6; exact fixed-(m,n)
 computations, linear pivots and resultants only, no Groebner basis, no msolve). By AGENTS.md
 these two are proofs of the fixed systems they compute and nothing more. Nothing here is
@@ -120,7 +127,13 @@ coefficient at v^-q is a product of d_(i',p') with sum (m-i') = k+m-i and sum p'
 and j+1. The rows are homogeneous except for exactly two terms of the right-hand side of I_1:
 kappa/3 at v^-3 (degree 0 in an equation of degree 2j+1) and -kappa at v^-1 (degree 4j+1); they
 come from -kappa w/M and kappa T_0/M^2 with w -> v, T_0 -> -v^2, i.e. from the shape of J and
-of A alone (P7). The alpha- and H-terms of I_1 are homogeneous.
+of A alone (P7). The alpha- and H-terms of I_1 are homogeneous, with one
+exception found by the review and corrected at integration: the v^-2 coefficient
+of the row I_1 carries the source term -alpha kappa/2 of degree j+1 in a row of
+degree 3j+1, so there are three exceptional source terms, not two; that row is
+unused by the elimination below and introduces no new variable at its degree,
+so it is removed from the homogeneous-pivot assertion of Proposition 3.3 and
+retained as a separate nonhomogeneous constraint.
 
 **Lemma 3.2 (degree-0 equations).** The equations of degree 0 are [v^-4] I_(j+2) = 0 and
 [v^-5] I_2 = kappa/5; the first is c_4(nu; 1, x) delta^4 times a nonzero constant and the second
@@ -175,7 +188,11 @@ claim in one line; they cannot be dropped.
 **Definition ((Res_j)).** Let x be a root of c_4(nu; 1, x) and assume (Piv_j). The residue
 forms are the 2j-1 polynomials R_i(gamma) := [v^-1] I_i restricted by the elimination
 (2 <= i <= 2j), at delta = 1, in the free modes gamma = (c_(3j), ..., c_(2j+2), c_(2j)); they are
-weighted homogeneous with weights n - k. (Res_j) holds at x if on every common zero of the
+weighted homogeneous with weights n - k; (Res_j) is understood, after the review's
+correction at integration, with the residue forms taken as EVERY surviving post-pivot
+constraint (at (j,x) = (2,1/5) the checker uses [v^-2] I_2 after [v^-1] I_4 is consumed
+as a pivot, so the uniform definition must include such rows, not only [v^-1] I_i).
+(Res_j) holds at x if on every common zero of the
 R_i the tail part P_1 of [v^-3] I_1 vanishes identically.
 
 **Theorem 4.3 (reduction; AUTHOR PROOF).** Let j >= 2 and assume r-collapse and the audited
