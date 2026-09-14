@@ -691,3 +691,104 @@ the fixed system in that file has no solution over the algebraic closure of
 the field of that file. The 32003 runs are a necessary condition only and are
 never quoted alone; the char-0 runs are the ones that speak about C. msolve
 emits no cofactors, so a replay is a replay and not a certificate object.
+
+### 3. Nullstellensatz cofactor certificates over Q
+
+Target: cofactors `c_i` over Q with `sum c_i f_i = 1` for the collapsed (3,4)
+system (69 generators, 19 variables) and the collapsed (3,5) system (81
+generators, 20 variables). Each attempt was bounded to 45 minutes wall time
+and at most 16 threads of this machine; every log is under
+`~/data/jc2-scratch/m3/t9/`.
+
+**Delivered.** A verified certificate exists for the reviewer's small
+formulation of the same (3,4) endgame: the 14 equations in the 12 unknowns
+`u0,u1,u2,v0..v3,H,alpha,t,kappa,lambda2` plus the two integration constants
+that the independent review built from scratch
+(`controller-uniform/review-m3-opus/oracle_part5b_n4_system.py`), with the
+saturation `kappa*eta-1` appended: 15 generators, 15 variables, 541 bytes.
+`controller-uniform/cas-pipeline/review_endgame_to_msolve.py` executes that
+oracle up to the line finishing the system and writes its `eqs` list as msolve
+input; msolve returns `[-1]`; Singular 4.4.1 `liftstd` over Q returns the unit
+ideal as the constant `11222954799754635000` in 0.82 s wall, and its first
+change-matrix column, divided by that constant, is the cofactor vector (15
+cofactors, 12 of them nonzero, 34209 bytes). Verified in a different engine by
+`controller-uniform/cas-pipeline/verify_cofactors.py` (SymPy 1.14.0 sparse ring
+arithmetic over Q, exact expansion, no numerical evaluation):
+`sum c_i f_i == 1`, 0.8 s. Both files are committed in
+`formal/m3/certificates/` with their SHA256 and a README that states the
+scope; the certificate covers that formulation, NOT the 69-generator system.
+
+**Not delivered: the 69-generator and 81-generator collapsed systems.** Every
+bounded attempt is below. None produced cofactors.
+
+| attempt | system | method | bound | outcome |
+|---|---|---|---|---|
+| (a1) | collapsed (3,4), 69 gens | Singular `liftstd`, char 32003, `dp`, `option(redSB)` | 45 min | killed at 45 min, no output, RSS peak about 12.4 GB |
+| (a2) | collapsed (3,4) | Singular `modStd` over Q, `system("--cpus",4)` | 45 min | killed at 2700.01 s, no output, four worker processes at about 5 GB each |
+| (a3) | collapsed (3,4) | Singular `liftstd` over Q | 45 min | killed at 2700.00 s, no output, RSS about 6 GB |
+| (a4) | collapsed (3,5), 81 gens | Singular `liftstd` over Q | 45 min | killed at 2700.00 s, no output, RSS about 5 GB |
+| (b1) | collapsed (3,4) | Macaulay2 `gb(I, ChangeMatrix => true)` over QQ, `ulimit -v` 24 GB | 45 min | died at 232.97 s, "out of memory trying to allocate 96 bytes" |
+| (b2) | collapsed (3,4) | the same with `ulimit -v` 32 GB | 45 min | died at 632.12 s, same message, RSS 26.5 GB |
+| (b3) | collapsed (3,4) | Macaulay2 plain `gb` over QQ, no virtual-memory cap | 45 min | confirmation run only (no cofactors possible); stopped by hand at 1701.61 s with RSS 39.8 GB and growing, no output |
+| (c1) | collapsed (3,4) | Macaulay matrix mod 2147483647, shifts of degree <= t, t = 0,1,2,3 | 45 min | complete: no unit at any t <= 3; 126.22 s total |
+| (c2) | collapsed (3,4) | the same at t = 4, with cofactor tracking | 45 min | killed at 2700.00 s inside the degree-4 block at shift 4800 of 8855, rank 308680, no unit, about 15 GB |
+
+Details of (c). Streaming sparse Gaussian elimination over F_p on the rows
+`{m f_i : deg m <= t}`, pivoting by the largest monomial; `1` is in the row
+space exactly when a row reduces to a constant. Sizes and ranks:
+
+    t = 0:      69 rows,      5976 columns, rank     69, no unit,   0.0 s
+    t = 1:    1380 rows,     64869 columns, rank   1354, no unit,   0.4 s
+    t = 2:   14490 rows,    406082 columns, rank  13938, no unit,   6.2 s
+    t = 3:  106260 rows,   1903210 columns, rank 100129, no unit, 117.3 s
+    t = 4:  610995 rows (8855 shift monomials), killed at 2700 s at shift 4800 of 8855, rank 308680 (2615.8 s), no unit
+
+The generator degrees are 2 (the saturation), 4 (one), 5 (thirty) and 6
+(thirty-seven), so `t = 3` bounds `deg(c_i f_i)` by 9; msolve's F4 trace on
+this system selects pairs at degrees 6, 7, 8 and above, which is consistent
+with the certificate degree lying beyond the reach of a full Macaulay matrix
+in 19 variables.
+
+Two measured facts worth keeping.
+
+* In Macaulay2 the change matrix, not the basis, is the obstruction. On the
+  15-generator endgame system, plain `gb(I)` over QQ returns the basis `1` in
+  0.19 s of CPU while `gb(I, ChangeMatrix => true)` on the same input did not
+  finish in 600 s; Singular `liftstd` does the whole job there in 0.82 s.
+  Macaulay2 also dies under `ulimit -v` far below its real footprint (the
+  15-generator system died that way under a 12 GB cap), so the (b1), (b2)
+  memory ceilings are a property of the harness, not a measurement of the
+  system.
+* Over Q, Singular's `liftstd` returns the unit ideal as a nonzero constant,
+  not as `1`; the cofactor column must be divided by `leadcoef(J[1])`.
+
+The second-machine attempt on the FULL (3,4) system (168 polynomials, 62
+variables, `full_m3n4_Q.ms`, converted and verified here) was stopped by the
+controller after 57 minutes at F4 degree 7 and 30 GB without a result; it is
+not needed for the (3,4) exclusion.
+
+Next route, decided by Chris and not attempted here: the certificates for the
+69-generator and 81-generator systems are to be produced by triangular cascade
+elimination in pole order, the structure the hand proof uses, not by a
+Groebner basis over Q. Recorded as the open item of the howto, section 7. No
+further whole-system `std`, `liftstd`, `modStd` or `ChangeMatrix` run on these
+two systems.
+
+### 4. Nonclaims
+
+* Nothing here changes a status in PLAN section 2 or in an existing graph
+  node. The (3,4) and (3,5) exclusions keep the status and the conditions
+  recorded for `m3-weighted-collapse-and-pole-endgame.md`.
+* The converter proves nothing about the systems; it proves that the msolve
+  files are the stored systems.
+* The verified certificate is a proof of the emptiness of one fixed
+  15-generator system with `kappa != 0`, in characteristic 0. It is not a
+  certificate for the 69-generator collapsed (3,4) system, and there is no
+  certificate for the 81-generator (3,5) system.
+* The collapsed systems are the endgame under r-collapse. Their emptiness is
+  the endgame half of H2 at m=3 for n=4 and n=5 and says nothing about
+  r-collapse itself, about n>=7, or about m>=4.
+* A modular run (32003) is never quoted alone.
+* New graph node: `t9-m3-cas-pipeline-and-endgame-certificate`, status
+  EXACT-COMPUTATION-SELF-AUDIT. The proof map rebuilds with 0 errors and
+  0 undefined references.

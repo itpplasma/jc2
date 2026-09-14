@@ -226,6 +226,13 @@ T1. Owner: max for the Python replays, chris for the msolve replay.
     and the collapsed m=3 systems (`controller-uniform/collapsed_endgame_m3.py n`
     then msolve, expect [-1] for n=4,5); record digests, versions and times
     in `chris-wave-independent-reviews-20260913.md`.
+    msolve part DELIVERED 14 September (chris): fresh files from the T9
+    converter, char 0 and 32003, solving mode and `-g 2`; all eight runs
+    give the unit ideal; 6.45/6.70/5.77/6.63 s at (3,4) and
+    660.66/618.34/651.55/603.13 s at (3,5), so only (3,4) is a
+    seconds-long run; digests, command lines and times in
+    `chris-wave-independent-reviews-20260913.md` section "Technical
+    package T9 and the T1 msolve replays". Python replays open (max).
 T2. Owner: max.
     GGV corner tables beyond Table 2. Delivered and reviewed (PASS; the
     (3,5) d-range is settled: d=3,4,5 excluded, d=6 first survivor).
@@ -297,6 +304,26 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     and was stopped; it is no longer needed for the (3,4) exclusion, but a
     second-machine attempt (msolve -t all cores, or Singular modStd) would
     be an independent computational confirmation.
+    DELIVERED 14 September (chris): `controller-uniform/cas-pipeline/` with
+    `to_msolve.py` (all six saved and collapsed targets to integer msolve
+    input, independent re-parsing `--verify`, and a generator-by-generator
+    cross-check of the rebuilt collapsed family against
+    `collapsed_endgame_m3.py`: 69/69 at n=4, 81/81 at n=5),
+    `verify_cofactors.py`, `review_endgame_to_msolve.py` and
+    `cas-pipeline-howto.md`. One verified Nullstellensatz certificate:
+    the reviewer's 15-generator (3,4) endgame system, Singular `liftstd`
+    0.82 s, checked by exact SymPy expansion, committed in
+    `formal/m3/certificates/` (34 KB). For the 69- and 81-generator
+    collapsed systems no cofactors inside the bounds: Singular `liftstd`
+    over Q and mod 32003, Singular `modStd`, Macaulay2 `ChangeMatrix` over
+    QQ and a Macaulay matrix to shift degree 4 all hit 45 minutes or their
+    memory ceiling (`ChangeMatrix`, not the basis, is the Macaulay2
+    bottleneck: plain `gb` over QQ needs 0.19 s on the small system where
+    `ChangeMatrix` does not finish in 600 s). Remaining, per Chris: those
+    two certificates by triangular cascade elimination in pole order, not
+    by a Groebner basis over Q. The second-machine attempt on the full
+    (3,4) system (168 polynomials, 62 variables) was stopped after
+    57 minutes at F4 degree 7 and 30 GB.
 T10. Owner: max, first in its order.
     Uniform-n cube-face table for m=3 (feeds H2(i)). Compute the top
     weighted coefficients of J(F, P_n + lower modes) at the weights of the

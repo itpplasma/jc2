@@ -147,6 +147,15 @@ matrix C = lift(I, ideal(1));            // cofactors, needs std internally
   `option(threads)` in newer builds but was not used that way for these runs.
 * Convert an `.ms` file to a Singular script mechanically: variables line to
   the `ring` declaration, `^` stays `^`, one `I[k]=...;` per polynomial.
+* Two traps when writing the cofactors out. Over Q, `liftstd` returns the
+  unit ideal as a nonzero CONSTANT, not as `1` (for the endgame system it
+  returns `11222954799754635000`), so test `deg(J[1])==0` and divide the
+  cofactor column by `leadcoef(J[1])`. And `"\n"` inside a Singular string is
+  the single letter `n`: use the built-in `newline` to separate the rows of
+  the output file.
+* `modStd` forks one process per prime and takes every core it can see. Put
+  `system("--cpus", 4);` before `LIB "modstd.lib";` to keep it inside a
+  core budget.
 
 ### Multi-modular cofactors
 
@@ -154,7 +163,9 @@ When `liftstd` over Q is out of reach but `liftstd` mod p terminates, the
 cofactors can be reconstructed: run `liftstd` for several primes, combine with
 `chinrem`, reconstruct with `farey`, and then verify `sum c_i f_i = 1` by exact
 expansion. The verification is what makes the result a certificate; the
-modular steps are a search heuristic and need no correctness proof.
+modular steps are a search heuristic and need no correctness proof. On the
+69-generator collapsed (3,4) system `liftstd` did not terminate mod 32003
+either (section 5), so this route was not opened.
 
 ## 4. Macaulay2
 
@@ -169,10 +180,20 @@ sum for i from 0 to numRows c - 1 list c_(i,0) * (gens I)_(0,i)  -- must be 1
 ```
 
 `ChangeMatrix => true` must be passed to `gb` itself; asking for
-`getChangeMatrix` afterwards on a basis computed without it fails. Macaulay2
-over QQ is memory hungry on these systems (see the timings below); give the
-process a virtual-memory cap so that a runaway run dies instead of taking the
-machine down, and expect the cap, not the clock, to be the binding bound.
+`getChangeMatrix` afterwards on a basis computed without it fails.
+
+Two measured warnings.
+
+* `ChangeMatrix => true` is the bottleneck, not the basis. On the
+  15-generator, 15-variable endgame system of `review_endgame_to_msolve.py`,
+  plain `gb(I)` over QQ returns the basis `1` in 0.19 s of CPU, while
+  `gb(I, ChangeMatrix => true)` on the same input did not finish in 600 s.
+  Singular's `liftstd` does the same job on that system in 0.82 s. For
+  cofactors, try Singular first.
+* Do not bound Macaulay2 with `ulimit -v`. It reserves a large virtual
+  address space and dies with "out of memory trying to allocate 80 bytes"
+  well below its real footprint: the 15-generator system above died that way
+  under a 12 GB cap. Bound it with `timeout` and watch RSS instead.
 
 ## 5. Measured timings (14 September 2026)
 
@@ -196,6 +217,22 @@ times, memory ceilings and outcomes are recorded in
 `../../chris-wave-independent-reviews-20260913.md`, section "Technical package
 T9 and the T1 msolve replays". Read that section before repeating an attempt;
 several of them are known to exceed 45 minutes or 24 GB.
+
+## 7. Open item: how the remaining certificates will be produced
+
+A Nullstellensatz certificate exists and is verified for the 15-generator
+endgame system (`formal/m3/certificates/`). For the 69-generator collapsed
+(3,4) and the 81-generator collapsed (3,5) systems no cofactors were obtained
+inside the bounds, in any of the three routes tried, and the route is not a
+Groebner basis over Q. The certificates for those two systems will be produced
+by **triangular cascade elimination in pole order**, the structure the hand
+proof uses: the generators come from the coefficients of two Laurent
+identities in `v`, the highest pole orders give the shortest relations, and
+eliminating them in that order keeps the cofactors sparse instead of
+generating the dense intermediate basis that Buchberger and F4 both produce
+here. Do not restart a whole-system `std`, `liftstd`, `modStd` or
+`ChangeMatrix` run on these two systems; the measured bounds in section 5 and
+in the review note are the evidence that the generic route is the wrong one.
 
 ## 6. Scratch layout
 
