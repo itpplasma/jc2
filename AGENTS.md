@@ -24,13 +24,20 @@ are history and controls, not instructions.
   section 4 (packages T1..T11). New mathematics is proved under the
   working method below on either branch.
 - Default ownership, by what an item needs. `chris` owns every run that
-  is compute heavy or needs software beyond Python (msolve, Singular,
-  Macaulay2, Sage, Lean) and every blocker step that needs no run data
-  or only such non-Python run data. `max` owns the Python-only packages
-  first, then the blocker steps that consume its own runs, and takes
-  the heavy non-Python runs last, only when everything else is
-  finished. PLAN.md tags every live H and T item with its owner and
-  the order.
+  is compute heavy or needs computer algebra beyond Python (msolve,
+  Singular, Macaulay2, Sage) and every blocker step that needs no run
+  data or only such non-Python run data. `max` owns the Python-only
+  packages first, the Lean items F-A to F-C of PLAN section 5 right
+  after T10 (both lanes have Lean; the formal shell must be ready when
+  H2 lands), then the blocker steps that consume its own runs, and
+  takes the heavy computer-algebra runs last, only when everything
+  else is finished. PLAN.md tags every live H, T and F item with its
+  owner and its priority.
+- Parallel agents are desired. Each lane runs several bounded agents at
+  once on independent items (one worktree per agent, one commit per
+  item, exact checkers); the order in PLAN.md is a priority list, not
+  a queue. Only the mathematics of a blocker is worked one item at a
+  time by its author.
 - Claiming. Before starting an item: `git fetch`, read the item's tag on
   `origin/main`, `origin/chris` and `origin/max`. Work only an item
   whose tag names your lane. To take an item outside the default, write
@@ -50,7 +57,8 @@ are history and controls, not instructions.
   touched. Gate F: a statement is formalized only after it is PROVED HERE
   and reviewed on paper in this repository and shown to be load-bearing
   for the producer; reusable, non-proof-specific lemmas go to
-  `itpplasma/algebraic-analysis` and are consumed pinned. Owner: `chris`.
+  `itpplasma/algebraic-analysis` and are consumed pinned. Owner: `max` for
+  F-A to F-C, `chris` from F-D on.
 - Model policy: no autonomous frontier-model research lanes on the
   blockers (no `research/*` branches, no unsupervised agent loops that
   write proofs). A blocker is worked by a person with agents under the
