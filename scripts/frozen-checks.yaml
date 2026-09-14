@@ -182,10 +182,10 @@ direct-cubic-right-factor-degree-reduction:
   date: '2026-09-14'
   files:
     research/general-pq-carry-20260911/check_cubic_right_factor_controls.py: 3438f1ad00a7b3695394df92c072a26aff1fe10279a97dd948da2decde54043d
-    research/general-pq-carry-20260911/rational-cubic-right-factor-reduction.md: efb62ed62b6df87134e24f0b82d8c7eb84cb9398fec2ec34d7ab5dab97be2620
+    research/general-pq-carry-20260911/rational-cubic-right-factor-reduction.md: aa5fd1958c21087a9b9639734e35ea8924e435f4d0f8143e1e075d39e3566559
   provenance: gate-run
   result: PASS
-  seconds: 0.42
+  seconds: 0.34
 direct-cubic-source-period:
   cap_seconds: 300
   command:
@@ -197,6 +197,17 @@ direct-cubic-source-period:
   provenance: gate-run
   result: PASS
   seconds: 4.36
+direct-cubic-x0-boundary-gcd-bridge:
+  cap_seconds: 300
+  command:
+  - python3 check_cubic_x0_boundary_gcd_bridge.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_cubic_x0_boundary_gcd_bridge.py: b117a41bc6613aee6ac8697281a90280ff6226c1f6c36a332bf8c8f734ccb3d4
+    research/general-pq-carry-20260911/cubic-x0-boundary-gcd-bridge.md: e429307cd40ffb38610a93429241e08f1c3fd5ed5526f5dd4ac0a62fe1466201
+  provenance: gate-run
+  result: PASS
+  seconds: 0.34
 direct-dc2-full-moment-boundary-transfer:
   cap_seconds: 300
   command:
@@ -204,10 +215,10 @@ direct-dc2-full-moment-boundary-transfer:
   date: '2026-09-14'
   files:
     research/general-pq-carry-20260911/check_delta2_cubic_boundary_discriminator.py: a5a2552c4a6f17a622dbcc360084e13b232f395f175480fdfe1bc1a2078ac2bd
-    research/general-pq-carry-20260911/dc2-full-moment-boundary-transfer.md: e19b2521f85ecc736ac00d3a006561fa7da94b461ff11e37463c90d592cefc45
+    research/general-pq-carry-20260911/dc2-full-moment-boundary-transfer.md: 95a48f66bca9d966fbca9a4aaf9d75808efb7534e4f082d84f1bd696e0d40e60
   provenance: gate-run
   result: PASS
-  seconds: 0.74
+  seconds: 0.62
 direct-delta-three-face-classification:
   cap_seconds: 300
   command:
@@ -219,6 +230,17 @@ direct-delta-three-face-classification:
   provenance: gate-run
   result: PASS
   seconds: 4.43
+direct-dicritical-contact-filter-hostile-control:
+  cap_seconds: 300
+  command:
+  - python3 check_determinant_one_dicritical_contact_filter.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py: a699dc842ca68f90eebd608a533981fb23b78d35acab940809984638f217168f
+    research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md: 58233f72703b9b063eeb53ffa0c10d75cb174b8d8c3f6d1aad8fc633e975edb4
+  provenance: gate-run
+  result: PASS
+  seconds: 0.3
 direct-early-balanced-factor-cut:
   cap_seconds: 300
   command:
@@ -301,7 +323,7 @@ direct-formal-magnus-chain-rule-projection:
   date: '2026-09-14'
   files:
     research/general-pq-carry-20260911/check_formal_magnus_chain_rule.py: 642a9ad626bcf09e1073a04f570e8397dd0aee412e50c63be6e00db75cd1167a
-    research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md: cce4cb9ffcd7234f6a683c8e06fbcd20b4dcda98ee884614faa4894d86448e77
+    research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md: 1bb4202730a170244b8b61105a4b017308b7c9c07564726a43f8892529803e5e
   provenance: gate-run
   result: PASS
   seconds: 0.03

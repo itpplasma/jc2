@@ -10,10 +10,15 @@ the earlier direct route is archived at
 `docs/history/PLAN-before-corner-machine-20260913.md`; its results remain
 inputs and keep their graph nodes.
 
-Branches: `main` is the merged truth; `chris` (controller and Chris) and
-`max` (Maximilian) both work sections 3, 4 and 5. Every live H, T and F
-item names its default owner and its priority in that lane (`AGENTS.md`,
-Roles and branches): `chris` owns the compute-heavy computer-algebra runs
+Branches (since 14 September evening): `main` is the merged truth and
+the controller's working branch (the former `chris` branch, always
+identical to `main`, is deleted; Maximilian's own history is merged into
+`main`); `max` (Maximilian) stays open for the Lean track of section 5
+and for paper fixes found during formalization; external workers deliver
+on `worker/*` branches that the controller reviews and merges into
+`main`. Every live H, T and F item names its default owner and its
+priority in that lane (`AGENTS.md`, Roles and branches): the controller
+(tagged `chris` in the Status lines) owns the compute-heavy computer-algebra runs
 (msolve, Singular, Macaulay2, Sage) and the blocker steps that need no
 run data or only such data; `max` owns the Python-only packages first,
 the Lean track of section 5 continuously alongside T10 (every lemma
@@ -22,12 +27,10 @@ soon as it stops moving; open lemmas enter as explicit hypotheses),
 then the blocker steps fed by its own runs, and the heavy runs last. Parallel agents on independent
 items are desired in both lanes; the order is a priority, not a queue.
 A lane reads the Status lines of this file on `main` and the work in
-flight on all three branches before it starts anything, starts every
-chunk with a status push (the item's Status line alone, committed on
-top of `main`, pushed to `main` and merged into its branch), merges
-`main` into its branch whenever `main` moved, cherry-picks what its
-item depends on from the other branch, and pushes each finished chunk
-alone to `main` after the gates, not the whole branch. Promotion to PROVED HERE requires a reviewer who is
+flight on `max` and the worker branches before it starts anything,
+starts every chunk with a status push (the item's Status line alone,
+committed on `main`), and integrates each finished chunk on `main`
+after the gates. Promotion to PROVED HERE requires a reviewer who is
 not the author. Model policy: no autonomous frontier-model research lanes
 on the blockers; bounded worker runs on either branch only with exact
 checkers, never promoting a status.
