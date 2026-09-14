@@ -9,7 +9,8 @@ Both leading roots and both m=mu3 strata are retained. New arguments are
 ```text
 TERMINAL: exclude every mixed contact/noncontact divisor under these hypotheses.
 ESTABLISHED: the reviewed parent/C1/C2 inputs below, with no all-degree
-  inference from a finite scan. This checkpoint proves the exact source jet.
+  inference from a finite scan. This checkpoint proves source jets, a
+  distinct-root budget and an exact weighted residue law.
 FIRST GAP: a global contradiction for an arbitrary complex mixed divisor.
 FALSIFIER: a complete normalized solution, or a failed displayed identity.
 FORBIDDEN: ordinary residue counts that discard q-jets; assuming q real;
@@ -63,7 +64,7 @@ Dividing the original square by y^2 gives exactly
     2U^2-4yUU'-2bU-3(q^2/y)U+3q^4/(8y^2)
                                       +3bq^2/(2y)=0.
 
-For n<2k-1 its new coefficient [y^n]U has multiplier (2-4n)b!=0;
+For 1<=n<2k-1 its new coefficient [y^n]U has multiplier (2-4n)b!=0;
 thus U=b+O(y^(2k-1)). At n=2k-1 the equation is
 (2-4n)b[y^n]U-3b eta^2/2=0. Consequently
 
@@ -78,6 +79,70 @@ If m!=0, q=m+O(y^2) and A=-m^2/4+by+O(y^3), so
 is -2[y^3]A/m^2; that coefficient is allowed to vanish. Since theta!=0,
 T is not identically zero; its actual source order is some finite nu>=2.
 No division by [y^3]A is used. QED.
+
+## 2. A distinct-root budget and a weighted residue law (AUTHOR PROOF)
+
+For m=0 write q=y^k HJ, where H contains every contact with its full
+multiplicity, J every noncontact, and S is the squarefree product of the
+simple-A noncontacts. Put h=deg H, j=deg J, t=deg rad H, u=deg rad J,
+s=deg S. All these are counts of NONZERO roots; H,J,S are units at 0.
+The reduced denominator of T is exactly H^2 S. Thus 2h+s>=2k-1.
+
+The latest C2 order calculation also checks directly: for
+Delta=A-3q^2/4, the original square at a contact of multiplicity e gives
+Delta=-9q^3q'/(4b)+O((y-alpha)^(4e)) when m=0, hence ord Delta=4e-1.
+F=Delta/y has F(0)=b, ord_0 F'>=2k-2, and contact orders ord F'=4e-2.
+Since deg F'=2d-2 (a!=3/4 by (0.2)), counting its zeros gives h-t<=j.
+These verify the later, unreviewed C2 budget before using it; we do not
+promote its review status and do not need its all-contact theorem below.
+
+A stronger DISTINCT-root obstruction comes from the polynomial Z=q^2 T.
+Its degree is 2d-1 with leading coefficient theta. At 0, (1.1) gives
+ord Z=4k-2. At a contact of multiplicity e, (0.1) gives
+
+    Z+2b/3=-2qq'+O((y-alpha)^(2e)),
+    ord_alpha(Z+2b/3)=2e-1.                              (2.1)
+
+At a noncontact of multiplicity f, ord Z>=2f in the regular case,
+and ord Z=2f-1 with leading coefficient q_f^2 in the simple-A case.
+Consequently the disjoint forced zeros of Z' have total multiplicity
+(4k-3)+(2h-2t)+(2j-s-u). This cannot exceed deg Z'=2d-2. Therefore
+
+    2k-1 <= 2t+u+s.                                      (2.2)
+
+This is not a finite-degree extrapolation. It can cut profiles which satisfy
+both older budgets. If t=u=1, it forces k=2, for BOTH noncontact types.
+
+More exactly, with delta_beta=1 for simple A and 0 for regular A,
+
+ Z'=(2d-1)theta y^(4k-3)
+       prod_contacts(y-alpha)^(2e_alpha-2)
+       prod_noncontacts(y-beta)^(2f_beta-delta_beta-1) L(y),
+ deg L=2t+u+s-2k+1.                                      (2.5)
+
+L is monic, nonzero at 0, at contacts, and at simple-A noncontacts.
+It MAY vanish at regular noncontacts; that zero stratum is retained.
+All assertions follow from the exact orders above, not a squarefree assumption.
+
+There is also a jet-free residue identity, but it must not be misused.
+The rational function Phi=Z(Z+2b/3)/q^2=q^2 T^2+(2b/3)T has ONLY simple
+finite poles: residue 4be/3 at a contact of multiplicity e and 2b/3 at
+a simple-A noncontact. It is regular at all other finite points, including 0.
+Hence Phi-(2b/3)(2H'/H+S'/S) is a polynomial and
+
+    [y^-1]_infinity Phi=(2b/3)(2h+s).                     (2.3)
+
+Proof: (2.1) supplies the contact residues; T's residue 1 supplies the
+simple-A residues. Subtracting them leaves a rational function without
+finite poles. This proves (2.3), including every multiplicity. QED.
+The polynomial part of Phi has degree 2d-2. Its y^-1 coefficient is NOT
+determined by theta alone; (2.3) is not an integer-value theorem for theta.
+For comparison, the ordinary residue identity, valid also for m!=0, is
+
+ theta=s-2h-(2b/3) sum_contacts Res(1/q^2)
+                         +m sum_contacts Res(1/(yq)).    (2.4)
+
+It retains rather than cancels the unrestricted complex contact jets.
 
 ## First gap
 
