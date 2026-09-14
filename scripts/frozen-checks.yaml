@@ -864,6 +864,17 @@ obstruction-g1-character-localization:
   provenance: gate-run
   result: PASS
   seconds: 14.24
+obstruction-g1-common-q-fibre-trace-factorization:
+  cap_seconds: 300
+  command:
+  - python3 oracle_g1_common_q_fibre_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/g1-common-q-fibre-trace-factorization-20260914.md: ecf3c7bb90ea290b61c55781c7eac4886ae3706d535522d85f891cfaa31f37c9
+    research/general-pq-carry-20260911/oracle_g1_common_q_fibre_opus.py: 95ad06e1ddc0af9c65a3f4bdecc9dc64f33f6632b683d58a7b17aeb2252789f2
+  provenance: gate-run
+  result: PASS
+  seconds: 1.81
 operator-rank-one-gaussian-defect-bound:
   cap_seconds: 300
   command:

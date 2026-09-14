@@ -287,7 +287,11 @@ logs in `controller-uniform/reviews/`, recorded in the reviews note):
   (Res_j) for j >= 4 OPEN);
 - the G1 character-localization no-go (outcome C,
   `g1-character-derham-global-obstruction.md`,
-  obstruction-g1-character-localization);
+  obstruction-g1-character-localization); the G1 common-Q-fibre
+  trace-factorization record (outcome C for three more global mechanisms,
+  `g1-common-q-fibre-trace-factorization-20260914.md`, external GPT
+  session, Opus CONDITIONAL-PASS with the FALSE-AS-STATED labels
+  downgraded to UNSUPPORTED, obstruction-g1-common-q-fibre-trace-factorization);
 - GGV (3.8) on the normalized subsystem: the residue identity
   mu0 = mu2 A''(0)/6, mu3 mu0 = -mu1 mu2 (GGV's unproved claim), the
   corrected third initial condition, the all-d resonance structure, d<=4
@@ -587,7 +591,13 @@ H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
     (outcome C, reviewed CONDITIONAL-PASS 16:20, integrated as
     obstruction-g1-character-localization from
     `backup/g1-character-derham-20260914`); not reopened without a
-    representative-sensitive mechanism.
+    representative-sensitive mechanism. Second record (14 Sep, evening):
+    the common-Q-fibre trace factorization from
+    `feature/g1-global-common-q-fibre-20260914` (external GPT session)
+    reviewed by Opus CONDITIONAL-PASS at the negative scope (trace
+    factorization and vacuous polar class proved; the two FALSE-AS-STATED
+    arrows are only UNSUPPORTED); integrated as
+    obstruction-g1-common-q-fibre-trace-factorization. Branch kept.
 H8. Owner: chris (frontier worker, packet `packets/u1-universal-laurent-r4.md`).
     Status (chris, 14 Sep 15:40): claimed; the universal marked-Laurent
     normal form on H6's atlas; nobody else starts it while this stands.
