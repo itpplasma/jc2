@@ -99,9 +99,13 @@ are history and controls, not instructions.
   author (the other lane, or an independent model review whose log is
   kept), recorded in `chris-wave-independent-reviews-20260913.md` or its
   successor. Section 4 packages never promote a status.
-- `itpplasma/jc2-formal`: the Lean development (PLAN section 5), branch
-  `corner-machine`, gate `bash scripts/verify.sh`; `Challenge.lean` is never
-  touched. Gate F: a statement is formalized only after it is PROVED HERE
+- `itpplasma/jc2-formal`: the Lean development (PLAN section 5), on its
+  `main` only, gate `bash scripts/verify.sh`; its `AGENTS.md` names the
+  paper sources, the module list (`B16/README.md`), the model and
+  escalation rules (a Codex Sol coordinator, parallel Luna workers, Sol
+  then Astra on blockers) and the rule that paper fixes found in Lean go
+  to the `max` branch here under the chunk protocol; `Challenge.lean` is
+  never touched. Gate F: a statement is formalized only after it is PROVED HERE
   and reviewed on paper in this repository and shown to be load-bearing
   for the producer; the paper is upstream, Lean follows and never
   changes the mathematics (a missing hypothesis found in Lean is
