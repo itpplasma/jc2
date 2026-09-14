@@ -181,16 +181,12 @@ strata where finished, d = 8 m = 0 where finished):
   m = 0 and t+u = 2 / >= 3 at m != 0) has no exception among the finished L
   verdicts in the record (checker 8f).
 - **P** (polynomiality of A = C/(4R)) is EMPTY in every case where it
-  finished (11 profiles at d = 5, m != 0; 3 at d = 6, m = 0; 1 at d = 7,
-  m != 0; plus the symmetric-coefficient replays of 3.4b); no finished case
+  finished (13 at d = 5, m != 0, 3 at d = 6, m = 0, 1 at d = 7, m != 0; plus the symmetric-coefficient replays of 3.4b); no finished case
   needed F beyond P; P timed out under its 30-60 s cap in the other
   L-nonempty cases (the two direct 900 s runs of 3.5 also timed out).  P is
   the stage that carries the profile-specific resultants; L alone decides
   only by dimension count.
-- Coverage: d = 5 and d = 6 (m = 0) complete; d = 5 (m != 0) 50 of 72
-  profiles at the snapshot; d = 7 (m = 0) 42 of 120, d = 7 (m != 0) 23
-  feasible with F finished for 1 (cap 120 s), d = 8 (m = 0) 26 of 276 with
-  F finished for 11.  Where F timed out the fixed-d decision is the
+- Coverage at the snapshot: d = 5 m = 0 17 of 17 (F finished for 17); d = 5 m != 0 61 of 72 (F finished for 61); d = 6 m = 0 48 of 48 (F finished for 48); d = 6 m != 0 0 of 156 (F finished for 0); d = 7 m = 0 50 of 120 (F finished for 50); d = 7 m != 0 28 of 319 (F finished for 1); d = 8 m = 0 34 of 276 (F finished for 13) (feasible profiles only at d = 7 m != 0 and d = 8).  Where F timed out the fixed-d decision is the
   unstratified system of 3.1, not the cascade.
 
 ### 3.3 The unreviewed round-4 claims against the fixed-d data
@@ -202,10 +198,13 @@ the k = 3 ones from d = 7 on; every one that was run is EMPTY at F and at L
 (the non-feasible all-contact profiles are EMPTY at L by B1/B2).  At m != 0
 J = 1 violates B3 (3h = 3d > 2d) and is EMPTY at L.  This is consistent with
 the worker's Theorem 4.3 at the d that were run; no uniform statement is
-checked.  Every profile violating B1 or B2 (resp. B3, B4) is EMPTY at stage L
-already (B2/B4 are literally "deg N_T >= 2k-2" resp. ">= 2"; B1/B3 are not
-among L's equations, but the B1/B3-infeasible profiles that were run all have
-t+u < 2k resp. are killed by P, so this is consistency, not a new fact).
+checked.  Every profile violating B2 or B4 is EMPTY at stage L (these are
+literally "deg N_T >= 2k-2" resp. ">= 2"); B1-infeasible profiles that were
+run are EMPTY at L as well (all have t+u < 2k).  B3 is NOT encoded in L
+(L knows only the principal parts of T, not the order of Delta = A - 3q^2/4
+at a contact): d5 m != 0 H4_J1r (3h = 12 > 10) has L FINITE and is killed
+at P (H4_J1s: P EMPTY; H22_*, H31_*: L and P timed out, F EMPTY).  So B3 is
+a genuine consequence of polynomiality, consistent with its derivation.
 
 ### 3.4 What the local ideals look like without the saturation (Singular)
 
@@ -423,14 +422,14 @@ regenerable by `profile_system()`); summary:
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 5 | 0 | feasible | 8 | 8 | 0 | 8 | 0 | 0 | 0 | 0 | 0 |
 | 5 | 0 | infeasible | 9 | 9 | 0 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 5 | !=0 | feasible | 45 | 45 | 0 | 0 | 4 | 10 | 31 | 11 | 34 |
-| 5 | !=0 | infeasible | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 5 | !=0 | feasible | 50 | 50 | 0 | 0 | 4 | 10 | 36 | 11 | 39 |
+| 5 | !=0 | infeasible | 11 | 11 | 0 | 5 | 1 | 0 | 5 | 2 | 4 |
 | 6 | 0 | feasible | 25 | 25 | 0 | 14 | 2 | 0 | 9 | 3 | 8 |
 | 6 | 0 | infeasible | 23 | 23 | 0 | 22 | 0 | 0 | 1 | 0 | 1 |
-| 7 | 0 | feasible | 37 | 37 | 0 | 12 | 2 | 0 | 23 | 0 | 25 |
+| 7 | 0 | feasible | 45 | 45 | 0 | 12 | 2 | 0 | 31 | 0 | 33 |
 | 7 | 0 | infeasible | 5 | 5 | 0 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 7 | !=0 | feasible | 23 | 1 | 22 | 0 | 1 | 8 | 14 | 1 | 22 |
-| 8 | 0 | feasible | 25 | 10 | 15 | 7 | 2 | 0 | 16 | 0 | 18 |
+| 7 | !=0 | feasible | 28 | 1 | 27 | 0 | 1 | 9 | 18 | 1 | 27 |
+| 8 | 0 | feasible | 33 | 12 | 21 | 9 | 2 | 0 | 22 | 0 | 24 |
 | 8 | 0 | infeasible | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 `singular_local_ideal_decomposition_d5_m0.txt` (and `_d6_m0`, `_d5_mnz`, partial):
