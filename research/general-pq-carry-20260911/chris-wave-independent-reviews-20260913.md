@@ -886,3 +886,28 @@ source -kappa/M^3 at b=4 extracted without the note's formula. Checker
 105/105, 10.6 s. Status promoted to PROVED HERE at that scope (graph node
 direct-h3-corner-residual-uniform); emptiness and the per-corner cascade
 stay OPEN; the a > 1 section is descriptive only.
+
+## h4-uniform-descent-support-opus-20260914.md (the descent ring of the adapted chart)
+
+14 September 2026. Author: Opus worker (packet h4-uniform-descent-support,
+escalation of the Sonnet note, review FAIL: log
+`controller-uniform/reviews/h4-sonnet.md`), repaired in REPAIR mode after
+the first review. Reviewer: GPT Luna, max effort, logs
+`controller-uniform/reviews/h4-opus.md` (FAIL on citation scope: the
+delta-three premise was unaudited, since audited at face scope; the g=1
+stratum misread) and `h4-opus-repaired.md` (FAIL on two sentences of
+wording/scope in sections 7 and 8, corrected at integration). Step ledger
+of the re-review: Theorem 1 (C[x,y] ∩ C[r,w,w^-1] = C[x C_0(y), y], the
+w-adic valuation, the divisor conditions), Theorem 2 (a Keller pair
+descends only if C(y) = y^beta, C_0 | kappa), Theorem 3 (A = C[g_0..g_mu],
+g_k = r w^k - [w^k B(1/w)]_{>=0}, by X-degree induction, every monic C and
+polynomial B), Proposition 4 (Taylor criterion) and Lemma 6 (Kummer degree
+h = 1 forces C = y^beta from the horizontal-corner ODE) PROVED IN FULL;
+every citation OK at its scope. Reviewer's own oracle: J = C_0 J_{X,y} on
+an explicit pair (remainder 0), the generator/denominator mechanism for
+C = y^3 + y, B = -2y, the Abhyankar control. Checker 40/40, 4 s. Status:
+PROVED HERE at scope for the ring theorems (graph node
+direct-h4-descent-ring-adapted-chart); the H4 blocker stays CONDITIONAL on
+excluding the alpha=1, g=1 strata with Kummer degree 1 < h < p,
+h | gcd(p,q) (corner theory, R2/H6); the h = p family of the
+horizontal-corner note shows the ODE alone cannot do it.

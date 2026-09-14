@@ -4,7 +4,18 @@
 slug `h4-uniform-descent-support`, model Opus, escalated from the Sonnet
 attempt `h4-uniform-descent-support-sonnet-20260914.md` (review FAIL; its
 Lemma 1 for pure monomial charts and Lemma 2 are kept at the scope the
-review accepted). Single-session working note; no independent review.
+review accepted). Reviewed twice 14 September (GPT Luna, max effort; logs
+`controller-uniform/reviews/h4-opus.md` and `h4-opus-repaired.md`): the
+first review FAIL on citation scope, the re-review of the repaired note
+FAIL on two sentences of wording/scope (sections 7 and 8, corrected at
+integration as marked) with Theorems 1, 2, 3, Proposition 4 and Lemma 6
+judged PROVED IN FULL and every citation OK at its scope; the reviewer's
+own oracle verified the C_0 | kappa mechanism and the generator/denominator
+mechanism from the definitions. Status after integration: PROVED HERE at
+scope for the ring theorems (Theorems 1-3, Proposition 4, Lemma 6);
+the H4 blocker stays CONDITIONAL: for alpha=1, g=1 corners beyond d=4
+with Kummer degree 1 < h < p, h | gcd(p,q), no theorem excludes the
+strata with C(y) != y^beta (a corner-theory question, R2/H6).
 Original unrestricted JC2 remains OPEN. Checker:
 `check_h4_uniform_descent_support_opus.py` (40 exact checks, 4 s).
 
@@ -497,8 +508,10 @@ w^(-3p/2), and the monomial map is injective on exponents, so
 with nonzero coefficients at the bottom rows (alpha-greater-than-one-
 cover-chart-test.md, "Compulsory poles"; scope g=2, even p, the d=6
 corner A_0=(18,30)). This is H5 as a Laurent system with the stated
-support cone; no polynomial descent ring exists for it, and no
-integrality argument can help since R itself has ord_w R=-3 (checker P7).
+support cone; the strong-descent subring C[S ∩ {j >= 0}] exists, but the
+actual Type II transforms and R itself are outside it (ord_w R = -3,
+checker P7), so v_w(R) < 0 and the valuation-ring bridge of Corollary 5
+cannot be applied (wording corrected at integration, from the re-review).
 For the d=4 symplectic chart u=xy^2, v=1/y (g2-delta2 section 6, the
 Type II statement) the same statement reads: x=uv^2, y=v^(-1), so
 x^a y^b -> u^a v^(2a-b) and the ambient image of C[x,y] is the semigroup
@@ -534,8 +547,11 @@ d=4 has 1<h<p; at d=4 this is the literal-chart corner theorem (h in
 same dichotomy as before: either the corner theory (R2, GGV beyond B=16,
 the H6 gap) forces the pure edge [x^p]P=y^(beta p), and then descent is
 automatic at g=1 by Corollary 5, or it does not, and then the chart is
-not a descent chart for any Keller pair and the corner must be treated
-as a Laurent system like H5. There is no third case in which "the
+not a descent chart for any Keller pair; whether the corner is then a
+Laurent two-row system like H5 is not asserted (Theorem 2 rules out both
+transformed Keller components being Laurent in the alpha=1, C != y^beta
+case; corrected at integration, from the re-review: the nonpure case is
+excluded from descent, not reclassified). There is no third case in which "the
 rational unit 1/Ct(w)" has to be handled by a polynomial descent ring:
 Theorem 1(i) shows the unit removes x from the Laurent image altogether.
 For g>=2 the remaining per-corner input is v_0(R)>=0, proved at d=4 Type

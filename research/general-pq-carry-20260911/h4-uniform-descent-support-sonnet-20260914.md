@@ -1,5 +1,7 @@
 # H4: descent as a support condition in the toric chart, uniform statement
 
+Reviewed 14 September (GPT Luna, log `controller-uniform/reviews/h4-sonnet.md`): FAIL (C(y) = y^beta assumed; the descent ring of the shifted chart is C[x,y] ∩ C[r,w], not the monomial semigroup); Lemma 1 accepted for s = 0 pure monomial charts (coefficient-uniqueness caveat) and Lemma 2 under v(x), v(R) >= 0 and integrality. Superseded by `h4-uniform-descent-support-opus-20260914.md`.
+
 14 September 2026. Worker packet on blocker H4 (`PLAN.md` section 3),
 slug `h4-uniform-descent-support`, model Sonnet. Single-session working
 note; no independent review. Original unrestricted JC2 remains OPEN.
