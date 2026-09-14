@@ -13,7 +13,7 @@ ESTABLISHED: U1 sections 2-7, H6 sections 2-3, H3 sections 3-6, finite moments s
 FIRST GAP: exclude the full marked nonlinear completions beyond the first sourced order, with both endpoint data, all eighteen H5 rows, the negative block, the five U3 periods, and the common infinity equation retained. H5's integrated exact-order-27 result removes slope four at (2,3); slope three remains to be decided.
 FALSIFIER: a missing leading branch; a nonmonomial common-power initial form declared impossible without the nonzero source; a dropped negative row, character, mode, source term, or zero stratum; an actual supported solution with kappa nonzero.
 FORBIDDEN INFERENCES: raw-atlas degree collapse implies the adapted polynomial hypotheses of H3; a primitive on the coefficient cover forces a single root; coprime m,n means coprime mW,nW; generic pivots are universal; the finite H5 labels are proved nonempty strata; d=4 (Res_j) closes the atlas; a first-order obstruction closes all deformation orders.
-CHECK: `check_r3_h10_gpt-6-astra-pro.py`: definition-derived operator identities, the actual 28-label arithmetic filter, symbolic primitive controls, the full 18-by-18 moment pairing, the independent normalized Newton graph/path oracles, the infinity change of variables, and the stated hostile controls. It does NOT replay the complete nonlinear H5 decision or the (5,7) elimination. The old hard-coded keep set, tautological assertion, and 590 padding checks have been removed.
+CHECK: `check_r3_h10_gpt-6-astra-pro.py`: definition-derived operator identities, the actual 28-label arithmetic filter, symbolic primitive controls, the full 18-by-18 moment pairing, the independent normalized Newton graph/path oracles, the full-face-preserving negative-period elimination, the infinity change of variables, and the stated hostile controls. It does NOT replay the complete nonlinear H5 decision or the (5,7) elimination. The old hard-coded keep set, tautological assertion, and 590 padding checks have been removed.
 
 ## 0. Frozen scope and hypotheses
 
@@ -283,11 +283,53 @@ Only (1,0) has K<=L. This table is a complete finite certificate for the normali
 
 For a different a=1 corner, replace (6,15) by (W,mu) and use the same finite graph with that initial vertex. For a>1 the angular equality can be nonzero despite both initial polynomials vanishing at zero, and Theorem 7 admits its low-degree resonance. Neither argument is silently extended to that regime.
 
+## 10. Uniform period elimination preserving the whole finite face
+
+**Theorem 10 (every H5 m>=2; the full F markings retained).** Fix c*lambda!=0, the H5 support and both F faces, and ANY F with the finite Newton edge of Corollary 9. Keep its entire finite initial polynomial H^m fixed, including every zero coefficient. The 3m negative-source periods are
+
+    P_h=[z^(h+1) epsilon^(h-1)]U^(h/(6m)), 1<=h<=3m,
+    F=u^(6m) z^(-6m) U(z,epsilon), epsilon=1/u, z=(u^2 v)^(-1),
+    [z^0]U=(1-lambda epsilon)^(15m),
+    U(z,0)=(1-6cz+9c^2z^2-4c^3z^3)^(3m).                (26)
+
+P_1=0 identically. There is a triangular polynomial construction replacing F by F* such that all P_2,...,P_(3m) vanish, while preserving the full support, BOTH prescribed F faces, every negative F row, the rows f_m, f_(6m-2), f_(6m-1), f_(6m), and the entire finite initial polynomial. Every pivot is the nonzero rational h/(6m); no coefficient stratum is saturated away.
+This construction does NOT keep an already specified G or its Jacobian fixed. It proves that periods alone cannot exclude a prescribed surviving face; it does NOT solve any missing G row or the simultaneous two-endpoint problem.
+
+*Why these are all the negative-source periods.* The exact Laurent moment identity gives I_-h'=kappa*Phi_h with Phi_h=Res_v F^(h/(6m)). Its coefficient cover is C(u,sqrt B), B=u(u-lambda)^5. In a binomial term of depth h+1 the order at u=0 is at least h/2-sum floor(r_i/2), where sum r_i=h+1. This is >=0 for even h and >=-1/2 for odd h, so Phi_h du is regular on the cover above zero. This uses h<=3m, so every contributing f_(6m-r_i) has positive index and its required u-divisibility applies. At lambda, an odd-character differential has only even powers in sqrt(u-lambda), hence no residue. For even h it is rational in u and its only possible finite residue is at lambda, opposite the infinity residue. The cover is rational via t^2=u/(u-lambda), with u=lambda*t^2/(t^2-1); it has two unramified points above infinity. In odd character those residues are opposite. Therefore, for every h in the entire range, Phi_h has a primitive on this cover iff its chosen infinity residue vanishes. Direct substitution gives Phi_h=u^(h-2)[z^(h+1)]U^(h/(6m)), proving (26). This is U3 section 5's proof rederived for every m, not a fixed-case extrapolation. Since (1-6cz+9c^2z^2-4c^3z^3)^(1/2)=(1-cz)sqrt(1-4cz), its z^2 coefficient vanishes and P_1=0.
+
+*Construction.* For h=2,...,3m set
+
+    i=6m-h-1, A=ceil(i/2)=3m-floor((h+1)/2),
+    K=3i-3m=15m-3h-3, D_h=2+floor((h+1)/2),
+    Delta_h f_i=u^A (u-lambda)^K (u^(D_h)-lambda^(D_h)),   (27)
+
+and change no other row. Its degree is 18m-3h-1, exactly h-1 below the allowed top u-degree 6m+2i. It obeys the lower u-divisibility, and its lambda-order is K+1 because lambda!=0. Thus it changes neither the opposite face nor the coefficient on the finite Newton edge. Here i>=3m-1>m and i<=6m-3, so all the named rows and the negative endpoint remain unchanged. In U the change is exactly
+
+    Delta_h U=z^(h+1) epsilon^(h-1)
+       (1-lambda epsilon)^K (1-lambda^(D_h) epsilon^(D_h)).        (28)
+
+P_l for l<h cannot see this z-degree. In P_h only the first binomial term can see it, and only the constant term of U's remaining factor contributes at epsilon^(h-1). Thus adding s_h Delta_h F changes P_h by precisely (h/(6m))*s_h. Choose s_h=-(6m/h)P_h of the current F, successively. This sets all periods to zero and leaves all previous ones zero. The procedure is polynomial in the free coefficients and parameters, with only nonzero rational denominators; it treats every zero stratum. QED.
+
+At (2,3) this imposes exactly the FIVE periods requested in the packet, on a SINGLE global F, without disturbing H5's order-27 face:
+
+| h | changed row | Delta_h f_i | period pivot coefficient |
+|---|---:|---|---:|
+| 2 | 9 | u^5(u-lambda)^21(u^3-lambda^3) | [u^29]f_9 |
+| 3 | 8 | u^4(u-lambda)^18(u^4-lambda^4) | [u^26]f_8 |
+| 4 | 7 | u^4(u-lambda)^15(u^4-lambda^4) | [u^23]f_7 |
+| 5 | 6 | u^3(u-lambda)^12(u^5-lambda^5) | [u^20]f_6 |
+| 6 | 5 | u^3(u-lambda)^9(u^5-lambda^5) | [u^17]f_5 |
+
+**Exact full-F control.** The checker constructs every row -6,...,12 with c=lambda=1, finite face H^2 for H=z(z-1)^5, both prescribed F faces, and all Newton cuts. It then applies (27), using independently implemented bivariate binomial powers and an Euler recurrence. All five periods vanish on that same global supported F; all negative F rows and f_11 remain byte-for-byte the same symbolic polynomials. In particular f_11=u^6(u-1)^27(-36u+26). This is an F-only control, not an asserted Keller solution; no G was constructed.
+The exact successive repair scalars are -12774, 2611485/2, -332981558/3, 336050107951/36, -6911242582982/9. They are computed, not inserted as expected answers. The final independent replay re-extracts U from the repaired polynomials, rather than trusting the accumulated period coordinates.
+
+**Coordination and next joint obligation.** The simultaneous companion `r3-h10-universal-endgame-gpt-6-astra-pro-20260914-newton.md` at cdfa3af proves the exact all-m order 15m-3; its files and checker are preserved unchanged by merge 0440d6c. Theorem 10 now supplies a legal period-elimination coordinate slice for the H5 worker and for every m on this corner. On that slice the WHOLE G, its positive-part marked membership, both sets of endpoint constants, all eighteen residual rows at (2,3), and the shared infinity equation of section 6 must still be imposed together. Solving the periods has not made those constraints identities. The fixed-system decision belongs to the H5 worker; this uniform coordinate theorem neither duplicates that decision nor imports an unmerged certificate.
+
 ## First gap
 
-The surviving H5 slope-three face has not been excluded with its full nonlinear rows, five periods, negative block and shared infinity equation. The uniform Newton path now reduces H5 to this single slope at every coprime degree ratio, but does not exclude its nonlinear completion or the arbitrary-corner endgame. The a>1 resonant alternative (20) must also be retained in any universal proof.
+The surviving H5 slope-three face has not been excluded with its full nonlinear rows, five periods, negative block and shared infinity equation. The uniform Newton path now reduces H5 to this single slope at every coprime degree ratio, and Theorem 10 solves all negative-source periods while keeping its F faces. Neither step excludes the simultaneous nonlinear F,G completion or the arbitrary-corner endgame. The a>1 resonant alternative (20) must also be retained in any universal proof.
 
 ## Controls and validation
 
 The completion control lacks exact source descent; the finite-row control violates the fixed leading form; the near-Keller and extreme-row controls have their recorded nonzero defects. No new conclusion is inferred from those incomplete systems. The checker directly differentiates the Abhyankar pair and triangular automorphisms, and retains the H5 common-power zero-Jacobian control. The latter is not excluded without kappa!=0. Both d=4 roots and their old elimination are cited from v1, not claimed rerun here.
-Predictions were recorded before computation. The a>1 low-degree example and the definition-derived identities pass. The previous padded check count is withdrawn; only the current checker's printed, substantive tests count. The source repair passed 32 tests in 4.610 s; the normalized graph continuation passed 37 in 4.495 s. The repository-wide integration gate is the controller's responsibility and has not been run in this connector-only worker.
+Predictions were recorded before computation. The a>1 low-degree example and the definition-derived identities pass. The previous padded check count is withdrawn; only the current checker's printed, substantive tests count. The source repair passed 32 tests in 4.610 s; the normalized graph continuation passed 37 in 4.495 s; the period-lift continuation passed 68 in 5.340 s. All new mathematical predictions matched the exact probes; no Groebner computation was used. The repository-wide integration gate is the controller's responsibility and has not been run in this connector-only worker.

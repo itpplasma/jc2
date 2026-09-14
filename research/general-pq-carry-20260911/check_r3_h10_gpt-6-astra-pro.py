@@ -252,13 +252,135 @@ def normalized_graph_tests() -> None:
     eq(6*s.diff(C,z)-4*s.diff(H,z)*C/H,-s.Rational(28,9),
        'remaining simple-zero face is source-soluble, not an emptiness certificate')
 
+# Prediction frozen before the new period probe: every negative-source period
+# can be imposed by an interior F-row direction which preserves BOTH F faces
+# and the entire finite Newton face. This is not a deformation of a fixed G.
+def period_lift_tests() -> None:
+    from math import comb
+    ZCAP, ECAP = 7, 5
+    def add(A, B, scalar=Q(1)):
+        C=A.copy()
+        for key,value in B.items():
+            C[key]=C.get(key,Q(0))+scalar*value
+        return {key:value for key,value in C.items() if value}
+    def multiply(A,B):
+        C={}
+        for (i,j),aa in A.items():
+            for (k,l),bb in B.items():
+                if i+k<=ZCAP and j+l<=ECAP:
+                    C[i+k,j+l]=C.get((i+k,j+l),Q(0))+aa*bb
+        return {key:value for key,value in C.items() if value}
+    def binomial(A,alpha):
+        V=add(A,{(0,0):Q(1)},Q(-1))
+        result={(0,0):Q(1)}; power=result.copy(); choose=Q(1)
+        for k in range(1,ZCAP+ECAP+1):
+            power=multiply(power,V)
+            choose*= (alpha-k+1)/k
+            result=add(result,power,choose)
+        return result
+    def recurrence(A,alpha):
+        out={(0,0):Q(1)}
+        lattice=sorted(((i,j) for i in range(ZCAP+1)
+                        for j in range(ECAP+1) if i+j),key=sum)
+        for i,j in lattice:
+            degree=i+j
+            value=sum((((alpha+1)*(a+b)-degree)*c*
+                       out.get((i-a,j-b),Q(0))/degree
+                       for (a,b),c in A.items()
+                       if a+b and a<=i and b<=j),Q(0))
+            if value: out[i,j]=value
+        return out
+
+    M,hh,T=s.symbols('M hh T',integer=True)
+    ii=6*M-hh-1; aa=3*M-T; kk=3*ii-3*M; dd=2+T
+    eq(aa+kk+dd,18*M-3*hh-1,'period repair degree: symbolic all m,h')
+    eq(6*M+2*ii-(aa+kk+dd),hh-1,'period repair strictly below opposite face')
+    eq(15*M-3*(3*M)-3,6*M-3,'minimum period-direction vanishing exponent')
+    V=1-6*z+9*z**2-4*z**3
+    root2=s.series((1-z)*s.sqrt(1-4*z),z,0,3).removeO()
+    eq(s.expand(root2).coeff(z,2),0,'P1 identically zero for every m')
+
+    # Complete supported F; c=lambda=1, source-soluble face, no Keller claim.
+    H=z*(z-1)**5
+    leading=s.Poly(s.expand(V**6),z)
+    finite=s.Poly(s.expand(H**2),z)
+    fs={}
+    for i in range(-6,13):
+        L=leading.coeff_monomial(z**(12-i))
+        if i>=2:
+            a=(i+1)//2; k=3*i-6; D=12+2*i-a-k
+            C=finite.coeff_monomial(z**i)
+            fs[i]=s.expand(u**a*(u-1)**k*(L*u**D+C-L))
+        else:
+            fs[i]=L*u**(12+2*i)
+    def face_checks(rows):
+        support=True; opposite=True; angular=0
+        for i,fi in rows.items():
+            pp=s.Poly(fi,u)
+            support &= all(max(0,(i+1)//2)<=a<=12+2*i
+                           for (a,),coef in pp.terms() if coef)
+            opposite &= pp.coeff_monomial(u**(12+2*i))==leading.coeff_monomial(z**(12-i))
+            if i>=2:
+                k=3*i-6
+                local=s.Poly(fi.subs(u,d+1),d)
+                support &= all(a>=k for (a,),coef in local.terms() if coef)
+                angular+=local.coeff_monomial(d**k)*z**i
+        return support,opposite,s.expand(angular-H**2)==0
+    check(all(face_checks(fs)),'complete initial F obeys support and both angular/opposite faces')
+    eq(fs[12],u**6*(u-1)**30,'complete initial F top source face')
+    frozen={i:fs[i] for i in [-6,-5,-4,-3,-2,-1,0,1,2,10,11,12]}
+    U={}
+    for r in range(ZCAP+1):
+        pp=s.Poly(fs[12-r],u)
+        for j in range(ECAP+1):
+            coef=pp.coeff_monomial(u**(36-2*r-j))
+            if coef: U[r,j]=Q(int(coef))
+    original=U.copy()
+    for h0 in range(2,7):
+        alpha=Q(h0,12)
+        A=binomial(U,alpha); B=recurrence(U,alpha)
+        check(A==B,f'period {h0}: independent bivariate root oracles')
+        before=A.get((h0+1,h0-1),Q(0))
+        i=11-h0; a=(i+1)//2; k=3*i-6; dd=2+(h0+1)//2
+        change={(h0+1,h0-1+j):Q((-1)**j*comb(k,j))
+                for j in range(min(k,ECAP-h0+1)+1)}
+        for j in range(min(k,ECAP-h0+1-dd)+1):
+            key=(h0+1,h0-1+dd+j)
+            change[key]=change.get(key,Q(0))-Q((-1)**j*comb(k,j))
+        check(binomial(add(U,change),alpha).get((h0+1,h0-1),Q(0))-before==alpha,
+              f'period {h0}: actual unit pivot h/(6m)')
+        scalar=-before/alpha
+        U=add(U,change,scalar)
+        direction=u**a*(u-1)**k*(u**dd-1)
+        fs[i]=s.expand(fs[i]+s.Rational(scalar.numerator,scalar.denominator)*direction)
+        quotient,remainder=s.div(direction,(u-1)**(k+1),u)
+        check(remainder==0 and s.degree(direction,u)==35-3*h0,
+              f'period {h0}: direction preserves finite and opposite faces')
+        check(all(recurrence(U,Q(old,12)).get((old+1,old-1),Q(0))==0
+                  for old in range(2,h0+1)),f'period {h0}: all earlier periods stay zero')
+        print(f'PERIOD {h0}: before={before}; repair={scalar}',flush=True)
+    rebuilt={}
+    for r in range(ZCAP+1):
+        pp=s.Poly(fs[12-r],u)
+        for j in range(ECAP+1):
+            coef=pp.coeff_monomial(u**(36-2*r-j))
+            if coef: rebuilt[r,j]=Q(int(s.numer(coef)),int(s.denom(coef)))
+    check(rebuilt==U,'all five repaired periods use one actual global F')
+    check(all(face_checks(fs)),'repaired global F retains full support and both faces')
+    check(all(fs[i]==value for i,value in frozen.items()),
+          'all negative F rows, endpoint coefficients and f11 unchanged')
+    check(all(U.get(key,Q(0))==value for key,value in original.items()
+              if key[0]<=1 or key[1]==0),'period repair leaves both prescribed F faces unchanged')
+    check(all(binomial(U,Q(h0,12)).get((h0+1,h0-1),Q(0))==0
+              for h0 in range(2,7)),'all five periods vanish by independent final binomial replay')
+
 
 def main() -> None:
     if hasattr(signal,'SIGALRM'):
         signal.signal(signal.SIGALRM,lambda *_: (_ for _ in ()).throw(TimeoutError('55-second checker deadline')))
         signal.alarm(55)
     source_operator_tests(); source_labels(); zero_resonance_control()
-    moment_pairing(); infinity_and_controls(); normalized_graph_tests()
+    moment_pairing(); infinity_and_controls(); normalized_graph_tests(); period_lift_tests()
     if hasattr(signal,'SIGALRM'): signal.alarm(0)
     print(f'PASS ALL: {COUNT} substantive checks in {time.monotonic()-START:.3f}s; SymPy {s.__version__}')
     print('SCOPE: identities and necessary conditions, not full marked residual emptiness.')
