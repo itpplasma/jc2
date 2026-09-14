@@ -21,6 +21,23 @@ direct-alpha-greater-than-one-cover-chart-test:
   provenance: gate-run
   result: PASS
   seconds: 133.03
+direct-alpha1-rcollapse-uniform-all-b:
+  cap_seconds: 900
+  command:
+  - python3 check_alpha1_r_collapse.py
+  - python3 oracle_alpha1_r_collapse_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/alpha1-r-collapse-review-handoff-20260914.md: f43023908549f80d184d1f339b02c5fda0b8aa05d7867c8ad14d050f31b41ad6
+    research/general-pq-carry-20260911/alpha1-r-collapse-weighted-lattice-20260914.md: 3106f0f82ed37bff8dacd6e2c9fdd5dde9beeccfa2cdb220358ff0b216895a2d
+    research/general-pq-carry-20260911/alpha1-r-collapse-working-packet-20260914.md: dcab77a1e56f08675aae612ba60b743ce5c73a786eb91bc8420f958ef2b3ecf7
+    research/general-pq-carry-20260911/check_alpha1_r_collapse.py: 9f8e965cfb1c1c108e3a0f127c025ac5d21dead93ef7a096e441e3e43fdae5ba
+    research/general-pq-carry-20260911/oracle_alpha1_r_collapse.py: 0cdaccbdc4164f19ca90624f61c13f1bd98d3012bfad6090bcce85733a8e681f
+    research/general-pq-carry-20260911/oracle_alpha1_r_collapse_opus.py: ae844b69d81361c1a80d0a08d4d6d7a8e3ef914d723735f2fe54339ded9a3462
+    research/general-pq-carry-20260911/probe_alpha1_r_collapse_companions.py: 1f9370d19e2003be44cc23e772f66d2344ea2e49ed461f38a80a775ad0a822bc
+  provenance: gate-run
+  result: PASS
+  seconds: 439.96
 direct-balanced-scalar-invariant-transport:
   cap_seconds: 300
   command:
@@ -547,14 +564,16 @@ direct-h5-decide-23-low-strata-exclusion:
   command:
   - python3 check_r3_h5_decide_23_gpt_6_astra_pro.py
   - python3 oracle_r3_h5_decide_23_astra_opus.py
+  - python3 oracle_r3_h5_decide_23_astra_opus_2.py
   date: '2026-09-14'
   files:
-    research/general-pq-carry-20260911/check_r3_h5_decide_23_gpt_6_astra_pro.py: 258ea9cffb0800365bc0d152fbc4cb9a1fabafca1f7c3298438d8423ce7e0720
+    research/general-pq-carry-20260911/check_r3_h5_decide_23_gpt_6_astra_pro.py: c2de76829ffb6d182335d853447ad29ffdc0489d0c5a859e5b80641ff2c3c1d5
     research/general-pq-carry-20260911/oracle_r3_h5_decide_23_astra_opus.py: d0bc03abe447fba986d6d51ba39aeea11ecee4b4e4fb9ed7e7b5b444412c1336
-    research/general-pq-carry-20260911/r3-h5-decide-23-gpt-6-astra-pro-20260914.md: e6c082067434db1548fd3a98cbc36640a1c74406d27ee391de395356f54e9f22
+    research/general-pq-carry-20260911/oracle_r3_h5_decide_23_astra_opus_2.py: b642aa87373046bccdb539e1cecebd61ef84cebeb62fbd7f54f612862ea636e2
+    research/general-pq-carry-20260911/r3-h5-decide-23-gpt-6-astra-pro-20260914.md: 57a46c8babe9d7a7d5d078148435394b8c2aab38aec5640ecc3cb6b23efeb5e1
   provenance: gate-run
   result: PASS
-  seconds: 16.64
+  seconds: 18.85
 direct-h5-laurent-d6-reduction:
   cap_seconds: 300
   command:
