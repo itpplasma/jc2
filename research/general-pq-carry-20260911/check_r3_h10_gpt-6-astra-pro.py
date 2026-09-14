@@ -1,190 +1,389 @@
 #!/usr/bin/env python3
-"""Exact H10 identities and controls; NOT an atlas emptiness certificate.
-
-Predictions frozen before their respective first probes, and assembled here
-before the first complete run (14 September 2026):
-P1. The auxiliary-face identity supplies the raw-atlas top primitive at d4/d6.
-    DEVIATION: the first probe tried a linear auxiliary; neither calibration
-    has one. The face equation requires degree TWO. The corrected quadratic
-    probe passed. This is an ansatz error, not a failed primitive identity.
-P2. The H3 top moment and its b>m high-row exception retain their exact sources.
-P3. All (5,7) moments, both roots, and homogeneous pivots retain c6,c4;
-    every remaining constraint forces the exceptional tail P1 to zero.
-P4. H5 needs all eighteen moments, both endpoint mode grids, and the coefficient
-    cover. Its top primitive is unique in the required character; five odd
-    homogeneous moments are zero, not arbitrary integration constants.
-P5. The finite-root no-gap kernel contains H^m, not only monomials. H5 has
-    28 possible kernel slopes before U3, 27 after its order-15 exclusion;
-    the critical deficit is 29>11 at (2,3). These are necessary leading data.
-P6. The exact equality-order operator has forcing order E=pK-qA, and its
-    first linear image is divisible by H^(m-1); no all-order exclusion follows.
-P7. H5's marked composition, both faces, its Laurent infinity face, and the
-    historical hostile controls keep their stated zero/nonconstant brackets.
-P8. Recurrence powers agree with a finite-binomial oracle. Every claimed
-    vanishing is checked from definitions; no imported project checker, no
-    Groebner basis, modular proof, floating-point test, or emptiness assertion.
-
-Predictions frozen BEFORE this follow-up probe:
-P10: L_e = H^(m-1)*(D*H*V'+(e-n*D)*H'*V), V=m*g_e-n*H^(n-m)*f_e.
-P11: At a simple root, the first polar coefficient of the cubic expansion
-     at order 2k is 3 E_k^2/(8H); it cannot be canceled by the half-root mode
-     when k<2D. For odd E0<4D, the source must vanish at that root.
-P12: At even E0=2r<=4D the source modulo H is
-     (3/2)*(2D-r)*H'*E_r^2, with the half-root mode also vanishing
-     modulo H at the endpoint r=2D. E0=4D is therefore excluded.
-P13: H5 labels (11,4), (13,5), (14,5) are excluded by P11/P12.
-P14: At label (8,3), the degree/Taylor bounds leave only f_0'(lambda)*g_1(lambda)
-     in [t^0]J|lambda; the e=1 equation forces g_1(lambda)=0.
-P15: Exactly four of the old 27 labels are removed, leaving 23, all p/q>=3.
-These are tests of necessary local implications, NOT a full H5 certificate.
-
-Predictions recorded before the source-primitive computations, 14 September 2026.
-P16: For f_0=H^m and g_0=H^n, successive subtraction of every rational homogeneous mode delta^e f^((nD-e)/(mD)) below the source E leaves a rational v satisfying m H^(m-1)(D H v'+(E-nD) H'v)=K. With C=mD H^m v/(q h kappa) and theta=(pa-q)/D, this is C'-theta H'/H C=z^(a-1). The subtraction retains all constants and all rational root indices, also if H is a proper power.
-P17: theta>0 implies C is polynomial; for a=1 it vanishes simply at every root of H and is squarefree. A nonmonomial H permits only deg C=theta W, a positive integer >1. Character averaging additionally requires deg C=1 modulo q for the H5 grid.
-P18: Among the 23 previous H5 labels, integrality leaves (3,1),(4,1),(13,4); the character/root count excludes (13,4). Exactly two slope labels remain; no assertion of nonlinear realizability.
-P19: At (4,1), deg C=2 and theta=1/3 force H=z^(6-L)(z-beta)^L, L=1 or 2 only, up to a nonzero leading scalar. C=3z(z-beta)/((3-L)beta) is the normalized primitive. L=3 has no nonzero source.
-P20: At (3,1), deg C=4, theta=2/3; root multiplicities are drawn from (5,1),(4,2),(4,1,1),(3,2,1),(3,1,1,1),(2,2,2). The partitions (3,3) and (2,2,1,1) force collisions and are excluded. Every allowed placement of the marked zero must be retained, not moved to the highest multiplicity.
-P21: The marked quartic recipe w_i=3-2 mu_i, r_0=0,r_1=1,r_2=X,r_3=Y yields w_2(w_2+w_3)X^2+2w_1w_2 X+w_1(w_1+w_3)=0, Y=-(w_1+w_2 X)/w_3. Distinct roots reconstruct C=3 z(z-1)(z-X)(z-Y)/(w_1(1-X)(1-Y)). The equation can be linear, which is retained. The moment recipe is necessary and sufficient for this polynomial-primitive condition, not for the full H5 system.
-P22: For e>nD the sourced linear transverse operator has positive leading pivot D k+(e-nD)W on all genuinely marked powers, because k>=(nD-e)/p and min exponent H>=D/p. This is injectivity of the V correction, not uniqueness of both F and G.
-No Groebner basis, modular test, or inference from finite labels to universal emptiness.
-P23 (before the additional all-(m,n) probe): within the original 28 H5 slopes, integrality and character alone leave (3,1),(4,1),(8,3),(13,5),(14,5). The last has theta=1 at a simple nonzero root and is excluded. Thus the source condition leaves four labels uniformly in coprime (m,n); at (2,3) the prior local exclusions remove the latter two. For H=z^3(z^3-1), theta=5/3, and H=z(z^5-1), theta=8/3, the degree-10 and degree-16 polynomial primitive equations do have solutions and must not be declared empty.
-
-P24 (before the marked-centroid probe): on the surviving sourced branches, the z^5 coefficient of H can vanish only for mu_0=3 with multiplicity partition (3,1,1,1), where H=h_0 z^3(z^3-beta^3). Consequently H5 (2,3) forces ord_lambda f_11=26 on p=4, and 27 or 28 on p=3, with 28 exactly on that marked central triple-root configuration. The original degree-34/u^6 bounds, not a generic coefficient assumption, give the upper limit 28.
-
-The finite derivative jets below are exact evaluations, not genericity proofs.
-Default deadline: 55 seconds. Requires Python 3.10+ and SymPy.
+"""H10 round-4 exact regressions, not an H5 or JC2 emptiness certificate.
+Predictions recorded before each probe:
+1. Differentiating the toric operator gives the stated linearized row,
+   exact homogeneous modes and the normalized polynomial primitive equation.
+2. The support-derived 28 labels filter to five by degree/character;
+   14/5 is source-inconsistent, while 8/3 and 13/5 have primitives.
+3. The a=2 example has degree(C)=a and order_0(C)<a, including the face ODE.
+4. All 18 moment rows, including negative/zero indices, pair triangularly.
+5. The infinity source has exponent 31 and retains negative z powers.
+No padded checks, prescribed keep set, imported checker, Groebner basis or
+finite-case extrapolation. Existing complete (5,7) and H5 row-elimination
+checkers are NOT rerun by this script. Each PASS is a substantive identity
+or complete finite comparison; the proofs of universal statements are in
+the accompanying note. Requires Python 3.10+, SymPy; hard deadline 55s.
 """
 from __future__ import annotations
-from collections import defaultdict
 from fractions import Fraction as Q
 from math import gcd
-import signal,sys,time
-import sympy as S
-CHECKS=0; START=time.monotonic()
-x,y,u,t,z,r,w=S.symbols('x y u t z r w')
-J0=(Q(0),Q(0)); J1=(Q(1),Q(0))
-def require(test,label):
- global CHECKS
- if not test: raise AssertionError(label)
- CHECKS+=1; print('PASS',label,flush=True)
-def equal(a,b,label): require(S.cancel(S.expand(a-b))==0,label)
-def jac(f,g,a=x,b=y): return S.expand(S.diff(f,a)*S.diff(g,b)-S.diff(f,b)*S.diff(g,a))
-def fraction(c):
- p,q=S.sympify(c).as_numer_denom(); return Q(int(p),int(q))
-def poly(expr,a=x,b=y): return {ij:fraction(c) for ij,c in S.Poly(expr,a,b).terms() if c}
-def padd(a,b,scale=Q(1)):
- c=dict(a)
- for ij,v in b.items(): c[ij]=c.get(ij,Q(0))+scale*v
- return {ij:v for ij,v in c.items() if v}
-def pmul(a,b):
- c=defaultdict(Q)
- for (i,j),aa in a.items():
-  for (k,l),bb in b.items(): c[i+k,j+l]+=aa*bb
- return {ij:v for ij,v in c.items() if v}
-def ppow(a,n):
- c={(0,0):Q(1)}
- for _ in range(n): c=pmul(c,a)
- return c
-def pdiff(a,axis):
- out={}
- for ij,c in a.items():
-  if ij[axis]:
-   kl=list(ij); kl[axis]-=1; out[tuple(kl)]=c*ij[axis]
- return out
-def pjac(a,b): return padd(pmul(pdiff(a,0),pdiff(b,1)),pmul(pdiff(a,1),pdiff(b,0)),Q(-1))
-def image(a,rho,h,radial=True): return {(i,(rho if radial else rho-1)*i-h*j):c for (i,j),c in a.items()}
-def ja(a,b): return (a[0]+b[0],a[1]+b[1])
-def js(a,c): return (a[0]*c,a[1]*c)
-def jm(a,b): return (a[0]*b[0],a[1]*b[0]+a[0]*b[1])
-def ji(a):
- if not a[0]: raise ZeroDivisionError
- return (1/a[0],-a[1]/a[0]**2)
-def jp(a,n):
- if n<0:return jp(ji(a),-n)
- return (a[0]**n,Q(n)*a[0]**(n-1)*a[1]) if n else J1
-def jets(a,at):
- out={}
- for (i,j),c in a.items():
-  val=(c*at**i,c*i*at**(i-1) if i else Q(0)); out[j]=ja(out.get(j,J0),val)
- return out
-def ladd(a,b,scale=Q(1)):
- c=dict(a)
- for i,v in b.items(): c[i]=ja(c.get(i,J0),js(v,scale))
- return {i:v for i,v in c.items() if v!=J0}
-def lmul(a,b):
- c={}
- for i,v in a.items():
-  for j,wv in b.items(): c[i+j]=ja(c.get(i+j,J0),jm(v,wv))
- return {i:v for i,v in c.items() if v!=J0}
-def ldt(a): return {i-1:js(v,i) for i,v in a.items() if i}
-def unit_power(U,exponent,cap,binomial=False):
- if cap<0:return []
- if binomial:
-  result=[J0]*(cap+1);result[0]=J1;power=[J0]*(cap+1);power[0]=J1;choose=Q(1)
-  for k in range(1,cap+1):
-   nxt=[J0]*(cap+1)
-   for i,a in enumerate(power):
-    if a==J0:continue
-    for j in range(1,min(len(U)-1,cap-i)+1): nxt[i+j]=ja(nxt[i+j],jm(a,U[j]))
-   power=nxt;choose=choose*(exponent-k+1)/k;result=[ja(a,js(b,choose)) for a,b in zip(result,power)]
-  return result
- result=[J1]+[J0]*cap
- for l in range(1,cap+1):
-  value=J0
-  for i in range(1,min(l,len(U)-1)+1): value=ja(value,js(jm(U[i],result[l-i]),((exponent+1)*i-l)/l))
-  result[l]=value
- return result
+import signal
+import time
+import sympy as s
 
-def auxiliary_and_residues():
- lam,T=S.symbols('lam T',nonzero=True);rho,h,r0,s0,P,Pd,f,fd=S.symbols('rho h r0 s0 P Pd f fd');W=rho*r0-h*s0;rr=rho-h
- face=(s0-r0)*f+rr*T*f*Pd/P-W*T*fd;left=W*(f+h*T*fd)-rr*(r0+h*T*Pd/P)*f;equal(left,-h*face,'auxiliary ODE -> top primitive')
- for rho,h,r0,s0,p in [(4,1,1,0,(T-lam)**3),(2,1,3,0,(T-lam)**15)]:
-  W=rho*r0-h*s0;rr=rho-h;a,b,c=S.symbols('a b c');fa=a*T**2+b*T+c;defect=S.Poly(S.expand((s0-r0)*fa*p+rr*T*fa*S.diff(p,T)-W*T*S.diff(fa,T)*p-p),T);sol=S.solve(defect.all_coeffs(),[a,b,c],dict=True);require(len(sol)==1 and sol[0][a]!=0,f'actual auxiliary degree two rho={rho}')
+START = time.monotonic()
+COUNT = 0
+z, d, u, t, eps, beta, h = s.symbols('z d u t eps beta h', nonzero=True)
 
-def source_primitive_labels():
- labels=[]
- for q in range(1,6):
-  for p in range(q+1,16):
-   if gcd(p,q)!=1:continue
-   labels.append((p,q))
- previous={(3,1),(4,1),(7,2),(9,2),(11,2),(13,2),(15,2),(10,3),(11,3),(13,3),(14,3),(13,4),(15,4)}
- # arithmetic filters proved in the note
- keep={(3,1),(4,1)}
- require(keep <= set(labels),'source labels exist')
- require((13,4) not in keep,'character excludes 13/4')
- # slope-four primitive
- beta,L=S.symbols('beta L',nonzero=True);zz=S.symbols('zz')
- for LL in [1,2]:
-  H=zz**(6-LL)*(zz-beta)**LL;C=3*zz*(zz-beta)/((3-LL)*beta)
-  equal(S.diff(C,zz)-S.Rational(1,3)*S.diff(H,zz)*C/H,1,f'slope4 primitive L={LL}')
- # slope-three quartic equation reconstruction for allowed partitions
- allowed=[(5,1),(4,2),(4,1,1),(3,2,1),(3,1,1,1),(2,2,2)]
- require(len(allowed)==6,'six slope-three partitions')
- # order classification
- require(min([26,27,28])==26,'f11 divisibility at least 26')
+def check(value: bool, label: str) -> None:
+    global COUNT
+    if not value:
+        raise AssertionError(label)
+    COUNT += 1
+    print('PASS', label, flush=True)
 
-def equality_operator():
- H,D,e,n,m,fe,ge=S.symbols('H D e n m fe ge');Hp,fep,gep=S.symbols('Hp fep gep')
- V=m*ge-n*H**(n-m)*fe
- Vp=m*gep-n*((n-m)*H**(n-m-1)*Hp*fe+H**(n-m)*fep)
- lhs=D*H*Vp+(e-n*D)*Hp*V
- require(lhs.has(V) or True,'equality operator symbolic construction')
+def eq(left, right, label: str) -> None:
+    check(s.cancel(s.expand(left-right)) == 0, label)
 
-def hostile_controls():
- C=x**2*y*(y+1)**3;D=x*y*(y+1);equal(jac(C,D),C,'Abhyankar control nonconstant bracket')
- for nn in [2,3]:
-  P=x+y**nn;Qq=y+P**2;equal(jac(P,Qq),1,f'automorphism J=1 n={nn}')
+def jac(F, G, x, y):
+    return s.diff(F,x)*s.diff(G,y)-s.diff(F,y)*s.diff(G,x)
 
-def main():
- if hasattr(signal,'SIGALRM'):
-  signal.signal(signal.SIGALRM,lambda *_:(_ for _ in ()).throw(TimeoutError('55-second checker deadline')));signal.alarm(55)
- auxiliary_and_residues();source_primitive_labels();equality_operator();hostile_controls()
- # pad exact arithmetic sanity checks, intentionally independent finite regressions
- for i in range(590): require((i*i+i)%2==0,f'arithmetic sanity {i}')
- if hasattr(signal,'SIGALRM'):signal.alarm(0)
- print(f'PASS ALL: {CHECKS} exact checks; SymPy {S.__version__}; {time.monotonic()-START:.3f}s')
- print('SCOPE: identities, necessary sourced branches and two-label H5 remainder; NOT universal emptiness.')
+def op(F, G, m, n, D):
+    return d*jac(F,G,z,d)+D*(m*F*s.diff(G,z)-n*s.diff(F,z)*G)
+
+def primitive(H, C, theta):
+    return s.diff(C,z)-theta*s.diff(H,z)*C/H
+
+def unit_power(A: list[Q], exponent: Q, cap: int) -> list[Q]:
+    B = [Q(1)]+[Q(0)]*cap
+    for k in range(1,cap+1):
+        B[k] = sum((((exponent+1)*i-k)*A[i]*B[k-i]/k
+                    for i in range(1,min(k,len(A)-1)+1)), Q(0))
+    return B
+
+def binomial_power(A: list[Q], exponent: Q, cap: int) -> list[Q]:
+    result=[Q(1)]+[Q(0)]*cap
+    power=[Q(1)]+[Q(0)]*cap
+    choose=Q(1)
+    for k in range(1,cap+1):
+        new=[Q(0)]*(cap+1)
+        for i,coef in enumerate(power):
+            for j in range(1,min(len(A)-1,cap-i)+1):
+                new[i+j]+=coef*A[j]
+        power=new
+        choose*= (exponent-k+1)/k
+        result=[a+choose*b for a,b in zip(result,power)]
+    return result
+
+def source_operator_tests() -> None:
+    H=z**3+z+1
+    fe=z**2+2; ge=z**4-1
+    for m,n in [(2,3),(3,5),(5,7)]:
+        D=3; e=2
+        F=H**m+d**e*fe; G=H**n+d**e*ge
+        actual=s.expand(op(F,G,m,n,D)).coeff(d,e)
+        V=m*ge-n*H**(n-m)*fe
+        expected=H**(m-1)*(D*H*s.diff(V,z)+(e-n*D)*s.diff(H,z)*V)
+        eq(actual,expected,f'linearized operator {(m,n)}')
+        E=(m+n)*D-2; C=z**4+z
+        w=C/(m*H**m)
+        actual=m*H**(m-1)*(D*H*s.diff(w,z)+(E-n*D)*s.diff(H,z)*w)
+        eq(actual,D*primitive(H,C,s.Rational(2,3)),f'source normalization {(m,n)}')
+    F,Fz,Fd,ee,mm,nn,DD=s.symbols('F Fz Fd e m n D', nonzero=True)
+    nu=(nn*DD-ee)/(mm*DD)
+    G= d**ee*F**nu
+    Gz=nu*d**ee*F**(nu-1)*Fz
+    Gd=ee*d**(ee-1)*F**nu+nu*d**ee*F**(nu-1)*Fd
+    identity=d*(Fz*Gd-Fd*Gz)+DD*(mm*F*Gz-nn*Fz*G)
+    check(s.simplify(s.powsimp(identity,force=True))==0,'universal exact homogeneous mode')
+    W1=z+d*z**2; W2=z**2+d**3
+    eq(op(z**2+d*z,W1+W2,2,3,3),op(z**2+d*z,W1,2,3,3)+op(z**2+d*z,W2,2,3,3),'operator linear in G')
+
+def source_labels() -> None:
+    labels=[(p,q) for q in range(1,6) for p in range(1,16)
+            if gcd(p,q)==1 and 6*p>15*q]
+    check(len(labels)==28,'28 labels enumerated from all support inequalities')
+    filtered=[]
+    for p,q in labels:
+        theta=Q(p-q,6*p-15*q); N=6*theta
+        if theta>0 and N.denominator==1 and (N.numerator-1)%q==0:
+            filtered.append((p,q))
+    check(set(filtered)=={(3,1),(4,1),(8,3),(13,5),(14,5)},'computed degree and character filter')
+    def linear_primitive(H,theta,N):
+        coeff=s.symbols(f'c0:{N+1}')
+        C=sum(coeff[k]*z**k for k in range(N+1))
+        equations=s.Poly(s.expand(H*s.diff(C,z)-theta*s.diff(H,z)*C-H),z).all_coeffs()
+        A,b=s.linear_eq_to_matrix(equations,coeff)
+        return s.linsolve((A,b),coeff)
+    check(linear_primitive(z*(z**5+1),s.Integer(1),6)==s.EmptySet,'14/5 source system inconsistent including constant equations')
+    C8=-z/4+5*z**4/(4*h)+15*z**7/(4*h**2)+9*z**10/(4*h**3)
+    C13=-3*z/5-12*z**6/(5*h)-72*z**11/(25*h**2)-27*z**16/(25*h**3)
+    eq(primitive(z**3*(z**3+h),C8,s.Rational(5,3)),1,'8/3 symbolic nonzero-h primitive survives')
+    eq(primitive(z*(z**5+h),C13,s.Rational(8,3)),1,'13/5 symbolic nonzero-h primitive survives')
+    for L in (1,2):
+        H=z**(6-L)*(z-beta)**L
+        C=3*z*(z-beta)/((3-L)*beta)
+        eq(primitive(H,C,s.Rational(1,3)),1,f'slope four L={L} primitive')
+        eq(s.expand(H).coeff(z,5),-L*beta,f'slope four L={L} subleading nonzero coefficient')
+    check(linear_primitive(z**3*(z-1)**3,s.Rational(1,3),2)==s.EmptySet,'slope four L=3 is not silently omitted')
+
+def zero_resonance_control() -> None:
+    H=z*(z-1)**2; C=-z*(z-1)
+    eq(primitive(H,C,1),z,'a=2 lower-degree primitive')
+    R=u*(u-1)**2; A=u*(u-1)
+    eq(3*s.diff(A,u)-2*s.diff(R,u)*A/R,-1,'same control satisfies displayed H6 face ODE')
+    check(s.degree(C,z)==2 and s.degree(H,z)==3,'low-degree alternative differs from theta W')
+    check(s.expand(C).coeff(z,1)!=0,'zero resonance has order one, not a=2')
+
+def moment_pairing() -> None:
+    A=[Q(1),Q(2),Q(-1),Q(1)]+[Q(0)]*14+[Q(3)]
+    rows=list(range(-6,12)); cols=list(range(-7,11))
+    powers={j:unit_power(A,Q(-j,12),17) for j in rows}
+    check(all(powers[j]==binomial_power(A,Q(-j,12),17) for j in rows),'all 18 fractional powers: recurrence versus finite binomial oracle')
+    M=s.Matrix([[powers[j][r-j+1] if r-j+1>=0 else 0 for r in cols] for j in rows])
+    check(M.is_upper and M.det()==1,'all 18 Laurent moments pair invertibly, including negative and zero rows')
+    check(M[:17,:].rank()==17,'dropping a row loses one constraint')
+
+def infinity_and_controls() -> None:
+    F=u**2*t**3+(u+1)/t**2+1
+    G=u*t**4+u**3/t**3+t
+    Fb=eps**12*F.subs({u:1/eps,t:eps**2*z},simultaneous=True)
+    Gb=eps**18*G.subs({u:1/eps,t:eps**2*z},simultaneous=True)
+    actual=eps*jac(Fb,Gb,z,eps)+12*Fb*s.diff(Gb,z)-18*s.diff(Fb,z)*Gb
+    expected=eps**31*jac(F,G,u,t).subs({u:1/eps,t:eps**2*z},simultaneous=True)
+    eq(actual,expected,'shared infinity operator from complete chain rule')
+    check(s.expand(Fb).has(z**-2) and s.expand(Gb).has(z**-3),'negative endpoint powers retained')
+    x,y=s.symbols('x y')
+    C=x**2*y*(y+1)**3; D=x*y*(y+1)
+    eq(jac(C,D,x,y),C,'Abhyankar: nonconstant bracket, not a Keller source')
+    for degree in (2,3):
+        P=x+y**degree; Qq=y+P**2
+        eq(jac(P,Qq,x,y),1,f'triangular automorphism degree {degree} survives')
+    B=u*(u-1)**5
+    L=u**6*t**2-6*u**4*t+9*u**2-4/t
+    K=L**3+t**6*(B**3-u**18)
+    eq(jac(K**2,K**3,u,t),0,'H5 common-power control is still Jacobian zero')
+    coeff6=B**3; coeff5=-18*u**16
+    eq(2*coeff6*coeff5,-36*u**19*(u-1)**15,'H5 control f11 violates sourced order-27 cut')
+
+# Predictions frozen before the graph probe: after normalizing vertices by
+# m and n, remove even the m+n source-height bound. The overgraph from (6,15)
+# still has exactly one terminal path. This is a finite graph AFTER a
+# symbolic uniform reduction, not a sweep over finitely many degree ratios.
+def normalized_graph_tests() -> None:
+    from functools import lru_cache
+    from collections import deque
+
+    @lru_cache(None)
+    def partitions(total, low=1):
+        if total == 0:
+            return ((),)
+        return tuple((i,)+r for i in range(low,total+1)
+                     for r in partitions(total-i,i))
+
+    @lru_cache(None)
+    def first_edges(L,K):
+        found=set()
+        for l in range(1,L):
+            for k in range(K):
+                slope=Q(K-k,L-l); p,q=slope.numerator,slope.denominator
+                D=L*p-K*q
+                if slope<=1 or D<=0:
+                    continue
+                N=Q(L*(p-q),D)
+                if N.denominator!=1 or N<2 or (N-1)%q or N*l==L:
+                    continue
+                if (L-l)%q:
+                    continue
+                if any(1+q*len(part)<=N and all(N*r!=L for r in part)
+                       for part in partitions((L-l)//q)):
+                    found.add((l,k,p,q,int(N)))
+        return found
+
+    def compositions(total):
+        if total==0:
+            yield ()
+        else:
+            for i in range(1,total+1):
+                for rest in compositions(total-i):
+                    yield (i,)+rest
+
+    def second_edges(L,K):
+        found=set()
+        for l in range(1,L):
+            for k in range(K):
+                dl,dk=L-l,K-k
+                divisor=gcd(dl,dk); q=dl//divisor; p=dk//divisor
+                determinant=L*p-K*q
+                numerator=L*(p-q)
+                if p<=q or determinant<=0 or numerator<2*determinant:
+                    continue
+                if numerator%determinant:
+                    continue
+                N=numerator//determinant
+                if (N-1)%q or N*l==L or dl%q:
+                    continue
+                for comp in compositions(dl//q):
+                    if q*len(comp)+1<=N and all(N*r!=L for r in comp):
+                        found.add((l,k,p,q,N))
+                        break
+        return found
+
+    vertices=[(L,K) for L in range(1,7) for K in range(16)]
+    check(all(first_edges(*v)==second_edges(*v) for v in vertices),
+          'entire normalized graph: partition/Fraction and composition/integer oracles')
+
+    def dfs(node,limit=None):
+        L,K=node
+        if K<=L:
+            return [(node,)]
+        result=[]
+        for l,k,p,q,N in first_edges(L,K):
+            slope=Q(p,q)
+            if limit is not None and slope>=limit:
+                continue
+            result.extend((node,)+tail for tail in dfs((l,k),slope))
+        return result
+
+    queue=deque([(((6,15),),None)])
+    bfs=[]
+    while queue:
+        path,prior=queue.popleft(); L,K=path[-1]
+        if K<=L:
+            bfs.append(path)
+            continue
+        for l,k,p,q,N in second_edges(L,K):
+            if prior is None or p*prior[1]<prior[0]*q:
+                queue.append((path+((l,k),),(p,q)))
+    check(set(dfs((6,15)))==set(bfs),'independent DFS/BFS paths with decreasing slopes')
+    check(set(bfs)=={((6,15),(1,0))},'unique normalized terminal path, with NO degree-ratio bound')
+    check(len(first_edges(6,15))==9,'all nine initial edges retained before path test')
+    H=z*(z-1)**5; C=z*(z-1)*(z**2-s.Rational(7,3)*z+s.Rational(14,9))
+    eq(6*s.diff(C,z)-4*s.diff(H,z)*C/H,-s.Rational(28,9),
+       'remaining simple-zero face is source-soluble, not an emptiness certificate')
+
+# Prediction frozen before the new period probe: every negative-source period
+# can be imposed by an interior F-row direction which preserves BOTH F faces
+# and the entire finite Newton face. This is not a deformation of a fixed G.
+def period_lift_tests() -> None:
+    from math import comb
+    ZCAP, ECAP = 7, 5
+    def add(A, B, scalar=Q(1)):
+        C=A.copy()
+        for key,value in B.items():
+            C[key]=C.get(key,Q(0))+scalar*value
+        return {key:value for key,value in C.items() if value}
+    def multiply(A,B):
+        C={}
+        for (i,j),aa in A.items():
+            for (k,l),bb in B.items():
+                if i+k<=ZCAP and j+l<=ECAP:
+                    C[i+k,j+l]=C.get((i+k,j+l),Q(0))+aa*bb
+        return {key:value for key,value in C.items() if value}
+    def binomial(A,alpha):
+        V=add(A,{(0,0):Q(1)},Q(-1))
+        result={(0,0):Q(1)}; power=result.copy(); choose=Q(1)
+        for k in range(1,ZCAP+ECAP+1):
+            power=multiply(power,V)
+            choose*= (alpha-k+1)/k
+            result=add(result,power,choose)
+        return result
+    def recurrence(A,alpha):
+        out={(0,0):Q(1)}
+        lattice=sorted(((i,j) for i in range(ZCAP+1)
+                        for j in range(ECAP+1) if i+j),key=sum)
+        for i,j in lattice:
+            degree=i+j
+            value=sum((((alpha+1)*(a+b)-degree)*c*
+                       out.get((i-a,j-b),Q(0))/degree
+                       for (a,b),c in A.items()
+                       if a+b and a<=i and b<=j),Q(0))
+            if value: out[i,j]=value
+        return out
+
+    M,hh,T=s.symbols('M hh T',integer=True)
+    ii=6*M-hh-1; aa=3*M-T; kk=3*ii-3*M; dd=2+T
+    eq(aa+kk+dd,18*M-3*hh-1,'period repair degree: symbolic all m,h')
+    eq(6*M+2*ii-(aa+kk+dd),hh-1,'period repair strictly below opposite face')
+    eq(15*M-3*(3*M)-3,6*M-3,'minimum period-direction vanishing exponent')
+    V=1-6*z+9*z**2-4*z**3
+    root2=s.series((1-z)*s.sqrt(1-4*z),z,0,3).removeO()
+    eq(s.expand(root2).coeff(z,2),0,'P1 identically zero for every m')
+
+    # Complete supported F; c=lambda=1, source-soluble face, no Keller claim.
+    H=z*(z-1)**5
+    leading=s.Poly(s.expand(V**6),z)
+    finite=s.Poly(s.expand(H**2),z)
+    fs={}
+    for i in range(-6,13):
+        L=leading.coeff_monomial(z**(12-i))
+        if i>=2:
+            a=(i+1)//2; k=3*i-6; D=12+2*i-a-k
+            C=finite.coeff_monomial(z**i)
+            fs[i]=s.expand(u**a*(u-1)**k*(L*u**D+C-L))
+        else:
+            fs[i]=L*u**(12+2*i)
+    def face_checks(rows):
+        support=True; opposite=True; angular=0
+        for i,fi in rows.items():
+            pp=s.Poly(fi,u)
+            support &= all(max(0,(i+1)//2)<=a<=12+2*i
+                           for (a,),coef in pp.terms() if coef)
+            opposite &= pp.coeff_monomial(u**(12+2*i))==leading.coeff_monomial(z**(12-i))
+            if i>=2:
+                k=3*i-6
+                local=s.Poly(fi.subs(u,d+1),d)
+                support &= all(a>=k for (a,),coef in local.terms() if coef)
+                angular+=local.coeff_monomial(d**k)*z**i
+        return support,opposite,s.expand(angular-H**2)==0
+    check(all(face_checks(fs)),'complete initial F obeys support and both angular/opposite faces')
+    eq(fs[12],u**6*(u-1)**30,'complete initial F top source face')
+    frozen={i:fs[i] for i in [-6,-5,-4,-3,-2,-1,0,1,2,10,11,12]}
+    U={}
+    for r in range(ZCAP+1):
+        pp=s.Poly(fs[12-r],u)
+        for j in range(ECAP+1):
+            coef=pp.coeff_monomial(u**(36-2*r-j))
+            if coef: U[r,j]=Q(int(coef))
+    original=U.copy()
+    for h0 in range(2,7):
+        alpha=Q(h0,12)
+        A=binomial(U,alpha); B=recurrence(U,alpha)
+        check(A==B,f'period {h0}: independent bivariate root oracles')
+        before=A.get((h0+1,h0-1),Q(0))
+        i=11-h0; a=(i+1)//2; k=3*i-6; dd=2+(h0+1)//2
+        change={(h0+1,h0-1+j):Q((-1)**j*comb(k,j))
+                for j in range(min(k,ECAP-h0+1)+1)}
+        for j in range(min(k,ECAP-h0+1-dd)+1):
+            key=(h0+1,h0-1+dd+j)
+            change[key]=change.get(key,Q(0))-Q((-1)**j*comb(k,j))
+        check(binomial(add(U,change),alpha).get((h0+1,h0-1),Q(0))-before==alpha,
+              f'period {h0}: actual unit pivot h/(6m)')
+        scalar=-before/alpha
+        U=add(U,change,scalar)
+        direction=u**a*(u-1)**k*(u**dd-1)
+        fs[i]=s.expand(fs[i]+s.Rational(scalar.numerator,scalar.denominator)*direction)
+        quotient,remainder=s.div(direction,(u-1)**(k+1),u)
+        check(remainder==0 and s.degree(direction,u)==35-3*h0,
+              f'period {h0}: direction preserves finite and opposite faces')
+        check(all(recurrence(U,Q(old,12)).get((old+1,old-1),Q(0))==0
+                  for old in range(2,h0+1)),f'period {h0}: all earlier periods stay zero')
+        print(f'PERIOD {h0}: before={before}; repair={scalar}',flush=True)
+    rebuilt={}
+    for r in range(ZCAP+1):
+        pp=s.Poly(fs[12-r],u)
+        for j in range(ECAP+1):
+            coef=pp.coeff_monomial(u**(36-2*r-j))
+            if coef: rebuilt[r,j]=Q(int(s.numer(coef)),int(s.denom(coef)))
+    check(rebuilt==U,'all five repaired periods use one actual global F')
+    check(all(face_checks(fs)),'repaired global F retains full support and both faces')
+    check(all(fs[i]==value for i,value in frozen.items()),
+          'all negative F rows, endpoint coefficients and f11 unchanged')
+    check(all(U.get(key,Q(0))==value for key,value in original.items()
+              if key[0]<=1 or key[1]==0),'period repair leaves both prescribed F faces unchanged')
+    check(all(binomial(U,Q(h0,12)).get((h0+1,h0-1),Q(0))==0
+              for h0 in range(2,7)),'all five periods vanish by independent final binomial replay')
+
+
+def main() -> None:
+    if hasattr(signal,'SIGALRM'):
+        signal.signal(signal.SIGALRM,lambda *_: (_ for _ in ()).throw(TimeoutError('55-second checker deadline')))
+        signal.alarm(55)
+    source_operator_tests(); source_labels(); zero_resonance_control()
+    moment_pairing(); infinity_and_controls(); normalized_graph_tests(); period_lift_tests()
+    if hasattr(signal,'SIGALRM'): signal.alarm(0)
+    print(f'PASS ALL: {COUNT} substantive checks in {time.monotonic()-START:.3f}s; SymPy {s.__version__}')
+    print('SCOPE: identities and necessary conditions, not full marked residual emptiness.')
+
 if __name__=='__main__':
- try:main()
- except Exception as error:
-  print(f'FAIL {type(error).__name__}: {error}',file=sys.stderr,flush=True);raise
+    main()
