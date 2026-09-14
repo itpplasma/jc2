@@ -1291,3 +1291,15 @@ t9-m3-cas-pipeline-and-endgame-certificate:
   provenance: gate-run
   result: PASS
   seconds: 5.77
+t9-route-b-sector-cas-fixed-d:
+  cap_seconds: 300
+  command:
+  - python3 check_t9_route_b_sector_cas.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_t9_route_b_sector_cas.py: dc05e4d4e2efeac58a0ced5a1e792f8dbd25bb26ea5d43c9613181fb86b5a0b9
+    research/general-pq-carry-20260911/t9-route-b-sector-cas-20260914.md: de719fe0784b771f35c2cf1a434d458834d044124786d706e4f9dbc3ae940b9d
+    research/general-pq-carry-20260911/t9_route_b_sector_cas_lib.py: 6814ea0ea1c1b4d5ebed0ec6d7b70d0a8802d509207c0adae52c8497f67e7400
+  provenance: gate-run
+  result: PASS
+  seconds: 6.18

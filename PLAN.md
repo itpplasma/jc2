@@ -509,7 +509,17 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     ideal at j = 2, b^3 (not b^2) at j = 3 (exact) and j = 4, 5
     (modular), the full-row-rank cubic mechanism impossible for
     j = 7..30, a rank-two module presentation with a cubic target; no
-    uniform recurrence found; first undecided case j = 6 (d = 7). Round-4 prompts on slopbox target exactly these two
+    uniform recurrence found; first undecided case j = 6 (d = 7).
+    T9 (evening, t9-route-b-sector-cas-fixed-d): by char-0 msolve both
+    open sectors are EMPTY at every fixed d computed (c = 0: d = 5..8
+    at m = 0, d = 5..7 at m != 0; bc != 0: d = 3..7 both strata, d = 8
+    at m = 0; d = 8, m != 0 on acluster), both roots; the profile
+    cascade shows the local contact data are never rigid and the
+    polynomiality of A = C/(4R) decides every finished profile; no
+    d-only contradiction from the different (the two presentations
+    are the same algebra). So (Res_j) holds through j = 7 by exact
+    fixed computations (j <= 5 with j = 4, 5 cofactors pending);
+    the uniform statement is what is left. Round-4 prompts on slopbox target exactly these two
     sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
