@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 12:55 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 13:10 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -160,10 +160,11 @@ In review (14 September; worker notes in chris worktrees, integrated to
 - the descent ring of the shifted chart for any monic C and any B, and
   "descent forces C(y) = y^beta" (`h4-uniform-descent-support-opus-20260914.md`,
   AUTHOR PROOF, 31 checks);
-- accepted parts of failed notes, integrated with their predecessors'
-  reviews: the toric semigroup theorem for pure monomial charts and the
-  integral-closure transfer lemma under its hypotheses (H4 Sonnet, with
-  the H4 Opus note when it lands).
+- the descent ring of the adapted chart for any monic C and any B,
+  "descent forces C(y) = y^beta", and C = y^beta at Kummer degree 1
+  (`h4-uniform-descent-support-opus-20260914.md`,
+  direct-h4-descent-ring-adapted-chart; the H4 blocker itself stays
+  CONDITIONAL on the 1 < h < p strata, see H4).
 
 OPEN: everything in section 3.
 
@@ -327,8 +328,15 @@ H4. Owner: uniform statement chris, now (no run data); the thirteen
     audited at face scope, 12:20), the g=1 stratum was misread (the
     reviewer derives C = y^beta at h = 1 from the horizontal-corner ODE,
     which would close the blocker-level gap), two wording errors in
-    section 7. Opus repair worker applying exactly these, then a
-    re-review; Fable only if that fails.
+    section 7. Repaired (Opus) and re-reviewed 13:05: FAIL on two
+    sentences of wording only, corrected at integration; Theorems 1-3,
+    Proposition 4 and the new Lemma 6 (Kummer degree h = 1 forces
+    C = y^beta) judged proved in full: integrated as PROVED HERE at scope
+    (direct-h4-descent-ring-adapted-chart). H4 as a blocker: CONDITIONAL
+    on excluding the alpha=1, g=1 strata beyond d=4 with Kummer degree
+    1 < h < p, h | gcd(p,q) (C(y) != y^beta there is not excluded; the
+    h = p family of the horizontal-corner note satisfies the ODE): a
+    corner-theory question, handed to H6 uniform (R2). No Fable run.
     Descent in every adapted chart, general statement (T3 is the
     mechanical part).
 H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;

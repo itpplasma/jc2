@@ -415,6 +415,21 @@ direct-h3-corner-residual-uniform:
   provenance: gate-run
   result: PASS
   seconds: 21.12
+direct-h4-descent-ring-adapted-chart:
+  cap_seconds: 300
+  command:
+  - python3 check_h4_uniform_descent_support_opus.py
+  - python3 check_h4_uniform_descent_support.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_h4_uniform_descent_support.py: 5f186f34c53f2abcf2297e921174d10a0297e24ee1d04b5b25a49a3ee7066cb1
+    research/general-pq-carry-20260911/check_h4_uniform_descent_support_opus.py: b33f5f710deb8dc2ee55249a816a7ee1d7d6734b5f1cc5b04f4eab4ed41229f2
+    research/general-pq-carry-20260911/h4-uniform-descent-support-opus-20260914.md: 2f2a2c26d89d67cdb2947ffc4823158522f2cd37bf838905fa13729dd5824fea
+    research/general-pq-carry-20260911/h4-uniform-descent-support-sonnet-20260914.md: b236406e7a6afa2e5c5430af2385e3125e71ce7cae34960cde4491d22e211182
+  provenance: gate-run
+  result: PASS
+  seconds: 4.81
 direct-horizontal-corner-contact:
   cap_seconds: 300
   command:
