@@ -99,7 +99,13 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
     H2(iii) U4 Route B backup: dense-support termination at both ends.
               delivered and reviewed 19:40 (direct-ggv-ode-dense-middle-block):
               the gap is one statement, the middle residual R nonzero
-              whenever b c != 0 uniformly in d; OPEN
+              whenever b c != 0 uniformly in d; OPEN. Round 3 (Astra,
+              Route B, live branch, Opus CONDITIONAL-PASS, integrated
+              evening as direct-resj-route-b-separated-sector-exclusion):
+              target restated as b = mu2 = 0; for c = 0 the separated
+              sector gcd(g,K) = 1 is EMPTY for every d >= 3 (Theorem 4 +
+              C1); what remains is bc != 0 (untouched) and the c = 0
+              contact sector gcd(g,K) != 1
     H10 U5 universal endgame on the atlas; U1 on main since 21:00:
         packet `packets/r3-h10-universal-endgame.md`, claimed 21:15. OPEN
     H3, H4, H6 (polynomial submachine, CD/ADAPT) stay as the cheap
@@ -170,7 +176,11 @@ y + P^2 is an automorphism with gcd 16):
        handled.                                   available (reviewed)
     B2 every polynomial solution of the normalized system has mu0 = 0,
        every d, both branches mu3 = 0 and mu3 != 0 (no division by mu3,
-       no y-translation).                 OPEN, rank 1B, external packet
+       no y-translation).                 OPEN, rank 1B, external packet;
+       evening: the c = 0 separated sector (gcd(g,K) = 1) is empty for
+       every d >= 3 (Route B worker, Opus CONDITIONAL-PASS,
+       direct-resj-route-b-separated-sector-exclusion); open sectors:
+       bc != 0 (all d) and c = 0 with a shared root of g and K
     B3 conclusion.                                          conditional
     A needs A3 (DONE) and A5; B needs B2 alone; A5-uniform = B2 on the
     family degrees (reviewed dictionary), so the two routes share their
@@ -287,7 +297,11 @@ logs in `controller-uniform/reviews/`, recorded in the reviews note):
   (Res_j) for j >= 4 OPEN);
 - the G1 character-localization no-go (outcome C,
   `g1-character-derham-global-obstruction.md`,
-  obstruction-g1-character-localization);
+  obstruction-g1-character-localization); the G1 common-Q-fibre
+  trace-factorization record (outcome C for three more global mechanisms,
+  `g1-common-q-fibre-trace-factorization-20260914.md`, external GPT
+  session, Opus CONDITIONAL-PASS with the FALSE-AS-STATED labels
+  downgraded to UNSUPPORTED, obstruction-g1-common-q-fibre-trace-factorization);
 - GGV (3.8) on the normalized subsystem: the residue identity
   mu0 = mu2 A''(0)/6, mu3 mu0 = -mu1 mu2 (GGV's unproved claim), the
   corrected third initial condition, the all-d resonance structure, d<=4
@@ -419,6 +433,22 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     formal solutions at both ends. B2 OPEN; next attempt only on that
     question: `packets/u4-ode-dense-termination.md`, claimed 15:40 for a
     frontier worker.
+    Status (chris, 14 Sep evening, round 3): the Route B worker's two
+    notes (`r3-resj-uniform-astra-20260914.md`, `-c1-`) reviewed by Opus
+    CONDITIONAL-PASS (57-check oracle, bracket rows and all-d leading
+    coefficients re-derived) and merged from the live branch
+    `worker/r3-resj-uniform-astra-b-20260914` as
+    direct-resj-route-b-separated-sector-exclusion: b = mu2 = 0 is the
+    exact target (mu1 = -mc/3, mu0 = bc/3); E = 0 iff A | V with
+    multiplicity; bc != 0 has only a necessary finite-algebra
+    representation (excludes nothing); c = 0 reduces to the bracket
+    system with exact degrees, and its separated sector gcd(g,K) = 1
+    forces d = 3r^2, r >= 3, a = -1/(4(2r-1)) and is then empty for every
+    d (C1). OPEN: bc != 0 for all d, and the c = 0 contact sector
+    (a common root alpha of g and K with ord_alpha K = 2k + ell); d = 7,
+    c = 0 lies in the contact sector. Route A's round-3 branch has no
+    delivery yet. Round-4 prompts on slopbox target exactly these two
+    sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
     (family replay, general-m endgame), both reviewed and on `main`,
@@ -541,7 +571,24 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     resonances, a strict first pole cut, (u-lambda)^16 | f_11, five
     source-period constraints; the decision OPEN in the nonunit-b
     strata); the decision itself: `packets/r3-h5-decide-23.md`, ready to
-    start.
+    start. Evening: the H9 worker's calibration (reviewed, node
+    direct-h9-source-face-theorem-and-cone-bound) sharpens the cut to
+    ord_delta f_11 in {26, 27, 28}; the H5 decision worker (live branch,
+    640f4a1, in review) claims exactly 27; the H10 worker (live branch,
+    c406812, in review) claims two surviving slope labels at (2,3).
+    Ledger to reconcile at integration: U3 >= 16, H9 26..28, H5 = 27,
+    H10's labels; all under the same support hypothesis.
+    Status (chris, 14 Sep evening, round 3): the H5 decision worker
+    (Astra, live branch `worker/r3-h5-decide-23-gpt-6-astra-pro-20260914`,
+    reviewed at d94af78) Opus CONDITIONAL-PASS (65-check oracle);
+    integrated as direct-h5-decide-23-low-strata-exclusion: the strata
+    q = 0, 1 are empty for c lambda kappa != 0, so (u-lambda)^17 | f_11
+    (f_11 = u^6 (u-lambda)^17 H_11, deg H_11 = 11), plus the
+    regular-multiplier criterion and the Jacobian-zero controls that
+    locate the exclusion at the sourced prefix. OPEN: q = 2..13. The
+    worker's newer tip (640f4a1: every b stratum reduced to exact order
+    27 by a source-weight Newton graph, i.e. q = 12 only) is in delta
+    review; if it passes, the decision is one stratum.
     alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
@@ -587,7 +634,22 @@ H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
     (outcome C, reviewed CONDITIONAL-PASS 16:20, integrated as
     obstruction-g1-character-localization from
     `backup/g1-character-derham-20260914`); not reopened without a
-    representative-sensitive mechanism.
+    representative-sensitive mechanism. Second record (14 Sep, evening):
+    the common-Q-fibre trace factorization from
+    `feature/g1-global-common-q-fibre-20260914` (external GPT session)
+    reviewed by Opus CONDITIONAL-PASS at the negative scope (trace
+    factorization and vacuous polar class proved; the two FALSE-AS-STATED
+    arrows are only UNSUPPORTED); integrated as
+    obstruction-g1-common-q-fibre-trace-factorization. Branch kept.
+    G0 (14 Sep, evening): the Keller normal-jet obstruction from
+    `feature/g0-keller-normal-jet-obstruction-20260914` (external GPT
+    session) reviewed by Opus CONDITIONAL-PASS with four label repairs
+    (the all-r thickening certificate is true, proof supplied by the
+    reviewer; section 8's last sentence OPEN; the 'Abhyankar' control is
+    the automorphism x + y^3, y + P^2; the Astra sources are AUTHOR
+    PROOF, quoted); integrated as obstruction-g0-keller-normal-jet, a
+    blacklist entry (no existing G0 record used the refuted mechanism).
+    Branch kept.
 H8. Owner: chris (frontier worker, packet `packets/u1-universal-laurent-r4.md`).
     Status (chris, 14 Sep 15:40): claimed; the universal marked-Laurent
     normal form on H6's atlas; nobody else starts it while this stands.
@@ -595,9 +657,41 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
     Status (chris, 14 Sep 15:40): claimed; the universal pole lemma; the
     d=4 family instance is A3 (two workers on Lemma P now); the universal
     worker builds on their notes, does not duplicate them.
+    Status (chris, 14 Sep evening, round 3): the H9 worker (Astra, live
+    branch `worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914`,
+    reviewed at b52b54d) delivered and Opus reviewed CONDITIONAL-PASS
+    (42-check oracle); integrated as
+    direct-h9-source-face-theorem-and-cone-bound: the complete
+    source-face theorem with polynomial angular sources (Theorem 1), the
+    uniform local cone bound theta <= max(1, e/S, (p+2)e/S - 1) from
+    corner data alone (Theorem 2), and at H5 the cut ord_delta f_11 in
+    {26, 27, 28} with first slopes {4, 3, 8/3, 13/5}. H9 itself OPEN: the
+    consumer AS(c;E_-) is a hypothesis, and the source test alone cannot
+    witness it (starting weight source-soluble on every corner); the
+    opposite endpoint is still a datum. Round-4 prompt: construct the
+    witness weight from the endpoint data (or derive E_-), not from the
+    source test.
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.
+    Status (chris, 14 Sep evening, round 3): the H10 worker (Astra, live
+    branch `worker/r3-h10-universal-endgame-gpt-6-astra-pro-20260914`,
+    reviewed at 78dd508) delivered and Opus reviewed CONDITIONAL-PASS
+    (19-check oracle from definitions); integrated as
+    direct-h10-top-primitive-leading-branches-equality-operator: the
+    automatic top primitive on every H6 corner (Theorem 1), the moment
+    bound with its equality case, the exact leading alternatives at a
+    finite root (critical and common-power branches), the equality-order
+    step as an exact finite operator with the factorization (16a), the
+    local obstruction at ratio (2,3) with a simple root (Theorem 5), and
+    at H5 (2,3): critical branch excluded, four exclusions, 23 labels
+    left, all with E0 > 4D; section 6 identifies the d=4 specialization
+    with (Res_j). H10 OPEN: E0 > 4D on every surviving label, general
+    (m,n), repeated roots, the nonlinear earlier-order sum, the shared
+    infinity equation (18). The worker's newer tip (c406812: a global
+    polynomial source primitive on every common-power branch with
+    theta > 0, 28 slopes -> 4 uniformly in (m,n), two labels at (2,3))
+    is in delta review; merged when it passes.
 
 ## 4. Technical work packages (owner per item)
 
