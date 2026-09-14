@@ -10,7 +10,7 @@ producer of chart-system-m3-reduction.md; e>=0 terms are literal ring
 polynomials, e<0 terms use the u=1/w Laurent expansion of A^(-|e|) tracked
 as explicit (ring_element, power-of-r) pairs (the ONLY denominator that can
 ever appear, since A's w^0-in-u coefficient is exactly r) and then reduced
-by exact division -- a genuine, checked, full-descent fact for n=7, 8 that
+by exact division -- a genuine, checked POLYNOMIALITY fact (descent-ring membership not checked; scoped at integration) for n=7, 8 that
 was NOT previously verified in this repository.
 
 PREDICTIONS (stated before running; see the note for the reasoning):

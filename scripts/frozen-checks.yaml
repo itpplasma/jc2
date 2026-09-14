@@ -816,6 +816,18 @@ t1-python-replays-cluster:
   provenance: gate-run
   result: PASS
   seconds: 0.03
+t10-cube-face-table-m3:
+  cap_seconds: 300
+  command:
+  - python3 check_t10_cube_face_table.py
+  date: '2026-09-14'
+  expect: PASS|pass
+  files:
+    research/general-pq-carry-20260911/check_t10_cube_face_table.py: 9b3e8eadd7bb5e8ee004b6e874e24f682cb3afd7577ebcd77c971e040dfecbe1
+    research/general-pq-carry-20260911/t10-cube-face-table-sonnet-20260914.md: caf3045355cca8fb26948a64bfe8133be7454eab139b15a7bb2a96963025cc24
+  provenance: gate-run
+  result: PASS
+  seconds: 1.87
 t2-corner-tables-coordinate-sum-40:
   cap_seconds: 300
   command:

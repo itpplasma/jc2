@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 18:35 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 18:55 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -741,9 +741,9 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     by a Groebner basis over Q. The second-machine attempt on the full
     (3,4) system (168 polynomials, 62 variables) was stopped after
     57 minutes at F4 degree 7 and 30 GB.
-T10. Owner: chris (claimed 15:05 from max; Sonnet package; demoted to
-    a control: the family's first chart problem is (5,7) with n-m = 2,
-    where the m=3 cuts do not apply as written).
+T10. DONE as a control 14 Sep 18:55 (chris, Sonnet package, reviewed:
+    t10-cube-face-table-m3; the six ordinary cuts agree for n = 4, 5, 7,
+    8; P_7, P_8 polynomial, descent-ring membership not checked).
     Uniform-n cube-face table for m=3 (feeds H2(i)). Compute the top
     weighted coefficients of J(F, P_n + lower modes) at the weights of the
     table in `m3-weighted-collapse-and-pole-endgame.md` section 3 from the

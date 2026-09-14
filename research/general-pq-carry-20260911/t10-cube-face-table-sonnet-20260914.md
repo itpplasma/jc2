@@ -1,5 +1,7 @@
 # T10: uniform-n cube-face table for m=3 (control, no proof claimed)
 
+Reviewed 14 September (GPT Luna, max effort; log `controller-uniform/reviews/t10-sonnet.md`): FAIL on one sentence, corrected at integration: the from-definitions computation shows P_7, P_8 are POLYNOMIAL (no residual 1/r), not that they lie in the literal descent ring (the (1+rw)^ceil(h/2) divisibility of every negative slice after the shear is not checked); the finite cube-face table for n = 4, 5, 7, 8, the forced order of the six ordinary cuts, and the n = 8 (4,3) shape difference stand as a fixed control; nothing universal. Status: CONTROL (exact fixed computations).
+
 14 September 2026. **CONTROL: computational table, no unrestricted-JC2 or
 r-collapse claim.** This is technical package T10 of `PLAN.md` section 4
 ("demoted to a control: the family's first chart problem is (5,7) with
