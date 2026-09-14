@@ -97,6 +97,8 @@ Thus the coefficient of a_r is ((2k+4r)lambda-3), proving the
 first recurrence. At r=2d-1, substitute a_r=b; the two b-source terms
 add (-2lambda+3/2)b, changing this coefficient to k lambda-3/2.
 This proves the second recurrence, without assuming any residual row.
+Induction in (5) gives wt(a_r)=r and wt(b)=2d-1; equation (6) then
+shows wt(R_e)=e. These are polynomial, not just rational, identities.
 
 Let N denote the norm over the COMPLETE quadratic algebra (1). Directly
 from the sum and product of its two roots,
@@ -263,8 +265,10 @@ vanishes identically. Thus neither root discards a zero stratum.
 
 `check_r5_resj_minors.py` replays the two resultants, all six selected
 square determinants and all six quadratic augmented-rank obstructions:
-14 PASS, 13.13 seconds. It imports the definition-checked equation
-builder, but not any external prover, Groebner computation or status.
+14 finite-case checks PASS; a separate exact 72x72 rational determinant
+oracle verifies the j=3 norm against both saved modular determinants.
+It imports the definition-checked equation builder, but not an external
+prover, Groebner computation or status.
 
 ## 7. Prediction failures and the next precise computation
 
@@ -274,6 +278,15 @@ at j=4 and j=5 the exponent is already 3. The positive b^j-membership
 part survives, but cannot justify that exponent as minimal or uniform.
 The circuits, moment calibration, denominator factors and row counts
 matched their predictions. No finite result here is extrapolated.
+The candidate reusing only the construction determinant's prime support
+fails too: the exact j=3 tail-minor norm has a 454-digit numerator,
+628-digit denominator, and numerator prime factors outside the
+construction support {2,3,11,13,37,59,73}; the extra oracle replays this.
+The cubic full-row mechanism CANNOT be uniform: at j=7 the exact matrix
+has 10110 rows but only 8803 columns. These dimensions follow from the
+coefficients of product_(w in {1,...,j-1,j+1})(1-t^w)^(-1).
+The companion checker replays the counts (rows exceed columns also for
+j=8,...,30); this refutes full-row extrapolation, NOT b^3 membership.
 
 Controller request (not run here): at j=6,d=7, use the delivered
 `macaulay_mod` constructor to test whether b^3 belongs to the row-weight
@@ -290,34 +303,34 @@ recurrence for a TAIL-FORCING minor or an identity for b^N is not.
 
 ## 8. A nonlinear all-d unit: the first residual is quadratic in mu3
 
-**Theorem (AUTHOR PROOF, every d>=4, both roots).** The coefficient a_d
+**Theorem (AUTHOR PROOF, every d>=4, both roots).** The coefficient eta_d
 of c^2 in R_(2d) is a unit of the complete leading-root algebra. Put
 
     g=((16d-12)lambda-1)/(4*(3d-4)),
-    a_d=(6-4d)g^2+(2d-3)lambda+3/4-3g.
+    eta_d=(6-4d)g^2+(2d-3)lambda+3/4-3g.
 
 Then its exact norm is
 
-    N(a_d)=-(d-3)*(27d^3-64d^2+48d-9)
+    N(eta_d)=-(d-3)*(27d^3-64d^2+48d-9)
                   /(4*(3d-4)^2*(4d-3)).                  (12)
 
 Proof. Weight homogeneity makes b affine in c, each a_r affine in c for
 r<2d, and R_(2d) at most quadratic in c. Its c^2 coefficient is constant
 in the other free variables, so compute on their zero locus. There
 q=y^d+c and A=lambda*y^(2d)+g*c*y^d-c^2/4, by weights and (3)-(5),
-while b=mu1=mu0=0. The coefficient of c*y^(3d) of ORIGINAL equation (9)
+while b=mu1=mu0=0. The coefficient of c*y^(3d) of the original GGV equation
 is ((12-12d)lambda-3)g-3lambda+3/4. Solving it, then reducing by (1),
-gives the displayed g. The coefficient of c^2*y^(2d) gives a_d.
+gives the displayed g. The coefficient of c^2*y^(2d) gives eta_d.
 Multiplying its two conjugates using (1) gives (12). For d>=4 the cubic
 factor is d^2*(27d-64)+48d-9>0, and every other factor is nonzero.
-Thus a_d is a unit at both roots, including when the root algebra splits.
-At d=3 its norm vanishes; directly a_3=16*(5x-1)/25, preserving the
+Thus eta_d is a unit at both roots, including when the root algebra splits.
+At d=3 its norm vanishes; directly eta_3=16*(5x-1)/25, preserving the
 exceptional x=1/5 branch already treated in Section 6. QED
 
 This proves an all-degree NONLINEAR elimination step, not merely another
 linear pivot. It gives an exact two-row target-mining problem as follows.
 Let S be the polynomial ring over the root algebra in q1,...,q_(d-2).
-Divide R_(2d) by the scalar unit a_d and write
+Divide R_(2d) by the scalar unit eta_d and write
 
     phi=c^2+ell*c+h,        b=u*c+v,              ell,h,u,v in S.
 
@@ -346,7 +359,9 @@ Macaulay matrix request in Section 7.
 
 `check_r5_resj_companion.py` derives (12) from the original GGV squares
 with y*d/dy=d*T*d/dT, compares the complete first rows at j=2,...,6,
-and independently divides to check (13)-(14): PASS, 3.32 seconds.
+and independently divides to check (13)-(14). Its `build_companion(d)`
+returns every polynomial module column and the cubic target and verifies
+the complete divisions at j<=6. It also checks the full-row obstruction.
 
 ## First gap
 
