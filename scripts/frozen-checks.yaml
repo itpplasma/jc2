@@ -409,6 +409,19 @@ direct-ggv-ode-dense-middle-block:
   provenance: gate-run
   result: PASS
   seconds: 8.5
+direct-h10-top-primitive-leading-branches-equality-operator:
+  cap_seconds: 300
+  command:
+  - python3 check_r3_h10_gpt-6-astra-pro.py
+  - python3 oracle_r3_h10_astra_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_r3_h10_gpt-6-astra-pro.py: c70d2a9c87d9d05f9b794a179c077e28b34d06df502f8912a60b7ef151630f44
+    research/general-pq-carry-20260911/oracle_r3_h10_astra_opus.py: d4de7c71cdf7ea800bc79e7ab77fa4f8b51ba9f6d8faae5e3e7dc454a5101b50
+    research/general-pq-carry-20260911/r3-h10-universal-endgame-gpt-6-astra-pro-20260914.md: 119276802c8a4ba74822b2f38bbd4df72e5d49cc886552c0f10e125260703c1e
+  provenance: gate-run
+  result: PASS
+  seconds: 9.33
 direct-h2i-rcollapse-cone-reduction:
   cap_seconds: 300
   command:
@@ -529,6 +542,19 @@ direct-h4-descent-ring-adapted-chart:
   provenance: gate-run
   result: PASS
   seconds: 4.81
+direct-h5-decide-23-low-strata-exclusion:
+  cap_seconds: 300
+  command:
+  - python3 check_r3_h5_decide_23_gpt_6_astra_pro.py
+  - python3 oracle_r3_h5_decide_23_astra_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_r3_h5_decide_23_gpt_6_astra_pro.py: 258ea9cffb0800365bc0d152fbc4cb9a1fabafca1f7c3298438d8423ce7e0720
+    research/general-pq-carry-20260911/oracle_r3_h5_decide_23_astra_opus.py: d0bc03abe447fba986d6d51ba39aeea11ecee4b4e4fb9ed7e7b5b444412c1336
+    research/general-pq-carry-20260911/r3-h5-decide-23-gpt-6-astra-pro-20260914.md: e6c082067434db1548fd3a98cbc36640a1c74406d27ee391de395356f54e9f22
+  provenance: gate-run
+  result: PASS
+  seconds: 16.64
 direct-h5-laurent-d6-reduction:
   cap_seconds: 300
   command:

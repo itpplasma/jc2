@@ -578,6 +578,17 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     c406812, in review) claims two surviving slope labels at (2,3).
     Ledger to reconcile at integration: U3 >= 16, H9 26..28, H5 = 27,
     H10's labels; all under the same support hypothesis.
+    Status (chris, 14 Sep evening, round 3): the H5 decision worker
+    (Astra, live branch `worker/r3-h5-decide-23-gpt-6-astra-pro-20260914`,
+    reviewed at d94af78) Opus CONDITIONAL-PASS (65-check oracle);
+    integrated as direct-h5-decide-23-low-strata-exclusion: the strata
+    q = 0, 1 are empty for c lambda kappa != 0, so (u-lambda)^17 | f_11
+    (f_11 = u^6 (u-lambda)^17 H_11, deg H_11 = 11), plus the
+    regular-multiplier criterion and the Jacobian-zero controls that
+    locate the exclusion at the sourced prefix. OPEN: q = 2..13. The
+    worker's newer tip (640f4a1: every b stratum reduced to exact order
+    27 by a source-weight Newton graph, i.e. q = 12 only) is in delta
+    review; if it passes, the decision is one stratum.
     alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
@@ -663,6 +674,24 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.
+    Status (chris, 14 Sep evening, round 3): the H10 worker (Astra, live
+    branch `worker/r3-h10-universal-endgame-gpt-6-astra-pro-20260914`,
+    reviewed at 78dd508) delivered and Opus reviewed CONDITIONAL-PASS
+    (19-check oracle from definitions); integrated as
+    direct-h10-top-primitive-leading-branches-equality-operator: the
+    automatic top primitive on every H6 corner (Theorem 1), the moment
+    bound with its equality case, the exact leading alternatives at a
+    finite root (critical and common-power branches), the equality-order
+    step as an exact finite operator with the factorization (16a), the
+    local obstruction at ratio (2,3) with a simple root (Theorem 5), and
+    at H5 (2,3): critical branch excluded, four exclusions, 23 labels
+    left, all with E0 > 4D; section 6 identifies the d=4 specialization
+    with (Res_j). H10 OPEN: E0 > 4D on every surviving label, general
+    (m,n), repeated roots, the nonlinear earlier-order sum, the shared
+    infinity equation (18). The worker's newer tip (c406812: a global
+    polynomial source primitive on every common-power branch with
+    theta > 0, 28 slopes -> 4 uniformly in (m,n), two labels at (2,3))
+    is in delta review; merged when it passes.
 
 ## 4. Technical work packages (owner per item)
 
