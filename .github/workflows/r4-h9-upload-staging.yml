@@ -1,0 +1,33 @@
+name: R4 H9 staged delivery
+on:
+  push:
+    branches:
+      - worker/r4-h9-upload-staging-20260914
+    paths:
+      - '.push-r4/READY'
+permissions:
+  contents: write
+jobs:
+  deliver:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Reconstruct and push exact worker files
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat .push-r4/note.* | base64 -d > /tmp/note.md
+          cat .push-r4/checker.* | base64 -d > /tmp/checker.py
+          printf '%s  %s\n' '401a15c0de67733b57fa09801b1cb05b12dbf8ac236d527679a8b9e06f76ba55' /tmp/note.md | sha256sum -c -
+          printf '%s  %s\n' '6e00563777a7aec774d3b7d78f5c69d0ac8f51dfae4bc9cb8ba5a4fe9c434da3' /tmp/checker.py | sha256sum -c -
+          git fetch origin worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914
+          git checkout -B delivery origin/worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914
+          cp /tmp/note.md research/general-pq-carry-20260911/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914.md
+          cp /tmp/checker.py research/general-pq-carry-20260911/check_r3_h9_gpt_6_astra_pro.py
+          git config user.name 'R4 H9 worker'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/general-pq-carry-20260911/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914.md research/general-pq-carry-20260911/check_r3_h9_gpt_6_astra_pro.py
+          git commit -m 'R4 H9: simple-root Laurent source gap and H5 decision' -m 'Claude-Session: https://claude.ai/code/session_01VfzLkUZF391YGr3T9pj2VD'
+          git push origin HEAD:worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914
