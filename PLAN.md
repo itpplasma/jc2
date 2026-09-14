@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 09:40 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:05 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -298,9 +298,14 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     the collapsed systems in python-flint (agent): replaces the Groebner
     runs, certificate = independently re-verified cascade transcript,
     regression on (3,n) for n=4..11; end expected today.
-    Status (chris, 14 Sep 09:40): user-level msolve/Singular/M2 environment
-    and a Slurm template on acluster and scluster (agent); the full (3,4)
-    and collapsed (3,7) mod-p runs go there (confirmation only).
+    Status (chris, 14 Sep 11:05): cluster CAS environment done: micromamba
+    env `cas` (python-flint, sympy, Singular 4.4.1, msolve 0.10.1 from
+    source; no Macaulay2 on conda-forge) identical on acluster and
+    scluster, Slurm pipeline in `controller-uniform/cas-pipeline/slurm/`
+    (`cluster-howto.md`, `submit_msolve.sh`, `fetch.sh`,
+    `check_msolve_result.py`); test job [-1] in seconds on both; in
+    flight on acluster, confirmation only: full (3,4) job 21750498
+    (24 h/800 GB), collapsed (3,7) job 21750499 (12 h/300 GB).
     CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
     (installed; `-t` threads, `-g 2` for the reduced basis mod p, char 0
     for Q) or Singular. Deliver a converter from every saved coefficient
