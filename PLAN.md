@@ -1188,8 +1188,10 @@ obstruction; the two-ended dictionary
   (`local-boundary-cusp-lemma.md`, `descent-versus-boundary-cusp.md`,
   `fold-correspondence-block-structure.md`,
   `boundary-curve-genus-budget.md`,
-  `laurent-row-system-and-extreme-row-control.md`, the max-branch cubic
-  boundary and directional-ideal records) stay as controls.
+  `laurent-row-system-and-extreme-row-control.md`, and the max-branch
+  records `cubic-x0-boundary-gcd-bridge.md` (the x=0 boundary gcd identity
+  and the blacklisted direct transfer) and the directional-ideal
+  obstruction) stay as controls.
 - The two-ended global budget: consistent, no contradiction
   (`two-ended-dictionary-and-global-budget.md`).
 - G0/G1 return only as the fallback H7.

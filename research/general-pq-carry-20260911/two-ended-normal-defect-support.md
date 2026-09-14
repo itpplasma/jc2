@@ -191,7 +191,41 @@ Thus the steepest admissible infinity slopes are already incompatible with that 
 
 For the low saturated balances `rho_0=1,2,3,4`, (21) quantifies exactly how much global coefficient freedom remains after both endpoint losses. It does not by itself kill those branches.
 
-## 8. Scope and next target
+## 8. Attained-slope reduction of the monomial exception
+
+The prescribed pure-monomial infinity face can be replaced by the first
+actually attained lower coefficient slope. In the square-core notation, write
+
+    A=t^(2g)+sum_k u_k(z)t^(2g-k),
+    B=(A^(3/2))_+,
+    sigma_c=max_(u_k!=0) deg_z(u_k)/k.
+
+Under the source character and the normalized scalar row
+`[A,B](z,0)=c*z^(Delta-1)`, the constant/linear t-coefficient bracket forces
+one paired z-exponent to have magnitude at least `beta`. The coefficientwise
+positive-part expansion gives `deg_z(v_l)<=sigma_c*l`, hence
+
+    sigma_c>=beta/(3g)>Delta/(5g-1).                       (23)
+
+At weight `wt(z^e*t^j)=e+sigma_c*j`, the scalar row is below the leading
+bracket. Retaining the square-core leading relation `B_*^2=A_*^3` therefore
+gives a nonmonomial `A_*=G_*^2`, `B_*=G_*^3` at the attained face. The ordinary
+deck argument returns
+
+    theta_c=(alpha-sigma_c)/beta=a/h,  1<=h<=g,
+
+and, because the prescribed alpha-face was pure monomial, `theta_c>=1/g`.
+Consequently the actual normal defect obeys the stricter finite support bound
+
+    rho_0-k<=m<-theta_c*k,
+    M_k<=max(0,k-rho_0-floor(k/g)).                         (24)
+
+This is an AUTHOR-PROOF repair, not a support-emptiness theorem. Full
+hypotheses and the coefficient argument are recorded in
+`attained-infinity-slope-reduction.md`; intermediate transport and scalar
+equations inside the remaining intervals stay open.
+
+## 9. Scope and next target
 
 The monomial infinity root `G_*=t^g` is a separate exact branch because the deck denominator bound `h<=g` does not constrain it. It must not be silently included in (19).
 

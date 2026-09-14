@@ -43,6 +43,33 @@ def check_nonnegative_target_orders():
     assert min(exponents[0] for exponents, _ in sp.Poly(coefficient, u).terms()) >= 0
 
 
+def check_cubic_like_hostile_control():
+    xi, u, x, y = sp.symbols("xi u x y")
+    x_local = xi * u**-3
+    y_local = xi**-1 * u**4
+    p = x**4 * y**3
+    q = x**8 * y**6 + x * y
+    r = x * (y**3 + 1) - y
+
+    assert sp.expand(p.subs({x: x_local, y: y_local}) - xi) == 0
+    assert sp.expand(q.subs({x: x_local, y: y_local}) - (xi**2 + u)) == 0
+    assert sp.expand(r.subs({x: x_local, y: y_local}) - (
+        xi * u**-3 - xi**-1 * u**4 + xi**-2 * u**9
+    )) == 0
+
+    jacobian = sp.expand(sp.diff(p, x) * sp.diff(q, y) - sp.diff(p, y) * sp.diff(q, x))
+    assert jacobian == x**4 * y**3
+    assert sp.expand(
+        jacobian.subs({x: x_local, y: y_local}) - xi
+    ) == 0
+
+    wedge = sp.expand(
+        sp.diff(x_local, u) * sp.diff(y_local, xi)
+        - sp.diff(x_local, xi) * sp.diff(y_local, u)
+    )
+    assert wedge == -xi**-1
+
+
 def main():
     check_contact_identity()
     check_leading_relation()
@@ -51,6 +78,8 @@ def main():
     print("Laurent wedge coefficient recursion verified")
     print("leading pole contact relation verified")
     print("nonnegative target orders exclude negative wedge orders")
+    check_cubic_like_hostile_control()
+    print("cubic-like hostile contact control verified")
 
 
 if __name__ == "__main__":

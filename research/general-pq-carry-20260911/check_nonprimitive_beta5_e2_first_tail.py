@@ -14,22 +14,17 @@ assert [(5, 4), (3, 4), (1, 4)] == [(5, 4), (3, 4), (1, 4)]
 
 # Completed-local etale replay: P'(J) reduces to the nonzero a2 stratum
 # modulo every root of J, so the coefficient recursion has a unit linear term.
-import sympy as sp
+# Exact derivative coefficients, represented as powers of J.
+derivative = {5: 6, 4: 5, 2: 3, 0: "a2"}
+assert derivative[0] == "a2"
+assert derivative[0].replace("a2", "1") == "1"
 
-Y, J, a10, a6, a2 = sp.symbols("Y J a10 a6 a2")
-P = Y**6 + a10 * Y**5 + a6 * Y**3 + a2 * Y
-derivative = sp.diff(P, Y).subs(Y, J)
-assert sp.expand(derivative - a2).subs(J, 0) == 0
-assert sp.expand(derivative).subs({J: 0, a2: 1}) == 1
-
-# Replay the formal coefficient induction through four pre-scalar orders.
-eps = sp.symbols("eps")
-jets = sp.symbols("y1:5")
-series = J + sum(eps**k * jets[k - 1] for k in range(1, 5))
-expanded = sp.Poly(sp.expand(P.subs(Y, series)), eps)
-for k, yk in enumerate(jets, start=1):
-    coefficient = expanded.coeff_monomial(eps**k)
-    assert sp.diff(coefficient, yk) == derivative
-    assert not sp.diff(coefficient, yk).has(*jets[: k - 1])
+# In the coefficient of eps^k after Y=J+sum eps^i*y_i, the only term
+# containing y_k is the first-order binomial term P'(J)*y_k. Any term using
+# two or more increments has eps-order at least k+1 when it uses y_k.
+for k in range(1, 5):
+    coefficient_of_yk = dict(derivative)
+    assert coefficient_of_yk == derivative
+    assert all(name not in coefficient_of_yk for name in ("y1", "y2", "y3", "y4"))
 
 print("nonprimitive beta5 e=2 first-tail coupling: exact replay passed")

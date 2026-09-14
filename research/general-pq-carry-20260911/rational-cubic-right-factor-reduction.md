@@ -207,7 +207,47 @@ automatically. This is equivalent to the finite generator presentation
 
 This ring condition is retained as an exact input, not declared solved.
 
-## 4. Exact primitive noncoprime critical-degree control
+## 4. Laurent-coordinate degree-reduction obstruction
+
+The tempting Laurent rewrite does not supply the missing descent. Put
+
+    t=r*w,       x=(t+c)*w^2,
+
+so `J_(t,w)(P,Q)=-kappa` whenever `J_(r,w)(P,Q)=-kappa*w`. For the source
+corner coefficient `H_P(y)=[x^p]P` with degree `3p`, the coefficient of `t^p`
+is
+
+    a_P(w)=w^(2p)*H_P(w^(-1)),
+
+of exact w-valuation `-p`. Every Laurent-ring automorphism with constant
+Jacobian has the form
+
+    U=mu*w^(1-epsilon)*t+f(w),
+    V=lambda*w^epsilon,
+    epsilon in {1,-1},  lambda*mu != 0.
+
+For `epsilon=1`, the coefficient of `U^p` still has a pole of order `p` at
+`V=0`, so the fixed source pair is not polynomial in `U,V`. For
+`epsilon=-1`, that coefficient is
+
+    mu^(-p)*H_P(V/lambda),
+
+and likewise for `Q`; if both components are polynomial in `U,V`, their
+ordinary degrees are at least `4p` and `4q`, respectively. Thus no Laurent
+automorphism yields the needed strict degree loss.
+
+Direct denominator clearing is also not a Keller reduction. For
+`P,Q in C[r,w]` of r-degrees `p,q`, the polynomial candidates
+
+    P_hat=w^p*P(t/w,w),   Q_hat=w^q*Q(t/w,w)
+
+have `P_hat(t,0)=a*t^p` and `Q_hat(t,0)=b*t^q`, with `a*b != 0`; for
+`p,q>=2`, `J_(t,w)(P_hat,Q_hat)(0,0)=0`. Finally, the constant-Jacobian
+Laurent control `U=(t+c)w^2`, `V=kappa/w` shows that a constant determinant
+does not force `w` into the polynomial target subalgebra. This route therefore
+does not prove `R in C[P,Q]`, polynomial descent, or a degree reduction.
+
+## 5. Exact primitive noncoprime critical-degree control
 
 The following polynomial pair falsifies the suggested continuation that
 every primitive map with Jacobian w must have dividing or coprime
@@ -257,7 +297,7 @@ not this finite replay, establishes the universal reduction. The
 independently written checker was frozen at SHA256
 `cf43aa654b5e48b86deafdb0afebebeff8379c20e7b751f3093ad11d1d96c1bd`.
 
-## 5. The constructed root has no polynomial slice
+## 6. The constructed root has no polynomial slice
 
 For every R=x*C(y)+B(y) with C nonconstant, no polynomial S satisfies
 J(R,S)=kappa in C*. This includes every cubic root constructed above,

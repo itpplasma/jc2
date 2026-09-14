@@ -105,7 +105,7 @@ For the infinite control in `pure-monomial-infinity-balance-countercontrol.md`,
 
 equation (4) becomes
 
-    M=7M*D*(7E*T'+2T*E'),
+    M_row=7M*D*(7E*T'+2T*E'),
 
 and hence (3) is
 
@@ -115,6 +115,23 @@ and hence (3) is
 The parenthesis is nonzero because it would otherwise make
 `(T^7E^2)'=0`. Thus the previous hostile control is the generic
 non-resonant outcome of the transport lemma, not an isolated expansion.
+
+More generally, retain the same pure-monomial shape but allow any positive
+one-step order `h` while keeping `delta=4M` and
+
+    D=T^2E^2,
+    S=1,
+    L=E,
+
+with coprime nonconstant `T,E`. Then (4) reduces to
+
+    M_row=7D*((3delta-5h)E T'+(delta-2h)T E').           (11)
+
+If this vanished, the logarithmic equation would have a pole at every root of
+`T` unless `3delta-5h=0`, and a pole at every root of `E` unless
+`delta-2h=0`. Both cannot hold for positive `delta`. Therefore the first
+intermediate row is nonzero for every positive `h` in this coprime
+pure-monomial family. The earlier row (10) is the specialization `h=M`.
 
 ## 5. Scope and next use
 
