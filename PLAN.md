@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 09:40 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:40 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -145,12 +145,17 @@ H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
     and Theorem 1: only (m,n)=(2j+1,3j+1) occur for gcd=16; a worker
     translates this into the chart and attacks (3.8) directly with the
     residue and pole tools; translation not yet performed, nothing
-    quoted-checked yet. Handoff to max (chris, 14 Sep 10:20): the d=4
-    chart has degrees 16m, 16n, so it is the gcd=16 corner; if the
-    translation confirms (2j+1, 3j+1), the m=3, n>=7 cases of T10 and of
-    H2(i) are off the milestone path and the next open case is (5,7);
-    until it lands (today), T10 for n=4,5 only. Every r-collapse draft
-    must pass the Abhyankar weight-(1,0) control (AGENTS.md).
+    quoted-checked yet. Handoff to max (chris, 14 Sep 11:40, replaces
+    10:20): the d=4 chart has degrees 16m, 16n, so it is the gcd=16
+    corner, and the (2j+1, 3j+1) table matches GGHV 2022 by direct
+    arithmetic (j=1: (3,4) degrees 48, 64; j=2: (5,7) degrees 80, 112);
+    but GGV's Theorem 1 sits on the same existential Proposition 4.7
+    automorphism that `ggv-normalization-dictionary.md` found
+    REFUTED-AS-STATED for Corollary 7.13, so the restriction does NOT
+    transfer to the literal chart as things stand (translation note in
+    review). T10 and H2(i) keep their full scope, every coprime (m,n),
+    m=3 for all n first. Every r-collapse draft must pass the Abhyankar
+    weight-(1,0) control (AGENTS.md).
     General m at d=4. State on 14 September, 04:40:
     (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
         (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
@@ -277,8 +282,13 @@ T7. Owner: max. Controls. Port the x=0 boundary gcd identity and the
     blacklisted
     transfer from the cusp-only attempts as controls into the chris notes;
     keep evidence classes.
-T8. Owner: the merging lane. Maintenance. Proof map rebuilt after every
-    graph change
+T8. Owner: the merging lane. Maintenance.
+    Status (chris, 14 Sep 10:35): gate runner with frozen digests
+    (`scripts/gate.py`, `scripts/frozen-checks.yaml`, graph-driven):
+    unchanged audited checkers are skipped, only changed inputs rerun,
+    the 25-minute oracles are frozen at their recorded logs; agent, end
+    expected today.
+    Proof map rebuilt after every graph change
     (`python3 docs/proof-map/build_proof_map.py --build` must report zero
     errors; the PDF is generated locally and is NOT tracked); every note
     has a checker; no status is promoted on `max`.
@@ -293,9 +303,14 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     the collapsed systems in python-flint (agent): replaces the Groebner
     runs, certificate = independently re-verified cascade transcript,
     regression on (3,n) for n=4..11; end expected today.
-    Status (chris, 14 Sep 09:40): user-level msolve/Singular/M2 environment
-    and a Slurm template on acluster and scluster (agent); the full (3,4)
-    and collapsed (3,7) mod-p runs go there (confirmation only).
+    Status (chris, 14 Sep 11:05): cluster CAS environment done: micromamba
+    env `cas` (python-flint, sympy, Singular 4.4.1, msolve 0.10.1 from
+    source; no Macaulay2 on conda-forge) identical on acluster and
+    scluster, Slurm pipeline in `controller-uniform/cas-pipeline/slurm/`
+    (`cluster-howto.md`, `submit_msolve.sh`, `fetch.sh`,
+    `check_msolve_result.py`); test job [-1] in seconds on both; in
+    flight on acluster, confirmation only: full (3,4) job 21750498
+    (24 h/800 GB), collapsed (3,7) job 21750499 (12 h/300 GB).
     CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
     (installed; `-t` threads, `-g 2` for the reduced basis mod p, char 0
     for Q) or Singular. Deliver a converter from every saved coefficient
