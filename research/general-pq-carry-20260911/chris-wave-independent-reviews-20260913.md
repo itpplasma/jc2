@@ -980,3 +980,15 @@ in `controller-uniform/reviews/`:
   positivity inequalities; (Res_j) for j >= 4 unsupported (smallest open
   (9,13), corrected from "j >= 5" at integration). Node
   direct-h2ii-family-pivots-uniform.
+
+## T11: checker independence for the (2,n) theorem (maintenance, 14 September)
+
+Sonnet package on the audited node direct-uniform-two-n-emptiness (status
+unchanged): the gate entry now runs the note's checker and six Groebner-free
+sections of the Opus review oracle (213 checks, no lane imports) with an
+`expect` regex on both success strings (the oracle never sets an exit code);
+review items B2 and B3 closed: `check_t11_two_n_independence.py` rebuilds
+M, N, B1, B0, T, D, R_h from the note's section 5 definitions and proves the
+pole-order comparison at n = 9, 11, 13 on all three b0 strata by exact
+symbolic limits (91 checks); one provenance paragraph added to the note.
+No independent review round (no new claim beyond the reviewer's own items).

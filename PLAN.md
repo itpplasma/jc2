@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 16:55 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 17:10 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -742,7 +742,9 @@ T10. Owner: chris (claimed 15:05 from max; Sonnet package; demoted to
     `s-coordinate-reduction.md` section 7); flag
     the three Lemma T weights (3,2), (2,1), (3,1) where the two-digit lemma
     is needed. No proof claimed.
-T11. Owner: chris (claimed 15:05 from max; Sonnet package).
+T11. DONE 14 Sep 17:10 (chris, Sonnet package): the gate runs the
+    checker plus six Groebner-free sections of the Opus oracle; review
+    items B2, B3 closed (`check_t11_two_n_independence.py`, n = 9, 11, 13).
     Checker independence for the audited (2,n) theorem: make
     `check_uniform_two_n_emptiness.py` import-free or accompany it by
     `controller-uniform/review_oracle_uniform_two_n_opus.py`, and extend
