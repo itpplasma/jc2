@@ -832,3 +832,19 @@ m=4,5,6; checker 79/79, 16 s. Result promoted to PROVED HERE at that
 scope (graph node direct-h2ii-general-m-endgame-leading-order); the
 equality-order endgame on R, which contains the gcd=16 family, stays
 OPEN.
+
+## ggv-b16-ode-opus-20260914.md (GGV (3.8), degree cascade and residue identity)
+
+14 September 2026. Author: Opus worker (packet ggv-b16-ode). Reviewer: GPT
+Luna, max effort, log `controller-uniform/reviews/ggv-ode-opus.md`. Verdict
+CONDITIONAL-PASS as a result about the GGV-normalized subsystem (q1(0)=mu3,
+q1'(0)=0, q1 monic, d>=2), d<=4 and the d=5, q4=0 charts as fixed exact
+computations; accepted in full: the factorised form (E1), the corrected third
+initial condition mu3 A''(0) = -6 mu1 (the reviewer's own residue
+computation), the residue identity mu0 = mu2 A''(0)/6 and mu3 mu0 = -mu1 mu2
+(E4), the all-d resonance argument (E5); the source's Section 3.1 example has
+mu0 = 2 (source error confirmed). Scope repair (normalized subsystem, monicity
+scaling, d=0,1 edge cases) applied at integration. Status stays OPEN: d=5 with
+q4 != 0 (mod-p probe only), d=6, general d. Graph node
+direct-ggv-b16-ode-cascade (status OPEN, checker gated as EXACT for the fixed
+cases).

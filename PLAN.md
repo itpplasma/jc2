@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:00 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:15 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -143,13 +143,16 @@ logs in `controller-uniform/reviews/`, recorded in the reviews note):
   residual set R (`h2ii-general-m-endgame-opus-20260914.md`,
   direct-h2ii-general-m-endgame-leading-order); its Sonnet predecessor's
   Lemma 1 (exact depression identity) and Lemma 2 (tied coefficients
-  nonzero for all m, n) accepted as proved in full.
+  nonzero for all m, n) accepted as proved in full;
+- GGV (3.8) on the normalized subsystem: the residue identity
+  mu0 = mu2 A''(0)/6, mu3 mu0 = -mu1 mu2 (GGV's unproved claim), the
+  corrected third initial condition, the all-d resonance structure, d<=4
+  and the d=5 charts with q4=0 as exact fixed computations
+  (`ggv-b16-ode-opus-20260914.md`, direct-ggv-b16-ode-cascade; its
+  terminal claim, emptiness for all d, is OPEN).
 
 In review (14 September; worker notes in chris worktrees, integrated to
 `main` with the review log when the review passes, not citable before):
-- GGV (3.8): the residue identity mu0 = mu2 A''(0)/6, mu3 mu0 = -mu1 mu2,
-  the corrected third initial condition, d<=4 exact, d=5 all charts but
-  one (`ggv-b16-ode-opus-20260914.md`, OPEN);
 - the descent ring of the shifted chart for any monic C and any B, and
   "descent forces C(y) = y^beta" (`h4-uniform-descent-support-opus-20260914.md`,
   AUTHOR PROOF, 31 checks);
@@ -211,7 +214,8 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     (its "does not transfer" finding was wrong: the literal-chart theorem
     has a tracked route); Opus replay reviewed CONDITIONAL-PASS 11:00,
     integrated as PROVED HERE at the literal-chart scope (section 2).
-    ODE: Opus note (section 2) in review; a Sonnet worker
+    ODE: Opus note reviewed CONDITIONAL-PASS 11:15, integrated with the
+    scope repair (normalized subsystem; section 2); a Sonnet worker
     produces exact Nullstellensatz certificates for d=5 (open chart), 6
     and, on the cluster, 7, 8, and the dictionary d = deg q1 <-> (m,n)
     from GGV's construction.
