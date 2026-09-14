@@ -2,12 +2,35 @@
 
 14 September 2026. Worker packet on technical package T4(b) (`PLAN.md`
 section 4, "T4. Finite systems for the next charts (feeds H5 and H3)"),
-slug `t4b-chart-polygon-14-15`, model Sonnet. **AUTHOR PROOF, review
-pending, at the scope stated below. No exclusion is claimed and no status
-of section 2/3 is promoted. JC2 remains OPEN.** Checker:
+slug `t4b-chart-polygon-14-15`, model Sonnet. **CONDITIONAL: on polynomial
+descent (F,G in A = C[x,y] cap C[r,w], i.e. P,Q not merely satisfying the
+rectangle bound but actually chart-polynomial -- see the Hypothesis in
+section 4) and on the single-root, shared-scalar branch of section 3 (see
+the Hypothesis in section 3), matching the conditional scope of
+chart-polygon-consequences.md at beta=3. No exclusion is claimed and no
+status of section 2/3 is promoted. JC2 remains OPEN.** Checker:
 `check_t4b_chart_polygon_14_15.py` (independent construction from the
 chart-map definitions, not from the closed-form claims of this note; runs
 under a minute).
+
+**Repaired 14 September** (Sonnet, repair packet, after GPT Luna review
+verdict FAIL): (1) section 4's row/vanishing statements now carry an
+explicit descent hypothesis F,G in A (previously used silently); the
+note's status is downgraded from AUTHOR PROOF to CONDITIONAL accordingly.
+(2) Section 5's lower-branch bound deg_w F=15m (and deg_w G=15n) is no
+longer inferred from the top form H alone; a new section 5.1 proves it
+from the corner's OTHER supporting half-plane (direction (3,-1):
+3a-b<=3m, a<=6m on the original exponents, and the Q analogue with n),
+and exhibits the monomial x^4 y^4 (beta=5, m=1) that satisfies the
+rectangle bound alone but violates the half-plane bound and produces a
+w-row (w^16) above the naive bound 15m -- exactly the reviewer's
+counterexample, now explained rather than excluded by fiat. (3) Section 3
+now states the single-root, shared-scalar branch as an explicit
+Hypothesis, not an unstated choice; section 6.2 is annotated accordingly.
+(4) Checker: new Part G checks the half-plane-bound supremum by direct
+lattice enumeration and reproduces the x^4 y^4 counterexample row from
+the chart-map definition. No other change; sections 1, 2, 6.1, 7 and the
+Controls are unchanged in substance.
 
 ```
 TERMINAL CLAIM: the analogue of chart-polygon-consequences.md for the
@@ -16,8 +39,9 @@ beyond-table-two.md: the chart map, chart total degree = corner weight,
 the leading forms (from that note's tables), the w-depths, the row
 bounds, the forced slices, and the smallest (m,n) chart system written
 explicitly with its parameter count; every statement proved from the
-chart map and the corner data, every finite check an instance. No
-exclusion claimed.
+chart map and the corner data, CONDITIONAL on F,G in A (polynomial
+descent, section 4) and on the single-root shared-scalar branch
+(section 3); every finite check an instance. No exclusion claimed.
 
 ESTABLISHED (used, all audited): the chart-degree identity
 deg_(r,w) Fchart = v_(beta+1,-1)(P) for the alpha=1 chart r=xC(y)+B(y),
@@ -72,14 +96,29 @@ elementary proof valid for every beta,m,n); C(y)=y^beta is a chart
 hypothesis, not proved for these corners (H4/H6); "ordinary = primitive"
 is false for the (1,5) lower corner and is not assumed there; a forced
 coefficient is not a Keller-pair existence claim; no promotion of any
-status in section 2/3 of PLAN.md.
+status in section 2/3 of PLAN.md; F,G satisfying the (beta+1,-1)-rectangle
+bound does NOT by itself put F,G in C[r,w] (descent must be stated,
+section 4's Hypothesis) -- repaired, previously used silently (Luna
+review, item 1); deg_w F = D'm does NOT follow from the top form H alone
+when D' is not beta -- a lower-total-degree monomial can carry a larger
+w-exponent unless the (3,-1) half-plane bound is used or all rows are
+retained (section 5.1) -- repaired, previously inferred from H alone
+(Luna review, item 2); the leading form R^m with one shared scalar
+lambda_0 across the m-fold product is a normalization choice (the source
+factorization carries independent nonzero scalars in general), not a
+proved consequence of the T2 tables -- repaired, now an explicit
+Hypothesis (section 3, Luna review, item 3).
 
 CHECK: check_t4b_chart_polygon_14_15.py builds the chart map from its
 own definition (not from this note's closed forms), substitutes the T2
 face polynomials, and independently re-derives every closed form
 (leading forms, Jacobian weight, generators, forced antidiagonal,
 parameter counts) by direct SymPy expansion; predictions stated in its
-header; under a minute; no Groebner basis, no run over 60 s.
+header; under a minute; no Groebner basis, no run over 60 s. New Part G
+(this repair) enumerates the (a,b)-lattice under the half-plane bound to
+recompute its supremum 15m independently of section 5.1's algebra, and
+recomputes the chart image of x^4 y^4 (beta=5) from the chart-map
+definition to reproduce the reviewer's w^16 counterexample row.
 ```
 
 ## 1. The chart map for beta = 4 and beta = 5
@@ -134,6 +173,23 @@ re-derived here in the (t,w) form (2) that section 6 below uses.
 
 ## 3. Leading forms at the (1,4) and (1,5) corners
 
+**Hypothesis (single-root, shared-scalar branch).** ggv-corner-tables-
+beyond-table-two.md's quartic and quintic face tables list several
+multiplicity partitions of the face polynomial R (a product of distinct
+linear-in-Z factors with independent nonzero scalars is possible for
+every partition other than the top one); what follows uses only the
+partition "(beta)" (a single root, full multiplicity beta) and, for
+general GGV exponent m, takes R^m literally, i.e. every one of the m
+factors carries the SAME scalar lambda_0. This is a restriction, stated
+here and not derived: the source factorization of P's leading term is
+not shown to force a single shared scalar across the m copies (repair of
+Luna review item 3; the alternative, not carried out here, is to list
+every permitted partition of the T2 tables and track its own,
+generally distinct, scalars). Sections 3, 6.2 and 7 are conditional on
+this Hypothesis; the (1,3) chart's own forced triple root is the
+beta=3 instance of the same restriction, not a proof that it holds in
+general.
+
 From ggv-corner-tables-beyond-table-two.md's tables, using the
 single-root stratum of each face family (partition "(beta)", listed
 first in each table, unconstrained by any parameter equation -- the
@@ -184,15 +240,34 @@ J_(r,w)(F,G)*J_(x,y)(r,w), hence J_(r,w)(F,G) = kappa/J_(x,y)(r,w) =
 -kappa*w^(beta-2). For beta=3 this is -kappa*w, the (1,3) chart's own
 identity; for beta=4 it is -kappa*w^2; for beta=5, -kappa*w^3.
 
-**Consequence.** With deg_w F=D'*m, deg_w G=D'*n (D'=beta for the two
-ordinary corners; D'=15 for the (1,5)-lower corner, section 5), J has
-w-degree <= D'*(m+n)-1, i.e. D'*(m+n) rows w^0,...,w^(D'(m+n)-1); exactly
-one row, w^(beta-2), must equal the constant -kappa, and every other row
-must vanish identically as a polynomial in r. At beta=3 the nonzero row
-is w^1 (matches (1,3)); at beta=4 it is w^2, one row higher; at beta=5
-it is w^3, two rows higher; it never coincides with the top face rows
-(which live at w-degree D'*m to D'(m+n)-1, always above beta-2 for
-m,n>=1).
+**Hypothesis (descent).** Section 2 shows that a monomial x^a y^b maps,
+under the substitution (1), to the Laurent monomial-times-polynomial
+w^(a(beta-1)-b)(t+c)^a; the rectangle bound v_(beta+1,-1)<=p alone does
+NOT force a(beta-1)-b>=0 for every monomial, so the chart image of a
+general P satisfying only that rectangle bound is a Laurent polynomial
+in w, not a polynomial. Everything below (the row/vanishing system, the
+w-depths of section 5, the forced antidiagonal of section 6.2) requires
+the stronger hypothesis F, G in C[r,w], equivalently P, Q in the descent
+ring A = C[x,y] cap C[r,w] (h4-uniform-descent-support-
+opus-20260914.md, Theorem 3 identifies A for C=y^beta, B=-c*y; its
+Proposition 4 gives a Taylor criterion for a given F to be a chart image,
+but neither theorem puts an arbitrary P with this rectangle bound and
+this top face into A). Whether an actual Keller pair descends this way
+at these corners is the same open H4/H6 question as the chart hypothesis
+itself (section 1); this note's status is CONDITIONAL on this Hypothesis
+throughout sections 4-7 (repair of Luna review item 1, previously used
+without being stated).
+
+**Consequence (conditional on the descent Hypothesis above).** With
+deg_w F=D'*m, deg_w G=D'*n (D'=beta for the two ordinary corners; D'=15
+for the (1,5)-lower corner, proved from the half-plane bound in section
+5.1, not from the top form alone), J has w-degree <= D'*(m+n)-1, i.e.
+D'*(m+n) rows w^0,...,w^(D'(m+n)-1); exactly one row, w^(beta-2), must
+equal the constant -kappa, and every other row must vanish identically
+as a polynomial in r. At beta=3 the nonzero row is w^1 (matches (1,3));
+at beta=4 it is w^2, one row higher; at beta=5 it is w^3, two rows
+higher; it never coincides with the top face rows (which live at
+w-degree D'*m to D'(m+n)-1, always above beta-2 for m,n>=1).
 
 ## 5. w-depths and row bounds (PROVED HERE)
 
@@ -208,13 +283,69 @@ w-row, from section 3's product expansion, exactly as (1,3)'s H has
 deg_w=3): hence
 
     deg_w Fchart = beta*m,   deg_w Gchart = beta*n     (ordinary corners),
-    deg_w Fchart = 15*m,     deg_w Gchart = 15*n        ((1,5) lower corner),
+    deg_w Fchart = 15*m,     deg_w Gchart = 15*n        ((1,5) lower corner,
+                                                          proved in 5.1, NOT
+                                                          from H alone),
 
 the second line because H=c_0*r^6*w^15 there has all of its total degree
 21 concentrated in a single monomial with w-share 15/21=5/7, not
 beta/(beta+1)=5/6; the two corners are genuinely different shapes in the
 same chart (checker Part B reports both w-degrees from direct
-expansion).
+expansion). For the two ordinary corners, deg_w H=beta bounds every
+monomial's own contribution because every monomial (a,b) of the face
+also lies on the SAME line (beta+1)a-b=p (the face is defined by that
+single line, section 3), so its own w-degree beta*a-b is pinned by a
+alone there; this argument does not transfer to the (1,5)-lower corner,
+where the ordinary-degree face already occupies a range of a-values
+(m<=a<=6m, section 3) and the corner's OWN supporting direction is
+(3,-1), not (beta+1,-1) -- (5.1) below supplies the bound that (3) alone
+cannot (Luna review item 2: "deg_w F=15m from H alone" was the
+unsupported inference; H pins only the single point a=6m, not the whole
+w-degree of F).
+
+### 5.1 The half-plane bound for the (1,5) lower corner (PROVED HERE, conditional on the stated support hypothesis)
+
+**Hypothesis (support).** The corner A0=(6,15) has its OWN supporting
+direction (3,-1) (ggv-corner-tables-beyond-table-two.md's own label for
+this corner, section 3 above); every monomial (a,b) of P at this corner
+satisfies
+
+    3a - b <= 3m,        a <= 6m,                                      (3')
+
+(and the Q-analogue 3a-b<=3n, a<=6n for Q), the OTHER edge of the local
+Newton polygon, complementing the rectangle bound 6a-b<=21m of section 2.
+This is a support hypothesis inherited from the corner's polygon shape,
+not re-derived from ggv-corner-tables-beyond-table-two.md here; it is
+consistent with the face itself, whose points (a,b)=(m+k,3k),
+0<=k<=5m (section 6.2) all satisfy 3a-b=3m with equality and a in
+[m,6m].
+
+**Claim.** Under (3'), every term r^i w^j of Fchart (0<=i<=a<=6m for the
+monomial it comes from) has j<=15m; equality is attained only at the
+face vertex (i,j)=(6m,15m).
+
+**Proof.** By (2), a monomial (a,b) contributes r-powers i=0,...,a with
+w-power j=4a-b+i (beta-1=4), maximized over its own i-range at i=a,
+giving j<=5a-b (the top-term value for that monomial; every i<a gives a
+strictly smaller j, since j increases with i). By (3'), b>=3a-3m, so
+5a-b <= 5a-(3a-3m) = 2a+3m. Since a<=6m, 2a+3m <= 12m+3m = 15m. Equality
+forces a=6m and b=3a-3m=15m, i.e. the single point (6m,15m), which is
+the face vertex of section 3 (checker Part G1: verified by direct
+enumeration of the integer lattice {(a,b): 0<=a<=6m, b>=max(0,3a-3m)}
+for m=1,2,3, independent of this algebra).
+
+**The bound is load-bearing: a counterexample without it.** The monomial
+x^4 y^4 (beta=5, so a=4, b=4, take m=1) satisfies the section-2 rectangle
+bound alone (6*4-4=20<=21=21m) -- it is a strictly-lower-total-degree
+monomial than the face (total chart degree 20<21) -- but violates (3')
+(3*4-4=8 > 3=3m). Its own chart image top term is r^4 w^16 (by (2) at
+i=a=4: j=4*4-4+4=16), i.e. it produces a nonzero row at w^16, ABOVE the
+bound 15m=15 that (3') gives. This is exactly the reviewer's oracle
+example (deg_w F=5, m=1, extra term a*x^4*y^4 giving row w^16=a*r^4):
+the rectangle bound of section 2 alone never excluded this monomial: an
+argument that reads deg_w F=15m off the top form H alone, without (3'),
+is refuted by it (checker Part G2 reconstructs r^4 w^16 from the chart
+map definition, not from this formula).
 
 ## 6. Forced slices: the descent-ring generators and a forced antidiagonal
 
@@ -341,28 +472,41 @@ set arithmetic on the (i,j) lattice, independent of the closed formula.)
 
 New here, for the (1,4) and (1,5) charts specifically: the total-degree
 identity instantiated with the T2 face data (section 2-3), the general
-Jacobian weight beta-2 and the resulting single nonzero row (section 4),
-the row bounds (section 5), the explicit descent-ring generators at
-beta=4,5 (section 6.1), a forced antidiagonal proved in full generality
-(section 6.2, not merely asserted by analogy), and the explicit smallest
-system with parameter counts (section 7). Not established: that
-C(y)=y^beta actually holds for an actual Keller pair at these corners
-(H4/H6, open beyond d=4); any row-by-row proportionality analogous to
-chart-polygon-consequences.md section 4 (not attempted -- it would need
-the second-highest row of the beta(m+n)-row system, not derived here);
-any exclusion of a Keller pair at these corners; the deeper
-root-projection/high-row normal form of uniform-chart-reduction-and-n5-
-witness.md, which remains beta=3-specific.
+Jacobian weight beta-2 and the resulting single nonzero row (section 4,
+now with its descent hypothesis stated), the row bounds (section 5,
+including the proved half-plane bound of 5.1 for the lower corner), the
+explicit descent-ring generators at beta=4,5 (section 6.1), a forced
+antidiagonal proved in full generality (section 6.2, not merely asserted
+by analogy, and now marked as conditional on the section-3 single-root
+Hypothesis), and the explicit smallest system with parameter counts
+(section 7). Not established: that C(y)=y^beta actually holds for an
+actual Keller pair at these corners (H4/H6, open beyond d=4); that an
+actual Keller pair's P,Q satisfy the descent Hypothesis of section 4 or
+the support Hypothesis (3') of section 5.1; that the single-root
+shared-scalar branch of section 3 is the only one the T2 tables permit;
+any row-by-row proportionality analogous to chart-polygon-consequences.md
+section 4 (not attempted -- it would need the second-highest row of the
+beta(m+n)-row system, not derived here); any exclusion of a Keller pair
+at these corners; the deeper root-projection/high-row normal form of
+uniform-chart-reduction-and-n5-witness.md, which remains beta=3-specific.
 
 ## First gap
 
-The only place this note stops short of a complete argument: the second
+The load-bearing gap this note stops short of closing: the second
 forced-slice computation for the (1,5) lower corner (A0=(6,15)), which
 needs the row structure of the OTHER edge of that face
-((m+k,3k), 0<=k<5m) and is not built here (sections 6.2, 7). Everything
-else (sections 1-6.1, and the ordinary-corner half of section 6.2/7) is
-a complete, self-contained proof from the chart map and the cited
-corner data.
+((m+k,3k), 0<=k<5m) and is not built here (sections 6.2, 7); this is
+unchanged by the repair. Three further restrictions are now named
+explicitly as Hypotheses rather than left implicit (the repair itself):
+polynomial descent F,G in A (section 4), the (3,-1) support bound (3')
+for the lower corner (section 5.1), and the single-root shared-scalar
+branch (section 3) -- none of these is proved for an actual Keller pair,
+so the note's status is CONDITIONAL on all three, not merely on the
+open first gap above. Sections 1-2, 4's Jacobian claim, 5's row bound
+(3), 5.1, and 6.1 are complete, self-contained proofs from the chart map
+and the cited corner data once those three Hypotheses are granted; the
+ordinary-corner half of section 6.2/7 is likewise complete conditional
+on them.
 
 ## Controls
 

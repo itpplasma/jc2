@@ -28,6 +28,16 @@ Part E: [r^i] F_(h*+i) = (-lam)**(beta*m) * C(m,i) * c**(m-i),
 Part F: the free-parameter counts of the note's section 7, recomputed by
   direct (i,j)-lattice set arithmetic, match p*(p+1)/2-m (ordinary
   corners) and (p+1)*p/2 (the (1,5) lower corner) at (m,n)=(2,3).
+Part G (added in the 14 September repair, Luna review item 2): for
+  beta=5, m in {1,2,3}, the (3,-1) half-plane bound (3a-b<=3m, a<=6m) on
+  the ORIGINAL exponents gives sup(5a-b) = 15m over the integer lattice
+  {(a,b): 0<=a<=6m, b>=max(0,3a-3m)}, by direct enumeration (G1),
+  matching section 5.1's algebra independently. Without that bound (only
+  the weaker rectangle bound 6a-b<=21m, section 2), the monomial x^4 y^4
+  (beta=5, a=4, b=4) is admissible (6*4-4=20<=21) but produces chart-image
+  top term r^4 w^16 with w-exponent 16 > 15*1 -- reconstructed here from
+  the chart-map definition, not from the note's formula (G2) -- while
+  violating the half-plane bound itself (3*4-4=8 > 3).
 
 No Groebner basis; no run over 60 s; no repository files imported.
 """
@@ -177,5 +187,34 @@ for name, p, mm, hstar, ordinary, expect in cases:
     formula = (p * (p + 1) // 2 - mm) if ordinary else ((p + 1) * p // 2)
     ok(fp == formula, f'F: {name} matches closed formula')
 print('PASS Part F: parameter counts at (m,n)=(2,3), all three corners')
+
+# ---------------- Part G: half-plane bound (repair, Luna review item 2) ----
+# G1: sup(5a-b) over the (3,-1) half-plane lattice equals 15m, by direct
+# integer enumeration (independent of section 5.1's algebraic argument).
+beta = 5
+for m in (1, 2, 3):
+    best = None
+    for a in range(0, 6 * m + 1):
+        bmin = max(0, 3 * a - 3 * m)
+        j = 5 * a - bmin
+        if best is None or j > best:
+            best = j
+    ok(best == 15 * m, f'G1: beta=5 m={m} sup(5a-b) under (3a-b<=3m,a<=6m) is 15m')
+print('PASS Part G1: half-plane-bound supremum 15m, direct lattice enumeration, m=1,2,3')
+
+# G2: without the half-plane bound, x^4 y^4 (beta=5) gives a w-row above
+# 15m*1=15, reconstructed from the chart-map definition, and it violates
+# the half-plane bound itself.
+beta = 5
+a_ex, b_ex = 4, 4
+m_ex = 1
+ok(6 * a_ex - b_ex <= 21 * m_ex, 'G2: x^4y^4 satisfies the rectangle bound 6a-b<=21m')
+ok(3 * a_ex - b_ex > 3 * m_ex, 'G2: x^4y^4 VIOLATES the half-plane bound 3a-b<=3m')
+img = chart(x**a_ex * y**b_ex, beta)
+d, top = top_total(img)
+ok(d == 20, 'G2: x^4y^4 chart image has total degree 20 (< corner weight 21)')
+ok(s.expand(top - r**4 * w**16) == 0, 'G2: x^4y^4 chart image top term is r^4 w^16')
+ok(16 > 15 * m_ex, 'G2: the resulting w-exponent 16 exceeds the naive bound 15m')
+print('PASS Part G2: x^4 y^4 reproduces the reviewer w^16 counterexample from the chart map')
 
 print(f'PASS: {checks} exact checks; no exclusion asserted; JC2 remains OPEN.')
