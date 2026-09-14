@@ -218,7 +218,7 @@ is claimed; integration and its gate belong to the controller.
 This section narrows actual b!=0 solutions; it is not just a presentation.
 
 **Lemma 3 (a nonzero residual coefficient).** The coefficient of m^2 in
-S_(2d), equivalently its restriction to p_1=...=p_(d-2)=0, is
+S_(2d) is the following K; on p_1=...=p_(d-2)=0 one has S_(2d)=K m^2:
 
  K(theta)=-3(theta-1)(9theta^3-8theta^2+1)
              / (2(2theta-1)(3theta-2)^2).                  (10)
@@ -319,3 +319,78 @@ no parameter is inverted in the construction. The two leading roots
 enter (10) through both real values theta=+-sqrt(d/3); nonzero complex
 lower coefficients were never treated as positive. All earlier hostile
 controls retain the exact scopes stated above. No status is promoted.
+
+## 6. Continuation A2: the pole budget after the support cut
+
+**AUTHOR PROOF, unreviewed**, for full normalized solutions with m=c=0,
+b!=0, using the reviewed C2 rational identity and its origin lemma.
+Write q=y^k H(y), H(0)!=0, k>=2, D=deg H=d-k. In chart notation
+q0=x f and the same rational function is
+
+ T=q'/q-2xy f'/q^2.
+
+C2 gives T=O(y^(2k-2)) at zero, T=theta/y+O(y^-2) at infinity,
+and no finite poles outside the nonzero roots of q, each of order at
+most twice its multiplicity. Thus T=N/H^2 with
+
+ N!=0, deg N<=2D-1, ord_0 N>=2k-2.
+
+**Theorem 7.** Every such solution has d>=2k. More precisely, its total
+finite pole order is at least 2k-1. Hence all profiles with
+2 ord_0 q>deg q are excluded, without any two-monomial hypothesis.
+
+Proof. The two bounds on N give 2k-2<=2(d-k)-1, or 4k<=2d+1;
+integer d,k give d>=2k. With the reduced denominator instead of H^2,
+the same argument says its degree is at least 2k-1. QED.
+
+For the cyclic-support solutions left by Corollary 5, write instead
+q=y^k H(z), z=y^r, H monic of degree L, H(0)!=0. Here r>=3 is odd,
+s=(2k-1)/r is a positive odd integer, and d=k+rL. Homogeneity of
+Theorem 2 gives A=yU(z); the C2 identity then gives
+T=y^(r-1)tau(z). The same argument, now on the z-line, gives
+
+ tau=N(z)/H(z)^2, deg N<=2L-1, ord_0 N>=s-1,
+ s<=2L-1, equivalently 4k+r-1<=2d.                        (16)
+
+Indeed tau~theta/z at infinity and the origin order follows by dividing
+T=O(y^(2k-2)) by y^(r-1); parity strengthens s<=2L to s<=2L-1.
+This keeps multiple roots of H; the map y->z is unramified at them.
+
+**Corollary 8 (extremal labels).** If s=2L-1, all nonzero H roots are
+contacts, except possibly ONE simple root of H at which A also has a
+simple root. No regular root is allowed.
+
+Proof. The reduced denominator of tau has degree at least s=2L-1.
+Relative to H^2, a contact of multiplicity a loses no pole order, a
+simple A root loses 2a-1, and a regular root loses 2a, by C2's full
+trichotomy and nonzero leading principal part. The total loss is at
+most one, which proves the assertion, including every multiplicity. QED.
+
+The final checker gave **143 PASS, 0 FAIL in 28.991 s**. Rational controls
+attaining the degree bounds are retained; they are NOT full solutions.
+The origin indicial coefficient is also re-derived symbolically. Its
+first test required the same expanded-difference comparison correction
+as the A1 resultant; the underlying identity did not fail.
+
+A different trial used the d-1 lowest-weight S rows as a possible
+complete intersection, whose predicted last quotient weight is
+(d-1)(2d-1)-1. At d=3 these rows give b^2 membership at both roots;
+at d=4 their weight-21 matrix has full rank 36 at the negative lambda
+root (hence also at its Galois conjugate). The combined exact exploration
+hit its local time cap later; it is not part of the <58 s delivery checker.
+No assertion about larger d, or a uniform regular sequence, follows.
+
+**Exact T9 request, not run here:** at d=7 form (6)--(7) over the quadratic
+root field and test the six rows S_9,...,S_14 for full homogeneous ranks
+in weights 78,...,84 (variables of weights 1,2,3,4,5,7). Return either
+replayable characteristic-zero certificates or a nonzero common zero.
+Also request a b^6 certificate at weight 78 from ALL S_4,...,S_14.
+This distinguishes the proposed smaller-row mechanism from full Res_6;
+a nonzero zero of the six rows alone would not falsify Res_6.
+
+### First gap and controls after A2
+
+No proof here covers arbitrary support gcd 1 or 2, or all multi-term
+m=c=0 profiles satisfying (16). The global Res_j implication is still
+unproved. Both roots, every zero stratum and every contact multiplicity
+were retained; d=3 and b=0 controls stay outside Theorem 7's exclusion.

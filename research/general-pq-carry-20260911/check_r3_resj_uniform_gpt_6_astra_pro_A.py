@@ -101,8 +101,8 @@ def pow_recurrence(f,a,N):
 
 
 def moment_checks():
-    # Nonzero values for EVERY allowed lower mode. z=2 and z=3 test all
-    # Laurent coefficients without imposing equations or inventing solutions.
+    # Nonzero values for EVERY allowed lower mode, evaluated at z=2 and z=3.
+    # These dense samples are not a coefficientwise symbolic proof.
     for j in (2,3,4,5):
         m,n=2*j+1,3*j+1
         N=m+n-1
@@ -308,6 +308,52 @@ _previous_main=main
 
 def main():
     pivot_checks();moment_checks();residual_checks();controls();support_checks()
+    signal.alarm(0)
+    print(f'{PASS} PASS, 0 FAIL; {time.monotonic()-START:.3f} s')
+
+
+# A2 predictions: proper rational T forces d>=2k; cyclic support strengthens
+# this to 4k+r-1<=2d. At s=2L-1 at most one unit of pole cancellation is allowed.
+# Rational controls attain the bound but MUST NOT be called full solutions.
+def pole_budget_checks():
+    z,t,b=S.symbols('z t b')
+    n=S.symbols('n',integer=True,positive=True)
+    # Local origin coefficient, independently in E/y^2 before q can enter.
+    # U=b+eps*y^n: its coefficient is b*eps*(2-4n).
+    eps,X=S.symbols('eps X')
+    U=b+eps*X
+    local=S.expand(2*U*U-4*U*n*eps*X-2*b*U)
+    check('origin indicial coefficient symbolic',S.expand(local.coeff(X)-b*eps*(2-4*n))==0)
+    for k in range(2,7):
+        H=Y**k+Y+2
+        T=Y**(2*k-2)*(Y+1)/(H*H)
+        check(f'proper pole-budget saturation control k={k}',
+              S.limit(Y*T,Y,S.oo)==1 and
+              S.limit(T/Y**(2*k-2),Y,0)==S.Rational(1,4))
+    for L in range(1,5):
+        ss=2*L-1
+        H=z**L+z+3
+        # If L=1 the leading coefficient of H is 2; keep it monic.
+        H=H/S.Poly(H,z).LC()
+        tau=z**(ss-1)*(z+1)/(H*H)
+        check(f'cyclic rational equality control L={L}',
+              S.limit(z*tau,z,S.oo)==1 and
+              S.limit(tau/z**(ss-1),z,0)!=0)
+    for r in (3,5,7,9):
+        for L in range(1,5):
+            for ss in range(1,2*L+4,2):
+                k=(r*ss+1)//2;d=k+r*L
+                assert (ss<=2*L-1)==(4*k+r-1<=2*d)
+    check('cyclic inequality index conversion',True)
+    # Degree-one local zero strata: deficit 0=contact, 1=simple A root,
+    # 2=regular. For higher multiplicity the latter deficits only increase.
+    check('one-unit pole-deficit classification',all(
+        (2*mult-1<=1)==(mult==1) and 2*mult>1 for mult in range(1,8)))
+
+
+def main():
+    pivot_checks();moment_checks();residual_checks();controls()
+    support_checks();pole_budget_checks()
     signal.alarm(0)
     print(f'{PASS} PASS, 0 FAIL; {time.monotonic()-START:.3f} s')
 
