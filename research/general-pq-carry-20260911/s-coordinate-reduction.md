@@ -198,3 +198,23 @@ with a finite case split on (z, r_0, ...) whose end is kappa = 0. The n=4
 computation is the complete version of this cascade for one n; the
 uniform write-up of the remaining steps is the open half (ii) of H2.
 
+## 7. Automatic top-weight tables for n=4 and n=5 (14 September, 05:10)
+
+`controller-uniform/m3-weight-tables/auto_table_ring.py n` computes the
+full Jacobian identity J(F,P_n+lower modes)+kappa(r+w) in ring arithmetic
+from the 57-coefficient form (167 coefficient equations at n=4, 196 at
+n=5) and walks the weights of the table of
+`m3-weighted-collapse-and-pole-endgame.md` section 3, forcing a
+coefficient to zero whenever the top-weight equation is a nonzero constant
+times a power of it. Both n give the same first six forced zeros in the
+same order, v11, x9, z8, u7, y5, v10 (exponents differ: v11^2, x9^2,
+z8^2 or z8^3, u7^3, y5^3 or y5^4, v10^2), and then stop at the pair
+w4, x8, where two equations are needed: at n=4 the top equations are
+5w4^4+36w4^2x8+54x8^2 and w4 x8(w4^2+9x8), at n=5 they are
+w4^4+9w4^2x8+27x8^2 and w4 x8(w4^2+18x8); in both cases the only common
+zero is w4=x8=0, as the cube-face lemma at (4,3) states. This is the
+T10 evidence that the ordinary cube cuts are n-independent in their
+conclusions while their equations are not; logs in the same directory.
+The n=3 exclusions here are equations of the actual identity, so they
+hold for the lower modes as well.
+
