@@ -42,18 +42,32 @@ CERTIFICATE VERIFIED: sum c_i f_i == 1
 | d6_chart5_system.ms | 965 | 87702436fff807bf13e9ae0f492a8d58c7062392a40dcaf8b151e42eec23714f |
 | d6_chart5_cofactors.txt | 8650 | e8c744a7870523e662339bb51fcb0c0416b16aabf8cb0eeb6d7ea4c53100cdab |
 
-Missing on purpose, not silently dropped (see the note's "First gap" and
-"Cluster jobs" sections): `d5_chart0_*` (the packet's FIRST GAP, `q4 != 0`),
-`d6_chart0_*` (`c5=1`), `d6_chart1_*` (`c4=1`), `d8_chart0_*` (`c7=1`) --
-Singular `liftstd` did not finish locally in 60 s on any of these (all are
-the lowest-weight / most-generic chart of their d); cluster jobs were
-submitted (job ids in the note) and had not completed at the packet's time
-box. `msolve` char 0 already confirms the unit ideal for all four (wall
-times in the note) -- a real, reproducible fact, but per
-`../../controller-uniform/cas-pipeline/cas-pipeline-howto.md` ("What `[-1]`
-means") not by itself a certificate object.
+## Repaired 14 September 2026 (packet ggv-ode-certs-repair, Sonnet)
 
-Scope. These four certificates say nothing about d != 6, about the other two
-d=6 charts, or about the repository's own literal chart (the GGV-to-repo
+`d5_chart0_system.ms`, `d6_chart0_system.ms`, `d6_chart1_system.ms` and
+`d8_chart0_system.ms` are now ARCHIVED here -- the exact input regenerated
+byte-for-byte by `chart_system(d,chart_index)` in
+`../../check_ggv_b16_ode_certificates.py` (unchanged since the 14 September
+note) and self-consistency checked against that rebuild by the checker's
+`verify_archived_system()`. None of the four has a cofactor file: their
+Singular 4.4.1 `liftstd` cluster jobs were still **RUNNING** when this
+repair was committed (30-37 min elapsed of a 6-12h budget; see the note's
+"Cluster jobs" table for job ids). Archiving the input is NOT a certificate
+and does NOT decide emptiness by itself; the char-0 msolve `[1]` result
+already in the note remains a real, reproducible fact but, per
+`../../controller-uniform/cas-pipeline/cas-pipeline-howto.md` ("What `[-1]`
+means"), not a certificate object on its own. These four charts are
+reported PENDING in the note and the checker, not decided.
+
+| file | bytes | SHA256 |
+|---|---|---|
+| d5_chart0_system.ms | 3010 | 4243eb8059478926d722fdfdd42325f9e9c815d0574961c7c9de68ecad22eebe |
+| d6_chart0_system.ms | 5296 | 2a4292d6c46efb54b4abc78dfd76d6bd52954a39bfe6527dd77c13fc8a297278 |
+| d6_chart1_system.ms | 3649 | ca550cddf27de0d74a8a6eeb3edee8604949d8a7b41d24c934f84fa822f5f81c |
+| d8_chart0_system.ms | 13030 | 3bc48d85da3c2f8a7ba0b04e45adac0ea34db02466396d7f12d84dca21a2410e |
+
+Scope. The four d=6 CERTIFIED charts (2-5, above) say nothing about d != 6,
+about the two d=6 charts still pending, about d=5 or d=8 (evidence-only, no
+certificate), or about the repository's own literal chart (the GGV-to-repo
 Newton-polygon translation is a separate, still-open bridge: see the note's
 Section 6 "Scope caveat").
