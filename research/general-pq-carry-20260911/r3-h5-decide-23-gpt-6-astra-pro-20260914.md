@@ -1,505 +1,355 @@
-# R3-H5: the unique Newton edge and the exact order-27 stratum
+# R3-H5: emptiness of the marked (2,3), d=6 Laurent system
 
-14 September 2026. GPT-6 Astra Pro. **OPEN: the complete decision.**
-**AUTHOR PROOF, unreviewed:** every solution of the specified marked system
-has exactly `ord_(u-lambda)(f_11)=27`. All b-orders except 12 are excluded.
-No complete emptiness certificate, solution, or status promotion is claimed.
-Continuation of `d94af78d4f4bdd686b693b20edd561949972fcb3`; branch base
+14 September 2026. GPT-6 Astra Pro. **AUTHOR PROOF: complete at the fixed
+system below, unreviewed.** No claim about other corners or unrestricted JC2.
+Continues `640f4a13328cf79780e2a4024c6f7a9d5acc72aa` and `d94af78` on
+`worker/r3-h5-decide-23-gpt-6-astra-pro-20260914`, originally off
 `chris@00bccfb3d283f8450b05c0f2bdab99510fd2cc56`.
 
 ## Working packet
 
-TERMINAL CLAIM: decide H5 (12)-(13) at (m,n)=(2,3), d=6, with the ENTIRE
-positive-end support, both faces, every coefficient stratum, and
-c*lambda*kappa != 0; a full certificate or a full supported solution.
-ESTABLISHED: H5 sections 1-5 at the integrated fixed-case scope; U3 sections
-2-5 and `controller-uniform/reviews/u3-astra-opusreview.md`. The support and
-faces, including the p=4m -> 6m rescaling, are explicit hypotheses here.
-FIRST GAP: the order-27 equality stratum of section 6; the Newton/source
-conditions are necessary, not sufficient for all eighteen residual rows.
-FALSIFIER: a supported solution; a missed Newton path, homogeneous kernel,
-zero coefficient, negative row, or sixth-root mode.
-FORBIDDEN INFERENCES: generic saturation by b; polynomial-only moments;
-local regularity as descent; a finite necessary graph as terminal emptiness;
-using kappa=0 controls in a theorem whose source is a nonzero constant.
-CHECK: `check_r3_h5_decide_23_gpt_6_astra_pro.py`, SymPy with a pinned baseline,
-18-row rebuild, source operator from derivatives, two finite-graph oracles,
-explicit q^3 certificate, all b-stratum controls; no Groebner computation.
+TERMINAL CLAIM: H5 (12)-(13), including the entire marked support and both
+faces, has no solution over C at (m,n)=(2,3), d=6, with c*lambda*kappa != 0.
+ESTABLISHED: H5 sections 1-5, at the integrated fixed-case scope, and U3
+sections 2-5 with their named reviews. The p=4m -> 6m rescaling of the
+Type-II support/face input is an explicit hypothesis, NOT a coverage theorem.
+FIRST GAP: none in the argument below; independent review remains pending.
+FALSIFIER: a missed Newton edge, rational kernel, source-equality case, or
+formal germ of section 4 with A=2,m=2,...,5 or A=4,m=1.
+FORBIDDEN INFERENCES: generic saturation by b; dropping modes or negative
+rows; local regularity as polynomial descent; homogeneous leading bracket
+at source equality; finite computation as an unrestricted theorem.
+CHECK: `check_r3_h5_decide_23_gpt_6_astra_pro.py`: standalone SymPy, all 18
+source-defined residual rows, independent graph and local-slope oracles,
+formal-coordinate jets, density transport and explicit terminal cofactors.
 
-## 1. The unchanged system and sourced prefix
+## 1. The unchanged system
 
-H5 denotes `h5-laurent-d6-gpt-6-astra-pro-20260914.md`; U3 denotes
-`u3-h5-residual-23-gpt-6-astra-pro-20260914.md`. Their source support is
-E_h={(a,b)>=0: 2a-b<=6h, 2b-3a<=6h}, h=2,3, with prescribed faces
-[x^3(xy^2-lambda)^15]^h and [y(x^2y^3-c)^2(x^2y^3-4c)]^(3h).
-Under x=u*v^2, y=v^-1, the exact marked coefficient ranges are
+H5 means `h5-laurent-d6-gpt-6-astra-pro-20260914.md`; U3 means
+`u3-h5-residual-23-gpt-6-astra-pro-20260914.md`. The support and faces are
+
+    E_h={(a,b) in Z_>=0^2: 2a-b<=6h, 2b-3a<=6h}, h=2,3;
+    [x^3(xy^2-lambda)^15]^h,
+    [y(x^2y^3-c)^2(x^2y^3-4c)]^(3h).
+
+Under x=u*v^2, y=v^-1, a source monomial becomes u^a*v^(2a-b).
+The exact marked row spaces are therefore
 
     -3h<=j<=6h, max(0,ceil(j/2))<=a<=6h+2j.                 (1)
 
-The inverse exponents b=2a-j verify descent directly. The chart determinant
-is -1. Set B=u(u-lambda)^5, e=-4c^3, M=B^3. Then
+The inverse exponent b=2a-j proves actual source descent. Put
+B=u(u-lambda)^5 and e=-4c^3. The delivered system is
 
-    F=sum_(j=-6)^12 f_j(u)v^j, f_12=B^6, f_-6=e^6,
-    G=sum_(k=0)^9 A_k T_k+sum_(k=1)^9 C_k N_k, A_9=C_9=1,
-    T_k=[F^(k/6)]_(v>=0 at infinity), N_k=[F^(k/6)]_(v<0 at zero).
-
-All 17 other constants are independent. The WHOLE positive part of G must
-obey (1) and both faces. The unchanged residual identities are
-
+    F=sum_(j=-6)^12 f_j(u)v^j, f_12=B^6, f_-6=e^6;
+    G=sum_(k=0)^9 A_k T_k+sum_(k=1)^9 C_k N_k, A_9=C_9=1;
+    T_k=[F^(k/6)]_(v>=0 at infinity),
+    N_k=[F^(k/6)]_(v<0 at zero);
     R_t=sum_(i+j=t+1)(j f_i' g_j-i f_i g_j')+kappa*[t=0]=0,
-                      -7<=t<=10.                         (2)
+                          -7<=t<=10.                      (2)
 
-H5 sections 2-5 prove this equivalence at the reviewed fixed-case scope.
-In particular a solution gives the actual Laurent pair J_(u,v)=-kappa.
-No negative equation, period, constant, or marked membership test is removed.
+All seventeen other endpoint constants, including zero, remain independent.
+The WHOLE nonnegative part of G must satisfy (1) and both faces; it is not
+enough for it to be rational in u. H5 sections 2-4 prove that the two
+endpoint blocks vanish identically and that (2), with this membership,
+is equivalent to the actual Laurent identity J_(u,v)(F,G)=-kappa.
+In particular g_18=B^9. This fixed-case equivalence, not an all-n rank
+extrapolation, is the only upstream reduction used in the proof below.
 
-Here is the prefix from U3 section 2, rederived. If h_l v^-l is the first
-unmatched term of G-sum A_k F^(k/6), its first bracket coefficient is
--l(B^6)'h_l-12B^6 h_l', in row 11-l. Its rational homogeneous solutions
-are D B^(-l/2); the simple zero of B at 0 requires l even. Thus ten rows
-give five constants D_i, including their zero strata, and
+U3's five source periods and all its coupled resonances remain necessary
+conditions, and are replayed. They are not substituted for any row of (2).
+The argument uses the actual Jacobian implied by ALL eighteen rows; it does
+not construct a new truncated system or discard a coefficient stratum.
 
-    S=sum_(k=0)^9 A_k F^(k/6)+sum_(i=1)^5 D_i F^(-i/6),
-    [v^-l]S=g_-l for 1<=l<=10, with g_-10=0.               (3)
+## 2. Complete source subtraction and a primitive obstruction
 
-The two endpoints still use the SAME F. With
-N=2u(u-lambda)(2u-3lambda)/(3lambda^2), differentiation gives
-N'-(B'/2B)N=1. The next, odd, equation has unique rational solution, so
+**Source lemma.** Suppose F=s^-D f(z)+higher in C(z)((s)), D a positive integer, f polynomial
+of degree L with at least two distinct roots, and
+J_(s,z)(F,G)=c_* s^(-C-1)+higher, C a positive integer, c_* !=0. Then there is R in C[z] with
 
-    [v^-11]S=-kappa*N/(12B^6).                            (4)
+    D R'-C(f'/f)R=c, c=-c_* !=0,
+    R has a simple zero at every root of f,
+    theta*e !=1 at each root of multiplicity e,
+    n=deg R=L*C/D is an integer >= #(distinct roots of f).  (3)
 
-Its poles have exact orders 5 at 0 and 29 at lambda. Multiplication by
-M leaves leading term kappa/(18lambda^3)*(u-lambda)^-14 at lambda.
-All coefficients of S of exponent >=-10 are regular there by (1)-(3).
+Proof. If the current G has first term s^r phi and r<D-C, the leading
+bracket forces D f phi'+r f'phi=0. A nonzero rational solution is
+phi=constant*f^(-r/D). The FULL commuting series constant*F^(-r/D) exists
+in C(z)((s)): its leading coefficient is this rational phi and its higher
+terms are its binomial unit expansion. Subtract it. The leading integer
+s-exponent increases; finitely many such steps reach r=D-C. Skipping that
+exponent would make the nonzero source impossible. Its equation is
+D f phi'+(D-C)f'phi=c. This retains every rational kernel, of either sign
+and every effective-root denominator; none is assumed absent.
 
-## 2. A source lemma for EVERY local pole face
+Away from f=0 a pole of phi has an uncancelled derivative pole. At an
+e-fold root a pole of order t>=e has nonzero leading coefficient
+D[e(1-theta)-t] and remains polar, since theta=C/D>0. Thus R=f*phi is
+polynomial and vanishes at every root. A zero of order >1 makes (3)'s
+left side vanish there; a simple zero requires D-Ce !=0. Since R has
+at least two zeros, comparing its leading coefficient at infinity gives
+D deg R-C L=0, proving (3).
 
-Put delta=u-lambda. All actual F,G coefficients are in C[delta]. For
-coprime positive integers a,b with b>a, substitute delta=s^a,v=s^-b z.
-Suppose the first s-term of F is s^-D f(z), D>0, where f is polynomial
-with highest degree L and at least two distinct roots, one of them 0.
-The remaining terms have larger s-exponent. The actual chart Jacobian is
--a*kappa*s^(a-b-1). Work in C(z)((s)), allowing every rational kernel.
+If the exponents of f are congruent modulo a, the average
+(1/a) sum_(zeta^a=1) zeta^-1 R(zeta*z) also solves (3): f'/f transforms
+by zeta^-1. It is nonzero and its degree must again be n by (3). Hence
 
-If V, obtained from G by finitely many commuting subtractions, has first
-term s^r phi and r<D+a-b, its leading bracket coefficient must vanish:
+    n=1 mod a.                                          (4)
 
-    D f phi'+r f' phi=0.
+**Primitive lemma.** If a polynomial H has at least two distinct roots,
+1/H has no rational primitive. A simple root already makes a primitive
+impossible. Otherwise put N=deg H and let t>=2 be its number of roots.
+A rational primitive has poles of orders exactly e_i-1 at these roots
+and no others. After subtracting its value at infinity, its denominator
+has degree N-t, but its derivative being 1/H requires it to
+vanish at infinity to order N-1. A nonzero rational function with that denominator
+cannot vanish to order >N-t. This is a contradiction. (Equivalently,
+integrating the leading Laurent term z^-N gives a nonzero z^(1-N) term.)
 
-Thus phi=c f^(-r/D) whenever nonzero. Rationality of phi makes this a
-rational coefficient. The COMPLETE series c F^(-r/D), with leading
-s^r phi, exists in C(z)((s)) by the binomial expansion of the higher
-s-terms. Subtract it; its bracket is identically zero and the first
-exponent strictly increases. Only finitely many integers precede
-r*=D+a-b. Negative powers and all rational effective-root denominators
-are included, not discarded. At r* the source therefore forces
+Consequently (3) is impossible whenever f^theta is a polynomial H with
+at least two roots: it gives (R/H)'=c/(D H). In particular, if f=h^2
+and 2theta is a positive integer, this obstruction applies. The one-root
+exception is real and is explicitly retained in the checker.
 
-    D f phi'+(D+a-b) f'phi=a*kappa.
+## 3. The outer pole polygon has one possible edge
 
-At a point off f=0, a pole of phi gives an uncancelled derivative pole.
-At an e-fold root, a pole of order t>=e has coefficient
-D*(e*(1-theta)-t), theta=(b-a)/D>0, which is nonzero and still polar.
-Therefore R=f*phi is a polynomial and vanishes at every root of f. It obeys
+Set delta=u-lambda. For wt(delta)=1, wt(v)=-w with w>1, let p,q be the
+least weights of F,G. Where p,q<0, both first forms are polynomials in z
+divisible by z, because all delta-exponents are nonnegative. The Jacobian
+implies p+q<=1-w. Equality is impossible: after delta=s^a,v=s^-b z, the
+leading bracket of two polynomials divisible by z is divisible by z,
+whereas its required source is a nonzero constant. Thus p+q<1-w.
 
-    D R'-(b-a)(f'/f)R=a*kappa.                            (5)
+On a monomial interval the leading bracket gives KJ=LH for vertices
+(L,K),(J,H); thus q/p is constant. Continuity carries this ratio across
+breaks while p<0. Initially it is 3/2 from (12,30),(18,45). Its component
+cannot end at w0>1, since p=q=0 there would contradict p+q<=1-w0. Hence
+p<0, q=3p/2<0 for every w>1. All vertices of F in this range have positive
+even L and nonnegative even K; their G vertices are (3L/2,3K/2).
+The leading bracket on an edge gives g^2=constant*f^3, so f is square.
+The last vertex as w decreases to 1 has K<=L. Edges have strictly
+decreasing L,K and strictly decreasing slopes. These conclusions allow
+zero coefficients; vertices are chosen only from the actual nonzero terms.
 
-At a root of f, R must vanish to order EXACTLY one: otherwise the left
-side has zero constant term there. For the same reason theta*e != 1 at
-every e-fold root of f. R has degree at least two. Comparing infinity in
-(5) now gives the necessary integer
+For an edge (L,K)->(l,k) write w=(K-k)/(L-l)=b/a in lowest terms and
+D=L*b-K*a. In the source lemma C=b-a. The necessary edge tests are
 
-    n=deg R=L*(b-a)/D >= number of distinct roots of f.    (6)
+    L,l in {2,4,6,8,10,12}, K,k even, 0<=k<K<=30, l<L;
+    b>a, D>0, 5D>2(b-a), n=L*(b-a)/D integer, n=1 mod a;
+    d=(L-l)/(2a) is a positive integer;
+    for some partition d=r_1+...+r_t:
+       n*l!=L, 2*n*r_i!=L for every i, 1+a*t<=n.          (5)
 
-Indeed the leading coefficient at degree deg(R)-1 is proportional to
-D*deg(R)-(b-a)*L; a nonconstant power cannot equal a nonzero constant.
+Indeed f=z^l Q(z^a)^2 up to a nonzero scalar; the r_i are the nonzero-root
+multiplicities of Q. The last line is precisely the root resonance and
+radical-degree test in (3). Every multiplicity pattern is a partition;
+no missing coefficient is saturated. These are necessary, not sufficient,
+conditions for edges. Their finite certificate has two independent edge
+implementations and separate path traversals in the checker. All first
+edges passing (5), with their (slope,n), are
 
-Every f-exponent on an actual face is congruent to L modulo a. Averaging
-R by (1/a) sum_(zeta^a=1) zeta^-1 R(zeta*z) preserves (5). The average
-is again a nonzero solution with degree n, since a smaller degree would
-contradict the argument just given. Consequently
+    (2,0):(3,4); (2,4):(13/5,16); (4,6):(3,4);
+    (6,12):(3,4); (6,14):(8/3,10); (8,14):(4,2);
+    (8,18):(3,4); (10,22):(4,2); (10,24):(3,4).
 
-    n=1 mod a.                                          (7)
+Exhausting the finite decreasing-slope graph to K<=L gives exactly
 
-This is a local necessary condition obtained from the ACTUAL Jacobian,
-not from the leading coefficient alone or from finitely many tail rows.
+    (12,30)->(2,0), slope 3.                             (6)
 
-## 3. Homothety until weight one; no unlisted exit
+All other listed first edges have no continuation. This is a finite exact
+certificate, not a sampled generic rank. At z=delta^3*v it yields
 
-For real w>1 let p(w),q(w) be the least weights of F,G for wt(delta)=1,
-wt(v)=-w. They are continuous piecewise affine functions. Whenever both
-are negative, their leading forms are polynomials in z divisible by z:
-negative weight with a nonnegative delta exponent forces a positive
-v-exponent. The Jacobian gives p+q<=1-w. Equality is impossible, because
-the leading bracket of two polynomials divisible by z is divisible by z,
-whereas the angular source is a nonzero constant. Thus
+    F=delta^-6 U(delta,z), G=delta^-9 V(delta,z),
+    U,V in C[[delta]][z,z^-1],
+    U(0,z)=h(z)^2, V(0,z)=h(z)^3,
+    deg h=6, ord_0 h=1,
+    J_(delta,z)(F,G)=-kappa*delta^-3.                     (7)
 
-    p(w)+q(w)<1-w.                                       (8)
+Constant normalizations of h or G do not change nonvanishing of the source.
+Applying (3) at (6) gives D=6,C=2,n=4: h has at most four distinct roots.
+Its nonzero-root multiplicities sum to five and have at most three parts.
+Therefore some nonzero root of h has multiplicity m in {2,3,4,5}.
+We now exclude EACH such root using the full local pair, not just (3).
 
-The leading bracket vanishes. On an interval with monomial first forms
-(delta^K v^L, delta^H v^J), its coefficient gives KJ=LH; hence q/p is
-constant on that interval. Continuity at a break, where p<0, makes this
-ratio constant across breaks. For sufficiently large w it is 3/2 from
-the prescribed leading rows (12,30) and (18,45).
-The connected interval on which p,q<0 cannot end at any w0>1: at its
-finite endpoint continuity and q=3p/2 would give p=q=0, contradicting
-the limiting inequality (8). Consequently, for EVERY w>1,
+## 4. Preparation and the first local face
 
-    p<0, q=3p/2<0, and 5D>2(b-a) at rational w=b/a.        (9)
+Consider germs at a nonzero root in (7). A formal coordinate in z makes
+h=X^m: if h=Y^m a(Y), take X=Y*a(Y)^(1/m), whose derivative is a unit.
+The germs consequently have the form
 
-The pole Newton polygons are homothetic throughout this interval.
-Every vertex (L,K) of F reached in it has positive even L and nonnegative
-even K, since its G vertex is (3L/2,3K/2). Every edge first form f is a
-square: the vanishing bracket gives g^2 proportional to f^3, and both are
-polynomials. The last vertex at w approaching 1 must have K<=L; otherwise
-p would become nonnegative before weight one. The initial vertex is
-(12,30), each edge has strictly decreasing L,K, and successive slopes
-strictly decrease. This accounts for every zero-coefficient stratum.
+    F=t^-6 U(t,X), G=t^-9 V(t,X), U,V in C[[t,X]],
+    U(0,X)=X^(2m), V(0,X)=X^(3m),
+    J_(t,X)(F,G)=t^(-A-1) epsilon(t,X), epsilon(0,0)!=0.  (8)
 
-## 4. Exact finite graph: one edge survives
+Here t=delta and A=2. We will also need the case A=4,m=1.
+The source is permitted to be a UNIT times the monomial; it need not stay
+constant after a formal coordinate change. Laurent terms cause no issue
+at the chosen nonzero root, where their coefficient functions are regular.
 
-For a proposed edge (L,K)->(l,k), write w=(K-k)/(L-l)=b/a in lowest terms
-and D=L*b-K*a. All vertices satisfy L,l in {2,4,6,8,10,12} and even
-0<=k<K<=30. Require w>1, D>0, (9), and (6)-(7). The first form is
-z^l P(z^a), up to a nonzero constant. Since it is square and its two
-endpoint coefficients are nonzero, P=Q^2, where
+We may, by RIGHT coordinate changes only, arrange
 
-    d=deg Q=(L-l)/(2a) is a positive integer.
+    U=X^(2m)+sum_(j=0)^(2m-2) a_j(t) X^j,
+    a_j in t C[[t]].                                    (9)
 
-A partition d=r_1+...+r_t lists all possible nonzero-root multiplicities
-of Q. Keep the edge only if at least one partition obeys
+Here is a constructive proof, avoiding multiplication of F by a unit.
+At t-order r split the current coefficient into its part of X-degree
+<2m-1 and a tail X^(2m-1) H_r(X). The coordinate change
+X=Y-t^r H_r(Y)/(2m) removes that whole tail at order r, because the
+leading derivative is 2m Y^(2m-1). Lower t-orders are unchanged. Iterate
+in the t-adic topology. Every coordinate Jacobian is 1 modulo t;
+the limiting change is invertible, V remains regular, and epsilon stays
+a unit. The sole divisors are the nonzero integers 2m. This proves (9)
+with all zero a_j allowed and with no polynomial-descent assertion.
 
-    n*l != L,  2*n*r_i != L for every i,  1+a*t<=n.        (10)
+Give t weight 1 and X weight w>0. Before the first edge of (9), the
+weights of F,G are p=-6+2mw, q=-9+3mw. To justify the G assertion:
+initially it holds; a first G-only edge before an F-edge and before the
+source threshold would have zero leading bracket with f=z^(2m).
+The homogeneous equation with ratio 3/2 has only the monomial solution
+g=constant*z^(3m), contradicting such an edge. The source threshold is
 
-These are respectively the zero-root resonance, the other-root resonances,
-and the radical-degree bound of (5)-(6). Multiplicities equal to zero are
-not an extra stratum: their omission is precisely a shorter partition.
-This is a NECESSARY graph. Realizability of an allowed edge is not assumed.
+    w_c=(15-A)/(5m-1), from p+q=w-A.                     (10)
 
-The checker exhausts every transition with two independent implementations
-(Fraction/partitions and integer determinants/ordered compositions), then
-uses separate depth-first and breadth-first path enumeration. Every path
-must end at K<=L and have strictly decreasing slopes. All nine allowed
-first edges, before the path test, are:
+For A=2,m=2,...,5, and A=4,m=1, one has 0<w_c<min(3/m,A).
+Its reduced denominator is respectively 9,14,19,24, and 4, larger than
+2m. A first F-edge has denominator dividing 2m-j for some j<2m, so it
+cannot occur at w_c. If there is no earlier F-edge, at w_c the first
+F-form is z^(2m); even allowing a G-edge exactly there, the leading
+bracket is divisible by z^(2m-1) and cannot equal the nonzero constant
+source. Thus the first F-edge necessarily occurs at 0<w<w_c.
+This handles also all a_j=0 and a possible G-only equality face.
 
-| endpoint | slope | n | continuation to K<=L |
-|---|---:|---:|---|
-| (2,0) | 3 | 4 | terminal |
-| (2,4) | 13/5 | 16 | none |
-| (4,6) | 3 | 4 | none |
-| (6,12) | 3 | 4 | none |
-| (6,14) | 8/3 | 10 | none |
-| (8,14) | 4 | 2 | none |
-| (8,18) | 3 | 4 | none |
-| (10,22) | 4 | 2 | none |
-| (10,24) | 3 | 4 | none |
+At this first edge p,q<0 and p+q<w-A. Its leading bracket therefore
+vanishes, giving f=h_0^2 and g=h_0^3, with deg h_0=m. The missing
+X^(2m-1) coefficient in (9) means h_0 has no degree-(m-1) coefficient.
+Since the face is nonmonomial, h_0 cannot have only one root: a single
+root would give (z-alpha)^m, forcing alpha=0 and a monomial. Thus f has
+at least two distinct roots. For w=b/a reduced, put t=s^a,X=s^b z.
+Its determinant a*s^(a+b-1) changes the density in (8) to
+a*epsilon(0,0)*s^(-(Aa-b)-1)+higher. The source lemma applies with
 
-Thus the only possible pole polygon at w>1 is the SINGLE edge
+    D=6a-2mb>0, C=Aa-b>0, theta=C/D,
+    n=2m*C/D integer >=2, n=1 mod a.                     (11)
 
-    (12,30)->(2,0), w=3.                                 (11)
+All f-exponents are congruent modulo a. Its square factorization shows
+that its degree drop is a positive multiple of 2a, hence a<=m.
 
-In particular ord_delta(f_j)>=3j-6 for j=3,...,11, and f_2(lambda)!=0.
-The nine row divisibilities impose 135 independent linear conditions on
-F's original 270 coordinates (not a dimension claim about solutions).
-As a simpler intermediate check, any first slope w>4 would give
-1<12*(w-1)/(12w-30)<2, directly contradicting (6).
+## 5. Seven slopes, one ramification, and the terminal cofactor
 
-## 5. Excluding the depressed face: an explicit certificate
+For A=2, enumerate 1<=a<=m and positive coprime b with b/a<w_c in
+(11). This finite test gives exactly the following necessary candidates.
+The checker independently obtains the same list from lower even vertices
+(l,K), with 0<=l<2m and K=2 or 4. These are exhaustive because homothety
+makes K,l even and K=w(2m-l)<6.
 
-Normalize the leading face in (11) as f=constant*h(z)^2, h monic of degree
-six with h(0)=0 and h'(0)!=0. Equation (5) has D=6, a=1, b=3; normalize
-its R to be monic and denote the correspondingly scaled source by k.
-It reads 6R'-4R h'/h=k, with deg R=4 and R(0)=0 a simple zero.
-Writing h=z^6+h5*z^5+... and R=z^4+r3*z^3+..., comparison at z^2 gives
-r3=2h5/3. The coefficient h5 vanishes exactly when ord_delta(f_11)>27.
+| m | w | n | theta |
+|---|---:|---:|---:|
+| 2 | 1 | 2 | 1/2 |
+| 3 | 1/2 | 3 | 1/2 |
+| 3 | 2/3 | 4 | 2/3 |
+| 4 | 1/3 | 4 | 1/2 |
+| 4 | 2/3 | 16 | 2 |
+| 5 | 1/4 | 5 | 1/2 |
+| 5 | 1/2 | 15 | 3/2 |
 
-Suppose h5=0. Write R=z^4+p*z^2+q*z, with q!=0. At zero the source is
-k=2q. Put h=z*T, T monic of degree five without its degree-four term.
-The source equation is, by direct product differentiation,
+Six rows have 2theta a positive integer and are impossible by the
+primitive lemma: f^theta=h_0^(2theta) is polynomial with at least two roots.
+For the remaining row m=3,w=2/3, square factorization and congruence modulo
+3 force f=(z^3-d)^2, g=(z^3-d)^3 with d!=0. (The lowest exponent must
+be even and congruent to 0 modulo 3; a nonmonomial face forces it to be 0.)
+This angular equation is genuinely solvable: R=z(z^3-d) gives
+6R'-4(f'/f)R=-6d. Its existence is checked, not mistaken for a full germ.
+Choose zeta^3=d and make the ramified substitution
 
-    (z^3+p*z+q) T'=(5z^2+2p) T.                          (12)
+    t=s^3, X=s^2(zeta+Y).                                (12)
 
-Writing T=z^5+t3*z^3+t2*z^2+t1*z+t0, its four highest nontrivial rows give
+The first-edge inequalities are 3K+2j>=12 for U and >=18 for V.
+Thus the new pair again has poles s^-6,s^-9, with regular coefficient
+germs and first forms ((zeta+Y)^3-d)^2 and its cube. The square root now
+has a SIMPLE zero at Y=0 because 3zeta^2!=0. Moreover the exact coordinate
+determinant is 3s^4; the old t^-3 density becomes 3s^-5 times a unit.
+After the same root coordinate and preparation this is (8) with A=4,m=1.
 
-    t3=3p/2, t2=5q/3, t1=3p^2/8, t0=9pq/10.
+For A=4,m=1, (9) is U=X^2+a_0(t). Section 4 forces a first square face
+strictly before w_c=11/4. It has f=z^2+c with c!=0, impossible for a
+square polynomial. Here c denotes a NEW local first-edge coefficient,
+not the original polar-face parameter. An explicit cofactor certifies this statement
+without a factorization assumption: with arbitrary
+g=z^3+alpha*z^2+beta*z+gamma and W=2f g'-3f'g, direct differentiation gives
 
-All four pivots are nonzero rational numbers. The remaining rows are
-E0=-57p^2q/40 and E1=(80q^2-9p^3)/24. The exact cofactor identity is
+    E2=[z^2]W=6c-4beta, E0=[z^0]W=2beta*c,
+    c^2=(c/6)E2+(1/3)E0.                                (13)
 
-    q^3=(3/10)q*E1-(3/38)p*E0.                           (13)
+The homogeneous bracket makes both E2,E0 zero, contrary to the NONZERO
+first-edge coefficient c. This is not saturation by a free parameter:
+c=0 would mean this was not the first edge, a case already treated in
+section 4. All four multiplicities m=2,3,4,5 in (8) with A=2 are excluded.
 
-It contradicts q!=0, which follows from the nonzero source, not a generic
-saturation. Hence h5!=0. With (11) and the original u^6 divisibility and
-degree-34 prescribed leading coefficient -36c,
+## 6. Conclusion and exact scope
 
-    f_11=u^6(u-lambda)^27(A*u+B0),
-    A=-36c, A*lambda+B0 != 0.                            (14)
+If (1)-(2) had a solution, section 3 would supply (7) and a repeated
+nonzero root of multiplicity 2,...,5. Sections 4-5 rule out its actual
+local germ. This contradiction proves the stated fixed-system emptiness.
+In particular it closes the order-27/b-order-12 stratum left by 640f4a1;
+it does not assume that stratum or delete the others. The proof covers
+all of them simultaneously through the actual Newton polygon.
 
-Thus ord_lambda(f_11)=27 EXACTLY. The order-28 stratum is excluded, not
-silently lost. Since b=f_11/(2B^3) originally has orders 0,...,13, only
-b-order 12 remains. Both proofs above require kappa!=0 essentially.
+Universal-mechanism instances are the complete rational-kernel subtraction,
+the source-driven pole test, formal right-preparation, and transport of the
+Jacobian density under ramification. The finite lattice (12,30), pole pair
+(6,9), seven slopes and discrepancies A=2,4 are specific to this fixed
+calibration. No all-corner pole theorem, coverage theorem or JC2 conclusion
+is asserted. U3's five periods and the previous regular-multiplier criterion
+remain valid regressions, but are no longer needed to force the last cut.
 
-## 6. What remains; retained endgame and periods
+## 7. Replay and provenance
 
-The remaining nondepressed face is not empty by (5) alone. For example
-h=z(z-1)^5 and R=z(z-1)(z^2-7z/3+14/9) satisfy
-6R'-4R h'/h=-28/9 !=0. This is only an angular source-equation control,
-NOT a supported solution of (1)-(2). Its existence forbids calling (11)
-or (14) a full-system certificate.
+233 exact checks pass in 18.56 seconds, exit 0; the replay log records
+the complete output. The hard deadline is 55 seconds. The checker now
+incorporates the d94af78 baseline and 640f4a1 graph instead of requiring
+Git or an extra baseline file. It reconstructs all eighteen generic rows
+from the endpoint definitions, verifies U3's independent row hashes and
+172248 Laurent monomials across nineteen bases, and retains the separate
+original-source/Newton-root controls. New oracles independently enumerate
+both graphs, differentiate coordinate changes and source operators, and
+verify (13) with tamper rejection. These checks support the written lemmas;
+they are neither Lean verification nor an independent mathematical review.
 
-The regular-multiplier criterion of the first checkpoint is retained:
-if a solution has H in C[[delta]][v,v^-1] with leading Mv^6,
-deg_v(F-H^2)<=2, and modes {8,7,5,4,2,1,-1,-2} in S zero, it is impossible.
-Indeed, with E=F-H^2 and L=A_3, through v^-5 inclusive,
+The read-back 640f4a1 note/checker blobs were exactly
+7da54680d9f9670d499adde5b4cecadc74d7afa6 and
+04cc17f8b2ac6b6eaee658963cc700cddff8352d. H5's fixed-case review and U3's
+`u3-astra-opusreview.md` are unchanged inputs. The integrated Opus review
+`r3-h5-decide-23-astra-opus.md` reviews d94af78 only, NOT this new proof.
+No existing dashboard, graph, other note, or other checker is changed.
 
-    H S=H^4+(3/2)H^2 E+(3/8)E^2+A_6 H F+L H^2+(L/2)E
-         +A_0 H+D_3+D_4 H^(-1/3)+D_5 H^(-2/3)+O(v^-6).
-
-The first omitted top term E^3/H^2 has degree at most -6. Regularity of
-the left side at v^-2 forces D_4=0 from D_4/B; at v^-4 it forces D_5=0
-from D_5/B^2. At v^-5 the left side contains M*[v^-11]S plus regular
-terms, contradicting its nonzero order-14 pole from (4).
-The old order-15/16 productions of this criterion remain regression
-checks; this version excludes those strata by the new graph instead.
-Producing this criterion, or a replacement, in (14) is NOT proved here.
-
-U3 section 5's five source periods remain mandatory. With epsilon=1/u,
-z=(u^2v)^-1 and F=u^12 z^-12 U(z,epsilon), they are
-P_h=[z^(h+1)epsilon^(h-1)]U^(h/12)=0, h=2,...,6, where
-[z^0]U=(1-lambda*epsilon)^30 and U(z,0)=(1-6cz+9c^2z^2-4c^3z^3)^6.
-P_1 vanishes identically. The five unit pivots and their original coefficient
-formulas are replayed; none replaces a remaining Jacobian row.
-
-Universal-mechanism instances: complete resonant subtraction is used in
-(3)-(5); (5)-(10) are a source-driven pole/valuation test retaining negative
-powers and noncoprime effective-root indices; (13) is an equality-order
-certificate. The finite lattice (12,30), the 2:3 homothety, degree-four R,
-and (14) are specific to this fixed Laurent calibration, not H9/H10 proofs.
-
-## 7. Replay, provenance, and prediction differences
-
-179 checks PASS in 17.49 seconds, exit 0, hard 55-second deadline,
-SymPy 1.14.0. The original baseline is loaded from the immutable ancestor
-d94af78 and checked against blob f00b0d75aecfc720df2c2f8f6374bcab599039d2;
-a source export uses --base instead of git show. Every one of the 18 generic row hashes still equals U3's
-independent partition manifest; all 19 projection bases contain 172248
-exact Laurent monomials before any F specialization. A tampered row and
-a changed cofactor are rejected. The graph has independent edge and path
-oracles. The source operator and the scalar ODE are differentiated from
-their definitions. No checker result is a claim of complete emptiness.
-
-Inputs: H5 fixed-case review `controller-uniform/reviews/h5-astra.md`;
-U3 integrated note blob `3c217de0d716c74b1f2ca10d6a731b6950eba419`, review
-blob `6279e5d773ec06ddc66ff529f5feb69ad9aa5a4f`; the packet and cascade
-how-to. For comparison only, the source-subtraction method in
-`h2i-rcollapse-family-astra-20260914.md` section 3 was read; the new local
-source lemma is proved above rather than importing its d=4 statement.
-Current main and chris were equal to the branch base at continuation;
-max's changes did not overlap this packet. No other lane is edited.
-
-Prediction differences: the old control implementation's run-cap event is
-recorded in d94af78. In this continuation one oracle initially wrote the
-factor relating the source equation to (12) as 4z; differentiation showed
-it is 4z^2. This prefactor was corrected; (12), its pivots, and (13) were
-unchanged and pass. The full-system decision was never predicted from
-this necessary graph. Cloning still fails DNS; reads and pushes use the
-GitHub connector. The repository-wide integration gate was not run.
+Prediction differences: none of the new executed exact checks disagreed
+with P9-P12. The earlier run-cap event and 4z versus 4z^2 oracle correction
+are preserved as history in d94af78/640f4a1, not silently reclassified.
+Shell cloning fails DNS and the current connector exposes reads only;
+this continuation is committed in a two-file local export with git-am
+patches against the verified remote blobs. No remote push or repository-wide
+integration gate is claimed. Independent review is required before promotion.
+Final checker SHA256: `cdb2bef7f48990a41f96cb8b19b5710984d77d84176ed9efc027d4d5ce6a71a7`.
 
 ## First gap
 
-**OPEN:** decide the single b-order-12 stratum (14), with all of (1)-(2),
-both faces, all 17 endpoint constants, and all five periods retained.
-The necessary nondepressed degree-six face has actual source-equation
-solutions, so its lifting through the complete Laurent rows, not a new
-b-stratum cut, is the next obligation. No full-system certificate or
-supported solution has been obtained.
+None within the fixed-system argument above. Independent review is pending.
 
 ## Controls
 
-For each b-order q=0,...,13 the checker retains the full-face original-plane
-composition H_q of d94af78, P=H_q^2+1, Q=H_q^3, with J=0 and
-f_11=-36u^(19-q)(u-1)^(15+q). They all survive as zero-source controls;
-(5)-(13) explicitly require the nonzero source and do not exclude them.
-The new nondepressed angular control survives its exact source equation.
-The local q=1 and q=2 controls distinguish a zero negative tail from full
-regularity. The Abhyankar pair is checked from its definitions to have
-J(C,D)=C; the actual constant source, not its leading coefficient, drives
-(5). The Laurent automorphisms P=x+y^n,Q=y+P^2, n=2,3, have J=-1 in the
-chart and are not excluded for their poles: their top rows are different.
-Completion f+alpha*w lacks descent, max's finite-row family lacks the fixed
-top, and the (32,48) and extreme-row controls retain their nonzero J_11 and
-row-2 defects under the injective chart. Those four historical scripts
-were NOT rerun and are not claimed as d=6 fixtures or counterexamples.
-
-## 8. R4 checkpoint: the odd-source Morse obstruction (AUTHOR PROOF, unreviewed)
-
-Hypotheses: U,V in C[[s,x]], U(0,x)=h(x)^2, V(0,x)=c0*h(x)^3, h(0)=0, h'(0)*c0!=0. Then J_(s,x)(s^-6 U,s^-9 V) cannot be s^-5 times a unit of C[[s,x]]. This is a statement about the actual completed pair, not its angular source equation. Sections 1-7 and their two CONDITIONAL-PASS reviews remain unchanged.
-
-Proof. The formal implicit function theorem gives the unique critical point x_c(s) of U through zero. Taylor expansion there gives U=A(s)+(x-x_c)^2 E(s,x), E a unit. Taking its formal square root and setting Z=(x-x_c)*sqrt(E) is an invertible formal coordinate change. Thus U=A(s)+Z^2, A(0)=0, and V=Q(s,Z), with Q(0,Z)=c0*Z^3. Its inverse has unit derivative x_Z. Put a=s*A'-6A and write Q=sum q_j(s) Z^j. Direct differentiation of the ACTUAL pair gives
-
-    s^16 J_(s,Z)(s^-6(A+Z^2),s^-9 Q)
-      =(a-6Z^2)Q_Z-2Z(s Q_s-9Q)=s^11 omega(s,Z),          (17)
-    a*q_1=s^11 omega_0,
-    3a*q_3+12q_1-2s*q_1'=s^11 omega_2,                  (18)
-
-where omega is a unit. In particular q_3 is a unit, q_1(0)=a(0)=0, and neither a nor q_1 is zero. Let ell=ord_s(a), t=ord_s(q_1); the first row gives ell+t=11, ell,t>=1. If ell<t, the second row has the unique nonzero lowest term 3a*q_3. If t<ell, its unique lowest term is (12-2t)q_1 unless t=6; but then ell=5 contradicts t<ell. Equality ell=t contradicts 2ell=11. Each case is impossible. This proves the lemma, including all zero strata.
-
-Prediction and checks: differentiation reconstructs (17)-(18); all ten possible positive valuation pairs fail. Controls with zero source, with the cubic leading term missing, with even source exponent 10, and with source exponent 13 survive exactly as predicted. The original reviewed checker is byte-for-byte retained; this appended block can be imported and run alone as `r4_morse_obstruction()`. No full-system decision is asserted by this checkpoint alone.
-
-## 9. R4 continuation: a local lifting obstruction (AUTHOR PROOF, unreviewed)
-
-Hypotheses in this section are purely local and characteristic zero. Write
-N(D,A,r) for a pair X in s^(-D) C[[s,t]], Y in s^(-3D/2) C[[s,t]],
-D positive even, A,r positive integers, whose first s-coefficients have
-t-orders 2r and 3r, respectively, and J_(s,t)(X,Y)=-eta*s^(-A-1), eta!=0.
-All leading units are arbitrary and nonzero. This is an actual formal-pair
-hypothesis, not just an equation between its leading angular forms.
-**Lemma:** N(6,2,r) is impossible for r=2,3,4,5. The proof below also excludes
-N(2,1,2), N(6,4,1), N(4,3,1), and N(2,2,1).
-
-Working packet for this continuation: TERMINAL CLAIM remains the fixed H5
-system of (1)-(2). ESTABLISHED: both R3 Opus reviews on main, especially the
-second review's exact-order-27 theorem and its warning about angular lifts.
-FIRST GAP addressed: whether a repeated nonzero root of that face can lift
-to an actual pair. FALSIFIER: any N(6,2,r), 2<=r<=5, or an omitted source-hit
-face. FORBIDDEN: assuming homothety or a square face AT source equality;
-dropping the exponent lattice after ramification; excluding the angular
-control by its first face alone. CHECK: appended local graph and derivative
-oracles, including a genuine source-equality control that must survive.
-
-### 9.1. Strict-source edges and the separate source-equality test
-
-Use weights wt(s)=1, wt(t)=w>0 and record a monomial as (L,K)=t^L s^K.
-For small w the vertices are (2r,-D) and (3r,-3D/2). While both leading
-t-degrees are positive and both weights p,q are negative, the Jacobian
-requires p+q<=w-A. On an interval of monomial first forms, equality cannot
-supply a constant in t: the bracket is either zero or has positive t-degree.
-Thus its coefficient vanishes and K*J=L*H. Continuity propagates q=3p/2
-until a source-equality face or a t-degree-zero exit. The weights cannot
-reach zero at w<A, since p+q<=w-A<0. At a STRICT-source edge the first
-bracket vanishes; its rational first forms satisfy g^2=constant*f^3.
-Thus f is a square and every reached vertex (L,K) has L,K even.
-
-Before an exit, K is among -D,-D+2,...,-2, L is among 2,4,...,2r, and edges
-have l<L, k>K with strictly INCREASING slopes w=(k-K)/(L-l). This is a
-finite lattice even for arbitrary formal series: negative weight and
-nonnegative t-exponents imply K<0. A path must either reach l=0 with k<0,
-or end with K+A*L<=0 as w approaches A. No other exit before A is allowed.
-
-For an edge put w=b/a in lowest terms, d=-a*K-b*L, C=a*A-b. Require
-0<w<A, d>0 and 5d>2C (STRICT source). Substitution s=tau^a,t=tau^b z gives
-J=-a*eta*tau^(-C-1). The complete commuting-subtraction argument of section
-2, now with source exponent -C-1, gives a rational coefficient phi at order
-d-C and a polynomial R=f*phi satisfying
-
-    d R' - C (f'/f) R = a*eta.                           (L1)
-
-Indeed the first source equation is d f phi'+(d-C)f'phi=a*eta. At a root
-of f of multiplicity e, a pole of phi of order q>=e has nonzero coefficient
-d*(e*(1-C/d)-q); away from f=0 the derivative excludes a pole. Thus R is
-polynomial, vanishes simply at EVERY root of f, and (C/d)*e!=1 there.
-If f has at least two distinct roots, n=deg R=L*C/d is an integer at least
-the root count; averaging by a-th roots of unity gives n=1 mod a, exactly
-as in section 2. A root at zero is not needed for this argument.
-If f has just ONE root, it is nonzero on these nonmonomial faces, a=1,
-f=constant*(z-beta)^L, beta!=0. In this case a degree-one R is permitted:
-(L1) is soluble exactly when L*C/d!=1. This exception is retained.
-
-Explicitly f=constant*z^l Q(z^a)^2, Q(0)!=0, deg Q=(L-l)/(2a).
-Every partition of deg Q into positive root multiplicities v_i is tested.
-With N=int(l>0)+a*(number of parts) and n=L*C/d, the necessary tests are:
-N=1: n!=1; N>=2: n is an integer, n>=N, n=1 mod a,
-C*l!=d when l>0, and 2*C*v_i!=d for every i. These include all zero strata.
-
-One MUST separately exclude an edge where 5d=2C, since f need not then be
-a square. At a current positive vertex (L,K), the possible source hit is
-
-    w_* = (-5K-2A)/(5L-2) = b/a in lowest terms.           (L2)
-
-At that weight all F-face exponents satisfy i=L mod a and all G-face
-exponents satisfy j=3L/2 mod a. If (L mod a)+(3L/2 mod a)>=2, every term
-of their bracket has positive z-degree, so a nonzero constant source is
-impossible EVEN WITHOUT homothety at the face. This tests the integer
-lattice of the current chart, not a freely enlarged ramified lattice.
-
-### 9.2. Complete finite certificate and nonzero-root recursion
-
-Here are ALL first edges permitted by (L1); entries are (l,k; slope).
-An entry is necessary, not an assertion that a face or lift exists.
-
-| (D,A,r) | first edges | necessary outcome |
-|---|---|---|
-| (6,2,2) | (0,-2;1) | N(2,1,2) at its nonzero root |
-| (6,2,3) | (0,-2;2/3) | N(6,4,1) at any nonzero root |
-| (6,2,4) | (2,-2;2/3) | no further path |
-| (6,2,5) | (2,-2;1/2), (6,-4;1/2) | no further path |
-| (2,1,2) | none | impossible |
-| (6,4,1) | (0,-4;1), (0,-2;2) | N(4,3,1) or N(2,2,1) |
-| (4,3,1) | (0,-2;1) | N(2,2,1) |
-| (2,2,1) | none | impossible |
-
-For complete reproducibility, the source-hit checks at every reachable
-positive vertex are listed as (A,L,K; w_*; least i,least j):
-(2,4,-6;13/9;4,6), (2,6,-6;13/14;6,9),
-(2,8,-6;13/19;8,12), (2,10,-6;13/24;10,15),
-(2,2,-2;3/4;2,3), (2,6,-4;4/7;6,2),
-(1,4,-2;4/9;4,6), (4,2,-6;11/4;2,3), (3,2,-4;7/4;2,3).
-All have i+j>=2. At (2,-2) no larger negative even K remains. At (6,-4)
-the only candidate continuation to (2,-2) has slope 1/2, EQUAL to the
-incoming slope, so is part of the already tested first face, not a new edge.
-No terminal vertex K+A*L<=0 is reached on the two dead-end paths.
-The checker exhausts 106 candidate transitions twice, by rational slopes
-and partitions, and independently by integer determinants and ordered
-compositions; recursive and iterative path enumeration agree.
-
-It remains to justify the recursive exits rather than discard them.
-At (6,2,2)'s exit f=constant*(z-beta)^4, beta!=0. At (6,2,3)'s exit
-f=constant*(z^3-beta)^2, beta!=0, whose three nonzero roots are simple in
-its square root. At each r=1 exit the face is a translated square.
-Re-center at any indicated NONZERO root by s=tau^a,t=tau^b(z0+T).
-The determinant and first pole give the new local data
-
-    (D_new,A_new,r_new)=(aD-2br, aA-b, r_new).             (L3)
-
-All coefficients lie in the new formal ring; the source constant becomes
-a*eta!=0. For the respective exits, (a,b) is (1,1), (3,2), (1,1) or
-(1,2), and (1,1). These give exactly the states in the table. We never
-iterate after forgetting a mark at a ramified ZERO root. At nonzero roots
-we may forget extra deck relations, because impossibility is proved for
-the larger local class N itself. Backward induction from the two empty
-bottom states proves every impossibility claimed in the lemma.
-
-### 9.3. Checks, controls, and scope of this checkpoint
-
-The appended layer passes 48 checks in 0.39 seconds (SymPy 1.14.0).
-The 331-line reviewed note and 251-line reviewed checker are retained
-byte-for-byte (Git blobs 7da54680d9f9670d499adde5b4cecadc74d7afa6 and
-04cc17f8b2ac6b6eaee658963cc700cddff8352d). This run exercised the appended
-layer; it did NOT rerun the old 144-check baseline or repository-wide gate.
-The full checker still runs its pinned old baseline and now appends these
-cases under the remaining portion of its 55-second deadline. No heavy CAS.
-
-A load-bearing NEW control is X=s^-2*t^2+s^-1,
-Y=s^-3*t^3+(3/2)*s^-2*t. Its Jacobian is -(3/2)*s^-4, so N(2,3,1)
-EXISTS. Its source-hit slope is 1/2 and the least exponents are 0 and 1;
-(L2) correctly does NOT exclude it. Thus neither arbitrary ramified
-regularity nor a blanket repeated-root rule is being assumed. The old
-h=z(z-1)^5 angular source control still passes (5); only an ACTUAL lift
-would require the now-excluded N(6,2,5). Zero-Jacobian compositions and
-Abhyankar's nonconstant-Jacobian example remain outside eta!=0 with the
-specified monomial source. Other hostile controls retain exactly their
-scope failures described above; their historical scripts were not rerun.
-
-Prediction differences: an exploratory over-broad simple-root obstruction
-was rejected by the explicit N(2,3,1) control; the final statement is ONLY
-the eight finite states in the table. In the executable determinant check,
-`powsimp` did not reduce an identically zero symbolic exponent expression;
-`simplify` did, with no formula or prediction change. The normalized angular
-resultant explored earlier is NOT used in this proof or its certificate.
-No independent model referee has reviewed this continuation. This local
-lemma is AUTHOR PROOF, not a repository promotion. Its application to the
-whole H5 order-27 face is the next checkpoint.
-
-Reconciliation: commit 7fa1b736fb4a7dbb62d911e0649d2082623fb442
-advanced this same worker branch during the run. Its section 8 and checker
-are preserved unchanged. Section 9 is independent and does not invoke the
-Morse obstruction. The rejected non-fast-forward update was not forced.
+All b-orders 0,...,13 retain the full-face J=0 compositions P=H_q^2+1,
+Q=H_q^3 of d94af78. Nonzero source is indispensable to (3), (10) and (13);
+these controls are not incorrectly excluded. The angular control
+h=z(z-1)^5 still satisfies 6R'-4R h'/h=-28/9 for its displayed R in
+640f4a1, but section 5 obstructs a lift at its multiplicity-five root.
+A genuine local nonzero-source control also survives:
+F=t^-6(X^2+a t^4), G=t^-9(X^3+3a t^4 X/2) has J=-3a^2 t^-8.
+It has A=7 and first-edge/source equality w=2, NOT A=2 or A=4; treating
+all equality faces as homogeneous would falsely exclude this control.
+One-root reciprocal polynomials have rational primitives and are retained.
+The Abhyankar pair has J(C,D)=C, not constant; the square-face steps here
+use the actual Jacobian and coprime ratio 2:3, not a leading coefficient
+alone. Laurent automorphisms retain J=-1 and fail the prescribed faces.
+Completion f+alpha*w lacks descent; max's finite-row control has the wrong
+top; the (32,48) and extreme-row controls retain nonzero J_11 and row-2
+defects under the injective chart. Those four historical scripts were not
+rerun and are not represented as d=6 fixtures or counterexamples.
