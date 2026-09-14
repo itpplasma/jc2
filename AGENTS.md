@@ -16,9 +16,14 @@ are history and controls, not instructions.
 
 ## Roles and branches
 
-- `main`: merged truth. A lane merges its own branch into `main` only
-  after the gates of "Commits and gates"; the merge commit is the
-  checkpoint. The other lane merges `main` back before it continues.
+- `main`: merged truth, advanced chunk by chunk. A chunk is one step of
+  one item with its commits on a lane branch. A finished chunk goes to
+  `main` alone, not with the rest of the branch: its commits are
+  cherry-picked onto `origin/main` in the main worktree below, the gates
+  of "Commits and gates" run there, the result is pushed to `main`, and
+  `main` is merged back into the lane branch. The chunk commit on
+  `main` is the checkpoint. Status commits (below) go to `main` without
+  the gates.
 - `chris` (controller and Chris) and `max` (Maximilian). Both branches
   may work every live item of PLAN section 3 (blockers H1..H7) and
   section 4 (packages T1..T11). New mathematics is proved under the
@@ -39,25 +44,52 @@ are history and controls, not instructions.
   a queue. Only the mathematics of a blocker is worked one item at a
   time by its author.
 - Look before you start. At the start of every session and before every
-  item: `git fetch --all --prune`, then read what is going on in all
-  three branches: `git log --oneline origin/main..origin/chris`,
+  item: `git fetch --all --prune`, read the Status lines of PLAN.md on
+  `origin/main`, then read what is going on in all three branches:
+  `git log --oneline origin/main..origin/chris`,
   `git log --oneline origin/main..origin/max`, and the diff of PLAN.md
   and the proof graph between them. An item whose tag names the other
   lane, or that the other branch is visibly working on (commits, notes,
   checkers in flight), is not started; a handoff line is written
   instead.
-- Claiming. Work only an item whose tag names your lane. To take an
-  item outside the default, write the tag with the date on your branch,
-  push, then start; the earlier push wins, and the later lane records a
-  handoff line in the item instead of working it. A lane never edits
-  the other lane's item lines in PLAN.md or the proof graph.
-- Reconcile into your own branch automatically. Whenever `origin/main`
-  has moved, merge it into your branch before continuing. When your
-  item depends on work that is on the other lane's branch but not yet
-  on `main` (a note, a checker, a data file, a graph node), cherry-pick
-  those commits into your branch, keep their hashes in the commit
-  message, and never rewrite or push the other lane's branch.
-- Status. Either branch records AUTHOR PROOF, CONDITIONAL, REFUTED and
+- Claiming and status. Every chunk starts with a status push, before
+  the first edit: write the item's Status line in PLAN.md
+  (`Status (<lane>, <DD Mon HH:MM>): <step>; <expected end | done |
+  blocked: reason>`, one line per chunk in flight, directly after the
+  Owner line), commit that line alone on top of `origin/main`, push it
+  to `main`, merge `main` into your branch, push your branch, then
+  start. The line is rewritten the same way when the step changes and
+  when the chunk ends. Work only an item whose tag names your lane. To
+  take an item outside the default, the status push carries the new
+  tag; the earlier push wins, and the later lane records a handoff line
+  in the item instead of working it. A lane never edits the other
+  lane's item lines in PLAN.md or the proof graph. The sequence, with
+  `../jc2-main` as the main worktree:
+
+  ```text
+  # start of a chunk: status push
+  git fetch origin && git worktree add ../jc2-main origin/main
+  #   edit PLAN.md in ../jc2-main: the item's Status line only
+  git -C ../jc2-main commit -am "Status: <lane> <item>: <step>"
+  git -C ../jc2-main push origin HEAD:main   # rejected: fetch, repeat
+  git worktree remove ../jc2-main
+  git merge origin/main && git push origin <lane>
+  # end of a chunk: the chunk alone, after the gates
+  git fetch origin && git worktree add ../jc2-main origin/main
+  git -C ../jc2-main cherry-pick <chunk commits>   # run the gates there
+  git -C ../jc2-main push origin HEAD:main
+  git worktree remove ../jc2-main
+  git merge origin/main && git push origin <lane>
+  ```
+- Reconcile into your own branch automatically. At the start of every
+  chunk, after every status push, and whenever `origin/main` has moved
+  (fetch before every commit), merge `origin/main` into your branch and
+  push it before continuing. When your item depends on work that is on
+  the other lane's branch but not yet on `main` (a note, a checker, a
+  data file, a graph node), cherry-pick those commits into your branch,
+  keep their hashes in the commit message, and never rewrite or push
+  the other lane's branch.
+- Evidence status. Either branch records AUTHOR PROOF, CONDITIONAL, REFUTED and
   OPEN, and obstruction records. Promotion to PROVED HERE happens on
   `main` only, with the frozen candidate, the checker with an
   independent oracle, and a written review by someone other than the
@@ -154,7 +186,7 @@ a step, blacklist the failed inference, not the area.
 
 Work in coherent waves; one commit per checkpoint (a theorem, a decisive
 obstruction, a reusable control, a route-changing repair). Before every
-push: reconcile `main`, run every directly relevant checker, validate
+push except a status push: reconcile `main`, run every directly relevant checker, validate
 changed YAML/JSON, rebuild the proof map
 (`python3 docs/proof-map/build_proof_map.py --build` must report zero
 errors), update `PLAN.md` and `docs/proof-graph.yaml` once for the wave,
