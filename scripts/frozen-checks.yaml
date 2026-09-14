@@ -451,6 +451,18 @@ direct-h2ii-general-m-endgame-leading-order:
   provenance: gate-run
   result: PASS
   seconds: 20.06
+direct-h2ii-resj-ggv-dictionary:
+  cap_seconds: 300
+  command:
+  - python3 check_h2ii_family_resj_astra.py
+  date: '2026-09-14'
+  expect: 0 failures
+  files:
+    research/general-pq-carry-20260911/check_h2ii_family_resj_astra.py: bd139d3e666656c2b321066cf7fb10b4ffc9cf1bf0617065c4679eeda01330cb
+    research/general-pq-carry-20260911/h2ii-family-resj-astra-20260914.md: 7fe3eab8943792b737addb0486eaac38b449f80ac455459a26bc19c522655075
+  provenance: gate-run
+  result: PASS
+  seconds: 4.35
 direct-h3-corner-residual-uniform:
   cap_seconds: 300
   command:

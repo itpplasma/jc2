@@ -1,5 +1,7 @@
 # The family residue constraints as a polynomial differential identity
 
+Reviewed 14 September (Claude Opus, independent, own oracle of 27 checks from the definitions; log `controller-uniform/reviews/h2ii-resj-astra-opusreview.md`): CONDITIONAL-PASS under (Piv_j) (reviewed on main), r-collapse and the audited chart inputs for the chart implication, and the note's own hypothesis (C_d): the dictionary Theorem (14) with its converse, Lemmas 1-2, (11), (13) and the j = 2, 3 certificates hold at the claimed scope; (C_d), i.e. A'(0) = 0 for every polynomial solution of the normalized GGV system at degree d >= 5, is by (14) a verbatim restatement of (Res_(d-1)), so the note reformulates the open gap in GGV coordinates and does not narrow it; one under-cited step (the high-row lemma in the (s,z) pencil chart, elementary for j >= 2) noted. Status after review: PROVED HERE at scope for the dictionary; (Res_j) for j >= 4 OPEN.
+
 14 September 2026, Astra worker, packet A5 uniform. Base:
 b1fe632896b175e7e83ebaa584e65d01fc8e2b91.
 Terminal status: **CONDITIONAL on the coefficient rigidity (C_d) below,

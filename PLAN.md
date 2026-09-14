@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 18:55 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 19:30 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -140,7 +140,11 @@ y + P^2 is an automorphism with gcd 16):
                             (reviewed 14:10); (9,13), (11,16) char-0
                             unit ideal (18:20, cofactors pending);
                             (Piv_j) PROVED HERE for every j; (Res_j)
-                            for all j the remaining step (GPT Astra)
+                            for all j the remaining step, and by the
+                            reviewed dictionary (19:30,
+                            direct-h2ii-resj-ggv-dictionary) it is the
+                            SAME statement as B2 at d = j+1: A5-uniform
+                            and Route B's exclusion are one problem
     A6 conclusion B != 16, then B > 20 by GGV.            conditional
     Route B (GGV's ODE, literature framework)
     B1 corrected necessary reduction: B=16 gives a solution of (3.8)
@@ -150,7 +154,9 @@ y + P^2 is an automorphism with gcd 16):
        every d, both branches mu3 = 0 and mu3 != 0 (no division by mu3,
        no y-translation).                 OPEN, rank 1B, external packet
     B3 conclusion.                                          conditional
-    A needs A3 and A5; B needs B2 alone. GGHV's small-degree result
+    A needs A3 and A5; B needs B2 alone; A5-uniform = B2 on the family
+    degrees (reviewed dictionary), so the two routes share their last
+    obligation and do not back each other up. GGHV's small-degree result
     disposes of j = 1, 2 in the paper, so A3/A5 may start at j >= 3.
     Not mandatory for the B16 paper (regression controls only): the
     uniform m=2 theorem and the (2,n) certificates, the (3,5) exclusion,
