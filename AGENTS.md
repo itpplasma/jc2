@@ -16,21 +16,48 @@ are history and controls, not instructions.
 
 ## Roles and branches
 
-- `main`: merged truth. Only the controller fast-forwards `chris` into it.
-- `chris`: the big unblocks (PLAN section 3, H1..H7), worked by the
-  controller and Chris. New mathematics is proved here.
-- `max`: the technical packages (PLAN section 4, T1..T8), worked by
-  Maximilian's lane. Mechanical, verifiable, no status promotion; `main` is
-  merged into `max` after every chris wave.
+- `main`: merged truth. A lane merges its own branch into `main` only
+  after the gates of "Commits and gates"; the merge commit is the
+  checkpoint. The other lane merges `main` back before it continues.
+- `chris` (controller and Chris) and `max` (Maximilian). Both branches
+  may work every live item of PLAN section 3 (blockers H1..H7) and
+  section 4 (packages T1..T11). New mathematics is proved under the
+  working method below on either branch.
+- Default ownership, by what an item needs. `chris` owns every run that
+  is compute heavy or needs software beyond Python (msolve, Singular,
+  Macaulay2, Sage, Lean) and every blocker step that needs no run data
+  or only such non-Python run data. `max` owns the Python-only packages
+  first, then the blocker steps that consume its own runs, and takes
+  the heavy non-Python runs last, only when everything else is
+  finished. PLAN.md tags every live H and T item with its owner and
+  the order.
+- Claiming. Before starting an item: `git fetch`, read the item's tag on
+  `origin/main`, `origin/chris` and `origin/max`. Work only an item
+  whose tag names your lane. To take an item outside the default, write
+  the tag with the date on your branch, push, then start; the earlier
+  push wins, and the later lane records a handoff line in the item
+  instead of working it. A lane never edits the other lane's item
+  lines in PLAN.md or the proof graph.
+- Status. Either branch records AUTHOR PROOF, CONDITIONAL, REFUTED and
+  OPEN, and obstruction records. Promotion to PROVED HERE happens on
+  `main` only, with the frozen candidate, the checker with an
+  independent oracle, and a written review by someone other than the
+  author (the other lane, or an independent model review whose log is
+  kept), recorded in `chris-wave-independent-reviews-20260913.md` or its
+  successor. Section 4 packages never promote a status.
 - `itpplasma/jc2-formal`: the Lean development (PLAN section 5), branch
   `corner-machine`, gate `bash scripts/verify.sh`; `Challenge.lean` is never
   touched. Gate F: a statement is formalized only after it is PROVED HERE
   and reviewed on paper in this repository and shown to be load-bearing
   for the producer; reusable, non-proof-specific lemmas go to
-  `itpplasma/algebraic-analysis` and are consumed pinned.
-- Model policy: no frontier-model research lanes for the blockers of
-  PLAN section 3. Bounded worker runs (Sol, Luna) only for the technical
-  packages, always with an exact checker, never promoting a status.
+  `itpplasma/algebraic-analysis` and are consumed pinned. Owner: `chris`.
+- Model policy: no autonomous frontier-model research lanes on the
+  blockers (no `research/*` branches, no unsupervised agent loops that
+  write proofs). A blocker is worked by a person with agents under the
+  working packet: predictions stated before every computation, the
+  first gap named, review before promotion. Bounded worker runs (Sol,
+  Luna) are allowed on both branches for computation with an exact
+  checker, never promoting a status.
 
 ## Stop list
 
@@ -39,7 +66,7 @@ attempts, the universal producers G0/G1 and their feeders, the two-ended
 budget, tuple-specific searches, immersed-reduction and family-minimality
 arguments, the earlier direct-route handoffs). Their graph nodes carry
 `execution: OBSOLETE-STOP`. A task is live only if it is in PLAN section
-3 (chris) or section 4 (max).
+3 or section 4, on either branch.
 
 ## Evidence discipline
 

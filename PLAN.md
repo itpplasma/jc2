@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 00:00 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 07:29 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -10,13 +10,19 @@ the earlier direct route is archived at
 `docs/history/PLAN-before-corner-machine-20260913.md`; its results remain
 inputs and keep their graph nodes.
 
-Branches: `main` is the merged truth; `chris` carries the big unblocks
-(controller and Chris); `max` carries the technical work packages of
-section 4 (Maximilian); after every chris wave `chris` is fast-forwarded
-into `main` and `main` is merged into `max`. Model policy: no
-frontier-model research lanes for the blockers of section 3; bounded
-worker runs only for the technical packages, with exact checkers, never
-promoting a status.
+Branches: `main` is the merged truth; `chris` (controller and Chris) and
+`max` (Maximilian) both work sections 3 and 4. Every live H and T item
+names its default owner and its place in that lane's order (`AGENTS.md`,
+Roles and branches): `chris` owns the compute-heavy and non-Python runs
+(msolve, Singular, Macaulay2, Sage, Lean) and the blocker steps that need
+no run data or only such data; `max` owns the Python-only packages first,
+then the blocker steps fed by its own runs, and the heavy runs last. A
+lane claims an item by pushing its tag before starting and merges its
+branch into `main` after the gates; the other lane merges `main` back
+before continuing. Promotion to PROVED HERE requires a reviewer who is
+not the author. Model policy: no autonomous frontier-model research lanes
+on the blockers; bounded worker runs on either branch only with exact
+checkers, never promoting a status.
 
 ## 1. Goal and route
 
@@ -104,7 +110,7 @@ AUTHOR PROOF, review pending:
 
 OPEN: everything in section 3.
 
-## 3. Blockers (chris: controller and Chris)
+## 3. Blockers (owner per item; closed and parked items have none)
 
 Assessment of every blocker, with what is expected to work and what is out
 of reach with the present methods: `docs/hard-blockers-20260914.md`.
@@ -118,7 +124,9 @@ H1. Uniform (2,n). CLOSED 14 September: independent review PASS, status
     s-coordinate reduction (`s-coordinate-reduction.md`) states the
     general-m form: under r-collapse (deg_r F=m in the shifted chart) the
     residual system is exactly m-1 scalar equations in w.
-H2. General m at d=4. State on 14 September, 04:40:
+H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
+    (no run data); msolve confirmations of collapsed systems chris.
+    General m at d=4. State on 14 September, 04:40:
     (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
         (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
         lemma plus 21 weighted cuts, `m3-weighted-collapse-and-pole-endgame.md`);
@@ -131,15 +139,20 @@ H2. General m at d=4. State on 14 September, 04:40:
         general m needs the no-gap cascade written for m digits.
     Exit: (i) for m=3 all n, then m>=4; with the audited bridge lemma this
     is B>20.
-H3. The residual theorem in corner terms: replace the specific form
+H3. Owner: chris, now (no run data).
+    The residual theorem in corner terms: replace the specific form
     r(r-lambda w)^3 by the corner data (face multiplicity pattern, weights,
     descent) so that R5 holds for every alpha=1 chart at once. Inputs: T2,
     T4 of section 4; the reason found in H1 (polynomiality in r of a forced
     coefficient function against an ODE-type constraint) is the candidate
     invariant.
-H4. Descent in every adapted chart, general statement (T3 is the
+H4. Owner: uniform statement chris, now (no run data); the thirteen
+    Delta=3 charts max via T3, after its packages.
+    Descent in every adapted chart, general statement (T3 is the
     mechanical part).
-H5. alpha>1. Tested on the Type II (3,5) chart
+H5. Owner: (i) max, after T4(a), fed by its own system; the solving of
+    any d=6 finite system (msolve) chris.
+    alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
     polar (ord_w F=-3p/2), so F,G are Laurent and there is no polynomial
@@ -157,34 +170,46 @@ H5. alpha>1. Tested on the Type II (3,5) chart
     the affine forcing; the dual residue form omega_F=w dr/F_w on the
     fibres is the geometric version. Exit: the residual negative rows
     eliminated to a contradiction or a solution.
-H6. Coverage per chart family (the bridge lemma redone for each family).
+H6. Owner: per family max via T2, after its packages; the uniform
+    version chris, with H3.
+    Coverage per chart family (the bridge lemma redone for each family).
 H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
     (section 7).
 
-## 4. Technical work packages (max branch)
+## 4. Technical work packages (owner per item)
 
 Each package is mechanical and verifiable; none proves new mathematics;
 each ends with a note, a checker, and a graph node at its evidence class.
 Nothing here changes a status of section 2. Alignment with the goal: T9
 and T10 feed H2, T3 feeds H4, T4 feeds H5, T2 feeds H6; T1 and T11 keep
-the audited results reproducible. Updated 14 September, 03:00.
+the audited results reproducible. Default owners follow the branches
+paragraph: max takes the Python-only packages in the order T10, T4,
+T3, T2, T11, T1 (Python replays), T7, then its blocker steps H2(i),
+H5(i), H4 per chart, H6 per family, and the heavy non-Python runs
+last; chris takes T9, the msolve parts of T1 and T4, the Lean items of
+section 5, and the blocker steps H2(ii), H3, H4 uniform, H6 uniform.
+Updated 14 September, 07:29.
 
-T1. Certificate replays on a second machine: `solve_chart_system_two_three.py
+T1. Owner: max for the Python replays, chris for the msolve replay.
+    Certificate replays on a second machine: `solve_chart_system_two_three.py
     --all`, `solve_chart_system_two_five_seven.py --all`,
     `check_uniform_two_n_emptiness.py`, the two m=3 author-proof checkers
     (`check_m3n4_weighted_certificate.py`, `check_finite_moment_coordinates.py`)
     and the collapsed m=3 systems (`controller-uniform/collapsed_endgame_m3.py n`
     then msolve, expect [-1] for n=4,5); record digests, versions and times
     in `chris-wave-independent-reviews-20260913.md`.
-T2. GGV corner tables beyond Table 2. Delivered and reviewed (PASS; the
+T2. Owner: max.
+    GGV corner tables beyond Table 2. Delivered and reviewed (PASS; the
     (3,5) d-range is settled: d=3,4,5 excluded, d=6 first survivor).
     Remaining: extend to coordinate sum 40, one SymPy certificate per row,
     both branches kept where they occur.
-T3. Descent per chart (feeds H4). For the thirteen Delta=3 types with
+T3. Owner: max.
+    Descent per chart (feeds H4). For the thirteen Delta=3 types with
     alpha=1 (`delta-three-maximal-face-classification.md`) prove
     polynomiality of the literal transforms in the chart (D,1/y) following
     `g2-delta2-higher-root-reduction.md` section 5.
-T4. Finite systems for the next charts (feeds H5 and H3). (a) The (3,5)
+T4. Owner: max builds the systems; chris solves them (msolve).
+    Finite systems for the next charts (feeds H5 and H3). (a) The (3,5)
     chart at its first live corner d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15:
     build the finite LAURENT system in the symplectic chart u=xy^2, v=1/y
     (J_{u,v}=-kappa, original polynomiality is exactly the support
@@ -202,40 +227,51 @@ T5. Formal-ready extraction. DELIVERED (Opus, 14 September):
 T6. Literature. DELIVERED (Opus, 14 September): monomial Jacobians and
     fractional-power tails, recorded in
     `literature-monomial-jacobian-20260914.md`.
-T7. Controls. Port the x=0 boundary gcd identity and the blacklisted
+T7. Owner: max. Controls. Port the x=0 boundary gcd identity and the
+    blacklisted
     transfer from the cusp-only attempts as controls into the chris notes;
     keep evidence classes.
-T8. Maintenance. Proof map rebuilt after every graph change
+T8. Owner: the merging lane. Maintenance. Proof map rebuilt after every
+    graph change
     (`python3 docs/proof-map/build_proof_map.py --build` must report zero
     errors; the PDF is generated locally and is NOT tracked); every note
     has a checker; no status is promoted on `max`.
-T9. CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
+T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
+    everything else is finished.
+    CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
     (installed; `-t` threads, `-g 2` for the reduced basis mod p, char 0
     for Q) or Singular. Deliver a converter from every saved coefficient
     system (formal/m3/*.json and the collapsed systems) to msolve input
     with integer coefficients, a howto note, and for each system that is
-    [-1] over Q a Nullstellensatz cofactor certificate (Singular `lift`)
-    checked by expansion. The full (3,4) system (84 equations, 32
+    [-1] over Q a Nullstellensatz cofactor certificate checked by
+    expansion (Singular `std` over Q on the collapsed (3,4) system did not
+    finish in 30 minutes where msolve needs a second; try `modStd` or a
+    Macaulay-matrix solve for the cofactors). The full (3,4) system (84 equations, 32
     variables) ran 3.3 hours and 59 GB in msolve mod p without a result
     and was stopped; it is no longer needed for the (3,4) exclusion, but a
     second-machine attempt (msolve -t all cores, or Singular modStd) would
     be an independent computational confirmation.
-T10. Uniform-n cube-face table for m=3 (feeds H2(i)). Compute the top
+T10. Owner: max, first in its order.
+    Uniform-n cube-face table for m=3 (feeds H2(i)). Compute the top
     weighted coefficients of J(F, P_n + lower modes) at the weights of the
     table in `m3-weighted-collapse-and-pole-endgame.md` section 3 from the
     full 57-parameter form, for n=4,5,7,8 (P_n by the finite binomial
     producer of `chart-system-m3-reduction.md`), and check that each
     ordinary cube cut forces the same coefficient for every n (the
-    controller's n=4 run gives -44 v11^2 at (6,5), then x9^2, z8^2); flag
+    controller's runs for n=4 and n=5 agree on the first six cuts, see
+    `s-coordinate-reduction.md` section 7); flag
     the three Lemma T weights (3,2), (2,1), (3,1) where the two-digit lemma
     is needed. No proof claimed.
-T11. Checker independence for the audited (2,n) theorem: make
+T11. Owner: max.
+    Checker independence for the audited (2,n) theorem: make
     `check_uniform_two_n_emptiness.py` import-free or accompany it by
     `controller-uniform/review_oracle_uniform_two_n_opus.py`, and extend
     its uniform pole step beyond the n=7 specialization (review items B2,
     B3); update the note's digest line.
 
 ## 5. Formalization track (jc2-formal, Palomar)
+
+Owner: chris (Lean and Lake are non-Python runs).
 
 State of `itpplasma/jc2-formal` (57cdecb, 13 September): direct route
 complete up to the single producer `jc2_of_mu_one_producer` (every Keller
