@@ -597,3 +597,97 @@ n>3 coprime to 3 under r-collapse; r-collapse for n>=7 and m>=4 is open.
 The full (3,4) msolve run was stopped by the controller after 3.3 hours at
 59 GB without a result; it is not needed.
 
+
+## Technical package T9 and the T1 msolve replays
+
+Controller lane `chris`, 14 September 2026 (Opus agent, worktree branch
+`chris`). Mechanical package: a converter, a howto, the T1 msolve replays and
+bounded Nullstellensatz certificate attempts. No new mathematics, no status
+promoted, nothing in PLAN section 2 touched. Everything here is
+EXACT-COMPUTATION-SELF-AUDIT evidence: a finite computation on a fixed system
+is a proof of that fixed system and of nothing else.
+
+### 1. The converter
+
+`controller-uniform/cas-pipeline/to_msolve.py` is the single entry point from
+the saved coefficient systems `formal/m3/*.json` and from the collapsed
+endgame family to msolve input files with INTEGER coefficients (denominators
+cleared per polynomial, content divided out). `--verify` re-reads the written
+file with `parse_ms_file`, a scanner that knows only the msolve grammar and
+shares no data structure with the writer, and checks per polynomial:
+integrality, content 1, support equality with the source, exact equality
+`parsed = lambda * source` with `lambda` recomputed from the parsed data and
+matched against the recorded multiplier, and agreement at random integer
+points. The howto is `controller-uniform/cas-pipeline/cas-pipeline-howto.md`;
+the expansion checker for certificates is
+`controller-uniform/cas-pipeline/verify_cofactors.py` (SymPy ring arithmetic;
+positive and negative control tested).
+
+The collapsed family is rebuilt inside the converter from the definitions of
+`s-coordinate-reduction.md` section 4, with the tails taken from the exact
+multinomial expansion instead of a series call, independently of
+`controller-uniform/collapsed_endgame_m3.py`. `--cross-check` compares the two
+implementations generator by generator up to nonzero rational factors:
+**n=4: 69 of 69 agree; n=5: 81 of 81 agree.** That is an
+independent-implementation confirmation of the collapsed systems themselves,
+not a re-run of the same code.
+
+All six targets converted and verified (one core):
+
+| target | gens | vars | bytes | convert + verify | SHA256 (char 0) |
+|---|---|---|---|---|---|
+| collapsed_m3n4 | 69 | 19 | 132125 | 0.5 s + 0.6 s | `3cdf1713..c634ce` |
+| collapsed_m3n5 | 81 | 20 | 498237 | 1.7 s + 2.2 s | `778e8701..80fff4` |
+| reduced_m3n4 | 91 | 35 | 123410 | 8.3 s + 1.0 s | `eb891cd9..6fb93e` |
+| final_reduced_m3n4 | 84 | 32 | 123509 | 27.7 s + 4.6 s | `a8f2807f..72a2cd` |
+| full_m3n4 | 168 | 62 | 1095141 | 325.5 s + 20.1 s | `4fe04d98..55c23d` |
+| reduced_m3n5_formulas | 9 | 17 | 9992 | 0.4 s + 0.0 s | `80f4164e..9d29a5` |
+
+`reduced_m3n5_formulas` is the row level of that file: the eight residual rows
+in the abstract variables, with the coefficient budgets NOT imposed. The
+budget-substituted target `reduced_m3n5` exists in the converter and was not
+run here.
+
+### 2. T1 msolve replay of the collapsed (3,4) and (3,5) systems
+
+Fresh files from the converter, msolve 0.10.1, 8 threads, on the 32-core
+94 GB machine while a second heavy msolve run of the lane used the rest.
+Command lines, with `$CAS = research/general-pq-carry-20260911/controller-uniform/cas-pipeline`
+and `$W = ~/data/jc2-scratch/m3/t9`:
+
+    python3 $CAS/to_msolve.py collapsed_m3n4 --char 0     --out $W/collapsed_m3n4_Q.ms     --verify --cross-check
+    python3 $CAS/to_msolve.py collapsed_m3n4 --char 32003 --out $W/collapsed_m3n4_32003.ms --verify --cross-check
+    python3 $CAS/to_msolve.py collapsed_m3n5 --char 0     --out $W/collapsed_m3n5_Q.ms     --verify --cross-check
+    python3 $CAS/to_msolve.py collapsed_m3n5 --char 32003 --out $W/collapsed_m3n5_32003.ms --verify --cross-check
+    msolve -f $W/<file>.ms -t 8      -o <file>.solve.out      # solving mode
+    msolve -f $W/<file>.ms -t 8 -g 2 -o <file>.out            # reduced basis
+
+| system | char | bytes | mode | wall | output |
+|---|---|---|---|---|---|
+| collapsed (3,4), 69 gens, 19 vars | 0 | 132125 | solving | 6.45 s | `[-1]` |
+| collapsed (3,4) | 0 | | `-g 2` | 6.70 s | basis of length 1, element `1` |
+| collapsed (3,4) | 32003 | 132129 | solving | 5.77 s | `[-1]` |
+| collapsed (3,4) | 32003 | | `-g 2` | 6.63 s | basis of length 1, element `1` |
+| collapsed (3,5), 81 gens, 20 vars | 0 | 498237 | solving | 660.66 s | `[-1]` |
+| collapsed (3,5) | 0 | | `-g 2` | 618.34 s | basis of length 1, element `1` |
+| collapsed (3,5) | 32003 | 498241 | solving | 651.55 s | `[-1]` |
+| collapsed (3,5) | 32003 | | `-g 2` | 603.13 s | basis of length 1, element `1` |
+
+SHA256 of the inputs:
+
+    3cdf17136b6aadfb1edee9685ced070f26852aa0d8dbeacdee4bc47d77c634ce  collapsed_m3n4_Q.ms
+    41880188e8c2c92243170232987d5e6e4996bb790df9df596c833e6d44b012ad  collapsed_m3n4_32003.ms
+    778e87018103ae6cb86aae0eab172b324c907d2ec7b4805ba67e67d31380fff4  collapsed_m3n5_Q.ms
+    b28fbd09bf296fefe45357daba5c4e11cedf266ef3033cbd90be71daab70ca82  collapsed_m3n5_32003.ms
+
+Both systems are the unit ideal in both characteristics and in both msolve
+modes, on files rebuilt from the definition by a second implementation. One
+correction to the controller's earlier timing remark: only (3,4) is a
+seconds-long run; (3,5) takes about ten minutes at 8 threads, in either mode
+and either characteristic.
+
+What this is and is not. `[-1]`, equivalently the reduced basis `1`, says that
+the fixed system in that file has no solution over the algebraic closure of
+the field of that file. The 32003 runs are a necessary condition only and are
+never quoted alone; the char-0 runs are the ones that speak about C. msolve
+emits no cofactors, so a replay is a replay and not a certificate object.

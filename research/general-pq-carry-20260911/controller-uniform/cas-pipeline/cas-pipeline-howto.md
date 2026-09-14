@@ -176,7 +176,9 @@ machine down, and expect the cap, not the clock, to be the binding bound.
 
 ## 5. Measured timings (14 September 2026)
 
-Collapsed systems, fresh files from the converter, 8 threads:
+Collapsed systems, fresh files from the converter, 8 threads. Only (3,4) is a
+seconds-long run; (3,5) takes about ten minutes in either mode and either
+characteristic.
 
 | system | char | mode | wall | output |
 |---|---|---|---|---|
@@ -184,8 +186,8 @@ Collapsed systems, fresh files from the converter, 8 threads:
 | collapsed (3,4) | 32003 | msolve solving | 5.77 s | `[-1]` |
 | collapsed (3,4) | 0 | msolve `-g 2` | 6.70 s | basis `1` |
 | collapsed (3,4) | 32003 | msolve `-g 2` | 6.63 s | basis `1` |
-| collapsed (3,5), 81 gens, 20 vars | 0 | msolve solving | see the review note | `[-1]` |
-| collapsed (3,5) | 32003 | msolve solving | see the review note | `[-1]` |
+| collapsed (3,5), 81 gens, 20 vars | 0 | msolve solving | 660.66 s | `[-1]` |
+| collapsed (3,5) | 32003 | msolve solving | 651.55 s | `[-1]` |
 | collapsed (3,5) | 0 | msolve `-g 2` | 618.34 s | basis `1` |
 | collapsed (3,5) | 32003 | msolve `-g 2` | 603.13 s | basis `1` |
 
