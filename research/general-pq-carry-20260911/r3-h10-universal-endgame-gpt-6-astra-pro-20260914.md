@@ -1,15 +1,15 @@
-# H10 under H9: automatic top primitives, the exact finite-place leading branches, and the equality operator
+# H10 under H9: global source primitives and the exact two-label H5 remainder
 
 14 September 2026. GPT-6 Astra Pro. **OPEN: universal residual emptiness, even with H9 assumed.**
 **AUTHOR PROOF, unreviewed**, of the statements proved below; no status promotion.
-The new finite-place alternative is a common-power branch or an explicit critical Wronskian branch, not the polynomial-chart Key Lemma with its kernel suppressed.
-At the H5 corner this gives 28 possible pole slopes for all coprime (m,n), 27 necessary slope labels at (2,3) after the integrated U3 cut, and 23 after the four equality-order exclusions in section 5.1. Universal emptiness is not proved.
+The leading alternative retains a common-power kernel and a critical Wronskian branch. Complete resonance subtraction now supplies a GLOBAL polynomial source primitive on every common-power branch with theta>0.
+At H5 this reduces 28 leading slopes to FOUR uniformly in coprime (m,n); at (2,3), combined with the previous local exclusions, only TWO remain, with the exact root configurations in section 5.2. The f_11 orders reduce to 26,27,28. Their marked nonlinear completion, and universal emptiness, remain open.
 
 ## Working packet
 
 TERMINAL CLAIM: packet `packets/r3-h10-universal-endgame.md`: under the universal pole lemma H9, exclude every marked atlas residual system by the top moment, leading valuation, and equality-order steps; identify the d=4 (Res_j) specialization exactly.
 ESTABLISHED: U1 sections 2–7, H6 sections 2–3, H3 sections 3–6, finite moments sections 1–4; the reviewed general-m, equality-family, Fable pivot, and Astra dictionary notes at their stated scopes. H5 sections 3–6 and the newly integrated U3 sections 2–5 are used only with their explicit H5 support/face hypothesis, including its p=4m to p=6m rescaling.
-FIRST GAP: exclude the rank-stratified equality equations (15) on every surviving branch of Theorem 3, with both endpoint data and all marked coefficients retained. At H5 (2,3), section 5.1 eliminates four labels; the 23 labels in (17a), all with E0>4D, the U3 conditions, and the shared infinity equation (18) have not been shown inconsistent.
+FIRST GAP: exclude the rank-stratified equality equations (15) on every surviving branch of Theorem 3, with both endpoint data and all marked coefficients retained. At H5 (2,3), only (3,1) and (4,1) with the explicit root configurations (17b)--(17d) remain after the sourced polynomial-primitive test; the U3 conditions and shared infinity equation (18) still have to be imposed on their full nonlinear completions.
 FALSIFIER: a missing leading branch; a nonmonomial common-power initial form declared impossible without the nonzero source; a dropped negative row, character, mode, source term, or zero stratum; an actual supported solution with kappa nonzero.
 FORBIDDEN INFERENCES: raw-atlas degree collapse implies the adapted polynomial hypotheses of H3; a primitive on the coefficient cover forces a single root; coprime m,n means coprime mW,nW; generic pivots are universal; the 27 labels are 27 proved nonempty strata; d=4 (Res_j) closes the atlas; a first-order obstruction closes all deformation orders.
 CHECK: `check_r3_h10_gpt-6-astra-pro.py`; independent source derivatives, finite-binomial and recurrence powers, all 18 Laurent moments, both (5,7) roots with every surviving constraint, exact slope enumeration, the equality operator, and hostile controls. No project checker is imported.
@@ -212,6 +212,28 @@ For E=2r<4D, take A through r-1. The same difference v has principal part `-(3/8
 Finally E=4D has r=2D. At that order both the cubic and half-root terms may have a simple pole, but no higher pole: v has principal part `-((3/8)B^2+(c_2/2)B)/H`. The sourced equation is now `2D H(Hv)'=K`. Since Hv is regular, K(beta)=0, again a contradiction. An additional order-4D homogeneous term is c_4/H and is annihilated by the same operator, so it cannot evade this conclusion. QED.
 The first-pole argument is in the local ring at beta, not an assertion that the global spectral variable is polynomial. Laurent coefficients are regular at every nonzero beta, which is exactly how the theorem is used next.
 
+### 4.3. Complete resonance subtraction and the polynomial source primitive
+
+**Theorem 7 (uniform in the corner and m,n, on a common-power branch).** Let (14)--(15) hold with E0>0, f_0=H^m, g_0=H^n. Put `theta=(pa-q)/D` and assume theta>0. There is a polynomial C(z) satisfying
+
+    C' - theta (H'/H) C = z^(a-1).                        (16e)
+
+No squarefree hypothesis on H is made. Every nonzero root of H is a simple root of C and has multiplicity mu with theta*mu != 1. At zero C also vanishes. One may choose C with every exponent congruent to a modulo q; its degree is either a, or the integer theta*W>a, in that character. For a=1 and nonmonomial H, only the latter alternative is possible; C is squarefree and rad(H) divides C.
+*Proof of the load-bearing subtraction.* For fixed f=Fhat the left side of (15) is linear in g=Ghat. For every integer j>=0 the formal series `delta^j f^((nD-j)/(mD))` is an EXACT homogeneous solution, by direct differentiation: its two contributions have the factor `j+D(m*(nD-j)/(mD)-n)=0`. Its leading coefficient is H^(n-j/D). Such a series has rational coefficients precisely when that leading power is rational. Subtract f^(n/m) first. Inductively, a first unmatched coefficient at order j<E0 solves `D H h'+(j-nD)H'h=0`, hence is c_j H^(n-j/D) or zero. Subtract the corresponding entire homogeneous series, retaining c_j, and continue through E0-1. This is a FINITE induction in C(z)[[delta]], including every rational resonance when H is a proper power, not just j divisible by D. The remaining coefficient v at E0 is rational and satisfies
+
+    m H^(m-1) [D H v'+(E0-nD)H'v]=q h kappa z^(a-1).
+    C=(mD/(q h kappa)) H^m v.                             (16f)
+
+Substitution and E0=(m+n)D+q-pa give (16e). Thus earlier nonlinear terms have been absorbed by exact homogeneous solutions, not incorrectly declared divisible by H.
+If C had a pole of order k>0 at a root of H of multiplicity mu, the leading coefficient in (16e) would have the nonzero factor -k-theta*mu. A pole elsewhere is also impossible, by differentiation. Thus C is polynomial. At a nonzero root of H, C must vanish to cancel H'/H, and a zero of order >=2 could not produce the nonzero right side there. This proves simplicity and theta*mu!=1. At zero a nonzero C(0) would create an unwanted simple pole. For a=1 an additional multiple root of C outside H would also make the left side zero, so C is squarefree.
+Because H(zeta z)=zeta^W H(z), averaging `zeta^-a C(zeta z)` over zeta^q=1 preserves (16e) and selects its character. If d=deg C, its leading coefficient is multiplied by d-theta*W. Degree comparison gives d=a or d=theta*W>a. For a=1, d=1 cannot accommodate zero and a nonzero root of H. This proves every assertion. Other branches (E0=0, theta<=0, or no positive pole) are not eliminated by this theorem. QED.
+
+This closes a genuinely global obstruction in the equality row: a local primitive at each individual root is insufficient; (16e) must have ONE polynomial C. Conversely, (16e) supplies a rational source completion for f=H^m by (16f). That completion has poles at nonzero roots of H and does not supply a marked Laurent solution. It is a control, not a counterexample.
+
+**Proposition 9 (no transverse pivot degeneracy after nD).** At any order e>nD, the correction V_e in (16a) has no homogeneous freedom on the marked Laurent space, even at repeated roots. Indeed every exponent of g_e is >=(nD-e)/p; every exponent of H^(n-m)f_e is at least this bound because ord_0 H>=D/p by (13). Thus every possible exponent k of V_e satisfies
+`Dk+(e-nD)W >= (e-nD)(W-D/p)=(e-nD)q*mu/p>0`.
+The leading coefficient of (16a) on z^k is therefore the nonzero number `lc(H)^m*(Dk+(e-nD)W)` in row z^(mW+k-1). Descending these rows gives V_e uniquely, and all unconsumed rows and exact marked reconstruction `m g_e-n H^(n-m)f_e=V_e` remain compatibility equations. This is NOT uniqueness of f_e,g_e, nor a claim that those nonlinear compatibilities vanish. This proof gives a corner-uniform pivot statement without generic minors or a squarefree restriction.
+
 ## 5. The H5 (3,5), d=6 calibration
 
 H5's spectral variable v is called t here; v in (1) denotes the coefficient-cover degree. Here the corner label (3,5) is NOT the degree ratio: this section uses (m,n)=(2,3), with its H5 support/face hypothesis. In (1), rho=2,h=1,a=1,W=6, `R=B^3`, `B=u(u-lambda0)^5`, eta=sqrt(B), gamma=3, v=2, ell=-6,S=12,T=18.
@@ -262,6 +284,37 @@ After these four exclusions, (17) is replaced by the necessary list
 
 There are 23 labels, all p/q>=3 and hence E0>4D. This is genuine new exclusion of four branches, not a claim that the other 23 are nonempty. Their post-resonance nonlinear equations, every repeated-root stratum, all U3 data, and the shared infinity equation (18) remain. Theorem 5 does not extend past its stated bound by extrapolation.
 
+### 5.2. The sourced polynomial primitive leaves only two H5 labels at (2,3)
+
+**Corollary 8 (exact source-compatible restriction).** For the 23 labels in (17a), (16e) has a solution only at `(p,q)=(3,1)` or `(4,1)`. Here a=1 and theta=(p-q)/(6p-15q); all labels have 4D<E0<5D. Consequently `1<deg C=6theta<=4`. Writing d=6theta gives `p/q=(5d-2)/(2d-2)`: d=2,3,4 yield (4,1),(13,4),(3,1). The middle label has d=3 not congruent to 1 modulo 4 and is excluded. Equivalently its H=z^2(z^4+h_1) has five distinct roots, too many for C. Thus twenty-one additional labels are excluded, not just moved to a new inequality.
+Before using the fixed-(2,3) exclusions, the same source argument is UNIFORM in coprime m,n on the H5 two-face support: substituting p/q=(5d-2)/(2d-2) in the finite bounds of (13) and imposing d=1 mod q leaves, among the original 28 labels, (3,1),(4,1),(8,3),(13,5),(14,5). The last has theta=1 at a simple nonzero root, impossible by Theorem 7. The remaining four do admit the source polynomial below or in the checker; only at (2,3) are (8,3),(13,5) removed by the previous local arguments. This also proves the two-label necessity without using U3's order-15 exclusion; (16e) already excludes (15,1).
+At `(4,1)`, D=9,E0=42,theta=1/3 and deg C=2. Therefore H has precisely two distinct roots. With the marked zero kept fixed, (13) implies
+
+    H=h_0 z^(6-L)(z-beta)^L, beta*h_0!=0, L=1 or 2,
+    C=3z(z-beta)/((3-L)beta).                              (17b)
+
+Indeed the cap gives L<=3; a quadratic vanishing at 0,beta is a multiple of z(z-beta), and (16e) on it is the constant beta*(1-L/3). Hence L=3 is excluded and the displayed C proves sufficiency for this source condition when L=1,2.
+At `(3,1)`, D=3,E0=13,theta=2/3 and deg C=4. The complete marked source-compatible set has the following finite recipe. Take integers mu_0,...,mu_3>=0 summing to 6, with mu_0,mu_1>=1; set w_i=3-2mu_i (all nonzero). Take a root X of
+
+    w_2(w_2+w_3)X^2+2w_1w_2 X+w_1(w_1+w_3)=0,
+    Y=-(w_1+w_2 X)/w_3,  r=(0,1,X,Y),                    (17c)
+
+retaining only distinct r_i. The equation is LINEAR when w_2+w_3=0, and that stratum remains. For arbitrary beta,h_0!=0 put
+
+    H=h_0 product_(i=0)^3 (z-beta*r_i)^mu_i,
+    C=beta*3 T(T-1)(T-X)(T-Y)/(w_1(1-X)(1-Y)), T=z/beta.   (17d)
+
+A zero mu_i denotes a root of C unused by H. In particular the marked zero has multiplicity mu_0, not necessarily the largest multiplicity. No translation of the actual chart has been used.
+*Necessity and sufficiency.* C is squarefree and contains the roots of H. At its four roots, (16e) gives `1/C'(r_i)=w_i/3` after scaling the chosen nonzero H root to 1. The first three coefficients at infinity in the partial fractions of 1/C give `sum w_i=sum w_i r_i=sum w_i r_i^2=0`. Their last two equations are exactly (17c). Conversely distinct r_i give a rank-three Vandermonde matrix; these moments determine the four reciprocal derivatives up to scale. Formula (17d) fixes that scale at r_1. Then C'-theta(H'/H)C is polynomial of degree <=2 and equals 1 at all four roots of C, so equals 1 identically. This proves BOTH directions for the polynomial-primitive condition.
+The possible nonzero multiplicity partitions are exactly
+`(5,1), (4,2), (4,1,1), (3,2,1), (3,1,1,1), (2,2,2)`.
+There are only eight partitions of 6 into two to four positive parts. For (3,3) and (2,2,1,1), the weights in the moment equations are two equal positive and two opposite negative weights: equality of the sums and sums of squares makes the two unordered pairs of roots identical, contradicting distinctness. All other partitions occur. For classification of the ABSTRACT root sets, temporarily normalizing a largest root to 0 and the next listed root to 1 gives the exhaustive collision-free equations respectively
+`9X^2+3X+2, 9X^2-3X-1, 2X^2+X+2, 2X+1, X^2+X+1, X^2-X+1`.
+This auxiliary normalization is not a coordinate change of the polynomial pair. Recipe (17c), not that ordering, keeps EVERY placement of the actual marked zero. The checker treats all 35 ordered tuples, including eight linear cases; 44 distinct-root solutions counted with ordering survive. These are not 44 inequivalent charts or full solutions.
+**Sharper f_11 cut.** On (17b), h_5=[z^5]H is nonzero, so the exact exponent map in (14) gives ord_lambda0 f_11=30-p=26. On (17d), it gives 27 unless h_5=0. The multiplicity-weighted centroid of the six abstract normalized root sets is respectively 1/6, 1/3, (1+X)/6, 1/4, 0, (1+X)/3; substitution in their displayed polynomials shows it is a root only for (3,1,1,1), at its triple root. Hence h_5=0 occurs exactly when that triple root is the marked zero, giving H=h_0 z^3(z^3-beta^3). U3 section 1 has f_11 in u^6 C[u], degree 34 and leading coefficient -36c, so its order at lambda0!=0 is at most 28. In this last stratum it is therefore exactly 28 and
+`f_11=-36c u^6(u-lambda0)^28`.
+Thus the new residual obligation at (2,3) is (15) on (17b) and (17c)--(17d), with f_11 of order 26,27 or 28, all U3 periods, endpoint constants, support and infinity equation (18). The source primitive is compatible there; marked nonlinear completion is not proved possible or impossible. No reduction of these systems to d=4 (Res_j) is established.
+
 ## 6. Exactly what becomes (Res_j) at d=4
 
 Use the REVIEWED adapted-chart bridge and collapse, not a substitution guessed from (1). On the B16 family `(m,n)=(2j+1,3j+1)`, j>=2, the reviewed general-m leading theorem leaves the tied part
@@ -279,9 +332,9 @@ The raw-atlas critical calibration also matches: at (5,7), p/q=7/9 and f_0=z^20+
 
 ## 7. Validation and provenance
 
-The initial checkpoint passed 403 exact checks. The follow-up adds 35 definition-based checks for (16a)–(16d), both odd-source branches, the first-resonance obstruction, and the independent (8,3) Taylor-row exclusion. The full checker passes 438 exact checks in 5.962 seconds, SymPy 1.14.0, with a 55-second deadline. All 18 Laurent derivative identities and both endpoint mode grids are tested against original source derivatives at exact coefficient-cover points. The source-defined negative minor has 64 nonzero pivots and eight retained constants. The two (5,7) roots are solved independently from the moment definitions, not by importing their stored certificates.
-Finite tests support the universal proofs above; the integer proof of (13), the gcd proof at H5, and the exact operator derivation are not extrapolations from the tested range. The U3 period pivots are independently checked by perturbing their actual bivariate source slots.
-Prediction deviation: the initial auxiliary probe incorrectly tried degree one at both calibration faces and found no solution; (5) requires degree two. The corrected quadratic probe and every other executed prediction passed. The first complete checker run passed 400 checks; the added source-defined period and infinity checks pass as well. Follow-up predictions P10–P15 were recorded before their first probe; all 35 checks matched, including the fact that the even pre-resonance local condition does not itself exclude (8,3). The separate zero-root/marked-row argument closes that label.
+The previous pushed checkpoints passed 403 and 438 checks. This continuation passes **659 exact checks in 7.744 seconds**, SymPy 1.14.0, with a 55-second deadline. It independently differentiates the source and proper-power homogeneous modes, solves the degree-bounded primitive equation, verifies all 35 marked quartic tuples modulo their full linear/quadratic equations, retains both algebraic roots and all zero strata, checks the centroid/f_11 consequence and verifies the nonzero transverse pivots on repeated-root examples. Rational source completions with forbidden nonzero-root poles are retained as controls, not marked solutions.
+The original tests of all 18 Laurent moments, both endpoint grids, the 64 negative-block pivots, both (5,7) roots and all hostile controls still pass. No project checker or precomputed residual certificate is imported. Universal claims use the proofs above; the finite recipe is complete because its degree and multiplicity bounds are proved, not extrapolated from a degree sample.
+Prediction deviation: the initial auxiliary probe tried degree one, whereas both calibration faces require degree two. Its corrected quadratic probe passed. All subsequent predictions P10--P24 matched, including the rational proper-power resonance, the 23-to-2 source filter, the nonempty source-only controls, the linear quartic cases and the sharper f_11 cut. The first replay of this continuation passed 625 checks; P24 added the separately predicted centroid tests, giving the final 659. No mathematical prediction in this continuation failed.
 Required provenance, in addition to the packet and preamble:
 `u1-universal-laurent-r4-gpt-6-astra-pro-20260914.md` §§2–7;
 `h6-uniform-coverage-astra-20260914.md` §§2–3 (including its GGV auxiliary input);
@@ -294,13 +347,14 @@ Required provenance, in addition to the packet and preamble:
 `h5-laurent-d6-gpt-6-astra-pro-20260914.md` §§1,3–6;
 `u3-h5-residual-23-gpt-6-astra-pro-20260914.md` §§2–5,7, including its integrated review limitations;
 `docs/audits/b16-two-route-audit-20260914.md` §8, read from repository root.
-Shell cloning failed DNS, including the follow-up retry. The original delivery was an offline two-file mail patch. In the follow-up the GitHub connector exposes Git-object and ref writes and is used to publish this checkpoint on the named worker branch, based on the same pinned chris commit. The initial checkpoint is verified at `21a649d7453df8794ebb8bd119ed7f3102d683c2`; the earlier patch packaging hash is not a jc2 commit.
-No repository-wide gate or independent review is claimed. Only the two worker deliverables are added; no dashboard, proof graph, or status file is edited.
+Shell cloning failed DNS, including the present continuation retry. The original delivery was an offline two-file mail patch. In the follow-up the GitHub connector exposes Git-object and ref writes and is used to publish this checkpoint on the named worker branch, based on the same pinned chris commit. The initial checkpoint is verified at `21a649d7453df8794ebb8bd119ed7f3102d683c2`; the earlier patch packaging hash is not a jc2 commit.
+This continuation starts from the verified worker commit `78dd508dcfba9e98543cc30c5ecefa1a1599ac95`; chris remains at the pinned base. No repository-wide gate or independent review is claimed. Only the two worker deliverables are changed; no dashboard, proof graph, or status file is edited.
+Checker SHA256: `d912353b65a1a2857176a29b12d36951aa8c53078646b437e7558af48070d8ec`.
 
 ## First gap
 
-**OPEN under H9:** prove the sourced order e=E0 of (15), with all earlier and later rows, cannot be completed on every common-power or critical branch, while satisfying the actual U1 endpoint, character, and marked polynomial conditions. This requires a uniform rank/resonance and nonlinear equality argument; the factor in (16) alone is insufficient.
-At H5 (2,3) the explicit remaining problem includes the 23 labels (17a), U3's ord f_11=16,...,28 and five period conditions, the full 18 residual rows, and the shared Laurent infinity data (18). Their emptiness is NOT proved. No complete numerical classification of all atlas corners surviving these equality constraints is obtained.
+**OPEN under H9:** exclude marked nonlinear completion of (15) on every remaining critical/common-power branch, with all earlier and later rows. For theta>0, Theorem 7 now imposes the global polynomial condition (16e); Proposition 9 closes transverse pivot nonvanishing for e>nD. Neither result eliminates the earlier-order coefficients or proves the remaining compatibility equations inconsistent.
+At H5 (2,3) the remaining problem is exactly restricted to the TWO labels (3,1),(4,1) and source-compatible configurations (17b)--(17d), with U3's five periods, the sharper f_11 orders 26,27,28, all 18 residual rows and the shared infinity data (18). Their emptiness is NOT proved. The general atlas also retains critical and theta<=0 branches not excluded by Theorem 7.
 At d=4 on the B16 family, the remaining equality assertion is exactly (Res_j) for every j and both roots. It is not claimed proved here; the fixed j controls are not progress on its uniform quantifier.
 
 ## Controls
@@ -309,3 +363,5 @@ The H5 common-power control keeps both faces but has J=0; the noncommuting two-f
 The descended n=5 witness retains J=5r^2/8 despite vanishing positive w-rows. The (32,48) fixture retains J_11=486r^4. Both extreme roots retain their nonzero row-two defect. The finite-row family retains its full higher defect and fails the stipulated top form. These are replayed from their defining polynomials.
 The completion term alpha*w pulls back to alpha/y and lacks polynomial descent. The Abhyankar pair has J(C,D)=C, not a nonzero constant; no coprimality assumption is manufactured from it. Genuine automorphisms retain the exact atlas multiplier, including rho-h-2=-1, and are not excluded for having Laurent poles.
 Both (5,7) roots, every lower mode, all allowed integration constants, and H=alpha0=0 strata are retained. U3's nonunit-b quotient control shows why a polar root coefficient need not create a negative tail. The Euler terms and negative infinity face are checked explicitly. The new even pre-resonance control has nonzero local forcing and prevents falsely strengthening Theorem 5 to every E; it is not a full marked Keller pair. No fixed-case control, primitive, linear obstruction, or common-power factor is presented as the missing universal equality proof.
+
+The new proper-power control retains a rational j=1 resonance although D=3; restricting to j divisible by D would be false. The theta<0 control has a rational nonpolynomial C and prevents deleting that hypothesis. The source-compatible p=3,p=4 rational completions have nonzero Jacobian forcing but poles at nonzero roots of H, so are rejected by the exact Laurent/marked membership, not misreported as Keller pairs.

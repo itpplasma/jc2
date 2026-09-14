@@ -39,6 +39,19 @@ P15: Exactly four of the old 27 labels are removed, leaving 23, all p/q>=3.
 These are tests of necessary local implications, NOT a full H5 certificate.
 
 
+Predictions recorded before the source-primitive computations, 14 September 2026.
+P16: For f_0=H^m and g_0=H^n, successive subtraction of every rational homogeneous mode delta^e f^((nD-e)/(mD)) below the source E leaves a rational v satisfying m H^(m-1)(D H v'+(E-nD) H'v)=K. With C=mD H^m v/(q h kappa) and theta=(pa-q)/D, this is C'-theta H'/H C=z^(a-1). The subtraction retains all constants and all rational root indices, also if H is a proper power.
+P17: theta>0 implies C is polynomial; for a=1 it vanishes simply at every root of H and is squarefree. A nonmonomial H permits only deg C=theta W, a positive integer >1. Character averaging additionally requires deg C=1 modulo q for the H5 grid.
+P18: Among the 23 previous H5 labels, integrality leaves (3,1),(4,1),(13,4); the character/root count excludes (13,4). Exactly two slope labels remain; no assertion of nonlinear realizability.
+P19: At (4,1), deg C=2 and theta=1/3 force H=z^(6-L)(z-beta)^L, L=1 or 2 only, up to a nonzero leading scalar. C=3z(z-beta)/((3-L)beta) is the normalized primitive. L=3 has no nonzero source.
+P20: At (3,1), deg C=4, theta=2/3; root multiplicities are drawn from (5,1),(4,2),(4,1,1),(3,2,1),(3,1,1,1),(2,2,2). The partitions (3,3) and (2,2,1,1) force collisions and are excluded. Every allowed placement of the marked zero must be retained, not moved to the highest multiplicity.
+P21: The marked quartic recipe w_i=3-2 mu_i, r_0=0,r_1=1,r_2=X,r_3=Y yields w_2(w_2+w_3)X^2+2w_1w_2 X+w_1(w_1+w_3)=0, Y=-(w_1+w_2 X)/w_3. Distinct roots reconstruct C=3 z(z-1)(z-X)(z-Y)/(w_1(1-X)(1-Y)). The equation can be linear, which is retained. The moment recipe is necessary and sufficient for this polynomial-primitive condition, not for the full H5 system.
+P22: For e>nD the sourced linear transverse operator has positive leading pivot D k+(e-nD)W on all genuinely marked powers, because k>=(nD-e)/p and min exponent H>=D/p. This is injectivity of the V correction, not uniqueness of both F and G.
+No Groebner basis, modular test, or inference from finite labels to universal emptiness.
+P23 (before the additional all-(m,n) probe): within the original 28 H5 slopes, integrality and character alone leave (3,1),(4,1),(8,3),(13,5),(14,5). The last has theta=1 at a simple nonzero root and is excluded. Thus the source condition leaves four labels uniformly in coprime (m,n); at (2,3) the prior local exclusions remove the latter two. For H=z^3(z^3-1), theta=5/3, and H=z(z^5-1), theta=8/3, the degree-10 and degree-16 polynomial primitive equations do have solutions and must not be declared empty.
+
+P24 (before the marked-centroid probe): on (17c)--(17d), the z^5 coefficient of H can vanish only for mu_0=3 with multiplicity partition (3,1,1,1), where H=h_0 z^3(z^3-beta^3). Consequently H5 (2,3) forces ord_lambda f_11=26 on p=4, and 27 or 28 on p=3, with 28 exactly on that marked central triple-root configuration. The original degree-34/u^6 bounds, not a generic coefficient assumption, give the upper limit 28.
+
 The finite derivative jets below are exact evaluations, not genericity proofs.
 Default deadline: 55 seconds. Requires Python 3.10+ and SymPy.
 """
@@ -643,6 +656,211 @@ def followup_equality_exclusions() -> None:
     require(all(p>=3*q for p,q in labels-cut),'every remaining label has slope at least three')
 
 
+def source_primitive_checks() -> None:
+    """Fresh source-ODE oracle; no stored classification certificate is imported."""
+    from itertools import product
+
+    d = S.symbols('delta')
+    def euler(f, g, D, m=2, n=3):
+        return d*jac(f, g, z, d) + D*(m*f*S.diff(g, z)-n*S.diff(f, z)*g)
+
+    # Extract the sourced coefficient from the defining bracket, not (16e).
+    for m, n, D, E in [(2,3,3,13), (2,3,9,42), (3,5,7,59)]:
+        H = z**3*(z-1)**2
+        v = (1+z)/H**m
+        F, G = H**m, H**n+d**E*v
+        source = S.Poly(euler(F,G,D,m,n), d).coeff_monomial(d**E)
+        C = S.cancel(H**m*v)
+        theta = S.Rational((m+n)*D-E, D)
+        equal(source, m*D*(S.diff(C,z)-theta*S.diff(H,z)*C/H),
+              f'complete source normalization m={m},n={n},D={D},E={E}')
+
+    # A proper-power H allows a rational resonance at j=1, NOT divisible by D=3.
+    K = z*(z-1); H = K**3; B = z+2
+    F = H**2+d*B
+    mode = sum(S.binomial(S.Rational(4,3),j)*d**(j+1)*K**8*(B/H**2)**j
+               for j in range(3))
+    residual = S.Poly(euler(F,mode,3),d)
+    for j in range(1,4):
+        equal(residual.coeff_monomial(d**j),0,
+              f'proper-power homogeneous mode retained, delta-order {j}')
+    require(S.Rational(3)-S.Rational(1,3)==S.Rational(8,3),
+            'proper-power mode has rational leading H^(8/3) at j=1')
+
+    # Positivity of theta is essential to the polynomial conclusion.
+    H = z*(z-1)
+    C = (z**3/3-z**2/2+1)/H
+    equal(S.diff(C,z)+S.diff(H,z)*C/H,1,'theta-negative rational primitive control')
+    require(S.residue(C,z,1)!=0,'theta-negative control is not polynomial')
+
+    all_labels={(p,q) for q in range(1,6) for p in range(1,16)
+                if gcd(p,q)==1 and 2*p>5*q}
+    pre23=all_labels-{(15,1),(8,3),(11,4),(13,5),(14,5)}
+    arithmetic=[]; integer_only=[]; final=[]
+    for p,q in sorted(all_labels):
+        theta=S.Rational(p-q,6*p-15*q); degree=6*theta
+        if degree.is_Integer and degree>1:
+            if (p,q) in pre23: integer_only.append((p,q))
+            if (degree-1)%q==0:
+                arithmetic.append((p,q))
+                if (p,q) in pre23: final.append((p,q))
+    require(integer_only==[(3,1),(4,1),(13,4)],'23 labels: exactly three integer primitive degrees')
+    require(final==[(3,1),(4,1)],'character removes (13,4): exactly two sourced labels')
+    require(set(arithmetic)=={(3,1),(4,1),(8,3),(13,5),(14,5)},
+            'all-m,n arithmetic filter on the original 28 H5 labels')
+
+    def direct_primitive(H,theta,degree,q=1):
+        # Independent linear solve of H C'-theta H' C=H from arbitrary coefficients.
+        powers=list(range(1,degree+1,q))
+        cs=S.symbols('C0:'+str(len(powers)))
+        C=sum(c*z**i for c,i in zip(cs,powers))
+        rows=S.Poly(S.expand(H*S.diff(C,z)-theta*S.diff(H,z)*C-H),z).all_coeffs()
+        return cs,C,S.linsolve(rows,cs)
+
+    for p,q in arithmetic:
+        theta=S.Rational(p-q,6*p-15*q); degree=int(6*theta)
+        H=z**(6-q)*(z**q-1)
+        cs,C,solutions=direct_primitive(H,theta,degree,q)
+        require((solutions==S.EmptySet)==((p,q)==(14,5)),
+                f'direct polynomial-primitive existence on arithmetic label ({p},{q})')
+        if solutions!=S.EmptySet:
+            values=next(iter(solutions)); actual=C.subs(dict(zip(cs,values)))
+            equal(S.diff(actual,z)-theta*S.diff(H,z)*actual/H,1,
+                  f'direct primitive reconstructed on label ({p},{q})')
+    H=z**2*(z**4-1)
+    _,_,solutions=direct_primitive(H,S.Rational(1,2),3)
+    require(solutions==S.EmptySet,'(13,4) fails even without the character restriction')
+
+    beta=S.symbols('beta',nonzero=True)
+    for L in range(1,6):
+        H=z**(6-L)*(z-beta)**L; Cbase=z*(z-beta)
+        equal(S.diff(Cbase,z)-S.diff(H,z)*Cbase/(3*H),beta*(1-S.Rational(L,3)),
+              f'p=4 primitive constant at single nonzero root, L={L}')
+        if L<=3:
+            cs,C,sol=direct_primitive(H.subs(beta,1),S.Rational(1,3),2)
+            require((sol==S.EmptySet)==(L==3),f'p=4 actual cap: source test L={L}')
+        else:
+            require(4*L>15,f'p=4 L={L} excluded by mark, not by primitive alone')
+
+    # Complete quartic root recipe. Work modulo the quadratic/linear polynomial
+    # instead of choosing only one algebraic root or using numerical roots.
+    X=S.symbols('X')
+    allowed_types=set(); ncases=nlinear=nroots=0; centred=[]
+    for mu in product(range(6),repeat=4):
+        if sum(mu)!=6 or mu[0]<1 or mu[1]<1: continue
+        ncases+=1; weights=[3-2*v for v in mu]
+        a,b,c,dw=weights
+        Y=-(b+c*X)/S.Integer(dw)
+        P=S.Poly(c*(c+dw)*X**2+2*b*c*X+b*(b+dw),X)
+        if P.degree()==1: nlinear+=1
+        collisions=S.Poly(S.expand(X*(X-1)*Y*(Y-1)*(X-Y)),X)
+        admissible=P.exquo(S.gcd(P,collisions)).monic()
+        part=tuple(sorted((v for v in mu if v),reverse=True))
+        if admissible.degree()==0:
+            require(part in {(3,3),(2,2,1,1)},f'quartic collision-only tuple {mu}')
+            continue
+        allowed_types.add(part); nroots+=admissible.degree()
+        centre=S.Poly(b*0+mu[1]+mu[2]*X+mu[3]*Y,X)
+        centred_part=S.gcd(admissible,centre)
+        if centred_part.degree()>0:
+            centred.append(mu)
+            require(mu==(3,1,1,1),'vanishing z^5 coefficient requires the marked triple root')
+        else:
+            require(part!=(3,1,1,1) or mu[0]!=3,
+                    f'no omitted zero leading coefficient stratum {mu}')
+        H=S.expand(z**mu[0]*(z-1)**mu[1]*(z-X)**mu[2]*(z-Y)**mu[3])
+        Cnum=S.expand(3*z*(z-1)*(z-X)*(z-Y))
+        Cden=S.expand(b*(1-X)*(1-Y))
+        require(S.gcd(S.Poly(Cden,X),admissible).degree()==0,
+                f'quartic denominator nonzero at every retained root {mu}')
+        # The main oracle is the actual differential equation from source definitions.
+        error=S.Poly(S.expand(H*S.diff(Cnum,z)-S.Rational(2,3)*S.diff(H,z)*Cnum-H*Cden),z)
+        require(all(S.Poly(co,X).rem(admissible).is_zero for co in error.all_coeffs()),
+                f'quartic direct ODE modulo all retained roots {mu}')
+        moments=[S.expand(b+c*X+dw*Y),S.expand(b+c*X**2+dw*Y**2)]
+        require(all(S.Poly(co,X).rem(admissible).is_zero for co in moments),
+                f'quartic independent reciprocal-derivative moments {mu}')
+    require(centred==[(3,1,1,1)],'unique marked central configuration at f11 order 28')
+    Hcentral=z**3*(z**3-1)
+    equal(S.expand(Hcentral**2).coeff(z,11),0,'central triple-root tie misses f11 exactly')
+    for p,order in [(4,26),(3,27)]:
+        D=6*p-15
+        require(2*D-11*p+order==0,f'actual exponent map fixes f11 order {order}')
+    lam,cc=S.symbols('lambda0 c',nonzero=True)
+    f11=-36*cc*u**6*(u-lam)**28
+    require(S.Poly(f11,u).degree()==34 and S.Poly(f11,u).LC()==-36*cc,
+            'order-28 row has the full prescribed polar leading coefficient')
+    equal(d**6*f11.subs(u,lam+d)*(d**-3*z)**11,
+          -36*cc*(lam+d)**6*d*z**11,'order-28 f11 enters at delta^1 rather than the tied face')
+    expected={(5,1),(4,2),(4,1,1),(3,2,1),(3,1,1,1),(2,2,2)}
+    require(allowed_types==expected,'exact six source-compatible multiplicity partitions')
+    require((ncases,nlinear,nroots)==(35,8,44),
+            'all marked-zero positions: 35 tuples, 8 linear cases, 44 ordered roots')
+
+    # Source-compatible rational completions are NOT marked Laurent solutions.
+    for D,E,H,C in [(9,42,z**5*(z-1),S.Rational(3,2)*z*(z-1)),
+                    (3,13,z**3*(z**3-1),z*(z**3-1))]:
+        v=S.cancel(C/(2*D*H**2))
+        F=H**2; G=H**3+S.Symbol('delta')**E*v
+        source=S.Poly(euler(F,G,D),S.Symbol('delta')).coeff_monomial(S.Symbol('delta')**E)
+        equal(source,1,f'nonzero rational source completion D={D},E={E}')
+        require(S.residue(v,z,1)!=0,f'rational completion has forbidden nonzero-root pole D={D}')
+
+
+def transverse_reduce(H, m: int, n: int, D: int, e: int, powers: list[int], rhs):
+    """Exact descending normal correction; return (candidate V, every remaining row).
+
+    This solves only L_e(V)=rhs on the supplied Laurent exponent envelope.
+    Original marked reconstruction and nonlinear earlier rows must also hold.
+    It does not assume squarefree H and does not silently invert a zero pivot.
+    """
+    if not (m>=1 and n>m and D>0 and e>n*D):
+        raise ValueError('requires m>=1, n>m, D>0 and e>nD')
+    hp=S.Poly(H,z)
+    if hp.is_zero: raise ValueError('H must be nonzero')
+    W=hp.degree(); lc=hp.LC()
+    if W<1: raise ValueError('H must be nonconstant')
+    grid=sorted(set(powers),reverse=True)
+    if any(not isinstance(k,int) for k in grid): raise TypeError('integer Laurent powers required')
+    remaining=S.expand(rhs); V=S.Integer(0)
+    for k in grid:
+        factor=D*k+(e-n*D)*W
+        if factor<=0: raise ValueError('grid not certified by the positive-pivot bound')
+        pivot=lc**m*factor
+        coefficient=S.cancel(remaining.coeff(z,m*W+k-1)/pivot)
+        column=S.expand(H**(m-1)*(D*H*S.diff(z**k,z)+(e-n*D)*S.diff(H,z)*z**k))
+        V+=coefficient*z**k
+        remaining=S.expand(remaining-coefficient*column)
+    return S.expand(V),remaining
+
+
+def positive_transverse_pivots() -> None:
+    labels={(p,q) for q in range(1,6) for p in range(1,16) if gcd(p,q)==1 and 2*p>5*q}
+    labels-={(15,1),(8,3),(11,4),(13,5),(14,5)}
+    for p,q in sorted(labels):
+        D=6*p-15*q; E=29*p-74*q
+        low=int(S.ceiling(S.Rational(3*D-E,p)))
+        grid=[k for k in range(low,19) if (E-3*D+p*k)%q==0]
+        require(all(D*k+(E-3*D)*6>0 for k in grid),f'marked source pivots all positive ({p},{q})')
+        L=min(5//q,15//p); minH=6-q*L
+        require(minH*p>=D and E>3*D,f'actual mark implies root-order/pivot premise ({p},{q})')
+    # Exact inversion on repeated-root and zero-coefficient strata, using the
+    # original Euler bracket as an independent construction of the right side.
+    delta=S.symbols('delta')
+    for p,q,H in [(3,1,2*z**3*(z**3-1)),(3,1,z**2*(z-1)**2*(z+1)**2),
+                  (4,1,z**5*(z-1)),(4,1,z**4*(z-1)**2)]:
+        D=6*p-15*q; E=29*p-74*q
+        low=int(S.ceiling(S.Rational(3*D-E,p)))
+        grid=list(range(low,4)); wanted=sum((i+1)*z**k for i,k in enumerate(grid))
+        F=H**2; G=H**3+delta**E*wanted/2
+        rhs=S.Poly(delta*jac(F,G,z,delta)+D*(2*F*S.diff(G,z)-3*S.diff(F,z)*G),delta).coeff_monomial(delta**E)
+        V,residual=transverse_reduce(H,2,3,D,E,grid,rhs)
+        equal(V,wanted,f'descending inverse from original bracket H={H}')
+        equal(residual,0,f'all unconsumed rows zero for true image H={H}')
+        _,residual=transverse_reduce(H,2,3,D,E,grid,S.Integer(1))
+        require(residual!=0,f'bare forcing alone is not the linear image H={H}')
+
+
 def main() -> None:
     if hasattr(signal,'SIGALRM'):
         def timeout(_sig,_frame): raise TimeoutError('55-second checker deadline')
@@ -653,9 +871,11 @@ def main() -> None:
     leading_and_equality_operator()
     hostile_controls()
     followup_equality_exclusions()
+    source_primitive_checks()
+    positive_transverse_pivots()
     if hasattr(signal,'SIGALRM'): signal.alarm(0)
     print(f'PASS ALL: {CHECKS} exact checks; SymPy {S.__version__}; {time.monotonic()-START:.3f}s')
-    print('SCOPE: identities, necessary leading branches and four H5 branch exclusions; NOT universal emptiness.')
+    print('SCOPE: source-primitive theorem, two remaining H5 slope labels and their exact initial root configurations; NOT universal emptiness.')
 
 
 if __name__=='__main__':
