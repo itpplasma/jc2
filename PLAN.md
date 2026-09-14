@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 12:20 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 12:55 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -145,6 +145,9 @@ logs in `controller-uniform/reviews/`, recorded in the reviews note):
   direct-h2ii-general-m-endgame-leading-order); its Sonnet predecessor's
   Lemma 1 (exact depression identity) and Lemma 2 (tied coefficients
   nonzero for all m, n) accepted as proved in full;
+- R5(i)-(iii) for every alpha=1 corner with top form r w^b, conditional
+  on descent, r-collapse and b <= m+n
+  (`h3-uniform-corner-residual-opus-20260914.md`, direct-h3-corner-residual-uniform);
 - GGV (3.8) on the normalized subsystem: the residue identity
   mu0 = mu2 A''(0)/6, mu3 mu0 = -mu1 mu2 (GGV's unproved claim), the
   corrected third initial condition, the all-d resonance structure, d<=4
@@ -157,11 +160,10 @@ In review (14 September; worker notes in chris worktrees, integrated to
 - the descent ring of the shifted chart for any monic C and any B, and
   "descent forces C(y) = y^beta" (`h4-uniform-descent-support-opus-20260914.md`,
   AUTHOR PROOF, 31 checks);
-- accepted parts of failed notes, to be integrated as lemmas with their
-  reviews: the single-root theorem for M of any degree with a rational
-  primitive of 1/M^2 and the chain-rule lemmas (H3 Sonnet); the toric
-  semigroup theorem for pure monomial charts and the integral-closure
-  transfer lemma under its hypotheses (H4 Sonnet).
+- accepted parts of failed notes, integrated with their predecessors'
+  reviews: the toric semigroup theorem for pure monomial charts and the
+  integral-closure transfer lemma under its hypotheses (H4 Sonnet, with
+  the H4 Opus note when it lands).
 
 OPEN: everything in section 3.
 
@@ -282,9 +284,17 @@ H3. Owner: chris, now (no run data).
     for b > m are inhomogeneous high rows). Also found: deg M = b, not
     a+b (the packet was wrong); for a > 1 the top forms are functions of
     M(w) r^a and the naive Jacobian identity holds identically. Opus
-    worker on the corrected row sources, whether any residue forcing
-    survives at b > 3, and the bridge from M to the GGV source-root
-    tables; end expected today.
+    (12:55): reviewed CONDITIONAL-PASS, integrated as PROVED HERE for
+    R5(i)-(iii) at its scope (`h3-uniform-corner-residual-opus-20260914.md`,
+    direct-h3-corner-residual-uniform): the residue obstruction is m- and
+    b-uniform through the top moment j = b-1 (A_{b-1}' = -kappa/M^{b-1},
+    A_j' = 0 for j >= b), the single-root theorem for 1/M^q gives
+    M = c (w-alpha)^b for every corner, the row system has max(m-1, b-1)
+    rows with b-m coefficient ODEs above the moments when b > m; no
+    bridge from the roots of M to the GGV source-face tables exists.
+    OPEN: emptiness per corner (the cascade with the new sources, needs
+    r-collapse per corner, which is H2(i)'s uniform problem again); the
+    a > 1 shape is descriptive only.
     The residual theorem in corner terms: replace the specific form
     r(r-lambda w)^3 by the corner data (face multiplicity pattern, weights,
     descent) so that R5 holds for every alpha=1 chart at once. Inputs: T2,
