@@ -33,9 +33,10 @@ are history and controls, not instructions.
   is compute heavy or needs computer algebra beyond Python (msolve,
   Singular, Macaulay2, Sage) and every blocker step that needs no run
   data or only such non-Python run data. `max` owns the Python-only
-  packages first, the Lean items F-A to F-C of PLAN section 5 right
-  after T10 (both lanes have Lean; the formal shell must be ready when
-  H2 lands), then the blocker steps that consume its own runs, and
+  packages first, the Lean track of PLAN section 5 continuously
+  alongside T10 (a lemma is formalized as soon as it is frozen, PROVED
+  HERE and on the milestone path; open lemmas enter as explicit
+  hypotheses, never as `sorry`), then the blocker steps that consume its own runs, and
   takes the heavy computer-algebra runs last, only when everything
   else is finished. PLAN.md tags every live H, T and F item with its
   owner and its priority.
@@ -102,9 +103,12 @@ are history and controls, not instructions.
   `corner-machine`, gate `bash scripts/verify.sh`; `Challenge.lean` is never
   touched. Gate F: a statement is formalized only after it is PROVED HERE
   and reviewed on paper in this repository and shown to be load-bearing
-  for the producer; reusable, non-proof-specific lemmas go to
-  `itpplasma/algebraic-analysis` and are consumed pinned. Owner: `max` for
-  F-A to F-C, `chris` from F-D on.
+  for the producer; the paper is upstream, Lean follows and never
+  changes the mathematics (a missing hypothesis found in Lean is
+  repaired in the note first); reusable, non-proof-specific lemmas go to
+  `itpplasma/algebraic-analysis` (`main` only, no side branches kept)
+  and are consumed pinned. Owner: `max` for F-A to F-C, `chris` from
+  F-D on.
 - Model policy: no autonomous frontier-model research lanes on the
   blockers (no `research/*` branches, no unsupervised agent loops that
   write proofs). A blocker is worked by a person with agents under the

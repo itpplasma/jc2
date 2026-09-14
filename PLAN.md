@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 13:05 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 10:35 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -16,9 +16,10 @@ item names its default owner and its priority in that lane (`AGENTS.md`,
 Roles and branches): `chris` owns the compute-heavy computer-algebra runs
 (msolve, Singular, Macaulay2, Sage) and the blocker steps that need no
 run data or only such data; `max` owns the Python-only packages first,
-the Lean items F-A to F-C right after T10 (both lanes have Lean; the
-formal shell must be ready when H2 lands), then the blocker steps fed by
-its own runs, and the heavy runs last. Parallel agents on independent
+the Lean track of section 5 continuously alongside T10 (every lemma
+that is frozen, PROVED HERE and on the milestone path is formalized as
+soon as it stops moving; open lemmas enter as explicit hypotheses),
+then the blocker steps fed by its own runs, and the heavy runs last. Parallel agents on independent
 items are desired in both lanes; the order is a priority, not a queue.
 A lane reads the Status lines of this file on `main` and the work in
 flight on all three branches before it starts anything, starts every
@@ -58,7 +59,10 @@ Route (the corner machine). Every step is a theorem about one chart.
     R5  Residual emptiness: the 3m-1 rows with kappa!=0 have no solution.
                     m=2, all odd n, PROVED HERE (audited); (3,4), (3,5)
                     PROVED HERE (audited, conditional on the inherited
-                    inputs); m=3 all n and m>=4 OPEN (r-collapse)
+                    inputs); m=3 all n and m>=4 OPEN (r-collapse); under
+                    r-collapse the m>=4 endgame is AUTHOR PROOF at leading
+                    order off an exact residual set whose main component
+                    is the family (2j+1,3j+1) (14 Sep, review pending)
     R6  Coverage: every counterexample of the corner lands in the chart
         (the bridge lemma).      d=4 PROVED HERE (audited), conditional on R5
                                  for every coprime (m,n): B>20 waits for H2
@@ -69,6 +73,17 @@ Route (the corner machine). Every step is a theorem about one chart.
 First milestone: gcd(deg P,deg Q)!=16 for every counterexample, i.e. GGV's
 B>20 (R5 for all coprime (m,n) at d=4 plus R6). Then B beyond the next
 corners, then the uniform theorem, then alpha>1.
+Narrowing in review (14 September): GGV's family theorem replayed on the
+literal chart with tracked coordinates only (AUTHOR PROOF, Opus, GPT Luna
+review running) gives (m,n)=(2j+1,3j+1), i.e. 3m-2n=1, for every pair of
+the literal-chart corner theorem; independently the general-m endgame
+(H2(ii), AUTHOR PROOF under r-collapse) stops exactly on that family. If
+both pass review, R5 at d=4 is needed only on the family: (3,4) done
+(audited, conditional), (5,7) excluded in the literature (GGHV 2022,
+max degree 112 < 125), (7,10) with chart degrees (112,160) the first
+open case, then (9,13), (11,16); "m=3 for all n" leaves the milestone
+path and the (3,5) exclusion becomes a control. Until then the full
+scope stands.
 
 ## 2. State by evidence class
 
@@ -115,6 +130,28 @@ AUTHOR PROOF, review pending:
   (`external-uniform-finite-tail-and-toric-chart-reduction.md`);
 - G0 and G1 obstruction records of 13 September (parked, section 7).
 
+In review (14 September; worker notes in chris worktrees, integrated to
+`main` with the review log when the review passes, not citable before):
+- GGV family restriction on the literal chart, tracked replay of
+  arXiv:1401.1784 Section 8 (`ggv-family-literal-chart-opus-20260914.md`,
+  AUTHOR PROOF, 51 checks);
+- general-m endgame under r-collapse, leading order, exact residual set
+  (`h2ii-general-m-endgame-opus-20260914.md`, AUTHOR PROOF conditional,
+  79 checks); its Sonnet predecessor's Lemma 1 (exact depression
+  identity) and Lemma 2 (tied coefficients nonzero for all m, n) were
+  accepted as proved in full by the review that failed the note;
+- GGV (3.8): the residue identity mu0 = mu2 A''(0)/6, mu3 mu0 = -mu1 mu2,
+  the corrected third initial condition, d<=4 exact, d=5 all charts but
+  one (`ggv-b16-ode-opus-20260914.md`, OPEN);
+- the descent ring of the shifted chart for any monic C and any B, and
+  "descent forces C(y) = y^beta" (`h4-uniform-descent-support-opus-20260914.md`,
+  AUTHOR PROOF, 31 checks);
+- accepted parts of failed notes, to be integrated as lemmas with their
+  reviews: the single-root theorem for M of any degree with a rational
+  primitive of 1/M^2 and the chain-rule lemmas (H3 Sonnet); the toric
+  semigroup theorem for pure monomial charts and the integral-closure
+  transfer lemma under its hypotheses (H4 Sonnet).
+
 OPEN: everything in section 3.
 
 ## 3. Blockers (owner per item; closed and parked items have none)
@@ -133,31 +170,43 @@ H1. Uniform (2,n). CLOSED 14 September: independent review PASS, status
     residual system is exactly m-1 scalar equations in w.
 H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
     (no run data); msolve confirmations of collapsed systems chris.
-    Status (chris, 14 Sep 08:58): (ii) general-m no-gap cascade on
-    paper, packet being frozen, sub-minute SymPy checks only; a bounded
-    literature scan of the chart endgame runs in an agent, reviewed
-    before use; end of the paper step expected today.
-    Status (chris, 14 Sep 09:40): (ii) worker ladder started (Sonnet,
-    then Opus, then Fable on failure; each attempt reviewed by GPT Luna
-    at max effort before integration); (iii) new: the literature scan
-    found GGV, Pro Mathematica 27 (2013), arXiv:1310.8249, Theorem 2:
-    B=16 iff a polynomial ODE (their (3.8)) has a solution with mu_0!=0,
-    and Theorem 1: only (m,n)=(2j+1,3j+1) occur for gcd=16; a worker
-    translates this into the chart and attacks (3.8) directly with the
-    residue and pole tools; translation not yet performed, nothing
-    quoted-checked yet. Handoff to max (chris, 14 Sep 12:15, replaces
-    11:40): the d=4 chart has degrees 16m, 16n, so it is the gcd=16
-    corner, and the (2j+1, 3j+1) table matches GGHV 2022 by direct
-    arithmetic (j=1: (3,4) degrees 48, 64; j=2: (5,7) degrees 80, 112).
-    Whether GGV's Theorem 1 transfers to the literal chart is OPEN: the
-    tracked route of `ggv-literal-chart-corner-theorem.md` (Proposition
-    5.20 y-translation, Theorem 7.11) reaches the (4,12) corner at d=4,
-    but the operations of the family theorem (arXiv:1401.1784, Theorem
-    8.12) have not been replayed on it (Opus worker on it now; the
-    Sonnet translation note failed review on this point). T10 and H2(i)
-    keep their full scope, every coprime (m,n), m=3 for all n first,
-    until the replay lands. Every r-collapse draft must pass the
-    Abhyankar weight-(1,0) control (AGENTS.md).
+    Status (chris, 14 Sep 10:35; replaces 08:58 and 09:40): (ii) worker
+    ladder (Sonnet, then Opus, then Fable on failure; every attempt
+    reviewed by GPT Luna at max effort before integration). Sonnet:
+    OPEN, review FAIL, but Lemma 1 (exact depression identity
+    D_j = [s^j](s-T0)^{m-1}(s+(m-1)T0) + sum C(k,j)(F_k/M^k)(-T0)^{k-j})
+    and Lemma 2 (the tied coefficients g_{n+1..n+m-1} of
+    (1-u)^{(m-1)n/m}(1+(m-1)u)^{n/m} are nonzero for every m>=3, n>=1,
+    ODE plus sign induction) accepted as proved in full. Opus: AUTHOR
+    PROOF under r-collapse for every m>=4: pole bounds from the high-row
+    normal form (A = rM+N, ord(E_j/M^j) <= 3j), a weighted valuation lemma
+    for the complete moments, the Key Lemma that the m-1 leading
+    coefficients cannot vanish jointly, ord I_2 = 5 with coefficient
+    kappa/5 (the cascade tool's kappa/15 at v^-5), every theta != 0
+    stratum excluded; residual set R = {(m,4m-3), 3 not | m} u
+    {(m,4m-8), m odd} u {(2j+1,3j+1), j>=2} u {(4i,6i-3), 3 not | i};
+    (4,5), (4,7), (5,6), all m=6 closed; (5,7), (7,10) residual; first
+    gap = the equality-order endgame at row I_2 on R. Review running.
+    (iii) GGV, Pro Mathematica 27 (2013), arXiv:1310.8249: Theorem 2
+    (B=16 iff the ODE (3.8) has a solution with mu0 != 0) and Theorem 1
+    (only (m,n)=(2j+1,3j+1)). Family theorem: Sonnet translation FAIL
+    (its "does not transfer" finding was wrong: the literal-chart theorem
+    has a tracked route); Opus replay AUTHOR PROOF (section 2), review
+    running. ODE: Opus note (section 2) in review; a Sonnet worker
+    produces exact Nullstellensatz certificates for d=5 (open chart), 6
+    and, on the cluster, 7, 8, and the dictionary d = deg q1 <-> (m,n)
+    from GGV's construction.
+    Handoff to max (chris, 14 Sep 10:35, replaces 09:44): the d=4 chart
+    has degrees 16m, 16n (the gcd=16 corner). Two independent routes
+    (family replay, general-m endgame) stop on (2j+1,3j+1); both are in
+    review today. Plan accordingly: T10 with n=4 first (the family
+    member), n=5,7 as uniformity controls; H2(i) r-collapse after m=3 is
+    needed next for m=5 (n=7, literature-excluded, useful as a control
+    with a known answer) and m=7 (n=10, the first open case); every
+    r-collapse draft must pass the Abhyankar weight-(1,0) control
+    (AGENTS.md). Your two graph nodes on `max` are UNFROZEN in the new
+    gate; freeze them (`python3 scripts/gate.py --freeze`) in the chunk
+    that brings them to `main`.
     General m at d=4. State on 14 September, 04:40:
     (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
         (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
@@ -168,14 +217,28 @@ H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
     (ii) the endgame under r-collapse: PROVED for every n>3 coprime to 3
         at m=3 (uniform, audited) and the all-m integrability and triple
         root are PROVED (`finite-moment-coordinates-all-m.md`, audited);
-        general m needs the no-gap cascade written for m digits.
+        general m: leading order AUTHOR PROOF off the residual set R
+        (Status above, review running); on R the equality-order endgame
+        (the analogue of the m=3, n=4 section 5) is the open step.
     Exit: (i) for m=3 all n, then m>=4; with the audited bridge lemma this
-    is B>20.
+    is B>20. If the family theorem passes review: (i) and (ii) on
+    (2j+1,3j+1) only, next (7,10).
 H3. Owner: chris, now (no run data).
-    Status (chris, 14 Sep 09:40): worker ladder started on the uniform
-    statement (i)-(iii) of the s-reduction, moment integrability and
-    residue step for general top form r^a w^b; per-corner collapse not
-    attempted.
+    Status (chris, 14 Sep 10:35; replaces 09:40): Sonnet attempt
+    CONDITIONAL, review FAIL: the claim that row 1 forces kappa/M^2 to
+    have a rational primitive for every b is false for b != 3 (the s^1
+    coefficient of J_{s,w} is -kappa (b-2)(Mw-T0)^{b-3}/M^{b-1}); accepted
+    in full: the single-root theorem (a polynomial M of any degree with a
+    rational primitive of 1/M^2 has one distinct root, W = S M^2
+    argument; it subsumes the cubic triple root), the determinant-one
+    chain rule lemmas, the shifted Jacobian target -kappa (r+w)^{b-2},
+    and the row count max(m-1, b-1) (rows above the residual boundary
+    for b > m are inhomogeneous high rows). Also found: deg M = b, not
+    a+b (the packet was wrong); for a > 1 the top forms are functions of
+    M(w) r^a and the naive Jacobian identity holds identically. Opus
+    worker on the corrected row sources, whether any residue forcing
+    survives at b > 3, and the bridge from M to the GGV source-root
+    tables; end expected today.
     The residual theorem in corner terms: replace the specific form
     r(r-lambda w)^3 by the corner data (face multiplicity pattern, weights,
     descent) so that R5 holds for every alpha=1 chart at once. Inputs: T2,
@@ -184,9 +247,25 @@ H3. Owner: chris, now (no run data).
     invariant.
 H4. Owner: uniform statement chris, now (no run data); the thirteen
     Delta=3 charts max via T3, after its packages.
-    Status (chris, 14 Sep 09:40): worker ladder started on descent as a
-    support condition (semigroup of the toric chart) with the shift as a
-    separate step.
+    Status (chris, 14 Sep 10:35; replaces 09:40): Sonnet attempt OPEN,
+    review FAIL: the chart coefficient C(y) = y^beta was assumed (the
+    Delta=3 note allows any monic C, x = (r w^beta - Bt(w))/Ct(w)), and
+    the descent ring of the shifted chart is C[x,y] ∩ C[r,w], at d=4 the
+    ring A = C[r, rw, w(c+rw), w^2(c+rw)] of descent-versus-boundary-cusp,
+    not the monomial semigroup (P = x pulls back to c w^2 + r w^3).
+    Accepted: the semigroup theorem for pure monomial charts including
+    C-fold covers, and the integral-closure transfer lemma under
+    v(x), v(R) >= 0. Opus (10:40): AUTHOR PROOF for the ring, review
+    running: C[x,y] ∩ C[r,w,w^-1] = C[x C_0(y), y] with C = y^mu C_0,
+    C_0(0) != 0, the w-adic valuation monomial with weights (mu,1) in
+    x' = r u^mu, u = 1/y; the descent ring A = C[g_0..g_mu] with
+    g_k = r w^k - [w^k B(1/w)]_{>=0} (at d=4 exactly the cusp note's A;
+    P = x is g_3), not a semigroup algebra; a Keller pair descends only
+    if C(y) = y^beta (C_0 divides kappa), which is audited for g >= 2 and
+    at d=4 but not for alpha=1, g=1 beyond d=4: that is H4's first gap
+    as a blocker, now a corner-theory (R2/H6) question, with the
+    dichotomy pure edge or Laurent chart (H5 type); alpha > 1 stated as
+    the Laurent system in C[S ∩ {j >= -3p/2}], g=2, even p.
     Descent in every adapted chart, general statement (T3 is the
     mechanical part).
 H5. Owner: (i) max, after T4(a), fed by its own system; the solving of
@@ -222,13 +301,13 @@ each ends with a note, a checker, and a graph node at its evidence class.
 Nothing here changes a status of section 2. Alignment with the goal: T9
 and T10 feed H2, T3 feeds H4, T4 feeds H5, T2 feeds H6; T1 and T11 keep
 the audited results reproducible. Default owners follow the branches
-paragraph: max takes, with parallel agents, T10 first, then the Lean
-items F-A to F-C of section 5, then T4, T3, T2, T11, T1 (Python
-replays), T7, then its blocker steps H2(i), H5(i), H4 per chart, H6 per
-family, and the heavy computer-algebra runs last; chris takes T9, the
-msolve parts of T1 and T4, the blocker steps H2(ii), H3, H4 uniform, H6
-uniform, and F-D onward once H2 and H3 land.
-Updated 14 September, 07:35.
+paragraph: max takes, with parallel agents, T10 and the Lean track of
+section 5 in parallel (the stable prefix now), then T4, T3, T2, T11, T1
+(Python replays), T7, then its blocker steps H2(i), H5(i), H4 per chart,
+H6 per family, and the heavy computer-algebra runs last; chris takes
+T9, the msolve parts of T1 and T4, the blocker steps H2(ii), H3, H4
+uniform, H6 uniform, and F-D onward once H2 and H3 land.
+Updated 14 September, 10:35.
 
 T1. Owner: max for the Python replays, chris for the msolve replay.
     Certificate replays on a second machine: `solve_chart_system_two_three.py
@@ -280,12 +359,21 @@ T6. Literature. DELIVERED (Opus, 14 September): monomial Jacobians and
     the Abhyankar weight-(1,0) control is now in the hostile-control list.
     Open reads: Zoladek 2008 sections 4.10-4.12 (flawed per GGV), Moh 1983
     section 6, the August 2026 `dcposch/jc2-lean` (72,108) artifact.
+    Source corrections found 14 September (Opus ODE note, in review; use
+    only after integration): GGV 2013 section 3.4's "S - mu2 y/6 is a
+    square" condition is tautological as printed (S = q1^2/4 + mu2 y/6);
+    the section 3.1 example satisfies (3.8) with mu0 = 2, not 1; the
+    printed third initial condition mu3 A''(0) = -6 mu1 - 2 mu3 q1''(0)
+    is over-constrained, polynomiality of p0' gives mu3 A''(0) = -6 mu1;
+    GGV's unproved "mu1 = mu2 = 0 implies mu0 = 0" follows from the
+    residue identity at the y^3 resonance. GGHV 2022 Theorem 2.1 credits
+    (3,4) and (5,7) at gcd 16 as excluded (max degree < 125).
 T7. Owner: max. Controls. Port the x=0 boundary gcd identity and the
     blacklisted
     transfer from the cusp-only attempts as controls into the chris notes;
     keep evidence classes.
 T8. Owner: the merging lane. Maintenance.
-    Status (chris, 14 Sep 12:40): gate runner with frozen digests done
+    Status (chris, 14 Sep 09:49): gate runner with frozen digests done
     and the default push gate (`python3 scripts/gate.py`; AGENTS.md
     "Commits and gates"): 52 of 52 qualifying graph nodes frozen after a
     real run (all PASS, none from recorded logs; the two 2544-check
@@ -294,7 +382,13 @@ T8. Owner: the merging lane. Maintenance.
     whenever a final note and checker land. Follow-up, unassigned: the
     three other independent-review oracles (`review_oracle_bridge_opus`,
     `review_oracle_uniform_two_n_opus`, `review_oracle_wall_opus`) are
-    not named by any graph node and are not gated.
+    not named by any graph node and are not gated; max's two nodes
+    (`direct-cubic-x0-boundary-gcd-bridge`,
+    `direct-dicritical-contact-filter-hostile-control`) are UNFROZEN on
+    `max` until their chunk reaches `main`. Review logs of the worker
+    ladder (GPT Luna, max effort; VERDICT, FIRST GAP, CITATIONS,
+    CONTROLS, ORACLE, ESCALATION HINT) are kept by the controller and
+    enter `controller-uniform/reviews/` with each integrated chunk.
     Proof map rebuilt after every graph change
     (`python3 docs/proof-map/build_proof_map.py --build` must report zero
     errors; the PDF is generated locally and is NOT tracked); every note
@@ -306,7 +400,7 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     was stopped a second time (168 polynomials, 62 variables, 57 min,
     30 GB, F4 degree 7); Q cofactor lifts are bounded to their timeouts;
     end expected today.
-    Status (chris, 14 Sep 13:05): cascade elimination in pole order
+    Status (chris, 14 Sep 09:59): cascade elimination in pole order
     done (`controller-uniform/cascade/`, graph node
     `t9-cascade-elimination-transcripts`): the collapsed (3,n) systems
     are empty for n=5,7,8,10,11 in 0.02 s to 1.1 s each (radical, linear
@@ -316,7 +410,7 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     the contradiction is always kappa/15=0 at v^-5 of row 1, not at the
     leading pole orders (input for H2(ii)); the uniform-in-n write-up
     of the resultant step is open.
-    Status (chris, 14 Sep 11:05): cluster CAS environment done: micromamba
+    Status (chris, 14 Sep 09:30): cluster CAS environment done: micromamba
     env `cas` (python-flint, sympy, Singular 4.4.1, msolve 0.10.1 from
     source; no Macaulay2 on conda-forge) identical on acluster and
     scluster, Slurm pipeline in `controller-uniform/cas-pipeline/slurm/`
@@ -324,6 +418,11 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     `check_msolve_result.py`); test job [-1] in seconds on both; in
     flight on acluster, confirmation only: full (3,4) job 21750498
     (24 h/800 GB), collapsed (3,7) job 21750499 (12 h/300 GB).
+    Status (chris, 14 Sep 10:35): GGV (3.8) certificates (Sonnet worker):
+    exact Nullstellensatz cofactors for the d=5 chart q4 != 0 and for
+    d=6, d=7,8 on the cluster inside 12 h/300 GB, verified by expansion,
+    committed under `formal/ggv-ode/certificates/`; plus the dictionary
+    d = deg q1 <-> (m,n) from GGV's construction; end expected today.
     CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
     (installed; `-t` threads, `-g 2` for the reduced basis mod p, char 0
     for Q) or Singular. Deliver a converter from every saved coefficient
@@ -377,9 +476,28 @@ T11. Owner: max.
 
 ## 5. Formalization track (jc2-formal, Palomar)
 
-Owner: max for F-A to F-C, second priority after T10, with parallel
-agents (both lanes have Lean; the formal shell must be ready when H2
-lands); chris from F-D on.
+Owner: max for F-A to F-C, continuously alongside T10 (not after it),
+with parallel agents; chris from F-D on. Policy (14 September): the
+paper proof is upstream and Lean follows it closely; Lean never invents
+or silently changes the mathematics. A lemma is formalized as soon as
+it is stable, and "stable" is mechanical: its graph node is PROVED HERE,
+its note and checker are frozen in `scripts/frozen-checks.yaml`, and it
+is on the current milestone path (`corner-machine-route`). Open lemmas
+(today: r-collapse for m>=3 beyond (3,4), (3,5); residual emptiness on
+the family) enter the development as explicit `Prop`-valued hypotheses
+of the downstream theorems, never as `sorry` (the verify gate stays
+sorry-free), so the conditional development is built ahead and only the
+hypotheses are discharged when the paper closes them. When Lean exposes
+a missing hypothesis, the paper note is repaired first (a REFUTED-as-
+stated event, recorded like a review failure); Lean assumptions are not
+strengthened to make a proof compile. The formal PLAN records for every
+theorem the note, graph node and evidence status it implements. The
+first pinned lemma is the residue identity of
+`finite-moment-coordinates-all-m.md` section 1: on `algebraic-analysis`
+`main` d675d7c (`Derivation.jacobian_exact_of_commute`,
+`LaurentSeries.residue`, `residue_derivative`, Leibniz rule, tests;
+builds, no sorry; the only branch there is `main`); jc2-formal pins it
+on its next pin update.
 
 State of `itpplasma/jc2-formal` (57cdecb, 13 September): direct route
 complete up to the single producer `jc2_of_mu_one_producer` (every Keller
@@ -388,7 +506,8 @@ map has generic degree one); doubled route complete up to
 JC2 with all four inverse identities; `Solution.lean` absent by design;
 Lean v4.33.0, Mathlib db584cd6, algebraic-analysis 8c1c96e0, Lake manifest
 committed; the gate is `lake exe cache get && bash scripts/verify.sh`.
-The corner machine supplies exactly `hProducer` and nothing else.
+The corner machine supplies exactly `hProducer` and nothing else. No
+`corner-machine` branch exists yet (14 September, 10:30).
 
 Gate F (paper first, need first): nothing enters the Lean development
 unless (a) its statement is already PROVED HERE, independently reviewed,
@@ -399,17 +518,39 @@ load-bearing for the producer. Intermediate case certificates that a later
 uniform theorem would make redundant are not formalized while the uniform
 theorem is in reach; obstruction records and controls are never
 formalized. Each formal module names the note and graph node it
-implements, and the formal repository's PLAN records the mapping.
+implements, and the formal repository's PLAN records the mapping. The
+milestone path may move (the family restriction in review moves it);
+re-read the path after every route change before starting a module.
 
 Work in jc2-formal starts on the branch `corner-machine` and reaches the
 formal repository's `main` only through the verify gate. `Challenge.lean`
 is never touched. Every new theorem's axioms are recorded in
 `docs/verification.json`; `PLAN.md` there owns formal status.
 
+Palomar layout (decided 14 September after reading
+palomar-registry.org/how-to-submit and /about): a Palomar ID identifies
+one mathematical result at one commit, not a repository; a new result
+gets a new ID, corrections and dependency updates become versions of
+the same ID only if the existing ID is entered on the form; subdirectory
+projects and non-default Comparator/metadata paths are form fields. So
+the gcd=16 corner (`NoB16`, GGV's B>20) is registered as its own ID from
+`jc2-formal` at its freeze commit with its own short Mathlib-only
+`B16/Challenge.lean`, `B16/Solution.lean`, `B16/comparator.json` and
+metadata, and unrestricted JC2 later as a separate ID from a later
+commit with the root `Challenge.lean` and `comparator.json`. No fork and
+no second repository; the JC2 Challenge cannot import the registered B16
+project (Challenge imports are core, Mathlib, Tau Ceti only) and does
+not need to, and the JC2 Solution uses the B16 modules in the same Lake
+project. Recheck the registry pages before each submission.
+
     F-A  JC2Formal/Corner/ChartSystem.lean: the cubic chart r=xy^3-cy,
          w=1/y as substitution on MvPolynomial (Fin 2) C, the Jacobian
-         identity J_(r,w)=-kappa*w, the descent ring as a subalgebra, the
-         degree and w-depth bounds.        starts now on the d=4 chart
+         identity J_(r,w)=-kappa*w, the descent ring A =
+         C[r, rw+c, w(c+rw), w^2(c+rw)] as a subalgebra (the H4 ring,
+         AUTHOR PROOF in review; enter it as the definition, its
+         characterization as a hypothesis until reviewed), the degree
+         and w-depth bounds; and the B16 shell `B16/Challenge.lean`
+         stating `NoB16` independently.       starts now on the d=4 chart
     F-B  DROPPED 14 September (Gate F resolved): H1 is audited and its
          scope (m=2, every odd n) contains the (2,3), (2,5), (2,7) cases,
          so the certificates are no longer load-bearing. T5's identity
@@ -419,23 +560,28 @@ is never touched. Every new theorem's axioms are recorded in
          obligations `ring` cannot discharge.
     F-C  JC2Formal/Corner/GGVCorner.lean: the literal-chart corner theorem
          with GGV Theorem 7.11 and Propositions 5.20, 6.1(9) as EXACT
-         interface hypotheses (Phase I literature boundary); Phase II
-         formalizes GGV's corner theory.   shell now, Phase II after H2
-    F-D  JC2Formal/Corner/UniformResidual.lean: H1, H2, H3 as proved.
+         interface hypotheses (Phase I literature boundary); the family
+         restriction (2j+1,3j+1) as a further interface statement once
+         its replay note is reviewed; Phase II formalizes GGV's corner
+         theory.                            shell now, Phase II after H2
+    F-D  JC2Formal/Corner/UniformResidual.lean: the moment identities and
+         the all-m triple root (PROVED HERE, frozen: formalize now, after
+         the residue lemma is pinned), then H1, H2, H3 as proved; the
+         open steps as hypotheses.
     F-E  Front end and bridge lemma (Abhyankar-Moh inputs as interfaces),
          then the producer.                          starts after H3 and H5
-    F-F  Palomar package per `dc2/docs/formalization-plan.md` section 6:
+    F-F  Palomar packages per `dc2/docs/formalization-plan.md` section 6:
          freeze commit and pins, Challenge/Solution split, comparator,
          NanoDa replay in a credential-free clone, provenance metadata,
-         human-chosen license; only after the unrestricted statement is
-         proved and separately authorized.
+         human-chosen license; B16 first (its own ID), then unrestricted
+         JC2 (separate ID); each only after the corresponding statement
+         is proved on paper, reconciled once against the final numbered
+         paper, and separately authorized.
 
-Trigger for moving the whole effort into jc2-formal: either the paper
-proof is completely finished, or it is so close that it is clear which
-statements it uses, i.e. H3 and H5 proved at author-proof level with every
-external input named, so that the producer is a finite list of theorems
-with known statements. Until then only F-A to F-C
-run, as bounded work, each subject to Gate F.
+Convergence target: when the last paper gap closes, jc2-formal already
+holds the stable prefix and the conditional suffix, and only the closing
+theorem and its consequences remain, followed by a clean-room replay.
+Paper completion precedes each Palomar freeze.
 
 Reuse and the shared library. Everything reusable and not proof-specific
 goes to `itpplasma/algebraic-analysis` (the authoritative home of shared
