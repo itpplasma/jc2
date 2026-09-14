@@ -742,6 +742,27 @@ t9-family-cascade-supersystem-stalls:
   provenance: gate-run
   result: PASS
   seconds: 87.24
+t9-ggv-ode-fixed-degree-certificates:
+  cap_seconds: 300
+  command:
+  - python3 check_ggv_b16_ode_certificates.py
+  date: '2026-09-14'
+  expect: 0 FAIL
+  files:
+    research/general-pq-carry-20260911/check_ggv_b16_ode_certificates.py: 7585d4f90d946a4161c7547236a1812611c027ced82f88ea6b6442f6f80200e7
+    research/general-pq-carry-20260911/formal/ggv-ode/certificates/README.md: 7f2c98a5f3365985e9b3091384bfb38f97d21dc76f17c754b6156c71d29fef1c
+    research/general-pq-carry-20260911/formal/ggv-ode/certificates/d6_chart2_cofactors.txt: df32e7049f3e0cd2404c7ea4e66d6e00c76f3ed4629ef0cfd5bb6a70a1e52e98
+    research/general-pq-carry-20260911/formal/ggv-ode/certificates/d6_chart2_system.ms: 983ebf8ab480a22df224fe5309972172bda05ac25c4722251b2a78d2e2dd1b30
+    research/general-pq-carry-20260911/formal/ggv-ode/certificates/d6_chart3_cofactors.txt: 2797eb00958b4b492795bacbfda01d21ba4d6ce6d9bc90b3ca1572c8a2197b26
+    research/general-pq-carry-20260911/formal/ggv-ode/certificates/d6_chart3_system.ms: 8cfffebd5bc04434f68e217f3c302b61004f956960467dcbc37351179e804d92
+    research/general-pq-carry-20260911/formal/ggv-ode/certificates/d6_chart4_cofactors.txt: c69e29a402035b25cffac85e3807ec60f8f204b4ca11fd9dacb417e365bb23e5
+    research/general-pq-carry-20260911/formal/ggv-ode/certificates/d6_chart4_system.ms: 0ffb369de3daf976710caf0e56d837f77515eb3cf7c0f1369f3b8fbee9f76282
+    research/general-pq-carry-20260911/formal/ggv-ode/certificates/d6_chart5_cofactors.txt: e8c744a7870523e662339bb51fcb0c0416b16aabf8cb0eeb6d7ea4c53100cdab
+    research/general-pq-carry-20260911/formal/ggv-ode/certificates/d6_chart5_system.ms: 87702436fff807bf13e9ae0f492a8d58c7062392a40dcaf8b151e42eec23714f
+    research/general-pq-carry-20260911/ggv-b16-ode-certificates-sonnet-20260914.md: 827934b247a05913c4bf7907e78b59ba8d025a07e10b0d78a1c176948e14f019
+  provenance: gate-run
+  result: PASS
+  seconds: 16.53
 t9-m3-cas-pipeline-and-endgame-certificate:
   cap_seconds: 300
   command:

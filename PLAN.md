@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 13:50 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 14:00 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -277,25 +277,20 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     scope repair (normalized subsystem; section 2); general d claimed
     for one external frontier-model worker on `packets/ggv-ode-all-d.md`
     (11:50; nobody else starts the all-d ODE while this stands).
-    Status (chris, 14 Sep 12:10): the certificates worker delivered (in
-    review): d = 5 (chart q4 != 0), 6, 7, 8, every chart, empty over C
-    by char-0 msolve Groebner bases ([1], under 1.1 s each); Singular
-    liftstd cofactors verified by exact expansion for 4 of 6 d=6 charts,
-    the rest (d=5 chart, two d=6 charts, d=8 chart 0) still running on
-    the clusters (jobs 21750509, 2712054, 2712055, 21750516); and the
-    dictionary d = deg q1 <-> (m,n) = (2d-1, 3d-2), j = d-1, derived
-    from GGV's construction formulas (deg p0 = 3d-2, deg q0 = 2d-1 under
-    a stated non-degeneracy) and matching GGV's own worked example
-    (d = 3: deg P = 112, deg Q = 80 = 16 x (7,5)). Consequence, if the
-    review confirms the dictionary and GGV Theorem 2 is taken as the
-    literature interface: in GGV's framework the family members
-    j = 1..7, i.e. (3,4) up to (15,22), are excluded by the exact d <= 4
-    decisions of the reviewed Opus note and the d = 5..8 certificates
-    (fixed-d computations, proofs of those d only); the first family
-    member not excluded in any framework is then j = 8, (17,25), d = 9.
-    For the chart machine this changes nothing in the method: the
-    value of H2(i)/(ii) on the family is the uniform-in-j theorem, with
-    (5,7) as the worked case; fixed cases are controls.
+    Status (chris, 14 Sep 14:00; replaces 12:10): the ODE certificates
+    note (Sonnet, repaired once, reviewed twice, integrated as
+    t9-ggv-ode-fixed-degree-certificates, evidence class EXACT for the
+    fixed charts): d=6 charts 2-5 certified over Q (cofactors verified
+    by expansion, generators matched against an independent rebuild);
+    d=5 chart q4 != 0, d=6 charts 0-1, d=7, d=8 are char-0 msolve unit
+    ideals only (exact for the files, not certificates; cofactor jobs
+    21750509, 2712055, 2712054, 21750516 still running); the dictionary
+    d <-> (m,n) = (2d-1, 3d-2) is proved on the homogeneous branch and
+    quoted-checked through GGV's own d=3 example (112, 80), not proved
+    for nonhomogeneous mu0 != 0 data. Per the external audit, nothing
+    here is a milestone: Route B needs the all-d theorem (B2); the fixed
+    d and the dictionary are supplements. The chart route's target stays
+    the uniform-in-j theorems A3, A5.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
     (family replay, general-m endgame), both reviewed and on `main`,
