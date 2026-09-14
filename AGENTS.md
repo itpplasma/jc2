@@ -16,20 +16,26 @@ are history and controls, not instructions.
 
 ## Roles and branches
 
-- `main`: merged truth, advanced chunk by chunk. A chunk is one step of
-  one item with its commits on a lane branch. A finished chunk goes to
-  `main` alone, not with the rest of the branch: its commits are
-  cherry-picked onto `origin/main` in the main worktree below, the gate
-  of "Commits and gates" runs there (`python3 scripts/gate.py`, with
-  `--freeze` for the chunk's finished entries), the result is pushed to
-  `main`, and `main` is merged back into the lane branch. The chunk commit on
-  `main` is the checkpoint. Status commits (below) go to `main` without
-  the gates.
-- `chris` (controller and Chris) and `max` (Maximilian). Both branches
-  may work every live item of PLAN section 3 (blockers H1..H7) and
-  section 4 (packages T1..T11). New mathematics is proved under the
-  working method below on either branch.
-- Default ownership, by what an item needs. `chris` owns every run that
+- `main`: merged truth and the controller's working branch (since
+  14 September evening; the former `chris` branch was always identical
+  to `main` and is deleted). A chunk is one step of one item, worked in
+  a worktree (one per agent) and integrated on `main` alone: the gate of
+  "Commits and gates" runs there (`python3 scripts/gate.py`, with
+  `--freeze` for the chunk's finished entries) and the result is pushed.
+  External workers deliver on `worker/<slug>-<model>-<date>` branches
+  (never to `main` or `max`); the controller reviews (reviewer != author)
+  and merges them into `main` at the reviewed scope, with a graph node,
+  a gate entry and a PLAN line; live worker branches are merged, not
+  cherry-picked, and stay open while their worker continues. Status
+  commits (below) go to `main` without the gates.
+- `max` (Maximilian): the Lean track of PLAN section 5 in
+  `itpplasma/jc2-formal` (its own `main`), and paper fixes found during
+  formalization pushed here on `max` for the controller to merge into
+  `main`. `max` is merged from `main` at every integration; its own
+  history was merged into `main` on 14 September. Both lanes may work
+  every live item of PLAN sections 3 and 4 under the working method
+  below.
+- Default ownership, by what an item needs. The controller (`main`) owns every run that
   is compute heavy or needs computer algebra beyond Python (msolve,
   Singular, Macaulay2, Sage) and every blocker step that needs no run
   data or only such non-Python run data. `max` owns the Python-only
@@ -48,10 +54,10 @@ are history and controls, not instructions.
   an independent review before integration.
 - Look before you start. At the start of every session and before every
   item: `git fetch --all --prune`, read the Status lines of PLAN.md on
-  `origin/main`, then read what is going on in all three branches:
-  `git log --oneline origin/main..origin/chris`,
-  `git log --oneline origin/main..origin/max`, and the diff of PLAN.md
-  and the proof graph between them. An item whose tag names the other
+  `origin/main`, then read what is going on in the other branches:
+  `git log --oneline origin/main..origin/max`, every
+  `origin/worker/*` and `origin/feature/*` branch, and the diff of
+  PLAN.md and the proof graph between them. An item whose tag names the other
   lane, or that the other branch is visibly working on (commits, notes,
   checkers in flight), is not started; a handoff line is written
   instead.

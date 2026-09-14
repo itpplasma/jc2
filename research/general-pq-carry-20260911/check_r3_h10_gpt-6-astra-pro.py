@@ -156,12 +156,109 @@ def infinity_and_controls() -> None:
     coeff6=B**3; coeff5=-18*u**16
     eq(2*coeff6*coeff5,-36*u**19*(u-1)**15,'H5 control f11 violates sourced order-27 cut')
 
+# Predictions frozen before the graph probe: after normalizing vertices by
+# m and n, remove even the m+n source-height bound. The overgraph from (6,15)
+# still has exactly one terminal path. This is a finite graph AFTER a
+# symbolic uniform reduction, not a sweep over finitely many degree ratios.
+def normalized_graph_tests() -> None:
+    from functools import lru_cache
+    from collections import deque
+
+    @lru_cache(None)
+    def partitions(total, low=1):
+        if total == 0:
+            return ((),)
+        return tuple((i,)+r for i in range(low,total+1)
+                     for r in partitions(total-i,i))
+
+    @lru_cache(None)
+    def first_edges(L,K):
+        found=set()
+        for l in range(1,L):
+            for k in range(K):
+                slope=Q(K-k,L-l); p,q=slope.numerator,slope.denominator
+                D=L*p-K*q
+                if slope<=1 or D<=0:
+                    continue
+                N=Q(L*(p-q),D)
+                if N.denominator!=1 or N<2 or (N-1)%q or N*l==L:
+                    continue
+                if (L-l)%q:
+                    continue
+                if any(1+q*len(part)<=N and all(N*r!=L for r in part)
+                       for part in partitions((L-l)//q)):
+                    found.add((l,k,p,q,int(N)))
+        return found
+
+    def compositions(total):
+        if total==0:
+            yield ()
+        else:
+            for i in range(1,total+1):
+                for rest in compositions(total-i):
+                    yield (i,)+rest
+
+    def second_edges(L,K):
+        found=set()
+        for l in range(1,L):
+            for k in range(K):
+                dl,dk=L-l,K-k
+                divisor=gcd(dl,dk); q=dl//divisor; p=dk//divisor
+                determinant=L*p-K*q
+                numerator=L*(p-q)
+                if p<=q or determinant<=0 or numerator<2*determinant:
+                    continue
+                if numerator%determinant:
+                    continue
+                N=numerator//determinant
+                if (N-1)%q or N*l==L or dl%q:
+                    continue
+                for comp in compositions(dl//q):
+                    if q*len(comp)+1<=N and all(N*r!=L for r in comp):
+                        found.add((l,k,p,q,N))
+                        break
+        return found
+
+    vertices=[(L,K) for L in range(1,7) for K in range(16)]
+    check(all(first_edges(*v)==second_edges(*v) for v in vertices),
+          'entire normalized graph: partition/Fraction and composition/integer oracles')
+
+    def dfs(node,limit=None):
+        L,K=node
+        if K<=L:
+            return [(node,)]
+        result=[]
+        for l,k,p,q,N in first_edges(L,K):
+            slope=Q(p,q)
+            if limit is not None and slope>=limit:
+                continue
+            result.extend((node,)+tail for tail in dfs((l,k),slope))
+        return result
+
+    queue=deque([(((6,15),),None)])
+    bfs=[]
+    while queue:
+        path,prior=queue.popleft(); L,K=path[-1]
+        if K<=L:
+            bfs.append(path)
+            continue
+        for l,k,p,q,N in second_edges(L,K):
+            if prior is None or p*prior[1]<prior[0]*q:
+                queue.append((path+((l,k),),(p,q)))
+    check(set(dfs((6,15)))==set(bfs),'independent DFS/BFS paths with decreasing slopes')
+    check(set(bfs)=={((6,15),(1,0))},'unique normalized terminal path, with NO degree-ratio bound')
+    check(len(first_edges(6,15))==9,'all nine initial edges retained before path test')
+    H=z*(z-1)**5; C=z*(z-1)*(z**2-s.Rational(7,3)*z+s.Rational(14,9))
+    eq(6*s.diff(C,z)-4*s.diff(H,z)*C/H,-s.Rational(28,9),
+       'remaining simple-zero face is source-soluble, not an emptiness certificate')
+
+
 def main() -> None:
     if hasattr(signal,'SIGALRM'):
         signal.signal(signal.SIGALRM,lambda *_: (_ for _ in ()).throw(TimeoutError('55-second checker deadline')))
         signal.alarm(55)
     source_operator_tests(); source_labels(); zero_resonance_control()
-    moment_pairing(); infinity_and_controls()
+    moment_pairing(); infinity_and_controls(); normalized_graph_tests()
     if hasattr(signal,'SIGALRM'): signal.alarm(0)
     print(f'PASS ALL: {COUNT} substantive checks in {time.monotonic()-START:.3f}s; SymPy {s.__version__}')
     print('SCOPE: identities and necessary conditions, not full marked residual emptiness.')

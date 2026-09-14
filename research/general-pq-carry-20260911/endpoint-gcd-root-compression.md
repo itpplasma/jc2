@@ -139,6 +139,208 @@ Equations (6) and (15) are simultaneous constraints on the same G. The first is 
 
 This is the finite endpoint system that should be combined with the full D-adic root-block equations. It is strictly smaller than treating the p-root digits independently.
 
-## 6. Scope
+## 6. Zeroth endpoint pullback of the tail
+
+Add the normalized-column hypotheses used by the endpoint Magnus system: the
+effective polynomial columns satisfy `0<r<=q`, the top coefficient is
+`a_q=1`, negative-power columns have zero polynomial part, and the hatted
+expansion is `x`-adically locally finite with no `x`-poles. At the endpoint,
+
+    Ahat(0,w)=G^a,
+    Bhat(0,w)=G^b,
+    Dhat(0,w)=H.
+
+The top column is already polynomial:
+
+    (G^a)^(q/p)=(G^a)^(b/a)=G^b.
+
+Every lower effective column carries the positive factor
+`x^((q-r)*Delta)`. Its raw D-adic negative blocks therefore vanish after
+specialization at `x=0`. Monic division by `Dhat` preserves the ideal `(x)`:
+the quotient and remainder are obtained using only addition and multiplication
+by coefficients of the monic divisor. The carry recursion preserves that
+ideal as well. Hence the complete canonical tail satisfies
+
+    **R_k(0,w)=0 for every k>=1.**                         (16)
+
+Raw blocks need not vanish individually; their endpoint contributions can
+cancel through quotient carries. In particular, the pullback of
+`R_1,...,R_(p-1)` to the proper-power endpoint image is the zero ideal and has
+zero tangent rank there. This gives no restriction on an individual `G_j`.
+
+## 7. The aggregate marked-factor equations
+
+For fixed `H`, write
+
+    P=sum_(j=0)^(d-2) G_j H^j,
+    N=beta(d-1).
+
+The canonical digit bounds make the map from the `d-1` digits to `P` a linear
+isomorphism onto `C[w]_<N`. If `y=w-kappa` and `m=Delta*d`, the marked
+condition is exactly
+
+    H^d+P == 0 mod y^m.
+
+Its rank in the digits is therefore
+
+    **min(N,m).**                                          (17)
+
+If `m<=N`, the solutions for fixed `H` have dimension `N-m`. If `m>N`, the
+first `N` jets determine `P` and solvability additionally requires
+`[y^ell]H^d=0` for `N<=ell<m`. Exact multiplicity adds the open condition
+`[y^m](H^d+P)!=0`. These are aggregate jet equations, not componentwise
+divisibility statements; the hostile control above shows why.
+
+## 8. First transverse information target
+
+The first nonzero transverse order must be used. Write, after subtracting
+earlier orders,
+
+    Ahat=G^a+x^s U+...,  Bhat=G^b+x^s V+... .
+
+Before the scalar order `s=Delta*(p+q)`, the full hatted Jacobian equation
+gives, with
+
+    Phi=a V-b G^(b-a) U,
+
+the exact linear equation
+
+    **d*Delta*G*Phi' + (s-q*Delta)*G'*Phi = 0.**             (18)
+
+Thus a nonzero rational mode has the form
+
+    Phi=C G^(b-s/(d*Delta)).
+
+If `G=J^e` with maximal perfect-power index `e`, polynomiality requires
+`s<=q*Delta` and `d*Delta | e*s`. This depends on all factor multiplicities
+of `G`, not just the marked root.
+
+The smallest faithful producer target is the first positive coefficient of
+the carry-normalized tail. After earlier nonlinear and fixed-Magnus terms are
+subtracted, expand
+
+    [x^s](S-B)=sum_(k>=1) r_(k,s)(w) H^(-k).
+
+Because the zeroth tail is zero, variation of `Dhat` does not affect this
+first negative coefficient. The load-bearing finite equations are
+
+    **r_(1,s)=...=r_(p-1,s)=0,**
+
+together with (18), the source character, the aggregate marked jets, and the
+opposite endpoint. No endpoint-value calculation can replace these transverse
+equations.
+
+More explicitly, suppose `s=k*Delta` is the first unaccounted positive order
+and no earlier nonlinear forcing remains. The only new fixed column at this
+order is `a_(q-k)`. Its endpoint contribution is
+
+    [x^s](S-B)_- = a_(q-k) (G^((q-k)/d))_-^H,              (19)
+
+where `( )_-^H` denotes the negative part in the canonical Laurent expansion
+at the monic divisor `H`; the contribution is zero when `a_(q-k)=0`.
+Indeed, the top-column variation is `(b/a)G^(b-a)U`, a polynomial, and
+changing the monic divisor from `H` to `H+x^s W` cannot create a negative part
+from a polynomial endpoint term. At later orders, (19) is supplemented by
+the explicitly known nonlinear forcing from earlier active columns. Thus the
+first row is a fixed fractional-power tail of `G`, not a direct equation on
+individual digits.
+
+## 9. Radical delayed-tail power criterion
+
+Let an isolated first active fixed column have index `ell`, coefficient
+`a_ell!=0`, and no earlier nonlinear forcing. Put
+
+    F=G^(ell/d),
+    K=F_+,
+    R=deg(rad(G)),
+
+where the Laurent branch is taken at `w=infinity`. If the first `p-1`
+canonical `H`-tail rows of `F` vanish, then
+
+    F-K=O(w^(-L)),
+    L=(p-1)*beta+1.                                  (20)
+
+Let `U=gcd(G,G')`, so `G/U=rad(G)`. The polynomial
+
+    W=d(G/U)K' - ell(G'/U)K
+
+has degree at most `R-L-1`: replacing `K` by `F` makes it zero, while
+`F-K=O(w^(-L))`. Therefore
+
+    **L>=R  =>  W=0  =>  K^d=G^ell.**                  (21)
+
+The last implication follows by logarithmic differentiation and monicity.
+Comparing irreducible multiplicities then gives
+
+    G=J^(d/gcd(d,ell))
+
+for a monic polynomial `J`. In particular, a primitive `G` and
+`gcd(d,ell)=1` force `G=J^d`, so all canonical lower gcd-root digits vanish.
+
+Since `deg(rad(G))<=d*beta`, every unforced first-column case with `p>d`
+already satisfies `L>=R`, independently of `ell`. At the borderline `p=d`,
+the same conclusion holds if the same `G` has one marked root of multiplicity
+at least `beta`, or two distinct marked roots with multiplicities at least
+`m_0,m_inf` satisfying
+
+    m_0+m_inf >= beta+1,
+
+because then `R<=d*beta-m_0-m_inf+2<=(d-1)*beta+1`.
+
+Therefore an unforced first-column survivor must lie in the sharply delimited
+case
+
+    p=d,
+    deg(rad(G))>(d-1)*beta+1.
+
+With one marked root of multiplicity `Delta*d`, this requires `Delta*d<beta`
+unless additional repeated factors lower the radical degree. With two marked
+roots of one common `G`, it requires their total multiplicity to be
+`<beta+1`. These are arithmetic residual conditions, not a closure theorem.
+
+The two-mark statement requires one common `G` and distinct roots. The two
+source endpoints currently supply separate endpoint polynomials, so their
+marked multiplicities cannot be added without a new identification theorem.
+Short cutoffs, non-coprime columns, earlier nonlinear forcing, source
+characters, the marked aggregate jets, and opposite-endpoint descent remain
+unresolved.
+
+## 10. Hatted scalar-row upgrade
+
+The scalar carrier has a stronger exact form on the actual residual branch. The
+forced scalar-root calculation gives
+
+```text
+R_p(z,t)=eta*z^Delta*t+rho,    eta != 0, rho in C.
+```
+
+With `x=z^beta`, `w=z^Delta*t`, and the hatted normalization
+`Shat_-=x^(q*Delta)S_-`, `Dhat=x^Delta D`, coefficient comparison gives
+
+```text
+Rhat_k=x^((q+k)*Delta) R_k(z,w/z^Delta),
+Rhat_p=x^((q+p)*Delta) (eta*w+rho).
+```
+
+Hence an isolated first fixed column at order `x^(k*Delta)`, with
+`0<=k<=q` and positive column index `ell=q-k`, cannot receive a scalar-row
+contribution at row `p`: that contribution starts at order
+`x^((q+p)*Delta)`. If the earlier nonlinear forcing is absent, the first
+possible new tail row is therefore `p+1`, so the fractional-power tail has
+the stronger gap
+
+```text
+F-K=O(w^(-(p*beta+1))),    F=G^(ell/d), K=F_+.
+```
+
+Since `deg(rad(G))<=d*beta`, this gap is beyond the radical threshold for
+`p>=d`. The logarithmic-derivative criterion then gives
+`G=J^(d/gcd(d,ell))`; for `gcd(d,ell)=1`, primitivity forces all lower
+gcd-root digits of `G` to vanish. This remains conditional on the isolated
+column, the normalized no-pole hypotheses, and the absence of earlier
+nonlinear forcing. Non-coprime modes, collisions, the separate endpoint
+polynomials, and source/descent identification remain open.
+
+## 11. Scope
 
 The theorem does not say that the digit polynomials G_j vanish, nor that the proper-power endpoint is impossible. It proves an exact compression of the endpoint state and identifies the unique approximate root shared by the p-root and gcd-root descriptions.

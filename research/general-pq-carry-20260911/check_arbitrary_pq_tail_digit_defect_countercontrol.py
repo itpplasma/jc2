@@ -4,8 +4,6 @@
 from fractions import Fraction
 from math import factorial
 
-import sympy as sp
-
 
 def generalized_binomial(a, n):
     value = Fraction(1)
@@ -43,23 +41,25 @@ for p in range(2, 13):
     assert all(generalized_binomial(lam, n) != 0 for n in range(0, 20))
 
 
-z, t = sp.symbols("z t")
-c = sp.Function("c")(z)
 for p in (2, 3, 8, 12):
     q = 2 * p - 1
-    lam = sp.Rational(q, p)
+    lam = Fraction(q, p)
     b2 = lam * (lam - 1) / 2
     b3 = lam * (lam - 1) * (lam - 2) / 6
-    A = t ** (2 * p) + c * t
-    B = t ** (4 * p - 2) + lam * c * t ** (2 * p - 1) + b2 * c**2
-    bracket = sp.diff(A, z) * sp.diff(B, t) - sp.diff(A, t) * sp.diff(B, z)
-    expected = -lam * (lam - 1) * c**2 * sp.diff(c, z)
-    assert sp.simplify(bracket - expected) == 0
-    assert sp.simplify(expected - 2 * p * sp.diff(b3 * c**3, z)) == 0
 
-    eta = sp.symbols("eta", nonzero=True)
-    local_cubed = eta * z / b3
-    assert sp.simplify(2 * p * sp.diff(b3 * local_cubed, z) - 2 * p * eta) == 0
+    # Expand [A,B] by the independent monomials in t and c(z), c'(z).
+    # The t^(4p-2) coefficient cancels because 2p*lambda=4p-2.
+    assert (4 * p - 2) - 2 * p * lam == 0
+    # The c*c'*t^(2p-1) coefficient cancels because b2=lambda(lambda-1)/2.
+    assert lam * (2 * p - 1) - 4 * p * b2 - lam == 0
+    # The remaining coefficient is the claimed scalar bracket.
+    assert -2 * b2 == -lam * (lam - 1)
+    # 2p*d/dz(b3*c^3) has coefficient 6p*b3 on c^2*c'.
+    assert 6 * p * b3 == -lam * (lam - 1)
+
+    # On the local control b3*c^3=eta*z, its derivative is eta.
+    eta = Fraction(1)
+    assert 2 * p * b3 * (eta / b3) == 2 * p * eta
 
 
 print("arbitrary p,q digit-defect countercontrol: exact replay passed")

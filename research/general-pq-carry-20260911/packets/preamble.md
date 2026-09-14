@@ -3,7 +3,7 @@
 (Repository copy of the controller's preamble, 14 September 2026. Packets in this directory are claimed in PLAN.md by a Status line before a worker starts.)
 
 
-Repository: itpplasma/jc2 (you work on a branch off `chris`, in a worktree or a clone; commit there; NEVER push to `main` or `max`; push your own branch only if you cannot hand the commit over otherwise). Read the Status lines of PLAN.md on `origin/main` first: an item with a running worker is not started twice. Read AGENTS.md first: evidence classes, hostile controls, working method, gates. Then docs/target.md and PLAN.md sections 1 to 3.
+Repository: itpplasma/jc2 (you work on a branch off `main`, in a worktree or a clone; commit there; NEVER push to `main` or `max`; push your own branch only if you cannot hand the commit over otherwise). Read the Status lines of PLAN.md on `origin/main` first: an item with a running worker is not started twice. Read AGENTS.md first: evidence classes, hostile controls, working method, gates. Then docs/target.md and PLAN.md sections 1 to 3.
 
 Notes live in research/general-pq-carry-20260911/ (called NOTES below). Read only the notes named in your packet plus what they cite and you need; do not read the history folders.
 
