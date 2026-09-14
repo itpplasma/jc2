@@ -164,3 +164,102 @@ The degree-zero arbitrary-b family remains outside d>=3. The original note's
 Abhyankar, Jacobian-zero, triangular, high-row-only, equation-only and chart
 controls retain their exact scopes. No perfect-power or new chart-transfer
 inference is made. Neither (3) nor the pole bound is claimed sufficient for E=0.
+
+## 4. Round 4: a global contact budget and all-contact exclusion
+
+**AUTHOR PROOF, unreviewed.** Assume the FULL corrected normalized system,
+q monic of degree d>=3, b!=0, c=0, and either leading root. The following
+claims retain both m strata. This is not a solution of the mixed-contact
+problem. The original sections above are unchanged from 6cb3e20.
+
+**Lemma 4.1 (exact contact order).** Write Delta=A-3q^2/4. At a nonzero
+contact alpha with e=ord_alpha q, if m=0 then
+
+ Delta=-9q^3 q'/(4b)+O((y-alpha)^(4e)),
+ ord_alpha Delta=4e-1.                                  (8)
+
+If m!=0, ord_alpha Delta>=3e. Proof: use the expansion of E in section 1.
+Its previously proved Delta formula has remainder of order >=4e. For m=0,
+the q^4 term has order 4e and q^3 q' has exact order 4e-1 with nonzero
+leading coefficient. This gives (8) including e=1. The m!=0 bound is the
+already proved local bound; cancellations can increase it and are retained.
+
+**Lemma 4.2 (mixed-contact budget).** Suppose m=0 and factor
+q=y^k H J, k>=2, with H,J monic, H(0)J(0)!=0, gcd(H,J)=1, and H consisting
+of exactly the nonzero contact roots with their full q multiplicities.
+Let h=deg H, j=deg J and t=deg rad(H), with rad(1)=1. Then
+
+ h-t<=j,     2h+s>=2k-1,                                (9)
+
+where s is the number of distinct J roots at which A has a simple zero.
+More precisely, F=Delta/y is polynomial, deg F=2d-1, and
+
+ F'=y^(2k-2) H^4/rad(H)^2 * B0,
+ deg B0=2(j-h+t).                                       (10)
+
+Proof. Both roots a of f_d obey -1/4<=a<=1/12: f_d is concave,
+f_d(0)=3/8>0, f_d(-1/4)=(3-d)/2<=0 and f_d(1/12)=(3-d)/18<=0.
+Thus the leading coefficient lambda=a-3/4 of F is nonzero. At zero,
+section 1 gives F=b+O(y^(2k-1)), so F' has order at least 2k-2.
+At a contact of multiplicity e, (8) gives ord F'=4e-2. These are disjoint
+places. Their product divides F', proving (10) and the first inequality.
+For the second, section 1 says the only poles of T are the contacts
+(order 2e) and the s simple-A places (order 1). At zero T has order
+at least 2k-2, and at infinity T~theta/y with theta!=0. The denominator
+of T therefore has degree 2h+s, and its numerator degree 2h+s-1.
+Its zero at the marked origin proves 2h+s-1>=2k-2. No J root is dropped:
+A!=0 there is the regular case, and a simple A zero contributes to s.
+
+**Theorem 4.3 (all-contact sector empty).** For c=0, b!=0, at every d>=3
+and both leading roots, it is impossible that EVERY nonzero root of q
+is a contact. Consequently every surviving solution has a noncontact
+nonzero root as well as a contact root (the latter by the reviewed C1
+separated-sector exclusion).
+
+Proof for m!=0. All q roots are nonzero. Lemma 4.1 would give q^3|Delta,
+whereas deg Delta=2d and Delta(0)=-m^2!=0. This is impossible. More generally,
+the total multiplicity of the contact factor is at most floor(2d/3).
+
+Proof for m=0. In Lemma 4.2 take J=1. If H=1, T has no finite poles and
+vanishes at infinity, contradicting theta!=0. Otherwise (9) forces h=t,
+so every root of H is simple. Formula (10) becomes
+
+ F'=kappa q^2/y^2,   kappa=(2d-1)(a-3/4).                (11)
+
+All contact poles of T now have order 2, and (9) gives 2h>=2k-1,
+hence h>=k and d=k+h>=2k. Compute one MORE marked-origin coefficient,
+not merely the vanishing order. Write q=y^k H, H(0)=h0, U=A/y, n=2k-1.
+The coefficient of y^n in E/y^2 (section 1) is
+
+ (2-4n)b [y^n]U-(3/2)b h0^2=0.
+
+Therefore [y^n]U=-3h0^2/(4(4k-3)). Subtracting 3q^2/(4y) and differentiating
+in (11) gives the exact equality
+
+ kappa=-3(2k-1)^2/(2(4k-3)).                             (12)
+
+But a-3/4<=-2/3 and d>=2k imply
+ -kappa>=(2/3)(2d-1)>=(2/3)(4k-1).
+This contradicts (12), since for every integer k>=2
+
+ 4(4k-1)(4k-3)-9(2k-1)^2=28k(k-1)+3>0.
+
+Only the two real roots of f_d were ordered; q, b and all other coefficients
+remain complex. No positivity of their coefficients was assumed. QED.
+
+### Round-4 checks, scope, and first gap
+
+Prediction before computation: (8), the marked-origin coefficient (12), and
+the positive difference 28k(k-1)+3. The appended oracle derives the origin
+rows and contact jets from the original square equation, not from (11).
+The proof of (9)--(12) is by arbitrary integer multiplicities and degrees;
+finite jet checks are regressions, not its justification. The extended checker
+gave 71 PASS, 0 FAIL (under four seconds); no prediction failed. No cluster run,
+repository-wide gate or independent model review is claimed here.
+
+The terminal theorem still requires excluding bc!=0 and the c=0 MIXED
+contact/noncontact sector. Formula (10) is a necessary condition, not a
+replacement for the full equation. The previous controls still apply:
+b=0 families survive; both m strata and both leading roots were explicitly
+handled; simple-A and regular-A roots were kept separately. No translation,
+perfect-power claim, or transfer from an equation-only control was used.

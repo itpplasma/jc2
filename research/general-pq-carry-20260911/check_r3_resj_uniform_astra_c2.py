@@ -100,6 +100,41 @@ for ll in (1,3,5,7,9):
     check(f'nonzero resultant ell={ll}',75*ll*ll-30*ll-2>0)
 check('positivity proof remainder at ell>=1',
       zero((75*ell*ell-30*ell-2)-(43+120*(ell-1)+75*(ell-1)**2)))
+
+# R4-A predictions, frozen BEFORE computation: at m=c=0 a contact of
+# multiplicity e has Delta order 4e-1; the first marked-origin U coefficient
+# is -3*h0^2/[4(4k-3)]; both leading roots lie in [-1/4,1/12]; the final
+# all-contact comparison has positive difference 28k(k-1)+3.
+k0,h0,un=S.symbols('k0 h0 un')
+for kk in (2,3,4,5):
+    nn=2*kk-1
+    qtest=y**kk*(h0+2*y+3*y*y)
+    Utest=b+un*y**nn
+    originrow=S.Poly(E(y*Utest,qtest,0,b),y).nth(nn+2)
+    expected=(2-4*nn)*b*un-S.Rational(3,2)*b*h0*h0
+    check(f'R4 original square origin row k={kk}',zero(originrow-expected))
+    solved=S.cancel(-originrow.subs(un,0)/S.diff(originrow,un))
+    check(f'R4 first U coefficient k={kk}',zero(solved+3*h0*h0/(4*(4*kk-3))))
+    fc=S.cancel(solved-S.Rational(3,4)*h0*h0)
+    check(f'R4 forced kappa k={kk}',zero(nn*fc/h0**2+S.Rational(3*(2*kk-1)**2,2*(4*kk-3))))
+# Directly solve the original contact E jets, then inspect Delta, NOT its formula.
+for ee in (1,2,3):
+    qtest=(y-1)**ee*(1+2*(y-1)+3*(y-1)**2)
+    Ac=S.Integer(0)
+    for nn in range(2*ee,4*ee):
+        var=S.symbols('var')
+        row=S.Poly(E(Ac+var*(y-1)**nn,qtest,0,S.Integer(3)).subs(y,z+1).expand(),z).nth(nn)
+        Ac+=S.cancel(-row.subs(var,0)/S.diff(row,var))*(y-1)**nn
+    dt=S.Poly(S.expand((Ac-S.Rational(3,4)*qtest*qtest).subs(y,z+1)),z)
+    check(f'R4 exact Delta order e={ee}',min(mon[0] for mon,co in dt.terms() if co)==4*ee-1)
+    check(f'R4 exact Delta coefficient e={ee}',zero(dt.nth(4*ee-1)+S.Rational(3,4)*ee))
+check('R4 f_d at negative bound',zero(fd.subs(a,-S.Rational(1,4))-(3-d)/2))
+check('R4 f_d at positive bound',zero(fd.subs(a,S.Rational(1,12))-(3-d)/18))
+check('R4 uniform comparison difference',zero(4*(4*k0-1)*(4*k0-3)-9*(2*k0-1)**2-(28*k0*(k0-1)+3)))
+hh,jj,tt=S.symbols('hh jj tt')
+check('R4 mixed-contact quotient degree',zero(2*(k0+hh+jj)-2-(2*k0-2+4*hh-2*tt)-2*(jj-hh+tt)))
+# Original b=0 family must not be excluded by the new b!=0 theorem.
+check('R4 homogeneous d=3 survives',zero(E(-(y**3+m)**2/4,y**3+m,m,0)))
 print(f'SUMMARY {passed} PASS, {failed} FAIL, {time.monotonic()-START:.3f} seconds')
 print('Full C_d OPEN. Binomial-profile theorem and principal parts AUTHOR PROOF, unreviewed.')
 if hasattr(signal,'SIGALRM'): signal.alarm(0)
