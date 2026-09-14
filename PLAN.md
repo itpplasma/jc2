@@ -457,8 +457,13 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     forces d = 3r^2, r >= 3, a = -1/(4(2r-1)) and is then empty for every
     d (C1). OPEN: bc != 0 for all d, and the c = 0 contact sector
     (a common root alpha of g and K with ord_alpha K = 2k + ell); d = 7,
-    c = 0 lies in the contact sector. Route A's round-3 branch has no
-    delivery yet. Round-4 prompts on slopbox target exactly these two
+    c = 0 lies in the contact sector. C2 (6cb3e20, Opus CONDITIONAL-PASS,
+    96-check oracle, merged): 4AR = C for every c = 0 solution, the
+    contact trichotomy and the full contact principal part, and the
+    binomial-profile theorem (no m = c = 0 solution with a two-monomial
+    q at either root, every d); still open in that sector: three or more
+    monomials at m = 0 and every m != 0 contact profile. Route A's
+    round-3 branch has no delivery yet. Round-4 prompts on slopbox target exactly these two
     sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
@@ -720,10 +725,20 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     left, all with E0 > 4D; section 6 identifies the d=4 specialization
     with (Res_j). H10 OPEN: E0 > 4D on every surviving label, general
     (m,n), repeated roots, the nonlinear earlier-order sum, the shared
-    infinity equation (18). The worker's newer tip (c406812: a global
+    infinity equation (18). The worker's newer tip (c406812) passed a
+    second Opus delta review (CONDITIONAL-PASS, the referee supplying
+    the proof of the global primitive) and is merged, with the 78dd508
+    note and checker kept as `-v1` files because the newer tip deletes
+    Theorems 4-5 and Corollary 6 while citing them: the GLOBAL
     polynomial source primitive on every common-power branch with
-    theta > 0, 28 slopes -> 4 uniformly in (m,n), two labels at (2,3))
-    is in delta review; merged when it passes.
+    theta > 0, the character congruence deg C = a mod q, 28 labels ->
+    four ((3,1), (4,1), (8,3), (13,5)) uniformly in coprime (m,n), and
+    with v1's Corollary 6 two labels at (2,3); slope-4 primitives
+    classified (order 26 exactly), slope 3 partly. Consistent with H9
+    and with H5's exact 27 (stronger). Round-4 prompt: impose the rows,
+    periods, negative block and the infinity equation on the two (2,3)
+    branches, then the uniform corner statement; restore or re-cite the
+    deleted theorems.
 
 ## 4. Technical work packages (owner per item)
 
