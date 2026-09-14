@@ -397,6 +397,21 @@ direct-ggv-ode-all-d-support-and-germs:
   provenance: gate-run
   result: PASS
   seconds: 3.67
+direct-h2i-rcollapse-cone-reduction:
+  cap_seconds: 300
+  command:
+  - python3 check_h2i_rcollapse_family_opus.py
+  date: '2026-09-14'
+  expect: checks passed
+  extra_files:
+  - research/general-pq-carry-20260911/check_gcd16_corner_controls.py
+  files:
+    research/general-pq-carry-20260911/check_gcd16_corner_controls.py: f8e21116e172b38f0f99833e8bac9c520c2c781a23aa0706bcb4e01fc1b0c475
+    research/general-pq-carry-20260911/check_h2i_rcollapse_family_opus.py: 2613ffbbb5b1adebc79624553b7d020d17325ac7383e4bbdf41794da4c65d904
+    research/general-pq-carry-20260911/h2i-rcollapse-family-opus-20260914.md: d34e3a58178a5ccc4fadde2cd0e019c40db5bcb22d66604378673b9225a9d1a3
+  provenance: gate-run
+  result: PASS
+  seconds: 22.17
 direct-h2ii-family-equality-endgame:
   cap_seconds: 300
   command:

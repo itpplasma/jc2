@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 16:40 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 16:55 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -128,7 +128,9 @@ y + P^2 is an automorphism with gcd 16):
     A2 exhaustive finite normal form (projections, high rows, cutoff,
        kernel constants).                                     PROVED HERE
     A3 uniform r-collapse on the family (deg_r F = m, every stratum and
-       lower mode retained).                        OPEN, rank 1A, H2(i)
+       lower mode retained).   OPEN, rank 1A, H2(i): reduced 14 Sep (Opus,
+       reviewed 16:55, direct-h2i-rcollapse-cone-reduction) to Lemma P,
+       the squarefree-face lemma at (3,2), (2,1), (3,1); workers on it
     A4 collapsed moments, triple root, leading-order valuation with the
        integrality bridge, the exact surviving equality-order system.
                                               PROVED HERE (necessary only)

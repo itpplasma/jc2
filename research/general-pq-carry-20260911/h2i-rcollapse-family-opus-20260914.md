@@ -1,5 +1,7 @@
 # H2(i) on the family (2j+1, 3j+1): r-collapse reduced to one squarefree-face lemma by a uniform Newton-polygon cut
 
+Reviewed 14 September (GPT Luna, max effort, own oracle; log `controller-uniform/reviews/h2i-family-opus.md`): CONDITIONAL-PASS under the normalized shifted d=4 chart, the audited root-projection and high-row inputs, the one-line repair to Theorem 3.1 in the r_A = infinity stratum (applied at integration), and Lemma P as the hypothesis: sections 1-3 (shear/Jacobian transport, Lemmas 2.1-2.2, the cone cut lemma Theorem 2.3, Theorem 3.1 for finite r_A, Corollary 3.2) proved in full; Lemmas 4.1-4.4 at their formal-series/weight scope; Corollary 4.5's first range proved, its mixed range only joint cancellation; the (5,7), (7,10) checks are corroboration. Status after review: PROVED HERE at scope for the cone reduction (r-collapse iff b = e = f = 0, Lemma P the single open lemma); A3 stays OPEN on Lemma P (the transported lower bound L > jD/2 and the second-layer tail argument).
+
 14 September 2026 (Opus, packet h2i-rcollapse-family, second launch). **CONDITIONAL.**
 The terminal claim (deg_r F = m for every j >= 2) is reduced, uniformly in j and in fact
 uniformly in every coprime (m,n), to a single lemma (Lemma P of section 4) at three explicit
@@ -163,6 +165,10 @@ and on that ray the weight-mD part of E is nonzero (the maximizing monomial lies
 
 **Theorem 3.1 (no boundary point of T in C_A).** Under (H1)-(H3), gcd(m,n) = 1:
 rho(E) < 1/r_A, i.e. for every (i,j) in supp E with i > m,  r_A (i - m) < 3m - j.
+[Repair at integration, from the review: the statement and proof below are for
+finite r_A; in the stratum r_A = infinity (b = e = f = 0) the inequality is
+read as rho(E) <= 0, i.e. deg_r E <= m, which is what the proof of Corollary
+3.2 uses; the ray argument applies verbatim with 1/r_A = 0.]
 
 Proof. If rho >= 1/r_A, the ray b/a = rho contains a positive integer point (a,b) =
 ((3m-j)/g, (i-m)/g) of C_A (a/b = 1/rho <= r_A) at which (C2) holds with equality and
