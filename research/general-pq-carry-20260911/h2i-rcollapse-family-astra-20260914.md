@@ -1,5 +1,7 @@
 # H2(i): uniform family r-collapse from the first nonzero Jacobian weight
 
+Reviewed 14 September (Claude Opus, independent, read-only, own oracle of 128 checks from the definitions at (2,3) and at m = 2, 3, 4, 5, 7; log `controller-uniform/reviews/h2i-family-astra-opusreview.md`): PASS at scope: an AUTHOR PROOF of the section-3 theorem for every m >= 1 and every squarefree cubic M, and of the assembled r-collapse deg_r F = m in the sheared d=4 chart under the audited inputs (H1) F = A^m + E with the seven-parameter A and deg_w E <= 3m-4, (H2) G = P_n + sum lambda_k P_k, (H3) J = -kappa (r+w), kappa != 0, gcd(m,n) = 1; the companion cone reduction (Lemmas 2.1-2.2, Theorems 2.3, 3.1) re-derived line by line; every hostile control survives (the n = 5 witness has e = b = f = 0 and satisfies the conclusion; the Jacobian-zero compositions have kappa = 0 and (3) reads 0 = 0; the Abhyankar pair has a nonconstant source; the repeated-root M = -v^3 is where the theorem correctly does not bite); the proof is n-independent beyond gcd(m,n) = 1 and covers every coprime (m,n) with m >= 2, re-proving the audited m = 2 and (3,4), (3,5) cases. Status after review: PROVED HERE at scope (A3 of the B16 skeleton closed on paper). JC2 remains OPEN.
+
 14 September 2026, Astra, packet A3. **AUTHOR PROOF, unreviewed:** the
 squarefree-face lemma is proved below for every m, and gives the requested
 family r-collapse together with the frozen Opus cone proof. This is an

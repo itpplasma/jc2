@@ -424,6 +424,18 @@ direct-h2i-rcollapse-cone-reduction:
   provenance: gate-run
   result: PASS
   seconds: 22.17
+direct-h2i-rcollapse-uniform-d4:
+  cap_seconds: 300
+  command:
+  - python3 check_h2i_rcollapse_family_astra.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_h2i_rcollapse_family_astra.py: 0f5fb7bf635da8bcd6b2b1d53763d8b3c77d1eb65c7a9679327615f8cf3a0c33
+    research/general-pq-carry-20260911/h2i-rcollapse-family-astra-20260914.md: fd45d4d06c0bef8e5d2c245bb1fdb72eabccefee501a3678d60180931751fa94
+  provenance: gate-run
+  result: PASS
+  seconds: 5.6
 direct-h2ii-family-equality-endgame:
   cap_seconds: 300
   command:
