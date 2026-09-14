@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 15:40 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 16:00 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -758,8 +758,17 @@ map has generic degree one); doubled route complete up to
 JC2 with all four inverse identities; `Solution.lean` absent by design;
 Lean v4.33.0, Mathlib db584cd6, algebraic-analysis 8c1c96e0, Lake manifest
 committed; the gate is `lake exe cache get && bash scripts/verify.sh`.
-The corner machine supplies exactly `hProducer` and nothing else. No
-`corner-machine` branch exists yet (14 September, 10:30).
+The corner machine supplies exactly `hProducer` and nothing else. Branch
+`corner-machine` created 14 September 15:55 (20f52dc, pushed): author and
+archive metadata (CITATION.cff, .zenodo.json: Christopher Albert, TU
+Graz, ORCID 0000-0003-4773-416X; Maximilian Philipp, TU Graz; Max's email
+to be added by him), Palomar formalization.yaml drafts for the root JC2
+record and the B16 record, `B16/README.md` with the ordered load-bearing
+list to formalize now. Found there: `scripts/verify.sh` fails on `main`
+57cdecb in three doubled-route modules (InverseTransportTailAdapter,
+the two adapter oracles: a missing `map_mul` split and simp normal-form
+drift), untouched by the metadata; repair is Max's first Lean item, then
+`corner-machine` merges into `main`.
 
 Gate F (paper first, need first): nothing enters the Lean development
 unless (a) its statement is already PROVED HERE, independently reviewed,
@@ -795,6 +804,9 @@ project (Challenge imports are core, Mathlib, Tau Ceti only) and does
 not need to, and the JC2 Solution uses the B16 modules in the same Lake
 project. Recheck the registry pages before each submission.
 
+    F-0  Repair the verify gate on jc2-formal main (three doubled-route
+         modules, see the corner-machine PLAN), merge corner-machine,
+         add Max's email to CITATION.cff/.zenodo.json.   Max, first
     F-A  JC2Formal/Corner/ChartSystem.lean: the cubic chart r=xy^3-cy,
          w=1/y as substitution on MvPolynomial (Fin 2) C, the Jacobian
          identity J_(r,w)=-kappa*w, the descent ring A =
