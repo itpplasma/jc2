@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 17:50 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 18:25 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -137,8 +137,10 @@ y + P^2 is an automorphism with gcd 16):
     A5 equality-order family exclusion for kappa != 0.
                             OPEN uniform in j, rank 2A, H2(ii): (5,7),
                             (7,10) PROVED HERE under r-collapse
-                            (reviewed 14:10); uniform j reduced to
-                            (Piv_j) + (Res_j), Fable rung
+                            (reviewed 14:10); (9,13), (11,16) char-0
+                            unit ideal (18:20, cofactors pending);
+                            (Piv_j) PROVED HERE for every j; (Res_j)
+                            for all j the remaining step (GPT Astra)
     A6 conclusion B != 16, then B > 20 by GGV.            conditional
     Route B (GGV's ODE, literature framework)
     B1 corrected necessary reduction: B=16 gives a solution of (3.8)
