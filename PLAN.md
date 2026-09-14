@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:05 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:40 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -145,12 +145,17 @@ H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
     and Theorem 1: only (m,n)=(2j+1,3j+1) occur for gcd=16; a worker
     translates this into the chart and attacks (3.8) directly with the
     residue and pole tools; translation not yet performed, nothing
-    quoted-checked yet. Handoff to max (chris, 14 Sep 10:20): the d=4
-    chart has degrees 16m, 16n, so it is the gcd=16 corner; if the
-    translation confirms (2j+1, 3j+1), the m=3, n>=7 cases of T10 and of
-    H2(i) are off the milestone path and the next open case is (5,7);
-    until it lands (today), T10 for n=4,5 only. Every r-collapse draft
-    must pass the Abhyankar weight-(1,0) control (AGENTS.md).
+    quoted-checked yet. Handoff to max (chris, 14 Sep 11:40, replaces
+    10:20): the d=4 chart has degrees 16m, 16n, so it is the gcd=16
+    corner, and the (2j+1, 3j+1) table matches GGHV 2022 by direct
+    arithmetic (j=1: (3,4) degrees 48, 64; j=2: (5,7) degrees 80, 112);
+    but GGV's Theorem 1 sits on the same existential Proposition 4.7
+    automorphism that `ggv-normalization-dictionary.md` found
+    REFUTED-AS-STATED for Corollary 7.13, so the restriction does NOT
+    transfer to the literal chart as things stand (translation note in
+    review). T10 and H2(i) keep their full scope, every coprime (m,n),
+    m=3 for all n first. Every r-collapse draft must pass the Abhyankar
+    weight-(1,0) control (AGENTS.md).
     General m at d=4. State on 14 September, 04:40:
     (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
         (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
