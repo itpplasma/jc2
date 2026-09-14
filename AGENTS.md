@@ -41,8 +41,9 @@ are history and controls, not instructions.
 - Parallel agents are desired. Each lane runs several bounded agents at
   once on independent items (one worktree per agent, one commit per
   item, exact checkers); the order in PLAN.md is a priority list, not
-  a queue. Only the mathematics of a blocker is worked one item at a
-  time by its author.
+  a queue. The mathematics of a blocker is worked one item per worker,
+  under a frozen packet, with predictions before every computation and
+  an independent review before integration.
 - Look before you start. At the start of every session and before every
   item: `git fetch --all --prune`, read the Status lines of PLAN.md on
   `origin/main`, then read what is going on in all three branches:
@@ -161,7 +162,11 @@ Hostile controls every argument must survive: the completion control
 f+alpha*w (everything except descent), max's finite-row family (violates
 the leading form), the (32,48) near-Keller control (fails J_11=0), the
 extreme-row control (fails row 2), the Jacobian-zero composition
-controls, the automorphisms P=x+y^n, Q=y+P^k.
+controls, the automorphisms P=x+y^n, Q=y+P^k, and the Abhyankar
+weight-(1,0) control C=x^2 y (y+1)^3, D=x y (y+1) with dC^dD=C dx^dy
+(Abhyankar 1994, Lemma 3.5, Remark 1): a "leading coefficient is a
+perfect power" step that does not visibly use J=-kappa w, the top forms
+and gcd(m,n)=1 is refuted by it.
 
 ## Working method
 

@@ -254,7 +254,13 @@ T5. Formal-ready extraction. DELIVERED (Opus, 14 September):
     nothing enters jc2-formal yet.
 T6. Literature. DELIVERED (Opus, 14 September): monomial Jacobians and
     fractional-power tails, recorded in
-    `literature-monomial-jacobian-20260914.md`.
+    `literature-monomial-jacobian-20260914.md`; chart endgame prior art
+    (r-collapse, triple root, residue identity, GGV's B=16 ODE) in
+    `prior-art-chart-endgame-20260914.md` with checker: no published
+    r-collapse or corner emptiness, gcd=16 is GGV's own open conjecture,
+    the Abhyankar weight-(1,0) control is now in the hostile-control list.
+    Open reads: Zoladek 2008 sections 4.10-4.12 (flawed per GGV), Moh 1983
+    section 6, the August 2026 `dcposch/jc2-lean` (72,108) artifact.
 T7. Owner: max. Controls. Port the x=0 boundary gcd identity and the
     blacklisted
     transfer from the cusp-only attempts as controls into the chris notes;
