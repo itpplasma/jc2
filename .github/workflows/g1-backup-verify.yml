@@ -1,0 +1,68 @@
+name: G1 isolated backup verification
+'on':
+  push:
+    branches: [backup/g1-character-derham-20260914]
+    paths: [.github/workflows/g1-backup-verify.yml]
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.repository == 'itpplasma/jc2' && github.ref == 'refs/heads/backup/g1-character-derham-20260914'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 2
+      - name: Guard isolated branch and triggering commit
+        env:
+          EXPECTED_SHA: ${{ github.sha }}
+        run: |
+          test "$(git branch --show-current)" = backup/g1-character-derham-20260914
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+      - name: Install checker and proof-map dependencies
+        run: |
+          python3 -m pip install 'sympy==1.14.0' 'PyYAML>=6,<7'
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq graphviz texlive-latex-extra texlive-pictures lmodern
+      - name: Append scoped result without changing existing statuses
+        run: python3 scripts/integrate_g1_character_derham.py
+      - name: Replay older G1 and hostile controls
+        run: |
+          set -o pipefail
+          python3 scripts/integrate_g1_character_derham.py --hostiles | tee /tmp/g1-hostiles.log
+      - name: Run repository gate and freeze actual results
+        run: |
+          set -o pipefail
+          python3 scripts/gate.py --freeze | tee /tmp/g1-gate.log
+      - name: Commit isolated integration and remove bootstrap
+        run: |
+          test "$(git branch --show-current)" = backup/g1-character-derham-20260914
+          git diff --check
+          rm .github/workflows/g1-backup-verify.yml scripts/integrate_g1_character_derham.py
+          git add PLAN.md docs/proof-graph.yaml docs/proof-map/proof-map.tex scripts/frozen-checks.yaml
+          git add research/general-pq-carry-20260911/g1-character-derham-self-review.md
+          git add research/general-pq-carry-20260911/escaping-divisor-kummer-specialization-obstruction.md
+          git add research/general-pq-carry-20260911/g1-global-comparisons-tested.md
+          git add research/general-pq-carry-20260911/dc2-full-moment-boundary-transfer.md
+          git add research/general-pq-carry-20260911/two-ended-dictionary-and-global-budget.md
+          git add -u .github/workflows/g1-backup-verify.yml scripts/integrate_g1_character_derham.py
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Integrate G1 character-localization obstruction after gate and hostile replays [skip ci]'
+          git push origin HEAD:refs/heads/backup/g1-character-derham-20260914
+      - name: Export tracked repository files and verification logs
+        if: always()
+        run: |
+          mkdir -p /tmp/g1-artifact
+          git archive --format=tar.gz HEAD > /tmp/g1-artifact/jc2-tracked.tar.gz
+          git rev-parse HEAD > /tmp/g1-artifact/HEAD.txt
+          git status --short > /tmp/g1-artifact/status.txt
+          git diff > /tmp/g1-artifact/uncommitted-integration.patch
+          cp /tmp/g1-*.log /tmp/g1-artifact/ 2>/dev/null || true
+          cp -r scripts/gate-logs /tmp/g1-artifact/ 2>/dev/null || true
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: g1-backup-verification
+          path: /tmp/g1-artifact/
+          retention-days: 7
