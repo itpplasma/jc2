@@ -737,6 +737,22 @@ direct-primitive-no-gap-timing-exclusion:
   provenance: gate-run
   result: PASS
   seconds: 0.88
+direct-resj-route-b-separated-sector-exclusion:
+  cap_seconds: 300
+  command:
+  - python3 check_r3_resj_uniform_astra.py
+  - python3 check_r3_resj_uniform_astra_c1.py
+  - python3 oracle_r3_resj_uniform_astra_b_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_r3_resj_uniform_astra.py: 4e287c33dc2aac6339340b0a03ec359e7c8843fe7b611609d13c59a4d0f8af90
+    research/general-pq-carry-20260911/check_r3_resj_uniform_astra_c1.py: b9d24a8012c4bc4be5a8472bccd92ec30c3aa7db535576f4d267ba4bf5ef9cfd
+    research/general-pq-carry-20260911/oracle_r3_resj_uniform_astra_b_opus.py: 3e51dcc72ebc8f5f1539837852457dc59cb1587236e2937ee6da7dae9d596fca
+    research/general-pq-carry-20260911/r3-resj-uniform-astra-20260914.md: 456a89274e5b718e48015879bf85d5bae747db537535620188e884526b703feb
+    research/general-pq-carry-20260911/r3-resj-uniform-astra-c1-20260914.md: b351d10be3c0e131b859669fe2d9f734a1148fa843e46bc0fd94cf49e4571d24
+  provenance: gate-run
+  result: PASS
+  seconds: 6.22
 direct-s-coordinate-reduction:
   cap_seconds: 300
   command:
@@ -848,6 +864,19 @@ finite-magnus-packet-replay:
   provenance: gate-run
   result: PASS
   seconds: 0.87
+obstruction-g0-keller-normal-jet:
+  cap_seconds: 300
+  command:
+  - python3 check_g0_normal_jet_obstruction.py
+  - python3 oracle_g0_normal_jet_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_g0_normal_jet_obstruction.py: b842447b43ca9ac23f54e2ddf7c2a2f43d844e79314e4db26d717a281a19059f
+    research/general-pq-carry-20260911/g0-keller-normal-jet-obstruction.md: dcdba52b1ad4c9a181e337927f35bcd89f3c66a15dbb6263edc05bc63b13af9f
+    research/general-pq-carry-20260911/oracle_g0_normal_jet_opus.py: 66d144613c41de29fc581da450aa047bd1698dc95411e5e844b6b0b7465de659
+  provenance: gate-run
+  result: PASS
+  seconds: 2.4
 obstruction-g1-character-localization:
   cap_seconds: 300
   command:

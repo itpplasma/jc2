@@ -99,7 +99,13 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
     H2(iii) U4 Route B backup: dense-support termination at both ends.
               delivered and reviewed 19:40 (direct-ggv-ode-dense-middle-block):
               the gap is one statement, the middle residual R nonzero
-              whenever b c != 0 uniformly in d; OPEN
+              whenever b c != 0 uniformly in d; OPEN. Round 3 (Astra,
+              Route B, live branch, Opus CONDITIONAL-PASS, integrated
+              evening as direct-resj-route-b-separated-sector-exclusion):
+              target restated as b = mu2 = 0; for c = 0 the separated
+              sector gcd(g,K) = 1 is EMPTY for every d >= 3 (Theorem 4 +
+              C1); what remains is bc != 0 (untouched) and the c = 0
+              contact sector gcd(g,K) != 1
     H10 U5 universal endgame on the atlas; U1 on main since 21:00:
         packet `packets/r3-h10-universal-endgame.md`, claimed 21:15. OPEN
     H3, H4, H6 (polynomial submachine, CD/ADAPT) stay as the cheap
@@ -170,7 +176,11 @@ y + P^2 is an automorphism with gcd 16):
        handled.                                   available (reviewed)
     B2 every polynomial solution of the normalized system has mu0 = 0,
        every d, both branches mu3 = 0 and mu3 != 0 (no division by mu3,
-       no y-translation).                 OPEN, rank 1B, external packet
+       no y-translation).                 OPEN, rank 1B, external packet;
+       evening: the c = 0 separated sector (gcd(g,K) = 1) is empty for
+       every d >= 3 (Route B worker, Opus CONDITIONAL-PASS,
+       direct-resj-route-b-separated-sector-exclusion); open sectors:
+       bc != 0 (all d) and c = 0 with a shared root of g and K
     B3 conclusion.                                          conditional
     A needs A3 (DONE) and A5; B needs B2 alone; A5-uniform = B2 on the
     family degrees (reviewed dictionary), so the two routes share their
@@ -423,6 +433,22 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     formal solutions at both ends. B2 OPEN; next attempt only on that
     question: `packets/u4-ode-dense-termination.md`, claimed 15:40 for a
     frontier worker.
+    Status (chris, 14 Sep evening, round 3): the Route B worker's two
+    notes (`r3-resj-uniform-astra-20260914.md`, `-c1-`) reviewed by Opus
+    CONDITIONAL-PASS (57-check oracle, bracket rows and all-d leading
+    coefficients re-derived) and merged from the live branch
+    `worker/r3-resj-uniform-astra-b-20260914` as
+    direct-resj-route-b-separated-sector-exclusion: b = mu2 = 0 is the
+    exact target (mu1 = -mc/3, mu0 = bc/3); E = 0 iff A | V with
+    multiplicity; bc != 0 has only a necessary finite-algebra
+    representation (excludes nothing); c = 0 reduces to the bracket
+    system with exact degrees, and its separated sector gcd(g,K) = 1
+    forces d = 3r^2, r >= 3, a = -1/(4(2r-1)) and is then empty for every
+    d (C1). OPEN: bc != 0 for all d, and the c = 0 contact sector
+    (a common root alpha of g and K with ord_alpha K = 2k + ell); d = 7,
+    c = 0 lies in the contact sector. Route A's round-3 branch has no
+    delivery yet. Round-4 prompts on slopbox target exactly these two
+    sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
     (family replay, general-m endgame), both reviewed and on `main`,
@@ -598,6 +624,15 @@ H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
     factorization and vacuous polar class proved; the two FALSE-AS-STATED
     arrows are only UNSUPPORTED); integrated as
     obstruction-g1-common-q-fibre-trace-factorization. Branch kept.
+    G0 (14 Sep, evening): the Keller normal-jet obstruction from
+    `feature/g0-keller-normal-jet-obstruction-20260914` (external GPT
+    session) reviewed by Opus CONDITIONAL-PASS with four label repairs
+    (the all-r thickening certificate is true, proof supplied by the
+    reviewer; section 8's last sentence OPEN; the 'Abhyankar' control is
+    the automorphism x + y^3, y + P^2; the Astra sources are AUTHOR
+    PROOF, quoted); integrated as obstruction-g0-keller-normal-jet, a
+    blacklist entry (no existing G0 record used the refuted mechanism).
+    Branch kept.
 H8. Owner: chris (frontier worker, packet `packets/u1-universal-laurent-r4.md`).
     Status (chris, 14 Sep 15:40): claimed; the universal marked-Laurent
     normal form on H6's atlas; nobody else starts it while this stands.
