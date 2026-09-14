@@ -65,12 +65,12 @@
 +        if rank == len(a):
 +            break
 +    return rank
-+diff --git a/research/general-pq-carry-20260911/probe_alpha1_r_collapse_companions.py b/research/general-pq-carry-20260911/probe_alpha1_r_collapse_companions.py
-+new file mode 100644
-+index 0000000..3df3392
-+--- /dev/null
-++++ b/research/general-pq-carry-20260911/probe_alpha1_r_collapse_companions.py
-+@@ -0,0 +1,46 @@
+diff --git a/research/general-pq-carry-20260911/probe_alpha1_r_collapse_companions.py b/research/general-pq-carry-20260911/probe_alpha1_r_collapse_companions.py
+new file mode 100644
+index 0000000..3df3392
+--- /dev/null
++++ b/research/general-pq-carry-20260911/probe_alpha1_r_collapse_companions.py
+@@ -0,0 +1,46 @@
 +import sympy as s
 +from math import gcd
 +from oracle_alpha1_r_collapse import rational_rank
@@ -117,12 +117,12 @@
 +assert solve(4,16,7,v**4+1,lattice=False)
 +assert not solve(4,16,7,v**4+1,lattice=True)
 +print('PASS non-lattice countercontrol retained by angular equation, rejected by rational lattice')
-+diff --git a/research/general-pq-carry-20260911/alpha1-r-collapse-working-packet-20260914.md b/research/general-pq-carry-20260911/alpha1-r-collapse-working-packet-20260914.md
-+new file mode 100644
-+index 0000000..d983535
-+--- /dev/null
-++++ b/research/general-pq-carry-20260911/alpha1-r-collapse-working-packet-20260914.md
-+@@ -0,0 +1,12 @@
+diff --git a/research/general-pq-carry-20260911/alpha1-r-collapse-working-packet-20260914.md b/research/general-pq-carry-20260911/alpha1-r-collapse-working-packet-20260914.md
+new file mode 100644
+index 0000000..d983535
+--- /dev/null
++++ b/research/general-pq-carry-20260911/alpha1-r-collapse-working-packet-20260914.md
+@@ -0,0 +1,12 @@
 +# Frozen working packet, 2026-09-14
 +Base read through GitHub connector: d8e46b5c2d0d591909fa0cf90309ff5564ac257f.
 +Task scope: post-B16 alpha=1 shifted polynomial charts; no coverage/classification theorem is used.
