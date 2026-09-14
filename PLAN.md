@@ -715,6 +715,17 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
     opposite endpoint is still a datum. Round-4 prompt: construct the
     witness weight from the endpoint data (or derive E_-), not from the
     source test.
+    Status (chris, 14 Sep 21:30, reconnaissance): the controller's
+    Newton-fan enumeration (t9-h9-newton-fan-detecting-weight-recon,
+    exact, unreviewed) shows AS(c;E_-) in its F-only form is NOT
+    witnessable even at d=4: the source test fails only on the (2,1)
+    ray at K = m (the Lemma P face), while descent linear algebra
+    exhibits noncollapsed candidates with K != m whose only positive
+    exposed weight passes the test; the reviewed d=4 proofs exclude
+    them by the cut lemma's H = Q^m step (G's top form, gcd(m,n) = 1),
+    which Theorem 1 does not use. At H5 order 27 no exposed weight
+    fails for every face. Steer sent to the H9 worker: the detecting
+    mechanism must combine F and G (H = Q^m), i.e. reformulate AS.
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.

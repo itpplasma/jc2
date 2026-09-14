@@ -1153,6 +1153,17 @@ t9-ggv-ode-fixed-degree-certificates:
   provenance: gate-run
   result: PASS
   seconds: 16.53
+t9-h9-newton-fan-detecting-weight-recon:
+  cap_seconds: 300
+  command:
+  - python3 check_h9_newton_fan_recon.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_h9_newton_fan_recon.py: 5a7d4bd604716af2916d17c2dc3caef92bc59e98b4328e2cb49775d12f3ee7bc
+    research/general-pq-carry-20260911/h9-newton-fan-detecting-weight-recon-20260914.md: b0739c5af0571bd38bdd0da2960d529d224d8d0e829b988ff1c22dbe547d75ea
+  provenance: gate-run
+  result: PASS
+  seconds: 15.29
 t9-m3-cas-pipeline-and-endgame-certificate:
   cap_seconds: 300
   command:
