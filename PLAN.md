@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 17:10 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 17:30 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -594,8 +594,9 @@ T1. Owner: chris (Python replays claimed 15:05 from max, run on the
     16:40 (chris, Sonnet package, on acluster: identical results,
     `t1-python-replays-cluster-sonnet-20260914.md`, node
     t1-python-replays-cluster). T1 closed.
-T2. Owner: chris (claimed 15:05 from max; Sonnet package to coordinate
-    sum 40).
+T2. DONE to coordinate sum 40, 14 Sep 17:30 (chris, Sonnet package,
+    reviewed: 108 necessary rows over 49 tops on the coded domain,
+    t2-corner-tables-coordinate-sum-40); above 40 open, no realizability.
     GGV corner tables beyond Table 2. Delivered and reviewed (PASS; the
     (3,5) d-range is settled: d=3,4,5 excluded, d=6 first survivor).
     Remaining: extend to coordinate sum 40, one SymPy certificate per row,
@@ -641,7 +642,8 @@ T6. Literature. DELIVERED (Opus, 14 September): monomial Jacobians and
     GGV's unproved "mu1 = mu2 = 0 implies mu0 = 0" follows from the
     residue identity at the y^3 resonance. GGHV 2022 Theorem 2.1 credits
     (3,4) and (5,7) at gcd 16 as excluded (max degree < 125).
-T7. Owner: chris (claimed 15:05 from max; Sonnet package). Controls. Port the x=0 boundary gcd identity and the
+T7. DONE 14 Sep 17:30 (chris, Sonnet package, reviewed:
+    t7-cusp-boundary-controls). Controls. Port the x=0 boundary gcd identity and the
     blacklisted
     transfer from the cusp-only attempts as controls into the chris notes;
     keep evidence classes.

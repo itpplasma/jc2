@@ -1,4 +1,6 @@
 # T7: the cubic `x=0` boundary gcd identity and the blacklisted boundary
+
+Reviewed 14 September (GPT Luna, max effort; log `controller-uniform/reviews/t7-sonnet.md`): CONDITIONAL-PASS with the scope repairs applied at integration: the p = 2, q = 3 uniqueness statement (F = r^2 + a w, G = r^3 + (3/2) a r w from the cusp closure) holds only under the max source's positive-row degree bounds and same-chart depression, which reduce the pair to F = r^2 + A(w), G = r^3 + B(w) r + C(w) first; it is CITED from max's "Exact terminal-tail control at p=2,q=3", not re-derived here (without those hypotheses it is false: R = r + b w, F = R^2 + a w, G = R^3 + (3/2) a R w has J = -3 a^2 w/2 for every b); the fresh witness is a bare algebraic falsifier of the blacklisted inference; kappa != 0 throughout; the exact cubic source is section 5 of universal-left-face-slope-obstruction.md.
 # transfer, ported to the chris lane as hostile controls
 
 14 September 2026. **AUTHOR PROOF (complete argument, unreviewed) at the
@@ -114,7 +116,7 @@ unconditionally, for every original pair in this chart.
 
 Sharpness (also PROVED-HERE-scoped on `max`, re-derived independently
 here by a different, criterion-free method): the smallest cusp closure
-`f=r^2`, `g=r^3` forces the unique finite-support chart solution
+`f=r^2`, `g=r^3` forces [under the max source's positive-row bounds and same-chart depression, cited, see the review header] the unique finite-support chart solution
 `F=r^2+a*w`, `G=r^3+(3/2)*a*r*w`, `a^2=2*kappa/3`
 (`check_t7_cusp_boundary_controls.py` recomputes
 `J_(r,w)(F,G)=-(3/2)*a^2*w` directly by differentiation, matching

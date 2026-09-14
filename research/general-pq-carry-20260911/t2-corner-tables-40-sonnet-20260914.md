@@ -1,5 +1,7 @@
 # T2: GGV corner tables extended to coordinate sum <= 40
 
+Reviewed 14 September (GPT Luna, max effort; log `controller-uniform/reviews/t2-sonnet.md`): CONDITIONAL-PASS with the scope repairs applied at integration: the result is the exact finite enumeration for the coded domain 4 <= U < V <= U(U-1), 16 <= U+V <= 40, gcd(U,V) > 2 only (Proposition 6.7 bounds the primitive starting corner A0, not the top endpoint B1, so "every starting corner of coordinate sum at most 40" is NOT what is enumerated); gcd(U,V) is the top gcd d_top, not GGV's B, and the sentence deriving gcd(u,v) | B from a "successor-divisibility chain" of Corollary 7.9 is withdrawn (Corollary 7.9 gives gcd > 2 for the normalized endpoint and excludes B from {p, 2p}; Theorem 7.6 gives q0/qk divisibility, not gcd(u,v) | gcd(U,V)); INTERIOR rows are relaxed necessary candidates, not reachable successors or Keller pairs. Evidence class: EXACT enumeration at that domain, no universal claim.
+
 14 September 2026. Sonnet, computational package T2 (`packet-t2-tables.md`).
 Evidence status: **PROVED HERE at its own stated scope** (a finite necessary-condition
 sieve, faithfully reproducing Propositions 6.4, 6.5, 6.7, 7.8 of GGV
@@ -92,7 +94,7 @@ domain of tops is widened from the three example charts (1,4), (1,5),
 (3,5) to *every* admissible top with coordinate sum <= 40.
 
 B := gcd(U,V). Since a row's own (u,v) always has gcd(u,v) | B (Corollary
-7.9's own successor-divisibility chain, reused unchanged inside
+7.9's own successor-divisibility chain [withdrawn at integration, see the review header; gcd(u,v) here is d_top], reused unchanged inside
 `corners`), B is the natural grouping invariant, and it is literally the
 gcd(deg P, deg Q) quantity of PLAN.md's B when (U,V) is itself the
 top-degree pair of a standard pair. A row is marked **FAMILY** when its
