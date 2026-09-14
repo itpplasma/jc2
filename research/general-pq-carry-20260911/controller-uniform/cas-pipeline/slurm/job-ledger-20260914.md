@@ -1,0 +1,100 @@
+# Cluster job ledger, 14 Sep 2026 (T9 helper)
+
+Ledger of every acluster/scluster job named in the T9 packet, as observed
+via `sacct` and `fetch.sh` from this machine. Local copies are under
+`~/data/jc2-scratch/cluster/<jobid>/` unless noted (the two cascade913
+191 MB `.ms` files were left on the cluster; sha256/size only, per the
+packet's "do not download" instruction, and the same applies to
+`2712054.result`, 5.7 GB).
+
+| Cluster | Job ID | Name | Input (sha256) | State | Elapsed | Result / verdict | Local copy |
+|---|---|---|---|---|---|---|---|
+| acluster | 21750498 | jc2-full_m3n4_fp | full_m3n4_fp.ms (`1b50fe84...0f140c`) | RUNNING (>9.8 h) | 09:49:40+ | pending; this is a computational-confirmation-only run (workstation OOM'd twice on the same system before), no status change follows either way | n/a (running) |
+| acluster | 21750499 | jc2-collapsed_m3n7_fp | collapsed_m3n7_fp.ms (`6aa72579...60658b7`) | COMPLETED | 05:10:21 | `[-1]:` = EMPTY variety, **mod-p replay/evidence only** (msolve default prime field) | `~/data/jc2-scratch/cluster/21750499/` |
+| acluster | 21750509 | jc2-d5_c0_v2 | d5_c0_v2.sing (`d6f1eb04...9ea2c6d3`) | TIMEOUT @ 6h | 06:00:14 | Singular liftstd cofactor search did not finish; **no verdict** | n/a |
+| acluster | 21750516 | jc2-d8_c0_cluster | d8_c0_cluster.sing (`b590343b...bc5453b`) | RUNNING (>8.6 h) | 08:37:57+ | pending | n/a (running) |
+| acluster | 21750517 | jc2-generic_m5_n7_res_residual_fp | generic_m5_n7_res_residual_fp.ms | TIMEOUT @ 30 min | 00:30:29 | msolve residual probe, **not resubmitted per packet instruction** | n/a |
+| acluster | 21750518 | jc2-generic_m5_n7_res_residual_p1073741789 | generic_m5_n7_res_residual_p1073741789.ms | TIMEOUT @ 30 min | 00:30:21 | msolve residual probe, **not resubmitted per packet instruction** | n/a |
+| acluster | 21750519 | jc2-cascade913 | cascade_913.py / cascade.py (script, not `.ms` input) | COMPLETED | 00:11:31 | cascade stalled at `v^-5`, 1 new equation, 308 residual equations live; **evidence only** (a stall, not a proof of anything); wrote 2 large `.ms` files (sha256 below, not downloaded) | `~/data/jc2-scratch/cluster/21750519/` (result json + slurm log only) |
+| acluster | 21750545 | jc2-sing-res4 | res4.sing | RUNNING (>5.7 h) | 05:43:32+ | pending | n/a (running) |
+| acluster | 21750567 | jc2-d5_c0_v2_retry | d5_c0_v2.sing (same file) | **submitted this session**, 24 h / 64 G | just started | resubmission of 21750509 (was 6 h / 32 G) | n/a |
+| scluster | 2712054 | jc2-d6_c1_cluster | d6_c1_cluster.sing (`2f05f880...2ac19e32b9`) | COMPLETED | 05:44:00 | result file `2712054.result` (5.7 GB, sha256 `b69dd6df...a9e9fa2c6d3`... see note below), format `DEG0 0`, `LEADCOEF <58k-digit integer>`, `NGEN 23`, 23 cofactors; **char-0 exact for this fixed file, but only a verified cofactor identity is a certificate** — see verification row below | `~/data/jc2-scratch/cluster/2712054/2712054.slurm.log` only (result file left on cluster) |
+| scluster | 2712055 | jc2-d6_c0_cluster | d6_c0_cluster.sing (`4593d00f...609d19872`) | TIMEOUT @ 6h | 06:00:01 | Singular liftstd cofactor search did not finish; **no verdict** | n/a |
+| scluster | 2712064 | jc2-generic_m7_n10_res_residual_fp | generic_m7_n10_res_residual_fp.ms | TIMEOUT @ 1h | 01:00:24 | msolve residual probe, **not resubmitted per packet instruction** | n/a |
+| scluster | 2712065 | jc2-generic_m7_n10_res_residual_p1073741789 | generic_m7_n10_res_residual_p1073741789.ms | TIMEOUT @ 1h | 01:00:24 | msolve residual probe, **not resubmitted per packet instruction** | n/a |
+| scluster | 2713947 | jc2-sing-res5 | res5.sing | RUNNING (>5.7 h) | 05:43:33+ | pending | n/a (running) |
+| scluster | 2717129 | jc2-verify-2712054 | verify_2712054.py (attempt 1) | FAILED (bug: 4096-byte header too short for a ~58k-digit LEADCOEF, then Python's int-string-digit cap) | 00:00:01 | script bug, fixed, resubmitted as 2717144 | n/a |
+| scluster | 2717142 | jc2-d6_c0_cluster_retry | d6_c0_cluster.sing (same file) | **submitted this session**, 24 h / 128 G | just started | resubmission of 2712055 (was 6 h / 32 G) | n/a |
+| scluster | 2717144 | jc2-verify-2712054 | verify_2712054.py (attempt 2, fixed) | **submitted this session**, 6 h / 128 G | pending/running | independent pure-Python (Fraction) recomputation of `sum_k T[k]*I[k]` for 2712054's certificate; result goes to `jc2-scratch/jobs/2712054.verify.txt` | see below when done |
+
+cascade913 `.ms` outputs (not downloaded, sha256 computed on acluster):
+- `generic_m9_n13_res_residual_p32003.ms`, 191214047 bytes,
+  sha256 `0aec9c0d4ad0b0436784f9e4e3c5295b04538d2d0bac32c6927cd486b2494ae3`
+- `generic_m9_n13_res_residual_p1073741789.ms`, 191214052 bytes,
+  sha256 `600b199e60a39b72ff3ca28e9eb92fbbd88e19bb1cc1c7d6a4d84853ad9e9fa2`
+
+`2712054.result` sha256 (computed on scluster, file not downloaded):
+`b69dd6df79a53fa9d404b1628087eb7a5fac9bfa8c78640105f332b3b460b575`
+
+## Verification of the 2712054 cofactor certificate
+
+The claim in `2712054.result` is a Singular `liftstd`-style Nullstellensatz
+certificate: 23 cofactors `T[1..23]` such that `sum_k T[k]*I[k]` collapses
+to the nonzero constant `LEADCOEF` for the ideal `I` in
+`d6_c1_cluster.sing`'s ring `R = 0,(a2..a12,c3,c2,mu3,mu2,mu0,t),dp`. A
+mod-p `[-1]` elsewhere in this ledger is replay/evidence only; this is the
+one row in the table with a genuine char-0 cofactor identity to check.
+
+The result file is 5.7 GB as text, but nearly all of that is the digit
+length of a handful of huge integer coefficients: each of the 23 cofactors
+has only on the order of a few dozen additive terms (confirmed: the first
+cofactor block is ~2.7 MB but contains only 47 `+`/`-` signs). This makes
+independent verification by direct term-by-term expansion tractable
+without needing python-flint or Singular's own parser on the whole file at
+once (Singular's own reader was expected to be capable but was skipped: a
+second engine reading the same 5.7 GB grammar bought nothing over reading
+the numbers directly in Python).
+
+**Method used: independent pure-Python exact-rational (`fractions.Fraction`)
+recomputation**, not Singular and not python-flint. The verifier
+(`jc2-scratch/jobs/verify_2712054.py` on scluster) parses the ring/ideal
+directly from the `.sing` file and the cofactors directly from the
+`.result` file (23 semicolon-terminated blocks after `NGEN 23`), multiplies
+each `I[k]*T[k]` as a sparse dict of `Fraction` coefficients keyed by
+exponent tuples, sums all 23 products, and checks the result is a single
+nonzero constant term equal to `LEADCOEF`. It never imports anything from
+Singular's own computation. Two bugs were found and fixed while building it
+(a 4096-byte header window too short for the ~58,000-digit `LEADCOEF`, and
+Python 3.11+'s default 4300-digit cap on `int`<->`str` conversion,
+raised via `sys.set_int_max_str_digits`) — both caught by a local
+self-test with a tiny synthetic 2-variable ideal/cofactor pair before the
+real run, including a deliberately-wrong LEADCOEF case to confirm FAIL
+detection works.
+
+Job **2717144** (scluster, 6 h / 128 G) is running this check now; result
+lands in `jc2-scratch/jobs/2712054.verify.txt`. **[fill in PASS/FAIL and
+the constant once the job completes — see the Status paragraph below.]**
+
+## Status (chris, 14 Sep, T9 helper)
+
+**Certified (exact, checker-independent):** nothing yet in this packet —
+the one candidate char-0 certificate, 2712054 (`d6_c1_cluster`), has its
+verification job running as 2717144; certified only once that returns PASS.
+
+**Evidence only (mod-p replay or a stalled search, not a certificate):**
+21750499 (`collapsed_m3n7_fp`, mod-p `[-1]`), 21750519 (`cascade913`,
+stalled at `v^-5` with 308 residual equations live).
+
+**Pending (still running or resubmitted, no verdict yet):** 21750498
+(`full_m3n4_fp`, running >9.8 h, confirmation-only regardless of outcome),
+21750516 (`d8_c0_cluster`, running >8.6 h), 21750545 (`sing-res4`, running
+>5.7 h), 2713947 (`sing-res5`, running >5.7 h), 21750567
+(`d5_c0_v2_retry`, resubmitted 24 h/64 G after the original 21750509 timed
+out at 6 h/32 G), 2717142 (`d6_c0_cluster_retry`, resubmitted 24 h/128 G
+after the original 2712055 timed out at 6 h/32 G), 2717144 (the 2712054
+verification job itself).
+
+**Not resubmitted, per packet instruction:** the four msolve residual
+probes that timed out (21750517, 21750518 on acluster; 2712064, 2712065 on
+scluster) — these are exploratory residual searches, not the cofactor
+searches the packet asked to extend.

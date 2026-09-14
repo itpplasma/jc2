@@ -1,0 +1,251 @@
+#!/usr/bin/env python3
+"""R3-H5 continuation: exact Newton graph and order-27 certificate. Terminal OPEN.
+
+Predictions before the computations:
+P1--P5: unchanged definition-based residual replay, pole/source checks,
+    old two-stratum certificates, periods and controls from pinned d94af78.
+P6: the complete source subtraction gives R polynomial with degree
+    n=L*(b-a)/D, n=1 mod a, and no theta*e=1 root.
+P7: all necessary Newton paths from (12,30) to K<=L reduce to the single
+    edge (12,30)->(2,0), slope 3. This is NOT an emptiness certificate.
+P8: depressing that degree-six face gives an explicit q^3 cofactor
+    certificate. Consequently ord_lambda(f11)=27 exactly; that stratum OPEN.
+
+Only Python/SymPy and a local Git checkout are needed. No network or CAS.
+The 144-check baseline is read from an immutable ancestor, verified by its
+Git blob hash, and executed before the new independent oracles. In an
+export without .git, use --base /path/to/the/checker/from/d94af78.py.
+No base file is edited. Default hard deadline: 55 seconds.
+"""
+from __future__ import annotations
+import argparse
+from fractions import Fraction as Q
+from functools import lru_cache
+import hashlib
+import math
+from pathlib import Path
+import signal
+import subprocess
+import time
+import types
+import sympy as sp
+
+BASE_COMMIT='d94af78d4f4bdd686b693b20edd561949972fcb3'
+BASE_BLOB='f00b0d75aecfc720df2c2f8f6374bcab599039d2'
+REPO_PATH='research/general-pq-carry-20260911/check_r3_h5_decide_23_gpt_6_astra_pro.py'
+COUNT=0
+START=time.monotonic()
+
+
+def check(label,ok):
+    global COUNT
+    if not ok:
+        print('FAIL: '+label,flush=True)
+        raise AssertionError(label)
+    COUNT+=1
+    print('PASS: '+label,flush=True)
+
+
+def load_base(path):
+    if path is not None:
+        data=path.read_bytes()
+    else:
+        result=subprocess.run(['git','-C',str(Path(__file__).resolve().parent),
+                               'show',BASE_COMMIT+':'+REPO_PATH],
+                              check=True,capture_output=True,timeout=10)
+        data=result.stdout
+    digest=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+    if digest!=BASE_BLOB:
+        raise ValueError('Baseline blob mismatch; refusing an unpinned replay')
+    module=types.ModuleType('_r3_h5_d94af78')
+    module.__file__=str(path) if path is not None else BASE_COMMIT+':'+REPO_PATH
+    exec(compile(data,module.__file__,'exec'),module.__dict__)
+    module.check=check
+    print('BASE: pinned '+BASE_COMMIT+' / blob '+BASE_BLOB,flush=True)
+    return module
+
+
+@lru_cache(None)
+def partitions(n,largest):
+    if n==0:return ((),)
+    return tuple((i,)+p for i in range(min(n,largest),0,-1)
+                 for p in partitions(n-i,i))
+
+
+def source_face_and_polygon_certificate():
+    """Definition-based source operator plus two independent finite graph builds.
+
+    P6 (before run): rational source implies R polynomial, vanishing on rad(f),
+    degree n=L*(b-a)/D>=2, n=1 mod a, and theta*e!=1 at every root.
+    P7: from (L,K)=(12,30) there is exactly one allowed path to K<=L:
+    (12,30)->(2,0), slope 3. This is a necessary-graph certificate, not emptiness.
+    """
+    z,s,kap=sp.symbols('z s kappa')
+    f=sp.Function('f')(z); phi=sp.Function('phi')(z)
+    RR=sp.Function('R')(z)
+    a,b,D=sp.symbols('a b D',positive=True,integer=True)
+    r=D+a-b
+    actual=sp.diff(s**(-D)*f,s)*sp.diff(s**r*phi,z)-sp.diff(s**(-D)*f,z)*sp.diff(s**r*phi,s)
+    wanted=-s**(a-b-1)*(D*f*sp.diff(phi,z)+r*sp.diff(f,z)*phi)
+    check('source-face operator from two original derivatives',sp.simplify(actual-wanted)==0)
+    op=D*f*sp.diff(RR/f,z)+r*sp.diff(f,z)*RR/f
+    check('source-face regular-multiplier operator from the quotient rule',
+          sp.simplify(op-(D*sp.diff(RR,z)+(a-b)*sp.diff(f,z)*RR/f))==0)
+    # A defining test with both repeated and simple roots, not an assumed formula.
+    for L,K,l,k in ((12,30,10,22),(12,30,8,14),(12,30,2,0),(6,14,2,2)):
+        w=Q(K-k,L-l); aa,bb=w.denominator,w.numerator; dd=L*bb-K*aa
+        ff=z**l*(z-1)**(L-l)
+        for degree in range(1,5):
+            rv=z**degree
+            lhs=sp.cancel(dd*sp.diff(rv,z)-(bb-aa)*sp.diff(ff,z)*rv/ff)
+            check(f'degree coefficient from actual f: L={L}, K={K}, degree={degree}',
+                  sp.limit(lhs/z**(degree-1),z,sp.oo)==dd*degree-(bb-aa)*L)
+    theta=sp.symbols('theta',positive=True)
+    # Exact coefficient of the most polar term at an e-fold root.
+    for e in range(1,13):
+        for t in (e,e+1,e+3):
+            coeff=e*(1-theta)-t
+            assert sp.expand(coeff).coeff(theta)==-e and e-t<=0
+    check('every pole t>=e has an uncancellable coefficient for theta>0',True)
+    # Independent finite graphs: one uses reduced rational slopes and partitions;
+    # the other only integer determinants, bit masks and a separate composition list.
+    def allowed1(L,K,l,k):
+        w=Q(K-k,L-l)
+        if w<=1:return None
+        aa,bb=w.denominator,w.numerator; dd=L*bb-K*aa
+        if dd<=0 or 5*dd<=2*(bb-aa):return None
+        n=Q(L*(bb-aa),dd)
+        if n.denominator!=1 or n<aa+1 or (n-1)%aa:return None
+        n=int(n)
+        if (L-l)%(2*aa) or n*l==L:return None
+        parts=[p for p in partitions((L-l)//(2*aa),(L-l)//(2*aa))
+               if all(2*n*r!=L for r in p) and 1+aa*len(p)<=n]
+        return (w,n,tuple(parts)) if parts else None
+    def allowed2(L,K,l,k):
+        dx,dy=L-l,K-k
+        if dy<=dx:return None
+        g=math.gcd(dx,dy); aa,bb=dx//g,dy//g
+        dd=L*bb-K*aa
+        if dd<=0 or 5*dd-2*(bb-aa)<=0:return None
+        num=L*(bb-aa)
+        if num%dd:return None
+        n=num//dd
+        if n<=aa or (n-1)%aa or dx%(2*aa) or n*l==L:return None
+        size=dx//(2*aa)
+        viable=False
+        # Ordered compositions independently enumerate all multiplicity patterns.
+        for mask in range(1 << max(0,size-1)):
+            comp=[]; part=1
+            for pos in range(size-1):
+                if mask & (1 << pos):comp.append(part);part=1
+                else:part+=1
+            comp.append(part)
+            if 1+aa*len(comp)<=n and all(2*n*x!=L for x in comp):viable=True
+        return (Q(dy,dx),n) if viable else None
+    vertices=[(L,K) for L in range(2,13,2) for K in range(0,31,2)]
+    edges={}; inspected=0
+    for L,K in vertices:
+        for l,k in vertices:
+            if l>=L or k>=K:continue
+            x=allowed1(L,K,l,k); y=allowed2(L,K,l,k); inspected+=1
+            assert (None if x is None else x[:2])==y
+            if x is not None:edges[L,K,l,k]=x
+    check(f'two independent edge filters agree on all {inspected} lattice transitions',True)
+    @lru_cache(None)
+    def dfs(L,K,upper):
+        if K<=L:return (((L,K),),)
+        out=[]
+        for (LL,KK,l,k),(w,n,parts) in edges.items():
+            if (LL,KK)==(L,K) and w<upper:
+                out.extend(((L,K),)+tail for tail in dfs(l,k,w))
+        return tuple(out)
+    paths=dfs(12,30,Q(1000))
+    check('complete decreasing-slope graph has exactly one terminal path',
+          paths==(((12,30),(2,0)),))
+    # Breadth first construction does not use the DFS result or its memoization.
+    stack=[((12,30),)]; terminal=[]
+    while stack:
+        path=stack.pop(); L,K=path[-1]
+        if K<=L:terminal.append(path);continue
+        upper=Q(10**6) if len(path)==1 else Q(path[-2][1]-K,path[-2][0]-L)
+        for l,k in vertices:
+            if l>=L or k>=K:continue
+            y=allowed2(L,K,l,k)
+            if y and y[0]<upper:stack.append(path+((l,k),))
+    check('independent breadth-first oracle reproduces that terminal path',
+          terminal==[((12,30),(2,0))])
+    start=sorted((l,k,x[0],x[1]) for (L,K,l,k),x in edges.items() if (L,K)==(12,30))
+    expected=[(2,0,Q(3),4),(2,4,Q(13,5),16),(4,6,Q(3),4),
+              (6,12,Q(3),4),(6,14,Q(8,3),10),(8,14,Q(4),2),
+              (8,18,Q(3),4),(10,22,Q(4),2),(10,24,Q(3),4)]
+    check('all nine first edges retained, not just the ultimately surviving one',start==expected)
+    for row in start:print('EDGE: (12,30) ->',row,flush=True)
+    check('all b orders 0..11 violate the forced slope-3 cone',
+          all(15+q<27 for q in range(12)))
+    check('slope-3 cone removes 135 independent F row coordinates',
+          sum(3*j-6 for j in range(3,12))==135)
+    # kappa=0 breaks the source degree/radical argument, not the controls.
+    zeta=sp.symbols('zeta')
+    for q in (0,1,2,5,10,11,12,13):
+        H=zeta**6+zeta**5
+        FF,GG=H**2,H**3
+        assert sp.expand(2*FF*sp.diff(GG,zeta)-3*sp.diff(FF,zeta)*GG)==0
+    check('zero-source compositions do not acquire a false inhomogeneous obstruction',True)
+
+
+def depressed_equality_face_certificate():
+    """P8: the depressed slope-3 face has an explicit unit-monomial certificate.
+    Coefficients and the source polynomial are rebuilt by differentiation.
+    """
+    z,p,q=sp.symbols('z p q')
+    t0,t1,t2,t3=sp.symbols('t0 t1 t2 t3')
+    T=z**5+t3*z**3+t2*z**2+t1*z+t0
+    R=z**4+p*z*z+q*z
+    H=z*T
+    E=sp.expand((z**3+p*z+q)*sp.diff(T,z)-(5*z*z+2*p)*T)
+    # Starting with the source equation 6R'-4R H'/H=2q gives 4 z^2 E=0.
+    check('depressed degree-five ODE obtained directly from the source equation',
+          sp.expand((6*sp.diff(R,z)-2*q)*H-4*R*sp.diff(H,z)+4*z*z*E)==0)
+    pivots={}
+    for power,unknown in ((5,t3),(4,t2),(3,t1),(2,t0)):
+        row=sp.Poly(E.subs(pivots),z).nth(power)
+        coefficient=sp.diff(row,unknown)
+        assert coefficient.is_Rational and coefficient!=0
+        value=sp.cancel(-(row-coefficient*unknown)/coefficient)
+        pivots[unknown]=value
+        check(f'depressed face unit-linear pivot for {unknown}',sp.expand(row.subs(unknown,value))==0)
+    e0=sp.factor(E.subs(pivots).coeff(z,0))
+    e1=sp.factor(sp.expand(E.subs(pivots)).coeff(z,1))
+    check('two remaining coefficients from the unreduced degree-five equation',
+          sp.expand(e0+sp.Rational(57,40)*p*p*q)==0 and
+          sp.expand(e1-(80*q*q-9*p**3)/24)==0)
+    check('exact cofactor certificate q^3=(3/10)q e1-(3/38)p e0',
+          sp.expand(sp.Rational(3,10)*q*e1-sp.Rational(3,38)*p*e0-q**3)==0)
+    check('changing a cofactor is detected',
+          sp.expand(sp.Rational(3,10)*q*e1-sp.Rational(4,38)*p*e0-q**3)!=0)
+    # The nondepressed zero-at-origin control H=z(z-1)^5 MUST survive.
+    H=z*(z-1)**5; R=z*(z-1)*(z*z-sp.Rational(7,3)*z+sp.Rational(14,9))
+    value=sp.cancel(6*sp.diff(R,z)-4*R*sp.diff(H,z)/H)
+    check('nondepressed source face survives: no full-system emptiness claimed',
+          value==-sp.Rational(28,9))
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--base',type=Path,help='offline baseline from d94af78')
+    args=parser.parse_args()
+    def deadline(_signum,_frame):
+        raise TimeoutError('55-second deadline; no inference from timeout')
+    if hasattr(signal,'SIGALRM'):
+        signal.signal(signal.SIGALRM,deadline);signal.alarm(55)
+    old=load_base(args.base)
+    for name in ('residual_rebuild','source_and_first_cut','face_certificates',
+                 'multiplier_oracle','marked_support_and_periods','controls'):
+        getattr(old,name)()
+    source_face_and_polygon_certificate()
+    depressed_equality_face_certificate()
+    if hasattr(signal,'SIGALRM'):signal.alarm(0)
+    print(f'PASS {COUNT} checks in {time.monotonic()-START:.2f}s; terminal OPEN.',flush=True)
+
+
+if __name__=='__main__':main()
