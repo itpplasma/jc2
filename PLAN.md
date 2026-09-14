@@ -277,8 +277,13 @@ T7. Owner: max. Controls. Port the x=0 boundary gcd identity and the
     blacklisted
     transfer from the cusp-only attempts as controls into the chris notes;
     keep evidence classes.
-T8. Owner: the merging lane. Maintenance. Proof map rebuilt after every
-    graph change
+T8. Owner: the merging lane. Maintenance.
+    Status (chris, 14 Sep 10:35): gate runner with frozen digests
+    (`scripts/gate.py`, `scripts/frozen-checks.yaml`, graph-driven):
+    unchanged audited checkers are skipped, only changed inputs rerun,
+    the 25-minute oracles are frozen at their recorded logs; agent, end
+    expected today.
+    Proof map rebuilt after every graph change
     (`python3 docs/proof-map/build_proof_map.py --build` must report zero
     errors; the PDF is generated locally and is NOT tracked); every note
     has a checker; no status is promoted on `max`.
