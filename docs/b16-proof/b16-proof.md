@@ -427,7 +427,7 @@ T_0 = N, J* = {1, j+1}, ord D_1 = 2, ord D_(j+1) = 1, lambda = 1/j, x =
 delta_1/delta_(j+1)^2 a root of c_4(n/m; 1, x)" (equality note, ESTABLISHED).
 
 (A4d) The surviving system on the family, `h2ii-family-equality-endgame-opus-20260914.md`
-sections 1-3: Lemma 2.1 (regularity at infinity: "every D_i lies in C[1/v]"),
+sections 1-3: Lemma 2.1 (regularity at infinity: "every D_i lies in C[v^-1]"),
 the graded next-order system with "the constant translation d_{0,0} = 0
 normalized, the lower modes c_k are the free parameters and are essential"
 (graph result), Lemma 3.3 ("Dropping the lower modes would therefore prove
@@ -783,10 +783,12 @@ predates the closure of A3 and is superseded by the brief's modules 3-4
    (C_(j+1)) (mu2 = 0) and only "(C_d) implies Route B's mu0=0; it does not
    prove the reverse implication"; the Route B note restates the target as
    b = mu2 = 0 for this reason ("NOT just mu0=0").
-3. Stale boundary line. The graph node direct-h2ii-family-equality-endgame
-   still says "(Piv_j) and (Res_j) for all j are unsupported", while
-   direct-h2ii-family-pivots-uniform records (Piv_j) PROVED HERE for every
-   j >= 2 (PLAN agrees with the latter).
+3. Boundary line now corrected. The graph node
+   direct-h2ii-family-equality-endgame's boundary line records "(Piv_j) is
+   proved for every j (direct-h2ii-family-pivots-uniform) and (Res_j) for
+   all j is OPEN, so the uniform-in-j exclusion is OPEN", consistent with
+   direct-h2ii-family-pivots-uniform, which records (Piv_j) PROVED HERE for
+   every j >= 2 (PLAN agrees); the two nodes no longer disagree.
 4. The equality-order (Res_j) definition. The equality note's Definition
    uses the 2j-1 rows [v^-1] I_i extended at integration to "EVERY surviving
    post-pivot constraint"; the dictionary note's terminal claim and the
