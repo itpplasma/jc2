@@ -186,7 +186,57 @@ for sign in (-1,1):
     check(f'R4 cyclic A exponents, sign={sign}',all(not co or i%3==1 for i,co in enumerate(AS)))
     AS,bb,cc=high_row_control(y**2*(y+1)**7,sign)
     check(f'R4 aperiodic high rows retain bc!=0, sign={sign}',bool(bb*cc))
+
+# R4-C predictions BEFORE computation: global Hermite reconstruction,
+# exact 8E+B*K0=3*q^2*(C-B*D), contact E order >=4e, simple-A E order >=2,
+# marked-origin orders, and compressed bounds independent of h.
+PV,BV,DV,Pd,Bd=S.symbols('PV BV DV Pd Bd')
+AV=BV*PV/4; Ap=(Bd*PV+BV*Pd)/4
+LV=3*q*q-3*m*q+2*b*y; CV=q*q-2*m*q+4*b*y
+BV0=m*q/4-b*y/6
+EV=6*(AV-q*q/4+BV0)**2-4*y*AV*Ap-6*BV0**2+b*y*q*q
+KV=2*y*PV*(Bd*PV+BV*Pd)-3*BV*PV**2+2*LV*PV-3*q*q*DV
+check('R4 Hermite syzygy from original square',zero(8*EV+BV*KV-3*q*q*(CV-BV*DV)))
+rinf=1-2*theta
+check('R4 compressed top coefficient',zero((4*d-3)/rinf+6-3*rinf-4*(d-3*theta*theta)/rinf))
+check('R4 compressed degree m=0',zero(2*(k0+hh+jj)+(2*hh+tt)-1-2*k0-4*hh-2*tt-(2*jj-tt-1)))
+check('R4 compressed degree m!=0',zero(2*(hh+jj)+(2*hh+tt)-1-4-4*hh-2*tt-(2*jj-tt-5)))
+
+def min_order(poly, point):
+    pp=S.Poly(S.expand(poly.subs(y,z+point)),z)
+    return min((mon[0] for mon,co in pp.terms() if co),default=10**6)
+
+for ee in (1,2,3):
+    for mzero in (True,False):
+        HH=(y-1)**ee; SS=y+2
+        vv=y**2*(y+2)**2 if mzero else (y+2)**(2*ee)
+        qq=S.expand(HH*vv); mm=qq.subs(y,0); bb=S.Integer(3)
+        UU=S.rem((-2*bb*y+3*mm*qq)*S.invert(3*y*vv**2,HH**2,y),HH**2,y)
+        PP=HH**2*SS
+        NN=S.expand(HH**2*S.diff(SS,y)-2*HH*S.diff(HH,y)*SS+UU*SS)
+        DD=S.expand(PP-2*y*NN); CC=qq**2-2*mm*qq+4*bb*y
+        LL=3*qq**2-3*mm*qq+2*bb*y; AP=CC*PP
+        # Direct polynomial numerator 16*D^3*E, before any D|C assumption.
+        EN=S.expand(6*AP**2*DD-4*y*AP*(S.diff(AP,y)*DD-AP*S.diff(DD,y))
+                    -4*LL*AP*DD**2+6*qq**2*CC*DD**3)
+        check(f'R4 Hermite inverse e={ee},m0={mzero}',zero(S.rem(3*y*vv**2*UU+2*bb*y-3*mm*qq,HH**2,y)))
+        check(f'R4 D coprime P e={ee},m0={mzero}',S.degree(S.gcd(DD,PP),y)==0)
+        check(f'R4 reversed contact order e={ee},m0={mzero}',min_order(EN,1)>=4*ee)
+        check(f'R4 simple-A order incl repeated q e={ee},m0={mzero}',min_order(EN,-2)>=2)
+        check(f'R4 marked q derivative e={ee},m0={mzero}',qq.diff(y).subs(y,0)==0)
+
+# The marked estimates are tested independently, not imposed on the contact controls.
+v2,v3,w3,w4=S.symbols('v2 v3 w3 w4')
+qq=m+v2*y*y+v3*y**3
+AA=-m*m/4+b*y+w3*y**3+w4*y**4
+poly=S.Poly(E(AA,qq,m,b),y)
+check('R4 m!=0 four automatic origin coefficients',all(poly.nth(i)==0 for i in range(4)))
+for kk in (2,3,4):
+    qq=y**kk*(1+2*y+3*y*y); AA=b*y+w3*y**(2*kk)+w4*y**(2*kk+1)
+    poly=S.Poly(E(AA,qq,0,b),y)
+    check(f'R4 m=0 origin order k={kk}',all(poly.nth(i)==0 for i in range(2*kk+1)))
+
 print(f'SUMMARY {passed} PASS, {failed} FAIL, {time.monotonic()-START:.3f} seconds')
-print('Full C_d OPEN. R4 all-contact, contact-budget, cyclic-support and profile claims AUTHOR PROOF, unreviewed.')
+print('Full C_d OPEN. R4 sector exclusions and mixed-contact compression AUTHOR PROOF, unreviewed.')
 if hasattr(signal,'SIGALRM'): signal.alarm(0)
 raise SystemExit(bool(failed))
