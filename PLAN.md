@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 10:35 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 10:40 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -168,8 +168,17 @@ H1. Uniform (2,n). CLOSED 14 September: independent review PASS, status
     s-coordinate reduction (`s-coordinate-reduction.md`) states the
     general-m form: under r-collapse (deg_r F=m in the shifted chart) the
     residual system is exactly m-1 scalar equations in w.
-H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
-    (no run data); msolve confirmations of collapsed systems chris.
+H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
+    started it; T10 stays with max and feeds it); (ii) chris, now;
+    msolve confirmations of collapsed systems chris.
+    Status (chris, 14 Sep 10:40): B16 on paper, worker ladders on the
+    two remaining rows, on the family (2j+1,3j+1) first: (i) r-collapse
+    at (5,7) by the audited m=3 method (weighted cuts, principal-pole
+    lemma; Sonnet, then Opus) and uniform in j (Opus); (ii) the
+    equality-order endgame on the family under r-collapse (Opus after
+    the leading-order review) and fixed-case cascade certificates of the
+    residual systems at (5,7), (7,10), (9,13) (Sonnet); every attempt
+    reviewed by GPT Luna before integration; end expected today.
     Status (chris, 14 Sep 10:35; replaces 08:58 and 09:40): (ii) worker
     ladder (Sonnet, then Opus, then Fable on failure; every attempt
     reviewed by GPT Luna at max effort before integration). Sonnet:
