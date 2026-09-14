@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:50 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 12:10 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -220,10 +220,26 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     ODE: Opus note reviewed CONDITIONAL-PASS 11:15, integrated with the
     scope repair (normalized subsystem; section 2); general d claimed
     for one external frontier-model worker on `packets/ggv-ode-all-d.md`
-    (11:50; nobody else starts the all-d ODE while this stands); a Sonnet worker
-    produces exact Nullstellensatz certificates for d=5 (open chart), 6
-    and, on the cluster, 7, 8, and the dictionary d = deg q1 <-> (m,n)
-    from GGV's construction.
+    (11:50; nobody else starts the all-d ODE while this stands).
+    Status (chris, 14 Sep 12:10): the certificates worker delivered (in
+    review): d = 5 (chart q4 != 0), 6, 7, 8, every chart, empty over C
+    by char-0 msolve Groebner bases ([1], under 1.1 s each); Singular
+    liftstd cofactors verified by exact expansion for 4 of 6 d=6 charts,
+    the rest (d=5 chart, two d=6 charts, d=8 chart 0) still running on
+    the clusters (jobs 21750509, 2712054, 2712055, 21750516); and the
+    dictionary d = deg q1 <-> (m,n) = (2d-1, 3d-2), j = d-1, derived
+    from GGV's construction formulas (deg p0 = 3d-2, deg q0 = 2d-1 under
+    a stated non-degeneracy) and matching GGV's own worked example
+    (d = 3: deg P = 112, deg Q = 80 = 16 x (7,5)). Consequence, if the
+    review confirms the dictionary and GGV Theorem 2 is taken as the
+    literature interface: in GGV's framework the family members
+    j = 1..7, i.e. (3,4) up to (15,22), are excluded by the exact d <= 4
+    decisions of the reviewed Opus note and the d = 5..8 certificates
+    (fixed-d computations, proofs of those d only); the first family
+    member not excluded in any framework is then j = 8, (17,25), d = 9.
+    For the chart machine this changes nothing in the method: the
+    value of H2(i)/(ii) on the family is the uniform-in-j theorem, with
+    (5,7) as the worked case; fixed cases are controls.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
     (family replay, general-m endgame), both reviewed and on `main`,
