@@ -234,3 +234,151 @@ Checkpoint-2 check: an independent integer enumeration of (4.1), b=3..16,
 the proof of the labels. The next obligation is the full finite profile
 identity inside each numerical envelope; numerical membership alone is
 not asserted to be sufficient.
+
+## 6. Checkpoint 3: exact finite profile system, uniformly in b and Q
+
+Fix a label (5.1), put N=K+L=C/P, nu=n/m, and introduce ALL coefficients
+x_1,...,x_K, with x_K!=0. Define, by formal expansion at u=0,
+
+    A(u)=1+sum_(h=1)^K x_h*u^h,
+    beta_h=[u^h] A(u)^nu,   B0(u)=sum_(h=0)^L beta_h*u^h.
+
+The exact leading-order residual set R_b is the union over (5.1) of
+
+    beta_(L+1)=...=beta_(N-1)=0,
+    x_K*beta_L*beta_N != 0,    eta=m*C*beta_N.                (6.1)
+
+All intermediate x_h and beta_h can vanish. The number of equations is
+K-1 and their ordinary degrees are <=N<=b(b-1)-1, INDEPENDENT of Q.
+Numerical envelopes alone are not called R_b: the profile equations and
+nonvanishing conditions are part of its exact definition.
+
+**Theorem 6.1 (necessary and sufficient at leading order).** Every full
+pair in the stated scope determines data in R_b. Conversely every datum
+in R_b gives polynomial leading faces with the supplied tops, transverse
+bounds and Jacobian -kappa*r^(b-2). Thus (6.1) is exact at leading order;
+it is not the full-source completion assertion.
+
+*Proof.* The integrality bridge gives
+f(z)=z^m A(z^-Q), g(z)=z^n B(z^-Q), deg A=K, deg B=L,
+A(0)=B(0)=1. Differentiating (3.2), with u=z^-Q, gives exactly
+
+    n*A'*B-m*A*B'=(eta/P)*u^(N-1).                           (6.2)
+
+At u=0 the unit A makes this a triangular ODE for B. Since A^nu solves
+the homogeneous ODE, B must agree with A^nu through degree N-1.
+As B is a polynomial of degree L, this says B=B0 and precisely the
+vanishings in (6.1). More explicitly, at coefficient u^h the leading
+unknown beta_(h+1) has multiplier m(h+1), never zero; lower coefficients
+are already determined. No resonance or zero coefficient is divided out.
+Writing T=A^nu-B0, the left side of (6.2) is m*A*T'-n*A'*T.
+Its coefficient at u^(N-1) is m*N*beta_N. Its degree is at most N-1,
+so this also proves sufficiency and eta=P*m*N*beta_N=m*C*beta_N.
+At its highest degree that coefficient is (nK-mL)*x_K*beta_L;
+nK-mL=(a-e(b-1))/P is nonzero. Hence the explicit endpoint conditions
+are consistent and preserve every allowed stratum.
+
+For the polynomial converse set x_0=beta_0=1 and form
+
+    Fface=sum_(h=0)^K x_h*epsilon^(m-hQ)*r^(m-hQ)*v^(b(m-hQ)-hP),
+    Gface=sum_(h=0)^L beta_h*epsilon^(n-hQ)*r^(n-hQ)*v^(b(n-hQ)-hP).
+
+The lowest v orders are e and 1-e; each move upward along a face adds
+bQ+P. All exponents are nonnegative integers. Every h>0 lowers ordinary
+degree by h*((b+1)Q+P), and the highest transverse rows stay fixed.
+The chain rule and (6.2) give J_(r,v)=-kappa*r^(b-2) exactly. QED.
+This converse supplies neither the omitted lower source powers nor any
+additional literal-descent marks. Those remain in the completion problem.
+
+## 7. Both b=3 roots, not just the family labels
+
+At b=3, K=2,L=3,P=1,Q=j, nu=(3j+1)/(2j+1). Equation (6.1) is beta_4=0,
+beta_5!=0. If x_1=0 then beta_4=binom(nu,2)*x_2^2!=0, impossible.
+Thus set x=x_2/x_1^2; this does not remove an admissible zero stratum.
+Both roots are retained:
+
+    x^2+(nu-2)*x+(nu-2)*(nu-3)/12=0,
+    x_±=((j+1) ± sqrt((j+1)/3))/(2*(2j+1)).                  (7.1)
+
+They are distinct and nonzero for every integer j>=1. At either root,
+beta_5 is nonzero: independent expansion gives the resultant, with x_1=1,
+
+    Res_x(beta_4,beta_5)=
+    j^4*(j+1)^2*(3j+1)^4*(3j+2)*(4j+1)/(43200*(2j+1)^14),
+
+which never vanishes for j>=1. At j=2 the roots are 1/5 and 2/5.
+For j>=2, lambda=1/j<1 forces T0 regular, so this is literally the tied
+profile of H2(ii), not merely an analogous quadratic. Its local f already
+has no degree-(m-1) term. The j=1 pole stratum was retained rather than
+excluded using the m>=4 argument.
+Under the audited LITERAL b=3 inputs, the remaining normal-form/pivot
+completion is the repository's (Res_j) for j>=2, as specified in
+`docs/b16-proof/b16-proof.md` 1.1 and its cited defining notes. No claim
+is made that arbitrary polynomial chart coefficients automatically satisfy
+the additional literal-descent ideal or its normalization marks.
+
+## 8. The exact equality-order completion which remains
+
+For each datum in R_b, keep alpha arbitrary and epsilon nonzero, and put
+lambda=P/Q. Define l_d(i)=max(0,ceil((b+lambda)*i-d*lambda)). Write
+
+    F=epsilon^m*r^m*v^(bm)
+      +sum_(i=0)^(m-1) sum_(h=l_m(i))^(bm-1) f_(i,h)*r^i*v^h,
+    G=epsilon^n*r^n*v^(bn)
+      +sum_(i=0)^(n-1) sum_(h=l_n(i))^(bn-1) g_(i,h)*r^i*v^h.             (8.1)
+
+At every weight-equality position impose EXACTLY Fface/Gface's coefficient
+(including zero tied coefficients). All other displayed coefficients are
+free, including zero. Empty index intervals mean zero. Impose EVERY
+coefficient equation of
+
+    J_(r,v)(F,G)+kappa*(r+v+alpha)^(b-2)=0,                 (8.2)
+    eta=-kappa*epsilon^(-(b-1))=m*C*beta_N, kappa!=0.
+
+For literal charts additionally carry their original descent ideal and
+marks unchanged; (8.1) does not replace them. Equations (8.1)-(8.2) are an
+exact finite completion system: (2.1), (3.1), and the entire highest
+transverse rows give precisely its lower and upper bounds; conversely it
+reconstructs a polynomial pair with the required tops, coefficient root,
+valuation and full Jacobian. Thus NO coefficient, lower mode, source row,
+zero stratum, alpha=0 case, or profile root is silently omitted.
+At a fixed label, emptiness of (8.1)-(8.2), intersected with any supplied
+marks, is the equality-order obligation. It is stronger than proving
+nonexistence of a selected coefficient ansatz. Section 6 has already
+proved emptiness outside R_b; it has NOT proved this remaining obligation.
+
+## 9. Concrete computation handoff and final scope
+
+T9's smallest new leading-profile systems are:
+(b,m,n,K,L)=(4,5,9,4,7): beta_8=beta_9=beta_10=0;
+(4,7,18,3,8): beta_9=beta_10=0; and the b>m control
+(8,5,13,3,8): beta_9=beta_10=0. In each case beta_h=[u^h]A(u)^(n/m).
+For PROFILE EXISTENCE ONLY, x_K may be scaled to 1 (all K-th roots of
+that scaling allowed, eta free); saturate by beta_N, e.g. adjoin
+z*beta_N-1=0. This retains every middle zero stratum. Request an exact
+emptiness certificate or a characteristic-zero solution/RUR, not a
+mod-p verdict; no such heavy computation was run here. These tests
+classify profiles, not their full-source completions.
+
+**First gap, final (supersedes checkpoint lines):** none in the all-b
+leading-order reduction, arithmetic classification or profile equivalence.
+The first unproved implication toward residual emptiness is that every
+system (8.1)-(8.2) has no solution, uniformly over R_b and all supplied
+marks. At literal b=3 it includes the existing all-j (Res_j), at BOTH
+roots; nothing here asserts that statement. The target requested here,
+through an exact general-b residual set, is AUTHOR PROOF, unreviewed.
+
+**Controls, final:** the explicit converse faces in section 6 are a
+uniform hostile control to stopping early: their defect is exactly
+kappa*((r+v+alpha)^(b-2)-r^(b-2)), nonzero for every b>=3. The checker
+also retains P>1, b>m and both b=3 roots. All first-checkpoint controls
+and their executable-versus-hypothesis-audit distinction remain in force.
+No mathematical prediction failed. The first checker run had a SymPy
+integer-domain coercion error, repaired by explicit coefficient domains;
+it was an implementation error, not a failed mathematical test.
+
+Validation: the completed checker reports 2617 PASS checks in 0.648 s in
+this sandbox, with no Groebner bases. It exposes `profile_equations` and
+`completion_bounds` for exact downstream inputs. Its oracle uses direct
+binomial expansion, direct differentiation and an independent integer
+central-order enumeration, not precomputed tables of surviving cases.

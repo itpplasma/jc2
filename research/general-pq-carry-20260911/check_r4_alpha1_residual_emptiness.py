@@ -29,6 +29,7 @@ def jac(f: S.Expr, g: S.Expr, x: S.Symbol, y: S.Symbol) -> S.Expr:
     return S.expand(S.diff(f, x)*S.diff(g, y)-S.diff(f, y)*S.diff(g, x))
 
 def coeff_power(poly: S.Expr, exponent: S.Expr, length: int) -> list[S.Expr]:
+    # Independent binomial expansion from the definition, not an ODE recurrence.
     u = S.Poly(S.expand(poly-1), t, domain="EX")
     power = S.Poly(1, t, domain="EX")
     acc = S.Poly(1, t, domain="EX")
@@ -52,6 +53,7 @@ def initial_checks() -> None:
     for b, m, n, lam in [(3,5,7,S.Rational(1,2)),
                          (4,7,18,S.Rational(1,2)),
                          (5,9,33,S.Rational(1,2))]:
+        # Lattice-compatible arbitrary faces; no source identity is assumed.
         q = int(lam.q)
         f = z**m+2*z**(m-q)+3*z**(m-2*q)
         g = z**n+5*z**(n-q)+7*z**(n-2*q)
@@ -96,6 +98,7 @@ def initial_checks() -> None:
         check('integrality bridge rejects fractional coefficient',True)
     else:
         check('integrality bridge rejects fractional coefficient',False)
+    # Named algebraic controls, computed rather than treated as hypotheses.
     C=r*r*v*(v+1)**3; D=r*v*(v+1)
     check('Abhyankar J=C not prescribed source',S.expand(jac(C,D,r,v)-C)==0)
     H=r*v**3+1
@@ -165,3 +168,106 @@ if __name__=='__main__':
     elapsed=time.perf_counter()-START
     check('checkpoint 2 runtime below 60 seconds',elapsed<60)
     print(f'PASS ALL {COUNT} checks through checkpoint 2; {elapsed:.3f} s')
+
+# Checkpoint 3 predictions (recorded before these computations):
+# P4: independently differentiated local polynomials agree with the
+# compressed profile ODE, including zero middle-coefficient strata.
+# P5: the ODE/tail triangular multipliers are exactly m*j, with eta=m*C*beta_N.
+# P6: the b=3 quadratic and its two roots have the stated nonzero resultant.
+# P7: a rational regular-F control satisfies the leading source but fails
+# the polynomial G budget; the completion bounds retain both physical faces.
+def profile_equations(b: int, a: int, e: int, p: int, q: int) -> dict:
+    """Exact T9 input constructor, no solving and no generic specialization.
+
+    Return beta[L+1:N], x_K*beta_L*beta_N, and the source coefficient.
+    For profile existence ONLY, callers may set x_K=1 and saturate beta_N.
+    Full-source completion must retain all coefficients and original marks.
+    """
+    c=b-1-a
+    if min(b-2,a,c,p,q)<1 or e not in (0,1):
+        raise ValueError('invalid discrete label')
+    if (b*a-e)%p or (b*c-1+e)%p:
+        raise ValueError('P divisibility fails')
+    k=(b*a-e)//p; ell=(b*c-1+e)//p
+    m,n=k*q+a,ell*q+c
+    if not (2<=m<n and b<=m+n and gcd(p,q)==gcd(m,n)==1):
+        raise ValueError('scope or gcd condition fails')
+    xs=S.symbols(f'x1:{k+1}')
+    A=1+sum(x*t**i for i,x in enumerate(xs,1))
+    beta=coeff_power(A,S.Rational(n,m),k+ell)
+    return {'b':b,'m':m,'n':n,'K':k,'L':ell,'P':p,'Q':q,
+            'variables':xs,'A':A,'beta':beta,
+            'equations':beta[ell+1:k+ell],
+            'nonzero':xs[-1]*beta[ell]*beta[k+ell],
+            'eta':m*(b*(b-1)-1)*beta[k+ell]}
+
+def completion_bounds(b: int, degree: int, p: int, q: int) -> list[tuple[int,int,int]]:
+    """All lower-coefficient intervals in (8.1); top coefficient is fixed."""
+    if min(b,degree,p,q)<1:
+        raise ValueError('positive parameters required')
+    return [(i,max(0,-(-((b*q+p)*i-degree*p)//q)),b*degree-1)
+            for i in range(degree)]
+
+def profile_checks() -> None:
+    cases=[(3,1,1,1,2),(4,1,0,1,1),(4,1,1,1,2),(8,2,1,5,1)]
+    for b,a,e,p,q in cases:
+        c=b-1-a; k=(b*a-e)//p; ell=(b*c-1+e)//p
+        m,n=k*q+a,ell*q+c; N=k+ell
+        for tag,A in [('dense',1+sum((h+1)*t**h for h in range(1,k+1))),
+                      ('zero-middle',1+t**k)]:
+            beta=coeff_power(A,S.Rational(n,m),N)
+            B0=sum(beta[h]*t**h for h in range(ell+1))
+            D=S.Poly(S.expand(n*S.diff(A,t)*B0-m*A*S.diff(B0,t)),t)
+            f=S.expand(z**m*A.subs(t,z**(-q)))
+            g=S.expand(z**n*B0.subs(t,z**(-q)))
+            W=S.expand(S.Rational(p,q)*(m*f*S.diff(g,z)-n*S.diff(f,z)*g))
+            independent=sum(p*coef*z**(m+n-1-q*(i+1))
+                            for (i,),coef in D.terms())
+            check(f'profile derivative b={b},a={a},e={e},{tag}',S.expand(W-independent)==0)
+            check(f'profile initial ODE rows b={b},e={e},{tag}',all(D.nth(i)==0 for i in range(ell)))
+            AP=S.Poly(A,t)
+            for j in range(ell+1,N+1):
+                predicted=m*j*beta[j]+sum((m*h-n*(j-h))*AP.nth(j-h)*beta[h]
+                                          for h in range(ell+1,j))
+                check(f'tail/ODE triangular j={j},b={b},e={e},{tag}',S.expand(D.nth(j-1)-predicted)==0)
+            F,G=physical(f,m,b,S.Rational(p,q)),physical(g,n,b,S.Rational(p,q))
+            check(f'profile lift polynomial b={b},e={e},{tag}',F.is_polynomial(r,v) and G.is_polynomial(r,v))
+            for degree,H in [(m,F),(n,G)]:
+                bounds=dict((i,(lo,hi)) for i,lo,hi in completion_bounds(b,degree,p,q))
+                for (ri,vi),coef in S.Poly(H,r,v).terms():
+                    if ri==degree:
+                        check(f'completion top b={b},degree={degree},{tag}',vi==b*degree and coef==1)
+                    else:
+                        lo,hi=bounds[ri]
+                        check(f'completion bound b={b},degree={degree},i={ri},{tag}',lo<=vi<=hi)
+    nu,x,j=S.symbols('nu x j')
+    beta=[S.factor(S.expand_func(y)) for y in coeff_power(1+t+x*t*t,nu,5)]
+    quadratic=x*x+(nu-2)*x+(nu-2)*(nu-3)/12
+    check('quadratic derived from binomial definition',S.expand(beta[4]-nu*(nu-1)*quadratic/2)==0)
+    res=S.factor(S.resultant(beta[4],beta[5],x))
+    resj=j**4*(j+1)**2*(3*j+1)**4*(3*j+2)*(4*j+1)/(43200*(2*j+1)**14)
+    check('all-j resultant identity',S.factor(res.subs(nu,(3*j+1)/(2*j+1))-resj)==0)
+    qj=S.factor(quadratic.subs(nu,(3*j+1)/(2*j+1)))
+    for sign in [-1,1]:
+        root=((j+1)+sign*S.sqrt((j+1)/3))/(2*(2*j+1))
+        check(f'both roots symbolic sign={sign}',S.simplify(qj.subs(x,root))==0)
+    # The source coefficient identity is checked modulo the exact quadratic,
+    # so both roots, not a selected embedding, are checked simultaneously.
+    nval=S.Rational(7,5)
+    bv=[S.factor(y.subs(nu,nval)) for y in beta]
+    check('eta=m*C*beta_N at both b3 roots',
+          S.rem(S.Poly(-x*bv[3]-25*bv[5],x),S.Poly(bv[4],x)).is_zero)
+    F=r**5*v**40; G=r**13*v**104+r**2/v**39
+    check('regular-F rational control leading source',jac(F,G,r,v)==-275*r**6)
+    check('regular-F rational control rejected by G descent',not G.is_polynomial(r,v))
+    # Nonunit epsilon is independent of the local profile calculation.
+    xval=S.Rational(1,5); cv=coeff_power(1+t+xval*t*t,S.Rational(7,5),5)
+    F=physical(z**5+z**3+xval*z,5,3,S.Rational(1,2)).subs(r,2*r)
+    G=physical(z**7+cv[1]*z**5+cv[2]*z**3+cv[3]*z,7,3,S.Rational(1,2)).subs(r,2*r)
+    check('epsilon source scaling from direct Jacobian',jac(F,G,r,v)==-4*xval*cv[3]*r)
+
+if __name__=='__main__':
+    profile_checks()
+    elapsed=time.perf_counter()-START
+    check('complete checker runtime below 60 seconds',elapsed<60)
+    print(f'PASS ALL {COUNT} checks through checkpoint 3; {elapsed:.3f} s')
