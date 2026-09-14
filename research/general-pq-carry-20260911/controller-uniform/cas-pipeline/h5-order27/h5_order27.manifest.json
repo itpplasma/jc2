@@ -20,6 +20,13 @@
    "characteristic": 1073741789,
    "generators": 1005,
    "dropped_mod_p": []
+  },
+  "h5_order27_Q.sing": {
+   "sha256": "0310e09b3bcc94c3b8da4eb17b46249fd4da6bbe8f5c6f687403811475e22040",
+   "bytes": 5573725,
+   "characteristic": 0,
+   "generators": 1005,
+   "kind": "singular liftstd"
   }
  },
  "summary": {
@@ -148,5 +155,5 @@
   "inconsistent_generator": null
  },
  "h5_blob": "b6eab71399588b91c1b7bd162d17028bd0ce9331",
- "build_seconds": 10.7
+ "build_seconds": 19.5
 }

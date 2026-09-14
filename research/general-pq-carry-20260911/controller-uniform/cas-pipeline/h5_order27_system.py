@@ -575,6 +575,27 @@ def export(names, gens, order, outdir: Path, stem: str, msdir: Path = None):
     (outdir/f'{stem}.index.json').write_text(json.dumps(index, indent=0)+'\n')
     return files, index
 
+def write_singular(names, gens, order, path: Path):
+    """Char-0 liftstd cofactor script, the d6_c*_cluster.sing pattern of the
+    T9 job ledger: ring over Q (dp), ideal, liftstd(I,T), result file with
+    DEG0, LEADCOEF, NGEN and the first cofactor column. Only submitted when a
+    modular run has returned the unit ideal (job-ledger-20260914.md)."""
+    varnames = [names[i] for i in order]
+    lines = [f'ring R = 0,({",".join(varnames)}),dp;', 'option(redSB);', 'ideal I;']
+    for k, (tag, p) in enumerate(gens, 1):
+        dense, _ = integer_terms(p, order)
+        lines.append(f'I[{k}] = {poly_string(dense, varnames)};')
+    lines += ['matrix T;', 'ideal J = liftstd(I, T);',
+              'string outn = "singular_result.txt";', 'link L = ":w " + outn;',
+              'write(L, "DEG0 " + string(deg(J[1])) + newline);',
+              'write(L, "LEADCOEF " + string(leadcoef(J[1])) + newline);',
+              'int nn = nrows(T);', 'write(L, "NGEN " + string(nn) + newline);',
+              'for (int k=1; k<=nn; k=k+1) { write(L, string(T[k,1]) + ";"); }',
+              'quit;']
+    path.write_text('\n'.join(lines)+'\n')
+    return sha256_of(path), path.stat().st_size
+
+
 def build(h5=None, eliminate=True, period_pivots=False, quiet=True):
     """Deterministic build. Returns a dict with the stratum, the unreduced
     generators, the Elimination object and the final ordered generators."""
@@ -632,6 +653,8 @@ def main():
                         help='also substitute the P_3..P_6 pivots (measured: 464 '
                              'generators of degree 6, 2.75x the terms; off by default)')
     parser.add_argument('--quiet', action='store_true')
+    parser.add_argument('--singular', action='store_true',
+                        help='also write the char-0 liftstd script (to --ms-dir)')
     args = parser.parse_args()
     started = time.monotonic()
     result = build(eliminate=not args.no_eliminate,
@@ -649,6 +672,11 @@ def main():
                                    str(c) for k, c in e.items()}}
                     for v, e in result['elim'].expr.items()]}
     (args.out/f'{args.stem}.elim.json').write_text(json.dumps(elim_out, indent=0)+'\n')
+    if args.singular:
+        sing = (args.ms_dir or args.out)/f'{args.stem}_Q.sing'
+        digest, size = write_singular(S.names, result['final'], result['order'], sing)
+        files[sing.name] = {'sha256': digest, 'bytes': size, 'characteristic': 0,
+                            'generators': len(result['final']), 'kind': 'singular liftstd'}
     manifest = {'files': files, 'summary': info, 'h5_blob': H5_BLOB,
                 'build_seconds': round(time.monotonic()-started, 1)}
     (args.out/f'{args.stem}.manifest.json').write_text(json.dumps(manifest, indent=1)+'\n')

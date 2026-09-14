@@ -20,8 +20,11 @@ P6. Elimination: 27 variables, each solved from a generator linear in it with
     a nonzero rational pivot; at random points of the remaining variables the
     pivot generators vanish, every reduced generator equals its source, and
     every dropped generator was dependent (vanishes).
+P7. (--full-g, ~150 s) With G free on its whole support the same linear
+    pass sets exactly the 315 (H5) coordinates to zero and yields the
+    identical reduced system: the G valuation bounds are derived, not assumed.
 No Groebner computation, no msolve call, no emptiness claim. Hard 55-second
-deadline. Requires python-flint (build) and SymPy (oracles).
+deadline (lifted only for --full-g). Requires python-flint and SymPy.
 """
 from __future__ import annotations
 
@@ -245,9 +248,17 @@ def export_replay(builder, S, result, ms_dir: Path):
         files, index = builder.export(S.names, result['final'], result['order'],
                                       Path(tmp), 'h5_order27')
         rebuilt = {n: (m['sha256'], m['bytes']) for n, m in files.items()}
-        committed = {n: (m['sha256'], m['bytes']) for n, m in manifest['files'].items()}
+        committed = {n: (m['sha256'], m['bytes']) for n, m in manifest['files'].items()
+                     if n.endswith('.ms')}
         check('rebuilt msolve inputs hash exactly as the committed manifest (3 files)',
               rebuilt == committed and len(rebuilt) == 3)
+        sing = [n for n in manifest['files'] if n.endswith('.sing')]
+        if sing:
+            spath = Path(tmp)/sing[0]
+            digest, size = builder.write_singular(S.names, result['final'], result['order'], spath)
+            check('rebuilt Singular liftstd script hashes as the manifest (prepared, not submitted)',
+                  (digest, size) == (manifest['files'][sing[0]]['sha256'],
+                                     manifest['files'][sing[0]]['bytes']))
         check('sidecar index matches the rebuilt generators',
               json.loads((OUT/'h5_order27.index.json').read_text()) == index)
         summary = builder.summary(result)
@@ -287,8 +298,48 @@ def export_replay(builder, S, result, ms_dir: Path):
         print(f'SCOPE: no .ms files under {ms_dir}; rebuilt hashes checked against the manifest only')
 
 
+def full_g_replay(builder, base):
+    """Slow (about 150 s): rebuild with G free on its whole support and show
+    that the same linear pass yields the identical reduced system, with
+    exactly the (H5) coordinates eliminated to zero."""
+    Sb = base['stratum']
+    keep = builder.g_range
+    builder.g_range = lambda j: (max(0, -(-j//2)), 0, 18+2*j-max(0, -(-j//2)))
+    try:
+        full = builder.build(quiet=True)
+    finally:
+        builder.g_range = keep
+    Sf = full['stratum']
+    check('full-G system: 758 variables, 1786 generators',
+          len(Sf.names) == 758 and len(full['unreduced']) == 1786)
+
+    def rename(name):
+        if name.startswith('g') and '_' in name:
+            j = int(name[1:].split('_')[0].replace('m', '-'))
+            i = int(name.split('_')[1])
+            b = max(0, 3*j-9)
+            return f'g{"m" if j < 0 else ""}{abs(j)}_{i-b}' if i >= b else None
+        return name
+    zeros = [v for v, e in full['elim'].expr.items() if not e]
+    check('the linear pass sets exactly the 315 (H5) coordinates to zero',
+          len(zeros) == 315 and all(rename(Sf.names[v]) is None for v in zeros)
+          and len(full['elim'].record) == 342)
+
+    def relabel(p):
+        return {tuple(sorted((Sb.index[rename(Sf.names[i])], e) for i, e in k)): c
+                for k, c in p.items()}
+    fb, ff = dict(base['final']), {tag: relabel(p) for tag, p in full['final']}
+    check('the reduced full-G system is generator-by-generator identical to the export',
+          set(fb) == set(ff) and all(fb[t] == ff[t] for t in fb)
+          and {Sb.names[i] for i in base['order']}
+          == {rename(Sf.names[i]) for i in full['order']})
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--full-g', action='store_true',
+                        help='also rebuild with G free on its whole support and compare '
+                             '(about 150 s; lifts the 55-second deadline)')
     parser.add_argument('--ms-dir', type=Path,
                         default=Path.home()/'data'/'jc2-scratch'/'cluster'/'h5-order27')
     parser.add_argument('--seed', type=int, default=20260914)
@@ -311,6 +362,10 @@ def main():
     export_replay(builder, S, result, args.ms_dir)
     elapsed = time.monotonic()-started
     check('55-second budget', elapsed < 55)
+    if args.full_g:
+        signal.alarm(0)
+        full_g_replay(builder, result)
+        elapsed = time.monotonic()-started
     print(f'PASS: {COUNT} checks in {elapsed:.2f}s; export replay only, emptiness OPEN.')
 
 

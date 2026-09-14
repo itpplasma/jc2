@@ -125,3 +125,19 @@ acluster) and 2713947 (`sing-res5`, scluster) both hit TIMEOUT at 6 h.
 probes that timed out (21750517, 21750518 on acluster; 2712064, 2712065 on
 scluster) — these are exploratory residual searches, not the cofactor
 searches the packet asked to extend.
+
+## Addendum, 14 Sep 2026 ~21:33 CEST: H5 order-27 stratum (T9 helper, lane t9h5)
+
+Inputs and evidence classes: `../../../t9-h5-order27-system-20260914.md`
+(hashes in `../h5-order27/h5_order27.manifest.json`; files under
+`~/data/jc2-scratch/cluster/h5-order27/`). Local `msolve -t 16` mod 32003:
+TIMEOUT at 10 min (first degree-3 F4 round, 8.0 GB), no verdict.
+
+| Cluster | Job ID | Name | Input (sha256) | Budget | State at submission |
+|---|---|---|---|---|---|
+| acluster | 21750572 | jc2-h5_order27_p32003 | h5_order27_p32003.ms (`b19542d2...296be803`) | 32 thr, 12 h, 300 G | RUNNING |
+| scluster | 2720052 | jc2-h5_order27_p1073741789 | h5_order27_p1073741789.ms (`4c398476...0555639`) | 32 thr, 12 h, 300 G | PENDING -> RUNNING |
+| acluster | 21750573 | jc2-h5_order27_Q | h5_order27_Q.ms, char 0 (`874495dd...1112fc`) | 32 thr, 12 h, 300 G | RUNNING |
+
+`h5_order27_Q.sing` (liftstd cofactor script, `0310e09b...5e22040`) is
+prepared, NOT submitted: no modular run has returned the unit ideal.
