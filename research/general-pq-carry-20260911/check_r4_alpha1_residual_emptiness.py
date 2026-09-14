@@ -29,7 +29,6 @@ def jac(f: S.Expr, g: S.Expr, x: S.Symbol, y: S.Symbol) -> S.Expr:
     return S.expand(S.diff(f, x)*S.diff(g, y)-S.diff(f, y)*S.diff(g, x))
 
 def coeff_power(poly: S.Expr, exponent: S.Expr, length: int) -> list[S.Expr]:
-    # Independent binomial expansion from the definition, not an ODE recurrence.
     u = S.Poly(S.expand(poly-1), t, domain="EX")
     power = S.Poly(1, t, domain="EX")
     acc = S.Poly(1, t, domain="EX")
@@ -53,7 +52,6 @@ def initial_checks() -> None:
     for b, m, n, lam in [(3,5,7,S.Rational(1,2)),
                          (4,7,18,S.Rational(1,2)),
                          (5,9,33,S.Rational(1,2))]:
-        # Lattice-compatible arbitrary faces; no source identity is assumed.
         q = int(lam.q)
         f = z**m+2*z**(m-q)+3*z**(m-2*q)
         g = z**n+5*z**(n-q)+7*z**(n-2*q)
@@ -110,3 +108,60 @@ if __name__=='__main__':
     elapsed=time.perf_counter()-START
     check('runtime below 60 seconds',elapsed<60)
     print(f'PASS ALL {COUNT} checks; {elapsed:.3f} s')
+
+# Checkpoint 2 predictions: (5.1) equals direct central-order enumeration;
+# b=3 has only (2q+1,3q+1); b=4 and b=5 have precisely the displayed
+# congruence restrictions; the P=5,b=8 label must NOT be lost.
+def labels(b: int) -> list[tuple[int,int,int,int,int,int]]:
+    C=b*(b-1)-1
+    result=[]
+    for a in range(1,b-1):
+        c=b-1-a
+        for e in (0,1):
+            for p in S.divisors(C):
+                if (b*a-e)%p or (b*c-1+e)%p:
+                    continue
+                k=(b*a-e)//p; ell=(b*c-1+e)//p
+                if c>a or (c==a and e==1):
+                    result.append((a,c,e,int(p),int(k),int(ell)))
+    return result
+
+def arithmetic_checks() -> None:
+    N=100
+    for b in range(3,17):
+        C=b*(b-1)-1
+        direct=set()
+        for m in range(2,N):
+            for n in range(m+1,N+1):
+                if b>m+n or gcd(m,n)!=1:
+                    continue
+                d=m+n-b+1
+                for a in range(1,min(m,b-1)):
+                    c=b-1-a
+                    if not 1<=c<n:
+                        continue
+                    numerator=b*a*d-(m-a)*C
+                    if numerator in (0,d):
+                        direct.add((m,n))
+        produced=set()
+        for a,c,e,p,k,ell in labels(b):
+            for q in range(1,N+1):
+                m,n=k*q+a,ell*q+c
+                if n<=N and gcd(p,q)==gcd(m,n)==1:
+                    produced.add((m,n))
+        check(f'direct central orders vs labels b={b}',direct==produced)
+    check('b3 complete label',labels(3)==[(1,1,1,1,2,3)])
+    check('b4 complete labels',labels(4)==[(1,2,0,1,4,7),(1,2,1,1,3,8)])
+    check('b5 complete labels',labels(5)==[(1,3,0,1,5,14),(1,3,1,1,4,15),(2,2,1,1,9,10)])
+    for q in range(1,61):
+        check(f'b4 parity q={q}',(gcd(3*q+1,8*q+2)==1)==(q%2==0))
+        check(f'b5 mod3 q={q}',(gcd(4*q+1,15*q+3)==1)==(q%3!=2))
+        check(f'b5 parity q={q}',(gcd(9*q+2,10*q+2)==1)==(q%2==1))
+    check('nonunit numerator P retained',(2,5,1,5,3,8) in labels(8))
+    check('b>m example is arithmetically admissible',gcd(5,13)==1 and 8>5 and 8<=5+13)
+
+if __name__=='__main__':
+    arithmetic_checks()
+    elapsed=time.perf_counter()-START
+    check('checkpoint 2 runtime below 60 seconds',elapsed<60)
+    print(f'PASS ALL {COUNT} checks through checkpoint 2; {elapsed:.3f} s')

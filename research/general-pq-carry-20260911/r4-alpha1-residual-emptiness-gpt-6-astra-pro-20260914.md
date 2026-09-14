@@ -178,3 +178,59 @@ fail respectively the supplied top-form bound or the COMPLETE bracket
 (rows 2 and J_11 in the latter two); no truncated system is used here.
 These last archived controls are hypothesis audits, not executable replays
 of their full stored coefficient lists. No all-b claim relies on testing.
+
+## 5. Checkpoint 2: finite affine labels at every depth
+
+This section supersedes the checkpoint-1 next-step line in `First gap`.
+Write lambda=P/Q in lowest terms, P,Q positive. A tied F coefficient at
+index i has integer pole (m-i)P/Q; hence Q divides m-i. The analogous
+statement holds for G. In particular m-a=KQ, n-c=LQ, K,L>=1.
+Equation (4.1) is equivalent to
+
+    a+c=b-1, e in {0,1},
+    P | gcd(b*a-e, b*c-1+e),
+    K=(b*a-e)/P, L=(b*c-1+e)/P,
+    (m,n)=(KQ+a,LQ+c), gcd(P,Q)=1, gcd(m,n)=1.               (5.1)
+
+**Theorem 5.1 (exact arithmetic envelope).** Every solution has exactly
+such a label, with a,c>=1, n>m, and P dividing C=b(b-1)-1. Conversely every
+label (5.1) has positive lambda=P/Q, satisfies (4.1) and the valuation
+balance, and gives nonnegative integral orders for every lattice index
+between a,m or c,n. The label count at a FIXED b is finite apart from Q:
+there are at most 2(b-2)*tau(C) label types, and K+L=C/P<=C.
+
+*Proof.* Substitution in (4.1) gives PK=ba-e, PL=bc-1+e; addition gives
+P(K+L)=C. Conversely, m+n-b+1=(K+L)Q, so (3.1) and (4.1) follow.
+At i=a+hQ, the original F-coefficient order is e+h(bQ+P), a nonnegative
+integer; for G it is 1-e+h(bQ+P). This proves the converse exactly at the
+arithmetic/central-order level, not existence of a profile or full pair.
+There are b-2 choices of a, two of e, and divisors P of C. Q is free subject
+to the two stated gcd conditions. No limiting or generic argument occurs.
+Furthermore n>m iff c>a or (c=a,e=1), since
+P(L-K)=b(c-a)+2e-1. All zero middle coefficients remain available. QED.
+
+Numerical envelopes (q denotes Q, all q>=1):
+
+| b | (m,n) | restrictions beyond q>=1 |
+|---|---|---|
+| 3 | (2q+1,3q+1) | none |
+| 4 | (4q+1,7q+2) | none |
+| 4 | (3q+1,8q+2) | q even |
+| 5 | (5q+1,14q+3) | none |
+| 5 | (4q+1,15q+3) | q not congruent to 2 mod 3 |
+| 5 | (9q+2,10q+2) | q odd |
+
+These are proved directly from (5.1): C=5,11,19 respectively. For b=3,
+a=c=1; e=0 reverses n>m, while e=1 gives P=1,K=2,L=3. Thus, WITHOUT
+using the separate GGV family theorem, the two-sided polynomiality budget
+eliminates H2(ii)'s S1,S2,D2 and leaves exactly its D1 family (including
+(3,4) at q=1). This does not eliminate either root of its local profile.
+For larger b the divisors P must not be discarded: at b=8 the label
+a=2,c=5,e=1,P=5 gives K=3,L=8 and (m,n)=(3q+2,8q+5), 5 not dividing q.
+Its q=1 member (5,13) has b>m, so the extra-row regime is genuinely retained.
+
+Checkpoint-2 check: an independent integer enumeration of (4.1), b=3..16,
+2<=m<n<=100, agrees exactly with (5.1). This is a finite regression, not
+the proof of the labels. The next obligation is the full finite profile
+identity inside each numerical envelope; numerical membership alone is
+not asserted to be sufficient.
