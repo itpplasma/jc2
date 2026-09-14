@@ -780,6 +780,18 @@ operator-rank-one-gaussian-defect-bound:
   provenance: gate-run
   result: PASS
   seconds: 1.43
+t1-python-replays-cluster:
+  cap_seconds: 60
+  command:
+  - python3 check_t1_python_replays.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_t1_python_replays.py: 55cc8957239080b56cfbbc6d1b99e9ca76325945ab2481c08df76f52348d08a2
+    research/general-pq-carry-20260911/t1-python-replays-cluster-sonnet-20260914.md: 10dbda51675313ffee04725856bb1cd256a4d934eb8377b148afbe10c1565f61
+  provenance: gate-run
+  result: PASS
+  seconds: 0.03
 t9-cascade-elimination-transcripts:
   cap_seconds: 900
   command:

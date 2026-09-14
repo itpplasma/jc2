@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 16:25 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 16:40 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -588,7 +588,10 @@ T1. Owner: chris (Python replays claimed 15:05 from max, run on the
     660.66/618.34/651.55/603.13 s at (3,5), so only (3,4) is a
     seconds-long run; digests, command lines and times in
     `chris-wave-independent-reviews-20260913.md` section "Technical
-    package T9 and the T1 msolve replays". Python replays open (max).
+    package T9 and the T1 msolve replays". Python replays DONE 14 Sep
+    16:40 (chris, Sonnet package, on acluster: identical results,
+    `t1-python-replays-cluster-sonnet-20260914.md`, node
+    t1-python-replays-cluster). T1 closed.
 T2. Owner: chris (claimed 15:05 from max; Sonnet package to coordinate
     sum 40).
     GGV corner tables beyond Table 2. Delivered and reviewed (PASS; the
