@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 12:40 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 13:05 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -306,10 +306,16 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     was stopped a second time (168 polynomials, 62 variables, 57 min,
     30 GB, F4 degree 7); Q cofactor lifts are bounded to their timeouts;
     end expected today.
-    Status (chris, 14 Sep 09:08): cascade elimination in pole order for
-    the collapsed systems in python-flint (agent): replaces the Groebner
-    runs, certificate = independently re-verified cascade transcript,
-    regression on (3,n) for n=4..11; end expected today.
+    Status (chris, 14 Sep 13:05): cascade elimination in pole order
+    done (`controller-uniform/cascade/`, graph node
+    `t9-cascade-elimination-transcripts`): the collapsed (3,n) systems
+    are empty for n=5,7,8,10,11 in 0.02 s to 1.1 s each (radical, linear
+    and two-equation resultant pivots), each transcript re-verified by
+    a SymPy-only checker as an exact fixed-(m,n) proof; (3,4) stalls at
+    a non-monomial resultant and keeps its msolve unit-ideal result;
+    the contradiction is always kappa/15=0 at v^-5 of row 1, not at the
+    leading pole orders (input for H2(ii)); the uniform-in-n write-up
+    of the resultant step is open.
     Status (chris, 14 Sep 11:05): cluster CAS environment done: micromamba
     env `cas` (python-flint, sympy, Singular 4.4.1, msolve 0.10.1 from
     source; no Macaulay2 on conda-forge) identical on acluster and
