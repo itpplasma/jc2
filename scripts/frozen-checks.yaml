@@ -1,0 +1,657 @@
+direct-all-polar-effective-root:
+  cap_seconds: 300
+  command:
+  - python3 check_general_effective_root.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/all-polar-window-and-effective-root.md: 601d11dec2ba461628f7b93fe6445e0d82e831569e22b2c7dee9bd2dfd3785f3
+    research/general-pq-carry-20260911/check_general_effective_root.py: 05ed02e194f73004063bcac7579bdc458bcb135f1b20f9971503d2a51999f7b0
+  provenance: gate-run
+  result: PASS
+  seconds: 0.69
+direct-alpha-greater-than-one-cover-chart-test:
+  cap_seconds: 300
+  command:
+  - python3 check_alpha_greater_than_one_cover_chart.py
+  date: '2026-09-14'
+  expect: 'PASS: \d+ exact checks'
+  files:
+    research/general-pq-carry-20260911/alpha-greater-than-one-cover-chart-test.md: c8214470849ad50b8847f6fbd72cd89f63fbdd80b62e63d33c75fca2e6a9e7dd
+    research/general-pq-carry-20260911/check_alpha_greater_than_one_cover_chart.py: a7b64e208fd727ae611063362c3bd40788039891438a8206d882d460f84c08f9
+  provenance: gate-run
+  result: PASS
+  seconds: 133.03
+direct-balanced-scalar-invariant-transport:
+  cap_seconds: 300
+  command:
+  - python3 check_balanced_scalar_invariant_factor_cut.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md: 42832fbef9a224f0d5767fcd8a78b1b71ea6bff5500e3032dbb1c935b4d5ba66
+    research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py: 0410a74c7190a841ca8760b53571242c3b40223ad30cd5751e9f869cdabc4943
+  provenance: gate-run
+  result: PASS
+  seconds: 1.45
+direct-bridge-lemma-b-greater-than-20:
+  cap_seconds: 300
+  command:
+  - python3 check_bridge_lemma_b_gt_20.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/bridge-lemma-b-greater-than-20.md: 27eb31b7d18c83e04e9cf6a5533672818f910db75d50d14e2013d129b6ecaad9
+    research/general-pq-carry-20260911/check_bridge_lemma_b_gt_20.py: 883c4703348ffedfa68a89a43a08426b6ef7d1e8446b03d1728b7676d2f227d9
+  provenance: gate-run
+  result: PASS
+  seconds: 0.73
+direct-canonical-carry-square-defect-countercontrol:
+  cap_seconds: 300
+  command:
+  - python3 check_canonical_carry_square_defect_countercontrol.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/canonical-carry-square-defect-countercontrol.md: 6dde09a272e35433747379b2bd533627084250e239173dc169d2ebc172febc57
+    research/general-pq-carry-20260911/check_canonical_carry_square_defect_countercontrol.py: c9d4029359b7ae165adc9893c05aa2fef8c7ab3e188c30a41b75e80e2be65d68
+  provenance: gate-run
+  result: PASS
+  seconds: 0.03
+direct-carry-corrected-mode-ideal-countercontrol:
+  cap_seconds: 300
+  command:
+  - python3 check_carry_corrected_mode_ideal_countercontrol.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/carry-corrected-mode-ideal-countercontrol.md: 0b5869502d46ad2f510518e59a1fbce32327032a61b4f85649507b3e6d33f78e
+    research/general-pq-carry-20260911/check_carry_corrected_mode_ideal_countercontrol.py: be93cbd7252c97f86d0e0171ef10317e6b4736c7f53b391e20c8fbe7ff8fc2da
+  provenance: gate-run
+  result: PASS
+  seconds: 0.03
+direct-chart-boundary-rho-countercontrol:
+  cap_seconds: 300
+  command:
+  - python3 check_chart_boundary_rho_countercontrol.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/chart-boundary-rho-countercontrol.md: e48818f4d00be924130bbc047bc67e8490301de48ca5719bebc7a87f8319315c
+    research/general-pq-carry-20260911/check_chart_boundary_rho_countercontrol.py: 5b64a2841667584a5ab5b9103de1fb17f34a9406c66048fabd07050c2ccf986f
+  provenance: gate-run
+  result: PASS
+  seconds: 0.03
+direct-chart-polygon-consequences:
+  cap_seconds: 300
+  command:
+  - python3 check_chart_polygon_consequences.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/chart-polygon-consequences.md: c7403602191bdb4534e419890d16e47075afa182378211f0a04b91f20d5168d3
+    research/general-pq-carry-20260911/check_chart_polygon_consequences.py: 46e9c3c90d6874ba152f4a31f3a614d27b6d5f74a2f3330060140244a3defb37
+  provenance: gate-run
+  result: PASS
+  seconds: 2.21
+direct-chart-system-m3-reduction:
+  cap_seconds: 300
+  command:
+  - python3 check_chart_system_m3.py
+  date: '2026-09-14'
+  expect: ALL PASS
+  extra_files:
+  - research/general-pq-carry-20260911/solve_chart_system_m3.py
+  - research/general-pq-carry-20260911/formal/m3/full_m3n4.json
+  - research/general-pq-carry-20260911/formal/m3/reduced_m3n4.json
+  files:
+    research/general-pq-carry-20260911/chart-system-m3-reduction.md: b286badef5bca3c660ee77107b385d7bbf2041f6fc6e061681beea3ddbd7abad
+    research/general-pq-carry-20260911/check_chart_system_m3.py: 25f17335e26ce53175672c374a67d0f526c230d954eeb71034f791706d01a653
+    research/general-pq-carry-20260911/formal/m3/final_reduced_m3n4.json: 54c2a5033dbcbcc162d577cce3360f969a43e7aec2851e5e7842bf64a6debff3
+    research/general-pq-carry-20260911/formal/m3/full_m3n4.json: 506e33b1af29252fd871375ef12e1b298a76a0bbfaae46b72e9091943d99540a
+    research/general-pq-carry-20260911/formal/m3/reduced_m3n4.json: 719029533fa010502e0f06cab4bf9abcdad9e32fc67b6251aacc89174fc84e7d
+    research/general-pq-carry-20260911/formal/m3/reduced_m3n5_formulas.json: fc3afcf2aaa622d15991430652d6aa440cf527a0a9ee114692f6e4775399b8a2
+    research/general-pq-carry-20260911/solve_chart_system_m3.py: 0b3388f3cab53d579d0626945a239fc5283fc0e93daf7ef77057f64bfd2b1145
+  provenance: gate-run
+  result: PASS
+  seconds: 44.52
+direct-chart-system-two-five-seven-certificates:
+  cap_seconds: 300
+  command:
+  - python3 solve_chart_system_two_five_seven.py --all
+  date: '2026-09-14'
+  expect: 'CERTIFICATE PASS: \(2,5\) UNSAT and \(2,7\) UNSAT'
+  files:
+    research/general-pq-carry-20260911/chart-system-two-five-seven-certificates.md: 4cbe6629b2576d2199a3871d2194c3419ca220da5c3115dad716ed24bfd427ec
+    research/general-pq-carry-20260911/solve_chart_system_two_five_seven.py: d22f3c83b835a76669023d38a23f815d9625e2aa47fdca450a3a066b18627080
+  provenance: gate-run
+  result: PASS
+  seconds: 113.51
+direct-chart-system-two-three-certificate:
+  cap_seconds: 300
+  command:
+  - python3 solve_chart_system_two_three.py --all
+  date: '2026-09-14'
+  expect: elapsed
+  files:
+    research/general-pq-carry-20260911/chart-system-two-three-certificate.md: 35a2642eb5272a94037b3d0f3f10c313ccacc50b877dee7230491cd4f6d7fa19
+    research/general-pq-carry-20260911/solve_chart_system_two_three.py: 5a9c883696acb179991e2ca4384b47823770f9fbff85e72e84c76f9ca22861fc
+  provenance: gate-run
+  result: PASS
+  seconds: 16.68
+direct-complete-cusp-field-exclusions:
+  cap_seconds: 300
+  command:
+  - python3 check_canonical_cusp_field_exclusion.py
+  - python3 check_affine_sheared_cusp.py
+  date: '2026-09-14'
+  expect: BOUNDED CONTROLS PASS
+  files:
+    research/general-pq-carry-20260911/affine-sheared-ordinary-cusp-field-exclusion.md: 0bea31ff4faa95b8e45664db85a71d691c38a5c55c514b26e7676ced623eae92
+    research/general-pq-carry-20260911/canonical-cusp-field-exclusion.md: 94edc8b0757bfacfc0601e5928fd9add57dfa1683e493e7993777521c8cbb15d
+    research/general-pq-carry-20260911/check_affine_sheared_cusp.py: e5deb850d56cc14f251a17507dab6828bb7572bc9503eeecd76e5a406077e20c
+    research/general-pq-carry-20260911/check_canonical_cusp_field_exclusion.py: ed77d1656073a1598494ecac97e9f7d3424dd12f130d70206a9ae9cedbb20354
+  provenance: gate-run
+  result: PASS
+  seconds: 45.26
+direct-cubic-actual-field-trace-polynomial:
+  cap_seconds: 300
+  command:
+  - python3 check_cubic_actual_field_trace.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_cubic_actual_field_trace.py: 7b9f71912c9981c447d5ce31d75b72ebbabe57cba3c63f29f614454ad23c7634
+    research/general-pq-carry-20260911/cubic-actual-field-trace-polynomial.md: dd141b3f12d4be827e1030ff15f8e976edfb5c16f846c6e173e74e7e22717472
+  provenance: gate-run
+  result: PASS
+  seconds: 0.89
+direct-cubic-right-factor-degree-reduction:
+  cap_seconds: 300
+  command:
+  - python3 check_cubic_right_factor_controls.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_cubic_right_factor_controls.py: 3438f1ad00a7b3695394df92c072a26aff1fe10279a97dd948da2decde54043d
+    research/general-pq-carry-20260911/rational-cubic-right-factor-reduction.md: efb62ed62b6df87134e24f0b82d8c7eb84cb9398fec2ec34d7ab5dab97be2620
+  provenance: gate-run
+  result: PASS
+  seconds: 0.42
+direct-cubic-source-period:
+  cap_seconds: 300
+  command:
+  - python3 check_cubic_source_period.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_cubic_source_period.py: 9ce4d47e5760d3249aa14742422222a1b8d9afd44edf9c6490e20eabadc3a740
+    research/general-pq-carry-20260911/cubic-source-period-and-target-moments.md: 07eb0a271b43f9f3fcff5d212afb6d70f083ef895916be36281f69bfa6c2a7cc
+  provenance: gate-run
+  result: PASS
+  seconds: 4.36
+direct-dc2-full-moment-boundary-transfer:
+  cap_seconds: 300
+  command:
+  - python3 check_delta2_cubic_boundary_discriminator.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_delta2_cubic_boundary_discriminator.py: a5a2552c4a6f17a622dbcc360084e13b232f395f175480fdfe1bc1a2078ac2bd
+    research/general-pq-carry-20260911/dc2-full-moment-boundary-transfer.md: e19b2521f85ecc736ac00d3a006561fa7da94b461ff11e37463c90d592cefc45
+  provenance: gate-run
+  result: PASS
+  seconds: 0.74
+direct-delta-three-face-classification:
+  cap_seconds: 300
+  command:
+  - python3 check_delta_three_face_classification.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_delta_three_face_classification.py: 6d9c0496067b558dab5aee19384115dbc5de65ea2f7b0daf89c61c488a1cb04d
+    research/general-pq-carry-20260911/delta-three-maximal-face-classification.md: 63fab16701927868b13903b3475d60a868b1725a4003fa6762b722e5cc86f61c
+  provenance: gate-run
+  result: PASS
+  seconds: 5.13
+direct-early-balanced-factor-cut:
+  cap_seconds: 300
+  command:
+  - python3 check_balanced_scalar_invariant_factor_cut.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md: 42832fbef9a224f0d5767fcd8a78b1b71ea6bff5500e3032dbb1c935b4d5ba66
+    research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py: 0410a74c7190a841ca8760b53571242c3b40223ad30cd5751e9f869cdabc4943
+  provenance: gate-run
+  result: PASS
+  seconds: 1.38
+direct-endpoint-marked-factor-carry-countercontrol:
+  cap_seconds: 300
+  command:
+  - python3 check_endpoint_marked_factor_carry_countercontrol.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_endpoint_marked_factor_carry_countercontrol.py: 191b48fc44fbcd9813e75f3e87f178d0abb4b61a8fc33cfea4c9d830d2deb2f7
+    research/general-pq-carry-20260911/endpoint-marked-factor-carry-countercontrol.md: 5bbb535255e63559431c8ce16afb388c047666b941abedd48200e55e78e2dd0e
+  provenance: gate-run
+  result: PASS
+  seconds: 0.03
+direct-finite-moment-coordinates-all-m:
+  cap_seconds: 3600
+  command:
+  - python3 check_finite_moment_coordinates.py
+  - python3 controller-uniform/review-m3-opus/review_oracle.py
+  date: '2026-09-14'
+  expect: PASS
+  extra_files: &id001
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/review_oracle.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part1_expansions.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part2_faces.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part3_fast.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part4_fast.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part5_n4endgame.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part5b_n4_system.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part6_controls.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part7_fast.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part7b_E.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part8_endtoend.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part9_n5_endtoend.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/laurent.py
+  - research/general-pq-carry-20260911/controller-uniform/review-m3-opus/diag_w0.py
+  files:
+    research/general-pq-carry-20260911/check_finite_moment_coordinates.py: 84f18cc0c3f0e0760dc3930ab8cbe044c402dba1dc714abe2d12414ae7d2056a
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/diag_w0.py: eb546e2445130d173bd71f356ebdd31567891b1437113f859ebb6562301e57ea
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/laurent.py: 7e20a552fc3d2df8ef10741b41a18f3cf17390be57501bb2b611703eabc46344
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part1_expansions.py: 84cd56e9c0f0ef314182e6f9db0dab0626ac82996cfbc1b6f6f0a4e028d6c868
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part2_faces.py: b9759a03112d15d27bcf202e8cc181d0005557c7cde060909720c1b08bc89995
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part3_fast.py: 3396d75611a155a398caa82d38415e937d06d5bcab37c624f9fa23d71ae7ccbd
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part4_fast.py: 0785e922c44f0e828345293d6cff5910440ad02b5a6284d5bed32d70faf824ab
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part5_n4endgame.py: d9fe24261037e008e6043ec639009279b965001ca2019d1a2bae93876cd0cff8
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part5b_n4_system.py: 6bf42c4a1f6381f93a27270a7987944333cbe1f53804143bf834bbcf6f143b23
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part6_controls.py: 1d1d4f41906f7a2dbd034f52bc49e9f8fdb6c73a2676c143cad309243a1de7bd
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part7_fast.py: d34781b635b31f000efdbd2432d9f55b901d66e0be387435580cd281072e2ac0
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part7b_E.py: d99cd17ba3a55c943969b8e98677ff20651eb36e7e754a107032ec25da75af1f
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part8_endtoend.py: adbd393a29e2f41ce0b2b329d0a7587ab2d12154dda05623fe5d1b8ce430abec
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part9_n5_endtoend.py: 9778a3ff0373d1e068ab0d078cf0fcfdfb25e31877142fd79a6c613fb80df949
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/review_oracle.py: bd9515cd32f807d143221c5248f6bdf1be7a5823ab5dee51b80264a3a77e12df
+    research/general-pq-carry-20260911/finite-moment-coordinates-all-m.md: d681bba7057bfb8561c677402628f364238d7ff87bebdb757dec4e9efc3c4080
+  provenance: gate-run
+  result: PASS
+  seconds: 205.08
+direct-first-order-balanced-deformation-cokernel:
+  cap_seconds: 300
+  command:
+  - python3 check_first_order_balanced_deformation_cokernel.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_first_order_balanced_deformation_cokernel.py: 919576b7aa24d318cfc4c65955edfe04473b6c8c1e7e7bac88ddee6441e704d3
+    research/general-pq-carry-20260911/first-order-balanced-deformation-cokernel.md: 09750f5b495852e196edd25104ef34ee9341b7750dcccb0d5d4998352d9a0da4
+  provenance: gate-run
+  result: PASS
+  seconds: 0.03
+direct-formal-magnus-chain-rule-projection:
+  cap_seconds: 300
+  command:
+  - python3 check_formal_magnus_chain_rule.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_formal_magnus_chain_rule.py: 642a9ad626bcf09e1073a04f570e8397dd0aee412e50c63be6e00db75cd1167a
+    research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md: cce4cb9ffcd7234f6a683c8e06fbcd20b4dcda98ee884614faa4894d86448e77
+  provenance: gate-run
+  result: PASS
+  seconds: 0.03
+direct-formal-ready-identities:
+  cap_seconds: 600
+  command:
+  - python3 formal/identities/verify_identities.py
+  date: '2026-09-14'
+  expect: 'RESULT: PASS'
+  files:
+    research/general-pq-carry-20260911/formal/identities/README.md: 636ca9b5226764a1b4b0f31622b0a40d77d3f8c5a693108136bfc44c5e32b57d
+    research/general-pq-carry-20260911/formal/identities/identities_2_3.json: a4b56c9404f46bd7871c3c726eb361cef006b8f4031a9163e9beeaf3b867374f
+    research/general-pq-carry-20260911/formal/identities/identities_2_5.json: 59fdf23e00539649904e1dd319349d47a796ebaa24d6a5b63d85f90dabf30e07
+    research/general-pq-carry-20260911/formal/identities/identities_2_7.json: de4b8cd0c0777eac6473d2f72b6eb550567052d5abaeec7a21716bb1b5b734ad
+    research/general-pq-carry-20260911/formal/identities/verify_identities.py: 16ecab9a2cd8ffe3331016ea43f18cde52376dab0ac714644166e4d57a4005de
+  provenance: gate-run
+  result: PASS
+  seconds: 254.97
+direct-full-window-left-face-power:
+  cap_seconds: 300
+  command:
+  - python3 check_full_window_left_face_power.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_full_window_left_face_power.py: 32eff2f08caf68962021b197d9ac967855fa9d5a991766b55199cc3c475394b0
+    research/general-pq-carry-20260911/full-window-left-face-power.md: 24bc774d15f3b1d57396e78176b8fabe6683e539460bbf96f6ef705e9dc4da53
+  provenance: gate-run
+  result: PASS
+  seconds: 0.69
+direct-g2-delta2-higher-root-reduction:
+  cap_seconds: 300
+  command:
+  - python3 check_g2_delta2_higher_root_reduction.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_g2_delta2_higher_root_reduction.py: af454eea525dd5581ca37e79176522b2f8e08952aadfd061e6cac6062167e238
+    research/general-pq-carry-20260911/g2-delta2-higher-root-reduction.md: 1371e4e091f81a3e747c6ab7925f432017a2af24a9f0f9c593e13cb409333875
+  provenance: gate-run
+  result: PASS
+  seconds: 27.62
+direct-ggv-corner-tables-beyond-table-two:
+  cap_seconds: 300
+  command:
+  - python3 check_ggv_corner_tables.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_ggv_corner_tables.py: 0a12271edbb0cef1ef560cc20a1fda95c2c02f3b9a0d9085c3729c242002c32e
+    research/general-pq-carry-20260911/ggv-corner-tables-beyond-table-two.md: d24e66c3798103c549a93a398d71043e06389288d2c1473b8d754b252678d0da
+  provenance: gate-run
+  result: PASS
+  seconds: 4.64
+direct-ggv-literal-chart-corner-theorem:
+  cap_seconds: 300
+  command:
+  - python3 check_ggv_literal_chart_corner.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_ggv_literal_chart_corner.py: 39d133c6d75a6463abc8cb1c2bc4c77beb1784720d9f212020236cbbed7c444b
+    research/general-pq-carry-20260911/ggv-literal-chart-corner-theorem.md: 2a5fe58be1635bae3c7ac3a9f8899c92c046e271bb148b3d7f2521afeb4b76b2
+  provenance: gate-run
+  result: PASS
+  seconds: 4.52
+direct-ggv-normalization-dictionary:
+  cap_seconds: 300
+  command:
+  - python3 check_ggv_normalization_dictionary.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_ggv_normalization_dictionary.py: 91745a36cb0221b81e2b5f87aac6177ba3223f090362a855192c7a6695376bcb
+    research/general-pq-carry-20260911/ggv-normalization-dictionary.md: d5ce8d56ca6b0ef22cf4c480294c5f516aaaf66e8c85998529c49c9f58e847a9
+  provenance: gate-run
+  result: PASS
+  seconds: 0.48
+direct-horizontal-corner-contact:
+  cap_seconds: 300
+  command:
+  - python3 check_horizontal_corner_comparison.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_horizontal_corner_comparison.py: 817df60cf77a95d03554e29738fc8f22e6a5ae76a17cc3e30b85130aa335ff13
+    research/general-pq-carry-20260911/horizontal-corner-comparison.md: b7feef233e8a18b32f0c183023b164545b5dd0015b1f001c9c52cb9fae624891
+  provenance: gate-run
+  result: PASS
+  seconds: 0.89
+direct-horizontal-cubic-double-root-exclusion:
+  cap_seconds: 300
+  command:
+  - python3 check_horizontal_cubic_controls.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_horizontal_cubic_controls.py: 32e74f9804b39c1b3ec642c7b86cb19b875c41f35736ceaf735ebaac632f39cf
+    research/general-pq-carry-20260911/horizontal-cubic-double-root-exclusion.md: 18d65b9b376f724ebd26ba40d384652c3949aee834240c802d9eec08cc3e4c39
+  provenance: gate-run
+  result: PASS
+  seconds: 0.75
+direct-immersed-source-cyclic-reduction:
+  cap_seconds: 300
+  command:
+  - python3 check_immersed_source_cyclic_reduction.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_immersed_source_cyclic_reduction.py: 6024d7a0c827b468dbb12e8fb90e9b32a7eb3848e9033adc1de64f3d71d04001
+    research/general-pq-carry-20260911/immersed-source-cyclic-keller-reduction.md: 8e5124a2c79619860190ce033e1a8f4e62c4b7bec4b53a19e879cbdbc60d38fa
+  provenance: gate-run
+  result: PASS
+  seconds: 6.18
+direct-immersed-squarefree-keller-reduction:
+  cap_seconds: 300
+  command:
+  - python3 check_nonmonic_immersed_reduction.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_nonmonic_immersed_reduction.py: b23150cfb48d17ee69e60357f205394cb5120aa9ff2225b598944830bf415ec6
+    research/general-pq-carry-20260911/nonmonic-immersed-squarefree-keller-reduction.md: f453c0a2bf454579ae23cb5fc5fd5f4140fe2471906238a189c1d191df9abff5
+  provenance: gate-run
+  result: PASS
+  seconds: 45.69
+direct-logarithmic-root-cluster-theorem:
+  cap_seconds: 300
+  command:
+  - python3 check_logarithmic_root_trace.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_logarithmic_root_trace.py: b94289db1857b6e2039b8d1cc2c69631cf05b01b580b63d3db1e2342b9e94c18
+    research/general-pq-carry-20260911/logarithmic-root-trace-primitive-elimination.md: 71c3556ee8b6b900e23955c7ae102e6103001ae19c5213827109093b7923f07b
+  provenance: gate-run
+  result: PASS
+  seconds: 0.62
+direct-low-leading-root-budget:
+  cap_seconds: 300
+  command:
+  - python3 check_low_leading_root_budget.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_low_leading_root_budget.py: ab637db4965e7dacb0bc3af6bd0ac3012ea0032336ae667308498ccf5e554931
+    research/general-pq-carry-20260911/low-leading-root-budget-and-balanced-squarefree.md: 98c99477e95b97f97978d9f69b9acc2d379832696cb309085be2bbd5e625264b
+  provenance: gate-run
+  result: PASS
+  seconds: 0.6
+direct-m3-weighted-collapse-and-pole-endgame:
+  cap_seconds: 3600
+  command:
+  - python3 check_m3n4_weighted_certificate.py
+  - python3 check_m3n4_scalar_input.py
+  - python3 controller-uniform/review-m3-opus/review_oracle.py
+  date: '2026-09-14'
+  expect: PASS
+  extra_files: *id001
+  files:
+    research/general-pq-carry-20260911/check_m3n4_scalar_input.py: fe080fa287744312ff245de59884094e41c04aac1115fa9e15558d8f375a89c9
+    research/general-pq-carry-20260911/check_m3n4_weighted_certificate.py: 2cbddcee928d7167622b862fd8466d96ab38df37cc9e7151dbc6ede54baf0172
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/diag_w0.py: eb546e2445130d173bd71f356ebdd31567891b1437113f859ebb6562301e57ea
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/laurent.py: 7e20a552fc3d2df8ef10741b41a18f3cf17390be57501bb2b611703eabc46344
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part1_expansions.py: 84cd56e9c0f0ef314182e6f9db0dab0626ac82996cfbc1b6f6f0a4e028d6c868
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part2_faces.py: b9759a03112d15d27bcf202e8cc181d0005557c7cde060909720c1b08bc89995
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part3_fast.py: 3396d75611a155a398caa82d38415e937d06d5bcab37c624f9fa23d71ae7ccbd
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part4_fast.py: 0785e922c44f0e828345293d6cff5910440ad02b5a6284d5bed32d70faf824ab
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part5_n4endgame.py: d9fe24261037e008e6043ec639009279b965001ca2019d1a2bae93876cd0cff8
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part5b_n4_system.py: 6bf42c4a1f6381f93a27270a7987944333cbe1f53804143bf834bbcf6f143b23
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part6_controls.py: 1d1d4f41906f7a2dbd034f52bc49e9f8fdb6c73a2676c143cad309243a1de7bd
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part7_fast.py: d34781b635b31f000efdbd2432d9f55b901d66e0be387435580cd281072e2ac0
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part7b_E.py: d99cd17ba3a55c943969b8e98677ff20651eb36e7e754a107032ec25da75af1f
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part8_endtoend.py: adbd393a29e2f41ce0b2b329d0a7587ab2d12154dda05623fe5d1b8ce430abec
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/oracle_part9_n5_endtoend.py: 9778a3ff0373d1e068ab0d078cf0fcfdfb25e31877142fd79a6c613fb80df949
+    research/general-pq-carry-20260911/controller-uniform/review-m3-opus/review_oracle.py: bd9515cd32f807d143221c5248f6bdf1be7a5823ab5dee51b80264a3a77e12df
+    research/general-pq-carry-20260911/m3-weighted-collapse-and-pole-endgame.md: 9aced61ac93e6b69c6aa7be2e61bec2882545b4b6d296ce97128e247239dfec0
+  provenance: gate-run
+  result: PASS
+  seconds: 210.02
+direct-moving-spectral-kummer-nonsquare-countercontrol:
+  cap_seconds: 300
+  command:
+  - python3 check_moving_kummer_nonsquare_countercontrol.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_moving_kummer_nonsquare_countercontrol.py: 5038952ff3ec7c2aaf0fa44b276e6a6b66a7124711f3e85e3c37bff35e8256ce
+    research/general-pq-carry-20260911/moving-kummer-nonsquare-countercontrol.md: b5fd0f43223a118557987ed22848ee3eca1bfccfa4841a625a13d32560f991d8
+  provenance: gate-run
+  result: PASS
+  seconds: 0.04
+direct-norm-v-pq-not-degree-descent:
+  cap_seconds: 300
+  command:
+  - python3 check_norm_v_pq_not_degree_descent.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_norm_v_pq_not_degree_descent.py: ed95f4c3a9cc8ad39b9d2767b2fb94a51969cf2f16afaedfb4235e1263460633
+    research/general-pq-carry-20260911/norm-v-pq-not-degree-descent.md: 4c85b7309030b6705472c80ceb25964615c790fcf00146b13a40e97e7d460153
+  provenance: gate-run
+  result: PASS
+  seconds: 0.02
+direct-opposite-terminal-cluster-transfer:
+  cap_seconds: 300
+  command:
+  - python3 check_opposite_terminal_clusters.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_opposite_terminal_clusters.py: 81cfea345414a5698759363ddfcfe684ef419cc198b51393a563d4adde61d473
+    research/general-pq-carry-20260911/opposite-terminal-cluster-and-simple-face-exclusion.md: b200a6dc85e781bc1f9639ab05823ef733af7b23798351bdc9e41efaa95b9627
+  provenance: gate-run
+  result: PASS
+  seconds: 2.74
+direct-p6-carry-corrected-endpoint-image:
+  cap_seconds: 300
+  command:
+  - python3 check_p6_carry_corrected_endpoint_image.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_p6_carry_corrected_endpoint_image.py: 0319fcafc45d4930facb78f7eaf7fdc72ed73998e2bb81e80869db39ab9537f2
+    research/general-pq-carry-20260911/p6-carry-corrected-endpoint-image.md: c47da1f99b7ccd49f91bfcf98e974d891d6e850e9d6109563b5d6e2675a263ce
+  provenance: gate-run
+  result: PASS
+  seconds: 0.14
+direct-polynomial-residue-transport:
+  cap_seconds: 300
+  command:
+  - python3 check_primitive_residue_timing_cut.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_primitive_residue_timing_cut.py: ae8e90af9273601a84333f57cdccedb36149cd128783b830d2a5fcb7157976f2
+    research/general-pq-carry-20260911/primitive-residue-timing-cut.md: f6c6d80f2c8975c5cec91967c42fb493ae382bafa3749b9c23c98b795402ff82
+  provenance: gate-run
+  result: PASS
+  seconds: 0.87
+direct-primitive-halfstep-gap-exclusion:
+  cap_seconds: 300
+  command:
+  - python3 check_balanced_scalar_invariant_factor_cut.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/balanced-scalar-invariant-factor-cut.md: 42832fbef9a224f0d5767fcd8a78b1b71ea6bff5500e3032dbb1c935b4d5ba66
+    research/general-pq-carry-20260911/check_balanced_scalar_invariant_factor_cut.py: 0410a74c7190a841ca8760b53571242c3b40223ad30cd5751e9f869cdabc4943
+  provenance: gate-run
+  result: PASS
+  seconds: 1.47
+direct-primitive-no-gap-doubled-factor-cut:
+  cap_seconds: 300
+  command:
+  - python3 check_primitive_residue_timing_cut.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_primitive_residue_timing_cut.py: ae8e90af9273601a84333f57cdccedb36149cd128783b830d2a5fcb7157976f2
+    research/general-pq-carry-20260911/primitive-residue-timing-cut.md: f6c6d80f2c8975c5cec91967c42fb493ae382bafa3749b9c23c98b795402ff82
+  provenance: gate-run
+  result: PASS
+  seconds: 0.84
+direct-primitive-no-gap-timing-exclusion:
+  cap_seconds: 300
+  command:
+  - python3 check_primitive_residue_timing_cut.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_primitive_residue_timing_cut.py: ae8e90af9273601a84333f57cdccedb36149cd128783b830d2a5fcb7157976f2
+    research/general-pq-carry-20260911/primitive-residue-timing-cut.md: f6c6d80f2c8975c5cec91967c42fb493ae382bafa3749b9c23c98b795402ff82
+  provenance: gate-run
+  result: PASS
+  seconds: 0.88
+direct-s-coordinate-reduction:
+  cap_seconds: 300
+  command:
+  - python3 controller-uniform/collapsed_endgame_m3.py 4
+  - python3 controller-uniform/check_s_coordinate_reduction.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/controller-uniform/check_s_coordinate_reduction.py: d6ca3b79e26392da17f426246a621d1f4bdcb07e979c62259ce859ec9016d521
+    research/general-pq-carry-20260911/controller-uniform/collapsed_endgame_m3.py: 4cbb2f460c8c038231e75f8db89d05cc6afe7a73af9743ac0a68b914fdc79b73
+    research/general-pq-carry-20260911/s-coordinate-reduction.md: 874a826e72b13772b830939382a73b85b7a45597788af8c00d4e403598c7cc8d
+  provenance: gate-run
+  result: PASS
+  seconds: 2.74
+direct-type-one-pole-exclusion:
+  cap_seconds: 300
+  command:
+  - python3 check_type_one_pole_exclusion.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_type_one_pole_exclusion.py: dc6abc330f3717908fd3f4afe610c80e3bc72f3c39ca579784eb5ce318056d36
+    research/general-pq-carry-20260911/type-one-pole-exclusion-moving-chart.md: adb8463556e94e9ef2d02a4a62fea6dde7fc591851b4b9cf79c216f4e02f0d6c
+  provenance: gate-run
+  result: PASS
+  seconds: 2.26
+direct-uniform-chart-reduction-n5-witness:
+  cap_seconds: 300
+  command:
+  - python3 check_uniform_chart_reduction.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_uniform_chart_reduction.py: a0104398877ec339bbba08e2ffff9bd135df56fa84fa024d77fce4f83ca0ede8
+    research/general-pq-carry-20260911/uniform-chart-reduction-and-n5-witness.md: 9ea73c057d701c5344f8333b581d74ac6abce3f4b7a01c3a177d1ca8129eb227
+  provenance: gate-run
+  result: PASS
+  seconds: 49.34
+direct-uniform-two-n-emptiness:
+  cap_seconds: 300
+  command:
+  - python3 check_uniform_two_n_emptiness.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_uniform_two_n_emptiness.py: d46550911239ffbda93cd47f4821d07be440412940b38c167d360a01dbf7f594
+    research/general-pq-carry-20260911/uniform-two-n-emptiness-author-proof.md: b393f02952daf4e6d3d53b3d6c6505afafd04465f6e7f482bdc8e7ee825dff51
+  provenance: gate-run
+  result: PASS
+  seconds: 113.68
+direct-universal-left-face-slope-obstruction:
+  cap_seconds: 300
+  command:
+  - python3 check_left_face_rational_slice.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_left_face_rational_slice.py: 7e581610f2827d9a6d9de2f8ea82260a149d4953279d4d205ada58fde9ac7f74
+    research/general-pq-carry-20260911/universal-left-face-slope-obstruction.md: e01ba7d47dec3353f1b7b05cb1fa9489275f8afcf162e4242c0fb692b6ef8c36
+  provenance: gate-run
+  result: PASS
+  seconds: 0.88
+external-uniform-finite-tail-toric-charts:
+  cap_seconds: 300
+  command:
+  - python3 check_external_uniform_finite_tail.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_external_uniform_finite_tail.py: 63e8bffb57036f4b92bb532ea7e71750e1b5b4a711c946e49593c48c415bb4d6
+    research/general-pq-carry-20260911/external-uniform-finite-tail-and-toric-chart-reduction.md: b95eeaa4643c17dca807b78c643c717df1ee64668078c34968187d373cb22856
+  provenance: gate-run
+  result: PASS
+  seconds: 0.82
+finite-magnus-packet-replay:
+  cap_seconds: 300
+  command:
+  - python3 check_finite_magnus_transverse_packet.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_finite_magnus_transverse_packet.py: 83403d83dc88954c1dcaeb4d50598cbd3ef7398fcc73265c41c0d2c3911168d9
+  provenance: gate-run
+  result: PASS
+  seconds: 0.87
+operator-rank-one-gaussian-defect-bound:
+  cap_seconds: 300
+  command:
+  - python3 check_rank_one_gaussian_defect.py
+  date: '2026-09-14'
+  expect: '"status":\s*"PASS"'
+  files:
+    research/general-pq-carry-20260911/check_rank_one_gaussian_defect.py: c95e3db0e207ec0b3746e573ebe22be00f8e0d3aa1aa19289213dcbfddbf61b7
+    research/general-pq-carry-20260911/rank-one-gaussian-defect-bound.md: 565b922e7ebfed82c09270acb4235028d51a8ddbacd60f8e2426c3759b170ea2
+  provenance: gate-run
+  result: PASS
+  seconds: 1.43
+t9-m3-cas-pipeline-and-endgame-certificate:
+  cap_seconds: 300
+  command:
+  - mkdir -p $HOME/data/jc2-scratch/m3/gate
+  - python3 controller-uniform/cas-pipeline/to_msolve.py collapsed_m3n4 --char 0 --out $HOME/data/jc2-scratch/m3/gate/collapsed_m3n4_Q.ms
+    --verify --cross-check
+  - python3 controller-uniform/cas-pipeline/review_endgame_to_msolve.py --out $HOME/data/jc2-scratch/m3/gate/m3n4_review_endgame_check.ms
+    --char 0 --verify
+  - python3 controller-uniform/cas-pipeline/verify_cofactors.py formal/m3/certificates/m3n4_review_endgame_system.ms
+    formal/m3/certificates/m3n4_review_endgame_cofactors.txt
+  date: '2026-09-14'
+  expect: VERIFY PASS|CERTIFICATE VERIFIED
+  files:
+    research/general-pq-carry-20260911/controller-uniform/cas-pipeline/cas-pipeline-howto.md: 1f57943954482e8f99ae84f97c84c9e60c3c345fa0db56a78288f80396438417
+    research/general-pq-carry-20260911/controller-uniform/cas-pipeline/review_endgame_to_msolve.py: 9f799104d267d39a40b46d11788c3b2b56dc21ec4304ee1451b6311e37715d09
+    research/general-pq-carry-20260911/controller-uniform/cas-pipeline/to_msolve.py: ed2c37b107a45c1152045514430f4b812324c734b3f19caead9504ccfa7a0780
+    research/general-pq-carry-20260911/controller-uniform/cas-pipeline/verify_cofactors.py: d17a6e4c0cfe9061a092d01f20a0a77302eda7711038830c0646c0b1e44ce773
+    research/general-pq-carry-20260911/formal/m3/certificates/README.md: 469c62fd1825523f2542c70b14ebb3e7c1f51ad7fb49172013d07a9f6f0057c9
+    research/general-pq-carry-20260911/formal/m3/certificates/m3n4_review_endgame_cofactors.txt: 5a58681113ddb33b556605b98ff54584decb4725baa3418e0d4c00cf78c6a897
+    research/general-pq-carry-20260911/formal/m3/certificates/m3n4_review_endgame_system.ms: cc38564d0a895059fb0e75de1e8c36cad777cb4b53ad03da0b0ca9d4f9b27e2b
+  provenance: gate-run
+  result: PASS
+  seconds: 5.77
