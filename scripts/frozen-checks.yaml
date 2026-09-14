@@ -773,6 +773,18 @@ direct-u1-marked-laurent-normal-form:
   provenance: gate-run
   result: PASS
   seconds: 4.34
+direct-u3-h5-residual-23-necessary-conditions:
+  cap_seconds: 300
+  command:
+  - python3 check_u3_h5_residual_23.py
+  date: '2026-09-14'
+  expect: verified|PASS
+  files:
+    research/general-pq-carry-20260911/check_u3_h5_residual_23.py: 66d389f0d5bafc07b430202e042aa7e097603108a8667f3c962c2ec693dacb68
+    research/general-pq-carry-20260911/u3-h5-residual-23-gpt-6-astra-pro-20260914.md: 3722e5d80ad95347e44943366f338277ebfb4a290901433c84701ebbeb3fea8a
+  provenance: gate-run
+  result: PASS
+  seconds: 7.93
 direct-uniform-chart-reduction-n5-witness:
   cap_seconds: 300
   command:

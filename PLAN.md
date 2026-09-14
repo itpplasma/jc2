@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 21:20 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 21:55 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -536,11 +536,12 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     rational primitive on the quadratic cover; the (2,3) decision OPEN.
     Next H5 packet after review: solve the 18-row residual system, do
     not rebuild it: `packets/u3-h5-solve-23.md`, claimed 15:40 for a
-    frontier worker; delivered (U3, in Opus review 21:15: coupled
-    two-ended resonances, a strict first pole cut, (u-lambda)^16 | f_11,
-    five source-period constraints, the decision OPEN in the nonunit-b
-    strata); the decision itself: `packets/r3-h5-decide-23.md`, to start
-    after the U3 review.
+    frontier worker; delivered and reviewed CONDITIONAL-PASS 21:55
+    (direct-u3-h5-residual-23-necessary-conditions: coupled two-ended
+    resonances, a strict first pole cut, (u-lambda)^16 | f_11, five
+    source-period constraints; the decision OPEN in the nonunit-b
+    strata); the decision itself: `packets/r3-h5-decide-23.md`, ready to
+    start.
     alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
