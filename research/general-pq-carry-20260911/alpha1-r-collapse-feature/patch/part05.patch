@@ -43,12 +43,12 @@
 +* `AGENTS.md`, `PLAN.md` H3/H4, relevant `docs/proof-graph.yaml` nodes:
 +  evidence contract and the distinction between proved conditional consumers
 +  and unconstructed hypotheses.
-+diff --git a/research/general-pq-carry-20260911/check_alpha1_r_collapse.py b/research/general-pq-carry-20260911/check_alpha1_r_collapse.py
-+new file mode 100644
-+index 0000000..c75af1f
-+--- /dev/null
-++++ b/research/general-pq-carry-20260911/check_alpha1_r_collapse.py
-+@@ -0,0 +1,287 @@
+diff --git a/research/general-pq-carry-20260911/check_alpha1_r_collapse.py b/research/general-pq-carry-20260911/check_alpha1_r_collapse.py
+new file mode 100644
+index 0000000..c75af1f
+--- /dev/null
++++ b/research/general-pq-carry-20260911/check_alpha1_r_collapse.py
+@@ -0,0 +1,287 @@
 +#!/usr/bin/env python3
 +"""Exact identity/control checker for the alpha=1 r-collapse author proof.
 +
