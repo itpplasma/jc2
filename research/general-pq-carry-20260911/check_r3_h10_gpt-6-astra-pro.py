@@ -24,6 +24,21 @@ P8. Recurrence powers agree with a finite-binomial oracle. Every claimed
     vanishing is checked from definitions; no imported project checker, no
     Groebner basis, modular proof, floating-point test, or emptiness assertion.
 
+Predictions frozen BEFORE this follow-up probe:
+P10: L_e = H^(m-1)*(D*H*V'+(e-n*D)*H'*V), V=m*g_e-n*H^(n-m)*f_e.
+P11: At a simple root, the first polar coefficient of the cubic expansion
+     at order 2k is 3 E_k^2/(8H); it cannot be canceled by the half-root mode
+     when k<2D. For odd E0<4D, the source must vanish at that root.
+P12: At even E0=2r<=4D the source modulo H is
+     (3/2)*(2D-r)*H'*E_r^2, with the half-root mode also vanishing
+     modulo H at the endpoint r=2D. E0=4D is therefore excluded.
+P13: H5 labels (11,4), (13,5), (14,5) are excluded by P11/P12.
+P14: At label (8,3), the degree/Taylor bounds leave only f_0'(lambda)*g_1(lambda)
+     in [t^0]J|lambda; the e=1 equation forces g_1(lambda)=0.
+P15: Exactly four of the old 27 labels are removed, leaving 23, all p/q>=3.
+These are tests of necessary local implications, NOT a full H5 certificate.
+
+
 The finite derivative jets below are exact evaluations, not genericity proofs.
 Default deadline: 55 seconds. Requires Python 3.10+ and SymPy.
 """
@@ -218,7 +233,7 @@ def auxiliary_and_residues() -> None:
             'H5 nontrivial-character homogeneous moments have zero constants')
     require(gcd(6,3,15)==3 and 6//3==2,'H5 coefficient cover has degree two')
     for j in range(1,12):
-        require((-1)**(-j)==(1 if j%2==0 else -1),f'character of I_{j}')
+        require(S.Integer(-1)**(-j)==(1 if j%2==0 else -1),f'character of I_{j}')
     # H3 sources: independently multiply the defining binomial unit and target.
     X=S.symbols('X'); D2,D3=S.symbols('D2 D3')
     for m in [2,3,5]:
@@ -553,6 +568,81 @@ def hostile_controls() -> None:
     equal(EE**2/AA,d**13*t**14+d**-1*t**13,'nonunit-b first nonlinear tail can be polynomial')
 
 
+def followup_equality_exclusions() -> None:
+    z,d,eps=S.symbols("z d eps")
+    def eu(f,g,D,m=2,n=3):
+        return S.expand(d*jac(f,g,z,d)+D*(m*f*S.diff(g,z)-n*S.diff(f,z)*g))
+    # Independent linearization of the full polynomial Euler bracket.
+    for m,n in [(2,3),(3,5),(5,7)]:
+        H=(z-1)*(z+2)
+        for e,D in [(1,3),(7,3),(23,6)]:
+            f0=H**m; g0=H**n; f1=z+1; g1=z*z-3
+            lhs=eu(f0+d**e*f1,g0+d**e*g1,D,m,n).coeff(d,e)
+            V=m*g1-n*H**(n-m)*f1
+            rhs=H**(m-1)*(D*H*S.diff(V,z)+(e-n*D)*S.diff(H,z)*V)
+            equal(lhs,rhs,f'factorization m={m},n={n},e={e},D={D}')
+    # The root coefficient can be read independently from the binomial expansion.
+    b=S.symbols('b'); H=z-1; B=z+2
+    for k,D in [(1,3),(2,3),(3,6),(5,6)]:
+        F=H**2+d**k*B
+        unit=d**k*B/H**2
+        top=S.expand(H**3*(1+S.Rational(3,2)*unit+S.Rational(3,8)*unit**2))
+        coeff=top.coeff(d,2*k)
+        equal(S.residue(coeff,z,1),S.Rational(27,8),f'first nonzero pole k={k},D={D}')
+        require(k+2*D>2*k,f'half-root mode is strictly later k={k},D={D}')
+    # Arbitrary regular lower root deformation A is kept, including its derivative.
+    for p,q in [(11,4),(13,5)]:
+        D=6*p-15*q; E=29*p-74*q; k=(E+1)//2
+        H=z**(6-q)*(z**q-1); A=H+d*(z+2)+d**2*(z*z+1)
+        B=z+3; F=A*A+d**k*B
+        G=A**3+S.Rational(3,2)*d**k*A*B+b*d**(2*D)*A
+        equal(eu(F,G,D).coeff(d,E),0,f'odd source: previous-order cubic part ({p},{q})')
+        G+=d**E*(z+2)
+        equal(eu(F,G,D).coeff(d,E).subs(z,1),0,f'odd source: all new regular G variation killed at root ({p},{q})')
+        require(E%2==1 and E<4*D and S.diff(H,z).subs(z,1)!=0,f'odd exclusion hypotheses ({p},{q})')
+    # The even formula, including the endpoint 4D and all b=0/nonzero strata.
+    for D,r,H in [(3,5,z**3*(z**3-1)),(9,18,z*(z**5-1))]:
+        A=H+d*(z+2); B=z*z; F=A*A+d**r*B
+        G=A**3+S.Rational(3,2)*d**r*A*B+b*d**(2*D)*A
+        actual=eu(F,G,D).coeff(d,2*r)
+        want=S.Rational(3,2)*(2*D-r)*S.diff(H,z)*B**2
+        equal(S.rem(actual-want,H,z),0,f'even-source residue class D={D},r={r}')
+        if r==2*D: equal(actual.subs(z,1),0,'first resonance 4D cannot carry nonzero source')
+        else: require(actual.subs(z,1)!=0,'even pre-resonance control really permits nonzero local forcing')
+    # Bound-only source evaluation in ORIGINAL (u,t) coordinates at u=lambda.
+    p,q,D=8,3,3
+    ceil=lambda a,b:-((-a)//b)
+    kf={i:max(0,ceil(p*i-2*D,q)) for i in range(-6,13)}
+    kg={j:max(0,ceil(p*j-3*D,q)) for j in range(-9,19)}
+    terms=[]
+    for i in kf:
+        j=1-i
+        if j not in kg: continue
+        if j and kf[i]<=1 and kg[j]==0:
+            terms.append(('df*g',i,j,j))
+        if i and kf[i]==0 and kg[j]<=1:
+            terms.append(('f*dg',i,j,-i))
+    require(terms==[('df*g',0,1,1)],'only f0-prime g1 survives the source Taylor bounds at (8,3)')
+    # e=1 forms are recovered by the integer exponent map, not guessed from shape.
+    F1=[i for i in range(-6,13) if (1-2*D+p*i)%q==0 and
+        0<=(1-2*D+p*i)//q<=12+2*i]
+    G1=[i for i in range(-9,19) if (1-3*D+p*i)%q==0 and
+        0<=(1-3*D+p*i)//q<=18+2*i]
+    require(F1==[1,4,7,10],'source-defined Fhat_1 monomial grid (8,3)')
+    require(G1==[1,4,7,10,13,16],'source-defined Ghat_1 monomial grid (8,3)')
+    require(S.Rational(3)-S.Rational(1,D)==S.Rational(8,3),'e=1 homogeneous power has noninteger order at simple nonzero root')
+    h=S.symbols('h',nonzero=True); H=z**3*(z**3+h)
+    Fcoeff=S.symbols('a0:'+str(len(F1))); Fone=sum(v*z**i for v,i in zip(Fcoeff,F1))
+    Gone=S.Rational(3,2)*H*Fone
+    require(S.expand(Gone).coeff(z,1)==0,'first row forces original g_1(lambda)=0')
+    equal(eu(H**2+d*Fone,H**3+d*Gone,D).coeff(d,1),0,'independent complete first homogeneous equation')
+    labels={(p,q) for q in range(1,6) for p in range(1,16) if gcd(p,q)==1 and 2*p>5*q}
+    labels.remove((15,1))
+    cut={(8,3),(11,4),(13,5),(14,5)}
+    require(cut<=labels and len(labels-cut)==23,'exact post-follow-up label count 23')
+    require(all(p>=3*q for p,q in labels-cut),'every remaining label has slope at least three')
+
+
 def main() -> None:
     if hasattr(signal,'SIGALRM'):
         def timeout(_sig,_frame): raise TimeoutError('55-second checker deadline')
@@ -562,9 +652,10 @@ def main() -> None:
     h5_complete_moments()
     leading_and_equality_operator()
     hostile_controls()
+    followup_equality_exclusions()
     if hasattr(signal,'SIGALRM'): signal.alarm(0)
     print(f'PASS ALL: {CHECKS} exact checks; SymPy {S.__version__}; {time.monotonic()-START:.3f}s')
-    print('SCOPE: identities, necessary leading branches and fixed (5,7) equality; NOT universal emptiness.')
+    print('SCOPE: identities, necessary leading branches and four H5 branch exclusions; NOT universal emptiness.')
 
 
 if __name__=='__main__':
