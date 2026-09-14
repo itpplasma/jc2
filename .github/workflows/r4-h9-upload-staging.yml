@@ -14,20 +14,25 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Reconstruct and push exact worker files
+      - name: Merge checkpoint B and push worker branch
         shell: bash
         run: |
           set -euo pipefail
-          cat .push-r4/note.* | base64 -d > /tmp/note.md
-          cat .push-r4/checker.* | base64 -d > /tmp/checker.py
-          printf '%s  %s\n' '401a15c0de67733b57fa09801b1cb05b12dbf8ac236d527679a8b9e06f76ba55' /tmp/note.md | sha256sum -c -
-          printf '%s  %s\n' '6e00563777a7aec774d3b7d78f5c69d0ac8f51dfae4bc9cb8ba5a4fe9c434da3' /tmp/checker.py | sha256sum -c -
-          git fetch origin worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914
-          git checkout -B delivery origin/worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914
-          cp /tmp/note.md research/general-pq-carry-20260911/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914.md
-          cp /tmp/checker.py research/general-pq-carry-20260911/check_r3_h9_gpt_6_astra_pro.py
+          cat .push-r4/note.* | base64 -d > /tmp/note-suffix.md
+          cat .push-r4/checker.* | base64 -d > /tmp/checker-suffix.py
+          printf '%s  %s\n' '16e405187940cf21781421dc4a6b1cd08442bd144e86b1f3c40f07961ac66b54' /tmp/note-suffix.md | sha256sum -c -
+          printf '%s  %s\n' '48cfedd59525ae08f97076511b0570d984210d6b544f8ac5845342b2b0b76047' /tmp/checker-suffix.py | sha256sum -c -
+          target='worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914'
+          git fetch origin "$target"
+          test "$(git rev-parse FETCH_HEAD)" = '7864f4eb53640e5d051b65375b10160020f38e95'
+          git checkout -B delivery FETCH_HEAD
+          cat /tmp/note-suffix.md >> research/general-pq-carry-20260911/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914.md
+          printf '\n' >> research/general-pq-carry-20260911/check_r3_h9_gpt_6_astra_pro.py
+          cat /tmp/checker-suffix.py >> research/general-pq-carry-20260911/check_r3_h9_gpt_6_astra_pro.py
+          python3 research/general-pq-carry-20260911/check_r3_h9_gpt_6_astra_pro.py | tee /tmp/r4-h9-check.log
+          grep -q 'CHECKPOINT 3:' /tmp/r4-h9-check.log
           git config user.name 'R4 H9 worker'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add research/general-pq-carry-20260911/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914.md research/general-pq-carry-20260911/check_r3_h9_gpt_6_astra_pro.py
           git commit -m 'R4 H9: simple-root Laurent source gap and H5 decision' -m 'Claude-Session: https://claude.ai/code/session_01VfzLkUZF391YGr3T9pj2VD'
-          git push origin HEAD:worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914
+          git push origin HEAD:"$target"
