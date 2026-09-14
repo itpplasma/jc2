@@ -7,6 +7,18 @@ Opus, `h2ii-general-m-endgame-opus-20260914.md`, unmodified) `git cherry-pick
 3737539 d6e0136`, both applied cleanly, files unmodified.
 
 **Status: OPEN, computational. No universal or fixed-(m,n) emptiness claim.**
+Reviewed 14 September (GPT Luna, max effort; log
+`controller-uniform/reviews/h2ii-family-certs-sonnet.md`): CONDITIONAL-PASS
+as an exact cascade on the explicitly relaxed finite coefficient SUPERSYSTEM
+(T_0 quadratic and free, all D_j coefficients independent, the D-E
+triangular relation, F_0 polynomiality, the shared top-coefficient ties and
+descent not imposed), under r-collapse and Proposition 5.2 of the Opus
+endgame note (reviewed and integrated on `main` after this worktree was
+cut); every "EXACT" below is to be read as "exact for that supersystem":
+a stall is evidence about the true constrained system, never emptiness or
+non-emptiness; "the k=j term alone reaches hi_j" is an upper bound
+deg D_j <= hi_j, not an attainment proof. Scope corrections applied at
+integration.
 This note extends the tool of `controller-uniform/cascade/cascade-howto.md`
 (T9, on `main`) from the audited m=3 collapsed family to the general-m
 "generic mode" for the first time on a real target: (m,n) = (5,7) and

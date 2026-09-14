@@ -727,6 +727,21 @@ t9-cascade-elimination-transcripts:
   provenance: gate-run
   result: PASS
   seconds: 262.81
+t9-family-cascade-supersystem-stalls:
+  cap_seconds: 600
+  command:
+  - python3 check_h2ii_family_cascade_certificates.py
+  date: '2026-09-14'
+  expect: ALL PASS|PASS
+  files:
+    research/general-pq-carry-20260911/check_h2ii_family_cascade_certificates.py: c452db8627bb74e80dcbefd762ed92321e74b14c7fd42f749234a746cc5d8836
+    research/general-pq-carry-20260911/controller-uniform/cascade/transcripts/generic_m5_n7_kappa0_res.json: 7d572da035d636a3f62ca91a75e1e42fae8b60295a67945c4ab3c9d1e0c1c7c3
+    research/general-pq-carry-20260911/controller-uniform/cascade/transcripts/generic_m5_n7_res.json: 2be2d24ab45268c54cfd7e8de45ed9f1d171f0a64e5b748cf1cb21db968be41f
+    research/general-pq-carry-20260911/controller-uniform/cascade/transcripts/generic_m7_n10_res.json: b0a02151c0086098cb3d4e1f47fc2326f878e79662ecf7c05a2ab9c5f575d5be
+    research/general-pq-carry-20260911/h2ii-family-cascade-certificates-sonnet-20260914.md: 188b563f9b64f350e16916f6420a6352a411c360164f9476613db93671c3eb13
+  provenance: gate-run
+  result: PASS
+  seconds: 87.24
 t9-m3-cas-pipeline-and-endgame-certificate:
   cap_seconds: 300
   command:

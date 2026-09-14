@@ -911,3 +911,22 @@ direct-h4-descent-ring-adapted-chart); the H4 blocker stays CONDITIONAL on
 excluding the alpha=1, g=1 strata with Kummer degree 1 < h < p,
 h | gcd(p,q) (corner theory, R2/H6); the h = p family of the
 horizontal-corner note shows the ODE alone cannot do it.
+
+## h2ii-family-cascade-certificates-sonnet-20260914.md and h2i-rcollapse-m5n7-sonnet-20260914.md
+
+14 September 2026. (a) Family cascade supersystem stalls (Sonnet,
+computational): GPT Luna CONDITIONAL-PASS as an exact cascade on the
+relaxed finite supersystem under r-collapse (log
+`controller-uniform/reviews/h2ii-family-certs-sonnet.md`); scope
+corrections applied at integration ("EXACT" = exact for the supersystem;
+the stall is evidence only). Graph node t9-family-cascade-supersystem-stalls;
+no status promoted. (b) r-collapse at (5,7) (Sonnet): FAIL (log
+`controller-uniform/reviews/h2i-m5n7-sonnet.md`): the shifted root form is
+cited without stating the shear and its transport of the remainder slice
+space; the weighted face of G is extracted from A^n + (n/m) A^{n-m} E
+without proving that the projection commutes with weighted leading
+extraction; Lemma A, Lemma B and the weighted Euler calculation accepted.
+The note stays in the worktree (not integrated); its findings (the
+coupled Euler relation m H K' - n H' K = 0, the 148-coefficient
+principal-pole issue) and the review were forwarded to the Opus worker on
+the uniform family r-collapse, which is the escalation.

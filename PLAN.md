@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 13:10 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 13:20 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -193,6 +193,17 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     the leading-order review) and fixed-case cascade certificates of the
     residual systems at (5,7), (7,10), (9,13) (Sonnet); every attempt
     reviewed by GPT Luna before integration; end expected today.
+    13:20: (i) Sonnet at (5,7) OPEN, review FAIL (the shifted root form
+    cited without the shear; face(G) extraction unproved); its findings
+    (the m=3 cuts rely on n-m=1; at n-m>=2 G's own correction enters
+    through a coupled Euler relation m H K' - n H' K = 0; the
+    principal-pole lemma must dominate 148 remainder coefficients at
+    m=5) went to the Opus worker on the uniform family statement, still
+    running. (ii) cascade supersystems at (5,7) and (7,10) STALL at v^-5
+    of the row I_2 with the equality-order equation explicit (reviewed,
+    integrated as t9-family-cascade-supersystem-stalls, evidence only);
+    the Opus equality-order worker has them; (9,13) and the mod-p probes
+    on the clusters.
     Status (chris, 14 Sep 10:35; replaces 08:58 and 09:40): (ii) worker
     ladder (Sonnet, then Opus, then Fable on failure; every attempt
     reviewed by GPT Luna at max effort before integration). 11:50: the
