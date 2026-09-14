@@ -11,7 +11,7 @@ TERMINAL: exclude every mixed contact/noncontact divisor under these hypotheses.
 ESTABLISHED: the reviewed parent/C1/C2 inputs below, with no all-degree
   inference from a finite scan. This checkpoint proves source jets, a
   distinct-root budget, an exact weighted residue law, and the mixed
-  two-nonzero-location exclusion at m=0 for arbitrary multiplicities.
+  two-nonzero-location exclusion in BOTH m strata, at all multiplicities.
 FIRST GAP: a global contradiction for an arbitrary complex mixed divisor.
 FALSIFIER: a complete normalized solution, or a failed displayed identity.
 FORBIDDEN: ordinary residue counts that discard q-jets; assuming q real;
@@ -221,6 +221,68 @@ For n>=1, since F0>=1 and gamma<1,
 For n=0 the weight is just w0 and
 F0 gamma^2/delta=36/(F0+6)<=36/7<8=4E0.
 Both contradict (3.2). This excludes the simple-A alternative too. QED.
+
+## 4. Two nonzero root locations: m!=0 (AUTHOR PROOF)
+
+**Theorem.** No mixed solution has q=(y-alpha)^e(y-beta)^f,
+where alpha is a contact, beta a noncontact, alpha*beta*(alpha-beta)!=0,
+and e,f>=1. Indeed q'(0)=0 gives beta/alpha=-f/e. Scale alpha=1;
+put r=e/f, v=e/(e+f), and p=q/m=(1-y)^e(1+r y)^f.
+The two root locations are now real, by the normalization rather than an
+assumption. Let delta=0 for regular beta and delta=1 for simple-A beta.
+
+The positive principal-part expansions at y=1 are
+
+ P=PP_1(1/p^2)=sum_(j=1)^(2e) c_j/(1-y)^j,
+ c_j=(1+r)^(-2f) binom(2f+2e-j-1,2e-j) v^(2e-j),
+ Q=PP_1(1/(yp))=sum_(j=1)^e d_j/(1-y)^j,
+ d_j=(1+r)^(-f) sum_(l=0)^(e-j) binom(f+l-1,l)v^l.
+
+All c_j,d_j are strictly positive. Properness and (0.1) determine T exactly:
+
+ T=-B0 P+Q+2e/(1-y)+delta/(y+f/e), B0=2b/(3m^2).
+
+Write P0=P(0), P1=P'(0), Q0=Q(0), Q1=Q'(0). The two necessary source
+conditions from section 1, T(0)=T'(0)=0, give
+
+ B0 P0=Q0+2e+delta*r, B0 P1=Q1+2e-delta*r^2.
+
+Since Q1/Q0>=1, their quotient forces
+
+ P1/P0=(Q1+2e-delta*r^2)/(Q0+2e+delta*r)<=Q1/Q0.         (4.1)
+
+We prove the strict reverse inequality for EVERY positive integer e,f.
+For 1<=j<=e put n=e-j and, ignoring constants independent of n, write
+
+ C_n=binom(2f+e+n-1,e+n)v^(e+n),
+ D_n=sum_(l=0)^n a_l, a_l=binom(f+l-1,l)v^l.
+
+For 0<=n<=e-2, let rho=C_(n+1)/C_n=v(2f+e+n)/(e+n+1).
+If rho<=1, then D_(n+1)/D_n>1>=rho. Otherwise
+
+ rho-1=[f(e-n-1)-e]/[(e+f)(e+n+1)]>0,
+ r_a=a_(n+1)/a_n=v(f+n)/(n+1)>rho>1.
+
+The latter strict inequality follows by subtracting the two displayed
+ratios: its numerator is v[f(e-n-1)-e]. The ratios a_l/a_(l-1)
+are nonincreasing in l, since f>=1, and hence are >=r_a for l<=n+1.
+A finite geometric sum gives D_n<a_(n+1)/(r_a-1), so again
+D_(n+1)/D_n>r_a>rho. Thus C_n/D_n strictly decreases with n,
+and c_j/d_j strictly increases with j on 1<=j<=e.
+
+The elementary covariance identity
+
+ (sum j c_j)(sum d_j)-(sum c_j)(sum j d_j)
+   =sum_(i<j) (j-i)(c_j d_i-c_i d_j)>=0
+
+(on 1<=i,j<=e) shows that the conditional c-weighted mean of j on
+1,...,e is at least the d-weighted mean. There is also strictly positive
+c-weight at every j=e+1,...,2e. Therefore P1/P0>Q1/Q0, including e=1
+when the conditional means are both 1. This contradicts (4.1). QED.
+
+Sections 3 and 4 exclude every mixed divisor supported on exactly TWO
+nonzero root locations, at arbitrary multiplicities and both leading roots.
+They do not assert that a general mixed divisor has two locations.
 
 ## First gap
 

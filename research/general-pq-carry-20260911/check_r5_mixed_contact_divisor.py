@@ -6,6 +6,8 @@ Additional predictions: full contact principal parts, exact contact order
 4e-1 at m=0, the distinct-root budget, and the weighted residue law.
 Two-point m=0 predictions: the real-root quadratic, the nonnegative square,
 the Jacobi energy eigenvalues and the strict weighted-moment contradiction.
+Two-point m!=0 predictions: binomial principal parts, strict coefficient
+mean domination and inconsistency of BOTH source equations.
 Finite examples are regressions, never all-degree certificates. No Groebner
 basis, external data, or long-running CAS. Run with Python 3 and SymPy.
 """
@@ -187,6 +189,42 @@ def two_point_m0():
             integral = sum(c/S.Integer(p[0]+1) for p,c in integrand.terms())
             check(f'regular two-point sign e={e}, f={f}, alpha={alpha}',integral<0)
 
+def two_point_m_nonzero():
+    e,f,n = S.symbols('e f n', integer=True, positive=True)
+    v = e/(e+f)
+    rho = v*(2*f+e+n)/(e+n+1)
+    ra = v*(f+n)/(n+1)
+    zero('all-e/f ratio difference from one',
+         rho-1-(f*(e-n-1)-e)/((e+f)*(e+n+1)))
+    zero('all-e/f consecutive ratio difference',
+         ra-rho-v*(f*(e-n-1)-e)/((n+1)*(e+n+1)))
+    for ee in range(1,10):
+        for ff in (1,2,3,7,12):
+            r = S.Rational(ee,ff)
+            vv = S.Rational(ee,ee+ff)
+            cc = [(1+r)**(-2*ff)*S.binomial(2*ff+2*ee-j-1,2*ee-j)*vv**(2*ee-j)
+                  for j in range(1,2*ee+1)]
+            dd = [(1+r)**(-ff)*sum(S.binomial(ff+l-1,l)*vv**l for l in range(ee-j+1))
+                  for j in range(1,ee+1)]
+            P0,P1 = sum(cc),sum((j+1)*c for j,c in enumerate(cc))
+            Q0,Q1 = sum(dd),sum((j+1)*d for j,d in enumerate(dd))
+            check(f'positive PP mean domination e={ee}, f={ff}', P1*Q0>P0*Q1)
+            check(f'likelihood ratios e={ee}, f={ff}',
+                  all(cc[j]*dd[j-1]>cc[j-1]*dd[j] for j in range(1,ee)))
+            for delta in (0,1):
+                B0 = (Q0+2*ee+delta*r)/P0
+                check(f'source derivative contradiction e={ee}, f={ff}, delta={delta}',
+                      -B0*P1+Q1+2*ee-delta*r*r<0)
+            if ee<=3 and ff<=3:
+                p=(1-y)**ee*(1+r*y)**ff
+                PP=sum(c/(1-y)**(j+1) for j,c in enumerate(cc))
+                QQ=sum(d/(1-y)**(j+1) for j,d in enumerate(dd))
+                zero(f'PP square independent Taylor e={ee}, f={ff}',
+                     principal_part(1/(p*p),y,1,2*ee)-PP)
+                zero(f'PP linear independent Taylor e={ee}, f={ff}',
+                     principal_part(1/(y*p),y,1,ee)-QQ)
+                zero(f'exact two-root source normalization e={ee}, f={ff}',S.diff(p,y).subs(y,0))
+
 def controls():
     m = S.symbols('m')
     q = y**3+m
@@ -207,6 +245,7 @@ def main():
     contacts()
     profile_residues()
     two_point_m0()
+    two_point_m_nonzero()
     controls()
     elapsed = time.monotonic()-START
     print(f'SUMMARY: {PASSES} PASS, {len(FAILURES)} FAIL, {elapsed:.3f} seconds')
