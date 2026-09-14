@@ -307,13 +307,13 @@ H4. Owner: uniform statement chris, now (no run data); the thirteen
     Status (chris, 14 Sep 10:35; replaces 09:40): Sonnet attempt OPEN,
     review FAIL: the chart coefficient C(y) = y^beta was assumed (the
     Delta=3 note allows any monic C, x = (r w^beta - Bt(w))/Ct(w)), and
-    the descent ring of the shifted chart is C[x,y] ∩ C[r,w], at d=4 the
+    the descent ring of the shifted chart is C[x,y] cap C[r,w], at d=4 the
     ring A = C[r, rw, w(c+rw), w^2(c+rw)] of descent-versus-boundary-cusp,
     not the monomial semigroup (P = x pulls back to c w^2 + r w^3).
     Accepted: the semigroup theorem for pure monomial charts including
     C-fold covers, and the integral-closure transfer lemma under
     v(x), v(R) >= 0. Opus (10:40): AUTHOR PROOF for the ring, review
-    running: C[x,y] ∩ C[r,w,w^-1] = C[x C_0(y), y] with C = y^mu C_0,
+    running: C[x,y] cap C[r,w,w^-1] = C[x C_0(y), y] with C = y^mu C_0,
     C_0(0) != 0, the w-adic valuation monomial with weights (mu,1) in
     x' = r u^mu, u = 1/y; the descent ring A = C[g_0..g_mu] with
     g_k = r w^k - [w^k B(1/w)]_{>=0} (at d=4 exactly the cusp note's A;
@@ -322,7 +322,7 @@ H4. Owner: uniform statement chris, now (no run data); the thirteen
     at d=4 but not for alpha=1, g=1 beyond d=4: that is H4's first gap
     as a blocker, now a corner-theory (R2/H6) question, with the
     dichotomy pure edge or Laurent chart (H5 type); alpha > 1 stated as
-    the Laurent system in C[S ∩ {j >= -3p/2}], g=2, even p. Review
+    the Laurent system in C[S cap {j >= -3p/2}], g=2, even p. Review
     (12:00) FAIL on citation scope only (Theorems 1-3 and Proposition 4
     judged proved in full): the delta-three premise was unaudited (now
     audited at face scope, 12:20), the g=1 stratum was misread (the
