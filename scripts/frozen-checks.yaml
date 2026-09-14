@@ -409,6 +409,18 @@ direct-h2ii-family-equality-endgame:
   provenance: gate-run
   result: PASS
   seconds: 10.11
+direct-h2ii-family-pivots-uniform:
+  cap_seconds: 300
+  command:
+  - python3 check_h2ii_family_uniform_fable.py
+  date: '2026-09-14'
+  expect: 0 failures
+  files:
+    research/general-pq-carry-20260911/check_h2ii_family_uniform_fable.py: fce248c85efaeb54d68a1478f02641f30ec0985cd60ec3720efa86004df34aeb
+    research/general-pq-carry-20260911/h2ii-family-uniform-fable-20260914.md: e6e2ffdc3af4653d22a9db35ddfefe94890872089a6d9a38eedcb43694b6ff5d
+  provenance: gate-run
+  result: PASS
+  seconds: 6.03
 direct-h2ii-general-m-endgame-leading-order:
   cap_seconds: 300
   command:
@@ -454,6 +466,30 @@ direct-h4-descent-ring-adapted-chart:
   provenance: gate-run
   result: PASS
   seconds: 4.81
+direct-h5-laurent-d6-reduction:
+  cap_seconds: 300
+  command:
+  - python3 check_h5_laurent_d6.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_h5_laurent_d6.py: 1646030922ac5885b543415c8ccade806055b86521e53964a1e51e3af2ffee4c
+    research/general-pq-carry-20260911/h5-laurent-d6-gpt-6-astra-pro-20260914.md: 1df7fe72fbf320cf014840f5cc85ab0df9f65b01d603dedb285207a20fb79725
+  provenance: gate-run
+  result: PASS
+  seconds: 3.32
+direct-h6-marked-laurent-atlas:
+  cap_seconds: 300
+  command:
+  - python3 check_h6_uniform_coverage.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_h6_uniform_coverage.py: 9ab801bbc4e1fee40fd52148f2c66a4a984a1f00e43282bf9b97e9484e9aca5b
+    research/general-pq-carry-20260911/h6-uniform-coverage-astra-20260914.md: 0175cd9a49c4de9eeae4469cd2ff4bcd9afc84d109bcad71a423b260ad00fd6e
+  provenance: gate-run
+  result: PASS
+  seconds: 7.08
 direct-horizontal-corner-contact:
   cap_seconds: 300
   command:
@@ -716,6 +752,22 @@ finite-magnus-packet-replay:
   provenance: gate-run
   result: PASS
   seconds: 0.87
+obstruction-g1-character-localization:
+  cap_seconds: 300
+  command:
+  - python3 check_g1_character_derham.py
+  - python3 oracle_g1_character_derham.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_g1_character_derham.py: 7620f839122c71fc6eeb16c0c2478d93459999d9376fdb218b542be962a7d8b0
+    research/general-pq-carry-20260911/g1-character-derham-global-obstruction.md: db73d10a98413d0f306462c5d602b6fec2e136b706fafbe0662b4d6cea154521
+    research/general-pq-carry-20260911/g1-character-derham-predictions.md: fee49afbad96cd8b96cb620bd5fa60ce0d459567f48959fce75e16181c6b5b9b
+    research/general-pq-carry-20260911/g1-character-derham-self-review.md: 40a10434300f9b613f6d3bb42286559f1db8c188b1b109e37c5a10677a4526b9
+    research/general-pq-carry-20260911/oracle_g1_character_derham.py: f00fe871a386cb9cef438395eb6b7570ccad39c0dd7e311f1fd4a0ed7464a090
+  provenance: gate-run
+  result: PASS
+  seconds: 14.24
 operator-rank-one-gaussian-defect-bound:
   cap_seconds: 300
   command:
