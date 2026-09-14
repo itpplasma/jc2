@@ -344,3 +344,162 @@ Proof. The formal implicit function theorem gives the unique critical point x_c(
 where omega is a unit. In particular q_3 is a unit, q_1(0)=a(0)=0, and neither a nor q_1 is zero. Let ell=ord_s(a), t=ord_s(q_1); the first row gives ell+t=11, ell,t>=1. If ell<t, the second row has the unique nonzero lowest term 3a*q_3. If t<ell, its unique lowest term is (12-2t)q_1 unless t=6; but then ell=5 contradicts t<ell. Equality ell=t contradicts 2ell=11. Each case is impossible. This proves the lemma, including all zero strata.
 
 Prediction and checks: differentiation reconstructs (17)-(18); all ten possible positive valuation pairs fail. Controls with zero source, with the cubic leading term missing, with even source exponent 10, and with source exponent 13 survive exactly as predicted. The original reviewed checker is byte-for-byte retained; this appended block can be imported and run alone as `r4_morse_obstruction()`. No full-system decision is asserted by this checkpoint alone.
+
+## 9. R4 continuation: a local lifting obstruction (AUTHOR PROOF, unreviewed)
+
+Hypotheses in this section are purely local and characteristic zero. Write
+N(D,A,r) for a pair X in s^(-D) C[[s,t]], Y in s^(-3D/2) C[[s,t]],
+D positive even, A,r positive integers, whose first s-coefficients have
+t-orders 2r and 3r, respectively, and J_(s,t)(X,Y)=-eta*s^(-A-1), eta!=0.
+All leading units are arbitrary and nonzero. This is an actual formal-pair
+hypothesis, not just an equation between its leading angular forms.
+**Lemma:** N(6,2,r) is impossible for r=2,3,4,5. The proof below also excludes
+N(2,1,2), N(6,4,1), N(4,3,1), and N(2,2,1).
+
+Working packet for this continuation: TERMINAL CLAIM remains the fixed H5
+system of (1)-(2). ESTABLISHED: both R3 Opus reviews on main, especially the
+second review's exact-order-27 theorem and its warning about angular lifts.
+FIRST GAP addressed: whether a repeated nonzero root of that face can lift
+to an actual pair. FALSIFIER: any N(6,2,r), 2<=r<=5, or an omitted source-hit
+face. FORBIDDEN: assuming homothety or a square face AT source equality;
+dropping the exponent lattice after ramification; excluding the angular
+control by its first face alone. CHECK: appended local graph and derivative
+oracles, including a genuine source-equality control that must survive.
+
+### 9.1. Strict-source edges and the separate source-equality test
+
+Use weights wt(s)=1, wt(t)=w>0 and record a monomial as (L,K)=t^L s^K.
+For small w the vertices are (2r,-D) and (3r,-3D/2). While both leading
+t-degrees are positive and both weights p,q are negative, the Jacobian
+requires p+q<=w-A. On an interval of monomial first forms, equality cannot
+supply a constant in t: the bracket is either zero or has positive t-degree.
+Thus its coefficient vanishes and K*J=L*H. Continuity propagates q=3p/2
+until a source-equality face or a t-degree-zero exit. The weights cannot
+reach zero at w<A, since p+q<=w-A<0. At a STRICT-source edge the first
+bracket vanishes; its rational first forms satisfy g^2=constant*f^3.
+Thus f is a square and every reached vertex (L,K) has L,K even.
+
+Before an exit, K is among -D,-D+2,...,-2, L is among 2,4,...,2r, and edges
+have l<L, k>K with strictly INCREASING slopes w=(k-K)/(L-l). This is a
+finite lattice even for arbitrary formal series: negative weight and
+nonnegative t-exponents imply K<0. A path must either reach l=0 with k<0,
+or end with K+A*L<=0 as w approaches A. No other exit before A is allowed.
+
+For an edge put w=b/a in lowest terms, d=-a*K-b*L, C=a*A-b. Require
+0<w<A, d>0 and 5d>2C (STRICT source). Substitution s=tau^a,t=tau^b z gives
+J=-a*eta*tau^(-C-1). The complete commuting-subtraction argument of section
+2, now with source exponent -C-1, gives a rational coefficient phi at order
+d-C and a polynomial R=f*phi satisfying
+
+    d R' - C (f'/f) R = a*eta.                           (L1)
+
+Indeed the first source equation is d f phi'+(d-C)f'phi=a*eta. At a root
+of f of multiplicity e, a pole of phi of order q>=e has nonzero coefficient
+d*(e*(1-C/d)-q); away from f=0 the derivative excludes a pole. Thus R is
+polynomial, vanishes simply at EVERY root of f, and (C/d)*e!=1 there.
+If f has at least two distinct roots, n=deg R=L*C/d is an integer at least
+the root count; averaging by a-th roots of unity gives n=1 mod a, exactly
+as in section 2. A root at zero is not needed for this argument.
+If f has just ONE root, it is nonzero on these nonmonomial faces, a=1,
+f=constant*(z-beta)^L, beta!=0. In this case a degree-one R is permitted:
+(L1) is soluble exactly when L*C/d!=1. This exception is retained.
+
+Explicitly f=constant*z^l Q(z^a)^2, Q(0)!=0, deg Q=(L-l)/(2a).
+Every partition of deg Q into positive root multiplicities v_i is tested.
+With N=int(l>0)+a*(number of parts) and n=L*C/d, the necessary tests are:
+N=1: n!=1; N>=2: n is an integer, n>=N, n=1 mod a,
+C*l!=d when l>0, and 2*C*v_i!=d for every i. These include all zero strata.
+
+One MUST separately exclude an edge where 5d=2C, since f need not then be
+a square. At a current positive vertex (L,K), the possible source hit is
+
+    w_* = (-5K-2A)/(5L-2) = b/a in lowest terms.           (L2)
+
+At that weight all F-face exponents satisfy i=L mod a and all G-face
+exponents satisfy j=3L/2 mod a. If (L mod a)+(3L/2 mod a)>=2, every term
+of their bracket has positive z-degree, so a nonzero constant source is
+impossible EVEN WITHOUT homothety at the face. This tests the integer
+lattice of the current chart, not a freely enlarged ramified lattice.
+
+### 9.2. Complete finite certificate and nonzero-root recursion
+
+Here are ALL first edges permitted by (L1); entries are (l,k; slope).
+An entry is necessary, not an assertion that a face or lift exists.
+
+| (D,A,r) | first edges | necessary outcome |
+|---|---|---|
+| (6,2,2) | (0,-2;1) | N(2,1,2) at its nonzero root |
+| (6,2,3) | (0,-2;2/3) | N(6,4,1) at any nonzero root |
+| (6,2,4) | (2,-2;2/3) | no further path |
+| (6,2,5) | (2,-2;1/2), (6,-4;1/2) | no further path |
+| (2,1,2) | none | impossible |
+| (6,4,1) | (0,-4;1), (0,-2;2) | N(4,3,1) or N(2,2,1) |
+| (4,3,1) | (0,-2;1) | N(2,2,1) |
+| (2,2,1) | none | impossible |
+
+For complete reproducibility, the source-hit checks at every reachable
+positive vertex are listed as (A,L,K; w_*; least i,least j):
+(2,4,-6;13/9;4,6), (2,6,-6;13/14;6,9),
+(2,8,-6;13/19;8,12), (2,10,-6;13/24;10,15),
+(2,2,-2;3/4;2,3), (2,6,-4;4/7;6,2),
+(1,4,-2;4/9;4,6), (4,2,-6;11/4;2,3), (3,2,-4;7/4;2,3).
+All have i+j>=2. At (2,-2) no larger negative even K remains. At (6,-4)
+the only candidate continuation to (2,-2) has slope 1/2, EQUAL to the
+incoming slope, so is part of the already tested first face, not a new edge.
+No terminal vertex K+A*L<=0 is reached on the two dead-end paths.
+The checker exhausts 106 candidate transitions twice, by rational slopes
+and partitions, and independently by integer determinants and ordered
+compositions; recursive and iterative path enumeration agree.
+
+It remains to justify the recursive exits rather than discard them.
+At (6,2,2)'s exit f=constant*(z-beta)^4, beta!=0. At (6,2,3)'s exit
+f=constant*(z^3-beta)^2, beta!=0, whose three nonzero roots are simple in
+its square root. At each r=1 exit the face is a translated square.
+Re-center at any indicated NONZERO root by s=tau^a,t=tau^b(z0+T).
+The determinant and first pole give the new local data
+
+    (D_new,A_new,r_new)=(aD-2br, aA-b, r_new).             (L3)
+
+All coefficients lie in the new formal ring; the source constant becomes
+a*eta!=0. For the respective exits, (a,b) is (1,1), (3,2), (1,1) or
+(1,2), and (1,1). These give exactly the states in the table. We never
+iterate after forgetting a mark at a ramified ZERO root. At nonzero roots
+we may forget extra deck relations, because impossibility is proved for
+the larger local class N itself. Backward induction from the two empty
+bottom states proves every impossibility claimed in the lemma.
+
+### 9.3. Checks, controls, and scope of this checkpoint
+
+The appended layer passes 48 checks in 0.39 seconds (SymPy 1.14.0).
+The 331-line reviewed note and 251-line reviewed checker are retained
+byte-for-byte (Git blobs 7da54680d9f9670d499adde5b4cecadc74d7afa6 and
+04cc17f8b2ac6b6eaee658963cc700cddff8352d). This run exercised the appended
+layer; it did NOT rerun the old 144-check baseline or repository-wide gate.
+The full checker still runs its pinned old baseline and now appends these
+cases under the remaining portion of its 55-second deadline. No heavy CAS.
+
+A load-bearing NEW control is X=s^-2*t^2+s^-1,
+Y=s^-3*t^3+(3/2)*s^-2*t. Its Jacobian is -(3/2)*s^-4, so N(2,3,1)
+EXISTS. Its source-hit slope is 1/2 and the least exponents are 0 and 1;
+(L2) correctly does NOT exclude it. Thus neither arbitrary ramified
+regularity nor a blanket repeated-root rule is being assumed. The old
+h=z(z-1)^5 angular source control still passes (5); only an ACTUAL lift
+would require the now-excluded N(6,2,5). Zero-Jacobian compositions and
+Abhyankar's nonconstant-Jacobian example remain outside eta!=0 with the
+specified monomial source. Other hostile controls retain exactly their
+scope failures described above; their historical scripts were not rerun.
+
+Prediction differences: an exploratory over-broad simple-root obstruction
+was rejected by the explicit N(2,3,1) control; the final statement is ONLY
+the eight finite states in the table. In the executable determinant check,
+`powsimp` did not reduce an identically zero symbolic exponent expression;
+`simplify` did, with no formula or prediction change. The normalized angular
+resultant explored earlier is NOT used in this proof or its certificate.
+No independent model referee has reviewed this continuation. This local
+lemma is AUTHOR PROOF, not a repository promotion. Its application to the
+whole H5 order-27 face is the next checkpoint.
+
+Reconciliation: commit 7fa1b736fb4a7dbb62d911e0649d2082623fb442
+advanced this same worker branch during the run. Its section 8 and checker
+are preserved unchanged. Section 9 is independent and does not invoke the
+Morse obstruction. The rejected non-fast-forward update was not forced.

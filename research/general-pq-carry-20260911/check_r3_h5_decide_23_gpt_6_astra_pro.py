@@ -296,3 +296,183 @@ if __name__=='__main__':
     r4_morse_obstruction()
     if hasattr(signal,'SIGALRM'):signal.alarm(0)
     print(f'PASS R4 Morse checkpoint; {COUNT} combined checks in {time.monotonic()-START:.2f}s; AUTHOR PROOF, unreviewed.',flush=True)
+
+# R4 checkpoint: local lifting obstruction, appended to reviewed R3 checker.
+# Predictions BEFORE these computations: for local data (D,A,r)=(6,2,r),
+# r=2,3 have only the exits listed below; r=4,5 have no terminal path.
+# The exits recurse to (2,1,2), (6,4,1), (4,3,1), (2,2,1), all impossible.
+# Source-hit faces must be checked separately, not assumed square.
+# The exact control (2,3,1) MUST escape that check and have nonzero source.
+# No rational Groebner basis, numerical computation, or omitted zero stratum.
+
+def r4_local_lifting_obstruction():
+    from fractions import Fraction
+    from functools import lru_cache
+    import math
+    import sympy as sp
+    Q=Fraction
+    z,s,t=sp.symbols('z s t')
+    @lru_cache(None)
+    def pp(n,cap):
+        if n==0:return ((),)
+        return tuple((j,)+q for j in range(min(n,cap),0,-1) for q in pp(n-j,j))
+    def rule1(A,L,K,l,k):
+        w=Q(k-K,L-l)
+        if not 0<w<A:return None
+        a,b=w.denominator,w.numerator
+        D=-a*K-b*L; AA=a*A-b
+        if D<=0 or 5*D<=2*AA or (L-l)%(2*a):return None
+        n=Q(L*AA,D); shapes=[]
+        for q in pp((L-l)//(2*a),(L-l)//(2*a)):
+            roots=(1 if l else 0)+a*len(q)
+            if roots==1:
+                if n!=1:shapes.append(q)
+            elif (n.denominator==1 and n>=roots and (n-1)%a==0
+                  and (not l or n*l!=L) and all(2*n*j!=L for j in q)):
+                shapes.append(q)
+        return (w,tuple(shapes)) if shapes else None
+    def compositions(n):
+        if n==0:return [()]
+        ans=[]
+        for mask in range(1 << (n-1)):
+            out=[]; run=1
+            for j in range(n-1):
+                if mask & (1 << j):out.append(run);run=1
+                else:run+=1
+            out.append(run);ans.append(tuple(out))
+        return ans
+    def rule2(A,L,K,l,k):
+        dx,dy=L-l,k-K
+        gg=math.gcd(dx,dy); a,b=dx//gg,dy//gg
+        DD=-K*a-L*b; AA=A*a-b
+        if b<=0 or AA<=0 or DD<=0 or 5*DD<=2*AA or dx%(2*a):return None
+        kept=set(); num=L*AA
+        for q in compositions(dx//(2*a)):
+            count=int(l>0)+a*len(q)
+            if count==1:
+                good=num!=DD
+            else:
+                good=(num%DD==0 and num>=DD*count and
+                      (num-DD)%(DD*a)==0 and (l==0 or AA*l!=DD)
+                      and all(AA*2*x!=DD for x in q))
+            if good:kept.add(tuple(sorted(q,reverse=True)))
+        return (Q(dy,dx),tuple(sorted(kept,reverse=True))) if kept else None
+    expected={
+        (6,2,2): [((4,-6),(0,-2))],
+        (6,2,3): [((6,-6),(0,-2))],
+        (6,2,4): [], (6,2,5): [], (2,1,2): [],
+        (6,4,1): [((2,-6),(0,-4)),((2,-6),(0,-2))],
+        (4,3,1): [((2,-4),(0,-2))], (2,2,1): [],
+    }
+    first_expected={
+        (6,2,2):[(0,-2,Q(1))], (6,2,3):[(0,-2,Q(2,3))],
+        (6,2,4):[(2,-2,Q(2,3))],
+        (6,2,5):[(2,-2,Q(1,2)),(6,-4,Q(1,2))],
+        (2,1,2):[], (6,4,1):[(0,-4,Q(1)),(0,-2,Q(2))],
+        (4,3,1):[(0,-2,Q(1))], (2,2,1):[],
+    }
+    barriers=set(); total=0
+    for state in expected:
+        D,A,r=state
+        vertices=[(L,K) for L in range(0,2*r+1,2) for K in range(-D,0,2)]
+        e1={};e2={}
+        for L,K in vertices:
+            for l,k in vertices:
+                if l>=L or k<=K:continue
+                total+=1
+                x=rule1(A,L,K,l,k); y=rule2(A,L,K,l,k)
+                assert x==y,(state,L,K,l,k,x,y)
+                if x:e1[L,K,l,k]=x
+                if y:e2[L,K,l,k]=y
+        def walk(L,K,lower):
+            if L==0 or K+A*L<=0:return [((L,K),)]
+            hit=Q(-5*K-2*A,5*L-2)
+            assert hit>lower and hit<A and K+hit*L<0,(state,L,K,lower,hit)
+            den=hit.denominator
+            # At source equality neither face is presumed square. The integral
+            # s-lattice forces i=L mod den, j=3L/2 mod den. If i+j>=2,
+            # their bracket has no constant angular term.
+            fi=L%den; gj=(3*L//2)%den
+            assert fi+gj>=2,(state,L,K,hit,fi,gj)
+            barriers.add((A,L,K,hit,fi,gj))
+            out=[]
+            for (LL,KK,l,k),(w,shapes) in e1.items():
+                if (LL,KK)==(L,K) and w>lower:
+                    out.extend(((L,K),)+tail for tail in walk(l,k,w))
+            return out
+        paths=walk(2*r,-D,Q(0))
+        check('R4 exhaustive paths '+str(state), sorted(paths)==sorted(expected[state]))
+        first=sorted((l,k,e[0]) for (L,K,l,k),e in e1.items() if (L,K)==(2*r,-D))
+        check('R4 every first edge '+str(state),first==sorted(first_expected[state]))
+        # Independent iterative enumeration using the second edge oracle.
+        stack=[(((2*r,-D),),Q(0))]; terminal=[]
+        while stack:
+            path,lower=stack.pop();L,K=path[-1]
+            if L==0 or K+A*L<=0:terminal.append(path);continue
+            for (LL,KK,l,k),(w,_) in e2.items():
+                if (LL,KK)==(L,K) and w>lower:stack.append((path+((l,k),),w))
+        check('R4 independent path oracle '+str(state),sorted(terminal)==sorted(paths))
+    check('R4 independent integer/rational edge tests: '+str(total)+' candidates',True)
+    for A,L,K,w,fi,gj in sorted(barriers):
+        a,b=w.denominator,w.numerator
+        fs=list(range(L%a,L+1,a)); gs=list(range((3*L//2)%a,3*L//2+1,a))
+        ff=sum(sp.Symbol(f'f{i}')*z**i for i in fs)
+        gg=sum(sp.Symbol(f'g{i}')*z**i for i in gs)
+        dd=-a*K-b*L
+        actual=sp.expand(-dd*ff*sp.diff(gg,z)+sp.Rational(3,2)*dd*sp.diff(ff,z)*gg)
+        check('R4 source-hit constant absent '+str((A,L,K,w)),actual.coeff(z,0)==0)
+    # Derive the two transformation laws from original derivatives.
+    a,b,D,A=sp.symbols('a b D A',integer=True,positive=True)
+    x,y=sp.symbols('x y')
+    jac=sp.det(sp.Matrix([[sp.diff(s**a,s),sp.diff(s**a,z)],
+                          [sp.diff(s**b*(z+1),s),sp.diff(s**b*(z+1),z)]]))
+    check('R4 pulled-back source exponent from determinant',
+          sp.simplify(jac*s**(-a*(A+1))-a*s**(-(a*A-b)-1))==0)
+    rr=sp.symbols('rr',integer=True,positive=True)
+    check('R4 pulled-back first pole from monomial substitution',
+          sp.simplify(s**(-a*D)*(s**b*z)**(2*rr)-s**(-(a*D-2*b*rr))*z**(2*rr))==0)
+    # Only nonzero roots are re-centered in the recursive argument.
+    transitions=[((6,2,2),1,1,2,(2,1,2)),
+                 ((6,2,3),3,2,1,(6,4,1)),
+                 ((6,4,1),1,1,1,(4,3,1)),
+                 ((6,4,1),1,2,1,(2,2,1)),
+                 ((4,3,1),1,1,1,(2,2,1))]
+    for (D,A,r),a,b,newr,target in transitions:
+        check('R4 nonzero-root transition '+str(((D,A,r),target)),
+              (a*D-b*(2*r),a*A-b,newr)==target)
+    # The terminal cubic face is square but has three simple nonzero root
+    # factors in its square root, not a discarded multiplicity stratum.
+    beta=sp.symbols('beta',nonzero=True)
+    check('R4 cubic splitting face has no repeated nonzero root',
+          sp.resultant(z**3-beta,3*z*z,z)==27*beta**2)
+    # Deliberately dangerous source-equality control: it must NOT be rejected.
+    F=s**-2*t*t+s**-1
+    G=s**-3*t**3+sp.Rational(3,2)*s**-2*t
+    J=sp.factor(sp.diff(F,s)*sp.diff(G,t)-sp.diff(F,t)*sp.diff(G,s))
+    check('R4 equality-source control (2,3,1) is genuinely nonzero',
+          J==-sp.Rational(3,2)*s**-4)
+    hit=Q(5*2-2*3,5*2-2)
+    check('R4 source-hit oracle retains that control instead of false emptiness',
+          hit==Q(1,2) and 2%hit.denominator+3%hit.denominator==1)
+    # Original reviewed angular control has a quintuple nonzero h-root and
+    # survives the angular ODE; it fails only the new actual-lift condition.
+    h=z*(z-1)**5; R=z*(z-1)*(z*z-sp.Rational(7,3)*z+sp.Rational(14,9))
+    check('R4 old angular control still satisfies its source equation',
+          sp.cancel(6*sp.diff(R,z)-4*R*sp.diff(h,z)/h)==-sp.Rational(28,9))
+    check('R4 its repeated root is exactly multiplicity five',
+          sp.Poly(h.subs(z,t+1),t).nth(5)==1 and sp.Poly(h.subs(z,t+1),t).nth(4)==0)
+    H=s**-3*(t*t+s)
+    JJ=sp.factor(sp.diff(H**2,s)*sp.diff(H**3,t)-sp.diff(H**2,t)*sp.diff(H**3,s))
+    check('R4 zero-Jacobian composition is not excluded by a nonzero-source premise',JJ==0)
+    C=x*x*y*(y+1)**3; E=x*y*(y+1)
+    check('R4 Abhyankar source remains nonconstant',
+          sp.factor(sp.diff(C,x)*sp.diff(E,y)-sp.diff(C,y)*sp.diff(E,x)-C)==0)
+
+if __name__=='__main__':
+    r4_start=time.monotonic()
+    if hasattr(signal,'SIGALRM'):
+        signal.alarm(max(1,int(55-(time.monotonic()-START))))
+    r4_local_lifting_obstruction()
+    if hasattr(signal,'SIGALRM'):signal.alarm(0)
+    print(f'PASS R4 lifting layer; {COUNT} cumulative checks; '
+          f'R4 {time.monotonic()-r4_start:.2f}s, total {time.monotonic()-START:.2f}s.',flush=True)
