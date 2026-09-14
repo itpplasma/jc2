@@ -2,7 +2,21 @@
 
 14 September 2026 (Opus worker, packet ggv-b16-ode, escalated from the Sonnet note
 `ggv-b16-translation-and-ode-sonnet-20260914.md`). Status: **OPEN**, first gap named
-below. Nothing here promotes a repository status. Source read from the arXiv TeX
+below. Reviewed 14 September (GPT Luna, max effort, own oracle from the four
+printed ODEs; log `controller-uniform/reviews/ggv-ode-opus.md`): CONDITIONAL-PASS
+as a result about the GGV-normalized subsystem (q1(0) = mu3, q1'(0) = 0, q1
+monic, d >= 2), with d <= 4 and the d = 5 charts with q4 = 0 as fixed exact
+computations; E1, the corrected initial condition (E2), the residue identity
+(E4) and the resonance argument (E5) accepted as proved in full; the mu3 = 0 !=
+mu2 recurrence sentence in E4 is unsupported as written and not load-bearing.
+Scope repair applied at integration: the terminal claim below is to be read for
+that normalized subsystem; the monicity normalization is the scaling
+E(A/c^2, q1/c, mu0/c^4, mu1/c^3, mu2/c^2, mu3/c) = E(A, q1, mu)/c^4 (reviewer's
+oracle), and the edge cases are d = 0 (y (6 mu0 y^2 - 3 mu1 mu3 y + 2 mu2 mu3^2),
+no mu0 != 0 branch) and d = 1 (incompatible with q1'(0) = 0). The literal
+all-solutions claim of Theorem 2, d = 5 with q4 != 0, d = 6 and general d stay
+OPEN; the exact characteristic-zero certificate for d = 5, q4 != 0 is the next
+computational item (T9). Nothing here promotes a repository status. Source read from the arXiv TeX
 of 1310.8249v3 (`valqui2013.tex`), not from any transcription.
 
 ```

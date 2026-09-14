@@ -325,6 +325,18 @@ direct-g2-delta2-higher-root-reduction:
   provenance: gate-run
   result: PASS
   seconds: 27.62
+direct-ggv-b16-ode-cascade:
+  cap_seconds: 300
+  command:
+  - python3 check_ggv_b16_ode_opus.py
+  date: '2026-09-14'
+  expect: 0 FAIL
+  files:
+    research/general-pq-carry-20260911/check_ggv_b16_ode_opus.py: 43b393d200a7c957eab1fb562bb25eb2177ea92cfead82905fc0828cf392c645
+    research/general-pq-carry-20260911/ggv-b16-ode-opus-20260914.md: 9cac0afd3ee0322da9d204265969ffc6af1d4403e1e124a007871d35af6b8a13
+  provenance: gate-run
+  result: PASS
+  seconds: 9.87
 direct-ggv-corner-tables-beyond-table-two:
   cap_seconds: 300
   command:
