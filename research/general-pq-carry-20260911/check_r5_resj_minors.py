@@ -84,6 +84,43 @@ class Elimination:
         return self.det*(-1 if inversions%2 else 1)%self.p
 
 
+def exact_norm_oracle():
+    """Independent characteristic-zero determinant, using regular representation.
+    Test the candidate that the j=3 tail norm uses only construction primes.
+    The candidate FAILS: a nontrivial numerator remains after their removal.
+    """
+    from sympy.polys.matrices import DomainMatrix
+    from sympy.polys.domains import QQ
+    j=3;d=4;M=build(d);C=M['C'];w=(1,2,4);T=21
+    rows=monomials(w,T);index={m:i for i,m in enumerate(rows)}
+    spec=[(e,m) for e in M['E'] for m in monomials(w,T-e)]
+    cert=CERTIFICATES[j];skip={a for lo,hi in cert['omit'] for a in range(lo,hi+1)}
+    selected=[a for a in range(cert['last']+1) if a not in skip]
+    data={}
+    def put(i,k,v):
+        if v:data.setdefault(i,{})[k]=v
+    for col,k in enumerate(selected):
+        e,shift=spec[k];poly=M['E'][e]
+        for m in set(poly.a)|set(poly.b):
+            row=index[tuple(a+b for a,b in zip(m,shift))]
+            a=poly.a.get(m,QQ.zero);b=poly.b.get(m,QQ.zero)
+            put(2*row,2*col,a);put(2*row,2*col+1,C.q*b)
+            put(2*row+1,2*col,b);put(2*row+1,2*col+1,a+C.p*b)
+    N=len(rows);norm=DomainMatrix(data,(2*N,2*N),QQ).det()
+    p=cert['p']
+    assert int(norm.numerator)%p*pow(int(norm.denominator),-1,p)%p == \
+           cert['roots'][0][1]*cert['roots'][1][1]%p
+    construction=-3*d*S.Rational(3,4*d-3)**(2*d-2)*S.prod((4*d-r)**2-12*d for r in range(1,2*d-1))
+    primes=set(S.factorint(S.numer(construction)))|set(S.factorint(S.denom(construction)))
+    remaining=abs(int(norm.numerator))
+    for prime in sorted(primes):
+        if prime<2:continue
+        while remaining%prime==0:remaining//=prime
+    assert remaining>1
+    assert len(str(norm.numerator))==454 and len(str(norm.denominator))==628
+    print('PASS exact 72x72 rational norm; reuse of construction prime support REFUTED',flush=True)
+
+
 def check():
     x,q,c=S.symbols('x q1 c');M=build(3)
     expected=[1025,7323721655258186443534573944585584640000]
@@ -118,6 +155,7 @@ def check():
             assert len(spec2)=={3:18,4:46,5:104}[j]
             print('PASS j=%d xbar=%d quadratic rank %d, augmented %d'
                   %(j,root,len(spec2),len(spec2)+1),flush=True)
+    exact_norm_oracle()
     print('PASS fixed-j characteristic-zero certificates; no claim for j>=6')
 
 if __name__=='__main__':
