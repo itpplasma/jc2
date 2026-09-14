@@ -469,8 +469,18 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     contact trichotomy and the full contact principal part, and the
     binomial-profile theorem (no m = c = 0 solution with a two-monomial
     q at either root, every d); still open in that sector: three or more
-    monomials at m = 0 and every m != 0 contact profile. Route A's
-    round-3 branch has no delivery yet. Round-4 prompts on slopbox target exactly these two
+    monomials at m = 0 and every m != 0 contact profile. Route A (round
+    4, caae262, Opus CONDITIONAL-PASS, 77-check oracle, merged as
+    direct-resj-route-a-support-and-pole-obstructions): the finite
+    presentation of (C_d) (deg A = 2d, nonzero recursion pivots at both
+    roots, solutions = common zeros of S_4..S_(2d)), and uniform-in-d
+    exclusions by support semigroup and pole budget (b != 0 forces
+    2d-1 in Gamma or m != 0 with d-1 in Gamma; gcd >= 3 support forces
+    m = c = 0 and r | 2d-1; the two-monomial-plus-constant profiles;
+    m = c = 0 with 2 ord_0 q > deg q; the cyclic bound 4k + r - 1 <= 2d).
+    Still open: support gcd 1 or 2, m != 0 with d or 2d in Gamma, all
+    of bc != 0, the cyclic m = c = 0 profiles inside (16). Both routes
+    now work the same GGV-side finite system. Round-4 prompts on slopbox target exactly these two
     sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes

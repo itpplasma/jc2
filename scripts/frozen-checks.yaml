@@ -822,6 +822,19 @@ direct-primitive-no-gap-timing-exclusion:
   provenance: gate-run
   result: PASS
   seconds: 0.88
+direct-resj-route-a-support-and-pole-obstructions:
+  cap_seconds: 300
+  command:
+  - python3 check_r3_resj_uniform_gpt_6_astra_pro_A.py
+  - python3 oracle_r3_resj_uniform_astra_A_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_r3_resj_uniform_gpt_6_astra_pro_A.py: f5a3a6eca91a8153bded1e144bd9f148fd324b13636970ae92224962c3cae4b6
+    research/general-pq-carry-20260911/oracle_r3_resj_uniform_astra_A_opus.py: b19fde3087cb42e13d3dcdf0b9c787d61e4c1385e20793af1128f54cdf07b36b
+    research/general-pq-carry-20260911/r3-resj-uniform-gpt-6-astra-pro-A-20260914.md: 4fccc936c40d6ff5586c3ad74bc77fe8d274ae3442eacc682a24332b600107dc
+  provenance: gate-run
+  result: PASS
+  seconds: 108.82
 direct-resj-route-b-separated-sector-exclusion:
   cap_seconds: 300
   command:
