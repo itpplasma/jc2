@@ -255,6 +255,10 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     was stopped a second time (168 polynomials, 62 variables, 57 min,
     30 GB, F4 degree 7); Q cofactor lifts are bounded to their timeouts;
     end expected today.
+    Status (chris, 14 Sep 09:08): cascade elimination in pole order for
+    the collapsed systems in python-flint (agent): replaces the Groebner
+    runs, certificate = independently re-verified cascade transcript,
+    regression on (3,n) for n=4..11; end expected today.
     CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
     (installed; `-t` threads, `-g 2` for the reduced basis mod p, char 0
     for Q) or Singular. Deliver a converter from every saved coefficient
