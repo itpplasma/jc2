@@ -4,7 +4,7 @@ Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 00:00 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
-`docs/proof-map/proof-map.pdf`); every result named below has a note and a
+`docs/proof-map/proof-map.pdf`, generated locally, not tracked); every result named below has a note and a
 checker in `research/general-pq-carry-20260911/`. The narrative dashboard of
 the earlier direct route is archived at
 `docs/history/PLAN-before-corner-machine-20260913.md`; its results remain
@@ -43,8 +43,9 @@ Route (the corner machine). Every step is a theorem about one chart.
         G=sum_k c_k [F^(k/m)]_+; only 3m-1 residual rows remain, with
         resonances at tail indices 3,6,..,3m-3.        PROVED HERE (author)
     R5  Residual emptiness: the 3m-1 rows with kappa!=0 have no solution.
-                    (2,3),(2,5),(2,7) PROVED HERE (audited); all odd n at
-                    m=2 PROVED HERE (audited 14 September); m>=3 OPEN
+                    m=2, all odd n, PROVED HERE (audited); (3,4), (3,5)
+                    PROVED HERE (audited, conditional on the inherited
+                    inputs); m=3 all n and m>=4 OPEN (r-collapse)
     R6  Coverage: every counterexample of the corner lands in the chart
         (the bridge lemma).      d=4 PROVED HERE (audited), conditional on R5
                                  for every coprime (m,n): B>20 waits for H2
@@ -79,6 +80,13 @@ PROVED HERE, independently audited (statement, note, graph id):
   Makar-Limanov active-gcd input made explicit);
 - the GGV corner tables beyond Table 2 and the (3,5) d-range
   (`ggv-corner-tables-beyond-table-two.md`; audited 14 September);
+- the s-coordinate reduction (m-1 residual equations under r-collapse,
+  `s-coordinate-reduction.md`), the all-m moment integrability
+  (`finite-moment-coordinates-all-m.md`, audited) and the m=3 collapse
+  with the uniform conditional endgame, giving the (3,4) and (3,5)
+  exclusions (`m3-weighted-collapse-and-pole-endgame.md`, audited
+  14 September, conditional on the descended form, the high-row normal
+  form and the P11 numerator system);
 - the two-ended dictionary, the gcd-16 corner record, the G1
   specialization obstruction, the local cusp lemma, descent-versus-cusp,
   the d=4 squarefree strata (obstruction records; inputs, not routes).
@@ -98,6 +106,9 @@ OPEN: everything in section 3.
 
 ## 3. Blockers (chris: controller and Chris)
 
+Assessment of every blocker, with what is expected to work and what is out
+of reach with the present methods: `docs/hard-blockers-20260914.md`.
+
 H1. Uniform (2,n). CLOSED 14 September: independent review PASS, status
     PROVED-HERE-scoped (audited). Finding to carry into H2/H3: the
     mechanism is A linear in r, F quadratic in r, the completion
@@ -107,22 +118,19 @@ H1. Uniform (2,n). CLOSED 14 September: independent review PASS, status
     s-coordinate reduction (`s-coordinate-reduction.md`) states the
     general-m form: under r-collapse (deg_r F=m in the shifted chart) the
     residual system is exactly m-1 scalar equations in w.
-H2. General m at d=4. Reformulated 14 September through
-    `s-coordinate-reduction.md`: (i) prove r-collapse, deg_r F=m in the
-    shifted chart, for m>=3 (Lemma S holds for all m; Lemma T must be
-    iterated because at m=3 its first order gives only M | V); (ii) then
-    the residual system is m-1 explicit equations in w whose row 1 forces
-    a triple root of M by residues (proved under (i)), and the endgame is a
-    pole-order comparison in v=w-alpha with the m=3 novelty that D_1^3 and
-    D_0^2 can cancel at leading order. Computational control: msolve on
-    the exact (3,4) and (3,5) coefficient systems. Older description: the
-    m-th root, 57 coefficients at m=3, resonant rows at tail indices
-    3,6,..,3m-3. Seed: `chart-system-m3-reduction.md`, the
-    (3,4) system reduced exactly to 84 equations in 32 variables with
-    kappa!=0 (Groebner exceeded its limit), the (3,5) residual rows set up;
-    the cube-root analogue of the square-root normal form is the first
-    thing to try. Exit: a proof for all coprime (m,n), or the exact
-    obstruction with a witness. With H1 and R6 this is B>20.
+H2. General m at d=4. State on 14 September, 04:40:
+    (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
+        (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
+        lemma plus 21 weighted cuts, `m3-weighted-collapse-and-pole-endgame.md`);
+        OPEN for m=3, n>=7 and for m>=4. The next step is an n-uniform
+        principal-pole lemma at m=3 (the cuts are n-independent; the
+        F^(n/3) weight bookkeeping is what changes with n), then m=4.
+    (ii) the endgame under r-collapse: PROVED for every n>3 coprime to 3
+        at m=3 (uniform, audited) and the all-m integrability and triple
+        root are PROVED (`finite-moment-coordinates-all-m.md`, audited);
+        general m needs the no-gap cascade written for m digits.
+    Exit: (i) for m=3 all n, then m>=4; with the audited bridge lemma this
+    is B>20.
 H3. The residual theorem in corner terms: replace the specific form
     r(r-lambda w)^3 by the corner data (face multiplicity pattern, weights,
     descent) so that R5 holds for every alpha=1 chart at once. Inputs: T2,
@@ -157,48 +165,75 @@ H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
 
 Each package is mechanical and verifiable; none proves new mathematics;
 each ends with a note, a checker, and a graph node at its evidence class.
-Nothing here changes a status of section 2.
+Nothing here changes a status of section 2. Alignment with the goal: T9
+and T10 feed H2, T3 feeds H4, T4 feeds H5, T2 feeds H6; T1 and T11 keep
+the audited results reproducible. Updated 14 September, 03:00.
 
-T1. Certificate replays. Rerun `solve_chart_system_two_three.py --all`,
-    `solve_chart_system_two_five_seven.py --all` and
-    `check_uniform_two_n_emptiness.py` on a second machine; record digests,
-    versions and times in `chris-wave-independent-reviews-20260913.md`.
-T2. GGV corner tables beyond Table 2. First delivery in
-    `ggv-corner-tables-beyond-table-two.md` ((1,4): d=5, A_0=(5,20);
-    (1,5): d=6, corners (6,30) and (6,15); (3,5): d=6, (18,30)), reviewed
-    14 September (PASS; the (3,5) d-range is settled: d=3,4,5 excluded,
-    d=6 first survivor). Remaining: extend to coordinate sum 40, one SymPy certificate per row, both
-    branches kept where they occur, then the controller review.
-T3. Descent per chart. For the thirteen Delta=3 types with alpha=1
-    (`delta-three-maximal-face-classification.md`) prove polynomiality of
-    the literal transforms in the chart (D,1/y) following
+T1. Certificate replays on a second machine: `solve_chart_system_two_three.py
+    --all`, `solve_chart_system_two_five_seven.py --all`,
+    `check_uniform_two_n_emptiness.py`, the two m=3 author-proof checkers
+    (`check_m3n4_weighted_certificate.py`, `check_finite_moment_coordinates.py`)
+    and the collapsed m=3 systems (`controller-uniform/collapsed_endgame_m3.py n`
+    then msolve, expect [-1] for n=4,5); record digests, versions and times
+    in `chris-wave-independent-reviews-20260913.md`.
+T2. GGV corner tables beyond Table 2. Delivered and reviewed (PASS; the
+    (3,5) d-range is settled: d=3,4,5 excluded, d=6 first survivor).
+    Remaining: extend to coordinate sum 40, one SymPy certificate per row,
+    both branches kept where they occur.
+T3. Descent per chart (feeds H4). For the thirteen Delta=3 types with
+    alpha=1 (`delta-three-maximal-face-classification.md`) prove
+    polynomiality of the literal transforms in the chart (D,1/y) following
     `g2-delta2-higher-root-reduction.md` section 5.
-T4. Finite systems for the next charts. The analogue of
-    `chart-polygon-consequences.md` for (1,4) and (1,5): chart total degree
-    equals the corner weight, leading forms from T2, w-depths, row bounds,
-    forced slices; set up the smallest (m,n) system explicitly. No
-    exclusion claimed.
-T5. Formal-ready extraction. DELIVERED 14 September (Opus):
-    `research/general-pq-carry-20260911/formal/identities/` holds the
-    (2,3), (2,5), (2,7) certificates as 218 ring identities with
-    dependency chains and Lean sketches, verified by expansion by
-    `verify_identities.py` (imports nothing from the reproducers); 26 side
-    conditions (degree and support hypotheses, exhaustiveness, pole
-    orders, the triple-root step) are listed as not expressible by
-    expansion. Per the Lean timing rule of section 5 nothing goes into
-    jc2-formal yet; the uniform (2,n) theorem, now audited, is the paper
-    statement these identities would support.
-T6. Literature. Polynomial pairs with monomial Jacobian J(F,G)=r^a w^b,
-    polynomial parts of fractional powers (Magnus; Lee and Li, Magnus
-    revisited IV; GGV 1406.0886): exact statements and what they do and do
-    not contain about the residual obstruction; append to
-    `literature-calibration-20260913.md`.
+T4. Finite systems for the next charts (feeds H5 and H3). (a) The (3,5)
+    chart at its first live corner d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15:
+    build the finite LAURENT system in the symplectic chart u=xy^2, v=1/y
+    (J_{u,v}=-kappa, original polynomiality is exactly the support
+    condition i>=0, j<=2i on u^i v^j, plus the corner polygon), smallest
+    (m,n)=(2,3); record rows, parameter counts and the polar face; no
+    exclusion claimed. (b) The analogue of `chart-polygon-consequences.md`
+    for (1,4) and (1,5): chart total degree equals the corner weight,
+    leading forms from T2, w-depths, row bounds, forced slices; smallest
+    (m,n) system explicitly.
+T5. Formal-ready extraction. DELIVERED (Opus, 14 September):
+    `formal/identities/` holds the (2,3), (2,5), (2,7) certificates as 218
+    ring identities with dependency chains and Lean sketches, verified by
+    expansion; 26 side conditions listed. Gate F resolved F-B as dropped;
+    nothing enters jc2-formal yet.
+T6. Literature. DELIVERED (Opus, 14 September): monomial Jacobians and
+    fractional-power tails, recorded in
+    `literature-monomial-jacobian-20260914.md`.
 T7. Controls. Port the x=0 boundary gcd identity and the blacklisted
     transfer from the cusp-only attempts as controls into the chris notes;
     keep evidence classes.
 T8. Maintenance. Proof map rebuilt after every graph change
     (`python3 docs/proof-map/build_proof_map.py --build` must report zero
-    errors); every note has a checker; no status is promoted on `max`.
+    errors; the PDF is generated locally and is NOT tracked); every note
+    has a checker; no status is promoted on `max`.
+T9. CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
+    (installed; `-t` threads, `-g 2` for the reduced basis mod p, char 0
+    for Q) or Singular. Deliver a converter from every saved coefficient
+    system (formal/m3/*.json and the collapsed systems) to msolve input
+    with integer coefficients, a howto note, and for each system that is
+    [-1] over Q a Nullstellensatz cofactor certificate (Singular `lift`)
+    checked by expansion. The full (3,4) system (84 equations, 32
+    variables) ran 3.3 hours and 59 GB in msolve mod p without a result
+    and was stopped; it is no longer needed for the (3,4) exclusion, but a
+    second-machine attempt (msolve -t all cores, or Singular modStd) would
+    be an independent computational confirmation.
+T10. Uniform-n cube-face table for m=3 (feeds H2(i)). Compute the top
+    weighted coefficients of J(F, P_n + lower modes) at the weights of the
+    table in `m3-weighted-collapse-and-pole-endgame.md` section 3 from the
+    full 57-parameter form, for n=4,5,7,8 (P_n by the finite binomial
+    producer of `chart-system-m3-reduction.md`), and check that each
+    ordinary cube cut forces the same coefficient for every n (the
+    controller's n=4 run gives -44 v11^2 at (6,5), then x9^2, z8^2); flag
+    the three Lemma T weights (3,2), (2,1), (3,1) where the two-digit lemma
+    is needed. No proof claimed.
+T11. Checker independence for the audited (2,n) theorem: make
+    `check_uniform_two_n_emptiness.py` import-free or accompany it by
+    `controller-uniform/review_oracle_uniform_two_n_opus.py`, and extend
+    its uniform pole step beyond the n=7 specialization (review items B2,
+    B3); update the note's digest line.
 
 ## 5. Formalization track (jc2-formal, Palomar)
 
