@@ -98,6 +98,9 @@ OPEN: everything in section 3.
 
 ## 3. Blockers (chris: controller and Chris)
 
+Assessment of every blocker, with what is expected to work and what is out
+of reach with the present methods: `docs/hard-blockers-20260914.md`.
+
 H1. Uniform (2,n). CLOSED 14 September: independent review PASS, status
     PROVED-HERE-scoped (audited). Finding to carry into H2/H3: the
     mechanism is A linear in r, F quadratic in r, the completion
