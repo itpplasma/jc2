@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 20:20 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 20:45 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -796,8 +796,12 @@ j, so the target is the conditional theorem
 `noB16_of_residueConstraints (h : ResidueConstraintsUniform) : NoB16`
 with no sorry, the open lemma as its explicit hypothesis, the GGV corner
 theory and the Makar-Limanov input as interface hypotheses; the ordered
-module list and the rules are `B16/README.md` on jc2-formal
-`corner-machine` (dad2cc5). chris from F-E on and for the paper. Policy (14 September): the
+module list and the rules are `B16/README.md` and `AGENTS.md` on
+jc2-formal `main` (47ba7f1; the `corner-machine` branch was merged and
+deleted 14 September 20:35; the formal repository works on `main` only,
+with a Codex Sol coordinator, parallel Luna xhigh workers, Sol then Astra
+on blockers, and paper fixes found in Lean pushed to the `max` branch
+here). chris from F-E on and for the paper. Policy (14 September): the
 paper proof is upstream and Lean follows it closely; Lean never invents
 or silently changes the mathematics. A lemma is formalized as soon as
 it is stable, and "stable" is mechanical: its graph node is PROVED HERE,
@@ -826,8 +830,8 @@ map has generic degree one); doubled route complete up to
 JC2 with all four inverse identities; `Solution.lean` absent by design;
 Lean v4.33.0, Mathlib db584cd6, algebraic-analysis 8c1c96e0, Lake manifest
 committed; the gate is `lake exe cache get && bash scripts/verify.sh`.
-The corner machine supplies exactly `hProducer` and nothing else. Branch
-`corner-machine` created 14 September 15:55 (20f52dc, pushed): author and
+The corner machine supplies exactly `hProducer` and nothing else. 14
+September 15:55-20:35 (on jc2-formal `main` since 47ba7f1): author and
 archive metadata (CITATION.cff, .zenodo.json: Christopher Albert, TU
 Graz, ORCID 0000-0003-4773-416X; Maximilian Philipp, TU Graz; Max's email
 to be added by him), Palomar formalization.yaml drafts for the root JC2
@@ -835,8 +839,7 @@ record and the B16 record, `B16/README.md` with the ordered load-bearing
 list to formalize now. Found there: `scripts/verify.sh` fails on `main`
 57cdecb in three doubled-route modules (InverseTransportTailAdapter,
 the two adapter oracles: a missing `map_mul` split and simp normal-form
-drift), untouched by the metadata; repair is Max's first Lean item, then
-`corner-machine` merges into `main`.
+drift), untouched by the metadata; repair is Max's first Lean item (F-0).
 
 Gate F (paper first, need first): nothing enters the Lean development
 unless (a) its statement is already PROVED HERE, independently reviewed,
@@ -851,8 +854,8 @@ implements, and the formal repository's PLAN records the mapping. The
 milestone path may move (the family restriction in review moves it);
 re-read the path after every route change before starting a module.
 
-Work in jc2-formal starts on the branch `corner-machine` and reaches the
-formal repository's `main` only through the verify gate. `Challenge.lean`
+Work in jc2-formal happens on its `main` only, gated by the verify script
+(the three doubled-route modules that fail it are F-0). `Challenge.lean`
 is never touched. Every new theorem's axioms are recorded in
 `docs/verification.json`; `PLAN.md` there owns formal status.
 
