@@ -101,12 +101,75 @@ would be wrong. Its multiplicity cycle has coefficients e_i-1 in BOTH
 presentations. The ambient polynomial degrees deg f=4 and deg q=d do
 not alter (4): f and tau are inverse only on Spec R, not on the lines.
 
+## 2. The slope is a socle condition; exact defect dimension
+
+**Lemma 2 (AUTHOR PROOF).** Under the representation of section 0 set
+h=H/p and k=D(f)/p. There is a unit u in R with D'(f)=u*p'. Then
+
+    p'*(u*f'-k)=0,
+    (3) iff p'*(3G^2*h-8*f^epsilon*u*M(f))=0.                 (5)
+
+The annihilator of p' is (rad p)R. Thus (5) compares scalar normal data
+on the reduced support, not two different lengths. Moreover, in R,
+
+    1-f'*tau'(f) = t*H'/G
+                 = 8t*A'(f)*M(f)/(3G^3)  if (3) holds.       (6)
+
+In particular the inverse-derivative defect belongs to the different.
+Neither u*f'=k nor the second parenthesis in (5) need vanish modulo p.
+At f'=0 on the support one has H'=G/t!=0, hence that point is simple.
+At tau'(f)=0 the same conclusion follows from H'=G/t. Such simple
+points must not be deleted by dividing by either derivative.
+
+A more quantitative assertion uses weaker hypotheses than a solution:
+assume all normalized jets in the first paragraph, the leading-root
+identity, A|V, and (3), but NOT E=0 or the full high rows. Put
+U=V/A-M, R0=rad D monic, delta=N-deg R0=length Omega_(R/C). Then
+
+    U=y^(4-epsilon)*R0*S,
+    deg S <= delta+2*epsilon-5,                              (7)
+
+unless U=0. Conversely, under these jets, leading-root identity and A|V,
+the slope (3) is exactly R0|U. In particular delta<=4 for m!=0, or
+delta<=2 for m=0, forces E=0. This is an equation-recovery theorem,
+NOT an exclusion: it does not prove these first-jet bundles empty.
+
+Proof. Lemma 1 gives the unit u componentwise. Differentiating the
+POLYNOMIAL identities H=p*h and D(f)=p*k gives (5). Locally p' is a
+unit times (t-beta)^(e-1); its annihilator is (t-beta), with zero
+annihilator on a simple factor. This proves the radical assertion.
+Using q(f)=G and f=tG in tau'=(q-yq')/q^2 proves the first equality
+in (6), and (3) proves the second. If f'=0 then G'=-G/t and H'=-G';
+if tau'=0 then q'(f)=1/t and H'=f'/t-G'=G/t. Units t,G ensure the
+claimed nonvanishing and simplicity.
+
+For completeness, direct partial differentiation of V gives on the curve
+
+    V_q(f,G)=3G^2*f'/8, V_y(f,G)=-3G^2*G'/8.                (8)
+
+Thus (3) is exactly D|(V'-A'M), with V' the total y derivative.
+Since V=A(M+U), this is D|A'U, equivalently D|D'U since y is a
+unit modulo D. Factor D locally: this holds exactly when R0|U.
+Normalized jets give E=0 mod y^4 by substituting
+q=m+q2*y^2+q3*y^3+..., A=-m^2/4+by+cy^2+A3*y^3+... in (1).
+Because ord_0 A=epsilon, y^(4-epsilon)|U. This factor and R0 are
+coprime. The top coefficient of E is (6-8d)a^2-3a+3/8, so
+
+deg U<=2d-1. Subtracting (4-epsilon)+deg R0 from this bound gives
+(7). A negative bound forces S=0. All steps apply to both leading roots,
+and none divides by m. QED.
+
+A tempting stronger claim is false even abstractly: D=(y-1)^4(y-2)^2,
+U=(y-1)(y-2) has D|D'U but D does not divide U. Cancelling the
+different would silently replace (7) by the much stronger A^2|E.
+
 ## First gap
 
-Lemma 1 settles the intrinsic different calculation, not the exclusion.
-To obtain the terminal contradiction one must additionally use the normal
-slope (3) and the global polynomial equation, rather than infer unequal
-lengths from two isomorphic presentations.
+Lemmas 1-2 settle the intrinsic different and the exact normal-slope
+defect. On small-different strata the slope recovers the entire equation,
+but does not prove its nonexistence. On larger-different strata the
+remaining global cofactor in (7) is not automatically zero. No inequality
+forcing incompatible intrinsic different lengths has been obtained.
 
 ## Controls
 
