@@ -329,3 +329,18 @@ Completion f+alpha*w lacks descent, max's finite-row family lacks the fixed
 top, and the (32,48) and extreme-row controls retain their nonzero J_11 and
 row-2 defects under the injective chart. Those four historical scripts
 were NOT rerun and are not claimed as d=6 fixtures or counterexamples.
+
+## 8. R4 checkpoint: the odd-source Morse obstruction (AUTHOR PROOF, unreviewed)
+
+Hypotheses: U,V in C[[s,x]], U(0,x)=h(x)^2, V(0,x)=c0*h(x)^3, h(0)=0, h'(0)*c0!=0. Then J_(s,x)(s^-6 U,s^-9 V) cannot be s^-5 times a unit of C[[s,x]]. This is a statement about the actual completed pair, not its angular source equation. Sections 1-7 and their two CONDITIONAL-PASS reviews remain unchanged.
+
+Proof. The formal implicit function theorem gives the unique critical point x_c(s) of U through zero. Taylor expansion there gives U=A(s)+(x-x_c)^2 E(s,x), E a unit. Taking its formal square root and setting Z=(x-x_c)*sqrt(E) is an invertible formal coordinate change. Thus U=A(s)+Z^2, A(0)=0, and V=Q(s,Z), with Q(0,Z)=c0*Z^3. Its inverse has unit derivative x_Z. Put a=s*A'-6A and write Q=sum q_j(s) Z^j. Direct differentiation of the ACTUAL pair gives
+
+    s^16 J_(s,Z)(s^-6(A+Z^2),s^-9 Q)
+      =(a-6Z^2)Q_Z-2Z(s Q_s-9Q)=s^11 omega(s,Z),          (17)
+    a*q_1=s^11 omega_0,
+    3a*q_3+12q_1-2s*q_1'=s^11 omega_2,                  (18)
+
+where omega is a unit. In particular q_3 is a unit, q_1(0)=a(0)=0, and neither a nor q_1 is zero. Let ell=ord_s(a), t=ord_s(q_1); the first row gives ell+t=11, ell,t>=1. If ell<t, the second row has the unique nonzero lowest term 3a*q_3. If t<ell, its unique lowest term is (12-2t)q_1 unless t=6; but then ell=5 contradicts t<ell. Equality ell=t contradicts 2ell=11. Each case is impossible. This proves the lemma, including all zero strata.
+
+Prediction and checks: differentiation reconstructs (17)-(18); all ten possible positive valuation pairs fail. Controls with zero source, with the cubic leading term missing, with even source exponent 10, and with source exponent 13 survive exactly as predicted. The original reviewed checker is byte-for-byte retained; this appended block can be imported and run alone as `r4_morse_obstruction()`. No full-system decision is asserted by this checkpoint alone.

@@ -249,3 +249,50 @@ def main():
 
 
 if __name__=='__main__':main()
+
+
+# R4 append-only checkpoint, 14 September 2026.
+# P9: the actual Morse-coordinate derivatives force (17)-(18); no positive
+# valuations ell+t=11 can balance. Dropping the cubic leading term, taking
+# zero source, or changing the source to exponent 10 or 13 must survive.
+def r4_morse_obstruction():
+    s,z=sp.symbols('s z',nonzero=True)
+    A=sp.Function('A')(s); Qf=sp.Function('Q')(s,z)
+    F=s**-6*(z*z+A); G=s**-9*Qf
+    actual=sp.diff(F,s)*sp.diff(G,z)-sp.diff(F,z)*sp.diff(G,s)
+    a=s*sp.diff(A,s)-6*A
+    op=(a-6*z*z)*sp.diff(Qf,z)-2*z*(s*sp.diff(Qf,s)-9*Qf)
+    check('R4 Morse operator from actual derivatives',sp.simplify(s**16*actual-op)==0)
+    qs=[sp.Function('q'+str(j))(s) for j in range(5)]
+    Qp=sum(qs[j]*z**j for j in range(5))
+    op=sp.expand((a-6*z*z)*sp.diff(Qp,z)-2*z*(s*sp.diff(Qp,s)-9*Qp))
+    check('R4 Morse constant row',sp.simplify(op.coeff(z,0)-a*qs[1])==0)
+    check('R4 Morse quadratic row',sp.simplify(op.coeff(z,2)-(3*a*qs[3]+12*qs[1]-2*s*sp.diff(qs[1],s)))==0)
+    for ell in range(1,11):
+        t=11-ell
+        check(f'R4 impossible valuation balance ({ell},{t})',
+              not (ell==t or (t<ell and t==6)))
+    def jac(U,V):return sp.cancel(sp.diff(U,s)*sp.diff(V,z)-sp.diff(U,z)*sp.diff(V,s))
+    check('R4 zero-source composition survives',jac(s**-6*z*z,s**-9*z**3)==0)
+    check('R4 missing-cubic control has source -s^-5',
+          jac(s**-6*(z*z+s**5),s**-3*z)==-s**-5)
+    check('R4 even source exponent 10 survives',
+          jac(s**-6*(z*z+s**5),s**-9*(z**3+sp.Rational(3,2)*s**5*z))==-sp.Rational(3,2)*s**-6)
+    check('R4 source exponent 13 survives with unit multiplier',
+          sp.cancel(jac(s**-6*(z*z+s**7),s**-9*(z**3+s**6*z+sp.Rational(3,2)*s**7*z))-s**-3*(1+sp.Rational(3,2)*s))==0)
+
+
+def r4_remaining_deadline():
+    remaining=55-(time.monotonic()-START)
+    if remaining<=0:raise TimeoutError('55-second combined deadline; no inference from timeout')
+    if hasattr(signal,'SIGALRM'):
+        def stop(_signum,_frame):raise TimeoutError('55-second combined deadline; no inference from timeout')
+        signal.signal(signal.SIGALRM,stop)
+        signal.setitimer(signal.ITIMER_REAL,remaining)
+
+
+if __name__=='__main__':
+    r4_remaining_deadline()
+    r4_morse_obstruction()
+    if hasattr(signal,'SIGALRM'):signal.alarm(0)
+    print(f'PASS R4 Morse checkpoint; {COUNT} combined checks in {time.monotonic()-START:.2f}s; AUTHOR PROOF, unreviewed.',flush=True)
