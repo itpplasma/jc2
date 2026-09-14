@@ -553,6 +553,19 @@ direct-h6-marked-laurent-atlas:
   provenance: gate-run
   result: PASS
   seconds: 7.08
+direct-h9-source-face-theorem-and-cone-bound:
+  cap_seconds: 300
+  command:
+  - python3 check_r3_h9_gpt_6_astra_pro.py
+  - python3 oracle_r3_h9_astra_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_r3_h9_gpt_6_astra_pro.py: 9d81237e3ae64bde407bf02f5bd5b03a008bb578808cb638418d121d007df5e2
+    research/general-pq-carry-20260911/oracle_r3_h9_astra_opus.py: 08bc608dc8079261c63d5564f3c226dcd32a0eb27f870369e35fe25eb57a9c38
+    research/general-pq-carry-20260911/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914.md: a5b915794e59c615e37752eb9a0a4bad4df76e6b1966f7954c5270e255f2e24b
+  provenance: gate-run
+  result: PASS
+  seconds: 6.69
 direct-horizontal-corner-contact:
   cap_seconds: 300
   command:

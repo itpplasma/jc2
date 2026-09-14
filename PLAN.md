@@ -571,7 +571,13 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     resonances, a strict first pole cut, (u-lambda)^16 | f_11, five
     source-period constraints; the decision OPEN in the nonunit-b
     strata); the decision itself: `packets/r3-h5-decide-23.md`, ready to
-    start.
+    start. Evening: the H9 worker's calibration (reviewed, node
+    direct-h9-source-face-theorem-and-cone-bound) sharpens the cut to
+    ord_delta f_11 in {26, 27, 28}; the H5 decision worker (live branch,
+    640f4a1, in review) claims exactly 27; the H10 worker (live branch,
+    c406812, in review) claims two surviving slope labels at (2,3).
+    Ledger to reconcile at integration: U3 >= 16, H9 26..28, H5 = 27,
+    H10's labels; all under the same support hypothesis.
     alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
@@ -640,6 +646,20 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
     Status (chris, 14 Sep 15:40): claimed; the universal pole lemma; the
     d=4 family instance is A3 (two workers on Lemma P now); the universal
     worker builds on their notes, does not duplicate them.
+    Status (chris, 14 Sep evening, round 3): the H9 worker (Astra, live
+    branch `worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914`,
+    reviewed at b52b54d) delivered and Opus reviewed CONDITIONAL-PASS
+    (42-check oracle); integrated as
+    direct-h9-source-face-theorem-and-cone-bound: the complete
+    source-face theorem with polynomial angular sources (Theorem 1), the
+    uniform local cone bound theta <= max(1, e/S, (p+2)e/S - 1) from
+    corner data alone (Theorem 2), and at H5 the cut ord_delta f_11 in
+    {26, 27, 28} with first slopes {4, 3, 8/3, 13/5}. H9 itself OPEN: the
+    consumer AS(c;E_-) is a hypothesis, and the source test alone cannot
+    witness it (starting weight source-soluble on every corner); the
+    opposite endpoint is still a datum. Round-4 prompt: construct the
+    witness weight from the endpoint data (or derive E_-), not from the
+    source test.
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.
