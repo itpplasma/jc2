@@ -814,6 +814,20 @@ nodes:
     depends_on: [direct-uniform-two-n-emptiness, direct-m3-weighted-collapse-and-pole-endgame, direct-finite-moment-coordinates-all-m]
     result: "second-machine replays of solve_chart_system_two_three.py --all, solve_chart_system_two_five_seven.py --all, check_uniform_two_n_emptiness.py, check_m3n4_weighted_certificate.py and check_finite_moment_coordinates.py on acluster: identical PASS content (144 PASS lines for (2,5)/(2,7), 164 candidate checks for (2,3), 130 and 275 checks), 1.5-2.3x the workstation wall time, no digest mismatch"
     boundary: "a replay of fixed scripts on fixed inputs; proves nothing beyond what those checkers check"
+  - id: t2-corner-tables-coordinate-sum-40
+    status: EXACT-COMPUTATION-SELF-AUDIT
+    review: "GPT Luna (max effort) CONDITIONAL-PASS 14 September 2026 with scope repairs applied at integration (coded top domain only; gcd(U,V) is d_top, not B; INTERIOR rows are candidates); log controller-uniform/reviews/t2-sonnet.md; author a Sonnet package"
+    files: [research/general-pq-carry-20260911/t2-corner-tables-40-sonnet-20260914.md, research/general-pq-carry-20260911/check_t2_corner_tables_40.py]
+    depends_on: [direct-ggv-corner-tables-beyond-table-two]
+    result: "the audited corner sieve corners(U,V) (GGV Propositions 6.4, 6.5, 6.7, 7.8) run over every top (U,V) with 4 <= U < V <= U(U-1), 16 <= U+V <= 40, gcd(U,V) > 2: 49 tops, 22 nonempty, 108 rows grouped by d_top = 3..12, every row re-validated by a from-scratch per-row condition checker and a direction-first completeness oracle; both branches kept where the arithmetic leaves two; the (2j+1,3j+1) family shapes as tops are excluded by the sieve at every d_top <= 5 under sum 40 (the family's real scale, B = 16, needs sum >= 112)"
+    boundary: "a finite necessary-condition enumeration on the coded domain; no realizability, descent or reachability claim; nothing above sum 40 (the (18,30) survivor of the audited note has sum 48); gcd(U,V) of a top is not GGV's B"
+  - id: t7-cusp-boundary-controls
+    status: EXACT-COMPUTATION-SELF-AUDIT
+    review: "GPT Luna (max effort) CONDITIONAL-PASS 14 September 2026 with the p=2, q=3 uniqueness scoped to the max source's hypotheses and cited; log controller-uniform/reviews/t7-sonnet.md; author a Sonnet package porting max-lane records"
+    files: [research/general-pq-carry-20260911/t7-cusp-boundary-controls-sonnet-20260914.md, research/general-pq-carry-20260911/check_t7_cusp_boundary_controls.py]
+    depends_on: []
+    result: "the x=0 boundary gcd identity and the blacklisted direct cubic boundary transfer from the max lane (13 September, node direct-cubic-x0-boundary-gcd-bridge on max) stated as controls at their recorded evidence class: the identity recomputed from the coordinate maps by the two-variable chain rule, the blacklisted inference's failure made explicit by a concrete falsifying witness (D = y, degree 1, satisfying the boundary identity without dividing E_P' or E_Q'), and the terminal p=2, q=3 chart solution shown non-polynomial by a direct denominator check; the packet's second node name (direct-dicritical-contact-filter-hostile-control) is an unrelated construction and was not ported"
+    boundary: "controls only; the general boundary-gcd-to-source-cusp bridge stays OPEN as recorded on max; kappa != 0 throughout; nothing about the corner machine's routes"
   - id: direct-ggv-family-literal-chart
     status: PROVED-HERE-scoped-independent-review
     review: GPT Luna (max effort) CONDITIONAL-PASS 14 September 2026 with the hypotheses q>p, p not dividing q, K=C and the audited corner and upper-face hypotheses written into the statement (applied at integration); own oracle for the C4 control (J(P,Q) nonconstant, 26 terms) and the all-j Diophantine step; log controller-uniform/reviews/ggv-family-opus.md; predecessor ggv-b16-translation-and-ode-sonnet-20260914.md FAIL (log ggv-sonnet.md)

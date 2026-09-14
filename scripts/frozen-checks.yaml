@@ -725,16 +725,25 @@ direct-uniform-chart-reduction-n5-witness:
   result: PASS
   seconds: 49.34
 direct-uniform-two-n-emptiness:
-  cap_seconds: 300
+  cap_seconds: 400
   command:
   - python3 check_uniform_two_n_emptiness.py
+  - python3 check_t11_two_n_independence.py
+  - python3 controller-uniform/review_oracle_uniform_two_n_opus.py shift table completion controls named_controls
+    sqrtnf
   date: '2026-09-14'
+  expect: (?s)(?=.*ALL CANDIDATE CHECKS PASS)(?=.*failures 0)
+  extra_files:
+  - research/general-pq-carry-20260911/check_t11_two_n_independence.py
+  - research/general-pq-carry-20260911/controller-uniform/review_oracle_uniform_two_n_opus.py
   files:
+    research/general-pq-carry-20260911/check_t11_two_n_independence.py: b1d30298114902381a70a152785916055d815df59d2bc72a46a6d14ad6070a2b
     research/general-pq-carry-20260911/check_uniform_two_n_emptiness.py: d46550911239ffbda93cd47f4821d07be440412940b38c167d360a01dbf7f594
-    research/general-pq-carry-20260911/uniform-two-n-emptiness-author-proof.md: b393f02952daf4e6d3d53b3d6c6505afafd04465f6e7f482bdc8e7ee825dff51
+    research/general-pq-carry-20260911/controller-uniform/review_oracle_uniform_two_n_opus.py: 2447dc7e9c19f7b989e85f19a3ab326a2027bb62ded1b322f958ee4646771fda
+    research/general-pq-carry-20260911/uniform-two-n-emptiness-author-proof.md: b74979adf0404dba7d185e050ac00f15b7d01f4d881f12b77cb013a9354868df
   provenance: gate-run
   result: PASS
-  seconds: 113.68
+  seconds: 155.2
 direct-universal-left-face-slope-obstruction:
   cap_seconds: 300
   command:
@@ -807,6 +816,30 @@ t1-python-replays-cluster:
   provenance: gate-run
   result: PASS
   seconds: 0.03
+t2-corner-tables-coordinate-sum-40:
+  cap_seconds: 300
+  command:
+  - python3 check_t2_corner_tables_40.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_t2_corner_tables_40.py: 3cc6c600ecbbbd138e2492e92be51fe1b952bb27a248cdf45209494bb650a673
+    research/general-pq-carry-20260911/t2-corner-tables-40-sonnet-20260914.md: 88c21e4d95eaaae22500d372e9d9d6836e05206ff0639e62be87f0543667c119
+  provenance: gate-run
+  result: PASS
+  seconds: 0.06
+t7-cusp-boundary-controls:
+  cap_seconds: 120
+  command:
+  - python3 check_t7_cusp_boundary_controls.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_t7_cusp_boundary_controls.py: 94122e4a40e53131bbb27a85dfb04275d87334b118c642a33ed538b6804b6769
+    research/general-pq-carry-20260911/t7-cusp-boundary-controls-sonnet-20260914.md: 5a9fdda73e1dc868d1c6c4ab7832ee7c2ce0e6b6d56e993fab5aecd2cd1fccb1
+  provenance: gate-run
+  result: PASS
+  seconds: 0.41
 t9-cascade-elimination-transcripts:
   cap_seconds: 900
   command:
