@@ -2,12 +2,12 @@
 +FALSIFIERS: a rational companion for a nonmonomial permitted weighted Q; a root-correction step with noninteger exponent in the base field; a failure of the projection/top-face interchange; any hostile control excluded despite satisfying every used hypothesis.
 +FORBIDDEN: finite tests imply universal theorem; rational digits imply descent; an unreviewed proof promoted to PROVED HERE; omission of negative root modes in the auxiliary cancellation; work on excluded routes.
 +CHECK: derive all identities in two independent ways (direct SymPy differentiation vs coefficient arithmetic); test repeated-root and infinity resonances, non-lattice countercontrol, all AGENTS hostile controls, and exact A-adic reconstruction. Finite tests are regression/falsification only.
-+diff --git a/research/general-pq-carry-20260911/alpha1-r-collapse-review-handoff-20260914.md b/research/general-pq-carry-20260911/alpha1-r-collapse-review-handoff-20260914.md
-+new file mode 100644
-+index 0000000..7d04360
-+--- /dev/null
-++++ b/research/general-pq-carry-20260911/alpha1-r-collapse-review-handoff-20260914.md
-+@@ -0,0 +1,113 @@
+diff --git a/research/general-pq-carry-20260911/alpha1-r-collapse-review-handoff-20260914.md b/research/general-pq-carry-20260911/alpha1-r-collapse-review-handoff-20260914.md
+new file mode 100644
+index 0000000..7d04360
+--- /dev/null
++++ b/research/general-pq-carry-20260911/alpha1-r-collapse-review-handoff-20260914.md
+@@ -0,0 +1,113 @@
 +# Review and integration handoff: alpha1_r_collapse
 +
 +Candidate: `alpha1-r-collapse-weighted-lattice-20260914.md`.
