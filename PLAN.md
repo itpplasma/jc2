@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 20:05 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 20:20 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -789,8 +789,15 @@ T11. DONE 14 Sep 17:10 (chris, Sonnet package): the gate runs the
 
 ## 5. Formalization track (jc2-formal, Palomar)
 
-Owner: max for F-A to F-C, continuously alongside T10 (not after it),
-with parallel agents; chris from F-D on. Policy (14 September): the
+Owner: max, now, for the whole B16 development (F-0 to F-D and the B16
+record files): the assignment of 14 September 20:15. Everything in the
+B16 skeleton is PROVED HERE, reviewed and frozen except (Res_j) for all
+j, so the target is the conditional theorem
+`noB16_of_residueConstraints (h : ResidueConstraintsUniform) : NoB16`
+with no sorry, the open lemma as its explicit hypothesis, the GGV corner
+theory and the Makar-Limanov input as interface hypotheses; the ordered
+module list and the rules are `B16/README.md` on jc2-formal
+`corner-machine` (dad2cc5). chris from F-E on and for the paper. Policy (14 September): the
 paper proof is upstream and Lean follows it closely; Lean never invents
 or silently changes the mathematics. A lemma is formalized as soon as
 it is stable, and "stable" is mechanical: its graph node is PROVED HERE,
@@ -868,6 +875,14 @@ project. Recheck the registry pages before each submission.
     F-0  Repair the verify gate on jc2-formal main (three doubled-route
          modules, see the corner-machine PLAN), merge corner-machine,
          add Max's email to CITATION.cff/.zenodo.json.   Max, first
+    F-B16 The B16 development except the gap, per B16/README.md: chart
+         and descent ring, moments and triple root, cone cut lemma,
+         Lemma P (either proof), corner theorem and family restriction
+         as interfaces, leading-order and equality-order endgame with
+         ResidueConstraintsUniform as hypothesis, the bridge, NoB16 and
+         BGreaterThan20 conditional; B16 Challenge/Solution/comparator
+         files; Palomar record only after the paper closes (Res_j).
+                                                              Max, now
     F-A  JC2Formal/Corner/ChartSystem.lean: the cubic chart r=xy^3-cy,
          w=1/y as substitution on MvPolynomial (Fin 2) C, the Jacobian
          identity J_(r,w)=-kappa*w, the descent ring A =
