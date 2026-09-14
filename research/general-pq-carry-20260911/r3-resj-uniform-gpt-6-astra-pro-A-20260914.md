@@ -211,3 +211,111 @@ B16 audit A.4,8; no new map purports to put them in this residual system.
 No repository-wide gate or independent model review was run: only the
 packet files are locally mounted. No graph registration or promotion
 is claimed; integration and its gate belong to the controller.
+
+## 5. Continuation A1: a uniform support obstruction
+
+**AUTHOR PROOF, unreviewed**, under exactly the hypotheses of Theorem 2.
+This section narrows actual b!=0 solutions; it is not just a presentation.
+
+**Lemma 3 (a nonzero residual coefficient).** The coefficient of m^2 in
+S_(2d), equivalently its restriction to p_1=...=p_(d-2)=0, is
+
+ K(theta)=-3(theta-1)(9theta^3-8theta^2+1)
+             / (2(2theta-1)(3theta-2)^2).                  (10)
+
+It is nonzero at BOTH roots for every integer d>=4.
+
+Proof. Weight homogeneity on this axis gives b=c=0 and
+A=lambda y^(2d)+a m y^d-m^2/4. Set z=y^d; then y d_y=d z d_z.
+The original square equation becomes
+6(A-q^2/4+mq/4)^2-4dz A A_z-6(mq/4)^2, q=z+m.
+Its z^3 coefficient divided by m is
+-3(16ad lambda-16a lambda+4a+4lambda-1)/4.
+Therefore a=-1/(2(3theta-2)). Its z^2 coefficient divided by m^2
+is (10), by expansion and (5). This coefficient calculation is a
+polynomial identity, so it also applies at m=0 without division there.
+For d>=4 one has |theta|>1. On theta>1 the cubic factor is
+ theta^2(9theta-8)+1>0; on theta<-1 it is <-16.
+All remaining factors are nonzero. At d=3, theta=1 the factor
+vanishes, correctly retaining q=y^3+m,A=-q^2/4. QED.
+
+For a parameter point define Gamma as the additive semigroup generated
+by the active drops {r:p_r!=0}; Gamma={0} if none is active.
+
+**Theorem 4 (semigroup obstruction, all d>=4).** A full solution with
+b!=0 necessarily satisfies
+
+ 2d-1 in Gamma OR (m!=0 AND d-1 in Gamma).                  (11)
+
+Moreover every full solution, with no assumption on b or c, satisfies
+
+ m!=0 => d in Gamma OR 2d in Gamma.                       (12)
+
+Proof. b is homogeneous of weight 2d-1, and m has weight d.
+Any contributing monomial contains either zero or one m, which proves
+(11). The top residual has the polynomial decomposition
+
+ S_(2d)=K(theta)m^2+m T_d(p)+T_(2d)(p),                   (13)
+
+where each T is homogeneous of the indicated weight. If neither d nor
+2d belongs to Gamma, both T terms vanish at the point. Lemma 3 and
+S_(2d)=0 then force m=0. This proves (12), without assumptions on the
+values or signs of the nonzero complex coefficients. QED.
+
+**Corollary 5 (cyclic support).** Suppose all active drops are multiples
+of some integer r>=3. For a full b!=0 solution, necessarily
+
+ m=0, c=0, and r divides 2d-1.                            (14)
+
+Proof. From (11), r divides either 2d-1 or d-1, hence gcd(r,d)=1.
+Consequently r divides neither d nor 2d (r>=3). Equation (12) gives
+m=0. Now (11) gives r|2d-1; the polynomial c has weight 2d-2, not
+a multiple of r, and cannot contain m at m=0. Thus c=0. Empty active
+support gives b=0 directly and does not introduce an omitted stratum. QED.
+
+**Corollary 6 (one lower term plus arbitrary constant).** Every full
+normalized solution with
+
+ q=y^d+h y^(d-r)+m, 3<=r<=d-2, h,m in C                   (15)
+
+has b=0, at both leading roots, uniformly in d and r.
+
+Proof. If h=0, weight d alone cannot produce weight 2d-1, so b=0.
+Otherwise suppose b!=0. Corollary 5 forces m=c=0. Then (15) is exactly
+q=y^k(y^r+h), k=d-r>=2, excluded by the binomial-profile theorem of
+`r3-resj-uniform-astra-c2-20260914.md`, section 2. That theorem and its
+precise inherited hypotheses were independently checked in
+`controller-uniform/reviews/r3-resj-uniform-astra-b-c2-opus.md`,
+items 1--6 (read from main). We use that result only AFTER deriving
+m=c=0, not on its original m!=0 or bc!=0 excluded scope. QED.
+
+The new assertion beyond C2 is the reduction of (15) with arbitrary
+constant m, and the much broader multi-term support obstruction (14).
+No r=1 or r=2 case is silently included in Corollary 6.
+
+The extended checker gave **131 PASS, 0 FAIL in 29.458 s**: (10) and
+its two-ray nonvanishing are checked symbolically from the original
+square; exact multi-term cyclic samples at d=5,8 retain both roots;
+integer-semigroup samples are controls only. It also independently
+replays C2's reduced square and resultant
+-18432(3r+1)(75r^2-30r-2), not just the already simplified polynomials.
+One implementation comparison initially tested expression-tree equality
+instead of polynomial equality for that factored resultant; replacing it
+by expansion of the difference gave zero. No mathematical prediction
+of this continuation failed.
+
+### First gap after A1
+
+The full target still requires arbitrary active support. Corollary 5
+leaves m=c=0 profiles with several lower terms; it says nothing comparable
+for support gcd 1 or 2. In particular it does not resolve the general
+bc!=0 locus. Neither (11) nor (12) is asserted sufficient for a solution.
+
+### Controls after A1
+
+The d=3 negative-root family survives because K(1)=0. The h=0 and b=0
+strata are handled before invoking C2. Every m=0 stratum is preserved;
+no parameter is inverted in the construction. The two leading roots
+enter (10) through both real values theta=+-sqrt(d/3); nonzero complex
+lower coefficients were never treated as positive. All earlier hostile
+controls retain the exact scopes stated above. No status is promoted.

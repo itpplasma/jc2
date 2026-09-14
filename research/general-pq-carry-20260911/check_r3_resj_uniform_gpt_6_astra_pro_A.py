@@ -240,4 +240,75 @@ def main():
     signal.alarm(0)
     print(f'{PASS} PASS, 0 FAIL; {time.monotonic()-START:.3f} s')
 
+
+# APPENDED CHECKPOINT: predictions made before this run.
+# Axis coefficient K has the stated symbolic factorization, nonzero for d>=4
+# at both branches. Cyclic support r>=3 with b!=0 forces m=c=0. The binomial
+# resultant is replayed only as the reviewed C2 input, not a new full theorem.
+def support_checks():
+    z,m,d,lam,a,t=S.symbols('z m d lam a t')
+    q=z+m; A=lam*z*z+a*m*z-m*m/4
+    # Independent original square, y d/dy = d z d/dz on this axis.
+    E=S.expand(6*(A-q*q/4+m*q/4)**2-4*d*z*A*S.diff(A,z)
+                -6*(m*q/4)**2)
+    aa=S.solve(E.coeff(z,3),a)[0]
+    KK=S.factor(E.coeff(z,2).subs(a,aa)/m**2)
+    sub={d:3*t*t,lam:1/(4*(1-2*t))}
+    K=-3*(t-1)*(9*t**3-8*t*t+1)/(2*(2*t-1)*(3*t-2)**2)
+    check('axis high coefficient symbolic',S.factor(aa.subs(sub)+1/(2*(3*t-2)))==0)
+    check('axis residual coefficient symbolic',S.factor(KK.subs(sub)-K)==0)
+    check('axis d=3 exceptional family retained',K.subs(t,1)==0)
+    u=S.symbols('u',nonnegative=True)
+    # Every displayed coefficient has strict sign on u>=0.
+    pos=S.Poly(S.expand((9*t**3-8*t*t+1).subs(t,1+u)),u)
+    neg=S.Poly(S.expand(-(9*t**3-8*t*t+1).subs(t,-1-u)),u)
+    check('axis cubic positivity both rays',all(v>0 for v in pos.all_coeffs())
+          and all(v>0 for v in neg.all_coeffs()))
+    # Semigroup feasibility is checked independently by integer combinations.
+    def semigroup(gens,N):
+        attainable={0}
+        for n in range(1,N+1):
+            if any(n-g in attainable for g in gens):attainable.add(n)
+        return attainable
+    for dd in range(4,25):
+        for rr in range(3,dd-1):
+            drops=tuple(range(rr,dd-1,rr))
+            ss=semigroup(drops,2*dd)
+            # Necessary monomials in b, with m present or absent.
+            b_can=(2*dd-1 in ss) or (dd-1 in ss)
+            if b_can:
+                assert dd not in ss and 2*dd not in ss
+            if 2*dd-1 in ss:assert 2*dd-2 not in ss
+    check('cyclic support monomial feasibility all d=4..24',True)
+    # At two genuine cyclic-support sample strata, replay the normal form.
+    for dd,rr in ((5,3),(8,3)):
+        for sg in (-1,1):
+            vals=[S.S.Zero]*(dd-2)+[m]
+            for r in range(rr,dd-1,rr):vals[r-1]=S.Integer(1+r//rr)
+            q,A,b,c,mm,rs,vs,err=normal(dd,sg,vals)
+            # Pure-m^2 term of the top residual is universal, regardless of
+            # active cyclic lower modes. Its possible competitors are absent.
+            theta=S.Rational(1,2)-1/(8*S.expand(A).coeff(Y,2*dd))
+            check(f'cyclic top residual d={dd} sign={sg}',
+                  S.simplify(rs[-1]-K.subs(t,theta)*m*m)==0)
+            check(f'cyclic c after m=0 d={dd} sign={sg}',S.simplify(c.subs(m,0))==0)
+    ell,h,a,z=S.symbols('ell h a z')
+    U=(z+h)**2*(a*z+h*(a-S.Rational(3,4)))
+    b=h**3*(a-S.Rational(3,4)); Qred=z*(z+h)**2
+    # Original-square substitution A=y U(y^ell), q^2/y=Qred at s=1.
+    EE=S.expand(6*(U-Qred/4-b/6)**2-4*U*(U+ell*z*S.diff(U,z))
+                 -b*b/6+b*Qred)
+    fact=S.div(S.Poly(EE,z),S.Poly(-z*(z+h)**3/8,z))
+    check('C2 binomial reduction independently replayed',fact[1].is_zero)
+    P1=S.factor(fact[0].nth(1)/h);P2=S.factor(fact[0].nth(2))
+    R=S.factor(S.resultant(P2,P1,a))
+    check('C2 binomial resultant replay',S.expand(R+18432*(3*ell+1)*(75*ell**2-30*ell-2))==0)
+
+_previous_main=main
+
+def main():
+    pivot_checks();moment_checks();residual_checks();controls();support_checks()
+    signal.alarm(0)
+    print(f'{PASS} PASS, 0 FAIL; {time.monotonic()-START:.3f} s')
+
 if __name__=='__main__':main()
