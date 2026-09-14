@@ -263,3 +263,70 @@ replacement for the full equation. The previous controls still apply:
 b=0 families survive; both m strata and both leading roots were explicitly
 handled; simple-A and regular-A roots were kept separately. No translation,
 perfect-power claim, or transfer from an equation-only control was used.
+
+## 5. Round 4: the coupled sector requires aperiodic support
+
+**AUTHOR PROOF, unreviewed.** Here c is arbitrary. Assume the full normalized
+system, d>=3, b!=0, both leading roots, and write q=sum(q_i y^i), q_d=1.
+Suppose an integer ell>=2 divides every deficit d-i for which q_i!=0.
+Then
+
+ ell | (2d-1),   m=c=0,   A(omega y)=omega A(y)           (13)
+
+for every ell-th root of unity omega. In particular, bc!=0 requires the
+nonempty set of nonzero support deficits of q to have gcd 1. Monomial q
+is also excluded when b!=0 (take ell=2). This is a S1 exclusion, not an
+exclusion of the aperiodic S1 sector.
+
+Proof. The coefficient rows of E in degrees 4d-1 down to 2d+1 determine
+A_i for i=2d-1 down to 1. The new coefficient in row 4d-j is
+ alpha_j=4a(j+3-4d)-3.
+None vanishes: Res_a(f_d,alpha_j)=6((4d-j)^2-12d), positive for
+1<=j<=2d-1 and d>=3. Indeed (4d-j)^2-12d>=(2d+1)^2-12d>0.
+The c-dependent terms of E are mc y^2 q+2bc y^3, both below these rows.
+The b-dependent terms first enter at degree 2d+1. Consequently A_i, i>=2,
+are weighted-homogeneous polynomials in the q coefficients alone, with
+weight 2d-i when q_i has weight d-i (m=q_0 has weight d). Denominators
+are only the nonzero alpha_j, depending on a and d, not on the q_i.
+At the last row
+
+ A_1=gamma b+F_(2d-1)(q_i),
+ gamma=(2a-3/2)/alpha_(2d-1),                            (14)
+
+where F has weight 2d-1. Here gamma!=1, because gamma=1 would give
+((6-8d)a-3/2)^2=0, whereas f_d=0 gives that square equal to 3d.
+All nonzero input weights are multiples of ell. Thus A_1=b!=0 in (14)
+forces ell|(2d-1). Weight 2d-2 is not a multiple of ell, so A_2=c=0.
+If m!=0 then ell|d, contradicting ell|(2d-1); hence m=0. All positive
+A exponents are 2d modulo ell, namely 1; A_0=-m^2/4=0 finishes (13).
+This proof includes every coefficient zero stratum and uses no y translation.
+
+**Corollary 5.1 (arbitrary multiplicity, one orbit).** With c=0 and b!=0,
+there is no normalized solution with
+
+ q=y^k(y^ell+h)^e,  k>=2, ell>=1, e>=1, h!=0.            (15)
+
+For ell>1 this profile is excluded also when c!=0, by (13). At c=0,
+ell>1, equation (13) makes every nonzero q root have the same A-vanishing
+type. If none is a contact the reviewed C1 theorem applies; if all are
+contacts Theorem 4.3 applies. For ell=1 there is just one nonzero q root,
+so the same dichotomy holds without any symmetry argument. Multiplicity
+e is arbitrary, not inferred from finitely many e. The ell=1, c!=0
+profile is NOT excluded by this corollary.
+
+### Support oracle and deliberately surviving high-row control
+
+Predictions frozen before computation: the displayed symbolic resultant;
+c=0 on the cyclic high-row profile q=y^2(y^3+1)^2; and nonzero b,c are
+allowed by the HIGH ROWS alone for the aperiodic q=y^2(y+1)^7. The appended
+checker solves the high rows in an exact quadratic number field, for both
+leading roots, then independently recomputes the original square equation.
+The latter profile has nonzero low rows and is NOT a full solution. It is a
+hostile control against promoting support primitivity to S1 emptiness.
+The extended checker gives 91 PASS, 0 FAIL in under four seconds. All
+predictions matched. Neither fixed-degree unit ideals nor rational Groebner
+bases are recomputed.
+
+Updated first gap: aperiodic bc!=0, and c=0 with genuinely mixed contact and
+noncontact roots. Sections 4--5 remove entire uniform sectors, but do not
+supply the missing global incompatibility for either surviving sector.

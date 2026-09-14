@@ -135,7 +135,58 @@ hh,jj,tt=S.symbols('hh jj tt')
 check('R4 mixed-contact quotient degree',zero(2*(k0+hh+jj)-2-(2*k0-2+4*hh-2*tt)-2*(jj-hh+tt)))
 # Original b=0 family must not be excluded by the new b!=0 theorem.
 check('R4 homogeneous d=3 survives',zero(E(-(y**3+m)**2/4,y**3+m,m,0)))
+
+# R4-B predictions BEFORE computation: Res_a(fd,alpha_j) is the displayed
+# positive quadratic; cyclic high rows force c=0; aperiodic high rows can
+# have bc!=0 while still FAILING the full equation. No fixed-d unit ideal.
+j0,z0,v0=S.symbols('j0 z0 v0')
+al=4*a*(j0+3-4*d)-3
+check('R4 cyclic recurrence resultant',zero(S.resultant(fd,al,a)-6*((4*d-j0)**2-12*d)))
+check('R4 uniform nonvanishing of high-row factors',zero(((4*d-j0)**2-12*d).subs({j0:2*d-1-z0}).subs(d,3+v0)
+      -(13+16*v0+4*v0*v0+(14+4*v0)*z0+z0*z0)))
+
+# Coefficient extraction from E, with exact algebraic coefficients. This
+# deliberately constructs only the HIGH-ROW solution plus the initial data.
+def high_row_control(qexpr, sign):
+    qp=S.Poly(qexpr,y); dd=qp.degree(); rr=S.sqrt(3*dd)
+    field=S.QQ.algebraic_field(rr); cv=field.from_sympy; zz=field.zero
+    qs=[cv(qp.nth(i)) for i in range(dd+1)]; mm=qs[0]
+    aa=cv((3+sign*2*rr)/(12-16*dd))
+    def nth(poly,i): return poly[i] if 0<=i<len(poly) else zz
+    def cn(poly,other,n):
+        return sum((poly[i]*nth(other,n-i) for i in range(max(0,n-len(other)+1),min(len(poly)-1,n)+1)),zz)
+    def mul(poly,other): return [cn(poly,other,i) for i in range(len(poly)+len(other)-1)]
+    q2=mul(qs,qs); q3=mul(q2,qs); q4=mul(q2,q2)
+    AS=[zz]*(2*dd+1); AS[-1]=aa
+    for i in range(2*dd-1,0,-1):
+        n=2*dd+i
+        row=(6-2*n)*cn(AS,AS,n)-3*cn(AS,q2,n)+3*mm*cn(AS,qs,n)-cv(S.Rational(3,4))*mm*nth(q3,n)+cv(S.Rational(3,8))*nth(q4,n)
+        AS[i]=-row/((12-4*n)*aa-3)
+    gamma=(2*aa-cv(S.Rational(3,2)))/((8-8*dd)*aa-3)
+    bb=AS[1]/(1-gamma); cc=AS[2]; AS[1]=bb; AS[0]=-mm*mm/4
+    coeff=[]
+    for n in range(4*dd+1):
+        row=(6-2*n)*cn(AS,AS,n)-3*cn(AS,q2,n)+3*mm*cn(AS,qs,n)-2*bb*nth(AS,n-1)+cv(S.Rational(3,8))*nth(q4,n)-cv(S.Rational(3,4))*mm*nth(q3,n)+cv(S.Rational(3,2))*bb*nth(q2,n-1)+mm*cc*nth(qs,n-2)+(2*bb*cc if n==3 else zz)
+        coeff.append(row)
+    # Independent ORIGINAL square in a polynomial ring, not the recurrence.
+    from sympy.polys.rings import ring
+    pr,YR=ring('YR',field)
+    AP=sum((YR**i*co for i,co in enumerate(AS)),pr.zero)
+    QP=sum((YR**i*co for i,co in enumerate(qs)),pr.zero)
+    BP=QP*mm/4-YR*bb/6
+    original=6*(AP-QP**2/4+BP)**2-4*YR*AP*AP.diff(YR)-6*BP**2+YR*QP**2*bb+YR**2*QP*mm*cc+YR**3*2*bb*cc
+    check(f'R4 high-row engine original-square oracle d={dd},sign={sign}',all(original.get((i,),zz)==co for i,co in enumerate(coeff)))
+    check(f'R4 high rows actually zero d={dd},sign={sign}',all(not co for co in coeff[2*dd+1:]))
+    check(f'R4 control is NOT a full solution d={dd},sign={sign}',any(bool(co) for co in coeff[:2*dd+1]))
+    return AS,bb,cc
+
+for sign in (-1,1):
+    AS,bb,cc=high_row_control(y**2*(y**3+1)**2,sign)
+    check(f'R4 cyclic high rows force c=0, sign={sign}',bool(bb) and not cc)
+    check(f'R4 cyclic A exponents, sign={sign}',all(not co or i%3==1 for i,co in enumerate(AS)))
+    AS,bb,cc=high_row_control(y**2*(y+1)**7,sign)
+    check(f'R4 aperiodic high rows retain bc!=0, sign={sign}',bool(bb*cc))
 print(f'SUMMARY {passed} PASS, {failed} FAIL, {time.monotonic()-START:.3f} seconds')
-print('Full C_d OPEN. Binomial-profile theorem and principal parts AUTHOR PROOF, unreviewed.')
+print('Full C_d OPEN. R4 all-contact, contact-budget, cyclic-support and profile claims AUTHOR PROOF, unreviewed.')
 if hasattr(signal,'SIGALRM'): signal.alarm(0)
 raise SystemExit(bool(failed))
