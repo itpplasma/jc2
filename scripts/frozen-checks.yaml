@@ -336,6 +336,21 @@ direct-ggv-corner-tables-beyond-table-two:
   provenance: gate-run
   result: PASS
   seconds: 4.64
+direct-ggv-family-literal-chart:
+  cap_seconds: 300
+  command:
+  - python3 check_ggv_family_literal_chart_opus.py
+  - python3 check_ggv-b16-translation-and-ode.py
+  date: '2026-09-14'
+  expect: OVERALL PASS|PASS
+  files:
+    research/general-pq-carry-20260911/check_ggv-b16-translation-and-ode.py: b1bdb33b87c2822b176d7bf5b3eaae70a5ab12757c5cbe5b2247b2ad07c95180
+    research/general-pq-carry-20260911/check_ggv_family_literal_chart_opus.py: a0d37b9698aa01b9c8858f2b362d8c323c4376e6f6c7655d488fc4856f412132
+    research/general-pq-carry-20260911/ggv-b16-translation-and-ode-sonnet-20260914.md: 01a7696f1cdeb0195e14e95f9d8fafa69db3a64df4477afc37ac8e932c84f31e
+    research/general-pq-carry-20260911/ggv-family-literal-chart-opus-20260914.md: f8f223bbb56abeeec24b2931f8c8fc4aa16279050289e295814c9e5b4d61437d
+  provenance: gate-run
+  result: PASS
+  seconds: 20.93
 direct-ggv-literal-chart-corner-theorem:
   cap_seconds: 300
   command:
@@ -358,6 +373,21 @@ direct-ggv-normalization-dictionary:
   provenance: gate-run
   result: PASS
   seconds: 0.48
+direct-h2ii-general-m-endgame-leading-order:
+  cap_seconds: 300
+  command:
+  - python3 check_h2ii_general_m_endgame_opus.py
+  - python3 check_h2ii_general_m_endgame.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_h2ii_general_m_endgame.py: df5df4a00783f289ceadd69d5ffc122db7a1095cc2ee2b584b68a4546c1d1c3a
+    research/general-pq-carry-20260911/check_h2ii_general_m_endgame_opus.py: 98bbd562b551822feb24635321db51f950a8a6d0663e22d64d99034095e5f40e
+    research/general-pq-carry-20260911/h2ii-general-m-endgame-opus-20260914.md: 7260b52a184006f57949b0fd56ce5adfa2badb453f60bf5d142c07bfe390381a
+    research/general-pq-carry-20260911/h2ii-general-m-endgame-sonnet-20260914.md: 1faa59e3cc40bfc02465b7557ac96b71e8a9279084194ef39e43a3c997f7f277
+  provenance: gate-run
+  result: PASS
+  seconds: 20.06
 direct-horizontal-corner-contact:
   cap_seconds: 300
   command:

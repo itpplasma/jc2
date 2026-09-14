@@ -792,3 +792,43 @@ two systems.
 * New graph node: `t9-m3-cas-pipeline-and-endgame-certificate`, status
   EXACT-COMPUTATION-SELF-AUDIT. The proof map rebuilds with 0 errors and
   0 undefined references.
+
+## ggv-family-literal-chart-opus-20260914.md (GGV family restriction on the literal chart)
+
+14 September 2026. Author: Opus worker (packet ggv-family-literal-chart,
+escalation of the Sonnet translation note, which failed review: log
+`controller-uniform/reviews/ggv-sonnet.md`). Reviewer: GPT Luna, max
+effort, log `controller-uniform/reviews/ggv-family-opus.md`, prompt
+alongside. Verdict CONDITIONAL-PASS: no gap inside the scope; the
+condition is that the terminal claim carries q>p, p not dividing q, K=C
+and the audited corner and upper-face hypotheses (et1)-(et4) explicitly,
+which the integration wrote into the terminal claim and before S5. The
+reviewer's own oracle: the C4 control (m,n)=(2,3) has J(P,Q) nonconstant
+(26 terms) and dies at the first Keller-dependent step; the Diophantine
+step factors to 2n-3m+1 and gives (m,n)=(2j+1,3j+1) for all j; the
+Abhyankar control refutes only unqualified perfect-power steps, none of
+which occur (every such step is inside a cited theorem with [P,Q] in K^x
+and gcd visible). Checker 51/51, 0.2 s. Result promoted to PROVED HERE at
+the literal-chart scope (graph node direct-ggv-family-literal-chart); it
+claims no existence or nonexistence of a family member.
+
+## h2ii-general-m-endgame-opus-20260914.md (general-m leading-order endgame under r-collapse)
+
+14 September 2026. Author: Opus worker (packet h2ii-general-m-endgame,
+escalation of the Sonnet note, which failed review for its terminal claim
+while its Lemma 1 (exact depression identity) and Lemma 2 (tied
+coefficients nonzero for every m, n) were accepted as proved in full: log
+`controller-uniform/reviews/h2ii-sonnet.md`). Reviewer: GPT Luna, max
+effort, log `controller-uniform/reviews/h2ii-opus.md`. Verdict
+CONDITIONAL-PASS under r-collapse, the audited root-projection, high-row
+and finite-moment inputs, and the claim restricted to coprime m<n outside
+the residual set R; one requested repair, the tied-weight integrality
+bridge before (4.1) (a monomial of weighted degree W in the tied delta_i
+has v-exponent lambda W, so a non-integer lambda W forces the local
+homogeneous polynomial to vanish), inserted at integration. The
+reviewer's own oracle: the right-hand-side pairing [u^1] of
+(a/u+b) u^j (1+sum d_j u^(m-j))^(-j/m) equals b, a, 0 for j=1, 2, >=3 at
+m=4,5,6; checker 79/79, 16 s. Result promoted to PROVED HERE at that
+scope (graph node direct-h2ii-general-m-endgame-leading-order); the
+equality-order endgame on R, which contains the gcd=16 family, stays
+OPEN.
