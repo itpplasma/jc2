@@ -737,6 +737,27 @@ nodes:
     depends_on: [direct-ggv-literal-chart-corner-theorem, direct-ggv-normalization-dictionary]
     result: necessary surviving starting corners and faces for (1,4) (d=5, A_0=(5,20), four multiplicity patterns), (1,5) (d=6, corners (6,30) and (6,15) with their directions and patterns) and (3,5) (d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15); polynomial descent of the transformed pair is not supplied by face data
     boundary: classification of necessary shapes only; the (3,5) d-range is settled for d<=6 (d=3,4,5 excluded by the weight-(2,-1) transfer, d=6 first survivor); the transfer is Keller-preserving only for direction (2,-1), so the (1,4) and (1,5) tables rest on the plain sieve; the (1,5) rows (3,1,1) and (2,2,1) rest on the lane checker alone
+  - id: direct-finite-moment-coordinates-all-m
+    status: AUTHOR-PROOF-review-pending
+    review: controller review pending (other agent, 14 September; standalone checker 275 exact identities); Opus adversarial review launched
+    files: [research/general-pq-carry-20260911/finite-moment-coordinates-all-m.md, research/general-pq-carry-20260911/check_finite_moment_coordinates.py]
+    depends_on: [direct-s-coordinate-reduction]
+    result: claimed for every m, under r-collapse, the residual rows are equivalent to m-1 moment equations I_j'=Res_s(F^(-j/m)K) through a triangular residue pairing with nonzero diagonal, so integrability holds for all m and the row 1 forces a triple root of the cubic leading coefficient for all m
+    boundary: author proof; replaces the m<=6 integration checks of the s-coordinate note if it stands; no r-collapse, no emptiness claim
+  - id: direct-m3-weighted-collapse-and-pole-endgame
+    status: AUTHOR-PROOF-review-pending
+    review: controller review pending (other agent, 14 September; 130 exact face and ideal checks plus a scalar-input reconstruction); Opus adversarial review launched; the controller's msolve computations agree with the conditional endgame at n=4 and n=5
+    files: [research/general-pq-carry-20260911/m3-weighted-collapse-and-pole-endgame.md, research/general-pq-carry-20260911/check_m3n4_weighted_certificate.py, research/general-pq-carry-20260911/check_m3n4_scalar_input.py]
+    depends_on: [direct-s-coordinate-reduction, direct-finite-moment-coordinates-all-m, direct-chart-system-m3-reduction, direct-uniform-chart-reduction-n5-witness]
+    result: claimed, a two-digit principal-pole lemma (n=4 with W(0)!=0, n=5 without it) and finite weighted cuts prove r-collapse for (3,4) and (3,5) from the full 57-parameter form; under r-collapse the endgame is uniform for every n>3 coprime to 3 (finite no-gap Wronskian lemma and pole cases), with an equality-order endgame at n=4 ending in a Bezout identity; hence complete author-proof exclusions of the (3,4) and (3,5) chart systems
+    boundary: author proof; r-collapse for n>=7 and for m>=4 remains open; no B>20 or JC2 claim
+  - id: direct-s-coordinate-reduction
+    status: PROVED-HERE-scoped
+    review: controller derivation with checker (15 blocks, symbolic D_j); the collapsed (3,4) and (3,5) systems empty by msolve over F_32003 (n=4 also over Q)
+    files: [research/general-pq-carry-20260911/s-coordinate-reduction.md, research/general-pq-carry-20260911/controller-uniform/check_s_coordinate_reduction.py, research/general-pq-carry-20260911/controller-uniform/collapsed_endgame_m3.py]
+    depends_on: [direct-uniform-chart-reduction-n5-witness, direct-uniform-two-n-emptiness]
+    result: if deg_r F=m in the shifted chart (r-collapse; proved for m=2), then with s=Mr+T_0 over C(w) the rows above s^(m-2) force G=sum c_k [F^(k/m)]_+ and the residual system is exactly m-1 first-order equations in w with inhomogeneities kappa/M^2 and kappa(w/M-T_0/M^2); the rows are total derivatives for m<=6 and row 1 forces a triple root of M; at m=3 the collapsed family has thirteen parameters and the two Laurent equations are empty at n=4 and n=5
+    boundary: conditional on r-collapse for m>=3; the uniform endgame for all n is the open half (ii) of H2 unless the m3 author proof stands
   - id: corner-machine-route
     status: OPEN
     file: PLAN.md

@@ -107,25 +107,26 @@ H1. Uniform (2,n). CLOSED 14 September: independent review PASS, status
     s-coordinate reduction (`s-coordinate-reduction.md`) states the
     general-m form: under r-collapse (deg_r F=m in the shifted chart) the
     residual system is exactly m-1 scalar equations in w.
-H2. General m at d=4. Reformulated 14 September through
-    `s-coordinate-reduction.md`: (i) prove r-collapse, deg_r F=m in the
-    shifted chart, for m>=3 (Lemma S holds for all m; Lemma T must be
-    iterated because at m=3 its first order gives only M | V); (ii) then
-    the residual system is m-1 explicit equations in w whose row 1 forces
-    a triple root of M by residues (proved under (i)), and the endgame is a
-    pole-order comparison in v=w-alpha; at leading order the completion
-    ties D_1=-3phi^2, D_0=2phi^3 (a cusp), the tied coefficients are
-    nonzero for all n<400, and the first cascade steps are uniform in n
-    (`s-coordinate-reduction.md` section 6); under r-collapse the (3,4)
-    system is EMPTY (msolve, 68 equations, 18 unknowns, F_p and Q). Computational control: msolve on
-    the exact (3,4) and (3,5) coefficient systems. Older description: the
-    m-th root, 57 coefficients at m=3, resonant rows at tail indices
-    3,6,..,3m-3. Seed: `chart-system-m3-reduction.md`, the
-    (3,4) system reduced exactly to 84 equations in 32 variables with
-    kappa!=0 (Groebner exceeded its limit), the (3,5) residual rows set up;
-    the cube-root analogue of the square-root normal form is the first
-    thing to try. Exit: a proof for all coprime (m,n), or the exact
-    obstruction with a witness. With H1 and R6 this is B>20.
+H2. General m at d=4. State on 14 September, 02:50:
+    (i) r-collapse (deg_r F=m in the shifted chart): proved for m=2
+        (audited); for m=3 an AUTHOR PROOF for n=4 and n=5 exists
+        (`m3-weighted-collapse-and-pole-endgame.md`, two-digit
+        principal-pole lemma plus finite weighted cuts), under
+        independent review; n>=7 and m>=4 OPEN. The controller's
+        weight analysis of the full (3,4) identity confirms the
+        mechanism at the first weights (top-weight coefficient -44 v11^2
+        at (6,5), then x9^2, z8^2).
+    (ii) the endgame under r-collapse: the s-coordinate reduction gives
+        m-1 explicit equations (`s-coordinate-reduction.md`); at m=3 the
+        collapsed systems are EMPTY at n=4 and n=5 by msolve, and an
+        AUTHOR PROOF claims the uniform endgame for every n coprime to 3
+        (finite no-gap lemma, pole cases, n=4 Bezout endgame); the all-m
+        integrability is an AUTHOR PROOF (`finite-moment-coordinates-all-m.md`).
+    Exit: reviews of the two author proofs; then r-collapse for m=3, all n
+    (the weight table is n-independent where the faces are cubes, the
+    Lemma T steps need the two-digit lemma for general n), then m>=4.
+    Older description: the m-th root, 57 coefficients at m=3, resonant
+    rows at tail indices 3,6,..,3m-3.
 H3. The residual theorem in corner terms: replace the specific form
     r(r-lambda w)^3 by the corner data (face multiplicity pattern, weights,
     descent) so that R5 holds for every alpha=1 chart at once. Inputs: T2,
