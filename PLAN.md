@@ -100,7 +100,8 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
         named obstructions (U2 note): packet
         `packets/r3-h9-universal-pole-lemma.md`, claimed 21:15
     H5  U3 solve the delivered (2,3), d=6 residual system (18 rows).
-                                                          claimed 15:40, OPEN
+        PROVED HERE at the fixed scope 22:40 (direct-h5-laurent-23-d6-
+        emptiness, three Opus reviews): the first Laurent corner is EMPTY
     H2(iii) U4 Route B backup: dense-support termination at both ends.
               delivered and reviewed 19:40 (direct-ggv-ode-dense-middle-block):
               the gap is one statement, the middle residual R nonzero
@@ -643,6 +644,19 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     Round-4 prompt: decide the order-27 stratum (the face admits an
     angular source solution, so the rows, periods and endpoints must be
     used, not the face alone).
+    Status (chris, 14 Sep 22:40): H5 CLOSED at the fixed scope. The
+    worker's tip 11f9888 ("complete the fixed marked (2,3), d=6
+    emptiness argument") passed a third independent Opus review
+    (CONDITIONAL-PASS on the inherited specification (H1)-(H2) only;
+    58-check oracle, independent enumerator of the Newton-recursion
+    states): the first live alpha > 1 corner has NO solution with
+    kappa != 0, by the marked local Newton recursion with the source
+    equation, the lattice test and the recursion exits; the argument
+    needs neither the exact order 27, the endpoint constants nor the
+    periods, so every stratum and multiplicity is covered. Integrated
+    as direct-h5-laurent-23-d6-emptiness. Conditional on the H5
+    coverage/rescaling input and U1's normal form; nothing universal.
+    The T9 finite system below is now a control (a char-0 [-1] confirms).
     Status (chris, 14 Sep 22:05, T9): the stratum is now an exact finite
     system on main (t9-h5-order27-finite-system): 414 variables, 1005
     generators after exact linear elimination (rows t = -15..28, five

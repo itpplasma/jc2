@@ -594,13 +594,26 @@ direct-h5-decide-23-low-strata-exclusion:
   - python3 oracle_r3_h5_decide_23_astra_opus_2.py
   date: '2026-09-14'
   files:
-    research/general-pq-carry-20260911/check_r3_h5_decide_23_gpt_6_astra_pro.py: c2de76829ffb6d182335d853447ad29ffdc0489d0c5a859e5b80641ff2c3c1d5
+    research/general-pq-carry-20260911/check_r3_h5_decide_23_gpt_6_astra_pro.py: c054c41b414f7a09e45e7215a145dff128148068ae297b47e1e70951e85a5959
     research/general-pq-carry-20260911/oracle_r3_h5_decide_23_astra_opus.py: d0bc03abe447fba986d6d51ba39aeea11ecee4b4e4fb9ed7e7b5b444412c1336
     research/general-pq-carry-20260911/oracle_r3_h5_decide_23_astra_opus_2.py: b642aa87373046bccdb539e1cecebd61ef84cebeb62fbd7f54f612862ea636e2
-    research/general-pq-carry-20260911/r3-h5-decide-23-gpt-6-astra-pro-20260914.md: 57a46c8babe9d7a7d5d078148435394b8c2aab38aec5640ecc3cb6b23efeb5e1
+    research/general-pq-carry-20260911/r3-h5-decide-23-gpt-6-astra-pro-20260914.md: 4d23adaf08821adbc39e1b4b42bd0d8d11d562dea100e0bc31909fdf3fa07805
   provenance: gate-run
   result: PASS
-  seconds: 18.85
+  seconds: 33.29
+direct-h5-laurent-23-d6-emptiness:
+  cap_seconds: 300
+  command:
+  - python3 check_r3_h5_decide_23_gpt_6_astra_pro.py
+  - python3 oracle_r3_h5_decide_23_astra_opus_3.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_r3_h5_decide_23_gpt_6_astra_pro.py: c054c41b414f7a09e45e7215a145dff128148068ae297b47e1e70951e85a5959
+    research/general-pq-carry-20260911/oracle_r3_h5_decide_23_astra_opus_3.py: 1e9d518fb83a055345f8d12cf94fa613de113aca8a794a18d8db5498457a3d24
+    research/general-pq-carry-20260911/r3-h5-decide-23-gpt-6-astra-pro-20260914.md: 4d23adaf08821adbc39e1b4b42bd0d8d11d562dea100e0bc31909fdf3fa07805
+  provenance: gate-run
+  result: PASS
+  seconds: 15.69
 direct-h5-laurent-d6-reduction:
   cap_seconds: 300
   command:
