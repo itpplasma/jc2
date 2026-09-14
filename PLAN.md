@@ -145,7 +145,12 @@ H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
     and Theorem 1: only (m,n)=(2j+1,3j+1) occur for gcd=16; a worker
     translates this into the chart and attacks (3.8) directly with the
     residue and pole tools; translation not yet performed, nothing
-    quoted-checked yet.
+    quoted-checked yet. Handoff to max (chris, 14 Sep 10:20): the d=4
+    chart has degrees 16m, 16n, so it is the gcd=16 corner; if the
+    translation confirms (2j+1, 3j+1), the m=3, n>=7 cases of T10 and of
+    H2(i) are off the milestone path and the next open case is (5,7);
+    until it lands (today), T10 for n=4,5 only. Every r-collapse draft
+    must pass the Abhyankar weight-(1,0) control (AGENTS.md).
     General m at d=4. State on 14 September, 04:40:
     (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
         (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
