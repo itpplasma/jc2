@@ -848,3 +848,19 @@ scaling, d=0,1 edge cases) applied at integration. Status stays OPEN: d=5 with
 q4 != 0 (mod-p probe only), d=6, general d. Graph node
 direct-ggv-b16-ode-cascade (status OPEN, checker gated as EXACT for the fixed
 cases).
+
+## delta-three-maximal-face-classification.md (Delta=3 face classification, audit)
+
+14 September 2026. Author: MC-7 lane (Astra one-shot, 13 September).
+Reviewer: GPT Luna, max effort, log
+`controller-uniform/reviews/delta-three-audit.md`. Verdict CONDITIONAL-PASS
+at face scope: the mixed-sign rational companion, the exact ODE, the
+resonance exhaustion, the level relations, the corner equations and
+multiplicity tables, the strict-slope application, the extension degree
+[C(x,y):C(D,y)]=alpha and the birationality iff alpha=1 are proved in full;
+the reviewer solved the mixed-face ODE identity from the definitions at
+u=x^2 y^3, p=2 (A=-1/6, B=(7+I)/12, C=-1, J(F,tau)/F=1). First gap as the
+note states it: polynomial descent of the transformed pair is not inferred
+(and must not be). Checker 214/214, 4.4 s. Status promoted to PROVED HERE at
+face scope (graph node direct-delta-three-face-classification); this
+audits the polynomial-root premise of H4.
