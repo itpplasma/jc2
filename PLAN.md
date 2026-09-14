@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:35 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:50 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -191,7 +191,10 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     reviewed by GPT Luna before integration; end expected today.
     Status (chris, 14 Sep 10:35; replaces 08:58 and 09:40): (ii) worker
     ladder (Sonnet, then Opus, then Fable on failure; every attempt
-    reviewed by GPT Luna at max effort before integration). Sonnet:
+    reviewed by GPT Luna at max effort before integration). 11:50: the
+    equality-order endgame on the family under r-collapse (the residual
+    set R) started with an Opus worker (packet in the controller's
+    coordination directory; nobody else starts it). Sonnet:
     OPEN, review FAIL, but Lemma 1 (exact depression identity
     D_j = [s^j](s-T0)^{m-1}(s+(m-1)T0) + sum C(k,j)(F_k/M^k)(-T0)^{k-j})
     and Lemma 2 (the tied coefficients g_{n+1..n+m-1} of
@@ -215,7 +218,9 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     has a tracked route); Opus replay reviewed CONDITIONAL-PASS 11:00,
     integrated as PROVED HERE at the literal-chart scope (section 2).
     ODE: Opus note reviewed CONDITIONAL-PASS 11:15, integrated with the
-    scope repair (normalized subsystem; section 2); a Sonnet worker
+    scope repair (normalized subsystem; section 2); general d claimed
+    for one external frontier-model worker on `packets/ggv-ode-all-d.md`
+    (11:50; nobody else starts the all-d ODE while this stands); a Sonnet worker
     produces exact Nullstellensatz certificates for d=5 (open chart), 6
     and, on the cluster, 7, 8, and the dictionary d = deg q1 <-> (m,n)
     from GGV's construction.
@@ -320,6 +325,13 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     eliminated to a contradiction or a solution.
 H6. Owner: per family max via T2, after its packages; the uniform
     version chris, with H3.
+    Status (chris, 14 Sep 11:50): one external frontier-model worker on
+    the packet `packets/h6-uniform-coverage.md` (uniform bridge lemma for
+    every GGV starting corner by tracked coordinates, the corner data
+    beyond B=16, the reduction of the unrestricted statement to the
+    union over corners); reviewed by GPT Luna before integration; nobody
+    else starts H6 uniform while this line stands. T2 (max) continues
+    per family and feeds it.
     Coverage per chart family (the bridge lemma redone for each family).
 H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
     (section 7).
