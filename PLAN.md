@@ -432,7 +432,7 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     q4 != 0, d=6 chart 0, d=7, d=8 are char-0 msolve unit ideals only
     (exact for the files, not certificates; cofactor retries 21750567,
     2717142 at 24 h and 21750516 running; res4/res5 liftstd timed out at
-    6 h, resubmitted at 24 h); the dictionary
+    6 h, resubmitted at 24 h as 21750571 and 2718876); the dictionary
     d <-> (m,n) = (2d-1, 3d-2) is proved on the homogeneous branch and
     quoted-checked through GGV's own d=3 example (112, 80), not proved
     for nonhomogeneous mu0 != 0 data. Per the external audit, nothing
