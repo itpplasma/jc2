@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 18:35 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 19:50 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -59,10 +59,12 @@ Route (the corner machine). Every step is a theorem about one chart.
     R5  Residual emptiness: the 3m-1 rows with kappa!=0 have no solution.
                     m=2, all odd n, PROVED HERE (audited); (3,4), (3,5)
                     PROVED HERE (audited, conditional on the inherited
-                    inputs); m=3 all n and m>=4 OPEN (r-collapse); under
-                    r-collapse the m>=4 endgame is PROVED HERE (reviewed
-                    14 Sep) at leading order off an exact residual set
-                    whose main component is the family (2j+1,3j+1)
+                    inputs); r-collapse PROVED HERE for every coprime
+                    (m,n), m>=2, at d=4 (14 Sep, reviewed); the m>=4
+                    endgame PROVED HERE (reviewed) at leading order off an
+                    exact residual set whose main component is the family
+                    (2j+1,3j+1); on the family: empty for j<=5, (Res_j)
+                    for all j OPEN (= B2 on the family degrees)
     R6  Coverage: every counterexample of the corner lands in the chart
         (the bridge lemma).      d=4 PROVED HERE (audited), conditional on R5
                                  for every coprime (m,n): B>20 waits for H2
@@ -89,7 +91,9 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
     H5  U3 solve the delivered (2,3), d=6 residual system (18 rows).
                                                           claimed 15:40, OPEN
     H2(iii) U4 Route B backup: dense-support termination at both ends.
-                                                          claimed 15:40, OPEN
+              delivered and reviewed 19:40 (direct-ggv-ode-dense-middle-block):
+              the gap is one statement, the middle residual R nonzero
+              whenever b c != 0 uniformly in d; OPEN
     H10 U5 universal endgame on the atlas (after U1 lands).      OPEN
     H3, H4, H6 (polynomial submachine, CD/ADAPT) stay as the cheap
     subcase and as controls; they are no longer the critical path.
@@ -128,9 +132,12 @@ y + P^2 is an automorphism with gcd 16):
     A2 exhaustive finite normal form (projections, high rows, cutoff,
        kernel constants).                                     PROVED HERE
     A3 uniform r-collapse on the family (deg_r F = m, every stratum and
-       lower mode retained).   OPEN, rank 1A, H2(i): reduced 14 Sep (Opus,
-       reviewed 16:55, direct-h2i-rcollapse-cone-reduction) to Lemma P,
-       the squarefree-face lemma at (3,2), (2,1), (3,1); workers on it
+       lower mode retained).   PROVED HERE 14 Sep 19:50 for every coprime
+       (m,n), m >= 2, under the audited chart inputs: the cone reduction
+       (Opus, direct-h2i-rcollapse-cone-reduction) plus Lemma P (GPT
+       Astra, Opus review PASS with a 128-check oracle and every hostile
+       control, direct-h2i-rcollapse-uniform-d4). A second, external
+       proof (U2) is in review; both are recorded.
     A4 collapsed moments, triple root, leading-order valuation with the
        integrality bridge, the exact surviving equality-order system.
                                               PROVED HERE (necessary only)
@@ -140,7 +147,11 @@ y + P^2 is an automorphism with gcd 16):
                             (reviewed 14:10); (9,13), (11,16) char-0
                             unit ideal (18:20, cofactors pending);
                             (Piv_j) PROVED HERE for every j; (Res_j)
-                            for all j the remaining step (GPT Astra)
+                            for all j the remaining step, and by the
+                            reviewed dictionary (19:30,
+                            direct-h2ii-resj-ggv-dictionary) it is the
+                            SAME statement as B2 at d = j+1: A5-uniform
+                            and Route B's exclusion are one problem
     A6 conclusion B != 16, then B > 20 by GGV.            conditional
     Route B (GGV's ODE, literature framework)
     B1 corrected necessary reduction: B=16 gives a solution of (3.8)
@@ -150,7 +161,9 @@ y + P^2 is an automorphism with gcd 16):
        every d, both branches mu3 = 0 and mu3 != 0 (no division by mu3,
        no y-translation).                 OPEN, rank 1B, external packet
     B3 conclusion.                                          conditional
-    A needs A3 and A5; B needs B2 alone. GGHV's small-degree result
+    A needs A3 and A5; B needs B2 alone; A5-uniform = B2 on the family
+    degrees (reviewed dictionary), so the two routes share their last
+    obligation and do not back each other up. GGHV's small-degree result
     disposes of j = 1, 2 in the paper, so A3/A5 may start at j >= 3.
     Not mandatory for the B16 paper (regression controls only): the
     uniform m=2 theorem and the (2,n) certificates, the (3,5) exclusion,
@@ -248,6 +261,10 @@ logs in `controller-uniform/reviews/`, recorded in the reviews note):
   system, the exact negative-block elimination and the 18-moment pairing
   (`h5-laurent-d6-gpt-6-astra-pro-20260914.md`, direct-h5-laurent-d6-reduction;
   the (2,3) decision OPEN);
+- uniform r-collapse at d=4 for every coprime (m,n), m>=2, under the
+  audited chart inputs (`h2i-rcollapse-family-opus-20260914.md` cone
+  reduction, `h2i-rcollapse-family-astra-20260914.md` Lemma P;
+  direct-h2i-rcollapse-cone-reduction, direct-h2i-rcollapse-uniform-d4);
 - the corner-normal marked Laurent atlas for every GGV starting corner,
   with the exact reconstruction and the union theorem conditional on
   emptiness (`h6-uniform-coverage-astra-20260914.md`,
@@ -402,21 +419,23 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     UNFROZEN in the new gate; freeze them (`python3 scripts/gate.py
     --freeze`) in the chunk that brings them to `main`.
     General m at d=4. State on 14 September, 04:40:
-    (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
-        (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
-        lemma plus 21 weighted cuts, `m3-weighted-collapse-and-pole-endgame.md`);
-        OPEN for m=3, n>=7 and for m>=4. The next step is an n-uniform
-        principal-pole lemma at m=3 (the cuts are n-independent; the
-        F^(n/3) weight bookkeeping is what changes with n), then m=4.
+    (i) r-collapse (deg_r F=m in the shifted chart): PROVED HERE for
+        every coprime (m,n), m>=2 (14 Sep 19:50): the cone cut lemma and
+        the invariant rho(E) reduce it to Lemma P at the three squarefree
+        weights (direct-h2i-rcollapse-cone-reduction), and Lemma P is
+        proved by the complete-resonance subtraction in C(v)((s^-1))
+        leaving the source -a kappa, i.e. the ODE (S) with no polynomial
+        solution (direct-h2i-rcollapse-uniform-d4); the audited m=2,
+        (3,4), (3,5) cases are re-proved. H2(i) is closed on paper.
     (ii) the endgame under r-collapse: PROVED for every n>3 coprime to 3
         at m=3 (uniform, audited) and the all-m integrability and triple
         root are PROVED (`finite-moment-coordinates-all-m.md`, audited);
         general m: leading order AUTHOR PROOF off the residual set R
         (Status above, review running); on R the equality-order endgame
         (the analogue of the m=3, n=4 section 5) is the open step.
-    Exit: (i) for m=3 all n, then m>=4; with the audited bridge lemma this
-    is B>20. If the family theorem passes review: (i) and (ii) on
-    (2j+1,3j+1) only, next (7,10).
+    Exit: (i) DONE; (ii) on the family: (Res_j) for all j (= B2 at
+    d = j+1 by the reviewed dictionary); with the audited bridge lemma
+    this is B>20.
 H3. Owner: chris, now (no run data).
     Status (chris, 14 Sep 10:35; replaces 09:40): Sonnet attempt
     CONDITIONAL, review FAIL: the claim that row 1 forces kappa/M^2 to
@@ -741,9 +760,9 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     by a Groebner basis over Q. The second-machine attempt on the full
     (3,4) system (168 polynomials, 62 variables) was stopped after
     57 minutes at F4 degree 7 and 30 GB.
-T10. Owner: chris (claimed 15:05 from max; Sonnet package; demoted to
-    a control: the family's first chart problem is (5,7) with n-m = 2,
-    where the m=3 cuts do not apply as written).
+T10. DONE as a control 14 Sep 18:55 (chris, Sonnet package, reviewed:
+    t10-cube-face-table-m3; the six ordinary cuts agree for n = 4, 5, 7,
+    8; P_7, P_8 polynomial, descent-ring membership not checked).
     Uniform-n cube-face table for m=3 (feeds H2(i)). Compute the top
     weighted coefficients of J(F, P_n + lower modes) at the weights of the
     table in `m3-weighted-collapse-and-pole-endgame.md` section 3 from the

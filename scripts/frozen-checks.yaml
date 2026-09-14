@@ -397,6 +397,18 @@ direct-ggv-ode-all-d-support-and-germs:
   provenance: gate-run
   result: PASS
   seconds: 3.67
+direct-ggv-ode-dense-middle-block:
+  cap_seconds: 300
+  command:
+  - python3 check_u4_ode_dense_termination.py
+  date: '2026-09-14'
+  expect: OPEN
+  files:
+    research/general-pq-carry-20260911/check_u4_ode_dense_termination.py: d0db285d4911215a1a4f55e7e6b41125f7794795cc27b4b2b35eefba5e1f9f16
+    research/general-pq-carry-20260911/u4-ode-dense-termination-astra-20260914.md: effdcb64343397d858f95347ebd2828ae6ab79b650171c923a3cbdb64a782093
+  provenance: gate-run
+  result: PASS
+  seconds: 8.5
 direct-h2i-rcollapse-cone-reduction:
   cap_seconds: 300
   command:
@@ -412,6 +424,18 @@ direct-h2i-rcollapse-cone-reduction:
   provenance: gate-run
   result: PASS
   seconds: 22.17
+direct-h2i-rcollapse-uniform-d4:
+  cap_seconds: 300
+  command:
+  - python3 check_h2i_rcollapse_family_astra.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_h2i_rcollapse_family_astra.py: 0f5fb7bf635da8bcd6b2b1d53763d8b3c77d1eb65c7a9679327615f8cf3a0c33
+    research/general-pq-carry-20260911/h2i-rcollapse-family-astra-20260914.md: fd45d4d06c0bef8e5d2c245bb1fdb72eabccefee501a3678d60180931751fa94
+  provenance: gate-run
+  result: PASS
+  seconds: 5.6
 direct-h2ii-family-equality-endgame:
   cap_seconds: 300
   command:
@@ -451,6 +475,18 @@ direct-h2ii-general-m-endgame-leading-order:
   provenance: gate-run
   result: PASS
   seconds: 20.06
+direct-h2ii-resj-ggv-dictionary:
+  cap_seconds: 300
+  command:
+  - python3 check_h2ii_family_resj_astra.py
+  date: '2026-09-14'
+  expect: 0 failures
+  files:
+    research/general-pq-carry-20260911/check_h2ii_family_resj_astra.py: bd139d3e666656c2b321066cf7fb10b4ffc9cf1bf0617065c4679eeda01330cb
+    research/general-pq-carry-20260911/h2ii-family-resj-astra-20260914.md: 7fe3eab8943792b737addb0486eaac38b449f80ac455459a26bc19c522655075
+  provenance: gate-run
+  result: PASS
+  seconds: 4.35
 direct-h3-corner-residual-uniform:
   cap_seconds: 300
   command:
@@ -816,6 +852,18 @@ t1-python-replays-cluster:
   provenance: gate-run
   result: PASS
   seconds: 0.03
+t10-cube-face-table-m3:
+  cap_seconds: 300
+  command:
+  - python3 check_t10_cube_face_table.py
+  date: '2026-09-14'
+  expect: PASS|pass
+  files:
+    research/general-pq-carry-20260911/check_t10_cube_face_table.py: 9b3e8eadd7bb5e8ee004b6e874e24f682cb3afd7577ebcd77c971e040dfecbe1
+    research/general-pq-carry-20260911/t10-cube-face-table-sonnet-20260914.md: caf3045355cca8fb26948a64bfe8133be7454eab139b15a7bb2a96963025cc24
+  provenance: gate-run
+  result: PASS
+  seconds: 1.87
 t2-corner-tables-coordinate-sum-40:
   cap_seconds: 300
   command:
