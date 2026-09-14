@@ -828,6 +828,18 @@ t2-corner-tables-coordinate-sum-40:
   provenance: gate-run
   result: PASS
   seconds: 0.06
+t4b-chart-polygon-14-15:
+  cap_seconds: 300
+  command:
+  - python3 check_t4b_chart_polygon_14_15.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_t4b_chart_polygon_14_15.py: aae3fcc3376ebfa56df8e9b13ddec943a183c1294f38b95e8b83f17a566a877f
+    research/general-pq-carry-20260911/t4b-chart-polygon-14-15-sonnet-20260914.md: 53f85c856702e5a51c4bdd2dbfbaf3590207f481f33eb829a41deb268dce44fc
+  provenance: gate-run
+  result: PASS
+  seconds: 1.23
 t7-cusp-boundary-controls:
   cap_seconds: 120
   command:

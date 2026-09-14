@@ -1,5 +1,7 @@
 # T4(b): chart-polygon consequences for the literal (1,4) and (1,5) charts
 
+Reviewed twice 14 September (GPT Luna, max effort; logs `controller-uniform/reviews/t4b-sonnet.md` FAIL on unstated descent and an unproved lower-branch w-bound, repaired; `t4b-repaired.md` CONDITIONAL-PASS): CONDITIONAL on the literal chart having C(y) = y^beta and B(y) = -c y, on F, G in A (descent), on the selected single-root branch with a common lambda_0 and compatible face normalization, and, for the (1,5) lower corner, on the support inequalities 3a - b <= 3m, a <= 6m (and the Q analogue), which T2's tables do not prove for the complete pair; the chart map, monomial expansion, Jacobian, total-degree row bound, ordinary-corner depths, the forced-antidiagonal theorem and the (2,3) lattice counts PROVED IN FULL under those hypotheses; the second lower-edge forcing computation OPEN. Not a statement about an actual Keller pair.
+
 14 September 2026. Worker packet on technical package T4(b) (`PLAN.md`
 section 4, "T4. Finite systems for the next charts (feeds H5 and H3)"),
 slug `t4b-chart-polygon-14-15`, model Sonnet. **CONDITIONAL: on polynomial

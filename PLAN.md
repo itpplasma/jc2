@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 17:30 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 17:50 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -607,8 +607,11 @@ T3. Owner: chris (claimed 15:05 from max; Sonnet package using the H4
     alpha=1 (`delta-three-maximal-face-classification.md`) prove
     polynomiality of the literal transforms in the chart (D,1/y) following
     `g2-delta2-higher-root-reduction.md` section 5.
-T4. Owner: chris ((b) claimed 15:05 from max, Sonnet package; (a)
-    subsumed by the H5 packet while its Status line stands (14 Sep)).
+T4. Owner: chris. (b) DONE 14 Sep 17:50 (Sonnet package, repaired
+    once, reviewed CONDITIONAL-PASS: t4b-chart-polygon-14-15, conditional
+    on descent, the single-root branch and the lower-corner support
+    inequalities; the second lower-edge forcing computation open); (a)
+    subsumed by the H5 packet while its Status line stands (14 Sep).
     Finite systems for the next charts (feeds H5 and H3). (a) The (3,5)
     chart at its first live corner d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15:
     build the finite LAURENT system in the symplectic chart u=xy^2, v=1/y
