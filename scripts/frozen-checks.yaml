@@ -1153,6 +1153,18 @@ t9-ggv-ode-fixed-degree-certificates:
   provenance: gate-run
   result: PASS
   seconds: 16.53
+t9-h5-order27-finite-system:
+  cap_seconds: 300
+  command:
+  - python3 check_t9_h5_order27_system.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_t9_h5_order27_system.py: 2d0bbc35144cc195a6ea7c3923dd00ecedeac38de74def9766c3832aae38aab9
+    research/general-pq-carry-20260911/controller-uniform/cas-pipeline/h5_order27_system.py: f621739739e679fae106eae74f15fd7d540905123749dea86c7722a0c4d68702
+    research/general-pq-carry-20260911/t9-h5-order27-system-20260914.md: 7a3adae788ca38ed8d556f7be8d35c1e65ef1f59732143b146382f16f075c36e
+  provenance: gate-run
+  result: PASS
+  seconds: 27.31
 t9-h9-newton-fan-detecting-weight-recon:
   cap_seconds: 300
   command:

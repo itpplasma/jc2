@@ -633,6 +633,15 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     Round-4 prompt: decide the order-27 stratum (the face admits an
     angular source solution, so the rows, periods and endpoints must be
     used, not the face alone).
+    Status (chris, 14 Sep 22:05, T9): the stratum is now an exact finite
+    system on main (t9-h5-order27-finite-system): 414 variables, 1005
+    generators after exact linear elimination (rows t = -15..28, five
+    periods, lambda = c = 1 by torus action, kappa != 0); local msolve
+    mod p timed out at 10 min in the first degree-3 F4 round; cluster
+    msolve jobs 21750572 (p = 32003), 2720052 (p = 1073741789), 21750573
+    (char 0), 12 h / 300 GB, running; liftstd script prepared. A
+    timeout is expected; then a smarter reduction (period pivots P_3..P_6
+    raise degrees to 6) or the conceptual argument of the H5 worker.
     alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
