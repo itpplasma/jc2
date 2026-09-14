@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 15:05 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 15:40 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -69,6 +69,32 @@ Route (the corner machine). Every step is a theorem about one chart.
 
     JC2 = R2..R6 for every GGV corner, including the charts with alpha>1
     where R3 has no root-coordinate chart (section 3, H5).
+
+Full JC2 route (chris, 14 Sep 15:40; B16 is a checkpoint, not the goal):
+every route in this repository ends at the same load-bearing theorem, the
+pole lemma (r-collapse), followed by the residue/valuation/equality-order
+endgame. The universal formulation now visible from the H5 and H6
+frontier notes (in review) is one object for every corner: the marked
+finite Laurent system L(c; m, n) on H6's corner-normal atlas (x = z w^{rho-1},
+y = w^{-h}, exact marked image, bracket -h kappa w^{rho-h-2}, homogeneous
+Laurent leading form), with the polynomial d=4 chart as the case h = 1,
+rho = 4 and the H5 (3,5), d=6 system as the first Laurent calibration.
+Items, each a repository packet for a frontier worker (packets/u1..u5):
+    H8  U1 universal marked-Laurent normal form (R4 on the atlas: root
+        projections F^{k/(Nm)}, high rows solved, negative block
+        eliminated, complete moment pairing, dictionary to d=4 and to the
+        H5 system).                                     claimed 15:40, OPEN
+    H9  U2 universal pole lemma (collapse on the atlas; the d=4 family
+        instance is A3 = Lemma P of the Opus note).      claimed 15:40, OPEN
+    H5  U3 solve the delivered (2,3), d=6 residual system (18 rows).
+                                                          claimed 15:40, OPEN
+    H2(iii) U4 Route B backup: dense-support termination at both ends.
+                                                          claimed 15:40, OPEN
+    H10 U5 universal endgame on the atlas (after U1 lands).      OPEN
+    H3, H4, H6 (polynomial submachine, CD/ADAPT) stay as the cheap
+    subcase and as controls; they are no longer the critical path.
+    Full JC2 = U1 + U2 + U5 (+ R1, R2 as audited/quoted-checked and the
+    H6 coverage implication), with B16 = the d=4 instance.
 
 First milestone: gcd(deg P,deg Q)!=16 for every counterexample, i.e. GGV's
 B>20 (R5 for all coprime (m,n) at d=4 plus R6). Then B beyond the next
@@ -333,7 +359,16 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     for nonhomogeneous mu0 != 0 data. Per the external audit, nothing
     here is a milestone: Route B needs the all-d theorem (B2); the fixed
     d and the dictionary are supplements. The chart route's target stays
-    the uniform-in-j theorems A3, A5.
+    the uniform-in-j theorems A3, A5. 15:20: the external all-d worker
+    (Astra, `packets/ggv-ode-all-d.md`) reviewed CONDITIONAL-PASS and
+    integrated (direct-ggv-ode-all-d-support-and-germs): a necessary
+    support-semigroup condition, the full-Laurent resonances (extra ones
+    at d = 3 t^2 outside the polynomial window), and formal germs with
+    mu0 != 0 at every d, so the local theory cannot close B2; the exact
+    remaining question is polynomial termination of the dense-support
+    formal solutions at both ends. B2 OPEN; next attempt only on that
+    question: `packets/u4-ode-dense-termination.md`, claimed 15:40 for a
+    frontier worker.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
     (family replay, general-m endgame), both reviewed and on `main`,
@@ -447,7 +482,8 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     triangular; the first residue obstruction I_1' = kappa/sqrt(B) has a
     rational primitive on the quadratic cover; the (2,3) decision OPEN.
     Next H5 packet after review: solve the 18-row residual system, do
-    not rebuild it.
+    not rebuild it: `packets/u3-h5-solve-23.md`, claimed 15:40 for a
+    frontier worker.
     alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
@@ -489,7 +525,20 @@ H6. Owner: per family max via T2, after its packages; the uniform
     calibration) instead of CD/ADAPT per corner.
     Coverage per chart family (the bridge lemma redone for each family).
 H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
-    (section 7).
+    (section 7). G1: an obstruction record (outcome C) on
+    `origin/backup/g1-character-derham-20260914` (in review), to be
+    integrated as a no-go; not reopened without a representative-sensitive
+    mechanism.
+H8. Owner: chris (frontier worker, packet `packets/u1-universal-laurent-r4.md`).
+    Status (chris, 14 Sep 15:40): claimed; the universal marked-Laurent
+    normal form on H6's atlas; nobody else starts it while this stands.
+H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
+    Status (chris, 14 Sep 15:40): claimed; the universal pole lemma; the
+    d=4 family instance is A3 (two workers on Lemma P now); the universal
+    worker builds on their notes, does not duplicate them.
+H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
+    to start after H8's note is on main).
+    Status (chris, 14 Sep 15:40): claimed, not started.
 
 ## 4. Technical work packages (owner per item)
 

@@ -385,6 +385,18 @@ direct-ggv-normalization-dictionary:
   provenance: gate-run
   result: PASS
   seconds: 0.48
+direct-ggv-ode-all-d-support-and-germs:
+  cap_seconds: 300
+  command:
+  - python3 check_ggv_ode_all_d.py
+  date: '2026-09-14'
+  expect: 0 FAIL
+  files:
+    research/general-pq-carry-20260911/check_ggv_ode_all_d.py: ea3ee7511f3c3e59206446d5e8bd6eccb955818e71dcaf0e3b5f6d900976ee97
+    research/general-pq-carry-20260911/ggv-ode-all-d-astra-20260914.md: df340eeb0b92213be04095cc0fb17b827a9917a2cd89a6c9cb9fbfee2eb44728
+  provenance: gate-run
+  result: PASS
+  seconds: 3.67
 direct-h2ii-family-equality-endgame:
   cap_seconds: 300
   command:
