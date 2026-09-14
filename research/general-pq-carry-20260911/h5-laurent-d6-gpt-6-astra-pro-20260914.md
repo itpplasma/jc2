@@ -1,5 +1,7 @@
 # H5, d=6: two-ended Laurent reduction and the exact negative-block certificate
 
+Reviewed 14 September (GPT Luna, max effort; log `controller-uniform/reviews/h5-astra.md`): CONDITIONAL-PASS as the R4/R5 reduction at the d=6 Type II support scope with the explicit p = 4m -> 6m rescaling of the cited support input as a hypothesis; the polygon and chart dictionary, the cover Jacobian and Euler corrections, the high-row normal form over C(u) with all sixth-root modes, the negative-block induction with the 64-pivot certificate, the residual system (12)-(13) and the Laurent moment equivalence (15) over C(u, sqrt B), and the first-moment primitive (16) are PROVED HERE at that scope; the (2,3) decision is OPEN as the note states. Status after review: PROVED HERE (reduction), decision OPEN; next packet `packets/u3-h5-solve-23.md`.
+
 14 September 2026. GPT-6 Astra Pro. **OPEN: the terminal (2,3) decision is
 not obtained.** Sections 1--6 give author proofs of the reductions stated
 there; they are not an emptiness certificate or a status promotion.

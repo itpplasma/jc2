@@ -1,4 +1,6 @@
-# H2(ii) uniform in j: (Piv_j) proved in closed form, (Res_j) the remaining gap
+# H2(ii) uniform in j
+
+Reviewed 14 September (GPT Luna, max effort; log `controller-uniform/reviews/h2ii-uniform-fable.md`): CONDITIONAL-PASS under r-collapse, the audited inputs and (Res_j) for every j: sections 1-2 (tied form, torus grading, variation identity, columns) PROVED IN FULL, section 3 conditional on the corrected Proposition 3.3 of the equality-endgame note, section 4's norm identities and positivity inequalities PROVE (Piv_j) for every j >= 2 (not an extrapolation), section 6 the fixed j = 2, 3 systems; (Res_j) for all j UNSUPPORTED, smallest open case j = 4, (9,13) (the header's "j >= 4" is corrected to j >= 4 at integration). Status after review: (Piv_j) PROVED HERE for every j; A5 uniform = (Res_j).: (Piv_j) proved in closed form, (Res_j) the remaining gap
 
 14 September 2026 (Fable worker, packet h2ii-family-uniform, last rung; branch off `chris`).
 Status of the terminal claim: **CONDITIONAL on (Res_j)** for every j >= 2, with the first
@@ -22,7 +24,7 @@ ESTABLISHED (cited with section): h2ii-general-m-endgame-opus-20260914.md (revie
   scaled grading and Proposition 3.3 (the degree bookkeeping), Definition (Res_j) over every
   surviving post-pivot constraint, Theorem 4.3 (reduction to (Piv_j) + (Res_j));
   finite-moment-coordinates-all-m.md sec. 2 ((3)-(5)). r-collapse is a hypothesis throughout.
-FIRST GAP: (Res_j) for j >= 5: the 2j-1 homogeneous constraints R_e (one per scaled degree
+FIRST GAP: (Res_j) for j >= 4: the 2j-1 homogeneous constraints R_e (one per scaled degree
   e = 2j+2..4j, weighted homogeneous of weight e in the free modes c_(3j), .., c_(2j+2), c_(2j) of
   weights 1, .., j-1, j+1) have no common zero off {P_1 = 0}. No closed form of the R_e exists
   here; they are dense (section 6), their lowest-order terms are quadratic, no triangular

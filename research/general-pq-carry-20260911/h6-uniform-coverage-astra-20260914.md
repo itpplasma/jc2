@@ -1,5 +1,7 @@
 # H6: a uniform marked Laurent atlas, and the remaining narrow-chart bridge
 
+Reviewed 14 September (GPT Luna, max effort; log `controller-uniform/reviews/h6-astra.md`): CONDITIONAL-PASS with the hypotheses that GGV v3 applies to the chosen B-attaining standard pair, that C_N and L(c; m, n) are instantiated with every listed stratum, and that the universal emptiness premise of section 6 is assumed: sections 1 (affine/minimality and tracked translations), 2 (corner sieve, necessary superset), 3 (exponent cone, face transport, determinant and reconstruction) and 6 (the union theorem, conditional on emptiness of every L) PROVED HERE at their scopes; section 7's CD(N,c)/ADAPT(c) into the pre-existing narrow R4/R5 charts UNSUPPORTED (the note says so); the literal terminal claim (coverage by the narrow charts) is therefore not established, the marked-Laurent reformulation is. Status after review: PROVED HERE at the atlas scope; the universal route (PLAN H8-H10) builds on it.
+
 14 September 2026. **CONDITIONAL** for the packet's bridge into the existing
 R3/R4/R5 chart families, on the corner-data/adapter obligations in section 7.
 **AUTHOR PROOF**, unreviewed, for the uniform necessary corner envelope, the

@@ -1,5 +1,7 @@
 # G1: global character localization and the boundary cost of pole removal
 
+Reviewed 14 September (GPT Luna, max effort; log `controller-uniform/reviews/g1-derham.md`): CONDITIONAL-PASS at the stated Keller scopes: the affine nontrivial-character no-go is sound (Theorem 1 extends nontrivial-character cohomology classes only; Theorem 2 leaves the function coefficient and the E-boundary cost polar; the principal-parts map kills only global sections' vectors); the recorded first gap `complete boundary attachment/regularity at E => h in O_(S,F)` stands as the exact unsupported arrow; the aside on the localization principle without a Keller mate is unproved and unused. Integrated as an obstruction record (outcome C) on the G1 route, which is not reopened without a representative-sensitive mechanism (bounded pole lattices, weighted full moments, a representative regular at all other boundary primes).
+
 14 September 2026. **AUTHOR PROOF; independent computational implementation PASS; independent mathematical review pending. Outcome C at the precise scope below. G1 and unrestricted JC2 remain OPEN.** No r-collapse, B16 equality-order endgame, GGV ODE, or other open corner-machine result is a premise.
 
 Mathematical input freeze: `ac0f7aff7025aea8ba5c8394dcbc7f16724cccac`.

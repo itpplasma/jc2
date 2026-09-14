@@ -950,3 +950,29 @@ reviewer's own oracle from the definitions: [v^-5] I_2 = 7 delta^5
 (5,7). Checker 44/44, 10 s. Status: PROVED HERE at (5,7), (7,10) under
 r-collapse (graph node direct-h2ii-family-equality-endgame); uniform in j
 OPEN, reduced to (Piv_j) + (Res_j), escalated to the last rung.
+
+## Frontier-worker and backup-lane notes of 14 September (H5, H6, G1) and the Fable A5 note
+
+14 September 2026, reviews by GPT Luna at max effort with own oracles, logs
+in `controller-uniform/reviews/`:
+
+- `h5-laurent-d6-gpt-6-astra-pro-20260914.md` (external GPT-6 Astra Pro
+  worker, packets/h5-laurent-d6.md): CONDITIONAL-PASS as the R4/R5
+  reduction at the d=6 Type II scope (p = 4m -> 6m rescaling explicit);
+  the complete Laurent system, negative-block elimination (64 pivots),
+  18 residual moments with complete pairing PROVED HERE at scope; the
+  (2,3) decision OPEN. Node direct-h5-laurent-d6-reduction.
+- `h6-uniform-coverage-astra-20260914.md` (external GPT Astra worker,
+  packets/h6-uniform-coverage.md): CONDITIONAL-PASS: the necessary corner
+  envelope, the corner-normal marked Laurent atlas, the exact reconstruction
+  and the union theorem PROVED HERE at scope; the narrow-chart adapter
+  CD/ADAPT unsupported (as the note says). Node direct-h6-marked-laurent-atlas.
+- `g1-character-derham-global-obstruction.md` (Chris, backup lane):
+  CONDITIONAL-PASS at the Keller scopes: the affine nontrivial-character
+  no-go is sound, the recorded gap stands; integrated as the obstruction
+  record obstruction-g1-character-localization (outcome C).
+- `h2ii-family-uniform-fable-20260914.md` (Fable): CONDITIONAL-PASS;
+  (Piv_j) PROVED HERE for every j >= 2 by the norm identities and the
+  positivity inequalities; (Res_j) for j >= 4 unsupported (smallest open
+  (9,13), corrected from "j >= 5" at integration). Node
+  direct-h2ii-family-pivots-uniform.
