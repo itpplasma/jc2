@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 16:00 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 16:25 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -240,6 +240,20 @@ logs in `controller-uniform/reviews/`, recorded in the reviews note):
 - R5(i)-(iii) for every alpha=1 corner with top form r w^b, conditional
   on descent, r-collapse and b <= m+n
   (`h3-uniform-corner-residual-opus-20260914.md`, direct-h3-corner-residual-uniform);
+- the (3,5) corner at d=6, (m,n)=(2,3): the complete finite Laurent
+  system, the exact negative-block elimination and the 18-moment pairing
+  (`h5-laurent-d6-gpt-6-astra-pro-20260914.md`, direct-h5-laurent-d6-reduction;
+  the (2,3) decision OPEN);
+- the corner-normal marked Laurent atlas for every GGV starting corner,
+  with the exact reconstruction and the union theorem conditional on
+  emptiness (`h6-uniform-coverage-astra-20260914.md`,
+  direct-h6-marked-laurent-atlas; the narrow-chart adapter OPEN);
+- (Piv_j) for every j >= 2 on the family
+  (`h2ii-family-uniform-fable-20260914.md`, direct-h2ii-family-pivots-uniform;
+  (Res_j) for j >= 4 OPEN);
+- the G1 character-localization no-go (outcome C,
+  `g1-character-derham-global-obstruction.md`,
+  obstruction-g1-character-localization);
 - GGV (3.8) on the normalized subsystem: the residue identity
   mu0 = mu2 A''(0)/6, mu3 mu0 = -mu1 mu2 (GGV's unproved claim), the
   corrected third initial condition, the all-d resonance structure, d<=4
@@ -309,7 +323,9 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     torus action; the pivot-minor norms factor into j, j+1, 2j+1, 3j+1,
     3j+2, 4j+1 and two explicit quadratics, none vanishing in range;
     the (5,7) x=1/5 anomaly explained); (Res_j) open for j >= 4, the
-    j=4 decision unfinished in ten minutes. 15:05: a Sonnet worker
+    j=4 decision unfinished in ten minutes; reviewed CONDITIONAL-PASS
+    16:20 and integrated ((Piv_j) PROVED HERE for every j,
+    direct-h2ii-family-pivots-uniform). 15:05: a Sonnet worker
     decides (Res_4), (Res_5) exactly on the clusters; a GPT Astra worker
     attacks (Res_j) for all j structurally; A3: the Opus worker continues,
     a GPT Astra worker attacks it by a valuation invariant, a Sonnet
@@ -473,7 +489,8 @@ H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     d=6, smallest case (2,3) decided); reviewed by GPT Luna before
     integration; nobody else starts H5 or T4(a) while this line stands.
     Status (chris, 14 Sep 15:05): delivered on
-    `origin/worker/h5-laurent-d6-astra-20260914` (67e83e8; in review):
+    `origin/worker/h5-laurent-d6-astra-20260914` (67e83e8; reviewed
+    CONDITIONAL-PASS 16:20, integrated, branch deleted):
     the complete finite Laurent system at (2,3), d=6, with both endpoint
     faces and the original support, the negative G-block eliminated by
     an exact 64-pivot triangular elimination to eight endpoint constants,
@@ -512,8 +529,8 @@ H6. Owner: per family max via T2, after its packages; the uniform
     else starts H6 uniform while this line stands. T2 (chris, Sonnet)
     continues per family and feeds it.
     Status (chris, 14 Sep 15:05): delivered on
-    `origin/worker/h6-uniform-coverage-astra-20260914` (9801af7; in
-    review): CONDITIONAL for the bridge into the existing narrow charts
+    `origin/worker/h6-uniform-coverage-astra-20260914` (9801af7; reviewed
+    CONDITIONAL-PASS 16:20, integrated, branch deleted): CONDITIONAL for the bridge into the existing narrow charts
     (obligations CD(N,c): the successor/upper-face/highest-coefficient
     data beyond B=16, where Corollary 7.13's step v_(1,1)(m A0) = 16m is
     B=16-specific; ADAPT(c): the transport into the narrow R4/R5 chart
@@ -525,10 +542,11 @@ H6. Owner: per family max via T2, after its packages; the uniform
     calibration) instead of CD/ADAPT per corner.
     Coverage per chart family (the bridge lemma redone for each family).
 H7. Fallback only if H3 or H5 fail: the universal producers G0/G1
-    (section 7). G1: an obstruction record (outcome C) on
-    `origin/backup/g1-character-derham-20260914` (in review), to be
-    integrated as a no-go; not reopened without a representative-sensitive
-    mechanism.
+    (section 7). G1: the character-localization obstruction record
+    (outcome C, reviewed CONDITIONAL-PASS 16:20, integrated as
+    obstruction-g1-character-localization from
+    `backup/g1-character-derham-20260914`); not reopened without a
+    representative-sensitive mechanism.
 H8. Owner: chris (frontier worker, packet `packets/u1-universal-laurent-r4.md`).
     Status (chris, 14 Sep 15:40): claimed; the universal marked-Laurent
     normal form on H6's atlas; nobody else starts it while this stands.
