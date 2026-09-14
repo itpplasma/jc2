@@ -470,7 +470,13 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     contact trichotomy and the full contact principal part, and the
     binomial-profile theorem (no m = c = 0 solution with a two-monomial
     q at either root, every d); still open in that sector: three or more
-    monomials at m = 0 and every m != 0 contact profile. Route A (round
+    monomials at m = 0 and every m != 0 contact profile. R4 appends
+    (8fc6900, Opus CONDITIONAL-PASS, 69-check oracle, merged): every
+    all-contact c = 0 sector is empty (Theorem 4.3), the budgets are
+    derived, and the mixed sector is exactly the finite presentation
+    (9) + Z = 0 with the marked condition (Theorem 3.1 with converse);
+    the c = 0 gap is now one statement: (9) and Z = 0 are incompatible
+    for arbitrary (k, h, j, s). Route A (round
     4, caae262, Opus CONDITIONAL-PASS, 77-check oracle, merged as
     direct-resj-route-a-support-and-pole-obstructions): the finite
     presentation of (C_d) (deg A = 2d, nonzero recursion pivots at both

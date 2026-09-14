@@ -920,19 +920,21 @@ direct-resj-route-b-separated-sector-exclusion:
   - python3 oracle_r3_resj_uniform_astra_b_opus.py
   - python3 check_r3_resj_uniform_astra_c2.py
   - python3 oracle_r3_resj_uniform_astra_b_c2_opus.py
+  - python3 oracle_r3_resj_uniform_astra_b_r4_opus.py
   date: '2026-09-14'
   files:
     research/general-pq-carry-20260911/check_r3_resj_uniform_astra.py: 4e287c33dc2aac6339340b0a03ec359e7c8843fe7b611609d13c59a4d0f8af90
     research/general-pq-carry-20260911/check_r3_resj_uniform_astra_c1.py: b9d24a8012c4bc4be5a8472bccd92ec30c3aa7db535576f4d267ba4bf5ef9cfd
-    research/general-pq-carry-20260911/check_r3_resj_uniform_astra_c2.py: 66b000347eccc116efe68bd70bc4a965a0ed0365bd5d39a1f895bbc6788e4a69
+    research/general-pq-carry-20260911/check_r3_resj_uniform_astra_c2.py: 9bcbaee730c889a2187d7e507dd284534c3439bd42efcce53052b28c471f0f52
     research/general-pq-carry-20260911/oracle_r3_resj_uniform_astra_b_c2_opus.py: 7c893b0088101fa712e4546274f45ed71d1cbd4a769f23fb48e10ef47345c382
     research/general-pq-carry-20260911/oracle_r3_resj_uniform_astra_b_opus.py: 3e51dcc72ebc8f5f1539837852457dc59cb1587236e2937ee6da7dae9d596fca
+    research/general-pq-carry-20260911/oracle_r3_resj_uniform_astra_b_r4_opus.py: 3382a8afdab286a5341e18eee430af4ddc11c0ed4fc90a1b9e08d2d13886a716
     research/general-pq-carry-20260911/r3-resj-uniform-astra-20260914.md: 456a89274e5b718e48015879bf85d5bae747db537535620188e884526b703feb
-    research/general-pq-carry-20260911/r3-resj-uniform-astra-c1-20260914.md: b351d10be3c0e131b859669fe2d9f734a1148fa843e46bc0fd94cf49e4571d24
-    research/general-pq-carry-20260911/r3-resj-uniform-astra-c2-20260914.md: c1c634f22239df2c01c9ceedc715f84880dba9be1b455a21dc7f9e328dc8fe6b
+    research/general-pq-carry-20260911/r3-resj-uniform-astra-c1-20260914.md: 92f9010d7ac926bcec4f84d27021be08a803a26ca4dafcc226012a3b97c06d86
+    research/general-pq-carry-20260911/r3-resj-uniform-astra-c2-20260914.md: 1a17d39d84f5f5c688f216de94d828694afb295a65686dfea8473517a08b8788
   provenance: gate-run
   result: PASS
-  seconds: 43.71
+  seconds: 92.41
 direct-s-coordinate-reduction:
   cap_seconds: 300
   command:
