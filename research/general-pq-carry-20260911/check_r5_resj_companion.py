@@ -13,6 +13,41 @@ import signal,time
 import sympy as S
 from check_r5_resj_miner import build
 
+def build_companion(d,model=None):
+    """Complete two-row polynomial module, with no free-parameter division.
+    Return the scalar monic quadratic, every module column, and b^3 vector.
+    """
+    if d<4:raise ValueError('d>=4 required; retain both j=2 branches separately')
+    M=model or build(d);C=M['C'];z=C.zero;c=C.vars[-1]
+    def split(P):
+        aa=[C.R.zero for _ in range(4)];bb=[C.R.zero for _ in range(4)]
+        for source,dest in ((P.a,aa),(P.b,bb)):
+            for mon,value in source.items():
+                power=mon[-1]
+                if power>=4:raise AssertionError('unexpected c degree')
+                key=mon[:-1]+(0,)
+                dest[power][key]=dest[power].get(key,0)+value
+        return [C(a,b) for a,b in zip(aa,bb)]
+    h0,l0,a0,extra=split(M['E'][2*d]);assert not extra
+    inv=a0.inv_scalar();ell,h=l0*inv,h0*inv
+    phi=c*c+ell*c+h
+    columns=[];weights=[]
+    for e,P in M['E'].items():
+        if e==2*d:continue
+        p0,p1,p2,p3=split(P)
+        sigma=p0-h*p2+ell*h*p3
+        rho=p1-ell*p2+(ell*ell-h)*p3
+        assert not (P-sigma-rho*c-(p3*c+p2-ell*p3)*phi)
+        columns.extend([(sigma,rho),(-rho*h,sigma-rho*ell)])
+        weights.extend([e,e+d])
+    v,u,p2,p3=split(M['b']);assert not p2 and not p3
+    cubic=(v**3-3*u*u*v*h+u**3*ell*h,
+           3*u*v*v-3*u*u*v*ell+u**3*(ell*ell-h))
+    assert len(columns)==4*d-8
+    return dict(model=M,ell=ell,h=h,u=u,v=v,columns=columns,
+                column_weights=weights,cubic=cubic)
+
+
 def check():
     d,L,g,c,T=S.symbols('d L g c T');k=6-8*d
     rel=L**2-3*L/k+S.Rational(3,8)/k
@@ -48,7 +83,9 @@ def check():
         for e,P in M['E'].items():
             assert all(m[-1]<=e//dd for m in set(P.a)|set(P.b))
         assert all(m[-1]<=1 for m in set(M['b'].a)|set(M['b'].b))
-        print('PASS j=%d complete first residual and c-degree caps'%(dd-1),flush=True)
+        if dd>=4:build_companion(dd,M)
+        print('PASS j=%d complete first residual and c-degree caps'%(dd-1)
+              + ('; module division' if dd>=4 else '; exceptional d=3 retained'),flush=True)
     ell,h,u,v,rho,sigma=S.symbols('ell h u v rho sigma')
     phi=c*c+ell*c+h
     assert S.rem(c*(sigma+rho*c),phi,c)==-rho*h+(sigma-rho*ell)*c
@@ -56,6 +93,17 @@ def check():
     cubic1=3*u*v*v-3*u*u*v*ell+u**3*(ell**2-h)
     assert S.expand(S.rem((u*c+v)**3,phi,c)-cubic0-cubic1*c)==0
     print('PASS companion columns and cubic target from independent division',flush=True)
+    # Full-row extrapolation control: count weighted monomials without
+    # constructing a coefficient matrix or choosing values of free modes.
+    dimensions={}
+    for j in range(2,31):
+        dd=j+1;TT=3*(2*dd-1);parts=[0]*(TT+1);parts[0]=1
+        for weight in list(range(1,dd-1))+[dd]:
+            for degree in range(weight,TT+1):parts[degree]+=parts[degree-weight]
+        dimensions[j]=(parts[TT],sum(parts[TT-e] for e in range(2*dd,4*dd-3)))
+    assert dimensions[7]==(10110,8803)
+    assert all(rows>cols for j,(rows,cols) in dimensions.items() if j>=7)
+    print('PASS full-row cubic extrapolation REFUTED at j=7: 10110 rows, 8803 columns',flush=True)
     print('PASS rank-two presentation only; universal module membership OPEN')
 
 if __name__=='__main__':
