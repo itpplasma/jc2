@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:15 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:35 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -292,8 +292,14 @@ H4. Owner: uniform statement chris, now (no run data); the thirteen
     the Laurent system in C[S ∩ {j >= -3p/2}], g=2, even p.
     Descent in every adapted chart, general statement (T3 is the
     mechanical part).
-H5. Owner: (i) max, after T4(a), fed by its own system; the solving of
-    any d=6 finite system (msolve) chris.
+H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
+    T4(a) is subsumed while the packet runs); the solving of any d=6
+    finite system (msolve) chris.
+    Status (chris, 14 Sep 11:35): one external frontier-model worker on
+    the packet `research/general-pq-carry-20260911/packets/h5-laurent-d6.md`
+    (R4/R5 as a finite Laurent system at the first live (3,5) corner,
+    d=6, smallest case (2,3) decided); reviewed by GPT Luna before
+    integration; nobody else starts H5 or T4(a) while this line stands.
     alpha>1. Tested on the Type II (3,5) chart
     (`alpha-greater-than-one-cover-chart-test.md`): on the cyclic cover the
     chart has J=-3 kappa w and a Z/3 symmetry but the effective root is
@@ -358,7 +364,8 @@ T3. Owner: max.
     alpha=1 (`delta-three-maximal-face-classification.md`) prove
     polynomiality of the literal transforms in the chart (D,1/y) following
     `g2-delta2-higher-root-reduction.md` section 5.
-T4. Owner: max builds the systems; chris solves them (msolve).
+T4. Owner: max builds the systems; chris solves them (msolve). (a) is
+    subsumed by the H5 packet while its Status line stands (14 Sep).
     Finite systems for the next charts (feeds H5 and H3). (a) The (3,5)
     chart at its first live corner d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15:
     build the finite LAURENT system in the symplectic chart u=xy^2, v=1/y
