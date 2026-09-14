@@ -38,13 +38,25 @@ are history and controls, not instructions.
   item, exact checkers); the order in PLAN.md is a priority list, not
   a queue. Only the mathematics of a blocker is worked one item at a
   time by its author.
-- Claiming. Before starting an item: `git fetch`, read the item's tag on
-  `origin/main`, `origin/chris` and `origin/max`. Work only an item
-  whose tag names your lane. To take an item outside the default, write
-  the tag with the date on your branch, push, then start; the earlier
-  push wins, and the later lane records a handoff line in the item
-  instead of working it. A lane never edits the other lane's item
-  lines in PLAN.md or the proof graph.
+- Look before you start. At the start of every session and before every
+  item: `git fetch --all --prune`, then read what is going on in all
+  three branches: `git log --oneline origin/main..origin/chris`,
+  `git log --oneline origin/main..origin/max`, and the diff of PLAN.md
+  and the proof graph between them. An item whose tag names the other
+  lane, or that the other branch is visibly working on (commits, notes,
+  checkers in flight), is not started; a handoff line is written
+  instead.
+- Claiming. Work only an item whose tag names your lane. To take an
+  item outside the default, write the tag with the date on your branch,
+  push, then start; the earlier push wins, and the later lane records a
+  handoff line in the item instead of working it. A lane never edits
+  the other lane's item lines in PLAN.md or the proof graph.
+- Reconcile into your own branch automatically. Whenever `origin/main`
+  has moved, merge it into your branch before continuing. When your
+  item depends on work that is on the other lane's branch but not yet
+  on `main` (a note, a checker, a data file, a graph node), cherry-pick
+  those commits into your branch, keep their hashes in the commit
+  message, and never rewrite or push the other lane's branch.
 - Status. Either branch records AUTHOR PROOF, CONDITIONAL, REFUTED and
   OPEN, and obstruction records. Promotion to PROVED HERE happens on
   `main` only, with the frozen candidate, the checker with an
