@@ -1,5 +1,7 @@
 # H2(ii): (Res_4) and (Res_5) decided exactly at (9,13) and (11,16)
 
+Reviewed 14 September (GPT Luna, max effort; log `controller-uniform/reviews/h2ii-res-certs-sonnet.md`): CONDITIONAL-PASS with the certificate step UNSUPPORTED until res4_cofactors.txt and res5_cofactors.txt land and expand against the independently rebuilt generators (the committed msolve outputs record a black-box [1], a fixed-system replay, not a certificate); the fresh construction and the fixed j = 4, 5 builds are proved as computations; the reduction is correctly cited; the conclusion stays fixed at j = 4, 5, never uniform. Wording of the terminal claim corrected at integration. Evidence class: EXACT computation (char-0 unit ideal) with certificates PENDING.
+
 14 September 2026 (Sonnet worker, packet h2ii-family-res-certificates; branch off `chris`).
 Status of the terminal claim: **CONDITIONAL on r-collapse, the audited inputs of the two cited
 notes, AND the still-running Nullstellensatz cofactor certificate** (msolve char-0 already
