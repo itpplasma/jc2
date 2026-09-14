@@ -474,10 +474,10 @@ direct-h5-laurent-d6-reduction:
   expect: PASS
   files:
     research/general-pq-carry-20260911/check_h5_laurent_d6.py: 1646030922ac5885b543415c8ccade806055b86521e53964a1e51e3af2ffee4c
-    research/general-pq-carry-20260911/h5-laurent-d6-gpt-6-astra-pro-20260914.md: 1df7fe72fbf320cf014840f5cc85ab0df9f65b01d603dedb285207a20fb79725
+    research/general-pq-carry-20260911/h5-laurent-d6-gpt-6-astra-pro-20260914.md: 903f4ab6ec121eb151c59a97309c10fbfe260f0583d9f292a7735e3835332f82
   provenance: gate-run
   result: PASS
-  seconds: 3.32
+  seconds: 3.26
 direct-h6-marked-laurent-atlas:
   cap_seconds: 300
   command:
