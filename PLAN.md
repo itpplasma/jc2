@@ -214,8 +214,10 @@ T9. CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
     for Q) or Singular. Deliver a converter from every saved coefficient
     system (formal/m3/*.json and the collapsed systems) to msolve input
     with integer coefficients, a howto note, and for each system that is
-    [-1] over Q a Nullstellensatz cofactor certificate (Singular `lift`)
-    checked by expansion. The full (3,4) system (84 equations, 32
+    [-1] over Q a Nullstellensatz cofactor certificate checked by
+    expansion (Singular `std` over Q on the collapsed (3,4) system did not
+    finish in 30 minutes where msolve needs a second; try `modStd` or a
+    Macaulay-matrix solve for the cofactors). The full (3,4) system (84 equations, 32
     variables) ran 3.3 hours and 59 GB in msolve mod p without a result
     and was stopped; it is no longer needed for the (3,4) exclusion, but a
     second-machine attempt (msolve -t all cores, or Singular modStd) would
@@ -226,7 +228,8 @@ T10. Uniform-n cube-face table for m=3 (feeds H2(i)). Compute the top
     full 57-parameter form, for n=4,5,7,8 (P_n by the finite binomial
     producer of `chart-system-m3-reduction.md`), and check that each
     ordinary cube cut forces the same coefficient for every n (the
-    controller's n=4 run gives -44 v11^2 at (6,5), then x9^2, z8^2); flag
+    controller's runs for n=4 and n=5 agree on the first six cuts, see
+    `s-coordinate-reduction.md` section 7); flag
     the three Lemma T weights (3,2), (2,1), (3,1) where the two-digit lemma
     is needed. No proof claimed.
 T11. Checker independence for the audited (2,n) theorem: make
