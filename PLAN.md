@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 08:58 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 09:40 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -137,6 +137,15 @@ H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
     paper, packet being frozen, sub-minute SymPy checks only; a bounded
     literature scan of the chart endgame runs in an agent, reviewed
     before use; end of the paper step expected today.
+    Status (chris, 14 Sep 09:40): (ii) worker ladder started (Sonnet,
+    then Opus, then Fable on failure; each attempt reviewed by GPT Luna
+    at max effort before integration); (iii) new: the literature scan
+    found GGV, Pro Mathematica 27 (2013), arXiv:1310.8249, Theorem 2:
+    B=16 iff a polynomial ODE (their (3.8)) has a solution with mu_0!=0,
+    and Theorem 1: only (m,n)=(2j+1,3j+1) occur for gcd=16; a worker
+    translates this into the chart and attacks (3.8) directly with the
+    residue and pole tools; translation not yet performed, nothing
+    quoted-checked yet.
     General m at d=4. State on 14 September, 04:40:
     (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
         (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
@@ -151,6 +160,10 @@ H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
     Exit: (i) for m=3 all n, then m>=4; with the audited bridge lemma this
     is B>20.
 H3. Owner: chris, now (no run data).
+    Status (chris, 14 Sep 09:40): worker ladder started on the uniform
+    statement (i)-(iii) of the s-reduction, moment integrability and
+    residue step for general top form r^a w^b; per-corner collapse not
+    attempted.
     The residual theorem in corner terms: replace the specific form
     r(r-lambda w)^3 by the corner data (face multiplicity pattern, weights,
     descent) so that R5 holds for every alpha=1 chart at once. Inputs: T2,
@@ -159,6 +172,9 @@ H3. Owner: chris, now (no run data).
     invariant.
 H4. Owner: uniform statement chris, now (no run data); the thirteen
     Delta=3 charts max via T3, after its packages.
+    Status (chris, 14 Sep 09:40): worker ladder started on descent as a
+    support condition (semigroup of the toric chart) with the shift as a
+    separate step.
     Descent in every adapted chart, general statement (T3 is the
     mechanical part).
 H5. Owner: (i) max, after T4(a), fed by its own system; the solving of
@@ -259,6 +275,9 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     the collapsed systems in python-flint (agent): replaces the Groebner
     runs, certificate = independently re-verified cascade transcript,
     regression on (3,n) for n=4..11; end expected today.
+    Status (chris, 14 Sep 09:40): user-level msolve/Singular/M2 environment
+    and a Slurm template on acluster and scluster (agent); the full (3,4)
+    and collapsed (3,7) mod-p runs go there (confirmation only).
     CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
     (installed; `-t` threads, `-g 2` for the reduced basis mod p, char 0
     for Q) or Singular. Deliver a converter from every saved coefficient
