@@ -385,6 +385,18 @@ direct-ggv-normalization-dictionary:
   provenance: gate-run
   result: PASS
   seconds: 0.48
+direct-h2ii-family-equality-endgame:
+  cap_seconds: 300
+  command:
+  - python3 check_h2ii_family_equality_endgame_opus.py
+  date: '2026-09-14'
+  expect: PASS|0 fail
+  files:
+    research/general-pq-carry-20260911/check_h2ii_family_equality_endgame_opus.py: 27c0d7b5b9e92c62da657d8ac6345f7f727b337e748df97267e759e1c4a160ec
+    research/general-pq-carry-20260911/h2ii-family-equality-endgame-opus-20260914.md: dabc9525ede26f05c1bbe04ccbf2760e210cbb6f89a2b07f154518499e6139df
+  provenance: gate-run
+  result: PASS
+  seconds: 10.11
 direct-h2ii-general-m-endgame-leading-order:
   cap_seconds: 300
   command:

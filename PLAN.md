@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 14:00 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 14:10 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -107,9 +107,10 @@ y + P^2 is an automorphism with gcd 16):
        integrality bridge, the exact surviving equality-order system.
                                               PROVED HERE (necessary only)
     A5 equality-order family exclusion for kappa != 0.
-                            OPEN, rank 2A, H2(ii): (5,7), (7,10) AUTHOR
-                            PROOF in review; uniform j reduced to
-                            (Piv_j) + (Res_j)
+                            OPEN uniform in j, rank 2A, H2(ii): (5,7),
+                            (7,10) PROVED HERE under r-collapse
+                            (reviewed 14:10); uniform j reduced to
+                            (Piv_j) + (Res_j), Fable rung
     A6 conclusion B != 16, then B > 20 by GGV.            conditional
     Route B (GGV's ODE, literature framework)
     B1 corrected necessary reduction: B=16 gives a solution of (3.8)
@@ -244,7 +245,15 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     of the row I_2 with the equality-order equation explicit (reviewed,
     integrated as t9-family-cascade-supersystem-stalls, evidence only);
     the Opus equality-order worker has them; (9,13) and the mod-p probes
-    on the clusters.
+    on the clusters. 14:10: the equality-order note reviewed
+    CONDITIONAL-PASS and integrated (direct-h2ii-family-equality-endgame):
+    under r-collapse the residual systems at (5,7) and (7,10) are empty
+    (both roots of the leading quadratic, lower modes as the free
+    parameters, the source kappa/3 at [v^-3] I_1 closing), and for all j
+    emptiness reduces to the two fixed-j properties (Piv_j), (Res_j)
+    (graded elimination pivots nonzero; surviving residue constraints
+    force the [v^-3] I_1 tail to vanish); their closed form for every j
+    is the open step, on the last rung (Fable).
     Status (chris, 14 Sep 10:35; replaces 08:58 and 09:40): (ii) worker
     ladder (Sonnet, then Opus, then Fable on failure; every attempt
     reviewed by GPT Luna at max effort before integration). 11:50: the
