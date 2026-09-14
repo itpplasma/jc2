@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 13:20 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 13:50 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -88,6 +88,47 @@ case, then (9,13), (11,16). "m=3 for all n" is no longer on the milestone
 path; the (3,5) exclusion stands as a control. B16 on paper = r-collapse
 on the family (H2(i), chris) + the equality-order endgame on the family
 under r-collapse (H2(ii), chris); both in worker ladders now.
+
+B16 proof skeleton (from the external two-route audit of 14 September,
+`docs/audits/b16-two-route-audit-20260914.md`, reconciled with `main`;
+B = min gcd(deg P, deg Q) over non-invertible Keller pairs, GGV's
+dichotomy B = 16 or B > 20; "counterexample" is essential: x + y^16,
+y + P^2 is an automorphism with gcd 16):
+    Route A (the chart machine)
+    A1 family coverage: B=16 gives an actual descended literal-chart pair
+       in the family, with the active-gcd split (Makar-Limanov key
+       construction, g=1 integral model, g=2 Type I pole exclusion) and
+       the tracked shear w_old = w + r exposed.     available (assemble)
+    A2 exhaustive finite normal form (projections, high rows, cutoff,
+       kernel constants).                                     PROVED HERE
+    A3 uniform r-collapse on the family (deg_r F = m, every stratum and
+       lower mode retained).                        OPEN, rank 1A, H2(i)
+    A4 collapsed moments, triple root, leading-order valuation with the
+       integrality bridge, the exact surviving equality-order system.
+                                              PROVED HERE (necessary only)
+    A5 equality-order family exclusion for kappa != 0.
+                            OPEN, rank 2A, H2(ii): (5,7), (7,10) AUTHOR
+                            PROOF in review; uniform j reduced to
+                            (Piv_j) + (Res_j)
+    A6 conclusion B != 16, then B > 20 by GGV.            conditional
+    Route B (GGV's ODE, literature framework)
+    B1 corrected necessary reduction: B=16 gives a solution of (3.8)
+       with the five corrected conditions, mu0 != 0, monicity, d = 0, 1
+       handled.                                   available (reviewed)
+    B2 every polynomial solution of the normalized system has mu0 = 0,
+       every d, both branches mu3 = 0 and mu3 != 0 (no division by mu3,
+       no y-translation).                 OPEN, rank 1B, external packet
+    B3 conclusion.                                          conditional
+    A needs A3 and A5; B needs B2 alone. GGHV's small-degree result
+    disposes of j = 1, 2 in the paper, so A3/A5 may start at j >= 3.
+    Not mandatory for the B16 paper (regression controls only): the
+    uniform m=2 theorem and the (2,n) certificates, the (3,5) exclusion,
+    the special (3,4) endgame, the outside-R classification beyond the
+    lemmas used, the H3 generalization, H4-H6 beyond the d=4 chart,
+    minimality adapters, immersion and cusp arguments, the ODE fixed-d
+    batches and the dictionary. Never removed: lower modes, resonant
+    constants, zero strata, descent constraints. This list is also the
+    load-bearing filter for the Lean track (section 5).
 
 ## 2. State by evidence class
 
