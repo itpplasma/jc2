@@ -353,3 +353,93 @@ An injective chart transports each defect by its nonzero determinant.
 K1/K2, the effective-index control and the compulsory H5 negative cover
 row remain. The new local theorem requires regular ACTUAL coefficients;
 rational completions in section 4 intentionally fail that hypothesis.
+
+## 8. R4 route (b): complete classification of the surviving H5 source face
+
+AUTHOR PROOF, unreviewed. Hypotheses: Theorem 1 with constant nonzero C;
+for the H5 specialization, exactly the two-face marked support of H5 and
+R3-H5 sections 1--4, including its proved single edge (12,30)->(2,0).
+No AS hypothesis, opposite-endpoint construction, or collapsed endgame is
+used. Read the H9 Opus review first (blob 67157492b3cac0498da3811acb48032be13cf0e6).
+Its first gap is not repaired by merely reapplying the first source test.
+This continuation starts from b52b54da6fc582ce795b9b64d5e041a06ef83ffe and
+preserves all earlier bytes. R3-H5 means
+`r3-h5-decide-23-gpt-6-astra-pro-20260914.md`, blob
+7da54680d9f9670d499adde5b4cecadc74d7afa6. All its support hypotheses remain.
+
+**Theorem 4 (uniform source-residue classification).** In Theorem 1 let
+C be constant and A have at least two distinct roots. Put V=A*phi=Z*R.
+Then V is squarefree, every root of A is a root of V, and
+N=deg V=T*deg(A)/s is an integer >=2. Normalize V to be monic, rescaling
+C to c0!=0. Label ALL its distinct roots beta_1,...,beta_N, including
+roots not in A; put e_i=ord_(beta_i)(A)>=0 and w_i=s-T*e_i. Then
+
+    w_i!=0,  sum_i w_i beta_i^j=0 (0<=j<=N-2),
+    sum_i w_i beta_i^(N-1)=c0,   sum_i e_i=deg A.          (14)
+
+Conversely (14), with distinct beta_i, integer e_i>=0, and c0!=0,
+constructs the entire solution: V=product(z-beta_i),
+A=a0*product(z-beta_i)^e_i (a0!=0), phi=V/A. Thus unused roots and
+all zero multiplicities are part of the classification, not discarded.
+Proof: Theorem 1 gives polynomial V divisible by rad A and
+s*V'-T*(A'/A)*V=C. At any multiple zero of V both terms vanish,
+including at a zero of A, contradicting C!=0. At a root beta_i the
+constant equation is (s-T*e_i)V'(beta_i)=C. The infinity comparison gives
+N=T*deg(A)/s. For monic V, partial fractions of c0/V give residues
+c0/V'(beta_i)=w_i; expansion at infinity proves (14). Conversely the
+moments make sum_i w_i/(z-beta_i) have numerator the constant c0 over
+V: its degree is at most N-1 and its first N Laurent coefficients are
+fixed by (14). Multiplication by V proves the ODE. This proves all
+quantifiers without enumerating degrees. QED.
+
+**Corollary 4.1 (exact H5 list).** Write the single-edge F face as
+lambda^6*h(z)^2, h monic of degree six, ord_0 h=1. Apart from a nonzero
+scale h(z)=beta^6*h_type(z/beta), the following table is exhaustive.
+R_type is monic; k_type is the nonzero constant
+6*R_type'-4*(h_type'/h_type)*R_type.
+
+    type h_type                         R_type                         k_type
+    I    z(z-1)^5                       z(z-1)(z^2-7z/3+14/9)          -28/9
+    II   z(z-1)^4(z-b)                  z(z-1)(z-b)(z-(5-b)/3)        -5(b+1)/3
+    III  z(z-1)^3(z-3)^2                z(z-1)(z-2)(z-3)              -12
+    IV   z(z-1)^3(z^2-3z+3)             z(z-1)(z^2-3z+3)               -6
+
+For II retain BOTH roots of 2b^2-5b+5=0. Proof: apply Theorem 4 with
+s=6,T=2,A=h^2,N=4. The multiplicities of h at the four R roots are
+(1;e1,e2,e3), with e1+e2+e3=5, including zeros. Up to permutation the
+last three are (5,0,0),(4,1,0),(3,2,0),(3,1,1),(2,2,1).
+The weights are 6-4e. Put the highest-multiplicity nonzero root at 1.
+For I the other roots have sum 7/3 and product 14/9. For II, labeling
+b the other h root and d the unused R root, the first two moments give
+d=(5-b)/3 and 2b^2-5b+5=0. For III they give the unused root d=1 or 2;
+d=1 is a collision, hence d=2 and the double h root is 3. For IV the
+other roots have sum 3 and product 3. In the last partition put the
+double roots at a,b and the remaining simple root at d. The moments give
+d=a+b and 4ab=0, contradicting distinct nonzero roots. Every displayed
+R is squarefree and every source is nonzero; substitution proves
+sufficiency for the SOURCE EQUATION, not for the marked Keller system.
+Their h5 coefficients are -5,-(4+b),-9,-6, all nonzero, recovering the
+order-27 necessity without assuming a single repeated-root orbit. QED.
+
+The actual leading jets now obey, for j=2,...,12,
+[delta^(3j-6)]f_j=lambda^6*[z^j]h^2, and the analogous G jets come
+from lambda^9*h^3. In R3-H5 (14), h5=(B0-36c*lambda)/2. Thus the scale
+beta is fixed by this coefficient in each of the four types; beta=0
+is excluded by the nonzero source, not by a generic-coefficient choice.
+The angular source remainder has exact pole order 2e-1 at every e-fold
+h root, since V has simple zeros. These are the poles a lift must cancel.
+
+### R4 checkpoint A: first gap and controls
+
+The classification is complete, but all four types really pass the source
+ODE; none is an H5 solution. The next obligation is polynomial lifting of
+these faces with the complete resonant remainder and all original marks.
+It is not AS renamed. No adapted-collapse or terminal status is promoted.
+P13 predicted this exact list, its fifth-partition collision and both
+quadratic roots before computation. Direct brackets and independent
+weighted moments agree; no mathematical prediction changed. The original
+298 checks and hostile controls are preserved and rerun. K1/K2 are not
+identified, negative kernels are not removed, and the squarefree assertion
+concerns V, NOT h. The zero-source compositions do not satisfy C!=0;
+Abhyankar's variable source does not meet Theorem 4's constant-source
+hypothesis. The old (6,9) noncoprime control remains valid.

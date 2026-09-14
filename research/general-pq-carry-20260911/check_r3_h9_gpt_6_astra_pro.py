@@ -542,3 +542,79 @@ if __name__=='__main__':
     except Exception as exc:
         print('FAIL',type(exc).__name__+':',exc,file=sys.stderr,flush=True)
         raise
+
+# R4 appendix: original checker above is retained byte for byte.
+# P13 (before execution): the five multiplicity partitions reduce to the
+# four source-soluble types in section 8, retaining BOTH quadratic b roots.
+# The (1;2,2,1) partition forces a collision. Source completions are not
+# marked solutions. Direct bracket and moment oracles must agree.
+
+def r4_face_checks():
+    z,b=sp.symbols('z b')
+    relation=2*b*b-5*b+5
+    def reduced(expr):
+        expr=sp.cancel(expr)
+        num,den=sp.fraction(expr)
+        num=sp.Poly(num,b).rem(sp.Poly(relation,b)).as_expr()
+        return sp.cancel(num/den)
+    data=[('I',z*(z-1)**5,
+           z*(z-1)*(z*z-sp.Rational(7,3)*z+sp.Rational(14,9)),
+           -sp.Rational(28,9)),
+          ('II',z*(z-1)**4*(z-b),z*(z-1)*(z-b)*(z-(5-b)/3),
+           -sp.Rational(5,3)*(b+1)),
+          ('III',z*(z-1)**3*(z-3)**2,z*(z-1)*(z-2)*(z-3),-12),
+          ('IV',z*(z-1)**3*(z*z-3*z+3),z*(z-1)*(z*z-3*z+3),-6)]
+    for name,h,R,k in data:
+        # The independent oracle is the original homogeneous bracket, not
+        # substitution in the displayed reduced scalar operator.
+        defect=jac(h*h*t**6,(R/(h*h))*t**-4,z,t)+k*t
+        eq(reduced(defect),0,'R4 '+name+': full source bracket')
+        check(sp.degree(h,z)==6 and sp.expand(h).coeff(z,0)==0,
+              'R4 '+name+': correct leading degree and distinguished zero')
+        derivative0=sp.diff(h,z).subs(z,0)
+        check(sp.gcd(sp.Poly(derivative0,b),sp.Poly(relation,b)).degree()==0,
+              'R4 '+name+': distinguished root is simple in every b stratum')
+        disc=sp.discriminant(R,z)
+        check(sp.gcd(sp.Poly(sp.fraction(sp.cancel(disc))[0],b),
+                     sp.Poly(relation,b)).degree()==0,
+              'R4 '+name+': all four R roots distinct')
+        h5=sp.expand(h).coeff(z,5)
+        check(sp.gcd(sp.Poly(h5,b),sp.Poly(relation,b)).degree()==0,
+              'R4 '+name+': h5 nonzero, no order-28 survivor')
+        check(sp.gcd(sp.Poly(k,b),sp.Poly(relation,b)).degree()==0,
+              'R4 '+name+': source nonzero on entire parameter scheme')
+        # Partial fractions at infinity reconstructed by formal inversion.
+        H=sp.Poly(R,z)
+        unit=sum(H.nth(4-i)*t**i for i in range(5))
+        inverse=sp.series(1/unit,t,0,5).removeO()
+        lhs=sp.cancel(6*sp.diff(R,z)/R-4*sp.diff(h,z)/h)
+        eq(reduced(lhs-k/R),0,'R4 '+name+': independent logarithmic identity')
+        eq(sp.expand(inverse).coeff(t,0),1,'R4 '+name+': monic infinity normalization')
+    # Enumerate all partitions including unused source-numerator roots.
+    parts={(a,bb,c) for a in range(6) for bb in range(a+1)
+           for c in range(bb+1) if a+bb+c==5}
+    check(parts=={(5,0,0),(4,1,0),(3,2,0),(3,1,1),(2,2,1)},
+          'R4 all multiplicity partitions, including zero multiplicities')
+    a,d=sp.symbols('a d')
+    eq((-2*a*a-2*b*b+2*d*d).subs(d,a+b),4*a*b,
+       'R4 excluded partition: independent second moment forces collision')
+    # Degree-four moment equations independently recover the table parameters.
+    eq(sp.expand((-10+2*b*b+6*d*d).subs(d,(5-b)/3)),
+       sp.Rational(4,3)*relation,'R4 type II: both roots from moment equation')
+    eq(sp.expand((-6-2*b*b+6*d*d).subs(b,3*d-3)),
+       -12*(d-1)*(d-2),'R4 type III: collision and surviving root separated')
+    check(sp.discriminant(relation,b)==-15,'R4 two distinct complex type-II roots retained')
+    # Uniform Theorem 4, not just N=4: manufacture weights by source residues
+    # at arbitrary distinct roots; the Vandermonde identities follow exactly.
+    for roots in ((0,1),(0,1,3),(0,1,3,7),(0,1,3,7,11)):
+        V=sp.prod(z-c for c in roots)
+        weights=[1/sp.diff(V,z).subs(z,c) for c in roots]
+        for j in range(len(roots)):
+            eq(sum(ww*c**j for ww,c in zip(weights,roots)),
+               1 if j==len(roots)-1 else 0,
+               f'R4 source-residue moment oracle N={len(roots)}, j={j}')
+
+if __name__=='__main__':
+    r4_face_checks()
+    check(time.process_time()<55,'R4 cumulative CPU below fifty-five seconds')
+    print(f'PASS R4 CUMULATIVE {COUNT}; CPU {time.process_time():.3f}s',flush=True)
