@@ -138,3 +138,63 @@ the "hidden reason" is the rational-primitive (residue) condition at the
 roots of M in the row i=1, which is m-independent, followed by a
 pole-order comparison at the triple root. The general-m difficulty is
 entirely in proving r-collapse.
+
+## 6. The collapsed family at m=3 and the endgame computation (14 September, 02:20)
+
+**The collapsed family.** Under r-collapse at m=3, Lemma S at weight (1,0)
+reads [r^3]F = M^3 + M B_2 + C_3 = (cube), and since deg(M B_2 + C_3) <= 5
+< 6 this forces B_2 = C_3 = 0 (B_2 = 0 because deg M B_2 = 3 + deg B_2 > 2
+>= deg C_3 unless both vanish). With the triple root translated to v = 0
+(M = -v^3, so a = 3 alpha, d = -3 alpha^2, g = alpha^3 in the lane's
+parametrization) the family is
+
+    A = rM + N,            N = -v^2 + alpha v + H,
+    B = r B_1 + B_0,       B_1 = z v^2 + p_1 v + p_0,   B_0 = z v + c_0,
+    C = r^2 C_2 + r C_1 + C_0,  C_2, C_1 general quadratics, C_0 = z_0 v + e_0
+        (with the coupling [v^2]C_1 = [v]C_0 = z_0 from L = rX - A_2 Z),
+
+thirteen parameters plus alpha, the lower modes c_k (k < n, 3 not | k),
+the constants a_1, a_2 and kappa. Then F_2 = 3M^2 N + M B_1 + C_2,
+F_1 = 3MN^2 + MB_0 + NB_1 + C_1, F_0 = N^3 + NB_0 + C_0 and
+
+    D_1 = -F_1 v^-3 - F_2^2 v^-12 / 3,     D_0 = F_0 + F_1 F_2 v^-9 / 3 + 2 F_2^3 v^-18 / 27,
+    3 t_1' = kappa v^-6,   3 t_2' = kappa ( -(v+alpha) v^-3 - F_2 v^-12 / 3 ),
+
+so t_1 = a_1 - kappa v^-5/15 and t_2 = a_2 + (kappa/3)(v^-1 + alpha v^-2/2
+- (1/3) sum_j f_j v^(j-11)/(j-11)) with F_2 = sum f_j v^j (deg F_2 <= 8, so
+no logarithm). `controller-uniform/collapsed_endgame_m3.py n` builds the
+Laurent-coefficient system in ring arithmetic (0.5 s at n=4) and writes
+msolve inputs.
+
+**Result at n=4.** 68 equations in 18 unknowns (with eta kappa = 1):
+msolve returns [-1] (no solution over the algebraic closure) both over
+F_32003 and over Q, in under a second. So (3,4) is empty under r-collapse;
+the unconditional (3,4) system (84 equations, 32 variables) is running in
+msolve separately. Runs for n=5,7,8,10,11 are prepared (80 to 152
+equations); n=5 is running.
+
+**The leading-pole cascade, uniform in n (proved here as far as stated).**
+Let rho = ord_v F_2. At leading order D_1 = -3 phi^2, D_0 = 2 phi^3 with
+phi = F_2/(3v^6), so 1 + D_1 u^2 + D_0 u^3 = (1 - phi u)^2 (1 + 2 phi u)
+and the top pole of t_l for the pure mode is phi_0^(n+l) g_(n+l)
+v^(-(n+l)(6-rho)), where g_k are the coefficients of
+(1-u)^(2n/3)(1+2u)^(n/3), which satisfy (k+1)g_(k+1) = -k g_k + (2k-2-2n)
+g_(k-1); g_(n+1) and g_(n+2) are nonzero for every n < 400 with 3 not | n
+(checked; a proof for all n is still to be written). The lower modes have
+strictly smaller top poles ((k+l)(6-rho) < (n+l)(6-rho)). This tied regime
+is valid while the F_2-driven terms dominate, i.e. rho <= 4, and there the
+pole (n+1)(6-rho) >= 2(n+1) >= 10 exceeds the right side's 5, so rho <= 4
+is impossible: C_2 = 0 and p_0 = p_1 = 0 for every n. After that
+F_2 = -z v^5 + 3 v^6 N, and
+
+    D_1 = -r_0 v^-3 - (r_1 + z^2/3) v^-2 + (zH - z_0) v^-1 + (z alpha + c_0),
+
+a Laurent polynomial with no positive powers, D_0 has pole order <= 4
+with leading coefficient -z r_0/3; the top pole of t_1 is then
+3(n+1)/2 (n odd, coefficient binom(n/3,(n+1)/2)(-r_0)^((n+1)/2)) or
+(3n+2)/2 (n even, coefficient proportional to z r_0^(n/2)), both above 5
+for n >= 3, so r_0 = 0 or (n even) z r_0 = 0, and the cascade continues
+with a finite case split on (z, r_0, ...) whose end is kappa = 0. The n=4
+computation is the complete version of this cascade for one n; the
+uniform write-up of the remaining steps is the open half (ii) of H2.
+

@@ -113,8 +113,11 @@ H2. General m at d=4. Reformulated 14 September through
     iterated because at m=3 its first order gives only M | V); (ii) then
     the residual system is m-1 explicit equations in w whose row 1 forces
     a triple root of M by residues (proved under (i)), and the endgame is a
-    pole-order comparison in v=w-alpha with the m=3 novelty that D_1^3 and
-    D_0^2 can cancel at leading order. Computational control: msolve on
+    pole-order comparison in v=w-alpha; at leading order the completion
+    ties D_1=-3phi^2, D_0=2phi^3 (a cusp), the tied coefficients are
+    nonzero for all n<400, and the first cascade steps are uniform in n
+    (`s-coordinate-reduction.md` section 6); under r-collapse the (3,4)
+    system is EMPTY (msolve, 68 equations, 18 unknowns, F_p and Q). Computational control: msolve on
     the exact (3,4) and (3,5) coefficient systems. Older description: the
     m-th root, 57 coefficients at m=3, resonant rows at tail indices
     3,6,..,3m-3. Seed: `chart-system-m3-reduction.md`, the
