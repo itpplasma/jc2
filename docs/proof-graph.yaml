@@ -738,19 +738,19 @@ nodes:
     result: necessary surviving starting corners and faces for (1,4) (d=5, A_0=(5,20), four multiplicity patterns), (1,5) (d=6, corners (6,30) and (6,15) with their directions and patterns) and (3,5) (d=6, A_0=(18,30), R=x^3(xy^2-lambda)^15); polynomial descent of the transformed pair is not supplied by face data
     boundary: classification of necessary shapes only; the (3,5) d-range is settled for d<=6 (d=3,4,5 excluded by the weight-(2,-1) transfer, d=6 first survivor); the transfer is Keller-preserving only for direction (2,-1), so the (1,4) and (1,5) tables rest on the plain sieve; the (1,5) rows (3,1,1) and (2,2,1) rest on the lane checker alone
   - id: direct-finite-moment-coordinates-all-m
-    status: AUTHOR-PROOF-review-pending
-    review: controller review pending (other agent, 14 September; standalone checker 275 exact identities); Opus adversarial review launched
+    status: PROVED-HERE-scoped-independent-audit
+    review: Opus adversarial review PASS (2544-check oracle importing nothing from the lane; pairing matrix unit triangular m=2..12, triangular relation m=3..9, triple root m=2..8, the m=2 exception confirmed); recorded in chris-wave-independent-reviews-20260913.md
     files: [research/general-pq-carry-20260911/finite-moment-coordinates-all-m.md, research/general-pq-carry-20260911/check_finite_moment_coordinates.py]
     depends_on: [direct-s-coordinate-reduction]
-    result: claimed for every m, under r-collapse, the residual rows are equivalent to m-1 moment equations I_j'=Res_s(F^(-j/m)K) through a triangular residue pairing with nonzero diagonal, so integrability holds for all m and the row 1 forces a triple root of the cubic leading coefficient for all m
-    boundary: author proof; replaces the m<=6 integration checks of the s-coordinate note if it stands; no r-collapse, no emptiness claim
+    result: for every m>=3, under r-collapse, the residual rows are equivalent to m-1 moment equations I_j'=Res_s(F^(-j/m)K) through a unit-triangular residue pairing, so integrability holds for all m, and for every m>=2 the row forces a triple root of the cubic leading coefficient; the m=2 case keeps its separate H_0 row
+    boundary: replaces the m<=6 integration checks of the s-coordinate note; no r-collapse, no emptiness claim
   - id: direct-m3-weighted-collapse-and-pole-endgame
-    status: AUTHOR-PROOF-review-pending
-    review: controller review pending (other agent, 14 September; 130 exact face and ideal checks plus a scalar-input reconstruction); Opus adversarial review launched; the controller's msolve computations agree with the conditional endgame at n=4 and n=5
+    status: PROVED-HERE-scoped-independent-audit
+    review: Opus adversarial review PASS, no invalid step (2544-check oracle; all 21 faces rebuilt from the full 57-parameter form, the edge argument over all 255 subsets, the pole cases for all n<6000, the Bezout certificate); ten repairs R1..R10 recorded in the note header (R1, R3, R5, R7 substantive omissions, all true; R6 rerouted through the cube-face lemma); conditional on the inherited inputs D1..D4; the reviewer's own Groebner computation of the collapsed (3,4) endgame is the unit ideal; recorded in chris-wave-independent-reviews-20260913.md
     files: [research/general-pq-carry-20260911/m3-weighted-collapse-and-pole-endgame.md, research/general-pq-carry-20260911/check_m3n4_weighted_certificate.py, research/general-pq-carry-20260911/check_m3n4_scalar_input.py]
     depends_on: [direct-s-coordinate-reduction, direct-finite-moment-coordinates-all-m, direct-chart-system-m3-reduction, direct-uniform-chart-reduction-n5-witness]
-    result: claimed, a two-digit principal-pole lemma (n=4 with W(0)!=0, n=5 without it) and finite weighted cuts prove r-collapse for (3,4) and (3,5) from the full 57-parameter form; under r-collapse the endgame is uniform for every n>3 coprime to 3 (finite no-gap Wronskian lemma and pole cases), with an equality-order endgame at n=4 ending in a Bezout identity; hence complete author-proof exclusions of the (3,4) and (3,5) chart systems
-    boundary: author proof; r-collapse for n>=7 and for m>=4 remains open; no B>20 or JC2 claim
+    result: a two-digit principal-pole lemma (n=4 with W(0)!=0, n=5 without it) and finite weighted cuts prove r-collapse for (3,4) and (3,5) from the full 57-parameter form; under r-collapse the endgame is uniform for every n>3 coprime to 3 (finite no-gap Wronskian lemma and pole cases), with an equality-order endgame at n=4 ending in a Bezout identity; hence the (3,4) and (3,5) chart systems are empty with kappa!=0
+    boundary: scoped to the two fixed systems, conditional on the descended 57-coefficient form, the audited high-row normal form, the r-collapse consequences and (n=4) the P11 numerator system; r-collapse for n>=7 and for m>=4 remains open; no B>20 or JC2 claim
   - id: direct-s-coordinate-reduction
     status: PROVED-HERE-scoped
     review: controller derivation with checker (15 blocks, symbolic D_j); the collapsed (3,4) and (3,5) systems empty by msolve over F_32003 (n=4 also over Q)

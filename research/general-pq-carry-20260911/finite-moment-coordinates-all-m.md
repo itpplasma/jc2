@@ -1,7 +1,17 @@
 # Finite moment coordinates: the collapsed residual equations are integrable for every m
 
-14 September 2026. **AUTHOR PROOF; independently implemented exact identities,
-not independently reviewed and not a repository status promotion.** Read against
+14 September 2026 (reviewed 14 September, 04:30). **PROVED HERE at the
+stated scope, independently audited: Opus adversarial review with a
+2544-check oracle importing nothing from the lane
+(`controller-uniform/review-m3-collapse-endgame-opus.md`, oracle under
+`controller-uniform/review-m3-opus/`), no defect found; the moment pairing
+matrix is unit triangular with vanishing super-diagonal (m=2..12), the
+triangular relation I_j=-m t_{m-j}+poly holds (m=3..9), the all-m
+triple-root necessity holds (m=2..8) without the high-row normal form; the
+m=2 exception is real and load-bearing (an s-linear source is invisible
+to the single m=2 moment). Recorded in
+`chris-wave-independent-reviews-20260913.md`.** Original header: AUTHOR
+PROOF; independently implemented exact identities. Read against
 `chris@346ddefdde8552e91e1eab9a2a103d274eaa80d5`.
 
 This closes the general-m integrability subproblem explicitly left open in

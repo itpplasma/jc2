@@ -12,11 +12,11 @@ the present methods. Evidence classes as in `AGENTS.md`. JC2 is OPEN.
   with the Makar-Limanov active-gcd input quoted).
 - R4 root-projection normal form: PROVED HERE (audited) for every m.
 - R5 residual emptiness at d=4: m=2, every odd n, PROVED HERE (audited,
-  14 September); m=3: complete AUTHOR PROOFS of the (3,4) and (3,5)
-  exclusions and of the uniform endgame under r-collapse for every n
-  coprime to 3 (`m3-weighted-collapse-and-pole-endgame.md`,
-  `finite-moment-coordinates-all-m.md`, other agent), under independent
-  review; the controller's independent reduction
+  14 September); (3,4) and (3,5) PROVED HERE (audited 04:30, conditional on
+  the descended form, the high-row normal form and the P11 numerator
+  system); the uniform endgame under r-collapse for every n coprime to 3
+  at m=3 and the all-m integrability and triple root PROVED HERE
+  (audited); the controller's independent reduction
   (`s-coordinate-reduction.md`) agrees and its msolve computations find the
   collapsed (3,4) and (3,5) systems empty.
 - First milestone B>20 = R5 for ALL coprime (m,n) at d=4 plus R6. It is
@@ -35,8 +35,8 @@ C(w), the residual system is exactly m-1 first-order equations in w, the
 row 1 forces M=-(w-alpha)^3 by residues, and a pole-order cascade at the
 triple root ends in kappa=0.
 
-- (ii) is PROVED HERE for m=2 and AUTHOR PROOF for m=3 (uniform in n),
-  with the all-m integrability (moment coordinates) as AUTHOR PROOF. For
+- (ii) is PROVED HERE for m=2 and for m=3 (uniform in n, audited), with
+  the all-m integrability and triple root PROVED HERE (audited). For
   general m the cascade should be the same: at leading order the
   completion ties the D_j to powers of phi=F_{m-1}/(mM^{m-1}) (at m=3 the
   local polynomial is the cusp (s-phi)^2(s+2phi)), the tied tail
@@ -45,8 +45,9 @@ triple root ends in kappa=0.
   closable with the present methods; the remaining work is a careful
   general-m write-up plus review.
 - (i) is the hard half. Proved for m=2 by Lemma S (faces are squares) at
-  twelve weights and Lemma T at (3,2), (2,1), (3,1); AUTHOR PROOF for m=3
-  at n=4,5 by the same table with a two-digit principal-pole lemma. The
+  twelve weights and Lemma T at (3,2), (2,1), (3,1); proved for m=3 at
+  n=4,5 (audited) by a 21-weight table with a two-digit principal-pole
+  lemma. The
   route for all n and all m is visible: the face cuts are n-independent
   (gcd(m,n)=1 forces the face of F to be an m-th power, and beyond the
   digit budgets the top-weight coefficient of J(F,G) is a nonzero multiple

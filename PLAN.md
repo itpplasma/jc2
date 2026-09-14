@@ -43,8 +43,9 @@ Route (the corner machine). Every step is a theorem about one chart.
         G=sum_k c_k [F^(k/m)]_+; only 3m-1 residual rows remain, with
         resonances at tail indices 3,6,..,3m-3.        PROVED HERE (author)
     R5  Residual emptiness: the 3m-1 rows with kappa!=0 have no solution.
-                    (2,3),(2,5),(2,7) PROVED HERE (audited); all odd n at
-                    m=2 PROVED HERE (audited 14 September); m>=3 OPEN
+                    m=2, all odd n, PROVED HERE (audited); (3,4), (3,5)
+                    PROVED HERE (audited, conditional on the inherited
+                    inputs); m=3 all n and m>=4 OPEN (r-collapse)
     R6  Coverage: every counterexample of the corner lands in the chart
         (the bridge lemma).      d=4 PROVED HERE (audited), conditional on R5
                                  for every coprime (m,n): B>20 waits for H2
@@ -79,6 +80,13 @@ PROVED HERE, independently audited (statement, note, graph id):
   Makar-Limanov active-gcd input made explicit);
 - the GGV corner tables beyond Table 2 and the (3,5) d-range
   (`ggv-corner-tables-beyond-table-two.md`; audited 14 September);
+- the s-coordinate reduction (m-1 residual equations under r-collapse,
+  `s-coordinate-reduction.md`), the all-m moment integrability
+  (`finite-moment-coordinates-all-m.md`, audited) and the m=3 collapse
+  with the uniform conditional endgame, giving the (3,4) and (3,5)
+  exclusions (`m3-weighted-collapse-and-pole-endgame.md`, audited
+  14 September, conditional on the descended form, the high-row normal
+  form and the P11 numerator system);
 - the two-ended dictionary, the gcd-16 corner record, the G1
   specialization obstruction, the local cusp lemma, descent-versus-cusp,
   the d=4 squarefree strata (obstruction records; inputs, not routes).
@@ -110,26 +118,19 @@ H1. Uniform (2,n). CLOSED 14 September: independent review PASS, status
     s-coordinate reduction (`s-coordinate-reduction.md`) states the
     general-m form: under r-collapse (deg_r F=m in the shifted chart) the
     residual system is exactly m-1 scalar equations in w.
-H2. General m at d=4. State on 14 September, 02:50:
-    (i) r-collapse (deg_r F=m in the shifted chart): proved for m=2
-        (audited); for m=3 an AUTHOR PROOF for n=4 and n=5 exists
-        (`m3-weighted-collapse-and-pole-endgame.md`, two-digit
-        principal-pole lemma plus finite weighted cuts), under
-        independent review; n>=7 and m>=4 OPEN. The controller's
-        weight analysis of the full (3,4) identity confirms the
-        mechanism at the first weights (top-weight coefficient -44 v11^2
-        at (6,5), then x9^2, z8^2).
-    (ii) the endgame under r-collapse: the s-coordinate reduction gives
-        m-1 explicit equations (`s-coordinate-reduction.md`); at m=3 the
-        collapsed systems are EMPTY at n=4 and n=5 by msolve, and an
-        AUTHOR PROOF claims the uniform endgame for every n coprime to 3
-        (finite no-gap lemma, pole cases, n=4 Bezout endgame); the all-m
-        integrability is an AUTHOR PROOF (`finite-moment-coordinates-all-m.md`).
-    Exit: reviews of the two author proofs; then r-collapse for m=3, all n
-    (the weight table is n-independent where the faces are cubes, the
-    Lemma T steps need the two-digit lemma for general n), then m>=4.
-    Older description: the m-th root, 57 coefficients at m=3, resonant
-    rows at tail indices 3,6,..,3m-3.
+H2. General m at d=4. State on 14 September, 04:40:
+    (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
+        (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
+        lemma plus 21 weighted cuts, `m3-weighted-collapse-and-pole-endgame.md`);
+        OPEN for m=3, n>=7 and for m>=4. The next step is an n-uniform
+        principal-pole lemma at m=3 (the cuts are n-independent; the
+        F^(n/3) weight bookkeeping is what changes with n), then m=4.
+    (ii) the endgame under r-collapse: PROVED for every n>3 coprime to 3
+        at m=3 (uniform, audited) and the all-m integrability and triple
+        root are PROVED (`finite-moment-coordinates-all-m.md`, audited);
+        general m needs the no-gap cascade written for m digits.
+    Exit: (i) for m=3 all n, then m>=4; with the audited bridge lemma this
+    is B>20.
 H3. The residual theorem in corner terms: replace the specific form
     r(r-lambda w)^3 by the corner data (face multiplicity pattern, weights,
     descent) so that R5 holds for every alpha=1 chart at once. Inputs: T2,
@@ -215,8 +216,10 @@ T9. CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
     with integer coefficients, a howto note, and for each system that is
     [-1] over Q a Nullstellensatz cofactor certificate (Singular `lift`)
     checked by expansion. The full (3,4) system (84 equations, 32
-    variables) needs more than 90 minutes and 45 GB in msolve mod p;
-    record whatever finishes on a second machine.
+    variables) ran 3.3 hours and 59 GB in msolve mod p without a result
+    and was stopped; it is no longer needed for the (3,4) exclusion, but a
+    second-machine attempt (msolve -t all cores, or Singular modStd) would
+    be an independent computational confirmation.
 T10. Uniform-n cube-face table for m=3 (feeds H2(i)). Compute the top
     weighted coefficients of J(F, P_n + lower modes) at the weights of the
     table in `m3-weighted-collapse-and-pole-endgame.md` section 3 from the

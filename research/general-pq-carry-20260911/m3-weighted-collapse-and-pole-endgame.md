@@ -1,7 +1,64 @@
 # m=3: a uniform collapsed endgame and author proofs of the (3,4) and (3,5) exclusions
 
-14 September 2026. **AUTHOR PROOF, pending independent mathematical review.**
-Base: `chris@346ddefdde8552e91e1eab9a2a103d274eaa80d5`.
+14 September 2026 (reviewed 14 September, 04:30). **PROVED HERE at the
+stated scope, independently audited, with the review's repairs recorded
+below as addenda to the unchanged lane text: Opus adversarial review,
+2544-check oracle importing nothing from the lane
+(`controller-uniform/review-m3-collapse-endgame-opus.md`), no invalid step
+found; the (3,4) and (3,5) chart-system exclusions are complete modulo the
+inherited inputs D1 to D4 (the descended 57-coefficient form, the audited
+high-row normal form, the r-collapse consequences of
+`s-coordinate-reduction.md`, and for n=4 the P11 numerator system); the
+uniform endgame is proved for every n>3 coprime to 3 conditional on
+r-collapse; the reviewer's own Groebner computation of the collapsed (3,4)
+endgame returns the unit ideal, matching the controller's msolve results.
+r-collapse for n>=7 at m=3 and for m>=4 stays OPEN. Recorded in
+`chris-wave-independent-reviews-20260913.md`.** Original header: AUTHOR
+PROOF, pending independent mathematical review. Base:
+`chris@346ddefdde8552e91e1eab9a2a103d274eaa80d5`.
+
+Repairs from the review (R1 to R10), all confirmed true by the oracle;
+they complete the write-up and change no conclusion:
+
+- (R1) wt(G)=nD with deg Gamma=3n and leading coefficient (-1)^n is used
+  in sections 3, 3b and the edge argument: F^(n/3)=M^n(1+eps)^(n/3) with
+  eps=(M B_*+C_*)/M^3=O(v^(-4)), so the weight-nD part of [F^(n/3)]_+ is
+  M^n plus terms of degree at most 3n-4, and the lower modes have weight
+  at most (n-1)D.
+- (R2) the interchange of weighted leading part and negative-w projection
+  is Lemma T of `uniform-two-n-emptiness-author-proof.md` section 3
+  (b_w>0 makes w-degree and v-degree agree inside a weight; 2D-L>0 and
+  3D-K>0 leave finitely many binomial indices above any weight).
+- (R3) the section 2 lemma assumes B nonconstant (L>0); at n=4 the
+  constant strata are excluded by W(0)!=0, which gives L>=a_w+2b_w;
+  section 3b covers them at n=5.
+- (R4) the cut list needs the weight excess 7D-a_w-b_w>max(a_w,b_w) (it
+  holds at all 21 weights and the 9 edge-dual weights) and wt(A)=D with
+  face(A)=M at each weight; e r^3 has weight above D at (2,1) and b r^2 w
+  above D at (3,1), so the order of the cuts is load-bearing.
+- (R5) after the table deg(W,Y,U,Z,X,V)<=(2,2,3,4,4,5), hence deg_r F<=5;
+  this is essential, since deg_r F=6 would defeat the edge argument
+  (3 divides 6).
+- (R6) in the edge argument "its face is a cube, so its vertices have both
+  coordinates divisible by three" needs the face to be a cube in C[r,w];
+  use instead the cube-face lemma at the dual weight ((9-j*)/g,(i*-3)/g),
+  a pair of positive integers: there wt(A)=D with face(A)=-v^3, so
+  face(F)=M^3+M B_*+C_* with deg B_*, deg C_*<=2 and the lemma gives
+  M B_*+C_*=0, i.e. face(F) is the single monomial r^3 w^9, contradicting
+  the presence of (i*,j*) on that face; (3,9) is the unique support point
+  of w-degree 9 and the far endpoint of the first exposed edge has
+  r-degree at least 4.
+- (R7) section 1: N_1=r^2 t_1 vanishes identically at r=0; the correct
+  statement is that the lowest nonvanishing r-coefficient of N_1 is
+  t_1(0)=-(2/81)E. The conclusion W(0)!=0 stands.
+- (R8) section 4: the tau_2 pole bound is max(6,k+6)-1, used as 5 for T
+  regular and 6 for T with a simple pole.
+- (R9) section 2: the inequality for the omitted (2,1)-type term needs
+  the split K<=2L-D versus K>2L-D.
+- (R10) section 4: "each normalized F-row has r-degree at most zero"
+  means the rows -[w^j]F/r^3 after dividing by the fixed top term
+  -r^3 w^9; then F^(1/3)=-r w^3(1+O(1/w)) has every w-coefficient of
+  r-degree at most 1.
 
 Results:
 1. Under r-collapse and the recorded descended root shape, the d=4 system at

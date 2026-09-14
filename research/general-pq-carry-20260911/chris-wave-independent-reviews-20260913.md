@@ -558,3 +558,42 @@ of the notes (Nullstellensatz cofactors, the (2,7) W3 Groebner step, the
 25 elimination steps, the square completion) made explicit; 26 side
 conditions listed as not expressible by expansion. No status promoted.
 
+## finite-moment-coordinates-all-m.md and m3-weighted-collapse-and-pole-endgame.md (H2 at m=3)
+
+Opus adversarial review (controller-launched, 14 September, 04:30), fresh
+oracle importing nothing from the lane, 2544 exact checks in eleven parts
+(`controller-uniform/review-m3-opus/`), full text
+`controller-uniform/review-m3-collapse-endgame-opus.md`; both supplied
+checkers replayed (275 identities; 130 checks; scalar input pass).
+**No invalid step in either note.** Note 1: the product-rule identity, the
+unit-triangular moment pairing with vanishing super-diagonal (m=2..12), the
+triangular relation to the tails (m=3..9), the r-adic moments and the all-m
+triple root (m=2..8), and the load-bearing m=2 exception; status PROVED
+HERE at its scope. Note 2: the two-digit expansions and the whole weight
+lattice; the "divide by the complete A" cascade (correct, and the warning
+is exactly right); the operator multiplier -(2D+q_0)M'; the tied-case
+identities; all 21 faces of the section 3 table rebuilt from the full form
+in order, with L<2D, K<3D, L>=7/4/5 and the discriminants; A=rM+N and
+deg_r F=5; the first-exposed-edge argument over all 255 subsets of the
+r>=4 support; the n=5 lemma with the q>-D window (5a_w>6b_w); the
+completion, the no-gap Wronskian lemma (43 (d,n) pairs), the pole cases for
+all n<6000, every endgame identity and the Bezout certificate; end to end,
+on concrete (A,B,C) at weight (3,2) the actual J(F,G) carries exactly the
+predicted weight-25 (n=4) and weight-34 (n=5) obstruction and loses it on
+the e=0 degeneration, so the lemmas are not vacuous. Hostile controls
+respected (gcd(3,n)=1 is load-bearing: F=A^3+r^9 has a non-cube face at
+(3,2) while J(F,F^2)=0; the m=2 n=5 witness is touched by no step; F in
+C[A] survives every cut). Independent emptiness: the reviewer's own
+Groebner basis of the collapsed (3,4) endgame (14 equations, 12 unknowns)
+is the unit ideal, a third confirmation with note 2 section 5 and the
+controller's msolve [-1]. Findings: (F1) the no-gap lemma replaces the
+controller's numerical g_(n+1), g_(n+2)!=0 check (n<400) by a proof for
+every n; (F2) section 1's "evaluated at r=0" is a misstatement (N_1=r^2
+t_1), corrected in R7. Ten repairs R1..R10 recorded in the note header;
+inherited inputs D1..D4 named. Status of note 2: PROVED HERE at the stated
+scope, independently audited, conditional on D1..D4: the (3,4) and (3,5)
+chart systems are empty with kappa!=0; the uniform endgame holds for every
+n>3 coprime to 3 under r-collapse; r-collapse for n>=7 and m>=4 is open.
+The full (3,4) msolve run was stopped by the controller after 3.3 hours at
+59 GB without a result; it is not needed.
+
