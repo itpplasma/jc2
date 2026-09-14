@@ -1,6 +1,6 @@
 # R5-2: the Artin different and the normal-derivative defect
 
-**AUTHOR PROOF, unreviewed**, for the numbered lemmas below; the terminal
+**AUTHOR PROOF, unreviewed**, for the numbered results below; the terminal
 bc != 0 exclusion is **OPEN**. Hypotheses: characteristic zero; throughout
 an actual normalized solution means q monic, deg q=d>=3, deg A=2d,
 q(0)=m, q'(0)=0, A(0)=-m^2/4, A'(0)=b, c=[y^2]A, bc!=0,
@@ -95,6 +95,13 @@ and its quotient has length e_i-1, including e_i=1. Repeating the same
 calculation with p gives exactly the same ideals after identification:
 on each factor they are the unique ideals of the indicated length.
 Summing proves (4). QED.
+
+Here Diff is the Kähler/Noether different, not an inverse trace lattice.
+The trace form on C[z]/(z^e) is (u,v) -> e*u(0)*v(0), so its rank
+is one; globally its rank is s in either presentation. Its determinant
+is zero whenever R is nonreduced. Such a zero discriminant cannot be
+assigned a finite ramification length over C as though the trace form
+were nondegenerate. The checker also compares these trace ranks.
 
 At a repeated point the different is nilpotent, not a nonzero-divisor.
 Consequently its closed subscheme is legitimate, but calling it an
@@ -217,19 +224,85 @@ Finally sum max(e_i-2,0)=2d-1-2s+s1. One-point support would have
 s=1, s1=0 and require 2>=d+k0-2>=d, impossible for d>=3. QED.
 
 Equivalently the colength of (D',D'') in C[y]/(D) is at most
- d+1-k0. This is a second-derivative refinement of the different, and
+d+1-k0. This is a second-derivative refinement of the different, and
 uses the PARTICULAR quartic curve rather than only the isomorphism type.
 In particular a root of D has multiplicity at most d+3-k0. Repeated
-roots cannot lie over the critical value y=3b/(4c): the nonzero critical
-points of f have t^2=-3/(8c), and Lemma 1 forbids f'=0 there.
+roots cannot lie over the critical value y=3b/(4c): the complete critical
+fiber satisfies f-3b/(4c)=-b*(8ct^2+3)^2/(12c), so every point
+over that value is critical; Lemma 1 forbids f'=0 there.
+
+## 4. Ambient ramification is a different invariant
+
+**Lemma 4 (AUTHOR PROOF).** As maps between projective lines, with all
+critical multiplicities retained,
+
+    Ram(f)=div_0(f')+3[infinity],                 degree 6;
+    Ram(tau)=div_0(q-yq')+(d-2)[infinity],        m!=0;
+    Ram(tau)=div_0((q/y)')+(d-2)[infinity],       m=0.          (11)
+
+The last two degrees are 2d-2 and 2d-4, respectively. These are NOT
+the lengths in (4), and need not agree with degree 6.
+
+Proof. A finite point of local mapping degree r contributes r-1. For a
+polynomial map this is its derivative's vanishing order. The quartic f
+has mapping degree four at infinity. For m!=0, y and q are coprime;
+at a root of q of multiplicity r, q-yq' has multiplicity r-1, which
+counts the pole's ramification correctly. Away from poles it is the
+numerator of tau'. Its degree is d, while tau has a zero of order
+d-1 at infinity. For m=0 cancel y first: tau=1/(q/y), a map of
+degree d-1. Its finite ramification is counted by (q/y)' including
+poles; that polynomial has degree d-2. Infinity again contributes
+d-2. This proves (11) without assuming simple critical points. QED.
+
+The scheme isomorphism between the two presentations of R has relative
+different equal to the unit ideal. Its absolute different over C is (4).
+Neither statement identifies it with the different of either ambient
+function-field extension in (11). Their unequal degrees provide no
+contradiction, even at the calibration degrees d=3,4,5.
+
+## 5. Checker ledger and requested computation
+
+Run `python check_r5_artin_different.py`: **238 PASS, 0 FAIL, about 1.6 s**
+in this environment (55-second internal watchdog). The author-run oracle
+is independent of the note's product-factor formula, not an independent
+referee. It uses multiplication/characteristic matrices, Euclidean gcds,
+trace-pairing ranks, and direct differentiation. No Groebner bases.
+
+At d=3,4,5 and N=2d or 2d-1 it tests primary, mixed, and reduced
+algebras with symbolic nonzero leading a. A second fixture uses the
+LITERAL quartic G=-4at-4at^3, f=tG and p=(t-1)^3; its monic q has
+degree d and its different transforms by the unit 576a^3. This second
+fixture is representation-only: its A does NOT have the required
+normalized degree/IC. No fixture is advertised as a bc!=0 GGV solution.
+Both leading roots of the actual top equation and all symbolic low jets
+are tested separately. The symbolic proofs, not the finite tests, give
+all-degree scope. All stated checker predictions pass.
+
+The packet's hoped-for unequal INTRINSIC lengths is not the prediction
+of this calculation: they necessarily agree. After that failure, the
+normal-cofactor route gave (7); the branch-operator route then gave an
+actual uniform exclusion (9), strengthened by retaining the origin zero.
+
+Controller computation request, not executed here: derive a polynomial-
+coefficient scalar differential operator annihilating G as a function of
+f in the m!=0 stratum, with an exact rational identity certificate after
+substitution (y,z)=(f,G). Retain every discriminant/apparent-singularity
+zero stratum. Extract a multiplicity budget as in (9). This would extend
+the useful extrinsic argument; it is NOT promised to exclude squarefree
+D or to finish the terminal theorem. No computation to seek unequal
+intrinsic different lengths is warranted.
 
 ## First gap
 
-Lemmas 1-2 settle the intrinsic different and the exact normal-slope
-defect. On small-different strata the slope recovers the entire equation,
-but does not prove its nonexistence. On larger-different strata the
-remaining global cofactor in (7) is not automatically zero. No inequality
-forcing incompatible intrinsic different lengths has been obtained.
+The terminal bc!=0 exclusion is OPEN. No m!=0 exclusion is proved;
+for m=0, only support patterns violating (9) are excluded. In particular
+squarefree D is not contradicted. The unsupplied statement is that the
+normalized global identity V=A(4yA'-6A+L) cannot hold in these remaining
+strata, for every d and both leading roots. Actual solutions already have
+U=0: merely eliminating the cofactor S of the weaker first-jet bundle
+would recover the equation, NOT exclude its solutions. Neither intrinsic
+length invariance nor the present branch operator supplies that final
+nonexistence argument. The full (Res_j) and B16 claims are not promoted.
 
 ## Controls
 
