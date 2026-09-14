@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 20:45 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 21:00 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -82,10 +82,14 @@ y = w^{-h}, exact marked image, bracket -h kappa w^{rho-h-2}, homogeneous
 Laurent leading form), with the polynomial d=4 chart as the case h = 1,
 rho = 4 and the H5 (3,5), d=6 system as the first Laurent calibration.
 Items, each a repository packet for a frontier worker (packets/u1..u5):
-    H8  U1 universal marked-Laurent normal form (R4 on the atlas: root
-        projections F^{k/(Nm)}, high rows solved, negative block
-        eliminated, complete moment pairing, dictionary to d=4 and to the
-        H5 system).                                     claimed 15:40, OPEN
+    H8  U1 universal marked-Laurent normal form (R4 on the atlas).
+        PROVED HERE at scope 21:00 (direct-u1-marked-laurent-normal-form):
+        the finite rank-stratified normal form with every mark retained,
+        high modes complete, negative block eliminated, complete moment
+        pairing, both dictionaries; the corner-only two-projection form
+        with a closed endpoint-constant count is CONDITIONAL on an
+        opposite-endpoint type per corner that the atlas data do not fix
+        (controls K1, K2); that datum is the H9/H10 input to supply
     H9  U2 universal pole lemma (collapse on the atlas). d=4 instance
         PROVED HERE twice (20:05); the Laurent extension OPEN with four
         named obstructions (U2 note); next packet after U1 is integrated

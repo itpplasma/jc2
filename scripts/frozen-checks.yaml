@@ -537,10 +537,10 @@ direct-h5-laurent-d6-reduction:
   expect: PASS
   files:
     research/general-pq-carry-20260911/check_h5_laurent_d6.py: 1646030922ac5885b543415c8ccade806055b86521e53964a1e51e3af2ffee4c
-    research/general-pq-carry-20260911/h5-laurent-d6-gpt-6-astra-pro-20260914.md: 903f4ab6ec121eb151c59a97309c10fbfe260f0583d9f292a7735e3835332f82
+    research/general-pq-carry-20260911/h5-laurent-d6-gpt-6-astra-pro-20260914.md: 82ed68410b7193a9267408d9b055f192ac8379f81ff17c9fae29f1727021bdca
   provenance: gate-run
   result: PASS
-  seconds: 3.26
+  seconds: 3.17
 direct-h6-marked-laurent-atlas:
   cap_seconds: 300
   command:
@@ -761,6 +761,18 @@ direct-type-one-pole-exclusion:
   provenance: gate-run
   result: PASS
   seconds: 2.26
+direct-u1-marked-laurent-normal-form:
+  cap_seconds: 300
+  command:
+  - python3 check_u1_universal_laurent_r4.py
+  date: '2026-09-14'
+  expect: Scope|PASS
+  files:
+    research/general-pq-carry-20260911/check_u1_universal_laurent_r4.py: e8473a4d43711fa858707873571ba3b463c05aca6e056745e62cba46579b094e
+    research/general-pq-carry-20260911/u1-universal-laurent-r4-gpt-6-astra-pro-20260914.md: 75e1a3099208b37b0c8e3d8eec4248cf2134adfc280a9253167442d36241f299
+  provenance: gate-run
+  result: PASS
+  seconds: 4.34
 direct-uniform-chart-reduction-n5-witness:
   cap_seconds: 300
   command:
