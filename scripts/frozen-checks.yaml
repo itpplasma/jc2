@@ -21,6 +21,19 @@ direct-alpha-greater-than-one-cover-chart-test:
   provenance: gate-run
   result: PASS
   seconds: 133.03
+direct-alpha1-all-b-leading-order-labels:
+  cap_seconds: 300
+  command:
+  - python3 check_r4_alpha1_residual_emptiness.py
+  - python3 oracle_r4_alpha1_residual_emptiness_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_r4_alpha1_residual_emptiness.py: a33ba53ffe1598f6eb5740a58c6e0ce7c77c3fdddc020900fcc4edac57324ec5
+    research/general-pq-carry-20260911/oracle_r4_alpha1_residual_emptiness_opus.py: bf44cb3578159cb8cc18021b500dd467bdd4608ebb6201fbc63932728e01a174
+    research/general-pq-carry-20260911/r4-alpha1-residual-emptiness-gpt-6-astra-pro-20260914.md: 1a9bcb5ab341be288aaa53769575785c4829413e991bc4d184d9104a89ffd3b9
+  provenance: gate-run
+  result: PASS
+  seconds: 7.07
 direct-alpha1-rcollapse-uniform-all-b:
   cap_seconds: 900
   command:
@@ -455,17 +468,22 @@ direct-h10-top-primitive-leading-branches-equality-operator:
   - python3 oracle_r3_h10_astra_opus.py
   - python3 check_r3_h10_gpt-6-astra-pro-v1.py
   - python3 oracle_r3_h10_astra_opus_2.py
+  - python3 check_r4_h10_normalized_newton_path_gpt_6_astra_pro.py
+  - python3 oracle_r3_h10_astra_opus_3.py
   date: '2026-09-14'
   files:
     research/general-pq-carry-20260911/check_r3_h10_gpt-6-astra-pro-v1.py: c70d2a9c87d9d05f9b794a179c077e28b34d06df502f8912a60b7ef151630f44
-    research/general-pq-carry-20260911/check_r3_h10_gpt-6-astra-pro.py: 13f026dfa75a5e3f26a4f12629980a194f27f15058a88e6f29c573388c89c22b
+    research/general-pq-carry-20260911/check_r3_h10_gpt-6-astra-pro.py: db1ac6eefc02850eab47e1a1dddccb82b9fc12b6b0e9af458587c1d9a8fa4144
+    research/general-pq-carry-20260911/check_r4_h10_normalized_newton_path_gpt_6_astra_pro.py: 179ae6ee5a569aa4f8a84e738bfcb8db56a98848ce8004f0959db8af97d68dec
     research/general-pq-carry-20260911/oracle_r3_h10_astra_opus.py: d4de7c71cdf7ea800bc79e7ab77fa4f8b51ba9f6d8faae5e3e7dc454a5101b50
     research/general-pq-carry-20260911/oracle_r3_h10_astra_opus_2.py: 6cf9ed4c7a46fbbc8037a0257f8a06f59ff05d679dffc44a1d910a25b46023f8
+    research/general-pq-carry-20260911/oracle_r3_h10_astra_opus_3.py: 5a2c6f423e9f64eee9669aef824a709a14d040aa7d4cadcb62c3a0181b40c3a1
+    research/general-pq-carry-20260911/r3-h10-universal-endgame-gpt-6-astra-pro-20260914-newton.md: adfaebedd032ae869b0a1777e550d9e4d023307252c7648fa54c245aee897c4b
     research/general-pq-carry-20260911/r3-h10-universal-endgame-gpt-6-astra-pro-20260914-v1.md: 119276802c8a4ba74822b2f38bbd4df72e5d49cc886552c0f10e125260703c1e
-    research/general-pq-carry-20260911/r3-h10-universal-endgame-gpt-6-astra-pro-20260914.md: 5365148cabdf3ad609aecc4cfaa7f6fe52b2e7c057f52fe3e30947bce997cd95
+    research/general-pq-carry-20260911/r3-h10-universal-endgame-gpt-6-astra-pro-20260914.md: deb9eb570567365fede00bebbd92da6554e266177b9af2058fb73aa95a5ddcf2
   provenance: gate-run
   result: PASS
-  seconds: 376.84
+  seconds: 525.07
 direct-h2i-rcollapse-cone-reduction:
   cap_seconds: 300
   command:
@@ -643,14 +661,16 @@ direct-h9-source-face-theorem-and-cone-bound:
   command:
   - python3 check_r3_h9_gpt_6_astra_pro.py
   - python3 oracle_r3_h9_astra_opus.py
+  - python3 oracle_r3_h9_astra_opus_2.py
   date: '2026-09-14'
   files:
-    research/general-pq-carry-20260911/check_r3_h9_gpt_6_astra_pro.py: 9d81237e3ae64bde407bf02f5bd5b03a008bb578808cb638418d121d007df5e2
+    research/general-pq-carry-20260911/check_r3_h9_gpt_6_astra_pro.py: c3751827998de1c692c0e803b80e78c3b28c2a0f3835ebbbf5f9bb8dc1e80622
     research/general-pq-carry-20260911/oracle_r3_h9_astra_opus.py: 08bc608dc8079261c63d5564f3c226dcd32a0eb27f870369e35fe25eb57a9c38
-    research/general-pq-carry-20260911/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914.md: a5b915794e59c615e37752eb9a0a4bad4df76e6b1966f7954c5270e255f2e24b
+    research/general-pq-carry-20260911/oracle_r3_h9_astra_opus_2.py: 140ff90ba18f21f28c9f024df8374bbbb947f45617dfe17c2cde89a4beadd719
+    research/general-pq-carry-20260911/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914.md: 6c04254244dd5c5c2359e4e77fd163385e3669141f469700da8766f4fcdf0fdb
   provenance: gate-run
   result: PASS
-  seconds: 6.69
+  seconds: 28.07
 direct-horizontal-corner-contact:
   cap_seconds: 300
   command:
@@ -835,6 +855,32 @@ direct-primitive-no-gap-timing-exclusion:
   provenance: gate-run
   result: PASS
   seconds: 0.88
+direct-resj-bc-nonzero-different-budget:
+  cap_seconds: 300
+  command:
+  - python3 check_r5_artin_different.py
+  - python3 oracle_r5_artin_different_astra_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_r5_artin_different.py: 21f12b0884a67706a4dc5000136e41676a3b72bfac163be7e3958831d6b99c41
+    research/general-pq-carry-20260911/oracle_r5_artin_different_astra_opus.py: b11a68940c7d7f6aa9bc9d19c1fd46590c47db27302bfce36cf7f8777eb8dce8
+    research/general-pq-carry-20260911/r5-artin-different-astra-20260914.md: 2032cd6d2b13cded377409940164f7075b4ef22c7c06a87b5304595ea03e8be1
+  provenance: gate-run
+  result: PASS
+  seconds: 7.86
+direct-resj-mixed-divisor-two-locations-excluded:
+  cap_seconds: 300
+  command:
+  - python3 check_r5_mixed_contact_divisor.py
+  - python3 oracle_r5_mixed_contact_divisor_opus.py
+  date: '2026-09-14'
+  files:
+    research/general-pq-carry-20260911/check_r5_mixed_contact_divisor.py: 98e4d78da710355ba3013b0671a42121fdc8281faf8a107d46ba53e59a6af2c6
+    research/general-pq-carry-20260911/oracle_r5_mixed_contact_divisor_opus.py: 189225cb5109b2fc0f962bb92e90aa1b7c896bdd4dff2f7a4f73294471cd6096
+    research/general-pq-carry-20260911/r5-mixed-contact-divisor-gpt-6-astra-pro-20260914.md: 9d69f6db0e2f12dd7d5345d1ac61294d82f523045c68ed4c205a84a01f037e43
+  provenance: gate-run
+  result: PASS
+  seconds: 35.71
 direct-resj-route-a-support-and-pole-obstructions:
   cap_seconds: 300
   command:

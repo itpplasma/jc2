@@ -481,7 +481,21 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     m = c = 0 with 2 ord_0 q > deg q; the cyclic bound 4k + r - 1 <= 2d).
     Still open: support gcd 1 or 2, m != 0 with d or 2d in Gamma, all
     of bc != 0, the cyclic m = c = 0 profiles inside (16). Both routes
-    now work the same GGV-side finite system. Round-4 prompts on slopbox target exactly these two
+    now work the same GGV-side finite system. R5-2 (Artin/different,
+    24e6e39, Opus CONDITIONAL-PASS, 73-check oracle, merged as
+    direct-resj-bc-nonzero-different-budget): on bc != 0 the different
+    of C[y]/(D) in both presentations gives a new necessary condition at
+    repeated roots (q(alpha) - alpha q'(alpha) != 0) and, for m = 0, an
+    annihilating operator T for the curve V = 0 with the budget
+    sum max(e_i - 2, 0) <= d + 1 - k0 (one-point support impossible);
+    m != 0 untouched; squarefree D untouched. R5-1 (mixed-contact
+    divisor, 6419046, Opus CONDITIONAL-PASS, 492-check oracle, merged as
+    direct-resj-mixed-divisor-two-locations-excluded): on c = 0, b != 0
+    every mixed divisor with exactly TWO distinct nonzero root locations
+    (a contact and a noncontact root, any multiplicities) is excluded in
+    both m strata at both roots for every d (exact origin orders of T,
+    budgets, residue identity, Jacobi eigenvalues, an inequality
+    chain); three or more locations open. Round-4 prompts on slopbox target exactly these two
     sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
@@ -593,6 +607,17 @@ H4. Owner: uniform statement chris, now (no run data); the thirteen
     conditional on H4 Theorem 2 at its reviewed scope (C(y) = y^b), so
     the H4 blocker above is unchanged; the polynomial submachine now has
     its pole lemma for every alpha=1 chart of every depth b.
+    Status (chris, 14 Sep 23:00, R4-6): the all-b endgame after
+    r-collapse (Astra, e529945, Opus CONDITIONAL-PASS, 45-check oracle,
+    merged as direct-alpha1-all-b-leading-order-labels): the uniform
+    valuation theorem in both regimes, the central orders, the exact
+    affine label classification m = KQ + a, n = LQ + c with
+    P | b(b-1) - 1 (finitely many label types per b, Q free; b = 3
+    gives exactly (2Q+1, 3Q+1)), the leading-order profile system and
+    the exact completion system (8.1)-(8.2). Residual emptiness at any
+    b OPEN: at b = 3 it is (Res_j); at general b the completion system
+    on each label type. The polynomial alpha=1 submachine is now an
+    arithmetic/profile problem at every depth.
 H5. Owner: (i) chris (claimed 14 Sep 11:35 from max, not started there;
     T4(a) is subsumed while the packet runs); the solving of any d=6
     finite system (msolve) chris.
@@ -759,6 +784,13 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
     which Theorem 1 does not use. At H5 order 27 no exposed weight
     fails for every face. Steer sent to the H9 worker: the detecting
     mechanism must combine F and G (H = Q^m), i.e. reformulate AS.
+    Status (chris, 14 Sep 23:10): the worker's tip 7864f4e (source-
+    residue classification; at H5 the four source-soluble first-edge
+    faces, order exactly 27) passed a second Opus delta review
+    (CONDITIONAL-PASS, 60 checks) and is merged into the H9 node; it
+    is a classification, not an exclusion, and leaves the FIRST GAP
+    (AS as a hypothesis) unchanged. H9 OPEN; the F-only formulation is
+    dead by the reconnaissance; the F+G mechanism is the next attempt.
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.
@@ -790,6 +822,18 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     periods, negative block and the infinity equation on the two (2,3)
     branches, then the uniform corner statement; restore or re-cite the
     deleted theorems.
+    Status (chris, 14 Sep 22:50): tip a03d83f passed a third Opus
+    review (CONDITIONAL-PASS; provenance repaired; 17-check oracle) and
+    is merged: the corrected zero/degree alternatives (Theorem 7), the
+    parameter-free constant-source Newton graph uniform in coprime
+    (m,n) at a = 1 (Theorem 8, necessity only), the finite graph with
+    its single terminal path of slope 3 and the h5 != 0 certificate
+    (Corollary 9: at (2,3) one label, (3,1)), the F-only period
+    elimination (Theorem 10). H10 OPEN: nothing after Corollary 9
+    imposes G, the 18 rows, the 17 constants or the infinity equation;
+    at (2,3) that joint system is now closed by H5 (22:40); the
+    universal statement needs a > 1 corners with the resonant
+    alternative, corner coverage, and H9 itself.
 
 ## 4. Technical work packages (owner per item)
 
