@@ -957,10 +957,14 @@ OPEN, reduced to (Piv_j) + (Res_j), escalated to the last rung.
 in `controller-uniform/reviews/`:
 
 - `h5-laurent-d6-gpt-6-astra-pro-20260914.md` (external GPT-6 Astra Pro
-  worker, packets/h5-laurent-d6.md): CONDITIONAL-PASS as the R4/R5
-  reduction at the d=6 Type II scope (p = 4m -> 6m rescaling explicit);
-  the complete Laurent system, negative-block elimination (64 pivots),
-  18 residual moments with complete pairing PROVED HERE at scope; the
+  worker, packets/h5-laurent-d6.md): final verdict FAIL as literally
+  stated (an intermediate draft read CONDITIONAL-PASS and was integrated
+  first; corrected 16:50): the two all-n extrapolating sentences (rank
+  (3n-1)^2 after the n=3 certificate; "uniform in m,n") are scoped to the
+  fixed case at integration; the fixed-scope steps (complete Laurent
+  system, negative-block elimination with the 64-pivot certificate, 18
+  residual moments with complete pairing, first-moment primitive) are
+  proved at the d=6 Type II scope (p = 4m -> 6m rescaling explicit); the
   (2,3) decision OPEN. Node direct-h5-laurent-d6-reduction.
 - `h6-uniform-coverage-astra-20260914.md` (external GPT Astra worker,
   packets/h6-uniform-coverage.md): CONDITIONAL-PASS: the necessary corner

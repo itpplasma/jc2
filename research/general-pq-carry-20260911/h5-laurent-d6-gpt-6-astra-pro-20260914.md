@@ -1,6 +1,6 @@
 # H5, d=6: two-ended Laurent reduction and the exact negative-block certificate
 
-Reviewed 14 September (GPT Luna, max effort; log `controller-uniform/reviews/h5-astra.md`): CONDITIONAL-PASS as the R4/R5 reduction at the d=6 Type II support scope with the explicit p = 4m -> 6m rescaling of the cited support input as a hypothesis; the polygon and chart dictionary, the cover Jacobian and Euler corrections, the high-row normal form over C(u) with all sixth-root modes, the negative-block induction with the 64-pivot certificate, the residual system (12)-(13) and the Laurent moment equivalence (15) over C(u, sqrt B), and the first-moment primitive (16) are PROVED HERE at that scope; the (2,3) decision is OPEN as the note states. Status after review: PROVED HERE (reduction), decision OPEN; next packet `packets/u3-h5-solve-23.md`.
+Reviewed 14 September (GPT Luna, max effort; log `controller-uniform/reviews/h5-astra.md`; the final verdict, which replaced an intermediate draft the controller had read first): FAIL as literally stated, on two sentences only, both scoped at integration: the all-n extrapolation "Generally the same counting gives rank (3n-1)^2 and 3n-1 constants" after the n=3 certificate (11), and section 6's "uniform in m,n" for (11), are fixed-case statements (n=3, m=2), not proved for general n; with that scope, and the explicit p = 4m -> 6m rescaling of the cited support input as a hypothesis, the polygon and chart dictionary, the cover Jacobian and Euler corrections, the high-row normal form over C(u) with all sixth-root modes, the negative-block induction with the 64-pivot certificate, the residual system (12)-(13) and the Laurent moment equivalence (15) over C(u, sqrt B), and the first-moment primitive (16) are PROVED HERE at that scope; the (2,3) decision is OPEN as the note states. Status after review: PROVED HERE (reduction), decision OPEN; next packet `packets/u3-h5-solve-23.md`.
 
 14 September 2026. GPT-6 Astra Pro. **OPEN: the terminal (2,3) decision is
 not obtained.** Sections 1--6 give author proofs of the reductions stated
@@ -177,7 +177,7 @@ The eight independent solutions N_1,...,N_8, with distinct bottom
 exponents, and the particular solution N_9 prove that the full block
 has rank EXACTLY 64. Equation (11) is valid for every c!=0 and every
 retained F coefficient, not just a generic point or a modular sample.
-Generally the same counting gives rank (3n-1)^2 and 3n-1 constants.
+Generally the same counting gives rank (3n-1)^2 and 3n-1 constants. [Scoped at integration, from the review: this is a conjecture; only n = 3 is certified by (11); no general pivot family or determinant argument is given.]
 
 ## 4. The complete finite residual system and explicit sizes
 
