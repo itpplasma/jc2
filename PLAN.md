@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 07:35 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 07:38 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -20,9 +20,11 @@ the Lean items F-A to F-C right after T10 (both lanes have Lean; the
 formal shell must be ready when H2 lands), then the blocker steps fed by
 its own runs, and the heavy runs last. Parallel agents on independent
 items are desired in both lanes; the order is a priority, not a queue.
-A lane claims an item by pushing its tag before starting and merges its
-branch into `main` after the gates; the other lane merges `main` back
-before continuing. Promotion to PROVED HERE requires a reviewer who is
+A lane looks at the work in flight on all three branches before it
+starts anything, claims an item by pushing its tag before starting,
+merges `main` into its branch whenever `main` moved, cherry-picks what
+its item depends on from the other branch, and merges its branch into
+`main` after the gates. Promotion to PROVED HERE requires a reviewer who is
 not the author. Model policy: no autonomous frontier-model research lanes
 on the blockers; bounded worker runs on either branch only with exact
 checkers, never promoting a status.
