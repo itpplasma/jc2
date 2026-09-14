@@ -1,10 +1,11 @@
-# R3-H5: the order-16 stratum and a regular-multiplier endgame
+# R3-H5: the unique Newton edge and the exact order-27 stratum
 
 14 September 2026. GPT-6 Astra Pro. **OPEN: the complete decision.**
 **AUTHOR PROOF, unreviewed:** every solution of the specified marked system
-has `(u-lambda)^17 | f_11`. A local multiplier criterion is also proved below.
+has exactly `ord_(u-lambda)(f_11)=27`. All b-orders except 12 are excluded.
 No complete emptiness certificate, solution, or status promotion is claimed.
-Branch base: `chris@00bccfb3d283f8450b05c0f2bdab99510fd2cc56`.
+Continuation of `d94af78d4f4bdd686b693b20edd561949972fcb3`; branch base
+`chris@00bccfb3d283f8450b05c0f2bdab99510fd2cc56`.
 
 ## Working packet
 
@@ -12,355 +13,319 @@ TERMINAL CLAIM: decide H5 (12)-(13) at (m,n)=(2,3), d=6, with the ENTIRE
 positive-end support, both faces, every coefficient stratum, and
 c*lambda*kappa != 0; a full certificate or a full supported solution.
 ESTABLISHED: H5 sections 1-5 at the integrated fixed-case scope; U3 sections
-2-5 with the review `controller-uniform/reviews/u3-astra-opusreview.md`.
-The support and both faces, including the p=4m -> 6m rescaling of the
-Type-II source input, are explicit hypotheses here, not a coverage theorem.
-FIRST GAP: the b-orders 2,...,13, equivalently f_11 orders 17,...,28;
-producing the local root and mode hypotheses of section 3 there is open.
-FALSIFIER: a full supported solution; a missed least-weight competitor;
-a discarded zero coefficient, negative row, or sixth-root mode.
+2-5 and `controller-uniform/reviews/u3-astra-opusreview.md`. The support and
+faces, including the p=4m -> 6m rescaling, are explicit hypotheses here.
+FIRST GAP: the order-27 equality stratum of section 6; the Newton/source
+conditions are necessary, not sufficient for all eighteen residual rows.
+FALSIFIER: a supported solution; a missed Newton path, homogeneous kernel,
+zero coefficient, negative row, or sixth-root mode.
 FORBIDDEN INFERENCES: generic saturation by b; polynomial-only moments;
-local regularity as global descent; a polynomial first correction as root
-regularity; fixed-case computation as universal proof; timeout as emptiness.
-CHECK: `check_r3_h5_decide_23_gpt_6_astra_pro.py`, standalone SymPy, exact
-18-row rebuild, independent root/derivative oracles, local certificates,
-all b-stratum composition controls; no Groebner computation.
+local regularity as descent; a finite necessary graph as terminal emptiness;
+using kappa=0 controls in a theorem whose source is a nonzero constant.
+CHECK: `check_r3_h5_decide_23_gpt_6_astra_pro.py`, SymPy with a pinned baseline,
+18-row rebuild, source operator from derivatives, two finite-graph oracles,
+explicit q^3 certificate, all b-stratum controls; no Groebner computation.
 
-## 1. The unchanged system and the sourced prefix
+## 1. The unchanged system and sourced prefix
 
-Here H5 means `h5-laurent-d6-gpt-6-astra-pro-20260914.md`; U3 means
-`u3-h5-residual-23-gpt-6-astra-pro-20260914.md`. Start from H5 (12)-(13),
-not a new truncation. The source supports and prescribed faces are
+H5 denotes `h5-laurent-d6-gpt-6-astra-pro-20260914.md`; U3 denotes
+`u3-h5-residual-23-gpt-6-astra-pro-20260914.md`. Their source support is
+E_h={(a,b)>=0: 2a-b<=6h, 2b-3a<=6h}, h=2,3, with prescribed faces
+[x^3(xy^2-lambda)^15]^h and [y(x^2y^3-c)^2(x^2y^3-4c)]^(3h).
+Under x=u*v^2, y=v^-1, the exact marked coefficient ranges are
 
-    E_h={(a,b)>=0: 2a-b<=6h, 2b-3a<=6h}, h=2,3;
-    [x^3(xy^2-lambda)^15]^h,
-    [y(x^2y^3-c)^2(x^2y^3-4c)]^(3h).
+    -3h<=j<=6h, max(0,ceil(j/2))<=a<=6h+2j.                 (1)
 
-Under x=u*v^2, y=v^-1 the exact marked coefficient ranges are
+The inverse exponents b=2a-j verify descent directly. The chart determinant
+is -1. Set B=u(u-lambda)^5, e=-4c^3, M=B^3. Then
 
-    -3h<=j<=6h, max(0,ceil(j/2))<=a<=6h+2j.                (1)
+    F=sum_(j=-6)^12 f_j(u)v^j, f_12=B^6, f_-6=e^6,
+    G=sum_(k=0)^9 A_k T_k+sum_(k=1)^9 C_k N_k, A_9=C_9=1,
+    T_k=[F^(k/6)]_(v>=0 at infinity), N_k=[F^(k/6)]_(v<0 at zero).
 
-Indeed j=2a-b and b=2a-j recover the original nonnegative exponents
-and both half-planes. The chart determinant is -1. Set
-
-    B=u(u-lambda)^5, e=-4c^3, M=B^3,
-    F=sum_(j=-6)^12 f_j(u)v^j, f_12=B^6, f_-6=e^6.
-
-For T_k=[F^(k/6)]_(v>=0 at infinity) and
-N_k=[F^(k/6)]_(v<0 at zero), the delivered expression is
-
-    G=sum_(k=0)^9 A_k T_k + sum_(k=1)^9 C_k N_k,
-    A_9=C_9=1.                                           (2)
-
-All 17 other constants are independent. The positive rows of the WHOLE
-sum must satisfy (1) and both faces. The residual identities remain
+All 17 other constants are independent. The WHOLE positive part of G must
+obey (1) and both faces. The unchanged residual identities are
 
     R_t=sum_(i+j=t+1)(j f_i' g_j-i f_i g_j')+kappa*[t=0]=0,
-                  -7<=t<=10.                            (3)
+                      -7<=t<=10.                         (2)
 
-H5 sections 2-5 prove this equivalence at the fixed scope; its rejected
-all-n minor extrapolation is not used. Nothing below deletes R_-7,...,R_-1.
+H5 sections 2-5 prove this equivalence at the reviewed fixed-case scope.
+In particular a solution gives the actual Laurent pair J_(u,v)=-kappa.
+No negative equation, period, constant, or marked membership test is removed.
 
-For completeness, rederive U3's load-bearing prefix. Put
-S_0=sum A_k F^(k/6). If h_l v^-l is the first unmatched term of G-S_0,
-the first bracket coefficient is
+Here is the prefix from U3 section 2, rederived. If h_l v^-l is the first
+unmatched term of G-sum A_k F^(k/6), its first bracket coefficient is
+-l(B^6)'h_l-12B^6 h_l', in row 11-l. Its rational homogeneous solutions
+are D B^(-l/2); the simple zero of B at 0 requires l even. Thus ten rows
+give five constants D_i, including their zero strata, and
 
-    -l(B^6)'h_l-12 B^6 h_l', in row 11-l.                 (4)
+    S=sum_(k=0)^9 A_k F^(k/6)+sum_(i=1)^5 D_i F^(-i/6),
+    [v^-l]S=g_-l for 1<=l<=10, with g_-10=0.               (3)
 
-This follows by differentiating the two leading monomials; every other
-product has lower v-degree. The homogeneous solutions are D B^(-l/2).
-The simple zero of B at 0 rules out nonzero rational solutions for odd l;
-for even l subtraction of D F^(-l/12) removes that leading coefficient.
-Thus the ten homogeneous rows give five constants D_1,...,D_5 and
+The two endpoints still use the SAME F. With
+N=2u(u-lambda)(2u-3lambda)/(3lambda^2), differentiation gives
+N'-(B'/2B)N=1. The next, odd, equation has unique rational solution, so
 
-    S=S_0+sum_(i=1)^5 D_i F^(-i/6),
-    [v^-l]S=g_-l (1<=l<=10), g_-10=0.                    (5)
+    [v^-11]S=-kappa*N/(12B^6).                            (4)
 
-The two endpoints still come from the SAME F. In particular all
-coefficients of S of exponent >=-10 are regular at u=lambda, including
-the positive ones by the marked membership condition. No rational mode
-has been discarded on grounds that its constant might vanish.
+Its poles have exact orders 5 at 0 and 29 at lambda. Multiplication by
+M leaves leading term kappa/(18lambda^3)*(u-lambda)^-14 at lambda.
+All coefficients of S of exponent >=-10 are regular there by (1)-(3).
 
-Set N=2u(u-lambda)(2u-3lambda)/(3lambda^2). Differentiation gives
-N'-(B'/2B)N=1. Equation (4) at l=11 has unique rational solution
-h_11=kappa*N/(12B^6), so
+## 2. A source lemma for EVERY local pole face
 
-    s_-11:=[v^-11]S=-kappa*N/(12B^6).                     (6)
+Put delta=u-lambda. All actual F,G coefficients are in C[delta]. For
+coprime positive integers a,b with b>a, substitute delta=s^a,v=s^-b z.
+Suppose the first s-term of F is s^-D f(z), D>0, where f is polynomial
+with highest degree L and at least two distinct roots, one of them 0.
+The remaining terms have larger s-exponent. The actual chart Jacobian is
+-a*kappa*s^(a-b-1). Work in C(z)((s)), allowing every rational kernel.
 
-The pole orders of s_-11 are 5 at 0 and 29 at lambda. With
-delta=u-lambda and R=C[[delta]], its leading coefficient at lambda is
-kappa/(18lambda^6). Consequently M*s_-11 has the nonzero leading term
+If V, obtained from G by finitely many commuting subtractions, has first
+term s^r phi and r<D+a-b, its leading bracket coefficient must vanish:
 
-    kappa/(18lambda^3) * delta^-14.                      (7)
+    D f phi'+r f' phi=0.
 
-All series below are formal expansions at v=infinity. Local regularity
-means coefficient membership in R, never original polynomial descent.
+Thus phi=c f^(-r/D) whenever nonzero. Rationality of phi makes this a
+rational coefficient. The COMPLETE series c F^(-r/D), with leading
+s^r phi, exists in C(z)((s)) by the binomial expansion of the higher
+s-terms. Subtract it; its bracket is identically zero and the first
+exponent strictly increases. Only finitely many integers precede
+r*=D+a-b. Negative powers and all rational effective-root denominators
+are included, not discarded. At r* the source therefore forces
 
-## 2. Exhaustive b strata and the first cut
+    D f phi'+(D+a-b) f'phi=a*kappa.
 
-Let nu=ord_delta, with nu(0)=infinity. The faces and (1) give
-f_11 in u^6 C[u], degree 34, leading coefficient -36c. If k=nu(f_11)<15,
-the unique least-order term in [v^-1]S_0 is
+At a point off f=0, a pole of phi gives an uncancelled derivative pole.
+At an e-fold root, a pole of order t>=e has coefficient
+D*(e*(1-theta)-t), theta=(b-a)/D>0, which is nonzero and still polar.
+Therefore R=f*phi is a polynomial and vanishes at every root of f. It obeys
 
-    binomial(3/2,19) f_11^19/B^105, order 19k-525<0.       (8)
+    D R'-(b-a)(f'/f)R=a*kappa.                            (5)
 
-Here a binomial monomial in F^(h/6) corresponds to a partition of 2h+1.
-Replacing r ones by one part r>=2 increases its lower order bound by
-30(r-1)-rk>0. The all-ones term of mode h<9 has excess
-(9-h)(55-2k)>0. The coefficient in (8) is nonzero; zero mode constants
-only remove competitors. This proves k>=15 from the regular s_-1.
+At a root of f, R must vanish to order EXACTLY one: otherwise the left
+side has zero constant term there. For the same reason theta*e != 1 at
+every e-fold root of f. R has degree at least two. Comparing infinity in
+(5) now gives the necessary integer
 
-It follows that b=f_11/(2M) is polynomial, divisible by u^3, with degree
-16 and leading coefficient -18c. Thus b is not the zero polynomial and
+    n=deg R=L*(b-a)/D >= number of distinct roots of f.    (6)
 
-    q:=nu(b) in {0,...,13}, nu(f_11)=15+q.                (9)
+Indeed the leading coefficient at degree deg(R)-1 is proportional to
+D*deg(R)-(b-a)*L; a nonconstant power cannot equal a nonzero constant.
 
-This is an exhaustive stratification, not a saturation. Section 4 excludes
-q=0 and q=1. The exact remaining strata q=2,...,13 are retained.
+Every f-exponent on an actual face is congruent to L modulo a. Averaging
+R by (1/a) sum_(zeta^a=1) zeta^-1 R(zeta*z) preserves (5). The average
+is again a nonzero solution with degree n, since a smaller degree would
+contradict the argument just given. Consequently
 
-## 3. A regular-multiplier endgame criterion
+    n=1 mod a.                                          (7)
 
-Suppose a solution has H in R[v,v^-1] with highest term Mv^6, such that
-E=F-H^2 has v-degree d<=2. Suppose also that the coefficients of modes
+This is a local necessary condition obtained from the ACTUAL Jacobian,
+not from the leading coefficient alone or from finitely many tail rows.
 
-    K={8,7,5,4,2,1,-1,-2}                                (10)
+## 3. Homothety until weight one; no unlisted exit
 
-in S vanish. These hypotheses will be PRODUCED in section 4 only for
-q=0,1. Under them, with L=A_3,
+For real w>1 let p(w),q(w) be the least weights of F,G for wt(delta)=1,
+wt(v)=-w. They are continuous piecewise affine functions. Whenever both
+are negative, their leading forms are polynomials in z divisible by z:
+negative weight with a nonnegative delta exponent forces a positive
+v-exponent. The Jacobian gives p+q<=1-w. Equality is impossible, because
+the leading bracket of two polynomials divisible by z is divisible by z,
+whereas the angular source is a nonzero constant. Thus
 
-    S=F^(3/2)+A_6 F+L F^(1/2)+A_0
-                +D_3 F^(-1/2)+D_4 F^(-2/3)+D_5 F^(-5/6).
+    p(w)+q(w)<1-w.                                       (8)
 
-Multiplication by H and the defining binomial expansions give, through
-v^-5 inclusive,
+The leading bracket vanishes. On an interval with monomial first forms
+(delta^K v^L, delta^H v^J), its coefficient gives KJ=LH; hence q/p is
+constant on that interval. Continuity at a break, where p<0, makes this
+ratio constant across breaks. For sufficiently large w it is 3/2 from
+the prescribed leading rows (12,30) and (18,45).
+The connected interval on which p,q<0 cannot end at any w0>1: at its
+finite endpoint continuity and q=3p/2 would give p=q=0, contradicting
+the limiting inequality (8). Consequently, for EVERY w>1,
 
-    H S=H^4+(3/2)H^2 E+(3/8)E^2+A_6 H F
-         +L H^2+(L/2)E+A_0 H+D_3
-         +D_4 H^(-1/3)+D_5 H^(-2/3)+O(v^-6).             (11)
+    p<0, q=3p/2<0, and 5D>2(b-a) at rational w=b/a.        (9)
 
-This is a degree identity: the first omitted top term is E^3/H^2 with
-degree <=3d-12<=-6; the square-root error E^2/H^2 has degree <=2d-12;
-the D_3 error starts at E/H^2 of degree <=d-12. The corrections to the
-two remaining fractional modes start still below v^-5. Negative powers
-in H cause no problem, since its highest power is six.
+The pole Newton polygons are homothetic throughout this interval.
+Every vertex (L,K) of F reached in it has positive even L and nonnegative
+even K, since its G vertex is (3L/2,3K/2). Every edge first form f is a
+square: the vanishing bracket gives g^2 proportional to f^3, and both are
+polynomials. The last vertex at w approaching 1 must have K<=L; otherwise
+p would become nonnegative before weight one. The initial vertex is
+(12,30), each edge has strictly decreasing L,K, and successive slopes
+strictly decrease. This accounts for every zero-coefficient stratum.
 
-All displayed terms except the last two fractional modes are regular.
-At v^-2, the left side uses S only down to v^-8, hence is regular, whereas
-the last terms contribute exactly D_4/B. Since B has order five, D_4=0.
-At v^-4 the left side uses S down to v^-10; the remaining fractional term
-is D_5/B^2, so D_5=0. At v^-5 the left side is M*s_-11 plus regular terms:
-only the highest term of H can encounter s_-11. The right side is regular.
-This contradicts (7). This criterion needs no translation of F, no division
-by L, and no assumption that b is a unit.
+## 4. Exact finite graph: one edge survives
 
-## 4. Producing the criterion for q=0 and q=1
+For a proposed edge (L,K)->(l,k), write w=(K-k)/(L-l)=b/a in lowest terms
+and D=L*b-K*a. All vertices satisfy L,l in {2,4,6,8,10,12} and even
+0<=k<K<=30. Require w>1, D>0, (9), and (6)-(7). The first form is
+z^l P(z^a), up to a nonzero constant. Since it is square and its two
+endpoint coefficients are nonzero, P=Q^2, where
 
-Put omega=15-q and T=6omega-15; (omega,T) is (15,75) or (14,69).
-Substitute v=delta^-omega z. A monomial delta^a v^i has weight a-omega*i.
-Faces below are Laurent series in 1/z with bounded below delta weight;
-all uses of the binomial expansion have strictly positive relative error
-weight. A coefficient of z^-l at weight W has delta order W-omega*l.
+    d=deg Q=(L-l)/(2a) is a positive integer.
 
-### 4.1. Initial square faces
+A partition d=r_1+...+r_t lists all possible nonzero-root multiplicities
+of Q. Keep the edge only if at least one partition obeys
 
-For q=0 the leading face of F, at weight -2T, is a nonzero scalar times
-z^12(1+alpha/z+eta/z^2), with alpha!=0. The unique leading contribution
-to S is its 3/2 power. Regularity at v^-9 and v^-10 forces c_27=c_28=0
-for (1+alpha*t+eta*t^2)^(3/2)=sum c_j t^j. Differentiating gives
+    n*l != L,  2*n*r_i != L for every i,  1+a*t<=n.        (10)
 
-    j c_j=alpha(5/2-j)c_(j-1)+eta(5-j)c_(j-2).            (12)
+These are respectively the zero-root resonance, the other-root resonances,
+and the radical-degree bound of (5)-(6). Multiplicities equal to zero are
+not an extra stratum: their omission is precisely a shorter partition.
+This is a NECESSARY graph. Realizability of an allowed edge is not assumed.
 
-If eta=0, c_27=binomial(3/2,27)alpha^27!=0. Otherwise the two zeros
-descend via j=28,...,6 to c_4=3(alpha^2-4eta)^2/128=0. Thus eta=alpha^2/4.
-For H=Mv^6+bv^5 and E=F-H^2, deg_v E<=10 and nu(E_10)>=1.
+The checker exhausts every transition with two independent implementations
+(Fraction/partitions and integer determinants/ordered compositions), then
+uses separate depth-first and breadth-first path enumeration. Every path
+must end at K<=L and have strictly decreasing slopes. All nine allowed
+first edges, before the path test, are:
 
-For q=1, first suppose nu(f_10)=0 or 1. At weight omega=15 or 29/2,
-respectively, the face is z^12(1+eta/z^2) with eta!=0; its c_28 is
-binomial(3/2,14)eta^14!=0. All lower modes have strictly larger weight,
-so s_-10 cannot be regular. Thus nu(f_10)>=2. At omega=14 the same
-quadratic-face argument (12) applies, now giving nu(E_10)>=3.
+| endpoint | slope | n | continuation to K<=L |
+|---|---:|---:|---|
+| (2,0) | 3 | 4 | terminal |
+| (2,4) | 13/5 | 16 | none |
+| (4,6) | 3 | 4 | none |
+| (6,12) | 3 | 4 | none |
+| (6,14) | 8/3 | 10 | none |
+| (8,14) | 4 | 2 | none |
+| (8,18) | 3 | 4 | none |
+| (10,22) | 4 | 2 | none |
+| (10,24) | 3 | 4 | none |
 
-In both cases H has face delta^-T h(z),
+Thus the only possible pole polygon at w>1 is the SINGLE edge
 
-    h(z)=M_0 z^6(1+beta/z), beta!=0, M_0=[delta^15]M.
+    (12,30)->(2,0), w=3.                                 (11)
 
-### 4.2. Monomial steps, including every fractional-mode tie
+In particular ord_delta(f_j)>=3j-6 for j=3,...,11, and f_2(lambda)!=0.
+The nine row divisibilities impose 135 independent linear conditions on
+F's original 270 coordinates (not a dimension claim about solutions).
+As a simpler intermediate check, any first slope w>4 would give
+1<12*(w-1)/(12w-30)<2, directly contradicting (6).
 
-Inductively H is regular with this face and E=F-H^2 is regular of degree
-<=j, 1<=j<=10. If E_j=0 skip it. Otherwise let r=nu(E_j)<omega.
-For j=10 the initial cut says r>=2q+1. The E-face is the single monomial
-epsilon*z^j, and its relative weight in E/H^2 is
-2T+r-omega*j>0. Subtract the regular Laurent polynomial
-H^3+(3/2)HE+A_6 F+A_3 H+A_0 from S. Its first top correction is
+## 5. Excluding the depressed face: an explicit certificate
 
-    (3/8) E^2/H, weight W=T-2omega*j+2r<T,                (13)
+Normalize the leading face in (11) as f=constant*h(z)^2, h monic of degree
+six with h(0)=0 and h'(0)!=0. Equation (5) has D=6, a=1, b=3; normalize
+its R to be monic and denote the correspondingly scaled source by k.
+It reads 6R'-4R h'/h=k, with deg R=4 and R(0)=0 a simple zero.
+Writing h=z^6+h5*z^5+... and R=z^4+r3*z^3+..., comparison at z^2 gives
+r3=2h5/3. The coefficient h5 vanishes exactly when ord_delta(f_11)>27.
 
-with face a nonzero scalar times z^(2j-6)/(1+beta/z). Later top binomial
-terms are strictly later. The linear A_3 correction is later by
-omega*j-r>0. The D_3,D_4,D_5 leading weights are T,4T/3,5T/3, all later.
-The only other possible minimum faces are modes k in K, of distinct
-weights -Tk/3 and faces proportional to h(z)^(k/3).
+Suppose h5=0. Write R=z^4+p*z^2+q*z, with q!=0. At zero the source is
+k=2q. Put h=z*T, T monic of degree five without its degree-four term.
+The source equation is, by direct product differentiation,
 
-A correction of a nonzero mode cannot realise the minimum: its own
-nonzero leading face occurs at strictly smaller weight. This explicitly
-supplies the step requested in the U3 review, including at all ties.
-At v^-9 and v^-10 every minimum under consideration has negative delta
-order. The two main-correction coefficients have ratio -beta. A mode's
-ratio is beta*(k/3-(2k+9))/(2k+10). Its first coefficient is nonzero,
-as is the main one's. These ratios coincide only for k=-3, not in K.
-Thus a unique minimum is impossible and a tie is impossible by the
-nonzero two-row determinant. The full list of ties (j,r,k) is
+    (z^3+p*z+q) T'=(5z^2+2p) T.                          (12)
 
-    q=0: (2,5,-1), (4,10,1), (7,5,5), (9,10,7);
-    q=1: (2,5,-1), (4,10,1), (7,6,5), (9,11,7).
+Writing T=z^5+t3*z^3+t2*z^2+t1*z+t0, its four highest nontrivial rows give
 
-No other constants are divided by: choose the minimum among NONZERO
-modes, so every zero-constant stratum is included. We conclude r>=omega.
-For q=0 this gives nu(E_j)>=15: replace H by
-H+(E_j/(2M))v^(j-6), retain E=F-H^2 exactly, and descend in j. The added
-coefficient is regular, the new errors have degree <j, and H's face is
-unchanged. After j=10,...,1, E has degree <=0.
+    t3=3p/2, t2=5q/3, t1=3p^2/8, t0=9pq/10.
 
-### 4.3. The nonunit boundary r=14, using positive-row regularity
+All four pivots are nonzero rational numbers. The remaining rows are
+E0=-57p^2q/40 and E1=(80q^2-9p^3)/24. The exact cofactor identity is
 
-For q=1 and j=10,...,2 it remains to exclude r=14. Its E-face is
+    q^3=(3/10)q*E1-(3/38)p*E0.                           (13)
 
-e(z)=epsilon*z^j+eta*z^(j-1), epsilon!=0; lower terms are strictly later.
-The main correction now has weight W=97-28j<T. This does not equal
-any -23k, k in K. Other corrections are later as above. Ignoring the
-nonzero common factor M_0, ordinary polynomial division gives
+It contradicts q!=0, which follows from the nonzero source, not a generic
+saturation. Hence h5!=0. With (11) and the original u^6 divisibility and
+degree-34 prescribed leading coefficient -36c,
 
-    e(z)^2/(z^6+beta*z^5)
-      =epsilon^2*z^(2j-6)+(2epsilon*eta-beta*epsilon^2)*z^(2j-7)
-        +(eta-beta*epsilon)^2*z^(2j-7)/(z+beta).           (14)
+    f_11=u^6(u-lambda)^27(A*u+B0),
+    A=-36c, A*lambda+B0 != 0.                            (14)
 
-Unless eta=beta*epsilon its two negative tail coefficients are nonzero,
-contradicting regularity at v^-9,-10. If eta=beta*epsilon, the tail
-vanishes BUT the coefficient beta*epsilon^2 at exponent 2j-7 is nonzero.
-Its delta order is W+14(2j-7)=-1. The exponent ranges from -3 to 13,
-entirely inside the regular band of S. Thus this possibility is excluded
-by an actual positive/middle row, not by falsely asserting a negative tail.
-If a different mode has smaller weight, its own negative coefficient
-already gives the contradiction; the absence of ties makes this exhaustive.
+Thus ord_lambda(f_11)=27 EXACTLY. The order-28 stratum is excluded, not
+silently lost. Since b=f_11/(2B^3) originally has orders 0,...,13, only
+b-order 12 remains. Both proofs above require kappa!=0 essentially.
 
-Hence nu(E_j)>=15 and the same regular absorption works for j=10,...,2.
-At j=1 the monomial step gives nu(E_1)>=14 (including E_1=0); leave this
-row unabsorbed. Now deg_v E<=1 and its total weight is >=0.
+## 6. What remains; retained endgame and periods
 
-### 4.4. Mode vanishing and the new cut
+The remaining nondepressed face is not empty by (5) alone. For example
+h=z(z-1)^5 and R=z(z-1)(z^2-7z/3+14/9) satisfy
+6R'-4R h'/h=-28/9 !=0. This is only an angular source-equation control,
+NOT a supported solution of (1)-(2). Its existence forbids calling (11)
+or (14) a full-system certificate.
 
-For q=0 also E has weight >=0. In both cases the remaining top nonlinear
-and square-root errors have weight >=T. If any k in K remained nonzero,
-its largest k would contribute the unique smaller weight -Tk/3<T, with
-a nonzero v^-9 coefficient of negative delta order. Thus all modes in
-K vanish in these two strata. Section 3 applies: E has degree <=0 for
-q=0 and <=1 for q=1. Both strata are empty when kappa!=0. With (8),
+The regular-multiplier criterion of the first checkpoint is retained:
+if a solution has H in C[[delta]][v,v^-1] with leading Mv^6,
+deg_v(F-H^2)<=2, and modes {8,7,5,4,2,1,-1,-2} in S zero, it is impossible.
+Indeed, with E=F-H^2 and L=A_3, through v^-5 inclusive,
 
-    f_11=u^6(u-lambda)^17 H_11(u),
-    deg H_11=11, leading coefficient -36c.               (15)
+    H S=H^4+(3/2)H^2 E+(3/8)E^2+A_6 H F+L H^2+(L/2)E
+         +A_0 H+D_3+D_4 H^(-1/3)+D_5 H^(-2/3)+O(v^-6).
 
-This proves the new necessary cut. It does not assert local root collapse
-or mode vanishing for any remaining stratum.
+The first omitted top term E^3/H^2 has degree at most -6. Regularity of
+the left side at v^-2 forces D_4=0 from D_4/B; at v^-4 it forces D_5=0
+from D_5/B^2. At v^-5 the left side contains M*[v^-11]S plus regular
+terms, contradicting its nonzero order-14 pole from (4).
+The old order-15/16 productions of this criterion remain regression
+checks; this version excludes those strata by the new graph instead.
+Producing this criterion, or a replacement, in (14) is NOT proved here.
 
-## 5. Retained periods, controls on the next step, and universal scope
+U3 section 5's five source periods remain mandatory. With epsilon=1/u,
+z=(u^2v)^-1 and F=u^12 z^-12 U(z,epsilon), they are
+P_h=[z^(h+1)epsilon^(h-1)]U^(h/12)=0, h=2,...,6, where
+[z^0]U=(1-lambda*epsilon)^30 and U(z,0)=(1-6cz+9c^2z^2-4c^3z^3)^6.
+P_1 vanishes identically. The five unit pivots and their original coefficient
+formulas are replayed; none replaces a remaining Jacobian row.
 
-U3 section 5 and its reviewed hypotheses give the five additional periods.
-Writing epsilon=1/u, z=(u^2v)^-1 and F=u^12 z^-12 U(z,epsilon), they are
+Universal-mechanism instances: complete resonant subtraction is used in
+(3)-(5); (5)-(10) are a source-driven pole/valuation test retaining negative
+powers and noncoprime effective-root indices; (13) is an equality-order
+certificate. The finite lattice (12,30), the 2:3 homothety, degree-four R,
+and (14) are specific to this fixed Laurent calibration, not H9/H10 proofs.
 
-    P_h=[z^(h+1)epsilon^(h-1)]U^(h/12)=0, h=2,...,6;
-    [z^0]U=(1-lambda*epsilon)^30,
-    U(z,0)=(1-6cz+9c^2z^2-4c^3z^3)^6.                    (16)
+## 7. Replay, provenance, and prediction differences
 
-P_1 vanishes identically. Each P_h has the unit pivot h/12 on the
-coefficient [u^(35-3h)]f_(11-h); these are [u^29]f_9 through [u^17]f_5.
-The checker rebuilds these polynomials, including
-6P_2=b_(3,1)+30c*b_(2,1)+495c^2*b_(1,1)-178800c^3*lambda.
-They remain constraints, not substitutes for any of (3). Together with
-(15), these eliminate 22 of 270 F coordinates, leaving 248 BEFORE other
-equations; this is a coordinate count, not the dimension of a solution set.
-
-Why the first-correction argument stops: at b-order two take the LOCAL
-algebra control H=delta^15 v^6+delta^2 v^5, E=delta^14 v^10+delta v^9.
-Then E/H=delta^-1 v^4 and E^2/H=delta^13 v^14+v^13 is entirely regular.
-The next correction E^3/H^3=delta^-3 v^12 is polar. This is NOT a supported
-solution and does not prove emptiness of the whole order-two stratum:
-other coefficients and mode corrections at that order are still unfixed.
-It refutes extending (14)'s first-correction contradiction without further
-work. In contrast, replacing delta^2 by delta and the lower E coefficient
-by 1 recovers U3's control, now caught by the polar v^13 coefficient.
-
-Instances of the proposed universal mechanism: (4)-(6) are the complete
-resonance subtraction and exact sourced coefficient; (12)-(14) are
-leading-weight/tied-face pole cuts with all modes; (11) is an equality-order
-multiplier test with explicit root/mode hypotheses. The numbers 6,9,11,
-15,29, the two-row recurrence, these two strata, and the 18-row window are
-specific to this fixed d=6 calibration. No H9/H10 theorem is imported or
-proved; section 3 has no claimed producer on the rest of the atlas.
-
-## 6. Replay and provenance
-
-The final standalone checker passes 144 checks in 17.31 seconds, exit 0,
-with a 55-second deadline (SymPy 1.14.0). Its endpoint recurrence and direct
-Laurent derivatives rebuild all 19 generic projection bases; every one of
-the 18 canonical row hashes equals U3's independently partition-built
-manifest, with 172248 exact Laurent monomials. This is before substitution
-of the 270 supported F coefficients, not a sample or rank claim. A changed
-row is rejected. Independent Newton sixth roots recover actual source
-controls, and all 17 endpoint constants are also exercised separately.
-Face coefficients, tied determinants, the boundary division, multiplier
-coefficients and all five period pivots have definition-based checks.
+179 checks PASS in 17.49 seconds, exit 0, hard 55-second deadline,
+SymPy 1.14.0. The original baseline is loaded from the immutable ancestor
+d94af78 and checked against blob f00b0d75aecfc720df2c2f8f6374bcab599039d2;
+a source export uses --base instead of git show. Every one of the 18 generic row hashes still equals U3's
+independent partition manifest; all 19 projection bases contain 172248
+exact Laurent monomials before any F specialization. A tampered row and
+a changed cofactor are rejected. The graph has independent edge and path
+oracles. The source operator and the scalar ODE are differentiated from
+their definitions. No checker result is a claim of complete emptiness.
 
 Inputs: H5 fixed-case review `controller-uniform/reviews/h5-astra.md`;
-U3 worker `0f0b20a067ebb390bf33a6a02e6b863bb960a00d` (initial reads), then
-its integrated note and Opus review on the base above. U3 note blob there
-is `3c217de0d716c74b1f2ca10d6a731b6950eba419`; review blob
-`6279e5d773ec06ddc66ff529f5feb69ad9aa5a4f`. The cascade how-to was read;
-its polynomial-chart builder and certificates are not Laurent proofs.
-The reviewer-requested mode-minimum detail is explicit in section 4.2;
-the requested translated constants are unnecessary here because no
-translation is made. The new subresults have NOT had independent review.
-Checker SHA256: `258ea9cffb0800365bc0d152fbc4cb9a1fabafca1f7c3298438d8423ce7e0720`.
+U3 integrated note blob `3c217de0d716c74b1f2ca10d6a731b6950eba419`, review
+blob `6279e5d773ec06ddc66ff529f5feb69ad9aa5a4f`; the packet and cascade
+how-to. For comparison only, the source-subtraction method in
+`h2i-rcollapse-family-astra-20260914.md` section 3 was read; the new local
+source lemma is proved above rather than importing its d=4 statement.
+Current main and chris were equal to the branch base at continuation;
+max's changes did not overlap this packet. No other lane is edited.
 
-Prediction differences: no executed exact identity contradicted its stated
-prediction. An initial expanded-source control implementation hit the run
-cap; it was replaced by checking the individually differentiated factors,
-not by removing strata. The final bounded replay above succeeded. The
-new cut and multiplier criterion were separately predicted before testing.
-Shell cloning failed DNS. Repository reads and the two-file worker commit
-use the GitHub connector; the repository-wide gate was not run. No existing
-file, dashboard, graph, or protected branch is modified by this worker.
+Prediction differences: the old control implementation's run-cap event is
+recorded in d94af78. In this continuation one oracle initially wrote the
+factor relating the source equation to (12) as 4z; differentiation showed
+it is 4z^2. This prefactor was corrected; (12), its pivots, and (13) were
+unchanged and pass. The full-system decision was never predicted from
+this necessary graph. Cloning still fails DNS; reads and pushes use the
+GitHub connector. The repository-wide integration gate was not run.
 
 ## First gap
 
-**OPEN:** decide q=2,...,13, i.e. nu_lambda(f_11)=17,...,28, with every
-condition (1)-(3),(16) retained. The first unsupported implication is that
-these data produce regular H with deg_v(F-H^2)<=2 and vanishing of the
-modes (10), or an adequate replacement endgame. The first-correction
-argument alone is insufficient, as the explicit q=2 control shows.
-No full-system certificate or solution was obtained.
+**OPEN:** decide the single b-order-12 stratum (14), with all of (1)-(2),
+both faces, all 17 endpoint constants, and all five periods retained.
+The necessary nondepressed degree-six face has actual source-equation
+solutions, so its lifting through the complete Laurent rows, not a new
+b-stratum cut, is the next obligation. No full-system certificate or
+supported solution has been obtained.
 
 ## Controls
 
-For every q=0,...,13 the checker constructs, in ORIGINAL variables,
-
-    U=xy^2-1, L=y(x^2y^3-1)^2(x^2y^3-4),
-    H_q=x^3 U^15+L^3-x^18y^30
-             -18x^(16-q)y^(27-2q)U^q+18x^16y^27,
-    P=H_q^2+1, Q=H_q^3.
-
-It verifies support, both faces, J=0, and
-f_11=-36u^(19-q)(u-1)^(15+q). Thus all b strata really survive these
-support/composition tests; only nonzero kappa in (6)-(7) excludes the two
-proved strata. Four representatives also undergo independent Newton-root
-and all-row residual replay. These are not kappa!=0 solutions.
-The two local controls above distinguish a vanishing negative tail from
-coefficient regularity. The Abhyankar control has J(C,D)=C, checked from
-its source definition; the square step here uses the fixed face, the
-actual 3/2 mode, matched Jacobian rows and regularity, not a leading
-coefficient alone. The Laurent automorphisms P=x+y^n,Q=y+P^2, n=2,3,
-have chart J=-1 and are not excluded for their poles; their faces differ.
-Completion f+alpha*w lacks descent, which (1)-(2) keep; max's finite-row
-family lacks the fixed top; the near-Keller (32,48) and extreme-row
-controls retain their nonzero J_11 and row-2 defects under the injective
-chart. Those four historical scripts were NOT rerun, and are not claimed
-as d=6 fixtures. No control is called a Keller counterexample.
+For each b-order q=0,...,13 the checker retains the full-face original-plane
+composition H_q of d94af78, P=H_q^2+1, Q=H_q^3, with J=0 and
+f_11=-36u^(19-q)(u-1)^(15+q). They all survive as zero-source controls;
+(5)-(13) explicitly require the nonzero source and do not exclude them.
+The new nondepressed angular control survives its exact source equation.
+The local q=1 and q=2 controls distinguish a zero negative tail from full
+regularity. The Abhyankar pair is checked from its definitions to have
+J(C,D)=C; the actual constant source, not its leading coefficient, drives
+(5). The Laurent automorphisms P=x+y^n,Q=y+P^2, n=2,3, have J=-1 in the
+chart and are not excluded for their poles: their top rows are different.
+Completion f+alpha*w lacks descent, max's finite-row family lacks the fixed
+top, and the (32,48) and extreme-row controls retain their nonzero J_11 and
+row-2 defects under the injective chart. Those four historical scripts
+were NOT rerun and are not claimed as d=6 fixtures or counterexamples.
