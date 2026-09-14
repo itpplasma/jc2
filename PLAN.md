@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 07:38 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 08:58 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -20,11 +20,13 @@ the Lean items F-A to F-C right after T10 (both lanes have Lean; the
 formal shell must be ready when H2 lands), then the blocker steps fed by
 its own runs, and the heavy runs last. Parallel agents on independent
 items are desired in both lanes; the order is a priority, not a queue.
-A lane looks at the work in flight on all three branches before it
-starts anything, claims an item by pushing its tag before starting,
-merges `main` into its branch whenever `main` moved, cherry-picks what
-its item depends on from the other branch, and merges its branch into
-`main` after the gates. Promotion to PROVED HERE requires a reviewer who is
+A lane reads the Status lines of this file on `main` and the work in
+flight on all three branches before it starts anything, starts every
+chunk with a status push (the item's Status line alone, committed on
+top of `main`, pushed to `main` and merged into its branch), merges
+`main` into its branch whenever `main` moved, cherry-picks what its
+item depends on from the other branch, and pushes each finished chunk
+alone to `main` after the gates, not the whole branch. Promotion to PROVED HERE requires a reviewer who is
 not the author. Model policy: no autonomous frontier-model research lanes
 on the blockers; bounded worker runs on either branch only with exact
 checkers, never promoting a status.
@@ -131,6 +133,10 @@ H1. Uniform (2,n). CLOSED 14 September: independent review PASS, status
     residual system is exactly m-1 scalar equations in w.
 H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
     (no run data); msolve confirmations of collapsed systems chris.
+    Status (chris, 14 Sep 08:58): (ii) general-m no-gap cascade on
+    paper, packet being frozen, sub-minute SymPy checks only; a bounded
+    literature scan of the chart endgame runs in an agent, reviewed
+    before use; end of the paper step expected today.
     General m at d=4. State on 14 September, 04:40:
     (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
         (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
@@ -244,6 +250,11 @@ T8. Owner: the merging lane. Maintenance. Proof map rebuilt after every
     has a checker; no status is promoted on `max`.
 T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     everything else is finished.
+    Status (chris, 14 Sep 08:58): agent delivers converter, howto, T1
+    msolve replays and the finished certificates; the full (3,4) system
+    was stopped a second time (168 polynomials, 62 variables, 57 min,
+    30 GB, F4 degree 7); Q cofactor lifts are bounded to their timeouts;
+    end expected today.
     CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
     (installed; `-t` threads, `-g 2` for the reduced basis mod p, char 0
     for Q) or Singular. Deliver a converter from every saved coefficient
