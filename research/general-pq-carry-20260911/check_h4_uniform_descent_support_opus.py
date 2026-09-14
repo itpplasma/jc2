@@ -45,6 +45,34 @@ P7 [sec 6, controls] pure cover chart x=r*w^5, y=w^-3: the image of a
    J(P,Q)=1 (polynomial pair != descended pair). Abhyankar control
    C=x^2*y*(y+1)^3, D=x*y*(y+1): J(C,D)=C, three distinct factors; no
    step of the note infers a perfect power, so it engages nothing.
+   Repair (sec 7): in the symplectic chart u=x*y^2, v=1/y the monomial
+   x^a*y^b maps to u^a*v^(2a-b): the ambient exponents satisfy i>=0,
+   j<=2i and are unbounded below (y^b -> v^(-b)); 0<=j<=2i is the
+   strong-descent subring, and y^b (b>=1) lies outside it.
+P8 [sec 3, Lemma 6, repair] the displayed equation (1) of
+   horizontal-corner-comparison.md, H' - (A'/(pA)) H = 1, at Kummer
+   degree h=1 (A=C^p with C a polynomial):
+   (a) with generic monic C of degree beta (ALL lower coefficients
+       symbolic, not depressed) and H=tau*C-y/(beta-1) as in (3), the
+       residual of (1), computed literally with A'/(pA) and cleared of
+       denominators, is independent of tau and its coefficient equations
+       have the unique solution "all lower coefficients zero", i.e.
+       C=y^beta, for beta=2,3,4,5 and p=2,3,5;
+   (b) WITHOUT assuming (3): H an unknown polynomial of degree <=beta+1,
+       C generic monic depressed, solving (1)*C=0 returns exactly
+       C=y^beta, H=tau*y^beta-y/(beta-1) with tau free (beta=2,3,4);
+       Step 2 of the proof, A'/(pA)=C'/C, is confirmed by cancellation;
+   (c) without depression at beta=2 the solution is a translated square
+       C=(y+c1/2)^2 (c0=c1^2/4), not y^2: depression is used;
+   (d) CONTROL for h>1: the family A=y^(p+2)*(y^2-1)^(p-1),
+       H=(p/2)*y*(y^2-1) of horizontal-corner-comparison.md section 4
+       satisfies (1) exactly at p=2,4,6; the polynomial part of the
+       formal monic root A^(1/p) at infinity is C=y^3-(1-1/p)*y != y^3;
+       (3) holds with tau=p/2; and A is not a d-th power of a polynomial
+       for any d|p, d>1 (so h=p): Lemma 6 needs h=1 and the ODE alone
+       does not extend it;
+   (e) Abhyankar control: its top row A=[x^2]C=y*(y+1)^3 is not a
+       square (h=2) and J(C,D)=C is not constant: Lemma 6 does not apply.
 
 Runs in well under one minute. Prints PASS/FAIL per check and a summary.
 """
@@ -369,6 +397,99 @@ Dd = x * y * (y + 1)
 Jc = sp.expand(sp.diff(Cc, x) * sp.diff(Dd, y) - sp.diff(Cc, y) * sp.diff(Dd, x))
 check("P7 Abhyankar control: J(C,D)=C and C has three distinct irreducible factors",
       sp.expand(Jc - Cc) == 0 and len(sp.factor_list(Cc)[1]) == 3)
+# repair, section 7: the symplectic chart u=x*y^2, v=1/y
+u_, v_ = sp.symbols("u_ v_")
+
+
+def symp_image(P):
+    return sp.expand(sp.sympify(P).subs({x: u_ * v_**2, y: 1 / v_}))
+
+
+amb = []
+for a in range(4):
+    for bb in range(7):
+        img = symp_image(x**a * y**bb)
+        (i, j), = sp.Poly(sp.expand(img * v_**20), u_, v_).monoms()
+        amb.append((i, j - 20))
+check("P7 symplectic chart: x^a y^b -> u^a v^(2a-b), ambient exponents i>=0, j<=2i, unbounded below",
+      all(sp.expand(symp_image(x**a * y**bb) - u_**a * v_**(2 * a - bb)) == 0 for a in range(4) for bb in range(7))
+      and all(i >= 0 and j <= 2 * i for (i, j) in amb) and min(j for (_, j) in amb) == -6)
+check("P7 symplectic chart: y^b (b>=1) is outside the strong-descent subring 0<=j<=2i",
+      all(sp.fraction(sp.together(symp_image(y**bb)))[1] != 1 for bb in range(1, 5))
+      and sp.fraction(sp.together(symp_image(x * y**2)))[1] == 1)
+
+# ------------------------------------------------------------- P8
+tau = sp.symbols("tau")
+ok_a, ok_tau = True, True
+for beta in [2, 3, 4, 5]:
+    for p in [2, 3, 5]:
+        cs = sp.symbols("c0:%d" % beta)
+        Cg = y**beta + sum(cs[k] * y**k for k in range(beta))
+        Ag = Cg**p
+        Hg = tau * Cg - y / sp.Integer(beta - 1)
+        res = sp.diff(Hg, y) - sp.diff(Ag, y) / (p * Ag) * Hg - 1   # equation (1), literally
+        num, den = sp.fraction(sp.cancel(sp.together(res)))
+        eqs = sp.Poly(sp.expand(num), y).coeffs()
+        ok_tau &= all(sp.Poly(e, tau).degree() <= 0 for e in eqs)
+        sol = sp.solve(eqs, list(cs), dict=True)
+        ok_a &= (len(sol) == 1 and all(sol[0].get(ck, None) == 0 for ck in cs))
+check("P8a Lemma 6: (1) with A=C^p, H=tau*C-y/(beta-1), generic monic C: unique solution C=y^beta (beta=2..5, p=2,3,5)", ok_a)
+check("P8a Lemma 6: the residual of (1) is independent of tau", ok_tau)
+ok_b, ok_step2 = True, True
+for beta in [2, 3, 4]:
+    p = 3
+    cs = sp.symbols("c0:%d" % (beta - 1))            # depressed: no y^(beta-1)
+    Cg = y**beta + sum(cs[k] * y**k for k in range(beta - 1))
+    Ag = Cg**p
+    ok_step2 &= sp.cancel(sp.diff(Ag, y) / (p * Ag) - sp.diff(Cg, y) / Cg) == 0
+    hs = sp.symbols("h0:%d" % (beta + 2))
+    Hg = sum(hs[j] * y**j for j in range(beta + 2))
+    eqs = sp.Poly(sp.expand(sp.diff(Hg, y) * Cg - sp.diff(Cg, y) * Hg - Cg), y).coeffs()
+    sol = sp.solve(eqs, list(cs) + list(hs), dict=True)
+    want = {ck: 0 for ck in cs}
+    want.update({hs[j]: 0 for j in range(beta + 2) if j not in (1, beta)})
+    want[hs[1]] = -sp.Rational(1, beta - 1)
+    ok_b &= (len(sol) == 1 and all(sol[0].get(k, None) == v for k, v in want.items())
+             and hs[beta] not in sol[0])
+check("P8b Lemma 6 without (3): polynomial H, depressed C: solutions are exactly C=y^beta, H=tau*y^beta-y/(beta-1) (beta=2,3,4)", ok_b)
+check("P8b Step 2: A'/(pA) = C'/C by cancellation", ok_step2)
+c0_, c1_ = sp.symbols("c0_ c1_")
+Cg = y**2 + c1_ * y + c0_
+hs = sp.symbols("k0:4")
+Hg = sum(hs[j] * y**j for j in range(4))
+eqs = sp.Poly(sp.expand(sp.diff(Hg, y) * Cg - sp.diff(Cg, y) * Hg - Cg), y).coeffs()
+sol = sp.solve(eqs, [c0_, c1_, hs[0], hs[3]], dict=True)
+check("P8c without depression at beta=2 the solution is the translated square c0=c1^2/4",
+      len(sol) == 1 and sp.simplify(sol[0][c0_] - sol[0][c1_]**2 / 4) == 0 and sp.simplify(sol[0][c1_]) != 0)
+
+
+def root_polypart(A, p, beta):
+    """Polynomial part of the monic branch of A^(1/p) at y=infinity from the
+    formal binomial series in u=1/y (no principal-root branch is used)."""
+    N = sp.Poly(A, y).degree()
+    assert N == beta * p
+    g_ = sp.expand(sp.expand(A * y**(-N)).subs(y, 1 / uu))       # 1 + O(uu)
+    ser = sp.series(g_**sp.Rational(1, p), uu, 0, beta + 1).removeO()
+    a_plus = sp.expand((ser * uu**(-beta)).subs(uu, 1 / y))
+    return sum(t for t in sp.Add.make_args(a_plus) if sp.degree(t, y) >= 0)
+
+
+uu = sp.symbols("uu")
+ok_d = True
+for p in [2, 4, 6]:
+    Af = y**(p + 2) * (y**2 - 1)**(p - 1)
+    Hf = sp.Rational(p, 2) * y * (y**2 - 1)
+    ode = sp.simplify(sp.diff(Hf, y) - sp.diff(Af, y) / (p * Af) * Hf - 1)
+    Cf = sp.expand(root_polypart(Af, p, 3))
+    three = sp.expand(Hf - (sp.Rational(p, 2) * Cf - y / 2))
+    exps = [e for _, e in sp.factor_list(Af)[1]]
+    notpower = all(any(e % d for e in exps) for d in range(2, p + 1) if p % d == 0)
+    ok_d &= (ode == 0 and sp.expand(Cf - (y**3 - (1 - sp.Rational(1, p)) * y)) == 0
+             and sp.expand(Cf - y**3) != 0 and three == 0 and notpower)
+check("P8d h=p control family (p=2,4,6): (1) and (3) hold, C=y^3-(1-1/p)y != y^3, A not a d-th power", ok_d)
+Aab = sp.Poly(Cc, x).coeff_monomial(x**2)
+check("P8e Abhyankar control: top row y(y+1)^3 is not a square and J(C,D)=C is not constant",
+      any(e % 2 for _, e in sp.factor_list(Aab)[1]) and sp.Poly(Jc, x, y).total_degree() > 0)
 
 # -------------------------------------------------------------- summary
 n_pass = sum(1 for _, ok in RESULTS if ok)

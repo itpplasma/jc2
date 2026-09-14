@@ -6,7 +6,28 @@ attempt `h4-uniform-descent-support-sonnet-20260914.md` (review FAIL; its
 Lemma 1 for pure monomial charts and Lemma 2 are kept at the scope the
 review accepted). Single-session working note; no independent review.
 Original unrestricted JC2 remains OPEN. Checker:
-`check_h4_uniform_descent_support_opus.py` (31 exact checks, 3.5 s).
+`check_h4_uniform_descent_support_opus.py` (40 exact checks, 4 s).
+
+Repaired 14 September (REPAIR mode, after the GPT Luna review
+`controller-uniform/reviews/h4-opus.md`: FAIL on citation scope,
+Theorems 1-3 and Proposition 4 judged proved in full). Changed: (1) the
+delta-three note is cited as audited at face scope
+(`controller-uniform/reviews/delta-three-audit.md`, CONDITIONAL-PASS);
+only its polynomial primitive root and [C(x,y):C(D,y)]=alpha are inputs,
+no descent is inferred from it; (2) section 3: the "h=1, tau!=0 stratum
+with simple roots" was a misreading of horizontal-corner-comparison.md
+section 3; rewritten with the Kummer-degree scope, and the reviewer's
+derivation is Lemma 6 with proof (h=1 gives A=C^p, then (1),(3) give
+yC'=beta C, C=y^beta), verified in the checker from the displayed
+equation without assuming the form of C (P8). The first gap moves from
+h=1 to 1<h<p, h|gcd(p,q); it does NOT close (section 8); (3) section 7:
+ambient image C[u^i v^j : i>=0, j<=2i], strong-descent subring 0<=j<=2i;
+"no ring" replaced by "C[D,1/y] has a proper fraction field"; (4)
+citations: Type II is g2-delta2 section 6; the literal-chart corner
+theorem carries its hypotheses; the Sonnet Lemmas 1-2 are unreviewed,
+status from `controller-uniform/reviews/h4-sonnet.md`; docs/hard-blockers
+is not a proof source; (5) controls: the reviewer's Type II remark and
+the h=p family added. Predecessor commits 72c1ffa, 7b9267e.
 
 ## Working packet
 
@@ -21,30 +42,54 @@ actual corners have C(y)=y^beta; (c) what the alpha>1 charts violate;
 C[r,w]" stated separately.
 
 ESTABLISHED (used): the front-end chart and rectangles
-(unrestricted-minimal-source-front-end.md sections 1, 6); D=(P^(1/p))_+
-in C[x,y] with deg_x D<=alpha, deg_y D=beta, and [C(x,y):C(D,y)]=alpha,
-so (D,1/y) is birational iff alpha=1, D=xC(y)+B(y), C monic
-(delta-three-maximal-face-classification.md, "Polynomial primitive
-root", "Exactly when the chart (D,1/y) is birational"); R=(P^(g/p))_+ in
-C[x,y] and P,Q integral over C[x,R] (all-polar-window-and-effective-
-root.md section 4, (10),(12),(13), audited); [x^(alpha p)]P=y^(beta p)
-when alpha>1 or g>1 (horizontal-corner-comparison.md (10), audited) and
-at the d=4 (1,3) chart for every actual Keller pair (ggv-literal-chart-
-corner-theorem.md, audited); the Type I root (6),(7) and the a=0
-descent argument (g2-delta2-higher-root-reduction.md sections 4, 5);
-a=0 (type-one-pole-exclusion-moving-chart.md, audited, g=2 even p);
-the cover chart and its compulsory pole (alpha-greater-than-one-cover-
-chart-test.md sections 1, 2, scoped to g=2, even p); the d=4 ring A
+(unrestricted-minimal-source-front-end.md sections 1, 6, audited);
+R=(P^(g/p))_+ in C[x,y] with deg_y R=beta g, deg_x R<=alpha g, and P,Q
+integral over C[x,R] (all-polar-window-and-effective-root.md section 4,
+(10),(12),(13), audited); at g=1 this R is D=(P^(1/p))_+, so D in
+C[x,y] with deg_x D<=alpha is audited at g=1 from (10) alone. For g>=2
+the polynomial primitive root D=(P^(1/p))_+ in C[x,y] and the field
+statement [C(x,y):C(D,y)]=alpha, hence (D,1/y) birational iff alpha=1,
+D=xC(y)+B(y) with C monic of degree beta, are the two inputs taken from
+delta-three-maximal-face-classification.md ("Polynomial primitive root",
+"Exactly when the chart (D,1/y) is birational"), audited CONDITIONAL-
+PASS at face scope (controller-uniform/reviews/delta-three-audit.md:
+hypotheses an actual degree-sum-minimal Keller pair, its nonmonomial
+actual maximal face, the audited full-window power theorem and source
+bound, the strict-slope theorem; Delta=3; both statements proved in full
+there). That note makes no descent claim and none is inferred from it
+here: Theorems 1-3 and Proposition 4 take D=xC(y)+B(y) with C monic as
+their hypothesis and hold for every such chart. Further:
+[x^(alpha p)]P=y^(beta p) when alpha>1 or g>1 (horizontal-corner-
+comparison.md (10), audited) and the displayed equations (1), (3) and
+the Kummer statement (9) of that note (sections 1, 3, audited); at the
+d=4 (1,3) chart, [x^p]P=y^(3p) for every actual Keller pair WITH p=4m,
+q=4n, gcd(m,n)=1, m,n>1, monic top forms (xy^3)^p, (xy^3)^q, the
+rectangle, unique signed-strip endpoint and depression [y^(3p-1)]P=0
+(ggv-literal-chart-corner-theorem.md, "direct regular-corner theorem",
+audited); the Type I root (6),(7) and the a=0 descent argument
+(g2-delta2-higher-root-reduction.md sections 4, 5) and the Type II
+symplectic statement (its section 6); a=0 (type-one-pole-exclusion-
+moving-chart.md, audited, g=2 even p); the cover chart and its
+compulsory pole (alpha-greater-than-one-cover-chart-test.md sections
+1, 2, scoped to g=2, even p, d=6 the first live case); the d=4 ring A
 (descent-versus-boundary-cusp.md, "Exact diagonal descent equations",
-"Local equality of rings"); the Sonnet Lemma 1 for s=0 monomial charts
-and Lemma 2 (valuation rings are integrally closed), as accepted.
+"Local equality of rings", audited). The Sonnet note h4-uniform-
+descent-support-sonnet-20260914.md is UNREVIEWED as a note (review
+FAIL); the status of its Lemma 1 (accepted for s=0 pure monomial
+charts, with the coefficient-uniqueness caveat) and Lemma 2 (accepted
+under v(x),v(R)>=0 and integrality; it is the standard fact that a
+valuation ring is integrally closed) is taken from the review verdict
+controller-uniform/reviews/h4-sonnet.md, not from the note. docs/hard-
+blockers-20260914.md is not a proof source and is not cited for any
+step.
 
-FIRST GAP: none inside Theorems 1-3, Proposition 4 (elementary algebra,
-proved in full below). For blocker H4 as a whole the first open point is
-named in "First gap": for alpha=1, g=1 corners beyond d=4 no audited
-note forces C(y)=y^beta (horizontal-corner-comparison.md section 3
-retains the h=1, tau!=0 stratum), and Theorem 2 shows that in a chart
-with C(y)!=y^beta NO Keller pair descends.
+FIRST GAP: none inside Theorems 1-3, Proposition 4, Lemma 6 (elementary
+algebra, proved in full below). For blocker H4 as a whole the first open
+point is named in "First gap": for alpha=1, g=1 corners beyond d=4 the
+Kummer degree h=[C(y,a):C(y)], a=A^(1/p), A=[x^p]P, satisfies h|gcd(p,q),
+h<p by (9); Lemma 6 gives C(y)=y^beta at h=1; for 1<h<p no audited note
+forces C(y)=y^beta, and Theorem 2 shows that in a chart with
+C(y)!=y^beta NO Keller pair descends.
 
 FALSIFIER: a polynomial P whose chart image is in C[r,w] but not in the
 ring C[g_0..g_mu] of Theorem 3, or in that ring but not in C[r,w]
@@ -52,7 +97,13 @@ ring C[g_0..g_mu] of Theorem 3, or in that ring but not in C[r,w]
 conditions versus generator span, random P in and out, the P=x
 example); the alpha>1 chart must come out Laurent (P7); the automorphism
 control P=x+y^n, Q=y+P^k must fail descent although J=1 (P7); the
-Abhyankar control (no perfect-power inference is made anywhere; P7).
+Abhyankar control (Theorems 1-3 make no perfect-power inference; Lemma
+6's conclusion A=y^(beta p) must visibly rest on h=1 and on the constant
+Jacobian behind (1), and the control must fail both; P7, P8e). For Lemma
+6: a monic C!=y^beta with A=C^p satisfying (1) and (3) (P8a), or a
+polynomial H solving (1) with A=C^p and C!=y^beta (P8b), would refute
+it; the h=p family must satisfy (1),(3) with C!=y^3 (P8d), else the
+scope statement "h=1 only" is unsupported.
 
 FORBIDDEN INFERENCES: fraction-field finiteness, Laurent polynomiality
 or integrality are not descent (AGENTS.md; Theorem 1 separates the three
@@ -61,29 +112,45 @@ exactly); the monomial semigroup S(beta,1) used for the shifted chart
 S(3,1); here (0,2) is inside the ring because A is NOT a semigroup
 algebra, Theorem 3); all-alpha or all-p wording for the Type II pole
 (kept at g=2, even p); citing docs/hard-blockers for the g=1 regularity
-(section 4 derives it from the audited integrality (12),(13) instead).
+(section 6 derives it from the audited integrality (12),(13) instead);
+reading "the h=1 stratum is retained" of horizontal-corner-comparison.md
+as a stratum with nonpure C (Lemma 6: at h=1, C=y^beta).
 
-CHECK: check_h4_uniform_descent_support_opus.py, predictions P1-P7 in
+CHECK: check_h4_uniform_descent_support_opus.py, predictions P1-P8 in
 its header, independent oracle by literal substitution and by the
-kernel of the linear descent conditions in bounded boxes; 31 checks,
-3.5 s; no Groebner basis, no run over 60 s.
+kernel of the linear descent conditions in bounded boxes; for Lemma 6
+the checker substitutes into the displayed equation (1) with generic
+monic C and solves for C (P8), and separately solves (1) for an unknown
+polynomial H without assuming (3); 40 checks, 4 s; no Groebner
+basis, no run over 60 s.
 ```
 
-Status: Theorems 1-3 and Proposition 4 are AUTHOR PROOF, unconditional,
-without Keller hypothesis (Theorems 1, 3, Proposition 4) or with only
-J(P,Q)=kappa!=0 (Theorem 2).
+Status: Theorems 1-3, Proposition 4 and Lemma 6 are AUTHOR PROOF,
+unconditional, without Keller hypothesis (Theorems 1, 3, Proposition 4)
+or with only J(P,Q)=kappa!=0 (Theorem 2), or with the audited (1), (3)
+of horizontal-corner-comparison.md as inputs (Lemma 6).
 Corollary 5 (the two audited d=4 descents are "F,G in A") is AUTHOR PROOF
 conditional on the cited audited notes. Item (b) of the TERMINAL CLAIM is
 answered as: C(y)=y^beta is NECESSARY for descent of a Keller pair
-(Theorem 2), is PROVED for g>=2 and at the d=4 corner, and is OPEN for
-alpha=1, g=1 beyond d=4 (section 3 and "First gap").
+(Theorem 2), is PROVED for g>=2, at the d=4 corner under the hypotheses
+of the literal-chart corner theorem, and at g=1 whenever the Kummer
+degree h is 1 (Lemma 6), and is OPEN for alpha=1, g=1, 1<h<p beyond d=4
+(section 3 and "First gap").
 
 ## 1. Setting and the three separate statements (item (d))
 
-Fix an alpha=1 corner of the front end. `delta-three-maximal-face-
-classification.md` ("Exactly when the chart (D,1/y) is birational")
-gives D=(P^(1/p))_+ = x C(y)+B(y), C monic of degree beta, B in C[y],
-deg B<=beta, and the rational inverse y=1/w, x=(D-B(1/w))/C(1/w). Write
+Fix an alpha=1 corner of the front end. The input is D=(P^(1/p))_+ in
+C[x,y] with deg_x D<=alpha=1 and leading term x y^beta: at g=1 this is
+the audited (10) of all-polar-window-and-effective-root.md (R=D there);
+at g>=2 it is the polynomial primitive root of `delta-three-maximal-
+face-classification.md` ("Polynomial primitive root"), audited
+CONDITIONAL-PASS at face scope (Delta=3, hypotheses listed in
+ESTABLISHED). Hence D = x C(y)+B(y), C monic of degree beta, B in C[y],
+deg B<=beta (the rectangle), with the rational inverse y=1/w,
+x=(D-B(1/w))/C(1/w) ("Exactly when the chart (D,1/y) is birational",
+proved in full there; that section states explicitly that this is a
+function-field statement and not a polynomiality claim for the
+transforms, and nothing below infers descent from it). Write
 D(0,0)=B(0)=b_0 and use the chart
 
     r = D - b_0 = x C(y) + B(y) - b_0,   w = 1/y,
@@ -194,21 +261,84 @@ theorem.md). Hence C=y^beta holds whenever the pure edge
 - g>=2 (any alpha=1 corner): [x^p]P=y^(beta p) by horizontal-corner-
   comparison.md (10). So C=y^beta.
 - d=4, g=1 (the (1,3) cubic chart): [x^p]P=y^(3p) for every actual Keller
-  pair by ggv-literal-chart-corner-theorem.md (only the triple root
-  survives). So C=y^3.
-- alpha=1, g=1 beyond d=4: NOT established. horizontal-corner-
-  comparison.md section 3 explicitly retains the h=1 stratum with
-  tau!=0, where C(y) is a monic polynomial with simple roots and
-  A(y)=prod (y-rho_i)^(m_i) (the "squarefree strata" of the d=4 record,
-  now in general beta). By Theorem 2 such a chart is never a descent
-  chart; whether GGV's corner theory excludes these strata beyond B=16
-  is the H6/R2 question, not an H4 question.
+  pair in the literal (1,3) rectangle with p=4m, q=4n, gcd(m,n)=1,
+  m,n>1, monic top forms (xy^3)^p, (xy^3)^q, unique signed-strip
+  endpoint and [y^(3p-1)]P=0, by the direct regular-corner theorem of
+  ggv-literal-chart-corner-theorem.md (only the triple root survives).
+  So C=y^3 under those hypotheses.
+- alpha=1, g=1 beyond d=4: what horizontal-corner-comparison.md
+  section 3 (audited) actually says. With a=A^(1/p), A=[x^p]P, and
+  h=[C(y,a):C(y)] the Kummer degree, (9) gives h|p and h| every active
+  index r in [2-p,q], so h|gcd(p,q) and h<p when p does not divide q;
+  if C!=y^beta then (3) forces tau!=0 and (8) forces a_(1-p)!=0, so
+  g=1. The sentence "the h=1 stratum is retained: its character
+  condition is vacuous and does not force tau=0" means only that the
+  Kummer-character constraint (9) says nothing at h=1; it does not
+  assert a stratum with C of simple roots, and my earlier reading
+  ("h=1, tau!=0, C with simple roots") was a misreading. Lemma 6 below
+  settles h=1 outright: at h=1, C=y^beta. So the strata with
+  C!=y^beta at g=1 have 1<h<p, h|gcd(p,q); for those no audited note
+  forces C=y^beta, and the ODE (1) alone cannot (control: the h=p family
+  of that note's section 4, see "Controls"). By Theorem 2 such a chart
+  is never a descent chart; whether the corner theory excludes these
+  strata beyond B=16 is the H6/R2 question, not an H4 question.
+
+**Lemma 6 (Kummer degree one forces the pure edge).** Let P,Q in C[x,y]
+with J_{x,y}(P,Q)=kappa in C^*, alpha=1, p=deg_x P, A(y)=[x^p]P monic of
+degree beta p with beta>=2 and depressed ([y^(beta p-1)]A=0), and let
+a=A^(1/p) be the branch with a ~ y^beta at infinity and C=(a)_+ its
+polynomial part. If h=[C(y,a):C(y)]=1, then A=y^(beta p) and C=y^beta.
+
+**Proof.** Inputs from horizontal-corner-comparison.md section 1
+(audited, "the argument includes h=1"): H=(p/kappa) a b_(1-p) is a
+polynomial in C[y] satisfying
+
+    H' - (A'/(pA)) H = 1,                                           (1)
+
+and, by depression and (H/a)'=1/a expanded at infinity,
+
+    H = tau C - y/(beta-1),   tau in C.                             (3)
+
+Step 1: a is a polynomial. h=1 means a in C(y). Since a^p=A in C[y], a
+is integral over C[y]; C[y] is a UFD, hence integrally closed in C(y),
+so a in C[y]. Then C=(a)_+=a, C is monic of degree beta (the chosen
+branch), and A=a^p=C^p.
+
+Step 2: A'/(pA) = p C^(p-1) C'/(p C^p) = C'/C.
+
+Step 3: substitute (3) into (1). H' = tau C' - 1/(beta-1), and
+(C'/C) H = tau C' - y C'/((beta-1) C). Hence
+
+    H' - (C'/C) H = ( y C' - C ) / ((beta-1) C),
+
+and (1) reads y C' - C = (beta-1) C, i.e. y C' = beta C. The constant tau
+cancels. Writing C = sum_k c_k y^k, the coefficient of y^k in y C' - beta C
+is (k-beta) c_k, so c_k=0 for every k!=beta; C monic gives C=y^beta and
+A=C^p=y^(beta p). QED.
+
+Remarks. (i) Without depression the same computation gives
+(y - k(beta-1)) C' = beta C for the constant k=[y^0](H - tau C + y/(beta-1)),
+i.e. C=(y-rho)^beta, a translated pure power; depression makes rho=0
+(checker P8, generic non-depressed C at beta=2). (ii) The hypothesis h=1
+is used exactly once, in Step 1, to make A a p-th power of a polynomial;
+for 1<h<p the ODE (1) with (3) has solutions with C!=y^beta: for p=2M
+the section 4 family of the audited note, A=y^(p+2)(y^2-1)^(p-1),
+H=(p/2)y(y^2-1), tau=p/2, C=y^3-(1-1/p)y, has h=p, and the pair
+(A^k, kp) has the same a and Kummer degree h=p<kp (checker P8 at
+p=2,4,6: (1) and (3) hold, A is not a d-th power for any d|p, d>1). The
+lemma therefore closes h=1 only. (iii) Lemma 6 is an ODE statement about
+the top x-row of P; it does not use the chart, the ring A, or any
+perfect-power inference on a lower row.
 
 So the answer to "prove or refute C(y)=y^beta for the actual corners" is:
-proved for g>=2 and at d=4; open for g=1 beyond d=4; and in the open
-case the alternative is not "handle the rational unit 1/Ct(w)" but "no
-Keller pair descends there" (the chart is Laurent at best, as for
-alpha>1). The general formula of Theorem 1 handles the unit anyway.
+proved for g>=2 (by (10)), at d=4 under the hypotheses of the literal-
+chart corner theorem, and at g=1 whenever h=1 (Lemma 6); open for g=1,
+1<h<p, h|gcd(p,q) beyond d=4 (at d=4 these are h in {2,4}, excluded by
+the literal-chart corner theorem). In the open case the alternative is
+not "handle the rational unit 1/Ct(w)" but "no Keller pair descends
+there" (the chart is Laurent at best, as for alpha>1). Repair 2 asked
+whether "descent forces C=y^beta" becomes unconditional at alpha=1,
+g=1: it does not; the reviewer's derivation stops at Step 1 for h>1.
 
 ## 4. Theorem 3: the generating set of the descent ring
 
@@ -309,15 +439,24 @@ effective-root.md (12),(13), audited, general front-end scope).
 **Corollary 5.** If v_0(R)>=0 (R regular along w=0), then F,G in C[r,w],
 equivalently P,Q in A. Proof: x = r w^beta - Bt(w) in C[r,w] (deg B<=beta),
 so v_0(x)>=0; with v_0(R)>=0 the valuation ring of v_0 contains C[x,R],
-is integrally closed, and contains the integral elements P,Q (Sonnet's
-Lemma 2, accepted): v_0(F),v_0(G)>=0. By Theorem 1(i) with C_0=1, F,G
-are in C[r,w,w^(-1)], hence in C[r,w] by Theorem 1(ii). QED.
+is integrally closed (a valuation ring is integrally closed in its
+fraction field: if z^N + s_1 z^(N-1) + ... + s_N = 0 with v(s_i)>=0 and
+v(z)<0, the term z^N has valuation N v(z), strictly below every other
+term, contradiction; this is the content of the Sonnet Lemma 2 as
+accepted by controller-uniform/reviews/h4-sonnet.md, restated here so
+that nothing rests on the unreviewed note), and contains the integral
+elements P,Q: v_0(F),v_0(G)>=0. By Theorem 1(i) with C_0=1, F,G are in
+C[r,w,w^(-1)], hence in C[r,w] by Theorem 1(ii). QED.
 
 The two audited instances at d=4 (beta=3, B=-cy):
-- g=1 (the cubic, triple-root chart; C=y^3 by ggv-literal-chart-corner-
-  theorem.md): R=D=r+b_0, so v_0(R)=0 with no computation; Corollary 5
-  gives P,Q in A. This is the "g=1 integrality" of PLAN.md, derived from
-  the audited (12),(13), not from docs/hard-blockers.
+- g=1 (the cubic, triple-root chart; C=y^3 by the direct regular-corner
+  theorem of ggv-literal-chart-corner-theorem.md for an actual Keller
+  pair in the literal (1,3) rectangle with p=4m, q=4n, gcd(m,n)=1,
+  m,n>1, monic top forms, unique signed-strip endpoint and
+  [y^(3p-1)]P=0): R=D=r+b_0, so v_0(R)=0 with no computation; Corollary
+  5 gives P,Q in A. This is the "g=1 integrality" of PLAN.md, derived
+  from the audited (12),(13); docs/hard-blockers-20260914.md is not a
+  proof source and is not used.
 - g=2 Type I (C=y^3 automatic by horizontal-corner (10)): R by (6),(7) of
   g2-delta2-higher-root-reduction.md is r-polynomial plus a/w; the
   audited a=0 (type-one-pole-exclusion-moving-chart.md, even p) gives
@@ -334,11 +473,15 @@ consequence of C=y^beta by elementary means, and is cited where needed.
 
 ## 7. What the alpha>1 charts violate (item (c))
 
-For alpha>1 the map (x,y)->(D,1/y) has field degree alpha (delta-three,
-item 4): there is no ring C[r,w] inside C(x,y) to descend to, and (A) is
-not a statement about C(x,y). The live construction is the pure cover
-chart x=r w^5, y=w^(-3) of alpha-greater-than-one-cover-chart-test.md
-(section 2; B=0, a 3-fold cover). Sonnet's Lemma 1, accepted for s=0,
+For alpha>1 the map (x,y)->(D,1/y) has field degree alpha
+([C(x,y):C(D,y)]=alpha, delta-three "Exactly when the chart (D,1/y) is
+birational", proved in full there): C[D,1/y] has the proper fraction
+field C(D,y) of index alpha in C(x,y), so (A), membership of P in a
+polynomial ring in birational coordinates, is not available in the
+coordinates (D,1/y), and descent has to be stated on a cover. The live
+construction is the pure cover chart x=r w^5, y=w^(-3) of alpha-greater-
+than-one-cover-chart-test.md (section 2; B=0, a 3-fold cover). Sonnet's
+Lemma 1, accepted for s=0 by controller-uniform/reviews/h4-sonnet.md,
 gives the image of C[x,y] as the semigroup algebra of
 
     S = {(i,j) : i>=0, j<=5i, i+j = 0 mod 3},   x^a y^b -> r^a w^(5a-3b),
@@ -356,25 +499,40 @@ cover-chart-test.md, "Compulsory poles"; scope g=2, even p, the d=6
 corner A_0=(18,30)). This is H5 as a Laurent system with the stated
 support cone; no polynomial descent ring exists for it, and no
 integrality argument can help since R itself has ord_w R=-3 (checker P7).
-For the d=4 symplectic chart u=xy^2, v=1/y (g2-delta2 section 6) the
-same statement reads: the image of C[x,y] is C[u^i v^j : 0<=j<=2i], the
-descent ring is that semigroup algebra itself, and R=-4c^3/v+H with H
-polynomial violates it by the single term (i,j)=(0,-1); that corner is
+For the d=4 symplectic chart u=xy^2, v=1/y (g2-delta2 section 6, the
+Type II statement) the same statement reads: x=uv^2, y=v^(-1), so
+x^a y^b -> u^a v^(2a-b) and the ambient image of C[x,y] is the semigroup
+algebra C[u^i v^j : i>=0, j<=2i], unbounded below in j; the strong-
+descent subring (the image intersected with C[u,v]) is C[u^i v^j :
+0<=j<=2i]; and R=-4c^3/v+H with H polynomial violates the latter by the
+single term (i,j)=(0,-1) (checker P7: the monomial map, the two
+semigroups, and y^b -> v^(-b) outside the subring). That corner is
 excluded as a live case by the scope correction of the cover-chart note
 and is quoted only as the shape.
 
 ## 8. First gap
 
-Theorems 1-3, Proposition 4 and Corollary 5 have no gap: the descent ring of every chart
-(D-b_0,1/y) is C[g_0..g_mu] with g_k of (2), for arbitrary monic C and
-arbitrary B, by elementary commutative algebra, and the checker's
-independent kernel computation agrees at five charts.
+Theorems 1-3, Proposition 4, Corollary 5 and Lemma 6 have no gap: the
+descent ring of every chart (D-b_0,1/y) is C[g_0..g_mu] with g_k of (2),
+for arbitrary monic C and arbitrary B, by elementary commutative
+algebra, and the checker's independent kernel computation agrees at
+five charts; at Kummer degree h=1 the pure edge follows from the
+audited (1), (3) by Lemma 6.
 
 The first unsupported step for blocker H4 as stated in PLAN.md ("descent
-in every adapted chart") is: for alpha=1, g=1 corners beyond d=4 it is
-not known that C(y)=y^beta. Theorem 2 turns this into a dichotomy that
-did not exist before: either the corner theory (R2, GGV beyond B=16, the
-H6 gap) forces the pure edge [x^p]P=y^(beta p), and then descent is
+in every adapted chart") is: for alpha=1, g=1 corners beyond d=4 with
+Kummer degree 1<h<p, h|gcd(p,q), it is not known that C(y)=y^beta. The
+repair asked whether Lemma 6 closes this gap: it does not. The
+derivation goes through exactly at h=1 (a rational, hence polynomial,
+A=C^p) and stops at Step 1 for h>1, where A is only a (p/h)-th power of
+a polynomial A_1 with a=A_1^(1/h), and the ODE (1) with (3) admits
+non-pure solutions (the h=p family of horizontal-corner-comparison.md
+section 4, Controls). What remains is therefore the corner-theory
+statement that no actual Keller pair of an alpha=1, g=1 corner beyond
+d=4 has 1<h<p; at d=4 this is the literal-chart corner theorem (h in
+{2,4} excluded with the triple root). Theorem 2 turns this into the
+same dichotomy as before: either the corner theory (R2, GGV beyond B=16,
+the H6 gap) forces the pure edge [x^p]P=y^(beta p), and then descent is
 automatic at g=1 by Corollary 5, or it does not, and then the chart is
 not a descent chart for any Keller pair and the corner must be treated
 as a Laurent system like H5. There is no third case in which "the
@@ -388,10 +546,12 @@ the corner).
 
 | Control | Effect on this note |
 |---|---|
-| Abhyankar C=x^2y(y+1)^3, D=xy(y+1), dC^dD=C dx^dy | No step infers that a leading coefficient is a perfect power; Theorems 1, 3 use no Jacobian, Theorem 2 uses only that kappa is a nonzero constant and concludes C_0 constant, not a power. The pair has J=C, not a constant, so Theorem 2 does not apply to it; the checker confirms J(C,D)=C and three distinct factors (P7). |
+| Abhyankar C=x^2y(y+1)^3, D=xy(y+1), dC^dD=C dx^dy | Theorems 1, 3 use no Jacobian; Theorem 2 uses only that kappa is a nonzero constant and concludes C_0 constant, not a power. Lemma 6 does conclude A=y^(beta p), but its perfect-power content is the HYPOTHESIS h=1 (A=C^p by Step 1) and the equation (1) is derived from the constant Jacobian; the control has J(C,D)=C, not a constant, and its top row A=[x^2]C=y(y+1)^3 (p=2, beta=2) is not a square, h=2, so both hypotheses fail and Lemma 6 says nothing about it (P7, P8). |
 | Automorphism P=x+y^n, Q=y+P^k | J=1 but the pure-chart image of P is r w^beta + w^(-n): polynomial pair is not descended pair; consistent with Theorem 3 (y^n is not in A). Checker P7 at n=2. |
 | Jacobian-zero compositions R^6+1, R^9+R^8 | Lie in A whenever R does (A is a ring); Theorems 1-3 are silent on kappa; expected. |
 | Review's oracle P=x at d=4 | Image cw^2+rw^3 = g_3: inside A, outside S(3,1): A is not a semigroup algebra (Theorem 3). |
 | Sonnet's section 6 falsifier xy^3 versus xy^3-cy | xy^3 has v_0=-1 (its top X-row passes Step 2 but the lower row fails (7)); xy^3-cy=g_0. Both decided by Theorem 3, checker P2. |
 | Synthetic C=y^3+y, C=y^2(y+1) | Theorem 1(i) removes x from the Laurent image; A=C[r,rw+c] resp. C[g_0,g_1,g_2]; Jacobians of descended elements divisible by C_0 resp. y+1 (P3, P4). |
+| Type II cover chart x=r w^5, y=w^(-3) (reviewer's remark) | The compulsory negative row (0,p/2) of P maps to w^(-3p/2) and R has ord_w R=-3 (P7), so v_0(R)<0: the valuation-ring bridge of Corollary 5 has no hypothesis to start from and cannot yield descent there; the Laurent statement of section 7 is all that holds. |
+| Kummer h=p family A=y^(p+2)(y^2-1)^(p-1), H=(p/2)y(y^2-1) (horizontal-corner-comparison.md section 4) | Satisfies (1) and (3) with tau=p/2 and C=y^3-(1-1/p)y != y^3, and A is not a d-th power for any d\|p, d>1 (P8 at p=2,4,6). Shows Lemma 6 uses h=1 (Step 1) and cannot be extended to h>1 by the ODE alone; it is not a Keller pair (rational Q with affine poles, as that note records). |
 | Completion f+alpha w, finite-row family, (32,48), extreme-row | Row-system controls of R4/R5; not engaged by a statement about the descent ring. |
