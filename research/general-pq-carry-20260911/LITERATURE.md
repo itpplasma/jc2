@@ -231,3 +231,29 @@ are recorded here. No external proof text, code, tables or certificate files
 are copied into this repository. External works remain under their own
 copyright and licenses. Repository proofs must be independently derived and
 must cite upstream mathematical facts that they consume.
+
+## 7. Chart endgame prior art (14 September 2026, `prior-art-chart-endgame-20260914.md`)
+
+20. S. S. Abhyankar (notes by M. van der Put, W. Heinzer, A. Sathaye),
+    *Some remarks on the Jacobian question*, Proc. Indian Acad. Sci. (Math. Sci.)
+    **104** (1994), 515–542, DOI 10.1007/BF02867118. Lemma 3.5 (positive
+    weights: an (a,b)-homogeneous Jacobian pair has a monomial leading form)
+    and Remark (1): the counterexample C = x^2 y (y+1)^3, D = x y (y+1) at
+    weight (1,0). Used here as a hostile control for every "leading
+    coefficient is a perfect power" step.
+
+21. J. A. Guccione, J. J. Guccione, C. Valqui, *A differential equation for
+    polynomials related to the Jacobian conjecture*, Pro Mathematica **27**
+    (2013), 83–98, arXiv:1310.8249. Theorem 1 (B=16 normal form, (m,n) =
+    (3j+1, 2j+1)), Theorem 2 (B=16 iff their polynomial ODE (3.8) has a
+    solution with mu_0 != 0), open conjecture that only mu_2 = mu_1 = 0
+    solutions exist. Translation into the chart: PLAN H2(iii), pending.
+
+22. M. Blaszak, B. M. Szablikowski, *Classical R-matrix theory for
+    bi-Hamiltonian field systems*, J. Math. Phys. **47** (2006) 092701,
+    arXiv:nlin/0510068; the trace/residue identity behind the moment
+    coordinates (Adler–Manin residue theorem, commutative form).
+
+23. `dcposch/jc2-lean` (Lean 4, August 2026) and Zenodo 10.5281/zenodo.21894922:
+    an unlisted (72,108)/gcd-3 artifact; not yet read. Priority read before
+    any novelty wording about machine certificates.

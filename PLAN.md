@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 08:58 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 09:40 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -137,6 +137,20 @@ H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
     paper, packet being frozen, sub-minute SymPy checks only; a bounded
     literature scan of the chart endgame runs in an agent, reviewed
     before use; end of the paper step expected today.
+    Status (chris, 14 Sep 09:40): (ii) worker ladder started (Sonnet,
+    then Opus, then Fable on failure; each attempt reviewed by GPT Luna
+    at max effort before integration); (iii) new: the literature scan
+    found GGV, Pro Mathematica 27 (2013), arXiv:1310.8249, Theorem 2:
+    B=16 iff a polynomial ODE (their (3.8)) has a solution with mu_0!=0,
+    and Theorem 1: only (m,n)=(2j+1,3j+1) occur for gcd=16; a worker
+    translates this into the chart and attacks (3.8) directly with the
+    residue and pole tools; translation not yet performed, nothing
+    quoted-checked yet. Handoff to max (chris, 14 Sep 10:20): the d=4
+    chart has degrees 16m, 16n, so it is the gcd=16 corner; if the
+    translation confirms (2j+1, 3j+1), the m=3, n>=7 cases of T10 and of
+    H2(i) are off the milestone path and the next open case is (5,7);
+    until it lands (today), T10 for n=4,5 only. Every r-collapse draft
+    must pass the Abhyankar weight-(1,0) control (AGENTS.md).
     General m at d=4. State on 14 September, 04:40:
     (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
         (audited) and for (3,4), (3,5) (audited, two-digit principal-pole
@@ -151,6 +165,10 @@ H2. Owner: (i) max, after its packages, fed by T10; (ii) chris, now
     Exit: (i) for m=3 all n, then m>=4; with the audited bridge lemma this
     is B>20.
 H3. Owner: chris, now (no run data).
+    Status (chris, 14 Sep 09:40): worker ladder started on the uniform
+    statement (i)-(iii) of the s-reduction, moment integrability and
+    residue step for general top form r^a w^b; per-corner collapse not
+    attempted.
     The residual theorem in corner terms: replace the specific form
     r(r-lambda w)^3 by the corner data (face multiplicity pattern, weights,
     descent) so that R5 holds for every alpha=1 chart at once. Inputs: T2,
@@ -159,6 +177,9 @@ H3. Owner: chris, now (no run data).
     invariant.
 H4. Owner: uniform statement chris, now (no run data); the thirteen
     Delta=3 charts max via T3, after its packages.
+    Status (chris, 14 Sep 09:40): worker ladder started on descent as a
+    support condition (semigroup of the toric chart) with the shift as a
+    separate step.
     Descent in every adapted chart, general statement (T3 is the
     mechanical part).
 H5. Owner: (i) max, after T4(a), fed by its own system; the solving of
@@ -210,6 +231,13 @@ T1. Owner: max for the Python replays, chris for the msolve replay.
     and the collapsed m=3 systems (`controller-uniform/collapsed_endgame_m3.py n`
     then msolve, expect [-1] for n=4,5); record digests, versions and times
     in `chris-wave-independent-reviews-20260913.md`.
+    msolve part DELIVERED 14 September (chris): fresh files from the T9
+    converter, char 0 and 32003, solving mode and `-g 2`; all eight runs
+    give the unit ideal; 6.45/6.70/5.77/6.63 s at (3,4) and
+    660.66/618.34/651.55/603.13 s at (3,5), so only (3,4) is a
+    seconds-long run; digests, command lines and times in
+    `chris-wave-independent-reviews-20260913.md` section "Technical
+    package T9 and the T1 msolve replays". Python replays open (max).
 T2. Owner: max.
     GGV corner tables beyond Table 2. Delivered and reviewed (PASS; the
     (3,5) d-range is settled: d=3,4,5 excluded, d=6 first survivor).
@@ -238,7 +266,13 @@ T5. Formal-ready extraction. DELIVERED (Opus, 14 September):
     nothing enters jc2-formal yet.
 T6. Literature. DELIVERED (Opus, 14 September): monomial Jacobians and
     fractional-power tails, recorded in
-    `literature-monomial-jacobian-20260914.md`.
+    `literature-monomial-jacobian-20260914.md`; chart endgame prior art
+    (r-collapse, triple root, residue identity, GGV's B=16 ODE) in
+    `prior-art-chart-endgame-20260914.md` with checker: no published
+    r-collapse or corner emptiness, gcd=16 is GGV's own open conjecture,
+    the Abhyankar weight-(1,0) control is now in the hostile-control list.
+    Open reads: Zoladek 2008 sections 4.10-4.12 (flawed per GGV), Moh 1983
+    section 6, the August 2026 `dcposch/jc2-lean` (72,108) artifact.
 T7. Owner: max. Controls. Port the x=0 boundary gcd identity and the
     blacklisted
     transfer from the cusp-only attempts as controls into the chris notes;
@@ -255,6 +289,13 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     was stopped a second time (168 polynomials, 62 variables, 57 min,
     30 GB, F4 degree 7); Q cofactor lifts are bounded to their timeouts;
     end expected today.
+    Status (chris, 14 Sep 09:08): cascade elimination in pole order for
+    the collapsed systems in python-flint (agent): replaces the Groebner
+    runs, certificate = independently re-verified cascade transcript,
+    regression on (3,n) for n=4..11; end expected today.
+    Status (chris, 14 Sep 09:40): user-level msolve/Singular/M2 environment
+    and a Slurm template on acluster and scluster (agent); the full (3,4)
+    and collapsed (3,7) mod-p runs go there (confirmation only).
     CAS pipeline (feeds H2). SymPy Groebner is not the tool: use msolve
     (installed; `-t` threads, `-g 2` for the reduced basis mod p, char 0
     for Q) or Singular. Deliver a converter from every saved coefficient
@@ -268,6 +309,26 @@ T9. Owner: chris (msolve, Singular, Macaulay2); max last, only when
     and was stopped; it is no longer needed for the (3,4) exclusion, but a
     second-machine attempt (msolve -t all cores, or Singular modStd) would
     be an independent computational confirmation.
+    DELIVERED 14 September (chris): `controller-uniform/cas-pipeline/` with
+    `to_msolve.py` (all six saved and collapsed targets to integer msolve
+    input, independent re-parsing `--verify`, and a generator-by-generator
+    cross-check of the rebuilt collapsed family against
+    `collapsed_endgame_m3.py`: 69/69 at n=4, 81/81 at n=5),
+    `verify_cofactors.py`, `review_endgame_to_msolve.py` and
+    `cas-pipeline-howto.md`. One verified Nullstellensatz certificate:
+    the reviewer's 15-generator (3,4) endgame system, Singular `liftstd`
+    0.82 s, checked by exact SymPy expansion, committed in
+    `formal/m3/certificates/` (34 KB). For the 69- and 81-generator
+    collapsed systems no cofactors inside the bounds: Singular `liftstd`
+    over Q and mod 32003, Singular `modStd`, Macaulay2 `ChangeMatrix` over
+    QQ and a Macaulay matrix to shift degree 4 all hit 45 minutes or their
+    memory ceiling (`ChangeMatrix`, not the basis, is the Macaulay2
+    bottleneck: plain `gb` over QQ needs 0.19 s on the small system where
+    `ChangeMatrix` does not finish in 600 s). Remaining, per Chris: those
+    two certificates by triangular cascade elimination in pole order, not
+    by a Groebner basis over Q. The second-machine attempt on the full
+    (3,4) system (168 polynomials, 62 variables) was stopped after
+    57 minutes at F4 degree 7 and 30 GB.
 T10. Owner: max, first in its order.
     Uniform-n cube-face table for m=3 (feeds H2(i)). Compute the top
     weighted coefficients of J(F, P_n + lower modes) at the weights of the
