@@ -864,3 +864,25 @@ note states it: polynomial descent of the transformed pair is not inferred
 (and must not be). Checker 214/214, 4.4 s. Status promoted to PROVED HERE at
 face scope (graph node direct-delta-three-face-classification); this
 audits the polynomial-root premise of H4.
+
+## h3-uniform-corner-residual-opus-20260914.md (R5(i)-(iii) for an alpha=1 corner with top form r w^b)
+
+14 September 2026. Author: Opus worker (packet h3-uniform-corner-residual,
+escalation of the Sonnet note, which failed review for its terminal claim
+while its single-root theorem for 1/M^2, its chain-rule lemmas and the row
+count max(m-1,b-1) were accepted: log `controller-uniform/reviews/h3-sonnet.md`).
+Reviewer: GPT Luna, max effort, log `controller-uniform/reviews/h3-opus.md`.
+Verdict CONDITIONAL-PASS for R5(i)-(iii) under H1 (descent), H2
+(r-collapse), H3 (b <= m+n), a=1, b>=3, gcd(m,n)=1, kappa != 0: Lemma 1,
+the Tschirnhausen/Jacobian formulas, the moment identity and Theorem A
+(A_j' = -kappa M^{-j} sum binom(b-2,i) w^{b-2-i} u_{i+1-j}, hence A_j' = 0
+for j >= b and A_{b-1}' = -kappa/M^{b-1}), Theorem B (two row regimes),
+Theorem C restricted to q deg M >= 2, Corollary D (M = c (w-alpha)^b for
+every b >= 3) proved in full; three textual repairs applied at integration
+(the q deg M = 1 case of Theorem C split off, section 6's ceil corrected to
+floor, the Sonnet review log now in the repository). The reviewer's own
+oracle: the moment identity from the definitions at m=2, b=4, and the top
+source -kappa/M^3 at b=4 extracted without the note's formula. Checker
+105/105, 10.6 s. Status promoted to PROVED HERE at that scope (graph node
+direct-h3-corner-residual-uniform); emptiness and the per-corner cascade
+stay OPEN; the a > 1 section is descriptive only.

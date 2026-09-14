@@ -1,5 +1,7 @@
 # H3: the residual theorem for a general alpha=1 corner (top form r^a w^b)
 
+Reviewed 14 September (GPT Luna, log `controller-uniform/reviews/h3-sonnet.md`): FAIL for the terminal claim (the row-1 source is -kappa (b-2)(Mw-T0)^{b-3}/M^{b-1}, equal to -kappa/M^2 only at b=3); the single-root theorem for 1/M^2, Lemmas 2-3 (chain rule, shifted target -kappa (r+w)^{b-2}) and the row count max(m-1,b-1) accepted as proved in full. Superseded by `h3-uniform-corner-residual-opus-20260914.md`.
+
 14 September 2026 (Sonnet worker). **CONDITIONAL, on named hypotheses below
 (r-collapse deg_r F = a*m, and a=1 for the deeper reduction); the
 multiplicity lemma and the residue-forcing theorem (items below labelled

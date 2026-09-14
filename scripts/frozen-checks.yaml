@@ -198,10 +198,10 @@ direct-delta-three-face-classification:
   date: '2026-09-14'
   files:
     research/general-pq-carry-20260911/check_delta_three_face_classification.py: 6d9c0496067b558dab5aee19384115dbc5de65ea2f7b0daf89c61c488a1cb04d
-    research/general-pq-carry-20260911/delta-three-maximal-face-classification.md: 63fab16701927868b13903b3475d60a868b1725a4003fa6762b722e5cc86f61c
+    research/general-pq-carry-20260911/delta-three-maximal-face-classification.md: bff5313286f215cbccfe6507f160664b653f0771bc1eb92f4dc058de3ae56a9c
   provenance: gate-run
   result: PASS
-  seconds: 5.13
+  seconds: 4.43
 direct-early-balanced-factor-cut:
   cap_seconds: 300
   command:
@@ -400,6 +400,21 @@ direct-h2ii-general-m-endgame-leading-order:
   provenance: gate-run
   result: PASS
   seconds: 20.06
+direct-h3-corner-residual-uniform:
+  cap_seconds: 300
+  command:
+  - python3 check_h3_uniform_corner_residual_opus.py
+  - python3 check_h3-uniform-corner-residual.py
+  date: '2026-09-14'
+  expect: PASS
+  files:
+    research/general-pq-carry-20260911/check_h3-uniform-corner-residual.py: 9fcc80319b706f91368d7510441cbe1f3e084f78c5fc29ba357d2412b6052c5a
+    research/general-pq-carry-20260911/check_h3_uniform_corner_residual_opus.py: 37ec89e7dc1283e4a286dd9682be3f27443e440cce0b5232968b7505931e8943
+    research/general-pq-carry-20260911/h3-uniform-corner-residual-opus-20260914.md: ab16b3e7eb56937648597b800a6963e86166aa02cba379abaac1637d6bf7286f
+    research/general-pq-carry-20260911/h3-uniform-corner-residual-sonnet-20260914.md: d5ebfc53aad7c8842584dc9b32b5ac5c23f9a8b832714afc1c6ea0e48eb2066d
+  provenance: gate-run
+  result: PASS
+  seconds: 21.12
 direct-horizontal-corner-contact:
   cap_seconds: 300
   command:

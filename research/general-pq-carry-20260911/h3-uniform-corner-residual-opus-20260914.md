@@ -6,7 +6,16 @@
 F, G in C[r,w]), H2 (r-collapse deg_r F = m) and H3 (the degree inequality
 b <= m+n, automatic for b <= 5); the terminal emptiness claim of H3 is
 **OPEN**, first gap = the per-corner pole-order cascade (item (iv), not
-attempted). Unreviewed. Checker `check_h3_uniform_corner_residual_opus.py`
+attempted). Reviewed 14 September (GPT Luna, max effort, own oracle: the
+moment identity from the definitions at m=2, b=4 and the top source
+-kappa/M^3 at b=4 by independent extraction; log
+`controller-uniform/reviews/h3-opus.md`): CONDITIONAL-PASS for R5(i)-(iii)
+under H1, H2, H3, a=1, b>=3, gcd(m,n)=1, kappa != 0, with three textual
+repairs applied at integration (Theorem C's q deg M = 1 case split off;
+section 6's ceil corrected to floor; the Sonnet note's review status now
+verifiable through `controller-uniform/reviews/h3-sonnet.md`). Status after
+review: PROVED HERE at that scope; emptiness and the per-corner cascade
+OPEN. Checker `check_h3_uniform_corner_residual_opus.py`
 (105 checks, SymPy from the definitions, 11 s). JC2 remains OPEN; nothing
 here changes a status in `PLAN.md`.
 
@@ -230,8 +239,12 @@ gives it in both regimes at once, without using the normal form.
 roots alpha_1..alpha_D of multiplicities e_1..e_D, and let q >= 1 be an
 integer. If 1/M^q has a rational primitive, then D = 1.
 
-*Proof.* Let S be a rational primitive. Since S' = 1/M^q = O(w^{-2}) at
-infinity, S is finite at infinity; subtract that value, so S -> 0 and
+*Proof.* Let S be a rational primitive. The case q deg M = 1 (q = 1, M
+linear) is settled separately (repair from the review): 1/M has a simple
+pole with nonzero residue, so it has no rational primitive at all and the
+statement is vacuous there; assume q deg M >= 2 from now on. Then S' = 1/M^q
+= O(w^{-2}) at infinity, S is finite at infinity; subtract that value, so
+S -> 0 and
 S = lc(M)^{-q} w^{1-q deg M}/(1 - q deg M) + O(w^{-q deg M}). At alpha_i the
 function 1/M^q has a pole of order q e_i with zero residue (S is rational).
 If q e_i = 1 the residue is the leading Laurent coefficient, nonzero; so
@@ -294,7 +307,9 @@ A | (b-1), and then Theorem C (q = (b-1)/A >= 1) forces M = c (w-alpha)^gamma.
 Table (checker P8): b = 4: (3,1) has A = 2, no clean source; (2,2), (2,1,1)
 have A = 3, q = 1. b = 5: (4,1) has A = 2, q = 2; (3,2), (3,1,1) have
 A = 3, no clean source; (2,2,1), (2,1,1,1) have A = 4, q = 1. Where no clean
-source exists, the lowest usable moment j = ceil((b-1)/A) has the source
+source exists, the largest moment with a nonempty source, j = floor((b-1)/A)
+(corrected from ceil at integration, from the review: for b = 4, A = 2 or
+b = 5, A = 3 the ceiling index has A j > b-1 and an empty sum), has the source
 -kappa M^{-j} (binom(b-2,Aj-1) w^{b-1-Aj} + ... u_1 ...) with
 u_1 = -j F_{Am-1}/(m M^m), an integrability condition entangled with the
 sub-leading coefficient of F; that is the replacement invariant, and no
