@@ -114,3 +114,50 @@ no nonzero Magnus parameter. The degree statements assume the displayed
 quotients have their expected positive degrees. No finite-field search result
 is used as proof, no abstract scalar point is identified with a Keller branch,
 and no historical novelty is claimed.
+
+## 6. Exact remainder hostile control
+
+The next-remainder equation has no universal degree-loss content by itself.
+For monic `D`, put `g=gcd(D,L)` and consider
+
+    rem_D(LJ+F)=mu W,       deg W<beta,       mu != 0.
+
+This has a solution exactly when
+
+    g | (mu W-F).                                      (12)
+
+If `g=1`, every `W` of degree below `beta` occurs, including degree
+`beta-1`; if `g != 1`, (12) is only an ordinary common-factor condition and
+contains no `p,q` or source-character information. If earlier equations leave
+an affine residue space `Jbar=J0+V` in `K[t]/(D)`, a stricter bound
+`deg W<=delta<beta-1` additionally requires
+
+    pi_(>delta)(Jbar*Lbar + Fbar)=0,                       (13)
+
+which is not supplied by the quotient-Hankel identities.
+
+An exact nonprimitive control is
+
+    D=(t+1)^3,       L=t^2+t-2,
+
+with arbitrary Magnus coefficient `c` and
+
+    C0=cL,  C1=c(t-1),  C2=c,  C3=0.
+
+The recurrence `L C_n=D C_(n+1)+R_(n+1)` gives
+
+    R1=c(-3t^2-2t+5),
+    R2=c(-3t^2-6t+1),
+    R3=c(t^2+t-2),
+
+and
+
+    H0=C1^2-C0*C2=3c^2(1-t),
+    deg H0=1=deg C0-1.                                  (14)
+
+Moreover `gcd(D,L)=1` and
+`J=-(11t^2+12t+5)/8` satisfies `rem_D(LJ)=t^2`, the maximal possible
+remainder degree. The zero/Magnus stratum `c=0` is retained. Therefore the
+first unsupported implication is the external restriction (13), or an
+incompatible source-character eigenspace; it cannot be obtained from another
+Euclidean quotient. Replay: `check_quotient_hankel_remainder_control.py`.

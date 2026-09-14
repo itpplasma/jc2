@@ -96,6 +96,23 @@ expected = scale(
 assert rhs == expected
 assert rhs
 
+# The same coprime pure-monomial shape has a nonzero first row for every
+# positive one-step order h, not only h=M.
+for h in range(1, 13):
+    lhs_h, rhs_h = row_from_lift(4, h, D, T, S, L)
+    expected_h = scale(
+        mul(
+            mul(D, T),
+            add(
+                scale(mul(E, derivative(T)), 3 * 4 - 5 * h),
+                scale(mul(T, derivative(E)), 4 - 2 * h),
+            ),
+        ),
+        7,
+    )
+    assert lhs_h == rhs_h == expected_h
+    assert rhs_h
+
 # The zero-lift stratum is retained separately from the first-nonzero-lift
 # hypothesis and gives a zero row without dividing by L.
 zero_lhs, zero_rhs = row_from_lift(4, 1, D, T, S, {})

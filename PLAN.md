@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 21:55 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 20:50 (chris; git times are authoritative, the earlier 21:xx stamps of today were a clock offset).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -10,10 +10,15 @@ the earlier direct route is archived at
 `docs/history/PLAN-before-corner-machine-20260913.md`; its results remain
 inputs and keep their graph nodes.
 
-Branches: `main` is the merged truth; `chris` (controller and Chris) and
-`max` (Maximilian) both work sections 3, 4 and 5. Every live H, T and F
-item names its default owner and its priority in that lane (`AGENTS.md`,
-Roles and branches): `chris` owns the compute-heavy computer-algebra runs
+Branches (since 14 September evening): `main` is the merged truth and
+the controller's working branch (the former `chris` branch, always
+identical to `main`, is deleted; Maximilian's own history is merged into
+`main`); `max` (Maximilian) stays open for the Lean track of section 5
+and for paper fixes found during formalization; external workers deliver
+on `worker/*` branches that the controller reviews and merges into
+`main`. Every live H, T and F item names its default owner and its
+priority in that lane (`AGENTS.md`, Roles and branches): the controller
+(tagged `chris` in the Status lines) owns the compute-heavy computer-algebra runs
 (msolve, Singular, Macaulay2, Sage) and the blocker steps that need no
 run data or only such data; `max` owns the Python-only packages first,
 the Lean track of section 5 continuously alongside T10 (every lemma
@@ -22,12 +27,10 @@ soon as it stops moving; open lemmas enter as explicit hypotheses),
 then the blocker steps fed by its own runs, and the heavy runs last. Parallel agents on independent
 items are desired in both lanes; the order is a priority, not a queue.
 A lane reads the Status lines of this file on `main` and the work in
-flight on all three branches before it starts anything, starts every
-chunk with a status push (the item's Status line alone, committed on
-top of `main`, pushed to `main` and merged into its branch), merges
-`main` into its branch whenever `main` moved, cherry-picks what its
-item depends on from the other branch, and pushes each finished chunk
-alone to `main` after the gates, not the whole branch. Promotion to PROVED HERE requires a reviewer who is
+flight on `max` and the worker branches before it starts anything,
+starts every chunk with a status push (the item's Status line alone,
+committed on `main`), and integrates each finished chunk on `main`
+after the gates. Promotion to PROVED HERE requires a reviewer who is
 not the author. Model policy: no autonomous frontier-model research lanes
 on the blockers; bounded worker runs on either branch only with exact
 checkers, never promoting a status.
@@ -426,9 +429,13 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     t9-ggv-ode-fixed-degree-certificates, evidence class EXACT for the
     fixed charts): d=6 charts 2-5 certified over Q (cofactors verified
     by expansion, generators matched against an independent rebuild);
-    d=5 chart q4 != 0, d=6 charts 0-1, d=7, d=8 are char-0 msolve unit
-    ideals only (exact for the files, not certificates; cofactor jobs
-    21750509, 2712055, 2712054, 21750516 still running); the dictionary
+    d=6 chart 1 certified cluster-side (evening: liftstd job 2712054,
+    5.7 GB cofactors, verified by the independent exact expansion job
+    2717144, PASS; file and hash on the cluster, T9 ledger); d=5 chart
+    q4 != 0, d=6 chart 0, d=7, d=8 are char-0 msolve unit ideals only
+    (exact for the files, not certificates; cofactor retries 21750567,
+    2717142 at 24 h and 21750516 running; res4/res5 liftstd timed out at
+    6 h, resubmitted at 24 h as 21750571 and 2718876); the dictionary
     d <-> (m,n) = (2d-1, 3d-2) is proved on the homogeneous branch and
     quoted-checked through GGV's own d=3 example (112, 80), not proved
     for nonhomogeneous mu0 != 0 data. Per the external audit, nothing
@@ -1184,8 +1191,10 @@ obstruction; the two-ended dictionary
   (`local-boundary-cusp-lemma.md`, `descent-versus-boundary-cusp.md`,
   `fold-correspondence-block-structure.md`,
   `boundary-curve-genus-budget.md`,
-  `laurent-row-system-and-extreme-row-control.md`, the max-branch cubic
-  boundary and directional-ideal records) stay as controls.
+  `laurent-row-system-and-extreme-row-control.md`, and the max-branch
+  records `cubic-x0-boundary-gcd-bridge.md` (the x=0 boundary gcd identity
+  and the blacklisted direct transfer) and the directional-ideal
+  obstruction) stay as controls.
 - The two-ended global budget: consistent, no contradiction
   (`two-ended-dictionary-and-global-budget.md`).
 - G0/G1 return only as the fallback H7.

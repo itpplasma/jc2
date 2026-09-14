@@ -13,7 +13,7 @@ ESTABLISHED: U1 sections 2-7, H6 sections 2-3, H3 sections 3-6, finite moments s
 FIRST GAP: exclude the full marked nonlinear completions beyond the first sourced order, with both endpoint data, all eighteen H5 rows, the negative block, the five U3 periods, and the common infinity equation retained. H5's integrated exact-order-27 result removes slope four at (2,3); slope three remains to be decided.
 FALSIFIER: a missing leading branch; a nonmonomial common-power initial form declared impossible without the nonzero source; a dropped negative row, character, mode, source term, or zero stratum; an actual supported solution with kappa nonzero.
 FORBIDDEN INFERENCES: raw-atlas degree collapse implies the adapted polynomial hypotheses of H3; a primitive on the coefficient cover forces a single root; coprime m,n means coprime mW,nW; generic pivots are universal; the finite H5 labels are proved nonempty strata; d=4 (Res_j) closes the atlas; a first-order obstruction closes all deformation orders.
-CHECK: `check_r3_h10_gpt-6-astra-pro.py`: definition-derived operator identities, the actual 28-label arithmetic filter, symbolic primitive controls, the full 18-by-18 moment pairing, the infinity change of variables, and the stated hostile controls. It does NOT replay the complete nonlinear H5 decision or the (5,7) elimination. The old hard-coded keep set, tautological assertion, and 590 padding checks have been removed.
+CHECK: `check_r3_h10_gpt-6-astra-pro.py`: definition-derived operator identities, the actual 28-label arithmetic filter, symbolic primitive controls, the full 18-by-18 moment pairing, the independent normalized Newton graph/path oracles, the infinity change of variables, and the stated hostile controls. It does NOT replay the complete nonlinear H5 decision or the (5,7) elimination. The old hard-coded keep set, tautological assertion, and 590 padding checks have been removed.
 
 ## 0. Frozen scope and hypotheses
 
@@ -235,11 +235,59 @@ Finally the original descent grid is invariant under (delta,z)->(zeta delta,zeta
 
 Then C'-(H'/H)C=z and 3A'-2(R'/R)A=-1. The latter is H6's displayed face identity for rho=3,h=1,(r0,s0)=(1,0), p(T)=(T-1)^2, auxiliary f(T)=T-1. The common-power label and its caps are also satisfied. Here deg C=a=2, theta W=3 and ord_0 C=1, not a. This is a counterexample to deriving the high-degree alternative from those identities alone, NOT a Keller pair, nor a claim that all remaining GGV corner-admissibility conditions hold. For example m=2,n=3 gives E=4>0. A stronger atlas hypothesis may eliminate this datum, but must be used explicitly.
 
+## 9. Uniform constant-source Newton paths: no degree-ratio parameter
+
+**Theorem 8 (every a=1 corner, every coprime m,n).** Let the actual descended Laurent pair satisfy J_(u,t)(F,G)=-h*kappa, with coefficients regular at a finite place xi, kappa nonzero, and top rows R^m t^(mW), R^n t^(nW). Put mu=ord_xi R and assume mu>W. These are hypotheses on the full pair, not on a truncated moment prefix. Its pole Newton path for wt(u-xi)=1, wt(t)=-w, w>1, after dividing F's vertices by m and G's vertices by n, is one and the same path of INTEGER vertices
+
+    (W,mu)=(L_0,K_0) -> ... -> (L_s,K_s),
+    W>=L_0>...>L_s>=1, mu>=K_0>...>K_s>=0, K_s<=L_s.     (22)
+
+Slopes strictly decrease. Every edge (L,K)->(l,k), of reduced slope p/q>1, obeys the following conditions, independent of m,n. Put D=Lp-Kq. Then D>0, q divides L-l, and there is a partition d=r_1+...+r_t of d=(L-l)/q such that
+
+    N=L(p-q)/D is an integer >=2, N=1 mod q,
+    N*l != L, N*r_i != L for every i, 1+q*t<=N.           (23)
+
+Consequently the absence of a path in this finite graph excludes the whole corner at this finite place for ALL coprime m,n. Keeping a path asserts only necessity, not a nonlinear completion. The extra true inequality (m+n)D>p-q has deliberately been omitted from the graph; omission enlarges it and removes the last degree-ratio parameter.
+
+*Proof.* Write P(w),Q(w) for the least weights of F,G. When both are negative, all monomials of their initial forms have positive t-exponent, since coefficient vanishing orders are nonnegative. The Jacobian valuation gives P+Q<=1-w. Equality would make the leading angular Jacobian a nonzero constant, although both initial polynomials vanish at z=0 and hence their angular Jacobian is divisible by z. Thus P+Q<1-w and the initial bracket vanishes.
+On an interval with monomial initial forms delta^K t^L and delta^H t^J, this says KJ=LH, so Q/P is constant. At large w the top rows give Q/P=n/m. Continuity propagates the ratio across every break while the weights are negative. This region cannot end at w_0>1: continuity would give P=Q=0 there, contradicting P+Q<=1-w_0<0. Thus it covers every w>1. Coprimality implies that the corresponding vertices of F and G are respectively m(L,K), n(L,K) with L,K integers. At a break, vanishing of the angular bracket gives m f g'-n f'g=0. Unique factorization over C[z] gives f=H^m,g=H^n up to nonzero constants, with H having extreme exponents L,l, both positive. The last vertex must have K<=L; otherwise its weight becomes positive before w reaches one. Positive decreasing slopes give the strict coordinate inequalities in (22).
+Write H=z^l P(z^q) with deg P=(L-l)/q and P(0)!=0. Theorem 7, applied to this edge (its proof uses only the actual Jacobian), supplies a polynomial C with C'-(p-q)H'C/(D H)=constant nonzero. Since a=1, all distinct roots of H are simple zeros of C and deg C=N=L(p-q)/D>=2. The character gives N=1 mod q. If the distinct roots of P have multiplicities r_i, H has 1+q*t distinct roots and multiplicities l at zero and r_i at every root in the i-th nonzero orbit. The no-resonance and root-count conditions are exactly (23). Every coefficient-zero stratum is covered by a shorter edge or partition. No negative coefficient was discarded from the actual pair. QED.
+
+**Corollary 9 (H5 for every coprime m,n).** Under H5's full support and faces for the actual pair, W=6,mu=15,a=1 at u=lambda. The graph (22)-(23), with NO bound involving m+n, has exactly one terminal path:
+
+    (6,15)->(1,0), slope 3.                              (24)
+
+Hence the pole polygons of F and G are respectively the single edges
+`(6m,15m)->(m,0)` and `(6n,15n)->(n,0)`. In particular
+
+    ord_lambda f_i >= 3i-3m (i>m), f_m(lambda)!=0,
+    ord_lambda g_j >= 3j-3n (j>n), g_n(lambda)!=0.         (25)
+
+The common degree-six face has a SIMPLE marked zero. Slopes 4,8/3,13/5 are excluded uniformly in the degree ratio, not merely at (2,3).
+
+*Finite proof after the uniform reduction.* The nine first edges and all possible lower-slope successors reachable from them are listed below. Every successor not listed is forbidden by (23). The tests range only over 1<=l<L<=6 and 0<=k<K<=15; no degree-ratio bound or sample is used.
+
+| First endpoint | First slope | N | Possible later vertices before weight one |
+|---|---:|---:|---|
+| (1,0) | 3 | 4 | terminal |
+| (1,2) | 13/5 | 16 | none |
+| (2,3) | 3 | 4 | none |
+| (3,6) | 3 | 4 | none |
+| (3,7) | 8/3 | 10 | (1,2), then none |
+| (4,7) | 4 | 2 | (2,3), then none |
+| (4,9) | 3 | 4 | (1,2), then none |
+| (5,11) | 4 | 2 | (1,2) or (2,4), then none |
+| (5,12) | 3 | 4 | (1,2) or (3,7); the latter goes to (1,2) |
+
+Only (1,0) has K<=L. This table is a complete finite certificate for the normalized graph. The checker independently enumerates every edge on all 96 vertices using rational slopes/partitions and integer determinants/ordered compositions, and independently traverses the paths by DFS and BFS. Restoring m,n merely multiplies the already proved vertices, so this is not finite-case extrapolation. At (2,3) it reproduces H5 sections 3-4. What has been removed is that proof's apparent dependence on the 2:3 ratio and its m+n=5 bound. The source-soluble face H=z(z-1)^5 is retained as a control; (24) is NOT emptiness.
+
+For a different a=1 corner, replace (6,15) by (W,mu) and use the same finite graph with that initial vertex. For a>1 the angular equality can be nonzero despite both initial polynomials vanishing at zero, and Theorem 7 admits its low-degree resonance. Neither argument is silently extended to that regime.
+
 ## First gap
 
-The surviving H5 slope-three face has not been excluded with its full nonlinear rows, five periods, negative block and shared infinity equation. The source theorem alone does not settle it or the arbitrary-corner endgame. The a>1 resonant alternative (20) must also be retained in any universal proof.
+The surviving H5 slope-three face has not been excluded with its full nonlinear rows, five periods, negative block and shared infinity equation. The uniform Newton path now reduces H5 to this single slope at every coprime degree ratio, but does not exclude its nonlinear completion or the arbitrary-corner endgame. The a>1 resonant alternative (20) must also be retained in any universal proof.
 
 ## Controls and validation
 
 The completion control lacks exact source descent; the finite-row control violates the fixed leading form; the near-Keller and extreme-row controls have their recorded nonzero defects. No new conclusion is inferred from those incomplete systems. The checker directly differentiates the Abhyankar pair and triangular automorphisms, and retains the H5 common-power zero-Jacobian control. The latter is not excluded without kappa!=0. Both d=4 roots and their old elimination are cited from v1, not claimed rerun here.
-Predictions were recorded before computation. The a>1 low-degree example and the definition-derived identities pass. The previous padded check count is withdrawn; only the current checker's printed, substantive tests count. The repository-wide integration gate is the controller's responsibility and has not been run in this connector-only worker.
+Predictions were recorded before computation. The a>1 low-degree example and the definition-derived identities pass. The previous padded check count is withdrawn; only the current checker's printed, substantive tests count. The source repair passed 32 tests in 4.610 s; the normalized graph continuation passed 37 in 4.495 s. The repository-wide integration gate is the controller's responsibility and has not been run in this connector-only worker.
