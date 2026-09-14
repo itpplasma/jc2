@@ -397,6 +397,18 @@ direct-ggv-ode-all-d-support-and-germs:
   provenance: gate-run
   result: PASS
   seconds: 3.67
+direct-ggv-ode-dense-middle-block:
+  cap_seconds: 300
+  command:
+  - python3 check_u4_ode_dense_termination.py
+  date: '2026-09-14'
+  expect: OPEN
+  files:
+    research/general-pq-carry-20260911/check_u4_ode_dense_termination.py: d0db285d4911215a1a4f55e7e6b41125f7794795cc27b4b2b35eefba5e1f9f16
+    research/general-pq-carry-20260911/u4-ode-dense-termination-astra-20260914.md: effdcb64343397d858f95347ebd2828ae6ab79b650171c923a3cbdb64a782093
+  provenance: gate-run
+  result: PASS
+  seconds: 8.5
 direct-h2i-rcollapse-cone-reduction:
   cap_seconds: 300
   command:

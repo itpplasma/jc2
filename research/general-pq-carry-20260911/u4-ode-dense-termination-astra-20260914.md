@@ -1,5 +1,7 @@
 # U4: dense high-row matches and the unresolved middle block
 
+Reviewed 14 September (Claude Opus, independent, three oracle scripts, 74/74 identities reproduced from the definitions with sqrt 3 symbolic; log `controller-uniform/reviews/u4-astra-opusreview.md`): PASS as an OPEN-status record of author-level identities and exact non-solution controls (the d = 4, mu3 = 0 control also obstructed at rows 5 and 6); nothing advances the terminal claim, whose gap is correctly located: prove the middle residual R of (3) nonzero whenever b c != 0, uniformly in d, on the full high-row/initial-condition matching locus. Status: PROVED HERE at scope for the identities; B2 OPEN.
+
 14 September 2026. Astra worker. **Status: OPEN (terminal claim).**
 The identities and controls below are author results, not independently reviewed.
 There is no all-degree exclusion, new fixed-degree exclusion, or B>20 claim.

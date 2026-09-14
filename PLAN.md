@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 19:30 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 19:40 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -89,7 +89,9 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
     H5  U3 solve the delivered (2,3), d=6 residual system (18 rows).
                                                           claimed 15:40, OPEN
     H2(iii) U4 Route B backup: dense-support termination at both ends.
-                                                          claimed 15:40, OPEN
+              delivered and reviewed 19:40 (direct-ggv-ode-dense-middle-block):
+              the gap is one statement, the middle residual R nonzero
+              whenever b c != 0 uniformly in d; OPEN
     H10 U5 universal endgame on the atlas (after U1 lands).      OPEN
     H3, H4, H6 (polynomial submachine, CD/ADAPT) stay as the cheap
     subcase and as controls; they are no longer the critical path.
