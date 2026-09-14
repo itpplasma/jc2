@@ -22,6 +22,28 @@ P8. Delivery-resumption prediction (before execution): the rational source
     coefficients. Replacing the raw seed's f_11 by -36*u^18*(u-1)^16 preserves
     both faces and support and satisfies U3's strict cut. With every endpoint
     mode retained, outside rows still vanish but some middle row still fails.
+P9. General local source-cut: for J(F,G)=-c*v^p, p>=0, a finite root with
+    ord f_S=e, every first Newton slope beta is <= max(1,e/S,(p+2)e/S-1).
+    The proof uses the radical operator with RHS c*z^p; its polynomial
+    numerator is divisible by z^p at a positive exposed face. At H5,
+    S=12,e=30,p=0 this gives beta<=4 and ord f_i>=max(0,4*i-18).
+    For G the analogous orders are >=max(0,4*j-27).
+P10. At H5 a first slope beta>5/2 has a square leading face, and the
+    source weight obeys T<(5/2)*s. Combining its congruence and radical
+    degree bounds leaves ell=2,4,6,7,10,16 where ell=12*T/s.
+    ell=6 and 7 fail the exact radical source equation; hence only
+    beta=4,3,8/3,13/5 may remain above 5/2. At beta=4 the two surviving
+    faces are z^8(z-b)^4 and z^10(z-b)^2, b!=0, after top scaling.
+    At beta=8/3 and 13/5 the faces z^6(z^3+b)^2 and z^2(z^5+b)^2
+    do have rational source completions, so must NOT be excluded.
+P11. A source-defined supported H5 fixture can preserve both faces and
+    satisfy ALL new F cuts, with f_11=-36*u^8*(u-1)^26. Recomputing all
+    endpoint projections retains vanishing outside the 18-row residual
+    window, but at least one middle row fails at the fixed exact sample.
+    This is not a full solution and is not a collapse proof.
+P12. The two-face H5 composition F=R^2+1, G=R^3 has zero Jacobian and
+    f_11=-36*u^19*(u-1)^15. It violates the new cut and must survive when
+    the nonzero-source premise is removed.
 No Groebner bases; no network, repository imports, file writes or random tests.
 """
 from __future__ import annotations
@@ -212,7 +234,7 @@ def u3_source_dictionary_checks():
     check(sp.degree(num,u)-sp.degree(den,u)==-33,'U3 source degree at infinity is -33')
 
 
-def h5_residual_check(repair_order=False):
+def h5_residual_check(repair_order=False, boundary=None):
     source={}
     def add(a,b,c):source[(a,b)]=source.get((a,b),0)+c
     for k in range(31):add(6+k,2*k,comb(30,k)*(-1)**(30-k))
@@ -228,15 +250,37 @@ def h5_residual_check(repair_order=False):
         for k in range(17):
             a=18+k
             add(a,2*a-11,-36*comb(16,k)*(-1)**(16-k))
+    if boundary is not None:
+        # Set the first local face to z^8(z-9)^4 or z^10(z-18)^2.
+        # Both have f_11=-36*u^8*(u-1)^26, and preserve every face mark.
+        face=sp.Poly(u**boundary*(u-(9 if boundary==8 else 18))**(12-boundary),u)
+        for j in range(5,12):
+            degree=12+2*j; low=(j+1)//2; order=4*j-18
+            lead=source[(degree,2*degree-j)]
+            target=face.nth(j); D=degree-low-order
+            coeff=sp.Poly(u**low*(u-1)**order*(lead*u**D+target-lead),u)
+            add(degree,2*degree-j,-lead)
+            for (i,),c in coeff.terms():add(i,2*i-j,int(c))
     source={ab:c for ab,c in source.items() if c}
     f11=sum(c*u**a for (a,b),c in source.items() if 2*a-b==11)
-    if repair_order:
+    if boundary is not None:
+        eq(f11,-36*u**8*(u-1)**26,'new H9 boundary fixture: f_11 order twenty-six')
+        local_face=0
+        for j in range(5,13):
+            coefficient=sum(c*u**a for (a,b),c in source.items() if 2*a-b==j)
+            order=4*j-18
+            quotient=sp.cancel(coefficient/(u-1)**order)
+            check(sp.denom(quotient)==1,f'new H9 fixture f_{j}: entire local cone cut')
+            local_face+=quotient.subs(u,1)*v**j
+        target=v**boundary*(v-(9 if boundary==8 else 18))**(12-boundary)
+        eq(local_face,target,'new H9 fixture: surviving repeated boundary face '+str(boundary))
+    elif repair_order:
         eq(f11,-36*u**18*(u-1)**16,'U3-cut fixture: f_11 from original source')
         eq(sp.cancel(f11/(u-1)**16).subs(u,1),-36,
            'U3-cut fixture: order exactly sixteen, not the excluded unit-b stratum')
     else:
         eq(f11.subs(u,1),-36,'raw H5 fixture deliberately fails the U3 divisibility cut')
-    print('INFO H5 fixture:', 'U3-cut' if repair_order else 'raw',flush=True)
+    print('INFO H5 fixture:', ('H9-boundary-'+str(boundary)) if boundary is not None else ('U3-cut' if repair_order else 'raw'),flush=True)
     check(all(a>=0 and b>=0 and 2*a-b<=12 and 2*b-3*a<=12 for a,b in source),
           'H5 F built from original source: exact supported two-face seed')
     cover={(a,5*a-3*b):c for (a,b),c in source.items()}
@@ -249,6 +293,9 @@ def h5_residual_check(repair_order=False):
     check(top==expected,'H5 cubic cover: entire prescribed leading face retained')
     check({ij:c for ij,c in cover.items() if ij[1]==-18}=={(0,-18):4096},
           'H5 cubic cover: compulsory pole coefficient from original source')
+    expected_polar={(2*k,6+3*k):c for k,c in enumerate(polar) if c}
+    actual_polar={ab:c for ab,c in source.items() if 2*ab[1]-3*ab[0]==12}
+    check(actual_polar==expected_polar,'H5 entire original opposite face retained')
     check(source[(34,57)]==-36,'H5 first lower slice: prescribed polar coefficient')
     ff={}
     for (a,b),c in source.items():
@@ -362,12 +409,128 @@ def hostile_controls():
     check(sp.gcd(rel,9*tau-5)==1,'extreme control fails at both quadratic roots')
 
 
+def source_matrix(A, S, T, degree):
+    """Oracle: differentiate homogeneous rational PAIRS, then collect rows."""
+    Z=radical(A)
+    columns=[sp.Poly(sp.cancel(-jac(A*t**S,(Z*u**k/A)*t**(T-S),u,t)
+                                   /t**(T-1)),u) for k in range(degree+1)]
+    bound=max([0]+[p.degree() for p in columns if not p.is_zero])
+    mat=sp.Matrix([[p.nth(j) for p in columns] for j in range(bound+1)])
+    rhs=sp.Matrix([1]+[0]*bound)
+    return mat,rhs
+
+
+def local_cone_checks():
+    # Direct chart derivative, including angular monomial when p>0.
+    for a,b,p in ((1,4,0),(3,8,0),(5,13,0),(1,3,2),(2,7,3)):
+        delta=t**(-a); vv=t**b*u
+        eq(-vv**p*jac(delta,vv,u,t),
+           -a*u**p*t**((p+1)*b-a-1),f'local source transport {(a,b,p)}')
+    # Form F from local coefficient monomials, then extract its actual face.
+    for S,e,p,a,b,C in ((12,30,0,1,5,u**6),
+                       (20,15,2,1,3,u**16),
+                       (10,20,1,1,6,u**7)):
+        n=sp.degree(C,u); nu=b*n-(b*S-a*e)
+        check(nu>=0 and nu%a==0,'local face has a regular coefficient')
+        # Here a=1; construct in original delta,v before substituting.
+        raw=(x**e*v**S+x**(nu//a)*v**n+x**(e+1)/v)
+        lifted=sp.expand(raw.subs({x:t**(-a),v:t**b*u},simultaneous=True))
+        power=b*S-a*e
+        # Avoid a limiting oracle: collect finite Laurent monomials directly.
+        face=sum(term/t**power for term in lifted.as_ordered_terms()
+                 if term.as_powers_dict().get(t,0)==power)
+        eq(face,u**S+C,f'exposed face reconstructed at S={S}, p={p}')
+        rad_degree=sp.degree(radical(face),u)
+        T=(p+1)*b-a
+        idx=sp.Rational(T*S,power)-p
+        check(idx<2<=rad_degree,f'universal cone excludes exposed face S={S}, p={p}')
+    # Generalized angular-source operator, built independently by bracketing.
+    for A,S,T,p in ((u**10*(u-2)**2,18,3,0),
+                    (u**8*(u-1)**4,15,7,2),
+                    (u**4*(u*u+1)**2,12,8,3)):
+        Z=radical(A); R=1+2*u+u*u
+        phi=Z*u**p*R/A
+        direct=sp.cancel(-jac(A*t**S,phi*t**(T-S),u,t)/(u**p*t**(T-1)))
+        expect=S*Z*sp.diff(R,u)+(S*sp.diff(Z,u)+p*S*Z/u-T*Z*sp.diff(A,u)/A)*R
+        eq(direct,expect,f'angular radical operator from full pair, p={p}')
+    # Jet equations on allowed source coefficients; no row dimension inferred
+    # from a count. Exact binomial minors have determinant one at lambda=1.
+    fcuts=[]
+    for i in range(5,12):
+        order=4*i-18; low=(i+1)//2; high=12+2*i
+        M=sp.Matrix([[sp.binomial(low+j,k) for j in range(order)] for k in range(order)])
+        check(order<=high-low and M.det()==1,f'H5 f_{i}: independent order-{order} cut')
+        fcuts.append(order)
+    check(sum(fcuts)==98,'H5 cuts are 98 independent F-row conditions before other equations')
+    check(sum(4*j-27 for j in range(7,18))==231,
+          'H5 G row cut orders total 231 before endpoint elimination')
+
+
+def h5_zero_source_cone_control():
+    B=u*(u-1)**5
+    polar=t**(-1)*(u*u*t-1)**2*(u*u*t-4)
+    R=B**3*t**6+polar**3-u**18*t**6
+    F=R**2+1; G=R**3
+    eq(jac(F,G,u,t),0,'H5 full two-face composition: exact zero Jacobian')
+    coeffs=sp.Poly(sp.expand(t**3*R),t)
+    f11=2*coeffs.nth(9)*coeffs.nth(8)
+    eq(f11,-36*u**19*(u-1)**15,'H5 zero-source control violates new order-26 cut')
+    check(sp.cancel(f11/(u-1)**15).subs(u,1)==-36,
+          'H5 zero-source control: nonzero source is essential to local cone theorem')
+
+
+def h5_slope_checks():
+    # Independent oracle: enumerate every possible first edge from an ACTUAL
+    # integer support point (i,ord f_i), not the closed formula in the note.
+    slopes=set()
+    for i in range(1,12):
+        for order in range(31):
+            beta=Q(30-order,12-i)
+            if not Q(5,2)<beta<=4:continue
+            a,b=beta.denominator,beta.numerator
+            S=12*b-30*a; T=b-a; ell=Q(12*T,S)
+            if 2*T>=5*S or ell.denominator!=1:continue
+            if a>5 or ell<a+1:continue
+            slopes.add((int(ell),beta))
+    expected={(2,Q(4)),(4,Q(3)),(6,Q(14,5)),(7,Q(11,4)),(10,Q(8,3)),(16,Q(13,5))}
+    check(slopes==expected,'all positive H5 first edges: six candidates from support enumeration')
+    for ell,beta in sorted(slopes):
+        a,b=beta.denominator,beta.numerator
+        S=12*b-30*a
+        possible=[i for i in range(1,13) if (b*i-S)%a==0 and b*i>=S]
+        check(possible and possible[-1]==12,f'ell={ell}: exact leading exponent lattice retained')
+    for ell,A,S,T,d in ((6,u**2*(u**5+1)**2,18,9,0),
+                         (7,u**4*(u**4+1)**2,12,7,2)):
+        mat,rhs=source_matrix(A,S,T,d)
+        check(mat.row_join(rhs).rank()==mat.rank()+1,f'ell={ell}: exact source image excludes whole face')
+    # Symbolic nonzero face parameter: identities prove both boundary roots
+    # survive as rational completions, not as globally marked solutions.
+    eta=sp.symbols('eta',nonzero=True)
+    for zero_order in (6,8,10):
+        A=u**zero_order*(u-eta)**(12-zero_order); Z=radical(A)
+        direct=sp.cancel(-jac(A*t**18,(Z/A)*t**(-15),u,t)/t**2)
+        eq(direct,3*(zero_order-6)*eta,f'slope four: zero-root multiplicity {zero_order}')
+    for ell,A,S,T,R in (
+            (10,u**6*(u**3+eta)**2,6,5,
+             -1/(24*eta)+u**3/(4*eta**2)+3*u**6/(8*eta**3)),
+            (16,u**2*(u**5+eta)**2,6,8,
+             -1/(10*eta)-3*u**5/(10*eta**2)-9*u**10/(50*eta**3))):
+        Z=radical(A)
+        eq(jac(A*t**S,Z*R/A*t**(T-S),u,t),-t**(T-1),
+           f'ell={ell}: complete rational source survivor, symbolic eta')
+    retained={beta for ell,beta in slopes if ell not in (6,7)}
+    check(retained=={Q(4),Q(3),Q(8,3),Q(13,5)},'H5 remaining slopes above 5/2: exactly four candidates')
+
+
 def main():
     start=time.monotonic()
     for test in (coordinate_checks,source_operator_checks,auxiliary_checks,
                  u3_source_dictionary_checks,h5_residual_check,
                  lambda: h5_residual_check(repair_order=True),
-                 endpoint_and_coordinate_controls,hostile_controls):
+                 endpoint_and_coordinate_controls,hostile_controls,
+                 local_cone_checks,h5_slope_checks,h5_zero_source_cone_control,
+                 lambda: h5_residual_check(boundary=8),
+                 lambda: h5_residual_check(boundary=10)):
         test()
     elapsed=time.monotonic()-start
     check(elapsed<60,'complete suite below sixty seconds')

@@ -1,385 +1,355 @@
-# R3-H9: a Laurent source-face lemma, and the exact adapted-cone gap
+# R3-H9: universal local cone cuts and the surviving repeated-face obstruction
 
-14 September 2026. GPT-6 Astra Pro. **CONDITIONAL** for universal adapted
-collapse on the explicit AS(c;E_-) lemma of section 7, which remains **OPEN**.
-**AUTHOR PROOF**, unreviewed, for sections 2--5. No status promotion, H5
-emptiness, fully marked counterexample, or proof of unrestricted JC2 is claimed.
+14 September 2026. GPT-6 Astra Pro. **OPEN** for universal adapted collapse;
+**CONDITIONAL** on AS(c;E_-) in section 6. **AUTHOR PROOF**, unreviewed, for
+the source-face theorem, the universal local cone bound, and the H5 cuts
+and necessary slope classification below. No project status is promoted.
 
 ## Working packet
 
-TERMINAL CLAIM: for every marked atlas corner c and coprime 1<m<n,
-prove the intended adapted Laurent-root collapse, retaining every source
-mark and endpoint stratum. Literal atlas z-degree and adapted transverse
-degree are distinguished in section 1; they are not equivalent definitions.
-ESTABLISHED: H6 sections 2--3 (marked atlas, auxiliary face equation);
-U1 sections 2--4 (all high modes and rank-stratified opposite endpoint);
-H5 sections 1--4 (the delivered two-face system, with its reviewed support
-hypothesis); the reviewed d=4 cone proof, Opus sections 2--3, and the two
-reviewed d=4 proofs of Lemma P. No collapsed endgame is used.
-FIRST GAP: a marked, endpoint-safe adapted cone alternative AS(c;E_-)
-beyond d=4. The starting weight cannot supply its exclusion: H6's required
-auxiliary polynomial constructs a rational solution of the source equation
-there. Even its first deficit-T correction is automatically soluble.
-FALSIFIER: failure of complete-kernel subtraction or the radical pole bound;
-a fully marked noncollapsed pair with the nonzero prescribed bracket would
-refute collapse. The rational completions here are NOT such pairs.
+TERMINAL CLAIM: collapse on every marked atlas corner and every coprime
+1<m<n, with an actual adapted filtration, all marks and endpoint strata.
+Literal atlas degree is not substituted for adapted collapse.
+ESTABLISHED: H6 sections 2--3; U1 sections 2--4; H5 sections 1--4 with its
+reviewed support hypothesis; U3 sections 2--5 at necessary-condition scope;
+the reviewed d=4 cone proof and both reviewed proofs of Lemma P.
+FIRST GAP: the new uniform cone bound does not exclude the repeated faces
+that have rational source completions. An endpoint-safe adapted cone
+alternative AS(c;E_-) is still missing beyond d=4.
+FALSIFIER: a failed pole/divisibility bound; an omitted first-edge slope;
+a full marked noncollapsed solution with the nonzero prescribed bracket.
+A homogeneous rational source completion is NOT such a solution.
 FORBIDDEN INFERENCES: deleting negative modes; coprime (m,n) implies coprime
-effective indices; positive Laurent-digit valuations; literal degree equals
-adapted degree; a rational source completion descends; first-source
-solubility implies the full marked system is soluble; the endgame proves
-collapse; finite tests prove a universal assertion.
-CHECK: `check_r3_h9_gpt_6_astra_pro.py`; direct source derivatives, complete
-high/low series with independent finite-binomial oracles, the delivered
-18-row H5 window, and every named hostile control. No Groebner computation.
+effective indices; Laurent digits have positive weight; literal degree =
+adapted degree; subtracted tails inherit G's support; finite checks prove
+universality; a source completion descends; using the endgame for collapse.
+CHECK: `check_r3_h9_gpt_6_astra_pro.py`; predictions P1--P12 precede their
+runs, independent source derivatives and series oracles, all endpoint
+modes, all 18 H5 residual rows, and every named hostile control.
 
-## 0. Provenance and scope of this delivery
+## 0. Provenance
 
-Read AGENTS, the shared preamble, R3-H9, target, main PLAN and branch
-comparisons. Initial chris pin: c09e1f03c191df93f38511f0521f05470eaaefde.
-A subsequent comparison reported main=chris at
-00bccfb3d283f8450b05c0f2bdab99510fd2cc56. The packet's reviewed notes were
-read on main. On resumption U3 and its Opus review are present at that pin
-and were read: U3 sections 2--5 supply necessary conditions only, with the
-reviewed H5 support hypothesis retained. Only these two deliverables change.
-
-Abbreviations below denote files in this directory:
+Continuation of this worker's `92dc5032a4c7e12339ed42d0027a4340f0f72b6b`;
+`chris` remains `00bccfb3d283f8450b05c0f2bdab99510fd2cc56` when rechecked.
+Read AGENTS, preamble, R3-H9, target, PLAN and the branch comparisons.
+Abbreviations name files in this directory:
 H6=`h6-uniform-coverage-astra-20260914.md`;
 U1=`u1-universal-laurent-r4-gpt-6-astra-pro-20260914.md`;
 U2=`u2-universal-pole-lemma-gpt-6-astra-pro-20260914.md`;
 H5=`h5-laurent-d6-gpt-6-astra-pro-20260914.md`;
+U3=`u3-h5-residual-23-gpt-6-astra-pro-20260914.md`;
 Opus=`h2i-rcollapse-family-opus-20260914.md`;
 Astra=`h2i-rcollapse-family-astra-20260914.md`.
-Also read H3=`h3-uniform-corner-residual-opus-20260914.md` and
-`../../docs/audits/b16-two-route-audit-20260914.md`, especially section 8.
-The primary GGV v3 HTML, arXiv:1401.1784v3, was checked for the auxiliary
-identity's provenance; no fresh audit of all GGV applicability is claimed.
-The local arguments below use H6's explicit equation, not a new quotation.
+Also read U3's integrated Opus review, H3's Opus residual note, and
+`../../docs/audits/b16-two-route-audit-20260914.md` section 8. All cited
+scopes are retained. No fresh GGV applicability or independent review is
+claimed. DNS still prevents cloning; only these two worker files are
+written through GitHub, with non-force ref updates. No repository-wide
+gate is claimed without a complete checkout; the integration gate remains.
 
-Direct git cloning still fails on DNS. On resumption the authorized GitHub
-connector exposes Git-object and ref writes. Delivery uses that connector,
-on `worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914`, based on
-`chris@00bccfb3d283f8450b05c0f2bdab99510fd2cc56`, with non-force ref updates.
-No repository-wide gate is claimed without a complete checkout; the packet
-checker is standalone. The controller's integration gate remains required.
+## 1. Marked coordinates and the opposite endpoint
 
-## 1. The marked coordinates, degree issue, and endpoint input
+H6 (4)--(7), followed by z=u*t,w=t, gives
 
-H6 (4)--(7) give x=z*w^(rho-1), y=w^-h and
-J_(z,w)(F,G)=-h*kappa*w^(rho-h-2). Set z=u*t, w=t and write
-
-    T=rho-h>0, W=rho*r0-h*s0,
+    x=u*t^rho, y=t^-h, p=rho-h-1>=0, W=rho*r0-h*s0,
     M=u^r0 product_i(u^h-lambda_i)^e_i,
-    F=M^m*t^(mW)+lower t-powers,
-    J_(u,t)(F,G)=-h*kappa*t^(T-1).                         (1)
+    F=M^m*t^(mW)+lower, J_(u,t)(F,G)=-h*kappa*t^p.        (1)
 
-Here r0>s0>=0; lambda_i are distinct nonzero numbers. The transformation
-on original exponents is (a,b)->(a,rho*a-h*b). Its inverse requires
-b=(rho*a-j)/h to be a nonnegative integer, not merely deck invariance.
-All rectangles, both prescribed faces where present, and other marked
-inequalities stay imposed on the entire F and G, as in H6/U1.
+All coefficients of the ACTUAL finite Laurent F,G are polynomials in u.
+The inverse exponent map requires b=(rho*a-j)/h to be a nonnegative
+integer; deck invariance alone is insufficient. Every rectangle, face and
+other mark of H6/U1 is retained on the entire pair.
+The literal map preserves x-exponents: deg_z F=mU, whereas deg_z H^m=
+m(r0+h sum e_i). Their equality is numerical. At d=4 it is 4m=4m, at
+H5 18m=18m, before the bracket is used; neither is adapted r-collapse.
+A shear w->w+r carries w^-1 to (w+r)^-1, with a different pole divisor.
 
-**Degree warning.** H6's literal map preserves the x exponent. The required
-nonzero top monomial and rectangle imply deg_z F=mU, whereas
+Carry U1's ACTUAL endpoint datum E_-=(ell=ord_t F, A_-=F_ell, div A_-,
+allowed bottom of G, all negative marks). For ell=-a<0 use
+D_-=gcd(a,{ord_xi A_-}) and every U1 negative projection. For ell>=0
+keep U1 section 4's rank strata and inhomogeneous low compatibility rows.
+No uniform ell<0 hypothesis is imposed. The same d=4 starting face permits
+K1=R0+y^4, K2=R0+x*y^8, R0=x(x*y^4-1)^3; for F=K_i^m the bottom
+coefficients are 1,u^m at t^-4m, so D_-=4m,m. Thus the starting corner
+does not determine E_-. H5's SECOND face does: ell=-3m,
+A_-=(-4c^3)^(3m), D_-=3m; all eight negative constants at (2,3) remain.
 
-    deg_z H^m=m(r0+h sum_i e_i).
+## 2. Complete source-face theorem, including polynomial angular sources
 
-Thus the literal equality is the numerical equality U=r0+h sum_i e_i.
-At the d=4 top corner it is 4m=4m, and at H5 it is 18m=18m, before using
-the bracket. It is not the reviewed sheared d=4 assertion deg_r F=m.
-A meaningful universal adapted assertion must supply the adapted variable,
-the image ring/pole divisors, and the transported degree filtration. A
-shear w->w+r takes w^-1 to (w+r)^-1, outside C[r,w,w^-1]. This is a genuine
-coordinate obligation, not an identification made by this note.
-
-**Opposite-endpoint hypothesis carried, not derived.** Work on every U1
-stratum with its ACTUAL datum
-
-    E_-=(ell=ord_t F, A_-=[t^ell]F, div_(P^1)(A_-),
-         allowed lower bound for G, all negative coefficient/face marks).
-
-For ell=-a<0 put D_-=gcd(a,{ord_xi A_-}), delta=a/D_-; U1 section 3
-then supplies its complete negative projections. For ell>=0 retain U1
-section 4's rank-stratified low compatibility equations, including the
-source row. No hypothesis ell<0 is silently added to all corners.
-The controls K1=R0+y^4, K2=R0+x*y^8, R0=x(x*y^4-1)^3, have the same
-starting face but F=K_i^m has bottom t^-4m coefficients 1 and u^m:
-D_-=4m and m. Therefore starting data alone cannot prescribe this divisor.
-For H5 the second face DOES prescribe ell=-3m, A_-=(-4c^3)^(3m), D_-=3m;
-at (2,3) the eight free negative constants of U1/H5 remain retained.
-
-## 2. A source-weight theorem for arbitrary Laurent endpoint modes
-
-Let K=C(u)((t^-1)). Suppose F,G in K have finite upper t-degree, with
+**Theorem 1.** Let K=C(u)((t^-1)), and suppose
 
     F=A(u)t^s+lower, A in C[u] nonconstant, s>0,
-    J_(u,t)(F,G)=-c*t^(T-1)+lower, T>0, c in C*.           (2)
+    J_(u,t)(F,G)=-C(u)t^(T-1)+lower, T>0, 0!=C in C[u].  (2)
 
-All exponents are integers. In the application F,G are actual finite
-Laurent polynomials, but their commuting subtractions need not be.
-Let Z be the monic radical of A, d=deg A, and r=deg Z.
+Integer t-exponents and finite upper degrees are assumed; lower degrees
+need not be positive or bounded below. Put Z=monic rad(A), d=deg A,
+r=deg Z. Then there is R in C[u] such that
 
-**Theorem 1.** There is R in C[u] satisfying
+    L(R):=s Z R'+(s Z'-T Z A'/A)R=C.                    (3)
 
-    L_(s,T,A)(R):=s Z R'+(s Z'-T Z A'/A)R=c.              (3)
+If C is a nonzero constant and r>=2, a necessary condition is
 
-If r>=2, a necessary condition is
+    j=T*d/s-r in Z_{>=0}; every solution has degree j.   (4)
 
-    j=T*d/s-r is an integer >=0.                         (4)
+Thus substitution of a general polynomial of degree <=j is an exact
+finite image test; the integer condition is not sufficient.
 
-When (4) holds, existence in (3) is exactly a finite linear image test
-on polynomials of degree <=j. In particular, (4) alone is not sufficient.
-There is no coprimality assumption on m,n, and no digit-valuation bound.
+**Proof.** Put g=gcd(s,{ord_xi A}), including infinity; choose B^g=A.
+The complete binomial series U=F^(1/g) belongs to K and has leading term
+B*t^(s/g). Every U^k, k in Z, commutes with F. If a remainder V of G has
+leading phi*t^q above q*=T-s, its top bracket must vanish:
+s A phi'-q A'phi=0. Logarithmic residues give s | q ord_xi A at every
+place, hence (s/g)|q by Bezout. All rational solutions are C0*B^k,
+k=q/(s/g). Subtract the COMPLETE C0*U^k, including negative k and tails.
+The upper integer degree decreases; finitely many subtractions reach q*.
+Extracting t^(T-1) gives
 
-*Proof, complete resonances.* Put g=gcd(s,{ord_xi A}), including infinity,
-and choose B in C[u] with B^g=A. The full binomial series U=F^(1/g) is in
-K, of degree s/g and leading coefficient B. Every integer power U^k,
-including negative k, commutes with F. Set q*=T-s. If V, obtained from G
-by finitely many commuting subtractions, has leading term phi(u)t^q with
-q>q*, its highest possible bracket term gives
+    s A phi'-(T-s)A'phi=C, phi=[t^q*]V in C(u).          (5)
 
-    s A phi'-q A'phi=0.                                  (5)
+This retains, rather than deletes, every resonant constant. It makes no
+claim that the subtracted remainder retains G's original endpoint bounds.
+A pole of phi outside A=0 produces an uncanceled derivative pole in (5).
+At a root of A of multiplicity e, a pole of order k>=e produces a pole
+with nonzero leading factor s(e-k)-Te, since s,T>0. Therefore k<=e-1.
+Consequently R=A phi/Z has no finite pole and is polynomial. Substitution
+gives (3). For R of degree j0, its degree-(j0+r-1) coefficient is
+lc(R)*(s(j0+r)-Td). For a constant source and r>=2 that degree is positive,
+so it must vanish; this is (4). The zero-rank case of the coefficient
+map is retained. For r=1, (4) is NOT asserted. QED.
 
-For nonzero rational phi, logarithmic residues imply s | q ord_xi A
-at every place. Bezout with s and these orders gives (s/g)|q. Conversely
-all rational solutions are phi=C B^k, k=q/(s/g): divide by B^k in (5).
-Subtract the COMPLETE C U^k, including its negative tail. Its Jacobian is
-zero and the upper integer degree strictly decreases. Finitely many
-integers lie between the original degree and q*, so this terminates with
-V of degree <=q*. Coefficient extraction at t^(T-1) gives
+For A=M^m,s=mW, (3) divided by m is
+W Z R'+(W Z'-T Z M'/M)R=C/m. No gcd(m,n) or positive-digit assumption
+is used. A repeated face is tested by its radical, not called squarefree.
 
-    s A phi'-(T-s)A'phi=c, phi=[t^q*]V in C(u).            (6)
+## 3. New uniform local cone bound on the entire marked atlas
 
-The absent-coefficient possibility phi=0 would contradict c!=0. No
-endpoint constant was set to zero; no projection was applied to U^k.
+**Theorem 2.** Let F=sum_(i<=S) f_i(u)v^i and G be finite Laurent
+polynomials in v with coefficients regular at u=alpha, S>0, f_S!=0,
+J_(u,v)(F,G)=-c*v^p, c!=0, p>=0 integral. Write
 
-*Pole bound.* At a point where A!=0, a pole of phi leaves an uncanceled
-pole of one higher order from phi' in (6). At a root of A of multiplicity
-e, a pole phi~b(u-alpha)^(-k) has leading coefficient proportional to
-s(e-k)-T e at order e-k-1. For k>=e this coefficient is nonzero since
-T>0 and s>0, and the order is negative. Thus k<=e-1 at every such root.
-It follows that R=A phi/Z has no finite poles, hence is a polynomial.
-Substituting phi=ZR/A into (6) proves (3); Z A'/A is polynomial.
+    e=ord_alpha f_S>0, nu_i=ord_alpha f_i,
+    theta=max_(i<S,f_i!=0) (e-nu_i)/(S-i),
+    B0=max(1,e/S,(p+2)*e/S-1).                           (6)
 
-*Degree bound.* For nonzero R of degree j0, the coefficient at degree
-j0+r-1 in (3) is lc(R)*(s(j0+r)-T d). If r>=2, that degree is positive;
-a constant nonzero image requires j0=T d/s-r. Therefore (4) is necessary
-and every possible solution lies in degree <=j. Substitution of a general
-polynomial of that degree gives the exact finite test, with all coefficient
-strata retained. For r=1 a nonresonant constant R may have constant image;
-(4) is deliberately NOT asserted in that case. QED.
+An empty maximum is -infinity. Then theta<=B0, equivalently
+nu_i>=e-B0(S-i) for every nonzero lower row. In (1), e/S is the
+multiplicity of the chosen root of M divided by W: the bound is uniform
+in m,n and applies separately on EVERY opposite-endpoint stratum.
 
-This proves a Laurent squarefree-face mechanism: negative endpoint modes
-and nonpositive lower weights cause no failure of the complete subtraction.
-For A=M^m, s=mW, the operator divided by m is
+**Proof.** Suppose theta>B0, write theta=b/a with coprime positive
+integers, and substitute u=alpha+t^-a, v=t^b*z. Then
 
-    W Z R'+(W Z'-T Z M'/M)R=c/m,                         (7)
+    F=A(z)t^s+lower, s=bS-ae>0, deg A=S,
+    J_(z,t)(F,G)=-a*c*z^p*t^(T-1), T=(p+1)b-a>0.        (7)
 
-independent of m except for the nonzero source scale.
+Each exponent i on the face satisfies bi-a*nu_i=s>0; hence i>=1.
+At least two face terms occur by the attained definition of theta.
+Thus A has a zero at z=0 and at least one nonzero root, so r=deg rad A>=2.
+All lower/negative rows remain in the Laurent completion; no truncation
+or projected-mode claim was used. Theorem 1 gives L(R)=a*c*z^p.
+Let e0=ord_0 A. Its face monomial has s=b e0-a nu_0<=b e0, so
+T e0/s>=T/b=p+1-a/b>p. If R had order l<p at zero, the coefficient
+at order l in L(R) would have nonzero factor s(l+1)-T e0. This is
+incompatible with the source order p. Thus R=z^p R0 with R0 polynomial.
+The transformed operator is
 
-**Corollary 2 (all squarefree-off-zero starting faces excluded).** In (1),
-if M=u^r0 P(u), P(0)!=0 is squarefree and deg P=k>=1, no full pair exists.
-Indeed W=T r0+h(r0-s0)>T r0. Hence the candidate degree is
-T(r0+k)/W-(1+k)<1+k/r0-(1+k)<=0, strictly. Theorem 1 excludes the
-nonzero source, for every m and every n. This is only a face exclusion;
-it does not say that noncollapse necessarily exposes such a face.
+    s Z R0'+(s Z'+p*s*Z/z-T*Z*A'/A)R0=a*c.             (8)
 
-## 3. Why the actual starting weight cannot close H9
+Here Z/z is polynomial. Its top-degree coefficient forces
 
-H6 section 2 retains an auxiliary Eaux=xy*f(x^h*y^rho) satisfying
-J_(x,y)(Eaux,R_source)=R_source. In spectral coordinates Eaux=a(u)t^T,
-a=u*f(u^h), R_source=M t^W. The same coordinate determinant as in (1)
-gives, by differentiating these two homogeneous expressions,
+    deg R0=T*S/s-p-r >=0.                              (9)
 
-    W a'-T(M'/M)a=-h.                                    (8)
+But T*S/s-p=1+a*((p+1)e-S)/s<2 when
+b/a>(p+2)e/S-1. This contradicts r>=2. QED.
+The same proof gives the exact integer condition (9) at ANY first edge
+with theta>max(1,e/S), not just a violating edge. Local regularity is
+used essentially; individual rational U1 projections cannot replace G.
 
-**Theorem 3 (automatic starting-source solubility).** For every face
-satisfying H6's auxiliary equation and every m>=1,
+## 4. H5 calibration: stronger cuts and all first slopes above 5/2
 
-    F0=M^m*t^(mW),
-    G0=phi*t^(T-mW), phi=-kappa*a/(m M^m)                 (9)
+Use EXACTLY H5 (1)--(4), with its reviewed p_source=4m -> 6m support
+hypothesis and both prescribed faces. At (m,n)=(2,3), put delta=u-lambda,
+B=u(u-lambda)^5. Then f_12=B^6, g_18=B^9, ord_v F=-6,
+ord_v G=-9, J_(u,v)=-kappa, and coefficients are polynomial in u.
+At u=lambda, Theorem 2 has (S,e,p)=(12,30,0) for F and (18,45,0)
+for G, giving B0=4 in BOTH cases. Therefore every solution satisfies
 
-satisfy J_(u,t)(F0,G0)=-h*kappa*t^(T-1) exactly.
-Indeed the negative of the bracket coefficient is
-m M^m[W phi'-(T-mW)(M'/M)phi]=h*kappa by (8).
-At each zero of M, (8) forces a to vanish, since otherwise its logarithmic
-term has an uncanceled simple pole. Thus Z divides a, and
-R=-kappa*a/(mZ) is the polynomial solution of (7).
+    ord_delta f_i >= max(0,4i-18),
+    ord_delta g_j >= max(0,4j-27).                       (10)
 
-Consequently (3) at the prescribed starting face is ALREADY satisfied by
-an input of the atlas. It cannot be the missing contradiction, even though
-kappa!=0 enters it correctly. The rational pair (9) is a control, not a
-marked pair: G0 generally has poles in u and forbidden t-support, and lacks
-the prescribed n-face. This is not a refutation of H9 or a Keller example.
-The conclusion also explains why Corollary 2 is consistent with H6's
-multiplicity restrictions rather than a new classification of all corners.
+In particular f_11=u^6*delta^26*H(u), deg H=2, lc H=-36c.
+Thus U3's orders 16,...,25 are excluded; only 26,27,28 remain, not a
+generic nonunit-b family. The seven new F-row orders at i=5,...,11 are
+2,6,10,14,18,22,26. They impose 98 independent linear conditions before
+other equations: for a row u^L times a polynomial of fixed leading term,
+the first k jets at lambda have a k-by-k minor lambda^(kL) on the first
+k free coefficients, since det(binomial(L+j,l))_(l,j=0..k-1)=1.
+Enough free coefficients exist in each H5 row. This is NOT a dimension
+claim for solutions; U3's five periods and every residual row remain.
 
-## 4. Recovery of both reviewed d=4 Lemma P conclusions
+**Theorem 3 (necessary first-edge alternatives).** If theta in (6) for F
+exceeds 5/2, then
 
-For h=1,rho=4 use the AUDITED polynomial root-coordinate bridge followed
-by w_old=w+r. The actual source becomes -kappa(r+w); the root A and
-remainder E satisfy Opus (H1)--(H3). This adapter is an extra established
-d=4 input; it is not the literal degree equality of section 1.
-Opus Theorems 2.3, 3.1 expose, successively, the faces
+    theta in {4,3,8/3,13/5}.                            (11)
 
-    (a,b)     D       M(u)            prior parameters zero
-    (3,2)     9       e-u^3           none
-    (2,1)     5       b0*u-u^3        e
-    (3,1)     6       f-u^3           e,b0.
+At theta=4 the normalized face is exactly one of
+z^8(z-beta)^4, z^10(z-beta)^2, beta!=0. At theta=8/3 and 13/5 it is,
+respectively, z^6(z^3+eta)^2 and z^2(z^5+eta)^2, eta!=0.
+At theta=3 retain EVERY square degree-twelve face with positive least
+exponent and its exact test (3); no generic root choice is made.
+These are necessary candidates, not realized marked solutions.
 
-At each nonzero-parameter branch M is squarefree and F has face M^m.
-Put r=t^a,w=t^b*u. Reversing coordinates from (t,u) to (u,t), the highest
-source in (2) has c=-a*kappa and T=2a+b, while s=mD. The possible degrees
-in (4) are respectively -1/3, 0, and 1/2. The first and third are impossible.
-In the middle case T=D, and the degree-zero operator is identically zero
-because A=M^m and Z is a constant multiple of M. It cannot give c!=0.
-Thus e=b0=f=0, uniformly in every m. The repaired infinity stratum of
-Opus Theorem 3.1 then gives deg_r E<=m; A is linear in r and its nonzero
-(-r)^m w^(3m) term gives deg_r F=m. This uses the reviewed cone proof's
-coprime (m,n) hypothesis, not an effective-index substitution. It recovers
-the conclusion of Astra section 3 and U2 sections 3--4 without reusing
-their polynomial-digit positivity or any collapsed residue endgame.
+**Proof.** Put theta=b/a, s=12b-30a>0, T=b-a>0. Let q be the leading
+weight of the ACTUAL G. Its fixed top coefficient gives q>=3s/2>0.
+The leading faces A,K are polynomials divisible by z, of degrees 12
+and at most 18. If s+q<T, the source has too high a weight; if s+q=T,
+the leading bracket is divisible by z and cannot equal a nonzero constant.
+Thus s+q>T. Its homogeneous bracket vanishes, giving s A K'-q A'K=0.
+Degrees give q/s=deg K/12<=3/2, hence q=3s/2. Root multiplicities in
+K^2=const*A^3 prove that A is a square. Also T<5s/2.
+Theorem 1 gives ell=12T/s integral and ell>=r>=2, hence
 
-## 5. H5 (2,3): explicit survival at the source and first lower slice
+    theta=(5ell-2)/(2ell-2), ell<30.                     (12)
 
-Use H5's reviewed support hypothesis (the cited Type II support with
-p=4m replaced by p=6m), both faces, c*lambda*kappa!=0. In x=u*v^2,y=v^-1,
+All exponents of A are congruent to 12 modulo a. Its nonzero roots
+therefore occur in a-orbits. Since A is square and divisible by z^2,
+2a+2<=12, so a<=5, and r>=a+1. The reduced denominator in (12) is
+(2ell-2)/g with g=gcd(5ell-2,2ell-2) dividing 6. For g=1,2,3,6,
+the inequalities a<=5 and ell>=a+1 leave respectively no value,
+ell=2,6; ell=7; ell=4,10,16. This is an exhaustive bounded arithmetic
+argument, not an extrapolation from fixed samples.
 
-    B=u(u-lambda)^5, M=B^3, W=6, T=1,
-    F=B^6*v^12+lower, ord_v F=-6,
-    G has permitted rows -9..18, J_(u,v)=-kappa.
+The candidate data and decisions of (3) are:
 
-Here r=2,d=36,s=12 in Theorem 1; (4) gives j=1, not an exclusion.
-Direct substitution into (8) gives
+    ell   theta   (s,T)   normalized nonmonomial square face A
+      2       4   (18,3)  z^e0(z-beta)^(12-e0), e0=6,8,10
+      4       3   (6,2)   all square faces; retain exact image test
+      6    14/5   (18,9)  z^2(z^5+eta)^2: EXCLUDED
+      7    11/4   (12,7)  z^4(z^4+eta)^2: EXCLUDED
+     10     8/3   (6,5)   z^6(z^3+eta)^2: source-soluble
+     16    13/5   (6,8)   z^2(z^5+eta)^2: source-soluble.
 
-    a=-u(u-lambda)(2u-3lambda)/(9lambda^2),
-    phi=kappa(2u-3lambda)/(18lambda^2*u^5*(u-lambda)^29),
-    J_(u,v)(B^6*v^12,phi*v^-11)=-kappa.                  (10)
+The lattice and square condition force the displayed shapes for a>1;
+zero eta gives a monomial and is not an attained first edge. At ell=2,
+r<=2 and the least exponent is at least ceil(s/b)=5; thus its square
+multiplicity e0 is 6,8,10. Here R has degree zero and L(R)=
+3(e0-6)beta*R: only e0=6 is excluded. At ell=6, A=Z^2 and s=2T,
+so L=18 Z d/dz and the required degree-zero image is zero.
+At ell=7, deg R=2 and
+L(z^j)=(12j-24)z^(j+4)+(12j-16)eta*z^j. A nonzero constant source
+requires R(0)!=0, but its uncancelable z^4 coefficient is -24R(0).
+This excludes ell=7 and proves (11). For the two other a>1 faces,
+the following R solve L(R)=1, verifying that exclusion would be false:
 
-The rational G in (10) lies BELOW the permitted bottom -9 and has poles
-at both roots. It is NOT admissible. However this is no contradiction
-for the actual G: the complete commuting subtractions of Theorem 1 may
-create lower exponents and poles even when the original G has neither.
-Imposing G's original support on the subtracted remainder is invalid.
+    ell=10: R=-1/(24eta)+z^3/(4eta^2)+3z^6/(8eta^3),
+    ell=16: R=-1/(10eta)-3z^5/(10eta^2)-9z^10/(50eta^3).
 
-**Proposition 4 (the first deficit-T is automatically soluble).** Write
-q=T-s and work modulo epsilon^2. For any C in C(u), if (6) holds, put
+Their associated G=(Z R/A)t^(T-s) are rational SOURCE completions;
+they are not the prescribed high-degree G or descended marked pairs. QED.
+At theta=4 the two surviving faces force ord_delta f_11=26. Order 27
+therefore requires theta=3; order 28 still allows a vanishing z^11 face
+coefficient, the smaller slopes in (11), or theta<=5/2.
 
-    F_e=A t^s+epsilon C t^(s-T),
-    G_e=phi t^q+epsilon psi t^(q-T),
-    psi=(q/s)*C*phi/A.                                  (11)
+## 5. Starting-weight survival and the reviewed d=4 instance
 
-Then J(F_e,G_e)=J(A t^s,phi t^q) modulo epsilon^2. The coefficient of
-epsilon, at exponent -1, is -s(A psi)'+q(C phi)', which vanishes by (11).
-This is an exact identity for every C, not an asymptotic guess.
-For H5, T=1, so this is the actual first lower slice f_11. Its prescribed
-polar leading coefficient is -36c*u^34, from
-v^-6(u^2 v-c)^12(u^2 v-4c)^6. Even that nonzero coefficient is compatible
-with (11). Higher deficits and simultaneous marked reconstruction are NOT
-proved soluble. Thus neither the first source nor this first correction
-forces the Laurent root's asserted collapse.
+H6's auxiliary Eaux=xy*f(x^h y^rho) becomes a(u)t^T, T=rho-h,
+a=u*f(u^h). Its defining bracket, transported by (1), is
 
-**Integrated U3 cross-check.** U3 section 2 (5) writes the remainder as
-h_11=kappa*N/(12B^6), N=2u(u-lambda)(2u-3lambda)/(3lambda^2).
-This is exactly phi in (10); the coefficient of its complete root sum S
-has the opposite sign. Direct differentiation checks both this identity
-and the exact pole orders 5,29 with their nonzero leading coefficients.
-U3 sections 3--4 prove (u-lambda)^16 | f_11; orders 16,...,28 remain open.
-That necessary cut neither supplies AS nor justifies imposing the actual
-G endpoint on the completely subtracted remainder.
+    W a'-T(M'/M)a=-h.                                   (13)
 
-The checker also tests the DELIVERED finite system, not just (10).
-At c=lambda=1 it constructs F from the original two faces minus their
-shared x^36*y^60 monomial. It computes every T_k (0<=k<=9) and N_k
-(1<=k<=9) using exact value/derivative jets at u=2, independently checked
-against finite binomial expansions. All lower high and negative constants
-are chosen nonzero. Direct brackets vanish outside the delivered window
--7..10, but ALL 18 middle residuals are nonzero at this sample, kappa=1.
-A second fixture replaces f_11 by -36u^18(u-1)^16, preserving both source
-faces and support and satisfying U3's strict cut at order exactly sixteen.
-The same complete endpoint replay leaves nonzero middle rows. Neither
-fixture imposes U3's five periods or all remaining marks on G. These are
-endpoint-elimination regressions, not a certificate or collapse verification.
+Thus F0=M^m*t^(mW), G0=-kappa*a*t^(T-mW)/(m*M^m) have EXACT bracket
+-h*kappa*t^(T-1). Equation (13) forces rad M | a, so (3) is already
+soluble at EVERY prescribed starting weight. It cannot witness AS.
+For H5 this is the rational coefficient
+phi=kappa(2u-3lambda)/(18lambda^2*u^5*delta^29) at v^-11, equal to
+U3 (5)'s remainder h_11=kappa*N/(12B^6), with the opposite sign in S.
+Its pole orders are 5,29, and v^-11 is below G's allowed -9; imposing
+G's endpoint on this subtracted remainder is invalid.
+The first deficit-T also gives no contradiction: with q=T-s, arbitrary
+C0 in C(u), and epsilon^2=0, put
+F_e=A t^s+epsilon C0 t^(s-T),
+G_e=phi t^q+epsilon (q/s)(C0 phi/A)t^(q-T).
+Its epsilon bracket is -s(A*(q/s)C0 phi/A)'+q(C0 phi)'=0.
+Higher deficits are not declared automatically soluble.
 
-## 6. U2's four obstructions, individually
+At h=1,rho=4 use the AUDITED root-coordinate bridge and w_old=w+r;
+(1) alone is not that adapter. The source is -kappa(r+w). Opus sections
+2--3 expose the squarefree cubics at (a,b)=(3,2),(2,1),(3,1), with
+D=9,5,6 and M=e-u^3, b0*u-u^3, f-u^3, successively. In coordinates
+r=t^a,w=t^b u, (2) has s=mD,T=2a+b,c=-a*kappa. Equation (4) gives
+-1/3,0,1/2. The first and third are impossible; in the middle case T=D
+and A=M^m, so constants map to zero. Consequently e=b0=f=0 for EVERY m.
+Opus's repaired infinity stratum then gives deg_r E<=m, and the retained
+(-r)^m w^(3m) term proves deg_r F=m. This consumes exactly the reviewed
+cone hypotheses, including coprime (m,n), and recovers both reviewed
+Lemma P conclusions without using the collapsed endgame.
 
-Negative endpoint modes are bookkeeping for Theorem 1: the whole G enters,
-with all complete commuting kernels retained. They remain a genuine global
-compatibility issue for collapse; (10) displays why endpoint bounds cannot
-be imposed on the subtracted remainder. E_- is carried as in section 1.
+## 6. Four obstructions and the exact remaining conditional consumer
 
-Nonpositive digit valuations genuinely defeat U2's strict lower-mode
-comparison. Theorem 1 needs no digit valuation and bypasses this issue for
-its local conclusion. This does NOT prove a new positive valuation bound
-for the full marked problem or an adapted cone statement.
+Negative endpoint modes are bookkeeping in Theorems 1--2: actual G and
+complete kernels enter, including every negative mode. They remain a
+genuine global compatibility issue for adapted collapse. E_- is carried,
+not derived from an insufficient starting label.
+Nonpositive digit valuations genuinely defeat U2's old separation step;
+Theorems 1--2 need no positivity of individual digits. Regularity of the
+ACTUAL coefficient functions is used and follows from marked descent.
+Noncoprime effective indices are handled by g=gcd(s,div A), not gcd(m,n).
+The effective (6,9) control (z^3+c)^2,(z^3+c)^3 remains nonmonomial with
+zero tail. No false coprime no-gap assertion is used.
+Literal degree versus adapted degree remains geometric: section 1 names
+the exact inequivalence, and a new adapter must track its pole divisors.
 
-Noncoprime effective indices are handled in Theorem 1 by the actual
-primitive denominator g=gcd(s,div A), not by gcd(m,n). H5 has g=6 and
-effective top index 9. The exact control (z^3+c)^2,(z^3+c)^3 retains zero
-negative tail although the first polynomial is not z^6. No false no-gap
-lemma for indices (6,9) is used, and no mode is erased.
+Fix an explicitly recorded adapted coordinate/filtration and threshold.
+AS(c;E_-) says that EVERY noncollapsed marked solution on that endpoint
+stratum exposes a transported weight satisfying (2), for which the
+actual C is NOT in L(C[u]). Its map must prove the stated regularity,
+finite upper degrees and source, and retain all marks. Theorem 1 proves
+AS => adapted collapse. The reviewed d=4 cone argument supplies AS there.
+Theorem 2 is now a universal partial cone construction, with the sharper
+H5 alternatives in section 4; it does NOT establish AS. Starting weights
+and the explicit soluble repeated faces cannot simply be called witnesses.
 
-Literal atlas degree versus adapted collapse is a genuine geometric gap.
-The exact formulas in section 1 and the compulsory negative H5 cover row
-prevent identifying these degrees or repeating a polynomial shear inside
-the original Laurent ring without transporting its pole divisor.
+## 7. Computation record
 
-## 7. The exact conditional consumer: AS(c;E_-)
-
-Fix the intended adapted transverse degree and leading-form threshold,
-with an explicitly recorded coordinate/filtration map. For every actual
-marked solution in every endpoint stratum E_- whose adapted degree exceeds
-that threshold, AS(c;E_-) asserts that one can exhibit a transported exposed
-weight with finite upper integer degrees, leading F=A(u)t^s (A polynomial,
-s>0), and first source -c0*t^(T-1), c0!=0,T>0, such that
-
-    c0 is NOT in L_(s,T,A)(C[u]).                         (AS)
-
-The coordinate map must retain all marked conditions and prove the stated
-support/degree facts; auxiliary subtractions must leave the complete
-Jacobian unchanged. For rad-degree >=2, (4) and then the finite coefficient
-map (3) specify the exact test, including all zero strata. AS is a geometric
-existence lemma for a detecting weight, NOT permission to declare such a
-weight exists. Theorem 1 proves AS => adapted collapse. At d=4, the reviewed
-cone reduction and section 4 establish AS. At H5 and on the general atlas,
-AS is unproved; section 3 proves that the unchanged starting weight cannot
-be its witness. This is the precise conditional scope of the terminal claim.
-
-## 8. Computation record
-
-P1--P7 were recorded before the initial run; all 119 checks replayed on
-resumption. P8 was recorded before adding the integrated-U3 comparison and
-cut-compatible H5 fixture. Final result: 162 PASS in 3.164 s, SymPy 1.14.0.
-No mathematical outcome differed from a prediction; both H5 samples have
-all eighteen middle rows nonzero, strengthening the at-least-one prediction.
-No random search, Groebner basis, saturation, or run over a minute was used.
-These checks are regressions, not universal proofs or independent review.
-The repository-wide gate is not claimed; only the worker branch is updated.
+Final validation: 298 PASS in 8.089 s, SymPy 1.14.0.
+The previous 162 checks are retained. P9--P12 were written before their new
+runs. Direct homogeneous brackets independently build the source matrices;
+integer support points independently enumerate all possible H5 first edges.
+All local cuts have source-defined jet minors. Two additional H5 fixtures
+preserve both original faces, every F cut (10), f_11=-36u^8*delta^26,
+and respectively the allowed faces z^8(z-9)^4 and z^10(z-18)^2.
+All endpoint modes are replayed; their outside rows vanish, while all 18
+middle rows fail at u=2,kappa=1. They impose neither the five periods nor
+all remaining G marks, and are not solutions. No computation proves the
+universal assertions; the proofs are above. The full gate is not claimed.
+Initial probe harness repair: an expected zero matrix made max(empty)
+raise; the explicit zero-rank case was added before the successful replay.
+An exploratory slope list omitted the radical filter; the final independent
+enumeration includes it. No mathematical prediction was contradicted.
 
 ## First gap
 
-Prove AS(c;E_-) with an actual adapted marked filtration for every corner
-and every retained endpoint stratum, or replace it by a stronger mechanism
-that controls the repeated faces and endpoint reconstruction. The first
-unsupported transfer would be that the prescribed starting face already
-has an obstructed nonzero source: (8)--(10) disprove that intermediate
-assertion, and (11) removes the first deficit-T as a substitute obstruction.
-No complete marked noncollapsed Keller pair has been produced. In particular
-neither H5 collapse nor H5 emptiness has been established by this delivery.
+Prove AS(c;E_-) or an endpoint-compatible replacement, not just the local
+cut (6). At H5 the repeated source-soluble faces in (11), the theta<=5/2
+strata, and complete two-endpoint/marked reconstruction still require a
+new argument. The order-sixteen cut is no longer the frontier of this
+AUTHOR PROOF: (10) forces order at least twenty-six. But neither H5
+collapse nor H5 emptiness nor universal H9 collapse is established.
 
 ## Controls
 
-The completion control F=r^8+alpha*w has the required linear bracket with
-its supplied G but fails top form/descent; the finite-row family retains
-higher defects and misses a required top coefficient. Both are differentiated
-in full. The n=5 witness gives J=5r^2/8, not the prescribed source. The
-(32,48) control has J_11=486r^4 and J_2(0)=-1683/8; the extreme-row control
-has J_2(0)=36(9tau-5), nonzero at BOTH roots of 6tau^2-5tau+324. These fail
-the actual full source premise, not an invented leading-coefficient test.
-Jacobian-zero compositions keep noncollapsed F and commuting modes until
-c0!=0 is invoked. The repeated cubic M=-u^3 admits a rational source and
-correctly escapes the squarefree obstruction. Abhyankar's pair has J=C,
-not the required low-degree constant-angular source. P=x+y^16,Q=y+P^2
-has J=1 but not the normalized coprime face/adapter data. Direct substitution
-transports each source defect by the nonzero chart determinant, so it
-cannot turn into a valid identity after a cover. K1/K2, effective (6,9),
-and H5's nonzero negative endpoint are retained as in sections 1,5,6.
+Completion F=r^8+alpha*w has the linear source but fails top/descent;
+the finite-row family misses a top coefficient and retains later defects.
+The n=5 witness gives J=5r^2/8. The (32,48) control gives J_11=486r^4,
+J_2(0)=-1683/8; the extreme-row defect 36(9tau-5) survives BOTH roots
+of 6tau^2-5tau+324. Full derivatives, not selected rows, are replayed.
+Compositions retain noncollapsed F and kernels until kappa!=0 is used.
+The full two-face H5 composition R^2+1,R^3 has f_11=-36u^19*delta^15
+and J=0: it correctly violates (10) when the nonzero source is removed.
+Repeated M=-u^3 has a rational source and is not falsely excluded.
+Abhyankar's pair has J=C, not the required constant-angular source;
+P=x+y^16,Q=y+P^2 has J=1 but lacks the normalized face/adapter data.
+An injective chart transports each defect by its nonzero determinant.
+K1/K2, the effective-index control and the compulsory H5 negative cover
+row remain. The new local theorem requires regular ACTUAL coefficients;
+rational completions in section 4 intentionally fail that hypothesis.
