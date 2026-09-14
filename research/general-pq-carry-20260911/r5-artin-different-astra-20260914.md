@@ -13,6 +13,8 @@ TERMINAL CLAIM: no such polynomial solution with bc!=0, every d>=3,
   both leading roots and both m=0 / m!=0 strata.
 ESTABLISHED: [R] sections 1-2, reviewed in [V], sub-results 1-3;
   the primitive-element representation includes all multiplicities.
+  Here: intrinsic different equality, exact slope defect, and the m=0
+  support budget with uniform exclusion of one-point support (AUTHOR PROOF).
 FIRST GAP: obtain a restriction from the full equation incompatible with
   the primitive-element representation. Intrinsic different lengths alone
   agree, rather than contradicting one another (Lemma 1).
@@ -162,6 +164,64 @@ and none divides by m. QED.
 A tempting stronger claim is false even abstractly: D=(y-1)^4(y-2)^2,
 U=(y-1)(y-2) has D|D'U but D does not divide U. Cancelling the
 different would silently replace (7) by the much stronger A^2|E.
+
+## 3. A second-order branch operator gives an actual exclusion
+
+**Theorem 3 (AUTHOR PROOF).** Assume m=0, bc!=0, the normalized jets,
+deg q=d>=3, deg A=2d and A|V. The slope and the high rows are NOT
+needed. Let k0=ord_0 q>=2, D=A/y, and write the nonzero-root
+multiplicities of D as e_1,...,e_s. Let s1 count its simple roots. Then
+
+    sum_i max(e_i-2,0) <= d+1-k0,
+    2s-s1 >= d+k0-2.                                        (9)
+
+In particular D cannot have one-point support, for ANY d>=3 and either
+leading root. More generally s>=ceil((d+k0-2)/2). This is a necessary
+support budget, not an exclusion of the multi-point sector.
+
+Proof. On the m=0 curve, every locally single-valued branch z=Z(y)
+parametrized by y=f(t), z=G(t) satisfies
+
+    T[Z]=0,
+    T=4y^2(3b-4cy)*d_y^2-6by*d_y+(6b-3cy).                  (10)
+
+Here G=-4bt-(16bc/3)t^3 and f=tG. To verify (10) without any
+existence assumption or finite-degree extrapolation, differentiate:
+
+    Z_y=3(4ct^2+1)/(2t(8ct^2+3)),
+    Z_yy=9(32c^2t^4+12ct^2+3)/(16bt^3(8ct^2+3)^3).
+
+Substitution of these expressions and y=f, Z=G in (10) gives zero
+identically. This is an identity of rational functions, so it holds on
+every regular branch and at both choices of the algebraic square roots.
+
+At a root alpha of D with e>=2, the primitive representation still
+holds: it uses only A|V, not E=0. Lemma 1 gives f'(beta)!=0. By (8),
+V_q(alpha,q(alpha))!=0. Hence the curve has a unique formal branch
+Z with Z(alpha)=q(alpha), and V(y,q(y)) is (q-Z) times a formal unit.
+The divisibility A|V yields ord_alpha(q-Z)>=e. Applying the order-two
+operator T shows ord_alpha T[q]>=max(e-2,0). No assertion is made
+about the e=1 or e=2 contributions, which are exactly zero in (9).
+
+The polynomial T[q] is nonzero: since q is monic its top coefficient is
+
+    [y^(d+1)]T[q]=-c(4d-1)(4d-3)!=0.
+
+Writing q=q_k*y^k0+... at zero gives
+
+    [y^k0]T[q]=6b(2k0-1)(k0-1)q_k!=0.
+
+Thus deg T[q]=d+1 and ord_0 T[q]=k0. The nonzero-root divisor
+prod_i(y-alpha_i)^max(e_i-2,0) divides T[q], proving (9) by degree.
+Finally sum max(e_i-2,0)=2d-1-2s+s1. One-point support would have
+s=1, s1=0 and require 2>=d+k0-2>=d, impossible for d>=3. QED.
+
+Equivalently the colength of (D',D'') in C[y]/(D) is at most
+ d+1-k0. This is a second-derivative refinement of the different, and
+uses the PARTICULAR quartic curve rather than only the isomorphism type.
+In particular a root of D has multiplicity at most d+3-k0. Repeated
+roots cannot lie over the critical value y=3b/(4c): the nonzero critical
+points of f have t^2=-3/(8c), and Lemma 1 forbids f'=0 there.
 
 ## First gap
 
