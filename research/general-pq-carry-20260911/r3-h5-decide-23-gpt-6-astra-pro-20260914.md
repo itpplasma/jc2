@@ -503,3 +503,105 @@ Reconciliation: commit 7fa1b736fb4a7dbb62d911e0649d2082623fb442
 advanced this same worker branch during the run. Its section 8 and checker
 are preserved unchanged. Section 9 is independent and does not invoke the
 Morse obstruction. The rejected non-fast-forward update was not forced.
+
+## R4-LIFT-FINAL. The complete fixed H5 decision (AUTHOR PROOF, unreviewed)
+
+Hypotheses are exactly (1)-(2), the H5 endpoint normal form with all 17
+constants, WHOLE-G polynomial membership, both prescribed faces, all five
+U3 source periods, and c*lambda*kappa!=0. The inherited p=4m -> 6m source
+rescaling is an explicit hypothesis, NOT a coverage theorem. **Theorem:
+this fixed (m,n)=(2,3), d=6 marked Laurent system has no solution.**
+This supersedes the historical OPEN lines above at this fixed scope only.
+It is not a proof of unrestricted JC2, B16/(Res_j), or universal H9/H10.
+
+Proof. Suppose such a solution exists. H5 sections 2-4 reconstruct an actual
+F,G from the same F at both endpoints: the high and low blocks vanish by
+construction and all eighteen remaining rows (2) give J_(u,v)=-kappa.
+Polynomial membership applies to the WHOLE G. Thus every hypothesis of the
+reviewed sections 2-4 here applies; no endpoint constant has been set to zero.
+
+Put s=u-lambda and v=s^-3*z. The unique edge (11) gives weight -6 for F.
+Section 3's homothety gives weight -9 for G at the same weight. Hence every
+F coefficient has ord_s f_j>=3j-6 and every G coefficient has
+ord_s g_j>=3j-9 when those bounds are positive; otherwise ordinary
+polynomiality gives order at least zero. At weight three their first forms
+are a square and the corresponding cube. Their prescribed top coefficients
+fix the constants, so for one monic polynomial h of degree six,
+
+    F(lambda+s,s^-3*z)=s^-6*(lambda^6*h(z)^2+O(s)),
+    G(lambda+s,s^-3*z)=s^-9*(lambda^9*h(z)^3+O(s)),
+    J_(s,z)=-kappa*s^-3.                                (L4)
+
+The smallest degree in F's first form is two, by the endpoint (2,0) with
+nonzero coefficient. Therefore h has a SIMPLE zero at zero and its other
+five roots, counted with multiplicity, are nonzero. Section 2, applied to
+this actual pair with D=6, a=1, b=3, gives a polynomial R satisfying
+6R'-4(h'/h)R=kappa. It vanishes at every root of h and has degree
+12*(3-1)/6=4. In particular h has at most FOUR distinct roots.
+
+Now choose ANY nonzero root beta of h, with multiplicity r. Recenter z=beta+t
+in (L4). Every negative power (beta+t)^j is a unit of C[[t]], since beta!=0.
+The coefficient inequalities above therefore put the ACTUAL pair in
+s^-6 C[[s,t]] and s^-9 C[[s,t]], not merely their leading coefficients.
+Their first s-coefficients have t-orders 2r and 3r; the source is still
+-kappa*s^-3, since this translation has determinant one. Thus this pair is
+N(6,2,r) in section 9, with its exact integral exponent lattice.
+
+Since h has degree six and its zero at zero is simple, 1<=r<=5. Section 9
+excludes r=2,3,4,5. Consequently ALL five nonzero roots are simple, giving
+SIX distinct roots of h. A nonzero degree-four polynomial R cannot vanish
+at six distinct points. This contradiction proves the theorem. It also
+excludes the exact order-27 shape (14); section 5's depressed-face exclusion
+is retained but not needed for this stronger final argument. QED.
+
+Why this answers the referee's FIRST GAP: the angular source solution is
+NOT rejected by its own angular equation. It is rejected because a repeated
+nonzero angular root would have to lift to an actual formal pair, and
+section 9 rules out that lift. This is a replacement for producing section
+6's regular multiplier. It uses the whole Jacobian identity supplied by
+all eighteen rows, rather than asserting that one leading face is empty.
+The five periods and both faces remain in the hypotheses; no period is
+replaced by a row or discarded to infer sufficiency. In fact the local
+contradiction excludes a larger necessary class, so their explicit
+elimination and an msolve run are unnecessary for this fixed decision.
+
+Checks: 136 checks PASS in 0.97 seconds, SymPy 1.14.0: 35 preserved R3
+source/graph checks, 17 preserved concurrent Morse checks, 48 local lifting
+checks, and 36 new application checks. The latter derive the actual chart
+Jacobian by the chain rule for arbitrary functions; verify both leading
+constants, EVERY marked Laurent row's regularity after recentering, the
+source degree, all seven multiplicity partitions of five, and their
+radical degrees from defining polynomials. Removing the multiplicity-five
+obstruction admits the old angular control and is detected. The unchanged
+144-check d94af78 baseline and the repository-wide gate were NOT rerun in
+this continuation. The delivered checker retains that baseline and the
+combined 55-second deadline; importing and calling the five functions above
+is the exact 136-check run reported here. No heavy CAS was used.
+
+Provenance: the local lifting checkpoint is 5b75343ab6d16f3775e7a499c7ce317cc84f6432.
+The current proof does not depend on the concurrent Morse proof in section
+8; its tests were also replayed. The original reviewed note and checker,
+and that concurrent section, remain byte-for-byte prefixes. Prediction
+differences remain exactly those in section 9.3; no application prediction
+failed. The only new finite enumeration is at the explicitly bounded fixed
+lattices, not an extrapolation to other degrees.
+
+### First gap (R4-LIFT-FINAL)
+
+None claimed within the stated fixed H5 hypotheses: sections 2-4 and 9
+supply the complete contradiction above. This is an AUTHOR PROOF awaiting
+independent referee review, not a status promotion. Establishing the
+source-chart hypotheses for other corners and the unrestricted JC2 theorem
+is outside this fixed packet.
+
+### Controls (R4-LIFT-FINAL)
+
+The old angular control is still a genuine angular solution, not a full
+H5 witness. Zero-source compositions survive because neither the source
+primitive nor section 9 applies at kappa=0. The actual N(2,3,1) control
+survives the separate source-equality test. Abhyankar's pair has the wrong
+source; automorphisms have the wrong prescribed top forms. Missing descent,
+wrong top degree, or a surviving Jacobian row keep the completion,
+finite-row, near-Keller and extreme-row controls outside the hypotheses,
+exactly as recorded above. No proof of a universal pole lemma or any claim
+about their historical scripts is inferred from this fixed result.

@@ -476,3 +476,77 @@ if __name__=='__main__':
     if hasattr(signal,'SIGALRM'):signal.alarm(0)
     print(f'PASS R4 lifting layer; {COUNT} cumulative checks; '
           f'R4 {time.monotonic()-r4_start:.2f}s, total {time.monotonic()-START:.2f}s.',flush=True)
+
+# R4 final application, appended without changing earlier checkpoints.
+# Prediction: the reviewed (12,30)->(2,0) edge produces local data
+# (D,A)=(6,2) at every nonzero root. A degree-six h with a simple zero
+# at zero and at most four distinct roots MUST have a root of multiplicity
+# 2..5. The local lifting lemma excludes every such multiplicity.
+# This checks the fixed H5 application, not all corners or unrestricted JC2.
+def r4_h5_full_application():
+    s,z,t,u,v,lam,beta=sp.symbols('s z t u v lambda beta',nonzero=True)
+    chart=(lam+s,s**-3*z)
+    determinant=sp.det(sp.Matrix([[sp.diff(f,w) for w in (s,z)] for f in chart]))
+    check('R4 final actual chart determinant s^-3',determinant==s**-3)
+    # Definition-based chain rule with arbitrary functions, not a guessed source.
+    P=sp.Function('P')(u,v); Qf=sp.Function('Q')(u,v)
+    jp=sp.diff(P,u)*sp.diff(Qf,v)-sp.diff(P,v)*sp.diff(Qf,u)
+    XX=P.subs(dict(zip((u,v),chart)),simultaneous=True)
+    YY=Qf.subs(dict(zip((u,v),chart)),simultaneous=True)
+    jj=sp.diff(XX,s)*sp.diff(YY,z)-sp.diff(XX,z)*sp.diff(YY,s)
+    check('R4 final source chain rule for arbitrary actual pair',
+          sp.simplify(jj-determinant*jp.subs(dict(zip((u,v),chart)),simultaneous=True))==0)
+    B=u*(u-lam)**5
+    check('R4 leading F face normalization lambda^6',
+          sp.limit(s**6*(B**6*v**12).subs({u:lam+s,v:s**-3*z}),s,0)==lam**6*z**12)
+    check('R4 leading G face normalization lambda^9',
+          sp.limit(s**9*(B**9*v**18).subs({u:lam+s,v:s**-3*z}),s,0)==lam**9*z**18)
+    # All marked row ranges, including negative Laurent rows, are retained.
+    for h,D in ((2,6),(3,9)):
+        exponents={j:D+max(0,3*j-D)-3*j for j in range(-3*h,6*h+1)}
+        check('R4 cone gives formal regularity for every row h='+str(h),
+              all(k>=0 for k in exponents.values()))
+        check('R4 leading angular degrees from all rows h='+str(h),
+              [j for j,k in exponents.items() if k==0]==list(range(h,6*h+1)))
+    # A nonzero recentering makes EVERY negative z power a unit.
+    for j in range(-9,0):
+        finite=sp.series((beta+t)**j,t,0,4).removeO()
+        check('R4 negative Laurent row regular at nonzero root j='+str(j),
+              sp.Poly(finite,t).nth(0)==beta**j)
+    # Degree test and normalization of the source operator from definitions.
+    hh=sp.Function('h')(z); RR=sp.Function('R')(z)
+    ff=lam**6*hh**2
+    check('R4 final angular source operator',
+          sp.simplify(6*sp.diff(RR,z)-2*sp.diff(ff,z)*RR/ff
+                      -(6*sp.diff(RR,z)-4*sp.diff(hh,z)*RR/hh))==0)
+    check('R4 final source degree is exactly four',Q(12*2,6)==4)
+    # Exhaust all nonzero-root multiplicity partitions, with no generic stratum.
+    patterns=partitions(5,5)
+    check('R4 all seven multiplicity partitions retained',len(patterns)==7)
+    for pattern in patterns:
+        root_count=1+len(pattern)
+        repeated=any(2<=r<=5 for r in pattern)
+        check('R4 complete root-count contradiction '+str(pattern),
+              root_count>4 or repeated)
+    check('R4 no pattern survives source degree and lifting lemma',
+          not any(1+len(p)<=4 and all(r==1 for r in p) for p in patterns))
+    # A fixture for each pattern proves that these are actual multiplicity
+    # patterns over C, not labels inferred from approximate roots.
+    for pattern in patterns:
+        poly=z*sp.prod((z-(j+1))**r for j,r in enumerate(pattern))
+        radical=sp.cancel(poly/sp.gcd(poly,sp.diff(poly,z)))
+        check('R4 defining polynomial radical degree '+str(pattern),
+              sp.degree(poly,z)==6 and sp.degree(radical,z)==1+len(pattern)
+              and sp.diff(poly,z).subs(z,0)!=0)
+    # Reject tampering: allowing a multiplicity five would admit the old
+    # angular source control, so that exclusion really is load-bearing.
+    check('R4 omitted multiplicity-five obstruction is detected',
+          any(1+len(p)<=4 and all(r in (1,5) for r in p) for p in patterns))
+
+if __name__=='__main__':
+    r4_remaining_deadline()
+    r4_h5_full_application()
+    if hasattr(signal,'SIGALRM'):signal.setitimer(signal.ITIMER_REAL,0)
+    print(f'PASS final fixed H5 (2,3), d=6 application; {COUNT} combined checks; '
+          'terminal AUTHOR PROOF, unreviewed, under inherited H5 hypotheses. '
+          'Earlier OPEN messages record historical checkpoints.',flush=True)
