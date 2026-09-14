@@ -3,7 +3,13 @@
 14 September 2026 (Opus worker, packet ggv-family-literal-chart; escalation of
 the Sonnet note `ggv-b16-translation-and-ode-sonnet-20260914.md`, commit
 3a858ef, whose Part A Finding 2 failed review). Status: **AUTHOR PROOF at the
-literal-chart scope** (complete argument, unreviewed): every operation of
+literal-chart scope**; reviewed 14 September (GPT Luna, max effort, own oracle
+for the C4 control and the all-j Diophantine step; log in
+`controller-uniform/reviews/ggv-family-opus.md`): CONDITIONAL-PASS with the
+hypotheses now written into the terminal claim and before S5 (q>p, p not
+dividing q, K = C, the audited corner and upper-face hypotheses); no gap inside
+that scope; status after review PROVED HERE at the literal-chart scope, no
+existence or nonexistence claim for the family. Original: every operation of
 GGV's proof of the family theorem is replayed on the literal pair through
 explicitly tracked coordinate changes whose effect on the chart data is
 computed; no existential automorphism (Proposition 4.7, Corollary 5.21,
@@ -18,10 +24,12 @@ upper-face transport section; audit record in
 reconstruction as PASS). Nothing here is promoted; JC2 and B!=16 stay OPEN.
 
 ```
-TERMINAL CLAIM: for an actual polynomial Keller pair in the literal
-  (alpha,beta)=(1,3) chart with p=4m, q=4n, gcd(m,n)=1, monic top forms
+TERMINAL CLAIM: for an actual polynomial Keller pair over K = C in the
+  literal (alpha,beta)=(1,3) chart with p=4m, q=4n, q>p, p does not
+  divide q, gcd(m,n)=1 (hence n>m>1), monic top forms
   (xy^3)^p,(xy^3)^q, rectangle, unique signed-strip endpoint and
-  [x^p y^(3p-1)]P=0 (the hypotheses of the literal-chart corner theorem),
+  [x^p y^(3p-1)]P=0 (the hypotheses of the literal-chart corner theorem,
+  including its audited corner and upper-face hypotheses (et1)-(et4)),
   there is j>=1 with (m,n)=(2j+1,3j+1) (repository order m<n), obtained by
   replaying GGV Section 8 on the literal pair through tracked changes of
   coordinates only.
@@ -172,6 +180,11 @@ but section 5 shows that the proofs use only the displayed ratio conditions,
 m,n>1 coprime, [P_0,Q_0] in K^x, and (et1)-(et4).
 
 ### 4.2 Proposition 8.1 (S5), quoted
+
+Hypotheses in force before S5 (made explicit at integration, from the review):
+q>p and p does not divide q give n>m>1 and m/n != 1; K = C; (et1)-(et4) and the
+ratio conditions hold for the flipped pair by section 4.1; [P,Q] in K^x. Nothing
+below uses gcd(m,n)=1 alone.
 
 > Proposition 8.1. The elements P_1:=phi_1(P_0), Q_1:=phi_1(Q_0) of L^(1),
 > phi_1(x)=x, phi_1(y)=y+lambda_1 x^-2, satisfy: (1)

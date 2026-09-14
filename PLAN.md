@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 10:40 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 11:00 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -60,9 +60,9 @@ Route (the corner machine). Every step is a theorem about one chart.
                     m=2, all odd n, PROVED HERE (audited); (3,4), (3,5)
                     PROVED HERE (audited, conditional on the inherited
                     inputs); m=3 all n and m>=4 OPEN (r-collapse); under
-                    r-collapse the m>=4 endgame is AUTHOR PROOF at leading
-                    order off an exact residual set whose main component
-                    is the family (2j+1,3j+1) (14 Sep, review pending)
+                    r-collapse the m>=4 endgame is PROVED HERE (reviewed
+                    14 Sep) at leading order off an exact residual set
+                    whose main component is the family (2j+1,3j+1)
     R6  Coverage: every counterexample of the corner lands in the chart
         (the bridge lemma).      d=4 PROVED HERE (audited), conditional on R5
                                  for every coprime (m,n): B>20 waits for H2
@@ -73,17 +73,21 @@ Route (the corner machine). Every step is a theorem about one chart.
 First milestone: gcd(deg P,deg Q)!=16 for every counterexample, i.e. GGV's
 B>20 (R5 for all coprime (m,n) at d=4 plus R6). Then B beyond the next
 corners, then the uniform theorem, then alpha>1.
-Narrowing in review (14 September): GGV's family theorem replayed on the
-literal chart with tracked coordinates only (AUTHOR PROOF, Opus, GPT Luna
-review running) gives (m,n)=(2j+1,3j+1), i.e. 3m-2n=1, for every pair of
-the literal-chart corner theorem; independently the general-m endgame
-(H2(ii), AUTHOR PROOF under r-collapse) stops exactly on that family. If
-both pass review, R5 at d=4 is needed only on the family: (3,4) done
-(audited, conditional), (5,7) excluded in the literature (GGHV 2022,
-max degree 112 < 125), (7,10) with chart degrees (112,160) the first
-open case, then (9,13), (11,16); "m=3 for all n" leaves the milestone
-path and the (3,5) exclusion becomes a control. Until then the full
-scope stands.
+Narrowing (14 September, both reviewed PASS with explicit hypotheses):
+GGV's family theorem replayed on the literal chart with tracked
+coordinates only (`ggv-family-literal-chart-opus-20260914.md`, PROVED
+HERE at the literal-chart scope) gives (m,n)=(2j+1,3j+1), i.e. 3m-2n=1,
+for every pair of the literal-chart corner theorem; independently the
+general-m leading-order endgame under r-collapse
+(`h2ii-general-m-endgame-opus-20260914.md`, PROVED HERE at its scope)
+stops exactly on that family. So R5 at d=4 is needed only on the family:
+(3,4) done (audited, conditional on the inherited chart inputs), (5,7)
+excluded in the literature (GGHV 2022, max degree 112 < 125; in this
+machine still to do), (7,10) with chart degrees (112,160) the first open
+case, then (9,13), (11,16). "m=3 for all n" is no longer on the milestone
+path; the (3,5) exclusion stands as a control. B16 on paper = r-collapse
+on the family (H2(i), chris) + the equality-order endgame on the family
+under r-collapse (H2(ii), chris); both in worker ladders now.
 
 ## 2. State by evidence class
 
@@ -130,16 +134,19 @@ AUTHOR PROOF, review pending:
   (`external-uniform-finite-tail-and-toric-chart-reduction.md`);
 - G0 and G1 obstruction records of 13 September (parked, section 7).
 
+PROVED HERE, independently reviewed 14 September (GPT Luna, max effort,
+logs in `controller-uniform/reviews/`, recorded in the reviews note):
+- the GGV family restriction (m,n)=(2j+1,3j+1) on the literal chart,
+  tracked replay of arXiv:1401.1784 Section 8
+  (`ggv-family-literal-chart-opus-20260914.md`, direct-ggv-family-literal-chart);
+- the general-m leading-order endgame under r-collapse with the exact
+  residual set R (`h2ii-general-m-endgame-opus-20260914.md`,
+  direct-h2ii-general-m-endgame-leading-order); its Sonnet predecessor's
+  Lemma 1 (exact depression identity) and Lemma 2 (tied coefficients
+  nonzero for all m, n) accepted as proved in full.
+
 In review (14 September; worker notes in chris worktrees, integrated to
 `main` with the review log when the review passes, not citable before):
-- GGV family restriction on the literal chart, tracked replay of
-  arXiv:1401.1784 Section 8 (`ggv-family-literal-chart-opus-20260914.md`,
-  AUTHOR PROOF, 51 checks);
-- general-m endgame under r-collapse, leading order, exact residual set
-  (`h2ii-general-m-endgame-opus-20260914.md`, AUTHOR PROOF conditional,
-  79 checks); its Sonnet predecessor's Lemma 1 (exact depression
-  identity) and Lemma 2 (tied coefficients nonzero for all m, n) were
-  accepted as proved in full by the review that failed the note;
 - GGV (3.8): the residue identity mu0 = mu2 A''(0)/6, mu3 mu0 = -mu1 mu2,
   the corrected third initial condition, d<=4 exact, d=5 all charts but
   one (`ggv-b16-ode-opus-20260914.md`, OPEN);
@@ -195,27 +202,31 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     stratum excluded; residual set R = {(m,4m-3), 3 not | m} u
     {(m,4m-8), m odd} u {(2j+1,3j+1), j>=2} u {(4i,6i-3), 3 not | i};
     (4,5), (4,7), (5,6), all m=6 closed; (5,7), (7,10) residual; first
-    gap = the equality-order endgame at row I_2 on R. Review running.
+    gap = the equality-order endgame at row I_2 on R. Reviewed
+    CONDITIONAL-PASS 11:00, integrated as PROVED HERE at its scope with
+    the integrality bridge inserted.
     (iii) GGV, Pro Mathematica 27 (2013), arXiv:1310.8249: Theorem 2
     (B=16 iff the ODE (3.8) has a solution with mu0 != 0) and Theorem 1
     (only (m,n)=(2j+1,3j+1)). Family theorem: Sonnet translation FAIL
     (its "does not transfer" finding was wrong: the literal-chart theorem
-    has a tracked route); Opus replay AUTHOR PROOF (section 2), review
-    running. ODE: Opus note (section 2) in review; a Sonnet worker
+    has a tracked route); Opus replay reviewed CONDITIONAL-PASS 11:00,
+    integrated as PROVED HERE at the literal-chart scope (section 2).
+    ODE: Opus note (section 2) in review; a Sonnet worker
     produces exact Nullstellensatz certificates for d=5 (open chart), 6
     and, on the cluster, 7, 8, and the dictionary d = deg q1 <-> (m,n)
     from GGV's construction.
-    Handoff to max (chris, 14 Sep 10:35, replaces 09:44): the d=4 chart
+    Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
-    (family replay, general-m endgame) stop on (2j+1,3j+1); both are in
-    review today. Plan accordingly: T10 with n=4 first (the family
-    member), n=5,7 as uniformity controls; H2(i) r-collapse after m=3 is
-    needed next for m=5 (n=7, literature-excluded, useful as a control
-    with a known answer) and m=7 (n=10, the first open case); every
-    r-collapse draft must pass the Abhyankar weight-(1,0) control
-    (AGENTS.md). Your two graph nodes on `max` are UNFROZEN in the new
-    gate; freeze them (`python3 scripts/gate.py --freeze`) in the chunk
-    that brings them to `main`.
+    (family replay, general-m endgame), both reviewed and on `main`,
+    stop on (2j+1,3j+1). T10: n=4 first (the family member), n=5,7 only
+    as uniformity controls. H2(i) is now on chris (worker ladders on
+    (5,7) and uniform in j); if you want a share, take the Lean track of
+    section 5 (the moment identities and triple root are frozen and
+    PROVED HERE; the residue lemma is on algebraic-analysis main) and the
+    Python replays. Every r-collapse draft must pass the Abhyankar
+    weight-(1,0) control (AGENTS.md). Your two graph nodes on `max` are
+    UNFROZEN in the new gate; freeze them (`python3 scripts/gate.py
+    --freeze`) in the chunk that brings them to `main`.
     General m at d=4. State on 14 September, 04:40:
     (i) r-collapse (deg_r F=m in the shifted chart): PROVED for m=2
         (audited) and for (3,4), (3,5) (audited, two-digit principal-pole

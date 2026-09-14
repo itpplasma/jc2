@@ -3,7 +3,15 @@
 14 September 2026 (Opus, packet h2ii-general-m-endgame, escalation from the Sonnet
 attempt `h2ii-general-m-endgame-sonnet-20260914.md`, cherry-picked as e1b274a; Luna
 review of that note read: FAIL on the terminal claim, Lemmas 1 and 2 accepted).
-**Terminal claim OPEN. AUTHOR PROOF (unreviewed) of the following, conditional on
+**Reviewed 14 September (GPT Luna, max effort, independent oracle from the
+definitions for m = 4, 5, 6; log in `controller-uniform/reviews/h2ii-opus.md`):
+CONDITIONAL-PASS under the hypotheses r-collapse, the audited root-projection,
+high-row and finite-moment inputs, and the claim restricted to coprime m < n outside
+R; the one requested repair, the tied-weight integrality bridge before (4.1), is
+inserted in section 4. Status after review: PROVED HERE at that scope; the
+equality-order endgame on R stays OPEN. Sections 1 to 6 proved; P6 is a finite
+cross-check, not the universal proof.** Terminal claim (emptiness on R) OPEN.
+Original header: AUTHOR PROOF of the following, conditional on
 r-collapse and the audited inputs named in the packet: for every m >= 4 and every n > m
 coprime to m OUTSIDE the residual set R of section 6, the residual system has no
 solution with kappa != 0. The residual set is named exactly (four one-parameter
@@ -199,6 +207,14 @@ Proof. Suppose they all vanish. By (3.2) for the loc quantities, I_(m-1)^loc = -
 I_(m-2)^loc = -m t_2^loc, and I_j^loc = -m t_(m-j)^loc - sum_(l<=m-j-2) t_l^loc psi(delta):
 induction on l = m-j gives t_1^loc = ... = t_(m-1)^loc = 0. By Lemma 4.4, F_loc = (z-c)^m;
 F_loc has no z^(m-1) term, so c = 0 and every delta_j = 0, contradicting J* != empty. QED
+
+Integrality bridge (added at integration, from the review): for every tied index
+d_i = (m-i) lambda = ord(D_i) is an integer, and every monomial of weighted degree W
+in the tied delta_i alone has v-exponent sum_i e_i d_i = lambda W; hence when lambda W
+is not an integer the corresponding local homogeneous polynomial is identically zero.
+Applied to W = n+m-j this turns Key Lemma 4.5 (some I_j^loc is nonzero) into: the
+nonzero I_j^loc occur only at indices with (n+m-j) lambda an integer, and there
+Corollary 4.3 identifies the coefficient at the bound.
 
 So there is a j in {1, ..., m-1} with (n+m-j) lambda an integer and
 

@@ -1,7 +1,11 @@
 # H2(ii) general-m endgame: the exact depression identity and the tied-coefficient
 # nonvanishing, for every m
 
-14 September 2026 (Sonnet, packet h2ii-general-m-endgame). **OPEN: two of the four
+14 September 2026 (Sonnet, packet h2ii-general-m-endgame). Reviewed 14 September
+(GPT Luna, log `controller-uniform/reviews/h2ii-sonnet.md`): FAIL for the terminal
+claim (the section 4 "global part" dominance sentence is unsupported for general m);
+Lemma 1 with its corollary and Lemma 2 accepted as PROVED IN FULL. Superseded by
+`h2ii-general-m-endgame-opus-20260914.md`. **OPEN: two of the four
 named sub-gaps are closed in full generality (every m>=3, every n), the other two
 are not attempted here; the terminal claim (residual emptiness for every m,n) is
 NOT proved.** Checker `check_h2ii_general_m_endgame.py`, 31 exact SymPy blocks,

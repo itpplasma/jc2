@@ -1,6 +1,12 @@
 # GGV's B=16 normal form: translation into the chart, and a direct attack on (3.8)
 
-14 September 2026 (Sonnet worker, packet GGV, H2(iii)). Status: **OPEN**, first
+14 September 2026 (Sonnet worker, packet GGV, H2(iii)). Reviewed 14 September
+(GPT Luna, log `controller-uniform/reviews/ggv-sonnet.md`): FAIL; Finding 2
+("the restriction does not transfer") is wrong as a status claim, the all-j
+claim was finite (repair: 3m-2n=1), and the section 3.4 square condition is
+tautological as printed; the degree table and the GGV quotations are OK.
+Superseded by `ggv-family-literal-chart-opus-20260914.md` (Part A) and
+`ggv-b16-ode-opus-20260914.md` (Part B). Status: **OPEN**, first
 gap named below. Nothing here promotes any repository status; Part A is
 arithmetic (PROVED HERE) plus one unresolved bridge (OPEN); Part B is
 QUOTED-CHECKED plus an independently-run, bounded, honestly-reported
