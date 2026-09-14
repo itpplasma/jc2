@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 07:29 (chris).
+Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 07:35 (chris).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -11,13 +11,16 @@ the earlier direct route is archived at
 inputs and keep their graph nodes.
 
 Branches: `main` is the merged truth; `chris` (controller and Chris) and
-`max` (Maximilian) both work sections 3 and 4. Every live H and T item
-names its default owner and its place in that lane's order (`AGENTS.md`,
-Roles and branches): `chris` owns the compute-heavy and non-Python runs
-(msolve, Singular, Macaulay2, Sage, Lean) and the blocker steps that need
-no run data or only such data; `max` owns the Python-only packages first,
-then the blocker steps fed by its own runs, and the heavy runs last. A
-lane claims an item by pushing its tag before starting and merges its
+`max` (Maximilian) both work sections 3, 4 and 5. Every live H, T and F
+item names its default owner and its priority in that lane (`AGENTS.md`,
+Roles and branches): `chris` owns the compute-heavy computer-algebra runs
+(msolve, Singular, Macaulay2, Sage) and the blocker steps that need no
+run data or only such data; `max` owns the Python-only packages first,
+the Lean items F-A to F-C right after T10 (both lanes have Lean; the
+formal shell must be ready when H2 lands), then the blocker steps fed by
+its own runs, and the heavy runs last. Parallel agents on independent
+items are desired in both lanes; the order is a priority, not a queue.
+A lane claims an item by pushing its tag before starting and merges its
 branch into `main` after the gates; the other lane merges `main` back
 before continuing. Promotion to PROVED HERE requires a reviewer who is
 not the author. Model policy: no autonomous frontier-model research lanes
@@ -183,12 +186,13 @@ each ends with a note, a checker, and a graph node at its evidence class.
 Nothing here changes a status of section 2. Alignment with the goal: T9
 and T10 feed H2, T3 feeds H4, T4 feeds H5, T2 feeds H6; T1 and T11 keep
 the audited results reproducible. Default owners follow the branches
-paragraph: max takes the Python-only packages in the order T10, T4,
-T3, T2, T11, T1 (Python replays), T7, then its blocker steps H2(i),
-H5(i), H4 per chart, H6 per family, and the heavy non-Python runs
-last; chris takes T9, the msolve parts of T1 and T4, the Lean items of
-section 5, and the blocker steps H2(ii), H3, H4 uniform, H6 uniform.
-Updated 14 September, 07:29.
+paragraph: max takes, with parallel agents, T10 first, then the Lean
+items F-A to F-C of section 5, then T4, T3, T2, T11, T1 (Python
+replays), T7, then its blocker steps H2(i), H5(i), H4 per chart, H6 per
+family, and the heavy computer-algebra runs last; chris takes T9, the
+msolve parts of T1 and T4, the blocker steps H2(ii), H3, H4 uniform, H6
+uniform, and F-D onward once H2 and H3 land.
+Updated 14 September, 07:35.
 
 T1. Owner: max for the Python replays, chris for the msolve replay.
     Certificate replays on a second machine: `solve_chart_system_two_three.py
@@ -271,7 +275,9 @@ T11. Owner: max.
 
 ## 5. Formalization track (jc2-formal, Palomar)
 
-Owner: chris (Lean and Lake are non-Python runs).
+Owner: max for F-A to F-C, second priority after T10, with parallel
+agents (both lanes have Lean; the formal shell must be ready when H2
+lands); chris from F-D on.
 
 State of `itpplasma/jc2-formal` (57cdecb, 13 September): direct route
 complete up to the single producer `jc2_of_mu_one_producer` (every Keller
@@ -301,7 +307,7 @@ is never touched. Every new theorem's axioms are recorded in
     F-A  JC2Formal/Corner/ChartSystem.lean: the cubic chart r=xy^3-cy,
          w=1/y as substitution on MvPolynomial (Fin 2) C, the Jacobian
          identity J_(r,w)=-kappa*w, the descent ring as a subalgebra, the
-         degree and w-depth bounds.               starts after T4/T5 data
+         degree and w-depth bounds.        starts now on the d=4 chart
     F-B  DROPPED 14 September (Gate F resolved): H1 is audited and its
          scope (m=2, every odd n) contains the (2,3), (2,5), (2,7) cases,
          so the certificates are no longer load-bearing. T5's identity
@@ -312,7 +318,7 @@ is never touched. Every new theorem's axioms are recorded in
     F-C  JC2Formal/Corner/GGVCorner.lean: the literal-chart corner theorem
          with GGV Theorem 7.11 and Propositions 5.20, 6.1(9) as EXACT
          interface hypotheses (Phase I literature boundary); Phase II
-         formalizes GGV's corner theory.  H1 reviewed; starts when H2 lands
+         formalizes GGV's corner theory.   shell now, Phase II after H2
     F-D  JC2Formal/Corner/UniformResidual.lean: H1, H2, H3 as proved.
     F-E  Front end and bridge lemma (Abhyankar-Moh inputs as interfaces),
          then the producer.                          starts after H3 and H5
