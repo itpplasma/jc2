@@ -14,6 +14,9 @@
 #   EXTRA_MSOLVE_FLAGS  extra flags appended verbatim to the msolve command
 #              line, e.g. "-g 2" to also print the reduced Groebner basis.
 #              Quote as one argument.
+#   SCP_TIMEOUT (environment, seconds, default 120): the scp deadline for the
+#              input; raise it for inputs above ~250 MB (measured ~2.3 MB/s
+#              through the ProxyJump; the T9 H10 corner inputs are 0.3-1 GB).
 #
 # Every job runs in the pre-built micromamba env "cas" (see cluster-howto.md)
 # and is named "jc2-<input stem>" per the job-name-prefix convention.
@@ -34,6 +37,7 @@ THREADS=$3
 TIME=${4:-12:00:00}
 MEM=${5:-200G}
 EXTRA_FLAGS=${6:-}
+SCP_TIMEOUT=${SCP_TIMEOUT:-120}
 
 case "$CLUSTER" in
   acluster|scluster) ;;
@@ -59,7 +63,7 @@ echo "[submit_msolve] cluster=$CLUSTER input=$BASENAME threads=$THREADS time=$TI
 timeout 30 ssh "${SSH_OPTS[@]}" "$CLUSTER" "mkdir -p $REMOTE_BASE/inputs $REMOTE_BASE/jobs" \
   || { echo "error: could not create remote directories on $CLUSTER (mkdir timed out or failed)" >&2; exit 1; }
 
-timeout 120 scp "${SCP_OPTS[@]}" "$INPUT" "$CLUSTER:$REMOTE_BASE/inputs/$BASENAME" \
+timeout "$SCP_TIMEOUT" scp "${SCP_OPTS[@]}" "$INPUT" "$CLUSTER:$REMOTE_BASE/inputs/$BASENAME" \
   || { echo "error: scp of $INPUT to $CLUSTER failed or timed out" >&2; exit 1; }
 
 SBATCH_SCRIPT=$(mktemp)
