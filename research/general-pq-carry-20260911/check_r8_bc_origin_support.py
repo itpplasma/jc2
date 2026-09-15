@@ -7,8 +7,9 @@ Predictions recorded before computation:
 * A/y has the universal coefficient recurrence in Theorem 1.
 * Its normalized coefficients alternate strictly in sign, with no zero.
 * A gap of weight 2d-j gives the stated NONZERO first failing row.
-* For two active drops 4<=r<s and 2k-1>=r, the mandatory interval has
-  a semigroup gap. This is tested exactly, not inferred from the scan.
+* For two active drops 4<=r<s, ONE OF THE FIRST THREE mandatory
+  weights is absent, with no extra k bound. Exact test, not extrapolation.
+* The concrete two-root d=12 high-row controls have squarefree A/y.
 These tests are regressions of the paper's uniform proofs. No Groebner
 basis, external CAS, network, or repository import is used. SIGALRM 55 s.
 """
@@ -127,6 +128,8 @@ for av in (S.Rational(-1,12),S.Rational(1,20)):
         if any(n-z in sem for z in drops): sem.add(n)
     check(f'complete high-row support, root {av}', all(AA.nth(j)==0 for j in range(1,2*dval+1) if 2*dval-j not in sem))
     check(f'weight-17 gap, root {av}', AA.nth(7)==0)
+    DP=AA.exquo(S.Poly(y,y))
+    check(f'many SIMPLE roots in high-row control, root {av}',S.gcd(DP,DP.diff()).degree()==0)
     check(f'high rows really vanish, root {av}', all(S.Poly(original_square(q,AA.as_expr(),0,bv,cv),y).nth(j)==0 for j in range(2*dval+1,4*dval+1)))
     check(f'bc open in exact control, root {av}', bv*cv != 0)
     check(f'control is NOT a full solution, root {av}', original_square(q,AA.as_expr(),0,bv,cv)!=0)
@@ -145,6 +148,17 @@ for rr in range(4,16):
             if n-rr in sem or n-ss in sem: sem.add(n)
         assert lo<=w<=hi and w<=F and w not in sem
 check('two-drop gap formula for all coprime 4<=r<=15, r<s<=24', True)
+
+# Stronger proof: at these three weights an s-multiplicity >=3 is too
+# large and multiplicity 2 leaves h=1,2,3, not divisible by r>=4.
+for rr in range(4,101):
+    for ss in range(rr+1,300):
+        hh=next(h for h in (1,2,3) if (2*ss+h)%rr not in (0,ss%rr))
+        w=2*ss+hh
+        assert all((w-j*ss)<0 or (w-j*ss)%rr!=0 for j in range(3))
+        assert w<3*ss
+check('THREE-WEIGHT obstruction, no gcd or k restriction, r=4..100',True)
+check('three-weight threshold r>=4 is genuine',all(any((n-j*4)>=0 and (n-j*4)%3==0 for j in range(n//4+1)) for n in (9,10,11)))
 
 for ss in range(2,40):
     lower=(2*ss+1)//3+1
