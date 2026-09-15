@@ -1,9 +1,9 @@
-# R8 terminal: the `ell0-3` overlap has a one-coordinate source cokernel
+# R8 terminal: the `ell0-3` overlap closes H5 A/B after the exact primary-row correction
 
 15 September 2026. GPT-5.6 Sol. **AUTHOR PROOF; independent review pending.**
 Branch: `worker/r8-jc2-terminal-adjoint-cokernel-gpt-5-6-sol-20260915`.
 
-## Scope and dependencies
+## Scope, dependencies, and correction history
 
 This note works at the literal H5 A/B scope and consumes, without promoting,
 the following review-pending worker results at exactly their written scopes:
@@ -11,21 +11,22 @@ the following review-pending worker results at exactly their written scopes:
 1. `r8-h10-six-overlap-transfer-gpt-6-astra-pro-20260916.md`: exact row
    dictionaries and the finite/polar source windows;
 2. `r8-h10-two-endpoint-source-primitives-gpt-6-astra-pro-20260916.md`:
-   the finite equation `3R'-2(H'/H)R=kappa` and the polar source order;
+   the finite equation `3R'-2(H'/H)R=kappa` and explicit A/B primitives;
 3. `r7-h10-critical-six-overlap-resonance-gpt-5-6-sol-20260915.md`:
-   classification of the rational polar homogeneous modes, collapse of all
-   products at fixed total order to one complete power, absence of odd modes,
-   and the critical normalization of the primary mode;
-4. `r8-terminal-first-source-mismatch-gpt-5-6-sol-20260915.md`: the first
-   finite source mismatch.
+   classification of the rational polar homogeneous modes, fixed-total-order
+   collapse, absence of odd modes, and the critical normalization of the
+   primary mode;
+4. `r8-terminal-first-source-mismatch-gpt-5-6-sol-20260915.md`.
 
 All zero coefficient strata and both family-A quadratic roots are retained.
-No fixed-degree computation, generic rank, or choice of a nonzero polynomial
-coordinate is used.
+No fixed-degree computation or generic rank inference is used.
 
-**Claim at this checkpoint.** Under those inherited H5 inputs, the surviving
-families A and B admit no completion with `kappa != 0`.  Family C is not
-reproved here.
+**Correction.** The first pushed version of this note incorrectly put the
+`f_1^3` term of the deficit-three primary resonance in the highest reversed
+coefficient. Its transformed degree is three, not four. The correction does
+NOT destroy the H5 contradiction: it changes the final source functional from
+`-kappa/9` to an explicit scalar `Omega_A` or `Omega_B`, proved nonzero
+uniformly below. The present file supersedes that draft.
 
 ## 1. Frozen arithmetic
 
@@ -38,223 +39,245 @@ Put
 The critical source direction is absorbed by the primary polar homogeneous
 mode
 
-    r4 * epsilon^(2E) * Fbar^rho,
-    m rho = K+2/3 =: p,                                   (2)
+    r4 * epsilon^(2E) * Fbar^varrho,
+    m varrho = K+2/3 =: p0,                               (2)
 
-where `r4=[z^4]R != 0` and `Fbar` is the same global first component in the
-polar chart.  Equation (2), including its scalar `r4`, is the exact critical
-normalization proved in the inherited resonance note.
+where `r4=[z^4]R !=0`. We study
 
-We now use the spectral row
+    ell3=ell0-3=6K+1.                                     (3)
 
-    ell3 := ell0-3 = 6K+1.                                (3)
+Its exact row parameters are
 
-Because `ell3` is odd and `ell3>h` on the A/B terminal range, its exact row
-parameters are
+    q3=3K+1,
+    v3=3ell3-3h,
+    D3=3E+4.                                               (4)
 
-    q3 = 3K+1,
-    v3 = 3 ell3-3h,
-    D3 = 3E+4.                                             (4)
+The finite window reconstructs `a_0,...,a_E`; the polar window reconstructs
+`a_(E-1),...,a_D3`. Hence the overlap is exactly
 
-The finite window reconstructs `a_0,...,a_E`.  The polar window through order
-`I` reconstructs
+    a_(E-1), a_E,                                         (5)
 
-    a_(D3-I),...,a_D3 = a_(E-1),...,a_D3.                 (5)
+and `a_E` occurs at reversed order
 
-Hence this row has exactly two common recovered coordinates:
+    D3-E=2E+4=I-1.                                        (6)
 
-    a_(E-1), a_E.                                         (6)
+Thus the direct polar source, which begins at order `I`, cannot enter `a_E`.
 
-For `a_E`, the reversed polar order is
+## 2. Finite value of `a_E`
 
-    D3-E = 2E+4 = I-1.                                    (7)
+After the inherited source-free subtraction the finite source term is
 
-This one-unit separation from the polar source order is the key point.
+    delta^E H^K R.                                        (7)
 
-## 2. Finite source value of `a_E`
+Set
 
-After the inherited local source-free subtraction, the finite source term is
+    c3=[z^ell3]H^K R.                                     (8)
 
-    delta^E H^K R.                                        (8)
-
-Let
-
-    c3 := [z^ell3] H^K R.                                 (9)
-
-In the finite row dictionary
+The row dictionary is
 
     F(delta)=(1+delta)^q3 A(delta),
-    A(delta)=sum a_r delta^r.
+    A(delta)=sum_r a_r delta^r.
 
-The source contribution (8) to this spectral row is `c3 delta^E`.  Therefore
-multiplication by `(1+delta)^(-q3)` gives
+Therefore the source contribution `c3 delta^E` gives
 
-    a_E^(fin)=c3.                                         (10)
+    a_E^(fin)=c3.                                         (9)
 
-The first-mismatch theorem gives exactly
+The first-inhomogeneous-coefficient theorem gives
 
-    c3 = r4 [z^ell3] H^p - kappa/9.                       (11)
+    c3=r4 [z^ell3]H^p0-kappa/9.                           (10)
 
-No family coefficient appears in the second summand.
+## 3. Correct primary polar contribution to `a_E`
 
-## 3. The primary polar mode has `a_E=r4[z^ell3]H^p`
+Write
 
-Write the top four spectral rows of the size-`m` first component as
+    f_j(epsilon)=[z^(6m-j)]Fbar,       j=0,1,2,3,
 
-    f_j(epsilon)=[z^(6m-j)] Fbar,       j=0,1,2,3.         (12)
+and let
 
-The exact row dictionary implies that, after the reverse Möbius transform,
-the highest finite-side coefficient of each `f_j` is the corresponding
-coefficient of `H^m`.  Concretely, put
+    A_j=[z^(6m-j)]H^m.                                    (11)
 
-    A1=[z^(6m-1)]H^m,
-    A2=[z^(6m-2)]H^m,
-    A3=[z^(6m-3)]H^m.                                     (13)
+For a size-m row of spectral deficit `j`, the reversed endpoint transform has
+maximum extra x-degree
 
-The coefficient of spectral deficit three in `Fbar^rho` is
+    d_j=j+floor(j/2),       x=epsilon/(1-epsilon).         (12)
 
-    rho f_0^(rho-1) f_3
-      + rho(rho-1) f_0^(rho-2) f_2 f_1
-      + binom(rho,3) f_0^(rho-3) f_1^3.                   (14)
+Thus
 
-Apply the reverse row transform for (3), multiply by the outer
-`epsilon^(2E)`, and remove the common `x^(2E)` where
-`x=epsilon/(1-epsilon)`.  Every term in (14) becomes a polynomial of degree
-at most four.  Its coefficient of degree four is, respectively,
+    d_1=1,       d_2=3,       d_3=4.                      (13)
 
-    rho A3,
-    rho(rho-1) A2 A1,
-    binom(rho,3) A1^3.                                    (15)
+The deficit-three coefficient of `Fbar^varrho` is
 
-All intermediate marked coefficients of `f_2,f_3` occur at lower polynomial
-degrees and therefore do not enter (15).  Summing (15) gives
+    varrho f0^(varrho-1) f3
+      +varrho(varrho-1) f0^(varrho-2) f2 f1
+      +binom(varrho,3) f0^(varrho-3) f1^3.                (14)
 
-    [z^(6m rho-3)] (H^m)^rho
-      = [z^ell3] H^p,                                    (16)
+After the common factor `x^(2E)` is removed, the three summands in (14) have
+maximum reversed degrees respectively
 
-because `m rho=p` and `6p=ell0`.
+    4,       3+1=4,       1+1+1=3.                       (15)
 
-Since `a_E` is exactly the coefficient of
+Consequently the coefficient `a_E`, which sits at degree four by (6), sees
+ONLY the first two summands. Their top coefficients are fixed by the finite
+face and equal
 
-    x^(D3-E)=x^(2E+4),                                    (17)
+    a_E^(primary)
+      =r4{varrho A3+varrho(varrho-1)A2 A1}.               (16)
 
-(14)--(16) prove that the normalized primary mode (2) contributes
+On the other hand, the ordinary fractional-power coefficient is
 
-    a_E^(primary)=r4 [z^ell3] H^p.                        (18)
+    [z^ell3]H^p0
+      =varrho A3+varrho(varrho-1)A2 A1
+         +binom(varrho,3)A1^3.                            (17)
 
-This statement is independent of every free intermediate marked row of
-`Fbar`.
+Equations (10),(16),(17) therefore give the finite-minus-primary discrepancy
 
-## 4. Every other allowed polar contribution has zero `a_E`
+    Omega := a_E^(fin)-a_E^(primary)
+       = r4 binom(varrho,3) A1^3-kappa/9.                 (18)
 
-We check the remaining possibilities from the inherited complete-resonance
-classification.
+All free intermediate marked coefficients occur below the maximum degrees in
+(15); they cannot change (16).
 
-### 4.1 New even resonance
+## 4. No other polar term reaches `a_E`
 
-The next independent rational homogeneous mode starts at order `2E+2` and has
-leading power
+The next independent rational homogeneous mode begins at order `2E+2` and
+has top spectral degree `ell0-2`. To reach `ell3` it uses spectral deficit one,
+whose reversed extra degree is at most one. Hence its total reversed degree is
+at most
 
-    Fbar^sigma,       m sigma = K+1/3.                    (19)
+    2E+3 < 2E+4,                                          (19)
 
-Its top spectral degree is `ell0-2`.  To reach row `ell3` it uses spectral
-deficit one, hence is proportional to
+so its `a_E` contribution is zero. All nonlinear products at that total order
+collapse to the same complete power by the inherited theorem. There is no
+independent odd mode. Modes beginning at order at least `2E+4` have top
+spectral degree at most `ell0-4` and do not reach row `ell3`.
 
-    epsilon^(2E+2) f_0^(sigma-1) f_1.                    (20)
+The direct polar source begins at order
 
-Under the same reverse Möbius transform, (20) is
+    I=2E+5,                                                (20)
 
-    x^(2E+2) times a polynomial of degree at most one.    (21)
+and the reverse transform never lowers the smallest x-power, so it also has
+zero `a_E` contribution.
 
-Thus its transformed degree is at most `2E+3`, strictly below (17), and
+Thus compatibility of the SAME global row forces
 
-    a_E^(new resonance)=0.                                (22)
+    Omega=0.                                               (21)
 
-All nonlinear products with the same total order collapse to this same power
-by the inherited fixed-total-order theorem, so (22) covers them as well.
-There is no independent odd mode.  Modes of total order at least `2E+4`
-have top spectral degree at most `ell0-4` and cannot reach row (3).
+It remains to show that (21) is impossible on A and B.
 
-### 4.2 Direct polar source
+## 5. Family B: explicit positive scalar
 
-The direct polar source starts at epsilon order
+Family B has
 
-    I=2E+5.                                                (23)
+    n=(5m-1)/2,       m>=3 odd,
+    H=z(z-beta)^5,
 
-The reverse transform cannot lower the smallest power of `x`: a term
-`epsilon^I` becomes `x^I` times a power series/polynomial in `1+x`.
-Since `a_E` is the coefficient at `x^(I-1)` by (7),
+and the inherited source primitive is
 
-    a_E^(direct polar source)=0.                           (24)
+    R_B=-kappa*z*(z-beta)*(14 beta^2-21 beta z+9z^2)/(14 beta^3).
 
-This is the row-theoretic refinement of the earlier observation that the
-polar source first has spectral degree `ell0-3`: it enters the *other* common
-coordinate `a_(E-1)`, one reverse order later than `a_E`.
+Hence
 
-### 4.3 Free marked first-component rows
+    A1=-5m beta,
+    r4=-9kappa/(14 beta^3),
+    varrho=(15m^2-24m+7)/(6m).                            (22)
 
-They already occur inside (14) and (20).  Section 3 shows that their
-contribution to the degree-four coefficient of the primary mode vanishes;
-section 4.1 shows that the new mode has total transformed degree at most
-three after removing `x^(2E)`.  Hence no independent free marked coefficient
-can change (18) at `a_E`.
+Substitution in (18) gives
 
-Thus (18) is the complete polar value of the common coordinate `a_E`.
+    Omega_B/kappa
+      =(5m-1) P_B(m)/224,                                 (23)
 
-## 5. Contradiction
+where
 
-The SAME global row must have the same recovered coefficient `a_E` from both
-ends.  Equations (10)--(11) and (18), together with section 4, give
+    P_B(m)=9375m^5-54375m^4+113250m^3
+           -101850m^2+37555m-4739.                        (24)
 
-    r4 [z^ell3]H^p - kappa/9
-       = r4 [z^ell3]H^p.                                  (25)
+Put `u=m-3>=0`. Then
 
-Therefore
+    P_B(u+3)=9375u^5+86250u^4+304500u^3
+             +512400u^2+408580u+122776,                   (25)
 
-    kappa=0,                                               (26)
+whose coefficients are all strictly positive. Therefore
 
-contrary to the nonzero-source hypothesis.
+    Omega_B !=0                                           (26)
+
+for every permitted odd `m>=3`.
+
+## 6. Family A: both quadratic roots simultaneously
+
+Family A has
+
+    n=4m-1,       m>=2,
+    H=z(z-beta)^4(z-b beta),
+    2b^2-5b+5=0.                                          (27)
+
+The inherited primitive gives
+
+    A1=-m(4+b) beta,
+    r4=kappa(2b-7)/(10 beta^3),
+    varrho=(12m^2-18m+5)/(3m).                            (28)
+
+Reduce (18) modulo `2b^2-5b+5`. One obtains exactly
+
+    Omega_A/kappa = (A_m b+B_m)/60,                       (29)
+
+with
+
+    A_m=6912m^6-36288m^5+71712m^4-66528m^3
+        +29880m^2-6300m+500,
+
+    B_m=38592m^6-202608m^5+400392m^4-371448m^3
+        +166830m^2-35175m+2785.                           (30)
+
+Put `u=m-2>=0`. Then
+
+    A_(u+2)=6912u^6+46656u^5+123552u^4+161568u^3
+            +107640u^2+33732u+3740,
+
+    B_(u+2)=38592u^6+260496u^5+689832u^4+902088u^3
+            +600990u^2+188337u+20875.                     (31)
+
+Thus `A_m>0` and `B_m>0` for every `m>=2`. The two quadratic roots are
+
+    b=(5 +/- i sqrt(15))/4,                               (32)
+
+so
+
+    Re(A_m b+B_m)=5A_m/4+B_m>0.                           (33)
+
+Therefore neither quadratic root can make (29) vanish:
+
+    Omega_A !=0                                           (34)
+
+uniformly on both family-A embeddings.
+
+## 7. H5 A/B closure
+
+Equations (21), (26), and (34) contradict `kappa!=0` on both infinite
+families.
 
 **Theorem (H5 A/B terminal closure, AUTHOR PROOF).** Under the inherited
-literal H5 marked embedding, complete-resonance classification and exact
-source-primitive theorems listed above, neither family
+literal H5 marked embedding, complete-resonance classification, exact endpoint
+transfer and source-primitive theorems listed above, neither
 
     A: n=4m-1,
     B: 2n=5m-1
 
-admits a complete polynomial solution with `kappa != 0`.
+admits a complete polynomial solution with nonzero source.
 
-The proof is uniform in `m,n`, retains both family-A roots, and does not use
-the family equations after the prior classification has placed the solution
-on A or B.  Combined with the separately reviewed family-C closure, this
+The proof is symbolic in `m`, retains both A roots, and uses no finite-degree
+extrapolation. Combined with the separately reviewed family-C theorem, it
 would close the three-family H5 terminal endgame after independent review of
-the dependencies and this note.
+this note and its review-pending dependencies.
 
-It is **not** an unrestricted JC2 proof: the universal H6/H9/H10 atlas still
-requires transport of this one-coordinate cokernel, or an analogous
-source-order calculation, through every routed terminal chart.
+It is **not** unrestricted JC2. General H6 terminals have nontrivial deck
+characters and different opposite support; those are addressed separately by
+the source-lag reduction on this branch.
 
-## 6. Why the earlier no-go result is not contradicted
+## 8. Relation to the earlier critical-row no-go
 
-The critical row `ell0` is exactly resonant, and `ell0-1` is automatically
-compatible.  The finite source remains homogeneous also in `ell0-2`; that
-row is where the next even resonance first appears.  The source becomes
-inhomogeneous only in `ell0-3`, by (11).  At precisely that row, the common
-coordinate `a_E` is seen from the polar side at order `I-1`, before the direct
-polar source at order `I`.  The earlier no-go theorem stopped before this
-source-asymmetric overlap.
-
-## First gap toward unrestricted JC2
-
-Extract the invariant content of (7), (11), (22), (24) in a general H6
-terminal adapter.  The required universal statement is:
-
-> at the first spectral row where the finite source primitive departs from
-> its primary homogeneous mode, one common recovered coefficient is still
-> one polar order earlier than the direct opposite source, while every new
-> rational homogeneous resonance has strictly smaller reverse degree.
-
-If this survives the general H9/H10 adapter arithmetic, the same
-one-coordinate cokernel closes every routed positive/negative terminal
-system.  If not, the exact failed inequality identifies the remaining
-universal cases.
+There is no contradiction with the theorem that the critical six-overlap row
+is exactly resonant. The critical source is absorbed by the primary mode; the
+next row is automatic. At deficit three the inhomogeneous finite source first
+appears. The primary mode still almost absorbs it, but the exact transformed
+degree bookkeeping leaves the nonzero scalar (18). That scalar is the first
+actual source cokernel on the H5 A/B families.
