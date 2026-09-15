@@ -1,8 +1,9 @@
 # Global defect normalization as an étale pullback of the cusp normalization
 
-Status: AUTHOR PROOF, unreviewed. Decision: INVENT A NEW PATH inside fallback D.
-This is a global theorem for the SAME polynomial defect. It does not by itself
-exclude the terminal positive contact.
+Status: AUTHOR PROOF, unreviewed. The normalization theorem below survives
+hostile review. A stronger compactification inference from an earlier version
+is RETRACTED in sections 2--3.
+Decision: retain this theorem as a global control; do not use it as positive-contact exclusion.
 
 ## 1. Exact normalization theorem
 
@@ -28,9 +29,9 @@ and define
 
     pi:C_tilde -> A^1_s                                  (5)
 
-is étale. Thus the normalization of the global defect curve has NO finite
-ramification over the cusp parameter `s` at any point which remains in the
-affine normalized curve.
+is étale. Thus the normalization of the global defect curve has no
+ramification over the cusp parameter at any point which remains in the affine
+normalized curve.
 
 Proof. The polynomial map
 
@@ -45,89 +46,77 @@ Then (4) is exactly the fibre product
     C_tilde=A^2_(x,y) x_(A^2_(u,v)) A^1_s.              (8)
 
 Étaleness is preserved by arbitrary base change, hence (5) is étale. In
-particular `C_tilde` is regular and therefore normal.
+particular `C_tilde` is regular and normal.
 
-The map to (3) is finite: `s` satisfies the monic equation `s^m-P=0`, and
-(4) is a quotient of the resulting finite algebra. It is generically an
-isomorphism on every one-dimensional component. Indeed away from `s=0` the
-cusp normalization (7) is an isomorphism onto the smooth locus of
-`v^m-Lambda*u^n=0`; equivalently, if `a*m+b*n=1`, then on that locus
+The map to (3) is finite: `s` satisfies the monic equation `s^m-P=0`. It is
+generically an isomorphism on every one-dimensional component. Away from
+`s=0`, the cusp normalization (7) is an isomorphism onto the smooth locus of
+`v^m-Lambda*u^n=0`; equivalently, if `a*m+b*n=1`, then there
 
     s = mu^(-b) P^a Q^b                                 (9)
 
 in the function field. Every curve component meets this locus: a component
-contained in `P=Q=0` would be contained in a fibre of the étale morphism
-(6), but an étale morphism is quasi-finite and its fibres are zero-dimensional.
+contained in `P=Q=0` would lie in a fibre of the étale morphism (6), whose
+fibres are zero-dimensional.
 
-It remains only to know that (3) is reduced. Compute in the basis `dP,dQ`,
-which is a basis of differentials because (1) is a unit:
+It remains to know that (3) is reduced. Since `dP,dQ` form a basis of
+differentials,
 
     dDelta=m Q^(m-1)dQ-Lambda*n P^(n-1)dP.              (10)
 
-Thus `dDelta=0` implies `P=Q=0`. That locus is zero-dimensional by the same
-quasi-finiteness argument. If Delta had a repeated irreducible factor, its
-generic divisor point would satisfy `dDelta=0`, impossible. Hence (3) is
-reduced. A finite birational map from the normal curve (4) to the reduced
-curve (3) is its normalization, component by component. QED.
+Thus `dDelta=0` implies `P=Q=0`, a zero-dimensional locus. A repeated
+irreducible factor of Delta would force `dDelta=0` at its generic divisor
+point, impossible. Hence (3) is reduced. A finite birational map from the
+normal curve (4) to the reduced curve (3) is its normalization component by
+component. QED.
 
-No rational whole-contact factorization has been assumed: (4) is constructed
-from the ORIGINAL global P,Q and the ONE global Delta.
+No rational whole-contact factorization is assumed: (4) is constructed from
+the original global P,Q and the one global Delta.
 
-## 2. Consequence for every compactified defect component
+## 2. Correct compactification consequence
 
-Let `X` be a connected component of `C_tilde`, with function field K_X.
-Normalize `P^1_s` in K_X and complete to the corresponding smooth projective
-curve `Xbar`. The induced map
+Let X be a connected component of C_tilde and extend its nonconstant étale map
+`pi:X->A^1_s` to the finite map on the smooth projective completion
 
-    pibar:Xbar -> P^1_s                                  (11)
+    pibar:Xbar -> P^1_s.                                 (11)
 
-is finite. Since (5) is étale, every ramified point of (11) lies in the
-boundary `Xbar\X`.
+Since pi is étale, every ramification POINT of (11) which lies over a finite
+s-value belongs to the boundary `Xbar\X`. This is the exact conclusion.
 
-The image `pi(X)` is a nonempty Zariski-open subset of `A^1`: étale maps are
-open and a nonconstant component map of curves is dominant. Hence
+**RETRACTED stronger inference.** An earlier version claimed that every finite
+branch VALUE of (11) must be omitted by pi(X). This is false for nonproper
+étale maps: a removed ramified point and a retained unramified point may lie
+over the same finite target value.
 
-    S_X=A^1\pi(X)                                       (12)
+Exact countercontrol (also independently found on R10-07):
 
-is finite. Every finite branch value of (11) belongs to `S_X`; the only other
-possible branch value is infinity. Equivalently, finite ramification of the
-function-field extension is possible only at a finite cusp parameter value
-which is actually OMITTED by this affine normalized component.
+    X=A^1_z \ {1,-1},
+    pi(z)=z^3-3z.
 
-This isolates the exact global escape mechanism. The terminal H9 contact is a
-boundary valuation with P,Q polar, hence `s` polar and its target value in
-(11) is infinity. Its ramification is therefore compatible with Theorem 16.1
-unless the complete marks separately rule out the necessary punctures or
-infinity ramification.
+The derivative is `3(z^2-1)`, so pi is étale on X. It is nevertheless
+surjective: over -2 the removed double point z=1 is accompanied by the retained
+simple point z=-2, and over 2 the removed double point z=-1 is accompanied by
+z=2. Thus compactification ramification at a removed finite point does not
+imply omission of its branch value.
 
-## 3. Unit reformulation of omitted finite cusp values
+Consequently neither surjectivity of pi nor absence of omitted finite values
+allows one to delete finite compactification ramification without controlling
+ALL points in the fibre.
 
-For `a in k`, the following are equivalent on a connected affine component X:
+## 3. Unit statement, only when omission is independently known
 
-1. `a` is omitted from `pi(X)`;
-2. `s-a` has no zero on X;
-3. `s-a` is a unit in `O(X)`.
-
-The equivalence of 2 and 3 is the Nullstellensatz for the finitely generated
-reduced k-algebra `O(X)`. Thus every finite branch value needed to compensate
-boundary ramification appears algebraically as a NONCONSTANT UNIT of the
-normalization algebra (4).
-
-This is a sharper fallback-D target than a local contact factorization:
-prove from the exact H6/U1 source marks that the relevant normalized defect
-component has no such nonconstant units, or obtain a degree/ramification
-contradiction after retaining them. Merely knowing constant Jacobian cannot
-supply that conclusion; open curves such as `A^1\{a}` have precisely these
-units.
+For a finite value a, if it is independently proved that `a notin pi(X)`, then
+`s-a` has no zero on X and is a unit in O(X), and conversely. This elementary
+unit equivalence remains true. Theorem 16.1 itself does NOT prove such an
+omitted value exists.
 
 ## 4. Exact evidence boundary
 
-Theorem 16.1 is global and all-strata: repeated terminal roots, coefficient
-zero strata and both opposite-face beta cases do not enter its proof. It uses
-only the original polynomial pair, nonzero constant Jacobian and the single
-global defect (2).
+The normalization/base-change theorem is global and all-strata. It uses only
+the original polynomial pair, nonzero constant Jacobian and the single global
+defect. It does not prove a finite puncture, nonproper value, irreducibility,
+properness, a degree bound, or terminal-contact impossibility.
 
-It does NOT prove that `pi(X)=A^1`, that X is an affine line, that the compact
-cover has only one point at infinity, or that terminal H9 ramification is
-impossible. Those are the remaining normalization-route obligations. Claiming
-any of them from étaleness alone would be false.
+Any future compactification argument must retain complete fibres above every
+finite cusp value. The marked-incidence route does this automatically and is
+the active continuation.
