@@ -588,6 +588,17 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     rows R_(2d..3d-2) form a regular sequence and each later row has
     maximal rank. The uniform B16 theorem is therefore exactly
     (CI_d) + (MR_d) for every d >= 4 (round-7 addendum 3).
+    Round-7 (Res_j) structure lanes (16 Sep, one joint Opus review,
+    CONDITIONAL-PASS, node r7-resj-structure-lanes-author-proofs promoted
+    at scope): the Macaulay inverse system of I_d is exactly
+    parametrized for every d >= 4 (no weight bound); the exact d = 4
+    invariants (Betti (1,5,8,4), type 4, not Gorenstein); the two-layer
+    degeneration in_nu(I_d) = (c^2, E_d, c J_d) for every d; the raw-row
+    leading monomials are NEVER zero-dimensional, so no uniform raw-row
+    Groebner recipe exists (a dead end for R8-1 route (a) in its naive
+    form: the regular sequence must be exhibited after a change of
+    generators, or by the Koszul/degeneration route). Nothing proves
+    (CI_d) or (MR_d) at any d >= 5.
     Round 7 ingested (15 Sep 23:30): twenty-two worker branches merged
     as AUTHOR PROOF records under seven umbrella nodes
     (r7-resj-structure-lanes-author-proofs, r7-route-b-lanes-author-proofs,
