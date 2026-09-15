@@ -492,14 +492,27 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     m = c = 0 with 2 ord_0 q > deg q; the cyclic bound 4k + r - 1 <= 2d).
     Still open: support gcd 1 or 2, m != 0 with d or 2d in Gamma, all
     of bc != 0, the cyclic m = c = 0 profiles inside (16). Both routes
-    now work the same GGV-side finite system. R5-2 (Artin/different,
+    now work the same GGV-side finite system. Route A continuation
+    (00f84a5, a checkpoint without checker; Opus CONDITIONAL-PASS with
+    the uniform claims UNSUPPORTED; merged into the same node): the
+    m != 0 all-contact exclusion (same as Route B), a reduction of the
+    cyclic three-term profiles; the asserted all-d identities hold at
+    the referee's finite instances only. R5-2 (Artin/different,
     24e6e39, Opus CONDITIONAL-PASS, 73-check oracle, merged as
     direct-resj-bc-nonzero-different-budget): on bc != 0 the different
     of C[y]/(D) in both presentations gives a new necessary condition at
     repeated roots (q(alpha) - alpha q'(alpha) != 0) and, for m = 0, an
     annihilating operator T for the curve V = 0 with the budget
     sum max(e_i - 2, 0) <= d + 1 - k0 (one-point support impossible);
-    m != 0 untouched; squarefree D untouched. R5-1 (mixed-contact
+    m != 0 untouched; squarefree D untouched. R6-2 (65468c3, Opus
+    CONDITIONAL-PASS, 53-check oracle, merged as
+    direct-resj-bc-nonzero-multiplicity-budget): a third-order
+    annihilator on the quartic gives, for m != 0 from A | V alone, the
+    budget sum max(e_i - 3, 0) <= d + 3, so bounded-support strata (at
+    most s distinct roots of A) are EMPTY for d >= 3s + 4 uniformly in
+    d; one-point support excluded at every d >= 3 with the char-0
+    certificates; the squarefree / many-point sector is what remains
+    of bc != 0. R5-1 (mixed-contact
     divisor, 6419046, Opus CONDITIONAL-PASS, 492-check oracle, merged as
     direct-resj-mixed-divisor-two-locations-excluded): on c = 0, b != 0
     every mixed divisor with exactly TWO distinct nonzero root locations
@@ -512,7 +525,13 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     at m = 0, the m != 0 resonant budget, and the d = 48 CONTROL: the
     local data + budgets + polynomial A do NOT imply E = 0 at large d
     (E fails only at the y^6 row), so the moment approach must use the
-    higher origin rows of E (addendum sent to the round-6 lane). R5-3 (symbolic miner,
+    higher origin rows of E (addendum sent to the round-6 lane).
+    R6-1 astra run (fa57824, Opus CONDITIONAL-PASS, merged as
+    direct-resj-mixed-divisor-degree-bounds-and-crt-counterfamilies):
+    full-system degree bounds for arbitrary mixed divisors and, for
+    every d >= 11, explicit CRT counterfamilies satisfying the
+    presentation (9) + polynomial A with E != 0, so the T9 "P-rigidity"
+    heuristic is FALSE at large d; nothing excluded. R5-3 (symbolic miner,
     ea47fe4, Opus CONDITIONAL-PASS, 65-check oracle, merged as
     direct-resj-miner-exact-presentation-and-b-cubed): the exact
     descending presentation of (C_d) for every d with unit divisors and
@@ -520,7 +539,12 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     ideal at j = 2, b^3 (not b^2) at j = 3 (exact) and j = 4, 5
     (modular), the full-row-rank cubic mechanism impossible for
     j = 7..30, a rank-two module presentation with a cubic target; no
-    uniform recurrence found; first undecided case j = 6 (d = 7).
+    uniform recurrence found; first undecided case j = 6 (d = 7). R6-3
+    continuation (d7e7d06, Opus CONDITIONAL-PASS, merged into the same
+    node): at b = c = 0 the only solution is q = y^d, A = lambda y^(2d)
+    for every d (so rad(I_d + (b,c)) = (q, c)); B_d finite over
+    K_d[B, C]; the homogeneous cofactor equivalence for b^N in I_d;
+    corollary: a uniform V(I_d) = {0} proves (Res_j) outright.
     T9 (evening, t9-route-b-sector-cas-fixed-d): by char-0 msolve both
     open sectors are EMPTY at every fixed d computed (c = 0: d = 5..8
     at m = 0, d = 5..7 at m != 0; bc != 0: d = 3..7 both strata, d = 8
@@ -530,7 +554,17 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     d-only contradiction from the different (the two presentations
     are the same algebra). So (Res_j) holds through j = 7 by exact
     fixed computations (j <= 5 with j = 4, 5 cofactors pending);
-    the uniform statement is what is left. Round-4 prompts on slopbox target exactly these two
+    the uniform statement is what is left.
+    T9 (15 Sep, t9-resj-ideal-primary-socle-weights): on the miner's
+    exact presentation the residual ideal I_d is (q,c)-PRIMARY of finite
+    colength at d = 4..7 (socle weights 14, 21, 30, 39; the counting
+    bound s(d) >= g(d) is exact for every d), so the least N with
+    b^N in I_d is 3, 3, 3, 4 and grows without bound: the b^3 pattern
+    breaks at d = 7 and no fixed-exponent uniform certificate exists;
+    (Res_6) at d = 7 is exact (b^4 in I_7). The uniform theorem to aim
+    at is therefore "the weighted-homogeneous rows have only the
+    trivial common zero" (finite colength), not a module membership
+    with fixed exponent (addendum to the round-6 lanes). Round-4 prompts on slopbox target exactly these two
     sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
@@ -826,6 +860,19 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
     is a classification, not an exclusion, and leaves the FIRST GAP
     (AS as a hypothesis) unchanged. H9 OPEN; the F-only formulation is
     dead by the reconnaissance; the F+G mechanism is the next attempt.
+    Status (chris, 15 Sep 12:00): the worker's route-(b) sections 9-12
+    (recovered from a corrupted staged delivery; checker suffix not
+    recoverable) passed a third Opus review (CONDITIONAL-PASS, 27
+    checks) and are merged: Theorem 5, the simple-root source gap for
+    every W and coprime (m,n) (a universal obstruction on the complete
+    pair); the exit graphs uniform in (m,n) at the H5 shape; Theorem 6,
+    a second independent proof of the H5 emptiness with fewer
+    hypotheses; Theorem 7, at the H5 shape every kappa != 0 solution
+    satisfies n = 4m-1, 2n = 5m-1 or n = 3m-1 (necessary conditions; the
+    "exceptional families" of the external summary live HERE, not in
+    H10); section 12.2 specifies the finite probes at (2,5), (2,7),
+    (3,7), which the T9 lane is building. H9 itself OPEN: no Theorem-5
+    germ or exit graph is constructed for a general marked corner.
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.
@@ -875,10 +922,28 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     tower valid on every corner (a > 1 included), a vacuous first
     post-source test, F-data passing all periods, and a reformulation of
     the complete membership problem. No exceptional-family statement
-    (n = 4m-1 / 2n = 5m-1) exists in any note despite an external
-    summary claiming it; the H10 gap is unchanged: impose G, the
+    (n = 4m-1 / 2n = 5m-1) exists in any H10 note (they are H9's
+    (R4.9), Theorem 7); the H10 gap is unchanged: impose G, the
     negative block and the shared infinity equation on the atlas
     (two-endpoint compatibility, round-6 prompt R6-4).
+    Status (chris, 15 Sep 15:00, R6-4): the astra two-endpoint note
+    (bd86a12, Opus CONDITIONAL-PASS, 81-check oracle, merged as
+    direct-h10-two-endpoint-windows-force-constant-jacobian): at the H5
+    shape for every coprime (m,n), the two homogeneous endpoint windows
+    plus polynomial descent force a CONSTANT Jacobian, so universal H10
+    at that shape is the FINITE compatibility problem: the exact system
+    (18) (both faces with the same H and c, both windows, kappa != 0)
+    must be empty on each (R4.9) family. Its emptiness is OPEN (nothing
+    computed); the every-corner version is unsupported. Round-7 prompt
+    R7-5; the T9 probes (2,5), (2,7), (3,7) are the calibration.
+    Status (chris, 15 Sep 14:00): the worker's tip 8f7ae15 ("uniform
+    H5 exclusion outside two degree families", a connector checkpoint
+    without checker) reviewed FAIL by Opus (18-check oracle): the only
+    verifiable content restates H9's (R4.6)/(R4.9); the removal of the
+    third family n = 3m-1 by an "inner recursion" has no definition,
+    no equation and no checker anywhere; NOT merged (review kept as
+    controller-uniform/reviews/r3-h10-universal-endgame-astra-opus-5-FAIL.md,
+    branch archived as a tag). H9 Theorem 7's three families stand.
 
 ## 4. Technical work packages (owner per item)
 
@@ -1338,7 +1403,13 @@ Published boundary: GGV B>=16 with B=16 or B>20 (J. Algebra 2017); Moh
 deg<=100, Nguyen 2025 deg<=104 (total degree); GGHV 2022 (arXiv:2204.14178)
 discards every degree pair with maximum below 125 except (72,108), whose
 surviving chart shape is (2,7,8,12); mu>=5 (Orevkov, Domrina); no
-published exclusion of any B=16 shape. Package T6
+published exclusion of any B=16 shape. Round-6 literature audits (15 Sep,
+two independent frontier runs, `r6-b16-literature-gpt-6-astra-pro-20260915.md`
+and `-audit-`): NO APPLICABLE THEOREM LOCATED through 15 September 2026;
+GGHV 2022 (Theorem 2.1: max degree >= 125 or (72,108)) covers exactly
+j = 1, 2 of the family (48j+16 < 125); GGV's ODE assertion is explicitly a
+conjecture; the old intersection-number equality became an inequality; no
+result eliminates every j. B16 is open in the literature. Package T6
 (`literature-monomial-jacobian-20260914.md`): there is no classification
 of plane pairs with a monomial Jacobian (every Keller pair pulled back by a
 monomial map has one); the fractional-power literature (generalized Magnus
