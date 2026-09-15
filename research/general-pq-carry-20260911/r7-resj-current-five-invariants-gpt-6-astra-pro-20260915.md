@@ -7,9 +7,9 @@ of the full A_d. No full finite-colength or B16 claim is made.
 
 Intended branch: `worker/r7-resj-hilbert-betti-gpt-6-astra-pro-20260915`.
 Companion theorem: `r7-resj-euler-current-structure-gpt-6-astra-pro-20260915.md`.
-No existing repository note, checker, PLAN, graph, main or max is edited.
-Local commits are delivery checkpoints only; no GitHub write action was
-exposed in this session, and no remote push is asserted.
+Delivered on `worker/r7-resj-hilbert-betti-gpt-6-astra-pro-20260915`
+via the GitHub connector. No PLAN, graph, main/max edit, or status promotion
+is asserted.
 
     TERMINAL CLAIM: structural explanation of full finite colength.
     ESTABLISHED: companion Theorem 1, the exact Euler-current ideal.
