@@ -86,6 +86,7 @@ def laurent_table(expr: sp.Expr, variables=(t,z)) -> dict[tuple[int,...],sp.Expr
 def affine_decode(P: sp.Expr, support: Iterable[Pair], A: sp.Expr,
                   L=1, C=1, H=1, R=1, delta=0) -> dict[Pair,sp.Expr]:
     support=list(support)
+    C=sp.sympify(C)
     inv=sp.expand(t**(-delta)*P.subs(z,(x-A)/(L*t**R)))
     rows=laurent_table(inv,(x,t))
     return {(i,j):sp.cancel(rows.get((i,-H*j),0)/C**j) for i,j in support}
