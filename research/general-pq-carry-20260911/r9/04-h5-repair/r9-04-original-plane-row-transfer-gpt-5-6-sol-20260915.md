@@ -1,6 +1,6 @@
 # R9-04: original-plane derivation of the H5 row transfer
 
-Status: PROVED HERE at the literal H5 marked-support scope. This is a row-coordinate lemma only; it does not yet assert A/B emptiness.
+Status: **AUTHOR PROOF; independent review pending** at the literal H5 marked-support scope. This is a row-coordinate lemma only; it does not yet assert A/B emptiness.
 
 Base main: `2eee20e8262c66033c8242ba76061f175d71436d`.
 
