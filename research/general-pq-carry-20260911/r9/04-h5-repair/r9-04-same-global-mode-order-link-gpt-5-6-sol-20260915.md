@@ -1,6 +1,6 @@
 # R9-04: same-global-mode order link and finite nuisance collapse
 
-Status: PROVED HERE. This note closes the possible normalization ambiguity between the finite and polar endpoints: source-free complete modes are never chosen independently.
+Status: **AUTHOR PROOF; independent review pending**. This note closes the possible normalization ambiguity between the finite and polar endpoints: source-free complete modes are never chosen independently.
 
 ## 1. One algebraic complete mode, two endpoint expansions
 
