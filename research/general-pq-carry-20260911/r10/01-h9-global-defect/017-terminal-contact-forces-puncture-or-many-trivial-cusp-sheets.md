@@ -1,89 +1,75 @@
-# Terminal contact in the radial cover and restriction to the original defect normalization
+# Terminal contact valuation in the radial cover: corrected original-field consequence
 
-Status: AUTHOR PROOF for the corrected statements below; the earlier version's
-root-counting conclusion is **RETRACTED**. Independent review pending.
-Decision: PIVOT within normalization fallback D after an adversarial cover audit.
+Status: AUTHOR PROOF for section 1 only; all compactification-surjectivity
+conclusions from earlier versions are **RETRACTED**. Independent review pending.
+Decision: PIVOT back to the marked incidence after hostile multi-sheet control.
 
-## 1. Compactification lemma (unchanged)
+## 1. What a terminal B-root really gives
 
-Let `X` be a connected component of the normalized global defect curve from
-`016-global-defect-normalization-as-etale-cusp-pullback.md`. Let
-
-    pi:X -> A^1_s
-
-be its étale cusp-parameter map, and extend it to the finite map
-
-    pibar:Xbar -> P^1_s
-
-of degree `d` on the smooth projective completion.
-
-**Lemma 17.1.** If `pi(X)=A^1`, then `d=1`, `Xbar=P^1`, and `X=A^1` with pi
-an isomorphism.
-
-Proof. There is no finite ramification. If the points over infinity have
-indices `e_1,...,e_r`, then `sum e_i=d` and the total ramification is `d-r`.
-Riemann--Hurwitz gives
-
-    2g(Xbar)-2=-2d+(d-r)=-d-r.
-
-Since the left side is at least `-2` and `d,r>=1`, one gets `d=r=1,g=0`.
-QED.
-
-## 2. What a terminal B-root really gives
-
-In the ACTUAL radial cover write
+In the actual radial cover write
 
     F=h(z)t^(mD)+lower,
     G=k(z)t^(nD)+lower,
     Delta=t^(mnD)(B(z)+lower powers of t^-1),
 
-with `B=k^m-Lambda*h^n`, `(B,B')=(1)`. For any root alpha of B, putting
+with `B=k^m-Lambda*h^n` and `(B,B')=(1)`. For any root alpha of B, putting
 `tau=t^-1` gives a unique formal branch
 
     z=alpha+O(tau).
 
-Also `h(alpha),k(alpha)` are nonzero, and for the global cusp parameter s
-satisfying `F=s^m,G=mu*s^n` one has in THIS radial-cover valuation w
+The contact Bezout identity implies `h(alpha),k(alpha)` are nonzero. For the
+global cusp parameter s on the normalization, `F=s^m,G=mu*s^n`, so in this
+radial-cover valuation w
 
-    w(s)=-D,       w(y)=H>0.
+    w(s)=-D,       w(y)=H>0.                             (1)
 
-Let v be the restriction of w to the original source function field, normalized
-as a discrete valuation, and let `e_chart>=1` be its ramification index in the
-radial cover. Since s and y belong to the original function field,
+Let v be the normalized restriction of w to the original source function
+field and let `e_chart>=1` be its ramification index in the radial cover.
+Because s and y belong to the original field,
 
-    v(s)=-D/e_chart,       v(y)=H/e_chart.
+    v(s)=-D/e_chart,       v(y)=H/e_chart.               (2)
 
-In particular `e_chart` divides both D and H; the restricted valuation is an
-actual boundary point of the original global defect normalization over
-`s=infinity`, with positive pole order of s and positive zero order of y.
+Thus every selected terminal B-root produces a genuine original boundary
+valuation of the global defect normalization at which s has a pole and y has
+a zero. This statement survives deck identifications; distinct radial roots
+are NOT asserted to restrict to distinct original valuations.
 
-This conclusion is all that is needed downstream.
+## 2. RETRACTED root-counting inference
 
-## 3. RETRACTED inference from the earlier version
+The earlier version claimed that all `deg B` roots give distinct original
+boundary points of pole order D. False: the radial chart is a finite field
+cover and deck/ramification orbits can identify roots downstairs. Therefore
+no geometric-degree sum may count the roots before quotienting by the actual
+cover.
 
-The earlier version incorrectly asserted that the distinct roots of B give
-`I=deg B` distinct boundary points of the ORIGINAL defect normalization, each
-with ramification index D. This is not justified: the radial chart is a finite
-field cover of the original plane. Deck/ramification orbits can identify
-several radial B-root valuations after restriction, and the normalized pole
-order downstairs is `D/e_chart`, not D.
+## 3. RETRACTED surjective-etale compactification lemma
 
-This is exactly the cover-bookkeeping issue already warned about by the R8
-contact-degree-budget note. Therefore the earlier many-sheet dichotomy and any
-numerical consequence obtained by summing all B-roots on the original plane
-must not be used.
+The earlier version also claimed
 
-## 4. Correct qualitative consequence
+    pi:X->A^1 etale and pi(X)=A^1  ==>  X=A^1.          (FALSE)
 
-For EACH radial terminal B-root, its restricted original valuation supplies
-at least one connected component X and one point p at infinity satisfying
+Counterexample:
 
-    ord_p(s)<0,       ord_p(y)>0.
+    X=A^1_z \ {1,-1},       pi=z^3-3z.
 
-If that component had `pi(X)=A^1`, Lemma 17.1 would make X=A^1_s and p its
-unique infinity point. The next note uses the positive order of y to exclude
-that possibility. This argument needs only one restricted valuation and is
-immune to identifications among different B-roots.
+The derivative is `3(z^2-1)`, so pi is étale on X, yet it is surjective. The
+removed ramified point z=1 over -2 is accompanied by the retained simple point
+z=-2; similarly z=-1 over 2 is accompanied by z=2. Thus a finite branch value
+of the compactification need not be omitted by the affine étale component.
 
-No root count, geometric-degree lower bound, irreducibility or distinctness of
-original valuations is claimed here.
+Hence (1)--(2) do NOT imply a finite puncture/nonproper target value. A
+compensating pole of y or a removed ramification point can lie over a finite
+s-value also attained by another sheet.
+
+## 4. Exact surviving boundary statement
+
+On the projective completion of the original normalization component, the
+point supplied by (2) contributes a positive zero of y and a pole of s.
+The divisor of the nonzero rational function y therefore has compensating
+poles elsewhere. Their target s-values and companion points are unrestricted
+by the present theorem.
+
+This literal divisor datum is the whole surviving normalization consequence.
+A universal contradiction must control the complete fibres or return to the
+full marked source incidence. No finite-puncture, degree-one-sheet,
+nonproper-value, irreducibility or geometric-degree conclusion is retained.
