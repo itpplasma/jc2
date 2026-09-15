@@ -520,7 +520,13 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     at m = 0, the m != 0 resonant budget, and the d = 48 CONTROL: the
     local data + budgets + polynomial A do NOT imply E = 0 at large d
     (E fails only at the y^6 row), so the moment approach must use the
-    higher origin rows of E (addendum sent to the round-6 lane). R5-3 (symbolic miner,
+    higher origin rows of E (addendum sent to the round-6 lane).
+    R6-1 astra run (fa57824, Opus CONDITIONAL-PASS, merged as
+    direct-resj-mixed-divisor-degree-bounds-and-crt-counterfamilies):
+    full-system degree bounds for arbitrary mixed divisors and, for
+    every d >= 11, explicit CRT counterfamilies satisfying the
+    presentation (9) + polynomial A with E != 0, so the T9 "P-rigidity"
+    heuristic is FALSE at large d; nothing excluded. R5-3 (symbolic miner,
     ea47fe4, Opus CONDITIONAL-PASS, 65-check oracle, merged as
     direct-resj-miner-exact-presentation-and-b-cubed): the exact
     descending presentation of (C_d) for every d with unit divisors and
@@ -906,10 +912,20 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     tower valid on every corner (a > 1 included), a vacuous first
     post-source test, F-data passing all periods, and a reformulation of
     the complete membership problem. No exceptional-family statement
-    (n = 4m-1 / 2n = 5m-1) exists in any note despite an external
-    summary claiming it; the H10 gap is unchanged: impose G, the
+    (n = 4m-1 / 2n = 5m-1) exists in any H10 note (they are H9's
+    (R4.9), Theorem 7); the H10 gap is unchanged: impose G, the
     negative block and the shared infinity equation on the atlas
     (two-endpoint compatibility, round-6 prompt R6-4).
+    Status (chris, 15 Sep 15:00, R6-4): the astra two-endpoint note
+    (bd86a12, Opus CONDITIONAL-PASS, 81-check oracle, merged as
+    direct-h10-two-endpoint-windows-force-constant-jacobian): at the H5
+    shape for every coprime (m,n), the two homogeneous endpoint windows
+    plus polynomial descent force a CONSTANT Jacobian, so universal H10
+    at that shape is the FINITE compatibility problem: the exact system
+    (18) (both faces with the same H and c, both windows, kappa != 0)
+    must be empty on each (R4.9) family. Its emptiness is OPEN (nothing
+    computed); the every-corner version is unsupported. Round-7 prompt
+    R7-5; the T9 probes (2,5), (2,7), (3,7) are the calibration.
     Status (chris, 15 Sep 14:00): the worker's tip 8f7ae15 ("uniform
     H5 exclusion outside two degree families", a connector checkpoint
     without checker) reviewed FAIL by Opus (18-check oracle): the only
