@@ -73,10 +73,10 @@ There is a unique polynomial of that least degree. It is
 
 All solutions in this character are
 
- E_(r,d,M)(z)+z^d*(z^r-1)^M*B(z^r), B in C[z^r].         (7)
+ E_(r,d,M)(z)+z^d*(z^r-1)^M*B_0(z^r), B_0 in C[X].      (7)
 
-In (7), equivalently write B_0(z^r) with B_0 an arbitrary one-variable
-polynomial; the notation means no additional independent character.
+Here B_0 is an arbitrary polynomial in one indeterminate X, evaluated
+at X=z^r; no additional independent character is introduced.
 
 Proof. Character (4) is equivalent to E=z^d A(z^r) for a polynomial A:
 compare monomial exponents modulo r. At z=1 put w=z^r-1. It is a local
