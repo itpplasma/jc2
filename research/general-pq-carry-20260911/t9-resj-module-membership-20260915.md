@@ -23,7 +23,12 @@ miner's files are imported only for the comparison P1; python-flint
 0.9.0, exact `fmpq_mpoly` arithmetic; 21 PASS in 25 s). Larger cases are
 recorded transcripts (section 7) with hashes; cluster jobs through
 `controller-uniform/cas-pipeline/slurm/submit_cas_job.sh` (new sibling of
-`submit_msolve.sh`, same conventions).
+`submit_msolve.sh`, same conventions). Update 15 September (later the
+same day): the cluster jobs 21750701 (d = 7 exact certificate) and
+21750702 (d = 8 Groebner basis) have finished and are recorded below;
+the d = 7 cells are now EXACT, the d = 8 rows filled (modular); the
+least powers of every VARIABLE and the socle monomials are in the
+companion note `t9-resj-variable-powers-20260915.md`.
 
     TERMINAL CLAIM (of the miner, tested here at fixed d): the cubic
       target (14) lies in the S-module (13), i.e. b^3 in I_d, at d = 7,
@@ -54,7 +59,7 @@ P3 b^3 in (13) at j = 6, d = 7. OUTCOME: FALSE. Modulo three primes
    (30071 by Singular/M2 GB at both roots; 4611686018427388073 at both
    embeddings; 4611686018427388039 on the Q-doubled system) the weight-39
    system has rank 2379 < 2433 rows and adjoining b^3 raises it to 2380.
-   Exact certificate: section 7 (cluster job, see status there).
+   Exact certificate: section 7 (cluster job 21750701, finished: EXACT).
 P4 The cofactors are not unique and the minimal row support is not the
    full row set. OUTCOME: TRUE at d = 4, 5, 6 (section 5), but the
    explanation is the one in section 4: every minimal support already
@@ -118,12 +123,12 @@ deficiency) is labelled MODULAR.
 | 6 | 3 | 33 | 603 x 776 | 603 = rows | 603 | in | EXACT | full row rank |
 | 7 | 1 | 13 | 67 x 0 | 0 | 1 | not in | EXACT | weight |
 | 7 | 2 | 26 | 591 x 160 | 160 | 161 | not in | EXACT | kernel certificate, support 321, 1964 bits, sha256 5ef52a78... |
-| 7 | 3 | 39 | 2433 x 2487 | 2379 | 2380 | **not in** | MODULAR (3 primes, each at both roots: 30071 by Singular GB, two 62-bit primes by rank); exact certificate: cluster job 21750701, section 7 | rank deficiency 54 at both embeddings |
+| 7 | 3 | 39 | 2433 x 2487 | 2379 | 2380 | **not in** | EXACT: kernel certificate (cluster job 21750701, section 7), support 4759 doubled rows, height 99119 bits, sha256 e6aa40b2dc4f6e7a040fdd52a2c8e2e1a27d97346078b1f2d713859630abfd01; pre-screened modulo 3 primes at both roots | rank deficiency 54 at both embeddings |
 | 7 | 4 | 52 | 6930 x 13212 | (not built) | | **in** | EXACT | HF_K(t) = 0 for all t >= 40: full row rank at weights 40..46 (L2), so the whole weight-52 component is in I_7 |
 | 8 | 1 | 15 | 124 x 0 | 0 | 1 | not in | EXACT | weight |
 | 8 | 2 | 30 | 1597 x 315 | 315 | 316 | not in | EXACT | kernel certificate, support 631, 2285 bits, sha256 2bbe3fe1... |
-| 8 | 3 | 45 | 8644 x 7099 | 6858 | 6859 | not in | MODULAR (p = 4611686018427388081, both embeddings) | HF_p(45) = 1786; rows exceed columns by 1545, so HF_K(45) >= 1545 exactly |
-| 8 | 4 | 60 | 30687 x 50655 | (not built) | | open | | needs the socle weight of I_8 (cluster job 21750702) |
+| 8 | 3 | 45 | 8644 x 7099 | 6858 | 6859 | not in | MODULAR (p = 4611686018427388081, both embeddings; and mod 30071 by the Singular GB, job 21750702) | HF_p(45) = 1786; rows exceed columns by 1545, so HF_K(45) >= 1545 exactly |
+| 8 | 4 | 60 | 30687 x 50655 | (not built) | | **in** | MODULAR (Singular GB mod 30071, root +, job 21750702: b^4, b^5, b^6 in, b^3 out); EXACT as soon as the weights 50..57 are spanned (job 21750755 of the companion note: weight 50 full, 51..57 running at writing) | s(8) = 49 mod p, 60 > 49 |
 
 Modular ranks use the first prime above 2^62 at which w^2 - 3d splits
 (4611686018427388081, ...073, ...039, ...073, ...081 for d = 4..8). One
@@ -137,9 +142,9 @@ integers; their SHA256 digests are recorded in the checker (`RECORDED`).
 
 **Answer to the controller's question (j = 6, d = 7).** No power below
 b^4 lies in I_7 or in the module (13): b and b^2 are excluded exactly,
-b^3 is excluded modulo three independent primes at both roots (30071 by
-Groebner bases, two 62-bit primes by rank; the exact certificate is the
-running cluster job), and b^4 lies in I_7 exactly,
+b^3 is excluded EXACTLY by the cluster kernel certificate (job 21750701,
+after the pre-screen modulo three independent primes at both roots), and
+b^4 lies in I_7 exactly,
 at both roots, because I_7 contains every element of weight >= 40. The
 least exponent at d = 7 is 4, not 3. The miner's "b^3 belongs" pattern of
 j = 3, 4, 5 does not continue.
@@ -156,8 +161,8 @@ the d weights above the socle make the socle weight exact.
 | 4 | 0 | 66 | 14 | 2 | EXACT (q2^7 not in I_4 by kernel certificate; weights 15..18 full) | 2 | 0 |
 | 5 | 0 | 338 | 21 | 6 | EXACT (q3^7 not in I_5; weights 22..26 full) | 25 | 0 |
 | 6 | 0 | 1709 | 30 | 1 | EXACT (q3^2 q4^6 not in I_6; weights 31..36 full) | 124 | 0 |
-| 7 | 0 | 8621 | 39 | 54 | upper bound EXACT (weights 40..46 full); lower bound MODULAR until job 21750701 | 431 | 54 |
-| 8 | pending (job 21750702) | pending | >= 48 EXACT (counting, section 6) | | pending | >= 1282 (counting) | 1786 (mod p), >= 1545 (counting) |
+| 7 | 0 | 8621 | 39 | 54 | EXACT (weights 40..46 full; b^3 of weight 39 outside I_7 by the exact certificate of job 21750701) | 431 | 54 |
+| 8 | 0 (mod 30071, job 21750702) | 43133 (mod p) | 49 (mod p; >= 48 EXACT by counting; <= 49 EXACT once job 21750755 spans 50..57) | 468 | modular | 1282 (mod p) = the counting value | 1786 (mod p), >= 1545 (counting) |
 
 Hilbert functions mod 30071 (weights 0..s):
 
@@ -167,11 +172,16 @@ Hilbert functions mod 30071 (weights 0..s):
          120 121 109 100 80 61 29 1
     d=7: 1 1 2 3 5 7 10 14 19 25 33 42 54 67 83 101 122 145 171 199 230 262
          296 330 365 399 431 460 485 504 516 519 512 493 460 413 349 269 170 54
+    d=8: (job 21750702 printed the socle data only: dim 0, vdim 43133, socle
+         weight 49, HF(49) = 468, std 1521 s; the full list mod 30071 comes
+         from job 21750756 of the companion note, and mod the 62-bit prime
+         from jobs 21750753/4, recorded there)
 
 Consequences, all at fixed d:
 
 1. Over K the residual locus V(I_d) is the origin alone for d = 4..7
-   (HF_K(t) = 0 for large t), at both roots. In particular the terminal
+   (HF_K(t) = 0 for large t), at both roots; at d = 8 modulo 30071 (dim 0,
+   colength 43133), exactly once the weights 50..57 are spanned. In particular the terminal
    claim b = 0 on V(I_d) holds trivially at these d, and the only content
    of a certificate "b^N in I_d" is the exponent N.
 2. b^N in I_d as soon as N(2d-1) > s(d): d = 4, 5, 6 give N = 3 because
@@ -188,6 +198,11 @@ Consequences, all at fixed d:
    the rows R_e are not of maximal rank; at d = 7, weight 39, the rank
    is 2379 = 2433 - 54 = 2487 - 108. The socle weight exceeds the last
    weight g(d) with rows > cols by 0, 0, 1, 1 for d = 4, 5, 6, 7.
+   (Companion note, section 7: the deviation starts at weight 4d+3 with
+   1, 2, 5, 9, 17, 28, ... and is exactly the Koszul-syzygy count of a
+   GENERIC sequence of the row weights; the whole Hilbert function
+   equals the truncated Froberg series at every computed weight,
+   d = 4..9, which predicts s(d) = 14, 21, 30, 39, 49, 61, 74, ... .)
 
 ## 5. Cofactors, minimal row supports, and the c^2 coefficient
 
@@ -264,7 +279,7 @@ EXACTLY and for every d,
 | 5 | 21 | 6 | 2.33 | 3 | 21 EXACT | 3 EXACT |
 | 6 | 29 | 24 | 2.64 | 3 | 30 EXACT | 3 EXACT |
 | 7 | 38 | 99 | 2.92 | 3 | 39 (<= 39 EXACT, = 39 modular) | 4 (b^4 in EXACT; b^3 out modular) |
-| 8 | 48 | 256 | 3.20 | 4 | >= 48 EXACT | >= 4 (b^3 out modular, b^2 out EXACT) |
+| 8 | 48 | 256 | 3.20 | 4 | 49 modular (>= 48 EXACT) | 4 modular (b^3 out mod p at both embeddings and mod 30071; b^4 in mod 30071; b^2 out EXACT) |
 | 9 | 58 | 2133 | 3.41 | 4 | >= 58 EXACT | >= 4 conjectured |
 | 10 | 70 | 1276 | 3.68 | 4 | >= 70 EXACT | |
 | 12 | 94 | 111105 | 4.09 | 5 | >= 94 EXACT | |
@@ -291,6 +306,15 @@ C3  (from C2 and s >= g) the least exponent N(d) satisfies
     component is then not contained in I_d); whether some other,
     b-specific identity could still put b^N in I_d for such d is exactly
     what the d = 7, N = 3 and d = 8, N = 3 computations exclude modulo p.
+
+Refinement (companion note `t9-resj-variable-powers-20260915.md`,
+section 7, conjecture C8): HF(S[c]/I_d) equals, at every computed weight
+for d = 4..9, the truncated Froberg series
+|prod_(e=2d)^(4d-4)(1-z^e) / ((1-z^d) prod_(r=1)^(d-2)(1-z^r))| of a
+generic sequence of the row weights; its truncation point gives s(d)
+exactly (14, 21, 30, 39, 49, 61, 74, 88, 102 for d = 4..12, the
+colengths 66, 338, 1709, 8621, 43133 as sums), so C1 becomes an exact
+conjectural law and delta(d) = 0, 0, 1, 1, 1, 3, 4, 6, 8.
 
 What this means for the miner's programme: the rank-two module (13) is
 correct and useful, but its cubic target (14) is not the right object.
@@ -331,9 +355,9 @@ Cluster jobs (acluster, sbatch via `submit_cas_job.sh`, bundle digests):
 
 | job | bundle sha256 | command | limits | status at writing |
 |:--|:--|:--|:--|:--|
-| 21750701 | dd0361ba1b6079ef676422c54adfd9ab0beee1aeba87d8b5cfd378ef7deec99e | `python t9_resj_cluster_job.py cert --d 7 --N 3` | 8 h, 48 G, 2 cpus | running; result in `~/jc2-scratch/jobs/t9-resj-d7cert-21750701/run.log`, vector `t9_resj_d7_N3_kernel_vector.json.gz` |
-| 21750702 | c40efddb8f46c7594f46ee77f03396f0e15dd100eb12d387c6ed5ae773221a06 | `Singular -q t9_resj_d8_modp_p.sing` (root +, p = 30071) | 48 h, 96 G | running; gives dim, vdim, s(8), HF(s), b^3..b^6 mod p |
-| 21750703 | 7eb7229107d93cc04d97d1a2e4b4058066f1b1946e8220205293492d9a50b1b6 | `Singular -q t9_resj_d9_modp_p.sing` (root +, p = 30071) | 96 h, 180 G | running; same outputs at d = 9 |
+| 21750701 | dd0361ba1b6079ef676422c54adfd9ab0beee1aeba87d8b5cfd378ef7deec99e | `python t9_resj_cluster_job.py cert --d 7 --N 3` | 8 h, 48 G, 2 cpus | FINISHED (17 min, 5.3 GB): ranks 2379 / 2380 of 2433 at both embeddings mod ...073; pivot structure 122 s, Dixon 4758 x 4758 567 s, verification 230 s; `CERTIFICATE d=7 N=3: NOT-IN-EXACT, rank 2379, support 4759, height 99119 bits, sha256 e6aa40b2dc4f6e7a040fdd52a2c8e2e1a27d97346078b1f2d713859630abfd01`; vector `~/jc2-scratch/jobs/t9-resj-d7cert-21750701/t9_resj_d7_N3_kernel_vector.json.gz` (134 MB, sha256 c889cfd392aedcf9c267a804a6d834a40ad589d70cf19b3dcb88eb2ef449754b, not committed) |
+| 21750702 | c40efddb8f46c7594f46ee77f03396f0e15dd100eb12d387c6ed5ae773221a06 | `Singular -q t9_resj_d8_modp_p.sing` (root +, p = 30071) | 48 h, 96 G | FINISHED (37 min, 0.75 GB; std 1521 s): dim 0, vdim 43133, socle weight 49, HF(49) = 468, b^3 out, b^4, b^5, b^6 in (mod 30071, root 22256) |
+| 21750703 | 7eb7229107d93cc04d97d1a2e4b4058066f1b1946e8220205293492d9a50b1b6 | `Singular -q t9_resj_d9_modp_p.sing` (root +, p = 30071) | 96 h, 180 G | RUNNING (started 06:36, 15 September); same outputs at d = 9 |
 
 The scripts exported by `export_m2`, `export_m2_modp`,
 `export_singular_modp` are regenerated by the checker; nothing above
@@ -344,15 +368,18 @@ The scripts exported by `export_m2`, `export_m2_modp`,
 
 - Nothing uniform in d. Every EXACT line is a finite computation at its
   d, valid at both roots by conjugation; (Res_j) stays OPEN.
-- The exact nonmembership of b^3 at d = 7 (and of b^3 at d = 8) is
-  pending the cluster certificate; until then those two cells are
-  MODULAR (three primes at d = 7, one 62-bit prime at both embeddings at
-  d = 8) and must not be quoted as characteristic-zero facts.
-- The socle weight s(7) = 39 is exact only as an upper bound
-  (weights 40..46 spanned); the lower bound s(7) >= 39 is the same
-  pending certificate. s(8) is bounded below by counting (>= 48) only.
-- V(I_8) = {0} is not shown (job 21750702 pending); for d >= 9 nothing
-  about V(I_d) is computed.
+- The exact nonmembership of b^3 at d = 7 is now EXACT (job 21750701);
+  at d = 8 the nonmembership of b^3 and the membership of b^4 are
+  MODULAR (one 62-bit prime at both embeddings, and 30071 at the root +)
+  and must not be quoted as characteristic-zero facts; the membership
+  becomes exact with the spanning of the weights 50..57 (companion note,
+  job 21750755).
+- The socle weight s(7) = 39 is EXACT (upper bound: weights 40..46
+  spanned; lower bound: the weight-39 element b^3 is outside I_7 by the
+  exact certificate). s(8) = 49 is modular; exactly, 48 <= s(8) (counting)
+  and s(8) <= 49 once job 21750755 finishes.
+- V(I_8) = {0} is shown modulo 30071 only (dim 0, colength 43133); for
+  d >= 9 nothing about V(I_d) is computed (job 21750703 running).
 - C1-C3 are conjectures; the asymptotic g(d) ~ 3d(d-3)/log(4d) is a
   heuristic, only the table to d = 20 is computed.
 - No cofactor "recurrence in d" exists to be guessed: the d <= 6
