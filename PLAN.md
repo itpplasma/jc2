@@ -1009,6 +1009,14 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     so only the (2,5) edge system is running (acluster 21750745/47,
     scluster 2751308, 12 h); the corners need a 64-bit msolve build or
     another engine (next T9 item).
+    Status (chris, 16 Sep 01:30, T9): DONE - msolve forked
+    (itpplasma/msolve, branch int64-exponent-index; 4 files, the
+    int32 exponent/term indexing widened to int64), tested against
+    stock on six systems and on a synthetic input above 2^31 entries,
+    built with -O3 -march=native on both clusters as msolve-int64;
+    every corner and edge probe is now running (acluster 21750764-66,
+    21750768, 21750770; scluster 2756204/236/366/575, 2756890 pending
+    for a whole node), 24 h.
     Status (chris, 16 Sep 00:30): FAMILY C CLOSED at the H5 shape. The
     three round-7 notes claiming n = 3m-1 empty passed one joint Opus
     review (CONDITIONAL-PASS, 25-check oracle; two independent agreeing
