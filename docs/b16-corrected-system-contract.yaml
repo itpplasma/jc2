@@ -149,7 +149,7 @@ conditions:
   ETA0: {<<: *record, definition: 'eta=0 and b!=0; this is Route B c=0, not miner c=0.', relation: hypothesis, provenance: [B, C2], strata: *b0_strata, nonzero_assumptions: ['b!=0'], consumers: [contacts, mixed]}
   PROFILE: {<<: *record, definition: 'H_contact,J_noncontact monic; H_contact(0)*J_noncontact(0)!=0; gcd(H_contact,J_noncontact)=1; S_simple squarefree and divides J_noncontact; both m strata are separate.', relation: hypothesis, provenance: [C1], strata: *b0_strata, nonzero_assumptions: ['b*H_contact(0)*J_noncontact(0)*Res(H_contact,J_noncontact)*disc(S_simple)!=0', 'm!=0 only on the m_nonzero branch'], consumers: [mixed]}
   PROFILE_SATURATION: {<<: *record, definition: ['b', 'H_contact(0)', 'J_noncontact(0)', 'Res(H_contact,J_noncontact)', 'disc(S_simple)', 'm only when m!=0'], relation: exact-localization-list, provenance: [C1, BR], strata: *b0_strata, divisions: ['only this list may be inverted; disc(1)=1'], consumers: [mixed]}
-  LOW_DEGREES: {<<: *record, definition: 'd=0 gives q=m,A=-m^2/4+b*y,mu1=mu0=0; d=1 is incompatible with monicity and q_prime(0)=0; d=2 has b=0 by the y^7 and y^5 rows with nonzero pivots, separately from C_d as indexed here.', relation: scope-boundary, provenance: [CORE, O], status: AUTHOR-PROOF, consumers: [b16, audit]}
+  LOW_DEGREES: {<<: *record, definition: 'd=0 gives q=m,A=-m^2/4+b*y,mu1=mu0=0; d=1 is incompatible with monicity and q_prime(0)=0; d=2 has b=0 by the y^7 and y^5 rows with nonzero pivots, separately from C_d as indexed here.', relation: scope-boundary, provenance: [CORE, O, AUDIT], status: AUTHOR-PROOF, consumers: [b16, audit]}
 
 equations:
   SQ: {<<: *record, definition: 'E=6*(A-q^2/4+B0)^2-4*y*A*A_prime-6*B0^2+b*y*q^2-3*mu1*y^2*q+6*mu0*y^3', relation: equality, provenance: [D, CORE]}
@@ -201,7 +201,7 @@ arrows:
   a06: {<<: *record, definition: 'Uniform b in radical(I_d) for every d>=3.', relation: missing-implication, provenance: [M6R, T9, S1, S3], status: OPEN, consumers: [b16, miner], attempt: 'The new s=1 and s=3 certificates close the full cyclic three-term family, not arbitrary support.'}
   a07: {<<: *record, definition: 'b=0 -> mu0=0; the reverse implication is not a logical consequence of mu0=b*eta/3.', relation: one-way-implication, provenance: [D, CORE], consumers: [b16, audit]}
   a08: {<<: *record, definition: 'eta=0,b!=0,FULL -> exhaustive contact classification -> PROFILE_ROWS+Z=0; conversely PROFILE_ROWS+Z=0 -> FULL.', relation: equivalence, provenance: [C1, C2, BR], strata: *b0_strata, nonzero_assumptions: ['PROFILE'], consumers: [mixed]}
-  a09: {<<: *record, definition: 'PROFILE_ROWS alone -> FULL is false; reviewed CRT families d>=11 satisfy the profile but generically E!=0. The missing equation is R_rec=2*M_aux/(3*q^2), equivalently Z=0.', relation: refuted-implication, provenance: [CRT, CORE], strata: *b0_strata, status: REFUTED, consumers: [mixed, audit]}
+  a09: {<<: *record, definition: 'PROFILE_ROWS alone -> FULL is false; reviewed CRT families d>=11 satisfy the profile but generically E!=0. The missing equation equates the independently prescribed 1-2*y*N_den/P_den to R_rec=2*M_aux/(3*q^2), equivalently Z=0.', relation: refuted-implication, provenance: [CRT, CORE], strata: *b0_strata, status: REFUTED, consumers: [mixed, audit]}
   a10: {<<: *record, definition: 'On eta=0,b!=0, no-contact and all-contact sectors are empty; surviving profiles are genuinely mixed.', relation: implication, provenance: [C1, C2, BR, S3], strata: *b0_strata, consumers: [mixed]}
   a11: {<<: *record, definition: 'For d>=4, active-drop gcd>=3 and b!=0 -> m=eta=0 and gcd divides 2d-1. Support gcd 1 or 2 is not excluded.', relation: implication, provenance: [A], consumers: [route_a, new_s1]}
   a12: {<<: *record, definition: 'At m=eta=0,b!=0, every q=y^k*(y^(2r)+p*y^r+h), k>=2,r>=1, is impossible; the s=1 and s=3 proofs decide both possible cyclic indices. With r>=3 the reviewed support theorem extends this to an arbitrary added m.', relation: implication, provenance: [S1, S3, A], strata: *b00_strata, status: AUTHOR-PROOF, consumers: [route_a, new_s1, new_s3]}
@@ -224,3 +224,36 @@ evidence_boundaries:
   printed_third_IC: 'm*A_second(0)=-6*mu1-2*m*q_second(0) is not the corrected contract.'
   h10_third_family: 'n=3m-1 must not be deleted by the failed two-family checkpoint; it is not a B16 scalar-system lemma.'
   main_max_writes: forbidden
+
+chart_symbols:
+  nu: {<<: *record, definition: 'N_ch/M_ch.', divisions: [M_ch], nonzero_assumptions: ['M_ch>=5'], strata: *chart_strata, consumers: [chart]}
+  z_chart: {<<: *record, definition: 'Second post-pivot coordinate; z_chart=X/xi in reconstruction.', divisions: [xi], nonzero_assumptions: ['xi!=0'], strata: *chart_strata, consumers: [chart]}
+  F_chart: {<<: *record, definition: 'f_chart(y)+z_chart*B_chart(y)+xi*y*z_chart^2.', strata: *chart_strata, consumers: [chart]}
+  G_chart: {<<: *record, definition: 'U_chart(y)+z_chart*V_chart(y)+z_chart^2*W_chart(y)+tau*y*z_chart^3.', strata: *chart_strata, consumers: [chart]}
+  f_chart: {<<: *record, definition: 'The z_chart^0 coefficient of F_chart; polynomial of degree M_ch under the full chart hypotheses.', strata: *chart_strata, consumers: [chart]}
+  B_chart: {<<: *record, definition: 'The z_chart^1 coefficient of F_chart; monic of degree d, equals q.', strata: *chart_strata, consumers: [chart]}
+  U_chart: {<<: *record, definition: 'The z_chart^0 coefficient of G_chart; degree at most N_ch; its constant is not suppressed.', strata: *chart_strata, consumers: [chart]}
+  V_chart: {<<: *record, definition: 'The z_chart^1 coefficient of G_chart; degree at most M_ch.', strata: *chart_strata, consumers: [chart]}
+  W_chart: {<<: *record, definition: 'The z_chart^2 coefficient of G_chart; degree at most d.', strata: *chart_strata, consumers: [chart]}
+  alpha_chart: {<<: *record, definition: '-B_chart(0)/xi=-m/xi; a tracked chart constant, not permission to translate y.', divisions: [xi], nonzero_assumptions: ['xi!=0'], strata: *chart_strata, consumers: [chart]}
+  rho_chart: {<<: *record, definition: 'Constant z_chart^2 coefficient of [F_chart,G_chart]_(y,z_chart); rho_chart=3*P1.', strata: *chart_strata, consumers: [chart]}
+  sigma_chart: {<<: *record, definition: 'The y^0 coefficient in the z_chart^1 bracket row.', strata: *chart_strata, consumers: [chart]}
+  omega_chart: {<<: *record, definition: 'The y^0 coefficient in the z_chart^0 bracket row.', strata: *chart_strata, consumers: [chart]}
+  E0: {<<: *record, definition: 'The z_chart^0 bracket row minus omega_chart; E0(0)=0, degree<=j_family.', strata: *chart_strata, consumers: [chart]}
+  E1: {<<: *record, definition: 'The z_chart^1 bracket row minus sigma_chart; E1(0)=0, degree<=j_family-1.', strata: *chart_strata, consumers: [chart]}
+  P1: {<<: *record, definition: 'rho_chart/3, the homogeneous tail target in (Res_j); not reconstruction p1.', divisions: ['3'], strata: *chart_strata, consumers: [chart, b16]}
+  I_i_moment: {<<: *record, definition: 'Res_s(G*F_s*F^(-i/M_ch)) in the monic depressed chart; every lower Magnus mode is retained.', strata: *chart_strata, divisions: ['integer denominators in the formal binomial expansion'], consumers: [chart]}
+
+module_records:
+  S_base: {<<: *record, definition: 'K_d[u_1,...,u_(d-2)], without fraction-field localization.', provenance: [M], consumers: [module, miner]}
+  gamma_d: {<<: *record, definition: 'Coefficient of m^2 in R_(2d); the miner calls this eta_d, not the jet eta. It is a unit only for the module argument d>=4.', provenance: [M, MR], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  ell_m: {<<: *record, definition: 'Coefficient of m in phi=R_(2d)/gamma_d; an element of S_base of weight d.', provenance: [M], divisions: [gamma_d], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  h_m: {<<: *record, definition: 'Constant coefficient in m of phi=R_(2d)/gamma_d; element of S_base of weight 2d.', provenance: [M], divisions: [gamma_d], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  phi: {<<: *record, definition: 'm^2+ell_m*m+h_m=R_(2d)/gamma_d.', provenance: [M], divisions: [gamma_d], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  u_m: {<<: *record, definition: 'Coefficient of m in b reduced modulo phi; weight d-1; not a free drop u_i.', provenance: [M], consumers: [module]}
+  v_m: {<<: *record, definition: 'Constant coefficient of b modulo phi; weight 2d-1.', provenance: [M], consumers: [module]}
+  A_e_mod: {<<: *record, definition: 'Constant component of R_e modulo phi, for 2d<e<=4d-4.', provenance: [M], consumers: [module]}
+  B_e_mod: {<<: *record, definition: 'Coefficient of m in R_e modulo phi, for 2d<e<=4d-4.', provenance: [M], consumers: [module]}
+  GAMMA_NORM: {<<: *record, definition: 'Norm(gamma_d)=-(d-3)*(27*d^3-64*d^2+48*d-9)/(4*(3*d-4)^2*(4*d-3))!=0 for every d>=4; the d=3 zero branch is excluded from this argument, not from C_d.', relation: equality-and-nonvanishing, provenance: [M, MR], divisions: ['4*(3*d-4)^2*(4*d-3)'], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  MODULE_COLUMNS: {<<: *record, definition: 'Modulo phi, the ideal is the S_base-module generated by (A_e_mod,B_e_mod) and (-h_m*B_e_mod,A_e_mod-ell_m*B_e_mod), for every 2d<e<=4d-4; exactly 4d-8 columns. These are R_e and m*R_e, not a span over Frac(S_base).', relation: equality, provenance: [M, MR], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  CUBIC_TARGET: {<<: *record, definition: 'b^3 modulo phi has vector (v_m^3-3*v_m*u_m^2*h_m+u_m^3*ell_m*h_m, 3*v_m^2*u_m-3*v_m*u_m^2*ell_m+u_m^3*(ell_m^2-h_m)). Membership in MODULE_COLUMNS is a sufficient candidate, not the uniform theorem.', relation: equality, provenance: [M, MR], nonzero_assumptions: ['d>=4'], consumers: [module]}
