@@ -8,7 +8,9 @@ TERMINAL CLAIM: no complete corrected normalized GGV solution with
   bc!=0, every d>=3, both leading roots, m=0 and m!=0; in particular
   exclude the remaining squarefree / low-multiplicity many-point sector.
 ESTABLISHED: [R] Lemmas 1-2; [D] Lemmas 1-2, Theorem 3; [B] Theorem 3,
-  all at their reviewed scopes; [A] Theorem 4. None closes this sector.
+  all at their reviewed scopes; [A] Theorem 4. Here: sharp nonreal-root
+  lower bound for real m=0,c>0 solutions (Theorem 3), and the complex
+  collinear-root Corollary 3.1. Neither is unrestricted complex closure.
 FIRST GAP: a restriction from the full equation incompatible with the
   general complex squarefree factor. The natural slope trace below is
   identically the already imposed leading row, not a nonzero constant.
@@ -204,22 +206,140 @@ uses the missing A jets and full slope. Exact c=1 regressions at
  d=3,4,5,8 all avoided the exceptional parameters as predicted.
 Checkpoint: 106 PASS, 0 FAIL, 1.003 s; no rational Groebner computation.
 
+## 3. A sharp exclusion that sees SIMPLE roots: the real m=0 sector
+
+**Theorem 3 (AUTHOR PROOF, restricted REAL scope).** Suppose m=0,
+b,c are real with b!=0 and c>0, q is a nonzero REAL polynomial of
+degree d>=3 and order k>=2 at zero, and A is a real polynomial with
+A(0)=0, A'(0)=b, deg A=2d and A|V. Then D=A/y has at least
+```
+2k-2 NONREAL zeros, counted with multiplicities.             (8)
+```
+Thus the entire REAL-SPLIT sector (every root of D real), squarefree
+or not, is EMPTY for all d. The theorem does not assume a leading root,
+so it retains both. It does NOT cover general complex coefficients,
+c<0, or m!=0, and supplies no reduction to the real case.
+
+Proof. The real dilation y=(b/c)Y, q(y)=(b/sqrt(c))Q(Y),
+A(y)=(b^2/c)Abar(Y) changes b,c to 1, multiplies V by b^4/c^2,
+and preserves all root counts and multiplicities. Q need not be monic;
+no step below needs monicity. Work in this normalization.
+
+For y>0, V=3q^4/8+3yq^2/2+2y^3>0. At y=-x<0 put
+```
+s(x)=sqrt(1+4x/3), Z(x)=sqrt(2x(1+s(x))),
+q(-x)=x^k r(x), n=deg r=d-k, phi_k(x)=Z(x)/x^k.
+```
+The factorization
+```
+V(-x)=(3/8)(q(-x)^2-2x(1+s))(q(-x)^2-2x(1-s))            (9)
+```
+has strictly positive second factor. Every nonzero real zero of V
+therefore comes from r-phi_k or r+phi_k on x>0, with the SAME
+multiplicity; the other factors are nonzero there.
+
+All derivatives of phi_k alternate STRICTLY in sign. To prove this,
+logarithmic differentiation gives the exact identity
+```
+-phi_k'/phi_k = R_k = (k-3/4)/x + 1/(4x sqrt(1+4x/3)).     (10)
+```
+A function is completely monotone here if (-1)^j times its j-th
+derivative is nonnegative for every j>=0. The functions x^-1 and
+(1+4x/3)^(-1/2) have strictly alternating derivatives directly from
+the power rule; products have nonnegative alternating derivatives
+by Leibniz, and k-3/4>0. Thus R_k is strictly completely monotone.
+Starting with phi_k>0 and phi_k'=-R_k phi_k, induction gives
+```
+(-1)^(j+1) phi_k^(j+1)
+ = sum_(i=0)^j binom(j,i) [(-1)^i R_k^(i)]
+                              [(-1)^(j-i) phi_k^(j-i)] > 0.
+```
+In particular (r +/- phi_k)^(n+1) never vanishes. Repeated Rolle's
+theorem, counting multiplicities, bounds each function's zeros by
+n+1. The total is at most 2n+2. It is in fact ODD: as x decreases
+to zero, phi_k tends to infinity, so r-phi_k<0<r+phi_k; as x tends
+to infinity, phi_k tends to zero, so both functions have the same
+sign as the nonzero leading coefficient of r. The parity of the
+number of zeros counted with multiplicity is the endpoint sign
+change. Exactly one of the two parities is odd. Consequently
+```
+number of nonzero real zeros of V <= 2n+1 = 2d-2k+1.        (11)
+```
+Since D(0)=b!=0, D|V and deg D=2d-1, at least 2k-2 of its zeros
+are nonreal. This proves (8). For squarefree D they are distinct. QED.
+
+The degree bound (11) is SHARP before the missing A-jet/slope equations
+are imposed, even for real monic q. For n=d-k choose distinct positive
+numbers a_1<...<a_n and set
+```
+q_T(y)=y^k prod_(i=1)^n(y+T a_i), T>0.
+```
+Choose positive interlacing pivots X_0<a_1<X_1<...<a_n<X_n.
+At x=T X_j, the signs of r_T(x) alternate and
+|r_T(x)|/phi_k(x) tends to infinity as T tends to infinity, since
+r_T(TX_j) has size const*T^n and phi_k(TX_j) has size
+const*T^(3/4-k). At x=T a_i one has r_T=0. For all sufficiently
+large T there is one boundary crossing r_T=+/-phi_k on EACH side
+of each a_i, and one between x=0 and the first pivot. This gives
+2n+1 distinct zeros, exactly the upper bound, hence all simple.
+For n=0, strict decrease of phi_k from infinity to zero gives the
+single zero directly. These q_T are NOT asserted to extend to A.
+
+Exact original-V Sturm counts for a_i=i, T=10, d=3..6, 2<=k<=d
+attain (11), all squarefree, as predicted. The sign hypothesis is
+load-bearing: q=y^3, b=1, c=-1/100 gives
+V/y^3=3y^9/8+3y^4/2-1/50, with THREE nonzero real zeros, although
+(11) with d=k=3 would allow only one. It is a control against
+extending (8) across c=0, not a solution of the normalized full system.
+
+**Corollary 3.1 (complex collinear-root sector).** A full normalized
+complex solution with m=0 cannot have all roots of D on a line rho*R
+through the origin with c*rho^(2-2d)>0 real. This includes real-split
+D and positive c WITHOUT separately assuming that q has real coefficients.
+
+Proof. Put Q(Y)=rho^(-d)q(rho Y), Abar(Y)=rho^(-2d)A(rho Y).
+These preserve the normalized equation and monicity, keep lc(Abar)=a,
+and change b,c to b*rho^(1-2d), c*rho^(2-2d). Both roots a of F_d
+are real. Since Abar has only real roots and real leading coefficient,
+its coefficients and the new b,c are real. It remains to prove Q real.
+Set Z=Q^2. Subtract the conjugate of the full equation from itself:
+```
+(Z-conj(Z))*((3/8)(Z+conj(Z))+(3/2)bY-3Abar)=0.           (12)
+```
+If Z!=conj(Z), the second factor vanishes identically. Its leading
+coefficient forces 2=8a. But F_d(1/4)=-d/2!=0. Thus Z=conj(Z);
+monicity and Q^2=conj(Q)^2 imply Q=conj(Q). Theorem 3 applies and
+contradicts real-split Abar/Y. This proof does not divide by b,c or
+a slope at a root; rho is the specified nonzero dilation. QED.
+
 ## First gap
 
 For complex squarefree D, prove that the complete normalized quartic
 V=A(4yA'-6A+L) is impossible. Lemma 1 rules out only the proposed
 nonzero value of the natural slope trace. Lemma 2 blocks direct Mason
-from the listed partial data. Neither excludes a normalized complex D.
+from the listed partial data. Theorem 3 excludes real-split D only for
+real m=0,c>0 data and Corollary 3.1 handles the stated complex
+collinear-root sector. General complex squarefree D, m!=0, and
+the remaining real configurations still need a contradiction using the
+complete quartic and slope. No real-split reduction has been proved.
 
 ## Controls and checkpoint
 
-First run: 45 PASS, 0 FAIL, 0.694 s. Predictions in the checker were
-recorded before execution; none failed. The original square, origin
+Checkpoint history: 45 PASS (Lemma 1), 106 PASS (Lemma 2), then
+177 PASS, 0 FAIL, 1.992 s (Theorem 3, Corollary 3.1 and controls). Predictions
+in the checker were recorded before execution; none failed. The original
+square, origin
 residues and trace matrices are computed independently of (2).
 No f'-division deletes simple critical points; both m strata and both
-leading roots are tested. No real/positive-definite hypothesis is used.
-The chart-side completion, finite-row, (32,48), extreme-row and
-Abhyankar controls are not mapped to the ODE here; no claim admits
-an unverified image of them. No perfect-power or polynomial-descent
+leading roots are tested. Lemma 1 uses no positivity. Theorem 3 assumes
+reality and
+c>0; its sign argument cannot be applied to arbitrary complex solutions.
+The checker verifies the Abhyankar bracket J(C,D)=C, the triangular
+automorphism bracket 1, the composition bracket 0, and homogeneous
+b=c=0 solutions at both leading roots for d=3,5,12. These are outside
+the hypotheses of Theorem 3. Chart-side completion, finite-row,
+(32,48) and extreme-row controls have no asserted ODE image here;
+no claim admits an unverified image of them. No perfect-power or
+polynomial-descent
 inference is made. The repository gate and independent referee review
 remain with the controller; no status promotion is claimed.
