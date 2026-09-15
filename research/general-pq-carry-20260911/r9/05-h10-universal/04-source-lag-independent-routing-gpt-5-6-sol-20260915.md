@@ -211,9 +211,9 @@ are nonnegative, with the first three integral and `K>=1`. If `Lag>0`, the brack
 
 Then
 
-    Lag=h(A-K*B*Ssslack)                                  (32)
+    Lag=h(A-K*B*Sslack).                                  (32)
 
-where `Ssslack` denotes `Sslack`; in particular if the starting upper endpoint lies on the strict upper support (`Sslack=0`),
+In particular, if the starting upper endpoint lies on the strict upper support (`Sslack=0`),
 
     Lag=A*h>0.                                            (33)
 
