@@ -1419,6 +1419,18 @@ t9-resj-ideal-primary-socle-weights:
   provenance: gate-run
   result: PASS
   seconds: 21.72
+t9-resj-variable-powers-monomial-dichotomy-froeberg:
+  cap_seconds: 300
+  command:
+  - python3 check_t9_resj_variable_powers.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_t9_resj_variable_powers.py: fe71758c4f74071c85464a439420e9d3e5e64ea52bdd1313c71ae8758bff5ea9
+    research/general-pq-carry-20260911/t9-resj-variable-powers-20260915.md: e6a0990e3672141e55b45faa3e1b68a406f645b572512e159b57551db391aa78
+    research/general-pq-carry-20260911/t9_resj_vp_cluster_job.py: 9f2f8137e2ed07890242d80e500b23e27c2a87036495c86e616476efa4b3cc71
+  provenance: gate-run
+  result: PASS
+  seconds: 43.81
 t9-route-b-sector-cas-fixed-d:
   cap_seconds: 300
   command:

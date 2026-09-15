@@ -564,6 +564,14 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     finish alone (the grading face R w is exactly the open question);
     the uniform theorem is Koszul exactness of the rows below the socle
     weight (round-7 addendum).
+    T9 (15 Sep 22:00, t9-resj-variable-powers-monomial-dichotomy-froeberg):
+    the MONOMIAL DICHOTOMY (no monomial of weight <= s(d) in I_d, every
+    element of weight > s(d) in it; exact at d <= 7), every variable
+    power enters exactly above the socle, and the Hilbert function is
+    the truncated Froeberg series STEPWISE at d = 4..9: the first d-1
+    rows R_(2d..3d-2) form a regular sequence and each later row has
+    maximal rank. The uniform B16 theorem is therefore exactly
+    (CI_d) + (MR_d) for every d >= 4 (round-7 addendum 3).
     T9 (evening, t9-route-b-sector-cas-fixed-d): by char-0 msolve both
     open sectors are EMPTY at every fixed d computed (c = 0: d = 5..8
     at m = 0, d = 5..7 at m != 0; bc != 0: d = 3..7 both strata, d = 8
