@@ -1,161 +1,196 @@
 # R8 CI: the uniform nonresonant `k=6` one-mode pivot
 
 **Hypotheses and scope.** Characteristic zero; exact corrected R5 descending
-presentation; BOTH leading roots and all coefficient-zero strata. Let `r`
-lie in the canonical sixth-response band
+presentation; BOTH leading roots and every coefficient-zero stratum. Let
+`d>=4` and let `r` satisfy the canonical sixth-response band
 
-    5r <= 2d < 6r,
+    5r <= 2d < 6r.
 
-and define
+Put
 
-    A=2d-5r,   B=6r-2d.                                  (1)
+    A=2d-5r,   B=6r-2d,
 
-Then
+so that
 
-    r=A+B,   2d=6A+5B,                                   (2)
+    r=A+B,   2d=6A+5B,   A,B>=0.                          (1)
 
-with `A,B>=0`. The theorem below covers `A>=2`. The source resonance is
-`A=1`; the exact divisible boundary is `A=0`. Both are kept as separate
-obligations. The result is **AUTHOR PROOF**, unreviewed, and all-degree in
-its stated cone. It proves a scalar response pivot, not full mixed-support
-`CI_d`.
+This note proves the one-mode pivot for the nonresonant cone `A>=2`.
+`A=1` is exactly the source resonance `5r=2d-1`; `A=0` is the divisible
+boundary. Neither is discarded. All new statements are **AUTHOR PROOF**,
+unreviewed. The theorem is uniform in all integer points of the stated
+cone; it is not a finite-degree extrapolation. It does not by itself prove
+the mixed-fiber unit theorem, `CI_d`, B16, or JC2.
 
-Branch: `worker/r8-ci-regular-sequence-gpt-6-astra-pro-20260916`.
-Checker: `check_r8_ci_k6_axis.py`, committed immediately before this note.
+Branch: `worker/r8-maximal-rank-gpt-6-astra-pro-20260916`.
+Input: recursive norm descent and the preceding `k=4,5` axis theorems imported
+from `worker/r8-ci-regular-sequence-gpt-6-astra-pro-20260916` at
+`fbcb87536bbdeeee846df5af12c302d60573bb82`.
+Checker: `check_r8_ci_k6_axis.py`.
 
-    TERMINAL CLAIM: recursive normalized-fiber unit generation for CI_d.
-    ESTABLISHED: norm/Fitting support, monic norm descent, and uniform
-      nonresonant k=3,4,5 scalar pivots.
-    FIRST GAP after this theorem: all-response-order control and the
-      conversion of scalar pivots into a mixed-support triangular cascade.
-    FALSIFIER: a zero of the exact norm certificate in A>=2,B>=0 or a
-      mismatch with the actual corrected R_(6r) coefficient.
-    FORBIDDEN: axis nonvanishing as mixed-fiber exclusion; deleting A=0,1;
-      finite characteristic as proof of the all-d assertion.
+    TERMINAL CLAIM: prove the recursive normalized-fiber unit theorem.
+    CHECKPOINT: the canonical pure sixth response is a scalar unit on the
+      entire nonresonant k=6 cone, at both leading roots.
+    FIRST GAP: convert k=3,4,5,6 scalar pivots into mixed-fiber unit
+      generation; replace fixed-k norm calculations by an all-k theorem.
+    FALSIFIER: a zero of the exact shifted norm polynomial in A>=2,B>=0,
+      a vanishing R5 divisor, or mismatch with the actual R_(6r) coefficient.
+    FORBIDDEN: axis nonvanishing => mixed-support exclusion; finite replay
+      => all d; omission of A=0 or A=1; inversion of a free coordinate.
 
-## 1. Sixth formal response
+## 1. Exact sixth response from the defining recurrence
 
 On the one-mode specialization
 
-    Q(t)=1+u*t^r,  c=0,
+    Q(t)=1+u*t^r,   c=0,
 
 write
 
     L=lambda+sum_(n>=1) l_n u^n t^(nr),
     theta^2=d/3,
     lambda=1/(4(1-2theta)),
-    k0=6-8d.
+    k0=6-8d.                                               (2)
 
-For `n=1,...,6`, coefficient extraction from the ORIGINAL central equation
-is the scalar recurrence
+For `n=1,...,6`, coefficient extraction from the corrected central equation
+gives
 
-    l_n=-H_n/D_(nr),                                      (3)
+    l_n=-H_n/D_(nr),
+    D_(nr)=(2k0+4nr)lambda-3,                             (3)
 
-    D_(nr)=(2k0+4nr)lambda-3,
+with
 
-    H_n=k0*sum_(i=1)^(n-1)l_i*l_(n-i)
-        +4r*sum_(i=1)^(n-1)i*l_i*l_(n-i)
+    H_n=k0*sum_(i=1)^(n-1) l_i*l_(n-i)
+        +4r*sum_(i=1)^(n-1) i*l_i*l_(n-i)
         -3*(2l_(n-1)+l_(n-2))
-        +(3/8)*binom(4,n),                                (4)
+        +(3/8)*binom(4,n).                                (4)
 
-where the last term is zero for `n>4`. This is R5's proved descending
-recursion restricted to one mode; no new formal model is substituted.
+The binomial term is zero for `n>4`. Equations (3)-(4) are the literal
+one-mode specialization of the reviewed R5 scalar recursion. No auxiliary
+ODE or generic system is substituted for the corrected residual equations.
 
-Let `l_6(theta,r)` be the rational function defined by (3)-(4). Form its
-complete conjugate product and reduce with `3theta^2=d`. The numerator is
-exactly
+Let `l_6(theta,r)` be the rational function obtained recursively. Form its
+complete quadratic-field norm and reduce by `3theta^2=d`. If `nred` denotes
+the reduced numerator, exact simplification gives
 
-    - r^6 (4d-3)^2 P_6(d,r) / 243                         (5)
+    nred = - r^6 (4d-3)^2 P_6(d,r) / 243,                 (5)
 
-up to the product of the displayed nonzero recurrence denominators. The
-checker derives (5) symbolically and reconstructs the numerator; no integer
-values of `d,r` enter that derivation.
+where `P_6` is an integer polynomial. The checker derives `P_6` from
+(3)-(4), verifies integrality, and reconstructs (5) exactly.
 
-## 2. Uniform positivity of the complete norm
+## 2. A 210-term coefficientwise-positive certificate
 
-Insert (2) in `P_6`, then put `A=2+v`. The expanded polynomial
+Substitute (1), so
+
+    d=(6A+5B)/2,   r=A+B,
+
+and put `A=2+v`. Then the exact polynomial
 
     P_6((6A+5B)/2,A+B)|_(A=2+v)                           (6)
 
-has exactly **210 nonzero monomials**, all with strictly positive integer
-coefficients. The checker verifies this complete coefficient list, not
-sampled evaluations. Hence
+has exactly **210 nonzero monomials**, and every coefficient is a strictly
+positive integer. Its degree in `v` is 19. More strongly, for every
+`j=0,...,19`, the coefficient of `v^j` is a nonzero polynomial in `B`
+whose every coefficient is strictly positive. The ordered coefficient vector
+has SHA256
 
-    P_6(d,r)>0                                            (7)
+    754e4d80760e50d079adbb2dd1d8cd6563c761f90a912f5f397806aae77f609c. (7)
 
-throughout the entire real cone `v,B>=0`, which contains all integer
-parameters `A>=2,B>=0` of the theorem.
+Consequently
 
-The recurrence divisors are nonzero at both embeddings. The last and
-smallest positive-root gap is
+    P_6(d,r)>0                                             (8)
 
-    P-6r = 6A+4B-6theta,
+for all real `v,B>=0`, hence in particular for every integer point with
+`A>=2,B>=0`. This proves norm nonvanishing on a larger real cone than the
+required lattice; no parity argument or sampled-degree interpolation is used.
 
-where `P=12theta^2-6theta`. Its positivity follows from
+## 3. R5 divisors and the source resonance
 
-    (6A+4B)^2-6(6A+5B)>0.                                 (8)
+For the positive leading root, the last potentially smallest divisor reduces
+to
 
-After `A=2+v`, the left side becomes
+    P_root-6r = 2(3A+2B-3theta).
 
-    36v^2+48Bv+108v+16B^2+66B+72,                         (9)
+Since `d=(6A+5B)/2`, positivity follows after squaring from
 
-which is strictly positive. Earlier divisors have larger left sides; the
-negative embedding increases `P`. Thus (5)-(9) prove
+    2(3A+2B)^2-18A-15B > 0.                               (9)
 
-    l_6 != 0                                              (10)
+After `A=2+v`, the left side is
 
-at both roots for every nonresonant point in the cone.
+    18v^2+24Bv+54v+8B^2+33B+36,                           (10)
 
-The source is tracked rather than discarded:
+strictly positive for `v,B>=0`. Earlier divisors are farther from zero; at
+the negative leading root the corresponding `P_root` is larger. Thus all
+scalar divisions made in (3) are legitimate at BOTH roots throughout the
+claimed cone.
 
-    2d-1-5r=A-1.                                          (11)
+The corrected source location is retained exactly:
 
-Therefore it does not alter the pure sixth response when `A>=2`.
+    (2d-1)-5r=A-1.                                        (11)
 
-## 3. Actual-row identification
+Hence `A=1` is precisely the pure source resonance, while no pure `b` source
+contributes for `A>=2`. This is why the theorem does not silently absorb the
+resonant boundary into the source-free recurrence.
 
-Because `6r>2d`, no polynomial coefficient of `L` exists at formal index
-`6r`. In the nonresonant range, the pure `u^6` coefficient of the actual
-residual is exactly the missing-recursion defect
+Equations (5),(8)-(10) prove
 
-    [u^6]R_(6r)=-D_(6r)l_6.                               (12)
+    l_6 != 0                                               (12)
 
-Both factors are units, so the coefficient is nonzero at both leading
-roots. The checker independently computes the residual defect with the
-sixth coefficient omitted and replays (12) over every available split
-finite-field instance through `d=35`. These finite replays test the
-identification only; the uniform nonvanishing is (5)-(10).
+at both leading roots for every nonresonant integer point.
 
-## 4. Pattern and next theorem
+## 4. Identification with the actual canonical residual row
 
-For response order `k`, the canonical Euclidean variables are
+In the band `5r<=2d<6r`, the constructed polynomial `A(y)` has no coefficient
+at formal index `6r`, since `6r>2d`. For `A>=2`, (11) excludes a pure source
+correction at this monomial. Therefore the coefficient of `u^6` in the
+ACTUAL corrected residual row is exactly the recurrence defect obtained by
+setting the absent `l_6` coefficient to zero:
 
-    A=2d-(k-1)r,
-    B=kr-2d,
-    r=A+B,
-    2d=kA+(k-1)B.                                        (13)
+    [u^6] R_(6r) = -D_(6r) l_6.                            (13)
 
-The source resonance is always `A=1`, and the divisible boundary `A=0`.
-The scalar calculations now prove the nonresonant pivot for `k=3,4,5,6`.
-Moreover the last positive-root denominator has the general form
+Both factors are scalar units, so
 
-    P-kr = kA+(k-2)B-6theta.                              (14)
+    [q_r^6] R_(6r)|_(q_i=0,i!=r,c=0) != 0                 (14)
 
-Its square-gap after `A=2+v` has positive coefficients for every `k>=4`;
-so denominator nonvanishing is no longer the obstacle at higher response
-order. The unresolved issue is the numerator of the response and, still
-more importantly, its mixed-support use on the normalized finite fiber.
+uniformly at BOTH leading roots. The row belongs to the prefix: from
+`5r<=2d`, `6r<=12d/5<=3d-2` for `d>=4` whenever the cone has an integer
+point. Every coordinate-zero stratum remains present; (14) is an axis
+coefficient theorem, not a localization at `q_r`.
+
+## 5. Verification and relation to the CI architecture
+
+`python3 check_r8_ci_k6_axis.py` gives **81 PASS, 0 FAIL** under its
+58-second hard budget. It independently:
+
+- constructs the rational recurrence through order six;
+- forms the complete conjugate norm and verifies (5);
+- verifies the 210 positive coefficients, the twenty positive `v`-slices,
+  degree 19, and the frozen SHA (7);
+- checks (9)-(11);
+- reconstructs the actual one-mode `R_(6r)` coefficient modulo 30071 at
+  BOTH split roots over the finite regression range and verifies (13).
+
+The finite replay is regression only. The all-degree proof is the symbolic
+norm plus the positive Euclidean-cone certificate.
+
+Together with the previously proved `k=3,4,5` results, this supplies scalar
+pivots in four consecutive response bands. Recursive norm descent explains
+how a successful normalized finite fiber produces an honest monic coefficient
+inside the original prefix ideal. What remains unavailable is the theorem
+that higher internal coordinates cannot cancel these scalar axis pivots in
+the normalized finite algebra.
 
 ## Controls and first gap
 
-No free coordinate is inverted. The complete quadratic norm retains both
-leading roots. `A=0` and `A=1` are explicitly excluded from the theorem,
-not thrown away. Positivity applies only to the scalar norm polynomial,
-not to complex solution variables. The note introduces no new coverage,
-descent, perfect-power, or finite-case inference; repository hostile
-controls therefore keep their upstream scope.
+No free coordinate, determinant minor, or polynomial in the low variables is
+inverted. Both leading roots are treated through the complete quadratic norm.
+The exceptional `A=0,1` faces are explicitly outside the theorem. Positivity
+is a statement about the scalar parameter polynomial (6), never about complex
+solution coordinates. No new chart-coverage, perfect-power, or finite-row
+inference is introduced, so the completion, near-Keller, extreme-row,
+Abhyankar, automorphism, composition, and d=3 controls retain their upstream
+scope.
 
-**First gap.** Prove an all-`k` response-numerator theorem, preferably by
-a structural differential/continued-fraction argument rather than expanding
-larger norms, and combine it with the recursive norm descent to rule out
-mixed normalized fibers. Full `CI_d`, `(Res_j)`, B16 and JC2 remain OPEN.
+**First gap.** Prove mixed-fiber unit generation from the `k=3,4,5,6` pivots,
+or prove an all-response-order theorem that controls the full normalized
+finite algebra. Until then, uniform `CI_d`, `(Res_j)`, B16 and JC2 remain
+OPEN. Independent review and repository-wide promotion remain with the
+controller.
