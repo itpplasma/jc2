@@ -1,8 +1,8 @@
 # R7-H9 nonprimitive termination: positive-defect descent
 
-15 September 2026. GPT-6 Astra Pro. Checkpoint 2: **AUTHOR PROOF**, unreviewed,
-for finite positive-defect continuation (Theorem 3). This proves a termination
-statement, NOT universal H9 collapse or exclusion of the terminal contacts.
+15 September 2026. GPT-6 Astra Pro. Checkpoint 3: **AUTHOR PROOF**, unreviewed,
+for finite positive-defect termination, a finite bounded contact catalogue,
+and exact continuation through contacts. Universal H9 collapse is NOT claimed.
 
 ## Working packet and provenance
 
@@ -11,10 +11,10 @@ edge to a primitive obstruction or a classified source contact, retaining
 the SAME complete F,G and all original polynomial-image/endpoint marks.
 ESTABLISHED INPUTS: main R3-H9 Theorem 1, complete rational source extraction,
 and its three Opus reviews; the complete-pair formal category of Theorem 5.
-NEW AT THIS CHECKPOINT: a positive-defect next-choice lemma and a terminating
-complete-pair Newton algorithm. The source extraction is recalled, not new.
-FIRST GAP: explicit terminal contact profiles and their continuation are the
-next checkpoint; their exclusion by the original global marks is not proved.
+NEW: source-forced positive-defect descent, its bounded Belyi contact catalogue,
+and exact regular continuation through every finite contact root, including zero.
+FIRST GAP FOR STRONGER COLLAPSE: global marked exclusion of these contact lifts;
+finite termination to classified contacts is proved, not asserted as a premise.
 FALSIFIER: a source-soluble edge with Z>0 and no positive-defect next choice;
 a step violating either ranking function; a discarded negative coefficient.
 FORBIDDEN: local rational completion = marked pair; gcd(m,n)=1 = primitive
@@ -56,7 +56,7 @@ The spectral source degree p and the complete support stay unchanged.
 At a strict joint edge of primitive normal (-a,b), a,b>=1, the source gap
 forces the two full faces to be scalar multiples of Q^m,Q^n, where
 
-    Q=delta^k*t^l*q(delta^b*t^a), q(0)!=0, R0=deg q>=1,
+    Q=delta^k*t^l*psi(delta^b*t^a), psi(0)!=0, R0=deg psi>=1,
     k>=0, l>=1, W=l+aR0, E=k+bR0,
     D=bW-aE=bl-ak>0, T=(p+1)b-a>0.                         (3)
 
@@ -70,7 +70,7 @@ Use the complete substitution and, only at gamma!=0, recenter:
 
     delta=tau^-a, t=tau^b*v, v=gamma+delta_new.             (4)
 
-Then Q=tau^D*v^l*q(v^a). A nonzero root gamma of multiplicity r satisfies
+Then Q=tau^D*v^l*psi(v^a). A nonzero root gamma of multiplicity r satisfies
 1<=r<=R0. The new normalized vertex and source degree are
 
     (W',E',p')=(D,r,T-1).                                 (5)
@@ -104,7 +104,7 @@ prevents persistence.
 
 ## 3. The missing choice is forced by the full source
 
-Write A(v)=v^l*q(v^a), deg A=W. Complete source extraction gives a nonzero
+Write A(v)=v^l*psi(v^a), deg A=W. Complete source extraction gives a nonzero
 polynomial V, divisible by rad A, and a nonzero constant C such that
 
     D V' - T(A'/A)V = C v^p.                              (7)
@@ -162,7 +162,7 @@ Proof. Put B0=LW-p-1. At the initial spectral vertex the highest possible
 Jacobian row LW-1 cancels, so B0>=1. At a later sliding vertex, positivity
 of the existing gap and E>=1 also imply B0>0. The contact slope is
 
-    w_c=(LE-1)/B0, W*w_c-E=Z/B0>0.                       (9)
+    w_c=(LE-1)/B0,  W*w_c-E=Z/B0>0.                      (9)
 
 Thus it is positive and has positive pole and source degrees. Decrease the
 slope from its current exposing interval towards w_c. If neither face
@@ -218,19 +218,167 @@ These are exact ramified/formal adapters, NOT asserted polynomial coordinate
 changes in the original plane. Consequently this proves finite marked-pair
 continuation, not polynomial descent of a formal inverse or full H9 collapse.
 
-## Controls, checkpoints and next gap
 
-Checkpoint 1 was pushed as 5e6e287: Lemma 1 and 56,767 checks. Checkpoint 2
-adds Lemma 2 and Theorem 3. COMPUTATIONAL EVIDENCE: 58,174 exact checks PASS
-in 1.007 seconds. There are 24 soluble and 59 insoluble independently solved
-source-image systems, both H5 quadratic branches and types I/III/IV, and
-1,360 checks of the independent (E,p) ranking. These are regression evidence;
-all universal quantifiers are in the proofs above. No rational Groebner bases.
-R6 rational companions with their actual nonzero-root poles remain controls,
-not counterexamples to a theorem on regular complete pairs. No global gate
-or independent review has been run. No main/max/PLAN/graph status changes.
+## 6. Complete terminal contacts and a finite bounded catalogue
 
-FIRST GAP: express every terminal (8), including b=1 and zero strata, in
-exact contact normal forms, and continue through its nonzero roots. Excluding
-the resulting local normal forms using the original global marks is a separate
-obligation; Theorem 3 does not claim that exclusion or universal collapse.
+**Theorem 4 (classified contact exits).** At a contact (8), put L=m+n.
+For b>=2 there is epsilon in {0,1} and i,j>=1, i+j=p+1, such that
+
+    X=delta^b*t^a, H=delta^epsilon*t^i*f(X),
+    K=delta^(1-epsilon)*t^j*g(X), f(0)g(0)!=0,
+    bi-a*epsilon=mD, bj-a*(1-epsilon)=nD,
+    u=deg f=(mE-epsilon)/b, v=deg g=(nE-1+epsilon)/b,
+    nD X f'g-mD X fg'+c0 fg=C,
+    c0=epsilon*j-(1-epsilon)*i, C=c0*f(0)g(0)!=0.          (11)
+
+Here f,g are squarefree and coprime. For b=1 the ENTIRE alternative is
+
+    X=delta*t^a, H=t^(mD)*f(X), K=t^(nD)*g(X),
+    deg f=mE, deg g=nE, W=D+aE, p=LD+a-1,
+    D(n f'g-m fg')=C!=0.                                 (12)
+
+Again f,g are squarefree and coprime, but NO f(0)g(0)!=0 assumption is made.
+Conversely (11) or (12), with the displayed exact degrees and arithmetic,
+constructs the whole contact, not a selected set of its source rows.
+
+Proof. For b>=2 the minimum delta orders of H,K sum to one: a sum >=2
+makes the bracket divisible by delta; if both are zero every first nonzero
+delta derivative has order >=b-1, with the same contradiction. The weight
+lattice and lowest bracket monomial now give (11); direct differentiation
+is the displayed ODE. For b=1 all monomials have the form in (12), and direct
+differentiation proves its ODE. A multiple root of f or g, or a common root,
+would make the source vanish. These are the R7 contact-index/divisor results
+recalled at scope; the b=1 zero stratum is kept. No generic coefficient is
+inverted. In all cases their elementary arithmetic gives
+
+    gcd(b,D)=1, b|m or b|n, 1<=D<=p,
+    bZ=D(LE-1), D|Z, E<=(nZ+1)/L.                       (13)
+
+For b>=2, epsilon=1 gives b|n and j=nD/b; epsilon=0 gives b|m and i=mD/b.
+For b=1, p=LD+a-1 proves the bound. Elimination of a gives (13).
+
+**New finite classification.** Let Z_in be the entering positive defect.
+Every terminal contact of Theorem 3 is, up to the scalar/coordinate freedoms
+specified below and its recorded monomial twist, in the following FINITE
+catalogue. Choose Z<=Z_in, D|Z, and b among the positive divisors of m or n,
+with gcd(b,D)=1, E=(bZ/D+1)/L a positive integer. Put s=Z/D. For b>=2 choose
+an orientation with the integral degrees u,v of (11), and let N=mnE/b.
+For b=1 set N=mnE. Enumerate the transitive permutation triples in S_N,
+modulo simultaneous conjugacy, with product sigma_0 sigma_1 sigma_inf=1
+and these cycle lengths (c^r means r cycles of length c):
+
+    b>=2, epsilon=1: sigma_0: (n/b), n^u; sigma_inf: m^v;
+    b>=2, epsilon=0: sigma_0: (m/b), m^v; sigma_inf: n^u;
+    b=1:            sigma_0: n^(mE);     sigma_inf: m^(nE);
+    every case:     sigma_1: (s), 1^(N-s).                (14)
+
+All are genus zero, since their three cycle counts sum to N+2. Moreover
+
+    2<=s<=Z_in, N<=floor(mn*Z_in/(m+n-1)).                 (15)
+
+A passport with s>N is empty, not a discarded coefficient stratum.
+For the actual current p impose a=(p+1)b-LD>0, gcd(a,b)=1,
+W=(p+1)E-Z>0 and all positive i,j/integral degree conditions in (11)-(12).
+Thus p is an explicit monomial-twist parameter, NOT asserted bounded or
+silently left unchanged by the continuation. All twists of each profile
+are retained. The bound on the profile list is independent of p and W.
+
+Proof of the catalogue and its converse. Normalize f(0)=g(0)=1 in (11),
+using only proved nonzero constants. Its rational functions and derivatives are
+
+    epsilon=1: S=X^(n/b)*f^n/g^m, S'/S=(n/b)/(Xfg);
+    epsilon=0: S=X^(m/b)*g^m/f^n, S'/S=(m/b)/(Xfg);
+    b=1:       S=f^n/g^m,        S'/S=C/(Dfg).            (16)
+
+Each S has degree N, a finite nonzero value at infinity, and no critical
+values except 0, infinity, S(infinity). Its infinity ramification order is
+s: in the first two cases deg(fg)=s, in the last deg(fg)=s+1, so (16) gives
+S-S(infinity) a nonzero leading term of order X^-s. Divide by S(infinity).
+The zero/pole multiplicities are exactly (14); all other points over 1 are
+unramified. Riemann existence gives the bijection with the stated transitive
+triples, and the cycle counts prove genus zero. For this classical step use
+Sijsling--Voight, *On computing Belyi maps*, arXiv:1311.2529v3, Propositions
+1.2 and 1.4 and equation (1.5), pp. 5--7 (journal DOI 10.5802/pmb.5).
+
+Conversely a triple in (14) supplies a rational map. For b>=2 put its unique
+short-cycle zero at X=0 and its unique ramified point over 1 at X=infinity;
+these are distinct, leaving only X scaling. Factoring its zeros/poles yields
+(16)'s S. Its logarithmic derivative has the stated denominator and has no
+finite zero, so its numerator is constant; the residue at X=0 fixes that
+constant and gives (11). For b=1 put the ramified point over 1 at infinity;
+factor to f^n/g^m and use the same no-zero argument to get (12). The remaining
+coordinate freedom is affine in X. Fixing one f root at 0 and one g root at
+1 uses proved coprimality, and retaining every such choice loses no stratum.
+The scalar factors of H,K are carried explicitly, with their product fixed
+by C; all algebraic choices are retained. This is a finite combinatorial
+classification with exact algebraic reconstruction, not a claim to have run
+an unbounded coefficient search. Finally N/s=mnE/(LE-1)<=mn/(L-1), proving
+(15). This supplies the uniform bound missing from a bare contact ODE. QED.
+
+## 7. Continue THROUGH contact, including the zero angular point
+
+**Theorem 5 (complete regular contact continuation).** For a terminal contact
+of an actual pair, use the exact t-normalized chart
+
+    delta=u*tau^-a, t=tau^b, s=tau^-1.
+
+Every old term becomes u^k*tau^(bi-ak); each new coefficient is a finite
+polynomial in u, including contributions from every negative old row.
+The determinant is b*tau^(b-a-1), so the complete normalized pair has
+
+    F=tau^(mD)(h(u)+lower), G=tau^(nD)(k(u)+lower),
+    D(n h'k-m hk')=bC!=0.                                (17)
+
+Consequently h,k are squarefree and coprime at ALL finite u, including u=0.
+At a root u0 of h, h'(u0) and k(u0) are PROVED units. The exact formal
+coordinate xi=s^(mD)F therefore gives, by coefficientwise formal inversion,
+
+    F=s^(-mD)*xi, G=s^(-nD)*U(xi,s), U(0,0)!=0.           (18)
+
+At a root of k interchange the two. At every other finite point both
+normalized functions are units. Thus no common positive-multiplicity
+fractional-index state persists at or through these contacts. This is an
+actual continuation of the same pair, not a substituted local solution.
+Proof: (17) follows by the displayed determinant; a common or multiple root
+contradicts its nonzero constant. Formal inversion in C[[u-u0,s]] divides
+only h'(u0)!=0, proving (18) recursively at all orders. QED.
+
+The incoming angular infinity and the ORIGINAL opposite endpoint remain
+recorded in the composite map Phi of section 5. They are not identified or
+erased by (18). These local normal forms do NOT assert that the original
+polynomial-image marks can be satisfied, nor construct a polynomial inverse.
+Together Theorems 3--5 prove the requested finite termination-to-classified-
+contacts alternative, with exact continuation past its finite angular roots.
+They do not prove the stronger universal H9 collapse/exclusion of all contacts.
+
+## 8. Controls, execution and precise frontier
+
+Checkpoints 1 and 2 were pushed as 5e6e287 and faf1415. Checkpoint 3 is
+**AUTHOR PROOF**, unreviewed, for Theorems 4--5 and the bounded catalogue.
+**COMPUTATIONAL EVIDENCE:** 64,880 exact checks PASS in 1.480 seconds: the
+previous 58,174 checks plus 827 contact arithmetic slots, all three contact
+strata, 8 complete rational/polynomial contact controls, and permutation
+witnesses of degrees 3 and 6. Both H5 type-II algebraic roots and types I,
+III, IV remain. The pre-existing THREE H5 families n=4m-1, 2n=5m-1,
+n=3m-1 are not reduced to two. Finite checks prove no universal quantifier.
+
+**FAILED ROUTE / explicit local COUNTEREXAMPLE to deleting Z>0:**
+F=delta^2*t^6+t^-1, G=delta^3*t^9+(3/2)*delta*t^2 has J=3/2,
+(W,E,p)=(3,1,0), Z=-2. Its first break (-a,b)=(-7,2) has D=-1,
+not a positive-pole contact. Thus an unrestricted local theorem is false;
+this is not a counterexample to the marked theorem. The R6 rational
+companions retain their actual nonzero-root poles. The b=1 control
+H=t^2*((delta*t^2+1)^2+1), K=t^3*((delta*t^2+1)^3+3*(delta*t^2+1)/2)
+has J=-3t^6 and both minimum delta orders zero; it is correctly retained.
+For n=m+1 the regular local pair F=delta^m*t^(mW)+t,
+G=delta^(m+1)*t^((m+1)W)+(m+1)*delta*t^(W+1)/m has J=-(m+1)*t^(W+1)/m;
+Z=2 contacts really exist locally and are not falsely excluded globally.
+
+FIRST GAP FOR THE STRONGER COLLAPSE CLAIM: exclude globally descended lifts
+of the finite contact catalogue (14), with their actual monomial twists and
+original E_-, or supply a polynomial target/source descent that removes them.
+The finite-termination statement itself has no conditional adapter-existence
+premise left: every step is explicit and Lemma 2 produces its next choice.
+No independent review or repository-wide gate has been run; main/max/PLAN/
+proof-graph remain untouched. The only external theorem is the classical
+covering correspondence in section 6; no literature status claim is needed.

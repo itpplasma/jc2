@@ -165,11 +165,163 @@ def second_rank():
     check(states>0,'second rank nonvacuous')
     print(f'PASS independent multiplicity/source rank: {states} states')
 
+# P8: every directly enumerated actual contact arithmetic slot obeys D|Z,
+#     the defect bound on E and the Belyi-degree bound. All orientations survive.
+# P9: the reduced Belyi formulas, not their b-th powers, satisfy the predicted
+#     logarithmic equations on H5-shaped controls and the b=1 zero stratum.
+# P10: t-normalized contact transport has constant angular source and a unit
+#      Wronskian at ALL finite angular points, including zero.
+# P11: the two smallest displayed ramification passports have transitive triples.
+# P12: deleting Z>0 admits the explicit regular Laurent control below.
+
+def contact_arithmetic():
+    slots=0; kinds=set()
+    for m in range(2,6):
+      for n in range(m+1,10):
+       if gcd(m,n)!=1: continue
+       L=m+n
+       for p in range(1,13):
+        for a in range(1,10):
+         for b in range(1,n+1):
+          if gcd(a,b)!=1: continue
+          T=(p+1)*b-a
+          if T<=0 or T%L: continue
+          D=T//L
+          for E in range(1,7):
+           if (D+a*E)%b: continue
+           W=(D+a*E)//b; Z=(p+1)*E-W
+           if b==1:
+            profiles=[(-1,m*E,n*E)]
+           else:
+            profiles=[]
+            for eps in [0,1]:
+             if (m*D+a*eps)%b or (n*D+a*(1-eps))%b: continue
+             i=(m*D+a*eps)//b; j=(n*D+a*(1-eps))//b
+             if i<1 or j<1 or i+j!=p+1: continue
+             if (m*E-eps)%b or (n*E-1+eps)%b: continue
+             profiles.append((eps,(m*E-eps)//b,(n*E-1+eps)//b))
+           for eps,u,v in profiles:
+            slots+=1; kinds.add(eps)
+            check(Z>0 and Z%D==0,'positive contact defect and D|Z')
+            check(gcd(D,b)==1 and (m%b==0 or n%b==0),'contact divisor filter')
+            check(E<=(n*Z+1)//L,'uniform contact multiplicity bound')
+            check(1<=D<=p,'source contact index bound')
+            N=m*n*E//b; long=Z//D
+            check(m*n*E%b==0 and 2<=long<=N,'reduced Belyi degree and long cycle')
+            check(N<=m*n*Z//(L-1),'defect-bounded Belyi catalogue')
+            if eps==1:
+             zero=[n//b]+[n]*u; poles=[m]*v
+            elif eps==0:
+             zero=[m//b]+[m]*v; poles=[n]*u
+            else:
+             zero=[n]*u; poles=[m]*v
+            one=[long]+[1]*(N-long)
+            check(sum(zero)==sum(poles)==sum(one)==N,'complete passport lengths')
+            check(len(zero)+len(poles)+len(one)==N+2,'genus-zero passport')
+    check(kinds=={-1,0,1},'all three contact strata retained')
+    print(f'PASS contact arithmetic: {slots} slots, all three strata')
+
+def belyi_controls():
+    x,t,X,u,tau=s.symbols('x t X u tau')
+    controls=[]
+    for m in [2,3,4]:
+      n=m+1
+      f=1+X; g=1+s.Rational(m,n)*X
+      B=X*g**m/f**n
+      check(s.cancel(s.diff(B,X)/B-1/(X*f*g))==0,'epsilon=0 reduced Belyi identity')
+      W=2
+      F=x**m*t**(m*W)+t
+      G=x**n*t**(n*W)+s.Rational(n,m)*x*t**(W+1)
+      check(jac(F,G,x,t)==-s.Rational(n,m)*t**(W+1),'adjacent-index whole contact')
+      controls.append((m,n,m*W-1,m,1,W+1,F,G,-s.Rational(n,m)))
+    for d in [3,4]:
+      for m in [2,3]:
+        n=d*m-1; a=n-m; b=n
+        coeff=[s.S(0)]*(d+1); coeff[d]=s.S(1)
+        for j in range(d,0,-1):
+          coeff[j-1]=-coeff[j]*s.Rational(m*j-1,m*(d-j+1))
+        Q=sum(coeff[j]*X**j for j in range(d+1))
+        f=1-X; g=Q/coeff[0]; B=X*f**n/g**m
+        check(s.cancel(s.diff(B,X)/B-1/(X*f*g))==0,'epsilon=1 reduced Belyi identity')
+        actualX=x**b*t**a
+        F=x*t*(actualX-1); G=t*Q.subs(X,actualX)
+        check(jac(F,G,x,t)==-coeff[0]*t,'H5-shaped whole contact')
+        controls.append((m,n,a,b,1,1,F,G,-coeff[0]))
+    m,n,a,b,D,p=2,3,2,1,1,6
+    Z=X+1; f=Z**2+1; g=Z**3+s.Rational(3,2)*Z
+    B=f**n/g**m
+    check(s.cancel(s.diff(B,X)/B+3/(f*g))==0,'b=1 reduced Belyi identity')
+    F=t**2*f.subs(X,x*t**2); G=t**3*g.subs(X,x*t**2)
+    check(jac(F,G,x,t)==-3*t**6,'b=1 exact whole contact')
+    check(f.subs(X,0)!=0 and g.subs(X,0)!=0,'both minimum orders zero retained')
+    controls.append((m,n,a,b,D,p,F,G,s.S(-3)))
+    for m,n,a,b,D,p,F,G,C in controls:
+      # Independent t-normalized chart, including its finite zero angle.
+      h=s.cancel(F.subs({x:u*tau**(-a),t:tau**b})/tau**(m*D))
+      k=s.cancel(G.subs({x:u*tau**(-a),t:tau**b})/tau**(n*D))
+      check(not h.has(tau) and not k.has(tau),'contact angular homogeneity')
+      wronskian=s.expand(D*(n*s.diff(h,u)*k-m*h*s.diff(k,u)))
+      check(wronskian==b*C,'constant-angular unit Wronskian')
+      check(s.gcd(s.Poly(h,u),s.Poly(k,u)).degree()==0,'coprime all finite angular roots')
+      check(s.gcd(s.Poly(h,u),s.Poly(s.diff(h,u),u)).degree()==0,'h squarefree including zero')
+      check(s.gcd(s.Poly(k,u),s.Poly(s.diff(k,u),u)).degree()==0,'k squarefree including zero')
+      check(wronskian.subs(u,0)!=0,'zero angle not lost')
+      determinant=jac(u*tau**(-a),tau**b,u,tau)
+      check(s.cancel(determinant-b*tau**(b-a-1))==0,'t-normalized determinant')
+    print(f'PASS reduced Belyi identities and finite-angle continuation: {len(controls)} complete pairs')
+
+def permutation_controls():
+    from itertools import permutations
+    def compose(p,q): return tuple(p[q[i]] for i in range(len(p)))
+    def inv(p):
+      r=[0]*len(p)
+      for i,j in enumerate(p): r[j]=i
+      return tuple(r)
+    def cycles(p):
+      seen=set(); out=[]
+      for start in range(len(p)):
+       if start not in seen:
+        j=start; length=0
+        while j not in seen: seen.add(j); length+=1; j=p[j]
+        out.append(length)
+      return sorted(out)
+    def transitive(p,q):
+      reached={0}
+      while True:
+       enlarged=reached|{p[j] for j in reached}|{q[j] for j in reached}
+       if enlarged==reached: return len(reached)==len(p)
+       reached=enlarged
+    cases=[((0,2,1),[3],[1,2]),((1,2,0,4,5,3),[2,2,2],[1,1,4])]
+    for zero,polestyle,onestyle in cases:
+      witnesses=[]
+      for infinity in permutations(range(len(zero))):
+       if cycles(infinity)!=polestyle: continue
+       # sigma0 sigma1 sigmainf = 1; composition is right to left.
+       one=compose(inv(zero),inv(infinity))
+       if cycles(one)==onestyle and transitive(zero,infinity):
+        witnesses.append((zero,one,infinity))
+      check(bool(witnesses),'transitive finite-catalogue witness')
+      for zero,one,infinity in witnesses:
+       check(compose(compose(zero,one),infinity)==tuple(range(len(zero))),'passport product identity')
+      print(f'PASS passport degree {len(zero)}: {len(witnesses)} witnesses with fixed sigma0')
+
+def failed_unrestricted_route():
+    x,t=s.symbols('x t')
+    F=x*x*t**6+t**-1
+    G=x**3*t**9+s.Rational(3,2)*x*t**2
+    check(jac(F,G,x,t)==s.Rational(3,2),'negative-defect exact Laurent pair')
+    check((0+1)*1-3==-2,'Z>0 is essential')
+    a,b=7,2
+    check(b*3-a*1==-1,'first break has negative pole degree')
+    print('PASS failed overextension control: Z=-2, exact constant source')
+
+
 def main():
     if hasattr(signal,'SIGALRM'):
         signal.signal(signal.SIGALRM,lambda *_: (_ for _ in ()).throw(TimeoutError('45-second cap')))
         signal.alarm(45)
     arithmetic(); transport(); rational_controls(); root_selection(); second_rank()
+    contact_arithmetic(); belyi_controls(); permutation_controls(); failed_unrestricted_route()
     print(f'PASS {COUNT} exact checks in {time.monotonic()-START:.3f}s; no global-collapse claim')
 
 if __name__=='__main__':
