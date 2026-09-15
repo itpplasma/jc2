@@ -920,6 +920,20 @@ direct-resj-bc-nonzero-multiplicity-budget:
   provenance: gate-run
   result: PASS
   seconds: 10.73
+direct-resj-ci-alone-suffices-prefix-certificates:
+  cap_seconds: 300
+  command:
+  - python3 check_r7_prefix_model_astra.py
+  - python3 check_r7_finite_colength_astra.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r7_finite_colength_astra.py: 1cc223c60deab805811022ac30066f1f5a82f4713df6f7ceda1e69b29a53e64d
+    research/general-pq-carry-20260911/check_r7_prefix_model_astra.py: ca3afebe0fca5580b70b219c9f1eab2037618f3d9f5040f3c89c567b3b4bbbea
+    research/general-pq-carry-20260911/r7-finite-colength-astra-20260915.md: c509ec6c3a9cdbb7dc2fe0ed5eb5dbe23f4c943ec5dbac0265430707684fc9b1
+    research/general-pq-carry-20260911/r7-prefix-model-astra-20260915.md: edf6934fc56e626e2e87a202c09e2f18620a4ef3f4b10df9892418d1bf2ef27e
+  provenance: gate-run
+  result: PASS
+  seconds: 6.44
 direct-resj-miner-exact-presentation-and-b-cubed:
   cap_seconds: 600
   command:

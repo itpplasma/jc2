@@ -599,6 +599,18 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     form: the regular sequence must be exhibited after a change of
     generators, or by the Koszul/degeneration route). Nothing proves
     (CI_d) or (MR_d) at any d >= 5.
+    R7-1 continuation (16 Sep 02:30, live branch at 18f01d4, ingested as
+    direct-resj-ci-alone-suffices-prefix-certificates, AUTHOR PROOF):
+    Proposition 1 (controller-verified, elementary): (CI_d) ALONE proves
+    V(I_d) = {0} - a regular sequence of length dim R gives the Artinian
+    quotient with top weight 2d^2 - 3d and b^(d-1) in J_d; (MR_d) is
+    needed only for the exact Hilbert function. So THE B16 theorem is
+    now the single statement (CI_d): R_(2d), ..., R_(3d-2) is a regular
+    sequence for every d >= 4, both roots (exact at d = 4, 5 in char 0;
+    d <= 7 mod p). A comparison CI model L_d with the same weights exists
+    for every d, but no graded automorphism carries it to the actual
+    prefix (d = 4), so the bridge must be a height/specialization
+    argument on the rows themselves.
     Round 7 ingested (15 Sep 23:30): twenty-two worker branches merged
     as AUTHOR PROOF records under seven umbrella nodes
     (r7-resj-structure-lanes-author-proofs, r7-route-b-lanes-author-proofs,
