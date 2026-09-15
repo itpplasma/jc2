@@ -54,7 +54,7 @@ is an invertible triangular automorphism of a sufficiently ramified Laurent ring
 
     (a + (b-M) sigma/rho, M).
 
-Proof. Substitute directly. The coefficient of z^M in r(z+nu) is nonzero by the definition of multiplicity, and all smaller coefficients vanish. Its x exponent is (delta+sigma M)/rho = a+(b-M)sigma/rho. QED.
+Proof. Substitute directly. The coefficient of z^M in r(z+nu) is nonzero by the definition of multiplicity, and all smaller coefficients vanish. Its x exponent is (delta-sigma M)/rho = a+(b-M)sigma/rho. QED.
 
 This substitution need not preserve K[x,y]. Subsequent arguments must retain the inverse-image marking of that polynomial subring, as in direct-h6-marked-laurent-atlas; treating the translated finite Laurent support as an arbitrary polynomial chart is invalid.
 
