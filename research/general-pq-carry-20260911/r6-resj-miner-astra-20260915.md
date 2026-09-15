@@ -5,7 +5,7 @@ system (9),(11) of `h2ii-family-resj-astra-20260914.md`; q monic of degree
 d>=3, q'(0)=0, A(0)=-c^2/4, A'(0)=b, c A''(0)=-6 mu1, with BOTH
 leading roots and BOTH c=mu3 strata retained. Set a=A''(0)/2, so
 mu1=-ca/3 and mu0=ba/3. The chart implication carries the reviewed
-(Res_j) dictionary's hypotheses, d=j+1. **AUTHOR PROOF** of Lemmas 1-2
+(Res_j) dictionary's hypotheses, d=j+1. **AUTHOR PROOF** of Lemmas 1-3
 below; **OPEN** for uniform b^N membership and the terminal b=0 claim.
 Lemma 1 studies the special fibre b=c=0; it does not assume this fibre
 is the whole solution locus and does not claim to exclude b!=0.
@@ -131,13 +131,107 @@ original high coefficients followed by c=0 gives
 The checker establishes this via a univariate gcd (not a Groebner basis).
 It is a check of the central-fibre argument, not another Res_2 decision.
 
+## 3. What the grading does, and an exact power-certificate extractor
+
+**Lemma 3 (AUTHOR PROOF, all d>=3, both roots).** Put p=2d-1 and
+w=(1,...,d-2,d). Then:
+
+(a) in_w(I_d)=I_d, and in_w(I_d:b^infinity)=I_d:b^infinity.
+This holds for either maximum- or minimum-weight initial forms. Adding
+Z*b-1 with wt(Z)=-p also leaves the extended ideal unchanged by taking
+initial forms. Thus the proposed scaled-degree weight supplies NO new
+initial system. It is not a smaller tropical problem.
+
+(b) For any integer N>=1, b^N belongs to I_d if and only if there is a
+polynomial identity
+
+    1 = sum_e U_e R_e + (1-b)H,       wt_max(H) < N*p.     (4)
+
+From any such identity, explicit homogeneous cofactors are
+
+    C_e = sum_(i=1)^N b^(N-i) [U_e]_(i*p-e),
+    b^N = sum_e C_e R_e,              wt(C_e)=N*p-e.       (5)
+
+A negative-weight component means zero. These identities take place in
+the full polynomial ring over K_d, not in its fraction field. They lose
+neither c=0 nor a coefficient/minor zero stratum.
+
+Proof of (a). Every R_e is w-homogeneous of weight e by the reviewed
+recursion; hence I_d is graded. Each weight component of every f in I_d
+is again in I_d. Its initial form is therefore in I_d, proving one
+containment; each homogeneous generator is its own initial form, proving
+the other. If b^M f is in I_d, homogeneity of b implies b^M f_r is in
+I_d for every weight component f_r. Thus the saturation is also graded
+and the same argument applies. Z*b-1 is homogeneous of weight zero,
+so it too gives a graded ideal, even with the negative Z weight. QED (a).
+
+Proof of (b). If b^N=sum C_e R_e, take H=1+b+...+b^(N-1) and U_e=C_e;
+(4) follows. Conversely write W_i=[sum U_e R_e]_(i*p). Weight zero in
+(4) gives H_0=1, since the residual ideal has no weight-zero generators.
+For 1<=i<N, its weight i*p component gives
+H_(i*p)=b H_((i-1)*p)-W_i. At weight N*p, H_(N*p)=0 by the bound,
+so W_N=b H_((N-1)*p). Iterating these equalities gives
+b^N=sum_(i=1)^N b^(N-i)W_i. Expanding W_i by the homogeneity of R_e
+is precisely (5). Every resulting cofactor has the stated weight.
+No root selection, reducedness, or localization was used. QED (b).
+
+For the requested cubic, p<2d<=e makes the i=1 terms vanish. Thus
+
+    C_e = b*[U_e]_(4d-2-e) + [U_e]_(6d-3-e).             (6)
+
+This is an exact way to extract the requested weight-(6d-3) certificate
+from bounded cofactors of I_d+(1-b). It is NOT the missing construction
+of those U_e. Lemma 2 makes B_d/(b-1) a finite K_d[c]-module, so an exact
+presentation over ONE polynomial parameter is sufficient for the unit
+question. Neither that presentation nor a uniform unit witness is
+asserted here.
+
+Two distinct tropical pitfalls are relevant. A single arbitrary weight
+with monomial initial ideal does NOT prove torus emptiness: x^p-1 has
+initial monomial x^p at weight 1 but has the torus point x=1. After
+normalizing b=1 one must not claim that the original positive grading is
+the valuation of a solution. Moreover dense-torus emptiness misses zero
+strata: (x) in K[x,z] has no point with x*z!=0, yet x=0,z=1 survives
+off b=z=0. A correct tropical exclusion must preserve every coordinate
+support stratum, or invert only b, and actually exclude every relevant
+valuation. The elementary proof (a), not a quoted tropical theorem, is
+the reason the weight specified in the packet gives no simplification.
+
+The coefficient-shift alternative also does not supply a free symmetry:
+q(y)=y^d obeys q'(0)=0, whereas q(y+h) has derivative d*h^(d-1) at zero.
+Thus ordinary translation does not preserve this normalized parameter
+space. No derivative of a row was silently adjoined to I_d.
+
+## Controller computation request and prediction record
+
+Do not repeat the announced j=6 membership computation. Besides its
+requested exact cofactors, a useful output is the nonzero homogeneous
+pieces at weights 4d-2-e and 6d-3-e of any bounded certificate (4).
+Equation (6) converts them to the cubic module target with no minor
+inversion. If the available certificate violates the bound on H, it
+proves at most the larger power supplied by (5), not cubic membership.
+The complete input system is exactly R5 (5)-(9), with b-1 adjoined;
+B_d/(b-1) is finite over K_d[c] by Lemma 2. A direct b^3 witness from the
+rank-two module is equally acceptable and needs no dehomogenization.
+
+All executed numerical/symbolic predictions matched. The natural-weight
+simplification did not materialize: Lemma 3(a) proves it is an identity
+operation. This is an obstruction to that shortcut, not to Res_j or to
+other tropical weights with a justified valuation argument. The
+construction recurrence in coefficient index r is not by itself a
+transfer of tail cofactors between degrees d and d+1; no such transfer
+has been obtained here. No rational Groebner bases or heavy CAS ran.
+
 ## First gap
 
 An all-d identity b^N=sum H_e R_e (or its rank-two module counterpart)
 is not proved. Lemma 1 concerns the already b=0 central fibre, not the
 b!=0 locus. Lemma 2 proves finite generation over the source parameters, but its
 hostile algebra shows exactly why this does not give b^3, or any power
-of b, in I_d. The missing step remains a property of the actual GGV rows.
+of b, in I_d. Lemma 3 supplies an exact certificate extractor, not its
+input. The first unsupported implication is from the actual descending
+recursion to the existence, for every d, of cofactors in (4) of the
+required weight (or directly of the rank-two module witness).
 
 ## Controls
 
@@ -158,3 +252,7 @@ applications of the GGV reduction. The completion, finite-row,
 in the reviewed dictionary and R5 review; their chart exclusions are not
 claimed to have been rerun here. No row is dropped and no perfect-power
 inference about a leading chart coefficient is made.
+
+Checker final tier: exact central-fibre and grading oracles, power-certificate
+extraction with synthetic identities and deliberately invalid shortcuts.
+These controls do not assert a uniform GGV power certificate.
