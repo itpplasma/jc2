@@ -1,6 +1,6 @@
 # R9-04: finite source column from the original H5 source equation
 
-Status: PROVED HERE on the permitted H5 families A and B, at the literal marked-support/common-H scope. No family-specific Omega formula is used.
+Status: **AUTHOR PROOF; independent review pending** on the permitted H5 families A and B, at the literal marked-support/common-H scope. No family-specific Omega formula is used.
 
 ## 1. Original finite chart and the source face
 
