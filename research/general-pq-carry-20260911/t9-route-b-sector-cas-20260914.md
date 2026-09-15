@@ -147,12 +147,14 @@ b = 0-free normalisation): variables c_2..c_{d-1}, a_3..a_{2d-1}, a, [m, w].
 | c0 m!=0 d=5 | 13 | 19 | EMPTY | 0.21 |
 | c0 m!=0 d=6 | 16 | 23 | EMPTY | 6.4 |
 | c0 m!=0 d=7 | 19 | 27 | EMPTY | 306 |
-| c0 m!=0 d=8 | 22 | 31 | TIMEOUT 600 s (char 0 and mod 1073741827); acluster jobs 21750577 (char 0), 21750578 (mod p) | pending |
+| c0 m!=0 d=8 | 22 | 31 | local TIMEOUT 600 s; **acluster 21750577: EMPTY (`[-1]:`, char 0, 16 threads, 8h08m39s)**; 21750578 mod p: EMPTY (4h00m01s) | - |
 
 So at d = 5, 6, 7 the c = 0 sector is empty at both roots and both m strata as
 a char-0 msolve unit ideal (exact for the files, no cofactor certificate; the
 same evidence tier as the d = 7, 8 charts of `ggv-b16-ode-certificates-sonnet`),
-and at d = 8 for m = 0.  The d = 8, m != 0 decision is pending on the cluster.
+and now also at d = 8 for both m strata (m != 0 confirmed char-0 by acluster
+job 21750577, `[-1]:`, sha256 `b9c8b8a9...`, fetched with `slurm/fetch.sh`
+into `cluster_acluster_21750577.msout.txt`).
 
 ### 3.2 Per-profile results
 
@@ -290,10 +292,12 @@ c != 0 and m saturated; both roots by Galois conjugation)
 | bc m!=0 d=5 | 14 | 19 | EMPTY | 0.61 |
 | bc m!=0 d=6 | 17 | 23 | EMPTY | 11.3 |
 | bc m!=0 d=7 | 20 | 27 | EMPTY | 363 |
-| bc m!=0 d=8 | 23 | 31 | local TIMEOUT 600 s (char 0 and mod p); acluster jobs 21750580 (char 0), 21750581 (mod p) | pending |
+| bc m!=0 d=8 | 23 | 31 | local TIMEOUT 600 s; **acluster 21750580: EMPTY (`[-1]:`, char 0, 16 threads, 7h39m28s)**; 21750581 mod p: EMPTY (6h24m09s) | - |
 
 d <= 6 agree with the known decisions (controls); d = 7 (both strata) and d = 8
-(m = 0, on scluster, transcript `cluster_scluster_2720218.*`) are char-0 unit
+(both strata: m = 0 on scluster, transcript `cluster_scluster_2720218.*`;
+m != 0 on acluster job 21750580, `[-1]:`, sha256 `e6af8fe6...`, fetched with
+`slurm/fetch.sh` into `cluster_acluster_21750580.msout.txt`) are char-0 unit
 ideals in this formulation (the certificates note had it chart by chart with
 the older mu0 != 0 saturation, which by mu0 = bc/3 is the same sector).
 
@@ -409,10 +413,14 @@ the slurm log records the input sha256 and 30 min 4 s / 32 min 15 s wall time);
 `t9rb_full_bc_mnz_d8.ms` (e6af8fe6f0ba1d4da3a4be416e890e298c7dada40c89dea91c50eb
 d695cd4f3e) -> acluster 21750580, `t9rb_full_bc_mnz_d8_p1073741827.ms`
 (d05935be57f551280163c054d1536ab3f4ef2b6346fef239707ae019860d023e) -> acluster
-21750581; all 16 threads, 12 h, 200 G, msolve default options.  The four
-acluster jobs were RUNNING at the time of writing; their results are to be
-fetched with `slurm/fetch.sh` and read with `check_msolve_result.py`; they
-are NOT reported here.
+21750581; all 16 threads, 12 h, 200 G, msolve default options.  All four
+acluster jobs COMPLETED and were fetched with `slurm/fetch.sh` on 15
+September 2026: 21750577 (char 0, c0 mnz d8) EMPTY `[-1]:`, 8h08m39s;
+21750578 (mod p) EMPTY, 4h00m01s; 21750580 (char 0, bc mnz d8) EMPTY
+`[-1]:`, 7h39m28s; 21750581 (mod p) EMPTY, 6h24m09s (elapsed times from
+`sacct`; local copies `cluster_acluster_2175057{7,8,0,1}.msout.txt/.slurm.txt` in
+this directory). Together with the scluster jobs above, both sectors are
+now char-0 msolve unit ideals at every d <= 8, both m strata.
 
 Per-profile cascade (`profile_results.json`: tag, k, H, J, budget flags, F/L/P
 verdicts with seconds, sha256 of the stage-F input; the stage-F inputs are
@@ -441,6 +449,32 @@ by `t_route_system(profile, 'P')` for the profiles named in 3.5.
 The per-profile stage-F/L/P inputs (about 400 files) are not committed
 either; `profile_results.json` keeps the stage-F input hashes and the
 checker regenerates and replays one of them.
+
+## 6b. d = 9 runs
+
+The four full unstratified systems at d = 9 (sector c0 and bc, both m strata;
+built by the same `full_system(9, sector, m_stratum)` as d <= 8, with the
+mod-`1073741827` copy for the fallback run) were exported and submitted to
+the clusters, char 0 and the fallback prime each, 32 threads, 24 h, 300 G,
+via `slurm/submit_msolve.sh`. A 10-minute local sanity check of
+`full_c0_m0_d9.ms` (`msolve -t 4`, `timeout 600`) did not finish, as
+expected at this size; it confirms the file is well-formed msolve input
+(F4 rounds were progressing, no parse error) and nothing more.
+
+| tag | nvars | gens | sha256 (char 0) | cluster | job id | sha256 (mod p) | cluster | job id |
+|---|---|---|---|---|---|---|---|---|
+| full_c0_m0_d9 | 23 | 34 | `c7af281f...44a6844ab7ea` | acluster | 21750748 | `1a6ac69b...427fe73941` | scluster | 2751482 |
+| full_c0_mnz_d9 | 25 | 35 | `ca37f829...ec7e0536cf0ee` | acluster | 21750749 | `a7b9eed9...39e458cff1a8b50` | scluster | 2751492 |
+| full_bc_m0_d9 | 25 | 35 | `512332e6...ff9b4f99de32e78` | acluster | 21750750 | `5bac79d0...13bf1d12e398e32c2` | scluster | 2751512 |
+| full_bc_mnz_d9 | 26 | 35 | `3434d4ce...5feae6723c82925f` | acluster | 21750751 | `23aa371a...878a0966385258b481` | scluster | 2751523 |
+
+All eight jobs were PENDING/RUNNING at submission time (15 September 2026);
+their results are to be fetched with `slurm/fetch.sh` and read with
+`check_msolve_result.py`, and are NOT reported here. Input files
+`t9rb_full_{c0,bc}_{m0,mnz}_d9[.p1073741827].ms` are committed in
+`controller-uniform/cas-pipeline/t9-route-b/`; the checker (section 7,
+check 9) rebuilds all eight files with `full_system(9, ...)` and compares
+sha256 against the values above, independent of the cluster run.
 
 ## 7. Checker and prediction record
 
