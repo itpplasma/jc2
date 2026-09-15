@@ -499,7 +499,15 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     repeated roots (q(alpha) - alpha q'(alpha) != 0) and, for m = 0, an
     annihilating operator T for the curve V = 0 with the budget
     sum max(e_i - 2, 0) <= d + 1 - k0 (one-point support impossible);
-    m != 0 untouched; squarefree D untouched. R5-1 (mixed-contact
+    m != 0 untouched; squarefree D untouched. R6-2 (65468c3, Opus
+    CONDITIONAL-PASS, 53-check oracle, merged as
+    direct-resj-bc-nonzero-multiplicity-budget): a third-order
+    annihilator on the quartic gives, for m != 0 from A | V alone, the
+    budget sum max(e_i - 3, 0) <= d + 3, so bounded-support strata (at
+    most s distinct roots of A) are EMPTY for d >= 3s + 4 uniformly in
+    d; one-point support excluded at every d >= 3 with the char-0
+    certificates; the squarefree / many-point sector is what remains
+    of bc != 0. R5-1 (mixed-contact
     divisor, 6419046, Opus CONDITIONAL-PASS, 492-check oracle, merged as
     direct-resj-mixed-divisor-two-locations-excluded): on c = 0, b != 0
     every mixed divisor with exactly TWO distinct nonzero root locations
@@ -902,6 +910,14 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     summary claiming it; the H10 gap is unchanged: impose G, the
     negative block and the shared infinity equation on the atlas
     (two-endpoint compatibility, round-6 prompt R6-4).
+    Status (chris, 15 Sep 14:00): the worker's tip 8f7ae15 ("uniform
+    H5 exclusion outside two degree families", a connector checkpoint
+    without checker) reviewed FAIL by Opus (18-check oracle): the only
+    verifiable content restates H9's (R4.6)/(R4.9); the removal of the
+    third family n = 3m-1 by an "inner recursion" has no definition,
+    no equation and no checker anywhere; NOT merged (review kept as
+    controller-uniform/reviews/r3-h10-universal-endgame-astra-opus-5-FAIL.md,
+    branch archived as a tag). H9 Theorem 7's three families stand.
 
 ## 4. Technical work packages (owner per item)
 
