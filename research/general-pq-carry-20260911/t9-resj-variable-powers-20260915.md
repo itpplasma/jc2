@@ -427,7 +427,7 @@ quotient by the earlier ones, in every weight, for every d.
 Environment: python-flint 0.9.0 locally (0.8.0 in the acluster `cas`
 env), Singular 4.4.1, local cap 600 s per run. Transcripts of the cluster
 jobs are committed under `controller-uniform/cas-pipeline/t9-resj/`
-(`<job>-<id>.run.log`, sha256 below); nothing above 2 MB is committed.
+(`<job>-<id>.run.txt`, sha256 below); nothing above 2 MB is committed.
 
 Regression (`python3 check_t9_resj_variable_powers.py`, 12 PASS, 40 s):
 (a) d = 4, 5: one exact functional per weight 2d..s with full support
@@ -446,13 +446,13 @@ Options: `--d D --weights A B [--exact]` (monomial-freeness transcript),
 `--d D --var V [--N N] [--supports]`, `--d D --froberg` (the prediction
 for any d), `--d D --stepwise` (the Singular prefix-ideal oracle).
 
-Cluster transcripts (sha256): `t9-resj-d7cert-21750701.run.log`
-daaaa918..., `t9-resj-d8sing-21750702.run.log` a9d9988e...,
-`t9-vp-d7exact-21750752.run.log` bf73fd32..., `t9-vp-d8mf-a-21750753.run.log`
-5fb5fd1c..., `t9-vp-d8mf-b-21750754.run.log` 1da886cf...,
-`t9-vp-d8full-21750755.run.log` 3c6c320a... (partial, job running),
-`t9-vp-d8kbase-21750756.run.log` 10eb7f73..., `t9-vp-d9mf-21750757.run.log`
-b036607c... (partial, job running), `t9-vp-d8socle-21750758.run.log`
+Cluster transcripts (sha256): `t9-resj-d7cert-21750701.run.txt`
+daaaa918..., `t9-resj-d8sing-21750702.run.txt` a9d9988e...,
+`t9-vp-d7exact-21750752.run.txt` bf73fd32..., `t9-vp-d8mf-a-21750753.run.txt`
+5fb5fd1c..., `t9-vp-d8mf-b-21750754.run.txt` 1da886cf...,
+`t9-vp-d8full-21750755.run.txt` 3c6c320a... (partial, job running),
+`t9-vp-d8kbase-21750756.run.txt` 10eb7f73..., `t9-vp-d9mf-21750757.run.txt`
+b036607c... (partial, job running), `t9-vp-d8socle-21750758.run.txt`
 42a27715... (full digests: `sha256sum` of the committed files).
 
 Local transcripts (scratch scripts on top of the checker's functions):

@@ -1321,11 +1321,11 @@ t9-resj-ideal-primary-socle-weights:
   date: '2026-09-15'
   files:
     research/general-pq-carry-20260911/check_t9_resj_module_membership.py: 68ed7ca809121a172d53bf9b4c9a1ca15eba01cd12ffb462926ed86e2a74c960
-    research/general-pq-carry-20260911/t9-resj-module-membership-20260915.md: f5315030377a18bc95e0de259c8ece8ed26749dead60cc2520d8ac067d454e87
+    research/general-pq-carry-20260911/t9-resj-module-membership-20260915.md: fc1e632137d4957e55ac6984749f85e0751fc4b73811b32bed7252ace9d87bd1
     research/general-pq-carry-20260911/t9_resj_cluster_job.py: c6e0a7eb7caed856d2127a192c5df61004d03006d94d369f908b878c97bdf609
   provenance: gate-run
   result: PASS
-  seconds: 23.32
+  seconds: 21.72
 t9-route-b-sector-cas-fixed-d:
   cap_seconds: 300
   command:
