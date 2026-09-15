@@ -194,8 +194,7 @@ def transport_and_hostile_source():
     modulus=54*beta**2-36*beta+5
     def red(f):
         return S.Poly(S.expand(f),beta,domain='EX').rem(S.Poly(modulus,beta,domain='EX')).as_expr()
-    c=S.Rational(4,3); dd=S.Rational(2,9)+4*beta/3; ee=4*beta/9-S.Rational(81,1)
-    ee=4*beta/9-S.Rational(4,81)
+    c=S.Rational(4,3); dd=S.Rational(2,9)+4*beta/3; ee=4*beta/9-S.Rational(4,81)
     h=z**9+z**5+beta*z; k=z**12+c*z**8+dd*z**4+ee
     eq(red(4*S.diff(h,z)*k-3*h*S.diff(k,z)),4*red(beta*ee),'R9_02_contact_both_roots')
     check(S.gcd(S.Poly(modulus,beta),S.Poly(beta*ee,beta)).degree()==0,'R9_02_both_sources_nonzero')
