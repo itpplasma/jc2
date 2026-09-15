@@ -1377,9 +1377,10 @@ r7-resj-structure-lanes-author-proofs:
   result: PASS
   seconds: 44.08
 r7-route-b-lanes-author-proofs:
-  cap_seconds: 300
+  cap_seconds: 900
   command:
   - python3 check_r7_bc_squarefree.py
+  - python3 oracle_r7_route_b_lanes_opus.py
   - python3 check_r7_bc_squarefree_sol.py
   - python3 check_r7_ggv_global_connection.py
   - python3 check_r7_mixed_origin_rows.py
@@ -1393,6 +1394,7 @@ r7-route-b-lanes-author-proofs:
     research/general-pq-carry-20260911/check_r7_mixed_origin_rows.py: 2b8a4bcfddc75dff516b65bb1eb6c6333726d38d25cb817d54fab3fe730e00be
     research/general-pq-carry-20260911/check_r7_mixed_origin_rows_cyclic.py: a23031230e47cc9abc25d2cf6f76c4cd0a6814b8bc159dfaa61ae3564b40d240
     research/general-pq-carry-20260911/controller-uniform/handoffs/r7-global-connection-square-class-astra-20260915.md: c6d72f6bd9c1629866fdc889ce6b14610c203e6741b2fddfd4a3e7d68d26134c
+    research/general-pq-carry-20260911/oracle_r7_route_b_lanes_opus.py: 717ad6521ac8a0b6a5c8a27bfde5e58a640e981171f798e9fd5e35154c3941af
     research/general-pq-carry-20260911/r6-mixed-moment-gpt-6-astra-pro-20260915-sol.md: eb7ee1882f17726b0e5a67f2da35bf53191dc96bfcc99c2b19e38560a391a3de
     research/general-pq-carry-20260911/r7-bc-squarefree-gpt-5-6-sol-20260915.md: 8cdf61271d6814ed0bc94677f933f4ea9619dca75af07e7f97fe788fbce5164f
     research/general-pq-carry-20260911/r7-bc-squarefree-gpt-6-astra-pro-20260915.md: bfdb96f4e59cd32e5959577e16ea0eede2f596f1a2081e403c2ae3671c1ef910
@@ -1401,7 +1403,7 @@ r7-route-b-lanes-author-proofs:
     research/general-pq-carry-20260911/r7-mixed-origin-rows-astra-20260915.md: a7c113180d58640027e3c8f050cfee0bacdb186996a6b7518579e4cc941f8d70
   provenance: gate-run
   result: PASS
-  seconds: 9.77
+  seconds: 29.05
 t1-python-replays-cluster:
   cap_seconds: 60
   command:

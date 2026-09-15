@@ -538,7 +538,16 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     root) is impossible for every multiplicity pair in both m strata
     (an identity in Q(t) against a positive-real embedding / a p-adic
     valuation); the mechanism needs exactly one regular location, so
-    two or more regular roots (where the d = 48 control lives) remain. R5-3 (symbolic miner,
+    two or more regular roots (where the d = 48 control lives) remain. Round-7 Route B lanes (16 Sep, one joint Opus review,
+    CONDITIONAL-PASS, 810-check oracle, node r7-route-b-lanes-author-
+    proofs promoted at scope): on bc != 0 the real-split m = 0 sector
+    and the complex collinear-root sector are EMPTY for every d; trace
+    identities are mechanism obstructions only; on c = 0 the cyclic
+    mixed sector (two cyclic orbits, arbitrary multiplicities,
+    k = (3 ell + 1)/2, m = 0) is empty and cyclic m != 0 profiles are
+    empty for every ell >= 2. OPEN: bc != 0 with m != 0 and the
+    non-collinear m = 0 many-point sector; mixed c = 0 noncyclic
+    profiles with >= 3 locations off the real-ray geometry. R5-3 (symbolic miner,
     ea47fe4, Opus CONDITIONAL-PASS, 65-check oracle, merged as
     direct-resj-miner-exact-presentation-and-b-cubed): the exact
     descending presentation of (C_d) for every d with unit divisors and
