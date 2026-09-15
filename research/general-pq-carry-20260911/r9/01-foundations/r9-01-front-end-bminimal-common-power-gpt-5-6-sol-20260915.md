@@ -69,7 +69,17 @@ with
 
 `D(A)=mW A`, `D(B)=nW B`, `W!=0`, `gcd(m,n)=1`.
 
-Because the full bracket `J(P0,Q0)` is a nonzero constant and the starting weight is positive, the homogeneous contribution at the face weight is zero; hence `J(A,B)=0`.
+The endpoint data give
+
+`W=rho*r0-h*s0=rho*(r0-s0)+(rho-h)*s0 >= rho`,
+
+because `r0>s0>=0`. Hence
+
+`(m+n)W-(rho-h) >= (m+n-1)rho+h > 0`.
+
+For the `(rho,-h)` grading, a Jacobian bracket lowers total weight by `rho-h`. Therefore the highest possible homogeneous weight of `J(P0,Q0)` coming from the two leading faces is `(m+n)W-(rho-h)>0`, and its component at that weight is exactly `J(A,B)`. But the full bracket is the nonzero constant `kappa`, which has weight zero. Its positive-weight component must vanish, so
+
+`J(A,B)=0`.
 
 The Euler identity gives
 
