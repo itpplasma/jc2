@@ -539,7 +539,12 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     ideal at j = 2, b^3 (not b^2) at j = 3 (exact) and j = 4, 5
     (modular), the full-row-rank cubic mechanism impossible for
     j = 7..30, a rank-two module presentation with a cubic target; no
-    uniform recurrence found; first undecided case j = 6 (d = 7).
+    uniform recurrence found; first undecided case j = 6 (d = 7). R6-3
+    continuation (d7e7d06, Opus CONDITIONAL-PASS, merged into the same
+    node): at b = c = 0 the only solution is q = y^d, A = lambda y^(2d)
+    for every d (so rad(I_d + (b,c)) = (q, c)); B_d finite over
+    K_d[B, C]; the homogeneous cofactor equivalence for b^N in I_d;
+    corollary: a uniform V(I_d) = {0} proves (Res_j) outright.
     T9 (evening, t9-route-b-sector-cas-fixed-d): by char-0 msolve both
     open sectors are EMPTY at every fixed d computed (c = 0: d = 5..8
     at m = 0, d = 5..7 at m != 0; bc != 0: d = 3..7 both strata, d = 8

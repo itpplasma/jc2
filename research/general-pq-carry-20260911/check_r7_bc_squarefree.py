@@ -5,6 +5,9 @@ Predictions frozen before execution:
    natural squarefree slope trace is F_d(a)/a^2 at BOTH leading roots.
 2. A trace-only auxiliary-V control has all listed traces zero but a
    NONZERO slope defect. It is not a solution of the prescribed quartic V.
+3. The all-d Mason controls are squarefree for generic c; exact c=1
+   samples d=3,4,5,8 are predicted to avoid the exceptional parameters.
+   The m!=0 radical degree is 8d+3; the cancelled m=0 degree is 4d.
 Independent oracles: original square; quotient multiplication matrices;
 polynomial residue calculations. Finite tests are not all-d proofs.
 """
@@ -87,5 +90,38 @@ T=mult_matrix(2*y-3,D0)
 check('traceless unit',T.trace()==0 and T*T==s.eye(2))
 Gram=s.Matrix(2,2,lambda i,j:mult_matrix(y**(i+j),D0).trace())
 check('trace pairing nondegenerate',Gram.det()!=0)
+
+# Direct polynomial oracles for the all-d generic-pencil proof.
+t=s.symbols('t')
+Ggen=2*m-4*b*t-s.Rational(8,3)*m*c*t*t-s.Rational(16,3)*b*c*t**3
+fgen=t*Ggen
+Vz=s.Rational(3,8)*z**4-s.Rational(3,4)*m*z**3+s.Rational(3,2)*b*y*z*z+m*c*y*y*z+2*b*c*y**3
+check('parametrized quartic',s.expand(Vz.subs({y:fgen,z:Ggen}))==0)
+for dd in [3,4,5,8]:
+    qq=1+y**dd
+    _,_,VV=pieces(s.Integer(1),qq,s.Integer(1),s.Integer(1),c)
+    V0=s.expand(VV.subs(c,0)); Cc=s.expand(s.diff(VV,c))
+    check('m=1 pencil coprime d='+str(dd),s.degree(s.gcd(V0,Cc),y)==0)
+    Wr=s.expand(s.diff(V0,y)*Cc-V0*s.diff(Cc,y))
+    check('m=1 critical polynomial d='+str(dd),s.degree(Wr,y)==5*dd+1 and Wr.coeff(y,5*dd+1)==s.Rational(3,8)*(3*dd-2))
+    G=s.expand(Ggen.subs({m:1,b:1,c:1})); f=t*G
+    X=s.expand(1+f**dd); H=s.expand(X-G)
+    for name,F,var in [('V',s.expand(VV.subs(c,1)),y),('q(f)',X,t),('G',G,t),('H',H,t)]:
+        check('m=1 squarefree '+name+' d='+str(dd),s.degree(s.gcd(F,s.diff(F,var)),var)==0)
+    check('m=1 coprime triple d='+str(dd),all(s.degree(s.gcd(U,W),t)==0 for U,W in [(X,G),(X,H),(G,H)]))
+    raddeg=sum(s.degree(F,t) for F in [X,G,H])
+    check('m=1 exact radical d='+str(dd),raddeg==8*dd+3 and 4*dd<=raddeg-1)
+    qzero=y**dd
+    _,_,Vzero=pieces(s.Integer(1),qzero,s.Integer(0),s.Integer(1),c)
+    Fzero=s.cancel(Vzero/y**3)
+    check('m=0 pencil from quartic d='+str(dd),s.expand(Fzero-(s.Rational(3,8)*y**(4*dd-3)+s.Rational(3,2)*y**(2*dd-2)+2*c))==0)
+    G0=s.expand(Ggen.subs({m:0,b:1,c:1})); f0=t*G0
+    X0=s.expand(t**dd*G0**(dd-1)); P=s.expand(X0-1)
+    check('m=0 cancellation d='+str(dd),s.expand(f0**dd-G0-G0*P)==0)
+    for name,F,var in [('V/y^3',s.expand(Fzero.subs(c,1)),y),('G',G0,t),('P',P,t)]:
+        check('m=0 squarefree '+name+' d='+str(dd),s.degree(s.gcd(F,s.diff(F,var)),var)==0)
+    radical=s.exquo(X0,s.gcd(X0,s.diff(X0,t)),t)
+    check('m=0 exact radical d='+str(dd),s.degree(radical,t)==3 and s.degree(P,t)==4*dd-3 and s.degree(s.gcd(X0,P),t)==0)
+    check('m=0 Mason slack d='+str(dd),3+s.degree(P,t)-1-s.degree(X0,t)==2)
 signal.alarm(0)
 print(f'{passed} PASS, 0 FAIL; {time.monotonic()-START:.3f} s')

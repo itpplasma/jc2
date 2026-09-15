@@ -121,11 +121,95 @@ V, every trace in (3) vanishes, and h!=0. The auxiliary V has different
 middle coefficients: it is explicitly NOT a normalized GGV solution.
 This tests exactly the mistake of using only the trace/residue data.
 
+## 2. All-d squarefree controls for the direct Mason identity
+
+**Lemma 2 (AUTHOR PROOF; a mechanism obstruction, NOT solutions).** For
+every d>=3 there are data with q monic, q(0)=m, q'(0)=0, bc!=0,
+A|V, deg A=2d, either allowed lc(A), squarefree D and p, and the two
+primitive divisibilities, for which the direct three-term Mason bound
+is satisfied. This holds in BOTH m strata. These data need not satisfy
+the A jets or slope. They are not counterexamples to the terminal claim.
+
+Choose a fixed c transcendental over Q and b=1. For m=1 put q=1+y^d.
+Then V=V0+c C with
+```
+V0=(3/8)q^2(y^(2d)+4y-1), C=y^2(q+2y).                  (4)
+```
+These are coprime. At y=0, V0=-3/8; at q=0, C=2y^3!=0.
+At q=-2y with y!=0, V0=6y^3(y+2); a remaining common root would
+require y=-2 and 1+(-2)^d=4, impossible for d>=3.
+The derivative numerator V0'C-V0 C' has degree 5d+1 and leading
+coefficient (3/8)(3d-2), hence is nonzero. A repeated root of V0+c C
+would be its algebraic root alpha and force c=-V0(alpha)/C(alpha)
+algebraic. Thus V is squarefree for the chosen transcendental c.
+It has degree 4d, and none of its roots is zero or a root of q.
+
+The primitive construction of [R] applied to the WHOLE quotient C[y]/V
+now identifies it with C[t]/H, up to the nonzero scalar leading
+coefficient of H: both dimensions and deg H are 4d. Hence H is also
+squarefree. G is squarefree for the same generic-pencil reason:
+its constant and c coefficients, 2-4t and -(8/3)t^2(1+2t), are coprime.
+Also q(f) is squarefree. Factor q into its distinct algebraic roots
+zeta, zeta^d=-1. In f-zeta the constant and c coefficients are
+2t-4t^2-zeta and -(8/3)t^3(1+2t); they are coprime because zeta is
+neither 0 nor -2. Apply the same argument to each factor f-zeta.
+Finally q(f), G and H are pairwise coprime, since G=0 gives q(f)=1.
+Thus in q(f)-G=H the EXACT radical degree is
+```
+4d+3+4d=8d+3, and Mason only says 4d<=8d+2.              (5)
+```
+
+For m=0 instead take q=y^d. Directly from the prescribed V,
+```
+V/y^3=(3/8)y^(4d-3)+(3/2)y^(2d-2)+2c = F_c.
+```
+Its derivative is a nonzero polynomial over Q independent of c;
+a repeated root would again force c algebraic. Thus F_c is squarefree,
+of degree 4d-3, with no zero root. Now G=-4t-(16c/3)t^3 and
+```
+H=G P, P=t^d G^(d-1)-1, deg P=4d-3.                    (6)
+```
+The WHOLE quotient C[y]/F_c identifies with C[t]/P by the primitive
+construction and equality of dimensions, so P is squarefree.
+In the coprime identity t^d G^(d-1)-P=1 the first term has EXACTLY
+three distinct roots (zero and the two nonzero roots of G). Therefore
+```
+deg rad(t^d G^(d-1) P)=4d,
+Mason only says 4d-3<=4d-1: a slack of TWO.               (7)
+```
+In particular squarefreeness does not reverse this inequality.
+
+To obtain A, in the m=1 case select any 2d roots of V, and in the m=0
+case select any 2d-1 roots of F_c for D and set A=yD. Scale by either
+root a of F_d so that lc(A)=a. The selected primitive polynomial p is
+squarefree with degree 2d or 2d-1, divides H (P in the second case),
+and satisfies p|D(f) and gcd(p,tG)=1. In (5), write H=p times its
+squarefree complementary factor; in (7), write P that way. Both are
+legitimate squarefree factor patterns of the exact required degrees.
+One can explicitly choose a subset that fails the constant jet A(0)
+=-1/4 (m=1) or D(0)=1 (m=0): not all subset products are equal,
+since exchanging one of the distinct nonzero roots changes the product.
+Nor is c asserted to equal [y^2]A in these controls. QED.
+
+For completeness, the Mason inequality used here needs no imported
+classification: if X-Y=Z are pairwise coprime and not all constant,
+W=X'Y-XY' is nonzero and XYZ/rad(XYZ) divides W, by counting the
+orders at each root. Its degree bound gives deg Z<=deg rad(XYZ)-1;
+cyclically interchange the polynomials to get the bound for their maximum.
+
+This proves that the two divisibilities plus the exact squarefree radical,
+target degrees, q jets and leading root CANNOT by themselves exclude the
+sector. It does not obstruct Mason applied to a DIFFERENT identity that
+uses the missing A jets and full slope. Exact c=1 regressions at
+ d=3,4,5,8 all avoided the exceptional parameters as predicted.
+Checkpoint: 106 PASS, 0 FAIL, 1.003 s; no rational Groebner computation.
+
 ## First gap
 
 For complex squarefree D, prove that the complete normalized quartic
 V=A(4yA'-6A+L) is impossible. Lemma 1 rules out only the proposed
-nonzero value of the natural slope trace. It does not rule out D.
+nonzero value of the natural slope trace. Lemma 2 blocks direct Mason
+from the listed partial data. Neither excludes a normalized complex D.
 
 ## Controls and checkpoint
 
