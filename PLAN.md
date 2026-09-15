@@ -530,7 +530,17 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     d-only contradiction from the different (the two presentations
     are the same algebra). So (Res_j) holds through j = 7 by exact
     fixed computations (j <= 5 with j = 4, 5 cofactors pending);
-    the uniform statement is what is left. Round-4 prompts on slopbox target exactly these two
+    the uniform statement is what is left.
+    T9 (15 Sep, t9-resj-ideal-primary-socle-weights): on the miner's
+    exact presentation the residual ideal I_d is (q,c)-PRIMARY of finite
+    colength at d = 4..7 (socle weights 14, 21, 30, 39; the counting
+    bound s(d) >= g(d) is exact for every d), so the least N with
+    b^N in I_d is 3, 3, 3, 4 and grows without bound: the b^3 pattern
+    breaks at d = 7 and no fixed-exponent uniform certificate exists;
+    (Res_6) at d = 7 is exact (b^4 in I_7). The uniform theorem to aim
+    at is therefore "the weighted-homogeneous rows have only the
+    trivial common zero" (finite colength), not a module membership
+    with fixed exponent (addendum to the round-6 lanes). Round-4 prompts on slopbox target exactly these two
     sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes

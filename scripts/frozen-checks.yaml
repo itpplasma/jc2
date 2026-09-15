@@ -1314,6 +1314,18 @@ t9-m3-cas-pipeline-and-endgame-certificate:
   provenance: gate-run
   result: PASS
   seconds: 5.77
+t9-resj-ideal-primary-socle-weights:
+  cap_seconds: 600
+  command:
+  - python3 check_t9_resj_module_membership.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_t9_resj_module_membership.py: 68ed7ca809121a172d53bf9b4c9a1ca15eba01cd12ffb462926ed86e2a74c960
+    research/general-pq-carry-20260911/t9-resj-module-membership-20260915.md: ce67c5dab4455cc9a6c19eb3606f656e834be7b43e27fc6d3f74bc9d496c38c2
+    research/general-pq-carry-20260911/t9_resj_cluster_job.py: c6e0a7eb7caed856d2127a192c5df61004d03006d94d369f908b878c97bdf609
+  provenance: gate-run
+  result: PASS
+  seconds: 24.88
 t9-route-b-sector-cas-fixed-d:
   cap_seconds: 300
   command:
