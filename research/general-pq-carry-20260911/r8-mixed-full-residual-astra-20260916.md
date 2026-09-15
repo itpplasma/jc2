@@ -9,10 +9,24 @@ All new results are **AUTHOR PROOF**, pending independent review.
 Both leading roots and both m strata are retained. The arbitrary mixed
 sector exclusion requested in R8-3 is **not proved** here.
 
-Requested branch: worker/r8-mixed-full-residual-astra-20260916.
-Read base: main, round-8 state 5d318ba. No repository write was made:
-the exposed connector actions have no create-branch or commit operation.
-This file and the companion checker/handoff are plain-text delivery files.
+Delivery branch: worker/r8-mixed-full-residual-astra-20260916.
+Original round-8 input: main 5d318ba. Delivery reconciled against main
+4a98d94ac3fbdbed7f4b4995c687e3870386e9bc and the worker branch at the
+same SHA. The previously delivered note, checker and handoff were already
+present there and matched the local files byte-for-byte. This follow-up
+corrects stale delivery metadata, records overlapping work, and makes the
+checker report each prediction. Repository changes use the GitHub
+connector on this worker branch only; main and max are not write targets.
+The 20260916 suffix is the requested round identifier.
+
+```text
+TERMINAL CLAIM: exclude the complete c=0, b!=0 mixed polynomial locus.
+ESTABLISHED: the scoped lemmas below and their cited reviewed inputs.
+FIRST GAP: all residual rows incompatible for unbounded contact profiles.
+FALSIFIER: a failed identity or a delayed control asserted to solve E=0.
+FORBIDDEN: nonzero row polynomial => nowhere zero; prefix => full equation.
+CHECK: original-square SymPy oracle, 53 fixed predictions, 55-second cap.
+```
 
 ## Inputs and exact residual
 
@@ -27,6 +41,18 @@ Paths below are relative to research/general-pq-carry-20260911/.
   the origin-row window and the degree-48 control.
 - The reviewed C1--C5 Route B chain and R5 mixed-contact notes supply
   the local trichotomy and full principal parts used by [R6].
+- [Parallel] r8-mixed-full-residual-gpt-6-astra-pro-20260916.md on
+  worker/r8-mixed-full-residual-gpt-6-astra-pro-20260916, commit
+  3bae8588530f85372b3f9bea9745d6c7160c89a3. Its first-mismatch and
+  delayed-CRT results overlap sections 1 and 3 of this earlier delivery;
+  cite that lane as well, not as an independent review. The retained
+  proofs are the already-delivered arguments, not new reproofs in this
+  follow-up. Section 2 gives the explicit H1/S1 zero-quadratic-jet
+  exclusion, complementing that lane's treatment retaining the zero jet.
+- [Connection handoff] controller-uniform/handoffs/
+  r7-global-connection-square-class-astra-20260915.md was read on main.
+  Its rational-descent and square-class claims are neither reproved here
+  nor used to promote any arbitrary-profile exclusion.
 
 Set
 
@@ -241,7 +267,9 @@ The prescribed old q3=0 fails it. The new value
 kills it. Taking delta=4 in (7) preserves every local datum and polynomial
 A while realizing this cancellation generically. It does not kill all E.
 
-For a FULL solution, [B] and [Review] imply
+For a FULL solution let h be the total q-multiplicity of the nonzero
+contacts, s the number of simple-A nonzero locations, and k=ord_0(q)
+when m=0. The reviewed [B], Theorem 3, and [Review] imply
 
     m=0: d<=5h+2s-k+1;   m!=0: d<=6h+3s-1.
 
@@ -298,4 +326,8 @@ The completion f+alpha*w, Max finite-row, (32,48) near-Keller, and remaining
 chart controls are not certified by this scalar checker. No implication
 from finite rows to the complete equation is made; the new theorem
 explicitly demonstrates that implication's failure in this relaxation.
-No independent referee or repository-wide gate has been run.
+No independent referee or repository-wide gate has been run. The controller
+retains graph registration, its frozen gate and status promotion. Delivery
+replay of the unchanged mathematics gave 53 PASS, 0 FAIL in 8.479 seconds;
+the revised checker adds individual PASS lines, explicit failures that
+survive Python optimization, and a fixed 53-check count guard.
