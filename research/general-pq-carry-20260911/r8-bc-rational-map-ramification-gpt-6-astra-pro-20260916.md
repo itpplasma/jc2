@@ -21,7 +21,8 @@ FIRST GAP: the ramification inequalities below are not contradictory when D=A/y
 FALSIFIER: failure of the displayed square identity, cancellation in Phi at a
   root of D, or a first active high coefficient whose Phi response vanishes.
 FORBIDDEN: count a finite sample as all-d; assume complex roots are real; treat
-  c=[y^2]A as mu3; divide by a free q coefficient; discard T(3/4)=0.
+  c=[y^2]A as mu3; divide by a free q coefficient; discard T(3/4)=0; count a
+  common zero of D and A'-1 twice.
 CHECK: check_r8_bc_rational_map.py, direct original-square identities and exact
   symbolic high-row response; no Groebner bases.
 ```
@@ -46,8 +47,8 @@ Then a full solution satisfies
     3T^2+64bc y-48b^2 = 128D(A'-b).                          (4)
 
 No root or coefficient has been divided out. Conversely, under the normalized
-jets, (4) together with (3) is exactly (1), because the difference is
-32E/y^2 and E has a y^2 factor identically.
+jets, (4) together with (3) is exactly (1), because its left side minus its
+right side is 32E/y^2 and E has a y^2 factor identically.
 
 The first rational map is
 
@@ -138,45 +139,72 @@ Equation (4) becomes
 
     Psi^2-1 = (8/3) D(y)(A'(y)-1)/z^2.                     (15)
 
-Let s_E be the number of distinct roots of E_A=A'-1.
+Let s_E be the number of distinct roots of E_A=A'-1, and, crucially, let
+
+    s_F = #Supp(D(A'-1))                                    (15a)
+
+be the number of distinct roots of the PRODUCT. Thus s_F<=s_D+s_E, with
+strict inequality allowed when D and A'-1 meet. Common roots are never counted
+twice in the ramification calculation.
 
 **Theorem 3.1.** If T(3/4)!=0, then
 
-    s_D+s_E >= 2d-1.                                       (16)
+    s_F >= 2d-1, hence s_D+s_E >= 2d-1.                    (16)
 
 If T(3/4)=0, then y=3/4 is a simple root of D(A'-1) and
 
-    s_D+s_E >= 2d.                                         (17)
+    s_F >= 2d, hence s_D+s_E >= 2d.                        (17)
 
 Proof. First suppose T(3/4)!=0. Psi has degree N=4d-2, with a simple pole at
 z=0 and a pole of order 4d-3 at infinity. The latter alone contributes
-4d-4 ramification. The two fibres Psi=+1 and Psi=-1 are together exactly the
-pullback of the divisor of D(A'-1), by (15). Their total multiplicity is 2N,
-while their number of distinct points is 2(s_D+s_E). Hence their ramification
-contribution is 2N-2(s_D+s_E). Riemann-Hurwitz,
-2N-2=8d-6, gives (16).
+4d-4 ramification. Equation (15) implies D(A'-1)(3/4)!=0, since its right
+side has the same order-two pole at z=0 as Psi^2.
+
+The two fibres Psi=+1 and Psi=-1 are therefore together exactly the pullback
+of the divisor of D(A'-1). Their total multiplicity is 2N=8d-4. Every
+distinct y-root has exactly two distinct z-preimages because y=3/4 is not a
+root in this stratum, so the number of distinct points in the two fibres is
+2s_F. Their ramification contribution is consequently 2N-2s_F.
+Riemann-Hurwitz, 2N-2=8d-6, gives
+
+    (4d-4)+(8d-4-2s_F) <= 8d-6,
+
+hence s_F>=2d-1 and then s_D+s_E>=2d-1.
 
 If T(3/4)=0, evenness of T((3/4)(1-z^2)) makes z^2 divide its numerator, so
-after cancelling z the map Psi is a polynomial of degree N=4d-3. Equation
-(15) forces D(A'-1) to have an exact simple zero at y=3/4: its pullback has
-order two, precisely cancelling the displayed z^2; otherwise Psi(0)^2-1=-1
-would have the wrong order. The remaining +/-1 fibres have total multiplicity
-2N and 2(s_D+s_E-1) distinct points. Their ramification contribution is
-2N-2(s_D+s_E-1). Infinity contributes N-1=4d-4. Comparing with total
-2N-2=8d-8 gives (17). No exceptional stratum is divided away. QED.
+after cancelling z the map Psi is a polynomial of degree N=4d-3. At z=0
+its value is zero, so Psi^2-1=-1. Equation (15) therefore forces
+D(A'-1) to have an EXACT simple zero at y=3/4: its pullback has order two,
+precisely cancelling the displayed z^2. A higher-order zero would make the
+right side vanish at z=0, and no zero would leave a pole.
 
-Again, (16)-(17) are restrictions rather than the terminal contradiction. In
-the many-simple-root sector s_D is already maximal; the theorem instead says
-that any successful global argument must exploit more than branch counting.
+The remaining +/-1 fibres have total multiplicity 2N=8d-6. Of the s_F roots
+of D(A'-1), the exceptional root y=3/4 contributes no point to those fibres;
+each of the other s_F-1 roots has two distinct z-preimages. Hence there are
+2(s_F-1) distinct points and their ramification contribution is
+2N-2(s_F-1). Infinity contributes N-1=4d-4. Comparing with total
+2N-2=8d-8 gives
+
+    (4d-4)+(8d-6-2(s_F-1)) <= 8d-8,
+
+so s_F>=2d and therefore s_D+s_E>=2d. No exceptional stratum is divided
+away. QED.
+
+The use of s_F repairs a tempting but false bookkeeping shortcut: distinct
+roots of D and A'-1 cannot simply be added when the factors share a zero.
+The conclusions (16)-(17) survive and are slightly stronger in their correct
+form. Again they are restrictions rather than the terminal contradiction. In
+the many-simple-root sector s_D may already be maximal; a successful global
+argument must exploit more than branch counting.
 
 ## 4. Relation to Pell-Abel and scope
 
-Equation (15) is a rational Pell-Abel identity. The standard polynomial
-Pell-Abel correspondence explains why a raw Mason-Stothers count is near-sharp:
-a square fibre by itself is compatible with high-degree maps. The present proof
-uses only elementary divisor counting and Riemann-Hurwitz; no literature theorem
-is imported. The useful new information is that the GGV source fixes BOTH the
-complete square fibre (6) and the exact infinity index (12).
+Equation (15) is a rational Pell-Abel identity. A raw Mason-Stothers count is
+near-sharp because a square fibre by itself is compatible with high-degree
+maps. The present proof uses only elementary divisor counting and
+Riemann-Hurwitz; no literature theorem is imported. The useful new information
+is that the GGV source fixes BOTH the complete square fibre (6) and the exact
+infinity index (12).
 
 The two maps survive every complex coefficient stratum, both leading roots and
 all multiplicities. They do not imply positivity, reality, or a reduction of the
