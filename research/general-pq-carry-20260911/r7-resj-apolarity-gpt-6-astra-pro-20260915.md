@@ -1,7 +1,10 @@
 # R7 residual apolarity: quadratic transfer and exact inverse modules
 
-Status: **OPEN**, working checkpoint; no promotion.
+**AUTHOR PROOF**, unreviewed: the all-d>=4 quadratic-transfer theorem and
+the two exact d=3 inverse-module descriptions below. Uniform finite
+colength at d>=4 remains **OPEN**. No JC2 status is promoted.
 Branch: `worker/r7-resj-apolarity-gpt-6-astra-pro-20260915`.
+Checker: `check_r7_resj_apolarity.py` (original-square oracle, divided powers).
 
     TERMINAL CLAIM: construct the exact graded Macaulay inverse module
       of the miner's complete residual ideal, preserving both roots;
@@ -9,7 +12,8 @@ Branch: `worker/r7-resj-apolarity-gpt-6-astra-pro-20260915`.
     ESTABLISHED: R5 miner Sections 1-3 and 8; T9 residual-module note;
       active finite-colength worker 09237c9 and Hilbert worker's packet
       at base 6227898. The former retains the exceptional d=3 c-axis.
-    FIRST GAP: finite inverse generators at variable d>=4 are not known.
+    FIRST GAP: bounded seed weights, equivalently finite inverse
+      generation, uniformly for d>=4. Two seeds do not prove that bound.
     FALSIFIER: a residual row fails to annihilate a proposed dual;
       a dimension mismatch; a polynomial seed lifts to an infinite series.
     FORBIDDEN INFERENCES: top Hilbert coefficient as full socle type;
@@ -19,38 +23,217 @@ Branch: `worker/r7-resj-apolarity-gpt-6-astra-pro-20260915`.
     CHECK: exact contraction against original-square residual rows;
       independent coefficient reconstruction; no Groebner bases over Q.
 
-## Coordination
+## 1. Coordination and frozen predictions
 
 Read AGENTS.md, current PLAN H2 and T9, packets/preamble.md, the R5
 presentation and T9 notes, and both active R7 finite-colength and
 Hilbert/Betti branches. The Hilbert worker owns full resolution and
 multiplication reconnaissance. This branch owns explicit inverse
-polynomials and the quadratic companion's contragredient construction;
-low-degree dimensions are checks of the dual description, not new
-finite-colength work. No existing dashboard, note or checker is edited.
+polynomials and quadratic companion duality. No existing dashboard,
+note or checker is edited. Recomputed dimensions certify inverse
+modules, not a second finite-colength research lane.
 
-## Predictions frozen before computation
+Predictions frozen in 558e868, before computation:
+P1 the monic quadratic gives the two-seed recurrence of Theorem 1;
+P2 at d=3, lambda=-1/4, z=c+(59/1375)q1^3 gives
+I=(q1^7,q1^3*z,q1^2*z^2); P3 single generators should fail at d=4,5,
+and highest weight must not be substituted for full socle type.
+P1 and P2 are proved here. Low-degree d>=4 generator certificates are
+being completed in the next checkpoint. Nothing is fitted in d.
 
-P1. For d>=4 write R_(2d)/eta=c^2+ell*c+h and the other rows modulo
-this monic equation as sigma_e+rho_e*c. The dual is determined exactly
-by two divided-power polynomials U,V in the q-duals, with
-F_0=U, F_1=V, F_(k+2)=-ell(D)F_(k+1)-h(D)F_k, and
-sigma_e(D)U+rho_e(D)V=0,
--h(D)rho_e(D)U+(sigma_e-ell*rho_e)(D)V=0.
-Positive weights should make every polynomial seed pair lift finitely.
-This is a recurrence in the dual c-index, not an asserted recurrence in d.
-P2. At d=3, lambda=-1/4, the exact coordinate z=c+(59/1375)q1^3
-should turn the complete residual ideal into
-(q1^7,q1^3*z,q1^2*z^2). Verify BOTH ideal containments by identities.
-Its inverse module should consist of two finite cyclic summands and
-one infinite divided-power family. This does not contradict b-rigidity.
-P3. A single dual generator is not expected at d=4 or d=5; explicitly
-reconstruct the necessary multiple generators. Do not infer levelness
-from the highest nonzero weight. Do not duplicate the Hilbert worker's
-all-degree resolution search.
+## 2. All-degree exact quadratic transfer
+
+Work over a characteristic-zero field K containing either leading root
+lambda of (6-8d)lambda^2-3lambda+3/8=0, separately when the root algebra
+splits. Put S=K[q1,...,q_(d-2)], R=S[c], with weights 1,...,d-2,d.
+Let D_S and D_R denote POLYNOMIAL divided-power modules with contraction:
+q^a acts on X^[b] as X^[b-a] when b>=a coordinatewise, otherwise zero.
+They are graded direct sums, not completed power-series modules.
+
+The miner's Section 8 proves, for every d>=4 and BOTH roots,
+
+    R_(2d)=eta*phi,   phi=c^2+ell*c+h,   eta in K^*,
+    R_e mod phi = sigma_e+rho_e*c,       2d<e<=4d-4.       (1)
+
+Here ell,h have weights d,2d; all quantities are POLYNOMIALS in S.
+They come from the original residual equations, not a fitted ansatz.
+The exact norm of eta is
+
+    -(d-3)(27d^3-64d^2+48d-9)/(4(3d-4)^2(4d-3)),
+
+so no free coefficient, discriminant, or c is inverted.
+
+**Theorem 1 (AUTHOR PROOF, all d>=4).** Let Psi_d consist of pairs
+(U,V) in D_S^2 satisfying, for every e in (1),
+
+    sigma_e(D)U+rho_e(D)V=0,
+    -h(D)rho_e(D)U+(sigma_e-ell*rho_e)(D)V=0.               (2)
+
+For such a pair define
+
+    F0=U, F1=V,
+    F_(k+2)=-ell(D)F_(k+1)-h(D)F_k,
+    L(U,V)=sum_(k>=0) F_k*C^[k].                          (3)
+
+Every lift is a POLYNOMIAL, and (3) is a bijection
+
+    Psi_d -> I_d^perp.  In particular Ann_R(L(Psi_d))=I_d. (4)
+
+There is no assertion that Psi_d is finite-dimensional or generated by
+two pairs. The all-d result is an explicit recurrence in the c-index;
+it is NOT a recurrence identifying the rings at successive d.
+
+Proof. For homogeneous seed weights T,T-d, induction gives
+wt(F_k)=T-kd. Thus F_k=0 for k>T/d. Decompose inhomogeneous seeds into
+finitely many such weighted pairs to obtain the same finiteness.
+The coefficient of C^[k] in phi(D)L is precisely the recurrence (3),
+so phi annihilates L. Conversely, its annihilation determines every
+coefficient of any polynomial dual from its first two coefficients.
+For g_e=sigma_e+rho_e*c, put
+G_k=sigma_e(D)F_k+rho_e(D)F_(k+1). Commutativity of the S-operators
+shows that G_k satisfies the same order-two recurrence. It vanishes
+identically exactly when G_0=G_1=0, which are (2). The residual rows
+and g_e differ by multiples of phi, proving the bijection.
+Finally the pairing of each finite-dimensional R_T with (D_R)_T is
+perfect. If f is not in homogeneous I_d, a functional on a nonzero
+weight component of its class separates it from I_d and belongs to
+I_d^perp. Its contraction by f has nonzero constant coefficient.
+This proves both containments in the annihilator identity (4). QED.
+
+**The actual Frobenius structure is relative, not Artinian.**
+T=S[c]/phi is a symmetric Frobenius S-algebra: the functional tau
+extracting the c coefficient gives, in basis (1,c), the Gram matrix
+
+    [[0,1],[1,-ell]],              determinant=-1.        (5)
+
+This is a direct computation, valid even at discriminant zero.
+Consequently T is self-dual over S. Its quotient A_d need NOT inherit
+self-duality. Formula (2) is the contragredient of the actual residual
+column module (13) in the miner, not an assumed perfect pairing on A_d.
+
+Finite colength of A_d is equivalent to a uniform upper weight bound
+on the nonzero pairs in Psi_d: by (4) this is equivalent to bounded
+weights in I_d^perp, hence finite dimension. It is also equivalent to
+finite generation of I_d^perp under contraction: finitely many polynomial
+generators have a finite-dimensional derivative span, and conversely a
+finite-dimensional inverse module has a finite basis. This identifies
+precisely what Theorem 1 does NOT yet prove.
+
+## 3. Exact exceptional d=3 root: a finite-plus-infinite inverse module
+
+Put u=q1. At lambda=-1/4 make the graded polynomial coordinate change
+
+    z=c+(59/1375)u^3.                                    (6)
+
+**Theorem 2.** In K[u,z] the COMPLETE residual ideal is
+
+    I_-=(u^7,u^3*z,u^2*z^2).                              (7)
+
+Its exact inverse module is the SUM (not direct sum)
+
+    I_-^perp = R.U^[6] + R.(U^[2]Z)
+                 + span_K{U^[a]Z^[b]: a<=1, b>=0}.        (8)
+
+Thus it is not finitely generated under contraction. Its finite socle
+is spanned by u^6 and u^2*z, of weights 6 and 5. The ring has dimension
+one and depth zero; it is not an Artinian ring in disguise.
+
+Proof of the exact ideal, including both containments. The checker
+descends the ORIGINAL square, not the displayed transformed rows, and
+obtains the following polynomial identities after (6):
+
+    R6=-(33/125)u^3*z,
+    R7-(62/55)u*R6=-(246/859375)u^7,
+    R8=(9/50)u^2*z^2-(663/34375)u^5*z
+                                  -(3228/47265625)u^8.   (9)
+
+All three triangular pivots are nonzero rationals. The last two terms
+in R8 already lie in the first two generated ideals, so (9) proves (7)
+in both directions. Standard monomials have b=0,a<=6; b=1,a<=2;
+or b>=2,a<=1. Taking their dual monomials proves (8) and exhaustiveness.
+Contraction cannot increase b, whereas (8) contains Z^[b] for every b.
+The socle claim follows by multiplying these standard monomials by u,z.
+In particular no proposed finite all-d inverse module may discard this
+root. The c-axis itself was already retained by the finite-colength
+worker; the exact scheme structure and (8) are this checkpoint. QED.
+
+## 4. Exact Artinian d=3 root: two explicit nonlevel generators
+
+At lambda=1/12 set
+
+    z=c+delta*u^3, delta=3206051/26097856,
+    alpha=-3309635/13048928,
+    beta=10277733430975/681098087796736,
+    phi=z^2+alpha*u^3*z+beta*u^6.
+
+**Theorem 3.** The complete ideal and a MINIMAL inverse module are
+
+    I_+=(phi,u^4*z,u^8),
+    I_+^perp = R.(U^[7]-beta*U*Z^[2])
+                       + R.(U^[3]*Z-alpha*Z^[2]).         (10)
+
+The quotient has length 12 and socle weights 6 and 7, one each.
+It is neither Gorenstein nor weighted level.
+
+Proof. Direct reconstruction gives
+
+    R6=(16/25)phi,
+    R7-(33/17)u*R6=(13446/2923235)u^4*z,
+    R8-(211368/354025)u^2*phi
+      =(2013741/397559960)u^5*z
+         -(2297793412143/58102590489696256)u^8.            (11)
+
+The nonzero pivots prove the ideal equality. Reducing z^2 by phi then
+using u^4*z,u^8 shows the quotient is spanned by the twelve monomials
+1,u,...,u^7,z,u*z,u^2*z,u^3*z. Direct contraction checks that both
+polynomials in (10) are annihilated by every generator and that their
+combined derivative span has dimension 12. Therefore the quotient and
+the proposed inverse module have equal dimensions and (10) is exact.
+The generator of weight 7 is necessary. The one of weight 6 is not its
+u-derivative: the latter is U^[6]-beta*Z^[2], whereas the former has a
+nonzero U^[3]*Z coefficient. No other variable can take weight 7 to 6.
+Hence the pair is minimal and the two socle weights follow. QED.
+
+These formulas are in the specified polynomial coordinates (u,z).
+Pull back functionals by the coordinate isomorphism to get inverse
+systems in the original (u,c); a nonlinear primal coordinate change is
+NOT an ordinary substitution of the same formula in dual variables.
+
+## 5. Terminology and checks
+
+Macaulay conventions agree with the primary Macaulay2 InverseSystems
+documentation. Gorenstein here means a cyclic inverse module; weighted
+level means its minimal generators have one weight. Almost Gorenstein
+in the canonical-module-embedding sense of Goto--Takahashi--Taniguchi,
+arXiv:1403.3599v2, Definition 1.1 and the immediately following paragraph,
+coincides with Gorenstein in dimension zero: an injection A -> omega_A
+is an isomorphism because both modules have the same finite length.
+The Artinian ring in Theorem 3 is therefore not almost Gorenstein in
+that convention. The trace/Teter notions of Huneke--Vraciu, Pacific
+J. Math. 225 (2006), 85-102, are different and are not silently identified
+with it; those finer classifications are not claimed here.
+
+The checker has an independent original-square solver at both rational
+d=3 roots. It verifies (9),(11), the explicit contractions, the
+12-dimensional derivative span, and a separate ordinary-differential
+oracle for the two-seed recurrence, including finite termination.
+No full repository gate or independent model review has been run.
 
 ## First gap
 
-The predictions and the general transfer construction still require
-proof and independent checks. Finite generation uniformly for d>=4 is
-not asserted. There is no all-d finite-colength or JC2 conclusion.
+Theorem 1 describes the inverse module for EVERY d>=4 exactly but does
+not bound the seed weights. A uniform finite-colength proof or a closed
+finite family of inverse generators for variable d>=4 is missing.
+The exceptional d=3 root cannot have any such finite family. No
+recurrence in d, full JC2 closure, or independent publishability claim
+is made. Fixed d>=4 inverse generators are the next checkpoint.
+
+## Controls
+
+Both roots and all coefficient-zero/discriminant-zero strata survive.
+No free coefficient is inverted, no saturation or polynomial-descent
+inference is used, and every residual row is retained. The exceptional
+cube-family is reproduced rather than excluded. The completion,
+finite-row, (32,48), extreme-row, Abhyankar, composition and triangular
+JC2 controls are inherited upstream; no new chart applicability or
+perfect-power claim is made here. They are not claimed as rerun.
