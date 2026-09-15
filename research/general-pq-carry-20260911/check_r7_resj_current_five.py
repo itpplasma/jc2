@@ -164,7 +164,6 @@ def koszul(q,T,i):
  return out,ledger
 
 
-
 def maps(q):
  D=q.D;out=[]
  for j in range(q.h):
@@ -248,6 +247,8 @@ def assemble(directory):
   if not any(all(a<=b for a,b in zip(g,m)) for g in initial):staircase.append(m)
  assert len(initial)==20 and len(staircase)==43
  assert [sum(sum(m)==k for m in staircase) for k in range(5)]==[1,5,14,18,5]
+ for k in range(5):
+  for e in range(5*k+1):assert sum(sum(m)==k and q.wt(m)==e for m in staircase)==len(q.space(k)[0].get(e,[]))
  print('PASS full ordinary and naturally graded Betti tables',totals,flush=True)
  print('PASS independent initial-ideal staircase, 20 minimal generators, length43',flush=True)
  return {'status':'AUTHOR PROOF; exact uniform d>=16, both roots; section only','initial_ideal':{'order':'degree reverse lexicographic, u0>u2>u3>u4>u5','exponent_coordinates':['u5','u4','u3','u2','u0'],'minimal_generators':initial},'ordinary_Hilbert':[1,5,14,18,5],'length':43,'socle_type':6,'socle':{'3':soc[3],'4':soc[4]},'ordinary_Betti':[{'homological':i,'ordinary':T,'multiplicity':n} for (i,T),n in sorted(ordinary.items())],'Betti_totals':totals,'naturally_graded_Betti':bigraded,'multiplication_summary':[{k:v for k,v in item.items() if k!='checks'} for item in mm]}
