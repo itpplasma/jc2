@@ -141,3 +141,33 @@ TIMEOUT at 10 min (first degree-3 F4 round, 8.0 GB), no verdict.
 
 `h5_order27_Q.sing` (liftstd cofactor script, `0310e09b...5e22040`) is
 prepared, NOT submitted: no modular run has returned the unit ideal.
+
+## Addendum, 15 Sep 2026 06:51-07:19 CEST: (R4.9)-family probes at (2,5), (2,7), (3,7) (T9 helper, lane t9h10x)
+
+Inputs, hypotheses and evidence classes: `../../../t9-h10-exceptional-systems-20260915.md`
+(hashes in `../h10-exceptional/h10c_<key>.manifest.json`; files under
+`~/data/jc2-scratch/cluster/h10-exceptional/`). **msolve 0.10.1 cannot read the
+three corner inputs**: `int32_t` term index of its input reader overflows at
+nterms x nvars > 2^31 (measured boundary on synthetic inputs, note section 5.1);
+the nine corner jobs FAILED at parse time (exit 11 / rc=139, 9-26 s, empty
+`.out`). Only `25_edge` (1.25e9 entries) is readable; it was run locally
+(`msolve -t 16` mod 32003, 10-minute cap, see the note) and submitted.
+
+| Cluster | Job ID | Name | Input (sha256) | Budget | Outcome |
+|---|---|---|---|---|---|
+| acluster | 21750707 | jc2-h10c_25_corner_p32003 | h10c_25_corner_p32003.ms (`92af4f8d...7f7a84f`) | 32 thr, 12 h, 300 G | FAILED exit 11 at parse |
+| scluster | 2749860 | jc2-h10c_25_corner_p1073741789 | h10c_25_corner_p1073741789.ms (`004ece62...f1c85e29e`) | 32 thr, 12 h, 300 G | FAILED exit 11 at parse |
+| acluster | 21750708 | jc2-h10c_25_corner_Q | h10c_25_corner_Q.ms, char 0 (`69fbb8f1...459144c8`) | 32 thr, 12 h, 300 G | FAILED exit 11 at parse |
+| acluster | 21750709 | jc2-h10c_27_corner_p32003 | h10c_27_corner_p32003.ms (`8a4f8bb3...b76429345`) | 32 thr, 12 h, 300 G | FAILED exit 11 at parse |
+| scluster | 2750113 | jc2-h10c_27_corner_p1073741789 | h10c_27_corner_p1073741789.ms (`bcb76472...d899339a`) | 32 thr, 12 h, 300 G | FAILED exit 11 at parse |
+| acluster | 21750742 | jc2-h10c_27_corner_Q | h10c_27_corner_Q.ms, char 0 (`af6f9ae5...8d3488d2`) | 32 thr, 12 h, 300 G | FAILED exit 11 at parse |
+| acluster | 21750743 | jc2-h10c_37_corner_p32003 | h10c_37_corner_p32003.ms (`993ebf13...89c61070`) | 32 thr, 12 h, 300 G | FAILED exit 11 at parse |
+| scluster | 2750823 | jc2-h10c_37_corner_p1073741789 | h10c_37_corner_p1073741789.ms (`2f0d32f6...75c50d4d`) | 32 thr, 12 h, 300 G | FAILED exit 11 at parse |
+| acluster | 21750744 | jc2-h10c_37_corner_Q | h10c_37_corner_Q.ms, char 0 (`2291380b...4b946ea1`) | 32 thr, 12 h, 300 G | FAILED exit 11 at parse |
+| acluster | 21750745 | jc2-h10c_25_edge_p32003 | h10c_25_edge_p32003.ms (`a9b9484b...5da8e3a1a`) | 32 thr, 12 h, 300 G | submitted 07:19 |
+| scluster | 2751308 | jc2-h10c_25_edge_p1073741789 | h10c_25_edge_p1073741789.ms (`61748fc2...06e723a89`) | 32 thr, 12 h, 300 G | submitted 07:19 |
+| acluster | 21750747 | jc2-h10c_25_edge_Q | h10c_25_edge_Q.ms, char 0 (`a5b234e1...4bb28cb429`) | 32 thr, 12 h, 300 G | submitted 07:19 |
+
+Nothing was cancelled or resubmitted. The four `.sing` liftstd scripts are
+prepared, NOT submitted (no modular unit ideal). `submit_msolve.sh` gained the
+`SCP_TIMEOUT` environment override (default unchanged, 120 s) for the large inputs.
