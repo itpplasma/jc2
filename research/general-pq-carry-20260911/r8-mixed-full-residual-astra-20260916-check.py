@@ -2,9 +2,10 @@
 """R8-3 exact identity regressions; not an all-profile emptiness certificate.
 Requires SymPy. No Groebner basis, networking, repository writes, or OCR.
 The uniform claims are proved in the companion note, not inferred here.
-Frozen predictions: 53 PASS, 0 FAIL; the full square syzygy, origin rows,
+Frozen predictions: 54 PASS, 0 FAIL; the full square syzygy, origin rows,
 first-variation coefficients, CRT discriminant, integer-degree resultant,
-and degree-48 row cancellation agree with the displayed formulas.
+its exact quadratic remainder, and degree-48 row cancellation agree.
+The origin oracle retains arbitrary fourth- and fifth-order q jets.
 No arbitrary-profile emptiness, fixed-degree unit ideal, or chart transfer
 is certified. Each prediction is reported separately; failures raise even
 when Python is run with optimization enabled.
@@ -71,7 +72,8 @@ zero(fd-(3*th*th-d)/(2*(2*th-1)**2), "leading-root dictionary")
 # All displayed origin rows come from the original square.
 a2,a3,t2,t3,t4 = s.symbols("a2 a3 t2 t3 t4")
 Tjet = t2*y*y+t3*y**3+t4*y**4
-Ej = origin_E(m+a2*y*y+a3*y**3,Tjet,m,b,5)
+a4,a5 = s.symbols("a4 a5")
+Ej = origin_E(m+a2*y*y+a3*y**3+a4*y**4+a5*y**5,Tjet,m,b,5)
 zero(sum(Ej.coeff(y,j)*y**j for j in range(4)), "m!=0 lower origin rows")
 E4 = m*m*(a2*a2+5*b*t2-m*m*t3/2)
 E5 = (-8*a2*a2*b+5*a2*a3*m*m+3*a2*m**3*t2
@@ -133,6 +135,8 @@ zero(trunc(Tr,5)-(tau2*y*y+tau2*(2+1/beta)*y**3
 z = s.Symbol("z")
 zero(7*(2+z)**2-10*(3+2*z+z*z)+(3*z*z-8*z+2),
      "zero-jet moment obstruction")
+zero(s.rem(3*(1-z)**4,3*z*z-8*z+2,z)-(44*z-5)/9,
+     "quadratic remainder for hand-proof of resultant")
 res = s.resultant(3*z*z-8*z+2,d-3*(1-z)**4,z)
 zero(res-3*(27*d*d-322*d+243), "all-degree integer obstruction")
 discriminant = 322**2-4*27*243
@@ -195,7 +199,7 @@ w = x+y*y
 zero(jac(w*w,w**3), "Jacobian-zero composition, no scalar transfer")
 if hasattr(signal, "SIGALRM"):
     signal.alarm(0)
-if passes != 53:
-    raise AssertionError(f"FAIL expected 53 checks, executed {passes}")
+if passes != 54:
+    raise AssertionError(f"FAIL expected 54 checks, executed {passes}")
 print(f"{passes} PASS, 0 FAIL; {time.monotonic()-started:.3f} s")
 print("Scope: exact identities and finite regressions; no universal emptiness claim.")
