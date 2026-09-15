@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""R6-4 exact endpoint-transfer regressions. NOT an emptiness certificate.
-Predictions: the marked support gives the row factorization in the note;
-the two jet maps have unit determinants; both endpoint powers and zero
-coefficient strata survive. All arithmetic is characteristic zero. No GB.
-Run directly with Python 3.10+ and SymPy. Hard timeout: 55 seconds.
+"""R6-4 exact endpoint-transfer and source regressions. NOT an emptiness certificate.
+Predictions: marked support gives the row factorization; endpoint jet maps
+have unit determinants; complete source defects obey the proved bounds.
+Characteristic zero; no GB. Python 3.10+ and SymPy; hard timeout 55 seconds.
 """
 from __future__ import annotations
-from math import comb
 import signal
 import time
 import sympy as s
@@ -39,7 +37,6 @@ def spec(h: int, ell: int) -> tuple[int, int, int, int]:
 
 
 def endpoint_tests() -> None:
-    # Exhaustive integer-point comparison is a regression, not the all-h proof.
     for h in (1, 2, 3, 7):
         direct = {(i,j) for i in range(18*h+1) for j in range(30*h+1)
                   if 2*i-j <= 6*h and 2*j-3*i <= 6*h}
@@ -75,6 +72,44 @@ def endpoint_tests() -> None:
     eq(((1-e)**v*(1-e)**D).subs(e,0),1,'same coefficient changes the infinity face')
 
 
+def jac(F, G, a, b):
+    return s.diff(F,a)*s.diff(G,b)-s.diff(F,b)*s.diff(G,a)
+
+
+def source_tests() -> None:
+    P = x+y**2
+    Q = y+P**3
+    eq(jac(P,Q,x,y),1,'nonzero-Jacobian automorphism control')
+    Ft = P.subs({x:u*t**2,y:1/t}, simultaneous=True)
+    Gt = Q.subs({x:u*t**2,y:1/t}, simultaneous=True)
+    for m,n in ((2,7),(3,7)):
+        total=m+n; E=3*total-2; I=6*total+1
+        f=d**(3*m)*Ft.subs({u:1+d,t:d**-3*z}, simultaneous=True)
+        g=d**(3*n)*Gt.subs({u:1+d,t:d**-3*z}, simultaneous=True)
+        Op=d*jac(f,g,z,d)+3*m*f*s.diff(g,z)-3*n*s.diff(f,z)*g
+        eq(Op,d**E,f'finite source sign and exponent {(m,n)}')
+        B=e**(6*m)*Ft.subs({u:1/e,t:e**2*z}, simultaneous=True)
+        C=e**(6*n)*Gt.subs({u:1/e,t:e**2*z}, simultaneous=True)
+        Oq=e*jac(B,C,z,e)+6*m*B*s.diff(C,z)-6*n*s.diff(B,z)*C
+        eq(Oq,-e**I,f'infinity source sign and exponent {(m,n)}')
+        check(E<=12*total-2 and I<=15*total-2,f'nonzero source row retained {(m,n)}')
+    for total in (2,5,9,10):
+        pts=[(i,j) for i in range(18*total+1) for j in range(30*total+1)
+             if 2*i-j<=6*total-2 and 2*j-3*i<=6*total]
+        finite=max(3*total-2-3*(2*i-j)+i for i,j in pts)
+        infinite=max(6*total+1+2*(2*i-j)-i for i,j in pts)
+        check(finite==12*total-2,f'finite defect support cap s={total}')
+        check(infinite==15*total-2,f'infinity defect support cap s={total}')
+        check(min(2*i-j for i,j in pts)==-3*total and
+              max(2*i-j for i,j in pts)==6*total-2,f'all Laurent residual rows s={total}')
+    eq(jac(u*t**-2,u*t**3,u,t),5*u,'negative Laurent mode contributes to the source row')
+    for h in (1,2,3,7):
+        dim=sum(spec(h,ell)[2]+1 for ell in range(-3*h,6*h+1))
+        check(2*dim==69*h*h+15*h+2,f'global row space dimension h={h}')
+        check(2*(dim-(9*h+1)-5*h)==69*h*h-13*h,
+              f'free coefficients after both full faces h={h}')
+
+
 def main() -> None:
     if hasattr(signal, 'SIGALRM'):
         def timeout(signum, frame):
@@ -82,6 +117,7 @@ def main() -> None:
         signal.signal(signal.SIGALRM, timeout)
         signal.alarm(55)
     endpoint_tests()
+    source_tests()
     print(f'PASS: {COUNT} exact checks; {time.monotonic()-START:.3f}s; NO EMPTINESS CLAIM')
 
 
