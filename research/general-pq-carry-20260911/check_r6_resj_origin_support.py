@@ -8,7 +8,8 @@ P2 T9's displayed Hilbert functions have colengths 66,338,1709,8621;
 P3 High socle does not force high nilpotence of a distinguished b;
    modular nonmembership and literal-row regular-subset shortcuts fail.
 All checks are exact regressions, not an all-degree origin-support proof.
-No Groebner bases; Python 3 + SymPy; cap 60 seconds.
+Default: no Groebner bases; Python 3 + SymPy; cap 60 seconds.
+Optional --d12-probe: two MODULAR bases, joint 50-second alarm; no rational GB.
 """
 import time
 import sympy as s
@@ -67,8 +68,10 @@ def main():
     x,z=s.symbols('x z')
     for M in (4,17,101):
         # Quotient by (x^2,z^M): exact monomial membership, no GB.
-        check(f'high-socle fixed-exponent control M={M}',1<2 and M-1<M and 2>=2)
-        check(f'control top monomial x*z^{M-1}',s.degree(x*z**(M-1),x)==1 and s.degree(x*z**(M-1),z)==M-1)
+        basis=[(i,j) for i in range(2) for j in range(M)]
+        check(f'high-socle fixed-exponent control M={M}',
+              max(7*i+j for i,j in basis)==7+M-1 and (2,0) not in basis)
+        check(f'control top monomial x*z^{M-1}',(1,M-1) in basis)
     P=5*7*11
     for p in (5,7,11):
         check(f'modular nonmembership does not lift at p={p}',P%p==0 and s.Rational(1,P)*P==1)
@@ -79,6 +82,7 @@ def main():
     check('same ideal is origin-primary: x^2 in ideal',s.expand(f[0]+f[1])==x*x)
     check('same ideal is origin-primary: z^2 in ideal',s.expand(f[0]-f[2])==z*z)
     face_checks()
+    hilbert_checks(HF)
     print(f'PASS {COUNT} checks; {time.monotonic()-START:.3f}s; d>=4 origin-support OPEN')
 # Additional predictions frozen before this run:
 # P4 eta_d derived from ORIGINAL squares has the R5 norm, nonzero for d>=4.
@@ -175,4 +179,143 @@ def face_checks():
     check('maximal-face restriction, tied set retained',top==s.expand(f.subs(c,0)))
     check('grading weight leaves polynomial unchanged',initial_weight(f,(x,z,c),(1,1,2))==s.expand(f))
 
-if __name__=='__main__': main()
+# P7 (definition-level prediction): the complete four reported T9 HF arrays
+# equal the positive truncation of the Koszul product, not just its top weight.
+# P8 (uncomputed GGV predictions, NOT proof): d=8 has top 49, length 43133,
+# HF(49)=468; d=9 has top 61, length 215702, HF(61)=1228.
+# P9: exact restricted/unrestricted partition counts obey the tail bounds
+# used in the proof. These finite checks do not prove an asymptotic.
+
+def koszul_series(d,cap):
+    values=partitions(cap,list(range(1,d-1))+[d])
+    for e in range(2*d,4*d-3):
+        for t in range(cap,e-1,-1):
+            values[t]-=values[t-e]
+    return values
+
+def rational_series_oracle(d,cap):
+    """Independent numerator/denominator multiplication and series division."""
+    def product(exponents):
+        coeff=[1]
+        for e in exponents:
+            result=coeff+[0]*e
+            for k,value in enumerate(coeff):
+                result[k+e]-=value
+            coeff=result
+        return coeff
+    num=product(range(2*d,4*d-3))
+    den=product(list(range(1,d-1))+[d])
+    result=[]
+    for t in range(cap+1):
+        v=num[t] if t<len(num) else 0
+        v-=sum(den[k]*result[t-k] for k in range(1,min(t,len(den)-1)+1))
+        result.append(v)
+    return result
+
+def unrestricted_partition_oracle(cap):
+    """Euler pentagonal recurrence, independent of the parts DP."""
+    values=[1]+[0]*cap
+    for n in range(1,cap+1):
+        k=1
+        while k*(3*k-1)//2<=n:
+            sign=1 if k%2 else -1
+            for g in (k*(3*k-1)//2,k*(3*k+1)//2):
+                if g<=n:values[n]+=sign*values[n-g]
+            k+=1
+    return values
+
+def hilbert_checks(HF):
+    for d,expected in HF.items():
+        coeff=koszul_series(d,len(expected)+d)
+        cutoff=next(t for t,h in enumerate(coeff) if h<=0)
+        check(f'ENTIRE T9 HF equals Koszul positive truncation d={d}',
+              coeff[:cutoff]==expected)
+        check(f'independent rational-function expansion d={d}',
+              coeff==rational_series_oracle(d,len(expected)+d))
+    for d,top,length,last in ((8,49,43133,468),(9,61,215702,1228)):
+        coeff=koszul_series(d,top+d+1)
+        cutoff=next(t for t,h in enumerate(coeff) if h<=0)
+        check(f'Koszul PREDICTION ONLY d={d}',cutoff-1==top and
+              sum(coeff[:cutoff])==length and coeff[cutoff-1]==last)
+        check(f'independent prediction series d={d}',
+              coeff==rational_series_oracle(d,top+d+1))
+    U=unrestricted_partition_oracle(500)
+    check('independent unrestricted partition recurrence',U==partitions(500,range(1,501)))
+    for d in (4,8,16,32):
+        PP=partitions(500,range(1,d-1))
+        for n in (2*d+1,5*d,10*d):
+            tail=sum(U[n-j] for j in range(d-1,n+1))
+            check(f'partition-tail bound d={d},n={n}',
+                  0<=U[n]-PP[n]<=tail<=n*U[n-d+1])
+            rows=PP[n]+PP[n-d]
+            cols=sum((PP[n-e] if n>=e else 0)+(PP[n-d-e] if n>=d+e else 0)
+                     for e in range(2*d+1,4*d-3))
+            bound=U[n]-n*U[n-d+1]-(4*d-8)*U[n-2*d-1]
+            check(f'row-column lower bound d={d},n={n}',rows-cols>=bound)
+    # Asymptotic-regime regressions; no numerical log or floating power.
+    for d in (64,128,256):
+        n=int(s.integer_nthroot(d**3,2)[0])
+        rows,cols=counts(d,n)
+        check(f'positive count at floor(d^(3/2)), d={d}',rows>cols)
+
+
+def d12_probe():
+    """Optional MODULAR probe; 50-second alarm covers both roots together."""
+    import signal
+    from sympy.polys.rings import ring
+    from sympy.polys.domains import QQ
+    def timeout_handler(signum,frame):
+        raise TimeoutError('d=12 modular probe exceeded 50 seconds')
+    previous=signal.signal(signal.SIGALRM,timeout_handler)
+    signal.alarm(50)
+    try:
+        R,u,v,w=ring('u,v,w',QQ);zero=R.zero;one=R.one
+        def mul(X,Y):
+            ans=[zero]*(len(X)+len(Y)-1)
+            for i,a in enumerate(X):
+                if a:
+                    for j,b in enumerate(Y):
+                        if b:ans[i+j]+=a*b
+            return ans
+        def add(*terms):
+            ans=[zero]*max(map(len,terms))
+            for term in terms:
+                for i,value in enumerate(term):ans[i]+=value
+            return ans
+        def scale(a,X):return [a*v for v in X]
+        Q=[one,w,v,u,one];Q2=mul(Q,Q)
+        def equation(A):
+            B=add(A,scale(QQ(-1,4),Q2),scale(QQ(1,4),Q))
+            return add(scale(6,mul(B,B)),
+                       scale(-12,mul(A,[i*x for i,x in enumerate(A)])),
+                       scale(QQ(-3,8),Q2))
+        for lam in (QQ(-1,12),QQ(1,20)):
+            A=[zero]*9;A[0]=-one/4;A[-1]=R(lam)
+            for drop in range(1,8):
+                hi,ai=16-drop,8-drop
+                f=equation(A)[hi];AA=list(A);AA[ai]+=1
+                pivot=equation(AA)[hi]-f
+                assert pivot.is_ground and pivot
+                A[ai]=-f/pivot
+            rows=[f for f in equation(A) if f]
+            symbols=s.symbols('u v w');prime=30071
+            polys=[s.Poly(f.as_expr(),*symbols) for f in rows]
+            assert all(int(s.denom(a))%prime for f in polys for a in f.coeffs())
+            inputs=[f.clear_denoms()[1].as_expr() for f in polys]
+            assert len(str(inputs).encode())<1000000
+            start=time.monotonic()
+            G=s.groebner(inputs,*symbols,order='grevlex',modulus=prime,method='f5b')
+            check(f'd=12 root {lam}: MODULAR ONLY unit in {time.monotonic()-start:.3f}s',
+                  list(G)==[1])
+    finally:
+        signal.alarm(0)
+        signal.signal(signal.SIGALRM,previous)
+    print(f'PASS {COUNT} including exploratory modular probes; {time.monotonic()-START:.3f}s')
+
+if __name__=='__main__':
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--d12-probe',action='store_true')
+    args=parser.parse_args()
+    main()
+    if args.d12_probe:d12_probe()

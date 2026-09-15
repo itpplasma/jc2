@@ -5,12 +5,13 @@ GGV equation (9),(11) of `h2ii-family-resj-astra-20260914.md`, q monic,
 deg q=d, q'(0)=0, q(0)=c, A(0)=-c^2/4, A'(0)=b, and BOTH leading roots
 and all zero strata retained. Set a=A''(0)/2, mu1=-ca/3, mu0=ba/3.
 **AUTHOR PROOF** of the scope counterexamples in Sections 1-2 and the
-all-d face exclusions in Section 3.
+all-d face exclusions in Section 3 and counting-growth theorem in Section 5.
+Section 4 identifies a finite Hilbert fingerprint, not a uniform Hilbert theorem.
 The revised terminal claim is **OPEN uniformly in d>=4**, not d>=3.
 No fixed-exponent certificate is pursued. The previous miner note is unchanged.
 
 T9 audited at main c1ab9091f8c475370c70610e087d9d91adb25cec.
-Section 3 reconciled with main 97193c23f83783e4d8905b27a8456b67fd128b71.
+Sections 3-6 reconciled with main 6d1a23a081449caad0a523448b92ff92093a4dcf.
 Branch: worker/r6-resj-miner-astra-20260915.
 
     TERMINAL CLAIM: radical(I_d)=(q1,...,q_(d-2),c) for all d>=4,
@@ -23,7 +24,7 @@ Branch: worker/r6-resj-miner-astra-20260915.
       from the Hilbert function; discard coordinate-zero strata;
       use descending construction pivots as residual regularity pivots.
     CHECK: check_r6_resj_origin_support.py; original equation oracle,
-      exact integer counts and hostile algebras; no Groebner bases.
+      exact integer counts and hostile algebras; no rational Groebner bases.
 
 ## 1. The d=3 exception and the exact content of T9
 
@@ -175,13 +176,142 @@ source-free coefficient solves check all coefficients, both roots, and
 nonzero residual witnesses on nonresonant axes at d=4,5,7,12,27. These are
 regressions for the proof, not its universal justification.
 
+## 4. The complete Hilbert-function fingerprint and its first unproved use
+
+Put
+
+    F_d(t)=product_(e=2d)^(4d-4)(1-t^e)
+              /((1-t^d)*product_(r=1)^(d-2)(1-t^r)).       (7)
+
+Let [F_d]_+ retain coefficients strictly before the FIRST nonpositive
+coefficient and set that and all later coefficients to zero.
+**Finite exact observation:** all coefficients of [F_d]_+ agree with all
+four MODULAR Hilbert-function lists printed in T9, at d=4,5,6,7.
+This is stronger than matching just colength and last nonzero weight. Two
+integer implementations (parts DP and independent numerator/denominator
+series division) verify the identity against the literal T9 arrays.
+It does NOT prove the arrays equal the characteristic-zero Hilbert functions.
+
+The product (7) has an exact structural meaning for every d: it is the
+Euler series of the Koszul complex on the 2d-3 homogeneous residual rows.
+In each weight the complex is finite-dimensional, so alternating dimensions
+of its chain spaces equal alternating dimensions of its homology. Therefore
+
+    Hilb(B_d)=F_d+sum_(i>=1)(-1)^(i+1)Hilb(H_i(Koszul)).    (8)
+
+This is a degreewise identity of formal series, not an exactness assertion.
+To justify replacing Hilb(B_d) by [F_d]_+ needs a proof about the actual
+Koszul homology or the residual multiplication maps; (Piv_j) does not
+supply one. Neither the finite match nor generic-system terminology is
+used as that proof. In particular no regular sequence has been extracted.
+
+Controller predictions, frozen before reading any d=8 or d=9 Hilbert output:
+
+    d=8: [F_8]_+ has top weight 49, total 43133, HF(49)=468.
+         The untruncated coefficient at weight 50 is -8.
+    d=9: [F_9]_+ has top weight 61, total 215702, HF(61)=1228.
+         The untruncated coefficient at weight 62 is -844.
+
+These are exact arithmetic properties of (7) and predictions ONLY for I_d.
+The exact controller system requested is the already-delivered complete
+I_8 (or companion module (13)), both roots, at weights 50..57. If those
+components all span, positive weights <=8 imply that every weight >=50
+spans, proving origin-support at d=8 and b^4 membership at weight 60.
+No such rank computation was run here. A differing d=8 Hilbert function
+would refute the fingerprint, NOT the origin-support conjecture.
+
+## 5. Rigorous growth of the counting obstruction, without a socle heuristic
+
+Let P_d(n) count partitions with parts <=d-2, zero at negative integers.
+Define rows_d(n)=P_d(n)+P_d(n-d) and
+cols_d(n)=sum_(e=2d+1)^(4d-4)(P_d(n-e)+P_d(n-d-e)), exactly as T9.
+These depend only on the grading, not a prime or choice of root.
+
+**Theorem 4 (AUTHOR PROOF).** For each fixed real 0<kappa<pi^2/24,
+
+    g(d)>=floor(kappa*d^2/(log d)^2)                      (9)
+
+for all sufficiently large integer d. In particular g(d)/(2d-1) tends to
+infinity. For every fixed integer N>=1 the component of weight N(2d-1)
+is also NOT fully spanned for all sufficiently large d. This is a theorem
+about the entire component, NOT nonmembership of the particular b^N.
+
+Proof. Denote the unrestricted partition count by p(n). Removing one part
+j>=d-1 gives, by a union bound and monotonicity of p,
+
+    0<=p(n)-P_d(n)<=sum_(j=d-1)^n p(n-j)<=n*p(n-d+1).
+
+Every one of the 4d-8 summands in cols_d(n) is <=p(n-2d-1). Consequently
+
+    rows_d(n)-cols_d(n)
+      >=p(n)-n*p(n-d+1)-(4d-8)*p(n-2d-1).                (10)
+
+The only external analytic input is the Hardy--Ramanujan formula
+p(n)~exp(C*sqrt(n))/(4*sqrt(3)*n), C=pi*sqrt(2/3), quoted from NIST DLMF
+27.14.8 (https://dlmf.nist.gov/27.14.E8, accessed 15 September 2026).
+For n=floor(kappa*d^2/(log d)^2) and L=d-1 or 2d+1 it gives
+
+    p(n-L)/p(n)=(1+o(1))*n/(n-L)
+                    *exp(-C*L/(sqrt(n)+sqrt(n-L))).      (11)
+
+Here n-L tends to infinity; L/n tends to zero. Rationalizing the square
+roots gives sqrt(n)-sqrt(n-L)=L/(2sqrt(n))+O(L^2/n^(3/2)); the
+error is O((log d)^3/d)=o(1). Thus the two ratios in (11) are respectively
+
+    d^(-C/(2*sqrt(kappa)))*(1+o(1)),
+    d^(-C/sqrt(kappa))*(1+o(1)).
+
+The exponent C/(2*sqrt(kappa)) is >2 by the stated bound on kappa.
+Thus n times the first ratio and (4d-8) times the second both tend to zero.
+The right side of (10) is p(n)*(1-o(1))>0, proving (9).
+For each fixed d>=4 the maximum defining g(d) is finite: partial fractions
+of product_(r=1)^(d-2)(1-t^r)^(-1) give
+P_d(n)~n^(d-3)/((d-3)!*(d-2)!). Only the pole at t=1 has order d-2
+(the factor of weight 1 excludes every other root from that order).
+Thus cols_d/rows_d tends to 2d-4>1. This also justifies using a maximum.
+
+For the final assertion take n=N(2d-1) directly in (10), rather than
+assuming positivity at every weight below g. For N>=2, n/(n-L) is bounded
+and sqrt(n)-sqrt(n-L) is bounded below by a positive multiple of sqrt(d)
+for L=d-1,2d+1. Both error ratios are O(exp(-c_N*sqrt(d))); their polynomial
+prefactors vanish in the limit. For N=1 the column bound is zero because
+n-2d-1=-2, and rows_d(n)>0. Hence rows_d(n)>cols_d(n) as claimed. QED
+
+Choosing kappa=1/4 is already valid. Formula (9) also implies the weaker
+bound g(d)>=floor(d^(2-epsilon)) for every fixed 0<epsilon<1 and all
+sufficiently large d. It respects s(d)>=g(d) whenever B_d is Artinian.
+It gives no upper bound on s(d), no primaryness theorem, no minimal
+b-exponent, and no claimed finite threshold for the asymptotic regime.
+The checker tests the exact partition inequalities against Euler's independent
+pentagonal recurrence and finite positive-count regressions; (11), not
+those regressions, is the all-degree justification.
+
+## 6. Exploratory control and reproducibility
+
+A higher-degree descendant of (1) was explicitly tested, not assumed absent:
+with d=12, c=1, b=a=0, put T=y^3,
+q=T^4+u*T^3+v*T^2+w*T+1 and
+A=lambda*T^8+sum_(i=1)^7 a_i*T^i-1/4, lambda=-1/12 or 1/20.
+Use the ORIGINAL equation with y*d/dy=3T*d/dT and solve its high
+coefficients. The remaining seven equations in u,v,w gave unit ideals
+modulo 30071 at both roots (8.9 s and 8.6 s; inputs below 1 MB).
+These are MODULAR exploratory results ONLY, not a characteristic-zero
+exclusion and not an origin-support proof. The optional --d12-probe checker
+regenerates the exact systems and runs only these two modular bases under
+one 50-second alarm. No rational Groebner basis was computed.
+Default replay: 137 PASS in 1.121 s; with both optional probes: 139 PASS
+in 18.633 s. All executed predictions matched; the d=8,9 predictions
+remain untested here. These checks do not promote the all-d target.
+
 ## First gap
 
 No regular sequence of length d-1 in I_d, and no exclusion of all nonzero
 coordinate strata for d>=4, has yet been constructed. The preceding R6
 central-fibre proof applies only to b=c=0. Section 3 uses it only where
 the support monoid forces that hypothesis; resonant and c-tied maximal
-supports, in particular the full grading face, remain unexcluded.
+supports, in particular the full grading face, remain unexcluded. The
+Koszul-homology contribution in (8) is uncontrolled uniformly in d;
+the finite fingerprint and the lower bound (9) do not eliminate it.
 
 ## Controls
 
