@@ -171,3 +171,44 @@ the nine corner jobs FAILED at parse time (exit 11 / rc=139, 9-26 s, empty
 Nothing was cancelled or resubmitted. The four `.sing` liftstd scripts are
 prepared, NOT submitted (no modular unit ideal). `submit_msolve.sh` gained the
 `SCP_TIMEOUT` environment override (default unchanged, 120 s) for the large inputs.
+
+## Addendum, 15 Sep 2026 09:03-09:19 CEST: the same six systems with `msolve-int64` (T9 helper, lane t9ms)
+
+The 64-bit-term-index build of msolve (`../msolve-fork.md`: fork
+<https://github.com/itpplasma/msolve> branch `int64-exponent-index`, commit
+`726aa95`; patch `../msolve-int64-exponent-index.patch`) was installed on both
+clusters as `$CONDA_PREFIX/bin/msolve-int64` (`-O3 -march=native -mtune=native`,
+static `libneogb`/`libmsolve`, the stock `msolve` untouched; binary sha256
+acluster `db10de3b...42f53b`, scluster `a3ceb99e...c23dc7`) and verified on
+each login node with the synthetic 1.035 x 2^31-entry input (`-g 2` basis equal
+to the input, seconds to two minutes). `submit_msolve.sh` gained the
+`MSOLVE_BIN` environment override (default `msolve`, unchanged) and now logs
+the binary path, its sha256 and its `-h` banner in every `.slurm.log`. Runs and
+evidence classes: `../../../t9-h10-exceptional-systems-20260915.md` section 8.
+Budgets: 24 h each; 32 threads / 300 G where the exponent array fits (4 bytes
+per term x variable: 50 GB at `25_corner`, 21 GB at `27_edge`, 60 GB at
+`37_edge`); most of a node for the two large corners (220 GB at `27_corner`,
+650 GB at `37_corner`), with the node's core count as thread count because
+both schedulers allocate by cores only (`CR_CORE`), so a full-core request is
+the only way to keep other jobs off the node's memory. Two-minute `lscpu`
+probe jobs (acluster 21750763, scluster 2755801, 1 core / 1 G) established
+that login and compute nodes share the CPU generation (Zen 2 / Zen 5).
+
+| Cluster | Job ID | Name | Input (sha256) | Binary | Budget | State at 09:21 |
+|---|---|---|---|---|---|---|
+| acluster | 21750764 | jc2-h10c_25_corner_p32003 | h10c_25_corner_p32003.ms (`92af4f8d...7f7a84f`) | msolve-int64 | 32 thr, 24 h, 300 G | RUNNING (node31); parsed, two degree-2 rounds done |
+| acluster | 21750765 | jc2-h10c_27_edge_p32003 | h10c_27_edge_p32003.ms (`c9760c52...f1bf1236`) | msolve-int64 | 32 thr, 24 h, 300 G | RUNNING (node4); parsed |
+| acluster | 21750766 | jc2-h10c_37_edge_p32003 | h10c_37_edge_p32003.ms (`45cada12...317a6ef4`) | msolve-int64 | 32 thr, 24 h, 300 G | RUNNING (node4); parsed |
+| acluster | 21750768 | jc2-h10c_27_corner_p32003 | h10c_27_corner_p32003.ms (`8a4f8bb3...b76429345`) | msolve-int64 | 64 thr, 24 h, 600 G | RUNNING (node18); parsed |
+| acluster | 21750770 | jc2-h10c_37_corner_p32003 | h10c_37_corner_p32003.ms (`993ebf13...89c61070`) | msolve-int64 | 64 thr, 24 h, 900 G | RUNNING (node24); parsing |
+| scluster | 2756204 | jc2-h10c_25_corner_Q | h10c_25_corner_Q.ms, char 0 (`69fbb8f1...459144c8`) | msolve-int64 | 32 thr, 24 h, 300 G | RUNNING (node7); parsed, degree-3 round |
+| scluster | 2756236 | jc2-h10c_27_edge_Q | h10c_27_edge_Q.ms, char 0 (`dd9964ba...75394ba6`) | msolve-int64 | 32 thr, 24 h, 300 G | RUNNING (node5); parsed, degree-3 round |
+| scluster | 2756366 | jc2-h10c_37_edge_Q | h10c_37_edge_Q.ms, char 0 (`a464309a...b8409e6b`) | msolve-int64 | 32 thr, 24 h, 300 G | RUNNING (node5); parsed |
+| scluster | 2756575 | jc2-h10c_27_corner_Q | h10c_27_corner_Q.ms, char 0 (`af6f9ae5...8d3488d2`) | msolve-int64 | 64 thr, 24 h, 600 G | RUNNING (node19); parsed |
+| scluster | 2756890 | jc2-h10c_37_corner_Q | h10c_37_corner_Q.ms, char 0 (`2291380b...4b946ea1`) | msolve-int64 | 96 thr, 24 h, 1100 G | PENDING (Priority; needs a whole node) |
+
+Every input sha256 above was read back from the job's own `sha256:` line and
+equals the export table. Nothing was cancelled; the three stock-msolve
+`25_edge` jobs of the previous addendum (21750745, 2751308, 21750747) keep
+running. Fetch with `./fetch.sh CLUSTER JOBID`, interpret with
+`./check_msolve_result.py`.
