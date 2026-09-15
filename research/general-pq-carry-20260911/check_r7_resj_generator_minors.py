@@ -3,8 +3,10 @@
 The conclusion is characteristic zero: a displayed nonzero determinant is
 an explicit nonzero element of Q(sqrt(3d)), not a modular deficiency claim.
 Run one d per invocation, under a 55-second alarm. No Groebner algorithm.
-Prediction: all residual rows are minimal for d=4..10; full cofactor
-independence at the displayed T. Sparse projection is used ONLY for d=10.
+All residual rows are minimal for d=4..10. The initial d=4 weight16
+prediction FAILS (syzygies start at15); the valid replacement is12.
+Sparse projection is used ONLY for d=10. Other projected probes failed,
+so their full-coordinate minors, not projected deficiencies, are used.
 """
 import argparse, json, signal, time
 import numpy as np
@@ -12,7 +14,7 @@ import sympy as s
 import check_r7_resj_hilbert_betti as h
 
 P=30071
-WEIGHTS={4:16,5:20,6:24,7:28,8:32,9:32,10:36}
+WEIGHTS={4:12,5:20,6:24,7:28,8:32,9:32,10:36}
 
 def determinant(a,p=P):
     a=a.copy();n=len(a);ans=1
@@ -27,7 +29,6 @@ def determinant(a,p=P):
     return int(ans)
 
 def pivots(a,p=P):
-    # Column pivot discovery is separate from determinant verification.
     a=a.copy();n,m=a.shape;r=0;out=[]
     for j in range(m):
         nz=np.flatnonzero(a[r:,j])
@@ -41,7 +42,6 @@ def pivots(a,p=P):
 
 def matrix(d,T,projection=False):
     q=h.Quot(d,P)
-    # Audit every scalar that was inverted by the exact recurrence.
     root=int(s.sqrt_mod(3*d,P,all_roots=True)[0]);lam=(3+2*root)*pow(12-16*d,-1,P)%P;k=6-8*d
     den=[2,3,4,6,8,12-16*d]+[((2*k+4*r)*lam-3)%P for r in range(1,2*d-1)]+[(k*lam*2-3)%P]
     assert all(int(a)%P for a in den)
