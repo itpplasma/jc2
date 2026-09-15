@@ -25,6 +25,8 @@ sources:
   human_v1:
     path: docs/jc2-universal-bridge.md
   human_v2:
+    path: docs/jc2-universal-bridge-joint-routing.md
+  proof_v2:
     path: research/general-pq-carry-20260911/r7-jc2-bridge-joint-routing-gpt-5-6-sol-20260915.md
   checker_v1:
     path: research/general-pq-carry-20260911/check_r7_jc2_universal_bridge.py
@@ -78,7 +80,10 @@ root_routing:
   root_data: 'For beta with E=ord_beta(A), set Z=(rho-h)*E-W and alpha_local=E/W.'
   resonance: 'Z=0 is impossible.'
   supercritical: 'Z>0 -> reviewed R7-H9 positive-defect finite continuation to classified source contact.'
-  subcritical: 'Z<0 -> (rho-h)*alpha_local<1, exactly H10 retained regular branch.'
+  subcritical: >-
+    Z<0 -> (rho-h)*alpha_local<1. Route to H10's complete local-alternative
+    theorem. Its regular lambda<=0 branch must be retained under this
+    inequality; if lambda>0 the guarded H10 positive-pole alternatives remain.
   exhaustive: true
 
 adapter_contract:
@@ -133,7 +138,7 @@ hypotheses:
   - id: no-critical-starting-root
     statement: 'For every finite root beta of A with multiplicity E, (rho-h)E != W; C has a simple zero there and (W-(rho-h)E)C_1=-h.'
     status: PROVED HERE
-    sources: ['human_v2:Theorem 1', 'checker_v2:P1,P2,P8,P9']
+    sources: ['proof_v2:Theorem 1', 'checker_v2:P1,P2,P8,P9']
 
   - id: supercritical-root-consumer
     statement: 'Every root with Z=(rho-h)E-W>0 is covered by reviewed positive-defect H9 termination, with no slope>1 assumption and all marks carried.'
@@ -141,34 +146,37 @@ hypotheses:
     sources: ['H9_positive_defect_sol:Theorem A', 'H9_positive_defect_astra:Theorem 3', 'H9_review:sub-results 6,9']
 
   - id: subcritical-root-consumer
-    statement: 'Every root with Z<0 satisfies (rho-h)E/W<1 and is retained by H10 regular branch.'
+    statement: >-
+      Every root with Z<0 satisfies (rho-h)E/W<1 and is covered by H10's
+      complete finite-place local-alternative theorem. The regular branch is
+      retained; positive-pole branches are still allowed when their own guards hold.
     status: PROVED HERE
-    sources: ['human_v2:Theorem 2', 'H10:Theorem 3', 'H10_review']
+    sources: ['proof_v2:Theorem 2', 'H10:Theorem 3', 'H10_review']
 
   - id: exhaustive-root-routing
-    statement: 'Every finite root is in exactly one of the preceding two consumers; there is no equality sector.'
+    statement: 'Every finite root is in exactly one sign sector, each with a reviewed H9/H10 consumer; there is no equality sector.'
     status: PROVED HERE
-    sources: ['human_v2:Theorems 1-2', 'checker_v2:P3']
+    sources: ['proof_v2:Theorems 1-2', 'checker_v2:P3']
 
   - id: one-step-adapter-injectivity
     statement: 'Every H9 recentering/ramification adapter has the exact injective exponent image and explicit inverse on that image.'
     status: PROVED HERE
-    sources: ['human_v2:Theorem 3', 'checker_v2:P4-P6']
+    sources: ['proof_v2:Theorem 3', 'checker_v2:P4-P6']
 
   - id: source-preserved-through-adapter
     statement: 'A constant nonzero monomial source stays constant and nonzero with the exact exponent recurrence under every adapter.'
     status: PROVED HERE
-    sources: ['human_v2:Theorems 3-4', 'checker_v2:P4,P7']
+    sources: ['proof_v2:Theorems 3-4', 'checker_v2:P4,P7']
 
   - id: composite-same-global-pair
     statement: 'A finite H9 chain is injective on the complete coefficient array; terminal contact data and raw H10 equations are constraints on the same original F,G.'
     status: PROVED HERE
-    sources: ['human_v2:Theorem 4', 'checker_v2:P5-P7']
+    sources: ['proof_v2:Theorem 4', 'checker_v2:P5-P7']
 
   - id: all-negative-rows-retained
     statement: 'No H9 adapter or H10 routing step deletes negative Laurent support, resonant constants or endpoint marks.'
     status: PROVED HERE
-    sources: ['human_v2:Theorems 3-4', 'U1', 'H9_positive_defect_sol:sections 1,5']
+    sources: ['proof_v2:Theorems 3-4', 'U1', 'H9_positive_defect_sol:sections 1,5']
 
   - id: old-strip-literal-invariance
     statement: 'The source translation preserves the old strict strip literally.'
@@ -192,11 +200,11 @@ non_inputs:
   fixed_H5_universal_applicability:
     disposition: 'NOT REQUIRED by joint route; H5 remains a specialization/calibration.'
   legacy_AS_c_Eminus:
-    disposition: 'NOT REQUIRED by joint applicability route; superseded by positive-defect H9 plus H10 regular routing.'
+    disposition: 'NOT REQUIRED by joint applicability route; superseded by positive-defect H9 plus complete H10 routing.'
   universal_H9_simple_root_germ_for_every_corner:
     disposition: 'NOT REQUIRED by joint route; reviewed positive-defect termination ends at the broader finite contact catalogue.'
   terminal_contact_emptiness:
-    disposition: 'DOWNSTREAM theorem target. The bridge produces the exact globally marked systems but does not assert they are empty.'
+    disposition: 'DOWNSTREAM theorem target. The bridge produces exact globally marked systems but does not assert they are empty.'
   unrestricted_JC2:
     disposition: 'DOWNSTREAM terminal objective, not an input hypothesis.'
 
@@ -209,4 +217,4 @@ evidence:
   joint_routing_independent_review: NOT_RUN
   full_repository_gate: NOT_RUN
   main_or_max_writes: false
-  next_review_action: 'Independently audit Theorems 1-4 and whether the reviewed H9/H10 scopes compose exactly as stated.'
+  next_review_action: 'Independently audit Theorems 1-4 and whether reviewed H9/H10 scopes compose exactly as stated.'
