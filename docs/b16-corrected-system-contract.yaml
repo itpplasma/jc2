@@ -1,0 +1,259 @@
+schema_version: '1.0.0'
+kind: mathematical-interface-contract
+repository: itpplasma/jc2
+base_commit: 62278980268ee769e6295d32f57037064457132f
+worker_branch: worker/r7-b16-corrected-system-contract-gpt-6-astra-pro-20260915
+review_status: AUTHOR-PROOF-independent-review-pending
+terminal_status: OPEN
+language: characteristic-zero-polynomial-algebra
+policy:
+  authority: This contract pins definitions; PLAN.md remains the dashboard.
+  promotion: New proofs require independent review; a checker is not formal verification.
+  alteration: Change schema_version and semantic seal explicitly; never silently change a scope.
+  inherited_proofs: Imported arrows retain all hypotheses of their pinned sources and reviews.
+  excluded_claims: [unrestricted-JC2-closure, uniform-C_d-proof, unconditional-printed-GGV-equivalence]
+  all_rows: true
+  both_leading_roots: true
+  retain_all_free_coefficient_zero_strata: true
+  allow_root_translation_as_normalization: false
+  arbitrary_complex_coefficients: true
+  split_root_algebras: Check both factors; rational roots are not Galois conjugate.
+
+scope_definitions:
+  ALL: &all_strata {eta_zero: retained, b_eta_nonzero: retained, m_zero: retained, m_nonzero: retained, roots: both}
+  B0: &b0_strata {eta_zero: required, b_eta_nonzero: excluded-by-hypothesis, m_zero: retained, m_nonzero: retained, roots: both}
+  B00: &b00_strata {eta_zero: required, b_eta_nonzero: excluded-by-hypothesis, m_zero: required, m_nonzero: excluded-by-hypothesis, roots: both}
+  BX: &bx_strata {eta_zero: excluded-by-hypothesis, b_eta_nonzero: required, m_zero: retained, m_nonzero: retained, roots: both}
+  CH: &chart_strata {eta_zero: retained-after-transfer, b_eta_nonzero: retained-after-transfer, m_zero: retained-after-transfer, m_nonzero: retained-after-transfer, roots: both}
+record_defaults: &record
+  provenance: [D]
+  relation: definition
+  divisions: []
+  nonzero_assumptions: []
+  strata: *all_strata
+  status: IMPORTED-REVIEWED-CONDITIONAL
+  consumers: [scalar, chart, route_a, route_b, miner]
+
+sources:
+  D: {path: research/general-pq-carry-20260911/h2ii-family-resj-astra-20260914.md, sections: '1-4, especially (9),(11),(13),(14)', ref: base_commit}
+  DR: {path: research/general-pq-carry-20260911/controller-uniform/reviews/h2ii-resj-astra-opusreview.md, sections: all, ref: base_commit}
+  O: {path: research/general-pq-carry-20260911/ggv-b16-ode-opus-20260914.md, sections: '0-3', ref: base_commit}
+  OR: {path: research/general-pq-carry-20260911/controller-uniform/reviews/ggv-ode-opus.md, sections: all, ref: base_commit}
+  M: {path: research/general-pq-carry-20260911/r5-resj-miner-astra-20260914.md, sections: '1-3,8', ref: base_commit}
+  MR: {path: research/general-pq-carry-20260911/controller-uniform/reviews/r5-resj-miner-astra-opus.md, sections: '1-10', ref: base_commit}
+  M6R: {path: research/general-pq-carry-20260911/controller-uniform/reviews/r6-resj-miner-astra-opus.md, sections: all, ref: base_commit}
+  A: {path: research/general-pq-carry-20260911/r3-resj-uniform-gpt-6-astra-pro-A-20260914.md, sections: '2,5-6', ref: base_commit}
+  AR: {path: research/general-pq-carry-20260911/controller-uniform/reviews/r3-resj-uniform-astra-A-r4-continuation-opus.md, sections: all, ref: base_commit}
+  B: {path: research/general-pq-carry-20260911/r3-resj-uniform-astra-20260914.md, sections: '1-4', ref: base_commit}
+  C2: {path: research/general-pq-carry-20260911/r3-resj-uniform-astra-c2-20260914.md, sections: '1,4', ref: base_commit}
+  C1: {path: research/general-pq-carry-20260911/r3-resj-uniform-astra-c1-20260914.md, sections: '3-4', ref: base_commit}
+  BR: {path: research/general-pq-carry-20260911/controller-uniform/reviews/r3-resj-uniform-astra-b-r4-opus.md, sections: all, ref: base_commit}
+  BC: {path: research/general-pq-carry-20260911/controller-uniform/reviews/r6-bc-nonzero-astra-opus.md, sections: '1-9', ref: base_commit}
+  CRT: {path: research/general-pq-carry-20260911/controller-uniform/reviews/r6-mixed-moment-astra-opus.md, sections: '1-7', ref: base_commit}
+  T9: {path: research/general-pq-carry-20260911/t9-resj-module-membership-20260915.md, sections: '2-4,6-8', ref: base_commit}
+  LIT: {path: research/general-pq-carry-20260911/r6-b16-literature-gpt-6-astra-pro-audit-20260915.md, sections: all, ref: base_commit}
+  GRAPH: {path: docs/proof-graph.yaml, sections: B16-related-nodes, ref: base_commit}
+  CORE: {path: docs/b16-corrected-system-contract.md, sections: '2-5', ref: 821cd2bed6b23e753512b8b58ce21eef7f2535ae}
+  S3: {path: research/general-pq-carry-20260911/r7-b16-contract-s3-repair-20260915.md, sections: '1-4', ref: 3c7afba05fc990878467000c8d2ba173d44ec9b3}
+  S1: {path: research/general-pq-carry-20260911/r7-b16-contract-s1-repair-20260915.md, sections: '1-4', ref: b6d5dfcc472e8570e307647afb902b84ae4d6286}
+  AUDIT: {path: docs/b16-corrected-system-audit.md, sections: all, ref: worker_branch}
+  GGV_ODE: {url: 'https://arxiv.org/html/1310.8249v3', sections: 'Theorems 1-2; (3.8); 3.5', version: v3}
+  GGV_SHAPE: {url: 'https://arxiv.org/html/1401.1784v3', sections: 'Corollaries 7.12-7.13', version: v3}
+  GGHV: {url: 'https://arxiv.org/html/2204.14178v1', sections: 'Theorem 2.1; Table 2', version: v1}
+
+consumers:
+  scalar: {path: docs/b16-corrected-system-contract.md, sections: '2-4'}
+  chart: {path: research/general-pq-carry-20260911/h2ii-family-resj-astra-20260914.md, sections: '3-4'}
+  route_a: {path: research/general-pq-carry-20260911/r3-resj-uniform-gpt-6-astra-pro-A-20260914.md, sections: '2,5-6'}
+  route_b: {path: research/general-pq-carry-20260911/r3-resj-uniform-astra-20260914.md, sections: '1-4'}
+  contacts: {path: research/general-pq-carry-20260911/r3-resj-uniform-astra-c2-20260914.md, sections: '1,4'}
+  mixed: {path: research/general-pq-carry-20260911/r3-resj-uniform-astra-c1-20260914.md, sections: '3-4'}
+  miner: {path: research/general-pq-carry-20260911/r5-resj-miner-astra-20260914.md, sections: '1-3,8'}
+  module: {path: research/general-pq-carry-20260911/t9-resj-module-membership-20260915.md, sections: '2-8'}
+  b16: {path: docs/b16-proof/b16-proof.md, sections: '1-7'}
+  new_s3: {path: research/general-pq-carry-20260911/r7-b16-contract-s3-repair-20260915.md, sections: '1-4'}
+  new_s1: {path: research/general-pq-carry-20260911/r7-b16-contract-s1-repair-20260915.md, sections: '1-4'}
+  audit: {path: docs/b16-corrected-system-audit.md, sections: all}
+
+symbols:
+  d: {<<: *record, definition: 'Integer deg_y(q)>=3; d=j_family+1.'}
+  j_family: {<<: *record, definition: 'Integer j_family>=2; never the mixed noncontact degree.'}
+  y: {<<: *record, definition: 'Marked polynomial coordinate; the origin is fixed.'}
+  X: {<<: *record, definition: 'Independent reconstruction coordinate; [P,Q]=P_X Q_y-P_y Q_X.'}
+  q: {<<: *record, definition: 'Monic polynomial y^d+sum_{i=1}^{d-2} u_i*y^(d-i)+m.'}
+  A: {<<: *record, definition: 'Polynomial with the corrected initial conditions; deg A=2d is derived.'}
+  m: {<<: *record, definition: 'mu3=q(0); weight d; miner c, NOT Route B c.'}
+  b: {<<: *record, definition: 'mu2=A_prime(0); weight 2d-1; the target of C_d.'}
+  eta: {<<: *record, definition: 'coefficient(y^2,A)=A_second(0)/2; weight 2d-2; Route B c, NOT miner c.', divisions: ['2']}
+  mu3: {<<: *record, definition: 'Alias of m.'}
+  mu2: {<<: *record, definition: 'Alias of b.'}
+  mu1: {<<: *record, definition: 'Scalar constrained to -m*eta/3, including m=0.', divisions: ['3']}
+  mu0: {<<: *record, definition: 'Scalar; the y^3 row forces b*eta/3.', divisions: ['3']}
+  u_i: {<<: *record, definition: 'Free coefficient of y^(d-i) in q, 1<=i<=d-2; miner q_i; weight i.', provenance: [M]}
+  a_r: {<<: *record, definition: 'Coefficient of y^(2d-r) in A, 1<=r<=2d; reverse indexing, weight r.', provenance: [M]}
+  lambda: {<<: *record, definition: 'Coefficient of y^(2d) in A; either root of f_d.'}
+  theta: {<<: *record, definition: '1/2-1/(8*lambda); theta^2=d/3; both real signs retained.', divisions: ['8*lambda'], nonzero_assumptions: ['lambda!=0'], provenance: [C2]}
+  kappa_d: {<<: *record, definition: '6-8d; not the nonzero Keller Jacobian.', provenance: [M]}
+  K_d: {<<: *record, definition: 'Q[lambda]/(f_d), interpreted factorwise when split; extend to C for zero loci.', provenance: [M], consumers: [miner, module, audit]}
+  xi: {<<: *record, definition: 'Root of xi^2-d*xi/(2d-1)+d*(3d-1)/(12*(2d-1)^2)=0; lambda=(3*(2d-1)*xi-3*(2d+1)/4)/(4d-3).', divisions: ['2d-1', '4d-3', '12'], nonzero_assumptions: ['d>=3'], consumers: [chart, miner]}
+  tau: {<<: *record, definition: 'With nu=N_ch/M_ch, tau=binom(nu,3)+2*binom(nu,2)*xi; xi*tau!=0 at both leading roots.', consumers: [chart]}
+  M_ch: {<<: *record, definition: '2*j_family+1=2d-1; chart exponent, not scalar m.', consumers: [chart, b16]}
+  N_ch: {<<: *record, definition: '3*j_family+1=3d-2; chart exponent, not numerator N.', consumers: [chart, b16]}
+  B0: {<<: *record, definition: 'm*q/4-b*y/6; square-equation helper, not chart B or quotient B.', divisions: ['4', '6']}
+  p2: {<<: *record, definition: 'Reconstruction polynomial; its linear coefficient is an arbitrary gauge.', consumers: [scalar, chart, contacts]}
+  p1: {<<: *record, definition: '(A+q*p2-3*q^2/4)/y, polynomial by A(0)=-m^2/4.', divisions: [y, '4'], consumers: [scalar, chart, contacts]}
+  q0: {<<: *record, definition: 'Polynomial antiderivative of the specified q0_prime; arbitrary integration constant.', consumers: [scalar, chart, contacts]}
+  p0: {<<: *record, definition: 'Polynomial antiderivative of the specified p0_prime; arbitrary integration constant.', consumers: [scalar, chart]}
+  P_rec: {<<: *record, definition: 'X^3*y+X^2*p2+X*p1+p0; not the denominator P_den.', consumers: [scalar, chart]}
+  Q_rec: {<<: *record, definition: 'X^2*y+X*q+q0; not the reversed polynomial Q_t.', consumers: [scalar, chart]}
+  E: {<<: *record, definition: 'Entire left-minus-right square defect SQ; no coefficient may be suppressed.'}
+  L: {<<: *record, definition: '3*q^2-3*m*q+2*b*y.', provenance: [B], consumers: [route_b, mixed]}
+  M_aux: {<<: *record, definition: '4*y*A_prime-6*A+L; not M_ch.', provenance: [B], consumers: [route_b, mixed]}
+  V: {<<: *record, definition: '3*q^4/8-3*m*q^3/4+3*b*y*q^2/2+m*eta*y^2*q+2*b*eta*y^3.', provenance: [B], consumers: [route_b, mixed]}
+  C: {<<: *record, definition: 'q^2-2*m*q+4*b*y; its degree is 2d.', provenance: [C2], consumers: [contacts, mixed]}
+  T_rec: {<<: *record, definition: 'q_prime/q-2*y*q0_prime/q^2, using the actual reconstruction.', divisions: [q, 'q^2'], nonzero_assumptions: ['q is not the zero polynomial'], provenance: [C2, CORE], consumers: [contacts, mixed, new_s3, new_s1]}
+  R_rec: {<<: *record, definition: '1-2*y*T_rec; distinguishes reconstructed R from an independently prescribed R.', provenance: [C2, CORE], consumers: [contacts, mixed]}
+  Gamma: {<<: *record, definition: 'Additive semigroup generated by active drops i with u_i!=0; {0} on empty support.', provenance: [A], consumers: [route_a, new_s1]}
+  t_rev: {<<: *record, definition: '1/y, formal coefficient-reversal variable, not a translated root.', provenance: [M], divisions: [y], consumers: [miner]}
+  Q_t: {<<: *record, definition: '1+sum u_i*t_rev^i+m*t_rev^d.', provenance: [M], consumers: [miner]}
+  Lambda_lt_r: {<<: *record, definition: 'lambda+sum_{h=1}^{r-1} a_h*t_rev^h.', provenance: [M], consumers: [miner]}
+  H_r: {<<: *record, definition: 'The exact coefficient circuit HR; negative coefficient indices mean zero.', provenance: [M], consumers: [miner]}
+  R_e: {<<: *record, definition: 'coefficient(y^(4d-e),E) after REC, 2d<=e<=4d-4; weight e.', provenance: [M], consumers: [miner, module]}
+  I_d: {<<: *record, definition: 'Ideal (R_(2d),...,R_(4d-4)) in K_d[u_1,...,u_(d-2),m].', provenance: [M], consumers: [miner, module, b16]}
+  A_d: {<<: *record, definition: 'K_d[u_1,...,u_(d-2),m]/I_d; not the polynomial A.', provenance: [M], consumers: [miner, module]}
+  k_origin: {<<: *record, definition: 'ord_0(q); zero when m!=0, at least two when m=0.', provenance: [C1], strata: *b0_strata, consumers: [mixed, new_s3, new_s1]}
+  H_contact: {<<: *record, definition: 'Monic factor of q containing all nonzero contact roots with full q multiplicities.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  J_noncontact: {<<: *record, definition: 'Monic remaining nonzero-root factor; q=y^k_origin*H_contact*J_noncontact.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  S_simple: {<<: *record, definition: 'Squarefree factor of J_noncontact at simple A roots; gcd(S_simple,J_noncontact/S_simple)=1 is NOT required.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  h_contact: {<<: *record, definition: 'deg H_contact.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  j_noncontact: {<<: *record, definition: 'deg J_noncontact; not j_family.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  s_simple: {<<: *record, definition: 'deg S_simple.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  ell_den: {<<: *record, definition: '2*h_contact+s_simple.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  U_contact: {<<: *record, definition: 'Unique polynomial of degree <2*h_contact solving CONTACT_CONGRUENCE.', provenance: [C1], strata: *b0_strata, divisions: ['3*y*(q/H_contact)^2 modulo H_contact^2'], nonzero_assumptions: ['gcd(y*q/H_contact,H_contact)=1'], consumers: [mixed]}
+  P_den: {<<: *record, definition: 'H_contact^2*S_simple.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  N_den: {<<: *record, definition: 'H_contact^2*S_simple_prime-2*H_contact*H_contact_prime*S_simple+U_contact*S_simple.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  D_den: {<<: *record, definition: 'P_den-2*y*N_den; gcd(D_den,y*P_den)=1; leading coefficient 1-2*theta.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  B_quot: {<<: *record, definition: 'C/D_den when D_den divides C with multiplicities; A=B_quot*P_den/4.', provenance: [C1], strata: *b0_strata, divisions: [D_den, '4'], nonzero_assumptions: ['D_den is not zero'], consumers: [mixed]}
+  K0: {<<: *record, definition: '2*y*P_den*(B_quot*P_den)_prime-3*B_quot*P_den^2+2*L*P_den-3*q^2*D_den.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  rho_mark: {<<: *record, definition: '2*k_origin-2 if m=0, and 2 if m!=0.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  nu_mark: {<<: *record, definition: '2*k_origin if m=0, and 4 if m!=0.', provenance: [C1], strata: *b0_strata, consumers: [mixed]}
+  Z: {<<: *record, definition: 'K0/(y^nu_mark*H_contact^4*S_simple^2), a polynomial on the full profile locus.', provenance: [C1], strata: *b0_strata, divisions: ['y^nu_mark*H_contact^4*S_simple^2'], nonzero_assumptions: ['the denominator polynomial is nonzero; divisibility is proved'], consumers: [mixed]}
+
+conditions:
+  DEG: {<<: *record, definition: 'q is monic of integer degree d>=3; all other coefficients are arbitrary complex numbers.', relation: hypothesis}
+  IC: {<<: *record, definition: ['q(0)=m', 'q_prime(0)=0', 'A(0)=-m^2/4', 'A_prime(0)=b', 'm*A_second(0)=-6*mu1'], relation: hypothesis}
+  FULL: {<<: *record, definition: 'E=0 as a polynomial, meaning every coefficient vanishes.', relation: hypothesis}
+  B16_IMAGE: {<<: *record, definition: 'An actual B=16 Keller counterexample supplies necessary normalized data with mu0!=0; arbitrary scalar data are not declared descended Keller pairs.', relation: implication, provenance: [O, OR, GGV_ODE], strata: *bx_strata, nonzero_assumptions: ['mu0!=0'], consumers: [b16]}
+  CHART_ADMISSION: {<<: *record, definition: 'The reviewed literal chart, full source/descent and leading-form hypotheses, r-collapse and (Piv_j); keep every surviving post-pivot constraint.', relation: hypothesis, provenance: [D, DR, GRAPH], strata: *chart_strata, consumers: [chart, b16]}
+  EXCEPTIONAL_ROW: {<<: *record, definition: 'At (j_family,xi)=(2,1/5), retain the coefficient v^(-2) of I_2 as prescribed by the pivot dictionary.', relation: hypothesis, provenance: [D, DR], strata: *chart_strata, consumers: [chart]}
+  ETA0: {<<: *record, definition: 'eta=0 and b!=0; this is Route B c=0, not miner c=0.', relation: hypothesis, provenance: [B, C2], strata: *b0_strata, nonzero_assumptions: ['b!=0'], consumers: [contacts, mixed]}
+  PROFILE: {<<: *record, definition: 'H_contact,J_noncontact monic; H_contact(0)*J_noncontact(0)!=0; gcd(H_contact,J_noncontact)=1; S_simple squarefree and divides J_noncontact; both m strata are separate.', relation: hypothesis, provenance: [C1], strata: *b0_strata, nonzero_assumptions: ['b*H_contact(0)*J_noncontact(0)*Res(H_contact,J_noncontact)*disc(S_simple)!=0', 'm!=0 only on the m_nonzero branch'], consumers: [mixed]}
+  PROFILE_SATURATION: {<<: *record, definition: ['b', 'H_contact(0)', 'J_noncontact(0)', 'Res(H_contact,J_noncontact)', 'disc(S_simple)', 'm only when m!=0'], relation: exact-localization-list, provenance: [C1, BR], strata: *b0_strata, divisions: ['only this list may be inverted; disc(1)=1'], consumers: [mixed]}
+  LOW_DEGREES: {<<: *record, definition: 'd=0 gives q=m,A=-m^2/4+b*y,mu1=mu0=0; d=1 is incompatible with monicity and q_prime(0)=0; d=2 has b=0 by the y^7 and y^5 rows with nonzero pivots, separately from C_d as indexed here.', relation: scope-boundary, provenance: [CORE, O, AUDIT], status: AUTHOR-PROOF, consumers: [b16, audit]}
+
+equations:
+  SQ: {<<: *record, definition: 'E=6*(A-q^2/4+B0)^2-4*y*A*A_prime-6*B0^2+b*y*q^2-3*mu1*y^2*q+6*mu0*y^3', relation: equality, provenance: [D, CORE]}
+  LOW: {<<: *record, definition: 'After the first four IC: [y^2]E=-m*(m*eta+3*mu1), [y^3]E=6*mu0-2*b*eta; IC itself gives mu1=-m*eta/3, without dividing by m.', relation: equality, provenance: [CORE], status: AUTHOR-PROOF}
+  MU0: {<<: *record, definition: 'FULL and IC imply mu0=b*eta/3.', relation: implication, provenance: [D, CORE], divisions: ['3']}
+  LEAD: {<<: *record, definition: 'FULL implies deg(A)=2d and f_d(lambda)=(6-8d)*lambda^2-3*lambda+3/8=0.', relation: implication, provenance: [D, CORE]}
+  P2: {<<: *record, definition: '2*(p2-y*p2_prime)=m+q-3*y*q_prime; p2_linear is free.', relation: equality, divisions: ['2*(i-1), i>=2'], nonzero_assumptions: ['characteristic zero'], consumers: [scalar, chart]}
+  Q0: {<<: *record, definition: '3*y*q0_prime=b-2*p2*q_prime-p1+q*p2_prime+2*y*p1_prime.', relation: equality, divisions: ['3*y; numerator vanishes at zero by IC'], consumers: [scalar, chart, contacts]}
+  P0: {<<: *record, definition: '2*y*p0_prime=2*p2*q0_prime+p1*q_prime-q*p1_prime-mu1.', relation: equality, divisions: ['2*y; numerator at zero is -m*A_second(0)/6-mu1'], provenance: [D, CORE], consumers: [scalar, chart]}
+  BRACKET: {<<: *record, definition: '[P_rec,Q_rec]=X^4*y+m*X^3+b*X^2+mu1*X+mu0-E/(6*y^3).', relation: equality, divisions: ['6*y^3; cleared polynomial identity'], provenance: [D, CORE], consumers: [scalar, chart]}
+  FACTOR: {<<: *record, definition: 'Under mu1=-m*eta/3,mu0=b*eta/3: E=V-A*M_aux.', relation: equality, provenance: [B, CORE], consumers: [route_b, mixed]}
+  Q0_ELIM: {<<: *record, definition: 'q0_prime=(-12*A+8*y*A_prime+3*q^2+6*y*q*q_prime-6*m*q+4*b*y)/(12*y^2).', relation: equality, divisions: ['12*y^2; use reconstruction and IC'], provenance: [CORE], status: AUTHOR-PROOF, consumers: [contacts, mixed]}
+  R_COMPAT: {<<: *record, definition: 'R_rec=2*M_aux/(3*q^2).', relation: equality, divisions: ['3*q^2; clear denominators'], provenance: [CORE], status: AUTHOR-PROOF, consumers: [contacts, mixed]}
+  CONTACT_DEFECT: {<<: *record, definition: 'E=eta*y^2*(m*q+2*b*y)-(3/8)*q^2*(4*A*R_rec-C).', relation: equality, provenance: [CORE], status: AUTHOR-PROOF, consumers: [contacts, mixed, audit]}
+  CONTACT_EQ: {<<: *record, definition: 'On eta=0 with reconstructed R_rec, E=0 iff 4*A*R_rec=C.', relation: equivalence, provenance: [CORE], status: AUTHOR-PROOF, strata: *b0_strata, nonzero_assumptions: ['q is not the zero polynomial'], consumers: [contacts, mixed, new_s3, new_s1]}
+  DIVISIBILITY: {<<: *record, definition: 'On the high-row locus with deg(E)<deg(A), E=0 iff A divides V with full multiplicities.', relation: equivalence, provenance: [B, CORE], nonzero_assumptions: ['A is not zero', 'deg(E)<deg(A)'], consumers: [route_b]}
+  CHART_MAP: {<<: *record, definition: 'q=B_chart; A=(xi^2*y*V_chart-xi*B_chart*W_chart)/tau+3*B_chart^2/4; m=B_chart(0); b=(3*xi/tau)*P1; mu1=xi^2*sigma/tau; mu0=xi^3*omega/tau.', relation: equality, divisions: [tau, '4'], nonzero_assumptions: ['xi*tau!=0'], strata: *chart_strata, consumers: [chart, b16]}
+  CHART_DEFECT: {<<: *record, definition: 'E=-(3*xi^2/tau)*y^2*(2*xi*y*E0-B_chart*E1); deg(E0)<=j_family,deg(E1)<=j_family-1,E0(0)=E1(0)=0; hence E=0 iff E0=E1=0.', relation: equivalence, divisions: [tau], nonzero_assumptions: ['xi*tau!=0', 'B_chart monic of degree j_family+1'], strata: *chart_strata, consumers: [chart]}
+  HR: {<<: *record, definition: 'H_r=(kappa_d+2*r)*[t^r]Lambda_lt_r^2-3*[t^r](Lambda_lt_r*Q_t^2)+3*m*[t^(r-d)](Lambda_lt_r*Q_t)+3/8*[t^r]Q_t^4-3*m/4*[t^(r-d)]Q_t^3.', relation: equality, provenance: [M], consumers: [miner]}
+  REC: {<<: *record, definition: 'a_r=-H_r/((2*kappa_d+4*r)*lambda-3), 1<=r<=2d-2; b=-H_(2d-1)/(kappa_d*lambda-3/2); a_(2d)=-m^2/4; mu1=-m*a_(2d-2)/3; mu0=b*a_(2d-2)/3.', relation: equality, provenance: [M], divisions: ['((2*kappa_d+4*r)*lambda-3)', '(kappa_d*lambda-3/2)', '3', '4'], nonzero_assumptions: ['the two pivot types are units by PIVOT_NORMS'], consumers: [miner, route_a, new_s1]}
+  PIVOT_NORMS: {<<: *record, definition: 'Norm(((2*kappa_d+4*r)*lambda-3))=-3*((r-4d)^2-12d)/(4d-3); (kappa_d*lambda-3/2)^2=3d; Norm(kappa_d*lambda-3/2)=-3d. For 1<=r<=2d-2, (4d-r)^2-12d>=4*(d^2-d+1)>0.', relation: equality-and-nonvanishing, provenance: [M, MR], divisions: ['4d-3'], nonzero_assumptions: ['integer d>=3'], consumers: [miner, route_a, new_s1]}
+  RESIDUAL_WINDOW: {<<: *record, definition: 'After REC, only coefficients y^4 through y^(2d) remain: R_e=0 for every integer 2d<=e<=4d-4.', relation: equivalence, provenance: [M, MR], consumers: [miner, module, b16]}
+  SUPPORT: {<<: *record, definition: 'b!=0 implies 2d-1 in Gamma or (m!=0 and d-1 in Gamma). For d>=4, m!=0 implies d in Gamma or 2d in Gamma. These implications are not converses.', relation: implication, provenance: [A], nonzero_assumptions: ['d>=4 for the second implication'], consumers: [route_a, new_s1]}
+  CONTACT_PP: {<<: *record, definition: 'At a nonzero q-root alpha of multiplicity e: A(alpha)!=0 gives T regular; ord_alpha A=1 gives A_prime(alpha)=-b/2 and residue(T)=1; otherwise ord_alpha A=2e and PP_alpha T=PP_alpha(-2*b/(3*q^2)+m/(y*q)-2*q_prime/q).', relation: implication, provenance: [C2], strata: *b0_strata, divisions: ['3*q^2', 'y*q', 'q'], nonzero_assumptions: ['b!=0', 'alpha!=0'], consumers: [contacts, mixed, new_s3]}
+  CONTACT_ORDERS: {<<: *record, definition: 'At contacts, Delta=A-3*q^2/4 has exact order 4e-1 when m=0; for m!=0 order>=3e, with resonant simple-contact cancellations retained.', relation: implication, provenance: [C2, BR], strata: *b0_strata, nonzero_assumptions: ['b!=0'], consumers: [contacts, mixed, new_s3]}
+  MARKED_INFINITY: {<<: *record, definition: 'T_rec~theta/y at infinity. At m=0,q=y^k_origin*H0,H0(0)!=0, T_rec=O(y^(2*k_origin-2)); at m!=0 and eta=0, T_rec=O(y^2).', relation: implication, provenance: [C2, C1], strata: *b0_strata, nonzero_assumptions: ['b!=0'], consumers: [mixed, new_s3, new_s1]}
+  CONTACT_CONGRUENCE: {<<: *record, definition: '3*y*(q/H_contact)^2*U_contact=-2*b*y+3*m*q modulo H_contact^2.', relation: equality-modulo-ideal, provenance: [C1], strata: *b0_strata, divisions: ['3*y*(q/H_contact)^2 modulo H_contact^2'], nonzero_assumptions: ['PROFILE'], consumers: [mixed]}
+  PROFILE_ROWS: {<<: *record, definition: 'CONTACT_CONGRUENCE, D_den*B_quot=C, theta=[y^(ell_den-1)]N_den, 3*theta^2=d, y^rho_mark divides N_den, and all PROFILE hypotheses.', relation: necessary-not-sufficient, provenance: [C1, BR, CRT], strata: *b0_strata, nonzero_assumptions: ['PROFILE'], consumers: [mixed]}
+  COMPRESSED_RESIDUAL: {<<: *record, definition: 'On PROFILE_ROWS: E=-(B_quot/8)*y^nu_mark*H_contact^4*S_simple^2*Z; hence E=0 iff Z=0. Bounds are deg Z<=2*j_noncontact-s_simple-1 for m=0 and <=2*j_noncontact-s_simple-5 for m!=0.', relation: equivalence, provenance: [C1, BR], strata: *b0_strata, divisions: ['8', 'y^nu_mark*H_contact^4*S_simple^2'], nonzero_assumptions: ['B_quot is not zero'], consumers: [mixed]}
+
+normalizations:
+  MONIC: {<<: *record, definition: 'For h=lc(q)!=0: (A,q,mu0,mu1,b,m)->(A/h^2,q/h,mu0/h^4,mu1/h^3,b/h^2,m/h); E scales by h^(-4).', relation: invertible-normalization, provenance: [D, CORE], divisions: ['powers of h'], nonzero_assumptions: ['h!=0']}
+  SCALE_Y: {<<: *record, definition: 'For rho!=0: q_new=rho^(-d)*q(rho*y), A_new=rho^(-2d)*A(rho*y); m_new=rho^(-d)*m,b_new=rho^(1-2d)*b,eta_new=rho^(2-2d)*eta,mu1_new=rho^(2-3d)*mu1,mu0_new=rho^(3-4d)*mu0. The marked origin and lambda are preserved.', relation: invertible-normalization, provenance: [CORE, S1, S3], divisions: ['powers of rho'], nonzero_assumptions: ['rho!=0'], status: AUTHOR-PROOF}
+  TRANSLATE: {<<: *record, definition: 'Not an admitted normalization: q=y^3 becomes (y+1)^3 with q_prime(0)=3. Local coordinates y=alpha+t must retain alpha+t in every equation.', relation: refuted-normalization, provenance: [CORE], status: REFUTED}
+  EXCHANGE_ROOTS: {<<: *record, definition: 'No coordinate symmetry exchanging leading roots is asserted. Conjugate coefficient fields do not fix arbitrary complex parameter values; split rational roots need separate treatment.', relation: forbidden-inference, provenance: [BC], status: UNSUPPORTED, consumers: [audit, miner, b16]}
+
+targets:
+  C_d: {<<: *record, definition: 'For every normalized solution of DEG,IC,FULL, b=0; for every integer d>=3 and both leading roots.', relation: universal-target, status: OPEN, consumers: [chart, miner, b16]}
+  Res_j: {<<: *record, definition: 'All surviving post-pivot constraints vanish implies P1=0, for every j_family>=2, both roots, all modes; CHART_ADMISSION and EXCEPTIONAL_ROW are retained.', relation: universal-target, strata: *chart_strata, status: OPEN, consumers: [chart, b16]}
+  B16: {<<: *record, definition: 'No actual Keller counterexample has the B-attaining GGV branch B=16. Uniform C_d is sufficient via the necessary image; it is not asserted equivalent to this weaker exclusion.', relation: consequence-target, provenance: [O, D, LIT], status: OPEN, consumers: [b16]}
+  JC2: {<<: *record, definition: 'B16 exclusion alone does not prove unrestricted JC2; the remaining corners and the four inverse identities are separate.', relation: boundary, provenance: [GRAPH], status: OPEN, consumers: [b16, audit]}
+
+arrows:
+  a01: {<<: *record, definition: 'B16_IMAGE -> corrected normalized necessary system with mu0!=0.', relation: implication, provenance: [O, OR, GGV_ODE], strata: *bx_strata, consumers: [b16]}
+  a02: {<<: *record, definition: 'CHART_ADMISSION + Piv_j + all post-pivot rows <-> normalized polynomial locus C_(j_family+1), at zero-locus level with b=(3*xi/tau)*P1.', relation: equivalence, provenance: [D, DR], strata: *chart_strata, divisions: [tau], nonzero_assumptions: ['xi*tau!=0'], consumers: [chart, b16]}
+  a03: {<<: *record, definition: 'IC -> polynomial reconstruction with all three kernel constants; FULL <-> final bracket row.', relation: equivalence, provenance: [D, CORE], consumers: [scalar, chart]}
+  a04: {<<: *record, definition: 'DEG+IC+FULL <-> zeros of every R_e, with the unique scalar-unit reconstruction REC.', relation: equivalence, provenance: [M, MR], consumers: [miner, module]}
+  a05: {<<: *record, definition: 'C_d <-> b in radical(I_d) <-> exists N>=1 with b^N in I_d <-> 1 in (I_d,Z_sat*b-1); factorwise over the complete root algebra.', relation: equivalence, provenance: [M, M6R], status: PROVED-ALGEBRAIC-CONSUMER, consumers: [miner, module, b16]}
+  a06: {<<: *record, definition: 'Uniform b in radical(I_d) for every d>=3.', relation: missing-implication, provenance: [M6R, T9, S1, S3], status: OPEN, consumers: [b16, miner], attempt: 'The new s=1 and s=3 certificates close the full cyclic three-term family, not arbitrary support.'}
+  a07: {<<: *record, definition: 'b=0 -> mu0=0; the reverse implication is not a logical consequence of mu0=b*eta/3.', relation: one-way-implication, provenance: [D, CORE], consumers: [b16, audit]}
+  a08: {<<: *record, definition: 'eta=0,b!=0,FULL -> exhaustive contact classification -> PROFILE_ROWS+Z=0; conversely PROFILE_ROWS+Z=0 -> FULL.', relation: equivalence, provenance: [C1, C2, BR], strata: *b0_strata, nonzero_assumptions: ['PROFILE'], consumers: [mixed]}
+  a09: {<<: *record, definition: 'PROFILE_ROWS alone -> FULL is false; reviewed CRT families d>=11 satisfy the profile but generically E!=0. The missing equation equates the independently prescribed 1-2*y*N_den/P_den to R_rec=2*M_aux/(3*q^2), equivalently Z=0.', relation: refuted-implication, provenance: [CRT, CORE], strata: *b0_strata, status: REFUTED, consumers: [mixed, audit]}
+  a10: {<<: *record, definition: 'On eta=0,b!=0, no-contact and all-contact sectors are empty; surviving profiles are genuinely mixed.', relation: implication, provenance: [C1, C2, BR, S3], strata: *b0_strata, consumers: [mixed]}
+  a11: {<<: *record, definition: 'For d>=4, active-drop gcd>=3 and b!=0 -> m=eta=0 and gcd divides 2d-1. Support gcd 1 or 2 is not excluded.', relation: implication, provenance: [A], consumers: [route_a, new_s1]}
+  a12: {<<: *record, definition: 'At m=eta=0,b!=0, every q=y^k*(y^(2r)+p*y^r+h), k>=2,r>=1, is impossible; the s=1 and s=3 proofs decide both possible cyclic indices. With r>=3 the reviewed support theorem extends this to an arbitrary added m.', relation: implication, provenance: [S1, S3, A], strata: *b00_strata, status: AUTHOR-PROOF, consumers: [route_a, new_s1, new_s3]}
+  a13: {<<: *record, definition: 'At b*eta!=0, bounded-support budgets exclude d>=3s+4 for the stated s-point m!=0 sector; squarefree/many-point loci remain, and m=0 uses its separate budget.', relation: scoped-implication, provenance: [BC], strata: *bx_strata, consumers: [route_b, audit]}
+  a14: {<<: *record, definition: 'b=m=0 -> q=y^d,A=lambda*y^(2d); consequently A_d is finite over the image of K_d[b,m]. Finiteness does not imply b nilpotent.', relation: scoped-implication, provenance: [M6R], consumers: [miner, module]}
+  a15: {<<: *record, definition: 'Origin-only V(I_d) for all d>=3 is false: d=3,lambda=-1/4 has u_i=0 and arbitrary m via q=y^3+m,A=-q^2/4. This does not refute C_d.', relation: refuted-strengthening, provenance: [CORE, AUDIT], status: REFUTED, consumers: [miner, module, audit]}
+  a16: {<<: *record, definition: 'Finite-dimensional A_d with top weight s implies b^N in I_d when N*(2d-1)>s. The converse and growth of the least b-exponent do not follow from socle growth.', relation: one-way-implication, provenance: [T9, AUDIT], consumers: [module, audit]}
+  a17: {<<: *record, definition: 'Nonzero modular minors under defined reduction imply nonzero characteristic-zero minors. Modular rank deficiency or modular nonmembership alone does not imply characteristic-zero nonmembership.', relation: one-way-implication, provenance: [MR, T9], consumers: [module, audit]}
+  a18: {<<: *record, definition: 'B!=16 and the published dichotomy B=16 or B>20 imply B>20; neither the dichotomy nor a finite total-degree cutoff eliminates every j_family.', relation: conditional-consumer, provenance: [GGV_SHAPE, GGHV, LIT], consumers: [b16, audit]}
+
+evidence_boundaries:
+  d7_b3_nonmembership_char0: PENDING-at-pinned-base
+  d7_b4_membership_char0: EXACT-finite-degree-by-spanning
+  d7_socle_39: exact-upper-bound-only-until-lower-certificate
+  finite_colength_d_ge_4: stronger-sufficient-programme-not-proved-uniformly
+  d3_origin_only: REFUTED-at-lambda-minus-one-quarter
+  s1_certificate_sha256: 336f448a778a931c7cde9f4b5a4921b8b48faf5c7970fac9010bf5dea0e73fac
+  literature: Scoped primary-source audit, not an exhaustive nonexistence or novelty certificate.
+  journal_2026_fulltext: Access gap retained; do not identify the earlier preprint with the unread journal version.
+  printed_third_IC: 'm*A_second(0)=-6*mu1-2*m*q_second(0) is not the corrected contract.'
+  h10_third_family: 'n=3m-1 must not be deleted by the failed two-family checkpoint; it is not a B16 scalar-system lemma.'
+  main_max_writes: forbidden
+
+chart_symbols:
+  nu: {<<: *record, definition: 'N_ch/M_ch.', divisions: [M_ch], nonzero_assumptions: ['M_ch>=5'], strata: *chart_strata, consumers: [chart]}
+  z_chart: {<<: *record, definition: 'Second post-pivot coordinate; z_chart=X/xi in reconstruction.', divisions: [xi], nonzero_assumptions: ['xi!=0'], strata: *chart_strata, consumers: [chart]}
+  F_chart: {<<: *record, definition: 'f_chart(y)+z_chart*B_chart(y)+xi*y*z_chart^2.', strata: *chart_strata, consumers: [chart]}
+  G_chart: {<<: *record, definition: 'U_chart(y)+z_chart*V_chart(y)+z_chart^2*W_chart(y)+tau*y*z_chart^3.', strata: *chart_strata, consumers: [chart]}
+  f_chart: {<<: *record, definition: 'The z_chart^0 coefficient of F_chart; polynomial of degree M_ch under the full chart hypotheses.', strata: *chart_strata, consumers: [chart]}
+  B_chart: {<<: *record, definition: 'The z_chart^1 coefficient of F_chart; monic of degree d, equals q.', strata: *chart_strata, consumers: [chart]}
+  U_chart: {<<: *record, definition: 'The z_chart^0 coefficient of G_chart; degree at most N_ch; its constant is not suppressed.', strata: *chart_strata, consumers: [chart]}
+  V_chart: {<<: *record, definition: 'The z_chart^1 coefficient of G_chart; degree at most M_ch.', strata: *chart_strata, consumers: [chart]}
+  W_chart: {<<: *record, definition: 'The z_chart^2 coefficient of G_chart; degree at most d.', strata: *chart_strata, consumers: [chart]}
+  alpha_chart: {<<: *record, definition: '-B_chart(0)/xi=-m/xi; a tracked chart constant, not permission to translate y.', divisions: [xi], nonzero_assumptions: ['xi!=0'], strata: *chart_strata, consumers: [chart]}
+  rho_chart: {<<: *record, definition: 'Constant z_chart^2 coefficient of [F_chart,G_chart]_(y,z_chart); rho_chart=3*P1.', strata: *chart_strata, consumers: [chart]}
+  sigma_chart: {<<: *record, definition: 'The y^0 coefficient in the z_chart^1 bracket row.', strata: *chart_strata, consumers: [chart]}
+  omega_chart: {<<: *record, definition: 'The y^0 coefficient in the z_chart^0 bracket row.', strata: *chart_strata, consumers: [chart]}
+  E0: {<<: *record, definition: 'The z_chart^0 bracket row minus omega_chart; E0(0)=0, degree<=j_family.', strata: *chart_strata, consumers: [chart]}
+  E1: {<<: *record, definition: 'The z_chart^1 bracket row minus sigma_chart; E1(0)=0, degree<=j_family-1.', strata: *chart_strata, consumers: [chart]}
+  P1: {<<: *record, definition: 'rho_chart/3, the homogeneous tail target in (Res_j); not reconstruction p1.', divisions: ['3'], strata: *chart_strata, consumers: [chart, b16]}
+  I_i_moment: {<<: *record, definition: 'Res_s(G*F_s*F^(-i/M_ch)) in the monic depressed chart; every lower Magnus mode is retained.', strata: *chart_strata, divisions: ['integer denominators in the formal binomial expansion'], consumers: [chart]}
+
+module_records:
+  S_base: {<<: *record, definition: 'K_d[u_1,...,u_(d-2)], without fraction-field localization.', provenance: [M], consumers: [module, miner]}
+  gamma_d: {<<: *record, definition: 'Coefficient of m^2 in R_(2d); the miner calls this eta_d, not the jet eta. It is a unit only for the module argument d>=4.', provenance: [M, MR], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  ell_m: {<<: *record, definition: 'Coefficient of m in phi=R_(2d)/gamma_d; an element of S_base of weight d.', provenance: [M], divisions: [gamma_d], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  h_m: {<<: *record, definition: 'Constant coefficient in m of phi=R_(2d)/gamma_d; element of S_base of weight 2d.', provenance: [M], divisions: [gamma_d], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  phi: {<<: *record, definition: 'm^2+ell_m*m+h_m=R_(2d)/gamma_d.', provenance: [M], divisions: [gamma_d], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  u_m: {<<: *record, definition: 'Coefficient of m in b reduced modulo phi; weight d-1; not a free drop u_i.', provenance: [M], consumers: [module]}
+  v_m: {<<: *record, definition: 'Constant coefficient of b modulo phi; weight 2d-1.', provenance: [M], consumers: [module]}
+  A_e_mod: {<<: *record, definition: 'Constant component of R_e modulo phi, for 2d<e<=4d-4.', provenance: [M], consumers: [module]}
+  B_e_mod: {<<: *record, definition: 'Coefficient of m in R_e modulo phi, for 2d<e<=4d-4.', provenance: [M], consumers: [module]}
+  GAMMA_NORM: {<<: *record, definition: 'Norm(gamma_d)=-(d-3)*(27*d^3-64*d^2+48*d-9)/(4*(3*d-4)^2*(4*d-3))!=0 for every d>=4; the d=3 zero branch is excluded from this argument, not from C_d.', relation: equality-and-nonvanishing, provenance: [M, MR], divisions: ['4*(3*d-4)^2*(4*d-3)'], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  MODULE_COLUMNS: {<<: *record, definition: 'Modulo phi, the ideal is the S_base-module generated by (A_e_mod,B_e_mod) and (-h_m*B_e_mod,A_e_mod-ell_m*B_e_mod), for every 2d<e<=4d-4; exactly 4d-8 columns. These are R_e and m*R_e, not a span over Frac(S_base).', relation: equality, provenance: [M, MR], nonzero_assumptions: ['d>=4'], consumers: [module]}
+  CUBIC_TARGET: {<<: *record, definition: 'b^3 modulo phi has vector (v_m^3-3*v_m*u_m^2*h_m+u_m^3*ell_m*h_m, 3*v_m^2*u_m-3*v_m*u_m^2*ell_m+u_m^3*(ell_m^2-h_m)). Membership in MODULE_COLUMNS is a sufficient candidate, not the uniform theorem.', relation: equality, provenance: [M, MR], nonzero_assumptions: ['d>=4'], consumers: [module]}
