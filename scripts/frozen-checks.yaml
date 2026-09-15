@@ -1333,16 +1333,18 @@ r7-jc2-universal-bridge-author-proofs:
   cap_seconds: 300
   command:
   - python3 check_r7_jc2_universal_bridge.py
+  - python3 oracle_r7_jc2_bridge_opus.py
   date: '2026-09-15'
   files:
     docs/jc2-universal-bridge.md: f9ed555ff47bf86a7327dd3b00967674b9c729742db5f305fecafc5f14ad2677
     docs/jc2-universal-bridge.yaml: eba94799cb2a625afa54a882b9f28c050a3c6b977ef8853b91d97392353ade91
     research/general-pq-carry-20260911/check_r7_jc2_universal_bridge.py: a94ee82b82fa3eaa0a2f790e7ff56ac64661d876f3917392df493806274b42cd
+    research/general-pq-carry-20260911/oracle_r7_jc2_bridge_opus.py: f032be87808c2651285f16b988ddd2ec95f62e6c4178b7765dd4faa2c4a37ee7
     research/general-pq-carry-20260911/r7-jc2-bridge-constant-polar-endpoint-20260915.md: 1374be862ba15dd39b38ace4e335f9840af062a5810b2e7ee8a05f291e6ca2a8
     research/general-pq-carry-20260911/r7-jc2-bridge-two-projections-20260915.md: 44dbeb8e55c82f42b73b3c5a5a6eced966685ce46b08cf16024c0b148a02b600
   provenance: gate-run
   result: PASS
-  seconds: 15.42
+  seconds: 30.36
 r7-resj-structure-lanes-author-proofs:
   cap_seconds: 300
   command:
