@@ -94,7 +94,14 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
         pairing, both dictionaries; the corner-only two-projection form
         with a closed endpoint-constant count is CONDITIONAL on an
         opposite-endpoint type per corner that the atlas data do not fix
-        (controls K1, K2); that datum is the H9/H10 input to supply
+        (controls K1, K2); that datum is the H9/H10 input to supply; 16 Sep: SUPPLIED on the translated chart by the round-7 JC2
+        bridge (r7-jc2-universal-bridge-author-proofs promoted at scope,
+        Opus CONDITIONAL-PASS, 87-check oracle): after x -> x + 1 the
+        bottom of every F_r is the constant tau_r, so E_- = (ell = -hmV,
+        A_- = tau_m, trivial divisor) with the marks (4)-(5), for every
+        corner with gcd(rho,h) = 1; the translated two-projection form is
+        unconditional and supersedes the corner-only form (which stays
+        conditional); H9's AS(c;E_-) is still a hypothesis
     H9  U2 universal pole lemma (collapse on the atlas). d=4 instance
         PROVED HERE twice (20:05); the Laurent extension OPEN with four
         named obstructions (U2 note): packet
@@ -538,7 +545,16 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     root) is impossible for every multiplicity pair in both m strata
     (an identity in Q(t) against a positive-real embedding / a p-adic
     valuation); the mechanism needs exactly one regular location, so
-    two or more regular roots (where the d = 48 control lives) remain. R5-3 (symbolic miner,
+    two or more regular roots (where the d = 48 control lives) remain. Round-7 Route B lanes (16 Sep, one joint Opus review,
+    CONDITIONAL-PASS, 810-check oracle, node r7-route-b-lanes-author-
+    proofs promoted at scope): on bc != 0 the real-split m = 0 sector
+    and the complex collinear-root sector are EMPTY for every d; trace
+    identities are mechanism obstructions only; on c = 0 the cyclic
+    mixed sector (two cyclic orbits, arbitrary multiplicities,
+    k = (3 ell + 1)/2, m = 0) is empty and cyclic m != 0 profiles are
+    empty for every ell >= 2. OPEN: bc != 0 with m != 0 and the
+    non-collinear m = 0 many-point sector; mixed c = 0 noncyclic
+    profiles with >= 3 locations off the real-ray geometry. R5-3 (symbolic miner,
     ea47fe4, Opus CONDITIONAL-PASS, 65-check oracle, merged as
     direct-resj-miner-exact-presentation-and-b-cubed): the exact
     descending presentation of (C_d) for every d with unit divisors and
@@ -572,6 +588,17 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     rows R_(2d..3d-2) form a regular sequence and each later row has
     maximal rank. The uniform B16 theorem is therefore exactly
     (CI_d) + (MR_d) for every d >= 4 (round-7 addendum 3).
+    Round-7 (Res_j) structure lanes (16 Sep, one joint Opus review,
+    CONDITIONAL-PASS, node r7-resj-structure-lanes-author-proofs promoted
+    at scope): the Macaulay inverse system of I_d is exactly
+    parametrized for every d >= 4 (no weight bound); the exact d = 4
+    invariants (Betti (1,5,8,4), type 4, not Gorenstein); the two-layer
+    degeneration in_nu(I_d) = (c^2, E_d, c J_d) for every d; the raw-row
+    leading monomials are NEVER zero-dimensional, so no uniform raw-row
+    Groebner recipe exists (a dead end for R8-1 route (a) in its naive
+    form: the regular sequence must be exhibited after a change of
+    generators, or by the Koszul/degeneration route). Nothing proves
+    (CI_d) or (MR_d) at any d >= 5.
     Round 7 ingested (15 Sep 23:30): twenty-two worker branches merged
     as AUTHOR PROOF records under seven umbrella nodes
     (r7-resj-structure-lanes-author-proofs, r7-route-b-lanes-author-proofs,
@@ -916,6 +943,19 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
     H10); section 12.2 specifies the finite probes at (2,5), (2,7),
     (3,7), which the T9 lane is building. H9 itself OPEN: no Theorem-5
     germ or exit graph is constructed for a general marked corner.
+    Status (chris, 16 Sep 01:00): the round-7 H9 lanes (six notes,
+    astra and sol) passed one joint Opus review (CONDITIONAL-PASS,
+    34-check oracle) at GENERAL-CORNER scope: strict-gap first edges of
+    slope > max(1, e/W) are impossible at a primitive vertex (Theorem
+    14, sharp for every r >= 2); at positive defect every nonabsorbable
+    fractional first edge TERMINATES in finitely many steps at a source
+    contact (two independent proofs); the contacts form a finite Belyi
+    catalogue (gcd(W,E) | D <= p, D | Z) with a (coordinate, unit)
+    normal form and the divisor cut (no contact for gcd(W,E) > p, p = 0,
+    or p = 1 unless D = 1). H9 OPEN exactly at: (1) no catalogue contact
+    is the face of an actual pair carrying the H6 marks and the endpoint
+    E_-; (2) the un-entered sectors Z <= 0 and, for p >= 1, first-edge
+    slope <= 1. Round-8 prompt R8-5 is on exactly this.
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.
@@ -987,6 +1027,23 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     so only the (2,5) edge system is running (acluster 21750745/47,
     scluster 2751308, 12 h); the corners need a 64-bit msolve build or
     another engine (next T9 item).
+    Status (chris, 16 Sep 01:30, T9): DONE - msolve forked
+    (itpplasma/msolve, branch int64-exponent-index; 4 files, the
+    int32 exponent/term indexing widened to int64), tested against
+    stock on six systems and on a synthetic input above 2^31 entries,
+    built with -O3 -march=native on both clusters as msolve-int64;
+    every corner and edge probe is now running (acluster 21750764-66,
+    21750768, 21750770; scluster 2756204/236/366/575, 2756890 pending
+    for a whole node), 24 h.
+    Status (chris, 16 Sep 00:30): FAMILY C CLOSED at the H5 shape. The
+    three round-7 notes claiming n = 3m-1 empty passed one joint Opus
+    review (CONDITIONAL-PASS, 25-check oracle; two independent agreeing
+    mechanisms: the W = 1, p = 2 germ forces n = m+1, and the (3,5)->(2,3)
+    edge cannot carry the source), integrated as
+    direct-h10-h5-shape-family-c-excluded. The surplus-index theorem and
+    the positive-defect machine are NOT proved (unsupported step; failing
+    checker). H10 at the H5 shape is now families A (n = 4m-1) and B
+    (2n = 5m-1) only (round-8 prompt R8-6).
     Status (chris, 15 Sep 14:00): the worker's tip 8f7ae15 ("uniform
     H5 exclusion outside two degree families", a connector checkpoint
     without checker) reviewed FAIL by Opus (18-check oracle): the only
