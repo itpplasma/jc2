@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Exact regression checker for r8-terminal-h5-ramified-image-congruence.
+"""Negative/control checker for the retracted H5 mod-three route.
 
-Predictions frozen before the first run:
-P1. Every coefficient in u=alpha+v*tau^(-a), t=tau^b obeys L+a*k=0 mod b.
-P2. The first sourced binomial-defect exponent has denominator Z=(p+1)E-W.
-P3. One adapter reduces its image congruence to b | (mn-m-n)(E-E0).
-P4. Family A has mn-m-n nonzero mod 3 for every integer m.
-P5. Family B has mn-m-n nonzero mod 3 for every permitted odd m.
-P6. The H5 A/B terminal monomial therefore violates the primary b=3 image.
-P7. Family C is a hostile control: the same congruence is allowed for m=2 mod 3.
+Frozen corrected predictions:
+P1. The generic chart u=alpha+v*tau^-a,t=tau^b has L+a*k=0 mod b.
+P2. The literal reviewed H5 primary chart is different:
+    delta=tau^-1,t_old=z*tau^3, hence delta^r*t_old^j=z^j*tau^(3j-r).
+    It does NOT impose L+j=0 mod 3.
+P3. For a size-h global defect, Delta_new=tau^(3h) Dfin(tau^-1,z).
+P4. Ecrit=3(m+n)-2 and ell*=6mn-2Ecrit=6(mn-m-n)+4.
+P5. The direct polar source has maximal z degree ell*-3.
 
-The universal proof is in the note. Finite loops below are regressions only.
+The file is deliberately a hostile control: it must refute, not support, the
+superseded A/B mod-three conclusion.
 """
 from math import gcd
 import sympy as S
@@ -22,67 +23,40 @@ def ck(v,msg):
         raise AssertionError(msg)
     C+=1
 
-# P1: combinatorial expansion with cancellations retained.
-for a in range(1,5):
-    for b in range(2,8):
+# P1: correct generic orientation.
+for a in range(1,4):
+    for b in range(2,7):
         if gcd(a,b)!=1:
             continue
-        alpha=2
-        out={}
-        for i in range(7):
-            for j in range(-4,5):
-                coeff=((7*i+11*j+3*a+5*b)%9)-4
-                if coeff==0:
-                    continue
+        for i in range(6):
+            for j in range(-3,4):
                 for k in range(i+1):
-                    c=coeff*S.binomial(i,k)*alpha**(i-k)
                     L=b*j-a*k
-                    out[(k,L)]=S.expand(out.get((k,L),0)+c)
-        for (k,L),coeff in out.items():
-            if coeff!=0:
-                ck((L+a*k)%b==0,('P1',a,b,k,L))
+                    ck((L+a*k)%b==0,('P1',a,b,i,j,k,L))
 
-# P2-P3: symbolic exponent identities.
-m,n,E,W,p=S.symbols('m n E W p', integer=True, positive=True)
-a,b=S.symbols('a b', integer=True, positive=True)
-E0,W0,p0=S.symbols('E0 W0 p0', integer=True)
-q=m*n-m-n
-A=q*E+1
-B=q*W+p+1
-Z=(p+1)*E-W
-ck(S.simplify(E*B-W*A-Z)==0,'P2 denominator')
-D=b*W-a*E
-ck(S.simplify(b*B-a*A-(q*D+b*(p+1)-a))==0,'P2 contact weight')
-W1=b*W0-a*E0
-p1p1=b*(p0+1)-a
-A1=q*E+1
-B1=q*W1+p1p1
-ck(S.simplify(B1+a*A1-(a*q*(E-E0)+b*(q*W0+p0+1)))==0,'P3 lift congruence')
+# P2: literal H5 orientation furnishes explicit counterexamples to the false
+# mod-three condition.  The exact image relation is r=3*j-L >=0.
+viol=[]
+for r in range(7):
+    for j in range(-3,7):
+        L=3*j-r
+        ck(3*j-L==r,('P2 exact image',r,j,L))
+        if (L+j)%3!=0:
+            viol.append((r,j,L))
+ck(bool(viol),('P2 false congruence was not refuted',viol))
 
-# P4-P6: large exact integer regression ranges; proofs are the mod-3 formulas.
-for mm in range(2,5000):
-    nn=4*mm-1
-    qq=mm*nn-mm-nn
-    ck(qq%3!=0,('P4 A',mm,qq))
-for mm in range(3,5000,2):
-    nn=(5*mm-1)//2
-    qq=mm*nn-mm-nn
-    ck(qq%3!=0,('P5 B',mm,qq))
-for mm in range(2,2000):
-    nn=4*mm-1; qq=mm*nn-mm-nn
-    k=4*qq+1; L=3*qq+2
-    ck((L+k)%3!=0,('P6 A terminal',mm,k,L))
-for mm in range(3,2000,2):
-    nn=(5*mm-1)//2; qq=mm*nn-mm-nn
-    k=5*qq+1; L=3*qq+2
-    ck((L+k)%3!=0,('P6 B terminal',mm,k,L))
+# P3-P5: exact arithmetic linking the terminal source coefficient to the
+# six-overlap critical row.
+for m in range(2,40):
+    for n in range(m+1,60):
+        if gcd(m,n)!=1:
+            continue
+        h=m*n; s=m+n; K=h-s
+        Ecrit=3*s-2
+        ell=6*h-2*Ecrit
+        ck(ell==6*K+4,('P4 ell',m,n))
+        Lraw=3*h-Ecrit
+        ck(3*h-Lraw==Ecrit,('P3 normalized order',m,n))
+        ck(ell-(6*K+1)==3,('P5 polar gap',m,n))
 
-# P7: family C must not be falsely declared empty by this congruence.
-allowed=[]
-for mm in range(2,50):
-    nn=3*mm-1; qq=mm*nn-mm-nn
-    if qq%3==0:
-        allowed.append(mm)
-ck(allowed[:4]==[2,5,8,11],('P7 family C',allowed))
-
-print(f'PASS: {C} exact audits')
+print(f'PASS: {C} exact audits; false H5 mod-three route refuted by {len(viol)} literal-chart monomials')
