@@ -151,3 +151,90 @@ excluded already by a SINGLE residual origin row. It does not say that
 an arbitrary complex divisor lies in a half-plane. Divisors surrounding
 zero are not excluded. The m!=0 stratum is retained in the terminal
 contract but is not covered by Theorem 2.2.
+
+## 5. Combined theorem, review update, and reproducible checkpoint
+
+Read this note with the two continuation files:
+
+- `r8-bc-many-point-higher-traces-gpt-6-astra-pro-20260916.md`:
+  Lemma 3.1 (reality descent and uniqueness for BOTH m strata),
+  Theorem 3.2 (the full m=0 collinear-divisor exclusion), Theorem 3.3
+  (squared-root angular obstruction when ord_0 q>=3), and the explicit
+  m!=0 partial-row control.
+- `r8-bc-many-point-projective-control-gpt-6-astra-pro-20260916.md`:
+  Theorem 4.1 (the marked projective inverse-root translation cannot
+  preserve even E_4=E_5=0 for any nonzero translation parameter).
+
+**Corollary 5.1 (AUTHOR PROOF).** For a FULL normalized m=0, bc!=0
+solution, every d>=4 and BOTH leading roots, zero must lie in the
+TWO-DIMENSIONAL INTERIOR of the convex hull of the roots of D=A/y.
+There is no squarefreeness assumption. If ord_0 q>=3, zero also lies
+in the relative interior of the convex hull of the squared roots.
+
+Proof. Theorem 2.2 places zero in the relative interior of the first
+convex hull. A hull of dimension zero or one would put all roots on a
+line through zero; continuation Theorem 3.2 excludes exactly that case.
+The hull therefore has dimension two. The squared-root assertion is
+continuation Theorem 3.3. QED.
+
+This is an EXCLUSION of all non-surrounding-origin m=0 divisors, not a
+proof that the surrounding-origin sector is empty. Arbitrarily many
+simple roots are allowed on either side of that distinction. No
+reduction of complex configurations to real ones is claimed.
+
+### Review and base reconciliation
+
+During this run main advanced to
+`4a98d94ac3fbdbed7f4b4995c687e3870386e9bc`. Its newly available review
+`controller-uniform/reviews/r7-route-b-lanes-opus.md` was read at that
+exact commit. It independently CONDITIONAL-PASSes [R7A, Theorem 3]
+(real m=0, c>0, A|V) at the precise scope used in continuation Theorem
+3.2, and the R7 trace/Mason controls at their stated scopes. This
+updates the initial-read provenance in Section 1; it does NOT review
+or promote any new R8 result.
+
+The eight intervening main commits had no changes in the four new
+worker paths. Main was reconciled by their exact disjoint tree union,
+with both parents retained, in worker merge commit
+`edb71beaa10759f3cd557deaa18961f8b2f8eedb`. No main/max ref was changed.
+
+### Checker and hostile controls
+
+Run from the repository root:
+
+    python3 research/general-pq-carry-20260911/check_r8_bc_many_point.py
+
+Actual local replay: **203 PASS, 0 FAIL, 0.658 seconds** (55-second hard
+cap). The checker has no repository imports or external CAS dependency.
+It computes all load-bearing row identities from the ORIGINAL square,
+then computes traces independently with quotient multiplication matrices.
+It checks both leading roots (including the rational splitting at d=12),
+nonreduced trace multiplicities, the ambient primitive parametrization,
+the depressed-quartic and projective-action identities, and exact
+squarefree controls with E_4=E_5=E_6=0 but E_7=368/63!=0. Those controls
+explicitly FAIL a high row, and are not asserted to solve the descending
+presentation. The all-degree claims use the written proofs, not a scan.
+
+The automorphism bracket, Jacobian-zero composition and Abhyankar
+bracket are computed directly. The completion f+alpha*w, Max finite-row,
+(32,48) near-Keller and extreme-row examples are SCOPE-ONLY controls:
+no verified map from them into the normalized (q,A) problem is asserted,
+and none is fed into a divisor theorem. They are NOT counted among the
+203 executed checks. No perfect-power, polynomial-descent, root-cover,
+or finite-prefix-to-full-system implication is used.
+
+The repository-wide gate and an independent R8 referee have NOT been
+run. The new results remain AUTHOR PROOF. No fixed-degree CAS result
+has been recomputed or promoted here.
+
+### Exact remaining FIRST GAP
+
+The unrestricted R8-4 target is NOT proved. What remains is a consequence
+of the complete residual system incompatible with (i) general complex
+surrounding-origin configurations when m=0, and (ii) the general complex
+many-point/squarefree sector when m!=0. The origin moments here do not
+supply that contradiction. In particular, c!=0 alone does not make an
+arbitrary scalar trace nonzero, and no row has been proved to contradict
+squarefreeness on the entire high-row locus. The previously reviewed
+R7 direct-trace and Mason controls remain valid and are cited rather
+than repeated. The handoff records these scope boundaries explicitly.
