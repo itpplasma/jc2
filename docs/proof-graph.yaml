@@ -346,12 +346,14 @@ nodes:
     boundary: the exact diagonal detector does not prove that the residual ideal implies its regularity premise
   - id: direct-norm-v-pq-not-degree-descent
     status: PROVED-HERE-scoped
+    review: none recorded at registration; gate-covered by the frozen checker only; scheduled for review backfill or status downgrade (PLAN section 9)
     files: [research/general-pq-carry-20260911/norm-v-pq-not-degree-descent.md, research/general-pq-carry-20260911/check_norm_v_pq_not_degree_descent.py]
     depends_on: [direct-finite-magnus-integral-source-cover]
     result: for gcd(p,q)=1 the norm of V-PQ has exact leading t-degree (p-1)(n+m)+1, which is greater than both coordinate degrees; its polynomial Q^p coefficient is (-P)^p and its zero stratum is F(0,Q)=a_(-p)^p
     boundary: norm support cancellation is not a decreasing original-plane degree invariant; no Keller replacement or universal P-division follows
   - id: direct-dc2-full-moment-boundary-transfer
     status: PROVED-HERE-scoped-independent-audit
+    review: none recorded at registration; gate-covered by the frozen checker only; scheduled for review backfill or status downgrade (PLAN section 9)
     files: [research/general-pq-carry-20260911/dc2-full-moment-boundary-transfer.md, research/general-pq-carry-20260911/check_delta2_cubic_boundary_discriminator.py]
     depends_on: [direct-integral-source-characteristic, direct-gap-two-polynomial-root-and-cubic-slope, direct-horizontal-cubic-double-root-exclusion]
     external_dependency: the reviewed full-moment boundary theorem at itpplasma/dc2@982f7b2537c2f74a0a0ba3b9c33d35c1bf9a36cf
@@ -456,36 +458,42 @@ nodes:
     boundary: finite tests are neither independent proof review nor theorem-prover certification
   - id: direct-canonical-carry-square-defect-countercontrol
     status: PROVED-HERE-scoped
+    review: none recorded at registration; gate-covered by the frozen checker only; scheduled for review backfill or status downgrade (PLAN section 9)
     files: [research/general-pq-carry-20260911/canonical-carry-square-defect-countercontrol.md, research/general-pq-carry-20260911/check_canonical_carry_square_defect_countercontrol.py]
     depends_on: [direct-full-d-adic-state]
     result: an exact p=6,q=9 endpoint with A_0=G^2 has nonzero naive canonical square-convolution defects because U^2 carries through D; the faithful image is a finite Q_D,R_D carry circuit
     boundary: exact false-bridge refutation only; arbitrary-p,q production, two-ended coupling and original-plane descent remain open
   - id: direct-p6-carry-corrected-endpoint-image
     status: PROVED-HERE-scoped
+    review: none recorded at registration; gate-covered by the frozen checker only; scheduled for review backfill or status downgrade (PLAN section 9)
     files: [research/general-pq-carry-20260911/p6-carry-corrected-endpoint-image.md, research/general-pq-carry-20260911/check_p6_carry_corrected_endpoint_image.py]
     depends_on: [direct-canonical-carry-square-defect-countercontrol]
     result: for p=6,q=9,d=3, the canonical square and cubic target digits are explicit finite Q_D,R_D carry circuits in the two gcd-root digits U,V
     boundary: fixed-d endpoint identity only; arbitrary-p,q producer and two-ended descent remain open
   - id: direct-endpoint-marked-factor-carry-countercontrol
     status: PROVED-HERE-scoped
+    review: none recorded at registration; gate-covered by the frozen checker only; scheduled for review backfill or status downgrade (PLAN section 9)
     files: [research/general-pq-carry-20260911/endpoint-marked-factor-carry-countercontrol.md, research/general-pq-carry-20260911/check_endpoint_marked_factor_carry_countercontrol.py]
     depends_on: [direct-full-d-adic-state]
     result: marked endpoint powers need not divide canonical gcd-root digits coefficientwise, and even genuine marked divisibility need not kill a digit
     boundary: one-end hostile control only; source-root coupling, the full arbitrary-p,q image and original-plane descent remain open
   - id: direct-carry-corrected-mode-ideal-countercontrol
     status: PROVED-HERE-scoped
+    review: none recorded at registration; gate-covered by the frozen checker only; scheduled for review backfill or status downgrade (PLAN section 9)
     files: [research/general-pq-carry-20260911/carry-corrected-mode-ideal-countercontrol.md, research/general-pq-carry-20260911/check_carry_corrected_mode_ideal_countercontrol.py]
     depends_on: [direct-full-d-adic-state]
     result: at p=8,q=12,d=4 with G=J^2 and nonzero carry digits, the isolated lone scalar correction is zero in C[w]/(J^3)
     boundary: isolated mode and suppressed-intermediate-row control; it does not eliminate the nonprimitive branch or provide a universal producer
   - id: direct-chart-boundary-rho-countercontrol
     status: PROVED-HERE-scoped
+    review: none recorded at registration; gate-covered by the frozen checker only; scheduled for review backfill or status downgrade (PLAN section 9)
     files: [research/general-pq-carry-20260911/chart-boundary-rho-countercontrol.md, research/general-pq-carry-20260911/check_chart_boundary_rho_countercontrol.py]
     depends_on: [direct-actual-signed-strip-interface]
     result: an exact descended composition family retains centered lambda_0=0 and arbitrary nonzero boundary rho; the former unmarked scalar gluing and overstated upper row bound are false
     boundary: composition-degenerate control with J(P,Q)=0, not a Keller pair; full nonzero Keller transport and later normal collapse remain open
   - id: direct-formal-magnus-chain-rule-projection
     status: PROVED-HERE-scoped
+    review: none recorded at registration; gate-covered by the frozen checker only; scheduled for review backfill or status downgrade (PLAN section 9)
     files: [research/general-pq-carry-20260911/nonprimitive-first-retained-mode-valuation.md, research/general-pq-carry-20260911/check_formal_magnus_chain_rule.py]
     depends_on: [direct-full-d-adic-state]
     result: the complete formal positive Magnus expression has identically zero weighted bracket term-by-term for arbitrary Laurent hatted corrections; scalar production must enter through negative projection, carry, another inverse sector or the opposite endpoint
@@ -775,6 +783,7 @@ nodes:
     boundary: no inconsistency and no solution; the Groebner computation exceeded its limit; blocker H2 starts here
   - id: direct-dicritical-contact-filter-hostile-control
     status: PROVED-HERE-scoped
+    review: none recorded at registration; gate-covered by the frozen checker only; scheduled for review backfill or status downgrade (PLAN section 9)
     files: [research/general-pq-carry-20260911/determinant-one-dicritical-contact-filter.md, research/general-pq-carry-20260911/check_determinant_one_dicritical_contact_filter.py]
     depends_on: [direct-dc2-full-moment-boundary-transfer]
     result: an explicit cubic-like original-plane local model satisfies all negative-order determinant contact equations and has finite nonconstant target residues, while J_xy=xi is only a nonconstant generic unit
