@@ -492,7 +492,12 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     m = c = 0 with 2 ord_0 q > deg q; the cyclic bound 4k + r - 1 <= 2d).
     Still open: support gcd 1 or 2, m != 0 with d or 2d in Gamma, all
     of bc != 0, the cyclic m = c = 0 profiles inside (16). Both routes
-    now work the same GGV-side finite system. R5-2 (Artin/different,
+    now work the same GGV-side finite system. Route A continuation
+    (00f84a5, a checkpoint without checker; Opus CONDITIONAL-PASS with
+    the uniform claims UNSUPPORTED; merged into the same node): the
+    m != 0 all-contact exclusion (same as Route B), a reduction of the
+    cyclic three-term profiles; the asserted all-d identities hold at
+    the referee's finite instances only. R5-2 (Artin/different,
     24e6e39, Opus CONDITIONAL-PASS, 73-check oracle, merged as
     direct-resj-bc-nonzero-different-budget): on bc != 0 the different
     of C[y]/(D) in both presentations gives a new necessary condition at
