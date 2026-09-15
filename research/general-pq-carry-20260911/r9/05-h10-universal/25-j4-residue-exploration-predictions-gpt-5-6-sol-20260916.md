@@ -1,6 +1,6 @@
-# R9-05 preregistration: j=4 equality-residue exploration
+# R9-05 preregistration and bounded result: j=4 equality-residue exploration
 
-16 September 2026. GPT-5.6 Sol. **PREDICTIONS RECORDED BEFORE COMPUTATION.** This file is not evidence of any result.
+16 September 2026. GPT-5.6 Sol. Predictions below were recorded before computation. **Result scope: exact exploratory evaluation of the existing formulas, not a new repository proof/checker and not evidence for `(Res_4)` beyond the statements explicitly recorded.**
 
 Branch: `worker/r9-05-h10-universal-20260915`.
 
@@ -14,7 +14,7 @@ The exact roots from note 24 are
 
     x_+/-=[5 +/- sqrt(5/3)]/18.                           (2)
 
-## Predictions
+## Predictions recorded before computation
 
 P1. The graded homogeneous elimination has no unexpected pivot loss after removing the lawful constant-translation direction. The free high modes are exactly
 
@@ -40,4 +40,32 @@ P5. The useful algebra should respect the weight grading. An elimination that de
 - wall time below 60 seconds per check;
 - a timeout or undecided resultant chain is a result about the method, not evidence for P3.
 
-The next step is a specialized j=4 extraction of the already-defined moment equations, followed by weighted chart/resultant tests only if the expressions stay within the time cap.
+## Result of the bounded exploration
+
+The existing moment definitions and graded elimination algorithm were evaluated exactly at `j=4` for both roots (2).
+
+### P1: MATCHED at exploratory scope
+
+For both roots, the graded elimination completed inside the cap and returned exactly
+
+    free={c_12,c_11,c_10,c_8}.                            (4)
+
+No additional free coefficient appeared. The two elimination runs took approximately 23.4 s and 16.0 s in the exploratory environment.
+
+This is evidence that the local-pivot mechanism of note 24 matches the historical coordinates at the next rung, but it is not promoted to an all-j theorem.
+
+### P2: MATCHED at exploratory scope
+
+For both roots, substituting all four free modes in (4) equal to zero made every solved coefficient returned by the graded elimination equal to zero.
+
+Again this is a fixed-j exact observation only.
+
+### P3/P4: NOT DECIDED
+
+The historical weighted-chart resultant/gcd procedure was then applied to the seven residue forms. At the first algebraic root it reached the 55-second alarm while computing an elimination resultant. The enclosing execution subsequently hit the environment's 60-second automatic interrupt. Per the preregistered contract, the method is rejected at this rung and **no statement about `(Res_4)` is inferred from the timeout**.
+
+The residue forms themselves were already large enough that brute-force pairwise resultant expansion is clearly the wrong universal route. This computational failure reinforces, but does not prove, the coordinate-free strategy of note 24: prove the marked quotient/source functional structurally rather than extend the fixed-j resultant ladder.
+
+## Updated persistence decision
+
+**FOLLOW THROUGH analytically; STOP the resultant ladder.** P1/P2 now have an additional fixed-j calibration at j=4. P3/P4 remain open. The next executable step is to identify the residue quotient with the singular-Hamiltonian/source-descent quotient of note 24 and derive the `[v^-3]I_1` functional on that quotient in closed form. No larger-j resultant campaign will be attempted.
