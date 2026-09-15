@@ -145,12 +145,111 @@ This proves the finite correction with every negative/constant kernel.
 It is a necessary identity in a rational field, NOT a new marked pair,
 polynomial target operation, or assertion about the bottom of R. QED.
 
+## 14. Principal poles, the physical lattice, and the exact resonance index
+
+All strict-gap hypotheses of 13A are retained. Put Q=B^g, d=D/g,
+lambda=T-d and gamma=lambda/d>-1. In delta=tau^-a, t=tau^b*v write
+B=tau^d*A(v), U=tau^lambda*N(v). Here A is polynomial of degree W/g,
+with a zero at v=0 and at least one nonzero root: all face t exponents
+are positive and Q is nonmonomial. The coordinate determinant is
+`a*tau^(b-a-1)`. Consequently (13.6), with its exact sign, becomes
+
+    d*A*N' - lambda*A'*N = a*C*v^p.                   (14.1)
+
+**Theorem 14 (endpoint resonance index).** A joint first edge in the
+strict-gap region necessarily satisfies
+
+    r=denominator(gamma)>=2, r | gcd(e,W)/g.           (14.2)
+
+In particular it is impossible when gcd(e,W)=1, or when g=gcd(e,W).
+No squarefreeness, nonzero lower digit, or chosen effective mode is assumed.
+
+Proof, finite poles. A pole of N away from A=0 has an uncanceled derivative
+pole in (14.1). At a root of A of multiplicity h, a pole of N of order L
+has principal coefficient `-d*(L+gamma*h)` times nonzero units. If L>=h,
+then L+gamma*h>=h*(1+gamma)>0, so a nonzero pole remains, impossible.
+Thus L<=h-1 at EVERY root. Local resonances with 0<L<h remain allowed.
+Set Z=rad A, H=A/Z. Then H*N is polynomial and V=A*N is polynomial
+divisible by Z. Equation (14.1) is equivalently
+
+    d*V' - T*(A'/A)*V = a*C*v^p.                     (14.3)
+
+Proof, the zero source order. Put l=ord_0 A>=1 and q=ord_0 V>=1.
+The least physical monomial of B is delta^k*t^l, k>=0, so
+`d=b*l-a*k<=b*l`. Hence `T*l/d>=T/b=p+1-a/b>p` since b>a.
+If q<=p, the degree-(q-1) coefficient in (14.3) must vanish, forcing
+q=T*l/d>p, a contradiction. If q>p+1 the source cannot occur. Therefore
+
+    ord_0 V=p+1, (p+1)*d!=T*l.                        (14.4)
+
+At each nonzero h-fold root of A, V has a SIMPLE zero and d!=T*h;
+otherwise the left side has a zero there but the source does not.
+In particular deg V>=p+2. Its infinity coefficient now forces
+
+    deg V=T*(W/g)/d=T*W/D, an integer >=p+2.           (14.5)
+
+Thus k_inf=deg_infinity N=gamma*(W/g) is an integer. Physical rationality
+is essential: under (tau,v)->(zeta*tau,zeta^-b*v), zeta^a=1, the original
+delta,t do not change. The leading angular exponent must therefore obey
+`a | lambda-b*k_inf`. Since d=b*(W/g)-a*(e/g), this says gamma*(e/g)
+is integral too. Consequently r divides gcd(e/g,W/g), proving the
+DIVISIBILITY part of (14.2), but not yet excluding r=1.
+
+Proof, integral resonance and no gap. If r=1, gamma is a nonnegative
+integer. Subtract the unique multiple of the PHYSICAL kernel B^gamma
+from U that cancels N's leading infinity term. It adds no finite pole;
+the new source is still nonzero. The new infinity exponent is no longer
+gamma*(W/g), so (14.1) forces it to be p+1-W/g. Reapply (14.4) to the
+new V. If s is the number of distinct roots of A, then H*N is divisible
+by v^p and nonzero. But the polynomial
+
+    v^-p*(A/rad A)*N
+
+has degree `(W/g-s)+(p+1-W/g)-p=1-s<0`, since s>=2.
+This contradiction excludes r=1 and completes the proof. QED.
+
+This is the exact Laurent replacement for the template's infinity step.
+The template has endpoint valuation one, so its resonance is integral.
+Here a fractional resonance with denominator dividing gcd(e,W)/g is a
+real alternative; it cannot be subtracted as an integer power of B.
+
+### 14.1. Sharpness: a genuine rational source for EVERY index r>=2
+
+These controls are rational pairs, NOT complete marked polynomial/Laurent
+pairs. They prove that merely extending the rational no-gap argument cannot
+exclude all the remaining indices. For an integer r>=3 set
+
+    H=delta^r*t-1, B=t*H^(r-1), X=delta/H,
+    U=sum_(j=0)^(r-3) binom(r-3,j)*(-1)^(r-3-j)
+                         *B^j*X^(r*j+1)/(r*j+1).      (14.6)
+
+Direct differentiation gives J(B,X)=H^(r-3) and B*X^r-1=1/H.
+The partial derivative of the displayed polynomial U(B,X) with respect
+to X is (B*X^r-1)^(r-3). Therefore J(B,U)=1 for EVERY r>=3.
+For r=2 instead put B=t*(delta^2*t-1)^3,
+U=delta/(delta^2*t-1)^2; direct differentiation gives J(B,U)=1.
+With weights (-1,r), in all cases wt B=r, wt U=-1, p=0,
+gamma=-1/r, and gcd(e,W)=r. B is primitive because its t divisor has
+multiplicity one. For r>=3, (e,W)=(r(r-1),r); for r=2 it is (6,4).
+Each U has an ACTUAL pole at H=0 (order r-2 for r>=3, order 2 for r=2).
+Thus no marked descent is claimed. The pole budget is attained exactly.
+These uniform controls make the denominator bound sharp as a rational
+source lemma. The independent checker differentiates the physical pairs.
+
+For the H5 endpoint itself a useful additional control is
+B=t*(delta^3*t-1)^5 and
+U=delta*(v^2-7*v/3+14/9)/(v-1)^4, v=delta^3*t.
+It has J(B,U)=14/9, gamma=-1/3, (e,W)=(15,6), and an actual fourth-order
+pole. It is not a marked (3,5) solution and does not reopen closed (2,3).
+
 ## First gap
 
-Section 13 supplies the coupled local face and complete correction, not
-universal adapted collapse. A global endpoint-safe adapted detector and the
-physical infinity analysis are still required. The opposite endpoint is
-carried explicitly but is not falsely imposed on the rational remainder.
+Sections 13--14 prove coupled extraction, complete correction and the exact
+endpoint resonance index, not universal adapted collapse. A global adapted
+detector remains missing, and the fractional-index/source-contact sectors
+must be tested against the ACTUAL pair and both endpoints. The rational
+sharpness controls show why an F-only or rational-source test cannot finish
+that step. E_- is not falsely assigned to a subtracted remainder.
 
 ## Controls and execution record
 
@@ -171,3 +270,9 @@ K1/K2 have different actual bottom divisors; the fixed H5 negative cover
 coefficient survives. The d4 literal/adapted degree distinction is checked.
 The tests are necessary-scope controls, not proofs that all marked systems
 are empty and not new runs of the closed H5 residual computation.
+
+P29--P32: 130 additional checks PASS in 0.572 seconds in
+`check_r6_h9_endpoint_index.py`, including every r=2,...,7 sharpness fixture.
+The all-r proof is (14.6), not an extrapolation. No prediction changed.
+Section 13 was committed as d27327fb1d14fb24daa256f94ececdca9b629e67,
+reconciling main 9bb6bfc696543c6b90a19ca5d91aee8d8e787953 with two parents.
