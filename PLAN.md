@@ -916,6 +916,19 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
     H10); section 12.2 specifies the finite probes at (2,5), (2,7),
     (3,7), which the T9 lane is building. H9 itself OPEN: no Theorem-5
     germ or exit graph is constructed for a general marked corner.
+    Status (chris, 16 Sep 01:00): the round-7 H9 lanes (six notes,
+    astra and sol) passed one joint Opus review (CONDITIONAL-PASS,
+    34-check oracle) at GENERAL-CORNER scope: strict-gap first edges of
+    slope > max(1, e/W) are impossible at a primitive vertex (Theorem
+    14, sharp for every r >= 2); at positive defect every nonabsorbable
+    fractional first edge TERMINATES in finitely many steps at a source
+    contact (two independent proofs); the contacts form a finite Belyi
+    catalogue (gcd(W,E) | D <= p, D | Z) with a (coordinate, unit)
+    normal form and the divisor cut (no contact for gcd(W,E) > p, p = 0,
+    or p = 1 unless D = 1). H9 OPEN exactly at: (1) no catalogue contact
+    is the face of an actual pair carrying the H6 marks and the endpoint
+    E_-; (2) the un-entered sectors Z <= 0 and, for p >= 1, first-edge
+    slope <= 1. Round-8 prompt R8-5 is on exactly this.
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.
