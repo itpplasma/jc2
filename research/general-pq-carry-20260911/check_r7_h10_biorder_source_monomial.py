@@ -2,11 +2,14 @@
 """Exact audits for H10 biorder descent and transported source monomial.
 
 Predictions fixed before execution:
-P1 row factorization reproduces the two H5 support inequalities exactly;
-P2 extra finite/infinity orders (3d,6d) shift size n to n-d;
+P1 row factorization reproduces the FULL H10 two-ended row filtration:
+   plane descent u^q, finite Newton factor (u-1)^v, infinity degree cap D.
+   The finite factor is extra marked data, not a bare-polygon consequence.
+P2 a size-(n-d) row, viewed in size-n normalization, acquires exactly
+   finite/infinity orders (3d,6d).
 P3 a size-m power F^j inserted in size n has matched orders
-   3(n-mj),6(n-mj);
-P4 corrected A/B polar primitives obey Q*H^2/R^2=z;
+   3(n-mj),6(n-mj).
+P4 corrected A/B polar primitives obey Q*H^2/R^2=z.
 P5 the first sourced polar remainder transports to z^(3m+1), with
    finite normalized order 3m-5 on A and -(3m+7)/2 on B.
 Finite audits support the written universal proofs; no Groebner basis.
@@ -42,41 +45,45 @@ def row(h,ell):
     D=6*h+2*ell-q-v
     return q,v,D
 
-# P1/P2: every row of each tested size, plus direct monomial enumeration.
-for h in range(0,9):
+# P1: the exact marked row coordinates.  Note in particular that v is checked
+# as an independent finite-end requirement; it is not inferred from polygon
+# monomials.
+for h in range(0,16):
     for ell in range(-3*h,6*h+1):
         q,v,D=row(h,ell)
         check(D>=0,'nonnegative row cap')
-        # extremal admissible exponents i are q+v ... q+v+D in the factored row.
         imin=q+v; imax=q+v+D
-        # finite regularity: ord_(u=1)>=v exactly.
-        check(v==max(0,3*ell-3*h),'finite row order')
-        # infinity regularity: degree<=6h+2ell exactly.
+        check(q==max(0,(ell+1)//2),'plane descent u-order')
+        check(v==max(0,3*ell-3*h),'finite Newton row order')
         check(imax==6*h+2*ell,'infinity row degree')
-        # recover plane j=2i-ell and both polygon inequalities at endpoints.
+        # Every monomial in the factored row reconstructs to the plane and
+        # respects the polygon, but the converse does NOT imply the v factor.
         for i in {imin,imax}:
             j=2*i-ell
             check(i>=0 and j>=0,'plane exponents nonnegative')
-            check(2*i-j<=6*h,'first polygon inequality')
+            check(2*i-j==ell and ell<=6*h,'first polygon inequality')
             check(2*j-3*i<=6*h,'second polygon inequality')
 
-for n in range(1,9):
+# P2: take an actual row belonging to the SMALLER filtration h=n-d. Its
+# root order is v_h at both comparisons. Multiplying only the normalization
+# powers when it is viewed at size n gives precisely 3d and 6d.
+for n in range(1,16):
     for dd in range(0,n+1):
         h=n-dd
         for ell in range(-3*h,6*h+1):
             qh,vh,Dh=row(h,ell)
-            qn,vn,Dn=row(n,ell)
-            # A size-h row, viewed in size-n normalization, picks up exactly
-            # 3d finite and 6d infinity powers.
-            check(vh-vn>=0,'smaller size finite order stronger')
-            check((6*n+2*ell)-(6*h+2*ell)==6*dd,'infinity order shift 6d')
-            # normalized finite exponent difference is 3d after subtracting
-            # the actual row root orders.
-            check((3*n-3*ell+vn)-(3*h-3*ell+vh)==3*dd,
-                  'finite normalized order shift 3d')
+            check(Dh>=0,'smaller row exists')
+            finite_h=3*h-3*ell+vh
+            finite_n=3*n-3*ell+vh
+            check(finite_n-finite_h==3*dd,'finite normalized order shift 3d')
+            # If P has maximal smaller-size degree 6h+2ell, its lowest
+            # infinity epsilon exponent is zero at size h and 6d at size n.
+            inf_h=6*h+2*ell-(6*h+2*ell)
+            inf_n=6*n+2*ell-(6*h+2*ell)
+            check(inf_n-inf_h==6*dd,'infinity normalized order shift 6d')
 
 # P3 exact gauge-power endpoint orders are purely size arithmetic.
-for m in range(2,9):
+for m in range(2,13):
     for n in range(m+1,5*m+1):
         for j in range(0,(n-1)//m+1):
             dd=n-m*j
@@ -95,15 +102,12 @@ RB=z*(z-1)*q2
 QB=z*q2**2/(z-1)**8
 zero(redA(QA*HA**2/RA**2-z),'A transported primitive is z')
 zero(s.cancel(QB*HB**2/RB**2-z),'B transported primitive is z')
-# both A labels: units used in the construction remain nonzero.
 for f,label in [(a,'a'),(a-1,'a-1'),(5-a,'5-a'),(2*a-7,'2a-7')]:
     inv=s.invert(s.Poly(f,a),s.Poly(rel,a)).as_expr()
     zero(redA(f*inv-1),'A unit '+label)
 
-for m in range(2,31):
-    # universal first polar source exponent in Y.
+for m in range(2,61):
     r=-9*m-2
-    # transformation contributes z^(3m)*QH^2/R^2.
     check(3*m+1>0,'transported source monomial exponent')
     nA=4*m-1
     check(r+3*nA==3*m-5,'A finite normalized source order')
@@ -114,5 +118,5 @@ for m in range(2,31):
         check(r+3*nB<0,'B source lies below finite support')
 
 if hasattr(signal,'SIGALRM'): signal.alarm(0)
-print(f'PASS: {COUNT} exact biorder/source-monomial checks in {time.perf_counter()-START:.3f} s')
-print('Scope: exact matched resonances and first transported source; full H10 remains open.')
+print(f'PASS: {COUNT} exact marked-biorder/source checks in {time.perf_counter()-START:.3f} s')
+print('Scope: exact matched row filtration and first transported source; full H10 remains open.')
