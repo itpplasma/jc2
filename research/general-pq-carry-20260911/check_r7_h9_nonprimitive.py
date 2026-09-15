@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Exact H9 descent regressions. Not a universal-existence computation.
+Predictions frozen before execution:
+P1: the defect identity holds and positive-defect transitions decrease
+    (Z,W) lexicographically; equality in Z needs b=1,k=0,r=R.
+P2: moving to a positive-defect lower vertex strictly decreases Z.
+P3: exact ramified Jacobian/source transport gives p_new=T-1.
+P4: rational source controls survive; their nonzero-root poles remain.
+All loops are finite regressions; the note supplies the universal proof.
+"""
+from __future__ import annotations
+from math import gcd
+import signal
+import time
+import sympy as s
+
+COUNT = 0
+START = time.monotonic()
+
+def check(test, label):
+    global COUNT
+    if not bool(test):
+        raise AssertionError(label)
+    COUNT += 1
+
+def jac(F, G, x, t):
+    return s.cancel(s.diff(F,x)*s.diff(G,t)-s.diff(F,t)*s.diff(G,x))
+
+def arithmetic():
+    a,b,k,l,p,R,r=s.symbols('a b k l p R r')
+    W=l+a*R; E=k+b*R; D=b*l-a*k; T=(p+1)*b-a
+    Z=(p+1)*E-W; Znext=T*r-D
+    check(s.expand(b*(Z-Znext)-((b-1)*D+T*k+b*T*(R-r)))==0,
+          'symbolic defect identity')
+    check(s.expand(Z-((p+1)*k-l)-T*R)==0,'lower-vertex identity')
+    positive=tied=slides=0
+    for a in range(1,7):
+      for b in range(1,8):
+       if gcd(a,b)!=1: continue
+       for p in range(7):
+        T=(p+1)*b-a
+        if T<=0: continue
+        for k in range(5):
+         for l in range(1,6):
+          D=b*l-a*k
+          if D<=0: continue
+          for R in range(1,5):
+           W=l+a*R; E=k+b*R; Z=(p+1)*E-W
+           Z0=(p+1)*k-l
+           if Z0>0:
+            slides+=1
+            check(0<Z0<Z,'positive lower vertex')
+           for r in range(1,R+1):
+            Zn=T*r-D
+            if Zn<=0: continue
+            positive+=1
+            check((Zn,D)<(Z,W),'lexicographic descent')
+            check((Zn==Z)==(b==1 and k==0 and r==R),'equality stratum')
+            tied+=int(Zn==Z)
+    check(positive>100 and tied>0 and slides>0,'nonvacuous arithmetic strata')
+    print(f'PASS arithmetic: {positive} positive root transitions, {tied} ties, {slides} slides')
+
+def transport():
+    x,t,z,tau=s.symbols('x t z tau')
+    for a,b,p in [(1,1,2),(1,3,0),(2,3,1),(7,2,3)]:
+        T=(p+1)*b-a
+        check(T>0,'transport positive source weight')
+        xnew=tau**(-a); tnew=tau**b*z
+        determinant=jac(xnew,tnew,z,tau)
+        check(s.cancel(determinant-a*tau**(b-a-1))==0,'direct coordinate determinant')
+        check(s.cancel(determinant*tnew**p-a*z**p*tau**(T-1))==0,'source transport')
+        # Complete negative rows are transported, never replaced by a positive part.
+        exponents=[(i,k) for i in range(-5,5) for k in range(4)]
+        images=[(b*i-a*k,i) for i,k in exponents]
+        check(len(set(images))==len(images),'injective exponent map')
+    print('PASS direct source transport and negative-row lattice')
+
+def rational_controls():
+    x,t=s.symbols('x t')
+    for r in range(2,7):
+        H=x**r*t-1
+        if r==2:
+            B=t*H**3; U=x/H**2; pole=2
+        else:
+            B=t*H**(r-1); X=x/H
+            U=sum(s.binomial(r-3,j)*(-1)**(r-3-j)*B**j*X**(r*j+1)/s.Integer(r*j+1)
+                  for j in range(r-2))
+            pole=r-2
+        check(jac(B,U,x,t)==1,f'rational companion r={r}')
+        v=s.symbols('v')
+        angular=s.cancel(U.subs(t,v/x**r)/x)
+        check(s.limit((v-1)**pole*angular,v,1)!=0,f'actual pole r={r}')
+    print('PASS rational companions: exact sources and retained poles')
+
+def main():
+    if hasattr(signal,'SIGALRM'):
+        signal.signal(signal.SIGALRM,lambda *_: (_ for _ in ()).throw(TimeoutError('45-second cap')))
+        signal.alarm(45)
+    arithmetic(); transport(); rational_controls()
+    print(f'PASS {COUNT} exact checks in {time.monotonic()-START:.3f}s; no global-collapse claim')
+
+if __name__=='__main__':
+    main()
