@@ -554,7 +554,15 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     k = (3 ell + 1)/2, m = 0) is empty and cyclic m != 0 profiles are
     empty for every ell >= 2. OPEN: bc != 0 with m != 0 and the
     non-collinear m = 0 many-point sector; mixed c = 0 noncyclic
-    profiles with >= 3 locations off the real-ray geometry. R5-3 (symbolic miner,
+    profiles with >= 3 locations off the real-ray geometry. T9
+    (16 Sep, t9-mixed-three-location-profiles): all 97 three-location
+    profiles at d <= 7 have an EMPTY local stage once m = q(0) and
+    q'(0) = 0 are imposed (the 14 Sep "local data never rigid" at
+    m != 0 was an artefact of omitting them); the r5 2x2 inequality does
+    not extend to three locations (real admissible zeros), the mechanism
+    is kernel-vector avoidance (gcd(D2, R) = 1 per profile), no
+    total-positivity structure. The CRT counterfamilies (>= 4 locations)
+    stand. R5-3 (symbolic miner,
     ea47fe4, Opus CONDITIONAL-PASS, 65-check oracle, merged as
     direct-resj-miner-exact-presentation-and-b-cubed): the exact
     descending presentation of (C_d) for every d with unit divisors and
@@ -599,6 +607,18 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     form: the regular sequence must be exhibited after a change of
     generators, or by the Koszul/degeneration route). Nothing proves
     (CI_d) or (MR_d) at any d >= 5.
+    R7-1 continuation (16 Sep 02:30, live branch at 18f01d4, ingested as
+    direct-resj-ci-alone-suffices-prefix-certificates, AUTHOR PROOF):
+    Proposition 1 (controller-verified, elementary): (CI_d) ALONE proves
+    V(I_d) = {0} - a regular sequence of length dim R gives the Artinian
+    quotient with top weight 2d^2 - 3d and b^(d-1) in J_d; (MR_d) is
+    needed only for the exact Hilbert function. So THE B16 theorem is
+    now the single statement (CI_d): R_(2d), ..., R_(3d-2) is a regular
+    sequence for every d >= 4, both roots (exact at d = 4, 5 in char 0;
+    d <= 7 mod p). A comparison CI model L_d with the same weights exists
+    for every d, but no graded automorphism carries it to the actual
+    prefix (d = 4), so the bridge must be a height/specialization
+    argument on the rows themselves.
     Round 7 ingested (15 Sep 23:30): twenty-two worker branches merged
     as AUTHOR PROOF records under seven umbrella nodes
     (r7-resj-structure-lanes-author-proofs, r7-route-b-lanes-author-proofs,
