@@ -39,11 +39,12 @@ Ma=gam+th*a
 lhs=a**s*Ka/(Ha**4*Spa)
 qpa=a**k*Ha*Spa*Ka/L0
 rhs=-3*a*qpa**2/b
-# Multiply by b H^4 S'/a^s and then use H^6 S'^3=a^(3s)M^3.
 cleared=sp.factor((lhs-rhs)*b*Ha**4*Spa/a**s)
 expected=sp.factor(b*Ka+3*a**3*Ha**6*Spa**3*Ka**2/L0**2)
 ck('simpleA-clear',cleared-expected)
-reduced=expected.subs(Ha**6*Spa**3,a**(3*s)*Ma**3)
+# Expand before substituting Spa^3: the factorized expression may hide the
+# literal H^6*Spa^3 subexpression from SymPy's structural substitution.
+reduced=sp.expand(expected).subs(Spa**3,a**(3*s)*Ma**3/Ha**6)
 ck('simpleA-divideK',sp.factor(reduced/Ka)-(b+3*a**(3*s+3)*Ma**3*Ka/L0**2))
 ck('simpleA-eliminate-b',
    (b*L0**2+3*a**(3*s+3)*Ma**3*Ka)/3
