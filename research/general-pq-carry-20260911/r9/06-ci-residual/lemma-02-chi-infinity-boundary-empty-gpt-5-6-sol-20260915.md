@@ -1,28 +1,28 @@
-# R9-06 Lemma 02 — the `chi=infinity` B16 projective boundary is empty
+# R9-06 Lemma 02 — the pure `m` axis on the `b=c=0` boundary is empty
 
 Base: `main@2eee20e8262c66033c8242ba76061f175d71436d`.
-Status: AUTHOR PROOF of the stated all-`d` boundary theorem. This is not by itself the full B16 source-fibre exclusion.
+Status: AUTHOR PROOF of the exact pure-axis theorem below. **REPAIR:** the first committed version overclaimed this as emptiness of the entire `chi=infinity` boundary. That was false as stated: at `b=c=0` mixed positive-drop coordinates may remain. No global boundary or compactness consequence is used from this lemma.
 
 ## Statement
 
-For every integer `d>=5`, no corrected residual solution exists on the weighted projective boundary
+For every integer `d>=5`, no corrected residual solution exists on the pure weighted axis
 
     b=A'(0)=0,
     c=[y^2]A=0,
     m=q(0)!=0,
 
-with a legal leading coefficient `lambda`.
+with **all positive-drop coordinates other than `m` zero** and with a legal leading coefficient `lambda`.
 
-Equivalently, the `chi=m^(2d-1)/b^d=infinity` boundary of the actual B16 source compactification is empty.
+Equivalently, the pure `m` point of the `b=c=0` projective boundary is excluded. This is strictly weaker than exclusion of the full `b=0` boundary.
 
-## Exact boundary ansatz
+## Exact axis ansatz
 
-Weighted homogeneity leaves exactly
+On this pure axis one has exactly
 
     q(y)=y^d+m,
     A(y)=lambda*y^(2d)+a*m*y^d-m^2/4.
 
-No intermediate coefficient can occur on this axis. Put `t=y^d`. The corrected scalar equation at `b=c=0` is
+Put `t=y^d`. The corrected scalar equation at `b=c=0` is
 
     6(A-q^2/4+m*q/4)^2 -4*y*A*A' -6*(m*q/4)^2 = 0.       (1)
 
@@ -30,7 +30,7 @@ Since
 
     y*A' = d*t*(2*lambda*t+a*m),
 
-expansion of (1) as a polynomial in `t` gives the four nonzero coefficient rows
+expansion of (1) as a polynomial in `t` gives
 
     [t^4] : (-8*d*lambda^2+6*lambda^2-3*lambda+3/8),
 
@@ -40,49 +40,24 @@ expansion of (1) as a polynomial in `t` gives the four nonzero coefficient rows
 
     [t^1] : a*(d-3)*m^3.                                  (2)
 
-These formulas are literal polynomial identities; there is no finite-`d` extrapolation.
+These are literal identities for arbitrary symbolic `d`.
 
 ## Proof
 
-Because `d>=5` and `m!=0`, the last row in (2) forces
+Because `d>=5` and `m!=0`, the `t^1` row forces `a=0`. The `t^3` row then gives `lambda=1/4`. But the legal leading equation is the `t^4` row, and at `lambda=1/4` its value is `-d/2`, nonzero. Contradiction. QED.
 
-    a=0.
+## Adversarial scope check
 
-Then the `t^3` row becomes
+- No discriminant, residual coefficient, leading minor, or `a` is inverted.
+- The only divisions are by the actual unit `m` and the nonzero integer `d-3`.
+- Both legal leading roots are excluded simultaneously.
+- The proof does **not** set mixed positive-drop coordinates to zero by consequence of `b=c=0`; their vanishing is part of the pure-axis hypothesis.
+- Therefore this lemma cannot be used to deduce that the full fixed-source projective scheme lies in `D(b)`, cannot by itself prove finite-dimensionality over `K_d`, and cannot close B16.
 
-    3*m*(1/4-lambda)=0,
+## Repair log
 
-so
-
-    lambda=1/4.                                           (3)
-
-But the legal leading equation is exactly the `t^4` row
-
-    (-8*d+6)*lambda^2 -3*lambda +3/8 =0.                 (4)
-
-Substituting (3) into (4) gives
-
-    -d/2 != 0.
-
-Contradiction. Therefore the boundary is empty for every integer `d>=5`. QED.
-
-## Adversarial checks
-
-- The argument does not divide by `a`, a discriminant, a residual coefficient, or a leading minor.
-- It uses only the actual units `m` and `d-3` on the stated range.
-- The `t^4` row is not assumed separately: it is one of the literal coefficients of the complete corrected scalar equation.
-- No choice between the two legal leading roots is needed; both are excluded simultaneously because neither can equal `1/4`.
-- This theorem concerns the projective `b=0` boundary. It does **not** assert emptiness of finite nonzero `chi` fibres.
-
-## Consequence and next obligation
-
-The nonzero-`m` actual-source algebra has no point at `chi=infinity`. Combined with a genuine finite-over-`K[chi]` theorem this gives properness/finite support over the affine `chi`-line, but it does not make that support empty. The remaining terminal task is therefore one of:
-
-1. prove the finite-`chi` source algebra empty using the complete tail/differential equations; or
-2. prove `b in radical(I_d)` directly in the full residual algebra.
-
-The registered CI axis ladders do not supply this mixed-fibre step, so the lane continues on the exact source quotient rather than promoting the open CI claim.
+The immediately preceding commit `da670e3676fb97a43a9e406444e6bea15fa4c707` incorrectly called this the whole `chi=infinity` boundary. The source prediction from R9-07 explicitly included the additional hypothesis that all positive-drop coordinates vanish. The current version restores that hypothesis and withdraws every global compactness consequence. The coefficient calculation itself remains valid.
 
 ## PERSISTENCE DECISION
 
-FOLLOW THROUGH. Use the exact scaling quotient and source-tail presentation to convert the new empty infinity boundary into a finite algebraic target, then seek a uniform terminal relation; do not treat boundary emptiness as B16 closure.
+PIVOT. The pure axis is a useful control only. The terminal lane must either exclude the complete mixed `b=0` boundary and then the finite `chi` fibres, or prove the weaker sufficient statement `b in radical(I_d)` directly. Continue with the complete mixed residual/source equations; do not use an axis theorem as a mixed theorem.
