@@ -489,6 +489,21 @@ direct-h10-top-primitive-leading-branches-equality-operator:
   provenance: gate-run
   result: PASS
   seconds: 686.75
+direct-h10-two-endpoint-windows-force-constant-jacobian:
+  cap_seconds: 300
+  command:
+  - python3 check_r6_h10_two_endpoints_gpt_6_astra_pro.py
+  - python3 oracle_r6_h10_two_endpoints_astra_opus.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r6_h10_two_endpoints_gpt_6_astra_pro.py: c2a6345308c60fa06d5d1df2bfa5095094b59580761a878715e246f8e55cf28f
+    research/general-pq-carry-20260911/oracle_r6_h10_two_endpoints_astra_opus.py: c4d09f95f919a4f2341f19cdf8211d1dbe99831094512abf0c191d60d9009b9b
+    research/general-pq-carry-20260911/r6-h10-two-endpoints-gpt-6-astra-pro-20260915-first-source-jets.md: 4127670a9e59ffc16a82d83bdefa565261a6e091d9dd66944cf13dd7ae4a31f3
+    research/general-pq-carry-20260911/r6-h10-two-endpoints-gpt-6-astra-pro-20260915-global-source.md: 1ad4f789093f3cad24b4d34dc04b94c58d9094aea168802e6b1b3559bf2e3021
+    research/general-pq-carry-20260911/r6-h10-two-endpoints-gpt-6-astra-pro-20260915.md: 5f9359c6c97bbb68cd23a69831bc5bef042aa803c1c93761732346e39f7afa13
+  provenance: gate-run
+  result: PASS
+  seconds: 10.52
 direct-h2i-rcollapse-cone-reduction:
   cap_seconds: 300
   command:
@@ -875,6 +890,19 @@ direct-resj-bc-nonzero-different-budget:
   provenance: gate-run
   result: PASS
   seconds: 7.86
+direct-resj-bc-nonzero-multiplicity-budget:
+  cap_seconds: 300
+  command:
+  - python3 check_r6_bc_nonzero.py
+  - python3 oracle_r6_bc_nonzero_astra_opus.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r6_bc_nonzero.py: 8d684bace50042a5402b5c9e47a248c894466ebe4fc29365d78619bec5df6553
+    research/general-pq-carry-20260911/oracle_r6_bc_nonzero_astra_opus.py: cf581b43f1c0a91c4e533a4f62e7bd0d18ac0b69e6f15c5ad8319918d788b5c4
+    research/general-pq-carry-20260911/r6-bc-nonzero-gpt-6-astra-pro-20260915.md: 79a9eea312e25a232bbebdd4cec1ea0b0fb77b6f130d4ad522810459fcd950c7
+  provenance: gate-run
+  result: PASS
+  seconds: 10.73
 direct-resj-miner-exact-presentation-and-b-cubed:
   cap_seconds: 600
   command:
@@ -893,6 +921,22 @@ direct-resj-miner-exact-presentation-and-b-cubed:
   provenance: gate-run
   result: PASS
   seconds: 69.04
+direct-resj-mixed-divisor-degree-bounds-and-crt-counterfamilies:
+  cap_seconds: 300
+  command:
+  - python3 check_r6_mixed_moment.py
+  - python3 check_r6_mixed_moment_full.py
+  - python3 oracle_r6_mixed_moment_astra_opus.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r6_mixed_moment.py: 5520cb5b6fef63e5a2f7b28a6089a42ea1aa836d901bfbd87edb4255af882b9e
+    research/general-pq-carry-20260911/check_r6_mixed_moment_full.py: 9d291496d5760616fcf39ad7160a44b5a8f4c18079d650a9e3730dd79442e240
+    research/general-pq-carry-20260911/oracle_r6_mixed_moment_astra_opus.py: 4cbce0a82787979f896fa810c03146ecd79c50363389dd957f95303876c638ed
+    research/general-pq-carry-20260911/r6-mixed-moment-full-bounds-gpt-6-astra-pro-20260915.md: 2254d8db838956b9599ec5522d0437dbf81f3484cee54ffac7da3e7ba183ffae
+    research/general-pq-carry-20260911/r6-mixed-moment-gpt-6-astra-pro-20260915.md: ba3dc65a971a64ad1a69a07fc78f3e812e354b916751e4d89ea5a4526b6b04a0
+  provenance: gate-run
+  result: PASS
+  seconds: 20.38
 direct-resj-mixed-divisor-two-locations-excluded:
   cap_seconds: 300
   command:
@@ -1330,11 +1374,11 @@ t9-route-b-sector-cas-fixed-d:
   cap_seconds: 300
   command:
   - python3 check_t9_route_b_sector_cas.py
-  date: '2026-09-14'
+  date: '2026-09-15'
   files:
     research/general-pq-carry-20260911/check_t9_route_b_sector_cas.py: dc05e4d4e2efeac58a0ced5a1e792f8dbd25bb26ea5d43c9613181fb86b5a0b9
-    research/general-pq-carry-20260911/t9-route-b-sector-cas-20260914.md: de719fe0784b771f35c2cf1a434d458834d044124786d706e4f9dbc3ae940b9d
+    research/general-pq-carry-20260911/t9-route-b-sector-cas-20260914.md: 0226c01dd32eb4accc80372f1a50a1396fb6f7f63b60764f52c711d24b770bb8
     research/general-pq-carry-20260911/t9_route_b_sector_cas_lib.py: 6814ea0ea1c1b4d5ebed0ec6d7b70d0a8802d509207c0adae52c8497f67e7400
   provenance: gate-run
   result: PASS
-  seconds: 6.18
+  seconds: 7.57
