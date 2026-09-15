@@ -20,7 +20,7 @@ FALSIFIER: a FULL solution with b!=0, not the degree-48 control below.
 FORBIDDEN: calling that control a GGV solution; ordering arbitrary complex
   coefficients; dropping simple-A/nonzero-A places, a root, or a zero mode;
   extrapolating finite checks; replacing the full equation by 4AR=C alone.
-CHECK: check_r5_mixed_contact_divisor.py; exact arithmetic; <60 s; no GB.
+CHECK: check_r5_mixed_contact_divisor_astra2.py; exact arithmetic; <60 s; no GB.
 ```
 
 ## 0. Provenance and delivery

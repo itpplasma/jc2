@@ -127,17 +127,60 @@ term at infinity and its zero of order at least N-1 at zero imply
 
     N-s <= 2n <= N+6t,             0<=s<=t.              (8)
 
-At t=0, s=0 and N odd, (8) is impossible. ThhÈ[™\[™[H™XÛÝ™\œÂH\ÝÝYÙHÙˆÌÈ›ÜˆÚ[\HÛÛXÝÈ\Ú[™ÈHÜšYÚ[ˆ›ÝÈ[œÝXY›Ùˆ]Èš[˜[XY[™ÈÛÙY™šXÚY[\ÝˆÚ]LHH[\˜[\È›Ý[\NÂš]È›Û™[\[™\ÜÈ\È›Ý]šY[˜ÙHÙˆH[ÛÛ][ÛˆZ]\‹‚‘›Üˆ^[\KÚ[ˆLH]X]™\ÈÛ›B›ˆ[ˆÚËLKËÊÌKÊÌŸNÈHËLHØ\ÙH™\]Z\™\ÈÏLKˆ\ÙH\™HÜÜÚX›HYÜ™YB›X™[Ë›ÝÛÛœÝXÝYÛÛ][ÛœÈÜˆ™]ÛHXÚYYYÜ™\Ë‚‚‘›Üˆ][\HÛÛXÝ›ÛÝËÌÉÜÈÙ\\˜]HÛÝ[Œˆ—ØË\×ØÏYYÊKÞWšÊHÝ[ÛËˆ]Ù\È›ÝžH]Ù[ˆ™YXÙH[HÂHÚ[\KXÛÛXÝÙ][™ÈÙˆ\ÈÚXÚÜÚ[‚‚ˆÈÈˆHÛÛ›ÛYØZ[œÝ™\XÚ[™ÈÈžHHØØ[\‚‚•ZÙHÏL‹^WŒŠÌKÏ^KL‹[™‚ˆOLKLÞWŒŠÝHWŒËˆO^WŒˆËOLÜWŒ‹Í
-ÞRŒÕKLKˆÏLÝKLJÎ]HWŒ‹‚‚’\™H
-JKKJŠH[™H›Ü›X[^™YÜšYÚ[ˆ]HOXÏLIÊ
-OLHÛšY[XØ[K[™È\È›ÝÛÛœÝ[ˆÚÛÜÚ[™ÈOXKLËÍÚ]Z]\ˆ›ÛÝB›Ùˆ—ÍHÚ]™\ÈHÛÜœ™XÝXY[™ÈÛÙY™šXÚY[\ÈÙ[ˆH\›ÛÝÈ\™B˜ÛÛXÝÈÚ[HHË\›ÛÝ\È›Ýˆ]H\È“Õ™\›Îˆ\È\È[ˆ^XÝœÝXÝ\˜[›Û‹\ÛÛ][Û‹›ÝHÛÝ[\™^[\HÈ×ÙÜˆÈ
-JK‚’][[ÛœÝ˜]\ÈÚHH\š]˜]]™H˜XÝÜš^˜][Û‹ÛÛXÝÜ™\œÈ[™›XY[™È\]X][Ûˆ[Û™HØ[››Ý[]HÈÜˆ™\XÙH[›ÝÜÈžHÌË‚•HÚXÚÙ\ˆ]˜[X]\ÈHXÝX[Ü]X\™H™\ÚYX[›Ý\ÝH\Ü^YY™˜XÝÜš^˜][Û‹[™™\šYšY\È›ÝXY[™È›ÛÝÈÙ\\˜][K‚‚ˆÈÈKˆ™YXÝ[ÛœÈ[™ÚXÚÚ[™ÈØÛÜB‚”™YXÝ[ÛœÈÙ\™HH^˜HNH[X™IËÛ[X™H\›K]ÈÛX\™Y›Ü›H
-JKHÜšYÚ[ˆ˜[YH
-ÊK[™›Ûž™\›ÈÛÛœÝ[\›H
-ŠKˆ[Þ[X›ÛXÂœ™YXÝ[ÛœÈX]ÚYˆHÝ[™[Û™HÚXÚÙ\ˆ™]\›™YŽHTÔËRS[‚ŒŒÌMÙXÛÛ™ËˆHZ^Y\›Ùš[HÛÛ›ÛØ\È™YXÝY“ÕÈÛÛ™B‘H[™Ù\È›Ýˆ›Èš^YYYÜ™YHÙX\˜ÚÜ›ÙX›™\ˆ˜\Ú\Ë[™\[™[™]šY]Ëœ™\ÜÚ]ÜžK]ÚYHØ]KÜˆÝ]\È›Û[Ý[Ûˆ\ÈÛZ[YY‚‚ˆÈÈš\œÝØ\‚•H]š\ÚXš[]HÚ]›Ûž™\›È^ÛY\ÈÛ›HHYÜ™YH˜[™ÙBŒ›“ŠÍÈ]X]™\È
-
-Kˆ›Ýš[™È[\[™\ÜÈÙˆHÛÛ\]H™\ÚYX[\]X][ÛœÂ›Ûˆ]™[XZ[š[™È˜[™ÙH\È[œÝ\ÜYˆ[ˆ\XÝ[\‹H›Û˜ÛÛœÝ[Âš\È›Ý[[Z[˜]YžH
-JK[™›È˜[Y\™Ý[Y[\™H™X]È˜ÈOL‚‘[
-™\×ÚŠKÊ×Ù
-H™[XZ[œÈÔSŽÈ›ÈÙ[Z[™HÛÛ][ÛˆÚ]ˆOL\ÈÛZ[YY‚‚ˆÈÈÛÛ›ÛÂ‚›ÝXY[™È›ÛÝÈ\™H™]Z[™YÈ›ÈH˜[œÛ][ÛˆÜˆ]š\Ú[ÛˆžHH\È\ÙY‚•HL˜[Z[Y\È[™HYÜ™YK^™\›È\˜š]˜\žKXˆ˜[Z[HÙY\Z\ˆÜšYÚ[˜[œØÛÜ\ËˆHÙ[™\šXÈ\š]˜]]™HØ[Ý[][Ûˆ™]Z[œÈÉËÉÈ[™]™\žH™\›ÂœÝ˜][H›Ý^XÚ]H^ÛYYžH
-JKKJÊKˆHÌÈ\š]˜]]™K[Û›HÛÛ›ÛÂ˜[™H™]ÈZ^YÛÛ›Û˜Z[H[™\™H›Ý›Û[ÝYˆ›È™]È\™™XÝ\ÝÙ\‚›Üˆ]\˜[XÚ\˜[œÙ™\ˆ\È\ÙYÈHÜšYÚ[˜[XšX[šØ\‹™\›ËR˜XÛØšX[‹˜ÛÛ\][Û‹š[š]K\›ÝË™X\‹RÙ[\ˆ[™^™[YK\›ÝÈÛÛ›ÛÈ™]Z[ˆB\Ý™X[HÛÛ™][ÛœÈ™XÛÜ™Y[ˆHÜšYÚ[˜[›ÝH[™ÌË‚
+At t=0, s=0 and N odd, (8) is impossible. Thh independently recovers
+the last stage of C3 for simple contacts using the origin row instead
+of its final leading coefficient test. With t>=1 the interval is not empty;
+its nonemptiness is not evidence of a full solution either.
+For example, when t=1 it leaves only
+n in {k-1,k,k+1,k+2}; the k-1 case requires s=1. These are possible degree
+labels, not constructed solutions or newly decided degres.
+
+For multiple contact roots, C3's separate count
+2 n_c-s_c<=deg(q/y^k) still holds. It does not by itself reduce them to
+the simple-contact setting of this checkpoint.
+
+## 4. A control against replacing S by a scalar
+
+Take k=2, H=y^2+1, K=y-2, and
+
+    U=1-3y^2+u y^3,
+    q=y^2 H K, A=3q^2/4+yH^3U, b=1,
+    S=3u-24y+9u y^2.
+
+Here (1)--(2) and the normalized origin data m=c=0,A'(0)=1 hold
+identically, and S is not constant. Choosing u=a-3/4 with either root a
+of f_5 gives the correct leading coefficient as well. The H-roots are
+contacts while the K-root is not. But E is NOT zero: this is an exact
+structural non-solution, not a counterexample to C_d or to (5).
+It demonstrates why the derivative factorization, contact orders and
+leading equation alone cannot delete S or replace all rows by C3.
+The checker evaluates the actual square residual, not just the displayed
+factorization, and verifies both leading roots separately.
+
+## 5. Predictions and checking scope
+
+Predictions were the extra 18y lambda'/lambda term, its cleared form (5),
+the origin value (3), and nonzero constant term (6). All symbolic
+predictions matched. The standalone checker returned 29 PASS, 0 FAIL in
+0.314 seconds. The mixed-profile control was predicted NOT to solve
+E and does not. No fixed-degree search, Groebner basis, independent review,
+repository-wide gate, or status promotion is claimed.
+
+## First gap
+
+The divisibility H|L with L nonzero excludes only the degree range
+2n>N+6t; it leaves (8). Proving emptiness of the complete residual equations
+on that remaining range is unsupported. In particular, the nonconstant S
+is not eliminated by (5), and no valid argument here treats bc!=0.
+Full (Res_j)/(C_d) remains OPEN; no genuine solution with b!=0 is claimed.
+
+## Controls
+
+Both leading roots are retained; no y translation or division by m is used.
+The b=0 families and the degree-zero arbitrary-b family keep their original
+scopes. The generic derivative calculation retains S', K' and every zero
+stratum not explicitly excluded by (1)--(3). The C3 derivative-only controls
+and the new mixed control fail E and are not promoted. No new perfect-power
+or literal-chart transfer is used; the original Abhyankar, zero-Jacobian,
+completion, finite-row, near-Keller and extreme-row controls retain the
+upstream conditions recorded in the original note and C3.
