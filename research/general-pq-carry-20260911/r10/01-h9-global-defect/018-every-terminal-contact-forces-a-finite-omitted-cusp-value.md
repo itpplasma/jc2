@@ -1,8 +1,9 @@
-# Every terminal contact forces a finite omitted cusp value
+# Every terminal contact forces a finite nonproper cusp value
 
 Status: AUTHOR PROOF, unreviewed. Decision: FOLLOW THROUGH on fallback D.
-This version incorporates the finite radial-cover ramification correction in
-note 017. The theorem is qualitative and does not count terminal B-roots.
+This version incorporates both required corrections: finite radial-cover
+ramification and the distinction between a value omitted by ONE normalized
+pullback component and a value omitted by the entire Keller map.
 
 ## Theorem
 
@@ -21,8 +22,10 @@ defect curve containing the resulting original boundary point, and
 
 its étale cusp-parameter map from Theorem 16.1.
 
-Then `pi(X)` omits at least one finite value `a in C`. Equivalently, X
-contains a nonconstant unit `s-a`.
+Then `pi(X)` omits at least one finite parameter `a in C`. Equivalently, X
+contains a nonconstant unit `s-a`. The corresponding target cusp point is a
+finite NONPROPER/ASYMPTOTIC value of the original Keller map. It is NOT claimed
+to be absent from the image of every other source component.
 
 ## Proof
 
@@ -46,34 +49,32 @@ source coordinate y is regular on X, hence
 
     y|_X in C[s].                                       (2)
 
-But a nonzero polynomial in s has nonpositive order at infinity: constants
-have order zero and a polynomial of degree d>0 has order `-d`. Equation (1)
-requires strictly positive order. Therefore (2) would force `y|_X=0`, which
-is impossible because y is a nonzero element of the original source function
-field (and in the radial cover equals `t^(-H)`). Contradiction.
+But a nonzero polynomial in s has nonpositive order at infinity, whereas
+(1) gives strictly positive order. Hence (2) would force `y|_X=0`, impossible
+because y is nonzero in the original source function field. Thus pi(X) is a
+proper nonempty open subset of A^1, and its finite complement is nonempty.
+For any missing parameter a, `s-a` is a unit in O(X). QED.
 
-Thus pi(X) is a proper nonempty open subset of A^1. Its finite complement is
-nonempty. For any omitted `a`, the regular function `s-a` has no zero on X
-and is a unit in O(X). QED.
+## Exact nonproper-value formulation
 
-## Equivalent nonproper-value formulation
+The missing parameter a corresponds to
 
-The omitted cusp value a corresponds to
+    c_a=(a^m,mu*a^n),       mu^m=Lambda.                 (3)
 
-    (P,Q)=(a^m,mu*a^n),       mu^m=Lambda.
+There is a boundary point of the compactified normalized component mapping to
+c_a, so there is a sequence of source points escaping to infinity whose P,Q
+values tend to c_a. Therefore `c_a` belongs to the nonproper value set A_f.
 
-Because the normalized pullback component has no affine point above it, its
-compactification has a boundary point mapping there. Along that branch the
-source leaves every compact subset while P,Q converge to these finite values.
-Thus EVERY terminal positive contact forces a finite asymptotic value of the
-original Keller map lying on the SAME target cusp `Q^m=Lambda P^n`.
-
-The conclusion uses the original source coordinate y essentially and survives
-all identifications introduced by the finite radial chart cover.
+A DIFFERENT normalized component may still contain affine points above c_a.
+Consequently c_a need not lie in `A^2\f(A^2)`. Any argument replacing
+"nonproper" by "globally omitted" is invalid and is explicitly blacklisted by
+this revision.
 
 ## Exact remaining route
 
-Universal positive-contact exclusion is reduced, on this normalization lane,
-to excluding such a finite asymptotic cusp value using the complete H6/U1
-marks and minimal-counterexample hypotheses. Surjectivity/properness of an
-arbitrary Keller map is NOT assumed; that would be circular.
+The normalization lane now reaches the classical nonproper-value frontier:
+every terminal positive contact forces `A_f` to meet the SAME target cusp
+`Q^m=Lambda P^n` at a finite point. To exclude the contact one must use the
+complete H6/U1/minimality marks to contradict the allowed geometry of A_f, or
+return to the finite marked-defect incidence of note 013. Properness or global
+surjectivity of a general Keller map is not assumed.
