@@ -987,6 +987,15 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     so only the (2,5) edge system is running (acluster 21750745/47,
     scluster 2751308, 12 h); the corners need a 64-bit msolve build or
     another engine (next T9 item).
+    Status (chris, 16 Sep 00:30): FAMILY C CLOSED at the H5 shape. The
+    three round-7 notes claiming n = 3m-1 empty passed one joint Opus
+    review (CONDITIONAL-PASS, 25-check oracle; two independent agreeing
+    mechanisms: the W = 1, p = 2 germ forces n = m+1, and the (3,5)->(2,3)
+    edge cannot carry the source), integrated as
+    direct-h10-h5-shape-family-c-excluded. The surplus-index theorem and
+    the positive-defect machine are NOT proved (unsupported step; failing
+    checker). H10 at the H5 shape is now families A (n = 4m-1) and B
+    (2n = 5m-1) only (round-8 prompt R8-6).
     Status (chris, 15 Sep 14:00): the worker's tip 8f7ae15 ("uniform
     H5 exclusion outside two degree families", a connector checkpoint
     without checker) reviewed FAIL by Opus (18-check oracle): the only

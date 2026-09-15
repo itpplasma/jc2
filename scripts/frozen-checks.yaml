@@ -461,6 +461,23 @@ direct-ggv-ode-dense-middle-block:
   provenance: gate-run
   result: PASS
   seconds: 8.5
+direct-h10-h5-shape-family-c-excluded:
+  cap_seconds: 300
+  command:
+  - python3 check_r7_h10_endpoint_finite_systems.py
+  - python3 check_r7_h9_h10_global_dichotomy.py
+  - python3 oracle_r7_h10_family_c_opus.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r7_h10_endpoint_finite_systems.py: 6e40171b829b89af8ff86e1311d95d66f8a1683b474b96ac848d4be5f194cb2e
+    research/general-pq-carry-20260911/check_r7_h9_h10_global_dichotomy.py: 3c584d46651413f269ece0a122cb91afef1607b74ee07859e27cbc5d01d39dc5
+    research/general-pq-carry-20260911/oracle_r7_h10_family_c_opus.py: 89cb71bcd38db11920846acfe549eeffc950f66a53fb4d2ed2046b50531f5e83
+    research/general-pq-carry-20260911/r7-h10-endpoint-finite-systems-gpt-6-astra-pro-20260915.md: c1531b18840a731dc344f7103195fd161bbbc9680a43314f4f39cd6c59481622
+    research/general-pq-carry-20260911/r7-h9-h10-global-dichotomy-gpt-6-astra-pro-20260915.md: f309000a762935ecc0d56ad7b9c7ca208257fc01ac89c9b23f88539645e24062
+    research/general-pq-carry-20260911/r7-joint-h9-h10-incoming-edge-gpt-6-astra-pro-20260915.md: a1653d76e202efda9d2b135d752753eb5a888ce47fcc718de9517abf221089bc
+  provenance: gate-run
+  result: PASS
+  seconds: 6.34
 direct-h10-top-primitive-leading-branches-equality-operator:
   cap_seconds: 900
   command:
