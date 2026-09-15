@@ -18,15 +18,17 @@ def monomials(weights,T):
     if not weights:return ((),) if T==0 else ()
     return tuple((a,)+tail for a in range(T//weights[0]+1) for tail in monomials(weights[1:],T-a*weights[0]))
 
-def build(d,p=30071,root=0):
-    weights=tuple(range(1,d-1))+(d,)
+def build(d,p=30071,root=0,support=None):
+    support=tuple(range(1,d-1)) if support is None else tuple(support)
+    weights=support+(d,)
     if p:
         D=GF(p); w=D(s.sqrt_mod(3*d,p,all_roots=True)[root]); lam=(D(3)+2*w)/D(12-16*d)
     else:
-        D=QQ.algebraic_field(s.sqrt(3*d)); w=D.from_sympy(s.sqrt(3*d)); lam=(D(3)+2*w)/D(12-16*d)
-    R,*X=ring(','.join('q'+str(i) for i in range(1,d-1))+',c',D)
+        D=QQ.algebraic_field(s.sqrt(3*d)); w=D.from_sympy((-1)**root*s.sqrt(3*d)); lam=(D(3)+2*w)/D(12-16*d)
+    R,*X=ring(','.join(['q'+str(i) for i in support]+['c']),D)
     c=X[-1]; z=R.zero
-    Q=[R.one]+X[:-1]+[z,c]
+    Q=[R.one]+[z]*d
+    for i,x in zip(weights,X):Q[i]=x
     def conv(a,b):
         out=[z for _ in range(len(a)+len(b)-1)]
         for i,x in enumerate(a):
@@ -78,11 +80,12 @@ def echelon(rows,D):
     return piv
 
 class Quot:
-    def __init__(self,d,p=30071,root=0,order='revlex',bound=None):
-        self.d=d;self.p=p; self.R,self.X,self.W,self.F,self.b,self.L=build(d,p,root)
+    def __init__(self,d,p=30071,root=0,order='revlex',bound=None,support=None):
+        self.d=d;self.p=p; self.R,self.X,self.W,self.F,self.b,self.L=build(d,p,root,support)
         self.D=self.R.domain;self.n=len(self.W);self.order=order;self.spaces={}
         self.bound=bound
         self.zero_bound=None
+        self._mulcache={}
     def space(self,t):
         if t in self.spaces:return self.spaces[t]
         if self.zero_bound is not None and t>self.zero_bound:return ([],{},{},[],{},0)
@@ -110,8 +113,30 @@ class Quot:
                     elif j in v:del v[j]
         return {bi[j]:x for j,x in v.items()}
     def mul(self,t,g,deg):
+        key=(t,deg,id(g))
+        if key in self._mulcache:return self._mulcache[key]
         mons,idx,ep,b,bi,_=self.space(t)
-        return [self.reduce(t+deg,self.R.from_dict({mons[j]:self.D.one})*g) for j in b]
+        if self.zero_bound is not None and t+deg>self.zero_bound:
+            return [{} for _ in b]
+        tm,ti,tp,tb,tbi,_=self.space(t+deg)
+        out=[]
+        for j in b:
+            v={}
+            for exponent,co in g.items():
+                mon=tuple(a+b for a,b in zip(mons[j],exponent));k=ti[mon]
+                if k in tp:
+                    for kk,x in tp[k].items():
+                        if kk==k:continue
+                        jj=tbi[kk];vv=v.get(jj,self.D.zero)-co*x
+                        if vv:v[jj]=vv
+                        elif jj in v:del v[jj]
+                else:
+                    jj=tbi[k];vv=v.get(jj,self.D.zero)+co
+                    if vv:v[jj]=vv
+                    elif jj in v:del v[jj]
+            out.append(v)
+        self._mulcache[key]=out
+        return out
     def kernel(self,cols,nrow):
         rows=[{} for _ in range(nrow)]
         for j,col in enumerate(cols):
@@ -156,13 +181,12 @@ class Quot:
                         if K not in blocks[i-1]:continue
                         oo=blocks[i-1][K][0]
                         for j,col in enumerate(self.mul(u,self.X[k],self.W[k])):
-                            for ii,co in col.items():
-                                rows[oo+ii][off+j]=co*((-1)**a)
+                            for ii,co in col.items():rows[oo+ii][off+j]=co*((-1)**a)
                 ranks.append(len(echelon(rows,self.D)))
             ranks.append(0)
             for i in range(self.n+1):
-                h=dims[i]-ranks[i]-ranks[i+1]
-                if h:betti.setdefault(i,{})[t]=h
+                hh=dims[i]-ranks[i]-ranks[i+1]
+                if hh:betti.setdefault(i,{})[t]=hh
         LM=[]
         for t in range(socle_bound+max(self.W)+1):
             mons,idx,ep,*_=self.space(t)
@@ -173,7 +197,8 @@ class Quot:
 
 def oracle(q):
     R=q.R;D=R.to_domain();YR,y=ring('y',D);d=q.d;c=q.X[-1]
-    Q=[R.one]+q.X[:-1]+[R.zero,c]
+    Q=[R.one]+[R.zero]*d
+    for i,x in zip(q.W,q.X):Q[i]=x
     f=YR.from_dict({(d-i,):a for i,a in enumerate(Q) if a})
     A=YR.from_dict({(2*d-i,):a for i,a in enumerate(q.L) if a})
     b=q.b;mu1=-c*q.L[-3]/3;mu0=b*q.L[-3]/3
@@ -206,13 +231,13 @@ def main():
         assert len(ans['initial_ideal'])==({'revlex':20,'lex':23}[args.order])
         assert [sum(ans['multiplication_ranks'][x].values()) for x in ['q1','q2','c','b']]==[57,51,37,19]
         print('PASS d=4 Hilbert, full socle, minimal Koszul Betti, initials, multiplication ranks')
-    h=ans['H']+[0]*sum(q.W)
+    hs=ans['H']+[0]*sum(q.W)
     for w in q.W:
-        for t in range(len(h)-1,w-1,-1):h[t]-=h[t-w]
-    alt=[0]*len(h)
+        for t in range(len(hs)-1,w-1,-1):hs[t]-=hs[t-w]
+    alt=[0]*len(hs)
     for i,bb in ans['betti'].items():
         for t,n in bb.items():alt[t]+=(-1)**i*n
-    assert h==alt
+    assert hs==alt
     assert ans['betti'][q.n]=={t+sum(q.W):v for t,v in ans['socle'].items()}
     print('PASS Euler numerator and top Koszul homology duality')
     ans['seconds']=time.time()-started
