@@ -554,7 +554,15 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     k = (3 ell + 1)/2, m = 0) is empty and cyclic m != 0 profiles are
     empty for every ell >= 2. OPEN: bc != 0 with m != 0 and the
     non-collinear m = 0 many-point sector; mixed c = 0 noncyclic
-    profiles with >= 3 locations off the real-ray geometry. R5-3 (symbolic miner,
+    profiles with >= 3 locations off the real-ray geometry. T9
+    (16 Sep, t9-mixed-three-location-profiles): all 97 three-location
+    profiles at d <= 7 have an EMPTY local stage once m = q(0) and
+    q'(0) = 0 are imposed (the 14 Sep "local data never rigid" at
+    m != 0 was an artefact of omitting them); the r5 2x2 inequality does
+    not extend to three locations (real admissible zeros), the mechanism
+    is kernel-vector avoidance (gcd(D2, R) = 1 per profile), no
+    total-positivity structure. The CRT counterfamilies (>= 4 locations)
+    stand. R5-3 (symbolic miner,
     ea47fe4, Opus CONDITIONAL-PASS, 65-check oracle, merged as
     direct-resj-miner-exact-presentation-and-b-cubed): the exact
     descending presentation of (C_d) for every d with unit divisors and
