@@ -1,63 +1,45 @@
-# R8-3 handoff: delayed full-residual rows
+# R8 mixed full-residual handoff
 
-AUTHOR PROOF, not independently reviewed. Scope: c=0, b!=0, reconstructed
-scalar GGV data, both leading roots and both m strata, with explicit
-handling of the zero quadratic jet on the H1/S1 profile.
+Branch: worker/r8-mixed-full-residual-gpt-6-astra-pro-20260916.
+Original base: main 5d318ba7f4a2e9122596464bc1573449ae78a9a3.
+Reconciled base for this checkpoint: main 6b6dafcc3baa6173eafed4ac63af519394ca773e.
+Status: AUTHOR PROOF for the note's theorems, no independent promotion.
+Terminal arbitrary mixed c=0, b!=0 exclusion: OPEN.
 
-Delivery branch: worker/r8-mixed-full-residual-astra-20260916.
-Reconciled base: 4a98d94ac3fbdbed7f4b4995c687e3870386e9bc (main).
-Checker checkpoint: 6575da00cba30a5395af6903213322965b3be6ba.
-Proof/provenance checkpoint: f47dc5e89f844cfe068a2d491c619a99032145cc.
-These are remote GitHub connector commits, not local-only work.
+Consumers: R7 global-connection, R8 mixed/full-residual, profile/CRT workers.
+Do not duplicate the rational-connection descent or square-class lane.
+No dependency on CI/maximal-rank, H9 or H10 is asserted.
 
-Primary file: ../../r8-mixed-full-residual-astra-20260916.md
-Checker: ../../r8-mixed-full-residual-astra-20260916-check.py
+Files: r8-mixed-full-residual-gpt-6-astra-pro-20260916.md and
+check_r8_mixed_full_residual.py in research/general-pq-carry-20260911/.
 
-All-order formal origin lifting plus CRT gives, for every d>=11 and
-3<=delta<=d-8, saturated polynomial reconstructions with one simple
-contact, one simple-A location, and many regular locations. Their generic
-first nonzero square-residual row is delta+3 when m=0, and delta+2 when
-m!=0 with a2!=0. All lower rows vanish. That first row is affine in the
-CRT parameter with nonzero slope and has one zero. Increasing delta
-realizes this cancellation off the degeneration locus.
+First checkpoint 544e855ba94cf1fc150fd7454140576b133b3751 proves an exact
+all-strata residual perturbation identity and first-mismatch formulas.
+If a polynomial first differs from a full formal comparison germ at y^L,
+then ord E=L+k+1 on m=0, q~eta*y^k; ord E=L+2 on m!=0,q-m~eta*y^2.
+The displayed leading coefficients are nonzero. q_2=0 is NOT excluded;
+it remains in the exact perturbation identity and full row system.
 
-The m!=0, a2=0 branch on this profile is excluded by rows 4 and 5:
-it would force 27d^2-322d+243=0, impossible for integer d. No such
-zero-jet exclusion is asserted for arbitrary other contact profiles.
+This checkpoint extends R6 CRT controls to arbitrary finite FULL E prefixes:
+L>=3, d>=L+8, both leading roots, both sigma roots, m=0 with any b!=0,
+or m!=0 with the explicitly nonzero square-root jet (7). First failure
+is generically y^(L+3) or y^(L+2). A scaled borderline pencil works at
+d=L+7, including degree 11 with m=0 passing y^6 and failing y^7.
+The first unmatched row is an affine polynomial with an actual zero;
+nonzero-polynomial/generic-leading-form arguments do not remove it.
+Every member is nevertheless a NON-solution by the existing R6 H1/S1
+full-system bounds d<=6 (m=0), d<=8 (m!=0), including exceptional members.
 
-Degree-48 warning: E6=60sqrt(15)*q3-1008 vanishes at
-q3=28sqrt(15)/25. Therefore the old q3=0 control cannot support a
-universal nowhere-zero claim for row 6. Arbitrarily long finite origin
-windows can pass at larger d, even with contact denominator degree 3.
+Degree-48 calibration: q_3=28sqrt(15)/25 kills the old y^6=-1008 row;
+with q_4=0 the new first failed row is y^7=-281664/125.
+The old fixed row is therefore not a profile-wide obstruction.
 
-Combining the reviewed degree bounds with the controller's supplied
-C_d certificates through d=8 also excludes h=1, s<=2 for m=0, and
-h=1, s<=1 for m!=0, for every d>=4 and arbitrary regular multiplicities.
-The finite-degree certificates are explicit inputs, not rerun here.
+Corollary of REVIEWED C1 compression, not claimed as a new underlying
+result: on C1 (9), rows through 2k+2j-s (m=0) or 2j-s-1 (m!=0) suffice
+for E=0. This is a degree-dependent finite system; its uniform emptiness
+for unbounded pole mass is still the first gap.
 
-Coordination: the parallel R8-3 branch
-worker/r8-mixed-full-residual-gpt-6-astra-pro-20260916, inspected at
-3bae8588530f85372b3f9bea9745d6c7160c89a3, contains overlapping
-first-mismatch and delayed-CRT results. Cite its note alongside this
-one; this is overlap, not independent refereeing. Section 2 here supplies
-the explicit H1/S1 zero-jet exclusion. That worker branch was not changed.
-The R7 global-connection handoff on main was read; its rational-descent
-and square-class results are not reproved or promoted here. The active
-finite-colength lane was not changed.
-
-Verification: the delivered checker gave 53 PASS, 0 FAIL in 8.479 s.
-After reporting/guard improvements: 53 PASS, 0 FAIL in 8.546 s, with all
-53 checks individually reported and a 55-second cap. No prediction
-changed or failed. No Groebner basis, cluster run, repository-wide gate,
-independent review, or status promotion is claimed.
-
-Frozen file digests (SHA-256):
-- note: 457f4d0c772097a135e880a1c4fc5241df89e509ba5a83499be78dfdde74d685
-- checker: cb7fb0d034d7dc3e595f66b5cd251a20bf60d75af5f7b38b46e816d51342c420
-
-The complete residual remains nonzero on these families: the reviewed
-support bounds already exclude h=s=1 at their degrees. This is not a
-counterexample to B16 or an arbitrary-profile exclusion. R8-3 remains
-OPEN at the incompatibility of ALL residual rows for unbounded h or s.
-The controller retains independent review, graph/gate registration and
-integration. No write to main or max was made by this delivery.
+Checker: 186 PASS, 0 FAIL, 3.868 s. The original square supplies the
+oracle. Degree-11 finite-field full-polynomial controls in both m strata
+are calibration checks, NOT characteristic-zero ideal decisions.
+No rational Groebner basis, repository-wide gate, or independent review.
