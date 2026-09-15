@@ -1,6 +1,6 @@
 # JC2: the corner machine
 
-Sole dashboard of `itpplasma/jc2`. Updated 14 September 2026, 20:50 (chris; git times are authoritative, the earlier 21:xx stamps of today were a clock offset).
+Sole dashboard of `itpplasma/jc2`. Updated 15 September 2026, 23:30 (chris; git times are authoritative).
 The unrestricted plane Jacobian conjecture (`docs/target.md`) is **OPEN**.
 Evidence classes and the working-packet method are in `AGENTS.md`; the
 dependency graph is `docs/proof-graph.yaml` (rendered in
@@ -572,6 +572,22 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     rows R_(2d..3d-2) form a regular sequence and each later row has
     maximal rank. The uniform B16 theorem is therefore exactly
     (CI_d) + (MR_d) for every d >= 4 (round-7 addendum 3).
+    Round 7 ingested (15 Sep 23:30): twenty-two worker branches merged
+    as AUTHOR PROOF records under seven umbrella nodes
+    (r7-resj-structure-lanes-author-proofs, r7-route-b-lanes-author-proofs,
+    r7-h9-lanes-author-proofs, r7-h10-lanes-author-proofs,
+    r7-h9-h10-joint-dichotomy-author-proofs,
+    r7-jc2-universal-bridge-author-proofs,
+    r7-alpha1-completion-author-proofs); every terminal claim is OPEN in
+    its own note; five Opus referees are on the substantive claims (the
+    third H5 family n = 3m-1 excluded, three notes; the all-d apolarity
+    transfer and Groebner row obstruction; the JC2 bridge repairing U1's
+    opposite endpoint; the H9 nonprimitive termination; the Route B
+    round-7 exclusions). Three delivered checkers FAIL on main
+    (check_r6_mixed_moment-sol.py, check_r7_h9_h10_positive_defect.py,
+    check_r6_h10_two_endpoints.py) and are not gated. Two lanes still
+    working: R7-1 finite colength and the GGV global divisor/connection
+    lane; the other branches are deleted after ingestion.
     T9 (evening, t9-route-b-sector-cas-fixed-d): by char-0 msolve both
     open sectors are EMPTY at every fixed d computed (c = 0: d = 5..8
     at m = 0, d = 5..7 at m != 0; bc != 0: d = 3..7 both strata, d = 8

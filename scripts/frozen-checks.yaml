@@ -1202,6 +1202,187 @@ operator-rank-one-gaussian-defect-bound:
   provenance: gate-run
   result: PASS
   seconds: 1.43
+r7-alpha1-completion-author-proofs:
+  cap_seconds: 300
+  command:
+  - python3 check_r6_alpha1_completion.py
+  - python3 check_r7_6_fixed_k_labels.py
+  - python3 check_r7_6_k3_source_jets.py
+  - python3 check_r7_6_nonunit_slope_kernel.py
+  - python3 check_r7_6_source_grading.py
+  - python3 check_r7_alpha1_e0_kernel.py
+  - python3 check_r7_alpha1_graded_source.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r6_alpha1_completion.py: 4bae60be1b0776393b7d1882e5281be69c0ef79a4c4a093877d65aa2b19b2920
+    research/general-pq-carry-20260911/check_r7_6_fixed_k_labels.py: 8215948d64bad63fc943abbf37d2fda6f3f4bcb74f30ab8af3f765ce0bfe63c2
+    research/general-pq-carry-20260911/check_r7_6_k3_source_jets.py: 602f5a1d0579838ec9ef6cbb9549f50c20c7e002edfbf6c73a597df1c37cf228
+    research/general-pq-carry-20260911/check_r7_6_nonunit_slope_kernel.py: 961c1be933caa98331dbc4ad0b691186b6b57463666eae88901214658c151084
+    research/general-pq-carry-20260911/check_r7_6_source_grading.py: 147500da370dad88cf401ebf3bd265fbab61aaf2acc9956826350df3667a33a8
+    research/general-pq-carry-20260911/check_r7_alpha1_e0_kernel.py: 3913fc116a5617e009cc315a41499aa4782dc082a59e394372fc5d0501859196
+    research/general-pq-carry-20260911/check_r7_alpha1_graded_source.py: 245dbbb8eda7622f736059c0454e86dabaacf4e5ca9638debea3a14e50cca637
+    research/general-pq-carry-20260911/r6-6-all-b-completion-gpt-6-astra-pro-20260915.md: d5888b9b6a56e2529b071340012bb3accf96d0e972b8b4231162950542ee5255
+    research/general-pq-carry-20260911/r6-alpha1-completion-gpt-6-astra-pro-20260915.md: 6e9166342141738e6d84d83fcb2396c83662783eb7b4b4bd40d84dcf7f4a3751
+    research/general-pq-carry-20260911/r7-6-fixed-k-labels-gpt-6-astra-pro-20260915.md: fe52554ea861de175fb8bc1e1e186747b586618a608ecd00e8fcc255ed4e7041
+    research/general-pq-carry-20260911/r7-6-k3-source-jets-gpt-6-astra-pro-20260915.md: 67cb8d465b8582d2bfeb05c80673e9e422321fb52b86311d6d1ccd7efa71a203
+    research/general-pq-carry-20260911/r7-6-nonunit-slope-kernel-gpt-6-astra-pro-20260915.md: abec59940423faa29a6ccf2d00a10619189081278791e633a728c286439e69a7
+    research/general-pq-carry-20260911/r7-6-source-grading-gpt-6-astra-pro-20260915.md: 81ddad9c67f5ab58f2297a5ab2819994aa25531a0cf4f8b7f22367192b4a2d4e
+    research/general-pq-carry-20260911/r7-alpha1-e0-kernel-gpt-6-astra-pro-20260915.md: f7b2fa120efc230dd714002f56f94b7e1fde6c5918a0b5d9a80b543ecbca05b3
+    research/general-pq-carry-20260911/r7-alpha1-graded-source-gpt-6-astra-pro-20260915.md: fefe01fd29264b0238fe42187e5397f3b3ecc0c7db96e0e18a1edecb2899a245
+  provenance: gate-run
+  result: PASS
+  seconds: 7.25
+r7-h10-lanes-author-proofs:
+  cap_seconds: 300
+  command:
+  - python3 check_r7_h10_common_coefficients_gpt_6_astra_pro.py
+  - python3 check_r7_h10_endpoint_finite_systems.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r6_h10_two_endpoints.py: 02d3f07ee8a66247658bf71dc727140bb35e45df4a6339accca0fbf535cc2656
+    research/general-pq-carry-20260911/check_r7_h10_common_coefficients_gpt_6_astra_pro.py: a3053e2e86d55925215041c28f099e8fa9d8625235f94b81e3b641902f7f537b
+    research/general-pq-carry-20260911/check_r7_h10_endpoint_finite_systems.py: 6e40171b829b89af8ff86e1311d95d66f8a1683b474b96ac848d4be5f194cb2e
+    research/general-pq-carry-20260911/r6-h10-two-endpoints-gpt-5-6-sol-20260915.md: 4d3b827d0d88b7035612e79c8c2884666203a3501a47cc01209d93a452b3d8ed
+    research/general-pq-carry-20260911/r7-h10-corner-windows-gpt-6-astra-pro-20260915.md: 15e41334b37d382bb4a4fffc8312344633654051c73ba82f7edbea8aa9dc2ae5
+    research/general-pq-carry-20260911/r7-h10-endpoint-finite-systems-gpt-6-astra-pro-20260915.md: c1531b18840a731dc344f7103195fd161bbbc9680a43314f4f39cd6c59481622
+    research/general-pq-carry-20260911/r7-h10-explicit-family-systems-gpt-6-astra-pro-20260915.md: 78846f4b609c7d1e6984fed520b55df96db89637df5e4268ae349c687e2b2253
+    research/general-pq-carry-20260911/r7-h10-normalized-families-gpt-6-astra-pro-20260915.md: 071f3bb37b717b9d31eb05e3a0df62289fec7c3bbaa7587294b0ec57e80f3a92
+    research/general-pq-carry-20260911/r7-h10-polynomial-prefix-control-gpt-6-astra-pro-20260915.md: 88b4708cb7b0815b4c6c6eb5a3e9d5ca94bf261a4b0c1fab647be6954aa8816f
+    research/general-pq-carry-20260911/r7-h10-projected-system-gpt-6-astra-pro-20260915.md: 9cedf739731fd8d223a39d430248159910f7aff58f511582c421f4db1223df5a
+    research/general-pq-carry-20260911/r7-h10-source-rank-gpt-6-astra-pro-20260915.md: 2da337db71389ebb06097ddcdc7532b0021b57834e00a0a36d289a88ee402337
+  provenance: gate-run
+  result: PASS
+  seconds: 13.17
+r7-h9-h10-joint-dichotomy-author-proofs:
+  cap_seconds: 300
+  command:
+  - python3 check_r7_h9_h10_global_dichotomy.py
+  - python3 check_r7_joint_h9_h10.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r7_h9_h10_global_dichotomy.py: 3c584d46651413f269ece0a122cb91afef1607b74ee07859e27cbc5d01d39dc5
+    research/general-pq-carry-20260911/check_r7_h9_h10_positive_defect.py: 0c0a49180efb1341ed9643b6a71845212ee40719f73c1321159f5594a409523d
+    research/general-pq-carry-20260911/check_r7_joint_h9_h10.py: 1fa621763156be81125a1a6f3b2ca352d6b113fe157b538c31f0f2afe7764433
+    research/general-pq-carry-20260911/r7-h9-h10-global-dichotomy-gpt-6-astra-pro-20260915.md: f309000a762935ecc0d56ad7b9c7ca208257fc01ac89c9b23f88539645e24062
+    research/general-pq-carry-20260911/r7-h9-h10-positive-defect-machine-gpt-6-astra-pro-20260915.md: d86184a7b603575b25a9f5ff849151b068e82eae73e95c8fa9437b0087a4d56b
+    research/general-pq-carry-20260911/r7-joint-h9-h10-incoming-edge-gpt-6-astra-pro-20260915.md: a1653d76e202efda9d2b135d752753eb5a888ce47fcc718de9517abf221089bc
+  provenance: gate-run
+  result: PASS
+  seconds: 0.84
+r7-h9-lanes-author-proofs:
+  cap_seconds: 300
+  command:
+  - python3 check_r3_h9_r4_suffix_repaired.py
+  - python3 check_r6_h9_coupled_atlas.py
+  - python3 check_r6_h9_endpoint_index.py
+  - python3 check_r7_h9_contact-fc.py
+  - python3 check_r7_h9_contact.py
+  - python3 check_r7_h9_fractional.py
+  - python3 check_r7_h9_lift.py
+  - python3 check_r7_h9_nonprimitive-np.py
+  - python3 check_r7_h9_nonprimitive.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r3_h9_r4_suffix_repaired.py: c2187eda7f5b8bcc5caba2505fb533edfb6de1e957553e4a664a2a8e81ddf501
+    research/general-pq-carry-20260911/check_r6_h9_coupled_atlas.py: 907a4fb7337822631f3980c7aa49c988827445bce8da4b217a4f6eaeee4381a6
+    research/general-pq-carry-20260911/check_r6_h9_endpoint_index.py: be27bced191602208535416adb1b63e22054ef308535d59197fd2b794cf8f54e
+    research/general-pq-carry-20260911/check_r7_h9_contact-fc.py: 94d7191a6a28bf60c9570fde613a4e185c55185f1b78d4844b630a3e8ab9d3e5
+    research/general-pq-carry-20260911/check_r7_h9_contact.py: 13a714b641e46968f8a60dd9b850b917ea188b9321bbd31a5869dd7705606b88
+    research/general-pq-carry-20260911/check_r7_h9_fractional.py: 9d502963464c350286e8214ec51b07f71a8c519f84f741f0c75321dacb69650e
+    research/general-pq-carry-20260911/check_r7_h9_lift.py: f8249a1d44e39e26c2b3f107cc3b92a840b2fa2b09d02d68642d02caa9cf27e5
+    research/general-pq-carry-20260911/check_r7_h9_nonprimitive-np.py: ebf31feddc2645aea514066dd4afbb6047e8c9f5986ca7850a78976e43e508b9
+    research/general-pq-carry-20260911/check_r7_h9_nonprimitive.py: 5502ffab06ded611cfdcef83cbe117ef666c77a288cb0658f0152776d122ad8d
+    research/general-pq-carry-20260911/r6-h9-coupled-atlas-gpt-6-astra-pro-20260915.md: 42fb69506bc884bf1580babf2491f8424bb4545d3b35a01333e9399b6454e250
+    research/general-pq-carry-20260911/r6-h9-coupled-lattice-appendix-gpt-5-6-sol-20260915.md: 57a05761994b6831574760c4fa5c3d58fb8cd99a18390db6c19f226986b59a04
+    research/general-pq-carry-20260911/r6-h9-coupled-lattice-appendix-gpt-6-astra-pro-20260915.md: b3db875ef2481a5991aa4ffcafb7025ed94877b0381a181503c4a0b41beb55e2
+    research/general-pq-carry-20260911/r7-h9-binomial-lift-gpt-6-astra-pro-20260915.md: c181439af84be5697f2d959050f8ca6f83b5b900757d503f46d8cffec1fc7128
+    research/general-pq-carry-20260911/r7-h9-contact-divisor-cut-astra-20260915.md: 6ad2d1440390a77536c62a7c46a74f98471b145ef0f6b2e2772813ba34bc445f
+    research/general-pq-carry-20260911/r7-h9-contact-index-gpt-6-astra-pro-20260915.md: 47bb158e905c5dbbafbf63b412590f61dcd978ccc6bb81e4d7edac529702aa52
+    research/general-pq-carry-20260911/r7-h9-contact-indices-gpt-6-astra-pro-20260915.md: ae6fea34945977bbbecda734e7d09ee9a0cc705cf43d1d305bffca15c80727f5
+    research/general-pq-carry-20260911/r7-h9-exact-two-ended-control-astra-20260915.md: 57a93db13ae423d216a87816ea0a78b35f7cf0199d16d3ffb65e317af5943ac2
+    research/general-pq-carry-20260911/r7-h9-fractional-controls-gpt-6-astra-pro-20260915.md: 92b2fc473f580d2cd94daa39a1ac0a5f28e1e5d1f2c71648ef872f6981c57b14
+    research/general-pq-carry-20260911/r7-h9-fractional-dichotomy-gpt-6-astra-pro-20260915.md: 9a5c7f025c196e38b5be3e8852df5075a9e64ea53829f36993e46b7ab791d0f6
+    research/general-pq-carry-20260911/r7-h9-fractional-two-endpoint-astra-20260915.md: 556726f227d6668f63b1066dd64f3f5f2929d201827801370c657f78ff0fde63
+    research/general-pq-carry-20260911/r7-h9-nonprimitive-gpt-5-6-sol-20260915.md: f4077c89df96b22583c5ca5f460a91d850277dba676a8b176c6978dcf25d65cd
+    research/general-pq-carry-20260911/r7-h9-nonprimitive-gpt-6-astra-pro-20260915.md: be2470a5341077a4fd4fffdc3124a0d495f7944682b6f688c9ecf2683c58bcd9
+    research/general-pq-carry-20260911/r7-h9-physical-denominators-gpt-6-astra-pro-20260915.md: 460e17728f59bca26b557aac48e7ceb2c216bfafb4b14f9ef136c26f7821517e
+    research/general-pq-carry-20260911/r7-h9-same-pair-windows-gpt-6-astra-pro-20260915.md: f9b10466630dac515b3078896a0ee7d2cda35e3548521ee7484b2292b44bc7a8
+  provenance: gate-run
+  result: PASS
+  seconds: 15.95
+r7-jc2-universal-bridge-author-proofs:
+  cap_seconds: 300
+  command:
+  - python3 check_r7_jc2_universal_bridge.py
+  date: '2026-09-15'
+  files:
+    docs/jc2-universal-bridge.md: f9ed555ff47bf86a7327dd3b00967674b9c729742db5f305fecafc5f14ad2677
+    docs/jc2-universal-bridge.yaml: eba94799cb2a625afa54a882b9f28c050a3c6b977ef8853b91d97392353ade91
+    research/general-pq-carry-20260911/check_r7_jc2_universal_bridge.py: a94ee82b82fa3eaa0a2f790e7ff56ac64661d876f3917392df493806274b42cd
+    research/general-pq-carry-20260911/r7-jc2-bridge-constant-polar-endpoint-20260915.md: 1374be862ba15dd39b38ace4e335f9840af062a5810b2e7ee8a05f291e6ca2a8
+    research/general-pq-carry-20260911/r7-jc2-bridge-two-projections-20260915.md: 44dbeb8e55c82f42b73b3c5a5a6eced966685ce46b08cf16024c0b148a02b600
+  provenance: gate-run
+  result: PASS
+  seconds: 15.42
+r7-resj-structure-lanes-author-proofs:
+  cap_seconds: 300
+  command:
+  - python3 check_r7_b16_contract_guard.py
+  - python3 check_r7_b16_corrected_contract.py
+  - python3 check_r7_b16_s1_repair.py
+  - python3 check_r7_b16_s3_repair.py
+  - python3 check_r7_finite_colength_astra.py
+  - python3 check_r7_resj_apolarity.py
+  - python3 check_r7_resj_generator_minors.py
+  date: '2026-09-15'
+  files:
+    docs/b16-corrected-system-audit.md: 74826346e4bab0e58e820de14728d36be83c573fbac38c2ba7d7bbe370d64a6d
+    docs/b16-corrected-system-contract.md: d6f0ae82070051903bfbf9d7255f7d94aabe628742674111c1abac314a0ead5a
+    docs/b16-corrected-system-contract.yaml: 349bede2bc8b69de8151051127a591ecb7c5b7327f1e825275a9d3079d530d65
+    research/general-pq-carry-20260911/check_r7_b16_contract_guard.py: 8e9e766f818af5ca78e72c195fd8ca09b988246374026219ecb824105601f7f3
+    research/general-pq-carry-20260911/check_r7_b16_corrected_contract.py: 18699af4f1d45fa5737a6a9abd603fefc36e8de59d87d2650c4c3319b475267e
+    research/general-pq-carry-20260911/check_r7_b16_s1_repair.py: 91e5222ca2aaa8ca360b5147eda15d2da25ef3f32638c4bca980f8e4da108bf9
+    research/general-pq-carry-20260911/check_r7_b16_s3_repair.py: be95af839eee83af9d2ec4ad1fb9a35eaeaedca802ca73afc72c43db16d88763
+    research/general-pq-carry-20260911/check_r7_finite_colength_astra.py: 1cc223c60deab805811022ac30066f1f5a82f4713df6f7ceda1e69b29a53e64d
+    research/general-pq-carry-20260911/check_r7_resj_apolarity.py: c7b1dd36c5c7e09e7f0570a7d50381ccf7e6ed1cc4aa656d5a1f06cca864901f
+    research/general-pq-carry-20260911/check_r7_resj_generator_minors.py: f1ce174d3cafe83fa216ec02ad3c5e605fd9198a79b634b434de4947a516d12f
+    research/general-pq-carry-20260911/check_r7_resj_groebner_degeneration.py: 0a0e71ca162405c80bbf5c3487aa42793c016fed1a66907b6a99c625f4a9ed64
+    research/general-pq-carry-20260911/check_r7_resj_hilbert_betti.py: 7eb1381a2d6f4342a3c6976e3ba373834d2e25628cadd05a98099bd842be0bc0
+    research/general-pq-carry-20260911/r7-b16-contract-s1-repair-20260915.md: 7fabe6a6179f8e87259643dce317215f4a6b84ce5e56c49b4d7e5adaa7bac203
+    research/general-pq-carry-20260911/r7-b16-contract-s3-repair-20260915.md: c99e12abda63efe6187b32d7119173682c17709a5897d0c2562703621e9409c8
+    research/general-pq-carry-20260911/r7-finite-colength-astra-20260915.md: c509ec6c3a9cdbb7dc2fe0ed5eb5dbe23f4c943ec5dbac0265430707684fc9b1
+    research/general-pq-carry-20260911/r7-resj-apolarity-gpt-6-astra-pro-20260915.md: 4904a0c283fe99feef13076e87b470bdeacd52925a785cdd03e1e743dd5eb235
+    research/general-pq-carry-20260911/r7-resj-groebner-degeneration-gpt-6-astra-pro-20260915.md: 42a9f6a21a08a5d0ec4479630af929ee2576d02674d1d86f640235d407eae850
+    research/general-pq-carry-20260911/r7-resj-hilbert-betti-gpt-6-astra-pro-20260915.md: 0ee3c3343ae3a5dd942854fd0fec58ce9a7f5a9d1ede32391aa2e5e4192f606d
+  provenance: gate-run
+  result: PASS
+  seconds: 44.08
+r7-route-b-lanes-author-proofs:
+  cap_seconds: 300
+  command:
+  - python3 check_r7_bc_squarefree.py
+  - python3 check_r7_bc_squarefree_sol.py
+  - python3 check_r7_ggv_global_connection.py
+  - python3 check_r7_mixed_origin_rows.py
+  - python3 check_r7_mixed_origin_rows_cyclic.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r6_mixed_moment-sol.py: 2737b3175a26db25662fcdf18d961364ee9a74ae127eebb2da945ac5eb7efee6
+    research/general-pq-carry-20260911/check_r7_bc_squarefree.py: 60bb63da2fe94d0ed3d4060bfc9724b39ded5972398b7c3e64b13ea5840cf382
+    research/general-pq-carry-20260911/check_r7_bc_squarefree_sol.py: 1aeb2eee468aa0c9fb4864be4789da96429a2d1852b18ec273353db523933e91
+    research/general-pq-carry-20260911/check_r7_ggv_global_connection.py: 905d1fd81948ce2c35fcfc035ee8223c60fb0dc82a2fc5f2c5ed2bfd645b6dcf
+    research/general-pq-carry-20260911/check_r7_mixed_origin_rows.py: 2b8a4bcfddc75dff516b65bb1eb6c6333726d38d25cb817d54fab3fe730e00be
+    research/general-pq-carry-20260911/check_r7_mixed_origin_rows_cyclic.py: a23031230e47cc9abc25d2cf6f76c4cd0a6814b8bc159dfaa61ae3564b40d240
+    research/general-pq-carry-20260911/controller-uniform/handoffs/r7-global-connection-square-class-astra-20260915.md: c6d72f6bd9c1629866fdc889ce6b14610c203e6741b2fddfd4a3e7d68d26134c
+    research/general-pq-carry-20260911/r6-mixed-moment-gpt-6-astra-pro-20260915-sol.md: eb7ee1882f17726b0e5a67f2da35bf53191dc96bfcc99c2b19e38560a391a3de
+    research/general-pq-carry-20260911/r7-bc-squarefree-gpt-5-6-sol-20260915.md: 8cdf61271d6814ed0bc94677f933f4ea9619dca75af07e7f97fe788fbce5164f
+    research/general-pq-carry-20260911/r7-bc-squarefree-gpt-6-astra-pro-20260915.md: bfdb96f4e59cd32e5959577e16ea0eede2f596f1a2081e403c2ae3671c1ef910
+    research/general-pq-carry-20260911/r7-ggv-global-divisor-connection-gpt-6-astra-pro-20260915.md: 68f9dec435f6315d4197e46b6157caeaf23df40b115b1257e4beaf27d8c901b3
+    research/general-pq-carry-20260911/r7-mixed-origin-rows-astra-20260915-continuation.md: 22e15b9555be8cf4cf0e41188282e2791745881b067fb6ff6928116de2c95fb6
+    research/general-pq-carry-20260911/r7-mixed-origin-rows-astra-20260915.md: a7c113180d58640027e3c8f050cfee0bacdb186996a6b7518579e4cc941f8d70
+  provenance: gate-run
+  result: PASS
+  seconds: 9.77
 t1-python-replays-cluster:
   cap_seconds: 60
   command:
