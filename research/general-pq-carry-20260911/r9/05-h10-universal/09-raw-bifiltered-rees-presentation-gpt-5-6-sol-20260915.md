@@ -1,150 +1,153 @@
-# R9-05: raw bifiltered/Rees presentation with no inherited endpoint gauge
+# R9-05: raw bifiltered/Rees presentation and the required nonlinear defect graph
 
-15 September 2026. GPT-5.6 Sol. **AUTHOR CONSTRUCTION; OPEN for the source-survival theorem.**
+15 September 2026. GPT-5.6 Sol. **AUTHOR CONSTRUCTION; corrected scope; OPEN for source survival.**
 
 Base main: `2eee20e8262c66033c8242ba76061f175d71436d`.
 Worker branch: `worker/r9-05-h10-universal-20260915`.
 
-## 1. Purpose
+## Scope correction
 
-Notes 04 and 07 show that the positive-lag idea becomes unsafe exactly when one represents homogeneous completions by fractional/formal roots and then assigns the resulting remainder an opposite endpoint. This note replaces that operation by a finite bifiltered presentation on the **actual raw marked coefficients**. It is a construction, not an H10 proof.
+The first version correctly built a bifiltered Rees matrix for the **linear** marked Keller system `G -> J(F,G)`, but then incorrectly placed the source-lag coordinates
 
-## 2. Raw finite module
+    L_*=K W+a,  k_*=K mu+1
+
+inside that linear cokernel. Those coordinates belong to the nonlinear binomial defect
+
+    Dcal=G^m-Lambda F^n,
+
+not directly to `G`. This version keeps the valid linear construction and adds the required finite algebraic graph of `Dcal`. No source-lag conclusion is drawn from the linear matrix alone.
+
+## 1. Raw linear Keller system
 
 Fix one marked corner and one H9 branch. Let `A` be the coefficient ring of note 02, retaining every `F` coefficient, root parameter, source mark, nonzero scalar and H9 equation. Let
 
-    V = A^(S_G)                                            (1)
+    V_G=A^(S_G)                                            (1)
 
-be the finite free module on the actual allowed translated `G` monomials. The complete marked Keller system is
+be the finite free module on the actual allowed `G` monomials. The complete marked Keller system is
 
     T(g)=b,
     T=[B_marks ; L_F],                                    (2)
 
-where `L_F` contains every coefficient of `J(F,G)` and
+with
 
     L_F[(p+q-1,i+j-1),(q,j)]
-       +=(p*j-i*q) f_(p,i).                               (3)
+      +=(p*j-i*q)f_(p,i).                                 (3)
 
-No endpoint projection is performed in defining `T`.
+This linear system is exact and retains every row, rank drop, collision and zero stratum.
 
-## 3. Finite-root coordinates are an invertible change of the same variables
+## 2. Two basis-compatible filtrations
 
-Select an H9 nonzero root parameter `beta` and localize only by the already required condition `beta!=0`. Put
+Select an H9 nonzero root `beta` and put `x=u-beta`. For every fixed `t` row,
 
-    x=u-beta.                                              (4)
+    u^r=sum_(k=0)^r binom(r,k) beta^(r-k)x^k              (4)
 
-For a fixed `t` row, conversion between global monomials and Taylor monomials is
+is a triangular basis change with diagonal one. Its inverse is
 
-    u^r=sum_(k=0)^r binom(r,k) beta^(r-k) x^k.            (5)
+    x^k=sum_(r=0)^k binom(k,r)(-beta)^(k-r)u^r.           (5)
 
-The matrix is triangular with diagonal one, hence invertible over `A[beta]`. Thus using Taylor coefficient variables at the selected root is merely a basis change on the SAME raw polynomial coefficient module. No new formal tail or endpoint is introduced.
+Thus finite-root Taylor coordinates are coordinates on the SAME raw polynomial coefficient module.
 
-The inverse is
+For the selected Newton pair `(pN,qN)` define
 
-    x^k=sum_(r=0)^k binom(k,r)(-beta)^(k-r)u^r.           (6)
+    nu(x^k t^j)=qN*k-pN*j.                                (6)
 
-All zero strata are retained.
+For the opposite supporting pair `(Ainf,Binf)` define on global monomials
 
-## 4. Two filtrations on actual polynomials
+    omega(u^r t^j)=Ainf*r-Binf*j.                         (7)
 
-Let `(pN,qN)` be the selected positive Newton pair from note 04. For a Taylor monomial
+Because `x^k` has global degree exactly `k`, a nonzero `k`-jet has opposite degree at least `Ainf*k` before fixed row/deck shifts. No fractional remainder is used.
 
-    x^k t^j
+## 3. Rees matrix for the linear system
 
-define the finite-root weight
+Rewrite every entry of (3), and every mark row, in the Taylor basis without discarding terms. Since all supports are finite, the two filtrations give a finite Rees homogenization
 
-    nu(k,j)=qN*k-pN*j.                                    (7)
+    T_Rees(X,Y),  b_Rees(X,Y).                            (8)
 
-This is exactly its `delta` order under
+One can construct it entrywise by multiplying each monomial term by nonnegative powers of `X,Y` after row/column shifts, or intrinsically as the Rees module of the two finite filtrations.
 
-    x=delta^qN, t=delta^(-pN)z.                           (8)
+The only facts needed here are:
 
-For the opposite support choose the primitive positive `(Ainf,Binf)` of note 04 and define the opposite pole weight of a global monomial
+- `X=Y=1` recovers the exact raw system (2);
+- `X=0` records finite-root leading equations;
+- `Y=0` records opposite highest-degree equations;
+- every cancellation in a specialization comes from an **actual raw G column**.
 
-    u^r t^j
+For the universal nonpositive-lag H10 problem, this linear Rees matrix is a legitimate refinement of the complete stacked system of notes 02/05.
 
-by
+## 4. Source lag requires the nonlinear defect graph
 
-    omega(r,j)=Ainf*r-Binf*j.                             (9)
+Put
 
-Equation (5) shows that `x^k` has global degree exactly `k`; lower terms have strictly smaller opposite weight. Hence a nonzero `k`-jet has an intrinsic opposite degree floor `Ainf*k` before the fixed deck/row shift. This is the elementary uncertainty mechanism behind source lag, now stated on actual polynomials.
+    K=mn-m-n
 
-## 5. Bifiltered expansion of the actual matrix
+and choose the top scalar `Lambda` defining
 
-Rewrite every polynomial entry of (3) in the Taylor basis (4), but do not discard any term. Each matrix entry is then a finite sum
+    Dcal=G^m-Lambda F^n.                                  (9)
 
-    sum_c a_c x^(r_c)                                     (10)
+Because `F,G` have finite marked supports, `Dcal` has a finite explicitly bounded support. Introduce one variable `d_alpha` for every possible coefficient of `Dcal` and impose the finite graph equations
 
-multiplying a source basis monomial in a fixed `t` row. Each summand has an explicit pair of shifts `(Delta nu,Delta omega)`, computed from (7),(9) and the input/output row labels.
+    d_alpha-[monomial_alpha](G^m-Lambda F^n)=0.           (10)
 
-Introduce two bookkeeping variables `X,Y`. Replace each summand by
+Let `V_D` denote this finite defect-coordinate space. The enlarged coordinate ring is the raw marked coefficient ring together with the `d_alpha`, modulo (10). It is nonlinear in `g` but finite and polynomial.
 
-    a_c x^(r_c) X^(Delta nu-nu_min) Y^(omega_max-Delta omega), (11)
+The identity
 
-where `nu_min` is the minimum finite shift occurring in that matrix entry and `omega_max` its maximum opposite shift. The exponents in (11) are nonnegative. Doing this entrywise, with independent row/column shifts if necessary, gives a finite polynomial matrix
+    J(F,Dcal)=m G^(m-1)J(F,G)                             (11)
 
-    T_Rees(X,Y)                                            (12)
+is now an algebraic consequence of (2),(10), not an extra gauge choice.
 
-over a polynomial extension of `A`.
+Apply the same finite-root and opposite filtrations to the defect monomials `x^k t^j` and bifilter the graph equations (10). This gives a finite **Rees graph scheme**
 
-The construction is purely finite because both marked supports are finite.
+    R_defect(X,Y)                                         (12)
 
-- `X=Y=1` recovers the exact raw matrix `T` after the invertible Taylor/global basis changes.
-- `X=0` retains the finite-root leading pieces.
-- `Y=0` retains the opposite highest-degree pieces.
-- Mixed specializations retain only cancellations supplied by **actual raw columns** of `T`.
+coupled to the linear Rees system (8).
 
-One may equivalently define (12) as the Rees module of the two finite filtrations, avoiding a choice of entrywise shifts. The explicit finite matrix description above is enough for computation and minors.
+At `X=Y=1`, equations (8),(10) are exactly the actual marked pair and its actual polynomial defect. No formal root subtraction has been performed, so the opposite endpoint of every defect coefficient is genuine.
 
-## 6. Source vector
+## 5. Correct location of the source-lag arithmetic
 
-Apply the same row shifts/homogenization to the complete affine right side `b`, including
+The source-lag formulas of note 04 concern the associated graded of the nonlinear defect graph (12). At a selected finite root, after the higher homogeneous defect equations are taken in the finite-root associated graded, the first possible sourced defect row has
 
-- every prescribed `Q` source/face mark;
-- every zero residual row;
-- the unique Jacobian source coefficient `-h*kappa*t^(rho-h-1)`.
+    L_*=K W+a,                                            (13)
 
-Call the result `b_Rees(X,Y)`. Then any actual marked solution gives
+and its local source order is
 
-    T_Rees(1,1) g=b_Rees(1,1).                            (13)
-
-Every proposed source-lag obstruction must now be expressed as nonmembership of the appropriate leading class of `b_Rees` in the image of the corresponding specialization of `T_Rees`. No subtraction outside this module is permitted.
-
-## 7. What positive lag becomes
-
-At a surviving H9 source face, the finite-root associated graded (`X=0`) contains the source-preimage problem whose arithmetic location is
-
-    L_*=K W+a,
     k_*=K mu+1.                                           (14)
 
-The deck completion of note 04 converts the protected Taylor order to the global degree floor
+These statements are **not** statements about `coker T_Rees`.
 
-    i_min+h k_*.                                          (15)
+A same-gauge positive-lag proof must instead establish the following survival statement inside the coupled Rees graph:
 
-Positive `Lag` says this degree floor reaches the opposite filtration strictly before the direct opposite source. A rigorous same-gauge proof must therefore show:
+> the finite-root defect source class at `(L_*,k_*)` cannot be killed by any actual higher defect coefficient compatible with graph equations (10) and the actual raw Keller columns (8) before opposite source order `I`.
 
-> the finite-root source preimage class in `coker/gr(T_Rees)` survives every actual higher-column differential up to opposite order `I`.
+If this is proved, positive `Lag=I-R_opp` is contradictory. If it fails, the killing term is an explicit actual coefficient/graph relation and must be retained in the full H10 stack.
 
-If it survives, positive lag is contradictory. If it dies, the killing differential explicitly identifies the actual marked coefficient column that invalidates the one-coordinate argument. Either outcome is useful and cannot be hidden in a formal remainder.
+This survival theorem remains OPEN.
 
-This survival theorem is **not proved here**.
+## 6. Why this fixes the inherited-endpoint problem
 
-## 8. Nonpositive lag and finite termination
+Formal/effective-root normalization can remove higher defect rows locally while creating a remainder whose global polynomial membership is unknown. In (10)--(12) no such remainder exists. Every `d_alpha` is, by definition, an actual coefficient of the actual polynomial `G^m-Lambda F^n`. Hence its Taylor jet and opposite degree are two filtrations of the same polynomial object.
 
-For `Lag<=0`, keep all `S+d` residual rows of note 05. The bifiltered matrix is still finite. Therefore any iterative cancellation analysis terminates after finitely many filtration levels bounded by the number of actual row/column monomials; there is no infinite resonance case list.
+The cost is that the source-lag problem is nonlinear. That is unavoidable: the binomial defect itself is nonlinear in `G`.
 
-On any rank stratum, failure of source survival is recorded by actual minors of a finite specialization of `T_Rees`. Returning to `X=Y=1` gives exactly the augmented-minor/saturation target of note 02. Thus the Rees construction is compatible with rank-drop and collision strata rather than replacing them by a generic field calculation.
+## 7. Nonpositive lag
 
-## 9. Falsifier and next calculation
+For `Lag<=0`, retain the full `S+d` residual rows of note 05 in the linear system (8). The defect graph (12) may be adjoined as additional consequences, but it cannot replace the complete linear source-membership problem.
 
-**Falsifier for the positive-lag route:** an explicit actual raw column/differential of `T_Rees` kills the finite source class before opposite order `I` on an admissible H9 fibre. Such a column is a legitimate counterexample to the one-coordinate mechanism and must be retained in the full stack; it is not a failure of H10 itself.
+All spaces are finite. Therefore any bifiltered cancellation sequence terminates after finitely many actual monomial levels. On surviving rank strata one returns to the augmented-minor/saturation criterion of note 02; no generic fraction-field argument is introduced.
 
-**Next executable calculation:** on the narrow positive-lag conditions
+## 8. Next executable calculation
 
-    d0=0, mu=L, Ainf>K Binf Sslack,                       (16)
+On the narrow positive-lag conditions
 
-write the first two finite-root graded blocks of (12) symbolically, with all allowed deck characters, and classify the actual columns capable of hitting the `(L_*,Kmu+1)` source class. If none exist, the positive-lag subroute closes. If some exist, their equations define the next H9/refinement stratum. No rational Groebner campaign is required.
+    d0=0,
+    mu=L,
+    Ainf>K Binf Sslack,                                  (15)
+
+construct the first two finite-root graded pieces of the **defect graph** (10), not merely of `T`. Classify the actual `d_alpha` with finite weight at or before the source level and compute their opposite weights. The first potential killer of `(L_*,k_*)` then has a concrete graph equation in the literal `F,G` coefficients.
+
+If no killer exists before `I`, the positive-lag subroute closes without PN. If one exists, its vanishing/nonvanishing defines the next exact H9 stratum. For `Lag<=0`, do not truncate: return to the full stack.
 
 ## PERSISTENCE DECISION
 
-**FOLLOW THROUGH on the raw Rees path.** The construction removes the same-gauge ambiguity and makes every possible cancellation an actual finite column. The mission remains OPEN because the source-survival theorem, especially for `Lag<=0`, is not yet proved.
+**FOLLOW THROUGH on the coupled linear-Rees + nonlinear-defect-graph path.** The same-gauge ambiguity is removed, but the source-survival theorem is still open. The correction is substantive: `L_*,k_*` are henceforth used only in the defect graph, never in the linear Keller cokernel by itself.
