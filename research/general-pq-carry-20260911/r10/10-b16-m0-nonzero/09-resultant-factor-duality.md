@@ -109,21 +109,19 @@ Then `A=lambda*A_H` and `B=(3/(8lambda))*B_K`. Substituting these into (3) yield
         -16*lambda^2*A_H
         +(8*lambda/3)*(3*q^2-3*m*q+2*b*s).                (16)
 
-Together with
+Multiplicativity together with (4), (9), and (13) gives exactly
 
-    A_H*B_K = D(s),                                       (17)
+    A_H*B_K = D(s).                                       (17)
 
-up to the already included scalar normalization from (4), equations (16)--(17) are a factor-pair form of the COMPLETE differential row transported to the quartic source cover. More precisely, using (4), (9), and (13) gives exactly
+Equivalently, with
 
-    A_H*B_K = (8/3)*D(s);                                 (18)
+    \widehat B_K=(3/(8lambda))*B_K=B,
 
-if `B_K` is kept with the normalization in (13). Equivalently use
+one has
 
-    \widehat B_K=(3/(8lambda))*B_K=B
+    lambda*A_H*\widehat B_K=A*B=(3/8)D.                  (18)
 
-and then `lambda*A_H*\widehat B_K=(3/8)D`. No normalization ambiguity remains once one of these two conventions is frozen.
-
-For avoidance of doubt, the load-bearing content is (9), (13), and (16); equation (18) is only their scalar bookkeeping and is not used as an independent assertion.
+Thus (16)--(18) are precisely the complete differential row transported to the two degree-`2d` quartic norm factors. No extra scalar normalization is hidden.
 
 ## 5. Marked reciprocal-root moments split between H and K
 
@@ -163,6 +161,7 @@ The source problem can now be stated without the auxiliary polynomials `A` and `
 - `R=q(P)-2xi*C` must split as `HK`, `deg H=deg K=2d`;
 - the two quartic norm polynomials of the factors are exactly `A/lambda` and `(8lambda/3)B`;
 - they obey the first-order differential relation (16);
+- their product is exactly the universal norm `D` by (17);
 - their source norms and marked reciprocal moments are fixed by (12),(14),(19)--(21).
 
 The remaining task is to prove that no such factor split exists for `d>=5`, both paired roots and any `u!=0`. A proof may now attack the factor split itself (composition/monodromy/Padé), or use higher logarithmic derivatives of (16) to obtain a norm relation incompatible with `R=HK`. Generic irreducibility is insufficient: every exceptional reducible `R` must be handled.
