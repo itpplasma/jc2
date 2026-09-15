@@ -5,7 +5,8 @@ Assume exactly R4-6's (H0)-(H3), its reviewed r-collapse and coefficient-root
 inputs, and a datum of its R_b: b>=3, 2<=m<n, gcd(m,n)=1, all zero strata
 retained. This note concerns the polynomial alpha=1 submachine only.
 Terminal full completion emptiness is OPEN; no assertion here closes all e=1.
-Base main e9be8323ed3bb67fe252d08ab8d52ccb5c43e3a8. Continue the existing
+Base main e9be8323ed3bb67fe252d08ab8d52ccb5c43e3a8; checkpoint 3 reconciles
+main 9bb6bfc696543c6b90a19ca5d91aee8d8e787953. Continue the existing
 worker/r4-alpha1-residual-emptiness-gpt-6-astra-pro-20260914 branch.
 
 ## Working packet
@@ -156,9 +157,51 @@ independent lower modes are precisely outside the asserted subclass.
 The local equation Y^N=T+h v^C DOES have algebraic/formal solutions;
 Theorem 2 excludes their rationality, not their existence.
 
+## 4. The missing deformations: the entire e=1 polynomial tangent kernel
+
+**Theorem 3.** For every e=1 face pair, put s=b-2=a+c-1 and
+J(F0,G0)=chi r^s, chi!=0. Necessarily c>=a. Its polynomial infinitesimal
+Jacobian-zero deformations are EXACTLY
+
+    delta F={F0,H}/(chi r^s), delta G={G0,H}/(chi r^s),
+    H in C[F0]+r^c C[r,v],                                (7)
+
+with H unique modulo constants. For completion tangents intersect these
+pairs with the explicit coefficient bounds (8.1); no boundedness of H
+or omission of kernel constants is assumed in (7).
+
+*Proof.* The face formulas give F0=r^a v U(r^Q v^R),
+G0=r^c V(r^Q v^R), with U(0)V(0)!=0. Polynomiality of the two quotients
+in (7) holds for H=p(F0), and for H divisible by r^c: their minimum
+r orders are a+c-1 and 2c-1>=a+c-1 respectively.
+Conversely suppose {F0,H} is divisible by r^s. If the smallest r index
+u<c of H has coefficient h(v), the coefficient of r^(a+u-1) in this
+bracket is U(0)(a v h'-u h). It must vanish. Thus u=a j for an integer
+j>=0 and h(v)=d v^j. Subtract d U(0)^(-j) F0^j; this raises the smallest
+r index without spoiling divisibility. Finitely many repetitions remove
+all indices less than c. Hence H is in the displayed sum, which also
+ensures divisibility of {G0,H}. No middle face coefficient was used.
+
+Finally a polynomial pair with delta J=0 makes the polynomial one-form
+omega=delta F dG0-delta G dF0 closed. It has a polynomial primitive H:
+integrate omega_r(r,0) in r and then omega_v(r,v) in v; closedness checks
+both derivatives. Solving the two derivative equations for delta F and
+delta G gives (7). Conversely d omega=0 proves delta J=0. QED.
+
+The concrete H=r^c gives delta F=-(c/chi)r^(-a)F0_v and the analogous
+delta G. Both are polynomial, have r degrees <=m-a,n-a and v degrees
+<=bm-1,bn-1. Their coefficient deficit is Pm>0, so they respect all the
+lower bounds in (8.1) as well as its fixed top rows. This deformation is
+not fixed-t profile transport: at fixed t, H_v=-bc r^c/v!=0, whereas
+for a pure Z variation in (3), omega_v=delta F G0_v-delta G F0_v=0.
+It is an explicit bounded tangent outside Theorem 2's subclass at EVERY
+e=1 label. Theorem 1 therefore cannot be used as a false bridge to full
+completion emptiness. A tangent is not asserted to integrate to a full
+polynomial solution; the checker also tests this distinction.
+
 ## First gap
 
-Theorems 1 and 2 have complete author proofs. Full completion emptiness
+Theorems 1-3 have complete author proofs. Full completion emptiness
 is still OPEN: an arbitrary solution need not be a fixed-t, fixed-profile
 transport. No e=1 label family has been excluded in its entirety here.
 
@@ -179,7 +222,8 @@ prediction failed. An initial checker expanded a large unreduced rational
 expression and was killed at the 60-second cap; a diagnostic was killed
 at 15 seconds. Reducing the independent variation oracle to powers 2,3
 and cancelling before expansion repaired this implementation cost.
-Checkpoint 2: 384 exact checks, 1.580 seconds; the direct antiderivative,
-source contacts of multiplicity b-1, all squarefree-factor multiplicities,
-and the source/profile chain rule match their predictions.
+Checkpoint 2: 384 exact checks, 1.580 seconds; all source-primitive and
+root-multiplicity predictions pass.
+Checkpoint 3: 397 exact checks, 1.938 seconds; the full e=1 tangent kernel,
+its off-subclass bounded direction and its nonzero second-order defect pass.
 No repository-wide gate or independent referee pass is claimed.

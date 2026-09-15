@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""R6-6 exact checks, checkpoints 1-2.
+"""R6-6 exact checks, checkpoints 1-3.
 Predictions, recorded before execution:
 (1) Direct profile linearizations have only the scaling kernel at both b=3
     roots, for j=1,2,3,4,5,11; fixed x_K removes that kernel.
@@ -70,6 +70,8 @@ def test_profiles() -> None:
     da,db,dc,dd,de = s.symbols('da db dc dd de')
     dA = da*u+db*u**2
     dB = dc*u+dd*u**2+de*u**3
+    # Multiplicative first variation of A^n/B^m, evaluated with integer
+    # powers independently of the rational expression used in the proof.
     RR = ((A+eps*dA)**2/(B+eps*dB)**3)
     direct = s.diff(RR,eps).subs(eps,0)/(A**2/B**3)
     check('rational-map variation identity', zero(direct-(2*dA*B-3*A*dB)/(A*B)))
@@ -99,9 +101,11 @@ def test_transport() -> None:
     for b in range(3,11):
         C=b*(b-1)-1
         for alpha in (0,1):
+            # t=-(1+alpha) makes v=1 a simple root of W.
             tau=-(1+alpha)
             W=1+v**b*(v+alpha)/tau
             source=s.Poly(s.expand(W**(b-2)),v)
+            # Direct termwise antiderivative of -C v^(-C-1) source.
             integrated=s.S.Zero
             for (i,),coefficient in source.terms():
                 exponent=i-C-1
@@ -116,6 +120,7 @@ def test_transport() -> None:
             check(f'primitive degree and constant b={b} alpha={alpha}', s.degree(T,v)==C-1 and T.subs(v,0)==1)
             check(f'source squarefree b={b} alpha={alpha}', s.gcd(s.Poly(W,v),s.Poly(s.diff(W,v),v)).degree()==0)
             S=s.Poly(T-T.subs(v,1)*v**C,v)
+            # Independent repeated differentiation at the tuned root.
             deriv=S
             multiplicity=0
             while deriv.eval(1)==0:
@@ -127,6 +132,8 @@ def test_transport() -> None:
             for N in s.divisors(C):
                 if N>1:
                     check(f'Kummer denominator b={b} alpha={alpha} N={N}', gcd(N,multiplicity)==1)
+    # The chain-rule oracle uses the actual two b=3 profiles and differentiates
+    # in independent t,z coordinates, rather than the integrated formula.
     z=s.symbols('z')
     for x in (s.Rational(1,5),s.Rational(2,5)):
         A=1+u+x*u**2
@@ -134,12 +141,49 @@ def test_transport() -> None:
         B=sum(cc[i]*u**i for i in range(4))
         gamma=25*cc[5]
         check(f'profile transport chain rule {x}', zero(jac(t**5*A.subs(u,z),t**7*B.subs(u,z),t,z)+gamma*t**11*z**4))
+    # Removing the full-source correction must restore a rational face.
     check('homogeneous-source hostile control', zero(5*1-v*s.diff(s.S.One,v)-5))
+
+def test_kernel() -> None:
+    # Prediction: the direct divisibility test for monomial core faces
+    # matches C[F]+r^c R; H=r^c gives a bounded, off-profile tangent.
+    cases=0
+    for a in range(1,5):
+        for c in range(a,7):
+            F,G=r**a*v,r**c
+            power=a+c-1
+            for i in range(c+2):
+                for h in range(5):
+                    H=r**i*v**h
+                    pf=s.Poly(jac(F,H),r,v)
+                    pg=s.Poly(jac(G,H),r,v)
+                    actual=all(ir>=power for (ir,_),coeff in pf.terms() if coeff) and all(ir>=power for (ir,_),coeff in pg.terms() if coeff)
+                    expected=(i>=c or i==a*h)
+                    if actual != expected:
+                        raise AssertionError(f'FAIL kernel core {(a,c,i,h)}')
+                    cases+=1
+    check(f'independent core kernel enumeration ({cases} monomials)', True)
+    for x in (s.Rational(1,5),s.Rational(2,5)):
+        A=1+u+x*u**2
+        coeff=binomial_coefficients(A,s.Rational(7,5),5)
+        F=r**5*v**15+r**3*v**8+x*r*v
+        G=sum(coeff[h]*r**(7-2*h)*v**(3*(7-2*h)-h) for h in range(4))
+        J=jac(F,G)
+        H=r
+        dF=s.cancel(jac(F,H)/J)
+        dG=s.cancel(jac(G,H)/J)
+        check(f'kernel polynomiality {x}', dF.is_polynomial(r,v) and dG.is_polynomial(r,v))
+        check(f'kernel variation {x}', zero(jac(dF,G)+jac(F,dG)))
+        check(f'kernel upper bounds {x}', s.degree(dF,r)<5 and s.degree(dG,r)<7 and s.degree(dF,v)<15 and s.degree(dG,v)<21)
+        check(f'kernel positive deficit {x}', all(5-7*i+2*h==5 for (i,h),_ in s.Poly(dF,r,v).terms()) and all(7-7*i+2*h==5 for (i,h),_ in s.Poly(dG,r,v).terms()))
+        check(f'kernel outside fixed-t transport {x}', not zero(s.diff(H,v)-3*r/v*s.diff(H,r)))
+        check(f'linear tangent is not full affine-line solution {x}', not zero(jac(dF,dG)))
 
 if __name__ == '__main__':
     test_profiles()
     test_controls()
     test_transport()
+    test_kernel()
     elapsed=time.monotonic()-start
     check('under 60 seconds', elapsed < 60)
     print(f'PASS {count} exact checks in {elapsed:.3f}s; no Groebner bases')
