@@ -564,6 +564,14 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     finish alone (the grading face R w is exactly the open question);
     the uniform theorem is Koszul exactness of the rows below the socle
     weight (round-7 addendum).
+    T9 (15 Sep 22:00, t9-resj-variable-powers-monomial-dichotomy-froeberg):
+    the MONOMIAL DICHOTOMY (no monomial of weight <= s(d) in I_d, every
+    element of weight > s(d) in it; exact at d <= 7), every variable
+    power enters exactly above the socle, and the Hilbert function is
+    the truncated Froeberg series STEPWISE at d = 4..9: the first d-1
+    rows R_(2d..3d-2) form a regular sequence and each later row has
+    maximal rank. The uniform B16 theorem is therefore exactly
+    (CI_d) + (MR_d) for every d >= 4 (round-7 addendum 3).
     T9 (evening, t9-route-b-sector-cas-fixed-d): by char-0 msolve both
     open sectors are EMPTY at every fixed d computed (c = 0: d = 5..8
     at m = 0, d = 5..7 at m != 0; bc != 0: d = 3..7 both strata, d = 8
@@ -955,6 +963,14 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     must be empty on each (R4.9) family. Its emptiness is OPEN (nothing
     computed); the every-corner version is unsupported. Round-7 prompt
     R7-5; the T9 probes (2,5), (2,7), (3,7) are the calibration.
+    T9 (15 Sep 21:00, t9-h10-r49-family-probe-systems): the three
+    (R4.10) probe systems are built and exported (after exact linear
+    elimination 1894/3602, 3511/6030, 3907/7583 variables/generators);
+    msolve 0.10.1 cannot parse them (int32 exponent index overflows
+    above 2^31 terms x variables; found and measured by the helper),
+    so only the (2,5) edge system is running (acluster 21750745/47,
+    scluster 2751308, 12 h); the corners need a 64-bit msolve build or
+    another engine (next T9 item).
     Status (chris, 15 Sep 14:00): the worker's tip 8f7ae15 ("uniform
     H5 exclusion outside two degree families", a connector checkpoint
     without checker) reviewed FAIL by Opus (18-check oracle): the only

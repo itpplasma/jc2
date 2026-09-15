@@ -1349,6 +1349,18 @@ t9-ggv-ode-fixed-degree-certificates:
   provenance: gate-run
   result: PASS
   seconds: 16.53
+t9-h10-r49-family-probe-systems:
+  cap_seconds: 300
+  command:
+  - python3 check_t9_h10_exceptional_systems.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_t9_h10_exceptional_systems.py: f01d2e4a153b8f842faf9114edcc2780ab449a939975c1705bb400957b1320c1
+    research/general-pq-carry-20260911/controller-uniform/cas-pipeline/h10_exceptional_systems.py: 197bf787ba7988b4b7fb98a4fb1288ed33497fa60e48cb250f7f51c79ef38803
+    research/general-pq-carry-20260911/t9-h10-exceptional-systems-20260915.md: 4360fb672e957d71952f6abec73ff7eb4babdc70fb2387ac17f20fb544f17376
+  provenance: gate-run
+  result: PASS
+  seconds: 31.01
 t9-h5-order27-finite-system:
   cap_seconds: 300
   command:
@@ -1402,11 +1414,23 @@ t9-resj-ideal-primary-socle-weights:
   date: '2026-09-15'
   files:
     research/general-pq-carry-20260911/check_t9_resj_module_membership.py: 68ed7ca809121a172d53bf9b4c9a1ca15eba01cd12ffb462926ed86e2a74c960
-    research/general-pq-carry-20260911/t9-resj-module-membership-20260915.md: ce67c5dab4455cc9a6c19eb3606f656e834be7b43e27fc6d3f74bc9d496c38c2
+    research/general-pq-carry-20260911/t9-resj-module-membership-20260915.md: fc1e632137d4957e55ac6984749f85e0751fc4b73811b32bed7252ace9d87bd1
     research/general-pq-carry-20260911/t9_resj_cluster_job.py: c6e0a7eb7caed856d2127a192c5df61004d03006d94d369f908b878c97bdf609
   provenance: gate-run
   result: PASS
-  seconds: 24.88
+  seconds: 21.72
+t9-resj-variable-powers-monomial-dichotomy-froeberg:
+  cap_seconds: 300
+  command:
+  - python3 check_t9_resj_variable_powers.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_t9_resj_variable_powers.py: fe71758c4f74071c85464a439420e9d3e5e64ea52bdd1313c71ae8758bff5ea9
+    research/general-pq-carry-20260911/t9-resj-variable-powers-20260915.md: e6a0990e3672141e55b45faa3e1b68a406f645b572512e159b57551db391aa78
+    research/general-pq-carry-20260911/t9_resj_vp_cluster_job.py: 9f2f8137e2ed07890242d80e500b23e27c2a87036495c86e616476efa4b3cc71
+  provenance: gate-run
+  result: PASS
+  seconds: 43.81
 t9-route-b-sector-cas-fixed-d:
   cap_seconds: 300
   command:
