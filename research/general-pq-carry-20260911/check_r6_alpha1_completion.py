@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""R6-6 exact checks, checkpoint 1.
+"""R6-6 exact checks, checkpoints 1-2.
 Predictions, recorded before execution:
 (1) Direct profile linearizations have only the scaling kernel at both b=3
     roots, for j=1,2,3,4,5,11; fixed x_K removes that kernel.
@@ -70,8 +70,6 @@ def test_profiles() -> None:
     da,db,dc,dd,de = s.symbols('da db dc dd de')
     dA = da*u+db*u**2
     dB = dc*u+dd*u**2+de*u**3
-    # Multiplicative first variation of A^n/B^m, evaluated with integer
-    # powers independently of the rational expression used in the proof.
     RR = ((A+eps*dA)**2/(B+eps*dB)**3)
     direct = s.diff(RR,eps).subs(eps,0)/(A**2/B**3)
     check('rational-map variation identity', zero(direct-(2*dA*B-3*A*dB)/(A*B)))
@@ -94,9 +92,54 @@ def test_controls() -> None:
     check('Jacobian-zero composition control', zero(jac(H**2,H**3)))
     check('automorphism control', zero(jac(H,v+H**2)-1))
 
+def test_transport() -> None:
+    # Predictions recorded before execution: the coefficientwise primitive
+    # equals independent integration; every tuned source-contact root has
+    # multiplicity b-1; every factor multiplicity is 1 or b-1, alpha=0,1.
+    for b in range(3,11):
+        C=b*(b-1)-1
+        for alpha in (0,1):
+            tau=-(1+alpha)
+            W=1+v**b*(v+alpha)/tau
+            source=s.Poly(s.expand(W**(b-2)),v)
+            integrated=s.S.Zero
+            for (i,),coefficient in source.terms():
+                exponent=i-C-1
+                check(f'no logarithmic primitive b={b} alpha={alpha} term={i}', exponent != -1)
+                integrated += -C*coefficient*s.Rational(1,exponent+1)*v**(exponent+1)
+            T=s.expand(v**C*integrated)
+            explicit=sum(s.binomial(b-2,k)*s.binomial(k,ell)*s.Rational(1,tau)**k
+                         *alpha**(k-ell)*s.Rational(C,C-b*k-ell)*v**(b*k+ell)
+                         for k in range(b-1) for ell in range(k+1))
+            check(f'independent primitive b={b} alpha={alpha}', zero(T-explicit))
+            check(f'primitive equation b={b} alpha={alpha}', zero(C*T-v*s.diff(T,v)-C*source.as_expr()))
+            check(f'primitive degree and constant b={b} alpha={alpha}', s.degree(T,v)==C-1 and T.subs(v,0)==1)
+            check(f'source squarefree b={b} alpha={alpha}', s.gcd(s.Poly(W,v),s.Poly(s.diff(W,v),v)).degree()==0)
+            S=s.Poly(T-T.subs(v,1)*v**C,v)
+            deriv=S
+            multiplicity=0
+            while deriv.eval(1)==0:
+                multiplicity+=1
+                deriv=deriv.diff()
+            check(f'contact multiplicity b={b} alpha={alpha}', multiplicity==b-1)
+            factor_multiplicities=[power for _,power in s.sqf_list(S)[1]]
+            check(f'all factor multiplicities b={b} alpha={alpha}', all(power in (1,b-1) for power in factor_multiplicities))
+            for N in s.divisors(C):
+                if N>1:
+                    check(f'Kummer denominator b={b} alpha={alpha} N={N}', gcd(N,multiplicity)==1)
+    z=s.symbols('z')
+    for x in (s.Rational(1,5),s.Rational(2,5)):
+        A=1+u+x*u**2
+        cc=binomial_coefficients(A,s.Rational(7,5),5)
+        B=sum(cc[i]*u**i for i in range(4))
+        gamma=25*cc[5]
+        check(f'profile transport chain rule {x}', zero(jac(t**5*A.subs(u,z),t**7*B.subs(u,z),t,z)+gamma*t**11*z**4))
+    check('homogeneous-source hostile control', zero(5*1-v*s.diff(s.S.One,v)-5))
+
 if __name__ == '__main__':
     test_profiles()
     test_controls()
+    test_transport()
     elapsed=time.monotonic()-start
     check('under 60 seconds', elapsed < 60)
     print(f'PASS {count} exact checks in {elapsed:.3f}s; no Groebner bases')

@@ -80,11 +80,87 @@ space at every point: each local ring is a field (Nakayama applied to
 its maximal ideal), so it is reduced and zero dimensional, hence finite.
 This is not a claim that any such finite scheme is empty. QED.
 
+## 3. Full-source primitive and a uniform empty completion subclass
+
+The subclass is explicit: after optional constant translations of F,G,
+keep t=epsilon r v^b EXACTLY, and ask for a single algebraic Z over
+C(t,v) such that
+
+    Fhat=t^m A(Z), Ghat=t^n B(Z),                           (3)
+
+where A,B are the fixed leading profile (1). Z is NOT required rational,
+monomial, or independent of t. No integration constant is set to zero.
+This is a subclass of completions at every label, not a whole label family.
+Rigidity in Theorem 1 does NOT put arbitrary completions into (3).
+
+**Theorem 2 (uniform transport exclusion).** At every label, for every
+profile, every alpha in C and every nonzero epsilon, no rational Fhat,Ghat
+of the form (3) satisfy (2). Thus this subclass of (8.1)-(8.2) is empty
+for all b,Q and both e, with all middle-zero and endpoint strata retained.
+In fact, the complete source forces Z to have algebraic degree N over
+E(v), E=the algebraic closure of C(t), while either rational coordinate
+in (3) would force its degree to be at most K or L, each less than N.
+
+*Proof.* By direct differentiation, including Z_t (which cancels),
+
+    J_(t,v)(t^m A(Z),t^n B(Z))
+       =-gamma t^(m+n-1) Z^(N-1) Z_v.
+
+Use eta=P gamma, PN=C and m+n=NQ+b-1. With
+Y=t^Q v^P Z, S=Y^N and W=1+(epsilon/t)v^b(v+alpha), equation (2) becomes
+
+    C S-v S_v=C W^(b-2).                                  (4)
+
+Over E, all algebraic solutions of (4) have the form
+
+    S=T+h v^C, h in E,
+    T=sum_(k=0)^(b-2) sum_(ell=0)^k binom(b-2,k) binom(k,ell)
+       (epsilon/t)^k alpha^(k-ell)
+       C/(C-bk-ell) v^(bk+ell).                            (5)
+
+Indeed the displayed T solves (4) coefficient by coefficient. Every
+denominator is positive: bk+ell <= (b+1)(b-2)=C-1. The difference divided
+by v^C has zero v derivative. Constants in an algebraic extension of E(v)
+are E: differentiating the monic minimal polynomial of a constant shows
+all its coefficients have zero derivative, since the differentiated
+polynomial has smaller degree; algebraic closedness of E finishes this.
+Thus (5) retains even integration constants algebraic in t, not just C(t).
+T(0)=1 and its degree is C-1 with coefficient C(epsilon/t)^(b-2).
+Consequently S is a nonconstant polynomial, of degree C-1 or C.
+
+The polynomial W is squarefree over E. Its derivative is proportional to
+v^(b-1)((b+1)v+b alpha). Neither candidate common root is a root of W:
+W(0)=1, and substituting -b alpha/(b+1) gives 1+constant/t, nonzero
+because t is transcendental. This also covers alpha=0.
+Let xi be ANY root of S. It is nonzero because S(0)=1. If its multiplicity
+is s, the left side of (4) has order s-1 at xi. Squarefreeness of W gives
+
+    s=1 or s=b-1.                                        (6)
+
+Since N | C and gcd(C,b-1)=1, gcd(s,N)=1 in either case. In the local
+parameter q=v-xi, write S=q^s U with U a unit. A formal N-th root of U
+exists over E. Hence a root Y of Y^N=S has valuation s/N in an algebraic
+extension of E((q)). The powers 1,Y,...,Y^(N-1) are linearly independent
+over E((q)): their valuations modulo Z are all different, so no nonzero
+linear combination can cancel its uniquely smallest valuation. Therefore
+[E(v,Y):E(v)]=N (the upper bound is Y^N-S). Z differs from Y by the
+nonzero rational factor t^(-Q)v^(-P), so it has the same degree.
+But A(Z)=Fhat/t^m would give a nonzero polynomial of degree K<N for Z
+over E(v), a contradiction; B gives the independent bound L<N. QED.
+
+This is stronger than ruling out zero lower modes or setting h=0: it
+allows arbitrary algebraic profile transport and every h, but fixes the
+common monomial coordinate t. It supplies NO argument that a general
+pair keeps that coordinate. Positive-weight deformations of t and
+independent lower modes are precisely outside the asserted subclass.
+The local equation Y^N=T+h v^C DOES have algebraic/formal solutions;
+Theorem 2 excludes their rationality, not their existence.
+
 ## First gap
 
-Theorem 1 has a complete author proof. The full-source completion is not
-proved rigid by it. The next checkpoint tests fixed-t, fixed-profile
-transport with ALL its integration constants, rather than only the face.
+Theorems 1 and 2 have complete author proofs. Full completion emptiness
+is still OPEN: an arbitrary solution need not be a fixed-t, fixed-profile
+transport. No e=1 label family has been excluded in its entirety here.
 
 ## Controls
 
@@ -103,4 +179,7 @@ prediction failed. An initial checker expanded a large unreduced rational
 expression and was killed at the 60-second cap; a diagnostic was killed
 at 15 seconds. Reducing the independent variation oracle to powers 2,3
 and cancelling before expansion repaired this implementation cost.
+Checkpoint 2: 384 exact checks, 1.580 seconds; the direct antiderivative,
+source contacts of multiplicity b-1, all squarefree-factor multiplicities,
+and the source/profile chain rule match their predictions.
 No repository-wide gate or independent referee pass is claimed.
