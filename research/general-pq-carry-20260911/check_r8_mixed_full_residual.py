@@ -4,6 +4,11 @@ Predictions frozen before execution:
   exact perturbation identity, E4=m^2(eta^2+5*b*tau2-m^2*tau3/2);
   first mismatches (4),(5) with nonzero coefficients; q2=0 stays a stratum;
   both homogeneous leading-root controls and the d=3 family survive.
+Section-2 predictions frozen before its run:
+  degree-11 CRT controls have first E row L+3 (m=0), L+2 (m!=0);
+  a repaired degree-48 y^6 row fails at y^7 with -281664/125;
+  full-polynomial CRT controls retain both m strata and every root type.
+The finite-field controls are not characteristic-zero emptiness decisions.
 The E oracle is always constructed from the original square definition.
 Finite k,L,d checks are regressions, not proofs of uniform quantifiers.
 """
@@ -89,6 +94,7 @@ for k in [2,3]:
     sq=trunc(4*bv*(V*(1-2*y*Ts)-y),stop)
     lead=sq.coeff(y,2*k)
     zero('formal square leading '+str(k),lead+2*bv*(4*k-3)*3/k)
+    # E depends only on q^2 at m=0, so direct substitution of sq is exact.
     AA=bv*V
     direct=6*(AA-sq/4-bv*y/6)**2-4*y*AA*s.diff(AA,y)-6*(-bv*y/6)**2+bv*y*sq
     check('formal full E prefix '+str(k),first(s.expand(direct))>=stop)
@@ -111,5 +117,112 @@ zero('Abhyankar out-of-class identity',jac(CC,DD)-CC)
 P=x+y**3; Q=y+P**2
 zero('triangular out-of-class identity',jac(P,Q)-1)
 zero('Jacobian-zero composition',jac((x+y)**2,(x+y)**3))
+# Appended exact finite-field calibrations of the CRT construction.
+# These are CONTROL checks, not characteristic-zero ideal decisions.
+FP_CASES = [
+ dict(p=313,theta=185,beta=241,b=187,t=1,roots=[248,224,77],m=11,eta0=142,eta=10,v0=[123,23,50],v=[126,112,37]),
+ dict(p=3727,theta=141,beta=125,b=3353,t=1,roots=[1116,674,398],m=3,eta0=691,eta=1647,v0=[1190,1374,1064],v=[1080,558,1820]),
+]
+
+def fp_control(data, nonzero_m, L):
+    p=data['p']; inv=lambda a:pow(int(a)%p,-1,p)
+    pol=lambda expr:s.Poly(expr,y,modulus=p)
+    yy=pol(y); one=pol(1)
+    th,be,bb,tt=[data[k] for k in ('theta','beta','b','t')]
+    mm=data['m'] if nonzero_m else 0
+    et=data['eta'] if nonzero_m else data['eta0']
+    vv=data['v'] if nonzero_m else data['v0']
+    P=(yy-one)**2*(yy-pol(be)); D=P-2*th*yy**3
+    pole2=th*inv(1-be)%p
+    rr=(mm-(th+1)*tt)*inv(pole2)%p
+    def original(aa,qq,bv,mv):
+        B=qq*(mv*inv(4))-yy*(bv*inv(6))
+        return 6*(aa-qq**2*inv(4)+B)**2-4*yy*aa*aa.diff()-6*B**2+bv*yy*qq**2
+    def reconstructed_jet(qq, row):
+        mod=yy**(row+1)
+        return ((qq**2-2*mm*qq+4*bb*yy)*P*s.invert(D,mod)*inv(4)).rem(mod)
+    # Obtain the comparison germ from ORIGINAL E rows, not transfer formulas.
+    germ=pol(mm)+et*yy**2
+    for n in range(3,L+1):
+        row=n+2 if nonzero_m else n+3
+        value=int(original(reconstructed_jet(germ,row),germ,bb,mm).nth(row))%p
+        test=germ+yy**n
+        value1=int(original(reconstructed_jet(test,row),test,bb,mm).nth(row))%p
+        multiplier=(value1-value)%p
+        check('nonzero CRT germ pivot '+str((p,nonzero_m,L,n)),multiplier!=0)
+        germ+=((-value*inv(multiplier))%p)*yy**n
+    moduli=[yy**L,(yy-one)**3,yy-pol(be),D]
+    vpoly=pol(0)
+    for i,rho in enumerate(data['roots']):
+        piece=pol(vv[i])
+        for j,other in enumerate(data['roots']):
+            if i!=j:piece*= (yy-pol(other))*inv(rho-other)
+        vpoly+=piece
+    check('CRT root square '+str((p,nonzero_m,L)),(vpoly**2-pol(mm*mm)+4*bb*yy).rem(D).is_zero)
+    values=[germ.rem(yy**L),tt*(yy-one)+(rr*inv(2))*(yy-one)**2,pol(0),pol(mm)+vpoly]
+    modulus=one
+    for md in moduli:modulus*=md
+    star=pol(0)
+    for md,val in zip(moduli,values):
+        co=modulus.exquo(md)
+        star+=val*co*s.invert(co,md)
+    star=star.rem(modulus)
+    for i,(md,val) in enumerate(zip(moduli,values)):
+        check('CRT defining congruence '+str((p,nonzero_m,L,i)),(star-val).rem(md).is_zero)
+    # L=3: original fixed-b pencil, d=11, first varying row 6 or 5.
+    # L=4: degree-11 borderline scaled pencil, row 6 or 5 now vanishes.
+    row=L+2 if nonzero_m else L+3
+    chosen=None
+    for par in range(1,30):
+        if L==3:
+            qq=star+modulus*(yy*inv(D.LC())+pol(par))
+            bv,mv=bb,mm
+            compare=germ
+        else:
+            qq=par*star+modulus*inv(D.LC())
+            bv,mv=par*par*bb%p,par*mm%p
+            compare=par*germ
+        cpoly=qq**2-2*mv*qq+4*bv*yy
+        quotient,rem=cpoly.div(D)
+        if not rem.is_zero:raise AssertionError('CRT polynomiality failed')
+        aa=quotient*P*inv(4)
+        ee=original(aa,qq,bv,mv)
+        bare=qq if nonzero_m else qq.exquo(yy**2)
+        if s.gcd(bare,bare.diff()).degree()!=0 or int(ee.nth(row))%p==0:continue
+        chosen=(par,qq,aa,ee,bv,mv,compare);break
+    check('nondegenerate CRT member '+str((p,nonzero_m,L)),chosen is not None)
+    par,qq,aa,ee,bv,mv,compare=chosen
+    prefix=f'CRT d11 p={p} m={int(nonzero_m)} L={L}'
+    check(prefix+' monic degrees',qq.degree()==11 and int(qq.LC())%p==1 and aa.degree()==22)
+    check(prefix+' leading root',(3*th*th-11)%p==0)
+    check(prefix+' IC',(4*int(aa.nth(0))+mv*mv)%p==0 and (int(aa.nth(1))-bv)%p==0 and int(aa.nth(2))%p==0 and (int(qq.nth(0))-mv)%p==0 and int(qq.nth(1))%p==0)
+    check(prefix+' source jet',(qq-compare).rem(yy**L).is_zero)
+    check(prefix+' contact',(int(qq.eval(1))%p==0 and int(qq.diff().eval(1))%p!=0 and int(aa.eval(1))%p==0 and int(aa.diff().eval(1))%p==0 and int(aa.diff().diff().eval(1))%p!=0))
+    check(prefix+' simple A',(int(qq.eval(be))%p==0 and int(aa.eval(be))%p==0 and (2*int(aa.diff().eval(be))+bv)%p==0))
+    regular=qq.exquo((yy-one)*(yy-pol(be)))
+    if not nonzero_m:regular=regular.exquo(yy**2)
+    check(prefix+' all other roots regular',s.gcd(aa,regular).degree()==0 and regular.degree()>=2)
+    check(prefix+' all earlier E rows',all(int(ee.nth(i))%p==0 for i in range(row)))
+    check(prefix+' first nonzero E row',int(ee.nth(row))%p!=0)
+    epsilon=int((qq-compare).nth(L))%p
+    eta_cmp=et if L==3 else par*et%p
+    predicted=mv*mv*(L+2)*eta_cmp*epsilon*inv(2)%p if nonzero_m else -2*bv*(L+2)*eta_cmp*epsilon%p
+    check(prefix+' transfer coefficient',(int(ee.nth(row))-predicted)%p==0)
+    print('CONTROL',prefix,'parameter',par,'first E coefficient',int(ee.nth(row))%p)
+
+for _case in FP_CASES:
+    for _mm in [False,True]:
+        for _L in [3,4]:fp_control(_case,_mm,_L)
+
+# Degree-48 R5 control and a repaired y^6 row, from the ORIGINAL square.
+TT=4*y**2/((y-1)**2*(y+1))
+bv=s.Integer(-3); et=2*s.sqrt(15)
+for q3,expected_row,expected in [(s.Integer(0),6,s.Integer(-1008)),(28*s.sqrt(15)/25,7,-s.Rational(281664,125))]:
+    qq=et*y**2+q3*y**3 # q4=0; higher terms cannot affect these rows.
+    aa=trunc((qq**2+4*bv*y)/(4*(1-2*y*TT)),9)
+    ee=E(aa,qq,bv,s.Integer(0))
+    check('d48 first row '+str(expected_row),first(ee)==expected_row)
+    zero('d48 exact coefficient '+str(expected_row),ee.coeff(y,expected_row)-expected)
+
 signal.alarm(0)
 print(f'{COUNT} PASS, 0 FAIL; {time.perf_counter()-START:.3f} s')

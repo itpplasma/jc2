@@ -24,6 +24,8 @@ CHECK: check_r8_mixed_full_residual.py, original-square oracle, <60 s.
 
 Base: main 5d318ba7f4a2e9122596464bc1573449ae78a9a3. Branch:
 worker/r8-mixed-full-residual-gpt-6-astra-pro-20260916.
+Reconciled main 6b6dafcc3baa6173eafed4ac63af519394ca773e before section 2;
+its new r7-route-b-lanes-opus.md review confirms the inherited R7 row scope.
 References are relative to research/general-pq-carry-20260911/.
 [C1] r3-resj-uniform-astra-c1-20260914.md, Theorem 3.1, equations (7)-(9);
 review controller-uniform/reviews/r3-resj-uniform-astra-b-r4-opus.md.
@@ -121,11 +123,182 @@ rows therefore determine every coefficient uniquely and all rows vanish.
 If the right side of (7) is zero, this recursion is not invertible; no
 nonexistence conclusion is made for that zero stratum. QED.
 
+## 2. CRT controls can postpone the full-residual failure
+
+The following theorem concerns RELAXATIONS, not GGV solutions. It sharpens
+[R6] Theorem 2 by imposing arbitrarily many actual E rows at the origin.
+It does not reprove that theorem's contact or squarefree-D calculations.
+
+**Theorem 4 (delayed CRT families).** Fix integers L>=3 and d>=L+8.
+For EACH theta with 3theta^2=d and each sigma with sigma^2=theta, put
+
+ beta=1/(1+sigma), P=(y-1)^2(y-beta),
+ D=P-2theta y^3, T=theta y^2/P, tau_i=[y^i]T.           (8)
+
+For m=0 take any b!=0. For m!=0 take any b,m!=0 satisfying the explicit
+nondegeneracy m^2 tau_3/2-5b tau_2!=0. There are one-parameter families
+with q monic of degree d, A polynomial of degree 2d, both leading roots,
+all normalized IC, complete contact principal parts at 1, residue 1 at
+beta, and only regular noncontacts elsewhere, such that GENERICALLY
+
+ m=0:   E=gamma_lambda y^(L+3)+O(y^(L+4)),
+ m!=0:  E=gamma_lambda y^(L+2)+O(y^(L+3)),              (9)
+
+with gamma_lambda a nonconstant affine function. Every earlier full
+E row vanishes identically in lambda. For all but finitely many lambda,
+q/y^2 (m=0) or q (m!=0) is squarefree, giving respectively d-4 or d-2
+regular nonzero locations. NO lambda is a full solution E=0.
+
+Proof. The calculations of [R6] Theorem 2 give: beta!=0,1; D is squarefree
+and coprime to y(y-1)(y-beta); Res_beta T=1. At 1 its double-pole coefficient
+is t2=theta/(1-beta), and its residue is theta-1. These assertions hold
+for both square roots sigma and both theta, for every integer d>=11.
+Choose t with t^2=-2b/(3t2), and set r=(m-(theta+1)t)/t2. Choose a square
+root v of m^2-4by in C[y]/(D), retaining all square-root choices. As D is
+squarefree, such v exists by evaluation at its three distinct roots;
+no division by v is made. In particular m+v is a unit modulo D.
+
+Let qhat be a comparison germ from Lemma 3, with either leading eta.
+Let q_* be the unique polynomial of degree <n=L+7 satisfying
+
+ q_*=qhat (mod y^L),
+ q_*=t(y-1)+(r/2)(y-1)^2 (mod (y-1)^3),
+ q_*=0 (mod y-beta), q_*=m+v (mod D).                  (10)
+
+The four moduli are pairwise coprime. Define
+
+ M_L=y^L(y-1)^3(y-beta)D,
+ q_lambda=q_*+M_L(y^(d-n)/(1-2theta)+lambda),
+ A_lambda=(q_lambda^2-2m q_lambda+4by)P/(4D).           (11)
+
+Monicity, degree, polynomiality, IC, leading-root and root-type assertions
+follow exactly as in [R6]: the only changed modulus is the larger power
+of y, which strengthens its original IC. In particular no unprescribed
+root of q can be a root of D; at every such noncontact q-root gamma,
+C(gamma)=4b gamma!=0, so A(gamma)!=0. The source eta remains nonzero.
+The contact derivative t is nonzero. The possible extra multiplicity at
+beta is retained, and is absent except at finitely many lambda.
+
+For completeness, generic squarefreeness is not dimension counting.
+Write qbar=q_*+M_L y^(d-n)/(1-2theta). Outside the base points a repeated
+root of qbar+lambda M_L must be a zero of qbar'M_L-qbar M_L'. This
+polynomial is nonzero because qbar/M_L has a pole at 1. Hence it has
+finitely many roots, each giving at most one lambda. At 1 the fixed
+nonzero derivative applies; at beta the derivative varies affinely;
+at zero the prescribed leading jet applies. This proves the assertion.
+
+Since d-n>=1 and [y^L]M_L=-beta^2, the first possible mismatch is
+
+ epsilon_lambda=[y^L](q_*-qhat)-beta^2 lambda.          (12)
+
+For every lambda except its unique zero it is the first mismatch.
+Theorem 2 gives (9), with gamma_lambda=-2b(L+2)eta epsilon_lambda for
+m=0 and gamma_lambda=m^2(L+2)eta epsilon_lambda/2 for m!=0. The lower
+rows vanish also at the exceptional parameter, either by (3) or because
+they are polynomial identities in lambda.
+
+Finally there is no full solution even at that parameter: [R6F] (8)
+forces d<=5h+2s-k+1=6 for this m=0 profile h=s=1,k=2, and [R6F] (9)
+forces d<=6h+3s-1=8 for m!=0. Here d>=11. These are cited full-system
+bounds, not a new exclusion theorem. They hold also at repeated-root
+parameters; no genericity is needed to apply them. QED.
+
+**Corollary 4.1 (borderline d=L+7, including d=11).** Let L>=4, d=L+7,
+and construct (8),(10) with fixed b0,m0 and comparison germ qhat as above.
+For zeta!=0 put
+
+ q_zeta=zeta q_*+M_L/(1-2theta),
+ b_zeta=zeta^2 b0, m_zeta=zeta m0,
+ A_zeta=(q_zeta^2-2m_zeta q_zeta+4b_zeta y)P/(4D).      (13)
+
+The same conclusions hold generically, with first failed row L+3 for
+m0=0, or L+2 for m0!=0. Indeed the comparison germ is zeta qhat:
+scaling (q,m,A,b) by (zeta,zeta,zeta^2,zeta^2) scales E by zeta^4 and
+preserves T. Modulo D and at the contact all data scale in this manner.
+The monic completion in (13) does not change these congruences. Now
+
+ epsilon_zeta=zeta[y^L](q_*-qhat)-beta^2/(1-2theta),    (14)
+
+which is not identically zero, including when its linear coefficient
+vanishes. The finite bad-parameter proof and the full-system exclusion
+from Theorem 4 apply unchanged. At d=11,L=4 this gives genuine complex
+polynomiality controls passing every E row through y^6 when m=0, with
+first failure at y^7. For the nondegenerate m!=0 controls the first
+failure is y^6. These are NOT degree-11 GGV solutions. QED.
+
+Consequences. The root multiplicity profile alone does not determine a
+first nonzero origin row: its free jets matter. For fixed d, (11) gives
+possible first failures 6,...,d-5 on m=0 (and 5,...,d-6 on the stated
+m!=0 stratum); (13) adds respectively d-4 and d-5 when b,m may scale.
+In particular no degree-independent finite origin prefix, added to all
+these local data and polynomial A, implies E=0 or emptiness. The first
+unmatched row is an affine polynomial with an actual zero, not a
+nowhere-zero certificate. This refutes that proposed inference only;
+it does not refute a degree-dependent all-row argument.
+
+### Exact calibrations
+
+The R5 degree-48 control has T=4y^2/((y-1)^2(y+1)), b=-3, m=0,
+eta=2sqrt(15). From the ORIGINAL square, independently of higher jets,
+
+ [y^6]E=60sqrt(15) q_3-1008.
+
+Its original q_3=0 gives -1008. Replacing q_3 by 28sqrt(15)/25 kills
+this row. With q_4=0 the new exact result is
+
+ ord_0 E=7, [y^7]E=-281664/125.                       (15)
+
+Both choices embed in polynomial degree-48 CRT constructions: impose the
+specified jet modulo y^5 and keep the other three R5 CRT moduli. Their
+total degree is 13<48, so the same monic completion exists. This does
+not assert that either jet is a full GGV solution.
+
+The checker also constructs complete degree-11 polynomials over two
+explicit good prime fields, for BOTH m strata and L=3,4, then computes
+ALL coefficients of the ORIGINAL E. It verifies polynomiality, IC,
+leading equation, contact/simple-A/regular types, squarefreeness, vanishing
+of every earlier E row, and the predicted nonzero first coefficient.
+These finite-field examples are calibration CONTROLS, not characteristic-zero
+unit-ideal certificates or substitutes for the preceding CRT proof over C.
+The degree-11 characteristic-zero assertion is proved by (10)-(14).
+
+## 3. A profile-dependent stopping bound, not a fixed prefix
+
+**Corollary 5 (to the reviewed compression [C1]).** On the complete
+local/polynomiality locus of [C1] (9), including the leading equation,
+let q=y^k HJ, with h=deg H, j=deg J and s=deg S as there. It suffices
+for E=0 to impose all origin coefficients through the following degree:
+
+ m=0:  2k+2j-s;             m!=0: 2j-s-1.              (16)
+
+Proof. [C1] gives E=-(B/8)y^nu H^4 S^2 Z, B=C/D, with
+nu=2k, ord_0 B=1, deg Z<=2j-s-1 for m=0, and
+nu=4, ord_0 B=0, deg Z<=2j-s-5 for m!=0. H,S are units at zero.
+Thus nonzero E has order at most nu+ord_0 B+deg Z, exactly (16).
+If the bound on deg Z is negative, E is already zero on that locus.
+This is a consequence of the reviewed theorem, not a new proof of it.
+The raw square (1) has degree at most 4d, not 4d+1. QED.
+
+An exact finite polynomial system for a chosen profile is therefore
+[C1] (9), its stated saturation (including all repeated-J and zero
+coefficient strata), together with the rows (16). Using [R7] Lemma 1,
+those rows are computed without rational roots by
+
+ E_n=(6-2n) sum_(i=0)^n A_i A_(n-i)
+          -sum_(i=0)^n A_i L_(n-i)+(3/8)[y^n](q^2 C).
+
+No Groebner computation of this system is claimed. Corollary 5 is a
+finite stopping rule; proving this finite system inconsistent uniformly
+in the unbounded profile is still the terminal missing step.
+
 ## First gap
 
-The first-mismatch theorem identifies and measures a failure after a finite
-prefix; it does not show that a polynomial q must mismatch its formal germ.
-The universal mixed-divisor exclusion is still OPEN.
+Theorem 4 is a negative result for the proposed fixed-prefix mechanism,
+not the requested arbitrary mixed-divisor exclusion. A profile-dependent
+prefix is complete by Corollary 5, but its uniform incompatibility is
+unproved. The nondegenerate m!=0 comparison germs do not resolve q_2=0;
+that stratum remains included in the exact residual system. No restriction
+on complex root locations or a missing coefficient may be added silently.
 
 ## Controls and verification
 
@@ -141,5 +314,10 @@ There is no claimed scalar image of the completion, finite-row, (32,48)
 near-Keller or extreme-row controls; no descent or chart assertion is made.
 No row prefix is declared sufficient without [C1]'s full degree bound.
 
-Section-1 verification: 42 PASS, 0 FAIL in 3.876 s. All frozen mathematical
-predictions matched. No rational Groebner basis or repository-wide gate ran.
+Verification: section 1 gave 42 PASS, 0 FAIL; sections 1-3 together give
+186 PASS, 0 FAIL in 3.868 seconds. All frozen predictions matched.
+The degree-11 field probes are controls only; the controller's d<=8
+characteristic-zero emptiness certificates were not rerun. The delayed
+controls are non-solutions and do not contradict those decisions.
+No rational Groebner basis, repository-wide gate, or independent review
+of this contribution has been claimed.
