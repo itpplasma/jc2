@@ -38,16 +38,10 @@ Also E_l=[y^l]E corresponds to R_(4d-l); E_4 is R_(4d-4), not R_(2d).
 2. m=0, FULL E=0: NO collinear D (line through marked zero) is possible,
    both leading roots, all d>=4, all multiplicities. New part: after
    reality descent, c<0 is excluded by E_4=E_5=0 and the real norm
-   inequality s3^2<=s2^3, because
+   inequality s3^2<=s2^3, because, with u=[y^2]q,
 
        s2=(5/3)(c/b)^2,
-       s3=(14/5)(c/b)^3-9*[y^2]q^2/(20b).
-
-   Here [y^2]q^2 in the LAST display means the SQUARE OF THE COEFFICIENT
-   u=[y^2]q, namely u^2, NOT the coefficient [y^2](q^2).
-   Equivalently, write the second formula unambiguously as
-
-       s3=(14/5)(c/b)^3-9*u^2/(20b), u=[y^2]q.
+       s3=(14/5)(c/b)^3-9*u^2/(20b).
 
    The c>0 part cites R7 Astra Theorem 3, independently
    CONDITIONAL-PASSed in controller-uniform/reviews/
