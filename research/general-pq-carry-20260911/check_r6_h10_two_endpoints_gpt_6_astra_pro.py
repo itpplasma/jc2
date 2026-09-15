@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""R6-4 exact endpoint-transfer and source regressions. NOT an emptiness certificate.
-Predictions: marked support gives the row factorization; endpoint jet maps
-have unit determinants; complete source defects obey the proved bounds.
+"""R6-4 endpoint-transfer and source-jet regressions. NOT an emptiness certificate.
+Predictions: the source polygon gives the row factorization; endpoint jet
+matrices have unit determinants; the two homogeneous source windows force
+constant polynomial defects, but not rational defects with affine poles.
 Characteristic zero; no GB. Python 3.10+ and SymPy; hard timeout 55 seconds.
 """
 from __future__ import annotations
@@ -110,6 +111,26 @@ def source_tests() -> None:
               f'free coefficients after both full faces h={h}')
 
 
+def early_jet_tests() -> None:
+    for degree in (7, 12):
+        for ell in range(-3,5):
+            rows=[]
+            for r in range(max(0,min(3*ell,degree+1))):
+                rows.append([s.binomial(k,r) for k in range(degree+1)])
+            for k in range(max(0,2*ell+1),degree+1):
+                rows.append([s.Integer(j==k) for j in range(degree+1)])
+            M=s.Matrix(rows) if rows else s.zeros(0,degree+1)
+            expected=degree if ell==0 else degree+1
+            check(M.rank()==expected,f'two-end homogeneous defect kernel ell={ell}, degree={degree}')
+    hidden=(u-1)**4*t/u**7
+    finite=hidden.subs({u:1+d,t:d**-3*z}, simultaneous=True)
+    infinity=hidden.subs({u:1/e,t:e**2*z}, simultaneous=True)
+    eq(finite,d*z/(1+d)**7,'rational hostile defect invisible through finite source')
+    eq(infinity,e**5*(1-e)**4*z,'same rational defect invisible through infinity source')
+    check(hidden!=0,'descent countercontrol is genuinely nonzero')
+    check(s.denom(s.cancel(hidden))==u**7,'descent countercontrol has forbidden affine pole')
+
+
 def main() -> None:
     if hasattr(signal, 'SIGALRM'):
         def timeout(signum, frame):
@@ -118,6 +139,7 @@ def main() -> None:
         signal.alarm(55)
     endpoint_tests()
     source_tests()
+    early_jet_tests()
     print(f'PASS: {COUNT} exact checks; {time.monotonic()-START:.3f}s; NO EMPTINESS CLAIM')
 
 
