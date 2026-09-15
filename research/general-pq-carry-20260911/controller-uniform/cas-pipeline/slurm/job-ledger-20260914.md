@@ -212,3 +212,48 @@ equals the export table. Nothing was cancelled; the three stock-msolve
 `25_edge` jobs of the previous addendum (21750745, 2751308, 21750747) keep
 running. Fetch with `./fetch.sh CLUSTER JOBID`, interpret with
 `./check_msolve_result.py`.
+
+## Addendum, 15 Sep 2026 ~18:20 CEST: outcomes of the msolve-int64 lane and the d=7/d=8 ideal jobs
+
+Read back from `squeue`/`sacct` and the jobs' own `.slurm.log` files on both
+clusters. Nothing was cancelled by hand.
+
+FINISHED, COMPLETED:
+
+| Cluster | Job ID | Name | Elapsed | MaxRSS | Result |
+|---|---|---|---|---|---|
+| acluster | 21750701 | jc2-t9-resj-d7cert | 00:17:07 | 5.28 GB | `CERTIFICATE d=7 N=3: status NOT-IN-EXACT, rank 2379, support 4759, height_bits 99119, free_row 4758` — the `b^3 not in I_7` certificate is EXACT, confirming the graph's provisional entry |
+| acluster | 21750702 | jc2-t9-resj-d8sing | 00:36:58 | - | Singular, mod 30071, root 22256: `dim 0`, `vdim (colength) 43133`, socle weight 49, HF at socle weight 468, `b^3 in I: 0`, `b^4 in I: 1`, `b^5, b^6 in I: 1` |
+
+The d=8 run is new evidence beyond what `docs/proof-graph.yaml` records (it had
+colength 43133 and s(8)=49 with "spanning of weights 50..57 in progress"). Two
+things are now read off directly: `dim 0` gives `V(I_8) = {0}` MODULO 30071 at
+that root, and the b-nilpotency index at d=8 is exactly 4 (`b^4 in I_8`,
+`b^3 not in I_8`). Both are MODULAR, so they are evidence, not proof, and no
+node is promoted on them. The socle weight 49 agrees with the predicted
+truncation point `s(8) = 49`, an independent consistency check on the
+Froeberg-truncation prediction.
+
+FINISHED, FAILED — the whole msolve-int64 H10 exceptional-corner lane:
+
+| Cluster | Job ID | Name | Elapsed | Budget | Exit |
+|---|---|---|---|---|---|
+| acluster | 21750764 | jc2-h10c_25_corner_p32003 | 08:57:31 | 32 thr / 300 G | 137 (SIGKILL) |
+| acluster | 21750766 | jc2-h10c_37_edge_p32003 | 06:55:51 | 32 thr / 300 G | 137 (SIGKILL) |
+| acluster | 21750770 | jc2-h10c_37_corner_p32003 | 06:34:15 | 64 thr / 900 G | 137 (SIGKILL) |
+| scluster | 2756366 | jc2-h10c_37_edge_Q | 08:36:56 | 32 thr / 300 G | 137 (SIGKILL) |
+
+Exit 137 is 128+9, an out-of-memory kill, in every case after six to nine hours
+of real work (all four had parsed and entered the degree rounds). The 900 G
+corner job died as readily as the 300 G edge jobs, so this is not a budget that
+one more doubling fixes: the exceptional-corner bases blow up super-linearly in
+the exponent array. Still RUNNING at the time of writing: the three stock-msolve
+`25_edge` jobs (21750745, 21750747, 2751308), `25_corner_Q` (2756204),
+`27_edge_p32003` (21750765), `27_edge_Q` (2756236), `27_corner_p32003` (21750768),
+`27_corner_Q` (2756575), `37_corner_Q` (2756890), and the T9 Route-B and
+d9 lanes (21750703, 21750749-51, 21750757, 2751492, 2751523).
+
+Consequence for the plan: direct Groebner/msolve attack on H10's exceptional
+corners is not a route to the universal endgame. It remains useful for the
+small calibration corners only. See PLAN.md section 1, the 15 September
+replan.
