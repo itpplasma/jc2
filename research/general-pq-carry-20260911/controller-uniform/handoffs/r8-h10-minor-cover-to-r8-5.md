@@ -72,8 +72,10 @@ full windows, all G coefficients, all zero strata, and beta*kappa!=0,
 still needs an all-parameter inconsistency proof on its full-rank
 charts. The new pivot-cover theorem cannot substitute for that proof.
 
-No connector write action was exposed, so this handoff was delivered as
-plain text, not committed. Suggested review checkpoints are Lemma 1,
-Theorems 2-3, and Theorem 4 separately. Required commit footer:
-
-Claude-Session: https://claude.ai/code/session_01VfzLkUZF391YGr3T9pj2VD
+This handoff accompanies the final UTF-8 publication on
+worker/r8-h10-families-gpt-6-astra-pro-20260916, reconciled with main
+4a98d94ac3fbdbed7f4b4995c687e3870386e9bc. It supplements the existing
+r8-h10-composition-pivots-to-r8-5-gpt-6-astra-pro-20260916.md handoff;
+the earlier checkpoints are preserved. The combined checker passes
+13,225 exact checks in 6.575 s. Suggested independent-review checkpoints:
+Lemma 1, Theorem 2, Theorem 3 and Theorem 4, with their stated boundaries.

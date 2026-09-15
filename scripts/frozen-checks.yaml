@@ -920,6 +920,20 @@ direct-resj-bc-nonzero-multiplicity-budget:
   provenance: gate-run
   result: PASS
   seconds: 10.73
+direct-resj-ci-alone-suffices-prefix-certificates:
+  cap_seconds: 300
+  command:
+  - python3 check_r7_prefix_model_astra.py
+  - python3 check_r7_finite_colength_astra.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r7_finite_colength_astra.py: 1cc223c60deab805811022ac30066f1f5a82f4713df6f7ceda1e69b29a53e64d
+    research/general-pq-carry-20260911/check_r7_prefix_model_astra.py: ca3afebe0fca5580b70b219c9f1eab2037618f3d9f5040f3c89c567b3b4bbbea
+    research/general-pq-carry-20260911/r7-finite-colength-astra-20260915.md: c509ec6c3a9cdbb7dc2fe0ed5eb5dbe23f4c943ec5dbac0265430707684fc9b1
+    research/general-pq-carry-20260911/r7-prefix-model-astra-20260915.md: edf6934fc56e626e2e87a202c09e2f18620a4ef3f4b10df9892418d1bf2ef27e
+  provenance: gate-run
+  result: PASS
+  seconds: 6.44
 direct-resj-miner-exact-presentation-and-b-cubed:
   cap_seconds: 600
   command:
@@ -1613,6 +1627,19 @@ t9-m3-cas-pipeline-and-endgame-certificate:
   provenance: gate-run
   result: PASS
   seconds: 5.77
+t9-mixed-three-location-profiles:
+  cap_seconds: 300
+  command:
+  - python3 check_t9_mixed_three_location.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_t9_mixed_three_location.py: 76dd41e03592848559a575c5297333a1d430deb1e1c86ab1159ecb330a3ac329
+    research/general-pq-carry-20260911/t9-mixed-three-location-20260915.md: 0ab31de3b69536ef7e8a8aecce107f22deeec66a0e53f41b8894f6aad60066f6
+    research/general-pq-carry-20260911/t9_mixed_three_location_family.py: 3152b62c40f685673e7fa2064967cc6160b9c0686ba10779be45aac0b61363bf
+    research/general-pq-carry-20260911/t9_mixed_three_location_lib.py: aa4e29f72083a897fd5e7a1566f87de5d2116bf9774eef22515e180dd0dab97b
+  provenance: gate-run
+  result: PASS
+  seconds: 37.79
 t9-resj-ideal-primary-socle-weights:
   cap_seconds: 600
   command:
