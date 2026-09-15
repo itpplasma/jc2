@@ -976,6 +976,19 @@ direct-resj-mixed-divisor-two-locations-excluded:
   provenance: gate-run
   result: PASS
   seconds: 201.31
+direct-resj-origin-support-tropical-faces-and-hilbert-fingerprint:
+  cap_seconds: 300
+  command:
+  - python3 check_r6_resj_origin_support.py
+  - python3 oracle_r6_resj_origin_support_astra_opus.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r6_resj_origin_support.py: 08b4f91c6688481b41ae9599821871e1a1e0f6c15e3c40499289211ab4c92efe
+    research/general-pq-carry-20260911/oracle_r6_resj_origin_support_astra_opus.py: fa01d533ca85e8d9716ee660ba5fccc810980786dbbca1ca24e6b100ba12bb02
+    research/general-pq-carry-20260911/r6-resj-origin-support-astra-20260915.md: 1747f1ba2dbead56a59ccadc6dd11c280132261dcff5913197dadf44fdddc1d8
+  provenance: gate-run
+  result: PASS
+  seconds: 29.08
 direct-resj-route-a-support-and-pole-obstructions:
   cap_seconds: 900
   command:

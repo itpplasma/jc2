@@ -551,7 +551,19 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     node): at b = c = 0 the only solution is q = y^d, A = lambda y^(2d)
     for every d (so rad(I_d + (b,c)) = (q, c)); B_d finite over
     K_d[B, C]; the homogeneous cofactor equivalence for b^N in I_d;
-    corollary: a uniform V(I_d) = {0} proves (Res_j) outright.
+    corollary: a uniform V(I_d) = {0} proves (Res_j) outright. R6-3 final
+    (9feb6ed, Opus CONDITIONAL-PASS, 51-check oracle, merged as
+    direct-resj-origin-support-tropical-faces-and-hilbert-fingerprint):
+    tropical-face exclusions for every d >= 4 (S = {c}, or c not in S
+    with 2d-1 outside the monoid of S), the Hilbert-function
+    FINGERPRINT (the Froeberg expected series of the row weights
+    reproduces every computed Hilbert function and predicted the d = 8
+    cluster result 49/43133/468 exactly; d = 9 prediction 61/215702/1228
+    pending), the growth bound g(d) >= kappa d^2/(log d)^2, the d = 3
+    exception. Reviewer's structural point: the tropical route cannot
+    finish alone (the grading face R w is exactly the open question);
+    the uniform theorem is Koszul exactness of the rows below the socle
+    weight (round-7 addendum).
     T9 (evening, t9-route-b-sector-cas-fixed-d): by char-0 msolve both
     open sectors are EMPTY at every fixed d computed (c = 0: d = 5..8
     at m = 0, d = 5..7 at m != 0; bc != 0: d = 3..7 both strata, d = 8
