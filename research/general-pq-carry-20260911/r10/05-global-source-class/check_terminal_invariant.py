@@ -13,16 +13,14 @@ checks=0
 for e in range(2,9):
     f=z**e-q
     disc=sp.factor(sp.discriminant(f,z))
-    expected=sp.Integer((-1)**(e*(e-1)//2))*sp.Integer(e)**e*q**(e-1)
+    expected=sp.Integer((-1)**(e*(e-1)//2 + e-1))*sp.Integer(e)**e*q**(e-1)
     if sp.expand(disc-expected)!=0:
         raise AssertionError((e,disc,expected))
     checks+=1
-    # Omega = k[z]/(z^(e-1)) dz has basis 1,...,z^(e-2).
     basis=list(range(e-1))
     if len(basis)!=e-1:
         raise AssertionError(e)
     checks+=1
-    # log-discriminant residue is (e-1)/q.
     if sp.cancel(sp.diff(disc,q)/disc-sp.Rational(e-1,1)/q)!=0:
         raise AssertionError(e)
     checks+=1
