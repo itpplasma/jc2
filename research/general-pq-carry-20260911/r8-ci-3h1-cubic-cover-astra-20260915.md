@@ -1,231 +1,115 @@
-# R8 CI continuation: the missing d=3h+1 monic cubic free cover
+# R8 CI: independent d=3h+1 specialization of the general free cover
 
-**AUTHOR PROOF**, unreviewed. Characteristic zero; exact corrected normalized
-R5 descending GGV construction; BOTH leading roots and EVERY coefficient-zero
-stratum. This note closes the high-coordinate free-cover construction in the
-congruence class d=3h+1. It does **not** prove the remaining low-coordinate
-fiber unit theorem, full CI_d, B16, or JC2.
+**AUTHOR PROOF**, unreviewed, but **NOT A NEW COVER THEOREM**. The inherited
+`r8-ci-free-cover-gpt-6-astra-pro-20260916.md`, Theorem 1, already proves a
+strictly stronger monic high-coordinate free cover for every d>=4. This note
+records an independent simpler specialization to d=3h+1 and an independent
+original-row checker. It is retained as a regression/provenance cross-check,
+not counted as additional progress toward CI_d.
 
 Branch: `worker/r7-finite-colength-ci-astra-20260915`.
-Inputs: the R5 exact presentation, the R8 all-index cubic scalar theorem,
-`r8-ci-k4-axis-pivot-astra-20260915.md`, and the R8 norm-support/norm-descent
-architecture already on this branch.
 Checker: `check_r8_ci_3h1_cubic_cover_astra.py`.
 
     TERMINAL CLAIM: J_d=(R_(2d),...,R_(3d-2)) is origin-supported for every
       d>=4 and both roots.
-    ESTABLISHED: d=3h and d=3h+2 polynomial high-band covers on the inherited
-      R8 branch; all-index cubic coefficient gamma(d,s) is a scalar unit when
-      3s>2d; eta_d=[c^2]R_(2d) is a scalar unit for d>=4.
-    NEW THEOREM: for d=3h+1 the actual rows R_(2d) and R_(3s),
-      s=2h+1,...,3h-1, form a monic complete-intersection subideal whose
-      quotient is finite FREE over K[q_1,...,q_(2h)].
-    FIRST GAP: the remaining raw prefix rows must eliminate non-origin support
-      over that retained low-coordinate base. Equivalently, prove one recursive
-      norm-descent fiber coefficient is nonzero at each low-coordinate step.
-    FALSIFIER: a term beating one of the asserted leaders, or a zero cubic
-      scalar at one root.
-    FORBIDDEN: section-to-global inference; finite-free over a polynomial base
-      as finite colength; inverting a base q_i; dropping c or a root.
-    CHECK: original corrected square rebuilt at d=4,7,10,13,16,19, both roots;
-      closed cubic scalars and all proposed leading terms replayed. Finite
-      replays are regression only; the term-order proof is all-d.
+    ESTABLISHED: the general R8 free-cover theorem already gives an actual
+      monic CI subideal P_d and a finite FREE algebra over
+      K[q_1,...,q_floor(2d/3)].
+    CONTENT HERE: at d=3h+1, a short three-stage order rederives precisely
+      the same cover with base K[q_1,...,q_(2h)].
+    FIRST GAP: unchanged from the general theorem: the remaining raw prefix
+      rows must eliminate non-origin support on the retained low-coordinate
+      base, equivalently the recursive norm-descent fiber-unit theorem.
 
-## 1. Setup
+## 1. Specialized statement
 
 Let
 
-    d=3h+1,       h>=1,       r=2h.
+    d=3h+1,  h>=1,  r=2h,
+    R=K[q_1,...,q_(d-2),c],  B=K[q_1,...,q_r].              (1)
 
-Work over either factor K of the complete leading-root algebra. Put
-
-    R=K[q_1,...,q_(d-2),c],      wt(q_i)=i, wt(c)=d,
-    B=K[q_1,...,q_r].                                      (1)
-
-The high variables are
-
-    q_(r+1),...,q_(d-2), c.                                (2)
-
-There are h of them: h-1 q-variables and c. Define the h actual prefix rows
+Use the ACTUAL prefix rows
 
     F=R_(2d),
-    G_s=R_(3s),             r+1<=s<=d-2.                   (3)
+    G_s=R_(3s),                 r+1<=s<=d-2.               (2)
 
-Every row in (3) lies in J_d. Indeed 3s<=3(d-2)=3d-6<3d-2.
+The R5 unit theorem gives `[c^2]F=eta_d in K^*`. The inherited all-index
+cubic theorem gives, because `3s>2d`,
 
-The previously proved scalar formulas give
+    [q_s^3]G_s=gamma_(d,s) in K^*,                         (3)
 
-    [c^2]F=eta_d in K^*,                                   (4)
-
-and, because s>r=2h implies 3s>=6h+3>6h+2=2d,
-
-    [q_s^3]G_s=gamma_(d,s) in K^*.                         (5)
-
-An explicit form, with w^2=3d in the root algebra convention used by the
-checker, is
+with, in the w^2=3d convention,
 
     gamma_(d,s)=81 s^3 (3s+(2w-3)^2)
-      / {2(3s-4w^2+6w)^3(3s-2w^2+3w)}.                    (6)
+      / {2(3s-4w^2+6w)^3(3s-2w^2+3w)}.                    (4)
 
-The inherited all-index theorem proves every denominator and numerator in
-(6) nonzero at BOTH roots in the range 3s>2d. No finite-d inference is used.
+Both root factors are retained.
 
-## 2. A relative three-stage monomial order
+**Proposition (independent specialization).** After scalar normalization,
+(2) is a monic Groebner basis over B with
 
-Treat B as coefficient ring. On monomials in the high variables define the
-following additive comparison vectors, in descending priority:
+    in(F,G_s)=(c^2,q_(r+1)^3,...,q_(d-2)^3).               (5)
 
-    rho(q_i)=i,       rho(c)=d,
-    delta(q_i)=delta(c)=-1,
-    sigma(q_i)=-i^2,  sigma(c)=-d^2.                       (7)
-
-After these three entries, refine by any ordinary monomial order. This is a
-valid relative term order: rho is strictly positive on every high variable,
-so for each fixed rho-degree there are only finitely many high monomials;
-the negative secondary entries therefore cannot create an infinite descent.
-Base variables q_i, i<=r, belong to coefficients and are not ordered against
-high monomials.
-
-The key point is that natural homogeneity gives a strict first-stage loss to
-EVERY term containing a base variable. If a monomial M in a row of natural
-weight e contains a positive-weight base factor, then the sum of the natural
-weights of its high factors is strictly below e, i.e.
-
-    rho(M)<e.                                               (8)
-
-Thus only high-only monomials can compete with a high-only candidate of
-rho=e. This retains every base-coordinate zero/nonzero stratum; it is not a
-specialization q_1=...=q_r=0.
-
-## 3. Leading term of F
-
-The candidate c^2 has
-
-    rho(c^2)=2d,        delta(c^2)=-2.                     (9)
-
-Any term of F containing a base variable loses by (8). A high-only monomial
-has rho=2d. There is no high-only linear term. Among high-only terms of
-ordinary degree at least three, delta<=-3, so they lose to c^2 at the second
-stage. Therefore
-
-    LT(F)=eta_d c^2.                                       (10)
-
-After division by eta_d, F is monic with leader c^2 over B.
-
-This argument is independent of the detailed nonlinear tail of F. In
-particular the possible cubic terms at weight 2d are retained; they simply
-have lower secondary order.
-
-## 4. Leading term of every G_s
-
-Fix r+1<=s<=d-2. The candidate q_s^3 has rho=3s and delta=-3.
-Terms containing a base variable again lose by (8).
-
-There is no high-only term of ordinary degree one or two in G_s. Indeed the
-largest natural weight of two high variables is 2d, whereas
-
-    3s>2d.                                                  (11)
-
-Hence the smallest possible ordinary degree of a high-only term is three,
-and every degree >=4 term loses at the second stage.
-
-It remains to compare high-only cubics. Write their indices, with c regarded
-as index d, as a,b,c0. Natural homogeneity says
-
-    a+b+c0=3s.                                              (12)
-
-Their tertiary score is -(a^2+b^2+c0^2). Strict convexity gives
-
-    a^2+b^2+c0^2 >= 3s^2,                                  (13)
-
-with equality if and only if a=b=c0=s. Therefore q_s^3 is the UNIQUE
-tertiary maximum among the cubic monomials. Combined with (5),
-
-    LT(G_s)=gamma_(d,s) q_s^3.                              (14)
-
-After scalar normalization each G_s is monic.
-
-No positivity of a complex free coefficient is used. Positivity/nonvanishing
-enters only in the already proved scalar unit (6).
-
-## 5. Monic Groebner basis, freeness, and regularity
-
-The leaders
-
-    c^2, q_(r+1)^3, q_(r+2)^3, ..., q_(d-2)^3             (15)
-
-are pairwise coprime. The monic product criterion over the coefficient ring
-B therefore gives:
-
-**Theorem 1 (d=3h+1 high-cover theorem).** The normalized rows (3) form a
-monic Groebner basis over B, with initial ideal (15). Consequently
-
-    U_d := R/(F,G_(r+1),...,G_(d-2))                        (16)
-
-is a finite FREE B-module with basis
+Hence its quotient is finite FREE over B, with basis
 
     c^eps product_(s=r+1)^(d-2) q_s^(a_s),
-       eps in {0,1},  a_s in {0,1,2},                      (17)
+      eps<2, a_s<3,                                         (6)
 
-and rank
+and rank `2*3^(h-1)`. The displayed rows are a regular sequence.
 
-    rank_B U_d = 2*3^(h-1).                                (18)
+This is exactly the d=3h+1 instance of the stronger inherited general
+free-cover theorem; no new scope is claimed.
 
-The rows (3) form a regular sequence.
+## 2. Short independent term-order proof
 
-Proof. Pairwise-coprime monic leaders make every S-pair reduce to zero by
-the product criterion, valid over an arbitrary coefficient ring because no
-leading coefficient needs inversion. Division gives the unique rectangular
-normal forms (17), proving B-freeness. There are h rows in the h high
-polynomial variables over B. Equivalently, successively adjoining their
-monic relations preserves injectivity in the associated monomial filtration;
-thus they are a regular sequence. QED
+Treat B as the coefficient ring. On high monomials compare additively by
 
-This is an ACTUAL-row theorem with every lower coordinate retained as an
-indeterminate coefficient. It is stronger than the corresponding coordinate
-section but weaker than CI_d: the base B has dimension r=2h.
+    (rho,delta,sigma)
 
-## 6. Relation to the other congruence classes and norm descent
+where `rho(q_i)=i`, `rho(c)=d`; `delta=-1` on every high variable; and
+`sigma(q_i)=-i^2`, `sigma(c)=-d^2`. Refine ties by any monomial order.
+Since rho is positive on every high variable this is a well-founded
+relative order.
 
-The inherited R8 branch already provides analogous finite-free high covers
-for d=3h and d=3h+2, with polynomial cofactor corrections needed at their
-marked boundaries. Theorem 1 supplies the previously missing d=3h+1 class
-by a much simpler sparse row selection.
+A term containing a base variable has strictly smaller total HIGH natural
+weight than the natural weight of its homogeneous row, so it loses already
+in rho. In F the high-only candidate c^2 has rho=2d and ordinary high degree
+two; every other high-only term has at least three factors, so c^2 wins the
+second stage. Thus `LT(F)=eta_d c^2`.
 
-Thus in every congruence class one now has an explicit finite-free quotient
-of an ACTUAL subideal of J_d over a lower-coordinate polynomial base. The
-norm-support theorem can be applied to every remaining raw prefix row on
-that finite free algebra. The recursive norm-descent theorem says that a
-single homogeneous norm coefficient which is nonzero on the normalized
-next-coordinate fiber gives a monic relation in that next base variable and
-shrinks the base by one.
+For G_s, a high-only term of degree at most two has natural weight at most
+2d, while `3s>2d`; hence every high-only competitor has degree at least
+three. The cubic competitors have indices a,b,c0 satisfying
+`a+b+c0=3s`. Strict convexity gives
 
-Theorem 1 does NOT prove those fiber coefficients nonzero. In particular,
-finite freeness over B is not Artinianity over K; the standard control
-K[x,z]/(z^2-x^2) remains applicable.
+    a^2+b^2+c0^2 >= 3s^2,
 
-## 7. Checker and controls
+with equality only at a=b=c0=s. Therefore q_s^3 is the unique tertiary
+leader, and (3) makes it monic. The leaders (5) are pairwise coprime, so
+the monic product criterion gives the Groebner basis, the free rectangular
+basis (6), and regularity.
 
-`check_r8_ci_3h1_cubic_cover_astra.py` reconstructs the corrected original
-square and descending solve over split good primes for d=4,7,10,13,16,19,
-BOTH roots. It verifies the nonzero c^2 leader, every q_s^3 leader, and the
-closed scalar (6). An independent replay of the same recurrence through
-h=6 found no discrepancy. These finite checks test the implementation; the
-all-d proof is Sections 2-5.
+No low coordinate was specialized or inverted in this argument.
 
-All lower coordinates remain in B in the theorem. The checker may set them
-to zero to inspect the high-only leading part because (8), proved from exact
-natural homogeneity, is the separate lifting argument. No base coordinate,
-c, discriminant, or root factor is inverted. The d=3 exceptional family is
-outside d>=4 and remains untouched. No generic Hilbert-series, perfect-power,
-descent, coverage, or finite-case induction is used.
+## 3. Independent replay and provenance correction
+
+`check_r8_ci_3h1_cubic_cover_astra.py` rebuilds the corrected original square
+at d=4,7,10,13,16,19, both split finite-field root factors. It checks the
+c^2 leader, every q_s^3 leader, and equality with the closed scalar (4).
+A separate local replay of the same recurrence through h=6 found no mismatch.
+These computations are regressions; Section 2 is the all-d proof.
+
+The first version of this file incorrectly described the d=3h+1 cover as
+new. Reading the inherited `r8-ci-free-cover-gpt-6-astra-pro-20260916.md`
+afterward showed that its Theorem 1 already contains this case and more.
+This revision corrects that provenance explicitly rather than silently
+claiming duplicate progress.
 
 ## First gap
 
-For the finite-free cover (16), prove that the images of the remaining raw
-prefix rows have no common geometric zero above a non-origin point of
-Spec B, uniformly in h. Equivalently, in the recursive norm-descent
-architecture prove one appropriate generic-norm coefficient is nonzero on
-each normalized low-coordinate fiber. This is now the load-bearing CI_d
-step. Until it is proved, CI_d, uniform origin support, b-rigidity, B16 and
-JC2 remain OPEN.
+Exactly the inherited general-free-cover gap remains: in its finite free
+algebra over `K[q_1,...,q_floor(2d/3)]`, prove that the remaining raw prefix
+rows have no common fiber above a non-origin base point. The recursive
+norm-support/norm-descent notes reduce this to nonvanishing of appropriate
+homogeneous norm coefficients on normalized low-coordinate fibers. CI_d,
+uniform origin support, b-rigidity, B16 and JC2 remain OPEN.
