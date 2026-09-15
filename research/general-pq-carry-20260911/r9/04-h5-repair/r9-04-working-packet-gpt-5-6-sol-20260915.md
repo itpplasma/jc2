@@ -4,6 +4,8 @@ Base: `main` at `2eee20e8262c66033c8242ba76061f175d71436d`.
 Branch: `worker/r9-04-h5-repair-20260915`.
 Evidence status: **OPEN**. Nothing in this packet is promoted to PROVED HERE.
 
+Process note: the initial checkpoint commit `6f398f097dcc84ca59941f1ccad848bfc45ca99e` was made before the repository preamble had been read and therefore did not carry its exact required `Claude-Session` trailer. History is not rewritten. This correction and every later commit use the exact repository-required trailer.
+
 ## TERMINAL CLAIM
 Obtain a complete, independently replayable exclusion of the exact H5 two-endpoint system for every permitted coprime `(m,n)`, closing family A `n=4m-1`, family B `2n=5m-1`, and composing only with the correctly scoped reviewed family-C exclusion. The proof must be derived from the exact original H5 row system and preserve the common original `F,G` parameters at both endpoints.
 
@@ -28,6 +30,9 @@ Any exact original-monomial calculation showing that the alleged `x^4` term is a
 - Using independent endpoint parameters where the original plane problem requires the same `F,G` parameters.
 - Using the disputed current Omega formula as an input.
 - Treating the R9 correction as certification of the upstream H5 family classification or source model.
+
+## CHECK
+Independent original-monomial expansion of every term that can reach the selected H5 row, followed by a symbolic finite checker that constructs the transformed row from definitions rather than from the target coefficient formula. Predictions are to be frozen in the checker before execution. Fixed `(m,n)` tests are regression checks only.
 
 ## NEXT ACTION
 Read the exact original H5 window system, source-germ controls, all named R7/R8 prerequisites and reviews, then independently expand the original plane monomials through `eps=x/(1+x)` and tabulate the selected row contribution before any simplification by endpoint equations.
