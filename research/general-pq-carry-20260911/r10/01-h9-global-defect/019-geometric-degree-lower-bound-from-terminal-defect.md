@@ -1,73 +1,54 @@
-# Geometric-degree lower bound from the complete terminal defect
+# RETRACTED: naive geometric-degree sum over terminal B-roots
 
-Status: AUTHOR PROOF, unreviewed. This is a quantitative consequence of
-016--018, not a universal H9 exclusion.
+Status: **REFUTED inference**, recorded immediately after adversarial cover audit.
+Do NOT use the earlier claimed bound `mu_geo >= D*deg B`.
 
-Let
+## False step
 
-    mu_geo=[C(x,y):C(P,Q)]                               (1)
+The earlier version argued that the `I=deg B` simple roots of the terminal
+B-polynomial give I distinct points of the ORIGINAL global defect normalization,
+each with cusp-parameter pole order D, and therefore contribute total degree
+`I*D`.
 
-be the geometric degree of the original Keller map. At a terminal contact use
+That implication is false without a deck/orbit computation. The radial terminal
+chart
 
-    I=deg B=(mn-m-n)E+1.                                 (2)
+    x=A(t)+z*t^R, y=t^(-H)
 
-## Theorem 19.1
+is a finite field cover of the original source plane. Distinct radial roots can
+be permuted or identified after restriction to the original function field.
+If w is one radial valuation and v its normalized restriction, with chart
+ramification index e_chart, then for every original-field element f
 
-Every actual terminal radial contact satisfies
+    w(f)=e_chart*v(f).
 
-    mu_geo >= D*((mn-m-n)E+1)=D*I.                      (3)
+In particular
 
-In particular a contact with D=1 already forces `mu_geo>=I>=2`.
+    v(s)=-D/e_chart,   v(y)=H/e_chart,
 
-## Proof
+not necessarily `-D,H`. Counting every radial root before quotienting by the
+actual deck/ramification orbit is exactly the forbidden cover-bookkeeping
+mistake identified in the earlier R8 contact-degree-budget work.
 
-Use the normalized cusp pullback `X=C_tilde` of note 016. Its connected
-components `X_j` carry étale maps
+## What survives
 
-    pi_j:X_j -> A^1_s.                                  (4)
+For any one terminal B-root, its radial valuation restricts to a genuine
+original boundary valuation with
 
-Let `d_j=[C(X_j):C(s)]` be the degree of the induced function-field extension,
-and put `d_cusp=sum_j d_j` over the components dominating A^1. For generic s,
-`d_cusp` is exactly the number of source points in the fibre
+    v(s)<0,    v(y)>0.
 
-    P=s^m, Q=mu*s^n                                      (5)
+This is enough for the corrected qualitative theorem in note 018: its defect
+normalization component cannot map onto all of A^1_s, hence it omits a finite
+cusp value. No sum over roots is needed.
 
-counted with residue degrees.
+A quantitative degree budget must instead use actual distinct ORIGINAL
+valuations, or sum an entire cover fibre and divide by the proved cover degree,
+as in `r8-h9-contact-degree-budget-gpt-6-astra-pro-20260916.md`. No replacement
+universal numeric inequality is claimed here.
 
-Because the original map is étale it is quasi-finite. By Zariski Main it is
-an open submorphism of the normalization of the target in `C(x,y)`, a finite
-map of degree `mu_geo`. Therefore every fibre of the source is a subset of
-the corresponding finite-cover fibre, and
+## Route decision
 
-    d_cusp <= mu_geo.                                   (6)
-
-No properness of the original map is assumed; missing sheets can only make
-the left side smaller.
-
-Now compactify every X_j. For a nonconstant rational function s on a smooth
-projective curve, its map degree equals the sum of pole orders of s over the
-points above infinity. By note 017, every one of the I distinct roots alpha
-of the squarefree terminal B gives a DISTINCT boundary point of the global
-defect normalization and
-
-    ord_alpha(s)=-D.                                    (7)
-
-These points may lie on different connected components, but all contribute to
-the total pole-degree. Hence
-
-    d_cusp = sum_(all p over infinity) -ord_p(s)
-            >= I*D.                                     (8)
-
-Combining (6) and (8) proves (3). QED.
-
-## Scope and use
-
-This is a global numerical obstruction attached to the SAME pair and defect.
-It survives both opposite-face beta strata and does not identify geometric
-degree with ordinary polynomial degree.
-
-To turn (3) into an exclusion one needs an independently proved upper bound on
-`mu_geo` from the retained minimal-corner/source data that is strictly smaller
-than `D*I`, or a divisibility/inertia statement incompatible with it. No such
-universal upper bound is asserted here. In particular `deg P`, `deg Q`, their
-gcd, the H6 chart cover degree and `mu_geo` remain distinct quantities.
+PIVOT away from this naive degree sum. Continue with the finite asymptotic-value
+consequence of 018 and with exact nonproper-value/marked-source constraints.
+The false bound is retained in history only as a hostile control against future
+double counting.
