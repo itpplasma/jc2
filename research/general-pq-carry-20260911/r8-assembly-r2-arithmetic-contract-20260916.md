@@ -1,6 +1,6 @@
 # R8-7: the exact starting-triple arithmetic contract
 
-Hypotheses: the actual standard native pair and starting corner of S2 in r8-assembly-r2-starting-corner-20260916.md; scalar extension to an algebraic closure for root notation. The lower and upper endpoints of the native common factor R are A0'=(r,s) and A0=(u,v), its primitive normal is (rho,-q), and W=rho*r-q*s>0. Let E be normalized by [E,R]=R and put en(E)=(f1,f2). All results below are **AUTHOR PROOF**, independent review pending. These are the nine assertions used from GGV Proposition 6.4; this note does not relabel Theorem 7.11 or the later successor-power theorem 7.6 as proved.
+Hypotheses: the actual standard native pair and starting corner of S2 in r8-assembly-r2-starting-corner-20260916.md; scalar extension to an algebraic closure for root notation. The lower and upper endpoints of the native common factor R are A0'=(r,s) and A0=(u,v), its primitive normal is (rho,-q), and W=rho*r-q*s>0. Let E be normalized by [E,R]=R and put en(E)=(f1,f2). All results below are **AUTHOR PROOF**, independent review pending. These are the nine assertions used from GGV Proposition 6.4. The small-corner implication of GGV 7.11 is now proved in the continuation r8-assembly-r2-small-corner-theorem-20260916.md; the later global successor-power theorem 7.6 is not claimed.
 
 ## Theorem A1: native face and eigenform arithmetic
 
@@ -63,26 +63,23 @@ The GGV statements require only eta*gamma>=1; (B) supplies the strict version. T
 
 ## Proposition inventory
 
-The following dependencies now have written proofs on this worker, at the exact scopes consumed by R2:
+The following dependencies have written proofs on this worker, at the exact scopes consumed by R2:
 
 - GGV Proposition 2.1(2b) / Remark 3.1: native common powers (common-power note, Lemma 2).
 - Theorem 2.6: homogeneous eigenform and endpoint alternatives (eigenform note, E1), including a pole proof of its polynomial-quotient step.
 - Proposition 2.11(5), needed homogeneous-centralizer exclusion: T1.
 - Proposition 5.13's ramified inequality: T2, with both endpoint strata.
-- Proposition 5.14's gcd obstruction: T3. Its unused additional upper bound is not claimed as part of that partial replacement.
+- Proposition 5.14's gcd obstruction: T3. Its unused additional upper bound is not claimed as part of that partial replacement; the small-corner continuation derives its needed finite normals directly from native spacing instead.
 - Proposition 5.16's multiplicity bound: E2 and A2.
 - Propositions 5.17--5.19's needed same-lattice translation/next-corner obstruction: T4--T7. No general successor-chain divisibility theorem is claimed.
 - Proposition 5.20's translation standardization for the actual chart hypotheses: E3.
 - Proposition 6.1's nine native-standard-pair outputs: S1--S2.
 - Proposition 6.4's nine starting-triple outputs: A1--A2, with item (8) supplied by T7.
+- Theorem 7.11 at the standard POLYNOMIAL pair scope consumed by the front end: V2 in r8-assembly-r2-small-corner-theorem-20260916.md, using the two new ramified endpoint exclusions and the explicit symplectic reflection. No GGV Section 7 result is a premise of V2.
 
-These are replacements of the USED implications, not claims to have formalized every source proposition in its maximal stated generality.
+These are replacements of the USED implications, not claims to have formalized every source proposition in its maximal stated generality. All are AUTHOR PROOF until independent review.
 
-## Remaining imported filters and finite tables
-
-GGV 4.7/5.21 (existence of the B-attaining prepared representative), 6.5/6.7/6.9, 7.6, 7.8/7.9 and 7.11 are not proved in this package. The retained H6 numerical envelope uses some of these as QUOTED-CHECKED literature inputs. They are optional for defining the larger raw marked atlas but cannot simply be deleted from an existing narrower theorem's hypotheses.
-
-In particular the d=4 triple-root classification still uses 7.11, and the reviewed (alpha,beta)=(3,5) exclusions at d=4,5 use the transformed-chart argument involving 6.9. Our checker verifies their face and chart identities, not an all-degree extension of those finite classifications.
+## The necessary five-row sieve and its now-proved continuation
 
 An exact enumeration of A1--A2 at u+v<=20, using the ramified obstruction but no stronger filters, leaves the five tuples
 
@@ -93,4 +90,14 @@ An exact enumeration of A1--A2 at u+v<=20, using the ramified obstruction but no
     (6,12; 3,1; 2,0; 2,4; 4,4),
     (8,12; 2,1; 2,0; 2,3; 6,6).
 
-This is an important negative control: the new arithmetic assertions alone do NOT imply 7.11. The enumeration imposes the displayed necessary integer tests, not the full coefficient equation (A), and none of these tuples is asserted realizable by an actual Keller pair. Promoting this sieve to the sole exceptional triple root would be an unsupported inference.
+The original checkpoint correctly recorded that this sieve ALONE does not imply 7.11. The continuation supplies the missing arguments:
+
+- (6,10) and (8,12): the symplectic reflection gives a standard native pair with new starting-coordinate sum <=8 or <=12, impossible by the same necessary sieve.
+- (6,12): its multiplicity shift reaches (10/3,4) in L_3, excluded by U2; that proof retains the later triple root already at zero.
+- (4,12), gamma=2: its shift reaches (3/2,2) in L_4, excluded by U1.
+
+Only (4,12), gamma=3 survives, giving the triple-root common factor. The bounded enumeration is exact and its exhaustive loop bounds are written in the V2 note; no all-degree statement is extrapolated from this finite check.
+
+## Remaining imports outside the replaced R2 implications
+
+GGV 4.7/5.21 (existence of the B-attaining prepared representative) remain front-end inputs. Stronger optional envelope filters and the general successor-power theorem 7.6 are not proved here. The broader reviewed (alpha,beta)=(3,5) exclusions at d=4,5 still retain their specific transformed-chart hypotheses; the V1 reflection does not purport to reprove every assertion of GGV 6.9. The H6 chart and the general H9/H10 interface need no claim that every corner is one of those small table instances.
