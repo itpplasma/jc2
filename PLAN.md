@@ -1361,7 +1361,13 @@ Published boundary: GGV B>=16 with B=16 or B>20 (J. Algebra 2017); Moh
 deg<=100, Nguyen 2025 deg<=104 (total degree); GGHV 2022 (arXiv:2204.14178)
 discards every degree pair with maximum below 125 except (72,108), whose
 surviving chart shape is (2,7,8,12); mu>=5 (Orevkov, Domrina); no
-published exclusion of any B=16 shape. Package T6
+published exclusion of any B=16 shape. Round-6 literature audits (15 Sep,
+two independent frontier runs, `r6-b16-literature-gpt-6-astra-pro-20260915.md`
+and `-audit-`): NO APPLICABLE THEOREM LOCATED through 15 September 2026;
+GGHV 2022 (Theorem 2.1: max degree >= 125 or (72,108)) covers exactly
+j = 1, 2 of the family (48j+16 < 125); GGV's ODE assertion is explicitly a
+conjecture; the old intersection-number equality became an inequality; no
+result eliminates every j. B16 is open in the literature. Package T6
 (`literature-monomial-jacobian-20260914.md`): there is no classification
 of plane pairs with a monomial Jacobian (every Keller pair pulled back by a
 monomial map has one); the fractional-power literature (generalized Magnus
