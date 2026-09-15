@@ -1627,6 +1627,19 @@ t9-m3-cas-pipeline-and-endgame-certificate:
   provenance: gate-run
   result: PASS
   seconds: 5.77
+t9-mixed-three-location-profiles:
+  cap_seconds: 300
+  command:
+  - python3 check_t9_mixed_three_location.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_t9_mixed_three_location.py: 76dd41e03592848559a575c5297333a1d430deb1e1c86ab1159ecb330a3ac329
+    research/general-pq-carry-20260911/t9-mixed-three-location-20260915.md: 0ab31de3b69536ef7e8a8aecce107f22deeec66a0e53f41b8894f6aad60066f6
+    research/general-pq-carry-20260911/t9_mixed_three_location_family.py: 3152b62c40f685673e7fa2064967cc6160b9c0686ba10779be45aac0b61363bf
+    research/general-pq-carry-20260911/t9_mixed_three_location_lib.py: aa4e29f72083a897fd5e7a1566f87de5d2116bf9774eef22515e180dd0dab97b
+  provenance: gate-run
+  result: PASS
+  seconds: 37.79
 t9-resj-ideal-primary-socle-weights:
   cap_seconds: 600
   command:
