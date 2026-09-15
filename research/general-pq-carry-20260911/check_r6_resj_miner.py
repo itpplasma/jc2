@@ -8,6 +8,8 @@ Predictions BEFORE execution:
   3. The two monomial branches obey the same leading quadratic at every d.
   4. A direct coefficient solve of the ORIGINAL equation at d=3, both
      roots, accounts for all coefficients and yields homogeneous b/rows.
+  5. The d=3 central-fibre ideal is (q1^5,c) at BOTH roots.
+  6. The finite-module hostile algebra has nonzero b^3.
 These are regression oracles for the written all-d proofs, NOT an all-d
 zero-locus decision. Python 3 + SymPy; intended runtime below 60 seconds.
 """
@@ -97,7 +99,24 @@ def main():
                   sp.simplify(p.subs({d:degree,lam:root})) == 0 and root != 0)
 
     for root in (sp.Rational(-1,4),sp.Rational(1,12)):
-        direct_d3(root)
+        q1,c,b,rows = direct_d3(root)
+        central = [sp.Poly(f.subs(c,0),q1) for f in [b]+rows]
+        g = central[0]
+        for f in central[1:]:
+            g = sp.gcd(g,f)
+        check(f'd=3 lambda={root}, central fibre ideal q1^5',
+              g.monic().as_expr() == q1**5)
+
+    x,c,B = sp.symbols('x c B')
+    for degree in (3,4,7):
+        p = 2*degree-1
+        for n in (p-1,p,p+2,3*p):
+            rem = sp.rem(x**n,x**p-B,x)
+            expected = B**(n//p)*x**(n%p)
+            check(f'finite-module control d={degree}, exponent {n}',rem == expected)
+        # Reduction only by c^2 leaves every x-power unchanged.
+        check(f'finiteness does NOT kill b^3, d={degree}',
+              sp.rem(x**(3*p),c**2,c) == x**(3*p))
 
     x = sp.symbols('x')
     C,D = x*x*y*(y+1)**3, x*y*(y+1)
