@@ -443,3 +443,474 @@ identified, negative kernels are not removed, and the squarefree assertion
 concerns V, NOT h. The zero-source compositions do not satisfy C!=0;
 Abhyankar's variable source does not meet Theorem 4's constant-source
 hypothesis. The old (6,9) noncoprime control remains valid.
+
+
+<!-- Sections 9-12 below were recovered by the controller on 15 September 2026 from the worker's staged base64 delivery (branch worker/r4-h9-upload-staging-20260914); one 2-character lacuna in section 9 is marked; the accompanying checker suffix arrived with a syntax error and is NOT appended (the reviewer used its own oracle). -->
+
+## 9. R4 route (b), checkpoint B: complete-pair continuation beyond the source-residue classification
+
+The existing section 8 source-residue classification and its checker remain unchanged.
+The argument below is an independent continuation using the actual complete Laurent pair;
+its theorem and prediction numbers are shifted to avoid collisions with checkpoint A.
+
+
+14 September 2026. **AUTHOR PROOF, unreviewed.** This section assumes a
+characteristic-zero coefficient field embedded in C, coprime integers
+`1<m<n`, and the formal ring `R=C[[u]]((t^-1))`: finite upper t-degree,
+regular coefficients at u=0, and unrestricted lower/negative t-modes.
+Its assertions concern the ACTUAL pair and source, not a separately
+truncated root projection. Sections 0--8 above are retained; the branch checkpoint-A source-residue classification is preserved. The R3
+referee's AS hypothesis is not used or reformulated.
+
+**Theorem 5 (simple-root source gap).** For every integer W>=1 there is
+no F,G in R such that
+
+    F=A(u)^m t^(mW)+lower, G=A(u)^n t^(nW)+lower,
+    ord_0 A=1,
+    J_(u,t)(F,G)=c(u)t^p+lower, c(0)!=0,
+    p in {W-1,W}.                                           (R4.1)
+
+The source's lower coefficients must also be regular at u=0; this is
+automatic for a Jacobian in R. Nonzero scalar factors in the two top
+coefficients are harmless. In particular gcd(mW,nW)=W is NOT assumed
+one. There is no lower support bound and no positive-digit assumption.
+
+**Proof, p=W.** Induct on W. Put H=m+n-1 and
+`w_c=H/(HW-1)`. Initially the pole Newton vertices of F,G, with coordinates
+(t exponent, u order), are `(mW,m)` and `(nW,n)`. A positive-weight face
+of positive pole degree contains only positive t-exponents, because its
+coefficient orders are nonnegative. There are finitely many such candidate
+vertices even though negative t-modes are unrestricted.
+
+Let w be the FIRST break of either initial vertex as the slope decreases
+from infinity. If this break is above w_c, write w=b/a in lowest terms.
+The top pole degrees are mD,nD with D=Wb-a>0. Their sum exceeds the
+source pole degree T=(W+1)b-a since
+
+    (m+n)D-T=(HW-1)b-Ha>0.
+
+Consequently their full angular bracket vanishes. If its faces are f,g,
+then `m f g'-n f'g=0`, whence `g^m=constant*f^n`; coprimality gives
+`f=h^m,g=constant*h^n` with h polynomial of degree W. This is a consequence
+of the ACTUAL source and leading-degree bounds, not of a leading
+coefficient in isolation. Both faces are nonmonomial: one cannot break
+alone while the other remains a monomial.
+
+Let l<W be the least exponent of h. It is positive because D>0.
+If k_F,k_G are the u-orders of the least terms of f,g, their supporting
+lines give `k_F/m=k_G/n=1-w(W-l)`. These two integral orders and
+`gcd(m,n)=1` force that common value to be an integer. It lies in [0,1),
+so it is zero. Therefore `b=1, a=W-l`. The face's cyclic character (or
+the unique normalized common root of both faces) now gives exactly
+
+    h(z)=constant*z^l*(z^(W-l)+eta), eta!=0.                 (R4.2)
+
+In particular every nonzero root gamma of h is simple. Make the complete
+ramified substitution `u=s^a, t=z/s`, then put `tau=1/s`. At z=gamma
+all transformed coefficients are regular, including negative z powers.
+The transformed pair has upper tau-degrees ml,nl and a common top root
+with a simple zero. Directly, the determinant is `a*tau^(-a)` and the
+source's top term is
+
+    a*c(0)*z^W*tau^l.
+
+Its coefficient is nonzero at gamma. Every lower source term has smaller
+tau-degree. Thus this is (R4.1) with W replaced by l<W, contradicting
+induction. The substitution is made on COMPLETE series: for each new
+coefficient only finitely many old t-indices contribute. No endpoint
+condition is imposed on a commuting subtraction.
+
+It remains that no first break occurs above w_c. At w_c use the primitive
+integers `a=HW-1,b=H`. The initial pole degrees are exactly m,n. A face
+exponent i is congruent to mW (or nW) modulo a and is positive. Since
+`a>=nW` and `a>mW`, the only possible positive face exponents are mW,nW
+(the equality case a=nW permits only the additional exponent 0, which
+cannot have positive pole degree). Both faces are monomials. Their
+bracket is zero, although their pole degree sum to the source degree
+`T=m+n`. Higher terms cannot supply that leading source. Contradiction.
+This proves the base case as well, since no integer 1<=l<W exists at W=1.
+
+**Proof, p=W-1.** The same induction uses threshold w_c=1/W. Any earlier
+break has `(m+n)(Wb-a)>Wb-a`, and gives (R4.2). The transformed source
+has degree l-1, so induction applies. If no earlier break occurs,
+substitute `u=s^W,t=z/s`. Both complete F,G have nonnegative s-orders,
+so their Jacobian in (s,z) has no s^-1 term: differentiation annihilates
+the s^0 coefficients. But the transformed source has leading term
+`W*c(0)*z^(W-1)*s^-1`, nonzero. This is impossible. QED.
+
+**Closure under the substitutions.** A monomial `u^k t^i`, k>=0, i<=S,
+becomes `s^(ak-bi)<<~2 chars lost here~>>i`. For any bounded s-order, i is bounded below as
+well as above, so only finitely many i and k contribute. Each angular
+coefficient is a Laurent polynomial in z, regular at every gamma!=0.
+Expansion about gamma and inversion of s therefore return to the same
+formal category. Lower source terms stay lower at every positive slope.
+This explicitly handles unbounded negative endpoint modes and repeated
+ramified changes; it is not a polynomial-chart argument reused unchanged.
+
+This proves a genuine universal Laurent obstruction, rather than AS.
+It does not yet say that an arbitrary noncollapsed marked corner produces
+such a simple-root germ. The following sections construct that germ in
+the first H5 calibration.
+
+## 10. Iterated source geometry: the H5 primary edge, now uniformly
+
+**AUTHOR PROOF, unreviewed.** In sections 9--11 the hypotheses are the
+ACTUAL regular Laurent pair, coprime `1<m<n`, upper degrees `6m,6n`,
+common leading coefficient root of order 15 at `delta=u-lambda`, and
+nonzero constant Jacobian. These hold for the marked H5 system under
+its stated support/face hypothesis, including the `4m -> 6m` rescaling;
+that hypothesis is NOT promoted to a coverage theorem. No H9 collapse,
+AS, top-moment sufficiency, or unproved endpoint construction is assumed.
+
+The original R3-H5 final note proves the primary-edge conclusion at
+(2,3). Its file `r3-h5-decide-23-gpt-6-astra-pro-20260914.md`, blob
+`7da54680d9f9670d499adde5b4cecadc74d7afa6`, was read. The review at
+`controller-uniform/reviews/r3-h5-decide-23-astra-opus.md`, blob
+`08ad94c6a8397ab7de5968bdc00e2f0d140ea01f`, reviews an EARLIER checkpoint,
+not the final graph. Accordingly the graph is independently rederived
+here; no review of that final graph is inferred from the older review.
+
+### 10.1. Two elementary tools with their complete source scope
+
+For a positive slope w=b/a use `delta=s^a,v=z*s^-b`. A common-power
+face has `F=s^(-mD)h(z)^m+...`, `G=s^(-nD)h(z)^n+...`, with
+`D=Lb-Ka>0`, where `(L,K)` is its highest normalized root vertex.
+If the source has upper degree p and regular unit coefficient, set
+`T=(p+1)b-a>0`. Theorem 1, applied after COMPLETE resonant subtractions,
+gives a polynomial R satisfying
+
+    D R' - T(h'/h)R = C*z^p, C!=0.                         (R4.3)
+
+This is Theorem 1 with its numerator `A*phi` instead of `A*phi/rad(A)`,
+and with the nonzero scalar m absorbed into C. It does NOT say the
+subtracted remainder obeys the original lower support bound. Every
+nonzero root of h is a simple zero of R and has multiplicity r with
+`D-Tr != 0`. At zero, if h has multiplicity l, the coefficient at the
+first possible order j-1 of the left side is `(Dj-Tl)*lc_0(R)`.
+These facts follow by local Laurent expansion, retaining zero resonances.
+
+**Constant-source homothety.** For p=0 the pole polygons of the actual
+pair remain in ratio n:m for EVERY w>1. Indeed while both pole degrees
+are positive, a vanishing top bracket makes their monomial vertices
+proportional; continuity preserves the initial ratio. A first failure
+could occur only when their sum equals the source pole degree b-a.
+But both angular faces are divisible by z, so their angular bracket is
+also divisible by z and cannot equal a nonzero constant. Neither pole
+degree can reach zero at w>1, since both would reach zero together while
+the source pole degree remains positive. This proves the assertion.
+Coprimality now makes every common vertex `(mL,mK),(nL,nK)`  together while
+the source pole degree remains positive. This proves the assertion.
+Coprimality now makes every common vertex `(mL,mK),(nL,nK)` integral
+in normalized coordinates `(L,K)`, and every common face `h^m,h^n`.
+
+In particular, for upper degrees m,n and common coefficient root order
+e>=2, p=0 is impossible: a common positive vertex has L=1 and no smaller
+positive L exists. The initial vertex (1,e) would reach zero at w=e>1.
+We will use this **degree-one repeated-root obstruction** below.
+
+### 10.2. Exhaustive primary graph without an (m+n)-dependent cutoff
+
+The primary normalized vertex is (6,15). Every subsequent vertex has
+`1<=L<=6`, `0<=K<=15`, strictly decreasing L, K, and successive edge
+slopes strictly decreasing. The final vertex as w decreases to 1 has
+K<=L. For an edge `(L,K)->(l,k)` define
+
+    w=(K-k)/(L-l)=b/a>1, D=Lb-Ka>0, T=b-a,
+    h=z^l P(z^a), d=deg P=(L-l)/a,
+    N=TL/D.                                                (R4.4)
+
+The exponent character follows from BOTH powers h^m,h^n and Bezout,
+not from coprimality of the effective indices mD,nD. Let r_i be the
+positive multiplicities of the distinct nonzero roots of P; their sum
+is d, and all such partitions are kept. Equation (R4.3) forces
+
+    N integer >=2, N=1 mod a, N*l!=L,
+    1+a*number_of(r_i)<=N, N*r_i!=L for every i.            (R4.5)
+
+Proof: R has simple zeros at all roots of h, degree >=2, and infinity
+forces deg R=N. Averaging R by the character z->zeta*z, with target
+character one, is again a solution and cannot lower its degree, since
+any solution has degree N. The resonance exclusions follow at each root.
+No inequality involving m+n is needed in this NECESSARY graph.
+
+Here is its entire reachable adjacency table; the entries are endpoint
+and slope. An empty entry has no outgoing edge. It can be checked using
+only (R4.4)--(R4.5), L<=6, K<=15, and partitions of integers <=5.
+
+    (6,15): (1,0):3; (1,2):13/5; (2,3):3; (3,6):3;
+            (3,7):8/3; (4,7):4; (4,9):3; (5,11):4; (5,12):3
+    (5,12): (1,2):5/2; (3,7):5/2
+    (5,11): (1,2):9/4; (2,4):7/3
+    (4,9):  (1,2):7/3
+    (4,7):  (2,3):2
+    (3,7):  (1,2):5/2
+    (3,6):  (1,0):3; (2,3):3
+    (2,4), (2,3), (1,2), (1,0): none.
+
+Only (1,0) satisfies K<=L among reachable terminal vertices. The route
+via (3,6) would repeat slope 3 and is not a Newton path. Therefore the
+ONLY complete path is `(6,15)->(1,0)`, slope 3, uniformly in m,n.
+The checker enumerates this finite graph twice: rational endpoint slopes
+with unordered partitions, and primitive integer normals with ordered
+compositions. Independent depth-first and breadth-first paths agree.
+This is an exact bounded graph after a universal reduction, not an
+extrapolation from finitely many (m,n).
+
+Set `delta=t^-1,v=z*t^3`. Its determinant is t, so the actual source is
+`-kappa*t`. The new upper degrees are 3m,3n, with common coefficient h
+of degree six and a SIMPLE zero at z=0. Equation (R4.3) is now
+
+    3 R' - 2(h'/h)R = C, deg R=4.                          (R4.6)
+
+In particular h has at most four distinct roots. At each nonzero root
+gamma of h, let r=ord_gamma h, 1<=r<=5. The local pair has normalized
+initial vertex `(3,r)`, source degree p=1, and regular coefficients.
+
+## 11. Second edges, the three source-contact families, and H5 emptiness
+
+**AUTHOR PROOF, unreviewed.** All hypotheses of section 9 are retained.
+We continue the complete pair at every nonzero root gamma, not the
+rational source completion at that root.
+
+### 11.1. The only possible failure of common-power continuation
+
+For p=1 use slopes w>1/2, so T=2b-a>0. Until a noncommuting sourced
+face occurs, the same continuity argument gives common vertices m(L,K),
+n(L,K). If no such event occurs, a complete path must reach K<=L/2.
+At the first noncommuting face its pole degrees are mD,nD and
+
+    (m+n)D=2b-a.                                          (R4.7)
+
+Its angular faces f,g have positive least exponents i,j. Their bracket
+is a nonzero multiple of z. Thus i=j=1; its lowest coefficient is then
+nonzero because m!=n. The regular coefficient orders of these two
+lowest monomials are
+
+    k_F=(b-mD)/a, k_G=(b-nD)/a, k_F+k_G=1.
+
+They are nonnegative integers and k_F>k_G. Hence k_F=1,k_G=0, so
+`b=nD,a=(n-m)D`. Primitivity and gcd(m,n)=1 imply exactly
+
+    D=1, (a,b)=(n-m,n), nL-(n-m)K=1.                      (R4.8)
+
+This is a proved source-contact alternative, not permission to assume
+that all faces commute. In particular the effective mD,nD need not be
+coprime until (R4.8) actually proves D=1 at this event.
+
+### 11.2. Exhaustive secondary graph, including the zero-root resonance
+
+For a common edge define D, h, a, b as in (R4.4), now T=2b-a and
+w>1/2. At nonzero roots require `D-Tr_i!=0`. At zero require `2D-Tl!=0`.
+There are TWO possibilities for (R4.3):
+
+- deg R=2: it requires a=1, one distinct nonzero root, `D=Tl`,
+  and `2D!=TL`. This genuine exception is kept.
+- deg R=N=TL/D>=3: N is integral, N=2 mod a, and
+  `N>=e0+a*number_of(r_i)`, where e0=1 if a=1 and D=Tl,
+  otherwise e0=2.
+
+To justify completeness, rad h divides R. Source order one makes the
+zero of R have order two unless its linear coefficient is resonant
+(D=Tl). If degree is bigger than two, infinity forces deg R=N.
+Average by character two. If this lowers the degree, it yields a degree-
+two solution already in the first case. Otherwise N=2 mod a. This is
+why an integer-N test alone would wrongly delete a valid stratum.
+
+Both independent enumerations give the following ENTIRE reachable
+secondary graph, again omitting any m+n-dependent source-sum cutoff:
+
+    vertex   possible endpoint / slope        nonzero-root partition
+    (3,1)    (2,0) / 1                         (1) [degree-two exception]
+    (3,2)    (1,0) / 1                         (2)
+    (3,3)    (1,0) / (3/2)                     (1), a=2
+    (3,4)    (1,1) / (3/2)                     (1), a=2
+    (3,5)    (1,1) / 2; (2,3) / 2             (1,1) or (2); (1)
+    (2,3)    (1,1) / 2                         (1)
+    (1,1), (1,0), (2,0): none.
+
+For r=4,5 there is NO decreasing-slope path to K<=L/2. The apparent
+(3,5)->(2,3)->(1,1) repeats slope 2, and (1,1) is NOT a permissible
+terminal vertex at the correct threshold 1/2. Therefore these cases
+must take a noncommuting exit. Applying (R4.8) at every reachable vertex
+leaves only
+
+    at (3,4): n=4m-1;
+    at (3,5): 2n=5m-1;
+    at (2,3): n=3m-1.                                    (R4.9)
+
+No exit is possible at K<=L, since
+`nL-(n-m)K=n(L-K)+mK>=m>1` for K<=L, L>=1.
+All other listed vertices fail (R4.8) identically when 1<m<n.
+
+### 11.3. The two surviving repeated-root edges are actually impossible
+
+For r=2 the only path gives `h_2=z(z-beta)^2`, beta!=0, with normal
+(a,b)=(1,1), D=1,T=1. It has a polynomial source primitive: with
+R=z(z-beta), `R'-(h_2'/h_2)R=-z`. Thus the first source equation alone
+MUST NOT be used to exclude it. Instead make the complete substitution
+at this edge and continue at z=beta. The transformed upper degrees are
+m,n, source degree T-1=0 with unit leading coefficient, and the common
+coefficient root has multiplicity two. The degree-one repeated-root
+obstruction in section 9.1 gives the contradiction.
+
+For r=3 the only path gives `h_2=z(z^2+eta)`, eta!=0, normal (a,b)=(2,3),
+D=3,T=4. Again the source equation is soluble: with R=z^2(z^2+eta),
+`3R'-4(h_2'/h_2)R=2eta*z`. Continue the complete pair at EITHER nonzero
+root. Both roots are simple, the transformed upper degrees are 3m,3n,
+and the source degree is T-1=3 with nonzero coefficient. This is exactly
+Theorem 5 with W=3,p=3, hence impossible. Both roots and every zero
+coefficient in the other terms have been retained.
+
+Thus multiplicities two and three are excluded for EVERY coprime m,n,
+not just by tests at (2,3). If (R4.9) fails, multiplicities four and five
+are excluded as well. But h has degree six, a simple zero at zero, and
+at most four distinct roots by (R4.6). It cannot have only simple roots.
+This proves the following two conclusions.
+
+**Theorem 6 (full H5 calibration decision).** The entire marked H5
+(2,3), d=6 residual system, with all eighteen rows, both endpoints,
+all positive membership conditions, and c*lambda*kappa!=0, is EMPTY
+under its inherited support/face hypothesis. Indeed (m,n)=(2,3) meets
+none of (R4.9). The contradiction applies to the actual pair reconstructed
+from the full system, not just a selected prefix. No period, negative row,
+endpoint constant, or marked zero stratum is discarded. This is an
+AUTHOR PROOF pending an independent referee, not project promotion.
+
+**Theorem 7 (uniform necessary H5 arithmetic).** Under the same H5
+leading/support hypotheses for any coprime 1<m<n, every solution with
+kappa!=0 must satisfy at least one of the three equations (R4.9).
+This remains a necessary-condition theorem, not emptiness of those
+families and not a theorem covering other corners.
+
+## 12. Genuine critical controls, uniform frontier, and delivery record
+
+**AUTHOR PROOF, unreviewed, for the controls and implications stated
+here; OPEN for universal H9.** The hypotheses of Theorems 5--7 are not
+weakened in this section. Route (b), not AS, was followed throughout.
+
+### 12.1. Why the remaining contact families are not silently excluded
+
+For every m>=2 and d in {3,4}, put n=dm-1, a=n-m, X=z^a, P=X-1.
+There is a monic degree-d polynomial Q defined by q_d=1 and
+
+    q_(j-1)=-q_j*(mj-1)/(m*(d-j+1)), j=d,...,1.
+
+Direct coefficient comparison proves
+
+    X*(m P Q'-n P'Q)-P Q=q_0,
+    q_0=(-1)^d product_(j=1)^d(mj-1)/(m^d d!) != 0.
+
+Thus f=zP(z^a), g=zQ(z^a) satisfy
+`m f g'-n f'g=a*q_0*z`, precisely a nonzero sourced angular contact.
+These are controls for the n=3m-1 and n=4m-1 exits, NOT marked solutions
+of H5 and NOT plane Keller counterexamples. They show why the source
+contact alternative cannot be discarded by another homogeneous ODE test.
+The checker proves the recurrence identity with symbolic m as well as
+reconstructing the angular polynomials at exact sample values.
+
+Two genuine Laurent controls delimit Theorem 5 itself. If A=u*t^W,
+then `F=A^2+t, G=A^3+(3/2)At` has source `-(3/2)t^(W+1)`:
+raising the source degree by one permits a pair. If instead
+`F=A^2+t, G=F^2+A`, its source is `-t^W`, but its indices are (2,4),
+not coprime. Dropping either the source-degree condition or coprimality
+would therefore make the new theorem FALSE. Both are verified directly.
+
+### 12.2. Exact further finite system, should a cluster probe be used
+
+No further computer algebra is used or needed in the AUTHOR PROOF of
+Theorem 6. To probe the genuinely remaining H5 families rather than
+rerun (2,3), the smallest pairs are (2,5), (2,7), and (3,7).
+For a fixed such pair define, separately for q=m,n,
+
+    F_q=sum_(j=-3q)^(6q) sum_(a=max(0,ceil(j/2)))^(6q+2j)
+                    c^(q)_(j,a) u^a v^j,
+    [v^(6q)]F_q=[u(u-lambda)^5]^(3q),
+    [u^(6q+2j)v^j]F_q=[Z^(j+3q)](Z-c)^(6q)(Z-4c)^(3q).
+
+Keep every unprescribed coefficient as a variable, including zero values,
+and impose ALL coefficients of
+
+    J_(u,v)(F_m,F_n)+kappa=0,
+    zeta*c*lambda*kappa-1=0.                              (R4.10)
+
+The Jacobian rows range from `-3(m+n)-1` through `6(m+n)-1`; zero rows
+may be omitted only after symbolic identification as zero. These equations
+encode both full marked faces and the exact support, not a generic branch
+or only a high-row truncation. The intended finite question is whether the
+resulting ideal is the unit ideal, retaining all coefficient strata. A
+certificate at these three pairs would prove only those fixed cases.
+No claim is made that this computation was run, or that it would prove
+(R4.9) empty for every m. Heavy runs belong to the controller, not this file.
+
+### 12.3. Four U2 obstructions, now with the precise scope boundary
+
+Negative endpoint modes: the proofs use complete upper-bounded Laurent
+series. The ramified coefficient-finiteness proof in section 8 handles
+every lower mode and every repeated pullback. E_- is never fabricated.
+Nonpositive digit valuations: no A-adic digit separation is used. Only
+orders of coefficients of the actual regular pair enter the Newton hull.
+Noncoprime effective indices: common roots are extracted using the actual
+coprime m,n; Theorem 1 keeps every rational effective-root resonance.
+Theorem 5 explicitly allows gcd(mW,nW)=W>1; its critical descent changes W.
+Atlas versus adapted collapse: every new transformation is written down,
+including its determinant and coefficient ring. The H5 proof gives
+emptiness, not a false equality of raw atlas degree and adapted degree.
+A universal global adapted filtration has still not been constructed.
+
+### 12.4. Computation and access record
+
+Predictions P16--P18, P20--P25 were recorded before their runs; the final
+checks pass. P15 predicted that removing the m+n-dependent primary graph
+cutoff leaves the same unique path: confirmed. P19 explicitly allowed
+extra secondary edges after removing that cutoff: none appeared.
+P14's exploratory prediction that the r=5 graph already has no path at
+threshold w>1 was FALSE: (6,10)->(2,2), slope 2, survived that coarse
+actual-F graph. The corrected source-positive threshold is w>1/2;
+(2,2) is not terminal there, and section 10 supplies the complete argument.
+The degree-two polynomial-source exception was also explicitly retained
+before the final enumeration. A harness initially compared a SymPy Float
+zero with integer zero; rational arithmetic replaced that comparison.
+Full combined validation: 1,239 PASS (298 unchanged baseline checks plus
+941 new checks), 12.74 seconds wall time; SymPy only, no Groebner bases.
+No counterexample to Theorems 5--7 was found by these checks. Checks do
+not replace an independent review of the proofs.
+
+The original two files were read using the GitHub connector and their
+baseline contents verified against Git blob SHAs
+`fee19fe0313567f809797a8f9682a9d754fb5ab0` (note) and
+`cd4321558874515bca69e90956b746acf61e6d2f` (checker), at
+`main@477af67d11dfd98f484961aa13e2260989ba93c8`.
+Every reviewed byte and the branch checkpoint-A source-residue classification are preserved.
+This continuation is appended on the existing worker branch through the GitHub connector.
+The delivery workflow requires the merged checker to pass before creating the delivery commit.
+No repository-wide integration gate or independent referee pass is claimed. The branch is
+`worker/r3-h9-universal-pole-lemma-gpt-6-astra-pro-20260914`.
+
+## First gap (R4, superseding the historical gap for this continuation)
+
+Within Theorem 6's exact marked H5 (2,3) scope, none is identified: the
+claim is a complete AUTHOR PROOF awaiting independent review. For
+universal H9, the missing step is no longer a definition of AS. It is
+to rule out an actual marked completion taking a noncommuting contact,
+or to construct a terminating blowup argument for the remaining general
+corner data. Already at H5 the only possible escapes are the three
+arithmetic families (R4.9), and section 11.1 supplies source-soluble
+angular controls on two of them. They cannot be promoted to marked
+solutions, but their exclusion has not been proved. No assertion of
+full JC2, universal H9 collapse, or B16/(Res_j) closure follows here.
+
+## Controls (R4 continuation)
+
+The original checker, all 298 baseline checks, and checkpoint A's 52 additional checks are retained verbatim. Their
+completion/finite-row, n=5, (32,48), extreme-row, both-root, zero-Jacobian,
+Abhyankar, automorphism, K1/K2, and compulsory negative-cover controls
+are rerun. A control that fails the actual exact source or prescribed
+common-power top is not a solution of the premises of sections 9--10.
+Abhyankar's displayed pair has x-degrees 2 and 1, not coprime indices
+1<m<n of Theorem 5; P=x+y^16,Q=y+P^2 similarly has reduced ratio 1:2.
+No general perfect-power statement from a leading coefficient is used.
+The source-soluble repeated secondary faces are explicitly checked and
+NOT excluded until their actual complete-pair pullbacks are taken.
+The new noncoprime and source-degree-plus-one controls pass, as do the
+nonzero critical angular models. Every root orbit and zero stratum is
+included in the two independent finite-graph enumerations.

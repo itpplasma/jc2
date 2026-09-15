@@ -826,6 +826,19 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
     is a classification, not an exclusion, and leaves the FIRST GAP
     (AS as a hypothesis) unchanged. H9 OPEN; the F-only formulation is
     dead by the reconnaissance; the F+G mechanism is the next attempt.
+    Status (chris, 15 Sep 12:00): the worker's route-(b) sections 9-12
+    (recovered from a corrupted staged delivery; checker suffix not
+    recoverable) passed a third Opus review (CONDITIONAL-PASS, 27
+    checks) and are merged: Theorem 5, the simple-root source gap for
+    every W and coprime (m,n) (a universal obstruction on the complete
+    pair); the exit graphs uniform in (m,n) at the H5 shape; Theorem 6,
+    a second independent proof of the H5 emptiness with fewer
+    hypotheses; Theorem 7, at the H5 shape every kappa != 0 solution
+    satisfies n = 4m-1, 2n = 5m-1 or n = 3m-1 (necessary conditions; the
+    "exceptional families" of the external summary live HERE, not in
+    H10); section 12.2 specifies the finite probes at (2,5), (2,7),
+    (3,7), which the T9 lane is building. H9 itself OPEN: no Theorem-5
+    germ or exit graph is constructed for a general marked corner.
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.
