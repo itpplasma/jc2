@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exact high-tail Euler-current identities; no Groebner calculation.
 
-Frozen prediction: in d > 3h and d+4 > 4h, all original quartic
+Frozen prediction: in d > 3h, all original quartic
 residuals belong to the coefficient ideal of the cubic current U*V.
 This does NOT predict that every degree-four monomial belongs to it.
 All arithmetic in the proof tests is Q(lambda) or characteristic zero.
@@ -57,6 +57,8 @@ def residual(d: int, h: int, w):
     for r in range(4*d+1):
         E.append((k+2*r)*get(L2,r)-3*get(LQ2,r)+3*c*get(LQ,r-d)-2*source_b*get(L,r-2*d+1)+rat(3,8)*get(Q4,r)-rat(3,4)*c*get(Q3,r-d)+rat(3,2)*source_b*get(Q2,r-2*d+1)-3*mu1*get(Q,r-3*d+2)+(6*mu0 if r==4*d-3 else zero))
     assert not any(E[:2*d]) and not any(E[4*d-3:])
+    # An independent ring has y as a polynomial generator. Differentiate it,
+    # rather than recycling the descending convolution residual formula.
     S,y=ring('y',R)
     A=S.from_dict({(2*d-r,):v for r,v in enumerate(L) if v})
     q=S.from_dict({(d-r,):v for r,v in enumerate(Q) if v})
@@ -86,6 +88,7 @@ def symbolic_identities():
     assert s.factor(fa1-(d*a-delta*U))==0
     dv=s.factor(a*fa1+U*du-2*l*fB1)
     assert s.factor(dv-(kappa*V+U*du-nu*U*U))==0
+    # Derivation identities yielding actual coefficient-ideal certificates.
     dF=du*V+U*dv; F=U*V
     assert s.factor(2*V*dv-2*kappa*V*V-2*(du-nu*U)*F)==0
     assert s.factor(4*U**3*du-4*nu*U**4-4*U*dF+4*(du+kappa*U)*F)==0
@@ -97,6 +100,8 @@ def symbolic_identities():
     EE=s.Poly(s.expand(6*(AA-qq*qq/4+c*qq/4)**2-4*AA*dd*T*s.diff(AA,T)-6*(c*qq/4)**2),T,c)
     al0=s.solve(EE.coeff_monomial(T**3*c),al)[0]
     assert s.factor(EE.coeff_monomial(T*T*c*c).subs(al,al0)-eta)==0
+    # Positive-root and negative-root domains |w|>3; each shifted factor
+    # has a nonzero constant and coefficients of just one sign.
     z=s.symbols('z')
     for sg in [1,-1]:
         cc=s.Poly((3*w**3-8*w*w+9).subs(w,sg*(z+3)),z).all_coeffs()
@@ -105,7 +110,7 @@ def symbolic_identities():
 
 
 def current_oracle(d: int, h: int, w):
-    assert d>3*h and d+4>4*h
+    assert d>3*h
     R,X,L,Q,E,b,lam,rw=residual(d,h,w)
     assert not b
     W=tuple(range(h,1,-1))+(0,)
@@ -125,6 +130,22 @@ def current_oracle(d: int, h: int, w):
     for e,f in enumerate(F):want[3*d-e]+=f*(R.domain(3)/(8*lam**3))
     for e,f in enumerate(H):want[4*d-e]+=f
     assert all(kill(v)==kill(z) for v,z in zip(E,want))
+    # Recover cubic coefficients from the actual, possibly collided rows.
+    # H_e is an explicit sum of u_i*F_(e-i); in the row 3d-j,
+    # e=d+j and e-i>j. Descending j therefore gives a triangular inverse.
+    recovered={}
+    for j in range(3*h,3,-1):
+        e=d+j
+        correction=R.zero
+        if e<=4*h:
+            for i,u in enumerate(U):
+                jj=e-i
+                if not u or jj>3*h or jj<4:continue
+                assert jj>j and jj in recovered
+                co=2*(R.domain(i)-nu)/(R.domain(e)-2*kappa)-4*(R.domain(e-2*i)-kappa)/(R.domain(e)-4*nu)+2*(R.domain.one+(2*rw-4*d)/(d-i))
+                correction+=u*recovered[jj]*co*(R.domain(3)/(32*lam**4))
+        recovered[j]=kill((E[3*d-j]-correction)*(8*lam**3/R.domain(3)))
+        assert recovered[j]==kill(F[j])
     for i,u in enumerate(acur):assert kill(L[d-i])==kill(u)
     for i,u in enumerate(U):
         assert kill(P[i]*(2*lam)-acur[i])==kill(u)
@@ -140,7 +161,7 @@ def main():
     signal.alarm(55);start=time.monotonic()
     symbolic_identities()
     if not args.symbolic_only:
-        pairs=[(args.d,args.h)] if args.d is not None else [(7,2),(10,3),(13,4),(17,5),(27,6),(27,7),(48,8)]
+        pairs=[(args.d,args.h)] if args.d is not None else [(7,2),(10,3),(13,4),(16,5),(19,6),(22,7),(25,8)]
         for d,h in pairs:
             for sign in [1,-1]:current_oracle(d,h,sign*s.sqrt(3*d))
     print(f'PASS completed in {time.monotonic()-start:.3f}s')

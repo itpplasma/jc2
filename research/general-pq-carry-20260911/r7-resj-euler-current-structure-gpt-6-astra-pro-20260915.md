@@ -2,8 +2,7 @@
 
 **AUTHOR PROOF, independent review pending.** All statements are in
 characteristic zero, at BOTH leading roots, including split root algebras.
-This proves a uniform structure theorem for all separated high-coordinate
-sections. It does NOT prove finite colength of the full residual algebra.
+This proves a uniform structure theorem for all high-coordinate sections satisfying d>3h. It does NOT prove finite colength of the full residual algebra.
 
 Intended branch: `worker/r7-resj-hilbert-betti-gpt-6-astra-pro-20260915`.
 Read main: `4a7add6104d021c2f2f3b0e903f66d15096b56c9`.
@@ -19,7 +18,7 @@ no remote commit or push, main/max edit, or status promotion is asserted.
       R7 high sections; R8 high-band cubes and free cover.
     FIRST GAP: the low-coordinate, nonseparated region of the full A_d.
     FALSIFIER: failure of the original square, coefficient change,
-      scalar units, quartic identities, or block-separation inequalities.
+      scalar units, quartic identities, or triangular collision elimination.
     FORBIDDEN: section = full algebra; coefficient(U^4) = all quartic
       monomials; modular deficiency = characteristic-zero deficiency.
     CHECK: check_r7_resj_euler_current.py; rational-function identities
@@ -29,9 +28,9 @@ no remote commit or push, main/max edit, or status promotion is asserted.
 
 Fix integers h>=2 and d with
 
-    d>3h,                 d+4>4h.                              (1)
+    d>3h.                                                     (1)
 
-Thus d>=max(3h+1,4h-3) is sufficient. Set all q_i with i<d-h equal
+In particular d>=3h+1 is sufficient. Set all q_i with i<d-h equal
 to zero, retaining every other coefficient, including c. Write
 
     C_(d,h)=A_d/(q_1,...,q_(d-h-1)),
@@ -124,14 +123,12 @@ Q(lambda) by the checker. Solving the first equation of (7) coefficient
 by coefficient gives exactly the diagonal change (3). The second gives
 V=Rcal(U^2), including its constant coefficient modulo c^2.
 
-We must justify returning T to y^d. Modulo c^2 the cubic defect is
-between 4 and 3h, while every quartic has defect at most 4h. Hence
-T times a cubic occupies y-powers at least d+4, strictly above 4h
-by (1). The two residual blocks cannot collide. They are all within
-the RETAINED original window R_(2d),...,R_(4d-4): cubics have weight
-3d-e>2d and quartics with fewer than two c factors have defect at least
-6. Any lower-defect terms are already multiples of c^2. Thus the ideal
-is (c^2, coefficients of [T]E, coefficients of [1]E), with no omitted row.
+We must justify returning T to y^d without silently separating colliding
+blocks. Modulo c^2 the cubic defect is between 4 and 3h, and every
+quartic has defect at most 4h. Cubics have natural weight 3d-e>2d;
+quartics with fewer than two c factors have defect at least 6. Thus
+all nonzero terms are in the retained original residual window, except
+for block collisions, which are handled below rather than discarded.
 
 ## 3. Explicit differential certificates for the quartic block
 
@@ -146,8 +143,23 @@ by 4U^2 and writing U^2 DV=U D(UV)-(DU)UV. Both right sides in
 (9)-(10) have every coefficient in J. Divide their coefficient of y^e
 by the NONZERO scalar e-2kappa or e-4nu, respectively. Consequently
 all coefficients of V^2 and U^4 lie in J. Equation (8) then puts the
-entire quartic residual in J. The converse inclusion follows directly
-from the separated cubic block. This proves Theorem 1.
+entire quartic residual in J. Thus the actual ideal is contained in J.
+For the converse, make the cofactor in (8) explicit: its quartic
+coefficient H_e equals
+
+    3/(32lambda^4) * sum_i u_i F_(e-i) *
+      [ 2(i-nu)/(e-2kappa) - 4(e-2i-kappa)/(e-4nu)
+                             + 2(1+delta/(d-i)) ].           (13)
+
+At the actual row of cubic defect j, namely R_(3d-j), the two
+contributions are 3F_j/(8lambda^3) and H_(d+j). Every cubic index
+in (13) for this latter term is d+j-i>j, since i<=h<d. Starting
+at j=3h and proceeding DOWN to j=4 therefore recovers every F_j
+from actual rows and previously recovered F_(j'>j). This is an
+invertible triangular polynomial change of the rows, involving
+only scalar divisions. It remains valid when d+4<=4h, where a
+literal noncollision assertion would be false. Hence J is contained
+in the actual ideal as well. This proves Theorem 1.
 
 This argument is constructive: (9) and (10), coefficient extraction,
 and scalar division give actual polynomial cofactor certificates.
@@ -200,9 +212,10 @@ no conclusion; bounded graded computations replaced them.
 
 Run `python3 check_r7_resj_euler_current.py`. It proves the symbolic
 identities and reconstructs every original coefficient at (d,h) equal
-to (7,2),(10,3),(13,4),(17,5),(27,6),(27,7),(48,8), both roots. The d=7
-and later checks include exact quadratic fields; d=27 and d=48 check
-the two rational split components separately. Completed in under 3 s.
+to (7,2),(10,3),(13,4),(16,5),(19,6),(22,7),(25,8), both roots. The checks
+include exact quadratic fields and actual cubic/quartic collisions.
+Each recovered cubic is verified against the descending triangular
+change (13). Separate rational split checks use d=27 and d=48.
 The numeric checks are independent calibration, not the all-d proof.
 
 ## Controls
@@ -220,8 +233,10 @@ section. m^4=0 and the guessed length recurrence are not conclusions.
 ## First gap
 
 For the FULL algebra, h=d-1 violates (1). Coefficients of A then have
-higher ordinary degree and residual blocks collide after T=y^d. Thus
-(7)-(10) cannot simply be imposed on the full system. The specific open
+higher ordinary degree; the two-current expansion no longer represents
+A. The quadratic/cubic collisions addressed by (13) are NOT the missing
+step; the omitted higher A terms are. Thus (7)-(10) cannot simply be
+imposed on the full system. The specific open
 extension is a deformed current identity retaining these higher A terms
 and source b, together with a support argument for the resulting low
 coordinates. Theorem 1 and Corollary 2 are complete at their stated
