@@ -2,9 +2,10 @@
 """Exact checker for the m=0 quadratic-cover norm factorization.
 Predictions fixed before execution: original square equals -y^3/8 times
 the complementary residual; the cover norm factorization is exact for
-symbolic b,c; P and P(-z) have no common nonzero root; the leading-degree
-identity holds at both leading roots. No spectral-factor nonexistence or
-m!=0 statement is asserted. <55 s.
+symbolic b,c; P and P(-z) have no common nonzero root; if P(0)=0 then
+P'(0)=2b so the branch root is simple; the leading-degree identity holds
+at both leading roots. No spectral-factor nonexistence or m!=0 statement
+is asserted. <55 s.
 """
 import signal,time
 import sympy as s
@@ -36,6 +37,10 @@ ck('common-sheet resultant is scalar times z',s.factor(res/(3*b*b*z/c))==1)
 U0=-s.Rational(8,3)*c
 diff_sheet=s.factor((PP-(2*b+s.Rational(3,4)*b/c*(1+z)*U)).subs(U,U0))
 ck('branch common factor is at most simple in each sheet',s.factor(diff_sheet-4*b*z)==0)
+# At z=0 the cover derivative dy/dz vanishes, so only the explicit (1-z)
+# factor contributes to P'. Under P(0)=0, S^2=-8c/3 and P'(0)=2b.
+Pz0=-s.Rational(3,4)*b*U/c
+ck('branch zero of P is always simple',s.factor(Pz0.subs(U,U0)-2*b)==0)
 d,a=s.symbols('d a')
 Fd=(6-8*d)*a*a-3*a+s.Rational(3,8)
 hlead=(8*d-6)*a+3
