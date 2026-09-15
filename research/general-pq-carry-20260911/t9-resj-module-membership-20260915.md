@@ -128,7 +128,7 @@ deficiency) is labelled MODULAR.
 | 8 | 1 | 15 | 124 x 0 | 0 | 1 | not in | EXACT | weight |
 | 8 | 2 | 30 | 1597 x 315 | 315 | 316 | not in | EXACT | kernel certificate, support 631, 2285 bits, sha256 2bbe3fe1... |
 | 8 | 3 | 45 | 8644 x 7099 | 6858 | 6859 | not in | MODULAR (p = 4611686018427388081, both embeddings; and mod 30071 by the Singular GB, job 21750702) | HF_p(45) = 1786; rows exceed columns by 1545, so HF_K(45) >= 1545 exactly |
-| 8 | 4 | 60 | 30687 x 50655 | (not built) | | **in** | MODULAR (Singular GB mod 30071, root +, job 21750702: b^4, b^5, b^6 in, b^3 out); EXACT as soon as the weights 50..57 are spanned (job 21750755 of the companion note: weight 50 full, 51..57 running at writing) | s(8) = 49 mod p, 60 > 49 |
+| 8 | 4 | 60 | 30687 x 50655 | (not built) | | **in** | MODULAR (Singular GB mod 30071, root +, job 21750702: b^4, b^5, b^6 in, b^3 out); EXACT as soon as the weights 50..57 are spanned (job 21750755 of the companion note: weights 50..53 full, 54..57 running at writing) | s(8) = 49 mod p, 60 > 49 |
 
 Modular ranks use the first prime above 2^62 at which w^2 - 3d splits
 (4611686018427388081, ...073, ...039, ...073, ...081 for d = 4..8). One

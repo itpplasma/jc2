@@ -91,8 +91,9 @@ P5 (formulated at 07:50 on 15 September, after the data of d = 4..8 up to
    HF(42..61) = 7025 7503 7967 8407 8809 9163 9462 9684 9820 9858 9775
    9560 9200 8672 7963 7064 5949 4613 3044 1228, socle weight s(9) = 61,
    colength 215702 (job 21750703), and HF(62) = 0. OUTCOME: HF(48) = 906
-   at d = 8 TRUE (job 21750754, 07:55); at d = 9 TRUE at every weight
-   reached by job 21750757 (D9OUTCOME); s(9) pending (job 21750703).
+   at d = 8 TRUE (job 21750754, 07:55); at d = 9 TRUE at the weights
+   42, 43, 44, 45 reached by job 21750757 by 08:30 (7025 7503 7967 8407);
+   s(9) and the rest pending (jobs 21750703, 21750757).
 
 ## 2. Method: two pictures of one weight, and what is exact
 
@@ -156,9 +157,9 @@ weight (N_v - 1) wt(v) exists (section 4), MODULAR otherwise.
 | 4 | 14 | 15 | 8 | | | | | | 4 | holds for all v | EXACT (in and out, both roots) |
 | 5 | 21 | 22 | 11 | 8 | | | | | 5 | holds | EXACT |
 | 6 | 30 | 31 | 16 | 11 | 8 | | | | 6 | holds | EXACT |
-| 7 | 39 | 40 | 20 | 14 | 10 | 8 | | | 6 | holds | in: EXACT (weights 40..46 spanned); out: EXACT for the weights certified by job 21750752 (section 4), MODULAR (62-bit prime, both embeddings) elsewhere |
-| 8 | 49 | 50 | 25 | 17 | 13 | 10 | 9 | | 7 | holds | in: EXACT once weights 50..57 are spanned (job 21750755: 50 done); out: MODULAR (jobs 21750753/4, section 4) |
-| 9 | >= 58 exact; 61 predicted (P5) | 62 | 31 | 21 | 16 | 13 | 11 | 9 | 7 | predicted from s(9) = 61 and C4, not computed | pending: job 21750757 (modular monomial-freeness, weights 18..60 in order, reached D9WMAX at writing); the d = 9 Groebner basis 21750703 gives s(9) |
+| 7 | 39 | 40 | 20 | 14 | 10 | 8 | | | 6 | holds | EXACT (in: weights 40..46 spanned; out: exact functionals at every weight 14..39, job 21750752, section 4) |
+| 8 | 49 | 50 | 25 | 17 | 13 | 10 | 9 | | 7 | holds | in: EXACT for q1^50, q2^25, q5^10 (weight 50), q3^17 (51), q4^13 (52) by full row rank (job 21750755); q6^9 (54), c^7 (56) EXACT once job 21750755 reaches those weights (MODULAR meanwhile: the GB mod 30071 has HF(t) = 0 for t > 49); out: MODULAR (jobs 21750753/4, section 4) |
+| 9 | >= 58 exact; 61 predicted (P5) | 62 | 31 | 21 | 16 | 13 | 11 | 9 | 7 | predicted from s(9) = 61 and C4, not computed | pending: job 21750757 (modular monomial-freeness, weights 18..60 in order, reached weight 45 at writing); the d = 9 Groebner basis 21750703 gives s(9) |
 
 Reading of the table: for every variable the exponent is the first one
 whose weight exceeds s(d); no variable power enters earlier. This is a
@@ -186,9 +187,9 @@ no c^k times a q-monomial), while every element of weight > s(d) does.
 | 4 | 8..14 (all) | 9..20 | 0 | EXACT: one exact functional per weight, full support (heights 118..615 bits) | equal at every weight |
 | 5 | 10..21 (all) | 20..102 | 0 | EXACT (heights 216..3400 bits) | equal |
 | 6 | 12..30 (all) | 44..594 | 0 | EXACT (heights 216..17260 bits; weight 30: the socle functional has all 594 monomials in its support) | equal |
-| 7 | 14..39 (all) | 83..2993 | 0 | MODULAR at every weight (62-bit prime); EXACT at the weights finished by job 21750752 (functionals of heights ~5 x 10^4 bits, section 9) | equal (83 101 122 ... 170 54) |
-| 8 | 16..49 (all) | 156..(section 9) | 0 at every weight finished (jobs 21750753/4) | MODULAR | HF(45) = 1786 = the module note's value; full list section 9 |
-| 9 | 18..(reached) | 276.. | 0 at every weight finished (job 21750757) | MODULAR | s(9) pending (job 21750703) |
+| 7 | 14..39 (all) | 83..2993 | 0 | EXACT at every weight: one exact functional per weight with full support (job 21750752; heights 279..99644 bits, sha256 per weight in the transcript) after the modular pre-screen at both embeddings | equal (83 101 122 ... 170 54) |
+| 8 | 16..49 (all) | 157..15043 | 0 at every weight (jobs 21750753/4) | MODULAR (62-bit prime, embedding +; weight 49 also at the embedding -, job 21750758) | equal at every weight (full list section 9); HF(45) = 1786 = the module note's value |
+| 9 | 18..45 (reached at writing, job 21750757 running to 60) | 277..16507 | 0 at every weight 18..45 | MODULAR | Groebner basis pending (job 21750703); HF = Froberg series at 18..45 (section 7) |
 
 Equivalently: the class of every monomial of weight <= s(d) in
 S[c]/I_d is nonzero. This is the order-free content behind "which
@@ -254,7 +255,7 @@ at every d where both exist. Exponents are over (q1, ..., q_(d-2), c).
 | 5 | 21 | 6 | q1 c^4, q3^2 c^3, q1 q2 q3 c^3, q1^3 q3 c^3, q2^3 c^3, q1^2 q2^2 c^3 | yes | holds at 18..21, fails at 13, 15, 16, 17 |
 | 6 | 30 | 1 | c^5 | yes | holds at 28..30, fails at 15..27 |
 | 7 | 39 | 54 | c^5 times all 5 q-monomials of weight 4, c^4 times all 37 q-monomials of weight 11, c^3 times the 12 smallest of the 141 q-monomials of weight 18 (q3 q5^3, q1 q2 q5^3, q1^3 q5^3, q4^2 q5^2, q1 q3 q4 q5^2, q2^2 q4 q5^2, q1^2 q2 q4 q5^2, q1^4 q4 q5^2, q2 q3^2 q5^2, q1^2 q3^2 q5^2, q1 q2^2 q3 q5^2, q1^3 q2 q3 q5^2) | yes (both embeddings; both roots by kbase) | holds at 39 only, fails at 17..38 |
-| 8 | 49 | 468 | Singular kbase mod 30071, root + (job 21750756): q1 c^6; c^5 times all 26 q-monomials of weight 9; c^4 times 161 of the 163 q-monomials of weight 17 (NOT q1^15 q2 c^4, q1^17 c^4); c^3 times 280 of the 612 q-monomials of weight 25 (not the smallest 280: q1^16 q3 q6 c^3, q1^9 q2^5 q6 c^3, ... are leading monomials; transcript `t9-vp-d8kbase-21750756.run.log`) | **NO**: the 468 smallest would be 1 + 26 + 163 + 278; the two largest c^4 monomials (q1-heavy) and several q1-heavy c^3 monomials are leading monomials of I_8 at weight 49 | not computed |
+| 8 | 49 | 468 | Singular kbase mod 30071 at BOTH roots (job 21750756, identical lists) and linear algebra mod the 62-bit prime at both embeddings (job 21750758, identical): q1 c^6; c^5 times all 26 q-monomials of weight 9; c^4 times 161 of the 163 q-monomials of weight 17 (NOT q1^15 q2 c^4, q1^17 c^4); c^3 times 280 of the 612 q-monomials of weight 25 (not the smallest 280: q1^19 q6 c^3, q1^17 q2 q6 c^3, q1^15 q2^2 q6 c^3, q1^13 q2^3 q6 c^3, q1^11 q2^4 q6 c^3, q1^9 q2^5 q6 c^3, q1^16 q3 q6 c^3 are leading monomials; the nine replacing standard monomials are q1 q2^2 q3^2 q4 q5^2 c^3, ..., q1 q2^5 q4 q5^2 c^3; transcripts) | **NO**: the 468 smallest would be 1 + 26 + 163 + 278; the nine largest-but-not-standard monomials are exactly the q1-heaviest ones (q1^a with a >= 15, or q1^(19-2k) q2^k q6) | not computed |
 
 At d = 4..7 the socle basis is "generic" (the socle functionals are in
 general position with respect to the wp order, so the standard monomials
@@ -262,11 +263,16 @@ are simply the smallest monomials: the highest c-power, then the highest
 q_(d-2)-power, ...), and the segment property holds at the top weights
 only (the last 7, 4, 3, 1 weights at d = 4, 5, 6, 7), never for the
 initial ideal as a whole. At d = 8 it FAILS at the socle weight itself
-(P4 and the conjecture C6 below are refuted there; the linear-algebra
-confirmation at both embeddings modulo the 62-bit prime is job 21750758,
-section 9): the q1-heavy monomials q1^17 c^4 and q1^15 q2 c^4 are leading
-monomials of elements of I_8 of weight 49, while they are outside I_8
-(section 4). The socle basis carries no order-free structure beyond
+(P4 and the conjecture C6 below are refuted there, by Singular at both
+roots and by the linear algebra at both embeddings modulo the 62-bit
+prime, job 21750758, with the same nine monomials): the q1-heavy
+monomials q1^17 c^4, q1^15 q2 c^4, q1^(19-2k) q2^k q6 c^3 (k = 0..5) and
+q1^16 q3 q6 c^3 are leading monomials of elements of I_8 of weight 49,
+while they are outside I_8 (section 4). Since a leading monomial q1^a
+(times c^k q6^l) of weight s(8) signals an element of I_8 with a pure
+q1-power leading part, this is where the initial ideal in_wp(I_8) first
+departs from the "generic" segment shape, at the variable of smallest
+weight. The socle basis carries no order-free structure beyond
 section 4 (every monomial of weight s has nonzero class).
 
 ## 7. The Hilbert function of S[c]/I_d is the Froberg series of a generic sequence
@@ -298,7 +304,7 @@ computed so far the Hilbert function of S[c]/I_d equals this series,
 | 6 | 30 | 1 | 1709 | equal at all 31 weights |
 | 7 | 39 | 54 | 8621 | equal at all 40 weights |
 | 8 | 49 | 468 | 43133 | equal at ALL 50 weights 0..49 (Singular GB mod 30071, job 21750756: the full list in section 9; own nullities mod the 62-bit prime at 16..49, jobs 21750753/4); the weight 48 was predicted (P5) as 906 before job 21750754 reached it: 906 |
-| 9 | 61 | 1228 | 215702 | equal at the 24 weights 18..41 (job 21750757); the weights 42..61 and s(9), colength (jobs 21750757, 21750703) predicted in P5: FROB9 |
+| 9 | 61 | 1228 | 215702 | equal at the 28 weights 18..45 (job 21750757), of which 42..45 were predicted in P5 before computation; the weights 46..61, s(9) and the colength (jobs 21750757, 21750703) are the open predictions of P5 |
 | 10 | 74 | 2648 | 1074496 | not computed |
 | 11 | 88 | 2418 | 5339588 | |
 | 12 | 102 | 125175 | 26509632 | |
@@ -308,6 +314,31 @@ computed so far the Hilbert function of S[c]/I_d equals this series,
 121 136 151 167 184 is the floor; the Froberg socle weight exceeds it by
 0 0 1 1 1 3 4 6 8 11 14 17 21 25 29 for d = 4..18.)
 
+Stepwise form (Singular, `--stepwise`, mod 30071 at BOTH roots, d = 4..7;
+the weighted first Hilbert series of every prefix ideal
+(R_(2d), ..., R_e), e = 2d..4d-4, expanded to weight s(d)+d): every
+prefix has the iterated-truncation Hilbert function, i.e. each row R_e
+acts with maximal rank in every weight on S[c]/(R_(2d), ..., R_(e-1)).
+So the rows are a "Froberg sequence" step by step, not only in the
+final count. In particular the first d-1 rows R_(2d), ..., R_(3d-2) (as
+many as variables) form a REGULAR sequence (mod 30071, both roots,
+d = 4..7): a complete intersection of colength prod_(e=2d)^(3d-2) e /
+(d (d-2)!) = 90, 572, 3640, 23256 for d = 4..7 and socle weight
+sum e - sum w = 20, 35, 54, 77, which the remaining d-2 rows cut down to
+the colengths 66, 338, 1709, 8621 and socle weights 14, 21, 30, 39 with
+maximal rank at every step. A uniform proof of (Frob_d) therefore splits
+into (CI_d): the first d-1 rows are a regular sequence, and (MR_d): each
+later row has maximal rank on the quotient; both are OPEN for general d.
+
+Exactness. HF_K(t) <= HF_p(t) at every weight (L2), so the series is an
+EXACT upper bound of HF_K wherever it was computed mod p; it is an exact
+lower bound at d = 4, 5 (counting, rows - cols) and, for every d, the
+coefficientwise inequality HF >= |series| is Froberg's lower-bound
+theorem in the standard grading (its weighted analogue by the same
+Koszul argument is not quoted here as a theorem). The equality
+HF_K = series is therefore EXACT at d = 4, 5 and MODULAR (two primes,
+both roots at d <= 7) at d = 6..9 in this note.
+
 The colengths 66, 338, 1709, 8621, 43133 of the module note are exactly
 the sums of the truncated series. Where the truncation is finite, the
 statement
@@ -316,16 +347,18 @@ statement
 
 implies V(I_d) = {0} with the explicit socle weight above, and hence
 (Res_j) at d = j+1 through the reviewed zero-locus equivalence. (Frob_d)
-is a statement about maximal rank: for each e, multiplication by R_e on
-S[c]/(R_(2d), ..., R_(e-1)) has maximal rank in every weight (a
-"Froberg sequence"; the rows are far from generic, being the coefficients
-of one equation, so this would be a theorem about these particular rows).
-Equivalently, the weight-t module columns have rank max(cols(t) minus
-the Koszul corrections, rows(t)); the module note's observed "rank
-deficiencies" 1, 2, 5, 9, 17, 28, 46, 71 from weight 4d+3 on (d = 7) are
-exactly the counts a generic sequence has (the trivial Koszul syzygies
-R_e R_f = R_f R_e and their consequences), not a special degeneracy of
-the rows. Nothing here proves (Frob_d) for any d beyond the computed
+would follow from maximal rank at every step: for each e in increasing
+order, multiplication by R_e on S[c]/(R_(2d), ..., R_(e-1)) has maximal
+rank in every weight (a "Froberg sequence"; the iterated truncations
+|...|(1 - z^e)| then give the series, and for the row weights they agree
+with the single truncation at d = 4..12, checked directly). The rows are
+far from generic, being the coefficients of one equation, so this would
+be a theorem about these particular rows. In this reading the module
+note's observed "rank deficiencies" 1, 2, 5, 9, 17, 28, 46, 71 from
+weight 4d+3 on (d = 7) are exactly the counts a generic sequence has
+(the trivial Koszul syzygies R_e R_f = R_f R_e and their consequences),
+not a special degeneracy of the rows: the computed HF equals the series
+at every weight. Nothing here proves (Frob_d) for any d beyond the computed
 ones; it is the sharpest form of the conjecture V(I_d) = {0} found so far
 and it is falsifiable at every new weight (weight 48 of d = 8 and every
 weight >= 42 of d = 9 were predicted before computation, P5).
@@ -333,14 +366,16 @@ weight >= 42 of d = 9 were predicted before computation, P5).
 ## 8. Patterns holding at every computed d (conjectures, not proved)
 
 C4 (monomial dichotomy). A monomial m of K[q1, ..., q_(d-2), c] lies in
-    I_d iff wt(m) > s(d). Computed: d = 4, 5, 6 EXACT (both roots), d = 7
-    modular at every weight and exact at the weights of job 21750752,
-    d = 8 modular (weights 16..49), d = 9 modular up to the weight reached.
+    I_d iff wt(m) > s(d). Computed: d = 4, 5, 6, 7 EXACT at every weight
+    2d..s(d) (both roots; d = 7 by the 26 cluster functionals of job
+    21750752), d = 8 modular (weights 16..49), d = 9 modular at 18..45.
     Consequences at those d: N_v(d) = floor(s(d)/wt(v)) + 1 for every
-    variable, N_b(d) = floor(s(d)/(2d-1)) + 1, and no monomial ideal
-    argument (initial forms, a Groebner degeneration to a monomial ideal
-    generated below weight s+1, a pure-power certificate of bounded
-    weight) can prove V(I_d) = {0} with less than the full socle weight.
+    variable and N_b(d) = floor(s(d)/(2d-1)) + 1; every certificate
+    "v^N in I_d" has weight > s(d), i.e. is a spanning statement (C5).
+    This says nothing about the initial ideal in(I_d) of a term order,
+    which does contain monomials of weight <= s(d) as leading monomials
+    (q1^17 c^4 at d = 8, section 6); it excludes only certificates that
+    put a monomial itself into I_d below weight s(d) + 1.
 C5 (spanning supports). Every inclusion-minimal set of rows whose S-span
     contains v^(N_v) has full row rank at weight N_v wt(v); the cofactors
     of any such certificate are those of an arbitrary element of that
@@ -361,8 +396,12 @@ C7 (growth). s(d) = 14, 21, 30, 39, 49 at d = 4..8 (the last modular),
 C8 (Froberg, section 7). HF(S[c]/I_d) is the truncated Froberg series
     of a generic sequence of the row weights; in particular s(d) is the
     truncation point (14, 21, 30, 39, 49, 61, 74, 88, 102, ...) and the
-    colength its sum. Computed: d = 4..7 at every weight, d = 8 and 9 at
-    every weight finished (section 9). This refines the module note's C1
+    colength its sum. Computed: d = 4..8 at every weight 0..s(d)
+    (Groebner mod 30071; d = 8 also mod the 62-bit prime at 16..49), d = 9
+    at every weight finished by job 21750757 (section 9), in every case
+    after the prediction P5 where the cell was not yet known. Stepwise
+    (each prefix ideal of maximal rank) at d = 4..7, both roots. This
+    refines the module note's C1
     (s = g + delta) to an exact law and contains the growth statements
     C3 and C7 and the "if" direction of C2 (weight above s(d) implies
     membership); it says nothing about nonmembership below s(d) (C4).
@@ -390,7 +429,7 @@ env), Singular 4.4.1, local cap 600 s per run. Transcripts of the cluster
 jobs are committed under `controller-uniform/cas-pipeline/t9-resj/`
 (`<job>-<id>.run.log`, sha256 below); nothing above 2 MB is committed.
 
-Regression (`python3 check_t9_resj_variable_powers.py`, 11 PASS, 38 s):
+Regression (`python3 check_t9_resj_variable_powers.py`, 12 PASS, 40 s):
 (a) d = 4, 5: one exact functional per weight 2d..s with full support
 (module picture, evaluated on every ring monomial); d = 6: the weights
 28 and 30 (the socle functional, 594 monomials, height 17260 bits);
@@ -399,7 +438,22 @@ digests in `RECORDED` (seed 1, certificate prime 4611686018427388039);
 N_v wt(v) at both embeddings, v^(N_v - 1) outside by (a); (c) the
 standard monomials of weight s(d) equal the HF(s) smallest monomials and
 Singular's kbase (recorded in `KBASE`, an independent oracle: Singular's
-std/kbase at another prime); (d) the minimal row supports at d = 4, 5.
+std/kbase at another prime); (d) the minimal row supports at d = 4, 5;
+(e) the Groebner Hilbert functions mod 30071 at d = 4..7 (recorded in
+`GB_HF`) and the own nullities at d = 4, 5, 6 at every weight equal the
+truncated Froberg series, with socle weights = truncation points.
+Options: `--d D --weights A B [--exact]` (monomial-freeness transcript),
+`--d D --var V [--N N] [--supports]`, `--d D --froberg` (the prediction
+for any d), `--d D --stepwise` (the Singular prefix-ideal oracle).
+
+Cluster transcripts (sha256): `t9-resj-d7cert-21750701.run.log`
+daaaa918..., `t9-resj-d8sing-21750702.run.log` a9d9988e...,
+`t9-vp-d7exact-21750752.run.log` bf73fd32..., `t9-vp-d8mf-a-21750753.run.log`
+5fb5fd1c..., `t9-vp-d8mf-b-21750754.run.log` 1da886cf...,
+`t9-vp-d8full-21750755.run.log` 3c6c320a... (partial, job running),
+`t9-vp-d8kbase-21750756.run.log` 10eb7f73..., `t9-vp-d9mf-21750757.run.log`
+b036607c... (partial, job running), `t9-vp-d8socle-21750758.run.log`
+42a27715... (full digests: `sha256sum` of the committed files).
 
 Local transcripts (scratch scripts on top of the checker's functions):
 
@@ -413,6 +467,9 @@ Local transcripts (scratch scripts on top of the checker's functions):
 | d = 6, minimal supports (q1, q2, q4: 9-29 s; q3: 256 tests, 248 s; c: 251 tests, 406 s) | section 5 | |
 | d = 7, minimal supports of q1^40, q2^20, q4^10, q5^8 (11 tests each) | all ten rows necessary | 260-278 s each |
 | d = 7, minimal supports of q3^14, c^6 (weight 42) | exceeded the local cap | |
+| d = 4..7, Singular stepwise Hilbert series of the prefix ideals, both roots (`--stepwise`) | every prefix = iterated Froberg truncation (section 7) | 0.1, 0.3, 2, 250 s |
+| d = 8, Singular kbase socle monomials (job 21750756) against the 468 smallest monomials of weight 49 (15043 in all) | segment property FALSE: c-degree distribution of the basis (3: 280, 4: 161, 5: 26, 6: 1) versus (3: 278, 4: 163, 5: 26, 6: 1) for the smallest | local, 1 s |
+| d = 4..12, Froberg series: single truncation = iterated truncation; polynomial of degree sum e - sum w | true at every d | |
 
 Cluster jobs (acluster, sbatch via `submit_cas_job.sh`, 24 h caps, bundle
 = the two checkers + `t9_resj_vp_cluster_job.py`, sha256
@@ -421,44 +478,61 @@ kbase bundle 7c49d8fdca206ef4c37304d2b2fe85e496c3b7b7e2ca4c3bafdd160848ef3ce9):
 
 | job | command | limits | status at writing |
 |:--|:--|:--|:--|
-| 21750752 | `monfree --d 7 --weights 14 39 --exact` | 24 h, 48 G | STATUS_D7 |
-| 21750753 | `monfree --d 8 --weights 16 44` | 24 h, 64 G | STATUS_D8A |
-| 21750754 | `monfree --d 8 --weights 45 49` | 24 h, 96 G | STATUS_D8B |
-| 21750755 | `full --d 8 --weights 50 57` | 24 h, 96 G | STATUS_D8F |
-| 21750756 | `Singular -q t9_vp_d8_kbase_p.sing; ... _m.sing` (both roots, p = 30071, prints the socle monomials and the full HF) | 24 h, 16 G | STATUS_D8K |
-| 21750757 | `monfree --d 9 --weights 18 60` | 24 h, 180 G | STATUS_D9 |
+| 21750752 | `monfree --d 7 --weights 14 39 --exact` | 24 h, 48 G | FINISHED (60 min, 5.7 GB): at every weight 14..39, 0 monomials in I_7 mod ...073 and an exact functional with FULL support (heights 279 .. 99644 bits; sha256 per weight in the transcript; weight 39: 1184 s) |
+| 21750753 | `monfree --d 8 --weights 16 44` | 24 h, 64 G | FINISHED (12 min, 2.4 GB): 0 monomials in I_8 mod ...081 at every weight 16..44; HF as in the list below |
+| 21750754 | `monfree --d 8 --weights 45 49` | 24 h, 96 G | FINISHED (32 min, 7.0 GB): 0 monomials in I_8 at 45..49; HF(48) = 906, HF(49) = 468 (ring picture 15043 x 16146, rank 14575) |
+| 21750755 | `full --d 8 --weights 50 57` | 24 h, 96 G | RUNNING at writing (08:35): weights 50, 51, 52, 53 FULL ROW RANK (13686, 14910, 16256, 17662 rows; 512 s .. 1 h each); 54..57 pending. When all eight are full, HF_K(t) = 0 for every t >= 50 EXACTLY (L2), hence s(8) <= 49, V(I_8) = {0} and b^4 in I_8 exactly |
+| 21750756 | `Singular -q t9_vp_d8_kbase_p.sing; ... _m.sing` (both roots, p = 30071, prints the socle monomials and the full HF) | 24 h, 16 G | FINISHED (48 min, 0.4 GB; std 1433 s and 1418 s): both roots dim 0, vdim 43133, socle weight 49, identical HF lists (below) and identical 468 socle monomials (section 6) |
+| 21750757 | `monfree --d 9 --weights 18 60` | 24 h, 180 G | RUNNING at writing: weights 18..45 done, 0 monomials in I_9 at every one, HF = Froberg series at every one (the weights 42..45 as predicted in P5) |
+| 21750758 | `socle --d 8 --weights 49 49` (bundle e3978efdbd4f1417472028be6bd35467f281ca8f36ca0cae33681be6d2295325) | 24 h, 96 G | FINISHED (21 min, 7.1 GB): both embeddings HF 468, 0 monomials in I_8, segment property FALSE with the same nine monomials as Singular (section 6) |
 | 21750703 | (module note) Singular GB d = 9 | 96 h, 180 G | running; gives s(9) |
 
-HF of S[c]/I_8 modulo the 62-bit prime at the embedding + (ring
-picture, weights 16..49; equal to the counting value rows - cols of the
-module picture up to weight 32, above it by 1, 2, 5, 9, 17, 28, 47, 72,
-112, 164, 241, 340, 479, 654, 891, ... from weight 33 on):
+HF of S[c]/I_8 (Singular GB mod 30071 at both roots, identical, weights
+0..49; the ring-picture nullities modulo the 62-bit prime at the
+embedding + agree at every weight 16..49). It equals the counting value
+rows - cols of the module picture up to weight 34 and exceeds it by
+1, 2, 5, 9, 17, 28, 47, 72, 112, 164, 241, 339, 477, 654, 891 at weights
+35..49 (the module note's g(8) = 48), and it equals the Froberg series
+at every weight (section 7):
 
-    d=8, t=16..49: 156 188 232 275 333 390 462 534 624 710 816 917 1037
-         1150 1282 1400 1537 1655 1786 1893 2009 2089 2174 2214 2249 2230
-         2198 2099 1981 1786 1560 1251 HF48 468
+    d=8, t=0..49: 1 1 2 3 5 7 11 14 21 27 37 47 63 78 101 124 156 188
+         232 275 333 390 462 534 624 710 816 917 1037 1150 1282 1400 1537
+         1655 1786 1893 2009 2089 2174 2214 2249 2230 2198 2099 1981 1786
+         1560 1251 906 468
 
-HF of S[c]/I_9 (same, weights 18..WMAX9; the counting value up to weight
-36, above it by 1, 2, 5, 9, 17, ... from weight 37 on):
+HF of S[c]/I_9 (ring-picture nullities modulo the 62-bit prime,
+embedding +, job 21750757, weights 18..45 at writing; equal to the
+Froberg series at every one of them, the weights >= 42 as predicted in
+P5; equal to the counting value up to weight 38 and above it by
+1, 2, 5, 9, 17, 28, 47 at weights 39..45):
 
-    d=9, t=18..: 276 337 411 497 597 711 845 994 1165 1357 1572 1809 2075
-         2362 2678 3020 3388 3779 4198 4634 5091 5564 6047 6534 HF9REST
+    d=9, t=18..45: 276 337 411 497 597 711 845 994 1165 1357 1572 1809
+         2075 2362 2678 3020 3388 3779 4198 4634 5091 5564 6047 6534 7025
+         7503 7967 8407
+    Froberg prediction for the rest, t = 46..61: 8809 9163 9462 9684 9820
+         9858 9775 9560 9200 8672 7963 7064 5949 4613 3044 1228, then <= 0.
 
 ## 10. What is NOT shown
 
 - Nothing uniform in d. Every EXACT line is a finite computation at its
   d, valid at both roots by conjugation; V(I_d) = {0} for all d, and
-  (Res_j), stay OPEN. C4-C7 are conjectures.
-- d = 7: the monomial dichotomy is EXACT at the weights certified by job
-  21750752 and MODULAR at the rest; d = 8 and d = 9: MODULAR only (one
-  62-bit prime at one embedding; the exact functionals at d = 8 would need
-  Dixon solves of order 2 x 10^4 and were not attempted). s(8) = 49 is
-  modular (48 <= s(8) exact by counting; <= 49 exact once job 21750755
-  spans 50..57); s(9) is unknown (>= 58 by counting).
-- The socle bases are order-dependent; only the zero-class set (empty at
-  every weight <= s(d) computed) is an invariant.
+  (Res_j), stay OPEN. C4, C5, C7, C8 are conjectures; C6 is refuted.
+- d = 8 and d = 9: the monomial dichotomy is MODULAR only (one 62-bit
+  prime at one embedding, weight 49 of d = 8 at both; the exact
+  functionals at d = 8 would need Dixon solves of order 3 x 10^4 and were
+  not attempted). s(8) = 49 is modular (48 <= s(8) exact by counting;
+  <= 49 exact once job 21750755 spans 50..57, four of the eight weights
+  done at writing); s(9) is unknown (>= 58 by counting, 61 predicted).
+- The Froberg equality HF_K = series (C8) is EXACT at d = 4, 5 and
+  MODULAR at d = 6..9 (section 7); the stepwise maximal-rank property is
+  MODULAR (30071, both roots, d <= 7). (Frob_d), (CI_d), (MR_d) are
+  conjectures for every d, and P5's remaining cells (d = 9, weights
+  46..61, s(9) = 61, colength 215702) are open predictions.
 - The minimal supports at d = 7 are known for four of the six variables
   and at d = 8 not at all; every known one is a spanning set.
+- The socle bases are order-dependent and the segment pattern C6 is
+  refuted at d = 8; nothing order-free about the socle is known beyond
+  the monomial dichotomy.
 - The hypotheses of the module-membership note are inherited unchanged
   (corrected normalized equation, both roots, all strata; nothing about
   the chart implication or JC2). Controls inherited, not rerun.

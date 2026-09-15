@@ -473,6 +473,68 @@ GB_HF = {
 }
 
 
+def export_singular_stepwise(M, path, p, root_sign=1):
+    """MODULAR Singular script: for the prefix ideals (R_(2d), ..., R_e),
+    e = 2d..4d-4, the weighted first Hilbert series numerator
+    hilb(std, 1, weights) over ZZ/p at one root; printed as `E e n0, n1, ...`."""
+    d, F = M['d'], M['F']
+    s = T.sqrt_mod_prime(3 * d, p) * root_sign % p
+    names = ','.join(F.names[1:]); weights = ','.join(str(w) for w in F.weights[1:])
+    def kstr(P):
+        return '(%s)+(%s)*%d' % (P.a.str() if not P.a.is_zero() else '0', P.b.str() if not P.b.is_zero() else '0', s)
+    lines = ['ring r = %d, (%s), wp(%s);' % (p, names, weights), 'option(redSB);', 'ideal I;']
+    for e, R in sorted(M['rows'].items()):
+        lines += ['I = I, %s;' % kstr(R), 'ideal G%d = std(I);' % e,
+                  'bigintvec h%d = hilb(G%d, 1, intvec(%s));' % (e, e, weights),
+                  'print("E %d " + string(h%d));' % (e, e)]
+    lines.append('quit;')
+    with open(path, 'w') as f:
+        f.write('\n'.join(lines) + '\n')
+    return path
+
+
+def stepwise_expected(d, tmax):
+    """Iterated Froberg truncations: dict e -> HF list 0..tmax expected
+    after adjoining the rows 2d..e, each of maximal rank."""
+    N = tmax + 1
+    cur = [0] * N; cur[0] = 1
+    for w in list(range(1, d - 1)) + [d]:
+        for t in range(w, N):
+            cur[t] += cur[t - w]
+    out = {}
+    for e in range(2 * d, 4 * d - 3):
+        nxt = [cur[t] - (cur[t - e] if t >= e else 0) for t in range(N)]
+        cut = next((t for t in range(N) if nxt[t] <= 0), N)
+        cur = nxt[:cut] + [0] * (N - cut)
+        out[e] = list(cur)
+    return out
+
+
+def stepwise_singular(M, p=30071, root_sign=1, tmax=None):
+    """Run Singular on the stepwise script (if installed) and compare the
+    weighted Hilbert functions of the prefix ideals with the iterated
+    truncations up to tmax. Returns dict e -> bool, or None."""
+    import shutil, subprocess
+    if not shutil.which('Singular'):
+        return None
+    d = M['d']; tmax = tmax or (SOCLE.get(d, 4 * d) + d)
+    path = 't9_vp_stepwise_d%d_%s.sing' % (d, 'p' if root_sign > 0 else 'm')
+    export_singular_stepwise(M, path, p, root_sign)
+    out = subprocess.run(['Singular', '-q', path], capture_output=True, text=True, timeout=590).stdout
+    exp = stepwise_expected(d, tmax)
+    wts = list(range(1, d - 1)) + [d]
+    res = {}
+    for l in out.splitlines():
+        if l.startswith('E '):
+            parts = l.split(maxsplit=2); e = int(parts[1]); Q = [int(x) for x in parts[2].split(',')]
+            a = Q[:tmax + 1] + [0] * (tmax + 1 - len(Q))
+            for w in wts:
+                for t in range(w, tmax + 1):
+                    a[t] += a[t - w]
+            res[e] = a == exp[e]
+    return res
+
+
 # ---------------------------------------------------------------- regression
 def mstr(d, e):
     names = ['q%d' % r for r in range(1, d - 1)] + ['c']
@@ -567,7 +629,7 @@ def check(fast=True):
         for var, w in variables(d):
             r = minimal_supports(W, var, s // w + 1, ps)
             assert r['complete'] and [m for m, _ in r['minimal']] == exp_sup[(d, var)] and all(f for _, f in r['minimal']), (d, var, r)
-        ok('d=%d minimal row supports of v^(N_v) as recorded (section 3 of the note); every support has full row rank '
+        ok('d=%d minimal row supports of v^(N_v) as recorded (section 5 of the note); every support has full row rank '
            'at its weight (spanning statements, no variable-specific structure)' % d)
     # (e) Froberg: the Groebner Hilbert functions (mod 30071) and the
     # ring-picture nullities (mod the 62-bit prime, d = 4, 5, 6 at every
@@ -598,6 +660,7 @@ if __name__ == '__main__':
     ap.add_argument('--weights', type=int, nargs=2, help='monomial-freeness at weights A..B (ring picture)')
     ap.add_argument('--exact', action='store_true'); ap.add_argument('--supports', action='store_true')
     ap.add_argument('--froberg', action='store_true', help='print the Froberg prediction for --d')
+    ap.add_argument('--stepwise', action='store_true', help='Singular oracle: prefix ideals of maximal rank (mod 30071, both roots)')
     args = ap.parse_args()
     if args.d is None:
         def expired(*_):
@@ -612,6 +675,11 @@ if __name__ == '__main__':
             sys.exit(0)
         M = T.build_rows(d); W = T.build_module(M)
         ps = T.split_prime(3 * d); p0 = T.next_primes(1)[0]
+        if args.stepwise:
+            for sign in (1, -1):
+                r = stepwise_singular(M, 30071, sign)
+                print('d=%d root %+d: prefix ideals (R_2d..R_e) have the iterated Froberg Hilbert function mod 30071: %s' % (d, sign, r))
+            sys.exit(0)
         if args.weights:
             for t in range(args.weights[0], args.weights[1] + 1):
                 r = standard_monomials(W, t, ps, 1, 'ring')
