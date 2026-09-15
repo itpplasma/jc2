@@ -90,9 +90,11 @@ def residuals(P: s.Poly, N: s.Poly, q: s.Poly, m: Any, b: Any, K: Any):
     D = P-2*Y*N
     C = q*q-2*mm*q+4*bb*Y
     CP = C*P
+    # A-q^2/4+mq/4-by/6 = J/(12 D).
     J = 3*CP-3*D*q*q+3*mm*D*q-2*bb*Y*D
     E24 = (D*J*J-6*Y*CP*(CP.diff()*D-CP*D.diff())
            - D**3*(3*mm*q-2*bb*Y)**2+24*bb*Y*q*q*D**3)
+    # Separate differentiation of A=CP/(4D) in the full first-order equation.
     F4 = (P*(CP.diff()*D-CP*D.diff())-6*Y*N*N*C*D
           -4*bb*(P+3*Y*N)*D*D+6*mm*q*N*D*D)
     return D, C, E24, F4
@@ -101,7 +103,7 @@ def residuals(P: s.Poly, N: s.Poly, q: s.Poly, m: Any, b: Any, K: Any):
 def verify_case(P: s.Poly, N: s.Poly, d: int, K: Any, label: str):
     q, m, b = candidate(P, N, d, K)
     D, C, E24, F4 = residuals(P, N, q, m, b, K)
-    fp = F4.div(4*P*D*D)[0]
+    fp = F4.div(4*P*D*D)[0]  # Polynomial part at infinity, NOT the origin jet.
     check(q.degree() == d and q.LC() == 1, label+' monicity')
     check(K.convert(q.nth(0)) == m, label+' m=q(0)')
     check((E24+6*s.Poly(y, y, domain=K)*C*F4).is_zero, label+' original-square syzygy')
@@ -129,6 +131,7 @@ def independent_decoder(P: s.Poly, N: s.Poly, d: int, K: Any):
     e1 = residuals(P, N, z+1, K.one, K.zero, K)[2].nth(row)
     m = -K.convert(e0)/K.convert(e1-e0)
     q = z+K.to_sympy(m)
+    # After the high E rows, use the separately differentiated full F.
     D, _, _, F0 = residuals(P, N, q, m, K.zero, K)
     F1 = residuals(P, N, q, m, K.one, K)[3]
     den = 4*P*D*D
