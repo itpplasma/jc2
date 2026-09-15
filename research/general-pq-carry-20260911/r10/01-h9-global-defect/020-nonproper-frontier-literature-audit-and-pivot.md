@@ -1,8 +1,8 @@
-# Normalization fallback reaches the classical nonproper-value frontier
+# Nonproper-value literature audit after compactification refutation
 
 Status: SOURCE AUDIT / ROUTE PIVOT. No theorem is promoted here.
-Decision: PIVOT away from using nonproperness alone as the missing H9
-contradiction; retain note 018 as a necessary global consequence.
+Decision: PIVOT back to the complete marked incidence. Note 018 is REFUTED and
+is not retained as a necessary consequence.
 
 ## 1. Primary-source comparison
 
@@ -15,67 +15,59 @@ At the theorem's stated normalization
 
 with both components made monic in a generic source y-coordinate, every
 irreducible component of the nonproper value set of a nonsingular polynomial
-map has a polynomial parametrization whose two leading degrees have ratio
-d:e. The whole nonproper value set, if nonempty, has one point at infinity.
-The paper also identifies it by the leading coefficient R_0(u,v) of the
-source resultant and records the common leading binomial direction of R_0.
-
-For the H6/common-power situation the relevant degree ratio is m:n at the
-scope where the actual global degrees are K*m,K*n. Thus the cusp direction
-selected by the one global defect
-
-    Q^m-Lambda*P^n
-
-is the SAME exponent direction already permitted for nonproper components.
-The scalar coefficient must be transported from the actual leading forms;
-no OCR-level coefficient convention from the literature is imported.
+map has a polynomial parametrization whose leading coordinate degrees have
+ratio d:e. The whole nonproper value set, if nonempty, has one point at
+infinity. The paper also identifies it by the leading coefficient of the
+source resultant and records the common leading binomial direction.
 
 The second checked source, Nguyen Van Chau, *Two remarks on non-zero constant
 Jacobian polynomial maps of C^2*, Ann. Polon. Math. 82 (2003), 39--44,
-DOI 10.4064/ap82-1-4, Theorem 1, relates exceptional values of a coordinate to
-vertical/horizontal tangencies of local branches of the exceptional set. It
-does not say that every finite intersection with the selected cusp is
-forbidden.
+DOI 10.4064/ap82-1-4, relates exceptional coordinate values to tangencies of
+local branches of the exceptional set. It does not provide the missing
+positive-contact exclusion.
 
-## 2. Consequence for the present fallback
+## 2. Why this lane is not currently load-bearing
 
-Corrected note 018 proves that a terminal contact yields a finite point of the
-nonproper value set on the selected target cusp. The cited literature allows
-nonproper branches with exactly the same m:n asymptotic direction. Therefore
+Hostile review of notes 016--018 found that a surjective nonproper étale curve
+map may have compactification ramification at removed finite points while a
+companion unramified sheet still hits the same branch value. The exact control
 
-    terminal contact => finite nonproper cusp point
+    A^1\{1,-1} -> A^1,   z |-> z^3-3z
 
-does NOT contradict the known global geometry by itself.
+is étale and surjective. Therefore terminal radial valuations do NOT by
+themselves produce a finite nonproper target value.
 
-In particular the following would be circular or false and are blacklisted:
+Even if such a nonproper cusp point were produced by an additional argument,
+the cited literature permits nonproper branches with the same m:n asymptotic
+direction as the global defect cusp. Nonproperness alone would still not be a
+contradiction.
 
-- nonproper value => globally omitted target value;
-- nonproper set nonempty => contradiction (this is essentially the open JC
-  frontier);
-- the selected cusp must equal an irreducible component of the nonproper set;
-- sharing the unique point/direction at infinity forbids finite intersections;
-- the geometric degree divides the degree gcd.
+The following shortcuts are blacklisted:
 
-Target translations do not help alone: they preserve the terminal radial top
-contact, but a fixed nonproper curve can meet every translate of a curve with
-the same infinity direction without being equal to it.
+- finite compactification branch point => branch value omitted by affine map;
+- componentwise missing point => target value globally omitted;
+- nonproper set nonempty => contradiction;
+- selected cusp must be a component of the nonproper set;
+- same point/direction at infinity forbids finite intersections;
+- geometric degree divides the degree gcd.
 
-## 3. What remains useful
+## 3. What remains valid from normalization fallback
 
-The normalization route supplied two genuinely global inputs unavailable to a
-contact-only proof:
+Only:
 
-1. the exact normalized defect curve is the étale cusp pullback (note 016);
-2. every terminal contact forces a componentwise missing finite cusp parameter,
-   hence a finite nonproper value (corrected note 018).
+1. the complete global defect curve has normalization
+   `Spec C[x,y,s]/(P-s^m,Q-mu*s^n)` and this normalization is étale over
+   `A^1_s` (corrected note 016);
+2. a terminal B-root gives an original boundary valuation with s polar and y
+   vanishing after the exact radial-cover ramification quotient (note 017);
+3. the divisor of y requires compensating poles elsewhere, with all companion
+   points over their s-values retained.
 
-These can be reused only if the literal H6/U1 marks give an additional
-restriction on the nonproper component, its punctures, or its monodromy.
-No such restriction has yet been proved in this lane.
+These are global controls, not an emptiness theorem.
 
 ## Next action
 
-Return to the exact finite marked-defect criterion of note 013 and search for
-a coefficient-ring obstruction that uses the opposite endpoint/inverse source
-marks, with the normalization facts as hostile/global controls rather than as
-a substitute for the marked incidence equations.
+Return to the finite marked-defect criterion of note 013 and the complete
+source/Poisson incidence. Search for a coefficient-ring obstruction using the
+opposite endpoint and literal inverse source marks. The normalization theorem
+is kept only as a consistency test against any proposed all-fibre argument.
