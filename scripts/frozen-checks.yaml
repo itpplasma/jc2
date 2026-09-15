@@ -875,6 +875,19 @@ direct-resj-bc-nonzero-different-budget:
   provenance: gate-run
   result: PASS
   seconds: 7.86
+direct-resj-bc-nonzero-multiplicity-budget:
+  cap_seconds: 300
+  command:
+  - python3 check_r6_bc_nonzero.py
+  - python3 oracle_r6_bc_nonzero_astra_opus.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r6_bc_nonzero.py: 8d684bace50042a5402b5c9e47a248c894466ebe4fc29365d78619bec5df6553
+    research/general-pq-carry-20260911/oracle_r6_bc_nonzero_astra_opus.py: cf581b43f1c0a91c4e533a4f62e7bd0d18ac0b69e6f15c5ad8319918d788b5c4
+    research/general-pq-carry-20260911/r6-bc-nonzero-gpt-6-astra-pro-20260915.md: 79a9eea312e25a232bbebdd4cec1ea0b0fb77b6f130d4ad522810459fcd950c7
+  provenance: gate-run
+  result: PASS
+  seconds: 10.73
 direct-resj-miner-exact-presentation-and-b-cubed:
   cap_seconds: 600
   command:
@@ -1330,11 +1343,11 @@ t9-route-b-sector-cas-fixed-d:
   cap_seconds: 300
   command:
   - python3 check_t9_route_b_sector_cas.py
-  date: '2026-09-14'
+  date: '2026-09-15'
   files:
     research/general-pq-carry-20260911/check_t9_route_b_sector_cas.py: dc05e4d4e2efeac58a0ced5a1e792f8dbd25bb26ea5d43c9613181fb86b5a0b9
-    research/general-pq-carry-20260911/t9-route-b-sector-cas-20260914.md: de719fe0784b771f35c2cf1a434d458834d044124786d706e4f9dbc3ae940b9d
+    research/general-pq-carry-20260911/t9-route-b-sector-cas-20260914.md: 0226c01dd32eb4accc80372f1a50a1396fb6f7f63b60764f52c711d24b770bb8
     research/general-pq-carry-20260911/t9_route_b_sector_cas_lib.py: 6814ea0ea1c1b4d5ebed0ec6d7b70d0a8802d509207c0adae52c8497f67e7400
   provenance: gate-run
   result: PASS
-  seconds: 6.18
+  seconds: 7.57

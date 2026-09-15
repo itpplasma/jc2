@@ -275,7 +275,7 @@ noncontact roots, where the local expansion of A is free to order 2f.
 ## 4. Sector (B): bc != 0
 
 ### 4.1 Fixed-d controls and decisions (unstratified full systems, b = 1,
-c != 0 and m saturated; both roots by Galois conjugation)
+c != 0 and m saturated; both roots: the exported systems carry the full quadratic f_d(a) as a generator, so they decide both roots even at d = 3 r^2 where the roots are distinct rationals and not Galois conjugate [controller correction, 15 Sep, after review r6-bc-nonzero-astra-opus.md Lemma 1])
 
 | system | nvars | gens | msolve char 0 | seconds |
 |---|---|---|---|---|
