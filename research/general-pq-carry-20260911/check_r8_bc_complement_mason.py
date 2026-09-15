@@ -2,6 +2,11 @@
 """Exact checks for R8 complementary-factor/Mason checkpoint.
 All-degree statements are proved in the note; finite polynomials below are
 independent regressions. No Groebner basis or numerical root counting.
+
+Correction log: the first committed checker compared the complement identity
+directly with 8E/y^2 and missed the elementary factor y. The proof note itself
+states the divided identity correctly. Here we check
+8E/y^2 = y*(3yS^4+12S^2+16-8DH), as follows directly from A=yD,q=yS.
 """
 import signal,time
 import sympy as s
@@ -22,7 +27,7 @@ E=6*(A-q**2/s.Integer(4)-y/s.Integer(6))**2-4*y*A*Ap-s.Rational(1,6)*y**2+y*q**2
 Esub=s.expand(E.subs({A:y*D,Ap:D+y*Dp,q:y*S}))
 H=4*Dp-2*(D-1)/y+3*S**2
 factor_identity=s.expand(3*y*S**4+12*S**2+16-8*D*H)
-ck('original square to complement identity',s.factor(8*Esub/y**2-factor_identity)==0)
+ck('original square to complement identity',s.factor(8*Esub/y**2-y*factor_identity)==0)
 
 W=y*S**2
 dwt=3*W**2+12*W+16*y-8*D*(4*y*Dp-2*D+3*W+2)
@@ -58,14 +63,15 @@ for degree,Sp in [
     ck(f'degree Y d={degree}',Y.degree()==2*degree-2)
 
 # Original-square ascending-y check on arbitrary polynomial data: the
-# complement identity equals 8E/y^2 coefficient-by-coefficient.
+# complement identity equals 8E coefficient-by-coefficient after multiplying
+# the divided identity by y^2.
 for degree in (4,5,7):
     SS=sum((j+1)*y**j for j in range(1,degree))
     DD=1+y+sum((2*j-3)*y**j for j in range(2,2*degree))
     AA=y*DD; QQ=y*SS
     EE=s.Poly(s.expand(E.subs({A:AA,q:QQ,Ap:s.diff(AA,y)})),y)
     HH=4*s.diff(DD,y)-2*(DD-1)/y+3*SS**2
-    FF=s.Poly(s.expand(y**2*(3*y*SS**4+12*SS**2+16-8*DD*HH)),y)
+    FF=s.Poly(s.expand(y**3*(3*y*SS**4+12*SS**2+16-8*DD*HH)),y)
     ck(f'ascending original identity d={degree}',s.expand(8*EE.as_expr()-FF.as_expr())==0)
 
 print(f'{N} PASS, 0 FAIL, {time.monotonic()-START:.3f} seconds')
