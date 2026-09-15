@@ -2,6 +2,12 @@
 """R8-3 exact identity regressions; not an all-profile emptiness certificate.
 Requires SymPy. No Groebner basis, networking, repository writes, or OCR.
 The uniform claims are proved in the companion note, not inferred here.
+Frozen predictions: 53 PASS, 0 FAIL; the full square syzygy, origin rows,
+first-variation coefficients, CRT discriminant, integer-degree resultant,
+and degree-48 row cancellation agree with the displayed formulas.
+No arbitrary-profile emptiness, fixed-degree unit ideal, or chart transfer
+is certified. Each prediction is reported separately; failures raise even
+when Python is run with optimization enabled.
 """
 import math
 import signal
@@ -22,8 +28,10 @@ passes = 0
 def zero(expr, label):
     global passes
     value = s.cancel(s.expand(expr))
-    assert value == 0, f"FAIL {label}: {value}"
+    if value != 0:
+        raise AssertionError(f"FAIL {label}: {value}")
     passes += 1
+    print(f"PASS {label}")
 
 def trunc(expr, order):
     return s.series(expr, y, 0, order).removeO().expand()
@@ -127,8 +135,11 @@ zero(7*(2+z)**2-10*(3+2*z+z*z)+(3*z*z-8*z+2),
      "zero-jet moment obstruction")
 res = s.resultant(3*z*z-8*z+2,d-3*(1-z)**4,z)
 zero(res-3*(27*d*d-322*d+243), "all-degree integer obstruction")
-assert math.isqrt(322**2-4*27*243)**2 != 322**2-4*27*243
+discriminant = 322**2-4*27*243
+if math.isqrt(discriminant)**2 == discriminant:
+    raise AssertionError("FAIL nonsquare integer-degree discriminant")
 passes += 1
+print("PASS nonsquare integer-degree discriminant")
 # d=11 calibration is exact over the full beta polynomial, not one root.
 beta11 = 3*(beta-1)**4-11*beta**4
 bad = beta*(beta-1)*(2*beta+25)*(beta**2-2*(beta-1)**2)
@@ -184,5 +195,7 @@ w = x+y*y
 zero(jac(w*w,w**3), "Jacobian-zero composition, no scalar transfer")
 if hasattr(signal, "SIGALRM"):
     signal.alarm(0)
+if passes != 53:
+    raise AssertionError(f"FAIL expected 53 checks, executed {passes}")
 print(f"{passes} PASS, 0 FAIL; {time.monotonic()-started:.3f} s")
 print("Scope: exact identities and finite regressions; no universal emptiness claim.")
