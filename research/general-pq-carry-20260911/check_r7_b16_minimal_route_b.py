@@ -64,11 +64,10 @@ zero("cubic residue identity", E_corr.coeff(y,3) + 2*(b*eta-3*mu0))
 zero("mu0=b*eta/3 kills cubic row",
      E_corr.subs(mu0,b*eta/s.Integer(3)).coeff(y,3))
 
-# The implication mu0!=0 => b!=0 and eta!=0 is purely integral-domain
-# arithmetic. Check the polynomial identity used for the principal open.
+# The principal-open encoding z*b*eta=1 is exactly inversion of b*eta.
 z = s.symbols("z")
 zero("principal-open inverse identity",
-     (z*b*eta-1).subs(z,1/(b*eta)))
+     s.cancel((z*b*eta-1).subs(z,1/(b*eta))))
 
 # m=0 is compatible with b*eta != 0 at the low-row level, so saturation
 # by miner c=m is forbidden. Exhibit a generic symbolic m=0 jet satisfying
@@ -94,10 +93,12 @@ E0 = s.factor(
 zero("d=0 edge formula",
      E0 - y*(2*b*m**2-3*m*mu1*y+6*mu0*y**2))
 
-# Weight bookkeeping in the normalized grading.
+# Weight bookkeeping in the normalized grading.  The collision wt(m)=wt(eta)
+# occurs only at d=2; the residual/B16 hard-core scope below starts at d>=3.
 d = s.symbols("d", integer=True, positive=True)
-check("weights: b*eta equals mu0 weight",
-      (2*d-1)+(2*d-2) == 4*d-3)
-check("miner c=m has different weight from eta", d != 2*d-2)
+zero("weights: b*eta equals mu0 weight",
+     (2*d-1)+(2*d-2)-(4*d-3))
+for dv in range(3,21):
+    check(f"miner m weight differs from eta at d={dv}", dv != 2*dv-2)
 
 print(f"SUMMARY: {COUNT} PASS, 0 FAIL")
