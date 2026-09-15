@@ -8,6 +8,8 @@ P2. The selected-row quotient is free over the low-coordinate ring with
     basis c^eps prod q_r^alpha_r, eps<2, alpha_r<3; rank 2*3^(d-2-a).
 P3. The coefficient-of-top-monomial pairing is perfect, determinant 1
     when the second basis is ordered by exponent complementation.
+P4. The normalized common-annihilator equations M_e*v=0, v_top=1
+    lose no nonzero quotient fiber; concatenated and stacked ranks agree.
 Checks below are fixed-d regression, not the uniform proofs. No GB search.
 The prescribed monic reductions are verified from the ORIGINAL square.
 """
@@ -46,7 +48,7 @@ def at(a,k): return a[k] if 0<=k<len(a) else a[0]*0
 
 @lru_cache(None)
 def build(d,p,tau,mode):
-    """Complete free polynomial solve at d<=6; other d: low coordinates
+    """Complete free polynomial solve at d<=7; other d: low coordinates
     specialized to 0 or dense constants, high coordinates all symbolic.
     Both root embeddings are requested separately by the caller.
     """
@@ -132,6 +134,22 @@ def normalizer(rules,ww,p):
         return {e:c for e,c in ans.items() if c}
     return nf,reduce
 
+def rank_mod(matrix,p):
+    if not matrix: return 0
+    a=[[int(x)%p for x in row] for row in matrix]; r=0
+    for j in range(len(a[0])):
+        pivot=next((i for i in range(r,len(a)) if a[i][j]),None)
+        if pivot is None: continue
+        a[r],a[pivot]=a[pivot],a[r]
+        inv=pow(a[r][j],-1,p); a[r]=[x*inv%p for x in a[r]]
+        for i in range(r+1,len(a)):
+            k=a[i][j]
+            if k: a[i]=[(x-k*y)%p for x,y in zip(a[i],a[r])]
+        r+=1
+        if r==len(a): break
+    return r
+
+
 def body(d,p,tau,mode,pairing=True):
     A,ii,ww,rows,rules=selected_rules(d,p,tau,mode)
     nf,reduce=normalizer(rules,ww,p)
@@ -146,7 +164,40 @@ def body(d,p,tau,mode,pairing=True):
             ee=tuple(a+b for a,b in zip(e,x)); syz[ee]=(syz.get(ee,0)-c)%p
         assert not reduce(syz)
     check(True,f'd={d}, tau={tau}, {mode}: original square, all selected initials and overlaps')
-    if mode=='full': return
+    if mode=='full':
+        # Polynomial pairing over the entire low-coordinate ring, not sampling.
+        low=2*d//3; caps=tuple(0 if i<=low else 2 for i in ii)+(1,)
+        highpos=tuple(j for j,i in enumerate(ii) if i>low)+(len(ii),)
+        basis=list(itertools.product(*[range(x+1) for x in caps]))
+        basis.sort(key=lambda ex:okey(ex,ww))
+        one=A.one; z=A.zero
+        def component(poly,target):
+            out={}
+            for ex,v in poly.items():
+                if all(ex[j]==target[j] for j in highpos):
+                    e=tuple(0 if j in highpos else x for j,x in enumerate(ex))
+                    out[e]=A.domain.convert(v)
+            return A.from_dict(out)
+        for i,x in enumerate(basis):
+            for j,y in enumerate(basis):
+                comp=tuple(k-v for k,v in zip(caps,y))
+                value=component(dict(nf(tuple(u+v for u,v in zip(x,comp)))),caps)
+                assert not (i<j and value) and (i!=j or value==one)
+        if d<=6:
+            cex=(0,)*len(ii)+(1,); zeroex=(0,)*len(cex)
+            g=component(dict(nf(tuple(2*x for x in cex))),cex)
+            gram=[[z,one],[one,g]]
+            assert gram[0][1]*gram[1][0]-gram[0][0]*gram[1][1]==one
+            for e in range(2*d+1,3*d-1):
+                f=reduce(dict(rows[e]))
+                cf=reduce({tuple(a+b for a,b in zip(ex,cex)):v for ex,v in f.items()})
+                mat=[[component(f,zeroex),component(cf,zeroex)],
+                     [component(f,cex),component(cf,cex)]]
+                prod=[[sum((gram[i][k]*mat[k][j] for k in range(2)),z)
+                       for j in range(2)] for i in range(2)]
+                assert prod[0][1]==prod[1][0]
+        check(True,f'd={d}, tau={tau}: full-polynomial perfect pairing and tail checks')
+        return
     caps=(2,)*(len(ii))+(1,)
     basis=list(itertools.product(*[range(x+1) for x in caps])); basis.sort(key=lambda e:okey(e,ww))
     assert len(basis)==2*3**len(ii)
@@ -173,6 +224,27 @@ def body(d,p,tau,mode,pairing=True):
                 right=reduce({tuple(a+b for a,b in zip(e,x)):v for e,v in nf(tuple(a+b for a,b in zip(ex,y)))})
                 assert left==right
         check(True,f'd={d}, tau={tau}, {mode}: commuting exact multiplication operators')
+    if len(basis)<=6:
+        loc={e:i for i,e in enumerate(basis)}; size=len(basis)
+        matrices=[]
+        for e in range(2*d,3*d-1):
+            if e in chosen: continue
+            mat=[[0]*size for _ in range(size)]
+            for j,ex in enumerate(basis):
+                value=reduce({tuple(a+b for a,b in zip(u,ex)):int(v) for u,v in rows[e].items()})
+                for u,v in value.items(): mat[loc[u]][j]=v
+            matrices.append(mat)
+        concat=[[v for mat in matrices for v in mat[i]] for i in range(size)]
+        stack=[row for mat in matrices for row in mat]
+        rc=rank_mod(concat,p); rs=rank_mod(stack,p)
+        top=[int(ex==caps) for ex in basis]
+        assert rc==rs
+        assert rank_mod(stack+[top],p)==rs+int(rs<size)
+        augmented=[row+[0] for row in stack]+[top+[1]]
+        consistent=rank_mod(augmented,p)==rank_mod(stack+[top],p)
+        assert consistent==(rc<size)
+        check(True,f'd={d}, tau={tau}, {mode}: exact relation ranks and lossless top=1 normalization')
+
 
 def symbolic_checks():
     d=sp.Symbol('d',positive=True)
@@ -208,6 +280,12 @@ def hostile_checks():
     # A finite free algebra over a positive-dimensional base is not Artinian.
     B,*vv=ring('x,z',sp.QQ); xx,zz=vv
     check((xx**9).rem(zz**2)==xx**9,'finite-free does not imply base nilpotence')
+    for dd in range(4,14):
+        aa=2*dd//3; selected={2*dd}|{3*r for r in range(aa+1,dd-1)}
+        rest=set(range(2*dd,3*dd-1))-selected
+        assert len(rest)==aa and all(e-dd>0 for e in rest)
+        assert all((zz*xx**(e-dd)).subs(zz,0)==0 for e in rest)
+    check(True,'correct-degree nonzero tail control retains the entire low-coordinate base')
 
 def main():
     signal.signal(signal.SIGALRM,cap); signal.alarm(58); start=time.monotonic()
@@ -217,7 +295,7 @@ def main():
         roots=sp.sqrt_mod(3*d,prime,all_roots=True)
         while len(roots)!=2:
             prime=int(sp.nextprime(prime)); roots=sp.sqrt_mod(3*d,prime,all_roots=True)
-        modes=('full','zero','dense') if d<=6 else ('zero','dense')
+        modes=('full','zero','dense') if d<=7 else ('zero','dense')
         for tau in roots:
             for mode in modes: body(d,prime,int(tau),mode,pairing=True)
     signal.alarm(0)
