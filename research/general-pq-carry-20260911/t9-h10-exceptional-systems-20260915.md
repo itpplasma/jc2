@@ -349,6 +349,8 @@ corner export is far above the limit
 readable. There is no newer msolve release (the releases page lists v0.10.1
 as the latest, 8 July 2026). A patched build with a 64-bit term index, or
 another engine, is the controller's decision; it is not attempted here.
+(Done later the same day: section 8, `controller-uniform/cas-pipeline/
+msolve-fork.md`.)
 
 ### 5.2. What was run
 
@@ -442,13 +444,85 @@ does the rebuild and replay for all six: 91 checks PASS in 1894 s (peak
 revisions of the builder, are reproduced bit-for-bit by the committed
 code; `--system KEY` for one. No Groebner computation, no msolve call, no emptiness claim.
 
+## 8. Runs with msolve-int64
+
+15 September 2026, later the same day (T9 helper, lane t9ms). The
+controller's decision of section 5.1 was taken: a patched msolve with a
+64-bit input term index. The patch, its tests and the cluster builds are
+documented in `controller-uniform/cas-pipeline/msolve-fork.md` (fork
+<https://github.com/itpplasma/msolve>, branch `int64-exponent-index`,
+commit `726aa95` off `v0.10.1`; unified diff `controller-uniform/
+cas-pipeline/msolve-int64-exponent-index.patch`, 4 files, +53/-37). In
+one sentence: every index into msolve's dense `int32_t` exponent array
+(`nterms x nvars` entries) is now `int64_t`; the storage, the neogb API
+and the algorithms are untouched, so the outputs on inputs below the old
+limit are byte-identical to stock (checked on `collapsed_m3n4_fp.ms` and
+five msolve sample systems), and a synthetic input of 1.035 x 2^31
+entries that crashes stock 0.10.1 runs through and returns a reduced
+Groebner basis equal to its input term for term. Nothing in this section
+changes the evidence classes of section 6: a run of a corner file with
+`msolve-int64` is a run of the same fixed file with the same algorithm.
+
+Local test of the (2,5) corner with the patched build (this workstation,
+`msolve -t 16 -v 2`, 10-minute cap, `local_25_corner_p32003_int64.log`
+under `~/data/jc2-scratch/cluster/msolve-int64/`): `h10c_25_corner_p32003.ms`
+(1894 variables, 3602 generators, 6574528 terms, 12.5e9 exponent entries)
+**parses** (46.3 GB RSS at the cap; stock 0.10.1 segfaulted at parse,
+section 5.1), finishes its first degree-2 F4 round (3600 x 448059 matrix,
+density 0.41%, 1739 new basis elements, 418 zero reductions, 213 s real)
+and is selecting the second degree-2 round (1173 pairs of 316550) when the
+cap hits: **TIMEOUT, exit 124, no verdict, evidence class: none.**
+
+Cluster jobs, submitted 09:03-09:19 CEST with `slurm/submit_msolve.sh`
+(`MSOLVE_BIN=msolve-int64`, the new override; `SCP_TIMEOUT=1800`), 24 h
+each, solving mode, `jc2-` prefix. Memory and threads deviate from the
+uniform 32 threads / 300 GB of the earlier rounds where the parse alone
+cannot fit: the exponent array is 4 x terms x nvars bytes, i.e. 50 GB at
+`25_corner`, 220 GB at `27_corner`, 650 GB at `37_corner` (21 GB and
+60 GB at `27_edge`, `37_edge`), so the two large corners are given most of
+a node (acluster nodes: 64 cores, 967 GB; scluster: 96 cores, 1160 GB;
+both partitions have no time limit) and, because both schedulers select
+by cores only (`SelectTypeParameters=CR_CORE`, memory is not a consumable
+resource there), the whole node's core count as thread count so that no
+other job shares the node's memory. The p = 32003 files run on acluster
+(10 idle nodes at submission), the char-0 files on scluster (no idle node
+at submission: the 96-thread (3,7) job waits for a free node). Every input
+is the file of section 4, re-copied and re-hashed by the job script
+(`binary:`/`banner:`/`sha256:` lines in each `.slurm.log`; every input
+hash below was read back from those lines and equals the section-4 table;
+the binary hashes are acluster `db10de3b...`, scluster `a3ceb99e...`).
+
+| cluster | job id | input (sha256) | threads / mem | state at submission |
+|---|---|---|---|---|
+| acluster | **21750764** | `h10c_25_corner_p32003.ms` (`92af4f8d...7f7a84f`) | 32 / 300 G | submitted 09:03, RUNNING on node31; parsed, two degree-2 F4 rounds done by 09:21 (second: 19500 x 526818, 1166 new, 7 zero) |
+| acluster | **21750765** | `h10c_27_edge_p32003.ms` (`c9760c52...f1bf1236`) | 32 / 300 G | submitted 09:03, RUNNING on node4; parsed, first degree-2 round |
+| acluster | **21750766** | `h10c_37_edge_p32003.ms` (`45cada12...317a6ef4`) | 32 / 300 G | submitted 09:05, RUNNING on node4; parsed, first degree-2 round |
+| acluster | **21750768** | `h10c_27_corner_p32003.ms` (`8a4f8bb3...b76429345`) | 64 / 600 G | submitted 09:08, RUNNING on node18; parsed (55e9 entries) by 09:21 |
+| acluster | **21750770** | `h10c_37_corner_p32003.ms` (`993ebf13...89c61070`) | 64 / 900 G | submitted 09:18, RUNNING on node24; parsing (163e9 entries, 650 GB) at 09:21 |
+| scluster | **2756204** | `h10c_25_corner_Q.ms`, char 0 (`69fbb8f1...459144c8`) | 32 / 300 G | submitted 09:03, RUNNING on node7; parsed, degree-3 round (473898 pairs) by 09:21 |
+| scluster | **2756236** | `h10c_27_edge_Q.ms`, char 0 (`dd9964ba...75394ba6`) | 32 / 300 G | submitted 09:04, RUNNING on node5; parsed, degree-3 round (702598 pairs) |
+| scluster | **2756366** | `h10c_37_edge_Q.ms`, char 0 (`a464309a...b8409e6b`) | 32 / 300 G | submitted 09:06, RUNNING on node5; parsed, first degree-2 round |
+| scluster | **2756575** | `h10c_27_corner_Q.ms`, char 0 (`af6f9ae5...8d3488d2`) | 64 / 600 G | submitted 09:10, RUNNING on node19; parsed by 09:21 |
+| scluster | **2756890** | `h10c_37_corner_Q.ms`, char 0 (`2291380b...4b946ea1`) | 96 / 1100 G | submitted 09:19, PENDING (Priority: waits for a whole 96-core node) |
+
+The three `25_edge` jobs of section 5.2 (stock msolve, 12 h) were left
+running; nothing was cancelled. Fetch and interpret as in section 5.2
+(`./fetch.sh CLUSTER JOBID; ./check_msolve_result.py ...`). Expectation,
+stated before the results: the (2,3) stratum system and `25_edge` did not
+finish a degree-3 F4 round in ten minutes locally; the corner systems are
+2-3x larger in variables and 5-30x in terms; 24-hour timeouts on most or
+all of the ten jobs are the likely outcome and carry no evidence. A
+finished job is read by section 6: mod-p `[-1]` is evidence only, char-0
+`[-1]` is exact for the fixed file, anything else is what it says.
+
 ## Controls and what is not claimed
 
 No emptiness, no status change, no statement about any (m,n) other than
 the fixed files. The corner systems are exactly (R4.10) up to (N); the
 edge systems add (H4). The angular-face option encodes an unverified
 claim and is not exported. The msolve limit is a property of the tool at
-these sizes, verified on synthetic inputs, not a property of the systems.
+these sizes, verified on synthetic inputs, not a property of the systems;
+its removal (section 8) changes the tool's reach, not any evidence class.
 The (2,3) precedent (`t9-h5-order27-system-20260914.md`) and its job
 ledger entries remain as they were; this note adds the rows above to the
 lane's ledger (`slurm/job-ledger-20260914.md`).
@@ -462,7 +536,9 @@ files: this note, `check_t9_h10_exceptional_systems.py`,
 the H9 continuation node that carries (R4.9)/(R4.10) once merged, plus
 `direct-h5-laurent-d6-reduction` (support/faces/chart) and the H10 node
 carrying Corollary 9 for the edge variants; result: the six fixed systems
-with their hashes, the msolve input limit, the (2,5) edge runs; boundary:
+with their hashes, the msolve input limit and its removal in the fork
+(`controller-uniform/cas-pipeline/msolve-fork.md`, the `.patch` beside
+it), the (2,5) edge runs and the ten `msolve-int64` runs; boundary:
 no verdict, fixed pairs only, (R4.9) necessary-condition scope. Frozen
 entry: `command: [python3 check_t9_h10_exceptional_systems.py]`,
 `cap_seconds: 120`, `extra_files:` the six manifests under
