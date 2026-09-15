@@ -10,8 +10,8 @@ Latest inspected branch checkpoint: `473972400100934f71ae11c4c611bec26a5d0fb3`.
 That checkpoint already proves the length-21 four-variable section; this
 note instead treats an ARBITRARY number of high coordinates at once.
 The R8 finite-free CI cover and ten-generator Fitting notes were inspected.
-This session has no GitHub mutation action. This is a plain-text delivery;
-no remote commit or push, main/max edit, or status promotion is asserted.
+Delivered on `worker/r7-resj-hilbert-betti-gpt-6-astra-pro-20260915`
+via the GitHub connector. No main/max edit or status promotion is asserted.
 
     TERMINAL CLAIM: structural finite colength of the actual full A_d.
     ESTABLISHED: the corrected R5 descending residual presentation;
