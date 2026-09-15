@@ -42,21 +42,17 @@ L=3*m*z*R**3+6*b*z*R**2+4*eta*m*z*R-3*m**3*R+8*b*eta*z+6*b*m**2
 M=48*E**2-64*z*E*Ep-24*z*E*R**2+3*z**2*R**4+24*b*m*z*R+8*eta*m**2*z-3*m**4
 J=-2*O+8*z*Op+3*m*R+2*b
 
-# Exact linear recombination of the odd equation.
+# Exact linear recombinations of the two parity equations.
 ck('odd factor identity',L-4*K*O-4*E*J-4*OD)
+ck('even factor identity',M-8*z*O*J-8*EV)
 
-# The even equation becomes M=8z O J once OD=EV=0.  Verify the
-# polynomial syzygy before imposing either equation.
-ck('even factor syzygy',M-8*z*O*J-8*EV-4*O*OD)
-
-# Eliminate O' from OD and compare with the compact quadratic.
-op_solution=s.solve(s.Eq(OD,0),Op)[0]
-num,den=s.together(EV.subs(Op,op_solution)).as_numer_denom()
+# Compact quadratic obtained by eliminating O'.  It has an exact syzygy
+# with the original parity equations, so no division by E or z is used.
 quad=8*z*K*O**2-2*z*L*O+E*M
-# sympy's denominator is 8E with this normalization.
-ck('quadratic elimination',s.expand(num*8*E/den)-s.expand(quad))
+ck('quadratic elimination syzygy',quad-8*E*EV+8*O*z*OD)
 
-# Discriminant square identity modulo the quadratic, written as a syzygy.
+# Its discriminant is a square modulo that quadratic.  This is a polynomial
+# identity, not a generic-root computation.
 A2=8*z*K; A1=-2*z*L; A0=E*M
 Disc=s.expand(A1**2-4*A2*A0)
 root=-2*z*(L-8*K*O)
