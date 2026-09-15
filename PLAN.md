@@ -126,6 +126,55 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
     Full JC2 = U1 + U2 + U5 (+ R1, R2 as audited/quoted-checked and the
     H6 coverage implication), with B16 = the d=4 instance.
 
+Replan, 15 September 2026 (max lane, after ingesting the cluster round and
+merging 26 worker branches into main). Three facts move the plan.
+
+(a) The direct CAS attack on H10's exceptional corners is DEAD as a route.
+    All four finished `msolve-int64` corner/edge jobs were OOM-killed
+    (exit 137) after six to nine hours, including the 900 G `37_corner` job;
+    the 300 G edge jobs died the same way (ledger addendum, 15 Sep 18:20).
+    The blow-up is super-linear in the exponent array, so another doubling of
+    memory does not reach these corners. Groebner/msolve stays useful for the
+    SMALL calibration corners (25_edge, 27_*, still running) and for the
+    fixed-d B16 ideals, and nowhere else. H10 has to be closed structurally,
+    not computed.
+
+(b) The fixed-d B16 ladder advanced, modularly. d=7: the `b^3 not in I_7`
+    certificate is now EXACT (job 21750701, rank 2379, support 4759). d=8:
+    `dim 0`, colength 43133, socle weight 49 (matching the predicted `s(8)`),
+    HF 468, and b-nilpotency index exactly 4 (`b^4 in I_8`, `b^3 not in I_8`)
+    (job 21750702, mod 30071). `dim 0` is `V(I_8) = {0}` at that root and that
+    prime: MODULAR EVIDENCE, not proof, and no node is promoted on it. The
+    ladder is now exact at d = 4, 5 and modular at d = 6, 7, 8. This does not
+    close `(Res_j)`, which is uniform in j; it strengthens the case that the
+    (CI_d) reduction is the right shape.
+
+(c) The strategy is now explicitly FULL JC2 FIRST, with B16 as a checkpoint
+    that falls out, not as a separate campaign. The reasons are structural:
+    `Full JC2 = U1 + U2 + U5` with B16 the d=4 instance; A5-uniform is
+    literally B2 at d = j+1 by the reviewed dictionary, so Routes A and B
+    share their last obligation and B16 reduces to ONE open statement; and
+    H8/U1 is now unconditional on the translated chart (round-7 bridge), so
+    the universal layer has no cheaper competitor. Every theorem proved
+    universally subsumes its own d=4 instance, while every theorem proved only
+    at d=4 has to be redone. Effort therefore goes, in order, to:
+      1. H9/U2 universal, the pole lemma on the atlas, against its four named
+         obstructions (negative endpoint modes, nonpositive digit valuations,
+         noncoprime effective-root indices, atlas degree vs adapted collapse).
+         This is the load-bearing theorem of every route in this repository.
+      2. H10/U5 universal, structurally, now that the CAS route is closed:
+         the residue step uniform in the corner, the leading-order valuation
+         argument in the Laurent setting, and the equality-order step, as the
+         u5 packet sets them out.
+      3. (Res_j) uniform = B2, which is simultaneously B16's last step and
+         H10's d=4 family instance. The (CI_d)-alone-suffices reduction
+         (Proposition 1, all d >= 4) is the most promising shape; its node is
+         AUTHOR-PROOF-review-pending and wants review before anything is built
+         on it.
+    Deprioritized, kept only as controls: fixed-d ideal batches beyond what is
+    already running, the exceptional-corner CAS lane, and any B16-only
+    packaging work.
+
 First milestone: gcd(deg P,deg Q)!=16 for every counterexample, i.e. GGV's
 B>20 (R5 for all coprime (m,n) at d=4 plus R6). Then B beyond the next
 corners, then the uniform theorem, then alpha>1.
