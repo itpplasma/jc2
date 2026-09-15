@@ -77,7 +77,7 @@ and
     a=(-m*f*q'+(c/D)*f')/W,
     b=(-n*g*q'+(c/D)*g')/W.                              (13)
 
-Thus all local deformation freedom is one rational Hamiltonian plus the single Laurent flux at r=T. No generic root or squarefree assumption is used in the rational classification.
+Thus the *rational* local deformation space is one Hamiltonian plus one Laurent-flux scalar. Whether the flux survives polynomiality depends on the common zeros of W with f,g and must be checked; it is not automatically a polynomial deformation.
 
 ## 3. Polynomiality is a finite divisibility condition
 
@@ -102,9 +102,9 @@ For squarefree W coprime to fg, the entire polynomial kernel is therefore cut ou
 
 At `r=T`, the exact part has conditions
 
-    W | f*q',  W | g*q',                                 (18)
+    W | f*q',  W | g*q'.                                 (18)
 
-and when W is squarefree/coprime to fg this is simply `W|q'`; the additional scalar c supplies the unique flux class.
+When W is squarefree/coprime to fg this is `W|q'`; a rational flux may add another class, but its polynomiality must be tested at every zero of W.
 
 ## 4. The D1 equality family
 
@@ -143,7 +143,7 @@ is exactly the reviewed equality polynomial `c_4(nu;1,x)`.
 
 If a_4=0, then note 22's gap/source theorem gives `deg W=1`. The cyclic form (20)--(21) makes W transform by character one under `z->zeta*z`, `zeta^j=1`; hence necessarily
 
-    W(z)=c*z, c!=0.                                       (25)
+    W(z)=c0*z, c0!=0.                                     (25)
 
 The two roots of (24) are explicitly
 
@@ -153,7 +153,7 @@ They are nonzero. Consequently p(0)=x and the constant term of q_3 is nonzero (o
 
 ## 5. Universal local pivot mechanism on D1
 
-Because W=c z, formulas (11) have only one possible denominator.
+Because W=c0*z, formulas (11) have only one possible denominator.
 
 For `r!=T`, evaluate the numerator of a at z=0. Since
 
@@ -171,7 +171,7 @@ The b numerator gives the same condition because g has a simple z factor. Once q
 
 **Theorem 1 (D1 nonresonant deformation kernel).** At every row with
 
-    r!=T and r such that A_r!=0,
+    r!=T and A_r!=0,
 
 all polynomial source-free deformations are given by (11) with
 
@@ -179,22 +179,39 @@ all polynomial source-free deformations are given by (11) with
 
 There is no additional root-dependent pivot condition.
 
-At r=T, the exact numerators in (13) already contain f or g and are divisible by z for arbitrary polynomial q; the flux term proportional to `(f',g')` is also polynomial after division by z because f'(0),g'(0) are nonzero only if c is chosen compatibly with the common flux equation. This is the unique Laurent/cohomological resonance.
+### Resonant row r=T: the rational flux is killed by polynomiality
 
-The apparent all-j local pivot coefficients in the historical equality elimination are therefore coordinate expressions of these elementary facts plus target/source gauge directions. Any genuinely new obstruction must come from the finite Laurent/polynomial descent constraints, not from a hidden zero of the local source-free operator at one of the two roots (26).
+At r=T, formula (13) becomes
+
+    a=(-m*f*q'+(c/D)*f')/(c0*z),
+    b=(-n*g*q'+(c/D)*g')/(c0*z).                          (30)
+
+The exact Hamiltonian parts `f*q'` and `g*q'` are divisible by z because f and g have a simple common factor z. But
+
+    f'(0)=p(0)=x!=0,
+    g'(0)=q_3(0)!=0.                                      (31)
+
+Therefore polynomiality of either numerator in (30) forces
+
+    c=0.                                                   (32)
+
+With c=0, **arbitrary polynomial q** gives a polynomial resonant deformation, because division cancels the common simple z factor.
+
+So the unique Laurent `d sigma/sigma` class of the rational complex does **not** survive in the polynomial D1 deformation problem. This is a stronger conclusion than the first version of this note, which incorrectly called the flux polynomial.
+
+The apparent all-j local pivot coefficients in the historical equality elimination are therefore coordinate expressions of the Hamiltonian/target/source gauge directions only. There is no hidden flux escape and no root-dependent local rank loss at either root (26).
 
 ## 6. Relation to `(Piv_j)`
 
-The reviewed equality note reports one expected rank loss at the degree corresponding to lawful constant translation of F and otherwise found nonzero pivots for j=2,3. Formula (29) explains why no root-dependent local rank loss is available: outside the explicit coordinate/target resonances, the source-free deformation space has the fixed codimension-one condition q(0)=0.
+The reviewed equality note reports one expected rank loss at the degree corresponding to lawful constant translation of F and otherwise found nonzero pivots for j=2,3. Formula (29), together with the resonant conclusion (32), explains why no root-dependent local rank loss is available: outside explicit coordinate/target gauges, the nonresonant source-free deformation space has the fixed codimension-one condition q(0)=0, and the rational Laurent flux is absent from the polynomial category.
 
 To convert this into a formal proof of the exact historical `(Piv_j)` statement one still has to match its graded coordinate list `(d_{i,p},c_k,H,alpha,a_i)` to a basis of:
 
-- Hamiltonians q in z*C[z];
+- Hamiltonians q in z*C[z] (nonresonant) or q in C[z] (r=T);
 - source-coordinate changes;
-- target translations/compositions;
-- the single r=T flux.
+- target translations/compositions.
 
-That basis matching is finite triangular bookkeeping, but it is not written here and is not silently claimed. The important mathematical uncertainty is removed: the local operator itself has no unexplained j-dependent determinant.
+That basis matching is finite triangular bookkeeping, but it is not written here and is not silently claimed. The important mathematical uncertainty is removed: the local operator itself has no unexplained j-dependent determinant or flux class.
 
 ## 7. What remains: `(Res_j)` is global descent
 
@@ -208,4 +225,4 @@ This is the `Res_j` content in coordinate-free form and is compatible with the c
 
 ## 8. Persistence decision
 
-**FOLLOW THROUGH to the marked quotient.** The all-j local deformation complex is solved. Next match the remaining j free modes to original-source coefficient characters and use the exact source rectangle/opposite endpoint to kill the quotient, instead of computing larger fixed-j resultants.
+**FOLLOW THROUGH to the marked quotient.** The all-j local deformation complex is solved, and the only rational flux is excluded by polynomiality on D1. Next match the remaining j free modes to original-source coefficient characters and use the exact source rectangle/opposite endpoint to kill the quotient, instead of computing larger fixed-j resultants.
