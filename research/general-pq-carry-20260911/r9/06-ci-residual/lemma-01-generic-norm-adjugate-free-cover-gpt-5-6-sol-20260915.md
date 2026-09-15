@@ -10,7 +10,7 @@ Let `K` be an infinite field, let
 
 `B = K[q_1,...,q_r]`
 
-with positive weights `wt(q_j)>0`, and let `U` be a commutative `B`-algebra that is finite free of rank `D`. For the graded statements assume that `U` is a nonnegatively graded `B`-algebra and admits a homogeneous `B`-basis `u_1,...,u_D` with `u_1=1` after a harmless homogeneous basis choice. Let `f_1,...,f_s in U` be homogeneous elements of positive weights `w_i`.
+with positive weights `wt(q_j)>0`, and let `U` be a commutative `B`-algebra that is finite free of rank `D`. For the graded statements assume, in addition, that `U` is a nonnegatively graded `B`-algebra with a homogeneous finite-free `B`-basis `u_1,...,u_D`. We do **not** assume that a chosen basis contains `1_U`; in every basis below `e` denotes the coordinate vector of `1_U`. Let `f_1,...,f_s in U` be homogeneous elements of positive weights `w_i`.
 
 Introduce independent indeterminates `T_1,...,T_s` of bookkeeping weight `-w_i` and set
 
@@ -36,7 +36,7 @@ inside `U`.
 
 ### Proof
 
-Let `e` be the coordinate column of `1_U`. The adjugate identity gives
+Let `e` be the coordinate column of `1_U` in the chosen basis. The adjugate identity gives
 
 `M_g adj(M_g)e = N(T)e`.
 
@@ -131,7 +131,7 @@ is a nonzero finite-dimensional nonnegatively graded `K`-algebra. The images of 
 
 Finite freeness of positive rank gives `A_0 != 0`. Its positive-degree subspace is an ideal and has zero degree-zero component; it cannot contain `1`. Every positive-degree `f_i` lies there. Any proper ideal is contained in a maximal ideal after scalar extension if necessary. Apply Lemma 3. ∎
 
-For a tower built only from homogeneous monic relations of positive weighted degree, the quotient remains nonnegatively graded and finite free, so this hypothesis is preserved at every descent step.
+For a tower built only from homogeneous monic relations of positive weighted degree, the quotient remains nonnegatively graded and finite free, with the explicit monomial bases furnished by the monic relations; hence the graded hypotheses needed above are preserved at every descent step.
 
 ## Lemma 6 — normalized-section exclusion produces a monic actual-ideal relation
 
@@ -216,6 +216,10 @@ The remaining unsolved JC2-specific obligation is now exact:
 > for each `r=d-2,d-3,...,1`, after the previously constructed monic actual-prefix relations, prove that the normalized section `q_1=...=q_(r-1)=0,q_r=1` admits no common geometric zero of the images of the remaining literal rows `R_e`, `2d<e<=3d-2`, with all higher variables retained in the finite-free cover.
 
 No bounded table, axis-only exclusion, or full-residual relation proves this obligation.
+
+## REPAIR LOG
+
+The first committed version stated, unnecessarily, that a homogeneous finite-free basis could be chosen with `u_1=1`. That assertion is not needed and is not assumed here. The proof uses an arbitrary finite-free basis and the coordinate vector `e` of `1_U`; the graded part assumes only a homogeneous finite-free basis. In the actual monic-cover tower such homogeneous bases are explicit.
 
 ## PERSISTENCE DECISION
 
