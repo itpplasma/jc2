@@ -8,15 +8,37 @@ reviewed. Uniform CI_d and MR_d are not established by this delivery.
 Consumers: R8-1/CI, R7 finite-colength, R8 maximal-rank controller,
 R7 apolarity/Hilbert lanes. No geometric-connection result is claimed.
 
-Intended branch: `worker/r8-maximal-rank-gpt-6-astra-pro-20260916`.
-No remote commit: the exposed GitHub actions were read-only. This handoff
-is supplied as a complete plaintext file for the fallback delivery.
-Observed main: `6b6dafcc3baa6173eafed4ac63af519394ca773e`.
+Branch: `worker/r8-maximal-rank-gpt-6-astra-pro-20260916`.
+Latest incorporated main: `4a7add6104d021c2f2f3b0e903f66d15096b56c9`.
+The earlier publication base was `4a98d94ac3fbdbed7f4b4995c687e3870386e9bc`.
+Existing worker tip `b2fdd1753cd6db48f1065bae09cf5f3b3f96b9ce` was
+preserved in merge `516c571ebaa10f6175f3b0e04bd07a9ee2ab087d`.
+Concurrent fallback-recovery commits through
+`1e041f1b0d44a96870530a41b6586a918b2c01d2` are also retained, including
+the original checker log. The published checker restores only the nine
+comment/docstring lines omitted by that recovery; its executable code
+is identical. The note is reflowed below 400 lines, with updated
+provenance and citations, without changing its mathematical arguments.
+
+This is the supplemental flat-prefix/MR_5 package, delivered through
+the GitHub connector. The previous plaintext fallback was not a push.
+
+Existing R8 handoff:
+`controller-uniform/handoffs/r8-maximal-rank-to-ci-apolarity-20260916.md`.
+Its MR_4 certificate, first-defect theorem, finite rank contract and
+final-series/stepwise counterexample remain intact. They are credited
+as prior work; the main R7 structure review is not a review of this
+new package. Uniform MR and CI remain OPEN here.
 
 Companion note:
 `research/general-pq-carry-20260911/r8-resj-maximal-rank-gpt-6-astra-pro-20260916.md`.
 Checker:
 `research/general-pq-carry-20260911/check_r8_resj_maximal_rank.py`.
+
+Latest-main cross-reference: `r7-prefix-model-astra-20260915.md`,
+Propositions 1-2, also supplies the CI-alone consequence and exact CI_5.
+Those results are credited as prior; the MR_5 tail maps and flat-prefix
+lifting theorem are the supplemental contribution here.
 
 ## CI can consume this immediately
 
@@ -54,7 +76,8 @@ and 36..40 (d5). Tail dimensions removed:
     d4: 90 -> 70 -> 66       (20,4)
     d5: 572 -> 406 -> 359 -> 338  (166,47,21).
 
-The completed run is 79 PASS / zero failures in 23.884 seconds external wall time. Applying
+Publication replay: 79 PASS / zero failures, 23.238 seconds internally;
+the prior run took 23.884 seconds external wall time. Applying
 the same theorem to the controller's stated d6,d7 stepwise records is
 valid once their complete special-fiber conditions are certified; this
 checker does NOT replay those larger full systems.
@@ -76,8 +99,19 @@ checker does NOT replay those larger full systems.
    indecomposables have no weight-d generator in the former, but c_d
    gives one in the latter. More elaborate inductions remain possible.
 
-The existing R6 global-connection handoff supplies no missing maximal-rank
+The existing R7 global-connection handoff supplies no missing maximal-rank
 lemma and is not reproved here. The first remaining gap is uniform
 nonvanishing of the canonical tail Macaulay minors (section 10), not a
 missing finite-system specification. No B16 or unrestricted JC2 closure
 is claimed.
+
+## Integrity and replay record
+
+Published source Git blobs (complete UTF-8, compared with local hashes):
+
+    checker: e7fb954885a91e60556377e745dcfbe5791eb455
+    note:    5cf52f152b977f16dbf8e602a80421928834cdd3
+
+Checker SHA-256:
+`52c3553c4b8ba7b0c06d1e936d70a334960d8e580a747ec4e3c0b9679b92744a`.
+No independent referee review or repository-wide gate is claimed.

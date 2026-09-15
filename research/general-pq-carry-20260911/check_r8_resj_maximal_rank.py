@@ -125,6 +125,7 @@ def build(d: int, rational_root=None, point=None):
     m1, m0 = -c*a[2]/3, b*a[2]/3
     ee = square_error(q, a, b, m1, m0)
 
+    # A separately expanded oracle; the square expression above is not reused.
     q2 = mul(q, q)
     der = [(i+1)*a[i+1] for i in range(L-1)] + [R.zero]
     expanded = add(scale(mul(a, a), 6), scale(mul(a, q2), -3),
@@ -194,6 +195,7 @@ def next_hf(h, k):
 
 
 def contraction(f, dual, K):
+    """Polynomial contraction on divided powers (NO factorial coefficients)."""
     out = {}
     for a, k in f.items():
         for b, v in dual.items():
@@ -231,6 +233,7 @@ def check_d4():
             all(all(len(row) != 1 for row in matrices[12, t][2].to_dod().values())
                 for t in range(15)))
 
+    # Exact, finite Macaulay definition of Phi_20, normalized at C^[5].
     mm, mat, _ = matrices[10, soc]
     kernel = mat.nullspace().to_list()
     require("d4: CI inverse top is one-dimensional", len(kernel) == 1)
@@ -254,6 +257,7 @@ def check_d4():
     require("d4: contracted inverse agrees with the actual multiplication maps",
             ranks == [hs[10][t+11]-hs[11][t+11] for t in range(10)])
 
+    # A tailored hostile replacement, not a canonical GGV row.
     artificial = vs[0]*rows[11]
     mm, mat = macaulay(ws, {e: f for e, f in rows.items() if e <= 11}, 12)
     v = [artificial.get(a, K.zero) for a in mm]
@@ -266,6 +270,7 @@ def check_d4():
 
 
 def gf_rank(rows, n: int) -> int:
+    """Dense Gaussian rank over F_30071. int64 products are provably safe."""
     if not rows:
         return 0
     A = np.zeros((len(rows), n), dtype=np.int64)
@@ -304,6 +309,7 @@ def check_d5():
     roots = [int(v) for v in s.sqrt_mod(15, PRIME, all_roots=True)]
     require("d5: prime and BOTH distinct split residues", s.isprime(PRIME) and len(roots) == 2)
     require("modular oracle: int64 bound", PRIME**2+PRIME < 2**63)
+    # Small independent modular-rank calibration against exact finite-field rref.
     sample = [{0: 2, 1: 3, 2: 4}, {0: 4, 1: 6, 2: 8}, {1: 1, 2: 5}]
     dm = DomainMatrix({i: {j: s.GF(PRIME)(v) for j, v in row.items()}
                        for i, row in enumerate(sample)}, (3, 3), s.GF(PRIME))
@@ -337,6 +343,7 @@ def check_d5():
 
 
 def check_controls():
+    # Keep the genuine d3 exception and distinguish both rational leading roots.
     for lam in (-s.Rational(1, 4), s.Rational(1, 12)):
         R, vs, rows, b = build(3, rational_root=lam)
         axis = [f.evaluate(vs[0], 0) for f in rows.values()]
@@ -358,6 +365,7 @@ def check_controls():
                 s.expand(P.subs({x: inv_x, y: inv_y}, simultaneous=True)-u) == 0 and
                 s.expand(Q.subs({x: inv_x, y: inv_y}, simultaneous=True)-v) == 0)
 
+    # Refute the inverse-polynomial/Grassmannian surrogate, not actual GGV.
     z = s.Symbol("z")
     Q = (1-z*z)*(1-s.I*z**5)
     quotient, remainder = s.div(1-z**20, Q, z, extension=s.I)
@@ -374,6 +382,7 @@ def check_controls():
 
 
 def check_formal_identities():
+    # These finite arithmetic regressions do NOT prove the all-d theorems.
     d = s.Symbol("d", integer=True, positive=True)
     require("symbolic all-d CI exponent identity", s.expand((d-1)*(2*d-1)-d*(2*d-3)) == 1)
     expected = {4: (14, 66), 5: (21, 338), 6: (30, 1709),
