@@ -267,5 +267,33 @@ if have_msolve and prec:
     check(f'8e d5_m0_k2_H11_J1s: stage-F replay EMPTY ({dt:.2f}s)', v == 'EMPTY')
     shutil.rmtree(tmp, ignore_errors=True)
 
+
+# ---- 9. d=9 full-sector systems: rebuild and compare with the submitted
+# cluster inputs' recorded hashes (section "d = 9 runs" of the note).  Too
+# heavy to replay with msolve here; hash equality is the independent check
+# that the submitted files are exactly full_system(9, sector, m_stratum).
+D9_HASHES = {
+    ('c0', 'm0'): ('c7af281fd3e43b9533f51a088f4cfc8729cfddc6621cf038663e44a6844ab7ea',
+                   '1a6ac69b6b5b2598bfa339dbae1a41b50b55e89d25dc9de50e69c0427fe73941'),
+    ('c0', 'mnz'): ('ca37f8295d2532fb659406cd0fc4a39420ac2f683e4de2165b9ec7e0536cf0ee',
+                    'a7b9eed9943c69ae04be876c6a926122d3def30b0fbf5e5ca39e458cff1a8b50'),
+    ('bc', 'm0'): ('512332e64d96717466ba5bc7787428880c5171db54fb2c7c6ff9b4f99de32e78',
+                   '5bac79d0ff592f7ae54e1adedf5bfa049d360300ed9097a13bf1d12e398e32c2'),
+    ('bc', 'mnz'): ('3434d4ceb04666bb4e71cc8762595f927d5ed6bcdad376865feae6723c82925f',
+                    '23aa371a2a7d1803bfa34ccfdcd028c1f0713f71d1d767878a0966385258b481'),
+}
+for (sec, ms), (h0, hp) in D9_HASHES.items():
+    syms, polys = L.full_system(9, sec, ms)
+    tmp = tempfile.mkdtemp()
+    ms_path = os.path.join(tmp, f'full_{sec}_{ms}_d9.ms')
+    L.write_ms(ms_path, syms, polys, 0)
+    check(f'9a full_{sec}_{ms}_d9: rebuilt char-0 input hashes as submitted',
+          L.sha256(ms_path) == h0)
+    msp_path = os.path.join(tmp, f'full_{sec}_{ms}_d9_p1073741827.ms')
+    L.write_ms(msp_path, syms, polys, 1073741827)
+    check(f'9b full_{sec}_{ms}_d9: rebuilt mod-1073741827 input hashes as submitted',
+          L.sha256(msp_path) == hp)
+    shutil.rmtree(tmp, ignore_errors=True)
+
 print(f'SUMMARY {NP} PASS, {NF} FAIL, {time.monotonic() - T0:.1f} seconds')
 sys.exit(1 if NF else 0)
