@@ -1,123 +1,89 @@
-# Terminal contact: finite puncture or many degree-one cusp sheets
+# Terminal contact in the radial cover and restriction to the original defect normalization
 
-Status: AUTHOR PROOF, unreviewed. Decision: FOLLOW THROUGH on normalization
-fallback D after Theorem 16.1. This gives a genuine global consequence of a
-positive terminal contact but not yet its exclusion.
+Status: AUTHOR PROOF for the corrected statements below; the earlier version's
+root-counting conclusion is **RETRACTED**. Independent review pending.
+Decision: PIVOT within normalization fallback D after an adversarial cover audit.
 
-## 1. Compactification lemma
+## 1. Compactification lemma (unchanged)
 
 Let `X` be a connected component of the normalized global defect curve from
 `016-global-defect-normalization-as-etale-cusp-pullback.md`. Let
 
-    pi:X -> A^1_s                                        (1)
+    pi:X -> A^1_s
 
-be its étale cusp-parameter map. Let `Xbar` be the smooth projective curve
-with function field `C(X)`, and extend pi to the finite map
+be its étale cusp-parameter map, and extend it to the finite map
 
-    pibar:Xbar -> P^1_s                                  (2)
+    pibar:Xbar -> P^1_s
 
-of degree `d`.
+of degree `d` on the smooth projective completion.
 
 **Lemma 17.1.** If `pi(X)=A^1`, then `d=1`, `Xbar=P^1`, and `X=A^1` with pi
-an isomorphism. Equivalently, every component with degree `d>1`, more than
-one point over infinity, or a ramification index greater than one over
-infinity necessarily omits at least one FINITE cusp parameter value.
+an isomorphism.
 
-Proof. Because pi is étale, if its image is all A^1 then (2) has no finite
-ramification. Let the points over infinity have indices `e_1,...,e_r`, so
-`sum e_i=d`. The entire ramification contribution is then
-
-    R=sum_i(e_i-1)=d-r.                                  (3)
-
+Proof. There is no finite ramification. If the points over infinity have
+indices `e_1,...,e_r`, then `sum e_i=d` and the total ramification is `d-r`.
 Riemann--Hurwitz gives
 
-    2g(Xbar)-2=-2d+R=-d-r.                               (4)
+    2g(Xbar)-2=-2d+(d-r)=-d-r.
 
-The left side is at least `-2`, while `d>=1,r>=1`; hence `d+r<=2` and
-therefore `d=r=1`, `g=0`. Thus (2) is a degree-one map P^1->P^1 and is an
-isomorphism. Since X contains the full inverse image of A^1 by the
-surjectivity assumption, X=A^1. QED.
+Since the left side is at least `-2` and `d,r>=1`, one gets `d=r=1,g=0`.
+QED.
 
-The same proof needs only that there are no finite omitted values: by Theorem
-16.1 every finite branch point of the compactification would have to be a
-boundary point, so absence of omitted finite values means absence of finite
-branch values.
+## 2. What a terminal B-root really gives
 
-## 2. Every simple terminal defect root is an actual point over infinity
-
-Use the radial terminal contact notation on the SAME complete global defect:
+In the ACTUAL radial cover write
 
     F=h(z)t^(mD)+lower,
     G=k(z)t^(nD)+lower,
-    Delta=t^(mnD)(B(z)+lower powers of t^-1),             (5)
+    Delta=t^(mnD)(B(z)+lower powers of t^-1),
 
-with
+with `B=k^m-Lambda*h^n`, `(B,B')=(1)`. For any root alpha of B, putting
+`tau=t^-1` gives a unique formal branch
 
-    B=k^m-Lambda*h^n,
-    deg B=(mn-m-n)E+1=:I,
-    (B,B')=(1).                                          (6)
+    z=alpha+O(tau).
 
-Because the actual radial pullback is finite Laurent, put `tau=t^-1` and
-multiply by the fixed top power. Near `tau=0` the defect equation is
+Also `h(alpha),k(alpha)` are nonzero, and for the global cusp parameter s
+satisfying `F=s^m,G=mu*s^n` one has in THIS radial-cover valuation w
 
-    B(z)+tau*C_1(z)+...+tau^N*C_N(z)=0.                  (7)
+    w(s)=-D,       w(y)=H>0.
 
-For every root `alpha` of B, `B'(alpha)!=0`; the formal implicit-function
-recursion therefore gives a UNIQUE branch
+Let v be the restriction of w to the original source function field, normalized
+as a discrete valuation, and let `e_chart>=1` be its ramification index in the
+radial cover. Since s and y belong to the original function field,
 
-    z=alpha+O(tau).                                      (8)
+    v(s)=-D/e_chart,       v(y)=H/e_chart.
 
-It is a branch of the normalization of the ORIGINAL global curve, not only of
-the contact initial form.
+In particular `e_chart` divides both D and H; the restricted valuation is an
+actual boundary point of the original global defect normalization over
+`s=infinity`, with positive pole order of s and positive zero order of y.
 
-On this branch `h(alpha)` and `k(alpha)` are nonzero. If h(alpha)=0 then
-B(alpha)=0 gives k(alpha)=0, contradicting the contact Bezout identity between
-h and k. Let s be the global cusp-normalization parameter of Theorem 16.1,
-so on the normalized curve
+This conclusion is all that is needed downstream.
 
-    F=s^m,       G=mu*s^n,       mu^m=Lambda.            (9)
+## 3. RETRACTED inference from the earlier version
 
-From (5),(8) and h(alpha)!=0,
+The earlier version incorrectly asserted that the distinct roots of B give
+`I=deg B` distinct boundary points of the ORIGINAL defect normalization, each
+with ramification index D. This is not justified: the radial chart is a finite
+field cover of the original plane. Deck/ramification orbits can identify
+several radial B-root valuations after restriction, and the normalized pole
+order downstairs is `D/e_chart`, not D.
 
-    ord_tau(s)=-D.                                      (10)
+This is exactly the cover-bookkeeping issue already warned about by the R8
+contact-degree-budget note. Therefore the earlier many-sheet dichotomy and any
+numerical consequence obtained by summing all B-roots on the original plane
+must not be used.
 
-Thus every one of the I distinct roots of B gives an actual boundary point
-above `s=infinity`, with ramification index exactly D for the compactified
-map (2).
+## 4. Correct qualitative consequence
 
-## 3. Global dichotomy forced by every terminal contact
+For EACH radial terminal B-root, its restricted original valuation supplies
+at least one connected component X and one point p at infinity satisfying
 
-**Theorem 17.2.** For any actual positive terminal contact of a polynomial
-Keller pair, at least one of the following holds:
+    ord_p(s)<0,       ord_p(y)>0.
 
-1. some connected component of the normalized global defect curve omits a
-   finite cusp value `a in C`; equivalently `s-a` is a nonconstant unit on
-   that component;
-2. `D=1`, and the I distinct terminal B-roots lie on I distinct connected
-   components, each component maps isomorphically to `A^1_s` and contains
-   exactly one of these infinity points.
+If that component had `pi(X)=A^1`, Lemma 17.1 would make X=A^1_s and p its
+unique infinity point. The next note uses the positive order of y to exclude
+that possibility. This argument needs only one restricted valuation and is
+immune to identifications among different B-roots.
 
-Proof. If a component containing a terminal B-root has no finite omitted cusp
-value, Lemma 17.1 makes it degree one with one infinity point and ramification
-index one. Equation (10) therefore forces D=1, and such a component cannot
-contain a second B-root. Apply this to all I roots. If any component fails the
-no-puncture condition, alternative 1 holds; otherwise all I components are
-distinct degree-one A^1 sheets, giving alternative 2. QED.
-
-Since `I=(mn-m-n)E+1>=2`, alternative 2 always requires at least two disjoint
-global components of the normalization.
-
-## 4. Exact remaining obstruction
-
-This theorem converts the local positive-contact problem into a global
-finite-puncture/connectedness problem:
-
-- exclude nonconstant normalization units `s-a` using the literal H6/U1
-  source-image marks; and
-- exclude the residual D=1 possibility in which at least I separate degree-one
-  cusp sheets occur.
-
-Either exclusion would close the corresponding branch of positive contact.
-Neither follows from étaleness alone. In particular this note does NOT assert
-that the global defect is irreducible or that a Keller map is surjective;
-either statement may be smuggled in as a replacement for the two alternatives.
+No root count, geometric-degree lower bound, irreducibility or distinctness of
+original valuations is claimed here.
