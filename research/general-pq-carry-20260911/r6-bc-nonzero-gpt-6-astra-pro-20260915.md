@@ -82,10 +82,81 @@ Control: q=y^d, A=a*y^(2d), m=b=c=0 solves E=0 at BOTH roots for every d.
 It is outside bc!=0 and is not a counterexample. It prevents an argument
 that the leading identity plus conjugacy alone is contradictory.
 
+
+## 2. A uniform third-order quartic-branch operator
+
+**Lemma 2 (AUTHOR PROOF).** No full-solution hypothesis is needed here.
+For any complex M, set v=M^2 and
+```
+G(t)=2M-4t-(8M/3)t^2-(16/3)t^3, f(t)=tG(t).
+```
+Every regular branch Z(Y) of
+```
+W(Y,Z)=Z^4-2M Z^3+4Y Z^2+(8M/3)Y^2 Z+(16/3)Y^3=0          (2)
+```
+with YZ!=0 satisfies L3[Z-M/2]=0, where
+L3=P3*d_Y^3+P2*d_Y^2+P1*d_Y+P0. Here are complete coefficients:
+```
+Delta = 256Y^3+(-9v^2+336v-384)Y^2
+        +(-24v^2+660v+144)Y+4v(v^2-33v-9),
+K = 4(v-24)Y^3+(288v+2808)Y^2
+    +(-18v^3+639v^2-1863v-1620)Y
+    +4v^4-240v^3+3456v^2+3348v+648,
+P3=Delta*K, P2=(3/2)*Delta'*K-Delta*K',
+P0 = 16(v^2-33v-9)(5v^3-249v^2+2574v+1728)
+     +8(2v^4-417v^3+13491v^2-57294v+17496)Y
+     +16(2v^3-141v^2+3933v+2916)Y^2-96(v-24)Y^3,
+P1 = -4(v^2-33v-9)(5v^4-279v^3+3690v^2+378v-1296)
+     -6(14v^5-1375v^4+42231v^3-388458v^2-318114v-69336)Y
+     -12(2v^4-189v^3+5349v^2-25236v+27864)Y^2
+     -8(4v^3-297v^2+6426v-19008)Y^3+192(v-24)Y^4.             (3)
+```
+Primes in (3) mean Y derivatives. No coefficient, Delta or K is
+inverted, so every exceptional value of M is retained.
+
+Proof. Equation (2) is parametrized by (Y,Z)=(f(t),G(t)); conversely
+on YZ!=0 its inverse is t=Y/Z. Indeed substituting t=Y/Z in (2)
+gives Z=G(t), then Y=f(t). Put U=G-M/2 and F=f'. The chain-rule
+numerators of F^5*d_Y^j U for j=0,1,2,3 are, respectively,
+```
+B0=U F^5, B1=U' F^4, B2=(U''F-U'F')F^2,
+B3=U'''F^2-U'F''F-3U''FF'+3U'(F')^2.
+```
+Primes here mean t derivatives. Substitution of the displayed
+polynomials gives the finite identity in Q[M,t]
+```
+sum_(j=0)^3 Pj(f(t))*Bj(t)=0.                              (4)
+```
+This supplies a polynomial certificate of (3): multiplication and
+coefficient comparison prove (4), without any degree scan in d.
+Divide by F^5 only in the rational function field, then restrict to
+a regular branch. Since f has nonzero quartic leading coefficient,
+F is never the zero polynomial. QED.
+
+For clarity about nondegeneracy, if Q has degree d>=3 and leading
+coefficient h!=0, direct leading-coefficient comparison in (3) gives
+```
+deg L3[Q-M/2]=d+3,                       v!=24,
+lc L3[Q-M/2]=32h(v-24)(2d-1)(4d-3)(4d-1);
+deg L3[Q-M/2]=d+2,                       v=24,
+lc L3[Q-M/2]=77760h(2d-1)(4d-3)(4d+3).                    (5)
+```
+Thus the operator output on such a polynomial never vanishes,
+including v=24. At v=24 the respective coefficient degrees drop
+from (3,4,5,6) to (2,3,4,5); dividing by v-24 would lose this case.
+
+Independent checker oracles: rational chain differentiation from f,G;
+a formal branch computed instead from the implicit polynomial W at
+M=1, (Y,Z)=(-10,-10); and the leading coefficients in symbolic d.
+The exploratory ansatz deg Pj<=j+2 FAILED (no nonzero generic kernel).
+The first successful ansatz was deg Pj<=j+3. This failure is recorded,
+rather than silently using the stronger, incorrect generic degree bound.
+
 ## First gap
 
-The full bc!=0 zero locus has not been excluded. Lemma 1 is a guard on
-the proposed Galois mechanism, not a proof of any new empty bc sector.
+The full bc!=0 zero locus has not been excluded. Lemma 2 supplies an operator,
+not yet a contradiction for arbitrary polynomial Q. In particular its
+application must not assume that simple contact makes L3[Q-M/2] vanish.
 
 ## Controls
 

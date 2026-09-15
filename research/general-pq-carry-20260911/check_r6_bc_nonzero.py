@@ -2,7 +2,9 @@
 """R6-2 checker. Predictions BEFORE execution:
 (1) discriminant 12d; rational-root exception d=3r^2;
 (2) original square retains both homogeneous roots and the degree-zero family;
-(3) hostile control brackets are C, 0, 1.
+(3) hostile control brackets are C, 0, 1;
+(4) L3 annihilates all quartic branches, with the stated generic and v=24 tops;
+(5) implicit-series oracle agrees; the smaller degree ansatz fails.
 Finite examples are regressions, not universal proofs. No Groebner bases.
 """
 import signal
@@ -57,4 +59,83 @@ check("Abhyankar bracket",zero(bracket(C,D)-C))
 P=x+y**5
 check("composition control",zero(bracket(P**2,P**3)))
 check("automorphism control",zero(bracket(P,y+P**3)-1))
+
+# Exact all-parameter identity: coefficients stated in Lemma 2.
+t, M, v, Z, u = sp.symbols("t M v Z u")
+Delta=(256*y**3+(-9*v*v+336*v-384)*y*y
+       +(-24*v*v+660*v+144)*y+4*v*(v*v-33*v-9))
+K=(4*(v-24)*y**3+(288*v+2808)*y*y
+   +(-18*v**3+639*v*v-1863*v-1620)*y
+   +4*v**4-240*v**3+3456*v*v+3348*v+648)
+P0=(16*(v*v-33*v-9)*(5*v**3-249*v*v+2574*v+1728)
+    +8*(2*v**4-417*v**3+13491*v*v-57294*v+17496)*y
+    +16*(2*v**3-141*v*v+3933*v+2916)*y*y-96*(v-24)*y**3)
+P1=(-4*(v*v-33*v-9)*(5*v**4-279*v**3+3690*v*v+378*v-1296)
+    -6*(14*v**5-1375*v**4+42231*v**3-388458*v*v-318114*v-69336)*y
+    -12*(2*v**4-189*v**3+5349*v*v-25236*v+27864)*y*y
+    -8*(4*v**3-297*v*v+6426*v-19008)*y**3+192*(v-24)*y**4)
+Ps=[P0,P1,sp.Rational(3,2)*sp.diff(Delta,y)*K-Delta*sp.diff(K,y),Delta*K]
+G=2*M-4*t-sp.Rational(8,3)*M*t*t-sp.Rational(16,3)*t**3
+f=sp.expand(t*G)
+fp=sp.diff(f,t)
+W=Z**4-2*M*Z**3+4*y*Z*Z+sp.Rational(8,3)*M*y*y*Z+sp.Rational(16,3)*y**3
+check("implicit quartic parametrization",
+      zero(W.subs({y:f,Z:G})))
+check("quartic partial at parametrization",
+      zero(sp.diff(W,Z).subs({y:f,Z:G})-G*G*fp))
+check("discriminant from definition",
+      zero(sp.discriminant(f-y,t)-sp.Rational(4096,27)*Delta.subs(v,M*M)))
+derivatives=[G-M/2]
+for j in range(3):
+    derivatives.append(sp.cancel(sp.diff(derivatives[-1],t)/fp))
+certificate=sp.expand(sum(
+    P.subs({v:M*M,y:f})*sp.cancel(Dj*fp**5)
+    for P,Dj in zip(Ps,derivatives)))
+check("L3 all-parameter polynomial certificate",
+      sp.Poly(certificate,t,M).is_zero)
+
+def falling(n,j):
+    return sp.prod(n-i for i in range(j))
+indicial=sp.factor(sum(sp.Poly(P,y).nth(j+3)*falling(d,j)
+                       for j,P in enumerate(Ps)))
+check("generic all-d leading coefficient",
+      zero(indicial-32*(v-24)*(2*d-1)*(4*d-3)*(4*d-1)))
+Ps24=[sp.expand(P.subs(v,24)) for P in Ps]
+check("v=24 degrees retained",
+      [sp.degree(P,y) for P in Ps24]==[2,3,4,5])
+indicial24=sp.factor(sum(sp.Poly(P,y).nth(j+2)*falling(d,j)
+                         for j,P in enumerate(Ps24)))
+check("v=24 all-d leading coefficient",
+      zero(indicial24-77760*(2*d-1)*(4*d-3)*(4*d+3)))
+
+# Independent oracle: compute a branch from W, not from its parametrization.
+# At M=1 the rational point (-10,-10) is regular.
+yy0=zz0=sp.Integer(-10)
+WW=W.subs({M:1,y:yy0+u})
+vq0=sp.diff(W,Z).subs({M:1,y:yy0,Z:zz0})
+check("implicit oracle regular point",vq0!=0)
+jet=zz0
+for k in range(1,8):
+    residue=sp.Poly(sp.expand(WW.subs(Z,jet)),u).nth(k)
+    jet-=residue/vq0*u**k
+jet=sp.expand(jet)
+check("implicit branch jet",all(
+    sp.Poly(sp.expand(WW.subs(Z,jet)),u).nth(k)==0 for k in range(8)))
+Pshift=[sp.expand(P.subs({v:1,y:yy0+u})) for P in Ps]
+def Lop_local(poly):
+    return sp.Poly(sp.expand(sum(Pshift[j]*sp.diff(poly,u,j)
+                                for j in range(4))),u)
+Ljet=Lop_local(jet-sp.Rational(1,2))
+check("implicit branch differential oracle",
+      all(Ljet.nth(k)==0 for k in range(5)))
+
+# Forecasted failed small ansatz: rank at M=1 proves generic full column rank.
+f1=f.subs(M,1)
+Bs1=[sp.Poly(sp.cancel(Dj*fp**5).subs(M,1),t).as_expr()
+     for Dj in derivatives]
+tags=[(j,k) for j in range(4) for k in range(j+3)]
+cols=[sp.Poly(sp.expand(Bs1[j]*f1**k),t) for j,k in tags]
+mat=sp.Matrix([[col.nth(i) for col in cols] for i in range(27)])
+check("failed lower-degree ansatz retained",mat.rank()==18)
+
 print("SUMMARY: %d PASS, 0 FAIL, %.3f s"%(COUNT,time.monotonic()-START))
