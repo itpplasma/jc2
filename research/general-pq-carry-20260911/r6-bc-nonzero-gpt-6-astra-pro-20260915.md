@@ -37,7 +37,9 @@ References, relative to this directory:
 - [DV] controller-uniform/reviews/r5-artin-different-astra-opus.md.
 - [A] r3-resj-uniform-gpt-6-astra-pro-A-20260914.md, sections 2,5.
 - [T] t9-route-b-sector-cas-20260914.md, section 4.
-The fixed-d decisions in [T] are controls, not a uniform proof.
+The fixed-d decisions in [T] are never extrapolated. The one-point
+corollary below explicitly consumes d=3..6 after a separate all-d bound.
+A modular d=8 result is never promoted here to a characteristic-zero proof.
 
 Write
 ```
@@ -152,11 +154,135 @@ The exploratory ansatz deg Pj<=j+2 FAILED (no nonzero generic kernel).
 The first successful ansatz was deg Pj<=j+3. This failure is recorded,
 rather than silently using the stronger, incorrect generic degree bound.
 
+
+## 3. A new m != 0 multiplicity budget and uniform exclusions
+
+**Theorem 3 (AUTHOR PROOF).** Assume m!=0, bc!=0, the normalized jets,
+deg q=d>=3, deg A=2d, and only A|V, not the slope or the full high rows.
+Let e_i be the multiplicities of all roots of A. Put v=m^2*c/b^2.
+Then
+```
+sum_i max(e_i-3,0) <= d+3,             v!=24,
+sum_i max(e_i-3,0) <= d+2,             v=24.                 (6)
+```
+Equivalently sum_i min(e_i,3)>=d-3 (respectively d-2).
+Both leading roots are retained; (6) does not need either leading identity.
+
+Proof. Choose sigma^2=c, rho=b/c and eta=b/sigma; all are nonzero.
+Make the reversible scaling
+```
+y=rho*Y, q(y)=eta*Q(Y), A(y)=eta^2*Abar(Y), m=eta*M.
+```
+Then the new b,c equal 1, M^2=v, deg Q=d, deg Abar=2d, and Q has
+nonzero leading coefficient h=rho^d/eta. Equation E scales by eta^4,
+as does V; hence Abar divides W(Y,Q). The leading ratio
+lc(Abar)/lc(Q)^2 is the old a, so scaling does not select a root.
+This is a dilation only, not a translation of the marked origin.
+
+At a root alpha of Abar, both alpha and Q(alpha) are nonzero:
+Abar(0)=-M^2/4!=0, while W(alpha,0)=(16/3)*alpha^3!=0.
+As in [R] Lemma 2 and [D] Lemma 1, in C[Y]/(Abar) the element
+tau=Y/Q generates, with Q=G(tau), Y=f(tau). At a root of multiplicity
+e>=2, reduce this inverse relation modulo the square of the maximal
+ideal. It gives f'(tau(alpha))*tau'(alpha)=1. This uses the local
+generator relation, NOT differentiation of an ambient quotient equality.
+
+Consequently W_Z(alpha,Q(alpha))=G(tau(alpha))^2*f'(tau(alpha))!=0.
+The formal implicit-function recursion supplies a unique branch Z with
+that value. W(Y,Q)=(Q-Z)*unit locally; hence ord_alpha(Q-Z)>=e.
+Lemma 2 now gives
+```
+ord_alpha L3[Q-M/2] = ord_alpha L3[Q-Z] >= max(e-3,0)
+```
+when e>=4. For e<=3 the required order is just zero and no derivative
+is divided out. The coefficients Pj are polynomials even at zeros of
+Delta or K. Multiply the factors at distinct alpha and use (5), whose
+nonzero leading coefficients give exactly the degree ceilings in (6).
+This proves (6) for all d and every coefficient stratum. QED.
+
+In particular, if A has s distinct roots, then
+```
+d<=3s+3 (v!=24),          d<=3s+2 (v=24).                  (7)
+```
+Thus ONE-point support is impossible already for d>=7, independently
+of the leading root, using only A|V; at v=24 it is impossible for d>=6.
+Together with the existing full-system d=3..6 decisions [T], this
+excludes one-point support for full m!=0 solutions at EVERY d>=3.
+The last sentence consumes those fixed-degree inputs; it does not
+claim to re-prove them or to exclude any other support pattern.
+
+For m=0 keep the stronger, reviewed [D] Theorem 3 unchanged. With
+D=A/y, k0=ord_0 q>=2 and its nonzero-root multiplicities e_i, it says
+```
+sum_i max(e_i-2,0)<=d+1-k0,
+sum_i min(e_i,2)>=d+k0-2.                                 (8)
+```
+No division by m or extension of the third-order A-budget to A/y is made.
+The checker re-derives the second-order branch identity and its two
+indicial coefficients as a regression of this imported result.
+
+### Exact finite consequence for TWO-point support (controller request)
+
+For a full bc!=0 solution with D=A (m!=0) or A/y (m=0) having at most
+two distinct roots, (8) gives d<=4 at m=0. The existing characteristic-
+zero d=3,4 decisions therefore close this two-point m=0 subcase.
+At m!=0, (7) gives d<=9, or d<=8 on v=24. The existing characteristic-
+zero d=3..7 decisions leave only d=8,9 for this subcase. The round-6
+packet reports d=8,m!=0 modular evidence only; it is NOT promoted here
+to characteristic-zero emptiness. The new degree beyond that range is 9.
+
+At d=9 necessarily m!=0, v!=24 and A has two roots of multiplicities
+e,18-e with 3<=e<=9 after exchanging their names. These seven profiles
+are the complete d=9 two-point list, not arbitrary hand-picked tuples.
+They can be decided by the following EXACT systems; not run here:
+
+For each e=3,...,9, work over Q in
+```
+q2,...,q8,m,a,alpha,beta,c,u,
+q=y^9+sum_(i=2)^8 qi*y^i+m,
+A=a*(y-alpha)^e*(y-beta)^(18-e).
+```
+Set b=1 (allowed by the existing weighted dilation). Generators:
+```
+A(0)+m^2/4, A'(0)-1, [y^2]A-c,
+[y^k]E for EVERY k=0,...,36, with E exactly (1),
+-66a^2-3a+3/8,
+u*a*m*c*alpha*beta*(alpha-beta)*(m^2*c-24)-1.               (9)
+```
+Retain the FULL quadratic, not one selected root. Return replayable
+characteristic-zero unit-ideal certificates, or a saturated solution.
+This request decides only two-point support, not the whole bc!=0 sector.
+
+### Checker checkpoint
+
+`python3 research/general-pq-carry-20260911/check_r6_bc_nonzero.py`:
+49 PASS, 0 FAIL, 2.985 seconds locally. The identities in M and d are
+symbolic; the implicit jets and profile lists are independent regression
+controls. No rational Groebner basis, heavy CAS, or repository gate ran.
+
 ## First gap
 
-The full bc!=0 zero locus has not been excluded. Lemma 2 supplies an operator,
-not yet a contradiction for arbitrary polynomial Q. In particular its
-application must not assume that simple contact makes L3[Q-M/2] vanish.
+The full bc!=0 zero locus remains OPEN. For squarefree A (m!=0), (6)
+has left side zero; for squarefree D (m=0), (8) also has left side zero.
+Both budgets therefore leave the low-multiplicity, many-support-point
+sector untouched. The missing step is an incompatible restriction from
+the FULL E=0 at those points, or a uniform elimination of the complete
+residual rows of [A]. A|V alone was enough for Theorem 3 and is not
+silently upgraded to E=0. Systems (9) have not been decided here.
+
+The elementary Mason count also stops short: for m!=0, q(f),G,H=q(f)-G
+are pairwise coprime, and Mason yields
+deg rad(H)>=4d-deg rad(q(f))-deg rad(G)+1.
+A squarefree H is entirely compatible with this. This does not refute
+the packet's stronger proposal combining Mason with the full slope;
+no such incompatibility was proved here. The elementary inequality
+follows directly from the nonzero Wronskian, divisible by each factor
+to its multiplicity minus one, so no imported applicability is assumed.
+
+Prediction failure: the initial operator ansatz deg Pj<=j+2 had zero
+generic kernel. The corrected ansatz has deg Pj<=j+3, giving d+3,
+NOT d+2, generically. The v=24 drop and both signs of M were retained.
+No other mathematical prediction differed from the checker output.
 
 ## Controls
 
@@ -168,5 +294,11 @@ f+alpha*w, finite-row, (32,48), and extreme-row controls are not mapped to
 the normalized ODE; their upstream obstructions are unchanged. Abhyankar's
 C=x^2*y*(y+1)^3, D=x*y*(y+1) has J=C, Jacobian-zero compositions have J=0,
 and P=x+y^n,Q=y+P^k has J=1, rather than the normalized bracket. These
-three bracket identities are checked directly. No repository-wide gate
+three bracket identities are checked directly. Local contact controls
+from the independently computed implicit jet have exact L3 orders
+0,0,0,1,2,3 at contacts of order 1,2,3,4,5,6 respectively. Thus replacing
+e-3 by e-2 in (6) is false for the local mechanism alone. These controls
+are local approximants, NOT full normalized solutions. Parameter v=24,
+the marked m=0 stratum and all low multiplicities stay in their stated
+cases. No repository-wide gate
 or independent referee is claimed; those belong to integration.

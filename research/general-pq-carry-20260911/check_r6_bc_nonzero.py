@@ -4,7 +4,9 @@
 (2) original square retains both homogeneous roots and the degree-zero family;
 (3) hostile control brackets are C, 0, 1;
 (4) L3 annihilates all quartic branches, with the stated generic and v=24 tops;
-(5) implicit-series oracle agrees; the smaller degree ansatz fails.
+(5) implicit-series oracle agrees; the smaller degree ansatz fails;
+(6) reversible dilation, exact local order loss three, retained squarefree
+    controls, d9 profile count, and the imported m=0 operator all check.
 Finite examples are regressions, not universal proofs. No Groebner bases.
 """
 import signal
@@ -137,5 +139,58 @@ tags=[(j,k) for j in range(4) for k in range(j+3)]
 cols=[sp.Poly(sp.expand(Bs1[j]*f1**k),t) for j,k in tags]
 mat=sp.Matrix([[col.nth(i) for col in cols] for i in range(27)])
 check("failed lower-degree ansatz retained",mat.rank()==18)
+
+
+# Theorem 3: reversible scaling, local orders, and profile consequences.
+rho,eta,Y,QQ,AA,Ader,MM=sp.symbols("rho eta Y QQ AA Ader MM", nonzero=True)
+yy,qq,aa,ad,mm,bb,cc=sp.symbols("yy qq aa ad mm bb cc")
+Vformal=(sp.Rational(3,8)*qq**4-sp.Rational(3,4)*mm*qq**3
+         +sp.Rational(3,2)*bb*yy*qq**2+mm*cc*yy**2*qq+2*bb*cc*yy**3)
+Eformal=Vformal-aa*(4*yy*ad-6*aa+3*qq**2-3*mm*qq+2*bb*yy)
+scaled=Eformal.subs({yy:rho*Y,qq:eta*QQ,aa:eta**2*AA,
+                     ad:eta**2/rho*Ader,mm:eta*MM,
+                     bb:eta**2/rho,cc:eta**2/rho**2})
+normalized=Eformal.subs({yy:Y,qq:QQ,aa:AA,ad:Ader,mm:MM,bb:1,cc:1})
+check("dilation of full equation",zero(scaled-eta**4*normalized))
+qs=sp.Function("qs")(y); As=sp.Function("As")(y)
+cc0=sp.symbols("cc0")
+VV=(sp.Rational(3,8)*qs**4-sp.Rational(3,4)*m*qs**3
+    +sp.Rational(3,2)*b*y*qs**2+m*cc0*y*y*qs+2*b*cc0*y**3)
+factor=VV-As*(4*y*sp.diff(As,y)-6*As+3*qs**2-3*m*qs+2*b*y)
+check("original square versus cofactor identity",zero(square(qs,As,y,m,b,cc0)-factor))
+for e in range(1,7):
+    approximant=sum(sp.Poly(jet,u).nth(k)*u**k for k in range(e))
+    approximant+=(sp.Poly(jet,u).nth(e)+1)*u**e
+    contact=Lop_local(approximant-sp.Rational(1,2))
+    order=min(mon[0] for mon,coef in contact.terms())
+    check("local contact order e="+str(e),order==max(e-3,0))
+check("ordinary contact P3 nonzero",Pshift[3].subs(u,0)!=0)
+
+# New budgets do NOT exclude squarefree patterns.
+for n in (7,9,12,50):
+    check("squarefree hostile profile d="+str(n),
+          sum(max(e-3,0) for e in [1]*(2*n))==0)
+check("d9 exactly seven two-point profiles",
+      [e for e in range(1,10) if min(e,3)+min(18-e,3)>=6]==list(range(3,10)))
+check("d9 v24 excludes two-point support",
+      all(min(e,3)+min(18-e,3)<7 for e in range(1,18)))
+check("one-point cutoff generic",
+      [n for n in range(3,15) if 2*n-3<=n+3]==[3,4,5,6])
+check("one-point cutoff v24",
+      [n for n in range(3,15) if 2*n-3<=n+2]==[3,4,5])
+
+# Regression of the imported m=0 operator; direct chain derivatives.
+G0=G.subs(M,0); f0=f.subs(M,0)
+Z1=sp.cancel(sp.diff(G0,t)/sp.diff(f0,t))
+Z2=sp.cancel(sp.diff(Z1,t)/sp.diff(f0,t))
+check("m=0 second-order operator",
+      zero(4*f0*f0*(3-4*f0)*Z2-6*f0*Z1+(6-3*f0)*G0))
+k=sp.symbols("k",integer=True,positive=True)
+origin=4*3*k*(k-1)-6*k+6
+top=-16*d*(d-1)-3
+check("m=0 origin indicial coefficient",
+      sp.expand(origin-6*(2*k-1)*(k-1))==0)
+check("m=0 top indicial coefficient",
+      sp.expand(top+(4*d-1)*(4*d-3))==0)
 
 print("SUMMARY: %d PASS, 0 FAIL, %.3f s"%(COUNT,time.monotonic()-START))
