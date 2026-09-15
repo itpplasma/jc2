@@ -55,18 +55,19 @@ C0=(2*de*(3*k-2)+2*k-th)*B+2*th*A
 O0=3*(4*k-3)*de*B**2*(de*B-th*A)-k
 ck('v0 contact from general contact',
    A*B*(2*de*(3*k-2+th/M1)-(th-2*k))-A*C0)
-# Compact v0 origin after using C0.
+# At C0=0, 2(delta B-theta A)=B R0.
 R0=2*de*(3*k-1)+2*k-th
 ck('v0 compact origin',
-   (2*O0*B).subs(th*A, -sp.Rational(1,2)*(2*de*(3*k-2)+2*k-th)*B)
-   -(3*(4*k-3)*de*B**3*R0*2-2*k*B))
+   (2*O0).subs(th*A, -sp.Rational(1,2)*(2*de*(3*k-2)+2*k-th)*B)
+   -(3*(4*k-3)*de*B**3*R0-2*k))
 
 C3=(2*de*(3*k-1)-(2*k-th))*B+4*th*A
 O3=k*(4*k-3)*(de*B-th*A)-12*de**5*B**4
 R3=2*de*(3*k+1)-(2*k-th)
 # Contact equation after v=3 saturation, in gamma/M1 form.
 contact3=de-M1*(2*k-th)/(2*(gam*(3*k-1)+th*(3*k+1)))
-ck('v3 contact reduction', sp.together(contact3*A*2*(gam*(3*k-1)+th*(3*k+1))-de*C3/B))
+ck('v3 contact reduction',
+   2*(2*A*th+3*B*de*k-B*de)*contact3-de*C3)
 # At C3=0: delta B-theta A = B R3/4.
 ck('v3 R3 reduction',
    (de*B-th*A).subs(th*A, -sp.Rational(1,4)*(2*de*(3*k-1)-(2*k-th))*B)
