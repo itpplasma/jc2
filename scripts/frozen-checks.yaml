@@ -942,6 +942,22 @@ direct-resj-mixed-divisor-degree-bounds-and-crt-counterfamilies:
   provenance: gate-run
   result: PASS
   seconds: 20.38
+direct-resj-mixed-divisor-three-location-pattern-excluded:
+  cap_seconds: 300
+  command:
+  - python3 check_r6_mixed_moment_duality.py
+  - python3 check_r6_mixed_moment_duality_c1.py
+  - python3 oracle_r6_mixed_moment_duality_astra_opus.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r6_mixed_moment_duality.py: 80a538b87f8ef7f10615966ebf4c94da647ceb024240fe4b31e18f202a4418e4
+    research/general-pq-carry-20260911/check_r6_mixed_moment_duality_c1.py: 9f4fcc483e9e9cc9142eef590fe06a7a5e14c4f0a0be6c3ac3b31c3d09051f15
+    research/general-pq-carry-20260911/oracle_r6_mixed_moment_duality_astra_opus.py: 46f93f404be68bf975fdfe69231b0e4823bb069f427befd6a34c615df66dcbc1
+    research/general-pq-carry-20260911/r6-mixed-moment-duality-c1-gpt-6-astra-pro-20260915.md: 773ca1a5671cec53fa4ac7be70ffe3c971426beba1f99ab91e0b840480d047bd
+    research/general-pq-carry-20260911/r6-mixed-moment-duality-gpt-6-astra-pro-20260915.md: fcd42ed2ae786bb471ccaa1fe4f6486f30938e3df97378576808423f03539a2a
+  provenance: gate-run
+  result: PASS
+  seconds: 24.67
 direct-resj-mixed-divisor-two-locations-excluded:
   cap_seconds: 300
   command:

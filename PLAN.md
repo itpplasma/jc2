@@ -531,7 +531,14 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     full-system degree bounds for arbitrary mixed divisors and, for
     every d >= 11, explicit CRT counterfamilies satisfying the
     presentation (9) + polynomial A with E != 0, so the T9 "P-rigidity"
-    heuristic is FALSE at large d; nothing excluded. R5-3 (symbolic miner,
+    heuristic is FALSE at large d; nothing excluded. R6-1 duality run (438ea65,
+    Opus CONDITIONAL-PASS, 69-check oracle, merged as
+    direct-resj-mixed-divisor-three-location-pattern-excluded): the
+    three-location pattern (simple contact + simple-A root + one regular
+    root) is impossible for every multiplicity pair in both m strata
+    (an identity in Q(t) against a positive-real embedding / a p-adic
+    valuation); the mechanism needs exactly one regular location, so
+    two or more regular roots (where the d = 48 control lives) remain. R5-3 (symbolic miner,
     ea47fe4, Opus CONDITIONAL-PASS, 65-check oracle, merged as
     direct-resj-miner-exact-presentation-and-b-cubed): the exact
     descending presentation of (C_d) for every d with unit divisors and
