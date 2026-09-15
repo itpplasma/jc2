@@ -1,11 +1,14 @@
-# R8 continuation: denominator-square rigidity in the m=0 global connection
+# R8 continuation: exact denominator divisibility, and correction of an overreach
 
 **Hypotheses/status.** Characteristic zero; the FULL corrected normalized scalar
 GGV system in the notation of `r7-ggv-global-divisor-connection-gpt-6-astra-pro-20260915.md`, with
 `m=q(0)=0`, `[y^2]A=0`, `b=A'(0) != 0`, both leading roots, arbitrary
 complex finite locations and all multiplicities. Let `T=N/P` be reduced with
-`P` monic and `P(0)!=0`, and let `V=A/b`. All new statements are **AUTHOR
-PROOF**, unreviewed. They do not close the remaining regular-root sector.
+`P` monic and `P(0)!=0`, and let `V=A/b`. The identities below are **AUTHOR
+PROOF**, unreviewed. The first publication of this file incorrectly inferred
+`S=1` from `P|q^2`; that inference is retracted here. In the reviewed R6
+notation `S` is a subfactor of the noncontact q-factor `J`, so its roots are
+already roots of q.
 
 Branch: `worker/r8-maximal-rank-gpt-6-astra-pro-20260916`.
 Input: R7 global-connection Lemma 1 / Theorem 2, in particular
@@ -13,154 +16,103 @@ Input: R7 global-connection Lemma 1 / Theorem 2, in particular
     V' - 6 y T^2 V = 1 + 3 y T,                           (1)
     R=1-2yT,   F=VR-y=q^2/(4b),                           (2)
 
-and `P | V`, with the reviewed pole dictionary: a contact of q of
-multiplicity e gives a T-pole of order 2e; any noncontact finite T-pole is
-the simple-A type. No local reality assumption is used.
+and `P | V`. The pole dictionary is the reviewed one from R6/R7:
+`q=y^k HJ`, `P=H^2 S`, with H the contact factor and S a squarefree
+simple-A subfactor of J. Thus S-roots are noncontact q-roots, not points
+outside q=0.
 
     TERMINAL CLAIM: exclude the complete m=0 mixed sector.
-    NEW CHECKPOINT: the entire reduced denominator P divides q^2; hence
-      every finite pole is a contact and P is a square H^2. A second
-      differential identity gives an exact contact-mass inequality.
-    FIRST GAP: regular q-roots can remain while T is regular there.
-    FALSIFIER: a full m=0 solution with a noncontact T-pole, or failure of
-      the exact identities below.
-    FORBIDDEN: P|V alone implies P|q^2; count finite examples as all-d;
-      call a regular q-root a contact; infer m!=0 from this m=0 argument.
+    CHECKPOINT: an exact differential identity and the congruence P|F.
+      The latter is compatible with P=H^2 S and does NOT eliminate S.
+    FIRST GAP: the arbitrary mixed regular/simple-A q-root sector remains.
+    FALSIFIER: failure of either exact identity below.
+    FORBIDDEN: infer S=1 from P|q^2; omit the S contribution when counting
+      zeros of J_T; treat a rediscovered R6 identity as a new exclusion.
     CHECK: `check_r8_m0_denominator_square.py`, 10 PASS in <0.1 s.
 
-## 1. A differential square identity
+## 1. Differential identity
 
-Define the T-only rational function
+Define
 
     B_T = 2y T' + T + 2y T^2.                              (3)
 
-**Lemma 1.** Every full solution under the hypotheses satisfies
+Every full solution satisfies
 
     F' + T(1-6yT)F + V B_T = 0,                           (4)
 
 and therefore
 
-    B_T = - q/(4A) * ( 2q' + q T(1-6yT) ).                (5)
+    B_T = - q/(4A) * (2q' + q T(1-6yT)).                  (5)
 
-Proof. Differentiate `F=V(1-2yT)-y`, substitute (1), and collect terms:
+Proof. Differentiate `F=V(1-2yT)-y`, substitute (1), and expand. From
+`F=q^2/(4b)` and `V=A/b`, one has `F'=qq'/(2b)`, giving (5). No division
+by q is used. QED.
 
-    F' = (1+3yT+6yT^2V)(1-2yT)
-         +V(-2T-2yT')-1.
+This `B_T` is the same `J_T` already used in
+`r6-mixed-moment-full-bounds-gpt-6-astra-pro-20260915.md`, Theorem 3.
+The factorization (5) is a compact alternative derivation of its exact
+order `2f-1` at a regular noncontact q-root of multiplicity f, but it does
+not replace R6's separate simple-A calculation, where pole cancellation
+changes the cleared-polynomial order.
 
-Direct expansion gives (4). From `F=q^2/(4b)` and `V=A/b` one has
-`F'=qq'/(2b)`; multiplying (4) by `b/A` gives (5). No division by q is
-used, so the identity remains valid at every q-zero. QED.
+## 2. Exact denominator divisibility
 
-This identity is global: it uses the full connection (1), not a principal-
-part condition. At a regular nonzero q-zero of multiplicity f, A and T are
-regular and A is nonzero; the bracket in (5) has exact order f-1 because
-its leading term is 2q'. Hence B_T has exact zero order 2f-1 there.
+Write `V=PZ`, polynomial by the R7 connection lemma. Multiplying (1) by P
+after substituting `T=N/P` gives
 
-## 2. The denominator divides the square
+    P^2 Z' + P P' Z - 6y N^2 Z = P + 3yN.                 (6)
 
-Write
+Because `gcd(N,P)=1` and `P(0)!=0`, y and N are units in K[y]/(P).
+Reducing (6) modulo P yields
 
-    V=P Z.                                                  (6)
+    2NZ+1 = 0 mod P.                                       (7)
 
-This is polynomial by the R7 connection lemma. Multiplying (1) by P after
-substituting `T=N/P` gives the polynomial identity
+Meanwhile
 
-    P^2 Z' + P P' Z - 6y N^2 Z = P + 3yN.                 (7)
+    F = Z(P-2yN)-y.                                        (8)
 
-Because `gcd(N,P)=1` and every finite pole is away from y=0, both y and N
-are units in K[y]/(P). Reducing (7) modulo P yields
+Therefore
 
-    2 N Z + 1 = 0  mod P.                                  (8)
+    P | F, and hence P | q^2.                              (9)
 
-On the other hand (2),(6) give
+This statement is exact in the full nonreduced quotient K[y]/(P). It is,
+however, **compatible with the existing pole factorization**:
 
-    F = Z(P-2yN)-y.                                        (9)
+    P=H^2 S,     q^2=y^(2k) H^2 J^2,     S|J.             (10)
 
-Equation (8) inserted into (9) proves immediately
+Thus (9) supplies a useful consistency identity but no new exclusion of S.
+The previous version's claim `S=1` was based on the false assertion that an
+S-root is not a q-root; R6 explicitly defines S as a subfactor of J.
 
-    P | F,   hence  P | q^2.                              (10)
+## 3. What survives from the zero-count attempt
 
-**Theorem 2 (denominator-square rigidity).** The simple-A noncontact factor
-of the reduced denominator is absent. Equivalently, in the reviewed
-factorization
+At infinity, if `deg P=ell=2h+s`, then
 
-    P=H^2 S
+    P^2 B_T
 
-with H carrying all contact multiplicities and S the squarefree noncontact
-pole factor, one has
+has degree `2ell-1`, with leading coefficient `theta(2theta-1)`, exactly as
+in R6. At the origin its order is `2k-2`. At regular noncontact q-roots,
+(5) gives order `2f-1`. But at simple-A q-roots one must first account for
+the pole structure and the cancellation proved in R6: after clearing P^2
+and dividing the known S factor, the order is `2f-2`. Consequently the
+correct global degree count is the already-established R6 bound
 
-    S=1,  P=H^2.                                           (11)
+    2d <= 6h + u + 2s + 1,
 
-Proof. A root of S is, by definition of the pole dictionary, not a root of
-q. But (10) makes every root of P a root of q. Thus S has no root over the
-algebraic closure, so S is constant; monicity gives S=1. Contact roots of
-multiplicity e are consistent with (10), because H^2 contributes exponent
-2e and q^2 has exponent 2e. QED.
-
-This is stronger than the previous contact square-class test: before asking
-whether a contact unit is a square in its Artin algebra, every noncontact
-finite pole is already impossible. It does not remove regular q-roots, where
-T has no pole.
-
-## 3. A global zero-count bound for the remaining regular roots
-
-Write after Theorem 2
-
-    q = y^k H J,                                           (12)
-
-where k>=2 is the origin multiplicity and J contains the nonzero q-roots
-where T is regular. Put h=deg H, j=deg J and let n be the number of distinct
-roots of J. Then `d=k+h+j`.
-
-Set
-
-    D_T = P^2 B_T
-        = 2y(N'P-NP') + NP + 2yN^2.                       (13)
-
-At infinity `T=theta/y+O(y^-2)` with `theta^2=d/3`, so
-
-    B_T = theta(2theta-1)/y + O(y^-2).
-
-The coefficient is nonzero for d>=3. Since P is monic of degree 2h,
-
-    deg D_T = 4h-1.                                       (14)
-
-At the origin, if `T=tau*y^(2k-2)+...`, tau!=0, (3) has exact order
-2k-2 and leading coefficient `(4k-3)tau`. At each root alpha of J of
-multiplicity f, Lemma 1 gives exact order 2f-1. These supports are disjoint.
-Consequently
-
-    2k-2 + sum_(alpha|J)(2 f_alpha-1) <= 4h-1,
-
-or, equivalently,
-
-    2d - n - 1 <= 6h.                                    (15)
-
-Since n<=j=d-k-h, a root-count-free consequence is
-
-    5h >= d+k-1 >= d+1.                                  (16)
-
-Thus every surviving m=0 mixed solution must devote at least `(d+1)/5`
-of q's degree to contact multiplicity. The inequality is necessary, not a
-claim of existence or an exclusion of high-contact configurations.
+not the stronger inequality printed in the superseded version of this file.
+No new all-d numerical bound is claimed here.
 
 ## First gap
 
-The m=0 sector is reduced to **contact poles plus regular q-roots**; simple-A
-noncontact poles are gone uniformly. The remaining task is to exclude J!=1.
-The existing all-contact theorem handles J=1, while earlier two-/three-location
-results handle several small J-support patterns. Equation (15) is a new global
-budget for the arbitrary regular-root sector but is not by itself contradictory.
-No m!=0, B16, or unrestricted JC2 promotion is made.
+The useful new algebraic congruence (7)-(9) does not close the sector. The
+active obstruction remains the arbitrary mixed q-root configuration after all
+known local and degree conditions. Any next step must use additional full
+origin rows, the polynomial-square test, or another global invariant; it may
+not reuse the retracted `S=1` inference.
 
 ## Controls
 
-The proof never assumes roots real, never localizes at q or a free coefficient,
-and retains repeated contacts through congruence (8) in the nonreduced algebra
-K[y]/(P). The rational calibration `T=-1/(2(y-1)), V=y-1` satisfies the
-inhomogeneous connection and has F=y-1, so P|F is replayed even outside the
-marked full-lift hypotheses; it is not misclassified as a GGV solution.
-The d=3 exceptional family and all m!=0 controls are outside the theorem.
-Completion, finite-row, near-Keller, extreme-row, Abhyankar, automorphism and
-composition controls remain upstream because no chart coverage, truncation or
-perfect-power inference is introduced.
+The checker verifies (4), (5), (7), and (8) independently and retains the
+rational inhomogeneous calibration `T=-1/(2(y-1)), V=y-1`. No root reality,
+free-coordinate localization, chart coverage, truncation, or perfect-power
+step is introduced. The d=3 and m!=0 sectors are outside the theorem.
