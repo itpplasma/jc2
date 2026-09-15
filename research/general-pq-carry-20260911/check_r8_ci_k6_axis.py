@@ -3,6 +3,17 @@
 
 AUTHOR PROOF checker. Exact symbolic all-d norm positivity plus finite-field
 regression of the actual one-mode R_(6r) coefficient. No Groebner basis.
+
+Predictions frozen before computation (restored at integration on 15 September
+2026; the round-8 rewrite of this checker dropped them in favour of a sha256
+digest of the computed terms, which is a post-hoc record and not a substitute
+for a prediction registered in advance):
+P1. Put A=2d-5r, B=6r-2d. Then r=A+B, 2d=6A+5B,
+    and source resonance 5r=2d-1 is exactly A=1.
+P2. On A>=2 the complete quadratic norm of l_6 is nonzero; after
+    A=2+u its normalized numerator has 210 nonzero terms, all positive.
+P3. Off resonance [q_r^6]R_(6r)=-D_(6r)l_6 in the actual recurrence.
+The finite replay is regression only. No Groebner basis.
 """
 import sympy as sp
 import time, hashlib, json
