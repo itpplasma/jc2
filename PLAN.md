@@ -94,7 +94,14 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
         pairing, both dictionaries; the corner-only two-projection form
         with a closed endpoint-constant count is CONDITIONAL on an
         opposite-endpoint type per corner that the atlas data do not fix
-        (controls K1, K2); that datum is the H9/H10 input to supply
+        (controls K1, K2); that datum is the H9/H10 input to supply; 16 Sep: SUPPLIED on the translated chart by the round-7 JC2
+        bridge (r7-jc2-universal-bridge-author-proofs promoted at scope,
+        Opus CONDITIONAL-PASS, 87-check oracle): after x -> x + 1 the
+        bottom of every F_r is the constant tau_r, so E_- = (ell = -hmV,
+        A_- = tau_m, trivial divisor) with the marks (4)-(5), for every
+        corner with gcd(rho,h) = 1; the translated two-projection form is
+        unconditional and supersedes the corner-only form (which stays
+        conditional); H9's AS(c;E_-) is still a hypothesis
     H9  U2 universal pole lemma (collapse on the atlas). d=4 instance
         PROVED HERE twice (20:05); the Laurent extension OPEN with four
         named obstructions (U2 note): packet
@@ -581,6 +588,17 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     rows R_(2d..3d-2) form a regular sequence and each later row has
     maximal rank. The uniform B16 theorem is therefore exactly
     (CI_d) + (MR_d) for every d >= 4 (round-7 addendum 3).
+    Round-7 (Res_j) structure lanes (16 Sep, one joint Opus review,
+    CONDITIONAL-PASS, node r7-resj-structure-lanes-author-proofs promoted
+    at scope): the Macaulay inverse system of I_d is exactly
+    parametrized for every d >= 4 (no weight bound); the exact d = 4
+    invariants (Betti (1,5,8,4), type 4, not Gorenstein); the two-layer
+    degeneration in_nu(I_d) = (c^2, E_d, c J_d) for every d; the raw-row
+    leading monomials are NEVER zero-dimensional, so no uniform raw-row
+    Groebner recipe exists (a dead end for R8-1 route (a) in its naive
+    form: the regular sequence must be exhibited after a change of
+    generators, or by the Koszul/degeneration route). Nothing proves
+    (CI_d) or (MR_d) at any d >= 5.
     Round 7 ingested (15 Sep 23:30): twenty-two worker branches merged
     as AUTHOR PROOF records under seven umbrella nodes
     (r7-resj-structure-lanes-author-proofs, r7-route-b-lanes-author-proofs,

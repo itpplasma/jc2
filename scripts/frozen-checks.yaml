@@ -1333,20 +1333,23 @@ r7-jc2-universal-bridge-author-proofs:
   cap_seconds: 300
   command:
   - python3 check_r7_jc2_universal_bridge.py
+  - python3 oracle_r7_jc2_bridge_opus.py
   date: '2026-09-15'
   files:
     docs/jc2-universal-bridge.md: f9ed555ff47bf86a7327dd3b00967674b9c729742db5f305fecafc5f14ad2677
     docs/jc2-universal-bridge.yaml: eba94799cb2a625afa54a882b9f28c050a3c6b977ef8853b91d97392353ade91
     research/general-pq-carry-20260911/check_r7_jc2_universal_bridge.py: a94ee82b82fa3eaa0a2f790e7ff56ac64661d876f3917392df493806274b42cd
+    research/general-pq-carry-20260911/oracle_r7_jc2_bridge_opus.py: f032be87808c2651285f16b988ddd2ec95f62e6c4178b7765dd4faa2c4a37ee7
     research/general-pq-carry-20260911/r7-jc2-bridge-constant-polar-endpoint-20260915.md: 1374be862ba15dd39b38ace4e335f9840af062a5810b2e7ee8a05f291e6ca2a8
     research/general-pq-carry-20260911/r7-jc2-bridge-two-projections-20260915.md: 44dbeb8e55c82f42b73b3c5a5a6eced966685ce46b08cf16024c0b148a02b600
   provenance: gate-run
   result: PASS
-  seconds: 15.42
+  seconds: 30.36
 r7-resj-structure-lanes-author-proofs:
   cap_seconds: 300
   command:
   - python3 check_r7_b16_contract_guard.py
+  - python3 oracle_r7_resj_structure_opus.py
   - python3 check_r7_b16_corrected_contract.py
   - python3 check_r7_b16_s1_repair.py
   - python3 check_r7_b16_s3_repair.py
@@ -1356,7 +1359,7 @@ r7-resj-structure-lanes-author-proofs:
   date: '2026-09-15'
   files:
     docs/b16-corrected-system-audit.md: 74826346e4bab0e58e820de14728d36be83c573fbac38c2ba7d7bbe370d64a6d
-    docs/b16-corrected-system-contract.md: d6f0ae82070051903bfbf9d7255f7d94aabe628742674111c1abac314a0ead5a
+    docs/b16-corrected-system-contract.md: 884457ab0e7ab8968f0cc2dd2063c8fcf1f9cf1385418c07d35492dd86ca940b
     docs/b16-corrected-system-contract.yaml: 349bede2bc8b69de8151051127a591ecb7c5b7327f1e825275a9d3079d530d65
     research/general-pq-carry-20260911/check_r7_b16_contract_guard.py: 8e9e766f818af5ca78e72c195fd8ca09b988246374026219ecb824105601f7f3
     research/general-pq-carry-20260911/check_r7_b16_corrected_contract.py: 18699af4f1d45fa5737a6a9abd603fefc36e8de59d87d2650c4c3319b475267e
@@ -1367,6 +1370,7 @@ r7-resj-structure-lanes-author-proofs:
     research/general-pq-carry-20260911/check_r7_resj_generator_minors.py: f1ce174d3cafe83fa216ec02ad3c5e605fd9198a79b634b434de4947a516d12f
     research/general-pq-carry-20260911/check_r7_resj_groebner_degeneration.py: 0a0e71ca162405c80bbf5c3487aa42793c016fed1a66907b6a99c625f4a9ed64
     research/general-pq-carry-20260911/check_r7_resj_hilbert_betti.py: 7eb1381a2d6f4342a3c6976e3ba373834d2e25628cadd05a98099bd842be0bc0
+    research/general-pq-carry-20260911/oracle_r7_resj_structure_opus.py: 3254c02fdf37633f96c09f520daa5e680d29a11892109926b943a5852c0d9bd6
     research/general-pq-carry-20260911/r7-b16-contract-s1-repair-20260915.md: 7fabe6a6179f8e87259643dce317215f4a6b84ce5e56c49b4d7e5adaa7bac203
     research/general-pq-carry-20260911/r7-b16-contract-s3-repair-20260915.md: c99e12abda63efe6187b32d7119173682c17709a5897d0c2562703621e9409c8
     research/general-pq-carry-20260911/r7-finite-colength-astra-20260915.md: c509ec6c3a9cdbb7dc2fe0ed5eb5dbe23f4c943ec5dbac0265430707684fc9b1
@@ -1375,7 +1379,7 @@ r7-resj-structure-lanes-author-proofs:
     research/general-pq-carry-20260911/r7-resj-hilbert-betti-gpt-6-astra-pro-20260915.md: 0ee3c3343ae3a5dd942854fd0fec58ce9a7f5a9d1ede32391aa2e5e4192f606d
   provenance: gate-run
   result: PASS
-  seconds: 44.08
+  seconds: 60.75
 r7-route-b-lanes-author-proofs:
   cap_seconds: 900
   command:
