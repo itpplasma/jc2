@@ -17,6 +17,10 @@
 #   SCP_TIMEOUT (environment, seconds, default 120): the scp deadline for the
 #              input; raise it for inputs above ~250 MB (measured ~2.3 MB/s
 #              through the ProxyJump; the T9 H10 corner inputs are 0.3-1 GB).
+#   MSOLVE_BIN (environment, default "msolve"): the msolve executable the job
+#              runs, resolved on the cluster inside the "cas" env (on PATH or
+#              an absolute path). "msolve-int64" is the 64-bit-term-index
+#              build of ../msolve-fork.md for inputs with terms x nvars > 2^31.
 #
 # Every job runs in the pre-built micromamba env "cas" (see cluster-howto.md)
 # and is named "jc2-<input stem>" per the job-name-prefix convention.
@@ -38,6 +42,7 @@ TIME=${4:-12:00:00}
 MEM=${5:-200G}
 EXTRA_FLAGS=${6:-}
 SCP_TIMEOUT=${SCP_TIMEOUT:-120}
+MSOLVE_BIN=${MSOLVE_BIN:-msolve}
 
 case "$CLUSTER" in
   acluster|scluster) ;;
@@ -58,7 +63,7 @@ STEM=${BASENAME%.ms}
 # taken as a literal directory named "$HOME").
 REMOTE_BASE='jc2-scratch'
 
-echo "[submit_msolve] cluster=$CLUSTER input=$BASENAME threads=$THREADS time=$TIME mem=$MEM extra='${EXTRA_FLAGS}'" >&2
+echo "[submit_msolve] cluster=$CLUSTER input=$BASENAME threads=$THREADS time=$TIME mem=$MEM bin=$MSOLVE_BIN extra='${EXTRA_FLAGS}'" >&2
 
 timeout 30 ssh "${SSH_OPTS[@]}" "$CLUSTER" "mkdir -p $REMOTE_BASE/inputs $REMOTE_BASE/jobs" \
   || { echo "error: could not create remote directories on $CLUSTER (mkdir timed out or failed)" >&2; exit 1; }
@@ -92,9 +97,11 @@ OUT="\$HOME/jc2-scratch/jobs/\${SLURM_JOB_ID}.out"
 echo "=== jc2 msolve start: \$(date -Is) host=\$(hostname) job=\${SLURM_JOB_ID} ==="
 echo "input : \$IN"
 echo "sha256: \$(sha256sum "\$IN" | cut -d' ' -f1)"
-echo "cmd   : msolve -t $THREADS -v 2 -f \$IN -o \$OUT $EXTRA_FLAGS"
+echo "binary: $MSOLVE_BIN = \$(command -v $MSOLVE_BIN) sha256 \$(sha256sum "\$(command -v $MSOLVE_BIN)" | cut -d' ' -f1)"
+echo "banner: \$($MSOLVE_BIN -h 2>&1 | grep -m1 version)"
+echo "cmd   : $MSOLVE_BIN -t $THREADS -v 2 -f \$IN -o \$OUT $EXTRA_FLAGS"
 
-/usr/bin/time -v msolve -t $THREADS -v 2 -f "\$IN" -o "\$OUT" $EXTRA_FLAGS
+/usr/bin/time -v $MSOLVE_BIN -t $THREADS -v 2 -f "\$IN" -o "\$OUT" $EXTRA_FLAGS
 rc=\$?
 echo "=== jc2 msolve end: \$(date -Is) exit=\$rc ==="
 exit \$rc
