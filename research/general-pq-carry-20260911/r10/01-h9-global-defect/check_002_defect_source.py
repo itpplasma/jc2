@@ -13,6 +13,9 @@ Predictions frozen before first execution:
 
 Run: python3 check_002_defect_source.py (SymPy; exact characteristic zero).
 No network, floats, large Groebner calculation, or external repository import.
+Repair: use mul_ground for algebraic scalars; ordinary scalar multiplication
+can promote QQ<sqrt(6)> polynomials to EX and make equal polynomials compare
+unequal. The first failed identity had exact residual zero. Tests unchanged.
 """
 from __future__ import annotations
 
@@ -53,7 +56,7 @@ class Contact:
         self.S = (self.m+self.n)*self.D
         self.I = self.L*self.E+1
         self.lam = self.k.LC()**self.m/self.h.LC()**self.n
-        self.B = self.k**self.m-self.lam*self.h**self.n
+        self.B = self.k**self.m-(self.h**self.n).mul_ground(self.lam)
         source = self.D*(self.n*self.h.diff()*self.k-self.m*self.h*self.k.diff())
         require(source.degree() == 0 and not source.is_zero, 'unit contact source')
         self.C = source.LC()
@@ -62,7 +65,7 @@ class Contact:
         return sp.Poly(expression, z, domain=self.domain)
 
     def defect(self, f, g):
-        return self.m*self.k**(self.m-1)*g-self.lam*self.n*self.h**(self.n-1)*f
+        return self.m*self.k**(self.m-1)*g-(self.h**(self.n-1)*f).mul_ground(self.lam*self.n)
 
     def source(self, r, f, g):
         return (self.n*self.D*self.k*f.diff()
@@ -86,8 +89,8 @@ class Contact:
         return q, rem
 
     def power_bezout(self):
-        a = -self.m*self.D/self.C*self.k.diff()
-        b = self.n*self.D/self.C*self.h.diff()
+        a = self.k.diff().mul_ground(-self.m*self.D/self.C)
+        b = self.h.diff().mul_ground(self.n*self.D/self.C)
         require(a*self.h+b*self.k == self.p(1), 'base Bezout')
         N = self.m+self.n-3
         ah, ak = self.p(0), self.p(0)
@@ -103,14 +106,12 @@ class Contact:
 
     def solve_row(self, r, d, s, bezout):
         ah, ak = bezout
-        f0 = -ah*d/(self.lam*self.n)
-        g0 = ak*d/self.m
-        # Keep every object in the exact polynomial domain.
-        f0, g0 = self.p(f0.as_expr()), self.p(g0.as_expr())
+        f0 = (ah*d).mul_ground(-1/(self.lam*self.n))
+        g0 = (ak*d).mul_ground(sp.Rational(1,self.m))
         require(self.defect(f0,g0) == d, 'particular defect row')
         q, rem = self.divide(r, s-self.source(r,f0,g0))
         f = f0+self.m*self.k**(self.m-1)*q
-        g = g0+self.lam*self.n*self.h**(self.n-1)*q
+        g = g0+(self.h**(self.n-1)*q).mul_ground(self.lam*self.n)
         return f,g,rem
 
 
@@ -119,9 +120,9 @@ def audit(c: Contact, full: bool):
     require(c.B.degree() == c.I, 'defect degree')
     expected = c.C*c.k.LC()**(c.m-1)/(c.D*c.h.LC()*((c.m+c.n)*c.E-1))
     require(c.domain.convert(c.B.LC()-expected) == c.domain.zero, 'defect leading coefficient')
-    require(c.n*c.h.diff()*c.B-c.h*c.B.diff() == c.C/c.D*c.k**(c.m-1),
+    require(c.n*c.h.diff()*c.B-c.h*c.B.diff() == (c.k**(c.m-1)).mul_ground(c.C/c.D),
             'first binomial differential identity')
-    require(c.m*c.k.diff()*c.B-c.k*c.B.diff() == c.lam*c.C/c.D*c.h**(c.n-1),
+    require(c.m*c.k.diff()*c.B-c.k*c.B.diff() == (c.h**(c.n-1)).mul_ground(c.lam*c.C/c.D),
             'second binomial differential identity')
     require(sp.gcd(c.B,c.B.diff()).degree() == 0, 'squarefree terminal defect')
     bezout = c.power_bezout()
@@ -129,7 +130,7 @@ def audit(c: Contact, full: bool):
         for expression in [0,1,z,z**2+2*z+3]:
             q = p(expression)
             f = c.m*c.k**(c.m-1)*q
-            g = c.lam*c.n*c.h**(c.n-1)*q
+            g = (c.h**(c.n-1)*q).mul_ground(c.lam*c.n)
             require(c.defect(f,g).is_zero, 'kernel parametrization')
             require(c.source(r,f,g) == c.op(r,q), 'source operator identity')
             quotient,rem = c.divide(r,c.op(r,q))
