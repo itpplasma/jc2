@@ -476,7 +476,12 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     derived, and the mixed sector is exactly the finite presentation
     (9) + Z = 0 with the marked condition (Theorem 3.1 with converse);
     the c = 0 gap is now one statement: (9) and Z = 0 are incompatible
-    for arbitrary (k, h, j, s). Route A (round
+    for arbitrary (k, h, j, s). C3-C5 (b3d3606, Opus CONDITIONAL-PASS,
+    merged; the C4 file arrived corrupt and is replaced by the
+    reviewer's recovered copy): a second pure-contact proof, the
+    simple-contact inequality 2n <= N + 6t, and the global pole-mass
+    inequality d + 1 <= 3h = 3(2 n_c + s); necessary conditions only, no
+    profile excluded beyond the fixed d. Route A (round
     4, caae262, Opus CONDITIONAL-PASS, 77-check oracle, merged as
     direct-resj-route-a-support-and-pole-obstructions): the finite
     presentation of (C_d) (deg A = 2d, nonzero recursion pivots at both
@@ -501,7 +506,13 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     (a contact and a noncontact root, any multiplicities) is excluded in
     both m strata at both roots for every d (exact origin orders of T,
     budgets, residue identity, Jacobi eigenvalues, an inequality
-    chain); three or more locations open. R5-3 (symbolic miner,
+    chain); three or more locations open. Second R5-1 run (3d96dbc,
+    Opus CONDITIONAL-PASS, merged into the same node): the ray class
+    (one contact, all other roots on the opposite real ray) excluded
+    at m = 0, the m != 0 resonant budget, and the d = 48 CONTROL: the
+    local data + budgets + polynomial A do NOT imply E = 0 at large d
+    (E fails only at the y^6 row), so the moment approach must use the
+    higher origin rows of E (addendum sent to the round-6 lane). R5-3 (symbolic miner,
     ea47fe4, Opus CONDITIONAL-PASS, 65-check oracle, merged as
     direct-resj-miner-exact-presentation-and-b-cubed): the exact
     descending presentation of (C_d) for every d with unit divisors and
@@ -519,7 +530,17 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     d-only contradiction from the different (the two presentations
     are the same algebra). So (Res_j) holds through j = 7 by exact
     fixed computations (j <= 5 with j = 4, 5 cofactors pending);
-    the uniform statement is what is left. Round-4 prompts on slopbox target exactly these two
+    the uniform statement is what is left.
+    T9 (15 Sep, t9-resj-ideal-primary-socle-weights): on the miner's
+    exact presentation the residual ideal I_d is (q,c)-PRIMARY of finite
+    colength at d = 4..7 (socle weights 14, 21, 30, 39; the counting
+    bound s(d) >= g(d) is exact for every d), so the least N with
+    b^N in I_d is 3, 3, 3, 4 and grows without bound: the b^3 pattern
+    breaks at d = 7 and no fixed-exponent uniform certificate exists;
+    (Res_6) at d = 7 is exact (b^4 in I_7). The uniform theorem to aim
+    at is therefore "the weighted-homogeneous rows have only the
+    trivial common zero" (finite colength), not a module membership
+    with fixed exponent (addendum to the round-6 lanes). Round-4 prompts on slopbox target exactly these two
     sectors and the H9/H10/H5 first gaps.
     Handoff to max (chris, 14 Sep 11:00, replaces 10:35): the d=4 chart
     has degrees 16m, 16n (the gcd=16 corner). Two independent routes
@@ -815,6 +836,19 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
     is a classification, not an exclusion, and leaves the FIRST GAP
     (AS as a hypothesis) unchanged. H9 OPEN; the F-only formulation is
     dead by the reconnaissance; the F+G mechanism is the next attempt.
+    Status (chris, 15 Sep 12:00): the worker's route-(b) sections 9-12
+    (recovered from a corrupted staged delivery; checker suffix not
+    recoverable) passed a third Opus review (CONDITIONAL-PASS, 27
+    checks) and are merged: Theorem 5, the simple-root source gap for
+    every W and coprime (m,n) (a universal obstruction on the complete
+    pair); the exit graphs uniform in (m,n) at the H5 shape; Theorem 6,
+    a second independent proof of the H5 emptiness with fewer
+    hypotheses; Theorem 7, at the H5 shape every kappa != 0 solution
+    satisfies n = 4m-1, 2n = 5m-1 or n = 3m-1 (necessary conditions; the
+    "exceptional families" of the external summary live HERE, not in
+    H10); section 12.2 specifies the finite probes at (2,5), (2,7),
+    (3,7), which the T9 lane is building. H9 itself OPEN: no Theorem-5
+    germ or exit graph is constructed for a general marked corner.
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.
@@ -858,6 +892,16 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     at (2,3) that joint system is now closed by H5 (22:40); the
     universal statement needs a > 1 corners with the resonant
     alternative, corner coverage, and H9 itself.
+    Status (chris, 15 Sep 11:30): tip 0374360 ("all-order primitive
+    tower and finite reconstruction") passed a fourth Opus review
+    (CONDITIONAL-PASS, 15 checks) and is merged: an F-only necessary
+    tower valid on every corner (a > 1 included), a vacuous first
+    post-source test, F-data passing all periods, and a reformulation of
+    the complete membership problem. No exceptional-family statement
+    (n = 4m-1 / 2n = 5m-1) exists in any note despite an external
+    summary claiming it; the H10 gap is unchanged: impose G, the
+    negative block and the shared infinity equation on the atlas
+    (two-endpoint compatibility, round-6 prompt R6-4).
 
 ## 4. Technical work packages (owner per item)
 
