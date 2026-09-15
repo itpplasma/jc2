@@ -142,7 +142,7 @@ def fractional_both_ends():
         det=jac(tau**-1,tau**b*z,z,tau)
         eq(det,tau**(b-2),'P4 coordinate determinant')
         eq(det*(q-1)*tau**b*z,(q-1)*z*tau**q,'P4 transformed source')
-        eq(Q.subs({x:tau**-1,t:t au**b*z}),tau**q*z**q*(1+z**q),
+        eq(Q.subs({x:tau**-1,t:tau**b*z}),tau**q*z**q*(1+z**q),
            'P4 transformed leading face')
         check(q*(2+3)>q+1,'P4 strict source gap for all m+n>=5')
     # Both endpoint binomial series exist in the original rational
