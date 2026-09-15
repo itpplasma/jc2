@@ -126,6 +126,29 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
     Full JC2 = U1 + U2 + U5 (+ R1, R2 as audited/quoted-checked and the
     H6 coverage implication), with B16 = the d=4 instance.
 
+Bookkeeping, 15 September 2026 (max lane). The branch ingest merged 27 worker
+branches into `main` (303 commits, 313 files) and left every branch open for
+further work. Four notes conflicted between lanes and were resolved: three were
+delivery-metadata or comment-level and the later publication record was taken
+(both checkers replay at their frozen counts, 54 and 167 PASS); the fourth,
+`check_r8_ci_k6_axis.py`, had had its "Predictions frozen before computation"
+block (P1-P3) replaced by a sha256 digest of the computed terms. A digest taken
+afterwards records what was computed and is not a prediction registered in
+advance, so the block was restored alongside the new digest machinery; the
+checker replays 81 PASS, 0 FAIL. `python3 scripts/gate.py` passes on the merged
+tree, with `r7-jc2-universal-bridge-author-proofs` and
+`r7-resj-structure-lanes-author-proofs` re-running and passing.
+
+A NOTE ON `main` IS NOT AN ACCEPTED RESULT. Worker branches never touch
+`docs/proof-graph.yaml` or `scripts/frozen-checks.yaml`, so this ingest made 152
+notes present without registering, freezing or reviewing any of them. They have
+no node, no digest and no status, and none may be cited as PROVED HERE, quoted
+as an input to another note, or formalized in `jc2-formal` under Gate F until
+its node exists and its files are frozen. The queue is
+`docs/registration-queue-20260915.md`, 152 notes in 31 lanes, one checkbox each.
+Working it is a review task per note, not a bulk operation, and it is now the
+largest piece of outstanding controller work in this repository.
+
 Replan, 15 September 2026 (max lane, after ingesting the cluster round and
 merging 26 worker branches into main). Three facts move the plan.
 
