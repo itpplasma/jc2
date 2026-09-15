@@ -127,8 +127,13 @@ Items, each a repository packet for a frontier worker (packets/u1..u5):
     H6 coverage implication), with B16 = the d=4 instance.
 
 Bookkeeping, 15 September 2026 (max lane). The branch ingest merged 27 worker
-branches into `main` (303 commits, 313 files) and left every branch open for
-further work. Four notes conflicted between lanes and were resolved: three were
+branches into `main` (303 commits, 313 files); all 44 fully merged remote
+branches were then DELETED, including `tmp-noop-do-not-use` and
+`tmp-noop-do-not-use-2`, which the ingest had made fully mergeable (0 unmerged
+commits each, their content having arrived through other lanes). The remote now
+carries `main` and `max` only. Nothing was lost: every deleted branch was an
+ancestor of `main` at deletion time, checked branch by branch. New worker lanes
+branch from the current `main`. Four notes conflicted between lanes and were resolved: three were
 delivery-metadata or comment-level and the later publication record was taken
 (both checkers replay at their frozen counts, 54 and 167 PASS); the fourth,
 `check_r8_ci_k6_axis.py`, had had its "Predictions frozen before computation"
