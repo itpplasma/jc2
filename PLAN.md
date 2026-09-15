@@ -538,7 +538,16 @@ H2. Owner: (i) chris (claimed 14 Sep 10:40 from max, who has not
     root) is impossible for every multiplicity pair in both m strata
     (an identity in Q(t) against a positive-real embedding / a p-adic
     valuation); the mechanism needs exactly one regular location, so
-    two or more regular roots (where the d = 48 control lives) remain. R5-3 (symbolic miner,
+    two or more regular roots (where the d = 48 control lives) remain. Round-7 Route B lanes (16 Sep, one joint Opus review,
+    CONDITIONAL-PASS, 810-check oracle, node r7-route-b-lanes-author-
+    proofs promoted at scope): on bc != 0 the real-split m = 0 sector
+    and the complex collinear-root sector are EMPTY for every d; trace
+    identities are mechanism obstructions only; on c = 0 the cyclic
+    mixed sector (two cyclic orbits, arbitrary multiplicities,
+    k = (3 ell + 1)/2, m = 0) is empty and cyclic m != 0 profiles are
+    empty for every ell >= 2. OPEN: bc != 0 with m != 0 and the
+    non-collinear m = 0 many-point sector; mixed c = 0 noncyclic
+    profiles with >= 3 locations off the real-ray geometry. R5-3 (symbolic miner,
     ea47fe4, Opus CONDITIONAL-PASS, 65-check oracle, merged as
     direct-resj-miner-exact-presentation-and-b-cubed): the exact
     descending presentation of (C_d) for every d with unit divisors and
@@ -916,6 +925,19 @@ H9. Owner: chris (frontier worker, packet `packets/u2-universal-pole-lemma.md`).
     H10); section 12.2 specifies the finite probes at (2,5), (2,7),
     (3,7), which the T9 lane is building. H9 itself OPEN: no Theorem-5
     germ or exit graph is constructed for a general marked corner.
+    Status (chris, 16 Sep 01:00): the round-7 H9 lanes (six notes,
+    astra and sol) passed one joint Opus review (CONDITIONAL-PASS,
+    34-check oracle) at GENERAL-CORNER scope: strict-gap first edges of
+    slope > max(1, e/W) are impossible at a primitive vertex (Theorem
+    14, sharp for every r >= 2); at positive defect every nonabsorbable
+    fractional first edge TERMINATES in finitely many steps at a source
+    contact (two independent proofs); the contacts form a finite Belyi
+    catalogue (gcd(W,E) | D <= p, D | Z) with a (coordinate, unit)
+    normal form and the divisor cut (no contact for gcd(W,E) > p, p = 0,
+    or p = 1 unless D = 1). H9 OPEN exactly at: (1) no catalogue contact
+    is the face of an actual pair carrying the H6 marks and the endpoint
+    E_-; (2) the un-entered sectors Z <= 0 and, for p >= 1, first-edge
+    slope <= 1. Round-8 prompt R8-5 is on exactly this.
 H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     to start after H8's note is on main).
     Status (chris, 14 Sep 15:40): claimed, not started.
@@ -987,6 +1009,15 @@ H10. Owner: chris (frontier worker, packet `packets/u5-universal-endgame.md`,
     so only the (2,5) edge system is running (acluster 21750745/47,
     scluster 2751308, 12 h); the corners need a 64-bit msolve build or
     another engine (next T9 item).
+    Status (chris, 16 Sep 00:30): FAMILY C CLOSED at the H5 shape. The
+    three round-7 notes claiming n = 3m-1 empty passed one joint Opus
+    review (CONDITIONAL-PASS, 25-check oracle; two independent agreeing
+    mechanisms: the W = 1, p = 2 germ forces n = m+1, and the (3,5)->(2,3)
+    edge cannot carry the source), integrated as
+    direct-h10-h5-shape-family-c-excluded. The surplus-index theorem and
+    the positive-defect machine are NOT proved (unsupported step; failing
+    checker). H10 at the H5 shape is now families A (n = 4m-1) and B
+    (2n = 5m-1) only (round-8 prompt R8-6).
     Status (chris, 15 Sep 14:00): the worker's tip 8f7ae15 ("uniform
     H5 exclusion outside two degree families", a connector checkpoint
     without checker) reviewed FAIL by Opus (18-check oracle): the only

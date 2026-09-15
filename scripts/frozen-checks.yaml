@@ -461,6 +461,23 @@ direct-ggv-ode-dense-middle-block:
   provenance: gate-run
   result: PASS
   seconds: 8.5
+direct-h10-h5-shape-family-c-excluded:
+  cap_seconds: 300
+  command:
+  - python3 check_r7_h10_endpoint_finite_systems.py
+  - python3 check_r7_h9_h10_global_dichotomy.py
+  - python3 oracle_r7_h10_family_c_opus.py
+  date: '2026-09-15'
+  files:
+    research/general-pq-carry-20260911/check_r7_h10_endpoint_finite_systems.py: 6e40171b829b89af8ff86e1311d95d66f8a1683b474b96ac848d4be5f194cb2e
+    research/general-pq-carry-20260911/check_r7_h9_h10_global_dichotomy.py: 3c584d46651413f269ece0a122cb91afef1607b74ee07859e27cbc5d01d39dc5
+    research/general-pq-carry-20260911/oracle_r7_h10_family_c_opus.py: 89cb71bcd38db11920846acfe549eeffc950f66a53fb4d2ed2046b50531f5e83
+    research/general-pq-carry-20260911/r7-h10-endpoint-finite-systems-gpt-6-astra-pro-20260915.md: c1531b18840a731dc344f7103195fd161bbbc9680a43314f4f39cd6c59481622
+    research/general-pq-carry-20260911/r7-h9-h10-global-dichotomy-gpt-6-astra-pro-20260915.md: f309000a762935ecc0d56ad7b9c7ca208257fc01ac89c9b23f88539645e24062
+    research/general-pq-carry-20260911/r7-joint-h9-h10-incoming-edge-gpt-6-astra-pro-20260915.md: a1653d76e202efda9d2b135d752753eb5a888ce47fcc718de9517abf221089bc
+  provenance: gate-run
+  result: PASS
+  seconds: 6.34
 direct-h10-top-primitive-leading-branches-equality-operator:
   cap_seconds: 900
   command:
@@ -1273,6 +1290,7 @@ r7-h9-lanes-author-proofs:
   cap_seconds: 300
   command:
   - python3 check_r3_h9_r4_suffix_repaired.py
+  - python3 oracle_r7_h9_lanes_opus.py
   - python3 check_r6_h9_coupled_atlas.py
   - python3 check_r6_h9_endpoint_index.py
   - python3 check_r7_h9_contact-fc.py
@@ -1292,6 +1310,7 @@ r7-h9-lanes-author-proofs:
     research/general-pq-carry-20260911/check_r7_h9_lift.py: f8249a1d44e39e26c2b3f107cc3b92a840b2fa2b09d02d68642d02caa9cf27e5
     research/general-pq-carry-20260911/check_r7_h9_nonprimitive-np.py: ebf31feddc2645aea514066dd4afbb6047e8c9f5986ca7850a78976e43e508b9
     research/general-pq-carry-20260911/check_r7_h9_nonprimitive.py: 5502ffab06ded611cfdcef83cbe117ef666c77a288cb0658f0152776d122ad8d
+    research/general-pq-carry-20260911/oracle_r7_h9_lanes_opus.py: 41878360ebf4ae51a4532327b9e0c63e6c80ffb9e28627bebbad887f271d7707
     research/general-pq-carry-20260911/r6-h9-coupled-atlas-gpt-6-astra-pro-20260915.md: 42fb69506bc884bf1580babf2491f8424bb4545d3b35a01333e9399b6454e250
     research/general-pq-carry-20260911/r6-h9-coupled-lattice-appendix-gpt-5-6-sol-20260915.md: 57a05761994b6831574760c4fa5c3d58fb8cd99a18390db6c19f226986b59a04
     research/general-pq-carry-20260911/r6-h9-coupled-lattice-appendix-gpt-6-astra-pro-20260915.md: b3db875ef2481a5991aa4ffcafb7025ed94877b0381a181503c4a0b41beb55e2
@@ -1309,7 +1328,7 @@ r7-h9-lanes-author-proofs:
     research/general-pq-carry-20260911/r7-h9-same-pair-windows-gpt-6-astra-pro-20260915.md: f9b10466630dac515b3078896a0ee7d2cda35e3548521ee7484b2292b44bc7a8
   provenance: gate-run
   result: PASS
-  seconds: 15.95
+  seconds: 16.75
 r7-jc2-universal-bridge-author-proofs:
   cap_seconds: 300
   command:
@@ -1358,9 +1377,10 @@ r7-resj-structure-lanes-author-proofs:
   result: PASS
   seconds: 44.08
 r7-route-b-lanes-author-proofs:
-  cap_seconds: 300
+  cap_seconds: 900
   command:
   - python3 check_r7_bc_squarefree.py
+  - python3 oracle_r7_route_b_lanes_opus.py
   - python3 check_r7_bc_squarefree_sol.py
   - python3 check_r7_ggv_global_connection.py
   - python3 check_r7_mixed_origin_rows.py
@@ -1374,6 +1394,7 @@ r7-route-b-lanes-author-proofs:
     research/general-pq-carry-20260911/check_r7_mixed_origin_rows.py: 2b8a4bcfddc75dff516b65bb1eb6c6333726d38d25cb817d54fab3fe730e00be
     research/general-pq-carry-20260911/check_r7_mixed_origin_rows_cyclic.py: a23031230e47cc9abc25d2cf6f76c4cd0a6814b8bc159dfaa61ae3564b40d240
     research/general-pq-carry-20260911/controller-uniform/handoffs/r7-global-connection-square-class-astra-20260915.md: c6d72f6bd9c1629866fdc889ce6b14610c203e6741b2fddfd4a3e7d68d26134c
+    research/general-pq-carry-20260911/oracle_r7_route_b_lanes_opus.py: 717ad6521ac8a0b6a5c8a27bfde5e58a640e981171f798e9fd5e35154c3941af
     research/general-pq-carry-20260911/r6-mixed-moment-gpt-6-astra-pro-20260915-sol.md: eb7ee1882f17726b0e5a67f2da35bf53191dc96bfcc99c2b19e38560a391a3de
     research/general-pq-carry-20260911/r7-bc-squarefree-gpt-5-6-sol-20260915.md: 8cdf61271d6814ed0bc94677f933f4ea9619dca75af07e7f97fe788fbce5164f
     research/general-pq-carry-20260911/r7-bc-squarefree-gpt-6-astra-pro-20260915.md: bfdb96f4e59cd32e5959577e16ea0eede2f596f1a2081e403c2ae3671c1ef910
@@ -1382,7 +1403,7 @@ r7-route-b-lanes-author-proofs:
     research/general-pq-carry-20260911/r7-mixed-origin-rows-astra-20260915.md: a7c113180d58640027e3c8f050cfee0bacdb186996a6b7518579e4cc941f8d70
   provenance: gate-run
   result: PASS
-  seconds: 9.77
+  seconds: 29.05
 t1-python-replays-cluster:
   cap_seconds: 60
   command:
