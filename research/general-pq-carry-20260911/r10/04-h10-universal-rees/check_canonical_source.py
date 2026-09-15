@@ -158,7 +158,7 @@ def main() -> None:
         unit_tail=(f1*X+f2*X**2)/r**2
         oracle=sp.expand(sum(sp.binomial(sp.Rational(3,4),j)*unit_tail**j for j in range(d+1))).coeff(X,d)
         check(f'symbolic integral recurrence d={d}', zero(P[d]-r**(2*d)*oracle))
-        check(f'no spatial denominator d={d}', sp.denom(P[d]).has(r) is False)
+        check(f'no spatial denominator d={d}', P[d].is_polynomial(r,f1,f2))
 
     # Exact commuting polynomial controls exercise nontrivial unit U.
     Fexpr=t**4+2*t**3-t+t**(-2)
@@ -187,7 +187,7 @@ def main() -> None:
     N,cols=source_block(Frows,u,2,2,-3,8,support)
     check('raw cap includes columns later removed by top marks', N==22 and len(cols)==len(support))
     check('diagnostic does not invent a constant-mode source', cols[0]==0 and cols[2]==0)
-    check('all raw source-block columns are polynomial', all(sp.denom(c).has(u) is False for c in cols))
+    check('all raw source-block columns are polynomial', all(sp.sympify(c).is_polynomial(u) for c in cols))
 
     # Native eigenfaces: polynomial d=4, H5, and genuine ramified grids.
     fixtures=[('d4',4,1,1,0,u*(u-1)**3,u*(-4*u**2+9*u-5)/5),
