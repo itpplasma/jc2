@@ -1,6 +1,6 @@
 # R9-04: complete-mode quotient and the corrected two-row dual
 
-Status: PROVED HERE for the source-free/polar row-module statement at the literal H5 marked scope. The finite source-column value is isolated as the next lemma; no terminal A/B promotion is made in this file.
+Status: **AUTHOR PROOF; independent review pending** for the source-free/polar row-module statement at the literal H5 marked scope. The finite source-column value is isolated as the next lemma; no terminal A/B promotion is made in this file.
 
 ## 1. Frozen notation
 
@@ -230,7 +230,7 @@ The only remaining task for H5 A/B is to compute Lambda on the finite nonzero-so
 
 ## Checker
 
-`check_r9_04_h5_repair_original_plane.py` independently verifies the low-degree identities (14)--(23), including the extra `(1+X)` in the cubic term and the zero selected coefficient of (22). Its finite tests are regression evidence; sections 2--9 are the quantified proof.
+`check_r9_04_h5_repair_original_plane.py` independently verifies the low-degree identities (14)--(23), including the extra `(1+X)` in the cubic term and the zero selected coefficient of (22). Its finite tests are regression evidence; sections 2--9 are the quantified author proof.
 
 ## Persistence decision
 
