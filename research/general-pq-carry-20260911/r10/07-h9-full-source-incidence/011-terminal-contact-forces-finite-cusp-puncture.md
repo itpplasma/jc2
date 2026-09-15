@@ -1,174 +1,137 @@
-# Terminal positive contact forces a finite cusp puncture
+# REFUTED attempt: terminal contact does NOT by itself force a finite cusp puncture
 
-2026-09-16. Evidence: AUTHOR PROOF relative to the explicitly reconstructed
-global-defect normalization theorem R10-01 016 and its contact branches in
-017; independent review pending. Decision: INVENT NEW PATH inside fallback D.
-This eliminates the many-trivial-sheet alternative of R10-01 017 using the
-ORIGINAL source coordinate y, but does not yet exclude the remaining finite
-puncture. Universal positive-contact emptiness remains OPEN after this note.
+2026-09-16. **REFUTED in hostile review immediately after the preceding
+commit.** Decision: PIVOT. This file is intentionally retained as the exact
+record of a false compactification inference so that it cannot be reused.
+Universal positive-contact emptiness remains OPEN.
 
-Main was refreshed at `2eee20e8262c66033c8242ba76061f175d71436d` and the
-latest relevant sibling tips were inspected before this chunk. R10-01 has
-advanced to `241e872b375179d4877b16743d2f0f7cd2b9c39d`; R10-03 to
-`2cc0e5a0c9a15337505cf1fc390b3c65cc76212e`; R10-05 to
-`8bc1e5d294c2a5d99c8fbdee27087d495df1e282`; R10-09 to
-`c99cc4ad3364f804f29527cbff4f745af27f7893`; R10-11 to
-`832c69c44016b8dd9f7c87c61f93cd26e6827d24`. Their author results are leads
-unless reconstructed below. The independently reviewed radial theorem is
-summarized in R10-03 007; no positive-contact exclusion is imported from it.
+The preceding version tried to combine the global-defect normalization of
+R10-01 016/017 with the original source coordinate y. Its load-bearing
+implication was
 
-## 1. Reconstructed global defect normalization input
+    pi:X->A^1 etale and pi(X)=A^1
+       ==> X=A^1 and pi is an isomorphism.                 (FALSE)
 
-Let P,Q in C[x,y] satisfy J(P,Q)=kappa in C^*. Fix the coprime contact
-integers 1<m<n and the nonzero scalar Lambda carried by the actual common
-face chain. Choose mu with mu^m=Lambda and put
+That implication is false for nonproper etale morphisms. Consequently the
+claimed finite-puncture theorem and every downstream conclusion depending
+on it are withdrawn.
 
-    Delta=Q^m-Lambda*P^n.
+## 1. Exact counterexample to the failed implication
 
-Introduce the SAME global normalization curve
+Let
 
-    X_all=Spec C[x,y,s]/(P-s^m, Q-mu*s^n).              (1)
+    f(z)=z^3-3z,
+    X=A^1_z \ {1,-1},
+    pi=f|_X:X->A^1_s.
 
-Projection pi:X_all->A^1_s is etale: it is the base change of the etale
-Keller map (P,Q):A^2->A^2 along the cusp normalization
-s |-> (s^m,mu*s^n). The forgetful finite map from (1) to Delta=0 is the
-normalization. The proof is elementary: s is integral, the cusp
-normalization is birational away from zero, and Delta is reduced because
-in the basis dP,dQ
+Then
 
-    dDelta=m Q^(m-1)dQ-Lambda*n P^(n-1)dP
+    f'(z)=3(z^2-1),
 
-can vanish only at P=Q=0, a zero-dimensional set for an etale map.
-This reconstructs exactly the part of sibling 016 used here.
+so pi is etale on X. It is also surjective. Indeed the only critical values
+of the cubic are
 
-For a connected component X of X_all, let Xbar be its smooth projective
-completion. The nonconstant pi extends to a finite map Xbar->P^1_s.
-If pi(X)=A^1, etaleness gives no finite ramification. If the points over
-infinity have ramification indices e_1,...,e_r and total degree d, then
-Riemann--Hurwitz gives
+    f(1)=-2,       f(-1)=2.
 
-    2g(Xbar)-2=-2d+sum(e_i-1)=-d-r.
+The fibre over -2 has the removed double root z=1 but also the retained
+simple root z=-2. The fibre over 2 has the removed double root z=-1 but also
+the retained simple root z=2. Every other value has no critical root and at
+least one retained root. Thus
 
-Hence d=r=1 and g=0. Thus
+    pi(X)=A^1
 
-    pi(X)=A^1  ==>  X=A^1_s and pi is an isomorphism.    (2)
+although X is not A^1 and pi has generic degree three.
 
-No assertion about a general etale nonproper component is used beyond (2).
+The projective extension P^1_z->P^1_s is ramified at the REMOVED finite
+points z=+/-1, while the corresponding finite branch values remain in the
+image through other unramified sheets. This is exactly the configuration
+missed by the previous argument.
 
-## 2. Actual terminal branches and the ORIGINAL coordinate y
+Hence the sentence in the earlier reconstruction
 
-Use the independently surviving radial terminal interface on the SAME
-original polynomial pair:
+    "pi(X)=A^1, therefore the compactification has no finite ramification"
 
-    x=A(t)+v*t^R,       y=t^(-H),                       (3)
+is invalid. Etaleness of the OPEN X says only that every finite ramification
+point of the compactification lies in Xbar\X. It does not say that its branch
+VALUE is omitted by the image of X.
+
+## 2. What from R10-01 016 remains valid
+
+The following global construction survives this objection and can still be
+used as a lead after independent reconstruction:
+
+    X_all=Spec C[x,y,s]/(P-s^m,Q-mu*s^n),
+
+with pi:X_all->A^1_s the base change of the original etale Keller map along
+the normalized cusp. Thus pi is etale on X_all. The finite map to
+Delta=Q^m-Lambda P^n=0 is the normalization after the reducedness argument.
+
+What does NOT follow is the R10-01 016/017 claim that every finite branch
+value of a compactified connected component is omitted from its affine
+image, nor Lemma 17.1's deduction that surjectivity makes the compactified
+cover unramified at finite values. The cubic control above refutes that
+abstract implication.
+
+Accordingly the dichotomy in sibling 017 cannot be used as a proved input
+without an ADDITIONAL hypothesis that rules out retained companion points
+above every finite compactification branch value.
+
+## 3. Actual terminal branch information that remains valid
+
+The independently reviewed radial interface still gives, for the SAME
+original polynomial pair,
+
+    x=A(t)+v*t^R,       y=t^(-H),
     R>H>=1,
     R-H=(m+n)D,
 
+and terminal top rows
+
     F=h(v)t^(mD)+lower_t,
     G=k(v)t^(nD)+lower_t,
-    D*(n h'k-m hk')=-H*kappa !=0.                       (4)
+    D*(n h'k-m h k')=-H*kappa !=0.
 
-For the SAME global defect,
+For the SAME global defect
 
     Delta=t^(mnD)(B(v)+lower powers of t^-1),
     B=k^m-Lambda*h^n,
-    deg B=I=(mn-m-n)E+1.                                (5)
+    deg B=(mn-m-n)E+1,
 
-The standard contact identity makes B squarefree and h,k have no common
-root. Hence every root alpha of B defines, with tau=t^-1, a unique branch
-v=alpha+O(tau) of the normalization of the ORIGINAL defect curve. Along
-it h(alpha)!=0. Since F=s^m on (1), comparison of (4) gives
+its simple B-roots give genuine normalization branches at tau=t^-1=0.
+On each such branch
 
-    ord_tau(s)=-D.                                      (6)
+    ord_tau(s)=-D,        ord_tau(y)=H>0.                (1)
 
-This reconstructs the needed branch statement of sibling 017. Crucially,
-from the literal source adapter (3), not from a contact initial form,
+These are useful literal whole-pair valuations. They do NOT imply that the
+connected normalization component has only that point over infinity, or that
+another boundary point must lie over a target value omitted by the whole
+component.
 
-    ord_tau(y)=H>0.                                     (7)
+## 4. Divisor statement that remains valid
 
-The function y is the ORIGINAL polynomial source coordinate restricted to
-X; it is neither an endpoint variable nor a formal fractional mode.
+On the smooth projective completion of a normalization component, every
+terminal branch carried by that component contributes H to the zero divisor
+of the nonzero rational function y. Therefore y has compensating poles of
+the same total degree somewhere else on that projective component.
 
-## 3. The no-unpunctured-sheet theorem
+This is valid, but the compensating poles may lie over:
 
-**Theorem 11.1.** Every connected component X of (1) containing one of the
-terminal B-root branches omits at least one finite value of s. Equivalently,
+- finite s-values also attained by another affine point of the SAME component;
+- finite s-values attained on another sheet;
+- additional points over s=infinity.
 
-    A^1_s \ pi(X) != empty.                              (8)
+No one of these possibilities may be deleted without a new argument.
 
-Proof. Suppose pi(X)=A^1. By (2), X=A^1_s and its projective completion is
-P^1 with the displayed s as its affine coordinate. Equation (6) says the
-terminal branch is its unique point s=infinity and forces D=1.
+## 5. Consequence for this lane
 
-Because x and y are restrictions of regular functions on the affine curve
-X subset A^2 x A^1, one has y|_X in O(X)=C[s]. It is not the zero polynomial:
-y is a nonzero element of the function field C(x,y,s)/(P-s^m,Q-mu*s^n),
-and along the punctured terminal branch (3) it equals t^(-H), not zero.
-But every nonzero polynomial f(s) has
+The global-defect compactification route has NOT closed positive contact.
+The false implication is blacklisted. Any repair must retain the complete
+finite fibre over a branch value, not merely the missing compactification
+point. Equivalently, a finite branch value may remain in pi(X) via another
+unramified sheet, exactly as in the cubic counterexample.
 
-    ord_(s=infinity) f = -deg f <=0,
-
-whereas (7) gives ord_infinity(y)=H>0. Contradiction. QED.
-
-This proof kills the entire second alternative of sibling 017, including
-the possibility D=1 with I separate degree-one sheets. It uses a literal
-source-coordinate mark that was absent from the abstract compactification
-dichotomy. No irreducibility of Delta, surjectivity of the Keller map or
-Jacobian conjecture consequence is assumed.
-
-The same argument works with ANY source polynomial which has positive
-terminal valuation at that branch and is nonzero in the function field.
-Here y supplies such a function uniformly because H>=1 in every repaired
-radial contact.
-
-## 4. Quantitative divisor consequence
-
-Let X contain r_infty terminal B-root branches. On Xbar the divisor of y
-has at least
-
-    H*r_infty                                             (9)
-
-zeros at those points, counted with multiplicity, by (7). Since a nonzero
-rational function on a projective curve has equal total zero and pole
-degrees, y has poles of total degree at least H*r_infty at OTHER boundary
-points of Xbar. By (3), no terminal B-root point is such a pole. Every such
-other point lies over a finite cusp value omitted from X or over another
-point above infinity not in the displayed contact set. If there is no other
-infinity pole, the finite puncture pole degree is at least (9).
-
-Only the nonemptiness statement (8) is used below; the last conditional
-quantitative refinement is not silently strengthened into an assertion
-that every compensating pole is finite.
-
-## 5. Source-plane meaning of the puncture
-
-Let p in Xbar\X have pi(p)=a in C. Then by (1)
-
-    P -> a^m,        Q -> mu*a^n                      (10)
-
-along the corresponding source branch, while the source point escapes every
-compact subset of A^2: otherwise a convergent affine subsequence would give
-a point of the fibre product X lying over a. Therefore the target cusp point
-
-    (a^m,mu*a^n)                                      (11)
-
-is an actual nonproper value of the ORIGINAL Keller map.
-
-Thus every actual positive terminal contact produces a finite cusp puncture
-on at least one normalized global-defect component. This is a whole-pair,
-full-source consequence; it is not a rational factorization of the contact
-initial form.
-
-## 6. Exact remaining gap
-
-To finish positive-contact emptiness it now suffices to exclude (11) for the
-specific global cusp carried by the actual contact, using the retained H6/U1
-marks, minimal witness structure, or an exact nonproper-value theorem.
-General etaleness alone cannot do this: a nonproper etale map can have finite
-asymptotic values, and excluding all such values would already prove the
-Jacobian conjecture by a different route.
-
-Accordingly this note is not UniversalCollapse. It is a strict global
-advance: the previously surviving `D=1 many trivial cusp sheets` alternative
-is impossible for the actual source pair, and EVERY terminal positive contact
-must pay for its infinity branch by an honest finite asymptotic cusp value.
+NEXT ACTION: return to the complete incidence/source system. A usable global
+replacement must either control ALL points above a finite cusp value or
+produce an integral source/different obstruction that survives this
+multi-sheet phenomenon. The Poisson coefficient decoder of 007 remains
+valid and unaffected by this refutation.
