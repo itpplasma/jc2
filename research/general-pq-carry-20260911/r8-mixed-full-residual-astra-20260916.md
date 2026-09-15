@@ -9,10 +9,16 @@ All new results are **AUTHOR PROOF**, pending independent review.
 Both leading roots and both m strata are retained. The arbitrary mixed
 sector exclusion requested in R8-3 is **not proved** here.
 
-Requested branch: worker/r8-mixed-full-residual-astra-20260916.
-Read base: main, round-8 state 5d318ba. No repository write was made:
-the exposed connector actions have no create-branch or commit operation.
-This file and the companion checker/handoff are plain-text delivery files.
+Publication branch: worker/r8-mixed-full-residual-publication-astra-20260916.
+Original requested branch: worker/r8-mixed-full-residual-astra-20260916.
+Initial read base: main, round-8 state 5d318ba. Publication reread:
+main 4a98d94ac3fbdbed7f4b4995c687e3870386e9bc. The original branch was
+advanced concurrently to 6575da00cba30a5395af6903213322965b3be6ba;
+this publication branch preserves that complete delivery as its parent.
+No force push, main/max edit, or overwrite of the concurrent branch is made.
+All repository writes use the connector with complete UTF-8 text.
+The initial attachment's statement that no writer was exposed is historical
+and is superseded by this publication record.
 
 ## Inputs and exact residual
 
@@ -42,6 +48,27 @@ involving q0' before the full residual/reconstruction hypotheses hold.
 For polynomial q,A of the displayed degrees, deg E<=4d; the leading-root
 equation kills degree 4d. All row indices below refer to this square
 residual, not to a further denominator-cleared polynomial multiple.
+
+## Coordination at publication
+
+Read before publication: AGENTS.md, PLAN.md, packets/preamble.md, current
+worker branches, and controller-uniform/handoffs/
+r7-global-connection-square-class-astra-20260915.md on main. The latter
+cites checkpoint 216ebabae9f9a363c41b04271b52c8c04343fce9 and supplies
+an AUTHOR PROOF field/square-class obstruction, not used below.
+
+The parallel file r8-mixed-full-residual-gpt-6-astra-pro-20260916.md,
+read at 3bae8588530f85372b3f9bea9745d6c7160c89a3 on
+worker/r8-mixed-full-residual-gpt-6-astra-pro-20260916, independently
+contains first-mismatch and formal-lifting lemmas (Theorem 2, Lemma 3)
+and delayed CRT families (Theorem 4), plus a stronger borderline-degree
+continuation. It remains AUTHOR PROOF at that read. The existing proofs
+in sections 1 and 3 below are preserved from the initial delivery for
+provenance, not claimed as additional new progress over that parallel
+branch. Future work should cite that lane instead of repeating the CRT
+construction. Section 2's zero-quadratic-jet exclusion closes the branch
+left untreated by its nondegenerate m!=0 germ theorem, on the stated
+profile only. No global-connection or finite-colength result is reproved.
 
 ## 1. All-order triangular origin lifting
 
@@ -130,6 +157,12 @@ Thus E=0 requires 3z^2-8z+2=0. But theta=(1-z)^2 and
  d=3(1-z)^4. Their resultant in z is
 
     3*(27d^2-322d+243).
+
+For an elementary verification of the resultant, reduce modulo
+3z^2-8z+2: one has 3(1-z)^4=(44z-5)/9. The two roots have sum 8/3
+and product 2/3, so the norm of d-(44z-5)/9 is
+(27d^2-322d+243)/27; the resultant includes the factor 3^4.
+The checker now verifies this remainder as well as the resultant itself.
 
 The quadratic discriminant is 77440, not a square integer, so the
 quadratic has no rational root, in particular no integer d. Contradiction.
@@ -299,3 +332,24 @@ chart controls are not certified by this scalar checker. No implication
 from finite rows to the complete equation is made; the new theorem
 explicitly demonstrates that implication's failure in this relaxation.
 No independent referee or repository-wide gate has been run.
+
+
+## Publication verification
+
+The strengthened original-square oracle retains arbitrary q_4 and q_5
+when deriving the m!=0 origin rows, verifies the quadratic remainder
+in section 2, reports each check, and preserves explicit failures under
+optimized Python. Frozen prediction: 54 PASS, 0 FAIL. Local replay:
+normal Python 54 PASS, 0 FAIL in 4.002 s; optimized Python 54 PASS,
+0 FAIL in 4.099 s. The checker has a fixed 54-check guard and a
+55-second cap. Its published blob is
+6da4097542227d55817769329e8b6677460df4ad (commit 6f59c507144131a17c9a9b0998c519859fb45211).
+
+During preparation, a proposed explanatory quadratic-remainder line had
+a transcription error. It was corrected to (44z-5)/9 before publication
+and is covered by the added exact check. No theorem, displayed resultant,
+or prior frozen prediction changed. The first ref update was rejected as
+non-fast-forward; the concurrent branch was preserved, not force-pushed.
+The first gap remains the arbitrary mixed-profile complete-residual
+exclusion described in section 5. No independent review or repository-wide
+gate is claimed, and neither R8-3 nor B16 is promoted.
