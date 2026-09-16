@@ -42,3 +42,4 @@ def bracket_rows(F,G,derivative=dw):
             k=i+j+1
             out[k]=out.get(k,0)+i*f*derivative(g)-j*derivative(f)*g
     return {k:s.cancel(v) for k,v in sorted(out.items())}
+
