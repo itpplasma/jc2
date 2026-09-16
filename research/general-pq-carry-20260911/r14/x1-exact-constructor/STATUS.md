@@ -5,6 +5,12 @@ Author: GPT-6 Astra Pro. Evidence: executable calibrations; no independent-autho
 
 ## Current claim
 
+Checkpoint 2 adds an AUTHOR-PROOF exclusion: for P=x+lambda*x^16*y^56+mu*x^8*y^20
+and EVERY Q coefficient in [0,24]x[0,84], J=1 forces lambda=mu=0 and
+Q=y+g(x). Exact five/seven-row certificates prove lambda^2,mu^4 in the
+FULL Jacobian ideal. The entire family has no Keller collision; this is
+not the full native degree-(72,108) sector. See certificates/002-native-degree72-exclusion.md.
+
 Complete raw native coefficient/collision system specifications and full
 Laurent source-image round trips are implemented. The R12 rational-pivot
 response block is implemented separately. This is NOT yet an assembled
@@ -38,9 +44,12 @@ The full chart inverse rejects NC3c at native coefficient `[y^-6]P=1`.
 
 The low response transform has not eliminated the complete original marks
 of a genuine high-centre record. Counts AFTER that elimination are `null`,
-not a guessed small dimension. The next calculation is fallback A: fix
-explicit native P-data in the surviving-degree support and solve/obstruct
-ALL linear Q-mate rows, then generalize any exact dual certificate.
+not a guessed small dimension. Fallback A has now been executed for a two-parameter degree-72 P-family:
+4341 full rows, 2100 rational pivots, 25 retained Q constants, and 73
+nonzero residual equations. Both dual certificates passed an independent
+standard-library check on all 2125 columns. The next mathematical step is
+a proof of the unbounded recurrence suggested by these certificates;
+arbitrary P-data and a complete H6 assembly remain unresolved.
 
 ## Falsifier and downstream implication
 
@@ -64,3 +73,7 @@ The first command reproducibly generates full support specifications and
 an algebraic automorphism control; generated large specifications are not
 required to be checked into Git. Every polynomial/collision generator is
 specified in `compiler/native.py`, with no fixed source-point normalization.
+
+Checkpoint 2 commands: `python verifier/test_mate.py` and
+`python verifier/dual_independent.py certificates/degree72-duals.json`, both exit 0.
+The finite-sector exclusion changes only this sparse-source branch, not H9/H10.
