@@ -104,6 +104,46 @@ deep divisor
 1 <= kap(E) <= mu-2,             deg(Phi|_E) <= (mu-1)/2.                (6)
 ```
 
+## 3b. The exact ramification index, and `B_fin` in closed form
+
+**Theorem 3b.1.** At a place of `Cbar_p` on an escape divisor `E` over a generic
+`z_0` with `pbar(z_0)=p`, the expansion of `Q` along `C_p` in the local
+parameter `u` is
+```
+Q - qbar(z_0) = sum_{nu>=1} ( W_nu(z_0) / (nu * p_0'(z_0)) ) u^nu + ...,   (7)
+```
+so by `07` Corollary 2.3 (`W_nu = kappa H delta_{nu,e_E}`) the ramification index
+is EXACTLY `e_E`. Consequently
+```
+B_fin = sum_{escape E, pbar nonconstant} a_E ( e_E - 1 ),   a_E = deg(pbar). (8)
+```
+*Proof for `nu=1,2`, which is what is used.* `nu=1` is Theorem 2.1. For `nu=2`,
+solving `P(z(u),u)=p` to second order gives
+`z_1=-p_1/p_0'` and `z_2=[ (1/2)p_0'' z_1^2 + p_1' z_1 + p_2 ] / (-p_0')`;
+substituting into `Q` and simplifying with `W_1==0` (i.e. `p_1=lambda p_0'`,
+`q_1=lambda q_0'`) collapses the `u^2` coefficient to
+`[ lambda^2 (p_0'' q_0' - p_0' q_0'') + 2(p_0' q_2 - p_2 q_0') ] / (2 p_0')`,
+which is exactly `W_2/(2 p_0')` since
+`W_2 = 2(p_0'q_2 - p_2 q_0') + lambda^2 (p_0'' q_0' - p_0' q_0'')` under
+`W_1==0`. The general `nu` follows by the same elimination and is not needed
+below. QED
+
+**Corollary 3b.2 (consistency).** Substituting (8) and `kap(E)=e_E-1` into the
+adjunction identity for the `P`-pencil, `sum_{P-dicritical} kap(E) a_E = 2g-2`,
+reproduces Lemma 1.1 exactly: with `kap(E)=ord_E(Q)-1` at the divisors where `Q`
+has a pole (there `dP ^ dQ` has order `ord_E(Q)-1` because `pbar` is
+nonconstant), one gets `-mu-r_infty+B_fin = 2g-2`. So the two accountings agree
+and no further information is extractable from combining them.
+
+**Corollary 3b.3 (an upper bound on `mu`).** From Lemma 1.1,
+`mu = B_fin - 2g + 2 - r_infty <= B_fin + 1`, so
+```
+mu <= 1 + sum_{escape E} a_E (e_E - 1).                                  (9)
+```
+Any upper bound on the different `B_fin` of the generic `P`-fibre therefore
+bounds `mu`, and `mu<=2` would close JC2 by Corollary 3.2 read backwards
+together with (5).
+
 ## 4. Why this is progress
 
 Before this file the escape divisor was only known to satisfy `kap(E)>=0`, which
@@ -132,6 +172,8 @@ it does not remove it.
 ## Checker
 
 `check_r11_deep_escape.py`: verifies (2) symbolically; verifies that
-`W_1 = p_0'q_1-p_1q_0'` agrees with `07`'s row operator at `nu=1`; verifies
+`W_1 = p_0'q_1-p_1q_0'` agrees with `07`'s row operator at `nu=1`; verifies the
+`nu=2` case of (7), namely that the `u^2` coefficient equals `W_2/(2 p_0')` once
+`W_1==0`; verifies
 Lemma 1.1's arithmetic (`B_fin=2g-2+mu+r_infty` and that `B_fin=0` forces
 `g=0,mu=1,r_infty=1` over the integers); and verifies the automorphism controls.
