@@ -1,0 +1,103 @@
+# R11 Gordian-knot universal working packet
+
+Evidence status: OPEN WORKING PACKET. No theorem promotion is claimed here.
+
+## CURRENT MAIN SHA
+
+`a193e0c5d630d84994d939c7e5daba4eb4915003`
+
+Branch: `worker/r11-gordian-knot-universal-20260916`.
+
+Worker-only persistence contract applies: this branch is written; `main`, `max`, and other worker branches are not modified.
+
+## CHUNK MODE
+
+**FOLLOW THROUGH**
+
+## TERMINAL CLAIM
+
+For arbitrary `P,Q in C[x,y]` with `J(P,Q)=kappa in C^*`, construct polynomial inverse coordinates `g1,g2` and prove all four inverse identities. Relative to the audited front-end/H6/U1 foundations and the author-proof assembly, it is enough to close both universal arrows:
+
+1. H9: no complete globally marked positive contact satisfies the full constant-Jacobian/source-incidence system with `kappa != 0`, composed with the independently reviewed radial routing candidate;
+2. H10: on every admissible H9 fibre the actual complete U1 source vector is not in the marked raw residual image, including collision, rank-drop and nonreduced strata.
+
+Preferred stronger target: one theorem killing both arrows, e.g. vanishing of the generic-fibre different or construction of a finite full-rank `C(P)[Q]` lattice stable under `partial_Q`.
+
+## ESTABLISHED INPUTS
+
+Only the following are presently treated as inputs, each at the exact evidence scope recorded on current `main`:
+
+- `AGENTS.md`, `PLAN.md`, `docs/target.md`, `docs/proof-graph.yaml`, `docs/r9-r10-integration-20260916.md`, `docs/jc2-assembly.md`, and the worker preamble govern evidence/scope.
+- The reviewed/quoted front end, H6 marked Laurent atlas, translated bridge, and U1 complete marked normal form are the accepted infrastructure of the current assembly.
+- R10-03/R10-08 radial boundary routing is an independently reviewed PASS candidate pending normal controller freeze/promotion; it routes supplied H6 boundary states to the exact positive-contact interface but does not exclude contact.
+- H9 positive-contact incidence and universal H10 remain OPEN.
+- R10-07 supplies, at author-proof scope to be independently reconstructed before use, a global polynomial key `K` at terminal contact with `K != 0`, `deg_x K >= 1`, and radial order strictly below `y`, together with a triangular Euler operator below that level.
+- R10-04 supplies, at scoped author-proof level, the complete raw H10 coefficient model and a maximal-rank minor cover after removal of the bounded `J(P,-)` kernel.
+- R10-09 supplies, at scoped author-proof level, the collapsed residual moment description after H9/r-collapse.
+- R10-05 supplies, at scoped author-proof level, the stable-lattice/different criteria to be checked before any terminal use.
+
+## NEW SYNTHESIS
+
+Define the global Keller-frame derivations
+
+`partial_P = -J(Q,-)/kappa`, `partial_Q = J(P,-)/kappa`,
+
+and the weighted Euler lift
+
+`V = m P partial_P + n Q partial_Q`.
+
+The elementary target-coordinate action predicts
+
+`[partial_P,partial_Q]=0`, `[V,partial_P]=-m partial_P`, `[V,partial_Q]=-n partial_Q`.
+
+At a terminal H9 positive contact, the intended exact key relation is
+
+`A = c (y+K)`, `V(y)=-A`, hence `(V+c)y=-cK`, with `c=H/D>0`.
+
+The first high-value question is whether this global Lie-module structure turns the formal radial inverse of `V+c` into an actual polynomial operation, or equivalently produces a finite `partial_Q`-stable lattice / different obstruction. If so, the same structure may also identify the final H10 sourced moment with a trace/residue of that obstruction.
+
+## FIRST GAP
+
+No theorem currently upgrades the unique formal radial correction solving the `V+c` homological equation below `y` to a polynomial/global correction. Nor is there yet a proved identity identifying the last H10 source moment with the key/different/stable-lattice obstruction.
+
+## FALSIFIERS
+
+Any claimed mechanism must survive:
+
+- genuine polynomial automorphisms;
+- the R9-02 descended non-Keller positive-contact control;
+- rational-mate controls from the global-source lane;
+- zero-source composition controls;
+- repeated-root and coefficient-zero strata;
+- nonreduced coefficient rings;
+- the Abhyankar weight-(1,0) leading-form control;
+- the recorded counterexample showing projection before incidence is unsafe.
+
+A formal Laurent solution without membership in the original descent ring falsifies a claimed polynomial descent.
+
+## FORBIDDEN INFERENCES
+
+No support/contact/global-defect-only H9 exclusion; no projected-image-before-incidence argument; no generic-rank-to-all-fibres jump; no Laurent regularity implies source descent; no formal fractional mode implies polynomial; no bottom moment alone implies H10; no ordinary de Rham class as universal obstruction; no finite fixed `(m,n)` computation implies a universal theorem; no finite endpoint/root switch implies no finite ramification.
+
+## PRIMARY ROUTE
+
+Route A: derive the exact differential system of the global terminal key polynomial under `partial_P`, `partial_Q`, and `V`; extract leading-`x` and radial constraints; seek a strict well-founded polynomial key descent or an impossibility theorem.
+
+## FALLBACK A
+
+Route B: classify/exploit the global polynomial frame with semidirect Lie relations. Determine whether the extra terminal H9 infinity normal form forces local finiteness/completeness/linearizability of `V`, or directly forbids the terminal singularity.
+
+## FALLBACK B
+
+Route C: reconstruct the R10-05 stable-lattice/different criterion and try to build the stable `C(P)[Q]` lattice from the R10-04 raw module plus H9 denominator-removal data; identify local different length with the same key/moment obstruction if possible.
+
+## NEXT EXECUTABLE STEP
+
+Read the mandatory R10-07, R10-04, R10-09, R10-05, R10-11 and H6/U1 bridge files at their exact evidence scope. Then independently derive and persist:
+
+1. the Keller-frame and Euler Lie identities;
+2. exact formulas for `partial_P(K)`, `partial_Q(K)`, and `V(K)` from the terminal key equation;
+3. the first nontrivial compatibility identities produced by commuting `partial_P`, `partial_Q` through `(V+c)y=-cK`;
+4. an exact small symbolic checker for signs and commutators.
+
+No universal closure will be claimed unless the polynomial-descent/all-strata step is proved rather than formally suggested.
