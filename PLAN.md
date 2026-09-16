@@ -40,6 +40,11 @@ Further Fable no-go controls rule out contact-only selection, `Delta_y=0`, local
 
 ## Exact open endgame
 
+### R14-HC1 exact elimination producer
+
+Owner: `worker/r14-hc1-exact-elimination-20260916`
+Status (hc1, 16 Sep 14:44): audit cluster infrastructure, freeze the reduced-system census, and launch exact finite probes; expected end: collected reproducible outputs and scoped conclusions
+
 ### H9
 
 Prove the complete globally marked positive-contact full-source incidence scheme empty after `kappa`-saturation, uniformly over every actual corner/contact stratum. Projection before contact/elimination is unsafe and support/contact/binomial-defect data alone are insufficient.
