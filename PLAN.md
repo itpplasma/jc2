@@ -75,6 +75,9 @@ The complete marked H6/U1 -> H9 -> H10 route remains an available fallback and i
 
 ## Exact next work
 
+Owner: chris (controller), review and integration of returned worker packets.
+Status (chris, 16 Sep 20:39): freeze and independently audit boundary/Poisson, U2 continuation and cap-16 returns; integrate scoped evidence and repair graph/gate coverage in checkpoints; expected end: after reviews and local gates.
+
 1. Independently review U1's quadratic theorem, U2's nonmonic cubic theorem, and U1's cubic native-fibre no-rational-mate theorem.
 2. Attack arbitrary rank `d>=4`: trace-dual denominator removal plus highest-`p` termination, or a legal polynomial degree-reduction theorem.
 3. Continue Poisson search only in genuinely two-sided/chart-degree >=3 survivor classes; any found pair goes immediately through the native J=1/collision validator.
