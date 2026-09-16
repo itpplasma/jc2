@@ -212,8 +212,8 @@ def check_place_and_automorphisms() -> None:
         D_s = b*W-a*E
         epsilon = -(a+2)-(a*(m*E-1)-b*m*W)
         j = -(-(a+2))-b*(p+1)
-        require(j == -3 and -b*Z/E == -4, f'naive place formula rejected a={a}')
-        require(j == -b*Z/E+(m-Q(1,E))*D_s-epsilon, f'corrected place formula a={a}')
+        require(j == -3 and -Q(b*Z,E) == -4, f'naive place formula rejected a={a}')
+        require(j == -Q(b*Z,E)+(m-Q(1,E))*D_s-epsilon, f'corrected place formula a={a}')
     for n in (2,3):
         P = x+y**n
         for scale in (1,2):
