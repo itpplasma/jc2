@@ -1,0 +1,68 @@
+metadata:
+  packet: r12-10-sourceclass-saturation
+  base_main: 4e547206fa4cb54efb3dbe521851959da1bd8575
+  branch: worker/r12-10-sourceclass-saturation-20260916
+  universal_H9: OPEN
+  universal_H10: OPEN
+  evidence_level: author_proof_independent_review_pending
+  shared_graph_modified: false
+  root_graph: docs/proof-graph.yaml
+nodes:
+  R10_SOURCECLASS:
+    status: author_proof_input
+    source: ../../r10/01-h9-global-defect/005-base-change-and-nilpotent-source-audit.md
+  SPLIT_ROW_COMPLEX:
+    status: author_proof_review_candidate
+    depends_on: [R10_SOURCECLASS]
+    source: 001-split-source-and-exact-ideal-transport.md
+    statement: split exact row complex with free cokernel and arbitrary-base-change source coordinates
+  LITERAL_IDEAL_TRANSPORT:
+    status: author_proof_review_candidate
+    depends_on: [SPLIT_ROW_COMPLEX]
+    source: 001-split-source-and-exact-ideal-transport.md
+    statement: direct and canonical coefficient ideals are equal with every source mark retained
+  SCALAR_CALIBRATION:
+    status: author_proof_review_candidate
+    depends_on: [R10_SOURCECLASS]
+    source: 002-nilpotent-family-and-unit-descent-mark.md
+    statement: exact zero-source scalar family and support ideals (lambda^e)
+  ANGULAR_UNIT_MARK:
+    status: author_proof_review_candidate
+    source: 002-nilpotent-family-and-unit-descent-mark.md
+    statement: strict angular-growth bound and deg(center)>R give a unit inverse-image coefficient
+    scope: conditional growth and adapter hypotheses, not every actual H9 record
+  NILPOTENT_SATURATION_CONSUMER:
+    status: author_proof_review_candidate
+    source: 003-nilpotent-separator-saturation.md
+    statement: explicit nilpotent separator witnesses imply a literal kappa-power certificate
+  FITTING_SATURATION_CONSUMER:
+    status: author_proof_review_candidate
+    source: 004-fitting-certificate-without-minor-inversion.md
+    statement: nilpotent original minors and an augmented-minor kappa-power identity imply saturation without minor inversion
+  H9_CERTIFICATE_PRODUCER:
+    status: OPEN
+    depends_on: [LITERAL_IDEAL_TRANSPORT, NILPOTENT_SATURATION_CONSUMER]
+    statement: produce complete source-tail-image kappa-power identities for every actual globally marked positive-contact record
+  H10_CERTIFICATE_PRODUCER:
+    status: OPEN
+    depends_on: [NILPOTENT_SATURATION_CONSUMER, FITTING_SATURATION_CONSUMER]
+    statement: produce exact nilpotent-error or Fitting witnesses for the complete raw U1 source on every admissible H9 fibre
+conditional_consumers:
+  - from: H9_CERTIFICATE_PRODUCER
+    to_external_node: H9_FULL_SOURCE
+    requires_external: interface-compatible complete radial boundary coverage
+  - from: H10_CERTIFICATE_PRODUCER
+    to_external_node: H10_ALL_STRATA
+    requires_external: full raw U1 matrix, all source marks and admissible-fibre hypotheses
+blocked_inferences:
+  - source_ideal_lambda_squared_on_fixed_line_implies_universal_nonvanishing
+  - rank_of_free_source_cokernel_bounds_nilpotent_tail_order
+  - exact_unit_valued_linear_dual_is_necessary_for_nonreduced_incidence_emptiness
+  - nilpotent_lifting_consumer_supplies_its_own_universal_witness_producer
+validation:
+  sourceclass_new_assertions: 246
+  fitting_additional_assertions: 22
+  failures: 0
+  independent_review: pending
+  full_repository_gate: not_run
+  lean_gate: not_run
