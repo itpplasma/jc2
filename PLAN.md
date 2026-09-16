@@ -68,6 +68,13 @@ Highest-value routes now are:
 - global Euler-characteristic/pencil control including atypical corrections;
 - B16 fixed-source emptiness after the existing Pell/triangular reductions.
 
+### R12-07 key/Newton worker checkpoint — review pending
+
+Owner: `worker/r12-07-key-newton-descent-20260916`.
+Status (16 September 2026): limited descent and repair packet complete; universal A-DESC remains OPEN.
+
+The packet `research/general-pq-carry-20260911/r12/07-key-newton-descent/` repairs the standalone first Newton-step calculation in Fable R11-09: the row-leading formula fails on an explicit all-H polynomial family, while an actual maximal-weight-face theorem and full Laurent coefficient decoder hold. This is not an actual polynomial Keller escape counterexample. It also supplies AUTHOR PROOF of genuinely dynamic target-centering degree drops at `d=mU-1` and `d=nU-1`, including non-pure edges through the general power identity, at most two strict translation drops, and a direct contradiction for an x-independent terminal key. Note 04 extends this to the entire low-weight target group `P -> P-a, Q -> Q+h(P)`, proves its finite affine key orbit and exact degree-lowering criterion, and bounds strict descent by `floor(n/m)+2` steps. The exact stopping set can still have positive nonresonant degree; a different fully marked transformation or its full-source exclusion is missing. Fixed U1 endpoint/deck/moment transport is an additional explicit obligation. The checker passed 496 exact assertions with independent sparse Laurent arithmetic; SHA256 evidence is in the packet manifest. No H9/H10/JC2 promotion, main integration, independent mathematical review or full repository freeze gate is claimed.
+
 ## Resumed R10 source-class checkpoint
 
 The resumed source-class packet is now on `main`. It supplies a literal-ring Bézout/source-class construction and 539 exact symbolic assertions across its recorded checks. The calibration ideal `(lambda^2)` shows that nilpotent/nonreduced structure is real, so any universal saturation theorem must retain it. This is framework progress, not H9 closure.

@@ -81,6 +81,42 @@ nodes:
     status: BLOCKED
     depends_on: [INVERSE_THEOREM]
     statement: kernel-checked unrestricted JC2 with no hidden H9/H10/globalization axiom
+  R12_07_NEWTON_FACE_REPAIR:
+    status: negative_control_plus_author_proof_repair
+    source: research/general-pq-carry-20260911/r12/07-key-newton-descent/01-newton-face-repair.md
+    checker: research/general-pq-carry-20260911/r12/07-key-newton-descent/check_key_newton_descent.py
+    statement: standalone R11-09 row-leading coefficient calculation fails; actual maximal-weight face and all-row Laurent decoder are exact
+    scope: arbitrary polynomial in the displayed chart; no actual polynomial Keller escape counterexample is asserted
+  R12_07_DYNAMIC_CENTERING:
+    status: author_proof_review_candidate
+    depends_on: [KEY_SYSTEM, KELLER_LIE_FRAME]
+    source: research/general-pq-carry-20260911/r12/07-key-newton-descent/02-dynamic-centering-and-base.md
+    checker: research/general-pq-carry-20260911/r12/07-key-newton-descent/check_key_newton_descent.py
+    statement: target translations strictly lower key degree at d=mU-1 or d=nU-1 on the general leading-key interface; at most two strict drops
+    scope: full polynomial Keller equation and displayed terminal chart; additional fixed U1 labels require verified transport
+    exceptional_sector: resonant pivots include non-pure edges via the leading power identity
+  R12_07_KEY_BASE:
+    status: author_proof_review_candidate
+    depends_on: [KELLER_LIE_FRAME]
+    source: research/general-pq-carry-20260911/r12/07-key-newton-descent/02-dynamic-centering-and-base.md
+    checker: research/general-pq-carry-20260911/r12/07-key-newton-descent/check_key_newton_descent.py
+    statement: an x-independent terminal key of strict radial order below y contradicts the full polynomial Keller equation
+  R12_07_LOW_WEIGHT_SHEAR_DESCENT:
+    status: author_proof_review_candidate
+    depends_on: [KEY_SYSTEM, R12_07_DYNAMIC_CENTERING, R12_07_KEY_BASE]
+    source: research/general-pq-carry-20260911/r12/07-key-newton-descent/04-low-weight-shear-descent.md
+    checker: research/general-pq-carry-20260911/r12/07-key-newton-descent/check_key_newton_descent.py
+    statement: low-weight target group has an explicit finite affine key orbit and exhaustive degree-lowering criterion with at most floor(n/m)+2 strict steps
+    pivot_set: ell in {n*dT} union {j*m*dT for 1<=j<=floor(n/m)+1}
+    scope: complete original polynomial source and displayed terminal chart; all-edge leading rigidity; fixed U1 labels still need transport
+  A_DESC:
+    status: OPEN
+    depends_on: [KEY_SYSTEM, R12_07_NEWTON_FACE_REPAIR, R12_07_LOW_WEIGHT_SHEAR_DESCENT]
+    source: research/general-pq-carry-20260911/r12/07-key-newton-descent/00-working-packet.md
+    statement: every hypothetical terminal state admits a legal fully marked well-founded descent ending in an impossible base
+    first_gap: positive-degree key outside the complete low-weight target pivot set needs a different legal transformation or a full-source exclusion
+    additional_gap: transport every fixed U1 endpoint, deck and moment label
+    evidence: 496 exact packet assertions PASS; independent mathematical review and full repository integration gate pending
 
 candidate_bypass_edges:
   - from: STABLE_LATTICE_BRIDGE
@@ -114,6 +150,17 @@ blocked_inferences:
   - id: reduced_fibre_reasoning_for_sourceclass
     status: INVALID
     reason: nilpotent calibration has source ideal (lambda^2)
+  - id: fable_nonmaximal_row_leading_coefficient_formula
+    status: REFUTED_AT_STANDALONE_ALGEBRAIC_SCOPE
+    reason: f_H=x*(xy-1)^H+x^3*y*(xy-1)^(2H) has valuation zero and no alleged row-leading partner; use the actual maximal face
+    source: research/general-pq-carry-20260911/r12/07-key-newton-descent/01-newton-face-repair.md
+  - id: intrinsic_different_strict_descent_under_full_isomorphism
+    status: INVALID
+    reason: corresponding integral closures, different modules and intrinsic lengths are isomorphic; changing a subset or lattice requires a new theorem
+    source: research/general-pq-carry-20260911/r12/07-key-newton-descent/03-invariant-and-legality-audit.md
+  - id: centering_termination_is_universal_A_DESC
+    status: INVALID_WITHOUT_NONRESONANT_PRODUCER
+    reason: the exact degree-minimal stopping set for the low-weight group can have positive nonresonant degree and is not the impossible base
 
 critical_paths:
   canonical:
