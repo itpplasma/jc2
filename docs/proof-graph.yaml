@@ -73,6 +73,11 @@ nodes:
   B16:
     status: OPEN
     statement: uniform emptiness of the actual fixed-source B16 fibres in both m0=0 and m0!=0 sectors
+  R14_HC1:
+    status: OPEN
+    source: research/general-pq-carry-20260911/r14/hc1-exact-elimination
+    statement: high-compute producer packet for exact fixed-P native mate reductions, X2 rational-plane polynomialization controls, and reproducible cluster execution
+    boundary: finite fixed systems and controls only; no unrestricted JC2 or complete H6 coverage is inferred
   INVERSE_THEOREM:
     status: BLOCKED
     depends_on: [H9_FULL_SOURCE, H10_ALL_STRATA]
