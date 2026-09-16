@@ -119,3 +119,18 @@ Current `main` was refreshed and remains `a193e0c5d630d84994d939c7e5daba4eb49150
 The structural audit has now independently reconstructed the exact scope of: R10-07 key/Euler triangularity; R10-04 CMW kernel compression; R10-09 all-m moment reduction; R10-05 integral different and stable-lattice criteria; and R10-11's three-layer no-go/replacement. Their universal terminal claims remain open at the evidence levels recorded on main.
 
 **Next executable mathematical target:** read the late R9-05 Euler/deformation/Davenport-Zannier notes `18,19,21,22,24`, then derive the exact global Lie/key identities and the top-`x` coefficient theorem. Before any checker execution, persist the algebraic predictions: (i) the semidirect commutators; (ii) the two commuted homological equations for `partial_P K` and `partial_Q K`; (iii) a polynomial Hamiltonian-potential normal form for `V`; and (iv) the predicted top-`x` logarithmic identity `(d+1) k_d f_p' = p k_d' f_p` for every `V`-eigenpolynomial `F=f_p(y)x^p+...`. A strict H9 descent conclusion will be attempted only after combining this with the actual H6 successor/root arithmetic.
+
+## CHUNK 4 — 2026-09-16
+
+**FOLLOW THROUGH**
+
+Current `main` was refreshed and remains `a193e0c5d630d84994d939c7e5daba4eb4915003`. R10-07 remains at `996d2f389c5402b68abb9303585a8d0e78be48e0`, R10-09 at `2ed32e2803ff509817a9f8f65576061c9e96583d`, and the independently reviewed radial-boundary branch R10-03 remains at `2cc0e5a0c9a15337505cf1fc390b3c65cc76212e`. No moved sibling changes the present target.
+
+R11 has now persisted two new exact author-level structures: the global Lie/key leading-`x` rigidity in `01-global-lie-algebra.md`, and the identity in `06-h10-moment-key-identification.md` expressing every collapsed H10 moment as a residue of the SAME weighted-Euler one-form whose global polynomial potential differentiates to the H9 key.
+
+**Next executable mathematical target:**
+
+1. locate and reconstruct the literal collapsed `s,w` coordinate formulas defining `M,T_0,C_0=w/M-T_0/M^2`;
+2. substitute the global Euler-potential residue formula into the `I_1'=-kappa C_0` equation, retaining every homogeneous moment constant and exact inverse-source mark, to test whether H10 compatibility forces `K=0` or exhibits a concrete surviving marked mode;
+3. in parallel, sharpen the H9 leading-`x` theorem with the audited H6 arithmetic: if `d_K=deg_x K` and `d_T=gcd(U,V)`, prove the exact consequence `alpha=U/d_T | d_K+1`, and in the audited `alpha>1` or active-gcd `g>1` sector identify the top key coefficient as a pure power of `y`;
+4. if the residue-key implication fails, record the falsifier immediately and PIVOT to the stable-lattice/different construction rather than weakening the terminal target.
