@@ -42,6 +42,7 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 21 | `nu(f)>=nu_1(f)` for the monomial truncation `nu_1`; the monomial exclusion does NOT propagate up the key-polynomial tower (exact fixture) | `09` |
 | 22 | **B16, `m0=0` sector:** R10-06's three-equation cover system with six marks collapses to ONE divisibility in TWO polynomials `(N,Cbar)`; all six marks and three of the four degrees become automatic; the fibre is overdetermined by exactly 3, uniformly in `d` | `10` |
 | 23 | Second B16 reduction: `N` is eliminated, the condition becomes `U \| (1+G+z)(1+G-z)` with `G=((z^2-1)^3/128)Cbar^2`, and the factorisation `U=U_+U_-` gives the extremal-abc shape `U_+S_+ - U_-S_- = 2z` | `10` |
+| 24 | Third B16 reduction (`kappa` form): with `kappa=(z^2-1)Cbar/8`, `Q=kappa^2`, the ENTIRE `m0=0` sector is "`Psi=(z^2-1)Q^2+4Q-4` has a divisor of degree `4d-2` whose deviation from `(z^2-1)Q+2` is even", and `(z^2-1)Psi=[(z^2-1)Q+2]^2-(2z)^2` | `10` |
 
 ## 3. What is REFUTED (do not retry)
 
@@ -144,7 +145,12 @@ degree `2d-2` with `N(1)=5/2` and `Cbar in C[z]` of degree `2d-4` have
 defect is only 3, no counting or degree argument can close it; the proof must
 use the structure of the divisibility. The `m0 != 0` sector is untouched here.
 
-**(B16 continuation).** `10` Remark 4.2 gives the Bezout shape
+**(B16 continuation).** By `10` Theorem 5.1 the sector is now a single
+parity-constrained factorisation problem for one explicit polynomial `Psi` built
+from one unknown `kappa`. The strictly smaller, fully concrete sub-case is
+`kappa` even or odd, where `A(-z)=B(z)`, `AB` is even, and the parity condition
+becomes a symmetry constraint on the chosen divisor. Also, `10` Remark 4.2 gives
+the Bezout shape
 `U_+ S_+ - U_- S_- = 2z` with both products of degree `4d-2`: the same
 extremal-abc structure that `04` Theorem 1.1 identified on the H9 side. Try the
 Mason-Stothers/Wronskian machinery there; the Wronskian is computed exactly,

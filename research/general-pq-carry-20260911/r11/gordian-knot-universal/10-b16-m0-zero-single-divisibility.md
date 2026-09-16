@@ -183,10 +183,68 @@ lc(W) = 2(4d-3) lc(G) != 0,                                           (15)
 so `W` never vanishes and the Mason-Stothers/Wronskian machinery is available on
 (12) without a degeneracy case. This is the concrete continuation point.
 
+## 5. Third reduction: everything is a parity-constrained divisor of ONE polynomial
+
+Set
+```
+kappa(z) := (z^2-1) Cbar(z) / 8,     Q := kappa^2,                     (16)
+```
+so `kappa in C[z]` has degree `2d-2` and is divisible by `z^2-1`, and
+```
+G = (z^2-1) Q / 2.                                                    (17)
+```
+
+**Theorem 5.1 (kappa form).** With `A=1+z+G`, `B=1-z+G` as in section 4,
+```
+2A = (z^2-1)Q + 2(1+z),     2B = (z^2-1)Q + 2(1-z),                   (18)
+A = (z+1) Ahat,  2 Ahat = (z-1)Q + 2;
+B = (z-1) Bhat,  2 Bhat = (z+1)Q - 2;                                 (19)
+4 Ahat Bhat = Psi := (z^2-1) Q^2 + 4 Q - 4,   deg Psi = 8d-6;         (20)
+(z^2-1) Psi = 4 A B = [(z^2-1)Q+2]^2 - 4 z^2.                         (21)
+```
+Put `D := 4U`. Then the entire `m0=0` sector is equivalent to:
+```
+find kappa in C[z] with deg kappa = 2d-2 and (z^2-1) | kappa, and a
+divisor D of Psi with deg D = 4d-2, such that
+  (i)   D - (z^2-1)Q - 2  is EVEN in z  (it equals 2T);
+  (ii)  D(+-1) = 4;
+  (iii) N := (T-z^2)/(1-z^2) satisfies N(1) = 5/2, i.e. T'(1) = -3/2
+        in the variable s = z^2.                                      (22)
+```
+
+*Proof.* (17) is (16) substituted into `G=((z^2-1)^3/128)Cbar^2`. (18) is then
+immediate, and (19) follows because `G` is divisible by `(z^2-1)^3`, so
+`A=(1+z)+(z+1)^3(z-1)^3Cbar^2/128` has `(z+1)` as an exact factor, and likewise
+for `B`. Multiplying the two lines of (19) gives (20); multiplying (18) gives
+(21). For the equivalence: `4U = 2+2T+(z^2-1)Q` by (7) and (17), which is (i);
+`U(+-1)=1` is (ii); `U | (1+G)^2-z^2 = AB` by (9), and since `U(+-1)=1` makes `U`
+coprime to `z^2-1`, this is `U | Ahat Bhat`, i.e. `D | Psi` up to the constant 4;
+(iii) is Theorem 4.1(b). QED
+
+**Remark 5.2 (what this buys).** The `m0=0` sector is now: *one* polynomial
+`Psi`, built from *one* unknown `kappa` by the explicit formula (20), must admit
+a divisor of exactly half its degree plus one, whose deviation from
+`(z^2-1)kappa^2+2` is an even polynomial. There is no longer any trace of
+`U,V,M,L,Cbar,N` as separate unknowns, nor of the six marks: everything is `kappa`
+plus a parity-constrained factorisation of `Psi`. Two further observations:
+
+- By (21), `Psi` is, up to the factor `z^2-1`, a difference of a square and
+  `4z^2`: `(z^2-1)Psi = [(z^2-1)Q+2]^2-(2z)^2`. So the factorisation being
+  sought is a factorisation of a difference of two squares whose "gap" is the
+  fixed quantity `2z`. This is again the extremal shape of `04`.
+- The reflection `z |-> -z` sends `(kappa, A, B)` to `(kappa(-z), B, A)`; so if
+  `kappa` is even or odd then `A(-z)=B(z)`, `AB` is even, and the parity
+  condition (i) becomes a genuine symmetry constraint on the chosen divisor.
+  That sub-case is a concrete, strictly smaller target.
+
+**No exclusion is claimed here.** Theorem 5.1 is a reformulation; the emptiness
+statement for `d>=7` (the range still unsupported in `docs/b16-proof`) is
+untouched.
+
 ## First gap
 
 Emptiness of (1)-(3), equivalently of (10)-(11), for every `d>=5`. This file
-only reformulates; it excludes nothing. The concrete new handle is (12). In particular it does NOT settle any of the strata that R10-06 leaves
+only reformulates; it excludes nothing. The concrete new handles are (12) and the kappa form (22). In particular it does NOT settle any of the strata that R10-06 leaves
 open (simple nonbranch, repeated, ramified `z=0`), nor the `m0 != 0` sector.
 
 ## Controls
@@ -209,4 +267,4 @@ equivalence on explicit random `(N,Cbar)` at small `d` by reconstructing
 `U,V,M` and checking P1,P2,P3 as polynomial identities; and prints the
 parameter count `4d-5` versus `4d-2`; and verifies Theorem 4.1, including
 `U | T^2-z^2  <=>  U | (1+G)^2-z^2` and the Bezout identity (12) on explicit
-data.
+data; and verifies Theorem 5.1's identities (17)-(21).

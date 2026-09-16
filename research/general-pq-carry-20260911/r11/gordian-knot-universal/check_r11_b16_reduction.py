@@ -173,6 +173,33 @@ for dd, Cc in [(5, [2, -1, 3, 1, 1, -2, 4]), (6, [1, 1, -1, 2, 3, 1, -2, 1, 5])]
           and sp.simplify(sp.LC(sp.Poly(Wp, z)) - 2*(4*dd - 3)*sp.LC(sp.Poly(Gp, z))) == 0)
     report(ok, 'P8c deg W = 4d-2 and lc(W)=2(4d-3)lc(G) at d=%d' % dd)
 
+# ---- P9: Theorem 5.1, the kappa form ----------------------------------------
+ok9 = True
+for dd, Cc in [(5, [2, -1, 3, 1, 1, -2, 4]), (6, [1, 1, -1, 2, 3, 1, -2, 1, 5]),
+               (7, [1, -1, 2, 1, -1, 2, 1, -1, 2, 1, 3])]:
+    Cbar = sum(sp.Rational(ci)*z**i for i, ci in enumerate(Cc))
+    kap = sp.expand((z**2 - 1)*Cbar/8)
+    Qp = sp.expand(kap**2)
+    Gp = sp.expand(((z**2 - 1)**3/128)*Cbar**2)
+    checks = []
+    checks.append(sp.simplify(sp.expand(Gp - (z**2 - 1)*Qp/2)) == 0)    # (17)
+    Ap, Bp = sp.expand(1 + z + Gp), sp.expand(1 - z + Gp)
+    checks.append(sp.simplify(sp.expand(2*Ap - ((z**2 - 1)*Qp + 2*(1 + z)))) == 0)
+    checks.append(sp.simplify(sp.expand(2*Bp - ((z**2 - 1)*Qp + 2*(1 - z)))) == 0)
+    Ah = sp.cancel(Ap/(z + 1)); Bh = sp.cancel(Bp/(z - 1))              # (19)
+    checks.append(sp.simplify(sp.expand(2*Ah - ((z - 1)*Qp + 2))) == 0)
+    checks.append(sp.simplify(sp.expand(2*Bh - ((z + 1)*Qp - 2))) == 0)
+    Psi = sp.expand((z**2 - 1)*Qp**2 + 4*Qp - 4)                        # (20)
+    checks.append(sp.simplify(sp.expand(4*Ah*Bh - Psi)) == 0)
+    checks.append(sp.degree(Psi, z) == 8*dd - 6)
+    checks.append(sp.simplify(sp.expand((z**2 - 1)*Psi
+                                        - (((z**2 - 1)*Qp + 2)**2 - 4*z**2))) == 0)
+    checks.append(sp.degree(kap, z) == 2*dd - 2
+                  and sp.simplify(sp.rem(kap, z**2 - 1, z)) == 0)
+    ok9 = ok9 and all(checks)
+report(ok9, 'P9 Theorem 5.1: (17)-(21) hold, deg Psi=8d-6, (z^2-1)|kappa, '
+            'deg kappa=2d-2, at d=5,6,7')
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact reformulation regressions for R11-10; B16 is NOT proved, '
       'no stratum is excluded, the m0!=0 sector is untouched.')
