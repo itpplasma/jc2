@@ -1,101 +1,63 @@
 # R16-C0 hostile terminal referee
 
-Date: 2026-09-16. Checkpoint 5: live-head delta after checkpoint 4 `79376eb3c19144b9d9dd09cc75a1472a4f031cdc`.
+Date: 2026-09-16. Checkpoint 6: delta from checkpoint 5 `ed6cd17554350afa3a66f7656801daa6dca8134a`.
 Assigned branch: `worker/r16-c0-terminal-referee-20260916`.
 Base main: `9da00616268507be84b6c548bdf1ef222c43dde5`, rechecked unchanged.
 
 ## Terminal contract and verdict
 
-PROOF requires arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, an explicit polynomial inverse `A,B in C[U,V]`, and all four identities `A(P,Q)=x`, `B(P,Q)=y`, `P(A,B)=U`, `Q(A,B)=V`. COUNTEREXAMPLE requires explicit characteristic-zero polynomial `P,Q`, exact constant nonzero Jacobian and independently verified noninvertibility. No newly inspected branch satisfies either contract.
+PROOF requires arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, polynomial inverse coordinates `A,B in C[U,V]`, and all four identities `A(P,Q)=x`, `B(P,Q)=y`, `P(A,B)=U`, `Q(A,B)=V`. COUNTEREXAMPLE requires explicit characteristic-zero polynomial `P,Q`, exact constant nonzero Jacobian and independently verified noninvertibility. No currently published producer satisfies either contract.
 
 Each result below has exactly one review label from INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN.
 
-## Material new publications after checkpoint-4 snapshot S4
+## Exact live delta
 
-The previous checkpoint observed U4 at `7056c97c...`, G1 at `357517d...`, D1 at `fd55d121...`, X3 at `e33a98e...`, HC3 at provenance-only `7dd4d89...`, and P3 at `de4a0f96...`. Current live heads are substantially later: U4 `1ebfd33a349ff72424da97fc1e1c649aa0a4978b`, G1 `908d3567363fadc37e9be13c14e543e670de2ed4`, D1 `5b7b9fd751bc5ed1e337c76055edc844dc4a9b17`, X3 `afd41f02a629375e468125df7761e73b6d20ce49`, HC3 `53d9a4fee3f39b298fac675f56ae61234c56ea70`, and P3 `f3e71f95fe54acf27819e0e3b28585dfc9275492`. U3 remains `e7eb4cdb...`.
+The requested R16 heads were refreshed. Since checkpoint 5, only `worker/r16-u3-universal-descent-20260916` changed: `e7eb4cdb0dbf55b4b3d97c112f8ac70c8888a803 -> 4124e21cec7d236416f79dc260760e45a7baed4d`. The compare is one commit and one added file, `research/general-pq-carry-20260911/r16/u3-universal-descent/03-legal-descent.md` (blob `23821ae2d6779528acfba14dfef8e376a581f580`). U4, G1, D1, X3, HC3 and P3 are unchanged from checkpoint 5; R15-U2 and the two requested one-shot heads are also unchanged. Supporting R15 P1/P2/X1, R14 X2 and HC2 pins therefore need no new mathematical audit in this checkpoint.
 
-### G1
+## New U3 result
 
-INDEPENDENT-PASS: the arbitrary actual-end coefficient calculation in `03-arbitrary-end-and-complete-fe-consumer.md`. With a true uniformizer `x=t^-a`, `P(t^-a,Y)=p` and `Q=q0+q_e t^e+...`, the exact equations are
+INDEPENDENT-PASS: positive-weight target cancellation has a single ordinary-degree termination invariant.
 
-    P_y Y_p=1,
-    Q_t=kappa*a*t^(-a-1)Y_p,
+Let `omega=(a,b)` with `a,b>0`. For a non-affine polynomial Keller pair, if
 
-hence `ord_t(P_y)=-a-e`, `ord_t(Y_p)=a+e`, and `[t^(a+e)]Y_p=e q_e/(kappa a)`. This retains actual finite-Q ramification and does not substitute projection multiplicity.
+    in_omega(Q)=c in_omega(P)^m,  c in C*, m>=1,
 
-CONDITIONAL: the complete FE-to-four-inverse consumer. Geometric generic integrality and Riemann-Hurwitz give
+then the same legal triangular target operation satisfies
 
-    sum_finite(e_v-1)=n+r+2g-2.
+    deg(Q-c P^m)<deg(Q)
 
-Under FE, `n=1,r=1,g=0`. Original field equality is then converted to polynomial inverse coordinates by actual-plane denominator cancellation; all four identities are proved separately. Unramified finite holes are not counted away before inverse assembly.
+in ordinary total degree. The symmetric statement holds after exchanging the coordinates.
 
-NEGATIVE-CONTROL: the new polynomial-jet and formal-completion families. For arbitrary finite base thickenings there are genuine polynomials matching `J=1` to that finite order while retaining ramified end index `e`; no single global polynomial Keller mate results. Finite truncation and coherent completion are not polynomiality.
+The decisive proof was independently reconstructed rather than accepted from the commit message:
 
-OPEN: universal FE remains unproved.
+1. On an open cone of the common Newton normal fan, the two initial forms are monomials with exponent vectors `v,w`. If `det(v,w)!=0`, their bracket is the unique top-weight Jacobian term. Since the full Jacobian is a nonzero constant and the weight is strictly positive, this forces `v+w=(1,1)`. Choosing an unequal positive weight in that cone makes the original pair triangular in the coordinate axes. In that case any available power cancellation is exactly the ordinary leading triangular cancellation and lowers total degree.
+2. Otherwise `det(v,w)=0` in every open cone. The ratio of the two positive support functions is constant on each cone and, by continuity across adjacent walls, constant on the whole positive quadrant. The hypothesized power relation fixes this ratio to the integer `m`, including at total weight `(1,1)`.
+3. If the leading Jacobian on a wall were nonzero, `M+N=a+b`; with `a<=b`, one coordinate must then be linear in `x` and the other of the form `beta*y+f(x)`, again the triangular case. Hence outside the triangular case every wall has `J(A,B)=0` for its leading forms of weights `M,mM`.
+4. Weighted Euler plus `J(A,B)=0` gives `A dB=m B dA`, hence `B=c_omega A^m` with `c_omega in C*`. Shared vertex coefficients propagate the same constant across adjacent fan cones. Therefore `in_total(Q)=c in_total(P)^m`, and subtracting `cP^m` strictly lowers ordinary degree.
 
-### D1
+This theorem removes the earlier termination concern for a sequence of target-only cancellations that may use different strictly positive weights: `deg(P)+deg(Q)` is a common strictly decreasing positive integer. It does NOT supply such a cancellation for every pair, does NOT apply to signed weights, and does NOT control nonlinear source automorphisms inserted between steps.
 
-NEGATIVE-CONTROL: the inverse-different-to-P1-principal-part producer is definitively false locally because `O^vee dQ=O dt` at `Q-a=t^e`.
+EXACT-COMPUTATION: an independent symbolic sweep generated 20 exact tame polynomial automorphism pairs by three elementary triangular compositions, tested every positive weight `(a,b)` with `1<=a,b<=4`, and found 207 exact initial-form power relations. Every non-affine relation lowered ordinary total degree after the prescribed target subtraction; zero violations occurred. This is regression evidence only; the all-weight result is the fan argument above. No producer checker, full repository gate or formal kernel build was run.
 
-INDEPENDENT-PASS: the no-finite-full-rank-stable-lattice theorem at a ramified local place; repeated normalized derivatives have valuations tending to `-infinity`.
+NEGATIVE-CONTROL: strict positivity is essential. The genuine Keller pair recorded by U3, `P=y+x^2`, `Q=x+P^2`, admits a signed-weight cancellation that improves that signed weight while increasing ordinary degree. Thus PW must not be extended to signed weights or arbitrary rational valuations.
 
-OPEN: the global implication `delta(B) subset B`, or an equivalent intrinsic finite full-rank stable lattice for the actual finite `K[Q]` normalization, remains unproved. The new note 03 supplies only the conditional zero-different/FE/four-inverse consumer.
-
-### P3
-
-The full current actual-source note and handoff were read, resolving the checkpoint-4 author-scope reservation.
-
-INDEPENDENT-PASS: tangent-exit lemma. Conditional on an actual Keller map containing a suitable nonlinear finite-image component `E`, a tangent target-coordinate choice forces a positive finite-contracted neighboring attachment in the adapted SNC resolution; its excess `a-m=1` persists under the required node blowups. Local etaleness therefore cannot exclude such attachments.
-
-INDEPENDENT-PASS: finite-cluster maximum principle. For a connected finite-contracted cluster with all self-intersections at most `-2` and external finite-image neighbors satisfying `a=m`,
-
-    M(b-1)=(-2-B_i^2+o_i+c_i)_i.
-
-Negative definiteness forces every integral `b_i<=0`; a positive exit requires a `(-1)` curve under these hypotheses.
-
-INDEPENDENT-PASS: original-normalization class-group basis. If `Y` is the finite normalization in the ORIGINAL field and `U=A2` is its open Keller source, the missing prime divisors freely generate `Cl(Y)`. The proof uses both `Cl(A2)=0` and `O(A2)^*=C*`; the localized P3 model fails precisely through a nonconstant unit/principal missing divisor.
-
-NEGATIVE-CONTROL: the exact finite-image model remains only a localized/cylindrical source with explicit affine poles in attempted plane coordinates.
-
-OPEN: no global contradiction excludes every relevant actual-plane attachment, and no exhaustion theorem shows every hypothetical nonautomorphism supplies a selected P2 configuration. P2's selected finite-image and `c_E>=2` guards remain mandatory.
-
-### X3 and HC3
-
-INDEPENDENT-PASS: X3 now proves for every actual `B_2` bracket-one pair that its negative depths have gcd greater than one. This independently agrees with U4 and is not limited to bottom `(2,3)`.
-
-INDEPENDENT-PASS: X3's decoder/nonproper-end argument forces both coordinate restrictions on both `q=0` lines to have `r`-degree at least two; hence both negative depths are at least four. After legal equal-depth cancellation and the gcd theorem, the first distinct surviving negative depths are `(4,6)`.
-
-INDEPENDENT-PASS: at minima `(4,6)`, the smallest possible common-root degree is six and the root is forced, up to scale, to
-
-    h=w(w-1)(2w-1)^4,
-    v=2w(w-1)(2w-1),
-
-with an additional forced divisibility on the next negative coefficient. Higher root degrees and the coupled middle rows remain.
-
-EXACT-COMPUTATION: X3 exports the complete remaining eight-row first-root system. It is unsolved and supplies no bracket-one pair.
-
-INDEPENDENT-PASS: HC3's exact triangular lower-row arguments exclude the named coprime negative-depth families `(2,3)`, `(3,4)` and `(3,5)` without coefficient-degree caps.
-
-DUPLICATE: HC3's `(4,5)` six-row residual is no longer a live construction frontier. The stronger X3/U4 theorem excludes every actual `(4,5)` pair because the negative depths are coprime. Its algebra and bounded `-48` certificate remain valid calculations.
-
-OPEN: positive-end JD is still not proved. The negative gcd theorem must not be relabeled as positive Jung divisibility. Composite noncoprime negative depths, beginning with `(4,6)`, remain.
-
-## Requested cross-lane compositions
+## Requested cross-lane compositions after PW
 
 | Composition | Label | Current blocker |
 |---|---|---|
-| U3 static coverage + U4 positive JD + fixed-`B_2` termination -> JC2 | OPEN | Universal static plane-to-fixed-`B_2` coverage and positive JD are both missing. No additional changing-source invariant is required for this static route. |
-| Iterative U3/U4 changing-source descent -> JC2 | OPEN | Universal legal iterative coverage and a common well-founded invariant are missing. |
-| G1 FE + P1 componentwise data -> degree one -> four inverses | OPEN | FE itself is missing; P1 finite-`P` residue-field control is not finite-`Q` unramifiedness. |
-| D1 zero different -> degree one -> four inverses | OPEN | The global finite-normalization stability theorem is missing. |
-| P3 attachment exclusion + guarded P2 dictionary -> degree one | OPEN | Universal actual-plane attachment impossibility and guarded configuration exhaustion are missing. |
-| HC3 residual obstruction + U4 induction -> universal surface no-pair | OPEN | Coprime negative depths are closed, but positive JD and composite noncoprime residual regimes remain. JD is not imposed as a redundant premise on HC3. |
-| X3 actual pair + X2 decoder -> explicit plane counterexample | OPEN | Decoder passes; no actual bracket-one surface pair has been produced. |
+| U3 static coverage + U4 positive JD + fixed-`B_2` termination -> JC2 | OPEN | Universal static plane-to-fixed-`B_2` coverage and positive JD are still both missing. PW is not needed for fixed-surface termination. |
+| Iterative target-only positive-weight descent -> JC2 | OPEN | PW now supplies strict termination by ordinary degree. The remaining missing premise is a legal positive-weight power cancellation for every nonterminal arbitrary plane Keller pair. |
+| Iterative descent that changes source coordinates -> JC2 | OPEN | PW does not control nonlinear source moves; universal legal coverage plus a source-change-compatible well-founded invariant remain missing. |
+| G1 finite-end + P1 componentwise data -> degree one -> four inverses | OPEN | Unchanged: universal finite-end unramifiedness is missing. |
+| D1 zero different -> degree one -> four inverses | OPEN | Unchanged: global finite-normalization stability / zero different is missing. |
+| P3 attachment exclusion + guarded P2 dictionary -> degree one | OPEN | Unchanged: universal actual-plane attachment impossibility and guarded configuration exhaustion are missing. |
+| HC3 residual obstruction + U4 induction -> universal surface no-pair | OPEN | Unchanged: positive JD and composite noncoprime residual regimes remain. JD is an output target, not a redundant premise on HC3. |
+| X3 actual bracket-one pair + X2 decoder -> explicit plane counterexample | OPEN | Unchanged: no actual bracket-one surface pair exists in the published packet. |
 
-## Execution and provenance limits
+## Scope and execution limits
 
-Checkpoint 4 already records 3,231 scoped independent referee assertions. This checkpoint is a written hostile audit of the later published exact proofs and systems; it does not claim a new full replay of producer checkers, a repository-wide gate, or a Lean/kernel build. Exact X1, P1, P2 and R14-X2 inputs were re-read where the new claims depended on them. R15-U2 and both requested one-shot heads remained unchanged. Main and sibling branches were not written.
+All other requested producer and support heads match checkpoint 5 exactly. No unchanged theorem was re-promoted. No rational source change was treated as a polynomial automorphism, no fixed weight was treated as universal coverage, no common power was treated as a coordinate, no finite search was promoted to polynomiality, and no inverse consumer was used without all four identities.
 
-There is substantive progress on the negative end and on the conditional FE/D1 endgame, but no terminal premise has closed: positive JD, universal FE, global stable normalization, universal P3 attachment exclusion/configuration coverage, and an actual X3 bracket-one pair are all still absent.
+The new U3 theorem is meaningful because it removes one termination blocker for positive-weight target-only descent. It does not prove the missing universal move or any terminal JC2 premise.
 
 OPEN

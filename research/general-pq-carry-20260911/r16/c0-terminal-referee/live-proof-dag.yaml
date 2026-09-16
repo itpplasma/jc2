@@ -1,9 +1,9 @@
 metadata:
-  checkpoint: 5
+  checkpoint: 6
   date: '2026-09-16'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: 79376eb3c19144b9d9dd09cc75a1472a4f031cdc
+  previous_checkpoint: ed6cd17554350afa3a66f7656801daa6dca8134a
   base_main: 9da00616268507be84b6c548bdf1ef222c43dde5
   terminal_verdict: OPEN
   terminal_success: false
@@ -18,9 +18,12 @@ nodes:
   U3_TWO_ENDED_ROWS: {label: INDEPENDENT-PASS, review: R06, scope: 'Literal B2 full rows and endpoint determinants.'}
   U3_TRINOMIAL: {label: INDEPENDENT-PASS, review: R19, scope: 'No simple nonzero root iff a nonzero trinomial is a binomial square.'}
   U3_TR_FACE_APPLICATION: {label: CONDITIONAL, review: R19, scope: 'Only literal pre-parameter faces satisfying the actual-source graph hypotheses.'}
+  U3_POSITIVE_WEIGHT_DEGREE_DESCENT: {label: INDEPENDENT-PASS, review: R25, scope: 'For an actual plane Keller pair, any target-only cancellation coming from a strictly positive weight power relation lowers ordinary total degree with the same coefficient.'}
+  U3_POSITIVE_WEIGHT_REGRESSION: {label: EXACT-COMPUTATION, review: R25, scope: 'Independent exact sweep: 20 tame automorphism controls, weights 1..4, 207 successful power relations, zero degree-descent violations.'}
   U3_STATIC_PLANE_COVERAGE: {label: OPEN, scope: 'Every arbitrary plane counterexample legally enters one fixed B2 producer or another proved excluded static family.'}
-  UNIVERSAL_PLANE_MOVE: {label: OPEN, scope: 'A legal decreasing move for every nonterminal arbitrary plane pair in an iterative route.'}
-  CHANGING_SOURCE_INVARIANT: {label: OPEN, scope: 'Common well-founded invariant for an iterative route that changes sources or weights.'}
+  UNIVERSAL_POSITIVE_WEIGHT_TARGET_MOVE: {label: OPEN, scope: 'For every nonterminal arbitrary plane Keller pair, produce a legal target power cancellation in some strictly positive weight.'}
+  UNIVERSAL_SOURCE_CHANGING_MOVE: {label: OPEN, scope: 'A legal move for every nonterminal arbitrary plane pair when nonlinear source transformations are permitted.'}
+  CHANGING_SOURCE_INVARIANT: {label: OPEN, scope: 'Common well-founded invariant only for an iterative route that actually changes source coordinates; U3 PW removes the need for a separate invariant when only the positive weight changes.'}
 
   X1_HALFSPACE: {label: INDEPENDENT-PASS, review: R17, scope: 'Both weight signs occur in each actual B_n Darboux coordinate.'}
   U4_NEGATIVE_END: {label: INDEPENDENT-PASS, review: R18, scope: 'Exact algebraic reciprocal theorem, negative gcd>1, prime-depth exclusion and polynomial N2 certificate.'}
@@ -72,12 +75,13 @@ nodes:
   PREPARAMETER_EXCLUSION: {label: INDEPENDENT-PASS, review: R16, scope: 'Simple constant pre-parameter root with all actual-chart guards.'}
   DEGREE_ONE: {label: OPEN, scope: 'Produce original generic degree one for arbitrary polynomial Keller input.'}
   FOUR_INVERSES: {label: INDEPENDENT-PASS, review: R14, scope: 'Given original degree one, denominator cancellation constructs polynomial A,B and all four identities.'}
-  EXACT_REGRESSIONS: {label: EXACT-COMPUTATION, scope: 'Checkpoint 4 records 3231 scoped referee assertions; checkpoint 5 adds written proof audit, not a new full regression run.'}
+  EXACT_REGRESSIONS: {label: EXACT-COMPUTATION, scope: 'Checkpoint 4 records 3231 scoped referee assertions; checkpoint 6 adds a separate 207-relation positive-weight exact sweep and written proof audit.'}
   JC2: {label: OPEN, scope: 'Arbitrary complex polynomial Keller input plus polynomial inverse and all four identities.'}
   JC2_COUNTEREXAMPLE: {label: OPEN, scope: 'Explicit native polynomials, exact nonzero constant Jacobian and verified noninvertibility.'}
 
 consumers:
   B2_FIXED_TERMINATION: {requires: [U4_JD, X1_HALFSPACE], produces: B2_NO_PAIR}
+  U3_POSITIVE_TARGET_TERMINATION: {requires: [UNIVERSAL_POSITIVE_WEIGHT_TARGET_MOVE, U3_POSITIVE_WEIGHT_DEGREE_DESCENT], produces: DEGREE_ONE}
   FE_FOUR_INVERSE_CONSUMER: {requires: [G1_UNIVERSAL_FE, GENERIC_INTEGRALITY, FE_INVENTORY], produces: JC2}
   DIFFERENT_FOUR_INVERSE_CONSUMER: {requires: [D1_ZERO_DIFFERENT, GENERIC_INTEGRALITY], produces: JC2}
   FOUR_INVERSES: {requires: [DEGREE_ONE], produces: JC2}
@@ -89,11 +93,17 @@ compositions:
     consumer: B2_FIXED_TERMINATION
     target: JC2
     blocker: Universal static plane-to-fixed-B2 coverage and positive JD are absent. No changing-source invariant is additionally required for this static route.
-  C1B_ITERATIVE_U3_U4:
+  C1B_ITERATIVE_POSITIVE_TARGET:
     label: OPEN
-    requires: [UNIVERSAL_PLANE_MOVE, CHANGING_SOURCE_INVARIANT]
+    requires: [UNIVERSAL_POSITIVE_WEIGHT_TARGET_MOVE]
+    supporting: [U3_POSITIVE_WEIGHT_DEGREE_DESCENT]
     target: JC2
-    blocker: Iterative legal coverage and common well-founded termination are absent.
+    blocker: Strict termination is now supplied by ordinary total degree; universal existence of the legal positive-weight target move is absent.
+  C1C_SOURCE_CHANGING:
+    label: OPEN
+    requires: [UNIVERSAL_SOURCE_CHANGING_MOVE, CHANGING_SOURCE_INVARIANT]
+    target: JC2
+    blocker: U3 PW does not control nonlinear source-coordinate changes.
   C2_G1_P1:
     label: OPEN
     requires: [G1_UNIVERSAL_FE]

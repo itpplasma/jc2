@@ -1,6 +1,6 @@
 # R16-C0 contradiction and falsifier registry
 
-2026-09-16. Checkpoint 5. One label per record. Sources and exact pins are in review-02.md, review-04.md, review-05.md and branch-sha-table.md. A false inference is rejected only at its stated scope and is never inflated into a polynomial-plane counterexample.
+2026-09-16. Checkpoint 6. One label per record. Sources and exact pins are in the numbered reviews and `branch-sha-table.md`. A false inference is rejected only at its stated scope and is never inflated into a polynomial-plane counterexample.
 
 | ID | Label | Exact control or rejected inference |
 |---|---|---|
@@ -37,43 +37,36 @@
 | F31 | INVALID | Rejected inference: `gcd(negative depths)>1` is positive Jung divisibility. Negative extrema and positive maxima are distinct support ends; composite noncoprime cases such as `(4,6)` remain. |
 | F32 | INVALID | Rejected bookkeeping requirement: a STATIC theorem placing every candidate on one fixed `B_2` would additionally need a changing-source invariant. It would not; positive JD plus fixed top-sum descent would terminate on that surface. The changing-source invariant is required only for an iterative source-changing route. |
 | F33 | NEGATIVE-CONTROL | The P3 class-group basis is a necessary realization constraint, not by itself a contradiction. It becomes terminal only after a forbidden divisor relation, torsion statement, affine pole, or equivalent global source obstruction is actually produced. |
+| F34 | NEGATIVE-CONTROL | U3's genuine Keller example `P=y+x^2`, `Q=x+P^2` has a signed-weight cancellation that improves that signed weight but increases ordinary degree. The positive-weight degree-descent theorem cannot be extended to signed weights or arbitrary valuations. |
+| F35 | NEGATIVE-CONTROL | Dropping the Keller hypothesis also destroys the degree conclusion: U3's non-Keller pair `P=x^3+y`, `Q=y^2+x` has a positive-weight power cancellation that raises ordinary degree, while its Jacobian is nonconstant. |
+| F36 | INVALID | Rejected inference: varying the strictly positive weight between target-only cancellations necessarily needs a separate well-founded invariant. U3 PW proves ordinary `deg(P)+deg(Q)` decreases at every such successful step. This does not cover nonlinear source changes. |
 
-## New decisive equations retained in checkpoint 5
+## New decisive equation retained in checkpoint 6
 
-For G1, at a true finite missing end
+For strictly positive `omega`, a genuine Keller pair satisfying
 
-    Q_t=kappa*a*t^(-a-1)Y_p,
-    ord_t(P_y)=-a-e,
-    [t^(a+e)]Y_p=e*q_e/(kappa*a).
+    in_omega(Q)=c in_omega(P)^m
 
-No contradiction with `e>1` follows without the global polynomiality/gluing input.
+also satisfies
 
-For D1,
+    in_total(Q)=c in_total(P)^m,
 
-    O^vee=(e t^(e-1))^-1 O,
-    O^vee dQ=O dt.
+unless the pair is already triangular, in which case the same conclusion follows directly for the available cancellation. Therefore
 
-Thus the local principal-part producer is falsified exactly, while the separate no-finite-stable-lattice theorem says a GLOBAL stable normalization would force `e=1` if it could be produced.
+    deg(Q-cP^m)<deg(Q).
 
-For P3, the finite-cluster identity
+The proof uses the common Newton fan, not a fixed weight as universal coverage. On a nontriangular wall the initial forms `A,B` satisfy
 
-    M(b-1)=(-2-B_i^2+o_i+c_i)_i
+    J(A,B)=0,
+    A dB=m B dA,
+    B=c_omega A^m,
 
-forces `b_i<=0` only under its stated self-intersection and external-neighbor hypotheses. The tangent-exit construction shows why a forced `(-1)` curve cannot simply be removed by local minimality.
+and shared vertex coefficients propagate `c_omega` to total weight `(1,1)`.
 
-For X3 at the first surviving depths `(4,6)`, the necessary equation
-
-    2h v'-h'v=2h
-
-and endpoint orders force the smallest root
-
-    h proportional to w(w-1)(2w-1)^4,
-    v=2w(w-1)(2w-1).
-
-This is necessary data, not an actual bracket-one pair; eight coupled rows remain.
+This supplies termination only after a legal positive-weight move has been produced. It does not prove positive JD, fixed-surface coverage, source-changing descent, FE, zero different, P3 attachment impossibility or an X3 bracket-one pair.
 
 ## Execution scope
 
-Checkpoint 4 records 3,231 scoped referee assertions. Checkpoint 5 adds written review of later exact publications and supporting source files, not a new full producer-checker or repository-wide regression run. No finite test, rational control or conditional consumer changes the terminal contract.
+Checkpoint 4 records 3,231 scoped referee assertions. Checkpoint 6 adds an independent exact sweep of 20 tame automorphism controls over weights `1..4`: 207 exact successful power-relation cancellations and zero degree-descent violations. No full producer-checker replay, repository-wide regression gate or formal build was run.
 
 OPEN
