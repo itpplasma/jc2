@@ -8,6 +8,7 @@
 #SBATCH --error=r15-bilinear-%A_%a.err
 
 set -euo pipefail
+export PATH="/home/ert/.local/bin:$PATH"
 STAGE="${JC2_R15_STAGE:?set immutable staged source directory}"
 RUN_ROOT="${JC2_R15_RUN_ROOT:?set unique immutable run directory}"
 N=(2 4 6)
