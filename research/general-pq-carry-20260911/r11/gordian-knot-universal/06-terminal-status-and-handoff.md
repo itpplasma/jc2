@@ -33,6 +33,9 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 13 | **Monomial escape divisors are impossible** for a Keller pair; every escape divisor needs a nontrivial polynomial centre / key polynomial | `05` |
 | 14 | **Unified source row:** in the radial chart at ANY boundary divisor, `J(P,Q)=kappa` is EXACTLY `W_nu(P,Q)=kappa H delta_{nu,kap(E)+1}`, one sourced row and all others homogeneous. H9 is this row at a contact (where it sits at the leading row and reproduces (T) exactly); H10/`Diff(P,Q)` is the same row at an escape divisor, sitting `kap(E)` rows above the leading row | `07` |
 | 15 | `automorphism <=> kap(E)<0 for every boundary divisor <=>` the sourced row never sits above the leading row | `07` |
+| 16 | **Purity, self-contained (no Jelonek citation):** a Keller nonautomorphism has a DICRITICAL escape divisor, i.e. `E` at infinity with `ord_E(P)=ord_E(Q)=0` and `Rt|_E` nonconstant, so `Phi(E)` is a rational curve | `08` |
+| 17 | Weighted-degree lemma `deg(pi|_Gamma)=w_max(F_Gamma)`; sheet-loss identity `sum_E ord_E(F_Gamma(P,Q)) deg(Phi|_E)=lambda_Gamma` | `08` |
+| 18 | `kap(E)=ord_E(F_Gamma(P,Q))-1=H-R-1` at an escape divisor, hence the two-sided bounds `1<=H-R<=mu-1`, `0<=kap(E)<=mu-2`, `deg(Phi|_E)<=mu-1` | `08` |
 
 ## 3. What is REFUTED (do not retry)
 
@@ -51,6 +54,14 @@ not exist. Explicit constant-Wronskian witnesses are exhibited at `(2,3,1)`,
 `144`. Add to the dead-route list: *"exclude the terminal Belyi passport"* and
 *"search for angular data over Q only"* (the `(3,5,1)` witness is irrational;
 a rational grid search returns a false negative, as recorded in `03` section 5).
+
+**R3a. The divisorial budget on the escape side is CONSISTENT.** `08` section 4
+records an attempted contradiction that fails: the affine term of the
+intersection identity for `F_Gamma(P,Q)` carries the sheet-loss defect
+`lambda_Gamma>=1`, and the resulting identity holds for every `mu>=2`. The
+whole family of weighted Euler fields collapses to ONE scalar identity per
+component of `S_Phi`, not an infinite family. Do not retry a contradiction from
+that budget alone.
 
 **R3. A purely LOCAL exclusion on the escape side is dead.** `07` Proposition
 4.1 exhibits, for every `kap(E)>=0`, an explicit local solution
@@ -76,12 +87,15 @@ divisor. **The programme is missing a second descent, on the escape side.**
 
 ## 5. Exact next executable targets, in priority order
 
-**(ESC) — highest value.** By `07` Corollary 2.3 this is now an explicit finite
-row system. Let `E` be an escape divisor:
-`x=A(t)+z t^R`, `y=t^{-H}`, `A` nonconstant, `H>=R+1`, `ord_E(P)>=0`,
-`ord_E(Q)>=0`, `J(P,Q)=kappa in C^*`. Derive a contradiction, or a strict
-descent in a well-founded measure. `05` Theorem 2.1 settles the monomial case
-(`A` constant). The general case is the Abhyankar-Moh/key-polynomial descent on
+**(ESC) — highest value, now sharpened three times.** By `08` Theorem 2.1 the
+escape divisor may be taken DICRITICAL: `ord_E(P)=ord_E(Q)=0`, `Rt|_E`
+nonconstant, `d_E>=1` (so the intersection identities of `03` see it). By `07`
+Corollary 2.3 its constraint is an explicit finite row system. By `08`
+Corollary 5.2 its chart data obeys `1<=H-R<=mu-1`. So: let `E` be a dicritical
+escape divisor, `x=A(t)+z t^R`, `y=t^{-H}`, `A` nonconstant (by `05` Theorem
+2.1), `1<=H-R<=mu-1`, `ord_E(P)=ord_E(Q)=0`, `J(P,Q)=kappa in C^*`. Derive a
+contradiction, or a strict descent in a well-founded measure. `05` Theorem 2.1
+settles the monomial case (`A` constant). The general case is the Abhyankar-Moh/key-polynomial descent on
 the Newton polygon for the weight `(R*,-H)`, `R*=deg A`: the leading form of
 `P` (and of `Q`) must vanish at the branch direction, forcing a next corner.
 This is the exact mirror of H9 and, unlike H9, it is where `Diff(P,Q)` lives.
@@ -113,14 +127,16 @@ Files, all in this directory, with per-file evidence labels:
 `00-working-packet.md`, `01-global-euler-frame.md`,
 `02-darboux-rigidity-and-termination-nogo.md`, `03-dicritical-identities.md`,
 `04-h9-h10-bridge-davenport-zannier.md`,
-`05-canonical-class-and-escape-divisor-exclusion.md`, `07-unified-source-row.md`, this file.
+`05-canonical-class-and-escape-divisor-exclusion.md`, `07-unified-source-row.md`,
+`08-dicritical-escape-and-sheet-loss.md`, this file.
 Checkers: `check_r11_euler_frame.py`, `check_r11_darboux_rigidity.py`,
 `check_r11_dicritical.py`, `check_r11_dz_bridge.py`,
-`check_r11_canonical_class.py`, `check_r11_unified_row.py`. All PASS, all under a minute, no Groebner basis
+`check_r11_canonical_class.py`, `check_r11_unified_row.py`,
+`check_r11_sheet_loss.py`. All PASS, all under a minute, no Groebner basis
 over Q, no run over 60 seconds.
 
 Controller actions suggested (NOT taken here, per the worker protocol):
-add the refuted routes R1, R2 and R3 to the PLAN section 7 stop list; record
+add the refuted routes R1, R2, R3 and R3a to the PLAN section 7 stop list; record
 (ESC) as a live item; do not promote anything in this lane without an
 independent review, in particular not Theorem 3 of `02`, on which R1 depends.
 
