@@ -84,6 +84,11 @@ deg(pi|_Gamma) = w_max(F_Gamma) for the weight (m,n)   (weighted-degree lemma)
 NO monomial escape valuation exists (in any translated coordinates)
 first Newton step: r'|j, d_{r'k}=d_0+h'k, sum_k c_k (a_*^{h'})^k = 0
 the monomial exclusion does NOT propagate up the key-polynomial tower
+SOME escape divisor is DEEP: e_E = kap(E)+1 = H-R >= 2 and W_1 == 0 there,
+   because B_fin>0 on the generic P-fibre and an e_E=1 divisor contributes NO
+   ramification (W_1 = kappa H is a nonzero constant)            (`15` Thm 3.1)
+mu >= 2 always; mu >= 3 whenever a sheet survives over the corresponding
+   component of S_Phi                                            (`15` Cor 3.2)
 ```
 
 ## F. B16, `m0=0` sector  (`10`)

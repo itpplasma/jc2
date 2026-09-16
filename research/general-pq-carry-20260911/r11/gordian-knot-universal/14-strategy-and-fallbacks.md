@@ -42,6 +42,13 @@ exclusion does NOT propagate: `nu >= nu_1` only, and `nu(P)>=0` permits the
 cancellation that `nu_1(P)>=0` forbids. So `I` must be something other than
 "`nu_i(P)>=0`".
 
+**Now sharpened by `15`.** Theorem 3.1 shows the enemy divisor may be taken with
+`e_E = H-R >= 2` and `W_1 == 0`, so the first row of the escape system vanishes
+identically. Any descent may assume this. It also gives `mu>=2` unconditionally
+and `mu>=3` when a sheet survives, so the window `2 <= e_E <= mu-1` is nonempty
+only for `mu>=3`: **if one can also prove `mu<=2`, JC2 follows immediately.**
+That is a new, self-contained sub-target (route E of section 5).
+
 **Concrete candidates for `I`.** (a) `deg_x` of the last key polynomial;
 (b) the conductor/semigroup defect of the value semigroup `nu_i(C[x,y])`;
 (c) `H_i - R_i`, which `08` Cor 5.2 pins to `[1, mu-1]` at the top of the tower
@@ -168,6 +175,11 @@ the corner data.
 **Exact missing lemma.**
 > **(E-BND)** An upper bound for `mu` in terms of the corner data that is
 > incompatible with `mu = sum D_E d_E >= 1 + (something growing)`.
+
+**Sharpened by `15`.** `15` Cor 3.2 gives `mu>=3` (when a sheet survives), and
+Lemma 1.1 gives `mu = B_fin - 2g + 2 - r_infty`, so `mu <= B_fin + 1`. Any upper
+bound on the different `B_fin` of the generic `P`-fibre therefore bounds `mu`,
+and `mu<=2` would finish. This is the most concrete form of Route E.
 
 **Handle.** Every quantity in `12` section D is bounded by `(m,n,U,V)`. If `d_E`
 could also be bounded below in terms of the same data at a divisor that must
