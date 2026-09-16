@@ -43,6 +43,8 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 22 | **B16, `m0=0` sector:** R10-06's three-equation cover system with six marks collapses to ONE divisibility in TWO polynomials `(N,Cbar)`; all six marks and three of the four degrees become automatic; the fibre is overdetermined by exactly 3, uniformly in `d` | `10` |
 | 23 | Second B16 reduction: `N` is eliminated, the condition becomes `U \| (1+G+z)(1+G-z)` with `G=((z^2-1)^3/128)Cbar^2`, and the factorisation `U=U_+U_-` gives the extremal-abc shape `U_+S_+ - U_-S_- = 2z` | `10` |
 | 24 | Third B16 reduction (`kappa` form): with `kappa=(z^2-1)Cbar/8`, `Q=kappa^2`, the ENTIRE `m0=0` sector is "`Psi=(z^2-1)Q^2+4Q-4` has a divisor of degree `4d-2` whose deviation from `(z^2-1)Q+2` is even", and `(z^2-1)Psi=[(z^2-1)Q+2]^2-(2z)^2` | `10` |
+| 25 | R10-06's three LEADING marks pin `lc(Cbar)`, `lc(U)`, `lc(N)`; they satisfy the reduction's own identity `2lc(U)=-lc(N)+lc(Cbar)^2/128` identically in `d` and both `theta` branches, so they are exactly TWO conditions and the overdetermination is 5, not 3 | `10` |
+| 26 | In the sub-case `Cbar` even, `B(z)=A(-z)`, `D=D_+(z)D_+(-z)` for any degree-`(2d-1)` factor `D_+` of `A`, and the DIVISIBILITY becomes automatic: only three scalar normalisations remain. A decidable test case | `10` |
 
 ## 3. What is REFUTED (do not retry)
 
@@ -61,6 +63,13 @@ not exist. Explicit constant-Wronskian witnesses are exhibited at `(2,3,1)`,
 `144`. Add to the dead-route list: *"exclude the terminal Belyi passport"* and
 *"search for angular data over Q only"* (the `(3,5,1)` witness is irrational;
 a rational grid search returns a false negative, as recorded in `03` section 5).
+
+**R-1. An incomplete premise in this lane's own B16 note, corrected.** The first
+draft of `10` claimed equivalence with "the system and all its marks" while
+using only R10-06's section-2 marks. R10-06 section 1 warns explicitly that the
+three LEADING marks are not implied by degree, parity and endpoints. They are
+now restored in `10` section 6; they change the overdetermination count from 3
+to 5 and satisfy an exact consistency identity with this lane's reduction.
 
 **R0. Peeling the polynomial centre is NOT a descent.** `09` Corollary 2.3
 (corrected) withdraws an inference made in this lane's own first draft:
@@ -145,6 +154,14 @@ degree `2d-2` with `N(1)=5/2` and `Cbar in C[z]` of degree `2d-4` have
 defect is only 3, no counting or degree argument can close it; the proof must
 use the structure of the divisibility. The `m0 != 0` sector is untouched here.
 
+**(B16-EVEN) — decidable now.** `10` Theorem 7.1: when `Cbar` is even the
+divisibility discharges itself, and only three scalar normalisations remain on
+`d-2` free coefficients. Decide this sub-case. If it has a solution, the `m0=0`
+source fibre is nonempty and that route to B16 is refuted; if the conditions are
+inconsistent, the mechanism is the first exclusion in the sector beyond
+R10-06's one-drop theorem. Either outcome is decisive; the lane makes no
+prediction.
+
 **(B16 continuation).** By `10` Theorem 5.1 the sector is now a single
 parity-constrained factorisation problem for one explicit polynomial `Psi` built
 from one unknown `kappa`. The strictly smaller, fully concrete sub-case is
@@ -187,7 +204,8 @@ independent review, in particular not Theorem 3 of `02`, on which R1 depends.
 
 ## 7. Non-claims
 
-This lane does NOT claim: H9; H10; unrestricted JC2; B16 or any of its strata; that escape divisors do
+This lane does NOT claim: H9; H10; unrestricted JC2; B16 or any of its strata;
+that the `m0=0` source fibre is empty OR nonempty; that escape divisors do
 not exist; that the near-DZ passport is realizable for every `(m,n,E)` (only
 for the six tuples exhibited); any statement about `d_{E_0}` beyond
 `d_{E_0}>=1` (the chart covering degree is left OPEN in `03` section 4); any

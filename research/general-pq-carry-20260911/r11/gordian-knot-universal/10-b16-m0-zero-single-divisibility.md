@@ -23,9 +23,25 @@ Input, quoted verbatim and used as the premise (not reproved):
 deg_z U=deg_z L=2p, deg_z V=2p-2, deg_z M=2p-1, deg_z Cbar=2d-4,
 U(+-1)=1, V(+-1)=-6, M(1)=4, M(-1)=1,      p=2d-1.
 ```
-R10-06 states that P1,P2,P3 with those degrees and marks reconstruct `E=0`, the
-monic `q` and the paired `A` exactly: the system is an equivalent
-reformulation of the `m0=0` B16 source, not a relaxation.
+R10-06 section 1 states in addition, and warns explicitly that these are NOT
+implied by degree, parity and endpoints, the LEADING marks of the fixed monic
+source:
+```
+deg u=deg ell=p, deg cpoly=d-2,
+lc(cpoly)=1/xi,  lc(u)=lambda/b,  lc(ell)=(1/2-2 lambda)/b,
+u(0)=1, u_y(0)=-3, ell(0)=-1,     b=xi^2, lambda=1/[4(2 theta+1)], theta^2=d/3.
+```
+R10-06 states that P1,P2,P3 with those degrees AND ALL of these marks
+reconstruct `E=0`, the monic `q` and the paired `A` exactly.
+
+**Correction to an earlier draft of this file.** The first version of Theorem
+1.1 below claimed an equivalence with "the system and all its marks" while using
+only the six marks displayed in R10-06 section 2. That was incomplete: the three
+LEADING marks above are extra. They are restored in section 6, where they are
+shown to pin `lc(Cbar)`, `lc(U)` and `lc(N)` to explicit constants, to impose
+exactly TWO independent conditions, and to change the overdetermination count of
+Corollary 2.1 from 3 to 5. Theorem 1.1 and sections 3-5 are correct as stated
+for the six section-2 marks; section 6 completes the scope.
 
 ## 1. The reduction
 
@@ -78,7 +94,8 @@ and conversely (1)-(5) reproduce all of them. QED
 
 ## 2. Exact parameter count
 
-**Corollary 2.1.** For each `d`, the `m0=0` B16 source fibre is cut out by
+**Corollary 2.1 (superseded by Corollary 6.2).** For the section-2 marks alone,
+for each `d`, the fibre is cut out by
 ```
 free parameters : (2d-1) - 1  [N, minus the normalisation N(1)=5/2]
                 + (2d-3)      [Cbar]                      = 4d-5,
@@ -241,9 +258,98 @@ plus a parity-constrained factorisation of `Psi`. Two further observations:
 statement for `d>=7` (the range still unsupported in `docs/b16-proof`) is
 untouched.
 
+## 6. The three leading marks restored, and an exact consistency identity
+
+Lifting along `y=(z^2-1)/4` turns the leading marks of R10-06 section 1 into
+three explicit constants:
+```
+lc_z(Cbar) = (1/xi) 4^{-(d-2)},
+lc_z(U)    = (lambda/b) 4^{-(2d-1)},
+lc_s(N)    = lc_z(L) = ((1/2-2 lambda)/b) 4^{-(2d-1)},                (23)
+```
+using `deg_y cpoly=d-2`, `deg_y u=deg_y ell=p=2d-1`, `M=(L+z)/(z-1)` so
+`lc(M)=lc(L)`, and `M=(1+z)N(z^2)-z` so `lc_z(M)=lc_s(N)`.
+
+**Theorem 6.1 (the three leading marks are exactly two conditions).** Taking the
+degree-`(4d-2)` coefficient of `2U = 1+s+(1-s)N(s)+((s-1)^3/128)Cbar(z)^2` gives
+the identity
+```
+2 lc_z(U) = - lc_s(N) + lc_z(Cbar)^2 / 128,                           (24)
+```
+and the three values (23) SATISFY (24) identically in `d`, using `b=xi^2`:
+```
+lc(Cbar)^2/128 = (1/b) 4^{-2(d-2)}/128 = (1/b) 4^{-(2d-1)}/2,
+- lc(N) + lc(Cbar)^2/128 = 4^{-(2d-1)} (1/b)[ -(1/2-2 lambda) + 1/2 ]
+                         = 4^{-(2d-1)} (2 lambda / b) = 2 lc(U).
+```
+Hence exactly two of the three leading marks are independent, and imposing them
+removes 2 free parameters.
+
+**Corollary 6.2 (corrected count).** With all nine marks of R10-06 (six from
+section 2, three from section 1),
+```
+free parameters : 4d-5 - 2 = 4d-7,      conditions : 4d-2,
+```
+so the `m0=0` source fibre is overdetermined by exactly **5**, uniformly in `d`,
+not 3.
+
+*Consistency check.* (24) is a nontrivial identity between R10-06's independently
+derived constants `xi, lambda, b` and this lane's reduction; that it holds for
+every `d` is strong evidence that both are correct. The checker verifies it
+symbolically in `d` and `theta`.
+
+## 7. A sharp concrete test case: `Cbar` even
+
+**Theorem 7.1.** In the notation of section 5, `kappa=(z^2-1)Cbar/8` has even
+degree `2d-2`, so `kappa` can never be an odd polynomial. If `Cbar` is EVEN then
+`kappa`, `Q=kappa^2`, `G=(z^2-1)Q/2` and hence `U` are all even, `B(z)=A(-z)`,
+and:
+
+1. `D:=4U` is even, and setting `D_+ := gcd(D,A)` one has
+   `D = D_+(z) D_+(-z)` whenever `gcd(A,A(-z))=1`, which holds iff
+   `Cbar(0)^2 != 128`;
+2. conversely, for ANY factorisation `A = D_+ S` with `deg D_+ = 2d-1`, the
+   polynomial `D:=D_+(z)D_+(-z)` is automatically even, of degree `4d-2`, and
+   divides `A A(-z) = A B`. **The divisibility condition (11c) is therefore
+   automatically satisfiable in this sub-case;**
+3. what remains are only the normalisations
+```
+   D(+-1)=4,   T'(1)=-3/2  (in s),   lc(D)=4 lc(U) of (23),            (25)
+```
+   i.e. three scalar conditions on the `d-2` free coefficients of an even
+   `Cbar` of degree `2d-4` with `lc(Cbar)` fixed by (23), together with the
+   discrete choice of the factor `D_+`.
+
+*Proof.* 1,2: `D(-z)=D_+(-z)D_+(z)=D(z)`; `D_+ | A` gives `D_+(-z) | A(-z)=B`;
+degrees add to `4d-2`. `gcd(A,B)` divides `A-B=2z` and `A(0)=1-Cbar(0)^2/128`.
+3: the divisibility is discharged by 2, and the remaining content of (11),(22),
+(23) is exactly (25). QED
+
+**Remark 7.2 (why this is the right next experiment, and its two outcomes).**
+A naive expected-dimension count for (25) gives `d-2` parameters against 3
+conditions, i.e. expected dimension `d-5`, POSITIVE for `d>=6`. This is a
+heuristic, not an existence statement: the conditions may be inconsistent, and
+the choice of `D_+` is constrained, not free. But the sub-case is small enough to
+decide, and either outcome is decisive for the programme:
+
+- if a genuine solution exists, the `m0=0` source fibre is NOT empty and the
+  expected B16 route through it is refuted, which would be a major negative
+  finding;
+- if the conditions are provably inconsistent, the mechanism that kills them is
+  the first real exclusion mechanism in the sector beyond R10-06's one-drop
+  theorem, and is a candidate to generalise to `Cbar` of mixed parity.
+
+**No claim is made here in either direction.** In particular this lane does NOT
+assert that the `m0=0` fibre is nonempty. The point of Theorem 7.1 is that the
+hard part of the system (the divisibility) evaporates in this sub-case, so the
+sub-case is decidable by elementary means and should be decided first.
+
 ## First gap
 
-Emptiness of (1)-(3), equivalently of (10)-(11), for every `d>=5`. This file
+Emptiness of (1)-(3), equivalently of (10)-(11) with the leading marks (23),
+for every `d>=5` (in fact `d>=7`, since `d=5,6` are decided elsewhere in the
+repository modulo pending certification). The decidable sub-case of section 7
+is untouched. This file
 only reformulates; it excludes nothing. The concrete new handles are (12) and the kappa form (22). In particular it does NOT settle any of the strata that R10-06 leaves
 open (simple nonbranch, repeated, ramified `z=0`), nor the `m0 != 0` sector.
 

@@ -200,6 +200,46 @@ for dd, Cc in [(5, [2, -1, 3, 1, 1, -2, 4]), (6, [1, 1, -1, 2, 3, 1, -2, 1, 5]),
 report(ok9, 'P9 Theorem 5.1: (17)-(21) hold, deg Psi=8d-6, (z^2-1)|kappa, '
             'deg kappa=2d-2, at d=5,6,7')
 
+# ---- P10: Theorem 6.1, the leading-mark consistency identity (24) -----------
+dd_, th_ = sp.symbols('dd_ th_', positive=True)
+xi_ = (dd_ + th_)/(2*(2*dd_ - 1))
+lam_ = 1/(4*(2*th_ + 1))
+b_ = xi_**2
+lcC = (1/xi_)*sp.Rational(1, 4)**(dd_ - 2)
+lcU = (lam_/b_)*sp.Rational(1, 4)**(2*dd_ - 1)
+lcN = ((sp.Rational(1, 2) - 2*lam_)/b_)*sp.Rational(1, 4)**(2*dd_ - 1)
+resid = sp.simplify(sp.powsimp(sp.expand(2*lcU - (-lcN + lcC**2/128)), force=True))
+report(sp.simplify(resid) == 0,
+       'P10 Theorem 6.1: 2 lc(U) = -lc(N) + lc(Cbar)^2/128 holds identically '
+       'in d and theta for R10-06 leading marks (residual %s)' % sp.simplify(resid))
+# and numerically at several integer d, both branches theta = +-sqrt(d/3)
+ok10 = True
+for dv in range(5, 12):
+    for sgn in (1, -1):
+        tv = sgn*sp.sqrt(sp.Rational(dv, 3))
+        vals = {dd_: dv, th_: tv}
+        ok10 = ok10 and sp.simplify(sp.radsimp(
+            (2*lcU - (-lcN + lcC**2/128)).subs(vals))) == 0
+report(ok10, 'P10b (24) verified numerically at d=5..11 on both theta branches')
+
+# ---- P11: Theorem 7.1.2 -- in the even sub-case the divisibility is free ----
+ok11 = True
+for Cc in [[1, 0, -2, 0, 3], [2, 0, 1, 0, 0, 0, 1]]:       # even Cbar
+    Cbar = sum(sp.Rational(ci)*z**i for i, ci in enumerate(Cc))
+    assert sp.simplify(sp.expand(Cbar - Cbar.subs(z, -z))) == 0
+    Gp = sp.expand(((z**2 - 1)**3/128)*Cbar**2)
+    Ap, Bp = sp.expand(1 + z + Gp), sp.expand(1 - z + Gp)
+    ok11 = ok11 and sp.simplify(sp.expand(Ap.subs(z, -z) - Bp)) == 0
+    # take any factorisation A = D+ * S over an extension: use a factor of A over Q
+    fac = sp.factor_list(Ap, z)[1]
+    if fac:
+        Dp = fac[0][0]**fac[0][1]
+        Dd = sp.expand(Dp*Dp.subs(z, -z))
+        ok11 = ok11 and sp.simplify(sp.expand(Dd - Dd.subs(z, -z))) == 0 \
+            and sp.simplify(sp.rem(sp.expand(Ap*Bp), Dd, z)) == 0
+report(ok11, 'P11 Theorem 7.1: Cbar even => B(z)=A(-z), and D=D+(z)D+(-z) is '
+            'even and divides A*B for any factor D+ of A (divisibility is free)')
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact reformulation regressions for R11-10; B16 is NOT proved, '
       'no stratum is excluded, the m0!=0 sector is untouched.')
