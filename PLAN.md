@@ -87,3 +87,11 @@ Status (chris, 16 Sep 20:39): freeze and independently audit boundary/Poisson, U
 ## Promotion policy
 
 Keep `PROVED-HERE`, `INDEPENDENT-PASS`, `AUTHOR-PROOF`, `EXACT-COMPUTATION`, `CONDITIONAL`, `NEGATIVE-CONTROL/REFUTED`, and `OPEN` separate. No completion percentage is maintained. The terminal theorem remains OPEN.
+
+## R16-D1 worker checkpoint — finite different / stable lattice
+
+Branch: `worker/r16-d1-stable-lattice-different-20260916`. Owner: GPT-6 Astra Pro. Status: completed local-falsifier deliverable; unrestricted terminal target OPEN. All new mathematics is AUTHOR-PROOF / NEGATIVE-CONTROL pending independent review.
+
+The exact proposed local implication is false: at `Q-a=t^e`, the trace-dual lattice is `(e*t^(e-1))^-1 O`, but `O^vee*dQ=O*dt`. Its strict enlargement therefore produces no differential principal part. The packet realizes every `e>=2` in the ORIGINAL field with `P=x+x^(e+1)y`, `q0=1/(e*x^e)`, the actual generic source `C(P)[t,t^-1]`, and `J(P,q0)=1`. It explicitly retains `q0 notin C[x,y]`. The two components of `P=0` prohibit every rational-constant correction from becoming polynomial; the native class `[1]` has exact annihilator `(P^e)`.
+
+Files: `research/general-pq-carry-20260911/r16/d1-stable-lattice-different/01-trace-dual-principal-part-falsifier.md`, `02-original-field-and-vertical-divisor-control.md`, and `03-conditional-endgame-and-provenance.md`. Final local checker: 4413 exact assertions PASS; script hash and categories in `verification.json`. The four-inverse consumer is included with universal lattice stability explicitly unproved. No full repository gate, upstream replay, Lean build or independent review was run. Main/sibling refs and the terminal proof graph are untouched. The missing implication remains original polynomial-frame/global regularity -> finite-Q integral-lattice stability, not an additional local residue identity.
