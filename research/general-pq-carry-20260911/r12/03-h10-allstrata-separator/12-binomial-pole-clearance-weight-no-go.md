@@ -1,4 +1,4 @@
-# Clearing the auxiliary binomial pole necessarily destroys the negative Euler weight
+# Powers of the full binomial divisor cannot preserve the negative Euler weight
 
 Date: 2026-09-16. **AUTHOR PROOF; independent review pending.**
 Branch: `worker/r12-03-h10-allstrata-separator-20260916`.
@@ -10,13 +10,20 @@ above every irreducible component of
     Delta=Q^m-Lambda P^n=0,
 
 while Sol proves that a nonzero eigenfunction integral over `C[P,Q]` cannot
-have negative weighted-Euler eigenvalue.  One might therefore try to multiply
-the algebraic terminal eigenfunction by enough powers of the binomial divisor
-to make it integral while keeping its eigenvalue negative.  This note proves
-that the strategy is impossible: the minimum pole-clearing Euler weight is
-already strictly larger than the magnitude of the negative eigenvalue.
+have negative weighted-Euler eigenvalue.  A natural repair is therefore to
+multiply by enough powers of the **full weighted-binomial divisor** Delta to
+clear its unavoidable pole.  This note proves that this natural repair cannot
+work: the first such power already changes the corrected Euler eigenvalue from
+negative to strictly positive.
 
-This is a no-go theorem for that repair, not H10 closure.
+The statement is deliberately about powers of the full Delta.  An earlier
+version overclaimed the same lower bound for every possible eigenmultiplier
+supported on the individual irreducible components.  From
+`V(Delta)=mn*Delta` one knows that the factors are Darboux polynomials, but
+their individual cofactors need not be constants.  No such stronger claim is
+used here.
+
+This is a no-go theorem for denominator clearing, not H10 closure.
 
 ## 1. Terminal valuation of the eigenfunction at the mixed binomial fibre
 
@@ -46,7 +53,7 @@ a branch over the generic point of every such `D_i` corresponding to this
 same `Z=infinity` point.  The Keller identity also proves that `P,Q` are units
 at the generic point of `D_i`, hence `r` is a unit there.
 
-Normalize the divisorial valuation `v_i` on the algebraic branch by
+Normalize the base divisorial valuation on that algebraic branch by
 
     v_i(Delta)=1.                                       (5)
 
@@ -61,131 +68,109 @@ algebraize the angular constant: passing through an intermediate quotient
 rescales numerator and denominator of the valuation by the same ramification
 index.
 
-## 2. Minimum polynomial vanishing needed to remove the pole
+## 2. The first full-binomial power which clears these generic poles
 
-Let `A in C[x,y]` be a polynomial such that `A*Yhat` is integral at every
-branch above the generic point of every component of Delta.  Write
+For a power `Delta^s`, equation (6) gives on every such branch
 
-    s_i=ord_(D_i)(A).
+    v_i(Delta^s*Yhat)=s-E*c/rho.                        (7)
 
-Equation (6) forces
+Thus all generic binomial poles are removed once
 
-    s_i >= E*c/rho.                                     (7)
+    s>=s0:=ceil(E*c/rho).                               (8)
 
-Thus with
+This is only a generic-divisor statement.  It does not claim that
+`Delta^s0*Yhat` is already integral at every other codimension-one place of
+the normalization.  If extra poles occur, still larger clearing powers or
+additional factors are required, which only makes the weight problem below
+worse for this particular full-Delta strategy.
 
-    s0=ceil(E*c/rho),                                   (8)
+The important advantage of Delta is that it is itself an exact V-eigenpolynomial:
 
-one has `s_i>=s0` for every irreducible component.  Since Delta is reduced
-at those generic points by the exact identity
+    V(Delta)=mn*Delta.                                  (9)
 
-    J(P,Delta)=m*Q^(m-1)*kappa !=0,                     (9)
+Hence
 
-its factorization is squarefree there, and consequently
+    V(Delta^s*Yhat)=(s*mn-c)*(Delta^s*Yhat).           (10)
 
-    Delta^s0 divides A                                 (10)
-
-whenever a single polynomial multiplier clears the pole along the complete
-binomial divisor.
-
-For an arbitrary polynomial A this divisibility says nothing about whether
-`A*Yhat` remains an Euler eigenfunction.  The only relevant multipliers for
-the Sol integral-eigenfunction contradiction are Darboux/eigenpolynomial
-multipliers.  Because
-
-    V(Delta)=mn*Delta,                                  (11)
-
-every irreducible factor of Delta is a V-Darboux polynomial.  Indeed, if
-`Delta=prod delta_i` is its reduced factorization, then
-
-    sum_i V(delta_i)/delta_i=mn.
-
-The summands have disjoint polar divisors; hence each `V(delta_i)/delta_i` is
-a polynomial without poles, and degree considerations for the polynomial
-vector field force it to be a constant `lambda_i`.  Therefore
-
-    V(delta_i)=lambda_i*delta_i,
-    sum_i lambda_i=mn.                                  (12)
-
-Every polynomial V-eigenmultiplier which vanishes to order at least s0 along
-each component has Euler weight at least
-
-    s0*sum_i lambda_i=s0*mn,                            (13)
-
-with any additional eigenpolynomial factors contributing nonnegative target
-weight.
+No factorwise Darboux statement is needed.
 
 ## 3. The corrected weight is necessarily positive
 
 By definition of the ceiling,
 
-    s0*rho >= E*c.                                      (14)
+    s0*rho >= E*c.                                      (11)
 
 For coprime `1<m<n` and `E>=1`,
 
     mnE-rho
       =E*(mn-m-n)+1
-      >0.                                               (15)
+      >0.                                               (12)
 
 Indeed `mn-m-n=(m-1)(n-1)-1>=1` for the smallest coprime pair `(2,3)`, and
-increases thereafter.  Multiplying (14) by `mn/rho` and using (15) yields
+increases thereafter.  Multiplying (11) by `mn/rho` and using (12) yields
 
-    s0*mn >= E*c*mn/rho > c.                            (16)
+    s0*mn >= E*c*mn/rho > c.                            (13)
 
-Hence if A is an eigenmultiplier of weight lambda_A sufficient to clear all
-binomial poles, then
+Consequently
 
-    lambda_A >= s0*mn > c.                              (17)
+    s0*mn-c>0.                                          (14)
 
-The terminal eigenfunction has eigenvalue `-c`.  Therefore
+### Theorem R12-PC (full-binomial pole-clearance no-go)
 
-    V(A*Yhat)=(lambda_A-c)*(A*Yhat)                     (18)
+Let `s` be any nonnegative integer for which the full-binomial multiplier
+`Delta^s` clears the generic mixed-fibre poles (6) of `Yhat`.  Then
 
-has **strictly positive**, not negative, eigenvalue.
+    s*mn-c>0.
 
-### Theorem R12-PC
+In particular `Delta^s*Yhat`, even if it is integral over `C[P,Q]` after all
+other places are checked, is a **positive**-weight Euler eigenfunction.  Sol's
+no-integral-negative-eigenfunction theorem cannot be activated by clearing
+the auxiliary pole with powers of the full weighted-binomial divisor.
 
-No polynomial V-eigenmultiplier which clears the unavoidable terminal poles
-of Yhat along every component of `Q^m-Lambda P^n=0` can turn Yhat into a
-negative-weight element integral over `C[P,Q]`.  The minimum clearing weight
-already exceeds `c=H/D`.
+This is exactly the denominator-clearance method suggested by the norm-level
+pole support in Sol/R12-04.  It is ruled out without any factorization of
+Delta.
 
-Thus Sol's no-integral-negative-eigenfunction theorem cannot be activated by
-simply multiplying the algebraic eigenfunction by its affine binomial pole
-divisor.
+## 4. What is NOT proved
 
-## 4. Why invariant rational clearing does not repair this
+The theorem does **not** exclude a subtler polynomial V-eigenmultiplier built
+from individual irreducible factors of Delta with nonconstant Darboux
+cofactors which combine to a constant.  The identity
 
-The ratio
+    V(Delta)=mn*Delta
 
-    zeta-Lambda=Delta/P^n                              (19)
+only forces every irreducible factor to be Darboux; it does not by itself
+force each cofactor to be constant.  A universal lower bound for such an
+arbitrary eigenmultiplier would need additional Darboux/cofactor rigidity and
+is not asserted here.
 
-has V-weight zero.  Multiplying by a power of (19) can remove the local pole
-without changing the eigenvalue, but it introduces a denominator `P^(ns)`.
-It therefore does not produce an element integral over `C[P,Q]`; localizing
-the target ring at P destroys the nonnegative-weight argument behind Sol's
-integrality theorem.  Replacing (19) by Delta restores integrality but costs
-exactly the positive weight quantified above.
+Likewise the invariant rational ratio
 
-Likewise clearing one irreducible component only is insufficient: R12-04's
-mixed branch occurs above every component, so global target integrality
-requires the lower bound (7) on each one.
+    zeta-Lambda=Delta/P^n                              (15)
+
+has V-weight zero.  Its powers can remove the local pole without changing the
+eigenvalue, but introduce target denominators and therefore do not yield an
+element integral over `C[P,Q]`.  Localizing the target ring at P destroys the
+nonnegative-weight argument behind Sol's integrality theorem.
 
 ## 5. Consequence for the remaining strategy
 
-The affine binomial ramification is not a removable nuisance.  Any successful
-terminal proof must eliminate it rather than multiply it away.  Equivalent
-high-value targets remain:
+The affine binomial ramification cannot be disposed of by the canonical full-
+Delta denominator.  A successful terminal proof still has to do one of the
+following:
 
-1. prove the straightening eigenfunction/logarithmic scalar itself lies in the
-   original field, activating the Sol mixed-fibre contradiction;
+1. eliminate the auxiliary binomial pole/ramification by proving the
+   straightening eigenfunction or logarithmic scalar lies in the original
+   field;
 2. construct a finite full-frame integral lattice stable under the source
    derivations, forcing the auxiliary different to vanish;
-3. prove the literal marked source-nilpotence certificate in the complete
-   H10 forcing algebra, which bypasses the eigenfunction language entirely.
+3. prove the literal marked source-nilpotence certificate in the complete H10
+   forcing algebra;
+4. establish a genuinely stronger Darboux-factor rigidity theorem that
+   controls all possible factorwise eigenmultipliers, not just Delta^s.
 
-The exact pole computation (6) can be used as a quantitative falsifier for
-future proposed denominator-clearance arguments.
+The exact pole computation (6) and weight inequality (13) are useful
+falsifiers for future proposed full-binomial clearance arguments.
 
 ## 6. Verification
 
@@ -195,5 +180,6 @@ and rational `c=H/D` for `1<=H<=30`, `1<=D<=12`.  It reports
 
     363216 PASS, 0 FAIL.
 
-The universal theorem is the algebraic argument above; the sweep is regression
-evidence only.
+The checker verifies the universal integer inequality for the full-Delta
+strategy.  It does not test or claim the deliberately unproved factorwise
+cofactor rigidity.
