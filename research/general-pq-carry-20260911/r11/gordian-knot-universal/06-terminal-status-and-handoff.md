@@ -1,0 +1,125 @@
+# R11-06: terminal status of the Gordian-knot lane, and controller handoff
+
+2026-09-16. Claude Fable 5.1, lane `worker/r11-gordian-knot-universal-20260916-fable`,
+based on `main` at `a193e0c5d630d84994d939c7e5daba4eb4915003`.
+**No project status is promoted.** Every result below is AUTHOR PROOF at this
+lane's scope, with an exact checker; `main`, `max` and the other two
+`r11-gordian-knot-universal-20260916*` worker branches were not touched.
+
+## 1. Honest verdict
+
+Unrestricted JC2 is **NOT proved** by this lane. H9 and H10 remain OPEN. What
+this lane delivers is: one new universal structure theorem with several
+corollaries, two rigorously REFUTED routes (one of them the current R10-07
+frontier route), one exact H9-H10 identification, and one new universal
+constraint on the side of the boundary where the obstruction actually lives.
+
+## 2. What is new and proved here
+
+| # | Statement | File |
+|---|---|---|
+| 1 | `partial_P,partial_Q` are a free commuting frame; `V=mP partial_P+nQ partial_Q=B partial_x-A partial_y` satisfies `V(P)=mP`, `V(Q)=nQ`, `[V,partial_P]=-m partial_P`, `[V,partial_Q]=-n partial_Q`, `div V=m+n`; `g=<V,partial_P,partial_Q>` is a 3-dim solvable Lie algebra | `01` |
+| 2 | `Zero(V)=Phi^{-1}(0,0)`, finite; every zero nondegenerate, `V` EXACTLY linear there with spectrum `(m,n)`; free target translation keeps all terminal-contact marks | `01`,`02` |
+| 3 | **Darboux rigidity:** `V(f)=lambda f`, `f!=0` `=>` `lambda in S(m,n)=<m,n> subset Z_{>=0}` and `f in C[P,Q]`; no negative or gap cofactor exists | `02` |
+| 4 | `C[x,y]^{V-lf}=C[P,Q]`; `V` locally finite `<=>` `C^*`-action `<=>` the four inverse identities; self-contained graded linearization (no Bialynicki-Birula needed) | `02` |
+| 5 | Weight expansion `f=sum f_lambda` with `f_lambda in C[P,Q]` honest polynomials; exact decoder `K=-sum(1+lambda/c)y_lambda` | `02` |
+| 6 | Terminal contact `=` dicritical divisor; exact identities `mu=sum_E D_E d_E` and `d_y+sum_zeta w_zeta(y)+sum_E ord_E(y)d_E=0` | `03` |
+| 7 | **Angular rigidity:** at a contact, `h,k` are coprime and squarefree; `phi=k^m/h^n` is Belyi of degree `mnE` with passport `(m^{nE}; n^{mE}; ((m+n)E-1),1^{EK+1})` | `03` |
+| 8 | **Davenport-Zannier characterisation:** the contact condition `n h'k-m h k' in C^*` `<=>` `deg(k^m-c h^n)=EK+1` `<=>` Mason-Stothers equality | `04` |
+| 9 | **H9-H10 bridge:** the H9 contact Wronskian is minus the R9-05/`22` equality-order Wronskian; the H9 terminal contact IS the `d=0`, `ell=m-1` extremal DZ stratum of H10 | `04` |
+| 10 | **Place separation:** contacts (`D_E>=1`) are poles of `Q` on the generic `P`-fibre and carry no different; `Diff(P,Q)` is supported exactly on the `D_E=0` escape divisors; single criterion `min(ord_E P,ord_E Q)<0` for all `E` | `04` |
+| 11 | **Basin theorem:** `Phi` is injective on each basin `B_zeta` of the backward Euler flow; `C^2 \ G` is Lebesgue-null; `G=C^2 <=> mu=1 <=>` JC2 | `04` |
+| 12 | Canonical class: `kap(E_zeta)=m+n-1`; `kap(E)>=-((m+n)D_E+1)` with equality `<=>` contact; `kap(E)>=0` at an escape divisor; adjunction `mu(m+n-1)+sum kap(E)d_E=2g_F-2` | `05` |
+| 13 | **Monomial escape divisors are impossible** for a Keller pair; every escape divisor needs a nontrivial polynomial centre / key polynomial | `05` |
+
+## 3. What is REFUTED (do not retry)
+
+**R1. The R10-07 `015` termination route is dead.** `015` proposed to close H9
+by proving that the unique formal negative-weight correction
+`Yhat=y+H_1+H_2+...` of `(V+c)Yhat=0` terminates. `02` Theorem 5.1 proves it
+NEVER terminates: a terminating correction would be a nonzero polynomial with
+`V`-cofactor `-c<0`, which Darboux rigidity forbids. Add to the dead-route list:
+*"prove polynomial descent/termination of the terminal Euler correction"*.
+
+**R2. Angular/passport exclusion is dead.** No proof of H9 (nor of the H10
+equality branch) can proceed by showing the terminal angular data `(h,k)` does
+not exist. Explicit constant-Wronskian witnesses are exhibited at `(2,3,1)`,
+`(2,5,1)`, `(3,4,1)`, `(2,7,1)`, `(2,3,2)` and, with coefficients in
+`Q(3^{1/3})`, at `(3,5,1)`. This independently confirms R9-05/`22` section
+`144`. Add to the dead-route list: *"exclude the terminal Belyi passport"* and
+*"search for angular data over Q only"* (the `(3,5,1)` witness is irrational;
+a rational grid search returns a false negative, as recorded in `03` section 5).
+
+**R3. Existence of a positive contact is not by itself contradictory.** By `03`
+(5), a dicritical with `D_E>=1` exists for EVERY Keller pair, automorphisms
+included. Any H9 argument must use the extra marks, above all `ord_E(y)=H>=1`.
+
+## 4. Where the obstruction actually is
+
+`04` Theorem 4.1 and `05` Corollary 2.2 give a clean separation on the same
+chart data `x=A(t)+z t^R`, `y=t^{-H}`:
+```
+escape divisor (carries Diff(P,Q), causes non-properness):  R <= H-1;
+terminal positive contact (H9's object):        R-H=(m+n)D >= m+n.
+```
+The two ranges are disjoint with a gap of width `m+n`. The R10-03/R10-08 radial
+routing descends into the contact range and therefore never meets an escape
+divisor. **The programme is missing a second descent, on the escape side.**
+
+## 5. Exact next executable targets, in priority order
+
+**(ESC) — highest value.** Let `E` be an escape divisor:
+`x=A(t)+z t^R`, `y=t^{-H}`, `A` nonconstant, `H>=R+1`, `ord_E(P)>=0`,
+`ord_E(Q)>=0`, `J(P,Q)=kappa in C^*`. Derive a contradiction, or a strict
+descent in a well-founded measure. `05` Theorem 2.1 settles the monomial case
+(`A` constant). The general case is the Abhyankar-Moh/key-polynomial descent on
+the Newton polygon for the weight `(R*,-H)`, `R*=deg A`: the leading form of
+`P` (and of `Q`) must vanish at the branch direction, forcing a next corner.
+This is the exact mirror of H9 and, unlike H9, it is where `Diff(P,Q)` lives.
+
+**(BUDGET).** Exploit the two exact budgets of `03` (5),(6) and the adjunction
+identity of `05` (6) simultaneously. The unknowns are `mu`, `g_F`, the
+`(D_E,d_E,kap(E),ord_E(y))` of the finitely many dicriticals, and
+`sum_zeta w_zeta(y)`. All are non-negative-constrained on one side. A
+contradiction from this finite linear system, if one exists, is elementary.
+
+**(WEIGHT-EXPANSION).** Use `02` Theorem 6.1: `y=sum_lambda y_lambda` with
+`y_lambda in C[P,Q]`, `deg y_lambda <= w lambda`, all monomials of `y_lambda`
+sharing the top form `x^{lambda U}y^{lambda V}`. The pair is an automorphism iff
+this expansion is finite. Its initial weight is exactly `ord_{E_zeta}(y)` in
+identity (6). A growth or vanishing theorem for the `y_lambda` is a direct
+route; note that `02` Theorem 5.1 forbids the *formal* variant of this at the
+contact, so the argument must be run at the base point, where the expansion is
+genuinely polynomial.
+
+**(H10).** By `04` Theorem 4.1 the H10 residual source must be supported on the
+escape divisors. Any H10 adjoint/separator built only from contact data
+(`h,k`, the passport, the DZ bracket) cannot see it. R10-09's remaining
+`I_1` equality-order condition is, by `04` Theorem 2.1, the same object as the
+H9 contact; it should be re-derived at an escape place.
+
+## 6. Handoff
+
+Files, all in this directory, with per-file evidence labels:
+`00-working-packet.md`, `01-global-euler-frame.md`,
+`02-darboux-rigidity-and-termination-nogo.md`, `03-dicritical-identities.md`,
+`04-h9-h10-bridge-davenport-zannier.md`,
+`05-canonical-class-and-escape-divisor-exclusion.md`, this file.
+Checkers: `check_r11_euler_frame.py`, `check_r11_darboux_rigidity.py`,
+`check_r11_dicritical.py`, `check_r11_dz_bridge.py`,
+`check_r11_canonical_class.py`. All PASS, all under a minute, no Groebner basis
+over Q, no run over 60 seconds.
+
+Controller actions suggested (NOT taken here, per the worker protocol):
+add the two refuted routes R1 and R2 to the PLAN section 7 stop list; record
+(ESC) as a live item; do not promote anything in this lane without an
+independent review, in particular not Theorem 3 of `02`, on which R1 depends.
+
+## 7. Non-claims
+
+This lane does NOT claim: H9; H10; unrestricted JC2; that escape divisors do
+not exist; that the near-DZ passport is realizable for every `(m,n,E)` (only
+for the six tuples exhibited); any statement about `d_{E_0}` beyond
+`d_{E_0}>=1` (the chart covering degree is left OPEN in `03` section 4); any
+promotion of R10-03/R10-08, R10-07, R10-04, R10-09 or R10-05 beyond their
+recorded evidence classes.
