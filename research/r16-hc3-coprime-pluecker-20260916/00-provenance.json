@@ -1,0 +1,26 @@
+{
+  "task": "R16-HC3 exact coprime Pluecker/Newton solver",
+  "branch": "worker/r16-hc3-coprime-pluecker-20260916",
+  "base": "9da00616268507be84b6c548bdf1ef222c43dde5",
+  "heads_fetched": {
+    "X1": "777467962092a1060b9a8e94de28f9f89c12368c",
+    "HC2": "5f3e63293b7c8fababd4f3609978ca9780dfba6b",
+    "X2": "a4a52d98d2058675f488e89827dcbbd79e2d388f",
+    "oneshot_plucker_newton": "7574fda5ad0636b89e988bd2ee53bc2959aa42d2"
+  },
+  "equations": {
+    "surface": "q^2*r=w*(w-1)",
+    "bracket": "q^2*(F_q*G_w-F_w*G_q) in the faithful Laurent embedding",
+    "regularity": "[w*(w-1)]^ceil(j/2) divides every weight -j coefficient",
+    "row": "sum_{i+j+1=k}(i*f_i*g_j'-j*f_i'*g_j)=kappa*[k=0]",
+    "decomposability": "p_ij=f_i*g_j-f_j*g_i; every Pluecker quadric must vanish"
+  },
+  "not_repeated": [
+    "HC2 seven-monomial shared-support certificate",
+    "X1 enlarged support {1,q,r,qr,w,qw,rw,qrw,q^2}",
+    "fixed-q/fixed-r dual census and finite component lifting",
+    "one-shot constant quadratic separator falsifier"
+  ],
+  "runtime": "Local exact arithmetic is available; repository reads and writes use the GitHub connector because direct git DNS is unavailable.",
+  "status": "INPUTS_FROZEN; no mathematical outcome in this checkpoint"
+}
