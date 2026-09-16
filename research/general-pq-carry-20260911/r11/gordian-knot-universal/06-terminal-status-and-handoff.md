@@ -49,6 +49,11 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 29 | Exact `kappa`-form identities for the cover objects, including `(z^2-1)Psi=[(z^2-1)Q+2]^2-(2z)^2` and the never-degenerate Wronskian `W(A,B)=2[zG'-(1+G)]` | `10` |
 | 24 | R10-06's three LEADING marks satisfy the reduction's own identity `2lc(U)=-lc(N)+lc(Cbar)^2/128` identically in `d` and on both `theta` branches: an exact cross-check between R10-06's constants and this lane's lift bookkeeping | `10` |
 
+| 30 | **The contact CONDITION is automatic** at every `D_E>=1` dicritical (adjunction + Riemann-Hurwitz), so it selects nothing and the whole content of the H9 terminal state is the mark `H>=1` | `13` |
+| 31 | **Some escape divisor is DEEP:** `e_E = kap(E)+1 = H-R >= 2` and `W_1 == 0` there; the ramification index at a finite-value place is exactly `e_E`, so `B_fin = sum a_E(e_E-1)` | `15` |
+| 32 | `mu >= 2` always, `mu >= 3` when a sheet survives; `mu <= 1 + B_fin`; and `mu <= 2 m n U V` from the Newton rectangle plus the two budgets. **`mu<=2` would close JC2** | `15`,`16` |
+| 33 | Cross-lane: a sibling lane proves "no global negative Euler eigenfunction" by a different route (closed rational functions), independently confirming `02` Thm 1.1 and hence the `015` NO-GO | `16` |
+
 ## 3. What is REFUTED (do not retry)
 
 **R1. The R10-07 `015` termination route is dead.** `015` proposed to close H9
@@ -66,6 +71,14 @@ not exist. Explicit constant-Wronskian witnesses are exhibited at `(2,3,1)`,
 `144`. Add to the dead-route list: *"exclude the terminal Belyi passport"* and
 *"search for angular data over Q only"* (the `(3,5,1)` witness is irrational;
 a rational grid search returns a false negative, as recorded in `03` section 5).
+
+**R5. The contact condition is not a selector.** `13` Theorem 2.1: it holds at
+every `D_E>=1` dicritical of every Keller pair, automorphisms included. Do not
+look for an exclusion there.
+
+**R6. `Delta_y = 0` is false.** `14` section 2: the GGV starting-weight mark
+makes the `y`-free row short (`deg_x P(x,0) <= W/rho`, far below `mU`), so the
+cheap route to H9 through `11` Corollary 3.3 is closed.
 
 **R-2. Derived objects are not unknowns (this lane's own error, twice).** Two
 drafts of `10` treated `ell`, `v` (hence `L`, `V`, `M`, `N`) as independent
@@ -135,7 +148,10 @@ the Newton polygon for the weight `(R*,-H)`, `R*=deg A`: the leading form of
 `P` (and of `Q`) must vanish at the branch direction, forcing a next corner.
 This is the exact mirror of H9 and, unlike H9, it is where `Diff(P,Q)` lives.
 
-**(ESC-DESC) — the concrete continuation of (ESC).** `09` Theorem 2.1 gives the
+**(MU<=2) — shortest sufficient condition.** By `16` Corollary 2.3,
+`3 <= mu <= min(2mnUV, 1+B_fin)`; any proof of `mu<=2` closes JC2 outright.
+
+**(ESC-DESC) — the concrete continuation of (ESC), now assuming `e_E>=2`.** `09` Theorem 2.1 gives the
 first Newton step on the escape side. Supply a well-founded measure on escape
 charts that strictly decreases at each peeling of the polynomial centre `A`
 while `H>=R+1` is preserved (or fails, which also closes the case), so that the
@@ -203,7 +219,10 @@ Files, all in this directory, with per-file evidence labels:
 `08-dicritical-escape-and-sheet-loss.md`,
 `09-escape-side-first-descent-step.md`,
 `10-b16-m0-zero-single-divisibility.md`,
-`11-explicit-bound-on-the-h9-mark-H.md`, this file.
+`11-explicit-bound-on-the-h9-mark-H.md`, `12-constraint-sheet.md`,
+`13-contact-condition-is-automatic.md`, `14-strategy-and-fallbacks.md`,
+`15-escape-divisors-are-deep.md`, `16-cross-lane-and-degree-bound.md`,
+this file. **Read `14` for the route plan and `12` for the proved inputs.**
 Checkers: `check_r11_euler_frame.py`, `check_r11_darboux_rigidity.py`,
 `check_r11_dicritical.py`, `check_r11_dz_bridge.py`,
 `check_r11_canonical_class.py`, `check_r11_unified_row.py`,

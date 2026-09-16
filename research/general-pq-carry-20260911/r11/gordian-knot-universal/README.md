@@ -23,3 +23,6 @@ Checkers (all PASS, all under a minute, no Groebner over Q):
     python3 check_r11_escape_descent.py
     python3 check_r11_b16_reduction.py
     python3 check_r11_H_bound.py
+    python3 check_r11_contact_automatic.py
+    python3 check_r11_deep_escape.py
+    python3 check_r11_mu_bound.py
