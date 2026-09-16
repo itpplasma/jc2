@@ -1,152 +1,268 @@
 metadata:
-  version: r11-20260916
+  version: r15-integrated-20260916
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  controller_base: a193e0c5d630d84994d939c7e5daba4eb4915003
-  integration_note: docs/r11-integration-20260916.md
+  controller_base: fd68b18d7b24fc80001263d61ba6103dd1384f02
+  integration_note: docs/r15-integration-20260916.md
   rule: presence_on_main_is_not_evidence_promotion
+  terminal_success: false
+  primary_frontier: ARBITRARY_DEGREE_LAST_ROW
+  counterexample_frontier: POISSON_BRACKET_ONE
+  review_note: R15-C0 ended before the strongest late U1/U2 claims; those remain AUTHOR-PROOF
 
 nodes:
-  FRONTEND:
-    status: reviewed_or_quoted_foundation
-    statement: reduction from a Keller nonautomorphism to the registered corner/marked framework
-  H6_U1:
-    status: reviewed_infrastructure
-    depends_on: [FRONTEND]
-    statement: H6 marked Laurent atlas plus translated endpoint bridge plus complete two-ended U1 normal form
-  RADIAL_BOUNDARY:
-    status: independent_review_PASS_freeze_pending
-    depends_on: [H6_U1]
-    source: r10-03 repaired radial theorem reviewed by r10-08
-    scope: all previously routed H9 boundary sectors at the supplied H6 input scope
-  KELLER_LIE_FRAME:
-    status: author_proof_review_candidate
-    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-core
-    statement: commuting Keller derivations, Euler brackets, divergence and Hamiltonian potential identities
-  KEY_SYSTEM:
-    status: author_proof_review_candidate
-    depends_on: [KELLER_LIE_FRAME, H6_U1]
-    statement: finite terminal key polynomial system, d=alpha*ell-1 and pure-right-edge leading key coefficient
-  SOURCECLASS:
-    status: author_proof_review_candidate
-    source: research/general-pq-carry-20260911/r10/01-h9-global-defect
-    statement: literal-ring Bezout/source-class reconstruction compatible with base change and nilpotents
-    controls:
-      exact_symbolic_assertions_recorded: 539
-      nilpotent_calibration_source_ideal: (lambda^2)
-  ASTRA_PLACE_REPAIR:
-    status: negative_control_plus_corrected_identity
-    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-astra-b
-    statement: naive place balance can cancel; corrected j_s formula contains D_s and epsilon_s
-  H10_EULER_BRIDGE:
-    status: structural_only_no_new_obstruction
-    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-core
-    statement: H10 moments arise as residues of weighted Euler one-form; derivative reproduces known recurrence
-  H9_FULL_SOURCE:
-    status: OPEN
-    depends_on: [RADIAL_BOUNDARY, H6_U1]
-    statement: complete globally marked positive-contact full-source incidence ideal saturated by kappa is the unit ideal on every actual stratum
-  H10_ALL_STRATA:
-    status: OPEN
-    depends_on: [H9_FULL_SOURCE, H6_U1]
-    statement: b_source is not in image(T) for the complete literal raw marked U1 map on every admissible H9 fibre
-  STABLE_LATTICE_BRIDGE:
-    status: OPEN
-    depends_on: [SOURCECLASS, ASTRA_PLACE_REPAIR, KEY_SYSTEM]
-    statement: literal-ring stable-lattice/different theorem strong enough to imply H9_FULL_SOURCE and H10_ALL_STRATA with exact place/fibre bookkeeping
-  FORMAL_TO_RATIONAL_EIGENFUNCTION:
-    status: OPEN
-    depends_on: [KEY_SYSTEM, H6_U1]
-    statement: terminal formal marked eigenfunction forced by the full system globalizes to a rational eigenfunction in the original function field with required leading data
-  SOL_NO_GLOBAL_EIGENFUNCTION:
-    status: author_proof_review_candidate
-    source: research/general-pq-carry-20260911/r11/gordian-knot-sol
-    statement: under the quoted invariant-field inputs, the terminal mixed Belyi/Kummer data exclude the corresponding global rational eigenfunction
-  NONPROPERNESS_LINE:
-    status: OPEN
-    source_candidate: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
-    statement: prove the Keller nonproperness set admits the special affine line required by the conditional degree-one criterion
-  FABLE_LINE_IMPLIES_MU1:
-    status: author_proof_review_candidate
-    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
-    statement: existence of the required avoiding line through a regular/unramified target implies degree one
-  B16:
-    status: OPEN
-    statement: uniform emptiness of the actual fixed-source B16 fibres in both m0=0 and m0!=0 sectors
-  INVERSE_THEOREM:
-    status: BLOCKED
-    depends_on: [H9_FULL_SOURCE, H10_ALL_STRATA]
-    statement: no Keller nonautomorphism and all four polynomial inverse identities
-  LEAN_FULL_JC2:
-    status: BLOCKED
-    depends_on: [INVERSE_THEOREM]
-    statement: kernel-checked unrestricted JC2 with no hidden H9/H10/globalization axiom
+- id: FRONTEND
+  status: OPEN
+  statement: Construct the arbitrary-input preparation/coverage needed by the legacy marked-corner route.
+  boundary: Not required by a direct original-source degree-one proof, but still required by the legacy H9/H10 route.
+
+- id: ORIGINAL_DEGREE_ONE
+  status: OPEN
+  statement: For every original plane Keller pair prove [C(x,y):C(P,Q)]=1, or directly construct a polynomial inverse.
+  missing: Current quadratic/cubic theorems do not supply an arbitrary-rank or legal degree-reduction theorem.
+
+- id: DEGREE_ONE_FOUR_IDENTITIES
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  depends_on: [ORIGINAL_DEGREE_ONE]
+  statement: Original generic degree one implies x,y in C[P,Q] and yields all four polynomial inverse identities.
+  source: R13/R14-C0 independent reconstruction
+  boundary: This is a consumer; it does not produce degree one.
+  files:
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/contract.md
+
+- id: P1_R14_RESTRICTED_CLASSES
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  statement: P1 excludes rational mates for its guarded C[x,xy] class and classifies all Keller mates for P=x+H_d.
+  boundary: The guards do not cover general mixed-weight P.
+  files:
+  - research/general-pq-carry-20260911/r14/p1-complex-completion/STATUS.md
+
+- id: P1_R15_PUNCTURE_IMAGE
+  status: AUTHOR-PROOF
+  statement: Individual-place residue image and finite-P boundary-pole contradiction at exact scope; higher moments form unbounded pole ladders.
+  result: Ordinary residue is the unrestricted local cokernel; higher principal parts alone do not give independent local annihilators.
+  missing: Connect the restricted global polynomial/native image to a noncancellable arbitrary-counterexample coefficient.
+  files:
+  - research/general-pq-carry-20260911/r15/p1-residue-principalpart/STATUS.md
+
+- id: P1_CHAT_RECOVERY
+  status: AUTHOR-PROOF-CHAT-RECOVERY
+  statement: Recovered unpushed restricted source-module decomposition, non-finite-generation control and explicit same-value puncture selectors.
+  boundary: Chat recovery only; not independently reviewed and not an unrestricted Keller theorem.
+  files:
+  - research/general-pq-carry-20260911/r15/chat-recovery/README.md
+
+- id: P2_R15_BOUNDARY
+  status: AUTHOR-PROOF
+  statement: Simultaneous original-source divisor/puncture dictionary, exit balance, and forced-minimal counterfamily.
+  result: Minimality/tree/frame/Camacho-Sad data alone cannot supply the desired universal lower self-intersection bound.
+  missing: Eliminate contracted positive attachments in the genuinely finite-image case.
+  files:
+  - research/general-pq-carry-20260911/r15/p2-resolved-boundary/STATUS.md
+
+- id: P2_CONTRACTED_EXIT
+  status: INDEPENDENT-PASS
+  depends_on: [P2_R15_BOUNDARY]
+  statement: Under the stated finite-image antecedents, a positive neighboring exit is forced to be contracted.
+  review: R15-C0 late-return review independently reconstructed this scoped implication.
+  boundary: Contracted attachments themselves are not excluded.
+  files:
+  - research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md
+
+- id: U1_QUADRATIC_KELLER
+  status: AUTHOR-PROOF
+  statement: Every Keller pair with P=A(x)y^2+B(x)y+C(x) has A in C*, B^2-4AC=alpha*x+beta, explicit mate form and all four polynomial inverse identities.
+  result: Complete degree_y(P)=2 classification with unrestricted mate degree.
+  missing: Independent hostile review; no arbitrary-coordinate reduction to this sector.
+  files:
+  - research/general-pq-carry-20260911/r15/u1-gordian-synthesis/05-last-row-termination.md
+
+- id: U2_CUBIC_KELLER
+  status: AUTHOR-PROOF
+  statement: Every Keller pair with degree_y(P)=3 is a polynomial automorphism; the nonmonic theorem forces the leading coefficient to be constant and the monic analysis closes the remaining case.
+  result: Complete cubic classification with unrestricted mate degree and explicit inverse assembly.
+  falsifier: P=x+y^d,Q=y shows ramified generic x-projection itself is not forbidden.
+  missing: Independent hostile review and arbitrary-rank generalization.
+  files:
+  - research/general-pq-carry-20260911/r15/u2-arbitrary-degree-fibre/10-nonmonic-cubic-last-row.md
+
+- id: ARBITRARY_DEGREE_LAST_ROW
+  status: OPEN
+  depends_on: [U1_QUADRATIC_KELLER, U2_CUBIC_KELLER]
+  statement: Generalize the original-field connection/trace-dual/last-row argument to arbitrary rank or prove a legal polynomial coordinate reduction to rank <=3.
+  minimal_missing_lemma: Control several repeated branch clusters and clear all trace-dual denominators while retaining a finite highest-p termination row, or replace this by a legal strictly decreasing coordinate invariant.
+  warning: deg_y alone is not invariant under polynomial automorphisms.
+
+- id: X2_SURFACE_DECODER
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  statement: For even n, a single pair {F,G}=1 in B_n gives an exact polynomial plane Keller map with the collision (1,0)!=(-1,-2).
+  missing: An actual bracket-one pair.
+  files:
+  - research/general-pq-carry-20260911/r14/x2-plane-construction/04-native-poisson-producer.md
+
+- id: X1_POISSON_EXCLUSIONS
+  status: AUTHOR-PROOF
+  depends_on: [X2_SURFACE_DECODER]
+  statement: Unbounded no-mate theorems exclude fixed q/r, one-sided weights, weighted-homogeneous, affine-r, monomial-r, separated-potential and related Poisson-shear families.
+  boundary: Arbitrary genuinely two-sided mixed F remains open.
+  files:
+  - research/general-pq-carry-20260911/r15/x1-poisson-counterexample/05-unbounded-theorem-or-counterexample.md
+  - research/general-pq-carry-20260911/r15/x1-poisson-counterexample/10-separated-potential-obstruction.md
+
+- id: HC2_MIXED_BINOMIAL
+  status: INDEPENDENT-PASS
+  depends_on: [X2_SURFACE_DECODER]
+  statement: For F=a*r^m+q^k, m,k>=1 and a!=0, an explicit critical-quotient dual annihilates {F,G} for every polynomial G; Poisson shears transport the obstruction.
+  review: R15-C0 independently reconstructed the all-support quotient proof.
+  boundary: This family does not cover arbitrary mixed F.
+  files:
+  - research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md
+
+- id: X1_BOUNDED_COMPUTE
+  status: EXACT-COMPUTATION-SCOPED
+  depends_on: [X2_SURFACE_DECODER]
+  statement: Exact complete-support and fixed-F systems are excluded at recorded finite supports; cap-16 named fixed-F arrays for n=2,4,6 returned exact no-mate certificates.
+  boundary: Finite support/cap results are not universal. Cap 20 was launched but no interpreted result was committed.
+  files:
+  - research/general-pq-carry-20260911/r15/x1-poisson-counterexample-ert/07-cluster-results-and-handoff.md
+
+- id: U1_LND_PLINTH
+  status: AUTHOR-PROOF
+  depends_on: [X2_SURFACE_DECODER]
+  statement: The exact LND classification/plinth ideal on B_n excludes every nonzero locally nilpotent direction in the Hamiltonian pencil of a bracket-one pair.
+  boundary: Arbitrary Hamiltonians need not be locally nilpotent.
+  files:
+  - research/general-pq-carry-20260911/r15/u1-gordian-synthesis/03-special-fibre-and-LND.md
+
+- id: U1_CUBIC_NATIVE_FIBRE
+  status: AUTHOR-PROOF
+  depends_on: [X2_SURFACE_DECODER, U2_CUBIC_KELLER]
+  statement: A genuine constant-wr cubic family on B_n with distinct q=0 roots has no rational Poisson mate; the native pullback has no rational Jacobian mate in C(x,y).
+  boundary: Repeated-root, variable-leading-coefficient and higher chart-degree strata remain.
+  files:
+  - research/general-pq-carry-20260911/r15/u1-gordian-synthesis/10-cubic-native-fibre-obstruction.md
+
+- id: POISSON_BRACKET_ONE
+  status: OPEN
+  depends_on: [X2_SURFACE_DECODER, X1_POISSON_EXCLUSIONS, HC2_MIXED_BINOMIAL, U1_LND_PLINTH, U1_CUBIC_NATIVE_FIBRE]
+  statement: Find a surviving genuinely mixed F,G in B_n with {F,G}=1, or prove a universal no-pair theorem for the remaining class.
+  missing: Surviving candidates must be genuinely two-sided, chart-degree >=3, outside all known critical/dual/shear families and with no LND pencil direction.
+
+- id: POISSON_COUNTEREXAMPLE
+  status: OPEN
+  depends_on: [POISSON_BRACKET_ONE]
+  statement: Decode a bracket-one pair to native P,Q, verify J=1 and the explicit even-n collision.
+  boundary: No candidate exists at integration time.
+
+- id: COMPLETE_TERMINAL_COMPILER
+  status: OPEN
+  statement: Legacy route only: compile every reached marked H6/U1 sector into the complete literal native coefficient system.
+  boundary: Not required by a successful direct original-source last-row proof.
+
+- id: H9_FULL_SOURCE
+  status: OPEN
+  depends_on: [FRONTEND, COMPLETE_TERMINAL_COMPILER]
+  statement: Legacy route only: exclude every complete globally marked positive-contact full-source incidence stratum.
+  warning: Contact-only, finite-row and projected-image arguments have explicit controls.
+
+- id: H10_ALL_STRATA
+  status: OPEN
+  depends_on: [H9_FULL_SOURCE, COMPLETE_TERMINAL_COMPILER]
+  statement: Legacy route only: prove full source nonmembership on every reached stratum.
+  warning: Fraction-field span, reduced fibres and finite prefixes are insufficient.
+
+- id: LEGACY_H9_H10_TO_INVERSE
+  status: CONDITIONAL
+  depends_on: [H9_FULL_SOURCE, H10_ALL_STRATA]
+  statement: If the complete legacy construction arrows and H9/H10 exclusions are supplied, no Keller nonautomorphism remains and the inverse consumer closes.
+
+- id: INVERSE_THEOREM
+  status: OPEN
+  depends_on: [ORIGINAL_DEGREE_ONE, DEGREE_ONE_FOUR_IDENTITIES]
+  statement: Unrestricted JC2 with all four polynomial inverse identities.
+  boundary: Primary current route is original degree one; legacy H9/H10 is an alternative path recorded separately.
+
+- id: LEAN_FULL_JC2
+  status: BLOCKED
+  depends_on: [INVERSE_THEOREM]
+  statement: Kernel-checked unrestricted JC2 with no hidden preparation, H9/H10, globalization or finite-generation axiom.
 
 candidate_bypass_edges:
-  - from: STABLE_LATTICE_BRIDGE
-    to: [H9_FULL_SOURCE, H10_ALL_STRATA]
-  - from: FORMAL_TO_RATIONAL_EIGENFUNCTION
-    via: SOL_NO_GLOBAL_EIGENFUNCTION
-    to: [H9_FULL_SOURCE, H10_ALL_STRATA]
-  - from: NONPROPERNESS_LINE
-    via: FABLE_LINE_IMPLIES_MU1
-    to: INVERSE_THEOREM
+- from: ARBITRARY_DEGREE_LAST_ROW
+  to: ORIGINAL_DEGREE_ONE
+- from: LEGACY_H9_H10_TO_INVERSE
+  to: INVERSE_THEOREM
+- from: POISSON_BRACKET_ONE
+  via: X2_SURFACE_DECODER
+  to: POISSON_COUNTEREXAMPLE
+- from: P1_R15_PUNCTURE_IMAGE
+  via: P2_R15_BOUNDARY
+  to: ARBITRARY_DEGREE_LAST_ROW
 
 blocked_inferences:
-  - id: naive_place_identity
-    status: INVALID_WITHOUT_EXTRA_CANCELLATION
-    reason: Astra-B full-source counterexample; retain D_s and epsilon_s
-  - id: euler_bridge_derivative_closes_H10
-    status: INVALID
-    reason: derivative is the already-known moment recurrence
-  - id: fixed_V_polynomial_correction_terminates
-    status: INVALID
-    reason: exact Euler-orbit x-degree grows with iteration
-  - id: leading_key_radial_inequality_is_contradiction
-    status: INVALID
-    reason: it follows automatically from top-degree/power data
-  - id: support_contact_defect_alone_closes_H9
-    status: INVALID
-    reason: explicit descended non-Keller controls satisfy projected data while failing other Jacobian rows
-  - id: projected_image_elimination_before_contact
-    status: INVALID
-    reason: projected marked image can be nonclosed on zero strata
-  - id: reduced_fibre_reasoning_for_sourceclass
-    status: INVALID
-    reason: nilpotent calibration has source ideal (lambda^2)
+- id: polynomial_primitive_implies_unramified_projection
+  status: REFUTED
+  reason: P=x+y^d,Q=y has J=1, ramified generic x-projection and an original polynomial primitive.
+- id: finite_jet_incompatibility_closes_poisson
+  status: REFUTED
+  reason: X1/HC2 construct compatible polynomial approximants to arbitrary finite q-adic depth.
+- id: higher_principal_parts_give_new_local_cokernel
+  status: REFUTED
+  reason: P1 computes the unrestricted local differential cokernel as ordinary residue only; higher moments transgress.
+- id: finite_punctures_imply_brieskorn_coherence
+  status: REFUTED
+  reason: P1 produces unbounded higher pole ladders.
+- id: boundary_minimality_gives_universal_lower_bound
+  status: REFUTED
+  reason: P2 forced-minimal identity-map family saturates the available upper/index constraints for unbounded parameters.
+- id: lnd_classification_excludes_all_hamiltonians
+  status: REFUTED
+  reason: U1 uses the LND classification only for LND directions; arbitrary Hamiltonians need not be LND.
+- id: sum_of_brackets_is_single_bracket
+  status: REFUTED
+  reason: X2/X1 explicitly separate bracket width one from a sum representation.
+- id: finite_support_exclusion_is_universal
+  status: REFUTED
+  reason: Exact bounded systems prove only their recorded support/cap.
+- id: rational_darboux_descent_is_polynomial_descent
+  status: REFUTED
+  reason: R13 NC4/NC5 controls remain in force.
+- id: aggregate_residue_replaces_individual_punctures
+  status: REFUTED
+  reason: P1/P2 retain distinct missing places, including same target value and unramified points.
 
 critical_paths:
-  canonical:
-    - FRONTEND
-    - H6_U1
-    - RADIAL_BOUNDARY
-    - H9_FULL_SOURCE
-    - H10_ALL_STRATA
-    - INVERSE_THEOREM
-    - LEAN_FULL_JC2
-  stable_lattice_bypass:
-    - SOURCECLASS
-    - ASTRA_PLACE_REPAIR
-    - STABLE_LATTICE_BRIDGE
-    - H9_FULL_SOURCE
-    - H10_ALL_STRATA
-    - INVERSE_THEOREM
-  eigenfunction_bypass:
-    - KEY_SYSTEM
-    - FORMAL_TO_RATIONAL_EIGENFUNCTION
-    - SOL_NO_GLOBAL_EIGENFUNCTION
-    - INVERSE_THEOREM
-  line_bypass:
-    - NONPROPERNESS_LINE
-    - FABLE_LINE_IMPLIES_MU1
-    - INVERSE_THEOREM
+  primary_positive:
+  - U1_QUADRATIC_KELLER
+  - U2_CUBIC_KELLER
+  - ARBITRARY_DEGREE_LAST_ROW
+  - ORIGINAL_DEGREE_ONE
+  - DEGREE_ONE_FOUR_IDENTITIES
+  - INVERSE_THEOREM
+  - LEAN_FULL_JC2
+  counterexample:
+  - X2_SURFACE_DECODER
+  - X1_POISSON_EXCLUSIONS
+  - HC2_MIXED_BINOMIAL
+  - U1_LND_PLINTH
+  - U1_CUBIC_NATIVE_FIBRE
+  - POISSON_BRACKET_ONE
+  - POISSON_COUNTEREXAMPLE
+  legacy:
+  - FRONTEND
+  - COMPLETE_TERMINAL_COMPILER
+  - H9_FULL_SOURCE
+  - H10_ALL_STRATA
+  - LEGACY_H9_H10_TO_INVERSE
+  - INVERSE_THEOREM
 
 formalization_policy:
-  consume_only: exact_reviewed_scope
+  consume_only: exact_independently_reviewed_scope
   author_proof_claims: explicit_interface_until_reviewed
+  chat_recovery: provenance_only_until_reconstructed_and_reviewed
   forbidden_shortcuts:
-    - hide_open_H9_or_H10_in_opaque_stronger_axiom
-    - replace_literal_ring_by_fraction_field_without_theorem
-    - discard_nilpotent_or_rank_drop_strata
-    - formalize_naive_place_identity
+  - hide_open_arbitrary_rank_or_H9_H10_in_opaque_provider
+  - replace_original_field_by_auxiliary_extension
+  - replace_literal_polynomial_descent_by_fraction_field_membership
+  - discard_individual_punctures_or_nonreduced_strata
   terminal_requirement: sorry-free axiom-audited unrestricted JC2 with all four inverse identities

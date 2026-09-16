@@ -1,97 +1,86 @@
-# JC2 endgame dashboard — R11 integrated
+# JC2 endgame dashboard — R15 integrated
 
-Updated 16 September 2026 after the R11 controller audit. The unrestricted plane Jacobian conjecture is **OPEN**. `main` now preserves the R9/R10 research history plus all audited R11 packets with provenance-safe names. Merge presence is not evidence promotion.
+Updated 16 September 2026 after history-preserving integration of the R14/R15 research packets. The unrestricted two-dimensional Jacobian Conjecture over C is **OPEN**. No exact polynomial plane Keller counterexample has been produced. Presence on `main` preserves provenance and does not promote AUTHOR-PROOF claims beyond their reviewed scope.
 
-## Terminal theorem
+## Terminal target
 
-For every `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, construct polynomial `g1,g2` and prove all four identities
+For every `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, prove that `(P,Q)` is a polynomial automorphism and construct polynomial `A(U,V),B(U,V)` with
 
-    g1(P,Q)=x,   g2(P,Q)=y,
-    P(g1,g2)=r, Q(g1,g2)=s.
+    A(P,Q)=x,  B(P,Q)=y,
+    P(A,B)=U,  Q(A,B)=V.
 
-No degree, genericity, properness, Galois, boundary or smoothness hypothesis may survive in the terminal theorem.
+The alternative terminal outcome is an explicit characteristic-zero polynomial Keller pair with an independently verified collision or generic degree greater than one.
 
-## Canonical audited route
+## Integrated provenance
 
-    reviewed/quoted front end
-      -> H6 marked Laurent atlas
-      -> translated endpoint bridge
-      -> U1 complete two-ended marked normal form
-      -> repaired radial boundary routing
-      -> H9 universal positive-contact full-source exclusion
-      -> H10 universal all-strata source nonmembership
-      -> no Keller nonautomorphism
-      -> four inverse identities.
+`main` now materializes the complete reviewed R14 packet and HC1 exact-computation packet, plus the final R15 worker directories. Exact heads and scope are recorded in `docs/r15-integration-20260916.md`; the compact dependency graph is `docs/proof-graph.yaml`. The conflicting X1 branches are preserved separately: `x1-poisson-counterexample/` is the final theory packet and `x1-poisson-counterexample-ert/` is the exact cluster/compute archive. Chat-only results that could not push are preserved in `r15/chat-recovery/README.md`.
 
-The R10 repaired radial theorem has an independent review PASS at its supplied scope; formal evidence promotion/freeze is still a distinct controller gate. H9 and H10 remain the two load-bearing open paper arrows.
+## Primary positive frontier
 
-## R11 settled structural information
+### U1 quadratic theorem — AUTHOR-PROOF, independent review pending
 
-R11 derives a common Keller/Lie/key package: commuting Keller derivations, Euler semidirect brackets, finite terminal key support, and a weighted Euler/Hamiltonian potential whose residues recover the H10 moment system. This unifies the *source* of the H9/H10 equations but does not itself create a contradiction.
+For `P=A(x)y^2+B(x)y+C(x)` with a polynomial mate and constant nonzero Jacobian, U1 proves
 
-The audit also removes four false shortcuts from the critical path:
+    A=a in C*,
+    B^2-4aC=alpha*x+beta, alpha in C*,
 
-- the naive local-place identity `j_s=-bZ/E` is not unconditional; use the Astra-B corrected formula with `D_s` and `epsilon_s`;
-- differentiating the Euler/moment bridge only recovers the old H10 recurrence;
-- fixed-`V` polynomial correction cannot terminate because the `x`-degree of `V^N y` grows exactly;
-- the leading-key radial inequality is automatic degree bookkeeping, not an exclusion.
+classifies every mate and supplies all four polynomial inverse identities. There is no degree bound on the mate.
 
-Further Fable no-go controls rule out contact-only selection, `Delta_y=0`, local formal escape exclusion and scalar divisorial budgets as standalone terminal arguments.
+### U2 complete cubic theorem — AUTHOR-PROOF, independent review pending
 
-## Exact open endgame
+For every `P=A(x)y^3+B(x)y^2+C(x)y+D(x)` having a polynomial Keller mate, U2 proves that the leading coefficient is constant and combines this with its monic cubic analysis to classify **all degree_y(P)=3 Keller pairs as polynomial automorphisms**, with unrestricted mate degree.
 
-### R14-HC1 exact elimination producer
+U2 also gives the necessary falsifier `P=x+y^d,Q=y`: a polynomial primitive can coexist with a ramified generic `x`-projection. Therefore the unrestricted theorem cannot be “ramification is impossible” or “deg_y>1 is impossible.”
 
-Owner: `worker/r14-hc1-exact-elimination-20260916`
-Status (hc1, 16 Sep 15:13): sCluster jobs 2791476/2791477 completed; manifests and result checksums independently verified; exact scoped certificates and handoff committed on worker; done
+### Active target — ARBITRARY_DEGREE_LAST_ROW
 
-### R15-X1 direct Poisson counterexample producer
+Generalize the rank-3 original-field connection / trace-dual denominator removal / highest-`p` last-row termination to arbitrary rank, or produce a legal polynomial source-coordinate move that strictly decreases an invariant complexity and terminates in the proved rank <=3 sectors.
 
-Owner: `worker/r15-x1-poisson-counterexample-ert-20260916`
-Status (x1, 16 Sep 17:48): cap-16 array completed and retrieved; all 15 exact certificates checksum-verified; cap-20 array still running; expected end: retrieve and independently verify cap-20, then hand off bounded diagnostics
+Higher-rank issues already isolated by U2:
 
-### H9
+- multiple repeated branch clusters;
+- trace-dual pole bounds may not remove every coefficient denominator by the cubic proof;
+- more highest-`p` channels;
+- `deg_y` itself is not coordinate invariant.
 
-Prove the complete globally marked positive-contact full-source incidence scheme empty after `kappa`-saturation, uniformly over every actual corner/contact stratum. Projection before contact/elimination is unsafe and support/contact/binomial-defect data alone are insufficient.
+If this produces original degree one, the independently audited degree-one -> four-inverse consumer closes the theorem.
 
-### H10
+## Original-source residue / boundary support
 
-For the complete literal raw marked U1 coefficient map `T`, prove
+R15-P1 proves the individual-place residue image and a finite-`P` boundary-pole contradiction at its exact scope. Its higher-moment recurrences produce unbounded pole ladders, so “finitely many punctures => finite Brieskorn/coherence” is invalid. The earlier unpushed P1 chat packet is preserved in `r15/chat-recovery/`; it contains a restricted module decomposition/non-finite-generation control and explicit same-target-value puncture selectors, not an unrestricted theorem.
 
-    b_source notin image(T)
+R15-P2 gives the simultaneous original-source divisor/puncture dictionary and exact exit balances. C0 independently passed the contracted-positive-exit refinement under its explicit finite-image antecedents. P2's unbounded forced-minimal family shows that minimality, source-tree, frame and Camacho-Sad data alone cannot give the missing universal lower self-intersection bound. The surviving geometric target is elimination of contracted positive attachments in the genuine finite-image case, preferably driven by the higher-rank generic-fibre obstruction rather than another broad boundary campaign.
 
-on every H9 fibre, including rank-drop, collision and nonreduced strata. Fraction-field span, reduced-set reasoning and finite row prefixes are insufficient.
+## Direct counterexample frontier — Poisson/Danielewski producer
 
-### Unified H9/H10 candidates
+For even `n`, R14-X2 constructs
 
-Highest-value routes now are:
+    B_n=C[q,w,r]/(q^n r-w(w-1))
 
-1. a literal-ring stable-lattice/different theorem with correct place/fibre bookkeeping and the Astra correction term;
-2. a global marked source-class / nonlinear Koszul obstruction preserving literal coefficients, descent, sheets and incidence;
-3. a formal-terminal-eigenfunction -> global-rational-eigenfunction theorem, which can feed the independent Sol/Kummer contradiction.
+and an exact polynomial decoder such that one `{F,G}=1` yields native polynomial `P=F(phi_n)/n,Q=G(phi_n)`, `J=1`, and the collision `(1,0)!=(-1,-2)`. No bracket-one pair has been found.
 
-### Independent bypasses / checkpoints
+R15-X1/HC2/U1 now exclude, without mate-degree bounds where stated: fixed `q/r`, one-sided weights, weighted-homogeneous coordinates, broad affine-`r`, monomial-`r`, separated-potential and Poisson-shear families, HC2's independently reviewed `F=a r^m+q^k` family, every LND Hamiltonian pencil direction, every chart-degree <=2 first coordinate, and a genuine constant-`wr` cubic family with no rational mate. Any surviving pair is genuinely two-sided/high-chart-degree and outside all known critical/dual/shear families.
 
-- Keller-specific nonproperness set theorem strong enough to produce the Fable LINE condition;
-- escape-divisor elimination or arithmetic ramification bounds (`mu<=2` would be decisive in the relevant framework);
-- a well-founded key/Newton descent invariant that defeats Euler-orbit degree growth rather than ignoring it;
-- global Euler-characteristic/pencil control including atypical corrections;
-- B16 fixed-source emptiness after the existing Pell/triangular reductions.
+The X1-ERT archive contains exact finite-support and fixed-F certificates through cap 16 at `n=2,4,6`. Cap 20 was launched but no interpreted result was committed; it is not evidence.
 
-## Resumed R10 source-class checkpoint
+## Review status
 
-The resumed source-class packet is now on `main`. It supplies a literal-ring Bézout/source-class construction and 539 exact symbolic assertions across its recorded checks. The calibration ideal `(lambda^2)` shows that nilpotent/nonreduced structure is real, so any universal saturation theorem must retain it. This is framework progress, not H9 closure.
+R14-C0 independently reviewed the guarded R14-P1 classes, R14-P2 original-source puncture interface, X2 sufficient decoder, bounded X1 certificates and the original-degree-one/four-inverse consumer. Its sparse-source arbitrary-`Q` theorem remains AUTHOR-PROOF.
 
-## R11 provenance
+R15-C0 independently passed at least HC2's mixed-binomial theorem, X1's enlarged finite-support Pluecker obstruction for `n=2,4,6`, and P2's contracted-positive-exit refinement. C0 ended before the strongest late U1/U2 results; those remain AUTHOR-PROOF pending hostile review.
 
-See `research/general-pq-carry-20260911/r11/README.md` and `docs/r11-integration-20260916.md`. The three workers that used the same `gordian-knot-universal` branch-local path are preserved on `main` as `-core`, `-fable` and `-astra-b`. The Sol packet retains its own name. No separately identifiable `opus`-named branch was found; model labels are not inferred beyond recorded provenance.
+## Legacy H9/H10 route
+
+The complete marked H6/U1 -> H9 -> H10 route remains an available fallback and is not declared false. It is no longer the sole dashboard path. R13-R15 controls rule out contact-only, finite-row, scalar-different, automatic polynomial-descent and finite-jet arguments as standalone closers. Do not reopen generic H9/H10 saturation without a new producer from the current original-source/Poisson frontiers.
+
+## Exact next work
+
+1. Independently review U1's quadratic theorem, U2's nonmonic cubic theorem, and U1's cubic native-fibre no-rational-mate theorem.
+2. Attack arbitrary rank `d>=4`: trace-dual denominator removal plus highest-`p` termination, or a legal polynomial degree-reduction theorem.
+3. Continue Poisson search only in genuinely two-sided/chart-degree >=3 survivor classes; any found pair goes immediately through the native J=1/collision validator.
+4. Use P1/P2 only to interpret a concrete higher-rank obstruction placewise and eliminate contracted finite-image exits; do not restart broad minimality arguments.
+5. Formalization consumes only independently reviewed statements at their exact scope. U1/U2 are not Gate-F inputs yet.
 
 ## Promotion policy
 
-A research packet may enter the load-bearing graph only at the scope actually independently reviewed/registered. AUTHOR-PROOF claims remain review gates. Counterexamples may invalidate downstream inferences immediately at their checked scope. A result may not be strengthened by replacing literal polynomial modules with fraction-field spans, by discarding nilpotents, or by conflating original-plane, U1, normalization/different and stable-lattice rings.
-
-## Formalization contract
-
-`itpplasma/jc2-formal` must track this graph exactly. Formalization may proceed aggressively on reviewed structural prerequisites, but it must expose open H9/H10/globalization statements as explicit interfaces rather than hide them behind opaque stronger hypotheses. The final success criterion is a `sorry`-free, axiom-audited theorem whose assumptions are only the ordinary mathematical foundations/quoted theorems deliberately accepted by the project and which proves unrestricted JC2 with all four inverse identities.
-
-The active compact dependency graph is `docs/proof-graph.yaml`; the full R11 audit is `docs/r11-integration-20260916.md`.
+Keep `PROVED-HERE`, `INDEPENDENT-PASS`, `AUTHOR-PROOF`, `EXACT-COMPUTATION`, `CONDITIONAL`, `NEGATIVE-CONTROL/REFUTED`, and `OPEN` separate. No completion percentage is maintained. The terminal theorem remains OPEN.
