@@ -200,6 +200,43 @@ nothing by itself. What it does is convert the escape weight, previously defined
 through a resolution, into three classical invariants of one smooth affine plane
 curve.
 
+## 2e. The whole pencil consists of SUBMERSIONS
+
+**Theorem 2e.1.** For every `c in C`, the polynomial `f_c := Q - cP` has
+nowhere-vanishing gradient: `f_c` is a SUBMERSION `C^2 -> C`, and every fibre
+`{f_c = t}`, for every `t`, is a smooth affine curve.
+*Proof.* `grad f_c = 0` gives `Q_x = c P_x` and `Q_y = c P_y`, whence
+`J(P,Q) = P_x(cP_y) - P_y(cP_x) = 0`, contradicting `J(P,Q) = kappa in C^*`.
+Smoothness of every fibre is the same computation at the level of `f_c - t`. QED
+
+So a Keller pair is exactly a `P^1`-family of polynomial submersions
+`{Q - cP}_{c in P^1}` (with `c=infinity` giving `P`), all sharing the base
+locus `Z`.
+
+**Corollary 2e.2.** If for SOME `c` the submersion `f_c` has connected fibres and
+no atypical value, then `f_c: C^2 -> C` is a locally trivial fibration over the
+contractible base `C`, hence trivial, hence `C^2 ~= C x F` with `F ~= C`, so
+`f_c` is a variable of `C[x,y]`. Then the fibre `C_c = f_c^{-1}(0)` is a
+coordinate line, `g=0`, `r=1`, and by (12) `Sigma = mu - 1`; combined with
+`18` (4) and `15` this constrains the pair sharply. **Establishing that some
+`f_c` has connected fibres and no atypical value would therefore be a route to
+`mu=1`.**
+
+**Remark 2e.3 (the exact literature target).** The reformulation places the
+terminal claim inside the theory of polynomial submersions of `C^2` and of
+curves with one place at infinity, where there is a substantial classical
+literature (Abhyankar-Moh, Suzuki, Kaliman, Neumann-Norbury, Lin-Zaidenberg).
+The precise statements to look for, with their exact hypotheses, are:
+ (i) a polynomial submersion `C^2 -> C` with connected fibres is a variable, or
+     a counterexample to that;
+ (ii) which Euler characteristics the fibres of a polynomial submersion of `C^2`
+     can take, and whether `chi(F_gen) <= 0` is possible for a submersion;
+ (iii) whether a pencil ALL of whose members are smooth affine curves forces the
+     generic member to be `A^1`.
+None of these is assumed here. `f_c` being a submersion is proved above; whether
+it has connected fibres is exactly the non-compositeness of the pencil and is
+NOT proved here.
+
 ## 3. Why (2) is worth having
 
 `R10-05` note 14 gives the criterion `Diff(P,Q)=0`, an integral-different
