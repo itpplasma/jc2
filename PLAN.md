@@ -63,6 +63,19 @@ R15-X1/HC2/U1 now exclude, without mate-degree bounds where stated: fixed `q/r`,
 
 The X1-ERT archive contains exact finite-support and fixed-F certificates through cap 16 at `n=2,4,6`. Cap 20 was launched but no interpreted result was committed; it is not evidence.
 
+## R16-U4 weighted Jung — worker packet, review pending
+
+Owner: R16-U4, `worker/r16-u4-weighted-jung-20260916` only.
+Status (R16-U4, 16 Sep): completed scoped lower-end proofs and exact controls; positive-end JD and arbitrary-plane transfer remain OPEN. No terminal success is claimed.
+
+For an actual B_2 pair with negative depths a,c, the full fixed-F coefficient equation forces exactness of `dw/zeta`, `zeta^a=F_{-a}(w)`. The rational reciprocal obstruction then proves `gcd(a,c)>1`; legal bottom subtraction excludes every coordinate of negative depth one or prime, with arbitrary positive support and unrestricted mate degree. Both surviving depths are composite and at least four. The first remaining unequal pair is (4,6), not an existence assertion.
+
+For common bottom root R and g=gcd(a,c), the necessary certificate is `g R A'-R' A=g R` with A polynomial. Explicit regular (4,6) endpoint data pass this certificate on normalized root curves of arbitrarily large genus. Their bracket is zero, not one, and no intervening-row completion is supplied.
+
+Conditional top descent is fully explicit: JD on B_2 would decrease the fixed positive integer `maxwt(F)+maxwt(G)` after each legal target subtraction. No weight change is needed. Thus universal JD on this surface is equivalent to absence of bracket-one pairs, but neither assertion is proved. The corresponding necessary exact-differential invariant transfers to arbitrary plane pairs; the forced two-root regularity does not. An identity-map divisorial control refutes a transfer based only on leading powers and a regular canonical form.
+
+Packet: `research/r16-u4-weighted-jung-20260916/`, notes 00-03. The exact checker passed 280 recorded checks; executed SHA256 `94d5196304340dd7c2a82a95369da0e7ad5fa9f024589ddc4853c3334bd9f039`. These checks supplement the written all-degree arguments. Independent review, the complete repository gate, proof-map build and integration freeze were not run in this worker environment and remain controller obligations; no Gate-F promotion is made.
+
 ## Review status
 
 R14-C0 independently reviewed the guarded R14-P1 classes, R14-P2 original-source puncture interface, X2 sufficient decoder, bounded X1 certificates and the original-degree-one/four-inverse consumer. Its sparse-source arbitrary-`Q` theorem remains AUTHOR-PROOF.
