@@ -43,7 +43,7 @@ Further Fable no-go controls rule out contact-only selection, `Delta_y=0`, local
 ### R14-HC1 exact elimination producer
 
 Owner: `worker/r14-hc1-exact-elimination-20260916`
-Status (hc1, 16 Sep 15:02): executable exact-control and modular-replay scripts ready; submit fresh sCluster runs; expected end: collected manifests, outputs and scoped conclusions
+Status (hc1, 16 Sep 15:18): sCluster jobs 2791476/2791477 completed; retrieve and independently verify sealed outputs; expected end: reproducible result notes and scoped handoff
 
 ### H9
 
