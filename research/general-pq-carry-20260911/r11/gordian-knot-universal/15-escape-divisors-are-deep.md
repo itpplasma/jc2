@@ -128,6 +128,16 @@ which is exactly `W_2/(2 p_0')` since
 `W_1==0`. The general `nu` follows by the same elimination and is not needed
 below. QED
 
+**Verification note (for whoever writes or repairs the checker).** Verifying (7)
+with abstract `sympy` `Function` objects and the substitution
+`z -> z0 + z1 u + z2 u^2` produces unevaluated `Subs(Derivative(...))` terms
+inside the series, and returns a FALSE NEGATIVE even for the identity
+"the `u^1` coefficient of `Q` vanishes when `W_1==0`", which is true by
+construction. Use CONCRETE polynomial fixtures instead. The author ran
+`p_0=z^2+3z+1, q_0=z^3-2z+5, lambda=z+2, p_2=z^2-1, q_2=3z+4` at `z_0=1/2`, and
+two further independent fixtures; all three give residual exactly `0` for both
+the `u^1` and the `u^2` statements of (7).
+
 **Corollary 3b.2 (consistency).** Substituting (8) and `kap(E)=e_E-1` into the
 adjunction identity for the `P`-pencil, `sum_{P-dicritical} kap(E) a_E = 2g-2`,
 reproduces Lemma 1.1 exactly: with `kap(E)=ord_E(Q)-1` at the divisors where `Q`
