@@ -153,6 +153,24 @@ quoting Abhyankar-Moh-Suzuki:
 so a counterexample has 2g + r >= 2 for EVERY member, and Sigma >= mu (`19` Cor 2.4)
 ```
 
+## H3. The missing-line criterion  (`21`)
+
+```
+if ONE affine line L through a point a of W satisfies L cap S_Phi = empty,
+   then mu = 1 and the pair is an automorphism                    (`21` Thm 1.1)
+   proof: Phi is proper over L and etale, so Phi^{-1}(L) -> L ~= C is a trivial
+   covering; each sheet is a smooth A^1, hence by AMS a coordinate line; the
+   others are parallel lines; so Q - cP = gamma prod (X - a_i), whose gradient
+   vanishes wherever the derivative of that one-variable product does, unless
+   mu = 1. The submersion property of `18` Thm 2e.1 is used twice.
+JC2 (for a pair)  <=>  psi_a(S_Phi) != P^1 for some a in W       (`21` Cor 2.1)
+counterexample => from EVERY a in W, EVERY direction meets S_Phi inside C^2
+CONTROL: the parabola {q=p^2+1} is met by every affine line, so the hypothesis
+   is not automatic for an arbitrary curve; it must use that S_Phi comes from a
+   KELLER map. A line misses Gammabar off L_infinity iff Gammabar has ONE place
+   at infinity whose tangent there is an AFFINE line.
+```
+
 ## G. Refuted, with the reason  (`02`, `04`, `07`, `08`, `09`, `10`)
 
 ```

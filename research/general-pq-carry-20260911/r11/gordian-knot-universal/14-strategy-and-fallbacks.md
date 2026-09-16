@@ -290,9 +290,44 @@ Bertini gives irreducibility of the generic member only for a non-composite
 pencil. If the pencil is composite, replace it by its primitive part and redo
 the bookkeeping; `18` (12) then acquires the degree of the composition factor.
 
+## 6d. ROUTE H (NEWEST, and the shortest): one missing line
+
+**What it produces.** JC2 directly, by `21` Theorem 1.1 and Corollary 2.1:
+```
+JC2  <=>  for every Keller pair, some affine line through some point of W
+          misses the non-properness set S_Phi entirely.
+```
+
+**Proved inputs.** `21` Theorem 1.1 in full (its proof is three paragraphs and
+uses only: properness over the line, triviality of a covering of `C`,
+Abhyankar-Moh-Suzuki once, and the submersion property twice). `08` Theorem 2.1
+(every component of `S_Phi` is rational). `18` Corollary 2b.3 (the components
+carrying the deficit have one place at infinity).
+
+**Exact missing lemma.**
+> **(LINE)** The non-properness set of a plane Keller map admits an affine line
+> meeting it only at infinity, through a point of `W`. Equivalently: some
+> component has one place at infinity whose tangent there is an AFFINE line,
+> and the remaining components do not block that line.
+
+**Why this is now the shortest route.** It is one sentence about one plane
+curve, it needs no chart and no resolution, and its falsifier is explicit: the
+parabola `q=p^2+1` is met by every affine line, so (LINE) is FALSE for arbitrary
+curves and must use that `S_Phi` comes from a Keller map. That makes it a real
+question rather than a restatement.
+
+**How to attack (LINE).** `08` gives rationality of the components and `18`
+2b.3 gives one place at infinity for the deficit-carrying ones. What is missing
+is that the tangent at that place is affine rather than `L_infinity`. Since
+`S_Phi` is swept by the images of the boundary divisors on which `P,Q` are
+regular (`08` Lemma 1.1), the tangent direction at infinity of `Gamma` is
+computable from `ord_E(x)` and `ord_E(y)` at the corresponding escape divisor
+`E`, both of which this lane controls (`05`, `08`, `11`).
+
 ## 7. Order of attack, and the decision rule
 
-0. **ROUTE G** first: it is the only route stated in standard language, and its
+0. **ROUTE H** first: one sentence about one curve, with an explicit falsifier.
+0b. **ROUTE G** next: it is the only route stated in standard language, and its
    missing lemmas are literature questions that can be settled cheaply and are
    cheaply falsifiable.
 1. ~~(B1)~~ REFUTED above; skip.
