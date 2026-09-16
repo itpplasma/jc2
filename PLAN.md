@@ -48,7 +48,7 @@ Status (hc1, 16 Sep 15:13): sCluster jobs 2791476/2791477 completed; manifests a
 ### R15-X1 direct Poisson counterexample producer
 
 Owner: `worker/r15-x1-poisson-counterexample-ert-20260916`
-Status (x1, 16 Sep 15:16): freeze the B_n Poisson equations and run the fixed-q obstruction calibration; expected end: exact bounded probes and a pivot to an unbounded theorem or verified counterexample
+Status (x1, 16 Sep 15:24): fixed-q recurrence imported and independently calibrated; exact mixed-support generators ready; submit n=2,4,6 bilinear, fixed-F and special-fibre jobs; expected end: sealed bounded results and the next structural pivot
 
 ### H9
 
