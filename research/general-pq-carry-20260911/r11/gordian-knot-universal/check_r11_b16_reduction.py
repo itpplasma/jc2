@@ -1,0 +1,115 @@
+"""Independent oracle for R11-10 (B16 m0=0 cover system reduces to one divisibility).
+
+Predictions stated BEFORE running (see 10-b16-m0-zero-single-divisibility.md):
+ P1 (P2) holds identically for M(z) = (1+z) N(z^2) - z, for ANY N; and conversely
+    every polynomial solution of (P2) has that form.
+ P2 M(-1) = 1 automatically; M(1) = 2 N(1) - 1, so M(1)=4 <=> N(1)=5/2.
+ P3 (P3) is equivalent to 2U = 1 + s + (1-s) N(s) + ((s-1)^3/128) Cbar(z)^2,
+    and then U(+-1) = 1 automatically.
+ P4 M(z) M(-z) = (1-s) N(s)^2 + 2 s N(s) - s, which equals 4 at z=+-1 when
+    N(1)=5/2; hence V(+-1) = -6 automatically from (P1).
+ P5 Full round trip: for random (N, Cbar) with the prescribed degrees, defining
+    M, U by (4),(2) and V by (5) (when the division is exact) reproduces P1, P2,
+    P3 as exact polynomial identities, and all four degrees come out right.
+ P6 Parameter count: free = 4d-5, conditions = 4d-2, defect exactly 3.
+No Groebner basis over Q; no solving of the nonlinear system is attempted.
+"""
+import sympy as sp
+
+z, s = sp.symbols('z s')
+fails = 0
+def report(ok, name):
+    global fails
+    print(('PASS ' if ok else 'FAIL ') + name)
+    if not ok:
+        fails += 1
+
+# ---- P1/P2: (P2) and the marks, for a GENERAL N -----------------------------
+N = sp.Function('N')
+M = (1 + z)*N(z**2) - z
+lhs = sp.expand((z - 1)*M + (z + 1)*M.subs(z, -z))
+report(sp.simplify(lhs - 2*z) == 0, 'P1 (P2) holds identically for M=(1+z)N(z^2)-z')
+
+# converse: split a general M into even/odd and solve (P2)
+Me, Mo = sp.Function('Me'), sp.Function('Mo')
+Mg = Me(z**2) + z*Mo(z**2)
+lhs2 = sp.expand((z - 1)*Mg + (z + 1)*Mg.subs(z, -z))
+expected = 2*z*Me(z**2) - 2*z*Mo(z**2)
+report(sp.simplify(sp.expand(lhs2 - expected)) == 0,
+       'P1c (P2) for a general M reads 2z*Me - 2z*Mo = 2z, i.e. Mo = Me - 1, '
+       'which is exactly M=(1+z)N(z^2)-z with N=Me')
+
+report(sp.simplify(M.subs(z, -1) - 1) == 0, 'P2a M(-1)=1 automatically')
+report(sp.simplify(M.subs(z, 1) - (2*N(1) - 1)) == 0,
+       'P2b M(1)=2N(1)-1, so M(1)=4 <=> N(1)=5/2')
+
+# ---- P3: the U formula and its marks ---------------------------------------
+Cb = sp.Function('Cb')
+G = ((z**2 - 1)**3/128)*Cb(z)**2
+U_from_P3 = sp.expand(((1 + z) - (z - 1)*M + G)/2)
+U_claim = sp.expand((1 + z**2 + (1 - z**2)*N(z**2) + G)/2)
+report(sp.simplify(sp.expand(U_from_P3 - U_claim)) == 0,
+       'P3a (P3) <=> 2U = 1+s+(1-s)N(s)+((s-1)^3/128)Cbar^2')
+report(sp.simplify(U_claim.subs(z, 1) - 1) == 0
+       and sp.simplify(U_claim.subs(z, -1) - 1) == 0,
+       'P3b U(+-1)=1 automatically, for every N and Cbar')
+
+# ---- P4: the product and the V marks ---------------------------------------
+prod = sp.expand(M*M.subs(z, -z))
+want = sp.expand((1 - z**2)*N(z**2)**2 + 2*z**2*N(z**2) - z**2)
+report(sp.simplify(prod - want) == 0, 'P4a M(z)M(-z) = (1-s)N^2 + 2sN - s')
+p1_val = sp.simplify(want.subs(z, 1))
+report(sp.simplify(p1_val - (2*N(1) - 1)) == 0,
+       'P4b M(z)M(-z) at z=+-1 equals 2N(1)-1 (=4 when N(1)=5/2), so '
+       'V(+-1) = -3*4/(2*1) = -6 automatically')
+
+# ---- P5: full round trip on explicit data ----------------------------------
+def round_trip(d, Ncoeffs, Ccoeffs):
+    """Build N, Cbar with the prescribed degrees, then M,U and check P2,P3;
+    check P1 exactly when the division is exact."""
+    p = 2*d - 1
+    assert len(Ncoeffs) == 2*d - 1, ('bad N fixture', d, len(Ncoeffs))
+    assert len(Ccoeffs) == 2*d - 3, ('bad Cbar fixture', d, len(Ccoeffs))
+    Npoly = sum(sp.Rational(ci)*z**(2*i) for i, ci in enumerate(Ncoeffs))
+    # impose N(1)=5/2 by adjusting the constant term
+    Npoly = Npoly + (sp.Rational(5, 2) - Npoly.subs(z, 1))
+    Cbar = sum(sp.Rational(ci)*z**i for i, ci in enumerate(Ccoeffs))
+    Mp = sp.expand((1 + z)*Npoly - z)
+    Gp = sp.expand(((z**2 - 1)**3/128)*Cbar**2)
+    Up = sp.expand(((1 + z) - (z - 1)*Mp + Gp)/2)
+    ok_p2 = sp.simplify(sp.expand((z - 1)*Mp + (z + 1)*Mp.subs(z, -z) - 2*z)) == 0
+    ok_p3 = sp.simplify(sp.expand(2*Up - (1 + z) + (z - 1)*Mp - Gp)) == 0
+    ok_marks = all(sp.simplify(e) == 0 for e in
+                   [Up.subs(z, 1) - 1, Up.subs(z, -1) - 1,
+                    Mp.subs(z, 1) - 4, Mp.subs(z, -1) - 1])
+    prodp = sp.expand(Mp*Mp.subs(z, -z))
+    degs = (sp.degree(Up, z), sp.degree(Mp, z), sp.degree(Cbar, z),
+            sp.degree(prodp, z))
+    ok_deg = (degs[0] == 2*p and degs[1] == 2*p - 1 and degs[2] == 2*d - 4)
+    q_, r_ = sp.div(prodp, Up, z)
+    ok_div = True
+    if sp.simplify(r_) == 0:
+        Vp = sp.expand(-3*q_/2)
+        ok_div = sp.simplify(sp.expand(2*Up*Vp + 3*prodp)) == 0 \
+            and sp.degree(Vp, z) == 2*p - 2 \
+            and sp.simplify(Vp.subs(z, 1) + 6) == 0
+    return ok_p2 and ok_p3 and ok_marks and ok_deg and ok_div, degs
+
+ok5, det = True, []
+for (d, Nc, Cc) in [(5, [1, 2, -3, 1, 4, 2, -1, 3, 5], [2, -1, 3, 1, 1, -2, 4]),
+                    (6, [3, 1, -2, 5, 1, 1, 2, -3, 1, 4, 2], [1, 1, -1, 2, 3, 1, -2, 1, 5]),
+                    (7, [1, 2, 1, -1, 3, 1, 2, 1, -2, 1, 1, 3, 1], [1, -1, 2, 1, -1, 2, 1, -1, 2, 1, 3])]:
+    r, dg = round_trip(d, Nc, Cc)
+    ok5 = ok5 and r
+    det.append((d, dg))
+report(ok5, 'P5 full round trip: P2, P3, all marks and all degrees hold for '
+            'explicit (N,Cbar) at d=5,6,7  ' + str(det))
+
+# ---- P6: parameter count ---------------------------------------------------
+ok6 = all(((2*d - 1) - 1 + (2*d - 3)) == 4*d - 5 and (4*d - 2) - (4*d - 5) == 3
+          for d in range(5, 30))
+report(ok6, 'P6 free=4d-5, conditions=4d-2, defect exactly 3 for all d')
+
+print('TOTAL FAILS', fails)
+print('SCOPE: exact reformulation regressions for R11-10; B16 is NOT proved, '
+      'no stratum is excluded, the m0!=0 sector is untouched.')

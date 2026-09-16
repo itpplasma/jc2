@@ -8,7 +8,8 @@ lane's scope, with an exact checker; `main`, `max` and the other two
 
 ## 1. Honest verdict
 
-Unrestricted JC2 is **NOT proved** by this lane. H9 and H10 remain OPEN. What
+Unrestricted JC2 is **NOT proved** by this lane. H9 and H10 remain OPEN. B16 is
+**NOT proved**; `10` reformulates its `m0=0` sector and excludes no stratum. What
 this lane delivers is: one new universal structure theorem with several
 corollaries, two rigorously REFUTED routes (one of them the current R10-07
 frontier route), one exact H9-H10 identification, and one new universal
@@ -39,6 +40,7 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 19 | Closed-form y-budget `d_y+sum ord_E(y) d_E=0`, `d_y=max(m deg_x Q(x,0), n deg_x P(x,0))>=m>=1` | `08` |
 | 20 | **Escape-side first Newton step:** index arithmetic `r' \| j`, `d_{r'k}=d_0+h'k`, and the leading equation `sum_k c_k (a_*^{h'})^k=0` | `09` |
 | 21 | `nu(f)>=nu_1(f)` for the monomial truncation `nu_1`; the monomial exclusion does NOT propagate up the key-polynomial tower (exact fixture) | `09` |
+| 22 | **B16, `m0=0` sector:** R10-06's three-equation cover system with six marks collapses to ONE divisibility in TWO polynomials `(N,Cbar)`; all six marks and three of the four degrees become automatic; the fibre is overdetermined by exactly 3, uniformly in `d` | `10` |
 
 ## 3. What is REFUTED (do not retry)
 
@@ -134,6 +136,13 @@ route; note that `02` Theorem 5.1 forbids the *formal* variant of this at the
 contact, so the argument must be run at the base point, where the expansion is
 genuinely polynomial.
 
+**(B16, `m0=0`).** By `10` Theorem 1.1 the whole sector is: no `N in C[s]` of
+degree `2d-2` with `N(1)=5/2` and `Cbar in C[z]` of degree `2d-4` have
+`U=(1/2)[1+s+(1-s)N+((s-1)^3/128)Cbar^2]` of degree `4d-2` dividing
+`(1-s)N^2+2sN-s`, for any `d>=5`. Overdetermined by exactly 3. Because the
+defect is only 3, no counting or degree argument can close it; the proof must
+use the structure of the divisibility. The `m0 != 0` sector is untouched here.
+
 **(H10).** By `04` Theorem 4.1 the H10 residual source must be supported on the
 escape divisors. Any H10 adjoint/separator built only from contact data
 (`h,k`, the passport, the DZ bracket) cannot see it. R10-09's remaining
@@ -148,11 +157,13 @@ Files, all in this directory, with per-file evidence labels:
 `04-h9-h10-bridge-davenport-zannier.md`,
 `05-canonical-class-and-escape-divisor-exclusion.md`, `07-unified-source-row.md`,
 `08-dicritical-escape-and-sheet-loss.md`,
-`09-escape-side-first-descent-step.md`, this file.
+`09-escape-side-first-descent-step.md`,
+`10-b16-m0-zero-single-divisibility.md`, this file.
 Checkers: `check_r11_euler_frame.py`, `check_r11_darboux_rigidity.py`,
 `check_r11_dicritical.py`, `check_r11_dz_bridge.py`,
 `check_r11_canonical_class.py`, `check_r11_unified_row.py`,
-`check_r11_sheet_loss.py`, `check_r11_escape_descent.py`. All PASS, all under a minute, no Groebner basis
+`check_r11_sheet_loss.py`, `check_r11_escape_descent.py`,
+`check_r11_b16_reduction.py`. All PASS, all under a minute, no Groebner basis
 over Q, no run over 60 seconds.
 
 Controller actions suggested (NOT taken here, per the worker protocol):
@@ -162,7 +173,7 @@ independent review, in particular not Theorem 3 of `02`, on which R1 depends.
 
 ## 7. Non-claims
 
-This lane does NOT claim: H9; H10; unrestricted JC2; that escape divisors do
+This lane does NOT claim: H9; H10; unrestricted JC2; B16 or any of its strata; that escape divisors do
 not exist; that the near-DZ passport is realizable for every `(m,n,E)` (only
 for the six tuples exhibited); any statement about `d_{E_0}` beyond
 `d_{E_0}>=1` (the chart covering degree is left OPEN in `03` section 4); any

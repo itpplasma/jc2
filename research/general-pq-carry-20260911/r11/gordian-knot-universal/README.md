@@ -21,3 +21,4 @@ Checkers (all PASS, all under a minute, no Groebner over Q):
     python3 check_r11_unified_row.py
     python3 check_r11_sheet_loss.py
     python3 check_r11_escape_descent.py
+    python3 check_r11_b16_reduction.py
