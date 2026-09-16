@@ -154,6 +154,54 @@ nodes:
   statement: Decode a bracket-one pair to native P,Q, verify J=1 and the explicit even-n collision.
   boundary: No candidate exists at integration time.
 
+- id: U4_NEGATIVE_END_EXACTNESS
+  status: AUTHOR-PROOF
+  depends_on: [X1_POISSON_EXCLUSIONS]
+  statement: In B_2 the full fixed-F coefficient forces exactness of dw/zeta with zeta^a=F_{-a}; the two-root reciprocal obstruction excludes coprime negative depths and, by legal bottom subtraction, every negative depth one or prime.
+  result: Both negative depths are composite integers at least four; no pair has both negative depths at most five, without any positive-support or mate-degree bound.
+  boundary: This is a negative-end obstruction, not positive-end JD. Independent review and repository integration gate pending.
+  files:
+  - research/r16-u4-weighted-jung-20260916/01-negative-end-reciprocal-obstruction.md
+  checker: research/r16-u4-weighted-jung-20260916/verify_weighted_jung.py
+  evidence: research/r16-u4-weighted-jung-20260916/verification.json
+
+- id: U4_FIXED_WEIGHT_JD_CONSUMER
+  status: CONDITIONAL
+  depends_on: [X1_POISSON_EXCLUSIONS, U4_POSITIVE_END_JD]
+  statement: Universal positive-end JD on B_2 gives legal triangular target subtraction and strict decrease of maxwt(F)+maxwt(G), excluding all bracket-one pairs without changing the weight.
+  boundary: The JD antecedent is not supplied; this excludes only the control-surface producer, not every plane Keller pair.
+  files:
+  - research/r16-u4-weighted-jung-20260916/02-fixed-weight-descent-and-plane-transfer.md
+  checker: research/r16-u4-weighted-jung-20260916/verify_weighted_jung.py
+
+- id: U4_ALL_GENUS_ENDPOINT_CONTROL
+  status: AUTHOR-PROOF
+  statement: Regular bottom data at fixed depths (4,6) satisfy g R A'-R' A=g R on normalized root curves of genus floor((n-1)/2) for every n>=2.
+  boundary: Their mutual bracket is zero, not one. This refutes only exact-endpoint-implies-genus-zero, not JD.
+  files:
+  - research/r16-u4-weighted-jung-20260916/03-all-genus-endpoint-control.md
+  checker: research/r16-u4-weighted-jung-20260916/verify_weighted_jung.py
+  evidence: research/r16-u4-weighted-jung-20260916/verification.json
+
+- id: U4_POSITIVE_END_JD
+  status: OPEN
+  statement: For every actual bracket-one pair in B_2, positive maximal weights b,d satisfy b|d or d|b.
+  missing: Connect the complete positive common-power prefix to arbitrary composite-depth negative tails and solve all intervening bracket rows. Even the top (2,3) and first bottom (4,6) case is not closed.
+  warning: Dividing actual weights by their gcd is not a legal polynomial normalization.
+  files:
+  - research/r16-u4-weighted-jung-20260916/02-fixed-weight-descent-and-plane-transfer.md
+  - research/r16-u4-weighted-jung-20260916/03-all-genus-endpoint-control.md
+
+- id: U4_ARBITRARY_PLANE_TRANSFER
+  status: OPEN
+  statement: Produce a legal all-input plane divisibility/degree descent using the exact B_2 invariant or an appropriate replacement.
+  result: Necessary algebraic exactness transfers through q=1/x, but the two-root regularity does not; a generic legal linear source direction makes the leading coefficient constant.
+  falsifier: The identity plane map has a genuine divisorial chart with values (2,3), common-power initials and a regular canonical form; its chart bracket and lattice are not B_2.
+  boundary: No B_2 factorization, arbitrary-source coverage, generic degree one or unrestricted inverse is established.
+  files:
+  - research/r16-u4-weighted-jung-20260916/02-fixed-weight-descent-and-plane-transfer.md
+  checker: research/r16-u4-weighted-jung-20260916/verify_weighted_jung.py
+
 - id: COMPLETE_TERMINAL_COMPILER
   status: OPEN
   statement: Legacy route only: compile every reached marked H6/U1 sector into the complete literal native coefficient system.
@@ -167,7 +215,7 @@ nodes:
 
 - id: H10_ALL_STRATA
   status: OPEN
-  depends_on: [H9_FULL_SOURCE, COMPLETE_TERMINAL_COMPILER]
+  depends_on: [H9_FULL_SOURCE]
   statement: Legacy route only: prove full source nonmembership on every reached stratum.
   warning: Fraction-field span, reduced fibres and finite prefixes are insufficient.
 
@@ -230,6 +278,12 @@ blocked_inferences:
 - id: aggregate_residue_replaces_individual_punctures
   status: REFUTED
   reason: P1/P2 retain distinct missing places, including same target value and unramified points.
+- id: U4_exact_root_differential_implies_genus_zero
+  status: REFUTED
+  reason: U4 gives regular (4,6) endpoint data with an exact root differential and arbitrarily large normalized root-curve genus; these are not bracket-one pairs.
+- id: U4_arbitrary_divisorial_common_powers_imply_JD
+  status: REFUTED
+  reason: An exact birational divisorial chart of the identity plane map has values (2,3) and regular canonical form, but does not preserve the B_2 bracket or regularity lattice.
 
 critical_paths:
   primary_positive:
