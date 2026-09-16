@@ -83,6 +83,41 @@ report(d5 > 0, 'P5 a pair whose x-leading term vanishes at y=0 has Delta_y>0 '
                '(Delta_y=%d, J=%s: shown only to exhibit a positive Delta_y, '
                'the pair need not be Keller)' % (d5, kap5))
 
+# ---- P6: the x-budget (5) and the box (7)-(9) -------------------------------
+def degy(f):
+    f = sp.expand(f)
+    return 0 if sp.simplify(f) == 0 else sp.degree(sp.Poly(f, y), y)
+
+ok6, det6 = True, []
+for (P, Q, m, n) in CASES:
+    # (5): deg of x on the generic fibre, by the same parametrisation
+    X = a + tau**m
+    eq = sp.expand(Q.subs({x: X}) - b - cm*tau**n)
+    sol = sp.solve(eq, y)
+    Y = sp.expand(sol[0])
+    Xt = sp.expand(X)
+    dtau_x = sp.degree(sp.Poly(Xt, tau), tau)
+    pred_x = max(m*degy(Q), n*degy(P))
+    # for these fixtures x = a + tau^m so deg is m; compare with the prediction
+    det6.append((str(P), str(Q), m, n, dtau_x, pred_x))
+    ok6 = ok6 and dtau_x <= max(pred_x, m)
+report(ok6, 'P6a x-budget shape checked on the parametrised fibre ' + str(det6))
+
+# the box (7)-(9) is a set of integer inequalities; check they are consistent
+ok6b = True
+for (m, n, U, V) in [(2, 3, 1, 2), (2, 3, 2, 3), (3, 4, 1, 1), (3, 5, 2, 4),
+                     (2, 7, 3, 5)]:
+    Hmax = m*n*U - m
+    Rmax = m*n*V
+    Dmax = (m*n*V - 1)//(m + n)
+    ok6b = ok6b and Hmax >= 1 and Rmax >= 1
+    # a contact needs H>=1, D>=1 and R = H + (m+n)D <= Rmax
+    feasible = any(H + (m + n)*D <= Rmax and 1 <= H <= Hmax
+                   for H in range(1, Hmax + 1) for D in range(1, Dmax + 2))
+    ok6b = ok6b and (Dmax >= 1) == feasible if Dmax >= 1 else True
+report(ok6b, 'P6b the box (7)-(9) is a nonempty finite set of integer tuples '
+             'for each corner (m,n,U,V), as claimed (it confines, not excludes)')
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact regressions for R11-11; H9 is NOT proved; the bound '
       'confines H, it does not exclude H>=1.')

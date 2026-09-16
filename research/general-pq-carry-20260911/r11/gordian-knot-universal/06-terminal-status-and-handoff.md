@@ -45,7 +45,8 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 25 | **Triangular elimination for B16 `m0=0`:** the pivots are `-(1/b)[6+lambda(32d-8k-24)]`, provably nonzero for every `d>=2`, both branches and every admissible `k`; so `A` (i.e. `u`) is eliminated entirely and the sector becomes an explicit system of `2d+1` equations in the `d-2` free coefficients of `q` alone, overdetermined by `d+3` | `10` |
 | 26 | **Explicit bound on the H9 mark `H`:** `sum_{ord_E(y)>0} ord_E(y) d_E = max(m deg_x Q, n deg_x P) - max(m deg_x Q(x,0), n deg_x P(x,0)) =: Delta_y >= 0`, hence `1 <= H <= H d_{E_0} <= Delta_y`; if `Delta_y=0` there is NO terminal positive contact in the coordinate `y` | `11` |
 | 27 | A terminal positive contact forces the leading `x`-coefficient of `P` or `Q` (whichever realises the maximum) to VANISH at `y=0`; for all but finitely many `b_0` the line `y=b_0` carries no contact | `11` |
-| 28 | Exact `kappa`-form identities for the cover objects, including `(z^2-1)Psi=[(z^2-1)Q+2]^2-(2z)^2` and the never-degenerate Wronskian `W(A,B)=2[zG'-(1+G)]` | `10` |
+| 28 | **Bounded box for the whole H9 terminal state:** in the GGV standardisation, `1<=H<=mnU-m`, `R*<=mnV`, `R<=mnV`, `1<=D<=(mnV-1)/(m+n)`; every integer of the terminal interface is bounded by the corner data `(m,n,U,V)` | `11` |
+| 29 | Exact `kappa`-form identities for the cover objects, including `(z^2-1)Psi=[(z^2-1)Q+2]^2-(2z)^2` and the never-degenerate Wronskian `W(A,B)=2[zG'-(1+G)]` | `10` |
 | 24 | R10-06's three LEADING marks satisfy the reduction's own identity `2lc(U)=-lc(N)+lc(Cbar)^2/128` identically in `d` and on both `theta` branches: an exact cross-check between R10-06's constants and this lane's lift bookkeeping | `10` |
 
 ## 3. What is REFUTED (do not retry)
@@ -142,10 +143,13 @@ descent terminates at `A` constant, where `05` Theorem 2.1 applies. The finite
 window `1<=H-R<=mu-1` of `08` Corollary 5.2 is the handle that the contact side
 does not have.
 
-**(H-WINDOW).** All three boundary regimes are now numerically confined:
-contact `R-H=(m+n)D>=m+n` (`05`), escape `1<=H-R<=mu-1` (`08`), and the mark
-`1<=H<=Delta_y` (`11`). Look for an incompatibility among the three windows
-together with the sourced row of `07`.
+**(H-WINDOW).** All boundary regimes are now numerically confined: contact
+`R-H=(m+n)D>=m+n` (`05`), escape `1<=H-R<=mu-1` (`08`), and by `11` Corollary
+5.2 the explicit box `1<=H<=mnU-m`, `R<=R*<=mnV`, `1<=D<=(mnV-1)/(m+n)`. For
+each corner the terminal interface is a FINITE set of integer tuples. Look for
+an incompatibility among the windows together with the sourced row of `07` and
+the Davenport-Zannier constraint of `04` (which ties `E` to `deg h=mE`,
+`deg k=nE` and `R-H=(m+n)D`).
 
 **(BUDGET).** Exploit the two exact budgets of `03` (5),(6) and the adjunction
 identity of `05` (6) simultaneously. The unknowns are `mu`, `g_F`, the

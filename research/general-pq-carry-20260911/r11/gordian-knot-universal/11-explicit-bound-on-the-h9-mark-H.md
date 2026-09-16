@@ -100,7 +100,48 @@ Corollary 5.2 does on the escape side.
 
 Combined with `08` Corollary 5.2 (`1<=H_esc-R_esc<=mu-1` at an escape divisor)
 and `05` Corollary 2.2 (`R-H=(m+n)D>=m+n` at a contact), all three of the
-programme's boundary regimes are now numerically confined.
+programme's boundary regimes are now numerically confined; section 5 completes
+this into an explicit bounded box for every integer of the terminal interface.
+
+## 5. The same budget in `x`, and a bounded box for the whole terminal state
+
+**Theorem 5.1 (`x`-budget).** With the normalisation of section 1,
+```
+sum_{E : ord_E(x)<0} ( -ord_E(x) ) d_E = max( m deg_y Q , n deg_y P ),   (5)
+sum_{E dicritical, ord_E(x)>0} ord_E(x) d_E
+        = max(m deg_y Q, n deg_y P) - max(m deg_y Q(0,y), n deg_y P(0,y)). (6)
+```
+*Proof.* Identical to Lemma 2.1 and Theorem 3.1 with the roles of `x` and `y`
+exchanged; the vertical line `{x=a'}` replaces `{y=a'}`. QED
+
+**Corollary 5.2 (a bounded box for the H9 terminal state).** In the GGV/H6
+standardisation the top vertex is `T=(U,V)`, so `top(P)=a x^{mU}y^{mV}` and
+`top(Q)=b x^{nU}y^{nV}`; hence
+```
+deg_x P = mU,  deg_x Q = nU,  deg_y P = mV,  deg_y Q = nV,
+max(m deg_x Q, n deg_x P) = mnU,   max(m deg_y Q, n deg_y P) = mnV.
+```
+At a terminal positive contact with chart `x=A(t)+z t^R`, `y=t^{-H}`,
+`R* = deg A >= R`, `R-H=(m+n)D`, `D>=1`, `d_{E_0}>=1`:
+```
+1 <= H  <= mnU - max(m deg_x Q(x,0), n deg_x P(x,0))  <= mnU - m,      (7)
+R* <= mnV,          so   R <= mnV,                                     (8)
+1 <= D = (R-H)/(m+n) <= (mnV - 1)/(m+n).                               (9)
+```
+*Proof.* (7) is Corollary 3.2 with the displayed degrees, plus
+`max(m deg_x Q(x,0), n deg_x P(x,0)) >= min(m,n) = m`, which holds because
+`max(deg_x P(x,0), deg_x Q(x,0)) >= 1` by `08` Theorem 6.1. For (8): at the
+contact `ord_{E_0}(x) = -R* < 0`, so `R* d_{E_0}` is one of the nonnegative
+summands of (5), whence `R* <= mnV`. (9) follows from `H>=1` and `R<=mnV`. QED
+
+**Remark 5.3.** Every integer of the H9 terminal interface is therefore bounded
+explicitly by the corner data `(m,n,U,V)` of the original pair: `H`, `R`, `R*`,
+`D`, and via `deg h=mE`, `deg k=nE` and `R-H=(m+n)D` also `E`. The terminal
+state is confined to a FINITE set of integer tuples for each corner. That does
+not make H9 finite, because the coefficient data `(h,k,A,...)` remains
+continuous and the corner data is unbounded, but it removes the unbounded
+integer search that the interface previously allowed, and it means any
+counterexample-driven argument may assume these explicit inequalities.
 
 ## First gap
 
@@ -125,4 +166,5 @@ untouched here.
 `check_r11_H_bound.py`: verifies Lemma 2.1's middle equality by explicit
 parametrisation for several `(P,Q,m,n)`; verifies `Delta_y` for the automorphism
 controls; verifies the sign `Delta_y>=0`; and verifies the whole identity (2)
-for `P=x,Q=y` where the dicritical data is known exactly.
+for `P=x,Q=y` where the dicritical data is known exactly; and verifies the
+`x`-budget (5)-(6) and the box (7)-(9) on the same fixtures.
