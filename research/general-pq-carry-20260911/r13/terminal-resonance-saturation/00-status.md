@@ -1,19 +1,77 @@
-# R13 terminal resonance saturation — working packet
+# R13 terminal resonance saturation — audited checkpoint
 
 Branch: `worker/r13-terminal-resonance-saturation-20260916`.
-Initial main pin: `4e547206fa4cb54efb3dbe521851959da1bd8575`.
-Status: source audit and exact composition in progress; no terminal claim is promoted.
+Base main: `4e547206fa4cb54efb3dbe521851959da1bd8575`.
+Date: 2026-09-16.
 
-TERMINAL CLAIM: For every actual complete marked terminal record, derive literal kappa-power incidence membership and the complete H10 source certificate, or derive a different degree-one contradiction. An alternative final-theorem reduction must be genuinely smaller than H9/H10 and include a proved mechanical consumer, not merely rename the same incidence assertion.
+## Terminal verdict
 
-ESTABLISHED INPUTS TO VERIFY: R12-02 centre identity; R12-10 capped marked normal form; R12-03 face resonance; R12-15 terminal source coordinate. Each is imported only at its reconstructed proof scope, with current source SHA recorded in the final evidence manifest.
+**OPEN. The requested success criterion A, B, or C has not been established.**
+There is no universal literal kappa-power certificate, no complete H10 Fitting
+producer, and no unrestricted degree-one theorem in this packet. Nor is an
+existing H9/H10/globalization obligation renamed as a new final theorem.
+The filenames 03 and 05 are certificate/assembly audit locations, not claims
+that their missing antecedents have been proved.
 
-FIRST GAP: transporting the terminal unit-times-kappa coordinate through resonant variables and every retained marked equation, without substituting an uncapped row map.
+## Substantive results actually obtained
 
-FALSIFIER: a capped resonant lift or nilpotent specialization in which the coordinate identity holds but no retained equation kills it. Such a control refutes only the proposed implication, not the actual Keller theorem unless all actual hypotheses hold.
+All new results below are AUTHOR-PROOF / NEGATIVE CONTROL, independent review
+pending. They reject stated weakened implications, not the complete JC2 target.
 
-FORBIDDEN INFERENCES: source coordinate equals kappa does not imply coordinate is zero; associated-graded vanishing does not imply ideal nilpotence without a finite filtration/power argument; finite support is not derivative-stability; no unprescribed unit or reduction of coefficient schemes.
+- NC1, note 02: two capped coprime powers can have a necessarily nonpolynomial
+  common primitive over Q[epsilon]/(epsilon^N), for every N>=2. The negative
+  primitive coefficient has exact nilpotence order N. The field common-root
+  theorem therefore cannot be used unchanged on nonreduced coefficient rings.
+- NC2, note 02: the terminal source coordinate smooths a doubled-point contact
+  to Q[a,kappa]/(kappa-3a^2), which remains nonzero on the kappa-open. A bounded
+  ascending filtration with nilpotent positive symbol does not kill its lift.
+- NC3, note 06: every homogeneous contact at the stated m,n,D,E scope has
+  generic-P finite-different length m(D*((m+n)E-1)-gcd(D,E))>0 and exactly that
+  derivative-growth slope. A literal rank-six algebra realizes its differential
+  module as B/(t^3), including nilpotent coefficient bases. The rational native
+  source has an explicit forbidden polynomial-image coefficient equal to one.
+- NC4/NC5, note 07: J(A,B)=cA prohibits any rational Jacobian mate of B. If A
+  has a repeated factor occurring simply in B, the intersection
+  C[x,y] intersect C[A,B/A] contains no polynomial Keller pair. The current
+  nonconstant H6 extractor satisfies this factor condition at its stated scope.
+  An all-parameter strict-scale H6 family makes the rational chart (A,B/A) an
+  involution. Neither taking B itself nor that chart supplies the legal next
+  polynomial Keller state.
 
-CHECK: reconstruct all primary proof statements, test literal identities using exact arithmetic, pivot to derivative-growth/different comparison after a demonstrated resonance obstruction, and preserve independent-review obligations.
+These results were followed through the requested sequence: primary resonance,
+same-contact stable lattice/different, reviewed eigenfunction and pencil/sheet
+consumers, and the newly returned global strict-scale extractor. Failure of a
+weakened implication is never labelled failure of the complete marked theorem.
 
-Only this branch is writable. The explicit user instruction supersedes the historical main-status workflow in AGENTS.md. This initial status checkpoint makes no mathematical claim. Direct git clone was attempted but local DNS/network access failed; connected GitHub reads and branch writes are available. Repository-wide gate execution has not yet been performed and will not be reported as passed without execution.
+## Files and execution
+
+01 reconstructs the exact capped normal-form interface and its transport limit.
+02 proves the nonreduced/common-power controls and repairs one printed jet
+identity without rejecting the valid terminal kappa coefficient.
+03 records the attempted literal saturation calculation and its exact outcome.
+04 records the complete H10 producer contract, not merely a block Fitting ideal.
+05 gives the conditional degree-one-to-four-inverse-identities proof and the
+status of every tested terminal route. 06 and 07 contain the new longer proofs.
+
+Local exact execution: `check_terminal_resonance.py`: 119 PASS, 0 FAIL;
+`check_darboux.py`: 41 PASS, 0 FAIL. These are 160 assertions across TWO scripts,
+not 160 assertions in the first script. They include nilpotent bases, the R10
+(lambda^2) calibration, cap resonance, rank-drop/aggregate Fitting controls,
+rational-mate exclusions and a genuine polynomial automorphism with all four
+inverse identities. They are not exhaustive tests of actual H9 fibres.
+
+No full private checkout was available in the execution container: the direct
+git clone failed DNS/network access. Connected GitHub reads and branch writes
+worked. The full repository gate, upstream checker suites, independent review,
+and Lean verification were NOT run. No Gate-F promotion is claimed. Root
+PLAN.md and docs/proof-graph.yaml remain untouched; packet-local proof status is
+explicit in proof-graph.yaml and evidence.json.
+
+## Exact current mathematical obligation
+
+The remaining producer must use the ORIGINAL polynomial-image and complete
+endpoint/source equations to kill the terminal affine coordinate in the same
+finite presentation. The inspected normal-form, contact, flux and Fitting
+identities do not provide that annihilator. Producing it, rather than renaming
+it, remains necessary for the proposed route. This is an honest incomplete
+checkpoint, not the requested qualifying new final-theorem reduction.
