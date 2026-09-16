@@ -1,14 +1,14 @@
-# R16-U3 universal descent: working packet
+# R16-U3 universal descent: completed worker packet
 
 Date: 2026-09-16. Author: GPT-6 Astra Pro. Independent review pending.
 Branch: worker/r16-u3-universal-descent-20260916.
 Terminal verdict: OPEN. This is a worker handoff, not a replacement for PLAN.md.
 
-## Startup snapshot
+## Startup and provenance
 
-Queried the full remote branch collection with the authorized GitHub connector. No R16 branch existed in that returned snapshot. Created only the assigned branch, from main 9da00616268507be84b6c548bdf1ef222c43dde5. Shell git transport failed because github.com does not resolve in the execution container; remote reads and commits use the authorized connector. Do not interpret this as a successful shell git fetch or local full-repository gate run.
+Queried the full remote branch collection through the authorized GitHub connector. No R16 branch existed in that returned snapshot. Created only the assigned branch from main 9da00616268507be84b6c548bdf1ef222c43dde5. Comparison confirmed that main descends from 660359778a8a136cfa816317550827701eac6e66 by one status commit; main was rechecked unchanged before the mathematical checkpoint.
 
-Actual returned heads:
+Actual returned startup heads:
 
 - main: 9da00616268507be84b6c548bdf1ef222c43dde5
 - R15 C0: 51e93e7afc81f0ff425fe56f6544ddeacbfe24f7
@@ -22,18 +22,28 @@ Actual returned heads:
 - one-shot boundary/cokernel: 22d4f70d076d5e85e0618c957a982adfb118cffd
 - one-shot Pluecker/Newton: 7574fda5ad0636b89e988bd2ee53bc2959aa42d2
 
-## Working contract
+Read AGENTS.md, main PLAN.md, all U2 continuation mathematical notes 00-06, X1's unbounded weight theorem, HC2's mixed dual producer, the boundary packet's exact finite-end formula and all-Hamiltonian primitive descent, and the Pluecker/Newton packet's preparameter theorem, exact (2,3) prefix and marked nodal-pencil theorem. All imported author proofs retain their reviewed scopes. This was not a full replay of all branch code or independent review of every imported theorem.
 
-TERMINAL CLAIM: universal legal descent for every complex polynomial Keller pair, strict well-founded termination, polynomial inverse and all four identities; alternatively an exact genuine polynomial counterexample.
+## Working contract and outcome
 
-ESTABLISHED: imported U2 continuation and X1/HC2 results remain at their existing author/review scopes. Current main explicitly leaves unrestricted JC2 open. No imported theorem is automatically promoted by being read or present on main.
+TERMINAL CLAIM: unrestricted JC2 with all four polynomial inverse identities, or a genuine polynomial Keller counterexample.
 
-FIRST GAPS: arbitrary-source coverage; divisibility rather than mere common powers; distinction between ramification to a normalized image, non-immersion of a singular parametrization, and transverse finite-end ramification; global termination under changing weights.
+PROVED-HERE at author-proof scope: exact two-ended and first-cross-row constraints; uniform ramification lower bound at finite-w q-pole ends; fixed-weight JD termination consumer; arbitrary-source normalized generic-fibre construction and exact Riemann-Hurwitz inventory; degree-one/four-inverse consumer; fixed-decoder field-degree restriction. See notes 01-04 for all hypotheses and symbolic proofs.
 
-FALSIFIERS: an exact branch model defeating an asserted implication, or a genuine bracket-one pair defeating JD. A local or Laurent model is not a plane Keller counterexample.
+CONDITIONAL: JD implies B_2 producer exclusion; generic-fibre FE implies unrestricted degree one and all four inverse identities. Neither antecedent was proved.
 
-FORBIDDEN INFERENCES: finite truncation implies polynomial solution; linear bracket equation implies decomposability; arbitrary weights reduce to balanced weights; rational source changes are polynomial automorphisms; simple-root evidence covers repeated clusters.
+NEGATIVE-CONTROLS: preserve the prior rational weight/ramification falsifier and Laurent (2,3) solution without pretending either lies in B_2; retain signed-width growth, rational repeated-root ends and the punctured-curve ramification control.
 
-CHECK: symbolic proofs first, exact computations with independent native formulas as regression checks. Any new claim is author-level until independent review. The repository-wide gate is not claimed without execution.
+OPEN: universal JD; individual-end FE; arbitrary-source descent coverage and a common decreasing invariant under changing weights; solving or excluding the complete finite negative tails in the surviving nodal (2,3) system. No genuine-polynomial falsifier to JD or FE was found.
 
-Status: reading frozen mathematical packets and testing the proposed ramification/divisibility bridge; no terminal claim.
+## Checkpoints and verification
+
+Initial remote checkpoint: 613c8e56141456daed28cbf950e928ff42669eb9.
+Mathematical checkpoint: 8e872d24a6ae9cf24128dec473e0ce15901d3a6c.
+The final evidence checkpoint contains this updated handoff, notes 04-05, the executed checker and results. These are actual remote commits, not unpushed patch claims.
+
+EXACT-COMPUTATION: 5,086 assertions pass; Python 3.13.5, SymPy 1.14.0. Script SHA256: 715638af111766e24d091f9b0669ebc10e0ec591116439bb1b137db6030cce1d. Finite checks supplement the symbolic proofs and do not establish JC2. No INDEPENDENT-PASS is claimed.
+
+Shell git transport failed because github.com does not resolve in the execution container. Remote reads and commits used the authorized connector. Do not interpret this as a successful shell git fetch or a full-repository gate run. The repository-wide gate, proof-graph rebuild and independent promotion workflow were NOT run. No main/max/other-worker writes or theorem promotions were made.
+
+Final status: OPEN; mathematical partial results and exact controls delivered for independent review, not terminal closure.
