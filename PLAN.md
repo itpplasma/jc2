@@ -79,6 +79,8 @@ Owner: chris (controller), review and integration of returned worker packets.
 Status (chris, 16 Sep 20:39): freeze and independently audit boundary/Poisson, U2 continuation and cap-16 returns; integrate scoped evidence and repair graph/gate coverage in checkpoints; expected end: after reviews and local gates.
 
 1. Independently review U1's quadratic theorem, U2's nonmonic cubic theorem, and U1's cubic native-fibre no-rational-mate theorem.
+   Owner: chris / Union Alpha, bounded cubic highest-row algebra audit only; other packet reviews remain with the existing controller.
+   Status (chris / Union Alpha, 16 Sep 23:44): verify the conditional highest-row lemma with generic symbolic coefficients and mutation controls on worker/rank4-cluster-ledger-union-20260916; expected end: after independent review and local gate. Handoff: returned R15/R16 integrations stay with the active controller; no competing rank-four lane.
 2. Attack arbitrary rank `d>=4`: trace-dual denominator removal plus highest-`p` termination, or a legal polynomial degree-reduction theorem.
 3. Continue Poisson search only in genuinely two-sided/chart-degree >=3 survivor classes; any found pair goes immediately through the native J=1/collision validator.
 4. Use P1/P2 only to interpret a concrete higher-rank obstruction placewise and eliminate contracted finite-image exits; do not restart broad minimality arguments.
