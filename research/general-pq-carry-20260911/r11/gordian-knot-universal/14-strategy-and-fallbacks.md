@@ -215,6 +215,34 @@ free coefficients of `q`, overdetermined by `d+3`.
  (iii) Remember B16 is itself CONDITIONAL on `(Res_j)` for all `j>=2`, of which
      `j>=6` is unsupported. Closing the `m0=0` sector does not close B16.
 
+## 6b. ROUTE F (new, from `17` and `18`): the Euler characteristic
+
+**What it produces.** JC2 directly, by `18` Theorem 1.1:
+`JC2 <=> chi(generic fibre of Q^m/P^n) = 0`.
+
+**Proved inputs.** `18` Thm 1.1 (`chi = -Sigma`, `Sigma` the escape weight) and
+`18` (4) (`mu = 1 + 2 Sigma - C`). `17` Thm 2.1 (the escape normal form, so the
+escape divisors that make up `Sigma` are described by four rational functions on
+`P^1` with one constant-bracket identity).
+
+**Exact missing lemma.**
+> **(F-SIGN)** Determine the sign of `C = sum_{atypical c}(chi(X_c)-chi_gen)`
+> for the fibration `R=Q^m/P^n` on `C^2 \ Phi^{-1}(0,0)`.
+
+**Handle and caution.** For a PROPER family the vanishing-cycle picture gives
+`chi(special) >= chi(generic)`, i.e. `C>=0`, whence `mu <= 1+2 Sigma`. Our
+family is NOT proper: cycles can also escape to infinity, and the standard
+argument does not transfer. So `C>=0` must be proved, not assumed; a published
+statement for non-proper families of affine curves is the exact external input
+to look for. If `C>=0` is established, the route needs in addition
+`C >= 2 Sigma` to close, which is a genuinely stronger statement.
+
+**Why it is worth doing anyway.** `18` Thm 1.1 is the first criterion in this
+lane that is a single TOPOLOGICAL invariant of one curve, computable from any
+resolution, and zero exactly for automorphisms. It also explains why every
+divisorial budget here has come out consistent: the different and `chi` are two
+bookkeepings of the same escape weight.
+
 ## 7. Order of attack, and the decision rule
 
 1. ~~(B1)~~ REFUTED above; skip.
@@ -223,7 +251,8 @@ free coefficients of `q`, overdetermined by `d+3`.
    the contact condition as a selector and (B1) has removed the cheap shortcut.
 4. **(C-FIN)** via the top-form cancellation across weights.
 5. **(D-VAN)**, then **(E-BND)**.
-6. B16 via the `kappa`/Mason-Stothers form.
+6. **(F-SIGN)** the sign of `C`, and the external input for non-proper families.
+7. B16 via the `kappa`/Mason-Stothers form.
 
 **Decision rule at every step.** State the predicted outcome before computing.
 If a route's missing lemma is shown to be equivalent to JC2 rather than weaker,

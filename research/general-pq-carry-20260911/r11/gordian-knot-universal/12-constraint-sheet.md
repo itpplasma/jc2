@@ -109,6 +109,24 @@ kappa form: kappa=(z^2-1)Cbar/8, Q=kappa^2, Psi=(z^2-1)Q^2+4Q-4,
    (z^2-1)Psi = [(z^2-1)Q+2]^2-(2z)^2,  W(A,B)=2[zG'-(1+G)], deg 4d-2, never zero
 ```
 
+## E2. The escape normal form and the Euler criterion  (`17`, `18`)
+
+```
+straightening: a chart change z -> w + sum_{i>=1} u^i nu_i(w), fixing u and E,
+   kills p_i = q_i = 0 for 1 <= i <= e-1, using W_i = 0 there   (`17` Lem 1.1)
+normal form:  P = p_0 + u^e p_e + O(u^{e+1}),  Q = q_0 + u^e q_e + O(u^{e+1}),
+   and the WHOLE Keller condition is   p_0' q_e - p_e q_0' = kappa H / e in C^*
+   equivalently  q_e d p_0 - p_e d q_0 = (kappa H/e) dz  on E     (`17` Thm 2.1)
+=> BOTH boundary regimes are constant-Wronskian conditions:
+   contact: bracket of the two leading ANGULAR forms of P and Q;
+   escape : bracket of the TANGENT to Gamma and the first normal JET
+escape weight  Sigma := sum_{escape E} e_E d_E
+chi(generic leaf of Q^m/P^n) = -Sigma <= 0, zero iff automorphism   (`18` Thm 1.1)
+=> JC2 <=> the generic fibre of Q^m/P^n has Euler characteristic ZERO
+mu = 1 + 2 Sigma - C,   C := sum_{atypical c} (chi(X_c) - chi_gen)  (`18` (4))
+   the SIGN of C is not determined in this lane; it is the open handle
+```
+
 ## G. Refuted, with the reason  (`02`, `04`, `07`, `08`, `09`, `10`)
 
 ```
