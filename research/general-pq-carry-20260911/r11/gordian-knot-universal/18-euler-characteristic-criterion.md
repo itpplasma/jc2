@@ -155,6 +155,51 @@ so the atypical correction `C` is FORCED to grow linearly with the weights. That
 is consistent (the generic fibre itself degenerates as the weights grow) and is
 recorded so that no one mistakes the growth for a contradiction.
 
+## 2d. The criterion in classical terms: the pencil `Q - cP`
+
+**Lemma 2d.1 (every member of the pencil is smooth).** For every `c in C` the
+affine curve `C_c := {Q - cP = 0}` is SMOOTH, and so is `{P=0}`.
+*Proof.* A singular point of `C_c` has `Q_x = c P_x` and `Q_y = c P_y`, whence
+`J(P,Q) = P_x(cP_y) - P_y(cP_x) = 0`, contradicting `J(P,Q)=kappa in C^*`. Same
+for `{P=0}` with the roles exchanged. QED
+
+**Theorem 2d.2.** `C_c` contains `Z=Phi^{-1}(0,0)`, the generic fibre of `Q/P` is
+`L_c = C_c \ Z`, and therefore
+```
+chi(C_c) = mu - Sigma.                                                   (11)
+```
+If moreover `C_c` is irreducible for generic `c` (Bertini, unless the pencil is
+composite), then writing `g` for its genus and `r` for its number of places at
+infinity,
+```
+Sigma = mu + 2g + r - 2.                                                 (12)
+```
+Hence
+```
+JC2  <=>  mu + 2g + r = 2  <=>  mu=1, g=0, r=1  <=>  C_c is isomorphic to A^1
+          and the pencil has a single base point.                        (13)
+```
+*Proof.* `{Q/P=c} = {Q=cP} \ {P=0}` and `{Q=cP} cap {P=0} = {P=Q=0} = Z`, so
+`L_c = C_c \ Z` and `chi(L_c)=chi(C_c)-mu` since `Z` is `mu` points. Theorem 1.1
+gives `chi(L_c)=-Sigma`, which is (11). For an irreducible smooth affine curve
+`chi = 2-2g-r`, giving (12); `Sigma=0` with `mu,r>=1`, `g>=0` forces
+`mu=1,g=0,r=1`. QED
+
+**Remark 2d.3.** (13) is the most classical statement of the terminal target
+this lane has reached: **JC2 says exactly that the generic member of the pencil
+`Q-cP` is a once-punctured rational curve, i.e. isomorphic to `A^1`, and that the
+pencil has a single base point.** By Abhyankar-Moh-Suzuki a smooth affine plane
+curve isomorphic to `A^1` is a coordinate line, so (13) also says that `Q-cP` is
+a VARIABLE of `C[x,y]` for generic `c`. Nothing here proves that; it is recorded
+because it puts the target in a form to which the AMS/one-place-at-infinity
+literature applies directly, which none of the chart formulations did.
+
+**Remark 2d.4 (non-claim).** (12) is an identity, not an inequality in a useful
+direction: `Sigma = mu+2g+r-2 >= 0` is automatic from `mu,r>=1`, so it excludes
+nothing by itself. What it does is convert the escape weight, previously defined
+through a resolution, into three classical invariants of one smooth affine plane
+curve.
+
 ## 3. Why (2) is worth having
 
 `R10-05` note 14 gives the criterion `Diff(P,Q)=0`, an integral-different
@@ -189,4 +234,7 @@ as an identity in the symbols `mu, Sigma, C`; and verifies (5) as an identity in
 the symbols `mu, lambda_Gamma, chi(Gamma), D_Gamma` together with the additivity
 step, plus the bound `chi <= 1` for affine curves on explicit examples
 (`A^1`, `C^*`, the cuspidal cubic, a nodal cubic); and verifies (7),(8) as
-identities in symbolic divisor data with `d_E = deg(Phi|_E) w_Gamma`.
+identities in symbolic divisor data with `d_E = deg(Phi|_E) w_Gamma`; verifies
+Lemma 2d.1 symbolically (a singular point of `Q-cP` forces `J(P,Q)=0`); and
+verifies (11),(12),(13) on the automorphism fixtures, where `C_c` is explicitly
+`A^1` with `mu=1, g=0, r=1` and `Sigma=0`.

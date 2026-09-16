@@ -130,6 +130,10 @@ Sigma = sum_Gamma w_Gamma lambda_Gamma (degree-weighted sheet loss)  (`18` 2c.1)
 => JC2 <=> the generic level set of Q/P has Euler characteristic ZERO  (`18` 2c.2)
 mu = 1 + sum_Gamma [ lambda_Gamma chi(Gamma) + D_Gamma ],  D_Gamma >= 0 (`18` 2b.1)
    chi(Gamma) <= 1, equality iff Gamma is the injective image of A^1
+EVERY member of the pencil {Q-cP=0} is SMOOTH (a singular point kills J) (`18` 2d.1)
+chi(C_c) = mu - Sigma, and for irreducible C_c:  Sigma = mu + 2g + r - 2
+=> JC2 <=> mu + 2g + r = 2 <=> C_c is isomorphic to A^1 and mu=1   (`18` 2d.2)
+   (by Abhyankar-Moh-Suzuki this says Q-cP is a VARIABLE for generic c)
 ```
 
 ## G. Refuted, with the reason  (`02`, `04`, `07`, `08`, `09`, `10`)
