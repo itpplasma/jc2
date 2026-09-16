@@ -1,246 +1,152 @@
-terminal: original-unrestricted-JC2-four-polynomial-identities
-terminal_status: OPEN
-owner: PLAN.md
-scope: compact-active-frontier-after-r9-r10-ingest
-updated: 2026-09-16
-policy: >-
-  This graph is the active frontier. The previous active graph is archived at
-  docs/history/proof-graph-before-r9-r10-20260916.yaml byte-for-byte. Exact
-  evidence scopes of all historical nodes remain there. Merge presence is not
-  promotion. No post-ingest repository gate/freeze was executed in this
-  controller pass, so newly ingested author results are not self-promoted.
-historical_catalog:
-  file: docs/history/proof-graph-before-r9-r10-20260916.yaml
-  blob: cf5a55c75f4fceed8f595aa4aeee8672b9611f01
-  policy: exact prior active graph; use for pre-R9/R10 node scopes and reviews
+metadata:
+  version: r11-20260916
+  theorem: unrestricted two-dimensional Jacobian Conjecture
+  repository_status: OPEN
+  controller_base: a193e0c5d630d84994d939c7e5daba4eb4915003
+  integration_note: docs/r11-integration-20260916.md
+  rule: presence_on_main_is_not_evidence_promotion
+
 nodes:
-  - id: reviewed-pre-r9-r10-foundations
-    status: META
-    files:
-      - docs/history/proof-graph-before-r9-r10-20260916.yaml
-      - docs/jc2-assembly.md
-    result: >-
-      Reference set for the already reviewed/quoted front end, H6 marked
-      Laurent atlas, translated endpoint bridge, U1 complete two-ended marked
-      normal form, and inversion suffix. Exact theorem statuses and boundaries
-      are preserved in the archived graph; this metadata node is not itself a
-      proof premise or promotion.
-    boundary: H9 universal collapse and H10 universal residual emptiness remain open
-
-  - id: r9-foundations-two-open-arrow-assembly
-    status: AUTHOR-PROOF
-    files:
-      - research/general-pq-carry-20260911/r9/01-foundations/r9-01-final-adversarial-audit-gpt-5-6-sol-20260915.md
-      - research/general-pq-carry-20260911/r9/01-foundations/r9-01-two-open-arrow-assembly-four-identities-gpt-5-6-sol-20260915.md
-      - research/general-pq-carry-20260911/r9/01-foundations/check_r9_01_foundations_exact_substitutions.py
-    result: >-
-      Relative to the exact already reviewed/quoted foundations, universal H9
-      plus universal H10 exclude every polynomial Keller nonautomorphism and
-      yield all four polynomial inverse identities; no hidden third research
-      arrow was found.
-    boundary: conditional assembly only; it neither proves H9 nor H10
-    review: independent controller review still required before promotion
-
-  - id: r9-h5-mobius-row-repair
-    status: AUTHOR-PROOF
-    files:
-      - research/general-pq-carry-20260911/r9-h5-mobius-cubic-audit-gpt-6-astra-pro-20260915.md
-      - research/general-pq-carry-20260911/check_r9_h5_mobius_audit.py
-      - research/general-pq-carry-20260911/r9/04-h5-repair/r9-04-original-plane-row-transfer-gpt-5-6-sol-20260915.md
-    result: >-
-      The exact polar reversal is (1+X)^(v+D) B(X/(1+X)); the primary f1^3
-      contribution therefore survives in the selected deficit-three recovered
-      coefficient. The stale Omega-formula omission is a genuine normalization
-      error and the original-plane row dictionary has been independently
-      rederived on R9-04.
-    boundary: no complete H5 A/B source-mode exclusion is proved; stale terminal formulas are not load-bearing
-
-  - id: r9-h9-contact-full-source-control
-    status: AUTHOR-PROOF-negative-control
-    files:
-      - research/general-pq-carry-20260911/r9/02-h9-contact/003-marked-contact-source-control.md
-      - research/general-pq-carry-20260911/r9/02-h9-contact/check_003_marked_contact_control.py
-    result: >-
-      Explicit descended polynomial non-Keller pairs realize the selected
-      positive contact, global defect cancellation, rectangles, successor and
-      descent marks while failing the constant-Jacobian equation in additional
-      positive/negative rows.
-    boundary: refutes support/contact/global-defect-only exclusion; not a Keller counterexample
-
-  - id: r10-h9-projected-image-zero-stratum-control
-    status: AUTHOR-PROOF-negative-control
-    files:
-      - research/general-pq-carry-20260911/r10/02-h9-marked-image/002-projection-counterexample.md
-    result: >-
-      Projected marked images need not be closed on coefficient-zero/rank-drop
-      strata; forming the projected image ideal before imposing contact can
-      destroy the decisive fibre equation.
-    boundary: full support-complete incidence followed by elimination remains viable and open
-
-  - id: r10-h9-radial-boundary-routing
-    status: AUTHOR-PROOF-independent-review-PASS-pending-freeze
-    files:
-      - research/general-pq-carry-20260911/r10/03-review-r9-03-boundaries/002-radial-boundary-replacement-proof.md
-      - research/general-pq-carry-20260911/r10/08-review-r10-03-radial/001-hostile-review.md
-      - research/general-pq-carry-20260911/r10/08-review-r10-03-radial/002-independent-radial-boundary-proof.md
-      - research/general-pq-carry-20260911/r10/08-review-r10-03-radial/check_r10_08_radial_review.py
-      - research/general-pq-carry-20260911/r10/08-review-r10-03-radial/003-review-metadata.json
-    result: >-
-      Starting from every supplied H6 boundary state, including Z<=0,
-      slope<=1, repeated/nonprimitive effective roots and zero rows, a finite
-      sequence of exact radial polynomial-center transitions on the same marked
-      pair reaches the R9-02 positive-contact interface; each strict transition
-      lowers the positive integer EW.
-    review: >-
-      Independent R10-08 PASS at the exact supplied H6-input scope; independent
-      proof plus checker reported 24402 exact regression assertions and zero
-      failure.
-    boundary: >-
-      Does not exclude the terminal positive contact, prove UniversalCollapse,
-      H10 or JC2. Normal paper gate/freeze/controller promotion is still needed
-      because no post-ingest gate was run in this controller pass.
-
-  - id: r10-h9-full-source-incidence-frontier
+  FRONTEND:
+    status: reviewed_or_quoted_foundation
+    statement: reduction from a Keller nonautomorphism to the registered corner/marked framework
+  H6_U1:
+    status: reviewed_infrastructure
+    depends_on: [FRONTEND]
+    statement: H6 marked Laurent atlas plus translated endpoint bridge plus complete two-ended U1 normal form
+  RADIAL_BOUNDARY:
+    status: independent_review_PASS_freeze_pending
+    depends_on: [H6_U1]
+    source: r10-03 repaired radial theorem reviewed by r10-08
+    scope: all previously routed H9 boundary sectors at the supplied H6 input scope
+  KELLER_LIE_FRAME:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-core
+    statement: commuting Keller derivations, Euler brackets, divergence and Hamiltonian potential identities
+  KEY_SYSTEM:
+    status: author_proof_review_candidate
+    depends_on: [KELLER_LIE_FRAME, H6_U1]
+    statement: finite terminal key polynomial system, d=alpha*ell-1 and pure-right-edge leading key coefficient
+  SOURCECLASS:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r10/01-h9-global-defect
+    statement: literal-ring Bezout/source-class reconstruction compatible with base change and nilpotents
+    controls:
+      exact_symbolic_assertions_recorded: 539
+      nilpotent_calibration_source_ideal: (lambda^2)
+  ASTRA_PLACE_REPAIR:
+    status: negative_control_plus_corrected_identity
+    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-astra-b
+    statement: naive place balance can cancel; corrected j_s formula contains D_s and epsilon_s
+  H10_EULER_BRIDGE:
+    status: structural_only_no_new_obstruction
+    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-core
+    statement: H10 moments arise as residues of weighted Euler one-form; derivative reproduces known recurrence
+  H9_FULL_SOURCE:
     status: OPEN
-    files:
-      - research/general-pq-carry-20260911/r10/07-h9-full-source-incidence/000-working-packet.md
-      - research/general-pq-carry-20260911/r10/07-h9-full-source-incidence/021-euler-operator-terminal-filtration.md
-    depends_on:
-      - r10-h9-radial-boundary-routing
-      - r9-h9-contact-full-source-control
-      - r10-h9-projected-image-zero-stratum-control
-    missing: >-
-      Prove that the complete globally marked positive-contact incidence scheme
-      with every constant-Jacobian row retained is empty after saturation by
-      kappa, uniformly over every actual contact/corner stratum.
-    boundary: this is now the exact positive-contact component of universal H9
-
-  - id: universal-h9-adapted-collapse
+    depends_on: [RADIAL_BOUNDARY, H6_U1]
+    statement: complete globally marked positive-contact full-source incidence ideal saturated by kappa is the unit ideal on every actual stratum
+  H10_ALL_STRATA:
     status: OPEN
-    depends_on:
-      - r10-h9-radial-boundary-routing
-      - r10-h9-full-source-incidence-frontier
-    missing: close the positive-contact full-source incidence theorem and compose with radial boundary routing
-    result_if_closed: exact UniversalCollapse input consumed by the audited JC2 assembly
-
-  - id: r10-h10-raw-rees-system
-    status: AUTHOR-PROOF-scoped
-    files:
-      - research/general-pq-carry-20260911/r10/04-h10-universal-rees/01-exact-raw-module-and-orbit-filtrations.md
-      - research/general-pq-carry-20260911/r10/04-h10-universal-rees/check_raw_rees.py
-    result: >-
-      Constructs the complete raw G coefficient lattice, exact source marks,
-      coefficientwise Jacobian map, sparse orbit basis and simultaneous
-      finite-contact/opposite-support filtrations over the coefficient ring,
-      retaining negative/zero/middle rows and nonreduced/rank-drop strata.
-    boundary: no universal source nonmembership theorem is proved
-
-  - id: r10-h10-universal-adjoint-system
-    status: AUTHOR-PROOF-scoped
-    files:
-      - research/general-pq-carry-20260911/r10/09-h10-universal-adjoint/01-complete-adjoint-and-bottom-transgression.md
-      - research/general-pq-carry-20260911/r10/09-h10-universal-adjoint/13-all-m-collapsed-residual-moment-adjoint.md
-    result: >-
-      Develops complementary dual/adjoint source functionals, character and
-      pole-budget constraints and collapsed residual adjoints on the same
-      universal H10 problem.
-    boundary: no all-strata universal separator has been constructed
-
-  - id: universal-h10-residual-source-nonmembership
+    depends_on: [H9_FULL_SOURCE, H6_U1]
+    statement: b_source is not in image(T) for the complete literal raw marked U1 map on every admissible H9 fibre
+  STABLE_LATTICE_BRIDGE:
     status: OPEN
-    files:
-      - research/general-pq-carry-20260911/r9/05-h10-universal/08-adversarial-status-assembly-and-next-path-gpt-5-6-sol-20260915.md
-    depends_on:
-      - universal-h9-adapted-collapse
-      - r10-h10-raw-rees-system
-      - r10-h10-universal-adjoint-system
-    missing: >-
-      On every admissible H9 fibre, including collision/rank-drop/nonreduced
-      strata and the complete U1 residual window, prove b_source is not in the
-      image of the marked raw map after inverting kappa, or construct an
-      equivalent terminating kappa-saturated incompatibility certificate.
-
-  - id: r10-global-marked-primitive-quotient
-    status: AUTHOR-PROOF-scoped
-    files:
-      - research/general-pq-carry-20260911/r10/05-global-source-class/01-global-objects-and-exact-sequence.md
-      - research/general-pq-carry-20260911/r10/05-global-source-class/03a-sheet-selector-pole-budget.md
-    result: >-
-      Ordinary de Rham cohomology is too coarse because dQ is exact; the
-      marked primitive quotient E(D,W)=V_D/dW retains primitive/descent data.
-      Character-sensitive sheet selection has a universal pole budget, sharp on
-      the B16 two-sheet rational cover.
-    boundary: framework/control only; no universal nonzero source class
-
-  - id: r10-integral-marked-source-complex-control
-    status: AUTHOR-PROOF-negative-control-framework
-    files:
-      - research/general-pq-carry-20260911/r10/11-integral-marked-source-complex/94-terminal-delivery.md
-    result: >-
-      A universal obstruction cannot in general live in one finite additive
-      C[P]-module: an explicit family exhibits a vertical local-cohomology
-      summand. The proposed replacement has three layers: literal finite
-      coefficient marks, vertical local-cohomology/descent, and nonlinear
-      incidence/Koszul equations.
-    boundary: the universal all-corner incidence/nonvanishing theorem remains open
-
-  - id: r9-ci-norm-finite-free-descent
-    status: AUTHOR-PROOF-scoped
-    files:
-      - research/general-pq-carry-20260911/r9/06-ci-residual/lemma-01-generic-norm-adjugate-free-cover-gpt-5-6-sol-20260915.md
-    result: >-
-      Exact generic norm/adjugate coefficient membership and noncircular
-      finite-free descent: a proved normalized-section exclusion produces a
-      monic actual-row relation and the next finite-free cover.
-    boundary: norms compress section tests; they do not prove the mixed normalized-section exclusions
-
-  - id: r10-b16-m0-zero-pell-source
-    status: AUTHOR-PROOF-scoped-OPEN-emptiness
-    files:
-      - research/general-pq-carry-20260911/r9/07-b16-source/02-actual-source-dictionary-audit-gpt-5-6-sol-20260915.md
-      - research/general-pq-carry-20260911/r10/06-b16-pell-stieltjes/02-audited-system-and-root-strata.md
-    result: >-
-      The actual B16 source fixes b=xi^2,c=-3b and a single invariant fibre;
-      on m0=0 the complete fixed-source equations admit an exact audited
-      differential Pell/norm/square reformulation with simple, repeated and
-      ramified root strata retained.
-    boundary: uniform source-fibre emptiness for every d>=5 and both roots is open
-
-  - id: r10-b16-m0-nonzero-source
-    status: AUTHOR-PROOF-scoped-OPEN-emptiness
-    files:
-      - research/general-pq-carry-20260911/r10/10-b16-m0-nonzero/00-working-packet.md
-      - research/general-pq-carry-20260911/r10/10-b16-m0-nonzero/16-wronskian-to-moment-transfer.md
-    result: >-
-      Develops the fixed-source m0!=0 weighted-chi compactification,
-      collision/root identities and moment/Wronskian/Stieltjes reductions.
-    boundary: uniform fixed-source emptiness remains open
-
-  - id: b16-fixed-source-emptiness
+    depends_on: [SOURCECLASS, ASTRA_PLACE_REPAIR, KEY_SYSTEM]
+    statement: literal-ring stable-lattice/different theorem strong enough to imply H9_FULL_SOURCE and H10_ALL_STRATA with exact place/fibre bookkeeping
+  FORMAL_TO_RATIONAL_EIGENFUNCTION:
     status: OPEN
-    depends_on:
-      - r10-b16-m0-zero-pell-source
-      - r10-b16-m0-nonzero-source
-    missing: exclude both actual source strata uniformly, or consume a separately proved stronger residual theorem
-
-  - id: r9-alpha1-bounded-prefix-control
-    status: AUTHOR-PROOF-negative-control
-    files:
-      - research/general-pq-carry-20260911/r9/09-alpha1/03-unbounded-first-source-control-gpt-5-6-sol-20260915.md
-    result: >-
-      No residual row prefix bounded independently of the free label can close
-      the all-depth alpha=1 family; the first unavoidable residual row can
-      migrate arbitrarily far.
-    boundary: recurrence/relative-module route remains open
-
-  - id: terminal-jc2-r9-r10
+    depends_on: [KEY_SYSTEM, H6_U1]
+    statement: terminal formal marked eigenfunction forced by the full system globalizes to a rational eigenfunction in the original function field with required leading data
+  SOL_NO_GLOBAL_EIGENFUNCTION:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r11/gordian-knot-sol
+    statement: under the quoted invariant-field inputs, the terminal mixed Belyi/Kummer data exclude the corresponding global rational eigenfunction
+  NONPROPERNESS_LINE:
     status: OPEN
-    files:
-      - docs/target.md
-      - docs/jc2-assembly.md
-    depends_on:
-      - r9-foundations-two-open-arrow-assembly
-      - universal-h9-adapted-collapse
-      - universal-h10-residual-source-nonmembership
-    missing: prove and independently review/freeze the two universal terminal arrows H9 and H10
-    result_if_closed: unrestricted JC2 and all four polynomial inverse identities
+    source_candidate: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
+    statement: prove the Keller nonproperness set admits the special affine line required by the conditional degree-one criterion
+  FABLE_LINE_IMPLIES_MU1:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
+    statement: existence of the required avoiding line through a regular/unramified target implies degree one
+  B16:
+    status: OPEN
+    statement: uniform emptiness of the actual fixed-source B16 fibres in both m0=0 and m0!=0 sectors
+  INVERSE_THEOREM:
+    status: BLOCKED
+    depends_on: [H9_FULL_SOURCE, H10_ALL_STRATA]
+    statement: no Keller nonautomorphism and all four polynomial inverse identities
+  LEAN_FULL_JC2:
+    status: BLOCKED
+    depends_on: [INVERSE_THEOREM]
+    statement: kernel-checked unrestricted JC2 with no hidden H9/H10/globalization axiom
+
+candidate_bypass_edges:
+  - from: STABLE_LATTICE_BRIDGE
+    to: [H9_FULL_SOURCE, H10_ALL_STRATA]
+  - from: FORMAL_TO_RATIONAL_EIGENFUNCTION
+    via: SOL_NO_GLOBAL_EIGENFUNCTION
+    to: [H9_FULL_SOURCE, H10_ALL_STRATA]
+  - from: NONPROPERNESS_LINE
+    via: FABLE_LINE_IMPLIES_MU1
+    to: INVERSE_THEOREM
+
+blocked_inferences:
+  - id: naive_place_identity
+    status: INVALID_WITHOUT_EXTRA_CANCELLATION
+    reason: Astra-B full-source counterexample; retain D_s and epsilon_s
+  - id: euler_bridge_derivative_closes_H10
+    status: INVALID
+    reason: derivative is the already-known moment recurrence
+  - id: fixed_V_polynomial_correction_terminates
+    status: INVALID
+    reason: exact Euler-orbit x-degree grows with iteration
+  - id: leading_key_radial_inequality_is_contradiction
+    status: INVALID
+    reason: it follows automatically from top-degree/power data
+  - id: support_contact_defect_alone_closes_H9
+    status: INVALID
+    reason: explicit descended non-Keller controls satisfy projected data while failing other Jacobian rows
+  - id: projected_image_elimination_before_contact
+    status: INVALID
+    reason: projected marked image can be nonclosed on zero strata
+  - id: reduced_fibre_reasoning_for_sourceclass
+    status: INVALID
+    reason: nilpotent calibration has source ideal (lambda^2)
+
+critical_paths:
+  canonical:
+    - FRONTEND
+    - H6_U1
+    - RADIAL_BOUNDARY
+    - H9_FULL_SOURCE
+    - H10_ALL_STRATA
+    - INVERSE_THEOREM
+    - LEAN_FULL_JC2
+  stable_lattice_bypass:
+    - SOURCECLASS
+    - ASTRA_PLACE_REPAIR
+    - STABLE_LATTICE_BRIDGE
+    - H9_FULL_SOURCE
+    - H10_ALL_STRATA
+    - INVERSE_THEOREM
+  eigenfunction_bypass:
+    - KEY_SYSTEM
+    - FORMAL_TO_RATIONAL_EIGENFUNCTION
+    - SOL_NO_GLOBAL_EIGENFUNCTION
+    - INVERSE_THEOREM
+  line_bypass:
+    - NONPROPERNESS_LINE
+    - FABLE_LINE_IMPLIES_MU1
+    - INVERSE_THEOREM
+
+formalization_policy:
+  consume_only: exact_reviewed_scope
+  author_proof_claims: explicit_interface_until_reviewed
+  forbidden_shortcuts:
+    - hide_open_H9_or_H10_in_opaque_stronger_axiom
+    - replace_literal_ring_by_fraction_field_without_theorem
+    - discard_nilpotent_or_rank_drop_strata
+    - formalize_naive_place_identity
+  terminal_requirement: sorry-free axiom-audited unrestricted JC2 with all four inverse identities
