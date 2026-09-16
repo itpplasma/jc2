@@ -1,67 +1,101 @@
 # R16-C0 hostile terminal referee
 
-Date: 2026-09-16. Checkpoint 4: inspected snapshot S4 and independent review of the new R16 results.
+Date: 2026-09-16. Checkpoint 5: live-head delta after checkpoint 4 `79376eb3c19144b9d9dd09cc75a1472a4f031cdc`.
 Assigned branch: `worker/r16-c0-terminal-referee-20260916`.
-Base main: `9da00616268507be84b6c548bdf1ef222c43dde5`.
-Previous checkpoints: `2504fb1590b43004b6c7009a75c6fedd3042a87e`, `f99b1c0fe4f094a8a519c41852b5e7ef30933240`, `d2122c66192b08a7f7d88f2eaaa927e2f36f0a11`.
+Base main: `9da00616268507be84b6c548bdf1ef222c43dde5`, rechecked unchanged.
 
 ## Terminal contract and verdict
 
-No inspected result or cross-lane composition establishes unrestricted JC2 or an explicit polynomial-plane counterexample. PROOF requires arbitrary complex polynomial Keller input, polynomial inverse construction and all four identities. COUNTEREXAMPLE requires explicit characteristic-zero polynomial coordinates, an exact constant nonzero Jacobian and independently verified noninvertibility. Everything else is OPEN.
+PROOF requires arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, an explicit polynomial inverse `A,B in C[U,V]`, and all four identities `A(P,Q)=x`, `B(P,Q)=y`, `P(A,B)=U`, `Q(A,B)=V`. COUNTEREXAMPLE requires explicit characteristic-zero polynomial `P,Q`, exact constant nonzero Jacobian and independently verified noninvertibility. No newly inspected branch satisfies either contract.
 
-Each reviewed result has exactly one label from INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN. A checked implication is not a construction of its antecedent. The worker review is not an automatic promotion on main or a formal verification.
+Each result below has exactly one review label from INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN.
 
-## What changed since checkpoint 2
+## Material new publications after checkpoint-4 snapshot S4
 
-The published workers advanced while this review was running. The final inspected snapshot S4 is pinned in branch-sha-table.md; it is not a claim that remote heads will remain fixed. Earlier statements about absent branches or working packets apply only to their recorded snapshots.
+The previous checkpoint observed U4 at `7056c97c...`, G1 at `357517d...`, D1 at `fd55d121...`, X3 at `e33a98e...`, HC3 at provenance-only `7dd4d89...`, and P3 at `de4a0f96...`. Current live heads are substantially later: U4 `1ebfd33a349ff72424da97fc1e1c649aa0a4978b`, G1 `908d3567363fadc37e9be13c14e543e670de2ed4`, D1 `5b7b9fd751bc5ed1e337c76055edc844dc4a9b17`, X3 `afd41f02a629375e468125df7761e73b6d20ce49`, HC3 `53d9a4fee3f39b298fac675f56ae61234c56ea70`, and P3 `f3e71f95fe54acf27819e0e3b28585dfc9275492`. U3 remains `e7eb4cdb...`.
 
-INDEPENDENT-PASS: U4's negative-end exact-differential theorem, its exclusion of coprime negative depths, its all-prime-depth exclusion, and its polynomial reciprocal certificate. Every hypothetical actual B2 pair must have two composite negative depths with gcd greater than one. Positive-end JD is still unproved. Necessary bottom-(4,6) data survive and have bracket ZERO, not one.
+### G1
 
-INDEPENDENT-PASS: U3's exact three-term repeated-face classification. A nonzero trinomial A Z^D+B Z^E+C, 0<E<D, has no simple root precisely when D=2E and B^2=4AC. Its application to a Keller pair remains conditional on a literal pre-parameter face and every actual-source graph hypothesis. This does not classify four-term faces or provide universal coverage.
+INDEPENDENT-PASS: the arbitrary actual-end coefficient calculation in `03-arbitrary-end-and-complete-fe-consumer.md`. With a true uniformizer `x=t^-a`, `P(t^-a,Y)=p` and `Q=q0+q_e t^e+...`, the exact equations are
 
-INDEPENDENT-PASS: D1's explicit local trace-dual/stability calculations and the exact native torsion obstruction for P=x+x^(e+1)y; G1's same-family primitive gluing and rational-pullback obstruction. They explain precisely why rational/local models do not become polynomial Keller pairs. They do not produce a finite stable lattice or prove universal finite-end unramifiedness.
+    P_y Y_p=1,
+    Q_t=kappa*a*t^(-a-1)Y_p,
 
-DUPLICATE: X3's independently reconstructed bottom-(2,3) exclusion has a valid direct two-row proof, but its excluded stratum is subsumed by U4's broader theorem. It is not an exclusion of all pairs with positive maximum weights (2,3), and is not a bracket-one construction.
+hence `ord_t(P_y)=-a-e`, `ord_t(Y_p)=a+e`, and `[t^(a+e)]Y_p=e q_e/(kappa a)`. This retains actual finite-Q ramification and does not substitute projection multiplicity.
 
-AUTHOR-PROOF: P3's new tangent-exit, finite-cluster and class-group package retains unreviewed full model and geometric interfaces. Its local polynomial formulas were checked separately as a NEGATIVE-CONTROL: the proposed original-plane coordinates still have affine poles of orders 6 and 8.
+CONDITIONAL: the complete FE-to-four-inverse consumer. Geometric generic integrality and Riemann-Hurwitz give
 
-The full X1 halfspace proof has now also been independently reconstructed, so the earlier import-only label is upgraded at exactly that scope. Earlier passed U2 family exclusions, the literal X2 decoder, the finite-end inventory and four-inverse consumer are preserved.
+    sum_finite(e_v-1)=n+r+2g-2.
 
-## Six requested compositions
+Under FE, `n=1,r=1,g=0`. Original field equality is then converted to polynomial inverse coordinates by actual-plane denominator cancellation; all four identities are proved separately. Unramified finite holes are not counted away before inverse assembly.
 
-| Composition | Label | First missing input |
+NEGATIVE-CONTROL: the new polynomial-jet and formal-completion families. For arbitrary finite base thickenings there are genuine polynomials matching `J=1` to that finite order while retaining ramified end index `e`; no single global polynomial Keller mate results. Finite truncation and coherent completion are not polynomiality.
+
+OPEN: universal FE remains unproved.
+
+### D1
+
+NEGATIVE-CONTROL: the inverse-different-to-P1-principal-part producer is definitively false locally because `O^vee dQ=O dt` at `Q-a=t^e`.
+
+INDEPENDENT-PASS: the no-finite-full-rank-stable-lattice theorem at a ramified local place; repeated normalized derivatives have valuations tending to `-infinity`.
+
+OPEN: the global implication `delta(B) subset B`, or an equivalent intrinsic finite full-rank stable lattice for the actual finite `K[Q]` normalization, remains unproved. The new note 03 supplies only the conditional zero-different/FE/four-inverse consumer.
+
+### P3
+
+The full current actual-source note and handoff were read, resolving the checkpoint-4 author-scope reservation.
+
+INDEPENDENT-PASS: tangent-exit lemma. Conditional on an actual Keller map containing a suitable nonlinear finite-image component `E`, a tangent target-coordinate choice forces a positive finite-contracted neighboring attachment in the adapted SNC resolution; its excess `a-m=1` persists under the required node blowups. Local etaleness therefore cannot exclude such attachments.
+
+INDEPENDENT-PASS: finite-cluster maximum principle. For a connected finite-contracted cluster with all self-intersections at most `-2` and external finite-image neighbors satisfying `a=m`,
+
+    M(b-1)=(-2-B_i^2+o_i+c_i)_i.
+
+Negative definiteness forces every integral `b_i<=0`; a positive exit requires a `(-1)` curve under these hypotheses.
+
+INDEPENDENT-PASS: original-normalization class-group basis. If `Y` is the finite normalization in the ORIGINAL field and `U=A2` is its open Keller source, the missing prime divisors freely generate `Cl(Y)`. The proof uses both `Cl(A2)=0` and `O(A2)^*=C*`; the localized P3 model fails precisely through a nonconstant unit/principal missing divisor.
+
+NEGATIVE-CONTROL: the exact finite-image model remains only a localized/cylindrical source with explicit affine poles in attempted plane coordinates.
+
+OPEN: no global contradiction excludes every relevant actual-plane attachment, and no exhaustion theorem shows every hypothetical nonautomorphism supplies a selected P2 configuration. P2's selected finite-image and `c_E>=2` guards remain mandatory.
+
+### X3 and HC3
+
+INDEPENDENT-PASS: X3 now proves for every actual `B_2` bracket-one pair that its negative depths have gcd greater than one. This independently agrees with U4 and is not limited to bottom `(2,3)`.
+
+INDEPENDENT-PASS: X3's decoder/nonproper-end argument forces both coordinate restrictions on both `q=0` lines to have `r`-degree at least two; hence both negative depths are at least four. After legal equal-depth cancellation and the gcd theorem, the first distinct surviving negative depths are `(4,6)`.
+
+INDEPENDENT-PASS: at minima `(4,6)`, the smallest possible common-root degree is six and the root is forced, up to scale, to
+
+    h=w(w-1)(2w-1)^4,
+    v=2w(w-1)(2w-1),
+
+with an additional forced divisibility on the next negative coefficient. Higher root degrees and the coupled middle rows remain.
+
+EXACT-COMPUTATION: X3 exports the complete remaining eight-row first-root system. It is unsolved and supplies no bracket-one pair.
+
+INDEPENDENT-PASS: HC3's exact triangular lower-row arguments exclude the named coprime negative-depth families `(2,3)`, `(3,4)` and `(3,5)` without coefficient-degree caps.
+
+DUPLICATE: HC3's `(4,5)` six-row residual is no longer a live construction frontier. The stronger X3/U4 theorem excludes every actual `(4,5)` pair because the negative depths are coprime. Its algebra and bounded `-48` certificate remain valid calculations.
+
+OPEN: positive-end JD is still not proved. The negative gcd theorem must not be relabeled as positive Jung divisibility. Composite noncoprime negative depths, beginning with `(4,6)`, remain.
+
+## Requested cross-lane compositions
+
+| Composition | Label | Current blocker |
 |---|---|---|
-| U3 coverage + U4 divisibility + termination -> unrestricted JC2 | OPEN | Universal original-plane coverage and positive JD. Static coverage into a fixed surface can use the already checked fixed-grading termination; only an iterative changing-source route needs a separate common invariant. |
-| G1 finite-end theorem + P1 componentwise data -> original degree one | OPEN | Unramifiedness of every finite-Q missing end of the actual geometric generic fibre. P1's finite-P boundary residue field is a different ramification problem. |
-| D1 zero different -> original degree one | OPEN | A full finite stable lattice or unit different at every original finite-Q place. Local impossibility of a stable lattice when ramified does not construct one globally. |
-| P3 attachment impossibility + P2 dictionary -> original degree one | OPEN | Actual-plane attachment exclusion and coverage/exhaustion by configurations meeting the dictionary's guarded antecedents. P2 assumes a selected finite-image component with c_E>=2. |
-| HC3 obstruction + U4 induction -> universal surface no-pair / possible plane descent | OPEN | A complete obstruction to all required residual types or a valid reduction to them. The inspected HC3 head contains provenance only. JD is a proposed output, not an additional redundant premise of that producer. |
-| X3 actual bracket-one pair + X2 decoder -> explicit counterexample | OPEN | No actual finite polynomial surface pair with bracket one. X2's exact decoder and collision are independently passed, but its input is absent. |
+| U3 static coverage + U4 positive JD + fixed-`B_2` termination -> JC2 | OPEN | Universal static plane-to-fixed-`B_2` coverage and positive JD are both missing. No additional changing-source invariant is required for this static route. |
+| Iterative U3/U4 changing-source descent -> JC2 | OPEN | Universal legal iterative coverage and a common well-founded invariant are missing. |
+| G1 FE + P1 componentwise data -> degree one -> four inverses | OPEN | FE itself is missing; P1 finite-`P` residue-field control is not finite-`Q` unramifiedness. |
+| D1 zero different -> degree one -> four inverses | OPEN | The global finite-normalization stability theorem is missing. |
+| P3 attachment exclusion + guarded P2 dictionary -> degree one | OPEN | Universal actual-plane attachment impossibility and guarded configuration exhaustion are missing. |
+| HC3 residual obstruction + U4 induction -> universal surface no-pair | OPEN | Coprime negative depths are closed, but positive JD and composite noncoprime residual regimes remain. JD is not imposed as a redundant premise on HC3. |
+| X3 actual pair + X2 decoder -> explicit plane counterexample | OPEN | Decoder passes; no actual bracket-one surface pair has been produced. |
 
-The normalized generic-fibre identity remains
+## Execution and provenance limits
 
-    sum_(finite missing v)(e_v-1)=2g-2+d+number_of_Q_poles.
+Checkpoint 4 already records 3,231 scoped independent referee assertions. This checkpoint is a written hostile audit of the later published exact proofs and systems; it does not claim a new full replay of producer checkers, a repository-wide gate, or a Lean/kernel build. Exact X1, P1, P2 and R14-X2 inputs were re-read where the new claims depended on them. R15-U2 and both requested one-shot heads remained unchanged. Main and sibling branches were not written.
 
-If every such end is unramified, this forces d=1. The degree-one consumer constructs rational inverse representatives, proves their denominators constant and establishes A(P,Q)=x, B(P,Q)=y, P(A,B)=U, Q(A,B)=V separately. Neither the zero ramification contribution nor original degree one is established for arbitrary input.
-
-## Exact execution and limits
-
-The first referee run passed 2,761 exact assertions and the byte-pinned short Pluecker certificate replay. The S4 supplementary run passed 470 further assertions. Total scoped referee assertions: 3,231. The supplement includes an independent derivative-gcd oracle for 396 trinomial cases and both surviving U4 algebraic certificates. These finite regressions calibrate the written proofs; their counts do not prove universal quantifiers.
-
-The final worker DAG has 50 nodes and six compositions; its schema, references and 21 encoded dependency edges were checked, and the graph is acyclic. This is structural validation, not a mathematical proof or repository-wide gate. The published first checker blob was read back and matches the exact executed local bytes. Exact commands, counts and digests are in the checker/result files and evidence-checkpoint-03.md. The earlier output-serialization harness failure and successful full rerun are documented there.
-
-No full repository checkout, repository-wide gate, Lean build, merge to main, unrestricted inverse, or actual polynomial counterexample was produced. Main and sibling branches were not written. The graph's missing X2 file path at the frozen main was not silently replaced by a summary: the exact X2 worker file was retrieved and rechecked at its pinned commit.
-
-## Maintained records
-
-- review-02.md: independent reconstruction of the inherited and early R16 inputs, R01-R16.
-- review-04.md: new S4 results, R17-R23, including exact scope and overlap.
-- live-proof-dag.yaml: corrected alternative routes and open terminal inputs.
-- branch-sha-table.md: exact observed heads versus inspected files.
-- contradiction-falsifier-registry.md: preserved failed inferences and new controls.
-- verify_referee.py, verify_refresh.py and result JSON: executed exact regressions.
-- validate_review.py and validation-results.json: worker-DAG structural checks.
-
-Hourly follow-up reviews have been scheduled to inspect meaningful newly published changes and preserve this contract. This is a scheduled check, not an assertion of continuous background execution or an atomic live snapshot.
+There is substantive progress on the negative end and on the conditional FE/D1 endgame, but no terminal premise has closed: positive JD, universal FE, global stable normalization, universal P3 attachment exclusion/configuration coverage, and an actual X3 bracket-one pair are all still absent.
 
 OPEN
