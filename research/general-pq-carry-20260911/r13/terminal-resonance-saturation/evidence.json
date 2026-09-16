@@ -1,0 +1,22 @@
+{
+  "checkpoint": "literal-common-power-controls",
+  "main_pin": "4e547206fa4cb54efb3dbe521851959da1bd8575",
+  "branch": "worker/r13-terminal-resonance-saturation-20260916",
+  "terminal_status": "OPEN",
+  "success_A_B_C_claimed": false,
+  "claims": {
+    "NC1": "AUTHOR-PROOF; universal nilpotent capped-power countercontrol; independent review pending",
+    "NC2": "AUTHOR-PROOF; exact contact smoothing and filtered-lift countercontrol; independent review pending",
+    "fractional_jet_wording": "NEGATIVE CONTROL plus scoped repair; terminal source formula retained"
+  },
+  "execution": {
+    "command": "python check_terminal_resonance.py",
+    "environment": "local container, exact SymPy arithmetic",
+    "passed": 67,
+    "failed": 0,
+    "repository_gate": "NOT RUN: full private repository checkout unavailable in local execution environment",
+    "independent_review": "NOT PERFORMED"
+  },
+  "no_main_or_sibling_writes": true,
+  "no_actual_Keller_counterexample_claimed": true
+}
