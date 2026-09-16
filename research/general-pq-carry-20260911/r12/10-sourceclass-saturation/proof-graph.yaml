@@ -5,6 +5,7 @@ metadata:
   universal_H9: OPEN
   universal_H10: OPEN
   rational_globalization: OPEN
+  strict_scale_state_realization: OPEN
   evidence_level: author_proof_independent_review_pending
   shared_graph_modified: false
   root_graph: docs/proof-graph.yaml
@@ -61,13 +62,11 @@ nodes:
     depends_on: [EXACT_HAMILTONIAN_ORBIT]
     source: 008-straightening-is-terminal-eigenfunction-cover.md
     statement: the R12-04 normalized terminal eigenfunction is exactly T^(-H), where T is the straightening radial coordinate
-    limitation: local source-deck invariance does not imply global rational descent and high-centre terms can move the terminal place
   ANGULAR_TRANSLATION_GAUGE:
     status: author_proof_review_candidate
     depends_on: [POLYNOMIAL_DESCENT_FLUX, STRAIGHTENING_EIGENFUNCTION_BRIDGE]
     source: 009-angular-translation-gauge.md
     statement: all constant angular straightening modes except the already-killed row-S flux are exact Hamiltonian gauge and leave T^(-H) unchanged
-    limitation: original marks are not gauge invariant and must be transported in literal H9 incidence
   SYMMETRIC_TRACE_CONTROL:
     status: author_proof_review_candidate
     depends_on: [STRAIGHTENING_EIGENFUNCTION_BRIDGE]
@@ -78,18 +77,26 @@ nodes:
     depends_on: [STRAIGHTENING_EIGENFUNCTION_BRIDGE]
     source: 011-normalized-integrating-factor-obstruction.md
     statement: T^(-S) is the normalized exact integrating factor; infinitely many rational exact factors exist with wrong angular normalization
+  GLOBAL_H6_EXTRACTOR:
+    status: author_proof_review_candidate
+    source: 012-global-h6-extractor-darboux-scale.md
+    statement: the H6 source extractor descends to an original-plane polynomial B with J(A,B)=(C/h)A, rad(A)|B, and strict endpoint (alpha*g,beta*g), 0<g<d_T
+    consequence: the arithmetic scale drop is represented by an actual source polynomial rather than only a residual degree
+  STRICT_SCALE_STATE_REALIZATION:
+    status: OPEN
+    depends_on: [GLOBAL_H6_EXTRACTOR]
+    statement: realize the strict extractor endpoint as a legal next Newton/H6 state of the same Keller pair while preserving complete source, endpoints, deck/root and zero-stratum marks
+    forbidden_shortcuts:
+      - treat the generally reducible extractor B as a polynomial coordinate
+      - replace Q by Q^m-Lambda*P^n, whose Jacobian acquires a nonconstant factor
+      - identify an arbitrary lower-scale source polynomial with a new common face of P,Q without a rechart theorem
   SOL_NO_GLOBAL_EIGENFUNCTION:
     status: external_independent_review_PASS_freeze_pending
     source: ../05-review-sol-no-global-eigenfunction/01-clean-theorem.md
-    statement: at its reviewed invariant-field/mixed-fibre scope, a rational normalized terminal eigenfunction/equivalent normalized eigenfactor is impossible
   MARKED_NONSYMMETRIC_BRANCH_SELECTOR:
     status: OPEN
     depends_on: [STRAIGHTENING_EIGENFUNCTION_BRIDGE, ANGULAR_TRANSLATION_GAUGE, SYMMETRIC_TRACE_CONTROL, NORMALIZED_INTEGRATING_FACTOR]
-    statement: use the complete finite original-image, both-endpoint, deck/root, pair-tail and H6/U1 marks to force T^(-H), T^(-S), or the R12-04 logarithmic scalar into the original field
-    falsifiers:
-      - symmetric traces and norms only determine the angular minimal polynomial
-      - local deck invariance only gives completion-level fixedness when the place is stable
-      - exactness of the weighted target one-form admits many rational exact factors with the wrong normalization
+    statement: use complete original-image, endpoint, deck/root, pair-tail and H6/U1 marks to force T^(-H), T^(-S), or the logarithmic scalar into the original field
   H9_CERTIFICATE_PRODUCER:
     status: OPEN
     depends_on: [CAPPED_RESPONSE_NORMAL_FORM, POLYNOMIAL_DESCENT_FLUX, LITERAL_IDEAL_TRANSPORT, NILPOTENT_SATURATION_CONSUMER]
@@ -108,6 +115,9 @@ conditional_consumers:
   - from: MARKED_NONSYMMETRIC_BRANCH_SELECTOR
     via_external: SOL_NO_GLOBAL_EIGENFUNCTION
     to_external_node: INVERSE_THEOREM
+  - from: STRICT_SCALE_STATE_REALIZATION
+    to_candidate: well_founded_A_DESC
+    requires_external: legal low-scale base theorem and iteration theorem for the same prepared Keller state
 blocked_inferences:
   - source_ideal_lambda_squared_on_fixed_line_implies_universal_nonvanishing
   - rank_of_free_source_cokernel_bounds_nilpotent_tail_order
@@ -119,6 +129,7 @@ blocked_inferences:
   - local_source_deck_invariance_implies_global_rationality
   - symmetric_trace_or_norm_selects_the_normalized_angular_branch
   - existence_of_a_rational_exact_integrating_factor_selects_the_normalized_factor
+  - strict_smaller_extractor_scale_by_itself_contradicts_B_minimality
 validation:
   initial_sourceclass_assertions: 246
   initial_fitting_assertions: 22
@@ -129,7 +140,8 @@ validation:
   angular_gauge_assertions: 37
   trace_selector_assertions: 13
   integrating_factor_assertions: 29
-  total_assertions_executed_this_packet: 700
+  global_extractor_assertions: 62
+  total_assertions_executed_this_packet: 762
   failures: 0
   prior_r10_assertions_read_not_reexecuted: 539
   independent_review: pending
