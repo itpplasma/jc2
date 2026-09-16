@@ -73,6 +73,11 @@ nodes:
   B16:
     status: OPEN
     statement: uniform emptiness of the actual fixed-source B16 fibres in both m0=0 and m0!=0 sectors
+  R15_X1:
+    status: OPEN
+    source: research/general-pq-carry-20260911/r15/x1-poisson-counterexample
+    statement: direct Poisson producer for the native even-n Danielewski-surface collision
+    boundary: fixed-q, finite-support and restricted-weight obstructions are not unrestricted single-bracket exclusion
   INVERSE_THEOREM:
     status: BLOCKED
     depends_on: [H9_FULL_SOURCE, H10_ALL_STRATA]
