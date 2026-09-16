@@ -101,3 +101,11 @@ Read the mandatory R10-07, R10-04, R10-09, R10-05, R10-11 and H6/U1 bridge files
 4. an exact small symbolic checker for signs and commutators.
 
 No universal closure will be claimed unless the polynomial-descent/all-strata step is proved rather than formally suggested.
+
+## CHUNK 2 — 2026-09-16
+
+**FOLLOW THROUGH**
+
+Current `main` was refreshed and remains `a193e0c5d630d84994d939c7e5daba4eb4915003`. Relevant sibling tips are unchanged from the controller ingest: R10-04 `2b71f3d8cb766a1bf130001fae8080a5fd8d4002`, R10-05 `8bc1e5d294c2a5d99c8fbdee27087d495df1e282`, R10-07 `996d2f389c5402b68abb9303585a8d0e78be48e0`, R10-09 `2ed32e2803ff509817a9f8f65576061c9e96583d`. No newer sibling content is available to import.
+
+**Next executable mathematical target:** finish the exact R10-04/R10-09/R10-05/R10-11 structural audit, then derive the global Lie/key differential system and its leading-`x` consequence. In particular test the new candidate mechanism: if `d=deg_x K>=1` and `k_d(y)` is the top `x` coefficient, the highest-`x` part of the Euler eigen-equations should force logarithmic power identities tying `k_d` to the common highest-`x` coefficient of `P,Q`; combine these with the strict radial-order bound on `K`. Any exact identity is to be persisted before attempting a universal descent conclusion.
