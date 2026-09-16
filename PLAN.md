@@ -85,3 +85,15 @@ A research packet may enter the load-bearing graph only at the scope actually in
 `itpplasma/jc2-formal` must track this graph exactly. Formalization may proceed aggressively on reviewed structural prerequisites, but it must expose open H9/H10/globalization statements as explicit interfaces rather than hide them behind opaque stronger hypotheses. The final success criterion is a `sorry`-free, axiom-audited theorem whose assumptions are only the ordinary mathematical foundations/quoted theorems deliberately accepted by the project and which proves unrestricted JC2 with all four inverse identities.
 
 The active compact dependency graph is `docs/proof-graph.yaml`; the full R11 audit is `docs/r11-integration-20260916.md`.
+
+## R12-12 worker checkpoint — integral marked Koszul
+
+Owner: `worker/r12-12-integral-marked-koszul-20260916`.
+Status (16 September): AUTHOR PROOF / independent review pending for structural results; terminal H9/H10 nonvanishing OPEN.
+
+Packet: `research/general-pq-carry-20260911/r12/12-integral-marked-koszul/`.
+The new supported-power argument upgrades the complete raw kernel to an arbitrary-base-change splitting over coefficient Q-algebras with a smoothness certificate and a unit full mixed rectangle corner. It gives exact nonlinear coefficient elimination and a relative Koszul graph contraction, retaining all power-mode variables and nonlinear marks. Outside that unit-corner scope the original unreduced free incidence remains mandatory.
+
+The finite bounded-denominator vertical complex and nonlinear totalization have explicit differentials, source lift and nullhomotopy. The natural lifted source is a boundary on the full incidence, so tensoring with Koszul equations is not an automatic nonvanishing theorem. A separate explicit separator proves all-degree source nonvanishing for `P=x+mu*x^a*y^b`, `a>=2,b>=1`, with `mu` a unit, including nonreduced base changes; this is only the stated calibration family.
+
+The local checker passed 729 exact assertions. `evidence.json` records digests, not a repository freeze. Independent review and the full repository integration gate were not run. The remaining terminal obligation is a literal kappa-saturated unit-ideal certificate for every actual complete record, or an equivalent universal nonvanishing theorem. H9, H10, the inverse theorem and the formal terminal statuses are unchanged.

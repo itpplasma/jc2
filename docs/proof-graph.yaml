@@ -5,6 +5,13 @@ metadata:
   controller_base: a193e0c5d630d84994d939c7e5daba4eb4915003
   integration_note: docs/r11-integration-20260916.md
   rule: presence_on_main_is_not_evidence_promotion
+  worker_checkpoint:
+    branch: worker/r12-12-integral-marked-koszul-20260916
+    base: 4e547206fa4cb54efb3dbe521851959da1bd8575
+    packet: research/general-pq-carry-20260911/r12/12-integral-marked-koszul
+    evidence: local_checker_PASS_729_assertions
+    independent_review: pending
+    repository_gate: NOT_RUN
 
 nodes:
   FRONTEND:
@@ -81,6 +88,43 @@ nodes:
     status: BLOCKED
     depends_on: [INVERSE_THEOREM]
     statement: kernel-checked unrestricted JC2 with no hidden H9/H10/globalization axiom
+  R12_12_ALL_RING_SPLIT:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/12-integral-marked-koszul/01-all-ring-splitting-and-koszul-elimination.md
+    input_source: research/general-pq-carry-20260911/r10/11-integral-marked-source-complex/07-constant-field-and-complete-homogeneous-kernel.md
+    statement: explicit supported power retraction and maximal-minor Bezout left inverse split the complete bounded Jacobian map and make its kernel and cokernel commute with arbitrary base change
+    scope: coefficient Q-algebras with an actual smoothness certificate and unit full mixed rectangle corner
+    exclusions: nonunit or nilpotent corner coefficients are not covered
+    checker: research/general-pq-carry-20260911/r12/12-integral-marked-koszul/check_integral_marked_koszul.py
+  R12_12_NONLINEAR_COMPRESSION:
+    status: author_proof_review_candidate
+    depends_on: [R12_12_ALL_RING_SPLIT]
+    source: research/general-pq-carry-20260911/r12/12-integral-marked-koszul/01-all-ring-splitting-and-koszul-elimination.md
+    statement: exact nonlinear incidence algebra isomorphism and relative Koszul graph contraction eliminate nonkernel Q coefficients while retaining power variables and every nonlinear residual
+    scope: relative over the fixed coefficient algebra satisfying the splitting hypotheses; no asserted coherent lift to a larger prequotient derived base
+  R12_12_VERTICAL_TOTAL:
+    status: author_proof_review_candidate
+    depends_on: [R12_12_ALL_RING_SPLIT]
+    source: research/general-pq-carry-20260911/r12/12-integral-marked-koszul/02-finite-vertical-total-and-source-boundary.md
+    statement: finite bounded-denominator marked vertical complex and full nonlinear Koszul totalization with explicit differentials, source cycle and d-squared-zero identities
+    scope: specified finite denominator comparison; not the entire infinite ambient local cohomology
+  R12_12_SOURCE_NULLHOMOTOPY:
+    status: author_proof_review_candidate
+    depends_on: [R12_12_VERTICAL_TOTAL]
+    source: research/general-pq-carry-20260911/r12/12-integral-marked-koszul/02-finite-vertical-total-and-source-boundary.md
+    statement: natural lifted total source is an explicit boundary after adjoining its complete universal primitive equations; extra nonlinear Koszul generators do not remove this nullhomotopy
+    consequence: blocks automatic source survival, not H9/H10 or all possible secondary classes
+  R12_12_SPARSE_SOURCE_SEPARATION:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/12-integral-marked-koszul/04-all-degree-source-separation-calibration.md
+    statement: explicit all-degree functional annihilates J(P,-) and evaluates to one on the constant source, over nonreduced coefficient rings and every base change
+    scope: P=x+mu*x^a*y^b with a>=2, b>=1 and mu a unit, plus translations
+    terminal_consequence: none_without_a_proved_reduction_to_this_family
+  R12_12_UNIFORM_RESIDUAL_CERTIFICATE:
+    status: OPEN
+    depends_on: [R12_12_NONLINEAR_COMPRESSION, H6_U1, RADIAL_BOUNDARY]
+    statement: produce a literal kappa-power ideal certificate uniformly for every actual complete H9/H10 record, using compressed incidence only on its valid scope and unreduced full incidence elsewhere
+    coverage_obligation: retain and cover every actual terminal source/contact and adapted-collapse record
 
 candidate_bypass_edges:
   - from: STABLE_LATTICE_BRIDGE
@@ -91,6 +135,8 @@ candidate_bypass_edges:
   - from: NONPROPERNESS_LINE
     via: FABLE_LINE_IMPLIES_MU1
     to: INVERSE_THEOREM
+  - from: R12_12_UNIFORM_RESIDUAL_CERTIFICATE
+    to: [H9_FULL_SOURCE, H10_ALL_STRATA]
 
 blocked_inferences:
   - id: naive_place_identity
@@ -114,6 +160,12 @@ blocked_inferences:
   - id: reduced_fibre_reasoning_for_sourceclass
     status: INVALID
     reason: nilpotent calibration has source ideal (lambda^2)
+  - id: tensor_koszul_automatically_forces_source_nonvanishing
+    status: INVALID_FOR_THE_NATURAL_SOURCE
+    reason: R12-12 equations (26)-(27) give an explicit source nullhomotopy with every incidence equation retained
+  - id: extend_power_split_to_nilpotent_corner
+    status: INVALID_WITHOUT_NEW_HYPOTHESES
+    reason: P=x+eps*x^2*y^2 over dual numbers has extra bounded homogeneous modes and a unit-source polynomial mate
 
 critical_paths:
   canonical:
