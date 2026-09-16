@@ -1,0 +1,43 @@
+metadata:
+  role: R14-C0 independent referee
+  terminal_status: OPEN
+  gate_f_promotion: false
+  source_pins: source-pins.json
+  contract: contract.md
+claims:
+  - id: C0-NS
+    status: AUTHOR-PROOF
+    foundation: Stacks 00FV QUOTED-CHECKED
+    statement: For each finite-type complete complex incidence presentation with all units retained, no complex points on the kappa-open is equivalent to a stratum-dependent kappa-power certificate.
+    review: External foundation checked; application reconstructed by C0; different reviewer still required for C0 promotion.
+    does_not_prove: Actual incidence emptiness, universal record coverage, or literal cokernel-class vanishing.
+  - id: C0-NATIVE
+    status: AUTHOR-PROOF
+    statement: Full native Jacobian coefficient convolution and the injective Laurent source-chart image test are exact at finite support.
+    first_gap: Executable regression and identification with an actual returned reduced terminal compiler.
+  - id: R13-D1-FOUR
+    status: REVIEWED-CANDIDATE
+    source: R13/05 section 2 at a6cede08440a6866ac2bd4dc5ed11027ed151336
+    statement: A plane Keller pair with original field degree one has all four polynomial inverse identities.
+    first_gap: Producing original field degree one.
+  - id: FRONTEND-PREPARES
+    status: OPEN
+    source: F03 at 1095bb2d6b5a44c3f4cf9bc2da58a3b0e011cd4b
+    first_gap: PreparesDegreeGcdMinimalCounterexamples at general all-corner scope.
+  - id: FAITHFUL-LEGACY-U1
+    status: OPEN
+    source: F03 at 1095bb2d6b5a44c3f4cf9bc2da58a3b0e011cd4b
+    first_gap: LegacyU1IdentifiesPreparedSources; source initial forms do not imply whole-chart leading form.
+  - id: TERMINAL-COMPILER
+    status: OPEN
+    first_gap: No actual R14 P1/X1 reduced compiler or sector-complete decoder returned at the initial scan.
+  - id: DARBOUX-LEADING-PAIR
+    status: NOT_ESTABLISHED
+    first_gap: No theorem identifies the H6 extractor as the leading pair or places every terminal P,Q in C[A,B/A].
+  - id: H9-H10-EXCLUSION
+    status: OPEN
+    statement: Exclude every actual complex-valued complete terminal record with kappa nonzero.
+    forbidden_inferences: [finite_label_tests_imply_universal_coverage, generic_points_are_all_points, fibrewise_module_vanishing_is_literal_vanishing]
+  - id: COUNTEREXAMPLE
+    status: OPEN
+    first_gap: Exact characteristic-zero polynomial P,Q with constant nonzero Jacobian and independently verified collision or generic-degree certificate.

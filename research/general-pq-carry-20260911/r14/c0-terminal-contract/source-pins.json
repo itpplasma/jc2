@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-09-16T12:17:10Z",
+  "method": "authorized GitHub connector; shell git ls-remote failed DNS with exit 128",
+  "local_checkout": false,
+  "owner": "GPT-6 Astra Pro / R14-C0",
+  "write_branch": "worker/r14-c0-terminal-contract-20260916",
+  "refs": {
+    "paper_main": {"repository":"itpplasma/jc2","branch":"main","baseline":"4e547206fa4cb54efb3dbe521851959da1bd8575","observed":"4e547206fa4cb54efb3dbe521851959da1bd8575","tree":"2e2467e403f329e392e41244939a2c563ba61ebf"},
+    "R13": {"repository":"itpplasma/jc2","branch":"worker/r13-terminal-resonance-saturation-20260916","baseline":"a6cede08440a6866ac2bd4dc5ed11027ed151336","observed":"a6cede08440a6866ac2bd4dc5ed11027ed151336"},
+    "Controller": {"repository":"itpplasma/jc2","branch":"worker/r12-ctl-synthesis-20260916","baseline":"d77dd5c4638d062010febbe115fa059e395c4d66","observed":"d77dd5c4638d062010febbe115fa059e395c4d66"},
+    "R12_10": {"repository":"itpplasma/jc2","branch":"worker/r12-10-sourceclass-saturation-20260916","baseline":"77955a81d1269d752611007f0d39abe10940103c","observed":"77955a81d1269d752611007f0d39abe10940103c"},
+    "R12_05": {"repository":"itpplasma/jc2","branch":"worker/r12-05-review-sol-no-global-eigenfunction-20260916","baseline":"5145e27f1709dce3d523189c653d9203278d06d1","observed":"5145e27f1709dce3d523189c653d9203278d06d1"},
+    "R12_16": {"repository":"itpplasma/jc2","branch":"worker/r12-16-review-fable-terminal-20260916","baseline":"8ebfe9fddc3cb791c36da6b4cd575f7fbfea636e","observed":"8ebfe9fddc3cb791c36da6b4cd575f7fbfea636e"},
+    "formal_main": {"repository":"itpplasma/jc2-formal","branch":"main","baseline":"1a369aa47dcd3270f496d16025b0e36d42fc7483","observed":"2403f7acc3a658696180fa8eca3340cf5c613ec8","scope":"metadata only; not a full current formal-main audit"},
+    "F03": {"repository":"itpplasma/jc2-formal","branch":"worker/r12-f03-counterexample-coverage-20260916","baseline":"1095bb2d6b5a44c3f4cf9bc2da58a3b0e011cd4b","observed":"1095bb2d6b5a44c3f4cf9bc2da58a3b0e011cd4b"}
+  },
+  "initial_r14_ownership_scan": {"paper_branches_returned": [], "meaning":"no R14 producer return observed; not a claim that workers cannot be running"},
+  "bounded_read": ["paper AGENTS.md", "paper docs/target.md", "paper PLAN.md", "paper docs/proof-graph.yaml (compact file returned; only requested route used initially)", "R13/00-status.md", "R13/05-terminal-jc2-assembly.md", "Controller docs/r12-conflict-ledger.md", "Controller docs/r12-synthesis.md frontier and conclusions", "F03 docs/r12-f03-final-status-20260916.md", "Stacks tag 00FV"],
+  "external_foundation": {"title":"Hilbert Nullstellensatz","tag":"00FV","url":"https://stacks.math.columbia.edu/tag/00FV","read_date":"2026-09-16"}
+}
