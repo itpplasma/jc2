@@ -38,6 +38,12 @@ as a launcher diagnostic only. After the script was repaired to export
 control 2791737 completed independently. The cap-12 tasks completed in
 4:32, 5:13, and 5:42 with peak RSS 67.8, 71.3, and 77.8 MB.
 
+The cap-16 array 2791770 completed all three tasks in 38:26, 48:54, and
+52:37, with peak RSS 176.0, 192.4, and 198.0 MiB. Its 578-variable systems
+again returned `EXACT_NO_MATE` for every one of the 15 cases. The local exact
+checker replays every cap-16 left-kernel identity. The cap-20 array 2791767
+is still running and has not yet been interpreted.
+
 No F,G with `{F,G}=1` was found, so no native P,Q candidate exists in this
 packet. The native collision and decoder were nevertheless independently
 verified, preserving the exact terminal construction if a future mixed pair

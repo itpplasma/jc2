@@ -19,6 +19,12 @@ each of these 15 matrices over `Fraction` and verifies every saved dual on
 every input column, so the cluster output is independently replayed rather
 than accepted from its status field. This remains a bounded statement.
 
+The cap-16 array uses 578 G variables per case and 645, 713, and 781 retained
+normal-form rows for n=2,4,6. All 15 cases again return `EXACT_NO_MATE`; the
+independent checker reconstructs and verifies all 15 cap-16 duals over exact
+`Fraction` arithmetic. This is still a finite-support diagnostic, not an
+unbounded conclusion.
+
 The machine-readable left-kernel certificate has the form
 
     sum_row l_row * (coefficient row of {F,G}) = 0,
@@ -35,6 +41,8 @@ or a larger mate support. The exact input generator and cluster job are
   `{2,4,6}`;
 - cap 12 returns the same result with a nonzero rational certificate for all
   15 cases;
+- cap 16 returns the same result with an independently replayed certificate
+  for all 15 cases;
 - every certificate has a nonzero rational right side;
 - no candidate F,G is reconstructed, so no native terminal validation is
   triggered by this search;

@@ -33,9 +33,9 @@ exclusion does not cover mixed weights without a proved normalization.
 
 CHECK: independently generate the n=2,4,6 normal-form systems, run Singular
 over characteristic zero on the complete 16-variable support, solve exact
-fixed-F linear mates at caps 8 and 12, replay the q=0 component equations and
-finite q-adic formula, and verify the native decoder and all certificates on
-the relay-backed sCluster.
+fixed-F linear mates at caps 8, 12 and 16, replay the q=0 component equations
+and finite q-adic formula, and verify the native decoder and all certificates
+on the relay-backed sCluster.
 
 ## Cluster route
 
@@ -52,5 +52,5 @@ exact jobs.
 - `AUTHOR-PROOF` imported: all-degree fixed-q, complete 16-support and
   unbounded restricted-family obstructions, pending independent review.
 - `EXACT-CHECKED`: cluster replay, native decoder controls, complete
-  16-support unit ideals, and independent cap-12 left-kernel replay are now
-  sealed in the packet.
+  16-support unit ideals, and independent cap-12/cap-16 left-kernel replays
+  are now sealed in the packet.

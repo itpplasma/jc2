@@ -64,9 +64,11 @@
     {
       "job": "2791770",
       "kind": "fixed-F-linear-cap16",
-      "state": "RUNNING_AT_LAUNCH",
+      "state": "COMPLETED",
       "array": "0-2",
-      "result_root": "/home/ert/r15-x1-ert-runs-0099c242/linear-cap16",
+      "elapsed_by_task": ["00:38:26", "00:48:54", "00:52:37"],
+      "max_rss_by_task": ["180204K", "197064K", "202784K"],
+      "result_root": "results/cluster-0099c242/linear-cap16",
       "command": "python3 scripts/fixed_f_linear.py --n N --q-cap 16 --r-cap 16",
       "source": "0099c242"
     },
@@ -75,7 +77,7 @@
       "kind": "fixed-F-linear-cap20",
       "state": "RUNNING_AT_LAUNCH",
       "array": "0-2",
-      "result_root": "/home/ert/r15-x1-ert-runs-0099c242/linear-cap20",
+      "result_root": "results/cluster-0099c242/linear-cap20",
       "command": "python3 scripts/fixed_f_linear.py --n N --q-cap 20 --r-cap 20",
       "source": "0099c242"
     }
