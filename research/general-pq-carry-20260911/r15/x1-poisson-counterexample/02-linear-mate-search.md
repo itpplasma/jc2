@@ -12,6 +12,13 @@ F. The cap-8 rehearsal has 162 G variables and again returns exact
 nonmembership for all 15 `(n,F)` cases. The cap-8 output is a bounded
 diagnostic, not an unbounded theorem.
 
+The sCluster cap-12 extension uses 338 G variables per case and 389, 441,
+and 493 retained normal-form rows for n=2,4,6 respectively. It again returns
+`EXACT_NO_MATE` for all 15 cases. `scripts/check_cluster_results.py` rebuilds
+each of these 15 matrices over `Fraction` and verifies every saved dual on
+every input column, so the cluster output is independently replayed rather
+than accepted from its status field. This remains a bounded statement.
+
 The machine-readable left-kernel certificate has the form
 
     sum_row l_row * (coefficient row of {F,G}) = 0,
@@ -26,6 +33,8 @@ or a larger mate support. The exact input generator and cluster job are
 
 - cap 8 returns `EXACT_NO_MATE` for every named family and every n in
   `{2,4,6}`;
+- cap 12 returns the same result with a nonzero rational certificate for all
+  15 cases;
 - every certificate has a nonzero rational right side;
 - no candidate F,G is reconstructed, so no native terminal validation is
   triggered by this search;
