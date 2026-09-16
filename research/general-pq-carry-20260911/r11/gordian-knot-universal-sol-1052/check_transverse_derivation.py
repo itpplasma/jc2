@@ -53,7 +53,7 @@ def main():
     m, n, D, H, kap = 2, 3, 1, 1, 12
     c = sp.Rational(H, D)
     wr = sp.expand(n*sp.diff(h,z)*k-m*h*sp.diff(k,z))
-    assert wr == -H*kap/D
+    assert wr == sp.Rational(-H*kap, D)
     checks += 1
     psi = sp.cancel(k**m/h**n)
     v = sp.cancel(h*k/(c*kap))
