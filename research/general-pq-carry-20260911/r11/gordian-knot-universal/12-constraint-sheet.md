@@ -138,6 +138,21 @@ chi(C_c) = mu - Sigma, and for irreducible C_c:  Sigma = mu + 2g + r - 2
    (by Abhyankar-Moh-Suzuki this says Q-cP is a VARIABLE for generic c)
 ```
 
+## H2. The pencil form  (`19`)
+
+```
+Keller  <=>  every nonzero alpha P + beta Q is a polynomial SUBMERSION C^2 -> C
+        <=>  the Jacobian matrix is invertible at every point        (`19` Thm 1.1)
+if ANY member of the pencil (P, or Q - cP for some c) is a VARIABLE of C[x,y],
+   then (P,Q) is an automorphism                                      (`19` Thm 2.1)
+   proof: in coordinates (u,v) with u = Q - c_1 P a variable, J_{u,v}(P,Q) = -P_v,
+   so P_v is a nonzero constant, P = a v + phi(u), and (u,P) is triangular
+quoting Abhyankar-Moh-Suzuki:
+   JC2 (for a pair)  <=>  some member C_c = {Q - cP = 0} is isomorphic to A^1
+                                                                      (`19` Cor 2.3)
+so a counterexample has 2g + r >= 2 for EVERY member, and Sigma >= mu (`19` Cor 2.4)
+```
+
 ## G. Refuted, with the reason  (`02`, `04`, `07`, `08`, `09`, `10`)
 
 ```

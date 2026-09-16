@@ -54,6 +54,11 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 32 | `mu >= 2` always, `mu >= 3` when a sheet survives; `mu <= 1 + B_fin`; and `mu <= 2 m n U V` from the Newton rectangle plus the two budgets. **`mu<=2` would close JC2** | `15`,`16` |
 | 33 | Cross-lane: a sibling lane proves "no global negative Euler eigenfunction" by a different route (closed rational functions), independently confirming `02` Thm 1.1 and hence the `015` NO-GO | `16` |
 
+| 34 | Keller `<=>` every nonzero `alpha P+beta Q` is a SUBMERSION; every member of the pencil and every one of its fibres is smooth | `18`,`19` |
+| 35 | **If ANY member of the pencil `Q-cP` is a variable, the pair is an automorphism**; quoting Abhyankar-Moh-Suzuki, JC2 `<=>` some member is isomorphic to `A^1` | `19` |
+| 36 | `chi(C_c)=mu-Sigma` and `Sigma=mu+2g+r-2`; `JC2 <=> mu+2g+r=2`; and at weight `(1,1)`, `JC2 <=> chi(generic level set of Q/P)=0` | `18` |
+| 37 | External inputs audited with evidence classes; Brunella needs completeness (unavailable, would be circular); Bialynicki-Birula and Jelonek are proved internally instead; a recorded dimension warning endorses the `A^1`/AMS route | `20` |
+
 ## 3. What is REFUTED (do not retry)
 
 **R1. The R10-07 `015` termination route is dead.** `015` proposed to close H9
@@ -148,6 +153,14 @@ the Newton polygon for the weight `(R*,-H)`, `R*=deg A`: the leading form of
 `P` (and of `Q`) must vanish at the branch direction, forcing a next corner.
 This is the exact mirror of H9 and, unlike H9, it is where `Diff(P,Q)` lives.
 
+**(ROUTE G) — now the primary target.** By `19` Corollary 2.3, JC2 for a pair is
+equivalent to: SOME member of the pencil `{Q-cP=0}` is isomorphic to `A^1`. The
+ambient object is a `P^1`-family of polynomial submersions with a common base
+locus. This is the only formulation in the lane stated in standard affine
+geometry, it is genuinely two-dimensional (AMS fails in higher dimensions), and
+its missing lemmas are literature questions that are cheaply falsifiable. See
+`14` section 6c and `20` section 6.
+
 **(MU<=2) — shortest sufficient condition.** By `16` Corollary 2.3,
 `3 <= mu <= min(2mnUV, 1+B_fin)`; any proof of `mu<=2` closes JC2 outright.
 
@@ -221,8 +234,9 @@ Files, all in this directory, with per-file evidence labels:
 `10-b16-m0-zero-single-divisibility.md`,
 `11-explicit-bound-on-the-h9-mark-H.md`, `12-constraint-sheet.md`,
 `13-contact-condition-is-automatic.md`, `14-strategy-and-fallbacks.md`,
-`15-escape-divisors-are-deep.md`, `16-cross-lane-and-degree-bound.md`,
-this file. **Read `14` for the route plan and `12` for the proved inputs.**
+`15-escape-divisors-are-deep.md`, `16-cross-lane-and-degree-bound.md`, `17-escape-normal-form.md`,
+`18-euler-characteristic-criterion.md`, `19-one-variable-suffices.md`,
+`20-external-inputs-and-a-dimension-warning.md`, this file. **Read `14` for the route plan and `12` for the proved inputs.**
 Checkers: `check_r11_euler_frame.py`, `check_r11_darboux_rigidity.py`,
 `check_r11_dicritical.py`, `check_r11_dz_bridge.py`,
 `check_r11_canonical_class.py`, `check_r11_unified_row.py`,
