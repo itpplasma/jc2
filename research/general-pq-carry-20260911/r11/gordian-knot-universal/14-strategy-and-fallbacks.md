@@ -1,0 +1,224 @@
+# R11-14: complete strategy to a final proof, with every fallback
+
+2026-09-16. Claude Fable 5.1, lane `worker/r11-gordian-knot-universal-20260916-fable`.
+**This file is a PLAN, not a proof.** Nothing here is claimed as established;
+every route below is stated with exactly what is already proved, exactly what is
+missing, and exactly what would kill it. Read `12-constraint-sheet.md` first for
+the proved inputs; this file only tells you how to use them.
+
+## 0. The single terminal statement
+
+Everything reduces to one sentence (`03` Cor 2.2, `07` Thm 2.4, `08` Thm 2.1):
+
+> **(TERM)** For a polynomial Keller pair, no divisor `E` at infinity has
+> `ord_E(P)>=0` and `ord_E(Q)>=0`.
+
+(TERM) is equivalent to unrestricted JC2. All routes below are ways to prove it,
+directly or through the corner machine. By `08` Theorem 2.1 one may additionally
+assume the offending `E` is DICRITICAL, so
+`ord_E(P)=ord_E(Q)=0`, `Gamma=Phi(E)` is a rational curve in `S_Phi`, and
+`d_E=deg(Rt|_E)>=1`.
+
+## 1. ROUTE A (primary): kill the escape divisor by Newton descent
+
+**What it produces.** (TERM) directly, hence JC2, with no use of the corner
+machine, H9 or H10.
+
+**Proved inputs.** `05` Thm 2.1 (no MONOMIAL escape valuation; the proof runs
+through `J(P,Q)(x,b_0)=0`). `08` Thm 5.1 (`kap(E)=ord_E(F_Gamma(P,Q))-1=H-R-1`),
+Cor 5.2 (`1<=H-R<=mu-1`). `09` Thm 2.1 (first Newton step: `r'|j`,
+`d_{r'k}=d_0+h'k`, and `sum_k c_k (a_*^{h'})^k=0`). `07` Cor 2.3 (the row system)
+and Prop 4.1 (it is locally solvable, so the argument must be global).
+
+**Exact missing lemma.**
+> **(A-DESC)** Let `nu_1 <= ... <= nu_s = ord_E` be the key-polynomial tower of
+> an escape valuation, `nu_1` monomial. Produce an integer invariant `I(nu_i)`
+> that is (i) computable from the finite support of `P,Q`, (ii) forced to
+> strictly decrease (or increase with an a-priori bound) along the tower, and
+> (iii) already contradictory at `nu_1` by `05` Thm 2.1.
+
+**Why the obvious version fails.** `09` Cor 2.3 (corrected) proves the monomial
+exclusion does NOT propagate: `nu >= nu_1` only, and `nu(P)>=0` permits the
+cancellation that `nu_1(P)>=0` forbids. So `I` must be something other than
+"`nu_i(P)>=0`".
+
+**Concrete candidates for `I`.** (a) `deg_x` of the last key polynomial;
+(b) the conductor/semigroup defect of the value semigroup `nu_i(C[x,y])`;
+(c) `H_i - R_i`, which `08` Cor 5.2 pins to `[1, mu-1]` at the top of the tower
+— a FINITE window the contact side does not have; (d) the number of terms of the
+approximate root `A`.
+
+**Cheap test that would kill it.** Exhibit a non-Keller pair with `J` a
+non-constant polynomial and a two-key-polynomial escape valuation for which
+every candidate `I` fails to decrease. That would show `I` cannot be built from
+support data alone.
+
+## 2. ROUTE B (primary fallback): kill the H9 mark `H`
+
+**What it produces.** H9. Then H10 is still needed; but see 2c.
+
+**Proved inputs.** `13` Thm 2.1: the contact condition is AUTOMATIC at every
+`D_E>=1` dicritical, so it selects nothing and the entire content of the H9
+terminal state is the mark `ord_E(y)=H>=1`. `11` Thm 3.1: the exact budget
+```
+sum_{ord_E(y)>0} ord_E(y) d_E = Delta_y
+   := max(m deg_x Q, n deg_x P) - max(m deg_x Q(x,0), n deg_x P(x,0)),
+```
+so `1 <= H <= H d_{E_0} <= Delta_y`; and `11` Cor 5.2 bounds `R, R*, D` by the
+corner data. `03` Thm 3.3 and `04` Thm 1.1 give the angular Davenport-Zannier
+structure, which by `13` is universal and therefore excludes nothing.
+
+**Exact missing lemma, in decreasing order of attractiveness.**
+
+**(B1) — the sharpest and cheapest.**
+> Show that for a B-minimal counterexample in the GGV standardisation,
+> `Delta_y = 0`, i.e. `max(m deg_x Q(x,0), n deg_x P(x,0)) = mnU`.
+
+By `11` Cor 3.3 this alone gives H9. It is a statement about ONE ROW of the
+standardised pair: the `y`-free row. `deg_x P = mU` and `deg_x Q = nU` hold by
+the top-vertex normalisation; (B1) says the `x`-leading coefficient of `P` or of
+`Q` does not vanish at `y=0`. **This is a finite, purely Newton-polygon
+question about the GGV standardisation and should be settled first.** If GGV
+standardisation already forces the `y`-free row to be full, H9 falls out
+immediately.
+
+**(B2)** If `Delta_y>0`, use `1<=H<=Delta_y` together with the bounded box of
+`11` Cor 5.2 and the sourced row `W_{-(m+n)D}=kappa H` of `07` Cor 2.2 to run a
+finite descent on `(H,R,D,E)` inside the box.
+
+**(B3)** Use `13` Cor 2.2, `B_fin = sum_{escape}(e_E-1)d_E`, to convert H9 into a
+statement about escape divisors, i.e. merge Route B into Route A.
+
+**What kills Route B.** An example of a Keller pair (necessarily an
+automorphism, since no counterexample is known) with `Delta_y>0` and a dicritical
+carrying `ord_E(y)>0` would show the mark is not restrictive. `11` section 3
+checks `Delta_y=0` for the automorphism fixtures tried; a systematic search over
+automorphisms is a cheap falsifier.
+
+## 3. ROUTE C (structural fallback): local finiteness of the Euler lift
+
+**What it produces.** JC2 directly, via `02` Thm 2.2.
+
+**Proved inputs.** `02`: `C[x,y]^{V-lf}=C[P,Q]`; `V` locally finite iff the four
+inverse identities; the weight expansion `f = sum_lambda f_lambda` with
+`f_lambda in C[P,Q]` honest polynomials, `deg f_lambda <= w lambda`, and every
+monomial of `f_lambda` sharing the top form `x^{lambda U} y^{lambda V}`.
+
+**Exact missing lemma.**
+> **(C-FIN)** Bound the number of nonzero `y_lambda` in the weight expansion of
+> the coordinate `y` at a point of `Phi^{-1}(a,b)`.
+
+**Handle.** The expansion is a genuine Taylor expansion in the local coordinates
+`(P-a,Q-b)`; its radius of convergence is governed by the branch of `Phi^{-1}`,
+which fails exactly at `S_Phi`. So (C-FIN) is a quantitative form of (TERM). The
+usable part is the degree/top-form constraint: all of `f_lambda`'s monomials
+share one top monomial, so the top-degree parts must cancel across `lambda`, and
+`sum_lambda (top coefficient of f_lambda) = 0` in a precise sense. Extracting a
+finiteness statement from that cancellation is the missing step.
+
+**What kills it.** `02` Thm 5.1 already shows the FORMAL variant at the contact
+cannot terminate; any attempt that runs the expansion at the contact rather than
+at a base point is dead on arrival.
+
+## 4. ROUTE D (invariant fallback): the different and the stable lattice
+
+**What it produces.** JC2 via R10-05 note 14 (`Diff(P,Q)=0` iff the four
+identities) or note 12 (a finite full-rank `delta`-stable `C(P)[Q]`-lattice).
+
+**Proved inputs.** `04` Thm 4.1: `Diff(P,Q)` is supported EXACTLY on the escape
+divisors, and contacts carry none. `13` Cor 2.2 gives the fibre-side analogue
+`B_fin = sum_{escape}(e_E-1)d_E` in closed form.
+
+**Exact missing lemma.**
+> **(D-VAN)** Prove the `P`-fibre analogue of `13` Cor 2.2, i.e. express
+> `B_fin(Q|_{P=p})` as a nonnegative sum over escape divisors, then show the sum
+> is empty.
+
+**Why this is not circular.** The identity is an accounting statement, proved by
+adjunction plus Riemann-Hurwitz exactly as in `13`; the vanishing is the open
+part, and it is the same open part as Route A. Route D is therefore a
+re-packaging, useful only if the fibre-side sum admits a positivity or
+integrality obstruction that the orbit-side sum does not.
+
+**Concrete sub-target.** `R10-05` note 12's criterion needs a finite full-rank
+`delta`-stable lattice. The weight expansion of `02` Thm 6.1 produces canonical
+candidate generators `y_lambda in C[P,Q]`; ask whether the span of finitely many
+of them is `delta`-stable modulo the escape data.
+
+## 5. ROUTE E (arithmetic fallback): bound `mu`
+
+**What it produces.** JC2 if it reaches `mu=1` (`04` Thm 5.1.4).
+
+**Proved inputs.** `03` (5): `mu = sum_{D_E>=1} D_E d_E`. `08` Cor 5.2:
+`e_E<=mu-1` and `deg(Phi|_E)<=mu-1` at every escape divisor. `13` Cor 2.2:
+`B_fin = sum_{escape}(e_E-1)d_E`. `11` Cor 5.2 bounds the contact integers by
+the corner data.
+
+**Exact missing lemma.**
+> **(E-BND)** An upper bound for `mu` in terms of the corner data that is
+> incompatible with `mu = sum D_E d_E >= 1 + (something growing)`.
+
+**Handle.** Every quantity in `12` section D is bounded by `(m,n,U,V)`. If `d_E`
+could also be bounded below in terms of the same data at a divisor that must
+exist, the identity `mu = sum D_E d_E` would pin `mu` from both sides.
+
+**What kills it.** `mu` is not bounded by the degree in general for non-proper
+maps; any bound must use the Keller condition essentially. If a candidate bound
+also holds for a non-Keller map, it is wrong.
+
+## 6. B16 (independent checkpoint)
+
+**Proved inputs (`10`).** `P2` and `P3` of the cover system are identities; only
+`u=A` and `cpoly=q` are unknowns; the sector is the single plane equation
+`3(ell^2-1-4y)=8u(u-1+y u_y)` with `ell=y^3 cpoly^2/2-2u+1`; its top coefficient
+is automatically `theta^2=d/3`; and the triangular elimination with pivots
+`-(1/b)[6+lambda(32d-8k-24)]`, provably nonzero for every `d>=2` and both
+branches, removes `u` entirely, leaving `2d+1` explicit equations in the `d-2`
+free coefficients of `q`, overdetermined by `d+3`.
+
+**Exact missing lemma.**
+> **(B16-EMPTY)** Show the eliminated system in `q` alone has no solution for
+> every `d>=7` and both branches.
+
+**Fallbacks, in order.**
+ (i) Use the `kappa` form: `(z^2-1)Psi=[(z^2-1)Q+2]^2-(2z)^2` with
+     `Q=kappa^2` and the never-degenerate Wronskian `W(A,B)=2[zG'-(1+G)]`
+     (`10` sec 4). This is the extremal-abc shape of `04` Thm 1.1 again;
+     the Mason-Stothers machinery applies without a degeneracy case.
+ (ii) Expression swell makes the elimination impractical for large `d` (degrees
+     roughly double per step). So do not attempt it symbolically beyond small
+     `d`; instead find a closed form for the eliminated system, or an invariant
+     of it, from the pivot formula.
+ (iii) Remember B16 is itself CONDITIONAL on `(Res_j)` for all `j>=2`, of which
+     `j>=6` is unsupported. Closing the `m0=0` sector does not close B16.
+
+## 7. Order of attack, and the decision rule
+
+1. **(B1)** — one row of the standardised pair. Cheapest, and alone gives H9.
+2. **(A-DESC)** with `I = H-R` inside the finite window `[1, mu-1]`.
+3. **(C-FIN)** via the top-form cancellation across weights.
+4. **(D-VAN)**, then **(E-BND)**.
+5. B16 via the `kappa`/Mason-Stothers form.
+
+**Decision rule at every step.** State the predicted outcome before computing.
+If a route's missing lemma is shown to be equivalent to JC2 rather than weaker,
+record that and move to the next route: an equivalence is not progress. If a
+route is refuted, record the exact defeated inference in the `12` section G
+style, not the subject area.
+
+## 8. What would make any of this a final proof
+
+A final proof must end with, and this lane must not claim without:
+```
+g1(P,Q)=x,  g2(P,Q)=y,  P(g1,g2)=r,  Q(g1,g2)=s,
+```
+each verified separately. `02` Thm 2.2 supplies exactly this from
+`C[x,y]=C[P,Q]`, and `04` Thm 5.1.4 supplies it from `mu=1`. So any route above
+that reaches either of those two statements is complete; no further assembly is
+needed, and in particular the corner machine is not needed by Routes A, C, D, E.
+
+## Non-claims
+
+This file proves nothing. Every route is open. The proved inputs it cites are
+AUTHOR PROOF at this lane's scope with exact checkers, and the external inputs
+(R10-05, R10-06, R10-07, R9-05) retain their own recorded evidence classes.
