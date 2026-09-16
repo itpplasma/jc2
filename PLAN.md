@@ -60,6 +60,10 @@ Highest-value routes now are:
 2. a global marked source-class / nonlinear Koszul obstruction preserving literal coefficients, descent, sheets and incidence;
 3. a formal-terminal-eigenfunction -> global-rational-eigenfunction theorem, which can feed the independent Sol/Kummer contradiction.
 
+### Sol obstruction review (R12-05)
+
+Status (R12-05, 16 September): **PASS** for the generically translated original-source rational-eigenfunction obstruction, retaining Sol correction 07a. `research/general-pq-carry-20260911/r12/05-review-sol-no-global-eigenfunction/` supplies a line-by-line clean proof by a same-fibre pole/unit mismatch, an independent audit of the original Kummer proof and quoted inputs, and 960 exact sanity assertions. Controller promotion/freeze remains pending: the existing main gate crashes on the compact graph's mapping schema before running checks. The formal-to-rational globalization bridge was not reviewed and remains OPEN; H9/H10 statuses are unchanged.
+
 ### Independent bypasses / checkpoints
 
 - Keller-specific nonproperness set theorem strong enough to produce the Fable LINE condition;

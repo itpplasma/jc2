@@ -59,9 +59,17 @@ nodes:
     depends_on: [KEY_SYSTEM, H6_U1]
     statement: terminal formal marked eigenfunction forced by the full system globalizes to a rational eigenfunction in the original function field with required leading data
   SOL_NO_GLOBAL_EIGENFUNCTION:
-    status: author_proof_review_candidate
+    status: independent_review_PASS_freeze_pending
     source: research/general-pq-carry-20260911/r11/gordian-knot-sol
-    statement: under the quoted invariant-field inputs, the terminal mixed Belyi/Kummer data exclude the corresponding global rational eigenfunction
+    review: research/general-pq-carry-20260911/r12/05-review-sol-no-global-eigenfunction/02-independent-review.md
+    clean_theorem: research/general-pq-carry-20260911/r12/05-review-sol-no-global-eigenfunction/01-clean-theorem.md
+    checker: research/general-pq-carry-20260911/r12/05-review-sol-no-global-eigenfunction/check_sol_obstruction.py
+    evidence_manifest: research/general-pq-carry-20260911/r12/05-review-sol-no-global-eigenfunction/evidence-manifest.json
+    statement: for generic independent target translations of a polynomial Keller pair with the supplied terminal contact data, no original-source rational V0-eigenfunction of weight -H/D has constant nonzero leading coefficient at t^-H
+    proof: closed translated invariant field plus a same-fibre radial pole-unit mismatch; original Kummer proof also independently passes with Sol 07a
+    scope: exactly Theorem 4.1 of the clean theorem; no assertion for every translation, auxiliary-field eigenfunctions, or formal globalization
+    regression: 960 exact assertions on eight angular fixtures and hostile controls; finite regression is not the universal proof
+    gate: pre-existing main graph mapping versus gate list parser blocks startup; standalone checker PASS, controller registration and freeze pending
   NONPROPERNESS_LINE:
     status: OPEN
     source_candidate: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
