@@ -74,7 +74,7 @@ G0=1; drop=1; m,n=2,3
 delta2=rho2**5
 row2=sp.cancel((rho2**m*sp.diff(delta2,u)-n*delta2*sp.diff(rho2**m,u))
                /(rho2**n)**(m-1))
-expected=(m+n-drop/G0)*sp.degree(rho2,u)-1
+expected=(m+n-sp.Rational(drop,G0))*sp.degree(rho2,u)-1
 ck('sourcefree-row-degree',sp.degree(row2,u)==expected)
 
 fails=[name for name,ok in checks if not ok]
