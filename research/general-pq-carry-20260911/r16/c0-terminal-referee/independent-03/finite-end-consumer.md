@@ -110,7 +110,7 @@ from (RH).
 ## 5. D1 consumer and the still-missing implication
 
 At a geometric finite place let Q-a=t^e. The normalized derivation is
-( e t^(e-1) )^-1 d/dt. If e>1, any full finite K[[Q-a]]-lattice contains
+( e t^(e-1) )^-1 d/dt. If e>1, any full finite k[[Q-a]]-lattice contains
 (Q-a)^M t for some M. Its successive derivatives have nonzero coefficients
 and valuations 1+e(M-j), unbounded below. A finite lattice cannot be stable.
 Therefore constructing the lattice requested in D1 at all finite places
