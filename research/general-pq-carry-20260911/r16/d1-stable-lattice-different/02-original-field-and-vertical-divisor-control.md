@@ -154,7 +154,7 @@ Let M=R/delta(R), viewed as a C[P]-module. Then
 
 satisfies delta(H)=a(P), because (1+x^e y)^e/e=P^e*q0 in the rational field and delta(P)=0.
 
-**Proof of the lower inclusion.** Suppose delta(H)=a(P) with H in R. The rational-constants calculation gives H=a(P)q0+h(P). At D1 the first term is regular, so h has no pole at p=0. If m=ord_0(a)<e, the first term has pole order e-m at D0, which cannot cancel against the regular second term. Therefore e divides no integer here: the exact required statement is m>=e, or equivalently P^e divides a(P). This proves (13), including arbitrary a, not only powers of P. QED.
+**Proof of the lower inclusion.** Suppose delta(H)=a(P) with H in R. The rational-constants calculation gives H=a(P)q0+h(P). At D1 the first term is regular, so h has no pole at p=0. If m=ord_0(a)<e, the first term has pole order e-m at D0, which cannot cancel against the regular second term. Therefore m>=e, equivalently P^e divides a(P). This proves (13), including arbitrary a, not only powers of P. QED.
 
 In the component-resolved torsion theorem of the one-shot packet, [1] is represented by the vector of affine principal parts (1/(e*p^e),0), modulo the diagonal. Formula (12) proves that first principal part directly. Formula (13) gives its exact annihilator without importing the general classification theorem.
 
