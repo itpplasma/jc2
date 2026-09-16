@@ -109,3 +109,13 @@ No universal closure will be claimed unless the polynomial-descent/all-strata st
 Current `main` was refreshed and remains `a193e0c5d630d84994d939c7e5daba4eb4915003`. Relevant sibling tips are unchanged from the controller ingest: R10-04 `2b71f3d8cb766a1bf130001fae8080a5fd8d4002`, R10-05 `8bc1e5d294c2a5d99c8fbdee27087d495df1e282`, R10-07 `996d2f389c5402b68abb9303585a8d0e78be48e0`, R10-09 `2ed32e2803ff509817a9f8f65576061c9e96583d`. No newer sibling content is available to import.
 
 **Next executable mathematical target:** finish the exact R10-04/R10-09/R10-05/R10-11 structural audit, then derive the global Lie/key differential system and its leading-`x` consequence. In particular test the new candidate mechanism: if `d=deg_x K>=1` and `k_d(y)` is the top `x` coefficient, the highest-`x` part of the Euler eigen-equations should force logarithmic power identities tying `k_d` to the common highest-`x` coefficient of `P,Q`; combine these with the strict radial-order bound on `K`. Any exact identity is to be persisted before attempting a universal descent conclusion.
+
+## CHUNK 3 — 2026-09-16
+
+**FOLLOW THROUGH**
+
+`main` was refreshed again and is unchanged at `a193e0c5d630d84994d939c7e5daba4eb4915003`. R10-07 remains at `996d2f389c5402b68abb9303585a8d0e78be48e0`; R10-09 remains at `2ed32e2803ff509817a9f8f65576061c9e96583d`. No newly moved H9-key or H10-moment sibling must be merged into this worker before continuing.
+
+The structural audit has now independently reconstructed the exact scope of: R10-07 key/Euler triangularity; R10-04 CMW kernel compression; R10-09 all-m moment reduction; R10-05 integral different and stable-lattice criteria; and R10-11's three-layer no-go/replacement. Their universal terminal claims remain open at the evidence levels recorded on main.
+
+**Next executable mathematical target:** read the late R9-05 Euler/deformation/Davenport-Zannier notes `18,19,21,22,24`, then derive the exact global Lie/key identities and the top-`x` coefficient theorem. Before any checker execution, persist the algebraic predictions: (i) the semidirect commutators; (ii) the two commuted homological equations for `partial_P K` and `partial_Q K`; (iii) a polynomial Hamiltonian-potential normal form for `V`; and (iv) the predicted top-`x` logarithmic identity `(d+1) k_d f_p' = p k_d' f_p` for every `V`-eigenpolynomial `F=f_p(y)x^p+...`. A strict H9 descent conclusion will be attempted only after combining this with the actual H6 successor/root arithmetic.
