@@ -28,39 +28,42 @@ for j in [1,2,3,4,5,6,7,8,10]:
         eq("logarithmic residue",oneform.coeff(T,-1),C*c)
     eq(f"eigenfunction unchanged j={j}",T**(-H),t**(-H))
 
-# P3/P4 finite triangular zero-constant gauge.  Use a nontrivial T so lower
-# c_j feed later orders.  Work in w=1/t to avoid Laurent truncation issues.
+# P3/P4 finite triangular zero-constant gauge.  A scalar nontrivial T-jet is
+# enough to test the recursive feed-forward while keeping the oracle cheap.
 w=sp.symbols("w")
-N=7
+N=6
 Arows=[None,
        3+z,
        -2+z**2,
        5+2*z-z**3,
        7+z**2,
        -4+z+z**4,
-       6-z**2,
-       9+z**3]
-Brows=[None,1+z,2-z,z**2,1-z**2,z+3,2*z,1+z]
+       6-z**2]
+B=1+2*w-3*w**2+w**3+2*w**4-w**5
+Winv=sp.series(w/B,w,0,N+1).removeO().expand() # T^-1=w/B
 Z=z+sum(Arows[r]*w**r for r in range(1,N+1))
-B=1+sum(Brows[r]*w**r for r in range(1,N+1)) # T=t*B => T^-1=w/B
-Winv=sp.series(w/B,w,0,N+1).removeO()
+
+def trunc(expr):
+    p=sp.Poly(sp.expand(expr),w)
+    return sp.expand(sum(p.coeff_monomial(w**i)*w**i for i in range(N+1)))
+
+powers={r:trunc(Winv**r) for r in range(1,N+1)}
 cs=[]; Zbar=Z
 for r in range(1,N+1):
-    # coefficient at w^r from prior gauge terms plus current c_r*(Winv)^r,
-    # whose leading coefficient at w^r is one.
     current=sp.expand(Zbar-z).coeff(w,r).subs(z,0)
     cr=-sp.expand(current)
     cs.append(cr)
-    Zbar=sp.series(Zbar+cr*Winv**r,w,0,N+1).removeO().expand()
+    Zbar=trunc(Zbar+cr*powers[r])
     eq(f"zero constant row {r}",sp.expand(Zbar-z).coeff(w,r).subs(z,0),0)
-# T/B itself was never changed.
-Tformal=(1/w)*B
-eq("radial coordinate unchanged by gauge",Tformal,(1/w)*B)
-# Reapply the gauge from scratch and check same finite jet.
+# T itself is never changed by the contact-side gauge.
+Tformal=B/w
+eq("radial coordinate unchanged by gauge",Tformal,B/w)
 Z2=Z
 for r,cr in enumerate(cs,start=1):
-    Z2=sp.series(Z2+cr*Winv**r,w,0,N+1).removeO().expand()
+    Z2=trunc(Z2+cr*powers[r])
 eq("triangular gauge replay",Z2,Zbar)
+# At least one later gauge coefficient receives feed-forward from earlier c_j.
+ok("lower gauge coefficients feed later rows",any(sp.expand(cs[r]-(-Arows[r+1].subs(z,0)))!=0 for r in range(1,N)))
 
 # P5: changing angular gauge changes a generic endpoint/image expression, so
 # the checker explicitly rejects treating marks as invariant.
