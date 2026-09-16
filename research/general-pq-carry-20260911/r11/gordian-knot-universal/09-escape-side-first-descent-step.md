@@ -71,29 +71,53 @@ Theorem 6.1, `max(deg_x P(x,0), deg_x Q(x,0))>=1`, so at least one of them has
 monomial with `y`-degree a positive multiple of `r'` and the prescribed
 `x`-degree `d_0+h'k`.
 
-**Corollary 2.3 (the monomial case is exactly `A` constant).** If `A` is
-constant then `R*` is not defined by (1); the valuation is monomial and `05`
-Theorem 2.1 gives the contradiction `J(P,Q)(x,b_0)=0`. So Theorem 2.1 is the
-first step of a descent whose terminal state is the excluded monomial one.
+**Corollary 2.3 CORRECTED — the monomial truncation does NOT propagate.**
+An earlier draft of this file asserted that peeling the top term of `A` runs a
+descent whose terminal state is the monomial one excluded by `05` Theorem 2.1.
+**That inference is unsupported and is withdrawn.** Two exact reasons:
+
+1. `A` is DETERMINED by `E`; removing its top term does not produce another
+   escape divisor, it merely rewrites the same valuation. There is no
+   "peeling" descent inside a fixed `E`.
+2. The natural truncation is the MONOMIAL valuation `nu_1` with
+   `nu_1(x)=-R*`, `nu_1(y)=H`. Cancellation only lowers `maxdeg_t`, hence
+```
+   nu(f) >= nu_1(f)   for every f in C[x,y],                          (6)
+```
+   so `nu(P)=nu(Q)=0` gives only `nu_1(P)<=0`, `nu_1(Q)<=0`. `nu_1` need NOT be
+   an escape valuation, and in general is not: in the fixture
+   `R*=2, R=1, H=2, A=a t^2`, `nu_1(P)>=0` would force
+   `P,Q in C[y,xy]`, whence `J(P,Q)=-y J_{(y,xy)}(P,Q)` is divisible by `y` and
+   cannot be a nonzero constant — so `nu_1` is excluded exactly as `05`
+   Theorem 2.1 says, while `nu` itself is NOT excluded, because `nu(P)>=0`
+   permits the cancellation that (5) describes. **The monomial exclusion does
+   not propagate up the key-polynomial tower.** This is precisely why a genuine
+   escape divisor needs a nontrivial polynomial centre.
 
 ## 3. What is still missing (the exact remaining obligation)
 
 Theorem 2.1 produces, from the first cancellation, the polynomial relation (5)
-on the leading coefficient `a_*` of the polynomial centre. The descent continues
-by replacing `A` by `A` minus its top term and `R*` by the next exponent, i.e.
-by peeling the approximate root. The missing ingredient, and the exact next
-obligation of this lane, is:
+on the leading coefficient `a_*` of the polynomial centre. By Corollary 2.3 the
+induction must run along the KEY-POLYNOMIAL TOWER that builds `nu` from `nu_1`,
+not by peeling `A`; and it must run UPWARD (adding approximate-root terms), with
+the monomial exclusion available only at the bottom, where it does not apply to
+`nu`. The exact next obligation is therefore:
 
-> **(ESC-DESC)** a well-founded measure on escape charts that strictly decreases
-> at each peeling step while the defining inequality `H>=R+1` is preserved (or
-> is shown to fail, which also closes the case), so that the descent terminates
-> at `A` constant and `05` Theorem 2.1 applies.
+> **(ESC-DESC)** For a dicritical escape divisor `E` with key-polynomial tower
+> `nu_1 <= nu_2 <= ... <= nu_s = nu` (`nu_1` monomial), find an invariant of the
+> tower that is forced to decrease, or an obstruction carried from `nu_1` to
+> `nu`, strong enough to contradict `nu(P)=nu(Q)=0` together with
+> `1 <= H-R <= mu-1` (`08` Corollary 5.2) and the sourced row `W_{H-R}=kappa H`
+> (`07` Corollary 2.3).
 
-On the contact side the corresponding measure is R10-03's `E W`. The escape side
-differs in one essential way: the chart inequality is `H-R>=1` rather than
-`R-H>=m+n`, and `08` Corollary 5.2 bounds `H-R<=mu-1`, so the admissible window
-is finite once `mu` is fixed. That finiteness is the most promising handle on
-(ESC-DESC) and is unavailable on the contact side.
+Two asymmetries with the contact side are worth recording. (i) The contact side
+has R10-03's measure `E W` and the inequality `R-H=(m+n)D>=m+n`; the escape side
+has the FINITE window `1<=H-R<=mu-1`, which the contact side lacks. (ii) The
+obstruction that closes the bottom of the tower, `J(P,Q)(x,b_0)=0`, is a
+statement about the finite support of `P,Q` in the ORIGINAL coordinates; by (6)
+it survives as `nu_1(P)<=0`, `nu_1(Q)<=0`, which is information about the
+Newton polygons of `P` and `Q` for the weight `(-R*,H)` and has not yet been
+combined with the sourced row.
 
 ## First gap
 

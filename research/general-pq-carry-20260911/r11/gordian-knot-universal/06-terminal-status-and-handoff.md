@@ -37,7 +37,8 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 17 | Weighted-degree lemma `deg(pi|_Gamma)=w_max(F_Gamma)`; sheet-loss identity `sum_E ord_E(F_Gamma(P,Q)) deg(Phi|_E)=lambda_Gamma` | `08` |
 | 18 | `kap(E)=ord_E(F_Gamma(P,Q))-1=H-R-1` at an escape divisor, hence the two-sided bounds `1<=H-R<=mu-1`, `0<=kap(E)<=mu-2`, `deg(Phi|_E)<=mu-1` | `08` |
 | 19 | Closed-form y-budget `d_y+sum ord_E(y) d_E=0`, `d_y=max(m deg_x Q(x,0), n deg_x P(x,0))>=m>=1` | `08` |
-| 20 | **Escape-side first descent step:** index arithmetic `r' \| j`, `d_{r'k}=d_0+h'k`, and the leading equation `sum_k c_k (a_*^{h'})^k=0`; the descent's terminal state is the monomial one excluded by `05` Theorem 2.1 | `09` |
+| 20 | **Escape-side first Newton step:** index arithmetic `r' \| j`, `d_{r'k}=d_0+h'k`, and the leading equation `sum_k c_k (a_*^{h'})^k=0` | `09` |
+| 21 | `nu(f)>=nu_1(f)` for the monomial truncation `nu_1`; the monomial exclusion does NOT propagate up the key-polynomial tower (exact fixture) | `09` |
 
 ## 3. What is REFUTED (do not retry)
 
@@ -56,6 +57,14 @@ not exist. Explicit constant-Wronskian witnesses are exhibited at `(2,3,1)`,
 `144`. Add to the dead-route list: *"exclude the terminal Belyi passport"* and
 *"search for angular data over Q only"* (the `(3,5,1)` witness is irrational;
 a rational grid search returns a false negative, as recorded in `03` section 5).
+
+**R0. Peeling the polynomial centre is NOT a descent.** `09` Corollary 2.3
+(corrected) withdraws an inference made in this lane's own first draft:
+removing the top term of `A` does not produce another escape divisor, and the
+monomial truncation `nu_1` satisfies only `nu>=nu_1`, so the monomial exclusion
+of `05` Theorem 2.1 does not propagate to `nu`. Verified by an exact fixture
+(`xy` versus `xy-a`). Any future descent on the escape side must run along the
+key-polynomial tower, not by peeling.
 
 **R3a. The divisorial budget on the escape side is CONSISTENT.** `08` section 4
 records an attempted contradiction that fails: the affine term of the
@@ -147,7 +156,7 @@ Checkers: `check_r11_euler_frame.py`, `check_r11_darboux_rigidity.py`,
 over Q, no run over 60 seconds.
 
 Controller actions suggested (NOT taken here, per the worker protocol):
-add the refuted routes R1, R2, R3 and R3a to the PLAN section 7 stop list; record
+add the refuted routes R0, R1, R2, R3 and R3a to the PLAN section 7 stop list; record
 (ESC) as a live item; do not promote anything in this lane without an
 independent review, in particular not Theorem 3 of `02`, on which R1 depends.
 

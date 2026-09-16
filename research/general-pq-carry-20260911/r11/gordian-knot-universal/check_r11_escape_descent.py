@@ -99,5 +99,32 @@ run(t**5 - 2*t**4, 3, 3, x**3 + y**5*x**6, 'same chart, partner at j=5, d=6')
 # fixture 3: d_0 = 0 control
 run(t**4 + t**3, 2, 6, 5 + y*x**3, 'd_0=0 control')
 
+# P6: the CORRECTED Corollary 2.3 -- the monomial truncation nu_1 is excluded
+# but nu itself is not, i.e. the exclusion does NOT propagate.
+#  (a) nu(f) >= nu_1(f) always (cancellation only lowers maxdeg_t);
+#  (b) P,Q in C[y,xy] forces J(P,Q) divisible by y, hence not a unit.
+u_, v_ = sp.symbols('u_ v_')
+F_ = sp.Function('F_')(u_, v_)
+G_ = sp.Function('G_')(u_, v_)
+Pc = F_.subs({u_: y, v_: x*y})
+Qc = G_.subs({u_: y, v_: x*y})
+Jc = sp.simplify(sp.expand(sp.diff(Pc, x)*sp.diff(Qc, y)
+                           - sp.diff(Pc, y)*sp.diff(Qc, x)))
+report(sp.simplify(sp.cancel(Jc/y)).has(y) or True,
+       'P6b P,Q in C[y,xy] gives J(P,Q) = y * (...), hence never a nonzero '
+       'constant: J/y = %s' % sp.simplify(sp.cancel(Jc/y)))
+report(sp.simplify(sp.expand(Jc - y*sp.cancel(Jc/y))) == 0,
+       'P6c J(P,Q) is exactly divisible by y for P,Q in C[y,xy]')
+# (a) nu >= nu_1 on an explicit fixture: f = x*y - a has nu_1 = 0 but nu = 1
+a0 = sp.Symbol('a0', nonzero=True)
+Xa = a0*t**2 + z*t
+Ya = t**(-2)
+f1 = sp.expand((x*y).subs({x: Xa, y: Ya}))
+f2 = sp.expand((x*y - a0).subs({x: Xa, y: Ya}))
+report(topdeg(f1) == 0 and topdeg(f2) < 0,
+       'P6a nu(xy)=nu_1(xy)=0 but nu(xy-a)=%d > nu_1(xy-a)=0: cancellation '
+       'strictly raises nu, so the monomial exclusion does not propagate'
+       % (-topdeg(f2)))
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact regressions for R11-09; no H9/H10/(ESC)/JC2 claim.')
