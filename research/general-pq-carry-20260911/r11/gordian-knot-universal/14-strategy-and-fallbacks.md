@@ -243,8 +243,58 @@ resolution, and zero exactly for automorphisms. It also explains why every
 divisorial budget here has come out consistent: the different and `chi` are two
 bookkeepings of the same escape weight.
 
+## 6c. ROUTE G (NEW, and now the most promising): the pencil of submersions
+
+**What it produces.** JC2 directly, by `18` Theorem 2d.2:
+```
+JC2  <=>  mu + 2g + r = 2  <=>  the generic member C_c of the pencil {Q - cP = 0}
+          is isomorphic to A^1 and the pencil has a single base point.
+```
+
+**Proved inputs (all in `18`).** Every member of the pencil is SMOOTH (2d.1);
+for every `c`, `f_c = Q - cP` is a polynomial SUBMERSION `C^2 -> C` and EVERY
+fibre of EVERY `f_c` is smooth (2e.1); `chi(C_c) = mu - Sigma` (2d.2);
+`Sigma = mu + 2g + r - 2` for irreducible `C_c`; and
+`chi(generic level set of Q/P) = - sum_Gamma (deg Gamma) lambda_Gamma` (2c.2).
+
+**Why this is the best route available.** Every earlier formulation in the
+programme (corner charts, radial adapters, marked Laurent systems, residual
+rows, adjoints) is internal to this repository. Route G states the terminal
+target in the standard language of affine algebraic geometry: a pencil of smooth
+affine plane curves, a family of polynomial submersions, and the question of
+whether the generic member is the affine line. That is precisely the setting of
+Abhyankar-Moh-Suzuki, of the theory of curves with one place at infinity, and of
+the literature on polynomials without critical points. External theorems become
+usable, and external counterexamples become falsifiers.
+
+**Exact missing lemmas, any one of which closes it.**
+> **(G1)** Some `f_c` has connected fibres and no atypical value. Then `f_c` is a
+> trivial fibration, hence a variable, and `18` Corollary 2e.2 applies.
+> **(G2)** A polynomial submersion `C^2 -> C` with connected fibres is a
+> variable. (Literature question; if TRUE and applicable, combine with
+> non-compositeness of the pencil.)
+> **(G3)** The generic fibre of a polynomial submersion of `C^2` cannot have
+> strictly negative Euler characteristic. By (11) this forces `Sigma <= mu - 1`
+> and, with `15`, pins the pair.
+> **(G4)** A pencil ALL of whose affine members are smooth has generic member
+> `A^1`.
+
+**What kills it.** A published polynomial submersion of `C^2` with connected
+fibres that is NOT a variable kills (G2) and weakens (G1). A submersion whose
+generic fibre has negative Euler characteristic kills (G3). Both are exactly the
+kind of object the literature would record, so this route is cheaply falsifiable
+— which is itself a reason to run it first.
+
+**Caution.** Non-compositeness of the pencil `Q/P` is NOT proved in this lane.
+Bertini gives irreducibility of the generic member only for a non-composite
+pencil. If the pencil is composite, replace it by its primitive part and redo
+the bookkeeping; `18` (12) then acquires the degree of the composition factor.
+
 ## 7. Order of attack, and the decision rule
 
+0. **ROUTE G** first: it is the only route stated in standard language, and its
+   missing lemmas are literature questions that can be settled cheaply and are
+   cheaply falsifiable.
 1. ~~(B1)~~ REFUTED above; skip.
 2. **(A-DESC)** with `I = H-R` inside the finite window `[1, mu-1]`.
 3. **(B2)** inside the bounded box of `11` Cor 5.2, now that `13` has removed
