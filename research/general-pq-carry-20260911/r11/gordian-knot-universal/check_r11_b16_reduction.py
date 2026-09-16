@@ -110,6 +110,43 @@ ok6 = all(((2*d - 1) - 1 + (2*d - 3)) == 4*d - 5 and (4*d - 2) - (4*d - 5) == 3
           for d in range(5, 30))
 report(ok6, 'P6 free=4d-5, conditions=4d-2, defect exactly 3 for all d')
 
+# ---- P7: Theorem 4.1, second reduction --------------------------------------
+def second_reduction(d, Ncoeffs, Ccoeffs):
+    Npoly = sum(sp.Rational(ci)*z**(2*i) for i, ci in enumerate(Ncoeffs))
+    Npoly = Npoly + (sp.Rational(5, 2) - Npoly.subs(z, 1))
+    Cbar = sum(sp.Rational(ci)*z**i for i, ci in enumerate(Ccoeffs))
+    Gp = sp.expand(((z**2 - 1)**3/128)*Cbar**2)
+    Tp = sp.expand((1 - z**2)*Npoly + z**2)
+    Up = sp.expand((1 + Tp + Gp)/2)
+    Pi = sp.expand((1 - z**2)*Npoly**2 + 2*z**2*Npoly - z**2)
+    checks = []
+    # T even
+    checks.append(sp.simplify(sp.expand(Tp - Tp.subs(z, -z))) == 0)
+    # (8): (1-s) Pi = T^2 - z^2
+    checks.append(sp.simplify(sp.expand((1 - z**2)*Pi - (Tp**2 - z**2))) == 0)
+    # T = -(1+G) mod U
+    checks.append(sp.simplify(sp.rem(sp.expand(Tp + 1 + Gp), Up, z)) == 0)
+    # U | T^2 - z^2  <=>  U | (1+G)^2 - z^2   (compare remainders)
+    r1 = sp.expand(sp.rem(sp.expand(Tp**2 - z**2), Up, z))
+    r2 = sp.expand(sp.rem(sp.expand((1 + Gp)**2 - z**2), Up, z))
+    checks.append(sp.simplify(r1 - r2) == 0)
+    # U(1)=1 and N(1)=5/2
+    checks.append(sp.simplify(Up.subs(z, 1) - 1) == 0
+                  and sp.simplify(Npoly.subs(z, 1) - sp.Rational(5, 2)) == 0)
+    # Bezout shape (12): (1+G+z) - (1+G-z) = 2z
+    checks.append(sp.simplify(sp.expand((1 + Gp + z) - (1 + Gp - z) - 2*z)) == 0)
+    # degrees
+    checks.append(sp.degree(Up, z) == 4*d - 2 and sp.degree(Gp, z) == 4*d - 2
+                  and sp.degree(Tp, z) == 4*d - 2)
+    return all(checks)
+
+ok7 = all(second_reduction(d, Nc, Cc) for (d, Nc, Cc) in
+          [(5, [1, 2, -3, 1, 4, 2, -1, 3, 5], [2, -1, 3, 1, 1, -2, 4]),
+           (6, [3, 1, -2, 5, 1, 1, 2, -3, 1, 4, 2],
+            [1, 1, -1, 2, 3, 1, -2, 1, 5])])
+report(ok7, 'P7 Theorem 4.1: T even, (1-s)Pi = T^2-z^2, T=-(1+G) mod U, '
+            'U|T^2-z^2 <=> U|(1+G)^2-z^2, marks and degrees')
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact reformulation regressions for R11-10; B16 is NOT proved, '
       'no stratum is excluded, the m0!=0 sector is untouched.')

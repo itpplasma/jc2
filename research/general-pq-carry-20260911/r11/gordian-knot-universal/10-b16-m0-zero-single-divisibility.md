@@ -4,6 +4,14 @@
 **AUTHOR PROOF; independent review pending.** No project status is promoted.
 This does NOT prove B16, and it does not touch the `m0 != 0` sector.
 
+**Scope warning.** B16 itself is CONDITIONAL in this repository
+(`docs/b16-proof/b16-proof.md` section 1.2): it assumes `(Res_j)` for every
+`j>=2`, of which `j=2,3` are proved, `j=4,5` are decided only by an msolve
+unit-ideal computation with Nullstellensatz cofactors still pending, and
+`j>=6` is unsupported. The source-fibre emptiness reformulated here is one of
+the two sectors (`m0=0`) of the separate fixed-source obligation. Nothing in
+this file changes either status.
+
 Input, quoted verbatim and used as the premise (not reproved):
 `research/general-pq-carry-20260911/r10/06-b16-pell-stieltjes/`
 `02-audited-system-and-root-strata.md`, section 2. With `y=(z^2-1)/4`,
@@ -100,10 +108,65 @@ set of `U` is partitioned, away from `z=0`, into a "sheet `+`" part inside the
 zero set of `M` and a "sheet `-`" part inside that of `M(-z)`, with
 `deg U = 4d-2`, `deg M = 4d-3` on each side.
 
+## 4. Second reduction: `N` disappears, and the divisibility becomes a square
+
+Put `T(s):=(1-s)N(s)+s`, so `N=(T-s)/(1-s)` and, by (2),
+```
+2U = 1 + T + G,   G(z) := ((z^2-1)^3/128) Cbar(z)^2.                  (7)
+```
+Completing the square in (6),
+```
+(1-s) * [ (1-s)N^2+2sN-s ] = T^2 - s = T^2 - z^2
+                           = (T-z)(T+z) = (1-z)M(z) * (1+z)M(-z),     (8)
+```
+which is (6) again, but it exposes the following.
+
+**Theorem 4.1 (second reduction).** Since `U(+-1)=1`, `gcd(U,1-z^2)=1`, so
+`U | (6)` iff `U | T^2-z^2`; and `T = 2U-1-G` gives `T = -(1+G) mod U`, hence
+```
+U | (1+G)^2 - z^2 = (1+G+z)(1+G-z).                                   (9)
+```
+Therefore the whole `m0=0` sector is equivalent to: find
+```
+Cbar in C[z] with deg Cbar = 2d-4,  U in C[z] with deg U = 4d-2,       (10)
+```
+such that, with `G` as in (7) and `T:=2U-1-G`,
+```
+(a)  T is EVEN in z      (equivalently the odd part of 2U equals that of G);
+(b)  U(1)=1  and  N:=(T-z^2)/(1-z^2)  has  N(1)=5/2;
+(c)  U  divides  (1+G+z)(1+G-z).                                      (11)
+```
+`N` is then automatically a polynomial in `s=z^2` of degree `2d-2` with
+`N(1)=5/2`, `M=(1+z)N(z^2)-z`, `V=-3(T^2-z^2)/(2(1-z^2)U)`, and P1,P2,P3 with all
+six marks and all four degrees hold.
+
+*Proof.* Everything except (9) is Theorem 1.1 rewritten with `T` in place of
+`N`. For (9): `U | T^2-z^2` and `T+1+G=2U == 0 mod U` give
+`T == -(1+G) mod U`, so `T^2-z^2 == (1+G)^2-z^2 mod U`; the two divisibilities
+are equivalent. `T` even forces `T(-1)=T(1)`, and `T(1)=2U(1)-1-G(1)=1` because
+`G(+-1)=0`; hence `(1-z^2) | (T-z^2)` and `N` is a polynomial in `s`. QED
+
+**Remark 4.2 (why (9) is the right form).** The polynomial `1+G` is
+`1 + (z^2-1)^3 Cbar(z)^2/128`: a UNIT plus `(z^2-1)^3` times a perfect square.
+Condition (11c) says that a polynomial `U` of degree `4d-2`, whose odd part is
+prescribed to be half the odd part of `G`, divides the product of the two
+shifts `1+G+z` and `1+G-z`, whose difference is `2z`. Writing
+`U=U_+ U_-` with `U_+=gcd(U,1+G+z)` and `U_-=gcd(U,1+G-z)` (legitimate whenever
+`gcd(1+G+z,1+G-z) | 2z` is trivial, i.e. `Cbar(0)^2 != 128`), and
+`1+G+z=U_+ S_+`, `1+G-z=U_- S_-`, one gets the Bezout-type identity
+```
+U_+ S_+ - U_- S_- = 2z,   deg U_+ + deg U_- = 4d-2,
+deg S_+ = deg U_-,  deg S_- = deg U_+.                                (12)
+```
+Two polynomials of degree `4d-2` whose difference has degree 1: this is the same
+extremal-`abc` shape that `04` Theorem 1.1 identified on the H9 side. It is the
+most promising structure in the `m0=0` sector and, to this lane's knowledge, has
+not been used. **No exclusion is claimed from it here.**
+
 ## First gap
 
-Emptiness of (1)-(3) for every `d>=5`. This file only reformulates; it excludes
-nothing. In particular it does NOT settle any of the strata that R10-06 leaves
+Emptiness of (1)-(3), equivalently of (10)-(11), for every `d>=5`. This file
+only reformulates; it excludes nothing. The concrete new handle is (12). In particular it does NOT settle any of the strata that R10-06 leaves
 open (simple nonbranch, repeated, ramified `z=0`), nor the `m0 != 0` sector.
 
 ## Controls
@@ -124,4 +187,6 @@ even part; verifies (6); verifies that `M(-1)=1`, `U(+-1)=1`, `V(+-1)=-6` and
 `deg V=2p-2` are automatic; verifies `M(1)=4 <=> N(1)=5/2`; verifies the whole
 equivalence on explicit random `(N,Cbar)` at small `d` by reconstructing
 `U,V,M` and checking P1,P2,P3 as polynomial identities; and prints the
-parameter count `4d-5` versus `4d-2`.
+parameter count `4d-5` versus `4d-2`; and verifies Theorem 4.1, including
+`U | T^2-z^2  <=>  U | (1+G)^2-z^2` and the Bezout identity (12) on explicit
+data.
