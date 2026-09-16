@@ -1,0 +1,18 @@
+{
+  "checkpoint": 1,
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "command": "python3 research/general-pq-carry-20260911/r14/p1-complex-completion/check_native.py",
+  "exit_status": 0,
+  "stdout": "{\"assertions\": 208, \"failures\": 0, \"suite\": \"native-dictionary-and-cancellation\", \"terminal_implications_closed\": 0}\n",
+  "stderr": "",
+  "sha256": {
+    "01-native-dictionary-and-cancellation.md": "06f27c18cb1f0a9988f86b7c24a158e1df0da8866137dbedf72bd8aa8651dc19",
+    "STATUS.md": "e331c4c2c6d9e36629170d9ab9e512982b2fcfc25a00426b273c09582ae4788c",
+    "check_native.py": "9199e51f3dc909a106576fc1ae45dd0d12dc876b0358a7694fc8cac2079946aa",
+    "sources.json": "9765cf32102023acf9e31fa6684f5c4d77d21ad9fe19cb1924dbaf00217780e0"
+  },
+  "repository_gate": "NOT RUN: full checkout and its dependency graph unavailable",
+  "lean": "NOT RUN",
+  "independent_review": "pending; independent computational oracles are not a second-author review"
+}
