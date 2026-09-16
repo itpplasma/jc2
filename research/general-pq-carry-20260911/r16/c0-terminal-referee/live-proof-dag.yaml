@@ -1,189 +1,107 @@
 metadata:
-  checkpoint: 2
+  checkpoint: 4
   date: '2026-09-16'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
   base_main: 9da00616268507be84b6c548bdf1ef222c43dde5
   terminal_verdict: OPEN
   terminal_success: false
-  scope: worker referee DAG; no automatic main or formal promotion
   labels: [INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN]
-  semantics: Compositions are alternative routes; unproved antecedents are never supplied by a checked consumer.
+  scope: Worker referee graph only; no main or formal promotion.
+  semantics: Alternative routes are not cumulative prerequisites; a consumer never supplies its own antecedent.
 nodes:
-- id: U2_EXTENSION
-  label: INDEPENDENT-PASS
-  review: R03
-  statement: Componentwise pole removal and bracket dual on uv=zL, with literal membership and every missing restriction nonconstant.
-- id: U2_ONE_UNSATURATED_ROW
-  label: INDEPENDENT-PASS
-  review: R04
-  dependencies: [U2_EXTENSION]
-  statement: Exact all-power single-unsaturated-row family excluded, with the explicit simple pre-parameter branch and Chau theorem.
-- id: U2_REPEATED_BLOCK
-  label: INDEPENDENT-PASS
-  review: R05
-  statement: y*(yL(xy)-1)^r+D(x) has an affine critical point under the stated nonconstant-L guards.
-- id: U3_TWO_ENDED_ROWS
-  label: INDEPENDENT-PASS
-  review: R06
-  statement: Full literal B2 row equation, bottom-factor orders and both endpoint determinants.
-- id: X1_HALFSPACE_IMPORT
-  label: AUTHOR-PROOF
-  statement: Every actual B2 Darboux coordinate has both signs of weights; explicitly imported, not independently reconstructed in this checkpoint.
-- id: U4_JD
-  label: OPEN
-  statement: Every actual B2 Darboux pair has divisible positive maximal weights.
-- id: B2_FIXED_TERMINATION
-  label: CONDITIONAL
-  review: R07
-  dependencies: [U4_JD, X1_HALFSPACE_IMPORT]
-  statement: Legal target subtraction strictly decreases the fixed positive top-weight sum and excludes B2 pairs if JD holds universally.
-- id: U3_PLANE_COVERAGE
-  label: OPEN
-  statement: Every arbitrary hypothetical plane Keller nonautomorphism enters a proved excluded family through legal operations.
-- id: UNIVERSAL_LEGAL_TERMINATION
-  label: OPEN
-  statement: A common well-founded invariant for all proposed changes of source and weight, or a direct total-degree reduction.
-- id: U3_FINITE_W_ORDER
-  label: INDEPENDENT-PASS
-  review: R08
-  statement: On normalized q-pole, finite-w ends of hypothetical B_n pairs, e=a(n-1)+ord(W_p)>=2.
-- id: GENERIC_GEOMETRIC_INTEGRALITY
-  label: INDEPENDENT-PASS
-  review: R09
-  statement: The relative algebraic closure of C(P) in C(x,y) is C(P) for polynomial-plane Keller input.
-- id: FINITE_END_INVENTORY
-  label: INDEPENDENT-PASS
-  review: R09
-  dependencies: [GENERIC_GEOMETRIC_INTEGRALITY]
-  statement: Sum of finite missing (e-1) equals 2g-2+d+number_of_Q_poles on the geometric generic P-fibre.
-- id: G1_UNIVERSAL_FE
-  label: OPEN
-  statement: Every finite-Q missing end of every original polynomial-plane Keller pair is unramified.
-- id: FE_DEGREE_ONE_CONSUMER
-  label: CONDITIONAL
-  review: R10
-  dependencies: [FINITE_END_INVENTORY, G1_UNIVERSAL_FE]
-  statement: Zero finite-end ramification contribution forces original generic degree one.
-- id: D1_FINITE_STABLE_LATTICE
-  label: OPEN
-  statement: Produce a full finite integral delta-stable lattice at all finite-Q places of the original field.
-- id: D1_ZERO_DIFFERENT
-  label: OPEN
-  statement: Prove the finite-Q normalization in the original field has unit different.
-- id: DIFFERENT_DEGREE_ONE_CONSUMER
-  label: CONDITIONAL
-  review: R10
-  dependencies: [D1_ZERO_DIFFERENT, FINITE_END_INVENTORY]
-  statement: Unit different eliminates finite-Q ramification, with original-field constants controlled, and gives degree one.
-- id: P1_NATIVE_TRANSVERSE
-  label: INDEPENDENT-PASS
-  review: R11
-  statement: Literal native preimage identity and individual residue compatibility; no aggregate replacement.
-- id: P1_FULL_IMAGE
-  label: AUTHOR-PROOF
-  review: R12a
-  statement: Full residue-image classification and polynomial boundary values retain unaudited imported prerequisites.
-- id: PN_NODAL_PENCIL
-  label: AUTHOR-PROOF
-  review: R12b
-  statement: Actual top-(2,3) necessary nodal-pencil data; not all-tail existence or nonexistence, nor boundary exhaustion.
-- id: BC_ALL_MATE_DESCENT
-  label: AUTHOR-PROOF
-  review: R12c
-  statement: Mate descent for the new producer retains image/lift prerequisites and does not provide arbitrary-plane coverage.
-- id: P2_GUARDED_CONTRACTION
-  label: INDEPENDENT-PASS
-  review: R13
-  statement: For selected finite-image E with m_E=a_E and c_E>=2 and the complete reduced image divisor, a positive exit is contracted.
-- id: P3_ATTACHMENT_IMPOSSIBILITY
-  label: OPEN
-  statement: Exclude both finite-point and infinity-point contracted exits under genuine actual-plane finite-image hypotheses.
-- id: P3_CONFIGURATION_EXHAUSTION
-  label: OPEN
-  statement: Prove every hypothetical nonautomorphism supplies a selected configuration to which the guarded attachment theorem applies, or exclude remaining configurations separately.
-- id: X2_DECODER
-  label: INDEPENDENT-PASS
-  review: R01
-  statement: Actual surface bracket-one pair decodes to polynomial native J=1 and an even-n collision.
-- id: X3_ACTUAL_PAIR
-  label: OPEN
-  statement: Produce actual characteristic-zero F,G in B_n with exact bracket one, not a sum of brackets or Laurent pair.
-- id: HC3_TOP23_ALL_TAILS
-  label: OPEN
-  statement: Exact obstruction or solution for all finite tails at actual weights (2,3); inspected HC3 head contains provenance only.
-- id: HC3_ALL_COPRIME_TYPES
-  label: OPEN
-  statement: Cover every remaining actual extremal type; no gcd division or reduction to (2,3) is assumed.
-- id: UNIVERSAL_B2_NO_PAIR
-  label: OPEN
-  statement: Exclude all actual B2 polynomial Darboux pairs.
-- id: CONSTANT_SEPARATOR_NO_GO
-  label: INDEPENDENT-PASS
-  review: R02
-  statement: The finite exterior identity rules out all proposed constant quadratic separators, not the nonlinear Pluecker intersection.
-- id: PREPARAMETER_FACE_EXCLUSION
-  label: INDEPENDENT-PASS
-  review: R16
-  statement: A simple constant pre-parameter root produces a forbidden native nonproper graph under the exact stated guards.
-- id: INVERSE_DIFFERENT_CONTROL
-  label: NEGATIVE-CONTROL
-  review: R15
-  statement: Inverse-different poles times dQ are regular exact differentials, so they need not yield a principal-part obstruction.
-- id: ORIGINAL_DEGREE_ONE
-  label: OPEN
-  statement: Produce original generic degree one for every arbitrary polynomial Keller input.
-- id: DEGREE_ONE_FOUR_IDENTITIES
-  label: INDEPENDENT-PASS
-  review: R14
-  statement: Given original degree one, coprime pullback denominator cancellation gives A,B and all four identities separately.
-- id: EXACT_REFEREE_REGRESSIONS
-  label: EXACT-COMPUTATION
-  statement: 2761 scoped assertions and short-certificate replay passed locally; executable evidence follows in the evidence checkpoint.
-- id: JC2
-  label: OPEN
-  statement: Unrestricted JC2 with explicit polynomial inverse construction and all four identities.
-- id: JC2_COUNTEREXAMPLE
-  label: OPEN
-  statement: Explicit characteristic-zero polynomial plane Keller pair with independently verified noninvertibility.
+  U2_EXTENSION: {label: INDEPENDENT-PASS, review: R03, scope: 'Literal uv=zL extension with every missing restriction nonconstant.'}
+  U2_ONE_ROW: {label: INDEPENDENT-PASS, review: R04, scope: 'All-power one-unsaturated-row family only.'}
+  U2_REPEATED_BLOCK: {label: INDEPENDENT-PASS, review: R05, scope: 'Nonconstant L and native D(x) only.'}
+  U3_TWO_ENDED_ROWS: {label: INDEPENDENT-PASS, review: R06, scope: 'Literal B2 full rows and endpoint determinants.'}
+  X1_HALFSPACE: {label: INDEPENDENT-PASS, review: R17, scope: 'Both weight signs in each actual B_n Darboux coordinate; full proof now inspected.'}
+  U4_JD: {label: OPEN, scope: 'Positive maximal weights divide in every actual B2 pair.'}
+  B2_FIXED_TERMINATION: {label: CONDITIONAL, review: R07, scope: 'Given JD and halfspace, legal target subtraction decreases the fixed positive top sum.'}
+  U3_STATIC_PLANE_COVERAGE: {label: OPEN, scope: 'Every arbitrary plane counterexample enters the fixed B2 producer or another proved excluded family legally.'}
+  UNIVERSAL_PLANE_MOVE: {label: OPEN, scope: 'A legal decreasing move for every nonterminal arbitrary plane pair.'}
+  CHANGING_SOURCE_INVARIANT: {label: OPEN, scope: 'Common well-founded invariant for an iterative route that changes sources or weights.'}
+  U3_FINITE_W_ORDER: {label: INDEPENDENT-PASS, review: R08, scope: 'Normalized q-pole finite-w ends of hypothetical actual B_n pairs only.'}
+  GENERIC_INTEGRALITY: {label: INDEPENDENT-PASS, review: R09, scope: 'C(P) is relatively algebraically closed in the actual plane field.'}
+  FE_INVENTORY: {label: INDEPENDENT-PASS, review: R09, scope: 'Sum of finite missing e-1 equals 2g-2+d+number of Q-poles.'}
+  G1_UNIVERSAL_FE: {label: OPEN, scope: 'Every original geometric generic finite-Q missing end is unramified.'}
+  FE_CONSUMER: {label: CONDITIONAL, review: R10, scope: 'FE plus the inventory forces original degree one.'}
+  D1_FINITE_LATTICE: {label: OPEN, scope: 'Construct a full finite stable lattice at every original finite-Q place.'}
+  D1_ZERO_DIFFERENT: {label: OPEN, scope: 'Produce unit different in the original finite-Q normalization.'}
+  DIFFERENT_CONSUMER: {label: CONDITIONAL, review: R10, scope: 'Unit different plus controlled original constants implies degree one.'}
+  P1_NATIVE_IDENTITY: {label: INDEPENDENT-PASS, review: R11, scope: 'Native transverse identity and individual residue compatibility only.'}
+  P1_FULL_IMAGE: {label: AUTHOR-PROOF, review: R12a, scope: 'Imported global principal-part prerequisites not all reconstructed.'}
+  PN_NODAL_PENCIL: {label: AUTHOR-PROOF, review: R12b, scope: 'Necessary nodal data; not exhaustion or a polynomial pair.'}
+  BC_ALL_MATE_DESCENT: {label: AUTHOR-PROOF, review: R12c, scope: 'Producer-specific statement retains unaudited image/lift prerequisites.'}
+  P2_GUARDED_CONTRACTION: {label: INDEPENDENT-PASS, review: R13, scope: 'Selected finite-image component, m=a, c>=2 and complete reduced image divisor.'}
+  P3_IMPOSSIBILITY: {label: OPEN, scope: 'Exclude the relevant actual-plane finite and infinity contracted attachments.'}
+  P3_EXHAUSTION: {label: OPEN, scope: 'Supply a covered configuration for every nonautomorphism or exclude the remainder separately.'}
+  P3_NEW_GEOMETRY: {label: AUTHOR-PROOF, review: R23, scope: 'Tangent exits, finite clusters and class-group diagnostic; full model/purity interfaces not independently audited.'}
+  P3_RATIONAL_MODEL: {label: NEGATIVE-CONTROL, review: R23, scope: 'Exact finite-image chart still has native affine poles; not a plane counterexample.'}
+  X2_DECODER: {label: INDEPENDENT-PASS, review: R01, scope: 'Actual surface bracket-one input gives exact native polynomial J=1 and collision.'}
+  X3_ACTUAL_PAIR: {label: OPEN, scope: 'Actual characteristic-zero finite polynomial bracket-one pair in B_n.'}
+  X3_BOTTOM23: {label: DUPLICATE, review: R22, scope: 'Valid unbounded bottom-(2,3) exclusion is subsumed by U4; not positive-top coverage.'}
+  HC3_TOP23_ALL_TAILS: {label: OPEN, scope: 'All finite tails at actual positive weights (2,3); inspected head has provenance only.'}
+  HC3_ALL_COPRIME: {label: OPEN, scope: 'Exclude every required coprime residual type, not just (2,3).'}
+  HC3_COPRIME_REDUCTION: {label: OPEN, scope: 'Legal coverage of noncoprime residual types; numerical gcd division is forbidden.'}
+  HC3_ALL_RESIDUAL: {label: OPEN, scope: 'Alternative direct exclusion of every nondisividing actual residual type.'}
+  B2_NO_PAIR: {label: OPEN, scope: 'Universal surface no-pair theorem; not automatically JC2.'}
+  NO_CONSTANT_SEPARATOR: {label: INDEPENDENT-PASS, review: R02, scope: 'Finite exterior certificate only; nonlinear decomposability remains open.'}
+  PREPARAMETER_EXCLUSION: {label: INDEPENDENT-PASS, review: R16, scope: 'Simple constant pre-parameter root with all actual-chart guards.'}
+  INVERSE_DIFFERENT_CONTROL: {label: NEGATIVE-CONTROL, review: R15, scope: 'Inverse-different poles times dQ yield regular exact differentials.'}
+  U4_NEGATIVE_END: {label: INDEPENDENT-PASS, review: R18, scope: 'Exact algebraic reciprocal, noncoprime composite depths, and polynomial N2 certificate; not positive JD.'}
+  U4_RAMIFIED_SURVIVORS: {label: NEGATIVE-CONTROL, review: R18, scope: 'Regular (4,6) endpoint certificates have bracket zero, not one.'}
+  U3_TRINOMIAL: {label: INDEPENDENT-PASS, review: R19, scope: 'No simple root iff a nonzero trinomial is a binomial square.'}
+  U3_TR_FACE_APPLICATION: {label: CONDITIONAL, review: R19, scope: 'Only pre-parameter faces satisfying the actual-source graph hypotheses.'}
+  D1_LOCAL_STABILITY: {label: INDEPENDENT-PASS, review: R20, scope: 'No finite full stable lattice at an actually ramified formal place.'}
+  D1_VERTICAL_TORSION: {label: INDEPENDENT-PASS, review: R20, scope: 'Exact two-divisor family has unit-class annihilator P^e and no polynomial mate.'}
+  G1_GLUE_CONTROL: {label: INDEPENDENT-PASS, review: R21, scope: 'Exact all-e local primitive gluing and family-specific rational-pullback obstruction.'}
+  DEGREE_ONE: {label: OPEN, scope: 'Produce original generic degree one for arbitrary input.'}
+  FOUR_INVERSES: {label: INDEPENDENT-PASS, review: R14, scope: 'Given degree one, denominator argument constructs polynomial A,B and all four identities.'}
+  EXACT_REGRESSIONS: {label: EXACT-COMPUTATION, scope: '2761 original plus 470 refresh assertions passed; no finite range is a universal proof.'}
+  JC2: {label: OPEN, scope: 'Arbitrary complex polynomial Keller input plus polynomial inverse and four identities.'}
+  JC2_COUNTEREXAMPLE: {label: OPEN, scope: 'Explicit native polynomials, exact nonzero constant Jacobian and verified noninvertibility.'}
+consumers:
+  B2_FIXED_TERMINATION: {requires: [U4_JD, X1_HALFSPACE], produces: B2_NO_PAIR}
+  FE_INVENTORY: {requires: [GENERIC_INTEGRALITY], produces: FE_INVENTORY}
+  FE_CONSUMER: {requires: [G1_UNIVERSAL_FE, FE_INVENTORY], produces: DEGREE_ONE}
+  DIFFERENT_CONSUMER: {requires: [D1_ZERO_DIFFERENT, GENERIC_INTEGRALITY, FE_INVENTORY], produces: DEGREE_ONE}
+  FOUR_INVERSES: {requires: [DEGREE_ONE], produces: JC2}
 compositions:
-- id: C1_U3_U4
-  label: OPEN
-  requires: [U3_PLANE_COVERAGE, U4_JD, UNIVERSAL_LEGAL_TERMINATION]
-  consumer: B2_FIXED_TERMINATION
-  target: JC2
-  blocker: Fixed-surface descent does not instantiate universal plane coverage or a changing-source invariant.
-- id: C2_G1_P1
-  label: OPEN
-  requires: [G1_UNIVERSAL_FE]
-  supporting: [P1_NATIVE_TRANSVERSE, P1_FULL_IMAGE]
-  consumer: FE_DEGREE_ONE_CONSUMER
-  target: ORIGINAL_DEGREE_ONE
-  blocker: Finite-P boundary residue data are not finite-Q missing-end unramifiedness.
-- id: C3_D1
-  label: OPEN
-  requires: [D1_ZERO_DIFFERENT]
-  candidate_producer: D1_FINITE_STABLE_LATTICE
-  consumer: DIFFERENT_DEGREE_ONE_CONSUMER
-  target: ORIGINAL_DEGREE_ONE
-  blocker: No finite stable lattice or unit different was produced.
-- id: C4_P3_P2
-  label: OPEN
-  requires: [P3_ATTACHMENT_IMPOSSIBILITY, P3_CONFIGURATION_EXHAUSTION, P2_GUARDED_CONTRACTION]
-  target: ORIGINAL_DEGREE_ONE
-  blocker: Guarded contraction is not universal attachment impossibility or configuration exhaustion.
-- id: C5_HC3_U4
-  label: OPEN
-  requires: [HC3_ALL_COPRIME_TYPES, U4_JD]
-  calibration: HC3_TOP23_ALL_TAILS
-  target: UNIVERSAL_B2_NO_PAIR
-  blocker: No exact all-tail obstruction or coverage of all extremal types is available; plane transfer needs U3_PLANE_COVERAGE separately.
-- id: C6_X3_X2
-  label: OPEN
-  requires: [X3_ACTUAL_PAIR, X2_DECODER]
-  target: JC2_COUNTEREXAMPLE
-  blocker: Decoder passes, but its bracket-one input is absent.
-terminal_consumer:
-  requires: [ORIGINAL_DEGREE_ONE, DEGREE_ONE_FOUR_IDENTITIES]
-  target: JC2
-  label: CONDITIONAL
+  C1_U3_U4:
+    label: OPEN
+    alternative_routes:
+      - {requires: [U3_STATIC_PLANE_COVERAGE, U4_JD, X1_HALFSPACE], consumer: B2_FIXED_TERMINATION, target: JC2}
+      - {requires: [UNIVERSAL_PLANE_MOVE, CHANGING_SOURCE_INVARIANT], target: JC2}
+    blocker: Static fixed-surface coverage and JD are absent; changing-source termination is required only for the second route.
+  C2_G1_P1:
+    label: OPEN
+    requires: [G1_UNIVERSAL_FE]
+    supporting: [P1_NATIVE_IDENTITY, P1_FULL_IMAGE]
+    consumer: FE_CONSUMER
+    target: DEGREE_ONE
+    blocker: Finite-P boundary values do not imply finite-Q missing-end unramifiedness.
+  C3_D1:
+    label: OPEN
+    requires: [D1_ZERO_DIFFERENT]
+    candidate_producer: D1_FINITE_LATTICE
+    consumer: DIFFERENT_CONSUMER
+    target: DEGREE_ONE
+    blocker: Local no-lattice obstruction is not a universal lattice producer.
+  C4_P3_P2:
+    label: OPEN
+    requires: [P2_GUARDED_CONTRACTION, P3_IMPOSSIBILITY, P3_EXHAUSTION]
+    target: DEGREE_ONE
+    blocker: Local tangent exits and a class-group diagnostic do not supply the global contradiction or exhaustion.
+  C5_HC3_U4:
+    label: OPEN
+    candidate_producers_for_JD:
+      - [HC3_ALL_COPRIME, HC3_COPRIME_REDUCTION]
+      - [HC3_ALL_RESIDUAL]
+    consumer: B2_FIXED_TERMINATION
+    target: B2_NO_PAIR
+    blocker: Neither alternative obstruction is supplied; JD is the proposed output of this producer, not an additional redundant premise.
+  C6_X3_X2:
+    label: OPEN
+    requires: [X3_ACTUAL_PAIR, X2_DECODER]
+    target: JC2_COUNTEREXAMPLE
+    blocker: The bottom-depth exclusion does not supply a bracket-one pair.
