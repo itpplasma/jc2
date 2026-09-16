@@ -4,40 +4,75 @@ metadata:
   gate_f_promotion: false
   source_pins: source-pins.json
   contract: contract.md
+  active_graph: ../../../../docs/proof-graph.yaml
 claims:
   - id: C0-NS
     status: AUTHOR-PROOF
     foundation: Stacks 00FV QUOTED-CHECKED
-    statement: For each finite-type complete complex incidence presentation with all units retained, no complex points on the kappa-open is equivalent to a stratum-dependent kappa-power certificate.
-    review: External foundation checked; application reconstructed by C0; different reviewer still required for C0 promotion.
-    does_not_prove: Actual incidence emptiness, universal record coverage, or literal cokernel-class vanishing.
-  - id: C0-NATIVE
-    status: AUTHOR-PROOF
-    statement: Full native Jacobian coefficient convolution and the injective Laurent source-chart image test are exact at finite support.
-    first_gap: Executable regression and identification with an actual returned reduced terminal compiler.
+    statement: Each complete finite-type complex incidence presentation with all units retained has no points on the kappa-open iff a stratum-dependent kappa-power certificate exists.
+    boundary: No actual emptiness, universal record coverage or module-class vanishing is supplied.
   - id: R13-D1-FOUR
     status: REVIEWED-CANDIDATE
-    source: R13/05 section 2 at a6cede08440a6866ac2bd4dc5ed11027ed151336
-    statement: A plane Keller pair with original field degree one has all four polynomial inverse identities.
+    source: R13/05 at a6cede08440a6866ac2bd4dc5ed11027ed151336
+    statement: Original degree-one Keller pairs have all four polynomial inverse identities.
     first_gap: Producing original field degree one.
+  - id: R12-10-CAPPED-QUOTIENT
+    status: REVIEWED-CANDIDATE
+    source: R12-10/005 at 77955a81d1269d752611007f0d39abe10940103c
+    statement: Complete supplied finite consumer is preserved by cap/mark quotient isomorphisms.
+    boundary: Requires the exact recurrence, stopping bound, unit Bezout data and every transported generator; does not produce a terminal consumer from arbitrary P,Q.
+  - id: X1-NATIVE-COMPILER
+    status: REVIEWED-CANDIDATE
+    source: 0a30b67dedfc14a4693a735e9e3bb09c83c3ce8e
+    statement: Fixed-support native Jacobian/collision compiler and complete Laurent inverse-image residuals are exact.
+    boundary: Explicit target scaling for J=1; optional leading opens are ansatz restrictions. Complete H6 assembly is not supplied.
+  - id: C0-HIGH-LIFT-CONTROL
+    status: AUTHOR-PROOF
+    statement: On the sourced (2,3) contact the uncorrected low lift loses Jacobian row -12z, while W_1=-8 repairs it without changing the defect.
+    evidence: counterexample-validator/returned-lanes-results.json
+    downstream: Insert P1 canonical high reconstruction before all native and nonlinear mark transport.
+  - id: R13-NC4-NC5
+    status: REVIEWED-CANDIDATE
+    statement: Rational mate obstruction and repeated-divisor C[A,B/A] obstruction at their stated scopes.
+    boundary: No identification of the extractor with the original pair or its leading pair.
+  - id: P1-CANCEL
+    status: REVIEWED-CANDIDATE
+    statement: The binomial automorphism control requires all d+1 radial rows for every d>=2.
+    boundary: Refutes unconditional first-pole noncancellation only; fails the H9 top-degree signature.
+  - id: P2-FULL-AUXILIARY-BRANCH
+    status: CONDITIONAL
+    statement: The full-field Kummer factor multiplies the mixed angular ramification under the same-pair field identifications.
+    boundary: Does not prove original-source normalization unramified or original Keller degree one; full upstream dependencies and reported tests not replayed here.
+  - id: X2-AFFINE-FIBRES
+    status: REVIEWED-CANDIDATE
+    novelty: REPLAY
+    statement: Supplied affine target whole-fibre exclusion at its exact scope.
+    boundary: Does not exclude reducible-fibre components, nonlinear coordinates or rational source modifications.
+  - id: C0-PLANE-RESTRICTION
+    status: AUTHOR-PROOF
+    statement: The equal-z restriction retains the exact collision but has nonconstant Jacobian; the x=0 component is an automorphism.
+    evidence: counterexample-validator/returned-lanes-results.json
   - id: FRONTEND-PREPARES
     status: OPEN
-    source: F03 at 1095bb2d6b5a44c3f4cf9bc2da58a3b0e011cd4b
     first_gap: PreparesDegreeGcdMinimalCounterexamples at general all-corner scope.
   - id: FAITHFUL-LEGACY-U1
     status: OPEN
-    source: F03 at 1095bb2d6b5a44c3f4cf9bc2da58a3b0e011cd4b
-    first_gap: LegacyU1IdentifiesPreparedSources; source initial forms do not imply whole-chart leading form.
+    first_gap: LegacyU1IdentifiesPreparedSources, including lower-weight and endpoint terms.
   - id: TERMINAL-COMPILER
     status: OPEN
-    first_gap: No actual R14 P1/X1 reduced compiler or sector-complete decoder returned at the initial scan.
-  - id: DARBOUX-LEADING-PAIR
-    status: NOT_ESTABLISHED
-    first_gap: No theorem identifies the H6 extractor as the leading pair or places every terminal P,Q in C[A,B/A].
+    first_gap: Complete all-sector native/canonical H6 compiler and decoder, distinct from the reviewed raw coefficient system.
   - id: H9-H10-EXCLUSION
     status: OPEN
-    statement: Exclude every actual complex-valued complete terminal record with kappa nonzero.
-    forbidden_inferences: [finite_label_tests_imply_universal_coverage, generic_points_are_all_points, fibrewise_module_vanishing_is_literal_vanishing]
+    first_gap: Exclude every reached complete complex-valued record with kappa nonzero.
   - id: COUNTEREXAMPLE
     status: OPEN
-    first_gap: Exact characteristic-zero polynomial P,Q with constant nonzero Jacobian and independently verified collision or generic-degree certificate.
+    first_gap: Actual exact plane polynomial Keller map plus an independently checked collision or generic-degree certificate.
+  - id: F1-EULER-CLOSED
+    status: AUTHOR-PROOF
+    source: jc2-formal 7ee2c1523a36671315bf3bae3175e45bae21d74a
+    boundary: Source diff inspected; no C0 kernel replay and no coverage constructor added.
+  - id: GATE-SCHEMA
+    status: EXACT-COMPUTATION
+    evidence: graph-schema-results.json
+    statement: Unchanged gate loader accepts the repaired graph; every inherited field/evidence condition is preserved.
+    boundary: Full checkout gate and freeze remain pending; partial gate exits 1 honestly.

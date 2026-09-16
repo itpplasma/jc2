@@ -5,148 +5,328 @@ metadata:
   controller_base: a193e0c5d630d84994d939c7e5daba4eb4915003
   integration_note: docs/r11-integration-20260916.md
   rule: presence_on_main_is_not_evidence_promotion
-
+  current_version: r14-c0-20260916
+  current_controller_branch: worker/r14-c0-terminal-contract-20260916
+  current_contract: research/general-pq-carry-20260911/r14/c0-terminal-contract/contract.md
+  current_review: research/general-pq-carry-20260911/r14/c0-terminal-contract/review-returned-lanes.md
+  schema_repair: nodes mapping converted to list of dicts with explicit id; every inherited field retained
+  gate_status: FULL_GATE_NOT_RUN; focused exact checks pass; freeze and complete-checkout gate pending
+  terminal_success: false
 nodes:
-  FRONTEND:
+- id: FRONTEND
+  status: OPEN
+  statement: reduction from a Keller nonautomorphism to the registered corner/marked framework
+  inherited_fields:
     status: reviewed_or_quoted_foundation
-    statement: reduction from a Keller nonautomorphism to the registered corner/marked framework
-  H6_U1:
+  missing: PreparesDegreeGcdMinimalCounterexamples for arbitrary minimal counterexamples; see F03 1095bb2d
+    and C0 contract A1.
+  scope: The earlier blanket reviewed label does not construct all-corner preparation.
+  files:
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/contract.md
+- id: H6_U1
+  status: CONDITIONAL
+  depends_on:
+  - FRONTEND
+  - FAITHFUL_LEGACY_U1
+  statement: H6 marked Laurent atlas plus translated endpoint bridge plus complete two-ended U1 normal form
+  inherited_fields:
     status: reviewed_infrastructure
-    depends_on: [FRONTEND]
-    statement: H6 marked Laurent atlas plus translated endpoint bridge plus complete two-ended U1 normal form
-  RADIAL_BOUNDARY:
-    status: independent_review_PASS_freeze_pending
-    depends_on: [H6_U1]
-    source: r10-03 repaired radial theorem reviewed by r10-08
-    scope: all previously routed H9 boundary sectors at the supplied H6 input scope
-  KELLER_LIE_FRAME:
-    status: author_proof_review_candidate
-    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-core
-    statement: commuting Keller derivations, Euler brackets, divergence and Hamiltonian potential identities
-  KEY_SYSTEM:
-    status: author_proof_review_candidate
-    depends_on: [KELLER_LIE_FRAME, H6_U1]
-    statement: finite terminal key polynomial system, d=alpha*ell-1 and pure-right-edge leading key coefficient
-  SOURCECLASS:
-    status: author_proof_review_candidate
-    source: research/general-pq-carry-20260911/r10/01-h9-global-defect
-    statement: literal-ring Bezout/source-class reconstruction compatible with base change and nilpotents
-    controls:
-      exact_symbolic_assertions_recorded: 539
-      nilpotent_calibration_source_ideal: (lambda^2)
-  ASTRA_PLACE_REPAIR:
-    status: negative_control_plus_corrected_identity
-    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-astra-b
-    statement: naive place balance can cancel; corrected j_s formula contains D_s and epsilon_s
-  H10_EULER_BRIDGE:
-    status: structural_only_no_new_obstruction
-    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-core
-    statement: H10 moments arise as residues of weighted Euler one-form; derivative reproduces known recurrence
-  H9_FULL_SOURCE:
-    status: OPEN
-    depends_on: [RADIAL_BOUNDARY, H6_U1]
-    statement: complete globally marked positive-contact full-source incidence ideal saturated by kappa is the unit ideal on every actual stratum
-  H10_ALL_STRATA:
-    status: OPEN
-    depends_on: [H9_FULL_SOURCE, H6_U1]
-    statement: b_source is not in image(T) for the complete literal raw marked U1 map on every admissible H9 fibre
-  STABLE_LATTICE_BRIDGE:
-    status: OPEN
-    depends_on: [SOURCECLASS, ASTRA_PLACE_REPAIR, KEY_SYSTEM]
-    statement: literal-ring stable-lattice/different theorem strong enough to imply H9_FULL_SOURCE and H10_ALL_STRATA with exact place/fibre bookkeeping
-  FORMAL_TO_RATIONAL_EIGENFUNCTION:
-    status: OPEN
-    depends_on: [KEY_SYSTEM, H6_U1]
-    statement: terminal formal marked eigenfunction forced by the full system globalizes to a rational eigenfunction in the original function field with required leading data
-  SOL_NO_GLOBAL_EIGENFUNCTION:
-    status: author_proof_review_candidate
-    source: research/general-pq-carry-20260911/r11/gordian-knot-sol
-    statement: under the quoted invariant-field inputs, the terminal mixed Belyi/Kummer data exclude the corresponding global rational eigenfunction
-  NONPROPERNESS_LINE:
-    status: OPEN
-    source_candidate: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
-    statement: prove the Keller nonproperness set admits the special affine line required by the conditional degree-one criterion
-  FABLE_LINE_IMPLIES_MU1:
-    status: author_proof_review_candidate
-    source: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
-    statement: existence of the required avoiding line through a regular/unramified target implies degree one
-  B16:
-    status: OPEN
-    statement: uniform emptiness of the actual fixed-source B16 fibres in both m0=0 and m0!=0 sectors
-  INVERSE_THEOREM:
-    status: BLOCKED
-    depends_on: [H9_FULL_SOURCE, H10_ALL_STRATA]
-    statement: no Keller nonautomorphism and all four polynomial inverse identities
-  LEAN_FULL_JC2:
-    status: BLOCKED
-    depends_on: [INVERSE_THEOREM]
-    statement: kernel-checked unrestricted JC2 with no hidden H9/H10/globalization axiom
-
+    depends_on:
+    - FRONTEND
+  missing: Faithful source initial forms do not supply whole-chart HasLeadingForm. Complete endpoint/zero/rank/lower-term
+    coverage remains required.
+  files:
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/contract.md
+- id: RADIAL_BOUNDARY
+  status: independent_review_PASS_freeze_pending
+  depends_on:
+  - H6_U1
+  source: r10-03 repaired radial theorem reviewed by r10-08
+  scope: all previously routed H9 boundary sectors at the supplied H6 input scope
+- id: KELLER_LIE_FRAME
+  status: author_proof_review_candidate
+  source: research/general-pq-carry-20260911/r11/gordian-knot-universal-core
+  statement: commuting Keller derivations, Euler brackets, divergence and Hamiltonian potential identities
+- id: KEY_SYSTEM
+  status: author_proof_review_candidate
+  depends_on:
+  - KELLER_LIE_FRAME
+  - H6_U1
+  statement: finite terminal key polynomial system, d=alpha*ell-1 and pure-right-edge leading key coefficient
+- id: SOURCECLASS
+  status: author_proof_review_candidate
+  source: research/general-pq-carry-20260911/r10/01-h9-global-defect
+  statement: literal-ring Bezout/source-class reconstruction compatible with base change and nilpotents
+  controls:
+    exact_symbolic_assertions_recorded: 539
+    nilpotent_calibration_source_ideal: (lambda^2)
+- id: ASTRA_PLACE_REPAIR
+  status: negative_control_plus_corrected_identity
+  source: research/general-pq-carry-20260911/r11/gordian-knot-universal-astra-b
+  statement: naive place balance can cancel; corrected j_s formula contains D_s and epsilon_s
+- id: H10_EULER_BRIDGE
+  status: structural_only_no_new_obstruction
+  source: research/general-pq-carry-20260911/r11/gordian-knot-universal-core
+  statement: H10 moments arise as residues of weighted Euler one-form; derivative reproduces known recurrence
+- id: H9_FULL_SOURCE
+  status: OPEN
+  depends_on:
+  - RADIAL_BOUNDARY
+  - H6_U1
+  statement: complete globally marked positive-contact full-source incidence ideal saturated by kappa is the
+    unit ideal on every actual stratum
+  scope: Primary positive target may exclude every complex point of the COMPLETE finite-type incidence presentation
+    on each reached stratum. Then stratum-dependent kappa-power certificates follow by Nullstellensatz; no
+    uniform exponent is required.
+  missing: Universal exclusion using all original polynomial-image and opposite-endpoint equations, not just
+    contact/response data.
+- id: H10_ALL_STRATA
+  status: OPEN
+  depends_on:
+  - H9_FULL_SOURCE
+  - H6_U1
+  statement: b_source is not in image(T) for the complete literal raw marked U1 map on every admissible H9
+    fibre
+  scope: For JC2 over C, complete field-valued marked records suffice; a literal integral/module/base-change
+    theorem is a separate stronger objective.
+  missing: All reached collapsed/U1 sectors with complete source, rank-drop, endpoint and coefficient-zero
+    data; no fibrewise-module shortcut.
+- id: STABLE_LATTICE_BRIDGE
+  status: OPEN
+  depends_on:
+  - SOURCECLASS
+  - ASTRA_PLACE_REPAIR
+  - KEY_SYSTEM
+  statement: literal-ring stable-lattice/different theorem strong enough to imply H9_FULL_SOURCE and H10_ALL_STRATA
+    with exact place/fibre bookkeeping
+  scope: Optional stronger research route, NOT a prerequisite for a complete complex-point proof. Existing
+    scalar and auxiliary-cover controls do not supply it.
+- id: FORMAL_TO_RATIONAL_EIGENFUNCTION
+  status: OPEN
+  depends_on:
+  - KEY_SYSTEM
+  - H6_U1
+  statement: terminal formal marked eigenfunction forced by the full system globalizes to a rational eigenfunction
+    in the original function field with required leading data
+- id: SOL_NO_GLOBAL_EIGENFUNCTION
+  status: author_proof_review_candidate
+  source: research/general-pq-carry-20260911/r11/gordian-knot-sol
+  statement: under the quoted invariant-field inputs, the terminal mixed Belyi/Kummer data exclude the corresponding
+    global rational eigenfunction
+  review: R12-05 at 5145e27f1709dce3d523189c653d9203278d06d1 reports independent PASS, freeze pending; no new
+    C0 blanket review or original-field producer.
+  premise: Same irreducibly translated P,Q, same Euler derivation, original L=C(x,y), and exact normalized
+    terminal leading data; not an eigenfunction only in L(Yhat).
+- id: NONPROPERNESS_LINE
+  status: OPEN
+  source_candidate: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
+  statement: prove the Keller nonproperness set admits the special affine line required by the conditional
+    degree-one criterion
+- id: FABLE_LINE_IMPLIES_MU1
+  status: author_proof_review_candidate
+  source: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
+  statement: existence of the required avoiding line through a regular/unramified target implies degree one
+- id: B16
+  status: OPEN
+  statement: uniform emptiness of the actual fixed-source B16 fibres in both m0=0 and m0!=0 sectors
+  scope: Conditional X1 calibration only after its fixed-source equations are mapped to the original target.
+    No separate universal campaign and no new formal module commissioned.
+- id: INVERSE_THEOREM
+  status: BLOCKED
+  depends_on:
+  - FRONTEND
+  - H6_U1
+  - COMPLETE_TERMINAL_COMPILER
+  - H9_FULL_SOURCE
+  - H10_ALL_STRATA
+  statement: no Keller nonautomorphism and all four polynomial inverse identities
+  inherited_fields:
+    depends_on:
+    - H9_FULL_SOURCE
+    - H10_ALL_STRATA
+  missing: Every construction arrow and every routed sector must be supplied; conditional assembly is not coverage.
+    Alternative original-degree-one route is recorded separately.
+- id: LEAN_FULL_JC2
+  status: BLOCKED
+  depends_on:
+  - INVERSE_THEOREM
+  statement: kernel-checked unrestricted JC2 with no hidden H9/H10/globalization axiom
+  missing: Preparation/legacy-U1 source coverage and the terminal paper producer remain open; F1 7ee2c152 adds
+    a closed Euler identity, not coverage. No local kernel build/Gate F.
+- id: FAITHFUL_LEGACY_U1
+  status: OPEN
+  statement: Construct LegacyU1IdentifiesPreparedSources from actual faithful H6 data with all lower-weight
+    terms and endpoint marks.
+  source: itpplasma/jc2-formal F03 1095bb2d6b5a44c3f4cf9bc2da58a3b0e011cd4b
+  files:
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/contract.md
+- id: COMPLETE_TERMINAL_COMPILER
+  status: OPEN
+  depends_on:
+  - H6_U1
+  - CAPPED_QUOTIENT
+  - NATIVE_SEARCH_DECODER
+  statement: Compile every reached complete terminal record into the actual P1/X1 finite coefficient system,
+    including H9 and collapsed alternatives, then reconstruct the same native pair.
+  missing: Universal record constructor and a fully assembled canonical high-lift/native-mark compiler; low
+    response equations alone are not enough.
+  files:
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/review-returned-lanes.md
+- id: COMPLEX_POINT_CONTRACT
+  status: AUTHOR-PROOF
+  statement: For each complete finite-type C presentation with all units retained, no complex points on the
+    kappa-open iff some kappa power belongs to the full incidence ideal.
+  source: Stacks Project tag 00FV; C0 reconstructed application
+  boundary: Does not prove incidence emptiness, universal sector coverage, or a literal cokernel vanishing
+    claim.
+  files:
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/contract.md
+- id: CAPPED_QUOTIENT
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  statement: R12-10/005 transports the complete supplied finite consumer by literal cap/mark-preserving quotient
+    isomorphisms.
+  premise: Explicit Bezout inverse, unit leading coefficient, fixed rational pivots, correct recurrence and
+    finite stopping bound; all generators supplied.
+  boundary: Retain high q, constant/resonant coordinates, canonical high lift, caps, tails, inverse-image and
+    nonlinear later equations. No emptiness/coverage assertion.
+  files:
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/review-source-compiler-and-caps.md
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/review-returned-lanes.md
+- id: NATIVE_SEARCH_DECODER
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  statement: At arbitrary supplied finite native supports, all Jacobian and collision coefficients compile
+    exactly and the full chart decoder retains every forbidden coefficient.
+  premise: Exact field, supports, units, complete mark list; explicit target scaling for J=1 and optional leading-open
+    restrictions.
+  boundary: The actual raw X1 compiler is not a completed H6 compiler. An empty restricted ansatz proves nothing
+    about omitted records.
+  files:
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/review-returned-lanes.md
+- id: ORIGINAL_DEGREE_ONE
+  status: OPEN
+  statement: For every original plane Keller pair, prove [C(x,y):C(P,Q)]=1.
+  boundary: Not a claim about the degree, freeness, etaleness or ramification of an auxiliary eigenfunction
+    cover.
+- id: DEGREE_ONE_FOUR_IDENTITIES
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  depends_on:
+  - ORIGINAL_DEGREE_ONE
+  statement: At original generic degree one, denominator divisors force x,y in C[P,Q]; injective target substitution
+    yields all four polynomial inverse identities.
+  source: R13/05 a6cede08440a6866ac2bd4dc5ed11027ed151336, independently reconstructed by C0
+  files:
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/contract.md
+- id: R14-C0-REPLAY
+  status: EXACT-COMPUTATION
+  statement: 'C0 suites: 58 validator regressions and 59 returned-lane checks, including exact X1 source imports
+    and the canonical high-lift/plane restriction controls.'
+  boundary: Finite checks only; no universal JC2 or accepted counterexample. Generic-degree certificate checking
+    is not implemented.
+  execution: FOCUSED_RUN_PASS; full gate and frozen-check registration pending. Worker-reported suites are
+    not relabelled as C0 execution.
+  files:
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/counterexample-validator/check_contract.py
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/counterexample-validator/validate.py
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/counterexample-validator/check_returned_lanes.py
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/counterexample-validator/check-results.json
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/counterexample-validator/returned-lanes-results.json
+  - research/general-pq-carry-20260911/r14/x1-exact-constructor/compiler/native.py
+  - research/general-pq-carry-20260911/r14/x1-exact-constructor/compiler/response.py
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/check_graph_schema.py
 candidate_bypass_edges:
-  - from: STABLE_LATTICE_BRIDGE
-    to: [H9_FULL_SOURCE, H10_ALL_STRATA]
-  - from: FORMAL_TO_RATIONAL_EIGENFUNCTION
-    via: SOL_NO_GLOBAL_EIGENFUNCTION
-    to: [H9_FULL_SOURCE, H10_ALL_STRATA]
-  - from: NONPROPERNESS_LINE
-    via: FABLE_LINE_IMPLIES_MU1
-    to: INVERSE_THEOREM
-
+- from: STABLE_LATTICE_BRIDGE
+  to:
+  - H9_FULL_SOURCE
+  - H10_ALL_STRATA
+- from: FORMAL_TO_RATIONAL_EIGENFUNCTION
+  via: SOL_NO_GLOBAL_EIGENFUNCTION
+  to:
+  - H9_FULL_SOURCE
+  - H10_ALL_STRATA
+- from: NONPROPERNESS_LINE
+  via: FABLE_LINE_IMPLIES_MU1
+  to: INVERSE_THEOREM
+- from: ORIGINAL_DEGREE_ONE
+  via: DEGREE_ONE_FOUR_IDENTITIES
+  to: INVERSE_THEOREM
 blocked_inferences:
-  - id: naive_place_identity
-    status: INVALID_WITHOUT_EXTRA_CANCELLATION
-    reason: Astra-B full-source counterexample; retain D_s and epsilon_s
-  - id: euler_bridge_derivative_closes_H10
-    status: INVALID
-    reason: derivative is the already-known moment recurrence
-  - id: fixed_V_polynomial_correction_terminates
-    status: INVALID
-    reason: exact Euler-orbit x-degree grows with iteration
-  - id: leading_key_radial_inequality_is_contradiction
-    status: INVALID
-    reason: it follows automatically from top-degree/power data
-  - id: support_contact_defect_alone_closes_H9
-    status: INVALID
-    reason: explicit descended non-Keller controls satisfy projected data while failing other Jacobian rows
-  - id: projected_image_elimination_before_contact
-    status: INVALID
-    reason: projected marked image can be nonclosed on zero strata
-  - id: reduced_fibre_reasoning_for_sourceclass
-    status: INVALID
-    reason: nilpotent calibration has source ideal (lambda^2)
-
+- id: naive_place_identity
+  status: INVALID_WITHOUT_EXTRA_CANCELLATION
+  reason: Astra-B full-source counterexample; retain D_s and epsilon_s
+- id: euler_bridge_derivative_closes_H10
+  status: INVALID
+  reason: derivative is the already-known moment recurrence
+- id: fixed_V_polynomial_correction_terminates
+  status: INVALID
+  reason: exact Euler-orbit x-degree grows with iteration
+- id: leading_key_radial_inequality_is_contradiction
+  status: INVALID
+  reason: it follows automatically from top-degree/power data
+- id: support_contact_defect_alone_closes_H9
+  status: INVALID
+  reason: explicit descended non-Keller controls satisfy projected data while failing other Jacobian rows
+- id: projected_image_elimination_before_contact
+  status: INVALID
+  reason: projected marked image can be nonclosed on zero strata
+- id: reduced_fibre_reasoning_for_sourceclass
+  status: INVALID
+  reason: nilpotent calibration has source ideal (lambda^2)
+  scope: Literal module/base-change claims only; not a prohibition on complete finite-type complex-point Nullstellensatz
+    arguments.
+- id: darboux_extractor_is_original_pair
+  status: NOT_ESTABLISHED
+  reason: No theorem puts every terminal P,Q in C[A,B/A] or identifies extractor A,B as their leading pair.
+- id: low_response_is_complete_reconstruction
+  status: INVALID
+  reason: 'Same-contact W_1=-8 control: omission retains defect but loses Jacobian row -12z.'
+- id: auxiliary_branch_is_original_degree
+  status: INVALID
+  reason: Eaux/L normalization is not the original source/target Keller extension.
+- id: plane_collision_implies_keller
+  status: INVALID
+  reason: The X2 equal-z plane has an exact collision and a nonconstant Jacobian.
 critical_paths:
   canonical:
-    - FRONTEND
-    - H6_U1
-    - RADIAL_BOUNDARY
-    - H9_FULL_SOURCE
-    - H10_ALL_STRATA
-    - INVERSE_THEOREM
-    - LEAN_FULL_JC2
+  - FRONTEND
+  - FAITHFUL_LEGACY_U1
+  - H6_U1
+  - COMPLETE_TERMINAL_COMPILER
+  - RADIAL_BOUNDARY
+  - H9_FULL_SOURCE
+  - H10_ALL_STRATA
+  - INVERSE_THEOREM
+  - LEAN_FULL_JC2
   stable_lattice_bypass:
-    - SOURCECLASS
-    - ASTRA_PLACE_REPAIR
-    - STABLE_LATTICE_BRIDGE
-    - H9_FULL_SOURCE
-    - H10_ALL_STRATA
-    - INVERSE_THEOREM
+  - SOURCECLASS
+  - ASTRA_PLACE_REPAIR
+  - STABLE_LATTICE_BRIDGE
+  - H9_FULL_SOURCE
+  - H10_ALL_STRATA
+  - INVERSE_THEOREM
   eigenfunction_bypass:
-    - KEY_SYSTEM
-    - FORMAL_TO_RATIONAL_EIGENFUNCTION
-    - SOL_NO_GLOBAL_EIGENFUNCTION
-    - INVERSE_THEOREM
+  - KEY_SYSTEM
+  - FORMAL_TO_RATIONAL_EIGENFUNCTION
+  - SOL_NO_GLOBAL_EIGENFUNCTION
+  - INVERSE_THEOREM
   line_bypass:
-    - NONPROPERNESS_LINE
-    - FABLE_LINE_IMPLIES_MU1
-    - INVERSE_THEOREM
-
+  - NONPROPERNESS_LINE
+  - FABLE_LINE_IMPLIES_MU1
+  - INVERSE_THEOREM
+  degree_one:
+  - ORIGINAL_DEGREE_ONE
+  - DEGREE_ONE_FOUR_IDENTITIES
+  - INVERSE_THEOREM
+  - LEAN_FULL_JC2
 formalization_policy:
   consume_only: exact_reviewed_scope
   author_proof_claims: explicit_interface_until_reviewed
   forbidden_shortcuts:
-    - hide_open_H9_or_H10_in_opaque_stronger_axiom
-    - replace_literal_ring_by_fraction_field_without_theorem
-    - discard_nilpotent_or_rank_drop_strata
-    - formalize_naive_place_identity
+  - hide_open_H9_or_H10_in_opaque_stronger_axiom
+  - replace_literal_ring_by_fraction_field_without_theorem
+  - discard_nilpotent_or_rank_drop_strata
+  - formalize_naive_place_identity
   terminal_requirement: sorry-free axiom-audited unrestricted JC2 with all four inverse identities
+  complex_point_scope: Full complex incidence emptiness is sufficient at finite type; preserve nilpotents whenever
+    the claimed theorem is integral/module/base-change. No blanket strengthening prerequisite.
+  F1_observed: '7ee2c1523a36671315bf3bae3175e45bae21d74a: closed Euler-potential identity only in inspected
+    diff; no kernel replay by C0.'
