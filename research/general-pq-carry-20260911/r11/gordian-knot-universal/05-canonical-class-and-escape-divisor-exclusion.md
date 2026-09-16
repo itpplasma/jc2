@@ -30,6 +30,12 @@ then
 ```
 kap(E) >= 0.                                                          (2)
 ```
+**Sharpening (see `08` Theorem 5.1).** At a dicritical escape divisor one has
+exactly `kap(E)=ord_E(F_Gamma(P,Q))-1`, so (2) is EQUIVALENT to
+`ord_E(F_Gamma(P,Q))>=1`, which is automatic. The force of (2) is therefore not
+that it is an extra constraint, but that it converts into the chart inequality
+`H>=R+1`, which is what Theorem 2.1 below consumes.
+
 *Proof.* `P` and `Q` are regular at the generic point of `E`, hence so are `dP`
 and `dQ` as sections of `Omega^1_Y(log)`-free part near that point; concretely,
 in local coordinates `(zeta,eps)` with `E={eps=0}`, `P=pbar(zeta)+eps P_1+...`

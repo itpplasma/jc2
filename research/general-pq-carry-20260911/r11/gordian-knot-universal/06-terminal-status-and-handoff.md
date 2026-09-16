@@ -41,6 +41,7 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 20 | **Escape-side first Newton step:** index arithmetic `r' \| j`, `d_{r'k}=d_0+h'k`, and the leading equation `sum_k c_k (a_*^{h'})^k=0` | `09` |
 | 21 | `nu(f)>=nu_1(f)` for the monomial truncation `nu_1`; the monomial exclusion does NOT propagate up the key-polynomial tower (exact fixture) | `09` |
 | 22 | **B16, `m0=0` sector:** R10-06's three-equation cover system with six marks collapses to ONE divisibility in TWO polynomials `(N,Cbar)`; all six marks and three of the four degrees become automatic; the fibre is overdetermined by exactly 3, uniformly in `d` | `10` |
+| 23 | Second B16 reduction: `N` is eliminated, the condition becomes `U \| (1+G+z)(1+G-z)` with `G=((z^2-1)^3/128)Cbar^2`, and the factorisation `U=U_+U_-` gives the extremal-abc shape `U_+S_+ - U_-S_- = 2z` | `10` |
 
 ## 3. What is REFUTED (do not retry)
 
@@ -142,6 +143,13 @@ degree `2d-2` with `N(1)=5/2` and `Cbar in C[z]` of degree `2d-4` have
 `(1-s)N^2+2sN-s`, for any `d>=5`. Overdetermined by exactly 3. Because the
 defect is only 3, no counting or degree argument can close it; the proof must
 use the structure of the divisibility. The `m0 != 0` sector is untouched here.
+
+**(B16 continuation).** `10` Remark 4.2 gives the Bezout shape
+`U_+ S_+ - U_- S_- = 2z` with both products of degree `4d-2`: the same
+extremal-abc structure that `04` Theorem 1.1 identified on the H9 side. Try the
+Mason-Stothers/Wronskian machinery there; the Wronskian is computed exactly,
+`W(1+G+z, 1+G-z) = 2[z G' - (1+G)]`, of degree exactly `4d-2` with leading
+coefficient `2(4d-3) lc(G)`, so it never vanishes and the machinery applies.
 
 **(H10).** By `04` Theorem 4.1 the H10 residual source must be supported on the
 escape divisors. Any H10 adjoint/separator built only from contact data
