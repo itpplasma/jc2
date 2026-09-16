@@ -38,13 +38,13 @@ zero('differential_dropped_factor',
 # Generic norm-preserving Euclidean step.
 A,C,M,q,R=S.symbols('A C M q R')
 Anew=A-q**2*C-2*q*R-q
-relation= A*C-(M**2+M-y)
+relation=A*C-(M**2+M-y)
 zero('generic_euclidean_norm_step',
      (C*Anew-(R**2+R-y)).subs(M,q*C+R)-relation.subs(M,q*C+R))
 
-# Discriminant form.
+# Discriminant form.  If norm0=0 then the displayed expression vanishes.
 zero('quadratic_form_discriminant',
-     (2*t+1)**2-4*U*B-(1+4*y)-4*norm0)
+     (2*t+1)**2-4*U*B-(1+4*y)+4*norm0)
 
 print({'status':'PASS','checks':len(checks),'names':checks,
        'scope':'uniform identities only; B16 emptiness not claimed'})
