@@ -27,3 +27,8 @@ inversion.
 The remote jobs will replay the generator and both verifiers in fresh Python
 processes, then run the X2 controls and a separate modular-rank script. A
 timeout or successful scheduler exit without a manifest is inconclusive.
+
+The local preflight replay passed under Python 3.14.7/SymPy 1.14.0. The
+standard-library modular scan returned ranks 2100 at `(lambda,mu)=(0,0)`,
+2123 at `(1,0)`, 2121 at `(0,1)`, and 2123 at `(1,1)` for each of
+`p=101,1009,32003`. These values are recorded as discovery diagnostics only.
