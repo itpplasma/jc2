@@ -1,10 +1,12 @@
 metadata:
-  version: r11-20260916
+  version: r11-plus-r12-06-20260916
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   controller_base: a193e0c5d630d84994d939c7e5daba4eb4915003
   integration_note: docs/r11-integration-20260916.md
   rule: presence_on_main_is_not_evidence_promotion
+  worker_addendum: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/03-pencil-accounting-and-route-audit.md
+  worker_base: 4e547206fa4cb54efb3dbe521851959da1bd8575
 
 nodes:
   FRONTEND:
@@ -65,11 +67,49 @@ nodes:
   NONPROPERNESS_LINE:
     status: OPEN
     source_candidate: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
-    statement: prove the Keller nonproperness set admits the special affine line required by the conditional degree-one criterion
+    statement: universal avoiding-line assertion; remains equivalent to JC2, not refuted unconditionally
+    obstruction: with S nonempty every component meets every affine line; polynomial parametrization cannot produce avoidance
+    audit: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/01-no-avoiding-line.md
   FABLE_LINE_IMPLIES_MU1:
     status: author_proof_review_candidate
     source: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
     statement: existence of the required avoiding line through a regular/unramified target implies degree one
+  KELLER_COMPONENTWISE_LINE_INCIDENCE:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/01-no-avoiding-line.md
+    checker: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/check_r12_nonproperness_line.py
+    quoted_inputs: [Jelonek_plane_polynomial_parametrization, Chau_no_A1_component]
+    statement: if S is nonempty then every component meets every affine line, and every embedded target A1
+    scope: conditional on nonempty S; not a Keller counterexample or unconditional negation of universal LINE
+  RETAINED_SHEET_PRODUCER:
+    status: OPEN
+    statement: for every plane Keller map construct a proper target value and a line with one common finite-return sheet at every puncture
+    source_candidate: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/02-retained-sheet-criterion.md
+  RETAINED_SHEET_IMPLIES_AUTOMORPHY:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/02-retained-sheet-criterion.md
+    checker: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/check_r12_nonproperness_line.py
+    quoted_inputs: [AMS_embedded_A1_straightening, Gwozdziewicz_injectivity_on_one_source_line]
+    statement: one proper inverse-line component, equivalently one common retained sheet, implies all four polynomial inverse identities
+    sufficient_bound: sum of actual fibre-cardinality losses on the line is strictly less than mu
+  CENTRAL_PENCIL_IRREDUCIBILITY:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/03-pencil-accounting-and-route-audit.md
+    quoted_inputs: [surface_compactification_resolution, Stein_factorization, generic_smoothness]
+    statement: a degree-one exceptional section over a transverse Keller base point forces generic central-pencil irreducibility
+    scope: generic members through a proper target value, not every special fibre
+  PENCIL_CERTIFICATE_PRODUCER:
+    status: OPEN
+    statement: universally construct a central pencil with generic loss at most mu or at most two Euler-exceptional directions, or a parallel pencil with at most one Euler-exceptional value
+    source_candidate: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/03-pencil-accounting-and-route-audit.md
+  PENCIL_EULER_AND_LOSS:
+    status: author_proof_review_candidate
+    depends_on: [RETAINED_SHEET_IMPLIES_AUTOMORPHY]
+    source: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/03-pencil-accounting-and-route-audit.md
+    checker: research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/check_r12_nonproperness_line.py
+    statement: overlap-corrected Euler identity, exact line loss, pencil certificate consumer and exceptional-direction budget
+    nonautomorphism_bounds: generic loss D0 is at least mu+1; r is at least 3; (r-2)*(D0-mu) is at least mu+1
+    scope: exact identities and conditional consumers; universal certificate existence remains open
   B16:
     status: OPEN
     statement: uniform emptiness of the actual fixed-source B16 fibres in both m0=0 and m0!=0 sectors
@@ -90,6 +130,13 @@ candidate_bypass_edges:
     to: [H9_FULL_SOURCE, H10_ALL_STRATA]
   - from: NONPROPERNESS_LINE
     via: FABLE_LINE_IMPLIES_MU1
+    to: INVERSE_THEOREM
+
+  - from: RETAINED_SHEET_PRODUCER
+    via: RETAINED_SHEET_IMPLIES_AUTOMORPHY
+    to: INVERSE_THEOREM
+  - from: PENCIL_CERTIFICATE_PRODUCER
+    via: PENCIL_EULER_AND_LOSS
     to: INVERSE_THEOREM
 
 blocked_inferences:
@@ -114,6 +161,22 @@ blocked_inferences:
   - id: reduced_fibre_reasoning_for_sourceclass
     status: INVALID
     reason: nilpotent calibration has source ideal (lambda^2)
+
+  - id: polynomial_parametrization_produces_avoiding_line
+    status: INVALID
+    reason: a missing affine line would restrict to a nonzero constant and force an affine-line component
+  - id: fable_21_one_place_affine_tangent_equivalence
+    status: INVALID
+    reason: one-place curves have only constant units; hyperbola has two places and an avoiding line
+  - id: fable_18_sum_full_components_without_overlap
+    status: INVALID_WITHOUT_DISJOINTNESS
+    reason: Euler loss must use disjoint strata or the explicit intersection-point correction
+  - id: common_monodromy_fixed_sheet_is_proper
+    status: INVALID
+    reason: an unramified missing finite-image puncture can have trivial monodromy; require finite return
+  - id: positive_pointwise_loss_gives_positive_Euler_average
+    status: INVALID
+    reason: Euler characteristic is not a positive measure; mu=3 D0=5 four special losses=3 is a scalar control
 
 critical_paths:
   canonical:
@@ -141,6 +204,15 @@ critical_paths:
     - FABLE_LINE_IMPLIES_MU1
     - INVERSE_THEOREM
 
+  retained_sheet_bypass:
+    - RETAINED_SHEET_PRODUCER
+    - RETAINED_SHEET_IMPLIES_AUTOMORPHY
+    - INVERSE_THEOREM
+  pencil_certificate_bypass:
+    - PENCIL_CERTIFICATE_PRODUCER
+    - PENCIL_EULER_AND_LOSS
+    - INVERSE_THEOREM
+
 formalization_policy:
   consume_only: exact_reviewed_scope
   author_proof_claims: explicit_interface_until_reviewed
@@ -149,4 +221,5 @@ formalization_policy:
     - replace_literal_ring_by_fraction_field_without_theorem
     - discard_nilpotent_or_rank_drop_strata
     - formalize_naive_place_identity
+    - hide_retained_sheet_or_pencil_certificate_existence_in_an_axiom
   terminal_requirement: sorry-free axiom-audited unrestricted JC2 with all four inverse identities

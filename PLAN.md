@@ -1,6 +1,8 @@
-# JC2 endgame dashboard — R11 integrated
+# JC2 endgame dashboard — R11 + R12-06 worker audit
 
 Updated 16 September 2026 after the R11 controller audit. The unrestricted plane Jacobian conjecture is **OPEN**. `main` now preserves the R9/R10 research history plus all audited R11 packets with provenance-safe names. Merge presence is not evidence promotion.
+
+R12-06 adds a branch-local nonproperness-line audit at controller base `4e547206fa4cb54efb3dbe521851959da1bd8575`. The new written deductions remain AUTHOR PROOF pending independent review; this worker does not mark its packet integrated on `main`.
 
 ## Terminal theorem
 
@@ -62,11 +64,23 @@ Highest-value routes now are:
 
 ### Independent bypasses / checkpoints
 
-- Keller-specific nonproperness set theorem strong enough to produce the Fable LINE condition;
+- a common retained inverse sheet on one target line, or a sufficient low-loss/pencil certificate; do not seek avoidance from polynomial parametrization while retaining nonempty nonproperness;
 - escape-divisor elimination or arithmetic ramification bounds (`mu<=2` would be decisive in the relevant framework);
 - a well-founded key/Newton descent invariant that defeats Euler-orbit degree growth rather than ignoring it;
 - global Euler-characteristic/pencil control including atypical corrections;
 - B16 fixed-source emptiness after the existing Pell/triangular reductions.
+
+## R12-06 nonproperness-line checkpoint
+
+Packet: `research/general-pq-carry-20260911/r12/06-keller-nonproperness-line/`.
+
+The complete written deductions are in notes 01-03. With the quoted Jelonek/Chau inputs, every component of a nonempty Keller nonproperness set meets EVERY affine line (indeed every embedded target `A1`). The universal LINE statement is still equivalent to JC2; no Keller counterexample is asserted. Fable 21 Section 3's proposed one-place/tangent characterization is invalid.
+
+The replacement consumer needs only one proper component of an inverse line, equivalently one common finite-return sheet at all punctures. It uses the explicitly quoted AMS and Gwozdziewicz one-source-line theorem. The exact formula is `chi(Phi^(-1)(L))=mu-D(L)`, with `D(L)` the sum of ACTUAL fibre-cardinality losses. Thus `D(L)<mu` suffices. A central pencil with generic `D0<=mu`, or at most two Euler-exceptional directions, also suffices. Under a hypothetical nonautomorphism, `D0>=mu+1`, `r>=3` and `(r-2)*(D0-mu)>=mu+1`.
+
+Two structural repairs are complete at AUTHOR-PROOF level: generic central-pencil irreducibility follows from a degree-one exceptional section and Stein factorization; the global Euler identity must include intersection-point corrections between nonproperness components. Neither constructs the required retained sheet. The exact open arrows are `RETAINED_SHEET_PRODUCER` and `PENCIL_CERTIFICATE_PRODUCER`. H9/H10 and the terminal inverse theorem are unchanged.
+
+The exact regression checker passes 230683 assertions, including independent implicit/parametric intersection calculations, finite-set and monodromy controls, ramification/Euler identities and all four inverse identities on automorphism fixtures. This is not independent proof review. The byte-identical controller gate was attempted on the unchanged baseline graph and fails before checker discovery because its loader expects a node list while the compact graph contains a mapping. See packet `04-verification.md`; no global gate PASS or frozen evidence promotion is claimed.
 
 ## Resumed R10 source-class checkpoint
 
