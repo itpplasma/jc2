@@ -68,6 +68,8 @@ Highest-value routes now are:
 - global Euler-characteristic/pencil control including atypical corrections;
 - B16 fixed-source emptiness after the existing Pell/triangular reductions.
 
+**R12-09 worker checkpoint (16 September, `worker/r12-09-euler-pencil-20260916`):** AUTHOR PROOF packet at `research/general-pq-carry-20260911/r12/09-euler-pencil/`. Exact stratified sheet-loss accounting repairs the overlapping-component sum; every ordinary radial correction is an explicit nonnegative tangency/contact/lost-point sum and `C_rad=2*Sigma-d+1`, where d is geometric degree. Generic radial irreducibility is supplied by base-point sections. A small-bifurcation consumer proves automorphy if some linear combination has at most one atypical value or nonnegative generic Euler characteristic. Local sheet/contact monodromy and canonical marks are computed, not assumed to attach independently. The remaining GLOBAL attachment/exclusion theorem is OPEN; neither H9 nor H10 is promoted. Exact regression checker: 337 assertions PASS. Independent review and full repository gate/freeze are pending; the upstream gate loader still assumes the former list-shaped graph, whereas the integrated graph has dictionary-shaped nodes (see packet `03-audit-and-validation.md`).
+
 ## Resumed R10 source-class checkpoint
 
 The resumed source-class packet is now on `main`. It supplies a literal-ring Bézout/source-class construction and 539 exact symbolic assertions across its recorded checks. The calibration ideal `(lambda^2)` shows that nilpotent/nonreduced structure is real, so any universal saturation theorem must retain it. This is framework progress, not H9 closure.

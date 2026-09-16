@@ -70,6 +70,31 @@ nodes:
     status: author_proof_review_candidate
     source: research/general-pq-carry-20260911/r11/gordian-knot-universal-fable/21-one-missing-line-suffices.md
     statement: existence of the required avoiding line through a regular/unramified target implies degree one
+  R12_EULER_PENCIL_ACCOUNTING:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/09-euler-pencil/01-exact-euler-corrections.md
+    checker: research/general-pq-carry-20260911/r12/09-euler-pencil/check_euler_pencil.py
+    statement: stratified sheet loss and explicit nonnegative ordinary radial corrections; C_rad=2*Sigma-d+1 with d the geometric degree; generic radial irreducibility
+    scope: all complex plane Keller maps; ordinary (1,1) radial pencil based outside the nonproperness set; no general weighted-pencil promotion
+    local_refinement: zeta_z=sum_branch w_i*m_branch-w(z)>=0; sheet cardinality is constant on the smooth locus of the reduced nonproperness set
+    evidence: 337 exact regression assertions; universal proofs require independent review; full repository gate not certified
+  R12_MARKED_CONTACT_MONODROMY:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/09-euler-pencil/02-marked-monodromy-and-controls.md
+    checker: research/general-pq-carry-20260911/r12/09-euler-pencil/check_euler_pencil.py
+    statement: local punctured binomial contact block has virtual Euler character regular(C_e) tensor augmentation(C_k), with canonical boundary order e-1
+    scope: smooth target-boundary cyclic local model; no automatic injection or independent attachment into global H1
+  R12_SMALL_BIFURCATION_CONSUMER:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/09-euler-pencil/01-exact-euler-corrections.md
+    depends_on: [R12_EULER_PENCIL_ACCOUNTING]
+    quoted_inputs: [Abhyankar_Moh_Suzuki, Gwozdziewicz_injectivity_on_one_line]
+    statement: an A1 component of any affine-line preimage, or one linear combination with at most one atypical value or nonnegative generic Euler characteristic, implies polynomial automorphy
+  R12_GLOBAL_PENCIL_EXCLUSION:
+    status: OPEN
+    depends_on: [R12_EULER_PENCIL_ACCOUNTING, R12_MARKED_CONTACT_MONODROMY]
+    statement: force the small-bifurcation consumer or exclude global attachment of the positive contact blocks on a Keller compactification with source exactly A2
+    forbidden_substitute: positivity alone; 2*Sigma-C_rad=d-1 is an identity, not an independent degree bound
   B16:
     status: OPEN
     statement: uniform emptiness of the actual fixed-source B16 fibres in both m0=0 and m0!=0 sectors
@@ -90,6 +115,9 @@ candidate_bypass_edges:
     to: [H9_FULL_SOURCE, H10_ALL_STRATA]
   - from: NONPROPERNESS_LINE
     via: FABLE_LINE_IMPLIES_MU1
+    to: INVERSE_THEOREM
+  - from: R12_GLOBAL_PENCIL_EXCLUSION
+    via: R12_SMALL_BIFURCATION_CONSUMER
     to: INVERSE_THEOREM
 
 blocked_inferences:
@@ -114,6 +142,15 @@ blocked_inferences:
   - id: reduced_fibre_reasoning_for_sourceclass
     status: INVALID
     reason: nilpotent calibration has source ideal (lambda^2)
+  - id: sum_euler_over_overlapping_nonproperness_components
+    status: INVALID_WITHOUT_INTERSECTION_CORRECTION
+    reason: R12-09 retains signed normalization epsilon_z and nonnegative contact zeta_z separately
+  - id: submersion_has_nonnegative_generic_euler
+    status: INVALID
+    reason: f=x+x^2*y^2 is a submersion with generic Euler characteristic -1 and infinity jump 2; it has no Keller mate
+  - id: local_monodromy_blocks_attach_independently
+    status: UNPROVED
+    reason: the computed virtual local character does not provide an injection into global fibre cohomology
 
 critical_paths:
   canonical:
@@ -139,6 +176,12 @@ critical_paths:
   line_bypass:
     - NONPROPERNESS_LINE
     - FABLE_LINE_IMPLIES_MU1
+    - INVERSE_THEOREM
+  euler_pencil_bypass:
+    - R12_EULER_PENCIL_ACCOUNTING
+    - R12_MARKED_CONTACT_MONODROMY
+    - R12_GLOBAL_PENCIL_EXCLUSION
+    - R12_SMALL_BIFURCATION_CONSUMER
     - INVERSE_THEOREM
 
 formalization_policy:
