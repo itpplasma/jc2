@@ -60,6 +60,57 @@ atypical fibres have larger Euler characteristic, giving `C>=0`; our fibration i
 not proper and that heuristic is not a proof. Determining the sign of `C` is a
 concrete, self-contained question and is the content of this route.
 
+## 2b. An exact Euler-characteristic accounting of `mu` by `S_Phi`
+
+This is independent of sections 1-2 and uses only that `Phi` is a degree-`mu`
+covering over the complement of its non-properness set.
+
+**Theorem 2b.1.** Let `S_Phi = union_Gamma Gamma` be the non-properness set,
+`lambda_Gamma := mu - #Phi^{-1}(gamma)` the sheet loss at a general
+`gamma in Gamma`, and
+```
+D_Gamma := sum_{gamma_i in Gamma} [ (mu - lambda_Gamma) - #Phi^{-1}(gamma_i) ] >= 0,
+```
+the finite sum over the points of `Gamma` where the fibre is smaller than
+general. Then
+```
+mu = 1 + sum_Gamma [ lambda_Gamma chi(Gamma) + D_Gamma ].                (5)
+```
+
+*Proof.* `Phi` is proper over `C^2 \ S_Phi` and etale, hence a degree-`mu`
+covering there, so `chi(Phi^{-1}(C^2 \ S_Phi)) = mu * chi(C^2 \ S_Phi)`. Euler
+characteristic is additive for complex algebraic varieties, so
+`chi(C^2 \ S_Phi) = 1 - chi(S_Phi)` and
+`1 = chi(C^2) = mu(1 - chi(S_Phi)) + chi(Phi^{-1}(S_Phi))`. Splitting each
+`Gamma` into the dense open set where the fibre has its general cardinality
+`mu-lambda_Gamma` (over which `Phi` is a covering) and the finitely many
+remaining points gives
+`chi(Phi^{-1}(Gamma)) = (mu-lambda_Gamma) chi(Gamma) - D_Gamma`. Substituting and
+cancelling `mu sum chi(Gamma)` yields (5). QED
+
+**Corollary 2b.2.** If `S_Phi = empty` then `mu=1`: the identity reproves
+`04` Theorem 5.1.4 in one line. For a counterexample,
+`sum_Gamma [lambda_Gamma chi(Gamma) + D_Gamma] = mu-1 >= 1`, so at least one
+component of `S_Phi` has `lambda_Gamma chi(Gamma) + D_Gamma >= 1`.
+
+**Corollary 2b.3.** Every affine curve has `chi <= 1`, with `chi(Gamma)=1`
+exactly when its normalisation is `A^1` and all its singularities are unibranch,
+i.e. exactly when `Gamma` is the injective image of a polynomial map
+`A^1 -> C^2`. So (5) gives
+```
+mu - 1 <= sum_Gamma ( lambda_Gamma + D_Gamma ),                          (6)
+```
+and the components that can contribute positively are exactly the
+one-place-at-infinity rational ones. This is a sharpening of the C-uniruledness
+of `S_Phi` in the direction this programme needs, and it is proved here without
+citing Jelonek (compare `08` Theorem 2.1, which supplies the purity).
+
+**Non-claim.** (5) does NOT force some `chi(Gamma)=1`, because the `D_Gamma`
+term can carry the whole deficit on its own. Establishing `D_Gamma=0`, i.e. that
+the fibre cardinality is constant along each component of `S_Phi`, would force
+`sum lambda_Gamma chi(Gamma) = mu-1 >= 1` and hence a component with
+`chi(Gamma)=1`; that is a concrete sub-target.
+
 ## 3. Why (2) is worth having
 
 `R10-05` note 14 gives the criterion `Diff(P,Q)=0`, an integral-different
@@ -90,4 +141,7 @@ handle it opens is the sign of `C` in (4).
 `check_r11_euler_criterion.py`: verifies `chi(X_c)=0` for the automorphism
 fixtures by explicitly parametrising the fibre as `C^*`; verifies the arithmetic
 `chi = -B_fin - r_f = -sum e_E d_E` on symbolic divisor data; and verifies (3),(4)
-as an identity in the symbols `mu, Sigma, C`.
+as an identity in the symbols `mu, Sigma, C`; and verifies (5) as an identity in
+the symbols `mu, lambda_Gamma, chi(Gamma), D_Gamma` together with the additivity
+step, plus the bound `chi <= 1` for affine curves on explicit examples
+(`A^1`, `C^*`, the cuspidal cubic, a nodal cubic).
