@@ -226,3 +226,70 @@ is untouched.
 Theorem 2.1 (`P2` and `P3` are identities) for a general even `L`; the
 identities (10)-(13); the `kappa` identities (14)-(18); Theorem 5.1's identity
 (20) symbolically and numerically; and the degree count of Corollary 2.4.
+
+## 7. Triangular elimination: the sector is an explicit system in `q` alone
+
+Write `u = sum_{i=0}^{2d-1} u_i y^i`, `cpoly = sum_{i=0}^{d-2} c_i y^i`, and let
+`P` be the left side of (9) minus its right side, `deg_y P = 4d-2`.
+
+**Theorem 7.1 (pivot formula).** For `1 <= k <= 2d-1`, the coefficient of
+`y^{4d-2-k}` in `P` is a polynomial of degree ONE in `u_{2d-1-k}`, with leading
+coefficient
+```
+pi_k = -(1/b) [ 6 + lambda (32d - 8k - 24) ].                         (21)
+```
+(For `k=0` the coefficient is quadratic in `u_{2d-1}`, and is the automatic
+relation `theta^2=d/3` of Corollary 2.5.)
+
+*Proof.* In `3 ell^2` the only contribution containing `u_{2d-1-k}` comes from
+`2 e_{2d-1} e_{2d-1-k}` with `e_j := [y^j] ell`, and
+`e_{2d-1-k} = ([y^{2d-1-k}] y^3 cpoly^2/2) - 2 u_{2d-1-k}`, giving
+`-12 e_{2d-1} u_{2d-1-k}`. In `-8 u (u-1+y u_y)` put `g:=u-1+y u_y`, so
+`g_i=(1+i)u_i` for `i>=1` and `g_0=0`; the terms of `[y^{4d-2-k}](u g)`
+containing `u_{2d-1-k}` are `u_{2d-1} g_{2d-1-k} + u_{2d-1-k} g_{2d-1}
+= (4d-k) u_{2d-1} u_{2d-1-k}`, giving `-8(4d-k) u_{2d-1} u_{2d-1-k}`. With the
+marks `e_{2d-1}=(1/2-2 lambda)/b` and `u_{2d-1}=lambda/b`,
+```
+pi_k = -12(1/2-2 lambda)/b - 8(4d-k) lambda/b
+     = -(1/b)[6 - 24 lambda + 32 d lambda - 8 k lambda],
+```
+which is (21). A term `u_{2d-1-k}^2` would need `2(2d-1-k)=4d-2-k`, i.e. `k=0`.
+QED
+
+**Theorem 7.2 (the pivots never vanish).** For every integer `d>=2`, every
+`k` with `0 <= k <= 2d-1`, and either branch `theta=+-sqrt(d/3)`, `pi_k != 0`.
+
+*Proof.* `pi_k=0` iff `6 + lambda(32d-8k-24)=0`. With
+`lambda=1/[4(2 theta+1)]` this is `8d - 2k + 12 theta = 0`, i.e.
+```
+k = 4d + 6 theta = 4d +- 2 sqrt(3d).                                  (22)
+```
+Both values exceed `2d-1`: for the smaller one,
+`4d - 2 sqrt(3d) > 2d-1` iff `2d+1 > 2 sqrt(3d)` iff `(2d+1)^2 > 12d` iff
+`4d^2-8d+1 > 0`, which holds for every integer `d>=2` (at `d=2` the left side is
+`1`, and it is increasing for `d>=1`). Hence no admissible `k` solves (22). QED
+
+**Corollary 7.3 (elimination).** For every `d>=2` the coefficients
+`u_{2d-2}, u_{2d-3}, ..., u_0` are successively and UNIQUELY determined, by
+solving the coefficient of `y^{4d-2-k}` for `k=1,2,...,2d-1` in turn, as explicit
+rational expressions in `c_0,...,c_{d-2}` (the pivots (21) being the only
+denominators). Consequently:
+
+> **The `m0=0` sector is equivalent to an explicit system of `2d+1` polynomial
+> equations in the `d-2` free coefficients `c_0,...,c_{d-3}` of `q`**, namely
+> the `2d-1` remaining coefficient equations (those of `y^j`, `0<=j<=2d-2`)
+> together with the two marks `u_0=1` and `u_1=-3`, which the elimination has
+> already determined. It is overdetermined by `d+3`, in agreement with
+> Corollary 2.4.
+
+All of `A` (i.e. `u`), `ell`, `v`, `L`, `V`, `M`, `N`, `U`, `T` are eliminated;
+only `q` remains, and the number of unknowns drops from `3d-1` to `d-2`.
+
+**Remark 7.4 (what is now executable, and what is not).** For each fixed `d` the
+elimination is a finite, purely triangular computation requiring no Groebner
+basis: `2d-1` successive linear solves. It produces the `2d+1` equations in
+`d-2` unknowns explicitly. What is NOT supplied here is a uniform-in-`d`
+emptiness proof for that final system; that is the remaining research content of
+the sector, and this lane does not claim it. But the reduction is uniform: the
+pivots are given in closed form by (21) and are proved nonzero for all `d>=2`,
+so the elimination itself never breaks down, on either branch, at any degree.

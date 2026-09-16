@@ -179,6 +179,52 @@ xi2 = sp.Symbol('xi2'); b2 = xi2**2
 report(sp.simplify((1/(2*b2) - 2*lam2/b2) - (sp.Rational(1, 2) - 2*lam2)/b2) == 0,
        'P9d lc(ell)=(1/2-2 lambda)/b is forced by lc(cpoly)=1/xi and lc(u)=lambda/b')
 
+# ---- P10: Theorems 7.1-7.3, the triangular elimination ----------------------
+def elim_test(dv):
+    th = sp.Symbol('th'); lam = 1/(4*(2*th + 1))
+    xi = (dv + th)/(2*(2*dv - 1)); bb = xi**2
+    us = sp.symbols('u0:%d' % (2*dv)); cs = sp.symbols('c0:%d' % (dv - 1))
+    uu = sum(us[i]*y**i for i in range(2*dv))
+    cp = sum(cs[i]*y**i for i in range(dv - 1))
+    el = sp.expand(y**3*cp**2/2 - 2*uu + 1)
+    Pp = sp.Poly(sp.expand(3*(el**2 - 1 - 4*y)
+                           - 8*uu*(uu - 1 + y*sp.diff(uu, y))), y)
+    subs0 = {us[2*dv - 1]: lam/bb, cs[dv - 2]: 1/xi}
+    ok = True
+    for k in range(1, 2*dv):
+        tgt = us[2*dv - 1 - k]
+        coef = sp.expand(Pp.coeff_monomial(y**(4*dv - 2 - k)))
+        ok = ok and sp.simplify(sp.expand(sp.diff(coef, tgt, 2))) == 0   # linear
+        lin = sp.simplify(sp.together(sp.diff(coef, tgt).subs(subs0)))
+        pred = -(1/bb)*(6 + lam*(32*dv - 8*k - 24))
+        ok = ok and sp.simplify(sp.together(lin - pred)) == 0
+    return ok
+
+report(all(elim_test(dv) for dv in (5, 6)),
+       'P10a Theorem 7.1: the y^(4d-2-k) coefficient is LINEAR in u_(2d-1-k) '
+       'with pivot -(1/b)[6+lambda(32d-8k-24)], verified at d=5,6 for all k')
+
+# Theorem 7.2: pivots never vanish
+thv = sp.Symbol('thv'); dv_ = sp.Symbol('dv_'); kv = sp.Symbol('kv')
+lam_ = 1/(4*(2*thv + 1))
+zero_cond = sp.numer(sp.together(6 + lam_*(32*dv_ - 8*kv - 24)))
+kroots = sp.solve(zero_cond, kv)
+report(len(kroots) == 1 and sp.simplify(kroots[0] - (4*dv_ + 6*thv)) == 0,
+       'P10b Theorem 7.2: pi_k = 0 iff k = 4d + 6 theta')
+ok10c = True
+for dvv in range(2, 60):
+    for sg in (1, -1):
+        kb = 4*dvv + 6*sg*sp.sqrt(sp.Rational(dvv, 3))
+        ok10c = ok10c and not (0 <= sp.N(kb) <= 2*dvv - 1)
+report(ok10c, 'P10c no admissible k solves it, d=2..59, both branches')
+ok10d = all(4*dvv**2 - 8*dvv + 1 > 0 for dvv in range(2, 2000))
+report(ok10d, 'P10d the uniform inequality 4d^2-8d+1>0 holds for d>=2 '
+              '(checked to 1999; it is increasing, so it holds for all d>=2)')
+ok10e = all((2*dvv - 1) + 2 == 2*dvv + 1 and (2*dvv + 1) - (dvv - 2) == dvv + 3
+            for dvv in range(5, 30))
+report(ok10e, 'P10e Corollary 7.3 count: 2d+1 equations in d-2 unknowns, '
+              'overdetermined by d+3, matching Corollary 2.4')
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact regressions for R11-10; B16 is NOT proved, no stratum is '
       'excluded, the m0!=0 sector is untouched; claims W1 and W2 are withdrawn.')
