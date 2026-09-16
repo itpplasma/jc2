@@ -125,6 +125,11 @@ chi(generic leaf of Q^m/P^n) = -Sigma <= 0, zero iff automorphism   (`18` Thm 1.
 => JC2 <=> the generic fibre of Q^m/P^n has Euler characteristic ZERO
 mu = 1 + 2 Sigma - C,   C := sum_{atypical c} (chi(X_c) - chi_gen)  (`18` (4))
    the SIGN of C is not determined in this lane; it is the open handle
+Sigma = sum_Gamma w_Gamma lambda_Gamma (degree-weighted sheet loss)  (`18` 2c.1)
+=> with m=n=1:  chi(generic level set of Q/P) = - sum_Gamma (deg Gamma) lambda_Gamma
+=> JC2 <=> the generic level set of Q/P has Euler characteristic ZERO  (`18` 2c.2)
+mu = 1 + sum_Gamma [ lambda_Gamma chi(Gamma) + D_Gamma ],  D_Gamma >= 0 (`18` 2b.1)
+   chi(Gamma) <= 1, equality iff Gamma is the injective image of A^1
 ```
 
 ## G. Refuted, with the reason  (`02`, `04`, `07`, `08`, `09`, `10`)

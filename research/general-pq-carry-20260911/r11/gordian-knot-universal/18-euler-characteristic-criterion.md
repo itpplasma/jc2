@@ -111,6 +111,50 @@ the fibre cardinality is constant along each component of `S_Phi`, would force
 `sum lambda_Gamma chi(Gamma) = mu-1 >= 1` and hence a component with
 `chi(Gamma)=1`; that is a concrete sub-target.
 
+## 2c. The escape weight IS the degree-weighted sheet loss, and the `(1,1)` form
+
+**Theorem 2c.1.** With `w_Gamma := w_max(F_Gamma)` the `(m,n)`-weighted degree of
+the reduced equation of `Gamma` (`08` Lemma 3.1), and `lambda_Gamma` the sheet
+loss,
+```
+Sigma = sum_Gamma w_Gamma lambda_Gamma,   hence
+chi(generic fibre of Q^m/P^n) = - sum_Gamma w_Gamma lambda_Gamma.        (7)
+```
+*Proof.* `Sigma = sum_{escape E} e_E d_E`, and `08` Corollary 3.2 gives
+`d_E = deg(Phi|_E) w_Gamma` for `E` mapping onto `Gamma`; grouping the escape
+divisors by their image and using the sheet-loss identity
+`sum_{E -> Gamma} e_E deg(Phi|_E) = lambda_Gamma` (`08` Theorem 4.1) gives (7). QED
+
+**Corollary 2c.2 (the criterion in its simplest form).** Take `m=n=1`, which is
+admissible (`gcd(1,1)=1`; the Euler lift is `V=P partial_P + Q partial_Q`, its
+zeros are `Phi^{-1}(0,0)` with eigenvalues `(1,1)`, the orbits are the punctured
+lines through the origin, and the dicritical over a base point is the ordinary
+blow-up with `ord(P)=ord(Q)=1`, `d=1`). Then `w_Gamma = deg Gamma`, the ordinary
+degree of the curve, and
+```
+chi( generic level set of Q/P ) = - sum_Gamma (deg Gamma) lambda_Gamma.   (8)
+```
+Therefore
+```
+JC2  <=>  for every polynomial Keller pair, after a generic target translation,
+          the generic level set of  Q/P  has Euler characteristic ZERO.      (9)
+```
+No weights, no corner data, no chart: one rational function and one topological
+invariant. For an automorphism the level set is `C^*` and `chi=0`; for a
+counterexample `chi` is strictly negative and its absolute value is the
+degree-weighted total sheet loss of `S_Phi`.
+
+**Remark 2c.3.** (7) also shows how `Sigma` depends on `(m,n)`: only through the
+weighted degrees `w_Gamma`, since `lambda_Gamma` is independent of `(m,n)`.
+Combining (7) with (5) gives, for every coprime `(m,n)`,
+```
+C^{(m,n)} = 2 sum_Gamma w_Gamma lambda_Gamma - sum_Gamma lambda_Gamma chi(Gamma)
+            - sum_Gamma D_Gamma,                                          (10)
+```
+so the atypical correction `C` is FORCED to grow linearly with the weights. That
+is consistent (the generic fibre itself degenerates as the weights grow) and is
+recorded so that no one mistakes the growth for a contradiction.
+
 ## 3. Why (2) is worth having
 
 `R10-05` note 14 gives the criterion `Diff(P,Q)=0`, an integral-different
@@ -144,4 +188,5 @@ fixtures by explicitly parametrising the fibre as `C^*`; verifies the arithmetic
 as an identity in the symbols `mu, Sigma, C`; and verifies (5) as an identity in
 the symbols `mu, lambda_Gamma, chi(Gamma), D_Gamma` together with the additivity
 step, plus the bound `chi <= 1` for affine curves on explicit examples
-(`A^1`, `C^*`, the cuspidal cubic, a nodal cubic).
+(`A^1`, `C^*`, the cuspidal cubic, a nodal cubic); and verifies (7),(8) as
+identities in symbolic divisor data with `d_E = deg(Phi|_E) w_Gamma`.
