@@ -1,37 +1,33 @@
 # Frozen R12-04 predictions: finite algebraization is not rational descent
 
 2026-09-16. AUTHOR DERIVATION / experiment predictions, independent review pending.
-These predictions are frozen before the standalone regression checker is executed. Exploratory exact algebra has already selected the fixtures below; that selection is not described as a blind test.
+Controls A/B and the universal prediction were committed before the first standalone regression execution. Their fixtures were selected by exploratory exact algebra, not a blind experiment. The first execution passed 188 assertions. The later Control C below is frozen before its additional checker execution.
 
 ## Universal prediction
 
-In the terminal cover completion C(z)((tau)), tau=t^-1, let V=-(tau/D)partial_tau+N with N strictly raising tau order, V(r)=r, V(zeta)=0, r=R0 tau^-D(1+O(tau)), zeta=psi+O(tau), and psi nonconstant. Predict that residue identifies the ENTIRE completed V-constant field with C(z), that this constant field is finite algebraic over C(zeta), and that the uniquely normalized eigenfunction Yhat=tau^H+O(tau^(H+1)) is algebraic over the original source field. With g=gcd(H,D), H0=H/g, D0=D/g and M(S,T) the minimal polynomial of R0^H0 over C(psi), the explicit equation is
+In C(z)((tau)), let V=-(tau/D)partial_tau+N with N strictly raising tau order, V(r)=r, V(zeta)=0, r=R0*tau^-D*(1+O(tau)), and zeta=psi+O(tau), psi nonconstant. Predict that residue identifies the entire completed V-constant field with C(z), a finite algebraic extension of C(zeta). For g=gcd(H,D), H0=H/g, D0=D/g, and M(S,T) the minimal polynomial of R0^H0 over C(psi), the uniquely normalized eigenfunction obeys
 
-    M(zeta, r^H0 * Yhat^D0)=0.
+    M(zeta, r^H0*Yhat^D0)=0.
 
-This is a finite-algebraization theorem, NOT a rational-globalization theorem. Under Sol's closed-constant-field input L^V=C(zeta), predict that M stays irreducible over L, so its degree is an actual lower bound for the extension needed by the normalized eigenfunction.
+This predicts finite algebraization, NOT rational descent. Under Sol's L^V=C(zeta), predict that M stays irreducible over L and gives a genuine extension-degree lower bound.
 
-## Control A: a small exact rational-mate control
+## Control A: exact rational-mate control
 
-Take m=2,n=3,E=D=H=1,R=6 and
+Take m=2,n=3,E=D=H=1,R=6,
 
-    h=z^2+2, k=z^3+3z,
-    3h'k-2hk'=-12,
+    h=z^2+2, k=z^3+3z, 3h'k-2hk'=-12,
     P=y^-2*h(x*y^6), Q=y^-3*k(x*y^6), kappa=12.
 
-Q is polynomial but P has the forbidden monomial 2*y^-2. After P -> P-1, the lifted V is polynomial, its original source key is polynomial, and the normalized terminal eigenfunction is algebraic but not rational. Predict its exact polynomial equation
+Q is polynomial; P has exactly one forbidden Laurent monomial, 2*y^-2. After P -> P-1, V, the key, and every formal correction term are source polynomials, but Yhat is algebraic nonrational. Predict
 
-    ((P-1)^3-Q^2)*Y^6 - 3*(P-1)*Y^2 - 2 = 0.
+    ((P-1)^3-Q^2)*Yhat^6-3*(P-1)*Yhat^2-2=0,
+    Yhat(0,y)=y*(1-y^2/2)^(-1/2).
 
-At x=0 its normalized branch is
+This is NOT a complete polynomial Keller counterexample. In addition to P's pole, Q has a nonreduced zero fibre and its gradient vanishes along y=0; the full source frame is not polynomial and unimodular.
 
-    Y=y*(1-y^2/2)^(-1/2),
+## Control B: degree-gcd-three source envelope
 
-which is not rational. This proves a failure of algebraicity/polynomial-Euler-field/termwise-polynomial-correction alone, not a counterexample to the COMPLETE polynomial Keller hypothesis.
-
-## Control B: a degree-gcd-three source-envelope control
-
-Take m=2,n=3,E=D=3,H=1,R=16 and
+Take m=2,n=3,E=D=3,H=1,R=16,
 
     h=z^6+z^4+(5/8)z^2+3/32,
     k=z^9+(3/2)z^7+(21/16)z^5+(35/64)z^3+(63/512)z.
@@ -42,37 +38,61 @@ Predict
     k^2-h^3=-27*(16z^4+13z^2+8)/262144,
     kappa=567/8192.
 
-Set P=y^-6*h(x*y^16), Q=y^-9*k(x*y^16), then translate P -> P-1. The top rectangle data are U=3,V=45, gcd(U,V)=3. Q is polynomial; P violates polynomial descent in exactly one Laurent monomial, (3/32)y^-6. Upper rectangle bounds, pure top rows and a strict upper-successor inequality survive, but the actual H6 starting-corner and complete U1/source-incidence hypotheses are NOT claimed.
+Set P=y^-6*h(x*y^16), Q=y^-9*k(x*y^16), then translate P -> P-1. The upper rectangle data are U=3,V=45, gcd(U,V)=3. The only forbidden Laurent monomial of P is (3/32)y^-6. Q is polynomial but its gradient has the common factor y^6. The actual H6 starting-corner and complete U1/source-incidence hypotheses are NOT claimed.
 
-Predict J(P-1,Q)=kappa exactly. Since Q is polynomial, partial_P is polynomial, and
+Predict
 
-    V_1 = (16/3)x partial_x - (1/3)y partial_y - 2 partial_P
+    J(P-1,Q)=kappa,
+    V_1=(16/3)x*partial_x-(1/3)y*partial_y-2*partial_P,
+    K=-6*Q_x/kappa.
 
-is polynomial even though the other frame derivation is not polynomial. Its key is K=6Q_x/kappa, a nonzero polynomial strictly below y at the terminal place.
+Sign history: the first prediction commit displayed a positive key sign and immediately corrected it in brackets before checker execution. The negative sign above is the corrected prediction and is independently tested from K=A/c-y, V_y=-A.
 
-[Sign to be checked independently: K=A/c-y with V_y=-A gives K=-6Q_x/kappa, because partial_P(y)=-Q_x/kappa and V_1(y)=-y/3+2Q_x/kappa. The checker must reject the positive sign in the preceding displayed prediction; retain this deliberately explicit sign audit rather than silently accepting a remembered formula.]
+For f_0=1, predict Yhat=sum_j f_j(z)tau^(1+6j), with
 
-For L=6 and f_0=1, predict the normalized series Yhat=sum_j f_j(z)tau^(1+6j), with
+    f_j=(9*k*f'_(j-1)+(1+6(j-1))*k'*f_(j-1))/(j*kappa).
 
-    f_j = (9*k*f'_(j-1)+(1+6(j-1))*k'*f_(j-1))/(j*kappa).
+Every term is an original source polynomial under z=x*y^16,tau=y, and deg_z f_j=8j. Predict
 
-Every term becomes an original source polynomial under z=x*y^16,tau=y, and deg_z f_j=8j. At z=0,
+    Yhat(0,y)=y*(1-(32/3)y^6)^(-1/6).
 
-    Yhat=y*(1-(32/3)y^6)^(-1/6).
-
-Predict its exact algebraic relation R((P-1)Y^6, ((P-1)^3-Q^2)Y^18)=0, where
+The exact algebraic equation is R((P-1)Yhat^6,((P-1)^3-Q^2)Yhat^18)=0, where
 
     R(U,V)=2579890176 U^2+684913065984 U V-57316896 U
            -576460752303423488 V^3+415615395299328 V^2
            -37456183296 V+964467.
 
-The relation follows by eliminating w from
+Independent oracle: eliminate w from U=w^3+w^2+(5/8)w+3/32 and V=27*(16w^2+13w+8)/262144.
 
-    U=w^3+w^2+(5/8)w+3/32,
-    V=27*(16w^2+13w+8)/262144.
+## Control C: exact degree-three nonrationality AFTER deck descent
 
-## Standalone checker obligations
+Additional predictions, frozen after the first 188-assertion run but before testing this control. Use the same h,k as Control A and take D=1,H=2,R=7,kappa=6:
 
-Independently differentiate original source P,Q; verify Wronskians, source constants, top/support inventory, potential/key signs, first formal rows, the algebraic equations, and the nonrational specialization. Check exact polynomial gcds for the passport rather than relying on numerical roots. Check source-polynomial membership of correction terms separately from membership of P itself. Include a genuine polynomial Keller automorphism control whose normalized negative eigenfunction is rational when the non-Galois terminal passport is absent.
+    P=x^2*y^6+2/y, Q=x^3*y^9+3*x*y^2.
 
-A finite PASS validates these definitions and the accompanying written proofs at their stated scopes; it does not close H9, H10, rational globalization or JC2.
+Translate P -> P-1. Predict the full constant Jacobian 6, polynomial V, polynomial key K=-Q_x/6, and one forbidden P monomial 2/y. Again the Q gradient is degenerate on y=0, so this is not the complete marked system.
+
+On x=z*t^7,y=t^-2, the deck involution is (z,tau)->(-z,-tau). Predict that the normalized formal eigenfunction Yhat=tau^2+lower is deck invariant, that EVERY correction is an original source polynomial, and that
+
+    ((P-1)^3-Q^2)*Yhat^3-3*(P-1)*Yhat-2=0
+
+is its irreducible cubic over C(x,y).
+
+For f_0=1, the correction recurrence is
+
+    f_j=(3*k*f'_(j-1)+(2+2(j-1))*k'*f_(j-1))/(12*j),
+    Yhat=sum_j f_j(z)*tau^(2+2j), deg_z f_j=2j.
+
+Independent irreducibility oracle: in the birational source coordinates Z=x*y^3,u=1/y, set p=Z^2+2u,q=Z^3+3Zu. The shifted inverse coordinate Zhat solves Zhat^3-3(p-1)Zhat+2q=0. With v=Zhat-Z this becomes
+
+    v^3+3Z*v^2+(3-6u)*v+3Z=0.
+
+Its coefficient of u is -6v, coprime to the constant-in-u term over C(Z)[v], giving irreducibility as a primitive linear polynomial in u. Also Yhat=2/(p-1-Zhat^2) and Zhat=q*Yhat/((p-1)*Yhat+1), so the two extensions have the same degree three.
+
+Warning: Yhat(0,y)=y/(1-y/2) is rational in this control. A one-line specialization test would miss the cubic obstruction; use the irreducibility proof.
+
+## Checker obligations and scope
+
+Independently differentiate original source P,Q; check complete constant Jacobians, Wronskians, exact passport gcds, support inventories, both frame components, key signs, formal rows and eliminated algebraic equations. Check correction-term polynomiality separately from P polynomiality. Include a genuine polynomial Keller automorphism allowing a rational negative eigenfunction when the mixed terminal passport is absent, and a two-Laurent-end control retaining finite branching.
+
+Finite PASS results validate these exact identities and the accompanying proofs at their stated scopes. They do not close H9, H10, rational globalization or JC2. No independent referee review or full repository gate is claimed.
