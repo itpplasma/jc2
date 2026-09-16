@@ -215,7 +215,7 @@ nodes:
 
 - id: H10_ALL_STRATA
   status: OPEN
-  depends_on: [H9_FULL_SOURCE]
+  depends_on: [H9_FULL_SOURCE, COMPLETE_TERMINAL_COMPILER]
   statement: Legacy route only: prove full source nonmembership on every reached stratum.
   warning: Fraction-field span, reduced fibres and finite prefixes are insufficient.
 
