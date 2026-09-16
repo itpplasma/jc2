@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Exact algebra regressions for R12-12 notes 07-08."""
 from math import gcd
-from sympy import Rational, diff, expand, symbols
+from sympy import Rational, diff, expand, simplify, symbols
 
 z = symbols("z")
 checks = 0
 
 def ck(c, msg):
     global checks
-    if not c:
+    if not bool(c):
         raise AssertionError(msg)
     checks += 1
 
@@ -27,11 +27,9 @@ for a in range(2, 7):
                 f = a * b - a - b
                 ck(d - g * f == c, f"d-gf=c for {(a,b,g,c)}")
                 ck(1 <= eps, f"positive source excess {(a,b,g,c)}")
-                # First-source drop is eps and lies below the cancelled degree.
                 ck(g * a * b - d == eps, "drop identity")
 
 # Direct sourced ODE and local multiplicity model.
-# Choose rho=(z-r)^m and delta=rho^f*(z-r); then the residual Y is linear.
 r = Rational(2, 3)
 for a, b, g, c, m in [
     (2, 3, 2, 5, 2),
@@ -45,19 +43,17 @@ for a, b, g, c, m in [
     rho = (z-r) ** m
     n = f*m + 1
     delta = (z-r) ** n
-    # LHS of the first-source equation is necessarily a scalar times rho^(b(a-1)).
     lhs = expand(d * diff(rho**a, z) * delta - g*a * rho**a * diff(delta, z))
     target = rho ** (b * (a-1))
-    ratio = expand(lhs / target)
-    ck(not getattr(ratio, "has", lambda *_: False)(z), "source ODE ratio constant")
+    ratio = simplify(lhs / target)
+    ck(not ratio.has(z), "source ODE ratio constant")
     ck(n == f*m+1, "Frobenius local order")
-    # Reduced equation after delta=rho^f Y.
     Y = z-r
     red = expand(c*diff(rho,z)*Y - g*rho*diff(Y,z))
-    ratio2 = expand(red/rho)
-    ck(not getattr(ratio2, "has", lambda *_: False)(z), "reduced ODE ratio constant")
-    ck(expand(ratio-ratio2*a) == 0 or ratio != 0,
-       "nonzero sourced models")
+    ratio2 = simplify(red/rho)
+    ck(not ratio2.has(z), "reduced ODE ratio constant")
+    zck(ratio-ratio2*a, "full and reduced source constants agree")
+    ck(ratio != 0, "nonzero sourced model")
 
 # Squarefree residual contact: the known (2,3) Wronskian contact is an exact
 # resonance instance of (c-g)rho'S-g rho S'=constant.
@@ -70,8 +66,7 @@ zck(diff((c-g)*diff(rho,z)*S-g*rho*diff(S,z), z),
 ck(expand((c-g)*diff(rho,z)*S-g*rho*diff(S,z)) == -3,
    "known residual contact constant")
 
-# Nonresonant degree arithmetic: if g does not divide eps*E, total local
-# multiplicity fE+s can fit fE+1 only for s=1.
+# Nonresonant degree arithmetic.
 for a,b,g,c,E in [
     (2,3,3,7,2),
     (2,5,4,9,3),
