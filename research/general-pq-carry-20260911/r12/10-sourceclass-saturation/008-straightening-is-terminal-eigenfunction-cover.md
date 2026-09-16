@@ -123,18 +123,20 @@ As a function-field cover, adjoining `t` to `C(x,y)` gives the cyclic
          +xi^-R*(A(t)-A(xi*t))*t^-R.                  (16)
 
 This is an exact substitution.  If `A` has a term `a_L t^L` with `L>R` and
-`xi^L != xi^R`, then the second summand in (16) contains
+`xi^L != 1`, then the second summand in (16) contains
 
     xi^-R*a_L*(1-xi^L)*t^(L-R),                       (17)
 
-which has positive t-degree.  Hence the deck element moves the selected
+which has positive t-degree.  Hence that deck element moves the selected
 `t=infinity,z=finite` terminal valuation to a different boundary branch.  It
 is therefore invalid to apply local uniqueness of (12) at one completion and
 conclude that every source-deck element fixes that local series.
 
 This is the completion-level form of the deck/endpoint warning recorded in the
-R10/R11 packets.  The high polynomial centre is not decorative: it is exactly
-what makes the terminal place fail to be stable under the naive deck action.
+R10/R11 packets.  The high polynomial centre is not decorative: a centre term
+whose exponent is nontrivial modulo H can make the terminal place fail to be
+stable under the corresponding deck element.  Terms with exponent divisible
+by H do not produce this particular movement and are not discarded.
 
 Even on a chart where the selected valuation is deck-stable, local deck
 invariance would only put `Yhat` in the corresponding **completed** fixed
