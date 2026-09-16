@@ -134,3 +134,13 @@ R11 has now persisted two new exact author-level structures: the global Lie/key 
 2. substitute the global Euler-potential residue formula into the `I_1'=-kappa C_0` equation, retaining every homogeneous moment constant and exact inverse-source mark, to test whether H10 compatibility forces `K=0` or exhibits a concrete surviving marked mode;
 3. in parallel, sharpen the H9 leading-`x` theorem with the audited H6 arithmetic: if `d_K=deg_x K` and `d_T=gcd(U,V)`, prove the exact consequence `alpha=U/d_T | d_K+1`, and in the audited `alpha>1` or active-gcd `g>1` sector identify the top key coefficient as a pure power of `y`;
 4. if the residue-key implication fails, record the falsifier immediately and PIVOT to the stable-lattice/different construction rather than weakening the terminal target.
+
+## CHUNK 5 — 2026-09-16
+
+**PIVOT**
+
+Current `main` was refreshed and remains `a193e0c5d630d84994d939c7e5daba4eb4915003`. The stable-lattice/different sibling R10-05 is unchanged at `8bc1e5d294c2a5d99c8fbdee27087d495df1e282`; the integral marked-complex sibling R10-11 is unchanged at `832c69c44016b8dd9f7c87c61f93cd26e6827d24`. No newer sibling result supersedes the present pivot.
+
+The bridge-only H9→H10 smash has been rigorously neutralized in `06a-euler-moment-bridge-no-go.md`: differentiating the Euler-potential residue representation reproduces the already-known moment derivative identity exactly, so the bridge supplies no independent scalar equation and does not imply `K=0` without additional integral/descent/incidence information.
+
+**Next executable mathematical target:** Route C. Work on `K_0=C(P)`, `q=Q`, `L=C(x,y)`, `delta=partial_Q=d/dq`. Reconstruct the exact local algebra of the normalization `N` over `K_0[q]` and prove the sharp placewise statement: at a finite height-one place with tame ramification index `e`, `delta` has pole order `e-1` on a uniformizer and the local different length is exactly `e-1`. Then exploit the globally polynomial identities `delta(x)=-P_y/kappa`, `delta(y)=P_x/kappa` and the H9 complete infinity data to determine whether a finite `delta`-stable full-rank lattice can be extracted from the polynomial source algebra. The first decisive fork is to prove either (a) all finite ramification is incompatible with global polynomial `delta` plus the H9 terminal boundary structure, or (b) a concrete rational-mate/local model showing why that implication fails, in which case preserve the falsifier and invent the next place-preserving mechanism.
