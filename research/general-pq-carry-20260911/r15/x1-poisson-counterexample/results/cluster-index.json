@@ -60,6 +60,24 @@
       "elapsed": "00:00:04",
       "result_root": "results/cluster-a2286b12/replay",
       "command": "python3 scripts/check_fixed_q.py; python3 scripts/check_bilinear_certificate.py; python3 scripts/check_unbounded_claims.py; python3 scripts/check_native.py; python3 scripts/special_fibre.py"
+    },
+    {
+      "job": "2791770",
+      "kind": "fixed-F-linear-cap16",
+      "state": "RUNNING_AT_LAUNCH",
+      "array": "0-2",
+      "result_root": "/home/ert/r15-x1-ert-runs-0099c242/linear-cap16",
+      "command": "python3 scripts/fixed_f_linear.py --n N --q-cap 16 --r-cap 16",
+      "source": "0099c242"
+    },
+    {
+      "job": "2791767",
+      "kind": "fixed-F-linear-cap20",
+      "state": "RUNNING_AT_LAUNCH",
+      "array": "0-2",
+      "result_root": "/home/ert/r15-x1-ert-runs-0099c242/linear-cap20",
+      "command": "python3 scripts/fixed_f_linear.py --n N --q-cap 20 --r-cap 20",
+      "source": "0099c242"
     }
   ],
   "digest_policy": "Every retrieved root contains SHA256SUMS; check_cluster_results.py verifies path-independent local hashes and replays all cap-12 left-kernel identities."

@@ -48,6 +48,15 @@ Laurent obstruction are also imported as author-proof checkpoints from the
 occupied R15-X1 branch. They narrow the remaining search to genuinely
 two-sided mixed coordinates; they do not close the unrestricted producer.
 
+## Larger queued campaign
+
+Following the bounded cap-12 replay, arrays 2791770 (cap 16) and 2791767
+(cap 20) were submitted from the immutable 0099c242 stage. Each array has
+tasks n=2,4,6 and all five fixed-F families, with one CPU, 16 GB RAM and a
+four-hour wall limit per task. Their outputs are not yet part of the sealed
+result roots; the index records their launch roots. They are a search for a
+stable symbolic left-kernel pattern, not an unrestricted proof.
+
 ## Evidence boundary and next pivot
 
 The current positive information is a structural obstruction on B_n:
