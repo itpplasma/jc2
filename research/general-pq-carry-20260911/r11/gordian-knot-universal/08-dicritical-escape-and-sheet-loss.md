@@ -202,6 +202,48 @@ chart data of the ESCAPE side to the single global integer `mu`. It says the
 enemy chart is quantitatively close to the boundary between the two regimes:
 `H-R` is between `1` and `mu-1`, while the H9 contacts have `R-H>=m+n`.
 
+## 6. The y-budget in closed form, and a forced positive lower bound
+
+Identity (6) of `03` simplifies completely after the free target translation.
+
+**Theorem 6.1.** For all `(a,b)` outside a proper closed subset of `C^2` (namely
+outside `S_Phi`, outside the image of the line `{y=0}`, and outside the finitely
+many values where the two restricted polynomials below acquire a common factor),
+with `R=(Q-b)^m/(P-a)^n`:
+```
+d_y + sum_{E at infinity, dicritical} ord_E(y) * d_E = 0,             (8)
+d_y = max( m * deg_x Q(x,0),  n * deg_x P(x,0) )  >= m >= 1.          (9)
+```
+In particular `sum_E ord_E(y) d_E = -d_y <= -m < 0`: at least one dicritical
+divisor at infinity has `ord_E(y)<0`, and the positive contributions of the H9
+contacts (which have `ord_E(y)=H>=1`) must be outweighed by them.
+
+*Proof.* In `03` (6) the base-point terms are `w_zeta(y)=ord_{E_zeta}(y)`, which
+vanish as soon as `y(zeta) != 0` for every `zeta in Phi^{-1}(a,b)`, i.e. as soon
+as `(a,b)` avoids the curve `Phi({y=0})`. For `d_y`: the restriction of `R` to
+`{y=0}` is `(Q(x,0)-b)^m/(P(x,0)-a)^n`, whose numerator and denominator are
+coprime for `(a,b)` outside a proper closed set, so its degree as a map
+`P^1 -> P^1` is `max(m deg_x Q(x,0), n deg_x P(x,0))`. Finally, if
+`deg_x P(x,0)=deg_x Q(x,0)=0` then `P(x,0)` and `Q(x,0)` are constants, so
+`P_x(x,0)=Q_x(x,0)=0` and `J(P,Q)(x,0)=0`, contradicting `J(P,Q)=kappa in C^*`
+— the same step as `05` Theorem 2.1. Hence the maximum in (9) is at least
+`min(m,n)=m`. QED
+
+**Remark 6.2 (why (ESC) is a purely GLOBAL problem).** Collecting this lane:
+the local row system at an escape divisor is solvable at every order (`07`
+Proposition 4.1); its rows `nu<=kap(E)` merely restate
+`ord_E(F_Gamma(P,Q))=kap(E)+1` (Theorem 5.1); the divisorial budgets (3), (6),
+(8) are all consistent; and the initial forms `in(P)=pbar`, `in(Q)=qbar` at an
+escape divisor are automatically algebraically dependent (both are functions on
+`E ~ P^1`), so the leading Jacobian degenerates for free. **Every local and
+every first-order global invariant computed in this lane is consistent with an
+escape divisor.** The exclusion must therefore come from the interaction of the
+chart with the FINITE SUPPORT of `P` and `Q` in the original coordinates — which
+is exactly the mechanism that makes `05` Theorem 2.1 work in the monomial case,
+and exactly the mechanism of the R10-03 corner/Newton descent on the contact
+side. This is the clearest available statement of what a proof of (ESC) must
+look like.
+
 ## First gap
 
 Unchanged and now sharpened: exclude a divisor `E` at infinity with

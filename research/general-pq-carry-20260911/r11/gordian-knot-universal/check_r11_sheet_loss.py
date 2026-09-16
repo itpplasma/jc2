@@ -125,5 +125,18 @@ for e_ in range(1, 6):
 report(ok7, 'P7 Theorem 5.1: the chart Jacobian has order exactly e_E-1 along E, '
             'with leading coefficient e*rhobar *v != 0')
 
+# P8: Theorem 6.1 -- if P(x,0) and Q(x,0) are both constant then J(P,Q)(x,0)=0
+x2, y2 = sp.symbols('x2 y2')
+ok8 = True
+for P_ in [x2*y2 + y2**3, 5 + y2*(x2**4 - 3), y2**2*x2**7 + 2*y2]:
+    for Q_ in [y2*x2**2 + 7*y2**5, 1 + y2*(x2 + x2**3)]:
+        J_ = sp.expand(sp.diff(P_, x2)*sp.diff(Q_, y2)
+                       - sp.diff(P_, y2)*sp.diff(Q_, x2))
+        const_P = not sp.expand(P_.subs(y2, 0)).has(x2)
+        const_Q = not sp.expand(Q_.subs(y2, 0)).has(x2)
+        ok8 = ok8 and const_P and const_Q and sp.simplify(J_.subs(y2, 0)) == 0
+report(ok8, 'P8 Theorem 6.1: P(x,0),Q(x,0) both constant forces J(P,Q)(x,0)=0, '
+            'so max(deg_x P(x,0), deg_x Q(x,0)) >= 1 for a Keller pair')
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact regressions for R11-08; no H9/H10/JC2 claim.')
