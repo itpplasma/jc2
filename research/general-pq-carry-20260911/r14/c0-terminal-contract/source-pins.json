@@ -1,28 +1,116 @@
 {
   "date": "2026-09-16",
-  "method": "authorized GitHub connector; shell git ls-remote failed DNS with exit 128",
-  "local_checkout": false,
-  "owner": "GPT-6 Astra Pro / R14-C0",
+  "owner": "GPT-6 Astra Pro / R14-C0 independent referee",
   "write_branch": "worker/r14-c0-terminal-contract-20260916",
-  "refs": {
-    "paper_main": {"repository":"itpplasma/jc2","branch":"main","baseline":"4e547206fa4cb54efb3dbe521851959da1bd8575","initial_observed":"4e547206fa4cb54efb3dbe521851959da1bd8575","later_observed":"88df95a7f703675c31be71a02058e1f9b0e0a06b","change":"PLAN HC1 status only; preserved during reconciliation"},
-    "R13": {"repository":"itpplasma/jc2","branch":"worker/r13-terminal-resonance-saturation-20260916","baseline":"a6cede08440a6866ac2bd4dc5ed11027ed151336","observed":"a6cede08440a6866ac2bd4dc5ed11027ed151336"},
-    "Controller": {"repository":"itpplasma/jc2","branch":"worker/r12-ctl-synthesis-20260916","baseline":"d77dd5c4638d062010febbe115fa059e395c4d66","observed":"d77dd5c4638d062010febbe115fa059e395c4d66"},
-    "R12_10": {"repository":"itpplasma/jc2","branch":"worker/r12-10-sourceclass-saturation-20260916","baseline":"77955a81d1269d752611007f0d39abe10940103c","observed":"77955a81d1269d752611007f0d39abe10940103c"},
-    "R12_05": {"repository":"itpplasma/jc2","branch":"worker/r12-05-review-sol-no-global-eigenfunction-20260916","baseline":"5145e27f1709dce3d523189c653d9203278d06d1","observed":"5145e27f1709dce3d523189c653d9203278d06d1"},
-    "R12_16": {"repository":"itpplasma/jc2","branch":"worker/r12-16-review-fable-terminal-20260916","baseline":"8ebfe9fddc3cb791c36da6b4cd575f7fbfea636e","observed":"8ebfe9fddc3cb791c36da6b4cd575f7fbfea636e"},
-    "formal_main": {"repository":"itpplasma/jc2-formal","branch":"main","baseline":"1a369aa47dcd3270f496d16025b0e36d42fc7483","observed":"2403f7acc3a658696180fa8eca3340cf5c613ec8","scope":"metadata, not a full current formal-main audit"},
-    "F03": {"repository":"itpplasma/jc2-formal","branch":"worker/r12-f03-counterexample-coverage-20260916","baseline":"1095bb2d6b5a44c3f4cf9bc2da58a3b0e011cd4b","observed":"1095bb2d6b5a44c3f4cf9bc2da58a3b0e011cd4b"},
-    "F1": {"repository":"itpplasma/jc2-formal","branch":"worker/r14-f1-native-coverage-20260916","observed":"7ee2c1523a36671315bf3bae3175e45bae21d74a","review":"exact diff inspected: closed Euler-potential identity; no preparation/coverage constructor added; no kernel replay"}
+  "retrieval": "Authorized GitHub connector after shell git DNS failure, exit 128; no checkout/worktree.",
+  "baseline_refs": {
+    "paper_main": {
+      "repository": "itpplasma/jc2",
+      "branch": "main",
+      "baseline": "4e547206fa4cb54efb3dbe521851959da1bd8575"
+    },
+    "R13": {
+      "repository": "itpplasma/jc2",
+      "branch": "worker/r13-terminal-resonance-saturation-20260916",
+      "baseline": "a6cede08440a6866ac2bd4dc5ed11027ed151336"
+    },
+    "Controller": {
+      "repository": "itpplasma/jc2",
+      "branch": "worker/r12-ctl-synthesis-20260916",
+      "baseline": "d77dd5c4638d062010febbe115fa059e395c4d66"
+    },
+    "R12_10": {
+      "repository": "itpplasma/jc2",
+      "branch": "worker/r12-10-sourceclass-saturation-20260916",
+      "baseline": "77955a81d1269d752611007f0d39abe10940103c"
+    },
+    "R12_05": {
+      "repository": "itpplasma/jc2",
+      "branch": "worker/r12-05-review-sol-no-global-eigenfunction-20260916",
+      "baseline": "5145e27f1709dce3d523189c653d9203278d06d1"
+    },
+    "R12_16": {
+      "repository": "itpplasma/jc2",
+      "branch": "worker/r12-16-review-fable-terminal-20260916",
+      "baseline": "8ebfe9fddc3cb791c36da6b4cd575f7fbfea636e"
+    },
+    "formal_main": {
+      "repository": "itpplasma/jc2-formal",
+      "branch": "main",
+      "baseline": "1a369aa47dcd3270f496d16025b0e36d42fc7483"
+    },
+    "F03": {
+      "repository": "itpplasma/jc2-formal",
+      "branch": "worker/r12-f03-counterexample-coverage-20260916",
+      "baseline": "1095bb2d6b5a44c3f4cf9bc2da58a3b0e011cd4b"
+    }
   },
-  "r14_paper": {
-    "P1": {"branch":"worker/r14-p1-complex-completion-20260916","integrated":"60faeab5340054f366b2720240c8aac09d37d621","later_observed":"60faeab5340054f366b2720240c8aac09d37d621","tree":"0bfb38f0635f553495c6168fe2c9cafe031b6524"},
-    "P2": {"branch":"worker/r14-p2-native-multichart-20260916","integrated":"d5e954034f8b80d7ea14e88ea962428ab876e804","later_observed":"f6176582959f98af00eb45a2a3be2e765b3fa282","tree":"79071dcb4b9380d6bb959b001a135adceb40d09f","later_review":"summary read: original generic-source principal parts/Brieskorn candidates; not yet independently checked"},
-    "X1": {"branch":"worker/r14-x1-exact-constructor-20260916","integrated":"0a30b67dedfc14a4693a735e9e3bb09c83c3ce8e","later_observed":"d0ee708e578ef963c3f1d3625a84df4c7a64df63","tree":"83c1201ec3d2acc00db8fabcc9897f846c73fb2e","later_review":"summary read: bounded two-parameter degree72 source exclusion; next review target"},
-    "X2": {"branch":"worker/r14-x2-plane-construction-20260916","integrated":"24b28cbd85589cc7ae31f0901f1b82f6fe9f10fe","later_observed":"a4a52d98d2058675f488e89827dcbbd79e2d388f","tree":"55aa7dba2eebedf1f15ccd5ed3d4c1a72088c302","later_review":"summary read: sufficient surface-bracket construction; next review target"},
-    "HC1": {"branch":"worker/r14-hc1-exact-elimination-20260916","observed":"07deba323919acf49ada59ebc2785e294080aa57","scope":"metadata only, external ownership and main PLAN status preserved; not commissioned by C0"}
+  "baseline_observation": "R13, Controller, R12_10, R12_05, R12_16 and F03 were observed at exactly their baselines. Initial paper main also matched.",
+  "paper_main_reconciliation": {
+    "intermediate": "88df95a7f703675c31be71a02058e1f9b0e0a06b",
+    "current": "2918f53dd669cb0c0dabb99a2375e3bd8958d2f0",
+    "change": "Only main PLAN HC1 status changed; preserved verbatim."
   },
-  "history_preserving_integration_commit": "2b74d00e505423e4e8545b05da40ccf83ef45a42",
-  "external_foundation": {"title":"Hilbert Nullstellensatz","tag":"00FV","url":"https://stacks.math.columbia.edu/tag/00FV","read_date":"2026-09-16"},
-  "evidence_rule":"Imported directories and reported worker executions are not blanket review, local replay or Gate-F promotion. New C0 proofs require a different reviewer."
+  "formal_observations": {
+    "main_initial": "2403f7acc3a658696180fa8eca3340cf5c613ec8",
+    "main_later": "a21047b0ed5ee92231308771366e28cbe196f37e",
+    "F1_branch": "worker/r14-f1-native-coverage-20260916",
+    "F1_historical_commit": "7ee2c1523a36671315bf3bae3175e45bae21d74a",
+    "scope": "Only historical F1 Euler-identity diff inspected. Later formal main is metadata only; last matching-ref query returned no r14 branches. No full current audit, deletion inference or kernel replay."
+  },
+  "r14_integrated_review_cutoff": {
+    "P1": {
+      "branch": "worker/r14-p1-complex-completion-20260916",
+      "initial_integrated": "60faeab5340054f366b2720240c8aac09d37d621",
+      "current_integrated": "47883e8100dfb765a3f5799d71ea57018c9d0a67",
+      "tree": "80f71f9867ca9b1c9e970031ca72818a86dea2e5"
+    },
+    "P2": {
+      "branch": "worker/r14-p2-native-multichart-20260916",
+      "initial_integrated": "d5e954034f8b80d7ea14e88ea962428ab876e804",
+      "current_integrated": "f6176582959f98af00eb45a2a3be2e765b3fa282",
+      "tree": "218f89aacf09c3369c6a1195d7eb48c4cbddae50"
+    },
+    "X1": {
+      "branch": "worker/r14-x1-exact-constructor-20260916",
+      "initial_integrated": "0a30b67dedfc14a4693a735e9e3bb09c83c3ce8e",
+      "current_integrated": "d0ee708e578ef963c3f1d3625a84df4c7a64df63",
+      "tree": "d5f9a10e4db0a7b70aec239c316f274a279da1ab"
+    },
+    "X2": {
+      "branch": "worker/r14-x2-plane-construction-20260916",
+      "initial_integrated": "24b28cbd85589cc7ae31f0901f1b82f6fe9f10fe",
+      "current_integrated": "a4a52d98d2058675f488e89827dcbbd79e2d388f",
+      "tree": "f673d103916210907f308279c3d5a564934e1011"
+    }
+  },
+  "HC1": {
+    "branch": "worker/r14-hc1-exact-elimination-20260916",
+    "initial_observed": "07deba323919acf49ada59ebc2785e294080aa57",
+    "later_observed": "90d6a6ee02a6c31e7edfdaae216076705be4d583",
+    "scope": "Metadata and main PLAN only; no C0 commission, execution, review or packet import."
+  },
+  "C0_checkpoints": [
+    "36107c52df794a17c7b6d05197ebfa52c9bda4b3",
+    "246592e63ba701f1f606a7f2a8d70f447c3c29d2",
+    "2b74d00e505423e4e8545b05da40ccf83ef45a42",
+    "f617e22845dddced3aad2f8b8d110f9ca4402ff8",
+    "e3670dbfef9ea540c9a934ffc85ed64a13237116"
+  ],
+  "foundations": [
+    {
+      "tag": "00FV",
+      "url": "https://stacks.math.columbia.edu/tag/00FV"
+    },
+    {
+      "tag": "02LQ",
+      "url": "https://stacks.math.columbia.edu/tag/02LQ"
+    },
+    {
+      "tag": "01XB",
+      "url": "https://stacks.math.columbia.edu/tag/01XB"
+    }
+  ],
+  "integration_method": "Exact disjoint worker subtrees; preserve every worker head and current main as merge parents. Controller PLAN/graph retain corrected scopes and main HC1 text. No force/main/sibling push or claimed local git merge.",
+  "evidence_rule": "See theorem-ledger.yaml and scoped review reports. Imported presence, independent scoped review, new AUTHOR-PROOF, worker execution, C0 replay, freeze and Gate F are separate; no blanket promotion."
 }

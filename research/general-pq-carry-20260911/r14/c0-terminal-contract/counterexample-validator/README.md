@@ -1,13 +1,20 @@
-# Exact C0 witness validator
+# C0 exact native and surface validators
 
-Run the regressions with `python3 check_contract.py` (tested with Python 3.13.5 and SymPy 1.14.0). Actual result: 58 PASS, 0 FAIL. This is a bounded checker of the stated controls, NOT a proof of universal JC2. Source/mark/cap arguments are in ../contract.md and ../review-source-compiler-and-caps.md.
+Current replay: Python 3.13.5, SymPy 1.14.0. Run, from this directory:
 
-Run a submitted witness with `python3 validate.py candidate.json`. Exit 0 is reserved for an actually verified polynomial Keller collision. REJECTED or UNVERIFIED returns exit 2. No submitted candidate has passed.
+    python3 check_contract.py
+    python3 check_returned_lanes.py
+    python3 check_native_chains.py
+    python3 check_surface_constructor.py
 
-Input has exactly five fields: field, P, Q, kappa, witness. A polynomial is a list of objects with `powers: [i,j]` (nonnegative integers) and `coefficient`. Rational coefficients are integers or strings such as `"3/2"`; floats and expression strings are forbidden. Duplicate monomials must be combined by the submitter.
+Actual current exit statuses are all 0; assertion counts are 58, 59, 4332, 57. These are finite tests, not a universal proof. The arbitrary-Q sparse-family proof is in ../review-native-chain-extension.md. Current hashes and the repaired zero-input failure are in current-replay-execution.json. Earlier execution manifests describe the earlier commit snapshots; validate.py was subsequently repaired to use symbolic zero for an empty polynomial.
 
-For QQ, use `"field": {"type":"QQ"}`. For Q[a]/(f), use `"field": {"type":"number_field","minimal_polynomial":["-2","0","1"]}` for f=a^2-2. The polynomial must be monic and irreducible over QQ. Coefficients may be rational vectors in ascending powers of a; `["0","1"]` denotes a. The same field contains the coefficients, kappa and both points. No numerical root approximation is used or needed.
+`python3 validate.py candidate.json` checks native polynomial lists and an exact collision. Top-level fields: field, P, Q, kappa, witness. Each polynomial term has powers [i,j] with nonnegative integers and an exact coefficient; duplicate monomials, floats and expression strings are rejected. QQ uses {"type":"QQ"}; a number field uses, for example, {"type":"number_field","minimal_polynomial":["-2","0","1"]}. Its monic defining polynomial must be irreducible. Rational integers/strings or ascending coefficient vectors specify exact field elements. A witness is {"type":"collision","points":[[x0,y0],[x1,y1]]}.
 
-A collision witness is `{"type":"collision","points":[[x0,y0],[x1,y1]]}`. The two points must be distinct in the exact field and both coordinate images must coincide. First evaluator: manual rational-vector field reduction, sparse coefficient convolution and termwise evaluation. Second evaluator: symbolic differentiation/substitution and independent polynomial remainder over QQ. Both must agree, and the Jacobian must be the specified nonzero constant.
+Evaluator one uses manual Fraction field reduction, sparse native Jacobian convolution and term evaluation. Evaluator two uses symbolic differentiation/substitution and independent QQ-polynomial remainders. Both must agree, the Jacobian must be the specified NONZERO CONSTANT polynomial, and the two points must be distinct with identical images. Exit 0 is reserved for a verified terminal collision. A generic-degree claim returns UNVERIFIED (exit 2): that admissible mathematical certificate route is not implemented and requires separate exact elimination review.
 
-A generic-degree certificate is an admissible mathematical alternative but is NOT implemented in this executable. It returns UNVERIFIED and must receive a separate exact elimination/field-degree review. A bare degree integer or failed inverse search is never accepted. Unsupported fields, rational rather than polynomial terms, modular data and inexact numbers cannot be terminal witnesses.
+`python3 surface_validator.py surface-pair.json` accepts {field,F,G}. Terms use powers [q,w,r] with w exponent at most one, the canonical monic normal form in B4. The script computes every coefficient of the full bracket residual, then decodes native P=F(phi4)/4, Q=G(phi4) and checks the fixed points (1,0),(-1,-2) through BOTH native evaluators. Both bracket one and the native terminal witness must pass. No actual pair has passed; a sum of brackets or a Jacobian checked only at the two points is insufficient.
+
+`bounded_coefficient_system` in surface_validator.py exports the full finite normal-form bracket equations for any supplied supports; the included 16-variable/19-equation calibration is NOT solved. This is an independent sufficient search route, not complete H6 coverage. No derivative/endpoint/source generator may be dropped from a separate H6 compiler on its account.
+
+No full checkout, repository-wide gate, upstream full-suite run or Lean build is claimed by these scripts. The two exact X1 source imports in check_returned_lanes.py are pinned by Git blob hash; changing them requires a new review, not bypassing the hash check.

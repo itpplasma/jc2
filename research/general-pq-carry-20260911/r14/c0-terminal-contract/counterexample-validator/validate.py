@@ -130,7 +130,7 @@ def evaluate(p,point,k):
 
 
 def expression(p,k,x,y):
-    return sum(k.expr(c)*x**i*y**j for (i,j),c in p.items())
+    return sum((k.expr(c)*x**i*y**j for (i,j),c in p.items()), s.Integer(0))
 
 
 def validate(payload):

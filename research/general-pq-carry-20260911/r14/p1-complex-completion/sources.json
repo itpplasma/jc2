@@ -100,5 +100,30 @@
     "AGENTS.md": "a10fdda66edca25688dffea16629cc859f176fd7",
     "docs/target.md": "de4fa08a07b74bb7659891830e1619e69a063f3c",
     "PLAN.md": "391f35d2deda4be961767740aa1f3bdb8056fd32"
+  },
+  "checkpoint_2_ref_recheck": {
+    "paper_main": "4e547206fa4cb54efb3dbe521851959da1bd8575",
+    "P1_before_checkpoint_2": "60faeab5340054f366b2720240c8aac09d37d621",
+    "R12_03": "07a85b3de54f0b3f2f05c4e080b348f9e3a05eb6",
+    "R13": "a6cede08440a6866ac2bd4dc5ed11027ed151336"
+  },
+  "external_algebra": [
+    {
+      "source": "Stacks Project, Theorem 10.34.1, Hilbert Nullstellensatz",
+      "url": "https://stacks.math.columbia.edu/tag/00FV",
+      "accessed": "2026-09-16",
+      "scope": "Only complex-point/finite-type zero-ring implication, not record emptiness"
+    }
+  ],
+  "pre_push_main_reconciliation": {
+    "sha": "88df95a7f703675c31be71a02058e1f9b0e0a06b",
+    "tree": "2fb9d2f865f4efb0e9d700cec26d036e2eabe236",
+    "parent": "4e547206fa4cb54efb3dbe521851959da1bd8575",
+    "changed_files": [
+      "PLAN.md"
+    ],
+    "PLAN_blob": "7f3e00d6f1733ea9503fcd6954f926620a6075e9",
+    "reviewed_change": "R14-HC1 infrastructure/census status only; no changed mathematical hypotheses.",
+    "method": "Retain the exact incoming PLAN blob and use latest main as an additional merge parent; never update main."
   }
 }
