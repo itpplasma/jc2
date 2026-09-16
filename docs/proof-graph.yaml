@@ -1,10 +1,12 @@
 metadata:
-  version: r11-20260916
+  version: r11-plus-r12-11-20260916
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   controller_base: a193e0c5d630d84994d939c7e5daba4eb4915003
   integration_note: docs/r11-integration-20260916.md
   rule: presence_on_main_is_not_evidence_promotion
+  worker_checkpoint: worker/r12-11-place-fibre-cancellation-20260916
+  worker_base: 4e547206fa4cb54efb3dbe521851959da1bd8575
 
 nodes:
   FRONTEND:
@@ -38,6 +40,26 @@ nodes:
     status: negative_control_plus_corrected_identity
     source: research/general-pq-carry-20260911/r11/gordian-knot-universal-astra-b
     statement: naive place balance can cancel; corrected j_s formula contains D_s and epsilon_s
+  PLACE_FIBRE_CONSERVATION:
+    status: author_proof_review_candidate
+    depends_on: [ASTRA_PLACE_REPAIR, H6_U1]
+    source: research/general-pq-carry-20260911/r12/11-place-fibre-cancellation/01-global-correction-and-effective-different.md
+    statement: correction descends to the original generic fibre; after chart ramification subtraction its finite part is the pullback of the effective finite different
+    consequence: Bcorr equals 2g-2+d+r_infinity and is at least d-1; Bcorr below one implies all four inverse identities
+    scope_limit: no universal upper bound on Bcorr or terminal incompatibility has been supplied
+    checker: research/general-pq-carry-20260911/r12/11-place-fibre-cancellation/check_place_fibre.py
+    regression_assertions: 215
+    gate_registration: pending_controller
+  LITERAL_DISCRIMINANT_HORIZONTALITY:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/11-place-fibre-cancellation/02-literal-discriminant-and-stable-lattice.md
+    statement: for a finite free algebra preserved by a derivation extending d/dq over any Q-algebra A, the discriminant ideal is the extension of its q=0 ideal
+    scope_limit: actual finite free algebra and stable full-rank source module remain unconstructed; nilpotents are retained
+    gate_registration: pending_controller
+  CORRECTION_BUDGET_BOUND:
+    status: OPEN
+    depends_on: [PLACE_FIBRE_CONSERVATION, H6_U1, KEY_SYSTEM]
+    statement: derive Bcorr below one from all terminal marked source constraints, including every original finite-value boundary place
   H10_EULER_BRIDGE:
     status: structural_only_no_new_obstruction
     source: research/general-pq-carry-20260911/r11/gordian-knot-universal-core
@@ -52,8 +74,9 @@ nodes:
     statement: b_source is not in image(T) for the complete literal raw marked U1 map on every admissible H9 fibre
   STABLE_LATTICE_BRIDGE:
     status: OPEN
-    depends_on: [SOURCECLASS, ASTRA_PLACE_REPAIR, KEY_SYSTEM]
+    depends_on: [SOURCECLASS, ASTRA_PLACE_REPAIR, KEY_SYSTEM, PLACE_FIBRE_CONSERVATION, LITERAL_DISCRIMINANT_HORIZONTALITY]
     statement: literal-ring stable-lattice/different theorem strong enough to imply H9_FULL_SOURCE and H10_ALL_STRATA with exact place/fibre bookkeeping
+    first_gap: construct a finite full-rank derivation-stable source module, not merely a module of possible mates or the nonfinite affine source algebra
   FORMAL_TO_RATIONAL_EIGENFUNCTION:
     status: OPEN
     depends_on: [KEY_SYSTEM, H6_U1]
@@ -85,6 +108,9 @@ nodes:
 candidate_bypass_edges:
   - from: STABLE_LATTICE_BRIDGE
     to: [H9_FULL_SOURCE, H10_ALL_STRATA]
+  - from: CORRECTION_BUDGET_BOUND
+    via: PLACE_FIBRE_CONSERVATION
+    to: INVERSE_THEOREM
   - from: FORMAL_TO_RATIONAL_EIGENFUNCTION
     via: SOL_NO_GLOBAL_EIGENFUNCTION
     to: [H9_FULL_SOURCE, H10_ALL_STRATA]
@@ -114,6 +140,18 @@ blocked_inferences:
   - id: reduced_fibre_reasoning_for_sourceclass
     status: INVALID
     reason: nilpotent calibration has source ideal (lambda^2)
+  - id: zero_principal_degree_kills_finite_different
+    status: INVALID
+    reason: the principal correction sum is signed and includes pole places; the Astra full-source control has finite different degree six
+  - id: chart_ramification_is_original_different
+    status: INVALID
+    reason: a ramified chart of a polynomial automorphism has chart finite ramification degree two and original finite different zero
+  - id: affine_source_stability_is_normalization_stability
+    status: UNSUPPLIED
+    reason: source polynomials can have poles at added finite-value normalization places; finiteness and full rank must be constructed
+  - id: discriminant_horizontality_means_constant_polynomial_over_nilpotents
+    status: INVALID
+    reason: Delta=4(1+lambda*q) with lambda^2=0 has a stable connection and a unit ideal but is not a constant polynomial
 
 critical_paths:
   canonical:
@@ -127,9 +165,16 @@ critical_paths:
   stable_lattice_bypass:
     - SOURCECLASS
     - ASTRA_PLACE_REPAIR
+    - PLACE_FIBRE_CONSERVATION
+    - LITERAL_DISCRIMINANT_HORIZONTALITY
     - STABLE_LATTICE_BRIDGE
     - H9_FULL_SOURCE
     - H10_ALL_STRATA
+    - INVERSE_THEOREM
+  correction_budget_bypass:
+    - H6_U1
+    - PLACE_FIBRE_CONSERVATION
+    - CORRECTION_BUDGET_BOUND
     - INVERSE_THEOREM
   eigenfunction_bypass:
     - KEY_SYSTEM
@@ -149,4 +194,6 @@ formalization_policy:
     - replace_literal_ring_by_fraction_field_without_theorem
     - discard_nilpotent_or_rank_drop_strata
     - formalize_naive_place_identity
+    - omit_chart_ramification_or_switch_original_places
+    - assume_finite_stable_source_lattice_without_construction
   terminal_requirement: sorry-free axiom-audited unrestricted JC2 with all four inverse identities

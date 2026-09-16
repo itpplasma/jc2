@@ -72,6 +72,22 @@ Highest-value routes now are:
 
 The resumed source-class packet is now on `main`. It supplies a literal-ring Bézout/source-class construction and 539 exact symbolic assertions across its recorded checks. The calibration ideal `(lambda^2)` shows that nilpotent/nonreduced structure is real, so any universal saturation theorem must retain it. This is framework progress, not H9 closure.
 
+## R12-11 place/fibre worker checkpoint
+
+Own branch: `worker/r12-11-place-fibre-cancellation-20260916`; base main `4e547206fa4cb54efb3dbe521851959da1bd8575`, re-fetched unchanged. Packet: `research/general-pq-carry-20260911/r12/11-place-fibre-cancellation/`. Evidence: **AUTHOR PROOF, independent review and controller registration pending**.
+
+The correction is `(W/E)v(t)-v(F_delta)`. Under the exact polynomial source adapter it descends to `((ER-W)/(EH))*div(y)-div(P_x)` on the original generic fibre. After subtracting the ACTUAL chart ramification, its source-adjusted finite part is the pullback of the effective original finite different. Thus
+
+    Bcorr = deg(Different_finite) = 2g-2+d+r_infinity >= d-1.
+
+Here `d` is generic Keller degree, not polynomial degree. `Bcorr<1` implies degree one and all four inverse identities. Equivalently, a finite full-rank `C(P)[Q]` lattice stable under `partial_Q` would kill this different; the note proves the placewise criterion and retains the chart index.
+
+A companion theorem works over any literal Q-algebra `A`, including nilpotents: for an actual finite free algebra with a derivation extending `d/dq`, its trace discriminant ideal satisfies `(Delta(q))=(Delta(0))*A[q]`. A discriminant polynomial can still have nonconstant nilpotent coefficients. This does not manufacture the finite algebra or its stability from the marked source.
+
+**First remaining gap:** derive `Bcorr<1`, or construct that stable full-rank module, from ALL terminal source marks. The principal-divisor degree-zero identity is not this upper bound. Affine-source stability is not normalization stability. No universal A/B/C terminal incompatibility, H9 saturation or H10 nonmembership is claimed.
+
+Execution: **215 exact assertions PASS**, including the full Astra cancellation family, a covered polynomial automorphism, negative-power source charts, the rational-mate different, and nonreduced discriminant controls. The remote checker blob matches the executed bytes. Repository-wide gate, Lean verification and independent review were not run. Full proofs, results and hashes are in the packet; H9/H10 and unrestricted JC2 remain OPEN.
+
 ## R11 provenance
 
 See `research/general-pq-carry-20260911/r11/README.md` and `docs/r11-integration-20260916.md`. The three workers that used the same `gordian-knot-universal` branch-local path are preserved on `main` as `-core`, `-fable` and `-astra-b`. The Sol packet retains its own name. No separately identifiable `opus`-named branch was found; model labels are not inferred beyond recorded provenance.
