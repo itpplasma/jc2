@@ -72,6 +72,12 @@ Highest-value routes now are:
 
 The resumed source-class packet is now on `main`. It supplies a literal-ring Bézout/source-class construction and 539 exact symbolic assertions across its recorded checks. The calibration ideal `(lambda^2)` shows that nilpotent/nonreduced structure is real, so any universal saturation theorem must retain it. This is framework progress, not H9 closure.
 
+## R12-02 full-source saturation checkpoint (worker branch)
+
+`research/general-pq-carry-20260911/r12/02-h9-fullsource-saturation/STATUS.md` records AUTHOR-PROOF results, not H9 closure. A universal literal-ring inverse proves the normalized contact Jacobian has unit determinant and its coefficient algebra is finite etale over the nonzero contact scalar. This does not make the complete source incidence empty or reduced.
+
+The full source decoder gives `kappa = U + sum a_ell*Psi_ell`, with `U` in the complete incidence ideal and `a_ell` the centre coefficients of exponents `ell>R`. Thus `kappa` is in the incidence ideal when the centre degree is at most `R`, and an explicit power is in it on each specified nilpotent higher-centre thickening. All genuine nonzero pole-centre opens remain unproved; no new such actual branch is claimed closed. The local checker passes 770 exact assertions. The repository gate has not passed: its pinned parser expects a node list while this compact graph is a mapping; the packet records an exact preflight reproducer. Independent review and freeze are pending.
+
 ## R11 provenance
 
 See `research/general-pq-carry-20260911/r11/README.md` and `docs/r11-integration-20260916.md`. The three workers that used the same `gordian-knot-universal` branch-local path are preserved on `main` as `-core`, `-fable` and `-astra-b`. The Sol packet retains its own name. No separately identifiable `opus`-named branch was found; model labels are not inferred beyond recorded provenance.

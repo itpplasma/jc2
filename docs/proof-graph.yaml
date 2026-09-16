@@ -1,10 +1,12 @@
 metadata:
-  version: r11-20260916
+  version: r12-02-worker-20260916
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   controller_base: a193e0c5d630d84994d939c7e5daba4eb4915003
   integration_note: docs/r11-integration-20260916.md
   rule: presence_on_main_is_not_evidence_promotion
+  worker_base: 4e547206fa4cb54efb3dbe521851959da1bd8575
+  worker_note: research/general-pq-carry-20260911/r12/02-h9-fullsource-saturation/STATUS.md
 
 nodes:
   FRONTEND:
@@ -42,10 +44,32 @@ nodes:
     status: structural_only_no_new_obstruction
     source: research/general-pq-carry-20260911/r11/gordian-knot-universal-core
     statement: H10 moments arise as residues of weighted Euler one-form; derivative reproduces known recurrence
+  R12_CONTACT_FITTING:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/02-h9-fullsource-saturation/001-contact-jacobian-and-finite-etale-algebra.md
+    statement: universal literal-ring inverse of normalized contact Jacobian and finite etale contact algebra over the nonzero source scalar
+    scope: contact coefficient matrix only; not full-source emptiness or reducedness
+    checker: research/general-pq-carry-20260911/r12/02-h9-fullsource-saturation/check_r12_02.py
+    local_exact_assertions_in_shared_checker: 770
+    independent_review: NOT_RUN
+    repository_gate: NOT_PASSED_SCHEMA_PREFLIGHT_FAILURE
+  R12_H9_CENTRE_SECTORS:
+    status: author_proof_review_candidate
+    depends_on: [H6_U1]
+    source: research/general-pq-carry-20260911/r12/02-h9-fullsource-saturation/002-centre-ideal-saturation.md
+    statement: explicit complete-source identity kappa in I plus the ideal of centre coefficients with exponents greater than R
+    excluded_scope: centre degree at most R and specified finite nilpotent thickenings of its higher-coefficient ideal
+    saturation_exponent: 1 in the centre-degree-at-most-R sector; N when the higher-centre ideal has Nth power in the stratum ideal
+    remaining_scope: all genuine nonzero higher-centre opens; no new such actual branch is claimed closed
+    checker: research/general-pq-carry-20260911/r12/02-h9-fullsource-saturation/check_r12_02.py
+    independent_review: NOT_RUN
+    repository_gate: NOT_PASSED_SCHEMA_PREFLIGHT_FAILURE
   H9_FULL_SOURCE:
     status: OPEN
     depends_on: [RADIAL_BOUNDARY, H6_U1]
     statement: complete globally marked positive-contact full-source incidence ideal saturated by kappa is the unit ideal on every actual stratum
+    partial_results: [R12_CONTACT_FITTING, R12_H9_CENTRE_SECTORS]
+    remaining_obligation: complete full-source saturation on every nonzero higher-centre open; the contact Fitting unit is not an emptiness certificate
   H10_ALL_STRATA:
     status: OPEN
     depends_on: [H9_FULL_SOURCE, H6_U1]
@@ -114,6 +138,13 @@ blocked_inferences:
   - id: reduced_fibre_reasoning_for_sourceclass
     status: INVALID
     reason: nilpotent calibration has source ideal (lambda^2)
+
+  - id: contact_fitting_unit_implies_full_source_empty
+    status: INVALID
+    reason: normalized contact tangent map is universally surjective, including the affine constant source; all source/descent equations remain necessary
+  - id: centre_open_cover_implies_empty
+    status: INVALID
+    reason: kappa in I plus the higher-centre ideal gives a principal-open cover after kappa inversion, not certificates on its opens
 
 critical_paths:
   canonical:
