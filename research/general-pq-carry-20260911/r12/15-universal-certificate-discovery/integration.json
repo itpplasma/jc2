@@ -1,0 +1,28 @@
+{
+  "id": "R12_15_SOURCE_RESPONSE_CERTIFICATES",
+  "status": "author_proof_review_candidate",
+  "base_main": "4e547206fa4cb54efb3dbe521851959da1bd8575",
+  "source": "research/general-pq-carry-20260911/r12/15-universal-certificate-discovery/REPORT.md",
+  "checker": "python3 research/general-pq-carry-20260911/r12/15-universal-certificate-discovery/check.py",
+  "scope": [
+    "Toeplitz conjugation, cyclic cokernel, quotient-valued separator, and explicit unit cofactor combination for the canonical-source response block over any commutative Q-algebra with unit leading coefficient",
+    "All-depth determinant and exact nonresonant elimination, retaining nonlinear equations and all global marks",
+    "All-order source ideal (mu+lambda^2/3,nu-lambda^3/27) for the explicit 2,3 contact calibration, with non-Laurent rational completion"
+  ],
+  "consumers": {
+    "r12-01": "literal-ring unit-pivot elimination before complete marked saturation",
+    "r12-02": "same H9 full-source coefficient ideal with exact transformed marks",
+    "r12-03": "conditional only: identify and transport this block in complete raw T before using its separator",
+    "r12-10": "canonical-source response and exact residual resonance equations",
+    "r12-12": "compressed source layer with nonlinear incidence and descent retained"
+  },
+  "not_proved": ["universal H9", "universal H10", "unrestricted JC2", "full raw T separator", "symbolic H6 alpha-beta-d_T remainder"],
+  "independent_mathematical_review": "PENDING",
+  "standalone_checker": "PASS",
+  "full_repository_gate": "NOT RUN",
+  "main_promotion": "NONE",
+  "external_primary_crosschecks": [
+    "Stacks Project Tag 00DT, Chinese remainder",
+    "Stacks Project Tag 07ZA, Fitting ideals and base change"
+  ]
+}
