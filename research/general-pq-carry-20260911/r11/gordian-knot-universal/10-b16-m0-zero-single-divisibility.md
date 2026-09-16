@@ -76,6 +76,32 @@ The quadratic cover, the four unknowns `U,V,M,Cbar` and the six marks
 `U(+-1)=1, V(+-1)=-6, M(1)=4, M(-1)=1` are all derived data. **No emptiness
 follows from this**; the point is that nothing is lost by working with (9).
 
+**Corollary 2.5 (the top coefficient of (9) IS the definition of `theta`).**
+Both sides of (9) have `y`-degree `4d-2`, and their degree-`(4d-2)` coefficients
+are
+```
+lc(3 ell^2) = 3 lc(ell)^2 = 3(1/2-2 lambda)^2/b^2,
+lc(8 u (u-1+y u_y)) = 8 lc(u) * 2d * lc(u) = 16 d lambda^2/b^2,
+```
+because `deg(u-1+y u_y)=2d-1` with leading coefficient `2d * lc(u)`. Equating
+them and substituting `lambda=1/[4(2 theta+1)]`, so that
+`1/2-2 lambda = theta/(2 theta+1)`, gives
+```
+3 theta^2/(2 theta+1)^2 = d/(2 theta+1)^2,   i.e.   theta^2 = d/3,     (9a)
+```
+which is exactly the defining relation of `theta`. Hence:
+
+1. the leading coefficient of the single equation (9) is AUTOMATICALLY satisfied
+   by R10-06's marks, on both branches;
+2. `lc(ell)=(1/2-2 lambda)/b` is itself forced, since
+   `deg(y^3 cpoly^2/2)=deg(2u)=2d-1` and the two leading terms combine to
+   `1/(2b)-2 lambda/b`; so that mark is not an extra assumption;
+3. the count of Corollary 2.4 sharpens by one: `4d-2` effective equations
+   against `3d-5` free coefficients, **overdetermined by `d+3`**.
+
+This is a second exact cross-check, independent of Theorem 5.1, between R10-06's
+constants and the single equation (9).
+
 **Corollary 2.4 (count).** `deg_y P = 4d-2`, so (9) is `4d-1` scalar equations in
 the `2d + (d-1) - 4 = 3d-5` free coefficients: overdetermined by `d+4`,
 growing with `d`. This is consistent with the expected emptiness and is the

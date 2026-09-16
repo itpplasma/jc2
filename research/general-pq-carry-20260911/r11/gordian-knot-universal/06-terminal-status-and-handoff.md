@@ -41,7 +41,8 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 20 | **Escape-side first Newton step:** index arithmetic `r' \| j`, `d_{r'k}=d_0+h'k`, and the leading equation `sum_k c_k (a_*^{h'})^k=0` | `09` |
 | 21 | `nu(f)>=nu_1(f)` for the monomial truncation `nu_1`; the monomial exclusion does NOT propagate up the key-polynomial tower (exact fixture) | `09` |
 | 22 | **B16, `m0=0` sector:** `P2` and `P3` of R10-06's cover system are IDENTITIES; `L` and `V` are determined by `U` and `Cbar`; the whole sector is the single plane equation `3(ell^2-1-4y)=8u(u-1+y u_y)` in `u` and `cpoly` alone, overdetermined by `d+4` | `10` |
-| 23 | Exact `kappa`-form identities for the cover objects, including `(z^2-1)Psi=[(z^2-1)Q+2]^2-(2z)^2` and the never-degenerate Wronskian `W(A,B)=2[zG'-(1+G)]` | `10` |
+| 23 | The top coefficient of that single equation is exactly `theta^2=d/3`, so it is automatically satisfied and `lc(ell)` is forced, not assumed; effective overdetermination `d+3` | `10` |
+| 25 | Exact `kappa`-form identities for the cover objects, including `(z^2-1)Psi=[(z^2-1)Q+2]^2-(2z)^2` and the never-degenerate Wronskian `W(A,B)=2[zG'-(1+G)]` | `10` |
 | 24 | R10-06's three LEADING marks satisfy the reduction's own identity `2lc(U)=-lc(N)+lc(Cbar)^2/128` identically in `d` and on both `theta` branches: an exact cross-check between R10-06's constants and this lane's lift bookkeeping | `10` |
 
 ## 3. What is REFUTED (do not retry)
@@ -163,7 +164,8 @@ use the structure of the divisibility. The `m0 != 0` sector is untouched here.
 **(B16, `m0=0`).** By `10` Corollary 2.3 the sector is the single plane equation
 `3(ell^2-1-4y)=8u(u-1+y u_y)` with `ell=y^3 cpoly^2/2-2u+1`, in the two unknowns
 `u` (degree `2d-1`) and `cpoly` (degree `d-2`), with four scalar marks. It is
-overdetermined by `d+4`, growing with `d`. The quadratic cover adds nothing. The
+overdetermined by `d+3` effectively (the top coefficient is automatic, and is
+exactly `theta^2=d/3`), growing with `d`. The quadratic cover adds nothing. The
 `kappa` identities of `10` section 4 put the pair `(A,B)=(1+z+G, 1-z+G)` into
 the extremal-abc shape with a never-degenerate Wronskian, which is the concrete
 continuation.

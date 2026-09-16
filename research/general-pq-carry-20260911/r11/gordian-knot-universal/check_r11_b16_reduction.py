@@ -152,6 +152,33 @@ for dd in range(5, 15):
 report(ok7, 'P7 Corollary 2.4: 4d-1 equations vs 3d-5 free coefficients, '
             'overdetermined by d+4 (grows with d)')
 
+# ---- P9: Corollary 2.5, the top coefficient of (9) is theta^2 = d/3 ---------
+th2 = sp.Symbol('th2')
+lam2 = 1/(4*(2*th2 + 1))
+lhs_lc = 3*(sp.Rational(1, 2) - 2*lam2)**2
+rhs_lc = 16*sp.Symbol('dv')*lam2**2
+rel = sp.simplify(sp.together(sp.expand(lhs_lc - rhs_lc)))
+num = sp.numer(sp.cancel(rel))
+report(sp.simplify(sp.expand(num - (3*th2**2 - sp.Symbol('dv')))) == 0
+       or sp.simplify(sp.factor(num)/(3*th2**2 - sp.Symbol('dv'))).is_number,
+       'P9a Corollary 2.5: equating the degree-(4d-2) coefficients of (9) gives '
+       'exactly 3 theta^2 = d  (numerator %s)' % sp.factor(num))
+ok9b = True
+for dv in range(5, 12):
+    for sg in (1, -1):
+        tv = sg*sp.sqrt(sp.Rational(dv, 3))
+        ok9b = ok9b and sp.simplify(sp.radsimp(
+            rel.subs({th2: tv, sp.Symbol('dv'): dv}))) == 0
+report(ok9b, 'P9b the top coefficient of (9) is automatically satisfied at '
+             'd=5..11 on both theta branches')
+ok9c = all((4*dd - 2) - (2*dd + (dd - 1) - 4) == dd + 3 for dd in range(5, 15))
+report(ok9c, 'P9c sharpened count: 4d-2 effective equations vs 3d-5 free, '
+             'overdetermined by d+3')
+# lc(ell) is forced, not assumed
+xi2 = sp.Symbol('xi2'); b2 = xi2**2
+report(sp.simplify((1/(2*b2) - 2*lam2/b2) - (sp.Rational(1, 2) - 2*lam2)/b2) == 0,
+       'P9d lc(ell)=(1/2-2 lambda)/b is forced by lc(cpoly)=1/xi and lc(u)=lambda/b')
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact regressions for R11-10; B16 is NOT proved, no stratum is '
       'excluded, the m0!=0 sector is untouched; claims W1 and W2 are withdrawn.')
