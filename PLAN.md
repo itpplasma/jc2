@@ -85,3 +85,28 @@ A research packet may enter the load-bearing graph only at the scope actually in
 `itpplasma/jc2-formal` must track this graph exactly. Formalization may proceed aggressively on reviewed structural prerequisites, but it must expose open H9/H10/globalization statements as explicit interfaces rather than hide them behind opaque stronger hypotheses. The final success criterion is a `sorry`-free, axiom-audited theorem whose assumptions are only the ordinary mathematical foundations/quoted theorems deliberately accepted by the project and which proves unrestricted JC2 with all four inverse identities.
 
 The active compact dependency graph is `docs/proof-graph.yaml`; the full R11 audit is `docs/r11-integration-20260916.md`.
+
+## R12-08 worker checkpoint — escape / ramification / mu
+
+Owner: `worker/r12-08-escape-ramification-mu-20260916`.
+Status (16 Sep): AUTHOR-PROOF packet delivered at the supplied terminal/source
+interfaces; independent review and full repository freeze pending. H9, H10 and
+unrestricted JC2 remain OPEN.
+
+The packet `research/general-pq-carry-20260911/r12/08-escape-ramification-mu/`
+repairs primitive/covered escape ramification (`H-R=i*e_B`) and removes the
+wholly-omitted-target-curve exception in the deep-escape argument. It computes
+the exact cyclic decomposition/inertia quotient and proves
+`q|gcd(m,nE-1)` or `q|gcd(n,mE-1)`, `mu>=DmnE/s`, `oE<=U-1`, and
+`gamma>=E*(o+floor((m+n)*delta/q)+1)>=3E` at the exact interfaces in note 01.
+Here s is the decomposition-group order, i=gcd(s,R), q=s/i, o=H/s, delta=D/i;
+gamma is the actual source highest-x root multiplicity. For q=1 the stronger
+bound is gamma>=(m+n+2)E. These exclude all degrees in the violating sectors,
+not every surviving terminal state.
+
+The exact checker passes 34 assertions, including a separate sparse rational
+polynomial oracle. All-degree curve-cover controls and a global polynomial
+non-Keller degree-three example show why coarser RH/leading-row arguments fail.
+Remaining gap: a global inequality or gluing obstruction excluding every actual
+marked Keller state that satisfies the new necessary pattern. No mu<=2 theorem,
+no inverse identities and no evidence promotion are claimed.

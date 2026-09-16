@@ -82,6 +82,25 @@ nodes:
     depends_on: [INVERSE_THEOREM]
     statement: kernel-checked unrestricted JC2 with no hidden H9/H10/globalization axiom
 
+  R12_ESCAPE_DIFFERENT:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/08-escape-ramification-mu/01-all-degree-theorems.md
+    statement: Every target curve has a surviving generic affine sheet; primitive escape different and Riemann-Hurwitz give lambda_Gamma<=mu-1 and nonautomorphism implies mu>=3
+    normalization: Covered escape rows satisfy H-R=i*e_B, with auxiliary inertia i
+    checker: research/general-pq-carry-20260911/r12/08-escape-ramification-mu/check_escape_ramification.py
+    promotion_gate: independent_review_and_full_repository_freeze_pending
+  R12_TERMINAL_DECK_SOURCE:
+    status: author_proof_review_candidate
+    depends_on: [H6_U1]
+    source: research/general-pq-carry-20260911/r12/08-escape-ramification-mu/01-all-degree-theorems.md
+    scope: Supplied terminal polynomial-source interface T and source highest-x common-power interface S
+    statement: Exact cyclic deck quotient forces q|gcd(m,nE-1) or q|gcd(n,mE-1), mu>=DmnE/s, oE<=U-1 and gamma>=E*(o+floor((m+n)*delta/q)+1)>=3E
+    notation: s is the decomposition-group order, i=gcd(s,R), q=s/i, o=H/s, delta=D/i
+    checker: research/general-pq-carry-20260911/r12/08-escape-ramification-mu/check_escape_ramification.py
+    controls: All-degree unramified curve covers and a global polynomial non-Keller example sharp at degree three
+    remaining_gap: Exclude every actual marked Keller state surviving these necessary inequalities; no mu<=2 theorem supplied
+    promotion_gate: independent_review_and_full_repository_freeze_pending
+
 candidate_bypass_edges:
   - from: STABLE_LATTICE_BRIDGE
     to: [H9_FULL_SOURCE, H10_ALL_STRATA]
@@ -114,6 +133,13 @@ blocked_inferences:
   - id: reduced_fibre_reasoning_for_sourceclass
     status: INVALID
     reason: nilpotent calibration has source ideal (lambda^2)
+
+  - id: r12_escape_chart_order_is_primitive_ramification
+    status: INVALID_WITHOUT_INERTIA_ONE
+    reason: H-R=i*e_B; auxiliary different contributes i-1 to the volume order
+  - id: r12_terminal_cover_denominator_can_be_removed
+    status: INVALID_AT_LEADING_INTERFACE
+    reason: Exact denominator is decomposition-group order s; the polynomial non-Keller control attains DmnE/s=3 for every auxiliary cover multiple
 
 critical_paths:
   canonical:

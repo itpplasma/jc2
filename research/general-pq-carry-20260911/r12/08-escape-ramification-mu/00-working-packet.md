@@ -1,23 +1,47 @@
 # R12-08 escape / ramification / geometric degree working packet
 
-Base: `4e547206fa4cb54efb3dbe521851959da1bd8575` (current main fetched 2026-09-16).
+Base: `4e547206fa4cb54efb3dbe521851959da1bd8575` (main, rechecked before commit).
 Branch: `worker/r12-08-escape-ramification-mu-20260916`.
-Status: DISCOVER / scope audit in progress. No theorem promotion.
+Status: AUTHOR-PROOF packet delivered; universal terminal exclusion remains OPEN.
 
-## Terminal claim
-Derive an all-degree escape/contact ramification theorem sufficient to exclude every terminal Keller nonautomorphism. A geometric-degree bound mu <= 2 is only a candidate sufficient condition, not an assumption or a claimed result.
+## Terminal claim and result
+The mission is an all-degree theorem excluding every terminal Keller
+nonautomorphism. This run does not establish that terminal claim or mu<=2.
+It supplies complete all-degree proofs of the exact cyclic quotient/passport
+restriction, the sharpened degree lower bound, and a source-intersection
+exclusion, together with a repaired deep-escape theorem.
 
-## Established inputs to audit at exact scope
-- Main PLAN, AGENTS, proof graph and R11 integration audit.
-- Fable R11 notes 03, 05, 08, 11--17: dicritical degrees, escape divisor different, sheet loss, generic-fibre Riemann--Hurwitz and source rectangle.
-- Sol R11 notes 06--11: terminal passport, deck cover and the single-place inequality D*m*n*E <= H*delta_geo.
-- All author proofs remain review-gated; finite regressions are not universal proofs.
+## Delivered statements
+See `01-all-degree-theorems.md` for all notation and hypotheses:
 
-## First gap
-A global upper bound or realizability obstruction coupling escape ramification to the terminal contact passport. Separate scalar budgets are known insufficient.
+    s=gcd(H,{j>R : A_j!=0}), i=gcd(s,R), q=s/i,
+    delta=D/i, o=H/s,
+    q | gcd(m,nE-1) OR q | gcd(n,mE-1),
+    mu >= delta*mnE/q = DmnE/s,
+    oE <= U-1,
+    gamma >= E*(o+floor((m+n)*delta/q)+1) >= 3E.
 
-## Falsifiers and forbidden inferences
-Do not identify a contact divisor with an escape divisor; do not omit the H-fold source cover; do not conflate residue degree, radial ramification and geometric degree. Do not assume Galoisness, rational globalization, genus zero, or an avoiding line. Do not replace the complete marked source system by unmarked passports. A compatible family of curve covers refutes only an inference from those curve data, not JC2.
+The q=1 bound is gamma>=(m+n+2)E. Every violation excludes that
+terminal state in all degrees. The generic escape sheet-loss bound is
+unconditionally lambda_Gamma<=mu-1; covered escape rows have H-R=i*e_B.
 
-## Checks planned
-Give complete symbolic all-degree arguments, audit different/valuation normalization, and provide exact regression controls with their limited scope stated. Commit substantive results and update this branch's PLAN/proof graph without touching main or sibling branches.
+## First remaining gap
+Prove a global opposite strict inequality, or another obstruction coupling
+escape and polar-contact divisors, for every actual marked Keller state that
+survives these restrictions. No such universal coupling is claimed here.
+The all-degree curve controls and the polynomial non-Keller sharpness example
+in `02-controls-and-scope-audit.md` identify exactly why the coarser inputs fail.
+
+## Evidence and checks
+`python3 check_escape_ramification.py`: PASS, 34 exact checks, including a
+separate Fraction-based sparse polynomial oracle. Actual output is in
+`verification.json`. These checks are regressions, not the universal proof.
+Independent proof review and the full repository gate/freeze were not performed
+in this run and remain required before promotion. H9/H10/JC2 remain OPEN.
+
+## Provenance and forbidden inferences
+Read main AGENTS/PLAN/graph/integration and the relevant Fable/Sol R11 sources.
+Do not equate escape and contact divisors, omit inertia, assume a Galois Keller
+extension, assume rational globalization, or replace the literal source ring
+by a fraction-field span. Do not treat the non-Keller control as a counterexample
+to JC2. Main and sibling branches are not changed by this worker.
