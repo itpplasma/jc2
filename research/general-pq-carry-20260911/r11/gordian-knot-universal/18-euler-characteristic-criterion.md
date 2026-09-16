@@ -1,0 +1,93 @@
+# R11-18: the generic leaf has Euler characteristic minus the escape weight
+
+2026-09-16. Claude Fable 5.1, lane `worker/r11-gordian-knot-universal-20260916-fable`.
+**AUTHOR PROOF; independent review pending.** No project status is promoted.
+
+Inputs: `03`, `04` (the leaf structure and `chi(X_c)=-B_fin-r_f`), `13`
+(`B_fin = sum_{escape}(e_E-1)d_E`), and the standing normalisation of `12`.
+
+## 1. The identity
+
+Let `X_c = R^{-1}(c)` be the generic fibre of `R=(Q-b)^m/(P-a)^n`, i.e. the
+generic leaf of the foliation, and set the **escape weight**
+```
+Sigma := sum_{escape divisors E} e_E d_E   ( = 0 iff there is no escape divisor).
+```
+
+**Theorem 1.1.** `chi(X_c) = -Sigma` for generic `c`. Hence
+```
+chi(X_c) <= 0, with equality iff Sigma = 0 iff there is no escape divisor,     (1)
+```
+and therefore
+```
+JC2  <=>  the generic fibre of Q^m/P^n has Euler characteristic ZERO,          (2)
+```
+for some, equivalently for every, coprime pair `m,n>=1`.
+
+*Proof.* By `04` Theorem 5.1's computation, summing over components,
+`chi(X_c) = -B_fin - r_f`, where `B_fin` is the total ramification of
+`Phi: X_c -> orbit` over the finite-value points and `r_f` is the number of
+finite-value punctures. By `13` (5), `B_fin = sum_{escape}(e_E-1)d_E`; and each
+escape divisor contributes exactly `d_E` punctures, so `r_f = sum_{escape} d_E`.
+Adding, `chi(X_c) = -sum_{escape} e_E d_E = -Sigma`. Every `e_E>=1` and every
+`d_E>=1`, so `Sigma=0` iff there is no escape divisor, which by `03`
+Corollary 2.2 is equivalent to `Phi` being an isomorphism. QED
+
+**Corollary 1.2.** The generic leaf is `C^*`, or a disjoint union of copies of
+`C^*`, if and only if the pair is an automorphism. For a counterexample every
+generic leaf has strictly negative Euler characteristic, and the deficit is
+exactly the escape weight.
+
+## 2. A second relation between `mu` and `Sigma`
+
+Let `X = C^2 \ Z`, so `chi(X) = 1 - mu`, and let `S subset P^1` be the finite
+atypical set of `R`. Verdier's generic fibration theorem gives
+```
+1 - mu = chi(X) = 2 chi(X_c) + sum_{c in S} ( chi(X_c') - chi(X_c) )
+       = -2 Sigma + C,   C := sum_{c in S} ( chi(X_{c'}) - chi(X_c) ),          (3)
+```
+so
+```
+mu = 1 + 2 Sigma - C.                                                          (4)
+```
+For an automorphism `Sigma=0`, `C=0`, `mu=1`. For a counterexample `Sigma>=1`.
+**If `C<=0` then `mu >= 1+2 Sigma >= 3`**, recovering `15` Corollary 3.2 by a
+route that does not use the `P`-fibration; and any proof that `C >= 2 Sigma` at
+a counterexample would force `mu<=1` and close JC2.
+
+*Non-claim.* The sign of `C` is NOT determined here. For a proper fibration the
+atypical fibres have larger Euler characteristic, giving `C>=0`; our fibration is
+not proper and that heuristic is not a proof. Determining the sign of `C` is a
+concrete, self-contained question and is the content of this route.
+
+## 3. Why (2) is worth having
+
+`R10-05` note 14 gives the criterion `Diff(P,Q)=0`, an integral-different
+statement about the generic `P`-fibre. (2) is a criterion of a different kind
+about the generic leaf of the `Q^m/P^n` pencil: a single topological invariant,
+computable from any resolution as `-sum_{escape} e_E d_E`, and zero exactly for
+automorphisms. It also explains why every purely local or purely divisorial
+budget in this lane has been consistent: `chi` and the different are two
+bookkeepings of the SAME escape weight, which is why `13` found the escape
+terms cancelling identically.
+
+## First gap
+
+`Sigma = 0`. Equivalently `chi(X_c)=0`, equivalently (TERM) of `14`. Theorem 1.1
+is a reformulation with a new invariant, not an exclusion. The one genuinely new
+handle it opens is the sign of `C` in (4).
+
+## Controls
+
+- `P=x, Q=y`: `X_c` is the punctured cusp `{y^m=cx^n} \ {0} ~= C^*`, so
+  `chi=0`, `Sigma=0`, no escape divisor, `mu=1`, `C=0`; (4) reads `1=1`.
+- `P=x, Q=y+x^2` and the other automorphism fixtures: same.
+- A non-Keller map is outside the hypotheses (`Phi` is not etale, so `X_c` can
+  be singular and `chi(X_c)=-B_fin-r_f` fails).
+
+## Checker
+
+`check_r11_euler_criterion.py`: verifies `chi(X_c)=0` for the automorphism
+fixtures by explicitly parametrising the fibre as `C^*`; verifies the arithmetic
+`chi = -B_fin - r_f = -sum e_E d_E` on symbolic divisor data; and verifies (3),(4)
+as an identity in the symbols `mu, Sigma, C`.
