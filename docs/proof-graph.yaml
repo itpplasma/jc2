@@ -73,6 +73,21 @@ nodes:
   B16:
     status: OPEN
     statement: uniform emptiness of the actual fixed-source B16 fibres in both m0=0 and m0!=0 sectors
+  B16_M0_RESULTANT_HERMITE:
+    status: author_proof_review_candidate
+    source: research/general-pq-carry-20260911/r12/13-b16-m0-zero/01-resultant-hermite-reduction.md
+    statement: exact literal-scheme equivalence between the actual m0=0 fixed source and the intrinsic resultant-Hermite factor remainder, with arbitrary base change and ramification retained
+    scope: every d>=5 and both retained leading roots; reduction only, not emptiness
+    checker: research/general-pq-carry-20260911/r12/13-b16-m0-zero/check_resultant_hermite.py
+    standalone_checks: 52
+    standalone_result: PASS
+    independent_review: pending
+    repository_gate: NOT_RUN
+  B16_M0_HERMITE_NONVANISHING:
+    status: OPEN
+    depends_on: [B16_M0_RESULTANT_HERMITE]
+    statement: prove the explicit literal coefficient ideal (LH) is the unit ideal for every d>=5 and both retained leading roots
+    scope: actual m0=0 source only; no conclusion for m0!=0
   INVERSE_THEOREM:
     status: BLOCKED
     depends_on: [H9_FULL_SOURCE, H10_ALL_STRATA]

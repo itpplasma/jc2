@@ -68,6 +68,11 @@ Highest-value routes now are:
 - global Euler-characteristic/pencil control including atypical corrections;
 - B16 fixed-source emptiness after the existing Pell/triangular reductions.
 
+## R12-13 worker checkpoint: actual B16 m0=0
+
+Owner: `worker/r12-13-b16-m0-zero-20260916`.
+Status (16 September 2026): AUTHOR PROOF of an exact resultant-Hermite reduction and ramification-defect theorem; independent review pending. The complete fixed-source coefficient scheme, for every d>=5 and both retained leading roots, is equivalent to a monic factor allocation with its exact source norm and intrinsic differential remainder. No derivative, discriminant, or coefficient minor is inverted. Derivative-clearing in the factor quotient can lose one ramified scalar condition; that condition and all repeated-root Hermite data are retained. The last lemma is the explicit unit-ideal statement (LH), still OPEN. The standalone checker passes 52 exact assertions, including collision and nilpotent controls; the repository-wide gate has not been run. B16 and unrestricted JC2 are not closed. Packet: `research/general-pq-carry-20260911/r12/13-b16-m0-zero/01-resultant-hermite-reduction.md`.
+
 ## Resumed R10 source-class checkpoint
 
 The resumed source-class packet is now on `main`. It supplies a literal-ring Bézout/source-class construction and 539 exact symbolic assertions across its recorded checks. The calibration ideal `(lambda^2)` shows that nilpotent/nonreduced structure is real, so any universal saturation theorem must retain it. This is framework progress, not H9 closure.
