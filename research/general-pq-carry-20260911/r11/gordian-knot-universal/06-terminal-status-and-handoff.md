@@ -36,6 +36,8 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 16 | **Purity, self-contained (no Jelonek citation):** a Keller nonautomorphism has a DICRITICAL escape divisor, i.e. `E` at infinity with `ord_E(P)=ord_E(Q)=0` and `Rt|_E` nonconstant, so `Phi(E)` is a rational curve | `08` |
 | 17 | Weighted-degree lemma `deg(pi|_Gamma)=w_max(F_Gamma)`; sheet-loss identity `sum_E ord_E(F_Gamma(P,Q)) deg(Phi|_E)=lambda_Gamma` | `08` |
 | 18 | `kap(E)=ord_E(F_Gamma(P,Q))-1=H-R-1` at an escape divisor, hence the two-sided bounds `1<=H-R<=mu-1`, `0<=kap(E)<=mu-2`, `deg(Phi|_E)<=mu-1` | `08` |
+| 19 | Closed-form y-budget `d_y+sum ord_E(y) d_E=0`, `d_y=max(m deg_x Q(x,0), n deg_x P(x,0))>=m>=1` | `08` |
+| 20 | **Escape-side first descent step:** index arithmetic `r' \| j`, `d_{r'k}=d_0+h'k`, and the leading equation `sum_k c_k (a_*^{h'})^k=0`; the descent's terminal state is the monomial one excluded by `05` Theorem 2.1 | `09` |
 
 ## 3. What is REFUTED (do not retry)
 
@@ -100,6 +102,14 @@ the Newton polygon for the weight `(R*,-H)`, `R*=deg A`: the leading form of
 `P` (and of `Q`) must vanish at the branch direction, forcing a next corner.
 This is the exact mirror of H9 and, unlike H9, it is where `Diff(P,Q)` lives.
 
+**(ESC-DESC) — the concrete continuation of (ESC).** `09` Theorem 2.1 gives the
+first Newton step on the escape side. Supply a well-founded measure on escape
+charts that strictly decreases at each peeling of the polynomial centre `A`
+while `H>=R+1` is preserved (or fails, which also closes the case), so that the
+descent terminates at `A` constant, where `05` Theorem 2.1 applies. The finite
+window `1<=H-R<=mu-1` of `08` Corollary 5.2 is the handle that the contact side
+does not have.
+
 **(BUDGET).** Exploit the two exact budgets of `03` (5),(6) and the adjunction
 identity of `05` (6) simultaneously. The unknowns are `mu`, `g_F`, the
 `(D_E,d_E,kap(E),ord_E(y))` of the finitely many dicriticals, and
@@ -128,11 +138,12 @@ Files, all in this directory, with per-file evidence labels:
 `02-darboux-rigidity-and-termination-nogo.md`, `03-dicritical-identities.md`,
 `04-h9-h10-bridge-davenport-zannier.md`,
 `05-canonical-class-and-escape-divisor-exclusion.md`, `07-unified-source-row.md`,
-`08-dicritical-escape-and-sheet-loss.md`, this file.
+`08-dicritical-escape-and-sheet-loss.md`,
+`09-escape-side-first-descent-step.md`, this file.
 Checkers: `check_r11_euler_frame.py`, `check_r11_darboux_rigidity.py`,
 `check_r11_dicritical.py`, `check_r11_dz_bridge.py`,
 `check_r11_canonical_class.py`, `check_r11_unified_row.py`,
-`check_r11_sheet_loss.py`. All PASS, all under a minute, no Groebner basis
+`check_r11_sheet_loss.py`, `check_r11_escape_descent.py`. All PASS, all under a minute, no Groebner basis
 over Q, no run over 60 seconds.
 
 Controller actions suggested (NOT taken here, per the worker protocol):
