@@ -20,7 +20,7 @@ fixtures=[
     (1,2,1,0,3),
     (1,3,1,0,2),
     (1,4,1,0,3),
-    (2,5,1,0,3),
+    (2,3,1,0,4),
 ]
 for j,(h,rho0,r,s,E) in enumerate(fixtures):
     U=r+h*E; V=s+rho0*E; W=rho0*r-h*s; c=rho0-h
