@@ -32,3 +32,15 @@ The local preflight replay passed under Python 3.14.7/SymPy 1.14.0. The
 standard-library modular scan returned ranks 2100 at `(lambda,mu)=(0,0)`,
 2123 at `(1,0)`, 2121 at `(0,1)`, and 2123 at `(1,1)` for each of
 `p=101,1009,32003`. These values are recorded as discovery diagnostics only.
+
+## Checkpoint 3 — sealed sCluster results
+
+Jobs `2791476` (exact controls) and `2791477` (modular rank) completed with
+exit `0:0`. The retrieved `SHA256SUMS` files pass the independent local
+checker. The exact job reproduced the X1 dual identities, the X2 seed and
+construction controls, the candidate rejection boundary, and the fixed-A
+mate obstruction under Python 3.11.2/SymPy 1.11.1. The modular job reproduced
+all four ranks at all three primes. No result changes the stated proof
+boundaries: there is no complete H6 elimination, no characteristic-zero
+unit-ideal computation for the raw rectangles, and no polynomial Keller
+collision.

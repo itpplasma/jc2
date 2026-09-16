@@ -58,7 +58,12 @@ outside HC1 scope.
 
 - `OPEN`: unrestricted JC2 and complete H6/native coverage.
 - `AUTHOR PROOF` inherited from X1: exact sparse fixed-`P` dual exclusion,
-  pending HC1 replay and independent review in this packet.
+  freshly replayed on sCluster and independently checked over all 2,125 Q
+  columns; it still awaits independent project review for any promotion.
 - `EXACT-CHECKED CONTROL`: X2 rational degree-three collision and failed
-  polynomialization; it is not a JC2 counterexample.
+  polynomialization, freshly replayed on sCluster; it is not a JC2
+  counterexample.
+- `EXACT-CHECKED SCOPED OBSTRUCTION`: fixed-A X2 polynomial mate problem is
+  empty by the nonunit factor `A_Y`; simultaneous corrections to A remain
+  open.
 - `OPEN`: any universal recurrence suggested by the finite mate scans.
