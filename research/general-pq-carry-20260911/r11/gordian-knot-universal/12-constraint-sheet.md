@@ -115,6 +115,10 @@ R2  angular/passport exclusion is dead: explicit DZ witnesses exist (`04` sec 3)
 R3  a purely local exclusion on the escape side is dead (`07` Prop 4.1)
 R3a the escape-side divisorial budget is CONSISTENT (`08` sec 4)
 R4  existence of a positive contact is not by itself contradictory (`03` Rmk 2.3)
+R5  the contact CONDITION is automatic at every D>=1 dicritical, so it selects
+    nothing; the whole content of the H9 terminal state is the mark H>=1 (`13`)
+R6  Delta_y = 0 is FALSE: the GGV starting-weight mark makes the y-free row
+    short (deg_x P(x,0) <= W/rho << mU), so H cannot be excluded that way (`14`)
 ```
 
 ## H. What is still open

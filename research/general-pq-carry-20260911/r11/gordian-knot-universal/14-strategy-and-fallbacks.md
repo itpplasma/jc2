@@ -70,17 +70,28 @@ structure, which by `13` is universal and therefore excludes nothing.
 
 **Exact missing lemma, in decreasing order of attractiveness.**
 
-**(B1) — the sharpest and cheapest.**
-> Show that for a B-minimal counterexample in the GGV standardisation,
-> `Delta_y = 0`, i.e. `max(m deg_x Q(x,0), n deg_x P(x,0)) = mnU`.
-
-By `11` Cor 3.3 this alone gives H9. It is a statement about ONE ROW of the
-standardised pair: the `y`-free row. `deg_x P = mU` and `deg_x Q = nU` hold by
-the top-vertex normalisation; (B1) says the `x`-leading coefficient of `P` or of
-`Q` does not vanish at `y=0`. **This is a finite, purely Newton-polygon
-question about the GGV standardisation and should be settled first.** If GGV
-standardisation already forces the `y`-free row to be full, H9 falls out
-immediately.
+**(B1) — REFUTED IN THIS LANE, do not retry.** The attractive version was:
+show `Delta_y=0` for a B-minimal counterexample, i.e.
+`max(m deg_x Q(x,0), n deg_x P(x,0)) = mnU`, which by `11` Cor 3.3 would give
+H9 outright. **It is false.** The GGV starting-weight mark bounds the `y`-free
+row: the support obeys `rho i - j <= W` at the starting corner, so at `j=0`,
+```
+deg_x P(x,0) <= W/rho,      deg_x Q(x,0) <= W'/rho,
+```
+which is in general far below `mU` and `nU`. Concretely, on the R9-02 descended
+control (`r=3,4`, marks `4i-j<=4r`, top monomials `x^{12}y^{36}` and
+`x^{16}y^{48}`, so `m=3, n=4, U=4, V=12`) one gets
+`deg_x P(x,0)<=3`, `deg_x Q(x,0)<=4`, hence
+`Delta_y = mnU - max(m*4, n*3) = 48 - 12 = 36 > 0`.
+So `Delta_y` is generically large and (B1) cannot hold. What survives is the
+BOUND `1 <= H <= Delta_y` of `11` Cor 3.2 together with the explicit upper
+estimate
+```
+Delta_y >= mnU - max(m W'/rho, n W/rho),
+```
+i.e. the mark is bounded but not excluded. Record: *the `y`-free row of a
+standardised pair is SHORT, not full; any argument assuming it is full is
+refuted by the starting-weight mark.*
 
 **(B2)** If `Delta_y>0`, use `1<=H<=Delta_y` together with the bounded box of
 `11` Cor 5.2 and the sourced row `W_{-(m+n)D}=kappa H` of `07` Cor 2.2 to run a
@@ -194,11 +205,13 @@ free coefficients of `q`, overdetermined by `d+3`.
 
 ## 7. Order of attack, and the decision rule
 
-1. **(B1)** — one row of the standardised pair. Cheapest, and alone gives H9.
+1. ~~(B1)~~ REFUTED above; skip.
 2. **(A-DESC)** with `I = H-R` inside the finite window `[1, mu-1]`.
-3. **(C-FIN)** via the top-form cancellation across weights.
-4. **(D-VAN)**, then **(E-BND)**.
-5. B16 via the `kappa`/Mason-Stothers form.
+3. **(B2)** inside the bounded box of `11` Cor 5.2, now that `13` has removed
+   the contact condition as a selector and (B1) has removed the cheap shortcut.
+4. **(C-FIN)** via the top-form cancellation across weights.
+5. **(D-VAN)**, then **(E-BND)**.
+6. B16 via the `kappa`/Mason-Stothers form.
 
 **Decision rule at every step.** State the predicted outcome before computing.
 If a route's missing lemma is shown to be equivalent to JC2 rather than weaker,
