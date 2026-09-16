@@ -145,8 +145,8 @@ the covering is etale and every fibre over `W_0` has exactly `mu` points. Take
 Lemma 3.1 shows this costs nothing: the weights `m,n`, the constant `kappa`,
 the Newton polygons of `P,Q` outside the origin, the top forms, and hence the
 GGV starting corner and every H6 chart datum are unchanged by a target
-translation. `04` records exactly which terminal-contact marks survive (all of
-them).
+translation. `02` section 4 (Lemma 4.1) records exactly which terminal-contact
+marks survive under that translation: all of them.
 
 ## 4. Controls
 

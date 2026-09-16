@@ -38,8 +38,8 @@ exists a prime divisor `E` at infinity with
 ```
 ord_E(P)=ord_E(Q)=0   and   Rt|_E=(Q^m/P^n)|_E   NONCONSTANT.        (1)
 ```
-Equivalently: `Phi(E)` is a CURVE in `C^2`, and it is not an orbit closure of
-the weighted `C^*`-action.
+Equivalently: `Phi(E)` is a CURVE in `C^2`, it is RATIONAL (being dominated by
+`E ~= P^1`), and it is not an orbit closure of the weighted `C^*`-action.
 
 *Proof.* Suppose not: every escape divisor has `Rt|_E` constant. Let
 `G=union_zeta B_zeta` be the union of the basins of `01`/`04` Theorem 5.1. By

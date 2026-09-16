@@ -26,7 +26,7 @@ C[x,y]^{V-lf} = C[P,Q];  V locally finite <=> C^* action <=> the four identities
 f = sum_lambda f_lambda with f_lambda in C[P,Q] honest polynomials, deg f_lambda <= w lambda
 ```
 
-## B. Boundary identities  (`03`, `08`)
+## B. Boundary identities  (`03`, `04`, `05`, `07`, `08`)
 
 ```
 for a dicritical E: ord_E(P)=-m D_E, ord_E(Q)=-n D_E, D_E in Z, and D_E>=0
@@ -174,5 +174,6 @@ R6  Delta_y = 0 is FALSE: the GGV starting-weight mark makes the y-free row
 
 Unrestricted JC2; H9; H10; B16 and every one of its strata; whether the `m0=0`
 source fibre is empty or nonempty. The named executable continuations are
-(ESC-DESC), (H-WINDOW), (BUDGET), (WEIGHT-EXPANSION), (B16 `m0=0`) in
-`06-terminal-status-and-handoff.md` section 5.
+(ROUTE G, primary), (ESC), (ESC-DESC), (MU<=2), (H-WINDOW), (BUDGET),
+(WEIGHT-EXPANSION), (H10) and (B16 `m0=0`), in
+`06-terminal-status-and-handoff.md` section 5 and `14` section 7.

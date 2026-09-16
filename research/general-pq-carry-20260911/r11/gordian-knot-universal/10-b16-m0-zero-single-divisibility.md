@@ -280,7 +280,8 @@ denominators). Consequently:
 > the `2d-1` remaining coefficient equations (those of `y^j`, `0<=j<=2d-2`)
 > together with the two marks `u_0=1` and `u_1=-3`, which the elimination has
 > already determined. It is overdetermined by `d+3`, in agreement with
-> Corollary 2.4.
+> Corollary 2.5 (Corollary 2.4 gives `d+4` before the automatic top
+> coefficient is discounted).
 
 All of `A` (i.e. `u`), `ell`, `v`, `L`, `V`, `M`, `N`, `U`, `T` are eliminated;
 only `q` remains, and the number of unknowns drops from `3d-1` to `d-2`.

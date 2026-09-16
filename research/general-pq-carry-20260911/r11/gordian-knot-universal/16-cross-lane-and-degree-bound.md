@@ -67,8 +67,11 @@ mu = sum_{D_E>=1} D_E d_E <= U sum_E a_E d_E + V sum_E b_E d_E
 ```
 QED
 
-**Remark 2.2.** (1) is slightly sharper than the Bezout bound
-`mu <= deg P deg Q <= m n (U+V)^2`, by a factor of about two at `U=V` and more
+**Remark 2.2.** (1) is sharper than the Bezout bound
+`mu <= deg P deg Q <= m n (U+V)^2`: precisely,
+`m n (U+V)^2 - 2 (2 m n U V) = m n (U-V)^2 >= 0`, so the Bezout bound is at
+least twice (1), with the ratio exactly two iff `U=V`. (It is NEVER equal to
+(1) for `U,V>=1`.) So (1) is better by a factor of at least two and more
 when the vertex is skew; but it is not a breakthrough, and it is recorded as the
 first concrete output of route (E-BND) of `14`, together with the method: bound
 each `D_E` by the Newton rectangle, then use the two budgets to sum.
