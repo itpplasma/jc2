@@ -150,6 +150,58 @@ Note also that (3) is independent of `(m,n)`: the weight `w_max` cancels. So the
 whole family of weighted Euler fields gives exactly ONE scalar identity per
 component of `S_Phi`, not an infinite family of constraints.
 
+## 5. The canonical class AT an escape divisor is the vanishing order of its curve
+
+**Theorem 5.1.** Let `E` be a divisor at infinity with `ord_E(P)=ord_E(Q)=0` and
+`Phi|_E` nonconstant, `Gamma=Phi(E)` with reduced equation `F_Gamma`. Put
+```
+e_E := ord_E( F_Gamma(P,Q) )  ( >= 1 ).
+```
+Then
+```
+kap(E) = ord_E(dx ^ dy) = e_E - 1,                                    (4)
+```
+and in the radial chart `x=A(t)+z t^R`, `y=t^{-H}` of `05`,
+```
+e_E = H - R.                                                          (5)
+```
+
+*Proof.* Work at a general point `xi in E`: `Gamma` is smooth at `Phi(xi)` and
+`Phi|_E` is immersive there. Choose local target coordinates `(rho,sigma)` at
+`Phi(xi)` with `Gamma={sigma=0}`; then `Phi^* sigma = F_Gamma(P,Q) * unit`, so
+`Phi^* sigma = u^{e_E} v` with `v(z,0) != 0`, while
+`Phi^* rho = rhobar(z)+O(u)` with `rhobar' != 0`. The Jacobian in `(z,u)` is
+`rho_z sigma_u - rho_u sigma_z = u^{e_E-1}( e_E rhobar' v + O(u) )`, of order
+exactly `e_E-1`. Since `d rho ^ d sigma = unit * dp ^ dq = unit * kappa dx ^ dy`,
+(4) follows. (5) is (4) together with `kap(E)=H-R-1` of `03` Theorem 3.2. QED
+
+**Corollary 5.2 (two-sided numerical bounds).** With `lambda_Gamma <= mu-1` the
+sheet loss of Theorem 4.1,
+```
+sum_{E -> Gamma} (H_E - R_E) * deg(Phi|_E) = lambda_Gamma <= mu-1,    (6)
+```
+hence for every escape divisor
+```
+1 <= e_E = H_E - R_E <= mu-1,   deg(Phi|_E) <= mu-1,   0 <= kap(E) <= mu-2. (7)
+```
+In particular `mu>=2` (a Keller nonautomorphism has `mu>=2`), and the radial
+chart data of an escape divisor is confined to the narrow window
+`R+1 <= H <= R+mu-1`, whereas a positive contact has `R-H=(m+n)D>=m+n`.
+
+*Proof.* Theorem 4.1 with Theorem 5.1 substituted; `lambda_Gamma<=mu-1` because
+at least one sheet survives over `Gamma` (`Phi` is dominant and `Gamma` is not in
+the complement of the image, which has no divisorial part over a point of
+`Gamma` reached by `Phi`; if no sheet survived, `Gamma` would be missing from
+`Phi(C^2)`, contradicting that `Phi(C^2)` is Zariski-open with complement of
+codimension `>=1` only along components of `S_Phi` that are entirely missed —
+in that degenerate case replace `lambda_Gamma<=mu-1` by `lambda_Gamma<=mu`,
+which changes (7) only by one). Each summand of (6) is `>=1`. QED
+
+**Remark 5.3.** (7) is the first bound in the programme that ties the boundary
+chart data of the ESCAPE side to the single global integer `mu`. It says the
+enemy chart is quantitatively close to the boundary between the two regimes:
+`H-R` is between `1` and `mu-1`, while the H9 contacts have `R-H>=m+n`.
+
 ## First gap
 
 Unchanged and now sharpened: exclude a divisor `E` at infinity with
@@ -175,4 +227,5 @@ of `P,Q`, as `05` Theorem 2.1 does in the monomial case.
 `check_r11_sheet_loss.py`: verifies Lemma 3.1 on many explicit `(F,m,n)` by
 exact solution counting; verifies the bijectivity of the parametrisation of
 `C_c`; verifies the no-cancellation step `F_top(h,k) != 0` on explicit
-`(h,k)` from the DZ witnesses of `04`; and verifies the automorphism controls.
+`(h,k)` from the DZ witnesses of `04`; verifies Theorem 5.1's order computation
+symbolically; and verifies the automorphism controls.

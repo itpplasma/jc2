@@ -111,5 +111,19 @@ for (P, Q, g1e, g2e) in [(x, y, x, y),
 report(ok6, 'P6 automorphism controls: all four inverse identities hold, '
             'S_Phi is empty, lambda=0 and (3) reads 0=0')
 
+# P7: Theorem 5.1, kap(E) = e_E - 1, symbolically in the chart
+zz, uu = sp.symbols('zz uu')
+ok7 = True
+for e_ in range(1, 6):
+    rho = sp.Function('rho')(zz) + uu*sp.Function('rho1')(zz)
+    vv = sp.Function('vv')(zz) + uu*sp.Function('vv1')(zz)
+    sig = uu**e_*vv
+    jac = sp.expand(sp.diff(rho, zz)*sp.diff(sig, uu) - sp.diff(rho, uu)*sp.diff(sig, zz))
+    lead = sp.simplify(sp.expand(jac*uu**(1 - e_)).subs(uu, 0))
+    want = e_*sp.diff(sp.Function('rho')(zz), zz)*sp.Function('vv')(zz)
+    ok7 = ok7 and sp.simplify(lead - want) == 0 and sp.simplify(lead) != 0
+report(ok7, 'P7 Theorem 5.1: the chart Jacobian has order exactly e_E-1 along E, '
+            'with leading coefficient e*rhobar *v != 0')
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact regressions for R11-08; no H9/H10/JC2 claim.')
