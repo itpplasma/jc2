@@ -40,11 +40,9 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 19 | Closed-form y-budget `d_y+sum ord_E(y) d_E=0`, `d_y=max(m deg_x Q(x,0), n deg_x P(x,0))>=m>=1` | `08` |
 | 20 | **Escape-side first Newton step:** index arithmetic `r' \| j`, `d_{r'k}=d_0+h'k`, and the leading equation `sum_k c_k (a_*^{h'})^k=0` | `09` |
 | 21 | `nu(f)>=nu_1(f)` for the monomial truncation `nu_1`; the monomial exclusion does NOT propagate up the key-polynomial tower (exact fixture) | `09` |
-| 22 | **B16, `m0=0` sector:** R10-06's three-equation cover system with six marks collapses to ONE divisibility in TWO polynomials `(N,Cbar)`; all six marks and three of the four degrees become automatic; the fibre is overdetermined by exactly 3, uniformly in `d` | `10` |
-| 23 | Second B16 reduction: `N` is eliminated, the condition becomes `U \| (1+G+z)(1+G-z)` with `G=((z^2-1)^3/128)Cbar^2`, and the factorisation `U=U_+U_-` gives the extremal-abc shape `U_+S_+ - U_-S_- = 2z` | `10` |
-| 24 | Third B16 reduction (`kappa` form): with `kappa=(z^2-1)Cbar/8`, `Q=kappa^2`, the ENTIRE `m0=0` sector is "`Psi=(z^2-1)Q^2+4Q-4` has a divisor of degree `4d-2` whose deviation from `(z^2-1)Q+2` is even", and `(z^2-1)Psi=[(z^2-1)Q+2]^2-(2z)^2` | `10` |
-| 25 | R10-06's three LEADING marks pin `lc(Cbar)`, `lc(U)`, `lc(N)`; they satisfy the reduction's own identity `2lc(U)=-lc(N)+lc(Cbar)^2/128` identically in `d` and both `theta` branches, so they are exactly TWO conditions and the overdetermination is 5, not 3 | `10` |
-| 26 | In the sub-case `Cbar` even, `B(z)=A(-z)`, `D=D_+(z)D_+(-z)` for any degree-`(2d-1)` factor `D_+` of `A`, and the DIVISIBILITY becomes automatic: only three scalar normalisations remain. A decidable test case | `10` |
+| 22 | **B16, `m0=0` sector:** `P2` and `P3` of R10-06's cover system are IDENTITIES; `L` and `V` are determined by `U` and `Cbar`; the whole sector is the single plane equation `3(ell^2-1-4y)=8u(u-1+y u_y)` in `u` and `cpoly` alone, overdetermined by `d+4` | `10` |
+| 23 | Exact `kappa`-form identities for the cover objects, including `(z^2-1)Psi=[(z^2-1)Q+2]^2-(2z)^2` and the never-degenerate Wronskian `W(A,B)=2[zG'-(1+G)]` | `10` |
+| 24 | R10-06's three LEADING marks satisfy the reduction's own identity `2lc(U)=-lc(N)+lc(Cbar)^2/128` identically in `d` and on both `theta` branches: an exact cross-check between R10-06's constants and this lane's lift bookkeeping | `10` |
 
 ## 3. What is REFUTED (do not retry)
 
@@ -63,6 +61,14 @@ not exist. Explicit constant-Wronskian witnesses are exhibited at `(2,3,1)`,
 `144`. Add to the dead-route list: *"exclude the terminal Belyi passport"* and
 *"search for angular data over Q only"* (the `(3,5,1)` witness is irrational;
 a rational grid search returns a false negative, as recorded in `03` section 5).
+
+**R-2. Derived objects are not unknowns (this lane's own error, twice).** Two
+drafts of `10` treated `ell`, `v` (hence `L`, `V`, `M`, `N`) as independent
+unknowns because R10-06's cover presentation lists them so. They are DEFINED
+from `u` and `cpoly`. Consequences: `P2` and `P3` are identities, `P1` is the
+only equation, and the counts published in those drafts (overdetermined by 3,
+then by 5, then a positive expected dimension in a sub-case) were all wrong. The
+correct count is overdetermined by `d+4`. Full record in `10` section 6.
 
 **R-1. An incomplete premise in this lane's own B16 note, corrected.** The first
 draft of `10` claimed equivalence with "the system and all its marks" while
@@ -154,25 +160,13 @@ degree `2d-2` with `N(1)=5/2` and `Cbar in C[z]` of degree `2d-4` have
 defect is only 3, no counting or degree argument can close it; the proof must
 use the structure of the divisibility. The `m0 != 0` sector is untouched here.
 
-**(B16-EVEN) — decidable now.** `10` Theorem 7.1: when `Cbar` is even the
-divisibility discharges itself, and only three scalar normalisations remain on
-`d-2` free coefficients. Decide this sub-case. If it has a solution, the `m0=0`
-source fibre is nonempty and that route to B16 is refuted; if the conditions are
-inconsistent, the mechanism is the first exclusion in the sector beyond
-R10-06's one-drop theorem. Either outcome is decisive; the lane makes no
-prediction.
-
-**(B16 continuation).** By `10` Theorem 5.1 the sector is now a single
-parity-constrained factorisation problem for one explicit polynomial `Psi` built
-from one unknown `kappa`. The strictly smaller, fully concrete sub-case is
-`kappa` even or odd, where `A(-z)=B(z)`, `AB` is even, and the parity condition
-becomes a symmetry constraint on the chosen divisor. Also, `10` Remark 4.2 gives
-the Bezout shape
-`U_+ S_+ - U_- S_- = 2z` with both products of degree `4d-2`: the same
-extremal-abc structure that `04` Theorem 1.1 identified on the H9 side. Try the
-Mason-Stothers/Wronskian machinery there; the Wronskian is computed exactly,
-`W(1+G+z, 1+G-z) = 2[z G' - (1+G)]`, of degree exactly `4d-2` with leading
-coefficient `2(4d-3) lc(G)`, so it never vanishes and the machinery applies.
+**(B16, `m0=0`).** By `10` Corollary 2.3 the sector is the single plane equation
+`3(ell^2-1-4y)=8u(u-1+y u_y)` with `ell=y^3 cpoly^2/2-2u+1`, in the two unknowns
+`u` (degree `2d-1`) and `cpoly` (degree `d-2`), with four scalar marks. It is
+overdetermined by `d+4`, growing with `d`. The quadratic cover adds nothing. The
+`kappa` identities of `10` section 4 put the pair `(A,B)=(1+z+G, 1-z+G)` into
+the extremal-abc shape with a never-degenerate Wronskian, which is the concrete
+continuation.
 
 **(H10).** By `04` Theorem 4.1 the H10 residual source must be supported on the
 escape divisors. Any H10 adjoint/separator built only from contact data
