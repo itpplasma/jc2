@@ -147,6 +147,32 @@ ok7 = all(second_reduction(d, Nc, Cc) for (d, Nc, Cc) in
 report(ok7, 'P7 Theorem 4.1: T even, (1-s)Pi = T^2-z^2, T=-(1+G) mod U, '
             'U|T^2-z^2 <=> U|(1+G)^2-z^2, marks and degrees')
 
+# ---- P8: Lemma 4.3 -----------------------------------------------------------
+Cb2 = sp.Function('Cb2')
+G_s = ((z**2 - 1)**3/128)*Cb2(z)**2
+A_s = sp.expand(1 + z + G_s)
+B_s = sp.expand(1 + z*0 + 1 - z + G_s - 1)   # = 1 - z + G_s
+B_s = sp.expand(1 - z + G_s)
+ok8 = (sp.simplify(A_s.subs(z, -1)) == 0 and sp.simplify(B_s.subs(z, 1)) == 0
+       and sp.simplify(A_s.subs(z, 1) - 2) == 0
+       and sp.simplify(B_s.subs(z, -1) - 2) == 0)
+# order exactly 1 at the vanishing point (derivative nonzero there)
+ok8 = ok8 and sp.simplify(sp.diff(A_s, z).subs(z, -1) - 1) == 0 \
+    and sp.simplify(sp.diff(B_s, z).subs(z, 1) + 1) == 0
+report(ok8, 'P8a (13): (z+1)|A and (z-1)|B, each to order exactly 1; '
+            'A(1)=B(-1)=2')
+W_s = sp.expand(A_s*sp.diff(B_s, z) - sp.diff(A_s, z)*B_s)
+report(sp.simplify(sp.expand(W_s - 2*(z*sp.diff(G_s, z) - (1 + G_s)))) == 0,
+       'P8b (15): W(A,B) = 2[z G  - (1+G)] exactly')
+# leading coefficient of W for explicit Cbar
+for dd, Cc in [(5, [2, -1, 3, 1, 1, -2, 4]), (6, [1, 1, -1, 2, 3, 1, -2, 1, 5])]:
+    Cbar = sum(sp.Rational(ci)*z**i for i, ci in enumerate(Cc))
+    Gp = sp.expand(((z**2 - 1)**3/128)*Cbar**2)
+    Wp = sp.expand(2*(z*sp.diff(Gp, z) - (1 + Gp)))
+    ok = (sp.degree(Wp, z) == 4*dd - 2
+          and sp.simplify(sp.LC(sp.Poly(Wp, z)) - 2*(4*dd - 3)*sp.LC(sp.Poly(Gp, z))) == 0)
+    report(ok, 'P8c deg W = 4d-2 and lc(W)=2(4d-3)lc(G) at d=%d' % dd)
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact reformulation regressions for R11-10; B16 is NOT proved, '
       'no stratum is excluded, the m0!=0 sector is untouched.')

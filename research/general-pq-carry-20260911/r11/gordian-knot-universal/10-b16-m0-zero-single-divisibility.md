@@ -163,6 +163,26 @@ extremal-`abc` shape that `04` Theorem 1.1 identified on the H9 side. It is the
 most promising structure in the `m0=0` sector and, to this lane's knowledge, has
 not been used. **No exclusion is claimed from it here.**
 
+**Lemma 4.3 (free structure of `A` and `B`).** `G` vanishes to order exactly 3
+at each of `z=+-1` (it is `(z^2-1)^3/128` times a square with `Cbar(+-1) != 0`
+generically, and to order `>=3` always). Hence
+```
+A(-1)=0 and ord_{z=-1}A=1,    B(1)=0 and ord_{z=1}B=1,
+A(1)=2,                       B(-1)=2,                                (13)
+```
+so `(z+1) | A`, `(z-1) | B`, each exactly once, while `U(+-1)=1` makes `U`
+coprime to `z^2-1`. Therefore
+```
+U_+ | A/(z+1),   U_- | B/(z-1),   both quotients of degree 4d-3.       (14)
+```
+The Wronskian of the pair is computed exactly:
+```
+W(A,B) = A B' - A' B = 2[ z G' - (1+G) ],   deg W = 4d-2,
+lc(W) = 2(4d-3) lc(G) != 0,                                           (15)
+```
+so `W` never vanishes and the Mason-Stothers/Wronskian machinery is available on
+(12) without a degeneracy case. This is the concrete continuation point.
+
 ## First gap
 
 Emptiness of (1)-(3), equivalently of (10)-(11), for every `d>=5`. This file
