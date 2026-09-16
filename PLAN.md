@@ -48,7 +48,7 @@ Status (hc1, 16 Sep 15:13): sCluster jobs 2791476/2791477 completed; manifests a
 ### R15-X1 direct Poisson counterexample producer
 
 Owner: `worker/r15-x1-poisson-counterexample-ert-20260916`
-Status (x1, 16 Sep 16:52): launching cap-16 and cap-20 exact fixed-F arrays for n=2,4,6; expected end: retrieve and independently verify all certificates, then hand off bounded diagnostics
+Status (x1, 16 Sep 17:48): cap-16 array completed and retrieved; all 15 exact certificates checksum-verified; cap-20 array still running; expected end: retrieve and independently verify cap-20, then hand off bounded diagnostics
 
 ### H9
 
