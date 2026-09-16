@@ -51,8 +51,11 @@ def qualifies(node: dict) -> bool:
 
 def load_graph_nodes() -> dict[str, list[str]]:
     data = yaml.safe_load(GRAPH_PATH.read_text())
+    raw_nodes = data.get("nodes", [])
+    if isinstance(raw_nodes, dict):
+        raw_nodes = [dict(node, id=node_id) for node_id, node in raw_nodes.items()]
     out: dict[str, list[str]] = {}
-    for n in data.get("nodes", []):
+    for n in raw_nodes:
         if not is_live(n) or not qualifies(n):
             continue
         files = node_files(n)
