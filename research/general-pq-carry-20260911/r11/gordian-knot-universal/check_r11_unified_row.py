@@ -120,5 +120,16 @@ for (P, Q) in [(x, x*y), (x**2*y*(y + 1)**3, x*y*(y + 1)), (x, x**2)]:
 report(ok6, 'P6 non-Keller controls FAIL (5): no single row with a nonzero '
             'constant source  ' + str(why))
 
+# P7: local solvability of the escape row system (hostile control)
+ok7 = True
+cJH = sp.Symbol('cJH', nonzero=True)
+for kap in range(0, 5):
+    Pe = z
+    Qe = cJH/(kap + 1)*u**(kap + 1)
+    expr = sp.expand(sp.diff(Pe, z)*sp.diff(Qe, u) - sp.diff(Pe, u)*sp.diff(Qe, z))
+    ok7 = ok7 and sp.simplify(expr - cJH*u**kap) == 0
+report(ok7, 'P7 the escape row system is LOCALLY solvable for every kap>=0 '
+            '(hostile control: no local obstruction)')
+
 print('TOTAL FAILS', fails)
 print('SCOPE: exact regressions for R11-07; no H9/H10/JC2 claim.')

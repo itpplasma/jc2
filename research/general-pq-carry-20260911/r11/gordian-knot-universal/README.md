@@ -18,3 +18,4 @@ Checkers (all PASS, all under a minute, no Groebner over Q):
     python3 check_r11_dicritical.py
     python3 check_r11_dz_bridge.py
     python3 check_r11_canonical_class.py
+    python3 check_r11_unified_row.py

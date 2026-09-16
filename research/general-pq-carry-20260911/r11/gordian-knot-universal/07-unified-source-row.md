@@ -154,3 +154,31 @@ unchanged: no mechanism yet forbids a solution of Corollary 2.3's system with
 fixtures in several charts; verifies Corollary 2.2 reproduces (T) with the
 correct sign; and verifies that a non-Keller control produces more than one
 nonzero row source.
+
+## 4. Hostile control for (ESC): the escape row system is LOCALLY solvable
+
+**Proposition 4.1.** For every integer `kap>=0` and every `c_J H != 0` the local
+system of Corollary 2.3 has a solution: take
+```
+P = z,     Q = (c_J H/(kap+1)) u^{kap+1}.
+```
+Then `p_0=z`, `q_{kap+1}=c_J H/(kap+1)`, all other coefficients vanish, and
+`W_nu = (kap+1) p_0' q_{kap+1} delta_{nu,kap+1} = c_J H delta_{nu,kap+1}`,
+which is exactly (5). Equivalently, the holomorphic map
+`Psi(z,u)=(z, c u^{kap+1})` has Jacobian `c(kap+1)u^{kap}`, degenerate along
+`E={u=0}` to order exactly `kap`.
+
+*Proof.* Direct substitution in (4). QED
+
+**Consequence (blacklist entry).** The escape-side row system, taken by itself,
+has no local obstruction at any `kap(E)>=0`. Therefore **(ESC) cannot be closed
+by the local row system alone**: exactly as R9-02 showed for the contact side
+that support/contact/defect data alone cannot exclude a contact, the escape side
+needs the complete global marks (original polynomial descent through the chart,
+the inverse binomial source equations, both endpoints, and the finite support of
+`P,Q`). Do not attempt a purely local exclusion of Corollary 2.3.
+
+This also explains structurally why `05` Theorem 2.1 succeeds: it does NOT argue
+locally at `E`; it uses the global finiteness of the support of `P` and `Q` in
+the translated coordinates, through the no-cancellation property of a monomial
+valuation, and lands on the global identity `J(P,Q)(x,b_0)=0`.

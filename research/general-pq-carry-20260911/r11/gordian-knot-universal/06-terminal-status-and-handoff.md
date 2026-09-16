@@ -31,6 +31,8 @@ constraint on the side of the boundary where the obstruction actually lives.
 | 11 | **Basin theorem:** `Phi` is injective on each basin `B_zeta` of the backward Euler flow; `C^2 \ G` is Lebesgue-null; `G=C^2 <=> mu=1 <=>` JC2 | `04` |
 | 12 | Canonical class: `kap(E_zeta)=m+n-1`; `kap(E)>=-((m+n)D_E+1)` with equality `<=>` contact; `kap(E)>=0` at an escape divisor; adjunction `mu(m+n-1)+sum kap(E)d_E=2g_F-2` | `05` |
 | 13 | **Monomial escape divisors are impossible** for a Keller pair; every escape divisor needs a nontrivial polynomial centre / key polynomial | `05` |
+| 14 | **Unified source row:** in the radial chart at ANY boundary divisor, `J(P,Q)=kappa` is EXACTLY `W_nu(P,Q)=kappa H delta_{nu,kap(E)+1}`, one sourced row and all others homogeneous. H9 is this row at a contact (where it sits at the leading row and reproduces (T) exactly); H10/`Diff(P,Q)` is the same row at an escape divisor, sitting `kap(E)` rows above the leading row | `07` |
+| 15 | `automorphism <=> kap(E)<0 for every boundary divisor <=>` the sourced row never sits above the leading row | `07` |
 
 ## 3. What is REFUTED (do not retry)
 
@@ -50,7 +52,13 @@ not exist. Explicit constant-Wronskian witnesses are exhibited at `(2,3,1)`,
 *"search for angular data over Q only"* (the `(3,5,1)` witness is irrational;
 a rational grid search returns a false negative, as recorded in `03` section 5).
 
-**R3. Existence of a positive contact is not by itself contradictory.** By `03`
+**R3. A purely LOCAL exclusion on the escape side is dead.** `07` Proposition
+4.1 exhibits, for every `kap(E)>=0`, an explicit local solution
+`P=z, Q=(kappa H/(kap+1))u^{kap+1}` of the whole escape row system. So (ESC)
+cannot be closed by the local rows alone; it needs the global marks, exactly as
+R9-02 showed on the contact side.
+
+**R4. Existence of a positive contact is not by itself contradictory.** By `03`
 (5), a dicritical with `D_E>=1` exists for EVERY Keller pair, automorphisms
 included. Any H9 argument must use the extra marks, above all `ord_E(y)=H>=1`.
 
@@ -68,7 +76,8 @@ divisor. **The programme is missing a second descent, on the escape side.**
 
 ## 5. Exact next executable targets, in priority order
 
-**(ESC) — highest value.** Let `E` be an escape divisor:
+**(ESC) — highest value.** By `07` Corollary 2.3 this is now an explicit finite
+row system. Let `E` be an escape divisor:
 `x=A(t)+z t^R`, `y=t^{-H}`, `A` nonconstant, `H>=R+1`, `ord_E(P)>=0`,
 `ord_E(Q)>=0`, `J(P,Q)=kappa in C^*`. Derive a contradiction, or a strict
 descent in a well-founded measure. `05` Theorem 2.1 settles the monomial case
@@ -104,14 +113,14 @@ Files, all in this directory, with per-file evidence labels:
 `00-working-packet.md`, `01-global-euler-frame.md`,
 `02-darboux-rigidity-and-termination-nogo.md`, `03-dicritical-identities.md`,
 `04-h9-h10-bridge-davenport-zannier.md`,
-`05-canonical-class-and-escape-divisor-exclusion.md`, this file.
+`05-canonical-class-and-escape-divisor-exclusion.md`, `07-unified-source-row.md`, this file.
 Checkers: `check_r11_euler_frame.py`, `check_r11_darboux_rigidity.py`,
 `check_r11_dicritical.py`, `check_r11_dz_bridge.py`,
-`check_r11_canonical_class.py`. All PASS, all under a minute, no Groebner basis
+`check_r11_canonical_class.py`, `check_r11_unified_row.py`. All PASS, all under a minute, no Groebner basis
 over Q, no run over 60 seconds.
 
 Controller actions suggested (NOT taken here, per the worker protocol):
-add the two refuted routes R1 and R2 to the PLAN section 7 stop list; record
+add the refuted routes R1, R2 and R3 to the PLAN section 7 stop list; record
 (ESC) as a live item; do not promote anything in this lane without an
 independent review, in particular not Theorem 3 of `02`, on which R1 depends.
 
