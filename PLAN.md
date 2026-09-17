@@ -1,4 +1,4 @@
-# JC2 — R25 doubled-source equalizer frontier
+# JC2 — R25 off-diagonal étale collision frontier
 
 17 September 2026. **OPEN.** Work directly on `main`. No polynomial inverse or genuine polynomial Keller counterexample has been obtained.
 
@@ -22,9 +22,11 @@ reviewed minimal-counterexample reduction to literal RNS
  -> R25 terminal saturation / raw-native controls
  -> raw first native boundary generically saturated             [CLOSED AS PRIMARY PRODUCER]
  -> Keller flatness + Wang intersection                         [LITERATURE-PROVED]
- -> decide Delta_H+ in (Delta_P,Delta_Q) on doubled source      [PRIMARY OPEN]
- -> if YES: H_+ in C[P,Q] and test strict legal degree descent
- -> if NO: exact off-diagonal H_+ collision observable
+ -> A=C[P,Q] -> B=C[x,y] is etale                              [PROVED]
+ -> doubled source splits diagonal/off-diagonal via e=D/kappa  [PROVED]
+ -> decide Delta_H+ in C_off                                   [PRIMARY OPEN]
+ -> if ZERO: H_+ in C[P,Q], then prove strict legal degree descent
+ -> if NONZERO: exact etale collision observable at nonproper ends
  -> conductor/companion consumer                               [SECONDARY OPEN]
  -> ORIGINAL_DEGREE_ONE / COUNTEREXAMPLE
 ```
@@ -39,8 +41,9 @@ Read first:
 - `research/r25-terminal-algebraization/03-wang-field-intersection.md`;
 - `research/r25-terminal-algebraization/04-field-descent-certificate.md`;
 - `research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md`;
+- `research/r25-terminal-algebraization/06-etale-diagonal-idempotent.md`;
 - `docs/proof-graph-r25.yaml`;
-- `docs/conductor-companion-intersection.md` and `docs/route-ledger.md`.
+- `docs/conductor-companion-intersection.md`, `docs/route-ledger.md`.
 
 ## Standing normal form
 
@@ -57,207 +60,167 @@ with `U,V` in their literal closed native rectangles. Excluding every such polyn
 
 Work first in primitive normal `(1,2)`, `u` even, `v>u`, maximal-span squarefree face, simple nonzero root, `delta=2v-u`.
 
-## Established R24 algebraization gain
+## R24 algebraization gain
 
-R24 proves in this strongest sector that the selected `r`-th root of the normalized `P`-series is Laurent-polynomial for every row `<2 delta`. Native support pulls coefficients through `j=delta+1` back to an actual polynomial approximate root
+R24 globalizes the selected `r`-th root of the normalized `P`-series far enough to obtain an actual polynomial approximate root
 
 ```text
 H_+ in C[x,y].
 ```
 
-The remainder `P-H_+^r` loses the northeast corner and ordinary degree. This is genuine original-ring information, but is not yet a legal Keller descent because `H_+` has not been proved to belong to `C[P,Q]`.
+Its remainder `P-H_+^r` loses the northeast corner and ordinary degree. This is genuine original-ring information, but not yet legal Keller descent because target-algebra membership of `H_+` is open.
 
-The first possible native failure of the formal root remains
+## R25 first-boundary result: stop the row staircase
 
-```text
-j=delta+2,   t^2 z = 1/y.
-```
-
-## R25 row-saturation result: stop the first-boundary staircase
-
-In the smallest sector
+In the smallest sector `(u,v;r,s)=(2,3;2,3)`, `delta=4`, the raw row-6 spaces are
 
 ```text
-(u,v;r,s)=(2,3;2,3), delta=4,
 V6^P=span(W,W^2),
-V6^Q=span(1,W,W^2,W^3),
+V6^Q=span(1,W,W^2,W^3).
 ```
 
-the formally centered terminal pair has an apparent constant cokernel. Retaining the raw displacement
+The formally centered terminal pair has an apparent constant cokernel, but retaining the raw displacement
 
 ```text
 A0=(W-c)^2,
 B0=beta(W-c)^3+b(W-c)
 ```
 
-makes the restricted map
+makes the restricted map surjective for every `c!=0`; an exact maximal minor is `16 b c^2`.
 
-```text
-T6,c(u,v)=u[3 beta(W-c)^2+b]-2(W-c)v
-```
-
-surjective for every `c!=0`; an exact maximal minor is `16 b c^2`.
-
-The literal-polynomial control in `02-raw-shift-saturation-and-pivot.md` realizes this displacement with
-
-```text
-z=x^2y,
-Z=y^2(z-1)-c,
-P0=Z^2+x^3/3,
-Q0=beta Z^3+bZ+(beta/2)x^3Z.
-```
-
-It is deliberately not Keller:
-
-```text
-J(P0,Q0)=z(3z-2)(b+(beta/2)x^3).
-```
-
-But its terminal leading pair is the exact raw displaced pair, and
+`02-raw-shift-saturation-and-pivot.md` realizes this displacement with literal source polynomials and gives the explicit constant preimage
 
 ```text
 u=W/(bc),
-v=1/(2c)-(3beta/(2b))W+(3beta/(2bc))W^2
+v=1/(2c)-(3beta/(2b))W+(3beta/(2bc))W^2.
 ```
 
-satisfies `T6,c(u,v)=1`. These directions have literal original-polynomial row-6 witnesses. Explicit native corrections cancel the complete former first-boundary constant mismatch; the next transformed-Jacobian error begins at `4bW t^6`.
+Literal native corrections cancel the complete former first-boundary constant mismatch. The control itself is not Keller; it proves only that the generic raw first native boundary is saturated. **Do not continue the same unrestricted terminal-row staircase as the primary strategy.**
 
-**Durable conclusion:** the raw first native boundary is generically saturated by actual original-polynomial directions. Do not continue the same row-by-row cokernel staircase as the primary strategy. The exceptional centered stratum `c=0` remains special, but no theorem forces a hypothetical minimal Keller survivor onto it.
+## Verified flatness and Wang intersection
 
-## Verified flatness and intersection inputs
-
-Miyanishi–Robbiano–Wang, *Proc. Amer. Math. Soc.* **109** (1990), 327–330, DOI `10.1090/S0002-9939-1990-1021901-3`, proves under the Jacobian hypothesis that
+Miyanishi–Robbiano–Wang, *Proc. Amer. Math. Soc.* **109** (1990), 327–330, DOI `10.1090/S0002-9939-1990-1021901-3`, proves that under the Jacobian hypothesis
 
 ```text
-B=C[x,y]
-is flat over
-A=C[P,Q].
+B=C[x,y] is flat over A=C[P,Q].
 ```
 
-The same paper explicitly records in characteristic zero
+The same paper records in characteristic zero
 
 ```text
 C[x,y] intersect C(P,Q)=C[P,Q],
 ```
 
-citing S. S. Wang, *J. Algebra* **65** (1980), 453–494, pp. 479–481, DOI `10.1016/0021-8693(80)90233-1`. A nonzero constant Jacobian is reduced to determinant `1` by target scaling.
+citing S. S. Wang, *J. Algebra* **65** (1980), 453–494, pp. 479–481. These are now legal dependencies.
 
-These are now legal dependencies; see `03-wang-field-intersection.md` and `05-flatness-equalizer-collapse.md`.
+## Denominator layer closed
 
-## Exact doubled-source reduction
-
-Put
+On the doubled source set
 
 ```text
-R=C[x1,y1,x2,y2],
-I=(P1-P2,Q1-Q2),
-Delta_h=h(x1,y1)-h(x2,y2).
+M=B tensor_A B
+ = C[x1,y1,x2,y2]/(Delta_P,Delta_Q),
+Delta_h=h1-h2.
 ```
 
-For any polynomial `h in C[x,y]`, `04-field-descent-certificate.md` proves
+`04-field-descent-certificate.md` gives
 
 ```text
 h in C(P,Q)
-iff
-there exists 0!=a(P,Q) with a(P1,Q1) Delta_h in I.
+iff some nonzero target a(P,Q) kills Delta_h in M.
 ```
 
-Keller flatness sharpens this. Since
-
-```text
-R/I = B tensor_A B
-```
-
-is `A`-flat and hence `A`-torsion-free, every nonzero target denominator cancels. Combining with Wang gives the exact equivalence
+Flatness makes `M` `A`-torsion-free, so every target denominator cancels. With Wang:
 
 ```text
 h in C(P,Q)
 iff h in C[P,Q]
-iff Delta_h in I.                                   (E)
+iff Delta_h=0 in M.                                  (E)
 ```
 
-Thus there is **no target-annihilator subproblem left**. Searching for target torsion is wasted effort.
+**Do not search for target annihilators or target torsion. That subproblem is closed.**
 
-For the R24 root the primary question is exactly
+## Explicit diagonal/off-diagonal splitting
 
-```text
-Delta_H+ = H_+(x1,y1)-H_+(x2,y2)
-        ?in
-I=(P1-P2,Q1-Q2).                                    (PRIMARY)
-```
-
-A positive answer must exhibit a finite polynomial identity
+Write sequential divided differences
 
 ```text
-Delta_H+ = G(P1-P2)+K(Q1-Q2).                       (1)
-```
-
-It immediately proves `H_+ in C[P,Q]`. A negative answer simultaneously proves `H_+ notin C(P,Q)` and supplies a genuine generic collision observable.
-
-## Universal divided-difference control
-
-Sequential divided differences give
-
-```text
-P1-P2=A_P(x1-x2)+B_P(y1-y2),
-Q1-Q2=A_Q(x1-x2)+B_Q(y1-y2),
+Delta_P=A_P Delta_x+B_P Delta_y,
+Delta_Q=A_Q Delta_x+B_Q Delta_y,
 D=A_P B_Q-A_Q B_P.
 ```
 
-The adjugate identities imply
+The adjugate identities give
 
 ```text
-D(x1-x2), D(y1-y2) in I,
-D Delta_h in I for every polynomial h,
+D Delta_x=D Delta_y=0 in M,
 D|diagonal=kappa.
 ```
 
-This does **not** solve (PRIMARY): `D` depends on the two source points and is not a target coefficient. The live problem is exact membership of `Delta_H+` itself, not source-dependent annihilation.
+Since flat + finitely presented + `Omega_(B/A)=0` makes `A->B` étale, `M` is reduced and the diagonal is open and closed. `06-etale-diagonal-idempotent.md` proves
 
-## Primary producer — exact equalizer membership of H_+
+```text
+D^2=kappa D in M,
+e=D/kappa is the diagonal idempotent.
+```
 
-Use the explicit R24 formula for `H_+` on both source copies and reduce `Delta_H+` directly modulo `(Delta_P,Delta_Q)`, without saturation by target polynomials.
+Thus the actual off-diagonal collision algebra is
+
+```text
+C_off=(1-e)M
+     = C[x1,y1,x2,y2]/(Delta_P,Delta_Q,D).           (C)
+```
+
+It is an étale, quasi-finite `B`-algebra. It need not be finite; nonproperness remains the essential escape route, so do not infer a simply-connectedness contradiction.
+
+Every `Delta_h` vanishes on the diagonal and therefore lives entirely in `C_off`. For the R24 root:
+
+```text
+H_+ in C[P,Q]
+iff Delta_H+=0 in C_off.                              (H)
+```
+
+Equivalently, test `Delta_H+` modulo `(Delta_P,Delta_Q,D)`. For this diagonal-vanishing element, adding `D` does not weaken the original equalizer test.
+
+## Primary producer — the H_+ class in C_off
+
+Compute the explicit R24 difference
+
+```text
+Delta_H+=H_+(x1,y1)-H_+(x2,y2)
+```
+
+inside the concrete algebra (C), retaining the literal RNS/native support at both source copies.
 
 ### Positive branch
 
-Construct `G,K` in (1). Then write
-
-```text
-H_+=Theta(P,Q)
-```
-
-and consume the known lower-degree residual `P-H_+^r`. Success still requires an actual strict decreasing invariant in the minimal-counterexample setup; target-ring membership alone is not the final theorem.
+Prove `Delta_H+=0` in `C_off`. Then (H) gives `H_+=Theta(P,Q)`. Consume the known lower-degree residual `P-H_+^r` and prove a **strict** minimal-degree/target-field descent. Target-ring membership alone is not terminal success.
 
 ### Negative branch
 
-Prove exact nonmembership of `Delta_H+` in `I` on a surviving universal RNS stratum. Then retain its nonzero class on the off-diagonal doubled source and feed its support/valuations into `docs/conductor-companion-intersection.md`. This is concrete collision data; do not replace it with generic conductor rhetoric.
+Prove the class survives. It is then already a genuine element of the actual étale off-diagonal collision algebra, not an abstract or formal collision. Compute its valuations/support at the RNS nonproper ends and feed those exact data into `docs/conductor-companion-intersection.md`.
 
 ## Exact tactics
 
-1. Expand `Delta_H+` from the R24 native coefficient formula, not an abstract new variable.
-2. Reduce modulo `Delta_P,Delta_Q` while preserving both literal RNS rectangles.
-3. Use the divided-difference determinant only to separate/remove diagonal factors; do not count it as a target denominator.
-4. Search directly for a syzygy (1), first in the strongest `(1,2)`, even-`u`, maximal-squarefree sector.
-5. If no syzygy exists, isolate the first support/valuation class surviving on an off-diagonal component and combine it with the existing conductor/companion identities.
-6. If a syzygy exists, invoke Wang/flatness immediately and prove legal degree descent from `P-H_+^r`.
-7. Keep the counterexample lane symmetric: every globally consistent off-diagonal system should also be solved constructively for exact polynomial `P,Q`.
+1. Expand `Delta_H+` from the R24 coefficient/support formula, not from an abstract placeholder.
+2. Reduce directly modulo `Delta_P,Delta_Q,D` in the strongest primitive `(1,2)`, even-`u`, maximal-squarefree sector.
+3. Use native support and the pre-parameter common-prefix divisibility to locate the first possible nonzero term of the class on each nonproper end.
+4. If the class is zero, construct the explicit syzygy and immediately attempt legal degree descent.
+5. If nonzero, compute its end valuations and combine only those concrete values with the existing conductor/companion identities.
+6. Preserve constructive counterexample symmetry for every surviving off-diagonal system.
 
 ## Blocked inferences
 
 Do not use:
 
 - centered terminal-coordinate cokernels as native invariants without transporting native spaces;
-- approximate-root status or integrality as target-field membership;
+- approximate-root status or integrality as target membership;
 - target torsion/annihilator searches: flatness eliminates them;
-- the source-dependent determinant `D` as if it were a target coefficient;
-- conductor specialization without a concrete equalizer/collision bridge;
+- the source-dependent `D` as a target denominator—it is the diagonal idempotent `kappa e`;
+- nonzero `C_off` as a finite étale cover contradiction without proving finiteness/properness;
+- conductor specialization without concrete collision data;
 - `gcd(A',B')=1` as injectivity or ring equality;
-- target eliminant polynomiality alone to exclude Kummer monodromy;
 - formal/rational/common-power controls as polynomial Keller examples.
-
-## Counterexample symmetry
-
-At every consistent doubled-source collision system, pursue both outcomes. A negative result counts only after exact `P,Q in C[x,y]`, exact `J(P,Q)=kappa!=0`, and an independent noninvertibility certificate such as a verified collision or generic degree greater than one.
 
 ## Evidence
 
@@ -273,6 +236,12 @@ These verify named algebra and controls only. R24/R25 universal claims remain **
 
 ## Exact next action
 
-Do not compute the next unrestricted terminal row and do not search for target annihilators. Compute whether the explicit R24 difference `Delta_H+` lies in `(Delta_P,Delta_Q)` on the doubled source. This one exact ideal-membership problem now bifurcates directly into either a legal target-algebra descent or a concrete collision/conductor producer.
+Do not compute another unrestricted terminal row, do not search for target annihilators, and do not restart generic conductor theory. Compute the explicit class
+
+```text
+Delta_H+ mod (Delta_P,Delta_Q,D)
+```
+
+on the strongest RNS sector. Its vanishing gives a Wang/flatness-backed legal target-algebra route; its survival gives the concrete étale collision observable needed by the global nonproper/conductor route.
 
 Terminal verdict: **OPEN**.
