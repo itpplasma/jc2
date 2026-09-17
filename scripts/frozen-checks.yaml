@@ -473,6 +473,24 @@ R20_RESIDUE_RANK_DEAD:
   provenance: gate-run
   result: PASS
   seconds: 10.57
+R20_ZERO_ROOT_FACE_GAP:
+  cap_seconds: 600
+  command:
+  - python3 research/r21-zero-root-face/check_zero_root.py
+  - python3 research/r21-zero-root-face/oracle_zero_root.py
+  cwd: .
+  date: '2026-09-17'
+  expect: 'PASS: 117 independently generated signed faces'
+  files:
+    research/r21-zero-root-face/00-working-packet.md: 494805e287fd89f2884621dc5a79168b05232f645c343ecbe9c5a156758cd24a
+    research/r21-zero-root-face/01-zero-root-exclusion.md: 76eb43a8540d5975e2386357ab38bd1a8a53b0728a212306f892b9f9f4112486
+    research/r21-zero-root-face/check_zero_root.py: cd9307aad20f6865c43129541d3d6d47c9fbae8b3628496f70bc0c8707261f97
+    research/r21-zero-root-face/oracle_zero_root.py: 1d234ffc9ca5d87e0926a71f86115762de5f274e03b6c0965c825dec7c93e769
+    research/r21-zero-root-face/results/checker.json: d5cc75c0144a246605b6096acb088c717d3258ead8247ac45b051703adc71422
+    research/r21-zero-root-face/results/oracle.json: 455463e929d30c5936d250409fa8d10397266ace3dc6d325f0862d75689c748e
+  provenance: gate-run
+  result: PASS
+  seconds: 1.11
 R21_FABER_SUBSUMES_CARRY:
   cap_seconds: 600
   command:
