@@ -67,13 +67,16 @@ with `U,V` in the closed exponent rectangles minus only the northeast corners;
 all edge and axis rows are retained. Excluding this closes the positive route;
 one solution is a genuine nondivisible-degree counterexample.
 
-**The survivor is numerically constrained, for the first time.** U5 note 02
-identifies `deg H = gcd(deg P, deg Q)`, and RNS normalizes `H=x^u y^v`, so
-`u+v = gcd(deg P, deg Q)`. Heitmann 1990 gives `gcd >= 16` for any
-counterexample, hence `u+v >= 16` for every RNS survivor. The finite CAS corpus
-runs at `u+v` in `{3,5,10}`, i.e. entirely inside a region excluded in 1990.
-Verifying Heitmann's exact hypotheses against this identification is the first
-item of work below.
+**The survivor is numerically constrained** (`R18_LITERATURE_DEGREE_CONSTRAINTS`,
+checked). `deg P=r(u+v)`, `deg Q=s(u+v)`, `gcd = u+v`, so the published bounds
+give `u+v >= 16`, `u+v != 2p`, and `max(r,s)(u+v) >= 125` unless
+`(deg P,deg Q)=(72,108)`. Read in the primary text of GGV 2017 and GGHV 2022.
+Consequences: every CAS-corpus parameter point is excluded for every `(r,s)`;
+`(32,48)` is not a possible counterexample shape; `(72,108)` is the unique
+surviving shape below max degree 125 and is exactly `(u+v,r,s)=(36,2,3)`.
+Open and highest-value: whether Heitmann's regular corner `(D,E)` - smallest
+values reported as `(12,4)` and `(15,6)` - is our `(u,v)`, which would restrict
+the survivor to a published list. It needs Heitmann 1990, still unread.
 
 **The face is forced, not exceptional.** The shared signed face makes the first
 mixed Newton face literally `C(X)^r`, so every nonzero root multiplicity is
@@ -168,13 +171,16 @@ review; no human referee has read this material.
 ## Exact next work
 
 Owner: chris (controller).
-Status (chris, 17 Sep 16:05): critical review of the whole programme written to
-`docs/critical-review-20260917.md`; the plan below is its ranking; done.
+Status (chris, 17 Sep 17:20): R18 literature programme opened - fetcher plus
+manifest, eight papers retrieved, GGV/GGHV read in the primary text, degree
+constraints and the ansatz algebra encoded exactly and frozen; done.
 
-1. **Verify the classical bounds against the survivor.** Heitmann's exact
-   hypotheses and Moh's exact degree statement against `deg H = gcd(d,e)`. Half
-   a day, and it re-scopes everything below. If it holds, `u+v >= 16` and the
-   smallest surviving parameter sets have `deg P > 100`.
+1. **Settle the corner identification** (`R18_CORNER_IDENTIFICATION`). Obtain
+   Heitmann 1990 and its 1993 corrigendum - paywalled, never read here - and
+   decide whether the regular corner `(D,E)` is the RNS `(u,v)`. The degree
+   bounds themselves are done and checked; this is what could collapse the
+   parameter space. `scripts/fetch_literature.py` lists the sixteen papers
+   still missing and what each one blocks.
 2. **Approximate-root packet** - the working ansatz,
    `docs/critical-review-20260917.md` section 4. Replace the formal root
    `p^(1/r)` by the polynomial approximate root `D=delta_r(P)`; then

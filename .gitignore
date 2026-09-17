@@ -342,3 +342,6 @@ docs/proof-map/*.log
 docs/proof-map/*.out
 docs/proof-map/*.fls
 docs/proof-map/*.fdb_latexmk
+
+## Literature PDFs: fetched by scripts/fetch_literature.py, never committed
+literature/

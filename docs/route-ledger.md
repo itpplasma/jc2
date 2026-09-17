@@ -29,7 +29,8 @@ Three rules follow from the history below and are binding:
 
 ### Standing criticisms of the live set (17 September 2026)
 
-- **The finite CAS corpus is in an excluded region.** `deg H = gcd(deg P,deg Q)`
+- **The finite CAS corpus is in an excluded region** (now checked against the
+  primary text of GGV 2017, not an abstract; `R18_LITERATURE_DEGREE_CONSTRAINTS`).** `deg H = gcd(deg P,deg Q)`
   and RNS normalizes `H=x^u y^v`, so `u+v = gcd`; Heitmann's `gcd >= 16` then
   excludes every parameter point the corpus uses (`u+v` in `{3,5,10}`). The
   certificates remain valid fixed-system computations and a valid test of the

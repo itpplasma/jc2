@@ -59,7 +59,15 @@ whose top form has at most two distinct linear factors, normalized to
 `H=x^u y^v`, with `P=H^r+U`, `Q=beta H^s+V`, `1<r<s`, `gcd(r,s)=1`. Three
 applicability questions are **open and must be settled before further staffing**:
 
-0. **Answered, pending verification of hypotheses (17 September 2026).** U5
+0. **Answered and checked (17 September 2026), except for Heitmann's own text.**
+   GGV 2017 and GGHV 2022 were read in the primary text: `B >= 16` where `B` is
+   the minimum gcd over counterexamples, `gcd != 2p`, `B = 16 or B > 20` (a
+   constraint on the minimum, not on each pair), and every degree pair with
+   `max < 125` discarded except `(72,108)`. Applied to RNS in
+   `research/r18-literature-constraints/01-degree-constraints.md`. Heitmann
+   1990 and its 1993 corrigendum remain unread and paywalled; the open corner
+   identification below needs them.
+   Superseded formulation, kept for the record: U5
    note 02 gives `deg H = gcd(deg P, deg Q)`, and RNS normalizes `H=x^u y^v`,
    so `u+v = gcd(deg P, deg Q)`. Heitmann's `gcd >= 16` therefore forces
    `u+v >= 16` for every survivor, and excludes the whole parameter region of

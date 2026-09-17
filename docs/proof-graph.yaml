@@ -461,6 +461,37 @@ nodes:
   - research/r17/repeated-face-global-closer/continuation-20260917/13-log-chart-endpoint-and-native-pole-control.md
   - research/r17/conductor-gluing/05-conductor-jacobian-ideal.md
 
+- id: R18_LITERATURE_DEGREE_CONSTRAINTS
+  status: AUTHOR-PROOF
+  depends_on: [RNS_RECTANGULAR_RESIDUAL]
+  statement: In RNS, deg P=r(u+v), deg Q=s(u+v) and gcd(deg P,deg Q)=u+v; the published bounds then give u+v>=16, u+v!=2p, and max(r,s)(u+v)>=125 unless (deg P,deg Q)=(72,108).
+  result: Every parameter point of the finite CAS corpus is excluded for every (r,s); (32,48) is not a possible counterexample shape; (72,108) is the unique surviving shape below max degree 125 and equals (u+v,r,s)=(36,2,3).
+  boundary: Necessary conditions on degrees only. They do not exclude the survivor, do not bound u and v separately, and depend on the applicability of the quoted theorems - Heitmann 1990 and its 1993 corrigendum have never been read here.
+  imported: GGV 2017 (read, arXiv:1401.1784v3) for Heitmann's gcd bound, gcd!=2p and B=16 or B>20; GGHV 2022 (read, arXiv:2204.14178v1) for the small-degree list. The quantifier on B constrains the minimum, not each pair.
+  files:
+  - research/r18-literature-constraints/00-programme.md
+  - research/r18-literature-constraints/01-degree-constraints.md
+  - research/r18-literature-constraints/constraints.py
+  checker: research/r18-literature-constraints/constraints.py
+
+- id: R18_CORNER_IDENTIFICATION
+  status: OPEN
+  depends_on: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+  statement: Decide whether Heitmann's regular corner (D,E), whose two smallest values are reported as (12,4) and (15,6) with D+E the gcd of the total degrees, is the RNS pair (u,v).
+  result: If it is, the survivor's (u,v) is restricted to an enumerable published list, a far stronger constraint than the degree bounds.
+  boundary: Requires Heitmann 1990, which is paywalled and unread here. No argument may assume the identification until it is settled.
+  files:
+  - research/r18-literature-constraints/01-degree-constraints.md
+
+- id: R18_ANSATZ_ALGEBRA
+  status: EXACT-COMPUTATION-SCOPED
+  statement: The approximate-root form of the RNS equation and the no-exact-power lemma are verified symbolically - J(P,Q)=D^(r-1)[rJ(D,S)+s beta D^(s-r)J(R,D)]+J(R,S) with D an actual polynomial, divisibility of J(P,Q)-J(R,S) by D^(r-1), and J(G^k,Q)=kG^(k-1)J(G,Q) vanishing on G=0.
+  boundary: Identities on explicit polynomials and four (r,s) pairs, not the ansatz's open obligations (deg S<=e-g, the face dichotomy, closing the inequality).
+  files:
+  - docs/critical-review-20260917.md
+  - research/r18-literature-constraints/constraints.py
+  checker: research/r18-literature-constraints/constraints.py
+
 - id: R17_C0_AUDIT_CHECKPOINTS
   status: OPEN
   statement: R16-C0 checkpoints 10-12 independently audited the R17 all-row, repeated-root, shared-face, rigidity, lower-critical-curve, conductor and CAS work and recorded no terminal proof or counterexample.
