@@ -726,6 +726,18 @@ nodes:
   - research/r20-compositeness/01-classification.md
   - research/r20-compositeness/check_compositeness.py
 
+- id: R20_RESIDUE_AB_RELATION
+  status: AUTHOR-PROOF
+  depends_on: [R17_RESIDUE_METHOD_BOUNDARY]
+  statement: "At a simple root alpha of the edge polynomial C with the transversality hypothesis p_1(alpha) != 0, the branch is fully ramified with e = r, the coefficient [tau^k]X is determined by the edge together with the native rows p_1..p_{floor(k/r)+1} of P alone and never by Q, and for the smallest A<B step Lagrange inversion gives the closed form Res_gamma(x dy) = -B [p_1(alpha) C''(alpha) - p_1'(alpha) C'(alpha)] / (2 C'(alpha)^3)."
+  result: "Res_gamma(x dy)=0 therefore forces the relation Delta := p_1(alpha)C''(alpha) - p_1'(alpha)C'(alpha) = 0, a genuine constraint tying the first native row of U to the edge. It is a RELATION, not a contradiction: the one-parameter family p_1 = lambda C' satisfies it identically for every C and lambda, while a generic p_1 violates it."
+  boundary: "Only P was used. Nothing here shows the COUPLED native P,Q system - the generating recurrence L_j with its inhomogeneous endpoint - forces Delta != 0. That is the named gap, and closing it either way is the next step. Unlike the slope-one case, where X(0) is forced nonzero with no freedom left, Delta depends on data that nothing proved so far constrains."
+  files:
+  - research/r20-residue-ab/01-coefficient-formula.md
+  - research/r20-residue-ab/02-verdict.md
+  - research/r20-residue-ab/check_residue_ab.py
+  checker: research/r20-residue-ab/check_residue_ab.py
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.

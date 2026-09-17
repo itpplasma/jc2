@@ -423,6 +423,20 @@ R20_KX_IRREDUCIBILITY_LEMMA:
   provenance: gate-run
   result: PASS
   seconds: 0.38
+R20_RESIDUE_AB_RELATION:
+  cap_seconds: 600
+  command:
+  - python3 research/r20-residue-ab/check_residue_ab.py
+  cwd: .
+  date: '2026-09-17'
+  expect: 'PASS: \d+/\d+ checks passed'
+  files:
+    research/r20-residue-ab/01-coefficient-formula.md: 8b4b0085a30bce0f0f88522601f9b99f494412e2eee459fd938b738563c5d454
+    research/r20-residue-ab/02-verdict.md: 6bf63561548bf52a348c411af6e81d05edd32c60fc7fd190f849173d03da9db2
+    research/r20-residue-ab/check_residue_ab.py: 7b7a1c02be899fb2d02365f2febaee968d9d306f8509c47a75b1b0f36ba3dfff
+  provenance: gate-run
+  result: PASS
+  seconds: 3.64
 R20_RESIDUE_RANK_DEAD:
   cap_seconds: 900
   command:

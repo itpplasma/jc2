@@ -139,41 +139,41 @@ review here is a model review; no human referee has read this material.
 ## Exact next work
 
 Owner: chris (controller).
-Status (chris, 17 Sep 23:15): R20 wave - prior-art audit returned, the slope-one
-residue closure is NOT FOUND in 22 papers and five search passes, nearest hit
-Heitmann Lemma 2.1 (same mechanism, different form, global genus use). Two
-workers were redirected mid-flight after review falsified their premises; four
-still running. Follow-through below. Map: `research/r20/README.md`.
+Status (chris, 18 Sep 00:40): R20 wave complete, all six packets integrated and
+frozen. Four theorems, three refutations - two of them against my own claims -
+and one unconditional negative on the idea the uniformity filter liked best.
+Every item below is now a named finite gap rather than a direction. Map:
+`research/r20/README.md`.
 
 Ranked. Items 1 and 2 are single finite questions; do them first.
 
 1. **Extend the carry-safe channel past `r=2`, `v<=3`**
-   (`R20_CARRY_SAFE_CHANNEL`). The repaired top equation is now in hand: no raw
-   term reaches index `r+s-1`, so that channel receives only
-   `carry(r J(D,E_{s-1}))`, and `J(P,Q)=kappa` therefore forces
-   **`deg_y J(D,E_{s-1}) < v`** - the correct condition, strictly weaker than
-   the vanishing I claimed and the carry falsifier refuted. It is proved
-   uncontaminated only for `r=2` (any `v`) or `v<=3` (any `r`); for `r>=3`,
-   `v>=4` one family may reach the same channel, and settling that is the gap.
-   Note that neither this nor exact vanishing constrains a CONSTANT `E_{s-1}`,
-   so the Tschirnhausen-shift step is still owed. The frame algebra is NOT by
-   itself an RNS descent.
-2. **Kill the `A<B` coefficient.** `Res_gamma(x dy)=0` closed slope one; for
-   `A<B` it forces one later Puiseux coefficient `[tau^{B-A}]X` to vanish,
-   which the first signed face does not determine.
-   `R17_RESIDUE_METHOD_BOUNDARY`.
+   (`R20_CARRY_SAFE_CHANNEL`). No raw term reaches index `r+s-1`, so that
+   channel receives only `carry(r J(D,E_{s-1}))` and `J(P,Q)=kappa` forces
+   **`deg_y J(D,E_{s-1}) < v`** - weaker than the vanishing I claimed and the
+   carry witness refuted. Proved uncontaminated only for `r=2` or `v<=3`; for
+   `r>=3, v>=4` one family may reach the channel. Neither this nor exact
+   vanishing constrains a CONSTANT `E_{s-1}`, so the Tschirnhausen step is
+   owed. The frame algebra is NOT an RNS descent.
+2. **Close the `A<B` relation with the COUPLED system**
+   (`R20_RESIDUE_AB_RELATION`). The coefficient is now explicit: at a simple
+   edge root `alpha` with `p_1(alpha)!=0`, Lagrange inversion gives
+   `Res(x dy) = -B[p_1(alpha)C''-p_1'C'](alpha)/(2C'(alpha)^3)`, so vanishing
+   forces `Delta := p_1 C'' - p_1' C' = 0` at `alpha`. That is a real relation
+   tying the first native row to the edge - but a relation, not a
+   contradiction: `p_1 = lambda C'` satisfies it identically. Only `P` was used;
+   the gap is whether the coupled `P,Q` system - the `L_j` recurrence with its
+   inhomogeneous endpoint - forces `Delta != 0`. Unlike slope one, where `X(0)`
+   is forced nonzero with no freedom left, `Delta` is currently free.
 3. **Count branches, not points.** Chau needs two BRANCHES of `{P=0}` at
    infinity with `Q -> infinity`; the leading form gives two POINTS, and several
    branches can lie over one. `R19_FIBRE_AT_INFINITY`.
 4. **Drop hypothesis (H-gen)** (`R20_HGEN_GAP`). The repeated first mixed face
-   is now excluded whenever its branch is TOTALLY RAMIFIED: `P` is held exactly
-   to `p`, `Q` converges to a polynomial `q_0(p)`, and the image is the graph
+   is excluded whenever its branch is TOTALLY RAMIFIED: the image is the graph
    `{(p,q_0(p))}`, which `DERIVED-NOGRAPH` forbids for `r>=2`. Two corrections
-   came with it - `r | k` is trivially true and carries no exclusion power, and
-   note 12's simple-root case is vacuous, so the repeated case is the only one
-   that ever occurs. The single remaining gap is a cluster that SPLITS into
-   smaller-index branches, which demonstrably happens. Redo the construction
-   without (H-gen).
+   came with it - `r | k` is trivially true and powerless, and note 12's
+   simple-root case is vacuous. The gap is a cluster that SPLITS, which
+   demonstrably happens. Redo without (H-gen).
 5. **Kaliman is closed as an RNS input** (refuted): the shear
    `(P,Q)->(P+h(Q),Q)` has `deg h` unbounded in `r,s,g` and drives the new pair
    to `s_new=1`. It stays free for JC2 in general, and the denominator-removal
