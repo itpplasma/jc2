@@ -1,8 +1,37 @@
 {
  "status": "PASS",
- "checks": 26,
+ "checks": 28,
  "failed": [],
  "parameters": {
+  "allowed_gcd_values_16_to_59": [
+   16,
+   18,
+   20,
+   21,
+   24,
+   25,
+   27,
+   28,
+   30,
+   32,
+   33,
+   35,
+   36,
+   39,
+   40,
+   42,
+   44,
+   45,
+   48,
+   49,
+   50,
+   51,
+   52,
+   54,
+   55,
+   56,
+   57
+  ],
   "heitmann_226_pairs": [
    {
     "deg": [
@@ -127,8 +156,8 @@
     "deg_Q": 175
    }
   ],
-  "surviving_quadruples_loose": 17206,
-  "surviving_quadruples_strict_gcd_window": 15382,
+  "surviving_quadruples_loose": 12652,
+  "surviving_quadruples_strict_gcd_window": 11700,
   "smallest_by_degree_sum": [
    {
     "deg_sum": 162,
@@ -137,14 +166,6 @@
     "s": 7,
     "deg_P": 36,
     "deg_Q": 126
-   },
-   {
-    "deg_sum": 171,
-    "g": 19,
-    "r": 2,
-    "s": 7,
-    "deg_P": 38,
-    "deg_Q": 133
    },
    {
     "deg_sum": 175,
@@ -177,6 +198,14 @@
     "s": 7,
     "deg_P": 54,
     "deg_Q": 126
+   },
+   {
+    "deg_sum": 180,
+    "g": 20,
+    "r": 2,
+    "s": 7,
+    "deg_P": 40,
+    "deg_Q": 140
    }
   ],
   "cas_campaign_points_excluded": true

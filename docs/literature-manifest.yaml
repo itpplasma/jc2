@@ -172,7 +172,7 @@ papers:
   cite: Domrina, Orevkov, Math. Notes 64 (1998) 732-744
   url: https://doi.org/10.4213/mzm1464
   access: "free (Math-Net.Ru, Russian original: Mat. Zametki 64 (1998) 847-862; English translation is Springer, subscription)"
-  why: four-sheeted maps; sheet-count constraints
+  why: "four-sheeted maps; sheet-count constraints. WARNING: the local PDF is defective - it holds only the one-page bibliography, not the article. Re-download the 16-page fulltext from Math-Net.Ru."
   priority: 3
 - key: friedland-2001
   doi: 10.4064/ap76-1-10

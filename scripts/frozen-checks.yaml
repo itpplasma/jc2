@@ -286,10 +286,10 @@ R18_ANSATZ_ALGEBRA:
   expect: '"status": "PASS"'
   files:
     docs/critical-review-20260917.md: 8b525613a9cde93bd3d07ac20bb8fb22575afb16b78a8dba575c27076e87a2d5
-    research/r18-literature-constraints/constraints.py: 89703afb9fe42914b1aa48516be36b990e3de26edbad33549b5f41ed887fc5c5
+    research/r18-literature-constraints/constraints.py: 381260ab0b1057bf7e3676e61903bba06c8422bac420173b85b037946a1b77d9
   provenance: gate-run
   result: PASS
-  seconds: 2.23
+  seconds: 2.33
 R18_CORNER_IDENTIFICATION:
   cap_seconds: 600
   command:
@@ -299,10 +299,10 @@ R18_CORNER_IDENTIFICATION:
   expect: '"status": "PASS"'
   files:
     research/r18-literature-constraints/02-heitmann-corner-and-kaliman.md: 38e6200f249f429c7c70f4e81240b651d787c22e435b68f887ba1ad795715172
-    research/r18-literature-constraints/constraints.py: 89703afb9fe42914b1aa48516be36b990e3de26edbad33549b5f41ed887fc5c5
+    research/r18-literature-constraints/constraints.py: 381260ab0b1057bf7e3676e61903bba06c8422bac420173b85b037946a1b77d9
   provenance: gate-run
   result: PASS
-  seconds: 2.2
+  seconds: 2.32
 R18_LITERATURE_DEGREE_CONSTRAINTS:
   cap_seconds: 600
   command:
@@ -312,11 +312,37 @@ R18_LITERATURE_DEGREE_CONSTRAINTS:
   expect: '"status": "PASS"'
   files:
     research/r18-literature-constraints/00-programme.md: 4f3599e53151d73c0b6071588401c1a3d5fedb91867331f6e8c4aa5c554b5e4e
-    research/r18-literature-constraints/01-degree-constraints.md: 48f82fa1f6102cc835994a92068ef8cab7298cea6185923335ae13a79f556622
-    research/r18-literature-constraints/constraints.py: 89703afb9fe42914b1aa48516be36b990e3de26edbad33549b5f41ed887fc5c5
+    research/r18-literature-constraints/01-degree-constraints.md: 767ed35ba426c281ab2688ed6e8ffeb93a49f31091443e5b7bedb221eba76440
+    research/r18-literature-constraints/constraints.py: 381260ab0b1057bf7e3676e61903bba06c8422bac420173b85b037946a1b77d9
   provenance: gate-run
   result: PASS
-  seconds: 2.25
+  seconds: 2.33
+R19_DEGREE_RATIO_OBSTRUCTION:
+  cap_seconds: 600
+  command:
+  - python3 research/literature/check_statements.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/literature/01-nonproper-value-set.md: 689fdc6e0038f8cf6b9ac43e6d4892f310772e01c2e4abdf6d9f4391c96502e8
+    research/literature/check_statements.py: d01dc209a8ab120f342beea60e914bd350cbc8453c490d895d44a2c9ebe41d70
+  provenance: gate-run
+  result: PASS
+  seconds: 0.15
+R19_EULER_ARITHMETIC:
+  cap_seconds: 600
+  command:
+  - python3 research/literature/check_statements.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/literature/02-fibre-and-euler-constraints.md: a0e3c906ecf209ffa2b3711ad6bd2c16a29d463c86dbcb700392fb8d6aebdb6c
+    research/literature/check_statements.py: d01dc209a8ab120f342beea60e914bd350cbc8453c490d895d44a2c9ebe41d70
+  provenance: gate-run
+  result: PASS
+  seconds: 0.17
 direct-all-polar-effective-root:
   cap_seconds: 300
   command:

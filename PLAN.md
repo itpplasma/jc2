@@ -47,8 +47,8 @@ pair with an independently verified collision or generic degree above one.
 | Conductor identities | `Cnd(B,A)=H A`, `H=Res_z(DP,DQ)`; degree one iff `H` is a unit | INDEPENDENT-PASS |
 | MC family exclusion | `P=yF(yL(xy))+D(x)` has no polynomial Keller mate, all multiplicities | AUTHOR-PROOF |
 | Rational-mate classification | `P=x+f(x)y^d` has a rational mate iff `f=c(x-a)^(kd+1)`; explicit producer | AUTHOR-PROOF |
-| Degree one => four identities | consumer: generic degree one gives `x,y in C[P,Q]` and all four identities | CONDITIONAL-REVIEWED |
-| Finite RNS exclusions | 1005 four/five-lower-term families, exact duals, replayed case by case | EXACT-COMPUTATION |
+| Degree one => four identities | consumer: degree one gives all four identities | CONDITIONAL-REVIEWED |
+| Slope-one RNS sector | no polynomial Keller solution, all multiplicities | INDEPENDENT-PASS |
 
 **Open**, in dependency order: `RNS_RECTANGULAR_RESIDUAL` ->
 `ORIGINAL_DEGREE_ONE` -> `INVERSE_THEOREM`. The arbitrary-rank last row and the
@@ -69,8 +69,9 @@ one solution is a genuine nondivisible-degree counterexample.
 
 **The survivor is numerically constrained** (`R18_LITERATURE_DEGREE_CONSTRAINTS`,
 checked). `deg P=r(u+v)`, `deg Q=s(u+v)`, `gcd = u+v`, so the published bounds
-give `u+v >= 16`, `u+v != 2p`, and `max(r,s)(u+v) >= 125` unless
-`(deg P,deg Q)=(72,108)`. Read in the primary text of GGV 2017 and GGHV 2022.
+give `u+v >= 16`, composite, `!= 2p`, and `max(r,s)(u+v) >= 125` unless
+`(deg P,deg Q)=(72,108)`. Sources read in the primary text; compositeness is
+Abhyankar et al 1994 Thm 3.6 and is per-pair, not about the minimum.
 Consequences: every CAS-corpus parameter point is excluded for every `(r,s)`;
 `(32,48)` is not a possible counterexample shape; `(72,108)` is the unique
 surviving shape below max degree 125 and is exactly `(u+v,r,s)=(36,2,3)`.
@@ -86,6 +87,18 @@ divisible by `r` and the RNS shape reproduces itself at the next face. "Exclude
 a repeated face" is therefore not a residual case, and no monotone invariant of
 that shape can appear. Do not count the first-face simple-root exclusion as an
 independent restriction; it is redundant given the shared face.
+
+**The slope-one sector is closed** (`R17_SLOPE_ONE_SECTOR_CLOSED`,
+independent-pass). On a Keller pair `dR = Q dP + kappa x dy` with `R` and
+`A_F` explicit integrals; on a normalized fibre branch through a nonzero face
+root the exact differential has zero residue while `Res(kappa x dy)` does not.
+It is individual-place and **survives arbitrary root multiplicity** - the first
+mechanism here that handles repeated faces instead of avoiding them. The method
+has an exact boundary: for `x = tau^A X`, `y = tau^-B`,
+`Res(x dy) = -B [tau^{B-A}] X`, so `A>B` is vacuous, `A=B` is the proved case,
+and `A<B` forces a later coefficient of `X` to vanish - the named next target.
+`Res(x dy)` is also invariant under every polynomial source automorphism up to
+the factor `J(Phi)`, so no hidden source change can manufacture it.
 
 **Two falsifiers define what a closing argument must use.**
 
@@ -117,45 +130,31 @@ proof method and look for a theorem about that normal form.
 **Arbitrary-rank last row** (`ARBITRARY_DEGREE_LAST_ROW`). Generalize the
 rank<=3 original-field connection, trace-dual denominator removal and
 highest-`p` termination to arbitrary rank, or find a legal source move that
-strictly decreases a complexity and terminates in the proved sectors. Known
-higher-rank obstacles: multiple repeated branch clusters, trace-dual pole
-bounds that need not remove every denominator, more highest-`p` channels, and
-`deg_y` not being coordinate invariant. The R17 packet adds the exact
-original-fibre determinant identities and the MC family theorem, and an exact
-falsifier of the tempting criticality extension. Missing: polynomiality does
-not yet force the index to be a unit.
+strictly decreases a complexity. Obstacles: repeated branch clusters, trace-dual
+pole bounds, more highest-`p` channels, `deg_y` not coordinate invariant. R17
+adds the original-fibre determinant identities, the MC family theorem and a
+falsifier of the criticality extension. Missing: polynomiality does not force
+the index to be a unit.
 
 **Poisson / Danielewski counterexample search** (`POISSON_BRACKET_ONE`). For
-even `n`, `B_n=C[q,w,r]/(q^n r-w(w-1))` with an exact decoder: one `{F,G}=1`
-gives native polynomial `P,Q` with `J=1` and the collision `(1,0)!=(-1,-2)`.
-Excluded so far, without mate-degree bounds where stated: fixed `q/r`,
-one-sided weights, weighted-homogeneous coordinates, broad and monomial affine
-`r`, separated-potential and Poisson-shear families, the reviewed
-`F=a r^m+q^k` family, every LND Hamiltonian pencil, every chart-degree <=2
-first coordinate, a constant-`wr` cubic family, and multiplicity-four `(4,6)`
-bottoms. A survivor is genuinely two-sided and of chart degree >=3. No pair
-found. Keep bounded; no new dense rectangles.
+even `n`, `B_n=C[q,w,r]/(q^n r-w(w-1))` with an exact decoder: `{F,G}=1` gives
+native polynomial `P,Q`, `J=1`, collision `(1,0)!=(-1,-2)`.
+Excluded so far, without mate-degree bounds where stated: fixed `q/r`, one-
+sided weights, weighted-homogeneous coordinates, broad and monomial affine `r`,
+separated-potential and shear families, `F=a r^m+q^k`, every LND Hamiltonian
+pencil, chart-degree <=2 first coordinates, a constant-`wr` cubic family and
+multiplicity-four `(4,6)` bottoms. A survivor is two-sided of chart degree >=3.
+None found. Keep bounded. Full list: `docs/route-ledger.md`.
 
-**Original-source residue and boundary** (`P1_*`, `P2_*`). P1 gives the
-individual-place residue image and a finite-`P` boundary-pole contradiction at
-its scope; its higher moments form unbounded pole ladders, so finitely many
-punctures do not give finite Brieskorn coherence. P2 gives the divisor/puncture
-dictionary and exact exit balances, and shows minimality, tree, frame and
-Camacho-Sad data cannot supply the missing universal lower self-intersection
-bound. Use these only to interpret a concrete higher-rank obstruction
-placewise.
+**Original-source residue and boundary** (`P1_*`, `P2_*`): interpretation only;
+scope and counterfamilies in `docs/route-ledger.md`.
 
-**U4 weighted Jung** and **D1 finite different**. U4 excludes depth one or
-prime on `B_2` and forces `gcd(a,c)>1`, first unequal pair `(4,6)`; but
-universal JD there is *equivalent* to absence of bracket-one pairs, i.e.
-circular with the Poisson lane. D1's local implication is false: at `Q-a=t^e`
-the trace dual is `(e t^(e-1))^-1 O` while `O^vee dQ=O dt`, so no differential
-principal part appears.
+**U4 weighted Jung** forces `gcd(a,c)>1` on `B_2` but is circular with the
+Poisson lane; **D1**'s local implication is false.
 
-**Legacy H9/H10.** The marked H6/U1 -> H9 -> H10 route is not false and remains
-a fallback. R13-R15 controls rule out contact-only, finite-row,
-scalar-different, automatic polynomial-descent and finite-jet arguments as
-standalone closers. Do not reopen generic saturation without a new producer.
+**Legacy H9/H10.** Not false, a fallback; contact-only, finite-row,
+scalar-different, automatic-descent and finite-jet arguments are all refuted as
+standalone closers. No reopening without a new producer.
 
 ## Review status
 
@@ -171,10 +170,9 @@ review; no human referee has read this material.
 ## Exact next work
 
 Owner: chris (controller).
-Status (chris, 17 Sep 18:05): R18 - 21 of 26 papers in hand; Heitmann, its
-corrigendum and Kaliman read in the primary text; corner identification settled
-and its hoped-for collapse refuted; Kaliman's free hypothesis recorded with its
-hazard; 26 exact checks frozen; done.
+Status (chris, 17 Sep 20:10): literature ingested - 32 imported statements with
+citations and formalization-ready translations; slope-one RNS sector closed and
+independently passed; branches merged and retired except the two still moving.
 
 1. **Use the free hypothesis** (`R18_KALIMAN_IRREDUCIBLE_FIBRES`). Kaliman 1993:
    the Weak Jacobian Conjecture, with every fibre of `P` irreducible, implies
@@ -193,10 +191,14 @@ hazard; 26 exact checks frozen; done.
    `J(R,S)=kappa`, giving a two-sided squeeze on `deg R+deg S` in the original
    ring. First obligation: `deg S <= e-g`. Both standing falsifiers fail this
    ansatz structurally. Time-box to two checkpoints.
-3. **Staff the non-proper value set as a primary object.** JC2 is equivalent to
-   `S_f` empty, `S_f` is a global object of bounded degree rather than a
-   weight-homogeneous quantity, and the escaping-branch construction that
-   already fires against simple faces builds its points.
+3. **Non-proper value set, now with imported structure** (`R19_*`). JC2 for a
+   Keller pair is equivalent to `A_f = empty` (Chau); `A_f` is uniruled of
+   bounded degree (Jelonek); every component is parameterized with coordinate
+   degrees `(m r, m s)` and `A_f` has one point at infinity (Chau 2004). From
+   that: **no component of `A_f` is a graph**, so the R17 first-face exclusion
+   follows without any simple-root hypothesis, and a repeated face of
+   multiplicity `k` requires `r | k`. First gap: construct the limit curve at a
+   repeated face and compute its parameterization degrees.
 4. **Stop CAS enumeration.** Its parameter region is excluded by item 1 and its
    duals carry no support-independent certificate. Keep the corpus as an oracle
    for proposed all-support identities only.

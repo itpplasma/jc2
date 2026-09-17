@@ -1,47 +1,34 @@
 # R16-C0 exact observed-versus-audited branch/SHA record
 
-Date: 2026-09-17. Checkpoint 12. Repository: `itpplasma/jc2`.
-Previous controller checkpoint: `207b9f87a95fe4665bc8e613d6f5de91fe8e6cf6`.
+Date: 2026-09-17. Checkpoint 13. Repository: `itpplasma/jc2`.
+Previous controller checkpoint: `825fb7f21425aba07d1c1eda14e4cdc59b98b52c`.
 
-## Requested producer refs
-
-Fresh branch searches show: `worker/r16` contains only the controller; `worker/r15` and `worker/oneshot` contain no producer branches. The requested producer refs therefore remain absent after consolidation. Their last audited mathematical commits are unchanged:
-
-| Requested packet | Last audited mathematical SHA | Current observation | Label |
-|---|---|---|---|
-| U3 universal descent | `4124e21cec7d236416f79dc260760e45a7baed4d` | ref absent; integrated packet unchanged | DUPLICATE |
-| U4 weighted Jung | `70f8839724b1c5f1e285cb85e7a1483b29e9ddf5` | ref absent; integrated packet unchanged | DUPLICATE |
-| G1 finite-end | `908d3567363fadc37e9be13c14e543e670de2ed4` | ref absent; integrated packet unchanged | DUPLICATE |
-| D1 stable lattice/different | `5b7b9fd751bc5ed1e337c76055edc844dc4a9b17` | ref absent; integrated packet unchanged | DUPLICATE |
-| X3 minimal Poisson | `afd41f02a629375e468125df7761e73b6d20ce49` | ref absent; integrated packet unchanged | DUPLICATE |
-| HC3 coprime Pluecker | `53d9a4fee3f39b298fac675f56ae61234c56ea70` | ref absent; integrated packet unchanged | DUPLICATE |
-| P3 finite-image attachment | `f3e71f95fe54acf27819e0e3b28585dfc9275492` | ref absent; integrated packet unchanged | DUPLICATE |
-| R15-U2 | `041f533d5d13027f2395a35e04ce250125de9e8d` | ref absent; integrated packet unchanged | DUPLICATE |
-| one-shot boundary/cokernel | `22d4f70d076d5e85e0618c957a982adfb118cffd` | ref absent; integrated packet unchanged | DUPLICATE |
-| one-shot Pluecker/Newton | `7574fda5ad0636b89e988bd2ee53bc2959aa42d2` | ref absent; integrated packet unchanged | DUPLICATE |
-
-Supporting pins remain R15-P1 `b91484183ef88ad999f395a528b1a02dda18b2c6`, R15-P2 `2fd3e4eb3de015eceb3ce58624512eb6134c6e3a`, R15-X1 `777467962092a1060b9a8e94de28f9f89c12368c`, R14-X2 `a4a52d98d2058675f488e89827dcbbd79e2d388f`, and R15-HC2 `5f3e63293b7c8fababd4f3609978ca9780dfba6b`.
-
-## Central refs
+## Current central refs
 
 | Ref | Observed SHA | Audit |
 |---|---|---|
-| `main` | `9f2bc7bae8490edadc33cdc697a5e70f544e4361` | Unchanged from checkpoint 11. DUPLICATE. |
-| controller before checkpoint 12 | `207b9f87a95fe4665bc8e613d6f5de91fe8e6cf6` | Checkpoint 11; re-read immediately before creating this checkpoint. |
+| `main` | `d3ac4358f703a5aa5f5450ea9e8ffa22e4e60ca0` | R17 packets integrated by `7416253c5bb9366f8cb7c4809de07a688603fee0`; later status/hygiene only. DUPLICATE as new mathematics. |
+| `worker/r16-c0-terminal-referee-20260916` before checkpoint 13 | `825fb7f21425aba07d1c1eda14e4cdc59b98b52c` | Re-read immediately before creating checkpoint 13. |
 
-## Live R17 continuations
+The former R16/R15/one-shot producer refs requested in earlier controller contracts remain absent as live branches after integration. Their exact mathematics is materialized on current main; no deleted ref is interpreted as deleted mathematics.
 
-| Branch | Checkpoint-11 audited SHA | Current observed/audited SHA | Review delta |
-|---|---|---|---|
-| `worker/r17-astra-terminal-synthesis-20260917` | `c7b5936fe66879c9f5bb8be32f7290d38776475a` | `c7b5936fe66879c9f5bb8be32f7290d38776475a` | DUPLICATE |
-| `worker/r17-arbitrary-rank-last-row-20260917` | `f7847086c1bced4256bab30366d9df0bdf971b2e` | `f7847086c1bced4256bab30366d9df0bdf971b2e` | DUPLICATE |
-| `worker/r17-constructive-counterexample-20260917` | `190f2384a92868d7dea15e771c042b59792f03d8` | `190f2384a92868d7dea15e771c042b59792f03d8` | DUPLICATE |
-| `worker/r17-rns-terminal-solver-20260917` | `18f965dfb5e91c4140352bda4cb0d0b23cf378de` | `18f965dfb5e91c4140352bda4cb0d0b23cf378de` | DUPLICATE |
-| `worker/r17-conductor-gluing-20260917` | `69a62303497473066bd48488355fa931e1662de9` | `69a62303497473066bd48488355fa931e1662de9` | DUPLICATE |
-| `worker/r17-repeated-root-valuation-tower-20260917` | `96650b1933fd3a7a87ef887f8d83929e9629369f` | `96650b1933fd3a7a87ef887f8d83929e9629369f` | DUPLICATE |
-| `worker/r17-repeated-face-global-closer-20260917` | `3a8a69a6717fdd56c1ee0860738bc96724d69445` | `e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3` | INDEPENDENT-PASS: exact lower-critical curve/unit-H theorem and arbitrary-support two-sided native defect. NEGATIVE-CONTROL: identity automorphism attains the defect bounds. OPEN: new slope-one endpoint file is prediction only. |
-| `worker/r17-rns-cas-union-20260917` | `3c087fa484768899692488f0e2b5db06a9870959` | `a8497ced793c21d9f5c37d587e5977171020cb11` | EXACT-COMPUTATION: mechanism extraction over the 1005 finite duals; only normalization is constant in every case, correction rows are support-dependent. No universal promotion. |
+Supporting audited pins remain R15-P1 `b91484183ef88ad999f395a528b1a02dda18b2c6`, R15-P2 `2fd3e4eb3de015eceb3ce58624512eb6134c6e3a`, R15-X1 `777467962092a1060b9a8e94de28f9f89c12368c`, R14-X2 `a4a52d98d2058675f488e89827dcbbd79e2d388f`, R15-HC2 `5f3e63293b7c8fababd4f3609978ca9780dfba6b`, R15-U2 `041f533d5d13027f2395a35e04ce250125de9e8d`, one-shot boundary/cokernel `22d4f70d076d5e85e0618c957a982adfb118cffd`, and one-shot Pluecker/Newton `7574fda5ad0636b89e988bd2ee53bc2959aa42d2`.
 
-No observed branch supplies terminal PROOF or COUNTEREXAMPLE. No repository-wide gate or formal build was executed by checkpoint 12.
+## Current live worker refs
+
+Fresh `matching-refs/heads/worker/` returned only these four refs:
+
+| Branch | Observed SHA | Checkpoint-13 audit |
+|---|---|---|
+| `worker/r16-c0-terminal-referee-20260916` | `825fb7f21425aba07d1c1eda14e4cdc59b98b52c` | Current controller base. |
+| `worker/r17-repeated-face-global-closer-20260917` | `1afa70ee6d6764a73ba34166e136114c2f07492d` | Its post-checkpoint-12 log-chart endpoint/control material is consumed by the slope-one branch. No terminal result by itself. |
+| `worker/r17-rns-cas-union-20260917` | `a8497ced793c21d9f5c37d587e5977171020cb11` | EXACT-COMPUTATION only; 1005 finite dual corpus and support-dependent mechanism extraction. |
+| `worker/r17-slope-one-support-wedge-20260917` | `86db4e0295c25f6779b97e078db8c8600a31b9f9` | INDEPENDENT-PASS: complete literal two-wedge slope-one exclusion through the native endpoint. |
+
+## Integrated R17 heads now on main
+
+The integration commit records the merged historical worker heads: RNS terminal solver `18f965dfb5e91c4140352bda4cb0d0b23cf378de`, repeated-root valuation tower `96650b1933fd3a7a87ef887f8d83929e9629369f`, repeated-face closer `1afa70ee6d6764a73ba34166e136114c2f07492d`, conductor gluing `69a62303497473066bd48488355fa931e1662de9`, arbitrary-rank last-row `f7847086c1bced4256bab30366d9df0bdf971b2e`, Astra synthesis `c7b5936fe66879c9f5bb8be32f7290d38776475a`, constructive counterexample `190f2384a92868d7dea15e771c042b59792f03d8`, and CAS union `a8497ced793c21d9f5c37d587e5977171020cb11`, together with C0 checkpoints 10--12.
+
+No observed ref supplies terminal PROOF or COUNTEREXAMPLE. The main integration reports a repaired frozen gate; checkpoint 13 did not rerun that gate, the producer CAS corpus, or a formal build.
 
 OPEN

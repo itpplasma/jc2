@@ -509,6 +509,94 @@ nodes:
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/live-proof-dag.yaml
 
+- id: R19_NONPROPER_PRIMARY
+  status: OPEN
+  statement: Make the non-proper value set A_f the primary object - JC2 for a Keller pair is equivalent to A_f being empty (Chau) - and exploit its imported structure - uniruled of bounded degree (Jelonek), components parameterized with coordinate degrees (m r, m s), one point at infinity, explicit defining polynomial R_0 with (r,s)-weighted leading part (A^s u^s - B^r v^r)^M (Chau 2004).
+  result: A finite, global, non-weight-homogeneous invariant, which the RNS row algebra provably cannot produce.
+  boundary: Imported statements are interfaces at their exact hypotheses; Chau's frame uses deg = deg_y and its invariance must be carried explicitly to the RNS monomial leading form.
+  files:
+  - research/literature/01-nonproper-value-set.md
+  - docs/literature-statements.yaml
+
+- id: R19_DEGREE_RATIO_OBSTRUCTION
+  status: AUTHOR-PROOF
+  depends_on: [R19_NONPROPER_PRIMARY]
+  statement: For a counterexample with coprime r,s>1, no component of A_f is the graph of a polynomial, since its proper parameterization degrees (1,d) cannot equal (m r, m s); consequently a limit curve coming from a Puiseux branch of face multiplicity k requires r | k.
+  result: The R17 first-face exclusion follows from Chau's Theorem 1 alone, with no simple-root hypothesis and no line-component input, and the repeated-face case acquires a computable divisibility condition tying face multiplicity to r.
+  boundary: The uniqueness of the proper polynomial parameterization up to affine reparameterization is elementary but unwritten; the limit curve at a repeated face has not been constructed, which is the first gap.
+  files:
+  - research/literature/01-nonproper-value-set.md
+  - research/literature/check_statements.py
+  checker: research/literature/check_statements.py
+
+- id: R19_APPROXIMATE_ROOT_FRAME
+  status: AUTHOR-PROOF
+  depends_on: [R18_ANSATZ_ALGEBRA]
+  statement: In the approximate-root frame D=delta_r(P), R=P-D^r, S=Q-beta D^s, the bound deg_y R < deg_y P - v holds BY DEFINITION (Abhyankar-Moh 1973 II Proposition 6.2), and the G-adic expansion (Lemma 5.7) gives Q = sum_{i<=s} E_i D^i uniquely with deg_y E_i < v, whence E_s is the constant beta and S = sum_{i<s} E_i D^i.
+  result: The pair is encoded by D - monic of y-degree v - together with s coefficients of y-degree below v. A finite parameterization with proved bounds, in the original ring. The remaining obligation is now sharp and finite - does the Jacobian condition force E_{s-1} = 0?
+  boundary: E_{s-1}=0 is not established; without it deg_y S <= s v - 1 only, one short of the bound the ansatz wanted.
+  files:
+  - docs/critical-review-20260917.md
+  - docs/literature-statements.yaml
+
+- id: R19_FIBRE_AT_INFINITY
+  status: OPEN
+  depends_on: [R19_NONPROPER_PRIMARY, R17_RNS_TWO_EDGE_MONOMIAL_SHORT_EDGE]
+  statement: Chau 1999 Theorem A makes JC2 equivalent to Q|_{P=0} having a single pole, so a counterexample needs at least two branches at infinity of {P=0} along which Q tends to infinity. For the RNS survivor the ordinary leading form is the monomial H^r, so {P=0} meets the line at infinity only at [1:0] and [0:1] - exactly the two axis directions the two-edge theorem already controls.
+  result: A direct consumer for the two-edge monomial short-edge theorem - BOTH axis directions must carry a Q-pole branch, which is a condition on the edge data we already compute.
+  boundary: The count of branches per direction, and whether each carries Q -> infinity, has not been computed from the RNS edge data. Chau's theorem is an equivalence for the conjecture and is used only in the negative direction.
+  files:
+  - docs/literature-statements.yaml
+  - research/literature/02-fibre-and-euler-constraints.md
+
+- id: R19_EULER_ARITHMETIC
+  status: AUTHOR-PROOF
+  depends_on: [R19_NONPROPER_PRIMARY]
+  statement: From Chau 1999 Theorem C, r(chi_Q - N) = s(chi_P - N) with N the geometric degree, so coprimality gives chi_P = N + r t and chi_Q = N + s t for a single integer t, with t != 0 for a counterexample; Chau 1999 Theorem 4.6 forces at least four punctures on a generic Q-fibre, hence chi_Q <= -2 and t < 0.
+  result: The (m r, m s) shape appears a third time, now in topology, alongside the A_f parameterization degrees and the face-multiplicity condition. All three are arithmetic in the same coprime pair.
+  boundary: The symmetric statement for P-fibres was reported for Q; the P-version is recorded as conditional. Euler characteristics are not determined by (g,r,s) alone.
+  files:
+  - research/literature/02-fibre-and-euler-constraints.md
+  - research/literature/check_statements.py
+  checker: research/literature/check_statements.py
+
+- id: R17_SLOPE_ONE_SECTOR_CLOSED
+  status: INDEPENDENT-PASS
+  depends_on: [RNS_RECTANGULAR_RESIDUAL]
+  statement: "The slope-one mixed sector of RNS has no polynomial Keller solution. On a Keller pair the polynomial identity dR = Q dP + kappa x dy holds with R and A_F explicit integrals; on a normalized fibre branch through a nonzero face root the exact differential contributes zero residue while Res(kappa x dy) = -kappa e alpha is nonzero."
+  result: "Individual-place, and it survives ARBITRARY root multiplicity - the first mechanism here that handles repeated faces rather than avoiding them."
+  review: "R16-C0 checkpoint 13 independently reconstructed the identity and the residue computation."
+  boundary: "Slope one only, i.e. A = B for the branch exponents. It does not touch A != B."
+  files:
+  - research/r17/slope-one-support-wedge/02-wedge-terminal-theorem-or-control.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+
+- id: R17_LIOUVILLE_RESIDUE_INVARIANT
+  status: INDEPENDENT-PASS
+  statement: "For every normalized branch gamma of a fibre of a polynomial Keller pair, Res_gamma(x dy) = 0; and for any polynomial source automorphism Phi=(X,Y) with J(Phi)=delta, X dY - delta x dy is exact, so Res(X dY) = delta Res(x dy)."
+  result: "Vanishing versus non-vanishing of the Liouville residue is invariant under every legal polynomial source automorphism, so no hidden source change can manufacture or destroy it. A genuinely global, non-weight-homogeneous invariant."
+  review: "R16-C0 checkpoint 13."
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+
+- id: R17_RESIDUE_METHOD_BOUNDARY
+  status: OPEN
+  depends_on: [R17_SLOPE_ONE_SECTOR_CLOSED, R17_LIOUVILLE_RESIDUE_INVARIANT]
+  statement: "For a branch x = tau^A X(tau), y = tau^(-B) one has Res(x dy) = -B [tau^(B-A)] X(tau). Hence A>B gives residue zero automatically and the method has no content; A=B is the proved slope-one case; A<B forces the later coefficient [tau^(B-A)]X to vanish, which the first signed face does not determine."
+  result: "The exact boundary of the residue method, not a vague non-generalization. The next scalar target in the A<B direction is named."
+  boundary: "Determining [tau^(B-A)]X needs native rows beyond the first face; no theorem does it yet."
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+
+- id: R19_CORNER_GCD_CONSTRAINT
+  status: OPEN
+  depends_on: [R18_CORNER_IDENTIFICATION]
+  statement: GGV 2017 Corollary 7.9 proves gcd(a,b)>2 for the corner datum (a,b)=(1/m)en_{1,0}(P) of every standard pair, and Theorem 7.6 gives a cross-corner divisibility pattern for any Jacobian pair. Decide whether (a,b) is our (u,v); if so the survivor satisfies gcd(u,v)>=3 on top of u+v>=16 and u!=v.
+  result: A per-pair constraint, unlike the B statements which bound only the global minimum.
+  boundary: The identification of their corner datum with ours is not made, and their corner sequence has not been matched to our edge data.
+  files:
+  - docs/literature-statements.yaml
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.

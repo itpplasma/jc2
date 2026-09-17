@@ -46,7 +46,14 @@ quantified over all counterexamples, and the RNS survivor is one.
 
     u + v >= 16,            (Heitmann via GGV)
     u + v != 2p,            (GGV, for the gcd)
+    u + v composite,        (Abhyankar-van der Put-Heinzer-Sathaye 1994, Thm 3.6)
     max(r,s)(u+v) >= 125  or  (deg P, deg Q) = (72,108).   (GGHV)
+
+The third is PER-PAIR, not a statement about the minimum: its hypothesis is
+that neither degree divides the other, which holds for us because `gcd(r,s)=1`
+with `r,s>1`. With `u+v >= 16` it removes 17, 19, 23, 29, 31, ... The allowed
+gcd values below 60 are 16, 18, 20, 21, 24, 25, 27, 28, 30, 32, 33, 35, 36, 39,
+40, ...
 
 Checked consequences (`constraints.py`):
 
