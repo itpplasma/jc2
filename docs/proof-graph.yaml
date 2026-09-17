@@ -566,7 +566,7 @@ nodes:
   statement: "The slope-one mixed sector of RNS has no polynomial Keller solution. On a Keller pair the polynomial identity dR = Q dP + kappa x dy holds with R and A_F explicit integrals; on a normalized fibre branch through a nonzero face root the exact differential contributes zero residue while Res(kappa x dy) = -kappa e alpha is nonzero."
   result: "Individual-place, and it survives ARBITRARY root multiplicity - the first mechanism here that handles repeated faces rather than avoiding them."
   review: "R16-C0 checkpoint 13 independently reconstructed the identity and the residue computation."
-  boundary: "Slope one only, i.e. A = B for the branch exponents. It does not touch A != B."
+  boundary: "NOT NEW. Guccione-Guccione-Valqui arXiv:1605.09430v2 Corollary 1.6 states, for ANY Jacobian pair with no minimality hypothesis, that no edge of the Newton polygon of P has slope 1, and their Theorem 1.5 proves it by exactly this mechanism - an explicit primitive, exactness of the associated form, and vanishing on a Newton-Puiseux branch of P. GGV attribute the bare statement further back, to Cassou-Nogues 2011 by a method of Makar-Limanov 2014, neither held here. Verified by the controller at the source, pages 4-5. The R20 prior-art audit returned NOT FOUND because this paper was not in its corpus. Slope one only in any case; it does not touch A != B."
   files:
   - research/r17/slope-one-support-wedge/02-wedge-terminal-theorem-or-control.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md

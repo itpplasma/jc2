@@ -150,6 +150,105 @@ The checker scripts and their notes stay in `research/general-pq-carry-20260911/
 as evidence. Reopening the legacy route means rerunning them, and the retired
 entries with their exact commands remain recoverable from git history.
 
+## 4c. Prior art: the slope-one closure is not ours (18 September)
+
+GGV arXiv:1605.09430 Corollary 1.6 proves that no edge of `H(P)` has slope one,
+for **any** Jacobian pair, with no minimality hypothesis. Their Theorem 1.5
+proves it by the same mechanism we used: an explicit primitive
+`J~ = Coef(Q D_x P)x^-1 + int_y [P,Q]`, exactness of
+`(J~ - Q D_x P)dx - (Q D_y P)dy`, and vanishing on a Newton-Puiseux branch of
+`P`. Verified at the source. They attribute the statement further back, to
+Cassou-Nogues 2011 by a method of Makar-Limanov 2014, neither of which is held
+here - that chain rests on GGV's citation.
+
+Their result is also **stronger** than what the repository had: minimality-free,
+and it supersedes Heitmann's minimality-dependent slope `<= 1` bound.
+
+What survives as ours, and only pending its own prior-art check: the invariance
+`Res(X dY) = J(Phi) Res(x dy)` under polynomial source automorphisms, and the
+arbitrary-slope formula `Res(x dy) = -B[tau^{B-A}]X` with its three-case split.
+Neither is in GGV 2016.
+
+The R20 audit's NOT FOUND verdict was correct for its corpus of 22 papers and
+wrong about the world: this paper was fetched only afterwards. Any future
+novelty claim must name the corpus it searched.
+
+
+## 4d. The R20 narrative, parked from the dashboard
+
+## What R20 changed
+
+### 1. Repeated-face geometry now removes a real universal subclass
+
+The first mixed face is necessarily `C^r`. Under total ramification at a
+nonzero root, the actual branch has a finite polynomial target limit
+`q_0(p)`, so its image in the nonproper set is the graph
+
+    {(p,q_0(p))}.
+
+Chau's parameterization theorem forbids such a component for `r>=2`. Thus the
+entire totally-ramified repeated-face class is excluded. There are **two**
+geometric gaps, not one. First, a repeated cluster that **splits into several
+smaller-index branches**; an explicit control shows this happens
+(`R20_HGEN_GAP`). Second, and not previously named: every step of the argument
+picks a **nonzero** root of `C`, so if `C = c X^h` - a pure power, no nonzero
+roots - the construction is vacuous. That is not an exotic case; it is where the
+monomial leading form and the monomial short edge live
+(`R20_ZERO_ROOT_FACE_GAP`).
+
+### 2. The unequal-slope Liouville obstruction is now an explicit relation
+
+For the first `A<B` step at the stated transverse root,
+
+    Res_gamma(x dy)
+      = -B [p_1 C''-p_1' C'](alpha)/(2 C'(alpha)^3).
+
+Keller therefore forces
+
+    Delta(alpha)=p_1(alpha)C''(alpha)-p_1'(alpha)C'(alpha)=0.
+
+This is instance-sensitive but not contradictory: `p_1=lambda C'` survives.
+The open problem is now genuinely coupled: decide whether the full `P,Q`
+recurrence plus nonzero endpoint permits `Delta=0`.
+
+### 3. High approximate-root/Faber channels are no longer a frontier
+
+The corrected all-rank canonical expansion is independently passed. In a
+monic D-adic basis the exact digits are obtained by reducing every product
+before reading its channel, and the highest canonical coefficient is known at
+all ranks. The Faber calculation is stronger: for a polynomial Keller mate all
+Faber coefficients are complex scalars, and every canonical D-adic digit of
+index `>=r` then vanishes automatically for arbitrary scalar Faber
+combinations.
+
+Therefore **high-channel algebra cannot force the high scalars to vanish**,
+and the old task "extend the carry-safe channel" is retired.
+
+**Unresolved tension, and the retirement rests on it.** `R20_CARRY_SAFE_CHANNEL`
+derives a NONTRIVIAL condition `deg_y J(D,E_{s-1}) < v` at channel `r+s-1`,
+which is itself an index `>= r`. Either the automatic vanishing makes that
+condition vacuous - in which case the carry-safe result line is superseded and
+must be marked - or the two statements concern different objects and the
+difference must be written down. Nothing on `main` resolves this. The live algebraic
+obstruction is now:
+
+    low canonical digits C_0,...,C_(r-1)
+      + literal RNS pullback/support restrictions
+      + legal normalization/descent.
+
+In the resonant case `s-1=rk`, the legal target shear
+`Q -> Q+cP^k` shifts the boundary scalar exactly and preserves RNS. Outside
+that case, a formal/Tschirnhausen change of the approximate root is not a legal
+RNS descent until support and the polynomial move are proved explicitly.
+
+### 4. Two proposed bridges are dead
+
+Kaliman's irreducible-fibre reduction is useful for JC2 in general and gives a
+conditional denominator-removal theorem, but it is **not compatible with the
+fixed RNS normalization**. The residue-pairing-rank proposal is identically
+zero by a general primitive identity. Neither is a current RNS route.
+
+
 ## 5. Where the long history lives
 
 Archived dashboards, in order, are in `docs/history/` (`PLAN-before-*.md`);

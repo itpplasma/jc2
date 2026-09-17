@@ -3,11 +3,11 @@
  "checks": 11,
  "failed": [],
  "database": {
-  "statements": 57,
+  "statements": 60,
   "papers_cited": 25,
   "by_status": {
    "AUTHOR-PROOF": 1,
-   "QUOTED-CHECKED": 51,
+   "QUOTED-CHECKED": 54,
    "SECONDARY": 4,
    "UNPROVED-IN-SOURCE": 1
   }
