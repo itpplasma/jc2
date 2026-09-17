@@ -1,33 +1,47 @@
 # R16-C0 exact observed-versus-audited branch/SHA record
 
-Date: 2026-09-17. Checkpoint 8. Repository: `itpplasma/jc2`.
-Previous preserved controller checkpoint: `ddb63071eacdfc62be91e781262de0c373500e26`.
+Date: 2026-09-17. Checkpoint 9. Repository: `itpplasma/jc2`.
+Previous controller checkpoint: `922c74c0a2a6991a517e6f8eb689f54c36cf590e`.
 
-The repository underwent a history-preserving R16 consolidation after checkpoint 7. `docs/r16-consolidation-20260917.md` states that fetched worker tips were merged and merged `worker/*` / `feature/*` refs were then deleted. Authorized ref reads confirm that the named R16 worker refs, including the controller ref, were absent before this checkpoint. The controller ref was therefore recreated from current `main` `8176093bf1f9687b69b1d4e2d674e2fcad58d0c3`; no producer or `main` ref was changed.
+## Requested producer refs
 
-## Requested producer histories
+The R16/R15 worker refs named by the standing review prompt remain absent after the documented consolidation. Their exact checkpoint-8 audited commits remain reachable in consolidated history and no later mathematical packet under those requested refs was observed.
 
-| Requested branch | Last checkpoint-7 audited SHA | Current observation | Checkpoint-8 label |
+| Requested packet | Last audited mathematical SHA | Current observation | Label |
 |---|---|---|---|
-| `worker/r16-u3-universal-descent-20260916` | `4124e21cec7d236416f79dc260760e45a7baed4d` | ref deleted by consolidation; exact commit remains reachable from `main`, and is still the latest commit touching the U3 packet | DUPLICATE |
-| `worker/r16-u4-weighted-jung-20260916` | `1ebfd33a349ff72424da97fc1e1c649aa0a4978b` | ref deleted; audited head remains in consolidated history; latest mathematical packet commit remains `70f8839724b1c5f1e285cb85e7a1483b29e9ddf5`; `1ebfd...` only repaired a proof-graph dependency | DUPLICATE |
-| `worker/r16-g1-finite-end-ramification-20260916` | `908d3567363fadc37e9be13c14e543e670de2ed4` | ref deleted; exact commit remains latest G1 packet commit on `main` | DUPLICATE |
-| `worker/r16-d1-stable-lattice-different-20260916` | `5b7b9fd751bc5ed1e337c76055edc844dc4a9b17` | ref deleted; exact commit remains latest D1 packet commit on `main` | DUPLICATE |
-| `worker/r16-x3-minimal-poisson-counterexample-20260916` | `afd41f02a629375e468125df7761e73b6d20ce49` | ref deleted; exact commit remains latest X3 packet commit on `main` | DUPLICATE |
-| `worker/r16-hc3-coprime-pluecker-20260916` | `53d9a4fee3f39b298fac675f56ae61234c56ea70` | ref deleted; exact commit remains latest HC3 packet commit on `main` | DUPLICATE |
-| `worker/r16-p3-finite-image-attachment-20260916` | `f3e71f95fe54acf27819e0e3b28585dfc9275492` | ref deleted; exact commit remains latest P3 packet commit on `main` | DUPLICATE |
-| `worker/r15-u2-arbitrary-degree-fibre-20260916` | `041f533d5d13027f2395a35e04ce250125de9e8d` | consolidated history retains this as latest R15-U2 packet commit | DUPLICATE |
-| `worker/oneshot-boundary-cokernel-20260916` | `22d4f70d076d5e85e0618c957a982adfb118cffd` | consolidated history retains this as latest one-shot continuation commit | DUPLICATE |
-| `worker/oneshot-plucker-newton-20260916` | `7574fda5ad0636b89e988bd2ee53bc2959aa42d2` | consolidated history retains this as latest packet commit | DUPLICATE |
+| U3 universal descent | `4124e21cec7d236416f79dc260760e45a7baed4d` | ref absent; consolidated packet unchanged | DUPLICATE |
+| U4 weighted Jung | `70f8839724b1c5f1e285cb85e7a1483b29e9ddf5` (`1ebfd33a349ff72424da97fc1e1c649aa0a4978b` branch tip was metadata repair) | ref absent; packet unchanged | DUPLICATE |
+| G1 finite-end | `908d3567363fadc37e9be13c14e543e670de2ed4` | ref absent; packet unchanged | DUPLICATE |
+| D1 stable lattice/different | `5b7b9fd751bc5ed1e337c76055edc844dc4a9b17` | ref absent; packet unchanged | DUPLICATE |
+| X3 minimal Poisson | `afd41f02a629375e468125df7761e73b6d20ce49` | ref absent; packet unchanged | DUPLICATE |
+| HC3 coprime Pluecker | `53d9a4fee3f39b298fac675f56ae61234c56ea70` | ref absent; packet unchanged | DUPLICATE |
+| P3 finite-image attachment | `f3e71f95fe54acf27819e0e3b28585dfc9275492` | ref absent; packet unchanged | DUPLICATE |
+| R15-U2 | `041f533d5d13027f2395a35e04ce250125de9e8d` | ref absent; integrated packet unchanged | DUPLICATE |
+| one-shot boundary/cokernel | `22d4f70d076d5e85e0618c957a982adfb118cffd` | ref absent; integrated packet unchanged | DUPLICATE |
+| one-shot Pluecker/Newton | `7574fda5ad0636b89e988bd2ee53bc2959aa42d2` | ref absent; integrated packet unchanged | DUPLICATE |
 
-Supporting checkpoint-7 pins remain unchanged in consolidated history: R15-P1 `b91484183ef88ad999f395a528b1a02dda18b2c6`, R15-P2 `2fd3e4eb3de015eceb3ce58624512eb6134c6e3a`, R15-X1 `777467962092a1060b9a8e94de28f9f89c12368c`, R14-X2 `a4a52d98d2058675f488e89827dcbbd79e2d388f`, and R15-HC2 `5f3e63293b7c8fababd4f3609978ca9780dfba6b`.
+Supporting pins remain R15-P1 `b91484183ef88ad999f395a528b1a02dda18b2c6`, R15-P2 `2fd3e4eb3de015eceb3ce58624512eb6134c6e3a`, R15-X1 `777467962092a1060b9a8e94de28f9f89c12368c`, R14-X2 `a4a52d98d2058675f488e89827dcbbd79e2d388f`, and R15-HC2 `5f3e63293b7c8fababd4f3609978ca9780dfba6b`.
 
-## Current canonical provenance
+## Central refs
 
-`main` is `8176093bf1f9687b69b1d4e2d674e2fcad58d0c3`, 362 commits ahead of checkpoint 7 with checkpoint 7 as an ancestor. The substantive R16 consolidation commit is `55b3b26721bc613be2af4153e74aff85d9aa5d85`; subsequent `aa86c8aef4d4b14b61763893fb6caae98b39973b`, `8ac721792080411aa40f419fb491323e740ed5d5`, and `8176093bf1f9687b69b1d4e2d674e2fcad58d0c3` repair generated proof-map/status metadata. The latest commit changes only one PLAN status line and supplies no theorem.
+| Ref | Observed SHA | Audit |
+|---|---|---|
+| `main` | `b895864b5c5b5189b9f1c0e55a553522dedbd8c9` | One commit after checkpoint-8 main; only PLAN status lines for R17 sparse CAS. DUPLICATE as mathematics. |
+| controller before checkpoint 9 | `922c74c0a2a6991a517e6f8eb689f54c36cf590e` | Checkpoint 8; re-read before write. |
 
-The consolidated `PLAN.md` and `docs/proof-graph.yaml` explicitly retain `repository_status: OPEN`, `terminal_success: false`, the independently reviewed U5 reduction, and `RNS_RECTANGULAR_RESIDUAL` as the primary open frontier. No requested producer has new post-checkpoint-7 mathematics.
+## New adjacent R17 continuation refs
 
-No mathematical checker was rerun in checkpoint 8 because there is no new requested mathematical result. Checks executed here were provenance/ref/path comparisons only. No repository-wide gate or formal build was run.
+These refs were discovered from current live refs/PLAN and directly continue checkpoint-8 open nodes; they are audited as new repository work, not substituted retroactively for the deleted requested branches.
+
+| Branch | Observed/audited SHA | Result scope |
+|---|---|---|
+| `worker/r17-astra-terminal-synthesis-20260917` | `c7b5936fe66879c9f5bb8be32f7290d38776475a` | INDEPENDENT-PASS: Wronskian gap; one-block cyclic termination; cyclic multi-row automorphism classification; rational one-block classification/gluing. Terminal OPEN. |
+| `worker/r17-arbitrary-rank-last-row-20260917` | `f7847086c1bced4256bab30366d9df0bdf971b2e` | INDEPENDENT-PASS: whole-cluster `yF(yL(xy))+D(x)` no-mate theorem. NEGATIVE-CONTROL: arbitrary mixed remainder need not be critical. Terminal OPEN. |
+| `worker/r17-rns-terminal-solver-20260917` | `33fc0c55acf2032217619ddd3f0a7e680143f7c7` | INDEPENDENT-PASS: <=3 lower-monomial component exclusion; complete edge/first-two-row constraints. EXACT-COMPUTATION: bounded module certificates. Terminal OPEN. |
+| `worker/r17-constructive-counterexample-20260917` | `190f2384a92868d7dea15e771c042b59792f03d8` | INDEPENDENT-PASS: four-chain RNS obstruction. AUTHOR-PROOF: multiplicity-four Poisson first-root exclusion. No actual pair. |
+| `worker/r17-rns-cas-union-20260917` | `cf5c8e3b2774c1e473e03100f7a6f15fee3b6a95` | DUPLICATE/EXACT-COMPUTATION: replay/integration of RNS terminal evidence; no stronger universal theorem audited. |
+| `worker/r17-conductor-gluing-20260917` | `8e937851b1a7b1d32459a65ddb6ada155bdd065e` | OPEN: working packet/predictions only. |
+
+No current R17 packet claims terminal PROOF or COUNTEREXAMPLE. No full repository gate was executed by this referee checkpoint.
 
 OPEN

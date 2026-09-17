@@ -1,119 +1,145 @@
 metadata:
-  checkpoint: 8
+  checkpoint: 9
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: ddb63071eacdfc62be91e781262de0c373500e26
-  inherit_all_mathematical_reviews_from_checkpoint7: true
-  observed_main: 8176093bf1f9687b69b1d4e2d674e2fcad58d0c3
+  previous_checkpoint: 922c74c0a2a6991a517e6f8eb689f54c36cf590e
+  observed_main: b895864b5c5b5189b9f1c0e55a553522dedbd8c9
   terminal_verdict: OPEN
   terminal_success: false
   labels: [INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN]
-  semantics: 'Alternative routes are not cumulative prerequisites. Static fixed-surface coverage does not need a changing-source invariant. A conditional consumer never supplies its antecedent.'
+  semantics: 'Alternative routes are not cumulative prerequisites. Static fixed-surface coverage does not need a changing-source invariant. A family theorem is never arbitrary coverage.'
 
-checkpoint8_provenance:
-  R16_CONSOLIDATION:
-    label: INDEPENDENT-PASS
-    statement: 'Current main is a descendant of checkpoint 7 and the repository records a history-preserving merge of fetched R16 worker tips followed by deletion of merged worker/feature refs.'
-    evidence:
-      consolidation_commit: 55b3b26721bc613be2af4153e74aff85d9aa5d85
-      consolidation_note: docs/r16-consolidation-20260917.md
-      current_main: 8176093bf1f9687b69b1d4e2d674e2fcad58d0c3
-      checkpoint7: ddb63071eacdfc62be91e781262de0c373500e26
-    guard: 'Presence on main is provenance, not evidence promotion.'
-
-  REQUESTED_PRODUCER_DELTA:
+requested_delta:
+  REQUESTED_R16_R15_PACKETS:
     label: DUPLICATE
-    statement: 'No requested producer has a mathematical commit later than its checkpoint-7 audited tip. The former refs are deleted; exact audited commits remain reachable from consolidated main.'
+    statement: 'Named producer refs remain deleted after consolidation and their audited integrated packets have no newly observed mathematical successor under those refs.'
+  MAIN_STATUS_DELTA:
+    label: DUPLICATE
+    sha: b895864b5c5b5189b9f1c0e55a553522dedbd8c9
+    statement: 'Only PLAN status lines launching R17 sparse-support work.'
 
-  CURRENT_DASHBOARD:
+r17_independent_passes:
+  R17_WRONSKIAN_GAP:
     label: INDEPENDENT-PASS
-    statement: 'Consolidated PLAN/proof graph still declare unrestricted JC2 OPEN, terminal_success false, U5 structural reduction independently passed, and RNS open.'
-    guard: 'No central-dashboard integration creates a theorem.'
+    sha: c7b5936fe66879c9f5bb8be32f7290d38776475a
+    statement: 'For coprime r,s>1 and deg_x P,Q>=2, s Q P_x-r P Q_x is not in C[y]; hence the power-difference has the stated strict x/y degree lower bounds.'
+    guard: 'Necessary lower bound only; no RNS upper bound.'
+
+  R17_CYCLIC_ONE_BLOCK:
+    label: INDEPENDENT-PASS
+    sha: c7b5936fe66879c9f5bb8be32f7290d38776475a
+    statement: 'P=x+f(x)y^d with d>=2 and nonconstant f has no polynomial Keller mate; rational mates obey d*deg_x(q)=deg(f)-1.'
+
+  R17_CYCLIC_MULTIROW:
+    label: INDEPENDENT-PASS
+    sha: c7b5936fe66879c9f5bb8be32f7290d38776475a
+    statement: 'If P belongs to C[x,y^d], d>=2, every Keller pair is P=a x+B(y^d), Q=(kappa/a)y+h(P), with explicit four-identity inverse.'
+    dependency: 'Gwozdziewicz one-line injectivity theorem at exact characteristic-zero algebraically-closed hypotheses.'
+
+  R17_RATIONAL_ONE_BLOCK:
+    label: INDEPENDENT-PASS
+    sha: c7b5936fe66879c9f5bb8be32f7290d38776475a
+    statement: 'P=x+f(x)y^d has a rational constant-Jacobian mate iff f=c(x-a)^(kd+1); explicit original-source non-diagonal polar vector forbids polynomial correction.'
+
+  R17_SPARSE_COMPONENT:
+    label: INDEPENDENT-PASS
+    sha: 33fc0c55acf2032217619ddd3f0a7e680143f7c7
+    statement: 'A component with northeast monomial x^a y^b, a,b>=2, and at most three nonconstant lower monomials has no polynomial Keller mate of any degree.'
+    consequence: 'Every RNS survivor needs at least four nonconstant lower monomials in each component after constants.'
+
+  R17_RNS_FOUR_CHAIN:
+    label: INDEPENDENT-PASS
+    sha: 190f2384a92868d7dea15e771c042b59792f03d8
+    statement: 'Constant-Jacobian pairs supported on the four C[K]-chains 1,x,y,xy with K=x^a y^b, a!=b, are affine.'
+
+  R17_WHOLE_CLUSTER_MC:
+    label: INDEPENDENT-PASS
+    sha: f7847086c1bced4256bab30366d9df0bdf971b2e
+    statement: 'For nonconstant L with L(0)!=0, nonconstant F, arbitrary D(x), P=yF(yL(xy))+D(x) has no polynomial Keller mate in all degrees.'
+
+  R17_COMPLETE_EDGE_ROWS:
+    label: INDEPENDENT-PASS
+    sha: 33fc0c55acf2032217619ddd3f0a7e680143f7c7
+    statement: 'RNS highest edges have exact common-root parametrization; first and second lower edge equations retain all kernels and yield a^(2r-s)|p1^2 for r<s<2r.'
+    guard: 'Repeated roots prevent promotion to a|p1; lower coupled rows remain.'
+
+r17_other:
+  R17_MIXED_REMAINDER_CONTROL:
+    label: NEGATIVE-CONTROL
+    sha: f7847086c1bced4256bab30366d9df0bdf971b2e
+    statement: 'An explicit legal-shear example shows arbitrary R(x,xy) remainders need not create affine critical points.'
+
+  R17_POISSON_MULT4:
+    label: AUTHOR-PROOF
+    sha: 190f2384a92868d7dea15e771c042b59792f03d8
+    statement: 'Claimed all-degree exclusion of bottom (-4,-6) first-root systems when the nonsquare common root has a multiplicity-four zero.'
+    review_guard: 'Valuation strategy inspected; every formal-series coefficient/final syzygy was not independently rederived in checkpoint 9.'
+
+  R17_BOUNDED_RNS_CERTIFICATES:
+    label: EXACT-COMPUTATION
+    sha: cf5c8e3b2774c1e473e03100f7a6f15fee3b6a95
+    statement: 'Exact finite/full-rectangle module certificates and producer regression outputs at their listed supports only.'
+
+  R17_CONDUCTOR_GLUING:
+    label: OPEN
+    sha: 8e937851b1a7b1d32459a65ddb6ada155bdd065e
+    statement: 'Working contract/predictions only; no conductor-to-unit-index theorem.'
 
 reviewed_frontier:
   U3_POSITIVE_WEIGHT_DESCENT:
     label: INDEPENDENT-PASS
     sha: 4124e21cec7d236416f79dc260760e45a7baed4d
-    statement: 'A legal positive-weight target power cancellation in the original plane lowers ordinary degree.'
+    statement: 'A legal positive-weight target power cancellation lowers ordinary degree.'
 
   U5_STRUCTURAL_REDUCTION:
     label: INDEPENDENT-PASS
-    statement: 'Checkpoint 7 independently passed the positive-fan gluing, exact nonlinear defect, leading-line restriction, guarded source shear and rectangular reduction.'
+    statement: 'Degree-minimal hypothetical nonautomorphism reduces to exact original-plane RNS at checkpoint-7 scope.'
     produces: RNS_RECTANGULAR_RESIDUAL
 
   RNS_RECTANGULAR_RESIDUAL:
     label: OPEN
-    statement: 'For H=x^u*y^v, u,v>0 unequal, coprime r,s>1, decide whether H^(r-1)J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa has a solution with U,V strictly inside the literal exponent rectangles.'
-    significance: 'Universal exclusion closes the U5 positive route; a valid solution would be a genuine nondivisible-degree plane Keller counterexample candidate requiring independent noninvertibility verification.'
+    statement: 'Arbitrary coupled rectangular supports remain unsolved.'
+    new_guards:
+      - 'at least four nonconstant lower monomials in each component'
+      - 'outside cyclic C[x,y^d]/C[x^d,y] sectors'
+      - 'outside four-chain C[K] support'
+      - 'outside whole-cluster MC sectors'
+      - 'obeys Wronskian power-difference lower bounds'
+      - 'obeys complete-edge repeated-root valuation constraints'
 
-  U4_POSITIVE_END_JD:
-    label: OPEN
-    statement: 'For every actual bracket-one pair in B_2, positive maximal weights divide in one direction.'
-
-  G1_UNIVERSAL_FE:
-    label: OPEN
-    statement: 'Every original geometric generic finite-Q missing end is unramified.'
-
-  D1_GLOBAL_STABILITY:
-    label: OPEN
-    statement: 'Actual finite K[Q] normalization is stable under the normalized Hamiltonian derivation.'
-
-  D1_ZERO_DIFFERENT:
-    label: OPEN
-    statement: 'Unit different at every finite-Q place of the original normalization.'
-
-  P3_IMPOSSIBILITY:
-    label: OPEN
-    statement: 'Exclude every relevant actual-plane finite/infinity contracted attachment by a global source contradiction.'
-
-  P3_EXHAUSTION:
-    label: OPEN
-    statement: 'Produce a P2-guarded selected finite-image c_E>=2 configuration for every nonautomorphism or exclude the remainder separately.'
-
-  HC3_RESIDUAL_PRODUCER:
-    label: OPEN
-    statement: 'Produce positive JD or exclude all remaining composite noncoprime surface regimes; no already-proved JD is required as a premise.'
-
-  X3_ACTUAL_PAIR:
-    label: OPEN
-    statement: 'Construct an actual finite polynomial bracket-one pair on a decoder surface.'
+  U4_POSITIVE_END_JD: {label: OPEN}
+  G1_UNIVERSAL_FE: {label: OPEN}
+  D1_GLOBAL_STABILITY: {label: OPEN}
+  D1_ZERO_DIFFERENT: {label: OPEN}
+  P3_IMPOSSIBILITY: {label: OPEN}
+  P3_EXHAUSTION: {label: OPEN}
+  HC3_RESIDUAL_PRODUCER: {label: OPEN}
+  X3_ACTUAL_PAIR: {label: OPEN}
 
 compositions:
   U3_U4_TERMINAL:
     label: OPEN
-    supporting: [U3_POSITIVE_WEIGHT_DESCENT]
-    requires: [U4_POSITIVE_END_JD]
-    blocker: 'Static arbitrary-plane coverage for the fixed-surface route and positive JD remain absent. For the separate U5 original-plane route, RNS remains the blocker.'
-
+    blocker: 'Positive-end JD/static fixed-surface coverage remain; original-plane RNS is narrowed but not universally excluded.'
   G1_P1:
     label: OPEN
-    requires: [G1_UNIVERSAL_FE]
-    blocker: 'P1 componentwise data do not prove universal finite-end unramifiedness.'
-
+    blocker: 'Universal finite-end unramifiedness absent.'
   D1_ZERO_DIFFERENT_ROUTE:
     label: OPEN
-    requires: [D1_GLOBAL_STABILITY, D1_ZERO_DIFFERENT]
-    blocker: 'Local inverse-different controls do not produce global stability or zero different.'
-
+    blocker: 'No global stability/unit different theorem.'
   P3_P2:
     label: OPEN
-    requires: [P3_IMPOSSIBILITY, P3_EXHAUSTION]
-    guard: 'P2 selected finite-image and c_E>=2 assumptions remain mandatory.'
-
+    guard: 'P2 selected finite-image and c_E>=2 premises mandatory.'
+    blocker: 'Universal attachment impossibility plus guarded exhaustion absent.'
   HC3_U4:
     label: OPEN
-    requires: [HC3_RESIDUAL_PRODUCER]
-    blocker: 'Original two-root/composite regimes remain; JD is the intended output, not a redundant premise.'
-
+    blocker: 'All composite/two-root residual regimes not excluded; JD is intended output.'
   X3_X2:
     label: OPEN
-    requires: [X3_ACTUAL_PAIR]
-    blocker: 'No actual bracket-one pair; decoder alone is conditional.'
+    blocker: 'No actual bracket-one pair.'
 
 terminal:
   JC2_PROOF: OPEN
   JC2_COUNTEREXAMPLE: OPEN
-  reason: 'No new requested producer result after checkpoint 7 and no terminal contract is met.'
-  checks: 'Checkpoint 8 executed provenance/ref/path comparisons only; no mathematical suite, repository-wide gate, or formal build was rerun.'
+  checks: 'Decisive written algebra independently reconstructed; external one-line theorem checked. Producer CAS suites not replayed wholesale; no repository-wide gate/formal build.'
   terminal_word: OPEN

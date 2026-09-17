@@ -1,37 +1,40 @@
 # R16-C0 contradiction and falsifier registry
 
-2026-09-17. Checkpoint 8.
+2026-09-17. Checkpoint 9.
 
-Records F01-F45 from checkpoint 7 `ddb63071eacdfc62be91e781262de0c373500e26` remain operative exactly at their published scopes. No requested producer supplied a new mathematical result after checkpoint 7, so no prior mathematical label is promoted or weakened. A rational/formal control is never a JC2 counterexample.
+Records F01-F55 from checkpoint 8 remain operative at their published scopes. Rational/formal controls are never JC2 counterexamples; finite certificates are never universal polynomiality.
 
-| ID | Label | Exact control or rejected inference |
+| ID | Label | Exact control, theorem boundary, or rejected inference |
 |---|---|---|
-| F46 | INDEPENDENT-PASS | Provenance fact: current `main` is a descendant of checkpoint 7, and `docs/r16-consolidation-20260917.md` records history-preserving merger of fetched worker tips followed by deletion of merged `worker/*` / `feature/*` refs. The audited commits remain in consolidated history. |
-| F47 | INVALID | Rejected inference: deletion of a worker ref deletes or invalidates its mathematics. The exact checkpoint-7 audited commits remain reachable from `main`; ref cleanup is provenance, not theorem evidence. |
-| F48 | INVALID | Rejected inference: integration of a worker packet into `main` upgrades AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION or OPEN statements. Current `docs/proof-graph.yaml` explicitly retains `presence_on_main_is_not_evidence_promotion`. |
-| F49 | DUPLICATE | The ten requested producer histories have no mathematical commit later than their checkpoint-7 audited tips. Their consolidated copies are duplicate evidence, not new results. |
-| F50 | DUPLICATE | Current `main` `8176093bf1f9687b69b1d4e2d674e2fcad58d0c3` changes only one PLAN status line relative to its parent; it prepares an RNS attack but supplies no equation, certificate, proof or counterexample. |
-| F51 | OPEN | RNS remains the direct original-plane blocker: `H^(r-1)J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa` with strict rectangular supports has neither a universal no-solution theorem nor a valid polynomial solution. |
-| F52 | OPEN | Fixed-surface route remains blocked by positive-end JD and static arbitrary-plane coverage; consolidation does not supply either. |
-| F53 | OPEN | G1/P1 remains blocked by universal individual finite-end unramifiedness; D1 remains blocked by global normalization stability/zero different; P3/P2 remains blocked by actual-plane attachment impossibility plus guarded selected-configuration coverage. |
-| F54 | OPEN | HC3/U4 still leaves original two-root/composite residual regimes; JD is the intended output of that lane and is not imposed as an extra premise. |
-| F55 | OPEN | X3/X2 still has no actual polynomial bracket-one pair. The decoder remains a conditional counterexample consumer, not a counterexample. |
+| F56 | INDEPENDENT-PASS | R17 Wronskian gap: under coprime r,s>1 and positive x-degrees at least two, `s Q P_x-r P Q_x` cannot lie in `C[y]`. Therefore the associated power difference has a strict degree lower bound; this does NOT supply the missing upper bound. |
+| F57 | INDEPENDENT-PASS | R17 cyclic multi-row theorem: `P in C[x,y^d]`, d>=2, plus constant nonzero Jacobian forces `P=a x+B(y^d)`, `Q=(kappa/a)y+h(P)` and the explicit four-identity inverse. It excludes a symmetry sector, not arbitrary primitive mixed supports. |
+| F58 | INDEPENDENT-PASS | R17 rational one-block classification: the only nonconstant `f` in `P=x+f(x)y^d` admitting a rational mate is `c(x-a)^(kd+1)`. The actual special-fibre polar vector is non-diagonal, so a common `h(P)` correction cannot polynomialize it. |
+| F59 | INDEPENDENT-PASS | R17 sparse component theorem: northeast monomial plus at most three nonconstant lower monomials cannot be one component of a Keller pair. Any RNS survivor needs at least four lower monomials in each component. |
+| F60 | INDEPENDENT-PASS | R17 whole-cluster theorem: `P=yF(yL(xy))+D(x)` with nonconstant L,F has no polynomial mate at any degree. Arbitrary repeated clusters are retained inside this exact family. |
+| F61 | NEGATIVE-CONTROL | A legal source shear produces an `R(x,xy)` mixed remainder with no affine critical point although the unsheared component lies in the no-mate whole-cluster family. Therefore 'arbitrary mixed remainder => critical point' is INVALID; only the legal reduction excludes this example. |
+| F62 | INDEPENDENT-PASS | R17 four-chain theorem: supports on `1,x,y,xy` over `C[x^a y^b]`, a!=b, force an affine pair. Additional transverse grades can collide with the unique grades, so arbitrary RNS is not covered. |
+| F63 | INDEPENDENT-PASS | Complete RNS edge equations: the second lower row gives `a^(2r-s)|p1^2` for r<s<2r, with exact power-kernel strata. Repeated roots explicitly show this need not imply `a|p1`; promoting it to full U2 saturation is INVALID. |
+| F64 | AUTHOR-PROOF | Constructive Poisson packet claims a multiplicity-four valuation obstruction closing the integrated first-root `h=w(w-1)(2w-1)^4` system. Checkpoint 9 did not independently replay every series coefficient, so no stronger label is assigned. |
+| F65 | EXACT-COMPUTATION | Exact RNS full-rectangle/Q[c] module certificates and producer assertion suites are valid only at their recorded supports/ranges. They are not a universal RNS theorem. |
+| F66 | OPEN | Arbitrary coupled RNS remains: surviving components must be dense enough to evade F57/F59/F60/F62 and still satisfy F56/F63. No universal no-solution theorem or valid polynomial solution is published. |
+| F67 | OPEN | X3/X2 remains inactive: no actual finite polynomial bracket-one pair is published. The new Poisson work is an exclusion, not a construction. |
+| F68 | OPEN | Conductor/gluing remains a proposed route; the live packet supplies predictions but no proof that the last-row index is a unit. |
 
 ## Scope guards retained
 
 - Rational source changes are not polynomial automorphisms.
-- A fixed weight does not provide arbitrary-plane coverage.
+- Fixed weights/surfaces are not arbitrary-plane coverage.
 - Common powers are not polynomial coordinates.
-- Finite truncations and bounded certificates are not polynomiality or all-degree theorems.
-- A linear bracket equation does not replace decomposability of an actual pair.
-- A family exclusion does not imply unrestricted JC2.
+- Finite truncations, bounded supports and CAS certificates are not all-degree polynomiality.
+- Linear bracket systems do not replace decomposability of an actual pair.
+- Family exclusions do not imply unrestricted JC2.
 - Singular parametrization multiplicity is not normalized finite-end ramification.
-- Aggregate residues do not replace componentwise data.
-- P2's selected finite-image and `c_E>=2` antecedents remain mandatory.
-- Any inverse consumer must provide all four identities separately.
+- Aggregate residues do not replace componentwise original-source data.
+- P2 selected finite-image and `c_E>=2` hypotheses remain mandatory.
+- Any terminal inverse consumer must construct A,B and verify all four identities separately.
 
 ## Execution scope
 
-Checkpoint 8 reran no mathematical checker because there is no new requested mathematical result to audit. It executed authorized GitHub provenance checks: current ref reads, checkpoint-history reads, path-specific main-history reads for every requested packet, and current PLAN/proof-graph inspection. No repository-wide gate, formal build, or producer suite was run.
+Checkpoint 9 reconstructed the decisive symbolic equations in the independently passed R17 theorems and checked the external one-line theorem at its exact hypotheses. The producer-reported 1583, 657 and RNS multi-thousand assertion suites and cluster certificates were read but not replayed wholesale. No full repository gate, Lean/formal build, or terminal proof was executed.
 
 OPEN
