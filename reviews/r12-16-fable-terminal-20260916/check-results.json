@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "review": "r12-16-fable-terminal",
+  "source_sha": "4e547206fa4cb54efb3dbe521851959da1bd8575",
+  "scope": "Exact checker summary. Full named assertions are emitted by check_review.py; this stored summary is intentionally compact for connector publication.",
+  "passed": 161,
+  "failed": 0,
+  "source_checkers_rerun": false,
+  "repository_gate_run": false,
+  "lean_build_run": false
+}
