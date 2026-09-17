@@ -130,19 +130,17 @@ even `n`, `B_n=C[q,w,r]/(q^n r-w(w-1))` with an exact decoder: one `{F,G}=1`
 gives native polynomial `P,Q` with `J=1` and the collision `(1,0)!=(-1,-2)`.
 Excluded so far, without mate-degree bounds where stated: fixed `q/r`,
 one-sided weights, weighted-homogeneous coordinates, broad and monomial affine
-`r`, separated-potential and Poisson-shear families, the reviewed
-`F=a r^m+q^k` family, every LND Hamiltonian pencil, every chart-degree <=2
-first coordinate, a constant-`wr` cubic family, and multiplicity-four `(4,6)`
-bottoms. A survivor is genuinely two-sided and of chart degree >=3. No pair
-found. Keep bounded; no new dense rectangles.
+`r`, separated-potential and Poisson-shear families, the reviewed `F=a r^m+q^k`
+family, every LND Hamiltonian pencil, every chart-degree <=2 first coordinate,
+a constant-`wr` cubic family, and multiplicity-four `(4,6)` bottoms. A survivor
+is two-sided of chart degree >=3. None found. Keep bounded.
 
-**Original-source residue and boundary** (`P1_*`, `P2_*`). P1 gives the
-individual-place residue image and a finite-`P` boundary-pole contradiction at
-its scope; its higher moments form unbounded pole ladders, so finitely many
-punctures do not give finite Brieskorn coherence. P2 gives the divisor/puncture
-dictionary and exact exit balances, and shows minimality, tree, frame and
-Camacho-Sad data cannot supply the missing universal lower self-intersection
-bound. Use these only to interpret a concrete higher-rank obstruction
+**Original-source residue and boundary** (`P1_*`, `P2_*`). P1: the
+individual-place residue image, with unbounded higher pole ladders, so finitely
+many punctures do not give finite Brieskorn coherence. P2: the divisor/puncture
+dictionary and exit balances, and a counterfamily showing minimality, tree,
+frame and Camacho-Sad data cannot supply the missing universal lower
+self-intersection bound. Use only to interpret a concrete obstruction
 placewise.
 
 **U4 weighted Jung** and **D1 finite different**. U4 excludes depth one or
@@ -152,10 +150,10 @@ circular with the Poisson lane. D1's local implication is false: at `Q-a=t^e`
 the trace dual is `(e t^(e-1))^-1 O` while `O^vee dQ=O dt`, so no differential
 principal part appears.
 
-**Legacy H9/H10.** The marked H6/U1 -> H9 -> H10 route is not false and remains
-a fallback. R13-R15 controls rule out contact-only, finite-row,
-scalar-different, automatic polynomial-descent and finite-jet arguments as
-standalone closers. Do not reopen generic saturation without a new producer.
+**Legacy H9/H10.** Not false, and a fallback. R13-R15 controls rule out
+contact-only, finite-row, scalar-different, automatic polynomial-descent and
+finite-jet arguments as standalone closers. Do not reopen generic saturation
+without a new producer.
 
 ## Review status
 
@@ -171,10 +169,10 @@ review; no human referee has read this material.
 ## Exact next work
 
 Owner: chris (controller).
-Status (chris, 17 Sep 18:05): R18 - 21 of 26 papers in hand; Heitmann, its
-corrigendum and Kaliman read in the primary text; corner identification settled
-and its hoped-for collapse refuted; Kaliman's free hypothesis recorded with its
-hazard; 26 exact checks frozen; done.
+Status (chris, 17 Sep 19:30): literature ingested - 23 of 26 papers in hand, a
+26-statement imported database with citations and formalization-ready
+translations, and the degree-ratio obstruction derived from Chau 2004; five
+parallel readers are still returning statements for the remaining papers.
 
 1. **Use the free hypothesis** (`R18_KALIMAN_IRREDUCIBLE_FIBRES`). Kaliman 1993:
    the Weak Jacobian Conjecture, with every fibre of `P` irreducible, implies
@@ -193,10 +191,14 @@ hazard; 26 exact checks frozen; done.
    `J(R,S)=kappa`, giving a two-sided squeeze on `deg R+deg S` in the original
    ring. First obligation: `deg S <= e-g`. Both standing falsifiers fail this
    ansatz structurally. Time-box to two checkpoints.
-3. **Staff the non-proper value set as a primary object.** JC2 is equivalent to
-   `S_f` empty, `S_f` is a global object of bounded degree rather than a
-   weight-homogeneous quantity, and the escaping-branch construction that
-   already fires against simple faces builds its points.
+3. **Non-proper value set, now with imported structure** (`R19_*`). JC2 for a
+   Keller pair is equivalent to `A_f = empty` (Chau); `A_f` is uniruled of
+   bounded degree (Jelonek); every component is parameterized with coordinate
+   degrees `(m r, m s)` and `A_f` has one point at infinity (Chau 2004). From
+   that: **no component of `A_f` is a graph**, so the R17 first-face exclusion
+   follows without any simple-root hypothesis, and a repeated face of
+   multiplicity `k` requires `r | k`. First gap: construct the limit curve at a
+   repeated face and compute its parameterization degrees.
 4. **Stop CAS enumeration.** Its parameter region is excluded by item 1 and its
    duals carry no support-independent certificate. Keep the corpus as an oracle
    for proposed all-support identities only.

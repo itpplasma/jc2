@@ -53,6 +53,7 @@ opposite to the one the route needed.
 | Zoladek 2008 | Topology 47, 431-469, `10.1016/j.top.2008.04.001` | Newton-Puiseux charts applied to the Jacobian problem | Chart technology, not a closure |
 | Friedland 2001 | Ann. Polon. Math. 76, 101-112, `10.4064/ap76-1-10` | Finitely generated modules and cohomologies attached to the Jacobian problem | Module finiteness is not polynomial descent |
 | Dubouloz, Kishimoto 2016 | Nagoya Math. J. 223, 1-20, `10.1017/nmj.2016.22` | Families of affine ruled surfaces, existence of cylinders | Surface-side input only; no plane Keller consequence |
+| Bonnet, Venereau 2008 | arXiv:0808.1821 | Relations between the leading terms of a polynomial AUTOMORPHISM; two elementary proofs of Jung-van der Kulk | Its hypothesis is automorphism, never Keller; applying it to a Keller pair assumes the conclusion |
 | Guccione, Guccione, Valqui 2017 | J. Algebra 471, 13-74, `10.1016/j.jalgebra.2016.08.039` | Elementary proof of Heitmann's `gcd >= 16`; shape of possible counterexamples | Degree-gcd minimality is **not** degree-sum minimality without the bridge lemma |
 
 ## B. Applicability to the live frontier

@@ -1,0 +1,265 @@
+# Imported literature statements, in our notation, for reuse and for later
+# formalization. One entry per usable statement.
+#
+# RULES.  Statements only: mathematical facts and theorem statements are
+# imported, proofs are NOT reproduced here (docs/external-source-and-copyright-
+# policy.md).  `read` records how the statement was obtained - `primary-text`
+# means the paper itself was read at the cited location, `secondary` means a
+# citing paper.  `status` is QUOTED-CHECKED for a statement read in the primary
+# text, SECONDARY otherwise, UNPROVED-IN-SOURCE when the source itself declines
+# to prove it.  `our_notation` translates into the repository's RNS variables:
+# P,Q the pair, kappa the Jacobian, g = gcd(deg P, deg Q), (r,s) = (deg P,
+# deg Q)/g coprime, H the ordinary leading form with P_top = H^r, and for RNS
+# H = x^u y^v with u+v = g.
+# Nothing here is PROVED HERE; an imported statement is an interface, and its
+# applicability to our survivor is a separate, explicit check.
+
+statements:
+
+- id: JEL93-T15
+  paper: jelonek-1993-nonproper
+  cite: "Jelonek, Ann. Polon. Math. 58 (1993) 259-266, Theorem 15"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f=(f_1,...,f_n):C^n->C^n dominant polynomial"
+  statement: "The set S of points at which f is not proper is empty or a uniruled hypersurface of degree at most (prod deg f_i - mu(f))/min_i deg f_i; moreover deg f^{-1}(S) <= prod deg f_i - mu(f)."
+  our_notation: "For a plane Keller pair, A_f is empty or a curve of degree at most (deg P deg Q - mu)/min(deg P,deg Q) = (r s g^2 - mu)/(r g), every component rational."
+  uses: [R19_NONPROPER_PRIMARY]
+
+- id: CHAU07-EQ
+  paper: chau-arxiv-0710
+  cite: "Nguyen Van Chau, arXiv:0710.5212v1, Introduction"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "f has a polynomial inverse if and only if f has no singularity and A_f is empty."
+  our_notation: "For a Keller pair, JC2 is equivalent to A_f = empty. This is a terminal reformulation, not a sub-case."
+  uses: [R19_NONPROPER_PRIMARY, ORIGINAL_DEGREE_ONE]
+
+- id: CHAU04-T1
+  paper: chau-2004
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 84 (2004) 203-210, Theorem 1"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "J(P,Q)=const!=0, deg P = deg_y P = Kd, deg Q = deg_y Q = Ke, gcd(d,e)=1"
+  statement: "If A_f is non-empty then every irreducible component of A_f is parameterized by xi -> (A xi^{md} + lower, B xi^{me} + lower) for some m in N."
+  our_notation: "With K=g and (d,e)=(r,s): every component of A_f admits a polynomial parameterization whose two coordinate degrees are exactly (m r, m s) for one integer m>=1."
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION]
+  caveats: "Stated in a frame with deg = deg_y; Chau notes A_f, d, e, B^d/A^e and R_0 are invariant under right automorphisms, so the conclusion is coordinate-free, but the frame change must be carried explicitly for the RNS monomial leading form."
+
+- id: CHAU04-C1
+  paper: chau-2004
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 84 (2004), Corollary 1"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "R_0(u,v) = C(A^e u^e - B^d v^d)^M + sum_{id+je<Mde} c_ij u^i v^j, C!=0, M>=0, where Res_y(P-u,Q-v)=R_0(u,v)x^N+...+R_N(u,v) and A_f={R_0=0}."
+  our_notation: "The non-proper set has an explicit defining polynomial whose (r,s)-weighted leading part is (A^s u^s - B^r v^r)^M. A finite global normal form, with one integer M."
+  uses: [R19_NONPROPER_PRIMARY]
+
+- id: CHAU04-C2
+  paper: chau-2004
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 84 (2004), Corollary 2"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "If A_f is non-empty it is a curve with ONE point at infinity, and its branches at infinity have Newton-Puiseux series u = c v^{d/e} + lower, c^d = B^d/A^e."
+  our_notation: "All escaping directions of a Keller counterexample meet infinity at a single point, with branch slope r/s."
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION]
+
+- id: CHAU04-LEAD
+  paper: chau-2004
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 84 (2004), p. 204"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "When deg P>1 and deg Q>1 the Jacobian condition forces P_+^e = (B^d/A^e) Q_+^d for the leading homogeneous components."
+  our_notation: "The classical common-power relation: P_top^s = const * Q_top^r. Our R17 shared signed face is the weighted analogue of this."
+  uses: [R17_RNS_SHARED_SIGNED_FACE]
+
+- id: LANG91-SIM
+  paper: lang-1991-newton-polygons
+  cite: "Lang, J. Pure Appl. Algebra 72 (1991) 39-51, Abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "The Newton polygons of a jacobian pair are similar (attributed to Abhyankar, early 1970s)."
+  our_notation: "N(P) = r P_0 and N(Q) = s P_0 for one primitive polygon P_0 - the same statement as Heitmann Proposition 1.14."
+  uses: [R18_CORNER_IDENTIFICATION]
+
+- id: LANG91-EQ
+  paper: lang-1991-newton-polygons
+  cite: "Lang, J. Pure Appl. Algebra 72 (1991), Abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "An affirmative answer to the Jacobian problem is equivalent to eliminating the possibility of edges of positive slope in the Newton polygons of jacobian pairs."
+  our_notation: "Excluding positive-slope edges IS JC2. The U5/RNS positive-face target is therefore equivalent to the whole conjecture, not a sub-case of it."
+  uses: [RNS_RECTANGULAR_RESIDUAL]
+
+- id: ABH77-TRI
+  paper: lang-1991-newton-polygons
+  cite: "Abhyankar 1977 Tata notes, as reported by Lang 1991, Theorem 1.9"
+  read: secondary
+  status: SECONDARY
+  statement: "Every jacobian pair is an automorphic pair if and only if the Newton polygons of every jacobian pair are triangles with vertices on the coordinate axes."
+  our_notation: "A second equivalent terminal form, in the same family as LANG91-EQ."
+  uses: [RNS_RECTANGULAR_RESIDUAL]
+
+- id: HEIT90-T223
+  paper: heitmann-1990
+  cite: "Heitmann, J. Pure Appl. Algebra 64 (1990) 35-72, abstract and Theorem 2.23"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f,g in C[x,y], unit Jacobian, C[f,g] != C[x,y]"
+  statement: "gcd(deg f, deg g) >= 16."
+  our_notation: "u+v = g >= 16 for every RNS survivor. No minimality hypothesis is used."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: HEIT90-P114
+  paper: heitmann-1990
+  cite: "Heitmann (1990), Proposition 1.14 and the discussion on p. 65"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "For a counterexample with deg f = p*gcd, deg g = q*gcd there is a polygon P with N(f) = pP and N(g) = qP; the upper right vertex of P is denoted (D,E) and deg f = p(D+E)."
+  our_notation: "(u,v) = (D,E) and (r,s) = (p,q); u+v = g."
+  uses: [R18_CORNER_IDENTIFICATION]
+
+- id: HEIT90-T225
+  paper: heitmann-1990
+  cite: "Heitmann (1990), Theorem 2.25 and Corollary 2.26"
+  read: primary-text
+  status: UNPROVED-IN-SOURCE
+  statement: "For corners (12,4), (15,6), (20,5), (21,7), (21,9), (24,8), (24,9) the possible (p,q) are listed as arithmetic families; and if both degrees are below 100 the pair is one of (64,48), (75,50), (84,56), (99,66)."
+  our_notation: "A ranked target list for the search lane. NOT a constraint."
+  caveats: "The source says verbatim 'We submit without proof the possibilities for some of the smaller cases', and the introduction says everything after Theorem 2.23 needs a computer search. GGV cite 2.25 as a theorem."
+  uses: [R18_CORNER_IDENTIFICATION]
+
+- id: HEIT93-CORR
+  paper: heitmann-1993-corrigendum
+  cite: "Heitmann, J. Pure Appl. Algebra 90 (1993) 199-200"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "The proof of Theorem 2.5 is flawed; the corrected statement adds the hypothesis that f - gamma is irreducible for all gamma. Theorem 2.5 is not used to prove any other result, so the remainder of the article is unaffected."
+  our_notation: "The gcd bound stands. The corrected 2.5: with all fibres irreducible, JC2 is equivalent to 'dx/f_x exact implies genus zero'."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: KAL93-T1
+  paper: kaliman-1993
+  cite: "Kaliman, Proc. Amer. Math. Soc. 117 (1993) 45-51, main Theorem"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "If the Weak Jacobian Conjecture - JC2 restricted to pairs where every fibre of P is irreducible - is true, then the Jacobian Conjecture is true."
+  our_notation: "P - c may be assumed prime for every c in C, for free."
+  uses: [R18_KALIMAN_IRREDUCIBLE_FIBRES]
+  caveats: "The reduction composes with a target automorphism and changes degrees, so it is not simultaneously compatible with the RNS normalization or degree minimality without a proved bridge."
+
+- id: KAL93-NOMULT
+  paper: kaliman-1993
+  cite: "Kaliman (1993), Introduction"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "Under the Jacobian hypothesis P_x = P_y = 0 has no solution; hence distinct components of a reducible fibre of P are disjoint and P has no multiple fibre."
+  our_notation: "Free structural facts about the fibration of P for any Keller pair."
+  uses: [R18_KALIMAN_IRREDUCIBLE_FIBRES]
+
+- id: GGV17-B16
+  paper: ggv-2017-shape
+  cite: "Guccione, Guccione, Valqui, J. Algebra 471 (2017) 13-74, sections 6-7 and abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "B := min gcd(v_{1,1}(P), v_{1,1}(Q)) over counterexamples satisfies B >= 16 (elementary reproof of Heitmann); gcd(deg P, deg Q) != 2p for any prime p; and B = 16 or B > 20."
+  our_notation: "u+v >= 16 and u+v != 2p. The sharper 'B=16 or B>20' constrains the minimum only, not each pair."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: GGHV22-125
+  paper: gghv-2022-degree
+  cite: "Guccione, Guccione, Horruitiner, Valqui, arXiv:2204.14178v1, abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "Every pair (deg P, deg Q) with max < 125 is discarded for a hypothetical counterexample, except (72,108) and (108,72)."
+  our_notation: "max(r,s)(u+v) >= 125 unless (deg P,deg Q)=(72,108), which is exactly (u+v,r,s)=(36,2,3)."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: MOH83-100
+  paper: moh-1983-configurations
+  cite: "Moh, J. reine angew. Math. 340 (1983), as reported by Heitmann (1990) p. 36 and GGHV (2022) section 1"
+  read: secondary
+  status: SECONDARY
+  statement: "For a counterexample, max(deg P, deg Q) > 100; obtained using approximate roots of polynomials in two variables."
+  our_notation: "Superseded by GGHV22-125. Its method is the ansatz's method."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: MOH82-ORD
+  paper: moh-1982-two-fundamental-theorems
+  cite: "Moh, J. Math. Soc. Japan 34 (1982) 637-652, Introduction (central theorem of Abhyankar-Moh)"
+  read: primary-text-first-page-only
+  status: QUOTED-CHECKED
+  statement: "For monic irreducible f(y,x) over K((x)) with characteristic d_r, p not dividing d_r, and g_{d_r} the d_r-th approximate root, ord_T g_{d_r}(y(T),T^n) = lambda_r/d_r, where x=T^n and y(T) solves f."
+  our_notation: "The approximate root's order along a Puiseux branch is computed exactly by the characteristic data. This is the quantitative tool the approximate-root ansatz needs."
+  uses: [R18_ANSATZ_ALGEBRA]
+  caveats: "Only the first page of this paper is in literature/; Theorems 1 and 2 themselves have not been read."
+
+- id: AM73-DEF
+  paper: abhyankar-moh-1973-I
+  cite: "Abhyankar, Moh, J. reine angew. Math. 260 (1973) 47-83; II, 261 (1973) 29-54"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "Newton-Puiseux expansion and the generalized Tschirnhausen transformation; approximate roots and G-adic expansion of a polynomial as a polynomial in other polynomials."
+  our_notation: "The source of delta_r(P) and of the degree bound deg_y(P - delta_r(P)^r) < deg_y P - deg_y P / r used by the ansatz."
+  uses: [R18_ANSATZ_ALGEBRA]
+  caveats: "The exact numbered statement of the degree bound has not yet been located in the scan; the ansatz still carries it as an obligation."
+
+- id: BV08-LEAD
+  paper: bonnet-venereau-2008
+  cite: "Bonnet, Venereau, arXiv:0808.1821v1, abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "the pair defines an AUTOMORPHISM of K^n"
+  statement: "The ideal of relations between the leading terms is preserved by a locally nilpotent derivation; when principal, deg_2 of its generator is bounded."
+  our_notation: "Used by U5 note 02 only as a falsifier contract. Its hypothesis is automorphism, never Keller; applying it to a Keller pair would assume the conclusion."
+  uses: [R16_U5_STRUCTURAL_REDUCTION]
+
+- id: OKA83-BND
+  paper: oka-1983-boundary
+  cite: "Oka, Kodai Math. J. 6 (1983) 419-433, Cor. 6.2, Rem. 6.4 and the question on p. 432"
+  read: secondary
+  status: SECONDARY
+  statement: "Boundary obstructions to the Jacobian problem: a support constraint (6.2) and a critical-point filter (6.4); the closing question asks whether certain critical-point-free polynomials exist."
+  our_notation: "The repository's retired gradient route rediscovered 6.2 and 6.4; Briancon 1985 answered the closing question affirmatively, against the direction the route needed."
+  uses: []
+
+- id: MOH80-DEF
+  paper: moh-1980-approximate-roots-algebra
+  cite: "Moh, J. Algebra 65 (1980) 347-360, Introduction (definition, referring to Abhyankar-Moh [2, section 6])"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f(y) monic of degree n*d over a ring R, d a unit in R"
+  statement: "The d-th approximate root of f is the UNIQUE monic polynomial g of degree n with deg(f - g^d) < n(d-1). Equivalently, g is the principal part plus constant of the d-th root of f at infinity."
+  our_notation: "With deg_y P = r*v and d = r, n = v: D = delta_r(P) exists, is unique, is monic of y-degree v, and R := P - D^r satisfies deg_y R < v(r-1) = deg_y P - v. This is the ansatz's first degree bound, and it holds BY DEFINITION - no theorem needed."
+  uses: [R18_ANSATZ_ALGEBRA, R19_APPROXIMATE_ROOT_FRAME]
+
+- id: MOH80-ORD
+  paper: moh-1980-approximate-roots-algebra
+  cite: "Moh, J. Algebra 65 (1980), Introduction (central theorem of Abhyankar-Moh [1,2, section 7]); same statement in Moh, J. Math. Soc. Japan 34 (1982), Introduction"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f(y,x) monic irreducible in y over K((x)), K algebraically closed of characteristic p, d_r a characteristic gcd with p not dividing d_r"
+  statement: "ord_T g_{d_r}(y(T), T^n) = lambda_r / d_r, where x = T^n and y(T) solves f."
+  our_notation: "The order of an approximate root along a Puiseux branch is computed exactly by the characteristic data. This is the quantitative control the ansatz needs when it evaluates D = delta_r(P) along escaping branches."
+  uses: [R19_APPROXIMATE_ROOT_FRAME]
+
+- id: MOH75-POWER
+  paper: moh-1975-approximate-roots
+  cite: "Moh, J. reine angew. Math. 278/279 (1975) 301-306, Definition 2.4 (Power Condition) and Theorems I, II"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "For a weight sigma, collect the coefficients of f of extremal weighted value into g(y) = y^w + sum c_i y^i. The POWER CONDITION holds iff g(y) = (y + b)^p with b nonzero. Moh analyses all approximate d-th roots and deduces a necessary and sufficient condition for analytic irreducibility at infinity."
+  our_notation: "The power condition is the classical form of our shared perfect-power face: the weighted leading form being H_E^r IS a power condition. Moh ties this family of conditions to having one place at infinity, which is the same invariant Chau 2004 Corollary 2 constrains for A_f."
+  uses: [R17_RNS_SHARED_SIGNED_FACE, R19_NONPROPER_PRIMARY]
+  caveats: "Theorems I and II themselves were not transcribed; only the definition and the stated purpose were read."
+
+- id: DERIVED-NOGRAPH
+  paper: chau-2004
+  cite: "Derived here from CHAU04-T1; see research/literature/01-nonproper-value-set.md"
+  read: derived
+  status: AUTHOR-PROOF
+  hypotheses: "(P,Q) a plane Keller counterexample with gcd(r,s)=1 and r,s>1"
+  statement: "No irreducible component of A_f is the graph {(t, h(t)) : t in C} of a polynomial h. More generally, if a component is properly parameterized by xi -> (a(xi), b(xi)) then r divides deg a and s divides deg b, with the same quotient m."
+  our_notation: "Any construction that produces escaping arcs whose target limits sweep out a graph over the P-value contradicts the Jacobian hypothesis. The R17 first-face argument becomes a special case, and its simple-root hypothesis is not needed for this step."
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION]
+  caveats: "Uses that Chau's parameterization is the proper one, unique up to affine reparameterization. That uniqueness step is elementary but must be written out."

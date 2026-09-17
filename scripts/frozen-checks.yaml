@@ -317,6 +317,19 @@ R18_LITERATURE_DEGREE_CONSTRAINTS:
   provenance: gate-run
   result: PASS
   seconds: 2.25
+R19_DEGREE_RATIO_OBSTRUCTION:
+  cap_seconds: 600
+  command:
+  - python3 research/literature/check_statements.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/literature/01-nonproper-value-set.md: 689fdc6e0038f8cf6b9ac43e6d4892f310772e01c2e4abdf6d9f4391c96502e8
+    research/literature/check_statements.py: d01dc209a8ab120f342beea60e914bd350cbc8453c490d895d44a2c9ebe41d70
+  provenance: gate-run
+  result: PASS
+  seconds: 0.15
 direct-all-polar-effective-root:
   cap_seconds: 300
   command:

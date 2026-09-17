@@ -509,6 +509,35 @@ nodes:
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/live-proof-dag.yaml
 
+- id: R19_NONPROPER_PRIMARY
+  status: OPEN
+  statement: Make the non-proper value set A_f the primary object - JC2 for a Keller pair is equivalent to A_f being empty (Chau) - and exploit its imported structure - uniruled of bounded degree (Jelonek), components parameterized with coordinate degrees (m r, m s), one point at infinity, explicit defining polynomial R_0 with (r,s)-weighted leading part (A^s u^s - B^r v^r)^M (Chau 2004).
+  result: A finite, global, non-weight-homogeneous invariant, which the RNS row algebra provably cannot produce.
+  boundary: Imported statements are interfaces at their exact hypotheses; Chau's frame uses deg = deg_y and its invariance must be carried explicitly to the RNS monomial leading form.
+  files:
+  - research/literature/01-nonproper-value-set.md
+  - docs/literature-statements.yaml
+
+- id: R19_DEGREE_RATIO_OBSTRUCTION
+  status: AUTHOR-PROOF
+  depends_on: [R19_NONPROPER_PRIMARY]
+  statement: For a counterexample with coprime r,s>1, no component of A_f is the graph of a polynomial, since its proper parameterization degrees (1,d) cannot equal (m r, m s); consequently a limit curve coming from a Puiseux branch of face multiplicity k requires r | k.
+  result: The R17 first-face exclusion follows from Chau's Theorem 1 alone, with no simple-root hypothesis and no line-component input, and the repeated-face case acquires a computable divisibility condition tying face multiplicity to r.
+  boundary: The uniqueness of the proper polynomial parameterization up to affine reparameterization is elementary but unwritten; the limit curve at a repeated face has not been constructed, which is the first gap.
+  files:
+  - research/literature/01-nonproper-value-set.md
+  - research/literature/check_statements.py
+  checker: research/literature/check_statements.py
+
+- id: R19_APPROXIMATE_ROOT_FRAME
+  status: AUTHOR-PROOF
+  depends_on: [R18_ANSATZ_ALGEBRA]
+  statement: In the approximate-root frame D=delta_r(P), R=P-D^r, S=Q-beta D^s, the bound deg_y R < deg_y P - v holds BY DEFINITION of the approximate root (Moh 1980), so the ansatz's first degree obligation is discharged; the remaining obligation concerns S and is exactly the G-adic expansion of Q in D of Abhyankar-Moh II section 5.
+  boundary: The G-adic coefficient bounds have not yet been read at their numbered location; deg S <= e-g is not yet established.
+  files:
+  - docs/critical-review-20260917.md
+  - docs/literature-statements.yaml
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.
