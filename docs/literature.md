@@ -31,6 +31,9 @@ opposite to the one the route needed.
 | Keller 1939 | Monatsh. Math. Phys. 47, 299-306 (no DOI) | The problem statement | - |
 | Bass, Connell, Wright 1982 | Bull. AMS 7, 287-330, `10.1090/S0273-0979-1982-15032-7` | Degree reduction, formal expansion, the standard survey reductions | No plane case |
 | Abhyankar, Moh 1973 I/II | J. reine angew. Math. 260, 47-83, `10.1515/crll.1973.260.47`; 261, 29-54, `10.1515/crll.1973.261.29` | Newton-Puiseux expansion, generalized Tschirnhausen transformation, approximate roots | The approximate-root apparatus alone does not close any Keller sector here; earlier repository routes using it stalled in remainder-degree bookkeeping |
+| Moh 1975 | J. reine angew. Math. 278/279, 301-306, `10.1515/crll.1975.278-279.301` | Approximate roots of a polynomial - the tool of the ansatz | Not a Keller statement |
+| Moh 1980 | J. Algebra 65, 347-360, `10.1016/0021-8693(80)90224-0` | The algebraic form of approximate roots | - |
+| Moh 1982 | J. Math. Soc. Japan 34, 637-652, `10.2969/jmsj/03440637` | Two fundamental theorems on approximate roots; the likely source for the ansatz's obligation 1 | Obligation 1 is still ours to prove for the pair |
 | Abhyankar, Moh 1975 | J. reine angew. Math. 276, 148-166, `10.1515/crll.1975.276.148` | Embeddings of the line in the plane | Not a Keller statement |
 | Moh 1983 | J. reine angew. Math. 340, 140-213, `10.1515/crll.1983.340.140` | Root configurations; the classical degree bound for small degrees | Bounded degrees only |
 | Appelgate, Onishi 1985 | J. Pure Appl. Algebra 37, 215-227, `10.1016/0022-4049(85)90099-4` | Two-variable gcd restrictions on a counterexample | Does not reach the nondivisible RNS survivor |
@@ -109,6 +112,7 @@ applicability questions are **open and must be settled before further staffing**
 | `literature-calibration-20260913.md`, `prior-art-chart-endgame-20260914.md` | Heitmann DOI `10.1016/0022-4049(90)90007-4` | `10.1016/0022-4049(90)90005-3` | The old string 404s at doi.org; the new one resolves to Heitmann, JPAA 64, 35-72 |
 | `nonproper-curve-singularities-20260913.md` | Jelonek DOI `10.4064/ap-58-3-259` | `10.4064/ap-58-3-259-266` | The old string 404s; the new one resolves to Jelonek, Ann. Polon. Math. 58, 259-266 |
 | `resume-inverse-sol.md` | Lam, Serre's Problem, DOI `10.1007/978-3-540-34578-5` | DOI removed; book cited by title, publisher and year | The string 404s at doi.org |
+| `LITERATURE-FULL-AUDIT-20260915.md` | Moh, *On approximate roots of a polynomial*, Crelle **311/312 (1979/80) 540-550** | Crelle **278/279 (1975) 301-306**, `10.1515/crll.1975.278-279.301` | The old volume/page pair resolves to nothing; Crossref returns the 1975 paper for the title |
 
 All 94 distinct DOI strings in the repository were extracted and resolved;
 81 resolved through Crossref, four Zenodo records and one Osaka repository

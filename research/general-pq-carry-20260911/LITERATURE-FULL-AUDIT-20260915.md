@@ -36,7 +36,13 @@ These are inherited background, not repository novelty.
 4. S. S. Abhyankar and T.-T. Moh, *Embeddings of the line in the plane*,
    J. Reine Angew. Math. 276 (1975), 148–166.
 5. T.-T. Moh, *On approximate roots of a polynomial*, J. Reine Angew. Math.
-   311/312 (1979/80), 540–550.
+   278/279 (1975), 301–306, DOI 10.1515/crll.1975.278-279.301.  (Corrected
+   17 September 2026: this entry previously read "311/312 (1979/80), 540–550",
+   which does not resolve.  See `docs/literature.md`.)  Companion papers:
+   *On the concept of approximate roots for algebra*, J. Algebra 65 (1980)
+   347–360, DOI 10.1016/0021-8693(80)90224-0; *On two fundamental theorems for
+   the concept of approximate roots*, J. Math. Soc. Japan 34 (1982) 637–652,
+   DOI 10.2969/jmsj/03440637.
 6. P. Russell, *Good and bad field generators*, J. Math. Kyoto Univ. 17
    (1977), 319–331; and related approximate-root work.
 7. T.-T. Moh, *On the Jacobian conjecture and the configurations of roots*,

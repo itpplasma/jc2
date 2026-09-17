@@ -22,17 +22,21 @@ arXiv and whatever Unpaywall reports as a legal open location.
 | Chau 1999, Chau 2004, Chau arXiv:0710.5212 | line-component theorem, nonproper set, dicritical ratios | **HAVE**, 2004 already pinned by U2 |
 | Friedland 2001 | module/cohomology formulation | **HAVE**, low priority |
 | Bonnet-Venereau 2008 | leading terms of automorphisms - the falsifier contract cited by U5 note 02 | **HAVE**, not yet read |
-| Heitmann 1990 + 1993 corrigendum | the original statement and whether the corrigendum restricts it | **MISSING**, paywalled |
-| Lang 1991 | whether Newton-polygon similarity already classifies our survivor's polygon | **MISSING**, paywalled |
-| Abhyankar-Moh 1973 I/II, Moh 1979 | the approximate-root/Tschirnhausen degree bounds the ansatz needs | **MISSING**, paywalled |
-| Moh 1983 | the exact form of the degree exclusion and the root-configuration method | **MISSING**, paywalled |
+| Heitmann 1990 + 1993 corrigendum | the original statement and whether the corrigendum restricts it | **HAVE** (obtained manually), not yet read |
+| Lang 1991 | whether Newton-polygon similarity already classifies our survivor's polygon | **HAVE**, not yet read |
+| Abhyankar-Moh 1973 I/II | the approximate-root/Tschirnhausen degree bounds the ansatz needs | **HAVE**, not yet read |
+| Moh 1983 | the exact form of the degree exclusion and the root-configuration method | **HAVE**, not yet read |
+| Moh 1975 / 1980 / 1982 | approximate-root theory proper; 1982's two fundamental theorems are the likely source for the ansatz's obligation 1 | **MISSING**; the 1975 citation in the repository was wrong and is corrected |
 | Appelgate-Onishi 1985, Oka 1983, Le-Weber 1994, Abhyankar et al 1994, Zoladek 2008 | sector exclusions, boundary obstructions, expansion technique | **MISSING**, paywalled |
 
-Sixteen entries are missing and must be obtained through institutional access.
-The two that block current work are **Heitmann 1990 with its corrigendum** (the
-quantifier on the gcd bound) and **Abhyankar-Moh 1973 / Moh 1979** (the
-approximate-root degree bounds the ansatz assumes). Everything else is
-enrichment.
+Fourteen of the twenty-six entries are in `literature/`. The six priority-1
+papers that were paywalled were obtained manually on 17 September, so the two
+items that blocked current work - Heitmann's own text and Abhyankar-Moh - are
+now readable. What remains missing is listed by
+`python3 scripts/fetch_literature.py`, which prints a browser link and an
+access note for each. Every remaining item is enrichment except Moh 1982,
+whose two fundamental theorems are the likely source for the ansatz's
+obligation 1.
 
 ## What has already been extracted
 

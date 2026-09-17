@@ -98,6 +98,13 @@ def main() -> int:
             note = "arxiv" if blob else "arxiv miss"
         if blob is None and p.get("doi"):
             blob, note = unpaywall_pdf(p["doi"])
+        if blob is None and p.get("url", "").endswith(".pdf"):
+            try:
+                cand = get(p["url"])
+                if looks_like_pdf(cand):
+                    blob, note = cand, "direct url"
+            except Exception:
+                pass
         if blob:
             target.write_bytes(blob)
             got.append((p, note))
@@ -115,10 +122,11 @@ def main() -> int:
     if missing:
         print("\nMISSING - obtain manually (institutional access), save as literature/<key>.pdf:\n")
         for p, note in sorted(missing, key=lambda x: x[0].get("priority", 3)):
-            src = f"https://doi.org/{p['doi']}" if p.get("doi") else f"arXiv:{p['arxiv']}"
-            print(f"  P{p.get('priority', 3)}  {p['key']}")
+            src = p.get("url") or (f"https://doi.org/{p['doi']}" if p.get("doi") else f"arXiv:{p['arxiv']}")
+            print(f"  P{p.get('priority', 3)}  {p['key']}.pdf")
             print(f"      {p['cite']}")
-            print(f"      {src}   [{note}]")
+            print(f"      {src}")
+            print(f"      access: {p.get('access', 'unknown')}   [{note}]")
             print(f"      needed for: {p['why']}")
     return 0
 
