@@ -251,7 +251,7 @@ statements:
   statement: "For a weight sigma, collect the coefficients of f of extremal weighted value into g(y) = y^w + sum c_i y^i. The POWER CONDITION holds iff g(y) = (y + b)^p with b nonzero. Moh analyses all approximate d-th roots and deduces a necessary and sufficient condition for analytic irreducibility at infinity."
   our_notation: "The power condition is the classical form of our shared perfect-power face: the weighted leading form being H_E^r IS a power condition. Moh ties this family of conditions to having one place at infinity, which is the same invariant Chau 2004 Corollary 2 constrains for A_f."
   uses: [R17_RNS_SHARED_SIGNED_FACE, R19_NONPROPER_PRIMARY]
-  caveats: "Theorems I and II themselves were not transcribed; only the definition and the stated purpose were read."
+  caveats: "Theorem I was later transcribed from the primary text by the R20 transfer worker: one place at infinity holds iff SOME factorization satisfies the Power Condition, and the proof forces that factorization, up to relabeling, to be the intrinsic characteristic ladder. Theorem II is still untranscribed."
 
 - id: DERIVED-NOGRAPH
   paper: chau-2004

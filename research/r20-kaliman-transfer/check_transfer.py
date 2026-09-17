@@ -86,28 +86,38 @@ check("A5 monic-necessity control (x(xy+1) not monic in y, deg_y=1)",
 
 
 def verify_composite_reducible(phi_T, h_y, c_values, name):
+    # phi has degree >= 2 and h is a genuine nonconstant polynomial in y:
+    # this is the hypothesis of the lemma, checked once, not assumed silently.
+    deg_phi = sp.degree(sp.Poly(phi_T, T), T)
+    deg_h = sp.degree(sp.Poly(h_y, y), y)
+    check(f"B[{name}] hypotheses (deg phi>=2, deg h>=1)",
+          deg_phi >= 2 and deg_h >= 1, f"deg phi={deg_phi}, deg h={deg_h}")
     D = sp.expand(phi_T.subs(T, h_y))
     for c in c_values:
         D_c = sp.expand(D - c)
-        # Oracle 1: direct factorization of D-c.
-        fac = sp.factor_list(D_c)
-        # Oracle 2 (independent): roots of phi(T)-c, reconstruct product.
-        roots = sp.roots(sp.expand(phi_T - c), T)
-        reconstructed = sp.expand(sp.prod((h_y - a) ** m for a, m in roots.items()))
-        # leading coefficient reconciliation (phi may not be monic)
+        # Oracle 1: direct symbolic expansion of phi(h)-c (construction path).
+        # Oracle 2 (independent CAS routine): exact algebraic roots of
+        # phi(T)-c -- correct over C even when roots are irrational or
+        # complex, unlike a QQ-only factor_list -- reconstructed into a
+        # product of the nonconstant factors (h-a_i)^{m_i}.
         lc = sp.LC(sp.Poly(phi_T, T))
-        reconstructed = sp.expand(lc * reconstructed)
+        roots = sp.roots(sp.expand(phi_T - c), T)
+        reconstructed = sp.expand(lc * sp.prod((h_y - a) ** m for a, m in roots.items()))
         match = sp.simplify(reconstructed - D_c) == 0
         total_mult = sum(m for _, m in roots.items())
         has_repeat = any(m >= 2 for _, m in roots.items())
-        # reducibility oracle 3: gcd/factor_list agreement that D_c is not
-        # a single irreducible unit-multiplicity factor.
-        factors_nonconst = [(f, m) for f, m in fac[1] if sp.total_degree(f) > 0]
-        reducible = (len(factors_nonconst) >= 2) or any(m >= 2 for _, m in factors_nonconst)
-        check(f"B[{name}] c={c} reconstruction matches", match,
+        # Reducibility follows from the independent root count alone, since
+        # each (h-a_i) is nonconstant (deg_h>=1, checked above): >=2 distinct
+        # roots gives >=2 distinct nonconstant factors; a repeated root gives
+        # a nonconstant factor of multiplicity >=2. total_mult == deg_phi
+        # cross-checks the CAS root routine against the construction.
+        reducible = (len(roots) >= 2) or has_repeat
+        check(f"B[{name}] c={c} reconstruction matches (2 independent paths)", match,
               f"D-c={D_c}, reconstructed={reconstructed}")
+        check(f"B[{name}] c={c} root-count cross-check", total_mult == deg_phi,
+              f"sum(multiplicities)={total_mult}, deg(phi)={deg_phi}")
         check(f"B[{name}] c={c} composite=>reducible (repeat={has_repeat})",
-              reducible, f"factor_list={fac}, roots={roots}")
+              reducible, f"roots={roots}")
     return True
 
 

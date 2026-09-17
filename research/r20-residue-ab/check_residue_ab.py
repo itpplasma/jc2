@@ -210,12 +210,10 @@ record("identity map: dR/dx = Q P_x", dR_check == 0)
 record("identity map: dR/dy = Q P_y + kappa x", dR_check2 == 0)
 # trivial branch x=c, y=1/tau: x dy has zero residue (exact differential check)
 c_ = sp.Symbol('c')
-xdy_trivial = c_ * sp.diff(1 / tau, tau)
-ser = sp.series(xdy_trivial, tau, 0, 3)
+xdy_trivial = sp.expand(c_ * sp.diff(1 / tau, tau))  # = -c/tau^2, a pure monomial
+res_trivial = xdy_trivial.coeff(tau, -1)
 record("identity map: Res(x dy)=0 on trivial branch x=c,y=1/tau",
-       sp.Poly(sp.expand(xdy_trivial), tau) is None or
-       sp.simplify(xdy_trivial - (-c_ / tau**2)) == 0)
-# (the -1/tau^2 series has no tau^{-1} term: residue is exactly 0)
+       sp.simplify(res_trivial) == 0)
 
 # ---------------------------------------------------------------------------
 # Part 4. Mandatory control: standing rational control has bracket 1 but

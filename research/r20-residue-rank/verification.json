@@ -2,7 +2,7 @@
   "status": "PASS",
   "checks": 13,
   "checks_passed": 13,
-  "runtime_seconds": 10.77,
+  "runtime_seconds": 10.31,
   "scope": "EXACT-COMPUTATION-SCOPED, machinery test, no JC2 claim",
   "identity_map_control": {
     "kappa": "1",

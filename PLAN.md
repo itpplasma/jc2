@@ -86,24 +86,19 @@ that shape can appear. Do not count the first-face simple-root exclusion as an
 independent restriction; it is redundant given the shared face.
 
 **The slope-one sector is closed** (`R17_SLOPE_ONE_SECTOR_CLOSED`,
-independent-pass). On a Keller pair `dR = Q dP + kappa x dy`; on a normalized
-fibre branch through a nonzero face root the exact differential has zero residue
-while `Res(kappa x dy)` does not. Individual-place, and it **survives arbitrary
-root multiplicity** - the first mechanism here that handles repeated faces. Its
-boundary is exact: `Res(x dy) = -B[tau^{B-A}]X`, so `A>B` is vacuous, `A=B` is
-the proved case, `A<B` leaves one later coefficient. `Res(x dy)` is invariant
-under polynomial source automorphisms up to `J(Phi)`. Prior-art audit: not found
-in 22 papers and five search passes; nearest hit Heitmann Lemma 2.1.
+independent-pass). `dR = Q dP + kappa x dy`, so on a normalized fibre branch the
+exact differential has zero residue while `Res(kappa x dy)` does not.
+Individual-place, **surviving arbitrary root multiplicity**. Exact boundary:
+`Res(x dy) = -B[tau^{B-A}]X`, so `A>B` is vacuous, `A=B` proved, `A<B` leaves
+one coefficient. Invariant under source automorphisms up to `J(Phi)`. Prior-art
+audit: not found in 22 papers; nearest hit Heitmann Lemma 2.1.
 
-**Falsifiers a closing argument must survive** are collected in
-`docs/route-ledger.md` section 3, now twelve of them: the rational bracket-one
-control with finite poles, the polynomial-`Q` corrected-pole control, the
-`D`-adic carry witness, the composite-approximate-root automorphism, and the
-rest.
+**Falsifiers a closing argument must survive**: `docs/route-ledger.md`
+section 3, now thirteen.
 
 **The bridge** (`R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE`): turn native row and
 endpoint data into a violation of the original support wedges of *both*
-components at once. Three lanes stopped exactly here.
+components. Three lanes stopped here.
 
 **Stop test.** The route converges only if the next theorem consumes the
 endpoint vector as original polar data, derives a simultaneous two-component
@@ -165,14 +160,13 @@ Ranked. Items 1 and 2 are single finite questions; do them first.
    and note that the Kaliman transfer to compositeness is itself refuted
    (`R19_KALIMAN_TRANSFER_FALSIFIER`), surviving only under nondivisibility.
    The frame algebra is NOT by itself an RNS descent.
-2. **Kill the `A<B` coefficient.** `Res_gamma(x dy)=0` on every branch, and
-   `Res(x dy) = -B[tau^{B-A}]X`, closed slope one outright. For `A<B` it forces
-   `[tau^{B-A}]X` to vanish - one later Puiseux coefficient, which the first
-   signed face does not determine. `R17_RESIDUE_METHOD_BOUNDARY`.
-3. **Count branches, not points.** Chau needs two BRANCHES at infinity of
-   `{P=0}` with `Q -> infinity`; the leading form gives two POINTS, and several
-   branches can lie over one. Compute the count and the pole behaviour from the
-   edge towers. `R19_FIBRE_AT_INFINITY`.
+2. **Kill the `A<B` coefficient.** `Res_gamma(x dy)=0` closed slope one; for
+   `A<B` it forces one later Puiseux coefficient `[tau^{B-A}]X` to vanish,
+   which the first signed face does not determine.
+   `R17_RESIDUE_METHOD_BOUNDARY`.
+3. **Count branches, not points.** Chau needs two BRANCHES of `{P=0}` at
+   infinity with `Q -> infinity`; the leading form gives two POINTS, and several
+   branches can lie over one. `R19_FIBRE_AT_INFINITY`.
 4. **Drop hypothesis (H-gen)** (`R20_HGEN_GAP`). The repeated first mixed face
    is now excluded whenever its branch is TOTALLY RAMIFIED: `P` is held exactly
    to `p`, `Q` converges to a polynomial `q_0(p)`, and the image is the graph
@@ -182,10 +176,12 @@ Ranked. Items 1 and 2 are single finite questions; do them first.
    that ever occurs. The single remaining gap is a cluster that SPLITS into
    smaller-index branches, which demonstrably happens. Redo the construction
    without (H-gen).
-5. **Kaliman bridge.** Irreducible fibres are free but change degrees, so not
-   yet compatible with the RNS normalization; they already bought constructive
-   denominator removal (`R19_KALIMAN_DENOMINATOR_REMOVAL`) and item 1 needs
-   them again. Prove the bridge or bound its cost.
+5. **Kaliman is closed as an RNS input** (refuted): the shear
+   `(P,Q)->(P+h(Q),Q)` has `deg h` unbounded in `r,s,g` and drives the new pair
+   to `s_new=1`. It stays free for JC2 in general, and the denominator-removal
+   theorem stays valid conditionally, but neither combines with RNS. Sharper
+   survivor and new target: can a composite `D` have monomial leading form with
+   `u',v'>0` and complete to an RNS `P`? (`R20_COMPOSITE_D_RNS_TARGET`.)
 6. **Follow-through.** Read GGV arXiv:1605.09430 in full - it restricts the
    LOWER SIDE of `H(P)`, discards corners and families of Heitmann 2.25, and is
    the likeliest published collision with the slope-one closure. Then
@@ -194,8 +190,12 @@ Ranked. Items 1 and 2 are single finite questions; do them first.
    equivalence in the primary text.
 7. **Standing.** Conductor is an interface; the CAS corpus is an oracle only;
    one bounded counterexample lane; no generic H9/H10; no new edge or row
-   identities - refuted, and weight-homogeneous so they cannot separate
-   instances at all (`AGENTS.md`, the uniformity filter).
+   identities (`AGENTS.md`, the uniformity filter). **The residue pairing rank
+   route is dead** (`R20_RESIDUE_RANK_DEAD`): the matrix is identically zero
+   for every `P`, by a theorem, so rank never climbs. Its surviving content is
+   the mate-independent scalar sequence `Lambda_gamma(P^m)`, whose first
+   nonzero index is an instance-varying invariant of `P` alone - `m=3, 7, 6` at
+   the three tested points (`R20_LAMBDA_SCALAR_SEQUENCE`).
 8. **Unorthodox angles**, ten of them with verdicts and kill-experiments, are
    parked in `docs/unorthodox-ideas.md` - Keller-variety connectivity,
    reconstruction from `A_f`, finite-field counting, the Weyl transport, mixed

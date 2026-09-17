@@ -1,7 +1,7 @@
 {
-  "status": "FAIL",
-  "checks": 28,
-  "failed": 2,
+  "status": "PASS",
+  "checks": 35,
+  "failed": 0,
   "results": [
     {
       "name": "A1 identity Jacobian",
@@ -29,54 +29,89 @@
       "detail": "degree-1-in-y over C(x) is automatically irreducible there, yet the same object factors over C[x,y]: monic/primitivity is the missing hypothesis, not a decorative one"
     },
     {
-      "name": "B[quadratic] c=0 reconstruction matches",
+      "name": "B[quadratic] hypotheses (deg phi>=2, deg h>=1)",
+      "passed": true,
+      "detail": "deg phi=2, deg h=1"
+    },
+    {
+      "name": "B[quadratic] c=0 reconstruction matches (2 independent paths)",
       "passed": true,
       "detail": "D-c=y**2 + y, reconstructed=y**2 + y"
     },
     {
-      "name": "B[quadratic] c=0 composite=>reducible (repeat=False)",
+      "name": "B[quadratic] c=0 root-count cross-check",
       "passed": true,
-      "detail": "factor_list=(1, [(y, 1), (y + 1, 1)]), roots={-1/2: 1, 1/2: 1}"
+      "detail": "sum(multiplicities)=2, deg(phi)=2"
     },
     {
-      "name": "B[quadratic] c=3 reconstruction matches",
+      "name": "B[quadratic] c=0 composite=>reducible (repeat=False)",
+      "passed": true,
+      "detail": "roots={-1/2: 1, 1/2: 1}"
+    },
+    {
+      "name": "B[quadratic] c=3 reconstruction matches (2 independent paths)",
       "passed": true,
       "detail": "D-c=y**2 + y - 3, reconstructed=y**2 + y - 3"
     },
     {
-      "name": "B[quadratic] c=3 composite=>reducible (repeat=False)",
-      "passed": false,
-      "detail": "factor_list=(1, [(y**2 + y - 3, 1)]), roots={-sqrt(13)/2: 1, sqrt(13)/2: 1}"
+      "name": "B[quadratic] c=3 root-count cross-check",
+      "passed": true,
+      "detail": "sum(multiplicities)=2, deg(phi)=2"
     },
     {
-      "name": "B[quadratic] c=-2 reconstruction matches",
+      "name": "B[quadratic] c=3 composite=>reducible (repeat=False)",
+      "passed": true,
+      "detail": "roots={-sqrt(13)/2: 1, sqrt(13)/2: 1}"
+    },
+    {
+      "name": "B[quadratic] c=-2 reconstruction matches (2 independent paths)",
       "passed": true,
       "detail": "D-c=y**2 + y + 2, reconstructed=y**2 + y + 2"
     },
     {
-      "name": "B[quadratic] c=-2 composite=>reducible (repeat=False)",
-      "passed": false,
-      "detail": "factor_list=(1, [(y**2 + y + 2, 1)]), roots={-sqrt(7)*I/2: 1, sqrt(7)*I/2: 1}"
+      "name": "B[quadratic] c=-2 root-count cross-check",
+      "passed": true,
+      "detail": "sum(multiplicities)=2, deg(phi)=2"
     },
     {
-      "name": "B[cubic-repeated-root] c=2 reconstruction matches",
+      "name": "B[quadratic] c=-2 composite=>reducible (repeat=False)",
+      "passed": true,
+      "detail": "roots={-sqrt(7)*I/2: 1, sqrt(7)*I/2: 1}"
+    },
+    {
+      "name": "B[cubic-repeated-root] hypotheses (deg phi>=2, deg h>=1)",
+      "passed": true,
+      "detail": "deg phi=3, deg h=1"
+    },
+    {
+      "name": "B[cubic-repeated-root] c=2 reconstruction matches (2 independent paths)",
       "passed": true,
       "detail": "D-c=y**3 - 3*y - 2, reconstructed=y**3 - 3*y - 2"
     },
     {
-      "name": "B[cubic-repeated-root] c=2 composite=>reducible (repeat=True)",
+      "name": "B[cubic-repeated-root] c=2 root-count cross-check",
       "passed": true,
-      "detail": "factor_list=(1, [(y - 2, 1), (y + 1, 2)]), roots={2: 1, -1: 2}"
+      "detail": "sum(multiplicities)=3, deg(phi)=3"
     },
     {
-      "name": "B[cubic-repeated-root] c=-2 reconstruction matches",
+      "name": "B[cubic-repeated-root] c=2 composite=>reducible (repeat=True)",
+      "passed": true,
+      "detail": "roots={2: 1, -1: 2}"
+    },
+    {
+      "name": "B[cubic-repeated-root] c=-2 reconstruction matches (2 independent paths)",
       "passed": true,
       "detail": "D-c=y**3 - 3*y + 2, reconstructed=y**3 - 3*y + 2"
     },
     {
+      "name": "B[cubic-repeated-root] c=-2 root-count cross-check",
+      "passed": true,
+      "detail": "sum(multiplicities)=3, deg(phi)=3"
+    },
+    {
       "name": "B[cubic-repeated-root] c=-2 composite=>reducible (repeat=True)",
       "passed": true,
-      "detail": "factor_list=(1, [(y + 2, 1), (y - 1, 2)]), roots={-2: 1, 1: 2}"
+      "detail": "roots={-2: 1, 1: 2}"
     },
     {
       "name": "B2 repeated-root fibre is NOT squarefree (independent gcd oracle)",

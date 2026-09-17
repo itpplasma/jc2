@@ -383,3 +383,29 @@ R20_DICRITICAL_RAMIFIED:
   provenance: gate-run
   result: PASS
   seconds: 5.39
+R20_KX_IRREDUCIBILITY_LEMMA:
+  cap_seconds: 600
+  command:
+  - python3 research/r20-kaliman-transfer/check_transfer.py
+  cwd: .
+  date: '2026-09-17'
+  expect: 'PASS: \d+/\d+ checks passed'
+  files:
+    research/r20-kaliman-transfer/01-transfer-routes.md: a1bf540b8c89d494efc84ede9f0b2414f15fdbc0c28c63d578b639666e491374
+    research/r20-kaliman-transfer/check_transfer.py: 63f97d2a4874b499d464a04e7b1b1c07318283628d2951b11072a2ef0d1ed66e
+  provenance: gate-run
+  result: PASS
+  seconds: 0.38
+R20_RESIDUE_RANK_DEAD:
+  cap_seconds: 900
+  command:
+  - python3 research/r20-residue-rank/check_residue_rank.py
+  cwd: .
+  date: '2026-09-17'
+  expect: PASS
+  files:
+    research/r20-residue-rank/02-verdict.md: c316661ccc5487cc632fb0d78e2c3ce707766504f72e80526e1c3e63911c6a18
+    research/r20-residue-rank/check_residue_rank.py: a5707d5217553a85ed3d47b4477d405d8e347f65100363d6b7da683f33cfc319
+  provenance: gate-run
+  result: PASS
+  seconds: 10.57
