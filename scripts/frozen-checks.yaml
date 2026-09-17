@@ -338,11 +338,11 @@ R19_DEGREE_RATIO_OBSTRUCTION:
   date: '2026-09-17'
   expect: '"status": "PASS"'
   files:
-    research/literature/01-nonproper-value-set.md: 689fdc6e0038f8cf6b9ac43e6d4892f310772e01c2e4abdf6d9f4391c96502e8
+    research/literature/01-nonproper-value-set.md: 963d651a81cbba423d058fa54f49dce430e5bf4ed04c3a2cf43c48f69aa7c411
     research/literature/check_statements.py: d01dc209a8ab120f342beea60e914bd350cbc8453c490d895d44a2c9ebe41d70
   provenance: gate-run
   result: PASS
-  seconds: 0.15
+  seconds: 0.18
 R19_EULER_ARITHMETIC:
   cap_seconds: 600
   command:
@@ -369,3 +369,17 @@ R19_KALIMAN_TRANSFER_FALSIFIER:
   provenance: gate-run
   result: PASS
   seconds: 0.37
+R20_DICRITICAL_RAMIFIED:
+  cap_seconds: 600
+  command:
+  - python3 research/r20-dicritical/check_dicritical.py
+  cwd: .
+  date: '2026-09-17'
+  expect: 'PASS: \d+/\d+ checks passed'
+  files:
+    research/r20-dicritical/01-degrees-and-comparison.md: 3bff82bb961ab98b3a318a18c58a8d9c8b87606fe6da02e76d9eb84636c4c46c
+    research/r20-dicritical/02-verdict.md: 404a13c26cfd8d3d82ba3331807a6f73d821331500dc74d533d39ace393b476a
+    research/r20-dicritical/check_dicritical.py: 6d840d7e351140cae7624f1b0f8d6281a367fdde9714dcc52c65a65c6eebfefe
+  provenance: gate-run
+  result: PASS
+  seconds: 5.39

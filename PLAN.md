@@ -103,9 +103,7 @@ rest.
 
 **The bridge** (`R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE`): turn native row and
 endpoint data into a violation of the original support wedges of *both*
-components at once - equivalently read the corrected endpoint vector as
-original affine polar data, or prove `H=Res_z(DP,DQ)` is a unit. Three lanes
-stopped exactly here from different directions.
+components at once. Three lanes stopped exactly here.
 
 **Stop test.** The route converges only if the next theorem consumes the
 endpoint vector as original polar data, derives a simultaneous two-component
@@ -175,33 +173,35 @@ Ranked. Items 1 and 2 are single finite questions; do them first.
    `{P=0}` with `Q -> infinity`; the leading form gives two POINTS, and several
    branches can lie over one. Compute the count and the pole behaviour from the
    edge towers. `R19_FIBRE_AT_INFINITY`.
-4. **Build the dicritical component.** Chau forces `A_f` components to have
-   parameterization degrees `(m r, m s)`, so a limit curve from a face of
-   multiplicity `k` needs `r | k`. Construct it from a repeated signed face.
-   `R19_DEGREE_RATIO_OBSTRUCTION`.
+4. **Drop hypothesis (H-gen)** (`R20_HGEN_GAP`). The repeated first mixed face
+   is now excluded whenever its branch is TOTALLY RAMIFIED: `P` is held exactly
+   to `p`, `Q` converges to a polynomial `q_0(p)`, and the image is the graph
+   `{(p,q_0(p))}`, which `DERIVED-NOGRAPH` forbids for `r>=2`. Two corrections
+   came with it - `r | k` is trivially true and carries no exclusion power, and
+   note 12's simple-root case is vacuous, so the repeated case is the only one
+   that ever occurs. The single remaining gap is a cluster that SPLITS into
+   smaller-index branches, which demonstrably happens. Redo the construction
+   without (H-gen).
 5. **Kaliman bridge.** Irreducible fibres are free but change degrees, so not
    yet compatible with the RNS normalization; they already bought constructive
    denominator removal (`R19_KALIMAN_DENOMINATOR_REMOVAL`) and item 1 needs
    them again. Prove the bridge or bound its cost.
-6. **Follow-through, now queued.** Read GGV arXiv:1605.09430 in full - it
-   restricts the LOWER SIDE of `H(P)` for a standard minimal pair and discards
-   corners and infinite families of Heitmann's Theorem 2.25, so it both narrows
-   our target list and is the likeliest published collision with the slope-one
-   closure. Then Makar-Limanov arXiv:2106.06869, whose sharper geometric-degree
-   estimate feeds `R19_EULER_ARITHMETIC` directly. Re-acquire
-   `oka-1983-boundary.pdf`, a bad OCR scan. Confirm Lang's positive-slope
-   equivalence in the primary text rather than the abstract.
+6. **Follow-through.** Read GGV arXiv:1605.09430 in full - it restricts the
+   LOWER SIDE of `H(P)`, discards corners and families of Heitmann 2.25, and is
+   the likeliest published collision with the slope-one closure. Then
+   Makar-Limanov arXiv:2106.06869, whose geometric-degree estimate feeds
+   `R19_EULER_ARITHMETIC`. Re-acquire the bad Oka scan; confirm Lang's
+   equivalence in the primary text.
 7. **Standing.** Conductor is an interface; the CAS corpus is an oracle only;
    one bounded counterexample lane; no generic H9/H10; no new edge or row
    identities - refuted, and weight-homogeneous so they cannot separate
    instances at all (`AGENTS.md`, the uniformity filter).
-8. **Unorthodox angles** are parked with verdicts and kill-experiments in
-   `docs/unorthodox-ideas.md`: connectivity of the Keller variety, reconstructing
-   a counterexample from its non-proper set, finite-field point counting, the
-   Weyl-algebra transport, mixed Hodge structures on the fibres, tropicalizing
-   the resultant, arithmetic degeneration over Spec Z, formalizing the decision
-   procedure, cataloguing the published failures, Berkovich branches. Read it
-   before proposing anything new; several were already considered and priced.
+8. **Unorthodox angles**, ten of them with verdicts and kill-experiments, are
+   parked in `docs/unorthodox-ideas.md` - Keller-variety connectivity,
+   reconstruction from `A_f`, finite-field counting, the Weyl transport, mixed
+   Hodge, tropical, Spec Z degeneration, formalizing the decision procedure,
+   cataloguing published failures, Berkovich. Read it before proposing anything
+   new; three more are marked as failing the uniformity filter.
 
 Before starting, read `docs/route-ledger.md` section 2 and the graph's
 `blocked_inferences`; before citing a published statement check

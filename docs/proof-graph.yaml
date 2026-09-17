@@ -522,8 +522,8 @@ nodes:
   status: AUTHOR-PROOF
   depends_on: [R19_NONPROPER_PRIMARY]
   statement: For a counterexample with coprime r,s>1, no component of A_f is the graph of a polynomial, since its proper parameterization degrees (1,d) cannot equal (m r, m s); consequently a limit curve coming from a Puiseux branch of face multiplicity k requires r | k.
-  result: The R17 first-face exclusion follows from Chau's Theorem 1 alone, with no simple-root hypothesis and no line-component input, and the repeated-face case acquires a computable divisibility condition tying face multiplicity to r.
-  boundary: The uniqueness of the proper polynomial parameterization up to affine reparameterization is elementary but unwritten; the limit curve at a repeated face has not been constructed, which is the first gap.
+  result: The R17 first-face exclusion follows from Chau's Theorem 1 alone, with no simple-root hypothesis and no line-component input.
+  boundary: CORRECTED 17 September. The hoped-for condition r | k is true but TRIVIAL - the shared face is C^r so a root of multiplicity mu gives k = r mu with no branch construction - and it carries no exclusion power, because the image curve's parameterization degrees are (1, deg q_0), independent of k. The real content is that the image is a GRAPH, which DERIVED-NOGRAPH forbids. See R20_DICRITICAL_RAMIFIED.
   files:
   - research/literature/01-nonproper-value-set.md
   - research/literature/check_statements.py
@@ -643,6 +643,27 @@ nodes:
   files:
   - research/literature/04-top-dadic-coefficient.md
   - research/literature/check_dadic_carry.py
+
+- id: R20_DICRITICAL_RAMIFIED
+  status: AUTHOR-PROOF
+  depends_on: [R19_DEGREE_RATIO_OBSTRUCTION, R17_RNS_SHARED_SIGNED_FACE]
+  statement: "At a nonzero root alpha of the shared-face factor C with multiplicity mu, the first mixed face G=C^r has a root of multiplicity k=r*mu. IF the branch there is totally ramified - one Puiseux series of index k, hypothesis (H-gen) - then P is held exactly to p along it, Q converges to a finite polynomial limit q_0(p) with ord(dQ/dsigma)=k*M_0>=0 unconditionally, and the resulting component of A_f is the graph {(p,q_0(p))} with parameterization degrees (1, deg q_0). CHAU04-T1 then forces m r = 1, impossible for r>=2, or CHAU07-LINECOMP forbids the affine line when q_0 is constant."
+  result: "Every totally-ramified repeated-root branch is excluded, extending the R17 first-face argument from simple roots to the class that was named as the open gap. It also shows note 12's simple-root case is VACUOUS once the shared-face theorem is imported, since r>=2 forces k>=2 at every nonzero root - the repeated case is the only one that ever occurs."
+  boundary: "Conditional on (H-gen), which no imported fact supplies. Checker: 81 independent checks."
+  files:
+  - research/r20-dicritical/02-verdict.md
+  - research/r20-dicritical/01-degrees-and-comparison.md
+  - research/r20-dicritical/check_dicritical.py
+  checker: research/r20-dicritical/check_dicritical.py
+
+- id: R20_HGEN_GAP
+  status: OPEN
+  depends_on: [R20_DICRITICAL_RAMIFIED]
+  statement: "Redo the branch construction WITHOUT assuming total ramification, for a cluster that splits into several branches of smaller index, and decide whether each sub-branch still yields a forbidden graph."
+  result: "The single named gap between the current state and an unconditional exclusion of the repeated first mixed face."
+  boundary: "Splitting genuinely occurs: P = x^2y^4 - 6xy^3 + (9+x^3)y^2 has first face (X-3)^2 whose tau^1 coefficient vanishes identically, so the two-fold cluster splits into two index-one branches. Nothing in the ramified argument used k>=2 beyond k>=1, so the extension is plausible but not carried out."
+  files:
+  - research/r20-dicritical/02-verdict.md
 
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
