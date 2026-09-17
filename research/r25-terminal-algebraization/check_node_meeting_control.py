@@ -55,7 +55,9 @@ check(
     "node contributes two on each normalization branch",
     sp.rem(restricted.as_expr(), (W - 1) ** 2 * (W + 1) ** 2, W) == 0,
 )
-check("infinity intersection order is 4", sp.Poly(expected_projective, T).as_dict().get((4,), 0) != 0 and sp.factor(expected_projective).as_powers_dict().get(T, 0) == 4)
+projective_poly_T = sp.Poly(sp.expand(expected_projective), T)
+t_order = min(monomial[0] for monomial, coeff in projective_poly_T.terms() if coeff != 0)
+check("infinity intersection order is 4", t_order == 4)
 
 # Intrinsic conductor g has degree 2. Multiplying by the other-component
 # restriction gives the full conductor degree 2+5=7, matching C11.
