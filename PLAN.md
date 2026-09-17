@@ -111,13 +111,16 @@ polynomial information over new necessary identities.
 1. **Close both repeated-face gaps — `R20_HGEN_GAP` and
    `R20_ZERO_ROOT_FACE_GAP`.** Remove total ramification: for every sub-branch
    of a split cluster, compute the finite target limit and show one still sweeps
-   a forbidden graph component of `A_f`. Then the harder half - a face `C=cX^h`
-   with no nonzero root at all, where the construction is vacuous rather than
-   difficult. Item 1 does not close the repeated face without both.
+   a forbidden graph component of `A_f`. The zero-root-only subcase now has an
+   AUTHOR-PROOF: the minimizing support point makes `H_E` nonmonomial, and the
+   signed-weight line projects injectively under `y=1`, so `C=H_E(X,1)` has a
+   nonzero root. Independent review is still required. The split-cluster
+   extension is the remaining mathematical gap.
 
    Owner: `chris`
-   Status (chris, 17 Sep 17:28): audit and close the zero-root face, then the
-   split-cluster extension; expected end 18 Sep.
+   Status (chris, 17 Sep 17:35): zero-root face repaired at AUTHOR-PROOF on
+   `worker/r22-zero-root-sol-20260917`; review it and finish split clusters;
+   expected end 18 Sep.
 
 2. **Coupled `A<B` Liouville relation — `R20_RESIDUE_AB_RELATION`.**
    Feed `Delta=0`, especially the survivor `p_1=lambda C'`, into the complete
