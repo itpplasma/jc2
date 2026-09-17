@@ -51,7 +51,8 @@ def identities():
         T2=R2-S.Rational(s*u-1,r*u)*a**(-r)*p1*R1
         # Off-shell identity retains the first-row residual, not just its zero.
         correction=expected-r*a**(r-1)*op(T2,2)
-        check("second_row_off_shell_kernel",zero(correction-(2*r*u-2)*p1/a*op(R1,1)))
+        corrected=(S.Rational(r+s)-S.Rational(2,u))*p1/a*op(R1,1)
+        check("second_row_off_shell_kernel",zero(correction-corrected))
     for u in range(1,5):
         for r,s in [(2,3),(3,4),(3,5),(2,5)]:
             t=y**2+y+1
