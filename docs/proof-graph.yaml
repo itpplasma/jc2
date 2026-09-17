@@ -657,14 +657,32 @@ nodes:
   - research/r20-dicritical/check_dicritical.py
   checker: research/r20-dicritical/check_dicritical.py
 
+- id: R22_SPLIT_CLUSTER_FINITE_LIMIT
+  status: AUTHOR-PROOF
+  depends_on: [R20_DICRITICAL_RAMIFIED]
+  statement: "For every normalized Puiseux subbranch tau=sigma^e of a split cluster above a nonzero root alpha of C of multiplicity mu, put delta=Bd-n=r(Bv-Au) and q=ord_tau(partial X/partial p). Then ord_sigma(dQ/dsigma)=e(q+A-B)-1. The full Newton polar, including all inter-branch contacts, gives q>=delta/(r mu)>B-A; hence Q has a finite limit on every subbranch, without total ramification."
+  result: "The pole-order half of the split-cluster gap is closed at author-proof scope. The recorded quadratic split has q=1 and derivative order zero on both index-one branches; hierarchical splittings and both A<B and A>=B are included. Exact checker: 4741/4741; independent contact-tree oracle: 79/79."
+  boundary: "Finiteness does not put the limit in C(p). A target-limit orbit has degree ell=m r with 1<=m<=mu by Chau, and exact rational Kummer controls realize ell=r. No graph component or unrestricted repeated-face exclusion follows. Independent mathematical review is still required."
+  files:
+  - research/r22-split-cluster/00-working-packet.md
+  - research/r22-split-cluster/01-branchwise-finite-limit.md
+  - research/r22-split-cluster/02-target-monodromy-obstruction.md
+  - research/r22-split-cluster/check_split_cluster.py
+  - research/r22-split-cluster/oracle_split_cluster.py
+  - research/r22-split-cluster/verification.json
+  - research/r22-split-cluster/oracle.json
+  checker: research/r22-split-cluster/check_split_cluster.py
+
 - id: R20_HGEN_GAP
   status: OPEN
-  depends_on: [R20_DICRITICAL_RAMIFIED]
-  statement: "Redo the branch construction WITHOUT assuming total ramification, for a cluster that splits into several branches of smaller index, and decide whether each sub-branch still yields a forbidden graph."
-  result: "The single named gap between the current state and an unconditional exclusion of the repeated first mixed face."
-  boundary: "Splitting genuinely occurs: P = x^2y^4 - 6xy^3 + (9+x^3)y^2 has first face (X-3)^2 whose tau^1 coefficient vanishes identically, so the two-fold cluster splits into two index-one branches. Nothing in the ramified argument used k>=2 beyond k>=1, so the extension is plausible but not carried out."
+  depends_on: [R22_SPLIT_CLUSTER_FINITE_LIMIT]
+  statement: "For each finite split-branch limit q_i(p), decide whether simultaneous original-plane polynomiality forces a degree-one target orbit, or exclude all Chau-compatible orbit partitions of the k=r*mu local roots."
+  result: "Branchwise finiteness is no longer the gap. If ell_i=[C(p,q_i):C(p)], then the target curve lies in A_f and CHAU04-T1 forces ell_i=m_i*r with 1<=m_i<=mu. For mu=1 the only survivor is a complete split into r index-one source branches whose r distinct target limits form one orbit of degree r."
+  boundary: "Exact Kummer controls with w=y(xy-alpha) and target limit (w^r,w^s) realize the allowed curve q^r=p^s: one has an exact rational bracket-one pair, and a second keeps Q=w^s polynomial while P carries the rational correction. Thus source ramification, finite limits and face multiplicity alone do not produce a graph. The missing input is simultaneous polynomial descent or an equivalent coupled/global restriction."
   files:
-  - research/r20-dicritical/02-verdict.md
+  - research/r22-split-cluster/02-target-monodromy-obstruction.md
+  - research/r22-split-cluster/check_split_cluster.py
+  - research/r22-split-cluster/oracle_split_cluster.py
 
 - id: R20_KX_IRREDUCIBILITY_LEMMA
   status: AUTHOR-PROOF

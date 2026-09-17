@@ -519,3 +519,22 @@ R21_REVERSE_AF_PROBE:
   provenance: gate-run
   result: PASS
   seconds: 0.33
+R22_SPLIT_CLUSTER_FINITE_LIMIT:
+  cap_seconds: 600
+  command:
+  - python3 research/r22-split-cluster/check_split_cluster.py
+  - python3 research/r22-split-cluster/oracle_split_cluster.py
+  cwd: .
+  date: '2026-09-17'
+  expect: 'PASS: 79/79 oracle checks passed'
+  files:
+    research/r22-split-cluster/00-working-packet.md: e1770d361bc846c8857655d1d7143c7fbbfa453fd69178652baea004bd1ace90
+    research/r22-split-cluster/01-branchwise-finite-limit.md: 56efa35bc67b955eed4e05a09819e21bf5bc175ab2648ce1fa974c7cf2ac23b6
+    research/r22-split-cluster/02-target-monodromy-obstruction.md: 71062a253419200563bea4def3c4aac0d1c8ec7ad9d1a668f09bed4258b64c4c
+    research/r22-split-cluster/check_split_cluster.py: f524f705a76606dacedc19de8a3d8eb0d87e051f42cfe63bc571cd03a161614c
+    research/r22-split-cluster/oracle.json: 048cf635c894da4287c5af512573d36c755de63c3a45cb3e2b8a608e1a9099a7
+    research/r22-split-cluster/oracle_split_cluster.py: 5396277330efaea4f27bc735ae6b09194366e9e399a00891ac056ff7d1bc5163
+    research/r22-split-cluster/verification.json: a196160d5f21e4c9d70a55040be4f55aa4a7c238f739cf2975b1d11fde091851
+  provenance: gate-run
+  result: PASS
+  seconds: 3.07
