@@ -46,3 +46,24 @@ coordinates; random monic P for the formal commutator bound; and the rational
 primitive P=y^2,Q=-x/(2y), which MUST fail the finite polynomial C-expansion.
 A failed degree bound or a nonconstant coefficient a_m in an exact Keller
 control invalidates the theorem.
+
+E5 outcome/pivot after execution:
+(i)-(iii) survived exact symbolic calibration and have a short all-rank proof.
+The literal y-tail form of (iv) is FALSE. An exact tame rank-4 control is
+obtained from a=x+y^2, Q0=y+a, P0=a+Q0^2, followed by the constant depression
+y_old=y-1/2. Then J(P,Q)=1, P is depressed monic quartic and Q=Phi_2-1/2.
+For W=P^(1/2)-1/2-Q, the coefficient of y^-3 has derivative 1/2, not 1/4.
+The missing term is the native P_x W_y contribution; it cannot be discarded.
+Re-expand instead in the formal root coordinate S itself. Writing
+  y=Y(x,S)=S+sum_(j>=1)b_j(x)S^-j,
+  W=sum_(j>=1) omega_j(x)S^-j,
+the exact fixed-S equation is
+  W_x = kappa*Y_S/(d*S^(d-1)).
+After depression Y_S=1+O(S^-2), so universally
+  omega_1',...,omega_(d-2)'=0,
+  omega_(d-1)'=kappa/d,
+  omega_d'=0.
+The rank-4 control gives omega_1=-1/2, omega_2=1/8,
+omega_3=x/4+1/16, omega_4=0 exactly. The dedicated calibration passed
+92 exact assertions. This S-coordinate statement, not the false y-tail
+shortcut, is the retained invariant.
