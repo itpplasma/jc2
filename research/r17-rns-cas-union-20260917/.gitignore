@@ -1,0 +1,4 @@
+# Transcripts and logs are evidence; pycache is not. Mirror of the R17-RNS packet policy.
+!cluster/*.log
+!cluster/*/case-*/singular.out
+__pycache__/
