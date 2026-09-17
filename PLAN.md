@@ -10,21 +10,22 @@ For arbitrary `P,Q in C[x,y]` with `J(P,Q)=kappa!=0`, either prove a polynomial 
 A(P,Q)=x,  B(P,Q)=y,  P(A,B)=U,  Q(A,B)=V,
 ```
 
-or give an explicit characteristic-zero polynomial Keller counterexample with independently checkable noninvertibility. No reduction, finite computation, author proof, or formal/Laurent construction is terminal success.
+or give an explicit characteristic-zero polynomial Keller counterexample with independently checkable noninvertibility. No reduction, finite computation, author proof, formal/Laurent construction, or target-curve classification is terminal success.
 
-## Canonical state and branch reconciliation
+## Canonical state
 
-Current `main` already contains every mathematical commit from the five remaining worker refs. At the R23 reconciliation point all five worker heads were strict ancestors of `main`; there is no unmerged worker mathematics to consume mechanically. Do not merge stale worker dashboards back over this file.
+All five remaining worker refs are contained in `main`; none has an unmerged commit at this dashboard revision. The latest hostile referee checkpoint is merged by ancestry. Do not merge stale worker dashboards over this file.
 
 Read, in order:
 
 - `research/r23-frontier/00-branch-ingest-review.md` — complete live-branch reconciliation, split-limit review, coupled-proof repair, Chau adapter, and associated-graded Faber scope guard;
-- `research/r23-frontier/01-terminal-synthesis-and-divisibility.md` — additional R23 synthesis: corrected toric residue, support-only Faber falsifier, actual high-degree Faber vanishing band, and the new simple-cluster divisibility theorem;
-- `docs/proof-graph-r23.yaml` — current R23 dependency graph and blocked inferences;
+- `research/r23-frontier/01-terminal-synthesis-and-divisibility.md` — corrected toric residue, Faber support falsifier, high-degree vanishing band, and simple-cluster first-row divisibility;
+- `research/r23-frontier/02-preparameter-nonsplitting.md` — pre-parameter nonsplitting lemma, exact low-row common-root identities, and terminal Newton scaling;
+- `docs/proof-graph-r23.yaml` — current dependency graph and blocked inferences;
 - `docs/route-ledger.md` — active versus parked mechanisms;
 - `docs/proof-graph.yaml` — retained historical graph.
 
-Evidence labels remain literal. In particular the new arbitrary-`r` divisibility theorem below is **AUTHOR-PROOF** pending independent hostile review.
+New claims in the second and third R23 synthesis notes remain **AUTHOR-PROOF** unless an independent review node says otherwise.
 
 ## Terminal normal form
 
@@ -37,22 +38,15 @@ Q=beta H^s+V,
 H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa,
 ```
 
-with `U,V` inside their native exponent rectangles. Excluding every such polynomial solution closes the positive route; one genuine polynomial solution with verified noninvertibility is a counterexample. This is not a finite bounded problem.
+with `U,V` inside their native exponent rectangles. Excluding every such polynomial solution closes the positive route; one genuine polynomial solution with verified noninvertibility is a counterexample.
 
-## Established R23 frontier
+## Established frontier
 
-**Zero-root gap closed.** Under the exact signed-face hypotheses the first shared face contains a nonzero complex root. A zero or repeated root may coexist with it, but the old “only zero root” escape is closed.
+**Zero-root gap closed.** Under the exact signed-face hypotheses the first shared face has a nonzero complex root. A zero or repeated root may coexist with it.
 
-**Split finiteness closed.** Every normalized split subbranch over a nonzero root has finite `Q` limit. In `x=tau^A X, y=tau^(-B)` the reviewed full-polar/contact argument gives
+**Split finiteness closed.** Every normalized split subbranch over a nonzero root has finite `Q` limit. Do not repeat branchwise finiteness.
 
-```text
-q >= (Bv-Au)/mu > B-A,
-ord_sigma(dQ/dsigma)=e(q+A-B)-1 >= 0.
-```
-
-Do not spend another run proving branchwise finiteness.
-
-**Simple-root target orbit identified.** The explicit source shear `(X,Y)->(X+Y,Y)` supplies Chau's monic frame without changing the target nonproper set. For `mu=1`, the local cluster has `r` index-one source branches and their finite target values form one irreducible degree-`r` orbit.
+**Simple-root target orbit identified.** The determinant-one source shear `(X,Y)->(X+Y,Y)` supplies Chau's monic frame without changing the target nonproper set. For `mu=1`, the local cluster has exactly `r` index-one source branches and their finite target values form one irreducible degree-`r` orbit.
 
 **Repaired `(2,3)` coupled gain.** In the primitive `B-A=1` sector at a simple nonzero root,
 
@@ -60,9 +54,9 @@ Do not spend another run proving branchwise finiteness.
 p1(alpha)=p1'(alpha)=0.
 ```
 
-The proof must retain the allowed homogeneous row-1 kernel and use the cluster trace on the degenerate `p1(alpha)=0` stratum. The `(2,5)` row remains a negative control.
+The proof must retain the allowed row-1 kernel and use cluster trace on the degenerate stratum.
 
-**Universal scalar-Faber top filter.** With
+**Scalar-Faber top filter.** With
 
 ```text
 h=(u+v)/gcd(u,v),
@@ -75,42 +69,60 @@ the highest homogeneous piece of `Phi_m(P)` fits the native `Q` rectangle iff
 m<=c  or  h|m.
 ```
 
-This gives a filtered dimension bound, not coordinatewise erasure in a full scalar sum. The exact `(u,v,r,s)=(1,15,2,3)` support-only countercontrol shows that a forbidden low coefficient can be nonzero because lower homogeneous pieces of higher Faber modes cancel it.
-
-A genuine coordinatewise band does hold:
+This is a leading-index/dimension filter, not automatic coordinatewise erasure. The exact `(1,15,2,3)` support-only control shows why. A genuine high-degree coordinatewise band does hold:
 
 ```text
-s*max(u,v) <= m <= s(u+v),  h not| m  =>  c_m=0.
+s*max(u,v) <= m <= s(u+v),  h not|m  =>  c_m=0.
 ```
 
-Below that band keep the full inhomogeneous triangular support equations.
-
-**New simple-cluster first-row divisibility — AUTHOR-PROOF.** In the primitive `(1,2)` chart, assume `v>u>0`, a simple nonzero face root `alpha`, and consume the reviewed split/Chau conclusions. Original-plane polynomial exactness gives zero individual residues on all `r` index-one source branches. Therefore
+**Simple-cluster first-row divisibility — AUTHOR-PROOF.** In the primitive `(1,2)` chart with `v>u>0`, at a simple nonzero face root,
 
 ```text
-ord_alpha p_j >= max(0, r-floor(j/2)),  1<=j<2r,
+ord_alpha p_j >= max(0,r-floor(j/2)),  1<=j<2r.
 ```
 
-and in particular
-
-```text
-ord_alpha p1 >= r.
-```
-
-For a maximal-span squarefree face the native row-1 degree bound yields:
+In particular `ord_alpha p1>=r`. For a maximal-span squarefree face:
 
 - even `u`: `p1=0` identically;
-- odd `u`: `p1=C^r z^(-k) T(z)`, `k=floor((r-1)/2)`, `deg T<=k`.
+- odd `u`: `p1=C^r z^(-k)T`, `k=floor((r-1)/2)`, `deg T<=k`.
 
-Repeated roots, shorter faces, the zero root, and other primitive slopes remain outside this stronger global conclusion.
+**Pre-parameter nonsplitting — AUTHOR-PROOF.** Put `delta=2v-u` in the primitive `(1,2)` chart and assume `mu=1`. Since the fibre parameter enters the local source equation only as `-p t^(r delta)`, any genuine source-cluster split at root order `nu<delta` would be governed by a characteristic polynomial over `C`. It would factor the degree-`r` source cluster into proper subclusters of degree `<r`, forcing the corresponding finite target-limit field degree below `r`, contradicting the reviewed target orbit. Therefore
 
-## Exact surviving configuration
+```text
+z_i(t,p)=z_*(t)+O(t^delta),  i=1,...,r,
+```
+
+with a common prefix `z_*(t)` having complex coefficients through order `delta-1`.
+
+This mechanism overlaps Chau's Newton-Puiseux associated-sequence machinery (arXiv:0710.5212); the RNS/native adapter is the relevant task, not a novelty claim about associated sequences.
+
+## Why raw low-row continuation is no longer primary
+
+In the strongest even-`u` sector `p1=0`. The exact toric recurrence gives:
+
+```text
+q1=0,
+q2=(s/r) beta C^(s-r) p2.
+```
+
+Locally write `p2=C^(r-1)h`. At row 4 the nonlinear `(2,2)` forcing has the exact particular solution
+
+```text
+D4_part = beta*s*(s-r)/(2r) * C^(s-2) h^2,
+D4 = r q4 - s beta C^(s-r) p4.
+```
+
+Thus row 4 reconstructs the quadratic binomial correction of a common approximate root; it does not force `p2=0`. A raw staircase of homogeneous rows risks reproducing common-power algebra rather than shrinking the survivor.
+
+The exact symbolic checker `research/r23-frontier/check_preparameter_prefix.py` reports 6/6 PASS for these identities and the coordinate Jacobians. This is scoped algebraic verification only.
+
+## Exact surviving target configuration
 
 The target minimal polynomial
 
 ```text
-M_p(T)=prod_i (T-q_i(p))
-      =T^r+b_1(p)T^(r-1)+...+b_r(p)
+M_p(T)=prod_i(T-q_i(p))
+      =T^r+b1(p)T^(r-1)+...+br(p)
 ```
 
 already satisfies
@@ -120,27 +132,15 @@ b_k(p) in C[p],
 deg b_k <= floor(k*s/r).
 ```
 
-This is not enough: the Kummer polynomial
+The Kummer polynomial `T^r-beta^r p^s` satisfies these bounds. Target-eliminant polynomiality is therefore not a producer by itself.
 
-```text
-T^r-beta^r p^s
-```
-
-satisfies these bounds.
-
-Likewise, simultaneous polynomiality plus scalarity, literal support, maximal squarefree `(1,2)` face, and even the new `p1=0` restriction are compatible with the common-power control
-
-```text
-P=H_E^r, Q=beta H_E^s,
-```
-
-whose target orbit is Kummer but whose Jacobian is zero. The rational Kummer controls keep `J=kappa` but lose simultaneous original-plane polynomiality. A terminal argument must use the intersection of those two missing hypotheses, not either one alone.
+The simultaneous-polynomial common-power control retains literal support, scalarity, the strong simple-root divisibility, and degree-`r` Kummer behavior but has `J=0`; rational Kummer controls retain exact nonzero bracket but lose simultaneous polynomiality. Any terminal mechanism must use the intersection of original polynomiality and `kappa!=0`.
 
 ## Ranked next work
 
-### 1. First inhomogeneous row after `p1=0` — highest priority
+### 1. Globalize the pre-parameter common prefix — highest priority
 
-Start with the strongest symbolic sector already exposed:
+Work first in
 
 ```text
 mu=1,
@@ -150,63 +150,80 @@ even u,
 p1=0.
 ```
 
-Substitute `p1=0` into the exact all-row RNS recurrence and find the **first row at which the nonzero Jacobian endpoint genuinely enters**. Compute that row simultaneously with the scalar-Faber/native-support equations.
+Use the local nonsplitting theorem at every simple nonzero face root. Prove that the shared coefficients through root order `delta-1` assemble under literal native RNS support into a globally controlled approximate-root object in the original polynomial/Laurent coordinate algebra.
 
-A row counts as progress only if it does at least one of:
+The critical distinction is legality: the toric recentering `z->z-z_*(t)` is not automatically a polynomial source automorphism. A successful theorem must translate the common prefix into polynomial-ring divisibility/support information or a legal decreasing move.
 
-1. forces the next native coefficient to a strictly higher root-divisibility order;
-2. kills a branch-distinguishing scalar Faber mode for a reason using the Keller equations;
-3. forces `[C(p,q_i):C(p)]<r`;
-4. produces a legal polynomial subtraction with a strictly decreasing invariant;
-5. or constructs an exact polynomial survivor suitable for counterexample testing.
+Before claiming novelty, map this prefix explicitly to Chau's associated Newton-Puiseux sequence and separate prior-art sequence facts from the new RNS adapter.
 
-If it reproduces only old half-divisibility, an associated-graded support condition, or another necessary identity with no shrinkage, stop that row and switch mechanisms.
+### 2. Derive the terminal Newton pair and transverse Keller equation
 
-### 2. Target values via Laurent Faber evaluation
-
-For each split branch do **not** assume individual Faber modes have finite limits. Expand
+At the first possible splitting scale set
 
 ```text
-Phi_m(P)|gamma_i = sum_nu a_{i,nu,m}(p) sigma^nu.
+z=z_*(t)+t^delta W.
 ```
 
-Impose cancellation of every negative power in the complete scalar sum and define
+The surviving normalization has
 
 ```text
-q_i(p)=sum_m c_m a_{i,0,m}(p).
+P=A(W)+O(t),
+Q=B(W)+O(t),
+deg A=r,
+deg B=s,
+C(A,B)=C(W).
 ```
 
-Combine these equations with native support and the low coupled rows. The target is an exact relation among the `q_i` that forces a proper subfield or factorization of `M_p(T)`.
+The source coordinate determinant is
 
-### 3. Generalize the divisibility theorem only after the strongest sector is consumed
+```text
+det d(x,y)/d(t,W) = t^(delta-2)/z,
+```
 
-After the even-`u`, maximal-squarefree `(1,2)` sector is tested, extend in this order:
+so
 
-1. odd `u`, where `p1=C^r z^(-k)T` leaves only `k+1` parameters;
-2. shorter squarefree `(1,2)` faces;
-3. repeated nonzero roots, with valuation-theoretic control;
-4. other primitive slopes `(A,B)`.
+```text
+J_(t,W)(P,Q)=kappa*t^(delta-2)/z.
+```
 
-Do not jump immediately to arbitrary slopes if the exact `(1,2)` low-row system has not been exhausted.
+Quotient the lower tangent reparametrizations and compute the first nonzero transverse coefficient at order `t^(delta-2)`. It should produce a polynomial Bezout-type equation involving `A'(W),B'(W)` and the transverse corrections.
 
-### 4. Counterexample symmetry
+A result that only proves `gcd(A',B')=1` is **not terminal**: it excludes cusp-type Kummer normalization but still permits immersed self-intersections. The winning step must additionally use native support/Faber restrictions to rule out the remaining polynomial normalization or lower its target degree.
 
-At every surviving low-row system, solve it as a construction problem as well as an obstruction problem. A candidate counts only if `P,Q in C[x,y]`, `J(P,Q)=kappa!=0` exactly, and noninvertibility has an independent certificate. Rational pairs, pole-carrying formal solutions, finite jets, and zero-Jacobian common-power controls are not candidates.
+### 3. Laurent Faber evaluation on the terminal branches
+
+For each split branch expand
+
+```text
+Phi_m(P)|gamma_i = sum_nu a_(i,nu,m)(p) sigma^nu.
+```
+
+Impose cancellation of every negative power in the complete scalar sum before taking the constant term
+
+```text
+q_i(p)=sum_m c_m a_(i,0,m)(p).
+```
+
+Use this only after the common prefix/terminal scale is fixed. The goal is an exact restriction on `A(W),B(W)` or on the degree-`r` target orbit, not another support-only coefficient count.
+
+### 4. Generalize only after the strongest sector is consumed
+
+Then extend in order to odd `u`, shorter squarefree `(1,2)` faces, repeated nonzero roots, and finally other primitive slopes `(A,B)`.
+
+### 5. Counterexample symmetry
+
+At every consistent terminal Newton system solve constructively as well as obstructively. A candidate counts only if `P,Q in C[x,y]`, `J(P,Q)=kappa!=0` exactly, and noninvertibility has an independent certificate.
 
 ## Parked routes
 
-Do not reopen without a genuinely new producer: raw high D-adic/Faber-channel vanishing; carry-safe-channel extension; Kaliman-to-RNS transfer; residue-pairing rank; Keller-locus connectivity; simultaneous stripping; edge/row-only closure; fixed-support CAS escalation; support-independent finite dual certificates; generic H9/H10; conductor as an engine; raw branch counting; unrestricted approximate-root Tschirnhausen changes mislabeled as legal RNS moves.
-
-Target eliminant polynomiality is also no longer a target by itself: it is already available and Kummer-compatible.
+Do not reopen without a genuinely new producer: raw high D-adic/Faber-channel vanishing; carry-safe-channel extension; Kaliman-to-RNS transfer; residue-pairing rank; Keller-locus connectivity; simultaneous stripping; edge/row-only closure; fixed-support CAS escalation; support-independent finite dual certificates; generic H9/H10; conductor as an engine; raw branch counting; unrestricted approximate-root Tschirnhausen changes mislabeled as legal RNS moves; target-eliminant polynomiality alone; and raw row-4 continuation after `p1=0`.
 
 ## Required controls
 
-Keep the identity map; triangular/shear automorphisms; `P=x+y^d,Q=y`; Briancon; rational bracket-one common-power controls; simultaneous-polynomial zero-Jacobian common-power control; corrected-pole polynomial-`Q` control; D-adic carry falsifier; repeated-root split control; composite approximate-root control; target Kummer monodromy; `(2,5)` row-2 boundary; and `r=1` boundary.
-
-A proposed universal argument that also kills an honest automorphism, ignores the Kummer controls, or survives unchanged at a boundary where the obstruction disappears is not ready for promotion.
+Keep identity and shear automorphisms; `P=x+y^d,Q=y`; Briancon; rational bracket-one common-power controls; simultaneous-polynomial zero-Jacobian common-power control; corrected-pole polynomial-`Q`; D-adic carry falsifier; repeated-root split; composite approximate-root; target Kummer monodromy; `(2,5)` row-2 boundary; and `r=1`.
 
 ## Evidence state
 
-The branch-ingest replays on the reconciliation commit reported coupled `22/22`, split `4741/4741` plus independent `79/79`, Faber direct/census checks, and R23 ingestion `474/474`. The additional terminal-synthesis audit reports `251/251` exact assertions. These are scoped computational checks, not a repository-wide formal proof. Full repository fast gate and formal build have not been asserted here.
+The branch-ingest reconciliation reports coupled `22/22`, split `4741/4741` plus independent `79/79`, Faber direct/census checks, and ingestion `474/474`. The additional R23 audit reports `251/251` exact finite assertions. The focused common-prefix checker reports `6/6` exact symbolic identities. None is a repository-wide formal proof.
 
-New mathematical claims remain **AUTHOR-PROOF** until a separate independent review. Terminal verdict: **OPEN**.
+New mathematical claims remain **AUTHOR-PROOF** until separate hostile review. Terminal verdict: **OPEN**.
