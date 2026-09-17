@@ -59,10 +59,9 @@ corners and
 Excluding all such polynomial solutions closes the positive route. One full
 solution is already a genuine nondivisible-degree counterexample.
 
-Classical constraints now force `g=u+v>=16`, with the recorded per-pair gcd
-restrictions and the GGHV small-degree exclusion; the old finite CAS corpus is
-entirely in a classically excluded parameter region and is now only an oracle
-for testing proposed identities.
+Classical constraints force `g=u+v>=16`, composite, with the GGHV small-degree
+exclusion; the old finite CAS corpus sits entirely in an excluded region and is
+now only an oracle.
 
 Lang's positive-slope formulation is equivalent to JC2. RNS is therefore a
 terminal normal form of the hard core, not a small subproblem.
@@ -78,9 +77,14 @@ nonzero root, the actual branch has a finite polynomial target limit
     {(p,q_0(p))}.
 
 Chau's parameterization theorem forbids such a component for `r>=2`. Thus the
-entire totally-ramified repeated-face class is excluded. The only geometric
-gap is a repeated cluster that **splits into several smaller-index branches**;
-an explicit control shows this really happens. This is `R20_HGEN_GAP`.
+entire totally-ramified repeated-face class is excluded. There are **two**
+geometric gaps, not one. First, a repeated cluster that **splits into several
+smaller-index branches**; an explicit control shows this happens
+(`R20_HGEN_GAP`). Second, and not previously named: every step of the argument
+picks a **nonzero** root of `C`, so if `C = c X^h` - a pure power, no nonzero
+roots - the construction is vacuous. That is not an exotic case; it is where the
+monomial leading form and the monomial short edge live
+(`R20_ZERO_ROOT_FACE_GAP`).
 
 ### 2. The unequal-slope Liouville obstruction is now an explicit relation
 
@@ -139,12 +143,12 @@ zero by a general primitive identity. Neither is a current RNS route.
 The ranking rewards strict shrinkage of the survivor class and global
 polynomial information over new necessary identities.
 
-1. **Split-cluster dicritical closure — `R20_HGEN_GAP`.**
-   Remove total ramification. For every sub-branch of a split repeated cluster,
-   compute the actual finite target limit and prove that at least one branch
-   still sweeps a forbidden graph component of `A_f`, or construct the exact
-   mechanism that prevents it. This is currently the shortest route from an
-   AUTHOR-PROOF universal subclass exclusion to a larger RNS exclusion.
+1. **Close both repeated-face gaps — `R20_HGEN_GAP` and
+   `R20_ZERO_ROOT_FACE_GAP`.** Remove total ramification: for every sub-branch
+   of a split cluster, compute the finite target limit and show one still sweeps
+   a forbidden graph component of `A_f`. Then the harder half - a face `C=cX^h`
+   with no nonzero root at all, where the construction is vacuous rather than
+   difficult. Item 1 does not close the repeated face without both.
 
 2. **Coupled `A<B` Liouville relation — `R20_RESIDUE_AB_RELATION`.**
    Feed `Delta=0`, especially the survivor `p_1=lambda C'`, into the complete

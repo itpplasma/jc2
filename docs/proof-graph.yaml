@@ -766,6 +766,16 @@ nodes:
   files:
   - docs/unorthodox-ideas.md
 
+- id: R20_ZERO_ROOT_FACE_GAP
+  status: OPEN
+  depends_on: [R20_DICRITICAL_RAMIFIED]
+  statement: "Decide the case where the shared-face factor C(X) = H_E(X,1) has NO nonzero root, i.e. C = c X^h and the first mixed face is a pure power of X."
+  result: "A second gap in the repeated-face exclusion, alongside split clusters. Every step of R20_DICRITICAL_RAMIFIED is conditioned on a chosen NONZERO root alpha of C; with C = c X^h there is no such root and the entire construction is vacuous - no branch, no limit curve, no forbidden graph."
+  boundary: "This case is not exotic. The signed-face note already records that the zero-root multiplicity of G_P is divisible by r, and the RNS configuration whose ordinary leading form is the monomial H = x^u y^v is exactly where a monomial face arises; the monomial short edge from the two-edge theorem sits in the same region. PLAN currently states that split clusters are the only geometric gap, which understates it."
+  files:
+  - research/r20-dicritical/00-branch-construction.md
+  - research/r17/repeated-face-global-closer/03-signed-face-adapter-and-prior-art.md
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.
