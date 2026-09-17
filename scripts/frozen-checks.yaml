@@ -369,6 +369,18 @@ R19_KALIMAN_TRANSFER_FALSIFIER:
   provenance: gate-run
   result: PASS
   seconds: 0.37
+R20_CANONICAL_DADIC_ALLRANK:
+  cap_seconds: 900
+  command:
+  - python3 research/r20/approxroot-faber-terminal/verify_canonical_channels.py
+  cwd: .
+  date: '2026-09-17'
+  files:
+    research/r20/approxroot-faber-terminal/01-canonical-d-adic-jacobian.md: a6a14f485a6b5a7d5fd452ce01ba675619ffe4278ab5c90c0e677c60e1cdb663
+    research/r20/approxroot-faber-terminal/verify_canonical_channels.py: a9bf8bd7fa552f4e2dd9ef8dedbb0af3b33516192e0e97b208e85a5f479478be
+  provenance: gate-run
+  result: PASS
+  seconds: 7.06
 R20_CARRY_SAFE_CHANNEL:
   cap_seconds: 600
   command:
@@ -410,6 +422,17 @@ R20_DICRITICAL_RAMIFIED:
   provenance: gate-run
   result: PASS
   seconds: 5.39
+R20_FABER_SCALARITY:
+  cap_seconds: 900
+  command:
+  - python3 research/r20/approxroot-faber-terminal/verify_canonical_channels.py
+  cwd: .
+  date: '2026-09-17'
+  files:
+    research/r20/approxroot-faber-terminal/verify_canonical_channels.py: a9bf8bd7fa552f4e2dd9ef8dedbb0af3b33516192e0e97b208e85a5f479478be
+  provenance: gate-run
+  result: PASS
+  seconds: 7.03
 R20_KX_IRREDUCIBILITY_LEMMA:
   cap_seconds: 600
   command:

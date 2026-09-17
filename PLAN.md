@@ -32,9 +32,9 @@ polynomial Keller pair with independently verified noninvertibility.
 | Shared signed face | first signed forms are `H_E^r,H_E^s` in the original ring | INDEPENDENT-PASS |
 | Normal-cofactor rigidity | literal stripping cannot preserve Keller | INDEPENDENT-PASS |
 | Conductor identities | explicit collision/conductor polynomial; degree one iff unit | INDEPENDENT-PASS |
-| Slope-one RNS sector | no polynomial Keller solution, arbitrary root multiplicity | INDEPENDENT-PASS |
-| All-rank canonical D-adic formula | exact reduced digits; highest canonical coefficient identified | INDEPENDENT-PASS |
-| Faber scalarity | every Faber coefficient of a polynomial Keller mate is scalar | INDEPENDENT-PASS |
+| Slope-one RNS sector | no polynomial Keller solution, arbitrary root multiplicity | INDEPENDENT-PASS; prior art not cleared - GGV arXiv:1605.09430 unread |
+| All-rank canonical D-adic formula | exact reduced digits; highest canonical coefficient identified | AUTHOR-PROOF |
+| Faber scalarity | every Faber coefficient of a polynomial Keller mate is scalar | AUTHOR-PROOF, and in TENSION with the carry-safe channel - see below |
 | Degree one => inverse | consumer gives all four identities | CONDITIONAL-REVIEWED |
 
 The terminal positive dependency remains
@@ -107,8 +107,15 @@ Faber coefficients are complex scalars, and every canonical D-adic digit of
 index `>=r` then vanishes automatically for arbitrary scalar Faber
 combinations.
 
-Therefore **high-channel algebra cannot force the high scalars to vanish**.
-The old task "extend the carry-safe channel" is retired. The live algebraic
+Therefore **high-channel algebra cannot force the high scalars to vanish**,
+and the old task "extend the carry-safe channel" is retired.
+
+**Unresolved tension, and the retirement rests on it.** `R20_CARRY_SAFE_CHANNEL`
+derives a NONTRIVIAL condition `deg_y J(D,E_{s-1}) < v` at channel `r+s-1`,
+which is itself an index `>= r`. Either the automatic vanishing makes that
+condition vacuous - in which case the carry-safe result line is superseded and
+must be marked - or the two statements concern different objects and the
+difference must be written down. Nothing on `main` resolves this. The live algebraic
 obstruction is now:
 
     low canonical digits C_0,...,C_(r-1)

@@ -209,3 +209,13 @@ Promote only two things from this list:
 
 Everything else is killed as a current mathematical route or deferred as
 infrastructure until it has a genuinely new producer.
+
+## Two refinements to the verdicts above
+
+- **C, finite-field counting.** Killed as a JC2 proof route, correctly. Retained
+  at zero cost inside the existing bounded counterexample lane, where it is a
+  cheap search rather than an argument.
+- **G, `Spec Z` degeneration.** Killed as posed because the positive-characteristic
+  classification and transfer theorem it needs is absent. Parked rather than
+  deleted: an absent theorem is not a bad idea, and the reopen condition is
+  exactly that theorem.

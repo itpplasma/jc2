@@ -738,6 +738,34 @@ nodes:
   - research/r20-residue-ab/check_residue_ab.py
   checker: research/r20-residue-ab/check_residue_ab.py
 
+- id: R20_CANONICAL_DADIC_ALLRANK
+  status: AUTHOR-PROOF
+  depends_on: [R20_CARRY_SAFE_CHANNEL]
+  statement: "The canonical D-adic digits are obtained by reducing every product before reading its channel; the highest canonical coefficient is identified at all ranks, with no spurious third carry."
+  result: "Removes the r=2 / v<=3 restriction of R20_CARRY_SAFE_CHANNEL at the level of the written argument."
+  boundary: "The dashboard table listed this as INDEPENDENT-PASS; the packet's own checker describes itself as a finite regression of symbolic all-index proofs, which supports AUTHOR-PROOF. Recorded at that level until a reviewer other than the author reconstructs the all-rank argument."
+  files:
+  - research/r20/approxroot-faber-terminal/01-canonical-d-adic-jacobian.md
+  - research/r20/approxroot-faber-terminal/verify_canonical_channels.py
+  checker: research/r20/approxroot-faber-terminal/verify_canonical_channels.py
+
+- id: R20_FABER_SCALARITY
+  status: AUTHOR-PROOF
+  depends_on: [R19_FABER_CHANNEL_EQUIVALENCE]
+  statement: "For a polynomial Keller mate every Faber coefficient is a complex scalar, and every canonical D-adic digit of index >= r then vanishes automatically for arbitrary scalar Faber combinations."
+  result: "If sustained, high-channel algebra cannot force the high scalars to vanish, and the whole high-channel direction is a dead end by a theorem rather than by exhaustion. The live obstruction moves to the low digits C_0..C_{r-1} with the literal RNS support."
+  boundary: "TENSION, unresolved: R20_CARRY_SAFE_CHANNEL derives a NONTRIVIAL condition deg_y J(D,E_{s-1}) < v at channel r+s-1, which is itself an index >= r. Either automatic vanishing makes that condition vacuous - in which case R20_CARRY_SAFE_CHANNEL's result line is superseded and must be marked - or the two statements concern different objects and the difference must be stated. No argument on main resolves this, and the strategic retirement of the high-channel route rests on it."
+  files:
+  - research/r20/approxroot-faber-terminal/verify_canonical_channels.py
+
+- id: R20_KELLER_CONNECTIVITY_DEAD
+  status: REFUTED
+  statement: "Connectivity of the Keller locus cannot separate invertible from non-invertible pairs. For F with F(0)=0 the family F_t(x,y) = t^{-1} F(tx,ty) has J(F_t) = J(F) identically, so it is Keller for every t, and F_0 is the linear part, which is invertible because the Jacobian is a nonzero constant."
+  result: "Verified symbolically. Any counterexample is therefore connected inside the degree-at-most-d Keller locus to a linear automorphism, so invertibility is not clopen there and the proposed argument cannot run."
+  boundary: "Precise scope: for t != 0 the family is conjugation by the scaling (x,y) -> (tx,ty), so it preserves both the exact degree and invertibility, and the top coefficient carries t^(d-1), vanishing only at t=0. The family therefore leaves the EXACT-degree stratum in the limit. It kills the degree-at-most-d formulation outright; on the exact-degree stratum it shows only that the natural degeneration exits the stratum, which is still enough to remove the idea from the board, since clopen-ness was the load-bearing half and nothing supplies it."
+  files:
+  - docs/unorthodox-ideas.md
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.
