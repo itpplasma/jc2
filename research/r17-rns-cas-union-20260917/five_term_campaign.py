@@ -141,14 +141,31 @@ def run(index, output, timeout):
 def reconcile_985(packet):
     counts = {}
     for tier in ("a", "b", "c"):
-        manifest = json.loads((packet / f"tier-{tier}" / "manifest.json").read_text())
+        tier_dir = packet / f"tier-{tier}"
+        manifest = json.loads((tier_dir / "manifest.json").read_text())
         assert manifest["tier"] == tier
-        case_dirs = list((packet / f"tier-{tier}").glob("case-*-p0"))
+        case_dirs = list(tier_dir.glob("case-*-p0"))
+        if not case_dirs and (tier_dir / "cases.tar.gz").is_file():
+            import tarfile
+            with tarfile.open(tier_dir / "cases.tar.gz") as archive:
+                members = {name for name in archive.getnames()
+                           if name.endswith("result.json")}
+                assert len(members) == len(manifest["cases"]), (tier, len(members))
+                statuses = set()
+                for item in manifest["cases"]:
+                    text = archive.extractfile(
+                        f"./case-{tier}{item['case']}-p0/result.json").read().decode()
+                    result = json.loads(text)
+                    assert result["input_sha256"] == item["input_sha256"]
+                    statuses.add(result["status"])
+            assert statuses == {"EXACT_ALL_CD_NO_MATE"}, (tier, statuses)
+            counts[tier] = len(manifest["cases"])
+            continue
         assert len(case_dirs) == len(manifest["cases"]), (tier, len(case_dirs))
         statuses = set()
         for item in manifest["cases"]:
             result = json.loads(
-                (packet / f"tier-{tier}" / f"case-{tier}{item['case']}-p0" / "result.json").read_text())
+                (tier_dir / f"case-{tier}{item['case']}-p0" / "result.json").read_text())
             assert result["input_sha256"] == item["input_sha256"]
             statuses.add(result["status"])
         assert statuses == {"EXACT_ALL_CD_NO_MATE"}, (tier, statuses)
