@@ -229,12 +229,67 @@ nodes:
 - id: RNS_RECTANGULAR_RESIDUAL
   status: OPEN
   depends_on: [R16_U5_STRUCTURAL_REDUCTION]
-  statement: For H=x^u*y^v with u,v>0 unequal and coprime r,s>1, decide whether H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa has a polynomial solution with U,V strictly inside the corresponding exponent rectangles.
+  statement: For H=x^u*y^v with u,v>0 unequal, 1<r<s coprime, and beta,kappa nonzero, decide whether H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa has a polynomial solution with U,V in the closed integer rectangles minus only their northeast corners.
   result: Exclusion would close the positive degree-divisibility route; one solution would produce a genuine nondivisible-degree Keller counterexample. All mixed terms and literal rectangular support conditions are retained.
   boundary: Finite parameter or support computations are not universal; the equation is the current arbitrary-parameter terminal target.
   files:
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/04-universal-existence.md
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/06-proof-or-falsifier.md
+
+- id: R17_RNS_NATIVE_COEFFICIENT_ATTACK
+  status: OPEN
+  statement: Attack the complete RNS equation with native coefficient rows, axis recurrences, primitive resonance kernels and exact fixed-P mate certificates.
+  boundary: No universal no-solution theorem or actual polynomial Keller counterexample is supplied at startup. The integrated U5/C0 reduction is consumed at its recorded scope.
+  files:
+  - research/r17-rns-terminal-solver-20260917/00-working-packet.md
+  - research/r17-rns-terminal-solver-20260917/06-terminal-verdict-and-handoff.md
+  - research/r17-rns-terminal-solver-20260917/scripts/rns_system.py
+
+- id: R17_RNS_NATIVE_REPLAY
+  status: EXACT-COMPUTATION-SCOPED
+  statement: The complete sparse coefficient compiler agrees with independent native differentiation, including rectangular edges, unit equations, primitive resonance kernels and fixed-P exact left-kernel certificates.
+  boundary: These are bounded checks of a complete compiler and explicit identities, not complete-sector exclusions or a universal RNS theorem.
+  files:
+  - research/r17-rns-terminal-solver-20260917/00-working-packet.md
+  - research/r17-rns-terminal-solver-20260917/01-resonance-and-axis-obstructions.md
+  - research/r17-rns-terminal-solver-20260917/scripts/rns_system.py
+  - research/r17-rns-terminal-solver-20260917/scripts/check_rns.py
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_rns.py
+
+- id: R17_RNS_SPARSE_COMPONENT_EXCLUSION
+  status: AUTHOR-PROOF
+  statement: For arbitrary RNS parameters, neither component can have at most two nonconstant lower monomials. The proof retains the torus-critical, signed-homogeneous and resonant-potential strata and gives an all-parameter exact certificate for P=x+H^r.
+  boundary: Three or more independent lower monomials and arbitrary mixed rows remain open. Independent mathematical review is required; no theorem about unrestricted RNS is claimed.
+  files:
+  - research/r17-rns-terminal-solver-20260917/02-unbounded-sparse-component-theorem.md
+  - research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py
+
+- id: R17_RNS_MATE_MODULES
+  status: EXACT-COMPUTATION-SCOPED
+  statement: Six three-lower-term P families have polynomial left-kernel certificates over Q[c], each independently verified against the complete prescribed Q rectangle and valid for every complex c.
+  boundary: These finite support families do not cover arbitrary RNS coefficients or integer parameters. The field is characteristic zero and no rank-drop value is divided out.
+  files:
+  - research/r17-rns-terminal-solver-20260917/03-symbolic-mate-experiments.md
+  - research/r17-rns-terminal-solver-20260917/04-cluster-certificates.md
+  - research/r17-rns-terminal-solver-20260917/scripts/mate_module.py
+  - research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py
+  - research/r17-rns-terminal-solver-20260917/results/mate-census.json
+  - research/r17-rns-terminal-solver-20260917/results/mate-certificates.json
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py
+
+- id: R17_RNS_THREE_TERM_COMPONENT_EXCLUSION
+  status: AUTHOR-PROOF
+  statement: For arbitrary RNS parameters, either component with at most three nonconstant lower monomials is excluded with unrestricted mate degree. A reduced torus eliminant produces a native critical point except for one repeated-factor family; that family satisfies the literal U2 source-line lemma.
+  boundary: The closed rectangles and all axis, zero-determinant and repeated-factor strata are retained. Scoped independent PASS is recorded, but only the controller on main may promote the author-proof label. Arbitrary components with four or more lower monomials remain OPEN; no universal RNS exclusion is claimed.
+  review: Independent reviewer Ohm reconstructed the frozen candidate and the literal U2 source-line lemma; PASS at that exact scope, no project promotion.
+  files:
+  - research/r17-rns-terminal-solver-20260917/05-three-lower-term-theorem.md
+  - research/r17-rns-terminal-solver-20260917/reviews/three-term-independent-review.md
+  - research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py
+  - research/r17-rns-terminal-solver-20260917/results/three-term-checks.json
+  - research/general-pq-carry-20260911/r15/u2-arbitrary-degree-fibre/continuation/02-arbitrary-mixed-subring-classification.md
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py
 
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
