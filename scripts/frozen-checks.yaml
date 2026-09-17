@@ -165,7 +165,7 @@ R17_RNS_MATE_MODULES:
     research/r17-rns-terminal-solver-20260917/scripts/run_mate_modules.sbatch: 443a2c1480452f944153153f92180e7eaf6cba3fb39a3a0676270558d686d2d8
   provenance: gate-run
   result: PASS
-  seconds: 2.04
+  seconds: 1.19
 R17_RNS_NATIVE_REPLAY:
   cap_seconds: 180
   command:
@@ -180,7 +180,7 @@ R17_RNS_NATIVE_REPLAY:
     research/r17-rns-terminal-solver-20260917/scripts/rns_system.py: 82710f4e9c47a3a4c44c9df53811975e062b02769d991b80434b414294d20b46
   provenance: gate-run
   result: PASS
-  seconds: 12.5
+  seconds: 7.94
 R17_RNS_SPARSE_COMPONENT_EXCLUSION:
   cap_seconds: 180
   command:
@@ -193,7 +193,7 @@ R17_RNS_SPARSE_COMPONENT_EXCLUSION:
     research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py: 027e763c2ec66c9ab8f697bf7ae7ce7fa4c15b6fa7f568404e1897e88683ed10
   provenance: gate-run
   result: PASS
-  seconds: 3.73
+  seconds: 2.06
 R17_RNS_THREE_TERM_COMPONENT_EXCLUSION:
   cap_seconds: 180
   command:
@@ -209,7 +209,7 @@ R17_RNS_THREE_TERM_COMPONENT_EXCLUSION:
     research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py: 3a0b8cd293847ff410372772b6a77a736b4279273ac569d4a31cd205b3877ec1
   provenance: gate-run
   result: PASS
-  seconds: 2.94
+  seconds: 1.85
 direct-all-polar-effective-root:
   cap_seconds: 300
   command:
