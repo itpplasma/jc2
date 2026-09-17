@@ -89,7 +89,7 @@ The radial first coefficient forces the ordinary leading form to have at most tw
 
     H^(r-1) J(H, rV-beta*s*H^(s-r)U) + J(U,V) = kappa,
 
-with U,V strictly inside their literal exponent rectangles. This RNS equation is OPEN: proving it has no polynomial solutions closes the positive route, while one solution gives a genuine nondivisible-degree JC2 counterexample. The nonlinear mixed bracket and all rectangular support conditions are part of the target.
+with U,V in their closed integer rectangles minus only the northeast corners; all edge and axis terms remain. Here `1<r<s`, `gcd(r,s)=1` and `beta,kappa!=0`. This RNS equation is OPEN: proving it has no polynomial solutions closes the positive route, while one solution gives a genuine nondivisible-degree JC2 counterexample. The nonlinear mixed bracket and all rectangular support conditions are part of the target.
 
 R16-C0 also independently passed the square-free marked-ramification `(2,3)` theorem: for `B_T=C[q,w,r]/(q^2r-T(w))`, a constant-bracket pair of maximal weights `(2,3)` forces `deg(T)<=2`. The original two-root surface survives this theorem and remains open.
 
@@ -111,6 +111,11 @@ The complete marked H6/U1 -> H9 -> H10 route remains an available fallback and i
 
 Owner: chris (controller), review and integration of returned worker packets.
 Status (chris, 17 Sep 07:38): audit the U5/C0 RNS reduction, replay its exact controls, and prepare the complete coefficient-system packet and ranked terminal strategy; expected end: after independent coefficient checks and the preparation gate.
+
+Owner: R17-RNS, `worker/r17-rns-terminal-solver-20260917`.
+Status (R17-RNS, 17 Sep 08:52): resumed toward the terminal target and reconciled controller status b895864b; adjacent R17 packets do not supply closure. Next step: complete native top-edge/first-row elimination, retaining every root-multiplicity kernel and testing its U2 divisibility consequence. Union Alpha owns the separate sparse-support CAS campaign below. The reviewed sparse exclusion and six cluster certificates remain valid at their stated scopes; full RNS remains OPEN.
+
+R17 packet: `research/r17-rns-terminal-solver-20260917/`. The resonant identity `pi_0(E(U)*V)=0` retains the primitive kernel. A single axis strip is generically surjective even within its transverse degree caps, and `U=x,V=y` passes the entire Hamiltonian cokernel test while failing the prescribed-W equation. These are exact controls on proposed closing mechanisms. Notes 02/05 exclude sparse components by native critical points, signed weights, explicit denominator removal and the literal U2 source-line lemma. The three-term proof retains a noncritical repeated-factor exception and all zero strata; no universal exclusion is inferred from finite computations.
 
 Owner: chris / Union Alpha, `worker/r17-rns-cas-union-20260917`, exact sparse-support CAS campaign.
 Status (chris / Union Alpha, 17 Sep 08:45): enumerate all three-lower-term support pairs for (u,v;r,s)=(1,2;2,3), retain edge/axis terms and coefficient saturation, then certify survivors with independent exact CAS; inspect acluster/scluster and submit bounded useful follow-ups. Finite support results are not unrestricted RNS.

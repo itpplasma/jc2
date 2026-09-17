@@ -1,0 +1,3 @@
+# Exact CAS transcripts and scheduler logs are research evidence, not build output.
+!results/cluster/*.out
+!results/cluster/task-*/singular.out
