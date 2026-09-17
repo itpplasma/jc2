@@ -102,9 +102,9 @@ def native_bounds() -> None:
                 for i in range(r*u+1):
                     for k in range(r*v+1):
                         j=r*delta+i-2*k
-                        if 0<=j<delta:
+                        if 0<=j<2*delta:
                             byrow.setdefault(j,[]).append(i-k)
-                for j in range(delta):
+                for j in range(2*delta):
                     predicted=(r*(d-v)+(j+1)//2,r*(u-v)+j//2)
                     check(f'row_interval_{u}_{v}_{r}_{j}',
                           (min(byrow[j]),max(byrow[j]))==predicted)
@@ -150,9 +150,23 @@ def globalization_models() -> None:
     eq('inverse_y_native_identity',(t**2*z).subs({t:1/(x*y),z:x*x*y}),1/y)
     check('extended_root_control_P_polynomial',S.denom(P)==1)
 
+def regularity_boundary() -> None:
+    # All r roots split at order delta=4. The first centered defect is t^8.
+    C=(z-1)/z**2
+    for r in [2,3,4,5]:
+        F=C**r+t**8*C**(r-2)
+        out=root_symbolic(F,C,r,9)
+        for j in range(1,8):
+            eq(f'centered_regularity_r{r}_j{j}',out[j],0)
+        eq(f'first_finite_root_pole_at_2delta_r{r}',out[8],1/(r*C))
+        check(f'finite_root_pole_genuine_r{r}',S.denom(S.cancel(out[8])).subs(z,1)==0)
+        coeff=[Fraction(S.expand(F).coeff(t,j).subs(z,2)) for j in range(9)]
+        oracle=root_oracle(coeff,Fraction(C.subs(z,2)),r)
+        check(f'extended_independent_oracle_r{r}',oracle==[Fraction(q.subs(z,2)) for q in out])
+
 def main() -> int:
     try:
-        geometry(); rows(); native_bounds(); globalization_models()
+        geometry(); rows(); native_bounds(); globalization_models(); regularity_boundary()
     except Exception as exc:
         checks.append({'name':'checker_exception','pass':False,'detail':repr(exc)})
     failed=[c for c in checks if not c['pass']]

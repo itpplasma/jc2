@@ -1,9 +1,9 @@
 # R24 hostile review of the pinned R23 inputs
 
 17 September 2026. Base: `23017138b9b7b71a880e78a8e00c6c78bdd06359`.
-Terminal verdict: **OPEN**. This is a fresh reconstruction of the three specified R23 arguments, not a claim that a checker proves them. New R24 consequences remain **AUTHOR-PROOF**.
+Terminal verdict: **OPEN**. This is a fresh reconstruction of the three specified R23 arguments, not a claim that a checker proves them. The derivations are independent of the producer calculations, but this conversation does not supply a distinct outside reviewer. Accordingly the repository evidence status remains **AUTHOR-PROOF**; the PASS verdicts below are scoped in-session reconstruction verdicts, not author-versus-reviewer promotion. New R24 consequences also remain **AUTHOR-PROOF**.
 
-## A. Simple-cluster divisibility: scoped INDEPENDENT-PASS
+## A. Simple-cluster divisibility: scoped reconstruction PASS
 
 Work over K=C(p). The reviewed finite-limit/Chau input says that at a simple nonzero face root there are r distinct target conjugates, all source indices one. Write the source roots z_i=alpha+a_i t+O(t^2). Direct differentiation in the actual toric chart gives
 
@@ -18,7 +18,7 @@ For even u=2d and a maximal-span squarefree face, C=z^(d-v)f(z), deg f=d, f(0)!=
 
 No repeated-root extension or later-row vanishing is promoted.
 
-## B. Pre-parameter nonsplitting: scoped INDEPENDENT-PASS
+## B. Pre-parameter nonsplitting: scoped reconstruction PASS
 
 Use the complete discretely valued field K((t)), with K=C(p). A branch in a degree-k factor generates an extension of degree at most k. Its residue field has degree at most k over K (the valuation degree inequality suffices). The finite value of polynomial Q lies in that residue field. This is the missing explicit justification for the coefficient/residue-field sentence in the R23 proof; one need not assume that a whole Puiseux series has a preassigned constant coefficient field.
 
@@ -26,7 +26,7 @@ Assume inductively that all roots have the same complex prefix up to the next or
 
 This argument uses the already reviewed target-degree conclusion; it does not prove that conclusion from local geometry. It does not identify source ramification with target degree, and it makes no assertion about repeated face roots.
 
-## C. Low rows: scoped INDEPENDENT-PASS
+## C. Low rows: scoped reconstruction PASS
 
 With p1=0 and delta>=3, the row-1 equation has a nonzero regular solution only if s-1/delta is an integer, which it is not. Thus q1=0. With D2=r q2-s beta C^(s-r)p2, row 2 is
 
