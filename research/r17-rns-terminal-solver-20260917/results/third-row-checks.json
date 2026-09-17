@@ -1,10 +1,10 @@
 {
   "status": "PASS",
   "terminal_verdict": "OPEN",
-  "scope": "native third-row identities, repeated-root valuation calibration, endpoint monomial controls; symbolic all-j proof is in notes 09-10",
+  "scope": "native third-row identities, repeated-root valuation/global-root calibration, endpoint monomial controls; symbolic all-j proof is in notes 09-10",
   "python": "3.13.5",
   "sympy": "1.14.0",
-  "assertions_total": 663,
+  "assertions_total": 747,
   "assertions": {
     "second_row_correct_offshell": 5,
     "third_row_native": 5,
@@ -13,6 +13,10 @@
     "hostile_R1_zero": 1,
     "hostile_T2_zero": 1,
     "hostile_T3_exact_pole": 1,
+    "global_repeated_q2_polynomial": 21,
+    "global_repeated_first_three_native_rows": 21,
+    "global_repeated_fourth_row_obstruction": 21,
+    "global_repeated_T3_has_pole": 21,
     "p1p2_above_cubic": 140,
     "T2_channel_above_cubic": 140,
     "R1_channel_above_cubic": 140,
@@ -27,6 +31,13 @@
     [3, 2, 5],
     [1, 3, 4]
   ],
+  "global_repeated_family": {
+    "u": [1, 2, 3],
+    "multiplicity_m": [2, 3, 4, 5, 6, 7, 8],
+    "a": "(y^2+1)^m",
+    "p1": "(y^2+1)^ceil(m/2)",
+    "result": "rows E0,E1,E2 vanish exactly; E3 is nonzero and T3 has a finite pole"
+  },
   "hostile_control": {
     "u": 2,
     "r": 2,
