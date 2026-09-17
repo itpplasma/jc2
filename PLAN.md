@@ -2,9 +2,9 @@
 
 18 September 2026. **OPEN.** Work directly on `main`. No polynomial inverse and no genuine plane Keller counterexample has been obtained.
 
-This dashboard supersedes the R25 `g=36` source-passport plan. The reason is a newly audited external development: both Laurent/Newton systems left by GGHV for degree pair `(72,108)` now have exact characteristic-zero exclusion certificates, and an independent public audit has replayed the certificates and checked the main loss mechanisms. This is strong external evidence, but it is **not** `PROVED HERE`; the reduction still depends on correctness/exhaustiveness of GGHV Proposition 4.3.
+The primary frontier is no longer the R25 `g=36` source-passport campaign. Two changes drive the reset: the degree pair `(72,108)` now has exact external exclusion certificates with an independent replay/audit, and the first source-level crosswalk for the next `(75,125)` Family-F2 frontier has now been derived directly from the literal toric Keller equation.
 
-## Terminal contract
+## Terminal contract and evidence boundary
 
 For arbitrary `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, either produce polynomial `A,B` with
 
@@ -12,83 +12,46 @@ For arbitrary `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, either produce polynomi
 A(P,Q)=x, B(P,Q)=y, P(A,B)=U, Q(A,B)=V,
 ```
 
-or produce an explicit characteristic-zero polynomial Keller counterexample with an independently checkable noninvertibility certificate.
+or an explicit characteristic-zero polynomial Keller counterexample with an independently checkable noninvertibility certificate.
 
-Everything else is progress on an OPEN problem.
-
-## Evidence boundary
-
-Keep these classes separate:
-
-- `PROVED HERE`: repository proof + frozen checker/oracle + independent review;
-- `QUOTED-CHECKED`: imported primary-source theorem statement;
-- `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`: exact outside artifact with a separate outside replay/audit;
-- `AUTHOR-PROOF`: new repository mathematics awaiting hostile review;
-- `CONDITIONAL`: implication whose named hypothesis has not been promoted;
-- `OPEN`: unresolved producer.
-
-No fixed-degree certificate is an unrestricted proof of JC2. No normalized carrier witness may replace an actual source-support theorem.
-
-## Canonical chain now
-
-```text
-minimal counterexample
- -> literal RNS / complete-chain constraints
- -> published sub-125 census
- -> (72,108) final sub-125 row
- -> two GGHV Proposition 4.3 Laurent/Newton systems
- -> 2026 exact external exclusions                    [EXTERNAL, AUDITED]
- -> conditional max degree >=125
- -> first degree-125 F2 row (75,125), ratio (3,5)
- -> ACTUAL STANDARD PAIR -> LITERAL SOURCE/CARRIER ATTACHMENT   [PRIMARY OPEN]
- -> exact source-band / K5-K7 obstruction or exact refusal theorem
- -> degree-one descent OR constructive exact survivor
-```
+Keep evidence grades separate: `PROVED HERE`, `QUOTED-CHECKED`, `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`, `AUTHOR-PROOF`, `CONDITIONAL`, `OPEN`. A fixed-degree certificate is never unrestricted JC2, and a normalized carrier witness is never an actual source-support theorem.
 
 Primary graph: `docs/proof-graph-r26.yaml`.
-Primary note: `research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md`.
-Arithmetic regression: `research/r26-degree125-frontier/check_frontier_reset.py`.
-
-## What changed: `(72,108)` is no longer the best live target
-
-The old import `GGHV22-125` recorded only:
+Primary notes:
 
 ```text
-max(deg P,deg Q) <125
- => all pairs excluded except (72,108) and reversal.
+research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md
+research/r26-degree125-frontier/01-f2-toric-recurrence-crosswalk.md
 ```
 
-The primary GGHV paper is more specific. Its two degree-108 rows are the `(8,28)` and `(9,27)` standard-pair cases; it discards `(9,27)` and Proposition 4.3 reduces the remaining `(8,28)` case to exactly two Laurent/Newton configurations.
-
-A 2026 exact-certificate artifact excludes both transcribed systems. A separate public adjudication reports a different-platform full replay, independent reconstruction of the first block, independent direct replay of the hard and unit certificates, a transcription check against GGHV, and explicit checks of normalization/case/division/layer loss modes.
-
-Repository status of this implication:
+Exact arithmetic/symbolic regressions:
 
 ```text
-GGHV Prop. 4.3 exhaustiveness                 QUOTED-CHECKED / external dependency
-both transcribed systems impossible          EXTERNAL-EXACT-INDEPENDENTLY-AUDITED
-therefore degree (72,108) impossible          CONDITIONAL on the GGHV reduction
+research/r26-degree125-frontier/check_frontier_reset.py
+research/r26-degree125-frontier/check_f2_first_resonance_crosswalk.py
 ```
 
-Do not call this `PROVED HERE`. But do not spend the primary frontier budget rebuilding `g=36` source trees while this much stronger exact exclusion exists.
+## Conditional degree reset: `(72,108)`
 
-## Consequence inside the standing R25 `(r,s)=(2,3)` sector
+GGHV 2022 leaves one sub-125 degree pair, `(72,108)` up to reversal. More precisely, its two degree-108 standard-pair rows are `(8,28)` and `(9,27)`; the paper discards `(9,27)` and reduces the remaining `(8,28)` case in Proposition 4.3 to two explicit Laurent/Newton systems.
 
-There
+A 2026 exact-certificate artifact excludes both transcribed systems. A separate public adjudication reports a different-platform replay, independent first-block reconstruction, independent replay of the hard and unit identities, transcription checks, and explicit audits of normalization/case/division/layer loss modes.
+
+Repository status:
 
 ```text
-deg P=2g, deg Q=3g, g=u+v.
+GGHV reduction / Prop. 4.3             QUOTED-CHECKED external input
+both transcribed systems impossible    EXTERNAL-EXACT-INDEPENDENTLY-AUDITED
+degree (72,108) impossible             CONDITIONAL on GGHV exhaustiveness
 ```
 
-So `g=36` is precisely `(72,108)`. Under the audited external chain, all five old R25 packets
+Do not promote this to `PROVED HERE` until this repository performs its own frozen replay/review. But do not spend the primary mathematical budget rebuilding `g=36` source trees while the stronger exact exclusion exists.
 
-```text
-(8,28), (10,26), (12,24), (14,22), (16,20)
-```
+## `(r,s)=(2,3)` fallback after the reset
 
-are retired as the first live target. R25 notes 23-24 remain source-degree controls.
+In the standing R25 sector `deg P=2g`, `deg Q=3g`, `g=u+v`; hence `g=36` is exactly `(72,108)`. Under the audited external chain, all five old R25 `g=36` packets become controls.
 
-The next `(2,3)` gcd is `g=42`, with exact packets
+The next sector gcd is `g=42`, with packets
 
 | `(u,v)` | `e=2v-u-1` | `mu` range |
 |---|---:|---:|
@@ -99,17 +62,17 @@ The next `(2,3)` gcd is `g=42`, with exact packets
 | `(18,24)` | 29 | `58..116` |
 | `(20,22)` | 23 | `46..116` |
 
-For `(10,32,53)`, `mu=114,115,116` forces exactly one other multiplier-one cubic and `A_inf=117`. At `mu=116` the unique generic-infinity packet is
+For `(10,32,53)`, `mu=114,115,116` forces one other multiplier-one cubic and `A_inf=117`; at `mu=116` the unique generic-infinity packet is
 
 ```text
 (e_inf,f_inf,a_inf,k_inf)=(116,1,117,118).
 ```
 
-This is the **sector-specific fallback**, not the globally first fixed-degree frontier.
+This remains the sector-specific fallback, not the globally first fixed-degree target.
 
-## Global first fixed-degree frontier: `(75,125)` Family F2
+## Global degree-125 frontier: Family F2
 
-Conditional on the published complete-chain classification and the audited `(72,108)` closure, the first maximum-degree-125 row is
+Conditional on the complete-chain classification plus the audited `(72,108)` closure, the first maximum-degree-125 row is
 
 ```text
 (deg P,deg Q)=(75,125),
@@ -119,101 +82,133 @@ Family F2, j=1,
 A0=(5,20),
 ```
 
-up to pair/order conventions.
+up to pair/order conventions. Public work on this case remains OPEN and explicitly identifies the actual-standard-pair-to-source/carrier attachment as a principal gap.
 
-Current public work does **not** exclude this case. Its most important boundary is exactly the type of theorem this repository has been developing: an actual standardized F2 pair has not been connected by a proved coefficient/support map to the normalized carrier model used by the strongest local root-jet obstructions.
+## New banked theorem: exact F2 toric recurrence
 
-A separate source-band calculation reports that the literal `(75,125)` bracket already reproduces the common-power staircase through the first resonance and that later polynomial-source bands remove some K5 strata. The surviving problem is not a raw 198-variable solve; it is a typed source/support attachment plus a finite Hermite/cokernel continuation.
-
-## Primary producer: actual F2 source attachment
-
-### Exact next action
-
-Build one frozen source packet for the degree-`(75,125)` F2 row directly from the primary complete-chain source. It must contain:
-
-1. every coordinate change from the actual Keller pair to the F2 standard pair;
-2. exact Newton supports and coefficient guards at `A0=(5,20)`;
-3. the literal toric/source variable and the first five bracket rows;
-4. the first resonance kernel/quotient, without selecting a noncanonical shear coordinate;
-5. an explicit dictionary to RNS/common-prefix notation only where proved.
-
-Then compare that packet with R23/R24:
+For the F2 edge
 
 ```text
-pre-parameter nonsplitting
- + global common-prefix divisibility
- + original-ring polynomial/native support
+w=x y^5,
+t=y,
+x=w t^-5,
 ```
 
-and with the exact F2 source-band K5/K7 conditions.
+define
+
+```text
+p=t^15 P,
+q=t^25 Q.
+```
+
+Then `det d(x,y)/d(t,w)=-t^-5`, so the literal Keller equation is exactly
+
+```text
+E_k = sum_{i+j=k}[(i-15)p_i q_j' + (25-j)p_i' q_j],
+E_k=0 for k<36,
+E_36=-kappa.
+```
+
+Thus the first nonzero Keller endpoint is row `36` for structural reasons, not a carrier convention.
+
+With leading edge
+
+```text
+p_0=lambda_P R^3,
+q_0=lambda_Q R^5,
+deg R=4,
+```
+
+the common-power particular is the binomial law
+
+```text
+PH^5=QH^3.
+```
+
+Its first bands include
+
+```text
+Q24=(5/3)(lambda_Q/lambda_P) R^2 P14,
+
+Q23=5 lambda_Q(3 lambda_P R^3 P13+P14^2)
+    /(9 lambda_P^2 R),
+```
+
+so the first nontrivial source-polynomiality condition is exactly
+
+```text
+R | P14^2.
+```
+
+After subtracting a common-power particular, a depth-`d` homogeneous Q residual `h` obeys
+
+```text
+5 R h'-(25-d)R' h=0,
+h=c R^((25-d)/5).
+```
+
+There is no nonzero polynomial mode for `d=1,2,3,4`; the first resonance is exactly
+
+```text
+d=5: h=c R^4.
+```
+
+This identifies the independently observed first-resonance kernel `span(R^4)` directly from the source Keller equation.
+
+The corrected native support also shifts at depth five. With
+
+```text
+a_5=P10/(lambda_P w R^3),
+Q20=lambda_Q w R^5 b_5,
+```
+
+the resonance contribution is
+
+```text
+Q20(tau_1)-Q20(0)
+ = -tau_1 lambda_Q^2 R^4/(3 lambda_P^2),
+```
+
+which is polynomial. Therefore the resonance scalar is **not** killed by a `w=0` pole; the invariant datum is the quotient modulo `span(R^4)`. The exact checker passes 15/15 symbolic identities in the scoped replay. This theorem is `AUTHOR-PROOF`, not yet independently reviewed.
+
+## What remains genuinely open in the F2 attachment
+
+The recurrence itself and the location of the first resonance are no longer gaps. The load-bearing obligations are now:
+
+1. import the primary F2 `j=1` standardization and every legal coordinate change exactly;
+2. prove that an actual standardized `(75,125)` Keller pair has the literal depth-`1..5` support dictionary consumed by the recurrence;
+3. prove the original-ring divisibility/polynomiality at depths `2..4` (`R|P14^2` and the K3/K4 successors), rather than assuming rational carrier formulas are polynomial;
+4. carry the depth-five quotient class modulo `R^4`, not a chosen shear representative, into the later K5/K7 Hermite conditions;
+5. identify the first later condition invariant under every legal standardization move.
 
 ### Success criterion
 
-A useful result is one of:
+A useful next result is one of:
 
-- a proved coefficient/support attachment, allowing an existing exact F2 obstruction to consume an **actual** standardized Keller survivor;
-- a typed refusal theorem locating the first missing source coefficient/support condition and turning it into a new global constraint;
-- a consistent full source reconstruction, which becomes an exact constructive counterexample lane.
+- a proved support/divisibility attachment, allowing existing exact F2 K5/K7 obstructions to consume an **actual** standardized Keller survivor;
+- a typed refusal theorem identifying the first missing source coefficient/support condition and turning it into a new global constraint;
+- a consistent full source reconstruction, promoted to an exact constructive counterexample lane.
 
 A carrier-only contradiction is not success.
 
-## Banked repository assets to reuse
+## Assets and controls
 
-R23/R24 already provide the methodological core needed for this adapter:
+Reuse R23/R24 methods: rootwise nonsplitting, global divisibility, original-ring native support, and strict separation of formal recentering from legal polynomial moves. Reuse R17's compiler/mixed rows only after the F2 support packet is fixed. R25 collision/conductor/monodromy/infinity work remains a control and `(2,3)` fallback; it does not transfer automatically to `(3,5)`.
 
-- distinguish local Newton common prefixes from legal polynomial source moves;
-- globalize rootwise divisibility using literal native support;
-- retain resonant kernels instead of normalizing them away;
-- keep original-ring polynomiality separate from Laurent/formal solvability;
-- use exact finite row identities only at the scope their leading-form bound justifies.
-
-R17 supplies the native compiler, mixed-row equations, sparse controls, and exact left-kernel certificates. Reuse those only after the F2 source packet determines the relevant support.
-
-R25 source-degree, collision, conductor, monodromy and infinity packets remain useful controls, especially for the `(2,3)` fallback; they are not automatically transferable to `(3,5)`.
+Do not repeat: `g=36` decorated source trees as primary work; raw full `St(75,125)`/high-memory Gröbner before the F2 attachment; target-only node counting; pair-only source trees; finite-flat rank surplus; pure permutation closure; unsupported cyclic-kernel generation; selected-component Kummer extraction; Heitmann 2.25 as a proved theorem; or any claim that the corrected depth-five resonance scalar vanishes by polynomiality.
 
 ## Branch audit
 
-Current remote refs have no new mathematical work to merge:
-
-- all four R22 worker tips are strict ancestors of `main`;
-- `worker/r16-c0-terminal-referee-20260916` has one old checkpoint commit diverged from a pre-R24 base and is more than one hundred commits behind current `main`; its mathematical evidence was already consumed, while its dashboard files are stale.
-
-Do not manufacture a merge commit for those refs.
-
-## Controlled or dead routes not to repeat
-
-- `g=36` decorated source trees as primary work, unless specifically auditing the external `(72,108)` exclusion;
-- the old `g=9` and `mu=6` live-survivor stories;
-- pair-only `(a,k)` source trees;
-- target-only node/Bezout/conductor counting;
-- local finite-flat rank surplus;
-- finite isolated-node unit jets;
-- pure permutation closure;
-- selected-component Kummer-root extraction;
-- unsupported generation of an infinite-cyclic kernel by a few deck conjugates;
-- Heitmann 2.25 as a proved theorem;
-- raw high-memory Gröbner or full `St(75,125)` before the F2 reduction/source adapter;
-- importing any normalized F2 carrier statement as if its actual-pair attachment were already proved.
+All four R22 worker tips remain strict ancestors of `main`. The R16 controller has one stale pre-R24 checkpoint commit ahead of its old merge base and is over one hundred commits behind current `main`; its mathematical evidence was already consumed. No worker contains a new mathematical delta worth merging.
 
 ## Ranked tactics
 
-1. **Primary:** reconstruct and type-check the F2 `j=1` actual-source packet and first-resonance crosswalk.
-2. **Then:** consume the exact K5/K7 source-band obstruction only on attached strata; recompile the finite surviving Hermite conditions.
-3. **Parallel hostile review:** audit the GGHV Proposition 4.3 exhaustiveness / external `(72,108)` certificate chain sufficiently to decide whether the conditional degree-125 reset can be promoted inside this repository.
-4. **Fallback:** continue the `(2,3)`, `g=42`, `(10,32,53)` packet from its exact `mu=116` infinity passport if the F2 attachment stalls.
-5. **Constructive symmetry:** every surviving exact packet is reconstructed rather than dismissed; exact success is tested both for Keller identity and noninvertibility.
+1. **Primary:** freeze the primary F2 `j=1` actual-source/support packet and prove the depth-`1..5` support dictionary under the legal standardization.
+2. **Next:** attack `R|P14^2` and the K3/K4 polynomiality successors with R23/R24 original-ring divisibility methods.
+3. **Then:** transport the depth-five quotient modulo `R^4` into the corrected K5/K7 Hermite system and consume only invariant conditions.
+4. **Parallel review:** independently replay/audit the `(72,108)` exact certificate chain enough to decide whether to promote the conditional degree-125 reset inside this repository.
+5. **Fallback:** continue the `(2,3)`, `g=42`, `(10,32,53)` packet from `(116,1,117,118)` only if the global F2 attachment stalls.
 
 ## Stop condition
 
-Stop only for:
-
-```text
-PROOF:
-A(P,Q)=x, B(P,Q)=y, P(A,B)=U, Q(A,B)=V
-with A,B polynomial and every implication justified;
-
-COUNTEREXAMPLE:
-explicit P,Q over characteristic zero,
-J(P,Q)=constant nonzero exactly,
-and rigorous independently checkable noninvertibility.
-```
+Stop only for an explicit polynomial inverse with all four identities, or an explicit characteristic-zero Keller pair with exact nonzero Jacobian and rigorous independently checkable noninvertibility.
