@@ -36,7 +36,13 @@ These are inherited background, not repository novelty.
 4. S. S. Abhyankar and T.-T. Moh, *Embeddings of the line in the plane*,
    J. Reine Angew. Math. 276 (1975), 148–166.
 5. T.-T. Moh, *On approximate roots of a polynomial*, J. Reine Angew. Math.
-   311/312 (1979/80), 540–550.
+   278/279 (1975), 301–306, DOI 10.1515/crll.1975.278-279.301.  (Corrected
+   17 September 2026: this entry previously read "311/312 (1979/80), 540–550",
+   which does not resolve.  See `docs/literature.md`.)  Companion papers:
+   *On the concept of approximate roots for algebra*, J. Algebra 65 (1980)
+   347–360, DOI 10.1016/0021-8693(80)90224-0; *On two fundamental theorems for
+   the concept of approximate roots*, J. Math. Soc. Japan 34 (1982) 637–652,
+   DOI 10.2969/jmsj/03440637.
 6. P. Russell, *Good and bad field generators*, J. Math. Kyoto Univ. 17
    (1977), 319–331; and related approximate-root work.
 7. T.-T. Moh, *On the Jacobian conjecture and the configurations of roots*,
@@ -56,9 +62,11 @@ These are inherited background, not repository novelty.
     (1990), 35–72, DOI 10.1016/0022-4049(90)90005-3.  Contains the classical
     `gcd(deg f,deg g) >= 16` lower bound and an exact-differential
     reformulation on the generic curve.
-12. C. C.-A. Cheng, S. S.-S. Wang, *Newton polygons of Jacobian pairs*,
+12. J. Lang, *Newton polygons of Jacobian pairs*,
     J. Pure Appl. Algebra 72 (1991), 39–51,
-    DOI 10.1016/0022-4049(91)90128-O.  Directly adjacent to the repository’s
+    DOI 10.1016/0022-4049(91)90128-O.  (Corrected 17 September 2026: this
+    entry previously named Cheng–Wang; Crossref resolves the DOI to Lang.
+    See `docs/literature.md`.)  Directly adjacent to the repository’s
     weighted-face / signed-strip / Newton-edge language.
 
 ## 2. Newton polygons, boundary charts, valuations at infinity
@@ -406,7 +414,7 @@ Public, not automatically peer-reviewed, but worth monitoring for overlap:
 |---|---|---|
 | approximate roots / Tschirnhausen / root configurations | Abhyankar–Moh; Moh; Biggers–Moh–Fried | inherited |
 | standard pairs, B=16 dichotomy, GGV corners | GGV 2017 | quoted-checked external input |
-| Newton/signed-strip/corner faces | Cheng–Wang; Oka; GGV; 2026 lower-side paper | inherited framework + project-specific sharpening |
+| Newton/signed-strip/corner faces | Lang; Oka; GGV; 2026 lower-side paper | inherited framework + project-specific sharpening |
 | adapted/cyclic Newton–Puiseux chart | Żołądek 2008; Oka; valuation literature | very close prior mechanism; exact marked chart project-specific |
 | fractional powers / positive parts / root projection | Magnus 1954/55; Magnus Revisited I–IV | very close prior mechanism; exact finite marked projection not matched |
 | residue/ODE collapse | Magnus; Stein; Żołądek; Alcázar–Hermoso | close prior mechanism; JC-specific marked coupling may be new |

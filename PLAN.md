@@ -1,131 +1,230 @@
-# JC2 endgame dashboard — R16 consolidated
+# JC2 dashboard
 
-Updated 17 September 2026 after history-preserving integration of all fetched worker packets through R16. The unrestricted two-dimensional Jacobian Conjecture over C is **OPEN**. No exact polynomial plane Keller counterexample has been produced. Presence on `main` preserves provenance and does not promote AUTHOR-PROOF claims beyond their reviewed scope.
+The unrestricted two-dimensional Jacobian Conjecture over C is **OPEN**. No
+polynomial plane Keller counterexample exists either. Nothing on `main` is a
+proof of JC2; presence of a note promotes nothing.
+
+This file is the only live dashboard. It is rewritten, never appended to: at
+most one status line per lane in flight, and an ended chunk leaves none.
+History belongs to git, to `docs/route-ledger.md` and to the packets.
+
+## Orientation
+
+1. **This file** - what is proved, what is open, what to do next.
+2. `docs/route-ledger.md` - every route already tried, the control that killed
+   each dead one, and the standing hostile controls a new argument must
+   survive. Reopening a retired route means rerunning its control first.
+3. `docs/literature.md` - DOI-verified bibliography, what each work does *not*
+   give, the open applicability questions, the prior-art collisions paid for.
+4. `docs/proof-graph.yaml` - dependency graph, node statuses, and the
+   authoritative `blocked_inferences` list.
+5. `AGENTS.md` - the working contract; `docs/target.md` - the terminal contract.
+6. `docs/critical-review-20260917.md` - the current critical assessment: what to
+   reopen, what is futile, what was never tried, and the working ansatz.
 
 ## Terminal target
 
-For every `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, prove that `(P,Q)` is a polynomial automorphism and construct polynomial `A(U,V),B(U,V)` with
+For every `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, prove `(P,Q)` is a
+polynomial automorphism and construct `A,B in C[U,V]` with
 
-    A(P,Q)=x,  B(P,Q)=y,
-    P(A,B)=U,  Q(A,B)=V.
+    A(P,Q)=x,  B(P,Q)=y,  P(A,B)=U,  Q(A,B)=V.
 
-The alternative terminal outcome is an explicit characteristic-zero polynomial Keller pair with an independently verified collision or generic degree greater than one.
+The alternative outcome is an explicit characteristic-zero polynomial Keller
+pair with an independently verified collision or generic degree above one.
 
-## Integrated provenance
+## What is proved, and at what scope
 
-`main` now materializes the complete reviewed R14/R15 packets, the R16 producer and referee packets, the one-shot continuations, and the exact cluster archives. Exact heads and scope are recorded in the packet notes and the compact dependency graph is `docs/proof-graph.yaml`. The conflicting X1 branches remain distinguishable in their separate theory and compute directories. Chat-only results that could not push are preserved in `r15/chat-recovery/README.md`.
+| Result | Scope | Status |
+|---|---|---|
+| U1 quadratic classification | every Keller pair with `P=A(x)y^2+B(x)y+C(x)`; `A` constant, `B^2-4AC` linear, all mates classified, all four inverse identities; unrestricted mate degree | AUTHOR-PROOF |
+| U2 cubic classification | every `deg_y(P)=3` Keller pair is an automorphism; unrestricted mate degree | AUTHOR-PROOF |
+| U5/C0 reduction to RNS | a degree-minimal nontriangular nondivisible hypothetical counterexample reduces by legal moves to the RNS equation below | INDEPENDENT-PASS |
+| All-row RNS recurrence | `L_j=u a T_j'-(su-j)a'T_j=0` for `1<=j<N`, endpoint `r a^(r-1)L_N=kappa`; arbitrary coprime `r,s` | INDEPENDENT-PASS |
+| Half-divisibility | `a^r \| p_1^2` at every root; for `r=2`, `a \| p_1` | INDEPENDENT-PASS |
+| Constant-row classifier, two-edge coupling | endpoint ODE forces simple zeros and, using both edges, a monomial short edge | INDEPENDENT-PASS |
+| Shared signed face | first signed forms are `H_E^r`, `H_E^s` in the original ring (principle classical, Lang 1991; native adapter proved here) | INDEPENDENT-PASS |
+| Normal-cofactor rigidity | `J(U,V)` and `J(U+H^r,V+H^s)` are never both nonzero constants, so `J(U,V)` is always nonconstant | INDEPENDENT-PASS |
+| Conductor identities | `Cnd(B,A)=H A`, `H=Res_z(DP,DQ)`; degree one iff `H` is a unit | INDEPENDENT-PASS |
+| MC family exclusion | `P=yF(yL(xy))+D(x)` has no polynomial Keller mate, all multiplicities | AUTHOR-PROOF |
+| Rational-mate classification | `P=x+f(x)y^d` has a rational mate iff `f=c(x-a)^(kd+1)`; explicit producer | AUTHOR-PROOF |
+| Degree one => four identities | consumer: degree one gives all four identities | CONDITIONAL-REVIEWED |
+| Slope-one RNS sector | no polynomial Keller solution, all multiplicities | INDEPENDENT-PASS |
 
-## Primary positive frontier
+**Open**, in dependency order: `RNS_RECTANGULAR_RESIDUAL` ->
+`ORIGINAL_DEGREE_ONE` -> `INVERSE_THEOREM`. The arbitrary-rank last row and the
+Poisson counterexample search are independent attempts at the same two nodes.
 
-### U1 quadratic theorem — AUTHOR-PROOF, independent review pending
+## Primary frontier - RNS and the one remaining bridge
 
-For `P=A(x)y^2+B(x)y+C(x)` with a polynomial mate and constant nonzero Jacobian, U1 proves
+After the reviewed U5 reduction a survivor must satisfy, in the original plane,
 
-    A=a in C*,
-    B^2-4aC=alpha*x+beta, alpha in C*,
-
-classifies every mate and supplies all four polynomial inverse identities. There is no degree bound on the mate.
-
-### U2 complete cubic theorem — AUTHOR-PROOF, independent review pending
-
-For every `P=A(x)y^3+B(x)y^2+C(x)y+D(x)` having a polynomial Keller mate, U2 proves that the leading coefficient is constant and combines this with its monic cubic analysis to classify **all degree_y(P)=3 Keller pairs as polynomial automorphisms**, with unrestricted mate degree.
-
-U2 also gives the necessary falsifier `P=x+y^d,Q=y`: a polynomial primitive can coexist with a ramified generic `x`-projection. Therefore the unrestricted theorem cannot be “ramification is impossible” or “deg_y>1 is impossible.”
-
-### Active target — ARBITRARY_DEGREE_LAST_ROW
-
-Generalize the rank-3 original-field connection / trace-dual denominator removal / highest-`p` last-row termination to arbitrary rank, or produce a legal polynomial source-coordinate move that strictly decreases an invariant complexity and terminates in the proved rank <=3 sectors.
-
-Higher-rank issues already isolated by U2:
-
-- multiple repeated branch clusters;
-- trace-dual pole bounds may not remove every coefficient denominator by the cubic proof;
-- more highest-`p` channels;
-- `deg_y` itself is not coordinate invariant.
-
-If this produces original degree one, the independently audited degree-one -> four-inverse consumer closes the theorem.
-
-## Original-source residue / boundary support
-
-R15-P1 proves the individual-place residue image and a finite-`P` boundary-pole contradiction at its exact scope. Its higher-moment recurrences produce unbounded pole ladders, so “finitely many punctures => finite Brieskorn/coherence” is invalid. The earlier unpushed P1 chat packet is preserved in `r15/chat-recovery/`; it contains a restricted module decomposition/non-finite-generation control and explicit same-target-value puncture selectors, not an unrestricted theorem.
-
-R15-P2 gives the simultaneous original-source divisor/puncture dictionary and exact exit balances. C0 independently passed the contracted-positive-exit refinement under its explicit finite-image antecedents. P2's unbounded forced-minimal family shows that minimality, source-tree, frame and Camacho-Sad data alone cannot give the missing universal lower self-intersection bound. The surviving geometric target is elimination of contracted positive attachments in the genuine finite-image case, preferably driven by the higher-rank generic-fibre obstruction rather than another broad boundary campaign.
-
-## Direct counterexample frontier — Poisson/Danielewski producer
-
-For even `n`, R14-X2 constructs
-
-    B_n=C[q,w,r]/(q^n r-w(w-1))
-
-and an exact polynomial decoder such that one `{F,G}=1` yields native polynomial `P=F(phi_n)/n,Q=G(phi_n)`, `J=1`, and the collision `(1,0)!=(-1,-2)`. No bracket-one pair has been found.
-
-R15-X1/HC2/U1 now exclude, without mate-degree bounds where stated: fixed `q/r`, one-sided weights, weighted-homogeneous coordinates, broad affine-`r`, monomial-`r`, separated-potential and Poisson-shear families, HC2's independently reviewed `F=a r^m+q^k` family, every LND Hamiltonian pencil direction, every chart-degree <=2 first coordinate, and a genuine constant-`wr` cubic family with no rational mate. Any surviving pair is genuinely two-sided/high-chart-degree and outside all known critical/dual/shear families.
-
-The X1-ERT archive contains exact finite-support and fixed-F certificates through cap 16 at `n=2,4,6`. Cap 20 was launched but no interpreted result was committed; it is not evidence.
-
-## R16-U4 weighted Jung — worker packet, review pending
-
-Owner: R16-U4, `worker/r16-u4-weighted-jung-20260916` only.
-Status (R16-U4, 16 Sep): completed scoped lower-end proofs and exact controls; positive-end JD and arbitrary-plane transfer remain OPEN. No terminal success is claimed.
-
-For an actual B_2 pair with negative depths a,c, the full fixed-F coefficient equation forces exactness of `dw/zeta`, `zeta^a=F_{-a}(w)`. The rational reciprocal obstruction then proves `gcd(a,c)>1`; legal bottom subtraction excludes every coordinate of negative depth one or prime, with arbitrary positive support and unrestricted mate degree. Both surviving depths are composite and at least four. The first remaining unequal pair is (4,6), not an existence assertion.
-
-For common bottom root R and g=gcd(a,c), the necessary certificate is `g R A'-R' A=g R` with A polynomial. Explicit regular (4,6) endpoint data pass this certificate on normalized root curves of arbitrarily large genus. Their bracket is zero, not one, and no intervening-row completion is supplied.
-
-Conditional top descent is fully explicit: JD on B_2 would decrease the fixed positive integer `maxwt(F)+maxwt(G)` after each legal target subtraction. No weight change is needed. Thus universal JD on this surface is equivalent to absence of bracket-one pairs, but neither assertion is proved. The corresponding necessary exact-differential invariant transfers to arbitrary plane pairs; the forced two-root regularity does not. An identity-map divisorial control refutes a transfer based only on leading powers and a regular canonical form.
-
-Packet: `research/r16-u4-weighted-jung-20260916/`, notes 00-03. The exact checker passed 280 recorded checks; executed SHA256 `94d5196304340dd7c2a82a95369da0e7ad5fa9f024589ddc4853c3334bd9f039`. These checks supplement the written all-degree arguments. Independent review, the complete repository gate, proof-map build and integration freeze were not run in this worker environment and remain controller obligations; no Gate-F promotion is made.
-
-## R16-U5/C0 rectangular residual frontier
-
-R16-U5's positive-cancellation reduction is now independently reviewed by R16-C0 at the stated scope. For a nontriangular, nondivisible minimal hypothetical Keller pair, all positive Newton faces glue to one polynomial boundary root. The exact full defect is retained, rather than replacing it by a leading-form calculation:
-
-    J(P,Q) = H^(r-1) J(H, rV - beta*s*H^(s-r)U) + J(U,V).
-
-The radial first coefficient forces the ordinary leading form to have at most two distinct linear factors, with unequal multiplicities in the two-factor case. Every guarded nonmonomial unequal positive face has an explicit legal source shear lowering both ordinary degrees. Thus the remaining exact target is the rectangular original-plane equation
-
-    H=x^u*y^v, u,v>0, u!=v, r,s>1 coprime,
-    P=H^r+U, Q=beta*H^s+V,
+    H=x^u*y^v,  u,v>0,  u!=v,  1<r<s,  gcd(r,s)=1,  beta,kappa!=0,
+    P=H^r+U,  Q=beta*H^s+V,
 
     H^(r-1) J(H, rV-beta*s*H^(s-r)U) + J(U,V) = kappa,
 
-with U,V strictly inside their literal exponent rectangles. This RNS equation is OPEN: proving it has no polynomial solutions closes the positive route, while one solution gives a genuine nondivisible-degree JC2 counterexample. The nonlinear mixed bracket and all rectangular support conditions are part of the target.
+with `U,V` in the closed exponent rectangles minus only the northeast corners;
+all edge and axis rows are retained. Excluding this closes the positive route;
+one solution is a genuine nondivisible-degree counterexample.
 
-R16-C0 also independently passed the square-free marked-ramification `(2,3)` theorem: for `B_T=C[q,w,r]/(q^2r-T(w))`, a constant-bracket pair of maximal weights `(2,3)` forces `deg(T)<=2`. The original two-root surface survives this theorem and remains open.
+**The survivor is numerically constrained** (`R18_LITERATURE_DEGREE_CONSTRAINTS`,
+checked). `deg P=r(u+v)`, `deg Q=s(u+v)`, `gcd = u+v`, so the published bounds
+give `u+v >= 16`, composite, `!= 2p`, and `max(r,s)(u+v) >= 125` unless
+`(deg P,deg Q)=(72,108)`. Sources read in the primary text; compositeness is
+Abhyankar et al 1994 Thm 3.6 and is per-pair, not about the minimum.
+Consequences: every CAS-corpus parameter point is excluded for every `(r,s)`;
+`(32,48)` is not a possible counterexample shape; `(72,108)` is the unique
+surviving shape below max degree 125 and is exactly `(u+v,r,s)=(36,2,3)`.
+Heitmann 1990 is now read: our `(u,v)` **is** his upper-right corner `(D,E)`
+and `(r,s)=(p,q)`, the 1993 corrigendum touches only his Theorem 2.5, and the
+gcd bound needs no minimality bridge. But his corner-to-`(p,q)` list is
+submitted *without proof* from a computer search, so the parameter space does
+not collapse; it survives as a ranked target list.
 
-The next work is RNS itself, not generic positive-weight agent expansion: exact coefficient/Newton recurrences; Minkowski extreme-monomial contradictions; Hamiltonian-image and quotient-ring arguments modulo `H^(r-1)`; minimal parameter experiments such as `(u,v;r,s)=(1,2;2,3)` for identity discovery; and direct exact counterexample search inside RNS. Finite computations remain discovery or fixed-system certificates only.
+**The face is forced, not exceptional.** The shared signed face makes the first
+mixed Newton face literally `C(X)^r`, so every nonzero root multiplicity is
+divisible by `r` and the RNS shape reproduces itself at the next face. "Exclude
+a repeated face" is therefore not a residual case, and no monotone invariant of
+that shape can appear. Do not count the first-face simple-root exclusion as an
+independent restriction; it is redundant given the shared face.
+
+**The slope-one sector is closed** (`R17_SLOPE_ONE_SECTOR_CLOSED`,
+independent-pass). On a Keller pair `dR = Q dP + kappa x dy` with `R` and
+`A_F` explicit integrals; on a normalized fibre branch through a nonzero face
+root the exact differential has zero residue while `Res(kappa x dy)` does not.
+It is individual-place and **survives arbitrary root multiplicity** - the first
+mechanism here that handles repeated faces instead of avoiding them. The method
+has an exact boundary: for `x = tau^A X`, `y = tau^-B`,
+`Res(x dy) = -B [tau^{B-A}] X`, so `A>B` is vacuous, `A=B` is the proved case,
+and `A<B` forces a later coefficient of `X` to vanish - the named next target.
+`Res(x dy)` is also invariant under every polynomial source automorphism up to
+the factor `J(Phi)`, so no hidden source change can manufacture it.
+
+**Two falsifiers define what a closing argument must use.**
+
+1. Rational, all-index: `C=x(1+xy)`, `Z=y/(1+xy)`, `P=C^r`,
+   `Q=C^s+Z/(r C^(r-1))` - exact bracket one, monomial boundary roots, every
+   edge tower integrable, and genuine finite poles. Any edge-only or row-only
+   closure dies here.
+2. Polynomial-`Q`: `H=y^2(xy-alpha)`, `P=H^2+1/y`, `Q=H^3+(3/2)y(xy-alpha)`,
+   `J=3/2`, all lower corrected channels vanishing, `T_10=-3/[8(z-alpha)]`. So
+   "corrected pole implies original pole" is dead; the only failing hypothesis
+   is polynomiality of `P`, by one chart monomial against `i<=rd+j`.
+
+**The bridge** (`R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE`): turn native row and
+endpoint data into a violation of the original polynomial support wedges of
+*both* components at once - equivalently, read the corrected endpoint vector
+`W(alpha)-W(beta)=-kappa(alpha-beta)/(rd)` as original affine polar data, or
+prove `H=Res_z(DP,DQ)` is a unit. The RNS solver, the log-chart closer and the
+conductor lane each stopped exactly here, from different directions.
+
+**Stop test.** The route converges only if the next theorem consumes the
+endpoint vector as original polar data, derives a simultaneous two-component
+wedge violation, or proves the conductor unit from global hypotheses. If the
+next two checkpoints again produce structure that a self-supplied control
+neutralizes, record RNS as a normal form for the obstruction rather than a
+proof method and look for a theorem about that normal form.
+
+## Secondary frontiers
+
+**Arbitrary-rank last row** (`ARBITRARY_DEGREE_LAST_ROW`). Generalize the
+rank<=3 original-field connection, trace-dual denominator removal and
+highest-`p` termination to arbitrary rank, or find a legal source move that
+strictly decreases a complexity. Obstacles: repeated branch clusters, trace-dual
+pole bounds, more highest-`p` channels, `deg_y` not coordinate invariant. R17
+adds the original-fibre determinant identities, the MC family theorem and a
+falsifier of the criticality extension. Missing: polynomiality does not force
+the index to be a unit.
+
+**Poisson / Danielewski counterexample search** (`POISSON_BRACKET_ONE`). For
+even `n`, `B_n=C[q,w,r]/(q^n r-w(w-1))` with an exact decoder: `{F,G}=1` gives
+native polynomial `P,Q`, `J=1`, collision `(1,0)!=(-1,-2)`.
+Excluded so far, without mate-degree bounds where stated: fixed `q/r`, one-
+sided weights, weighted-homogeneous coordinates, broad and monomial affine `r`,
+separated-potential and shear families, `F=a r^m+q^k`, every LND Hamiltonian
+pencil, chart-degree <=2 first coordinates, a constant-`wr` cubic family and
+multiplicity-four `(4,6)` bottoms. A survivor is two-sided of chart degree >=3.
+None found. Keep bounded. Full list: `docs/route-ledger.md`.
+
+**Original-source residue and boundary** (`P1_*`, `P2_*`): interpretation only;
+scope and counterfamilies in `docs/route-ledger.md`.
+
+**U4 weighted Jung** forces `gcd(a,c)>1` on `B_2` but is circular with the
+Poisson lane; **D1**'s local implication is false.
+
+**Legacy H9/H10.** Not false, a fallback; contact-only, finite-row,
+scalar-different, automatic-descent and finite-jet arguments are all refuted as
+standalone closers. No reopening without a new producer.
 
 ## Review status
 
-R14-C0 independently reviewed the guarded R14-P1 classes, R14-P2 original-source puncture interface, X2 sufficient decoder, bounded X1 certificates and the original-degree-one/four-inverse consumer. Its sparse-source arbitrary-`Q` theorem remains AUTHOR-PROOF.
-
-R15-C0 independently passed at least HC2's mixed-binomial theorem, X1's enlarged finite-support Pluecker obstruction for `n=2,4,6`, and P2's contracted-positive-exit refinement. C0 ended before the strongest late U1/U2 results; those remain AUTHOR-PROOF pending hostile review.
-
-R16-C0 independently passed the U5 positive-fan gluing, exact nonlinear defect, leading-line restriction, guarded source-shear reduction and the resulting RNS formulation. These are scoped structural reductions, not a proof of RNS. There is no remote `R5` ref; the promising branch referred to here is recorded as R16-U5.
-
-## Legacy H9/H10 route
-
-The complete marked H6/U1 -> H9 -> H10 route remains an available fallback and is not declared false. It is no longer the sole dashboard path. R13-R15 controls rule out contact-only, finite-row, scalar-different, automatic polynomial-descent and finite-jet arguments as standalone closers. Do not reopen generic H9/H10 saturation without a new producer from the current original-source/Poisson frontiers.
+R14-C0, R15-C0 and R16-C0 are the independent referee waves; each label holds
+only at the scope it names, and a referee pass never promotes the author's
+claim beyond it. R16-C0 checkpoints 10-12 passed the R17 all-row identity,
+constant-row classifier, two-edge short edge, half-divisibility, shared signed
+face, normal-cofactor rigidity, lower-critical curve (with its identity-map
+negative control) and conductor identities. The strongest late U1/U2 results
+have never had hostile review and remain AUTHOR-PROOF. Every review is a model
+review; no human referee has read this material.
 
 ## Exact next work
 
-Owner: chris (controller), review and integration of returned worker packets.
-Status (chris, 17 Sep 07:38): audit the U5/C0 RNS reduction, replay its exact controls, and prepare the complete coefficient-system packet and ranked terminal strategy; expected end: after independent coefficient checks and the preparation gate.
+Owner: chris (controller).
+Status (chris, 17 Sep 20:10): literature ingested - 32 imported statements with
+citations and formalization-ready translations; slope-one RNS sector closed and
+independently passed; branches merged and retired except the two still moving.
 
-1. Attack RNS under its literal rectangular support for arbitrary `u,v,r,s`: exact Newton/initial-form recurrence and quotient-ring analysis.
-2. Run minimal RNS exact systems, especially `(1,2;2,3)`, only to discover an identity or a liftable characteristic-zero component; verify every candidate in the original plane.
-3. Continue the arbitrary-rank last-row route in parallel, using RNS as the preferred degree-divisibility handoff rather than reopening generic H9/H10 saturation.
-4. Continue Poisson search only in genuinely two-sided/chart-degree >=3 survivor classes; any found pair goes immediately through the native J=1/collision validator.
-5. Use P1/P2 only to interpret a concrete higher-rank obstruction placewise and eliminate contracted finite-image exits. Formalization consumes only independently reviewed statements at their exact scope.
+1. **Use the free hypothesis** (`R18_KALIMAN_IRREDUCIBLE_FIBRES`). Kaliman 1993:
+   the Weak Jacobian Conjecture, with every fibre of `P` irreducible, implies
+   JC2 - so `P-c` may be assumed prime for every `c`. No node has ever used it,
+   and it is exactly the hypothesis fibre-wise arguments need: the
+   escaping-branch construction and the whole nonproper-set route. Hazard,
+   recorded as a blocked inference: the reduction composes with a target
+   automorphism and changes degrees, so it may not be held together with the
+   RNS normalization or degree minimality without a proved bridge. Settling
+   that bridge is the first task.
+2. **Approximate-root packet** - the working ansatz,
+   `docs/critical-review-20260917.md` section 4. Replace the formal root
+   `p^(1/r)` by the polynomial approximate root `D=delta_r(P)`; then
+   `R=P-D^r`, `S=Q-beta D^s` are genuine polynomials, the support wedge is
+   automatic, `J(R,S)=kappa mod D^(r-1)`, and R17 rigidity forbids
+   `J(R,S)=kappa`, giving a two-sided squeeze on `deg R+deg S` in the original
+   ring. First obligation: `deg S <= e-g`. Both standing falsifiers fail this
+   ansatz structurally. Time-box to two checkpoints.
+3. **Non-proper value set, now with imported structure** (`R19_*`). JC2 for a
+   Keller pair is equivalent to `A_f = empty` (Chau); `A_f` is uniruled of
+   bounded degree (Jelonek); every component is parameterized with coordinate
+   degrees `(m r, m s)` and `A_f` has one point at infinity (Chau 2004). From
+   that: **no component of `A_f` is a graph**, so the R17 first-face exclusion
+   follows without any simple-root hypothesis, and a repeated face of
+   multiplicity `k` requires `r | k`. First gap: construct the limit curve at a
+   repeated face and compute its parameterization degrees.
+4. **Stop CAS enumeration.** Its parameter region is excluded by item 1 and its
+   duals carry no support-independent certificate. Keep the corpus as an oracle
+   for proposed all-support identities only.
+5. **Re-scope or close one of U4 / Poisson.** U4's own conclusion is that
+   universal JD on `B_2` is equivalent to the absence of bracket-one pairs,
+   which is what the Poisson lane is trying to decide. They are circular.
+6. **Last row continues as a sector-theorem factory**, aimed at a paper, not as
+   a closer. Conductor stays an interface. Do not reopen generic H9/H10.
 
 ## Promotion policy
 
-Keep `PROVED-HERE`, `INDEPENDENT-PASS`, `AUTHOR-PROOF`, `EXACT-COMPUTATION`, `CONDITIONAL`, `NEGATIVE-CONTROL/REFUTED`, and `OPEN` separate. No completion percentage is maintained. The terminal theorem remains OPEN.
+Keep `PROVED-HERE`, `INDEPENDENT-PASS`, `AUTHOR-PROOF`, `EXACT-COMPUTATION`,
+`CONDITIONAL`, `NEGATIVE-CONTROL/REFUTED` and `OPEN` separate. Promotion to
+PROVED-HERE happens on `main` only, with a frozen candidate, a checker with an
+independent oracle, and a written review by someone other than the author. No
+completion percentage is maintained. Finite computation proves only the system
+it computes.
 
-## R16-D1 worker checkpoint — finite different / stable lattice
+## Branch and gate state
 
-Branch: `worker/r16-d1-stable-lattice-different-20260916`. Owner: GPT-6 Astra Pro. Status: completed local-falsifier deliverable; unrestricted terminal target OPEN. All new mathematics is AUTHOR-PROOF / NEGATIVE-CONTROL pending independent review.
+`main` carries every merged packet through R17. Live worker branches:
+`r17-repeated-face-global-closer` and `r17-slope-one-support-wedge` (same head),
+`r16-c0-terminal-referee`, `r17-rns-cas-union`. Branches idle beyond their
+chunk are deleted after merge; the merged heads are in the git log, not here.
 
-The exact proposed local implication is false: at `Q-a=t^e`, the trace-dual lattice is `(e*t^(e-1))^-1 O`, but `O^vee*dQ=O*dt`. Its strict enlargement therefore produces no differential principal part. The packet realizes every `e>=2` in the ORIGINAL field with `P=x+x^(e+1)y`, `q0=1/(e*x^e)`, the actual generic source `C(P)[t,t^-1]`, and `J(P,q0)=1`. It explicitly retains `q0 notin C[x,y]`. The two components of `P=0` prohibit every rational-constant correction from becoming polynomial; the native class `[1]` has exact annihilator `(P^e)`.
-
-Files: `research/general-pq-carry-20260911/r16/d1-stable-lattice-different/01-trace-dual-principal-part-falsifier.md`, `02-original-field-and-vertical-divisor-control.md`, and `03-conditional-endgame-and-provenance.md`. Final local checker: 4413 exact assertions PASS; script hash and categories in `verification.json`. The four-inverse consumer is included with universal lattice stability explicitly unproved. No full repository gate, upstream replay, Lean build or independent review was run. Main/sibling refs and the terminal proof graph are untouched. The missing implication remains original polynomial-frame/global regularity -> finite-Q integral-lattice stability, not an additional local residue identity.
+`python3 scripts/gate.py` exits 0 with nine frozen PASS entries and rebuilds the
+proof map. The pre-R14 frozen entries are orphaned: the consolidations dropped
+the checker references from the graph, so anything not re-attached is ungated.
+Re-attach or retire them in a separate chunk.

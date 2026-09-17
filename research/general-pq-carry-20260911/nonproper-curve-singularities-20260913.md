@@ -17,7 +17,7 @@ Date checked: 2026-09-13. The target is a Keller map \(F=(P,Q):\mathbb C^2\to\ma
 
 ## 1. Jelonek: what is actually asserted
 
-Jelonek, *The set of points at which a polynomial map is not proper*, Ann. Polon. Math. **58** (1993), 259–266, DOI 10.4064/ap-58-3-259, proves in Theorem 15:
+Jelonek, *The set of points at which a polynomial map is not proper*, Ann. Polon. Math. **58** (1993), 259–266, DOI 10.4064/ap-58-3-259-266, proves in Theorem 15:
 
 > Let \(f=(f_1,\ldots,f_n):\mathbb C^n\to\mathbb C^n\) be a dominant polynomial map. The set \(S\) of points at which \(f\) is not proper is either empty or a **uniruled hypersurface** (and the paper gives the degree bound \(\deg S\le(\prod_i\deg f_i-\mu(f))/\min_i\deg f_i\), and \(\deg f^{-1}(S)\le\prod_i\deg f_i-\mu(f)\)). Proposition 14 identifies \(S\) as the projection of the boundary of the projective closure of the graph.
 

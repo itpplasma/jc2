@@ -1,41 +1,30 @@
 # R16-C0 contradiction and falsifier registry
 
-2026-09-17. Checkpoint 14.
+17 September 2026. Checkpoint 15. F01-F122 remain operative at their published
+scopes in checkpoint 14, preserved at 387d3453c83afe9a001f51610177f8728b943557
+and copied verbatim under checkpoint-14-preserved/. The coefficient-ring
+qualification in F135 corrects the overly broad wording of F113.
+No rational/formal control is a polynomial Keller counterexample.
 
-Records F01-F111 from checkpoint 13 remain operative at their published scopes. Rational/formal controls are never JC2 counterexamples; finite certificates are never universal polynomiality.
-
-| ID | Label | Exact control, theorem boundary, or rejected inference |
+| ID | Label | Exact result or inference boundary |
 |---|---|---|
-| F112 | DUPLICATE | The named R16/R15/one-shot producer refs remain absent. Their integrated mathematical packets are unchanged at the previously audited SHAs; ref deletion/consolidation creates no new theorem. |
-| F113 | INDEPENDENT-PASS | Monic approximate-root frame: for monic `P in S[y]`, `deg_y P=rv`, characteristic zero recursively gives a unique monic `D`, `deg_y D=v`, with `deg_y(P-D^r)<v(r-1)`. Unique `D`-adic expansion of `Q` with `deg_y E_i<v` forces scalar `E_s=beta` when `deg_y Q=sv`. |
-| F114 | INVALID | Do not turn F113 into native RNS ordinary-degree descent without a legal compatible source frame. Native RNS has leading y-coefficient `x^(ru)`, not a unit; a generic monic direction changes degrees/supports. The missing `E_(s-1)=0` is also not proved. |
-| F115 | CONDITIONAL | R19 per-pair gcd restriction: assuming the repository's quoted Abhyankar et al. 1994 Theorem 3.6 is exact, RNS `g=u+v` cannot be prime or 4 because neither `rg` nor `sg` divides the other. The arithmetic translation was independently checked; the theorem text itself was not recovered by this referee. |
-| F116 | EXACT-COMPUTATION | `research/r18-literature-constraints/constraints.py` reproduces the encoded numerical filters and symbolic ansatz identities. Its independent code-path oracle checks implementation, not the imported theorem statements. |
-| F117 | INDEPENDENT-PASS | Lang 1991 abstract independently confirms that eliminating positive-slope Newton-polygon edges is equivalent to JC2. Thus RNS positive-face elimination is terminal-equivalent in scope, not a smaller solved-to-be subcase. |
-| F118 | INDEPENDENT-PASS | RNS `P_top=x^(ru)y^(rv)` implies the projective curve `P=0` meets the line at infinity set-theoretically exactly at `[1:0:0]` and `[0:1:0]`. This uses the literal closed rectangle with northeast corner removed. |
-| F119 | OPEN | Two infinity points are not two normalized branches and do not prove a Q-pole in both directions. The current Chau/BCW composition still needs branch-count and pole data from the actual RNS edge equations. |
-| F120 | INVALID | Literal PLAN wording “No polynomial plane Keller counterexample exists either” is not a theorem compatible with status OPEN. Read only as “none has been produced/verified”; no terminal promotion. |
-| F121 | OPEN | Live repeated-face tip `5f677251c07b499b87a66c1139d180082a07ed33` registers irreducible-fibre polar-removal and staircase proof targets. They remain predictions and may not be consumed as lemmas. |
-| F122 | OPEN | Terminal JC2 remains unresolved: no all-slope RNS contradiction, compatible approximate-root descent, conductor-unit theorem, universal finite-end theorem, or actual Poisson bracket-one pair has been supplied. |
+| F123 | AUTHOR-PROOF | Weighted native Lambda_gamma(h(P)J(P,Q))=0 for all polynomial Q,h, with an actual normalized original-fibre place. Nonzero value on h(P) is a genuine all-mate-degree exclusion, but witness existence is not asserted universally. |
+| F124 | INVALID | Fixed-input transport is forbidden: the derivative of the centred m-th moment retains m(P-c)^(m-1)(Pdot-cdot)F. At m=0 the moving endpoint returns. Weights do not remove the historical moving-root coupling. |
+| F125 | AUTHOR-PROOF | Exact sequence ker(delta)/f ker(delta) -> ker(delta_bar) -> M_P[f], with the first map injective and final map [G] -> [delta G/f] surjective. For a nonsingular primitive fibre with n components, first torsion is C^n/C; higher exponents are not bounded. |
+| F126 | AUTHOR-PROOF | If every P-c is prime, delta(C(x,y)) intersection C[x,y]=delta(C[x,y]); every rational primitive is polynomial modulo C(P). The proof retains all affine prime poles and terminates by decreasing denominator degree. It does not produce a rational primitive or an inverse. |
+| F127 | INVALID | Kaliman's all-integral-fibre hypothesis cannot be imposed simultaneously on degree-minimal RNS without a proved compatibility bridge. Source automorphisms and P-preserving target shears preserve it; arbitrary target operations are not silently admitted. |
+| F128 | EXACT-COMPUTATION | Steep calibration x^4 y^6+x-y has Lambda(1)=0 and Lambda(P^7)=-7. All 70 native and 16 legally transported Faber columns annihilate exactly. This is pipeline calibration, not a new frontier search. |
+| F129 | AUTHOR-PROOF | D1 weighted moment Lambda(P_e^(e-1))=1/e together with polynomial q_e=((1+x^e y)^e-1)/e proves Ann([1])=(P_e^e). This recovers an existing obstruction with an explicit native witness. |
+| F130 | INVALID | The initially predicted q_e with an extra x^e denominator failed at e=1. The corrected expression in F129 was independently derived before acceptance; the failure remains in the prediction file. |
+| F131 | NEGATIVE-CONTROL | x^2+y^3 has integral fibres, all place-residue witnesses zero, but critical evaluation detects [1]!=0. It is NOT Keller. It refutes unrestricted completeness of residue-only witnesses, not a theorem using no-critical-point hypotheses. |
+| F132 | AUTHOR-PROOF | In the legal monic frame D=r(u+v), E=s(u+v), D_g=Phi_g, the Y-degree remainder bound E-g is equivalent to c_m=0 for E-g<m<E. No channel vanishing or total-degree bound follows automatically. |
+| F133 | NEGATIVE-CONTROL | P=(x+y^2)^3+y, Q=x+y^2 has J=-1. Its square approximate-root remainder has Y-degree 2 but total degree 4. A projection-degree estimate is not the asserted total-degree drop. |
+| F134 | OPEN | Universal native witness production/full repeated-block transport, Kaliman-RNS compatibility, conductor unit, finite-end closure and an actual polynomial bracket-one pair remain absent. None is supplied by the 226 finite checks. |
+| F135 | INVALID | Characteristic zero alone does not make r invertible in an arbitrary coefficient ring. For P=Y^2+Y over Z, the square approximate root would require coefficient 1/2. The native/Faber proof works over C[X], so the valid complex scope of checkpoint 14 is unaffected. |
 
-## Scope guards retained
-
-- Rational or formal source changes are not polynomial automorphisms.
-- Fixed weights/surfaces are not arbitrary-plane coverage.
-- Common powers or approximate/formal roots are not polynomial coordinates unless a legal polynomial map is exhibited.
-- Monic-y degree bounds are not ordinary-total-degree descent without a compatible source-frame argument.
-- Finite truncations, bounded supports and CAS certificates are not all-degree polynomiality.
-- Linear bracket systems do not replace decomposability of an actual pair.
-- Family exclusions do not imply unrestricted JC2.
-- Set-theoretic points at infinity are not normalized branches and do not encode Q-pole behavior by themselves.
-- Singular parametrization multiplicity is not normalized finite-end ramification.
-- Aggregate residues do not replace componentwise original-source data.
-- P2 selected finite-image and `c_E>=2` hypotheses remain mandatory.
-- Any terminal inverse consumer must construct `A,B` and verify all four identities separately.
-- Literature imports marked `parallel-reader` remain source dependencies until independently spot-checked at the load-bearing theorem statement.
-
-## Execution scope
-
-Checkpoint 14 used fresh authorized GitHub refs and current exact files. The referee independently reconstructed the monic approximate-root recursion and D-adic degree consequence, the RNS two-point projective calculation and the arithmetic translation of the quoted gcd theorem. Lang and Chau public abstracts were independently spot-checked. The exact Abhyankar et al. 1994 Theorem 3.6 page could not be retrieved, so F115 remains conditional. No repository-wide gate, R18 checker, producer CAS corpus, Lean build or formal proof was rerun.
+All earlier source-coordinate, original-ring membership, decomposability,
+individual-place, finite-image and four-inverse guards remain mandatory.
+New algebra is AUTHOR-PROOF pending independent review; computation is separate.
+No full repository gate, independent mathematical review or Lean build ran.
 
 OPEN

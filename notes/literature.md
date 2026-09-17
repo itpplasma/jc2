@@ -1,3 +1,6 @@
+> **Superseded, kept as evidence (17 September 2026).** Superseded by `docs/literature.md`, which is DOI-verified and canonical. Do not
+> read this file as current.
+
 # Focused primary-source and upstream interface audit
 
 9 September 2026. This is not a bibliographic catalogue or a historical-novelty certificate. PROVED HERE means a complete author argument, not independent review. PLAN.md owns the live frontier.

@@ -57,7 +57,8 @@ conjecture.
 
 **INHERITED / CLOSE PRIOR MECHANISM:** Abhyankar–Moh approximate roots and
 Tschirnhausen transforms; Moh/Biggers–Moh–Fried root configurations; Heitmann's
-plane reformulation and degree-gcd bound; Cheng–Wang Newton polygons;
+plane reformulation and degree-gcd bound; Lang's Newton polygons of Jacobian pairs, JPAA 72 (1991) (attributed to
+Cheng–Wang before the 17 September 2026 citation audit; see `docs/literature.md`);
 Abhyankar et al. 1994; GGV standard-pair and polygon theory.
 
 **PROJECT-SPECIFIC:** the exact current `unrestricted-minimal-source-front-end`
@@ -358,7 +359,7 @@ statement is project-specific.
 
 ### Future B16 modules
 
-Cone cuts/Newton faces must cite Cheng–Wang/Oka/GGV; ODE/Lemma-P modules must
+Cone cuts/Newton faces must cite Lang/Oka/GGV; ODE/Lemma-P modules must
 cite Żołądek and Wronskian literature where statements overlap; GGVCorner is an
 external-interface module; residual/bridge modules must preserve GGV and
 Makar-Limanov provenance.

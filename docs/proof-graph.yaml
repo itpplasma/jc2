@@ -1,5 +1,5 @@
 metadata:
-  version: r16-consolidated-20260917
+  version: r17-consolidated-20260917
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   controller_base: fd68b18d7b24fc80001263d61ba6103dd1384f02
@@ -8,7 +8,13 @@ metadata:
   terminal_success: false
   primary_frontier: RNS_RECTANGULAR_RESIDUAL
   counterexample_frontier: POISSON_BRACKET_ONE
-  review_note: R16-C0 independently passed the U5 structural reduction; RNS remains OPEN
+  review_note: R16-C0 checkpoints 10-12 independently passed the R17 all-row, shared-face, rigidity and conductor results; RNS remains OPEN
+  terminal_bridge: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
+  orientation:
+  - PLAN.md
+  - docs/route-ledger.md
+  - docs/literature.md
+  - AGENTS.md
 
 nodes:
 - id: FRONTEND
@@ -97,8 +103,10 @@ nodes:
   status: CONDITIONAL-REVIEWED-CANDIDATE
   statement: For even n, a single pair {F,G}=1 in B_n gives an exact polynomial plane Keller map with the collision (1,0)!=(-1,-2).
   missing: An actual bracket-one pair.
+  boundary: The originally cited note 04-native-poisson-producer.md is absent from every merged branch; the surviving evidence is the X2 status note and C0's review of it (repaired 17 September 2026 by the drift check).
   files:
-  - research/general-pq-carry-20260911/r14/x2-plane-construction/04-native-poisson-producer.md
+  - research/general-pq-carry-20260911/r14/x2-plane-construction/STATUS.md
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/review-late-constructors.md
 
 - id: X1_POISSON_EXCLUSIONS
   status: AUTHOR-PROOF
@@ -229,12 +237,365 @@ nodes:
 - id: RNS_RECTANGULAR_RESIDUAL
   status: OPEN
   depends_on: [R16_U5_STRUCTURAL_REDUCTION]
-  statement: For H=x^u*y^v with u,v>0 unequal and coprime r,s>1, decide whether H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa has a polynomial solution with U,V strictly inside the corresponding exponent rectangles.
+  statement: For H=x^u*y^v with u,v>0 unequal, 1<r<s coprime, and beta,kappa nonzero, decide whether H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa has a polynomial solution with U,V in the closed integer rectangles minus only their northeast corners.
   result: Exclusion would close the positive degree-divisibility route; one solution would produce a genuine nondivisible-degree Keller counterexample. All mixed terms and literal rectangular support conditions are retained.
   boundary: Finite parameter or support computations are not universal; the equation is the current arbitrary-parameter terminal target.
   files:
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/04-universal-existence.md
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/06-proof-or-falsifier.md
+
+- id: R17_RNS_NATIVE_COEFFICIENT_ATTACK
+  status: OPEN
+  statement: Attack the complete RNS equation with native coefficient rows, axis recurrences, primitive resonance kernels and exact fixed-P mate certificates.
+  boundary: No universal no-solution theorem or actual polynomial Keller counterexample is supplied at startup. The integrated U5/C0 reduction is consumed at its recorded scope.
+  files:
+  - research/r17-rns-terminal-solver-20260917/00-working-packet.md
+  - research/r17-rns-terminal-solver-20260917/06-terminal-verdict-and-handoff.md
+  - research/r17-rns-terminal-solver-20260917/scripts/rns_system.py
+
+- id: R17_RNS_NATIVE_REPLAY
+  status: EXACT-COMPUTATION-SCOPED
+  statement: The complete sparse coefficient compiler agrees with independent native differentiation, including rectangular edges, unit equations, primitive resonance kernels and fixed-P exact left-kernel certificates.
+  boundary: These are bounded checks of a complete compiler and explicit identities, not complete-sector exclusions or a universal RNS theorem.
+  files:
+  - research/r17-rns-terminal-solver-20260917/00-working-packet.md
+  - research/r17-rns-terminal-solver-20260917/01-resonance-and-axis-obstructions.md
+  - research/r17-rns-terminal-solver-20260917/scripts/rns_system.py
+  - research/r17-rns-terminal-solver-20260917/scripts/check_rns.py
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_rns.py
+
+- id: R17_RNS_SPARSE_COMPONENT_EXCLUSION
+  status: AUTHOR-PROOF
+  statement: For arbitrary RNS parameters, neither component can have at most two nonconstant lower monomials. The proof retains the torus-critical, signed-homogeneous and resonant-potential strata and gives an all-parameter exact certificate for P=x+H^r.
+  boundary: Three or more independent lower monomials and arbitrary mixed rows remain open. Independent mathematical review is required; no theorem about unrestricted RNS is claimed.
+  files:
+  - research/r17-rns-terminal-solver-20260917/02-unbounded-sparse-component-theorem.md
+  - research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py
+
+- id: R17_RNS_MATE_MODULES
+  status: EXACT-COMPUTATION-SCOPED
+  statement: Six three-lower-term P families have polynomial left-kernel certificates over Q[c], each independently verified against the complete prescribed Q rectangle and valid for every complex c.
+  boundary: These finite support families do not cover arbitrary RNS coefficients or integer parameters. The field is characteristic zero and no rank-drop value is divided out.
+  files:
+  - research/r17-rns-terminal-solver-20260917/03-symbolic-mate-experiments.md
+  - research/r17-rns-terminal-solver-20260917/04-cluster-certificates.md
+  - research/r17-rns-terminal-solver-20260917/scripts/mate_module.py
+  - research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py
+  - research/r17-rns-terminal-solver-20260917/results/mate-census.json
+  - research/r17-rns-terminal-solver-20260917/results/mate-certificates.json
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py
+
+- id: R17_RNS_THREE_TERM_COMPONENT_EXCLUSION
+  status: AUTHOR-PROOF
+  statement: For arbitrary RNS parameters, either component with at most three nonconstant lower monomials is excluded with unrestricted mate degree. A reduced torus eliminant produces a native critical point except for one repeated-factor family; that family satisfies the literal U2 source-line lemma.
+  boundary: The closed rectangles and all axis, zero-determinant and repeated-factor strata are retained. Scoped independent PASS is recorded, but only the controller on main may promote the author-proof label. Arbitrary components with four or more lower monomials remain OPEN; no universal RNS exclusion is claimed.
+  review: Independent reviewer Ohm reconstructed the frozen candidate and the literal U2 source-line lemma; PASS at that exact scope, no project promotion.
+  files:
+  - research/r17-rns-terminal-solver-20260917/05-three-lower-term-theorem.md
+  - research/r17-rns-terminal-solver-20260917/reviews/three-term-independent-review.md
+  - research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py
+  - research/r17-rns-terminal-solver-20260917/results/three-term-checks.json
+  - research/general-pq-carry-20260911/r15/u2-arbitrary-degree-fibre/continuation/02-arbitrary-mixed-subring-classification.md
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py
+
+- id: R17_RNS_ALL_ROW_RECURRENCE
+  status: INDEPENDENT-PASS
+  depends_on: [RNS_RECTANGULAR_RESIDUAL]
+  statement: On an RNS edge the exact native generating identity gives L_j=u*a*T_j'-(s*u-j)*a'*T_j=0 for every 1<=j<N=u(r+s)-1, with the single inhomogeneous endpoint r*a^(r-1)*L_N=kappa, for arbitrary coprime r,s>1.
+  result: All homogeneous rows are scale invariant; kappa enters only at the endpoint. The rectification h=p^(1/r), z=t*K^(-1/u) is bookkeeping in C(y)[[t]] and is never a polynomial source change.
+  boundary: The corrected T_j series can be infinite for polynomial P,Q; finite native support is NOT inferred from corrected-series termination.
+  review: R16-C0 checkpoint 10 independently reconstructed the identity from the native bracket.
+  files:
+  - research/r17-rns-terminal-solver-20260917/10-generating-function-recurrence.md
+  - research/r17/repeated-root-valuation-tower/01-native-kth-row-recurrence.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+
+- id: R17_RNS_CONSTANT_ROW_CLASSIFIER
+  status: INDEPENDENT-PASS
+  depends_on: [R17_RNS_ALL_ROW_RECURRENCE]
+  statement: The endpoint equation u*a*W'-a'*W=c*a with W=a^r*T_N forces W in C[y], every zero of W simple, m_gamma=u-c/W'(gamma) a nonnegative integer different from u, and a=prod (y-gamma)^m_gamma; for deg W>=2, deg a=u*deg W.
+  boundary: Repeated roots are restricted, not eliminated. Negative control u=2, a=y(y-1)^3, W=-c*y(y-1) satisfies the ODE exactly and is not a Keller pair.
+  review: R16-C0 checkpoint 10, with the negative control rerun.
+  files:
+  - research/r17/repeated-root-valuation-tower/02-local-valuation-tower.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+
+- id: R17_RNS_TWO_EDGE_MONOMIAL_SHORT_EDGE
+  status: INDEPENDENT-PASS
+  depends_on: [R17_RNS_CONSTANT_ROW_CLASSIFIER]
+  statement: Imposing both edge endpoint equations simultaneously forces the short-edge boundary root to be a pure monomial - b(x)=x^u if v>u, a(y)=y^v if u>v, and both monomial when the edge ratio is nonintegral.
+  boundary: This controls boundary roots only, not interior native coefficients.
+  review: R16-C0 checkpoint 10.
+  files:
+  - research/r17-rns-terminal-solver-20260917/11-two-edge-coupling.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+
+- id: R17_RNS_HALF_DIVISIBILITY
+  status: INDEPENDENT-PASS
+  depends_on: [R17_RNS_ALL_ROW_RECURRENCE]
+  statement: For every root alpha of the edge coefficient a, 2*ord_alpha(p_1)>=r*ord_alpha(a); equivalently a^r divides p_1^2. Arbitrary coprime r,s>1; for r=2 this gives a|p_1 for every s.
+  result: Strictly supersedes the earlier first-row bound and the (2,3)-only third-row argument.
+  boundary: It does not propagate the remaining native rows to the U2 BP/source-line hypotheses.
+  review: R16-C0 checkpoint 11 reconstructed the valuation argument; 83650 regression tuples, no failure.
+  files:
+  - research/r17/repeated-root-valuation-tower/02-local-valuation-tower.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+
+- id: R17_RNS_SHARED_SIGNED_FACE
+  status: INDEPENDENT-PASS
+  depends_on: [RNS_RECTANGULAR_RESIDUAL]
+  statement: At the first positive slope leaving the northeast corner both components reach the same slope and their signed first forms satisfy J(f,g)=0, hence f^s=g^r and f=H_E^r, g=H_E^s for an actual polynomial H_E in C[x,y] with northeast monomial x^u*y^v.
+  result: The first mixed Newton face is literally G_P(X)=C(X)^r, G_Q(X)=C(X)^s - every nonzero root multiplicity is divisible by r.
+  boundary: Newton-polygon similarity and the common-power principle are classical (Lang, JPAA 72 (1991) 39-51); only the literal native adapter is proved here. H_E is not a source coordinate and P=H_E^r is not claimed.
+  review: R16-C0 checkpoint 11.
+  files:
+  - research/r17/repeated-face-global-closer/03-signed-face-adapter-and-prior-art.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+
+- id: R17_RNS_FIRST_FACE_SIMPLE_ROOT
+  status: INDEPENDENT-PASS
+  depends_on: [R17_RNS_TWO_EDGE_MONOMIAL_SHORT_EDGE]
+  statement: A simple nonzero root of the first mixed Newton face produces an original-plane escaping branch with polynomial target limit q_0(p), whose closed graph lies in the nonproper set, contradicting the pinned U2 line-component theorem. Hence no simple nonzero root.
+  result: This is the only place so far where global polynomiality of Q is used to derive a contradiction inside RNS; its mechanism type is the one the terminal bridge needs.
+  boundary: REDUNDANT as an exclusion - R17_RNS_SHARED_SIGNED_FACE already forces every nonzero root multiplicity to be divisible by r at simultaneous native scope. It must not be counted as an independent restriction.
+  review: R16-C0 checkpoint 10 (as new), superseded by the producer's own redundancy audit at checkpoint 11.
+  files:
+  - research/r17-rns-terminal-solver-20260917/12-finite-support-termination.md
+  - research/r17/repeated-face-global-closer/03-signed-face-adapter-and-prior-art.md
+
+- id: R17_NORMAL_COFACTOR_RIGIDITY
+  status: INDEPENDENT-PASS
+  statement: For nonconstant H and 1<r<s there are no nonzero constants lambda,kappa with J(U,V)=lambda and J(U+H^r,V+H^s)=kappa simultaneously.
+  result: Literal simultaneous stripping (H^r+U,H^s+V)->(U,V) is not a Keller-preserving descent; for every RNS survivor J(U,V) is nonconstant, so the lower remainder can never be discarded.
+  review: R16-C0 checkpoint 11 independently reconstructed the A1/unit-injection common-generator step.
+  files:
+  - research/r17/repeated-face-global-closer/04-normal-cofactor-rigidity.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+
+- id: R17_RNS_LOWER_CRITICAL_CURVE
+  status: INDEPENDENT-PASS
+  depends_on: [R17_NORMAL_COFACTOR_RIGIDITY]
+  statement: With W=rV-sUH^(s-r) and D0=J(U,V), the exact native identity D0+H^(r-1)J(H,W)=kappa makes C_H=Spec C[x,y]/(D0) a nonempty affine curve on which H is a unit and (H,W) has full rank; in the monomial frame the lower defect is two-sided with lambda_max(Delta)>=v, lambda_min(Delta)<=-u for arbitrary supports.
+  boundary: NON-DISCRIMINATING. The identity map P=x,Q=y decomposed with H=x^u*y^v attains these bounds exactly and has the same finite lower-critical curve; a legal source shear can enlarge the signed defect width, so no decreasing source invariant follows.
+  review: R16-C0 checkpoint 12, with the identity-map negative control rerun.
+  files:
+  - research/r17/repeated-face-global-closer/continuation-20260917/06-native-defect-and-finite-curve.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+
+- id: R17_RNS_SLOPE_ONE_ENDPOINT
+  status: AUTHOR-PROOF
+  depends_on: [R17_RNS_SHARED_SIGNED_FACE]
+  statement: In the birational log chart t=1/y, z=xy with H_E=y^d*C(xy) the canonical density is dx^dy=t^(-1)dt^dz, the endpoint index is N=(r+s)d with Jedge=-kappa*t^N, and W=C^r*T_N satisfies W=-kappa*z/(r*d)+c. Hence ord_alpha(T_N) is -r*e or 1-r*e at every root of C - the corrected endpoint of a slope-one survivor necessarily has poles.
+  result: Original polynomiality imposes the explicit chart wedges i<=r*d+j for P and i<=s*d+j for Q; these, not the row algebra, are the unused hypotheses.
+  boundary: The endpoint value vector W(alpha)-W(beta)=-kappa(alpha-beta)/(r*d) is NOT yet a vector of polar coefficients of an actual mate on original affine divisors. That identification is the missing adapter. Slope-one guard is not removed; independent review pending.
+  files:
+  - research/r17/repeated-face-global-closer/continuation-20260917/13-log-chart-endpoint-and-native-pole-control.md
+  - research/r17/repeated-face-global-closer/continuation-20260917/verify_log_chart.py
+  - research/r17/repeated-face-global-closer/continuation-20260917/verify_continuation.py
+  checker: research/r17/repeated-face-global-closer/continuation-20260917/verify_log_chart.py
+
+- id: R17_CONDUCTOR_MONOGENIC
+  status: INDEPENDENT-PASS
+  statement: For monic P and primitive Q with O=C[x,P], A=O[y], B=O[Q], the trace duals are A^vee=(1/P_y)A and B^vee=(1/R_V)B, so Cnd(B,A)=H*A with H=R_V(x,p,Q)/P_y=Res_z(DP,DQ) an actual polynomial; H(a,b)=0 exactly when a finite c!=b shares x,P,Q. Norm(H)=I^2 with I the power-basis transition determinant.
+  result: The multiple-sheet obstruction is geometrized as one explicit polynomial collision divisor; degree one is equivalent to H being a unit.
+  boundary: INTERFACE, NOT ENGINE. Local data cannot supply the missing implication - the two formal symplectic sheets f_1=u,g_1=v and f_2=u+v^n,g_2=v+a glue with conductor v^n, so "symplectic sheets => conductor unit" is refuted.
+  review: R16-C0 checkpoint 10 reconstructed the duality, the collision criterion and the branch conductor.
+  files:
+  - research/r17/conductor-gluing/05-conductor-jacobian-ideal.md
+  - research/r17/conductor-gluing/01-local-conductor-branches.md
+  - research/r17/conductor-gluing/verify.py
+  checker: research/r17/conductor-gluing/verify.py
+
+- id: R17_LAST_ROW_MC_FAMILY
+  status: AUTHOR-PROOF
+  depends_on: [ARBITRARY_DEGREE_LAST_ROW]
+  statement: For L in C[z] nonconstant with L(0)!=0, F in C[h] nonconstant and arbitrary D in C[x], the polynomial P=y*F(y*L(xy))+D(x) has no polynomial Keller mate, for every multiplicity, zero root and vanishing intermediate coefficient.
+  result: An unbounded family theorem extending U2's repeated-block theorem without cluster decoupling or a simple first Newton root; the original-fibre determinant identities R_x(x,p,Q)=kappa*R_z/P_y and Norm(R_x)=(kappa/a)^d*I^2 are exact.
+  boundary: The criticality extension to arbitrary mixed remainders is FALSE - P1=x*y^3-y^2-y shifted by y->y+x has P1_x-P1_y=(x+y)^3 and no affine critical point. Polynomiality is not shown to force the index I to be a unit; no RNS interface is proved.
+  files:
+  - research/r17/arbitrary-rank-last-row/05-terminal-proof-or-obstruction.md
+  - research/r17/arbitrary-rank-last-row/02-cluster-coupling.md
+  - research/r17/arbitrary-rank-last-row/verify.py
+  checker: research/r17/arbitrary-rank-last-row/verify.py
+
+- id: R17_ASTRA_RATIONAL_MATE_CLASSIFICATION
+  status: AUTHOR-PROOF
+  statement: For d>=2 and nonconstant f in C[x], P=x+f(x)y^d has a rational mate with J=kappa!=0 if and only if f=c(x-a)^(k*d+1); the explicit producer Q0=kappa*I(t)/(P-a)^k realizes every such case and every rational mate is Q0+h(P).
+  result: A complete sector classification with an exact original-source polar obstruction; no rational correction removes all affine poles.
+  boundary: Sector theorem, off the terminal path; it does not touch RNS or arbitrary rank.
+  files:
+  - research/r17/astra-terminal-synthesis/04-rational-producer-and-global-gluing.md
+  - research/r17/astra-terminal-synthesis/02-original-fibre-termination.md
+  - research/r17/astra-terminal-synthesis/verify_terminal_synthesis.py
+  checker: research/r17/astra-terminal-synthesis/verify_terminal_synthesis.py
+
+- id: R17_CONSTRUCTIVE_SEARCH
+  status: AUTHOR-PROOF
+  depends_on: [POISSON_BRACKET_ONE]
+  statement: Exact pole-order obstruction excluding multiplicity-four (4,6) Poisson bottoms, and an all-degree obstruction for four coupled RNS resonance chains. No bracket-one pair and no RNS solution was produced.
+  boundary: Both are scoped exclusions inside their own families; they are not universal RNS or Poisson impossibility theorems.
+  files:
+  - research/r17/constructive-counterexample/01-rns-construction.md
+  - research/r17/constructive-counterexample/02-poisson-construction.md
+  - research/r17/constructive-counterexample/verify_constructive.py
+  checker: research/r17/constructive-counterexample/verify_constructive.py
+
+- id: R17_CAS_FINITE_CERTIFICATES
+  status: EXACT-COMPUTATION-SCOPED
+  statement: 985 four-lower-term families and 20 five-lower-term families at (u,v;r,s) tiers around (1,2;2,3) and (2,3;2,3) admit exact polynomial dual certificates excluding a mate on the complete fixed Q rectangle; all 1005 certificates were replayed case-by-case through independent native differentiation.
+  result: Mechanism extraction over all 1005 duals finds only the normalization row constant across cases - every correction row is support-dependent. The corpus therefore contains NO support-independent dual to lift.
+  boundary: Fixed support and fixed mate-degree rectangle only. This lane is now an oracle for testing proposed all-support identities, not a discovery lane.
+  files:
+  - research/r17-rns-cas-union-20260917/mechanism-extraction.json
+  - research/r17-rns-cas-union-20260917/verification-all.json
+
+- id: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
+  status: OPEN
+  depends_on: [R17_RNS_ALL_ROW_RECURRENCE, R17_RNS_SHARED_SIGNED_FACE, R17_RNS_SLOPE_ONE_ENDPOINT, R17_CONDUCTOR_MONOGENIC]
+  statement: Convert native row/endpoint data of an RNS survivor into a violation of the original polynomial support wedges of BOTH components simultaneously (equivalently - identify the corrected endpoint vector with original affine polar data, or prove the conductor H is a unit).
+  result: The single missing implication on which the RNS solver, the log-chart closer and the conductor lane independently converged.
+  boundary: "Acceptance test - any candidate mechanism must be violated by both standing falsifiers: the rational control C=x(1+xy), Z=y/(1+xy), P=C^r, Q=C^s+Z/(r*C^(r-1)) with exact bracket one and finite poles; and the polynomial-Q control H=y^2(xy-alpha), P=H^2+1/y, Q=H^3+(3/2)y(xy-alpha), J=3/2, whose corrected endpoint has a pole while Q is polynomial and only P leaves the wedge."
+  files:
+  - research/r17-rns-terminal-solver-20260917/12-finite-support-termination.md
+  - research/r17/repeated-face-global-closer/continuation-20260917/13-log-chart-endpoint-and-native-pole-control.md
+  - research/r17/conductor-gluing/05-conductor-jacobian-ideal.md
+
+- id: R18_LITERATURE_DEGREE_CONSTRAINTS
+  status: AUTHOR-PROOF
+  depends_on: [RNS_RECTANGULAR_RESIDUAL]
+  statement: In RNS, deg P=r(u+v), deg Q=s(u+v) and gcd(deg P,deg Q)=u+v; the published bounds then give u+v>=16, u+v!=2p, and max(r,s)(u+v)>=125 unless (deg P,deg Q)=(72,108).
+  result: Every parameter point of the finite CAS corpus is excluded for every (r,s); (32,48) is not a possible counterexample shape; (72,108) is the unique surviving shape below max degree 125 and equals (u+v,r,s)=(36,2,3).
+  boundary: Necessary conditions on degrees only. They do not exclude the survivor, do not bound u and v separately, and depend on the applicability of the quoted theorems - Heitmann 1990 and its 1993 corrigendum have never been read here.
+  imported: GGV 2017 (read, arXiv:1401.1784v3) for Heitmann's gcd bound, gcd!=2p and B=16 or B>20; GGHV 2022 (read, arXiv:2204.14178v1) for the small-degree list. The quantifier on B constrains the minimum, not each pair.
+  files:
+  - research/r18-literature-constraints/00-programme.md
+  - research/r18-literature-constraints/01-degree-constraints.md
+  - research/r18-literature-constraints/constraints.py
+  checker: research/r18-literature-constraints/constraints.py
+
+- id: R18_CORNER_IDENTIFICATION
+  status: AUTHOR-PROOF
+  depends_on: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+  statement: The RNS pair (u,v) is Heitmann's upper-right corner (D,E) of the primitive polygon P with N(f)=pP, N(g)=qP, and (r,s)=(p,q); in particular u+v=gcd(deg P,deg Q).
+  result: Settled by reading Heitmann 1990 in the primary text. The 1993 corrigendum retracts only Theorem 2.5 and states the rest of the article is unaffected, so the gcd bound stands and needs no minimality bridge.
+  boundary: The hoped-for collapse does NOT follow. Heitmann's corner-to-(p,q) list (Theorem 2.25) is submitted WITHOUT PROOF by computer search, and Corollary 2.26 likewise; both are target lists, never constraints. His (D_1,E_1) is a different vertex from (D,E) and coincides only in low-degree cases, so Proposition 2.22's E_1>=4 gives min(u,v)>=4 only conditionally.
+  files:
+  - research/r18-literature-constraints/02-heitmann-corner-and-kaliman.md
+  - research/r18-literature-constraints/constraints.py
+
+- id: R18_KALIMAN_IRREDUCIBLE_FIBRES
+  status: QUOTED-CHECKED
+  statement: Kaliman 1993 - the Weak Jacobian Conjecture, in which every fibre of P is irreducible, implies the Jacobian Conjecture. So P-c may be assumed prime for every c.
+  result: A free standing hypothesis no node of this graph has ever used, and exactly the hypothesis that makes fibre-wise arguments - the escaping-branch construction and the whole nonproper-set route - behave.
+  boundary: The reduction replaces (P,Q) by (a_1(P,Q),a_2(P,Q)) for a target automorphism and therefore changes degrees. It is NOT compatible with holding a degree-minimality or a fixed (u,v;r,s) normalization at the same time without a proved bridge.
+  files:
+  - research/r18-literature-constraints/02-heitmann-corner-and-kaliman.md
+
+- id: R18_ANSATZ_ALGEBRA
+  status: EXACT-COMPUTATION-SCOPED
+  statement: The approximate-root form of the RNS equation and the no-exact-power lemma are verified symbolically - J(P,Q)=D^(r-1)[rJ(D,S)+s beta D^(s-r)J(R,D)]+J(R,S) with D an actual polynomial, divisibility of J(P,Q)-J(R,S) by D^(r-1), and J(G^k,Q)=kG^(k-1)J(G,Q) vanishing on G=0.
+  boundary: Identities on explicit polynomials and four (r,s) pairs, not the ansatz's open obligations (deg S<=e-g, the face dichotomy, closing the inequality).
+  files:
+  - docs/critical-review-20260917.md
+  - research/r18-literature-constraints/constraints.py
+  checker: research/r18-literature-constraints/constraints.py
+
+- id: R17_C0_AUDIT_CHECKPOINTS
+  status: OPEN
+  statement: R16-C0 checkpoints 10-12 independently audited the R17 all-row, repeated-root, shared-face, rigidity, lower-critical-curve, conductor and CAS work and recorded no terminal proof or counterexample.
+  boundary: Independent-pass labels hold at the audited scope only and promote nothing beyond it.
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/live-proof-dag.yaml
+
+- id: R19_NONPROPER_PRIMARY
+  status: OPEN
+  statement: Make the non-proper value set A_f the primary object - JC2 for a Keller pair is equivalent to A_f being empty (Chau) - and exploit its imported structure - uniruled of bounded degree (Jelonek), components parameterized with coordinate degrees (m r, m s), one point at infinity, explicit defining polynomial R_0 with (r,s)-weighted leading part (A^s u^s - B^r v^r)^M (Chau 2004).
+  result: A finite, global, non-weight-homogeneous invariant, which the RNS row algebra provably cannot produce.
+  boundary: Imported statements are interfaces at their exact hypotheses; Chau's frame uses deg = deg_y and its invariance must be carried explicitly to the RNS monomial leading form.
+  files:
+  - research/literature/01-nonproper-value-set.md
+  - docs/literature-statements.yaml
+
+- id: R19_DEGREE_RATIO_OBSTRUCTION
+  status: AUTHOR-PROOF
+  depends_on: [R19_NONPROPER_PRIMARY]
+  statement: For a counterexample with coprime r,s>1, no component of A_f is the graph of a polynomial, since its proper parameterization degrees (1,d) cannot equal (m r, m s); consequently a limit curve coming from a Puiseux branch of face multiplicity k requires r | k.
+  result: The R17 first-face exclusion follows from Chau's Theorem 1 alone, with no simple-root hypothesis and no line-component input, and the repeated-face case acquires a computable divisibility condition tying face multiplicity to r.
+  boundary: The uniqueness of the proper polynomial parameterization up to affine reparameterization is elementary but unwritten; the limit curve at a repeated face has not been constructed, which is the first gap.
+  files:
+  - research/literature/01-nonproper-value-set.md
+  - research/literature/check_statements.py
+  checker: research/literature/check_statements.py
+
+- id: R19_APPROXIMATE_ROOT_FRAME
+  status: AUTHOR-PROOF
+  depends_on: [R18_ANSATZ_ALGEBRA]
+  statement: In the approximate-root frame D=delta_r(P), R=P-D^r, S=Q-beta D^s, the bound deg_y R < deg_y P - v holds BY DEFINITION (Abhyankar-Moh 1973 II Proposition 6.2), and the G-adic expansion (Lemma 5.7) gives Q = sum_{i<=s} E_i D^i uniquely with deg_y E_i < v, whence E_s is the constant beta and S = sum_{i<s} E_i D^i.
+  result: The pair is encoded by D - monic of y-degree v - together with s coefficients of y-degree below v. A finite parameterization with proved bounds, in the original ring. The remaining obligation is now sharp and finite - does the Jacobian condition force E_{s-1} = 0?
+  boundary: E_{s-1}=0 is not established; without it deg_y S <= s v - 1 only, one short of the bound the ansatz wanted.
+  files:
+  - docs/critical-review-20260917.md
+  - docs/literature-statements.yaml
+
+- id: R19_FIBRE_AT_INFINITY
+  status: OPEN
+  depends_on: [R19_NONPROPER_PRIMARY, R17_RNS_TWO_EDGE_MONOMIAL_SHORT_EDGE]
+  statement: Chau 1999 Theorem A makes JC2 equivalent to Q|_{P=0} having a single pole, so a counterexample needs at least two branches at infinity of {P=0} along which Q tends to infinity. For the RNS survivor the ordinary leading form is the monomial H^r, so {P=0} meets the line at infinity only at [1:0] and [0:1] - exactly the two axis directions the two-edge theorem already controls.
+  result: A direct consumer for the two-edge monomial short-edge theorem - BOTH axis directions must carry a Q-pole branch, which is a condition on the edge data we already compute.
+  boundary: The count of branches per direction, and whether each carries Q -> infinity, has not been computed from the RNS edge data. Chau's theorem is an equivalence for the conjecture and is used only in the negative direction.
+  files:
+  - docs/literature-statements.yaml
+  - research/literature/02-fibre-and-euler-constraints.md
+
+- id: R19_EULER_ARITHMETIC
+  status: AUTHOR-PROOF
+  depends_on: [R19_NONPROPER_PRIMARY]
+  statement: From Chau 1999 Theorem C, r(chi_Q - N) = s(chi_P - N) with N the geometric degree, so coprimality gives chi_P = N + r t and chi_Q = N + s t for a single integer t, with t != 0 for a counterexample; Chau 1999 Theorem 4.6 forces at least four punctures on a generic Q-fibre, hence chi_Q <= -2 and t < 0.
+  result: The (m r, m s) shape appears a third time, now in topology, alongside the A_f parameterization degrees and the face-multiplicity condition. All three are arithmetic in the same coprime pair.
+  boundary: The symmetric statement for P-fibres was reported for Q; the P-version is recorded as conditional. Euler characteristics are not determined by (g,r,s) alone.
+  files:
+  - research/literature/02-fibre-and-euler-constraints.md
+  - research/literature/check_statements.py
+  checker: research/literature/check_statements.py
+
+- id: R17_SLOPE_ONE_SECTOR_CLOSED
+  status: INDEPENDENT-PASS
+  depends_on: [RNS_RECTANGULAR_RESIDUAL]
+  statement: "The slope-one mixed sector of RNS has no polynomial Keller solution. On a Keller pair the polynomial identity dR = Q dP + kappa x dy holds with R and A_F explicit integrals; on a normalized fibre branch through a nonzero face root the exact differential contributes zero residue while Res(kappa x dy) = -kappa e alpha is nonzero."
+  result: "Individual-place, and it survives ARBITRARY root multiplicity - the first mechanism here that handles repeated faces rather than avoiding them."
+  review: "R16-C0 checkpoint 13 independently reconstructed the identity and the residue computation."
+  boundary: "Slope one only, i.e. A = B for the branch exponents. It does not touch A != B."
+  files:
+  - research/r17/slope-one-support-wedge/02-wedge-terminal-theorem-or-control.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+
+- id: R17_LIOUVILLE_RESIDUE_INVARIANT
+  status: INDEPENDENT-PASS
+  statement: "For every normalized branch gamma of a fibre of a polynomial Keller pair, Res_gamma(x dy) = 0; and for any polynomial source automorphism Phi=(X,Y) with J(Phi)=delta, X dY - delta x dy is exact, so Res(X dY) = delta Res(x dy)."
+  result: "Vanishing versus non-vanishing of the Liouville residue is invariant under every legal polynomial source automorphism, so no hidden source change can manufacture or destroy it. A genuinely global, non-weight-homogeneous invariant."
+  review: "R16-C0 checkpoint 13."
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+
+- id: R17_RESIDUE_METHOD_BOUNDARY
+  status: OPEN
+  depends_on: [R17_SLOPE_ONE_SECTOR_CLOSED, R17_LIOUVILLE_RESIDUE_INVARIANT]
+  statement: "For a branch x = tau^A X(tau), y = tau^(-B) one has Res(x dy) = -B [tau^(B-A)] X(tau). Hence A>B gives residue zero automatically and the method has no content; A=B is the proved slope-one case; A<B forces the later coefficient [tau^(B-A)]X to vanish, which the first signed face does not determine."
+  result: "The exact boundary of the residue method, not a vague non-generalization. The next scalar target in the A<B direction is named."
+  boundary: "Determining [tau^(B-A)]X needs native rows beyond the first face; no theorem does it yet."
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+
+- id: R19_CORNER_GCD_CONSTRAINT
+  status: OPEN
+  depends_on: [R18_CORNER_IDENTIFICATION]
+  statement: GGV 2017 Corollary 7.9 proves gcd(a,b)>2 for the corner datum (a,b)=(1/m)en_{1,0}(P) of every standard pair, and Theorem 7.6 gives a cross-corner divisibility pattern for any Jacobian pair. Decide whether (a,b) is our (u,v); if so the survivor satisfies gcd(u,v)>=3 on top of u+v>=16 and u!=v.
+  result: A per-pair constraint, unlike the B statements which bound only the global minimum.
+  boundary: The identification of their corner datum with ours is not made, and their corner sequence has not been matched to our edge data.
+  files:
+  - docs/literature-statements.yaml
 
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
@@ -287,6 +648,8 @@ nodes:
   statement: Kernel-checked unrestricted JC2 with no hidden preparation, H9/H10, globalization or finite-generation axiom.
 
 candidate_bypass_edges:
+- from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
+  to: RNS_RECTANGULAR_RESIDUAL
 - from: RNS_RECTANGULAR_RESIDUAL
   to: ORIGINAL_DEGREE_ONE
 - from: ARBITRARY_DEGREE_LAST_ROW
@@ -301,6 +664,33 @@ candidate_bypass_edges:
   to: ARBITRARY_DEGREE_LAST_ROW
 
 blocked_inferences:
+- id: kaliman_irreducibility_is_free_inside_rns
+  status: REFUTED
+  reason: Kaliman's reduction composes with a target automorphism and changes degrees; irreducible fibres may not be assumed simultaneously with the RNS normalization or degree minimality without a proved bridge.
+- id: heitmann_corner_families_are_a_constraint
+  status: REFUTED
+  reason: Heitmann's Theorem 2.25 and Corollary 2.26 are submitted without proof from a computer search; they are target lists, not exclusions.
+- id: simultaneous_stripping_preserves_keller
+  status: REFUTED
+  reason: R17 normal-cofactor rigidity - J(U,V)=lambda and J(U+H^r,V+H^s)=kappa cannot both be nonzero constants for nonconstant H.
+- id: repeated_first_face_is_an_independent_restriction
+  status: REFUTED
+  reason: The shared signed face already forces G_P=C(X)^r, so "no simple nonzero root" adds no exclusion; upgrading repeated to perfect power does not cross the frontier.
+- id: corrected_endpoint_pole_implies_original_pole
+  status: REFUTED
+  reason: H=y^2(xy-alpha), P=H^2+1/y, Q=H^3+(3/2)y(xy-alpha) has J=3/2, polynomial Q and a corrected endpoint pole; only P leaves the chart wedge.
+- id: two_sided_lower_defect_is_a_contradiction
+  status: REFUTED
+  reason: The identity map decomposed with H=x^u*y^v attains the extreme defect grades exactly and has the same rank-one lower-critical curve.
+- id: local_symplectic_sheets_imply_conductor_unit
+  status: REFUTED
+  reason: f_1=u,g_1=v and f_2=u+v^n,g_2=v+a are individually symplectic and glue with conductor v^n.
+- id: edge_and_row_identities_alone_close_rns
+  status: REFUTED
+  reason: P=C^r, Q=C^s+Z/(r*C^(r-1)) with C=x(1+xy), Z=y/(1+xy) satisfies bracket one, monomial boundary roots and every edge tower, but has finite poles.
+- id: finite_dual_corpus_yields_support_independent_certificate
+  status: REFUTED
+  reason: Mechanism extraction over all 1005 exact duals finds only the normalization row constant; every correction row depends on the support.
 - id: polynomial_primitive_implies_unramified_projection
   status: REFUTED
   reason: P=x+y^d,Q=y has J=1, ramified generic x-projection and an original polynomial primitive.

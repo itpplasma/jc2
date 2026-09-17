@@ -1,82 +1,86 @@
 metadata:
-  checkpoint: 14
+  checkpoint: 15
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: 09dcc70e983fb167fe07fa1a8fafcea75458cf8d
-  observed_main: b0a2a84b425aea1a269a9e94a2414a60df9cf380
+  previous_checkpoint: 387d3453c83afe9a001f51610177f8728b943557
+  reconciled_main: b0a2a84b425aea1a269a9e94a2414a60df9cf380
   terminal_verdict: OPEN
   terminal_success: false
-  labels: [INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN]
-  semantics: 'External literature statements are interfaces at exact hypotheses. Parallel-reader imports are not independently source-verified by this checkpoint. Rational/formal charts are not polynomial source maps.'
+  semantics: 'Assumed RNS data are not an OPEN existence prerequisite. Alternative terminal routes are not cumulative. New author proofs are not independent review.'
 
-provenance_delta:
-  MAIN_R18_R19_DELTA:
-    label: DUPLICATE
-    sha: b0a2a84b425aea1a269a9e94a2414a60df9cf380
-    statement: 'Material provenance/literature integration is new since checkpoint 13; integration itself does not promote terminal mathematics.'
-  REQUESTED_OLD_PRODUCERS:
-    label: DUPLICATE
-    statement: 'Named R16/R15/one-shot refs are absent; integrated packets remain at their last audited mathematical SHAs.'
-  LIVE_REPEATED_FACE_TIP:
-    label: OPEN
-    sha: 5f677251c07b499b87a66c1139d180082a07ed33
-    statement: 'Registers irreducible-fibre polar-removal and native-staircase targets only; both explicitly OPEN.'
+packet:
+  proof: execution-20260917/01-native-moments-and-fibre-torsion.md
+  checker: execution-20260917/verify_native_moments.py
+  library: execution-20260917/native_moments.py
+  evidence: execution-20260917/verification.json
+  review: PENDING
 
 new_results:
-  R19_APPROXIMATE_ROOT_FRAME_AUDIT:
-    label: INDEPENDENT-PASS
-    statement: 'For monic P in S[y] of degree rv over a characteristic-zero ring, the unique monic r-th approximate root D of degree v satisfies deg_y(P-D^r)<v(r-1). Every Q has a unique D-adic expansion Q=sum E_i D^i with deg_y E_i<v; if deg_y Q=sv and leading coefficient beta is scalar, then E_s=beta and Q-beta D^s has y-degree at most sv-1.'
-    proof_key: 'Recursive coefficient killing uses invertibility of r; D-adic expansion is repeated Euclidean division by monic D; degree sv forces scalar top coefficient.'
-    guard: 'This is a monic polynomial-ring theorem. Native RNS has leading y-coefficient x^(ru), so compatibility with RNS minimality/support requires a separate legal source-frame proof.'
+  C0_WEIGHTED_NATIVE_MOMENTS:
+    label: AUTHOR-PROOF
+    statement: 'Lambda_gamma(h(P)J(P,Q))=0 for every polynomial h,Q and actual normalized fibre place; legal source transport is exact up to a nonzero determinant factor.'
+    guard: 'No universal nonzero witness is produced.'
+  C0_MOVING_INPUT_MOMENT_LAW:
+    label: AUTHOR-PROOF
+    depends_on: [C0_WEIGHTED_NATIVE_MOMENTS]
+    statement: 'On a simultaneous normalization stratum, centred moments retain the complete Pdot-cdot integrand; the endpoint vanishes for m>=1 and returns at m=0.'
+    guard: 'No repeated-branch collision crossing or fixed-P induction is inferred.'
+  C0_EXACT_FIBRE_TORSION:
+    label: AUTHOR-PROOF
+    statement: 'For f=P-c, 0 -> ker(delta)/f ker(delta) -> ker(delta_bar) -> M_P[f] -> 0; for a nonsingular primitive pencil the last space is C^(n_c)/C.'
+    guard: 'First torsion only; no exponent bound, coherence or finite generation.'
+  C0_INTEGRAL_FIBRE_PRIMITIVE_DESCENT:
+    label: AUTHOR-PROOF
+    depends_on: [C0_EXACT_FIBRE_TORSION]
+    statement: 'If every P-c is prime, {R rational: J(P,R) polynomial}=C[x,y]+C(P); scalar fibre-remainder division terminates by decreasing denominator degree.'
+    concurrent_prediction: 5f677251c07b499b87a66c1139d180082a07ed33
+    guard: 'No rational primitive is produced. All-integral fibres are not imported into minimal RNS.'
+  C0_FABER_HIGH_CHANNEL_EQUIVALENCE:
+    label: AUTHOR-PROOF
+    statement: 'In the genuine monic frame D=r(u+v), E=s(u+v), the mate remainder Y-degree <=E-g is equivalent to vanishing scalar channels c_m for E-g<m<E.'
+    guard: 'Neither channel vanishing nor total-degree bounds are proved.'
+  C0_D1_NATIVE_TORSION_WITNESS:
+    label: AUTHOR-PROOF
+    depends_on: [C0_WEIGHTED_NATIVE_MOMENTS]
+    statement: 'For P_e=x+x^(e+1)y, Lambda(P_e^(e-1))=1/e and J(P_e,((1+x^e y)^e-1)/e)=P_e^e recover Ann([1])=(P_e^e).'
+    scope: 'Native reconstruction of an existing D1 family, not new universal closure.'
 
-  R19_APPROX_ROOT_AS_RNS_DESCENT:
+controls:
+  C0_RESIDUE_COMPLETENESS:
+    label: NEGATIVE-CONTROL
+    statement: 'x^2+y^3 has integral fibres and all place residues zero but [1]!=0 by critical evaluation; it is not a Keller component.'
+  C0_APPROXIMATE_ROOT_TOTAL_DEGREE:
+    label: NEGATIVE-CONTROL
+    statement: 'The actual Keller pair ((x+y^2)^3+y,x+y^2) separates projection remainder degree from total remainder degree.'
+  C0_INITIAL_D1_NUMERATOR:
     label: INVALID
-    statement: 'The monic-y approximate-root bounds do not by themselves give a legal ordinary-degree descent of the native RNS pair; no compatible frame/invariant theorem has been proved.'
+    statement: 'The extra-denominator preregistration failed at e=1 and was corrected before acceptance; the failure is preserved.'
 
-  R19_GCD_FILTER:
-    label: CONDITIONAL
-    sha: b0a2a84b425aea1a269a9e94a2414a60df9cf380
-    statement: 'If the repository quotation of Abhyankar et al. 1994 Theorem 3.6 is exact, then for RNS g=u+v is not prime or 4; together with prior bounds this materially narrows numerical survivors.'
-    dependency: 'Exact Theorem 3.6 text was not independently recovered in this checkpoint; repository marks it parallel-reader.'
+inherited_reviewed_scope:
+  checkpoint_13: 09dcc70e983fb167fe07fa1a8fafcea75458cf8d
+  checkpoint_14: 387d3453c83afe9a001f51610177f8728b943557
+  preserved_files: checkpoint-14-preserved/
+  R19_MONIC_APPROXIMATE_ROOT: {label: INDEPENDENT-PASS, guard: "Coefficient ring contains 1/r; characteristic zero alone is insufficient."}
+  R19_RNS_TWO_INFINITY_POINTS: {label: INDEPENDENT-PASS}
+  R19_GCD_FILTER: {label: CONDITIONAL, guard: "Earlier review boundary of imported Theorem 3.6 retained."}
+  U5_STRUCTURAL_REDUCTION: {label: INDEPENDENT-PASS}
+  R17_ALL_ROW_HALF_DIVISIBILITY: {label: INDEPENDENT-PASS}
+  R17_SHARED_SIGNED_FACE: {label: INDEPENDENT-PASS}
+  R17_NORMAL_COFACTOR_RIGIDITY: {label: INDEPENDENT-PASS}
+  R17_CONDUCTOR_IDENTITIES: {label: INDEPENDENT-PASS}
+  RNS_SLOPE_ONE_SECTOR: {label: INDEPENDENT-PASS}
+  C0_LIOUVILLE_RESIDUE_INVARIANCE: {label: INDEPENDENT-PASS}
+  guard: 'All scopes and controls in checkpoints 10-14 retained, not expanded.'
 
-  R18_CONSTRAINT_SCRIPT:
-    label: EXACT-COMPUTATION
-    statement: 'constraints.py exactly reproduces the encoded degree filters and symbolic ansatz identities; it cannot certify the imported literature theorems themselves.'
-
-  R19_LANG_POSITIVE_SLOPE_EQUIVALENCE:
-    label: INDEPENDENT-PASS
-    statement: 'Lang 1991 published abstract explicitly says JC2 is equivalent to eliminating positive-slope Newton-polygon edges. RNS positive-face elimination is therefore terminal-equivalent in historical scope, not a smaller subproblem.'
-
-  R19_RNS_TWO_INFINITY_POINTS:
-    label: INDEPENDENT-PASS
-    statement: 'Because P_top=x^(ru)y^(rv), the projective curve P=0 meets Z=0 set-theoretically exactly at [1:0:0] and [0:1:0].'
-    guard: 'Points are not branches and do not determine Q-pole behavior.'
-
-  R19_FIBRE_AT_INFINITY_COMPOSITION:
+terminal_frontier:
+  RNS_NATIVE_WITNESS_PRODUCER:
     label: OPEN
-    statement: 'The normalized branch count over the two infinity points and the claim that both directions carry Q->infinity are not derived from current RNS edge data.'
-
-  PLAN_NO_COUNTEREXAMPLE_WORDING:
-    label: INVALID
-    statement: 'Literal "No polynomial plane Keller counterexample exists either" cannot coexist with terminal OPEN; read only as "none has been produced/verified".'
-
-reviewed_frontier:
-  U5_STRUCTURAL_REDUCTION: {label: INDEPENDENT-PASS, produces: RNS_RECTANGULAR_RESIDUAL}
-  R17_SLOPE_ONE_SECTOR: {label: INDEPENDENT-PASS, sha: 86db4e0295c25f6779b97e078db8c8600a31b9f9}
-  R19_APPROXIMATE_ROOT_FRAME:
-    label: INDEPENDENT-PASS
-    blocker: 'Need a legal compatible monic frame and the extra coefficient statement E_(s-1)=0 before it can produce the desired stronger remainder bound or descent.'
-  RNS_RECTANGULAR_RESIDUAL:
+    statement: 'For every remaining native RNS input, construct a nonzero exact witness against sum c_m J(P_hat,Phi_m)=kappa or a literal solution.'
+  KALIMAN_RNS_COMPATIBILITY:
     label: OPEN
-    new_constraints:
-      - 'g=u+v>=16 from previously imported degree bounds'
-      - 'conditional per-pair composite-gcd restriction from quoted ABH94 Theorem 3.6'
-      - 'slope-one signed faces excluded'
-      - 'P=0 has exactly two set-theoretic points at infinity'
-    blocker: 'No all-slope/native support contradiction, no compatible approximate-root descent, and no two-direction branch/pole theorem from the RNS edge data.'
-  R19_NONPROPER_PRIMARY: {label: OPEN}
-  R19_FIBRE_AT_INFINITY: {label: OPEN}
+    statement: 'All-integral fibres and degree-minimal RNS cannot currently be assumed on the same representative.'
+  REPEATED_BLOCK_NATIVE_TRANSPORT: {label: OPEN}
   CONDUCTOR_UNIT: {label: OPEN}
   G1_UNIVERSAL_FE: {label: OPEN}
   D1_GLOBAL_STABILITY: {label: OPEN}
@@ -87,30 +91,11 @@ reviewed_frontier:
   HC3_RESIDUAL_PRODUCER: {label: OPEN}
   X3_ACTUAL_PAIR: {label: OPEN}
 
-compositions:
-  U3_U5_RNS_TERMINAL:
-    label: OPEN
-    blocker: 'Approximate-root frame does not yet supply legal RNS descent or E_(s-1)=0; unequal signed slopes remain.'
-  G1_P1:
-    label: OPEN
-    blocker: 'Universal finite-end unramifiedness absent.'
-  D1_ZERO_DIFFERENT_ROUTE:
-    label: OPEN
-    blocker: 'No global stable normalization/unit different theorem.'
-  P3_P2:
-    label: OPEN
-    guard: 'P2 selected finite-image and c_E>=2 premises mandatory.'
-    blocker: 'Universal actual-plane attachment impossibility plus guarded exhaustion absent.'
-  HC3_U4:
-    label: OPEN
-    blocker: 'Composite/two-root residual regimes remain; JD is intended output, not an assumed premise.'
-  X3_X2:
-    label: OPEN
-    blocker: 'No actual bracket-one pair.'
-
-terminal:
-  JC2_PROOF: OPEN
-  JC2_COUNTEREXAMPLE: OPEN
-  checks: 'Fresh refs/current files read. Approximate-root recursion, D-adic degree consequence, projective two-point geometry and degree arithmetic independently reconstructed. Lang/Chau public abstracts spot-checked. Exact ABH94 Theorem 3.6 page not recovered. No repository gate, R18 checker or CAS corpus rerun.'
+verification:
+  label: EXACT-COMPUTATION
+  assertions: 226
+  result: PASS
+  full_repository_gate: NOT_RUN
+  independent_mathematical_review: NOT_RUN
+  lean_build: NOT_RUN
   terminal_word: OPEN
-# OPEN

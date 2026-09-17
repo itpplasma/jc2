@@ -1,44 +1,55 @@
-# R16-C0 exact observed-versus-audited branch/SHA record
+# R16-C0 observed versus consumed provenance
 
-Date: 2026-09-17. Checkpoint 14. Repository: `itpplasma/jc2`.
-Previous controller checkpoint: `09dcc70e983fb167fe07fa1a8fafcea75458cf8d`.
+17 September 2026. Checkpoint 15. Repository `itpplasma/jc2`.
+Initial C0 `09dcc70e983fb167fe07fa1a8fafcea75458cf8d` is an ancestor of main
+`b0a2a84b425aea1a269a9e94a2414a60df9cf380`. Before our write, the controller
+advanced concurrently to `387d3453c83afe9a001f51610177f8728b943557` (checkpoint 14).
+The four changed files were re-read completely and are copied verbatim under
+`checkpoint-14-preserved/`. That new controller head is the FIRST parent and
+main the second parent of the reconciliation commit. The resulting update of
+the existing controller is fast-forward, without discarding either history.
+The existing controller alone is advanced; no new
+branch, main write, sibling write or force update is authorized.
 
-## Current refs
+## Initial complete live collection and subsequent refresh
 
-Fresh authorized GitHub refs immediately before this review showed:
-
-| Ref | Observed SHA | Audit |
+| Ref | Initial observed SHA | Subsequent observation / consumed scope |
 |---|---|---|
-| `main` | `b0a2a84b425aea1a269a9e94a2414a60df9cf380` | Twenty commits beyond checkpoint-13 observed main; R18/R19 literature/strategy integration plus checkpoint-13/slope-one merges. Material provenance and scoped mathematical delta audited here. |
-| `worker/r16-c0-terminal-referee-20260916` | `09dcc70e983fb167fe07fa1a8fafcea75458cf8d` | Checkpoint 13; current controller base before checkpoint 14. |
-| `worker/r17-repeated-face-global-closer-20260917` | `5f677251c07b499b87a66c1139d180082a07ed33` | OPEN predictions only: irreducible-fibre primitive descent and native staircase. No promoted theorem. |
+| main | 141035be8ee2376c9f41092c1af44c4d947ddaad | Advanced to b0a2a84b425aea1a269a9e94a2414a60df9cf380; updated AGENTS, PLAN, literature/irreducible-fibre programme, integrated controller and slope-one packet consumed. Imported numerical claims are not independently re-proved here. |
+| worker/r16-c0-terminal-referee-20260916 | 09dcc70e983fb167fe07fa1a8fafcea75458cf8d | Advanced to 387d3453c83afe9a001f51610177f8728b943557 before write; checkpoint 14 re-read and preserved verbatim and in merge ancestry. |
+| worker/r17-repeated-face-global-closer-20260917 | 1afa70ee6d6764a73ba34166e136114c2f07492d | Advanced via 5f677251c07b499b87a66c1139d180082a07ed33 to merge a51e3c0e5526c5805f81f8bcf9c9ae4a566dbacf; its exact integral-fibre primitive and staircase predictions were read. The primitive target overlaps this packet; no independent review or novelty follows from concurrence. |
+| worker/r17-rns-cas-union-20260917 | a8497ced793c21d9f5c37d587e5977171020cb11 | Ancestor of initial main; ref subsequently retired after integration. Existing finite dual corpus is calibration, not new search evidence. |
+| worker/r17-slope-one-support-wedge-20260917 | 05df3daa7dd2f2b37cb4be01e38fe02b22686b43 | Seven commits beyond 1afa70ee6d6764a73ba34166e136114c2f07492d; complete theorem/native dual read. Subsequently integrated on main and ref retired. |
 
-The worker ref collection contained no other live producer refs. In particular all named R16/R15/one-shot producer refs from the controller contract are absent as refs; their integrated mathematics remains in main/history and is not treated as deleted.
+The latest complete collection exposes main, C0 and repeated-face only. No max,
+other worker or feature ref was exposed. Deleted refs do not delete mathematics.
+No unobserved R18/R19 worker branch is claimed; their new work is on main.
 
-## Requested historical packets
+## Previously audited pins, preserved
 
-| Requested packet | Last audited mathematical SHA | Current delta | Label |
-|---|---|---|---|
-| U3 universal descent | `4124e21cec7d236416f79dc260760e45a7baed4d` | integrated, no new packet under named ref | DUPLICATE |
-| U4 weighted Jung | `70f8839724b1c5f1e285cb85e7a1483b29e9ddf5` | integrated, no new packet under named ref | DUPLICATE |
-| G1 finite-end | `908d3567363fadc37e9be13c14e543e670de2ed4` | integrated, no new packet under named ref | DUPLICATE |
-| D1 stable lattice/different | `5b7b9fd751bc5ed1e337c76055edc844dc4a9b17` | integrated, no new packet under named ref | DUPLICATE |
-| X3 minimal Poisson | `afd41f02a629375e468125df7761e73b6d20ce49` | integrated, no new packet under named ref | DUPLICATE |
-| HC3 coprime Pluecker | `53d9a4fee3f39b298fac675f56ae61234c56ea70` | integrated, no new packet under named ref | DUPLICATE |
-| P3 finite-image attachment | `f3e71f95fe54acf27819e0e3b28585dfc9275492` | integrated, no new packet under named ref | DUPLICATE |
-| R15-U2 arbitrary-degree fibre | `041f533d5d13027f2395a35e04ce250125de9e8d` | integrated, no new packet under named ref | DUPLICATE |
-| one-shot boundary/cokernel | `22d4f70d076d5e85e0618c957a982adfb118cffd` | integrated, no new packet under named ref | DUPLICATE |
-| one-shot Pluecker/Newton | `7574fda5ad0636b89e988bd2ee53bc2959aa42d2` | integrated, no new packet under named ref | DUPLICATE |
+U3 4124e21cec7d236416f79dc260760e45a7baed4d;
+U4 70f8839724b1c5f1e285cb85e7a1483b29e9ddf5;
+G1 908d3567363fadc37e9be13c14e543e670de2ed4;
+D1 5b7b9fd751bc5ed1e337c76055edc844dc4a9b17;
+X3 afd41f02a629375e468125df7761e73b6d20ce49;
+HC3 53d9a4fee3f39b298fac675f56ae61234c56ea70;
+P3 f3e71f95fe54acf27819e0e3b28585dfc9275492;
+R15-P1 b91484183ef88ad999f395a528b1a02dda18b2c6;
+R15-P2 2fd3e4eb3de015eceb3ce58624512eb6134c6e3a;
+R15-X1 777467962092a1060b9a8e94de28f9f89c12368c;
+R14-X2 a4a52d98d2058675f488e89827dcbbd79e2d388f;
+R15-HC2 5f3e63293b7c8fababd4f3609978ca9780dfba6b;
+R15-U2 041f533d5d13027f2395a35e04ce250125de9e8d;
+one-shot boundary 22d4f70d076d5e85e0618c957a982adfb118cffd;
+one-shot Pluecker 7574fda5ad0636b89e988bd2ee53bc2959aa42d2.
 
-Supporting audited pins remain R15-P1 `b91484183ef88ad999f395a528b1a02dda18b2c6`, R15-P2 `2fd3e4eb3de015eceb3ce58624512eb6134c6e3a`, R15-X1 `777467962092a1060b9a8e94de28f9f89c12368c`, R14-X2 `a4a52d98d2058675f488e89827dcbbd79e2d388f`, and R15-HC2 `5f3e63293b7c8fababd4f3609978ca9780dfba6b`.
+Integrated R17 mathematical heads: RNS 18f965dfb5e91c4140352bda4cb0d0b23cf378de;
+valuation 96650b1933fd3a7a87ef887f8d83929e9629369f;
+conductor 69a62303497473066bd48488355fa931e1662de9;
+last-row f7847086c1bced4256bab30366d9df0bdf971b2e;
+Astra c7b5936fe66879c9f5bb8be32f7290d38776475a;
+constructive 190f2384a92868d7dea15e771c042b59792f03d8.
 
-## New main provenance audited
-
-- `4a30bb6fd131c77b7762ca040eefedbc582962d8` merges C0 checkpoint 13.
-- `cd3df3802e5f80bcf3e6c1e5cb7208d2e41fc180` merges the slope-one support-wedge packet.
-- `9853e8a63de9e49a9e99de6de827c3b778f2ab2b`, `74af1717b01ce228bc3b4de9aeacdef763784d2b`, `141035be8ee2376c9f41092c1af44c4d947ddaad`, `04fdfeae2ba8513a33e32f1160a98ef9a1629344`, and `b0a2a84b425aea1a269a9e94a2414a60df9cf380` carry the R18/R19 literature constraints, approximate-root frame and nonproper/fibre interfaces.
-- The new live repeated-face commits `56c76485b3ad2ce55a35a2a38e62b9ec234a4e74` and `5f677251c07b499b87a66c1139d180082a07ed33` are prediction/ownership checkpoints, not mathematical completion.
-
-No observed ref contains terminal PROOF or COUNTEREXAMPLE. This referee did not rerun main's gate or producer checker suites.
-
-OPEN
+These historical pins retain their previous review labels. No wholesale replay
+or new independent promotion is claimed. New packet results are AUTHOR-PROOF
+and EXACT-COMPUTATION; terminal verdict OPEN.

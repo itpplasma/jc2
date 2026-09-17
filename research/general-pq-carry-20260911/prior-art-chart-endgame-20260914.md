@@ -70,7 +70,7 @@ comparisons, none done here:
 
 ### 1.2 What GGV/GGHV do prove about gcd
 
-- **`B >= 16` is Heitmann's** (JPAA 64 (1990) 35-72, DOI 10.1016/0022-4049(90)90007-4). GGV
+- **`B >= 16` is Heitmann's** (JPAA 64 (1990) 35-72, DOI 10.1016/0022-4049(90)90005-3). GGV
   arXiv:1401.1784 = J. Algebra 471 (2017) 13-74, abstract (verbatim): "We give an elementary proof
   of the result of Heitmann in [6], which states that `gcd(deg(P),deg(Q)) >= 16` for any
   counterexample `(P,Q)`." Also "`B != 2p` for all prime `p`."

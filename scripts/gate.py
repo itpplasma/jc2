@@ -30,7 +30,7 @@ DEFAULT_CWD = "research/general-pq-carry-20260911"
 DEFAULT_CAP = 300
 DEFAULT_JOBS = 8
 FAST_TIER_SECONDS = 60
-QUALIFYING_PREFIXES = ("PROVED-HERE", "AUTHOR", "EXACT", "CONDITIONAL")
+QUALIFYING_PREFIXES = ("PROVED-HERE", "INDEPENDENT", "AUTHOR", "EXACT", "CONDITIONAL")
 LOG_TAIL_BYTES = 20000
 
 
@@ -169,6 +169,15 @@ def changed_yaml_json_files() -> list[str]:
     return sorted(f for f in files if f.endswith((".yaml", ".yml", ".json")) and (REPO / f).is_file())
 
 
+def run_drift_check() -> tuple[bool, str]:
+    """Structural guards: single dashboard, no diary, live graph, verified citations."""
+    proc = subprocess.run(
+        [sys.executable, str(REPO / "scripts" / "drift_check.py")],
+        cwd=REPO, capture_output=True, text=True, timeout=120,
+    )
+    return proc.returncode == 0, proc.stdout + proc.stderr
+
+
 def validate_yaml_json() -> list[str]:
     errors = []
     for f in changed_yaml_json_files():
@@ -281,10 +290,14 @@ def main() -> int:
         print("PROOF-MAP-ERROR")
         print(map_out[-4000:])
 
+    drift_ok, drift_out = run_drift_check()
+    if not drift_ok:
+        print(drift_out.strip())
+
     print_table(rows, unfrozen)
 
     failed = [nid for nid, (state, _s) in rows.items() if state in ("FAIL", "TIMEOUT")]
-    ok = not failed and not validation_errors and map_ok
+    ok = not failed and not validation_errors and map_ok and drift_ok
     if not ok:
         print("\nGATE FAILED")
         if failed:
@@ -293,6 +306,8 @@ def main() -> int:
             print("  YAML/JSON validation errors:", len(validation_errors))
         if not map_ok:
             print("  proof map build failed")
+        if not drift_ok:
+            print("  structural drift check failed (scripts/drift_check.py)")
     return 0 if ok else 1
 
 
