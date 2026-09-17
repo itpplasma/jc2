@@ -538,6 +538,27 @@ nodes:
   - docs/critical-review-20260917.md
   - docs/literature-statements.yaml
 
+- id: R19_FIBRE_AT_INFINITY
+  status: OPEN
+  depends_on: [R19_NONPROPER_PRIMARY, R17_RNS_TWO_EDGE_MONOMIAL_SHORT_EDGE]
+  statement: Chau 1999 Theorem A makes JC2 equivalent to Q|_{P=0} having a single pole, so a counterexample needs at least two branches at infinity of {P=0} along which Q tends to infinity. For the RNS survivor the ordinary leading form is the monomial H^r, so {P=0} meets the line at infinity only at [1:0] and [0:1] - exactly the two axis directions the two-edge theorem already controls.
+  result: A direct consumer for the two-edge monomial short-edge theorem - BOTH axis directions must carry a Q-pole branch, which is a condition on the edge data we already compute.
+  boundary: The count of branches per direction, and whether each carries Q -> infinity, has not been computed from the RNS edge data. Chau's theorem is an equivalence for the conjecture and is used only in the negative direction.
+  files:
+  - docs/literature-statements.yaml
+  - research/literature/02-fibre-and-euler-constraints.md
+
+- id: R19_EULER_ARITHMETIC
+  status: AUTHOR-PROOF
+  depends_on: [R19_NONPROPER_PRIMARY]
+  statement: From Chau 1999 Theorem C, r(chi_Q - N) = s(chi_P - N) with N the geometric degree, so coprimality gives chi_P = N + r t and chi_Q = N + s t for a single integer t, with t != 0 for a counterexample; Chau 1999 Theorem 4.6 forces at least four punctures on a generic Q-fibre, hence chi_Q <= -2 and t < 0.
+  result: The (m r, m s) shape appears a third time, now in topology, alongside the A_f parameterization degrees and the face-multiplicity condition. All three are arithmetic in the same coprime pair.
+  boundary: The symmetric statement for P-fibres was reported for Q; the P-version is recorded as conditional. Euler characteristics are not determined by (g,r,s) alone.
+  files:
+  - research/literature/02-fibre-and-euler-constraints.md
+  - research/literature/check_statements.py
+  checker: research/literature/check_statements.py
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.

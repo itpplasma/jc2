@@ -263,3 +263,72 @@ statements:
   our_notation: "Any construction that produces escaping arcs whose target limits sweep out a graph over the P-value contradicts the Jacobian hypothesis. The R17 first-face argument becomes a special case, and its simple-root hypothesis is not needed for this step."
   uses: [R19_DEGREE_RATIO_OBSTRUCTION]
   caveats: "Uses that Chau's parameterization is the proper one, unique up to affine reparameterization. That uniqueness step is elementary but must be written out."
+
+# --- statements returned by a parallel reader (Sonnet), 17 September 2026.
+# `reader: parallel-reader` records that the controller did not read these
+# locations itself; they are QUOTED-CHECKED at the reader's report and must be
+# spot-checked before any of them becomes load-bearing.
+
+- id: CHAU99-THMA
+  paper: chau-1999
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 71 (1999), Theorem A, p. 288"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "JC2 is equivalent to: whenever J(P,Q) is a nonzero constant, the restriction of Q to the curve P=0 has only one pole - exactly one branch at infinity of {P=0} along which Q tends to infinity."
+  our_notation: "A counterexample forces {P=0} to have AT LEAST TWO branches at infinity along which Q -> infinity. For the RNS survivor the ordinary leading form is the monomial H^r = x^{ru} y^{rv}, so {P=0} meets the line at infinity only in the two directions [1:0] and [0:1] - the count is pinned between two and two."
+  uses: [R19_FIBRE_AT_INFINITY]
+  caveats: "An equivalence for the whole conjecture; usable here only in the negative direction, applied to the assumed counterexample."
+
+- id: CHAU99-THMC
+  paper: chau-1999
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 71 (1999), Theorem C, p. 288"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "J(P,Q) a nonzero constant"
+  statement: "deg P * (chi_Q - deg_geo f) = deg Q * (chi_P - deg_geo f), with chi_P, chi_Q the Euler characteristics of the generic fibres; hence if deg P != deg Q then f is an automorphism whenever chi_P = chi_Q."
+  our_notation: "With deg P = g r, deg Q = g s and N = deg_geo f = mu: r(chi_Q - N) = s(chi_P - N), so gcd(r,s)=1 gives chi_P = N + r t and chi_Q = N + s t for ONE integer t, and a counterexample needs t != 0. The same (m r, m s) shape as the A_f parameterization, now in topology."
+  uses: [R19_EULER_ARITHMETIC]
+
+- id: CHAU99-T46
+  paper: chau-1999
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 71 (1999), Theorem 4.6 and Proposition 4.7, p. 307"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "f is an automorphism if {Q=0} has at most two punctures, or if the generic fibre of Q has at most three punctures; and the number of exceptional values of Q is never exactly one."
+  our_notation: "A counterexample needs a generic Q-fibre with at least four punctures, hence chi_Q <= -2 when that fibre has genus zero. Combined with CHAU99-THMC this forces t < 0."
+  uses: [R19_EULER_ARITHMETIC]
+
+- id: CHAU07-LINECOMP
+  paper: chau-arxiv-0710
+  cite: "Nguyen Van Chau, arXiv:0710.5212, corollary preceding Theorem 1.2, p. 3"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "If A_f has an irreducible component isomorphic to the affine line C, then f must have singular points."
+  our_notation: "A Keller pair has no singular point at all, so NO component of A_f is isomorphic to C. This is the published form of the line-component input that U2 and the R17 first-face argument already consume, and it is independent of the degree-ratio corollary DERIVED-NOGRAPH."
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION]
+  caveats: "Confirm that 'singularity of f' in this paper means a point where J(P,Q)=0; the introduction's characterisation supports that reading."
+
+- id: CHAU07-DICRIT
+  paper: chau-arxiv-0710
+  cite: "Nguyen Van Chau, arXiv:0710.5212, Introduction relations (i)-(iii), p. 2"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "A Newton-Puiseux series phi is dicritical for f when it is horizontal for P or Q with both exponents zero; then f along phi has a nonconstant leading map f_phi whose image is a component of A_f, and A_f is exactly the union of the images f_phi(C) over dicritical series."
+  our_notation: "The branches-at-infinity to components-of-A_f dictionary. This is the precise mechanism our escaping-branch construction needs: a face of the Newton polygon that yields a dicritical series yields a component of A_f, whose parameterization degrees are then constrained by CHAU04-T1."
+  uses: [R19_DEGREE_RATIO_OBSTRUCTION, R19_NONPROPER_PRIMARY]
+
+- id: LEWEBER94-HYP
+  paper: le-weber-1994
+  cite: "Le, Weber, Kodai Math. J. 17 (1994), standing hypothesis p. 375 and Main Theorem pp. 378-379"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "Under the standing hypothesis that f has no critical point, and with A(f) non-empty and a second critical-point-free g, dicritical/bamboo data of the minimal compactification obstruct (f,g) from being a Jacobian pair in the two stated cases."
+  our_notation: "NOT directly applicable: 'no critical point' is a hypothesis on the SINGLE polynomial f, strictly stronger than our J(P,Q)=kappa on the pair. Applying it to our P would assume something we have not proved."
+  uses: []
+  caveats: "The reader confirms the hypothesis is standing for the whole paper. Recorded mainly so that nobody imports it by analogy."
