@@ -162,22 +162,44 @@ Status (chris, 17 Sep 14:10): merged all ten live worker branches into `main`, a
 
 ## Branch hygiene — 17 September
 
-Merged into `main` at these heads, then deleted locally and on `origin`:
+All ten live worker branches are merged into `main` at these heads:
 
-    worker/r17-rns-terminal-solver-20260917        18f965df
-    worker/r17-repeated-root-valuation-tower-...   96650b19
-    worker/r17-conductor-gluing-20260917           69a62303
-    worker/r17-arbitrary-rank-last-row-20260917    f7847086
-    worker/r17-astra-terminal-synthesis-20260917   c7b5936f
-    worker/r17-constructive-counterexample-...     190f2384
-    worker/r17-repeated-face-global-closer-...     e0141d7a
-    worker/r17-slope-one-support-wedge-20260917    e0141d7a
-    worker/r16-c0-terminal-referee-20260916        825fb7f2
-    worker/r17-rns-cas-union-20260917              a8497ced
+    worker/r17-rns-terminal-solver-20260917          18f965df   deleted
+    worker/r17-repeated-root-valuation-tower-2026..  96650b19   deleted
+    worker/r17-conductor-gluing-20260917             69a62303   deleted
+    worker/r17-arbitrary-rank-last-row-20260917      f7847086   deleted
+    worker/r17-astra-terminal-synthesis-20260917     c7b5936f   deleted
+    worker/r17-constructive-counterexample-20260917  190f2384   deleted
+    worker/r17-repeated-face-global-closer-20260917  e0141d7a   LIVE
+    worker/r17-slope-one-support-wedge-20260917      e0141d7a   LIVE (same head)
+    worker/r16-c0-terminal-referee-20260916          825fb7f2   LIVE
+    worker/r17-rns-cas-union-20260917                a8497ced   LIVE
 
-Stale local refs deleted (all already ancestors of `main`): `max`, `t9mix3/t9ms/t9socle/t9h10x/t9d9/t9mod/t9h5`, `rbcas-20260914`, `h9fan-20260914`, `worker/rank4-cluster-ledger-union-20260916`, `worker/r11-gordian-knot-universal-20260916-fable`. The pre-cleanup backup `backup/chris-before-main-only-20260913-9842836` (head `98428360`, two merge commits of the retired two-ended route) was deleted; restore with `git update-ref refs/heads/backup 98428360` while it remains in the reflog.
+Branches idle for more than two hours were deleted after the merge; the four
+that moved inside the window stay open for their workers. Stale local refs
+deleted, all already ancestors of `main`: `max`, `t9mix3/t9ms/t9socle/t9h10x/
+t9d9/t9mod/t9h5`, `rbcas-20260914`, `h9fan-20260914`,
+`worker/rank4-cluster-ledger-union-20260916`,
+`worker/r11-gordian-knot-universal-20260916-fable`. The pre-cleanup backup
+`backup/chris-before-main-only-20260913-9842836` (head `98428360`, two merge
+commits of the retired two-ended route) was deleted; restore with
+`git update-ref refs/heads/backup 98428360` while it is still in the reflog.
+Eleven abandoned worktrees under an old session scratchpad and
+`/tmp/opencode/jc2-rank4` were released to free those refs; about forty
+detached-HEAD worktrees from dead sessions remain and should be pruned in a
+separate chunk.
 
-Gate state: `docs/proof-graph.yaml` now carries nine checker-bearing nodes, all frozen PASS, and `python3 scripts/gate.py` exits 0 in seconds. Three repairs were needed. (i) Before this integration the consolidated graph listed no `.py` checker at all, so the gate selected zero nodes and was green vacuously — the R14/R15/R16 consolidations dropped the 132-134 checker references the pre-R14 graph carried, and the 116 pre-R14 frozen entries are still orphaned and must be re-attached or retired in a separate chunk. (ii) The merged referee packet ended `live-proof-dag.yaml` with a bare `OPEN` token, which failed YAML validation and the whole gate; it is now a comment. (iii) `INDEPENDENT-PASS` was not in the gate's qualifying prefixes, so the strongest status in the repository was never gated; `scripts/gate.py` now qualifies it.
+Gate state: `docs/proof-graph.yaml` now carries nine checker-bearing nodes, all
+frozen PASS, and `python3 scripts/gate.py` exits 0 in seconds. Three repairs
+were needed. (i) Before this integration the consolidated graph listed no `.py`
+checker at all, so the gate selected zero nodes and was green vacuously - the
+R14/R15/R16 consolidations dropped the 132-134 checker references the pre-R14
+graph carried, and the 116 pre-R14 frozen entries are still orphaned and must be
+re-attached or retired in a separate chunk. (ii) The merged referee packet ended
+`live-proof-dag.yaml` with a bare `OPEN` token, which failed YAML validation and
+the whole gate; it is now a comment. (iii) `INDEPENDENT-PASS` was not in the
+gate's qualifying prefixes, so the strongest status in the repository was never
+gated; `scripts/gate.py` now qualifies it.
 
 ## Promotion policy
 
