@@ -1,24 +1,32 @@
 metadata:
-  version: r24-terminal-transverse-20260917
+  version: r24-terminal-transverse-20260917b
   repository_status: OPEN
   terminal_success: false
-  base: ce99bc79052d44067147a2a82494fb64fcb7ff26
+  base: adb5263adba42d0ee930fa4036c21e4e0ff6fa33
   inherited_graph: docs/proof-graph-r23.yaml
   primary_frontier: R24_FIRST_LEAKAGE_DIVISIBILITY
   secondary_frontier: R24_IMMERSED_NODE_EXCLUSION
   full_gate: NOT_RUN
+  branch_audit:
+    worker/r16-c0-terminal-referee-20260916: {head: 375c9b545d0a00338b7180ac372753f5252fbb4d, ahead_by: 1, behind_by: 42, disposition: evidence-consumed-not-merged}
+    worker/r22-coupled-repair-luna-20260917: {head: 4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b, ahead_by: 0, behind_by: 36}
+    worker/r22-low-digits-luna-20260917: {head: 961d55701526920d4316a4fbd4688de90e4dd375, ahead_by: 0, behind_by: 30}
+    worker/r22-split-cluster-sol-20260917: {head: c209b79407654e58c3c1cdae44de76f63ab55626, ahead_by: 0, behind_by: 34}
+    worker/r22-zero-root-sol-20260917: {head: e40decb0f37822121254073da448972c53ad28c6, ahead_by: 0, behind_by: 41}
+  referee_checkpoint_21: 375c9b545d0a00338b7180ac372753f5252fbb4d
+  referee_note: Checkpoint 21 independently passes the R23 simple-cluster divisibility, low-row common-root identities and pre-parameter nonsplitting in their stated scopes. Its dashboard is based on pre-R24 main, so its evidence is recorded here rather than merging stale controller files over the R24 frontier.
 
 nodes:
 - id: R24_HOSTILE_REVIEW_SIMPLE_CLUSTER
   status: INDEPENDENT-PASS
-  statement: The R23 simple-cluster first-row divisibility proof was independently reconstructed in the exact simple-root maximal-span even-u scope.
+  statement: The R23 simple-cluster first-row divisibility proof was independently reconstructed in the exact simple-root maximal-span even-u scope. Controller checkpoint 21 independently reaches the same scoped verdict.
   boundary: No repeated-root or later-row extension.
   files:
   - research/r24-common-prefix/00-hostile-review.md
 
 - id: R24_HOSTILE_REVIEW_PREPARAMETER
   status: INDEPENDENT-PASS
-  statement: The pre-parameter nonsplitting argument was independently reconstructed using the residue-field degree inequality over C(p)((t)).
+  statement: The pre-parameter nonsplitting argument was independently reconstructed using the residue-field degree inequality over C(p)((t)); controller checkpoint 21 independently passes the same scoped inference.
   boundary: Depends on the already reviewed degree-r target orbit and does not cover repeated face roots.
   files:
   - research/r24-common-prefix/00-hostile-review.md
