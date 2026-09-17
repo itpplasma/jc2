@@ -1,13 +1,13 @@
 metadata:
-  version: r25-source-degree-20260918b
+  version: r25-source-degree-20260918c
   repository_status: OPEN
   terminal_success: false
   inherits:
   - docs/proof-graph-r25-global.yaml
   - docs/proof-graph-r25-six-sheet.yaml
   scope: standing terminal (r,s)=(2,3), primitive-(1,2), maximal-span squarefree even-u sector
-  primary_frontier: R25_SOURCE_DEGREE_HOSTILE_REVIEW_AND_U4V5
-  supersedes_as_live_frontier: R25_SIX_SHEET_LINE_INFINITY_INERTIA
+  primary_frontier: R25_G36_DECORATED_SOURCE_PACKET
+  supersedes_as_live_frontier: R25_SOURCE_DEGREE_HOSTILE_REVIEW_AND_U4V5
   full_gate: NOT_RUN
 
 nodes:
@@ -42,42 +42,66 @@ nodes:
   status: AUTHOR-PROOF
   depends_on:
   - R25_GENERIC_SOURCE_DEGREE_BUDGET
-  statement: At the smallest surviving RNS point (u,v,e)=(4,5,5), one has 10<=mu<=17 and the total source-degree contribution of all affine boundary divisors other than the selected one is at most 20-mu. Each such divisor costs at least three units.
-  result: The number of other affine boundary divisors is at most floor((20-mu)/3). For mu=15,16,17 there is exactly one; it has source coefficient a1=1, residue degree f1=1 and Chau multiplier m1=1, hence D1 is a cubic and the generic target-infinity source-degree contribution is exactly 18.
+  statement: At the formerly smallest R25 arithmetic point (u,v,e)=(4,5,5), one has 10<=mu<=17 and the total source-degree contribution of all affine boundary divisors other than the selected one is at most 20-mu. Each such divisor costs at least three units.
+  result: The conditional packet arithmetic remains a valid control, but imported degree theorems exclude u+v=9 from every genuine Keller counterexample. It is not a live JC2 survivor.
   files:
   - research/r25-terminal-algebraization/22-smallest-survivor-boundary-budget.md
+  - research/r25-terminal-algebraization/23-imported-degree-filter-reset.md
 
 - id: R25_U4V5_TOP_INFINITY_PASSPORTS
   status: AUTHOR-PROOF
   depends_on:
   - R25_U4V5_FINITE_BUDGET
   - R25_SOURCE_INFINITY_DISCREPANCY
-  statement: For mu>=15 let c_inf be the generic line-at-infinity inertia cycle count. Then c_inf<=18-mu and the projective degree/sign relation gives B+c_inf odd, where e1+B=mu-6. For mu=17, c_inf=1 and the unique infinity divisor has (e,f,a,k)=(17,1,18,19), so lambda is a 17-cycle.
-  result: At mu=17 the allowed affine packets are (e1,B)=(3,8),(5,6),(7,4),(9,2),(11,0). The affine monodromy is A17 by primitivity and the classical Jordan 5-cycle theorem. This is consistent but reduces the extremal survivor to five explicit correction packets.
+  statement: Conditional on the inadmissible g=9 packet, the note-22 top-sheet source/infinity passport arithmetic follows at its stated scope.
+  result: These packets are retained only as controls. They must not be consumed as live counterexample candidates.
   files:
   - research/r25-terminal-algebraization/22-smallest-survivor-boundary-budget.md
+  - research/r25-terminal-algebraization/23-imported-degree-filter-reset.md
 
-- id: R25_SOURCE_DEGREE_HOSTILE_REVIEW_AND_U4V5
+- id: R25_IMPORTED_DEGREE_RESET_G36
+  status: AUTHOR-PROOF
+  depends_on:
+  - R25_GENERIC_SOURCE_DEGREE_BUDGET
+  statement: In the terminal (r,s)=(2,3) sector put g=u+v, so (deg P,deg Q)=(2g,3g). Imported primary-text-checked literature gives g>=16 and says every hypothetical counterexample pair with max degree <125 is excluded except (72,108) and its reversal.
+  proof: If g<=41 then 3g<125, so (2g,3g) must equal (72,108), hence g=36. Otherwise g>=42. Intersecting g=36 with u positive even, v>u and v<=5u-8 gives exactly u in {8,10,12,14,16}.
+  result: The corrected terminal degree frontier is g=36 or g>=42. The unique low-degree branch consists of (u,v,e)=(8,28,47),(10,26,41),(12,24,35),(14,22,29),(16,20,23), with current mu intervals [94,98],[82,98],[70,98],[58,98],[46,98].
+  files:
+  - research/r18-literature-constraints/01-degree-constraints.md
+  - research/r18-literature-constraints/02-heitmann-corner-and-kaliman.md
+  - research/r25-terminal-algebraization/23-imported-degree-filter-reset.md
+  - research/r25-terminal-algebraization/check_degree_filter_reset.py
+
+- id: R25_PAIR_ONLY_SOURCE_TREE_INSUFFICIENT
+  status: AUTHOR-PROOF
+  statement: The undecorated source discrepancy pairs (a,k) alone cannot exclude coexistence of the note-22 affine candidate (1,e1+2) and infinity candidate (18,19).
+  proof: Repeated blowups at the intersection of the newest exceptional divisor with the strict source line give (1,1),(2,2),...,(18,18); a free blowup gives (18,19). A disjoint free-point chain from a different smooth point of the first (1,1) divisor gives (1,m) for arbitrary m. Both branches coexist in one point-blowup tree.
+  result: Any terminal source-resolution contradiction must retain map decorations, at least valuations nu_E(P),nu_E(Q), residue degree and center/incidence data, rather than only (a,k).
+  files:
+  - research/r25-terminal-algebraization/23-imported-degree-filter-reset.md
+
+- id: R25_G36_DECORATED_SOURCE_PACKET
   status: OPEN
   depends_on:
-  - R25_E3_SECTOR_EXCLUSION
-  - R25_U4V5_TOP_INFINITY_PASSPORTS
-  statement: Independently audit the new source-discrepancy/generic-line argument, then consume the finite (u,v)=(4,5) boundary and infinity passports from the top sheet degrees downward.
-  current_region: u positive even, v>u, v<=5u-8, e=2v-u-1>=5, 2e<=mu<=3(u+v)-10
-  smallest_point: (u,v,e)=(4,5,5), 10<=mu<=17
-  success_condition: Exclude the explicit mu=17,16,15 source-resolution packets or reconstruct them into exact RNS coefficient data; then continue downward in mu. A hostile-review failure of note 21 must repair or retract the affected nodes before any further consumption.
+  - R25_IMPORTED_DEGREE_RESET_G36
+  - R25_PAIR_ONLY_SOURCE_TREE_INSUFFICIENT
+  statement: Consume the actual low-degree terminal survivor g=36 using the full map-decorated source boundary package and literal RNS support.
+  current_region: five packets (u,v,e)=(8,28,47),(10,26,41),(12,24,35),(14,22,29),(16,20,23), with 2e<=mu<=98
+  first_packet: (u,v,e)=(8,28,47), 94<=mu<=98
+  exact_budget: 108=sum_affine a_j*f_j*deg(D_j)+sum_infinity a_Z*f_Z
+  success_condition: Derive an exact valuation/incidence incompatibility with the literal RNS support for all five packets, or reconstruct a surviving decorated packet into exact RNS coefficient equations and subject it to the terminal Keller/noninvertibility test.
 
 blocked_inferences:
-- The note-20 six-sheet line-infinity permutation table is not false; it is superseded only as a live producer because the whole e=3 sector is excluded earlier by the source degree budget.
+- The old (u,v)=(4,5), g=9 packets are not live counterexample sectors. Heitmann's imported g>=16 theorem excludes them before R25 topology or monodromy.
+- Pair-only source discrepancy data (a,k) are insufficient; explicit point-blowup trees realize the proposed note-22 coexistence data.
 - The inequality a_Z>=e_Z+1 applies to divisors dominating the generic target line at infinity. It is not asserted for affine dicritical boundary divisors.
-- The generic target line must avoid the common infinity point and all contracted target points so that every nonproper-curve intersection counted by degree is affine and no contracted divisor enters q^*ell.
-- The forced second component contributes at least three source-degree units, but no multiplier-one assumption is made until it is forced by the mu>=15 residual budget at (u,v)=(4,5).
-- The A17 conclusion at mu=17 is a group classification, not a contradiction.
+- Heitmann's Theorem 2.25 corner list is explicitly submitted without proof in the primary source and is not a usable constraint.
+- Kaliman's irreducible-fibre reduction changes the target coordinates and cannot be inserted into a fixed RNS degree sector without proving compatibility.
 - No repository-wide formal proof or independent hostile review of the new source-degree theorem has yet been run.
 
 ranked_next_work:
-- Hostile-review the source discrepancy identity k-3a=-2e-1, the blowup inequality k>=a, the claim that generic source infinity is contracted, and the generic-line intersection decomposition.
-- For the rigid mu=17 packet, test whether an affine boundary divisor with (a1,f1,m1)=(1,1,1) and e1 in {3,5,7,9,11} can coexist on one source-resolution tree with the unique infinity divisor (e,f,a,k)=(17,1,18,19). Use the affine Keller discrepancy identity k1-3a1=e1-1 as additional source-resolution data.
-- Then treat mu=16 and 15 using c_inf<=2 and <=3 and the parity B+c_inf odd.
-- Compute ordinary source-line coefficients for non-selected dicriticals from RNS/Newton data; a universal a_j>=2 would strengthen the global bound immediately.
-- Preserve constructive symmetry: any source-resolution packet surviving all inequalities should be reconstructed back into exact RNS coefficient equations rather than discarded by unsupported topology.
+- Compile the full map-decorated source-boundary tuple (a_E,k_E,nu_E(P),nu_E(Q),f_E,center/incidence) for the first g=36 packet (8,28,47), keeping literal RNS support.
+- Exploit the narrow 94<=mu<=98 interval together with the exact generic-line budget 108 before doing any broad coefficient search.
+- If an exact identity excludes (8,28), propagate it through the four remaining g=36 packets in order of decreasing e.
+- Reconstruct any surviving decorated packet into exact RNS coefficient equations rather than discarding it by unsupported topology.
+- Only after g=36 is exhausted, move to g>=42 and apply imported gcd filters before coefficient work.
