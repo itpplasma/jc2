@@ -123,6 +123,12 @@ degree >=3; none found. Keep bounded.
 
 **Original-source residue and boundary** (`P1_*`, `P2_*`): interpretation only.
 
+**Reverse non-proper-set reconstruction.** Promoted only as a bounded
+counterexample lane: start from the simplest currently admissible `A_f` shape
+allowed by Chau/Jelonek and solve the lowest resultant compatibility equations
+for an RNS pair. One exact reconstruction is terminal; failure of finitely many
+`R_0`, `M` or degree shapes is scoped evidence only. See
+`docs/unorthodox-ideas.md` B.
 
 **Legacy H9/H10.** A fallback; contact-only, finite-row, scalar-different,
 automatic-descent and finite-jet arguments are refuted as standalone closers.
@@ -140,66 +146,75 @@ review here is a model review; no human referee has read this material.
 
 Owner: chris (controller).
 Status (chris, 18 Sep 00:40): R20 wave complete, all six packets integrated and
-frozen. Four theorems, three refutations - two of them against my own claims -
-and one unconditional negative on the idea the uniformity filter liked best.
-Every item below is now a named finite gap rather than a direction. Map:
-`research/r20/README.md`.
+frozen. Four theorems, three refutations - two against earlier controller
+claims - and one unconditional negative. The unorthodox list has now also been
+hostile-reviewed: only reverse `A_f` reconstruction is promoted to bounded
+mathematical work; published-failure cataloguing is maintenance; the other
+angles are killed or deferred with exact reopen conditions in
+`docs/unorthodox-ideas.md`.
 
-Ranked. Items 1 and 2 are single finite questions; do them first.
+Ranked. The order rewards strict shrinkage of the surviving class rather than
+production of further necessary identities.
 
-1. **Extend the carry-safe channel past `r=2`, `v<=3`**
-   (`R20_CARRY_SAFE_CHANNEL`). No raw term reaches index `r+s-1`, so that
-   channel receives only `carry(r J(D,E_{s-1}))` and `J(P,Q)=kappa` forces
-   **`deg_y J(D,E_{s-1}) < v`** - weaker than the vanishing I claimed and the
-   carry witness refuted. Proved uncontaminated only for `r=2` or `v<=3`; for
-   `r>=3, v>=4` one family may reach the channel. Neither this nor exact
-   vanishing constrains a CONSTANT `E_{s-1}`, so the Tschirnhausen step is
-   owed. The frame algebra is NOT an RNS descent.
+1. **Drop hypothesis (H-gen)** (`R20_HGEN_GAP`). The repeated first mixed face
+   is already excluded whenever its branch is TOTALLY RAMIFIED: `P` is held
+   exactly to `p`, `Q` converges to a polynomial `q_0(p)`, and the image is the
+   graph `{(p,q_0(p))}`, which `DERIVED-NOGRAPH` forbids for `r>=2`. This is the
+   strongest R20 movement because it removes a universal subclass using a
+   global polynomial object. The single gap is a repeated cluster that SPLITS
+   into smaller-index branches, which occurs in an explicit control. Redo the
+   graph construction branch-by-branch without (H-gen), keeping the finite
+   target limit and proper parameterization honest.
 2. **Close the `A<B` relation with the COUPLED system**
-   (`R20_RESIDUE_AB_RELATION`). The coefficient is now explicit: at a simple
-   edge root `alpha` with `p_1(alpha)!=0`, Lagrange inversion gives
-   `Res(x dy) = -B[p_1(alpha)C''-p_1'C'](alpha)/(2C'(alpha)^3)`, so vanishing
-   forces `Delta := p_1 C'' - p_1' C' = 0` at `alpha`. That is a real relation
-   tying the first native row to the edge - but a relation, not a
-   contradiction: `p_1 = lambda C'` satisfies it identically. Only `P` was used;
-   the gap is whether the coupled `P,Q` system - the `L_j` recurrence with its
-   inhomogeneous endpoint - forces `Delta != 0`. Unlike slope one, where `X(0)`
-   is forced nonzero with no freedom left, `Delta` is currently free.
-3. **Count branches, not points.** Chau needs two BRANCHES of `{P=0}` at
-   infinity with `Q -> infinity`; the leading form gives two POINTS, and several
-   branches can lie over one. `R19_FIBRE_AT_INFINITY`.
-4. **Drop hypothesis (H-gen)** (`R20_HGEN_GAP`). The repeated first mixed face
-   is excluded whenever its branch is TOTALLY RAMIFIED: the image is the graph
-   `{(p,q_0(p))}`, which `DERIVED-NOGRAPH` forbids for `r>=2`. Two corrections
-   came with it - `r | k` is trivially true and powerless, and note 12's
-   simple-root case is vacuous. The gap is a cluster that SPLITS, which
-   demonstrably happens. Redo without (H-gen).
-5. **Kaliman is closed as an RNS input** (refuted): the shear
-   `(P,Q)->(P+h(Q),Q)` has `deg h` unbounded in `r,s,g` and drives the new pair
-   to `s_new=1`. It stays free for JC2 in general, and the denominator-removal
-   theorem stays valid conditionally, but neither combines with RNS. Sharper
-   survivor and new target: can a composite `D` have monomial leading form with
-   `u',v'>0` and complete to an RNS `P`? (`R20_COMPOSITE_D_RNS_TARGET`.)
-6. **Follow-through.** Read GGV arXiv:1605.09430 in full - it restricts the
-   LOWER SIDE of `H(P)`, discards corners and families of Heitmann 2.25, and is
-   the likeliest published collision with the slope-one closure. Then
-   Makar-Limanov arXiv:2106.06869, whose geometric-degree estimate feeds
-   `R19_EULER_ARITHMETIC`. Re-acquire the bad Oka scan; confirm Lang's
-   equivalence in the primary text.
-7. **Standing.** Conductor is an interface; the CAS corpus is an oracle only;
-   one bounded counterexample lane; no generic H9/H10; no new edge or row
-   identities (`AGENTS.md`, the uniformity filter). **The residue pairing rank
-   route is dead** (`R20_RESIDUE_RANK_DEAD`): the matrix is identically zero
-   for every `P`, by a theorem, so rank never climbs. Its surviving content is
-   the mate-independent scalar sequence `Lambda_gamma(P^m)`, whose first
-   nonzero index is an instance-varying invariant of `P` alone - `m=3, 7, 6` at
-   the three tested points (`R20_LAMBDA_SCALAR_SEQUENCE`).
-8. **Unorthodox angles**, ten of them with verdicts and kill-experiments, are
-   parked in `docs/unorthodox-ideas.md` - Keller-variety connectivity,
-   reconstruction from `A_f`, finite-field counting, the Weyl transport, mixed
-   Hodge, tropical, Spec Z degeneration, formalizing the decision procedure,
-   cataloguing published failures, Berkovich. Read it before proposing anything
-   new; three more are marked as failing the uniformity filter.
+   (`R20_RESIDUE_AB_RELATION`). At a simple root `alpha` of the edge factor with
+   `p_1(alpha)!=0`, Lagrange inversion gives
+   `Res(x dy) = -B[p_1(alpha)C''-p_1'C'](alpha)/(2C'(alpha)^3)`, so residue
+   vanishing forces `Delta := p_1 C'' - p_1' C' = 0` at `alpha`. This is an
+   instance-varying relation, but not yet a contradiction: `p_1=lambda C'`
+   satisfies it identically. Only `P` has been used. Determine whether the
+   coupled `P,Q` all-row recurrence and inhomogeneous endpoint force
+   `Delta!=0`, or classify the actual coupled survivor when `Delta=0`.
+3. **Extend the carry-safe canonical channel past `r=2`, `v<=3`**
+   (`R20_CARRY_SAFE_CHANNEL`). No raw term reaches index `r+s-1`; in the proved
+   uncontaminated range that channel receives only
+   `carry(r J(D,E_{s-1}))`, so `J(P,Q)=kappa` forces
+   `deg_y J(D,E_{s-1}) < v`, not vanishing. For `r>=3`, `v>=4` one competing
+   family may reach the same channel. Classify that collision in the canonical
+   D-adic/Faber basis. A constant `E_{s-1}` remains untouched; no descent may
+   be claimed until the Tschirnhausen/next-channel step is real.
+4. **Count branches and `Q`-poles, not points.** Chau requires at least two
+   BRANCHES of `{P=0}` at infinity with `Q -> infinity`; the leading form gives
+   two POINTS, and several branches may lie over one. Compute the normalized
+   branch count and actual pole behavior from the two edge towers.
+   `R19_FIBRE_AT_INFINITY`.
+5. **Bounded reverse `A_f` reconstruction — counterexample lane.** Take the
+   smallest currently admissible `(g,r,s)` and simplest allowed resultant
+   leading form, derive the first nontrivial coefficient compatibility with a
+   full RNS pair, and stop if it merely reproduces known corner data. A hit is
+   potentially terminal; a no-hit is only a scoped exclusion. Do not escalate
+   to a giant resultant elimination without a new symbolic pattern.
+6. **Composite approximate root inside RNS — secondary discriminator.** Kaliman
+   is closed as an RNS input. The surviving internal question is whether
+   `D=phi(h)` with mixed monomial leading form (`u',v'>0`) can satisfy the
+   repaired channel conditions and complete to an RNS `P`. Work this only after
+   item 3 identifies the true general channel; do not revive the refuted
+   irreducible-fibre transfer.
+7. **Literature follow-through before more native algebra.** Read GGV
+   arXiv:1605.09430 in full - it restricts the lower side of `H(P)` and removes
+   corners/families from Heitmann's unproved target list - then
+   Makar-Limanov arXiv:2106.06869 for the geometric-degree/Euler interface.
+   Re-acquire the bad Oka scan and confirm Lang's positive-slope equivalence in
+   the primary text. Add verified published failures to the route ledger as
+   maintenance, not as a separate research lane.
+8. **Standing.** Conductor is an interface; the CAS corpus is an oracle only;
+   one bounded Poisson counterexample lane; no generic H9/H10; no new edge or
+   row identities (`AGENTS.md`, uniformity filter). The residue-pairing rank
+   route is dead (`R20_RESIDUE_RANK_DEAD`); Kaliman-to-RNS is refuted. Of the
+   ten parked unorthodox ideas, Keller-variety connectivity, finite-field
+   counting, Weyl transport, MHS-as-posed, tropicalization, `Spec Z`
+   degeneration and Berkovich are killed as current JC2 routes; formalized
+   fixed-degree decision is infrastructure only. Exact reasons and reopen
+   conditions are in `docs/unorthodox-ideas.md`.
 
 Before starting, read `docs/route-ledger.md` section 2 and the graph's
 `blocked_inferences`; before citing a published statement check
@@ -217,12 +232,12 @@ it computes.
 
 ## Branch and gate state
 
-`main` carries every merged packet through R17. Live worker branches:
-`r17-repeated-face-global-closer` and `r17-slope-one-support-wedge` (same head),
-`r16-c0-terminal-referee`, `r17-rns-cas-union`. Branches idle beyond their
-chunk are deleted after merge; the merged heads are in the git log, not here.
+`main` carries every integrated packet through R20 at the scopes recorded
+above. Live worker branches are temporary execution lanes; inspect current refs
+before starting work rather than trusting a stale branch list here. Branches
+idle beyond their chunk are deleted after merge; merged heads remain in git
+history.
 
-`python3 scripts/gate.py` exits 0 with fourteen frozen PASS entries, runs the
-drift check and rebuilds the proof map. The 116 orphaned pre-R14 entries were
-digest-verified and retired on 17 September, two having drifted
-(`docs/route-ledger.md` section 4b). No stale worktrees remain.
+The last recorded controller gate exits 0 with the frozen current entries,
+runs the drift check and rebuilds the proof map. REFUTED nodes with checkers are
+also gated, so falsifier witnesses cannot silently rot.
