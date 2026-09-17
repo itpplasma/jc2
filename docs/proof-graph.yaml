@@ -103,8 +103,10 @@ nodes:
   status: CONDITIONAL-REVIEWED-CANDIDATE
   statement: For even n, a single pair {F,G}=1 in B_n gives an exact polynomial plane Keller map with the collision (1,0)!=(-1,-2).
   missing: An actual bracket-one pair.
+  boundary: The originally cited note 04-native-poisson-producer.md is absent from every merged branch; the surviving evidence is the X2 status note and C0's review of it (repaired 17 September 2026 by the drift check).
   files:
-  - research/general-pq-carry-20260911/r14/x2-plane-construction/04-native-poisson-producer.md
+  - research/general-pq-carry-20260911/r14/x2-plane-construction/STATUS.md
+  - research/general-pq-carry-20260911/r14/c0-terminal-contract/review-late-constructors.md
 
 - id: X1_POISSON_EXCLUSIONS
   status: AUTHOR-PROOF

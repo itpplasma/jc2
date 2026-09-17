@@ -21,15 +21,13 @@ to deliver the proof as a paper, as the producer `jc2_of_mu_one_producer` of
 only when the active question needs it. Do not create a parallel status system:
 `PLAN.md` is the dashboard, the ledger and the bibliography are history, and
 the graph is structure.
-The archived narrative `docs/history/PLAN-before-corner-machine-20260913.md`
-and the handoff/obstruction records in `research/general-pq-carry-20260911/`
-are history and controls, not instructions.
+Archived dashboards in `docs/history/` and the handoff/obstruction records in
+`research/` are history and controls, never instructions.
 
 ## Roles and branches
 
-- `main`: merged truth and the controller's working branch (since
-  14 September evening; the former `chris` branch was always identical
-  to `main` and is deleted). A chunk is one step of one item, worked in
+- `main`: merged truth and the controller's working branch. A chunk is
+  one step of one item, worked in
   a worktree (one per agent) and integrated on `main` alone: the gate of
   "Commits and gates" runs there (`python3 scripts/gate.py`, with
   `--freeze` for the chunk's finished entries) and the result is pushed.
@@ -42,10 +40,9 @@ are history and controls, not instructions.
 - `max` (Maximilian): the Lean track ("Formalization" in `PLAN.md`) in
   `itpplasma/jc2-formal` (its own `main`), and paper fixes found during
   formalization pushed here on `max` for the controller to merge into
-  `main`. `max` is merged from `main` at every integration; its own
-  history was merged into `main` on 14 September. Both lanes may work
-  every live item of the `PLAN.md` frontier sections under the working method
-  below.
+  `main`. `max` is merged from `main` at every integration. Both lanes
+  may work every live item of the `PLAN.md` frontier sections under the
+  working method below.
 - Default ownership, by what an item needs. The controller (`main`) owns every run that
   is compute heavy or needs computer algebra beyond Python (msolve,
   Singular, Macaulay2, Sage) and every blocker step that needs no run
@@ -148,6 +145,33 @@ direct-route handoffs). Where such a node still exists in the graph it carries
 work" or in a frontier section of `PLAN.md`, on either branch. Reopening a
 retired route requires rerunning the control recorded against it in the ledger
 and showing that the new argument survives it.
+
+## Keeping the repository readable
+
+The failure mode here is not a wrong theorem, it is a repository that no longer
+tells a new reader the truth quickly. Five rules, enforced by
+`scripts/drift_check.py` inside the gate:
+
+- **One dashboard.** `PLAN.md` only. No `STATUS.md`, no second plan, no new
+  top-level document. The gate fails if one appears.
+- **Rewrite, never append.** A status line is rewritten in place when the step
+  changes and removed when the chunk ends: at most one per lane in flight, at
+  most four in the file. `PLAN.md` stays under 230 lines. When a frontier is
+  superseded, archive the dashboard to `docs/history/PLAN-before-<change>.md`
+  and write a clean one; do not let sections accumulate.
+- **History has a home.** Retired routes go to `docs/route-ledger.md` with the
+  control that killed them, not into the dashboard. Packets stay where they
+  are, as evidence.
+- **References must resolve.** Every `files:` entry of every graph node must
+  exist; every DOI cited in `docs/` must appear in `docs/literature.md`,
+  verified. Add the entry in the same commit that first cites it.
+- **The gate must have teeth.** At least one graph node must carry a `.py`
+  checker, and a qualifying node with a checker needs a frozen entry. A gate
+  that selects nothing is worse than no gate: it reports green.
+
+When you consolidate, the test is whether a reader who knows nothing can, in
+ten minutes, say what is proved, what is open, what was tried and what is
+forbidden. If not, the consolidation is not finished.
 
 ## Evidence discipline
 

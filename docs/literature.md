@@ -48,6 +48,8 @@ opposite to the one the route needed.
 | McKay, Wang 1991 | Proc. AMS 111, 35, `10.2307/2047856` | Jacobian condition with two points at infinity | - |
 | Domrina, Orevkov 1998 | Math. Notes 64, 732-744, `10.1007/BF02313031` | Four-sheeted polynomial maps of `C^2`, irreducible ramification curve | Sheet-count-specific |
 | Zoladek 2008 | Topology 47, 431-469, `10.1016/j.top.2008.04.001` | Newton-Puiseux charts applied to the Jacobian problem | Chart technology, not a closure |
+| Friedland 2001 | Ann. Polon. Math. 76, 101-112, `10.4064/ap76-1-10` | Finitely generated modules and cohomologies attached to the Jacobian problem | Module finiteness is not polynomial descent |
+| Dubouloz, Kishimoto 2016 | Nagoya Math. J. 223, 1-20, `10.1017/nmj.2016.22` | Families of affine ruled surfaces, existence of cylinders | Surface-side input only; no plane Keller consequence |
 | Guccione, Guccione, Valqui 2017 | J. Algebra 471, 13-74, `10.1016/j.jalgebra.2016.08.039` | Elementary proof of Heitmann's `gcd >= 16`; shape of possible counterexamples | Degree-gcd minimality is **not** degree-sum minimality without the bridge lemma |
 
 ## B. Applicability to the live frontier

@@ -1,3 +1,6 @@
+> **Superseded, kept as evidence (17 September 2026).** Historical record of the 9 September wave. `PLAN.md` owns live status and `docs/route-ledger.md` owns the route history. Do not
+> read this file as current.
+
 # Research decisions and publication record — 9 September 2026
 
 PLAN.md alone owns live status. This log records exact mathematical outcomes and corrections, not private deliberation or independent review.
