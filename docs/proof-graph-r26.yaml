@@ -1,11 +1,11 @@
 metadata:
-  version: r26-degree125-frontier-20260918b
+  version: r26-degree125-frontier-20260918c
   repository_status: OPEN
   terminal_success: false
   inherits:
   - docs/proof-graph-r25-source-degree.yaml
   scope: unrestricted JC2 strategy reset plus standing R25 (r,s)=(2,3) fallback
-  primary_frontier: R26_F2_ACTUAL_SOURCE_ATTACHMENT
+  primary_frontier: R26_F2_ACTUAL_SUPPORT_STANDARDIZATION
   secondary_frontier: R26_RS23_G42_PACKET
   full_gate: NOT_RUN
 
@@ -64,27 +64,27 @@ nodes:
   status: AUTHOR-PROOF
   depends_on:
   - R26_MAX125_F2_FRONTIER
-  statement: For the normalized F2 source edge w=x*y^5, the toric chart x=w*t^-5,y=t gives P=t^-15 p,Q=t^-25 q and the exact coefficient recurrence E_k=sum_{i+j=k}[(i-15)p_i q_j'+(25-j)p_i' q_j], with E_k=0 for k<36 and E_36=-kappa. With p0=lambda_P R^3 and q0=lambda_Q R^5, the homogeneous depth-d residual satisfies 5R h'-(25-d)R'h=0; there are no polynomial modes for d=1..4 and the first mode at d=5 is span(R^4).
-  result: The common-power binomial rows through depth four, the literal endpoint row 36, and the first five-periodic resonance are source-level consequences of the Keller equation, not independent carrier assumptions. The corrected depth-five native support shift makes the resonance shear polynomial rather than forcing it to zero.
-  boundary: This does not prove that an arbitrary actual degree-(75,125) Keller pair has already been legally standardized into the exact normalized F2 support packet. It also does not by itself prove the K3/K4 divisibility needed to make all common-power particulars polynomial.
+  statement: For the normalized F2 source edge w=x*y^5, the toric chart x=w*t^-5,y=t gives P=t^-15 p,Q=t^-25 q and E_k=sum_{i+j=k}[(i-15)p_i q_j'+(25-j)p_i' q_j], with E_k=0 for k<36 and E_36=-kappa. If p0=lambda_P R^3, q0=lambda_Q R^5 and deg R=4, the rational common-power particular is uniquely forced at depths 1..4 because every homogeneous residual obeys 5R h'-(25-d)R'h=0 and no nonzero rational solution exists for d=1..4. Polynomiality of the literal q-bands therefore forces the K2/K3/K4 divisibility conditions. At d=5 the first kernel is exactly span(R^4).
+  result: The endpoint row 36, common-power bands Q24..Q21, K2/K3/K4 source divisibility, and first five-periodic resonance are consequences of the literal source Keller recurrence once the normalized F2 support packet has been legally reached. The corrected depth-five support shift makes the resonance shear polynomial rather than forcing it to zero.
+  boundary: This still does not prove that an arbitrary actual degree-(75,125) Keller pair is carried by the published standardization into exactly the normalized F2 support packet with every coefficient guard used here. Later K5/K7 conditions also must be transported as quotient/invariant statements, not through a chosen shear representative.
   checker: research/r26-degree125-frontier/check_f2_first_resonance_crosswalk.py
   files:
   - research/r26-degree125-frontier/01-f2-toric-recurrence-crosswalk.md
   - research/r26-degree125-frontier/check_f2_first_resonance_crosswalk.py
 
-- id: R26_F2_ACTUAL_SOURCE_ATTACHMENT
+- id: R26_F2_ACTUAL_SUPPORT_STANDARDIZATION
   status: OPEN
   depends_on:
   - R26_MAX125_F2_FRONTIER
   - R26_F2_TORIC_RECURRENCE_CROSSWALK
-  statement: Complete the coefficient/support attachment from an actual standardized degree-(75,125) Family-F2 Keller pair to the literal source recurrence beyond the now-proved toric skeleton.
-  first_unsupported_implication: The exact recurrence and resonance do not prove that the standardizing coordinate changes preserve every native coefficient/support guard consumed by the K3/K4/K5 carrier conditions.
+  statement: Prove or refute that the published legal standardization of an actual degree-(75,125) Family-F2 Keller pair lands in the exact literal support packet consumed by the R26 toric recurrence and the corrected later F2 source-band obstructions.
+  first_unsupported_implication: The exact normalized-packet recurrence does not itself prove that every standardizing coordinate change preserves the native coefficient windows, nonvanishing guards, and depth-five quotient datum used later.
   strategy:
   - Import the F2 j=1 complete chain and coordinate changes exactly from the primary source.
-  - Prove the literal support dictionary at depths 1..5 for the actual standardized pair.
-  - Prove the divisibility/polynomiality making the depth-2..4 common-power particulars original-ring source polynomials.
-  - Carry the depth-five quotient class modulo span(R^4), not a chosen target-shear representative, into the later K5/K7 Hermite conditions.
-  - Identify the first later condition invariant under every legal standardization coordinate change.
+  - Track each support vertex/band and nonzero coefficient through every legal coordinate change.
+  - Identify R, P14, P13, P12, P11 and the depth-five quotient intrinsically on the standardized actual pair.
+  - Carry the quotient class modulo span(R^4), not a chosen target-shear representative, into the corrected K5/K7 Hermite conditions.
+  - Identify the first later condition invariant under every allowed standardization choice.
   success_condition: Either attach an actual F2 Keller survivor to the exact K5/K7 source obstructions and derive a contradiction, or produce an exact refusal theorem that becomes a new global source constraint; a fully consistent reconstruction is a constructive counterexample lane.
   files:
   - research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md
@@ -94,14 +94,15 @@ blocked_inferences:
 - The external degree-(72,108) exclusion is not PROVED HERE merely because two public repositories agree; its exact evidence and GGHV dependency must remain visible.
 - The GGHV Proposition 4.3 reduction is a published input, not recreated by the external certificate.
 - The current R24/R25 terminal nodal-cubic machinery is specialized to the standing (r,s)=(2,3) sector and may not be applied to the (3,5) F2 frontier without a new bridge.
-- The exact F2 toric recurrence does not prove the full actual-pair support attachment. In particular, carrier polynomiality/root-jet conditions cannot be consumed until the standardization and source divisibility hypotheses are proved.
+- K2/K3/K4 are forced only after the normalized F2 support packet is legally reached; this note does not prove the standardization/support transport from an arbitrary degree-(75,125) counterexample.
 - The depth-five resonance scalar is not killed by literal polynomiality after the corrected support shift; the invariant datum is a quotient class modulo span(R^4).
+- A later carrier/K5/K7 condition cannot be consumed unless it is shown invariant under the legal standardization and well-defined on that quotient.
 - The g=42 packets are a live (2,3)-sector fallback, not the globally first fixed-degree target after conditional closure of (72,108).
 - No exact certificate for a fixed degree pair is an unrestricted proof of JC2.
 
 ranked_next_work:
-- Read and import the primary Family-F2 j=1 chain for degree (75,125), including every coordinate transformation and support guard, into one frozen source packet.
-- Prove the actual standardized-pair support dictionary through depth five; the toric recurrence and resonance no longer need rediscovery.
-- Attack the first original-ring divisibility obligation R|P14^2 and its K3/K4 successors under the legal standardization, then carry the depth-five quotient into the exact K5/K7 conditions.
-- Independently, keep the g=42 first packet as a regression/fallback and use the exact (116,1,117,118) infinity passport only if the (3,5) attachment lane stalls.
+- Read and import the primary Family-F2 j=1 standardization for degree (75,125), including every coordinate transformation, support guard and nonzero coefficient.
+- Prove the actual standardized-pair literal support dictionary through depth five. Do not redo K1-K4 algebra: it is now forced by R26_F2_TORIC_RECURRENCE_CROSSWALK once the support packet is established.
+- Transport the depth-five quotient modulo span(R^4) into the corrected K5/K7 Hermite system and locate the first condition invariant under all legal choices.
+- Independently, keep the g=42 first packet as a regression/fallback and use the exact (116,1,117,118) infinity passport only if the (3,5) standardization lane stalls.
 - Do not spend further frontier time on g=36 decorated source trees unless the external degree-(72,108) exclusion or the GGHV reduction is specifically being hostile-audited.
