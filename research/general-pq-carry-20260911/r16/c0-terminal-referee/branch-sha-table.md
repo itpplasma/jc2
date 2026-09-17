@@ -1,49 +1,47 @@
 # R16-C0 exact observed-versus-audited branch/SHA record
 
-Date: 2026-09-17. Checkpoint 7. Repository: `itpplasma/jc2`.
-Previous controller checkpoint: `ac3fb702850ee72de56b0bdd9f344ddfc7868883`.
+Date: 2026-09-17. Checkpoint 12. Repository: `itpplasma/jc2`.
+Previous controller checkpoint: `207b9f87a95fe4665bc8e613d6f5de91fe8e6cf6`.
 
-Observations are sequential authorized GitHub reads, not an atomic repository freeze.
+## Requested producer refs
 
-## Requested producer branches
+Fresh branch searches show: `worker/r16` contains only the controller; `worker/r15` and `worker/oneshot` contain no producer branches. The requested producer refs therefore remain absent after consolidation. Their last audited mathematical commits are unchanged:
 
-| Exact branch | Latest observed SHA | Checkpoint-7 audit status |
+| Requested packet | Last audited mathematical SHA | Current observation | Label |
+|---|---|---|---|
+| U3 universal descent | `4124e21cec7d236416f79dc260760e45a7baed4d` | ref absent; integrated packet unchanged | DUPLICATE |
+| U4 weighted Jung | `70f8839724b1c5f1e285cb85e7a1483b29e9ddf5` | ref absent; integrated packet unchanged | DUPLICATE |
+| G1 finite-end | `908d3567363fadc37e9be13c14e543e670de2ed4` | ref absent; integrated packet unchanged | DUPLICATE |
+| D1 stable lattice/different | `5b7b9fd751bc5ed1e337c76055edc844dc4a9b17` | ref absent; integrated packet unchanged | DUPLICATE |
+| X3 minimal Poisson | `afd41f02a629375e468125df7761e73b6d20ce49` | ref absent; integrated packet unchanged | DUPLICATE |
+| HC3 coprime Pluecker | `53d9a4fee3f39b298fac675f56ae61234c56ea70` | ref absent; integrated packet unchanged | DUPLICATE |
+| P3 finite-image attachment | `f3e71f95fe54acf27819e0e3b28585dfc9275492` | ref absent; integrated packet unchanged | DUPLICATE |
+| R15-U2 | `041f533d5d13027f2395a35e04ce250125de9e8d` | ref absent; integrated packet unchanged | DUPLICATE |
+| one-shot boundary/cokernel | `22d4f70d076d5e85e0618c957a982adfb118cffd` | ref absent; integrated packet unchanged | DUPLICATE |
+| one-shot Pluecker/Newton | `7574fda5ad0636b89e988bd2ee53bc2959aa42d2` | ref absent; integrated packet unchanged | DUPLICATE |
+
+Supporting pins remain R15-P1 `b91484183ef88ad999f395a528b1a02dda18b2c6`, R15-P2 `2fd3e4eb3de015eceb3ce58624512eb6134c6e3a`, R15-X1 `777467962092a1060b9a8e94de28f9f89c12368c`, R14-X2 `a4a52d98d2058675f488e89827dcbbd79e2d388f`, and R15-HC2 `5f3e63293b7c8fababd4f3609978ca9780dfba6b`.
+
+## Central refs
+
+| Ref | Observed SHA | Audit |
 |---|---|---|
-| `worker/r16-u3-universal-descent-20260916` | `4124e21cec7d236416f79dc260760e45a7baed4d` | Unchanged from checkpoint 6; prior INDEPENDENT-PASS PW audit retained. |
-| `worker/r16-u4-weighted-jung-20260916` | `1ebfd33a349ff72424da97fc1e1c649aa0a4978b` | Unchanged from checkpoint 6. |
-| `worker/r16-g1-finite-end-ramification-20260916` | `908d3567363fadc37e9be13c14e543e670de2ed4` | Unchanged from checkpoint 6. |
-| `worker/r16-d1-stable-lattice-different-20260916` | `5b7b9fd751bc5ed1e337c76055edc844dc4a9b17` | Unchanged from checkpoint 6. |
-| `worker/r16-x3-minimal-poisson-counterexample-20260916` | `afd41f02a629375e468125df7761e73b6d20ce49` | Unchanged from checkpoint 6. |
-| `worker/r16-hc3-coprime-pluecker-20260916` | `53d9a4fee3f39b298fac675f56ae61234c56ea70` | Unchanged from checkpoint 6. |
-| `worker/r16-p3-finite-image-attachment-20260916` | `f3e71f95fe54acf27819e0e3b28585dfc9275492` | Unchanged from checkpoint 6. |
-| `worker/r15-u2-arbitrary-degree-fibre-20260916` | `041f533d5d13027f2395a35e04ce250125de9e8d` | Unchanged. |
-| `worker/oneshot-boundary-cokernel-20260916` | `22d4f70d076d5e85e0618c957a982adfb118cffd` | Unchanged. |
-| `worker/oneshot-plucker-newton-20260916` | `7574fda5ad0636b89e988bd2ee53bc2959aa42d2` | Unchanged. |
+| `main` | `9f2bc7bae8490edadc33cdc697a5e70f544e4361` | Unchanged from checkpoint 11. DUPLICATE. |
+| controller before checkpoint 12 | `207b9f87a95fe4665bc8e613d6f5de91fe8e6cf6` | Checkpoint 11; re-read immediately before creating this checkpoint. |
 
-## Supporting exact inputs
+## Live R17 continuations
 
-| Branch/ref | Latest observed SHA | Use |
-|---|---|---|
-| `worker/r15-p1-residue-principalpart-20260916` | `b91484183ef88ad999f395a528b1a02dda18b2c6` | Unchanged; G1/P1 scope retained. |
-| `worker/r15-p2-resolved-boundary-20260916` | `2fd3e4eb3de015eceb3ce58624512eb6134c6e3a` | Unchanged; selected finite-image and `c_E>=2` guards retained. |
-| `worker/r15-x1-poisson-counterexample-20260916` | `777467962092a1060b9a8e94de28f9f89c12368c` | Unchanged; halfspace theorem retained at audited scope. |
-| `worker/r14-x2-plane-construction-20260916` | `a4a52d98d2058675f488e89827dcbbd79e2d388f` | Prior decoder audit retained; no new X3 pair. |
-| `worker/r15-hc2-poisson-elimination-20260916` | `5f3e63293b7c8fababd4f3609978ca9780dfba6b` | Unchanged. |
+| Branch | Checkpoint-11 audited SHA | Current observed/audited SHA | Review delta |
+|---|---|---|---|
+| `worker/r17-astra-terminal-synthesis-20260917` | `c7b5936fe66879c9f5bb8be32f7290d38776475a` | `c7b5936fe66879c9f5bb8be32f7290d38776475a` | DUPLICATE |
+| `worker/r17-arbitrary-rank-last-row-20260917` | `f7847086c1bced4256bab30366d9df0bdf971b2e` | `f7847086c1bced4256bab30366d9df0bdf971b2e` | DUPLICATE |
+| `worker/r17-constructive-counterexample-20260917` | `190f2384a92868d7dea15e771c042b59792f03d8` | `190f2384a92868d7dea15e771c042b59792f03d8` | DUPLICATE |
+| `worker/r17-rns-terminal-solver-20260917` | `18f965dfb5e91c4140352bda4cb0d0b23cf378de` | `18f965dfb5e91c4140352bda4cb0d0b23cf378de` | DUPLICATE |
+| `worker/r17-conductor-gluing-20260917` | `69a62303497473066bd48488355fa931e1662de9` | `69a62303497473066bd48488355fa931e1662de9` | DUPLICATE |
+| `worker/r17-repeated-root-valuation-tower-20260917` | `96650b1933fd3a7a87ef887f8d83929e9629369f` | `96650b1933fd3a7a87ef887f8d83929e9629369f` | DUPLICATE |
+| `worker/r17-repeated-face-global-closer-20260917` | `3a8a69a6717fdd56c1ee0860738bc96724d69445` | `e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3` | INDEPENDENT-PASS: exact lower-critical curve/unit-H theorem and arbitrary-support two-sided native defect. NEGATIVE-CONTROL: identity automorphism attains the defect bounds. OPEN: new slope-one endpoint file is prediction only. |
+| `worker/r17-rns-cas-union-20260917` | `3c087fa484768899692488f0e2b5db06a9870959` | `a8497ced793c21d9f5c37d587e5977171020cb11` | EXACT-COMPUTATION: mechanism extraction over the 1005 finite duals; only normalization is constant in every case, correction rows are support-dependent. No universal promotion. |
 
-## Material provenance changes beyond the frozen requested list
-
-| Branch/ref | Latest observed SHA | Audited scope |
-|---|---|---|
-| `main` | `1e72d05626576b0cdf9a91815dee31803e9c803c` | Advanced one commit from checkpoint-6 main `9da006...`; only two PLAN lines assigning a bounded cubic highest-row audit. No theorem promotion. |
-| `worker/r16-u5-positive-weight-cancellation-20260916` | `c41e72f079b67e90e7397ef42b6a97731115baec` | New adjacent terminal lane. Decisive notes `01`, `02`, `04`, `05`, `06`, `07`, `09` read. Positive-cancellation/degree-divisibility equivalence, fan-root gluing, radial certificate, guarded source shear, rectangular reduction and conditional four-inverse consumer independently reconstructed. Universal RNS remains OPEN. |
-| `worker/oneshot-marked-ramification-20260916` | `4e9c1bfc0beec02d30c1c3f14ffeded3f65d8566` | Supplementary surface lane. Notes `01` and `03` read at exact pin. Square-free maximal-(2,3) exclusion for `deg T>=3` independently reconstructed; original two-root Chebyshev sector remains OPEN. |
-
-## Exact comparison baseline
-
-Checkpoint 6 already audited every explicitly requested producer at the exact SHAs above. Therefore there is no requested-branch mathematical delta in checkpoint 7. The new review exists because of the main provenance change and the directly relevant new U5 / marked-ramification publications.
-
-Independent exact referee execution in checkpoint 7: 41 SymPy assertions, all passing. These comprise 30 unequal-root U5 certificates, five concrete RNS bilinear identities, one marked-tail syzygy, and five repeated-root valuation calibrations. Author-side U5 reports 636 exact assertions and marked-ramification reports 601; those full producer suites were not replayed here.
-
-No main, producer or sibling ref is written by this checkpoint.
+No observed branch supplies terminal PROOF or COUNTEREXAMPLE. No repository-wide gate or formal build was executed by checkpoint 12.
 
 OPEN

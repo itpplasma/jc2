@@ -1,156 +1,120 @@
 metadata:
-  checkpoint: 7
+  checkpoint: 12
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: ac3fb702850ee72de56b0bdd9f344ddfc7868883
-  inherit_all_unmodified_nodes_from_previous: true
-  observed_main: 1e72d05626576b0cdf9a91815dee31803e9c803c
+  previous_checkpoint: 207b9f87a95fe4665bc8e613d6f5de91fe8e6cf6
+  observed_main: 9f2bc7bae8490edadc33cdc697a5e70f544e4361
   terminal_verdict: OPEN
   terminal_success: false
   labels: [INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN]
-  semantics: 'Alternative routes are not cumulative prerequisites. Static fixed-surface coverage does not need a changing-source invariant. A conditional consumer never supplies its antecedent.'
+  semantics: 'Alternative routes are not cumulative prerequisites. Rational/formal charts are bookkeeping only. Fixed-family and finite-support evidence is never arbitrary coverage.'
 
-checkpoint7_additions:
-  U5_POSITIVE_EQUIVALENCE:
+requested_delta:
+  REQUESTED_R16_R15_PACKETS:
+    label: DUPLICATE
+    statement: 'Named producer refs remain absent after consolidation; no successor packet under those exact refs was observed.'
+  MAIN_STATUS_DELTA:
+    label: DUPLICATE
+    sha: 9f2bc7bae8490edadc33cdc697a5e70f544e4361
+    statement: 'No main delta since checkpoint 11.'
+
+new_rns_structure:
+  R17_NATIVE_LOWER_CRITICAL_CURVE:
     label: INDEPENDENT-PASS
-    sha: c41e72f079b67e90e7397ef42b6a97731115baec
-    statement: 'For a non-affine plane Keller pair, some strictly positive weight admits a target power cancellation iff ordinary total weight does iff the two ordinary degrees divide in one direction.'
-    depends_on: [U3_POSITIVE_WEIGHT_DEGREE_DESCENT]
-    guard: 'Existence is not proved universally.'
+    sha: e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3
+    statement: 'For P=H^r+U, Q=H^s+V with nonconstant H and constant nonzero Jacobian, D0=J(U,V) is nonconstant; on C_H=V(D0), H is a unit and J(H,W)=kappa H^(1-r) is a unit, while the lower map (U,V) has rank exactly one.'
+    proof_key: 'D0+H^(r-1)J(H,W)=kappa plus independently passed normal-cofactor rigidity; reduction modulo D0 gives an explicit inverse for H.'
+    guard: 'C_H is not thereby a collision divisor, conductor divisor, P-critical divisor or finite-end ramification divisor.'
 
-  U5_FAN_ROOT:
+  R17_TWO_SIDED_NATIVE_DEFECT:
     label: INDEPENDENT-PASS
-    sha: c41e72f079b67e90e7397ef42b6a97731115baec
-    statement: 'In the nontriangular nondivisible case, all positive faces glue to one coherent polynomial boundary root H; the exact mixed defect J(P,Q)=H^(r-1)J(H,rV-beta*s*H^(s-r)U)+J(U,V) is retained.'
-    guard: 'H is not promoted to a coordinate.'
+    sha: e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3
+    statement: 'For H=x^u y^v with 0<u<v and arbitrary U,V, Delta=J(U,V)-kappa has lambda_max>=v and lambda_min<=-u in lambda(x^i y^j)=uj-vi.'
+    proof_key: 'Exact identities Delta=-H^r/(xy)E(W) and r*kappa=J(U,W)-s(s-r)H^(s-r)/(xy)U E(U)+rH^r/(xy)E(W); linear independence forces both W extremes.'
+    guard: 'No coprimality required, but the monomial H hypothesis is material. Defect width is not a legal source-descent invariant.'
 
-  U5_RADIAL_CERTIFICATE:
-    label: INDEPENDENT-PASS
-    sha: c41e72f079b67e90e7397ef42b6a97731115baec
-    statement: 'The full fixed-P radial coefficient tower is exact in the specified Kummer field; k=0 gives d*h*A''-2*h''*A=d*h in derivative notation d*h*A_prime-2*h_prime*A=d*h, forcing at most two distinct ordinary leading lines and unequal multiplicities in the two-line case.'
-    guard: 'Formal/algebraic exactness is not polynomial-image sufficiency.'
+  R17_DEFECT_SHARPNESS_CONTROL:
+    label: NEGATIVE-CONTROL
+    sha: e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3
+    statement: 'Identity automorphism decomposed by arbitrary H=x^u y^v attains defect grades exactly (-u,v) and has the lower-critical curve; these features alone do not contradict Keller invertibility.'
 
-  U5_UNEQUAL_FACE_SHEAR:
-    label: INDEPENDENT-PASS
-    sha: c41e72f079b67e90e7397ef42b6a97731115baec
-    statement: 'A nonmonomial positive face of coprime unequal weight is, after exchange, weight (1,b) and alpha*x^u*(y-c*x^b)^n with u!=n; the explicit polynomial source shear lowers both ordinary component degrees.'
-    guard: 'Only this proved source move has the stated degree invariant.'
-
-  U5_RECTANGULAR_REDUCTION:
-    label: INDEPENDENT-PASS
-    sha: c41e72f079b67e90e7397ef42b6a97731115baec
-    statement: 'A degree-minimal hypothetical plane Keller nonautomorphism reduces by explicit legal source/target moves to the rectangular form P=H^r+U, Q=beta*H^s+V, H=x^u*y^v, u,v>0 unequal, coprime r,s>1, with literal lower rectangular supports.'
-    produces: U5_RNS
-
-  U5_RNS:
+  R17_SLOPE_ONE_ENDPOINT_PREDICTION:
     label: OPEN
-    sha: c41e72f079b67e90e7397ef42b6a97731115baec
-    statement: 'Exclude all polynomial U,V in the literal rectangles satisfying H^(r-1)J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa.'
-    significance: 'A full solution would be a genuine plane Keller pair with nondivisible ordinary degrees and hence a counterexample; a universal no-solution theorem would close the U5 reduction.'
+    sha: e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3
+    statement: 'Log-chart endpoint relation is preregistered with a rational exact-Jacobian control; no original-plane pole adapter has been proved.'
 
-  U5_FOUR_INVERSES:
+  R17_RNS_TO_U5:
     label: CONDITIONAL
-    sha: c41e72f079b67e90e7397ef42b6a97731115baec
-    statement: 'Given universal positive cancellation or RNS exclusion, recorded source/target automorphisms terminate and explicit inverse composition yields all four polynomial identities.'
+    antecedent: RNS_RECTANGULAR_RESIDUAL
+    statement: 'If RNS-0 is proved, reviewed U5 degree descent terminates and explicit inverse composition gives all four identities.'
 
-  U5_AUTHOR_REGRESSIONS:
+computations:
+  R17_BOUNDED_RNS_REPLAY:
     label: EXACT-COMPUTATION
-    sha: c41e72f079b67e90e7397ef42b6a97731115baec
-    statement: 'Producer reports 636 exact assertions; checkpoint 7 did not replay the full producer suite.'
-
-  MARKED_23_SQUAREFREE:
-    label: INDEPENDENT-PASS
-    sha: 4e9c1bfc0beec02d30c1c3f14ffeded3f65d8566
-    statement: 'For B_T=q^2 r-T(w) with square-free T of degree at least three, no constant-bracket pair has maximal weights (2,3). The coefficient congruence forces R square-free, then the marked polynomial D leaves only two simple preimages of +/-1, so deg T<=2.'
-    guard: 'Does not exclude the original two-root Chebyshev stratum or other maximal weights.'
-
-  MARKED_AUTHOR_REGRESSIONS:
+    sha: 3c087fa484768899692488f0e2b5db06a9870959
+    statement: 'Aggregate verifier replays all 985 four-term and 20 five-lower-term committed certificates.'
+    guard: 'Fixed support/degree/rectangle evidence only.'
+  R17_DUAL_MECHANISM_EXTRACTION:
     label: EXACT-COMPUTATION
-    sha: 4e9c1bfc0beec02d30c1c3f14ffeded3f65d8566
-    statement: 'Producer reports 601 exact assertions; checkpoint 7 independently checked the decisive syzygy/order mechanism only.'
+    sha: a8497ced793c21d9f5c37d587e5977171020cb11
+    statement: 'Across the 1005 finite verified duals, only the normalization row is constant in every case; correction rows are support-dependent.'
+    guard: 'Finite corpus observation; not a universal no-certificate theorem.'
 
-  C0_CHECKPOINT7_REGRESSION:
-    label: EXACT-COMPUTATION
-    statement: '41 independent exact SymPy assertions: 30 U5 unequal-root certificates, 5 RNS identities, 1 marked syzygy, 5 repeated-root order calibrations.'
-
-current_open_nodes:
-  U3_STATIC_PLANE_COVERAGE:
+reviewed_frontier:
+  U3_POSITIVE_WEIGHT_DESCENT: {label: INDEPENDENT-PASS, sha: 4124e21cec7d236416f79dc260760e45a7baed4d}
+  U5_STRUCTURAL_REDUCTION: {label: INDEPENDENT-PASS, produces: RNS_RECTANGULAR_RESIDUAL}
+  R17_ALL_ROW_HALF_DIVISIBILITY: {label: INDEPENDENT-PASS, sha: 96650b1933fd3a7a87ef887f8d83929e9629369f}
+  R17_SHARED_SIGNED_FACE: {label: INDEPENDENT-PASS, sha: 3a8a69a6717fdd56c1ee0860738bc96724d69445}
+  R17_NORMAL_COFACTOR_RIGIDITY: {label: INDEPENDENT-PASS, sha: 3a8a69a6717fdd56c1ee0860738bc96724d69445}
+  RNS_RECTANGULAR_RESIDUAL:
     label: OPEN
-    statement: 'Every arbitrary plane counterexample legally enters one fixed excluded surface/static family.'
-  U4_JD:
+    current_shape:
+      - 'first simultaneous signed face is the shared perfect-power pair H_E^r,H_E^s'
+      - 'at least one boundary root is monomial from the two-edge endpoint theorem'
+      - 'native first lower row satisfies a^r|p1^2; for r=2, a|p1'
+      - 'opposite-edge tower and nonzero endpoint forcing remain'
+      - 'lower remainder Jacobian is nonconstant and, in the monomial H frame, two-sided'
+      - 'its zero curve is disjoint from H=0 and carries H as a unit plus full (H,W) rank'
+      - 'native support is finite but corrected formal tails may be infinite'
+    blocker: 'No all-interior-row contradiction, no legal descent from the two-sided defect, no conductor/finite-end identification of C_H, and no explicit valid RNS polynomial solution.'
+  CONDUCTOR_UNIT:
     label: OPEN
-    statement: 'Positive maximal weights divide in every actual B2 pair.'
-  G1_UNIVERSAL_FE:
-    label: OPEN
-    statement: 'Every original geometric generic finite-Q missing end is unramified.'
-  D1_GLOBAL_STABILITY:
-    label: OPEN
-    statement: 'Actual finite K[Q] normalization is stable under the normalized Hamiltonian derivation.'
-  D1_ZERO_DIFFERENT:
-    label: OPEN
-    statement: 'Unit different at every finite-Q place of the original normalization.'
-  P3_IMPOSSIBILITY:
-    label: OPEN
-    statement: 'Exclude every relevant actual-plane finite/infinity contracted attachment by a global source contradiction.'
-  P3_EXHAUSTION:
-    label: OPEN
-    statement: 'Produce a P2-guarded selected finite-image c_E>=2 configuration for every nonautomorphism or exclude the remainder separately.'
-  HC3_POSITIVE_JD_PRODUCER:
-    label: OPEN
-    statement: 'Produce positive JD or exclude every remaining composite noncoprime surface regime.'
-  X3_ACTUAL_PAIR:
-    label: OPEN
-    statement: 'Actual finite polynomial bracket-one pair on a decoder surface.'
-  DEGREE_ONE:
-    label: OPEN
-  JC2:
-    label: OPEN
-  JC2_COUNTEREXAMPLE:
-    label: OPEN
+    statement: 'Full polynomial Keller hypotheses still not shown to force H=R_V/P_y to be a unit.'
+  U4_POSITIVE_END_JD: {label: OPEN}
+  G1_UNIVERSAL_FE: {label: OPEN}
+  D1_GLOBAL_STABILITY: {label: OPEN}
+  D1_ZERO_DIFFERENT: {label: OPEN}
+  P3_IMPOSSIBILITY: {label: OPEN}
+  P3_EXHAUSTION: {label: OPEN}
+  HC3_RESIDUAL_PRODUCER: {label: OPEN}
+  X3_ACTUAL_PAIR: {label: OPEN}
 
 compositions:
-  C1_STATIC_U3_U4:
+  U3_U4_TERMINAL:
     label: OPEN
-    requires: [U3_STATIC_PLANE_COVERAGE, U4_JD]
-    supporting: [B2_FIXED_TERMINATION]
-    target: JC2
-    blocker: 'Static plane-to-fixed-B2 coverage and positive JD are absent.'
-
-  C1B_U5_PLANE_REDUCTION:
+    blocker: 'Positive-end JD/static surface coverage absent; direct plane RNS still has the coupled perfect-power/interior-row obstruction.'
+  G1_P1:
     label: OPEN
-    requires: [U5_RNS]
-    supporting: [U5_POSITIVE_EQUIVALENCE, U5_FAN_ROOT, U5_RADIAL_CERTIFICATE, U5_UNEQUAL_FACE_SHEAR, U5_RECTANGULAR_REDUCTION, U5_FOUR_INVERSES]
-    target: JC2
-    blocker: 'Rectangular no-solution theorem is absent. Positive fan navigation is exhausted inside RNS.'
-
-  C2_G1_P1:
+    blocker: 'Universal finite-end unramifiedness absent; C_H is not proved to be a finite-end divisor.'
+  D1_ZERO_DIFFERENT_ROUTE:
     label: OPEN
-    requires: [G1_UNIVERSAL_FE]
-    target: JC2
-    blocker: 'Universal finite-end unramifiedness remains absent.'
-
-  C3_D1:
+    blocker: 'No global stable normalization/unit different theorem.'
+  P3_P2:
     label: OPEN
-    requires: [D1_GLOBAL_STABILITY, D1_ZERO_DIFFERENT]
-    target: JC2
-    blocker: 'Local different controls do not produce global normalization stability.'
-
-  C4_P3_P2:
+    guard: 'P2 selected finite-image and c_E>=2 premises mandatory.'
+    blocker: 'Universal actual-plane attachment impossibility plus guarded exhaustion absent.'
+  HC3_U4:
     label: OPEN
-    requires: [P3_IMPOSSIBILITY, P3_EXHAUSTION]
-    target: DEGREE_ONE
-    blocker: 'Global actual-plane attachment contradiction plus guarded configuration coverage remain absent.'
-
-  C5_HC3_U4:
+    blocker: 'Composite/two-root residual regimes remain; JD is intended output, not an assumed premise.'
+  X3_X2:
     label: OPEN
-    supporting: [MARKED_23_SQUAREFREE]
-    requires: [HC3_POSITIVE_JD_PRODUCER]
-    target: B2_NO_PAIR
-    blocker: 'The new marked theorem closes square-free deg(T)>=3 at top (2,3), but the original two-root Chebyshev sector, other positive weights and composite residual regimes remain.'
-
-  C6_X3_X2:
-    label: OPEN
-    requires: [X3_ACTUAL_PAIR, X2_DECODER]
-    target: JC2_COUNTEREXAMPLE
     blocker: 'No actual bracket-one pair.'
+
+terminal:
+  JC2_PROOF: OPEN
+  JC2_COUNTEREXAMPLE: OPEN
+  checks: 'Fresh refs/exact files read. New C_H and two-sided-defect theorems independently reconstructed. Four exact symbolic identity tuples and five identity-map defect-grade controls checked. Producer 733-assertion continuation suite and 1005-case mechanism corpus inspected but not rerun. No repository-wide gate/formal build.'
+  terminal_word: OPEN
+
+OPEN
