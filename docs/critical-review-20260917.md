@@ -168,9 +168,12 @@ that defeats the current row algebra does not apply to it.
 
 Three obligations, in order:
 
-1. `deg S <= e - g`, the analogue for the second component. Abhyankar-Moh gives
-   it for `delta_s(Q)`; the content is that `delta_r(P)` and `delta_s(Q)` have
-   the same leading behaviour to the depth needed. **This is the crux.**
+1. ~~`deg S <= e - g`~~ **SUPERSEDED 17 September, after reading Abhyankar-Moh
+   1973 II.** Proposition 6.2 makes the bound on `R` the approximate root's
+   defining property, and Lemma 5.7's G-adic expansion gives a unique
+   `Q = sum_{i<=s} E_i D^i` with `deg_y E_i < v`, forcing `E_s = beta`. The
+   obligation is now the single finite question: **does the Jacobian condition
+   force `E_{s-1} = 0`?** See `docs/literature-statements.yaml`, AM73-GADIC.
 2. A dichotomy at each level: either the next face of `(R,S)` carries a simple
    nonzero root - in which case the existing escaping-branch argument and
    Chau's line-component theorem fire unchanged - or the remainder degree drops
@@ -196,8 +199,8 @@ two checkpoints and hold it to the stop test in `PLAN.md`.
 
 ## 5. Ranked consequence for the plan
 
-1. Verify the classical bounds against the survivor (section 0). Half a day,
-   and it re-scopes everything below.
+1. ~~Verify the classical bounds~~ **DONE 17 September**: read in the primary
+   text, and strengthened - the gcd is also composite (Abhyankar et al 1994).
 2. Open the approximate-root packet (section 4), obligation 1 first.
 3. Staff the non-proper value set as a primary object (section 1), since it is
    where the only mechanism that ever used global polynomiality already lives.
