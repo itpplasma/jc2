@@ -330,6 +330,19 @@ R19_DEGREE_RATIO_OBSTRUCTION:
   provenance: gate-run
   result: PASS
   seconds: 0.15
+R19_EULER_ARITHMETIC:
+  cap_seconds: 600
+  command:
+  - python3 research/literature/check_statements.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/literature/02-fibre-and-euler-constraints.md: a0e3c906ecf209ffa2b3711ad6bd2c16a29d463c86dbcb700392fb8d6aebdb6c
+    research/literature/check_statements.py: d01dc209a8ab120f342beea60e914bd350cbc8453c490d895d44a2c9ebe41d70
+  provenance: gate-run
+  result: PASS
+  seconds: 0.17
 direct-all-polar-effective-root:
   cap_seconds: 300
   command:

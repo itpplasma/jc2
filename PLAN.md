@@ -47,8 +47,8 @@ pair with an independently verified collision or generic degree above one.
 | Conductor identities | `Cnd(B,A)=H A`, `H=Res_z(DP,DQ)`; degree one iff `H` is a unit | INDEPENDENT-PASS |
 | MC family exclusion | `P=yF(yL(xy))+D(x)` has no polynomial Keller mate, all multiplicities | AUTHOR-PROOF |
 | Rational-mate classification | `P=x+f(x)y^d` has a rational mate iff `f=c(x-a)^(kd+1)`; explicit producer | AUTHOR-PROOF |
-| Degree one => four identities | consumer: generic degree one gives `x,y in C[P,Q]` and all four identities | CONDITIONAL-REVIEWED |
-| Finite RNS exclusions | 1005 four/five-lower-term families, exact duals, replayed case by case | EXACT-COMPUTATION |
+| Degree one => four identities | consumer: degree one gives all four identities | CONDITIONAL-REVIEWED |
+| Slope-one RNS sector | no polynomial Keller solution, all multiplicities | INDEPENDENT-PASS |
 
 **Open**, in dependency order: `RNS_RECTANGULAR_RESIDUAL` ->
 `ORIGINAL_DEGREE_ONE` -> `INVERSE_THEOREM`. The arbitrary-rank last row and the
@@ -87,6 +87,18 @@ a repeated face" is therefore not a residual case, and no monotone invariant of
 that shape can appear. Do not count the first-face simple-root exclusion as an
 independent restriction; it is redundant given the shared face.
 
+**The slope-one sector is closed** (`R17_SLOPE_ONE_SECTOR_CLOSED`,
+independent-pass). On a Keller pair `dR = Q dP + kappa x dy` with `R` and
+`A_F` explicit integrals; on a normalized fibre branch through a nonzero face
+root the exact differential has zero residue while `Res(kappa x dy)` does not.
+It is individual-place and **survives arbitrary root multiplicity** - the first
+mechanism here that handles repeated faces instead of avoiding them. The method
+has an exact boundary: for `x = tau^A X`, `y = tau^-B`,
+`Res(x dy) = -B [tau^{B-A}] X`, so `A>B` is vacuous, `A=B` is the proved case,
+and `A<B` forces a later coefficient of `X` to vanish - the named next target.
+`Res(x dy)` is also invariant under every polynomial source automorphism up to
+the factor `J(Phi)`, so no hidden source change can manufacture it.
+
 **Two falsifiers define what a closing argument must use.**
 
 1. Rational, all-index: `C=x(1+xy)`, `Z=y/(1+xy)`, `P=C^r`,
@@ -117,43 +129,31 @@ proof method and look for a theorem about that normal form.
 **Arbitrary-rank last row** (`ARBITRARY_DEGREE_LAST_ROW`). Generalize the
 rank<=3 original-field connection, trace-dual denominator removal and
 highest-`p` termination to arbitrary rank, or find a legal source move that
-strictly decreases a complexity and terminates in the proved sectors. Known
-higher-rank obstacles: multiple repeated branch clusters, trace-dual pole
-bounds that need not remove every denominator, more highest-`p` channels, and
-`deg_y` not being coordinate invariant. The R17 packet adds the exact
-original-fibre determinant identities and the MC family theorem, and an exact
-falsifier of the tempting criticality extension. Missing: polynomiality does
-not yet force the index to be a unit.
+strictly decreases a complexity. Obstacles: repeated branch clusters, trace-dual
+pole bounds, more highest-`p` channels, `deg_y` not coordinate invariant. R17
+adds the original-fibre determinant identities, the MC family theorem and a
+falsifier of the criticality extension. Missing: polynomiality does not force
+the index to be a unit.
 
 **Poisson / Danielewski counterexample search** (`POISSON_BRACKET_ONE`). For
-even `n`, `B_n=C[q,w,r]/(q^n r-w(w-1))` with an exact decoder: one `{F,G}=1`
-gives native polynomial `P,Q` with `J=1` and the collision `(1,0)!=(-1,-2)`.
-Excluded so far, without mate-degree bounds where stated: fixed `q/r`,
-one-sided weights, weighted-homogeneous coordinates, broad and monomial affine
-`r`, separated-potential and Poisson-shear families, the reviewed `F=a r^m+q^k`
-family, every LND Hamiltonian pencil, every chart-degree <=2 first coordinate,
-a constant-`wr` cubic family, and multiplicity-four `(4,6)` bottoms. A survivor
-is two-sided of chart degree >=3. None found. Keep bounded.
+even `n`, `B_n=C[q,w,r]/(q^n r-w(w-1))` with an exact decoder: `{F,G}=1` gives
+native polynomial `P,Q`, `J=1`, collision `(1,0)!=(-1,-2)`.
+Excluded so far, without mate-degree bounds where stated: fixed `q/r`, one-
+sided weights, weighted-homogeneous coordinates, broad and monomial affine `r`,
+separated-potential and shear families, `F=a r^m+q^k`, every LND Hamiltonian
+pencil, chart-degree <=2 first coordinates, a constant-`wr` cubic family and
+multiplicity-four `(4,6)` bottoms. A survivor is two-sided of chart degree >=3.
+None found. Keep bounded. Full list: `docs/route-ledger.md`.
 
-**Original-source residue and boundary** (`P1_*`, `P2_*`). P1: the
-individual-place residue image, with unbounded higher pole ladders, so finitely
-many punctures do not give finite Brieskorn coherence. P2: the divisor/puncture
-dictionary and exit balances, and a counterfamily showing minimality, tree,
-frame and Camacho-Sad data cannot supply the missing universal lower
-self-intersection bound. Use only to interpret a concrete obstruction
-placewise.
+**Original-source residue and boundary** (`P1_*`, `P2_*`): interpretation only;
+scope and counterfamilies in `docs/route-ledger.md`.
 
-**U4 weighted Jung** and **D1 finite different**. U4 excludes depth one or
-prime on `B_2` and forces `gcd(a,c)>1`, first unequal pair `(4,6)`; but
-universal JD there is *equivalent* to absence of bracket-one pairs, i.e.
-circular with the Poisson lane. D1's local implication is false: at `Q-a=t^e`
-the trace dual is `(e t^(e-1))^-1 O` while `O^vee dQ=O dt`, so no differential
-principal part appears.
+**U4 weighted Jung** forces `gcd(a,c)>1` on `B_2` but is circular with the
+Poisson lane; **D1**'s local implication is false.
 
-**Legacy H9/H10.** Not false, and a fallback. R13-R15 controls rule out
-contact-only, finite-row, scalar-different, automatic polynomial-descent and
-finite-jet arguments as standalone closers. Do not reopen generic saturation
-without a new producer.
+**Legacy H9/H10.** Not false, a fallback; contact-only, finite-row,
+scalar-different, automatic-descent and finite-jet arguments are all refuted as
+standalone closers. No reopening without a new producer.
 
 ## Review status
 
@@ -169,10 +169,9 @@ review; no human referee has read this material.
 ## Exact next work
 
 Owner: chris (controller).
-Status (chris, 17 Sep 19:30): literature ingested - 23 of 26 papers in hand, a
-26-statement imported database with citations and formalization-ready
-translations, and the degree-ratio obstruction derived from Chau 2004; five
-parallel readers are still returning statements for the remaining papers.
+Status (chris, 17 Sep 20:10): literature ingested - 32 imported statements with
+citations and formalization-ready translations; slope-one RNS sector closed and
+independently passed; branches merged and retired except the two still moving.
 
 1. **Use the free hypothesis** (`R18_KALIMAN_IRREDUCIBLE_FIBRES`). Kaliman 1993:
    the Weak Jacobian Conjecture, with every fibre of `P` irreducible, implies

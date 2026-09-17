@@ -332,3 +332,193 @@ statements:
   our_notation: "NOT directly applicable: 'no critical point' is a hypothesis on the SINGLE polynomial f, strictly stronger than our J(P,Q)=kappa on the pair. Applying it to our P would assume something we have not proved."
   uses: []
   caveats: "The reader confirms the hypothesis is standing for the whole paper. Recorded mainly so that nobody imports it by analogy."
+
+- id: LANG91-T19-IV
+  paper: lang-1991-newton-polygons
+  cite: "Lang, JPAA 72 (1991), Theorem 1.9, restating Abhyankar's Tata notes p. 143"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "Equivalent: (i) JC2; (ii) a Jacobian pair's f has exactly one point at infinity; (iii) N(f) is the triangle with vertices (0,0),(m,0),(0,n); (iv) for every Jacobian pair, deg f divides deg g or deg g divides deg f."
+  our_notation: "Form (iv) is EXACTLY U5 note 02's statement (D). The equivalence (D) <=> JC2 is Abhyankar's, not ours; U5 proved the direction it needed and the divisibility equivalence itself is classical."
+  uses: [R16_U5_STRUCTURAL_REDUCTION]
+
+- id: LANG91-P43
+  paper: lang-1991-newton-polygons
+  cite: "Lang, JPAA 72 (1991), Proposition 4.3 and Remark 4.4, pp. 49-50"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "J(f,g) a nonzero constant; omega=(omega1,omega2) with omega1*omega2 < 0"
+  statement: "There are omega-homogeneous H,G and an integer d>0 with in_omega(f) = theta H^d and J(H,G) = theta' H^s, s in {0,1}. Remark 4.4 raises, and calls too optimistic, the possibility that H must reduce to a monomial x^u y^v."
+  our_notation: "The signed-weight perfect-power face is Lang's Proposition 4.3; our R17 shared signed face is the native adapter of it. Crucially, H being a MONOMIAL at signed weights is Lang's Remark 4.4 - an open question he himself doubted, NOT a theorem. Our RNS H = x^u y^v is the ORDINARY leading form, a different object; the signed-face H_E is only known to be a polynomial with northeast monomial x^u y^v."
+  uses: [R17_RNS_SHARED_SIGNED_FACE, RNS_RECTANGULAR_RESIDUAL]
+  caveats: "Do not let the two H's merge. Anyone asserting a monomial signed-face H is asserting Lang's Remark 4.4."
+
+- id: HEIT90-L12
+  paper: heitmann-1990
+  cite: "Heitmann, JPAA 64 (1990), Lemma 1.2, p. 37"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(u,z,w) a monomial valuation; F,G nonzero u-homogeneous with J(F,G)=0"
+  statement: "F^{u(G)} = a G^{u(F)} for a scalar a."
+  our_notation: "The foundational power relation behind every leading-form-is-H^r statement, including ours. Our shared signed face reproduces it at a signed weight."
+  uses: [R17_RNS_SHARED_SIGNED_FACE]
+
+- id: HEIT90-T112
+  paper: heitmann-1990
+  cite: "Heitmann, JPAA 64 (1990), Theorem 1.12, pp. 45-46"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "monomial valuation with u(x)<0 and u(y)<0; f,g in C[x,y] with J(f,g)=1 exactly"
+  statement: "The u-leading form F is one of: a*Alpha^m*Beta^n with Alpha,Beta linear and m!=n; a*x^M*(y+zeta x^{u(y)/u(x)})^n with integral exponent; or its mirror. In all cases m != n, and J(F,H)=1 forces H = x^{1-m} y^{1-n}/(m-n), with no solution when m=n."
+  our_notation: "This is U5's 'leading form has at most two distinct linear factors, with unequal multiplicities in the two-factor case' - a classical theorem of Heitmann, reproved in the repository. Cite Heitmann, claim only the native adapter."
+  uses: [R16_U5_STRUCTURAL_REDUCTION]
+  caveats: "Needs J = 1 exactly and both u(x),u(y) negative; check our normalization before reuse."
+
+- id: HEIT90-P113
+  paper: heitmann-1990
+  cite: "Heitmann, JPAA 64 (1990), Proposition 1.13, pp. 47-48"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(f,g) a MINIMAL counterexample to JC2; N(f) meets the axes at (D,0),(0,E) with D>E"
+  statement: "Up to affine change of variables N(f) lies in the quadrangle (0,0),(0,E),(D,E),(D-E,0), and every edge of N(f) to the right of the vertex (D,E) has slope at most 1."
+  our_notation: "A polygon shape constraint on the survivor. Read against the R17 residue method - which closes slope exactly one and is vacuous above it - this says the surviving edges are precisely the slope-below-one ones, i.e. the A<B case where the method's next target is the later coefficient [tau^{B-A}]X. The slope conventions must be matched before this is used."
+  uses: [R17_RESIDUE_METHOD_BOUNDARY]
+  caveats: "Conditional on the minimal-counterexample hypothesis. Slope convention not yet reconciled with the branch exponents (A,B)."
+
+- id: HEIT90-P114-POLY
+  paper: heitmann-1990
+  cite: "Heitmann, JPAA 64 (1990), Proposition 1.14, p. 48"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(f,g) a minimal counterexample as in Proposition 1.13"
+  statement: "N(g) is a positive-rational, never positive-integer, multiple of N(f); hence both are positive-integer multiples of one common smaller polygon P."
+  our_notation: "The polygon similarity we use as N(P)=rP_0, N(Q)=sP_0. Heitmann's P is a POLYGON; our g is an integer. The correspondence g = D+E was verified separately in R18; do not assume it from this statement."
+  uses: [R18_CORNER_IDENTIFICATION]
+
+- id: GGV17-DEFB
+  paper: ggv-2017-shape
+  cite: "GGV 2017, Introduction, definition of B"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "B is infinity if JC2 holds, and otherwise the MINIMUM of gcd(deg P, deg Q) over ALL counterexamples. Every later B statement bounds that single global minimum."
+  our_notation: "B >= 16 therefore does give g >= 16 for every counterexample, since the minimum is bounded below. 'B = 16 or B > 20' does NOT exclude g in {17,...,20} for an individual pair."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: GGV17-C79
+  paper: ggv-2017-shape
+  cite: "GGV 2017, Corollary 7.9, p. 45"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(P,Q) a standard (m,n)-pair; (a,b) := (1/m) en_{1,0}(P)"
+  statement: "(a,b) lies in N x N and gcd(a,b) > 2. Separately, B != p and B != 2p for every prime p."
+  our_notation: "The gcd(a,b) > 2 half holds for EVERY standard pair, not only for the minimum. IF (a,b) is our corner (u,v) then gcd(u,v) >= 3 is a new per-survivor constraint, on top of u+v >= 16 and u != v. The identification (a,b) = (u,v) is NOT yet made."
+  uses: [R19_CORNER_GCD_CONSTRAINT]
+  caveats: "Two conclusions of different scope in one corollary; keep them apart. The identification of (a,b) with our (u,v) is the open step."
+
+- id: GGV17-T76
+  paper: ggv-2017-shape
+  cite: "GGV 2017, Theorem 7.6, pp. 42-43"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(P,Q) any (m,n)-pair; regular corners A_0..A_k with data d_j, (p_j,q_j), D_j = gcd(a_j,b_j,a_{j-1},b_{j-1})"
+  statement: "A cross-corner divisibility pattern along successive Newton-polygon corners: q_i never divides d_i; for i>j>0, q_j divides d_i while q_i never divides q_j; d_j divides D_j with Omega(D_j) >= Omega(d_j) >= j-1; strengthened when the first corner has type II."
+  our_notation: "A per-pair divisibility criterion on the corner sequence, the main input to the B statements. It applies to an arbitrary Jacobian pair, so it is usable on our survivor once our corner data are matched to their (a_j,b_j,d_j,q_j)."
+  uses: [R19_CORNER_GCD_CONSTRAINT]
+  caveats: "Regular corner, type II and starting triple are their technical terms; the matching to our edge data has not been done."
+
+- id: GGV17-C72
+  paper: ggv-2017-shape
+  cite: "GGV 2017, Corollary 7.2, p. 40, and its mirror Corollary 7.4, pp. 41-42"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "Under explicit corner hypotheses, for every direction in a stated range the leading form of P is an exact qm-th power of a homogeneous polynomial."
+  our_notation: "The perfect-power leading form over a RANGE of directions, not just one face - a stronger form of what our shared signed face gives at one weight. The exponent is qm, corner-dependent, and is not automatically our r."
+  uses: [R17_RNS_SHARED_SIGNED_FACE]
+  caveats: "Do not substitute qm for r without tracking the specific corner."
+
+- id: MOH83-DEG100
+  paper: moh-1983-configurations
+  cite: "Moh, Crelle 340 (1983), end of section 6 with Appendices I and II, pp. 201-207"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "A search over the characteristic/tree-data constraints leaves only four degree pairs below 100, and Appendix II verifies by direct computation that none satisfies the Jacobian condition; hence any counterexample has max(deg P, deg Q) > 100."
+  our_notation: "Superseded by GGHV 2022 (max >= 125 unless (72,108)), but this is the primary source of the classical bound, and its method is approximate roots."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+  caveats: "The reader's transcription of the four pairs gave (64,68), which has gcd 4 and is therefore inconsistent with gcd >= 16; the controller read Heitmann's Corollary 2.26 directly, where the pair is (64,48) with gcd 16. Treat (64,48) as correct and the reader's digit as an OCR slip. The computation is not reproducible from the paper."
+
+- id: MOH83-C61
+  paper: moh-1983-configurations
+  cite: "Moh, Crelle 340 (1983), Corollary 6.1, p. 199"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "(f,g) a Jacobian pair monic in y with characteristic data M_s = n-2, d_s = 3 and delta_s = -1"
+  statement: "An explicit polynomial change of variables carries f, g and the approximate-root sequence to a new pair, monic in a new variable, with rescaled characteristic data, and the transformed Jacobian is again a nonzero constant."
+  our_notation: "A DESCENT in the literature: under stated characteristic data a Jacobian pair maps to a smaller Jacobian pair. The approximate-root ansatz is looking for exactly this kind of move, and this is the published precedent to compare against."
+  uses: [R19_APPROXIMATE_ROOT_FRAME]
+  caveats: "Hypotheses are specific characteristic data, not general. Propositions 5.4 and 6.1 themselves were too OCR-damaged for the reader to quote."
+
+- id: MOH83-APPROX
+  paper: moh-1983-configurations
+  cite: "Moh, Crelle 340 (1983), Propositions 2.1-2.2, pp. 152-153"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "The d_r-th approximate root of the defining equation of f over k[x][f,g] specializes correctly under x -> 0, and its y-degree behaviour is determined by comparing M_r with a fixed integer e."
+  our_notation: "The specialization compatibility our ansatz needs when it evaluates D = delta_r(P) on edges and fibres."
+  uses: [R19_APPROXIMATE_ROOT_FRAME]
+
+- id: AM73-APPROXROOT-DEF
+  paper: abhyankar-moh-1973-II
+  cite: "Abhyankar, Moh, J. reine angew. Math. 261 (1973), Proposition (6.2), pp. 44-45"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "S a ring, F(Y) monic of degree n, d | n, d a unit in S"
+  statement: "There is a UNIQUE monic G of degree n/d with deg(F - G^d) < n - n/d; and G has coefficients in any subring containing F's."
+  our_notation: "With deg_y P = r v and d = r: D = delta_r(P) is this G, and deg_y(P - D^r) < r v - v = v(r-1). The ansatz's first degree obligation is a DEFINITION, not a theorem."
+  uses: [R19_APPROXIMATE_ROOT_FRAME]
+
+- id: AM73-GADIC
+  paper: abhyankar-moh-1973-II
+  cite: "Abhyankar, Moh, J. reine angew. Math. 261 (1973), Lemma (5.7) p. 32, with Remark (5.12) p. 41 and Lemma (5.2) p. 30"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "For a tower G_1=Y, G_2, ..., G_e of monic polynomials of degrees n/d_j, every D in S[Y] has a UNIQUE expansion as a polynomial in the G_j with exponents confined to a mixed-radix digit range with radices d_i/d_{i+1}; coefficients stay in any subring containing the data."
+  our_notation: "Single generator D = delta_r(P): every Q has a unique G-adic expansion Q = sum_{i<=s} E_i(x,y) D^i with deg_y E_i < deg_y D = v. Comparing top y-degrees, deg_y Q = s v forces E_s to be a CONSTANT beta, so S = Q - beta D^s = sum_{i<s} E_i D^i with deg_y S <= s v - 1. The ansatz's second obligation is therefore not an abstract degree bound but the sharp finite question: does the Jacobian condition force E_{s-1} = 0?"
+  uses: [R19_APPROXIMATE_ROOT_FRAME]
+  caveats: "The exact edge convention of the digit range is the most OCR-damaged part of the scan and should be re-read if a boundary case becomes load-bearing."
+
+- id: AM73-VALBOUND
+  paper: abhyankar-moh-1973-II
+  cite: "Abhyankar, Moh, J. reine angew. Math. 261 (1973), Lemma (5.8), pp. 32-35"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "Under a valuation-compatibility hypothesis there is a monic H of degree n/d with both deg(F - H^d) < n - n/d and V[H(zeta)] = (d_e/d) V[G_e(zeta)]."
+  our_notation: "The bridge from a degree bound on R to an order-of-contact statement along a chosen branch - exactly what is needed to evaluate D on the escaping branches that the residue method and Chau's dicritical dictionary use."
+  uses: [R19_APPROXIMATE_ROOT_FRAME, R17_RESIDUE_METHOD_BOUNDARY]
+  caveats: "One hypothesis of the lemma is OCR-blank in the scan; treat the hypothesis as unverified until re-read."
+
+- id: AM73-CHARPAIRS
+  paper: abhyankar-moh-1973-II
+  cite: "Abhyankar, Moh, J. reine angew. Math. 261 (1973), Theorem (7.1), pp. 50-51, previewed in Part I section 1 p. 49"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "K algebraically closed, char K not dividing n, f monic irreducible of degree n in K((X))[Y] with characteristic exponents m_1<...<m_h and d_{j+1} = gcd(n, m_1, ..., m_j)"
+  statement: "For each r, g_r = delta_{d_r}(f) is irreducible, has exactly r-1 characteristic pairs, and these coincide with the first r-1 characteristic pairs of f."
+  our_notation: "The approximate roots of P are themselves IRREDUCIBLE and carry P's characteristic data up to their order. Irreducibility connects directly to Kaliman's reduction, where every fibre of P may be assumed prime."
+  uses: [R19_APPROXIMATE_ROOT_FRAME, R18_KALIMAN_IRREDUCIBLE_FIBRES]

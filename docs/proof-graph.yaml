@@ -532,8 +532,9 @@ nodes:
 - id: R19_APPROXIMATE_ROOT_FRAME
   status: AUTHOR-PROOF
   depends_on: [R18_ANSATZ_ALGEBRA]
-  statement: In the approximate-root frame D=delta_r(P), R=P-D^r, S=Q-beta D^s, the bound deg_y R < deg_y P - v holds BY DEFINITION of the approximate root (Moh 1980), so the ansatz's first degree obligation is discharged; the remaining obligation concerns S and is exactly the G-adic expansion of Q in D of Abhyankar-Moh II section 5.
-  boundary: The G-adic coefficient bounds have not yet been read at their numbered location; deg S <= e-g is not yet established.
+  statement: In the approximate-root frame D=delta_r(P), R=P-D^r, S=Q-beta D^s, the bound deg_y R < deg_y P - v holds BY DEFINITION (Abhyankar-Moh 1973 II Proposition 6.2), and the G-adic expansion (Lemma 5.7) gives Q = sum_{i<=s} E_i D^i uniquely with deg_y E_i < v, whence E_s is the constant beta and S = sum_{i<s} E_i D^i.
+  result: The pair is encoded by D - monic of y-degree v - together with s coefficients of y-degree below v. A finite parameterization with proved bounds, in the original ring. The remaining obligation is now sharp and finite - does the Jacobian condition force E_{s-1} = 0?
+  boundary: E_{s-1}=0 is not established; without it deg_y S <= s v - 1 only, one short of the bound the ansatz wanted.
   files:
   - docs/critical-review-20260917.md
   - docs/literature-statements.yaml
@@ -558,6 +559,43 @@ nodes:
   - research/literature/02-fibre-and-euler-constraints.md
   - research/literature/check_statements.py
   checker: research/literature/check_statements.py
+
+- id: R17_SLOPE_ONE_SECTOR_CLOSED
+  status: INDEPENDENT-PASS
+  depends_on: [RNS_RECTANGULAR_RESIDUAL]
+  statement: "The slope-one mixed sector of RNS has no polynomial Keller solution. On a Keller pair the polynomial identity dR = Q dP + kappa x dy holds with R and A_F explicit integrals; on a normalized fibre branch through a nonzero face root the exact differential contributes zero residue while Res(kappa x dy) = -kappa e alpha is nonzero."
+  result: "Individual-place, and it survives ARBITRARY root multiplicity - the first mechanism here that handles repeated faces rather than avoiding them."
+  review: "R16-C0 checkpoint 13 independently reconstructed the identity and the residue computation."
+  boundary: "Slope one only, i.e. A = B for the branch exponents. It does not touch A != B."
+  files:
+  - research/r17/slope-one-support-wedge/02-wedge-terminal-theorem-or-control.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+
+- id: R17_LIOUVILLE_RESIDUE_INVARIANT
+  status: INDEPENDENT-PASS
+  statement: "For every normalized branch gamma of a fibre of a polynomial Keller pair, Res_gamma(x dy) = 0; and for any polynomial source automorphism Phi=(X,Y) with J(Phi)=delta, X dY - delta x dy is exact, so Res(X dY) = delta Res(x dy)."
+  result: "Vanishing versus non-vanishing of the Liouville residue is invariant under every legal polynomial source automorphism, so no hidden source change can manufacture or destroy it. A genuinely global, non-weight-homogeneous invariant."
+  review: "R16-C0 checkpoint 13."
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+
+- id: R17_RESIDUE_METHOD_BOUNDARY
+  status: OPEN
+  depends_on: [R17_SLOPE_ONE_SECTOR_CLOSED, R17_LIOUVILLE_RESIDUE_INVARIANT]
+  statement: "For a branch x = tau^A X(tau), y = tau^(-B) one has Res(x dy) = -B [tau^(B-A)] X(tau). Hence A>B gives residue zero automatically and the method has no content; A=B is the proved slope-one case; A<B forces the later coefficient [tau^(B-A)]X to vanish, which the first signed face does not determine."
+  result: "The exact boundary of the residue method, not a vague non-generalization. The next scalar target in the A<B direction is named."
+  boundary: "Determining [tau^(B-A)]X needs native rows beyond the first face; no theorem does it yet."
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+
+- id: R19_CORNER_GCD_CONSTRAINT
+  status: OPEN
+  depends_on: [R18_CORNER_IDENTIFICATION]
+  statement: GGV 2017 Corollary 7.9 proves gcd(a,b)>2 for the corner datum (a,b)=(1/m)en_{1,0}(P) of every standard pair, and Theorem 7.6 gives a cross-corner divisibility pattern for any Jacobian pair. Decide whether (a,b) is our (u,v); if so the survivor satisfies gcd(u,v)>=3 on top of u+v>=16 and u!=v.
+  result: A per-pair constraint, unlike the B statements which bound only the global minimum.
+  boundary: The identification of their corner datum with ours is not made, and their corner sequence has not been matched to our edge data.
+  files:
+  - docs/literature-statements.yaml
 
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
