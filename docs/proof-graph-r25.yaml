@@ -1,0 +1,85 @@
+metadata:
+  version: r25-field-descent-pivot-20260917
+  repository_status: OPEN
+  terminal_success: false
+  inherited_graph: docs/proof-graph-r24.yaml
+  primary_frontier: R25_APPROX_ROOT_TARGET_FIELD_MEMBERSHIP
+  secondary_frontier: R25_COLLISION_DIVIDED_DIFFERENCE
+  full_gate: NOT_RUN
+  strategy_note: The raw first native boundary is generically saturated; do not continue the same row staircase as primary producer.
+
+nodes:
+- id: R25_RAW_TERMINAL_ORIGIN_REALIZABLE
+  status: EXACT-NATIVE-CONTROL
+  statement: In the smallest terminal sector, the raw displacement c in A0=(W-c)^2 and B0=beta(W-c)^3+b(W-c) is realized by the literal polynomial family Z=y^2(x^2y-1)-c, P0=Z^2+x^3/3, Q0=beta Z^3+bZ+(beta/2)x^3Z.
+  result: J(P0,Q0)=x^2y(3x^2y-2)(b+beta*x^3/2); the family is not Keller but preserves the exact terminal leading pair and endpoint jet needed as a negative control.
+  files:
+  - research/r25-terminal-algebraization/02-raw-shift-saturation-and-pivot.md
+
+- id: R25_FIRST_NATIVE_COKERNEL_GENERIC_SATURATION
+  status: NEGATIVE-CONTROL
+  depends_on: [R25_RAW_TERMINAL_ORIGIN_REALIZABLE]
+  statement: For V6P=span(W,W^2), V6Q=span(1,W,W^2,W^3), the raw operator T6c(u,v)=u(3 beta(W-c)^2+b)-2(W-c)v is onto C[W]_{<=4} for c!=0; in particular 1 has an explicit preimage with native polynomial witnesses.
+  result: Literal polynomial corrections kill the former centered constant obstruction through the complete first boundary. The row-wise first-cokernel lane is not a universal contradiction producer.
+  boundary: This does not solve later Keller rows and does not construct a counterexample.
+  checker: research/r25-terminal-algebraization/check_raw_shift_saturation.py
+  files:
+  - research/r25-terminal-algebraization/01-first-native-cokernel.md
+  - research/r25-terminal-algebraization/02-raw-shift-saturation-and-pivot.md
+
+- id: R25_WANG_FIELD_INTERSECTION
+  status: LITERATURE-PROVED
+  statement: For a characteristic-zero polynomial Keller map, with S=C[x,y] and R=C[P,Q], one has S intersect C(P,Q)=R.
+  source: Miyanishi-Robbiano-Wang, Proc. AMS 109 (1990), 327-330, DOI 10.1090/S0002-9939-1990-1021901-3; the paper cites Wang, J. Algebra 65 (1980), 453-494, pp. 479-481.
+  boundary: This theorem upgrades field membership to target-ring membership; it does not prove that the R24 approximate root belongs to the target field.
+  files:
+  - research/r25-terminal-algebraization/03-wang-field-intersection.md
+
+- id: R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
+  status: AUTHOR-PROOF
+  inherited_from: docs/proof-graph-r24.yaml
+  statement: In the strongest primitive (1,2), maximal-span squarefree, even-u sector, R24 constructs H_+ in C[x,y] with controlled native support and lower-degree residual P-H_+^r.
+  boundary: H_+ is not yet known to be in C(P,Q) or C[P,Q].
+
+- id: R25_APPROX_ROOT_TARGET_FIELD_MEMBERSHIP
+  status: OPEN
+  depends_on:
+  - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
+  statement: Prove or falsify H_+ in C(P,Q) for the R24 polynomial approximate root.
+  success_condition: Prove generic-fibre/conjugate invariance of H_+; then R25_WANG_FIELD_INTERSECTION gives H_+ in C[P,Q], making the approximate-root operation target-algebra legal.
+  falsification_condition: Produce generic source conjugates with identical (P,Q) and unequal H_+; retain their divided difference/collision divisor as concrete global data.
+  warnings:
+  - Approximate-root status does not imply target-field membership.
+  - Integrality does not imply membership in C(P,Q).
+  - Do not use conductor specialization without proved membership.
+
+- id: R25_LEGAL_APPROXIMATE_ROOT_DESCENT
+  status: CONDITIONAL
+  depends_on:
+  - R25_APPROX_ROOT_TARGET_FIELD_MEMBERSHIP
+  - R25_WANG_FIELD_INTERSECTION
+  statement: If H_+ lies in C(P,Q), then H_+ lies in C[P,Q]. Determine whether expressing H_+=Theta(P,Q) yields a strict degree/field descent or other legal terminal contradiction.
+  boundary: Target-ring membership alone is not yet a proof of JC2; the actual decreasing invariant must still be exhibited.
+
+- id: R25_COLLISION_DIVIDED_DIFFERENCE
+  status: OPEN
+  depends_on:
+  - R25_APPROX_ROOT_TARGET_FIELD_MEMBERSHIP
+  statement: On the off-diagonal generic fibre product of the Keller map, test H_+(x1,y1)-H_+(x2,y2). Either it vanishes generically, proving field descent, or its nonvanishing supplies a concrete collision observable for the existing conductor/companion programme.
+  files:
+  - docs/conductor-companion-intersection.md
+
+blocked_inferences:
+- A centered terminal-coordinate cokernel is not native-invariant unless the induced native spaces are transported.
+- Generic raw c!=0 destroys the first centered constant cokernel by literal original-polynomial directions.
+- A polynomial approximate root is not automatically a coordinate, a target polynomial, or a target rational function.
+- C[x,y] intersect C(P,Q)=C[P,Q] can only be consumed after target-field membership is proved.
+- Conductor ideals or specializations do not prove target membership without an explicit bridge.
+- Generic-fibre collision data must come from the actual polynomial Keller extension, not from rational/formal controls.
+
+ranked_next_work:
+- Express the R24 H_+ on the generic finite fibre extension and compute its conjugate divided differences.
+- Prove generic invariance of H_+ or isolate the first nonzero collision divisor compatible with RNS support.
+- If invariant, invoke Wang immediately and test whether H_+=Theta(P,Q) forces a strict degree reduction of P-H_+^r.
+- If non-invariant, feed the explicit collision divisor into the existing conductor/companion intersection packet; do not restart generic conductor theory.
+- Keep exact counterexample construction symmetric: any surviving global collision configuration should be solved constructively as well as obstructively.
