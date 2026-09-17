@@ -1,5 +1,5 @@
 metadata:
-  version: r25-six-sheet-20260917b
+  version: r25-six-sheet-20260917c
   repository_status: OPEN
   terminal_success: false
   inherits: docs/proof-graph-r25-global.yaml
@@ -62,6 +62,17 @@ nodes:
   files:
   - research/r25-terminal-algebraization/18-local-artin-sheet-filter.md
 
+- id: R25_SIX_SHEET_CHAU_ONE_INFINITY_COLLAPSE
+  status: AUTHOR-PROOF-CONDITIONAL
+  depends_on:
+  - R25_SIX_SHEET_BUDGET_COLLAPSE
+  - R25_SIX_SHEET_LOCAL_ARTIN_FILTER
+  - R25_SIX_SHEET_INTERSECTION_PARITY
+  statement: If the unique non-selected component D1 has Chau multiplier one, then its normalization has coordinate degrees (2,3), its projective closure is a rational cubic smooth at the common infinity point, and its affine singularity budget is exactly one ordinary node. That node is disjoint from D0. The two cubics share their infinity 3-jet, so q_inf=I_inf(D0,D1)>=4 and Bezout gives I_aff(D0,D1)=9-q_inf<=5.
+  result: q_inf lies in {4,5,6,7,8,9} and deg K=I_aff<=5. Any affine selected/companion bridge is unique with contact exactly four. A bridge is possible only for q_inf=4 or 5; for q_inf>=6 all selected/companion bridging required by N_other=S6 must arise at infinity. The unique D1 self-node is transverse and cannot make a one-vertex transposition edge move. In the bridge cases the degree-three companion passports are [4] with R_int=0 for q_inf=5 and [4,1] with R_int=1, R_inf=1, g_C=1 for q_inf=4.
+  files:
+  - research/r25-terminal-algebraization/19-chau-one-cubic-infinity-collapse.md
+
 - id: R25_SIX_SHEET_INFINITY_CONNECTIVITY
   status: OPEN
   depends_on:
@@ -77,10 +88,12 @@ blocked_inferences:
 - S6 itself is not a contradiction; the same-map braid/infinity realization is the missing constraint.
 - The identity 2g_C=R_int+R_inf is not contradictory without the actual infinity contribution.
 - R_int records odd, non-bridging companion transpositions; it does not count the multiplicity-4k affine events capable of bridging selected and companion sheet triples.
+- The multiplier-one cubic collapse is a subcase only; no inference for Chau multiplier m>1 is allowed without a separate infinity calculation.
 - Target-only cyclic-kernel topology is flexible: the affine-disjoint two-cubic control has a large nonabelian selected-linking kernel.
 
 ranked_next_work:
-- Determine the infinity Puiseux/braid data for D0 and D1 in the six-sheet subcase, retaining D1 self-identifications rather than treating the second component as an abstract single meridian.
-- Use the local Artin filter to classify every finite transposition edge change by intersection multiplicity: 4|m for selected/companion bridges and 3|m for one-vertex D1 self-edge moves.
+- First compute the three-smooth-branch infinity van Kampen/splice relation for the multiplier-one cases with contacts (I(Linf,D0),I(Linf,D1),I(D0,D1))=(3,3,q_inf), q_inf=6,7,8,9. These cases have no possible affine selected/companion bridge, so S6 connectivity must first appear at infinity.
+- Then test q_inf=5 and q_inf=4, where the only affine bridge passport is respectively [4] or [4,1], simultaneously enforcing the degree-three companion Riemann-Hurwitz data.
+- Extend the same infinity contact calculation to Chau multiplier m>1 only after the multiplier-one local braid has been made exact; retain all D1 self-identifications.
 - Compute R_inf and the degree-three companion branch-cycle product simultaneously with the full Reidemeister-Schreier presentation.
 - If the resulting finite/infinity edge graph is connected, record the exact S6 passport and push its multiplicity data back into the RNS/conductor equations; if not, mu=6 is excluded.
