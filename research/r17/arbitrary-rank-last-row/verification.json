@@ -86,7 +86,7 @@
       "admissible_zero_degree": 14
     }
   ],
-  "python": "3.13.5",
+  "python": "3.14.7",
   "sympy": "1.14.0",
   "script_sha256": "aff8906c63036e8e889ba97beaf8cf3547c304b341a1bfca73950bb98a6a593f",
   "scope": "Exact regressions, not an all-rank proof or terminal JC2 result."

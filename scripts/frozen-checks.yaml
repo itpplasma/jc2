@@ -1,3 +1,56 @@
+R17_ASTRA_RATIONAL_MATE_CLASSIFICATION:
+  cap_seconds: 600
+  command:
+  - python3 research/r17/astra-terminal-synthesis/verify_terminal_synthesis.py
+  cwd: .
+  date: '2026-09-17'
+  files:
+    research/r17/astra-terminal-synthesis/02-original-fibre-termination.md: e89f3d42a16da09a7eddcd6a7246898cd95e57654f214f30ece84fdf918bc752
+    research/r17/astra-terminal-synthesis/04-rational-producer-and-global-gluing.md: ce5612d02bdc9df071be3b3c71c24904af157b5cfaf6747d01dbc5f0af1d639e
+    research/r17/astra-terminal-synthesis/verify_terminal_synthesis.py: 6ffc8e0c765fc2d278f3c0eba988e430f076ce1f1aa0501d98e864b201488f60
+  provenance: gate-run
+  result: PASS
+  seconds: 7.51
+R17_CONDUCTOR_MONOGENIC:
+  cap_seconds: 600
+  command:
+  - python3 research/r17/conductor-gluing/verify.py
+  cwd: .
+  date: '2026-09-17'
+  files:
+    research/r17/conductor-gluing/01-local-conductor-branches.md: 7adca4fd5215fd2f01e149cb0e456afad6b87e770507f844d21dccc874ab1d66
+    research/r17/conductor-gluing/05-conductor-jacobian-ideal.md: 8c5efee91a112c76f1f1231d32de69f18922f7518edaa161c7af0b799260e575
+    research/r17/conductor-gluing/verify.py: b7ac1b7ca2879d689bfea6b9f74f02875b89f7ee3ea1aa41d6ce6d118ea3032f
+  provenance: gate-run
+  result: PASS
+  seconds: 2.06
+R17_CONSTRUCTIVE_SEARCH:
+  cap_seconds: 600
+  command:
+  - python3 research/r17/constructive-counterexample/verify_constructive.py
+  cwd: .
+  date: '2026-09-17'
+  files:
+    research/r17/constructive-counterexample/01-rns-construction.md: ce4cda037f7ad72075ee4007b3538a6c0704b5fdeee6e04fb5aca4bc7ca957bb
+    research/r17/constructive-counterexample/02-poisson-construction.md: f1975b3c316ea4419815088381f2f1cf3dc377197b2a525de9b664bf37676b96
+    research/r17/constructive-counterexample/verify_constructive.py: 1c5653cc1753262756ab27ab30a0bc9f886b4990b39f400fcff122d323240a95
+  provenance: gate-run
+  result: PASS
+  seconds: 5.6
+R17_LAST_ROW_MC_FAMILY:
+  cap_seconds: 600
+  command:
+  - python3 research/r17/arbitrary-rank-last-row/verify.py
+  - python3 research/r17/arbitrary-rank-last-row/verify_faber.py
+  cwd: .
+  date: '2026-09-17'
+  files:
+    research/r17/arbitrary-rank-last-row/02-cluster-coupling.md: 2c69fb63d457afe71b5d7ea47014779ef23fe204ba14cad5c0d35acb0fe07790
+    research/r17/arbitrary-rank-last-row/05-terminal-proof-or-obstruction.md: 1aeae91e4f1e3b93540e4c083baac448b591eda4df1df3bf2ee6b980b4279cb5
+    research/r17/arbitrary-rank-last-row/verify.py: aff8906c63036e8e889ba97beaf8cf3547c304b341a1bfca73950bb98a6a593f
+  provenance: gate-run
+  result: PASS
+  seconds: 18.58
 R17_RNS_MATE_MODULES:
   cap_seconds: 180
   command:
@@ -181,6 +234,20 @@ R17_RNS_NATIVE_REPLAY:
   provenance: gate-run
   result: PASS
   seconds: 7.94
+R17_RNS_SLOPE_ONE_ENDPOINT:
+  cap_seconds: 600
+  command:
+  - python3 research/r17/repeated-face-global-closer/continuation-20260917/verify_log_chart.py
+  - python3 research/r17/repeated-face-global-closer/continuation-20260917/verify_continuation.py
+  cwd: .
+  date: '2026-09-17'
+  files:
+    research/r17/repeated-face-global-closer/continuation-20260917/13-log-chart-endpoint-and-native-pole-control.md: 48e213ae00bb6558cb83da88bc4f271f115bdd47792d5b647af7b43cf8f09455
+    research/r17/repeated-face-global-closer/continuation-20260917/verify_continuation.py: f749d6db12471ec98f4f1c2030ded6775b0f505564c3e966e9c65a5d190d1077
+    research/r17/repeated-face-global-closer/continuation-20260917/verify_log_chart.py: bcadb11f43d5b8b8130144bb22467abe553aa10357ec2bdd4d7218786443f83e
+  provenance: gate-run
+  result: PASS
+  seconds: 4.16
 R17_RNS_SPARSE_COMPONENT_EXCLUSION:
   cap_seconds: 180
   command:

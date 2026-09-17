@@ -1,6 +1,6 @@
-# JC2 endgame dashboard — R16 consolidated
+# JC2 endgame dashboard — R17 consolidated
 
-Updated 17 September 2026 after history-preserving integration of all fetched worker packets through R16. The unrestricted two-dimensional Jacobian Conjecture over C is **OPEN**. No exact polynomial plane Keller counterexample has been produced. Presence on `main` preserves provenance and does not promote AUTHOR-PROOF claims beyond their reviewed scope.
+Updated 17 September 2026 after history-preserving integration of all worker packets through R17. The unrestricted two-dimensional Jacobian Conjecture over C is **OPEN**. No exact polynomial plane Keller counterexample has been produced. Presence on `main` preserves provenance and does not promote AUTHOR-PROOF claims beyond their reviewed scope.
 
 ## Terminal target
 
@@ -93,13 +93,54 @@ with U,V in their closed integer rectangles minus only the northeast corners; al
 
 R16-C0 also independently passed the square-free marked-ramification `(2,3)` theorem: for `B_T=C[q,w,r]/(q^2r-T(w))`, a constant-bracket pair of maximal weights `(2,3)` forces `deg(T)<=2`. The original two-root surface survives this theorem and remains open.
 
-The next work is RNS itself, not generic positive-weight agent expansion: exact coefficient/Newton recurrences; Minkowski extreme-monomial contradictions; Hamiltonian-image and quotient-ring arguments modulo `H^(r-1)`; minimal parameter experiments such as `(u,v;r,s)=(1,2;2,3)` for identity discovery; and direct exact counterexample search inside RNS. Finite computations remain discovery or fixed-system certificates only.
+The next work is RNS itself, not generic positive-weight agent expansion. R17 below supersedes the earlier menu: the row and edge identities are now proved to all orders, and the remaining work is the native-to-original support bridge. Finite computations remain discovery or fixed-system certificates only, and the sparse-support corpus is now an oracle rather than a discovery lane.
+
+## R17 integrated frontier — the RNS survivor and the single remaining bridge
+
+All ten live worker branches are merged into `main` (heads in "Branch hygiene"). Everything below is at its audited scope; nothing is promoted.
+
+### What R17 added, with exclusion content marked
+
+| Result | Status | Exclusion content |
+|---|---|---|
+| Normal-cofactor rigidity: no `lambda,kappa` with `J(U,V)=lambda` and `J(U+H^r,V+H^s)=kappa` | INDEPENDENT-PASS | **Yes** — literal stripping is not a Keller descent; `J(U,V)` is always nonconstant |
+| Half-divisibility `a^r \| p_1^2` at every root, arbitrary coprime `r,s` | INDEPENDENT-PASS | **Yes** — supersedes the first-row and the `(2,3)`-only third-row bounds |
+| All-row identity `L_j=u a T_j'-(su-j)a'T_j=0`, endpoint `r a^(r-1)L_N=kappa` | INDEPENDENT-PASS | **Yes** — all rows, arbitrary `(r,s)`, not a CAS prefix |
+| Constant-row classifier + two-edge monomial short edge | INDEPENDENT-PASS | **Yes** — couples both rectangle edges |
+| Shared signed face `f=H_E^r`, `g=H_E^s` | INDEPENDENT-PASS | Structural; classical in spirit (Lang, JPAA 72 (1991)) |
+| First mixed face has no simple nonzero root | INDEPENDENT-PASS | **Redundant** — the shared face already forces multiplicity divisible by `r` |
+| Lower-critical curve `C_H`, two-sided defect | INDEPENDENT-PASS | **Neutralized** — the identity map decomposed with `H=x^u y^v` attains the bounds |
+| Conductor `Cnd(B,A)=H A`, `H=Res_z(DP,DQ)` | INDEPENDENT-PASS | Reformulation of degree one; interface only |
+| MC family `P=yF(yL(xy))+D(x)` has no polynomial mate | AUTHOR-PROOF | Yes, inside its family |
+| Rational-mate classification for `P=x+f(x)y^d` | AUTHOR-PROOF | Yes, inside its sector |
+| 1005 exact four/five-term dual certificates, replayed | EXACT-COMPUTATION | Fixed support only |
+
+### The repeated face is forced, not exceptional
+
+`R17_RNS_SHARED_SIGNED_FACE` proves the first signed forms are `H_E^r,H_E^s` in the ORIGINAL ring, so the first mixed Newton face is literally `C(X)^r`. Every nonzero root multiplicity is divisible by `r`. Therefore "exclude a repeated first face" is not a residual mop-up: a repeated face is exactly what a survivor must have, the RNS shape reproduces itself at the next face, and no monotone invariant of that shape can appear. Do not count the simple-root exclusion as an independent restriction.
+
+### Two standing falsifiers define the missing bridge
+
+1. Rational, all-index: `C=x(1+xy)`, `Z=y/(1+xy)`, `P=C^r`, `Q=C^s+Z/(r C^(r-1))` — exact bracket one, monomial boundary roots, every edge tower integrable, genuine finite poles. Any edge-only or row-only closure is refuted by it.
+2. Polynomial-`Q`, corrected pole: `H=y^2(xy-alpha)`, `P=H^2+1/y`, `Q=H^3+(3/2)y(xy-alpha)`, `J=3/2` exactly, all lower corrected channels vanish, `T_10=-3/[8(z-alpha)]`. So "corrected pole implies original pole" is dead, and the only failing hypothesis is polynomiality of `P` — one chart monomial `t^5` against `i<=rd+j=4`.
+
+Both are in `blocked_inferences`. A candidate mechanism is worth working only if it is visibly violated by both.
+
+### The bridge — `R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE`
+
+Three lanes converged independently on one missing implication: **native row/endpoint data → violation of the original polynomial support wedges of BOTH components** (`i<=rd+j` for `P`, `i<=sd+j` for `Q`), equivalently identification of the corrected endpoint vector `W(alpha)-W(beta)=-kappa(alpha-beta)/(rd)` with original affine polar data, equivalently `H=Res_z(DP,DQ)` a unit. The RNS solver stops there (no U2 BP/RB promotion), the log-chart closer stops there ("that identification is the missing adapter"), the conductor lane stops there (`H` has no irreducible factor is unproved, and its local negative control shows no local argument can supply it).
+
+### Stop test
+
+The route is converging only if the next theorem (a) consumes the endpoint vector as original affine polar data, or (b) derives a wedge violation for both components at once, or (c) proves the conductor unit from global hypotheses. If the next two checkpoints again produce structure that a self-supplied control neutralizes — as happened with the lower-critical curve and the simple-root exclusion — RNS is to be recorded as a normal form for the obstruction, not the proof method, and the search moves to a theorem about that normal form.
 
 ## Review status
 
 R14-C0 independently reviewed the guarded R14-P1 classes, R14-P2 original-source puncture interface, X2 sufficient decoder, bounded X1 certificates and the original-degree-one/four-inverse consumer. Its sparse-source arbitrary-`Q` theorem remains AUTHOR-PROOF.
 
 R15-C0 independently passed at least HC2's mixed-binomial theorem, X1's enlarged finite-support Pluecker obstruction for `n=2,4,6`, and P2's contracted-positive-exit refinement. C0 ended before the strongest late U1/U2 results; those remain AUTHOR-PROOF pending hostile review.
+
+R16-C0 checkpoints 10-12 independently passed the R17 all-row generating identity, the constant-row classifier, the two-edge monomial short edge, the arbitrary-`(r,s)` half-divisibility `a^r | p_1^2`, the shared signed face, normal-cofactor rigidity, the lower-critical curve with its identity-map negative control, and the monogenic conductor identities with their nonnormal-gluing negative control. It records no terminal proof or counterexample and promotes nothing beyond the audited scope; the CAS corpus was inspected, not replayed.
 
 R16-C0 independently passed the U5 positive-fan gluing, exact nonlinear defect, leading-line restriction, guarded source-shear reduction and the resulting RNS formulation. These are scoped structural reductions, not a proof of RNS. There is no remote `R5` ref; the promising branch referred to here is recorded as R16-U5.
 
@@ -109,25 +150,34 @@ The complete marked H6/U1 -> H9 -> H10 route remains an available fallback and i
 
 ## Exact next work
 
-Owner: chris (controller), review and integration of returned worker packets.
-Status (chris, 17 Sep 07:38): audit the U5/C0 RNS reduction, replay its exact controls, and prepare the complete coefficient-system packet and ranked terminal strategy; expected end: after independent coefficient checks and the preparation gate.
+Owner: chris (controller).
+Status (chris, 17 Sep 14:10): merged all ten live worker branches into `main`, added the R17 nodes, falsifiers and the terminal-bridge node to the proof graph, repaired the referee DAG YAML that broke the gate, froze the seven R17 checkers, deleted every branch idle for more than two hours; done.
 
-Owner: R17-RNS, `worker/r17-rns-terminal-solver-20260917`.
-Status (R17-RNS, 17 Sep 08:52): resumed toward the terminal target and reconciled controller status b895864b; adjacent R17 packets do not supply closure. Next step: complete native top-edge/first-row elimination, retaining every root-multiplicity kernel and testing its U2 divisibility consequence. Union Alpha owns the separate sparse-support CAS campaign below. The reviewed sparse exclusion and six cluster certificates remain valid at their stated scopes; full RNS remains OPEN.
+1. **Bridge packet, one item, one worker.** Terminal claim: native RNS row/endpoint data violate the original support wedges of `P` and `Q` simultaneously. Established: the all-row identity, the endpoint pair, the shared face, the monomial short edge. First gap: the endpoint-vector-to-polar-data adapter. Falsifier: the two controls above. Do not open a second mechanism until this one is refuted.
+2. **Prior-art pass before more staffing, half a day.** The survivor (nondivisible degrees, top form with at most two distinct linear factors, `H=x^u y^v`, `gcd(r,s)=1`) is plausibly the classical reduced form of a minimal counterexample. Lang 1991 and Chau arXiv:0710.5212 were checked by workers; Abhyankar's expansion techniques, Moh, Nagata, Appelgate-Onishi, Nowicki and the dicritical/similar-Newton-polygon literature were not. Record applicability explicitly; a literature theorem is not a verified applicability.
+3. **CAS lane demoted to oracle.** Mechanism extraction over all 1005 duals found only the normalization row universal, so there is no support-independent dual to lift. Stop the six-parameter escalation; keep the corpus as an instant falsifier for a *proposed* all-support identity. Cluster capacity returns to the bridge.
+4. **Conductor lane: interface, unstaffed as an engine.** Its own negative control shows local symplectic data cannot give a unit conductor. Use it only to state the bridge in a second language.
+5. **One bounded counterexample lane.** RNS direct search and the Poisson residual stay open because the payoff is asymmetric, but no new dense rectangles.
+6. **Arbitrary-rank last row continues in parallel** as the degree-divisibility handoff; do not reopen generic H9/H10.
 
-R17 packet: `research/r17-rns-terminal-solver-20260917/`. The resonant identity `pi_0(E(U)*V)=0` retains the primitive kernel. A single axis strip is generically surjective even within its transverse degree caps, and `U=x,V=y` passes the entire Hamiltonian cokernel test while failing the prescribed-W equation. These are exact controls on proposed closing mechanisms. Notes 02/05 exclude sparse components by native critical points, signed weights, explicit denominator removal and the literal U2 source-line lemma. The three-term proof retains a noncritical repeated-factor exception and all zero strata; no universal exclusion is inferred from finite computations.
+## Branch hygiene — 17 September
 
-Owner: chris / Union Alpha, `worker/r17-rns-cas-union-20260917`, exact sparse-support CAS campaign.
-Status (chris / Union Alpha, 17 Sep 08:45): enumerate all three-lower-term support pairs for (u,v;r,s)=(1,2;2,3), retain edge/axis terms and coefficient saturation, then certify survivors with independent exact CAS; inspect acluster/scluster and submit bounded useful follow-ups. Finite support results are not unrestricted RNS.
-Status (chris / Union Alpha, 17 Sep 09:55): four-term campaign complete and clean-checkout verified: tiers a(2,3;2,3)+b(1,2;2,3)+c(3,2;2,3) = 985 families, every one EXACT all-c,d no-mate on the complete Q rectangle (465+55+465, zero timeouts/strata); per-point ground-truth solves and positive control pass; evidence incl. raw transcripts on worker/r17-rns-cas-union-20260917. Open: >=5-lower-term supports, 4-term without {x,y}, other (u,v;r,s), unrestricted mate degree.
-Status (chris / Union Alpha, 17 Sep 10:13): five-lower-term campaign complete: all 20 C(6,3) triples on H=x^4*y^6+x+y at (2,3;2,3) exclude the full Q rectangle for ALL complex (c,d,e) via polynomial duals over Q[c,d,e], independently replayed; 985 four-term families reconciled (aggregate 9068812f). Next: five-term at other parameter points, six-term, and mechanism extraction from 985+20 duals. Finite support results are not unrestricted RNS.
-Status (chris / Union Alpha, 17 Sep 10:32): exhaustive replay artifact done: all 1005 committed certificates (985 four-term + 20 five-term) re-verified case-by-case through independent native differentiation (66k+ columns, 28k dual rows), verification-all.json committed. Six-parameter pool system (subsumes 63 subsets) running on both clusters, 8h/120G caps. No counterexample found anywhere in these classes.
+Merged into `main` at these heads, then deleted locally and on `origin`:
 
-1. Attack RNS under its literal rectangular support for arbitrary `u,v,r,s`: exact Newton/initial-form recurrence and quotient-ring analysis.
-2. Run minimal RNS exact systems, especially `(1,2;2,3)`, only to discover an identity or a liftable characteristic-zero component; verify every candidate in the original plane.
-3. Continue the arbitrary-rank last-row route in parallel, using RNS as the preferred degree-divisibility handoff rather than reopening generic H9/H10 saturation.
-4. Continue Poisson search only in genuinely two-sided/chart-degree >=3 survivor classes; any found pair goes immediately through the native J=1/collision validator.
-5. Use P1/P2 only to interpret a concrete higher-rank obstruction placewise and eliminate contracted finite-image exits. Formalization consumes only independently reviewed statements at their exact scope.
+    worker/r17-rns-terminal-solver-20260917        18f965df
+    worker/r17-repeated-root-valuation-tower-...   96650b19
+    worker/r17-conductor-gluing-20260917           69a62303
+    worker/r17-arbitrary-rank-last-row-20260917    f7847086
+    worker/r17-astra-terminal-synthesis-20260917   c7b5936f
+    worker/r17-constructive-counterexample-...     190f2384
+    worker/r17-repeated-face-global-closer-...     e0141d7a
+    worker/r17-slope-one-support-wedge-20260917    e0141d7a
+    worker/r16-c0-terminal-referee-20260916        825fb7f2
+    worker/r17-rns-cas-union-20260917              a8497ced
+
+Stale local refs deleted (all already ancestors of `main`): `max`, `t9mix3/t9ms/t9socle/t9h10x/t9d9/t9mod/t9h5`, `rbcas-20260914`, `h9fan-20260914`, `worker/rank4-cluster-ledger-union-20260916`, `worker/r11-gordian-knot-universal-20260916-fable`. The pre-cleanup backup `backup/chris-before-main-only-20260913-9842836` (head `98428360`, two merge commits of the retired two-ended route) was deleted; restore with `git update-ref refs/heads/backup 98428360` while it remains in the reflog.
+
+Gate state: `docs/proof-graph.yaml` now carries nine checker-bearing nodes, all frozen PASS, and `python3 scripts/gate.py` exits 0 in seconds. Three repairs were needed. (i) Before this integration the consolidated graph listed no `.py` checker at all, so the gate selected zero nodes and was green vacuously — the R14/R15/R16 consolidations dropped the 132-134 checker references the pre-R14 graph carried, and the 116 pre-R14 frozen entries are still orphaned and must be re-attached or retired in a separate chunk. (ii) The merged referee packet ended `live-proof-dag.yaml` with a bare `OPEN` token, which failed YAML validation and the whole gate; it is now a comment. (iii) `INDEPENDENT-PASS` was not in the gate's qualifying prefixes, so the strongest status in the repository was never gated; `scripts/gate.py` now qualifies it.
 
 ## Promotion policy
 

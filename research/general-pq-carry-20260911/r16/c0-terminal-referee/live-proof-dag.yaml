@@ -116,5 +116,4 @@ terminal:
   JC2_COUNTEREXAMPLE: OPEN
   checks: 'Fresh refs/exact files read. New C_H and two-sided-defect theorems independently reconstructed. Four exact symbolic identity tuples and five identity-map defect-grade controls checked. Producer 733-assertion continuation suite and 1005-case mechanism corpus inspected but not rerun. No repository-wide gate/formal build.'
   terminal_word: OPEN
-
-OPEN
+# OPEN (referee terminal word; kept as a comment so the file parses)
