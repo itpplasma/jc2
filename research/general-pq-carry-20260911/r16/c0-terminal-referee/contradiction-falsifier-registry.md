@@ -1,37 +1,41 @@
 # R16-C0 contradiction and falsifier registry
 
-2026-09-17. Checkpoint 13.
+2026-09-17. Checkpoint 14.
 
-Records F01-F102 from checkpoint 12 remain operative at their published scopes. Rational/formal controls are never JC2 counterexamples; finite certificates are never universal polynomiality.
+Records F01-F111 from checkpoint 13 remain operative at their published scopes. Rational/formal controls are never JC2 counterexamples; finite certificates are never universal polynomiality.
 
 | ID | Label | Exact control, theorem boundary, or rejected inference |
 |---|---|---|
-| F103 | DUPLICATE | Main integration `7416253c5bb9366f8cb7c4809de07a688603fee0` materializes the already-audited R17 packets and C0 checkpoints 10--12. Integration/provenance does not promote their mathematics. |
-| F104 | INDEPENDENT-PASS | Slope-one native wedge theorem at `86db4e0295c25f6779b97e078db8c8600a31b9f9`: finite `p,q` satisfying both literal original polynomial wedges and a genuine mixed `p(0,z)=C^r` face with a nonzero root cannot have `E=-kappa t^(a+b)+O(t^(a+b+1))`. The proof is the original polynomial identity `dR=Q dP+kappa x dy` and an individual normalized fibre branch with `Res(x dy)=-e alpha!=0`. |
-| F105 | INDEPENDENT-PASS | Canonical Liouville residue: every normalized branch of an original fibre of a polynomial Keller pair satisfies `Res(x dy)=0`. For a polynomial source automorphism `(X,Y)` with constant Jacobian `delta`, `Res(X dY)=delta Res(x dy)` because `X dY-delta x dy` is polynomial-exact. |
-| F106 | INDEPENDENT-PASS | Signed branch formula: if `x=tau^A X(tau)`, `y=tau^-B`, `X(0)!=0`, then `Res(x dy)=-B [tau^(B-A)]X`. `A>B` is automatically invisible to this residue, `A=B` is the forced slope-one contradiction, and `A<B` constrains one later coefficient. |
-| F107 | INVALID | Rejected shortcut: no legal polynomial source shear can turn a residue-zero arbitrary-slope branch into the slope-one residue contradiction. F105 shows the residue only scales by the nonzero constant Jacobian of the source automorphism. |
-| F108 | NEGATIVE-CONTROL | The rational and one-forbidden-P-monomial endpoint families on the repeated-face/slope-one packets remain outside F104 exactly because at least one original polynomial wedge fails; a corrected-series pole or exact rational bracket does not supply the polynomial primitive used in F104. |
-| F109 | OPEN | RNS after F104: the first genuine mixed signed slope must satisfy `A/B !=1`. For `A>B`, Liouville residue gives no condition; for `A<B`, no all-row theorem yet forces `[tau^(B-A)]X` nonzero. Shared perfect-power face, monomial short edge, half-divisibility and endpoint forcing remain, but no all-slope contradiction exists. |
-| F110 | OPEN | Conductor route remains without a theorem forcing `H=R_V/P_y` to be a unit under all original-plane Keller hypotheses. |
-| F111 | OPEN | G1/P1 remains without universal finite-end unramifiedness; P3/P2 remains without universal guarded attachment exclusion; HC3/U4 retains composite/two-root regimes; X3/X2 has no actual bracket-one pair. |
+| F112 | DUPLICATE | The named R16/R15/one-shot producer refs remain absent. Their integrated mathematical packets are unchanged at the previously audited SHAs; ref deletion/consolidation creates no new theorem. |
+| F113 | INDEPENDENT-PASS | Monic approximate-root frame: for monic `P in S[y]`, `deg_y P=rv`, characteristic zero recursively gives a unique monic `D`, `deg_y D=v`, with `deg_y(P-D^r)<v(r-1)`. Unique `D`-adic expansion of `Q` with `deg_y E_i<v` forces scalar `E_s=beta` when `deg_y Q=sv`. |
+| F114 | INVALID | Do not turn F113 into native RNS ordinary-degree descent without a legal compatible source frame. Native RNS has leading y-coefficient `x^(ru)`, not a unit; a generic monic direction changes degrees/supports. The missing `E_(s-1)=0` is also not proved. |
+| F115 | CONDITIONAL | R19 per-pair gcd restriction: assuming the repository's quoted Abhyankar et al. 1994 Theorem 3.6 is exact, RNS `g=u+v` cannot be prime or 4 because neither `rg` nor `sg` divides the other. The arithmetic translation was independently checked; the theorem text itself was not recovered by this referee. |
+| F116 | EXACT-COMPUTATION | `research/r18-literature-constraints/constraints.py` reproduces the encoded numerical filters and symbolic ansatz identities. Its independent code-path oracle checks implementation, not the imported theorem statements. |
+| F117 | INDEPENDENT-PASS | Lang 1991 abstract independently confirms that eliminating positive-slope Newton-polygon edges is equivalent to JC2. Thus RNS positive-face elimination is terminal-equivalent in scope, not a smaller solved-to-be subcase. |
+| F118 | INDEPENDENT-PASS | RNS `P_top=x^(ru)y^(rv)` implies the projective curve `P=0` meets the line at infinity set-theoretically exactly at `[1:0:0]` and `[0:1:0]`. This uses the literal closed rectangle with northeast corner removed. |
+| F119 | OPEN | Two infinity points are not two normalized branches and do not prove a Q-pole in both directions. The current Chau/BCW composition still needs branch-count and pole data from the actual RNS edge equations. |
+| F120 | INVALID | Literal PLAN wording “No polynomial plane Keller counterexample exists either” is not a theorem compatible with status OPEN. Read only as “none has been produced/verified”; no terminal promotion. |
+| F121 | OPEN | Live repeated-face tip `5f677251c07b499b87a66c1139d180082a07ed33` registers irreducible-fibre polar-removal and staircase proof targets. They remain predictions and may not be consumed as lemmas. |
+| F122 | OPEN | Terminal JC2 remains unresolved: no all-slope RNS contradiction, compatible approximate-root descent, conductor-unit theorem, universal finite-end theorem, or actual Poisson bracket-one pair has been supplied. |
 
 ## Scope guards retained
 
 - Rational or formal source changes are not polynomial automorphisms.
 - Fixed weights/surfaces are not arbitrary-plane coverage.
-- Common powers or formal roots are not polynomial coordinates.
+- Common powers or approximate/formal roots are not polynomial coordinates unless a legal polynomial map is exhibited.
+- Monic-y degree bounds are not ordinary-total-degree descent without a compatible source-frame argument.
 - Finite truncations, bounded supports and CAS certificates are not all-degree polynomiality.
 - Linear bracket systems do not replace decomposability of an actual pair.
 - Family exclusions do not imply unrestricted JC2.
+- Set-theoretic points at infinity are not normalized branches and do not encode Q-pole behavior by themselves.
 - Singular parametrization multiplicity is not normalized finite-end ramification.
 - Aggregate residues do not replace componentwise original-source data.
 - P2 selected finite-image and `c_E>=2` hypotheses remain mandatory.
 - Any terminal inverse consumer must construct `A,B` and verify all four identities separately.
-- A polynomial area-form primitive cannot be changed by a legal source automorphism to alter its branch residue: F105 is an exact invariant guard.
+- Literature imports marked `parallel-reader` remain source dependencies until independently spot-checked at the load-bearing theorem statement.
 
 ## Execution scope
 
-Checkpoint 13 used fresh GitHub refs after the R17 integration and read the exact slope-one packet. The referee independently reconstructed the polynomial primitive and normalized-branch residue proof, and verified the primitive identity symbolically on a nontrivial polynomial pair. The Liouville source-automorphism theorem is an all-input algebraic proof. The main-reported frozen gate, slope-one producer checker and 1005-case CAS corpus were not rerun. No repository-wide gate, Lean/formal build or terminal proof was executed by this checkpoint.
+Checkpoint 14 used fresh authorized GitHub refs and current exact files. The referee independently reconstructed the monic approximate-root recursion and D-adic degree consequence, the RNS two-point projective calculation and the arithmetic translation of the quoted gcd theorem. Lang and Chau public abstracts were independently spot-checked. The exact Abhyankar et al. 1994 Theorem 3.6 page could not be retrieved, so F115 remains conditional. No repository-wide gate, R18 checker, producer CAS corpus, Lean build or formal proof was rerun.
 
 OPEN

@@ -1,68 +1,82 @@
 metadata:
-  checkpoint: 13
+  checkpoint: 14
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: 825fb7f21425aba07d1c1eda14e4cdc59b98b52c
-  observed_main: d3ac4358f703a5aa5f5450ea9e8ffa22e4e60ca0
+  previous_checkpoint: 09dcc70e983fb167fe07fa1a8fafcea75458cf8d
+  observed_main: b0a2a84b425aea1a269a9e94a2414a60df9cf380
   terminal_verdict: OPEN
   terminal_success: false
   labels: [INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN]
-  semantics: 'Alternative routes are not cumulative prerequisites. Rational/formal charts are bookkeeping only. Fixed-family and finite-support evidence is never arbitrary coverage.'
+  semantics: 'External literature statements are interfaces at exact hypotheses. Parallel-reader imports are not independently source-verified by this checkpoint. Rational/formal charts are not polynomial source maps.'
 
 provenance_delta:
-  R17_MAIN_INTEGRATION:
+  MAIN_R18_R19_DELTA:
     label: DUPLICATE
-    sha: 7416253c5bb9366f8cb7c4809de07a688603fee0
-    statement: 'History-preserving integration of previously audited R17 packets and C0 checkpoints 10-12; no new terminal theorem is created by integration.'
-  MAIN_STATUS:
+    sha: b0a2a84b425aea1a269a9e94a2414a60df9cf380
+    statement: 'Material provenance/literature integration is new since checkpoint 13; integration itself does not promote terminal mathematics.'
+  REQUESTED_OLD_PRODUCERS:
     label: DUPLICATE
-    sha: d3ac4358f703a5aa5f5450ea9e8ffa22e4e60ca0
-    statement: 'Later status/hygiene commit; terminal status on main remains OPEN.'
+    statement: 'Named R16/R15/one-shot refs are absent; integrated packets remain at their last audited mathematical SHAs.'
+  LIVE_REPEATED_FACE_TIP:
+    label: OPEN
+    sha: 5f677251c07b499b87a66c1139d180082a07ed33
+    statement: 'Registers irreducible-fibre polar-removal and native-staircase targets only; both explicitly OPEN.'
 
 new_results:
-  R17_SLOPE_ONE_NATIVE_WEDGE:
+  R19_APPROXIMATE_ROOT_FRAME_AUDIT:
     label: INDEPENDENT-PASS
-    sha: 86db4e0295c25f6779b97e078db8c8600a31b9f9
-    statement: 'For a genuine mixed slope-one face with both original polynomial wedges, the complete native equations through N=a+b cannot have E=-kappa t^N+O(t^(N+1)).'
-    proof_key: 'Polynomial identity dR=Q dP+kappa x dy; on a normalized P-fibre branch through nonzero face root alpha, Res(x dy)=-e alpha !=0 while dR has zero residue.'
-    guards:
-      - 'Both components must be literal original polynomials; rational endpoint controls do not qualify.'
-      - 'No simple-root, square-free or corrected-tail termination assumption.'
-      - 'The theorem is the slope-one sector, not arbitrary signed slopes.'
+    statement: 'For monic P in S[y] of degree rv over a characteristic-zero ring, the unique monic r-th approximate root D of degree v satisfies deg_y(P-D^r)<v(r-1). Every Q has a unique D-adic expansion Q=sum E_i D^i with deg_y E_i<v; if deg_y Q=sv and leading coefficient beta is scalar, then E_s=beta and Q-beta D^s has y-degree at most sv-1.'
+    proof_key: 'Recursive coefficient killing uses invertibility of r; D-adic expansion is repeated Euclidean division by monic D; degree sv forces scalar top coefficient.'
+    guard: 'This is a monic polynomial-ring theorem. Native RNS has leading y-coefficient x^(ru), so compatibility with RNS minimality/support requires a separate legal source-frame proof.'
 
-  C0_LIOUVILLE_RESIDUE_INVARIANCE:
-    label: INDEPENDENT-PASS
-    statement: 'For every polynomial Keller pair and normalized P-fibre branch, Res(x dy)=0. Under polynomial source automorphism (X,Y) with constant Jacobian delta, Res(X dY)=delta Res(x dy).'
-    proof_key: 'X dY-delta x dy is a closed polynomial one-form, hence polynomial-exact.'
-
-  C0_SIGNED_BRANCH_RESIDUE:
-    label: INDEPENDENT-PASS
-    statement: 'For x=tau^A X(tau), y=tau^(-B), X(0)!=0, Res(x dy)=-B [tau^(B-A)]X. It is automatically zero for A>B, forced nonzero for A=B, and for A<B imposes one later coefficient condition.'
-
-  SOURCE_SHEAR_TO_SLOPE_ONE_SHORTCUT:
+  R19_APPROX_ROOT_AS_RNS_DESCENT:
     label: INVALID
-    statement: 'A legal polynomial source automorphism cannot create a nonzero Liouville residue from a residue-zero branch; residue scales by its nonzero constant Jacobian.'
+    statement: 'The monic-y approximate-root bounds do not by themselves give a legal ordinary-degree descent of the native RNS pair; no compatible frame/invariant theorem has been proved.'
+
+  R19_GCD_FILTER:
+    label: CONDITIONAL
+    sha: b0a2a84b425aea1a269a9e94a2414a60df9cf380
+    statement: 'If the repository quotation of Abhyankar et al. 1994 Theorem 3.6 is exact, then for RNS g=u+v is not prime or 4; together with prior bounds this materially narrows numerical survivors.'
+    dependency: 'Exact Theorem 3.6 text was not independently recovered in this checkpoint; repository marks it parallel-reader.'
+
+  R18_CONSTRAINT_SCRIPT:
+    label: EXACT-COMPUTATION
+    statement: 'constraints.py exactly reproduces the encoded degree filters and symbolic ansatz identities; it cannot certify the imported literature theorems themselves.'
+
+  R19_LANG_POSITIVE_SLOPE_EQUIVALENCE:
+    label: INDEPENDENT-PASS
+    statement: 'Lang 1991 published abstract explicitly says JC2 is equivalent to eliminating positive-slope Newton-polygon edges. RNS positive-face elimination is therefore terminal-equivalent in historical scope, not a smaller subproblem.'
+
+  R19_RNS_TWO_INFINITY_POINTS:
+    label: INDEPENDENT-PASS
+    statement: 'Because P_top=x^(ru)y^(rv), the projective curve P=0 meets Z=0 set-theoretically exactly at [1:0:0] and [0:1:0].'
+    guard: 'Points are not branches and do not determine Q-pole behavior.'
+
+  R19_FIBRE_AT_INFINITY_COMPOSITION:
+    label: OPEN
+    statement: 'The normalized branch count over the two infinity points and the claim that both directions carry Q->infinity are not derived from current RNS edge data.'
+
+  PLAN_NO_COUNTEREXAMPLE_WORDING:
+    label: INVALID
+    statement: 'Literal "No polynomial plane Keller counterexample exists either" cannot coexist with terminal OPEN; read only as "none has been produced/verified".'
 
 reviewed_frontier:
   U5_STRUCTURAL_REDUCTION: {label: INDEPENDENT-PASS, produces: RNS_RECTANGULAR_RESIDUAL}
-  R17_ALL_ROW_HALF_DIVISIBILITY: {label: INDEPENDENT-PASS, sha: 96650b1933fd3a7a87ef887f8d83929e9629369f}
-  R17_SHARED_SIGNED_FACE: {label: INDEPENDENT-PASS, sha: 1afa70ee6d6764a73ba34166e136114c2f07492d}
-  R17_NORMAL_COFACTOR_RIGIDITY: {label: INDEPENDENT-PASS, sha: 1afa70ee6d6764a73ba34166e136114c2f07492d}
-  R17_NATIVE_LOWER_CRITICAL_CURVE: {label: INDEPENDENT-PASS, sha: e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3}
-  R17_TWO_SIDED_NATIVE_DEFECT: {label: INDEPENDENT-PASS, sha: e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3}
-  RNS_SLOPE_ONE_SECTOR:
+  R17_SLOPE_ONE_SECTOR: {label: INDEPENDENT-PASS, sha: 86db4e0295c25f6779b97e078db8c8600a31b9f9}
+  R19_APPROXIMATE_ROOT_FRAME:
     label: INDEPENDENT-PASS
-    statement: 'Excluded universally under the literal two-wedge mixed-face hypotheses.'
-  RNS_GENERAL_SIGNED_SLOPE:
+    blocker: 'Need a legal compatible monic frame and the extra coefficient statement E_(s-1)=0 before it can produce the desired stronger remainder bound or descent.'
+  RNS_RECTANGULAR_RESIDUAL:
     label: OPEN
-    current_shape:
-      - 'primitive signed slope A/B is not 1'
-      - 'first simultaneous signed face is a shared perfect-power pair'
-      - 'monomial short boundary edge and all-row endpoint equations remain'
-      - 'a^r divides p1^2 on the native boundary tower'
-      - 'native support is finite, corrected formal tails may be infinite'
-    blocker: 'For A>B the canonical Liouville residue is automatically zero; for A<B the full native rows have not been shown to force the coefficient [tau^(B-A)]X nonzero. No alternate global invariant closes all signed slopes.'
+    new_constraints:
+      - 'g=u+v>=16 from previously imported degree bounds'
+      - 'conditional per-pair composite-gcd restriction from quoted ABH94 Theorem 3.6'
+      - 'slope-one signed faces excluded'
+      - 'P=0 has exactly two set-theoretic points at infinity'
+    blocker: 'No all-slope/native support contradiction, no compatible approximate-root descent, and no two-direction branch/pole theorem from the RNS edge data.'
+  R19_NONPROPER_PRIMARY: {label: OPEN}
+  R19_FIBRE_AT_INFINITY: {label: OPEN}
   CONDUCTOR_UNIT: {label: OPEN}
   G1_UNIVERSAL_FE: {label: OPEN}
   D1_GLOBAL_STABILITY: {label: OPEN}
@@ -74,10 +88,9 @@ reviewed_frontier:
   X3_ACTUAL_PAIR: {label: OPEN}
 
 compositions:
-  U5_RNS_TERMINAL:
+  U3_U5_RNS_TERMINAL:
     label: OPEN
-    progress: 'Slope-one mixed RNS faces are now excluded by an original-plane support-dependent residue functional.'
-    blocker: 'Arbitrary primitive signed slopes remain.'
+    blocker: 'Approximate-root frame does not yet supply legal RNS descent or E_(s-1)=0; unequal signed slopes remain.'
   G1_P1:
     label: OPEN
     blocker: 'Universal finite-end unramifiedness absent.'
@@ -90,7 +103,7 @@ compositions:
     blocker: 'Universal actual-plane attachment impossibility plus guarded exhaustion absent.'
   HC3_U4:
     label: OPEN
-    blocker: 'Composite/two-root residual regimes remain; JD is intended output, not assumed premise.'
+    blocker: 'Composite/two-root residual regimes remain; JD is intended output, not an assumed premise.'
   X3_X2:
     label: OPEN
     blocker: 'No actual bracket-one pair.'
@@ -98,6 +111,6 @@ compositions:
 terminal:
   JC2_PROOF: OPEN
   JC2_COUNTEREXAMPLE: OPEN
-  checks: 'Fresh refs/exact files read after R17 integration. Slope-one theorem independently reconstructed. Targeted symbolic check verified the polynomial primitive identity. New Liouville source-automorphism invariance proved algebraically. Main-reported frozen gate and producer CAS suites were not rerun.'
+  checks: 'Fresh refs/current files read. Approximate-root recursion, D-adic degree consequence, projective two-point geometry and degree arithmetic independently reconstructed. Lang/Chau public abstracts spot-checked. Exact ABH94 Theorem 3.6 page not recovered. No repository gate, R18 checker or CAS corpus rerun.'
   terminal_word: OPEN
-# OPEN (referee terminal word; kept as a comment so the file parses)
+# OPEN

@@ -1,121 +1,79 @@
 # R16-C0 hostile terminal referee
 
-Date: 2026-09-17. Checkpoint 13: slope-one native-wedge closure and canonical residue boundary.
+Date: 2026-09-17. Checkpoint 14: R18/R19 literature and approximate-root audit.
 Assigned branch: `worker/r16-c0-terminal-referee-20260916`.
-Previous checkpoint: `825fb7f21425aba07d1c1eda14e4cdc59b98b52c`.
+Previous checkpoint: `09dcc70e983fb167fe07fa1a8fafcea75458cf8d`.
 
 ## Terminal contract
 
 PROOF requires arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, explicit `A,B in C[U,V]`, and all four identities `A(P,Q)=x`, `B(P,Q)=y`, `P(A,B)=U`, `Q(A,B)=V`. COUNTEREXAMPLE requires explicit characteristic-zero polynomial `P,Q`, exact constant nonzero Jacobian, and independently verified noninvertibility. No result below meets either terminal contract.
 
-Every result receives exactly one label from INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN.
+Every result below has exactly one label from INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN.
 
-## Fresh integrated provenance
+## Fresh provenance
 
-Fresh authorized GitHub reads show current `main=d3ac4358f703a5aa5f5450ea9e8ffa22e4e60ca0`. Commit `7416253c5bb9366f8cb7c4809de07a688603fee0` history-preservingly integrated the R17 worker packets and controller checkpoints 10--12, repaired the referee DAG YAML and recorded nine frozen PASS entries; `d3ac4358...` is a later status/hygiene commit. This integration is DUPLICATE as new mathematics: its mathematical packets were already audited at their exact scopes. The gate reported on main was not rerun by this checkpoint.
+Authorized GitHub reads give current `main=b0a2a84b425aea1a269a9e94a2414a60df9cf380`, twenty commits after the main observed in checkpoint 13. Main has now merged checkpoint 13 and the slope-one packet and added R18/R19 literature/strategy work. Fresh worker refs contain only the controller at `09dcc70e983fb167fe07fa1a8fafcea75458cf8d` and `worker/r17-repeated-face-global-closer-20260917` at `5f677251c07b499b87a66c1139d180082a07ed33`. The named R16/R15/one-shot producer refs are no longer live; their integrated mathematical packets are unchanged at the last audited SHAs and are DUPLICATE for this delta.
 
-The controller head was re-read immediately before this checkpoint and remained `825fb7f21425aba07d1c1eda14e4cdc59b98b52c`. Current live worker refs are the controller, repeated-face-global-closer `1afa70ee6d6764a73ba34166e136114c2f07492d`, RNS-CAS-union `a8497ced793c21d9f5c37d587e5977171020cb11`, and the new slope-one-support-wedge branch `86db4e0295c25f6779b97e078db8c8600a31b9f9`.
+The live repeated-face tip adds only two preregistered proof targets — an irreducible-fibre rational primitive theorem and a native staircase theorem. Both files explicitly mark the claims OPEN. No producer theorem is promoted from that tip.
 
-## Slope-one native wedge theorem
+## Approximate-root frame
 
-**INDEPENDENT-PASS — `worker/r17-slope-one-support-wedge-20260917` at `86db4e0295c25f6779b97e078db8c8600a31b9f9`.**
+**INDEPENDENT-PASS — algebraic frame, current main R19.** Work in a literal polynomial ring `S[y]` over a characteristic-zero coefficient ring `S`, with `P` monic of degree `rv` in `y`. There is a unique monic `D` of degree `v` for which
 
-Let `a=rd>0`, `b=sd>0`, `N=a+b`, and let finite `p,q in C[t,z]` satisfy
+`deg_y(P-D^r) < rv-v`.
 
-`p(0,z)=C(z)^r`,
+This can be reconstructed directly: write `D=y^v+d_1 y^(v-1)+...`; successively, the coefficient of `y^(rv-k)` in `D^r` is `r d_k` plus an expression in the previously determined coefficients, so characteristic zero determines `d_k` uniquely for `1<=k<=v`. This is the Abhyankar-Moh approximate root at the scope used by main.
 
-with `C` possessing a nonzero root. Assume the literal original-polynomial wedges
+Because `D` is monic, ordinary Euclidean division gives every `Q in S[y]` a unique `D`-adic expansion
 
-`i-j<=a` for every monomial `t^i z^j` of `p`,
+`Q=sum_i E_i D^i`, with `deg_y E_i < v`.
 
-`i-j<=b` for every monomial `t^i z^j` of `q`.
+If `deg_y Q=sv` and its leading coefficient is `beta in C*`, then all `i<s` terms have y-degree at most `sv-1`; therefore `E_s=beta` is constant and
 
-Put
+`S_0:=Q-beta D^s=sum_(i<s) E_i D^i`, `deg_y S_0<=sv-1`.
 
-`E=(a p-t p_t) q_z-p_z(b q-t q_t)`.
+This independently validates the mathematical content of the new `R19_APPROXIMATE_ROOT_FRAME` at its monic polynomial-ring scope. It does **not** prove the desired extra row `E_(s-1)=0`.
 
-Then there are no such finite `p,q` with
+**INVALID — unguarded RNS descent.** The preceding monic-y statement may not be relabeled a degree-lowering RNS move without an explicit legal source-frame adapter. In the native RNS coordinates the leading y-coefficient is `x^(ru)`, not a unit, and a generic monic source direction changes the y-degree and the support geometry. No current result proves that the approximate-root frame is simultaneously compatible with the degree-minimal RNS normalization. Hence no strict descent follows yet.
 
-`E=-kappa t^N+O(t^(N+1))`, `kappa!=0`.
+## Imported degree constraints
 
-The decisive proof is original-plane, not a corrected-tail pole argument. The two wedges make
+**CONDITIONAL — R19 per-pair numerical filter.** Main records the external theorem attributed to Abhyankar--van der Put--Heinzer--Sathaye (1994), Theorem 3.6: when neither total degree divides the other, their gcd is neither `1`, nor prime, nor `4`. For RNS,
 
-`P=t^(-a)p`, `Q=t^(-b)q`, `t=1/y`, `z=xy`
+`deg P=r g`, `deg Q=s g`, `g=u+v`, `gcd(r,s)=1`, `r,s>1`,
 
-literal polynomials. For `F=J(P,Q)` define the polynomial primitives
+so neither degree divides the other and the translation to a restriction on `g` is exact. Combined with the already recorded Heitmann/GGV/GGHV bounds, main obtains `g>=16`, composite, `g!=2p`, and the max-degree restriction with exceptional pair `(72,108)`.
 
-`A_F(x,y)=integral_0^x F(u,y)du`,
+I independently checked the arithmetic translation and recomputed the allowed `g<60`; it agrees with the repository enumeration. I did **not** independently read the exact text of Abhyankar et al. Theorem 3.6: the repository entry is marked `reader: parallel-reader`, and the primary PDF fetch timed out during this review. Therefore the new per-pair composite-gcd restriction remains CONDITIONAL here on that quoted theorem statement, not INDEPENDENT-PASS.
 
-`R=integral_0^x Q(u,y)P_x(u,y)du + integral_0^y Q(0,v)P_y(0,v)dv`.
+**EXACT-COMPUTATION — `research/r18-literature-constraints/constraints.py`.** The checker correctly encodes the RNS degree formulas and reproduces the stated finite numerical filters, and separately verifies the displayed approximate-root Jacobian identity on exact symbolic controls. Its second predicate is an independent code path for the same imported hypotheses, not an independent proof of those hypotheses. It is therefore computation/provenance evidence only.
 
-Direct differentiation gives
+## Strategic literature equivalence
 
-`dR=Q dP+A_F dy`.                                           (S1)
+**INDEPENDENT-PASS — Lang 1991 provenance check.** Lang's published abstract states that an affirmative answer to JC2 is equivalent to eliminating positive-slope edges in Newton polygons of Jacobian pairs. This independently confirms the new repository re-scoping: the U5/RNS positive-face target is an equivalent formulation of the hard conjecture, not a historically smaller subproblem. It supplies no missing RNS exclusion by itself.
 
-For a Keller pair this is
+## Two points at infinity
 
-`dR=Q dP+kappa x dy`.                                       (S2)
+**INDEPENDENT-PASS — original RNS geometry.** In an RNS survivor,
 
-At any nonzero root `alpha` of `C`, normalize any branch of the actual fibre `p(t,z)-c t^a=0` as
+`P=(x^u y^v)^r+U`
 
-`t=tau^e`, `z=Z(tau)`, `Z(0)=alpha`.
+and every monomial of `U` lies in the closed `[0,ru]x[0,rv]` rectangle with the northeast corner removed. Therefore every monomial of `U` has total degree strictly below `r(u+v)`, so the top homogeneous form of `P` is exactly `x^(ru)y^(rv)`. The projective closure of `P=0` meets the line at infinity set-theoretically exactly at the two axis points `[1:0:0]` and `[0:1:0]`.
 
-Then `x=tau^e Z(tau)`, `y=tau^(-e)` and restriction of (S2) to `P=c` gives
+**OPEN — branch/pole composition.** Two set-theoretic points at infinity do not determine the number of normalized branches above either point and do not show that `Q` has a pole on a branch in both directions. Main imports Chau's one-pole criterion and records this as `R19_FIBRE_AT_INFINITY`, but the actual RNS edge-to-branch/pole calculation remains absent. This result cannot yet consume the two-edge theorem terminally.
 
-`d(R|gamma)=kappa x dy`.
+## Main wording guard
 
-The left side has residue zero, whereas
+**INVALID — literal dashboard sentence.** Current `PLAN.md` says the conjecture is OPEN and then literally says “No polynomial plane Keller counterexample exists either.” Taken literally, the latter would prove JC2 and contradict the declared OPEN status. The only defensible reading is “no polynomial plane Keller counterexample has been produced/verified in this repository.” This wording is not a mathematical result and is not promoted.
 
-`Res_gamma(x dy)=-e alpha!=0`.
+## Terminal compositions
 
-Contradiction. Repeated face roots are handled on the normalized reduced branch; no simple-root, square-free, corrected-series termination, rational-source automorphism or finite-prefix assumption occurs.
+U3/U5 plus the new literature still stops at unrestricted RNS: the approximate-root frame lacks its frame/descent adapter and `E_(s-1)=0`; the nonproper/fibre route lacks the branch-to-pole computation. G1/P1 remains OPEN at universal finite-end unramifiedness. D1 remains OPEN at global normalization stability/unit different. P3/P2 remains OPEN at universal actual-plane contracted-attachment exclusion plus guarded selected finite-image `c_E>=2` exhaustion. HC3/U4 remains OPEN in the composite/two-root regimes. X3/X2 remains OPEN because no actual bracket-one pair exists. The conductor identities remain exact but no theorem forces the conductor factor to be a unit.
 
-I independently reconstructed (S1)--(S2) and the branch residue calculation. A direct symbolic polynomial test of (S1) also returned zero residual in both partial derivatives. The producer's standalone checker was not adopted as independent proof.
-
-## Canonical Liouville-residue boundary
-
-**INDEPENDENT-PASS — new controller theorem.** For every polynomial Keller pair and every normalized branch `gamma` of an original fibre `P=c`,
-
-`Res_gamma(x dy)=0`.                                        (L1)
-
-Moreover if `Phi=(X,Y)` is any polynomial source automorphism with constant Jacobian `delta in C*`, then
-
-`Res_gamma(X dY)=delta Res_gamma(x dy)`.                    (L2)
-
-Indeed `d(X dY-delta x dy)=0`; a closed polynomial one-form on `A^2` is polynomial-exact, so its pullback to the normalized branch has zero residue. Thus the zero/nonzero Liouville residue is invariant, up to the nonzero scalar `delta`, under every legal polynomial source automorphism.
-
-For a signed branch
-
-`x=tau^A X(tau)`, `y=tau^(-B)`, `X(0)!=0`,
-
-one has exactly
-
-`Res_gamma(x dy)=-B [tau^(B-A)]X(tau)`.                    (L3)
-
-Consequently:
-
-- if `A>B`, the residue vanishes automatically;
-- if `A=B`, it equals `-B X(0)` and is nonzero, giving the slope-one contradiction;
-- if `A<B`, Keller polynomiality forces the later coefficient `[tau^(B-A)]X` to vanish, but the first face alone does not determine that coefficient.
-
-**INVALID — rejected shortcut.** A legal polynomial source shear cannot be invoked merely to turn an arbitrary residue-zero signed branch into the slope-one contradiction. Equation (L2) proves that any such transformed corresponding branch still has zero Liouville residue. A terminal arbitrary-slope argument must use information beyond the area-form primitive itself, e.g. native rows determining the coefficient in (L3), componentwise global gluing, or another genuine global invariant.
-
-## Terminal composition after the slope-one closure
-
-The new theorem consumes the integrated bridge completely when the primitive signed normal is slope one: both original support wedges plus the full native endpoint are incompatible. The two standing rational/one-forbidden-monomial controls are not misclassified because at least one literal original-polynomial wedge fails, so the polynomial primitive (S1) is unavailable.
-
-The remaining RNS survivor therefore has first mixed signed slope `A/B != 1`. The shared-face theorem still gives an actual perfect-power pair on that face, the all-row and endpoint recurrences still apply, and the monomial short-edge theorem still applies. For `A>B`, the canonical residue gives no new condition; for `A<B`, the unresolved bridge is now the concrete coefficient `[tau^(B-A)]X(tau)`: the full native RNS data must force it nonzero, or another global theorem must replace the Liouville residue. No current packet proves either statement.
-
-This is a strict narrowing of `R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE`, not unrestricted RNS elimination.
-
-## Other terminal routes
-
-G1/P1 remains OPEN at universal finite-end unramifiedness. D1 remains OPEN at global normalization stability/unit different. P3/P2 remains OPEN at universal actual-plane contracted-attachment exclusion plus guarded selected finite-image `c_E>=2` exhaustion. HC3/U4 remains OPEN in the composite/two-root regimes. X3/X2 remains OPEN because no actual bracket-one pair exists. The conductor identities remain exact, but no theorem proves the polynomial conductor factor is a unit.
-
-No exact polynomial plane counterexample was found.
+No new explicit polynomial Keller counterexample was published, and no unrestricted polynomial inverse was constructed.
 
 ## Execution boundary
 
-This checkpoint used fresh GitHub refs and exact files after the R17 integration landed. The slope-one theorem was independently reconstructed from its polynomial primitive and normalized branch residue. A targeted symbolic polynomial check verified the primitive identity. The source-automorphism residue theorem is an elementary all-input proof written above. No producer CAS corpus, repository-wide gate, Lean build, or formal proof was rerun by this checkpoint.
+This checkpoint used fresh authorized GitHub refs, current exact main/controller files, current R19 literature statements and the live repeated-face tip. I independently reconstructed the approximate-root coefficient recursion, the `D`-adic expansion consequence, the RNS projective two-point calculation, and the arithmetic translation of the quoted degree theorem. I independently checked Lang's equivalence against a public abstract and Chau's one-pole statement against the publisher abstract. I could not retrieve the Abhyankar et al. 1994 theorem page, so its exact Theorem 3.6 wording remains an unreviewed dependency here. I did not rerun the repository gate, the R18 constraints script, or any producer CAS corpus.
 
 OPEN
