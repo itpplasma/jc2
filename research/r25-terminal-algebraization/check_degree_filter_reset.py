@@ -2,7 +2,7 @@
 """Exact arithmetic checks for R25 note 23.
 
 This checks only deductions from the imported degree theorems and the current
-R25 inequalities.  It is not a JC2 proof checker.
+R25 inequalities. It is not a JC2 proof checker.
 """
 
 from math import gcd
@@ -78,7 +78,7 @@ def main() -> None:
         assert mu_max == 3 * (u + v) - 10
         assert mu_min <= mu_max
 
-    print("R25 degree-filter reset: 35 exact assertions PASS")
+    print("R25 degree-filter reset: exact arithmetic checks PASS")
     print("terminal low-degree frontier: g=36 or g>=42")
     print("g=36 packets:")
     for row in expected:
