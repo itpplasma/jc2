@@ -1,65 +1,72 @@
 metadata:
-  checkpoint: 11
+  checkpoint: 12
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: 2f97a97d2c55dae817c81f702159758c4c34e442
+  previous_checkpoint: 207b9f87a95fe4665bc8e613d6f5de91fe8e6cf6
   observed_main: 9f2bc7bae8490edadc33cdc697a5e70f544e4361
   terminal_verdict: OPEN
   terminal_success: false
   labels: [INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN]
-  semantics: 'Alternative routes are not cumulative prerequisites. Formal roots/reparametrizations are bookkeeping only. Fixed-family and finite-support exclusions are never arbitrary coverage.'
+  semantics: 'Alternative routes are not cumulative prerequisites. Rational/formal charts are bookkeeping only. Fixed-family and finite-support evidence is never arbitrary coverage.'
 
 requested_delta:
   REQUESTED_R16_R15_PACKETS:
     label: DUPLICATE
-    statement: 'Named producer refs remain absent after consolidation; no new successor packet under those refs was observed.'
+    statement: 'Named producer refs remain absent after consolidation; no successor packet under those exact refs was observed.'
   MAIN_STATUS_DELTA:
     label: DUPLICATE
     sha: 9f2bc7bae8490edadc33cdc697a5e70f544e4361
-    statement: 'PLAN-only provenance for exhaustive finite-certificate replay.'
+    statement: 'No main delta since checkpoint 11.'
 
 new_rns_structure:
-  R17_ALL_ROW_HALF_DIVISIBILITY:
+  R17_NATIVE_LOWER_CRITICAL_CURVE:
     label: INDEPENDENT-PASS
-    sha: 96650b1933fd3a7a87ef887f8d83929e9629369f
-    statement: 'For every root alpha of the x-edge polynomial a, 2 ord_alpha(p1) >= r ord_alpha(a); equivalently a^r divides p1^2. In particular r=2 gives a divides p1 for every coprime s>1.'
-    proof_key: 'At native residual index M=su, the raw pure A1^M term is the unique negative-valuation contribution under the contrary inequality; every corrected T_j contribution has strictly higher valuation.'
-    guard: 'Does not yet propagate the complete native BP/source-line divisibility tower for r>2 or interior rows.'
+    sha: e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3
+    statement: 'For P=H^r+U, Q=H^s+V with nonconstant H and constant nonzero Jacobian, D0=J(U,V) is nonconstant; on C_H=V(D0), H is a unit and J(H,W)=kappa H^(1-r) is a unit, while the lower map (U,V) has rank exactly one.'
+    proof_key: 'D0+H^(r-1)J(H,W)=kappa plus independently passed normal-cofactor rigidity; reduction modulo D0 gives an explicit inverse for H.'
+    guard: 'C_H is not thereby a collision divisor, conductor divisor, P-critical divisor or finite-end ramification divisor.'
 
-  R17_SHARED_SIGNED_FACE:
+  R17_TWO_SIDED_NATIVE_DEFECT:
     label: INDEPENDENT-PASS
-    sha: 3a8a69a6717fdd56c1ee0860738bc96724d69445
-    statement: 'At the first simultaneous signed Newton face under the literal RNS axis/rectangle hypotheses, f=H_E^r and g=H_E^s in C[x,y]; hence the first mixed face polynomials are C(X)^r and C(X)^s.'
-    guard: 'H_E is not promoted to a source coordinate; lower native rows remain load-bearing.'
+    sha: e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3
+    statement: 'For H=x^u y^v with 0<u<v and arbitrary U,V, Delta=J(U,V)-kappa has lambda_max>=v and lambda_min<=-u in lambda(x^i y^j)=uj-vi.'
+    proof_key: 'Exact identities Delta=-H^r/(xy)E(W) and r*kappa=J(U,W)-s(s-r)H^(s-r)/(xy)U E(U)+rH^r/(xy)E(W); linear independence forces both W extremes.'
+    guard: 'No coprimality required, but the monomial H hypothesis is material. Defect width is not a legal source-descent invariant.'
 
-  R17_NORMAL_COFACTOR_RIGIDITY:
-    label: INDEPENDENT-PASS
-    sha: 3a8a69a6717fdd56c1ee0860738bc96724d69445
-    statement: 'For nonconstant polynomial H and 1<r<s, J(U,V) and J(U+H^r,V+H^s) cannot both be nonzero constants.'
-    consequence: 'Every genuine RNS survivor has nonconstant lower Jacobian J(U,V); literal stripping of both powers is not a Keller-preserving descent.'
-    guard: 'This blocks one descent shape; it does not exclude the coupled normal cofactor.'
+  R17_DEFECT_SHARPNESS_CONTROL:
+    label: NEGATIVE-CONTROL
+    sha: e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3
+    statement: 'Identity automorphism decomposed by arbitrary H=x^u y^v attains defect grades exactly (-u,v) and has the lower-critical curve; these features alone do not contradict Keller invertibility.'
 
-  R17_COLLISION_CONTROL_PREREG:
+  R17_SLOPE_ONE_ENDPOINT_PREDICTION:
     label: OPEN
-    sha: 3a8a69a6717fdd56c1ee0860738bc96724d69445
-    statement: 'Newest collision-preserving two-axis family is preregistered with predicted failure row; no executed outcome in the published file.'
+    sha: e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3
+    statement: 'Log-chart endpoint relation is preregistered with a rational exact-Jacobian control; no original-plane pole adapter has been proved.'
 
   R17_RNS_TO_U5:
     label: CONDITIONAL
     antecedent: RNS_RECTANGULAR_RESIDUAL
-    statement: 'If RNS-0 is proved, reviewed U5 degree descent terminates and the explicit inverse composition gives all four polynomial identities.'
+    statement: 'If RNS-0 is proved, reviewed U5 degree descent terminates and explicit inverse composition gives all four identities.'
 
 computations:
   R17_BOUNDED_RNS_REPLAY:
     label: EXACT-COMPUTATION
     sha: 3c087fa484768899692488f0e2b5db06a9870959
-    statement: 'Aggregate verifier replays all 985 four-term and 20 five-lower-term committed certificates, regenerating inputs/hashes and independently verifying native Jacobian dual identities.'
-    guard: 'Still fixed support/degree/rectangle evidence only.'
+    statement: 'Aggregate verifier replays all 985 four-term and 20 five-lower-term committed certificates.'
+    guard: 'Fixed support/degree/rectangle evidence only.'
+  R17_DUAL_MECHANISM_EXTRACTION:
+    label: EXACT-COMPUTATION
+    sha: a8497ced793c21d9f5c37d587e5977171020cb11
+    statement: 'Across the 1005 finite verified duals, only the normalization row is constant in every case; correction rows are support-dependent.'
+    guard: 'Finite corpus observation; not a universal no-certificate theorem.'
 
 reviewed_frontier:
   U3_POSITIVE_WEIGHT_DESCENT: {label: INDEPENDENT-PASS, sha: 4124e21cec7d236416f79dc260760e45a7baed4d}
   U5_STRUCTURAL_REDUCTION: {label: INDEPENDENT-PASS, produces: RNS_RECTANGULAR_RESIDUAL}
+  R17_ALL_ROW_HALF_DIVISIBILITY: {label: INDEPENDENT-PASS, sha: 96650b1933fd3a7a87ef887f8d83929e9629369f}
+  R17_SHARED_SIGNED_FACE: {label: INDEPENDENT-PASS, sha: 3a8a69a6717fdd56c1ee0860738bc96724d69445}
+  R17_NORMAL_COFACTOR_RIGIDITY: {label: INDEPENDENT-PASS, sha: 3a8a69a6717fdd56c1ee0860738bc96724d69445}
   RNS_RECTANGULAR_RESIDUAL:
     label: OPEN
     current_shape:
@@ -67,9 +74,10 @@ reviewed_frontier:
       - 'at least one boundary root is monomial from the two-edge endpoint theorem'
       - 'native first lower row satisfies a^r|p1^2; for r=2, a|p1'
       - 'opposite-edge tower and nonzero endpoint forcing remain'
-      - 'lower remainder Jacobian J(U,V) is necessarily nonconstant by normal-cofactor rigidity'
+      - 'lower remainder Jacobian is nonconstant and, in the monomial H frame, two-sided'
+      - 'its zero curve is disjoint from H=0 and carries H as a unit plus full (H,W) rank'
       - 'native support is finite but corrected formal tails may be infinite'
-    blocker: 'No all-interior-row contradiction, no terminal U2 consumer, and no explicit valid RNS polynomial solution.'
+    blocker: 'No all-interior-row contradiction, no legal descent from the two-sided defect, no conductor/finite-end identification of C_H, and no explicit valid RNS polynomial solution.'
   CONDUCTOR_UNIT:
     label: OPEN
     statement: 'Full polynomial Keller hypotheses still not shown to force H=R_V/P_y to be a unit.'
@@ -85,10 +93,10 @@ reviewed_frontier:
 compositions:
   U3_U4_TERMINAL:
     label: OPEN
-    blocker: 'Positive-end JD/static surface coverage absent; direct plane RNS still has the coupled perfect-power-face/interior-row obstruction.'
+    blocker: 'Positive-end JD/static surface coverage absent; direct plane RNS still has the coupled perfect-power/interior-row obstruction.'
   G1_P1:
     label: OPEN
-    blocker: 'Universal finite-end unramifiedness absent.'
+    blocker: 'Universal finite-end unramifiedness absent; C_H is not proved to be a finite-end divisor.'
   D1_ZERO_DIFFERENT_ROUTE:
     label: OPEN
     blocker: 'No global stable normalization/unit different theorem.'
@@ -106,7 +114,7 @@ compositions:
 terminal:
   JC2_PROOF: OPEN
   JC2_COUNTEREXAMPLE: OPEN
-  checks: 'Fresh refs/exact files read. Half-divisibility, signed-face and normal-cofactor arguments independently reconstructed. 83,650 valuation parameter tuples checked as regression. Producer 1005-certificate aggregate verifier inspected but not rerun by referee. No repository-wide gate/formal build.'
+  checks: 'Fresh refs/exact files read. New C_H and two-sided-defect theorems independently reconstructed. Four exact symbolic identity tuples and five identity-map defect-grade controls checked. Producer 733-assertion continuation suite and 1005-case mechanism corpus inspected but not rerun. No repository-wide gate/formal build.'
   terminal_word: OPEN
 
 OPEN

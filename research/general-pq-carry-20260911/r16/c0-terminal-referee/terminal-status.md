@@ -1,8 +1,8 @@
 # R16-C0 hostile terminal referee
 
-Date: 2026-09-17. Checkpoint 11: R17 half-divisibility / shared-face / normal-cofactor audit.
+Date: 2026-09-17. Checkpoint 12: native lower-defect / lower-critical-curve audit.
 Assigned branch: `worker/r16-c0-terminal-referee-20260916`.
-Previous checkpoint: `2f97a97d2c55dae817c81f702159758c4c34e442`.
+Previous checkpoint: `207b9f87a95fe4665bc8e613d6f5de91fe8e6cf6`.
 
 ## Terminal contract
 
@@ -12,116 +12,91 @@ Every result receives exactly one label from INDEPENDENT-PASS, AUTHOR-PROOF, CON
 
 ## Fresh provenance
 
-The ten R16/R15 producer refs named by the standing prompt remain absent after consolidation; searches for `worker/r15` and `worker/oneshot` returned no branches, while `worker/r16` returned only the controller. Their last audited mathematical commits remain those recorded in checkpoint 10. Supporting R15 P1/P2/X1, R14 X2 and HC2 inputs are unchanged.
+Fresh authorized GitHub branch searches show that the ten requested R16/R15/one-shot producer refs remain absent after consolidation: `worker/r16` contains only the controller, and `worker/r15` and `worker/oneshot` return no producer refs. Their last audited mathematical commits and the supporting R15 P1/P2/X1, R14 X2 and HC2 pins are unchanged from checkpoint 11.
 
-Current `main` is `9f2bc7bae8490edadc33cdc697a5e70f544e4361`. Relative to checkpoint-10 main `1652dbe5a0feb653b4c9e5f14bfae667b59b0618`, it is one commit ahead and changes only a PLAN status line recording exhaustive replay of the finite CAS certificates. This is DUPLICATE as mathematics.
+Current `main` remains `9f2bc7bae8490edadc33cdc697a5e70f544e4361`; there is no main delta since checkpoint 11.
 
-Live R17 heads were fetched directly. New mathematical deltas since checkpoint 10 are concentrated in repeated-root valuation `96650b1933fd3a7a87ef887f8d83929e9629369f` and the new repeated-face global closer `3a8a69a6717fdd56c1ee0860738bc96724d69445`. The CAS union advanced to `3c087fa484768899692488f0e2b5db06a9870959` with an exhaustive replay artifact. Other R17 heads are unchanged from checkpoint 10.
+Among live R17 continuations, only two heads moved after checkpoint 11: repeated-face-global-closer advanced from `3a8a69a6717fdd56c1ee0860738bc96724d69445` to `e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3`, and RNS-CAS-union advanced from `3c087fa484768899692488f0e2b5db06a9870959` to `a8497ced793c21d9f5c37d587e5977171020cb11`. All other R17 heads are unchanged.
 
-## Native all-row half-divisibility
+## Full native lower-critical curve
 
-**INDEPENDENT-PASS — repeated-root valuation head `96650b1933fd3a7a87ef887f8d83929e9629369f`.** Retain the exact RNS x-edge notation
+**INDEPENDENT-PASS — repeated-face-global-closer `e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3`.** Let
 
-`P=sum x^(ru-i) p_i(y)`, `Q=sum x^(su-j) q_j(y)`, `p_0=a^r`, `q_0=beta a^s`, `gcd(r,s)=1`, `r,s>1`.
+`P=H^r+U`, `Q=H^s+V`, `2<=r<s`, `H in C[x,y]` nonconstant, and `J(P,Q)=kappa in C*`.
 
-The prior formal rectification is used only as bookkeeping over `C(y)((x^-1))`. With
+Put
 
-`H=1+sum_(i>=1) A_i t^i`, `A_i=p_i/a^r`, `t=x^-1`,
+`W=rV-s U H^(s-r)`, `D0=J(U,V)`.
 
-and corrected coefficients `T_j`, the exact triangular identity is
+Direct expansion gives the exact native identity
 
-`sum_(k>=1) R_k t^k = sum_(j>=1) T_j t^j H^((su-j)/(ru))`,
+`D0 + H^(r-1) J(H,W) = kappa`.                         (C1)
 
-where `R=Q-beta P^(s/r)`.
+Checkpoint 11 independently passed the normal-cofactor theorem forbidding both `J(U,V)` and `J(P,Q)` from being nonzero constants when `H` is nonconstant. Hence `D0` is nonconstant. Therefore
 
-Fix a root `alpha` of `a`, let `m=ord_alpha(a)` and `n=ord_alpha(p_1)`. If `2n<r m`, set `d=r m-n>r m/2`. In the raw coefficient `R_M`, `M=su`, the pure `A_1^M` term has valuation
+`C_H = Spec C[x,y]/(D0)`
 
-`V_M=s m-M d<0`.
+is a nonempty affine one-dimensional scheme. Reducing (C1) modulo `D0` gives
 
-Because `s/r` is nonintegral, its generalized-binomial coefficient is nonzero. Every monomial containing some `A_i`, `i>=2`, has strictly larger valuation: weighted degree gives the gap at least `q(2d-rm)>0`. For each correction with `1<=j<M`, the homogeneous row gives `ord T_j=m(M-j)/u`, so its valuation at coefficient `t^M` exceeds `V_M` by
+`H^(-1) = kappa^(-1) H^(r-2) J(H,W)` on `C_H`.        (C2)
 
-`j(d-m/u)>0`.
+Thus `H` is a unit on the full scheme, including nonreduced strata, so `C_H` is scheme-theoretically disjoint from `H=0`. Moreover `J(H,W)=kappa H^(1-r)` is a unit on `C_H`. Since `D0=0`, the lower differential `(dU,dV)` has rank at most one; rank zero would make both `dP` and `dQ` multiples of `dH`, contradicting `J(P,Q)=kappa`. Hence the lower map has rank exactly one at every closed point of `C_H`, while `(H,W)` has full rank there.
 
-`T_M` is constant. Hence the unique negative valuation in `R_M` cannot cancel in the exact triangular identity. Contradiction. Therefore
+This theorem applies literally to the actual polynomial `H_E` supplied by the already-reviewed shared signed-face theorem. It does **not** identify `C_H` with a same-x collision divisor, the conductor divisor, a P-critical divisor, or a finite-end ramification divisor. Those identifications remain unsupported.
 
-`2 ord_alpha(p_1) >= r ord_alpha(a)`
+## Arbitrary-support two-sided lower defect
 
-for every root, equivalently
+**INDEPENDENT-PASS — repeated-face-global-closer `e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3`.** In the monomial-power frame
 
-`a^r | p_1^2`.
+`H=x^u y^v`, `0<u<v`, `P=H^r+U`, `Q=H^s+V`, `2<=r<s`,
 
-This strictly supersedes the previous first-row bound. In particular, for `r=2`, `a|p_1` for every coprime `s>1`, not only `(2,3)`. It still does not propagate all native rows to the full U2 BP/source-line hypotheses.
+define the grade `lambda(x^i y^j)=u j-v i`, `c=u-v<0`, and
 
-The proof was independently reconstructed. As a regression check, the valuation inequalities were exhaustively tested for `2<=r<=8`, coprime `r<s<=11`, `1<=u<=7`, `1<=m<=19`, and every integer `n` with `2n<rm`: 83,650 parameter tuples, no failure. This finite check supplements rather than proves the all-index argument.
+`Delta=J(U,V)-kappa`.
 
-## Shared first signed face
+With `E=u y d/dy-v x d/dx` and `d=s-r`, native differentiation gives
 
-**INDEPENDENT-PASS — repeated-face global closer head `3a8a69a6717fdd56c1ee0860738bc96724d69445`.** Under the literal RNS rectangle hypotheses, pure northeast y-rows, nonconstant original x=0 restrictions, and coprime `1<r<s`, let `rho` be the first positive slope leaving the northeast corner. The two components must reach that same slope. For the signed weight `(A,-B)`, with `rho=A/B`, their first forms satisfy
+`J(H,W)=H/(xy) E(W)`,
+`Delta=-H^r/(xy) E(W)`,                               (D1)
 
-`J(f,g)=0`,
+and
 
-because the corresponding Jacobian weight is strictly negative while the actual Jacobian is constant. Weighted Euler identities then give
+`r kappa = J(U,W) - s d H^d/(xy) U E(U) + r H^r/(xy) E(W)`.  (D2)
 
-`f^s=g^r`.
+Because `H^r,H^s` have no linear terms, the linear parts of `U,V` are independent. If the y-linear term lies in `V`, then `lambda_max(W)>=u`. Otherwise let `M=lambda_max(U)>=u`; if `lambda_max(W)<M`, the middle term of (D2) has the unique highest grade `2M-c>0`, with nonzero coefficient `-s d M H^d/(xy) U_M^2`, impossible against the grade-zero left side. Therefore `lambda_max(W)>=u`. The symmetric x-linear argument gives `lambda_min(W)<=-v`. The two nonzero extreme grades survive the Euler operator in (D1), hence
 
-Unique factorization in the ORIGINAL polynomial ring and `gcd(r,s)=1` yield an actual polynomial
+`lambda_max(Delta)>=v`,
+`lambda_min(Delta)<=-u`.                              (D3)
 
-`H_E in C[x,y]`, with `f=H_E^r`, `g=H_E^s`.
+So the lower Jacobian defect is necessarily nonzero, nonconstant and two-sided, for arbitrary supports. Coprimality of `r,s` is not needed.
 
-Consequently the literal first mixed Newton face used in the original-plane blowup is already
+**NEGATIVE-CONTROL — same head.** The identity automorphism `P=x,Q=y`, decomposed with arbitrary `H=x^u y^v` as `U=x-H^r`, `V=y-H^s`, attains the bounds in (D3) exactly and also has the finite lower-critical curve from (C1)-(C2). Thus two-sidedness, a rank-one lower-critical curve, and invertibility of `H` on that curve are not contradictions by themselves. A legal source shear can also enlarge signed defect width, so no decreasing source invariant follows from (D3).
 
-`G_P(X)=C(X)^r`, `G_Q(X)=C(X)^s`.
+The referee independently rederived (C1), (D1) and (D2). Exact symbolic substitution for four tuples `(u,v,r,s)` gave zero residual for all identities, and five identity-automorphism controls gave defect extreme grades exactly `(-u,v)`. These are regression checks; the displayed all-support arguments are the proof.
 
-No root extraction is used as a source coordinate. This sharpens checkpoint 10: the repeated first face is not arbitrary repeated data; at simultaneous native scope it is a shared perfect-power face. It does not itself exclude the face, because lower native rows and the nonzero constant row remain essential.
+## Slope-one endpoint prediction remains OPEN
 
-## Normal-cofactor rigidity
+**OPEN — repeated-face-global-closer `e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3`.** The new slope-one/log-chart note predicts an endpoint relation after the rational bookkeeping substitution `t=1/y`, `z=xy`, but explicitly warns that corrected-series poles are not original polynomial poles. It publishes a hostile rational constant-Jacobian control and a preregistered endpoint test, not a completed original-plane adapter. No terminal or intermediate theorem is promoted from this prediction.
 
-**INDEPENDENT-PASS — repeated-face global closer head `3a8a69a6717fdd56c1ee0860738bc96724d69445`.** Let `U,V,H in C[x,y]`, with `H` nonconstant and `1<r<s`. There do not exist nonzero constants `lambda,kappa` such that simultaneously
+## CAS mechanism extraction
 
-`J(U,V)=lambda`,
-`J(U+H^r,V+H^s)=kappa`.
-
-Expanding the second Jacobian shows `kappa-lambda` is divisible by `H^(r-1)`, hence `kappa=lambda`. With `k=s-r` and
-
-`W=rV-s U H^k`,
-
-one obtains `J(H,W)=0`.
-
-The needed polynomial common-generator step was independently reconstructed rather than taken on faith from the cited paper: normalize the affine image curve of `(H,W)`. Its normalization is a smooth rational affine curve dominated by `A2`; its units inject into `C[x,y]^*=C*`, so it has exactly one point at infinity and is `A1`. Hence `H=h(K)`, `W=w(K)` for a polynomial `K in C[x,y]`.
-
-From `rV=sU h(K)^k+w(K)` one gets
-
-`r lambda=[s k U h^(k-1) h' + w'] J(U,K)`.
-
-Both factors are polynomials whose product is a nonzero constant, hence both are constants. The first then forces `U in C(K)`, so `J(U,K)=0`, contradicting the second constant factor. QED.
-
-Therefore literal simultaneous stripping
-
-`(H^r+U,H^s+V) -> (U,V)`
-
-cannot be a Keller-preserving descent. For every genuine RNS survivor, the lower remainder Jacobian `J(U,V)` is necessarily nonconstant; discarding it is INVALID. This blocks one tempting terminal move but does not exclude the survivor.
-
-## New controls and computations
-
-**OPEN — collision-preserving control preregistration, repeated-face head `3a8a69a6717fdd56c1ee0860738bc96724d69445`.** The newest file preregisters a family retaining noninjective immersive axis curves and explicit collisions while predicting a later nonconstant native Jacobian row. It contains predictions, not a completed verification, and is not promoted.
-
-**EXACT-COMPUTATION — CAS union `3c087fa484768899692488f0e2b5db06a9870959`.** `verification-all.json` records exhaustive replay of all 1005 committed certificates: 985 four-term families and 20 five-lower-term families. The replay regenerates inputs, checks hashes, reparses the polynomial duals and verifies the native Jacobian columns case-by-case. This improves evidence provenance only; all results remain fixed-support/fixed-rectangle exclusions and do not imply unrestricted RNS or unrestricted mate degree.
+**EXACT-COMPUTATION — RNS-CAS-union `a8497ced793c21d9f5c37d587e5977171020cb11`.** The new extractor scans all 1005 previously verified finite dual certificates and asks which dual rows are constant across every case. Its recorded conclusion is that only the normalization row is universal among the constant rows, while the correction rows depend on support. This is useful negative evidence against extracting a fixed support-independent dual from this corpus, but it remains a statement about the finite enumerated certificate family and is not an all-support impossibility theorem. The referee inspected the script and artifact but did not rerun the 1005-case corpus.
 
 ## Terminal compositions
 
 | Composition | Label | Hostile result |
 |---|---|---|
-| U3 coverage + U4 divisibility + strict termination | OPEN | Requested R16 packets are unchanged. The direct plane RNS route is sharper, but arbitrary repeated perfect-power mixed faces and full interior native-row propagation remain. |
-| G1 finite-end + P1 componentwise data | OPEN | No universal finite-end unramifiedness theorem was added. |
+| U3 coverage + U4 divisibility + strict termination | OPEN | Requested R16 packets are unchanged. The direct RNS route now additionally carries the exact lower-critical curve and two-sided defect, but no all-interior-row contradiction or universal positive-end JD/static coverage theorem follows. |
+| G1 finite-end + P1 componentwise data | OPEN | No universal finite-end unramifiedness theorem was added. The new lower-critical curve is not a finite-end ramification divisor. |
 | D1 zero different | OPEN | No global stable-normalization or unit-different theorem was added. |
 | P3 attachment exclusion + P2 guarded dictionary/coverage | OPEN | No universal actual-plane contracted-attachment impossibility or selected finite-image `c_E>=2` exhaustion was added. |
 | HC3 residual obstruction + U4 induction | OPEN | No theorem closes every composite/two-root surface regime; JD remains an intended output, not an assumed premise. |
 | X3 actual bracket-one pair + X2 decoder | OPEN | No actual bracket-one pair was published. |
 
-The leading direct blocker is now more precise: exclude an RNS polynomial solution whose first simultaneous signed face is the shared perfect-power pair `H_E^r,H_E^s`, while the first native lower coefficient satisfies `a^r|p_1^2`, the opposite edge satisfies the analogous tower, the endpoint equation has nonzero constant forcing, and the lower remainder Jacobian is necessarily nonconstant. The conductor-unit route remains separately OPEN.
+The direct RNS blocker is sharpened but not removed: a survivor must combine the shared perfect-power first face, `a^r|p1^2`, both native edge towers and nonzero endpoint forcing with a nonconstant two-sided lower Jacobian defect whose zero curve is disjoint from the common power and carries full `(H,W)` rank. No published theorem turns that structure into a contradiction, a conductor-unit theorem, a finite-end contradiction, or an explicit polynomial counterexample.
 
 ## Review boundary
 
-Fresh authorized GitHub refs and exact files were used. The half-divisibility proof, signed-face argument and normal-cofactor theorem were independently reconstructed from the displayed equations. One targeted integer regression checked 83,650 half-divisibility valuation tuples with no failure. The 1005 producer certificates were not replayed by this referee; their new aggregate verifier and committed result were inspected and remain labeled EXACT-COMPUTATION. No repository-wide gate, Lean build or formal proof was run.
+Fresh authorized GitHub refs and exact files were used. The new lower-critical-curve theorem and arbitrary-support grade-extreme theorem were independently reconstructed from their native identities. Targeted exact symbolic checks were executed as stated above. The producer's recovered `verify_continuation.py` reports 733 exact assertions, but that suite was not adopted as independent proof. The CAS mechanism corpus was inspected, not replayed. No repository-wide gate, Lean build or formal proof was run.
 
 OPEN

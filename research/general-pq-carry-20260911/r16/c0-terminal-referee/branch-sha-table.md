@@ -1,11 +1,11 @@
 # R16-C0 exact observed-versus-audited branch/SHA record
 
-Date: 2026-09-17. Checkpoint 11. Repository: `itpplasma/jc2`.
-Previous controller checkpoint: `2f97a97d2c55dae817c81f702159758c4c34e442`.
+Date: 2026-09-17. Checkpoint 12. Repository: `itpplasma/jc2`.
+Previous controller checkpoint: `207b9f87a95fe4665bc8e613d6f5de91fe8e6cf6`.
 
 ## Requested producer refs
 
-Fresh branch searches show: `worker/r16` contains only the controller; `worker/r15` and `worker/oneshot` contain no branches. The requested producer refs therefore remain absent after consolidation. Their last audited mathematical commits are unchanged:
+Fresh branch searches show: `worker/r16` contains only the controller; `worker/r15` and `worker/oneshot` contain no producer branches. The requested producer refs therefore remain absent after consolidation. Their last audited mathematical commits are unchanged:
 
 | Requested packet | Last audited mathematical SHA | Current observation | Label |
 |---|---|---|---|
@@ -26,22 +26,22 @@ Supporting pins remain R15-P1 `b91484183ef88ad999f395a528b1a02dda18b2c6`, R15-P2
 
 | Ref | Observed SHA | Audit |
 |---|---|---|
-| `main` | `9f2bc7bae8490edadc33cdc697a5e70f544e4361` | One commit after checkpoint-10 main; only PLAN provenance for exhaustive finite-certificate replay. DUPLICATE as mathematics. |
-| controller before checkpoint 11 | `2f97a97d2c55dae817c81f702159758c4c34e442` | Checkpoint 10; re-read immediately before creating this checkpoint. |
+| `main` | `9f2bc7bae8490edadc33cdc697a5e70f544e4361` | Unchanged from checkpoint 11. DUPLICATE. |
+| controller before checkpoint 12 | `207b9f87a95fe4665bc8e613d6f5de91fe8e6cf6` | Checkpoint 11; re-read immediately before creating this checkpoint. |
 
 ## Live R17 continuations
 
-| Branch | Checkpoint-10 audited SHA | Current observed/audited SHA | Review delta |
+| Branch | Checkpoint-11 audited SHA | Current observed/audited SHA | Review delta |
 |---|---|---|---|
 | `worker/r17-astra-terminal-synthesis-20260917` | `c7b5936fe66879c9f5bb8be32f7290d38776475a` | `c7b5936fe66879c9f5bb8be32f7290d38776475a` | DUPLICATE |
 | `worker/r17-arbitrary-rank-last-row-20260917` | `f7847086c1bced4256bab30366d9df0bdf971b2e` | `f7847086c1bced4256bab30366d9df0bdf971b2e` | DUPLICATE |
 | `worker/r17-constructive-counterexample-20260917` | `190f2384a92868d7dea15e771c042b59792f03d8` | `190f2384a92868d7dea15e771c042b59792f03d8` | DUPLICATE |
 | `worker/r17-rns-terminal-solver-20260917` | `18f965dfb5e91c4140352bda4cb0d0b23cf378de` | `18f965dfb5e91c4140352bda4cb0d0b23cf378de` | DUPLICATE |
 | `worker/r17-conductor-gluing-20260917` | `69a62303497473066bd48488355fa931e1662de9` | `69a62303497473066bd48488355fa931e1662de9` | DUPLICATE |
-| `worker/r17-repeated-root-valuation-tower-20260917` | `2b96bc8e4d1702896e8cd4ad278b958901792364` | `96650b1933fd3a7a87ef887f8d83929e9629369f` | INDEPENDENT-PASS: all-row native half-divisibility `a^r|p1^2`; r=2 gives `a|p1` for all coprime s. |
-| `worker/r17-repeated-face-global-closer-20260917` | not present in checkpoint 10 | `3a8a69a6717fdd56c1ee0860738bc96724d69445` | INDEPENDENT-PASS: shared first signed face is `H_E^r,H_E^s`; normal-cofactor rigidity forbids literal Keller-preserving stripping. Latest collision-control file is preregistration only (OPEN). |
-| `worker/r17-rns-cas-union-20260917` | `1c9a5d30437332cea6e5048beefbb5b3ebbb0384` | `3c087fa484768899692488f0e2b5db06a9870959` | EXACT-COMPUTATION: aggregate exhaustive replay of all 1005 committed finite certificates; no universal promotion. |
+| `worker/r17-repeated-root-valuation-tower-20260917` | `96650b1933fd3a7a87ef887f8d83929e9629369f` | `96650b1933fd3a7a87ef887f8d83929e9629369f` | DUPLICATE |
+| `worker/r17-repeated-face-global-closer-20260917` | `3a8a69a6717fdd56c1ee0860738bc96724d69445` | `e0141d7a5d43bc2c6876e443a3caae8b4dbf7df3` | INDEPENDENT-PASS: exact lower-critical curve/unit-H theorem and arbitrary-support two-sided native defect. NEGATIVE-CONTROL: identity automorphism attains the defect bounds. OPEN: new slope-one endpoint file is prediction only. |
+| `worker/r17-rns-cas-union-20260917` | `3c087fa484768899692488f0e2b5db06a9870959` | `a8497ced793c21d9f5c37d587e5977171020cb11` | EXACT-COMPUTATION: mechanism extraction over the 1005 finite duals; only normalization is constant in every case, correction rows are support-dependent. No universal promotion. |
 
-No observed branch supplies terminal PROOF or COUNTEREXAMPLE. No repository-wide gate or formal build was executed by checkpoint 11.
+No observed branch supplies terminal PROOF or COUNTEREXAMPLE. No repository-wide gate or formal build was executed by checkpoint 12.
 
 OPEN
