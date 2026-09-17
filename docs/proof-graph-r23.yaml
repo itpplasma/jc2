@@ -1,5 +1,5 @@
 metadata:
-  version: r23-preparameter-frontier-20260917
+  version: r23-direct-main-reconciled-20260917
   supplements: docs/proof-graph.yaml
   rule: review_scope_overrides_older_frontier_prose
   repository_status: OPEN
@@ -9,12 +9,14 @@ metadata:
   preparameter: research/r23-frontier/02-preparameter-nonsplitting.md
   full_gate: NOT_RUN
   primary_frontier: R23_GLOBAL_COMMON_ROOT_PREFIX
+  reconciliation_base: fefaff955e5546d8a0250c38213efaf1ef29df93
+  reconciliation_note: All five remaining worker heads were rechecked through the GitHub connector and are strict ancestors of main; no redundant merge commit was created.
 
 nodes:
 - id: R23_ALL_LIVE_BRANCH_RECONCILIATION
   status: INDEPENDENT-PASS
-  statement: All five live worker heads were audited and are contained in main; sustained unique mathematical deltas were integrated without stale PLAN replacement.
-  boundary: Branch enumeration is a pinned observation; future remote advances require a new audit.
+  statement: All five live worker heads were audited, integrated, and rechecked by ancestry against main. Referee bd51012164073da43622d562796cf91ae9506ddb, coupled-repair 4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b, low-Faber 961d55701526920d4316a4fbd4688de90e4dd375, split-cluster c209b79407654e58c3c1cdae44de76f63ab55626, and zero-root e40decb0f37822121254073da448972c53ad28c6 are all ancestors of the reconciled main line.
+  boundary: Branch enumeration is a pinned observation; future remote advances require a new audit. No synthetic merge commit is mathematically or historically warranted when the worker tips are already ancestors.
 
 - id: R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
   status: INDEPENDENT-PASS
