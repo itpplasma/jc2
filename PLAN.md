@@ -30,6 +30,7 @@ polynomial Keller pair with independently verified noninvertibility.
 | Half-divisibility | `a^r | p_1^2`; for `r=2`, `a | p_1` | INDEPENDENT-PASS |
 | Two-edge coupling | short boundary root is monomial | INDEPENDENT-PASS |
 | Shared signed face | first signed forms are `H_E^r,H_E^s` in the original ring | INDEPENDENT-PASS |
+| Zero-root face exclusion | `H_E(X,1)` has a nonzero complex root under the exact RNS signed-face hypotheses | INDEPENDENT-PASS |
 | Normal-cofactor rigidity | literal stripping cannot preserve Keller | INDEPENDENT-PASS |
 | Conductor identities | explicit collision/conductor polynomial; degree one iff unit | INDEPENDENT-PASS |
 | Slope-one RNS sector | no polynomial Keller solution, arbitrary root multiplicity | INDEPENDENT-PASS, but **NOT NEW** - GGV arXiv:1605.09430 Cor. 1.6, minimality-free, same mechanism |
@@ -70,11 +71,10 @@ terminal normal form of the hard core, not a small subproblem.
 
 1. **Repeated-face geometry removes a real universal subclass.** The first mixed
    face is `C^r`; at a nonzero root, under total ramification, the branch's image
-   in `A_f` is the graph `{(p,q_0(p))}`, which Chau forbids for `r>=2`. TWO gaps
-   remain, not one: split clusters (`R20_HGEN_GAP`) and - newly named - a face
-   `C=cX^h` with no nonzero root at all, where the construction is vacuous
-   (`R20_ZERO_ROOT_FACE_GAP`). The second is where the monomial leading form and
-   the monomial short edge live.
+   in `A_f` is the graph `{(p,q_0(p))}`, which Chau forbids for `r>=2`. The
+   apparent zero-root gap is now closed: signed homogeneity makes specialization
+   `H_E(X,1)` preserve distinct terms, so it has a nonzero root. Split clusters
+   (`R20_HGEN_GAP`) are the one remaining first-face gap.
 2. **The `A<B` Liouville obstruction is an explicit relation, not a
    contradiction**: `Delta = p_1 C'' - p_1' C' = 0` at the root, with the real
    survivor family `p_1 = lambda C'`. The open question is now the coupled `P,Q`
@@ -108,22 +108,27 @@ about corpus-bounded novelty claims: `docs/route-ledger.md`.
 The ranking rewards strict shrinkage of the survivor class and global
 polynomial information over new necessary identities.
 
-1. **Close both repeated-face gaps — `R20_HGEN_GAP` and
-   `R20_ZERO_ROOT_FACE_GAP`.** Remove total ramification: for every sub-branch
+1. **Close the remaining repeated-face gap — `R20_HGEN_GAP`.** Remove total
+   ramification: for every sub-branch
    of a split cluster, compute the finite target limit and show one still sweeps
-   a forbidden graph component of `A_f`. Then the harder half - a face `C=cX^h`
-   with no nonzero root at all, where the construction is vacuous rather than
-   difficult. Item 1 does not close the repeated face without both.
+   a forbidden graph component of `A_f`. The zero-root-only subcase is
+   INDEPENDENT-PASS: the minimizing support point makes `H_E` nonmonomial, and
+   the signed-weight line projects injectively under `y=1`, so `C=H_E(X,1)`
+   has a nonzero root.
 
    Owner: `chris`
-   Status (chris, 17 Sep 17:28): audit and close the zero-root face, then the
-   split-cluster extension; expected end 18 Sep.
+   Status (chris, 17 Sep 17:50): zero-root face independently passed; finish
+   the split-cluster target-image degree obstruction; expected end 18 Sep.
 
 2. **Coupled `A<B` Liouville relation — `R20_RESIDUE_AB_RELATION`.**
    Feed `Delta=0`, especially the survivor `p_1=lambda C'`, into the complete
    coupled `P,Q` all-row recurrence and its inhomogeneous endpoint. Either prove
    incompatibility with `kappa!=0` or classify the surviving coupled family.
    Do not use P-only criticality or another finite prefix.
+
+   Owner: `chris`
+   Status (chris, 17 Sep 17:46): repair the R21 coupled checker and independently
+   test the row-2 vanishing gain before any proof attempt; expected end 18 Sep.
 
 3. **Low Faber/native-support closure — now the ONLY algebraic route**
    (item 0 is closed; high channels are provably exhausted).

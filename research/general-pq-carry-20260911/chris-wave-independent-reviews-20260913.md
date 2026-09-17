@@ -992,3 +992,25 @@ M, N, B1, B0, T, D, R_h from the note's section 5 definitions and proves the
 pole-order comparison at n = 9, 11, 13 on all three b0 strata by exact
 symbolic limits (91 checks); one provenance paragraph added to the note.
 No independent review round (no new claim beyond the reviewer's own items).
+
+## R22 zero-root signed-face exclusion
+
+17 September 2026. Author: Sol worker on
+`worker/r22-zero-root-sol-20260917`, commit `e40decb0`. Reviewer: controller,
+with an independent reconstruction from the passed signed-face adapter.
+Verdict: **INDEPENDENT-PASS** at the exact RNS signed-face scope.
+
+The adapter supplies a support point attaining the positive minimum slope in
+addition to the northeast point, so `f=H_E^r` is nonmonomial and `H_E` cannot
+be a monomial. Since `H_E` is homogeneous for one signed weight `(A,-B)` with
+`B>0`, projection of its exponent line to the `x` exponent is injective.
+Specializing `y=1` therefore neither merges nor cancels distinct terms.
+Factoring the least power of `X` from `H_E(X,1)` leaves a nonconstant
+polynomial with nonzero constant term, hence a root in `C*`.
+
+The review also reproduces the author's falsification of the inherited
+checker: “at least two terms” did not permit an exactly-two-term perfect-power
+lemma. The replacement SymPy regression (70 sparse families, 50 omitted
+coefficient strata) and independent stdlib convolution oracle (117 families,
+96 zero strata) both pass. This closes only `R20_ZERO_ROOT_FACE_GAP`;
+split Puiseux clusters remain OPEN under `R20_HGEN_GAP`.
