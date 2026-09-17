@@ -1,12 +1,12 @@
 metadata:
-  version: r25-source-degree-20260918
+  version: r25-source-degree-20260918b
   repository_status: OPEN
   terminal_success: false
   inherits:
   - docs/proof-graph-r25-global.yaml
   - docs/proof-graph-r25-six-sheet.yaml
   scope: standing terminal (r,s)=(2,3), primitive-(1,2), maximal-span squarefree even-u sector
-  primary_frontier: R25_SOURCE_DEGREE_SHARPENING
+  primary_frontier: R25_SOURCE_DEGREE_HOSTILE_REVIEW_AND_U4V5
   supersedes_as_live_frontier: R25_SIX_SHEET_LINE_INFINITY_INERTIA
   full_gate: NOT_RUN
 
@@ -38,24 +38,46 @@ nodes:
   files:
   - research/r25-terminal-algebraization/21-source-infinity-degree-discrepancy.md
 
-- id: R25_SOURCE_DEGREE_SHARPENING
-  status: OPEN
+- id: R25_U4V5_FINITE_BUDGET
+  status: AUTHOR-PROOF
   depends_on:
   - R25_GENERIC_SOURCE_DEGREE_BUDGET
-  statement: Sharpen the ordinary source-line degree decomposition by computing the source-line coefficients of forced non-selected affine boundary divisors and/or improving a_Z>=e_Z+1 from the actual RNS resolution tree.
+  statement: At the smallest surviving RNS point (u,v,e)=(4,5,5), one has 10<=mu<=17 and the total source-degree contribution of all affine boundary divisors other than the selected one is at most 20-mu. Each such divisor costs at least three units.
+  result: The number of other affine boundary divisors is at most floor((20-mu)/3). For mu=15,16,17 there is exactly one; it has source coefficient a1=1, residue degree f1=1 and Chau multiplier m1=1, hence D1 is a cubic and the generic target-infinity source-degree contribution is exactly 18.
+  files:
+  - research/r25-terminal-algebraization/22-smallest-survivor-boundary-budget.md
+
+- id: R25_U4V5_TOP_INFINITY_PASSPORTS
+  status: AUTHOR-PROOF
+  depends_on:
+  - R25_U4V5_FINITE_BUDGET
+  - R25_SOURCE_INFINITY_DISCREPANCY
+  statement: For mu>=15 let c_inf be the generic line-at-infinity inertia cycle count. Then c_inf<=18-mu and the projective degree/sign relation gives B+c_inf odd, where e1+B=mu-6. For mu=17, c_inf=1 and the unique infinity divisor has (e,f,a,k)=(17,1,18,19), so lambda is a 17-cycle.
+  result: At mu=17 the allowed affine packets are (e1,B)=(3,8),(5,6),(7,4),(9,2),(11,0). The affine monodromy is A17 by primitivity and the classical Jordan 5-cycle theorem. This is consistent but reduces the extremal survivor to five explicit correction packets.
+  files:
+  - research/r25-terminal-algebraization/22-smallest-survivor-boundary-budget.md
+
+- id: R25_SOURCE_DEGREE_HOSTILE_REVIEW_AND_U4V5
+  status: OPEN
+  depends_on:
+  - R25_E3_SECTOR_EXCLUSION
+  - R25_U4V5_TOP_INFINITY_PASSPORTS
+  statement: Independently audit the new source-discrepancy/generic-line argument, then consume the finite (u,v)=(4,5) boundary and infinity passports from the top sheet degrees downward.
   current_region: u positive even, v>u, v<=5u-8, e=2v-u-1>=5, 2e<=mu<=3(u+v)-10
   smallest_point: (u,v,e)=(4,5,5), 10<=mu<=17
-  success_condition: Any strict increase in the minimum affine-boundary or generic-infinity source-line contribution tightens the numerical region; exclude the smallest surviving (u,v,e,mu) packets before reopening unrestricted braid classification.
+  success_condition: Exclude the explicit mu=17,16,15 source-resolution packets or reconstruct them into exact RNS coefficient data; then continue downward in mu. A hostile-review failure of note 21 must repair or retract the affected nodes before any further consumption.
 
 blocked_inferences:
 - The note-20 six-sheet line-infinity permutation table is not false; it is superseded only as a live producer because the whole e=3 sector is excluded earlier by the source degree budget.
 - The inequality a_Z>=e_Z+1 applies to divisors dominating the generic target line at infinity. It is not asserted for affine dicritical boundary divisors.
 - The generic target line must avoid the common infinity point and all contracted target points so that every nonproper-curve intersection counted by degree is affine and no contracted divisor enters q^*ell.
-- The forced second component contributes at least three source-degree units, but no multiplier-one assumption is made.
+- The forced second component contributes at least three source-degree units, but no multiplier-one assumption is made until it is forced by the mu>=15 residual budget at (u,v)=(4,5).
+- The A17 conclusion at mu=17 is a group classification, not a contradiction.
 - No repository-wide formal proof or independent hostile review of the new source-degree theorem has yet been run.
 
 ranked_next_work:
-- Hostile-review the source discrepancy identity k-3a=-2e-1, the blowup inequality k>=a, and the generic-line intersection decomposition.
-- Compute the ordinary source-line coefficient a_j for a non-selected dicritical divisor directly from its RNS/Newton data; a universal a_j>=2 would improve mu+10 to mu+13 and eliminate additional low-(u,v) sectors.
-- At the smallest surviving packet (u,v,e)=(4,5,5), combine 10<=mu<=17 with the global boundary identity and target component degree multipliers to enumerate the finite affine-boundary budgets.
+- Hostile-review the source discrepancy identity k-3a=-2e-1, the blowup inequality k>=a, the claim that generic source infinity is contracted, and the generic-line intersection decomposition.
+- For the rigid mu=17 packet, test whether an affine boundary divisor with (a1,f1,m1)=(1,1,1) and e1 in {3,5,7,9,11} can coexist on one source-resolution tree with the unique infinity divisor (e,f,a,k)=(17,1,18,19). Use the affine Keller discrepancy identity k1-3a1=e1-1 as additional source-resolution data.
+- Then treat mu=16 and 15 using c_inf<=2 and <=3 and the parity B+c_inf odd.
+- Compute ordinary source-line coefficients for non-selected dicriticals from RNS/Newton data; a universal a_j>=2 would strengthen the global bound immediately.
 - Preserve constructive symmetry: any source-resolution packet surviving all inequalities should be reconstructed back into exact RNS coefficient equations rather than discarded by unsupported topology.
