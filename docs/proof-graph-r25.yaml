@@ -1,12 +1,12 @@
 metadata:
-  version: r25-field-descent-pivot-20260917
+  version: r25-target-annihilator-20260917
   repository_status: OPEN
   terminal_success: false
   inherited_graph: docs/proof-graph-r24.yaml
-  primary_frontier: R25_APPROX_ROOT_TARGET_FIELD_MEMBERSHIP
+  primary_frontier: R25_TARGET_ANNIHILATOR_FOR_HPLUS
   secondary_frontier: R25_COLLISION_DIVIDED_DIFFERENCE
   full_gate: NOT_RUN
-  strategy_note: The raw first native boundary is generically saturated; do not continue the same row staircase as primary producer.
+  strategy_note: The raw first native boundary is generically saturated; the active problem is target-field descent of the R24 approximate root.
 
 nodes:
 - id: R25_RAW_TERMINAL_ORIGIN_REALIZABLE
@@ -41,45 +41,65 @@ nodes:
   statement: In the strongest primitive (1,2), maximal-span squarefree, even-u sector, R24 constructs H_+ in C[x,y] with controlled native support and lower-degree residual P-H_+^r.
   boundary: H_+ is not yet known to be in C(P,Q) or C[P,Q].
 
-- id: R25_APPROX_ROOT_TARGET_FIELD_MEMBERSHIP
+- id: R25_FIELD_DESCENT_ANNIHILATOR_CRITERION
+  status: PROVED-ALGEBRAIC-REDUCTION
+  statement: For A=C[P,Q], B=C[x,y], L=Frac(A), K=Frac(B), I=(P1-P2,Q1-Q2) in the doubled source, and any h in B, h lies in L iff there exists 0!=a in A with a(P1,Q1)(h1-h2) in I; equivalently Ann_A([Delta_h] in (B tensor_A B)) is nonzero.
+  proof: Localizing at A\{0} identifies the doubled source with K tensor_L K, and faithful-flat descent gives L as the equalizer of K => K tensor_L K.
+  result: Target-field membership is a finite polynomial certificate problem, not a qualitative generic-fibre slogan.
+  files:
+  - research/r25-terminal-algebraization/04-field-descent-certificate.md
+
+- id: R25_UNIVERSAL_SOURCE_SEPARATOR
+  status: PROVED-CONTROL
+  statement: Sequential divided differences give a determinant D with D(x1-x2), D(y1-y2) in I and D|diagonal=kappa. Hence D Delta_h lies in I for every polynomial h.
+  boundary: D is source-pair dependent and generally not in A, so this does not prove target-field descent. The missing step is precisely source-annihilator to target-annihilator descent.
+  files:
+  - research/r25-terminal-algebraization/04-field-descent-certificate.md
+
+- id: R25_TARGET_ANNIHILATOR_FOR_HPLUS
   status: OPEN
   depends_on:
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
-  statement: Prove or falsify H_+ in C(P,Q) for the R24 polynomial approximate root.
-  success_condition: Prove generic-fibre/conjugate invariance of H_+; then R25_WANG_FIELD_INTERSECTION gives H_+ in C[P,Q], making the approximate-root operation target-algebra legal.
-  falsification_condition: Produce generic source conjugates with identical (P,Q) and unequal H_+; retain their divided difference/collision divisor as concrete global data.
+  - R25_FIELD_DESCENT_ANNIHILATOR_CRITERION
+  statement: Prove or falsify that Ann_A([Delta_H+]) is nonzero on the doubled source.
+  success_condition: Produce a finite identity a(P1,Q1)(H+1-H+2)=G(P1-P2)+K(Q1-Q2) with 0!=a in C[P,Q]. This proves H_+ in C(P,Q); Wang then gives H_+ in C[P,Q].
+  falsification_condition: Prove the target annihilator is zero in a surviving RNS stratum, yielding a genuine nonzero generic collision observable.
   warnings:
-  - Approximate-root status does not imply target-field membership.
-  - Integrality does not imply membership in C(P,Q).
-  - Do not use conductor specialization without proved membership.
+  - The universal source-dependent determinant D is not an admissible target denominator.
+  - Approximate-root status and integrality do not imply nonzero target annihilator.
+  - Conductor specialization cannot substitute for the missing annihilator.
+  files:
+  - research/r25-terminal-algebraization/04-field-descent-certificate.md
 
 - id: R25_LEGAL_APPROXIMATE_ROOT_DESCENT
   status: CONDITIONAL
   depends_on:
-  - R25_APPROX_ROOT_TARGET_FIELD_MEMBERSHIP
+  - R25_TARGET_ANNIHILATOR_FOR_HPLUS
   - R25_WANG_FIELD_INTERSECTION
-  statement: If H_+ lies in C(P,Q), then H_+ lies in C[P,Q]. Determine whether expressing H_+=Theta(P,Q) yields a strict degree/field descent or other legal terminal contradiction.
+  statement: If a nonzero target annihilator exists, then H_+ lies in C[P,Q]. Determine whether writing H_+=Theta(P,Q) makes the lower-degree residual P-H_+^r into a strict degree/field descent.
   boundary: Target-ring membership alone is not yet a proof of JC2; the actual decreasing invariant must still be exhibited.
 
 - id: R25_COLLISION_DIVIDED_DIFFERENCE
   status: OPEN
   depends_on:
-  - R25_APPROX_ROOT_TARGET_FIELD_MEMBERSHIP
-  statement: On the off-diagonal generic fibre product of the Keller map, test H_+(x1,y1)-H_+(x2,y2). Either it vanishes generically, proving field descent, or its nonvanishing supplies a concrete collision observable for the existing conductor/companion programme.
+  - R25_TARGET_ANNIHILATOR_FOR_HPLUS
+  statement: If no target annihilator exists, retain the nonzero generic class Delta_H+ on the off-diagonal fibre product as a concrete collision observable and feed it into the existing conductor/companion programme.
   files:
   - docs/conductor-companion-intersection.md
+  - research/r25-terminal-algebraization/04-field-descent-certificate.md
 
 blocked_inferences:
 - A centered terminal-coordinate cokernel is not native-invariant unless the induced native spaces are transported.
 - Generic raw c!=0 destroys the first centered constant cokernel by literal original-polynomial directions.
 - A polynomial approximate root is not automatically a coordinate, a target polynomial, or a target rational function.
 - C[x,y] intersect C(P,Q)=C[P,Q] can only be consumed after target-field membership is proved.
-- Conductor ideals or specializations do not prove target membership without an explicit bridge.
+- A source-dependent divided-difference annihilator is not a target denominator.
+- Conductor ideals or specializations do not prove target membership without a nonzero target annihilator or equivalent bridge.
 - Generic-fibre collision data must come from the actual polynomial Keller extension, not from rational/formal controls.
 
 ranked_next_work:
-- Express the R24 H_+ on the generic finite fibre extension and compute its conjugate divided differences.
-- Prove generic invariance of H_+ or isolate the first nonzero collision divisor compatible with RNS support.
-- If invariant, invoke Wang immediately and test whether H_+=Theta(P,Q) forces a strict degree reduction of P-H_+^r.
-- If non-invariant, feed the explicit collision divisor into the existing conductor/companion intersection packet; do not restart generic conductor theory.
+- Expand the explicit R24 Delta_H+ in the doubled RNS coordinates and reduce it modulo (P1-P2,Q1-Q2).
+- Compute the cyclic A-module generated by [Delta_H+] and attack its A-annihilator using resultants/norms plus the R24 support bounds.
+- If the annihilator is nonzero, invoke Wang immediately and test whether H_+=Theta(P,Q) forces strict degree reduction of P-H_+^r.
+- If the annihilator is zero, retain the exact collision class and feed it into the existing conductor/companion intersection packet; do not restart generic conductor theory.
 - Keep exact counterexample construction symmetric: any surviving global collision configuration should be solved constructively as well as obstructively.
