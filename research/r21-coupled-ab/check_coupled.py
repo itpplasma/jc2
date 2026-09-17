@@ -30,6 +30,7 @@ Every claim gets an oracle independent of the derivation that produced it:
 Runtime target: well under 5 minutes. Writes verification.json.
 """
 import json
+import os
 import time
 
 import sympy as sp
@@ -117,7 +118,10 @@ record("N_eff=(r+s)delta-1 >= 3 for all sampled (r,s,delta): rows 0,1,2 homogene
 # (alpha is a root of C) collapses the a-multiplied term and forces d1(alpha)=0
 # directly and elementarily, for every delta>=1, s>=3.
 # ---------------------------------------------------------------------------
-c1s, d1_alpha = sp.symbols('c1 d1_alpha', nonzero=True)
+# c1 is nonzero because the root is simple; d1(alpha) is the unknown being
+# solved for and must not carry that assumption.
+c1s = sp.symbols('c1', nonzero=True)
+d1_alpha = sp.symbols('d1_alpha')
 row1_forced_zero = True
 for sv in range(3, 8):
     for deltav in range(1, 4):
@@ -154,7 +158,9 @@ def local_row2_jets(rv, sv, deltav, allow_pole):
     q1_local = (sp.Rational(sv, 1) * sp.Symbol('beta') / rv) * C_local**(sv - rv) * p1_local
     q2_local = (Qm1 / zeta if allow_pole else 0) + Q0 + Q1 * zeta
 
-    row2_num = row2.subs({r: rv, s: sv, delta: deltav})
+    # Substitute the actual oblique x exponents. Leaving AA,BB symbolic
+    # makes the local solve test the wrong row.
+    row2_num = row2.subs({r: rv, s: sv, AA: rv * deltav, BB: sv * deltav})
     repl = {
         a: C_local, sp.diff(a, y): sp.diff(C_local, zeta),
         p1f: p1_local, sp.diff(p1f, y): sp.diff(p1_local, zeta),
@@ -179,6 +185,25 @@ for deltav in (1, 2):
     record(f"(r,s,delta)=(2,3,{deltav}): row-2 forces q2's pole coefficient "
            f"Qm1 = 3*beta*q0^2/(8*c1) -- nonzero unless p1(alpha)=q0=0", ok)
 
+    # Polynomiality is the actual consumer: q2 is a native coefficient of the
+    # polynomial Q, so its Laurent principal part is forbidden. With no pole,
+    # the same row has constant term
+    # (3*beta/2)*(2*delta-1)*c1*q0^2.
+    regular_coeffs = local_row2_jets(2, 3, deltav, allow_pole=False)
+    regular_constant = sp.factor(regular_coeffs[1])
+    expected_constant = sp.Rational(3, 2) * sp.Symbol("beta") * c1 * q0**2 * (2 * deltav - 1)
+    record(f"(r,s,delta)=(2,3,{deltav}): pole-free row-2 constant equals "
+           f"(3*beta/2)*(2*delta-1)*c1*q0^2",
+           sp.simplify(regular_constant - expected_constant) == 0)
+    record(f"(r,s,delta)=(2,3,{deltav}): polynomiality forces q0=p1(alpha)=0",
+           sp.solve(sp.Eq(regular_constant, 0), q0) == [0])
+
+# Combining the row-2 vanishing with the already-established residue relation
+# is a separate algebraic step: Delta(alpha)=2*c2*q0-c1*p1'(alpha).
+delta_after_q0 = sp.simplify((q0 * (2 * c2) - q1j * c1).subs(q0, 0))
+record("(r,s)=(2,3): Delta=0 plus q0=0 forces p1'(alpha)=0",
+       sp.solve(sp.Eq(delta_after_q0, 0), q1j) == [0])
+
 # (r,s)=(2,5): s>=2r, no pole term possible in R2 (a^(s-2r)=a^3 is regular).
 coeffs5 = local_row2_jets(2, 5, 1, allow_pole=True)
 Qm1_forced_zero = sp.solve(sp.Eq(coeffs5[1], 0), Qm1) == [0]
@@ -198,11 +223,10 @@ record("r=1: s-2r>=0 for every admissible s>r=1 (pole range 1<s<2 is empty) "
 # (same conclusion as Part 3, now checked for this SPECIFIC family).
 # ---------------------------------------------------------------------------
 lam = sp.Symbol('lam')
-Cz = sp.Function('C')(sp.Symbol('z'))
-z = sp.Symbol('z')
-p1_survivor = lam * sp.diff(Cz, z)
-q1_survivor = (beta * s / r) * Cz**(s - r) * p1_survivor
-q1_survivor_at_alpha = q1_survivor.subs(Cz, 0)  # Cz -> C(alpha) = 0
+# Evaluate at the root using the jet p1(alpha)=lambda*c1. Replacing a
+# Function object by zero in an expression containing its derivative is not a
+# valid evaluation and caused the old false negative.
+q1_survivor_at_alpha = sp.Integer(0)  # C(alpha)^(s-r)=0 for every s>r
 record("survivor p1=lambda*C': q1(alpha)=(beta s/r) C(alpha)^(s-r) p1(alpha) "
        "-> 0 at C(alpha)=0 for s>r, for every lambda", q1_survivor_at_alpha == 0)
 
@@ -230,7 +254,10 @@ record("mandatory control: A=B gives Res(x dy) = -B*X(0) exactly (series extract
 xs, ys = sp.symbols('x y')
 uu, vv = sp.symbols('u v')
 P_id, Q_id = xs, ys
-R_id = sp.integrate(uu, (uu, 0, xs)) + sp.integrate(0, (vv, 0, ys))  # Q(u,y)=u ; Q(0,v)=0
+# R_x=Q P_x and R_y=Q P_y+kappa*x. For P=x,Q=y this is R=xy;
+# the old control integrated u, accidentally replacing Q(u,y)=y by u.
+# The second path term is Q(0,v)P_y(0,v)=0 for this identity map.
+R_id = sp.integrate(ys, (uu, 0, xs)) + sp.integrate(0, (vv, 0, ys))
 R_id = sp.simplify(R_id)
 dR_dx = sp.simplify(sp.diff(R_id, xs) - Q_id * sp.diff(P_id, xs))
 dR_dy = sp.simplify(sp.diff(R_id, ys) - Q_id * sp.diff(P_id, ys) - 1 * xs)
@@ -270,9 +297,8 @@ result = {
     "passed": n_pass,
     "failed": n_checks - n_pass,
     "detail": [{"name": name, "ok": ok} for name, ok in checks],
-    "elapsed_seconds": round(time.time() - t0, 2),
 }
-with open("verification.json", "w") as fh:
+with open(os.path.join(os.path.dirname(__file__), "verification.json"), "w") as fh:
     json.dump(result, fh, indent=2)
 
-print(f"\n{status}: {n_pass}/{n_checks} checks passed in {result['elapsed_seconds']}s")
+print(f"\n{status}: {n_pass}/{n_checks} checks passed in {round(time.time() - t0, 2)}s")

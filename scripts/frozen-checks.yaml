@@ -519,3 +519,18 @@ R21_REVERSE_AF_PROBE:
   provenance: gate-run
   result: PASS
   seconds: 0.33
+R22_COUPLED_R2_LOCAL_OBSTRUCTION:
+  cap_seconds: 600
+  command:
+  - python3 research/r21-coupled-ab/check_coupled.py
+  cwd: .
+  date: '2026-09-17'
+  expect: 'PASS: \d+/\d+ checks passed'
+  files:
+    research/r21-coupled-ab/check_coupled.py: 19dee014de141bed8eeee619d08191227571d34732a11b3e739c7af7fa478379
+    research/r21-coupled-ab/verification.json: 1196144d42cc5186eb79de390b7b9ef4f9af4189937188be7242be641fc0a58a
+    research/r22-coupled-repair/00-working-packet.md: 0aa6805e49d9c2a6f05949670b695e8754c80f0152ad4725a8e99cb78d23b8bc
+    research/r22-coupled-repair/01-coupled-row2-verdict.md: 07b4286ef402a78ec02b9f0169e08c81577c4e741c3249f348388a51220a10ab
+  provenance: gate-run
+  result: PASS
+  seconds: 3.53

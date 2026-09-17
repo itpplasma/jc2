@@ -806,6 +806,19 @@ nodes:
   - research/r21-faber-tension/check_tension.py
   checker: research/r21-faber-tension/check_tension.py
 
+- id: R22_COUPLED_R2_LOCAL_OBSTRUCTION
+  status: AUTHOR-PROOF
+  depends_on: [R20_RESIDUE_AB_RELATION]
+  statement: "At a simple nonzero root of the shared edge, in the homogeneous oblique A<B rows with (r,s)=(2,3), the coupled row-1 equation gives q_1(alpha)=0 and the pole-free row-2 constant is (3 beta/2)(2 delta-1) C'(alpha) p_1(alpha)^2. Polynomiality therefore forces p_1(alpha)=0; combined with Delta(alpha)=0 this forces p_1'(alpha)=0."
+  result: "The repaired checker passes 22/22 exact checks, including raw row regressions, a direct pole-free versus Laurent row-2 solve, the Delta implication, and A=B, identity, rational, and r=1 controls. The Laurent pole coefficient is 3 beta p_1(alpha)^2/(8 C'(alpha)); it is a diagnostic, not an allowed polynomial solution."
+  boundary: "Finite local result only: scope is (r,s)=(2,3), simple root, homogeneous rows, and the stated oblique exponents. The (2,5) control has no pole obstruction. No higher-row propagation, global root count, universal divisibility, or JC2 closure is claimed; independent review is required before promotion."
+  files:
+  - research/r22-coupled-repair/00-working-packet.md
+  - research/r22-coupled-repair/01-coupled-row2-verdict.md
+  - research/r21-coupled-ab/check_coupled.py
+  - research/r21-coupled-ab/verification.json
+  checker: research/r21-coupled-ab/check_coupled.py
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.
