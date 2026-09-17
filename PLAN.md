@@ -162,6 +162,9 @@ Thus pure support arithmetic, transitivity, conjugacy and nonabelianity do not c
 
 ## Primary producer: special same-map infinity/braid relation
 
+Owner: controller (`main`).
+Status (controller, 17 Sep 23:47): prove the exact action of the normal closure of all non-selected branch meridians and feed it into the infinity/braid frontier; in progress.
+
 The first unsaturated layer is now the **specific topology/algebraic geometry of the complete branch divisor arising from the same Keller normalization**.
 
 The selected cubic and every forced additional component are not arbitrary plane curves. They come with:
