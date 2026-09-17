@@ -1,41 +1,112 @@
 metadata:
-  version: r23-ingest-20260917
+  version: r23-terminal-synthesis-20260917
   supplements: docs/proof-graph.yaml
   rule: review_scope_overrides_older_frontier_prose
   repository_status: OPEN
   terminal_success: false
   review: research/r23-frontier/00-branch-ingest-review.md
+  synthesis: research/r23-frontier/01-terminal-synthesis-and-divisibility.md
   full_gate: NOT_RUN
+  primary_frontier: R23_FIRST_INHOMOGENEOUS_ROW_AFTER_P1_ZERO
+
 nodes:
 - id: R23_ALL_LIVE_BRANCH_RECONCILIATION
   status: INDEPENDENT-PASS
-  statement: All five live worker heads were audited, including referee checkpoint 19; sustained unique mathematical deltas are integrated without stale PLAN replacement.
-  boundary: Ref enumeration is a pinned observation, not a claim that future remote advances were audited.
+  statement: All five live worker heads were audited and every worker head is contained in main; sustained unique mathematical deltas were integrated without stale PLAN replacement.
+  boundary: Branch enumeration is a pinned observation; future remote advances require a new audit.
+
 - id: R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
   status: INDEPENDENT-PASS
   depends_on: [R22_SPLIT_CLUSTER_FINITE_LIMIT]
-  statement: The source shear (X+Y,Y) supplies Chau's monic degree frame, and factoring through normalization preserves coordinate degrees as positive multiples of (r,s). At a simple nonzero root, the target orbit has degree r and all r source branches have tau-index one.
+  statement: The source shear (X+Y,Y) supplies Chau's monic degree frame, and factoring through normalization preserves coordinate degrees as positive multiples of (r,s). At a simple nonzero root, the target orbit has degree r and all r source branches have source index one.
   boundary: Imported Chau theorem plus an explicit adapter; this does not exclude target monodromy.
+
 - id: R22_COUPLED_R2_LOCAL_OBSTRUCTION
   status: INDEPENDENT-PASS
   statement: In the B-A=1 oblique (2,3) homogeneous-row sector, p1 has double vanishing at every simple nonzero root of C.
-  proof_repairs: Retain the d=1 row-1 kernel, and use the local cluster-trace proof of the Liouville relation on the p1(alpha)=0 stratum.
+  proof_repairs: Retain the delta=1 row-1 kernel, and use the local cluster-trace proof on the p1(alpha)=0 stratum.
   boundary: No repeated-root or arbitrary-exponent propagation is inferred.
-  files: [research/r22-coupled-repair/01-coupled-row2-verdict.md, research/r23-frontier/00-branch-ingest-review.md]
-  checker: research/r23-frontier/check_ingest.py
+  files:
+  - research/r22-coupled-repair/01-coupled-row2-verdict.md
+  - research/r23-frontier/00-branch-ingest-review.md
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
 - id: R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED
   status: INDEPENDENT-PASS
-  statement: For arbitrary u,v,r,s, the leading index of a nonzero scalar-Faber/native-rectangle intersection member satisfies m<=s*min(u,v) or ((u+v)/gcd(u,v)) divides m; the resulting filtered dimension bound is c+1+s*(u+v)/h-floor(c/h).
-  boundary: Associated-graded leading-index statement only. Individual forbidden coordinates in a full sum are not proved zero.
-  files: [research/r22-low-faber-support/01-associated-graded-support.md, research/r23-frontier/00-branch-ingest-review.md]
+  statement: For arbitrary positive u,v,r,s, the leading index of a nonzero scalar-Faber/native-rectangle intersection member satisfies m<=s*min(u,v) or ((u+v)/gcd(u,v)) divides m; the filtered dimension bound is c+1+s*gcd(u,v)-floor(c/h).
+  boundary: Associated-graded leading-index statement only. Individual forbidden coordinates in a full Faber expansion are not proved zero.
+  files:
+  - research/r22-low-faber-support/01-associated-graded-support.md
+  - research/r23-frontier/00-branch-ingest-review.md
+
+- id: R23_FABER_SUPPORT_ONLY_ERASURE_CONTROL
+  status: NEGATIVE-CONTROL
+  depends_on: [R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED]
+  statement: At (u,v,r,s)=(1,15,2,3), an exact scalar combination Phi_48(P)+(768 a^2/77) Phi_4(P) has literal native Q-rectangle support with a nonzero forbidden low coefficient c4; hence support plus scalarity alone does not imply coordinatewise erasure.
+  boundary: The control is not Keller; it refutes only the support-only inference.
+  files:
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
+- id: R23_FABER_HIGH_DEGREE_VANISHING_BAND
+  status: AUTHOR-PROOF
+  depends_on: [R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED]
+  statement: For a scalar Faber/native-rectangle combination, if s*max(u,v)<=m<=s*(u+v) and h=(u+v)/gcd(u,v) does not divide m, then the actual Faber coefficient c_m vanishes.
+  result: This is genuine coordinatewise elimination, but only in the high-degree band where higher integral modes have no outside-support forcing.
+  boundary: Below the band the full inhomogeneous triangular support equation must be retained.
+  files:
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
+- id: R23_TORIC_RESIDUE_CLUSTER_TRACE
+  status: AUTHOR-PROOF
+  statement: In the primitive (1,2) toric chart x=t z, y=t^-2 z^-1, x dy=-2t^-2 dt-t^-1 dz/z. Polynomial Keller exactness gives zero individual branch residues, and the local cluster trace is sum Res(x dy)=Res_alpha p1/(z C^r) dz.
+  result: This repairs the transverse residue adapter and supplies a relation valid on the p1(alpha)=0 stratum.
+  boundary: Local nonzero-root statement; no assertion at the toric zero root.
+  files:
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
+- id: R23_SIMPLE_CLUSTER_P1_DIVISIBILITY
+  status: AUTHOR-PROOF
+  depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE, R23_TORIC_RESIDUE_CLUSTER_TRACE]
+  statement: Under literal RNS hypotheses with primitive normal (1,2), v>u>0 and a simple nonzero root alpha of C, ord_alpha p_j >= max(0,r-floor(j/2)) for 1<=j<2r; in particular ord_alpha p1>=r.
+  result: For a maximal-span squarefree face, even u forces p1=0 identically; odd u leaves p1=C^r z^-k T with k=floor((r-1)/2) and deg T<=k.
+  boundary: Repeated roots, zero root, shorter faces and other primitive slopes are not covered by the strongest global consequence. No later-row vanishing or legal descent follows yet.
+  files:
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
+- id: R23_TARGET_ELIMINANT_POLYNOMIALITY
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE]
+  statement: For mu=1 the minimal polynomial M_p(T)=T^r+b1(p)T^(r-1)+...+br(p) has b_k in C[p] and deg b_k<=floor(k*s/r).
+  result: These bounds are compatible with the Kummer polynomial T^r-beta^r p^s and therefore do not close target monodromy.
+  boundary: Consumer only; target-polynomiality by itself is no longer a producer target.
+
 - id: R23_TARGET_MONODROMY_POLYNOMIAL_EXCLUSION
   status: OPEN
-  depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE, R22_COUPLED_R2_LOCAL_OBSTRUCTION, R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED]
-  statement: Exclude the degree-r target orbit using simultaneous original-plane polynomiality, or realize an exact polynomial counterexample.
-  first_unsupported_implication: The reviewed local vanishing and filtered support statements do not imply a smaller target field or a legal decreasing polynomial move.
+  depends_on:
+  - R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
+  - R23_SIMPLE_CLUSTER_P1_DIVISIBILITY
+  - R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED
+  statement: Exclude the degree-r target orbit using simultaneous original-plane polynomiality and the nonzero Keller equations, or realize an exact polynomial counterexample.
+  first_unsupported_implication: Native polynomial support plus scalar-Faber equations plus first-row divisibility plus J(P,Q)=kappa!=0 does not yet imply a smaller target field or a legal decreasing polynomial move.
+
+- id: R23_FIRST_INHOMOGENEOUS_ROW_AFTER_P1_ZERO
+  status: OPEN
+  depends_on:
+  - R23_SIMPLE_CLUSTER_P1_DIVISIBILITY
+  - R23_FABER_HIGH_DEGREE_VANISHING_BAND
+  - R23_TARGET_MONODROMY_POLYNOMIAL_EXCLUSION
+  statement: In the maximal-span squarefree primitive-(1,2), even-u, mu=1 sector where p1=0, compute the first genuinely inhomogeneous coupled RNS row together with the scalar/native-support system.
+  success_condition: Force a new root-divisibility gain, kill a branch-distinguishing mode using Keller equations, reduce target field degree, produce a legal decreasing polynomial move, or construct an exact polynomial survivor.
+  stop_condition: If the row reproduces only half-divisibility, associated-graded support, or an equivalent necessary identity with no survivor shrinkage, do not continue accumulating rows.
+  files:
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
 blocked_inferences:
-- Original transverse Liouville formula may not be applied on p1(alpha)=0 without the R23 trace repair.
-- The homogeneous row-1 residual is not always zero; d=1 permits a C^2 mode.
+- The original transverse Liouville formula may not be applied on p1(alpha)=0 without the cluster-trace repair.
+- The homogeneous row-1 residual is not always zero; delta=1 permits a C^2 mode.
 - Associated-graded forbidden indices are not automatically zero coordinates of a full Faber expansion.
-- Failure of one candidate bidegree bound does not prove absence of every sharper native-support restriction.
-- Finite target limits, source index one, and Chau divisibility do not exclude the Kummer target orbit.
+- The exact support-only Faber countercontrol shows that lower homogeneous pieces of higher modes can force a nonzero forbidden low coefficient.
+- Polynomiality and degree bounds for the target eliminant do not exclude the Kummer orbit.
+- First-row divisibility, including p1=0 in the strongest squarefree even-u sector, does not by itself collapse the target orbit.
+- Finite target limits, source index one, and Chau divisibility do not exclude target monodromy.
+- A zero-Jacobian simultaneous-polynomial common-power control and nonpolynomial rational Keller Kummer controls must both be survived by any terminal mechanism.
