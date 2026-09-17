@@ -4,15 +4,15 @@
 
 ## Direct-main reconciliation checkpoint
 
-Rechecked against the live GitHub refs on 17 September 2026 with `main` at `fefaff955e5546d8a0250c38213efaf1ef29df93`. Every remaining worker head is already an ancestor of `main`; there is no unmerged worker commit to consume and no redundant merge commit should be manufactured:
+Rechecked against every live GitHub ref immediately before this update with `main` at `048d7ae4510e5cffbd5c9009ab3ca20103a4360d`. Every remaining worker head is a strict ancestor of `main` with `ahead_by=0`; there is no mathematical delta left to merge and no redundant merge commit should be manufactured:
 
-- `worker/r16-c0-terminal-referee-20260916` — `bd51012164073da43622d562796cf91ae9506ddb`;
-- `worker/r22-coupled-repair-luna-20260917` — `4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b`;
-- `worker/r22-low-digits-luna-20260917` — `961d55701526920d4316a4fbd4688de90e4dd375`;
-- `worker/r22-split-cluster-sol-20260917` — `c209b79407654e58c3c1cdae44de76f63ab55626`;
-- `worker/r22-zero-root-sol-20260917` — `e40decb0f37822121254073da448972c53ad28c6`.
+- `worker/r16-c0-terminal-referee-20260916` — `bd51012164073da43622d562796cf91ae9506ddb`, 37 commits behind;
+- `worker/r22-coupled-repair-luna-20260917` — `4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b`, 31 commits behind;
+- `worker/r22-low-digits-luna-20260917` — `961d55701526920d4316a4fbd4688de90e4dd375`, 25 commits behind;
+- `worker/r22-split-cluster-sol-20260917` — `c209b79407654e58c3c1cdae44de76f63ab55626`, 29 commits behind;
+- `worker/r22-zero-root-sol-20260917` — `e40decb0f37822121254073da448972c53ad28c6`, 36 commits behind.
 
-The canonical next producer remains `R23_GLOBAL_COMMON_ROOT_PREFIX`; branch ingestion is not the frontier anymore.
+Branch ingestion is no longer the frontier. The canonical next producer is `R23_GLOBAL_COMMON_ROOT_PREFIX`, followed immediately by `R23_TERMINAL_NEWTON_TRANSVERSE` if the globalization succeeds.
 
 ## Terminal contract
 
@@ -114,7 +114,7 @@ In the strongest even-`u` sector `p1=0`. The exact toric recurrence gives:
 
 ```text
 q1=0,
-q2=(s/r) beta C^(s-r) p2.
+q2=(s/r) beta C^(s-r)p2.
 ```
 
 Locally write `p2=C^(r-1)h`. At row 4 the nonlinear `(2,2)` forcing has the exact particular solution
@@ -225,6 +225,10 @@ Then extend in order to odd `u`, shorter squarefree `(1,2)` faces, repeated nonz
 ### 5. Counterexample symmetry
 
 At every consistent terminal Newton system solve constructively as well as obstructively. A candidate counts only if `P,Q in C[x,y]`, `J(P,Q)=kappa!=0` exactly, and noninvertibility has an independent certificate.
+
+## Immediate frontier-model target
+
+Do not start another branch-audit or broad RNS scan. The next frontier run should first hostile-review the three load-bearing AUTHOR-PROOF nodes `R23_SIMPLE_CLUSTER_P1_DIVISIBILITY`, `R23_PREPARAMETER_NONSPLITTING`, and `R23_LOW_ROWS_COMMON_ROOT_PREFIX`, then attack `R23_GLOBAL_COMMON_ROOT_PREFIX` directly on `main`. If that globalization succeeds, continue immediately to `R23_TERMINAL_NEWTON_TRANSVERSE` in the same run. Stop and report OPEN if the calculation only reconstructs another common-power/approximate-root identity without original-ring divisibility, a legal decreasing move, target-degree drop, or exact polynomial counterexample.
 
 ## Parked routes
 
