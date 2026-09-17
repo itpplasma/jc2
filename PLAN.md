@@ -2,6 +2,8 @@
 
 17 September 2026. **OPEN.** Work directly on `main`. No polynomial inverse or genuine polynomial Keller counterexample has been obtained.
 
+Status (controller, 17 Sep 23:01): test the Chau/projective node-meeting producer against an exact target-side control and the full conductor budget; finish this run.
+
 ## Terminal contract
 
 For arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, either produce all four polynomial inverse identities or an exact characteristic-zero polynomial Keller counterexample with a rigorous noninvertibility certificate.
