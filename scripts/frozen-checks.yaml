@@ -1,3 +1,20 @@
+R17_RNS_MATE_MODULES:
+  cap_seconds: 180
+  command:
+  - python3 research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py --runs research/r17-rns-terminal-solver-20260917/results/cluster
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/r17-rns-terminal-solver-20260917/03-symbolic-mate-experiments.md: 55ca1c3fde7a9be2d80507539a49cf124c4cdc61792f2c18244d23bcaf3fbd1b
+    research/r17-rns-terminal-solver-20260917/04-cluster-certificates.md: f2e5697cd3ae0a892303a67bed82260c070b74cc8cccad952b74eeb71929663a
+    research/r17-rns-terminal-solver-20260917/results/mate-census.json: 9ee849e6b87d106c84da5ac55e91a4def387466cff0792f208d81f314e57f974
+    research/r17-rns-terminal-solver-20260917/results/mate-certificates.json: ca12f39f87c4a4dfa9762117c018720d93d19df1dec15032b9fe1c13473c47a3
+    research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py: 1f507406f72454eac3cc3e896727a46be9c7637019189035ffd5c17476493444
+    research/r17-rns-terminal-solver-20260917/scripts/mate_module.py: d9bba80ee4752d29691126dc47d66eb18e3b4321620383f0e557b7110cee7cbc
+  provenance: gate-run
+  result: PASS
+  seconds: 2.0
 R17_RNS_NATIVE_REPLAY:
   cap_seconds: 180
   command:

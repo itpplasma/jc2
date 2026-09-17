@@ -265,13 +265,17 @@ nodes:
   checker: research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py
 
 - id: R17_RNS_MATE_MODULES
-  status: OPEN
-  statement: Seek polynomial left-kernel certificates over Q[c] for six three-lower-term P families and the complete prescribed Q rectangle.
-  boundary: No matrix rank or solution is inferred from generic c. Polynomial parameter strata remain until an exact all-c identity is verified.
+  status: EXACT-COMPUTATION-SCOPED
+  statement: Six three-lower-term P families have polynomial left-kernel certificates over Q[c], each independently verified against the complete prescribed Q rectangle and valid for every complex c.
+  boundary: These finite support families do not cover arbitrary RNS coefficients or integer parameters. The field is characteristic zero and no rank-drop value is divided out.
   files:
   - research/r17-rns-terminal-solver-20260917/03-symbolic-mate-experiments.md
+  - research/r17-rns-terminal-solver-20260917/04-cluster-certificates.md
   - research/r17-rns-terminal-solver-20260917/scripts/mate_module.py
+  - research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py
   - research/r17-rns-terminal-solver-20260917/results/mate-census.json
+  - research/r17-rns-terminal-solver-20260917/results/mate-certificates.json
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py
 
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
