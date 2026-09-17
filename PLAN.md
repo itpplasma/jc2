@@ -129,16 +129,14 @@ proof method and look for a theorem about that normal form.
 
 **Arbitrary-rank last row** (`ARBITRARY_DEGREE_LAST_ROW`). Generalize the
 rank<=3 original-field connection, trace-dual denominator removal and
-highest-`p` termination to arbitrary rank, or find a legal source move that
-strictly decreases a complexity. Obstacles: repeated branch clusters, trace-dual
-pole bounds, more highest-`p` channels, `deg_y` not coordinate invariant. R17
-adds the original-fibre determinant identities, the MC family theorem and a
-falsifier of the criticality extension. Missing: polynomiality does not force
-the index to be a unit.
+highest-`p` termination to arbitrary rank. R17 adds the original-fibre
+determinant identities, the MC family theorem and a falsifier of the
+criticality extension. Missing: polynomiality does not force the index to be a
+unit - which is degree one again, so fund this as a sector-theorem factory.
 
-**Poisson / Danielewski counterexample search** (`POISSON_BRACKET_ONE`). For
-even `n`, `B_n=C[q,w,r]/(q^n r-w(w-1))` with an exact decoder: `{F,G}=1` gives
-native polynomial `P,Q`, `J=1`, collision `(1,0)!=(-1,-2)`.
+**Poisson / Danielewski search** (`POISSON_BRACKET_ONE`). For even `n`,
+`B_n=C[q,w,r]/(q^n r-w(w-1))` with a decoder: `{F,G}=1` gives `J=1` and a
+collision.
 Excluded so far, without mate-degree bounds where stated: fixed `q/r`, one-
 sided weights, weighted-homogeneous coordinates, broad and monomial affine `r`,
 separated-potential and shear families, `F=a r^m+q^k`, every LND Hamiltonian
@@ -149,64 +147,65 @@ None found. Keep bounded. Full list: `docs/route-ledger.md`.
 **Original-source residue and boundary** (`P1_*`, `P2_*`): interpretation only;
 scope and counterfamilies in `docs/route-ledger.md`.
 
-**U4 weighted Jung** forces `gcd(a,c)>1` on `B_2` but is circular with the
-Poisson lane; **D1**'s local implication is false.
+**U4 weighted Jung** is circular with the Poisson lane; **D1**'s local implication is false.
 
-**Legacy H9/H10.** Not false, a fallback; contact-only, finite-row,
-scalar-different, automatic-descent and finite-jet arguments are all refuted as
-standalone closers. No reopening without a new producer.
+**Legacy H9/H10.** A fallback; contact-only, finite-row, scalar-different,
+automatic-descent and finite-jet arguments are refuted as standalone closers.
 
 ## Review status
 
-R14-C0, R15-C0 and R16-C0 are the independent referee waves; each label holds
-only at the scope it names, and a referee pass never promotes the author's
-claim beyond it. R16-C0 checkpoints 10-12 passed the R17 all-row identity,
-constant-row classifier, two-edge short edge, half-divisibility, shared signed
-face, normal-cofactor rigidity, lower-critical curve (with its identity-map
-negative control) and conductor identities. The strongest late U1/U2 results
-have never had hostile review and remain AUTHOR-PROOF. Every review is a model
-review; no human referee has read this material.
+R14-C0, R15-C0 and R16-C0 are the referee waves; a label holds only at the
+scope it names. Checkpoints 10-13 passed the R17 all-row identity, constant-row
+classifier, two-edge short edge, half-divisibility, shared signed face,
+normal-cofactor rigidity, lower-critical curve, conductor identities and the
+slope-one closure. The late U1/U2 results have never had hostile review. Every
+review here is a model review; no human referee has read this material.
 
 ## Exact next work
 
 Owner: chris (controller).
-Status (chris, 17 Sep 20:10): literature ingested - 32 imported statements with
-citations and formalization-ready translations; slope-one RNS sector closed and
-independently passed; branches merged and retired except the two still moving.
+Status (chris, 17 Sep 21:00): literature ingested and cited, slope-one sector
+closed, orphaned gate entries retired, worktrees and dead branches removed; the
+ranking below is rewritten to match what the reading actually established.
 
-1. **Use the free hypothesis** (`R18_KALIMAN_IRREDUCIBLE_FIBRES`). Kaliman 1993:
-   the Weak Jacobian Conjecture, with every fibre of `P` irreducible, implies
-   JC2 - so `P-c` may be assumed prime for every `c`. No node has ever used it,
-   and it is exactly the hypothesis fibre-wise arguments need: the
-   escaping-branch construction and the whole nonproper-set route. Hazard,
-   recorded as a blocked inference: the reduction composes with a target
-   automorphism and changes degrees, so it may not be held together with the
-   RNS normalization or degree minimality without a proved bridge. Settling
-   that bridge is the first task.
-2. **Approximate-root packet** (`docs/critical-review-20260917.md` section 4).
-   With `D=delta_r(P)`, `R=P-D^r`, `S=Q-beta D^s` the remainders are genuine
-   polynomials, the support wedge is automatic, and `J(R,S)=kappa mod D^(r-1)`
-   while R17 rigidity forbids `J(R,S)=kappa` - a two-sided squeeze on
-   `deg R+deg S` in the original ring. The first obligation is discharged by
-   the approximate root's definition, and the G-adic expansion reduces the
-   second to one finite question: **does the Jacobian condition force
-   `E_{s-1}=0`?** Both standing falsifiers fail this ansatz structurally.
-3. **Non-proper value set, now with imported structure** (`R19_*`). JC2 for a
-   Keller pair is equivalent to `A_f = empty` (Chau); `A_f` is uniruled of
-   bounded degree (Jelonek); every component is parameterized with coordinate
-   degrees `(m r, m s)` and `A_f` has one point at infinity (Chau 2004). From
-   that: **no component of `A_f` is a graph**, so the R17 first-face exclusion
-   follows without any simple-root hypothesis, and a repeated face of
-   multiplicity `k` requires `r | k`. First gap: construct the limit curve at a
-   repeated face and compute its parameterization degrees.
-4. **Stop CAS enumeration.** Its parameter region is excluded by item 1 and its
-   duals carry no support-independent certificate. Keep the corpus as an oracle
-   for proposed all-support identities only.
-5. **Re-scope or close one of U4 / Poisson.** U4's own conclusion is that
-   universal JD on `B_2` is equivalent to the absence of bracket-one pairs,
-   which is what the Poisson lane is trying to decide. They are circular.
-6. **Last row continues as a sector-theorem factory**, aimed at a paper, not as
-   a closer. Conductor stays an interface. Do not reopen generic H9/H10.
+Ranked. Items 1 and 2 are single finite questions; do them first.
+
+1. **Does the Jacobian condition force `E_{s-1}=0`?** In the approximate-root
+   frame `D=delta_r(P)`, Abhyankar-Moh's G-adic expansion gives a unique
+   `Q = sum_{i<=s} E_i D^i` with `deg_y E_i < v` and `E_s = beta` constant. So
+   the pair is a finite list - `D`, monic of `y`-degree `v`, plus `s`
+   coefficients below that degree - all in the original ring. `E_{s-1}=0` is
+   the last step between this frame and a genuine descent, and it is the single
+   most actionable item on the board. `R19_APPROXIMATE_ROOT_FRAME`.
+2. **Kill the `A<B` coefficient.** The residue identity gives
+   `Res(x dy) = -B[tau^{B-A}]X` and `Res_gamma(x dy)=0` on every branch, which
+   closed slope one outright. For `A<B` it forces `[tau^{B-A}]X` to vanish; the
+   first signed face does not determine that coefficient, the native rows
+   beyond it should. `R17_RESIDUE_METHOD_BOUNDARY`.
+3. **Compute the two axis branches.** Chau 1999 Theorem A needs at least two
+   branches at infinity of `{P=0}` carrying `Q -> infinity`, and the monomial
+   leading form gives exactly the two axis directions - Abhyankar and
+   Makar-Limanov independently cap it at two. Decide from the edge towers
+   whether both really carry a `Q`-pole. `R19_FIBRE_AT_INFINITY`.
+4. **Use the multiplicity condition.** Chau 2004 forces a component of `A_f` to
+   have parameterization degrees `(m r, m s)`, so a limit curve from a face of
+   multiplicity `k` needs `r | k`. Construct that limit curve at a repeated
+   face - the named first gap - and every face multiplicity not divisible by
+   `r` dies. `R19_DEGREE_RATIO_OBSTRUCTION`.
+5. **Settle the Kaliman bridge.** Every fibre of `P` may be assumed irreducible,
+   for free, but the reduction changes degrees and so is not yet compatible
+   with the RNS normalization. Prove the bridge or bound what it costs.
+   `R18_KALIMAN_IRREDUCIBLE_FIBRES`.
+6. **Standing.** Conductor stays an interface. The CAS corpus is an oracle for
+   proposed all-support identities, never a discovery lane - its parameter
+   region is excluded. One bounded counterexample lane in the surviving Poisson
+   and RNS classes. Do not reopen generic H9/H10. Do not add edge or row
+   identities: two falsifiers already refute edge-only and row-only closure.
+
+Before starting any item, read `docs/route-ledger.md` section 2 and the graph's
+`blocked_inferences`; before citing any published statement, check it against
+`docs/literature-statements.yaml`, where Lang's equivalence records that this
+target is not a sub-problem of JC2 but one of its equivalent forms.
 
 ## Promotion policy
 
@@ -224,7 +223,8 @@ it computes.
 `r16-c0-terminal-referee`, `r17-rns-cas-union`. Branches idle beyond their
 chunk are deleted after merge; the merged heads are in the git log, not here.
 
-`python3 scripts/gate.py` exits 0 with nine frozen PASS entries and rebuilds the
-proof map. The pre-R14 frozen entries are orphaned: the consolidations dropped
-the checker references from the graph, so anything not re-attached is ungated.
-Re-attach or retire them in a separate chunk.
+`python3 scripts/gate.py` exits 0 with fourteen frozen PASS entries, runs the
+structural drift check and rebuilds the proof map. The 116 orphaned pre-R14
+entries were digest-verified and retired on 17 September; two of them had
+drifted and are named in `docs/route-ledger.md` section 4b. No stale worktrees
+remain.

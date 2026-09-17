@@ -127,6 +127,26 @@ before proposing a mechanism. The names are:
 `U4_exact_root_differential_implies_genus_zero`,
 `U4_arbitrary_divisorial_common_powers_imply_JD`.
 
+## 4b. Retired gate entries, 17 September 2026
+
+The 116 pre-R14 `direct-*` and `r7-*` frozen entries belonged to the corner-machine
+and H9/H10 era. No node of the current graph claimed them, so the gate never ran
+them: they were configuration that certified nothing. They are retired from
+`scripts/frozen-checks.yaml`.
+
+Before retiring, every recorded digest was re-verified against the working tree.
+**113 entries were byte-identical** to their frozen state, so their recorded PASS
+still described the files on disk. **Two entries had drifted** and their recorded
+PASS no longer applied to the current files:
+
+    r7-jc2-universal-bridge-author-proofs   docs/jc2-universal-bridge.yaml
+    r7-resj-structure-lanes-author-proofs   check_r7_resj_generator_minors.py
+                                            check_r7_resj_hilbert_betti.py
+
+The checker scripts and their notes stay in `research/general-pq-carry-20260911/`
+as evidence. Reopening the legacy route means rerunning them, and the retired
+entries with their exact commands remain recoverable from git history.
+
 ## 5. Where the long history lives
 
 Archived dashboards, in order, are in `docs/history/` (`PLAN-before-*.md`);

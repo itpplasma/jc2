@@ -33,27 +33,21 @@ Archived dashboards in `docs/history/` and the handoff/obstruction records in
   "Commits and gates" runs there (`python3 scripts/gate.py`, with
   `--freeze` for the chunk's finished entries) and the result is pushed.
   External workers deliver on `worker/<slug>-<model>-<date>` branches
-  (never to `main` or `max`); the controller reviews (reviewer != author)
+  (never to `main`); the controller reviews (reviewer != author)
   and merges them into `main` at the reviewed scope, with a graph node,
   a gate entry and a PLAN line; live worker branches are merged, not
   cherry-picked, and stay open while their worker continues. Status
   commits (below) go to `main` without the gates.
-- `max` (Maximilian): the Lean track ("Formalization" in `PLAN.md`) in
-  `itpplasma/jc2-formal` (its own `main`), and paper fixes found during
-  formalization pushed here on `max` for the controller to merge into
-  `main`. `max` is merged from `main` at every integration. Both lanes
-  may work every live item of the `PLAN.md` frontier sections under the
-  working method below.
-- Default ownership, by what an item needs. The controller (`main`) owns every run that
-  is compute heavy or needs computer algebra beyond Python (msolve,
-  Singular, Macaulay2, Sage) and every blocker step that needs no run
-  data or only such non-Python run data. `max` owns the Python-only
-  packages first, the Lean track continuously
-  alongside T10 (a lemma is formalized as soon as it is frozen, PROVED
-  HERE and on the milestone path; open lemmas enter as explicit
-  hypotheses, never as `sorry`), then the blocker steps that consume its own runs, and
-  takes the heavy computer-algebra runs last, only when everything
-  else is finished. `PLAN.md` tags every live item with its owner and its priority.
+- Formalization is dormant. The Lean development lives in
+  `itpplasma/jc2-formal` on its own `main`; nothing here is ready for it,
+  because Gate F admits a statement only after it is PROVED HERE, reviewed
+  on paper and shown load-bearing. A lemma enters Lean as an explicit
+  hypothesis with its citation, never as `sorry`. When the lane restarts,
+  paper fixes found in Lean come back here under the chunk protocol on a
+  `worker/` branch like any other work.
+- Default ownership: the controller owns every compute-heavy run, everything
+  needing computer algebra beyond Python (msolve, Singular, Macaulay2, Sage),
+  and every blocker step. `PLAN.md` tags every live item with its owner.
 - Parallel agents are desired. Each lane runs several bounded agents at
   once on independent items (one worktree per agent, one commit per
   item, exact checkers); the order in PLAN.md is a priority list, not
@@ -63,8 +57,7 @@ Archived dashboards in `docs/history/` and the handoff/obstruction records in
 - Look before you start. At the start of every session and before every
   item: `git fetch --all --prune`, read the Status lines of PLAN.md on
   `origin/main`, then read what is going on in the other branches:
-  `git log --oneline origin/main..origin/max`, every
-  `origin/worker/*` and `origin/feature/*` branch, and the diff of
+  every `origin/worker/*` branch, and the diff of
   PLAN.md and the proof graph between them. An item whose tag names the other
   lane, or that the other branch is visibly working on (commits, notes,
   checkers in flight), is not started; a handoff line is written
@@ -118,15 +111,13 @@ Archived dashboards in `docs/history/` and the handoff/obstruction records in
   paper sources, the module list (`B16/README.md`), the model and
   escalation rules (a Codex Sol coordinator, parallel Luna workers, Sol
   then Astra on blockers) and the rule that paper fixes found in Lean go
-  to the `max` branch here under the chunk protocol; `Challenge.lean` is
-  never touched. Gate F: a statement is formalized only after it is PROVED HERE
+  back here under the chunk protocol; `Challenge.lean` is never touched. Gate F: a statement is formalized only after it is PROVED HERE
   and reviewed on paper in this repository and shown to be load-bearing
   for the producer; the paper is upstream, Lean follows and never
   changes the mathematics (a missing hypothesis found in Lean is
   repaired in the note first); reusable, non-proof-specific lemmas go to
   `itpplasma/algebraic-analysis` (`main` only, no side branches kept)
-  and are consumed pinned. Owner: `max` for F-A to F-C, `chris` from
-  F-D on.
+  and are consumed pinned.
 - Model policy: no autonomous frontier-model research lanes on the
   blockers (no `research/*` branches, no unsupervised agent loops that
   write proofs). A blocker is worked by a person with agents under the
@@ -214,7 +205,7 @@ Preserve exact algebraic scope:
 Hostile controls every argument must survive; `docs/route-ledger.md` section 3
 carries the complete current list, including the R17 falsifiers, and is updated
 whenever a control is added: the completion control
-f+alpha*w (everything except descent), max's finite-row family (violates
+f+alpha*w (everything except descent), the finite-row family (violates
 the leading form), the (32,48) near-Keller control (fails J_11=0), the
 extreme-row control (fails row 2), the Jacobian-zero composition
 controls, the automorphisms P=x+y^n, Q=y+P^k, and the Abhyankar
