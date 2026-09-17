@@ -236,6 +236,14 @@ nodes:
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/04-universal-existence.md
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/06-proof-or-falsifier.md
 
+- id: R17_RNS_NATIVE_COEFFICIENT_ATTACK
+  status: OPEN
+  statement: Attack the complete RNS equation with native coefficient rows, axis recurrences, primitive resonance kernels and exact fixed-P mate certificates.
+  boundary: No universal no-solution theorem or actual polynomial Keller counterexample is supplied at startup. The integrated U5/C0 reduction is consumed at its recorded scope.
+  files:
+  - research/r17-rns-terminal-solver-20260917/00-working-packet.md
+  - research/r17-rns-terminal-solver-20260917/scripts/rns_system.py
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.

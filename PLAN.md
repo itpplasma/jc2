@@ -112,6 +112,9 @@ The complete marked H6/U1 -> H9 -> H10 route remains an available fallback and i
 Owner: chris (controller), review and integration of returned worker packets.
 Status (chris, 17 Sep 07:38): audit the U5/C0 RNS reduction, replay its exact controls, and prepare the complete coefficient-system packet and ranked terminal strategy; expected end: after independent coefficient checks and the preparation gate.
 
+Owner: R17-RNS, `worker/r17-rns-terminal-solver-20260917`.
+Status (R17-RNS, 17 Sep 08:00): attack the complete rectangular equation by axis recurrences, resonance projections and finite polynomial mate obstructions; expected end: after exact certificates and a scoped terminal verdict. The live Astra synthesis worker owns its corner-adapted Laurent-integration attack; this lane uses native coefficient rows and explicit left-kernel certificates.
+
 1. Attack RNS under its literal rectangular support for arbitrary `u,v,r,s`: exact Newton/initial-form recurrence and quotient-ring analysis.
 2. Run minimal RNS exact systems, especially `(1,2;2,3)`, only to discover an identity or a liftable characteristic-zero component; verify every candidate in the original plane.
 3. Continue the arbitrary-rank last-row route in parallel, using RNS as the preferred degree-divisibility handoff rather than reopening generic H9/H10 saturation.
