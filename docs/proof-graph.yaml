@@ -815,6 +815,20 @@ nodes:
   - research/r21-reverse-af/check_reverse.py
   checker: research/r21-reverse-af/check_reverse.py
 
+- id: R21_LOW_DIGITS_REPLAY
+  status: EXACT-COMPUTATION-SCOPED
+  depends_on: [R20_CANONICAL_DADIC_ALLRANK]
+  statement: "The current low canonical digit checker replays 86 exact finite assertions: direct Jacobian differentiation and an independent sparse convolution agree, Euclidean D-adic extraction agrees with the closed and all-index formulas, and the resonant/nonresonant support controls pass."
+  result: "PASS. The prior checkpoint artifact's FAIL is stale and inconsistent: its only failed assertion is the r=1 vacuity control P=D, P-D=0, which is true and is recorded as PASS by the current checker."
+  boundary: "Finite regression and provenance repair only; the low-digit system and unrestricted RNS remain OPEN."
+  files:
+  - research/r21-low-digits/00-low-digits.md
+  - research/r21-low-digits/01-support-restrictions.md
+  - research/r21-low-digits/02-verdict.md
+  - research/r21-low-digits/check_low_digits.py
+  - research/r21-low-digits/replay-provenance.json
+  checker: research/r21-low-digits/check_low_digits.py
+
 - id: R21_FABER_SUBSUMES_CARRY
   status: AUTHOR-PROOF
   depends_on: [R20_FABER_SCALARITY, R20_CARRY_SAFE_CHANNEL]
@@ -825,6 +839,22 @@ nodes:
   - research/r21-faber-tension/01-resolution.md
   - research/r21-faber-tension/check_tension.py
   checker: research/r21-faber-tension/check_tension.py
+
+- id: R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED
+  status: EXACT-COMPUTATION-SCOPED
+  depends_on: [R20_FABER_SCALARITY]
+  statement: "For the scalar Faber mode Phi_m(P) at an RNS corner with g=u+v, the highest total-degree form is sum_j binom(u*m/g,j) X^j Y^(m-j). In native coordinates its support fits the rectangle only when m<=min(su,sv) or (g/gcd(u,v)) divides m. Consequently every nonintegral mode with m>min(su,sv) has zero scalar coefficient in the associated-graded scalar-Faber/native-support intersection, for the enumerated g=16 splits at (r,s)=(2,3) and (3,5)."
+  result: "Exact direct-Faber replay and an independent Fraction oracle pass. The first-layer surviving counts are 7--24 of 49 modes for (2,3), and 11--39 of 81 modes for (3,5), depending on the ordered unequal split."
+  boundary: "This is an associated-graded upper bound only. Lower homogeneous support equations, the low canonical digits, and unrestricted RNS remain open; no scalar mode surviving this layer is a Keller mate."
+  files:
+  - research/r22-low-faber-support/00-working-packet.md
+  - research/r22-low-faber-support/01-associated-graded-support.md
+  - research/r22-low-faber-support/02-verdict.md
+  - research/r22-low-faber-support/check_scalar_faber_support.py
+  - research/r22-low-faber-support/oracle_scalar_faber_support.py
+  - research/r22-low-faber-support/results.json
+  - research/r22-low-faber-support/oracle-results.json
+  checker: research/r22-low-faber-support/check_scalar_faber_support.py
 
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS

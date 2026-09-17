@@ -505,6 +505,22 @@ R21_FABER_SUBSUMES_CARRY:
   provenance: gate-run
   result: PASS
   seconds: 0.64
+R21_LOW_DIGITS_REPLAY:
+  cap_seconds: 600
+  command:
+  - python3 research/r21-low-digits/check_low_digits.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/r21-low-digits/00-low-digits.md: bb66e6e7622b3a6f61a031c9feef42ec3f950bdd74708ca0a661630986ae9064
+    research/r21-low-digits/01-support-restrictions.md: ec7a4be0264c4ac52796b6b051c67fd8eb4de576e888a029a080a569bab93767
+    research/r21-low-digits/02-verdict.md: c337f53d7b8cb91b366b4418a85eda21d403853876e27af9fa1dde005b923f52
+    research/r21-low-digits/check_low_digits.py: 5492f3a6848b5b116e438bf0c022c8619c8758bb0a25049417cce98437ae3e5d
+    research/r21-low-digits/replay-provenance.json: 64c29e388a292c6a806ab8354a668a0fcd49d4d47a1db3006b705f77482b392d
+  provenance: gate-run
+  result: PASS
+  seconds: 43.87
 R21_REVERSE_AF_PROBE:
   cap_seconds: 900
   command:
@@ -519,6 +535,25 @@ R21_REVERSE_AF_PROBE:
   provenance: gate-run
   result: PASS
   seconds: 0.33
+R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED:
+  cap_seconds: 600
+  command:
+  - python3 research/r22-low-faber-support/check_scalar_faber_support.py
+  - python3 research/r22-low-faber-support/oracle_scalar_faber_support.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/r22-low-faber-support/00-working-packet.md: 728ea7c03b0ffbef418c8e579f6054e61aad3cdad9b88493daba1eb785b06f41
+    research/r22-low-faber-support/01-associated-graded-support.md: 4169756500695d040a43e6a96a44d78ac2ba818d0203492e60ec620e8350be55
+    research/r22-low-faber-support/02-verdict.md: 2f168f7b87e260683120a0939a757d2adea014ae3801b5fee13ef891b67d18a5
+    research/r22-low-faber-support/check_scalar_faber_support.py: b6068df597042c9c8d4cef5ceec786cdd96bf704db602e2138e225735fa2122c
+    research/r22-low-faber-support/oracle-results.json: 499c3defe7d37c9d29ba08121d113460898bb3689eba461689461a761601fcb4
+    research/r22-low-faber-support/oracle_scalar_faber_support.py: a2017c40ec1d42ebcd5e0e826d8d40f158814a05dd295ef8f5f36652db5339ec
+    research/r22-low-faber-support/results.json: 811d7f0077c5f965591f90f3b71c83524297f9b1de4ec521c4d36e1f52f821c2
+  provenance: gate-run
+  result: PASS
+  seconds: 34.42
 R22_SPLIT_CLUSTER_FINITE_LIMIT:
   cap_seconds: 600
   command:
