@@ -1,4 +1,4 @@
-# JC2 — R25 full-conductor node-meeting frontier
+# JC2 — R25 exact-K node-meeting frontier
 
 17 September 2026. **OPEN.** Work directly on `main`. No polynomial inverse or genuine polynomial Keller counterexample has been obtained.
 
@@ -19,13 +19,16 @@ minimal counterexample -> literal RNS
  -> Delta_H+ nonzero in C_off                              [AUTHOR-PROOF]
  -> (2,3) nodal normalization defect                       [AUTHOR-PROOF]
  -> equal-t off-diagonal collision arc                     [AUTHOR-PROOF]
- -> ord_t((beta P+b)Delta_H+)=delta-1, coefficient exact  [AUTHOR-PROOF]
- -> decide/control extra full-conductor factor K            [PRIMARY OPEN]
+ -> first weighted collision coefficient exact             [AUTHOR-PROOF]
+ -> selected target component pullback exact               [AUTHOR-PROOF]
+ -> K ~ d_rest(A,B), K(+omega)=K(-omega)                  [AUTHOR-PROOF]
+ -> absolute first companion-scalar comparison             [CLOSED-COMPATIBLE]
+ -> decide actual extra-component meeting / higher invariant [PRIMARY OPEN]
  -> SAME-MAP global incompatibility / constructive survivor
  -> ORIGINAL_DEGREE_ONE / COUNTEREXAMPLE
 ```
 
-Read R24 notes `01`--`02`, R25 terminal-algebraization notes `05`--`09`,
+Read R24 notes `01`--`02`, R25 terminal-algebraization notes `05`--`10`,
 `docs/conductor-companion-intersection.md`, `docs/proof-graph-r25.yaml`,
 the route ledger, and literature.
 
@@ -96,25 +99,15 @@ Cond(R_i,C[W])=g C[W],
 dim_C C[W]/R_i=1.
 ```
 
-For the terminal coefficient `h_0=a+cW`, `c=C'(alpha)!=0`,
-
-```text
-[h_0]=c[W] !=0,
-g(h_0-a)=cB.
-```
-
-The target normalization is `C[W]`; the represented source boundary maps to
-it with degree one. After affine boundary coordinates, `psi_j(W)=W`.
-The full target conductor and companion have
+The target normalization is `C[W]`; the represented source boundary maps to it
+with degree one. The full target conductor and companion have
 
 ```text
 H_i(W)=g(W)K(W),
 h_j(W) ~ g(W)K(W).
 ```
 
-`K` records meetings with other nonproper components.
-
-## Exact equal-t collision arc and weighted coefficient
+## Exact collision coefficient
 
 Put `n=delta-1`. R24 gives
 
@@ -124,86 +117,145 @@ Q=beta W^3+bW+(3/2)beta a_* W t^n+O(t^(n+1)),
 a_*!=0.
 ```
 
-Let `g(omega)=0`. Use the same transverse `t` on both source copies and solve
-`Delta_P=Delta_Q=0` near `W_1=omega`, `W_2=-omega`. The tangent matrix
-
-```text
-[ 2omega  2omega ]
-[ -2b     2b     ]
-```
-
-has determinant `8bomega!=0`, so the off-diagonal arc exists uniquely.
-Its first shifts are
+For `g(omega)=0`, the equal-`t` off-diagonal collision arc through
+`W_1=omega`, `W_2=-omega` has
 
 ```text
 W_1= omega-(3a_*/(4omega))t^n+O(t^(n+1)),
-W_2=-omega+(3a_*/(4omega))t^n+O(t^(n+1)).
-```
-
-The common negative part of `H_+` cancels because both copies use the same `t`.
-Hence
-
-```text
-Delta_H+=2c omega+O(t),
-beta P+b=-(beta a_*/2)t^n+O(t^(n+1)),
+W_2=-omega+(3a_*/(4omega))t^n+O(t^(n+1)),
 ```
 
 and
 
 ```text
-(beta P+b)Delta_H+
- = -beta a_* c omega t^(delta-1)+O(t^delta).
+Delta_H+=2C'(alpha)omega+O(t),
+beta P+b=-(beta a_*/2)t^n+O(t^(n+1)),
+g(W_1)=g(W_2)=-(3beta a_*/2)t^n+O(t^(n+1)),
+(beta P+b)/g(W_k) -> 1/3.
 ```
 
-The leading coefficient is nonzero. Also
+## New exact selected-component pullback
+
+The selected target component is
 
 ```text
-g(W_1)=-(3beta a_*/2)t^(delta-1)+O(t^delta),
-(beta P+b)/g(W_1) -> 1/3.
+d_i(X,Y)=Y^2-X(beta X+b)^2.
 ```
 
-Do not use the one-copy observable `(beta P+b)(H_+-a)-cQ` without separately
-controlling the possible common negative terminal part of `H_+`.
-
-## Primary producer — the extra conductor factor K
-
-The remaining sharp dichotomy is
+Direct substitution of the terminal endpoint gives
 
 ```text
-K(omega)K(-omega) != 0:
-    the node is intrinsically isolated inside the full nonproper curve.
-    Compare the exact companion leading scalar on both branches with the
-    1/3 interior-deformation ratio above.
-
-K(omega)K(-omega) = 0:
-    another nonproper component meets the node.
-    Classify and exploit that forced same-target meeting.
+d_i(P,Q)=-a_* b g(W)t^(delta-1)+O(t^delta).            (1)
 ```
 
-Order alone is not a contradiction in the first case: both the intrinsic
-companion zero and the weighted collision have order `delta-1`.
+Hence the represented source boundary has exact divisorial ramification index
+
+```text
+e_j=delta-1,
+```
+
+consistent with `J_(t,W)(P,Q)=kappa*t^(delta-2)/z`.
+
+Factor the fixed reduced nonproper equation as `d=d_i*d_rest` and set
+
+```text
+R_i(W)=d_rest(A(W),B(W)).
+```
+
+Then
+
+```text
+d(P,Q)=-a_* b g(W)R_i(W)t^(delta-1)+O(t^delta),
+```
+
+so the conductor-companion theorem identifies
+
+```text
+K(W) ~ R_i(W)=d_rest(A(W),B(W)).                       (2)
+```
+
+Since
+
+```text
+(A(omega),B(omega))=(A(-omega),B(-omega))=(omega^2,0),
+```
+
+one gets, after any fixed scalar normalization,
+
+```text
+K(omega)=K(-omega).                                    (3)
+```
+
+Thus there is no one-sided `K` zero. Either the node is isolated from every
+other nonproper component, or another actual component passes through the same
+target node and therefore meets both normalization branches of `D_i` there.
+
+The exact regression `check_selected_component_pullback.py` replays the seven
+displayed quadratic-cubic identities (`7/7 PASS` in this run). It does not prove
+the universal conductor theorem.
+
+## Primary producer — global node meeting versus a genuinely invariant higher jet
+
+The old first-order scalar branch is now exhausted:
+
+```text
+K(omega)!=0:
+    h_j^raw(W_1)=h_j^raw(W_2)
+      =(3/2) beta a_*^2 b R_i(omega)t^(delta-1)+O(t^delta).
+```
+
+This is compatible with the same `1/3` deformation ratio on both branches.
+Moreover its absolute scalar changes when a defining equation of a target
+component is rescaled. Therefore **do not** seek a contradiction from that
+absolute first companion coefficient again.
+
+The live dichotomy is now
+
+```text
+(A) d_rest(omega^2,0)=0:
+    another nonproper component passes through the node and contributes on
+    both nodal branches. Exploit its global polynomial parametrization,
+    common point/branch data at infinity, and the complete conductor
+    intersection matrix.
+
+(B) d_rest(omega^2,0)!=0:
+    the node is isolated in the full nonproper curve. First-order companion
+    data are locally compatible; derive a scaling-invariant higher jet
+    (for example a logarithmic-derivative/branch-ratio invariant) or a global
+    intersection-at-infinity obstruction.
+```
+
+Chau's 2004 theorem remains relevant here: every nonproper component has a
+polynomial parametrization whose coordinate-degree ratio is the global
+`deg P : deg Q`, and all components have the same point at infinity. Those are
+inputs for the next global intersection calculation, not by themselves a
+node-meeting exclusion.
 
 ## Blocked inferences
 
 Do not use centered terminal cokernels without transported native spaces;
 approximate-root status as target membership; target torsion searches;
 nonzero `C_off` as a finite-etale contradiction; `g=H_i` without controlling
-`K`; local recentering as a plane automorphism; generic conductor theory
-without the concrete collision class; or formal/rational controls as Keller
-examples.
+`K`; local recentering as a plane automorphism; an absolute companion scalar as
+a scaling-invariant obstruction; generic conductor theory without the concrete
+collision class; or formal/rational controls as Keller examples.
 
 ## Evidence
 
 Retained exact checks: R24 global-prefix `660/660`, terminal-Newton `78/78`,
 R25 terminal-saturation `97/97`, first-native/control `28/28`, raw-shift
-`11/11`. New R25 results remain **AUTHOR-PROOF** pending independent review.
-No repository-wide gate or formal proof is claimed by this connector run.
+`11/11`, selected-component pullback `7/7`. New R25 results remain
+**AUTHOR-PROOF** pending independent review. No repository-wide gate or formal
+proof is claimed.
 
 ## Exact next action
 
-Decide whether `K(omega)K(-omega)=0`. If nonzero, compute the retained
-companion leading scalar at both node branches and compare it with the exact
-`1/3` deformation ratio. If zero, use the forced additional nonproper-component
-meeting.
+First attack whether an additional nonproper component can pass through
+`(omega^2,0)`. Use Chau's polynomial parametrization and common infinity branch
+together with the exact affine intersection contribution forced simultaneously
+at `W=+/-omega`; compute the projective intersection budget rather than merely
+counting components. If that does not exclude the meeting, feed its exact
+intersection multiplicities into (C18)--(C19). In the isolated-node branch,
+compute only scaling-invariant higher collision/companion data.
 
 Terminal verdict: **OPEN**.
