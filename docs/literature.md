@@ -1,0 +1,113 @@
+# Canonical literature for JC2
+
+This is the one place where a reader learns **what is already known, who proved
+it, and what it does and does not give this project**. It is normative for
+citations: any reference used in a note must agree with the entry here, and a
+new reference is added here in the same commit that first uses it.
+
+It is not a status system. `PLAN.md` is the live dashboard,
+`docs/route-ledger.md` is the history of what was tried, and
+`docs/proof-graph.yaml` is the dependency graph.
+
+## How the entries are verified
+
+Every DOI below was resolved against the Crossref API on 17 September 2026 and
+the authors, year, volume and pages printed here are the values Crossref
+returned. A DOI that does not resolve is not recorded. Where a work has no DOI
+or is unpublished, the entry says so and names the secondary source in which
+the content was actually read. Reading the abstract is not reading the paper:
+entries state which was done where it matters.
+
+The rule that produced this file: **a literature theorem is not a verified
+applicability.** Every entry therefore carries an explicit "does not give"
+line. Two routes in this repository were retired after discovering that their
+central question was already answered in the literature, once in the direction
+opposite to the one the route needed.
+
+## A. Classical plane-Jacobian corpus
+
+| Work | Verified reference | What it gives us | What it does not give |
+|---|---|---|---|
+| Keller 1939 | Monatsh. Math. Phys. 47, 299-306 (no DOI) | The problem statement | - |
+| Bass, Connell, Wright 1982 | Bull. AMS 7, 287-330, `10.1090/S0273-0979-1982-15032-7` | Degree reduction, formal expansion, the standard survey reductions | No plane case |
+| Abhyankar, Moh 1973 I/II | J. reine angew. Math. 260, 47-83, `10.1515/crll.1973.260.47`; 261, 29-54, `10.1515/crll.1973.261.29` | Newton-Puiseux expansion, generalized Tschirnhausen transformation, approximate roots | The approximate-root apparatus alone does not close any Keller sector here; earlier repository routes using it stalled in remainder-degree bookkeeping |
+| Abhyankar, Moh 1975 | J. reine angew. Math. 276, 148-166, `10.1515/crll.1975.276.148` | Embeddings of the line in the plane | Not a Keller statement |
+| Moh 1983 | J. reine angew. Math. 340, 140-213, `10.1515/crll.1983.340.140` | Root configurations; the classical degree bound for small degrees | Bounded degrees only |
+| Appelgate, Onishi 1985 | J. Pure Appl. Algebra 37, 215-227, `10.1016/0022-4049(85)90099-4` | Two-variable gcd restrictions on a counterexample | Does not reach the nondivisible RNS survivor |
+| Heitmann 1990 | J. Pure Appl. Algebra 64, 35-72, `10.1016/0022-4049(90)90005-3` | `gcd(deg P, deg Q) >= 16`; exact-differential reformulation on the generic curve | A lower bound, not an exclusion of the surviving shape |
+| Lang 1991 | J. Pure Appl. Algebra 72, 39-51, `10.1016/0022-4049(91)90128-O` | **Newton polygons of Jacobian pairs**: similar polygons, opposite-sign weights | The literal native adapter used by `R17_RNS_SHARED_SIGNED_FACE` is proved in this repository; the common-power principle is Lang's, not ours |
+| Abhyankar, van der Put, Heinzer, Sathaye 1994 | Proc. Indian Acad. Sci. Math. Sci. 104, 515-542, `10.1007/BF02867118` | Newton-Puiseux, Taylor-resultant and characteristic-pair remarks; the weight-(1,0) control `C=x^2y(y+1)^3`, `D=xy(y+1)` | - |
+| Oka 1983 | Kodai Math. J. 6, 419-433, `10.2996/kmj/1138036806` | Boundary obstructions; Cor. (6.2) support constraint; Rem. (6.4) critical-point filter | Its closing question (p. 432) was answered **against** the direction this repository needed; see section C |
+| Briancon 1985 | **Unpublished manuscript**; the polynomial is printed in Artal Bartolo, Cassou-Nogues, Luengo, Cours Inst. Fourier S24 (1993), p. 12, and was read there | A critical-point-free polynomial with top homogeneous part `x^4y^6` | It is not a Keller pair: it supplies no second component, so it refutes a `P`-only critical-point inference and nothing more |
+| Artal Bartolo, Cassou-Nogues, Luengo 1993 | Cours Inst. Fourier S24, 11-23 (no DOI recorded) | Infinite families of critical-point-free polynomials in degrees 10, 16, `6n+4` | Shows no Newton-polygon classification of such polynomials exists |
+| Le, Weber 1994 | Kodai Math. J. 17, 374-381, `10.2996/kmj/1138040028` | Geometric approach with "no critical point" as standing hypothesis | Standing hypothesis, not a theorem about Keller pairs |
+| Jelonek 1993 | Ann. Polon. Math. 58, 259-266, `10.4064/ap-58-3-259-266` | Structure of the non-proper value set: empty or a hypersurface | Does not by itself exclude a line component |
+| Chau 1999 | Ann. Polon. Math. 71, 287-310, `10.4064/ap-71-3-287-310` | Non-zero constant Jacobian maps of `C^2`; nonproper-set structure | - |
+| Chau 2004 | Ann. Polon. Math. 84, 203-210, `10.4064/ap84-3-2` | Jacobian condition and the non-proper value set; the line-component theorem consumed by U2 and by the R17 first-face argument | The pinned statement is used at its exact scope; dicritical degree-ratio preservation does **not** imply the boundary parametrization is a power of one polynomial |
+| Kaliman 1993 | Proc. AMS 117, 45-51, `10.1090/S0002-9939-1993-1106179-7` | Scoped Jacobian results | - |
+| McKay, Wang 1991 | Proc. AMS 111, 35, `10.2307/2047856` | Jacobian condition with two points at infinity | - |
+| Domrina, Orevkov 1998 | Math. Notes 64, 732-744, `10.1007/BF02313031` | Four-sheeted polynomial maps of `C^2`, irreducible ramification curve | Sheet-count-specific |
+| Zoladek 2008 | Topology 47, 431-469, `10.1016/j.top.2008.04.001` | Newton-Puiseux charts applied to the Jacobian problem | Chart technology, not a closure |
+| Guccione, Guccione, Valqui 2017 | J. Algebra 471, 13-74, `10.1016/j.jalgebra.2016.08.039` | Elementary proof of Heitmann's `gcd >= 16`; shape of possible counterexamples | Degree-gcd minimality is **not** degree-sum minimality without the bridge lemma |
+
+## B. Applicability to the live frontier
+
+The current survivor (`PLAN.md`, R17 section) is a nondivisible-degree pair
+whose top form has at most two distinct linear factors, normalized to
+`H=x^u y^v`, with `P=H^r+U`, `Q=beta H^s+V`, `1<r<s`, `gcd(r,s)=1`. Three
+applicability questions are **open and must be settled before further staffing**:
+
+1. Does Lang 1991 already classify this survivor's polygon, or only its
+   similarity? The repository has read the abstract and proved its own native
+   adapter; the full proof has not been obtained.
+2. Do Heitmann 1990 or Appelgate-Onishi 1985 exclude any `(u,v;r,s)` reached
+   here? Their bounds are on `gcd(deg P, deg Q)`, not on `(r,s)` directly.
+3. Briancon's polynomial has top part `x^4y^6`, which is literally the
+   `H=x^u y^v` shape of the survivor and of the CAS campaign's standing
+   parameter point. Any argument that would exclude the survivor by a
+   `P`-only support or critical-point property must be checked against it
+   first.
+
+## C. Prior-art collisions already paid for
+
+- **Gradient/support route = Oka 1983.** The route independently rederived
+  Oka's Cor. (6.2) and Rem. (6.4), and its proposed producer was verbatim
+  Oka's closing question on p. 432, which Briancon answered affirmatively in
+  1985 - the opposite direction to the one the route needed. Retired.
+  `research/counterexample-target-20260910/LITERATURE-VERDICT.md`.
+- **Common-power / similar Newton polygons = Lang 1991.** The R17 shared
+  signed-face theorem proves the literal native adapter and explicitly
+  declines novelty for the principle.
+  `research/r17/repeated-face-global-closer/03-signed-face-adapter-and-prior-art.md`.
+- **`gcd >= 16` is Heitmann's**, not GGV's; GGV give an elementary reproof.
+- **Approximate roots are Abhyankar-Moh's**, and were already used by the
+  retired Magnus/polynomial-part-crossing routes in this repository.
+
+## D. Corrections applied on 17 September 2026
+
+| Where | Was | Is | Evidence |
+|---|---|---|---|
+| `research/general-pq-carry-20260911/LITERATURE-FULL-AUDIT-20260915.md` | "Cheng, Wang, *Newton polygons of Jacobian pairs*, JPAA 72 (1991) 39-51" | Lang, same venue and pages | Crossref `10.1016/0022-4049(91)90128-O` returns author Lang |
+| `literature-calibration-20260913.md`, `prior-art-chart-endgame-20260914.md` | Heitmann DOI `10.1016/0022-4049(90)90007-4` | `10.1016/0022-4049(90)90005-3` | The old string 404s at doi.org; the new one resolves to Heitmann, JPAA 64, 35-72 |
+| `nonproper-curve-singularities-20260913.md` | Jelonek DOI `10.4064/ap-58-3-259` | `10.4064/ap-58-3-259-266` | The old string 404s; the new one resolves to Jelonek, Ann. Polon. Math. 58, 259-266 |
+| `resume-inverse-sol.md` | Lam, Serre's Problem, DOI `10.1007/978-3-540-34578-5` | DOI removed; book cited by title, publisher and year | The string 404s at doi.org |
+
+All 94 distinct DOI strings in the repository were extracted and resolved;
+81 resolved through Crossref, four Zenodo records and one Osaka repository
+record resolve through doi.org, three were dead and are corrected above, and
+the remainder are URL artifacts inside links (a trailing `/xml`, `.pdf` or `/`)
+or the version-range shorthand `...0171.v1/v2` for a withdrawn preprint, none
+of which carries a citation claim that Crossref could confirm. The extraction
+and resolution are reproducible: every DOI string in every `.md`, `.yaml`,
+`.tex` and `.txt` file, resolved against `api.crossref.org/works/<doi>` and,
+on failure, against `https://doi.org/<doi>`.
+
+## E. Deeper audits, kept as evidence
+
+- `research/general-pq-carry-20260911/LITERATURE-FULL-AUDIT-20260915.md` - full
+  corpus audit with reading depth per item.
+- `research/general-pq-carry-20260911/literature-calibration-20260913.md` -
+  claim-by-claim calibration against quoted texts.
+- `research/general-pq-carry-20260911/PROVENANCE-FULL-AUDIT-20260915.md`.
+- `docs/literature-provenance-crosswalk-20260915.yaml`.
+- `docs/external-source-and-copyright-policy.md` - what may be quoted and how.

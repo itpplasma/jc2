@@ -3,13 +3,24 @@
 The immutable target is original unrestricted JC2 over C, with all four
 polynomial inverse identities, or an exact genuine plane Keller
 counterexample (`docs/target.md`). The target remains OPEN. The mission is
-to close it by the corner machine of `PLAN.md` and to deliver the proof as
-a paper, as the producer `jc2_of_mu_one_producer` of `itpplasma/jc2-formal`,
-and as a Palomar package.
+to close it by whichever route `PLAN.md` names as primary - currently the
+RNS/degree-descent route, with the legacy corner machine as a fallback - and
+to deliver the proof as a paper, as the producer `jc2_of_mu_one_producer` of
+`itpplasma/jc2-formal`, and as a Palomar package.
 
-`PLAN.md` is the sole live dashboard. Read it together with `docs/target.md`
-and the relevant nodes of `docs/proof-graph.yaml`; open a research note only
-when the active question needs it. Do not create a parallel status system.
+## Read these four files before anything else
+
+| File | What it answers |
+|---|---|
+| `PLAN.md` | What is live now: the frontier, the owners, the status lines, the ranked next work. The **sole** live dashboard |
+| `docs/route-ledger.md` | What has already been tried, which routes are dead, and the exact control that killed each one. Standing hostile controls every new argument must survive |
+| `docs/literature.md` | What is already known in the literature, DOI-verified, with an explicit "does not give" line per entry, and the prior-art collisions this project has already paid for |
+| `docs/proof-graph.yaml` | The dependency graph, the evidence status of every node, and the authoritative `blocked_inferences` list |
+
+`docs/target.md` states the immutable terminal contract. Open a research note
+only when the active question needs it. Do not create a parallel status system:
+`PLAN.md` is the dashboard, the ledger and the bibliography are history, and
+the graph is structure.
 The archived narrative `docs/history/PLAN-before-corner-machine-20260913.md`
 and the handoff/obstruction records in `research/general-pq-carry-20260911/`
 are history and controls, not instructions.
@@ -28,24 +39,23 @@ are history and controls, not instructions.
   a gate entry and a PLAN line; live worker branches are merged, not
   cherry-picked, and stay open while their worker continues. Status
   commits (below) go to `main` without the gates.
-- `max` (Maximilian): the Lean track of PLAN section 5 in
+- `max` (Maximilian): the Lean track ("Formalization" in `PLAN.md`) in
   `itpplasma/jc2-formal` (its own `main`), and paper fixes found during
   formalization pushed here on `max` for the controller to merge into
   `main`. `max` is merged from `main` at every integration; its own
   history was merged into `main` on 14 September. Both lanes may work
-  every live item of PLAN sections 3 and 4 under the working method
+  every live item of the `PLAN.md` frontier sections under the working method
   below.
 - Default ownership, by what an item needs. The controller (`main`) owns every run that
   is compute heavy or needs computer algebra beyond Python (msolve,
   Singular, Macaulay2, Sage) and every blocker step that needs no run
   data or only such non-Python run data. `max` owns the Python-only
-  packages first, the Lean track of PLAN section 5 continuously
+  packages first, the Lean track continuously
   alongside T10 (a lemma is formalized as soon as it is frozen, PROVED
   HERE and on the milestone path; open lemmas enter as explicit
   hypotheses, never as `sorry`), then the blocker steps that consume its own runs, and
   takes the heavy computer-algebra runs last, only when everything
-  else is finished. PLAN.md tags every live H, T and F item with its
-  owner and its priority.
+  else is finished. `PLAN.md` tags every live item with its owner and its priority.
 - Parallel agents are desired. Each lane runs several bounded agents at
   once on independent items (one worktree per agent, one commit per
   item, exact checkers); the order in PLAN.md is a priority list, not
@@ -105,7 +115,7 @@ are history and controls, not instructions.
   author (the other lane, or an independent model review whose log is
   kept), recorded in `chris-wave-independent-reviews-20260913.md` or its
   successor. Section 4 packages never promote a status.
-- `itpplasma/jc2-formal`: the Lean development (PLAN section 5), on its
+- `itpplasma/jc2-formal`: the Lean development, on its
   `main` only, gate `bash scripts/verify.sh`; its `AGENTS.md` names the
   paper sources, the module list (`B16/README.md`), the model and
   escalation rules (a Codex Sol coordinator, parallel Luna workers, Sol
@@ -129,12 +139,15 @@ are history and controls, not instructions.
 
 ## Stop list
 
-Do not work on anything listed in `PLAN.md` section 7 (cusp-only
-attempts, the universal producers G0/G1 and their feeders, the two-ended
-budget, tuple-specific searches, immersed-reduction and family-minimality
-arguments, the earlier direct-route handoffs). Their graph nodes carry
-`execution: OBSOLETE-STOP`. A task is live only if it is in PLAN section
-3 or section 4, on either branch.
+Do not work on anything in the retired table of `docs/route-ledger.md`
+section 2 (cusp-only attempts, the universal producers G0/G1 and their
+feeders, the two-ended budget, tuple-specific searches, immersed-reduction and
+family-minimality arguments, the gradient/support route, the earlier
+direct-route handoffs). Where such a node still exists in the graph it carries
+`execution: OBSOLETE-STOP`. A task is live only if it appears under "Exact next
+work" or in a frontier section of `PLAN.md`, on either branch. Reopening a
+retired route requires rerunning the control recorded against it in the ledger
+and showing that the new argument survives it.
 
 ## Evidence discipline
 
@@ -173,7 +186,9 @@ Preserve exact algebraic scope:
 - the cusp of the boundary parametrization is not used by the machine;
   do not reintroduce cusp-only arguments as load-bearing steps.
 
-Hostile controls every argument must survive: the completion control
+Hostile controls every argument must survive; `docs/route-ledger.md` section 3
+carries the complete current list, including the R17 falsifiers, and is updated
+whenever a control is added: the completion control
 f+alpha*w (everything except descent), max's finite-row family (violates
 the leading form), the (32,48) near-Keller control (fails J_11=0), the
 extreme-row control (fails row 2), the Jacobian-zero composition

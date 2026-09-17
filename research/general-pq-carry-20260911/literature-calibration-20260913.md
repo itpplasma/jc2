@@ -235,7 +235,7 @@ about the *number of points at infinity* was located in the review or in
 the quoting texts.
 
 **Bibliography.** Raymond C. Heitmann, "On the Jacobian conjecture", J. Pure
-Appl. Algebra 64 (1990), no. 1, 35-72, DOI 10.1016/0022-4049(90)90007-4,
+Appl. Algebra 64 (1990), no. 1, 35-72, DOI 10.1016/0022-4049(90)90005-3,
 MR1055020.
 
 **URLs read.**

@@ -10,6 +10,11 @@ metadata:
   counterexample_frontier: POISSON_BRACKET_ONE
   review_note: R16-C0 checkpoints 10-12 independently passed the R17 all-row, shared-face, rigidity and conductor results; RNS remains OPEN
   terminal_bridge: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
+  orientation:
+  - PLAN.md
+  - docs/route-ledger.md
+  - docs/literature.md
+  - AGENTS.md
 
 nodes:
 - id: FRONTEND

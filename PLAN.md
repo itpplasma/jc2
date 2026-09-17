@@ -2,6 +2,27 @@
 
 Updated 17 September 2026 after history-preserving integration of all worker packets through R17. The unrestricted two-dimensional Jacobian Conjecture over C is **OPEN**. No exact polynomial plane Keller counterexample has been produced. Presence on `main` preserves provenance and does not promote AUTHOR-PROOF claims beyond their reviewed scope.
 
+## Orientation for a new reader
+
+Read in this order, then start:
+
+1. **This file** - the live frontier, the owners, the status lines and the
+   ranked next work. It is the only dashboard.
+2. `docs/route-ledger.md` - every route already tried, the dead ends, the exact
+   control that killed each one, and the standing hostile controls a new
+   argument must survive. Reopening a retired route means rerunning its control
+   first.
+3. `docs/literature.md` - the DOI-verified bibliography with a "does not give"
+   line per entry, the open applicability questions for the current survivor,
+   and the prior-art collisions already paid for.
+4. `docs/proof-graph.yaml` - the dependency graph, node statuses, and the
+   authoritative `blocked_inferences` list.
+5. `AGENTS.md` - the working contract: branch protocol, evidence discipline,
+   the gate, and what may never be inferred.
+
+The terminal theorem is OPEN. Nothing in this repository is a proof of JC2, and
+presence of a note on `main` promotes nothing.
+
 ## Terminal target
 
 For every `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, prove that `(P,Q)` is a polynomial automorphism and construct polynomial `A(U,V),B(U,V)` with
@@ -151,6 +172,7 @@ The complete marked H6/U1 -> H9 -> H10 route remains an available fallback and i
 ## Exact next work
 
 Owner: chris (controller).
+Status (chris, 17 Sep 14:40): resolved the repository-wide citation audit (94 DOI strings; Lang/Cheng-Wang attribution, two dead DOIs and one dead book link corrected) and restructured orientation into `docs/literature.md` and `docs/route-ledger.md`, referenced from `AGENTS.md` and this file; done.
 Status (chris, 17 Sep 14:10): merged all ten live worker branches into `main`, added the R17 nodes, falsifiers and the terminal-bridge node to the proof graph, repaired the referee DAG YAML that broke the gate, froze the seven R17 checkers, deleted every branch idle for more than two hours; done.
 
 1. **Bridge packet, one item, one worker.** Terminal claim: native RNS row/endpoint data violate the original support wedges of `P` and `Q` simultaneously. Established: the all-row identity, the endpoint pair, the shared face, the monomial short edge. First gap: the endpoint-vector-to-polar-data adapter. Falsifier: the two controls above. Do not open a second mechanism until this one is refuted.
