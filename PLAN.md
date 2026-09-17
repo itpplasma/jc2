@@ -1,252 +1,204 @@
-# JC2 — R25 same-map node-coupling frontier
+# JC2 — R25 global same-map monodromy frontier
 
 17 September 2026. **OPEN.** Work directly on `main`. No polynomial inverse or genuine polynomial Keller counterexample has been obtained.
 
 ## Terminal contract
 
-For arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, either produce all four polynomial inverse identities or an exact characteristic-zero polynomial Keller counterexample with a rigorous noninvertibility certificate.
+For arbitrary `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, either produce a polynomial inverse with all four identities or an exact characteristic-zero polynomial Keller counterexample with a rigorous noninvertibility certificate.
 
 ## Canonical chain
 
 ```text
 minimal counterexample -> literal RNS
- -> R23 nonsplitting
- -> R24 polynomial H_+
- -> raw first native boundary saturated                    [CLOSED]
- -> Keller flatness + Wang                                 [LITERATURE-PROVED]
- -> doubled source diagonal/off-diagonal split             [PROVED]
- -> H_+ target membership in strongest R24 sector          [REFUTED]
- -> Delta_H+ nonzero in C_off                              [AUTHOR-PROOF]
- -> (2,3) nodal normalization defect                       [AUTHOR-PROOF]
- -> equal-t off-diagonal collision arc                     [AUTHOR-PROOF]
- -> selected target component pullback / exact K           [AUTHOR-PROOF]
- -> endpoint scalar + residue normalization exact          [AUTHOR-PROOF]
- -> first transverse conductor layer                       [CLOSED-COMPATIBLE]
- -> target-only Chau/Bezout node exclusion                 [REFUTED-CONTROL]
- -> SAME-MAP node coupling OR higher invariant             [PRIMARY OPEN]
- -> SAME-MAP global incompatibility / constructive survivor
+ -> R23 pre-parameter nonsplitting
+ -> R24 global polynomial approximate root H_+
+ -> raw first native boundary/cokernel                           [CLOSED]
+ -> Keller flatness + Wang field intersection                   [LITERATURE-PROVED]
+ -> doubled-source etale diagonal/off-diagonal split            [PROVED]
+ -> H_+ target membership in strongest R24 sector               [REFUTED]
+ -> nonzero off-diagonal H_+ collision class                    [AUTHOR-PROOF]
+ -> terminal (2,3) nodal normalization defect                  [AUTHOR-PROOF]
+ -> selected component pullback, conductor K, endpoint residue  [AUTHOR-PROOF]
+ -> first transverse scalar/residue layer                       [CLOSED-COMPATIBLE]
+ -> target-only node meeting / pairwise projective geometry      [CONTROLLED]
+ -> local finite-flat node fiber rank/contact                    [CONTROLLED]
+ -> selected nodal cubic cannot be sole branch component         [AUTHOR-PROOF]
+ -> isolated-node finite unit-companion jets                     [CONTROLLED]
+ -> abstract support/conjugacy monodromy                         [CONTROLLED]
+ -> SAME-MAP infinity/braid relation for complete branch divisor [PRIMARY OPEN]
+ -> global incompatibility / constructive survivor
  -> ORIGINAL_DEGREE_ONE / COUNTEREXAMPLE
 ```
 
-Read R24 notes `01`--`02`, R25 terminal-algebraization notes `05`--`12`,
-`docs/conductor-companion-intersection.md`, `docs/proof-graph-r25.yaml`, the
-route ledger, and literature.
+Read, in order, R24 notes `01`--`02`, R25 terminal-algebraization notes `05`--`15`, `docs/uniform-small-support-monodromy.md`, `docs/same-normalization-infinity-balance.md`, `docs/conductor-companion-intersection.md`, inherited `docs/proof-graph-r25.yaml`, and the overriding supplement `docs/proof-graph-r25-global.yaml`.
 
-## Standing sector
+## Standing strongest sector
 
-```text
-H=x^u y^v, u,v>0, u!=v, 1<r<s, gcd(r,s)=1,
-P=H^r+U,
-Q=beta H^s+V,
-H^(r-1)J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa.
-```
-
-Current results below use primitive `(1,2)`, `u=2d` even, `v>u`,
-maximal-span squarefree face, simple nonzero root `alpha`, and
-`delta=2v-u`.
-
-## Equalizer algebra and negative target descent
-
-R24 gives an actual `H_+ in C[x,y]` with `P-H_+^r` of lower ordinary degree.
-For polynomial `h` under the Keller hypothesis R25 gives
-
-```text
-h in C(P,Q) iff h in C[P,Q] iff Delta_h=0 in B tensor_A B,
-A=C[P,Q], B=C[x,y].
-```
-
-With the divided-difference determinant `D`,
-
-```text
-D^2=kappa D,
-C_off=C[x1,y1,x2,y2]/(Delta_P,Delta_Q,D).
-```
-
-At `z=h(t)+t^delta W`, target membership of `H_+` would force
-`C[A(W),B(W)]=C[W]`. Abhyankar-Moh then forces degree divisibility, impossible
-for coprime `1<r<s`. Thus in the strongest R24 sector
-
-```text
-H_+ notin C[P,Q],
-H_+ notin C(P,Q),
-Delta_H+ != 0 in C_off.
-```
-
-## Quadratic-cubic terminal survivor
-
-Normalize
+The active terminal analysis is in the primitive `(1,2)`, maximal-span squarefree, even-`u` sector. At the terminal `(r,s)=(2,3)` normalization write
 
 ```text
 A=W^2,
 B=W(beta W^2+b),
-g=beta W^2+b, beta*b!=0.
-```
-
-Then
-
-```text
-Cond(C[A,B],C[W])=g C[W],
-dim_C C[W]/C[A,B]=1.
-```
-
-The represented source boundary maps with degree one to the target
-normalization. Put `n=delta-1`. The terminal expansion is
-
-```text
-P=W^2+a_* t^n+O(t^(n+1)),
-Q=beta W^3+bW+(3/2)beta a_* W t^n+O(t^(n+1)),
-a_* beta b !=0.
-```
-
-For `g(omega)=0`, the equal-`t` off-diagonal collision arc has
-
-```text
-W_1= omega-(3a_*/(4omega))t^n+O(t^(n+1)),
-W_2=-omega+(3a_*/(4omega))t^n+O(t^(n+1)),
-Delta_H+=2C'(alpha)omega+O(t),
-beta P+b=-(beta a_*/2)t^n+O(t^(n+1)),
-g(W_k)=-(3beta a_*/2)t^n+O(t^(n+1)),
-(beta P+b)/g(W_k) -> 1/3.
+g=beta W^2+b,
+beta*b!=0,
+n=delta-1.
 ```
 
 The selected target component is
 
 ```text
-d_i(X,Y)=Y^2-X(beta X+b)^2.
+d_i(X,Y)=Y^2-X(beta X+b)^2,
 ```
 
-Direct substitution gives
+a rational nodal cubic. Its two nodal normalization points satisfy `g(+omega)=g(-omega)=0` and have the same target image.
+
+The selected boundary maps degree one to this normalization and has exact divisorial ramification index
 
 ```text
-d_i(P,Q)=-a_* b g(W)t^n+O(t^(n+1)),
-e_j=n=delta-1.
+e=n=delta-1.
 ```
 
-The endpoint Bezout identity sharpens the scalar to
+The first transverse pullback and endpoint scalar are already fixed:
 
 ```text
-a_* b = kappa/(n alpha),
-d_i(P,Q)=-[kappa/(n alpha)]g(W)t^n+O(t^(n+1)).
+d_i(P,Q)=-[kappa/(n alpha)] g(W)t^n+O(t^(n+1)).
 ```
 
-The target hypersurface residue pulls back with exactly ramification factor
-`n`. Thus the complete first transverse conductor/residue layer is internally
-compatible; another first-order scalar mismatch is not a producer.
+The first conductor/residue layer is internally compatible and is not to be reopened as a scalar-mismatch search.
 
-## Exact full-conductor factor
+## Banked exact algebraic facts
 
-Factor the reduced nonproper equation as `d=d_i*d_rest` and put
+For `A=C[P,Q]`, `B=C[x,y]`, Keller flatness plus Wang give, for polynomial `h`,
 
 ```text
-R_i(W)=d_rest(A(W),B(W)).
+h in C(P,Q) iff h in C[P,Q] iff Delta_h=0 in B tensor_A B.
 ```
 
-Then
+The divided-difference determinant gives an explicit etale diagonal idempotent and the off-diagonal algebra
 
 ```text
-d(P,Q)=-[kappa/(n alpha)]g(W)R_i(W)t^n+O(t^(n+1)),
-K(W) ~ R_i(W),
-K(omega)=K(-omega).
+C_off=C[x1,y1,x2,y2]/(Delta_P,Delta_Q,D).
 ```
 
-There is no one-sided `K` zero. If `K(omega)!=0`, the first companion scalar is
-compatible on both branches and its absolute normalization is not invariant.
-If `K(omega)=0`, another actual nonproper component passes through the same
-target node and meets both normalization branches.
+R24's polynomial approximate root `H_+` is **not** in `C[P,Q]` in the strongest sector: membership would make the terminal normalization an affine-line embedding, contradicting Abhyankar-Moh degree divisibility for coprime `1<r<s`. Hence its off-diagonal class is genuinely nonzero. This is collision data, not a finite-etale contradiction.
 
-## New exact control: target geometry does not exclude the meeting
+## What notes 12--15 now rule out
 
-The proposed next shortcut was to exclude that second component using Chau's
-`(2,3)` polynomial parametrizations, the common point at infinity, projective
-Bezout, and the full target conductor formula. Note 12 gives an exact falsifier.
-Set
+### Target geometry alone
+
+There are explicit pairs of rational nodal `(2,3)` cubics showing both behaviors compatible with the standard target restrictions:
+
+- another component can meet the selected node on both normalization branches while satisfying projective Bezout and the full target conductor count;
+- another component can be affine-disjoint from the selected cubic, with all pairwise projective intersection concentrated at the common point at infinity.
+
+Therefore existence of another branch component does not determine whether the selected node is a meeting point.
+
+### Local finite-flat rank/contact
+
+The completed local cyclic models
 
 ```text
-d_0=Y^2-X(X-1)^2,
-d_c=(Y+c(X-1))^2-X(X-1)^2,
-c != 0,+2,-2.
+C[[r,s]][t]/(t^e-ell(r,s))
 ```
 
-Both are irreducible nodal cubics with `(2,3)` polynomial parametrizations and
-the same point at infinity. They share the node `(1,0)`, simultaneously on the
-two normalization branches of `D_0`. On `D_0^nu`,
+realize arbitrary smooth target branch germs with prescribed positive ramification index. Their fiber lengths are exactly those indices, and retained companion contacts are exactly the target branch-intersection multiplicities. For the selected node the two local summands cost `2e`, giving only
 
 ```text
-d_c(phi_0(W))=c(W^2-1)^2(2W+c).
+mu >= 2e.
 ```
 
-Hence
+No local rank surplus exists. Another local fiber-length count is not a producer.
+
+### Finite isolated-node unit jets
+
+If no other component passes through the selected node, `d_rest` is a target unit there. In nodal completed coordinates `rs=0`, the normalization restriction is
 
 ```text
-I_aff(D_0,D_c)=5,
-I_infty(D_0,D_c)=4,
-5+4=9=3*3.
+C[[r,s]]/(rs) -> C[[r]] x C[[s]],
+image={(F,G):F(0)=G(0)}.
 ```
 
-The full conductor on `D_0^nu` is
+Consequently any pair of finite unit jets on the two branches with the same constant value is the restriction of a polynomial target unit jet. Thus after the already proved equality
 
 ```text
-H_0(W) ~ c(W^2-1)^3(2W+c),
-deg H_0=7=2*delta(D_0)+I_aff(D_0,D_c)=2+5.
+K(+omega)=K(-omega),
 ```
 
-Therefore **Chau/common-infinity + Bezout + the full target conductor count do
-not exclude an extra component through the node**. This is a target-side
-control, not a Keller map. Any meeting-branch contradiction must use coupling
-that only exists because all curves come from the SAME original Keller map.
+no finite comparison of `K'/K`, higher logarithmic derivatives, or other branchwise companion jets can be a local contradiction without a new global condition on the single polynomial `d_rest`.
 
-## Primary producer
+### Abstract permutation/support data
 
-The live dichotomy is now
+The same-map branch locus has at least two irreducible components. The selected cubic alone has
 
 ```text
-(A) d_rest(omega^2,0)=0:
-    another actual nonproper component passes through the node.
-    Target-only projective counting is refuted. Work on the SAME finite locally
-    free normalization X -> A^2: calculate exact local fiber lengths and
-    retained-companion intersections over the common node for the selected
-    points W=+/-omega and for boundary points representing the other component.
-    Retain e_j=delta-1 and (C18)-(C19), and compare the total with rank mu.
-
-(B) d_rest(omega^2,0)!=0:
-    the node is isolated. First-order data are saturated. Derive a genuinely
-    scaling-invariant higher collision/companion jet or an independent global
-    SAME-MAP obstruction.
+pi_1(A^2-D_i)=Z.
 ```
 
-For branch (A), the falsifier is note 12: if the calculation collapses to
-Bezout, C11, or another identity already realized by the two target cubics,
-then it contains no Keller-specific information and the mechanism is retired.
-Do not replace a local finite-flat fiber length by a ramification index without
-proving that equality at the relevant boundary/singular point.
+If it were the sole branch curve, connectedness of the finite-etale complement cover would make its meridian a `mu`-cycle, contradicting the boundary support bound `w_D<=mu-1`.
 
-## Blocked inferences
+More generally the actual sheet monodromy is necessarily nonabelian: generic component meridians normally generate, while
 
-Do not use centered terminal cokernels without transported native spaces;
-approximate-root status as target membership; target torsion searches;
-nonzero `C_off` as a finite-etale contradiction; `g=H_i` without controlling
-`K`; local recentering as a plane automorphism; an absolute companion scalar as
-a scaling-invariant obstruction; generic conductor theory without the concrete
-collision class; Chau/common-infinity/Bezout as a target-only node exclusion;
-or formal/rational/target-curve controls as Keller examples.
+```text
+sum_D w_D <= mu-1
+```
 
-## Evidence
+leaves a common fixed sheet if their images commute.
 
-Retained exact checks: R24 global-prefix `660/660`, terminal-Newton `78/78`,
-R25 terminal-saturation `97/97`, first-native/control `28/28`, raw-shift
-`11/11`, selected-component pullback `7/7`, node-meeting target control `11/11`.
-The new target control was also symbolically replayed in this run. New R25
-positive results remain **AUTHOR-PROOF** pending independent review. No
-repository-wide gate or formal proof is claimed.
+However even the strengthened node-switch data are abstractly consistent. For every `e>=3`, set `mu=2e` and
 
-## Exact next action
+```text
+a=(1 ... e),
+c=(e+1 ... 2e),
+b=(e,e+1).
+```
 
-Compute the SAME-MAP finite-flat fiber over the common node. Determine, rather
-than assume, the local lengths contributed by the two selected boundary points,
-by boundary points of any additional component through the node, and by the
-retained companion. Combine those exact lengths with (C18)-(C19),
-`e_j=delta-1`, and the off-diagonal collision class. A strict rank-`mu`
-incompatibility is useful; an identity reducible to C11 is a dead end. In
-parallel, keep the isolated-node higher invariant as the fallback producer.
+Then `<a,b,c>=S_(2e)`, `a,c` are disjoint conjugate selected `e`-cycles, the normal closure of `b` carries their switch relation, and
+
+```text
+e+2 <= 2e-1=mu-1.
+```
+
+Thus pure support arithmetic, transitivity, conjugacy and nonabelianity do not close the problem.
+
+## Primary producer: special same-map infinity/braid relation
+
+The first unsaturated layer is now the **specific topology/algebraic geometry of the complete branch divisor arising from the same Keller normalization**.
+
+The selected cubic and every forced additional component are not arbitrary plane curves. They come with:
+
+```text
+polynomial normalizations A^1 -> D_i,
+prescribed coordinate-degree ratio from the Keller/RNS data,
+one point at infinity,
+polynomial source-boundary maps E_j=A^1 -> D_j^nu=A^1,
+ramification indices e_j and residue degrees f_j,
+and the exact global boundary identity mu=1+M+B.
+```
+
+The next calculation must use these simultaneously.
+
+### Exact next action
+
+Compute a Zariski--van Kampen / braid-at-infinity relation for the **union** of the selected nodal component with the forced additional same-map branch components, retaining their actual polynomial parametrizations and common infinity structure. Push that relation into the `mu`-sheet monodromy while retaining the selected cycle of length `e=delta-1` and the boundary/residue-cover constraints.
+
+Useful output is one of:
+
+1. a relation impossible in any transitive sheet action satisfying the actual boundary data;
+2. an upper bound on `mu`, `e_j`, or `f_j` that conflicts with the selected node;
+3. a rigid surviving monodromy/branch configuration that can be reconstructed back into the RNS polynomial equations as a constructive counterexample search.
+
+A calculation that yields only `sum w_D<=mu-1`, pairwise Bezout, the already-balanced logarithmic infinity divisor, local fiber length, or an arbitrary finite `K`-jet has returned to a controlled dead end.
+
+## Literature boundary
+
+The classical Chau/Jelonek/Orevkov-type results supply rational/polynomial normalization and one-place-at-infinity restrictions, but they do not give the required union-complement relation automatically. Recent work on plane-curve complements likewise shows that nodal/fiber-type unions can have nonabelian fundamental groups depending on the global position of singularities; therefore generic abelianity must not be assumed. The missing theorem is special to the same-map branch divisor, if it exists.
+
+## Active branches
+
+The four R22 worker refs remain strict ancestors of `main`. The R16 controller has one stale pre-R24 bookkeeping checkpoint not on `main`; its mathematical evidence was already consumed. Do not merge stale controller dashboards over this frontier.
+
+## Evidence and proof boundary
+
+Author proofs, hostile rechecks, exact controls, finite computations and literature theorems remain separately labelled. The target-curve and permutation controls above are not Keller maps. No repository-wide formal gate or Lean proof is claimed.
 
 Terminal verdict: **OPEN**.
