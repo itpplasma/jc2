@@ -522,3 +522,68 @@ statements:
   statement: "For each r, g_r = delta_{d_r}(f) is irreducible, has exactly r-1 characteristic pairs, and these coincide with the first r-1 characteristic pairs of f."
   our_notation: "The approximate roots of P are themselves IRREDUCIBLE and carry P's characteristic data up to their order. Irreducibility connects directly to Kaliman's reduction, where every fibre of P may be assumed prime."
   uses: [R19_APPROXIMATE_ROOT_FRAME, R18_KALIMAN_IRREDUCIBLE_FIBRES]
+
+- id: ABH94-T36
+  paper: abhyankar-vdput-heinzer-sathaye-1994
+  cite: "Abhyankar, van der Put, Heinzer, Sathaye, Proc. Indian Acad. Sci. Math. Sci. 104 (1994), Theorem 3.6, p. 530"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "k algebraically closed of characteristic zero; df ^ dg = theta dx ^ dy with theta nonzero; deg f = n, deg g = m; n does not divide m AND m does not divide n"
+  statement: "gcd(n,m) cannot be 1, a prime, or 4."
+  our_notation: "A PER-PAIR constraint, not a statement about the minimum. Our survivor has deg P = r g, deg Q = s g with gcd(r,s)=1 and r,s>1, so neither degree divides the other and the hypothesis holds: g is composite. With g >= 16 this excludes 17, 19, 23, 29, 31, ... on top of GGV's g != 2p."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+
+- id: ABH94-L35
+  paper: abhyankar-vdput-heinzer-sathaye-1994
+  cite: "Abhyankar et al. 1994, Lemma 3.5 and Remark (1), p. 529"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  hypotheses: "C,D nonzero (a,b)-homogeneous with dC ^ dD = theta C dx ^ dy, and a>0, b>0"
+  statement: "C has at most two points at infinity: in suitable homogeneous coordinates C = const x1^i y1^j with i != j and D = const x1 y1. Remark (1): at weight (1,0) the conclusion fails, witnessed by C = x^2 y (y+1)^3, D = x y (y+1)."
+  our_notation: "The repository's standing weight-(1,0) hostile control is the authors' own counterexample to dropping b>0. Note its Jacobian is C, not a nonzero constant, so it is a stress test for weighted-form machinery and never a candidate counterexample."
+  uses: []
+
+- id: BCW82-PTSINF
+  paper: bass-connell-wright-1982
+  cite: "Bass, Connell, Wright, Bull. AMS 7 (1982), p. 294, reporting Abhyankar's Tata notes and Makar-Limanov"
+  read: primary-text
+  reader: parallel-reader
+  status: SECONDARY
+  statement: "For n=2, JC2 is equivalent to each curve {F_i=0} having only ONE point at infinity in P^2; and the curves always have AT MOST TWO points at infinity."
+  our_notation: "A counterexample therefore has a component curve with EXACTLY two points at infinity. The RNS survivor's ordinary leading form is the monomial H^r = x^{ru} y^{rv}, so {P=0} meets infinity exactly at [1:0] and [0:1] - precisely two, with no slack. This is the same two-direction picture that Chau 1999 Theorem A then requires to carry Q-poles in BOTH directions."
+  uses: [R19_FIBRE_AT_INFINITY]
+  caveats: "Reported by BCW from Abhyankar and Makar-Limanov; the primary sources have not been read here."
+
+- id: BCW82-T21
+  paper: bass-connell-wright-1982
+  cite: "Bass, Connell, Wright, Bull. AMS 7 (1982), Theorem 2.1, pp. 294-295"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "For F with invertible Jacobian over a characteristic-zero field, invertibility, birationality, injectivity, unramified integral closure, module finiteness, properness, projectivity and the Galois condition are all equivalent."
+  our_notation: "mu = 1 is equivalent to invertibility, so a genuine plane counterexample has mu >= 2. This is the classical source for the consumer our graph calls DEGREE_ONE_FOUR_IDENTITIES."
+  uses: [DEGREE_ONE_FOUR_IDENTITIES]
+
+- id: FRIED01-MOD
+  paper: friedland-2001
+  cite: "Friedland, Ann. Polon. Math. 76 (2001), Introduction, (0.1) and (0.4), pp. 101-103, attributing the equivalences to Stein, Kaliman-Sathaye and Kaliman"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "With L(u) = -f_y u_x + f_x u_y and M = C[C^2]/L(C[C^2]) as a C[f]-module: F is a diffeomorphism iff M is trivial, and JC2 is equivalent to M being a finitely generated C[f]-module for every Jacobian pair."
+  our_notation: "A fourth terminal reformulation, alongside A_f empty, no positive-slope edge, degree divisibility and one point at infinity. A counterexample gives a non-finitely-generated M."
+  uses: [ORIGINAL_DEGREE_ONE]
+  caveats: "Equivalences are attributed by Friedland, not verified against the original sources here."
+
+- id: DO98-T1
+  paper: domrina-orevkov-1998
+  cite: "Domrina, Orevkov, Mat. Zametki 64:6 (1998) 847-862, Theorem 1, p. 848 (Russian original, read on Math-Net.Ru)"
+  read: primary-text
+  reader: parallel-reader
+  status: QUOTED-CHECKED
+  statement: "There is no four-sheeted locally invertible polynomial map of C^2 having exactly ONE dicritical component."
+  our_notation: "Excludes mu = 4 only under the single-dicritical-component restriction. The general mu = 4 exclusion is deferred by the authors to a companion paper we do not have."
+  uses: [ORIGINAL_DEGREE_ONE]
+  caveats: "The local file literature/domrina-orevkov-1998.pdf is DEFECTIVE - it holds only the paper's one-page bibliography. The statement was read from the genuine article on Math-Net.Ru. Replace the local file."

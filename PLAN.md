@@ -69,8 +69,9 @@ one solution is a genuine nondivisible-degree counterexample.
 
 **The survivor is numerically constrained** (`R18_LITERATURE_DEGREE_CONSTRAINTS`,
 checked). `deg P=r(u+v)`, `deg Q=s(u+v)`, `gcd = u+v`, so the published bounds
-give `u+v >= 16`, `u+v != 2p`, and `max(r,s)(u+v) >= 125` unless
-`(deg P,deg Q)=(72,108)`. Read in the primary text of GGV 2017 and GGHV 2022.
+give `u+v >= 16`, composite, `!= 2p`, and `max(r,s)(u+v) >= 125` unless
+`(deg P,deg Q)=(72,108)`. Sources read in the primary text; compositeness is
+Abhyankar et al 1994 Thm 3.6 and is per-pair, not about the minimum.
 Consequences: every CAS-corpus parameter point is excluded for every `(r,s)`;
 `(32,48)` is not a possible counterexample shape; `(72,108)` is the unique
 surviving shape below max degree 125 and is exactly `(u+v,r,s)=(36,2,3)`.

@@ -65,6 +65,11 @@ def survives_literature(u: int, v: int, r: int, s: int, strict_gcd_window: bool)
         return False
     if is_twice_prime(g):
         return False
+    # Abhyankar-van der Put-Heinzer-Sathaye 1994, Theorem 3.6: when neither degree
+    # divides the other - which holds here, since gcd(r,s)=1 with r,s>1 - the gcd is
+    # not 1, not a prime and not 4. A PER-PAIR constraint, unlike the B statements.
+    if sp.isprime(g) or g == 4:
+        return False
     if strict_gcd_window and 16 < g <= 20:
         return False
     if max(d, e) < 125 and {d, e} != {72, 108}:
@@ -78,6 +83,7 @@ def oracle_survives(u: int, v: int, r: int, s: int, strict_gcd_window: bool) -> 
     dd, ee = r * g, s * g
     conditions = [
         g >= 16,
+        not sp.isprime(g) and g != 4,
         not (g % 2 == 0 and sp.isprime(sp.Integer(g) // 2)),
         (g == 16 or g > 20) if strict_gcd_window else True,
         (max(dd, ee) >= 125) or sorted([dd, ee]) == [72, 108],
@@ -158,6 +164,13 @@ def parameter_report() -> dict:
     check("(72,108) i.e. g=36,r=2,s=3 survives", survives_literature(24, 12, 2, 3, False))
     check("g=16 is allowed by the gcd conditions", 16 >= 16 and not is_twice_prime(16))
     check("g=22 is excluded as twice a prime", is_twice_prime(22))
+    check("g=17 is excluded as a prime (Abhyankar et al 1994 Thm 3.6)",
+          not survives_literature(9, 8, 2, 9, False))
+    check("neither degree divides the other, so Thm 3.6 applies",
+          all((r * g) % (s * g) != 0 and (s * g) % (r * g) != 0
+              for g in (16, 18, 21) for r in (2, 3) for s in (5, 7) if gcd(r, s) == 1))
+    allowed_g = [g for g in range(16, 60)
+                 if not sp.isprime(g) and not is_twice_prime(g) and g != 4]
 
     # Heitmann's Corollary 2.26 pairs: check they are consistent with the RNS
     # relations, and that GGHV supersedes them.
@@ -178,6 +191,7 @@ def parameter_report() -> dict:
 
     smallest = sorted({(d + e, g, r, s) for (_u, _v, r, s, g, d, e) in loose})[:6]
     return {
+        "allowed_gcd_values_16_to_59": allowed_g,
         "heitmann_226_pairs": c226,
         "corner_target_list_unproved_source": targets[:8],
         "surviving_quadruples_loose": len(loose),
