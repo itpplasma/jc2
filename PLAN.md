@@ -1,118 +1,91 @@
-# JC2 — R25 conductor-weighted collision frontier
+# JC2 — R25 full-conductor node-meeting frontier
 
 17 September 2026. **OPEN.** Work directly on `main`. No polynomial inverse or genuine polynomial Keller counterexample has been obtained.
 
 ## Terminal contract
 
-For arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, either construct `A,B in C[U,V]` with all four inverse identities, or exhibit an exact characteristic-zero polynomial Keller counterexample with a rigorous noninvertibility certificate. Formal, rational, local, finite-degree, or jet substitutes are not terminal success.
+For arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, either produce all four polynomial inverse identities or an exact characteristic-zero polynomial Keller counterexample with a rigorous noninvertibility certificate.
 
 ## Canonical chain
 
 ```text
-minimal-counterexample reduction -> literal RNS
- -> R23 pre-parameter nonsplitting
- -> R24 polynomial common prefix and H_+ in C[x,y]
- -> raw first native boundary generically saturated          [CLOSED]
- -> Keller flatness + Wang intersection                      [LITERATURE-PROVED]
- -> A=C[P,Q] -> B=C[x,y] etale                              [PROVED]
- -> doubled source diagonal/off-diagonal split by D/kappa   [PROVED]
- -> H_+ target membership in strongest R24 sector            [REFUTED, AUTHOR-PROOF]
- -> Delta_H+ survives in C_off                               [AUTHOR-PROOF]
- -> (2,3) terminal defect = nodal normalization generator    [AUTHOR-PROOF]
- -> ord_t Delta_H+ = 0 on terminal node collision            [AUTHOR-PROOF]
- -> intrinsic node conductor g divides full H_i              [AUTHOR-PROOF]
- -> first coefficient of (beta P+b) Delta_H+                 [PRIMARY OPEN]
+minimal counterexample -> literal RNS
+ -> R23 nonsplitting
+ -> R24 polynomial H_+
+ -> raw first native boundary saturated                    [CLOSED]
+ -> Keller flatness + Wang                                 [LITERATURE-PROVED]
+ -> doubled source diagonal/off-diagonal split             [PROVED]
+ -> H_+ target membership in strongest R24 sector          [REFUTED]
+ -> Delta_H+ nonzero in C_off                              [AUTHOR-PROOF]
+ -> (2,3) nodal normalization defect                       [AUTHOR-PROOF]
+ -> equal-t off-diagonal collision arc                     [AUTHOR-PROOF]
+ -> ord_t((beta P+b)Delta_H+)=delta-1, coefficient exact  [AUTHOR-PROOF]
+ -> decide/control extra full-conductor factor K            [PRIMARY OPEN]
  -> SAME-MAP global incompatibility / constructive survivor
  -> ORIGINAL_DEGREE_ONE / COUNTEREXAMPLE
 ```
 
-Read first: R24 notes `01`--`02`, R25 terminal-algebraization notes `05`--`08`,
-`docs/conductor-companion-intersection.md`, `docs/proof-graph-r25.yaml`, the ledger and literature.
+Read R24 notes `01`--`02`, R25 terminal-algebraization notes `05`--`09`,
+`docs/conductor-companion-intersection.md`, `docs/proof-graph-r25.yaml`,
+the route ledger, and literature.
 
 ## Standing sector
-The RNS survivor is
 
 ```text
-H=x^u y^v,  u,v>0, u!=v, 1<r<s, gcd(r,s)=1,
+H=x^u y^v, u,v>0, u!=v, 1<r<s, gcd(r,s)=1,
 P=H^r+U,
 Q=beta H^s+V,
-H^(r-1)J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa,
+H^(r-1)J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa.
 ```
 
-with literal native rectangles. Current theorems below use primitive `(1,2)`, `u=2d` even, `v>u`, maximal-span squarefree face, and a simple nonzero face root `alpha`; `delta=2v-u`.
+Current results below use primitive `(1,2)`, `u=2d` even, `v>u`,
+maximal-span squarefree face, simple nonzero root `alpha`, and
+`delta=2v-u`.
 
-## Banked equalizer algebra
-R24 constructs an actual polynomial approximate root
+## Equalizer algebra and negative target-descent theorem
 
-```text
-H_+ in C[x,y]
-```
-
-with corner `x^u y^v` and `P-H_+^r` of strictly lower ordinary degree.
-
-For every polynomial `h`, R25 proves under the Keller hypothesis
+R24 gives an actual `H_+ in C[x,y]` with `P-H_+^r` of lower ordinary degree.
+R25 proves, for polynomial `h` under the Keller hypothesis,
 
 ```text
-h in C(P,Q)
-iff h in C[P,Q]
-iff Delta_h=0 in B tensor_A B,
+h in C(P,Q) iff h in C[P,Q] iff Delta_h=0 in B tensor_A B,
 A=C[P,Q], B=C[x,y].
 ```
 
-With sequential divided-difference determinant `D`,
+With divided-difference determinant `D`,
 
 ```text
 D^2=kappa D,
-e=D/kappa,
-C_off=(1-e)(B tensor_A B)
-     = C[x1,y1,x2,y2]/(Delta_P,Delta_Q,D).
+C_off=C[x1,y1,x2,y2]/(Delta_P,Delta_Q,D).
 ```
 
-Thus `H_+ in C[P,Q] iff Delta_H+=0 in C_off`.
-
-## H_+ target descent is impossible at this scope
-At
+At `z=h(t)+t^delta W`,
 
 ```text
-z=h(t)+t^delta W
+P=A(W)+O(t), Q=B(W)+O(t), deg A=r, deg B=s,
+H_+=sum_(j=0)^(delta+1)d_j(z)t^(j-delta), d_0=C.
 ```
 
-R24 has `P=A(W)+O(t)`, `Q=B(W)+O(t)`, `deg A=r`, `deg B=s`, and
-
-```text
-H_+(tz,t^-2/z)
- = sum_(j=0)^(delta+1) d_j(z)t^(j-delta),   d_0=C.
-```
-
-A `W^m` term from row `j` has order at least
-
-```text
-j-delta+m delta = j+(m-1)delta.
-```
-
-If `H_+=Theta(P,Q)`, target membership removes negative terminal powers and the constant term must be
-
-```text
-Theta(A,B)=a+C'(alpha)W.
-```
-
-Hence `C[A,B]=C[W]`. Abhyankar-Moh then forces `deg A|deg B` or `deg B|deg A`, impossible for coprime `1<r<s`. Therefore
+A `W^m` contribution from row `j` has order at least `j+(m-1)delta`.
+If `H_+=Theta(P,Q)`, the constant term is
+`Theta(A,B)=a+C'(alpha)W`, so `C[A,B]=C[W]`.
+Abhyankar-Moh then forces degree divisibility, impossible for coprime
+`1<r<s`. Therefore
 
 ```text
 H_+ notin C[P,Q],
 H_+ notin C(P,Q),
-Delta_H+ !=0 in C_off.
+Delta_H+ != 0 in C_off.
 ```
 
-Do not reopen direct H_+ target membership in this sector.
+## (2,3) normalization and full conductor
 
-## (2,3) terminal normalization defect
 Normalize
 
 ```text
 A=W^2,
 B=W(beta W^2+b),
-g=beta W^2+b,       beta*b!=0.
+g=beta W^2+b, beta*b!=0.
 ```
 
 Then
@@ -123,105 +96,114 @@ Cond(R_i,C[W])=g C[W],
 dim_C C[W]/R_i=1.
 ```
 
-For the terminal `H_+` coefficient `h_0=a+cW`, `c=C'(alpha)!=0`,
+For the terminal coefficient `h_0=a+cW`, `c=C'(alpha)!=0`,
 
 ```text
 [h_0]=c[W] !=0,
 g(h_0-a)=cB.
 ```
 
-At the node preimages `W=+omega,-omega`, `g(omega)=0`,
-
-```text
-h_0(omega)-h_0(-omega)=2c omega !=0.
-```
-
-## New transport gain
-Without assuming target membership,
-
-```text
-H_+(t,W)=S_-(t)+a+cW+O(t),
-```
-
-where every negative-power coefficient in `S_-` is independent of `W`. Hence on any two distinct terminal sections
-
-```text
-ord_t Delta_H+ = 0.
-```
-
-In particular, on the actual `(2,3)` node collision,
-
-```text
-Delta_H+=2c omega+O(t),
-```
-
-so the off-diagonal class is a local unit.
-
-The terminal target curve has normalization `C[W]`; for the represented boundary component the map to target normalization has degree one. After affine coordinates,
-
-```text
-psi_j(W)=W.
-```
-
-The intrinsic node conductor divides the full target conductor:
+The target normalization is `C[W]`; the represented source boundary maps to
+it with degree one. After affine boundary coordinates, `psi_j(W)=W`.
+The full target conductor and companion have
 
 ```text
 H_i(W)=g(W)K(W),
-h_j(W) ~ H_i(W)=g(W)K(W).
+h_j(W) ~ g(W)K(W).
 ```
 
-The extra factor `K` records meetings with other nonproper components.
+`K` records meetings with other nonproper components.
 
-## Primary producer
-At either node preimage,
+## Exact equal-t collision arc and weighted coefficient
+
+Put `n=delta-1`. R24 gives
 
 ```text
-ord_t Delta_H+ = 0,
-ord_t(beta P+b) >= 1.
+P=W^2+a_* t^n+O(t^(n+1)),
+Q=beta W^3+bW+(3/2)beta a_* W t^n+O(t^(n+1)),
+a_*!=0.
 ```
 
-Flatness forbids the target multiple
+Let `g(omega)=0`. Use the same transverse `t` on both source copies and solve
+`Delta_P=Delta_Q=0` near `W_1=omega`, `W_2=-omega`. The tangent matrix
 
 ```text
-(beta P+b) Delta_H+
+[ 2omega  2omega ]
+[ -2b     2b     ]
 ```
 
-from vanishing identically, since that would annihilate a nonzero doubled-source class by a nonzero target element.
-
-Compute its **first positive valuation and leading coefficient on the true off-diagonal collision branch**. Equivalent one-copy observable:
+has determinant `8bomega!=0`, so the off-diagonal arc exists uniquely.
+Its first shifts are
 
 ```text
-R=(beta P+b)(H_+-a)-cQ.
+W_1= omega-(3a_*/(4omega))t^n+O(t^(n+1)),
+W_2=-omega+(3a_*/(4omega))t^n+O(t^(n+1)).
 ```
 
-Its terminal constant term vanishes; it is not assumed to be a target polynomial or legal shear.
+The common negative part of `H_+` cancels because both copies use the same `t`.
+Hence
 
-Exact tactics: solve `Delta_P=Delta_Q=D=0` one order beyond the terminal node
-with both source expansions; compute the first nonzero coefficient of
-`(beta P+b)Delta_H+`; compare its order with `h_j=gK`; turn an incompatibility
-into the same-map contradiction, otherwise preserve the coefficient as
-constructive collision data. Do not restart generic conductor theory or the
-unrestricted row staircase.
+```text
+Delta_H+=2c omega+O(t),
+beta P+b=-(beta a_*/2)t^n+O(t^(n+1)),
+```
+
+and
+
+```text
+(beta P+b)Delta_H+
+ = -beta a_* c omega t^(delta-1)+O(t^delta).
+```
+
+The leading coefficient is nonzero. Also
+
+```text
+g(W_1)=-(3beta a_*/2)t^(delta-1)+O(t^delta),
+(beta P+b)/g(W_1) -> 1/3.
+```
+
+Do not use the one-copy observable `(beta P+b)(H_+-a)-cQ` without separately
+controlling the possible common negative terminal part of `H_+`.
+
+## Primary producer — the extra conductor factor K
+
+The remaining sharp dichotomy is
+
+```text
+K(omega)K(-omega) != 0:
+    the node is intrinsically isolated inside the full nonproper curve.
+    Compare the exact companion leading scalar on both branches with the
+    1/3 interior-deformation ratio above.
+
+K(omega)K(-omega) = 0:
+    another nonproper component meets the node.
+    Classify and exploit that forced same-target meeting.
+```
+
+Order alone is not a contradiction in the first case: both the intrinsic
+companion zero and the weighted collision have order `delta-1`.
 
 ## Blocked inferences
 
-Do not use:
-- centered terminal cokernels without transporting native spaces;
-- approximate-root status/integrality as target membership;
-- target torsion searches: flatness eliminates them;
-- nonzero `C_off` as a finite-etale contradiction without properness;
-- `g` as the whole full conductor unless `K` is controlled;
-- local formal recentering as a polynomial source automorphism;
-- conductor specialization without the actual collision class;
-- formal/rational/common-power controls as polynomial Keller examples.
+Do not use centered terminal cokernels without transported native spaces;
+approximate-root status as target membership; target torsion searches;
+nonzero `C_off` as a finite-etale contradiction; `g=H_i` without controlling
+`K`; local recentering as a plane automorphism; generic conductor theory
+without the concrete collision class; or formal/rational controls as Keller
+examples.
 
 ## Evidence
 
-Retained exact checks: R24 global-prefix `660/660`, R24 terminal-Newton `78/78`, R25 terminal-saturation `97/97`, R25 first-native/control `28/28`, raw-shift replay `11/11`.
-The embedding obstruction, unit collision valuation, and conductor-factor transport are **AUTHOR-PROOF** pending independent review. No repository-wide gate or formal proof is claimed by this connector run.
+Retained exact checks: R24 global-prefix `660/660`, terminal-Newton `78/78`,
+R25 terminal-saturation `97/97`, first-native/control `28/28`, raw-shift
+`11/11`. New R25 results remain **AUTHOR-PROOF** pending independent review.
+No repository-wide gate or formal proof is claimed by this connector run.
 
 ## Exact next action
 
-Compute the first nonzero coefficient of `(beta P+b)Delta_H+` on the true `(2,3)` off-diagonal branch and compare its valuation with `h_j=gK`.
+Decide whether `K(omega)K(-omega)=0`. If nonzero, compute the retained
+companion leading scalar at both node branches and compare it with the exact
+`1/3` deformation ratio. If zero, use the forced additional nonproper-component
+meeting.
 
 Terminal verdict: **OPEN**.

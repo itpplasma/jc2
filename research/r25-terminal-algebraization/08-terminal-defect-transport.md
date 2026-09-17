@@ -56,11 +56,13 @@ QED.
 
 Unlike the conditional lemma in note 07, this statement does **not** assume
 that `H_+` descends to the target.  Individual values of `H_+` may still have
-a common divergent part; the difference of two terminal values does not.
+a common divergent part; the difference of two terminal values does not when
+the same transverse parameter is used on both source copies.
 
-## 2. Exact valuation of the collision difference
+## 2. Exact valuation on an equal-t terminal pair
 
-Let two terminal sections have
+Fix the **same transverse parameter `t` on both source copies** and let two
+terminal sections have
 
 ```text
 W_1(t)=w_1+O(t),        W_2(t)=w_2+O(t),
@@ -80,7 +82,9 @@ Hence
 ord_t Delta_H+ = 0                                     (5)
 ```
 
-on every such distinct terminal pair.
+on every such equal-`t` distinct terminal pair.  This does not yet assert the
+same valuation on an arbitrary two-parameter off-diagonal arc with different
+`t_1,t_2`; the equal-`t` collision arc is constructed in the next packet.
 
 For the `(r,s)=(2,3)` nodal survivor,
 
@@ -90,17 +94,15 @@ B=W(beta W^2+b),
 g=beta W^2+b,
 ```
 
-let `omega` satisfy `g(omega)=0`.  The two normalization points
-`w_1=omega`, `w_2=-omega` have the same target value.  Therefore the actual
-off-diagonal class has
+let `omega` satisfy `g(omega)=0`.  On an equal-`t` pair tending to the two
+normalization points `+omega,-omega`, equation (4) becomes
 
 ```text
 Delta_H+ = 2 c omega + O(t),       2c omega !=0.         (6)
 ```
 
-It is a unit in the completed local off-diagonal collision branch at the
-terminal point.  This is stronger than merely knowing that the global class
-is nonzero.
+Once the doubled collision equations are solved with equal `t`, this is a
+unit on that completed off-diagonal arc.
 
 ## 3. W is the target normalization coordinate
 
@@ -111,10 +113,8 @@ boundary.  Its coordinate ring in the quadratic-cubic case is
 R_i=C[A(W),B(W)].
 ```
 
-R24 gives `C(A,B)=C(W)`.  Also `W` is integral over `C[A]` (after scaling
-the leading coefficient of `A`, it satisfies the monic equation obtained from
-`A(T)-A(W)`).  Therefore the integral closure of `R_i` in its fraction field
-is exactly
+R24 gives `C(A,B)=C(W)`.  Also `W` is integral over `C[A]`; therefore the
+integral closure of `R_i` in its fraction field is
 
 ```text
 R_i^nu=C[W].                                            (7)
@@ -123,52 +123,35 @@ R_i^nu=C[W].                                            (7)
 Thus `W` is a global affine coordinate on the normalization `D_i^nu`.
 
 For the boundary component `E_j` represented by this terminal chart, the
-factorization
-
-```text
-E_j -> D_i^nu -> D_i
-```
-
-restricts on the terminal chart to the identity parameter `W`.  Hence its
-function-field degree is one.  In the notation of
-`docs/conductor-companion-intersection.md`,
+factorization `E_j -> D_i^nu -> D_i` restricts on the terminal chart to the
+identity parameter `W`.  Hence its function-field degree is one.  In the
+notation of `docs/conductor-companion-intersection.md`,
 
 ```text
 f_j=1.                                                  (8)
 ```
 
-After affine choices of the two `A^1` coordinates we may take
+After affine choices of coordinates we may take
 
 ```text
 psi_j(W)=W,       psi_j'=1.                             (9)
 ```
 
-This is a statement about the boundary map, not a polynomial automorphism of
-the original source plane.
+This is a boundary-map statement, not a polynomial automorphism of the
+original source plane.
 
 ## 4. The intrinsic node factor divides the full target conductor
 
-For
-
-```text
-R_i=C[W^2,W(beta W^2+b)] subset C[W],
-```
-
-note 07 proved
+For `R_i=C[W^2,W(beta W^2+b)] subset C[W]`, note 07 proved
 
 ```text
 Cond(R_i,C[W])=g(W)C[W],       g=beta W^2+b.            (10)
 ```
 
-The full reduced nonproper curve may have other components.  Let `H_i(W)` be
-the target-conductor generator on the normalization of `D_i`, in the notation
-of the conductor/companion theorem.
-
-At each normalization branch of a singularity of `D_i`, the full-curve
-conductor exponent equals the intrinsic branch conductor exponent plus the
-intersection orders with the other reduced target components.  This is
-exactly the branchwise content behind equation (C11) of the conductor packet.
-The node has intrinsic exponent one at both `+omega` and `-omega`.  Therefore
+Let `H_i(W)` be the full reduced nonproper-curve conductor generator on the
+normalization of `D_i`.  The full branch conductor exponent is the intrinsic
+one plus intersection orders with other reduced target components.  The node
+has intrinsic exponent one at both `+omega` and `-omega`; therefore
 
 ```text
 g(W) divides H_i(W).                                    (11)
@@ -180,81 +163,56 @@ Write
 H_i(W)=g(W) K(W).                                       (12)
 ```
 
-The extra factor `K` records meetings with other nonproper components (and is
-a unit at the node when no such component passes through it).
-
-Using (9), the proved companion identity becomes, up to a nonzero scalar,
+The extra factor `K` records meetings with other nonproper components.  Using
+(9), the proved companion identity becomes, up to a nonzero scalar,
 
 ```text
 h_j(W)=H_i(W)=g(W)K(W).                                 (13)
 ```
 
 Consequently the retained companion meets this same boundary component at
-both node preimages.  Its scheme multiplicity there is at least one, with any
-excess measured exactly by `K`.
+both node preimages, with any excess multiplicity measured by `K`.
 
 ## 5. The sharp next coefficient
 
-Equations (6) and (11) place the two relevant objects on opposite sides of the
-valuation boundary:
+At either node preimage the target polynomial `G=beta P+b` has zero terminal
+constant term, while the equal-`t` difference above has nonzero constant term.
+To turn this into an actual valuation of `G Delta_H+`, one must first prove
+that the true doubled collision equations admit an off-diagonal arc with the
+same transverse parameter on both copies.
 
-```text
-ord_t Delta_H+ = 0,
-ord_t (beta P+b) >= 1                                  (14)
-```
+That is the next finite calculation.  It uses the R24 normal form through
+order `delta-1` and the transverse-node implicit-function theorem.  Once such
+an arc is constructed, the explicit leading coefficient—not mere
+nonvanishing—is the useful datum.
 
-at either node preimage, because `beta A(±omega)+b=0`.
-
-On the doubled collision branch the target values agree, so multiplication by
-the target polynomial is unambiguous:
-
-```text
-(beta P+b) Delta_H+.                                   (15)
-```
-
-Its constant terminal coefficient vanishes, while `Delta_H+` itself is a
-unit.  Flatness forbids (15) from vanishing identically in the doubled source,
-because that would be a nonzero target annihilator of `Delta_H+`.
-
-Therefore (15) has a **finite positive first valuation** on any actual
-off-diagonal branch through the node.  Determining that valuation and its
-leading coefficient is now the first unsupported same-map step.
-
-Equivalently, on one source copy the terminal conductor relation
-
-```text
-g(h_0-a)=cB                                             (16)
-```
-
-suggests examining the actual polynomial
-
-```text
-R=(beta P+b)(H_+-a)-cQ.                                (17)
-```
-
-Its terminal constant coefficient vanishes.  Formula (17) is not asserted to
-be a target polynomial and is not a legal target shear; it is a concrete
-original-ring observable whose first nonzero terminal coefficient measures
-the failure of the intrinsic conductor identity to extend off the boundary.
+Do **not** replace this doubled-source calculation by the one-copy expression
+`(beta P+b)(H_+-a)-cQ`: because `H_+` may have a common negative terminal
+part, multiplying one copy by a vanishing target factor can mix that negative
+part into the coefficient being measured.  The doubled difference is the
+safe object: its common negative part cancels when the two copies use the same
+`t`.
 
 ## 6. Exact next attack
 
-Compute the first nonzero terminal coefficient of either (15) on the true
-off-diagonal collision branch or, equivalently after tracking the two source
-copies, the defect (17).  Then compare it with the order of the actual
-companion generator `h_j=gK`.
+Use
 
-There are only two useful outcomes:
+```text
+P=W^2+a_* t^(delta-1)+O(t^delta),
+Q=beta W^3+bW+(3/2) beta a_* W t^(delta-1)+O(t^delta)
+```
 
-- the coefficient/order forced by the Keller equations is incompatible with
-  the companion intersection multiplicity, giving the desired same-map
-  contradiction;
-- it is compatible, in which case its exact value becomes the next
-  constructive datum for solving the surviving global collision system.
+on both source copies.  Set the same transverse parameter `t`, start at the
+two node points `W=+omega,-omega`, and solve `Delta_P=Delta_Q=0` for the two
+`W`-corrections.  Then compute the first nonzero coefficient of
 
-Do not replace this calculation by a generic conductor argument.  The new
-information is precisely that the collision observable is a unit while the
-full conductor contains the explicit nodal factor.
+```text
+(beta P+b) Delta_H+.
+```
+
+Compare its order with the pullback of the actual companion generator
+`h_j=gK`.  An incompatibility gives the desired same-map contradiction;
+compatibility supplies the next exact constructive collision datum.
 
 No polynomial inverse and no genuine polynomial Keller counterexample is
 obtained here.  JC2 remains OPEN.
