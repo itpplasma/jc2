@@ -79,10 +79,14 @@ terminal normal form of the hard core, not a small subproblem.
    contradiction**: `Delta = p_1 C'' - p_1' C' = 0` at the root, with the real
    survivor family `p_1 = lambda C'`. The open question is now the coupled `P,Q`
    system with `kappa != 0`.
-3. **High channels.** Faber scalarity is claimed to make every canonical digit of
-   index `>= r` vanish automatically, which would retire the high-channel route -
-   but it is in unresolved TENSION with the carry-safe channel's nontrivial
-   `deg_y J(D,E_{s-1}) < v`. Resolving that is item 0.
+3. **High channels are retired, on a proved basis** (`R21_FABER_SUBSUMES_CARRY`).
+   The tension is resolved: there was no basis mismatch, and Faber scalarity
+   subsumes the carry-safe channel. The condition `deg_y J(D,E_{s-1}) < v` is
+   true and - once an extraneous `E_i` in the blocking family is removed, a bug
+   found and confirmed by direct expansion - general for all `r,s,n`; but it is
+   AUTOMATICALLY implied for any Keller mate, so it filters nothing and can
+   never pin `E_{s-1}` to a constant. Only the CONSTANT case survives from that
+   packet.
 4. **Four routes died.** Kaliman inside RNS, the residue-pairing rank (identically
    zero by a theorem), Keller-variety connectivity (the scaling family
    `F_t = t^-1 F(tx,ty)`), and - by prior art - the slope-one closure's novelty.
@@ -117,7 +121,8 @@ polynomial information over new necessary identities.
    incompatibility with `kappa!=0` or classify the surviving coupled family.
    Do not use P-only criticality or another finite prefix.
 
-3. **Low Faber/native-support closure — new primary algebraic gap.**
+3. **Low Faber/native-support closure — now the ONLY algebraic route**
+   (item 0 is closed; high channels are provably exhausted).
    Start from the independently passed scalar Faber classification. Compute the
    first low digit among `C_0,...,C_(r-1)` on which the literal RNS rectangle
    imposes a nontrivial restriction. In resonant strata quotient the free scalar

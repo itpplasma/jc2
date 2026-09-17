@@ -710,7 +710,7 @@ nodes:
   depends_on: [R19_DADIC_CARRY_FALSIFIER, R19_APPROXIMATE_ROOT_FRAME]
   statement: "The canonical digit of the D-adic expansion satisfies TrueDigit_k = digit(RawCoeff_k) + carry(RawCoeff_{k-1}). The unreduced sum has RawCoeff_{r+s-2} = r J(D,E_{s-1}) and nothing else, and no raw term reaches index r+s-1 at all, so channel r+s-1 can only receive carry(r J(D,E_{s-1})). Degree bounds on every competing family show it is uncontaminated whenever r=2 (any v) or v<=3 (any r), giving TrueDigit_{r+s-1} = r carry_D(J(D,E_{s-1}))."
   result: "J(P,Q)=kappa forces that digit to vanish, so the correct necessary condition at the carry-safe channel is deg_y J(D,E_{s-1}) < v - strictly WEAKER than J(D,E_{s-1})=0, which the carry falsifier had already refuted. This is the repaired version of the question the dashboard asked this afternoon."
-  boundary: "Restricted to r=2 or v<=3. For r>=3 with v>=4 the family j A_j E_i J(D,E_i) can reach index r+s-1; whether it actually does is the named open gap. Neither this condition nor exact vanishing constrains a CONSTANT E_{s-1} at all - the Tschirnhausen-shift heuristic is worked only to first order."
+  boundary: "SUPERSEDED IN PART, 18 September. The r=2 / v<=3 restriction is lifted - the blocking family was written j A_j E_i J(D,E_i) with an extraneous E_i, and with the corrected bracket j A_j J(D,E_i) the formula holds for all r,s,n. But the resulting condition is automatically implied for any Keller mate (R21_FABER_SUBSUMES_CARRY), so it filters nothing. What remains open from this packet is only the CONSTANT case, where the Tschirnhausen-shift argument is worked to first order."
   files:
   - research/r20-compositeness/00-top-equation.md
   - research/r20-compositeness/02-verdict.md
@@ -754,7 +754,7 @@ nodes:
   depends_on: [R19_FABER_CHANNEL_EQUIVALENCE]
   statement: "For a polynomial Keller mate every Faber coefficient is a complex scalar, and every canonical D-adic digit of index >= r then vanishes automatically for arbitrary scalar Faber combinations."
   result: "If sustained, high-channel algebra cannot force the high scalars to vanish, and the whole high-channel direction is a dead end by a theorem rather than by exhaustion. The live obstruction moves to the low digits C_0..C_{r-1} with the literal RNS support."
-  boundary: "TENSION, unresolved: R20_CARRY_SAFE_CHANNEL derives a NONTRIVIAL condition deg_y J(D,E_{s-1}) < v at channel r+s-1, which is itself an index >= r. Either automatic vanishing makes that condition vacuous - in which case R20_CARRY_SAFE_CHANNEL's result line is superseded and must be marked - or the two statements concern different objects and the difference must be stated. No argument on main resolves this, and the strategic retirement of the high-channel route rests on it."
+  boundary: "TENSION RESOLVED, 18 September, in favour of this node - see R21_FABER_SUBSUMES_CARRY. Both packets use the same monic-in-y D, the same canonical digit and the same deg_y D, so there was no basis mismatch. The carry-safe condition is true and, after a bug fix, general for all r,s,n, but it is AUTOMATICALLY IMPLIED once Q is a Keller mate, so it adds no filtering power and can never pin E_{s-1} to a constant. The high-channel direction is retired on a proved basis rather than a guess."
   files:
   - research/r20/approxroot-faber-terminal/verify_canonical_channels.py
 
@@ -787,6 +787,17 @@ nodes:
   - research/r21-reverse-af/01-first-layer.md
   - research/r21-reverse-af/check_reverse.py
   checker: research/r21-reverse-af/check_reverse.py
+
+- id: R21_FABER_SUBSUMES_CARRY
+  status: AUTHOR-PROOF
+  depends_on: [R20_FABER_SCALARITY, R20_CARRY_SAFE_CHANNEL]
+  statement: "Faber scalarity subsumes the carry-safe channel. Four lemmas, independently re-derived: deg_y J(F,Theta_m) <= d-2 for Faber polynomials of any monic F; arbitrary scalar Faber combinations inherit that bound with no Keller hypothesis; the bound forces every canonical D-adic digit of index >= r to vanish by uniqueness of the digit expansion; and a genuine Keller mate is forced into the scalar-Faber family."
+  result: "No basis mismatch existed. The carry-safe condition is true and, once an extraneous E_i factor is removed from the blocking family, general for all r,s,n - but it is automatically implied for any Keller mate and therefore adds zero filtering power. The high-channel direction is retired on a proved basis."
+  boundary: "Imports, spot-checked but not reproved, that Faber positive parts are genuine polynomials for a monic F. The CONSTANT E_{s-1} case is untouched and remains open."
+  files:
+  - research/r21-faber-tension/01-resolution.md
+  - research/r21-faber-tension/check_tension.py
+  checker: research/r21-faber-tension/check_tension.py
 
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS

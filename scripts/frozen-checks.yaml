@@ -389,12 +389,12 @@ R20_CARRY_SAFE_CHANNEL:
   date: '2026-09-17'
   expect: '"status": "PASS"'
   files:
-    research/r20-compositeness/00-top-equation.md: cdbbac91c7bdbd37a0a1daee07b7aebce8f4eab61c2c4cd6e0984118abd684a2
+    research/r20-compositeness/00-top-equation.md: 20aa779215b1fe08966fdd0518eb703d5945e9ec8ea85eaac077f92575db663a
     research/r20-compositeness/02-verdict.md: 5a1f6ec9231d94fe65d71066ffd6649f1eba3da5ea26a30f333e5275988ee743
     research/r20-compositeness/check_compositeness.py: bcdd4391e5a4b49188f60ce772b1d4cdb86c9bd696cfa9566f688cf74905240d
   provenance: gate-run
   result: PASS
-  seconds: 0.68
+  seconds: 0.71
 R20_COMPOSITE_FIBRE_LEMMA:
   cap_seconds: 600
   command:
@@ -473,11 +473,30 @@ R20_RESIDUE_RANK_DEAD:
   provenance: gate-run
   result: PASS
   seconds: 10.57
+R21_FABER_SUBSUMES_CARRY:
+  cap_seconds: 600
+  command:
+  - python3 research/r21-faber-tension/check_tension.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/r21-faber-tension/01-resolution.md: f972bf02cef7d40fec82a2d65e9c6885b831c4e45e545ee88427d3ace926b033
+    research/r21-faber-tension/check_tension.py: 1bdbbaf5a2a08754c60599fca3f1d5ef31fd87e4e779cc267ced0f5d6bc27733
+  provenance: gate-run
+  result: PASS
+  seconds: 0.64
 R21_REVERSE_AF_PROBE:
   cap_seconds: 900
   command:
   - python3 research/r21-reverse-af/check_reverse.py
   cwd: .
-  date: '2026-09-18'
+  date: '2026-09-17'
   expect: 'PASS: \d+/\d+ checks passed'
-  provenance: controller-integration
+  files:
+    research/r21-reverse-af/01-first-layer.md: 05450d4a7a2b94a3b8331dfdcedab9c1f08c22e1829e0a8a272710a547964724
+    research/r21-reverse-af/02-verdict.md: 8550bc261155bd42ea266cadd863611e411a6151db8896bd4488e75566d733b2
+    research/r21-reverse-af/check_reverse.py: c6b03dd878e7d0d031c01a6eab5472f95c621fd31a206e770eb05dc5f7302c0f
+  provenance: gate-run
+  result: PASS
+  seconds: 0.33

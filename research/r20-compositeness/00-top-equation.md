@@ -1,3 +1,11 @@
+> **BUG FOUND AND CORRECTED, 18 September.** The family written here as
+> `j A_j E_i J(D,E_i)` carries an extraneous `E_i`; the correct bracket is
+> `j A_j J(D,E_i)`. Confirmed by direct symbolic Leibniz expansion in
+> `research/r21-faber-tension/`. With the correction the `r=2 / v<=3`
+> restriction below is unnecessary and the formula holds for all `r,s,n` - but
+> the resulting condition is automatically implied for any Keller mate, so it
+> filters nothing. See `R21_FABER_SUBSUMES_CARRY`.
+
 # The true top D-adic channel
 
 Status: **AUTHOR-PROOF, restricted scope** (proved for `r=2` at any `v`, or

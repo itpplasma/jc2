@@ -223,3 +223,184 @@ def quarantine_index_independence():
                     [sp.Symbol(f'e{j}1') for j in range(max_j_allowed+1, s)]
         check(f"C_{k} independent of e_j, j>{max_j_allowed}",
               not (syms & set(forbidden)))
+
+
+# ---------------------------------------------------------------------------
+# C. Resonant target shear Q -> Q + c*P^k: low-digit side effect (item 4)
+# ---------------------------------------------------------------------------
+
+def resonant_shear_low_digits():
+    """Q -> Q+c*P^k preserves J(P,Q) exactly (standard chain rule, verified
+    directly, not assumed) and shifts the TOP boundary scalar e_{s-1} by c
+    (already independent-pass on main). NEW here: its effect on the LOW
+    digits j<r is e_j -> e_j + c*digit_j(R^k), not a free/independent
+    direction -- verified for k=1 and k=2."""
+    D = Y**2 + X*Y + 1
+    r = 2
+    a0 = sp.Symbol('a0') + sp.Symbol('a0y')*Y
+    A = [a0, 0, 1]
+    P = assemble(A, D)
+    c = sp.Symbol('c')
+    for k in (1, 2):
+        Rk = sp.expand(a0**k)
+        digRk = digits(Rk, D)
+        digPk = digits(sp.expand(P**k), D)
+        low_digRk = [digRk[i] if i < len(digRk) else sp.S.Zero for i in range(r)]
+        low_digPk = [digPk[i] if i < len(digPk) else sp.S.Zero for i in range(r)]
+        check(f"P^{k}: low digits (j<r) equal low digits of R^{k}",
+              all(sp.expand(low_digRk[i] - low_digPk[i]) == 0 for i in range(r)))
+        check(f"P^{k}: leading digit sits exactly at index r*k={r*k}",
+              len(digPk) - 1 == r*k)
+        # exact Jacobian invariance of the shear, independent oracle
+        s_ = 5 if k == 2 else 3  # matching resonance s-1=r*k
+        e = [sp.Symbol(f'g{j}') for j in range(s_)]
+        beta = sp.Symbol('beta')
+        Q = assemble(e + [beta], D)
+        Jbefore = jac(P, Q)
+        Jafter = jac(P, sp.expand(Q + c*P**k))
+        check(f"k={k}: J(P,Q+c P^k)=J(P,Q) exactly (legal shear)",
+              sp.expand(Jbefore - Jafter) == 0)
+        # top boundary scalar shift, independently reconstructed
+        Qshift = sp.expand(Q + c*P**k)
+        digQ, digQs = digits(Q, D), digits(Qshift, D)
+        check(f"k={k}: top digit e_(s-1) shifts by exactly c",
+              sp.expand((digQs[s_-1] if s_-1 < len(digQs) else 0)
+                        - (digQ[s_-1] if s_-1 < len(digQ) else 0) - c) == 0)
+
+
+# ---------------------------------------------------------------------------
+# D. Nonresonant case: no legal Q->Q+F(P) can touch e_{s-1} (item 4)
+# ---------------------------------------------------------------------------
+
+def nonresonant_exclusion():
+    """If s is not congruent to 1 mod r (nonresonant), every RNS-support
+    -legal shear Q -> Q+F(P) (deg_total F(P) <= deg_total Q = s*n, else it
+    would overwrite Q's own leading H^s corner) has F(P)'s D-adic digit
+    support contained in [0, r*floor(s/r)] with r*floor(s/r) <= s-2 < s-1.
+    So NO legal such move can shift e_{s-1} at all. Verified by exhibiting
+    the digit range of every legally-addable power, for a concrete
+    nonresonant (r,s)."""
+    D = Y**2 + X*Y + 1
+    r, s = 3, 5  # s-1=4, not a multiple of r=3: nonresonant
+    check("r,s genuinely nonresonant", (s - 1) % r != 0)
+    Mmax = s // r
+    check("Mmax = floor(s/r) satisfies r*Mmax <= s-2",
+          r*Mmax <= s - 2)
+    a0 = sp.Symbol('a0') + sp.Symbol('a0y')*Y
+    a1 = sp.Symbol('a1') + sp.Symbol('a1y')*Y
+    A = [a0, a1, 0, 1]
+    P = assemble(A, D)
+    for m in range(0, Mmax + 1):
+        Pm = sp.expand(P**m) if m > 0 else sp.S.One
+        dig = digits(Pm, D) if Pm != 0 else [sp.S.Zero]
+        top = len(dig) - 1
+        check(f"P^{m}: digit support top index r*m={r*m} (<=s-2, misses s-1={s-1})",
+              top == r*m and r*m <= s - 2)
+
+
+# ---------------------------------------------------------------------------
+# E. Literal RNS support vs. total degree on the low digits (item 3)
+# ---------------------------------------------------------------------------
+
+def rns_support_probe(u, v, r):
+    """Build P=H^r+U natively (H=x^u y^v, U on the closed rectangle minus
+    the northeast corner, fully generic coefficients), shear to (X,Y),
+    compute D=delta_r(P) via the Faber positive-part construction (an
+    independent construction of D, not the digit-division machinery), and
+    read off the literal bidegree support actually achieved by a_0=R."""
+    ru, rv = r*u, r*v
+    n = u + v
+    Uexpr = 0
+    for a in range(ru + 1):
+        for b in range(rv + 1):
+            if a == ru and b == rv:
+                continue
+            Uexpr += sp.Symbol(f'U_{a}_{b}') * x**a * y**b
+    Pnat = (x**u * y**v)**r + Uexpr
+    Psh = sp.expand(Pnat.subs({x: X + Y, y: Y}))
+    check(f"u={u},v={v},r={r}: deg_X(P_sheared)=deg_x(P_native)=r*u exactly (shear invariance)",
+          sp.Poly(Psh, X).degree() == ru)
+    D = faber(Psh, n)
+    a0 = sp.expand(Psh - D**r)
+    # independent oracle for D: P - D^r must have Y-degree < (r-1)*n
+    check(f"u={u},v={v},r={r}: D is the actual r-th approximate root",
+          sp.Poly(a0, Y).degree() < (r - 1) * n if a0 != 0 else True)
+    degX_a0 = sp.Poly(a0, X).degree()
+    return ru, n, degX_a0
+
+
+def support_beyond_total_degree():
+    """The DISCIPLINE test: does the literal 2D rectangle (as opposed to the
+    total-degree consequence already available by extending note 03's own
+    argument symmetrically from S to R) impose anything sharper on the low
+    digits? A first small witness looked like YES (deg_X(a_0)<=r*u, tighter
+    than the total-degree bound r*n-1); this is deliberately FALSIFIED here
+    on a second witness, exactly the kind of naive small-case reading the
+    carry falsifier warns against. The honest, checked conclusion is
+    reported in 01-support-restrictions.md, not asserted here."""
+    ru1, n1, dx1 = rns_support_probe(1, 2, 2)
+    check("witness A (u=1,v=2,r=2): deg_X(a_0) <= r*u looked true",
+          dx1 <= ru1)
+    ru2, n2, dx2 = rns_support_probe(1, 3, 2)
+    check("witness B (u=1,v=3,r=2): deg_X(a_0) <= r*u is FALSE (falsifies witness A as a general claim)",
+          dx2 > ru2)
+    total_deg_bound_1 = r_val = 2 * n1 - 1
+    total_deg_bound_2 = 2 * n2 - 1
+    check("witness A: deg_X(a_0) respects the total-degree bound r*n-1",
+          dx1 <= total_deg_bound_1)
+    check("witness B: deg_X(a_0) respects the total-degree bound r*n-1",
+          dx2 <= total_deg_bound_2)
+
+
+# ---------------------------------------------------------------------------
+# F. Mandatory discipline: nothing here secretly also proves r=1
+# ---------------------------------------------------------------------------
+
+def r_equals_one_is_vacuous():
+    """The whole low-digit construction leans on a_{r-1}=0 with r-1>=1, and
+    on R having genuine digits a_0,...,a_{r-2} with r-2>=0. At r=1, R=P-D
+    is identically 0 (D=P exactly, deg_Y R<0 is impossible other than R=0):
+    there is no a_0, the 'quarantine' sum is empty, and C_0=kappa alone
+    remains with no low-digit content at all. Confirms the construction
+    does not silently specialize to (and therefore does not prove anything
+    about) the r=1 case, per the mandatory discipline check."""
+    D = Y**2 + X*Y + 1
+    r = 1
+    A = [0, 1]  # a_{r-1}=a_0=0 (forced, vacuously), a_r=a_1=1; no a_0..a_{r-2} slot at all
+    check("r=1: R has no digit slots (r-2<0)", r - 2 < 0)
+    P = assemble(A, D)
+    check("r=1: P=D exactly, R=P-D^1=0 identically",
+          sp.expand(P - D**r) == 0)
+
+
+def main():
+    t0 = time.time()
+    control_identity_map()
+    control_shear_invariance()
+    control_carry_falsifier()
+    low_digit_fixtures()
+    quarantine_index_independence()
+    resonant_shear_low_digits()
+    nonresonant_exclusion()
+    support_beyond_total_degree()
+    r_equals_one_is_vacuous()
+    failed = [name for name, ok in CHECKS if not ok]
+    out = {
+        "status": "PASS" if not failed else "FAIL",
+        "checks": len(CHECKS),
+        "failed": failed,
+        "seconds": round(time.time() - t0, 2),
+        "scope": ("Low canonical digits C_0..C_{r-1} of J(P,Q) in the monic "
+                  "D-adic frame: closed form, quarantine structure, resonant "
+                  "and nonresonant target-shear analysis, and a falsified-"
+                  "then-corrected reading of the literal RNS rectangle's "
+                  "effect on the low digits. Exact finite regression, not a "
+                  "universal CAS proof."),
+    }
+    Path(__file__).with_name("verification.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+    return 0 if not failed else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
