@@ -1,14 +1,14 @@
 metadata:
-  checkpoint: 9
+  checkpoint: 10
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: 922c74c0a2a6991a517e6f8eb689f54c36cf590e
-  observed_main: b895864b5c5b5189b9f1c0e55a553522dedbd8c9
+  previous_checkpoint: 2d86a578f36cc56203a8fa6fe74e14ca48d5281b
+  observed_main: 1652dbe5a0feb653b4c9e5f14bfae667b59b0618
   terminal_verdict: OPEN
   terminal_success: false
   labels: [INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN]
-  semantics: 'Alternative routes are not cumulative prerequisites. Static fixed-surface coverage does not need a changing-source invariant. A family theorem is never arbitrary coverage.'
+  semantics: 'Alternative routes are not cumulative prerequisites. Formal rectifications are bookkeeping, not polynomial source changes. Family and finite-support exclusions are never arbitrary coverage.'
 
 requested_delta:
   REQUESTED_R16_R15_PACKETS:
@@ -16,98 +16,97 @@ requested_delta:
     statement: 'Named producer refs remain deleted after consolidation and their audited integrated packets have no newly observed mathematical successor under those refs.'
   MAIN_STATUS_DELTA:
     label: DUPLICATE
-    sha: b895864b5c5b5189b9f1c0e55a553522dedbd8c9
-    statement: 'Only PLAN status lines launching R17 sparse-support work.'
+    sha: 1652dbe5a0feb653b4c9e5f14bfae667b59b0618
+    statement: 'Only PLAN status additions since checkpoint-9 main.'
 
-r17_independent_passes:
-  R17_WRONSKIAN_GAP:
+new_rns_structure:
+  R17_ALL_ROW_RECURRENCE:
     label: INDEPENDENT-PASS
-    sha: c7b5936fe66879c9f5bb8be32f7290d38776475a
-    statement: 'For coprime r,s>1 and deg_x P,Q>=2, s Q P_x-r P Q_x is not in C[y]; hence the power-difference has the stated strict x/y degree lower bounds.'
-    guard: 'Necessary lower bound only; no RNS upper bound.'
+    shas: [18f965dfb5e91c4140352bda4cb0d0b23cf378de, 2b96bc8e4d1702896e8cd4ad278b958901792364]
+    statement: 'The full native Jacobian admits an exact formal diagonalization: L_j=u a T_j_prime-(su-j)a_prime T_j=0 for 1<=j<N, with r a^(r-1)L_N=kappa at N=u(r+s)-1.'
+    guard: 'h,z,xi are formal series only; T_j need not terminate when native P,Q do.'
 
-  R17_CYCLIC_ONE_BLOCK:
+  R17_23_THIRD_ROW_DIVISIBILITY:
     label: INDEPENDENT-PASS
-    sha: c7b5936fe66879c9f5bb8be32f7290d38776475a
-    statement: 'P=x+f(x)y^d with d>=2 and nonconstant f has no polynomial Keller mate; rational mates obey d*deg_x(q)=deg(f)-1.'
+    sha: 18f965dfb5e91c4140352bda4cb0d0b23cf378de
+    depends_on: [R17_ALL_ROW_RECURRENCE]
+    statement: 'For (r,s)=(2,3), the exact third corrected row closes the repeated-root gap and proves literal a divides p1 on the x-edge; exchanged statement holds on the y-edge.'
+    guard: 'Does not imply all U2 BP divisibilities.'
 
-  R17_CYCLIC_MULTIROW:
+  R17_CONSTANT_ROW_CLASSIFIER:
     label: INDEPENDENT-PASS
-    sha: c7b5936fe66879c9f5bb8be32f7290d38776475a
-    statement: 'If P belongs to C[x,y^d], d>=2, every Keller pair is P=a x+B(y^d), Q=(kappa/a)y+h(P), with explicit four-identity inverse.'
-    dependency: 'Gwozdziewicz one-line injectivity theorem at exact characteristic-zero algebraically-closed hypotheses.'
+    sha: 2b96bc8e4d1702896e8cd4ad278b958901792364
+    depends_on: [R17_ALL_ROW_RECURRENCE]
+    statement: 'For u a W_prime-a_prime W=c a, W is polynomial; each a-root is a simple W-root, its multiplicity m is not u, and W_prime(alpha)=c/(u-m); global multiplicity/moment classification follows.'
 
-  R17_RATIONAL_ONE_BLOCK:
-    label: INDEPENDENT-PASS
-    sha: c7b5936fe66879c9f5bb8be32f7290d38776475a
-    statement: 'P=x+f(x)y^d has a rational constant-Jacobian mate iff f=c(x-a)^(kd+1); explicit original-source non-diagonal polar vector forbids polynomial correction.'
-
-  R17_SPARSE_COMPONENT:
-    label: INDEPENDENT-PASS
-    sha: 33fc0c55acf2032217619ddd3f0a7e680143f7c7
-    statement: 'A component with northeast monomial x^a y^b, a,b>=2, and at most three nonconstant lower monomials has no polynomial Keller mate of any degree.'
-    consequence: 'Every RNS survivor needs at least four nonconstant lower monomials in each component after constants.'
-
-  R17_RNS_FOUR_CHAIN:
-    label: INDEPENDENT-PASS
-    sha: 190f2384a92868d7dea15e771c042b59792f03d8
-    statement: 'Constant-Jacobian pairs supported on the four C[K]-chains 1,x,y,xy with K=x^a y^b, a!=b, are affine.'
-
-  R17_WHOLE_CLUSTER_MC:
-    label: INDEPENDENT-PASS
-    sha: f7847086c1bced4256bab30366d9df0bdf971b2e
-    statement: 'For nonconstant L with L(0)!=0, nonconstant F, arbitrary D(x), P=yF(yL(xy))+D(x) has no polynomial Keller mate in all degrees.'
-
-  R17_COMPLETE_EDGE_ROWS:
-    label: INDEPENDENT-PASS
-    sha: 33fc0c55acf2032217619ddd3f0a7e680143f7c7
-    statement: 'RNS highest edges have exact common-root parametrization; first and second lower edge equations retain all kernels and yield a^(2r-s)|p1^2 for r<s<2r.'
-    guard: 'Repeated roots prevent promotion to a|p1; lower coupled rows remain.'
-
-r17_other:
-  R17_MIXED_REMAINDER_CONTROL:
+  R17_CONSTANT_ROW_REPEAT_CONTROL:
     label: NEGATIVE-CONTROL
-    sha: f7847086c1bced4256bab30366d9df0bdf971b2e
-    statement: 'An explicit legal-shear example shows arbitrary R(x,xy) remainders need not create affine critical points.'
+    sha: 2b96bc8e4d1702896e8cd4ad278b958901792364
+    statement: 'u=2, a=y(y-1)^3, W=-c y(y-1) solves the endpoint exactly, so one edge does not eliminate all repeated roots.'
 
-  R17_POISSON_MULT4:
-    label: AUTHOR-PROOF
-    sha: 190f2384a92868d7dea15e771c042b59792f03d8
-    statement: 'Claimed all-degree exclusion of bottom (-4,-6) first-root systems when the nonsquare common root has a multiplicity-four zero.'
-    review_guard: 'Valuation strategy inspected; every formal-series coefficient/final syzygy was not independently rederived in checkpoint 9.'
+  R17_TWO_EDGE_MONOMIAL:
+    label: INDEPENDENT-PASS
+    sha: 18f965dfb5e91c4140352bda4cb0d0b23cf378de
+    depends_on: [R17_CONSTANT_ROW_CLASSIFIER]
+    statement: 'Because u!=v, at least the short shared boundary root is a pure monomial; if the longer/shorter ratio is nonintegral both boundary roots are monomial.'
 
-  R17_BOUNDED_RNS_CERTIFICATES:
-    label: EXACT-COMPUTATION
-    sha: cf5c8e3b2774c1e473e03100f7a6f15fee3b6a95
-    statement: 'Exact finite/full-rectangle module certificates and producer regression outputs at their listed supports only.'
+  R17_FIRST_MIXED_FACE:
+    label: INDEPENDENT-PASS
+    sha: 18f965dfb5e91c4140352bda4cb0d0b23cf378de
+    depends_on: [R17_TWO_EDGE_MONOMIAL]
+    imported_dependency: 'R15-U2 original-plane vertical-line obstruction and pinned nonproper A1-component theorem at 041f533d5d13027f2395a35e04ce250125de9e8d.'
+    statement: 'At the monomial short edge, the first mixed Newton face cannot have a simple nonzero root; otherwise an actual escaping original-plane branch produces a polynomial nonproper graph.'
+    consequence: 'Every surviving nonzero face root has multiplicity at least two.'
 
-  R17_CONDUCTOR_GLUING:
+  R17_RNS_TO_U5:
+    label: CONDITIONAL
+    sha: 18f965dfb5e91c4140352bda4cb0d0b23cf378de
+    antecedent: RNS_RECTANGULAR_RESIDUAL
+    statement: 'If RNS-0 is proved, reviewed U5 strict ordinary-degree descent terminates and the recorded inverse composition gives all four polynomial inverse identities.'
+
+new_conductor_structure:
+  R17_CONDUCTOR_IDENTITY:
+    label: INDEPENDENT-PASS
+    sha: 69a62303497473066bd48488355fa931e1662de9
+    statement: 'In the monic primitive frame, A^vee=P_y^-1 A, B^vee=R_V^-1 B and Cnd(B,A)=H A with H=R_V/P_y polynomial; R_U=-Q_y H, R_X=J H, R_V=P_y H; Norm(H)=I^2.'
+    blocker: CONDUCTOR_UNIT
+
+  R17_COLLISION_RESULTANT:
+    label: INDEPENDENT-PASS
+    sha: 69a62303497473066bd48488355fa931e1662de9
+    statement: 'H=Res_z(DP,DQ); H(a,b)=0 iff an actual same-x finite collision c!=b exists. Completed branch conductor is the product of inverse-sheet x-differences.'
+
+  R17_LOCAL_SYMPLECTIC_GLUING_CONTROL:
+    label: NEGATIVE-CONTROL
+    sha: 69a62303497473066bd48488355fa931e1662de9
+    statement: 'Two formally symplectic inverse sheets can have nonunit conductor v^n; local symplecticity alone does not normalize the order.'
+
+  CONDUCTOR_UNIT:
     label: OPEN
-    sha: 8e937851b1a7b1d32459a65ddb6ada155bdd065e
-    statement: 'Working contract/predictions only; no conductor-to-unit-index theorem.'
+    statement: 'Full polynomial Keller hypotheses on A2 must still be shown to force H=R_V/P_y to be a unit.'
+
+computations:
+  R17_BOUNDED_RNS_CAMPAIGNS:
+    label: EXACT-COMPUTATION
+    sha: 1c9a5d30437332cea6e5048beefbb5b3ebbb0384
+    statement: 'Committed exact polynomial dual certificates for stated four-/five-term families on fixed full Q rectangles; incomplete artifacts are not counted and no unrestricted mate-degree theorem follows.'
 
 reviewed_frontier:
   U3_POSITIVE_WEIGHT_DESCENT:
     label: INDEPENDENT-PASS
     sha: 4124e21cec7d236416f79dc260760e45a7baed4d
-    statement: 'A legal positive-weight target power cancellation lowers ordinary degree.'
-
   U5_STRUCTURAL_REDUCTION:
     label: INDEPENDENT-PASS
-    statement: 'Degree-minimal hypothetical nonautomorphism reduces to exact original-plane RNS at checkpoint-7 scope.'
     produces: RNS_RECTANGULAR_RESIDUAL
-
   RNS_RECTANGULAR_RESIDUAL:
     label: OPEN
-    statement: 'Arbitrary coupled rectangular supports remain unsolved.'
-    new_guards:
-      - 'at least four nonconstant lower monomials in each component'
-      - 'outside cyclic C[x,y^d]/C[x^d,y] sectors'
-      - 'outside four-chain C[K] support'
-      - 'outside whole-cluster MC sectors'
-      - 'obeys Wronskian power-difference lower bounds'
-      - 'obeys complete-edge repeated-root valuation constraints'
-
+    statement: 'Arbitrary coupled rectangular support remains unsolved.'
+    current_shape:
+      - 'at least one shared boundary root is monomial'
+      - 'first mixed face adjacent to that edge has only repeated nonzero roots'
+      - 'for (2,3), first ordinary lower row is literally divisible by the shared edge root'
+      - 'full opposite-edge corrected tower and nonzero endpoint equation remain'
+      - 'native polynomial support is finite but corrected T-series need not be'
   U4_POSITIVE_END_JD: {label: OPEN}
   G1_UNIVERSAL_FE: {label: OPEN}
   D1_GLOBAL_STABILITY: {label: OPEN}
@@ -120,13 +119,13 @@ reviewed_frontier:
 compositions:
   U3_U4_TERMINAL:
     label: OPEN
-    blocker: 'Positive-end JD/static fixed-surface coverage remain; original-plane RNS is narrowed but not universally excluded.'
+    blocker: 'Positive-end JD/static fixed-surface coverage remain; direct RNS route is narrowed to repeated mixed-face/interior-row obstruction.'
   G1_P1:
     label: OPEN
     blocker: 'Universal finite-end unramifiedness absent.'
   D1_ZERO_DIFFERENT_ROUTE:
     label: OPEN
-    blocker: 'No global stability/unit different theorem.'
+    blocker: 'No global stable normalization/unit different theorem; conductor identities do not provide it.'
   P3_P2:
     label: OPEN
     guard: 'P2 selected finite-image and c_E>=2 premises mandatory.'
@@ -141,5 +140,7 @@ compositions:
 terminal:
   JC2_PROOF: OPEN
   JC2_COUNTEREXAMPLE: OPEN
-  checks: 'Decisive written algebra independently reconstructed; external one-line theorem checked. Producer CAS suites not replayed wholesale; no repository-wide gate/formal build.'
+  checks: 'Fresh refs/exact files read; decisive all-row, endpoint, two-edge, Newton-face and conductor equations independently reconstructed. Targeted endpoint identity and valuation inequalities checked exactly. Producer CAS suites not replayed wholesale; no repository-wide gate/formal build.'
   terminal_word: OPEN
+
+OPEN

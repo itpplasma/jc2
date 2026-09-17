@@ -1,40 +1,42 @@
 # R16-C0 contradiction and falsifier registry
 
-2026-09-17. Checkpoint 9.
+2026-09-17. Checkpoint 10.
 
-Records F01-F55 from checkpoint 8 remain operative at their published scopes. Rational/formal controls are never JC2 counterexamples; finite certificates are never universal polynomiality.
+Records F01-F68 from checkpoint 9 remain operative at their published scopes. Rational/formal controls are never JC2 counterexamples; finite certificates are never universal polynomiality.
 
 | ID | Label | Exact control, theorem boundary, or rejected inference |
 |---|---|---|
-| F56 | INDEPENDENT-PASS | R17 Wronskian gap: under coprime r,s>1 and positive x-degrees at least two, `s Q P_x-r P Q_x` cannot lie in `C[y]`. Therefore the associated power difference has a strict degree lower bound; this does NOT supply the missing upper bound. |
-| F57 | INDEPENDENT-PASS | R17 cyclic multi-row theorem: `P in C[x,y^d]`, d>=2, plus constant nonzero Jacobian forces `P=a x+B(y^d)`, `Q=(kappa/a)y+h(P)` and the explicit four-identity inverse. It excludes a symmetry sector, not arbitrary primitive mixed supports. |
-| F58 | INDEPENDENT-PASS | R17 rational one-block classification: the only nonconstant `f` in `P=x+f(x)y^d` admitting a rational mate is `c(x-a)^(kd+1)`. The actual special-fibre polar vector is non-diagonal, so a common `h(P)` correction cannot polynomialize it. |
-| F59 | INDEPENDENT-PASS | R17 sparse component theorem: northeast monomial plus at most three nonconstant lower monomials cannot be one component of a Keller pair. Any RNS survivor needs at least four lower monomials in each component. |
-| F60 | INDEPENDENT-PASS | R17 whole-cluster theorem: `P=yF(yL(xy))+D(x)` with nonconstant L,F has no polynomial mate at any degree. Arbitrary repeated clusters are retained inside this exact family. |
-| F61 | NEGATIVE-CONTROL | A legal source shear produces an `R(x,xy)` mixed remainder with no affine critical point although the unsheared component lies in the no-mate whole-cluster family. Therefore 'arbitrary mixed remainder => critical point' is INVALID; only the legal reduction excludes this example. |
-| F62 | INDEPENDENT-PASS | R17 four-chain theorem: supports on `1,x,y,xy` over `C[x^a y^b]`, a!=b, force an affine pair. Additional transverse grades can collide with the unique grades, so arbitrary RNS is not covered. |
-| F63 | INDEPENDENT-PASS | Complete RNS edge equations: the second lower row gives `a^(2r-s)|p1^2` for r<s<2r, with exact power-kernel strata. Repeated roots explicitly show this need not imply `a|p1`; promoting it to full U2 saturation is INVALID. |
-| F64 | AUTHOR-PROOF | Constructive Poisson packet claims a multiplicity-four valuation obstruction closing the integrated first-root `h=w(w-1)(2w-1)^4` system. Checkpoint 9 did not independently replay every series coefficient, so no stronger label is assigned. |
-| F65 | EXACT-COMPUTATION | Exact RNS full-rectangle/Q[c] module certificates and producer assertion suites are valid only at their recorded supports/ranges. They are not a universal RNS theorem. |
-| F66 | OPEN | Arbitrary coupled RNS remains: surviving components must be dense enough to evade F57/F59/F60/F62 and still satisfy F56/F63. No universal no-solution theorem or valid polynomial solution is published. |
-| F67 | OPEN | X3/X2 remains inactive: no actual finite polynomial bracket-one pair is published. The new Poisson work is an exclusion, not a construction. |
-| F68 | OPEN | Conductor/gluing remains a proposed route; the live packet supplies predictions but no proof that the last-row index is a unit. |
+| F69 | INDEPENDENT-PASS | Full RNS x-edge rows admit an exact formal diagonalization from the native Jacobian: `L_j=0` for every preconstant row and `r a^(r-1)L_N=kappa` at the endpoint. The formal variables are bookkeeping only and are not source automorphisms. |
+| F70 | INVALID | Rejected inference: finite native support forces corrected `T_j` to terminate. Formal root extraction and tangent-to-identity reparametrization generally create infinite corrected tails even for polynomial `P,Q`. |
+| F71 | INDEPENDENT-PASS | In `(r,s)=(2,3)`, the third corrected row makes `a^-3 p1^3` the unique lowest pole whenever `ceil(m/2)<=ord(p1)<m`; hence literal `a|p1`. This closes the prior repeated-root first-row gap but not all BP divisibilities. |
+| F72 | INDEPENDENT-PASS | Endpoint equation `u a W'-a'W=ca` forces `W` polynomial, every a-root to be a simple W-root, multiplicity `m!=u`, and `W'(alpha)=c/(u-m)`. It classifies the single-edge multiplicity data rather than eliminating all repeats. |
+| F73 | NEGATIVE-CONTROL | `u=2`, `a=y(y-1)^3`, `W=-c y(y-1)` satisfies the endpoint exactly. Therefore the constant row alone does not prove square-freeness or RNS impossibility. |
+| F74 | INDEPENDENT-PASS | Coupling both endpoint equations with `u!=v` forces the shared root on the shorter edge to be a centered pure monomial; if the edge-degree ratio is nonintegral, both roots are monomial. Interior rows remain unconstrained enough to survive. |
+| F75 | INDEPENDENT-PASS | At the forced monomial short edge, an actual first mixed Newton face with a simple nonzero root produces an original-plane escaping branch and a closed polynomial nonproper graph, contradicting the pinned U2 line-component theorem. Thus surviving nonzero face roots are repeated. |
+| F76 | CONDITIONAL | RNS-0 plus the independently reviewed U5 reduction/degree descent gives an affine endpoint and explicit polynomial inverse with all four identities. RNS-0 itself is not proved. |
+| F77 | INDEPENDENT-PASS | In the monic primitive conductor frame, `Cnd(B,A)=H A`, `H=R_V/P_y`, with exact identities `R_U=-Q_y H`, `R_X=JH`, `R_V=P_y H` and `Norm(H)=I^2`. These identities do not imply H is a unit. |
+| F78 | INDEPENDENT-PASS | The same conductor polynomial is `H=Res_z(DP,DQ)`, detecting literal finite same-x collisions; completed branch conductor orders are products of inverse-sheet x-differences. This is conductor/contact data, not finite-end ramification. |
+| F79 | NEGATIVE-CONTROL | Two individually symplectic formal inverse sheets `x=u` and `x=u+v^n` can glue with conductor `v^n`. Hence local symplecticity does not force normalization or conductor unit. This is not a global polynomial Keller counterexample. |
+| F80 | EXACT-COMPUTATION | Enlarged RNS campaigns publish exact dual certificates for the stated 985 four-term and 20 five-lower-term fixed families/full fixed Q rectangles. Incomplete/zero-length artifacts are not evidence, and fixed mate rectangles do not imply unrestricted mate degree. |
+| F81 | OPEN | RNS now survives only in a narrower repeated-face/interior-row regime, but no theorem excludes every repeated first mixed face or propagates all native divisibilities to U2 BP/source-line/RB. |
+| F82 | OPEN | Conductor route now has exact algebra and literal collision interpretation; the missing theorem is still `full polynomial Keller hypotheses => H` is a unit. |
+| F83 | OPEN | X3/X2 still has no actual polynomial bracket-one pair; no new exclusion is a construction. |
 
 ## Scope guards retained
 
-- Rational source changes are not polynomial automorphisms.
+- Rational or formal source changes are not polynomial automorphisms.
 - Fixed weights/surfaces are not arbitrary-plane coverage.
-- Common powers are not polynomial coordinates.
+- Common powers or formal roots are not polynomial coordinates.
 - Finite truncations, bounded supports and CAS certificates are not all-degree polynomiality.
 - Linear bracket systems do not replace decomposability of an actual pair.
 - Family exclusions do not imply unrestricted JC2.
 - Singular parametrization multiplicity is not normalized finite-end ramification.
 - Aggregate residues do not replace componentwise original-source data.
 - P2 selected finite-image and `c_E>=2` hypotheses remain mandatory.
-- Any terminal inverse consumer must construct A,B and verify all four identities separately.
+- Any terminal inverse consumer must construct `A,B` and verify all four identities separately.
 
 ## Execution scope
 
-Checkpoint 9 reconstructed the decisive symbolic equations in the independently passed R17 theorems and checked the external one-line theorem at its exact hypotheses. The producer-reported 1583, 657 and RNS multi-thousand assertion suites and cluster certificates were read but not replayed wholesale. No full repository gate, Lean/formal build, or terminal proof was executed.
+Checkpoint 10 read fresh refs and exact files, independently reconstructed the all-row generating identity, `(2,3)` pole comparison, endpoint multiplicity classifier, two-edge degree argument, mixed-face differential order, monogenic trace dual/conductor, resultant collision criterion and completed branch conductor. Targeted exact checks verified the explicit repeated-root endpoint control and exhaustively tested the required third-row valuation inequalities over the recorded finite integer range. Producer CAS campaigns were not replayed wholesale. No full repository gate, Lean/formal build or terminal proof was executed.
 
 OPEN
