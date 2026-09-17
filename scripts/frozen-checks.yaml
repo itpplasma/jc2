@@ -473,3 +473,11 @@ R20_RESIDUE_RANK_DEAD:
   provenance: gate-run
   result: PASS
   seconds: 10.57
+R21_REVERSE_AF_PROBE:
+  cap_seconds: 900
+  command:
+  - python3 research/r21-reverse-af/check_reverse.py
+  cwd: .
+  date: '2026-09-18'
+  expect: 'PASS: \d+/\d+ checks passed'
+  provenance: controller-integration

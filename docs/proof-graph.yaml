@@ -776,6 +776,18 @@ nodes:
   - research/r20-dicritical/00-branch-construction.md
   - research/r17/repeated-face-global-closer/03-signed-face-adapter-and-prior-art.md
 
+- id: R21_REVERSE_AF_PROBE
+  status: EXACT-COMPUTATION-SCOPED
+  depends_on: [R19_NONPROPER_PRIMARY]
+  statement: "At the shape (deg P, deg Q) = (72,108), i.e. (g,r,s)=(36,2,3) - the sole pair below the classical max(r,s)g >= 125 floor - with the tractable corner H = x^35 y^1 and the simplest Chau normal form M=1, the first compatibility layer of the reverse reconstruction is obstructed: perturbations that keep R_0 intact force y^2 | P and y^3 | Q, hence J == 0 on the line y=0, while every tested perturbation breaking that confinement raises the resultant's x-degree above 210 and collapses R_0 to a monomial in at most one of p,q, never the required mixed form."
+  result: "A clean negative at the first layer, with the controls verified by direct differentiation - identity map and a degree-four composed-shear automorphism both give J=1 and empty A_f, and the one near-candidate was checked for J=0 before any claim was made about its resultant."
+  boundary: "One RNS corner, one M, five tested directions. NOT a general theorem, not an exhaustive search over (a,b) splits or combined perturbations, and not a JC2 exclusion. Ten failed systems are ten failed systems."
+  files:
+  - research/r21-reverse-af/02-verdict.md
+  - research/r21-reverse-af/01-first-layer.md
+  - research/r21-reverse-af/check_reverse.py
+  checker: research/r21-reverse-af/check_reverse.py
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.
