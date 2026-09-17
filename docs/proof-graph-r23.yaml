@@ -1,5 +1,5 @@
 metadata:
-  version: r23-direct-main-reconciled-20260917
+  version: r23-direct-main-reconciled-20260917b
   supplements: docs/proof-graph.yaml
   rule: review_scope_overrides_older_frontier_prose
   repository_status: OPEN
@@ -9,13 +9,20 @@ metadata:
   preparameter: research/r23-frontier/02-preparameter-nonsplitting.md
   full_gate: NOT_RUN
   primary_frontier: R23_GLOBAL_COMMON_ROOT_PREFIX
-  reconciliation_base: fefaff955e5546d8a0250c38213efaf1ef29df93
-  reconciliation_note: All five remaining worker heads were rechecked through the GitHub connector and are strict ancestors of main; no redundant merge commit was created.
+  reconciliation_observed_main: 048d7ae4510e5cffbd5c9009ab3ca20103a4360d
+  reconciliation_note: All five remaining worker heads were rechecked with compare_commits immediately before this update and have ahead_by=0 relative to main; no redundant merge commit is needed.
+  branch_audit:
+    worker/r16-c0-terminal-referee-20260916: {head: bd51012164073da43622d562796cf91ae9506ddb, ahead_by: 0, behind_by: 37}
+    worker/r22-coupled-repair-luna-20260917: {head: 4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b, ahead_by: 0, behind_by: 31}
+    worker/r22-low-digits-luna-20260917: {head: 961d55701526920d4316a4fbd4688de90e4dd375, ahead_by: 0, behind_by: 25}
+    worker/r22-split-cluster-sol-20260917: {head: c209b79407654e58c3c1cdae44de76f63ab55626, ahead_by: 0, behind_by: 29}
+    worker/r22-zero-root-sol-20260917: {head: e40decb0f37822121254073da448972c53ad28c6, ahead_by: 0, behind_by: 36}
 
 nodes:
 - id: R23_ALL_LIVE_BRANCH_RECONCILIATION
   status: INDEPENDENT-PASS
   statement: All five live worker heads were audited, integrated, and rechecked by ancestry against main. Referee bd51012164073da43622d562796cf91ae9506ddb, coupled-repair 4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b, low-Faber 961d55701526920d4316a4fbd4688de90e4dd375, split-cluster c209b79407654e58c3c1cdae44de76f63ab55626, and zero-root e40decb0f37822121254073da448972c53ad28c6 are all ancestors of the reconciled main line.
+  result: A fresh compare against main at 048d7ae4510e5cffbd5c9009ab3ca20103a4360d returned ahead_by=0 for every worker ref.
   boundary: Branch enumeration is a pinned observation; future remote advances require a new audit. No synthetic merge commit is mathematically or historically warranted when the worker tips are already ancestors.
 
 - id: R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
@@ -113,6 +120,12 @@ nodes:
   statement: Globalize the local common prefix through root order delta-1 using literal native RNS support, without mistaking the toric recentering for a legal polynomial source automorphism.
   success_condition: Produce original-ring divisibility/support data strong enough to define a globally controlled approximate root, a strict target-field reduction, or a legal decreasing polynomial move.
   first_unsupported_implication: Local common branch coefficients do not automatically assemble into a polynomial coordinate change or an original-ring approximate root.
+  strategy:
+  - Work first at mu=1, primitive (1,2), maximal-span squarefree face, even u, p1=0.
+  - Hostile-review the three load-bearing AUTHOR-PROOF inputs before consuming them.
+  - Express the common prefix coefficients symmetrically over all nonzero roots of the squarefree face and test whether native support forces them to be restrictions of one Laurent/polynomial object.
+  - Convert any rootwise compatibility into original-ring divisibility/support data; do not count a formal toric recentering as a legal move.
+  - If the only result is another common-power expansion with no target-degree drop or legal descent, stop this lane rather than extending raw rows.
 
 - id: R23_TERMINAL_NEWTON_TRANSVERSE
   status: OPEN
@@ -144,5 +157,6 @@ blocked_inferences:
 - First-row divisibility, including p1=0 in the strongest squarefree even-u sector, does not by itself collapse the target orbit.
 - Raw row 4 after p1=0 is not an obstruction: its nonlinear forcing has an exact common-root particular solution.
 - Local toric common-prefix recentering is not automatically a legal polynomial source automorphism.
+- Rootwise common-prefix coefficients need not globalize without a proved compatibility/assembly theorem.
 - Finite target limits, source index one, and Chau divisibility do not exclude target monodromy.
 - A zero-Jacobian simultaneous-polynomial common-power control and nonpolynomial rational Keller Kummer controls must both be survived by any terminal mechanism.
