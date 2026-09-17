@@ -1,244 +1,182 @@
-# R25 first native cokernel: complete delta=4 prefix stratification
+# R25 first native cokernel: terminal-origin control and corrected frontier
 
-17 September 2026. **AUTHOR-PROOF / EXACT-NATIVE-CONTROL.** Terminal verdict **OPEN**.
+17 September 2026. **EXACT NATIVE CONTROL / AUTHOR ANALYSIS.** Terminal verdict **OPEN**.
 
-This note performs the first calculation requested by `PLAN.md`: the native restricted Bezout map at the first algebraization boundary.  It is deliberately restricted to the smallest quadratic-cubic sector
+This note records the first exact calculation requested by the R25 native-algebraization programme and, more importantly, a control that prevents a false promotion.
 
-\[
-(u,v;r,s)=(2,3;2,3),\qquad \delta=2v-u=4,
-\]
+The first calculation was initially tempting to read as a one-dimensional cokernel obstruction after putting the quadratic-cubic terminal pair into the centered nodal normal form. That reading is **not native-invariant**. The affine change of the terminal coordinate `W` used in R24 to center the quadratic changes the native admissible subspaces. Once the terminal-origin parameter is retained, the same restricted Bezout map is generically surjective.
 
-under the R24 hypotheses (maximal-span squarefree face, simple nonzero root, even \(u\)).  The result is two-sided:
+The durable result is therefore a correction: **do not quotient the terminal affine `W`-origin before deriving the native spaces.** The exact native restricted cokernel must be computed in the raw terminal coordinate, or the induced transformation of the native spaces must be carried along.
 
-* a **constant common prefix is excluded** by a one-dimensional native cokernel on the exact inhomogeneous Keller row;
-* every **nonconstant allowed common prefix saturates that same first boundary**, so a universal first-defect contradiction is false.
-
-Thus the first native boundary is now completely classified in this sector.  The next useful calculation is the following native row on the nonconstant-prefix stratum, not another unrestricted formal Bezout row.
+This is a substantive narrowing of the R25 frontier, not a JC2 proof.
 
 ## Working packet
 
-**TERMINAL CLAIM.** Exclude every literal RNS survivor, hence the degree-minimal hypothetical nonautomorphism, or algebraize one to an exact polynomial Keller counterexample.
+**TERMINAL CLAIM.** Exclude every literal RNS survivor, or algebraize one to an exact polynomial Keller counterexample.
 
-**ESTABLISHED.** R24 gives an actual polynomial approximate root through root row \(j=\delta+1\), and the first support-allowed nonnative root monomial at \(j=\delta+2\) is \(t^2z=1/y\).  R25 proves that unrestricted one-variable Bezout maps are saturated, so only the native coefficient spaces can produce an obstruction.
+**ESTABLISHED.** R24 globalizes the common root through `j=delta+1`; the first support-allowed nonnative root term is at `j=delta+2`, where `t^2 z=1/y`. R25 shows unrestricted one-variable Bezout rows are saturated.
 
-**FIRST GAP.** Compute those exact native spaces at \(j=\delta+2=6\), insert the full inhomogeneous terminal recurrence, and decide whether its class survives the restricted image.
+**FIRST GAP.** Derive the actual finite-dimensional terminal coefficient spaces from the original rectangles **before** any non-native tangent/affine quotient, then test the exact Keller endpoint class.
 
-**FALSIFIER.** A prefix-dependent native space may acquire enough directions to make the restricted map surjective.  The calculation below exhibits exactly that phenomenon.
+**FALSIFIER.** A formal affine recentering of `W` can turn a codimension-one restricted map into a surjective one.
 
-**CHECK.** `check_first_native_cokernel.py` derives the finite native spaces directly from the two rectangles, computes the restricted ranks symbolically, checks the inhomogeneous constant-prefix obstruction, and independently verifies explicit original-polynomial witnesses by direct toric substitution.  It reports **40/40 exact checks PASS**.
+**CHECK.** `check_first_native_cokernel.py` derives the raw spaces from the rectangles, verifies explicit original-polynomial witnesses, and checks the prefix and terminal-origin rank controls exactly.
 
-## 1. Legal normalization and coefficient extraction
+## 1. Raw first-boundary spaces in the smallest sector
 
-In this sector the R24 chart is
+Restrict to
 
-\[
-x=tz,\qquad y=t^{-2}z^{-1},\qquad z=x^2y.
-\]
+```text
+(u,v;r,s)=(2,3;2,3), delta=4.
+```
 
-A determinant-one diagonal source scaling
-\[
-(X,Y)=(\lambda x,\lambda^{-1}y)
-\]
-sends \(z\mapsto \lambda z\), preserves the native rectangles and the Keller constant, and therefore normalizes the chosen nonzero face root to \(\alpha=1\).
+A determinant-one diagonal source scaling normalizes the chosen nonzero face root to `1`. In the raw R24 chart
 
-R24 has \(d_1=0\).  Since the common prefix has degree at most \(\delta-1=3\), write it exactly as
+```text
+x=t z,  y=t^-2 z^-1,  z=x^2 y,
+```
 
-\[
-h(t)=1+A t^2+B t^3,\qquad z=h(t)+t^4W.                 \tag{1}
-\]
+write the pre-splitting common prefix
 
-For an original monomial \(x^iy^k\),
+```text
+h(t)=1+A t^2+B t^3,  z=h(t)+t^4 W.                   (1)
+```
 
-\[
-x^iy^k=t^{\,i-2k}z^{\,i-k}.                           \tag{2}
-\]
+Here `d1=0` is the R24 even-`u` result. For a native monomial,
 
-Fix all terminal coefficients below order \(t^6\).  Define \(V_6^P\) and \(V_6^Q\) to be the possible fresh \(t^6\) coefficients arising from polynomials in the literal rectangles
+```text
+x^i y^k = t^(i-2k) z^(i-k).                           (2)
+```
 
-\[
-0\le i\le4,\ 0\le k\le6
-\quad\hbox{and}\quad
-0\le i\le6,\ 0\le k\le9,
-\]
-respectively, whose expansion under (1) vanishes at every lower \(t\)-order.
+Define `V_6^P,V_6^Q` to be the fresh `t^6` coefficients of polynomials in the literal rectangles `0<=i<=4,0<=k<=6` and `0<=i<=6,0<=k<=9`, respectively, after requiring every lower terminal coefficient to vanish.
 
-Equation (2) makes this a finite exact linear problem: the coefficient of each \(t^mW^\ell\) is an integer-binomial polynomial in \(A,B\).
+For `A=B=0`, exact elimination gives
 
-## 2. Constant prefix: an exact one-dimensional cokernel
+```text
+V_6^P=span(W,W^2),
+V_6^Q=span(1,W,W^2,W^3).                              (3)
+```
 
-First take \(A=B=0\).  Exact elimination of every lower coefficient gives
+Literal native witnesses are
 
-\[
-V_6^P=\langle W,W^2\rangle,\qquad
-V_6^Q=\langle 1,W,W^2,W^3\rangle.                    \tag{3}
-\]
+```text
+x^2(x^2 y-1)       -> t^6 W   + O(t^7),
+y(x^2 y-1)^2       -> t^6 W^2 + O(t^7),
+x^6                 -> t^6     + O(t^7),
+y^3(x^2 y-1)^3     -> t^6 W^3 + O(t^7).               (4)
+```
 
-These spaces are realized by literal native polynomials.  Four convenient witnesses are
+So (3) is original-ring information, not a formal degree count.
 
-\[
-\begin{aligned}
-x^2(x^2y-1)&\longmapsto t^6W+O(t^7),\\
-y(x^2y-1)^2&\longmapsto t^6W^2+O(t^7),\\
-x^6&\longmapsto t^6+O(t^7),\\
-y^3(x^2y-1)^3&\longmapsto t^6W^3+O(t^7),
-\end{aligned}                                         \tag{4}
-\]
-and each left-hand side lies in the appropriate closed rectangle and has no lower terminal term.
+## 2. Why the centered nodal calculation is not a native obstruction
 
-After the R24 quadratic-cubic normalization, write
+If one now **formally centers** the terminal quadratic and writes
 
-\[
-A_0(W)=W^2,\qquad B_0(W)=\beta W^3+bW,\qquad \beta b\ne0.   \tag{5}
-\]
+```text
+A0(W)=W^2,
+B0(W)=beta W^3+bW,  beta*b!=0,
+```
 
-The restricted row operator is
+the restricted operator
 
-\[
-T_6(u,v)=u(3\beta W^2+b)-2Wv.                         \tag{6}
-\]
+```text
+T_6(u,v)=u(3 beta W^2+b)-2Wv                          (5)
+```
 
-Using (3),
+maps (3) onto `span(W,W^2,W^3,W^4)`, leaving the constant coefficient as a one-dimensional cokernel.
 
-\[
-\operatorname{im}T_6
-=\langle W,W^2,W^3,W^4\rangle
-\subset \mathbf C[W]_{\le4}.                          \tag{7}
-\]
+Together with the centered R24 jet
 
-Hence the cokernel is one dimensional, detected by the constant coefficient.
+```text
+P=W^2+a_* t^3+O(t^4),
+Q=beta W^3+bW+(3/2) beta a_* W t^3+O(t^4),
+```
 
-Now insert the **full inhomogeneous** recurrence, rather than only its homogeneous support.  R24 gives, below order six,
+one finds `F_6=(9/2) beta a_*^2`, while the centered constant-prefix determinant has no `t^5` coefficient. In the **centered formal coordinate** the row therefore has a nonzero constant obstruction.
 
-\[
-P=W^2+a_*t^3+O(t^4),\qquad
-Q=\beta W^3+bW+\frac32\beta a_*Wt^3+O(t^4),
-\qquad a_*\ne0.                                       \tag{8}
-\]
+That is not yet a native theorem, because the centering of `W` is exactly one of the tangent/affine operations whose original-ring legality was left open by R24.
 
-For the R25 recurrence
+Retain the raw native `W`-origin and let the critical point of the terminal quadratic be displaced by `c`:
 
-\[
-6(a_6B_0'-A_0'b_6)+F_6=c_5,
-\]
-the only lower cross term is the \(3+3\) term, so
+```text
+A0=(W-c)^2,
+B0=beta (W-c)^3+b(W-c).                               (6)
+```
 
-\[
-F_6
-=3a_*\left(\frac32\beta a_*W\right)'
-=\frac92\beta a_*^2.                                  \tag{9}
-\]
+The native spaces are still (3), because they came from the raw substitution (1). The corresponding restricted map is
 
-For the constant prefix \(z=1+t^4W\),
+```text
+T_6,c(u,v)=u(3 beta (W-c)^2+b)-2(W-c)v.               (7)
+```
 
-\[
-\frac{\kappa t^2}{z}
-=\kappa t^2-\kappa Wt^6+\cdots,
-\]
-and therefore \(c_5=0\).  Thus the required right-hand side at row six is
+For `c=0` it has rank `4`, reproducing the centered calculation. For every `c!=0` it has rank `5` onto `C[W]_(<=4)`. An exact maximal minor is
 
-\[
-c_5-F_6=-\frac92\beta a_*^2,                          \tag{10}
-\]
-a nonzero constant.  By (7), (10) is not in the native image.
+```text
+16*b*c^2.                                              (8)
+```
 
-**The constant-prefix \((2,3;2,3)\), \(\delta=4\) nodal survivor is therefore excluded.**
+Thus the apparent constant cokernel is destroyed by a nonzero terminal-origin displacement.
 
-This is a genuine native-support exclusion: the unrestricted formal Bezout map is onto, but the literal original rectangles omit exactly the constant direction needed by the Keller endpoint.
+This control is decisive: the first native cokernel cannot be computed after silently replacing the raw terminal coordinate by the centered nodal coordinate.
 
-## 3. A nonzero \(t^2\) prefix saturates the same row
+## 3. Prefix dependence gives the same warning
 
-Set \(B=0\), \(A\ne0\).  The exact fresh native spaces become
+The pre-splitting prefix itself also changes the native spaces.
 
-\[
-\begin{aligned}
-V_6^P
- &=\left\langle
- W-2A^2,\ (W-2A^2)(W+A^2)
- \right\rangle,\\
-V_6^Q
- &=\left\langle
- W-2A^2,\ (W-2A^2)(W+A^2),\
- 1,\ (W-A^2)^3
- \right\rangle.                                      \tag{11}
-\end{aligned}
-\]
+If `B=0,A!=0`,
 
-For (6), a \(5\times5\) maximal minor of the corresponding coefficient matrix is
+```text
+V_6^P=span(W-2A^2,(W-2A^2)(W+A^2)),
+V_6^Q=V_6^P + span(1,(W-A^2)^3).                      (9)
+```
 
-\[
--32A^2 b,                                             \tag{12}
-\]
-so \(T_6\) is surjective onto \(\mathbf C[W]_{\le4}\) for every \(A\ne0\).
+For the centered nodal derivatives, a maximal restricted-Bezout minor is `-32 A^2 b`, so the map is already surjective.
 
-This is not a formal artifact.  At \(A=1\), explicit original-polynomial directions are
+If `B!=0`, exact elimination gives a constant direction in `V_6^P` and `V_6^Q=C[W]_(<=3)`, again forcing surjectivity at the first boundary.
 
-\[
-\begin{aligned}
+At `A=1,B=0`, explicit original-polynomial directions include
+
+```text
 x^2(x^2y-x^2-1)
-   &\longmapsto t^6(W-2)+O(t^7),\\
+  -> t^6(W-2)+O(t^7),
 (x^2y-x^2-1)(x^2y^2+x^2y+x^2-y-2)
-   &\longmapsto t^6(W-2)(W+1)+O(t^7),\\
-x^6&\longmapsto t^6+O(t^7),\\
+  -> t^6(W-2)(W+1)+O(t^7),
+x^6
+  -> t^6+O(t^7),
 (x^2y^2-y-1)^3
-   &\longmapsto t^6(W-1)^3+O(t^7).
-\end{aligned}                                         \tag{13}
-\]
+  -> t^6(W-1)^3+O(t^7).                              (10)
+```
 
-Thus the first native defect does **not** furnish a universal cokernel functional.
+Again, these are native polynomial witnesses.
 
-## 4. A nonzero \(t^3\) prefix also saturates
+## 4. Corrected conclusion
 
-Set \(A=0\), \(B\ne0\).  The exact spaces have the simpler spans
+The first-boundary computation does **not** yet exclude a genuine RNS stratum.
 
-\[
-V_6^P=\langle 1,W^2\rangle,\qquad
-V_6^Q=\langle 1,W,W^2,W^3\rangle.                    \tag{14}
-\]
+What it proves is the following control structure:
 
-Since \(1\in V_6^P\), the image of \(B_0'=b+3\beta W^2\) supplies a nonzero constant, while \(-2WV_6^Q\) supplies every degree \(1,\dots,4\).  Hence again
+1. in the raw constant-preprefix coordinate, the native spaces are exactly (3);
+2. after centered nodal normalization, those spaces exhibit a one-dimensional constant cokernel;
+3. but a nonzero raw terminal-origin displacement `c` makes the restricted map surjective;
+4. any nonzero allowed preprefix coefficient `A` or `B` also supplies enough native directions to saturate the centered first-boundary map.
 
-\[
-\operatorname{im}T_6=\mathbf C[W]_{\le4}.             \tag{15}
-\]
+Therefore a proof that uses the centered cokernel must first establish, in the original native algebra, that the required terminal affine shift is zero (or transport the native spaces through that shift). R24 supplies no such legal source-coordinate theorem.
 
-## 5. Generic allowed prefix and complete first-boundary stratification
+This is exactly the distinction R25 was supposed to preserve: native algebraization data cannot be quotiented away as a formal tangent convenience.
 
-When \(B\ne0\) and \(A\) is arbitrary, exact elimination gives
+## 5. Revised next action
 
-\[
-V_6^P
- =\left\langle
- 1,\ W^2-4A^2W+4A^4+3AB^2
- \right\rangle,                                      \tag{16}
-\]
-while
+Do **not** advance to the next terminal row yet.
 
-\[
-V_6^Q=\mathbf C[W]_{\le3}.                            \tag{17}
-\]
+First derive the raw terminal pair and the native admissible spaces simultaneously, retaining:
 
-The same argument as in (14)-(15) makes \(T_6\) surjective.  Combining (7), (12), and (15)-(17) yields the complete classification for every allowed prefix (1):
+- the order-`delta` terminal-origin/mean parameter;
+- the lower `t`-dependent affine tangent terms used by the R24 quadratic normalization;
+- the exact transformation of `V_n^P,V_n^Q` under any permitted recentering;
+- the full scalar-Faber/Laurent-cancellation constraints.
 
-\[
-\operatorname{codim}_{\mathbf C[W]_{\le4}}\operatorname{im}T_6
-=
-\begin{cases}
-1,&A=B=0,\\
-0,&(A,B)\ne(0,0).
-\end{cases}                                           \tag{18}
-\]
+The acceptance test is coordinate-invariant: a proposed cokernel functional must be defined on the raw native coefficient spaces and remain nonzero after every terminal affine change that is actually induced by the same original polynomial data.
 
-The unique cokernel stratum is exactly the constant-prefix stratum, and (10) excludes it.  Every surviving prefix has enough original native freedom to solve the first algebraization-boundary row.
-
-## 6. Strategic consequence
-
-The first native defect is productive but not terminal.  It gives a clean stratification rather than a universal contradiction:
-
-1. **closed:** \(h(t)\equiv1\) through order three;
-2. **survives row six:** every \(h(t)=1+At^2+Bt^3\) with \((A,B)\ne(0,0)\).
-
-The next calculation should therefore **condition on \((A,B)\ne(0,0)\), solve row six natively, and advance exactly one boundary row** with the complete scalar-Faber/Laurent-cancellation equations retained.  Recomputing the unrestricted Bezout recurrence or the already-saturated row six would add no information.
-
-If the next native rows remain surjective on the surviving prefix strata, the R25 stopping rule should be followed: pass to the off-diagonal terminal collision and the conductor/divided-difference object rather than continuing a formal row staircase.
+If this corrected first-boundary map is generically surjective, follow the R25 stop rule and move to the off-diagonal collision/conductor producer rather than extending a coordinate-dependent row staircase.
 
 No polynomial inverse and no genuine polynomial Keller counterexample is obtained here.
