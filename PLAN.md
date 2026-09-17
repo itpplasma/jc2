@@ -136,8 +136,8 @@ polynomial information over new necessary identities.
    high-channel identities do not count.
 
    Owner: `chris`
-   Status (chris, 17 Sep 17:28): repair and review the R21 low-digit packet,
-   then solve the first admissible low system; expected end 18 Sep.
+   Status (chris, 17 Sep 17:40): repair and review the R21 low-digit packet,
+   then test the scalar-Faber/native-support intersection; expected end 18 Sep.
 
 4. **Branches and Q-poles at the two points at infinity — `R19_FIBRE_AT_INFINITY`.**
    Compute normalized branch counts and actual `Q` pole behavior. Chau counts
