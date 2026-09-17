@@ -244,6 +244,26 @@ nodes:
   - research/r17-rns-terminal-solver-20260917/00-working-packet.md
   - research/r17-rns-terminal-solver-20260917/scripts/rns_system.py
 
+- id: R17_RNS_NATIVE_REPLAY
+  status: EXACT-COMPUTATION-SCOPED
+  statement: The complete sparse coefficient compiler agrees with independent native differentiation, including rectangular edges, unit equations, primitive resonance kernels and fixed-P exact left-kernel certificates.
+  boundary: These are bounded checks of a complete compiler and explicit identities, not complete-sector exclusions or a universal RNS theorem.
+  files:
+  - research/r17-rns-terminal-solver-20260917/00-working-packet.md
+  - research/r17-rns-terminal-solver-20260917/01-resonance-and-axis-obstructions.md
+  - research/r17-rns-terminal-solver-20260917/scripts/rns_system.py
+  - research/r17-rns-terminal-solver-20260917/scripts/check_rns.py
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_rns.py
+
+- id: R17_RNS_SPARSE_COMPONENT_EXCLUSION
+  status: AUTHOR-PROOF
+  statement: For arbitrary RNS parameters, neither component can have at most two nonconstant lower monomials. The proof retains the torus-critical, signed-homogeneous and resonant-potential strata and gives an all-parameter exact certificate for P=x+H^r.
+  boundary: Three or more independent lower monomials and arbitrary mixed rows remain open. Independent mathematical review is required; no theorem about unrestricted RNS is claimed.
+  files:
+  - research/r17-rns-terminal-solver-20260917/02-unbounded-sparse-component-theorem.md
+  - research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.

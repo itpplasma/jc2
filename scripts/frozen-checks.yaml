@@ -1,3 +1,31 @@
+R17_RNS_NATIVE_REPLAY:
+  cap_seconds: 180
+  command:
+  - python3 research/r17-rns-terminal-solver-20260917/scripts/check_rns.py
+  cwd: .
+  date: '2026-09-17'
+  expect: 'PASS: [0-9]+ exact assertions; terminal OPEN'
+  files:
+    research/r17-rns-terminal-solver-20260917/00-working-packet.md: d6d7cd5380056f4dfe333cbc4c8fa7b3c302ff89a8aa81d9afe671605713c09c
+    research/r17-rns-terminal-solver-20260917/01-resonance-and-axis-obstructions.md: 37379f4407fd3bbc8836541c0a030ceed79a2291ad5d9335e71ec88b0c74b3a4
+    research/r17-rns-terminal-solver-20260917/scripts/check_rns.py: 3005c662394a3da49adc3b2410b093e06b2341007f344efbaac28eeb63102ea2
+    research/r17-rns-terminal-solver-20260917/scripts/rns_system.py: 82710f4e9c47a3a4c44c9df53811975e062b02769d991b80434b414294d20b46
+  provenance: gate-run
+  result: PASS
+  seconds: 12.5
+R17_RNS_SPARSE_COMPONENT_EXCLUSION:
+  cap_seconds: 180
+  command:
+  - python3 research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/r17-rns-terminal-solver-20260917/02-unbounded-sparse-component-theorem.md: 76688ce3f9ab3e1d8a8988a5b4d5f991ba8aff99b5bc00b14d4f23c8d8abe52f
+    research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py: 027e763c2ec66c9ab8f697bf7ae7ce7fa4c15b6fa7f568404e1897e88683ed10
+  provenance: gate-run
+  result: PASS
+  seconds: 3.73
 direct-all-polar-effective-root:
   cap_seconds: 300
   command:

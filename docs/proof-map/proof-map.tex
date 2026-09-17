@@ -30,7 +30,7 @@
 }
 \begin{document}
 
-\pdfpagewidth=27.0cm \pdfpageheight=20.0cm
+\pdfpagewidth=27.0cm \pdfpageheight=22.2cm
 \thispagestyle{empty}
 \phantomsection\label{fig:map}
 \begin{tikzpicture}[remember picture, overlay, x=1cm, y=1cm, shift={(current page.south west)}]
@@ -62,14 +62,16 @@
 \node[cOther] (R16_U5_STRUCTURAL_REDUCTION) at (7.20,10.80) {\hyperref[sec:R16_U5_STRUCTURAL_REDUCTION]{\textbf{OTHER}\\ R16\_U5\_STRUCTURAL\_REDUCTION}};
 \node[cGap] (RNS_RECTANGULAR_RESIDUAL) at (11.40,10.80) {\hyperref[sec:RNS_RECTANGULAR_RESIDUAL]{\textbf{GAP}\\ RNS\_RECTANGULAR\_RESIDUAL}};
 \node[cGap] (R17_RNS_NATIVE_COEFFICIENT_ATTACK) at (15.60,10.80) {\hyperref[sec:R17_RNS_NATIVE_COEFFICIENT_ATTACK]{\textbf{GAP}\\ R17\_RNS\_NATIVE\_COEFFICIENT\_ATTACK}};
-\node[cOther] (R16_C0_MARKED_23_SQUAREFREE) at (19.80,10.80) {\hyperref[sec:R16_C0_MARKED_23_SQUAREFREE]{\textbf{OTHER}\\ R16\_C0\_MARKED\_23\_SQUAREFREE}};
-\node[cGap] (R16_C0_REFEREE_FRONTIER) at (24.00,10.80) {\hyperref[sec:R16_C0_REFEREE_FRONTIER]{\textbf{GAP}\\ R16\_C0\_REFEREE\_FRONTIER}};
-\node[cGap] (COMPLETE_TERMINAL_COMPILER) at (3.00,13.00) {\hyperref[sec:COMPLETE_TERMINAL_COMPILER]{\textbf{GAP}\\ COMPLETE\_TERMINAL\_COMPILER}};
-\node[cGap] (H9_FULL_SOURCE) at (7.20,13.00) {\hyperref[sec:H9_FULL_SOURCE]{\textbf{GAP}\\ H9\_FULL\_SOURCE}};
-\node[cGap] (H10_ALL_STRATA) at (11.40,13.00) {\hyperref[sec:H10_ALL_STRATA]{\textbf{GAP}\\ H10\_ALL\_STRATA}};
-\node[cCond] (LEGACY_H9_H10_TO_INVERSE) at (15.60,13.00) {\hyperref[sec:LEGACY_H9_H10_TO_INVERSE]{\textbf{COND}\\ LEGACY\_H9\_H10\_TO\_INVERSE}};
-\node[cGap] (INVERSE_THEOREM) at (19.80,13.00) {\hyperref[sec:INVERSE_THEOREM]{\textbf{GAP}\\ INVERSE\_THEOREM}};
-\node[cOther] (LEAN_FULL_JC2) at (24.00,13.00) {\hyperref[sec:LEAN_FULL_JC2]{\textbf{OTHER}\\ LEAN\_FULL\_JC2}};
+\node[cCheck] (R17_RNS_NATIVE_REPLAY) at (19.80,10.80) {\hyperref[sec:R17_RNS_NATIVE_REPLAY]{\textbf{CHECK}\\ R17\_RNS\_NATIVE\_REPLAY}};
+\node[cAuthor] (R17_RNS_SPARSE_COMPONENT_EXCLUSION) at (24.00,10.80) {\hyperref[sec:R17_RNS_SPARSE_COMPONENT_EXCLUSION]{\textbf{AUTHOR}\\ R17\_RNS\_SPARSE\_COMPONENT\_EXCLUSION}};
+\node[cOther] (R16_C0_MARKED_23_SQUAREFREE) at (3.00,13.00) {\hyperref[sec:R16_C0_MARKED_23_SQUAREFREE]{\textbf{OTHER}\\ R16\_C0\_MARKED\_23\_SQUAREFREE}};
+\node[cGap] (R16_C0_REFEREE_FRONTIER) at (7.20,13.00) {\hyperref[sec:R16_C0_REFEREE_FRONTIER]{\textbf{GAP}\\ R16\_C0\_REFEREE\_FRONTIER}};
+\node[cGap] (COMPLETE_TERMINAL_COMPILER) at (11.40,13.00) {\hyperref[sec:COMPLETE_TERMINAL_COMPILER]{\textbf{GAP}\\ COMPLETE\_TERMINAL\_COMPILER}};
+\node[cGap] (H9_FULL_SOURCE) at (15.60,13.00) {\hyperref[sec:H9_FULL_SOURCE]{\textbf{GAP}\\ H9\_FULL\_SOURCE}};
+\node[cGap] (H10_ALL_STRATA) at (19.80,13.00) {\hyperref[sec:H10_ALL_STRATA]{\textbf{GAP}\\ H10\_ALL\_STRATA}};
+\node[cCond] (LEGACY_H9_H10_TO_INVERSE) at (24.00,13.00) {\hyperref[sec:LEGACY_H9_H10_TO_INVERSE]{\textbf{COND}\\ LEGACY\_H9\_H10\_TO\_INVERSE}};
+\node[cGap] (INVERSE_THEOREM) at (3.00,15.20) {\hyperref[sec:INVERSE_THEOREM]{\textbf{GAP}\\ INVERSE\_THEOREM}};
+\node[cOther] (LEAN_FULL_JC2) at (7.20,15.20) {\hyperref[sec:LEAN_FULL_JC2]{\textbf{OTHER}\\ LEAN\_FULL\_JC2}};
 \draw[dep] (ORIGINAL_DEGREE_ONE.south) .. controls +(0,-1.6) and +(0,1.6) .. (DEGREE_ONE_FOUR_IDENTITIES.north);
 \draw[dep] (P2_R15_BOUNDARY.south) .. controls +(0,-1.6) and +(0,1.6) .. (P2_CONTRACTED_EXIT.north);
 \draw[dep] (U1_QUADRATIC_KELLER.south) .. controls +(0,-1.6) and +(0,1.6) .. (ARBITRARY_DEGREE_LAST_ROW.north);
@@ -100,14 +102,14 @@
 \draw[dep] (ORIGINAL_DEGREE_ONE.south) .. controls +(0,-1.6) and +(0,1.6) .. (INVERSE_THEOREM.north);
 \draw[dep] (DEGREE_ONE_FOUR_IDENTITIES.south) .. controls +(0,-1.6) and +(0,1.6) .. (INVERSE_THEOREM.north);
 \draw[dep] (INVERSE_THEOREM.south) .. controls +(0,-1.6) and +(0,1.6) .. (LEAN_FULL_JC2.north);
-\node[anchor=north west, align=left, text width=12cm, draw=black!40, fill=white, inner sep=5pt, font=\scriptsize] at (0.6,19.40) {
-\textbf{JC2 proof map} from \texttt{docs/proof-graph.yaml} at commit \texttt{55b3b267} (repository HEAD \texttt{8176093b}). Every arrow is one \texttt{depends\_on} edge of the graph file, pointing from a dependency to the claim that uses it. Click a node for its statement, scope and source files. Trust classes are encoded by tag text, fill and border: \textbf{PAPER} = PROVED HERE at stated scope (solid blue); \textbf{AUTHOR} = author proof, independent review pending (dotted orange); \textbf{COND} = conditional consumer (dashed violet); \textbf{GAP} = OPEN producer (thick dashed red); \textbf{NO-GO} = refuted or bypassed dead end (grey); \textbf{CHECK} = exact computation, self-audit only (dotted green). Terminal target: original unrestricted JC2, status OPEN. Nodes with status PROVED-HERE-with-QUOTED-CHECKED-* use a checked literature input; see their sections.
+\node[anchor=north west, align=left, text width=12cm, draw=black!40, fill=white, inner sep=5pt, font=\scriptsize] at (0.6,21.60) {
+\textbf{JC2 proof map} from \texttt{docs/proof-graph.yaml} at commit \texttt{0a0de5e7} (repository HEAD \texttt{0a0de5e7}). Every arrow is one \texttt{depends\_on} edge of the graph file, pointing from a dependency to the claim that uses it. Click a node for its statement, scope and source files. Trust classes are encoded by tag text, fill and border: \textbf{PAPER} = PROVED HERE at stated scope (solid blue); \textbf{AUTHOR} = author proof, independent review pending (dotted orange); \textbf{COND} = conditional consumer (dashed violet); \textbf{GAP} = OPEN producer (thick dashed red); \textbf{NO-GO} = refuted or bypassed dead end (grey); \textbf{CHECK} = exact computation, self-audit only (dotted green). Terminal target: original unrestricted JC2, status OPEN. Nodes with status PROVED-HERE-with-QUOTED-CHECKED-* use a checked literature input; see their sections.
 };
 \end{tikzpicture}
 \mbox{}\clearpage
 \pdfpagewidth=21cm \pdfpageheight=29.7cm
 \section*{Node catalogue}
-\hyperref[fig:map]{Back to the map.} Statuses are quoted verbatim from the graph file; the map does not promote or demote any claim. Source paths link to the repository at HEAD \texttt{8176093b}.
+\hyperref[fig:map]{Back to the map.} Statuses are quoted verbatim from the graph file; the map does not promote or demote any claim. Source paths link to the repository at HEAD \texttt{0a0de5e7}.
 \tableofcontents
 \clearpage
 \section{FRONTEND}\label{sec:FRONTEND}
@@ -131,7 +133,7 @@
 \section{DEGREE\_ONE\_FOUR\_IDENTITIES}\label{sec:DEGREE_ONE_FOUR_IDENTITIES}
 \textbf{Class:} COND \quad \textbf{Status (verbatim):} \texttt{CONDITIONAL-REVIEWED-CANDIDATE} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r14/c0-terminal-contract/contract.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r14/\allowbreak{}c0-terminal-contract/\allowbreak{}contract.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r14/c0-terminal-contract/contract.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r14/\allowbreak{}c0-terminal-contract/\allowbreak{}contract.md}
 
 \textbf{Boundary:} This is a consumer; it does not produce degree one.
 
@@ -146,7 +148,7 @@
 \section{P1\_R14\_RESTRICTED\_CLASSES}\label{sec:P1_R14_RESTRICTED_CLASSES}
 \textbf{Class:} COND \quad \textbf{Status (verbatim):} \texttt{CONDITIONAL-REVIEWED-CANDIDATE} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r14/p1-complex-completion/STATUS.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r14/\allowbreak{}p1-complex-completion/\allowbreak{}STATUS.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r14/p1-complex-completion/STATUS.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r14/\allowbreak{}p1-complex-completion/\allowbreak{}STATUS.md}
 
 \textbf{Boundary:} The guards do not cover general mixed-weight P.
 
@@ -155,7 +157,7 @@
 \section{P1\_R15\_PUNCTURE\_IMAGE}\label{sec:P1_R15_PUNCTURE_IMAGE}
 \textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/p1-residue-principalpart/STATUS.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}p1-residue-principalpart/\allowbreak{}STATUS.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/p1-residue-principalpart/STATUS.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}p1-residue-principalpart/\allowbreak{}STATUS.md}
 
 \textbf{Result:} Ordinary residue is the unrestricted local cokernel; higher principal parts alone do not give independent local annihilators.
 
@@ -166,7 +168,7 @@
 \section{P1\_CHAT\_RECOVERY}\label{sec:P1_CHAT_RECOVERY}
 \textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF-CHAT-RECOVERY} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/chat-recovery/README.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}chat-recovery/\allowbreak{}README.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/chat-recovery/README.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}chat-recovery/\allowbreak{}README.md}
 
 \textbf{Boundary:} Chat recovery only; not independently reviewed and not an unrestricted Keller theorem.
 
@@ -175,7 +177,7 @@
 \section{P2\_R15\_BOUNDARY}\label{sec:P2_R15_BOUNDARY}
 \textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/p2-resolved-boundary/STATUS.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}p2-resolved-boundary/\allowbreak{}STATUS.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/p2-resolved-boundary/STATUS.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}p2-resolved-boundary/\allowbreak{}STATUS.md}
 
 \textbf{Result:} Minimality/\allowbreak{}tree/\allowbreak{}frame/\allowbreak{}Camacho-Sad data alone cannot supply the desired universal lower self-intersection bound.
 
@@ -188,7 +190,7 @@
 \section{P2\_CONTRACTED\_EXIT}\label{sec:P2_CONTRACTED_EXIT}
 \textbf{Class:} OTHER \quad \textbf{Status (verbatim):} \texttt{INDEPENDENT-PASS} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}c0-terminal-duel/\allowbreak{}08-late-return-review.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}c0-terminal-duel/\allowbreak{}08-late-return-review.md}
 
 \textbf{Boundary:} Contracted attachments themselves are not excluded.
 
@@ -201,7 +203,7 @@
 \section{U1\_QUADRATIC\_KELLER}\label{sec:U1_QUADRATIC_KELLER}
 \textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/u1-gordian-synthesis/05-last-row-termination.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}u1-gordian-synthesis/\allowbreak{}05-last-row-termination.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/u1-gordian-synthesis/05-last-row-termination.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}u1-gordian-synthesis/\allowbreak{}05-last-row-termination.md}
 
 \textbf{Result:} Complete degree\_y(P)=2 classification with unrestricted mate degree.
 
@@ -214,7 +216,7 @@
 \section{U2\_CUBIC\_KELLER}\label{sec:U2_CUBIC_KELLER}
 \textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/u2-arbitrary-degree-fibre/10-nonmonic-cubic-last-row.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}u2-arbitrary-degree-fibre/\allowbreak{}10-nonmonic-cubic-last-row.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/u2-arbitrary-degree-fibre/10-nonmonic-cubic-last-row.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}u2-arbitrary-degree-fibre/\allowbreak{}10-nonmonic-cubic-last-row.md}
 
 \textbf{Result:} Complete cubic classification with unrestricted mate degree and explicit inverse assembly.
 
@@ -240,7 +242,7 @@
 \section{X2\_SURFACE\_DECODER}\label{sec:X2_SURFACE_DECODER}
 \textbf{Class:} COND \quad \textbf{Status (verbatim):} \texttt{CONDITIONAL-REVIEWED-CANDIDATE} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r14/x2-plane-construction/04-native-poisson-producer.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r14/\allowbreak{}x2-plane-construction/\allowbreak{}04-native-poisson-producer.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r14/x2-plane-construction/04-native-poisson-producer.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r14/\allowbreak{}x2-plane-construction/\allowbreak{}04-native-poisson-producer.md}
 
 \textbf{Missing:} An actual bracket-one pair.
 
@@ -251,7 +253,7 @@
 \section{X1\_POISSON\_EXCLUSIONS}\label{sec:X1_POISSON_EXCLUSIONS}
 \textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/x1-poisson-counterexample/05-unbounded-theorem-or-counterexample.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}x1-poisson-counterexample/\allowbreak{}05-unbounded-theorem-or-counterexample.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/x1-poisson-counterexample/10-separated-potential-obstruction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}x1-poisson-counterexample/\allowbreak{}10-separated-potential-obstruction.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/x1-poisson-counterexample/05-unbounded-theorem-or-counterexample.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}x1-poisson-counterexample/\allowbreak{}05-unbounded-theorem-or-counterexample.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/x1-poisson-counterexample/10-separated-potential-obstruction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}x1-poisson-counterexample/\allowbreak{}10-separated-potential-obstruction.md}
 
 \textbf{Boundary:} Arbitrary genuinely two-sided mixed F remains open.
 
@@ -264,7 +266,7 @@
 \section{HC2\_MIXED\_BINOMIAL}\label{sec:HC2_MIXED_BINOMIAL}
 \textbf{Class:} OTHER \quad \textbf{Status (verbatim):} \texttt{INDEPENDENT-PASS} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}c0-terminal-duel/\allowbreak{}08-late-return-review.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}c0-terminal-duel/\allowbreak{}08-late-return-review.md}
 
 \textbf{Boundary:} This family does not cover arbitrary mixed F.
 
@@ -279,7 +281,7 @@
 \section{X1\_BOUNDED\_COMPUTE}\label{sec:X1_BOUNDED_COMPUTE}
 \textbf{Class:} CHECK \quad \textbf{Status (verbatim):} \texttt{EXACT-COMPUTATION-SCOPED} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/x1-poisson-counterexample-ert/07-cluster-results-and-handoff.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}x1-poisson-counterexample-ert/\allowbreak{}07-cluster-results-and-handoff.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/x1-poisson-counterexample-ert/07-cluster-results-and-handoff.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}x1-poisson-counterexample-ert/\allowbreak{}07-cluster-results-and-handoff.md}
 
 \textbf{Boundary:} Finite support/\allowbreak{}cap results are not universal. Cap 20 was launched but no interpreted result was committed.
 
@@ -290,7 +292,7 @@
 \section{U1\_LND\_PLINTH}\label{sec:U1_LND_PLINTH}
 \textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/u1-gordian-synthesis/03-special-fibre-and-LND.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}u1-gordian-synthesis/\allowbreak{}03-special-fibre-and-LND.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/u1-gordian-synthesis/03-special-fibre-and-LND.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}u1-gordian-synthesis/\allowbreak{}03-special-fibre-and-LND.md}
 
 \textbf{Boundary:} Arbitrary Hamiltonians need not be locally nilpotent.
 
@@ -303,7 +305,7 @@
 \section{U1\_CUBIC\_NATIVE\_FIBRE}\label{sec:U1_CUBIC_NATIVE_FIBRE}
 \textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r15/u1-gordian-synthesis/10-cubic-native-fibre-obstruction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}u1-gordian-synthesis/\allowbreak{}10-cubic-native-fibre-obstruction.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r15/u1-gordian-synthesis/10-cubic-native-fibre-obstruction.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r15/\allowbreak{}u1-gordian-synthesis/\allowbreak{}10-cubic-native-fibre-obstruction.md}
 
 \textbf{Boundary:} Repeated-root, variable-leading-coefficient and higher chart-degree strata remain.
 
@@ -336,7 +338,7 @@
 \section{U4\_NEGATIVE\_END\_EXACTNESS}\label{sec:U4_NEGATIVE_END_EXACTNESS}
 \textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/r16-u4-weighted-jung-20260916/01-negative-end-reciprocal-obstruction.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}01-negative-end-reciprocal-obstruction.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r16-u4-weighted-jung-20260916/01-negative-end-reciprocal-obstruction.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}01-negative-end-reciprocal-obstruction.md}
 
 \textbf{Result:} Both negative depths are composite integers at least four; no pair has both negative depths at most five, without any positive-support or mate-degree bound.
 
@@ -353,7 +355,7 @@
 \section{U4\_FIXED\_WEIGHT\_JD\_CONSUMER}\label{sec:U4_FIXED_WEIGHT_JD_CONSUMER}
 \textbf{Class:} COND \quad \textbf{Status (verbatim):} \texttt{CONDITIONAL} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/r16-u4-weighted-jung-20260916/02-fixed-weight-descent-and-plane-transfer.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}02-fixed-weight-descent-and-plane-transfer.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r16-u4-weighted-jung-20260916/02-fixed-weight-descent-and-plane-transfer.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}02-fixed-weight-descent-and-plane-transfer.md}
 
 \textbf{Boundary:} The JD antecedent is not supplied; this excludes only the control-surface producer, not every plane Keller pair.
 
@@ -366,7 +368,7 @@
 \section{U4\_ALL\_GENUS\_ENDPOINT\_CONTROL}\label{sec:U4_ALL_GENUS_ENDPOINT_CONTROL}
 \textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/r16-u4-weighted-jung-20260916/03-all-genus-endpoint-control.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}03-all-genus-endpoint-control.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r16-u4-weighted-jung-20260916/03-all-genus-endpoint-control.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}03-all-genus-endpoint-control.md}
 
 \textbf{Boundary:} Their mutual bracket is zero, not one. This refutes only exact-endpoint-implies-genus-zero, not JD.
 
@@ -379,7 +381,7 @@
 \section{U4\_POSITIVE\_END\_JD}\label{sec:U4_POSITIVE_END_JD}
 \textbf{Class:} GAP \quad \textbf{Status (verbatim):} \texttt{OPEN} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/r16-u4-weighted-jung-20260916/02-fixed-weight-descent-and-plane-transfer.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}02-fixed-weight-descent-and-plane-transfer.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/r16-u4-weighted-jung-20260916/03-all-genus-endpoint-control.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}03-all-genus-endpoint-control.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r16-u4-weighted-jung-20260916/02-fixed-weight-descent-and-plane-transfer.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}02-fixed-weight-descent-and-plane-transfer.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r16-u4-weighted-jung-20260916/03-all-genus-endpoint-control.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}03-all-genus-endpoint-control.md}
 
 \textbf{Missing:} Connect the complete positive common-power prefix to arbitrary composite-depth negative tails and solve all intervening bracket rows. Even the top (2,3) and first bottom (4,6) case is not closed.
 
@@ -392,7 +394,7 @@
 \section{U4\_ARBITRARY\_PLANE\_TRANSFER}\label{sec:U4_ARBITRARY_PLANE_TRANSFER}
 \textbf{Class:} GAP \quad \textbf{Status (verbatim):} \texttt{OPEN} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/r16-u4-weighted-jung-20260916/02-fixed-weight-descent-and-plane-transfer.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}02-fixed-weight-descent-and-plane-transfer.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r16-u4-weighted-jung-20260916/02-fixed-weight-descent-and-plane-transfer.md}{research/\allowbreak{}r16-u4-weighted-jung-20260916/\allowbreak{}02-fixed-weight-descent-and-plane-transfer.md}
 
 \textbf{Result:} Necessary algebraic exactness transfers through q=1/\allowbreak{}x, but the two-root regularity does not; a generic legal linear source direction makes the leading coefficient constant.
 
@@ -407,7 +409,7 @@
 \section{R16\_U3\_POSITIVE\_WEIGHT\_DESCENT}\label{sec:R16_U3_POSITIVE_WEIGHT_DESCENT}
 \textbf{Class:} OTHER \quad \textbf{Status (verbatim):} \texttt{INDEPENDENT-PASS} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/u3-universal-descent/01-two-ended-divisibility.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u3-universal-descent/\allowbreak{}01-two-ended-divisibility.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/u3-universal-descent/03-legal-descent-and-termination.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u3-universal-descent/\allowbreak{}03-legal-descent-and-termination.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}c0-terminal-referee/\allowbreak{}terminal-status.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/u3-universal-descent/01-two-ended-divisibility.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u3-universal-descent/\allowbreak{}01-two-ended-divisibility.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/u3-universal-descent/03-legal-descent-and-termination.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u3-universal-descent/\allowbreak{}03-legal-descent-and-termination.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}c0-terminal-referee/\allowbreak{}terminal-status.md}
 
 \textbf{Boundary:} This does not establish that a positive cancellation exists or that arbitrary Keller pairs admit the required reduction.
 
@@ -420,7 +422,7 @@
 \section{R16\_U5\_STRUCTURAL\_REDUCTION}\label{sec:R16_U5_STRUCTURAL_REDUCTION}
 \textbf{Class:} OTHER \quad \textbf{Status (verbatim):} \texttt{INDEPENDENT-PASS} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/01-positive-newton-fan.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}01-positive-newton-fan.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/02-common-power-to-divisibility.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}02-common-power-to-divisibility.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/03-first-lower-jacobian-row.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}03-first-lower-jacobian-row.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/05-terminal-descent.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}05-terminal-descent.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}c0-terminal-referee/\allowbreak{}terminal-status.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/01-positive-newton-fan.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}01-positive-newton-fan.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/02-common-power-to-divisibility.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}02-common-power-to-divisibility.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/03-first-lower-jacobian-row.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}03-first-lower-jacobian-row.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/05-terminal-descent.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}05-terminal-descent.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}c0-terminal-referee/\allowbreak{}terminal-status.md}
 
 \textbf{Result:} The exact surviving minimal form is P=H\textasciicircum{}r+U, Q=beta H\textasciicircum{}s+V with H=x\textasciicircum{}u*y\textasciicircum{}v, u,v\textgreater{}0 unequal, coprime r,s\textgreater{}1, and U,V strictly inside their literal exponent rectangles.
 
@@ -437,7 +439,7 @@
 \section{RNS\_RECTANGULAR\_RESIDUAL}\label{sec:RNS_RECTANGULAR_RESIDUAL}
 \textbf{Class:} GAP \quad \textbf{Status (verbatim):} \texttt{OPEN} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/04-universal-existence.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}04-universal-existence.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/06-proof-or-falsifier.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}06-proof-or-falsifier.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/04-universal-existence.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}04-universal-existence.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/06-proof-or-falsifier.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}u5-positive-weight-cancellation/\allowbreak{}06-proof-or-falsifier.md}
 
 \textbf{Result:} Exclusion would close the positive degree-divisibility route; one solution would produce a genuine nondivisible-degree Keller counterexample. All mixed terms and literal rectangular support conditions are retained.
 
@@ -450,16 +452,38 @@
 \section{R17\_RNS\_NATIVE\_COEFFICIENT\_ATTACK}\label{sec:R17_RNS_NATIVE_COEFFICIENT_ATTACK}
 \textbf{Class:} GAP \quad \textbf{Status (verbatim):} \texttt{OPEN} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/r17-rns-terminal-solver-20260917/00-working-packet.md}{research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}00-working-packet.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/r17-rns-terminal-solver-20260917/scripts/rns_system.py}{research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}scripts/\allowbreak{}rns\_system.py}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r17-rns-terminal-solver-20260917/00-working-packet.md}{research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}00-working-packet.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r17-rns-terminal-solver-20260917/scripts/rns_system.py}{research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}scripts/\allowbreak{}rns\_system.py}
 
 \textbf{Boundary:} No universal no-solution theorem or actual polynomial Keller counterexample is supplied at startup. The integrated U5/\allowbreak{}C0 reduction is consumed at its recorded scope.
 
 \textbf{statement:} Attack the complete RNS equation with native coefficient rows, axis recurrences, primitive resonance kernels and exact fixed-P mate certificates.
 
+\section{R17\_RNS\_NATIVE\_REPLAY}\label{sec:R17_RNS_NATIVE_REPLAY}
+\textbf{Class:} CHECK \quad \textbf{Status (verbatim):} \texttt{EXACT-COMPUTATION-SCOPED} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r17-rns-terminal-solver-20260917/00-working-packet.md}{research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}00-working-packet.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r17-rns-terminal-solver-20260917/01-resonance-and-axis-obstructions.md}{research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}01-resonance-and-axis-obstructions.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r17-rns-terminal-solver-20260917/scripts/rns_system.py}{research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}scripts/\allowbreak{}rns\_system.py}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r17-rns-terminal-solver-20260917/scripts/check_rns.py}{research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}scripts/\allowbreak{}check\_rns.py}
+
+\textbf{Boundary:} These are bounded checks of a complete compiler and explicit identities, not complete-sector exclusions or a universal RNS theorem.
+
+\textbf{statement:} The complete sparse coefficient compiler agrees with independent native differentiation, including rectangular edges, unit equations, primitive resonance kernels and fixed-P exact left-kernel certificates.
+
+\textbf{checker:} research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}scripts/\allowbreak{}check\_rns.py
+
+\section{R17\_RNS\_SPARSE\_COMPONENT\_EXCLUSION}\label{sec:R17_RNS_SPARSE_COMPONENT_EXCLUSION}
+\textbf{Class:} AUTHOR \quad \textbf{Status (verbatim):} \texttt{AUTHOR-PROOF} \quad \hyperref[fig:map]{[map]}
+
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r17-rns-terminal-solver-20260917/02-unbounded-sparse-component-theorem.md}{research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}02-unbounded-sparse-component-theorem.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py}{research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}scripts/\allowbreak{}check\_sparse\_theorem.py}
+
+\textbf{Boundary:} Three or more independent lower monomials and arbitrary mixed rows remain open. Independent mathematical review is required; no theorem about unrestricted RNS is claimed.
+
+\textbf{statement:} For arbitrary RNS parameters, neither component can have at most two nonconstant lower monomials. The proof retains the torus-critical, signed-homogeneous and resonant-potential strata and gives an all-parameter exact certificate for P=x+H\textasciicircum{}r.
+
+\textbf{checker:} research/\allowbreak{}r17-rns-terminal-solver-20260917/\allowbreak{}scripts/\allowbreak{}check\_sparse\_theorem.py
+
 \section{R16\_C0\_MARKED\_23\_SQUAREFREE}\label{sec:R16_C0_MARKED_23_SQUAREFREE}
 \textbf{Class:} OTHER \quad \textbf{Status (verbatim):} \texttt{INDEPENDENT-PASS} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}c0-terminal-referee/\allowbreak{}terminal-status.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/marked-ramification-20260916/03-squarefree-closure.md}{research/\allowbreak{}marked-ramification-20260916/\allowbreak{}03-squarefree-closure.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}c0-terminal-referee/\allowbreak{}terminal-status.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/marked-ramification-20260916/03-squarefree-closure.md}{research/\allowbreak{}marked-ramification-20260916/\allowbreak{}03-squarefree-closure.md}
 
 \textbf{Boundary:} The original two-root/\allowbreak{}Chebyshev surface is not excluded; this theorem does not prove JC2 or RNS.
 
@@ -470,7 +494,7 @@
 \section{R16\_C0\_REFEREE\_FRONTIER}\label{sec:R16_C0_REFEREE_FRONTIER}
 \textbf{Class:} GAP \quad \textbf{Status (verbatim):} \texttt{OPEN} \quad \hyperref[fig:map]{[map]}
 
-\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}c0-terminal-referee/\allowbreak{}terminal-status.md}; \href{https://github.com/itpplasma/jc2/blob/8176093b/research/general-pq-carry-20260911/r16/c0-terminal-referee/contradiction-falsifier-registry.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}c0-terminal-referee/\allowbreak{}contradiction-falsifier-registry.md}
+\textbf{Sources:} \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}c0-terminal-referee/\allowbreak{}terminal-status.md}; \href{https://github.com/itpplasma/jc2/blob/0a0de5e7/research/general-pq-carry-20260911/r16/c0-terminal-referee/contradiction-falsifier-registry.md}{research/\allowbreak{}general-pq-carry-20260911/\allowbreak{}r16/\allowbreak{}c0-terminal-referee/\allowbreak{}contradiction-falsifier-registry.md}
 
 \textbf{Boundary:} Independent-pass review labels do not promote the underlying author-proof claims beyond their stated scopes.
 
@@ -532,5 +556,5 @@
 
 \textbf{Depends on:} \hyperref[sec:INVERSE_THEOREM]{INVERSE\_THEOREM}
 
-\vfill\footnotesize Generated by \texttt{docs/proof-map/build\_proof\_map.py} from \texttt{docs/proof-graph.yaml} at commit \texttt{55b3b267}; repository HEAD \texttt{8176093b}. Regenerate after every graph change.
+\vfill\footnotesize Generated by \texttt{docs/proof-map/build\_proof\_map.py} from \texttt{docs/proof-graph.yaml} at commit \texttt{0a0de5e7}; repository HEAD \texttt{0a0de5e7}. Regenerate after every graph change.
 \end{document}
