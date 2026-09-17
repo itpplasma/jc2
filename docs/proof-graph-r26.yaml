@@ -1,0 +1,91 @@
+metadata:
+  version: r26-degree125-frontier-20260918
+  repository_status: OPEN
+  terminal_success: false
+  inherits:
+  - docs/proof-graph-r25-source-degree.yaml
+  scope: unrestricted JC2 strategy reset plus standing R25 (r,s)=(2,3) fallback
+  primary_frontier: R26_F2_ACTUAL_SOURCE_ATTACHMENT
+  secondary_frontier: R26_RS23_G42_DECORATED_PACKET
+  full_gate: NOT_RUN
+
+nodes:
+- id: R26_GGHV_PROP43_REFINEMENT
+  status: QUOTED-CHECKED
+  statement: The GGHV 2022 sub-125 census has two degree-108 rows, A0=(8,28) with ratio (3,2) and A0=(9,27) with ratio (2,3); the paper discards the (9,27) row and Proposition 4.3 reduces the remaining (8,28) row to two explicit Laurent/Newton configurations.
+  boundary: This is an imported published reduction, not our proof. Its correctness and exhaustiveness remain a dependency of every downstream degree-(72,108) exclusion.
+  files:
+  - research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md
+
+- id: R26_72108_EXTERNAL_EXCLUSION
+  status: EXTERNAL-EXACT-INDEPENDENTLY-AUDITED-CONDITIONAL
+  depends_on:
+  - R26_GGHV_PROP43_REFINEMENT
+  statement: Helali's 2026 exact-certificate artifact excludes both transcribed GGHV Proposition 4.3 Laurent/Newton systems in characteristic zero; an independent public adjudication replays the hard and unit certificates, reconstructs the first block, checks the transcription, and audits the principal component-loss mechanisms.
+  result: Consuming the GGHV reduction plus this audited exact exclusion rules out degree pair (72,108) and its reversal.
+  boundary: Not PROVED HERE. This repository has not replayed the large certificate through its own gate. The shared remaining logical dependency is correctness/exhaustiveness of the published GGHV Proposition 4.3 reduction.
+  external_evidence:
+  - bilLkarkariy/jc2-72-108-exact-certificates
+  - wstrinz/plane-jacobian-72-108
+  files:
+  - research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md
+
+- id: R26_G36_RETIREMENT
+  status: CONDITIONAL
+  depends_on:
+  - R26_72108_EXTERNAL_EXCLUSION
+  statement: In the standing RNS (r,s)=(2,3) sector, g=u+v=36 is exactly degree pair (72,108). Therefore all five R25 g=36 source packets are eliminated if the external audited chain is consumed.
+  result: R25 notes 23-24 become controls/source-degree regression packets, not the highest-value live frontier under the audited external evidence.
+  files:
+  - research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md
+
+- id: R26_RS23_G42_PACKET
+  status: AUTHOR-PROOF
+  depends_on:
+  - R26_G36_RETIREMENT
+  statement: Within the standing (r,s)=(2,3) sector, the next integer gcd after conditional sub-125 closure is g=42. The inherited R25 inequalities give exactly six native packets (u,v,e)=(10,32,53),(12,30,47),(14,28,41),(16,26,35),(18,24,29),(20,22,23), with mu intervals [106,116],[94,116],[82,116],[70,116],[58,116],[46,116].
+  result: In the narrow first packet, mu=114,115,116 forces exactly one non-selected multiplier-one cubic and A_inf=117. At mu=116 the unique infinity packet is (e,f,a,k)=(116,1,117,118).
+  checker: research/r26-degree125-frontier/check_frontier_reset.py
+  files:
+  - research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md
+  - research/r26-degree125-frontier/check_frontier_reset.py
+
+- id: R26_MAX125_F2_FRONTIER
+  status: CONDITIONAL-LITERATURE-FRONTIER
+  depends_on:
+  - R26_72108_EXTERNAL_EXCLUSION
+  statement: Conditional on the published degree/corner-chain classification and the audited degree-(72,108) exclusion, the first maximum-degree-125 candidate is the Family-F2 row with degree pair (75,125), gcd 25, reduced ratio (3,5), and initial corner A0=(5,20), up to swapping conventions.
+  result: This is globally lower degree than the next (2,3) packet (84,126), so it is the highest-value fixed-degree frontier for unrestricted JC2.
+  boundary: The exact F2 row must be imported from the primary complete-chain source before it becomes a load-bearing repository theorem. Public research summaries are guidance, not proof imports.
+  files:
+  - research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md
+
+- id: R26_F2_ACTUAL_SOURCE_ATTACHMENT
+  status: OPEN
+  depends_on:
+  - R26_MAX125_F2_FRONTIER
+  statement: Construct or refute the coefficient/support attachment from an actual standardized degree-(75,125) Family-F2 Keller pair to the literal source/carrier recurrence used by current exact F2 obstructions.
+  strategy:
+  - Import the F2 j=1 complete chain and coordinate changes exactly from the primary source.
+  - Translate the literal source variable and first recurrence rows into the repository's RNS/native-support notation.
+  - Compare them with R23/R24 common-prefix/global-polynomial-support machinery through the first resonance.
+  - Prove a typed coefficient map or identify the first exact coefficient/support mismatch.
+  - Consume no carrier-only obstruction until the original-ring attachment hypotheses have been proved for the actual standardized pair.
+  success_condition: Either attach an actual F2 Keller survivor to the exact K5/K7 source obstructions and derive a contradiction, or produce an exact refusal theorem that becomes a new global source constraint; a fully consistent reconstruction is a constructive counterexample lane.
+  files:
+  - research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md
+
+blocked_inferences:
+- The external degree-(72,108) exclusion is not PROVED HERE merely because two public repositories agree; its exact evidence and GGHV dependency must remain visible.
+- The GGHV Proposition 4.3 reduction is a published input, not recreated by the external certificate.
+- The current R24/R25 terminal nodal-cubic machinery is specialized to the standing (r,s)=(2,3) sector and may not be applied to the (3,5) F2 frontier without a new bridge.
+- A normalized F2 carrier witness is not an actual standardized Keller pair. Carrier polynomiality, root jets, or finite support cells cannot replace the source/support attachment theorem.
+- The g=42 packets are a live (2,3)-sector fallback, not the globally first fixed-degree target after conditional closure of (72,108).
+- No exact certificate for a fixed degree pair is an unrestricted proof of JC2.
+
+ranked_next_work:
+- Read and import the primary Family-F2 j=1 chain for degree (75,125), including every coordinate transformation and support guard, into one frozen source packet.
+- Build the typed crosswalk between that literal source packet and the first five common-power/source rows; use R23/R24 divisibility and native-support ideas rather than a raw 198-variable system.
+- Compare the resulting first-resonance quotient with the exact public F2 source-band K5/K7 conditions and locate the first genuinely new obstruction on the actual source.
+- Independently, keep the g=42 first packet as a regression/fallback and use the exact (116,1,117,118) infinity passport only if the (3,5) attachment lane stalls.
+- Do not spend further frontier time on g=36 decorated source trees unless the external degree-(72,108) exclusion or the GGHV reduction is specifically being hostile-audited.
