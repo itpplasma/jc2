@@ -114,6 +114,7 @@ Status (chris, 17 Sep 07:38): audit the U5/C0 RNS reduction, replay its exact co
 
 Owner: chris / Union Alpha, `worker/r17-rns-cas-union-20260917`, exact sparse-support CAS campaign.
 Status (chris / Union Alpha, 17 Sep 08:45): enumerate all three-lower-term support pairs for (u,v;r,s)=(1,2;2,3), retain edge/axis terms and coefficient saturation, then certify survivors with independent exact CAS; inspect acluster/scluster and submit bounded useful follow-ups. Finite support results are not unrestricted RNS.
+Status (chris / Union Alpha, 17 Sep 09:55): four-term campaign complete and clean-checkout verified: tiers a(2,3;2,3)+b(1,2;2,3)+c(3,2;2,3) = 985 families, every one EXACT all-c,d no-mate on the complete Q rectangle (465+55+465, zero timeouts/strata); per-point ground-truth solves and positive control pass; evidence incl. raw transcripts on worker/r17-rns-cas-union-20260917. Open: >=5-lower-term supports, 4-term without {x,y}, other (u,v;r,s), unrestricted mate degree.
 
 1. Attack RNS under its literal rectangular support for arbitrary `u,v,r,s`: exact Newton/initial-form recurrence and quotient-ring analysis.
 2. Run minimal RNS exact systems, especially `(1,2;2,3)`, only to discover an identity or a liftable characteristic-zero component; verify every candidate in the original plane.
