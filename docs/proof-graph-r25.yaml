@@ -1,24 +1,25 @@
 metadata:
-  version: r25-etale-offdiagonal-20260917
+  version: r25-terminal-embedding-obstruction-20260917
   repository_status: OPEN
   terminal_success: false
   inherited_graph: docs/proof-graph-r24.yaml
-  primary_frontier: R25_HPLUS_OFFDIAGONAL_CLASS
-  secondary_frontier: R25_LEGAL_APPROXIMATE_ROOT_DESCENT
+  primary_frontier: R25_COLLISION_CONDUCTOR_CONSUMER
+  secondary_frontier: R25_GLOBAL_TERMINAL_DEFECT_TRANSPORT
   full_gate: NOT_RUN
-  strategy_note: Raw row 6 is generically saturated; flatness removes target denominators; etaleness explicitly splits the doubled source into diagonal and off-diagonal factors.
+  strategy_note: In the strongest R24 sector, target membership of H_+ is impossible by the Abhyankar-Moh epimorphism degree theorem; the actual off-diagonal class survives and must now be transported into the same-map conductor geometry.
 
 nodes:
 - id: R25_RAW_TERMINAL_ORIGIN_REALIZABLE
   status: EXACT-NATIVE-CONTROL
-  statement: In the smallest terminal sector, the raw displacement c is realized by literal polynomials Z=y^2(x^2y-1)-c, P0=Z^2+x^3/3, Q0=beta Z^3+bZ+(beta/2)x^3Z.
-  result: The family is not Keller but realizes the exact raw terminal leading pair and falsifies coordinate-dependent first-boundary obstruction claims.
-  files: [research/r25-terminal-algebraization/02-raw-shift-saturation-and-pivot.md]
+  statement: In the smallest terminal sector, the raw displacement c is realized by literal source polynomials.
+  result: The family is not Keller but falsifies coordinate-dependent first-boundary obstruction claims.
+  files:
+  - research/r25-terminal-algebraization/02-raw-shift-saturation-and-pivot.md
 
 - id: R25_FIRST_NATIVE_COKERNEL_GENERIC_SATURATION
   status: NEGATIVE-CONTROL
   depends_on: [R25_RAW_TERMINAL_ORIGIN_REALIZABLE]
-  statement: For V6P=span(W,W^2), V6Q=span(1,W,W^2,W^3), the raw restricted operator is onto C[W]_{<=4} for c!=0; 1 has an explicit preimage with literal native polynomial witnesses.
+  statement: The raw restricted first-boundary operator is onto for c!=0 in the smallest sector.
   result: The row-wise first-cokernel lane is not a universal contradiction producer.
   checker: research/r25-terminal-algebraization/check_raw_shift_saturation.py
   files:
@@ -29,7 +30,6 @@ nodes:
   status: LITERATURE-PROVED
   statement: Under the Jacobian hypothesis B=C[x,y] is flat over A=C[P,Q].
   source: Miyanishi-Robbiano-Wang, Proc. AMS 109 (1990), 327-330, DOI 10.1090/S0002-9939-1990-1021901-3.
-  result: B tensor_A B is A-flat and A-torsion-free.
   files:
   - research/r25-terminal-algebraization/03-wang-field-intersection.md
   - research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md
@@ -38,80 +38,109 @@ nodes:
   status: LITERATURE-PROVED
   statement: For a characteristic-zero polynomial Keller map, C[x,y] intersect C(P,Q)=C[P,Q].
   source: Miyanishi-Robbiano-Wang, Proc. AMS 109 (1990), 327-330; citing Wang, J. Algebra 65 (1980), 453-494, pp. 479-481.
-  files: [research/r25-terminal-algebraization/03-wang-field-intersection.md]
+  files:
+  - research/r25-terminal-algebraization/03-wang-field-intersection.md
 
-- id: R25_KELLER_ETALE
-  status: PROVED-FROM-LITERATURE-INPUT
-  depends_on: [R25_KELLER_FLATNESS]
-  statement: A->B is finitely presented and flat; Omega_(B/A)=0 because the Jacobian determinant is a unit. Hence A->B is etale.
-  result: M=B tensor_A B is etale over B through either projection and is reduced. The diagonal is open and closed.
-  files: [research/r25-terminal-algebraization/06-etale-diagonal-idempotent.md]
+- id: R25_ABHYANKAR_MOH_EPIMORPHISM
+  status: LITERATURE-PROVED
+  statement: In characteristic zero, if nonconstant A(W),B(W) satisfy C[A,B]=C[W], then deg A divides deg B or deg B divides deg A.
+  source: Abhyankar-Moh, J. reine angew. Math. 276 (1975), 148-166, DOI 10.1515/crll.1975.276.148.
+  boundary: This is a line-embedding/epimorphism theorem, not a Keller theorem.
+  files:
+  - research/r25-terminal-algebraization/07-terminal-embedding-obstruction.md
 
 - id: R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
   status: AUTHOR-PROOF
   inherited_from: docs/proof-graph-r24.yaml
   statement: In the strongest primitive (1,2), maximal-span squarefree, even-u sector, R24 constructs H_+ in C[x,y] with controlled native support and lower-degree residual P-H_+^r.
-  boundary: H_+ is not yet known to be in C[P,Q].
-
-- id: R25_FIELD_DESCENT_ANNIHILATOR_CRITERION
-  status: PROVED-ALGEBRAIC-REDUCTION
-  statement: For I=(P1-P2,Q1-Q2), h in C(P,Q) iff some nonzero target multiplier kills Delta_h modulo I.
-  files: [research/r25-terminal-algebraization/04-field-descent-certificate.md]
+  boundary: Polynomial approximate-root status alone does not imply target membership.
 
 - id: R25_TARGET_ANNIHILATOR_COLLAPSE
   status: PROVED
-  depends_on: [R25_FIELD_DESCENT_ANNIHILATOR_CRITERION, R25_KELLER_FLATNESS]
-  statement: A target multiplier can kill Delta_h modulo I only if Delta_h already lies in I, because B tensor_A B is A-torsion-free.
-  result: For polynomial h, h in C(P,Q), h in C[P,Q], and Delta_h in I are equivalent, using Wang.
-  files: [research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md]
+  depends_on: [R25_KELLER_FLATNESS, R25_WANG_FIELD_INTERSECTION]
+  statement: For polynomial h under the Keller hypothesis, h in C(P,Q), h in C[P,Q], and Delta_h=0 in B tensor_A B are equivalent.
+  files:
+  - research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md
 
 - id: R25_EXPLICIT_DIAGONAL_IDEMPOTENT
   status: PROVED
-  depends_on: [R25_KELLER_ETALE]
-  statement: Let D be the determinant of the sequential divided-difference matrix. In M=B tensor_A B, D^2=kappa D, so e=D/kappa is the idempotent equal to 1 on the diagonal component and 0 on its complement.
-  result: The actual off-diagonal collision algebra is C_off=(1-e)M isomorphic to C[x1,y1,x2,y2]/(Delta_P,Delta_Q,D).
-  boundary: C_off is etale and quasi-finite over B but need not be finite; no simply-connectedness contradiction is available without properness/finiteness.
-  files: [research/r25-terminal-algebraization/06-etale-diagonal-idempotent.md]
-
-- id: R25_HPLUS_OFFDIAGONAL_CLASS
-  status: OPEN
-  depends_on:
-  - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
-  - R25_TARGET_ANNIHILATOR_COLLAPSE
-  - R25_EXPLICIT_DIAGONAL_IDEMPOTENT
-  statement: Decide whether Delta_H+=H+1-H+2 is zero in C_off, equivalently whether Delta_H+ belongs to (Delta_P,Delta_Q,D), equivalently to (Delta_P,Delta_Q) for this diagonal-vanishing class.
-  success_condition: Produce an exact syzygy proving Delta_H+=0; then H_+ belongs to C[P,Q].
-  falsification_condition: Prove the class survives on C_off; it is then a genuine element of the actual etale collision algebra and supplies concrete nonproper-end data.
+  depends_on: [R25_KELLER_FLATNESS]
+  statement: For the sequential divided-difference determinant D, D^2=kappa D in B tensor_A B; e=D/kappa is the diagonal idempotent.
+  result: C_off=(1-e)(B tensor_A B)=C[x1,y1,x2,y2]/(Delta_P,Delta_Q,D).
+  boundary: C_off is etale and quasi-finite but need not be finite or proper.
   files:
-  - research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md
   - research/r25-terminal-algebraization/06-etale-diagonal-idempotent.md
 
-- id: R25_LEGAL_APPROXIMATE_ROOT_DESCENT
-  status: CONDITIONAL
+- id: R25_TERMINAL_HPLUS_TRACE
+  status: AUTHOR-PROOF
+  depends_on: [R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT]
+  statement: If H_+ belonged to C[P,Q], then in the terminal coordinate z=h(t)+t^delta W its t^0 coefficient would be a+C'(alpha)W with nonzero slope.
+  proof_key: In H_+=sum_(j=0)^(delta+1)t^(j-delta)d_j(z), a W^m contribution has order at least j+(m-1)delta; order zero and W-dependence force j=0,m=1.
+  files:
+  - research/r25-terminal-algebraization/07-terminal-embedding-obstruction.md
+
+- id: R25_HPLUS_OFFDIAGONAL_CLASS
+  status: AUTHOR-PROOF-NONZERO
+  depends_on:
+  - R25_TERMINAL_HPLUS_TRACE
+  - R25_ABHYANKAR_MOH_EPIMORPHISM
+  - R25_TARGET_ANNIHILATOR_COLLAPSE
+  - R25_EXPLICIT_DIAGONAL_IDEMPOTENT
+  statement: In the strongest R24 sector, Delta_H+ is nonzero in C_off.
+  proof: Target membership would give Theta(A,B)=a+cW, hence C[A,B]=C[W], contradicting Abhyankar-Moh because deg A=r, deg B=s, gcd(r,s)=1 and 1<r<s.
+  result: H_+ is in neither C[P,Q] nor C(P,Q); the actual etale off-diagonal collision class survives.
+  boundary: This is scoped to the complete strongest R24 hypotheses and is not unrestricted JC2.
+  files:
+  - research/r25-terminal-algebraization/07-terminal-embedding-obstruction.md
+
+- id: R25_QUADRATIC_CUBIC_NODAL_CONDUCTOR
+  status: AUTHOR-PROOF
   depends_on: [R25_HPLUS_OFFDIAGONAL_CLASS]
-  statement: If Delta_H+ vanishes, write H_+=Theta(P,Q) and determine whether P-H_+^r gives a strict minimal-degree/target-field descent.
-  boundary: Target-ring membership alone is not yet JC2; an actual decreasing invariant is still required.
+  statement: For A=W^2 and B=W(beta W^2+b), beta*b!=0, the conductor of C[A,B] in C[W] is (beta W^2+b)C[W], and C[W]/C[A,B] is one-dimensional generated by [W].
+  result: For h_0=a+cW, its nonzero normalization defect satisfies (beta W^2+b)(h_0-a)=cB and separates the two node preimages.
+  files:
+  - research/r25-terminal-algebraization/07-terminal-embedding-obstruction.md
+
+- id: R25_GLOBAL_TERMINAL_DEFECT_TRANSPORT
+  status: OPEN
+  depends_on:
+  - R25_HPLUS_OFFDIAGONAL_CLASS
+  - R25_QUADRATIC_CUBIC_NODAL_CONDUCTOR
+  statement: Transport the concrete terminal normalization defect, with all coordinate changes tracked, to the corresponding component of the full nonproper target conductor and compute its actual end/off-diagonal valuation on the same original Keller map.
+  success_condition: Produce explicit same-map conductor/companion data strong enough for a global incompatibility or a constructive surviving Keller system.
+  files:
+  - research/r25-terminal-algebraization/07-terminal-embedding-obstruction.md
+  - docs/conductor-companion-intersection.md
 
 - id: R25_COLLISION_CONDUCTOR_CONSUMER
   status: OPEN
-  depends_on: [R25_HPLUS_OFFDIAGONAL_CLASS]
-  statement: If Delta_H+ survives, compute its valuations/support on the nonproper ends of C_off and feed that exact class into the existing conductor/companion programme.
+  depends_on: [R25_GLOBAL_TERMINAL_DEFECT_TRANSPORT]
+  statement: Insert the transported Delta_H+ valuations/support into the exact companion identity h_j=H_i(psi_j)/psi_j' and compare with the retained source and complete resolved map at infinity.
+  boundary: Generic conductor theory alone is retired; only the concrete same-map class may be consumed.
   files:
   - docs/conductor-companion-intersection.md
-  - research/r25-terminal-algebraization/06-etale-diagonal-idempotent.md
+  - research/r25-terminal-algebraization/07-terminal-embedding-obstruction.md
+
+- id: R25_LEGAL_APPROXIMATE_ROOT_DESCENT
+  status: REFUTED-AT-STRONGEST-R24-SECTOR
+  depends_on: [R25_HPLUS_OFFDIAGONAL_CLASS]
+  statement: The branch requiring H_+ in C[P,Q] cannot activate in the strongest R24 sector.
+  result: Use the surviving collision class instead; do not spend further work on direct H_+ target membership there.
 
 blocked_inferences:
 - Centered terminal-coordinate cokernels are not native invariants unless native spaces are transported.
-- Generic raw c!=0 destroys the first centered constant cokernel by literal original-polynomial directions.
 - A polynomial approximate root is not automatically a coordinate or target polynomial.
-- Do not search for target torsion/annihilators: Keller flatness eliminates them.
-- The divided-difference determinant D is a source-pair function; its role is the explicit diagonal idempotent, not a target denominator.
-- Nonzero C_off does not contradict simple-connectedness because C_off->A^2 need not be finite/proper.
-- Conductor specialization does not prove H_+ equalizer membership without a concrete bridge.
+- Target torsion/annihilator searches are closed by Keller flatness.
+- In the strongest R24 sector, direct target membership of H_+ is now refuted; do not reopen it without changing hypotheses.
+- The divided-difference determinant D is a source-pair idempotent separator, not a target denominator.
+- Nonzero C_off does not imply a finite-etale-cover contradiction without finiteness or properness.
+- The terminal conductor factor is not automatically the full target conductor; its same-map transport is the new gap.
+- A local formal recentering is not a polynomial source automorphism.
+- Conductor specialization without concrete collision data is not a proof.
 
 ranked_next_work:
-- Expand the explicit R24 Delta_H+ directly in C_off, i.e. modulo (Delta_P,Delta_Q,D), in the strongest RNS sector.
-- Use native support and nonproper-end valuations to force the class to zero or isolate its first unavoidable term.
-- If zero, invoke Wang and prove a strict degree descent from P-H_+^r.
-- If nonzero, feed that exact etale collision class into the existing conductor/companion packet; do not restart generic conductor theory.
-- Preserve constructive counterexample symmetry for every surviving off-diagonal system.
+- In the (2,3) terminal survivor, transport g=beta W^2+b and the class [h_0]=c[W] through the exact target/source normalizations to the full nonproper component.
+- Compute the first nonzero valuation of Delta_H+ on the corresponding off-diagonal branch and identify the factor of the full target conductor H_i that kills the terminal normalization defect.
+- Feed only those concrete values into h_j=H_i(psi_j)/psi_j' and test the retained companion intersection against the resolved infinity data of the same map.
+- Generalize the terminal normalization-defect calculation from (2,3) only after the same-map transport is understood.
+- Preserve constructive symmetry: every surviving exact collision configuration is also a counterexample candidate and must be solved as such.
