@@ -767,11 +767,12 @@ nodes:
   - docs/unorthodox-ideas.md
 
 - id: R20_ZERO_ROOT_FACE_GAP
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS
   depends_on: [R17_RNS_SHARED_SIGNED_FACE]
   statement: "Under the exact shared signed-face/RNS hypotheses, C(X)=H_E(X,1) always has a nonzero complex root; the case C=c X^h cannot occur."
-  result: "A support point attaining the first slope ties the northeast point in the signed initial form, so f=H_E^r is nonmonomial and hence H_E is nonmonomial. All monomials of H_E lie on one primitive (A,-B)-weight line, on which projection to the x exponent is injective. Thus specialization y=1 cannot merge terms. After removing the least X power, C has a nonconstant factor with nonzero constant term and therefore a root in C*. This closes the zero-root-only gap at AUTHOR-PROOF."
-  boundary: "The inherited 14-check script did not establish the universal claim: it applied an exactly-two-term perfect-power lemma after proving only at least two terms. The repaired proof handles arbitrarily many terms and all zero coefficient strata. It supplies a nonzero root but does not prevent its Puiseux cluster from splitting; R20_HGEN_GAP remains OPEN. Independent review is required before promotion."
+  result: "A support point attaining the first slope ties the northeast point in the signed initial form, so f=H_E^r is nonmonomial and hence H_E is nonmonomial. All monomials of H_E lie on one primitive (A,-B)-weight line, on which projection to the x exponent is injective. Thus specialization y=1 cannot merge terms. After removing the least X power, C has a nonconstant factor with nonzero constant term and therefore a root in C*. This closes the zero-root-only gap."
+  review: "Controller review independently reconstructed the support minimum, the weight-line projection, and the nonzero-root conclusion from the signed-face adapter; both exact oracles were rerun. Recorded in chris-wave-independent-reviews-20260913.md on 17 September."
+  boundary: "The inherited 14-check script did not establish the universal claim: it applied an exactly-two-term perfect-power lemma after proving only at least two terms. The repaired proof handles arbitrarily many terms and all zero coefficient strata. It supplies a nonzero root but does not prevent its Puiseux cluster from splitting; R20_HGEN_GAP remains OPEN."
   files:
   - research/r21-zero-root-face/00-working-packet.md
   - research/r21-zero-root-face/01-zero-root-exclusion.md
@@ -779,6 +780,7 @@ nodes:
   - research/r21-zero-root-face/oracle_zero_root.py
   - research/r21-zero-root-face/results/checker.json
   - research/r21-zero-root-face/results/oracle.json
+  - research/general-pq-carry-20260911/chris-wave-independent-reviews-20260913.md
   checker: research/r21-zero-root-face/check_zero_root.py
 
 - id: R21_REVERSE_AF_PROBE
