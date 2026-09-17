@@ -41,6 +41,13 @@ native differentiation, checked that each dual belongs to Q[c], and verified
 every matrix product and normalized source value. Exact dual rows and stdout
 digests are recorded in `results/mate-certificates.json`.
 
+Publication repair after checkpoint 3757d701: the repository-wide `*.out`
+ignore rule had omitted the raw CAS and scheduler transcripts from Git, even
+though the retrieved files were present and verified locally. The packet now
+explicitly admits these evidence files. The frozen gate hashes every task
+artifact, the submission script and the launch manifest, so a clean checkout
+can reproduce the same verification. No mathematical output was changed.
+
 Reproduce the independent verification with:
 
     python3 research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py \
