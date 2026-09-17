@@ -24,8 +24,18 @@ Three rules follow from the history below and are binding:
 | Native-to-original support bridge | Turn native row/endpoint data into a violation of the original polynomial support wedges of both components | OPEN, the single named gap all R17 lanes converged on. `R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE` |
 | Arbitrary-rank last row | Generalize the rank<=3 original-field/trace-dual termination to arbitrary rank | OPEN, parallel. `ARBITRARY_DEGREE_LAST_ROW` |
 | Conductor / collision divisor | `Cnd(B,A)=H A`, `H=Res_z(DP,DQ)`; degree one iff `H` is a unit | OPEN, **interface only** - see the local gluing control below |
+| Non-proper value set `A_f` | JC2 for a Keller pair is equivalent to `A_f = empty`; `A_f` is uniruled of bounded degree, its components parameterized with degrees `(m r, m s)`, one point at infinity | OPEN, promoted 17 Sep. `R19_NONPROPER_PRIMARY` |
+| Approximate-root frame | `D=delta_r(P)`, `R=P-D^r`, `S=Q-beta D^s`; a finite parameterization with proved bounds, reduced to whether `E_{s-1}=0` | OPEN. `R19_APPROXIMATE_ROOT_FRAME` |
 | Poisson / Danielewski counterexample | `B_n=C[q,w,r]/(q^n r-w(w-1))` plus an exact decoder; a bracket-one pair decodes to a plane counterexample | OPEN, bounded. No pair found |
 | Legacy H9/H10 | Marked corner machine: coverage, full-source incidence, all-strata nonmembership | Available fallback, **do not reopen without a new producer** |
+
+### Closed since this ledger was written
+
+- **Slope-one RNS sector** (`R17_SLOPE_ONE_SECTOR_CLOSED`, independent-pass).
+  A residue contradiction on `dR = Q dP + kappa x dy`, individual-place and
+  surviving arbitrary root multiplicity. The method's boundary is exact:
+  `Res(x dy) = -B[tau^{B-A}]X`, so `A>B` is vacuous and `A<B` leaves one named
+  coefficient.
 
 ### Standing criticisms of the live set (17 September 2026)
 

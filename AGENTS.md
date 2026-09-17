@@ -16,6 +16,7 @@ to deliver the proof as a paper, as the producer `jc2_of_mu_one_producer` of
 | `docs/route-ledger.md` | What has already been tried, which routes are dead, and the exact control that killed each one. Standing hostile controls every new argument must survive |
 | `docs/literature.md` | What is already known in the literature, DOI-verified, with an explicit "does not give" line per entry, and the prior-art collisions this project has already paid for |
 | `docs/proof-graph.yaml` | The dependency graph, the evidence status of every node, and the authoritative `blocked_inferences` list |
+| `docs/literature-statements.yaml` | Every imported theorem, in our notation, with its exact citation, how it was read, its hypotheses and the nodes that consume it. An import is an interface, never our proof |
 
 `docs/target.md` states the immutable terminal contract. Open a research note
 only when the active question needs it. Do not create a parallel status system:

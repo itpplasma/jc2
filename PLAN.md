@@ -183,14 +183,14 @@ independently passed; branches merged and retired except the two still moving.
    automorphism and changes degrees, so it may not be held together with the
    RNS normalization or degree minimality without a proved bridge. Settling
    that bridge is the first task.
-2. **Approximate-root packet** - the working ansatz,
-   `docs/critical-review-20260917.md` section 4. Replace the formal root
-   `p^(1/r)` by the polynomial approximate root `D=delta_r(P)`; then
-   `R=P-D^r`, `S=Q-beta D^s` are genuine polynomials, the support wedge is
-   automatic, `J(R,S)=kappa mod D^(r-1)`, and R17 rigidity forbids
-   `J(R,S)=kappa`, giving a two-sided squeeze on `deg R+deg S` in the original
-   ring. First obligation: `deg S <= e-g`. Both standing falsifiers fail this
-   ansatz structurally. Time-box to two checkpoints.
+2. **Approximate-root packet** (`docs/critical-review-20260917.md` section 4).
+   With `D=delta_r(P)`, `R=P-D^r`, `S=Q-beta D^s` the remainders are genuine
+   polynomials, the support wedge is automatic, and `J(R,S)=kappa mod D^(r-1)`
+   while R17 rigidity forbids `J(R,S)=kappa` - a two-sided squeeze on
+   `deg R+deg S` in the original ring. The first obligation is discharged by
+   the approximate root's definition, and the G-adic expansion reduces the
+   second to one finite question: **does the Jacobian condition force
+   `E_{s-1}=0`?** Both standing falsifiers fail this ansatz structurally.
 3. **Non-proper value set, now with imported structure** (`R19_*`). JC2 for a
    Keller pair is equivalent to `A_f = empty` (Chau); `A_f` is uniruled of
    bounded degree (Jelonek); every component is parameterized with coordinate

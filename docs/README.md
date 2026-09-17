@@ -12,6 +12,8 @@ it. Do not treat an old file as current because it is in `docs/`.
 | `route-ledger.md` | every route tried, the control that killed each dead one, the standing hostile controls |
 | `literature.md` | DOI-verified bibliography with a "does not give" line per entry |
 | `proof-graph.yaml` | dependency graph, node statuses, blocked inferences |
+| `literature-statements.yaml` | imported theorems in our notation, with citations, hypotheses and consumers |
+| `literature-manifest.yaml` | the fetch list for `scripts/fetch_literature.py`; PDFs land in the gitignored `literature/` |
 | `target.md` | the immutable terminal contract |
 
 `proof-map/` is generated from `proof-graph.yaml` by
