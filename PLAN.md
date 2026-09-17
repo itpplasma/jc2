@@ -159,9 +159,10 @@ review here is a model review; no human referee has read this material.
 ## Exact next work
 
 Owner: chris (controller).
-Status (chris, 17 Sep 21:00): literature ingested and cited, slope-one sector
-closed, orphaned gate entries retired, worktrees and dead branches removed; the
-ranking below is rewritten to match what the reading actually established.
+Status (chris, 17 Sep 22:10): R20 wave in flight - six bounded workers on the
+items below plus a prior-art audit and a residue-pairing rank experiment, each
+in its own `research/r20-*/` with an exact checker and the standing controls.
+Map: `research/r20/README.md`.
 
 Ranked. Items 1 and 2 are single finite questions; do them first.
 
@@ -224,7 +225,6 @@ it computes.
 chunk are deleted after merge; the merged heads are in the git log, not here.
 
 `python3 scripts/gate.py` exits 0 with fourteen frozen PASS entries, runs the
-structural drift check and rebuilds the proof map. The 116 orphaned pre-R14
-entries were digest-verified and retired on 17 September; two of them had
-drifted and are named in `docs/route-ledger.md` section 4b. No stale worktrees
-remain.
+drift check and rebuilds the proof map. The 116 orphaned pre-R14 entries were
+digest-verified and retired on 17 September, two having drifted
+(`docs/route-ledger.md` section 4b). No stale worktrees remain.
