@@ -205,10 +205,11 @@ R17_RNS_THREE_TERM_COMPONENT_EXCLUSION:
     research/general-pq-carry-20260911/r15/u2-arbitrary-degree-fibre/continuation/02-arbitrary-mixed-subring-classification.md: b01cae933309a244014dd7b832c5e4ed0641bb7c1ea6d209d41b9fb52b45e8c1
     research/r17-rns-terminal-solver-20260917/05-three-lower-term-theorem.md: 55e511d911a7d58b0db3987ab0c10eeae262e69b9483c30775ddf9e0d635b811
     research/r17-rns-terminal-solver-20260917/results/three-term-checks.json: e54d6bdadf21b9b855295d02e1d8a7e9d789f621688ebdc2bb2619537b7486d2
+    research/r17-rns-terminal-solver-20260917/reviews/three-term-independent-review.md: b9def06e19d9e172e65b2b88649c879ed3c4333109c8f3829c1ef84cac3352e7
     research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py: 3a0b8cd293847ff410372772b6a77a736b4279273ac569d4a31cd205b3877ec1
   provenance: gate-run
   result: PASS
-  seconds: 3.05
+  seconds: 2.94
 direct-all-polar-effective-root:
   cap_seconds: 300
   command:

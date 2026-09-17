@@ -242,6 +242,7 @@ nodes:
   boundary: No universal no-solution theorem or actual polynomial Keller counterexample is supplied at startup. The integrated U5/C0 reduction is consumed at its recorded scope.
   files:
   - research/r17-rns-terminal-solver-20260917/00-working-packet.md
+  - research/r17-rns-terminal-solver-20260917/06-terminal-verdict-and-handoff.md
   - research/r17-rns-terminal-solver-20260917/scripts/rns_system.py
 
 - id: R17_RNS_NATIVE_REPLAY
@@ -280,9 +281,11 @@ nodes:
 - id: R17_RNS_THREE_TERM_COMPONENT_EXCLUSION
   status: AUTHOR-PROOF
   statement: For arbitrary RNS parameters, either component with at most three nonconstant lower monomials is excluded with unrestricted mate degree. A reduced torus eliminant produces a native critical point except for one repeated-factor family; that family satisfies the literal U2 source-line lemma.
-  boundary: The closed rectangles and all axis, zero-determinant and repeated-factor strata are retained. Independent mathematical review is pending. Arbitrary components with four or more lower monomials remain OPEN, and no universal RNS exclusion is claimed.
+  boundary: The closed rectangles and all axis, zero-determinant and repeated-factor strata are retained. Scoped independent PASS is recorded, but only the controller on main may promote the author-proof label. Arbitrary components with four or more lower monomials remain OPEN; no universal RNS exclusion is claimed.
+  review: Independent reviewer Ohm reconstructed the frozen candidate and the literal U2 source-line lemma; PASS at that exact scope, no project promotion.
   files:
   - research/r17-rns-terminal-solver-20260917/05-three-lower-term-theorem.md
+  - research/r17-rns-terminal-solver-20260917/reviews/three-term-independent-review.md
   - research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py
   - research/r17-rns-terminal-solver-20260917/results/three-term-checks.json
   - research/general-pq-carry-20260911/r15/u2-arbitrary-degree-fibre/continuation/02-arbitrary-mixed-subring-classification.md
