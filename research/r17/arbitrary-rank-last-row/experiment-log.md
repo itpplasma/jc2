@@ -27,3 +27,22 @@ rows remain exactly y*(y*(xy-1)-1), while all added terms lie in C[x,xy].
 The resulting nonconstant R gives a submersion, not a critical point;
 it still has no Keller mate by the inverse shear and MC. This would rule
 out silently extending the norm's infinity estimate to arbitrary R.
+
+E5 (before execution): compress EVERY p-row at once by the formal d-th root.
+Assume a legal source direction in which P is monic of y-degree d>=2. Let
+S=P^(1/d)=y+O(1) in C[x]((y^-1)), and Phi_m=(S^m)_+.
+Conjectured universal theorem:
+  (i) deg_y J(P,Phi_m)<=d-2 for every m>=0;
+  (ii) every polynomial mate Q has a UNIQUE expansion Q=sum a_m(x) Phi_m,
+       and J(P,Q)=kappa forces every a_m to be a complex constant;
+  (iii) hence Q=[C(S)]_+ for one C(T) in C[T], while W=C(S)-Q has only
+        negative y-powers and J(P,W)=-kappa;
+  (iv) after the legal depression of P, the first negative coefficients obey
+        w_1,...,w_(d-2) in C and w_(d-1)=kappa*x/d+constant.
+This would be an arbitrary-rank whole-row classification, not yet JC2: the
+non-multiple residue classes of exponents of C modulo d may remain coupled.
+Falsifiers/tests: composed polynomial automorphisms P=x+y^d,Q=y+P^k; shifted
+coordinates; random monic P for the formal commutator bound; and the rational
+primitive P=y^2,Q=-x/(2y), which MUST fail the finite polynomial C-expansion.
+A failed degree bound or a nonconstant coefficient a_m in an exact Keller
+control invalidates the theorem.
