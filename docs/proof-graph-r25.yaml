@@ -1,12 +1,12 @@
 metadata:
-  version: r25-full-conductor-node-meeting-20260917
+  version: r25-exact-k-identification-20260917
   repository_status: OPEN
   terminal_success: false
   inherited_graph: docs/proof-graph-r24.yaml
-  primary_frontier: R25_EXTRA_CONDUCTOR_FACTOR_AT_NODE
+  primary_frontier: R25_GLOBAL_NODE_MEETING_OR_HIGHER_INVARIANT
   secondary_frontier: R25_COLLISION_CONDUCTOR_CONSUMER
   full_gate: NOT_RUN
-  strategy_note: The first conductor-weighted collision coefficient is now exact and nonzero. The frontier is whether the extra full-conductor factor K vanishes at either nodal normalization point.
+  strategy_note: The selected nodal component pullback now identifies K, up to one global scalar, with the product of the other nonproper-component equations restricted to the nodal normalization. K(+omega)=K(-omega). The absolute first companion-scalar comparison in the unit-K branch is compatible and is retired.
 
 nodes:
 - id: R25_KELLER_FLATNESS
@@ -104,22 +104,62 @@ nodes:
   files:
   - research/r25-terminal-algebraization/09-first-weighted-collision-coefficient.md
 
-- id: R25_EXTRA_CONDUCTOR_FACTOR_AT_NODE
+- id: R25_SELECTED_COMPONENT_PULLBACK
+  status: AUTHOR-PROOF
+  depends_on:
+  - R25_QUADRATIC_CUBIC_NODAL_CONDUCTOR
+  statement: For d_i(X,Y)=Y^2-X(beta X+b)^2, the terminal expansion satisfies d_i(P,Q)=-a_* b g(W)t^(delta-1)+O(t^delta).
+  result: The represented source boundary has exact divisorial ramification index e_j=delta-1.
+  cross_check: This agrees with the Jacobian order e_j-1=delta-2.
+  files:
+  - research/r25-terminal-algebraization/10-selected-component-pullback-and-K.md
+  checker: research/r25-terminal-algebraization/check_selected_component_pullback.py
+  exact_regression: 7/7 PASS
+
+- id: R25_EXACT_K_IDENTIFICATION
+  status: AUTHOR-PROOF
+  depends_on:
+  - R25_SELECTED_COMPONENT_PULLBACK
+  - R25_FULL_CONDUCTOR_FACTOR_TRANSPORT
+  statement: If d=d_i*d_rest is the fixed reduced nonproper equation and R_i(W)=d_rest(A(W),B(W)), then the raw full companion coefficient is -a_* b g(W)R_i(W); hence K(W) is a nonzero scalar multiple of R_i(W).
+  result: Since (A(omega),B(omega))=(A(-omega),B(-omega))=(omega^2,0), one has K(omega)=K(-omega) after any fixed normalization. There is no one-sided K-zero case.
+  files:
+  - research/r25-terminal-algebraization/10-selected-component-pullback-and-K.md
+
+- id: R25_UNIT_K_FIRST_SCALAR_COMPARISON
+  status: CLOSED-COMPATIBLE
+  depends_on:
+  - R25_EXACT_K_IDENTIFICATION
+  - R25_WEIGHTED_COLLISION_COEFFICIENT
+  statement: If K(omega)!=0, the raw companion has the same first t^(delta-1) coefficient on both nodal branches, while (beta P+b)/g(W_k)->1/3 on both. The absolute companion scalar depends on rescaling target component equations.
+  result: No scaling-invariant contradiction exists at this first scalar order; do not repeat this producer.
+  files:
+  - research/r25-terminal-algebraization/10-selected-component-pullback-and-K.md
+
+- id: R25_EXTRA_COMPONENT_NODE_MEETING
+  status: OPEN
+  depends_on: [R25_EXACT_K_IDENTIFICATION]
+  statement: Decide whether d_rest(omega^2,0)=0. If yes, at least one other actual nonproper component passes through the nodal target point and necessarily meets both normalization branches of D_i there.
+  strategy: Combine Chau polynomial parametrizations/common infinity data with the complete conductor intersection matrix and the exact two-branch affine intersection contribution.
+
+- id: R25_ISOLATED_NODE_HIGHER_INVARIANT
   status: OPEN
   depends_on:
-  - R25_WEIGHTED_COLLISION_COEFFICIENT
-  - R25_FULL_CONDUCTOR_FACTOR_TRANSPORT
-  statement: Decide whether K(omega)K(-omega)=0 for the full target conductor H_i=gK at the nodal normalization points.
-  branch_a: If K is a unit at both points, compare the exact retained companion leading scalar with the 1/3 interior-deformation ratio; order alone is compatible.
-  branch_b: If K vanishes, classify and exploit the forced meeting of another nonproper component at the node.
-  files:
-  - research/r25-terminal-algebraization/09-first-weighted-collision-coefficient.md
-  - docs/conductor-companion-intersection.md
+  - R25_EXACT_K_IDENTIFICATION
+  - R25_UNIT_K_FIRST_SCALAR_COMPARISON
+  statement: If d_rest(omega^2,0)!=0, derive a scaling-invariant higher collision/companion jet or global intersection-at-infinity obstruction. Absolute first-order scalar comparison is retired.
+
+- id: R25_GLOBAL_NODE_MEETING_OR_HIGHER_INVARIANT
+  status: OPEN
+  depends_on:
+  - R25_EXTRA_COMPONENT_NODE_MEETING
+  - R25_ISOLATED_NODE_HIGHER_INVARIANT
+  statement: Obtain a same-map contradiction or constructive survivor from the sharpened node dichotomy.
 
 - id: R25_COLLISION_CONDUCTOR_CONSUMER
   status: OPEN
-  depends_on: [R25_EXTRA_CONDUCTOR_FACTOR_AT_NODE]
-  statement: Convert the resolved K-dichotomy and weighted-collision scalar into a same-map incompatibility at infinity or exact constructive collision data.
+  depends_on: [R25_GLOBAL_NODE_MEETING_OR_HIGHER_INVARIANT]
+  statement: Convert the resolved node geometry into a same-map incompatibility at infinity or exact constructive collision data.
   boundary: Generic conductor theory alone is retired.
 
 - id: R25_LEGAL_APPROXIMATE_ROOT_DESCENT
@@ -135,9 +175,11 @@ blocked_inferences:
 - The one-copy product (beta P+b)(H_+-a)-cQ cannot replace the doubled difference unless the common negative part of H_+ is controlled.
 - A local formal recentering is not a polynomial source automorphism.
 - Order matching alone is not a contradiction when K is a unit.
+- The absolute first companion coefficient is not invariant under rescaling defining equations and cannot contradict the invariant 1/3 ratio.
+- K cannot vanish at only one nodal preimage: the two points have the same target image and K is the restriction of d_rest up to one scalar.
 
 ranked_next_work:
-- Decide whether another nonproper component meets the node, equivalently whether K vanishes at either +/-omega.
-- If K is a unit, compute the exact companion leading scalar on both branches and compare it with the 1/3 target/interior deformation ratio.
-- If K vanishes, use the extra component meeting together with the complete conductor intersection matrix.
+- Attack whether another nonproper component can pass through (omega^2,0), using Chau's parametrization/common infinity branch and an exact projective intersection budget.
+- If such a meeting survives, feed its simultaneous intersections with both nodal branches into (C18)-(C19) and the same-normalization boundary data.
+- If the node is isolated, compute a scaling-invariant higher jet/logarithmic-derivative or branch-ratio invariant; do not repeat absolute first-order scalar comparison.
 - Preserve constructive symmetry for every surviving global collision system.
