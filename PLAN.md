@@ -72,9 +72,12 @@ terminal normal form of the hard core, not a small subproblem.
 1. **Repeated-face geometry removes a real universal subclass.** The first mixed
    face is `C^r`; at a nonzero root, under total ramification, the branch's image
    in `A_f` is the graph `{(p,q_0(p))}`, which Chau forbids for `r>=2`. The
-   apparent zero-root gap is now closed: signed homogeneity makes specialization
-   `H_E(X,1)` preserve distinct terms, so it has a nonzero root. Split clusters
-   (`R20_HGEN_GAP`) are the one remaining first-face gap.
+   apparent zero-root gap is closed: signed homogeneity makes specialization
+   `H_E(X,1)` preserve distinct terms, so it has a nonzero root. Every subbranch
+   of a split cluster also has a finite `Q`-limit: if `q` is its first
+   parameter-sensitive Newton order and `tau=sigma^e`, then
+   `ord_sigma(dQ/dsigma)=e(q+A-B)-1>=0`. The remaining gap is target monodromy:
+   the finite limits can form algebraic orbits instead of graphs.
 2. **The `A<B` Liouville obstruction is an explicit relation, not a
    contradiction**: `Delta = p_1 C'' - p_1' C' = 0` at the root, with the real
    survivor family `p_1 = lambda C'`. The open question is now the coupled `P,Q`
@@ -108,13 +111,15 @@ about corpus-bounded novelty claims: `docs/route-ledger.md`.
 The ranking rewards strict shrinkage of the survivor class and global
 polynomial information over new necessary identities.
 
-1. **Close the remaining repeated-face gap — `R20_HGEN_GAP`.** Remove total
-   ramification: for every sub-branch
-   of a split cluster, compute the finite target limit and show one still sweeps
-   a forbidden graph component of `A_f`. The zero-root-only subcase is
-   INDEPENDENT-PASS: the minimizing support point makes `H_E` nonmonomial, and
-   the signed-weight line projects injectively under `y=1`, so `C=H_E(X,1)`
-   has a nonzero root.
+1. **Close the remaining repeated-face gap — `R20_HGEN_GAP`.** Branchwise
+   finiteness is AUTHOR-PROOF for every split cluster, and the zero-root-only
+   subcase is INDEPENDENT-PASS. What remains is the target-image degree:
+   a limit `q_i(p)` can be algebraic, and Chau forces its orbit degree to be
+   `m_i r` with `1<=m_i<=mu`, where `mu` is the multiplicity of the chosen root
+   of `C`. Prove that simultaneous original-plane polynomiality forces a
+   degree-one orbit, or exclude every allowed orbit partition. Do not identify
+   source ramification with target degree. Exact rational Kummer controls realize
+   the allowed `m=1` image `(xi^r,xi^s)`, so face geometry alone cannot close it.
 
    Owner: `chris`
    Status (chris, 17 Sep 18:02): branchwise finite limits proved by Sol; Astra
@@ -189,8 +194,8 @@ polynomial information over new necessary identities.
 R16-C0 checkpoint 17 independently reconstructs the corrected all-rank
 canonical D-adic formula, Faber scalarity, the resonant target gauge, the narrow
 `A<B` relation, and the rational-primitive/fibre-torsion interface. The
-split-cluster dicritical theorem remains AUTHOR-PROOF because its universal
-extension beyond total ramification is exactly the open gap. Late U1/U2 still
+split-cluster finite-limit theorem is AUTHOR-PROOF; its target-orbit collapse is
+OPEN and is now the exact extension beyond total ramification. Late U1/U2 still
 lack hostile review. All reviews are model reviews, not human refereeing.
 
 Evidence labels remain distinct: `INDEPENDENT-PASS`, `AUTHOR-PROOF`,
