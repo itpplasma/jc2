@@ -59,6 +59,14 @@ whose top form has at most two distinct linear factors, normalized to
 `H=x^u y^v`, with `P=H^r+U`, `Q=beta H^s+V`, `1<r<s`, `gcd(r,s)=1`. Three
 applicability questions are **open and must be settled before further staffing**:
 
+0. **Answered, pending verification of hypotheses (17 September 2026).** U5
+   note 02 gives `deg H = gcd(deg P, deg Q)`, and RNS normalizes `H=x^u y^v`,
+   so `u+v = gcd(deg P, deg Q)`. Heitmann's `gcd >= 16` therefore forces
+   `u+v >= 16` for every survivor, and excludes the whole parameter region of
+   the finite CAS corpus (`u+v` in `{3,5,10}`). Check Heitmann's exact
+   hypotheses and Moh's exact degree statement against this identification
+   before relying on it; if both hold, the smallest surviving parameter sets
+   have `deg P > 100`. See `docs/critical-review-20260917.md` section 0.
 1. Does Lang 1991 already classify this survivor's polygon, or only its
    similarity? The repository has read the abstract and proved its own native
    adapter; the full proof has not been obtained.

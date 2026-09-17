@@ -19,6 +19,8 @@ History belongs to git, to `docs/route-ledger.md` and to the packets.
 4. `docs/proof-graph.yaml` - dependency graph, node statuses, and the
    authoritative `blocked_inferences` list.
 5. `AGENTS.md` - the working contract; `docs/target.md` - the terminal contract.
+6. `docs/critical-review-20260917.md` - the current critical assessment: what to
+   reopen, what is futile, what was never tried, and the working ansatz.
 
 ## Terminal target
 
@@ -64,6 +66,14 @@ After the reviewed U5 reduction a survivor must satisfy, in the original plane,
 with `U,V` in the closed exponent rectangles minus only the northeast corners;
 all edge and axis rows are retained. Excluding this closes the positive route;
 one solution is a genuine nondivisible-degree counterexample.
+
+**The survivor is numerically constrained, for the first time.** U5 note 02
+identifies `deg H = gcd(deg P, deg Q)`, and RNS normalizes `H=x^u y^v`, so
+`u+v = gcd(deg P, deg Q)`. Heitmann 1990 gives `gcd >= 16` for any
+counterexample, hence `u+v >= 16` for every RNS survivor. The finite CAS corpus
+runs at `u+v` in `{3,5,10}`, i.e. entirely inside a region excluded in 1990.
+Verifying Heitmann's exact hypotheses against this identification is the first
+item of work below.
 
 **The face is forced, not exceptional.** The shared signed face makes the first
 mixed Newton face literally `C(X)^r`, so every nonzero root multiplicity is
@@ -158,28 +168,33 @@ review; no human referee has read this material.
 ## Exact next work
 
 Owner: chris (controller).
-Status (chris, 17 Sep 15:10): tidied the dashboard, added the route ledger and
-the verified bibliography, closed the citation audit; done.
+Status (chris, 17 Sep 16:05): critical review of the whole programme written to
+`docs/critical-review-20260917.md`; the plan below is its ranking; done.
 
-1. **Bridge packet** - one item, one worker. Terminal claim: native RNS row and
-   endpoint data violate the original support wedges of `P` and `Q`
-   simultaneously. First gap: the endpoint-to-polar adapter. Falsifier: the two
-   controls above, both of which any candidate must fail to satisfy. The
-   concrete first attempt is to rebuild the row system on the *polynomial*
-   approximate root `delta_r(P)` instead of the formal `p^(1/r)`, which makes
-   every expansion coefficient a literal polynomial; note that this apparatus
-   is Abhyankar-Moh's and that earlier repository routes using it stalled in
-   remainder-degree bookkeeping, so time-box it.
-2. **Applicability pass** - settle the three open questions in
-   `docs/literature.md` section B against the actual survivor. Half a day.
-3. **CAS lane is an oracle, not a discovery lane** - mechanism extraction over
-   all 1005 duals found only the normalization row universal. Stop the
-   six-parameter escalation; keep the corpus to falsify proposed all-support
-   identities.
-4. **Conductor lane stays an interface**, unstaffed as an engine.
-5. **One bounded counterexample lane** in the surviving Poisson and RNS classes.
-6. **Arbitrary-rank last row** continues in parallel as the degree-divisibility
-   handoff. Do not reopen generic H9/H10.
+1. **Verify the classical bounds against the survivor.** Heitmann's exact
+   hypotheses and Moh's exact degree statement against `deg H = gcd(d,e)`. Half
+   a day, and it re-scopes everything below. If it holds, `u+v >= 16` and the
+   smallest surviving parameter sets have `deg P > 100`.
+2. **Approximate-root packet** - the working ansatz,
+   `docs/critical-review-20260917.md` section 4. Replace the formal root
+   `p^(1/r)` by the polynomial approximate root `D=delta_r(P)`; then
+   `R=P-D^r`, `S=Q-beta D^s` are genuine polynomials, the support wedge is
+   automatic, `J(R,S)=kappa mod D^(r-1)`, and R17 rigidity forbids
+   `J(R,S)=kappa`, giving a two-sided squeeze on `deg R+deg S` in the original
+   ring. First obligation: `deg S <= e-g`. Both standing falsifiers fail this
+   ansatz structurally. Time-box to two checkpoints.
+3. **Staff the non-proper value set as a primary object.** JC2 is equivalent to
+   `S_f` empty, `S_f` is a global object of bounded degree rather than a
+   weight-homogeneous quantity, and the escaping-branch construction that
+   already fires against simple faces builds its points.
+4. **Stop CAS enumeration.** Its parameter region is excluded by item 1 and its
+   duals carry no support-independent certificate. Keep the corpus as an oracle
+   for proposed all-support identities only.
+5. **Re-scope or close one of U4 / Poisson.** U4's own conclusion is that
+   universal JD on `B_2` is equivalent to the absence of bracket-one pairs,
+   which is what the Poisson lane is trying to decide. They are circular.
+6. **Last row continues as a sector-theorem factory**, aimed at a paper, not as
+   a closer. Conductor stays an interface. Do not reopen generic H9/H10.
 
 ## Promotion policy
 

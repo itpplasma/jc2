@@ -27,6 +27,22 @@ Three rules follow from the history below and are binding:
 | Poisson / Danielewski counterexample | `B_n=C[q,w,r]/(q^n r-w(w-1))` plus an exact decoder; a bracket-one pair decodes to a plane counterexample | OPEN, bounded. No pair found |
 | Legacy H9/H10 | Marked corner machine: coverage, full-source incidence, all-strata nonmembership | Available fallback, **do not reopen without a new producer** |
 
+### Standing criticisms of the live set (17 September 2026)
+
+- **The finite CAS corpus is in an excluded region.** `deg H = gcd(deg P,deg Q)`
+  and RNS normalizes `H=x^u y^v`, so `u+v = gcd`; Heitmann's `gcd >= 16` then
+  excludes every parameter point the corpus uses (`u+v` in `{3,5,10}`). The
+  certificates remain valid fixed-system computations and a valid test of the
+  machinery; they are not evidence about JC2. Verify Heitmann's hypotheses,
+  then stop enumerating.
+- **U4 and the Poisson lane are circular.** U4 concludes that universal JD on
+  `B_2` is equivalent to the absence of bracket-one pairs, which is what the
+  Poisson lane exists to decide. One of the two must be re-scoped or closed.
+- **The non-proper value set deserves promotion.** JC2 is equivalent to
+  `S_f = empty` and `S_f` is a bounded global object; the escaping-branch
+  construction already builds its points but is only used as a lemma.
+- Full argument: `docs/critical-review-20260917.md`.
+
 ## 2. Retired routes and what killed them
 
 | Route | Mechanism it hoped for | What killed it |
