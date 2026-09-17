@@ -1,133 +1,115 @@
 # R16-C0 hostile terminal referee
 
-17 September 2026. Checkpoint 17: canonical D-adic/Faber audit, unequal-slope residue relation, and R20 global controls.
+17 September 2026. Checkpoint 20: R23 reconciliation, Chau frame adapter, coupled-proof repair, and Faber scope correction.
 Assigned branch: `worker/r16-c0-terminal-referee-20260916`.
-Previous controller checkpoint: `81a719672f0d3a03a98e841463a299eb6b8a818e`.
+Previous controller checkpoint: `cd6c98db69fcdcb1e460f78c2109544686dfd12a`.
 
 ## Terminal contract
 
-PROOF still requires arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, polynomial `A,B in C[U,V]`, and all four identities `A(P,Q)=x`, `B(P,Q)=y`, `P(A,B)=U`, `Q(A,B)=V`. COUNTEREXAMPLE still requires explicit characteristic-zero polynomial `P,Q`, exact constant nonzero Jacobian and independently verified noninvertibility. No audited result below meets either terminal contract.
+PROOF requires arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, polynomial `A,B in C[U,V]`, and all four identities `A(P,Q)=x`, `B(P,Q)=y`, `P(A,B)=U`, `Q(A,B)=V`. COUNTEREXAMPLE requires explicit characteristic-zero polynomial `P,Q`, exact constant nonzero Jacobian and independently verified noninvertibility. No audited delta below meets either contract.
 
-Every result receives exactly one label from INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN.
+Every result below receives exactly one label from INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN.
 
 ## Fresh provenance
 
-Fresh authorized GitHub reads immediately before publication give current `main=e262301b6d0c5362bbb776b189bbce4ae1033252`, live repeated-face worker `a40b65e7c684c19ae20433fa52d66d2447d4c82f`, and live R20 approximate-root/Faber worker `43026cc822f7212951bed7381178c4ee8a846c98`. The controller ref had been retired after main integrated checkpoints 14-15; checkpoint 16 remains as commit `81a719672f0d3a03a98e841463a299eb6b8a818e` but is not an ancestor of current main. This checkpoint therefore reconciles current main with checkpoint 16 by merge ancestry and changes only controller files.
+Fresh authorized GitHub reads immediately before publication gave `main=18a290853931e5d507b33031a4a6d47ccb9498ad` and controller head `cd6c98db69fcdcb1e460f78c2109544686dfd12a`. Live non-controller workers are unchanged from checkpoint 19: coupled repair `4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b`, low-Faber `961d55701526920d4316a4fbd4688de90e4dd375`, split cluster `c209b79407654e58c3c1cdae44de76f63ab55626`, and zero-root `e40decb0f37822121254073da448972c53ad28c6`.
 
-The ten explicitly requested R16/R15/one-shot producer refs are absent as live refs. Their integrated mathematical pins are unchanged from checkpoint 16 and are DUPLICATE for this delta. Supporting R15-P1/P2/X1, R14-X2 and HC2 were not needed by the new R20 claims audited here.
+Current main is five commits ahead of checkpoint-19 observed main `e8aee4507fb35c8caf69ec57bce2eba7931e06cd`. The mathematical delta is the R23 reconciliation at `18a290853931e5d507b33031a4a6d47ccb9498ad`, which selectively integrates the already-audited R22 packets and publishes three material scope repairs. The worker SHAs themselves have not moved.
 
-## INVALID current-main D-adic product formula
+All ten explicitly requested R16/R15/one-shot producer refs remain absent live. Their integrated mathematical pins and supporting R15-P1/P2/X1, R14-X2 and HC2 inputs are unchanged from checkpoint 19 and are DUPLICATE for this delta.
 
-**INVALID — current main `research/r20-compositeness/00-top-equation.md`.** Its displayed unreduced product rule contains
+## Chau frame adapter closes the checkpoint-19 caveat
 
-`j A_j E_i J(D,E_i)`
+**INDEPENDENT-PASS — current main `research/r23-frontier/00-branch-ingest-review.md`, consuming CHAU04-T1.** Let an RNS pair have ordinary top corners `x^(ru)y^(rv)` and `beta x^(su)y^(sv)`. The linear source automorphism
 
-in `J(A_j D^j,E_i D^i)`. Direct Leibniz expansion gives instead
+`S(X,Y)=(X+Y,Y)`
 
-`J(A_j D^j,E_i D^i)=D^(i+j)J(A_j,E_i)+D^(i+j-1)[j A_j J(D,E_i)+i E_i J(A_j,D)]`.
+has determinant one. Every lower RNS support point has strictly smaller total degree than the omitted northeast corner, so
 
-The extra factor `E_i` is algebraically wrong, so main's stated `r>=3,v>=4` carry-contamination analysis is not accepted as proof. The live R20 worker supplies the corrected all-rank replacement below. Exact control: with `D=Y^4`, `P=Y^12+Y^7`, `Q=Y^16+X Y^15`, direct differentiation gives `J=-12Y^26-7Y^21`; canonical D-digits are `C_6=-12Y^2`, `C_5=-7Y`, with no spurious `-4X` term.
+`deg(P o S)=deg_Y(P o S)=r(u+v)`, with Y-leading coefficient 1,
 
-## Correct all-rank canonical D-adic Jacobian
+`deg(Q o S)=deg_Y(Q o S)=s(u+v)`, with Y-leading coefficient beta.
 
-**INDEPENDENT-PASS — live R20 worker `43026cc822f7212951bed7381178c4ee8a846c98`.** Work in `B=C[X]`, let `D in B[Y]` be monic of degree `n>=2`, and write
+Thus Chau 2004 Theorem 1 applies literally in this frame. Precomposition by the proper source automorphism S leaves the nonproper set `A_f` and the coprime degree ratio `(r,s)` unchanged. I independently checked the primary theorem statement: under these degree/monic hypotheses every irreducible component of `A_f` has a polynomial parameterization of degrees `(mr,ms)`.
 
-`P=sum_(i=0)^r a_i D^i`, `a_r=1`, `a_(r-1)=0`,
-`Q=sum_(j=0)^s e_j D^j`, `e_s=beta in C*`,
-with every digit of `Y`-degree `<n`. If `pi_l` is the exact monic D-adic digit projector, then for every `k>=0`
+If such a parameterization has generic degree `a` onto the normalization, both displayed degrees are `a` times the normalization coordinate degrees. Since `gcd(r,s)=1`, `a|m`; therefore the normalization coordinate degrees are again `(m' r,m' s)`. For a split local target limit field `C(p,q_i)`, its first-coordinate degree `ell_i` is consequently a positive multiple of r.
 
-`C_k=sum_(i,j) pi_(k-i-j)J(a_i,e_j)+sum_(i,j)pi_(k-i-j+1)[j e_j J(a_i,D)+i a_i J(D,e_j)]`.
+Combining with the independently passed local bound `ell_i<=r mu`, a simple face root (`mu=1`) forces
 
-Degree bounds show the largest possible index is `r+s-1`, with the unique source
+`ell_i=r`.
 
-`C_(r+s-1)=r*pi_1 J(D,e_(s-1))`.
+Hence its r local target limits form one full degree-r orbit. A source subbranch of ramification index `e>1` would repeat the same finite target limit among its tau-conjugates, contradicting the r distinct conjugate target values supplied by a degree-r field inside a cluster of only r roots. Therefore the simple-root survivor has r index-one source branches. This is a classification, not a contradiction.
 
-Therefore every Keller pair in this monic frame satisfies
+The checkpoint-19 `CONDITIONAL` frame caveat is discharged. The missing geometric statement is now simultaneous-polynomial elimination of this degree-r target orbit.
 
-`deg_Y J(D,e_(s-1))<n`
+## Coupled `(2,3)` theorem survives, but checkpoint 19 used the wrong residue antecedent
 
-for all `r,s,n`, removing the restricted carry gap left on current main. The next channel has exactly the five sources written in the live packet; no `J(R,D)` or `J(R,S)` term is silently discarded.
+**INDEPENDENT-PASS — R23 repaired proof, exact scope:** simple nonzero root `alpha`, oblique chart `B-A=1`, `(r,s)=(2,3)`, integer `d=Bv-Au>=1`, homogeneous native rows 1 and 2, and an original polynomial Keller mate.
 
-I independently rederived the product rule and degree/carry bounds and checked exact canonical digits for `(r,s,n)=(2,3,2),(3,4,4),(2,5,3)`. All direct Jacobians matched the all-index reconstruction and the top-channel formula.
+With
 
-## Faber equivalence and the actual boundary of high-channel algebra
+`D1=2 q1-3 beta C p1`,
 
-**INDEPENDENT-PASS — same live R20 worker.** For any monic `F` of degree `d`, with Faber polynomials `Theta_m=(F^(m/d))_+`, one has
+row 1 gives
 
-`deg_Y J(F,Theta_m)<=d-2`.
+`C*(d C D1'-(3d-1)C'D1)=0`.
 
-Every polynomial `G` expands uniquely as `G=sum q_m(X)Theta_m`, and
+At a simple root, a nonzero rational homogeneous solution is impossible for `d>1`; for `d=1` the legitimate mode `D1=lambda C^2` must be retained. In either case `q1(alpha)=0`, and the `lambda C^2` mode contributes nothing to the row-2 constant. Direct substitution into the raw row-2 equation gives
 
-`J(F,G)=sum q_m J(F,Theta_m)-F_Y sum q_m'(X)Theta_m`.
+`(3 beta/2)(2d-1) C'(alpha) p1(alpha)^2=0`,
 
-If `J(F,G)` is constant, descending from the largest index with `q_m'!=0` forces every `q_m` to be a complex scalar. Applied to `F=P`, this gives an exact scalar Faber expansion of every polynomial Keller mate.
+hence `p1(alpha)=0`.
 
-The live packet also independently transports the highest D-block `E=e_(s-1)` into the Faber band and recovers `C_(r+s-1)=r*pi_1 J(D,E)`. Crucially, once the Faber coefficients are scalar, every canonical D-adic digit `C_l` with `l>=r` vanishes automatically for every scalar Faber combination, regardless of whether its low Jacobian is constant. Thus the high-channel/carry programme cannot by itself force the high scalar channels to vanish. The remaining equations are the low digits `C_0,...,C_(r-1)` together with the literal pullback support restrictions.
+**INVALID — checkpoint-19 shortcut.** The earlier R20 formula `Delta=p1 C''-p1' C'=0` had been derived under the antecedent `p1(alpha)!=0`; it cannot be reused after row 2 forces `p1(alpha)=0`. Checkpoint 19 therefore had a genuine proof gap in the second step.
 
-This sharply separates two statements that must not be conflated: the Keller equations force the high Faber coefficients to be scalars, while the approximate-root degree gap requires selected scalars themselves to vanish.
+The R23 cluster-trace repair is correct. Let `S(tau)` be the sum of all local fibre roots over the cluster. Expanding the logarithmic derivative of the local fibre polynomial gives
 
-## Resonant high-channel gauge
+`[tau]S = Res_(X=alpha) X*(p1/C^2)' dX = -Res_(X=alpha) p1/C^2 dX`.
 
-**INDEPENDENT-PASS — repeated-face worker `a40b65e7c684c19ae20433fa52d66d2447d4c82f`.** If `s-1=rk`, the legal target shear
+Because `B-A=1`, the individual polynomial primitive `dR=Q dP+kappa x dy` gives zero Liouville residue on every normalized source branch, and summing these individual zero residues implies `[tau]S=0`. At a simple root,
 
-`Q -> Q+c P^k`
+`Res p1/C^2 dX = (p1'(alpha)C'(alpha)-p1(alpha)C''(alpha))/C'(alpha)^3`.
 
-preserves the Jacobian and the RNS support caps and shifts the D-adic coefficient exactly by
+Thus the degenerate stratum also satisfies `Delta(alpha)=0`; together with `p1(alpha)=0` it forces `p1'(alpha)=0`. The double-vanishing theorem is therefore sustained, but only at the stated `B-A=1`, `(2,3)`, simple-root scope. No higher-row or repeated-root propagation follows.
 
-`e_(s-1) -> e_(s-1)+c`.
+I independently recomputed the row-2 constant while retaining the `d=1` homogeneous mode and independently checked the local residue formula.
 
-The proof uses `P^k=D^(rk)+` terms of D-degree at most `rk-2`, a consequence of the absent `D^(r-1)` digit in the approximate-root frame. I independently checked the shift on an exact symbolic `(r,s)=(2,3)` polynomial example. Hence raw universal vanishing of the boundary scalar is not an invariant normalization in this resonant stratum; only the nonconstant/high part can carry exclusion content before the scalar is gauge-fixed.
+## Faber support: top theorem passes; checkpoint-19 coefficientwise elimination does not
 
-## Unequal-slope Liouville relation
+**INDEPENDENT-PASS — R23 associated-graded correction.** Put `g=u+v`, `h=g/gcd(u,v)`, `c=s min(u,v)`, and let `Phi_m(P)` denote the scalar Faber mode after the monic linear shear. Its degree-m homogeneous form is
 
-**INDEPENDENT-PASS — current main R20 residue packet, at its stated narrow scope.** In the `A<B` chart with `A0=1`, smallest step `B0-A0=1`, `r=2`, a simple nonzero root `alpha` of the edge polynomial `C`, and `p_1(alpha)!=0`, Newton-Puiseux gives
+`L_m(X,Y)=sum_(j=0)^m binom(um/g,j) X^j Y^(m-j)`.
 
-`Res_gamma(x dy)=-B [p_1(alpha)C''(alpha)-p_1'(alpha)C'(alpha)]/(2 C'(alpha)^3)`.
+Returning to native coordinates, the coefficient of `x^a y^(m-a)` is
 
-Checkpoint 13's exact polynomial primitive forces this residue to vanish for a Keller mate. Therefore the native relation
+`(-1)^(m-a) binom(um/g,a) binom(um/g-a-1,m-a)`.
 
-`p_1(alpha)C''(alpha)=p_1'(alpha)C'(alpha)`
+If `h` does not divide m, `um/g` is nonintegral and every coefficient is nonzero. If `h|m`, the top form is the single monomial `x^(um/g)y^(vm/g)`. Therefore a possible leading degree in the scalar-Faber/native-rectangle intersection must satisfy
 
-is necessary. I independently reconstructed the first implicit coefficient and verified the closed formula symbolically for `r=2,3,5`; at `r=2` it gives the displayed residue exactly.
+`m<=c` or `h|m`.
 
-This is not a contradiction: `p_1=lambda C'` satisfies the relation identically. The missing statement is genuinely coupled: determine whether the full `P,Q` recurrence and nonzero endpoint forbid this relation or classify the survivor when it holds.
+Each associated-graded degree contributes dimension at most one, so
 
-## Repeated-face dicritical theorem
+`dim(V_Faber intersect R_native) <= c+1+s*g/h-floor(c/h)`.
 
-**CONDITIONAL — current main R20 dicritical packet.** Under its explicit total-ramification hypothesis `(H-gen)` at a nonzero root of the shared face `C^r`, the source branch is a single Puiseux branch of index `k=r*mu`. The internal order calculation is correct: the companion coefficient has order `k-1`, and in the branch uniformizer
+The binomial identity was independently checked on 108 rational/integral test triples; the symbolic argument is all-index.
 
-`ord(dQ/dsigma)=k*M0>=0`.
+**INVALID — checkpoint-19 forced-zero wording.** It does NOT follow that in a full scalar Faber sum every coefficient `c_m` with `m>c` and `h not dividing m` individually vanishes. A higher allowed Faber mode can contribute lower homogeneous layers at degree m, so cancellation at that degree is possible. What is proved is a leading-index/associated-graded restriction and the dimension bound above. A separate triangular lower-layer theorem is required for coefficientwise elimination. This correction removes the main algebraic overpromotion in checkpoint 19.
 
-Thus the target has a finite limit along the branch. Combined with the imported Chau parameterization theorem, the generic image has first-coordinate degree one and is incompatible with the required `(m r,m s)` degree pair for `r>=2`. I accept this exclusion only as CONDITIONAL because `(H-gen)` is a real extra premise and the split-cluster case is not covered.
+## Exact replay provenance
 
-**NEGATIVE-CONTROL.** The packet's explicit polynomial `P=x^2y^4-6xy^3+(9+x^3)y^2` has first face `(X-3)^2` but the cluster splits into two index-one branches. Hence total ramification is not automatic. The next global geometric gap is precisely the split-cluster construction, not another repeated-root identity.
-
-## Rational primitive obstruction equals fibre torsion
-
-**INDEPENDENT-PASS — repeated-face worker `a40b65e7c684c19ae20433fa52d66d2447d4c82f`.** With `A=C[x,y]`, `B=C[P]`, `K=C(x,y)`, `delta=J(P,-)`,
-
-`V={q in K:delta q in A}`, `C_delta=ker(delta:K->K)`, `M=A/delta(A)`,
-
-the map `q -> [delta q]` induces
-
-`V/(A+C_delta) ~= Tor_B(M)`.
-
-Every rational denominator prime is vertical (`h|P-c`), so a polynomial in `P` clears denominators; kernel and surjectivity then follow directly from the definitions. In the smooth frame with `ker(delta|A)=C[P]`, the first torsion layer is `C^(n_c)/C`, and all fibres irreducible iff this rational-primitive obstruction is torsion-free. This identifies the obstruction but supplies neither finite generation nor a nonzero class for arbitrary RNS.
-
-## Refuted/duplicate R20 lanes
-
-**INVALID — Kaliman-to-RNS/approximate-root transfer.** The honest automorphism `P=x+(y^2+y)^2,Q=y` has every `P-c` irreducible while the square approximate root `y^2+y` is composite. Separately, Kaliman's actual target shear is not bounded in the RNS parameters and generally destroys the RNS exponent frame. The unrestricted transfer cannot be used.
-
-**DUPLICATE — residue rank lane.** The proposed matrix entries are `Lambda_gamma(h(P)J(P,x^a y^b))`, which vanish identically by the weighted annihilator already independently passed at checkpoint 16. The observed rank zero is therefore a direct corollary, not new evidence.
+**EXACT-COMPUTATION — R23 integration.** The published reconciliation records actual replays: coupled checker 22/22; split-cluster checker 4741/4741 plus independent oracle 79/79; low-Faber 26 direct equalities plus 28 census rows and 28 independent Fraction-oracle rows; R23 ingestion regression 474/474. The separate low-digit 86 suite and zero-root finite suite were not rerun there. These replays support provenance only; the universal statements above were independently reconstructed.
 
 ## Requested terminal compositions
 
-U3 coverage + U4 divisibility + strict termination remains OPEN: no universal RNS exclusion, JD or terminating legal move follows. G1 + P1 remains OPEN: the new rational/torsion identifications are not universal finite-end unramifiedness. D1 zero different remains OPEN. P3 + P2 remains OPEN with the selected finite-image and `c_E>=2` guards unchanged. HC3 + U4 remains OPEN in the composite/two-root regimes, with JD as output rather than premise. X3 + X2 remains OPEN because no actual bracket-one pair exists.
+U3 coverage + U4 divisibility + strict termination remains OPEN: no universal RNS exclusion or terminating JD descent is produced. G1 + P1 remains OPEN: no universal finite-end unramifiedness theorem. D1 zero different remains OPEN. P3 + P2 remains OPEN with the selected finite-image and `c_E>=2` guards unchanged. HC3 + U4 remains OPEN in the composite/two-root regimes, with JD as intended output rather than premise. X3 + X2 remains OPEN because no actual bracket-one pair exists.
 
-The strongest current frontier is no longer a missing high D-adic carry computation: that computation is now all-rank and shows high equations only scalarize the Faber channels. Terminal progress must instead come from the low canonical digits plus literal RNS support, the split-cluster nonproper-set geometry, or an explicit exact survivor/counterexample.
+The exact geometric survivor is now sharper than checkpoint 19: at a simple nonzero face root the split cluster has finite Q-limits, the Chau frame transfer is valid, and the r source branches are index one with a single degree-r target orbit. The missing implication is that simultaneous original-plane polynomiality forbids that orbit. Algebraically, the valid Faber result is a filtered dimension bound rather than coefficientwise elimination; the coupled `(2,3)` double-vanishing theorem is valid only after the cluster-trace repair and does not propagate universally.
+
+No explicit polynomial Keller counterexample and no unrestricted four-identity inverse were published.
 
 ## Execution boundary
 
-Fresh refs and exact files were read. I independently reconstructed the corrected D-adic product formula, all-rank top-channel bound, Faber scalarity argument, resonant target-shear law, the `A<B` first implicit coefficient, and the rational/torsion module isomorphism. Exact symbolic checks included three all-rank D-adic examples, the `Y^4` counterexample to current-main's extra factor, the resonant gauge shift, and the `eta_1` formula for `r=2,3,5`. Producer suites, repository-wide gate, Lean build and formal proof were not rerun.
+Fresh GitHub refs and exact files were used. I independently reconstructed the Chau monic-frame adapter and normalization-degree divisibility, the corrected coupled row-1/row-2 calculation and cluster-trace residue, and the associated-graded Faber binomial theorem/dimension count. Targeted exact algebra checked the coupled row-2 constant with the retained homogeneous mode, the simple-root residue coefficient, and 108 generalized-binomial identities. I independently read Chau's primary arXiv theorem statement. Producer-wide suites, the repository-wide gate, Lean and formal verification were not run by this referee.
 
 OPEN
