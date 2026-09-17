@@ -1,8 +1,9 @@
 # JC2 dashboard
 
 The unrestricted two-dimensional Jacobian Conjecture over C is **OPEN**. No
-polynomial plane Keller counterexample exists either. Nothing on `main` is a
-proof of JC2; presence of a note promotes nothing.
+polynomial plane Keller counterexample has been found either - which is not a
+claim that none exists. Nothing on `main` is a proof of JC2; presence of a note
+promotes nothing.
 
 This file is the only live dashboard. It is rewritten, never appended to: at
 most one status line per lane in flight, and an ended chunk leaves none.
@@ -70,16 +71,14 @@ one solution is a genuine nondivisible-degree counterexample.
 **The survivor is numerically constrained** (`R18_LITERATURE_DEGREE_CONSTRAINTS`,
 checked). `deg P=r(u+v)`, `deg Q=s(u+v)`, `gcd = u+v`, so the published bounds
 give `u+v >= 16`, composite, `!= 2p`, and `max(r,s)(u+v) >= 125` unless
-`(deg P,deg Q)=(72,108)`. Sources read in the primary text; compositeness is
-Abhyankar et al 1994 Thm 3.6 and is per-pair, not about the minimum.
-Consequences: every CAS-corpus parameter point is excluded for every `(r,s)`;
-`(32,48)` is not a possible counterexample shape; `(72,108)` is the unique
-surviving shape below max degree 125 and is exactly `(u+v,r,s)=(36,2,3)`.
-Heitmann 1990 is now read: our `(u,v)` **is** his upper-right corner `(D,E)`
-and `(r,s)=(p,q)`, the 1993 corrigendum touches only his Theorem 2.5, and the
-gcd bound needs no minimality bridge. But his corner-to-`(p,q)` list is
-submitted *without proof* from a computer search, so the parameter space does
-not collapse; it survives as a ranked target list.
+`(deg P,deg Q)=(72,108)` - which is exactly `(u+v,r,s)=(36,2,3)`, the unique
+surviving shape below max degree 125. Compositeness is per-pair, not about the
+minimum. Every CAS-corpus parameter point dies for every `(r,s)`, and `(32,48)`
+is not a possible counterexample shape.
+Heitmann 1990 is read: our `(u,v)` **is** his upper-right corner `(D,E)`, the
+1993 corrigendum touches only his Theorem 2.5, and the gcd bound needs no
+minimality bridge. His corner-to-`(p,q)` list is submitted *without proof*, so
+it is a target list, not a constraint.
 
 **The face is forced, not exceptional.** The shared signed face makes the first
 mixed Newton face literally `C(X)^r`, so every nonzero root multiplicity is
@@ -100,16 +99,13 @@ and `A<B` forces a later coefficient of `X` to vanish - the named next target.
 `Res(x dy)` is also invariant under every polynomial source automorphism up to
 the factor `J(Phi)`, so no hidden source change can manufacture it.
 
-**Two falsifiers define what a closing argument must use.**
-
-1. Rational, all-index: `C=x(1+xy)`, `Z=y/(1+xy)`, `P=C^r`,
-   `Q=C^s+Z/(r C^(r-1))` - exact bracket one, monomial boundary roots, every
-   edge tower integrable, and genuine finite poles. Any edge-only or row-only
-   closure dies here.
-2. Polynomial-`Q`: `H=y^2(xy-alpha)`, `P=H^2+1/y`, `Q=H^3+(3/2)y(xy-alpha)`,
-   `J=3/2`, all lower corrected channels vanishing, `T_10=-3/[8(z-alpha)]`. So
-   "corrected pole implies original pole" is dead; the only failing hypothesis
-   is polynomiality of `P`, by one chart monomial against `i<=rd+j`.
+**Two falsifiers define what a closing argument must use.** (1) Rational:
+`C=x(1+xy)`, `Z=y/(1+xy)`, `P=C^r`, `Q=C^s+Z/(rC^(r-1))` - exact bracket one,
+monomial boundary roots, every edge tower integrable, genuine finite poles; any
+edge-only or row-only closure dies here. (2) Polynomial-`Q`: `H=y^2(xy-alpha)`,
+`P=H^2+1/y`, `Q=H^3+(3/2)y(xy-alpha)`, `J=3/2`, all lower corrected channels
+vanishing, `T_10=-3/[8(z-alpha)]` - so "corrected pole implies original pole"
+is dead, and the only failing hypothesis is polynomiality of `P`.
 
 **The bridge** (`R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE`): turn native row and
 endpoint data into a violation of the original polynomial support wedges of
@@ -171,31 +167,34 @@ ranking below is rewritten to match what the reading actually established.
 Ranked. Items 1 and 2 are single finite questions; do them first.
 
 1. **Does the Jacobian condition force `E_{s-1}=0`?** In the approximate-root
-   frame `D=delta_r(P)`, Abhyankar-Moh's G-adic expansion gives a unique
-   `Q = sum_{i<=s} E_i D^i` with `deg_y E_i < v` and `E_s = beta` constant. So
-   the pair is a finite list - `D`, monic of `y`-degree `v`, plus `s`
-   coefficients below that degree - all in the original ring. `E_{s-1}=0` is
-   the last step between this frame and a genuine descent, and it is the single
-   most actionable item on the board. `R19_APPROXIMATE_ROOT_FRAME`.
+   frame `D=delta_r(P)`, the G-adic expansion gives a unique
+   `Q = sum_{i<=s} E_i D^i` with `deg_y E_i < v` and `E_s = beta` constant, so
+   the pair is a finite list in the original ring. The referee reached the same
+   gap independently as Faber channel vanishing - `c_m=0` for `E-g<m<E` -
+   which is an exact equivalent (`R19_FABER_CHANNEL_EQUIVALENCE`). Two frames,
+   one obstruction: the most actionable item on the board. Note the standing
+   refutation: the frame algebra is NOT by itself an RNS descent.
 2. **Kill the `A<B` coefficient.** The residue identity gives
    `Res(x dy) = -B[tau^{B-A}]X` and `Res_gamma(x dy)=0` on every branch, which
    closed slope one outright. For `A<B` it forces `[tau^{B-A}]X` to vanish; the
    first signed face does not determine that coefficient, the native rows
    beyond it should. `R17_RESIDUE_METHOD_BOUNDARY`.
-3. **Compute the two axis branches.** Chau 1999 Theorem A needs at least two
-   branches at infinity of `{P=0}` carrying `Q -> infinity`, and the monomial
-   leading form gives exactly the two axis directions - Abhyankar and
-   Makar-Limanov independently cap it at two. Decide from the edge towers
-   whether both really carry a `Q`-pole. `R19_FIBRE_AT_INFINITY`.
+3. **Count branches, not points.** Chau 1999 Theorem A needs at least two
+   BRANCHES at infinity of `{P=0}` carrying `Q -> infinity`. The monomial
+   leading form gives two set-theoretic POINTS, `[1:0]` and `[0:1]`, which is
+   not the same thing: several normalized branches can lie over one point, and
+   nothing yet shows `Q` has a pole along any of them. Compute the branch count
+   per point and the pole behaviour from the edge towers.
+   `R19_FIBRE_AT_INFINITY`.
 4. **Use the multiplicity condition.** Chau 2004 forces a component of `A_f` to
    have parameterization degrees `(m r, m s)`, so a limit curve from a face of
    multiplicity `k` needs `r | k`. Construct that limit curve at a repeated
    face - the named first gap - and every face multiplicity not divisible by
    `r` dies. `R19_DEGREE_RATIO_OBSTRUCTION`.
-5. **Settle the Kaliman bridge.** Every fibre of `P` may be assumed irreducible,
-   for free, but the reduction changes degrees and so is not yet compatible
-   with the RNS normalization. Prove the bridge or bound what it costs.
-   `R18_KALIMAN_IRREDUCIBLE_FIBRES`.
+5. **Settle the Kaliman bridge.** Irreducible fibres are free but change
+   degrees, so they are not yet compatible with the RNS normalization. They
+   already bought constructive denominator removal
+   (`R19_KALIMAN_DENOMINATOR_REMOVAL`); prove the bridge or bound its cost.
 6. **Standing.** Conductor stays an interface. The CAS corpus is an oracle for
    proposed all-support identities, never a discovery lane - its parameter
    region is excluded. One bounded counterexample lane in the surviving Poisson

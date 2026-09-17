@@ -276,7 +276,7 @@ statements:
   reader: parallel-reader
   status: QUOTED-CHECKED
   statement: "JC2 is equivalent to: whenever J(P,Q) is a nonzero constant, the restriction of Q to the curve P=0 has only one pole - exactly one branch at infinity of {P=0} along which Q tends to infinity."
-  our_notation: "A counterexample forces {P=0} to have AT LEAST TWO branches at infinity along which Q -> infinity. For the RNS survivor the ordinary leading form is the monomial H^r = x^{ru} y^{rv}, so {P=0} meets the line at infinity only in the two directions [1:0] and [0:1] - the count is pinned between two and two."
+  our_notation: "A counterexample forces {P=0} to have AT LEAST TWO BRANCHES at infinity along which Q -> infinity. The RNS leading form gives two POINTS at infinity, [1:0] and [0:1]; that does NOT bound the number of normalized branches over each point, and does not show Q blows up along any of them (corrected by R16-C0 checkpoint 14). Counting branches and their pole behaviour is an open computation."
   uses: [R19_FIBRE_AT_INFINITY]
   caveats: "An equivalence for the whole conjecture; usable here only in the negative direction, applied to the assumed counterexample."
 
@@ -532,6 +532,7 @@ statements:
   hypotheses: "k algebraically closed of characteristic zero; df ^ dg = theta dx ^ dy with theta nonzero; deg f = n, deg g = m; n does not divide m AND m does not divide n"
   statement: "gcd(n,m) cannot be 1, a prime, or 4."
   our_notation: "A PER-PAIR constraint, not a statement about the minimum. Our survivor has deg P = r g, deg Q = s g with gcd(r,s)=1 and r,s>1, so neither degree divides the other and the hypothesis holds: g is composite. With g >= 16 this excludes 17, 19, 23, 29, 31, ... on top of GGV's g != 2p."
+  review: "R16-C0 checkpoint 14 independently checked the arithmetic translation and recomputed the allowed g<60 in agreement, but did NOT read the exact text of Theorem 3.6; the statement rests on one parallel reader until a second reading confirms it."
   uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
 
 - id: ABH94-L35

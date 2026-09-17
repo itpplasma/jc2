@@ -543,8 +543,8 @@ nodes:
   status: OPEN
   depends_on: [R19_NONPROPER_PRIMARY, R17_RNS_TWO_EDGE_MONOMIAL_SHORT_EDGE]
   statement: Chau 1999 Theorem A makes JC2 equivalent to Q|_{P=0} having a single pole, so a counterexample needs at least two branches at infinity of {P=0} along which Q tends to infinity. For the RNS survivor the ordinary leading form is the monomial H^r, so {P=0} meets the line at infinity only at [1:0] and [0:1] - exactly the two axis directions the two-edge theorem already controls.
-  result: A direct consumer for the two-edge monomial short-edge theorem - BOTH axis directions must carry a Q-pole branch, which is a condition on the edge data we already compute.
-  boundary: The count of branches per direction, and whether each carries Q -> infinity, has not been computed from the RNS edge data. Chau's theorem is an equivalence for the conjecture and is used only in the negative direction.
+  result: A candidate consumer for the two-edge monomial short-edge theorem, once branches rather than points are counted.
+  boundary: CORRECTED after R16-C0 checkpoint 14. Two set-theoretic points at infinity do NOT determine the number of normalized branches above either point, and nothing here shows Q has a pole along any of them. The earlier reading - that both axis directions must each carry a Q-pole branch - was unsupported. The open task is to compute the branch count per point and the pole behaviour from the edge towers.
   files:
   - docs/literature-statements.yaml
   - research/literature/02-fibre-and-euler-constraints.md
@@ -595,6 +595,34 @@ nodes:
   result: A per-pair constraint, unlike the B statements which bound only the global minimum.
   boundary: The identification of their corner datum with ours is not made, and their corner sequence has not been matched to our edge data.
   files:
+  - docs/literature-statements.yaml
+
+- id: R19_FABER_CHANNEL_EQUIVALENCE
+  status: AUTHOR-PROOF
+  depends_on: [R19_APPROXIMATE_ROOT_FRAME]
+  statement: "In the legal native shear x=X+Y, y=Y with g=u+v, D=rg, E=sg and Phi_m the positive part of P_hat^(m/D), the mate's scalar channel coefficients c_m satisfy deg_Y(Q_hat - beta Phi_g^s) <= E-g if and only if c_m = 0 for every m with E-g < m < E."
+  result: "The controller's G-adic question E_{s-1}=0 and the referee's Faber channel vanishing are two encodings of ONE gap, reached independently. That the same obstruction appears in both frames is evidence it is correctly located."
+  review: "R16-C0 checkpoint 15 states the equivalence; no proof of the channel vanishing, and no proof of the stronger total-degree inequality, is claimed by either side."
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/01-native-moments-and-fibre-torsion.md
+
+- id: R19_KALIMAN_DENOMINATOR_REMOVAL
+  status: AUTHOR-PROOF
+  depends_on: [R18_KALIMAN_IRREDUCIBLE_FIBRES]
+  statement: "If every P-c is prime then {R in C(x,y) : delta R in A} = A + C(P) and delta(C(x,y)) intersect A = delta(A); M_P embeds into its generic-fibre localization, a rational pole must be vertical, and repeated scalar remainder subtraction along the factors P-c terminates by strict decrease of denominator degree."
+  result: "The first productive use of Kaliman's free hypothesis: it buys constructive denominator removal. It uses no Keller inverse and supplies no rational primitive."
+  review: "R16-C0 checkpoint 15, AUTHOR-PROOF. The repeated-face worker registered the same theorem independently; the overlap is recorded, not counted as review."
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/01-native-moments-and-fibre-torsion.md
+
+- id: R19_FIBRE_TORSION
+  status: AUTHOR-PROOF
+  statement: "With delta = J(P,-), A = C[x,y], M_P = A/delta(A) and f = P-c, there is an exact sequence 0 -> ker(delta)/f ker(delta) -> ker(delta_bar on A/(f)) -> M_P[f] -> 0 with connecting map [G] -> [delta G / f]; for a nonsingular primitive pencil with n_c components, M_P[P-c] = C^(n_c)/C."
+  result: "M_P is exactly Friedland's module, whose finite generation is equivalent to JC2 (FRIED01-MOD). The referee is computing its first torsion layer, so the imported reformulation and the native work meet on one object."
+  boundary: "First torsion layer only - not a bound on higher torsion and not a finite-generation theorem."
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/01-native-moments-and-fibre-torsion.md
   - docs/literature-statements.yaml
 
 - id: R16_C0_MARKED_23_SQUAREFREE
@@ -664,6 +692,9 @@ candidate_bypass_edges:
   to: ARBITRARY_DEGREE_LAST_ROW
 
 blocked_inferences:
+- id: approximate_root_frame_is_an_rns_descent
+  status: REFUTED
+  reason: R16-C0 checkpoint 14 - the monic-y approximate-root statement may not be relabeled a degree-lowering RNS move without an explicit legal source-frame adapter. The frame algebra passed independently; the descent did not.
 - id: kaliman_irreducibility_is_free_inside_rns
   status: REFUTED
   reason: Kaliman's reduction composes with a target automorphism and changes degrees; irreducible fibres may not be assumed simultaneously with the RNS normalization or degree minimality without a proved bridge.
