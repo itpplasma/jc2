@@ -277,6 +277,17 @@ nodes:
   - research/r17-rns-terminal-solver-20260917/results/mate-certificates.json
   checker: research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py
 
+- id: R17_RNS_THREE_TERM_COMPONENT_EXCLUSION
+  status: AUTHOR-PROOF
+  statement: For arbitrary RNS parameters, either component with at most three nonconstant lower monomials is excluded with unrestricted mate degree. A reduced torus eliminant produces a native critical point except for one repeated-factor family; that family satisfies the literal U2 source-line lemma.
+  boundary: The closed rectangles and all axis, zero-determinant and repeated-factor strata are retained. Independent mathematical review is pending. Arbitrary components with four or more lower monomials remain OPEN, and no universal RNS exclusion is claimed.
+  files:
+  - research/r17-rns-terminal-solver-20260917/05-three-lower-term-theorem.md
+  - research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py
+  - research/r17-rns-terminal-solver-20260917/results/three-term-checks.json
+  - research/general-pq-carry-20260911/r15/u2-arbitrary-degree-fibre/continuation/02-arbitrary-mixed-subring-classification.md
+  checker: research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.
