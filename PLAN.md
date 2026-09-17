@@ -112,6 +112,9 @@ The complete marked H6/U1 -> H9 -> H10 route remains an available fallback and i
 Owner: chris (controller), review and integration of returned worker packets.
 Status (chris, 17 Sep 07:38): audit the U5/C0 RNS reduction, replay its exact controls, and prepare the complete coefficient-system packet and ranked terminal strategy; expected end: after independent coefficient checks and the preparation gate.
 
+Owner: chris / Union Alpha, `worker/r17-rns-cas-union-20260917`, exact sparse-support CAS campaign.
+Status (chris / Union Alpha, 17 Sep 08:45): enumerate all three-lower-term support pairs for (u,v;r,s)=(1,2;2,3), retain edge/axis terms and coefficient saturation, then certify survivors with independent exact CAS; inspect acluster/scluster and submit bounded useful follow-ups. Finite support results are not unrestricted RNS.
+
 1. Attack RNS under its literal rectangular support for arbitrary `u,v,r,s`: exact Newton/initial-form recurrence and quotient-ring analysis.
 2. Run minimal RNS exact systems, especially `(1,2;2,3)`, only to discover an identity or a liftable characteristic-zero component; verify every candidate in the original plane.
 3. Continue the arbitrary-rank last-row route in parallel, using RNS as the preferred degree-divisibility handoff rather than reopening generic H9/H10 saturation.
