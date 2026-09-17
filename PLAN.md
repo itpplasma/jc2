@@ -2,6 +2,18 @@
 
 17 September 2026. **OPEN.** Work directly on `main`; do not create another worker branch for the current frontier.
 
+## Direct-main reconciliation checkpoint
+
+Rechecked against the live GitHub refs on 17 September 2026 with `main` at `fefaff955e5546d8a0250c38213efaf1ef29df93`. Every remaining worker head is already an ancestor of `main`; there is no unmerged worker commit to consume and no redundant merge commit should be manufactured:
+
+- `worker/r16-c0-terminal-referee-20260916` — `bd51012164073da43622d562796cf91ae9506ddb`;
+- `worker/r22-coupled-repair-luna-20260917` — `4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b`;
+- `worker/r22-low-digits-luna-20260917` — `961d55701526920d4316a4fbd4688de90e4dd375`;
+- `worker/r22-split-cluster-sol-20260917` — `c209b79407654e58c3c1cdae44de76f63ab55626`;
+- `worker/r22-zero-root-sol-20260917` — `e40decb0f37822121254073da448972c53ad28c6`.
+
+The canonical next producer remains `R23_GLOBAL_COMMON_ROOT_PREFIX`; branch ingestion is not the frontier anymore.
+
 ## Terminal contract
 
 For arbitrary `P,Q in C[x,y]` with `J(P,Q)=kappa!=0`, either prove a polynomial inverse `A,B` with all four identities
