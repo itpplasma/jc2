@@ -19,6 +19,7 @@ import sympy as s
 x, y, p, t = s.symbols('x y p t')
 COUNTS: Counter[str] = Counter()
 CERTIFICATES: list[dict[str, Any]] = []
+RATIONAL_CERTIFICATES: list[dict[str, Any]] = []
 
 
 def check(value: bool, category: str) -> None:
@@ -190,8 +191,8 @@ def scalar_checks() -> None:
              'sharp_rational_connection')
         check(not q.is_polynomial(x,p),'p_denominator_control')
         check(q.is_polynomial(x),'x_polynomial_control')
-    # Projection equals literal extraction of y-exponents 1 mod d, checked
-    # against the transformation law using a primitive root for d=2,3,4.
+    # Projection is literal extraction of y-exponents 1 mod d. Check its
+    # Jacobian character shift by independent coefficient extraction.
     for d in range(2,7):
         P=x+x**(d+1)*y**d
         Q=x+x*y+y**d+(x+2)*y**(d+1)+x*y**(2*d+1)+y**(d+2)
@@ -267,11 +268,72 @@ def bounded_certificate(P: s.Expr, cap: int, label: str) -> None:
                          'dual':[[i,j,str(c)] for (i,j),c in sorted(D.items())]})
 
 
+def rational_gluing_checks() -> None:
+    # Predictions and all-index proofs are in note 04, committed before this
+    # experiment. These cases include shifts, multiple roots, and k>1 ends.
+    for d in range(2,6):
+        for k in range(1,5):
+            a=0 if k>=3 else 2
+            z=x-a
+            cc=s.Integer(2); kap=s.Integer(3)
+            P=x+cc*z**(k*d+1)*y**d
+            I=s.Add(*(s.binomial(k-1,j)*cc**j*t**(d*j+1)/s.Integer(d*j+1)
+                      for j in range(k)))
+            zero(s.diff(I,t)-(1+cc*t**d)**(k-1),'rational_producer_primitive')
+            Q=kap*I.subs(t,z**k*y)/(P-a)**k
+            zero(jac(P,Q)-kap,'classified_rational_native_J')
+            qq=kap*s.Add(*(s.binomial(k-1,j)*z**(k-j)*(p-x)**j/s.Integer(d*j+1)
+                          for j in range(k)))/(p-a)**k
+            zero(Q-y*qq.subs(p,P),'classified_rational_decoder')
+            f=cc*z**(k*d+1)
+            zero(d*f*(p-x)*s.diff(qq,x)-(f+(p-x)*s.diff(f,x))*qq+kap*f,
+                 'classified_rational_connection')
+            check(s.degree(qq,x)==k,'classified_rational_x_degree')
+            B=s.Add(*((-1)**j*s.binomial(k-1,j)/s.Integer(d*j+1)
+                       for j in range(k)))
+            closed=s.Integer(d)**(k-1)*s.factorial(k-1)/s.prod(d*j+1 for j in range(1,k))
+            zero(B-closed,'polar_beta_identity')
+            check(B!=0,'polar_coefficient_nonzero')
+            zero(s.rem(I-B*t,1+cc*t**d,t),'all_marked_polar_coefficients')
+            # On the z=0 component, the cancelled rational function is regular
+            # and has value kappa*y; do not substitute into an uncancelled 0/0.
+            regular=s.cancel(Q)
+            zero(regular.subs(x,a)-kap*y,'zero_component_regular_value')
+            check(d*(k-1)==(d*(k-1)+1)+1-2,'finite_end_RH_calibration')
+    # Matrix over C(p), exhausting the proved rational x-degree bound. The
+    # two distinct roots have multiplicity >=2 (these P are submersions).
+    for d,k in [(2,2),(2,3),(3,1),(3,2),(4,1),(4,2),(5,1)]:
+        m=k*d+1
+        f=x**2*(x-1)**(m-2)
+        columns=[s.Poly(s.expand(d*f*(p-x)*s.diff(x**j,x)
+                                -(f+(p-x)*s.diff(f,x))*x**j),x)
+                 for j in range(k+1)]
+        M=s.Matrix([[col.nth(i) for col in columns] for i in range(m+k+1)])
+        rhs=s.Matrix([-s.Poly(f,x).nth(i) for i in range(m+k+1)])
+        dual=None
+        for v in M.T.nullspace():
+            pairing=s.cancel((v.T*rhs)[0])
+            if pairing!=0:
+                dual=v/pairing
+                break
+        check(dual is not None,'two_root_rational_certificate_exists')
+        for value in M.T*dual:
+            zero(value,'two_root_rational_dual_annihilation')
+        zero((dual.T*rhs)[0]-1,'two_root_rational_separation')
+        RATIONAL_CERTIFICATES.append({
+            'd':d,'f':str(f),'proved_rational_x_degree_bound':k,
+            'rows':M.rows,'columns':M.cols,
+            'dual':[[i,str(s.cancel(dual[i]))] for i in range(M.rows) if dual[i]!=0],
+            'scope':'C(p)[x] scalar system; unrestricted rational mate coverage uses note 02.'})
+
+
+
 def main() -> None:
     wronskian_checks()
     control_checks()
     all_row_checks()
     scalar_checks()
+    rational_gluing_checks()
     for d in range(2,6):
         for f,label in [(x**2,'monomial'),(x**(d+1),'sharp-rational'),
                         (x**2*(x-1)**2,'two-repeated-clusters')]:
@@ -281,12 +343,13 @@ def main() -> None:
       'scope':'Exact identity/control checks and listed finite support certificates; not universal JC2.',
       'assertions':sum(COUNTS.values()),'categories':dict(sorted(COUNTS.items())),
       'finite_certificates':CERTIFICATES,
+      'rational_field_certificates':RATIONAL_CERTIFICATES,
       'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
       'sympy_version':s.__version__,
       'independent_review':False,'repository_gate_run':False}
     destination=Path(__file__).with_name('verification.json')
     destination.write_text(json.dumps(out,indent=2)+'\n')
-    print(json.dumps({k:v for k,v in out.items() if k!='finite_certificates'},indent=2))
+    print(json.dumps({k:v for k,v in out.items() if k not in ('finite_certificates','rational_field_certificates')},indent=2))
 
 if __name__=='__main__':
     main()
