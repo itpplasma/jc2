@@ -1,137 +1,158 @@
 metadata:
-  checkpoint: 6
-  date: '2026-09-16'
+  checkpoint: 7
+  date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: ed6cd17554350afa3a66f7656801daa6dca8134a
-  base_main: 9da00616268507be84b6c548bdf1ef222c43dde5
+  previous_checkpoint: ac3fb702850ee72de56b0bdd9f344ddfc7868883
+  inherit_all_unmodified_nodes_from_previous: true
+  observed_main: 1e72d05626576b0cdf9a91815dee31803e9c803c
   terminal_verdict: OPEN
   terminal_success: false
   labels: [INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN]
-  scope: Worker referee graph only; no main, producer, sibling or formal promotion.
-  semantics: Alternative routes are not cumulative prerequisites; a checked consumer never supplies its antecedent; static fixed-surface coverage is distinct from iterative source-changing descent.
+  semantics: 'Alternative routes are not cumulative prerequisites. Static fixed-surface coverage does not need a changing-source invariant. A conditional consumer never supplies its antecedent.'
 
-nodes:
-  U2_EXTENSION: {label: INDEPENDENT-PASS, review: R03, scope: 'Literal uv=zL extension with every missing restriction nonconstant.'}
-  U2_ONE_ROW: {label: INDEPENDENT-PASS, review: R04, scope: 'All-power one-unsaturated-row family only.'}
-  U2_REPEATED_BLOCK: {label: INDEPENDENT-PASS, review: R05, scope: 'Nonconstant L and native D(x) only.'}
-  U3_TWO_ENDED_ROWS: {label: INDEPENDENT-PASS, review: R06, scope: 'Literal B2 full rows and endpoint determinants.'}
-  U3_TRINOMIAL: {label: INDEPENDENT-PASS, review: R19, scope: 'No simple nonzero root iff a nonzero trinomial is a binomial square.'}
-  U3_TR_FACE_APPLICATION: {label: CONDITIONAL, review: R19, scope: 'Only literal pre-parameter faces satisfying the actual-source graph hypotheses.'}
-  U3_POSITIVE_WEIGHT_DEGREE_DESCENT: {label: INDEPENDENT-PASS, review: R25, scope: 'For an actual plane Keller pair, any target-only cancellation coming from a strictly positive weight power relation lowers ordinary total degree with the same coefficient.'}
-  U3_POSITIVE_WEIGHT_REGRESSION: {label: EXACT-COMPUTATION, review: R25, scope: 'Independent exact sweep: 20 tame automorphism controls, weights 1..4, 207 successful power relations, zero degree-descent violations.'}
-  U3_STATIC_PLANE_COVERAGE: {label: OPEN, scope: 'Every arbitrary plane counterexample legally enters one fixed B2 producer or another proved excluded static family.'}
-  UNIVERSAL_POSITIVE_WEIGHT_TARGET_MOVE: {label: OPEN, scope: 'For every nonterminal arbitrary plane Keller pair, produce a legal target power cancellation in some strictly positive weight.'}
-  UNIVERSAL_SOURCE_CHANGING_MOVE: {label: OPEN, scope: 'A legal move for every nonterminal arbitrary plane pair when nonlinear source transformations are permitted.'}
-  CHANGING_SOURCE_INVARIANT: {label: OPEN, scope: 'Common well-founded invariant only for an iterative route that actually changes source coordinates; U3 PW removes the need for a separate invariant when only the positive weight changes.'}
+checkpoint7_additions:
+  U5_POSITIVE_EQUIVALENCE:
+    label: INDEPENDENT-PASS
+    sha: c41e72f079b67e90e7397ef42b6a97731115baec
+    statement: 'For a non-affine plane Keller pair, some strictly positive weight admits a target power cancellation iff ordinary total weight does iff the two ordinary degrees divide in one direction.'
+    depends_on: [U3_POSITIVE_WEIGHT_DEGREE_DESCENT]
+    guard: 'Existence is not proved universally.'
 
-  X1_HALFSPACE: {label: INDEPENDENT-PASS, review: R17, scope: 'Both weight signs occur in each actual B_n Darboux coordinate.'}
-  U4_NEGATIVE_END: {label: INDEPENDENT-PASS, review: R18, scope: 'Exact algebraic reciprocal theorem, negative gcd>1, prime-depth exclusion and polynomial N2 certificate.'}
-  U4_RAMIFIED_SURVIVORS: {label: NEGATIVE-CONTROL, review: R18, scope: 'Regular bottom-(4,6) endpoint certificates satisfy the first exactness equation but have bracket zero.'}
-  U4_ARBITRARY_GENUS_ENDPOINTS: {label: NEGATIVE-CONTROL, review: R24, scope: 'The first negative exactness certificate occurs on normalized root curves of arbitrarily large genus.'}
-  U4_JD: {label: OPEN, scope: 'Positive maximal weights divide in every actual B2 pair.'}
-  B2_FIXED_TERMINATION: {label: CONDITIONAL, review: R07, scope: 'Given positive JD and halfspace, legal target subtraction strictly decreases fixed positive top sum.'}
-  B2_NO_PAIR: {label: OPEN, scope: 'Universal fixed-surface no-pair theorem.'}
+  U5_FAN_ROOT:
+    label: INDEPENDENT-PASS
+    sha: c41e72f079b67e90e7397ef42b6a97731115baec
+    statement: 'In the nontriangular nondivisible case, all positive faces glue to one coherent polynomial boundary root H; the exact mixed defect J(P,Q)=H^(r-1)J(H,rV-beta*s*H^(s-r)U)+J(U,V) is retained.'
+    guard: 'H is not promoted to a coordinate.'
 
-  GENERIC_INTEGRALITY: {label: INDEPENDENT-PASS, review: R09, scope: 'C(P) is relatively algebraically closed in the actual plane field and the geometric generic fibre is integral.'}
-  FE_INVENTORY: {label: INDEPENDENT-PASS, review: R09, scope: 'Sum of finite missing e-1 equals 2g-2+d+number of Q-poles.'}
-  G1_ARBITRARY_END: {label: INDEPENDENT-PASS, review: R24, scope: 'True-uniformizer identity Q_t=kappa*a*t^(-a-1)Y_p and exact first transverse coefficient.'}
-  G1_UNIVERSAL_FE: {label: OPEN, scope: 'Every original geometric generic finite-Q missing end is unramified.'}
-  G1_FINITE_JETS: {label: NEGATIVE-CONTROL, review: R24, scope: 'Arbitrarily deep polynomial base jets and a coherent formal primitive do not algebraize to one global Keller polynomial.'}
-  FE_FOUR_INVERSE_CONSUMER: {label: CONDITIONAL, review: R24, scope: 'FE implies original degree one; actual-plane denominator cancellation constructs A,B and all four inverse identities.'}
+  U5_RADIAL_CERTIFICATE:
+    label: INDEPENDENT-PASS
+    sha: c41e72f079b67e90e7397ef42b6a97731115baec
+    statement: 'The full fixed-P radial coefficient tower is exact in the specified Kummer field; k=0 gives d*h*A''-2*h''*A=d*h in derivative notation d*h*A_prime-2*h_prime*A=d*h, forcing at most two distinct ordinary leading lines and unequal multiplicities in the two-line case.'
+    guard: 'Formal/algebraic exactness is not polynomial-image sufficiency.'
 
-  D1_LOCAL_STABILITY: {label: INDEPENDENT-PASS, review: R20, scope: 'No finite full stable lattice at an actually ramified formal place.'}
-  INVERSE_DIFFERENT_CONTROL: {label: NEGATIVE-CONTROL, review: R15, scope: 'O^vee dQ=O dt; inverse-different poles do not create P1 differential principal parts.'}
-  D1_VERTICAL_TORSION: {label: INDEPENDENT-PASS, review: R20, scope: 'Exact two-divisor rational family has native annihilator (P^e) and no polynomial mate.'}
-  D1_GLOBAL_STABILITY: {label: OPEN, review: R24, scope: 'Prove delta(B) subset B or an equivalent intrinsic finite full-rank stable lattice for the actual finite K[Q] normalization.'}
-  D1_ZERO_DIFFERENT: {label: OPEN, scope: 'Produce unit different at every finite-Q place of the original normalization.'}
-  DIFFERENT_FOUR_INVERSE_CONSUMER: {label: CONDITIONAL, review: R24, scope: 'Global zero different implies FE and activates the audited four-inverse consumer.'}
+  U5_UNEQUAL_FACE_SHEAR:
+    label: INDEPENDENT-PASS
+    sha: c41e72f079b67e90e7397ef42b6a97731115baec
+    statement: 'A nonmonomial positive face of coprime unequal weight is, after exchange, weight (1,b) and alpha*x^u*(y-c*x^b)^n with u!=n; the explicit polynomial source shear lowers both ordinary component degrees.'
+    guard: 'Only this proved source move has the stated degree invariant.'
 
-  P1_NATIVE_IDENTITY: {label: INDEPENDENT-PASS, review: R11, scope: 'Native transverse identity and individual residue compatibility only.'}
-  P1_FULL_IMAGE: {label: AUTHOR-PROOF, review: R12a, scope: 'Imported global principal-part prerequisites not all reconstructed.'}
-  P2_GUARDED_CONTRACTION: {label: INDEPENDENT-PASS, review: R13, scope: 'Selected finite-image component, m=a, c>=2 and complete reduced image divisor.'}
+  U5_RECTANGULAR_REDUCTION:
+    label: INDEPENDENT-PASS
+    sha: c41e72f079b67e90e7397ef42b6a97731115baec
+    statement: 'A degree-minimal hypothetical plane Keller nonautomorphism reduces by explicit legal source/target moves to the rectangular form P=H^r+U, Q=beta*H^s+V, H=x^u*y^v, u,v>0 unequal, coprime r,s>1, with literal lower rectangular supports.'
+    produces: U5_RNS
 
-  P3_TANGENT_EXIT: {label: INDEPENDENT-PASS, review: R24, scope: 'Given a suitable nonlinear actual finite-image E, tangent target marking forces a positive finite-contracted attachment.'}
-  P3_FINITE_CLUSTER: {label: INDEPENDENT-PASS, review: R24, scope: 'Under the stated external a=m and self-intersection hypotheses, a positive finite exit requires a (-1)-curve.'}
-  P3_CLASS_GROUP: {label: INDEPENDENT-PASS, review: R24, scope: 'Missing prime divisors freely generate Cl(Y) for the original finite normalization with U=A2.'}
-  P3_RATIONAL_MODEL: {label: NEGATIVE-CONTROL, review: R24, scope: 'Exact finite-image localized model has nonconstant units/principal missing divisor and native affine poles; not a plane counterexample.'}
-  P3_IMPOSSIBILITY: {label: OPEN, scope: 'Exclude every relevant actual-plane finite and infinity contracted attachment by a global source contradiction.'}
-  P3_EXHAUSTION: {label: OPEN, scope: 'Supply a selected P2-guarded configuration for every nonautomorphism or exclude the remainder separately.'}
+  U5_RNS:
+    label: OPEN
+    sha: c41e72f079b67e90e7397ef42b6a97731115baec
+    statement: 'Exclude all polynomial U,V in the literal rectangles satisfying H^(r-1)J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa.'
+    significance: 'A full solution would be a genuine plane Keller pair with nondivisible ordinary degrees and hence a counterexample; a universal no-solution theorem would close the U5 reduction.'
 
-  X2_DECODER: {label: INDEPENDENT-PASS, review: R01, scope: 'Actual surface bracket-one input gives native polynomial J=1 and retained even-n collision.'}
-  X3_NEGATIVE_GCD: {label: INDEPENDENT-PASS, review: R24, scope: 'Independent all-degree proof that actual B2 negative depths are not coprime.'}
-  X3_ENDPOINT_DEPTH: {label: INDEPENDENT-PASS, review: R24, scope: 'Decoder escape/nonproper-line theorem forces both negative depths at least four; first distinct surviving pair is 4,6.'}
-  X3_FIRST_ROOT: {label: INDEPENDENT-PASS, review: R24, scope: 'At depths 4,6 the smallest common-root degree is six with h proportional to w(w-1)(2w-1)^4, plus forced next-row divisibility.'}
-  X3_FIRST_ROOT_SYSTEM: {label: EXACT-COMPUTATION, review: R24, scope: 'Complete eight remaining weight equations exported exactly and unsolved.'}
-  X3_ACTUAL_PAIR: {label: OPEN, scope: 'Actual characteristic-zero finite polynomial bracket-one pair in B_n.'}
-  X3_BOTTOM23: {label: DUPLICATE, review: R22, scope: 'Direct bottom-(2,3) proof is subsumed by the all-coprime negative theorem.'}
+  U5_FOUR_INVERSES:
+    label: CONDITIONAL
+    sha: c41e72f079b67e90e7397ef42b6a97731115baec
+    statement: 'Given universal positive cancellation or RNS exclusion, recorded source/target automorphisms terminate and explicit inverse composition yields all four polynomial identities.'
 
-  HC3_COPRIME_NAMED: {label: INDEPENDENT-PASS, review: R24, scope: 'Exact unbounded lower-row eliminations for negative depths (2,3), (3,4), (3,5).'}
-  HC3_45_RESIDUAL: {label: DUPLICATE, review: R24, scope: 'Exact six-row residual is valid algebra but every actual 4,5 pair is already excluded by X3/U4 gcd theorem.'}
-  HC3_45_CERTIFICATE: {label: EXACT-COMPUTATION, review: R24, scope: 'Named bounded specialization has exact coefficient certificate -48; not a global theorem.'}
-  HC3_POSITIVE_JD_PRODUCER: {label: OPEN, scope: 'No current HC3 theorem establishes divisibility of positive maximal weights or excludes all composite noncoprime negative regimes.'}
+  U5_AUTHOR_REGRESSIONS:
+    label: EXACT-COMPUTATION
+    sha: c41e72f079b67e90e7397ef42b6a97731115baec
+    statement: 'Producer reports 636 exact assertions; checkpoint 7 did not replay the full producer suite.'
 
-  NO_CONSTANT_SEPARATOR: {label: INDEPENDENT-PASS, review: R02, scope: 'Finite exterior certificate only; nonlinear decomposability remains open.'}
-  PREPARAMETER_EXCLUSION: {label: INDEPENDENT-PASS, review: R16, scope: 'Simple constant pre-parameter root with all actual-chart guards.'}
-  DEGREE_ONE: {label: OPEN, scope: 'Produce original generic degree one for arbitrary polynomial Keller input.'}
-  FOUR_INVERSES: {label: INDEPENDENT-PASS, review: R14, scope: 'Given original degree one, denominator cancellation constructs polynomial A,B and all four identities.'}
-  EXACT_REGRESSIONS: {label: EXACT-COMPUTATION, scope: 'Checkpoint 4 records 3231 scoped referee assertions; checkpoint 6 adds a separate 207-relation positive-weight exact sweep and written proof audit.'}
-  JC2: {label: OPEN, scope: 'Arbitrary complex polynomial Keller input plus polynomial inverse and all four identities.'}
-  JC2_COUNTEREXAMPLE: {label: OPEN, scope: 'Explicit native polynomials, exact nonzero constant Jacobian and verified noninvertibility.'}
+  MARKED_23_SQUAREFREE:
+    label: INDEPENDENT-PASS
+    sha: 4e9c1bfc0beec02d30c1c3f14ffeded3f65d8566
+    statement: 'For B_T=q^2 r-T(w) with square-free T of degree at least three, no constant-bracket pair has maximal weights (2,3). The coefficient congruence forces R square-free, then the marked polynomial D leaves only two simple preimages of +/-1, so deg T<=2.'
+    guard: 'Does not exclude the original two-root Chebyshev stratum or other maximal weights.'
 
-consumers:
-  B2_FIXED_TERMINATION: {requires: [U4_JD, X1_HALFSPACE], produces: B2_NO_PAIR}
-  U3_POSITIVE_TARGET_TERMINATION: {requires: [UNIVERSAL_POSITIVE_WEIGHT_TARGET_MOVE, U3_POSITIVE_WEIGHT_DEGREE_DESCENT], produces: DEGREE_ONE}
-  FE_FOUR_INVERSE_CONSUMER: {requires: [G1_UNIVERSAL_FE, GENERIC_INTEGRALITY, FE_INVENTORY], produces: JC2}
-  DIFFERENT_FOUR_INVERSE_CONSUMER: {requires: [D1_ZERO_DIFFERENT, GENERIC_INTEGRALITY], produces: JC2}
-  FOUR_INVERSES: {requires: [DEGREE_ONE], produces: JC2}
+  MARKED_AUTHOR_REGRESSIONS:
+    label: EXACT-COMPUTATION
+    sha: 4e9c1bfc0beec02d30c1c3f14ffeded3f65d8566
+    statement: 'Producer reports 601 exact assertions; checkpoint 7 independently checked the decisive syzygy/order mechanism only.'
+
+  C0_CHECKPOINT7_REGRESSION:
+    label: EXACT-COMPUTATION
+    statement: '41 independent exact SymPy assertions: 30 U5 unequal-root certificates, 5 RNS identities, 1 marked syzygy, 5 repeated-root order calibrations.'
+
+current_open_nodes:
+  U3_STATIC_PLANE_COVERAGE:
+    label: OPEN
+    statement: 'Every arbitrary plane counterexample legally enters one fixed excluded surface/static family.'
+  U4_JD:
+    label: OPEN
+    statement: 'Positive maximal weights divide in every actual B2 pair.'
+  G1_UNIVERSAL_FE:
+    label: OPEN
+    statement: 'Every original geometric generic finite-Q missing end is unramified.'
+  D1_GLOBAL_STABILITY:
+    label: OPEN
+    statement: 'Actual finite K[Q] normalization is stable under the normalized Hamiltonian derivation.'
+  D1_ZERO_DIFFERENT:
+    label: OPEN
+    statement: 'Unit different at every finite-Q place of the original normalization.'
+  P3_IMPOSSIBILITY:
+    label: OPEN
+    statement: 'Exclude every relevant actual-plane finite/infinity contracted attachment by a global source contradiction.'
+  P3_EXHAUSTION:
+    label: OPEN
+    statement: 'Produce a P2-guarded selected finite-image c_E>=2 configuration for every nonautomorphism or exclude the remainder separately.'
+  HC3_POSITIVE_JD_PRODUCER:
+    label: OPEN
+    statement: 'Produce positive JD or exclude every remaining composite noncoprime surface regime.'
+  X3_ACTUAL_PAIR:
+    label: OPEN
+    statement: 'Actual finite polynomial bracket-one pair on a decoder surface.'
+  DEGREE_ONE:
+    label: OPEN
+  JC2:
+    label: OPEN
+  JC2_COUNTEREXAMPLE:
+    label: OPEN
 
 compositions:
   C1_STATIC_U3_U4:
     label: OPEN
-    requires: [U3_STATIC_PLANE_COVERAGE, U4_JD, X1_HALFSPACE]
-    consumer: B2_FIXED_TERMINATION
+    requires: [U3_STATIC_PLANE_COVERAGE, U4_JD]
+    supporting: [B2_FIXED_TERMINATION]
     target: JC2
-    blocker: Universal static plane-to-fixed-B2 coverage and positive JD are absent. No changing-source invariant is additionally required for this static route.
-  C1B_ITERATIVE_POSITIVE_TARGET:
+    blocker: 'Static plane-to-fixed-B2 coverage and positive JD are absent.'
+
+  C1B_U5_PLANE_REDUCTION:
     label: OPEN
-    requires: [UNIVERSAL_POSITIVE_WEIGHT_TARGET_MOVE]
-    supporting: [U3_POSITIVE_WEIGHT_DEGREE_DESCENT]
+    requires: [U5_RNS]
+    supporting: [U5_POSITIVE_EQUIVALENCE, U5_FAN_ROOT, U5_RADIAL_CERTIFICATE, U5_UNEQUAL_FACE_SHEAR, U5_RECTANGULAR_REDUCTION, U5_FOUR_INVERSES]
     target: JC2
-    blocker: Strict termination is now supplied by ordinary total degree; universal existence of the legal positive-weight target move is absent.
-  C1C_SOURCE_CHANGING:
-    label: OPEN
-    requires: [UNIVERSAL_SOURCE_CHANGING_MOVE, CHANGING_SOURCE_INVARIANT]
-    target: JC2
-    blocker: U3 PW does not control nonlinear source-coordinate changes.
+    blocker: 'Rectangular no-solution theorem is absent. Positive fan navigation is exhausted inside RNS.'
+
   C2_G1_P1:
     label: OPEN
     requires: [G1_UNIVERSAL_FE]
-    supporting: [P1_NATIVE_IDENTITY, P1_FULL_IMAGE]
-    consumer: FE_FOUR_INVERSE_CONSUMER
     target: JC2
-    blocker: Finite-P boundary values do not imply finite-Q missing-end unramifiedness.
+    blocker: 'Universal finite-end unramifiedness remains absent.'
+
   C3_D1:
     label: OPEN
     requires: [D1_GLOBAL_STABILITY, D1_ZERO_DIFFERENT]
-    consumer: DIFFERENT_FOUR_INVERSE_CONSUMER
     target: JC2
-    blocker: Local no-lattice obstruction is not a global lattice producer.
+    blocker: 'Local different controls do not produce global normalization stability.'
+
   C4_P3_P2:
     label: OPEN
-    requires: [P2_GUARDED_CONTRACTION, P3_IMPOSSIBILITY, P3_EXHAUSTION]
-    supporting: [P3_TANGENT_EXIT, P3_FINITE_CLUSTER, P3_CLASS_GROUP]
+    requires: [P3_IMPOSSIBILITY, P3_EXHAUSTION]
     target: DEGREE_ONE
-    blocker: Local marking can force the attachment; a global actual-source contradiction and guarded configuration exhaustion remain missing.
+    blocker: 'Global actual-plane attachment contradiction plus guarded configuration coverage remain absent.'
+
   C5_HC3_U4:
     label: OPEN
-    supporting: [HC3_COPRIME_NAMED, X3_NEGATIVE_GCD, U4_NEGATIVE_END]
+    supporting: [MARKED_23_SQUAREFREE]
     requires: [HC3_POSITIVE_JD_PRODUCER]
-    consumer: B2_FIXED_TERMINATION
     target: B2_NO_PAIR
-    blocker: Coprime negative depths are closed, but positive JD and composite noncoprime residual regimes such as 4,6 remain. JD is an output target, not a redundant premise.
+    blocker: 'The new marked theorem closes square-free deg(T)>=3 at top (2,3), but the original two-root Chebyshev sector, other positive weights and composite residual regimes remain.'
+
   C6_X3_X2:
     label: OPEN
     requires: [X3_ACTUAL_PAIR, X2_DECODER]
     target: JC2_COUNTEREXAMPLE
-    blocker: Exact systems and exclusions do not supply an actual bracket-one pair.
+    blocker: 'No actual bracket-one pair.'
+
+OPEN
