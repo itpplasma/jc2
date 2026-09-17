@@ -76,16 +76,27 @@ def check_plan_is_not_a_diary(problems: list[str]) -> None:
         fail(problems, f"PLAN.md has several status lines for the same lane: {sorted(dupes)}")
 
 
+def tracked_files() -> set[str]:
+    import subprocess
+    out = subprocess.run(["git", "ls-files"], cwd=REPO, capture_output=True, text=True, timeout=60)
+    return set(out.stdout.split("\n")) if out.returncode == 0 else set()
+
+
 def check_graph(problems: list[str]) -> None:
     graph = yaml.safe_load((REPO / "docs" / "proof-graph.yaml").read_text(encoding="utf-8"))
     nodes = graph.get("nodes", [])
     ids = {n["id"] for n in nodes}
+    tracked = tracked_files()
     checkered = 0
     for n in nodes:
         files = n.get("files", []) or ([n["file"]] if "file" in n else [])
         for f in files:
             if not (REPO / f).exists():
                 fail(problems, f"node {n['id']} points at a missing file: {f}")
+            elif tracked and f not in tracked:
+                # a file present on disk but absent from git is invisible to every
+                # other checkout; this is how research/literature/ was lost for a day
+                fail(problems, f"node {n['id']} points at an UNTRACKED file: {f}")
             if str(f).endswith(".py"):
                 checkered += 1
         for dep in n.get("depends_on", []) or []:

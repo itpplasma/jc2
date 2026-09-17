@@ -533,8 +533,8 @@ nodes:
   status: AUTHOR-PROOF
   depends_on: [R18_ANSATZ_ALGEBRA]
   statement: In the approximate-root frame D=delta_r(P), R=P-D^r, S=Q-beta D^s, the bound deg_y R < deg_y P - v holds BY DEFINITION (Abhyankar-Moh 1973 II Proposition 6.2), and the G-adic expansion (Lemma 5.7) gives Q = sum_{i<=s} E_i D^i uniquely with deg_y E_i < v, whence E_s is the constant beta and S = sum_{i<s} E_i D^i.
-  result: The pair is encoded by D - monic of y-degree v - together with s coefficients of y-degree below v. A finite parameterization with proved bounds, in the original ring. The remaining obligation is now sharp and finite - does the Jacobian condition force E_{s-1} = 0?
-  boundary: E_{s-1}=0 is not established; without it deg_y S <= s v - 1 only, one short of the bound the ansatz wanted.
+  result: The pair is encoded by D - monic of y-degree v - together with s coefficients of y-degree below v; inside RNS the rectangles bound their x-degrees too, so for fixed (u,v,r,s) the parameterization is finite dimensional.
+  boundary: The remaining obligation is to compute the TRUE highest canonical D-adic channel. The earlier reading, that it is J(D,E_{s-1})=0, is REFUTED by carry - see R19_DADIC_CARRY_FALSIFIER. Until that channel is computed, no centralizer question is well posed.
   files:
   - docs/critical-review-20260917.md
   - docs/literature-statements.yaml
@@ -625,6 +625,25 @@ nodes:
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/01-native-moments-and-fibre-torsion.md
   - docs/literature-statements.yaml
 
+- id: R19_DADIC_CARRY_FALSIFIER
+  status: REFUTED
+  statement: "The claim that the top D-adic channel of J(P,Q) is r D^(r+s-2) J(D,E_{s-1}), and hence that the highest equation is J(D,E_{s-1})=0, is false. The argument compared total degrees, which does not identify the top channel of the REDUCED expansion; J(R,D), J(D,E) and J(R,S) need not have y-degree below deg_y D, so division by D carries them into higher channels where distinct terms collide."
+  result: "Witness: D=y^2+x, r=2, s=3, R=xy, E_2=-3y, so P=D^2+xy and Q=D^3-3yD^2. D is genuinely the square approximate root, J(D,E_2)=-3 is nonzero, J(R,D)=2D-3x, and the two nominal top terms -6D^3 and 6D^3-9xD^2 cancel in their D^3 part. The true top channel index is 2, not r+s-2=3."
+  boundary: "This refutes the extraction, not the frame. Computing the true highest canonical channel - after reducing every A_i and E_j modulo D - remains the live task, and the Faber channels may be the safer basis."
+  files:
+  - research/literature/04-top-dadic-coefficient.md
+  - research/literature/check_dadic_carry.py
+  checker: research/literature/check_dadic_carry.py
+
+- id: R19_KALIMAN_TRANSFER_FALSIFIER
+  status: REFUTED
+  statement: "All fibres of P irreducible does NOT imply delta_r(P) is non-composite, so Kaliman's hypothesis alone cannot supply the transfer."
+  result: "Witness: P = x + (y^2+y)^2, Q = y is an automorphism with J=1; every fibre P-c is linear in x hence irreducible; and delta_2(P) = y^2+y = phi(y) is composite with y in its centralizer."
+  boundary: "The witness has deg Q dividing deg P, the classically reducible case r=1 that the standing controls forbid relying on, so the question under the NONDIVISIBLE RNS hypotheses survives. A nondivisible witness would be as valuable as a proof. Note that no imported theorem here asserts affine-fibre irreducibility of approximate roots: Abhyankar-Moh 7.1 is irreducibility over K((x)), at infinity, which is different."
+  files:
+  - research/literature/04-top-dadic-coefficient.md
+  - research/literature/check_dadic_carry.py
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.
@@ -692,6 +711,12 @@ candidate_bypass_edges:
   to: ARBITRARY_DEGREE_LAST_ROW
 
 blocked_inferences:
+- id: total_degree_domination_identifies_the_top_dadic_channel
+  status: REFUTED
+  reason: Carry. Reduction modulo D moves unreduced terms into higher channels, so comparing total degrees of the unreduced terms says nothing about which term occupies the top channel. Witness in R19_DADIC_CARRY_FALSIFIER.
+- id: irreducible_fibres_of_P_imply_noncomposite_approximate_root
+  status: REFUTED
+  reason: P = x + (y^2+y)^2, Q = y is an automorphism with all fibres of P irreducible and delta_2(P) composite. Witness in R19_KALIMAN_TRANSFER_FALSIFIER.
 - id: approximate_root_frame_is_an_rns_descent
   status: REFUTED
   reason: R16-C0 checkpoint 14 - the monic-y approximate-root statement may not be relabeled a degree-lowering RNS move without an explicit legal source-frame adapter. The frame algebra passed independently; the descent did not.

@@ -343,5 +343,7 @@ docs/proof-map/*.out
 docs/proof-map/*.fls
 docs/proof-map/*.fdb_latexmk
 
-## Literature PDFs: fetched by scripts/fetch_literature.py, never committed
-literature/
+## Literature PDFs: fetched by scripts/fetch_literature.py, never committed.
+## Root-anchored: an unanchored "literature/" also swallows research/literature/,
+## which is committed source.
+/literature/

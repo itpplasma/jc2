@@ -101,6 +101,8 @@ the hypothesis that the control violates, it is wrong.
 | Rational bracket-one control `P=C^r`, `Q=C^s+Z/(rC^(r-1))` | Edge-only and row-only closures of RNS |
 | Polynomial-`Q` corrected-pole control | "Corrected pole implies original pole" |
 | Identity map decomposed as `H=x^u y^v` | Defect-width and lower-critical-curve arguments |
+| `D=y^2+x`, `r=2,s=3`, `R=xy`, `E_2=-3y` | Reading a top D-adic channel off a total-degree comparison: the `D^3` parts cancel while `J(D,E_2)!=0` |
+| `P=x+(y^2+y)^2`, `Q=y` (an automorphism) | "Irreducible fibres of `P` imply the approximate root is non-composite": all fibres irreducible, `delta_2(P)=y^2+y` composite |
 
 ## 4. Blocked inferences
 

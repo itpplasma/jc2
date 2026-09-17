@@ -166,20 +166,19 @@ Map: `research/r20/README.md`.
 
 Ranked. Items 1 and 2 are single finite questions; do them first.
 
-1. **Classify the top D-adic coefficient `E_{s-1}`.** Not "prove it is zero":
-   the highest equation is `J(D,E_{s-1})=0` (checked symbolically, since
-   `r+s-2 > s-1`), so `E_{s-1}` lies in the kernel `C[h]` of `J(D,.)`. If `D`
-   is primitive that forces a constant; if `D` is **composite** a nonzero
-   `E_{s-1}` survives, and `D=(xy+1)^2+3(xy+1)` shows the case is real. So the
-   crux is: **can `delta_r(P)` be composite?** A composite polynomial has
-   reducible fibres, and Kaliman gives irreducible fibres for `P` free - the
-   missing step is the transfer from `P` to `D`. Order: derive the equation
-   with all lower terms, classify, settle compositeness, only then kill the
-   constant and derive the complexity decrease.
-   `research/literature/04-top-dadic-coefficient.md`. The referee's Faber
-   channel vanishing is an exact equivalent of the same gap
-   (`R19_FABER_CHANNEL_EQUIVALENCE`). The frame algebra is NOT by itself an
-   RNS descent.
+1. **Compute the TRUE highest canonical `D`-adic channel.** My earlier reading,
+   that the top equation is `J(D,E_{s-1})=0`, is **refuted by carry**
+   (`R19_DADIC_CARRY_FALSIFIER`): a total-degree comparison does not identify
+   the top channel of the *reduced* expansion. So write
+   `R = sum A_i D^i`, `S = sum E_j D^j` with every `deg_y` below `deg_y D`,
+   reduce modulo `D` first, and only then read the highest coefficient - it
+   mixes `J(D,E_{s-1})`, `J(R,D)`, `J(R,S)` and lower `E_j` through carries.
+   The referee's Faber channels `c_m` are canonical scalars and may be the
+   safer basis (`R19_FABER_CHANNEL_EQUIVALENCE`). Only after that channel is
+   in hand does any centralizer or compositeness question become well posed -
+   and note that the Kaliman transfer to compositeness is itself refuted
+   (`R19_KALIMAN_TRANSFER_FALSIFIER`), surviving only under nondivisibility.
+   The frame algebra is NOT by itself an RNS descent.
 2. **Kill the `A<B` coefficient.** `Res_gamma(x dy)=0` on every branch, and
    `Res(x dy) = -B[tau^{B-A}]X`, closed slope one outright. For `A<B` it forces
    `[tau^{B-A}]X` to vanish - one later Puiseux coefficient, which the first
