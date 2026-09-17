@@ -28,12 +28,14 @@ minimal counterexample -> literal RNS
  -> selected cyclic-kernel image transitive + nonabelian         [AUTHOR-PROOF]
  -> minimal six-sheet S6 / local Artin filters                   [AUTHOR-PROOF-CONDITIONAL]
  -> multiplier-one cubic infinity contact passports             [AUTHOR-PROOF-CONDITIONAL]
- -> SAME-MAP infinity braid in that infinite cyclic cover        [PRIMARY OPEN]
+ -> exact local three-branch infinity braid/permutation filter   [AUTHOR-PROOF-CONDITIONAL]
+ -> source generic line-at-infinity inertia lambda               [PRIMARY OPEN]
+ -> SAME-MAP infinite-cyclic Reidemeister-Schreier passport
  -> global incompatibility / constructive survivor
  -> ORIGINAL_DEGREE_ONE / COUNTEREXAMPLE
 ```
 
-Read, in order, R24 notes `01`--`02`, R25 terminal-algebraization notes `05`--`19`, `docs/uniform-small-support-monodromy.md`, `docs/same-normalization-infinity-balance.md`, `docs/conductor-companion-intersection.md`, inherited `docs/proof-graph-r25.yaml`, overriding `docs/proof-graph-r25-global.yaml`, and the conditional six-sheet supplement `docs/proof-graph-r25-six-sheet.yaml`.
+Read, in order, R24 notes `01`--`02`, R25 terminal-algebraization notes `05`--`20`, `docs/uniform-small-support-monodromy.md`, `docs/same-normalization-infinity-balance.md`, `docs/conductor-companion-intersection.md`, inherited `docs/proof-graph-r25.yaml`, overriding `docs/proof-graph-r25-global.yaml`, and the conditional six-sheet supplement `docs/proof-graph-r25-six-sheet.yaml`.
 
 ## Standing strongest sector
 
@@ -85,7 +87,7 @@ C_off=C[x1,y1,x2,y2]/(Delta_P,Delta_Q,D).
 
 R24's polynomial approximate root `H_+` is **not** in `C[P,Q]` in the strongest sector: membership would make the terminal normalization an affine-line embedding, contradicting Abhyankar-Moh degree divisibility for coprime `1<r<s`. Hence its off-diagonal class is genuinely nonzero. This is collision data, not a finite-etale contradiction.
 
-## What notes 12--19 now rule out or force
+## What notes 12--20 now rule out or force
 
 ### Target geometry alone
 
@@ -251,11 +253,67 @@ For `q_inf=5` with a bridge, `R_int=0` and `(R_inf,g_C)` is `(0,0)` or `(2,1)`.
 
 This is a conditional subcase only. Chau multiplier `m>1` remains open and must not inherit the cubic bound.
 
-## Primary producer: infinity braid in the selected cyclic cover
+### Exact three-branch infinity permutation filter
 
-The first unsaturated layer remains the **specific topology/algebraic geometry of the complete same-map branch divisor after passage to the selected-linking infinite cyclic cover**. The six-sheet multiplier-one subcase has reduced the first infinity computation to finitely many splice types.
+Note 20 now closes the **local target-side braid calculation** in the multiplier-one six-sheet subcase. In local coordinates the three infinity branches are isotopic to
 
-The selected cubic and every forced additional component come with:
+```text
+L_inf: v=0,
+D_0:   v=u^3,
+D_1:   v=u^3+c u^q,
+```
+
+so, with strand order `(L_inf,D_0,D_1)`, the local pure braid is
+
+```text
+beta_q=(Delta^2)^3 A_23^(q-3)
+      =(s_1 s_2)^9 s_2^(2(q-3)).
+```
+
+Writing
+
+```text
+rho(m_0)=sigma=(1 2 3),
+rho(m_1)=tau  (a transposition),
+rho(m_inf)=lambda,
+```
+
+local van Kampen requires
+
+```text
+beta_q*(lambda,sigma,tau)=(lambda,sigma,tau).
+```
+
+The projective degree relation for `D_0,D_1,L_inf` of degrees `3,3,1`, followed by the sign character, forces
+
+```text
+lambda odd.
+```
+
+Exact enumeration in `S_6` is recorded by `check_three_branch_infinity_filter.py`. For a direct selected/fixed Type-B transposition, the rows are especially rigid:
+
+```text
+q_inf=4: lambda type (2),
+q_inf=5: lambda type (4),
+q_inf=6: lambda type (2,2,2),
+q_inf=7: 81 odd solutions remain,
+q_inf=8: lambda type (2),
+q_inf=9: lambda type (4).
+```
+
+The Type-F and Type-I tables are also completely enumerated in note 20. This is a conditional filter only: the absence of an affine bridge does **not** imply that the raw local `D_1` meridian itself must be Type B at infinity. Kernel conjugators and `lambda` can still supply global connectivity.
+
+## Primary producer: source line-at-infinity inertia
+
+The first unsaturated same-map datum in the six-sheet multiplier-one sector is no longer the local target braid. It is the **actual generic inertia permutation above the target line at infinity**,
+
+```text
+lambda = rho(m_inf).
+```
+
+Its cycle lengths are the ramification indices of divisors in the resolved source compactification lying above a generic point of `L_inf`, repeated according to their residue degrees. Unlike another target-only complement calculation, this is information from the original polynomial map and therefore can constrain the exact note-20 table.
+
+The selected cubic and every forced additional component already come with:
 
 ```text
 polynomial normalizations A^1 -> D_i,
@@ -266,47 +324,46 @@ ramification indices e_j and residue degrees f_j,
 and the exact global boundary identity mu=1+M+B.
 ```
 
+What is still missing is the analogous divisor/inertia packet over the **generic target line at infinity**, rather than over a nonproper affine component.
+
 ### Exact next action
 
-Attack the multiplier-one six-sheet infinity cases first. Compute the projective/local van Kampen or splice relation for the three smooth branches
+Compute, from the resolved RNS/source compactification in the `mu=6`, Chau-multiplier-one sector, every source divisor above a generic point of `L_inf`, recording
 
 ```text
-L_inf, D_0, D_1
+(e_j^inf, f_j^inf).
 ```
 
-with contact triple
+The corresponding generic inertia cycle type is the multiset containing `f_j^inf` cycles of length `e_j^inf` for each divisor (with unramified sheets represented by fixed points). Compare that literal cycle type with every allowed note-20 row for `q_inf=4,...,9` and all three transposition support classes.
 
-```text
-(3,3,q_inf),  q_inf=6,7,8,9.
-```
-
-These four cases have **no possible affine selected/companion bridge**, so the first bridge required by `N_other=S_6` must be supplied by the common-infinity relation. Push that relation to the six-sheet action with `rho(m_0)` a 3-cycle and `rho(m_1)` a transposition, and then perform Reidemeister--Schreier for the selected linking map without assuming the raw deck conjugates generate the whole kernel.
-
-If `q_inf=6,7,8,9` all fail, test the only two finite-bridge passports:
+If no row survives for a value of `q_inf`, exclude it immediately. For surviving rows, freeze the exact infinity passport and perform full Reidemeister--Schreier for the selected linking map, simultaneously imposing the degree-three companion passports
 
 ```text
 q_inf=5: [4],
-q_inf=4: [4,1],
+q_inf=4: [4,1].
 ```
 
-simultaneously with the degree-three companion branch-cycle/Riemann-Hurwitz data. Only after this finite multiplier-one problem is exhausted should the infinity calculation be generalized to Chau multiplier `m>1`.
+Only after the multiplier-one source-infinity inertia problem is exhausted should the calculation be generalized to Chau multiplier `m>1`.
 
 The success test is exact:
 
 ```text
-if the cyclic-kernel image is forced intransitive or abelian,
+if the source-derived lambda cycle type has no allowed local braid row,
+that q_inf is impossible;
+
+if rows survive but the selected-linking kernel is forced intransitive or abelian,
 R25_OTHER_COMPONENT_NORMAL_CLOSURE_TRANSITIVE gives an immediate contradiction;
 
-if it remains transitive nonabelian,
-record the exact surviving S_6 braid/passport and reconstruct its required
+if a transitive nonabelian row survives,
+record its complete S_6 braid/passport and reconstruct its required
 source/target multiplicity data back into the RNS equations.
 ```
 
-A calculation that yields only `sum w_D<=mu-1`, pairwise Bezout, the already-balanced logarithmic infinity divisor, local fiber length, arbitrary finite `K`-jets, selected-component Kummer root extraction, or the unsupported 'three raw deck conjugates generate the kernel' shortcut has returned to a controlled dead end.
+A calculation that yields only `sum w_D<=mu-1`, pairwise Bezout, the already-balanced logarithmic infinity divisor, local fiber length, arbitrary finite `K`-jets, selected-component Kummer root extraction, the unsupported 'three raw deck conjugates generate the kernel' shortcut, or another target-only complement example has returned to a controlled dead end.
 
 ## Literature boundary
 
-The classical Chau/Jelonek/Orevkov-type results supply polynomial normalization, common degree ratio and one-place-at-infinity restrictions, but they do not supply the required infinite-cyclic kernel action automatically. Generic nodal/fiber-type unions can have nonabelian complement groups, so generic abelianity is not available. The multiplier-one reduction uses Chau only at its imported scope: coordinate degrees `(2,3)`, the common one-point-at-infinity coefficient, and the existing same-map six-sheet data. The needed terminal relation must use the complete same-map infinity/boundary data, not merely the target curve type.
+The classical Chau/Jelonek/Orevkov-type results supply polynomial normalization, common degree ratio and one-place-at-infinity restrictions, but they do not supply the source generic inertia over `L_inf` or the required infinite-cyclic kernel action automatically. Generic nodal/fiber-type unions can have nonabelian complement groups, so generic abelianity is not available. The multiplier-one reduction uses Chau only at its imported scope: coordinate degrees `(2,3)`, the common one-point-at-infinity coefficient, and the existing same-map six-sheet data. The needed terminal relation must use the resolved source infinity/boundary data of the same polynomial map, not merely the target curve type.
 
 ## Active branches
 
@@ -314,6 +371,6 @@ The four R22 worker refs remain strict ancestors of `main`. The R16 controller h
 
 ## Evidence and proof boundary
 
-Author proofs, hostile rechecks, exact controls, finite computations and literature theorems remain separately labelled. The R25 cyclic-kernel theorem, six-sheet reduction, local Artin filter and multiplier-one infinity collapse are **AUTHOR-PROOF** or **AUTHOR-PROOF-CONDITIONAL** pending independent review. The target-curve and permutation controls are not Keller maps. No repository-wide gate or Lean proof is claimed.
+Author proofs, hostile rechecks, exact controls, finite computations and literature theorems remain separately labelled. The R25 cyclic-kernel theorem, six-sheet reduction, local Artin filter, multiplier-one infinity collapse and three-branch infinity permutation filter are **AUTHOR-PROOF** or **AUTHOR-PROOF-CONDITIONAL** pending independent review. The exact finite permutation checker is a regression/oracle for the stated group-theoretic table; it is not a Keller-map proof. No repository-wide gate or Lean proof is claimed.
 
 Terminal verdict: **OPEN**.
