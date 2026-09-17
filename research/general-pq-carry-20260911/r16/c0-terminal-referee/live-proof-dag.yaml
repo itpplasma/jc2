@@ -1,101 +1,134 @@
 metadata:
-  checkpoint: 15
+  checkpoint: 16
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: 387d3453c83afe9a001f51610177f8728b943557
-  reconciled_main: b0a2a84b425aea1a269a9e94a2414a60df9cf380
+  previous_checkpoint: 9f9f0ba34bd31e0245e363965366ad1e9b75ccc1
+  observed_main: 4e1e5422f00d780429e18deff9b9f50b976da904
+  observed_repeated_face: dc983f8a6ee29c74262cb96423016d841ff404ca
   terminal_verdict: OPEN
   terminal_success: false
-  semantics: 'Assumed RNS data are not an OPEN existence prerequisite. Alternative terminal routes are not cumulative. New author proofs are not independent review.'
+  semantics: 'Alternative routes are not cumulative prerequisites. Rational/formal source changes are not automorphisms. Finite checks are not universal proofs.'
 
-packet:
-  proof: execution-20260917/01-native-moments-and-fibre-torsion.md
-  checker: execution-20260917/verify_native_moments.py
-  library: execution-20260917/native_moments.py
-  evidence: execution-20260917/verification.json
-  review: PENDING
+requested_delta:
+  REQUESTED_R16_R15_ONESHOT_REFS:
+    label: DUPLICATE
+    statement: 'Requested live refs remain absent; integrated mathematical pins are unchanged.'
+  MAIN_4E1E:
+    label: DUPLICATE
+    statement: 'Main clarifies that the monic approximate-root remainder bound is classical and E_(s-1)=0 remains the finite coefficient gap; no new terminal theorem.'
 
-new_results:
+independent_pass:
   C0_WEIGHTED_NATIVE_MOMENTS:
-    label: AUTHOR-PROOF
-    statement: 'Lambda_gamma(h(P)J(P,Q))=0 for every polynomial h,Q and actual normalized fibre place; legal source transport is exact up to a nonzero determinant factor.'
+    label: INDEPENDENT-PASS
+    source: 9f9f0ba34bd31e0245e363965366ad1e9b75ccc1
+    statement: 'Lambda_gamma(h(P)J(P,Q))=0 for every polynomial h,Q at an actual normalized fibre place; legal source transport scales by the inverse constant Jacobian.'
     guard: 'No universal nonzero witness is produced.'
-  C0_MOVING_INPUT_MOMENT_LAW:
-    label: AUTHOR-PROOF
-    depends_on: [C0_WEIGHTED_NATIVE_MOMENTS]
-    statement: 'On a simultaneous normalization stratum, centred moments retain the complete Pdot-cdot integrand; the endpoint vanishes for m>=1 and returns at m=0.'
-    guard: 'No repeated-branch collision crossing or fixed-P induction is inferred.'
-  C0_EXACT_FIBRE_TORSION:
-    label: AUTHOR-PROOF
-    statement: 'For f=P-c, 0 -> ker(delta)/f ker(delta) -> ker(delta_bar) -> M_P[f] -> 0; for a nonsingular primitive pencil the last space is C^(n_c)/C.'
-    guard: 'First torsion only; no exponent bound, coherence or finite generation.'
-  C0_INTEGRAL_FIBRE_PRIMITIVE_DESCENT:
-    label: AUTHOR-PROOF
-    depends_on: [C0_EXACT_FIBRE_TORSION]
-    statement: 'If every P-c is prime, {R rational: J(P,R) polynomial}=C[x,y]+C(P); scalar fibre-remainder division terminates by decreasing denominator degree.'
-    concurrent_prediction: 5f677251c07b499b87a66c1139d180082a07ed33
-    guard: 'No rational primitive is produced. All-integral fibres are not imported into minimal RNS.'
-  C0_FABER_HIGH_CHANNEL_EQUIVALENCE:
-    label: AUTHOR-PROOF
-    statement: 'In the genuine monic frame D=r(u+v), E=s(u+v), the mate remainder Y-degree <=E-g is equivalent to vanishing scalar channels c_m for E-g<m<E.'
-    guard: 'Neither channel vanishing nor total-degree bounds are proved.'
-  C0_D1_NATIVE_TORSION_WITNESS:
-    label: AUTHOR-PROOF
-    depends_on: [C0_WEIGHTED_NATIVE_MOMENTS]
-    statement: 'For P_e=x+x^(e+1)y, Lambda(P_e^(e-1))=1/e and J(P_e,((1+x^e y)^e-1)/e)=P_e^e recover Ann([1])=(P_e^e).'
-    scope: 'Native reconstruction of an existing D1 family, not new universal closure.'
+  C0_MOVING_INPUT_LAW:
+    label: INDEPENDENT-PASS
+    source: 9f9f0ba34bd31e0245e363965366ad1e9b75ccc1
+    statement: 'Differentiation of centred moments retains the Pdot-cdot integrand; at m=0 the moving endpoint returns.'
+  C0_FIBRE_TORSION:
+    label: INDEPENDENT-PASS
+    source: 9f9f0ba34bd31e0245e363965366ad1e9b75ccc1
+    statement: '0 -> ker(delta)/f ker(delta) -> ker(delta_bar) -> M_P[f] -> 0; for a Keller fibre with n components, first torsion is C^n/C.'
+    guard: 'No higher torsion exponent, coherence or finite generation.'
+  INTEGRAL_FIBRE_PRIMITIVE_DESCENT:
+    label: INDEPENDENT-PASS
+    sources:
+      - 9f9f0ba34bd31e0245e363965366ad1e9b75ccc1
+      - dc983f8a6ee29c74262cb96423016d841ff404ca
+    statement: 'If every P-c is irreducible, {R in C(x,y): J(P,R) polynomial}=C[x,y]+C(P), hence rational exactness on polynomial right-hand sides descends to polynomial exactness.'
+    guard: 'No rational primitive is produced; Kaliman-to-minimal-RNS compatibility is absent.'
+  C0_FABER_HIGH_CHANNEL:
+    label: INDEPENDENT-PASS
+    source: 9f9f0ba34bd31e0245e363965366ad1e9b75ccc1
+    statement: 'In the legal monic frame, deg_Y(Q-beta D_g^s)<=E-g iff scalar Faber channels c_m vanish for E-g<m<E.'
+    guard: 'Channel vanishing and total-degree descent are open.'
+  RF_NATIVE_STAIRCASE:
+    label: INDEPENDENT-PASS
+    source: dc983f8a6ee29c74262cb96423016d841ff404ca
+    statement: 'a^(r-i)|p_i for 1<=i<r and a^(s-j)|q_j for 1<=j<s for constant-Jacobian common-power edges with gcd(r,s)=1.'
+  RF_COUPLED_H2_CLASS:
+    label: INDEPENDENT-PASS
+    source: dc983f8a6ee29c74262cb96423016d841ff404ca
+    statement: 'h_2 polynomial iff c_2-(r-1)b_1^2/(2r) vanishes modulo the full polynomial a.'
+    guard: 'Separate staircase divisibility does not imply the congruence.'
 
 controls:
+  RF_PREFIX_H2:
+    label: NEGATIVE-CONTROL
+    source: dc983f8a6ee29c74262cb96423016d841ff404ca
+    statement: 'A (2,3;2,3) polynomial prefix has all x-Jacobian rows through su zero yet J=189*x^2/128 later and h_2=3/(4y); not Keller.'
   C0_RESIDUE_COMPLETENESS:
     label: NEGATIVE-CONTROL
-    statement: 'x^2+y^3 has integral fibres and all place residues zero but [1]!=0 by critical evaluation; it is not a Keller component.'
-  C0_APPROXIMATE_ROOT_TOTAL_DEGREE:
+    statement: 'x^2+y^3 has integral fibres and zero place-residue witnesses but a nonzero module class detected at its affine critical point; not Keller.'
+  C0_PROJECTION_VS_TOTAL_DEGREE:
     label: NEGATIVE-CONTROL
-    statement: 'The actual Keller pair ((x+y^2)^3+y,x+y^2) separates projection remainder degree from total remainder degree.'
-  C0_INITIAL_D1_NUMERATOR:
-    label: INVALID
-    statement: 'The extra-denominator preregistration failed at e=1 and was corrected before acceptance; the failure is preserved.'
-
-inherited_reviewed_scope:
-  checkpoint_13: 09dcc70e983fb167fe07fa1a8fafcea75458cf8d
-  checkpoint_14: 387d3453c83afe9a001f51610177f8728b943557
-  preserved_files: checkpoint-14-preserved/
-  R19_MONIC_APPROXIMATE_ROOT: {label: INDEPENDENT-PASS, guard: "Coefficient ring contains 1/r; characteristic zero alone is insufficient."}
-  R19_RNS_TWO_INFINITY_POINTS: {label: INDEPENDENT-PASS}
-  R19_GCD_FILTER: {label: CONDITIONAL, guard: "Earlier review boundary of imported Theorem 3.6 retained."}
-  U5_STRUCTURAL_REDUCTION: {label: INDEPENDENT-PASS}
-  R17_ALL_ROW_HALF_DIVISIBILITY: {label: INDEPENDENT-PASS}
-  R17_SHARED_SIGNED_FACE: {label: INDEPENDENT-PASS}
-  R17_NORMAL_COFACTOR_RIGIDITY: {label: INDEPENDENT-PASS}
-  R17_CONDUCTOR_IDENTITIES: {label: INDEPENDENT-PASS}
-  RNS_SLOPE_ONE_SECTOR: {label: INDEPENDENT-PASS}
-  C0_LIOUVILLE_RESIDUE_INVARIANCE: {label: INDEPENDENT-PASS}
-  guard: 'All scopes and controls in checkpoints 10-14 retained, not expanded.'
+    statement: 'The Keller automorphism ((x+y^2)^3+y,x+y^2) separates monic-variable remainder degree from total degree.'
+  RF_TORSION_ISOMORPHISM_PREDICTION:
+    label: OPEN
+    source: dc983f8a6ee29c74262cb96423016d841ff404ca
+    statement: 'The proposed identification of all rational-primitive obstruction with C[P]-torsion is preregistered only.'
 
 terminal_frontier:
-  RNS_NATIVE_WITNESS_PRODUCER:
+  RNS_COUPLED_STAIRCASE:
     label: OPEN
-    statement: 'For every remaining native RNS input, construct a nonzero exact witness against sum c_m J(P_hat,Phi_m)=kappa or a literal solution.'
+    statement: 'Need to kill the h_2 mod-a class and propagate native divisibility through all coupled rows, or construct an exact survivor.'
+  FABER_CHANNEL_VANISHING:
+    label: OPEN
+  UNIVERSAL_NATIVE_OR_RELATIVE_DERHAM_WITNESS:
+    label: OPEN
   KALIMAN_RNS_COMPATIBILITY:
     label: OPEN
-    statement: 'All-integral fibres and degree-minimal RNS cannot currently be assumed on the same representative.'
-  REPEATED_BLOCK_NATIVE_TRANSPORT: {label: OPEN}
-  CONDUCTOR_UNIT: {label: OPEN}
-  G1_UNIVERSAL_FE: {label: OPEN}
-  D1_GLOBAL_STABILITY: {label: OPEN}
-  D1_ZERO_DIFFERENT: {label: OPEN}
-  P3_IMPOSSIBILITY: {label: OPEN}
-  P3_EXHAUSTION: {label: OPEN}
-  U4_POSITIVE_END_JD: {label: OPEN}
-  HC3_RESIDUAL_PRODUCER: {label: OPEN}
-  X3_ACTUAL_PAIR: {label: OPEN}
+  CONDUCTOR_UNIT:
+    label: OPEN
+  G1_UNIVERSAL_FE:
+    label: OPEN
+  D1_GLOBAL_STABILITY:
+    label: OPEN
+  D1_ZERO_DIFFERENT:
+    label: OPEN
+  P3_IMPOSSIBILITY:
+    label: OPEN
+  P3_EXHAUSTION:
+    label: OPEN
+  U4_POSITIVE_END_JD:
+    label: OPEN
+  HC3_RESIDUAL_PRODUCER:
+    label: OPEN
+  X3_ACTUAL_PAIR:
+    label: OPEN
+
+compositions:
+  U3_U4_TERMINAL:
+    label: OPEN
+    blocker: 'No universal positive-end JD/RNS exclusion or terminating legal move.'
+  G1_P1:
+    label: OPEN
+    blocker: 'Integral-fibre primitive descent is not universal finite-end unramifiedness.'
+  D1_ZERO_DIFFERENT_ROUTE:
+    label: OPEN
+    blocker: 'First fibre torsion is exact; global stable normalization/unit different remains absent.'
+  P3_P2:
+    label: OPEN
+    guard: 'P2 selected finite-image and c_E>=2 premises mandatory.'
+  HC3_U4:
+    label: OPEN
+    blocker: 'Composite/two-root regimes remain; JD is output, not premise.'
+  X3_X2:
+    label: OPEN
+    blocker: 'No actual bracket-one pair.'
 
 verification:
-  label: EXACT-COMPUTATION
-  assertions: 226
-  result: PASS
+  independent_checks:
+    - 'generic polynomial primitive identity: exact zero residual'
+    - 'D1 q_e identity: e=1..6 exact'
+    - 'RF prefix control: J=189*x^2/128 exact'
+    - 'steep moment integral: -7 exact'
+    - 'Keller projection-vs-total-degree control: J=-1, Y-degree 2, total degree 4'
+  producer_suites_wholesale: NOT_RUN
   full_repository_gate: NOT_RUN
-  independent_mathematical_review: NOT_RUN
   lean_build: NOT_RUN
   terminal_word: OPEN
+# OPEN
