@@ -1,18 +1,19 @@
 metadata:
-  version: r23-terminal-synthesis-20260917
+  version: r23-preparameter-frontier-20260917
   supplements: docs/proof-graph.yaml
   rule: review_scope_overrides_older_frontier_prose
   repository_status: OPEN
   terminal_success: false
   review: research/r23-frontier/00-branch-ingest-review.md
   synthesis: research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+  preparameter: research/r23-frontier/02-preparameter-nonsplitting.md
   full_gate: NOT_RUN
-  primary_frontier: R23_FIRST_INHOMOGENEOUS_ROW_AFTER_P1_ZERO
+  primary_frontier: R23_GLOBAL_COMMON_ROOT_PREFIX
 
 nodes:
 - id: R23_ALL_LIVE_BRANCH_RECONCILIATION
   status: INDEPENDENT-PASS
-  statement: All five live worker heads were audited and every worker head is contained in main; sustained unique mathematical deltas were integrated without stale PLAN replacement.
+  statement: All five live worker heads were audited and are contained in main; sustained unique mathematical deltas were integrated without stale PLAN replacement.
   boundary: Branch enumeration is a pinned observation; future remote advances require a new audit.
 
 - id: R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
@@ -51,7 +52,7 @@ nodes:
   status: AUTHOR-PROOF
   depends_on: [R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED]
   statement: For a scalar Faber/native-rectangle combination, if s*max(u,v)<=m<=s*(u+v) and h=(u+v)/gcd(u,v) does not divide m, then the actual Faber coefficient c_m vanishes.
-  result: This is genuine coordinatewise elimination, but only in the high-degree band where higher integral modes have no outside-support forcing.
+  result: Genuine coordinatewise elimination only in the high-degree band where higher integral modes have no outside-support forcing.
   boundary: Below the band the full inhomogeneous triangular support equation must be retained.
   files:
   - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
@@ -73,6 +74,27 @@ nodes:
   files:
   - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
 
+- id: R23_LOW_ROWS_COMMON_ROOT_PREFIX
+  status: AUTHOR-PROOF
+  depends_on: [R23_SIMPLE_CLUSTER_P1_DIVISIBILITY]
+  statement: In the primitive-(1,2), even-u sector where p1=0, the exact recurrence forces q1=0 and q2=(s/r) beta C^(s-r)p2. If locally p2=C^(r-1)h, the nonlinear row-4 forcing has the exact particular solution D4=beta*s*(s-r)/(2r) C^(s-2)h^2, with D4=rq4-s beta C^(s-r)p4.
+  result: Rows 1,2,4 reconstruct the low binomial expansion of a common approximate root; raw row 4 does not force p2=0.
+  boundary: Homogeneous resonances may occur when delta divides the row index. This is local row algebra, not a global polynomial approximate-root theorem.
+  checker: research/r23-frontier/check_preparameter_prefix.py
+  evidence: research/r23-frontier/preparameter-verification.json
+  files:
+  - research/r23-frontier/02-preparameter-nonsplitting.md
+
+- id: R23_PREPARAMETER_NONSPLITTING
+  status: AUTHOR-PROOF
+  depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE]
+  statement: For mu=1 in the primitive-(1,2) chart, a genuine source-cluster split at root order nu<delta=2v-u would be governed by a characteristic polynomial over C, hence factor the degree-r source cluster over C(p)((t)) into proper subclusters. A target limit in such a subcluster would have field degree <r, contradicting the reviewed degree-r target orbit. Thus all r index-one roots share a common complex prefix through order delta-1.
+  result: z_i(t,p)=z_*(t)+O(t^delta) for i=1,...,r, with coefficients of z_* through t^(delta-1) in C.
+  boundary: Local Newton-Hensel/field-degree statement. The toric recentering is not yet a legal polynomial source move and repeated roots are not covered.
+  literature: Chau arXiv:0710.5212 contains associated Newton-Puiseux sequence machinery; no novelty claim is made for the general sequence mechanism.
+  files:
+  - research/r23-frontier/02-preparameter-nonsplitting.md
+
 - id: R23_TARGET_ELIMINANT_POLYNOMIALITY
   status: CONDITIONAL-REVIEWED-CANDIDATE
   depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE]
@@ -80,26 +102,36 @@ nodes:
   result: These bounds are compatible with the Kummer polynomial T^r-beta^r p^s and therefore do not close target monodromy.
   boundary: Consumer only; target-polynomiality by itself is no longer a producer target.
 
+- id: R23_GLOBAL_COMMON_ROOT_PREFIX
+  status: OPEN
+  depends_on:
+  - R23_PREPARAMETER_NONSPLITTING
+  - R23_LOW_ROWS_COMMON_ROOT_PREFIX
+  - R23_FABER_HIGH_DEGREE_VANISHING_BAND
+  statement: Globalize the local common prefix through root order delta-1 using literal native RNS support, without mistaking the toric recentering for a legal polynomial source automorphism.
+  success_condition: Produce original-ring divisibility/support data strong enough to define a globally controlled approximate root, a strict target-field reduction, or a legal decreasing polynomial move.
+  first_unsupported_implication: Local common branch coefficients do not automatically assemble into a polynomial coordinate change or an original-ring approximate root.
+
+- id: R23_TERMINAL_NEWTON_TRANSVERSE
+  status: OPEN
+  depends_on:
+  - R23_GLOBAL_COMMON_ROOT_PREFIX
+  - R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
+  statement: At z=z_*(t)+t^delta W derive the terminal normalization P=A(W)+O(t), Q=B(W)+O(t), deg A=r, deg B=s, C(A,B)=C(W), and exploit J_(t,W)(P,Q)=kappa*t^(delta-2)/z together with native support.
+  success_condition: Obtain more than immersion: force a target-degree drop, exclude the remaining self-intersecting normalization, give a legal polynomial descent, or produce an exact polynomial Keller survivor.
+  warning: A bare Bezout relation or gcd(A',B')=1 only rules out cusp-type normalization and is not terminal.
+  files:
+  - research/r23-frontier/02-preparameter-nonsplitting.md
+
 - id: R23_TARGET_MONODROMY_POLYNOMIAL_EXCLUSION
   status: OPEN
   depends_on:
   - R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
-  - R23_SIMPLE_CLUSTER_P1_DIVISIBILITY
+  - R23_GLOBAL_COMMON_ROOT_PREFIX
+  - R23_TERMINAL_NEWTON_TRANSVERSE
   - R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED
   statement: Exclude the degree-r target orbit using simultaneous original-plane polynomiality and the nonzero Keller equations, or realize an exact polynomial counterexample.
-  first_unsupported_implication: Native polynomial support plus scalar-Faber equations plus first-row divisibility plus J(P,Q)=kappa!=0 does not yet imply a smaller target field or a legal decreasing polynomial move.
-
-- id: R23_FIRST_INHOMOGENEOUS_ROW_AFTER_P1_ZERO
-  status: OPEN
-  depends_on:
-  - R23_SIMPLE_CLUSTER_P1_DIVISIBILITY
-  - R23_FABER_HIGH_DEGREE_VANISHING_BAND
-  - R23_TARGET_MONODROMY_POLYNOMIAL_EXCLUSION
-  statement: In the maximal-span squarefree primitive-(1,2), even-u, mu=1 sector where p1=0, compute the first genuinely inhomogeneous coupled RNS row together with the scalar/native-support system.
-  success_condition: Force a new root-divisibility gain, kill a branch-distinguishing mode using Keller equations, reduce target field degree, produce a legal decreasing polynomial move, or construct an exact polynomial survivor.
-  stop_condition: If the row reproduces only half-divisibility, associated-graded support, or an equivalent necessary identity with no survivor shrinkage, do not continue accumulating rows.
-  files:
-  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+  first_unsupported_implication: Native polynomial support plus local common-prefix data plus J(P,Q)=kappa!=0 does not yet imply a smaller target field or a legal decreasing polynomial move.
 
 blocked_inferences:
 - The original transverse Liouville formula may not be applied on p1(alpha)=0 without the cluster-trace repair.
@@ -108,5 +140,7 @@ blocked_inferences:
 - The exact support-only Faber countercontrol shows that lower homogeneous pieces of higher modes can force a nonzero forbidden low coefficient.
 - Polynomiality and degree bounds for the target eliminant do not exclude the Kummer orbit.
 - First-row divisibility, including p1=0 in the strongest squarefree even-u sector, does not by itself collapse the target orbit.
+- Raw row 4 after p1=0 is not an obstruction: its nonlinear forcing has an exact common-root particular solution.
+- Local toric common-prefix recentering is not automatically a legal polynomial source automorphism.
 - Finite target limits, source index one, and Chau divisibility do not exclude target monodromy.
 - A zero-Jacobian simultaneous-polynomial common-power control and nonpolynomial rational Keller Kummer controls must both be survived by any terminal mechanism.
