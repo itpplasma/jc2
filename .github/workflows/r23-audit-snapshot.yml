@@ -1,0 +1,30 @@
+name: R23 private audit snapshot
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/r23-audit-snapshot.yml]
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch and record all live remote branches
+        run: |
+          git fetch origin --prune --tags '+refs/heads/*:refs/remotes/origin/*'
+          git fetch --all --prune
+          git for-each-ref --format='%(refname) %(objectname)' refs/remotes/origin > "$RUNNER_TEMP/r23-remote-heads.txt"
+          git bundle create "$RUNNER_TEMP/jc2-r23.bundle" --all
+          git bundle verify "$RUNNER_TEMP/jc2-r23.bundle"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r23-private-git-snapshot
+          path: |
+            ${{ runner.temp }}/jc2-r23.bundle
+            ${{ runner.temp }}/r23-remote-heads.txt
+          retention-days: 1
+          if-no-files-found: error
