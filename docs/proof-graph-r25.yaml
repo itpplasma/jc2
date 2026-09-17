@@ -1,39 +1,46 @@
 metadata:
-  version: r25-target-annihilator-20260917
+  version: r25-flat-equalizer-20260917
   repository_status: OPEN
   terminal_success: false
   inherited_graph: docs/proof-graph-r24.yaml
-  primary_frontier: R25_TARGET_ANNIHILATOR_FOR_HPLUS
+  primary_frontier: R25_HPLUS_EQUALIZER_IDEAL
   secondary_frontier: R25_COLLISION_DIVIDED_DIFFERENCE
   full_gate: NOT_RUN
-  strategy_note: The raw first native boundary is generically saturated; the active problem is target-field descent of the R24 approximate root.
+  strategy_note: Raw native row 6 is generically saturated; Keller flatness also removes the target-denominator subproblem. The live question is exact doubled-source ideal membership of Delta_H+.
 
 nodes:
 - id: R25_RAW_TERMINAL_ORIGIN_REALIZABLE
   status: EXACT-NATIVE-CONTROL
   statement: In the smallest terminal sector, the raw displacement c in A0=(W-c)^2 and B0=beta(W-c)^3+b(W-c) is realized by the literal polynomial family Z=y^2(x^2y-1)-c, P0=Z^2+x^3/3, Q0=beta Z^3+bZ+(beta/2)x^3Z.
   result: J(P0,Q0)=x^2y(3x^2y-2)(b+beta*x^3/2); the family is not Keller but preserves the exact terminal leading pair and endpoint jet needed as a negative control.
-  files:
-  - research/r25-terminal-algebraization/02-raw-shift-saturation-and-pivot.md
+  files: [research/r25-terminal-algebraization/02-raw-shift-saturation-and-pivot.md]
 
 - id: R25_FIRST_NATIVE_COKERNEL_GENERIC_SATURATION
   status: NEGATIVE-CONTROL
   depends_on: [R25_RAW_TERMINAL_ORIGIN_REALIZABLE]
-  statement: For V6P=span(W,W^2), V6Q=span(1,W,W^2,W^3), the raw operator T6c(u,v)=u(3 beta(W-c)^2+b)-2(W-c)v is onto C[W]_{<=4} for c!=0; in particular 1 has an explicit preimage with native polynomial witnesses.
-  result: Literal polynomial corrections kill the former centered constant obstruction through the complete first boundary. The row-wise first-cokernel lane is not a universal contradiction producer.
+  statement: For V6P=span(W,W^2), V6Q=span(1,W,W^2,W^3), the raw operator T6c is onto C[W]_{<=4} for c!=0, with an explicit constant preimage and literal native polynomial witnesses.
+  result: Original-polynomial corrections kill the former centered constant obstruction through the complete first boundary. The row-wise first-cokernel lane is not a universal contradiction producer.
   boundary: This does not solve later Keller rows and does not construct a counterexample.
   checker: research/r25-terminal-algebraization/check_raw_shift_saturation.py
   files:
   - research/r25-terminal-algebraization/01-first-native-cokernel.md
   - research/r25-terminal-algebraization/02-raw-shift-saturation-and-pivot.md
 
-- id: R25_WANG_FIELD_INTERSECTION
+- id: R25_KELLER_FLATNESS
   status: LITERATURE-PROVED
-  statement: For a characteristic-zero polynomial Keller map, with S=C[x,y] and R=C[P,Q], one has S intersect C(P,Q)=R.
-  source: Miyanishi-Robbiano-Wang, Proc. AMS 109 (1990), 327-330, DOI 10.1090/S0002-9939-1990-1021901-3; the paper cites Wang, J. Algebra 65 (1980), 453-494, pp. 479-481.
-  boundary: This theorem upgrades field membership to target-ring membership; it does not prove that the R24 approximate root belongs to the target field.
+  statement: Under the Jacobian hypothesis B=C[x,y] is flat over A=C[P,Q].
+  source: Miyanishi-Robbiano-Wang, Proc. AMS 109 (1990), 327-330, DOI 10.1090/S0002-9939-1990-1021901-3.
+  result: B tensor_A B is A-flat and hence A-torsion-free.
   files:
   - research/r25-terminal-algebraization/03-wang-field-intersection.md
+  - research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md
+
+- id: R25_WANG_FIELD_INTERSECTION
+  status: LITERATURE-PROVED
+  statement: For a characteristic-zero polynomial Keller map, C[x,y] intersect C(P,Q)=C[P,Q].
+  source: Miyanishi-Robbiano-Wang, Proc. AMS 109 (1990), 327-330; the paper cites Wang, J. Algebra 65 (1980), 453-494, pp. 479-481.
+  boundary: It does not itself put the R24 approximate root in the target field.
+  files: [research/r25-terminal-algebraization/03-wang-field-intersection.md]
 
 - id: R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
   status: AUTHOR-PROOF
@@ -43,63 +50,61 @@ nodes:
 
 - id: R25_FIELD_DESCENT_ANNIHILATOR_CRITERION
   status: PROVED-ALGEBRAIC-REDUCTION
-  statement: For A=C[P,Q], B=C[x,y], L=Frac(A), K=Frac(B), I=(P1-P2,Q1-Q2) in the doubled source, and any h in B, h lies in L iff there exists 0!=a in A with a(P1,Q1)(h1-h2) in I; equivalently Ann_A([Delta_h] in (B tensor_A B)) is nonzero.
-  proof: Localizing at A\{0} identifies the doubled source with K tensor_L K, and faithful-flat descent gives L as the equalizer of K => K tensor_L K.
-  result: Target-field membership is a finite polynomial certificate problem, not a qualitative generic-fibre slogan.
-  files:
-  - research/r25-terminal-algebraization/04-field-descent-certificate.md
+  statement: For I=(P1-P2,Q1-Q2) and h in B, h in C(P,Q) iff some nonzero target a(P,Q) kills Delta_h modulo I.
+  files: [research/r25-terminal-algebraization/04-field-descent-certificate.md]
+
+- id: R25_TARGET_ANNIHILATOR_COLLAPSE
+  status: PROVED
+  depends_on:
+  - R25_FIELD_DESCENT_ANNIHILATOR_CRITERION
+  - R25_KELLER_FLATNESS
+  statement: Because B tensor_A B is A-torsion-free, a nonzero target multiplier can kill Delta_h modulo I only when Delta_h already lies in I. Thus the target-annihilator subproblem is completely redundant.
+  result: For polynomial h under the Keller hypothesis, h in C(P,Q), h in C[P,Q], and Delta_h in I are equivalent, using Wang for field-to-ring upgrade.
+  files: [research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md]
 
 - id: R25_UNIVERSAL_SOURCE_SEPARATOR
   status: PROVED-CONTROL
-  statement: Sequential divided differences give a determinant D with D(x1-x2), D(y1-y2) in I and D|diagonal=kappa. Hence D Delta_h lies in I for every polynomial h.
-  boundary: D is source-pair dependent and generally not in A, so this does not prove target-field descent. The missing step is precisely source-annihilator to target-annihilator descent.
-  files:
-  - research/r25-terminal-algebraization/04-field-descent-certificate.md
+  statement: Sequential divided differences give a source-pair determinant D with D(x1-x2),D(y1-y2) in I and D|diagonal=kappa, hence D Delta_h in I for every polynomial h.
+  boundary: D is source-pair dependent, not an element of A; flatness does not cancel it. This automatic separator cannot replace exact ideal membership of Delta_H+.
+  files: [research/r25-terminal-algebraization/04-field-descent-certificate.md]
 
-- id: R25_TARGET_ANNIHILATOR_FOR_HPLUS
+- id: R25_HPLUS_EQUALIZER_IDEAL
   status: OPEN
   depends_on:
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
-  - R25_FIELD_DESCENT_ANNIHILATOR_CRITERION
-  statement: Prove or falsify that Ann_A([Delta_H+]) is nonzero on the doubled source.
-  success_condition: Produce a finite identity a(P1,Q1)(H+1-H+2)=G(P1-P2)+K(Q1-Q2) with 0!=a in C[P,Q]. This proves H_+ in C(P,Q); Wang then gives H_+ in C[P,Q].
-  falsification_condition: Prove the target annihilator is zero in a surviving RNS stratum, yielding a genuine nonzero generic collision observable.
-  warnings:
-  - The universal source-dependent determinant D is not an admissible target denominator.
-  - Approximate-root status and integrality do not imply nonzero target annihilator.
-  - Conductor specialization cannot substitute for the missing annihilator.
-  files:
-  - research/r25-terminal-algebraization/04-field-descent-certificate.md
+  - R25_TARGET_ANNIHILATOR_COLLAPSE
+  statement: Decide whether H+1-H+2 belongs to I=(P1-P2,Q1-Q2) in C[x1,y1,x2,y2].
+  success_condition: Construct polynomials G,K with H+1-H+2=G(P1-P2)+K(Q1-Q2). This proves H_+ in C[P,Q] exactly.
+  falsification_condition: Prove nonmembership in a universal surviving RNS stratum, which simultaneously proves H_+ notin C(P,Q) and supplies a nonzero generic collision observable.
+  files: [research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md]
 
 - id: R25_LEGAL_APPROXIMATE_ROOT_DESCENT
   status: CONDITIONAL
   depends_on:
-  - R25_TARGET_ANNIHILATOR_FOR_HPLUS
-  - R25_WANG_FIELD_INTERSECTION
-  statement: If a nonzero target annihilator exists, then H_+ lies in C[P,Q]. Determine whether writing H_+=Theta(P,Q) makes the lower-degree residual P-H_+^r into a strict degree/field descent.
-  boundary: Target-ring membership alone is not yet a proof of JC2; the actual decreasing invariant must still be exhibited.
+  - R25_HPLUS_EQUALIZER_IDEAL
+  statement: If exact equalizer membership holds, write H_+=Theta(P,Q) and determine whether the lower-degree residual P-H_+^r gives a strict minimal-degree/target-field descent.
+  boundary: Target-ring membership alone is not yet JC2; an actual decreasing invariant is still required.
 
 - id: R25_COLLISION_DIVIDED_DIFFERENCE
   status: OPEN
-  depends_on:
-  - R25_TARGET_ANNIHILATOR_FOR_HPLUS
-  statement: If no target annihilator exists, retain the nonzero generic class Delta_H+ on the off-diagonal fibre product as a concrete collision observable and feed it into the existing conductor/companion programme.
+  depends_on: [R25_HPLUS_EQUALIZER_IDEAL]
+  statement: If exact equalizer membership fails, retain Delta_H+ on the off-diagonal doubled source as a concrete collision observable and feed its valuations/support into the existing conductor/companion programme.
   files:
   - docs/conductor-companion-intersection.md
-  - research/r25-terminal-algebraization/04-field-descent-certificate.md
+  - research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md
 
 blocked_inferences:
-- A centered terminal-coordinate cokernel is not native-invariant unless the induced native spaces are transported.
+- Centered terminal-coordinate cokernels are not native invariants unless native spaces are transported.
 - Generic raw c!=0 destroys the first centered constant cokernel by literal original-polynomial directions.
-- A polynomial approximate root is not automatically a coordinate, a target polynomial, or a target rational function.
-- C[x,y] intersect C(P,Q)=C[P,Q] can only be consumed after target-field membership is proved.
-- A source-dependent divided-difference annihilator is not a target denominator.
-- Conductor ideals or specializations do not prove target membership without a nonzero target annihilator or equivalent bridge.
-- Generic-fibre collision data must come from the actual polynomial Keller extension, not from rational/formal controls.
+- A polynomial approximate root is not automatically a coordinate or target polynomial.
+- Do not search for target torsion/annihilators: Keller flatness makes B tensor_A B target-torsion-free.
+- The universal source-dependent divided-difference determinant D is not a target coefficient and cannot be canceled by flatness.
+- Conductor specialization does not prove equalizer membership without a concrete bridge.
+- Generic-fibre collision data must come from the actual polynomial Keller extension, not rational/formal controls.
 
 ranked_next_work:
-- Expand the explicit R24 Delta_H+ in the doubled RNS coordinates and reduce it modulo (P1-P2,Q1-Q2).
-- Compute the cyclic A-module generated by [Delta_H+] and attack its A-annihilator using resultants/norms plus the R24 support bounds.
-- If the annihilator is nonzero, invoke Wang immediately and test whether H_+=Theta(P,Q) forces strict degree reduction of P-H_+^r.
-- If the annihilator is zero, retain the exact collision class and feed it into the existing conductor/companion intersection packet; do not restart generic conductor theory.
-- Keep exact counterexample construction symmetric: any surviving global collision configuration should be solved constructively as well as obstructively.
+- Expand the explicit R24 Delta_H+ in doubled RNS coordinates and reduce it directly modulo (P1-P2,Q1-Q2), without target saturation.
+- Seek an exact identity Delta_H+=G Delta_P+K Delta_Q using native support/valuation bounds; or prove an unavoidable remainder on a surviving off-diagonal component.
+- If membership holds, invoke Wang immediately and test strict degree descent of P-H_+^r.
+- If membership fails, feed the exact nonzero collision class into the existing conductor/companion packet; do not restart generic conductor theory.
+- Keep exact counterexample construction symmetric at every surviving collision system.
