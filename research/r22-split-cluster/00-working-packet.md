@@ -120,4 +120,3 @@ the original support inequalities.
 4. Determine the field of each finite limit. If graph production fails, stop
    at that first gap and record the exact obstruction instead of declaring
    `R20_HGEN_GAP` closed.
-

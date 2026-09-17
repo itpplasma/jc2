@@ -482,7 +482,7 @@ R20_ZERO_ROOT_FACE_GAP:
   date: '2026-09-17'
   expect: 'PASS: 117 independently generated signed faces'
   files:
-    research/general-pq-carry-20260911/chris-wave-independent-reviews-20260913.md: 30eb3b92f187e7a4e79401339675388477fc421283978782764d71268189b778
+    research/general-pq-carry-20260911/chris-wave-independent-reviews-20260913.md: a687ab8d43325022dc486713ce78d09e8e4cdde773df2736c0f99dbe28d678e7
     research/r21-zero-root-face/00-working-packet.md: 494805e287fd89f2884621dc5a79168b05232f645c343ecbe9c5a156758cd24a
     research/r21-zero-root-face/01-zero-root-exclusion.md: 76eb43a8540d5975e2386357ab38bd1a8a53b0728a212306f892b9f9f4112486
     research/r21-zero-root-face/check_zero_root.py: cd9307aad20f6865c43129541d3d6d47c9fbae8b3628496f70bc0c8707261f97
@@ -491,7 +491,7 @@ R20_ZERO_ROOT_FACE_GAP:
     research/r21-zero-root-face/results/oracle.json: 455463e929d30c5936d250409fa8d10397266ace3dc6d325f0862d75689c748e
   provenance: gate-run
   result: PASS
-  seconds: 1.31
+  seconds: 1.36
 R21_FABER_SUBSUMES_CARRY:
   cap_seconds: 600
   command:
@@ -528,7 +528,8 @@ R22_SPLIT_CLUSTER_FINITE_LIMIT:
   date: '2026-09-17'
   expect: 'PASS: 79/79 oracle checks passed'
   files:
-    research/r22-split-cluster/00-working-packet.md: e1770d361bc846c8857655d1d7143c7fbbfa453fd69178652baea004bd1ace90
+    research/general-pq-carry-20260911/chris-wave-independent-reviews-20260913.md: a687ab8d43325022dc486713ce78d09e8e4cdde773df2736c0f99dbe28d678e7
+    research/r22-split-cluster/00-working-packet.md: dffccce510cb0e2c8f5e3520e5d88e96267d214f6e062641a90ef1e21a2e9541
     research/r22-split-cluster/01-branchwise-finite-limit.md: 56efa35bc67b955eed4e05a09819e21bf5bc175ab2648ce1fa974c7cf2ac23b6
     research/r22-split-cluster/02-target-monodromy-obstruction.md: 71062a253419200563bea4def3c4aac0d1c8ec7ad9d1a668f09bed4258b64c4c
     research/r22-split-cluster/check_split_cluster.py: f524f705a76606dacedc19de8a3d8eb0d87e051f42cfe63bc571cd03a161614c
@@ -537,4 +538,4 @@ R22_SPLIT_CLUSTER_FINITE_LIMIT:
     research/r22-split-cluster/verification.json: a196160d5f21e4c9d70a55040be4f55aa4a7c238f739cf2975b1d11fde091851
   provenance: gate-run
   result: PASS
-  seconds: 3.07
+  seconds: 3.16

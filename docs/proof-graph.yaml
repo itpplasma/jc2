@@ -658,11 +658,12 @@ nodes:
   checker: research/r20-dicritical/check_dicritical.py
 
 - id: R22_SPLIT_CLUSTER_FINITE_LIMIT
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS
   depends_on: [R20_DICRITICAL_RAMIFIED]
   statement: "For every normalized Puiseux subbranch tau=sigma^e of a split cluster above a nonzero root alpha of C of multiplicity mu, put delta=Bd-n=r(Bv-Au) and q=ord_tau(partial X/partial p). Then ord_sigma(dQ/dsigma)=e(q+A-B)-1. The full Newton polar, including all inter-branch contacts, gives q>=delta/(r mu)>B-A; hence Q has a finite limit on every subbranch, without total ramification."
   result: "The pole-order half of the split-cluster gap is closed at author-proof scope. The recorded quadratic split has q=1 and derivative order zero on both index-one branches; hierarchical splittings and both A<B and A>=B are included. Exact checker: 4741/4741; independent contact-tree oracle: 79/79."
-  boundary: "Finiteness does not put the limit in C(p). A target-limit orbit has degree ell=m r with 1<=m<=mu by Chau, and exact rational Kummer controls realize ell=r. No graph component or unrestricted repeated-face exclusion follows. Independent mathematical review is still required."
+  review: "Controller review reconstructed the chart identity, contact-product inequality, strict RNS bound and target-degree distinction; the exact checker and independent contact-tree oracle were rerun. Recorded in chris-wave-independent-reviews-20260913.md on 17 September."
+  boundary: "Finiteness does not put the limit in C(p). A target-limit orbit has degree ell=m r with 1<=m<=mu by Chau, and exact rational Kummer controls realize ell=r. No graph component or unrestricted repeated-face exclusion follows."
   files:
   - research/r22-split-cluster/00-working-packet.md
   - research/r22-split-cluster/01-branchwise-finite-limit.md
@@ -671,6 +672,7 @@ nodes:
   - research/r22-split-cluster/oracle_split_cluster.py
   - research/r22-split-cluster/verification.json
   - research/r22-split-cluster/oracle.json
+  - research/general-pq-carry-20260911/chris-wave-independent-reviews-20260913.md
   checker: research/r22-split-cluster/check_split_cluster.py
 
 - id: R20_HGEN_GAP
