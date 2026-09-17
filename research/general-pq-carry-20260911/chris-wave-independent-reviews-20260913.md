@@ -1014,3 +1014,28 @@ lemma. The replacement SymPy regression (70 sparse families, 50 omitted
 coefficient strata) and independent stdlib convolution oracle (117 families,
 96 zero strata) both pass. This closes only `R20_ZERO_ROOT_FACE_GAP`;
 split Puiseux clusters remain OPEN under `R20_HGEN_GAP`.
+
+## R22 split-cluster branchwise finite-limit theorem
+
+17 September 2026. Author: Sol worker on
+`worker/r22-split-cluster-sol-20260917`, commit `c209b794`. Reviewer:
+controller, with independent reconstruction from the chart definitions and
+the contact product. Verdict: **INDEPENDENT-PASS** for branchwise finiteness;
+the target-monodromy closure remains OPEN.
+
+On each normalized subbranch `tau=sigma^e`, implicit differentiation of the
+literal parameter term gives
+`ord_sigma(dQ/dsigma)=e(q+A-B)-1`, where
+`q=ord_tau(partial X/partial p)`. Comparing a generic `p` branch with the
+`k=r*mu` generic `p'` roots makes the sum of contact orders equal `delta` and
+each contact at most `q`, hence `q>=delta/k`. The exact RNS inequalities
+`mu<=u<v` then give `delta/k=(Bv-Au)/mu>B-A`, so the derivative has
+nonnegative order and every subbranch has a finite target limit.
+
+The review separately checked that this does not produce a graph: the target
+limit may be algebraic over `C(p)`, and Chau permits orbit degree `m r`.
+The rational Kummer controls realize degree `r` and retain their explicit
+poles. The 4,741-check primary regression and 79-check independent
+contact-tree oracle both pass. `R20_HGEN_GAP` is therefore reduced, not
+closed: simultaneous polynomial descent or an equivalent global input must
+eliminate all target orbits of degree divisible by `r`.

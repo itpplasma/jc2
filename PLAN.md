@@ -112,7 +112,7 @@ The ranking rewards strict shrinkage of the survivor class and global
 polynomial information over new necessary identities.
 
 1. **Close the remaining repeated-face gap — `R20_HGEN_GAP`.** Branchwise
-   finiteness is AUTHOR-PROOF for every split cluster, and the zero-root-only
+   finiteness is INDEPENDENT-PASS for every split cluster, and the zero-root-only
    subcase is INDEPENDENT-PASS. What remains is the target-image degree:
    a limit `q_i(p)` can be algebraic, and Chau forces its orbit degree to be
    `m_i r` with `1<=m_i<=mu`, where `mu` is the multiplicity of the chosen root
@@ -146,8 +146,8 @@ polynomial information over new necessary identities.
    high-channel identities do not count.
 
    Owner: `chris`
-   Status (chris, 17 Sep 17:40): repair and review the R21 low-digit packet,
-   then test the scalar-Faber/native-support intersection; expected end 18 Sep.
+   Status (chris, 17 Sep 18:10): associated-graded scalar-Faber support filter
+   found by Luna; Sol is deriving the first lower layer; expected end 18 Sep.
 
 4. **Branches and Q-poles at the two points at infinity — `R19_FIBRE_AT_INFINITY`.**
    Compute normalized branch counts and actual `Q` pole behavior. Chau counts
@@ -194,7 +194,7 @@ polynomial information over new necessary identities.
 R16-C0 checkpoint 17 independently reconstructs the corrected all-rank
 canonical D-adic formula, Faber scalarity, the resonant target gauge, the narrow
 `A<B` relation, and the rational-primitive/fibre-torsion interface. The
-split-cluster finite-limit theorem is AUTHOR-PROOF; its target-orbit collapse is
+split-cluster finite-limit theorem is INDEPENDENT-PASS; its target-orbit collapse is
 OPEN and is now the exact extension beyond total ramification. Late U1/U2 still
 lack hostile review. All reviews are model reviews, not human refereeing.
 
