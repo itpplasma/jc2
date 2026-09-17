@@ -113,9 +113,12 @@ Owner: chris (controller), review and integration of returned worker packets.
 Status (chris, 17 Sep 07:38): audit the U5/C0 RNS reduction, replay its exact controls, and prepare the complete coefficient-system packet and ranked terminal strategy; expected end: after independent coefficient checks and the preparation gate.
 
 Owner: R17-RNS, `worker/r17-rns-terminal-solver-20260917`.
-Status (R17-RNS, 17 Sep 08:52): resumed toward the terminal target; main remains 8176093b and adjacent R17 packets do not supply closure. Next step: complete native top-edge/first-row elimination, retaining every root-multiplicity kernel and testing its U2 divisibility consequence before a coupled mixed-row run. The reviewed sparse exclusion and six cluster certificates remain valid at their stated scopes; full RNS remains OPEN.
+Status (R17-RNS, 17 Sep 08:52): resumed toward the terminal target and reconciled controller status b895864b; adjacent R17 packets do not supply closure. Next step: complete native top-edge/first-row elimination, retaining every root-multiplicity kernel and testing its U2 divisibility consequence. Union Alpha owns the separate sparse-support CAS campaign below. The reviewed sparse exclusion and six cluster certificates remain valid at their stated scopes; full RNS remains OPEN.
 
 R17 packet: `research/r17-rns-terminal-solver-20260917/`. The resonant identity `pi_0(E(U)*V)=0` retains the primitive kernel. A single axis strip is generically surjective even within its transverse degree caps, and `U=x,V=y` passes the entire Hamiltonian cokernel test while failing the prescribed-W equation. These are exact controls on proposed closing mechanisms. Notes 02/05 exclude sparse components by native critical points, signed weights, explicit denominator removal and the literal U2 source-line lemma. The three-term proof retains a noncritical repeated-factor exception and all zero strata; no universal exclusion is inferred from finite computations.
+
+Owner: chris / Union Alpha, `worker/r17-rns-cas-union-20260917`, exact sparse-support CAS campaign.
+Status (chris / Union Alpha, 17 Sep 08:45): enumerate all three-lower-term support pairs for (u,v;r,s)=(1,2;2,3), retain edge/axis terms and coefficient saturation, then certify survivors with independent exact CAS; inspect acluster/scluster and submit bounded useful follow-ups. Finite support results are not unrestricted RNS.
 
 1. Attack RNS under its literal rectangular support for arbitrary `u,v,r,s`: exact Newton/initial-form recurrence and quotient-ring analysis.
 2. Run minimal RNS exact systems, especially `(1,2;2,3)`, only to discover an identity or a liftable characteristic-zero component; verify every candidate in the original plane.
