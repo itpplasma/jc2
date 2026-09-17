@@ -125,6 +125,10 @@ polynomial information over new necessary identities.
    incompatibility with `kappa!=0` or classify the surviving coupled family.
    Do not use P-only criticality or another finite prefix.
 
+   Owner: `chris`
+   Status (chris, 17 Sep 17:46): repair the R21 coupled checker and independently
+   test the row-2 vanishing gain before any proof attempt; expected end 18 Sep.
+
 3. **Low Faber/native-support closure — now the ONLY algebraic route**
    (item 0 is closed; high channels are provably exhausted).
    Start from the independently passed scalar Faber classification. Compute the
