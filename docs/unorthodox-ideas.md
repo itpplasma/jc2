@@ -1,153 +1,211 @@
-# Unorthodox angles
+# Unorthodox angles — reviewed verdicts
 
-17 September 2026. Ideas that are NOT the current frontier, kept so they are not
-re-invented and not forgotten. Each carries an honest verdict: what it would
-buy, what makes it a long shot, and the cheapest experiment that would kill or
-promote it. Nothing here is a plan; `PLAN.md` is the plan.
+17 September 2026. This file is the parking lot for ideas outside the current
+frontier. It is not a second plan: `PLAN.md` is authoritative. The purpose here
+is to prevent attractive dead ends from being reinvented and to preserve the
+few unconventional ideas that survive a hostile first test.
 
-The filter from `AGENTS.md` applies: an idea is only interesting if the quantity
-it proposes takes different values on two instances sharing the same weights.
-Ideas failing that are marked.
+The `AGENTS.md` uniformity filter is binding. A proof mechanism must distinguish
+instances inside the same weight/degree class, or produce a genuinely global
+object whose behavior changes with the instance. A fixed-degree decision
+procedure, a new language for the same Newton data, or a reformulation of a
+terminal equivalent is not a uniform JC2 mechanism.
 
-## A. Connectivity of the Keller variety
+## Verdict table
 
-For fixed degrees the Keller pairs form an affine variety `K_d` over C, cut out
-by the polynomial equations `J(P,Q)=kappa`. Invertible pairs form a subset.
-Invertibility is a closed condition (it is `mu=1`, and `mu` is upper
-semicontinuous) and, by Bass-Connell-Wright's inverse-degree bound, also
-constructible. Automorphisms exist in `K_d`. **If `K_d` were connected and
-invertibility were clopen in it, JC2 for degree `d` follows immediately.**
+| Idea | Verdict | What survives |
+|---|---|---|
+| A. Connectivity of the Keller variety | **REFUTED AS A ROUTE** | The Keller locus already deforms every normalized point to its linear part; connectivity cannot separate automorphisms from a hypothetical counterexample. |
+| B. Reconstruct from the non-proper set | **PROMOTED — BOUNDED COUNTEREXAMPLE LANE** | Reverse-engineer the simplest admissible `A_f`; one exact reconstruction is terminal. Failure of finitely many candidates proves only those candidates impossible. |
+| C. Finite-field point counting | **KILLED AS A JC2 ROUTE** | At most a diagnostic for a precisely specified characteristic-`p` theorem. No uniform characteristic-zero implication is supplied. |
+| D. Weyl-algebra transport | **KILLED AS CURRENT ROUTE** | Reopen only if an unconditional Weyl-algebra theorem consumes the present RNS data and returns a strictly stronger statement without importing an equivalent Dixmier/Jacobian problem. |
+| E. Mixed Hodge structures on fibres | **KILLED AS POSED** | MHS may be useful only after an unconditional Keller/RNS constraint on cohomology is produced. Starting from Friedland finite generation is circular because that is already terminal-equivalent information. |
+| F. Tropicalization of the resultant | **KILLED AS CURRENT ROUTE** | Reopen only with a coefficient-sensitive, instance-varying nontrivial valuation invariant not already encoded by Newton polygons/corner data. |
+| G. Arithmetic degeneration over `Spec Z` | **KILLED AS POSED** | The characteristic-`p` failure locus is not supplied here by a classification strong enough to constrain all good reductions of one characteristic-zero pair. |
+| H. Formalize the fixed-degree decision procedure | **INFRASTRUCTURE ONLY / DORMANT** | Potentially useful for a load-bearing bounded case; it cannot provide uniformity across degrees and is not a proof strategy. |
+| I. Catalogue published failures | **PROMOTED — MAINTENANCE** | Add exact failed lemmas/controls to the literature and blocked-inference ledger as they are verified. No frontier-model budget of its own. |
+| J. Berkovich geometry at infinity | **KILLED AS CURRENT ROUTE** | Reopen only if it produces an explicit invariant/inequality not already expressible by the existing valuation/Newton-Puiseux tree. |
 
-Verdict: the most promising item here, because it is a standard
-algebraic-geometry question that the JC2 literature does not seem to ask in
-this form, and because it is per-degree - exactly the uniformity resolution
-that Moh and GGHV lack. Cheapest test: compute `K_d` for small `d` where
-everything is known (`d <= 4`) and check connectivity directly; then ask whether
-`mu` can jump on a connected family. Long shot because semicontinuity usually
-goes the wrong way and `K_d` may well be reducible.
+## A. Connectivity of the Keller variety — REFUTED
 
-## B. Reconstruct the counterexample from its non-proper set
+The proposed route was: at fixed degree, prove the Keller locus connected and
+invertibility clopen. The first premise is essentially free and therefore gives
+no information.
 
-We now know exactly what `A_f` must look like: `R_0 = C(A^s u^s - B^r v^r)^M +`
-lower `(r,s)`-weighted terms, one point at infinity, components parameterized
-with degrees `(m r, m s)`, uniruled, degree bounded by Jelonek. **Invert the
-problem**: start from a candidate `A_f`, and try to reconstruct `(P,Q)` whose
-non-proper set it is.
+Translate a Keller map `F=(P,Q)` so `F(0)=0`. For a parameter `t` define
 
-Verdict: genuinely unorthodox and decisive either way - a successful
-reconstruction is a counterexample, a proved obstruction is a proof. Cheapest
-test: take the smallest admissible `(g,r,s)` and the simplest `M`, write the
-resultant equation `Res_y(P-u, Q-v) = R_0 x^N + ...` as an algebraic system in
-the coefficients, and see whether it is obstructed at the first nontrivial
-level. Long shot because the resultant system is enormous; but the constraints
-now available make the search space far smaller than it was this morning.
+    F_t(x,y) = t^(-1) F(t*x,t*y)                     (t != 0).
 
-## C. Point counting over finite fields
+If `F=sum_(k>=1) F_k` is its homogeneous decomposition, this extends
+polynomially to `t=0` as
 
-A counterexample over C with `mu >= 2` reduces mod `p` for almost all `p` to a
-map `F_q^2 -> F_q^2` whose generic fibre has `mu` points. Over a finite field an
-injective map is bijective, so non-bijectivity is detectable by counting.
-**Enumerate Keller pairs over small `F_p` with `deg < p`** - the degree bound
-avoids the Frobenius counterexamples that make JC false in characteristic `p` -
-and count fibres.
+    F_t = F_1 + t F_2 + t^2 F_3 + ...,
+    F_0 = F_1.
 
-Verdict: cheap, parallel, and falsifiable in an afternoon. It cannot prove
-anything, but the constrained parameter region is now small enough that a
-targeted search is meaningful, and any hit would be extraordinary. Check first
-whether JC in characteristic `p` for `deg < p` is already a theorem; if it is,
-this experiment is vacuous and should not be run.
+The Jacobian is unchanged:
 
-## D. The Weyl-algebra transport
+    J(F_t)(x,y) = J(F)(t*x,t*y) = kappa.
 
-`J(P,Q)=1` says `(P,Q)` is a symplectomorphism of `C^2`. Belov-Kontsevich and
-Tsuchimoto relate `Aut(A_1)` and symplectic `Aut(C^2)`. Transport the plane
-problem into the Weyl algebra, where filtration arguments, Hochschild
-cohomology and the Dixmier conjecture machinery are available and the tools are
-completely different from Newton polygons.
+For `t!=0`, `F_t` is conjugate to `F` by a dilation, so it has exactly the same
+invertibility/noninvertibility behavior. At `t=0`, `F_1` is an invertible linear
+map because its determinant is `kappa`.
 
-Verdict: the repository already carries HC4/DC2 material, and `docs/target.md`
-records that a positive plane result inverts the doubled potential. The honest
-risk is circularity - the correspondence is often proved *using* the plane
-case. Cheapest test: write down precisely which direction of the
-correspondence is unconditional, and whether anything non-circular crosses.
+Therefore every normalized Keller map already lies in an algebraic one-parameter
+family whose special point is an automorphism. If a counterexample exists, the
+automorphism locus is not clopen along this family. Connectivity cannot prove
+JC2; it is compatible with both outcomes. No connectivity computation at small
+degree should be run.
 
-## E. Mixed Hodge structure on the fibres
+## B. Reverse reconstruction from the non-proper set — PROMOTED BOUNDED LANE
 
-`M_P = A/delta(A)` is Friedland's module, and JC2 is equivalent to its finite
-generation. R16-C0 has just computed its first torsion layer,
-`M_P[P-c] = C^(n_c)/C`. Friedland's Theorem 1 says finite generation forces
-trivial monodromy on `H_1` of the generic fibre. **Put a mixed Hodge structure
-on that cohomology** and ask whether trivial monodromy plus the weight
-filtration forces genus zero - which Chau's constraints then contradict.
+This is the only unconventional proposal promoted to mathematical work.
+Current main already treats `A_f` as a primary global object: if nonempty it has
+strong shape constraints, one point at infinity, and proper component
+parameterizations of the prescribed `(m r,m s)` degree type.
 
-Verdict: a real bridge between two things we already have, and MHS is exactly
-the tool that turns monodromy statements into numerical ones. Long shot because
-the fibres are affine and open, so the MHS is mixed and messy. Cheapest test:
-compute the MHS for the smallest nontrivial family and see whether trivial
-monodromy is compatible with the puncture counts Chau forces.
+Use these constraints adversarially. Pick the smallest *currently admissible*
+RNS degree shape and the simplest admissible leading resultant
 
-## F. Tropicalization of the resultant
+    R_0(u,v) = C (A^s u^s - B^r v^r)^M + lower weighted terms,
 
-Chau's `R_0` has an explicit `(r,s)`-weighted leading form. Tropicalize the
-whole system: the Newton polygon data become a balanced tropical curve, and
-balancing is a strong global condition that is not weight-homogeneous.
+then ask whether there exist polynomial `P,Q` with
 
-Verdict: our RNS structure is already tropical in flavour, which is both the
-attraction and the risk of re-deriving what the corner machinery says.
-Cheapest test: tropicalize the two-edge structure and check whether balancing
-at the two axis points is compatible with `Res(x dy)=0` on the branches.
+    J(P,Q)=kappa,
+    Res_y(P-u,Q-v)=R_0(u,v) x^N + lower x-powers,
 
-## G. Arithmetic degeneration over Spec Z
+and the full RNS support conditions.
 
-A counterexample over C is defined over a number field, hence over a ring of
-`S`-integers, and reduces at almost every prime to a characteristic-`p` Keller
-pair - where JC is FALSE in general. So the reductions must all land in the
-characteristic-`p` failure locus, which is well understood (Frobenius-type).
-**That is a strong arithmetic constraint on the coefficients.**
+Scope discipline:
 
-Verdict: underused and genuinely different in kind. The known char-`p`
-counterexamples have a rigid shape; forcing every reduction into that shape may
-be impossible for a fixed-degree family. Cheapest test: take the char-`p`
-failure classification and ask whether a single lift to characteristic zero of
-fixed degree can reduce into it at two distinct primes.
+- one exact reconstruction is a terminal counterexample candidate and must be
+  independently verified;
+- an inconsistency for one `R_0`, one `M`, or finitely many degree shapes proves
+  only those cases;
+- this is not evidence for universal JC2 unless a symbolic all-parameter
+  obstruction is extracted;
+- do not launch a huge resultant elimination. First derive the lowest-order
+  compatibility equations and stop if they already reproduce known
+  Newton/corner constraints.
 
-## H. Formalize the decision procedure, not the conjecture
+This lane is counterexample-oriented and bounded. It is subordinate to the live
+positive lanes in `PLAN.md`.
 
-JC2 at fixed degree is a bounded first-order sentence over ACF_0 and therefore
-decidable. Moh and GGHV run that procedure by hand and by computer algebra.
-**Formalize the procedure itself in Lean**, so that clearing a degree becomes a
-verified computation rather than a paper.
+## C. Finite-field point counting — KILLED
 
-Verdict: not a proof strategy, but it makes the next twenty-five degrees
-cheaper and trustworthy, and it is the one thing here that is certainly
-achievable. It would also make this project's negative results citable.
+Counting maps over small finite fields does not supply the missing uniform
+characteristic-zero implication. A characteristic-zero pair may be spread out
+and reduced modulo many primes, but the behavior of geometric degree,
+separability and polynomial invertibility after reduction requires its own
+precise theorem. The condition `deg < p` does not by itself provide such a
+bridge in this repository.
 
-## I. Catalogue the published failures
+A finite-field experiment may be used only to test a stated arithmetic lemma.
+Blind enumeration of Keller pairs modulo primes is not a JC2 lane and should not
+be staffed.
 
-Su's withdrawn 31-version preprint, Charbonnel's retracted v5, the flawed Lemma
-4.10 behind a claimed `B > 33`. Each is a natural-looking argument that breaks
-somewhere specific. **The set of natural-but-false lemmas is data about where
-the difficulty concentrates.**
+## D. Weyl-algebra transport — KILLED AS CURRENT ROUTE
 
-Verdict: the repository already does this internally through
-`blocked_inferences`; extending it to the published failures is cheap and would
-sharpen the filter. Not a path to a proof; a path to not wasting months.
+Moving `J(P,Q)=1` into a Weyl-algebra/Dixmier formulation changes language but
+does not currently create a stronger invariant of the RNS survivor. The known
+Jacobian/Dixmier correspondences carry substantial equivalence/circularity risk,
+and this repository has no unconditional arrow of the form
 
-## J. Berkovich geometry at infinity
+    current RNS survivor -> simpler Weyl statement -> contradiction.
 
-`A_f` has exactly one point at infinity, and the dicritical components are
-type-2 points of the Berkovich analytification. Non-archimedean analytic
-geometry gives a canonical framework for "branches at infinity" that is more
-rigid than Newton-Puiseux bookkeeping.
+Do not reopen merely because the operator algebra tools are different. Reopen
+only after naming an unconditional theorem that consumes the *present* RNS data
+and returns a strictly stronger conclusion than an equivalent Jacobian/Dixmier
+statement.
 
-Verdict: probably a reformulation rather than a tool, and reformulations are
-what Lang's theorem warns about. Listed because the one-point-at-infinity
-rigidity is striking and might be easier to exploit in that language.
+## E. Mixed Hodge structures — KILLED AS POSED
 
-## Marked as failing the uniformity filter
+The proposed chain started from Friedland's finite-generation/monodromy
+framework and then asked MHS to force genus zero. That begins too late:
+finite generation of the native module is already a terminal-equivalent type of
+input in this programme. Assuming it and extracting consequences cannot prove
+it.
 
-- Any new edge or row identity in RNS. Weight-homogeneous, cannot separate
-  instances. Already prohibited.
-- Further fixed-support CAS enumeration. Region exclusion, accumulates one
-  region at a time, and its parameter region is excluded anyway.
-- Another minimal-counterexample reduction. Fixed point by Lang's theorem.
+A Hodge-theoretic route would become new only if the Keller/RNS hypotheses
+*directly* forced a weight/Hodge-number constraint before any finite-generation
+or trivial-monodromy assumption. No such producer is presently supplied.
+
+## F. Tropicalization — KILLED AS CURRENT ROUTE
+
+With the presently available valuations, tropicalizing the resultant packages
+the same Newton polygon, slope and balancing data already handled by
+Lang/Heitmann and the corner/RNS machinery. That is a reformulation, not a new
+instance-varying invariant.
+
+Reopen only if a canonical nontrivial valuation attached to the *coefficients of
+the individual pair* produces a numerical inequality or monotone quantity not
+recoverable from the existing Newton fan.
+
+## G. Arithmetic degeneration over `Spec Z` — KILLED AS POSED
+
+The proposal assumed that almost all reductions of a hypothetical
+characteristic-zero counterexample must fall into a sufficiently classified
+"Frobenius-type failure locus" in positive characteristic. No such load-bearing
+classification/transfer theorem is present here. Without it, reductions modulo
+primes simply move the problem into another unresolved family.
+
+Reopen only after an exact theorem says what every good reduction of a fixed
+characteristic-zero noninvertible Keller pair must look like and shows that the
+condition is incompatible at infinitely many primes.
+
+## H. Formalize the fixed-degree decision procedure — INFRASTRUCTURE ONLY
+
+For a fixed coefficient/degree bound the problem can be encoded as a finite
+algebraic decision problem. Formalizing that fact does not provide a theorem
+uniform in degree, which is the missing ingredient.
+
+Do not restart the dormant formalization lane for this. It becomes worthwhile
+only when `PLAN.md` identifies a specific bounded degree/corner as
+load-bearing and a verified decision computation would actually discharge a
+node of the current graph.
+
+## I. Catalogue published failures — PROMOTED MAINTENANCE
+
+This is useful epistemic infrastructure. When a withdrawn/retracted proof or a
+published lemma with a known gap is verified, record:
+
+- the exact statement;
+- the exact failing step;
+- the smallest explicit control if available;
+- which tempting inference it forbids here.
+
+Put the result into `docs/literature.md`, `docs/literature-statements.yaml` when
+appropriate, and the route ledger / `blocked_inferences`. Do not create a
+separate research lane and do not spend frontier-model time merely collecting
+failures.
+
+## J. Berkovich geometry at infinity — KILLED AS CURRENT ROUTE
+
+The repository already has the relevant branch/valuation/Newton-Puiseux
+objects in explicit algebraic form. Recasting them in Berkovich language does
+not by itself add a restriction and risks another equivalent normal form.
+
+Reopen only with a concrete proposed invariant or inequality that can be
+computed on two same-weight RNS instances and takes different values. Otherwise
+the existing valuation tree is the more direct language.
+
+## Already failing the uniformity filter
+
+These remain prohibited as standalone closers:
+
+- another edge or row identity in RNS;
+- further fixed-support CAS enumeration;
+- another minimal-counterexample reduction;
+- a fixed-degree computation promoted to an all-degree conclusion;
+- a reformulation whose invariant is determined entirely by the same weight
+  data as the RNS input.
+
+## Net result
+
+Promote only two things from this list:
+
+1. **reverse `A_f` reconstruction**, as a bounded adversarial counterexample
+   sublane with strict scope controls;
+2. **published-failure cataloguing**, as maintenance.
+
+Everything else is killed as a current mathematical route or deferred as
+infrastructure until it has a genuinely new producer.
