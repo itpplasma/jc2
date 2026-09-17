@@ -91,6 +91,30 @@ def hostile_repeated_root():
     check("hostile_T3_exact_pole",zero(T3-1/(16*(y**2+1)**3)))
 
 
+def global_repeated_family():
+    # Requested nonmonomial global roots a=(y^2+1)^m, u=1,2,3, m=2,...,8.
+    # Choose the smallest p1 valuation allowed by row 2 and force R1=T2=0.
+    # The fourth highest native row then fails exactly by the T3 pole.
+    f=y**2+1
+    for u in (1,2,3):
+        for m in range(2,9):
+            n=(m+1)//2
+            a=f**m
+            p1=f**n
+            q1=S.Rational(3,2)*a*p1
+            q2=S.cancel(S.Rational(3,8)*a**-1*p1**2)
+            check("global_repeated_q2_polynomial",S.Poly(q2,y).is_univariate)
+            A,B=2*u,3*u
+            P=x**A*a**2+x**(A-1)*p1
+            Q=x**B*a**3+x**(B-1)*q1+x**(B-2)*q2
+            J=S.Poly(native(P,Q),x)
+            check("global_repeated_first_three_native_rows",
+                  all(zero(J.nth(k)) for k in (A+B-1,A+B-2,A+B-3)))
+            check("global_repeated_fourth_row_obstruction",not zero(J.nth(A+B-4)))
+            T3=S.cancel(S.Rational(1,16)*a**-3*p1**3)
+            check("global_repeated_T3_has_pole",S.degree(S.denom(T3),y)>0)
+
+
 def valuation_checks():
     # Exhaustive integer calibrations of the strict inequalities used in note 09.
     # The proof itself is symbolic and unbounded.
@@ -131,12 +155,13 @@ def main():
     for params in [(2,2,3),(3,3,4),(2,3,5),(3,2,5),(1,3,4)]:
         third_row_tuple(*params)
     hostile_repeated_root()
+    global_repeated_family()
     valuation_checks()
     endpoint_controls()
     report={
         "status":"PASS",
         "terminal_verdict":"OPEN",
-        "scope":"native third-row identities, repeated-root valuation calibration, and endpoint controls; symbolic all-j proof is in notes 09-10",
+        "scope":"native third-row identities, repeated-root valuation/global-root calibration, and endpoint controls; symbolic all-j proof is in notes 09-10",
         "python":platform.python_version(),
         "sympy":S.__version__,
         "assertions_total":sum(counts.values()),
