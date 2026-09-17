@@ -1,12 +1,12 @@
 metadata:
-  version: r25-exact-k-identification-20260917
+  version: r25-same-map-node-coupling-20260917
   repository_status: OPEN
   terminal_success: false
   inherited_graph: docs/proof-graph-r24.yaml
   primary_frontier: R25_GLOBAL_NODE_MEETING_OR_HIGHER_INVARIANT
   secondary_frontier: R25_COLLISION_CONDUCTOR_CONSUMER
   full_gate: NOT_RUN
-  strategy_note: The selected nodal component pullback now identifies K, up to one global scalar, with the product of the other nonproper-component equations restricted to the nodal normalization. K(+omega)=K(-omega). The absolute first companion-scalar comparison in the unit-K branch is compatible and is retired.
+  strategy_note: The first transverse conductor/residue layer is exactly saturated. An explicit pair of nodal (2,3) target cubics now refutes exclusion of an extra component through the terminal node using only Chau parametrizations/common infinity, projective Bezout, and the target conductor formula. The meeting branch must use SAME-MAP source-normalization data; the isolated branch still requires a higher scaling-invariant jet.
 
 nodes:
 - id: R25_KELLER_FLATNESS
@@ -116,6 +116,15 @@ nodes:
   checker: research/r25-terminal-algebraization/check_selected_component_pullback.py
   exact_regression: 7/7 PASS
 
+- id: R25_ENDPOINT_SCALAR_RESIDUE_SATURATION
+  status: AUTHOR-PROOF
+  depends_on:
+  - R25_SELECTED_COMPONENT_PULLBACK
+  statement: With n=delta-1, the R24 endpoint identity gives a_* b=kappa/(n alpha); consequently the selected and full target-equation pullbacks have exact first transverse scalar -kappa/(n alpha), and the hypersurface residue pulls back with ramification factor n.
+  result: The first transverse conductor/residue layer is internally compatible and cannot yield a scalar mismatch producer.
+  files:
+  - research/r25-terminal-algebraization/11-endpoint-scalar-and-residue.md
+
 - id: R25_EXACT_K_IDENTIFICATION
   status: AUTHOR-PROOF
   depends_on:
@@ -131,16 +140,33 @@ nodes:
   depends_on:
   - R25_EXACT_K_IDENTIFICATION
   - R25_WEIGHTED_COLLISION_COEFFICIENT
+  - R25_ENDPOINT_SCALAR_RESIDUE_SATURATION
   statement: If K(omega)!=0, the raw companion has the same first t^(delta-1) coefficient on both nodal branches, while (beta P+b)/g(W_k)->1/3 on both. The absolute companion scalar depends on rescaling target component equations.
   result: No scaling-invariant contradiction exists at this first scalar order; do not repeat this producer.
   files:
   - research/r25-terminal-algebraization/10-selected-component-pullback-and-K.md
+  - research/r25-terminal-algebraization/11-endpoint-scalar-and-residue.md
+
+- id: R25_TARGET_ONLY_NODE_MEETING_CONTROL
+  status: REFUTED-TARGET-ONLY
+  depends_on:
+  - R25_EXACT_K_IDENTIFICATION
+  statement: Chau-style (2,3) polynomial parametrizations with one common point at infinity, simultaneous two-branch meeting at the selected node, projective Bezout, and the full target conductor degree do not by themselves exclude another component through the node.
+  control: For d_0=Y^2-X(X-1)^2 and d_c=(Y+c(X-1))^2-X(X-1)^2, c!=0,+/-2, both nodal cubics have (2,3) parametrizations and the same infinity point. On D_0 normalization, d_c=c(W^2-1)^2(2W+c).
+  result: I_aff(D_0,D_c)=5, I_infty(D_0,D_c)=4, 5+4=9=3*3, and the full selected conductor has degree 2*delta(D_0)+I_aff=2+5=7. The target-only node-meeting exclusion is therefore false at exactly the proposed scope.
+  boundary: This pair of target curves is not asserted to arise as the nonproper set of a Keller map and is not a JC2 counterexample.
+  files:
+  - research/r25-terminal-algebraization/12-chau-bezout-node-meeting-control.md
+  - research/r25-terminal-algebraization/check_node_meeting_control.py
+  exact_regression: 11/11 PASS in the scoped symbolic replay; no repository-wide gate claimed.
 
 - id: R25_EXTRA_COMPONENT_NODE_MEETING
-  status: OPEN
-  depends_on: [R25_EXACT_K_IDENTIFICATION]
-  statement: Decide whether d_rest(omega^2,0)=0. If yes, at least one other actual nonproper component passes through the nodal target point and necessarily meets both normalization branches of D_i there.
-  strategy: Combine Chau polynomial parametrizations/common infinity data with the complete conductor intersection matrix and the exact two-branch affine intersection contribution.
+  status: OPEN-SAME-MAP
+  depends_on:
+  - R25_EXACT_K_IDENTIFICATION
+  - R25_TARGET_ONLY_NODE_MEETING_CONTROL
+  statement: Decide the actual Keller-map consequences of d_rest(omega^2,0)=0. If yes, another nonproper component passes through the nodal target point and necessarily meets both normalization branches of D_i there.
+  strategy: Target-only Chau/common-infinity/Bezout/conductor counting is refuted by the exact control. Use the SAME finite locally free normalization of the original map: compute local fiber lengths and companion intersections over the common node for all involved boundary/retained components, retaining e_j=delta-1 and (C18)-(C19), then compare with the rank-mu fiber.
 
 - id: R25_ISOLATED_NODE_HIGHER_INVARIANT
   status: OPEN
@@ -154,7 +180,7 @@ nodes:
   depends_on:
   - R25_EXTRA_COMPONENT_NODE_MEETING
   - R25_ISOLATED_NODE_HIGHER_INVARIANT
-  statement: Obtain a same-map contradiction or constructive survivor from the sharpened node dichotomy.
+  statement: Obtain a same-map contradiction or constructive survivor from the sharpened node dichotomy. The meeting branch must now use source-normalization coupling unavailable to arbitrary target-curve controls.
 
 - id: R25_COLLISION_CONDUCTOR_CONSUMER
   status: OPEN
@@ -177,9 +203,10 @@ blocked_inferences:
 - Order matching alone is not a contradiction when K is a unit.
 - The absolute first companion coefficient is not invariant under rescaling defining equations and cannot contradict the invariant 1/3 ratio.
 - K cannot vanish at only one nodal preimage: the two points have the same target image and K is the restriction of d_rest up to one scalar.
+- Chau polynomial parametrizations, a common point at infinity, projective Bezout, and the target conductor formula alone do not exclude another component through the node; the explicit d_0,d_c control saturates all those counts.
 
 ranked_next_work:
-- Attack whether another nonproper component can pass through (omega^2,0), using Chau's parametrization/common infinity branch and an exact projective intersection budget.
-- If such a meeting survives, feed its simultaneous intersections with both nodal branches into (C18)-(C19) and the same-normalization boundary data.
-- If the node is isolated, compute a scaling-invariant higher jet/logarithmic-derivative or branch-ratio invariant; do not repeat absolute first-order scalar comparison.
+- In the meeting branch, compute the exact SAME-MAP local fiber lengths at the common target node in the finite locally free normalization, including the selected points W=+/-omega, boundary points for the additional component, and retained-companion intersections. Compare the total with rank mu without replacing local fiber length by ramification index without proof.
+- Feed (C18)-(C19), e_j=delta-1, and the explicit off-diagonal collision class into that fiber calculation. If the result collapses to C11 or another tautology realized by the target control, retire this meeting mechanism rather than repeating projective target counting.
+- In the isolated-node branch, compute a scaling-invariant higher jet/logarithmic-derivative or branch-ratio invariant; do not repeat absolute first-order scalar comparison.
 - Preserve constructive symmetry for every surviving global collision system.
