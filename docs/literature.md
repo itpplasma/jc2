@@ -69,8 +69,10 @@ applicability questions are **open and must be settled before further staffing**
    constraint on the minimum, not on each pair), and every degree pair with
    `max < 125` discarded except `(72,108)`. Applied to RNS in
    `research/r18-literature-constraints/01-degree-constraints.md`. Heitmann
-   1990 and its 1993 corrigendum remain unread and paywalled; the open corner
-   identification below needs them.
+   1990 and its 1993 corrigendum were obtained and read in the primary text
+   later the same day: the corrigendum touches only Theorem 2.5 and the gcd
+   bound stands, the corner identification is settled, and Theorem 2.25's
+   corner list turns out to be submitted without proof.
    Superseded formulation, kept for the record: U5
    note 02 gives `deg H = gcd(deg P, deg Q)`, and RNS normalizes `H=x^u y^v`,
    so `u+v = gcd(deg P, deg Q)`. Heitmann's `gcd >= 16` therefore forces

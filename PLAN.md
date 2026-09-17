@@ -143,7 +143,6 @@ None found. Keep bounded. Full list: `docs/route-ledger.md`.
 **Original-source residue and boundary** (`P1_*`, `P2_*`): interpretation only;
 scope and counterfamilies in `docs/route-ledger.md`.
 
-**U4 weighted Jung** is circular with the Poisson lane; **D1**'s local implication is false.
 
 **Legacy H9/H10.** A fallback; contact-only, finite-row, scalar-different,
 automatic-descent and finite-jet arguments are refuted as standalone closers.
@@ -166,43 +165,45 @@ ranking below is rewritten to match what the reading actually established.
 
 Ranked. Items 1 and 2 are single finite questions; do them first.
 
-1. **Does the Jacobian condition force `E_{s-1}=0`?** In the approximate-root
-   frame `D=delta_r(P)`, the G-adic expansion gives a unique
-   `Q = sum_{i<=s} E_i D^i` with `deg_y E_i < v` and `E_s = beta` constant, so
-   the pair is a finite list in the original ring. The referee reached the same
-   gap independently as Faber channel vanishing - `c_m=0` for `E-g<m<E` -
-   which is an exact equivalent (`R19_FABER_CHANNEL_EQUIVALENCE`). Two frames,
-   one obstruction: the most actionable item on the board. Note the standing
-   refutation: the frame algebra is NOT by itself an RNS descent.
-2. **Kill the `A<B` coefficient.** The residue identity gives
-   `Res(x dy) = -B[tau^{B-A}]X` and `Res_gamma(x dy)=0` on every branch, which
-   closed slope one outright. For `A<B` it forces `[tau^{B-A}]X` to vanish; the
-   first signed face does not determine that coefficient, the native rows
-   beyond it should. `R17_RESIDUE_METHOD_BOUNDARY`.
-3. **Count branches, not points.** Chau 1999 Theorem A needs at least two
-   BRANCHES at infinity of `{P=0}` carrying `Q -> infinity`. The monomial
-   leading form gives two set-theoretic POINTS, `[1:0]` and `[0:1]`, which is
-   not the same thing: several normalized branches can lie over one point, and
-   nothing yet shows `Q` has a pole along any of them. Compute the branch count
-   per point and the pole behaviour from the edge towers.
-   `R19_FIBRE_AT_INFINITY`.
-4. **Use the multiplicity condition.** Chau 2004 forces a component of `A_f` to
+1. **Classify the top D-adic coefficient `E_{s-1}`.** Not "prove it is zero":
+   the highest equation is `J(D,E_{s-1})=0` (checked symbolically, since
+   `r+s-2 > s-1`), so `E_{s-1}` lies in the kernel `C[h]` of `J(D,.)`. If `D`
+   is primitive that forces a constant; if `D` is **composite** a nonzero
+   `E_{s-1}` survives, and `D=(xy+1)^2+3(xy+1)` shows the case is real. So the
+   crux is: **can `delta_r(P)` be composite?** A composite polynomial has
+   reducible fibres, and Kaliman gives irreducible fibres for `P` free - the
+   missing step is the transfer from `P` to `D`. Order: derive the equation
+   with all lower terms, classify, settle compositeness, only then kill the
+   constant and derive the complexity decrease.
+   `research/literature/04-top-dadic-coefficient.md`. The referee's Faber
+   channel vanishing is an exact equivalent of the same gap
+   (`R19_FABER_CHANNEL_EQUIVALENCE`). The frame algebra is NOT by itself an
+   RNS descent.
+2. **Kill the `A<B` coefficient.** `Res_gamma(x dy)=0` on every branch, and
+   `Res(x dy) = -B[tau^{B-A}]X`, closed slope one outright. For `A<B` it forces
+   `[tau^{B-A}]X` to vanish - one later Puiseux coefficient, which the first
+   signed face does not determine. `R17_RESIDUE_METHOD_BOUNDARY`.
+3. **Count branches, not points.** Chau needs two BRANCHES at infinity of
+   `{P=0}` carrying `Q -> infinity`; the leading form gives two POINTS, and
+   several branches can lie over one point - they need not sit one per axis.
+   Compute the branch count per point and the pole behaviour from the edge
+   towers. `R19_FIBRE_AT_INFINITY`.
+4. **Build the dicritical component.** Chau 2004 forces a component of `A_f` to
    have parameterization degrees `(m r, m s)`, so a limit curve from a face of
-   multiplicity `k` needs `r | k`. Construct that limit curve at a repeated
-   face - the named first gap - and every face multiplicity not divisible by
-   `r` dies. `R19_DEGREE_RATIO_OBSTRUCTION`.
-5. **Settle the Kaliman bridge.** Irreducible fibres are free but change
-   degrees, so they are not yet compatible with the RNS normalization. They
-   already bought constructive denominator removal
-   (`R19_KALIMAN_DENOMINATOR_REMOVAL`); prove the bridge or bound its cost.
-6. **Standing.** Conductor stays an interface. The CAS corpus is an oracle for
-   proposed all-support identities, never a discovery lane - its parameter
-   region is excluded. One bounded counterexample lane in the surviving Poisson
-   and RNS classes. Do not reopen generic H9/H10. Do not add edge or row
-   identities: two falsifiers already refute edge-only and row-only closure.
+   multiplicity `k` needs `r | k`. Construct that curve from a repeated signed
+   face and compare its proper parameterization degrees - the named gap.
+   `R19_DEGREE_RATIO_OBSTRUCTION`.
+5. **Kaliman bridge.** Irreducible fibres are free but change degrees, so not
+   yet compatible with the RNS normalization; they already bought constructive
+   denominator removal (`R19_KALIMAN_DENOMINATOR_REMOVAL`) and item 1 needs
+   them again. Prove the bridge or bound its cost.
+6. **Standing.** Conductor is an interface; the CAS corpus is an oracle only,
+   its parameter region being excluded; one bounded counterexample lane; no
+   generic H9/H10; no new edge or row identities - two falsifiers already
+   refute edge-only and row-only closure.
 
-Before starting any item, read `docs/route-ledger.md` section 2 and the graph's
-`blocked_inferences`; before citing any published statement, check it against
+Before starting, read `docs/route-ledger.md` section 2 and the graph's
+`blocked_inferences`; before citing a published statement check
 `docs/literature-statements.yaml`, where Lang's equivalence records that this
 target is not a sub-problem of JC2 but one of its equivalent forms.
 

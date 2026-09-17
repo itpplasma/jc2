@@ -466,7 +466,7 @@ nodes:
   depends_on: [RNS_RECTANGULAR_RESIDUAL]
   statement: In RNS, deg P=r(u+v), deg Q=s(u+v) and gcd(deg P,deg Q)=u+v; the published bounds then give u+v>=16, u+v!=2p, and max(r,s)(u+v)>=125 unless (deg P,deg Q)=(72,108).
   result: Every parameter point of the finite CAS corpus is excluded for every (r,s); (32,48) is not a possible counterexample shape; (72,108) is the unique surviving shape below max degree 125 and equals (u+v,r,s)=(36,2,3).
-  boundary: Necessary conditions on degrees only. They do not exclude the survivor, do not bound u and v separately, and depend on the applicability of the quoted theorems - Heitmann 1990 and its 1993 corrigendum have never been read here.
+  boundary: Necessary conditions on degrees only. They do not exclude the survivor, do not bound u and v separately, and depend on the applicability of the quoted theorems. Heitmann 1990 and its corrigendum were read in the primary text on 17 September; see R18_CORNER_IDENTIFICATION.
   imported: GGV 2017 (read, arXiv:1401.1784v3) for Heitmann's gcd bound, gcd!=2p and B=16 or B>20; GGHV 2022 (read, arXiv:2204.14178v1) for the small-degree list. The quantifier on B constrains the minimum, not each pair.
   files:
   - research/r18-literature-constraints/00-programme.md
@@ -760,6 +760,16 @@ blocked_inferences:
   reason: An exact birational divisorial chart of the identity plane map has values (2,3) and regular canonical form, but does not preserve the B_2 bracket or regularity lattice.
 
 critical_paths:
+  current_primary:
+  - R16_U5_STRUCTURAL_REDUCTION
+  - RNS_RECTANGULAR_RESIDUAL
+  - R19_APPROXIMATE_ROOT_FRAME
+  - R17_RESIDUE_METHOD_BOUNDARY
+  - R19_NONPROPER_PRIMARY
+  - ORIGINAL_DEGREE_ONE
+  - DEGREE_ONE_FOUR_IDENTITIES
+  - INVERSE_THEOREM
+  current_primary_note: The three middle entries are parallel attacks on RNS-0, not a chain; none of these arrows is proved. This path records what PLAN.md calls primary, so the graph and the dashboard agree.
   primary_positive:
   - U1_QUADRATIC_KELLER
   - U2_CUBIC_KELLER
