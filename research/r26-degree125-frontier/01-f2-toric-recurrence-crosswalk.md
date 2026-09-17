@@ -2,13 +2,13 @@
 
 18 September 2026. **AUTHOR-PROOF.** Terminal verdict: **OPEN**.
 
-This note takes the next mathematical step after the degree-frontier reset. It does not assume that a normalized carrier model is already attached to an actual Keller pair. Instead it isolates an exact source-level identity that can be checked directly from the Family-F2 support geometry and shows that the public F2 depth-five resonance is precisely the homogeneous resonance of the literal Keller row recurrence.
+This note takes the next mathematical step after the degree-frontier reset. It isolates an exact source-level identity from the Family-F2 support geometry and proves that the first four F2 common-power rows are forced by the literal Keller equation in the rational function field. Their polynomiality therefore forces the K2/K3/K4 divisibility conditions. The first genuine homogeneous freedom occurs exactly at depth five and is `span(R^4)`.
 
-The calculation narrows the missing attachment theorem: the recurrence itself is not the gap. The remaining gap is the legal standardization/support transport and the polynomial divisibility needed to make the common-power particular coefficients live in the original source ring.
+The recurrence and the K1--K4 common-power skeleton are therefore no longer part of the attachment gap. What remains is the legal standardization/support transport from an actual degree-`(75,125)` Keller pair to the normalized F2 band packet, followed by the invariant depth-five-and-later conditions.
 
 ## 1. Literal toric chart for the F2 edge
 
-The corrected F2 source-band dictionary uses the carrier monomial
+The corrected F2 source-band dictionary uses
 
 ```text
 w = x y^5.
@@ -22,14 +22,14 @@ x = w t^-5,
 y = t.
 ```
 
-For the degree-`(75,125)` F2 source bands, the leading P and Q faces have pole orders `15` and `25` in this chart. Define
+For the degree-`(75,125)` F2 bands the leading P and Q faces have pole orders `15` and `25`. Define
 
 ```text
 p(t,w) = t^15 P(w t^-5,t),
-q(t,w) = t^25 Q(w t^-5,t).
+q(t,w) = t^25 Q(w t^-5,t),
 ```
 
-Thus
+so
 
 ```text
 P=t^-15 p,
@@ -38,241 +38,281 @@ p=sum_{i>=0} p_i(w)t^i,
 q=sum_{j>=0} q_j(w)t^j.
 ```
 
-The chart is an actual monomial substitution on the torus. Its source determinant is
+The coordinate determinant is
 
 ```text
 det d(x,y)/d(t,w) = -t^-5.
 ```
 
-Therefore `J_xy(P,Q)=kappa` is equivalent to
+Thus `J_xy(P,Q)=kappa` becomes
 
 ```text
-J_tw(P,Q) = -kappa t^-5.
+J_tw(P,Q)=-kappa t^-5.
 ```
 
 ## 2. Exact all-row Keller recurrence
 
-A direct derivative gives
+Direct differentiation gives
 
 ```text
 J_tw(P,Q)
- = t^-41 [
-     -15 p q_w + 25 p_w q
-     + t(p_t q_w - p_w q_t)
-   ].
+=t^-41[-15p q_w+25p_w q+t(p_tq_w-p_wq_t)].
 ```
 
-Hence, with prime denoting `d/dw`, define
+With prime denoting `d/dw`, put
 
 ```text
-E_k = sum_{i+j=k}
-      [ (i-15) p_i q_j' + (25-j) p_i' q_j ].
+E_k=sum_{i+j=k}[(i-15)p_i q_j'+(25-j)p_i' q_j].
 ```
 
 Then the complete literal source system is
 
 ```text
-E_k = 0       for k<36,
-E_36 = -kappa.
+E_k=0       for k<36,
+E_36=-kappa.
 ```
 
-The number `36` is therefore not a model label or numerical accident. It is the exact first row at which the nonzero Keller constant can enter in the F2 toric chart:
+The first nonzero Keller endpoint is therefore row `36` for the structural reason
 
 ```text
-41 - 5 = 36.
+(15+25+1)-5=36.
 ```
 
-This explains the `OMEGA36` nomenclature of the independent source-band calculation from the original Jacobian equation itself.
+This independently explains the `OMEGA36` source-band label.
 
-## 3. Leading common power and normalized binomial law
+## 3. Leading common power
 
-The F2 leading edge has the standard common-power form
+The F2 leading edge has
 
 ```text
-p_0 = lambda_P R(w)^3,
-q_0 = lambda_Q R(w)^5,
+p_0=lambda_P R(w)^3,
+q_0=lambda_Q R(w)^5,
 ```
 
-with `deg R=4` in the normalized F2 carrier. Introduce normalized formal series
+with `lambda_P lambda_Q !=0` and `deg R=4` in the normalized F2 packet.
+
+For normalized formal series
 
 ```text
-PH = 1 + a_1 T + a_2 T^2 + ...,
-QH = 1 + b_1 T + b_2 T^2 + ... .
+PH=1+a_1T+a_2T^2+...,
+QH=1+b_1T+b_2T^2+...,
 ```
 
-The exact common-root relation is
+the common-power branch is
 
 ```text
-PH^5 = QH^3,
+PH^5=QH^3,
+QH=PH^(5/3).
 ```
 
-or `QH=PH^(5/3)` at the chosen leading branch. The first coefficients are
+Its first coefficients are
 
 ```text
-b_1 = 5 a_1/3,
+b_1=5a_1/3,
 
-b_2 = 5(a_1^2+3a_2)/9,
+b_2=5(a_1^2+3a_2)/9,
 
-b_3 = -5(a_1^3-18a_1a_2-27a_3)/81,
+b_3=-5(a_1^3-18a_1a_2-27a_3)/81,
 
-b_4 = 5(a_1^4-9a_1^2a_2+54a_1a_3+27a_2^2+81a_4)/243.
+b_4=5(a_1^4-9a_1^2a_2+54a_1a_3+27a_2^2+81a_4)/243.
 ```
 
-For the literal F2 bands through depth four,
+Through depth four the literal F2 dictionary has
 
 ```text
-a_1 = P14/(lambda_P R^3),
-a_2 = P13/(lambda_P R^3),
-a_3 = P12/(lambda_P R^3),
-a_4 = P11/(lambda_P R^3).
+a_1=P14/(lambda_P R^3),
+a_2=P13/(lambda_P R^3),
+a_3=P12/(lambda_P R^3),
+a_4=P11/(lambda_P R^3).
 ```
 
-Consequently the first two forced Q bands are
+Therefore the common-power rational particulars are
 
 ```text
-Q24 = (5/3)(lambda_Q/lambda_P) R^2 P14,
+Q24 = 5 lambda_Q R^2 P14/(3 lambda_P),
 
-Q23 = 5 lambda_Q
-      (3 lambda_P R^3 P13 + P14^2)
-      /(9 lambda_P^2 R).
+Q23 = 5 lambda_Q(3 lambda_P R^3 P13+P14^2)
+      /(9 lambda_P^2 R),
+
+Q22 = 5 lambda_Q(
+          27 lambda_P^2 R^6 P12
+         +18 lambda_P R^3 P13 P14
+         -P14^3)
+      /(81 lambda_P^3 R^4),
+
+Q21 = 5 lambda_Q(
+          81 lambda_P^3 R^9 P11
+         +54 lambda_P^2 R^6 P12 P14
+         +27 lambda_P^2 R^6 P13^2
+         -9 lambda_P R^3 P13 P14^2
+         +P14^4)
+      /(243 lambda_P^4 R^7).
 ```
 
-The second formula exposes the first nontrivial original-ring condition:
+The point of the next section is that these are not optional carrier choices: the actual Keller rows force them in `C(w)`.
+
+## 4. Homogeneous residual operator and rational uniqueness
+
+Assume rows below depth `d` agree with the common-power particular. Keep `p` fixed and change only `q_d` by a residual `h(w)`. The row-`d` change is
 
 ```text
-R | P14^2.
+-15p_0 h'+(25-d)p_0'h
+=-3 lambda_P R^2[5Rh'-(25-d)R'h].                 (1)
 ```
 
-This is exactly the divisibility reported as the K2/source-band condition in the independent F2 calculation. The higher displayed binomial coefficients similarly reproduce the rational common-power particulars whose polynomiality becomes the K3/K4 root-jet problem.
-
-Thus the early F2 carrier equations are not a separate heuristic ansatz. They are the common-power particular solution of the literal toric Keller recurrence.
-
-## 4. The homogeneous residual operator
-
-The crucial point is what remains after subtracting a common-power particular at row `d`.
-
-Keep `p` fixed and change only the depth-`d` coefficient of `q` by a residual `h(w)`. Since all lower coefficients are unchanged, the row-`d` change is exactly
+Hence every homogeneous residual satisfies
 
 ```text
--15 p_0 h' + (25-d) p_0' h.
+5Rh'-(25-d)R'h=0,                                  (2)
 ```
 
-Using `p_0=lambda_P R^3`, this is
+and in an algebraic extension its nonzero solutions are
 
 ```text
--3 lambda_P R^2
- [ 5 R h' - (25-d) R' h ].                       (1)
+h=c R^((25-d)/5).                                  (3)
 ```
 
-Therefore every homogeneous residual satisfies
-
-```text
-5 R h' - (25-d) R' h = 0,                         (2)
-```
-
-whose rational solutions are
-
-```text
-h = c R^((25-d)/5).                                (3)
-```
-
-This is the exact F2 analogue of the homogeneous row modes isolated repeatedly in R23/R24.
-
-## 5. First resonance occurs exactly at depth five
-
-For `d=1,2,3,4`, the exponent in (3) has denominator five:
+For `d=1,2,3,4`, the exponents are
 
 ```text
 24/5, 23/5, 22/5, 21/5.
 ```
 
-Since `R` is a nonconstant polynomial of degree four, it cannot have every root multiplicity divisible by five. Hence no nonzero polynomial `h` exists at those depths. Once the common-power particular is polynomial, the literal row has no additional polynomial homogeneous freedom.
-
-At `d=5`, however,
+There is no nonzero solution of (2) in `C(w)`. Indeed, if `h in C(w)^*`, then at every finite root `alpha` of `R`,
 
 ```text
-(25-d)/5 = 4,
+ord_alpha(h)=((25-d)/5) ord_alpha(R).
 ```
 
-and the homogeneous kernel is exactly
+Because `5` is coprime to `25-d` for `d=1..4`, every root multiplicity of `R` would have to be divisible by five. Their sum is `deg R=4`, impossible.
+
+This rational-function argument is stronger than a polynomial-mode statement: it does **not** require the common-power particular to be polynomial first. The difference
 
 ```text
-h = c R^4.
+actual q_d - rational common-power particular
 ```
 
-This matches the independently reported depth-five kernel
+lies in `C(w)` and solves (2), so it must vanish.
+
+Therefore the literal Keller recurrence forces
 
 ```text
-span(R^4)
+q_d = q_d^(common power)
 ```
 
-with no coordinate guessing. The five-periodic resonance is forced by the literal source recurrence.
+for every `d=1..4`.
 
-## 6. The depth-five support shift and the corrected shear
+## 5. Original-ring divisibility is forced, not assumed
 
-The F2 native support changes at the same depth. Through depths `1..4`, the band points have the form
+The actual toric coefficients `q_d(w)` come from the literal polynomial source band and are polynomials in `w`. Since the rational common-power expressions above are equal to the actual `q_d`, they must be polynomial.
+
+At depth two this immediately gives
 
 ```text
-P: (3+k, d+5k),
-Q: (5+k, d+5k),
+R | P14^2.                                          (K2)
 ```
 
-so extraction of `x^3 y^d` and `x^5 y^d` leaves ordinary polynomials in `w=xy^5`.
+At depths three and four it gives the exact higher divisibility conditions
 
-At depth five the first points move to
+```text
+R^4 |
+  27 lambda_P^2 R^6 P12
+ +18 lambda_P R^3 P13 P14
+ -P14^3,                                            (K3)
+```
+
+and
+
+```text
+R^7 |
+  81 lambda_P^3 R^9 P11
+ +54 lambda_P^2 R^6 P12 P14
+ +27 lambda_P^2 R^6 P13^2
+ -9 lambda_P R^3 P13 P14^2
+ +P14^4.                                            (K4)
+```
+
+These are precisely the kind of original-ring root-jet/divisibility conditions that had been treated as part of the carrier attachment. Once the normalized F2 leading/support packet is legally reached, K1--K4 follow directly from the actual Keller equation and polynomiality of its literal source bands.
+
+This is the main new mathematical gain of the note.
+
+## 6. First resonance occurs exactly at depth five
+
+For `d=5`, equation (3) becomes
+
+```text
+h=cR^4.
+```
+
+Thus the first homogeneous kernel is exactly
+
+```text
+span(R^4).
+```
+
+The five-periodic resonance is forced by the literal source recurrence; it is not a carrier convention.
+
+## 7. Depth-five native support shift and corrected shear
+
+The support changes at the same depth. For `d=1..4`, band points have
+
+```text
+P: (3+k,d+5k),
+Q: (5+k,d+5k).
+```
+
+At depth five they begin
 
 ```text
 P10: (2,0),(3,5),...,(13,55),
 Q20: (4,0),(5,5),...,(23,95).
 ```
 
-Relative to the old carrier normalization this is one extra factor `w^-1` on both sides. Therefore the literal depth-five substitutions are
+Relative to the previous carrier normalization, both sides acquire one `w^-1` shift. Hence
 
 ```text
-a_5 = P10/(lambda_P w R^3),
-Q20 = lambda_Q w R^5 b_5.
+a_5=P10/(lambda_P w R^3),
+Q20=lambda_Q w R^5 b_5.
 ```
 
-If the first-resonance parameter `tau_1` is introduced by
+If the resonance parameter `tau_1` is introduced by
 
 ```text
 [T^5](PH^5-QH^3)
- = tau_1 lambda_Q/(lambda_P^2 w R),
+=tau_1 lambda_Q/(lambda_P^2 w R),
 ```
 
 then exact algebra gives
 
 ```text
 Q20(tau_1)-Q20(0)
- = - tau_1 lambda_Q^2 R^4/(3 lambda_P^2).
+=-tau_1 lambda_Q^2 R^4/(3 lambda_P^2).
 ```
 
-There is **no `1/w` pole** in the corrected literal band. Therefore depth-five source polynomiality does not kill the resonant scalar; the invariant object is indeed the quotient by `span(R^4)`. This reproduces the later repaired F2 support-shift result and rejects the older, stronger claim that `tau_1` is forced to zero by a spurious `w=0` pole.
+There is no `1/w` pole. Literal depth-five polynomiality therefore does **not** force `tau_1=0`; the invariant datum is the quotient by `span(R^4)`. This agrees with the repaired F2 support-shift calculation and explicitly rejects the older spurious-pole inference.
 
-## 7. What is now attached and what remains open
+## 8. Exact attachment achieved, and the remaining gap
 
-The following interface is now exact at the level of the literal source equation:
+At the level of any source pair already in the normalized F2 support packet, the following chain is now proved:
 
 ```text
-F2 edge w=xy^5
+w=xy^5
  -> toric chart (x,y)=(w t^-5,t)
- -> pole orders (15,25)
- -> endpoint row 36
- -> common-power law PH^5=QH^3
- -> no homogeneous modes at depths 1..4
- -> first homogeneous mode span(R^4) at depth 5
- -> corrected depth-five support shift leaves that mode polynomial.
+ -> exact endpoint row 36
+ -> leading (3,5) common power
+ -> actual rows 1..4 equal the rational common-power particulars
+ -> polynomial source bands force K2/K3/K4 divisibility
+ -> first homogeneous freedom is span(R^4) at row 5
+ -> corrected row-5 support leaves that freedom polynomial.
 ```
 
-This is already enough to rule out a false strategy: one must **not** try to remove the depth-five scalar by local polynomiality or by a noncanonical target shear.
+So the missing theorem is **not** the K1--K4 source recurrence anymore.
 
-What remains genuinely load-bearing is narrower:
+What remains load-bearing is:
 
-1. prove the standard-pair-to-literal-band support dictionary for the actual `(75,125)` Keller pair under the published F2 coordinate changes;
-2. prove the divisibility/polynomiality conditions making the common-power particulars at depths `2..4` actual source polynomials, rather than rational carrier expressions;
-3. carry the quotient class at depth five, not a chosen representative, into the K5/K7 Hermite conditions;
-4. identify which of those later conditions is invariant under the legal coordinate changes used in standardization.
+1. prove that the published standardizing coordinate changes take an actual degree-`(75,125)` Keller pair into exactly this normalized F2 literal support packet, with all coefficient guards used above;
+2. transport the row-five quotient class modulo `R^4`, not a chosen representative, into the corrected K5/K7 Hermite conditions;
+3. prove that the later obstruction consumed is invariant under every legal standardization choice;
+4. if that later obstruction has survivors, lift one survivor back through the actual coordinate chain and record the first exact source equation that fails or succeeds.
 
-The recurrence and the location/nature of the first resonance are no longer part of the gap.
-
-`check_f2_first_resonance_crosswalk.py` independently verifies the displayed binomial coefficients, the exact homogeneous operator, the resonance pattern, the native support shift, and the corrected polynomial shear term.
+`check_f2_first_resonance_crosswalk.py` verifies the displayed binomial coefficients, `Q24..Q21`, the homogeneous operator, resonance exponents, depth-five support shift, and corrected polynomial shear term by exact symbolic algebra. Finite symbolic replay is evidence for these identities only, not for the published reduction or unrestricted JC2.
