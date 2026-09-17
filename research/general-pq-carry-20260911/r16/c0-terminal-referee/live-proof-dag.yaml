@@ -1,104 +1,71 @@
 metadata:
-  checkpoint: 17
+  checkpoint: 18
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: 81a719672f0d3a03a98e841463a299eb6b8a818e
-  observed_main: e262301b6d0c5362bbb776b189bbce4ae1033252
-  observed_repeated_face: a40b65e7c684c19ae20433fa52d66d2447d4c82f
-  observed_r20_approxroot: 43026cc822f7212951bed7381178c4ee8a846c98
+  previous_checkpoint: 3cc3c5d1d1094a892306033abe48f012cf65eba9
+  observed_main: 122cffd3b4d6e1a4fdcd0682ddb644d207e5ca23
+  observed_workers: []
   terminal_verdict: OPEN
   terminal_success: false
 
 requested_delta:
   REQUESTED_R16_R15_ONESHOT_REFS:
     label: DUPLICATE
-    statement: 'Requested refs are absent live; integrated pins unchanged.'
-  CONTROLLER_RETIREMENT:
+    statement: 'All requested refs remain absent live; integrated pins unchanged.'
+  CONTROLLER_REF:
     label: DUPLICATE
-    statement: 'Main retired the controller after integrating checkpoints 14-15; checkpoint 16 survives as an unmerged commit and is preserved as a merge parent of checkpoint 17.'
+    statement: 'Controller checkpoint 17 was integrated into main and the worker ref retired. The ref was recreated non-forcibly from current main before checkpoint 18.'
 
 new_results:
-  MAIN_R20_PRODUCT_RULE:
-    label: INVALID
-    source: e262301b6d0c5362bbb776b189bbce4ae1033252
-    statement: 'r20-compositeness/00-top-equation.md has an extraneous E_i in j A_j E_i J(D,E_i); its restricted carry proof is not accepted.'
-  R20_CANONICAL_DADIC:
-    label: INDEPENDENT-PASS
-    source: 43026cc822f7212951bed7381178c4ee8a846c98
-    statement: 'Exact all-index D-adic Jacobian formula; C_(r+s-1)=r*pi_1 J(D,e_(s-1)); Keller implies deg_Y J(D,e_(s-1))<n for all r,s,n.'
-  R20_FABER_SCALARITY:
-    label: INDEPENDENT-PASS
-    source: 43026cc822f7212951bed7381178c4ee8a846c98
-    statement: 'Every coefficient in the Faber expansion of a polynomial Keller mate is a complex scalar. All canonical D-digits l>=r then vanish automatically for scalar Faber combinations.'
-    guard: 'High equations do not force selected scalar channels to vanish; low digits plus original support remain.'
-  RF_RESONANT_GAUGE:
-    label: INDEPENDENT-PASS
-    source: a40b65e7c684c19ae20433fa52d66d2447d4c82f
-    statement: 'If s-1=rk, Q->Q+cP^k preserves RNS and shifts e_(s-1) by c exactly.'
-  R20_RESIDUE_AB_RELATION:
-    label: INDEPENDENT-PASS
-    source: e262301b6d0c5362bbb776b189bbce4ae1033252
-    statement: 'At r=2, A0=1, B0-A0=1, simple alpha and p1(alpha)!=0, Keller implies p1(alpha)C''(alpha)=p1'(alpha)C'(alpha).'
-    guard: 'p1=lambda C''? No: the surviving family is p1=lambda*C_prime; relation is nontrivial but satisfiable.'
-  R20_DICRITICAL_TOTAL_RAMIFIED:
-    label: CONDITIONAL
-    source: e262301b6d0c5362bbb776b189bbce4ae1033252
-    statement: 'Assuming H-gen total ramification, the repeated-face branch has finite Q-limit and generic image projection degree one, contradicting imported Chau degree pair for r>=2.'
-    guard: 'Split clusters occur and are not covered.'
-  RF_RATIONAL_TORSION_ISOMORPHISM:
-    label: INDEPENDENT-PASS
-    source: a40b65e7c684c19ae20433fa52d66d2447d4c82f
-    statement: 'V/(A+C_delta) is isomorphic to Tor_C[P](A/delta(A)); denominator primes of rational primitives are vertical.'
-    guard: 'No finite generation or universal nonzero obstruction.'
-  KALIMAN_APPROXROOT_TRANSFER:
-    label: INVALID
-    source: e262301b6d0c5362bbb776b189bbce4ae1033252
-    statement: 'Irreducible fibres of P do not imply primitive approximate root; Kaliman shear is not RNS-compatible.'
-  R20_RESIDUE_RANK:
+  R21_FABER_TENSION:
     label: DUPLICATE
-    statement: 'Rank-zero matrix is immediate from checkpoint-16 weighted annihilator identity.'
+    source: 122cffd3b4d6e1a4fdcd0682ddb644d207e5ca23
+    statement: 'Reproves checkpoint-17 Faber scalarity and automatic vanishing of all canonical D-digits l>=r; repairs the same extra-E_i bug already audited.'
+    guard: 'High channels have no additional filtering content after Faber scalarity.'
+  GGV_SLOPE_ONE_PRIOR_ART:
+    label: INDEPENDENT-PASS
+    source: research/r21-ggv-lowerside/01-collision-verdict.md
+    statement: 'GGV arXiv:1605.09430 Corollary 1.6 is a minimality-free no-slope-one theorem for Jacobian pairs, with exact-differential proof mechanism matching the bare checkpoint-13 A=B exclusion.'
+    guard: 'Does not subsume checkpoint-13 arbitrary-slope residue coefficient or source-automorphism covariance.'
+  R20_ZERO_ROOT_FACE_GAP:
+    label: INDEPENDENT-PASS
+    source: ecef0d76112f49bdac91d33fe07ee03477e4aa19
+    statement: 'R20 dicritical construction requires a nonzero root alpha of C; for C=c X^h it is vacuous. Zero-root/pure-monomial faces are a separate gap from split clusters.'
+  R21_REVERSE_AF:
+    label: EXACT-COMPUTATION
+    source: 982841cf934ff6d2decffa25498d23309f745228
+    statement: 'At (72,108), H=x^35 y, M=1, one bounded family and selected perturbations fail the first reverse-A_f compatibility layer.'
+    guard: 'No exhaustive corner, perturbation, M, or degree-shape coverage.'
+  R21_LOW_DIGITS_ARTIFACT:
+    label: INVALID
+    source: 122cffd3b4d6e1a4fdcd0682ddb644d207e5ca23
+    statement: 'verification.json reports FAIL on a check that the current script makes algebraically tautological (A=[0,1] gives P=D and P-D=0). Artifact is not accepted as evidence from current script.'
+    guard: 'Low-digit mathematical route remains OPEN; this is an evidence/provenance failure.'
 
-controls:
-  DADIC_EXTRA_FACTOR:
-    label: NEGATIVE-CONTROL
-    statement: 'D=Y^4, P=Y^12+Y^7, Q=Y^16+XY^15 gives C6=-12Y^2 and refutes main extra-E_i formula.'
-  RESIDUE_AB_SURVIVOR:
-    label: NEGATIVE-CONTROL
-    statement: 'p1=lambda*C_prime satisfies the A<B Delta=0 relation identically; not a Keller survivor.'
-  SPLIT_CLUSTER:
-    label: NEGATIVE-CONTROL
-    statement: 'P=x^2y^4-6xy^3+(9+x^3)y^2 has face (X-3)^2 but splits into two index-one branches; H-gen is not automatic.'
-
-terminal_frontier:
-  LOW_FABER_AND_NATIVE_SUPPORT:
-    label: OPEN
-    statement: 'High canonical channels scalarize but do not kill Faber coefficients; use C0..C_(r-1) with literal pullback support.'
-  SPLIT_CLUSTER_NONPROPER_GEOMETRY:
-    label: OPEN
-  COUPLED_AB_DELTA:
-    label: OPEN
-  RNS_COUPLED_STAIRCASE:
-    label: OPEN
-  CONDUCTOR_UNIT:
-    label: OPEN
-  G1_UNIVERSAL_FE:
-    label: OPEN
-  D1_ZERO_DIFFERENT:
-    label: OPEN
-  P3_P2:
-    label: OPEN
-  HC3_U4:
-    label: OPEN
-  X3_X2:
-    label: OPEN
+reviewed_frontier:
+  R20_FABER_SCALARITY: {label: INDEPENDENT-PASS, source: checkpoint-17}
+  R20_CANONICAL_DADIC: {label: INDEPENDENT-PASS, source: checkpoint-17}
+  R20_DICRITICAL_TOTAL_RAMIFIED: {label: CONDITIONAL, source: checkpoint-17}
+  LOW_FABER_AND_NATIVE_SUPPORT: {label: OPEN}
+  SPLIT_CLUSTER_NONPROPER_GEOMETRY: {label: OPEN}
+  ZERO_ROOT_MONOMIAL_FACE: {label: OPEN}
+  COUPLED_AB_DELTA: {label: OPEN}
+  RNS_COUPLED_STAIRCASE: {label: OPEN}
+  CONDUCTOR_UNIT: {label: OPEN}
+  G1_UNIVERSAL_FE: {label: OPEN}
+  D1_ZERO_DIFFERENT: {label: OPEN}
+  P3_P2: {label: OPEN, guard: 'selected finite-image and c_E>=2 premises mandatory'}
+  HC3_U4: {label: OPEN}
+  X3_X2: {label: OPEN}
 
 verification:
   independent_checks:
-    - 'all-index D-adic reconstruction/top channel: three exact parameter tuples'
-    - 'Y^4 main-formula falsifier: exact canonical digits'
-    - 'resonant target gauge: exact symbolic e_(s-1) shift'
-    - 'A<B eta_1 formula: exact symbolic r=2,3,5'
+    - 'Primary arXiv text: GGV Corollary 1.6 and Theorem 1.5 read and matched to no-slope-one claim.'
+    - 'R21 Faber resolution compared to independently passed checkpoint-17 theorem; no double promotion.'
+    - 'Zero-root gap checked directly from R20 nonzero-root antecedent.'
+    - 'Low-digit JSON/current-script contradiction checked from exact checked-in code.'
+  reverse_af_checker: INSPECTED_NOT_REPLAYED
   producer_suites_wholesale: NOT_RUN
   full_repository_gate: NOT_RUN
   lean_build: NOT_RUN

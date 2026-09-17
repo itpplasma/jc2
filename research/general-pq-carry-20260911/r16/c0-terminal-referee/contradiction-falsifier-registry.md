@@ -1,22 +1,17 @@
 # R16-C0 contradiction and falsifier registry
 
-17 September 2026. Checkpoint 17. F01-F135 from checkpoint 16 and its ancestry remain operative at their published scopes. Rational/formal controls are never polynomial JC2 counterexamples; finite checks are never universal proofs.
+17 September 2026. Checkpoint 18. F01-F148 from checkpoint 17 and its ancestry remain operative at their published scopes. Rational/formal controls are never polynomial JC2 counterexamples; finite checks are never universal proofs.
 
 | ID | Label | Exact result, control, or rejected inference |
 |---|---|---|
-| F136 | INVALID | Current-main `r20-compositeness/00-top-equation.md` uses `j A_j E_i J(D,E_i)` in the product rule. The correct term is `j A_j J(D,E_i)`. Its stated restricted carry proof is not load-bearing. |
-| F137 | INDEPENDENT-PASS | Correct all-rank canonical formula: `C_k=sum pi_(k-i-j)J(a_i,e_j)+sum pi_(k-i-j+1)[j e_j J(a_i,D)+i a_i J(D,e_j)]`; hence `C_(r+s-1)=r pi_1 J(D,e_(s-1))` for all ranks. |
-| F138 | INDEPENDENT-PASS | Faber scalarity: every coefficient in a polynomial Keller mate's Faber expansion is in C. For scalar Faber combinations all canonical D-digits `l>=r` vanish automatically, so high channels cannot force selected scalars to zero. |
-| F139 | INDEPENDENT-PASS | Resonant gauge: if `s-1=rk`, the legal target shear `Q->Q+cP^k` shifts `e_(s-1)` by `c` and preserves RNS support and Jacobian. |
-| F140 | INDEPENDENT-PASS | Narrow A<B relation: for `r=2`, `A0=1`, `B0-A0=1`, simple alpha and `p1(alpha)!=0`, Keller residue vanishing forces `p1(alpha)C''(alpha)-p1'(alpha)C'(alpha)=0`. |
-| F141 | NEGATIVE-CONTROL | `p1=lambda*C'` satisfies F140 identically. The relation is real but is not a contradiction without coupled P,Q information. |
-| F142 | CONDITIONAL | Under H-gen total ramification, a repeated first-face branch has finite Q-limit and generic degree-one target projection, incompatible with imported Chau `(mr,ms)` component degrees for `r>=2`. |
-| F143 | NEGATIVE-CONTROL | `P=x^2y^4-6xy^3+(9+x^3)y^2` has face `(X-3)^2` but splits into two index-one branches. H-gen is not automatic. |
-| F144 | INDEPENDENT-PASS | Rational primitive obstruction is exactly fibre torsion: `V/(A+C_delta) ~= Tor_C[P](A/delta(A))`. This is an interface theorem, not finite generation. |
-| F145 | INVALID | Unrestricted transfer `all P-fibres irreducible => approximate root primitive` is false: `P=x+(y^2+y)^2,Q=y` is an automorphism with all P-fibres irreducible and composite square approximate root. Kaliman's actual shear is also not RNS-compatible. |
-| F146 | DUPLICATE | Residue-pairing rank zero follows identically from F123/checkpoint-16 weighted annihilation; its finite rank tables add no new theorem. |
-| F147 | OPEN | Terminal approximate-root/Faber obstruction is now in low digits `C_0,...,C_(r-1)` plus literal RNS pullback support, not in unresolved high carry arithmetic. |
-| F148 | OPEN | Split repeated clusters remain outside the dicritical graph exclusion; branch-by-branch target limits and proper image degrees are not proved. |
+| F149 | DUPLICATE | R21 Faber tension rederives checkpoint-17 scalarity: actual Keller mates have scalar Faber coefficients and all canonical D-digits `l>=r` vanish automatically. Main's extra-`E_i` product-rule bug is now repaired, but no new terminal constraint is created. |
+| F150 | INDEPENDENT-PASS | GGV arXiv:1605.09430 Corollary 1.6 states minimality-free that a Jacobian-pair component has no Newton edge of slope one. Theorem 1.5 uses the same exact-differential/Laurent-coefficient mechanism. Checkpoint-13 bare A=B exclusion is prior art, not novel. |
+| F151 | INDEPENDENT-PASS | Zero-root scope correction: R20 dicritical construction chooses a nonzero root alpha of C. If `C=c X^h`, the construction is vacuous; the pure-monomial face is a separate geometric gap from split clusters. |
+| F152 | EXACT-COMPUTATION | Reverse-A_f packet at `(72,108)`, `H=x^35 y`, `M=1` obstructs one top-slice family and selected support-breaking perturbations. It is bounded search evidence only. |
+| F153 | INVALID | `research/r21-low-digits/verification.json` reports FAIL on `P=D, P-D=0`, but the current script constructs exactly `A=[0,1]`, hence `P=D`; the artifact is stale/inconsistent with current code and cannot certify the packet. |
+| F154 | OPEN | Low canonical digits `C_0,...,C_(r-1)` plus literal RNS support remain the active algebraic route; no accepted R21 low-digit theorem is published yet. |
+| F155 | OPEN | Repeated-face geometry now has two independent uncovered regions: split clusters and pure-monomial/zero-root faces. |
+| F156 | OPEN | No actual polynomial bracket-one pair, decoded JC2 counterexample, universal finite-end theorem, unit-different theorem, or guarded P2/P3 attachment closure has appeared. |
 
 ## Scope guards retained
 
@@ -33,6 +28,6 @@
 
 ## Execution scope
 
-Fresh GitHub refs and exact files were read. Independent algebra checks covered the corrected D-adic product/digit formulas at three parameter tuples, the exact current-main extra-factor falsifier, the resonant target gauge, and the A<B `eta_1` formula for `r=2,3,5`. No producer suite, repository-wide gate, Lean build or formal proof was rerun.
+Fresh GitHub refs and exact current-main files were read. GGV Corollary 1.6 and Theorem 1.5 were independently checked in the primary arXiv text. The R21 Faber result was compared against checkpoint 17's independently passed theorem rather than promoted twice. The zero-root gap was reconstructed from the explicit nonzero-root antecedent. Reverse-A_f was inspected but not replayed. The low-digit verification/current-script contradiction was checked directly. No producer suite, repository-wide gate, Lean build or formal proof was rerun.
 
 OPEN
