@@ -144,9 +144,8 @@ def check_task1() -> None:
     q1, rem1 = sp.div(sp.Poly(predicted1, y), sp.Poly(D1, y))
     idx1 = r1 + s1 - 1
     actual1 = digs1[idx1] if idx1 < len(digs1) else sp.Integer(0)
-    check("r=1 control: same bookkeeping still self-consistent in the vacuous case",
-          sp.expand(q1.as_expr() - (actual1 if False else q1.as_expr())) == 0
-          and sp.expand(predicted1 - rem1.as_expr() - D1 * q1.as_expr()) == 0)
+    check("r=1 control: same clean-channel formula still correctly predicts TrueDigit[r+s-1]",
+          sp.expand(q1.as_expr() - actual1) == 0)
 
 
 # ----------------------------------------------------------- task 2 checks

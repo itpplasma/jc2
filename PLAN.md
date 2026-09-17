@@ -147,19 +147,17 @@ still running. Follow-through below. Map: `research/r20/README.md`.
 
 Ranked. Items 1 and 2 are single finite questions; do them first.
 
-1. **Compute the TRUE highest canonical `D`-adic channel.** My earlier reading,
-   that the top equation is `J(D,E_{s-1})=0`, is **refuted by carry**
-   (`R19_DADIC_CARRY_FALSIFIER`): a total-degree comparison does not identify
-   the top channel of the *reduced* expansion. So write
-   `R = sum A_i D^i`, `S = sum E_j D^j` with every `deg_y` below `deg_y D`,
-   reduce modulo `D` first, and only then read the highest coefficient - it
-   mixes `J(D,E_{s-1})`, `J(R,D)`, `J(R,S)` and lower `E_j` through carries.
-   The referee's Faber channels `c_m` are canonical scalars and may be the
-   safer basis (`R19_FABER_CHANNEL_EQUIVALENCE`). Only after that channel is
-   in hand does any centralizer or compositeness question become well posed -
-   and note that the Kaliman transfer to compositeness is itself refuted
-   (`R19_KALIMAN_TRANSFER_FALSIFIER`), surviving only under nondivisibility.
-   The frame algebra is NOT by itself an RNS descent.
+1. **Extend the carry-safe channel past `r=2`, `v<=3`**
+   (`R20_CARRY_SAFE_CHANNEL`). The repaired top equation is now in hand: no raw
+   term reaches index `r+s-1`, so that channel receives only
+   `carry(r J(D,E_{s-1}))`, and `J(P,Q)=kappa` therefore forces
+   **`deg_y J(D,E_{s-1}) < v`** - the correct condition, strictly weaker than
+   the vanishing I claimed and the carry falsifier refuted. It is proved
+   uncontaminated only for `r=2` (any `v`) or `v<=3` (any `r`); for `r>=3`,
+   `v>=4` one family may reach the same channel, and settling that is the gap.
+   Note that neither this nor exact vanishing constrains a CONSTANT `E_{s-1}`,
+   so the Tschirnhausen-shift step is still owed. The frame algebra is NOT by
+   itself an RNS descent.
 2. **Kill the `A<B` coefficient.** `Res_gamma(x dy)=0` closed slope one; for
    `A<B` it forces one later Puiseux coefficient `[tau^{B-A}]X` to vanish,
    which the first signed face does not determine.

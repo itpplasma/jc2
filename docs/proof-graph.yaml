@@ -705,6 +705,27 @@ nodes:
   - research/r20-residue-rank/01-rank-tables.md
 
 
+- id: R20_CARRY_SAFE_CHANNEL
+  status: AUTHOR-PROOF
+  depends_on: [R19_DADIC_CARRY_FALSIFIER, R19_APPROXIMATE_ROOT_FRAME]
+  statement: "The canonical digit of the D-adic expansion satisfies TrueDigit_k = digit(RawCoeff_k) + carry(RawCoeff_{k-1}). The unreduced sum has RawCoeff_{r+s-2} = r J(D,E_{s-1}) and nothing else, and no raw term reaches index r+s-1 at all, so channel r+s-1 can only receive carry(r J(D,E_{s-1})). Degree bounds on every competing family show it is uncontaminated whenever r=2 (any v) or v<=3 (any r), giving TrueDigit_{r+s-1} = r carry_D(J(D,E_{s-1}))."
+  result: "J(P,Q)=kappa forces that digit to vanish, so the correct necessary condition at the carry-safe channel is deg_y J(D,E_{s-1}) < v - strictly WEAKER than J(D,E_{s-1})=0, which the carry falsifier had already refuted. This is the repaired version of the question the dashboard asked this afternoon."
+  boundary: "Restricted to r=2 or v<=3. For r>=3 with v>=4 the family j A_j E_i J(D,E_i) can reach index r+s-1; whether it actually does is the named open gap. Neither this condition nor exact vanishing constrains a CONSTANT E_{s-1} at all - the Tschirnhausen-shift heuristic is worked only to first order."
+  files:
+  - research/r20-compositeness/00-top-equation.md
+  - research/r20-compositeness/02-verdict.md
+  - research/r20-compositeness/check_compositeness.py
+  checker: research/r20-compositeness/check_compositeness.py
+
+- id: R20_COMPOSITE_FIBRE_LEMMA
+  status: AUTHOR-PROOF
+  statement: "If D = Phi(h) with deg Phi >= 2 then D - c is reducible for every c, the repeated-root case of Phi(T)-c included."
+  result: "The core lemma survives even though the P-to-D transfer that would have used it is refuted. Also: J(D,E)=0 with deg_y E < deg_y D holds exactly when E lies in C[h] with h-degree below deg Phi, so a primitive D forces E constant and a composite D admits genuine nonconstant survivors."
+  boundary: "Says nothing about whether delta_r(P) can be composite under RNS - that is R20_COMPOSITE_D_RNS_TARGET."
+  files:
+  - research/r20-compositeness/01-classification.md
+  - research/r20-compositeness/check_compositeness.py
+
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.

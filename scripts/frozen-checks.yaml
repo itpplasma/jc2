@@ -369,6 +369,33 @@ R19_KALIMAN_TRANSFER_FALSIFIER:
   provenance: gate-run
   result: PASS
   seconds: 0.37
+R20_CARRY_SAFE_CHANNEL:
+  cap_seconds: 600
+  command:
+  - python3 research/r20-compositeness/check_compositeness.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/r20-compositeness/00-top-equation.md: cdbbac91c7bdbd37a0a1daee07b7aebce8f4eab61c2c4cd6e0984118abd684a2
+    research/r20-compositeness/02-verdict.md: 5a1f6ec9231d94fe65d71066ffd6649f1eba3da5ea26a30f333e5275988ee743
+    research/r20-compositeness/check_compositeness.py: bcdd4391e5a4b49188f60ce772b1d4cdb86c9bd696cfa9566f688cf74905240d
+  provenance: gate-run
+  result: PASS
+  seconds: 0.68
+R20_COMPOSITE_FIBRE_LEMMA:
+  cap_seconds: 600
+  command:
+  - python3 research/r20-compositeness/check_compositeness.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/r20-compositeness/01-classification.md: 0a4cc5dc3bd8552016388622cbc1a1686991518d7501665ef915a0982425e58e
+    research/r20-compositeness/check_compositeness.py: bcdd4391e5a4b49188f60ce772b1d4cdb86c9bd696cfa9566f688cf74905240d
+  provenance: gate-run
+  result: PASS
+  seconds: 0.68
 R20_DICRITICAL_RAMIFIED:
   cap_seconds: 600
   command:
