@@ -24,7 +24,7 @@ W=a^rT_K,\qquad c=\kappa/r\ne0,
 \boxed{uaW'-a'W=ca.} \tag{2}
 \]
 
-The point of this note is that (2), unlike the homogeneous rows, contains the nonzero Keller constant and has a sharp repeated-root consequence.
+The constant row gives an exact multiplicity classifier. The full triangular recurrence gives a second, independent theorem: the first native lower row has at least half of the full `a^r` multiplicity at every repeated root.
 
 ## 1. The constant-row W is automatically polynomial
 
@@ -156,7 +156,7 @@ a(y)=\prod_{W(\gamma)=0}(y-\gamma)^{m_\gamma},} \tag{12}
 
 with zero exponents omitted. Conversely, any square-free polynomial W for which all numbers in (9) are nonnegative integers produces by (12) a monic polynomial `a` satisfying (2). Thus (9)-(12) are an exact classification of the single-edge constant-row equation.
 
-This classification is useful because it shows both what has been proved and what has **not** been proved: repeated roots are restricted, but they are not eliminated.
+This classification is useful because it shows both what has been proved and what has **not** been proved: repeated roots are restricted, but they are not eliminated by the constant row alone.
 
 ## 5. Moment identities for the multiplicities
 
@@ -188,9 +188,7 @@ Since the left side is `deg a=v`, every solution with `deg W>=2` satisfies
 \boxed{v=u\,\deg W.} \tag{16}
 \]
 
-For `deg W=1`, direct leading-coefficient comparison replaces (16).
-
-These moment equations are exact finite global constraints on the repeated-root multiplicities and positions. They may be valuable when coupled to the exchanged y-edge, but they alone do not imply square-freeness.
+For `deg W=1`, direct leading-coefficient comparison replaces (16). In that case W has one zero and (12) shows that `a` is a pure power of one linear factor; its multiplicity is `v!=u`.
 
 ## 6. Exact repeated-root survivor of the constant row
 
@@ -219,30 +217,194 @@ solves (2) exactly.
 
 These are `NEGATIVE-CONTROL`s against the stronger claim that the constant row by itself excludes all repeated roots. They are not Keller pairs and do not satisfy the second edge or the complete native finite-support system.
 
-## 7. Consequences for valuation growth
+## 7. Exact homogeneous-row valuations
 
 For a preconstant nonzero homogeneous channel, note 01 gives
 
 \[
-\operatorname{ord}_\alpha T_k=\frac{m(M-k)}u. \tag{20}
+\operatorname{ord}_\alpha T_k=\frac{m(M-k)}u,\qquad 1\le k<M, \tag{20}
 \]
 
-This is an exact corrected-row valuation, but it is **not** an increasing lower bound on the native `p_j`. The corrected `T_k` contain rational combinations of several native rows and powers of `a^{-1}`. In particular, no implication
+and `T_M` is constant because its homogeneous equation is `ua T_M'=0`.
+
+Equation (20) by itself is only a corrected-row valuation; it cannot be read directly as a native `p_j` divisibility statement. The next theorem obtains such a statement by using the **exact triangular relation between native and corrected rows**, rather than by iterating (20) informally.
+
+## 8. All-row half-divisibility theorem
+
+### Theorem
+
+For every RNS pair with
 
 \[
-\operatorname{ord}_\alpha(p_1)\ge \lceil m/2\rceil
-\quad\Longrightarrow\quad
-\operatorname{ord}_\alpha(p_1)\ge m
+r,s>1,\qquad \gcd(r,s)=1,
 \]
 
-has been proved here.
-
-For `(r,s)=(2,3)`, the existing `AUTHOR-PROOF` still gives only
+and every root `alpha` of `a`, if
 
 \[
-a\mid p_1^2,
+m=\operatorname{ord}_\alpha a,
+\qquad n=\operatorname{ord}_\alpha p_1,
 \]
 
-hence locally `ord_alpha(p_1)>=ceil(m/2)`. The full constant row now excludes the sub-stratum `m=u`, but the explicit model (17) shows that multiplicities different from `u` remain algebraically compatible with the constant-row equation.
+then
 
-The remaining target is therefore not simply “iterate the homogeneous valuation inequality”; it must use the native polynomial rows, finite original support, the second edge, or a literal U2 divisibility consumer.
+\[
+\boxed{2n\ge rm.} \tag{21}
+\]
+
+Equivalently,
+
+\[
+\boxed{a^r\mid p_1^2.} \tag{22}
+\]
+
+This is `PROVED-HERE` and uses rows through `k=M=su`; it is not a finite-prefix extrapolation.
+
+### Proof
+
+Put `t=x^{-1}` and
+
+\[
+H(t)=1+\sum_{i\ge1}A_i t^i,
+\qquad A_i=\frac{p_i}{a^r}. \tag{23}
+\]
+
+The formal rectification is
+
+\[
+\xi=xH^{1/N}.
+\]
+
+Define native residual coefficients by
+
+\[
+Q-\beta P^{s/r}=x^M\sum_{k\ge1}R_k t^k. \tag{24}
+\]
+
+Since
+
+\[
+Q-\beta a^s\xi^M=\sum_{j\ge1}T_j\xi^{M-j},
+\]
+
+we have the exact triangular generating identity
+
+\[
+\boxed{
+\sum_{k\ge1}R_k t^k
+=
+\sum_{j\ge1}T_j t^j H^{c_j},
+\qquad
+c_j=\frac{M-j}{N}=\frac{su-j}{ru}.
+} \tag{25}
+\]
+
+Assume for contradiction that `2n<rm` and set
+
+\[
+d=rm-n>\frac{rm}{2}. \tag{26}
+\]
+
+Then
+
+\[
+\operatorname{ord}_\alpha A_1=-d. \tag{27}
+\]
+
+For `i>=2`, polynomiality of `p_i` gives only the crude but sufficient bound
+
+\[
+\operatorname{ord}_\alpha A_i\ge-rm. \tag{28}
+\]
+
+Consider a monomial contributing to `[t^ell]H^c` with `e_1` copies of `A_1` and `q` factors among `A_i`, `i>=2`. Its weighted degree condition gives
+
+\[
+\ell-e_1=\sum_{i\ge2}i e_i\ge2q. \tag{29}
+\]
+
+Its valuation relative to the pure `A_1^ell` valuation `-ell d` is at least
+
+\[
+(\ell-e_1)d-qrm\ge q(2d-rm)>0. \tag{30}
+\]
+
+Thus whenever the pure `A_1^ell` coefficient is present, it is the unique lowest-valuation contribution; even when that generalized-binomial coefficient vanishes, (30) still yields the lower bound
+
+\[
+\operatorname{ord}_\alpha [t^\ell]H^c\ge-\ell d. \tag{31}
+\]
+
+For the **raw** power `H^{s/r}`, the pure coefficient never vanishes: since `r>1` and `gcd(r,s)=1`, `s/r` is not an integer, so
+
+\[
+\binom{s/r}{k}\ne0\quad\text{for every }k\ge0. \tag{32}
+\]
+
+Hence the coefficient `R_k` in (24) contains a unique lowest-valuation contribution from `A_1^k`, of valuation
+
+\[
+V_k=sm-kd, \tag{33}
+\]
+
+provided this number is negative; the polynomial `q_k` cannot cancel a negative valuation.
+
+Now take exactly
+
+\[
+k=M=su. \tag{34}
+\]
+
+By (26),
+
+\[
+V_M=sm-Md<0. \tag{35}
+\]
+
+For each `1<=j<M`, the homogeneous equation gives, when `T_j` is nonzero,
+
+\[
+\operatorname{ord}_\alpha T_j
+=
+\frac{m(M-j)}u
+=
+sm-\frac{jm}{u}. \tag{36}
+\]
+
+Combining (31) and (36), every correction term on the right of (25) contributing to `R_M` has valuation at least
+
+\[
+sm-\frac{jm}{u}-(M-j)d. \tag{37}
+\]
+
+Subtracting (33) at `k=M` gives
+
+\[
+j\left(d-\frac{m}{u}\right)>0, \tag{38}
+\]
+
+because `d>rm/2>=m/u` for `r>=2,u>=1`, with strictness supplied by (26).
+
+Finally `T_M` itself is a constant, hence has nonnegative valuation. Therefore the unique negative-valuation term of `R_M` from (33) cannot be canceled anywhere in the exact triangular identity (25). Contradiction.
+
+This proves (21), and factor-by-factor valuation gives (22).
+
+### Consequences
+
+1. The earlier second-row conclusion `a^{2r-s}|p_1^2` in the sector `r<s<2r` is strictly superseded by
+   \[
+   a^r\mid p_1^2.
+   \]
+2. For `r=2`,
+   \[
+   \boxed{a\mid p_1} \tag{39}
+   \]
+   for every admissible coprime `s>1`, with no square-free hypothesis on `a`.
+3. In particular, the repeated-root loophole in the `(r,s)=(2,3)` third-row analysis is completely closed, but (21) is stronger and does not rely on the explicit third-row formula.
+4. For `r>2`, (21) gives the exact local lower bound
+   \[
+   \operatorname{ord}_\alpha p_1\ge\left\lceil\frac{r\,\operatorname{ord}_\alpha a}{2}\right\rceil,
+   \]
+   but does not by itself supply the all-row divisibility pattern required by U2/BP.
+
+The surviving global problem is therefore no longer the first repeated-root row. It is propagation from this native half-divisibility plus the monomial short-edge theorem to the complete source-line/all-row hypotheses required by a terminal consumer.
