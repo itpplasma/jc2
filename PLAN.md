@@ -117,8 +117,8 @@ polynomial information over new necessary identities.
    has a nonzero root.
 
    Owner: `chris`
-   Status (chris, 17 Sep 17:50): zero-root face independently passed; finish
-   the split-cluster target-image degree obstruction; expected end 18 Sep.
+   Status (chris, 17 Sep 18:02): branchwise finite limits proved by Sol; Astra
+   is auditing the residual target-monodromy architecture; expected end 18 Sep.
 
 2. **Coupled `A<B` Liouville relation — `R20_RESIDUE_AB_RELATION`.**
    Feed `Delta=0`, especially the survivor `p_1=lambda C'`, into the complete
