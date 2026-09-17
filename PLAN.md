@@ -4,25 +4,21 @@
 
 ## Terminal contract
 
-For arbitrary `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, either construct `A,B in C[U,V]` with all four identities
-
-```text
-A(P,Q)=x,  B(P,Q)=y,  P(A,B)=U,  Q(A,B)=V,
-```
-
-or exhibit exact characteristic-zero polynomial `P,Q` with constant nonzero Jacobian and a rigorous noninvertibility certificate. Formal, Laurent, rational, local, or finite-degree substitutes are not terminal success.
+For arbitrary `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, either construct `A,B in C[U,V]` with
+`A(P,Q)=x`, `B(P,Q)=y`, `P(A,B)=U`, `Q(A,B)=V`, or exhibit exact characteristic-zero polynomial `P,Q` with constant nonzero Jacobian and a rigorous noninvertibility certificate. Formal, Laurent, rational, local, or finite-degree substitutes are not terminal success.
 
 ## Canonical chain
 
 ```text
 reviewed minimal-counterexample reduction to literal RNS
-        -> R23 pre-parameter nonsplitting
-        -> R24 polynomial common-prefix globalization
-        -> R24 full terminal Newton equation
-        -> R25 all-order formal saturation control
-        -> R25_NATIVE_RESTRICTED_BEZOUT_COKERNEL     [PRIMARY OPEN]
-        -> native algebraization / legal descent OR exact polynomial survivor
-        -> ORIGINAL_DEGREE_ONE / COUNTEREXAMPLE
+ -> R23 pre-parameter nonsplitting
+ -> R24 polynomial common-prefix globalization
+ -> R24 full terminal Newton equation
+ -> R25 all-order formal saturation control
+ -> R25 first native boundary stratification
+ -> R25_NEXT_NATIVE_ROW / collision-conductor       [PRIMARY OPEN]
+ -> native algebraization / legal descent OR exact polynomial survivor
+ -> ORIGINAL_DEGREE_ONE / COUNTEREXAMPLE
 ```
 
 Read first:
@@ -30,173 +26,157 @@ Read first:
 - `research/r24-common-prefix/01-global-polynomial-prefix.md`;
 - `research/r24-common-prefix/02-terminal-newton-and-controls.md`;
 - `research/r25-terminal-algebraization/00-transverse-saturation.md`;
+- `research/r25-terminal-algebraization/01-first-native-cokernel.md`;
 - `docs/route-ledger.md`, `docs/literature.md`, `docs/literature-statements.yaml`, `docs/proof-graph.yaml`.
 
 The complete pre-R25 dashboard is archived by immutable-blob pointer in `docs/history/PLAN-before-r25-native-algebraization-20260917.md`.
 
 ## Standing normal form
 
-The positive route still reduces a degree-minimal hypothetical nonautomorphism to
+The positive route reduces a degree-minimal hypothetical nonautomorphism to
 
 ```text
-H=x^u y^v,  u,v>0, u!=v, 1<r<s, gcd(r,s)=1,
+H=x^u y^v, u,v>0, u!=v, 1<r<s, gcd(r,s)=1,
 P=H^r+U,
 Q=beta H^s+V,
 H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa,
 ```
 
-with `U,V` in their literal closed native rectangles. Excluding every such polynomial solution closes the positive route; constructing one with certified noninvertibility closes the negative route.
+with `U,V` in their literal closed native rectangles. Excluding every such polynomial solution closes the positive route; constructing one with certified noninvertibility closes the negative route. Published degree/arithmetic restrictions remain filters, not a proof.
 
-Classical numerical constraints remain filters, not a proof: in a counterexample `u+v=gcd(deg P,deg Q)>=16`, with the additional published arithmetic restrictions recorded in `docs/literature-statements.yaml`. Low-parameter CAS remains a regression oracle only.
+## R24/R25 established frontier
 
-## What R24 actually achieved
+Work first in the strongest sector: primitive normal `(1,2)`, `u` even, `v>u`, maximal-span squarefree face, simple nonzero root, `delta=2v-u`.
 
-Work first in the strongest sector: primitive normal `(1,2)`, `u` even, `v>u`, maximal-span squarefree face, simple nonzero root, and `delta=2v-u`.
+R24 proves that the selected `r`-th root of the normalized `P`-series is Laurent-polynomial for every row `<2 delta`. Native support pulls coefficients through `j=delta+1` back to an actual polynomial approximate root in `C[x,y]`. Its remainder loses the northeast corner and ordinary degree, but this is not yet legal Keller descent: the approximate root need not be a coordinate or lie in `C[P,Q]`.
 
-The selected `r`-th root of the normalized `P`-series is Laurent-polynomial through every row `<2 delta`. Native support then pulls the coefficients through `j=delta+1` back to an **actual polynomial approximate root in C[x,y]**. The residual `P-H_+^r` loses the northeast corner and ordinary degree.
-
-This is genuine original-ring progress, but not yet legal Keller descent: the approximate root need not be a coordinate or lie in `C[P,Q]`.
-
-The first native support failure is sharp. At root row
+At the first possible native failure,
 
 ```text
-j=delta+2
+j=delta+2,   t^2 z = 1/y.
 ```
 
-the first newly allowed term pulls back as
+After `z=h(t)+t^delta W`,
 
 ```text
-t^2 z = 1/y.
-```
-
-This is the first place where formal/Laurent root construction can leave the original polynomial ring.
-
-R24 also derived the complete terminal equation after
-
-```text
-z=h(t)+t^delta W:
-P=sum A_n(W)t^n,  Q=sum B_n(W)t^n,
+P=sum A_n(W)t^n, Q=sum B_n(W)t^n,
 deg A=r, deg B=s, C(A,B)=C(W),
 J_(t,W)(P,Q)=kappa*t^(delta-2)/z.
 ```
 
-The lower cross terms at the first nonzero row are essential. In `(r,s)=(2,3)` the strongest sector reduces to a nodal limiting target rather than a cusp. A fixed native nodal control is killed by the complete scalar-Faber/Laurent-cancellation equations, but that computation is not yet uniform in the lower coefficients of `P`.
-
-## R25 route-changing control
-
-For a general formal transverse deformation
-
-```text
-P=A+sum_(n>=1) a_n(W) eps^n,
-Q=B+sum_(n>=1) b_n(W) eps^n,
-```
-
-the exact determinant recurrence is
+For formal transverse coefficients the exact recurrence is
 
 ```text
 n(a_n B' - A' b_n) + F_n = c_(n-1).
 ```
 
-R25 proves that once `gcd(A',B')=1`, even the degree-restricted Bezout maps
+R25 proves that ordinary degree-restricted Bezout maps are onto when `gcd(A',B')=1`; an explicit nodal terminal curve even has an all-order formal thickening with the exact transformed determinant. Therefore unrestricted terminal rows, bare Bezout, pure W-degree counts, and formal all-order solvability are parked. Native algebraization is the missing information.
+
+## First native boundary — exact delta=4 stratification
+
+The first restricted-support calculation is complete in
 
 ```text
-T_k : C[W]_(<=r-2+k) x C[W]_(<=s-2+k)
-      -> C[W]_(<=r+s-3+k),
-T_k(u,v)=u B'-A'v
+(u,v;r,s)=(2,3;2,3), delta=4.
 ```
 
-are surjective for every `k>=0`.
-
-More strongly, the nodal terminal curve
+A legal determinant-one diagonal source scaling normalizes the chosen face root to `1`. R24 has `d1=0`, so the complete pre-splitting prefix is
 
 ```text
-A=W^2-1,
-B=W^3-W
+h(t)=1+A*t^2+B*t^3.
 ```
 
-has `C(A,B)=C(W)`, is immersed, and has the off-diagonal collision `W=1,-1`; nevertheless it admits an **all-order formal thickening satisfying the exact transformed Keller determinant** `kappa*t^(delta-2)/z` with uniformly tiny `W`-degrees.
+At terminal order `n=6`, let `V_6^P,V_6^Q` be the fresh coefficients coming from the literal P/Q rectangles and vanishing at every lower t-order.
 
-Therefore the following are now parked as standalone producers:
-
-- more unrestricted terminal rows;
-- a bare Bezout or `gcd(A',B')=1` argument;
-- pure `W`-degree counts;
-- formal all-order solvability at the terminal scale.
-
-They cannot distinguish a genuine polynomial Keller survivor from the formal nodal control. The missing information is precisely **native algebraization**.
-
-## Primary producer — R25_NATIVE_RESTRICTED_BEZOUT_COKERNEL
-
-Do not enlarge the formal category. At each terminal order `n`, derive the exact finite-dimensional coefficient spaces
+For the constant prefix `A=B=0`,
 
 ```text
-V_n^P, V_n^Q subset C[W]
+V_6^P=span(W,W^2),
+V_6^Q=span(1,W,W^2,W^3).
 ```
 
-that actually come from the original two-dimensional RNS rectangles after the already-proved common-prefix recentering. They are not to be replaced by mere degree intervals.
-
-Then study the restricted map
+With nodal limit `A0=W^2`, `B0=beta*W^3+bW`, `beta*b!=0`, the restricted map
 
 ```text
-T_n : V_n^P x V_n^Q -> C[W],
-T_n(u,v)=u B'-A'v,
+T_6(u,v)=u(3*beta*W^2+b)-2*W*v
 ```
 
-and the exact endpoint class
+has image `span(W,W^2,W^3,W^4)` in `C[W]_(<=4)`. The cokernel is the constant coefficient.
+
+The complete R24 nodal jet has
 
 ```text
-[c_(n-1)-F_n] in C[W] / im(T_n).
+P=W^2+a_* t^3+O(t^4),
+Q=beta W^3+bW+(3/2)beta a_* W t^3+O(t^4),
+a_*!=0.
 ```
 
-### Immediate tactics
+Thus `F_6=(9/2) beta a_*^2`. Since `kappa*t^2/(1+t^4 W)` has no `t^5` term, `c_5=0`. The required class is a nonzero constant, outside `im(T_6)`.
 
-1. **Start at the first native defect exposed by R24:** the row corresponding to root coefficient `j=delta+2`, where `1/y` first becomes support-allowed in the formal root.
-2. Derive `V_n^P,V_n^Q` directly from the literal `(x,y)` exponent rectangles, including all lower-prefix substitutions and lower transverse terms.
-3. Compute the rank/cokernel of `T_n` before inserting the Keller right-hand side. Preregister the expected codimension; no post-hoc row selection.
-4. Insert the full inhomogeneous scalar-Faber/Laurent-cancellation constraints from R24, not their associated-graded shadows.
-5. A nonzero cokernel functional on the Keller endpoint is a genuine sector exclusion. If the class vanishes, solve it and advance exactly one native boundary row.
-6. Keep constructive symmetry: persistent solvability should be turned into an **algebraization algorithm** for an exact polynomial candidate, not another conditional reduction.
+**Result: the constant-prefix delta=4 quadratic-cubic nodal survivor is excluded.**
 
-This mechanism passes the repository uniformity filter: the admissible spaces and the cokernel class depend on the actual prefix/support coefficients, not just the weights.
+The obstruction is not universal. If `B=0,A!=0`,
 
-## Secondary producer — terminal collision / conductor
+```text
+V_6^P=span(W-2A^2,(W-2A^2)(W+A^2)),
+```
 
-If the restricted native cokernel remains zero through the first algebraization boundary, stop row work. Use the global information that survived R25 instead.
+and `V_6^Q` adds `1,(W-A^2)^3`; a maximal Bezout minor is `-32*A^2*b`, so `T_6` is onto. If `B!=0`, exact elimination gives a constant direction in `V_6^P` and `V_6^Q=C[W]_(<=3)`, again making `T_6` onto.
 
-An immersed degree-`r` terminal normalization cannot be closed merely by immersion; a nonproper component compatible with the existing Chau/Abhyankar-Moh interface must retain global nontriviality, concretely an off-diagonal collision in the nodal model. Feed that collision into the already-developed divided-difference/conductor machinery together with the native deformation.
+Therefore
 
-Success must be one of:
+```text
+codim im(T_6)=1 iff A=B=0,
+codim im(T_6)=0 iff (A,B)!=(0,0).
+```
 
-- exclude the off-diagonal collision under the full original polynomial equations;
-- lower the target field degree;
-- prove the polynomial approximate root belongs to the legal descent/target ring;
-- or obtain an exact polynomial Keller survivor whose collision certifies noninvertibility.
+The checker reports `40/40` exact PASS and includes independent direct-substitution native witnesses. This is a scoped sector theorem/control, not unrestricted JC2.
 
-Do not revive generic self-intersection, boundary-tree, or conductor-only arguments that the ledger already falsifies.
+## Primary producer — next native row
 
-## High-leverage literature check
+Do not recompute row six. Condition on `(A,B)!=(0,0)`, solve its native equation, then advance exactly one boundary row while retaining:
 
-Before attempting to prove target-ring membership directly, verify from the primary source the classical intersection theorem attributed to S. S. Wang: for a characteristic-zero polynomial Keller pair, `C(P,Q) intersect C[x,y]=C[P,Q]`. If the exact statement and hypotheses apply, the algebraization target can be weakened to proving the R24 polynomial approximate root lies in the **target fraction field** `C(P,Q)`; Wang would then upgrade it automatically to `C[P,Q]`. Until primary-source verification is recorded in `docs/literature-statements.yaml`, this is a literature lead, not a dependency.
+- literal two-dimensional RNS rectangles, not W-degree caps;
+- every lower-prefix substitution term;
+- the full inhomogeneous `F_n`;
+- the scalar-Faber/Laurent-cancellation constraints from R24;
+- all zero-coefficient strata separately.
+
+Split `A!=0,B=0` and `B!=0` before rank computation. Pre-register the native rank/cokernel before inserting the Keller right-hand side. If the class is nonzero, exclude that stratum. If the map is onto, retain the constructive solution and advance one row.
+
+This is an instance-varying support/rank mechanism and passes the repository uniformity filter.
+
+## Stop rule / collision-conductor fallback
+
+If the next native rows remain saturated on all surviving prefix strata, stop the row staircase. Use the global data that survived R25: the terminal normalization is immersed and a surviving nonproper component must retain an off-diagonal collision. Feed that collision into the existing divided-difference/conductor machinery together with the native deformation.
+
+Success must exclude the collision under the full polynomial equations, lower the target field degree, prove legal target-ring/descent membership, or produce an exact polynomial Keller survivor with a noninvertibility certificate. Do not revive generic self-intersection, conductor-only, edge/row-only, high-channel, residue-rank, or broad fixed-support routes already killed in `docs/route-ledger.md`.
+
+## Literature lead
+
+Primary-source verification is still needed for the theorem attributed to S. S. Wang:
+
+```text
+C(P,Q) intersect C[x,y] = C[P,Q]
+```
+
+for a characteristic-zero polynomial Keller pair. Until its exact statement and hypotheses are verified and recorded in `docs/literature-statements.yaml`, it is not a dependency. If valid here, target-ring membership could be reduced to proving the R24 approximate root lies in `C(P,Q)`.
 
 ## Counterexample symmetry
 
-The formal nodal thickening is not a plane counterexample because its square-root/formal integration need not algebraize to the native polynomial lattice. But it supplies a constructive blueprint. Every time the restricted cokernel vanishes, retain the solution and test whether the recursion terminates/algebraizes inside the RNS rectangles. A negative result counts only after exact `P,Q in C[x,y]`, exact `J(P,Q)=kappa!=0`, and an independent collision or generic-degree certificate.
-
-## Parked without a new producer
-
-Raw high D-adic/Faber-channel vanishing; support-independent finite dual certificates; broad fixed-support CAS escalation; raw low-row continuation; pure terminal Bezout/immersion; unrestricted approximate-root Tschirnhausen changes mislabeled as legal source moves; target-eliminant polynomiality alone; generic H9/H10; conductor-only closure; generic boundary-tree/minimality arguments; and any route already retired in `docs/route-ledger.md`.
+Whenever a native restricted cokernel vanishes, retain the exact solution and test whether the recursion terminates/algebraizes inside the RNS rectangles. A negative result counts only after exact `P,Q in C[x,y]`, exact `J(P,Q)=kappa!=0`, and an independent collision or generic-degree certificate.
 
 ## Evidence
 
-- R23 common-prefix/control audit: scoped exact checks retained in its packet.
-- R24 global-prefix checker: `660/660` exact assertions PASS after the terminal reconciliation.
-- R24 terminal-Newton checker: `78/78` exact assertions PASS.
-- R25 terminal-saturation checker: `97/97` exact assertions PASS.
+- R24 global-prefix checker: `660/660` PASS.
+- R24 terminal-Newton checker: `78/78` PASS.
+- R25 terminal-saturation checker: `97/97` PASS.
+- R25 first-native-cokernel checker: `40/40` PASS.
 
 These computations verify named algebra and controls only. R24/R25 universal statements remain **AUTHOR-PROOF** until separately reviewed. No repository-wide formal proof is claimed.
 
 ## Exact next action
 
-Compute the first **native restricted Bezout cokernel** at the `j=delta+2` algebraization boundary, first for the `(r,s)=(2,3)` nodal normal form with arbitrary allowed lower coefficients, using the complete scalar-Faber cancellation equations. Generalize only after that sector either closes or yields a reusable constructive algebraization step.
+In `(2,3;2,3), delta=4`, impose `(A,B)!=(0,0)`, solve the now-surjective native `n=6` equation, and compute the **next** exact native restricted Bezout cokernel with all scalar-Faber cancellation equations present. If both nonconstant-prefix strata remain saturated, pivot immediately to the terminal collision/conductor producer.
 
 Terminal verdict: **OPEN**.
