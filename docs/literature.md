@@ -54,6 +54,8 @@ opposite to the one the route needed.
 | Friedland 2001 | Ann. Polon. Math. 76, 101-112, `10.4064/ap76-1-10` | Finitely generated modules and cohomologies attached to the Jacobian problem | Module finiteness is not polynomial descent |
 | Dubouloz, Kishimoto 2016 | Nagoya Math. J. 223, 1-20, `10.1017/nmj.2016.22` | Families of affine ruled surfaces, existence of cylinders | Surface-side input only; no plane Keller consequence |
 | Bonnet, Venereau 2008 | arXiv:0808.1821 | Relations between the leading terms of a polynomial AUTOMORPHISM; two elementary proofs of Jung-van der Kulk | Its hypothesis is automorphism, never Keller; applying it to a Keller pair assumes the conclusion |
+| Makar-Limanov 2021 | arXiv:2106.06869 | The Newton polytope of a minimal counterexample; a sharper geometric-degree estimate; a new proof of Abhyankar's two-characteristic-pair case | Abstract read only |
+| Guccione, Guccione, Valqui 2016/17 | arXiv:1605.09430v2 | Restrictions on the lower side of H(P) for a standard minimal pair, discarding corners and infinite families of Heitmann's Theorem 2.25 | The likeliest published collision with our slope-one closure; not yet read in full |
 | Guccione, Guccione, Valqui 2017 | J. Algebra 471, 13-74, `10.1016/j.jalgebra.2016.08.039` | Elementary proof of Heitmann's `gcd >= 16`; shape of possible counterexamples | Degree-gcd minimality is **not** degree-sum minimality without the bridge lemma |
 
 ## B. Applicability to the live frontier

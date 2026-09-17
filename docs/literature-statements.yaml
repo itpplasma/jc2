@@ -588,3 +588,24 @@ statements:
   our_notation: "Excludes mu = 4 only under the single-dicritical-component restriction. The general mu = 4 exclusion is deferred by the authors to a companion paper we do not have."
   uses: [ORIGINAL_DEGREE_ONE]
   caveats: "The local file literature/domrina-orevkov-1998.pdf is DEFECTIVE - it holds only the paper's one-page bibliography. The statement was read from the genuine article on Math-Net.Ru. Replace the local file."
+
+- id: GGV16-LOWERSIDE
+  paper: ggv-2016-standard-pairs
+  cite: "Guccione, Guccione, Valqui, arXiv:1605.09430v2, abstract and introduction"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "JC2 false and (P,Q) a standard minimal pair"
+  statement: "The Newton polygon H(P) satisfies several previously unknown restrictions, which discard some of the corners of Heitmann's Remark 7.9 and some of the infinite families of his Theorem 2.25. The paper also confirms the four small-degree pairs (64,48), (50,75), (56,84), (66,99)."
+  our_notation: "Directly narrows the corner target list we imported from Heitmann, whose Theorem 2.25 is unproved in its own source. It concerns the LOWER SIDE of the polygon, the region adjacent to our slope analysis, so it is the likeliest published collision with the slope-one closure and must be read in full before any novelty claim."
+  uses: [R18_CORNER_IDENTIFICATION, R17_SLOPE_ONE_SECTOR_CLOSED]
+  caveats: "Only the abstract and the opening of the introduction were read. The restrictions themselves are not yet extracted."
+
+- id: ML21-POLYTOPE
+  paper: makar-limanov-2021-polytope
+  cite: "Makar-Limanov, On the Newton polytope of a Jacobian pair, arXiv:2106.06869v1, abstract"
+  read: primary-text
+  status: QUOTED-CHECKED
+  statement: "The Newton polytope attached to a minimal counterexample is introduced and described, giving a sharper estimate for the geometric degree of a Jacobian pair and a new proof of Abhyankar's two-characteristic-pair case."
+  our_notation: "A 2021 treatment of exactly our object. The geometric degree is Chau's deg_geo = mu, which enters our Euler arithmetic chi_P = mu + r t, so a sharper estimate feeds R19_EULER_ARITHMETIC directly."
+  uses: [R19_EULER_ARITHMETIC, R18_CORNER_IDENTIFICATION]
+  caveats: "Abstract only. Attribution corrected: this is Makar-Limanov, not GGV as the audit reported."

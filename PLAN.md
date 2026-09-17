@@ -69,16 +69,14 @@ all edge and axis rows are retained. Excluding this closes the positive route;
 one solution is a genuine nondivisible-degree counterexample.
 
 **The survivor is numerically constrained** (`R18_LITERATURE_DEGREE_CONSTRAINTS`,
-checked). `deg P=r(u+v)`, `deg Q=s(u+v)`, `gcd = u+v`, so the published bounds
-give `u+v >= 16`, composite, `!= 2p`, and `max(r,s)(u+v) >= 125` unless
-`(deg P,deg Q)=(72,108)` - which is exactly `(u+v,r,s)=(36,2,3)`, the unique
-surviving shape below max degree 125. Compositeness is per-pair, not about the
-minimum. Every CAS-corpus parameter point dies for every `(r,s)`, and `(32,48)`
-is not a possible counterexample shape.
-Heitmann 1990 is read: our `(u,v)` **is** his upper-right corner `(D,E)`, the
-1993 corrigendum touches only his Theorem 2.5, and the gcd bound needs no
-minimality bridge. His corner-to-`(p,q)` list is submitted *without proof*, so
-it is a target list, not a constraint.
+checked). `gcd = u+v` must be `>= 16`, composite and `!= 2p`, and
+`max(r,s)(u+v) >= 125` unless `(deg P,deg Q)=(72,108)`, i.e.
+`(u+v,r,s)=(36,2,3)`, the unique surviving shape below degree 125. Every
+CAS-corpus parameter point dies for every `(r,s)`; `(32,48)` is not a possible
+shape.
+Heitmann 1990 is read: our `(u,v)` is his upper-right corner `(D,E)`, the
+corrigendum touches only Theorem 2.5, and his corner list is submitted
+*without proof* - a target list, not a constraint.
 
 **The face is forced, not exceptional.** The shared signed face makes the first
 mixed Newton face literally `C(X)^r`, so every nonzero root multiplicity is
@@ -88,31 +86,26 @@ that shape can appear. Do not count the first-face simple-root exclusion as an
 independent restriction; it is redundant given the shared face.
 
 **The slope-one sector is closed** (`R17_SLOPE_ONE_SECTOR_CLOSED`,
-independent-pass). On a Keller pair `dR = Q dP + kappa x dy` with `R` and
-`A_F` explicit integrals; on a normalized fibre branch through a nonzero face
-root the exact differential has zero residue while `Res(kappa x dy)` does not.
-It is individual-place and **survives arbitrary root multiplicity** - the first
-mechanism here that handles repeated faces instead of avoiding them. The method
-has an exact boundary: for `x = tau^A X`, `y = tau^-B`,
-`Res(x dy) = -B [tau^{B-A}] X`, so `A>B` is vacuous, `A=B` is the proved case,
-and `A<B` forces a later coefficient of `X` to vanish - the named next target.
-`Res(x dy)` is also invariant under every polynomial source automorphism up to
-the factor `J(Phi)`, so no hidden source change can manufacture it.
+independent-pass). On a Keller pair `dR = Q dP + kappa x dy`; on a normalized
+fibre branch through a nonzero face root the exact differential has zero residue
+while `Res(kappa x dy)` does not. Individual-place, and it **survives arbitrary
+root multiplicity** - the first mechanism here that handles repeated faces. Its
+boundary is exact: `Res(x dy) = -B[tau^{B-A}]X`, so `A>B` is vacuous, `A=B` is
+the proved case, `A<B` leaves one later coefficient. `Res(x dy)` is invariant
+under polynomial source automorphisms up to `J(Phi)`. Prior-art audit: not found
+in 22 papers and five search passes; nearest hit Heitmann Lemma 2.1.
 
-**Two falsifiers define what a closing argument must use.** (1) Rational:
-`C=x(1+xy)`, `Z=y/(1+xy)`, `P=C^r`, `Q=C^s+Z/(rC^(r-1))` - exact bracket one,
-monomial boundary roots, every edge tower integrable, genuine finite poles; any
-edge-only or row-only closure dies here. (2) Polynomial-`Q`: `H=y^2(xy-alpha)`,
-`P=H^2+1/y`, `Q=H^3+(3/2)y(xy-alpha)`, `J=3/2`, all lower corrected channels
-vanishing, `T_10=-3/[8(z-alpha)]` - so "corrected pole implies original pole"
-is dead, and the only failing hypothesis is polynomiality of `P`.
+**Falsifiers a closing argument must survive** are collected in
+`docs/route-ledger.md` section 3, now twelve of them: the rational bracket-one
+control with finite poles, the polynomial-`Q` corrected-pole control, the
+`D`-adic carry witness, the composite-approximate-root automorphism, and the
+rest.
 
 **The bridge** (`R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE`): turn native row and
-endpoint data into a violation of the original polynomial support wedges of
-*both* components at once - equivalently, read the corrected endpoint vector
-`W(alpha)-W(beta)=-kappa(alpha-beta)/(rd)` as original affine polar data, or
-prove `H=Res_z(DP,DQ)` is a unit. The RNS solver, the log-chart closer and the
-conductor lane each stopped exactly here, from different directions.
+endpoint data into a violation of the original support wedges of *both*
+components at once - equivalently read the corrected endpoint vector as
+original affine polar data, or prove `H=Res_z(DP,DQ)` is a unit. Three lanes
+stopped exactly here from different directions.
 
 **Stop test.** The route converges only if the next theorem consumes the
 endpoint vector as original polar data, derives a simultaneous two-component
@@ -124,24 +117,18 @@ proof method and look for a theorem about that normal form.
 ## Secondary frontiers
 
 **Arbitrary-rank last row** (`ARBITRARY_DEGREE_LAST_ROW`). Generalize the
-rank<=3 original-field connection, trace-dual denominator removal and
-highest-`p` termination to arbitrary rank. R17 adds the original-fibre
-determinant identities, the MC family theorem and a falsifier of the
-criticality extension. Missing: polynomiality does not force the index to be a
-unit - which is degree one again, so fund this as a sector-theorem factory.
+rank<=3 original-field connection and trace-dual denominator removal to
+arbitrary rank. R17 adds the original-fibre determinant identities, the MC
+family theorem and a falsifier of the criticality extension. Missing:
+polynomiality does not force the index to be a unit - degree one again. Fund as
+a sector-theorem factory.
 
-**Poisson / Danielewski search** (`POISSON_BRACKET_ONE`). For even `n`,
-`B_n=C[q,w,r]/(q^n r-w(w-1))` with a decoder: `{F,G}=1` gives `J=1` and a
-collision.
-Excluded so far, without mate-degree bounds where stated: fixed `q/r`, one-
-sided weights, weighted-homogeneous coordinates, broad and monomial affine `r`,
-separated-potential and shear families, `F=a r^m+q^k`, every LND Hamiltonian
-pencil, chart-degree <=2 first coordinates, a constant-`wr` cubic family and
-multiplicity-four `(4,6)` bottoms. A survivor is two-sided of chart degree >=3.
-None found. Keep bounded. Full list: `docs/route-ledger.md`.
+**Poisson / Danielewski search** (`POISSON_BRACKET_ONE`). `{F,G}=1` on
+`B_n=C[q,w,r]/(q^n r-w(w-1))` decodes to a plane counterexample. A long list of
+families is excluded (`docs/route-ledger.md`); a survivor is two-sided of chart
+degree >=3; none found. Keep bounded.
 
-**Original-source residue and boundary** (`P1_*`, `P2_*`): interpretation only;
-scope and counterfamilies in `docs/route-ledger.md`.
+**Original-source residue and boundary** (`P1_*`, `P2_*`): interpretation only.
 
 
 **Legacy H9/H10.** A fallback; contact-only, finite-row, scalar-different,
@@ -159,10 +146,11 @@ review here is a model review; no human referee has read this material.
 ## Exact next work
 
 Owner: chris (controller).
-Status (chris, 17 Sep 22:10): R20 wave in flight - six bounded workers on the
-items below plus a prior-art audit and a residue-pairing rank experiment, each
-in its own `research/r20-*/` with an exact checker and the standing controls.
-Map: `research/r20/README.md`.
+Status (chris, 17 Sep 23:15): R20 wave - prior-art audit returned, the slope-one
+residue closure is NOT FOUND in 22 papers and five search passes, nearest hit
+Heitmann Lemma 2.1 (same mechanism, different form, global genus use). Two
+workers were redirected mid-flight after review falsified their premises; four
+still running. Follow-through below. Map: `research/r20/README.md`.
 
 Ranked. Items 1 and 2 are single finite questions; do them first.
 
@@ -184,23 +172,36 @@ Ranked. Items 1 and 2 are single finite questions; do them first.
    `[tau^{B-A}]X` to vanish - one later Puiseux coefficient, which the first
    signed face does not determine. `R17_RESIDUE_METHOD_BOUNDARY`.
 3. **Count branches, not points.** Chau needs two BRANCHES at infinity of
-   `{P=0}` carrying `Q -> infinity`; the leading form gives two POINTS, and
-   several branches can lie over one point - they need not sit one per axis.
-   Compute the branch count per point and the pole behaviour from the edge
-   towers. `R19_FIBRE_AT_INFINITY`.
-4. **Build the dicritical component.** Chau 2004 forces a component of `A_f` to
-   have parameterization degrees `(m r, m s)`, so a limit curve from a face of
-   multiplicity `k` needs `r | k`. Construct that curve from a repeated signed
-   face and compare its proper parameterization degrees - the named gap.
+   `{P=0}` with `Q -> infinity`; the leading form gives two POINTS, and several
+   branches can lie over one. Compute the count and the pole behaviour from the
+   edge towers. `R19_FIBRE_AT_INFINITY`.
+4. **Build the dicritical component.** Chau forces `A_f` components to have
+   parameterization degrees `(m r, m s)`, so a limit curve from a face of
+   multiplicity `k` needs `r | k`. Construct it from a repeated signed face.
    `R19_DEGREE_RATIO_OBSTRUCTION`.
 5. **Kaliman bridge.** Irreducible fibres are free but change degrees, so not
    yet compatible with the RNS normalization; they already bought constructive
    denominator removal (`R19_KALIMAN_DENOMINATOR_REMOVAL`) and item 1 needs
    them again. Prove the bridge or bound its cost.
-6. **Standing.** Conductor is an interface; the CAS corpus is an oracle only,
-   its parameter region being excluded; one bounded counterexample lane; no
-   generic H9/H10; no new edge or row identities - two falsifiers already
-   refute edge-only and row-only closure.
+6. **Follow-through, now queued.** Read GGV arXiv:1605.09430 in full - it
+   restricts the LOWER SIDE of `H(P)` for a standard minimal pair and discards
+   corners and infinite families of Heitmann's Theorem 2.25, so it both narrows
+   our target list and is the likeliest published collision with the slope-one
+   closure. Then Makar-Limanov arXiv:2106.06869, whose sharper geometric-degree
+   estimate feeds `R19_EULER_ARITHMETIC` directly. Re-acquire
+   `oka-1983-boundary.pdf`, a bad OCR scan. Confirm Lang's positive-slope
+   equivalence in the primary text rather than the abstract.
+7. **Standing.** Conductor is an interface; the CAS corpus is an oracle only;
+   one bounded counterexample lane; no generic H9/H10; no new edge or row
+   identities - refuted, and weight-homogeneous so they cannot separate
+   instances at all (`AGENTS.md`, the uniformity filter).
+8. **Unorthodox angles** are parked with verdicts and kill-experiments in
+   `docs/unorthodox-ideas.md`: connectivity of the Keller variety, reconstructing
+   a counterexample from its non-proper set, finite-field point counting, the
+   Weyl-algebra transport, mixed Hodge structures on the fibres, tropicalizing
+   the resultant, arithmetic degeneration over Spec Z, formalizing the decision
+   procedure, cataloguing the published failures, Berkovich branches. Read it
+   before proposing anything new; several were already considered and priced.
 
 Before starting, read `docs/route-ledger.md` section 2 and the graph's
 `blocked_inferences`; before citing a published statement check
