@@ -188,3 +188,17 @@ papers:
   access: free (arXiv)
   why: leading terms of a polynomial automorphism - the falsifier contract cited by U5 note 02
   priority: 2
+- key: ggv-2016-standard-pairs
+  arxiv: "1605.09430"
+  url: https://arxiv.org/abs/1605.09430
+  access: "free (arXiv)"
+  cite: "Guccione, Guccione, Valqui, The two-dimensional Jacobian Conjecture and the lower side of the Newton polygon, arXiv:1605.09430v2 (2017)"
+  why: "restrictions on H(P) for a standard minimal pair that discard corners and infinite families from Heitmann Theorem 2.25 - directly against our corner target list - and it is about the LOWER SIDE, the region adjacent to our slope analysis. The likeliest collision with the slope-one closure."
+  priority: 1
+- key: makar-limanov-2021-polytope
+  arxiv: "2106.06869"
+  url: https://arxiv.org/abs/2106.06869
+  access: "free (arXiv)"
+  cite: "Makar-Limanov, On the Newton polytope of a Jacobian pair, arXiv:2106.06869 (2021)"
+  why: "the Newton polytope of a minimal counterexample, a sharper geometric-degree estimate, and a new proof of Abhyankar two-characteristic-pair. NOT by GGV - the audit's attribution was wrong."
+  priority: 1

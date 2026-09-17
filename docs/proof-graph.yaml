@@ -522,8 +522,8 @@ nodes:
   status: AUTHOR-PROOF
   depends_on: [R19_NONPROPER_PRIMARY]
   statement: For a counterexample with coprime r,s>1, no component of A_f is the graph of a polynomial, since its proper parameterization degrees (1,d) cannot equal (m r, m s); consequently a limit curve coming from a Puiseux branch of face multiplicity k requires r | k.
-  result: The R17 first-face exclusion follows from Chau's Theorem 1 alone, with no simple-root hypothesis and no line-component input, and the repeated-face case acquires a computable divisibility condition tying face multiplicity to r.
-  boundary: The uniqueness of the proper polynomial parameterization up to affine reparameterization is elementary but unwritten; the limit curve at a repeated face has not been constructed, which is the first gap.
+  result: The R17 first-face exclusion follows from Chau's Theorem 1 alone, with no simple-root hypothesis and no line-component input.
+  boundary: CORRECTED 17 September. The hoped-for condition r | k is true but TRIVIAL - the shared face is C^r so a root of multiplicity mu gives k = r mu with no branch construction - and it carries no exclusion power, because the image curve's parameterization degrees are (1, deg q_0), independent of k. The real content is that the image is a GRAPH, which DERIVED-NOGRAPH forbids. See R20_DICRITICAL_RAMIFIED.
   files:
   - research/literature/01-nonproper-value-set.md
   - research/literature/check_statements.py
@@ -613,6 +613,7 @@ nodes:
   statement: "If every P-c is prime then {R in C(x,y) : delta R in A} = A + C(P) and delta(C(x,y)) intersect A = delta(A); M_P embeds into its generic-fibre localization, a rational pole must be vertical, and repeated scalar remainder subtraction along the factors P-c terminates by strict decrease of denominator degree."
   result: "The first productive use of Kaliman's free hypothesis: it buys constructive denominator removal. It uses no Keller inverse and supplies no rational primitive."
   review: "R16-C0 checkpoint 15, AUTHOR-PROOF. The repeated-face worker registered the same theorem independently; the overlap is recorded, not counted as review."
+  boundary: Valid as a conditional under all-fibres-prime. It may NOT be combined with the RNS normalization - Kaliman is refuted as an RNS input, see R18_KALIMAN_IRREDUCIBLE_FIBRES.
   files:
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/01-native-moments-and-fibre-torsion.md
 
@@ -643,6 +644,99 @@ nodes:
   files:
   - research/literature/04-top-dadic-coefficient.md
   - research/literature/check_dadic_carry.py
+
+- id: R20_DICRITICAL_RAMIFIED
+  status: AUTHOR-PROOF
+  depends_on: [R19_DEGREE_RATIO_OBSTRUCTION, R17_RNS_SHARED_SIGNED_FACE]
+  statement: "At a nonzero root alpha of the shared-face factor C with multiplicity mu, the first mixed face G=C^r has a root of multiplicity k=r*mu. IF the branch there is totally ramified - one Puiseux series of index k, hypothesis (H-gen) - then P is held exactly to p along it, Q converges to a finite polynomial limit q_0(p) with ord(dQ/dsigma)=k*M_0>=0 unconditionally, and the resulting component of A_f is the graph {(p,q_0(p))} with parameterization degrees (1, deg q_0). CHAU04-T1 then forces m r = 1, impossible for r>=2, or CHAU07-LINECOMP forbids the affine line when q_0 is constant."
+  result: "Every totally-ramified repeated-root branch is excluded, extending the R17 first-face argument from simple roots to the class that was named as the open gap. It also shows note 12's simple-root case is VACUOUS once the shared-face theorem is imported, since r>=2 forces k>=2 at every nonzero root - the repeated case is the only one that ever occurs."
+  boundary: "Conditional on (H-gen), which no imported fact supplies. Checker: 81 independent checks."
+  files:
+  - research/r20-dicritical/02-verdict.md
+  - research/r20-dicritical/01-degrees-and-comparison.md
+  - research/r20-dicritical/check_dicritical.py
+  checker: research/r20-dicritical/check_dicritical.py
+
+- id: R20_HGEN_GAP
+  status: OPEN
+  depends_on: [R20_DICRITICAL_RAMIFIED]
+  statement: "Redo the branch construction WITHOUT assuming total ramification, for a cluster that splits into several branches of smaller index, and decide whether each sub-branch still yields a forbidden graph."
+  result: "The single named gap between the current state and an unconditional exclusion of the repeated first mixed face."
+  boundary: "Splitting genuinely occurs: P = x^2y^4 - 6xy^3 + (9+x^3)y^2 has first face (X-3)^2 whose tau^1 coefficient vanishes identically, so the two-fold cluster splits into two index-one branches. Nothing in the ramified argument used k>=2 beyond k>=1, so the extension is plausible but not carried out."
+  files:
+  - research/r20-dicritical/02-verdict.md
+
+- id: R20_KX_IRREDUCIBILITY_LEMMA
+  status: AUTHOR-PROOF
+  statement: "For a polynomial monic in y, irreducibility over K((x)) implies irreducibility over C[x,y]."
+  result: "Proved by Gauss's lemma and integral closure, in general rather than by finite check - the useful direction for carrying irreducibility from infinity down to the affine plane."
+  boundary: "It runs the wrong way for our purpose. Kaliman supplies AFFINE fibre irreducibility, weaker than K((x))-irreducibility; and Abhyankar-Moh Theorem 7.1 gives irreducibility only for r on P's intrinsic characteristic ladder, not an arbitrary RNS r - confirmed by the hostile control, whose r=2 is not on that ladder."
+  files:
+  - research/r20-kaliman-transfer/01-transfer-routes.md
+  - research/r20-kaliman-transfer/check_transfer.py
+  checker: research/r20-kaliman-transfer/check_transfer.py
+
+- id: R20_COMPOSITE_D_RNS_TARGET
+  status: OPEN
+  depends_on: [R20_KX_IRREDUCIBILITY_LEMMA]
+  statement: "Decide, for the RNS shape directly and never through Kaliman's reduction, whether a composite D = phi(h) with deg phi >= 2 can have monomial leading form x^u' y^v' with u',v' > 0 proportional to (u,v), and be completed to P = D^r + R with every fibre of P irreducible."
+  result: "The transfer question survives in a sharper, smaller form. The known counterexample escapes through u=0, a pure-power leading form that genuine RNS blocks - a diagnosis, not a proof that no coprime r,s>1 witness exists."
+  boundary: "Three named missing inputs: (M1) RNS-restricted fibre irreducibility implies one place at infinity; (M2) the RNS ratio r is then a term of P's Abhyankar-Moh characteristic ladder; (M3) a bound on Kaliman's shear degree in r,s,g."
+  files:
+  - research/r20-kaliman-transfer/02-verdict.md
+
+- id: R20_RESIDUE_RANK_DEAD
+  status: REFUTED
+  statement: "The residue pairing matrix - rows indexed by (branch gamma, weight h=P^m), columns by candidate-mate monomials, entries Lambda_gamma(h(P) J(P, x^a y^b)) - is IDENTICALLY ZERO for every polynomial P, at every weight and every parameter point."
+  result: "The rank is 0 against column counts 27, 69 and 44 at the three tested points and never climbs, so rank-versus-column-count is not an overdetermination route. This kills the controller's own proposal, which the uniformity filter had ranked second of six. The vanishing is a theorem - the same primitive-construction identity behind the referee's checkpoint-1 result, applied with auxiliary polynomial h(P) x^a y^b - not an empirical pattern at small M."
+  boundary: "What survives is the MATE-INDEPENDENT scalar sequence Lambda_gamma(P^m), which is where all the family's content lives. Its first nonzero index is an invariant of P and the branch alone: m=3 at (1,2;2,3), m=7 at (2,3;2,3) reproducing the referee's published -7, m=6 at (1,2;3,4), and no x-steep hit through m=10."
+  files:
+  - research/r20-residue-rank/02-verdict.md
+  - research/r20-residue-rank/check_residue_rank.py
+  checker: research/r20-residue-rank/check_residue_rank.py
+
+- id: R20_LAMBDA_SCALAR_SEQUENCE
+  status: OPEN
+  depends_on: [R20_RESIDUE_RANK_DEAD]
+  statement: "Study the scalar sequence Lambda_gamma(P^m) directly: its first nonzero index is a mate-independent, instance-varying, finite invariant of P and a branch at infinity. Determine what the RNS structure forces about it."
+  result: "The only surviving content of the residue-pairing idea, and it passes the uniformity filter - it takes different values on different instances and does not depend on the mate at all."
+  boundary: "No theorem yet relates the first nonzero index to (u,v,r,s). Three data points exist; extrapolating from them is exactly what the evidence discipline forbids."
+  files:
+  - research/r20-residue-rank/01-rank-tables.md
+
+
+- id: R20_CARRY_SAFE_CHANNEL
+  status: AUTHOR-PROOF
+  depends_on: [R19_DADIC_CARRY_FALSIFIER, R19_APPROXIMATE_ROOT_FRAME]
+  statement: "The canonical digit of the D-adic expansion satisfies TrueDigit_k = digit(RawCoeff_k) + carry(RawCoeff_{k-1}). The unreduced sum has RawCoeff_{r+s-2} = r J(D,E_{s-1}) and nothing else, and no raw term reaches index r+s-1 at all, so channel r+s-1 can only receive carry(r J(D,E_{s-1})). Degree bounds on every competing family show it is uncontaminated whenever r=2 (any v) or v<=3 (any r), giving TrueDigit_{r+s-1} = r carry_D(J(D,E_{s-1}))."
+  result: "J(P,Q)=kappa forces that digit to vanish, so the correct necessary condition at the carry-safe channel is deg_y J(D,E_{s-1}) < v - strictly WEAKER than J(D,E_{s-1})=0, which the carry falsifier had already refuted. This is the repaired version of the question the dashboard asked this afternoon."
+  boundary: "Restricted to r=2 or v<=3. For r>=3 with v>=4 the family j A_j E_i J(D,E_i) can reach index r+s-1; whether it actually does is the named open gap. Neither this condition nor exact vanishing constrains a CONSTANT E_{s-1} at all - the Tschirnhausen-shift heuristic is worked only to first order."
+  files:
+  - research/r20-compositeness/00-top-equation.md
+  - research/r20-compositeness/02-verdict.md
+  - research/r20-compositeness/check_compositeness.py
+  checker: research/r20-compositeness/check_compositeness.py
+
+- id: R20_COMPOSITE_FIBRE_LEMMA
+  status: AUTHOR-PROOF
+  statement: "If D = Phi(h) with deg Phi >= 2 then D - c is reducible for every c, the repeated-root case of Phi(T)-c included."
+  result: "The core lemma survives even though the P-to-D transfer that would have used it is refuted. Also: J(D,E)=0 with deg_y E < deg_y D holds exactly when E lies in C[h] with h-degree below deg Phi, so a primitive D forces E constant and a composite D admits genuine nonconstant survivors."
+  boundary: "Says nothing about whether delta_r(P) can be composite under RNS - that is R20_COMPOSITE_D_RNS_TARGET."
+  files:
+  - research/r20-compositeness/01-classification.md
+  - research/r20-compositeness/check_compositeness.py
+
+- id: R20_RESIDUE_AB_RELATION
+  status: AUTHOR-PROOF
+  depends_on: [R17_RESIDUE_METHOD_BOUNDARY]
+  statement: "At a simple root alpha of the edge polynomial C with the transversality hypothesis p_1(alpha) != 0, the branch is fully ramified with e = r, the coefficient [tau^k]X is determined by the edge together with the native rows p_1..p_{floor(k/r)+1} of P alone and never by Q, and for the smallest A<B step Lagrange inversion gives the closed form Res_gamma(x dy) = -B [p_1(alpha) C''(alpha) - p_1'(alpha) C'(alpha)] / (2 C'(alpha)^3)."
+  result: "Res_gamma(x dy)=0 therefore forces the relation Delta := p_1(alpha)C''(alpha) - p_1'(alpha)C'(alpha) = 0, a genuine constraint tying the first native row of U to the edge. It is a RELATION, not a contradiction: the one-parameter family p_1 = lambda C' satisfies it identically for every C and lambda, while a generic p_1 violates it."
+  boundary: "Only P was used. Nothing here shows the COUPLED native P,Q system - the generating recurrence L_j with its inhomogeneous endpoint - forces Delta != 0. That is the named gap, and closing it either way is the next step. Unlike the slope-one case, where X(0) is forced nonzero with no freedom left, Delta depends on data that nothing proved so far constrains."
+  files:
+  - research/r20-residue-ab/01-coefficient-formula.md
+  - research/r20-residue-ab/02-verdict.md
+  - research/r20-residue-ab/check_residue_ab.py
+  checker: research/r20-residue-ab/check_residue_ab.py
 
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS

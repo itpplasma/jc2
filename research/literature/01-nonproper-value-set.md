@@ -54,16 +54,24 @@ forbids. So:
 - the simple root was only used to make the branch, and hence `q_0`, single
   valued.
 
-At a repeated face the branch is not single valued, but it is still algebraic:
-a Puiseux branch of multiplicity `k` gives a limit curve properly parameterized
-in the shape `xi -> (xi^k, q(xi))` after normalization. CHAU04-T1 then demands
+**CORRECTED 17 September, by the R20 dicritical worker.** The guess above -
+that a branch of multiplicity `k` gives a limit curve parameterized as
+`xi -> (xi^k, q(xi))`, forcing `k = m r` - is WRONG. It conflates the SOURCE
+ramification `k` with the IMAGE curve's own parameterization degree. `P` is
+held exactly equal to `p` along the branch, so sweeping `p` sweeps the graph
+`{(p,q_0(p))}`, which is properly parameterized by `xi -> (xi, q_0(xi))` with
+degrees `(1, deg q_0)` **independent of `k`**.
 
-    k = m r   and   deg q = m s
+The divisibility `r | k` is nevertheless true, and trivially so: the shared
+face is `G = C^r`, so a root of `C` of multiplicity `mu` gives `k = r mu`
+directly, with no branch construction at all. It is therefore not a new
+constraint and carries no exclusion power.
 
-for one integer `m >= 1`. That is a **divisibility condition tying the face
-multiplicity `k` to `r`** - a computable constraint on exactly the repeated
-faces the current frontier is stuck on, and one that no weight-homogeneous
-identity could have produced.
+What the correction gives instead is stronger. The image is a GRAPH, and
+DERIVED-NOGRAPH forbids graphs outright for `r >= 2`. So the mechanism applies
+at repeated roots exactly as it does at simple ones - see
+`research/r20-dicritical/`, which carries it out under one explicit hypothesis
+and names the gap.
 
 ## 4. The programme this opens
 

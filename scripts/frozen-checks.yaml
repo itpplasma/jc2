@@ -338,11 +338,11 @@ R19_DEGREE_RATIO_OBSTRUCTION:
   date: '2026-09-17'
   expect: '"status": "PASS"'
   files:
-    research/literature/01-nonproper-value-set.md: 689fdc6e0038f8cf6b9ac43e6d4892f310772e01c2e4abdf6d9f4391c96502e8
+    research/literature/01-nonproper-value-set.md: 963d651a81cbba423d058fa54f49dce430e5bf4ed04c3a2cf43c48f69aa7c411
     research/literature/check_statements.py: d01dc209a8ab120f342beea60e914bd350cbc8453c490d895d44a2c9ebe41d70
   provenance: gate-run
   result: PASS
-  seconds: 0.15
+  seconds: 0.18
 R19_EULER_ARITHMETIC:
   cap_seconds: 600
   command:
@@ -369,3 +369,84 @@ R19_KALIMAN_TRANSFER_FALSIFIER:
   provenance: gate-run
   result: PASS
   seconds: 0.37
+R20_CARRY_SAFE_CHANNEL:
+  cap_seconds: 600
+  command:
+  - python3 research/r20-compositeness/check_compositeness.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/r20-compositeness/00-top-equation.md: cdbbac91c7bdbd37a0a1daee07b7aebce8f4eab61c2c4cd6e0984118abd684a2
+    research/r20-compositeness/02-verdict.md: 5a1f6ec9231d94fe65d71066ffd6649f1eba3da5ea26a30f333e5275988ee743
+    research/r20-compositeness/check_compositeness.py: bcdd4391e5a4b49188f60ce772b1d4cdb86c9bd696cfa9566f688cf74905240d
+  provenance: gate-run
+  result: PASS
+  seconds: 0.68
+R20_COMPOSITE_FIBRE_LEMMA:
+  cap_seconds: 600
+  command:
+  - python3 research/r20-compositeness/check_compositeness.py
+  cwd: .
+  date: '2026-09-17'
+  expect: '"status": "PASS"'
+  files:
+    research/r20-compositeness/01-classification.md: 0a4cc5dc3bd8552016388622cbc1a1686991518d7501665ef915a0982425e58e
+    research/r20-compositeness/check_compositeness.py: bcdd4391e5a4b49188f60ce772b1d4cdb86c9bd696cfa9566f688cf74905240d
+  provenance: gate-run
+  result: PASS
+  seconds: 0.68
+R20_DICRITICAL_RAMIFIED:
+  cap_seconds: 600
+  command:
+  - python3 research/r20-dicritical/check_dicritical.py
+  cwd: .
+  date: '2026-09-17'
+  expect: 'PASS: \d+/\d+ checks passed'
+  files:
+    research/r20-dicritical/01-degrees-and-comparison.md: 3bff82bb961ab98b3a318a18c58a8d9c8b87606fe6da02e76d9eb84636c4c46c
+    research/r20-dicritical/02-verdict.md: 404a13c26cfd8d3d82ba3331807a6f73d821331500dc74d533d39ace393b476a
+    research/r20-dicritical/check_dicritical.py: 6d840d7e351140cae7624f1b0f8d6281a367fdde9714dcc52c65a65c6eebfefe
+  provenance: gate-run
+  result: PASS
+  seconds: 5.39
+R20_KX_IRREDUCIBILITY_LEMMA:
+  cap_seconds: 600
+  command:
+  - python3 research/r20-kaliman-transfer/check_transfer.py
+  cwd: .
+  date: '2026-09-17'
+  expect: 'PASS: \d+/\d+ checks passed'
+  files:
+    research/r20-kaliman-transfer/01-transfer-routes.md: a1bf540b8c89d494efc84ede9f0b2414f15fdbc0c28c63d578b639666e491374
+    research/r20-kaliman-transfer/check_transfer.py: 63f97d2a4874b499d464a04e7b1b1c07318283628d2951b11072a2ef0d1ed66e
+  provenance: gate-run
+  result: PASS
+  seconds: 0.38
+R20_RESIDUE_AB_RELATION:
+  cap_seconds: 600
+  command:
+  - python3 research/r20-residue-ab/check_residue_ab.py
+  cwd: .
+  date: '2026-09-17'
+  expect: 'PASS: \d+/\d+ checks passed'
+  files:
+    research/r20-residue-ab/01-coefficient-formula.md: 8b4b0085a30bce0f0f88522601f9b99f494412e2eee459fd938b738563c5d454
+    research/r20-residue-ab/02-verdict.md: 6bf63561548bf52a348c411af6e81d05edd32c60fc7fd190f849173d03da9db2
+    research/r20-residue-ab/check_residue_ab.py: 7b7a1c02be899fb2d02365f2febaee968d9d306f8509c47a75b1b0f36ba3dfff
+  provenance: gate-run
+  result: PASS
+  seconds: 3.64
+R20_RESIDUE_RANK_DEAD:
+  cap_seconds: 900
+  command:
+  - python3 research/r20-residue-rank/check_residue_rank.py
+  cwd: .
+  date: '2026-09-17'
+  expect: PASS
+  files:
+    research/r20-residue-rank/02-verdict.md: c316661ccc5487cc632fb0d78e2c3ce707766504f72e80526e1c3e63911c6a18
+    research/r20-residue-rank/check_residue_rank.py: a5707d5217553a85ed3d47b4477d405d8e347f65100363d6b7da683f33cfc319
+  provenance: gate-run
+  result: PASS
+  seconds: 10.57
