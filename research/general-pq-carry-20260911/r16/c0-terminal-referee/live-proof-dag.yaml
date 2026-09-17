@@ -1,104 +1,73 @@
 metadata:
-  checkpoint: 17
+  checkpoint: 20
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: 81a719672f0d3a03a98e841463a299eb6b8a818e
-  observed_main: e262301b6d0c5362bbb776b189bbce4ae1033252
-  observed_repeated_face: a40b65e7c684c19ae20433fa52d66d2447d4c82f
-  observed_r20_approxroot: 43026cc822f7212951bed7381178c4ee8a846c98
+  previous_checkpoint: cd6c98db69fcdcb1e460f78c2109544686dfd12a
+  observed_main: 18a290853931e5d507b33031a4a6d47ccb9498ad
+  observed_workers:
+    r22_coupled_repair: 4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b
+    r22_low_faber: 961d55701526920d4316a4fbd4688de90e4dd375
+    r22_split_cluster: c209b79407654e58c3c1cdae44de76f63ab55626
+    r22_zero_root: e40decb0f37822121254073da448972c53ad28c6
   terminal_verdict: OPEN
   terminal_success: false
 
 requested_delta:
   REQUESTED_R16_R15_ONESHOT_REFS:
     label: DUPLICATE
-    statement: 'Requested refs are absent live; integrated pins unchanged.'
-  CONTROLLER_RETIREMENT:
+    statement: 'Requested live refs remain absent; integrated pins unchanged.'
+  R23_MAIN_RECONCILIATION:
     label: DUPLICATE
-    statement: 'Main retired the controller after integrating checkpoints 14-15; checkpoint 16 survives as an unmerged commit and is preserved as a merge parent of checkpoint 17.'
+    statement: 'R22 producer mathematics is selectively integrated on main; ancestry is provenance, not promotion. New material is the review corrections below.'
 
 new_results:
-  MAIN_R20_PRODUCT_RULE:
+  R23_CHAU_FRAME_ADAPTER:
+    label: INDEPENDENT-PASS
+    source: research/r23-frontier/00-branch-ingest-review.md
+    statement: 'The determinant-one shear S(X,Y)=(X+Y,Y) makes RNS P,Q monic in Y with deg=deg_Y=r(u+v),s(u+v); A_f and (r,s) are unchanged, so CHAU04-T1 applies literally.'
+  R23_TARGET_ORBIT_SIMPLE_ROOT:
+    label: INDEPENDENT-PASS
+    statement: 'After factoring a Chau polynomial parameterization through normalization, coordinate degrees remain (m r,m s). Combined with ell<=r mu, a simple root mu=1 gives ell=r and r index-one source branches forming one degree-r target orbit.'
+  R23_COUPLED_23_REPAIRED:
+    label: INDEPENDENT-PASS
+    guard: 'simple nonzero root; B-A=1; r=2,s=3; homogeneous rows 1,2; polynomial Keller mate'
+    statement: 'Row 2 forces p1(alpha)=0. Cluster trace plus individual Liouville residue exactness proves Delta=0 on the degenerate stratum, hence p1 prime(alpha)=0.'
+  R23_OLD_DELTA_REUSE:
     label: INVALID
-    source: e262301b6d0c5362bbb776b189bbce4ae1033252
-    statement: 'r20-compositeness/00-top-equation.md has an extraneous E_i in j A_j E_i J(D,E_i); its restricted carry proof is not accepted.'
-  R20_CANONICAL_DADIC:
+    statement: 'Checkpoint 19 reused an R20 Delta=0 formula whose derivation assumed p1(alpha)!=0 after row 2 had forced p1(alpha)=0. The cluster-trace proof is required.'
+  R23_FABER_ASSOC_GRADED:
     label: INDEPENDENT-PASS
-    source: 43026cc822f7212951bed7381178c4ee8a846c98
-    statement: 'Exact all-index D-adic Jacobian formula; C_(r+s-1)=r*pi_1 J(D,e_(s-1)); Keller implies deg_Y J(D,e_(s-1))<n for all r,s,n.'
-  R20_FABER_SCALARITY:
-    label: INDEPENDENT-PASS
-    source: 43026cc822f7212951bed7381178c4ee8a846c98
-    statement: 'Every coefficient in the Faber expansion of a polynomial Keller mate is a complex scalar. All canonical D-digits l>=r then vanish automatically for scalar Faber combinations.'
-    guard: 'High equations do not force selected scalar channels to vanish; low digits plus original support remain.'
-  RF_RESONANT_GAUGE:
-    label: INDEPENDENT-PASS
-    source: a40b65e7c684c19ae20433fa52d66d2447d4c82f
-    statement: 'If s-1=rk, Q->Q+cP^k preserves RNS and shifts e_(s-1) by c exactly.'
-  R20_RESIDUE_AB_RELATION:
-    label: INDEPENDENT-PASS
-    source: e262301b6d0c5362bbb776b189bbce4ae1033252
-    statement: 'At r=2, A0=1, B0-A0=1, simple alpha and p1(alpha)!=0, Keller implies p1(alpha)C''(alpha)=p1'(alpha)C'(alpha).'
-    guard: 'p1=lambda C''? No: the surviving family is p1=lambda*C_prime; relation is nontrivial but satisfiable.'
-  R20_DICRITICAL_TOTAL_RAMIFIED:
-    label: CONDITIONAL
-    source: e262301b6d0c5362bbb776b189bbce4ae1033252
-    statement: 'Assuming H-gen total ramification, the repeated-face branch has finite Q-limit and generic image projection degree one, contradicting imported Chau degree pair for r>=2.'
-    guard: 'Split clusters occur and are not covered.'
-  RF_RATIONAL_TORSION_ISOMORPHISM:
-    label: INDEPENDENT-PASS
-    source: a40b65e7c684c19ae20433fa52d66d2447d4c82f
-    statement: 'V/(A+C_delta) is isomorphic to Tor_C[P](A/delta(A)); denominator primes of rational primitives are vertical.'
-    guard: 'No finite generation or universal nonzero obstruction.'
-  KALIMAN_APPROXROOT_TRANSFER:
+    statement: 'Possible leading degrees in the scalar-Faber/native-rectangle intersection satisfy m<=c or h|m; each graded degree is at most one-dimensional, giving dim <= c+1+s*g/h-floor(c/h).'
+  R22_FABER_COEFFICIENTWISE_ZERO:
     label: INVALID
-    source: e262301b6d0c5362bbb776b189bbce4ae1033252
-    statement: 'Irreducible fibres of P do not imply primitive approximate root; Kaliman shear is not RNS-compatible.'
-  R20_RESIDUE_RANK:
-    label: DUPLICATE
-    statement: 'Rank-zero matrix is immediate from checkpoint-16 weighted annihilator identity.'
+    statement: 'Checkpoint-19 claim that every forbidden-index scalar coefficient vanishes in a full sum is not implied by the top homogeneous theorem; higher modes can contribute lower homogeneous layers.'
+  R23_SCOPED_REPLAY:
+    label: EXACT-COMPUTATION
+    statement: 'Published R23 replays: coupled 22/22; split 4741/4741 plus 79/79 oracle; low-Faber 26 direct plus 28 census plus 28 oracle; ingest 474/474.'
 
-controls:
-  DADIC_EXTRA_FACTOR:
-    label: NEGATIVE-CONTROL
-    statement: 'D=Y^4, P=Y^12+Y^7, Q=Y^16+XY^15 gives C6=-12Y^2 and refutes main extra-E_i formula.'
-  RESIDUE_AB_SURVIVOR:
-    label: NEGATIVE-CONTROL
-    statement: 'p1=lambda*C_prime satisfies the A<B Delta=0 relation identically; not a Keller survivor.'
-  SPLIT_CLUSTER:
-    label: NEGATIVE-CONTROL
-    statement: 'P=x^2y^4-6xy^3+(9+x^3)y^2 has face (X-3)^2 but splits into two index-one branches; H-gen is not automatic.'
-
-terminal_frontier:
-  LOW_FABER_AND_NATIVE_SUPPORT:
+reviewed_frontier:
+  U3_U4_TERMINAL: {label: OPEN, blocker: 'No universal RNS exclusion or terminating JD descent.'}
+  G1_P1: {label: OPEN, blocker: 'Universal finite-end unramifiedness absent.'}
+  D1_ZERO_DIFFERENT: {label: OPEN}
+  P3_P2: {label: OPEN, guard: 'selected finite-image and c_E>=2 premises mandatory'}
+  HC3_U4: {label: OPEN}
+  X3_X2: {label: OPEN, blocker: 'No actual bracket-one pair.'}
+  RNS_GEOMETRIC:
     label: OPEN
-    statement: 'High canonical channels scalarize but do not kill Faber coefficients; use C0..C_(r-1) with literal pullback support.'
-  SPLIT_CLUSTER_NONPROPER_GEOMETRY:
+    progress: 'nonzero face root exists; every split branch has finite Q-limit; simple-root frame adapter gives r index-one source branches and one degree-r target orbit'
+    blocker: 'simultaneous original-plane polynomiality has not been shown to forbid the degree-r orbit'
+  RNS_ALGEBRAIC:
     label: OPEN
-  COUPLED_AB_DELTA:
-    label: OPEN
-  RNS_COUPLED_STAIRCASE:
-    label: OPEN
-  CONDUCTOR_UNIT:
-    label: OPEN
-  G1_UNIVERSAL_FE:
-    label: OPEN
-  D1_ZERO_DIFFERENT:
-    label: OPEN
-  P3_P2:
-    label: OPEN
-  HC3_U4:
-    label: OPEN
-  X3_X2:
-    label: OPEN
+    progress: 'valid associated-graded Faber dimension bound; repaired narrow (2,3), B-A=1 simple-root double vanishing'
+    blocker: 'triangular lower Faber layers / arbitrary exponents and slopes / global propagation'
 
 verification:
   independent_checks:
-    - 'all-index D-adic reconstruction/top channel: three exact parameter tuples'
-    - 'Y^4 main-formula falsifier: exact canonical digits'
-    - 'resonant target gauge: exact symbolic e_(s-1) shift'
-    - 'A<B eta_1 formula: exact symbolic r=2,3,5'
+    - 'RNS-to-Chau monic linear shear and normalization-degree divisibility reconstructed; primary CHAU04-T1 statement independently read.'
+    - 'Coupled row-2 constant recomputed retaining d=1 homogeneous mode.'
+    - 'Cluster-trace residue formula independently reconstructed at a simple root.'
+    - 'Faber native coefficient binomial identity checked on 108 rational/integral triples; all-index proof reconstructed.'
   producer_suites_wholesale: NOT_RUN
   full_repository_gate: NOT_RUN
   lean_build: NOT_RUN
