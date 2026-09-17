@@ -1,10 +1,10 @@
 metadata:
-  version: r25-six-sheet-20260917c
+  version: r25-six-sheet-20260917d
   repository_status: OPEN
   terminal_success: false
   inherits: docs/proof-graph-r25-global.yaml
   scope: conditional subfrontier e=3, mu=6 in the current quadratic-cubic terminal sector
-  primary_frontier: R25_SIX_SHEET_INFINITY_CONNECTIVITY
+  primary_frontier: R25_SIX_SHEET_LINE_INFINITY_INERTIA
   full_gate: NOT_RUN
 
 nodes:
@@ -56,7 +56,7 @@ nodes:
   depends_on:
   - R25_SIX_SHEET_KERNEL_S6
   - R25_SIX_SHEET_INTERSECTION_PARITY
-  statement: At a smooth D0-D1 intersection of multiplicity m, the local relation (ab)^m=(ba)^m forces a transposition bridging the selected 3-cycle support to a fixed sheet only when 4 divides m. If m is odd the transposition is entirely on the three fixed/companion sheets. At a D1 self-intersection, two transposition edges sharing exactly one vertex are allowed only when 3 divides the local intersection multiplicity.
+  statement: At a smooth affine D0-D1 intersection of multiplicity m, the local relation (ab)^m=(ba)^m forces a transposition bridging the selected 3-cycle support to a fixed sheet only when 4 divides m. If m is odd the transposition is entirely on the three fixed/companion sheets. At a D1 self-intersection, two transposition edges sharing exactly one vertex are allowed only when 3 divides the local intersection multiplicity.
   result: Odd D0-D1 intersections are exactly companion transposition branch points and are non-bridging. Any affine selected/companion bridge costs multiplicity at least four and forces deg K=I_aff(D0,D1)>=4. Ordinary transverse D1 self-nodes can only preserve an edge or create a disjoint edge.
   checker: research/r25-terminal-algebraization/check_local_artin_sheet_filter.py
   files:
@@ -73,6 +73,24 @@ nodes:
   files:
   - research/r25-terminal-algebraization/19-chau-one-cubic-infinity-collapse.md
 
+- id: R25_SIX_SHEET_CHAU_ONE_INFINITY_PERMUTATION_FILTER
+  status: AUTHOR-PROOF-CONDITIONAL
+  depends_on:
+  - R25_SIX_SHEET_CHAU_ONE_INFINITY_COLLAPSE
+  - R25_SIX_SHEET_LOCAL_ARTIN_FILTER
+  statement: In the multiplier-one subcase the literal three-branch infinity germ (L_inf,D0,D1) with contacts (3,3,q_inf) has braid beta_q=(Delta^2)^3 A_23^(q_inf-3). Writing sigma=(123), tau for the non-selected transposition and lambda for target-line-at-infinity inertia, local van Kampen requires beta_q*(lambda,sigma,tau)=(lambda,sigma,tau). The projective degree relation 3[D0]+3[D1]+[L_inf]=0 forces lambda odd.
+  result: Exact S6 enumeration closes all 18 support/contact rows. For a direct selected/fixed bridge transposition, q_inf=4,5,6,8,9 each has a unique odd lambda relative to the fixed normal form, of cycle type respectively (2),(4),(2,2,2),(2),(4); q_inf=7 retains 81 odd solutions. Type-F and Type-I rows are recorded exactly in note 20. This is a filter, not a proof that the local D1 transposition must itself be the first global bridge.
+  checker: research/r25-terminal-algebraization/check_three_branch_infinity_filter.py
+  files:
+  - research/r25-terminal-algebraization/20-three-branch-infinity-permutation-filter.md
+
+- id: R25_SIX_SHEET_LINE_INFINITY_INERTIA
+  status: OPEN
+  depends_on:
+  - R25_SIX_SHEET_CHAU_ONE_INFINITY_PERMUTATION_FILTER
+  statement: Compute the actual generic inertia permutation lambda above the target line at infinity from the resolved source compactification of the same polynomial map in the mu=6, Chau-multiplier-one terminal sector. Its cycle lengths are the ramification indices of source divisors over a generic point of L_inf, repeated according to residue degrees.
+  success_condition: Compare the resulting cycle type with every allowed row of the exact note-20 table. If no row survives for a given q_inf, exclude it. If rows survive, freeze the exact infinity passport and feed it into full Reidemeister-Schreier plus the degree-three companion branch-cycle data and then back into the RNS equations.
+
 - id: R25_SIX_SHEET_INFINITY_CONNECTIVITY
   status: OPEN
   depends_on:
@@ -88,12 +106,13 @@ blocked_inferences:
 - S6 itself is not a contradiction; the same-map braid/infinity realization is the missing constraint.
 - The identity 2g_C=R_int+R_inf is not contradictory without the actual infinity contribution.
 - R_int records odd, non-bridging companion transpositions; it does not count the multiplicity-4k affine events capable of bridging selected and companion sheet triples.
-- The multiplier-one cubic collapse is a subcase only; no inference for Chau multiplier m>1 is allowed without a separate infinity calculation.
+- The multiplier-one cubic collapse and note-20 permutation table are subcase results only; no inference for Chau multiplier m>1 is allowed without a separate infinity calculation.
+- The no-affine-bridge condition does not imply that the raw local D1 meridian is itself a Type-B bridge at infinity; kernel conjugators and line-at-infinity inertia may provide connectivity.
 - Target-only cyclic-kernel topology is flexible: the affine-disjoint two-cubic control has a large nonabelian selected-linking kernel.
 
 ranked_next_work:
-- First compute the three-smooth-branch infinity van Kampen/splice relation for the multiplier-one cases with contacts (I(Linf,D0),I(Linf,D1),I(D0,D1))=(3,3,q_inf), q_inf=6,7,8,9. These cases have no possible affine selected/companion bridge, so S6 connectivity must first appear at infinity.
-- Then test q_inf=5 and q_inf=4, where the only affine bridge passport is respectively [4] or [4,1], simultaneously enforcing the degree-three companion Riemann-Hurwitz data.
-- Extend the same infinity contact calculation to Chau multiplier m>1 only after the multiplier-one local braid has been made exact; retain all D1 self-identifications.
-- Compute R_inf and the degree-three companion branch-cycle product simultaneously with the full Reidemeister-Schreier presentation.
-- If the resulting finite/infinity edge graph is connected, record the exact S6 passport and push its multiplicity data back into the RNS/conductor equations; if not, mu=6 is excluded.
+- Compute the generic target-line-at-infinity inertia lambda from the resolved source compactification/RNS data in the mu=6, Chau-multiplier-one sector. Record all divisors above L_inf with ramification index and residue degree; their cycle lengths determine lambda.
+- Compare that literal cycle type against the exact note-20 S6 table for q_inf=4,...,9 and all three transposition support classes. Exclude incompatible q_inf immediately.
+- For surviving rows, perform full Reidemeister-Schreier for the selected linking map and simultaneously enforce the degree-three companion branch-cycle/Riemann-Hurwitz passports [4] and [4,1] when q_inf=5,4.
+- Extend the infinity calculation to Chau multiplier m>1 only after the multiplier-one source-infinity inertia is resolved; retain all D1 self-identifications.
+- If a surviving finite/infinity edge graph is connected, record the exact S6 passport and push its multiplicity data back into the RNS/conductor equations; if no passport survives, mu=6 multiplier-one is excluded.
