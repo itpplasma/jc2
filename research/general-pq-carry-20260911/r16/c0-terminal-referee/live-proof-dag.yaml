@@ -1,101 +1,106 @@
 metadata:
-  checkpoint: 15
+  checkpoint: 17
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: 387d3453c83afe9a001f51610177f8728b943557
-  reconciled_main: b0a2a84b425aea1a269a9e94a2414a60df9cf380
+  previous_checkpoint: 81a719672f0d3a03a98e841463a299eb6b8a818e
+  observed_main: e262301b6d0c5362bbb776b189bbce4ae1033252
+  observed_repeated_face: a40b65e7c684c19ae20433fa52d66d2447d4c82f
+  observed_r20_approxroot: 43026cc822f7212951bed7381178c4ee8a846c98
   terminal_verdict: OPEN
   terminal_success: false
-  semantics: 'Assumed RNS data are not an OPEN existence prerequisite. Alternative terminal routes are not cumulative. New author proofs are not independent review.'
 
-packet:
-  proof: execution-20260917/01-native-moments-and-fibre-torsion.md
-  checker: execution-20260917/verify_native_moments.py
-  library: execution-20260917/native_moments.py
-  evidence: execution-20260917/verification.json
-  review: PENDING
+requested_delta:
+  REQUESTED_R16_R15_ONESHOT_REFS:
+    label: DUPLICATE
+    statement: 'Requested refs are absent live; integrated pins unchanged.'
+  CONTROLLER_RETIREMENT:
+    label: DUPLICATE
+    statement: 'Main retired the controller after integrating checkpoints 14-15; checkpoint 16 survives as an unmerged commit and is preserved as a merge parent of checkpoint 17.'
 
 new_results:
-  C0_WEIGHTED_NATIVE_MOMENTS:
-    label: AUTHOR-PROOF
-    statement: 'Lambda_gamma(h(P)J(P,Q))=0 for every polynomial h,Q and actual normalized fibre place; legal source transport is exact up to a nonzero determinant factor.'
-    guard: 'No universal nonzero witness is produced.'
-  C0_MOVING_INPUT_MOMENT_LAW:
-    label: AUTHOR-PROOF
-    depends_on: [C0_WEIGHTED_NATIVE_MOMENTS]
-    statement: 'On a simultaneous normalization stratum, centred moments retain the complete Pdot-cdot integrand; the endpoint vanishes for m>=1 and returns at m=0.'
-    guard: 'No repeated-branch collision crossing or fixed-P induction is inferred.'
-  C0_EXACT_FIBRE_TORSION:
-    label: AUTHOR-PROOF
-    statement: 'For f=P-c, 0 -> ker(delta)/f ker(delta) -> ker(delta_bar) -> M_P[f] -> 0; for a nonsingular primitive pencil the last space is C^(n_c)/C.'
-    guard: 'First torsion only; no exponent bound, coherence or finite generation.'
-  C0_INTEGRAL_FIBRE_PRIMITIVE_DESCENT:
-    label: AUTHOR-PROOF
-    depends_on: [C0_EXACT_FIBRE_TORSION]
-    statement: 'If every P-c is prime, {R rational: J(P,R) polynomial}=C[x,y]+C(P); scalar fibre-remainder division terminates by decreasing denominator degree.'
-    concurrent_prediction: 5f677251c07b499b87a66c1139d180082a07ed33
-    guard: 'No rational primitive is produced. All-integral fibres are not imported into minimal RNS.'
-  C0_FABER_HIGH_CHANNEL_EQUIVALENCE:
-    label: AUTHOR-PROOF
-    statement: 'In the genuine monic frame D=r(u+v), E=s(u+v), the mate remainder Y-degree <=E-g is equivalent to vanishing scalar channels c_m for E-g<m<E.'
-    guard: 'Neither channel vanishing nor total-degree bounds are proved.'
-  C0_D1_NATIVE_TORSION_WITNESS:
-    label: AUTHOR-PROOF
-    depends_on: [C0_WEIGHTED_NATIVE_MOMENTS]
-    statement: 'For P_e=x+x^(e+1)y, Lambda(P_e^(e-1))=1/e and J(P_e,((1+x^e y)^e-1)/e)=P_e^e recover Ann([1])=(P_e^e).'
-    scope: 'Native reconstruction of an existing D1 family, not new universal closure.'
+  MAIN_R20_PRODUCT_RULE:
+    label: INVALID
+    source: e262301b6d0c5362bbb776b189bbce4ae1033252
+    statement: 'r20-compositeness/00-top-equation.md has an extraneous E_i in j A_j E_i J(D,E_i); its restricted carry proof is not accepted.'
+  R20_CANONICAL_DADIC:
+    label: INDEPENDENT-PASS
+    source: 43026cc822f7212951bed7381178c4ee8a846c98
+    statement: 'Exact all-index D-adic Jacobian formula; C_(r+s-1)=r*pi_1 J(D,e_(s-1)); Keller implies deg_Y J(D,e_(s-1))<n for all r,s,n.'
+  R20_FABER_SCALARITY:
+    label: INDEPENDENT-PASS
+    source: 43026cc822f7212951bed7381178c4ee8a846c98
+    statement: 'Every coefficient in the Faber expansion of a polynomial Keller mate is a complex scalar. All canonical D-digits l>=r then vanish automatically for scalar Faber combinations.'
+    guard: 'High equations do not force selected scalar channels to vanish; low digits plus original support remain.'
+  RF_RESONANT_GAUGE:
+    label: INDEPENDENT-PASS
+    source: a40b65e7c684c19ae20433fa52d66d2447d4c82f
+    statement: 'If s-1=rk, Q->Q+cP^k preserves RNS and shifts e_(s-1) by c exactly.'
+  R20_RESIDUE_AB_RELATION:
+    label: INDEPENDENT-PASS
+    source: e262301b6d0c5362bbb776b189bbce4ae1033252
+    statement: 'At r=2, A0=1, B0-A0=1, simple alpha and p1(alpha)!=0, Keller implies p1(alpha)C''(alpha)=p1'(alpha)C'(alpha).'
+    guard: 'p1=lambda C''? No: the surviving family is p1=lambda*C_prime; relation is nontrivial but satisfiable.'
+  R20_DICRITICAL_TOTAL_RAMIFIED:
+    label: CONDITIONAL
+    source: e262301b6d0c5362bbb776b189bbce4ae1033252
+    statement: 'Assuming H-gen total ramification, the repeated-face branch has finite Q-limit and generic image projection degree one, contradicting imported Chau degree pair for r>=2.'
+    guard: 'Split clusters occur and are not covered.'
+  RF_RATIONAL_TORSION_ISOMORPHISM:
+    label: INDEPENDENT-PASS
+    source: a40b65e7c684c19ae20433fa52d66d2447d4c82f
+    statement: 'V/(A+C_delta) is isomorphic to Tor_C[P](A/delta(A)); denominator primes of rational primitives are vertical.'
+    guard: 'No finite generation or universal nonzero obstruction.'
+  KALIMAN_APPROXROOT_TRANSFER:
+    label: INVALID
+    source: e262301b6d0c5362bbb776b189bbce4ae1033252
+    statement: 'Irreducible fibres of P do not imply primitive approximate root; Kaliman shear is not RNS-compatible.'
+  R20_RESIDUE_RANK:
+    label: DUPLICATE
+    statement: 'Rank-zero matrix is immediate from checkpoint-16 weighted annihilator identity.'
 
 controls:
-  C0_RESIDUE_COMPLETENESS:
+  DADIC_EXTRA_FACTOR:
     label: NEGATIVE-CONTROL
-    statement: 'x^2+y^3 has integral fibres and all place residues zero but [1]!=0 by critical evaluation; it is not a Keller component.'
-  C0_APPROXIMATE_ROOT_TOTAL_DEGREE:
+    statement: 'D=Y^4, P=Y^12+Y^7, Q=Y^16+XY^15 gives C6=-12Y^2 and refutes main extra-E_i formula.'
+  RESIDUE_AB_SURVIVOR:
     label: NEGATIVE-CONTROL
-    statement: 'The actual Keller pair ((x+y^2)^3+y,x+y^2) separates projection remainder degree from total remainder degree.'
-  C0_INITIAL_D1_NUMERATOR:
-    label: INVALID
-    statement: 'The extra-denominator preregistration failed at e=1 and was corrected before acceptance; the failure is preserved.'
-
-inherited_reviewed_scope:
-  checkpoint_13: 09dcc70e983fb167fe07fa1a8fafcea75458cf8d
-  checkpoint_14: 387d3453c83afe9a001f51610177f8728b943557
-  preserved_files: checkpoint-14-preserved/
-  R19_MONIC_APPROXIMATE_ROOT: {label: INDEPENDENT-PASS, guard: "Coefficient ring contains 1/r; characteristic zero alone is insufficient."}
-  R19_RNS_TWO_INFINITY_POINTS: {label: INDEPENDENT-PASS}
-  R19_GCD_FILTER: {label: CONDITIONAL, guard: "Earlier review boundary of imported Theorem 3.6 retained."}
-  U5_STRUCTURAL_REDUCTION: {label: INDEPENDENT-PASS}
-  R17_ALL_ROW_HALF_DIVISIBILITY: {label: INDEPENDENT-PASS}
-  R17_SHARED_SIGNED_FACE: {label: INDEPENDENT-PASS}
-  R17_NORMAL_COFACTOR_RIGIDITY: {label: INDEPENDENT-PASS}
-  R17_CONDUCTOR_IDENTITIES: {label: INDEPENDENT-PASS}
-  RNS_SLOPE_ONE_SECTOR: {label: INDEPENDENT-PASS}
-  C0_LIOUVILLE_RESIDUE_INVARIANCE: {label: INDEPENDENT-PASS}
-  guard: 'All scopes and controls in checkpoints 10-14 retained, not expanded.'
+    statement: 'p1=lambda*C_prime satisfies the A<B Delta=0 relation identically; not a Keller survivor.'
+  SPLIT_CLUSTER:
+    label: NEGATIVE-CONTROL
+    statement: 'P=x^2y^4-6xy^3+(9+x^3)y^2 has face (X-3)^2 but splits into two index-one branches; H-gen is not automatic.'
 
 terminal_frontier:
-  RNS_NATIVE_WITNESS_PRODUCER:
+  LOW_FABER_AND_NATIVE_SUPPORT:
     label: OPEN
-    statement: 'For every remaining native RNS input, construct a nonzero exact witness against sum c_m J(P_hat,Phi_m)=kappa or a literal solution.'
-  KALIMAN_RNS_COMPATIBILITY:
+    statement: 'High canonical channels scalarize but do not kill Faber coefficients; use C0..C_(r-1) with literal pullback support.'
+  SPLIT_CLUSTER_NONPROPER_GEOMETRY:
     label: OPEN
-    statement: 'All-integral fibres and degree-minimal RNS cannot currently be assumed on the same representative.'
-  REPEATED_BLOCK_NATIVE_TRANSPORT: {label: OPEN}
-  CONDUCTOR_UNIT: {label: OPEN}
-  G1_UNIVERSAL_FE: {label: OPEN}
-  D1_GLOBAL_STABILITY: {label: OPEN}
-  D1_ZERO_DIFFERENT: {label: OPEN}
-  P3_IMPOSSIBILITY: {label: OPEN}
-  P3_EXHAUSTION: {label: OPEN}
-  U4_POSITIVE_END_JD: {label: OPEN}
-  HC3_RESIDUAL_PRODUCER: {label: OPEN}
-  X3_ACTUAL_PAIR: {label: OPEN}
+  COUPLED_AB_DELTA:
+    label: OPEN
+  RNS_COUPLED_STAIRCASE:
+    label: OPEN
+  CONDUCTOR_UNIT:
+    label: OPEN
+  G1_UNIVERSAL_FE:
+    label: OPEN
+  D1_ZERO_DIFFERENT:
+    label: OPEN
+  P3_P2:
+    label: OPEN
+  HC3_U4:
+    label: OPEN
+  X3_X2:
+    label: OPEN
 
 verification:
-  label: EXACT-COMPUTATION
-  assertions: 226
-  result: PASS
+  independent_checks:
+    - 'all-index D-adic reconstruction/top channel: three exact parameter tuples'
+    - 'Y^4 main-formula falsifier: exact canonical digits'
+    - 'resonant target gauge: exact symbolic e_(s-1) shift'
+    - 'A<B eta_1 formula: exact symbolic r=2,3,5'
+  producer_suites_wholesale: NOT_RUN
   full_repository_gate: NOT_RUN
-  independent_mathematical_review: NOT_RUN
   lean_build: NOT_RUN
   terminal_word: OPEN
+# OPEN
