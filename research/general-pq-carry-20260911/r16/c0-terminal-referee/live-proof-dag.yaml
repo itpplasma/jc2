@@ -1,112 +1,78 @@
 metadata:
-  checkpoint: 10
+  checkpoint: 11
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: 2d86a578f36cc56203a8fa6fe74e14ca48d5281b
-  observed_main: 1652dbe5a0feb653b4c9e5f14bfae667b59b0618
+  previous_checkpoint: 2f97a97d2c55dae817c81f702159758c4c34e442
+  observed_main: 9f2bc7bae8490edadc33cdc697a5e70f544e4361
   terminal_verdict: OPEN
   terminal_success: false
   labels: [INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN]
-  semantics: 'Alternative routes are not cumulative prerequisites. Formal rectifications are bookkeeping, not polynomial source changes. Family and finite-support exclusions are never arbitrary coverage.'
+  semantics: 'Alternative routes are not cumulative prerequisites. Formal roots/reparametrizations are bookkeeping only. Fixed-family and finite-support exclusions are never arbitrary coverage.'
 
 requested_delta:
   REQUESTED_R16_R15_PACKETS:
     label: DUPLICATE
-    statement: 'Named producer refs remain deleted after consolidation and their audited integrated packets have no newly observed mathematical successor under those refs.'
+    statement: 'Named producer refs remain absent after consolidation; no new successor packet under those refs was observed.'
   MAIN_STATUS_DELTA:
     label: DUPLICATE
-    sha: 1652dbe5a0feb653b4c9e5f14bfae667b59b0618
-    statement: 'Only PLAN status additions since checkpoint-9 main.'
+    sha: 9f2bc7bae8490edadc33cdc697a5e70f544e4361
+    statement: 'PLAN-only provenance for exhaustive finite-certificate replay.'
 
 new_rns_structure:
-  R17_ALL_ROW_RECURRENCE:
+  R17_ALL_ROW_HALF_DIVISIBILITY:
     label: INDEPENDENT-PASS
-    shas: [18f965dfb5e91c4140352bda4cb0d0b23cf378de, 2b96bc8e4d1702896e8cd4ad278b958901792364]
-    statement: 'The full native Jacobian admits an exact formal diagonalization: L_j=u a T_j_prime-(su-j)a_prime T_j=0 for 1<=j<N, with r a^(r-1)L_N=kappa at N=u(r+s)-1.'
-    guard: 'h,z,xi are formal series only; T_j need not terminate when native P,Q do.'
+    sha: 96650b1933fd3a7a87ef887f8d83929e9629369f
+    statement: 'For every root alpha of the x-edge polynomial a, 2 ord_alpha(p1) >= r ord_alpha(a); equivalently a^r divides p1^2. In particular r=2 gives a divides p1 for every coprime s>1.'
+    proof_key: 'At native residual index M=su, the raw pure A1^M term is the unique negative-valuation contribution under the contrary inequality; every corrected T_j contribution has strictly higher valuation.'
+    guard: 'Does not yet propagate the complete native BP/source-line divisibility tower for r>2 or interior rows.'
 
-  R17_23_THIRD_ROW_DIVISIBILITY:
+  R17_SHARED_SIGNED_FACE:
     label: INDEPENDENT-PASS
-    sha: 18f965dfb5e91c4140352bda4cb0d0b23cf378de
-    depends_on: [R17_ALL_ROW_RECURRENCE]
-    statement: 'For (r,s)=(2,3), the exact third corrected row closes the repeated-root gap and proves literal a divides p1 on the x-edge; exchanged statement holds on the y-edge.'
-    guard: 'Does not imply all U2 BP divisibilities.'
+    sha: 3a8a69a6717fdd56c1ee0860738bc96724d69445
+    statement: 'At the first simultaneous signed Newton face under the literal RNS axis/rectangle hypotheses, f=H_E^r and g=H_E^s in C[x,y]; hence the first mixed face polynomials are C(X)^r and C(X)^s.'
+    guard: 'H_E is not promoted to a source coordinate; lower native rows remain load-bearing.'
 
-  R17_CONSTANT_ROW_CLASSIFIER:
+  R17_NORMAL_COFACTOR_RIGIDITY:
     label: INDEPENDENT-PASS
-    sha: 2b96bc8e4d1702896e8cd4ad278b958901792364
-    depends_on: [R17_ALL_ROW_RECURRENCE]
-    statement: 'For u a W_prime-a_prime W=c a, W is polynomial; each a-root is a simple W-root, its multiplicity m is not u, and W_prime(alpha)=c/(u-m); global multiplicity/moment classification follows.'
+    sha: 3a8a69a6717fdd56c1ee0860738bc96724d69445
+    statement: 'For nonconstant polynomial H and 1<r<s, J(U,V) and J(U+H^r,V+H^s) cannot both be nonzero constants.'
+    consequence: 'Every genuine RNS survivor has nonconstant lower Jacobian J(U,V); literal stripping of both powers is not a Keller-preserving descent.'
+    guard: 'This blocks one descent shape; it does not exclude the coupled normal cofactor.'
 
-  R17_CONSTANT_ROW_REPEAT_CONTROL:
-    label: NEGATIVE-CONTROL
-    sha: 2b96bc8e4d1702896e8cd4ad278b958901792364
-    statement: 'u=2, a=y(y-1)^3, W=-c y(y-1) solves the endpoint exactly, so one edge does not eliminate all repeated roots.'
-
-  R17_TWO_EDGE_MONOMIAL:
-    label: INDEPENDENT-PASS
-    sha: 18f965dfb5e91c4140352bda4cb0d0b23cf378de
-    depends_on: [R17_CONSTANT_ROW_CLASSIFIER]
-    statement: 'Because u!=v, at least the short shared boundary root is a pure monomial; if the longer/shorter ratio is nonintegral both boundary roots are monomial.'
-
-  R17_FIRST_MIXED_FACE:
-    label: INDEPENDENT-PASS
-    sha: 18f965dfb5e91c4140352bda4cb0d0b23cf378de
-    depends_on: [R17_TWO_EDGE_MONOMIAL]
-    imported_dependency: 'R15-U2 original-plane vertical-line obstruction and pinned nonproper A1-component theorem at 041f533d5d13027f2395a35e04ce250125de9e8d.'
-    statement: 'At the monomial short edge, the first mixed Newton face cannot have a simple nonzero root; otherwise an actual escaping original-plane branch produces a polynomial nonproper graph.'
-    consequence: 'Every surviving nonzero face root has multiplicity at least two.'
+  R17_COLLISION_CONTROL_PREREG:
+    label: OPEN
+    sha: 3a8a69a6717fdd56c1ee0860738bc96724d69445
+    statement: 'Newest collision-preserving two-axis family is preregistered with predicted failure row; no executed outcome in the published file.'
 
   R17_RNS_TO_U5:
     label: CONDITIONAL
-    sha: 18f965dfb5e91c4140352bda4cb0d0b23cf378de
     antecedent: RNS_RECTANGULAR_RESIDUAL
-    statement: 'If RNS-0 is proved, reviewed U5 strict ordinary-degree descent terminates and the recorded inverse composition gives all four polynomial inverse identities.'
-
-new_conductor_structure:
-  R17_CONDUCTOR_IDENTITY:
-    label: INDEPENDENT-PASS
-    sha: 69a62303497473066bd48488355fa931e1662de9
-    statement: 'In the monic primitive frame, A^vee=P_y^-1 A, B^vee=R_V^-1 B and Cnd(B,A)=H A with H=R_V/P_y polynomial; R_U=-Q_y H, R_X=J H, R_V=P_y H; Norm(H)=I^2.'
-    blocker: CONDUCTOR_UNIT
-
-  R17_COLLISION_RESULTANT:
-    label: INDEPENDENT-PASS
-    sha: 69a62303497473066bd48488355fa931e1662de9
-    statement: 'H=Res_z(DP,DQ); H(a,b)=0 iff an actual same-x finite collision c!=b exists. Completed branch conductor is the product of inverse-sheet x-differences.'
-
-  R17_LOCAL_SYMPLECTIC_GLUING_CONTROL:
-    label: NEGATIVE-CONTROL
-    sha: 69a62303497473066bd48488355fa931e1662de9
-    statement: 'Two formally symplectic inverse sheets can have nonunit conductor v^n; local symplecticity alone does not normalize the order.'
-
-  CONDUCTOR_UNIT:
-    label: OPEN
-    statement: 'Full polynomial Keller hypotheses on A2 must still be shown to force H=R_V/P_y to be a unit.'
+    statement: 'If RNS-0 is proved, reviewed U5 degree descent terminates and the explicit inverse composition gives all four polynomial identities.'
 
 computations:
-  R17_BOUNDED_RNS_CAMPAIGNS:
+  R17_BOUNDED_RNS_REPLAY:
     label: EXACT-COMPUTATION
-    sha: 1c9a5d30437332cea6e5048beefbb5b3ebbb0384
-    statement: 'Committed exact polynomial dual certificates for stated four-/five-term families on fixed full Q rectangles; incomplete artifacts are not counted and no unrestricted mate-degree theorem follows.'
+    sha: 3c087fa484768899692488f0e2b5db06a9870959
+    statement: 'Aggregate verifier replays all 985 four-term and 20 five-lower-term committed certificates, regenerating inputs/hashes and independently verifying native Jacobian dual identities.'
+    guard: 'Still fixed support/degree/rectangle evidence only.'
 
 reviewed_frontier:
-  U3_POSITIVE_WEIGHT_DESCENT:
-    label: INDEPENDENT-PASS
-    sha: 4124e21cec7d236416f79dc260760e45a7baed4d
-  U5_STRUCTURAL_REDUCTION:
-    label: INDEPENDENT-PASS
-    produces: RNS_RECTANGULAR_RESIDUAL
+  U3_POSITIVE_WEIGHT_DESCENT: {label: INDEPENDENT-PASS, sha: 4124e21cec7d236416f79dc260760e45a7baed4d}
+  U5_STRUCTURAL_REDUCTION: {label: INDEPENDENT-PASS, produces: RNS_RECTANGULAR_RESIDUAL}
   RNS_RECTANGULAR_RESIDUAL:
     label: OPEN
-    statement: 'Arbitrary coupled rectangular support remains unsolved.'
     current_shape:
-      - 'at least one shared boundary root is monomial'
-      - 'first mixed face adjacent to that edge has only repeated nonzero roots'
-      - 'for (2,3), first ordinary lower row is literally divisible by the shared edge root'
-      - 'full opposite-edge corrected tower and nonzero endpoint equation remain'
-      - 'native polynomial support is finite but corrected T-series need not be'
+      - 'first simultaneous signed face is the shared perfect-power pair H_E^r,H_E^s'
+      - 'at least one boundary root is monomial from the two-edge endpoint theorem'
+      - 'native first lower row satisfies a^r|p1^2; for r=2, a|p1'
+      - 'opposite-edge tower and nonzero endpoint forcing remain'
+      - 'lower remainder Jacobian J(U,V) is necessarily nonconstant by normal-cofactor rigidity'
+      - 'native support is finite but corrected formal tails may be infinite'
+    blocker: 'No all-interior-row contradiction, no terminal U2 consumer, and no explicit valid RNS polynomial solution.'
+  CONDUCTOR_UNIT:
+    label: OPEN
+    statement: 'Full polynomial Keller hypotheses still not shown to force H=R_V/P_y to be a unit.'
   U4_POSITIVE_END_JD: {label: OPEN}
   G1_UNIVERSAL_FE: {label: OPEN}
   D1_GLOBAL_STABILITY: {label: OPEN}
@@ -119,20 +85,20 @@ reviewed_frontier:
 compositions:
   U3_U4_TERMINAL:
     label: OPEN
-    blocker: 'Positive-end JD/static fixed-surface coverage remain; direct RNS route is narrowed to repeated mixed-face/interior-row obstruction.'
+    blocker: 'Positive-end JD/static surface coverage absent; direct plane RNS still has the coupled perfect-power-face/interior-row obstruction.'
   G1_P1:
     label: OPEN
     blocker: 'Universal finite-end unramifiedness absent.'
   D1_ZERO_DIFFERENT_ROUTE:
     label: OPEN
-    blocker: 'No global stable normalization/unit different theorem; conductor identities do not provide it.'
+    blocker: 'No global stable normalization/unit different theorem.'
   P3_P2:
     label: OPEN
     guard: 'P2 selected finite-image and c_E>=2 premises mandatory.'
-    blocker: 'Universal attachment impossibility plus guarded exhaustion absent.'
+    blocker: 'Universal actual-plane attachment impossibility plus guarded exhaustion absent.'
   HC3_U4:
     label: OPEN
-    blocker: 'All composite/two-root residual regimes not excluded; JD is intended output.'
+    blocker: 'Composite/two-root residual regimes remain; JD is intended output, not an assumed premise.'
   X3_X2:
     label: OPEN
     blocker: 'No actual bracket-one pair.'
@@ -140,7 +106,7 @@ compositions:
 terminal:
   JC2_PROOF: OPEN
   JC2_COUNTEREXAMPLE: OPEN
-  checks: 'Fresh refs/exact files read; decisive all-row, endpoint, two-edge, Newton-face and conductor equations independently reconstructed. Targeted endpoint identity and valuation inequalities checked exactly. Producer CAS suites not replayed wholesale; no repository-wide gate/formal build.'
+  checks: 'Fresh refs/exact files read. Half-divisibility, signed-face and normal-cofactor arguments independently reconstructed. 83,650 valuation parameter tuples checked as regression. Producer 1005-certificate aggregate verifier inspected but not rerun by referee. No repository-wide gate/formal build.'
   terminal_word: OPEN
 
 OPEN

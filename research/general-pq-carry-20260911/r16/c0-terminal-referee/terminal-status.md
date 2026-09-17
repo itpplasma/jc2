@@ -1,170 +1,127 @@
 # R16-C0 hostile terminal referee
 
-Date: 2026-09-17. Checkpoint 10: R17 all-row / repeated-root / conductor audit.
+Date: 2026-09-17. Checkpoint 11: R17 half-divisibility / shared-face / normal-cofactor audit.
 Assigned branch: `worker/r16-c0-terminal-referee-20260916`.
-Previous checkpoint: `2d86a578f36cc56203a8fa6fe74e14ca48d5281b`.
+Previous checkpoint: `2f97a97d2c55dae817c81f702159758c4c34e442`.
 
 ## Terminal contract
 
-PROOF requires arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, explicit `A,B in C[U,V]`, and all four identities `A(P,Q)=x`, `B(P,Q)=y`, `P(A,B)=U`, `Q(A,B)=V`. COUNTEREXAMPLE requires explicit characteristic-zero polynomial `P,Q`, exact constant nonzero Jacobian, and independently verified noninvertibility. No audited result below meets either terminal contract.
+PROOF requires arbitrary `P,Q in C[x,y]`, `J(P,Q)=kappa in C*`, explicit `A,B in C[U,V]`, and all four identities `A(P,Q)=x`, `B(P,Q)=y`, `P(A,B)=U`, `Q(A,B)=V`. COUNTEREXAMPLE requires explicit characteristic-zero polynomial `P,Q`, exact constant nonzero Jacobian, and independently verified noninvertibility. No result below meets either terminal contract.
 
-Every result below receives exactly one label from INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN.
+Every result receives exactly one label from INDEPENDENT-PASS, AUTHOR-PROOF, CONDITIONAL, EXACT-COMPUTATION, NEGATIVE-CONTROL, INVALID, DUPLICATE, OPEN.
 
-## Provenance delta
+## Fresh provenance
 
-**DUPLICATE — requested R16/R15 producer refs.** The ten producer refs named by the standing prompt remain absent after consolidation. Their last audited mathematical commits remain exactly those recorded in checkpoint 9; no successor packet under those refs was observed. Supporting R15 P1/P2/X1, R14 X2 and HC2 pins are unchanged.
+The ten R16/R15 producer refs named by the standing prompt remain absent after consolidation; searches for `worker/r15` and `worker/oneshot` returned no branches, while `worker/r16` returned only the controller. Their last audited mathematical commits remain those recorded in checkpoint 10. Supporting R15 P1/P2/X1, R14 X2 and HC2 inputs are unchanged.
 
-Current `main` is `1652dbe5a0feb653b4c9e5f14bfae667b59b0618`. Relative to checkpoint-9 main `b895864b5c5b5189b9f1c0e55a553522dedbd8c9`, it is two commits ahead and changes only `PLAN.md` status lines. That provenance change is DUPLICATE as mathematics.
+Current `main` is `9f2bc7bae8490edadc33cdc697a5e70f544e4361`. Relative to checkpoint-10 main `1652dbe5a0feb653b4c9e5f14bfae667b59b0618`, it is one commit ahead and changes only a PLAN status line recording exhaustive replay of the finite CAS certificates. This is DUPLICATE as mathematics.
 
-Meaningful new mathematics is confined to live R17 continuations of already-open checkpoint-9 nodes: RNS solver `18f965dfb5e91c4140352bda4cb0d0b23cf378de`, repeated-root valuation `2b96bc8e4d1702896e8cd4ad278b958901792364`, conductor/gluing `69a62303497473066bd48488355fa931e1662de9`, and finite CAS campaign `1c9a5d30437332cea6e5048beefbb5b3ebbb0384`.
+Live R17 heads were fetched directly. New mathematical deltas since checkpoint 10 are concentrated in repeated-root valuation `96650b1933fd3a7a87ef887f8d83929e9629369f` and the new repeated-face global closer `3a8a69a6717fdd56c1ee0860738bc96724d69445`. The CAS union advanced to `3c087fa484768899692488f0e2b5db06a9870959` with an exhaustive replay artifact. Other R17 heads are unchanged from checkpoint 10.
 
-## New RNS all-row structure
+## Native all-row half-divisibility
 
-**INDEPENDENT-PASS — exact all-row rectified recurrence, RNS solver `18f965dfb5e91c4140352bda4cb0d0b23cf378de` / repeated-root worker `2b96bc8e4d1702896e8cd4ad278b958901792364`.** Write
+**INDEPENDENT-PASS — repeated-root valuation head `96650b1933fd3a7a87ef887f8d83929e9629369f`.** Retain the exact RNS x-edge notation
 
-`P=x^(ru) p(t,y)`, `Q=x^(su) q(t,y)`, `t=x^-1`, `p_0=a^r`, `q_0=beta a^s`, and `D=t d/dt`.
+`P=sum x^(ru-i) p_i(y)`, `Q=sum x^(su-j) q_j(y)`, `p_0=a^r`, `q_0=beta a^s`, `gcd(r,s)=1`, `r,s>1`.
 
-Direct native differentiation gives
+The prior formal rectification is used only as bookkeeping over `C(y)((x^-1))`. With
 
-`Jedge=(ru p-Dp) q_y-p_y(su q-Dq)`,
+`H=1+sum_(i>=1) A_i t^i`, `A_i=p_i/a^r`, `t=x^-1`,
 
-and the Keller equation is `Jedge=kappa t^N`, `N=u(r+s)-1`. The formal constructions `h=p^(1/r)`, `K=h/a`, `z=t K^(-1/u)=t+O(t^2)` are bookkeeping in `C(y)[[t]]`, not polynomial source changes. Re-expanding
+and corrected coefficients `T_j`, the exact triangular identity is
 
-`q=beta h^s+K^s Theta(z,y)`, `Theta=sum_(j>=1) T_j z^j`,
+`sum_(k>=1) R_k t^k = sum_(j>=1) T_j t^j H^((su-j)/(ru))`,
 
-gives the exact native generating identity
+where `R=Q-beta P^(s/r)`.
 
-`Jedge=M(t,y)[u a Theta_y-a'(su-z d/dz)Theta]`,
+Fix a root `alpha` of `a`, let `m=ord_alpha(a)` and `n=ord_alpha(p_1)`. If `2n<r m`, set `d=r m-n>r m/2`. In the raw coefficient `R_M`, `M=su`, the pure `A_1^M` term has valuation
 
-where `M` is a unit and `M(0,y)=r a^(r-1)`. Hence, with
+`V_M=s m-M d<0`.
 
-`L_j=u a T_j'-(su-j)a'T_j`,
+Because `s/r` is nonintegral, its generalized-binomial coefficient is nonzero. Every monomial containing some `A_i`, `i>=2`, has strictly larger valuation: weighted degree gives the gap at least `q(2d-rm)>0`. For each correction with `1<=j<M`, the homogeneous row gives `ord T_j=m(M-j)/u`, so its valuation at coefficient `t^M` exceeds `V_M` by
 
-one has `L_j=0` for every `1<=j<N`, and the first inhomogeneous endpoint is
+`j(d-m/u)>0`.
 
-`r a^(r-1)L_N=kappa`.
+`T_M` is constant. Hence the unique negative valuation in `R_M` cannot cancel in the exact triangular identity. Contradiction. Therefore
 
-The independent repeated-root packet derives the same recurrence via formal rectification `xi=x H^(1/(ru))` and retains the native Cauchy-product rows before rectification. The proof never promotes `h,z,xi` to polynomial coordinates. The corrected `T_j` series can be infinite even when `P,Q` are polynomials; finite native support is not inferred from corrected-series termination.
+`2 ord_alpha(p_1) >= r ord_alpha(a)`
 
-**INDEPENDENT-PASS — literal third-row divisibility for the `(r,s)=(2,3)` x-edge, same RNS head.** The exact third corrected residual satisfies
+for every root, equivalently
 
-`u a T_3'-(3u-3)a'T_3=0`.
+`a^r | p_1^2`.
 
-At a root `alpha` of `a`, put `m=ord_alpha(a)` and `n=ord_alpha(p_1)`. The prior second-row theorem gives `2n>=m`. If `n<m`, the term `(beta/16)a^(-3)p_1^3` in `T_3` has valuation `3n-3m<0`; every other possible term has strictly larger valuation, including all nonzero homogeneous `R_1` and `T_2` channels. Thus `T_3` would have a pole, contradicting its forced polynomiality. Therefore
+This strictly supersedes the previous first-row bound. In particular, for `r=2`, `a|p_1` for every coprime `s>1`, not only `(2,3)`. It still does not propagate all native rows to the full U2 BP/source-line hypotheses.
 
-`ord_alpha(p_1)>=ord_alpha(a)` for every root, hence `a | p_1`.
+The proof was independently reconstructed. As a regression check, the valuation inequalities were exhaustively tested for `2<=r<=8`, coprime `r<s<=11`, `1<=u<=7`, `1<=m<=19`, and every integer `n` with `2n<rm`: 83,650 parameter tuples, no failure. This finite check supplements rather than proves the all-index argument.
 
-This closes the repeated-root escape in the first ordinary lower x-row for `(2,3)`. It does not prove all U2 BP divisibilities or arbitrary coprime `(r,s)`.
+## Shared first signed face
 
-## Constant-row and two-edge consequences
+**INDEPENDENT-PASS — repeated-face global closer head `3a8a69a6717fdd56c1ee0860738bc96724d69445`.** Under the literal RNS rectangle hypotheses, pure northeast y-rows, nonconstant original x=0 restrictions, and coprime `1<r<s`, let `rho` be the first positive slope leaving the northeast corner. The two components must reach that same slope. For the signed weight `(A,-B)`, with `rho=A/B`, their first forms satisfy
 
-**INDEPENDENT-PASS — exact constant-row multiplicity classifier, repeated-root head `2b96bc8e4d1702896e8cd4ad278b958901792364`.** With `W=a^r T_N` and `c=kappa/r`, the endpoint is
+`J(f,g)=0`,
 
-`u a W'-a'W=c a`.
+because the corresponding Jacobian weight is strictly negative while the actual Jacobian is constant. Weighted Euler identities then give
 
-The equation itself removes every finite pole of `W`, so `W in C[y]`. If `a=z^m A` at a root and `W=z^t B`, leading-order comparison forces
+`f^s=g^r`.
 
-`ord_alpha(W)=1`, `m != u`, `W'(alpha)=c/(u-m)`.
+Unique factorization in the ORIGINAL polynomial ring and `gcd(r,s)=1` yield an actual polynomial
 
-Every zero of `W` is simple. Globally, if the zeros of `W` are `gamma`, then
+`H_E in C[x,y]`, with `f=H_E^r`, `g=H_E^s`.
 
-`m_gamma=u-c/W'(gamma)`
+Consequently the literal first mixed Newton face used in the original-plane blowup is already
 
-are nonnegative integers different from `u`, and monicity gives
+`G_P(X)=C(X)^r`, `G_Q(X)=C(X)^s`.
 
-`a(y)=prod_gamma (y-gamma)^(m_gamma)`
+No root extraction is used as a source coordinate. This sharpens checkpoint 10: the repeated first face is not arbitrary repeated data; at simultaneous native scope it is a shared perfect-power face. It does not itself exclude the face, because lower native rows and the nonzero constant row remain essential.
 
-with zero exponents omitted. For `deg W>=2`, the interpolation moments imply `deg a=u deg W`. Repeated roots are restricted, not eliminated.
+## Normal-cofactor rigidity
 
-**NEGATIVE-CONTROL — constant row alone permits repeated roots.** For `u=2`,
+**INDEPENDENT-PASS — repeated-face global closer head `3a8a69a6717fdd56c1ee0860738bc96724d69445`.** Let `U,V,H in C[x,y]`, with `H` nonconstant and `1<r<s`. There do not exist nonzero constants `lambda,kappa` such that simultaneously
 
-`a=y(y-1)^3`, `W=-c y(y-1)`
+`J(U,V)=lambda`,
+`J(U+H^r,V+H^s)=kappa`.
 
-satisfy `2aW'-a'W=ca` exactly. It is not a Keller pair and does not satisfy the second edge; it rejects any claim that the single endpoint ODE alone kills all repeated roots.
+Expanding the second Jacobian shows `kappa-lambda` is divisible by `H^(r-1)`, hence `kappa=lambda`. With `k=s-r` and
 
-**INDEPENDENT-PASS — two-edge monomial-short-edge theorem, RNS solver `18f965dfb5e91c4140352bda4cb0d0b23cf378de`.** For a polynomial solution of `e f W'-f'W=c_0 f`, leading degrees give the dichotomy `deg W=1` or `deg f=e deg W`. In the linear case every root of `f` is the unique zero of `W`, and the centered edge normalization makes `f` a pure monomial. Applying the x- and y-edge endpoint equations simultaneously yields:
+`W=rV-s U H^k`,
 
-- if `v>u`, the short-edge root is `b(x)=x^u`;
-- if `u>v`, the short-edge root is `a(y)=y^v`;
-- if the longer/shorter ratio is nonintegral, both edge roots are monomial.
+one obtains `J(H,W)=0`.
 
-This genuinely couples both rectangle edges. It still controls only boundary roots, not every interior native coefficient.
+The needed polynomial common-generator step was independently reconstructed rather than taken on faith from the cited paper: normalize the affine image curve of `(H,W)`. Its normalization is a smooth rational affine curve dominated by `A2`; its units inject into `C[x,y]^*=C*`, so it has exactly one point at infinity and is `A1`. Hence `H=h(K)`, `W=w(K)` for a polynomial `K in C[x,y]`.
 
-## First mixed Newton face
+From `rV=sU h(K)^k+w(K)` one gets
 
-**INDEPENDENT-PASS — simple-root exclusion at the first mixed face, RNS solver `18f965dfb5e91c4140352bda4cb0d0b23cf378de`, with the exact R15-U2 vertical-line/nonproper-set input pinned at `041f533d5d13027f2395a35e04ce250125de9e8d`.** Assume, after exchange if needed, the monomial highest-y edge `p_0=x^(ru)`. U2's original-plane vertical-line theorem says the positive-y coefficients of an actual Keller component have no common root, so some lower `p_j(0)` is nonzero before the fibre-parameter row.
+`r lambda=[s k U h^(k-1) h' + w'] J(U,K)`.
 
-Let `E` be the first lower Newton edge of `t^(rv)(P(x,t^-1)-p)` leaving `(ru,0)`. Its face polynomial `G(X)` is independent of `p`. If `G` has a simple nonzero root, the literal substitution `x=tau^A X(tau,p)`, `y=tau^(-B)` gives an actual escaping branch in the original plane. At that root,
+Both factors are polynomials whose product is a nonzero constant, hence both are constants. The first then forces `U in C(K)`, so `J(U,K)=0`, contradicting the second constant factor. QED.
 
-`H(X_0)=(A/B)X_0 G'(X_0) != 0`,
+Therefore literal simultaneous stripping
 
-so
+`(H^r+U,H^s+V) -> (U,V)`
 
-`ord_tau(dx/P_y)=A-1+B(rv-1-lambda)>=0`.
+cannot be a Keller-preserving descent. For every genuine RNS survivor, the lower remainder Jacobian `J(U,V)` is necessarily nonconstant; discarding it is INVALID. This blocks one tempting terminal move but does not exclude the survivor.
 
-Hence `dQ=-kappa dx/P_y` is regular. Original polynomiality of `Q` removes every negative Laurent term, and the constant coefficient is a polynomial `q_0(p)`. The entire closed graph `(p,q_0(p))` lies in the actual nonproper set, triggering the same pinned Nguyen Van Chau line-component contradiction used in U2. Therefore every nonzero root of the first mixed face has multiplicity at least two.
+## New controls and computations
 
-This is not a classification of repeated mixed faces. The surviving obstruction is now a monomial short edge plus a repeated first mixed face plus the opposite-edge tower and finite native support.
+**OPEN — collision-preserving control preregistration, repeated-face head `3a8a69a6717fdd56c1ee0860738bc96724d69445`.** The newest file preregisters a family retaining noninjective immersive axis curves and explicit collisions while predicting a later nonconstant native Jacobian row. It contains predictions, not a completed verification, and is not promoted.
 
-**CONDITIONAL — RNS-to-U5 terminal consumer.** The RNS packet correctly audits that no current U2 BP/source-line/RB hypothesis is yet fully met. If the remaining exact statement `RNS-0` (no full polynomial solution of RNS) is proved, the already-reviewed U5 minimal-counterexample reduction and strict ordinary-degree descent terminate at an affine map; the recorded inverse composition supplies polynomial `A,B` and all four identities. `RNS-0` itself remains OPEN.
-
-## New conductor/gluing algebra
-
-**INDEPENDENT-PASS — exact monogenic conductor/Jacobian identities, conductor head `69a62303497473066bd48488355fa931e1662de9`.** In a legal monic direction let `O=C[x,p]`, `p=P`, `A=O[y]`, `B=O[Q]`, with `Q` primitive and `R(x,p,V)` its monic degree-`d` equation. The exact trace-dual identities are
-
-`A^vee=(1/P_y)A`, `B^vee=(1/R_V(x,p,Q))B`.
-
-Double duality gives the conductor
-
-`Cnd_(B,A)=H A`, `H=R_V(x,p,Q)/P_y`,
-
-and `H` is an actual polynomial element of `B`. Differentiating `R(x,P,Q)=0` gives
-
-`R_U=-Q_y H`, `R_X=J H`, `R_V=P_y H`.
-
-Thus for Keller input `Jac(B)A=H A`; this identifies the conductor but does not make `H` a unit. If `I` is the determinant of the power-basis transition matrix, then `Fitt_0^O(A/B)=(I)` and `Norm(H)=I^2`, with residue degrees retained in the height-one valuation formula. The missing implication remains `full polynomial Keller hypotheses => H` has no irreducible factor.
-
-**INDEPENDENT-PASS — finite collision/resultant and completed branch conductor, same conductor head.** With
-
-`DP=(P(x,z)-P(x,y))/(z-y)`, `DQ=(Q(x,z)-Q(x,y))/(z-y)`,
-
-`DP` is monic and
-
-`H(x,y)=Res_z(DP,DQ)`.
-
-At an actual Keller source point `(a,b)`, `H(a,b)=0` exactly when there is a finite `c!=b` with the same `x`, `P`, and `Q`. After completion and geometric branch splitting, inverse sheets have `x=f_i(u,v)`, `y=g_i(u,v)` and `df_i wedge dg_i=kappa^(-1)du wedge dv`; the completed monogenic order is locally `T[[X]]/(prod_i(X-f_i))`, and branch `i` has conductor `prod_(j!=i)(f_i-f_j) T`. These identities retain contact orders and do not identify conductor with finite-end ramification.
-
-**NEGATIVE-CONTROL — local symplectic inverse sheets can glue nonnormally.** The two formal sheets
-
-`f_1=u, g_1=v`, `f_2=u+v^n, g_2=v+a`
-
-are individually symplectic, while their conductor is `v^n`. This is not a global polynomial Keller map; it rejects any local inference `symplectic sheets => conductor unit`.
-
-## New finite computations
-
-**EXACT-COMPUTATION — enlarged RNS sparse campaigns, CAS union `1c9a5d30437332cea6e5048beefbb5b3ebbb0384`.** The committed manifests record 985 four-term families and 20 five-lower-term parameter families with exact polynomial dual certificates on their stated full fixed `Q` rectangles. An explicit pilot functional excludes
-
-`P=x^4 y^6+x+y+cxy+d x^2 y^3`
-
-for all complex `c,d` against `deg_x Q<=6`, `deg_y Q<=9`. These are finite support/degree certificates only. Incomplete or zero-length campaign artifacts are not counted as exclusions, and no mate-degree escalation is inferred.
+**EXACT-COMPUTATION — CAS union `3c087fa484768899692488f0e2b5db06a9870959`.** `verification-all.json` records exhaustive replay of all 1005 committed certificates: 985 four-term families and 20 five-lower-term families. The replay regenerates inputs, checks hashes, reparses the polynomial duals and verifies the native Jacobian columns case-by-case. This improves evidence provenance only; all results remain fixed-support/fixed-rectangle exclusions and do not imply unrestricted RNS or unrestricted mate degree.
 
 ## Terminal compositions
 
 | Composition | Label | Hostile result |
 |---|---|---|
-| U3 coverage + U4 divisibility + strict termination | OPEN | Requested R16 inputs are unchanged. The direct U5/RNS route is now much narrower, but the repeated first mixed face/interior native rows remain unresolved. Fixed-surface positive JD/static arbitrary-plane coverage also remain absent. |
-| G1 finite-end + P1 componentwise data | OPEN | No universal individual finite-end unramifiedness theorem was added. Conductor collision is a different invariant. |
-| D1 zero different | OPEN | Exact conductor and trace-dual identities do not prove global normalization stability or unit different. |
+| U3 coverage + U4 divisibility + strict termination | OPEN | Requested R16 packets are unchanged. The direct plane RNS route is sharper, but arbitrary repeated perfect-power mixed faces and full interior native-row propagation remain. |
+| G1 finite-end + P1 componentwise data | OPEN | No universal finite-end unramifiedness theorem was added. |
+| D1 zero different | OPEN | No global stable-normalization or unit-different theorem was added. |
 | P3 attachment exclusion + P2 guarded dictionary/coverage | OPEN | No universal actual-plane contracted-attachment impossibility or selected finite-image `c_E>=2` exhaustion was added. |
-| HC3 residual obstruction + U4 induction | OPEN | New RNS/conductor work does not close all original two-root/composite surface regimes. JD remains an intended output, not an assumed premise. |
-| X3 actual bracket-one pair + X2 decoder | OPEN | No actual polynomial bracket-one pair was published. |
+| HC3 residual obstruction + U4 induction | OPEN | No theorem closes every composite/two-root surface regime; JD remains an intended output, not an assumed premise. |
+| X3 actual bracket-one pair + X2 decoder | OPEN | No actual bracket-one pair was published. |
 
-The principal positive blocker is now precise: exclude a finite polynomial RNS solution with a monomial short edge and a repeated first mixed Newton face, or propagate the forced divisibilities through the native interior rows to an exact U2 consumer. The conductor lane supplies a second exact blocker: prove the polynomial `H=R_V/P_y` is a unit from the full original-plane Keller hypotheses. Neither statement is currently proved.
+The leading direct blocker is now more precise: exclude an RNS polynomial solution whose first simultaneous signed face is the shared perfect-power pair `H_E^r,H_E^s`, while the first native lower coefficient satisfies `a^r|p_1^2`, the opposite edge satisfies the analogous tower, the endpoint equation has nonzero constant forcing, and the lower remainder Jacobian is necessarily nonconstant. The conductor-unit route remains separately OPEN.
 
-## Checks executed and review boundary
+## Review boundary
 
-This checkpoint used fresh authorized GitHub refs and exact packet files. The all-row generating identity, endpoint ODE, two-edge degree dichotomy, Newton-face differential order, conductor duality, resultant collision criterion and branch conductor were independently reconstructed from the displayed equations. Two targeted exact checks were also run: the repeated-root endpoint control `u=2, a=y(y-1)^3, W=-c y(y-1)` satisfies its ODE exactly, and the `(2,3)` third-row valuation inequalities were exhaustively checked for `u=1..7`, `m=1..19` and every integer `ceil(m/2)<=n<m`, with no failure.
-
-The full producer CAS suites, repository-wide gate, Lean build and formal proof were not run. Producer assertion counts and finite cluster certificates are retained only as EXACT-COMPUTATION. No rational/formal control is promoted to a JC2 counterexample and no family theorem is promoted to arbitrary coverage.
+Fresh authorized GitHub refs and exact files were used. The half-divisibility proof, signed-face argument and normal-cofactor theorem were independently reconstructed from the displayed equations. One targeted integer regression checked 83,650 half-divisibility valuation tuples with no failure. The 1005 producer certificates were not replayed by this referee; their new aggregate verifier and committed result were inspected and remain labeled EXACT-COMPUTATION. No repository-wide gate, Lean build or formal proof was run.
 
 OPEN

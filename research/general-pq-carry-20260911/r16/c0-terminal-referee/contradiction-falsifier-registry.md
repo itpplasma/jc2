@@ -1,26 +1,20 @@
 # R16-C0 contradiction and falsifier registry
 
-2026-09-17. Checkpoint 10.
+2026-09-17. Checkpoint 11.
 
-Records F01-F68 from checkpoint 9 remain operative at their published scopes. Rational/formal controls are never JC2 counterexamples; finite certificates are never universal polynomiality.
+Records F01-F83 from checkpoint 10 remain operative at their published scopes. Rational/formal controls are never JC2 counterexamples; finite certificates are never universal polynomiality.
 
 | ID | Label | Exact control, theorem boundary, or rejected inference |
 |---|---|---|
-| F69 | INDEPENDENT-PASS | Full RNS x-edge rows admit an exact formal diagonalization from the native Jacobian: `L_j=0` for every preconstant row and `r a^(r-1)L_N=kappa` at the endpoint. The formal variables are bookkeeping only and are not source automorphisms. |
-| F70 | INVALID | Rejected inference: finite native support forces corrected `T_j` to terminate. Formal root extraction and tangent-to-identity reparametrization generally create infinite corrected tails even for polynomial `P,Q`. |
-| F71 | INDEPENDENT-PASS | In `(r,s)=(2,3)`, the third corrected row makes `a^-3 p1^3` the unique lowest pole whenever `ceil(m/2)<=ord(p1)<m`; hence literal `a|p1`. This closes the prior repeated-root first-row gap but not all BP divisibilities. |
-| F72 | INDEPENDENT-PASS | Endpoint equation `u a W'-a'W=ca` forces `W` polynomial, every a-root to be a simple W-root, multiplicity `m!=u`, and `W'(alpha)=c/(u-m)`. It classifies the single-edge multiplicity data rather than eliminating all repeats. |
-| F73 | NEGATIVE-CONTROL | `u=2`, `a=y(y-1)^3`, `W=-c y(y-1)` satisfies the endpoint exactly. Therefore the constant row alone does not prove square-freeness or RNS impossibility. |
-| F74 | INDEPENDENT-PASS | Coupling both endpoint equations with `u!=v` forces the shared root on the shorter edge to be a centered pure monomial; if the edge-degree ratio is nonintegral, both roots are monomial. Interior rows remain unconstrained enough to survive. |
-| F75 | INDEPENDENT-PASS | At the forced monomial short edge, an actual first mixed Newton face with a simple nonzero root produces an original-plane escaping branch and a closed polynomial nonproper graph, contradicting the pinned U2 line-component theorem. Thus surviving nonzero face roots are repeated. |
-| F76 | CONDITIONAL | RNS-0 plus the independently reviewed U5 reduction/degree descent gives an affine endpoint and explicit polynomial inverse with all four identities. RNS-0 itself is not proved. |
-| F77 | INDEPENDENT-PASS | In the monic primitive conductor frame, `Cnd(B,A)=H A`, `H=R_V/P_y`, with exact identities `R_U=-Q_y H`, `R_X=JH`, `R_V=P_y H` and `Norm(H)=I^2`. These identities do not imply H is a unit. |
-| F78 | INDEPENDENT-PASS | The same conductor polynomial is `H=Res_z(DP,DQ)`, detecting literal finite same-x collisions; completed branch conductor orders are products of inverse-sheet x-differences. This is conductor/contact data, not finite-end ramification. |
-| F79 | NEGATIVE-CONTROL | Two individually symplectic formal inverse sheets `x=u` and `x=u+v^n` can glue with conductor `v^n`. Hence local symplecticity does not force normalization or conductor unit. This is not a global polynomial Keller counterexample. |
-| F80 | EXACT-COMPUTATION | Enlarged RNS campaigns publish exact dual certificates for the stated 985 four-term and 20 five-lower-term fixed families/full fixed Q rectangles. Incomplete/zero-length artifacts are not evidence, and fixed mate rectangles do not imply unrestricted mate degree. |
-| F81 | OPEN | RNS now survives only in a narrower repeated-face/interior-row regime, but no theorem excludes every repeated first mixed face or propagates all native divisibilities to U2 BP/source-line/RB. |
-| F82 | OPEN | Conductor route now has exact algebra and literal collision interpretation; the missing theorem is still `full polynomial Keller hypotheses => H` is a unit. |
-| F83 | OPEN | X3/X2 still has no actual polynomial bracket-one pair; no new exclusion is a construction. |
+| F84 | INDEPENDENT-PASS | All-row half-divisibility: for every root of the RNS x-edge polynomial `a`, `2 ord(p1)>=r ord(a)`, hence `a^r|p1^2`. For `r=2`, this gives literal `a|p1` for every coprime `s>1`. The proof uses native residual row `M=su`, not corrected-tail termination. |
+| F85 | INDEPENDENT-PASS | Shared signed face: under the literal RNS rectangle/axis hypotheses, the first simultaneous signed forms satisfy `f=H_E^r`, `g=H_E^s` in the original polynomial ring. Thus the first mixed face is a shared perfect power, not merely an arbitrary repeated polynomial. `H_E` is not a coordinate. |
+| F86 | INDEPENDENT-PASS | Normal-cofactor rigidity: for nonconstant polynomial `H` and `1<r<s`, `J(U,V)` and `J(U+H^r,V+H^s)` cannot both be nonzero constants. Hence a genuine RNS survivor necessarily has nonconstant lower Jacobian. |
+| F87 | INVALID | Rejected descent: simultaneously stripping `H^r,H^s` and treating `(U,V)` as another Keller pair contradicts F86. Any approximate-root descent needs a different legal polynomial move and an explicit decreasing invariant. |
+| F88 | OPEN | Collision-preserving two-axis family on the repeated-face branch is only preregistered. The file predicts exact axis/collision identities and a later nonconstant Jacobian row but publishes no completed replay. |
+| F89 | EXACT-COMPUTATION | CAS union aggregate verifier rechecks all 1005 committed finite certificates (985 four-term + 20 five-lower-term) from stored inputs/transcripts/duals and native differentiation. This strengthens evidence provenance only; it remains fixed-support/fixed-rectangle evidence. |
+| F90 | OPEN | The direct RNS frontier now requires an actual finite native solution or contradiction with: shared perfect-power first face; monomial short boundary; `a^r|p1^2`; opposite-edge analogues; nonzero endpoint forcing; and necessarily nonconstant lower Jacobian. No published theorem closes that coupled system. |
+| F91 | OPEN | Conductor route remains exact but nonterminal: no theorem proves the polynomial conductor `R_V/P_y` is a unit under all original-plane Keller hypotheses. |
+| F92 | OPEN | X3/X2 still has no actual polynomial bracket-one pair or decoded counterexample. |
 
 ## Scope guards retained
 
@@ -37,6 +31,6 @@ Records F01-F68 from checkpoint 9 remain operative at their published scopes. Ra
 
 ## Execution scope
 
-Checkpoint 10 read fresh refs and exact files, independently reconstructed the all-row generating identity, `(2,3)` pole comparison, endpoint multiplicity classifier, two-edge degree argument, mixed-face differential order, monogenic trace dual/conductor, resultant collision criterion and completed branch conductor. Targeted exact checks verified the explicit repeated-root endpoint control and exhaustively tested the required third-row valuation inequalities over the recorded finite integer range. Producer CAS campaigns were not replayed wholesale. No full repository gate, Lean/formal build or terminal proof was executed.
+Checkpoint 11 used fresh GitHub refs and exact files. The referee independently reconstructed the all-row half-divisibility contradiction, the signed-face common-power adapter, and normal-cofactor rigidity, including an independent normalization argument for the polynomial common generator. A targeted integer regression checked 83,650 valuation tuples with no failure. The producer's 1005-certificate aggregate replay was inspected but not rerun here. No full repository gate, Lean/formal build or terminal proof was executed.
 
 OPEN
