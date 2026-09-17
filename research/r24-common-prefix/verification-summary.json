@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "r24_global_prefix_checks": 404,
+  "r24_global_prefix_passed": 404,
+  "supplied_r23_audit_replay_checks": 251,
+  "supplied_r23_audit_replay_passed": 251,
+  "full_repository_gate": "NOT_RUN",
+  "formal_build": "NOT_RUN",
+  "scope": "Exact finite symbolic and rational regressions; universal R24 claims remain AUTHOR-PROOF. R23 input proofs were reconstructed separately."
+}
