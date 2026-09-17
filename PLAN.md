@@ -1,6 +1,6 @@
-# JC2 endgame dashboard — R15 integrated
+# JC2 endgame dashboard — R16 consolidated
 
-Updated 16 September 2026 after history-preserving integration of the R14/R15 research packets. The unrestricted two-dimensional Jacobian Conjecture over C is **OPEN**. No exact polynomial plane Keller counterexample has been produced. Presence on `main` preserves provenance and does not promote AUTHOR-PROOF claims beyond their reviewed scope.
+Updated 17 September 2026 after history-preserving integration of all fetched worker packets through R16. The unrestricted two-dimensional Jacobian Conjecture over C is **OPEN**. No exact polynomial plane Keller counterexample has been produced. Presence on `main` preserves provenance and does not promote AUTHOR-PROOF claims beyond their reviewed scope.
 
 ## Terminal target
 
@@ -13,7 +13,7 @@ The alternative terminal outcome is an explicit characteristic-zero polynomial K
 
 ## Integrated provenance
 
-`main` now materializes the complete reviewed R14 packet and HC1 exact-computation packet, plus the final R15 worker directories. Exact heads and scope are recorded in `docs/r15-integration-20260916.md`; the compact dependency graph is `docs/proof-graph.yaml`. The conflicting X1 branches are preserved separately: `x1-poisson-counterexample/` is the final theory packet and `x1-poisson-counterexample-ert/` is the exact cluster/compute archive. Chat-only results that could not push are preserved in `r15/chat-recovery/README.md`.
+`main` now materializes the complete reviewed R14/R15 packets, the R16 producer and referee packets, the one-shot continuations, and the exact cluster archives. Exact heads and scope are recorded in the packet notes and the compact dependency graph is `docs/proof-graph.yaml`. The conflicting X1 branches remain distinguishable in their separate theory and compute directories. Chat-only results that could not push are preserved in `r15/chat-recovery/README.md`.
 
 ## Primary positive frontier
 
@@ -76,11 +76,32 @@ Conditional top descent is fully explicit: JD on B_2 would decrease the fixed po
 
 Packet: `research/r16-u4-weighted-jung-20260916/`, notes 00-03. The exact checker passed 280 recorded checks; executed SHA256 `94d5196304340dd7c2a82a95369da0e7ad5fa9f024589ddc4853c3334bd9f039`. These checks supplement the written all-degree arguments. Independent review, the complete repository gate, proof-map build and integration freeze were not run in this worker environment and remain controller obligations; no Gate-F promotion is made.
 
+## R16-U5/C0 rectangular residual frontier
+
+R16-U5's positive-cancellation reduction is now independently reviewed by R16-C0 at the stated scope. For a nontriangular, nondivisible minimal hypothetical Keller pair, all positive Newton faces glue to one polynomial boundary root. The exact full defect is retained, rather than replacing it by a leading-form calculation:
+
+    J(P,Q) = H^(r-1) J(H, rV - beta*s*H^(s-r)U) + J(U,V).
+
+The radial first coefficient forces the ordinary leading form to have at most two distinct linear factors, with unequal multiplicities in the two-factor case. Every guarded nonmonomial unequal positive face has an explicit legal source shear lowering both ordinary degrees. Thus the remaining exact target is the rectangular original-plane equation
+
+    H=x^u*y^v, u,v>0, u!=v, r,s>1 coprime,
+    P=H^r+U, Q=beta*H^s+V,
+
+    H^(r-1) J(H, rV-beta*s*H^(s-r)U) + J(U,V) = kappa,
+
+with U,V strictly inside their literal exponent rectangles. This RNS equation is OPEN: proving it has no polynomial solutions closes the positive route, while one solution gives a genuine nondivisible-degree JC2 counterexample. The nonlinear mixed bracket and all rectangular support conditions are part of the target.
+
+R16-C0 also independently passed the square-free marked-ramification `(2,3)` theorem: for `B_T=C[q,w,r]/(q^2r-T(w))`, a constant-bracket pair of maximal weights `(2,3)` forces `deg(T)<=2`. The original two-root surface survives this theorem and remains open.
+
+The next work is RNS itself, not generic positive-weight agent expansion: exact coefficient/Newton recurrences; Minkowski extreme-monomial contradictions; Hamiltonian-image and quotient-ring arguments modulo `H^(r-1)`; minimal parameter experiments such as `(u,v;r,s)=(1,2;2,3)` for identity discovery; and direct exact counterexample search inside RNS. Finite computations remain discovery or fixed-system certificates only.
+
 ## Review status
 
 R14-C0 independently reviewed the guarded R14-P1 classes, R14-P2 original-source puncture interface, X2 sufficient decoder, bounded X1 certificates and the original-degree-one/four-inverse consumer. Its sparse-source arbitrary-`Q` theorem remains AUTHOR-PROOF.
 
 R15-C0 independently passed at least HC2's mixed-binomial theorem, X1's enlarged finite-support Pluecker obstruction for `n=2,4,6`, and P2's contracted-positive-exit refinement. C0 ended before the strongest late U1/U2 results; those remain AUTHOR-PROOF pending hostile review.
+
+R16-C0 independently passed the U5 positive-fan gluing, exact nonlinear defect, leading-line restriction, guarded source-shear reduction and the resulting RNS formulation. These are scoped structural reductions, not a proof of RNS. There is no remote `R5` ref; the promising branch referred to here is recorded as R16-U5.
 
 ## Legacy H9/H10 route
 
@@ -89,15 +110,13 @@ The complete marked H6/U1 -> H9 -> H10 route remains an available fallback and i
 ## Exact next work
 
 Owner: chris (controller), review and integration of returned worker packets.
-Status (chris, 16 Sep 20:39): freeze and independently audit boundary/Poisson, U2 continuation and cap-16 returns; integrate scoped evidence and repair graph/gate coverage in checkpoints; expected end: after reviews and local gates.
+Status (chris, 17 Sep): all fetched branch tips are merged into this controller worktree; RNS is the primary constructive/proof frontier and C0/U5 are the preferred structural inputs; expected end: after graph repair, full gate and push.
 
-1. Independently review U1's quadratic theorem, U2's nonmonic cubic theorem, and U1's cubic native-fibre no-rational-mate theorem.
-   Owner: chris / Union Alpha, bounded cubic highest-row algebra audit only; other packet reviews remain with the existing controller.
-   Status (chris / Union Alpha, 16 Sep 23:44): verify the conditional highest-row lemma with generic symbolic coefficients and mutation controls on worker/rank4-cluster-ledger-union-20260916; expected end: after independent review and local gate. Handoff: returned R15/R16 integrations stay with the active controller; no competing rank-four lane.
-2. Attack arbitrary rank `d>=4`: trace-dual denominator removal plus highest-`p` termination, or a legal polynomial degree-reduction theorem.
-3. Continue Poisson search only in genuinely two-sided/chart-degree >=3 survivor classes; any found pair goes immediately through the native J=1/collision validator.
-4. Use P1/P2 only to interpret a concrete higher-rank obstruction placewise and eliminate contracted finite-image exits; do not restart broad minimality arguments.
-5. Formalization consumes only independently reviewed statements at their exact scope. U1/U2 are not Gate-F inputs yet.
+1. Attack RNS under its literal rectangular support for arbitrary `u,v,r,s`: exact Newton/initial-form recurrence and quotient-ring analysis.
+2. Run minimal RNS exact systems, especially `(1,2;2,3)`, only to discover an identity or a liftable characteristic-zero component; verify every candidate in the original plane.
+3. Continue the arbitrary-rank last-row route in parallel, using RNS as the preferred degree-divisibility handoff rather than reopening generic H9/H10 saturation.
+4. Continue Poisson search only in genuinely two-sided/chart-degree >=3 survivor classes; any found pair goes immediately through the native J=1/collision validator.
+5. Use P1/P2 only to interpret a concrete higher-rank obstruction placewise and eliminate contracted finite-image exits. Formalization consumes only independently reviewed statements at their exact scope.
 
 ## Promotion policy
 

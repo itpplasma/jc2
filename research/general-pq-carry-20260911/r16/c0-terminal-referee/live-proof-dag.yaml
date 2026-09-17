@@ -154,5 +154,3 @@ compositions:
     requires: [X3_ACTUAL_PAIR, X2_DECODER]
     target: JC2_COUNTEREXAMPLE
     blocker: 'No actual bracket-one pair.'
-
-OPEN

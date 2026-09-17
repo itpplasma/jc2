@@ -1,14 +1,14 @@
 metadata:
-  version: r15-integrated-20260916
+  version: r16-consolidated-20260917
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   controller_base: fd68b18d7b24fc80001263d61ba6103dd1384f02
-  integration_note: docs/r15-integration-20260916.md
+  integration_note: docs/r16-consolidation-20260917.md
   rule: presence_on_main_is_not_evidence_promotion
   terminal_success: false
-  primary_frontier: ARBITRARY_DEGREE_LAST_ROW
+  primary_frontier: RNS_RECTANGULAR_RESIDUAL
   counterexample_frontier: POISSON_BRACKET_ONE
-  review_note: R15-C0 ended before the strongest late U1/U2 claims; those remain AUTHOR-PROOF
+  review_note: R16-C0 independently passed the U5 structural reduction; RNS remains OPEN
 
 nodes:
 - id: FRONTEND
@@ -202,21 +202,72 @@ nodes:
   - research/r16-u4-weighted-jung-20260916/02-fixed-weight-descent-and-plane-transfer.md
   checker: research/r16-u4-weighted-jung-20260916/verify_weighted_jung.py
 
+- id: R16_U3_POSITIVE_WEIGHT_DESCENT
+  status: INDEPENDENT-PASS
+  statement: A legal positive-weight cancellation in the original plane lowers ordinary degree after the exact source subtraction, so any positive cancellation is equivalent to ordinary leading-form degree divisibility at the stated scope.
+  boundary: This does not establish that a positive cancellation exists or that arbitrary Keller pairs admit the required reduction.
+  review: R16-C0 independently audited the U3 positive-weight descent.
+  files:
+  - research/general-pq-carry-20260911/r16/u3-universal-descent/01-two-ended-divisibility.md
+  - research/general-pq-carry-20260911/r16/u3-universal-descent/03-legal-descent-and-termination.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+
+- id: R16_U5_STRUCTURAL_REDUCTION
+  status: INDEPENDENT-PASS
+  depends_on: [R16_U3_POSITIVE_WEIGHT_DESCENT]
+  statement: Every positive-weight cancellation in a nontriangular nondivisible minimal Keller pair is equivalent to ordinary degree divisibility; positive faces glue to one polynomial boundary root, the full nonlinear defect is retained, the ordinary leading form has at most two lines with unequal multiplicities in the two-line case, and every guarded unequal nonmonomial face admits a legal degree-lowering source shear.
+  result: The exact surviving minimal form is P=H^r+U, Q=beta H^s+V with H=x^u*y^v, u,v>0 unequal, coprime r,s>1, and U,V strictly inside their literal exponent rectangles.
+  boundary: This is a scoped reduction, not a proof that the residual rectangular equation is impossible and not arbitrary-plane degree divisibility.
+  review: R16-C0 independently reconstructed the four structural claims and separately checked the nonlinear defect and leading-line identities.
+  files:
+  - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/01-positive-newton-fan.md
+  - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/02-common-power-to-divisibility.md
+  - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/03-first-lower-jacobian-row.md
+  - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/05-terminal-descent.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+
+- id: RNS_RECTANGULAR_RESIDUAL
+  status: OPEN
+  depends_on: [R16_U5_STRUCTURAL_REDUCTION]
+  statement: For H=x^u*y^v with u,v>0 unequal and coprime r,s>1, decide whether H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa has a polynomial solution with U,V strictly inside the corresponding exponent rectangles.
+  result: Exclusion would close the positive degree-divisibility route; one solution would produce a genuine nondivisible-degree Keller counterexample. All mixed terms and literal rectangular support conditions are retained.
+  boundary: Finite parameter or support computations are not universal; the equation is the current arbitrary-parameter terminal target.
+  files:
+  - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/04-universal-existence.md
+  - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/06-proof-or-falsifier.md
+
+- id: R16_C0_MARKED_23_SQUAREFREE
+  status: INDEPENDENT-PASS
+  statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.
+  boundary: The original two-root/Chebyshev surface is not excluded; this theorem does not prove JC2 or RNS.
+  review: R16-C0 independently checked the polynomial syzygy and repeated-root order argument.
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+  - research/marked-ramification-20260916/03-squarefree-closure.md
+
+- id: R16_C0_REFEREE_FRONTIER
+  status: OPEN
+  statement: R16-C0's consolidated referee packet records no terminal JC2 proof or counterexample and preserves exact labels for all reviewed R16 compositions.
+  boundary: Independent-pass review labels do not promote the underlying author-proof claims beyond their stated scopes.
+  files:
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/contradiction-falsifier-registry.md
+
 - id: COMPLETE_TERMINAL_COMPILER
   status: OPEN
-  statement: Legacy route only: compile every reached marked H6/U1 sector into the complete literal native coefficient system.
+  statement: "Legacy route only: compile every reached marked H6/U1 sector into the complete literal native coefficient system."
   boundary: Not required by a successful direct original-source last-row proof.
 
 - id: H9_FULL_SOURCE
   status: OPEN
   depends_on: [FRONTEND, COMPLETE_TERMINAL_COMPILER]
-  statement: Legacy route only: exclude every complete globally marked positive-contact full-source incidence stratum.
+  statement: "Legacy route only: exclude every complete globally marked positive-contact full-source incidence stratum."
   warning: Contact-only, finite-row and projected-image arguments have explicit controls.
 
 - id: H10_ALL_STRATA
   status: OPEN
   depends_on: [H9_FULL_SOURCE, COMPLETE_TERMINAL_COMPILER]
-  statement: Legacy route only: prove full source nonmembership on every reached stratum.
+  statement: "Legacy route only: prove full source nonmembership on every reached stratum."
   warning: Fraction-field span, reduced fibres and finite prefixes are insufficient.
 
 - id: LEGACY_H9_H10_TO_INVERSE
@@ -236,6 +287,8 @@ nodes:
   statement: Kernel-checked unrestricted JC2 with no hidden preparation, H9/H10, globalization or finite-generation axiom.
 
 candidate_bypass_edges:
+- from: RNS_RECTANGULAR_RESIDUAL
+  to: ORIGINAL_DEGREE_ONE
 - from: ARBITRARY_DEGREE_LAST_ROW
   to: ORIGINAL_DEGREE_ONE
 - from: LEGACY_H9_H10_TO_INVERSE
