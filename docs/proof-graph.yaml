@@ -475,13 +475,22 @@ nodes:
   checker: research/r18-literature-constraints/constraints.py
 
 - id: R18_CORNER_IDENTIFICATION
-  status: OPEN
+  status: AUTHOR-PROOF
   depends_on: [R18_LITERATURE_DEGREE_CONSTRAINTS]
-  statement: Decide whether Heitmann's regular corner (D,E), whose two smallest values are reported as (12,4) and (15,6) with D+E the gcd of the total degrees, is the RNS pair (u,v).
-  result: If it is, the survivor's (u,v) is restricted to an enumerable published list, a far stronger constraint than the degree bounds.
-  boundary: Requires Heitmann 1990, which is paywalled and unread here. No argument may assume the identification until it is settled.
+  statement: The RNS pair (u,v) is Heitmann's upper-right corner (D,E) of the primitive polygon P with N(f)=pP, N(g)=qP, and (r,s)=(p,q); in particular u+v=gcd(deg P,deg Q).
+  result: Settled by reading Heitmann 1990 in the primary text. The 1993 corrigendum retracts only Theorem 2.5 and states the rest of the article is unaffected, so the gcd bound stands and needs no minimality bridge.
+  boundary: The hoped-for collapse does NOT follow. Heitmann's corner-to-(p,q) list (Theorem 2.25) is submitted WITHOUT PROOF by computer search, and Corollary 2.26 likewise; both are target lists, never constraints. His (D_1,E_1) is a different vertex from (D,E) and coincides only in low-degree cases, so Proposition 2.22's E_1>=4 gives min(u,v)>=4 only conditionally.
   files:
-  - research/r18-literature-constraints/01-degree-constraints.md
+  - research/r18-literature-constraints/02-heitmann-corner-and-kaliman.md
+  - research/r18-literature-constraints/constraints.py
+
+- id: R18_KALIMAN_IRREDUCIBLE_FIBRES
+  status: QUOTED-CHECKED
+  statement: Kaliman 1993 - the Weak Jacobian Conjecture, in which every fibre of P is irreducible, implies the Jacobian Conjecture. So P-c may be assumed prime for every c.
+  result: A free standing hypothesis no node of this graph has ever used, and exactly the hypothesis that makes fibre-wise arguments - the escaping-branch construction and the whole nonproper-set route - behave.
+  boundary: The reduction replaces (P,Q) by (a_1(P,Q),a_2(P,Q)) for a target automorphism and therefore changes degrees. It is NOT compatible with holding a degree-minimality or a fixed (u,v;r,s) normalization at the same time without a proved bridge.
+  files:
+  - research/r18-literature-constraints/02-heitmann-corner-and-kaliman.md
 
 - id: R18_ANSATZ_ALGEBRA
   status: EXACT-COMPUTATION-SCOPED
@@ -567,6 +576,12 @@ candidate_bypass_edges:
   to: ARBITRARY_DEGREE_LAST_ROW
 
 blocked_inferences:
+- id: kaliman_irreducibility_is_free_inside_rns
+  status: REFUTED
+  reason: Kaliman's reduction composes with a target automorphism and changes degrees; irreducible fibres may not be assumed simultaneously with the RNS normalization or degree minimality without a proved bridge.
+- id: heitmann_corner_families_are_a_constraint
+  status: REFUTED
+  reason: Heitmann's Theorem 2.25 and Corollary 2.26 are submitted without proof from a computer search; they are target lists, not exclusions.
 - id: simultaneous_stripping_preserves_keller
   status: REFUTED
   reason: R17 normal-cofactor rigidity - J(U,V)=lambda and J(U+H^r,V+H^s)=kappa cannot both be nonzero constants for nonconstant H.

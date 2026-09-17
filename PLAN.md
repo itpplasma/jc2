@@ -74,9 +74,11 @@ give `u+v >= 16`, `u+v != 2p`, and `max(r,s)(u+v) >= 125` unless
 Consequences: every CAS-corpus parameter point is excluded for every `(r,s)`;
 `(32,48)` is not a possible counterexample shape; `(72,108)` is the unique
 surviving shape below max degree 125 and is exactly `(u+v,r,s)=(36,2,3)`.
-Open and highest-value: whether Heitmann's regular corner `(D,E)` - smallest
-values reported as `(12,4)` and `(15,6)` - is our `(u,v)`, which would restrict
-the survivor to a published list. It needs Heitmann 1990, still unread.
+Heitmann 1990 is now read: our `(u,v)` **is** his upper-right corner `(D,E)`
+and `(r,s)=(p,q)`, the 1993 corrigendum touches only his Theorem 2.5, and the
+gcd bound needs no minimality bridge. But his corner-to-`(p,q)` list is
+submitted *without proof* from a computer search, so the parameter space does
+not collapse; it survives as a ranked target list.
 
 **The face is forced, not exceptional.** The shared signed face makes the first
 mixed Newton face literally `C(X)^r`, so every nonzero root multiplicity is
@@ -143,14 +145,12 @@ Camacho-Sad data cannot supply the missing universal lower self-intersection
 bound. Use these only to interpret a concrete higher-rank obstruction
 placewise.
 
-**U4 weighted Jung** and **D1 finite different**. U4: on `B_2` with negative
-depths, exactness of `dw/zeta` forces `gcd(a,c)>1` and excludes depth one or
-prime; both surviving depths are composite and at least four, first unequal
-pair `(4,6)`. Universal JD on that surface is *equivalent* to absence of
-bracket-one pairs; neither is proved. D1: the proposed local implication is
-false - at `Q-a=t^e` the trace dual is `(e t^(e-1))^-1 O` while `O^vee dQ=O dt`,
-so no differential principal part appears. The missing implication is global
-regularity => finite-`Q` integral-lattice stability.
+**U4 weighted Jung** and **D1 finite different**. U4 excludes depth one or
+prime on `B_2` and forces `gcd(a,c)>1`, first unequal pair `(4,6)`; but
+universal JD there is *equivalent* to absence of bracket-one pairs, i.e.
+circular with the Poisson lane. D1's local implication is false: at `Q-a=t^e`
+the trace dual is `(e t^(e-1))^-1 O` while `O^vee dQ=O dt`, so no differential
+principal part appears.
 
 **Legacy H9/H10.** The marked H6/U1 -> H9 -> H10 route is not false and remains
 a fallback. R13-R15 controls rule out contact-only, finite-row,
@@ -171,16 +171,20 @@ review; no human referee has read this material.
 ## Exact next work
 
 Owner: chris (controller).
-Status (chris, 17 Sep 17:20): R18 literature programme opened - fetcher plus
-manifest, eight papers retrieved, GGV/GGHV read in the primary text, degree
-constraints and the ansatz algebra encoded exactly and frozen; done.
+Status (chris, 17 Sep 18:05): R18 - 21 of 26 papers in hand; Heitmann, its
+corrigendum and Kaliman read in the primary text; corner identification settled
+and its hoped-for collapse refuted; Kaliman's free hypothesis recorded with its
+hazard; 26 exact checks frozen; done.
 
-1. **Settle the corner identification** (`R18_CORNER_IDENTIFICATION`). Obtain
-   Heitmann 1990 and its 1993 corrigendum - paywalled, never read here - and
-   decide whether the regular corner `(D,E)` is the RNS `(u,v)`. The degree
-   bounds themselves are done and checked; this is what could collapse the
-   parameter space. `scripts/fetch_literature.py` lists the sixteen papers
-   still missing and what each one blocks.
+1. **Use the free hypothesis** (`R18_KALIMAN_IRREDUCIBLE_FIBRES`). Kaliman 1993:
+   the Weak Jacobian Conjecture, with every fibre of `P` irreducible, implies
+   JC2 - so `P-c` may be assumed prime for every `c`. No node has ever used it,
+   and it is exactly the hypothesis fibre-wise arguments need: the
+   escaping-branch construction and the whole nonproper-set route. Hazard,
+   recorded as a blocked inference: the reduction composes with a target
+   automorphism and changes degrees, so it may not be held together with the
+   RNS normalization or degree minimality without a proved bridge. Settling
+   that bridge is the first task.
 2. **Approximate-root packet** - the working ansatz,
    `docs/critical-review-20260917.md` section 4. Replace the formal root
    `p^(1/r)` by the polynomial approximate root `D=delta_r(P)`; then

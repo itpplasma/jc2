@@ -103,6 +103,42 @@ def enumerate_region(gmax: int, smax: int, strict_gcd_window: bool) -> list[tupl
     return out
 
 
+# Heitmann Theorem 2.25, corner -> (p,q) families. SUBMITTED WITHOUT PROOF in the
+# source ("We submit without proof the possibilities for some of the smaller
+# cases") and obtained by computer search. Encoded as a TARGET LIST, never as a
+# constraint. k runs over the nonnegative integers.
+HEITMANN_225_FAMILIES = {
+    (12, 4): [(3, 1, 2, 1)],
+    (15, 6): [(5, 2, 2, 1), (4, 3, 1, 1)],
+    (20, 5): [(4, 1, 7, 2), (5, 2, 3, 1), (3, 2, 4, 3), (6, 4, 1, 1), (2, 1, 1, 1)],
+    (21, 7): [(3, 1, 5, 2), (6, 2, 2, 1), (2, 1, 1, 1), (5, 3, 3, 2), (4, 3, 1, 1)],
+    (24, 8): [(5, 2, 2, 1)],
+    (24, 9): [(8, 3, 5, 2), (7, 5, 4, 3), (5, 2, 2, 1), (4, 3, 1, 1)],
+}
+# Heitmann Corollary 2.26, also from the computer search, superseded by GGHV 2022.
+HEITMANN_226_PAIRS = {(64, 48), (75, 50), (84, 56), (99, 66)}
+
+
+def target_list(kmax: int = 6) -> list[dict]:
+    """Corner-compatible (r,s) from the unproved families, intersected with the
+    proved constraints. A ranked search target, not an exclusion."""
+    out = []
+    for (D, E), fams in sorted(HEITMANN_225_FAMILIES.items()):
+        g = D + E
+        for (pa, pb, qa, qb) in fams:
+            for k in range(0, kmax + 1):
+                p_, q_ = pa * k + pb, qa * k + qb
+                if p_ < 2 or q_ < 2 or p_ == q_ or gcd(p_, q_) != 1:
+                    continue
+                r_, s_ = min(p_, q_), max(p_, q_)
+                u_, v_ = max(D, E), min(D, E)
+                if not rns_admissible(u_, v_, r_, s_):
+                    continue
+                if survives_literature(u_, v_, r_, s_, False):
+                    out.append({"corner": [D, E], "r": r_, "s": s_, "deg_P": r_ * g, "deg_Q": s_ * g})
+    return sorted(out, key=lambda d: d["deg_P"] + d["deg_Q"])
+
+
 def parameter_report() -> dict:
     loose = enumerate_region(40, 12, strict_gcd_window=False)
     strict = enumerate_region(40, 12, strict_gcd_window=True)
@@ -123,8 +159,27 @@ def parameter_report() -> dict:
     check("g=16 is allowed by the gcd conditions", 16 >= 16 and not is_twice_prime(16))
     check("g=22 is excluded as twice a prime", is_twice_prime(22))
 
+    # Heitmann's Corollary 2.26 pairs: check they are consistent with the RNS
+    # relations, and that GGHV supersedes them.
+    c226 = []
+    for (d, e) in HEITMANN_226_PAIRS:
+        g = gcd(d, e)
+        c226.append({"deg": [d, e], "g": g, "r": min(d, e) // g, "s": max(d, e) // g,
+                     "superseded_by_GGHV": max(d, e) < 125 and {d, e} != {72, 108}})
+    check("every Heitmann 2.26 pair is superseded by GGHV's max<125 result",
+          all(c["superseded_by_GGHV"] for c in c226))
+    check("every Heitmann 2.26 pair has gcd >= 16", all(c["g"] >= 16 for c in c226))
+    check("every Heitmann 2.26 pair has coprime (r,s)", all(gcd(c["r"], c["s"]) == 1 for c in c226))
+
+    targets = target_list()
+    check("the corner target list is nonempty and inside the proved region", len(targets) > 0)
+    check("(72,108) is not produced by the listed corners",
+          all((t["deg_P"], t["deg_Q"]) not in {(72, 108), (108, 72)} for t in targets))
+
     smallest = sorted({(d + e, g, r, s) for (_u, _v, r, s, g, d, e) in loose})[:6]
     return {
+        "heitmann_226_pairs": c226,
+        "corner_target_list_unproved_source": targets[:8],
         "surviving_quadruples_loose": len(loose),
         "surviving_quadruples_strict_gcd_window": len(strict),
         "smallest_by_degree_sum": [
