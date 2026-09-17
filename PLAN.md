@@ -115,6 +115,10 @@ polynomial information over new necessary identities.
    with no nonzero root at all, where the construction is vacuous rather than
    difficult. Item 1 does not close the repeated face without both.
 
+   Owner: `chris`
+   Status (chris, 17 Sep 17:28): audit and close the zero-root face, then the
+   split-cluster extension; expected end 18 Sep.
+
 2. **Coupled `A<B` Liouville relation — `R20_RESIDUE_AB_RELATION`.**
    Feed `Delta=0`, especially the survivor `p_1=lambda C'`, into the complete
    coupled `P,Q` all-row recurrence and its inhomogeneous endpoint. Either prove
@@ -130,6 +134,10 @@ polynomial information over new necessary identities.
    legal normalization or show why none exists. Success must produce either a
    support contradiction or a strictly decreasing polynomial invariant; more
    high-channel identities do not count.
+
+   Owner: `chris`
+   Status (chris, 17 Sep 17:28): repair and review the R21 low-digit packet,
+   then solve the first admissible low system; expected end 18 Sep.
 
 4. **Branches and Q-poles at the two points at infinity — `R19_FIBRE_AT_INFINITY`.**
    Compute normalized branch counts and actual `Q` pole behavior. Chau counts
