@@ -89,7 +89,7 @@ The radial first coefficient forces the ordinary leading form to have at most tw
 
     H^(r-1) J(H, rV-beta*s*H^(s-r)U) + J(U,V) = kappa,
 
-with U,V strictly inside their literal exponent rectangles. This RNS equation is OPEN: proving it has no polynomial solutions closes the positive route, while one solution gives a genuine nondivisible-degree JC2 counterexample. The nonlinear mixed bracket and all rectangular support conditions are part of the target.
+with U,V in their closed integer rectangles minus only the northeast corners; all edge and axis terms remain. Here `1<r<s`, `gcd(r,s)=1` and `beta,kappa!=0`. This RNS equation is OPEN: proving it has no polynomial solutions closes the positive route, while one solution gives a genuine nondivisible-degree JC2 counterexample. The nonlinear mixed bracket and all rectangular support conditions are part of the target.
 
 R16-C0 also independently passed the square-free marked-ramification `(2,3)` theorem: for `B_T=C[q,w,r]/(q^2r-T(w))`, a constant-bracket pair of maximal weights `(2,3)` forces `deg(T)<=2`. The original two-root surface survives this theorem and remains open.
 

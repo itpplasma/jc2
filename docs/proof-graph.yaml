@@ -229,7 +229,7 @@ nodes:
 - id: RNS_RECTANGULAR_RESIDUAL
   status: OPEN
   depends_on: [R16_U5_STRUCTURAL_REDUCTION]
-  statement: For H=x^u*y^v with u,v>0 unequal and coprime r,s>1, decide whether H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa has a polynomial solution with U,V strictly inside the corresponding exponent rectangles.
+  statement: For H=x^u*y^v with u,v>0 unequal, 1<r<s coprime, and beta,kappa nonzero, decide whether H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa has a polynomial solution with U,V in the closed integer rectangles minus only their northeast corners.
   result: Exclusion would close the positive degree-divisibility route; one solution would produce a genuine nondivisible-degree Keller counterexample. All mixed terms and literal rectangular support conditions are retained.
   boundary: Finite parameter or support computations are not universal; the equation is the current arbitrary-parameter terminal target.
   files:
@@ -263,6 +263,15 @@ nodes:
   - research/r17-rns-terminal-solver-20260917/02-unbounded-sparse-component-theorem.md
   - research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py
   checker: research/r17-rns-terminal-solver-20260917/scripts/check_sparse_theorem.py
+
+- id: R17_RNS_MATE_MODULES
+  status: OPEN
+  statement: Seek polynomial left-kernel certificates over Q[c] for six three-lower-term P families and the complete prescribed Q rectangle.
+  boundary: No matrix rank or solution is inferred from generic c. Polynomial parameter strata remain until an exact all-c identity is verified.
+  files:
+  - research/r17-rns-terminal-solver-20260917/03-symbolic-mate-experiments.md
+  - research/r17-rns-terminal-solver-20260917/scripts/mate_module.py
+  - research/r17-rns-terminal-solver-20260917/results/mate-census.json
 
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
