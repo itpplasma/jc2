@@ -110,7 +110,7 @@ The complete marked H6/U1 -> H9 -> H10 route remains an available fallback and i
 ## Exact next work
 
 Owner: chris (controller), review and integration of returned worker packets.
-Status (chris, 17 Sep): all fetched branch tips are merged into this controller worktree; RNS is the primary constructive/proof frontier and C0/U5 are the preferred structural inputs; expected end: after graph repair, full gate and push.
+Status (chris, 17 Sep 07:38): audit the U5/C0 RNS reduction, replay its exact controls, and prepare the complete coefficient-system packet and ranked terminal strategy; expected end: after independent coefficient checks and the preparation gate.
 
 1. Attack RNS under its literal rectangular support for arbitrary `u,v,r,s`: exact Newton/initial-form recurrence and quotient-ring analysis.
 2. Run minimal RNS exact systems, especially `(1,2;2,3)`, only to discover an identity or a liftable characteristic-zero component; verify every candidate in the original plane.
