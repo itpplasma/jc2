@@ -233,6 +233,41 @@ proof attempt at its first unsupported inference; name it exactly. State
 every exact prediction before running the computation. When review defeats
 a step, blacklist the failed inference, not the area.
 
+## The uniformity filter
+
+JC2 is a countable conjunction of individually decidable statements: for fixed
+degrees the invertibility question is a bounded first-order sentence over ACF_0
+- bounded because Bass-Connell-Wright caps the inverse degree in the plane - and
+ACF_0 is decidable. Moh and GGHV are literally running that decision procedure
+instance by instance, which is why forty years bought twenty-five degrees. What
+the conjecture lacks is not decidability but UNIFORMITY across the family.
+
+Lang's theorem says the natural reductions - minimal counterexample, leading
+form, RNS - map the family to itself. A fixed-point reduction can never supply
+uniformity, because it never distinguishes one instance from another.
+
+So every proposed mechanism is filtered by one question, before any effort:
+
+    does this quantity take different values on two instances that share the
+    same weights?
+
+- A weight-homogeneous identity fails the filter outright. Every edge and row
+  identity is scale invariant, assigns the same value to every instance at a
+  given weight, and therefore cannot separate the family. This is the deeper
+  reason for the standing prohibition on new edge and row identities; the
+  falsifiers were only the empirical symptom.
+- A mechanism whose success shape is an inequality between two functions of the
+  instance parameters is the most valuable kind, because that is what a uniform
+  argument looks like. Rank against column count is the current example.
+- An instance-varying quantity that closes one sector is worth extending before
+  anything new is started. The Liouville residue closed slope one exactly
+  because it is nonzero there; that is the existence proof that the shape works.
+- Region exclusions - degree bounds, gcd filters, fixed-support certificates -
+  are instance-varying but accumulate one region at a time. Use them to bound a
+  search, never expect them to become a proof.
+- A reduction that lands back in the same normal form is not progress. Say so
+  in the packet rather than presenting it as a step.
+
 ## Commits and gates
 
 Work in coherent waves; one commit per checkpoint (a theorem, a decisive
