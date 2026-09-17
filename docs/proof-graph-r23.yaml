@@ -1,0 +1,41 @@
+metadata:
+  version: r23-ingest-20260917
+  supplements: docs/proof-graph.yaml
+  rule: review_scope_overrides_older_frontier_prose
+  repository_status: OPEN
+  terminal_success: false
+  review: research/r23-frontier/00-branch-ingest-review.md
+  full_gate: NOT_RUN
+nodes:
+- id: R23_ALL_LIVE_BRANCH_RECONCILIATION
+  status: INDEPENDENT-PASS
+  statement: All five live worker heads were audited, including referee checkpoint 19; sustained unique mathematical deltas are integrated without stale PLAN replacement.
+  boundary: Ref enumeration is a pinned observation, not a claim that future remote advances were audited.
+- id: R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
+  status: INDEPENDENT-PASS
+  depends_on: [R22_SPLIT_CLUSTER_FINITE_LIMIT]
+  statement: The source shear (X+Y,Y) supplies Chau's monic degree frame, and factoring through normalization preserves coordinate degrees as positive multiples of (r,s). At a simple nonzero root, the target orbit has degree r and all r source branches have tau-index one.
+  boundary: Imported Chau theorem plus an explicit adapter; this does not exclude target monodromy.
+- id: R22_COUPLED_R2_LOCAL_OBSTRUCTION
+  status: INDEPENDENT-PASS
+  statement: In the B-A=1 oblique (2,3) homogeneous-row sector, p1 has double vanishing at every simple nonzero root of C.
+  proof_repairs: Retain the d=1 row-1 kernel, and use the local cluster-trace proof of the Liouville relation on the p1(alpha)=0 stratum.
+  boundary: No repeated-root or arbitrary-exponent propagation is inferred.
+  files: [research/r22-coupled-repair/01-coupled-row2-verdict.md, research/r23-frontier/00-branch-ingest-review.md]
+  checker: research/r23-frontier/check_ingest.py
+- id: R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED
+  status: INDEPENDENT-PASS
+  statement: For arbitrary u,v,r,s, the leading index of a nonzero scalar-Faber/native-rectangle intersection member satisfies m<=s*min(u,v) or ((u+v)/gcd(u,v)) divides m; the resulting filtered dimension bound is c+1+s*(u+v)/h-floor(c/h).
+  boundary: Associated-graded leading-index statement only. Individual forbidden coordinates in a full sum are not proved zero.
+  files: [research/r22-low-faber-support/01-associated-graded-support.md, research/r23-frontier/00-branch-ingest-review.md]
+- id: R23_TARGET_MONODROMY_POLYNOMIAL_EXCLUSION
+  status: OPEN
+  depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE, R22_COUPLED_R2_LOCAL_OBSTRUCTION, R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED]
+  statement: Exclude the degree-r target orbit using simultaneous original-plane polynomiality, or realize an exact polynomial counterexample.
+  first_unsupported_implication: The reviewed local vanishing and filtered support statements do not imply a smaller target field or a legal decreasing polynomial move.
+blocked_inferences:
+- Original transverse Liouville formula may not be applied on p1(alpha)=0 without the R23 trace repair.
+- The homogeneous row-1 residual is not always zero; d=1 permits a C^2 mode.
+- Associated-graded forbidden indices are not automatically zero coordinates of a full Faber expansion.
+- Failure of one candidate bidegree bound does not prove absence of every sharper native-support restriction.
+- Finite target limits, source index one, and Chau divisibility do not exclude the Kummer target orbit.
