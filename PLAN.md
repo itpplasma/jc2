@@ -4,7 +4,7 @@
 ## Evidence contract
 Terminal success means a polynomial inverse with all four identities, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `QUOTED-CHECKED`, `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`, `AUTHOR-PROOF`, `CONDITIONAL`, and `OPEN` distinct. Fixed-degree exclusions are not unrestricted JC2.
 
-Primary graph: `docs/proof-graph-r26.yaml`.
+Primary graph: `docs/proof-graph-r26-q13.yaml` (delta over `docs/proof-graph-r26.yaml`).
 
 ## Conditional degree reset
 The published GGHV complete-chain/census work leaves `(72,108)` (up to reversal) as the only degree pair below maximum degree `125`; Proposition 4.3 reduces its surviving row to two Laurent/Newton systems. Public 2026 certificate projects exclude both transcribed systems, but the degree conclusion remains conditional on the correctness/exhaustiveness of the GGHV reduction.
@@ -17,7 +17,7 @@ both transcribed systems impossible    EXTERNAL-EXACT-INDEPENDENTLY-AUDITED
 
 A fresh literature check on 18 September 2026 found no published unconditional JC2 closure beyond this interface. Conditional on those interfaces, the first fixed-degree frontier is `(75,125)` Family F2, ratio `(3,5)`. GGHV Theorem 2.20 item (8) gives `m_lambda=6,k0=3`; the selected nonzero root of the quartic `r` has multiplicity exactly two.
 
-## Literal F2 system
+## Literal F2 system and established reductions
 Use
 
 ```text
@@ -56,24 +56,16 @@ sigma=rad(r).
 
 The robust residues force `sigma|U,W`.
 
-## Global Q17/Q16 collapse
-Write `r=d^2 tau`, `sigma=d tau`, with `d` the squarefree double-root divisor and `tau` the simple-root divisor. The global packet proves at AUTHOR-PROOF scope
+Write `r=d^2 tau`, `sigma=d tau`, with `d` the squarefree double-root divisor and `tau` the simple-root divisor. The global Q17/Q16 packet gives, at AUTHOR-PROOF scope,
 
 ```text
 r|W, r|hU, r|U^2.
 ```
 
-With
+For `A=U^2/r`, `Y=hU/r`, `Z=W/r`, one has `hA=UY`; Q17 becomes a quadratic modulo `r`. At a double root with `ord U=1`, Q16 forces `3Y=2Z`. With `a=d/gcd(d,u)`, the finite classes are `S22: deg a=0,1,2` and `S211: deg a=0,1`.
 
-```text
-A=U^2/r, Y=hU/r, Z=W/r, hA=UY,
-X=81 lambda_P^3 P11,
-```
-
-Q17 is a quadratic modulo `r`. At a double root with `ord U=1`, Q16 forces `3Y=2Z`. With `a=d/gcd(d,u)` in the preceding normalization, `a|h` and `a|(3Y-2Z)`. The finite classes are `S22: deg a=0,1,2` and `S211: deg a=0,1`.
-
-## `a=1` through Q15
-In `a=1`,
+## `a=1` through Q15/Q13
+In `a=1`, write
 
 ```text
 U=r u, W=r v,
@@ -81,131 +73,126 @@ E=h v-81 lambda_P^3 P11,
 R=3 h u-v.
 ```
 
-Q17 gives `sigma|E`; write `E=d tau z`. The complete Q16 condition is
+Q17 gives `sigma|E`; the Q16/Q15 packets then force
 
 ```text
-d^2 tau | Phi,
-Phi=9h tau z^2-R^3+d tau z(
-      4374 lambda_P^4 P10/w+18uR).
+E=d tau z,
+R=d tau rho,
+b=d/gcd(d,h),
+b|rho.
 ```
 
-Q16 gives `tau|R`. Q15 then forces
-
-```text
-sigma | R;
-R=d tau rho.
-```
-
-The corrected second Q15 Hermite layer gives:
+The corrected second Q15 Hermite layer gives
 
 ```text
 non-contact double root:
     z(alpha)=0, rho(alpha)=0;
 
 h-contact, z(alpha)=0:
-    P10(alpha)=0, no second-order obstruction;
+    P10(alpha)=0, no second-order Q15 obstruction;
 
 h-contact, z(alpha)!=0:
-    h'(alpha)^2=4 d'(alpha)^2 tau(alpha)u(alpha),
-    P10(alpha) fixed by Q16,
-    P9(alpha) fixed by Q15.
+    contact discriminant + P10/P9 pivots.
 ```
 
-If `b=d/gcd(d,h)`, then
-
-```text
-b|rho,
-d b tau | R.
-```
-
-## New: Q13 eliminates every contact/nonzero-`z` cell
-Exact packet:
-
-```text
-research/r26-degree125-frontier/10-f2-a1-q13-contact-nonzero.md
-research/r26-degree125-frontier/check_f2_a1_q13_contact_nonzero.py
-```
-
-The transported zero-row solution through depth twelve is
-
-```text
-B=A^(5/3)
- -eta/(3wr) T^5 A^(4/3)
- +xi/(w^2 r^2) T^10 A.
-```
-
-At a contact double root with `z(alpha)=z0!=0`, the established normal form gives the local pole bounds
-
-```text
-ord a1>=-1, ord a2>=-2, ord a3>=-3,
-ord a4=-5,
-ord ai>=-6 for 5<=i<=12.
-```
-
-Among all monomials of `[T^12]A^(5/3)`, the unique pole-weight `15` term is `a4^3`, with coefficient `-5/81`; all others have pole weight at most `14`. The eta/xi transport terms are still less singular. Since
-
-```text
-Q13=lambda_Q w^2 r^5 [T^12]B,
-```
-
-the unique leading Laurent coefficient is
-
-```text
-[ q^-5 ] Q13
- =
-5 lambda_Q alpha^2 z0^3
-/(81^4 lambda_P^12 d'(alpha)^5 tau(alpha)),
-```
-
-which is nonzero. Therefore
-
-```text
-boxed: z(alpha)!=0 at an h-contact double root is impossible.
-```
-
-The Q15 packet already forced `z=0` at every non-contact double root. Hence globally
+The depth-twelve Q13 pole calculation kills the entire last contact/nonzero-`z` branch. Hence globally
 
 ```text
 boxed: d|z,
 boxed: r|E.
 ```
 
-Write `z=d z1`, `E=r z1`. The Q15 `P10` values at both double and simple roots now unify to
+Write `z=d z1`, `E=r z1`. The Q15 root values unify to
 
 ```text
 boxed:
-sigma | (243 lambda_P^4 P10+w h z1).
+sigma | F10,
+F10 := 243 lambda_P^4 P10+w h z1.
 ```
 
-This is the strongest new global lift. It is not yet a contradiction.
+## New: Q13 zero-`z` lift
+Exact packet:
+
+```text
+research/r26-degree125-frontier/11-f2-a1-q13-zeroz-lift.md
+research/r26-degree125-frontier/check_f2_a1_q13_zeroz_lift.py
+```
+
+Write `F10=sigma K10`. At every **non-contact** double root `alpha` (equivalently a root of `b=d/gcd(d,h)`), the first remaining Q13 Laurent coefficient is
+
+```text
+[q^-4] Q13
+ = 5 lambda_Q h(alpha)^2 K10(alpha)^2
+   /(3^14 d'(alpha)^4 lambda_P^12 tau(alpha)).
+```
+
+Thus
+
+```text
+boxed: b | K10,
+boxed: sigma b | F10.
+```
+
+This is the strongest new global divisor. It is genuinely non-contact: at an `h`-contact root the square vanishes identically.
+
+After this lift, at a non-contact root put
+
+```text
+theta=(K10/d)(alpha),
+rhobar=(R/r)(alpha),
+C=z1(alpha)-h(alpha)rhobar+3u(alpha)^2,
+X=3^7 lambda_P^5 P9(alpha)/alpha,
+Y=X-3h(alpha)theta/alpha+3u(alpha)(C-u(alpha)^2).
+```
+
+The next Q13 pole is a unit multiple of
+
+```text
+boxed: Y^2+C^3.
+```
+
+Hence Q13 imposes the exact local cusp
+
+```text
+boxed: Y^2+C^3=0,
+```
+
+with discriminant `-4 C^3` as a quadratic in `X`. This is not a contradiction over `C`. For `C!=0` the `P9` root is simple and provides the expected Hermite pivot. The singular cell `C=Y=0` and the contact zero-`z` cells must be carried without illegal division.
 
 ## Primary open producer
-The live producer is now the **Q13 zero-`z` residual after the full lift `r|E`**.
+The live producer is now **Q12 after the Q13 lift/cusp quotient**, not the already-consumed Q13 value equation.
 
 Exact next action:
 
-1. Substitute `z=d z1`, `E=r z1`, `rho=b rho1` into the complete Q13 numerator.
-2. Eliminate `P10` modulo `sigma` with `sigma|(243 lambda_P^4 P10+w h z1)`.
-3. Assemble contact and non-contact zero-`z` double roots simultaneously; the contact/nonzero-`z` discriminant branch is dead and must not be carried further.
-4. Determine whether `P9` and later literal source bands give a genuine global Artin interpolation or whether Q13 forces a new divisor.
-5. Reconstruct any exact survivor. A row-system witness is not a Keller map.
-6. Descend to Q12/Q11 only if the Q13 zero-`z` packet is closure-compatible.
-7. Then return to `deg a>0` Q16 cells.
+1. Carry `sigma b | (243 lambda_P^4 P10+w h z1)` into the complete Q12 coefficient.
+2. At non-contact roots first quotient by the Q13 cusp `Y^2+C^3`; treat `C!=0` and the singular `C=Y=0` cell separately.
+3. At contact roots keep the free `K10` value and compute the coupled Q13/Q12 Hermite packet without dividing by `h`.
+4. Determine whether the literal `P8` band is a genuine interpolation pivot or whether Q12 forces another global divisor.
+5. If Q12 is closure-compatible, stop the mechanical `a=1` staircase and return to the finite `deg a>0` Q16 classes.
+6. Reconstruct every exact survivor; row-system witnesses are not Keller maps.
 
 Do not replace this by a raw full `St(75,125)` Groebner computation.
 
-## Fallback and branch audit
+## Branch audit
+Fresh comparison at the pre-update main head found:
+
+```text
+worker/r22-coupled-repair-luna-20260917   ahead 0, behind 170
+worker/r22-low-digits-luna-20260917       ahead 0, behind 164
+worker/r22-split-cluster-sol-20260917     ahead 0, behind 168
+worker/r22-zero-root-sol-20260917         ahead 0, behind 175
+```
+
+The four R22 heads are strict ancestors and contain no mergeable mathematical delta. `worker/r16-c0-terminal-referee-20260916` has one old pre-R24 controller commit ahead and was 176 commits behind; its mathematical evidence has already been consumed, so merging its stale dashboards would be destructive.
+
+## Fallback and ranked tactics
 If F2 reaches a proved structural dead end, the standing `(2,3)` fallback is `g=42`, with narrow packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`; the `mu=116` infinity packet is `(116,1,117,118)`.
 
-Current remote branches are `main`, four stale R22 worker branches, and `worker/r16-c0-terminal-referee-20260916`. The R22 branches are already consumed and far behind `main`; the R16 ahead commit is the stale pre-R24 controller checkpoint. No merge is justified.
-
-## Ranked tactics
-1. **Primary:** consume the Q13 zero-`z` residual after `d|z` and `r|E`.
-2. **Then:** close `deg a>0` Q16 cells and global native interpolation.
-3. **Only then:** continue to deeper F2 rows, identifying and quotienting every legal target/source gauge.
-4. **Review:** hostile-review the global Q17/Q16 collapse, Q15 second-Hermite argument, and Q13 pole argument before promotion beyond `AUTHOR-PROOF`.
-5. **External dependency:** audit `(72,108)` internally only if promotion becomes strategically necessary.
-6. **Fallback:** use `g=42` only after a proved F2 structural dead end.
-7. **Constructive symmetry:** reconstruct every exact survivor; row-system witnesses are not Keller maps.
+1. **Primary:** complete Q12 after the new non-contact `P10` lift and Q13 cusp quotient.
+2. **Then:** close `deg a>0` Q16 cells and global native interpolation if Q12 shows only interpolation-compatible pivots.
+3. **Review:** hostile-review the global Q17/Q16 collapse, Q15 second-Hermite argument, Q13 contact pole, and Q13 zero-`z` lift before promotion beyond `AUTHOR-PROOF`.
+4. **External dependency:** audit `(72,108)` internally only if promotion becomes strategically necessary.
+5. **Fallback:** use `g=42` only after a proved F2 structural dead end.
+6. **Constructive symmetry:** reconstruct every exact survivor; finite row systems are not counterexamples.
 
 Stop only for a full polynomial inverse or a genuine polynomial Keller counterexample with rigorous noninvertibility.
