@@ -56,8 +56,10 @@ Priority list, not a queue. One chunk per item in flight; at most two dashboard 
 
    **Exact next calculation:** at `k=ceil((v-u)/u)` compute the first nonzero finite-escape coefficient from the full R22 branch expansion, sum it over one complete Chau orbit of size `m r`, and test whether the symmetric coefficient (a) is already determined by the R17 Liouville/face data — kill R27-A; (b) depends on genuine post-face coefficients but has incompatible `p`-degree with the `(m r,m s)` component — new universal restriction; or (c) is compatible — compare its free-coefficient count to the trace principal-part count before continuing.
 
-   Owner: controller.
-   Status (controller, 18 Sep 08:15): Step 1 and the first RNS pole-order consequence committed at OPEN/controller scope; independent review and the first orbit-summed coefficient remain.
+   Two independent derivations of the identity now exist in `research/r27-trace-residue/`: packet 00 (master session, Groebner-oracle checker, 16/16) and packet 01 (second session, finite trace detector), with packet 02 (weight-only pole bound; cannot close JC2 by itself). Each author reviews the other's packet before any status above OPEN. Step 2 is frozen in packet 00 section 4: the orbit-summed first finite-escape coefficient, with the kill condition named.
+
+   Owner: controller (master session). The second session continues step 2 as a worker under that frozen packet and does not retarget this dashboard.
+   Status (controller, 18 Sep 09:45): identity proved twice, checkers pass; step 2 (orbit-summed coefficient, Q-fibre branch data) in progress; expected end 20 Sep.
 
 2. **R27-B Residue method beyond slope one** (`R20_RESIDUE_AB_RELATION`, secondary). Feed the coupled `A<B` relation `Delta=p_1 C''-p_1' C'=0`, survivor `p_1=lambda C'`, into the all-row recurrence with the inhomogeneous endpoint. First repair and independently replay the R21 coupled checker; then either incompatibility with `kappa!=0` or the classified surviving family.
 
