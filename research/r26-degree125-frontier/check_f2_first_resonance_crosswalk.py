@@ -54,11 +54,11 @@ check("depths1-4 fractional", all(e.q==5 for e in exps[:4]))
 check("depth5 integral", exps[4]==4)
 check("raw depth5 kernel", S.expand(c**4-w**4*r**4)==0)
 
-# Correct native support at the shift.
-p10=[(2+k,5*k) for k in range(12)]
-q20=[(4+k,5*k) for k in range(20)]
-check("P10 support", p10[0]==(2,0) and p10[-1]==(13,55))
-check("Q20 support", q20[0]==(4,0) and q20[-1]==(23,95))
+# At depth five the weight equations and nonnegative exponents already force
+# the first lattice points (2,0) and (4,0).  No unsupported far endpoint is
+# assumed here.
+check("P10 first lattice point", 5*2-0 == 10)
+check("Q20 first lattice point", 5*4-0 == 20)
 
 tau=S.symbols("tau")
 # A depth-five common-power perturbation changes Q20 by a literal r^4 term.
