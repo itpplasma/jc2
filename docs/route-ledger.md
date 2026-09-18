@@ -863,3 +863,22 @@ The chart identities and `I=7+nu` decomposition survive as conditional
 evidence, but the claimed unit-ideal certificate and `I<=13` bound are
 retracted. R30 note 03's residual system `F23=F24=F25=F26=0` is the live
 scope.
+
+**R30 `(0,1)` next-contact filter.** The smooth double-root branch now has a
+primitive tenth contact numerator `R10` (degree `21`, `1366` terms). The
+legal generic system `R6=...=R10=0`, saturated by
+`q*u*(u+1)*H*L`, is the unit ideal over `F_32003` with exponent `3`; the
+expanded characteristic-zero auxiliary system returns `[-1]` under
+`msolve`. A fresh Luna Max review independently confirms the literal
+reconstruction, the `msolve` no-solution semantics, and all legal-factor
+branches. This excludes the displayed fixed generic `(0,1)` system only; it
+is not a complete `[4,2]` exclusion.
+
+**R30 split-simple `(1,1)` closure.** After the inherited `C=0` subresultant
+branch is excluded, the next contact `R9` supplies a fourth plane equation.
+The exact integer projection resultants have degrees `546`, `578`, and `571`
+with `T`-valuations `32`, `37`, and `40`; their exact characteristic-zero
+gcd is `T^32`. Since the legal split-simple locus has `T!=0`, the allocation
+is excluded. Luna Max independently checked the interpolation bounds,
+subresultant bridge, and one-way projection argument. This closes only the
+`(1,1)` allocation; the `(2,0)` residual system remains live.
