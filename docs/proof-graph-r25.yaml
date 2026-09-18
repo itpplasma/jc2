@@ -166,7 +166,7 @@ nodes:
   - R25_EXACT_K_IDENTIFICATION
   - R25_TARGET_ONLY_NODE_MEETING_CONTROL
   statement: Decide the actual Keller-map consequences of d_rest(omega^2,0)=0. If yes, another nonproper component passes through the nodal target point and necessarily meets both normalization branches of D_i there.
-  strategy: Target-only Chau/common-infinity/Bezout/conductor counting is refuted by the exact control. Use the SAME finite locally free normalization of the original map: compute local fiber lengths and companion intersections over the common node for all involved boundary/retained components, retaining e_j=delta-1 and (C18)-(C19), then compare with the rank-mu fiber.
+  strategy: 'Target-only Chau/common-infinity/Bezout/conductor counting is refuted by the exact control. Use the SAME finite locally free normalization of the original map: compute local fiber lengths and companion intersections over the common node for all involved boundary/retained components, retaining e_j=delta-1 and (C18)-(C19), then compare with the rank-mu fiber.'
 
 - id: R25_ISOLATED_NODE_HIGHER_INVARIANT
   status: OPEN

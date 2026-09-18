@@ -78,7 +78,7 @@ nodes:
   depends_on:
   - R26_F2_A1_Q16_NATIVE_CLOSURE
   - R26_F2_Q16_DEGAPOS_EXACT_SURVIVORS
-  result: The complete Q16 class table is closure-compatible: a=1 was already compatible, and each deg(a)>0 class has an exact native survivor.
+  result: 'The complete Q16 class table is closure-compatible: a=1 was already compatible, and each deg(a)>0 class has an exact native survivor.'
   retained_data:
   - a divides (2Z-3Y) on U-simple double roots.
   - tau divides (Z-3Y) on simple roots.
