@@ -10,6 +10,8 @@
 
 **Retained.** Packet 23 (`23-universal-endpoint-ode-and-d2-resonance.md`, `check_universal_endpoint_ode_d2.py`): the universal common-prefix endpoint ODE `d c A'+c' A=K`, `N=1+d(r+s-1)`, and the `(d,e)=(2,2)` residue obstruction, as an AUTHOR-PROOF control lemma that consumes nothing until a literal RNS chart is shown to satisfy its hypotheses. The Q-side one-jet elimination and the deflation identities remain fixed-system facts of F2.
 
+**Packets 24-25, arrived during the review (07:46-07:51).** Packet 24 performs the literal crosswalk the ruling asked for and finds it negative: in the primitive `(1,2)` RNS chart the extra exponent `delta=2v-u` breaks the identification with packet 23's `(d,e)=(2,2)` resonance, so the double-root shortcut is **closed-inapplicable** for the standing maximal-face sector. Packet 23 therefore consumes nothing at present. Packet 25 is a dependency reduction on the S211 core (late P-bands regular at `w=0`, two resonance constants left), not an exclusion. Both stay `AUTHOR-PROOF`, unreviewed, inside the demoted lane.
+
 **Control that decides re-promotion.** R26 may return as an exclusion route only if one of its identities is shown to take different values on two F2 instances with the same weights and to generalize across `(r,s)`; the common-power control `P=H^3,Q=H^5` (`J=0`, on the S211 locus) already shows the symmetry compression is not a closer.
 
 ## Earlier ledger head (17 September 2026)
