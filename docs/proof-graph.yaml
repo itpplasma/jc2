@@ -1369,12 +1369,28 @@ nodes:
   review: pending
   depends_on:
   - R27_Q3_SMALLEST_POLAR_BUDGET
-  statement: In the complete normalized smallest simple-root q=3 ell=0 source cell, the literal normalized stratum A0=u^6 cannot satisfy the submersion condition when the residual parameter lambda is nonzero. Exact strict-transform polar elimination forces b0=b1=0 and lambda=d0!=0, then two exhaustive b2 branches both contradict the requirement that the opposite strict-transform resultant vanish to order 24.
-  result: The squarefree opposite-face branch is excluded by packet 13 and the exact sixfold-root-at-origin stratum A0=u^6 is excluded here.
-  boundary: A source translation moving an arbitrary sixfold root to zero does not preserve packet 13's coefficient normal form term-by-term. Therefore A0=(u-alpha)^6 with alpha!=0 remains OPEN, as do the other repeated-root partitions, r>2, ell=1 and the immersed g=1 endpoint.
+  statement: In the complete normalized smallest simple-root q=3 ell=0 source cell, every sixfold opposite-face stratum A0=(u-alpha)^6 fails the submersion condition when the residual parameter lambda is nonzero. The proof is local at the actual root position and does not use source translation: high polar contact first forces a double zero of B. If its quadratic coefficient is nonzero, a distinguished polar branch reduces after legal local scaling to four universal equations whose exact Groebner ideal is the unit ideal. If B=0, high contact forces C0=C1=0; two exact resultant coefficients force alpha=0, where the remaining coefficient is nonzero.
+  result: The entire [6] opposite-face multiplicity partition is excluded. This repairs the scope limitation of note 14 without assuming translation covariance.
+  boundary: The [5,1] and other proper repeated-root partitions remain open, as do r>2, ell=1 and the immersed g=1 endpoint.
   files:
   - research/r24-common-prefix/14-q3-sixfold-opposite-face-exclusion.md
   - research/r24-common-prefix/check_q3_sixfold_opposite_face.py
+  - research/r24-common-prefix/16-q3-sixfold-all-positions.md
+  - research/r24-common-prefix/check_q3_sixfold_all_positions.py
+
+- id: R27_Q3_CENTERED_FIVE_ONE_EXCLUSION
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: research-agent
+  review: pending
+  depends_on:
+  - R27_Q3_SMALLEST_POLAR_BUDGET
+  statement: In the complete normalized smallest q=3 ell=0 source cell, the centered [5,1] slice A0=u^5(u-a), a!=0, cannot satisfy the submersion condition when the residual scalar lambda is nonzero. After legal diagonal scaling to A0=u^5(u-1), exact strict-transform elimination forces b0=b1=0 and then both b2 branches are inconsistent with order-24 polar contact.
+  result: The [5,1] partition is excluded when its multiplicity-five root is already at the normalized opposite origin.
+  boundary: This does not cover a translated multiplicity-five root; moving it by source translation does not preserve the packet-13 coefficient normal form. The full [5,1] partition remains open.
+  files:
+  - research/r24-common-prefix/15-q3-fivefold-plus-simple-opposite-face-exclusion.md
+  - research/r24-common-prefix/check_q3_fivefold_plus_simple_opposite_face.py
 
 - id: R27_Q3_SUBMERSION_COUPLED
   status: OPEN
