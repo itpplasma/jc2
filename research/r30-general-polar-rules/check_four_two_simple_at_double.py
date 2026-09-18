@@ -91,7 +91,8 @@ assert sp.factor(E5.subs(u,usol))==0
 
 E={}
 for n in (6,7,8,9):
-    expr=sp.cancel(T[n].subs({x:xexc,u:usol}))
+    # Ordered substitution is essential because xexc itself contains u.
+    expr=sp.cancel(T[n].subs(x,xexc).subs(u,usol))
     num,_=sp.fraction(expr)
     _,prim=sp.Poly(sp.expand(num),a,q,C2,domain=sp.QQ).primitive()
     E[n]=sp.factor(prim.as_expr())
