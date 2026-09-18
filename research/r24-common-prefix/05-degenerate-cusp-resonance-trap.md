@@ -161,7 +161,8 @@ Adding
 ```text
 lambda(x^9y-x^7)
 ```
-nto `Q` changes the row-10 defect to
+
+to `Q` changes the row-10 defect to
 
 ```text
 -(21+22 lambda)W^2.
