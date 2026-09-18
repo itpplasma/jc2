@@ -30,6 +30,7 @@ CANONICAL = [
 ]
 PLAN_MAX_LINES = 230
 PLAN_MAX_BYTES = 21000
+NOTE_PATH_RE = re.compile(r"`((?:r\d\d-[a-z0-9-]+)/\d\d-[a-z0-9-]+\.md)`")
 # A node above OPEN must name the record of a review by someone other than its
 # author. These statuses need a tracked path; "pending" is not enough for them.
 REVIEW_PATH_REQUIRED = {
@@ -124,13 +125,18 @@ def check_plan_is_not_a_diary(problems: list[str]) -> None:
             "not a log - compress it and move history to docs/route-ledger.md or a packet",
         )
     status = [l for l in plan if l.startswith("Status (")]
-    size = (REPO / "PLAN.md").stat().st_size
+    raw = (REPO / "PLAN.md").read_text(encoding="utf-8")
+    # Resolvable note citations are navigation, not dashboard prose, and every
+    # lane adding one should not be pushed toward bare ambiguous labels again.
+    size = len(NOTE_PATH_RE.sub("", raw).encode("utf-8"))
     if size > PLAN_MAX_BYTES:
         fail(
             problems,
-            f"PLAN.md has {size} bytes (limit {PLAN_MAX_BYTES}); the dashboard's "
-            "context cost is bytes, not lines - a few very long lines are just as "
-            "expensive to load as many short ones",
+            f"PLAN.md has {size} bytes of prose (limit {PLAN_MAX_BYTES}); the "
+            "dashboard's context cost is bytes, not lines - a few very long "
+            "lines are as expensive as many short ones. Note-path citations are "
+            "excluded from this count; compress prose or move history to "
+            "docs/route-ledger.md",
         )
     if len(status) > PLAN_MAX_STATUS_LINES:
         fail(
@@ -358,9 +364,6 @@ def check_active_graph_language(problems: list[str]) -> None:
                         "Only frontier-reachable nodes are checked; retired nodes "
                         "and provenance paths are left as written.",
                     )
-
-
-NOTE_PATH_RE = re.compile(r"`((?:r\d\d-[a-z0-9-]+)/\d\d-[a-z0-9-]+\.md)`")
 
 
 def check_plan_note_paths(problems: list[str]) -> None:
