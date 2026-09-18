@@ -539,3 +539,50 @@ literal native RNS support. Either native polynomiality excludes every
 nonzero class in the quadratic resonance kernel, or an explicit native jet
 must be constructed and continued. Odd-`delta` endpoint resonance is a
 separate branch.
+
+
+## R27 native leakage-chain advance — 18 September 2026
+
+After the corrected R24 leakage-resonance packet, three new results landed on
+`main` and are now canonical.
+
+1. **Literal native leakage lift.** In the cell
+   `(u,v;r,s)=(2,3;2,5)`, an explicit original-plane polynomial pair in the
+   full RNS rectangles realizes the nonzero leakage class with terminal
+   normalization `A=W^2, B=W^5+W^4, g=W`. It is deliberately non-Keller.
+   After the allowed correction `Q -> Q+(2/7)x^7`, its global Jacobian
+   defect is
+   ```text
+   J(P,Q)-1=-(z-1)^2(12z^3+4z^2+4z+1),
+   ```
+   and the terminal system agrees with the Keller right side through every row
+   `k<10`. Therefore literal rectangle support and a long finite Keller
+   prefix do not force `g|h_m`.
+
+2. **One-step resonance trap.** At a simple leakage point, repairing a defect
+   `R` at row `n-1` with `rho=((R/g)')(omega)!=0` necessarily creates the
+   next-row cokernel class `h(omega) rho/n`, which no later top-row correction
+   can cancel while the lower prefix is fixed.
+
+3. **First unabsorbable native row for the control.** For the fixed
+   `P=H^2+2cx`, the full literal `Q` rectangle can match through row
+   `k=10` but not `k=11`. The relevant toric congruence chain is
+   ```text
+   q_-29, q_-20, q_-11, q_-2, q_7, q_16, ...
+   ```
+   with the rectangle forcing `q_16=0` while all preceding conditions force
+   a nonzero `z^8` coefficient in `q_7`. The unavoidable residual is
+   ```text
+   R_9(z)=-(315/11)c^4 z^9.
+   ```
+   An explicit `Q_*` attains all rows through `k=10`, so this fixed-control
+   wall is sharp.
+
+**Ruling.** The old primary wording "native support should exclude the
+degenerate cusp" is retired. The live primary question is whether every
+arbitrary leakage trajectory in the strongest even-`delta` RNS sector obeys
+a uniform lattice/congruence-chain termination principle: a forced outgoing
+coefficient must appear after the corresponding incoming native mode has left
+the allowed rectangle, or equivalently a `g`-adic derivative class must be
+generated and caught by the resonance trap. This is OPEN and must be proved
+uniformly in `(u,v;r,s,m)`; repeating the fixed cell is not progress.
