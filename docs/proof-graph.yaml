@@ -72,7 +72,8 @@ nodes:
 
 - id: P1_CHAT_RECOVERY
   status: AUTHOR-PROOF-CHAT-RECOVERY
-  review: pending
+  review: docs/r15-integration-20260916.md
+  review_note: Controller-side provenance validation only (that record states it cannot independently review the mathematics). The recovered results are still not independently reviewed; the status stays chat recovery.
   statement: Recovered unpushed restricted source-module decomposition, non-finite-generation control and explicit same-value puncture selectors.
   boundary: Chat recovery only; not independently reviewed and not an unrestricted Keller theorem.
   files:
