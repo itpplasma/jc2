@@ -485,3 +485,57 @@ If F2 reaches a proved structural dead end, the standing `(2,3)` fallback is `g=
 6. **Constructive symmetry:** reconstruct every exact survivor; row-system witnesses are not Keller counterexamples.
 
 Stop only for a full polynomial inverse or a genuine polynomial Keller counterexample with rigorous noninvertibility.
+
+
+## R24/R27 leakage-resonance audit correction — 18 September 2026
+
+The R27 trace lane merged its first orbit-resolved coefficient with the earlier
+R24 terminal leakage quotient. Packet
+`research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md`
+then identified the finite terminal row operator
+
+```text
+L(X,Y)=X B'-Y A',  A'=g a, B'=g b,
+ker L / polynomial gauge = coker L = C[W]/(g),
+```
+
+and the first nonlinear self-interaction of a first leakage row
+`(A_m,B_m)=h_m(a,b)` as
+
+```text
+m h_m^2 Wr(a,b),  Wr(a,b)=a b'-a' b,
+```
+
+at row `2m-1`.
+
+A subsequent master audit found a scope error in the first packet version:
+row `2m-1` is homogeneous only when `2m-1 < delta-2`. If
+`2m-1 = delta-2` it is the nonzero Keller endpoint itself. The corrected
+alternatives are therefore
+
+```text
+2m-1 < delta-2:  [m h_m^2 Wr(a,b)] = 0 in C[W]/(g);
+2m-1 = delta-2:  [m h_m^2 Wr(a,b)] = [kappa/alpha] in C[W]/(g)
+                  (up to the fixed sign convention).
+```
+
+The current strongest R24 application has even `delta=2v-u`, so endpoint
+equality is impossible and the homogeneous divisibility statement survives
+there. The unrestricted odd-`delta` wording and the blanket claim that
+ordinary cusps force `g=1` are withdrawn. At a simple root of `g), the
+homogeneous condition gives derivative parallelism
+`(A'',B'') || (A''',B''')`; this is recorded only as a higher-degeneracy
+common critical point, not as a complete analytic singularity classification.
+
+The exact `delta=4` checker instances are unaffected. The foreign-field
+L1-L10 sweep is retained as bounded idea triage, not as an exhaustive
+literature search or as independent evidence. Algebraic entropy and
+tau/Laurent methods are retired only for the current terminal recurrence;
+they may be reopened for a genuinely finite-state/native reformulation.
+
+**Current consumer:** in the strongest even-`delta` sector, pull the
+higher-degeneracy condition back through the R24 global approximate root and
+literal native RNS support. Either native polynomiality excludes every
+nonzero class in the quadratic resonance kernel, or an explicit native jet
+must be constructed and continued. Odd-`delta` endpoint resonance is a
+separate branch.
