@@ -30,7 +30,7 @@ ever closed a sector, and it is not on the dashboard at all.
 | Commits on 17-18 Sep after that review: about 440, all unreviewed | `git log` |
 | Canonical graph frozen at `r17-consolidated`; 11 sibling graph files | `docs/proof-graph*.yaml` |
 | Dashboard retargeted seven times on 18 Sep between 01:45 and 07:22 | `git log --since=2026-09-18` |
-| `prompts/continue-frontier.md` describes the retired boundary route | file header |
+| `docs/history/prompts/continue-frontier.md` (was `prompts/`) describes the retired boundary route | file header |
 
 The `AGENTS.md` model policy forbids unsupervised agent loops that write
 proofs. The 18 September log is indistinguishable from one. Whatever produced
