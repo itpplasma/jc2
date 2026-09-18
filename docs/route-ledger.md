@@ -779,3 +779,23 @@ Only proper repeated-root partitions with at least two distinct roots remain.
 multiplicity `m<6`, retaining the globally low-degree bands `B0,D0`, and
 sum them over the degree-six multiplicity partition. A submersion still needs
 all 24 extra units at the opposite infinity point.
+
+
+### Scope correction to packet 14
+
+The first wording of packet 14 promoted the exact `A0=u^6` calculation to
+all translated sixfold roots by applying `y -> y+alpha`. That inference is
+not valid in packet 13's fixed coefficient normal form: although the source
+translation preserves the outer rectangle and Keller property, it changes the
+`C0,E0` coefficient relations and does not preserve the packet-13 normal form
+term-by-term. The graph and PLAN therefore consume packet 14 only at the exact
+normalized stratum
+
+```text
+A0=u^6.
+```
+
+The translated sixfold strata `A0=(u-alpha)^6`, `alpha!=0`, remain open.
+The next intended repair is a direct local repeated-root polar bound in the
+original packet-13 coordinates, which would cover all root locations and all
+multiplicity partitions without using translation covariance.
