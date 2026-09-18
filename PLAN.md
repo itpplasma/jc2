@@ -1,218 +1,78 @@
-# JC2 — R26 audited degree-125 frontier
+# JC2 — R27 uniform lanes
 
-18 September 2026. **OPEN.** Work directly on `main`. No polynomial inverse and no genuine characteristic-zero plane Keller counterexample has been obtained.
+18 September 2026. **OPEN.** Work on `main`. No polynomial inverse and no genuine characteristic-zero plane Keller counterexample has been obtained. The controller (this session) owns mathematics, strategy and tactics; `docs/critical-review-20260918.md` is the ruling behind this dashboard.
 
 ## Evidence contract
 
-Terminal success means a polynomial inverse with all four identities, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `QUOTED-CHECKED`, `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`, `AUTHOR-PROOF`, `CONDITIONAL`, and `OPEN` distinct. Fixed-degree exclusions are not unrestricted JC2.
+Terminal success means a polynomial inverse with all four identities of `docs/target.md`, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `INDEPENDENT-PASS`, `AUTHOR-PROOF`, `EXACT-COMPUTATION-SCOPED`, `QUOTED-CHECKED`, `CONDITIONAL` and `OPEN` distinct. Fixed-degree exclusions are not JC2. A node created after R22 carries no status above `OPEN` without a `review:` field naming a reviewer other than its author.
 
-The live graph is `docs/proof-graph-r26-endpoint-cubic.yaml`. Older graphs and `docs/route-ledger.md` preserve provenance and falsifiers.
+The canonical graph is `docs/proof-graph.yaml`. Every other graph file is history.
 
-## Literature / degree boundary
+## Hard core, unchanged
 
-The published GGHV complete-chain/census work leaves `(72,108)` (up to reversal) as the only degree pair below maximum degree `125`, and Proposition 4.3 reduces that row to two Laurent/Newton systems. Public 2026 exact-certificate work excludes those two transcribed systems, with independent replay/adjudication in a second project. When this repository uses that result to move the degree boundary, the conclusion remains conditional on the correctness/exhaustiveness of the imported GGHV reduction.
-
-```text
-GGHV reduction / Proposition 4.3          QUOTED-CHECKED external input
-transcribed (72,108) systems impossible   EXTERNAL-EXACT-INDEPENDENTLY-AUDITED
-(72,108) degree pair impossible           CONDITIONAL on GGHV exhaustiveness
-```
-
-Conditional on those interfaces, the first fixed-degree frontier is `(75,125)` Family F2, ratio `(3,5)`. Public `(75,125)` carrier work reports exact root-jet obstructions but surviving positive-dimensional deeper-contact strata; it is a consistency/cross-check source, not a proof consumed here.
-
-## Live F2 system
-
-Use
+After the reviewed U5/C0 reduction a hypothetical survivor has
 
 ```text
-w=x y^5, t=y, x=w t^-5,
-p=t^15 P, q=t^25 Q,
-E_k=sum_(i+j=k)[(i-15)p_i q_j'+(25-j)p_i' q_j],
-E_k=0 for k<36, E_36=-kappa.
+H=x^u y^v, u,v>0, u!=v, 1<r<s, gcd(r,s)=1,
+P=H^r+U, Q=beta H^s+V,
+H^(r-1) J(H, rV-beta s H^(s-r) U) + J(U,V) = kappa,
 ```
 
-The first edge is `R0=x r(w)`, `deg r=4`, `r(0)!=0`, with
+with `U,V` in the literal closed rectangles minus the northeast corners, `g=u+v=gcd(deg P,deg Q)>=16` composite, and max degree at least 125 conditional on the GGHV reduction. Lang's positive-slope formulation is equivalent to JC2, so this is the terminal normal form of the hard core.
 
-```text
-p0=lambda_P (w r)^3,
-q0=lambda_Q (w r)^5.
-```
+Independently passed structure: shared signed face (`f=H_E^r`, `g=H_E^s` in the original ring), first-face simple nonzero root excluded by the escaping-branch and Chau line-component argument, normal-cofactor rigidity, slope-one sector closed by the Liouville residue (`Res(x dy)=0` on every fibre branch, forced nonzero by the face), branchwise finite `Q`-limits on every split cluster.
 
-The corrected K1–K7/K6 chain gives robust double roots, `P14=r^2 h`, `deg h<=3`, `P13=r s`, `deg s<=7`, and only root partitions `[2,2]` or `[2,1,1]`. The Q17/Q16 packet gives `r|W`, `r|hU`, `r|U^2` at AUTHOR-PROOF scope. The Q15/Q13/Q12 chain removes all `deg a>0` classes; only `a=1` survives. Its non-contact Q13 residual is the exact cusp `Y^2+C^3=0`, while Q12 is compatible. Blind zero-row descent is therefore retired as a universal closer.
+## Ruling of 18 September
 
-## Dependent normal form and first nonzero endpoint
+R26 (`(75,125)` Family F2, S211/S22 passports) is demoted from primary to the bounded construction and oracle lane R27-D: it is fixed-degree, conditional on an external reduction, duplicated by two public projects, and unreviewed. Its packet 23 (universal endpoint ODE `d c A'+c' A=K`, `(d,e)=(2,2)` residue obstruction) is retained as a control lemma pending a literal chart crosswalk. Full record: `docs/route-ledger.md`, section "R26 demotion".
 
-In `C(w)[[t]]`, let
+The one mechanism that has closed sectors is the residue mechanism: exactness of `Q dP + kappa x dy = dR` turned into one local scalar per branch at infinity. R27 extends it to the trace of `F`, where the target geometry of the non-proper set `A_f` (Chau, Jelonek) is attached to the same local data.
 
-```text
-h=(p/lambda_P)^(1/3),
-h(0,w)=c=w r.
-```
+## Exact next work
 
-All zero rows through depth 35 are absorbed by
+Priority list, not a queue. One chunk per item in flight; at most two dashboard retargets per day.
 
-```text
-q_dep=sum_(k=0)^7 beta_k t^(5k) h^(5-k),
-q-q_dep=t^36 rho+O(t^37).
-```
+1. **R27-A Trace-residue bridge** (`R27_TRACE_RESIDUE_BRIDGE`, primary). For `f in C[x,y]` and generic `c`, on the compactified normalized fibre `P=c`,
 
-With `A=c^2 rho` and `K=kappa/(3 lambda_P)`, the first nonzero row is exactly
+   ```text
+   Tr(f)(c,d) = -sum_{gamma: Q->inf} Res_gamma(f dQ/(Q-d))
+                -sum_{gamma: Q->b_gamma(c)} Res_gamma(f dQ/(Q-d)).
+   ```
 
-```text
-5 c A'+c'A=K, K!=0.
-```
+   Step 1: prove the identity and write `check_trace_residue_bridge.py` with an independent oracle (direct fibre solve versus branch residues) on the three controls of idea K1: `P=x+y^n,Q=y`; the non-Keller `P=xy,Q=x`; the common-power `P=H^3,Q=H^5`. Step 2: for the RNS survivor compute the principal-part sum from the R17/R20 escaping-branch data at a multiple face root and compare the algebraic dependence of the escape values `b_gamma(c)` on `c` with Chau's `(m r, m s)` parametrization of `A_f` components. Success shape: an inequality between principal-part coefficients and free branch coefficients, or a mismatch of degrees in `c`. Kill condition: the principal parts are determined by the same face data as the R17 residues (`R17_RESIDUE_METHOD_BOUNDARY`).
 
-Rational solvability leaves only two quartic passports:
+   Owner: controller.
 
-```text
-S22:  r=gamma(w-a)^2(w-b)^2,
-      a^2-3ab+b^2=0;
+2. **R27-B Residue method beyond slope one** (`R20_RESIDUE_AB_RELATION`, secondary). Feed the coupled `A<B` relation `Delta=p_1 C''-p_1' C'=0`, survivor `p_1=lambda C'`, into the all-row recurrence with the inhomogeneous endpoint. First repair and independently replay the R21 coupled checker; then either incompatibility with `kappa!=0` or the classified surviving family.
 
-S211: r=gamma(w-a)^2(w-b)(w-d),
-      b+d=3a, bd=3a^2.
-```
+   Owner: controller, worker computation allowed with exact checker.
 
-Both admit rational endpoint solutions, so this is a finite reduction, not a contradiction. Packet 18 and its checker are the source.
+3. **R27-C Approximate-root low digits** (`R19_APPROXIMATE_ROOT_FRAME`, `R21`, tertiary). From the independently passed scalar-Faber classification, compute the first low digit among `C_0..C_(r-1)` on which the literal RNS rectangle imposes a nontrivial restriction; quotient resonant strata by the legal target shear. Success is a support contradiction or a strictly decreasing polynomial invariant; new high-channel identities do not count.
 
-Literal endpoint polynomiality is the Hermite problem for
+   Owner: controller.
 
-```text
-D36=[t^36]q_dep,
-q36=D36+rho.
-```
+4. **R27-D F2 construction and oracle** (`R26_F2_CONSTRUCTION_ORACLE`, bounded). Work the R26 F2 system as a construction attempt: fix a passport, solve the row system exactly (msolve, modular replay), lift any row survivor to literal `P,Q`. A Keller pair is terminal. An empty system is `EXACT-COMPUTATION-SCOPED`. Use the same system as the oracle for any identity proposed in items 1-3.
 
-The infinity-degree theorem gives `deg_inf D36<=19`; after all finite poles cancel, the complete literal depth-36 Q-band bound is automatic.
+   Owner: worker under a frozen packet; controller reviews.
 
-## S211 cubic split
+5. **R27-E `A_f` minimal model** (`R27_AF_MINIMAL_MODEL`, scoping, idea K2). Decide whether Chau's constraints on `A_f` components are equivariant under target automorphisms or yield one condition per automorphism. One packet; then rank or retire.
 
-Scale the unique double root to `w=1`, put
+   Owner: controller.
 
-```text
-s=w-1,
-z=s^3,
-C=1+z,
-q2=w^2-3w+3,
-c=gamma s^2 C,
-m211=s^5 C^2.
-```
+6. **Tidy chunk** (Opus, 18 Sep). Consolidate the graph to `docs/proof-graph.yaml` with R18-R27 nodes, move sibling graphs to `docs/history/`, add the `review:` drift check, archive the stale continuation prompt, rebuild the proof map, freeze the gate.
 
-On the cubic-symmetric source locus `(s,t)->(zeta s,zeta t)`, formal-root uniqueness gives `h(zeta s,zeta t)=zeta^2 h(s,t)`, hence `D36(zeta s)=zeta D36(s)` and `N211=m211 D36` is invariant. Writing `N211=Ntilde(z)` and
+   Owner: tidy worker on `worker/tidy-opus-20260918`; controller merges.
 
-```text
-C0=K/(3 gamma^3),
-```
+## Standing controls
 
-the complete S211 Hermite condition is
+Every argument must survive: the completion control `f+alpha w`, the finite-row family, the `(32,48)` near-Keller control, the extreme-row control, the Jacobian-zero compositions, `P=x+y^n, Q=y+P^k`, the Abhyankar weight-`(1,0)` control, the rational Kummer control `P=C^r, Q=C^s+Z/(rC^(r-1))`, the common-power control `P=H^3,Q=H^5`, the node-meeting and affine-disjoint nodal target pairs, the local cyclic finite-flat model and the `S_(2e)` abstract monodromy family. `docs/route-ledger.md` section 3 is the complete list.
 
-```text
-Ntilde(z)=C0 mod z^2(1+z)^2.
-```
+## Stop list
 
-The known double-root principal part already gives the `z=0` value/derivative. Therefore the symmetry-preserving core has only two remaining conditions:
-
-```text
-Ntilde(-1)=C0,
-Ntilde'(-1)=0.
-```
-
-The orbit `z=-1` consists of `w=0` and the two simple roots of `q2`. Off the cubic-symmetric locus the two nontrivial exponent classes modulo three remain legitimate obstruction channels. Packet 22 is the source.
-
-## New simple-root dependency reduction
-
-At the native representative `w=0`, literal P-support gives
-
-```text
-ord_0 p_n >= max(0,3-floor(n/5)).
-```
-
-The formal cube root satisfies
-
-```text
-ord_0 h_n >= 1-floor(n/5),
-ord_0 [t^N]h^m >= m-floor(N/5)
-```
-
-for every integer `m`, including the negative powers in `q_dep`. Consequently
-
-```text
-ord_0 D36 >= -2,
-```
-
-exactly matching the endpoint double pole.
-
-More importantly, at fixed resonance constants `beta_k`, direct variation of any P-band `p_n` with `22<=n<=36` changes `D36` only by a regular germ at `w=0`. Thus those fifteen late P-bands cannot directly tune either simple-orbit endpoint scalar. Their only possible indirect influence is through the two high resonance constants
-
-```text
-beta_6  (depth 30),
-beta_7  (depth 35).
-```
-
-`beta_5 t^25 h^0` contributes nothing to `D36`. The two surviving high channels are explicitly
-
-```text
-beta_6 [t^6]h^-1,
-beta_7 [t^1]h^-2,
-[t^1]h^-2=-2h_1/c^3,
-PP([t^6]h^-1)=PP(-h_6/c^2+2h_1h_5/c^3).
-```
-
-This is packet 25. It is a dependency theorem, not an S211 exclusion.
-
-## Primary next calculation
-
-**S211 symmetry-preserving core:** eliminate the two high resonance constants before doing any larger endpoint expansion.
-
-1. Work at `w=0`, which represents the full simple-root orbit under cubic symmetry.
-2. Use the depth-30 polynomiality equation to eliminate `beta_6`.
-3. Use the depth-35 polynomiality equation to eliminate `beta_7`.
-4. Form only the `w^-2,w^-1` principal part of `D36`; direct `p_22,...,p_36` dependence is already known to be regular at fixed `beta`.
-5. Compare the resulting two exact scalars with `Ntilde(-1)=C0`, `Ntilde'(-1)=0`.
-6. A mismatch excludes the cubic-symmetric S211 core. An identity proves this endpoint-Hermite producer compatible on the core and forces a pivot rather than another blind descent.
-
-**S211 symmetry-breaking cells:** construct `N211=m211 D36`, clear denominators, and project to the two nontrivial cubic characters. Any nonzero character remainder excludes that cell.
-
-**S22 secondary:** in the golden quotient `a^2-3ab+b^2=0`, construct `m22 D36` and compare the prescribed affine remainder at both double roots simultaneously.
-
-Only after both passports are excluded may Family F2 be declared impossible, and even then the result is only a fixed-degree exclusion conditional on imported degree-reduction interfaces.
-
-## Common-prefix endpoint theorem and RNS audit
-
-Packet 23 proves that a standard common-prefix chart `w=x t^d`, with normalized leading powers `c^r,c^s` and one-formal-root zero-row absorption, has endpoint
-
-```text
-d c A'+c'A=K.
-```
-
-The only integral repeated-root resonance is `(d,e)=(2,2)`, where a nonzero Laurent residue makes the cell impossible.
-
-A fresh literal crosswalk shows that this **cannot** be imported into the standing primitive `(1,2)` RNS fallback merely because its monomial invariant contains a square. In the RNS chart
-
-```text
-x=t z,
-y=t^-2 z^-1,
-delta=2v-u,
-```
-
-the monomial coordinates `tau=x,w=x^2y=z` give leading common root `c=w^delta C(w)` and endpoint
-
-```text
-delta c A'+(delta-1)c'A=-K.
-```
-
-The genuine RNS resonance is `e=delta`. On the maximal R23 face every nonzero root satisfies
-
-```text
-e<=floor(u/2)<delta,
-```
-
-so the packet-23 `d=2` shortcut is **closed-inapplicable** for the standing RNS normalization. Packet 24 and its exact checker record the crosswalk. Do not spend fallback effort on that false identification.
-
-## Branch / integration state
-
-All former R22 worker refs and the old R16 referee checkpoint have been integrated or removed. A fresh branch listing shows only `main`; there is no active mathematical branch delta to merge. Recent work therefore remains direct-main by design.
+Retired routes in `docs/route-ledger.md` section 2; the blocked inferences of `docs/proof-graph.yaml`; new edge or row identities as closers; further fixed-support CAS enumeration; another minimal-counterexample reduction; any fixed-degree computation promoted to an all-degree conclusion. The R26 Hermite chain is not resumed as an exclusion route.
 
 ## Fallback
 
-If F2 reaches a proved structural dead end, the standing `(2,3)` fallback is the `g=42` packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`, with the `mu=116` infinity packet `(116,1,117,118)`. Re-enter it only through a literal same-map producer; target-only geometry, abstract monodromy, local finite-flat counting, first conductor scalars, and the packet-23 `d=2` shortcut are already closed or shown insufficient.
+If R27-A and R27-B both reach a proved dead end, the pool in `docs/unorthodox-ideas.md` (K2-K6) is re-ranked before anything else is started. The `(2,3)` fallback cell after F2 is `g=42`, packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`; it is a construction cell, not an exclusion target.
 
 Stop only for a full polynomial inverse or a genuine polynomial Keller counterexample with rigorous noninvertibility.

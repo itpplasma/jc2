@@ -1,4 +1,18 @@
-# JC2 route ledger — through R25 global-monodromy pivot
+# JC2 route ledger — through the R26 demotion
+
+18 September 2026. Terminal verdict: **OPEN**. `PLAN.md` is the sole live dashboard (R27 uniform lanes). This file is history and route control.
+
+## R26 demotion (18 September 2026)
+
+**Route.** Fixed-degree `(75,125)` Family F2 exclusion through the K1-K7 crosswalk, Q12-Q18 Hermite layers, endpoint deflation, transport passports and the S211/S22 remainders (`research/r26-degree125-frontier/`, packets 00-23).
+
+**Ruling.** Demoted from primary to the bounded construction and oracle lane R27-D. Reasons, in order: it fails the `AGENTS.md` uniformity filter by construction (one weight class, one degree pair, conditional on GGHV exhaustiveness); two public projects already hold audited exact certificates on the neighbouring `(72,108)` cell and public `(75,125)` carrier calculations; twenty-two packets of AUTHOR-PROOF were produced in six hours with no independent review, in a session that retargeted the dashboard seven times. Nothing from R26 is promoted. Full argument: `docs/critical-review-20260918.md`.
+
+**Retained.** Packet 23 (`23-universal-endpoint-ode-and-d2-resonance.md`, `check_universal_endpoint_ode_d2.py`): the universal common-prefix endpoint ODE `d c A'+c' A=K`, `N=1+d(r+s-1)`, and the `(d,e)=(2,2)` residue obstruction, as an AUTHOR-PROOF control lemma that consumes nothing until a literal RNS chart is shown to satisfy its hypotheses. The Q-side one-jet elimination and the deflation identities remain fixed-system facts of F2.
+
+**Control that decides re-promotion.** R26 may return as an exclusion route only if one of its identities is shown to take different values on two F2 instances with the same weights and to generalize across `(r,s)`; the common-power control `P=H^3,Q=H^5` (`J=0`, on the S211 locus) already shows the symmetry compression is not a closer.
+
+## Earlier ledger head (17 September 2026)
 
 17 September 2026. Terminal verdict: **OPEN**. The complete pre-R23 ledger is preserved in `docs/history/route-ledger-before-r23-20260917.md`; its falsifiers remain binding. This file is history and route control. `PLAN.md` is the sole live dashboard.
 

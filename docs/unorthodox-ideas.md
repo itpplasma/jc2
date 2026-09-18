@@ -219,3 +219,101 @@ infrastructure until it has a genuinely new producer.
   classification and transfer theorem it needs is absent. Parked rather than
   deleted: an absent theorem is not a bad idea, and the reopen condition is
   exactly that theorem.
+
+## Additions of 18 September 2026 (master review)
+
+Each entry passes the uniformity filter on paper, names its falsifier and its
+first decidable step. Ranking is in `PLAN.md`; this is the pool. Entries K1 and
+K2 are live scoping items; K3-K6 are fallbacks.
+
+### K1. Trace-residue bridge at escaping branches - PROMOTED, primary R27-A
+
+For `f in C[x,y]` and generic `c`, on the compactified normalized fibre `P=c`
+the form `f dQ/(Q-d)` has residue `f(p)` at each affine point `p` with
+`Q(p)=d` and residues at the punctures. The residue theorem gives
+
+    Tr(f)(c,d) = -sum_{gamma: Q->inf} Res_gamma(f dQ/(Q-d))
+                 -sum_{gamma: Q->b_gamma(c)} Res_gamma(f dQ/(Q-d)).
+
+The first sum is a polynomial in `d` of degree at most `A_gamma/e_gamma`; the
+second is a sum of principal parts at the escape values `b_gamma(c)`. The left
+side is a rational function on the target, regular off `A_f`, whose components
+Chau parametrizes with degrees `(m r, m s)` and one point at infinity. So the
+escape values `b_gamma(c)` are the branches of `A_f` over the `c`-line, and
+their principal-part coefficients are Laurent coefficients of the fibre branch
+expansions of the RNS survivor. JC2 is equivalent to the second sum being
+empty for every `f`, by the trace criterion for properness.
+
+- Filter: passes. The number of escaping branches, the escape values and the
+  pole orders all vary across instances with the same weights.
+- Uses `kappa`: through `Q dP + kappa x dy = dR` when `f` is chosen as `x` or
+  `y`, so the residues along `Q->inf` branches are the R17 ones.
+- Falsifiers to run first: (i) `P=x+y^n, Q=y` (no escape; `Tr(f)` polynomial);
+  (ii) the non-Keller map `P=xy, Q=x` (`A_f={s=0}`, `Tr(y)=c/d`: one principal
+  part, one escaping branch); (iii) the common-power control `P=H^3, Q=H^5`
+  with `J=0` (the identity must hold; a closer must visibly use `kappa`).
+- First decidable step: prove the identity, write the checker with an
+  independent oracle (direct fibre solve versus branch residues), then compute
+  the second sum for the RNS survivor's escaping branches from the R17/R20
+  escaping-branch data and compare its `c`-dependence with Chau's `(m r, m s)`
+  parametrization. A mismatch in the degree of `b_gamma(c)` as an algebraic
+  function of `c`, or an inequality between the number of principal-part
+  coefficients and the free branch coefficients, is the target.
+- What would kill it: the second sum for every polynomial `f` being
+  determined by the same face data as the R17 residues, in which case the
+  bridge is a restatement of `R17_RESIDUE_METHOD_BOUNDARY`.
+
+### K2. Minimal model of `A_f` under target automorphisms - SCOPING, R27-E
+
+If `A_f` is nonempty it contains a polynomially parametrized curve `Gamma`
+(Jelonek). Target automorphisms `psi` act on Keller pairs and carry `A_f` to
+`psi(A_f)`. Choose `psi` minimizing the degree of `psi(Gamma)` in the
+Abhyankar-Moh-Suzuki sense. A smooth minimal model is a line, which Chau's
+line-component theorem forbids; so the minimal model is a singular polynomial
+curve with a characteristic sequence. Chau's description (one point at
+infinity, leading form `(A^s u^s - B^r v^r)^M` in the `(r,s)` of `F`) must hold
+for `psi o F` for every `psi`, with the `(r,s)` of `psi o F`.
+
+- Filter: passes; the characteristic sequence of `Gamma` is a global
+  instance invariant.
+- First step: decide whether Chau's constraints are `psi`-equivariant (then
+  nothing new) or produce one condition per `psi` (then intersect them for the
+  elementary family `psi=(r, s+lambda r^k)`).
+- Falsifier: a polynomial curve and a target-shear family realizing every
+  condition simultaneously.
+
+### K3. F2 as a construction cell, not an exclusion target - PROMOTED, R27-D
+
+After GGHV, `(75,125)` Family F2 is the smallest admissible parameter cell.
+The R26 system (`PLAN.md` history) is therefore the right place to attempt an
+exact construction: fix the passport (`[2,2]` golden or `[2,1,1]`), solve the
+row system with exact arithmetic (msolve, modular replay), and lift any
+row-system survivor to literal `P,Q`. A Keller pair is terminal; an empty
+system is `EXACT-COMPUTATION-SCOPED` and nothing more.
+
+### K4. Equivariant ansatz for construction - FALLBACK
+
+RNS carries the torus action fixing `H=x^u y^v`; the S211 cell carried a
+spontaneous cubic character. Search for Keller pairs with a finite cyclic
+symmetry `(x,y)->(zeta^a x, zeta^b y)` compatible with `H`; the invariant
+subspace cuts the unknown count by the group order. A construction heuristic
+only; no exclusion may be drawn from an empty symmetric search.
+
+### K5. Escape-time growth of the Hamiltonian flow - FALLBACK
+
+`D=(P_y d_x - P_x d_y)/kappa` has `D(P)=0`, `D(Q)=1`; JC2 is equivalent to `D`
+locally nilpotent, and non-properness is finite-time escape of the flow along a
+level of `P`. The formal flow `sum t^n D^n(x)/n!` has `deg D^n(x) <= 1+n(deg
+P-2)`. A counterexample needs, at some point, a finite radius of convergence in
+`t`, hence coefficient growth `|D^n(x)(p)|/n! ~ T^{-n}`. Reopen only with an
+explicit inequality between polynomial degree growth and the required
+coefficient growth; without one this is the LND reformulation the ledger
+already blocks.
+
+### K6. Blind replication of a frozen packet - PROCESS FALLBACK
+
+For any packet claiming AUTHOR-PROOF at the frontier, run the same frozen
+packet through two independent models with no access to the author's note and
+diff the first named gaps. Agreement on the gap is evidence about the gap;
+agreement on success is not promotion. Cheap, and directly addresses the
+review debt of R23-R26.
