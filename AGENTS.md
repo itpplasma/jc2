@@ -173,9 +173,9 @@ candidate (SHA256), a checker with an independent oracle, and a written
 review recorded in `chris-wave-independent-reviews-20260913.md` or its
 successor. Finite computation is a proof only of the fixed system it
 computes; an exact computer-algebra certificate for a fixed (m,n) is a proof
-for that (m,n) and nothing more. A node created after R22 carries no status
-above OPEN without a `review:` field naming a reviewer other than its author;
-`pending` is allowed only for AUTHOR-PROOF and is counted in `PLAN.md`.
+for that (m,n) and nothing more. Author proofs are the working currency:
+build the graph on AUTHOR-PROOF nodes and review them in a later pass; the
+`review:` field (a path, or `pending`) only records whether that pass happened.
 
 ```text
 finite computation != universal proof

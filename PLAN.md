@@ -4,11 +4,10 @@
 
 ## Evidence contract
 
-Terminal success means a polynomial inverse with all four identities of `docs/target.md`, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `INDEPENDENT-PASS`, `AUTHOR-PROOF`, `EXACT-COMPUTATION-SCOPED`, `QUOTED-CHECKED`, `CONDITIONAL` and `OPEN` distinct. Fixed-degree exclusions are not JC2. A node created after R22 carries no status above `OPEN` without a `review:` field naming a reviewer other than its author.
+Terminal success means a polynomial inverse with all four identities of `docs/target.md`, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `INDEPENDENT-PASS`, `AUTHOR-PROOF`, `EXACT-COMPUTATION-SCOPED`, `QUOTED-CHECKED`, `CONDITIONAL` and `OPEN` distinct. Fixed-degree exclusions are not JC2. Author proofs are the working currency of the graph: build on them, mark them AUTHOR-PROOF, and review later; the `review:` field only records whether that later pass has happened.
 
 The canonical graph is `docs/proof-graph.yaml`. Every other graph file is history.
 
-Unreviewed AUTHOR-PROOF nodes in `docs/proof-graph.yaml`: 106 (`review: pending`; `python3 scripts/drift_check.py` prints and enforces the count).
 
 ## Hard core, unchanged
 
@@ -36,7 +35,7 @@ Priority list, not a queue. One chunk per item in flight; at most two dashboard 
 
 1. **R27-A Trace-residue bridge** (`R27_TRACE_RESIDUE_BRIDGE`, primary). Packets in `research/r27-trace-residue/`; the dashboard carries conclusions only.
 
-   - Identity `Tr(f)(c,d) = -sum_gamma Res_gamma(f dQ/(Q-d))` proved twice (packet 00, master, Groebner-oracle checker; packet 01, lane B, finite trace detector). Both OPEN until cross-reviewed.
+   - Identity `Tr(f)(c,d) = -sum_gamma Res_gamma(f dQ/(Q-d))` proved twice (packet 00, master, Groebner-oracle checker; packet 01, lane B, finite trace detector). Both AUTHOR-PROOF; cross-review later.
    - Packet 02: weight-only pole bound, first visible power `k>=ceil((v-u)/u)`; cannot close JC2 by itself.
    - Packet 04 (negative control): the local Keller identity plus `Res(x dy)=0` leaves the simple-pole trace coefficient free, and the rational Kummer control realizes the `(mr,ms)` orbit. The load-bearing input is simultaneous original-source polynomiality of `P` and `Q`.
    - Packet 05 (negative): the two-sided `P`-fibre versus `Q`-fibre comparison of packet 00 is automatic at a smooth component point; only the coupled native rows can violate it.

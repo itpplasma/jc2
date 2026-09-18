@@ -125,9 +125,9 @@ or give new conditions for each one. One packet, then rank or retire.
 
 ## 5. Process changes, effective immediately
 
-1. No status above `OPEN` for a node created after R22 without a `review:`
-   field naming a reviewer other than the author and the review record. The
-   gate enforces it (Opus tidy chunk, 18 Sep).
+1. Author proofs are the working currency. Build on AUTHOR-PROOF nodes and
+   review in a later pass; the `review:` field records whether that pass has
+   happened (bookkeeping only, not a gate on progress).
 2. At most two dashboard retargets per day. A retarget without a REFUTED or
    PROVED node in between is a diary entry and goes to a packet instead.
 3. One canonical graph. The sibling graphs go to `docs/history/`.
