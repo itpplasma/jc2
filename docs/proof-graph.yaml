@@ -1177,6 +1177,21 @@ nodes:
   files:
   - research/r24-common-prefix/02-terminal-transverse-dichotomy.md
 
+- id: R24_TERMINAL_SELF_INTERACTION_RESONANCE
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on:
+  - R24_TERMINAL_TRANSVERSE_RECURRENCE
+  - R24_RAMIFICATION_LEAKAGE_DICHOTOMY
+  statement: In the finite terminal system (T) the row operator L(X,Y)=XB'-YA' has ker L/gauge = coker L = C[W]/(g). With rows below m gauged to zero and (A_m,B_m)=h_m(a,b), rows m+1..2m-1 are tangent and the forcing of row 2m-1 is exactly m h_m^2 Wr(a,b), Wr(a,b)=ab'-a'b. Hence if g!=1 the first leakage row satisfies m<=(delta-1)/2 and g | h_m^2 Wr(a,b); at a simple root omega of g this is Wr(a,b)(omega)=0, i.e. (A'',B'') parallel to (A''',B''') at omega, a degenerate cusp of the terminal normalization.
+  result: 'Ordinary cusps at common critical points force g=1 from the terminal chart alone. Exact instances: (W^2,W^3) and (W^2,W^5+W^3) have no terminal solution at delta=4; (W^2,W^4+W^5) has leakage solutions with A_1(0)!=0 forced and endpoint class 15c^3=kappa/alpha. Degree growth in the free data is linear and the raw rows have no denominators, so algebraic-entropy and Laurent-phenomenon mechanisms carry no information about (T).'
+  boundary: Terminal chart only; nothing in native x,y coordinates. Does not exclude degenerate cusps and does not prove g=1. Sharpens R24_FIRST_LEAKAGE_DIVISIBILITY to a finite geometric condition on (A,B) at common critical points.
+  files:
+  - research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md
+  - research/r24-common-prefix/check_terminal_self_interaction.py
+
 - id: R24_FIRST_LEAKAGE_DIVISIBILITY
   status: OPEN
   imported_from: docs/history/proof-graph-r24.yaml
@@ -1184,6 +1199,7 @@ nodes:
   depends_on:
   - R24_RAMIFICATION_LEAKAGE_DICHOTOMY
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
+  - R24_TERMINAL_SELF_INTERACTION_RESONANCE
   statement: Prove, from literal native RNS support/original-plane polynomiality and the R24 global approximate root, that every pre-endpoint primitive-tangent scalar h_m is divisible by g=gcd(A',B').
   success_condition: Eliminate all ramified terminal normalizations without assuming a nonpolynomial reparametrization.
   falsification_condition: Produce a leakage jet satisfying all native support equations and continue it to an exact polynomial Keller pair or isolate the exact missing global constraint.

@@ -317,3 +317,87 @@ packet through two independent models with no access to the author's note and
 diff the first named gaps. Agreement on the gap is evidence about the gap;
 agreement on success is not promotion. Cheap, and directly addresses the
 review debt of R23-R26.
+
+## Additions of 18 September 2026 (second foreign-field sweep, master review)
+
+The sweep deliberately searched fields without Jacobian-conjecture vocabulary
+and mapped mechanisms back afterwards. Verdicts below are against the R24
+terminal system as sharpened by `research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md`
+(packet 03): the row operator `L` has `ker L/gauge = coker L = C[W]/(g)`,
+leakage is a class in that space, its first nonlinear effect is the quadratic
+map `[h] -> [m h^2 Wr(a,b)]` at row `2m-1`, and the endpoint prescribes the
+nonzero class `[kappa/alpha]`.
+
+### L1. Algebraic entropy / singularity confinement - KILLED, with the precise reason
+
+Not because the row index is not time. Because (T) has no closed finite-state
+birational update: the state is the whole truncated jet, the forcing is a
+convolution over all lower rows, row `n` has degree at most `n` in the free
+data, and the raw variables have no denominators at all (packet 03, section
+6). Entropy is identically zero; it measures nothing here. Reopen only if a
+genuinely finite-dimensional state map for the native (not terminal) rows is
+exhibited, with a computed degree sequence.
+
+### L2. tau-functions, Hirota, Laurent phenomenon, cluster mutation - KILLED
+
+The Keller equation is already bilinear (a 2D Wronskian) and the raw rows are
+polynomial in the free data, so the Laurent property holds trivially. The
+obstruction is polynomial versus rational gauge, which no change of
+`tau`-variables removes.
+
+### L3. Massey / A-infinity towers, anomalies, Livsic cocycles, normal-form resonance - PROMOTED AS THE LANGUAGE OF R24 LEAKAGE
+
+These four are one idea, and packet 03 shows it is literal: `L` is the
+homological operator, `g` the resonance locus, `[h_m]` the primary class,
+the self-pairing at row `2m-1` the closed cycle, and `Q_m` the secondary
+obstruction. Deliverable already computed for the smallest instances. The
+open content is not a new formalism; it is whether native support kills the
+degenerate-cusp classes in `ker Q_m` (`R24_FIRST_LEAKAGE_DIVISIBILITY`).
+
+### L4. Multidimensional consistency, three-way holonomy - KILLED
+
+Target shears `B -> B + lambda A^k` leave `h_m` fixed and rescale `b`, so
+the class `[h_m]` is shear-invariant and any P/Q/shear holonomy vanishes.
+Packet 05 already found the two-sided comparison automatic.
+
+### L5. Loop calculus, pseudocodewords, discriminator search - KILLED AS A ROUTE, KEPT AS A DESCRIPTION
+
+The standing controls are pseudocodewords in the coding sense. The proposed
+discriminator search over hundreds of candidate identities is fixed-support
+enumeration and is on the stop list. The missing parity check is already
+named: native polynomiality in `x,y` before push-forward (R27 packets 08, 09).
+
+### L6. Bounded-width CSP, Sherali-Adams, proof complexity - KILLED AS POSED
+
+Barto-Kozik and Bulatov are finite-domain theorems. Over `C` the analogue is
+Nullstellensatz degree, and the literature has measured it: the `(72,108)`
+pair needed two public certificate projects. Certificates in different
+degrees live in different rings; a uniform certificate is a structural proof.
+
+### L7. Fine-Wilf, defect theorems, Cobham rigidity - KILLED
+
+R24's global polynomial approximate root is the Fine-Wilf analogue and ends
+exactly at the endpoint by design; packet 02's immersed branch shows the
+prefix need not continue. `r`- and `s`-scaling repackage the Newton fan
+(verdict F above).
+
+### L8. Lenard-Magri bi-Hamiltonian chains - KILLED
+
+On a surface every pair of bivectors is compatible and every chain is
+functionally dependent (`dH_{n+1} = f dH_n` exact forces `H_{n+1} = F(H_n)`).
+
+### L9. Differential Galois / Morales-Ramis around a control - KILLED
+
+The variational equation of `{P,Q} = kappa` around a Kummer or common-power
+control is first-order linear with abelian Galois group. No obstruction.
+
+### L10. Reaction-network deficiency, additive-combinatorics inverse theorems - NO READING
+
+No transferable theorem schema was found; not pursued.
+
+### Net result of the second sweep
+
+One promotion, of a language rather than a route (L3), and one concrete
+sharpening produced while testing L1: leakage is early (`m <= (delta-1)/2`),
+resonant (`g | h_m^2 Wr(a,b)`), and at a simple common critical point
+requires a degenerate cusp of the terminal normalization. See packet 03.

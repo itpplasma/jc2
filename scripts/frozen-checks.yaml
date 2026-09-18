@@ -574,6 +574,19 @@ R22_SPLIT_CLUSTER_FINITE_LIMIT:
   provenance: gate-run
   result: PASS
   seconds: 3.16
+R24_TERMINAL_SELF_INTERACTION_RESONANCE:
+  cap_seconds: 900
+  command:
+  - python3 research/r24-common-prefix/check_terminal_self_interaction.py
+  cwd: .
+  date: '2026-09-18'
+  expect: 8/8 PASS
+  files:
+    research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md: 2ea1682b606463bf3dd1d4b1ad1388b7b81060b8cf49b32fe358f81e62274487
+    research/r24-common-prefix/check_terminal_self_interaction.py: 26eb63805e084a7e18fda6a68a5bcfa23e4109c5c5d30eff305de0fd277e9567
+  provenance: gate-run
+  result: PASS
+  seconds: 0.63
 R25_AFFINE_DISJOINT_SECOND_COMPONENT_CONTROL:
   cap_seconds: 300
   command:
