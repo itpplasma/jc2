@@ -844,7 +844,7 @@ to exactly `24`.
 
 ## R30 general polar-rule programme — 18 September 2026
 
-The independent fourfold review changed the methodological target. The finite Hensel certificate in R29 note 04 was correct on its treated branch, but the implication that the weight-(1,2) chart exhausted the generic branch was false: legal C0=0 examples have local intersections 7 and 9 because another branch lies at chart infinity. Complete [4,2] and [4,1,1] therefore remain open.
+The independent fourfold review changed the methodological target. The finite Hensel certificate in R29 note 04 was correct on its treated branch, but the implication that the weight-(1,2) chart exhausted the generic branch was false: legal C0=0 examples have local intersections 7 and 9 because another branch lies at chart infinity. The branch-complete repairs recorded below now close the fixed q=3 `[4,2]` and `[4,1,1]` cells; the same mechanism remains unproved in general.
 
 **Prior-art boundary.** The overall polar/infinity strategy is established prior art: Lê--Weber 1994, Cassou-Noguès--Dimca 1999, Gwoździewicz--Płoski 2001/2002, Joe 2010, Artal Bartolo--Cassou-Noguès--Maugendre 2003 and the Teissier/polar-invariant literature all overlap materially with the global geometry. Guccione et al. 2017 already combine approximate roots with intersection-number restrictions in JC. The candidate project-specific step is the simultaneous Hermite compatibility imposed because distinct repeated roots share the same finite-degree native bands. No exact prior theorem of that shape was located; no novelty claim is made. Full provenance: `research/r30-general-polar-rules/02-literature-prior-art-and-provenance.md`.
 
@@ -854,7 +854,7 @@ The independent fourfold review changed the methodological target. The finite He
 
 **Proposed general mechanism.** Replace independent partition maxima by Hermite compatibility of the shared native bands. The jets demanded at all repeated roots form confluent evaluation systems; the desired theorem must exhibit a nonzero compatibility relation (or force the residual parameter lambda to vanish), not merely count more conditions than coefficients. The reference calculation is the all-branch norm Res_v(Psi_v,M Psi-s Psi_s). A critical-free source surviving this P-only test goes to the R28 generic-time/de-Rham and vertical-polar filters.
 
-**Current use.** R30 does not retarget the primary lane. The immediate R29 repair remains the omitted C0=0 fourfold chart plus every quadratic-B allocation in [4,2]. R30-U1/U2 supply the branch-complete language for that repair; U3/U5 test whether the same mechanism scales beyond the small q=3 cell. Independent Luna review is required before any theorem promotion.
+**Current use.** R30 does not retarget the primary lane. The immediate R29 repair was the omitted C0=0 fourfold chart plus every quadratic-B allocation in [4,2]; the reviewed filters below now close those fixed q=3 degree-four cells. R30-U1/U2 supply the branch-complete language for that repair; U3/U5 test whether the same mechanism scales beyond the small q=3 cell. Independent Luna review is required before any theorem promotion.
 
 **Retracted C0 candidate.** A temporary R29 C0=0 chart candidate was deleted
 after independent Luna audit found that its checker interpreted Singular's
@@ -893,5 +893,17 @@ terms. The expanded characteristic-zero legal system
 Together with the inherited `rho=0` bound `I_a=9`, this removes the
 remaining high-contact `C0=0` subchart. A fresh Luna Max review confirms the
 literal reconstruction, the `nu>=8` necessary-condition bridge, and the
-branch/legal-divisor scope. The normalized q=3 `[4,2]` ledger can now move to
-the `[4,1,1]` frontier; no unrestricted conclusion is claimed.
+branch/legal-divisor scope. Together with the subsequent `[4,1,1]` filter,
+this leaves the triple-root partitions as the next q=3 frontier; no
+unrestricted conclusion is claimed.
+
+**R29 `[4,1,1]` position-honest `C0=0` filter.** The old fourfold bound was
+not promoted because its generic chart omitted the `C0=0` branch at
+`z=infinity`. The new literal general-cofactor checker restores that chart:
+the finite and `v=s*w` charts give the complete `I=7+nu` accounting on the
+discriminant locus, `rho=0` gives `I=9`, and the legal `rho!=0` branch has no
+solution to the exact `P2,...,P7` system after retaining
+`b*rho*e*(d^2-4e)*(rho^2-a)`. Luna Max independently checked the branch
+coverage, contact-order implication, and characteristic-zero `msolve`
+certificate. Combined with the reviewed nonzero-`C0` controls, this closes
+the fixed normalized q=3 `[4,1,1]` cell; the triple-root partitions are next.

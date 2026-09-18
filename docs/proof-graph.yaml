@@ -2834,13 +2834,23 @@ nodes:
   checker: research/r29-local-repeated-root-polar/check_four_two_other_double_root.py
 
 - id: R29_Q3_FOUR_ONE_ONE_FRONTIER
-  status: OPEN
-  review: pending
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/13-four-one-one-c0-hensel-luna-review.md
   lane: R27-A
   depends_on: [R29_Q3_FOUR_TWO_EXCLUSION, R29_Q3_UNIFORM_FOURFOLD_AUDIT]
   statement: Exclude or construct the complete translated opposite-face partition [4,1,1] using the reusable multiplicity-four local Hensel system.
   strategy: With d^2-4e!=0 there is no second repeated root, so the fourfold point must supply all 24 extra opposite-infinity polar units, equivalently nu=18. Saturate the successive Hensel contact equations after the forced formulas for C0,C1,C2,D0 on the legal locus b*e*(d^2-4e)*(D0-a*b)!=0.
   success_condition: Unit saturation excludes [4,1,1]; otherwise reconstruct an exact critical-free source candidate and send it to the R28 generic-time/Newton-edge and vertical-polar filters before returning to mate rows.
+  result: "The generic C0!=0 stratum is below budget away from C0=b^2/(4e), the reviewed C0=b^2/(4e) controls give I<=14, and the new position-honest C0=0 chart has I<=14: rho=0 gives I=9, while the legal rho!=0 branch is excluded by the exact P2,...,P7 characteristic-zero system. The two simple roots contribute no opposite-infinity strict-transform units, so the normalized q=3 [4,1,1] cell is excluded at this exact-computation scope."
+  boundary: This closes the fixed normalized q=3, ell=0, r=2 [4,1,1] cell only, combining the inherited reviewed C0=b^2/(4e) controls with the new C0=0 chart. It does not close multiplicity-three or multiplicity-two partitions, other passports, r>2, ell=1, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/04-uniform-fourfold-exclusion.md
+  - research/r29-local-repeated-root-polar/06-uniform-fourfold-luna-max-review.md
+  - research/r29-local-repeated-root-polar/12-four-one-one-c0-hensel.md
+  - research/r29-local-repeated-root-polar/13-four-one-one-c0-hensel-luna-review.md
+  - research/r29-local-repeated-root-polar/check_uniform_fourfold_exclusion.py
+  - research/r29-local-repeated-root-polar/check_four_one_one_c0_hensel.py
+  checker: research/r29-local-repeated-root-polar/check_four_one_one_c0_hensel.py
 
 
 - id: R30_POLAR_BRANCH_EULER_IDENTITY
