@@ -78,18 +78,70 @@ Delta*c^2*D36+B in Delta*c^2*C[w].
 
 The infinity-degree lemma gives `deg_inf D36<=19`; after finite-pole cancellation the complete depth-36 native band has `deg q36<=19`. See packets 20–21 and `check_f2_s211_cubic_hermite.py`.
 
-## Exact next work
+## S211 symmetry split
 
-**S211 primary.** Scale the unique double root to `w=1`, set `s=w-1`, and use
+Scale the unique double root to `w=1`, put `s=w-1`, `z=s^3`, and set `C=1+z`. Then
 
 ```text
-c=gamma*s^2*(1+s^3),
-m211=s^5*(1+s^3)^2,
-PP(D36)=K/(3 gamma^3)*(s^-5-2s^-2),
-rem(m211*D36,m211)=K/(3 gamma^3).
+q2=w^2-3w+3,
+w*q2=1+s^3=C,
+c=gamma*s^2*C,
+m211=s^5*C^2.
 ```
 
-The quotient preserves exponent classes modulo three. Construct `N211=m211*D36` from the literal `a=1` data, test denominator clearance, and split character 1/2 before reduction; either nonzero block excludes S211, while character 0 must reduce to the displayed constant.
+The cubic action `(s,t)->(zeta*s,zeta*t)`, `zeta^3=1`, is compatible with the literal source geometry. On its invariant source locus, formal-root uniqueness gives `h(zeta*s,zeta*t)=zeta^2 h(s,t)`, hence `D36(zeta*s)=zeta D36(s)` and `N211=m211*D36` is character zero. Therefore `N211=Ntilde(z)` after denominator clearance and the full S211 Hermite condition reduces exactly to
+
+```text
+Ntilde(z) == C0  (mod z^2*(1+z)^2),
+C0=K/(3*gamma^3).
+```
+
+The known double-root principal part
+
+```text
+PP(D36)=C0*(s^-5-2*s^-2)
+```
+
+already supplies `Ntilde(0)=C0` and `Ntilde'(0)=0`. The symmetry-preserving endpoint is thus only the simple-orbit pair
+
+```text
+Ntilde(-1)=C0,
+Ntilde'(-1)=0.
+```
+
+The orbit `z=-1` is `w=0` together with the two simple roots of `q2`. Moreover the exact rational endpoint correction is `-rho=C0/m211`, so the inhomogeneous Keller row itself preserves the cubic character. Finally the literal control
+
+```text
+H=x*r(w)+delta*x*y*(w-1)*q2(w),
+P=H^3, Q=H^5
+```
+
+has degrees `(75,125)`, lies on the cubic-symmetric source locus and has `J=0`. Hence nontrivial cubic characters are useful off symmetry but cannot be a universal S211 closer. See packet 22 and `check_f2_s211_cubic_symmetry_core.py`.
+
+## Reusable common-prefix endpoint theorem
+
+For a general toric common-prefix chart `w=x*t^d`, normalized leading powers `p0=lambda*c^r`, `q0=mu*c^s`, and the same single-formal-root zero-row absorption, the first nonzero Keller row is always
+
+```text
+d*c*A'+c'*A=K, K!=0,
+N=1+d*(r+s-1).
+```
+
+At a root of multiplicity `e`, the leading multiplier is `d-(d-1)e`. The only integral resonance with `d,e>=2` is `(d,e)=(2,2)`. There, writing `c=u^2*v(u)^2` gives
+
+```text
+(u*v*A)'=K/(2*u*v),
+```
+
+whose right side has a nonzero Laurent residue, impossible for a Laurent derivative. Thus a genuine common-prefix `d=2` double-root cell is excluded. This is AUTHOR-PROOF and reusable, but is **not** attached to the RNS fallback until its literal chart is proved to satisfy the hypotheses. See packet 23 and `check_universal_endpoint_ode_d2.py`.
+
+## Exact next work
+
+**S211 primary now bifurcates.**
+
+1. **Off the cubic-symmetric locus:** construct `N211=m211*D36` from the literal `a=1` source data, test denominator clearance, and project to exponent classes modulo three. Any nonzero character-1 or character-2 remainder excludes that cell.
+2. **On the cubic-symmetric core:** do not recompute the full degree-11 quotient. Compute the two remaining simple-orbit scalars `Ntilde(-1)-C0` and `Ntilde'(-1)` from the literal source equations. Start at the `w=0` axis band, which represents the entire `C=0` orbit under symmetry. If the two scalars are forced and mismatch, S211 is excluded. If surviving approximate-root defects interpolate both, construct an exact native control and retire the endpoint-Hermite mechanism for S211 rather than descending blindly.
+3. Preserve the already-proved Q-side one-jet elimination. An exact endpoint match is only a row-system survivor, not a Keller pair.
 
 **S22 secondary.** In the golden quotient `a^2-3ab+b^2=0`, construct `m22*D36` for `m22=w^2*(w-a)^5*(w-b)^5` and test the prescribed affine remainder
 
@@ -97,12 +149,12 @@ The quotient preserves exponent classes modulo three. Construct `N211=m211*D36` 
 rem(m22*D36,m22)=K*((a+b)w-3ab)/(3*gamma^3*a^2*b^2).
 ```
 
-Use Q-jet elimination rather than late interpolation freedoms, preserve contact/non-contact separation, and reconstruct any exact match in literal native bands before a global consumer. Only after both passports are excluded may F2 be declared impossible; even then the result is conditional on the imported fixed-degree reduction and does not settle unrestricted JC2.
+Only after both passports are excluded may F2 be declared impossible; even then the result is conditional on the imported fixed-degree reduction and does not settle unrestricted JC2.
 
 ## Boundaries, branches, and fallback
 
-Fresh September-2026 literature still leaves the plane Jacobian problem open; public `(75,125)` carrier calculations are consistency signals only. All R22 worker tips, the R16 checkpoint-21 referee, and the Astra split-monodromy provenance are now integrated into `main`; their refs are being removed after this gate. This is an integration record, not mathematical evidence.
+Fresh September-2026 literature still leaves the plane Jacobian problem open; public `(75,125)` carrier calculations are consistency signals only. The remaining R22 worker tips and R16 referee branch are provenance ancestors behind `main`; no merge is justified. There are no current open issues or pull requests. This is an integration record, not mathematical evidence.
 
-If F2 reaches a proved structural dead end, the standing `(2,3)` fallback is `g=42`, packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`; the `mu=116` infinity packet is `(116,1,117,118)`. Keep the common-power, Kummer, identity/shear, node, finite-flat, and abstract-monodromy controls alive. Reconstruct every exact survivor; row-system witnesses are not Keller counterexamples.
+If F2 reaches a proved structural dead end, the standing `(2,3)` fallback is `g=42`, packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`; the `mu=116` infinity packet is `(116,1,117,118)`. Before resuming broad fallback search, explicitly test whether any literal surviving RNS chart satisfies the packet-23 `d=2` common-prefix double-root hypotheses; only an exact crosswalk may consume that theorem. Keep the common-power, Kummer, identity/shear, node, finite-flat, and abstract-monodromy controls alive. Reconstruct every exact survivor; row-system witnesses are not Keller counterexamples.
 
 Stop only for a full polynomial inverse or a genuine polynomial Keller counterexample with rigorous noninvertibility.
