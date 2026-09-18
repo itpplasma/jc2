@@ -8,6 +8,8 @@ Terminal success means a polynomial inverse with all four identities of `docs/ta
 
 The canonical graph is `docs/proof-graph.yaml`. Every other graph file is history.
 
+Unreviewed AUTHOR-PROOF nodes in `docs/proof-graph.yaml`: 106 (`review: pending`; `python3 scripts/drift_check.py` prints and enforces the count).
+
 ## Hard core, unchanged
 
 After the reviewed U5/C0 reduction a hypothetical survivor has

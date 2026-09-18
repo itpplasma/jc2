@@ -28,6 +28,17 @@ CANONICAL = [
     "docs/proof-graph.yaml",
 ]
 PLAN_MAX_LINES = 230
+# A node above OPEN must name the record of a review by someone other than its
+# author. These statuses need a tracked path; "pending" is not enough for them.
+REVIEW_PATH_REQUIRED = {
+    "INDEPENDENT-PASS",
+    "PROVED HERE",
+    "CONDITIONAL-REVIEWED-CANDIDATE",
+    "AUTHOR-PROOF-CHAT-RECOVERY",
+}
+# Every AUTHOR-PROOF* status needs the field too, but may carry the literal
+# "pending" until a reviewer looks at it; the count is reported in PLAN.md.
+REVIEW_PENDING_OK_PREFIX = "AUTHOR-PROOF"
 PLAN_MAX_STATUS_LINES = 4
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'`\],;)]+")
 
@@ -110,6 +121,44 @@ def check_graph(problems: list[str]) -> None:
         )
 
 
+def check_review_field(problems: list[str], summary: list[str]) -> None:
+    """Every claim above OPEN names its review record, or is counted as unreviewed."""
+    graph = yaml.safe_load((REPO / "docs" / "proof-graph.yaml").read_text(encoding="utf-8"))
+    tracked = tracked_files()
+    unreviewed = 0
+    for n in graph.get("nodes", []):
+        status = n.get("status", "")
+        needs_path = status in REVIEW_PATH_REQUIRED
+        pending_ok = status.startswith(REVIEW_PENDING_OK_PREFIX) and not needs_path
+        if not (needs_path or pending_ok):
+            continue
+        review = n.get("review")
+        if review is None:
+            fail(
+                problems,
+                f"node {n['id']} has status {status} but no review: field "
+                "(a node above OPEN names the record of a review by someone other "
+                "than its author; AUTHOR-PROOF may say 'pending')",
+            )
+            unreviewed += 1
+            continue
+        review = str(review).strip()
+        if review == "pending":
+            if needs_path:
+                fail(
+                    problems,
+                    f"node {n['id']} has status {status}, which may not be 'pending': "
+                    "give the tracked path of the review record",
+                )
+            unreviewed += 1
+            continue
+        if not (REPO / review).is_file():
+            fail(problems, f"node {n['id']} has review: {review}, which is not a file")
+        elif tracked and review not in tracked:
+            fail(problems, f"node {n['id']} has review: {review}, which is UNTRACKED")
+    summary.append(f"unreviewed AUTHOR-PROOF nodes: {unreviewed}")
+
+
 def check_citations(problems: list[str]) -> None:
     """Every DOI used in the live docs must appear in the verified bibliography."""
     bib = (REPO / "docs" / "literature.md").read_text(encoding="utf-8")
@@ -135,12 +184,16 @@ def check_agents_pointers(problems: list[str]) -> None:
 
 def main() -> int:
     problems: list[str] = []
+    summary: list[str] = []
     check_canonical(problems)
     check_no_parallel_dashboard(problems)
     check_plan_is_not_a_diary(problems)
     check_graph(problems)
+    check_review_field(problems, summary)
     check_citations(problems)
     check_agents_pointers(problems)
+    for line in summary:
+        print(line)
     if problems:
         print("DRIFT CHECK FAILED")
         for p in problems:
