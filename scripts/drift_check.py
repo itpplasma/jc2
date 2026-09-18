@@ -49,16 +49,16 @@ ACTIVE_STYLE_FILES = [
     "research/AGENTS.md",
 ]
 DEPRECATED_ACTIVE_PATTERNS = (
-    (re.compile(r"\\bterminal\\b", re.IGNORECASE), "full-scope/reduced/final, as appropriate"),
-    (re.compile(r"\\bhostile\\b", re.IGNORECASE), "stress-test/independent robustness"),
-    (re.compile(r"\\bfalsifier\\b", re.IGNORECASE), "failure criterion"),
-    (re.compile(r"\\bblacklist\\b", re.IGNORECASE), "record as retired/invalid"),
-    (re.compile(r"\\battack\\b", re.IGNORECASE), "approach/analyze/investigate"),
-    (re.compile(r"\\bexploit\\b", re.IGNORECASE), "use/apply"),
-    (re.compile(r"\\bleakage\\b", re.IGNORECASE), "residual class/cokernel class"),
-    (re.compile(r"\\bworker\\b", re.IGNORECASE), "research agent"),
-    (re.compile(r"\\bcontroller\\b", re.IGNORECASE), "coordinator"),
-    (re.compile(r"\\boracle\\b", re.IGNORECASE), "reference checker/independent verifier"),
+    (re.compile(r"\bterminal\b", re.IGNORECASE), "full-scope/reduced/final, as appropriate"),
+    (re.compile(r"\bhostile\b", re.IGNORECASE), "stress-test/independent robustness"),
+    (re.compile(r"\bfalsifier\b", re.IGNORECASE), "failure criterion"),
+    (re.compile(r"\bblacklist\b", re.IGNORECASE), "record as retired/invalid"),
+    (re.compile(r"\battack\b", re.IGNORECASE), "approach/analyze/investigate"),
+    (re.compile(r"\bexploit\b", re.IGNORECASE), "use/apply"),
+    (re.compile(r"\bleakage\b", re.IGNORECASE), "residual class/cokernel class"),
+    (re.compile(r"\bworker\b", re.IGNORECASE), "research agent"),
+    (re.compile(r"\bcontroller\b", re.IGNORECASE), "coordinator"),
+    (re.compile(r"\boracle\b", re.IGNORECASE), "reference checker/independent verifier"),
 )
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'`\],;)]+")
 
