@@ -109,15 +109,21 @@ def check_no_parallel_dashboard(problems: list[str]) -> None:
             # entry points cannot drift apart; it is not a second dashboard.
             continue
         fail(problems, f"parallel top-level document: {p.name} (dashboards live in PLAN.md)")
-    for pat in ("STATUS.md", "DASHBOARD.md", "PLAN2.md", "plan.md"):
-        for p in REPO.rglob(pat):
-            # rglob is case-insensitive on macOS and Windows, where "plan.md"
-            # also matches the canonical PLAN.md. Compare the real name.
-            if p.name != pat:
-                continue
-            if {"history", ".git", "research", "external"} & set(p.parts):
-                continue
-            fail(problems, f"parallel status file: {p.relative_to(REPO)}")
+    # Walk real directory entries. Path.rglob is case-insensitive on macOS and
+    # Windows AND yields the pattern's spelling, so "plan.md" there silently
+    # matches the canonical PLAN.md; os.walk reports the name as stored.
+    banned = {"STATUS.md", "DASHBOARD.md", "PLAN2.md", "plan.md"}
+    skip = {"history", ".git", "research", "external"}
+    for root, dirs, files in os.walk(REPO):
+        rel = Path(root).relative_to(REPO)
+        if skip & set(rel.parts):
+            dirs[:] = []
+            continue
+        dirs[:] = [d for d in dirs if d not in skip]
+        for name in files:
+            if name in banned:
+                fail(problems,
+                     f"parallel status file: {(rel / name).as_posix()}")
 
 
 def check_plan_is_not_a_diary(problems: list[str]) -> None:
