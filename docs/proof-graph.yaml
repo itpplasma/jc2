@@ -1264,6 +1264,19 @@ nodes:
   success_condition: A uniform missing-incoming-mode or g-adic propagation theorem excluding every nonzero leakage class, or a strict legal descent obtained from the same mechanism.
   falsification_condition: An explicit arbitrarily extendable literal native leakage family surviving the full row hierarchy without producing the derivative/cokernel obstruction.
 
+- id: R24_RESONANCE_TOTAL_DEFECT_CORRECTION
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on: [R24_TERMINAL_SELF_INTERACTION_RESONANCE]
+  statement: "Packet 05's one-step formula computes the CHANGE in the next terminal cokernel class. With E_j=D_j-D_j^(Keller), after a row-n repair of R=E_(n-1), the actual next obstruction at a simple leaking root is Theta_n(omega)=E_n(omega)+h(omega)*((R/g)'(omega))/n."
+  result: "The unconditional nonzero-increment trap is refuted by a literal native (2,3;2,5) control with old next residual -2 and forced change +2, so Theta_4=0. The packet-04 row-11 application survives because its old next residual is zero."
+  boundary: "This repairs the universal consumer only. It does not exclude leakage, alter the independent fixed-rectangle row-11 theorem, or prove JC2."
+  files:
+  - research/r24-common-prefix/06-resonance-total-class-correction.md
+  - research/r24-common-prefix/check_resonance_total_class.py
+
 - id: R24_FIRST_LEAKAGE_DIVISIBILITY
   status: OPEN
   imported_from: docs/history/proof-graph-r24.yaml
@@ -2573,6 +2586,10 @@ candidate_bypass_edges:
   to: ARBITRARY_DEGREE_LAST_ROW
 
 blocked_inferences:
+- id: nonzero_resonance_increment_is_total_obstruction
+  status: REFUTED
+  reason: "Packet 05 computes a difference delta E_n, not the total next residual. A literal native control has E_4=-2 before repair and delta E_4=+2, hence total Theta_4=0. Only the total class can obstruct."
+  imported_from: research/r24-common-prefix/06-resonance-total-class-correction.md
 - id: total_degree_domination_identifies_the_top_dadic_channel
   status: REFUTED
   reason: Carry. Reduction modulo D moves unreduced terms into higher channels, so comparing total degrees of the unreduced terms says nothing about which term occupies the top channel. Witness in R19_DADIC_CARRY_FALSIFIER.
