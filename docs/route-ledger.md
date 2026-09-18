@@ -799,3 +799,44 @@ The translated sixfold strata `A0=(u-alpha)^6`, `alpha!=0`, remain open.
 The next intended repair is a direct local repeated-root polar bound in the
 original packet-13 coordinates, which would cover all root locations and all
 multiplicity partitions without using translation covariance.
+
+
+## R27 full translated [5,1] exclusion — 18 September 2026
+
+The complete translated `[5,1]` opposite-face partition is now closed in the
+normalized smallest simple `q=3, ell=0` source cell.
+
+The local R29 reduction at the actual multiplicity-five root first forces a
+double zero of the quadratic source band. The `B0=0` branch has local polar
+intersection at most `12`. In the sole remaining high-contact branch, exact
+blowup/scaling reduces the problem to one Hensel branch
+
+```text
+h(T,W_*(T))=0, W_*(0)=-1,
+I=8+ord_T k(T,W_*(T)),
+B*D*(A-1)!=0.
+```
+
+A submersion would need contact order `16`. In fact the first five primitive
+contact equations `E2,...,E6` already satisfy the exact characteristic-zero
+certificate
+
+```text
+(B*D*(A-1))^3 in (E2,E3,E4,E5,E6) subset Q[A,B,D,Y].
+```
+
+Thus the legal Hensel branch is empty. The independent R29 elimination reaches
+the same conclusion by splitting the high-contact variety and proving
+`nu<=6`.
+
+Consequently the two largest degree-six repeated partitions are both closed:
+
+```text
+[6]   closed,
+[5,1] closed.
+```
+
+**Current continuation:** derive one multiplicity-four local polar/Hensel
+theorem and consume it simultaneously on `[4,2]` and `[4,1,1]`. The
+opposite-infinity strict contributions over all repeated roots must still sum
+to exactly `24`.
