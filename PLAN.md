@@ -6,19 +6,19 @@
 
 Terminal success means a polynomial inverse with all four identities, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `QUOTED-CHECKED`, `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`, `AUTHOR-PROOF`, `CONDITIONAL`, and `OPEN` distinct. Fixed-degree exclusions are not unrestricted JC2.
 
-The primary R26 endpoint graph is `docs/proof-graph-r26-endpoint-cubic.yaml`; its parent and older graphs are provenance, not evidence promotion. The full R26 detail snapshot is in `docs/route-ledger.md`.
+The live graph is `docs/proof-graph-r26-endpoint-cubic.yaml`. Older graphs and `docs/route-ledger.md` preserve provenance and falsifiers.
 
-## Conditional degree reset
+## Literature / degree boundary
 
-The published GGHV complete-chain/census work leaves `(72,108)` (up to reversal) as the only degree pair below maximum degree `125`; Proposition 4.3 reduces its surviving row to two Laurent/Newton systems. Public 2026 certificate projects exclude both transcribed systems, but the degree conclusion remains conditional on GGHV exhaustiveness.
+The published GGHV complete-chain/census work leaves `(72,108)` (up to reversal) as the only degree pair below maximum degree `125`, and Proposition 4.3 reduces that row to two Laurent/Newton systems. Public 2026 exact-certificate work excludes those two transcribed systems, with independent replay/adjudication in a second project. When this repository uses that result to move the degree boundary, the conclusion remains conditional on the correctness/exhaustiveness of the imported GGHV reduction.
 
 ```text
-GGHV reduction / Prop. 4.3             QUOTED-CHECKED external input
-both transcribed systems impossible    EXTERNAL-EXACT-INDEPENDENTLY-AUDITED
-(72,108) impossible                    CONDITIONAL on GGHV exhaustiveness
+GGHV reduction / Proposition 4.3          QUOTED-CHECKED external input
+transcribed (72,108) systems impossible   EXTERNAL-EXACT-INDEPENDENTLY-AUDITED
+(72,108) degree pair impossible           CONDITIONAL on GGHV exhaustiveness
 ```
 
-Conditional on those interfaces, the first fixed-degree frontier is `(75,125)` Family F2, ratio `(3,5)`; this remains only a fixed-degree route inside unrestricted JC2.
+Conditional on those interfaces, the first fixed-degree frontier is `(75,125)` Family F2, ratio `(3,5)`. Public `(75,125)` carrier work reports exact root-jet obstructions but surviving positive-dimensional deeper-contact strata; it is a consistency/cross-check source, not a proof consumed here.
 
 ## Live F2 system
 
@@ -27,134 +27,192 @@ Use
 ```text
 w=x y^5, t=y, x=w t^-5,
 p=t^15 P, q=t^25 Q,
-E_k=sum_{i+j=k}[(i-15)p_i q_j'+(25-j)p_i' q_j],
+E_k=sum_(i+j=k)[(i-15)p_i q_j'+(25-j)p_i' q_j],
 E_k=0 for k<36, E_36=-kappa.
 ```
 
-The first edge is `R0=x r(w)`, `deg r=4`, `r(0)!=0`, with `p0=lambda_P (w r)^3` and `q0=lambda_Q (w r)^5`. The corrected K1–K7/K6 chain gives robust double roots, `P14=r^2 h`, `deg h<=3`, `P13=r s`, `deg s<=7`, and only root partitions `[2,2]` or `[2,1,1]`. At AUTHOR-PROOF scope, the Q17/Q16 packet gives `r|W`, `r|hU`, `r|U^2`.
-
-## Zero rows and first nonzero row
-
-All `deg a>0` classes are excluded by the Q15 U-simple pole; only `a=1` survives. The Q15/Q13/Q12 chain gives `U=r u`, `W=r v`, `r|E`, `sigma|F10`, and `sigma*b|F10` at non-contact double roots, with `F10=243 lambda_P^4 P10+w h z1` and `b=d/gcd(d,h)`. The Q13 non-contact residual is the exact cusp `Y^2+C^3=0`; Q12 is compatible. The common-power control `P=H^3,Q=H^5` has zero Jacobian, so blind zero-row descent is not a universal closer.
-
-Key packets: `research/r26-degree125-frontier/12-f2-a1-q12-after-q13.md` and `14-f2-degapos-q15-pole.md`.
-
-The live producer is `E_36=-kappa`. Note 15 rewrites the numerator through `L=log(q^3/p^5)` and confines a first zero-row ratio defect to depths `5,10,15,20,25,30,35`; the constant `E36(0)` is only the affine Jacobian, so the nonconstant endpoint is the target.
-
-## Deflation and Q-side elimination
-
-At every root of the squarefree double-root divisor `d`, `p_i=p_i'=0` for `0<=i<3` and `q_j=q_j'=0` for `0<=j<5`. For shifted tails `pbar=sum_a p_(a+3)t^a`, `qbar=sum_b q_(b+5)t^b`,
+The first edge is `R0=x r(w)`, `deg r=4`, `r(0)!=0`, with
 
 ```text
-E_(k+8) == Ebar_k (mod d),
-Ebar_k == 0 (mod d), k!=28,
-Ebar_28 == -kappa (mod d).
+p0=lambda_P (w r)^3,
+q0=lambda_Q (w r)^5.
 ```
 
-The deflated leading Hermite jet is again `(3,5)` common-power. At a non-contact double root `chi=w h/(3 lambda_P)` is a unit and `D28(ell)=4 chi ell'+28 chi' ell`; the homogeneous operator has no local non-contact pole obstruction. For `5<=j<=33`, the Q-jet entering `E36` is fixed by earlier Hermite coefficients; at the resonance `j=25` the free value cancels and the derivative is fixed. There is no late Q-side value/one-jet pivot. See packets 16–18 in `research/r26-degree125-frontier/`.
+The corrected K1–K7/K6 chain gives robust double roots, `P14=r^2 h`, `deg h<=3`, `P13=r s`, `deg s<=7`, and only root partitions `[2,2]` or `[2,1,1]`. The Q17/Q16 packet gives `r|W`, `r|hU`, `r|U^2` at AUTHOR-PROOF scope. The Q15/Q13/Q12 chain removes all `deg a>0` classes; only `a=1` survives. Its non-contact Q13 residual is the exact cusp `Y^2+C^3=0`, while Q12 is compatible. Blind zero-row descent is therefore retired as a universal closer.
 
-## Dependent normal form and passports
+## Dependent normal form and first nonzero endpoint
 
-In `C(w)[[t]]`, let `h=(p/lambda_P)^(1/3)`, `h(0,w)=c=w r`, and absorb every zero row through depth 35 by
+In `C(w)[[t]]`, let
+
+```text
+h=(p/lambda_P)^(1/3),
+h(0,w)=c=w r.
+```
+
+All zero rows through depth 35 are absorbed by
 
 ```text
 q_dep=sum_(k=0)^7 beta_k t^(5k) h^(5-k),
 q-q_dep=t^36 rho+O(t^37).
 ```
 
-With `A=c^2 rho` and `K=kappa/(3 lambda_P)`, the first nonzero endpoint is
+With `A=c^2 rho` and `K=kappa/(3 lambda_P)`, the first nonzero row is exactly
 
 ```text
-5 c A'+c' A=K, K!=0.
+5 c A'+c'A=K, K!=0.
 ```
 
-The `[2,2]` passport has `r=gamma(w-a)^2(w-b)^2` and condition `a^2-3ab+b^2=0`; the `[2,1,1]` passport has `r=gamma(w-a)^2(w-b)(w-d)` and conditions `b+d=3a`, `bd=3a^2`. Both admit exact rational endpoint solutions, so they are finite reductions rather than contradictions. Details and checker: `research/r26-degree125-frontier/18-f2-endpoint-dependent-normal-form.md` and `check_f2_endpoint_dependent_normal_form.py`.
-
-The Hermite endpoint writes `D36=[t^36]q_dep`, `q36=D36+A/c^2`, and requires
+Rational solvability leaves only two quartic passports:
 
 ```text
-Delta*c^2*D36+B in Delta*c^2*C[w].
+S22:  r=gamma(w-a)^2(w-b)^2,
+      a^2-3ab+b^2=0;
+
+S211: r=gamma(w-a)^2(w-b)(w-d),
+      b+d=3a, bd=3a^2.
 ```
 
-The infinity-degree lemma gives `deg_inf D36<=19`; after finite-pole cancellation the complete depth-36 native band has `deg q36<=19`. See packets 20–21 and `check_f2_s211_cubic_hermite.py`.
+Both admit rational endpoint solutions, so this is a finite reduction, not a contradiction. Packet 18 and its checker are the source.
 
-## S211 symmetry split
-
-Scale the unique double root to `w=1`, put `s=w-1`, `z=s^3`, and set `C=1+z`. Then
+Literal endpoint polynomiality is the Hermite problem for
 
 ```text
+D36=[t^36]q_dep,
+q36=D36+rho.
+```
+
+The infinity-degree theorem gives `deg_inf D36<=19`; after all finite poles cancel, the complete literal depth-36 Q-band bound is automatic.
+
+## S211 cubic split
+
+Scale the unique double root to `w=1`, put
+
+```text
+s=w-1,
+z=s^3,
+C=1+z,
 q2=w^2-3w+3,
-w*q2=1+s^3=C,
-c=gamma*s^2*C,
-m211=s^5*C^2.
+c=gamma s^2 C,
+m211=s^5 C^2.
 ```
 
-The cubic action `(s,t)->(zeta*s,zeta*t)`, `zeta^3=1`, is compatible with the literal source geometry. On its invariant source locus, formal-root uniqueness gives `h(zeta*s,zeta*t)=zeta^2 h(s,t)`, hence `D36(zeta*s)=zeta D36(s)` and `N211=m211*D36` is character zero. Therefore `N211=Ntilde(z)` after denominator clearance and the full S211 Hermite condition reduces exactly to
+On the cubic-symmetric source locus `(s,t)->(zeta s,zeta t)`, formal-root uniqueness gives `h(zeta s,zeta t)=zeta^2 h(s,t)`, hence `D36(zeta s)=zeta D36(s)` and `N211=m211 D36` is invariant. Writing `N211=Ntilde(z)` and
 
 ```text
-Ntilde(z) == C0  (mod z^2*(1+z)^2),
-C0=K/(3*gamma^3).
+C0=K/(3 gamma^3),
 ```
 
-The known double-root principal part
+the complete S211 Hermite condition is
 
 ```text
-PP(D36)=C0*(s^-5-2*s^-2)
+Ntilde(z)=C0 mod z^2(1+z)^2.
 ```
 
-already supplies `Ntilde(0)=C0` and `Ntilde'(0)=0`. The symmetry-preserving endpoint is thus only the simple-orbit pair
+The known double-root principal part already gives the `z=0` value/derivative. Therefore the symmetry-preserving core has only two remaining conditions:
 
 ```text
 Ntilde(-1)=C0,
 Ntilde'(-1)=0.
 ```
 
-The orbit `z=-1` is `w=0` together with the two simple roots of `q2`. Moreover the exact rational endpoint correction is `-rho=C0/m211`, so the inhomogeneous Keller row itself preserves the cubic character. Finally the literal control
+The orbit `z=-1` consists of `w=0` and the two simple roots of `q2`. Off the cubic-symmetric locus the two nontrivial exponent classes modulo three remain legitimate obstruction channels. Packet 22 is the source.
+
+## New simple-root dependency reduction
+
+At the native representative `w=0`, literal P-support gives
 
 ```text
-H=x*r(w)+delta*x*y*(w-1)*q2(w),
-P=H^3, Q=H^5
+ord_0 p_n >= max(0,3-floor(n/5)).
 ```
 
-has degrees `(75,125)`, lies on the cubic-symmetric source locus and has `J=0`. Hence nontrivial cubic characters are useful off symmetry but cannot be a universal S211 closer. See packet 22 and `check_f2_s211_cubic_symmetry_core.py`.
-
-## Reusable common-prefix endpoint theorem
-
-For a general toric common-prefix chart `w=x*t^d`, normalized leading powers `p0=lambda*c^r`, `q0=mu*c^s`, and the same single-formal-root zero-row absorption, the first nonzero Keller row is always
+The formal cube root satisfies
 
 ```text
-d*c*A'+c'*A=K, K!=0,
-N=1+d*(r+s-1).
+ord_0 h_n >= 1-floor(n/5),
+ord_0 [t^N]h^m >= m-floor(N/5)
 ```
 
-At a root of multiplicity `e`, the leading multiplier is `d-(d-1)e`. The only integral resonance with `d,e>=2` is `(d,e)=(2,2)`. There, writing `c=u^2*v(u)^2` gives
+for every integer `m`, including the negative powers in `q_dep`. Consequently
 
 ```text
-(u*v*A)'=K/(2*u*v),
+ord_0 D36 >= -2,
 ```
 
-whose right side has a nonzero Laurent residue, impossible for a Laurent derivative. Thus a genuine common-prefix `d=2` double-root cell is excluded. This is AUTHOR-PROOF and reusable, but is **not** attached to the RNS fallback until its literal chart is proved to satisfy the hypotheses. See packet 23 and `check_universal_endpoint_ode_d2.py`.
+exactly matching the endpoint double pole.
 
-## Exact next work
-
-**S211 primary now bifurcates.**
-
-1. **Off the cubic-symmetric locus:** construct `N211=m211*D36` from the literal `a=1` source data, test denominator clearance, and project to exponent classes modulo three. Any nonzero character-1 or character-2 remainder excludes that cell.
-2. **On the cubic-symmetric core:** do not recompute the full degree-11 quotient. Compute the two remaining simple-orbit scalars `Ntilde(-1)-C0` and `Ntilde'(-1)` from the literal source equations. Start at the `w=0` axis band, which represents the entire `C=0` orbit under symmetry. If the two scalars are forced and mismatch, S211 is excluded. If surviving approximate-root defects interpolate both, construct an exact native control and retire the endpoint-Hermite mechanism for S211 rather than descending blindly.
-3. Preserve the already-proved Q-side one-jet elimination. An exact endpoint match is only a row-system survivor, not a Keller pair.
-
-**S22 secondary.** In the golden quotient `a^2-3ab+b^2=0`, construct `m22*D36` for `m22=w^2*(w-a)^5*(w-b)^5` and test the prescribed affine remainder
+More importantly, at fixed resonance constants `beta_k`, direct variation of any P-band `p_n` with `22<=n<=36` changes `D36` only by a regular germ at `w=0`. Thus those fifteen late P-bands cannot directly tune either simple-orbit endpoint scalar. Their only possible indirect influence is through the two high resonance constants
 
 ```text
-rem(m22*D36,m22)=K*((a+b)w-3ab)/(3*gamma^3*a^2*b^2).
+beta_6  (depth 30),
+beta_7  (depth 35).
 ```
 
-Only after both passports are excluded may F2 be declared impossible; even then the result is conditional on the imported fixed-degree reduction and does not settle unrestricted JC2.
+`beta_5 t^25 h^0` contributes nothing to `D36`. The two surviving high channels are explicitly
 
-## Boundaries, branches, and fallback
+```text
+beta_6 [t^6]h^-1,
+beta_7 [t^1]h^-2,
+[t^1]h^-2=-2h_1/c^3,
+PP([t^6]h^-1)=PP(-h_6/c^2+2h_1h_5/c^3).
+```
 
-Fresh September-2026 literature still leaves the plane Jacobian problem open; public `(75,125)` carrier calculations are consistency signals only. The remaining R22 worker tips and R16 referee branch are provenance ancestors behind `main`; no merge is justified. There are no current open issues or pull requests. This is an integration record, not mathematical evidence.
+This is packet 25. It is a dependency theorem, not an S211 exclusion.
 
-If F2 reaches a proved structural dead end, the standing `(2,3)` fallback is `g=42`, packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`; the `mu=116` infinity packet is `(116,1,117,118)`. Before resuming broad fallback search, explicitly test whether any literal surviving RNS chart satisfies the packet-23 `d=2` common-prefix double-root hypotheses; only an exact crosswalk may consume that theorem. Keep the common-power, Kummer, identity/shear, node, finite-flat, and abstract-monodromy controls alive. Reconstruct every exact survivor; row-system witnesses are not Keller counterexamples.
+## Primary next calculation
+
+**S211 symmetry-preserving core:** eliminate the two high resonance constants before doing any larger endpoint expansion.
+
+1. Work at `w=0`, which represents the full simple-root orbit under cubic symmetry.
+2. Use the depth-30 polynomiality equation to eliminate `beta_6`.
+3. Use the depth-35 polynomiality equation to eliminate `beta_7`.
+4. Form only the `w^-2,w^-1` principal part of `D36`; direct `p_22,...,p_36` dependence is already known to be regular at fixed `beta`.
+5. Compare the resulting two exact scalars with `Ntilde(-1)=C0`, `Ntilde'(-1)=0`.
+6. A mismatch excludes the cubic-symmetric S211 core. An identity proves this endpoint-Hermite producer compatible on the core and forces a pivot rather than another blind descent.
+
+**S211 symmetry-breaking cells:** construct `N211=m211 D36`, clear denominators, and project to the two nontrivial cubic characters. Any nonzero character remainder excludes that cell.
+
+**S22 secondary:** in the golden quotient `a^2-3ab+b^2=0`, construct `m22 D36` and compare the prescribed affine remainder at both double roots simultaneously.
+
+Only after both passports are excluded may Family F2 be declared impossible, and even then the result is only a fixed-degree exclusion conditional on imported degree-reduction interfaces.
+
+## Common-prefix endpoint theorem and RNS audit
+
+Packet 23 proves that a standard common-prefix chart `w=x t^d`, with normalized leading powers `c^r,c^s` and one-formal-root zero-row absorption, has endpoint
+
+```text
+d c A'+c'A=K.
+```
+
+The only integral repeated-root resonance is `(d,e)=(2,2)`, where a nonzero Laurent residue makes the cell impossible.
+
+A fresh literal crosswalk shows that this **cannot** be imported into the standing primitive `(1,2)` RNS fallback merely because its monomial invariant contains a square. In the RNS chart
+
+```text
+x=t z,
+y=t^-2 z^-1,
+delta=2v-u,
+```
+
+the monomial coordinates `tau=x,w=x^2y=z` give leading common root `c=w^delta C(w)` and endpoint
+
+```text
+delta c A'+(delta-1)c'A=-K.
+```
+
+The genuine RNS resonance is `e=delta`. On the maximal R23 face every nonzero root satisfies
+
+```text
+e<=floor(u/2)<delta,
+```
+
+so the packet-23 `d=2` shortcut is **closed-inapplicable** for the standing RNS normalization. Packet 24 and its exact checker record the crosswalk. Do not spend fallback effort on that false identification.
+
+## Branch / integration state
+
+All former R22 worker refs and the old R16 referee checkpoint have been integrated or removed. A fresh branch listing shows only `main`; there is no active mathematical branch delta to merge. Recent work therefore remains direct-main by design.
+
+## Fallback
+
+If F2 reaches a proved structural dead end, the standing `(2,3)` fallback is the `g=42` packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`, with the `mu=116` infinity packet `(116,1,117,118)`. Re-enter it only through a literal same-map producer; target-only geometry, abstract monodromy, local finite-flat counting, first conductor scalars, and the packet-23 `d=2` shortcut are already closed or shown insufficient.
 
 Stop only for a full polynomial inverse or a genuine polynomial Keller counterexample with rigorous noninvertibility.
