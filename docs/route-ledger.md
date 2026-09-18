@@ -649,3 +649,99 @@ ramification jet `(e,ell)`, starting from sharp controls `(1,0)` and
 `(2,1)`. The universal consumer must use the corrected total class
 `Theta`, not the old increment-only trap. The immersed `g=1` endpoint is
 a separate remaining branch.
+
+
+## R27 q=3 submersion pivot and R28 P-only time filters — 18 September 2026
+
+This entry supersedes the earlier "uniform native q=3 chain" continuation in
+this ledger where noted.
+
+### Deep leakage jets closed
+
+Packet `08-deep-leakage-jet-exclusion.md` proves that for
+`P0=W^(e+1)+W^ell t^m`, every first leakage jet with `ell>=2` is impossible:
+after legal weighted target shears the endpoint primitive equation has a pure
+`t` right-hand side, while the Hamiltonian image is divisible by
+`W^(ell-1)`. Thus the local leakage templates are exhaustively
+`ell=0` and `ell=1`.
+
+### Arbitrary-depth q=3 shadows kill bounded-depth closure
+
+Packet 09 constructs one fixed `q=3, ell=0` source with literal mates in
+growing rectangles shadowing the terminal Keller equations to arbitrarily large
+depth, at infinitely many coprime mate exponents. The source is not Keller: its
+critical algebra is explicit and nonzero. Therefore a contradiction at depth
+bounded only by the fixed source/local terminal leakage data cannot be uniform
+in mate degree. The primary R27 consumer is hence the global P-only submersion
+condition, not another bounded terminal staircase.
+
+### Submersion-coupled q=3 progress
+
+Packets 11-12 prove:
+
+- every separable/rank-one first transverse q=3 band has an affine critical
+  point;
+- in the smallest source exponent `r=2`, the exclusion covers the complete
+  first band `Phi(H,z)=A+B H+C z`.
+
+Packet 13 then keeps **all** native source bands in the complete normalized
+smallest cell `(u,v;r)=(2,3;2)`. Its projective gradient-polar budget is:
+
+```text
+I_[0:1:0] = 27                  (q=3 infinity point),
+I_[1:0:0] = 30                  if the opposite degree-six face A0 is squarefree.
+```
+
+Both gradient polars have degree nine. If they share a component, submersion
+already fails; otherwise Bezout leaves affine critical length
+
+```text
+81-27-30=24.
+```
+
+Hence every critical-point-free source in this complete normalized smallest
+q=3 cell must lie on
+
+```text
+Disc(A0)=0.
+```
+
+**Current R27 consumer:** stratify the repeated-root locus of `A0` and compute
+the extra opposite-infinity polar intersection. A critical-free source must
+supply the missing 24 intersection units at infinity. If such a source exists,
+send it immediately to the R28 P-only time filters.
+
+### R28 exact two-stage mate obstruction
+
+R28 packets 01-04 bank:
+
+1. all finite complete variational systems of an assumed Keller pair have an
+   invertible polynomial horizontal jet gauge, so no obstruction can arise
+   merely from higher variational order after assuming the mate;
+2. complete componentwise polar torsion gives the exact obstruction to
+   descending a supplied rational Hamiltonian time to a polynomial mate;
+3. the canonical relative differential
+   `eta_P=-dx/P_y=dy/P_x` is rationally exact iff a rational Hamiltonian time
+   exists; polynomial mate existence additionally requires vanishing vertical
+   polar class;
+4. the residue of `eta_P` is automatically zero on the split nonzero R24
+   face-root branches.
+
+Packet 05 adds a P-only Newton-edge filter. In a projective infinity chart,
+for a compact local edge from `(i0,j0)` to `(i1,j1)`, write
+`Delta_i=i1-i0`, `Delta_j=j0-j1`,
+`h=gcd(Delta_i,Delta_j)`. At a simple nonzero edge root,
+
+```text
+ord eta_P = R_E/h - 1,
+R_E=(D-2-i0)Delta_j-(j0-1)Delta_i.
+```
+
+If `R_E=0`—equivalently the edge line passes through the local lattice point
+`(D-2,1)`—the residue is forced nonzero. Therefore no rational Hamiltonian
+time, and hence no polynomial Keller mate, can exist.
+
+**Current R28 consumer:** apply this edge test to any critical-free q=3 source
+surviving the repeated-root R27 polar strata. If every edge is nonresonant,
+continue with higher-pole Hermite reduction / the second-kind de-Rham class,
+then only after rational exactness test the vertical polar class.
