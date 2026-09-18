@@ -2,11 +2,11 @@ metadata:
   version: r27-consolidated-20260918
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  controller_base: fd68b18d7b24fc80001263d61ba6103dd1384f02
+  coordinator_base: fd68b18d7b24fc80001263d61ba6103dd1384f02
   integration_note: docs/r16-consolidation-20260917.md
   ruling: docs/critical-review-20260918.md
   rule: presence_on_main_is_not_evidence_promotion
-  terminal_success: false
+  completion_criterion_met: false
   primary_frontier: R27_Q3_SUBMERSION_COUPLED
   previous_primary_frontier: RNS_RECTANGULAR_RESIDUAL
   counterexample_frontier: POISSON_BRACKET_ONE
@@ -25,7 +25,7 @@ metadata:
   - docs/history/proof-graph-r26-q16-complete.yaml
   demoted_lane_note: 'Every imported node whose id begins with R26_ carries execution: DEMOTED-BOUNDED-LANE. The R26 (75,125) Family F2 work is the bounded construction and oracle lane R27-D of PLAN.md, not a primary exclusion route; see docs/route-ledger.md section "R26 demotion".'
   review_note: R16-C0 checkpoints 10-12 independently passed the R17 all-row, shared-face, rigidity and conductor results; RNS remains OPEN
-  terminal_bridge: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
+  full_scope_bridge: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   orientation:
   - PLAN.md
   - docs/route-ledger.md
@@ -1127,7 +1127,7 @@ nodes:
   status: INDEPENDENT-PASS
   imported_from: docs/history/proof-graph-r24.yaml
   review: research/r24-common-prefix/00-hostile-review.md
-  statement: The R23 simple-cluster first-row divisibility proof was independently reconstructed in the exact simple-root maximal-span even-u scope. Controller checkpoint 21 independently reaches the same scoped verdict.
+  statement: The R23 simple-cluster first-row divisibility proof was independently reconstructed in the exact simple-root maximal-span even-u scope. Coordinator checkpoint 21 independently reaches the same scoped verdict.
   boundary: No repeated-root or later-row extension.
   files:
   - research/r24-common-prefix/00-hostile-review.md
@@ -1136,7 +1136,7 @@ nodes:
   status: INDEPENDENT-PASS
   imported_from: docs/history/proof-graph-r24.yaml
   review: research/r24-common-prefix/00-hostile-review.md
-  statement: The pre-parameter nonsplitting argument was independently reconstructed using the residue-field degree inequality over C(p)((t)); controller checkpoint 21 independently passes the same scoped inference.
+  statement: The pre-parameter nonsplitting argument was independently reconstructed using the residue-field degree inequality over C(p)((t)); coordinator checkpoint 21 independently passes the same scoped inference.
   boundary: Depends on the already reviewed degree-r target orbit and does not cover repeated face roots.
   files:
   - research/r24-common-prefix/00-hostile-review.md
@@ -1161,7 +1161,7 @@ nodes:
   depends_on:
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
   statement: At z=z_*(t)+t^delta W, with P=A+sum A_n t^n and Q=B+sum B_n t^n, the exact coefficient recurrence is D_k=sum_{i+j=k+1} i(A_i B_j'-B_i A_j'), with D_k=0 for k<delta-2 and D_{delta-2}=kappa/alpha.
-  result: This is the finite terminal jet system with no tangent quotient assumed.
+  result: This is the finite reduced jet system with no tangent quotient assumed.
   files:
   - research/r24-common-prefix/02-terminal-transverse-dichotomy.md
 
@@ -1171,9 +1171,9 @@ nodes:
   review: pending
   depends_on:
   - R24_TERMINAL_TRANSVERSE_RECURRENCE
-  statement: Let g=gcd(A',B'), A'=g a, B'=g b, gcd(a,b)=1. After lower rows are normalized, each vanishing transverse row has (A_m,B_m)=h_m(a,b). It is removable by a polynomial tangent reparametrization iff g divides h_m. Therefore either a first leakage row g not dividing h_m occurs before the endpoint, or all lower rows are polynomially tangent.
+  statement: Let g=gcd(A',B'), A'=g a, B'=g b, gcd(a,b)=1. After lower rows are normalized, each vanishing transverse row has (A_m,B_m)=h_m(a,b). It is removable by a polynomial tangent reparametrization iff g divides h_m. Therefore either a first residual-bearing row g not dividing h_m occurs before the endpoint, or all lower rows are polynomially tangent.
   result: If all lower rows are tangent, the endpoint forces g=1 and gives A_{delta-1}B'-B_{delta-1}A'=kappa/((delta-1)alpha).
-  boundary: The immersed endpoint still permits nodal/self-intersecting polynomial normalizations; the Bezout identity alone is not terminal.
+  boundary: The immersed endpoint still permits nodal/self-intersecting polynomial normalizations; the Bezout identity alone is not final.
   files:
   - research/r24-common-prefix/02-terminal-transverse-dichotomy.md
 
@@ -1185,9 +1185,9 @@ nodes:
   depends_on:
   - R24_TERMINAL_TRANSVERSE_RECURRENCE
   - R24_RAMIFICATION_LEAKAGE_DICHOTOMY
-  statement: In the finite terminal system (T) the row operator L(X,Y)=XB'-YA' has ker L/gauge = coker L = C[W]/(g). With rows below m gauged to zero and (A_m,B_m)=h_m(a,b), rows m+1..2m-1 are tangent and the first nonlinear forcing is m h_m^2 Wr(a,b) at row 2m-1. A first leakage satisfies 2m-1<=delta-2. If 2m-1<delta-2, solvability gives g | h_m^2 Wr(a,b). If 2m-1=delta-2 (possible only for odd delta), the correct condition is instead the endpoint congruence [m h_m^2 Wr(a,b)]=[kappa/alpha] in C[W]/(g), up to the fixed sign convention. In the strongest R24 even-delta sector equality is impossible, so the divisibility/resonance condition applies.
-  result: 'In the homogeneous self-interaction case, leakage at a simple root omega of g forces Wr(a,b)(omega)=0, equivalently (A'''',B'''') and (A'''''',B'''''') are parallel there; this is a higher-degeneracy common critical point, not by itself a complete analytic cusp classification. If delta is even, g is squarefree and gcd(g,Wr(a,b))=1, the terminal system forces g=1. Exact delta=4 instances: (W^2,W^3) and (W^2,W^5+W^3) have no terminal solution; (W^2,W^4+W^5) has leakage solutions with A_1(0)!=0 forced and endpoint class 15c^3=kappa/alpha.'
-  boundary: Terminal chart only; nothing in native x,y coordinates. The divisibility and higher-degeneracy conclusions require the self-interaction row to be strictly before the endpoint; odd-delta endpoint resonance is a separate branch. Does not exclude the higher-degeneracy classes and does not prove g=1 in general. Standard algebraic entropy is not defined without a closed finite-state birational update; the observed truncated-jet degree growth is only a negative diagnostic.
+  statement: In the finite reduced system (T) the row operator L(X,Y)=XB'-YA' has ker L/gauge = coker L = C[W]/(g). With rows below m gauged to zero and (A_m,B_m)=h_m(a,b), rows m+1..2m-1 are tangent and the first nonlinear forcing is m h_m^2 Wr(a,b) at row 2m-1. A first residual-bearing row satisfies 2m-1<=delta-2. If 2m-1<delta-2, solvability gives g | h_m^2 Wr(a,b). If 2m-1=delta-2 (possible only for odd delta), the correct condition is instead the endpoint congruence [m h_m^2 Wr(a,b)]=[kappa/alpha] in C[W]/(g), up to the fixed sign convention. In the strongest R24 even-delta sector equality is impossible, so the divisibility/resonance condition applies.
+  result: 'In the homogeneous self-interaction case, a residual class at a simple root omega of g forces Wr(a,b)(omega)=0, equivalently (A'''',B'''') and (A'''''',B'''''') are parallel there; this is a higher-degeneracy common critical point, not by itself a complete analytic cusp classification. If delta is even, g is squarefree and gcd(g,Wr(a,b))=1, the reduced system forces g=1. Exact delta=4 instances: (W^2,W^3) and (W^2,W^5+W^3) have no solution of the reduced system; (W^2,W^4+W^5) has nonzero-residual solutions with A_1(0)!=0 forced and endpoint class 15c^3=kappa/alpha.'
+  boundary: Reduced chart only; nothing in native x,y coordinates. The divisibility and higher-degeneracy conclusions require the self-interaction row to be strictly before the endpoint; odd-delta endpoint resonance is a separate branch. Does not exclude the higher-degeneracy classes and does not prove g=1 in general. Standard algebraic entropy is not defined without a closed finite-state birational update; the observed truncated-jet degree growth is only a negative diagnostic.
   files:
   - research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md
   - research/r24-common-prefix/check_terminal_self_interaction.py
@@ -1287,9 +1287,9 @@ nodes:
   owner: master
   review: pending
   depends_on: [R24_TERMINAL_SELF_INTERACTION_RESONANCE]
-  statement: "Packet 05's one-step formula computes the CHANGE in the next terminal cokernel class. With E_j=D_j-D_j^(Keller), after a row-n repair of R=E_(n-1), the actual next obstruction at a simple leaking root is Theta_n(omega)=E_n(omega)+h(omega)*((R/g)'(omega))/n."
+  statement: "Packet 05's one-step formula computes the CHANGE in the next reduced cokernel class. With E_j=D_j-D_j^(Keller), after a row-n repair of R=E_(n-1), the actual next obstruction at a simple leaking root is Theta_n(omega)=E_n(omega)+h(omega)*((R/g)'(omega))/n."
   result: "The unconditional nonzero-increment trap is refuted by a literal native (2,3;2,5) control with old next residual -2 and forced change +2, so Theta_4=0. The packet-04 row-11 application survives because its old next residual is zero."
-  boundary: "This repairs the universal consumer only. It does not exclude leakage, alter the independent fixed-rectangle row-11 theorem, or prove JC2."
+  boundary: "This repairs the universal consumer only. It does not exclude a nonzero residual class, alter the independent fixed-rectangle row-11 theorem, or prove JC2."
   files:
   - research/r24-common-prefix/06-resonance-total-class-correction.md
   - research/r24-common-prefix/check_resonance_total_class.py
@@ -1300,8 +1300,8 @@ nodes:
   owner: master
   review: pending
   depends_on: [R24_RESONANCE_TOTAL_DEFECT_CORRECTION]
-  statement: "For H=y^k(x^2y-1), P=H^r+lambda x, explicit polynomial mates Q_N in growing literal rectangles have nonzero terminal leakage and satisfy the full terminal Keller equation to order 2k(N+2)-2."
-  result: "Arbitrarily deep finite terminal agreement is possible as mate degree grows; no failure bound depending only on fixed P, Delta, r and C[W]/(g), independently of mate degree, can be universal."
+  statement: "For H=y^k(x^2y-1), P=H^r+lambda x, explicit polynomial mates Q_N in growing literal rectangles have nonzero reduced-chart residual class and satisfy the full reduced Keller equation to order 2k(N+2)-2."
+  result: "Arbitrarily deep finite reduced-chart agreement is possible as mate degree grows; no failure bound depending only on fixed P, Delta, r and C[W]/(g), independently of mate degree, can be universal."
   boundary: "Every finite Q_N has an explicit nonconstant global Jacobian defect; these are controls, not Keller pairs."
   files:
   - research/r24-common-prefix/07-native-arbitrary-depth-saturation.md
@@ -1325,8 +1325,8 @@ nodes:
   review: pending
   depends_on:
   - R24_NATIVE_ARBITRARY_DEPTH_SATURATION
-  statement: In the q=3 ell=0 family P=(y^2(x^2y-1))^r+lambda x, one fixed literal source admits polynomial mates in growing RNS rectangles that shadow the terminal Keller system to arbitrarily large depth, with infinitely many coprime face exponent pairs.
-  result: 'No contradiction at a row depth bounded only by the fixed source, Delta, r or the finite leakage algebra can be a uniform closer. The source family itself is not Keller: its explicit critical algebra is nonzero.'
+  statement: In the q=3 ell=0 family P=(y^2(x^2y-1))^r+lambda x, one fixed literal source admits polynomial mates in growing RNS rectangles that shadow the reduced Keller system to arbitrarily large depth, with infinitely many coprime face exponent pairs.
+  result: 'No contradiction at a row depth bounded only by the fixed source, Delta, r or the finite residual algebra can be a uniform closer. The source family itself is not Keller: its explicit critical algebra is nonzero.'
   boundary: Control family only; it does not exclude a mate-degree-dependent last-row theorem or a submersion-coupled obstruction.
   files:
   - research/r24-common-prefix/09-q3-arbitrary-depth-shadow-and-submersion-pivot.md
@@ -1339,7 +1339,7 @@ nodes:
   review: pending
   depends_on:
   - R27_Q3_ARBITRARY_DEPTH_SHADOW
-  statement: In the smallest simple-root q=3 source cell, every separable rank-one first transverse band has an affine critical point; at source exponent r=2 the conclusion extends to the complete first band Phi(H,z)=A+B H+C z with nonzero leakage.
+  statement: In the smallest simple-root q=3 source cell, every separable rank-one first transverse band has an affine critical point; at source exponent r=2 the conclusion extends to the complete first band Phi(H,z)=A+B H+C z with a nonzero residual class.
   result: No source consisting only of the normalized zeroth row and complete first transverse row can be a Keller component in the r=2 q=3 cell. Any escape must use genuinely later native source bands or a different ramification passport.
   boundary: Does not treat arbitrary later source bands, r>2 nonseparable bands, ell=1, or the immersed g=1 branch.
   files:
@@ -1371,7 +1371,7 @@ nodes:
   - R27_Q3_ARBITRARY_DEPTH_SHADOW
   - R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
   - R27_Q3_SMALLEST_POLAR_BUDGET
-  statement: Determine whether any literal RNS source carrying a surviving q=3 leakage passport can satisfy the Keller-component submersion condition (P_x,P_y)=C[x,y]. In the complete smallest r=2 ell=0 cell it is enough next to analyze the repeated-root strata Disc(A0)=0 of the opposite degree-six face. If a critical-point-free witness survives, send it to the R28 generic-time and vertical-polar filters.
+  statement: Determine whether any literal RNS source carrying a surviving q=3 residual multiplicity profile can satisfy the Keller-component submersion condition (P_x,P_y)=C[x,y]. In the complete smallest r=2 ell=0 cell it is enough next to analyze the repeated-root strata Disc(A0)=0 of the opposite degree-six face. If a critical-point-free witness survives, send it to the R28 generic-time and vertical-polar filters.
   success_condition: Prove every q=3 ell=0,1 source has an affine critical point, or reduce all survivors to a finite explicit singular-face list that is eliminated by a P-only global invariant.
   falsification_condition: Construct an exact critical-point-free q=3 leaking source satisfying the literal RNS hypotheses.
 

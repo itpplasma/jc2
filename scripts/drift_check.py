@@ -29,6 +29,7 @@ CANONICAL = [
     "docs/proof-graph.yaml",
 ]
 PLAN_MAX_LINES = 230
+PLAN_MAX_BYTES = 20000
 # A node above OPEN must name the record of a review by someone other than its
 # author. These statuses need a tracked path; "pending" is not enough for them.
 REVIEW_PATH_REQUIRED = {
@@ -71,6 +72,28 @@ def fail(problems: list[str], msg: str) -> None:
     problems.append(msg)
 
 
+def load_graph(problems: list[str]):
+    """Parse the canonical graph, reporting a located error instead of a traceback.
+
+    Every consumer (this check, scripts/gate.py, scripts/proof_context.py) dies
+    if this file stops parsing, and it has twice been broken by an unquoted
+    scalar. Name the line and column so the fix is obvious.
+    """
+    path = REPO / "docs" / "proof-graph.yaml"
+    try:
+        return yaml.safe_load(path.read_text(encoding="utf-8"))
+    except yaml.YAMLError as exc:
+        mark = getattr(exc, "problem_mark", None)
+        where = f" at line {mark.line + 1}, column {mark.column + 1}" if mark else ""
+        fail(
+            problems,
+            f"docs/proof-graph.yaml does not parse as YAML{where}: "
+            f"{getattr(exc, 'problem', exc)}. A value containing ': ' or an "
+            "apostrophe must be quoted (every ' doubled inside '...').",
+        )
+        return None
+
+
 def check_canonical(problems: list[str]) -> None:
     for rel in CANONICAL:
         if not (REPO / rel).is_file():
@@ -101,6 +124,14 @@ def check_plan_is_not_a_diary(problems: list[str]) -> None:
             "not a log - compress it and move history to docs/route-ledger.md or a packet",
         )
     status = [l for l in plan if l.startswith("Status (")]
+    size = (REPO / "PLAN.md").stat().st_size
+    if size > PLAN_MAX_BYTES:
+        fail(
+            problems,
+            f"PLAN.md has {size} bytes (limit {PLAN_MAX_BYTES}); the dashboard's "
+            "context cost is bytes, not lines - a few very long lines are just as "
+            "expensive to load as many short ones",
+        )
     if len(status) > PLAN_MAX_STATUS_LINES:
         fail(
             problems,
@@ -120,7 +151,9 @@ def tracked_files() -> set[str]:
 
 
 def check_graph(problems: list[str]) -> None:
-    graph = yaml.safe_load((REPO / "docs" / "proof-graph.yaml").read_text(encoding="utf-8"))
+    graph = load_graph(problems)
+    if graph is None:
+        return
     nodes = graph.get("nodes", [])
     ids = {n["id"] for n in nodes}
     tracked = tracked_files()
@@ -149,7 +182,9 @@ def check_graph(problems: list[str]) -> None:
 
 def check_review_field(problems: list[str], summary: list[str]) -> None:
     """Every claim above OPEN names its review record, or is counted as unreviewed."""
-    graph = yaml.safe_load((REPO / "docs" / "proof-graph.yaml").read_text(encoding="utf-8"))
+    graph = load_graph(problems)
+    if graph is None:
+        return
     tracked = tracked_files()
     unreviewed = 0
     for n in graph.get("nodes", []):
@@ -262,6 +297,56 @@ def check_active_language(problems: list[str]) -> None:
                     )
 
 
+PROSE_FIELDS = (
+    "statement",
+    "result",
+    "boundary",
+    "success_condition",
+    "falsification_condition",
+    "note",
+)
+
+
+def check_active_graph_language(problems: list[str]) -> None:
+    """Graph nodes reachable from the primary frontier are active prose too.
+
+    scripts/proof_context.py puts exactly these nodes in front of an agent, so
+    they carry the same terminology convention as PLAN.md. Retired nodes and
+    every `files:`/`review:` path stay untouched: those are provenance.
+    """
+    graph = load_graph(problems)
+    if graph is None:
+        return
+    by_id = {n["id"]: n for n in graph.get("nodes", [])}
+    frontier = (graph.get("metadata") or {}).get("primary_frontier")
+    if frontier is None:
+        fail(problems, "graph metadata names no primary_frontier")
+        return
+    active: set[str] = set()
+    stack = [frontier]
+    while stack:
+        nid = stack.pop()
+        if nid in active or nid not in by_id:
+            continue
+        active.add(nid)
+        stack.extend(by_id[nid].get("depends_on") or [])
+    for nid in sorted(active):
+        node = by_id[nid]
+        for field in PROSE_FIELDS:
+            value = node.get(field)
+            if not isinstance(value, str):
+                continue
+            for pattern, replacement in DEPRECATED_ACTIVE_PATTERNS:
+                if pattern.search(value):
+                    fail(
+                        problems,
+                        f"active graph node {nid} field {field!r} uses deprecated "
+                        f"project jargon {pattern.pattern!r}; prefer {replacement}. "
+                        "Only frontier-reachable nodes are checked; retired nodes "
+                        "and provenance paths are left as written.",
+                    )
+
+
 def check_claude_entry_point(problems: list[str]) -> None:
     """CLAUDE.md must stay a symlink to AGENTS.md, not a divergent copy."""
     path = REPO / "CLAUDE.md"
@@ -294,6 +379,7 @@ def main() -> int:
     check_citations(problems)
     check_agent_surface(problems)
     check_active_language(problems)
+    check_active_graph_language(problems)
     check_claude_entry_point(problems)
     check_agents_pointers(problems)
     for line in summary:
