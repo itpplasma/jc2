@@ -4,7 +4,7 @@
 ## Evidence contract
 Terminal success means a polynomial inverse with all four identities, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `QUOTED-CHECKED`, `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`, `AUTHOR-PROOF`, `CONDITIONAL`, and `OPEN` distinct. Fixed-degree exclusions are not unrestricted JC2.
 
-Primary R26 endpoint graph: `docs/proof-graph-r26-endpoint.yaml`. Older R26 and historical graphs remain provenance, not evidence promotion.
+Primary R26 endpoint graph: `docs/proof-graph-r26-endpoint-cubic.yaml`. Its parent `docs/proof-graph-r26-endpoint.yaml` and older graphs remain provenance, not evidence promotion.
 
 ## Conditional degree reset
 The published GGHV complete-chain/census work leaves `(72,108)` (up to reversal) as the only degree pair below maximum degree `125`; Proposition 4.3 reduces its surviving row to two Laurent/Newton systems. Public 2026 certificate projects exclude both transcribed systems, but the degree conclusion remains conditional on the correctness/exhaustiveness of the GGHV reduction.
@@ -80,7 +80,7 @@ The live producer is `E_36=-kappa`. Note 15 rewrites the numerator through `L=lo
 
 The scalar `E36(0)=-kappa` is only the affine Jacobian at the origin; the useful information is the nonconstant endpoint.
 
-## Double-root endpoint deflation
+## Double-root endpoint deflation and Q-side elimination
 At every root of the squarefree double-root divisor `d`,
 
 ```text
@@ -111,7 +111,7 @@ D28(ell)=4 chi ell'+28 chi' ell.
 
 Therefore the homogeneous operator alone has no local non-contact pole obstruction.
 
-Moreover the local endpoint Q-jet packet proves that for every `5<=j<=33`, the value and derivative of `q_j` entering `E36` are fixed by the `s^5,s^6` Hermite coefficients of the earlier zero row `E_j`. At the only resonance `j=25` the value is free but cancels from `E36`, while its derivative is fixed. Hence **no late Q-side value/one-jet is a free endpoint pivot**.
+For every `5<=j<=33`, the value and derivative of `q_j` entering `E36` are fixed by the `s^5,s^6` Hermite coefficients of the earlier zero row `E_j`. At the only resonance `j=25` the value is free but cancels from `E36`, while its derivative is fixed. Hence **no late Q-side value/one-jet is a free endpoint pivot**.
 
 Packets:
 
@@ -188,91 +188,111 @@ research/r26-degree125-frontier/18-f2-endpoint-dependent-normal-form.md
 research/r26-degree125-frontier/check_f2_endpoint_dependent_normal_form.py
 ```
 
-## Endpoint pole matching
+## Global Hermite-remainder endpoint
 Put
 
 ```text
 D36=[t^36]q_dep.
 ```
 
-Because the actual `q36` is polynomial and `rho=A/c^2`,
-
-```text
-boxed: PP_alpha(D36)=-PP_alpha(A/c^2)
-```
-
-at every finite root of `c`.
-
-If `c=c1 s+c2 s^2+...` has a simple root, then
-
-```text
-D36=-K/c1^3*s^-2+7Kc2/(3c1^4)*s^-1+O(1).
-```
-
-If `c=C2 s^2+C3 s^3+...` has a double root, then
-
-```text
-D36=K/(3C2^3)*s^-5-KC3/(3C2^4)*s^-4+O(s^-3).
-```
-
-Packet/checker:
-
-```text
-research/r26-degree125-frontier/19-f2-endpoint-pole-matching.md
-research/r26-degree125-frontier/check_f2_endpoint_pole_matching.py
-```
-
-## Global Hermite-remainder compression
-The local pole conditions are now packaged into one exact congruence per passport. If `Delta` is the product of the distinct double-root factors and `A=B/Delta`, then
+If `Delta` is the product of the distinct double-root factors and `A=B/Delta`, then polynomiality of
 
 ```text
 q36=D36+A/c^2
 ```
 
-is polynomial exactly when
+is equivalent at finite points to
 
 ```text
 boxed: Delta*c^2*D36+B in Delta*c^2*C[w].
 ```
 
-This is the preferred endpoint producer.
-
-### S211
-Scale the double root to `a=1` and put
+The new infinity-degree lemma closes the remaining native-band caveat. Literal source support gives
 
 ```text
-q=w^2-3w+3,
-m211=w^2*(w-1)^5*q^2.
+deg p_n<=floor((90-n)/6),
+deg_inf h_n<=floor((30-n)/6),
+deg_inf [t^N]h^m<=5m-ceil(N/6).
 ```
 
-Then `deg m211=11` and the complete endpoint condition is
+For the eight dependent modes contributing to `D36` the bounds are
 
 ```text
-boxed: rem(m211*D36,m211)=K/(3*gamma^3),
+19,14,10,6,2,none,-6,-11,
 ```
 
-provided `m211*D36` clears to a polynomial. Its exact rational target has the partial fraction
+so `deg_inf D36<=19`. The endpoint correction `rho=A/c^2` is proper. Therefore once the Hermite congruence cancels all finite poles, the resulting polynomial automatically satisfies the complete literal depth-36 band bound
 
 ```text
-K/(3 gamma^3)*(w-1)^-5
--2K/(3 gamma^3)*(w-1)^-2
--K/(27 gamma^3)*w^-2
--7K/(27 gamma^3)*w^-1
-+K/(9 gamma^3*q^2)
-+K*(7w-2)/(27 gamma^3*q).
+boxed: deg q36<=19.
 ```
 
-Thus at the unique double root the entire negative principal part has only orders `-5` and `-2`: the `-4,-3,-1` coefficients all vanish. More importantly, the global computation need not expand any algebraic simple root: all ten nonconstant coefficients of the degree-`<11` remainder must vanish at once.
+Packet/checker:
 
-### S22
-Put
+```text
+research/r26-degree125-frontier/20-f2-passport-hermite-congruence.md
+research/r26-degree125-frontier/21-f2-s211-cubic-hermite-and-infinity-bound.md
+research/r26-degree125-frontier/check_f2_s211_cubic_hermite.py
+```
+
+## S211 cubic-character compression — primary
+Scale the unique double root to `w=1` and put `s=w-1`. Then
+
+```text
+q(w)=w^2-3w+3=1-s+s^2,
+(1+s)(1-s+s^2)=1+s^3,
+```
+
+hence
+
+```text
+c=gamma*s^2*(1+s^3),
+m211=w^2*(w-1)^5*q(w)^2
+    =s^5*(1+s^3)^2
+    =s^5+2s^8+s^11.
+```
+
+The exact endpoint correction is
+
+```text
+rho=-K/(3 gamma^3)*s^-5*(1+s^3)^-2,
+```
+
+so the required double-root principal part is
+
+```text
+boxed: PP(D36)=K/(3 gamma^3)*(s^-5-2s^-2).
+```
+
+All negative target exponents are `1 mod 3`; the old missing `-4,-3,-1` coefficients are the first cubic-character gaps.
+
+The degree-11 quotient splits under `s->zeta*s`, `zeta^3=1`, as
+
+```text
+character 0: {1,s^3,s^6,s^9}       dim 4,
+character 1: {s,s^4,s^7,s^10}      dim 4,
+character 2: {s^2,s^5,s^8}         dim 3.
+```
+
+The endpoint condition becomes
+
+```text
+boxed:
+rem(s^5*(1+s^3)^2*D36, s^5*(1+s^3)^2)
+ = K/(3 gamma^3).
+```
+
+Reduction by `s^11=-2s^8-s^5` preserves exponent class modulo three. Therefore compute the three character blocks separately: character 1 and 2 must vanish; character 0 may contain only the fixed constant.
+
+## S22 — secondary
+For
 
 ```text
 m22=w^2*(w-a)^5*(w-b)^5,
-a^2-3ab+b^2=0.
+a^2-3ab+b^2=0,
 ```
 
-Then `deg m22=12` and
+the endpoint condition is
 
 ```text
 boxed:
@@ -282,35 +302,32 @@ rem(m22*D36,m22)
 
 in the golden quotient. The target remainder is affine; every coefficient of degree `>=2` must vanish.
 
-Packet/checker:
-
-```text
-research/r26-degree125-frontier/20-f2-passport-hermite-congruence.md
-research/r26-degree125-frontier/check_f2_passport_hermite_congruence.py
-```
-
 ## Exact next work
 Do not expand full `E36` and do not resume zero rows.
 
-1. **S211 primary:** construct `D36` from the literal `a=1` zero-row/native data, simplify `m211*D36`, and first test denominator clearance. If polynomial, reduce modulo `m211`. Any nonconstant remainder coefficient or wrong constant excludes S211.
-2. **S22 secondary:** construct `m22*D36` directly in the quotient by `a^2-3ab+b^2`; test denominator clearance and the fixed affine remainder. Keep both double roots coupled.
+1. **S211 primary:** work directly in `s=w-1`. Construct
+   ```text
+   N211=s^5*(1+s^3)^2*D36
+   ```
+   from the literal `a=1` source data. First test denominator clearance. If it clears, split by exponent mod three before reduction. Any nonzero character-1/2 block excludes S211; character 0 must reduce to exactly `K/(3 gamma^3)`.
+2. **S22 secondary:** construct `m22*D36` in the quotient by `a^2-3ab+b^2`; test denominator clearance and the prescribed affine remainder with both double roots coupled.
 3. Use the Q-jet elimination formulas rather than treating late `q_j` as interpolation freedoms.
 4. Preserve contact/non-contact separation. Never divide by `h` or `chi` on contact cells.
-5. A remainder mismatch excludes the passport. If a target matches exactly, reconstruct a literal native endpoint-compatible row-system survivor before moving to a global support/degree consumer.
+5. A remainder mismatch excludes a passport. An exact match must be reconstructed in literal native bands before moving to a global support/degree consumer.
 6. Only after both passports are excluded may Family F2 be declared impossible; even then the result remains conditional on the imported fixed-degree reduction and does not settle unrestricted JC2.
 
 ## Literature boundary
-Fresh September-2026 search still finds the plane problem open. Public `(75,125)` work reports exact carrier/root-jet and terminal-residue structures but does not claim a degree-case exclusion. A public terminal-residue computation contains a quadratic whose root sum/product satisfy the same symmetric S22 relation `S^2=5P`; this is a consistency signal only and is not used as proof here.
+Fresh September-2026 searches still leave the plane Jacobian problem open. Public `(75,125)` work reports exact carrier/root-jet and terminal-residue structures but does not claim a degree-case exclusion. Public carrier calculations exhibit the same S211 cyclic-cubic and S22 golden root shapes; this is a consistency signal only and is not consumed as proof here.
 
 ## Branch / queue audit
-The four R22 worker refs are strict ancestors of current `main` with `ahead_by=0`. The R16 controller has one stale pre-R24 dashboard commit ahead of its old base and is more than two hundred commits behind the current frontier; its mathematical evidence was already consumed. No merge is justified. There are no open issues or pull requests.
+Fresh branch comparison after the current endpoint commits finds the four R22 worker refs as strict ancestors with no ahead commits. The R16 controller still has one stale pre-R24 dashboard commit ahead of its old merge base and is now more than two hundred commits behind `main`; its mathematical evidence was already consumed. No merge is justified.
 
 ## Fallback and ranked tactics
 If F2 reaches a proved structural dead end, the standing `(2,3)` fallback is `g=42`, with packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`; the `mu=116` infinity packet is `(116,1,117,118)`.
 
-1. **Primary:** S211 degree-11 global Hermite remainder.
-2. **Secondary:** S22 degree-12 golden-quotient Hermite remainder.
-3. **Review:** hostile-review the Q15 U-simple pole and global Q17/Q16/Q13 lifts before evidence promotion.
+1. **Primary:** S211 sparse cubic-character remainder.
+2. **Secondary:** S22 golden-quotient remainder.
+3. **Review:** hostile-review the global dependent-normal-form, Q15 U-simple pole, and global Q17/Q16/Q13 lifts before evidence promotion.
 4. **External dependency:** audit `(72,108)` internally only if promotion becomes strategically necessary.
 5. **Fallback:** use `g=42` only after a proved F2 structural dead end.
 6. **Constructive symmetry:** reconstruct every exact survivor; row-system witnesses are not Keller counterexamples.
