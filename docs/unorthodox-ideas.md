@@ -328,31 +328,42 @@ leakage is a class in that space, its first nonlinear effect is the quadratic
 map `[h] -> [m h^2 Wr(a,b)]` at row `2m-1`, and the endpoint prescribes the
 nonzero class `[kappa/alpha]`.
 
-### L1. Algebraic entropy / singularity confinement - KILLED, with the precise reason
+### L1. Algebraic entropy / singularity confinement - KILLED FOR THE CURRENT TERMINAL SYSTEM
 
-Not because the row index is not time. Because (T) has no closed finite-state
-birational update: the state is the whole truncated jet, the forcing is a
-convolution over all lower rows, row `n` has degree at most `n` in the free
-data, and the raw variables have no denominators at all (packet 03, section
-6). Entropy is identically zero; it measures nothing here. Reopen only if a
-genuinely finite-dimensional state map for the native (not terminal) rows is
-exhibited, with a computed degree sequence.
+Not because the row index is not time. Standard algebraic entropy requires a
+closed finite-dimensional rational/birational update whose iterates have a
+well-defined degree sequence. The terminal system (T) is instead a growing-jet
+convolution: the state dimension grows with the truncation order and the raw
+row variables are polynomial, not rational iterates. Packet 03 observes only
+linear-in-order bounds for degree/pole growth in a chosen free-data
+parametrization; calling this "entropy identically zero" was too strong because
+there is no canonical fixed-state entropy to compute. Reopen only if a
+genuinely finite-dimensional state map for the **native** rows is exhibited,
+with a computed degree sequence.
 
-### L2. tau-functions, Hirota, Laurent phenomenon, cluster mutation - KILLED
+### L2. tau-functions, Hirota, Laurent phenomenon, cluster mutation - KILLED AS A TERMINAL-ROW CLOSER
 
-The Keller equation is already bilinear (a 2D Wronskian) and the raw rows are
-polynomial in the free data, so the Laurent property holds trivially. The
-obstruction is polynomial versus rational gauge, which no change of
-`tau`-variables removes.
+The terminal Keller recurrence is already bilinear (a 2D Wronskian), and in
+the raw row variables no denominator phenomenon needs a tau substitution.
+This makes the usual Laurent-phenomenon diagnostic non-discriminating for (T).
+The stronger claim that **no** change of variables could ever help the native
+RNS system is not established. Reopen only with an explicit tau/cluster
+variable that changes the native support or gauge problem, not merely the
+terminal recurrence.
 
-### L3. Massey / A-infinity towers, anomalies, Livsic cocycles, normal-form resonance - PROMOTED AS THE LANGUAGE OF R24 LEAKAGE
+### L3. Massey / A-infinity towers, anomalies, Livsic cocycles, normal-form resonance - PROMOTED AS LANGUAGE, NOT AS A THEOREM IMPORT
 
-These four are one idea, and packet 03 shows it is literal: `L` is the
-homological operator, `g` the resonance locus, `[h_m]` the primary class,
-the self-pairing at row `2m-1` the closed cycle, and `Q_m` the secondary
-obstruction. Deliverable already computed for the smallest instances. The
-open content is not a new formalism; it is whether native support kills the
-degenerate-cusp classes in `ker Q_m` (`R24_FIRST_LEAKAGE_DIVISIBILITY`).
+These analogies point to the same finite obstruction structure already present
+in packet 03: `L` is a homological operator, `[h_m]` is the primary
+gauge-invariant class, and the first nonlinear self-interaction gives the
+quadratic class `Q_m[h]=[m h^2 Wr(a,b)]`. No external Massey/A-infinity,
+anomaly or Livsic theorem has been imported or shown applicable. Moreover,
+the packet-03 audit separates two cases: if `2m-1<Delta-2`, the homogeneous
+row requires `Q_m[h]=0`; if `2m-1=Delta-2` (odd `Delta` endpoint
+resonance), the correct condition is `Q_m[h]=[kappa/alpha]`, not zero. In
+the current strongest even-`Delta` R24 sector only the homogeneous case
+occurs. The open mathematical content remains native/original polynomiality,
+not the cohomological terminology.
 
 ### L4. Multidimensional consistency, three-way holonomy - KILLED
 
@@ -397,7 +408,24 @@ No transferable theorem schema was found; not pursued.
 
 ### Net result of the second sweep
 
-One promotion, of a language rather than a route (L3), and one concrete
-sharpening produced while testing L1: leakage is early (`m <= (delta-1)/2`),
-resonant (`g | h_m^2 Wr(a,b)`), and at a simple common critical point
-requires a degenerate cusp of the terminal normalization. See packet 03.
+This was a **bounded sweep, not an exhaustive search of mathematics**. It
+tested L1-L10 against the terminal system. One item was promoted only as useful
+language (L3), and the hand calculation produced a real structural sharpening:
+first leakage is early. In the current strongest even-`Delta` sector its
+first self-interaction is homogeneous and satisfies
+`g | h_m^2 Wr(a,b)`; at a simple common critical point this forces
+`(A'',B'')` parallel to `(A''',B''')`. For odd `Delta`, endpoint
+resonance is a separate inhomogeneous case and the old blanket divisibility
+claim is withdrawn. The derivative-parallelism condition is not by itself a
+complete analytic cusp classification. See corrected packet 03.
+
+
+## Audit note — 18 September 2026
+
+The first version of the L1-L10 verdict overclaimed in three places. Standard
+algebraic entropy was called zero even though no fixed-dimensional iterate map
+had been defined; L2 was worded as if tau variables were globally impossible
+rather than merely non-discriminating for the terminal recurrence; and L3
+inherited packet 03's missed endpoint-equality case. Those statements are
+corrected above. The ledger is an idea triage document, not evidence that
+unlisted areas of mathematics have been exhaustively searched.
