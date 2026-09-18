@@ -628,6 +628,20 @@ R25_TARGET_ONLY_NODE_MEETING_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.31
+R29_Q3_FOUR_TWO_OTHER_ROOT_REPAIR:
+  cap_seconds: 300
+  command:
+  - python3 research/r29-local-repeated-root-polar/check_four_two_other_double_root.py
+  cwd: .
+  date: '2026-09-18'
+  expect: PASS \[4,2\] other-double-root distribution
+  files:
+    research/r29-local-repeated-root-polar/10-four-two-other-double-root.md: 3f8ad2419e5a45cab417c82c55293efc4f1384f97c9f2915ec0ddb8dc4ebed0e
+    research/r29-local-repeated-root-polar/11-four-two-other-double-root-luna-review.md: 3861aa03e56c176128d1521f50d7fc6f654b7d42b05fd715add151d38848939c
+    research/r29-local-repeated-root-polar/check_four_two_other_double_root.py: 4d7e018451cc74e3b43f7725c284833d1552c5839a8599fc88c771e2091c4071
+  provenance: gate-run
+  result: PASS
+  seconds: 3.3
 R29_Q3_UNIFORM_FOURFOLD_AUDIT:
   cap_seconds: 900
   command:

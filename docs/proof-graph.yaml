@@ -2796,8 +2796,8 @@ nodes:
   lane: R27-A
   statement: In the complete normalized smallest q=3, ell=0, r=2 source cell, the treated high-contact [4,2] branch with a double zero of B at the fourfold root is incompatible with source submersion.
   proof: Localizing at the multiplicity-four root without translating the source gives a reusable weight-(1,2) Hensel reduction. The b=0 and generic b!=0 strata have insufficient polar intersection. On the sole high-contact [4,2] branch, the second double root contributes one unit, so the fourfold Hensel contact would need nu=17. Exact characteristic-zero elimination of the fifth Hensel coefficient and the v^11,v^12 coefficients of the local resultant gives Groebner basis {A,B^2}, contradicting the legal branch B!=0.
-  result: The stated high-contact [4,2] subbranch is excluded in the normalized smallest q=3 source cell. The omitted C0=0 fourfold chart and low-contact B distributions, including a double zero at the other repeated root, remain unresolved.
-  boundary: This is source-submersion evidence in the r=2 q=3 cell, not a complete [4,2] exclusion or unrestricted JC2 theorem. The [4,1,1] and lower multiplicity partitions remain open.
+  result: The stated high-contact [4,2] subbranch and the B-double-at-the-separate-root distribution are excluded in the normalized smallest q=3 source cell. The generic C0=0 chart and remaining low-contact B distributions remain unresolved.
+  boundary: This is source-submersion evidence in the r=2 q=3 cell, not a complete [4,2] exclusion or unrestricted JC2 theorem. The generic C0=0 chart, simple-zero B distributions, [4,1,1], and lower multiplicity partitions remain open.
   files:
   - research/r29-local-repeated-root-polar/03-four-two-exclusion.md
   checker: research/r29-local-repeated-root-polar/check_four_two_exclusion.py
@@ -2818,6 +2818,20 @@ nodes:
   - research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py
   - research/r29-local-repeated-root-polar/local_polar.py
   checker: research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py
+
+- id: R29_Q3_FOUR_TWO_OTHER_ROOT_REPAIR
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/11-four-two-other-double-root-luna-review.md
+  lane: R27-A
+  depends_on: [R29_Q3_FOUR_TWO_EXCLUSION, R29_Q3_UNIFORM_FOURFOLD_AUDIT, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: In the normalized smallest q=3, ell=0, r=2 source cell, the [4,2] stratum with B=b(u-c)^2 double at the separate double root has coupled local polar contribution at most 12.
+  result: Position-honest Hensel expansion gives Ic<=9 at the separate double root and Ia=3 at the fourfold root, so the coupled contribution is at most 12<24. This B distribution cannot absorb the required opposite-infinity polar budget.
+  boundary: This scoped repair does not cover B=0, the generic C0=0 fourfold chart, B double at the fourfold root, simple-zero B distributions, the complete [4,2] exclusion, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/10-four-two-other-double-root.md
+  - research/r29-local-repeated-root-polar/11-four-two-other-double-root-luna-review.md
+  - research/r29-local-repeated-root-polar/check_four_two_other_double_root.py
+  checker: research/r29-local-repeated-root-polar/check_four_two_other_double_root.py
 
 - id: R29_Q3_FOUR_ONE_ONE_FRONTIER
   status: OPEN
