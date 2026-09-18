@@ -65,9 +65,6 @@ qloc=vloc-3*hloc*uloc
 Cloc=qloc**3+9*hloc*tloc*zloc**2
 Cprime=S.expand(S.diff(Cloc,x).subs(x,0))
 formula=S.expand(w0*Cprime+18*d1*t0*z0*(243*lamP**4*p0-(v0-3*h0*u0)*u0*w0))
-# Reconstruct total derivative of N at the root from N0+ d*N1.
-N1loc=expected.subs({tau:tloc,z:zloc,P10:p0,q if False else v:vloc,h:hloc,u:uloc,w:wloc})
-# Avoid symbol-substitution ambiguity by using the closed expected form directly.
 N1root=-90*t0*z0*(-243*lamP**4*p0+(v0-3*h0*u0)*u0*w0)
 total=S.expand(5*w0*Cprime+d1*N1root)
 check('intrinsic derivative formula', S.expand(total-5*formula)==0)
