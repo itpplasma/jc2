@@ -974,7 +974,7 @@ legal locus. This is an exact finite filter, not an emptiness or local-capacity
 bound: the independent Luna review confirms that gcd 1 does not exclude the
 common zero locus, and later contacts on both branches remain OPEN.
 
-**R29 `[3,2,1]` simple-zero g8/resultant filter — author checkpoint, 19 September 2026.**
+**R29 `[3,2,1]` simple-zero g8/resultant filter — independently reviewed, 19 September 2026.**
 The next exact contact keeps the same legal split. On `H5!=0`, the primitive
 `Q8` residual has degree/term count `(70,1694)`; after `m=b*h`, its legal
 residual has `(53,589)`. On `H5=0`, the `C2` equations `P6,P7,P8` have
@@ -982,8 +982,9 @@ degrees `2,2,3`, and
 `Res_C2(P6,P7)=576*h^21*m^3*q^10*R67`, where `R67` has degree/term count
 `(68,284)` and is coprime to the retained `J5` equation (also on the shared
 allocation after removing its legal factor). This is a finite filter only;
-the independent review is pending, and common zeros and later contacts remain
-OPEN.
+common zeros and later contacts remain OPEN. The independent review repaired
+two exceptional-branch checker assertions to use total multivariate degree;
+the literal replay confirms the unit gcds.
 
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are
