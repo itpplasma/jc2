@@ -111,7 +111,11 @@ def check_no_parallel_dashboard(problems: list[str]) -> None:
         fail(problems, f"parallel top-level document: {p.name} (dashboards live in PLAN.md)")
     for pat in ("STATUS.md", "DASHBOARD.md", "PLAN2.md", "plan.md"):
         for p in REPO.rglob(pat):
-            if "history" in p.parts or ".git" in p.parts or "research" in p.parts:
+            # rglob is case-insensitive on macOS and Windows, where "plan.md"
+            # also matches the canonical PLAN.md. Compare the real name.
+            if p.name != pat:
+                continue
+            if {"history", ".git", "research", "external"} & set(p.parts):
                 continue
             fail(problems, f"parallel status file: {p.relative_to(REPO)}")
 
