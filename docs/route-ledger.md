@@ -745,3 +745,37 @@ time, and hence no polynomial Keller mate, can exist.
 surviving the repeated-root R27 polar strata. If every edge is nonresonant,
 continue with higher-pole Hermite reduction / the second-kind de-Rham class,
 then only after rational exactness test the vertical polar class.
+
+
+## R27 q=3 sixfold opposite-face exclusion — 18 September 2026
+
+Packet `research/r24-common-prefix/14-q3-sixfold-opposite-face-exclusion.md`
+removes the maximally repeated opposite-face stratum in the complete normalized
+smallest simple-root `q=3, ell=0` source cell.
+
+After translating a sixfold root to zero, the complete packet-13 family has
+
+```text
+A0=u^6,
+B0=b0+b1 u+b2 u^2,
+C0=c0+c1 u+c2 u^2-2u^5,
+D0=d0-b2 u,
+E0=u^4-c2 u-c1,
+lambda=b1+d0 !=0.
+```
+
+A submersion would need the strict-transform polar resultant
+`Res_u(Psi_u,4Psi-sPsi_s)` to vanish through order 23 so that the opposite
+infinity point absorbs the 24 units left by the packet-13 projective polar
+budget. Exact selected coefficients force `b0=b1=0`, hence `lambda=d0!=0`.
+The two exhaustive cases `b2=0` and `b2!=0` both lead to algebraic
+contradictions in later resultant coefficients.
+
+Therefore a critical-point-free source in the complete normalized smallest
+q=3 cell is neither squarefree on the opposite face nor maximally repeated.
+Only proper repeated-root partitions with at least two distinct roots remain.
+
+**Current continuation:** obtain local strict-transform polar bounds for root
+multiplicity `m<6`, retaining the globally low-degree bands `B0,D0`, and
+sum them over the degree-six multiplicity partition. A submersion still needs
+all 24 extra units at the opposite infinity point.
