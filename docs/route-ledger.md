@@ -953,10 +953,11 @@ partition; no other passport or unrestricted conclusion is claimed.
 At actual roots `a,c,d`, the partition separations `h*q*(h+q)!=0` make the
 simple-root local ideal a unit. The quadratic-band allocations `(0,0),(1,0),
 (2,0)` and `B=0` are below the fixed `24`-unit budget using the reviewed
-triple-root and double-root inputs; the double-zero `C1=0` subchart is also
-bounded by the exact coefficient replay. The simple-zero chart and the
-exceptional double-zero chart `C1=2h^3q` remain OPEN, so this is a reviewed
-partial reduction rather than a `[3,2,1]` closure.
+triple-root and double-root inputs. The complete double-zero allocation
+`(0,2)` is now bounded: the `C1=0` subchart has `I_c<=6`, while the exceptional
+`C1=2h^3q` staircase has `I_c<=10` and coupled total at most `12`. The
+simple-zero chart, namely allocations `(0,1)` and `(1,1)`, remains OPEN, so
+this is still a reviewed partial reduction rather than a `[3,2,1]` closure.
 
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are

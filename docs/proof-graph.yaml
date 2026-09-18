@@ -3040,6 +3040,19 @@ nodes:
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_root_partial.py
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_partial.py
 
+- id: R29_Q3_TRIPLE_TWO_ONE_EXCEPTIONAL_DOUBLE_ZERO
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/22-triple-two-one-double-exceptional-luna-review.md
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_TWO_ONE_PARTIAL, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Bound the exceptional C1=2h^3q branch of the [3,2,1] allocation with a double zero of the global quadratic band at the double root.
+  result: "On C0=0, d0=bc, C1=2h^3q, the exact staircase has g6=P6/(2h^3q), g7 solving C2, P6-reduced g8 and g9 forcing l8=l9=0, and a g10 residual coprime to that quotient. Thus Ic<=10; the triple root has Ia=2 and the simple root Id=0, giving total <=12<24."
+  boundary: This closes only the exceptional double-zero chart in the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell. The simple-zero chart and the other [3,2,1] allocations remain open; no unrestricted JC2 conclusion is claimed.
+  files:
+  - research/r29-local-repeated-root-polar/21-triple-two-one-double-exceptional-staircase.md
+  - research/r29-local-repeated-root-polar/22-triple-two-one-double-exceptional-luna-review.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_exceptional.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
