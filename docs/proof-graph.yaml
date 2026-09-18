@@ -2789,6 +2789,28 @@ nodes:
   statement: Decide whether Chau's constraints on A_f components are equivariant under target automorphisms or yield one condition per automorphism. One packet; then rank or retire.
   boundary: Scoping item (idea K2 of docs/unorthodox-ideas.md); not an exclusion argument.
 
+
+- id: R29_Q3_FOUR_TWO_EXCLUSION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  statement: In the complete normalized smallest q=3, ell=0, r=2 source cell, the full translated opposite-face multiplicity partition [4,2] is incompatible with source submersion.
+  proof: Localizing at the multiplicity-four root without translating the source gives a reusable weight-(1,2) Hensel reduction. The b=0 and generic b!=0 strata have insufficient polar intersection. On the sole high-contact [4,2] branch, the second double root contributes one unit, so the fourfold Hensel contact would need nu=17. Exact characteristic-zero elimination of the fifth Hensel coefficient and the v^11,v^12 coefficients of the local resultant gives Groebner basis {A,B^2}, contradicting the legal branch B!=0.
+  result: The degree-six opposite-face partitions [6], [5,1], and [4,2] are closed in the normalized smallest q=3 source cell.
+  boundary: This is a source-submersion exclusion in the r=2 q=3 cell, not unrestricted JC2. The [4,1,1] and lower multiplicity partitions remain open.
+  files:
+  - research/r29-local-repeated-root-polar/03-four-two-exclusion.md
+  checker: research/r29-local-repeated-root-polar/check_four_two_exclusion.py
+
+- id: R29_Q3_FOUR_ONE_ONE_FRONTIER
+  status: OPEN
+  review: pending
+  lane: R27-A
+  depends_on: [R29_Q3_FOUR_TWO_EXCLUSION]
+  statement: Exclude or construct the complete translated opposite-face partition [4,1,1] using the reusable multiplicity-four local Hensel system.
+  strategy: With d^2-4e!=0 there is no second repeated root, so the fourfold point must supply all 24 extra opposite-infinity polar units, equivalently nu=18. Saturate the successive Hensel contact equations after the forced formulas for C0,C1,C2,D0 on the legal locus b*e*(d^2-4e)*(D0-a*b)!=0.
+  success_condition: Unit saturation excludes [4,1,1]; otherwise reconstruct an exact critical-free source candidate and send it to the R28 generic-time/Newton-edge and vertical-polar filters before returning to mate rows.
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
