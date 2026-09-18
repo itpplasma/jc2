@@ -1,145 +1,132 @@
 metadata:
-  version: r26-degree125-frontier-20260918g
+  version: r26-degree125-frontier-20260918h
   repository_status: OPEN
   terminal_success: false
-  inherits:
-  - docs/proof-graph-r25-source-degree.yaml
-  scope: unrestricted JC2 strategy reset plus standing R25 (r,s)=(2,3) fallback
-  primary_frontier: R26_F2_CONTACTFREE_Q15
-  secondary_frontier: R26_F2_HCONTACT_REMAINDER
+  inherits: [docs/proof-graph-r25-source-degree.yaml]
+  primary_frontier: R26_F2_Q16_DISCRIMINANT_ZERO
+  secondary_frontier: R26_F2_U_SIMPLE_GLOBAL_SUPPORT
   fallback_frontier: R26_RS23_G42_PACKET
   full_gate: NOT_RUN
 
 nodes:
 - id: R26_GGHV_PROP43_REFINEMENT
   status: QUOTED-CHECKED
-  statement: The GGHV sub-125 census leaves the (8,28) degree-108 row after discarding the (9,27) row, and Proposition 4.3 reduces it to two explicit Laurent/Newton configurations.
-  boundary: Imported published reduction; correctness and exhaustiveness remain dependencies.
+  statement: Published GGHV work reduces the surviving sub-125 degree-(72,108) row to two explicit Laurent/Newton configurations.
+  boundary: Imported reduction; correctness and exhaustiveness remain dependencies.
 
 - id: R26_72108_EXTERNAL_EXCLUSION
   status: EXTERNAL-EXACT-INDEPENDENTLY-AUDITED-CONDITIONAL
   depends_on: [R26_GGHV_PROP43_REFINEMENT]
-  statement: A 2026 exact-certificate artifact excludes both transcribed GGHV Proposition 4.3 systems, with an independent public replay/adjudication.
-  result: Consuming the published reduction plus audited certificate rules out (72,108) and its reversal.
-  boundary: Not PROVED HERE; GGHV exhaustiveness remains an imported dependency.
-
-- id: R26_G36_RETIREMENT
-  status: CONDITIONAL
-  depends_on: [R26_72108_EXTERNAL_EXCLUSION]
-  statement: In the standing RNS (2,3) sector, g=36 is degree pair (72,108), so its R25 packets are retired as primary work if the audited external chain is consumed.
-
-- id: R26_RS23_G42_PACKET
-  status: AUTHOR-PROOF
-  depends_on: [R26_G36_RETIREMENT]
-  statement: The next standing (2,3) gcd is g=42. The narrow packet is (u,v,e)=(10,32,53), 106<=mu<=116; mu=116 has unique infinity packet (116,1,117,118).
-  checker: research/r26-degree125-frontier/check_frontier_reset.py
+  statement: A 2026 exact-certificate artifact excludes both transcribed GGHV systems, with independent replay/adjudication.
+  result: Conditional on GGHV exhaustiveness, (72,108) and its reversal are excluded.
 
 - id: R26_MAX125_F2_FRONTIER
   status: CONDITIONAL-LITERATURE-FRONTIER
   depends_on: [R26_72108_EXTERNAL_EXCLUSION]
-  statement: Conditional on the published complete-chain/census classification and audited (72,108) exclusion, the first maximum-degree-125 candidate is Family F2 with (deg P,deg Q)=(75,125), gcd 25, ratio (3,5), A0=(5,20), A0'=(1,0), A1=(7/5,2).
-  boundary: Fixed-degree frontier only; literature classification and external exclusion are not PROVED HERE.
+  statement: The first fixed-degree frontier is conditionally Family F2 with (deg P,deg Q)=(75,125), ratio (3,5), A0=(5,20), A0'=(1,0), A1=(7/5,2).
+  boundary: Fixed-degree reduction only; not unrestricted JC2.
 
 - id: R26_F2_TORIC_RECURRENCE_CROSSWALK
   status: AUTHOR-PROOF
   depends_on: [R26_MAX125_F2_FRONTIER]
-  statement: In w=xy^5,t=y with p=t^15P,q=t^25Q and c=w*r, the literal recurrence is E_k=sum[(i-15)p_i q_j'+(25-j)p_i' q_j], zero for k<36 with E_36=-kappa. Raw leading terms are lambda_P*c^3,lambda_Q*c^5. Rows 1..4 give K1--K4; depth five has genuine quotient freedom modulo span(r^4).
+  statement: In w=xy^5,t=y,p=t^15P,q=t^25Q with c=w*r, the literal recurrence is E_k=sum[(i-15)p_i q_j'+(25-j)p_i' q_j], zero below k=36 with E_36=-kappa. Rows 1..4 give K1--K4; depth five has genuine quotient freedom modulo span(r^4).
   checker: research/r26-degree125-frontier/check_f2_first_resonance_crosswalk.py
 
 - id: R26_F2_CHAIN_DOUBLE_ROOT
   status: AUTHOR-PROOF-CONSUMING-LITERATURE
   depends_on: [R26_MAX125_F2_FRONTIER]
-  statement: GGHV Theorem 2.20 item (8) gives m_lambda=6,k0=3 for the F2 step. Since the P edge is [x*r(xy^5)]^3 and lambda!=0, the selected quartic root has multiplicity exactly two.
-  result: r has partition [2,2] or [2,1,1].
-  boundary: Imported theorem/census interface.
+  statement: GGHV Theorem 2.20 item (8) gives m_lambda=6,k0=3 for the F2 step, so the selected nonzero quartic root has multiplicity exactly two.
+  result: r has root partition [2,2] or [2,1,1].
 
-- id: R26_F2_TUNED_K7_EXCLUSION
+- id: R26_F2_ROBUST_REDUCTION
   status: AUTHOR-PROOF
   depends_on: [R26_F2_TORIC_RECURRENCE_CROSSWALK, R26_F2_CHAIN_DOUBLE_ROOT]
-  statement: Actual K5 plus exact resonance transport leaves an unavoidable Q18 pole on the tuned double-root cell; tuned is impossible.
-  checker: research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
-
-- id: R26_F2_K6_DEEP_EXCLUSION
-  status: AUTHOR-PROOF
-  depends_on: [R26_F2_TUNED_K7_EXCLUSION]
-  statement: Corrected Q19 has a unique order-five pole on the deep cell, from -(5/81)a2^3; resonance is regular and cannot cancel it.
-  result: Every double root is robust.
-  checker: research/r26-degree125-frontier/check_f2_k6_robust_normal_form.py
-
-- id: R26_F2_UNIFORM_FACTORIZATION
-  status: AUTHOR-PROOF
-  depends_on: [R26_F2_K6_DEEP_EXCLUSION]
-  statement: P14=r^2*h and P13=r*s with deg h<=3,deg s<=7. Only S22=[2,2] and S211=[2,1,1] remain.
+  statement: Actual K5/K7 kills the tuned double-root channel; corrected K6/Q19 kills the deep channel. Every double root is robust.
+  result: P14=r^2*h, P13=r*s with deg h<=3,deg s<=7.
+  checker:
+  - research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
+  - research/r26-degree125-frontier/check_f2_k6_robust_normal_form.py
 
 - id: R26_F2_ROBUST_CUSP
   status: AUTHOR-PROOF
-  depends_on: [R26_F2_UNIFORM_FACTORIZATION]
+  depends_on: [R26_F2_ROBUST_REDUCTION]
   statement: For U=3*lambda_P*s-h^2, V=27*lambda_P^2*P12-h^3, W=V-3hU, corrected Q19/Q18 residues are F6=W^2-3U^3 and F7=hF6+3U^2W.
-  result: sigma=rad(r) divides U,V,W.
+  result: sigma=rad(r) divides U and W.
   checker: research/r26-degree125-frontier/check_f2_k6_robust_normal_form.py
 
 - id: R26_F2_SECOND_Q18_HERMITE
   status: AUTHOR-PROOF
   depends_on: [R26_F2_ROBUST_CUSP]
-  statement: With sigma=d*tau,r=d^2*tau,U=d*tau*u,W=d*tau*v, the second Q18 layer is d^2 | h(v^2-3d*tau*u^3)+3d*tau*u^2v-162*lambda_P^3*d*P11*v.
-  result: Away from h-contact double roots, u=v=0 rootwise; e=d/gcd(d,h) divides u,v. If gcd(d,h)=1 then r|U,V,W. At h-contact roots an explicit P11 Hermite value is forced unless v=0.
+  statement: With r=d^2*tau and sigma=d*tau, the second Q18 layer yields the exact double-root Hermite divisibility recorded in note 04.
+  result: Away from h-contact roots U,W lift to full double-root order; at h-contact roots an explicit P11 Hermite alternative remains.
   checker: research/r26-degree125-frontier/check_f2_second_q18_hermite.py
 
-- id: R26_F2_CONTACTFREE_Q17
+- id: R26_F2_GLOBAL_Q16_LIFT
   status: AUTHOR-PROOF
   depends_on: [R26_F2_SECOND_Q18_HERMITE]
-  statement: In gcd(d,h)=1, the depth-five resonance has exact transport L=eta*t^5/(wr*Ahat^(1/3)) through depth nine. The Q17 numerator is 5*lambda_Q*w*(h*v-81*lambda_P^3*P11)^2+r*R17.
-  result: sigma divides E=h*v-81*lambda_P^3*P11.
-  checker: research/r26-degree125-frontier/check_f2_contactfree_q17.py
+  statement: The raw Q16 leading polynomial has unique W^3 lowest term if an h-contact double root has ord W=1; hence that escape is impossible. Globally r|W, r|hU, and r|U^2.
+  result: Define polynomial A=U^2/r, Y=hU/r, Z=W/r with syzygy hA=UY. This supersedes the older h-contact organization.
+  checker: research/r26-degree125-frontier/check_f2_q17_q16_hermite.py
+  files: [research/r26-degree125-frontier/05-f2-q17-q16-hermite-collapse.md]
 
-- id: R26_F2_CONTACTFREE_Q16_CUSP
+- id: R26_F2_Q17_ARTIN_QUADRATIC
   status: AUTHOR-PROOF
-  depends_on: [R26_F2_CONTACTFREE_Q17]
-  statement: Write E=d*tau*z and q=v-3hu. After Q17 cancellation the remaining Q16 denominator is r=d^2*tau. Its double-root value residue is q^3+9*h*tau*z^2, while its simple-root residue forces tau|q.
-  result: Q16 does not automatically force d|z; the first residue is another cusp.
-  checker: research/r26-degree125-frontier/check_f2_contactfree_q16_cusp.py
+  depends_on: [R26_F2_GLOBAL_Q16_LIFT]
+  statement: With X=81*lambda_P^3*P11, Q17 reduces modulo r to X^2-(3A+2hZ)X+L8=0, where L8=3A^2-3hYA+6hAZ-UZ^2+h^2Z^2. Its discriminant is Delta=-3A^2+12UY^2-12UYZ+4UZ^2.
+  result: The quadratic is locally soluble in the abstract Artin quotient; Q17 alone is not a contradiction or native-support theorem.
+  checker: research/r26-degree125-frontier/check_f2_q17_q16_hermite.py
 
-- id: R26_F2_CONTACTFREE_Q16_HERMITE
+- id: R26_F2_U_SIMPLE_Q16
   status: AUTHOR-PROOF
-  depends_on: [R26_F2_CONTACTFREE_Q16_CUSP]
-  statement: The coefficient of the reduced Q16 numerator linear in d is -90*tau*z*(-243*lambda_P^4*P10+q*u*w). At a double root the complete d^2 divisibility condition is the cusp C=q^3+9h*tau*z^2=0 plus w*C'+18*d'*tau*z*(243*lambda_P^4*P10-q*u*w)=0.
-  result: Since h*tau!=0 at contact-free double roots, there are two exact local types. V has q=z=0 and no Q16 constraint on P10. NV has q,z!=0 and P10 is uniquely determined by 243*lambda_P^4*P10=q*u*w-w*C'/(18*d'*tau*z). Thus S22 has VV,V-NV,NV-NV and S211 has Vss,NVss, with tau|q on simple roots.
-  checker: research/r26-degree125-frontier/check_f2_contactfree_q16_hermite.py
-  files:
-  - research/r26-degree125-frontier/07-f2-contactfree-q16-hermite.md
+  depends_on: [R26_F2_Q17_ARTIN_QUADRATIC]
+  statement: The first Q16 residue is H16=9A^2h-4AUZ-6AXh+2UXZ+X^2h-2XZh^2+Z^2h^3. At a double root with ord U=1, Q17 gives t^2-3t+3=0 for t=X/A and Q16 forces 3Y=2Z.
+  result: For the U-simple divisor a=d/gcd(d,u), where U=sigma*u, one has a|h and a|(3Y-2Z). The finite classes are S22 deg a=0,1,2 and S211 deg a=0,1.
+  checker: research/r26-degree125-frontier/check_f2_q17_q16_hermite.py
+
+- id: R26_F2_U_SIMPLE_P10_PIVOT
+  status: AUTHOR-PROOF
+  depends_on: [R26_F2_U_SIMPLE_Q16]
+  statement: Let C=X-hZ-(3/2)A. Exactly 4C^2-Delta=4Q8(X). The coefficient of P10 in the final Q16 Hermite layer is a nonzero unit multiple of C. At U-simple double roots Delta=-3A^2 is a unit, so C is a unit and Q16 determines P10 uniquely.
+  boundary: Local solvability does not prove the native P10 band can realize all required values simultaneously.
+  checker: research/r26-degree125-frontier/check_f2_q17_q16_hermite.py
+
+- id: R26_F2_Q16_DISCRIMINANT_ZERO
+  status: OPEN
+  depends_on: [R26_F2_Q17_ARTIN_QUADRATIC, R26_F2_U_SIMPLE_P10_PIVOT]
+  statement: Compute the final Q16 Hermite layer on discriminant-zero cells: simple roots and double roots with ord U>=2, where the P10 pivot C is nonunit.
+  strategy:
+  - Start with a=1, where r|U,V,W globally.
+  - Reduce the final Q16 layer by Q17, hA=UY, and H16 before introducing new variables.
+  - Determine whether it yields a new divisibility, a nonunit Hermite equation, or a contradiction with literal P10 support.
+  - Then combine these conditions with the U-simple unit-pivot P10 values for deg a>0.
+  success_condition: Exclude a finite class, force a strict new source divisibility, or reconstruct its exact Q16-compatible source-band survivor.
+  first_unsupported_implication: Compatibility of the abstract Q17 quadratic and U-simple local P10 pivots does not settle the discriminant-zero Hermite cells or global native interpolation.
+
+- id: R26_F2_CONTACTFREE_SUBLANE
+  status: CONSISTENT-SUBCASE
+  depends_on: [R26_F2_GLOBAL_Q16_LIFT]
+  statement: The contact-free notes 05/06/07 derive sigma|E, the Q16 cusp, and V/NV P10 conditions. They agree with the stronger global Q17/Q16 packet on common scope but are no longer the primary organization.
 
 - id: R26_F2_CONTACTFREE_Q15
-  status: OPEN
-  depends_on: [R26_F2_CONTACTFREE_Q16_HERMITE]
-  statement: Close the five contact-free Q16 patterns at literal depth ten Q15. A new homogeneous resonance appears because (25-10)/5=3 is integral, so the depth-five transport cannot be extrapolated without an additional mode.
-  strategy:
-  - Introduce the genuine depth-ten resonance explicitly.
-  - Impose tau|q, V conditions q=z=0, and NV P10 Hermite values before expansion.
-  - Compute the first Q15 residue and its dependence on the new global resonance scalar.
-  - Test whether one resonance can satisfy all local requirements in VV,V-NV,NV-NV,Vss,NVss.
-  - Kill a pattern by an exact resultant/compatibility certificate or reconstruct its source-band survivor.
-  first_unsupported_implication: No exact Q15 compatibility calculation has yet consumed the new depth-ten resonance.
+  status: PARKED
+  statement: Depth ten Q15 introduces a new homogeneous resonance. Do not move there until the unresolved discriminant-zero Q16 cells are consumed.
 
-- id: R26_F2_HCONTACT_REMAINDER
-  status: OPEN
-  depends_on: [R26_F2_SECOND_Q18_HERMITE]
-  statement: Remaining contact classes are S22 with deg gcd(d,h)=1,2 and S211 with degree 1. Consume the exact second-Q18 P11 Hermite values before later-row elimination.
-
-- id: R26_F2_FOUR_STRATA_HERMITE
-  status: SUPERSEDED
-  statement: RR,DR,Rss,Dss are obsolete after K6/cusp/Hermite reductions.
+- id: R26_RS23_G42_PACKET
+  status: FALLBACK
+  statement: The standing (2,3) fallback is g=42; the narrow packet is (u,v,e)=(10,32,53), 106<=mu<=116, with unique mu=116 infinity packet (116,1,117,118).
 
 blocked_inferences:
-- The external (72,108) exclusion and published F2 classification are imported dependencies, not PROVED HERE.
+- External (72,108) exclusion and published F2 classification are imported dependencies, not PROVED HERE.
 - The raw toric factor is c=w*r; do not drop w.
 - Do not assume unproved later-band endpoints.
-- The depth-five resonance is genuine; depth ten introduces another resonance and must be treated explicitly.
-- sigma|E does not imply r|E; Q16 explicitly exposes a nontrivial cusp instead.
+- Local Artin solvability of Q17 does not imply native P11 interpolation.
+- A unit P10 pivot at U-simple roots does not imply global native P10 interpolation.
+- Do not march to depth ten before consuming Q16 discriminant-zero cells; a new resonance enters there.
 - No fixed-degree result is unrestricted JC2.
 
 ranked_next_work:
-- Derive Q15 on the five contact-free V/NV patterns with the depth-ten resonance included.
-- Then close the h-contact classes using the second-Q18 P11 jets.
-- Hostile-review notes 03--07 and replay scoped exact checkers before promotion beyond AUTHOR-PROOF.
-- Audit the (72,108) external chain if internal promotion becomes strategically necessary.
+- Finish the final Q16 Hermite layer on discriminant-zero cells, starting with a=1.
+- Combine it with U-simple P10 pivots for deg a>0 and test native interpolation exactly.
+- Only then move to Q15 with the new depth-ten resonance.
+- Hostile-review the global Q17/Q16 collapse and exact checker before promotion beyond AUTHOR-PROOF.
 - Keep g=42 as fallback only after a proved F2 structural dead end.
