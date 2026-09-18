@@ -21,7 +21,13 @@ def kummer_case(r: int, s: int) -> None:
     coeff = sp.Poly(inv, z).coeff_monomial(z ** (r - 1))
     assert sp.simplify(coeff - expected) == 0
 
-    norm = sp.resultant(W, D - Q, z)
+    # Resultants are unchanged after reducing the second argument modulo the
+    # monic first argument.  Do that explicitly: SymPy 1.14 can return the
+    # wrong global sign for resultant(z**r-p, D-z**s, z) when s>r and some
+    # parity combinations, although D-z**s and its remainder agree on every
+    # root of W.  The reduced oracle is mathematically equivalent and stable.
+    Qred = sp.rem(Q, W, z, domain=domain)
+    norm = sp.resultant(W, D - Qred, z)
     assert sp.simplify(norm - (D**r - p**s)) == 0
 
 
