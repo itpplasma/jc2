@@ -1326,7 +1326,7 @@ nodes:
   depends_on:
   - R24_NATIVE_ARBITRARY_DEPTH_SATURATION
   statement: In the q=3 ell=0 family P=(y^2(x^2y-1))^r+lambda x, one fixed literal source admits polynomial mates in growing RNS rectangles that shadow the terminal Keller system to arbitrarily large depth, with infinitely many coprime face exponent pairs.
-  result: No contradiction at a row depth bounded only by the fixed source, Delta, r or the finite leakage algebra can be a uniform closer. The source family itself is not Keller: its explicit critical algebra is nonzero.
+  result: 'No contradiction at a row depth bounded only by the fixed source, Delta, r or the finite leakage algebra can be a uniform closer. The source family itself is not Keller: its explicit critical algebra is nonzero.'
   boundary: Control family only; it does not exclude a mate-degree-dependent last-row theorem or a submersion-coupled obstruction.
   files:
   - research/r24-common-prefix/09-q3-arbitrary-depth-shadow-and-submersion-pivot.md
