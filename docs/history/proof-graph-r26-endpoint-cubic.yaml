@@ -2,7 +2,7 @@ metadata:
   version: r26-endpoint-s211-simple-orbit-20260918
   repository_status: OPEN
   terminal_success: false
-  inherits: [docs/proof-graph-r26-endpoint.yaml]
+  inherits: [docs/history/proof-graph-r26-endpoint.yaml]
   primary_frontier: R26_F2_S211_SIMPLE_ORBIT_RESONANCE_ELIMINATION
   secondary_frontiers:
   - R26_F2_S211_SYMMETRY_BREAKING_REMAINDER
