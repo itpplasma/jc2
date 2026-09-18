@@ -1,12 +1,13 @@
 metadata:
-  version: r26-degree125-frontier-20260918e
+  version: r26-degree125-frontier-20260918f
   repository_status: OPEN
   terminal_success: false
   inherits:
   - docs/proof-graph-r25-source-degree.yaml
   scope: unrestricted JC2 strategy reset plus standing R25 (r,s)=(2,3) fallback
-  primary_frontier: R26_F2_HCONTACT_Q17
-  secondary_frontier: R26_RS23_G42_PACKET
+  primary_frontier: R26_F2_CONTACTFREE_Q16
+  secondary_frontier: R26_F2_HCONTACT_REMAINDER
+  fallback_frontier: R26_RS23_G42_PACKET
   full_gate: NOT_RUN
 
 nodes:
@@ -81,7 +82,7 @@ nodes:
 - id: R26_F2_K6_DEEP_EXCLUSION
   status: AUTHOR-PROOF
   depends_on: [R26_F2_ACTUAL_K5, R26_F2_TUNED_K7_EXCLUSION]
-  statement: On the remaining deep double-root cell, the corrected Q19 common-power coefficient has a unique pole of order five coming from -(5/81)a2^3; the transported depth-five resonance is regular and cannot cancel it.
+  statement: On the remaining deep double-root cell, corrected Q19 has a unique pole of order five from -(5/81)a2^3; the transported depth-five resonance is regular and cannot cancel it.
   result: The deep channel is impossible. Every double root is robust.
   checker: research/r26-degree125-frontier/check_f2_k6_robust_normal_form.py
   files:
@@ -90,14 +91,14 @@ nodes:
 - id: R26_F2_UNIFORM_FACTORIZATION
   status: AUTHOR-PROOF
   depends_on: [R26_F2_K6_DEEP_EXCLUSION]
-  statement: Simple roots give ord(P14)>=2,ord(P13)>=1 and double roots now give ord(P14)>=4,ord(P13)>=2. Hence P14=r^2*h and P13=r*s with deg h<=3 and deg s<=7.
-  result: The older RR/DR/Rss/Dss decoration is superseded; only root partitions S22=[2,2] and S211=[2,1,1] remain.
+  statement: Simple roots give ord(P14)>=2,ord(P13)>=1 and double roots give ord(P14)>=4,ord(P13)>=2. Hence P14=r^2*h and P13=r*s with deg h<=3 and deg s<=7.
+  result: Only root partitions S22=[2,2] and S211=[2,1,1] remain.
   checker: research/r26-degree125-frontier/check_f2_k6_robust_normal_form.py
 
 - id: R26_F2_ROBUST_CUSP
   status: AUTHOR-PROOF
   depends_on: [R26_F2_UNIFORM_FACTORIZATION]
-  statement: Define U=3*lambda_P*s-h^2, V=27*lambda_P^2*P12-h^3, W=V-3*h*U. The corrected Q19/Q18 residues satisfy F6=W^2-3U^3 and F7=hF6+3U^2W. Their only common root is U=V=W=0.
+  statement: Define U=3*lambda_P*s-h^2, V=27*lambda_P^2*P12-h^3, W=V-3*h*U. The corrected Q19/Q18 residues satisfy F6=W^2-3U^3 and F7=hF6+3U^2W, whose only common zero is U=V=W=0.
   result: With sigma=rad(r), every actual F2 survivor satisfies sigma|U,V,W.
   checker: research/r26-degree125-frontier/check_f2_k6_robust_normal_form.py
   files:
@@ -106,30 +107,45 @@ nodes:
 - id: R26_F2_SECOND_Q18_HERMITE
   status: AUTHOR-PROOF
   depends_on: [R26_F2_ROBUST_CUSP]
-  statement: Write sigma=d*tau and r=d^2*tau, where d is the squarefree product of double roots and tau the product of simple roots. With U=d*tau*u and W=d*tau*v, the full Q18 numerator has I7=5wF7+rG7 and G7 mod r=-810*lambda_P^3*w*P11*W. The second polynomiality layer is exactly d^2 | B-162*lambda_P^3*d*P11*v, where B=h(v^2-3*d*tau*u^3)+3*d*tau*u^2*v.
-  result: At every double root alpha with h(alpha)!=0 one has u(alpha)=v(alpha)=0. If h(alpha)=0, either v(alpha)=0 or 162*lambda_P^3*d'(alpha)P11(alpha)=h'(alpha)v(alpha)+3*d'(alpha)tau(alpha)u(alpha)^2. Globally e=d/gcd(d,h) divides both u and v; if gcd(d,h)=1 then r|U,V,W.
+  statement: Write sigma=d*tau and r=d^2*tau, with d the squarefree product of double roots and tau the product of simple roots. With U=d*tau*u and W=d*tau*v, the full Q18 second layer is d^2 | B-162*lambda_P^3*d*P11*v, where B=h(v^2-3*d*tau*u^3)+3*d*tau*u^2*v.
+  result: At every double root alpha with h(alpha)!=0, u(alpha)=v(alpha)=0. At h(alpha)=0, either v(alpha)=0 or 162*lambda_P^3*d'(alpha)P11(alpha)=h'(alpha)v(alpha)+3*d'(alpha)tau(alpha)u(alpha)^2. Globally e=d/gcd(d,h) divides u and v; if gcd(d,h)=1 then r|U,V,W.
   checker: research/r26-degree125-frontier/check_f2_second_q18_hermite.py
   files:
   - research/r26-degree125-frontier/04-f2-second-q18-hermite.md
-  - research/r26-degree125-frontier/check_f2_second_q18_hermite.py
 
-- id: R26_F2_HCONTACT_Q17
+- id: R26_F2_CONTACTFREE_Q17
+  status: AUTHOR-PROOF
+  depends_on: [R26_F2_SECOND_Q18_HERMITE]
+  statement: In the contact-free class gcd(d,h)=1, write U=r*u and W=r*v. The depth-five logarithmic resonance has exact transport L=eta*t^5/(c*Ahat^(1/3)), so through depth nine Bhat=Ahat^(5/3)-eta/(3c)t^5*Ahat^(4/3)+O(t^10). The literal Q17 numerator is 5*lambda_Q*w*(h*v-81*lambda_P^3*P11)^2+r*R17.
+  result: Polynomiality forces sigma | h*v-81*lambda_P^3*P11. The resonance parameter does not alter this root residue.
+  checker: research/r26-degree125-frontier/check_f2_contactfree_q17.py
+  files:
+  - research/r26-degree125-frontier/05-f2-contactfree-q17.md
+
+- id: R26_F2_CONTACTFREE_Q16
+  status: OPEN
+  depends_on: [R26_F2_CONTACTFREE_Q17]
+  statement: Put E=h*v-81*lambda_P^3*P11=sigma*z. The literal depth-nine Q16 expression has denominator r^2 and first raw residue proportional to h*E^2. Extract the double-root derivative layer after inserting E=sigma*z.
+  first_unsupported_implication: Q17 fixes only sigma|E; it is not yet known whether Q16 forces the multiplicity upgrade r|E, equivalently d|z, or leaves a nontrivial derivative Hermite relation.
+  strategy:
+  - Work entirely in reduced variables d,tau,h,u,v,z.
+  - Keep the exact transported depth-five resonance.
+  - Compute the Q16 double-root derivative coefficient exactly.
+  - If d|z follows, record the full-order lift; otherwise record the exact surviving jet and march only that finite system.
+  success_condition: Exclude the contact-free class, force a strict additional full-multiplicity lift, or reconstruct its exact next-row survivor.
+
+- id: R26_F2_HCONTACT_REMAINDER
   status: OPEN
   depends_on: [R26_F2_SECOND_Q18_HERMITE]
-  statement: Close the five finite h-contact degree classes: S22 with deg gcd(d,h)=0,1,2 and S211 with degree 0,1. Attack the contact-free class first, where r|U,V,W, then compute the first literal Q17 residue. On h-contact roots consume the exact P11 Hermite value before forming any resultant/cokernel.
-  first_unsupported_implication: The second-Q18 Hermite divisor does not yet exclude all contact classes or determine an exact later-row survivor.
+  statement: After the contact-free classes, the remaining h-contact degree classes are S22 with deg gcd(d,h)=1,2 and S211 with degree 1. At every contact root use the exact second-Q18 P11 Hermite value before any later-row elimination.
   strategy:
-  - Reduce the contact-free class by U=r*u1, V=r*v1 before expanding Q17.
-  - Use only actual literal band-degree bounds and keep the depth-five resonance parameter.
-  - For h-contact classes impose the exact rootwise P11 values from R26_F2_SECOND_Q18_HERMITE.
-  - Compute a small exact Hermite/cokernel determinant or resultant for each surviving class.
-  - Kill a class by an exact certificate or reconstruct and march only an exact survivor.
-  success_condition: All five contact classes are excluded, or an exact compatible source-band survivor is lifted to the next literal row.
+  - Consume the exact contact-root P11 value, not only root counts.
+  - Form reduced Hermite/cokernel systems using literal degree bounds.
+  - Kill or reconstruct each class exactly.
 
 - id: R26_F2_FOUR_STRATA_HERMITE
   status: SUPERSEDED
-  depends_on: [R26_F2_UNIFORM_FACTORIZATION]
-  statement: The older RR,DR,Rss,Dss frontier from note 02 is obsolete because corrected K6 eliminates every deep root and note 03 reduces to S22/S211.
+  statement: The older RR,DR,Rss,Dss frontier is obsolete after corrected K6 and the cusp/Hermite reductions.
 
 blocked_inferences:
 - The external degree-(72,108) exclusion is not PROVED HERE merely because public repositories agree.
@@ -137,14 +153,13 @@ blocked_inferences:
 - The corrected raw toric leading factor is c=w*r; do not revert to powers of r alone.
 - Do not assume far endpoints for depth-five or later bands from an unproved carrier attachment.
 - The depth-five resonance scalar is genuine and must be transported unless an exact row eliminates it.
-- Radical cusp divisibility sigma|U,V does not automatically imply full r-divisibility; note 04 proves the upgrade only away from h-contact double roots.
-- The R24/R25 nodal-cubic machinery is specialized to the (2,3) sector and does not transfer automatically to F2.
-- The g=42 packet is fallback, not the globally first fixed-degree target under the conditional degree reset.
+- sigma|U,V does not automatically imply r|U,V; the full lift currently follows only in the contact-free class from the second-Q18 Hermite theorem.
+- sigma|E at Q17 does not automatically imply r|E; that is precisely the Q16 frontier.
 - No fixed-degree exact certificate is an unrestricted proof of JC2.
 
 ranked_next_work:
-- Close the contact-free F2 class gcd(d,h)=1 using r|U,V,W and the first literal Q17 residue.
-- Then close the four remaining h-contact degree classes using the exact second-Q18 P11 Hermite jets.
-- Hostile-review notes 03--04 and replay their scoped exact checkers before promoting beyond AUTHOR-PROOF.
-- Independently audit the (72,108) external certificate chain if promotion of the conditional degree reset becomes strategically necessary.
-- Keep the g=42 first packet as fallback only after a proved F2 structural dead end.
+- Compute the contact-free Q16 double-root derivative layer and test whether d|z.
+- Then close the remaining h-contact classes with the exact P11 contact jets.
+- Hostile-review notes 03--05 and replay scoped exact checkers before promotion beyond AUTHOR-PROOF.
+- Independently audit the (72,108) external chain if promotion of the conditional degree reset becomes strategically necessary.
+- Keep g=42 as fallback only after a proved F2 structural dead end.
