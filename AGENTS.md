@@ -3,8 +3,8 @@
 The immutable target is original unrestricted JC2 over C, with all four
 polynomial inverse identities, or an exact genuine plane Keller
 counterexample (`docs/target.md`). The target remains OPEN. The mission is
-to close it by whichever route `PLAN.md` names as primary - currently the
-RNS/degree-descent route, with the legacy corner machine as a fallback - and
+to close it by whichever route `PLAN.md` names as primary - currently the R27
+uniform lanes of PLAN.md (trace-residue bridge primary) - and
 to deliver the proof as a paper, as the producer `jc2_of_mu_one_producer` of
 `itpplasma/jc2-formal`, and as a Palomar package.
 
@@ -173,7 +173,9 @@ candidate (SHA256), a checker with an independent oracle, and a written
 review recorded in `chris-wave-independent-reviews-20260913.md` or its
 successor. Finite computation is a proof only of the fixed system it
 computes; an exact computer-algebra certificate for a fixed (m,n) is a proof
-for that (m,n) and nothing more.
+for that (m,n) and nothing more. A node created after R22 carries no status
+above OPEN without a `review:` field naming a reviewer other than its author;
+`pending` is allowed only for AUTHOR-PROOF and is counted in `PLAN.md`.
 
 ```text
 finite computation != universal proof
