@@ -4,7 +4,7 @@
 ## Evidence contract
 Terminal success means a polynomial inverse with all four identities, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `QUOTED-CHECKED`, `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`, `AUTHOR-PROOF`, `CONDITIONAL`, and `OPEN` distinct. Fixed-degree exclusions are not unrestricted JC2.
 
-Primary R26 delta graph: `docs/proof-graph-r26-q13.yaml`. The older `docs/proof-graph.yaml` remains the inherited global graph and is not evidence of R26 promotion.
+Primary R26 endpoint graph: `docs/proof-graph-r26-endpoint.yaml`. The older R26 and historical graphs remain provenance, not evidence promotion.
 
 ## Conditional degree reset
 The published GGHV complete-chain/census work leaves `(72,108)` (up to reversal) as the only degree pair below maximum degree `125`; Proposition 4.3 reduces its surviving row to two Laurent/Newton systems. Public 2026 certificate projects exclude both transcribed systems, but the degree conclusion remains conditional on the correctness/exhaustiveness of the GGHV reduction.
@@ -43,159 +43,205 @@ P13=r s,   deg s<=7;
 root partition only [2,2] or [2,1,1].
 ```
 
-Write `r=d^2 tau`, `sigma=d tau`, and define
-
-```text
-U=3 lambda_P s-h^2,
-V=27 lambda_P^2 P12-h^3,
-W=V-3hU.
-```
-
-The global Q17/Q16 packet gives, at AUTHOR-PROOF scope,
+Write `r=d^2 tau`, `sigma=d tau`. The global Q17/Q16 packet gives, at AUTHOR-PROOF scope,
 
 ```text
 r|W, r|hU, r|U^2.
 ```
 
-## Zero-row frontier is exhausted at current scope
-### `a=1`
-With `a=d/gcd(d,u)`, the full-lift class `a=1` has been carried through Q15, Q13 and Q12. The strongest global lifts are
+## Zero-row classification is exhausted at current scope
+The complete surviving split has now been consumed:
+
+```text
+deg a>0  -> impossible at Q15;
+a=1      -> only surviving F2 class.
+```
+
+For `a=1`, the Q15/Q13/Q12 chain gives the strongest global lifts
 
 ```text
 U=r u,
 W=r v,
-r | E,
-sigma | F10,
-sigma*b | F10 at non-contact double roots,
+r|E,
+sigma|F10,
+sigma*b|F10 at non-contact double roots,
 F10=243 lambda_P^4 P10+w h z1,
 b=d/gcd(d,h).
 ```
 
-The Q13 non-contact residual is the exact cusp
+The Q13 non-contact residual is the exact cusp `Y^2+C^3=0`. Q12 is compatible: nonsingular cells have a `P8` Hermite pivot, singular cells acquire `C'=Y'=0`, and contact zero-`z` cells have exact controls. An original-polynomial common-power pair `P=H^3,Q=H^5` survives every zero row with Jacobian zero. Therefore another blind zero-row descent is not a valid universal closer.
+
+Key packets:
 
 ```text
-Y^2+C^3=0.
+research/r26-degree125-frontier/12-f2-a1-q12-after-q13.md
+research/r26-degree125-frontier/14-f2-degapos-q15-pole.md
 ```
 
-Q12 does not close it:
+## First nonzero Keller row: endpoint compression
+The live producer is `E_36=-kappa`. Note 15 rewrites the entire numerator through
 
 ```text
-nonsingular cusp     -> P8 Hermite pivot;
-singular cusp        -> C'=Y'=0, compatible;
-contact zero-z cells -> exact compatible controls.
+L=log(q^3/p^5)
 ```
 
-Most importantly, note 12 gives an original-polynomial common-power control
+and proves that a first zero-row ratio defect can occur only at depths
 
 ```text
-P=H^3, Q=H^5, J(P,Q)=0
+5,10,15,20,25,30,35.
 ```
 
-which survives every zero row. Therefore another blind descent Q11/Q10 cannot be a universal Keller closer unless it uses information absent from this control.
-
-### `deg a>0`
-The complete Q16 class table had exact native survivors in all remaining classes:
+The endpoint value at `w=0` is only the affine determinant:
 
 ```text
-S22 : deg a=2,
-S22 : deg a=1,
-S211: deg a=1.
+E_36(0)=-J(P,Q)(0,0)=-kappa.
 ```
 
-Note 14 then kills every one at Q15. At any U-simple double root the literal Q15 row has the unavoidable pole
+So the useful information is the nonconstant endpoint, not its affine constant.
+
+## Double-root endpoint deflation
+At every root of the squarefree double-root divisor `d`, the early raw bands satisfy
 
 ```text
-[q^-5] Q15
- = - U1 lambda_Q alpha^2
-     /(3^12 R0^5 lambda_P^10)
-   * (5 R0^2 X0^2-20 R0 U1^2 X0+21 U1^4).
+p_i=p_i'=0, 0<=i<3;
+q_j=q_j'=0, 0<=j<5.
 ```
 
-Using the Q17 equation `t^2-3t+3=0`, the bracket reduces to `6-5t`; the resultant is `21`, hence the pole cannot vanish. Therefore
+Defining shifted tails
 
 ```text
-boxed: deg a>0 impossible,
-boxed: a=1 is the only F2 class left.
+pbar=sum_a p_(a+3)t^a,
+qbar=sum_b q_(b+5)t^b,
 ```
+
+gives exactly
+
+```text
+E_(k+8) == Ebar_k (mod d),
+Ebar_k == 0       (mod d), k!=28,
+Ebar_28 == -kappa (mod d).
+```
+
+Thus the nonzero endpoint drops from depth `36` to depth `28` at every double root. The deflated leading first-Hermite jet is again a `(3,5)` common-power pair. At a non-contact double root
+
+```text
+chi=w h/(3 lambda_P)
+```
+
+is a unit and the principal endpoint operator is
+
+```text
+D28(ell)=4 chi ell'+28 chi' ell.
+```
+
+Therefore the homogeneous endpoint operator alone has no local non-contact pole obstruction. The divided lower rows `E33,E34,E35` must be kept.
 
 Packets:
 
 ```text
-research/r26-degree125-frontier/12-f2-a1-q12-after-q13.md
-research/r26-degree125-frontier/13-f2-degapos-q16-survivors.md
-research/r26-degree125-frontier/14-f2-degapos-q15-pole.md
+research/r26-degree125-frontier/16-f2-endpoint-double-root-deflation.md
+research/r26-degree125-frontier/17-f2-deflated-leading-jet.md
 ```
 
-## Primary open producer: first nonzero Keller row
-The zero rows no longer distinguish the surviving `a=1` class from the common-power Jacobian-zero control. The live producer is now the first nonzero row `E_36=-kappa`.
-
-Note 15 compresses it to one scalar ratio defect. Put
+## New global endpoint normal form and exact root passports
+The complete zero-row resonance ladder can be absorbed before the endpoint. In `C(w)[[t]]` let
 
 ```text
-L=log(q^3/p^5).
+h=(p/lambda_P)^(1/3), h(0,w)=c=w r.
 ```
 
-Then exactly
+Every zero row through depth `35` is represented by one dependent Laurent polynomial
 
 ```text
-F=-15 p q_w+25 p_w q+t(p_t q_w-p_w q_t)
- =p q[-5L_w+(t/3)((log p)_t L_w-(log p)_w L_t)],
-F=-kappa t^36.
+q_dep=sum_(k=0)^7 beta_k t^(5k) h^(5-k),
+q-q_dep=t^36 rho+O(t^37).
 ```
 
-If `L_m t^m` is the first nonzero ratio defect in a zero row, then
+Each summand has identically zero toric Jacobian with `p`. Setting
 
 ```text
-5 c L_m'+m c' L_m=0,
-c=w r,
+A=c^2 rho,
+K=kappa/(3 lambda_P)
 ```
 
-hence `L_m=gamma c^(-m/5)`. Since `c` has a simple zero at `w=0`, rationality forces `5|m`; this exactly explains the five-step resonance ladder.
-
-The endpoint value at `w=0` is not a new obstruction:
+reduces the entire first nonzero endpoint to
 
 ```text
-E_36(0)
- =-p10'(0)q26(0)+p16(0)q20'(0)
- =-J(P,Q)(0,0)
- =-kappa.
+boxed: 5 c A'+c' A=K, K!=0.
 ```
 
-Thus the useful endpoint object is the nonconstant reduced row
+Rational solvability now classifies the only two surviving quartic root partitions.
+
+### `[2,2]`
+If
 
 ```text
-Ehat_36=(E_36+kappa)/w,
-boxed: Ehat_36=0,
-deg_w Ehat_36<=32.
+r=gamma(w-a)^2(w-b)^2,
 ```
 
-Packet and exact scoped checker:
+then endpoint solvability is equivalent to
 
 ```text
-research/r26-degree125-frontier/15-f2-endpoint-ratio-defect.md
-research/r26-degree125-frontier/check_f2_endpoint_ratio_defect.py
+boxed: a^2-3ab+b^2=0,
+```
+
+or `(a+b)^2=5ab`. Up to scaling,
+
+```text
+a/b=(3+sqrt(5))/2 or (3-sqrt(5))/2.
+```
+
+An exact rational endpoint solution exists on this locus, so this is a reduction, not a contradiction.
+
+### `[2,1,1]`
+If
+
+```text
+r=gamma(w-a)^2(w-b)(w-d),
+```
+
+then endpoint solvability is equivalent to
+
+```text
+boxed: b+d=3a,
+boxed: bd=3a^2.
+```
+
+After scaling `a=1`, the simple roots are `(3+-i sqrt(3))/2`. This passport also has an exact rational endpoint solution.
+
+Packet and checker:
+
+```text
+research/r26-degree125-frontier/18-f2-endpoint-dependent-normal-form.md
+research/r26-degree125-frontier/check_f2_endpoint_dependent_normal_form.py
 ```
 
 ## Exact next work
-1. Express the already-known `a=1` zero-row solution in ratio-defect variables through the resonance depths `5,10,...,35`.
-2. Substitute that quotient into the exact endpoint identity and form `Ehat_36`, with the affine constant removed from the outset.
-3. Reduce `Ehat_36` first modulo `r`, then modulo `d` and `tau` if the root strata separate. The roots of `r` are nonzero, so the `w=0` affine tautology cannot absorb the residue.
-4. Test whether late native bands can interpolate every endpoint residue. If yes, record that as a proved endpoint interpolation dead end; do not resume the zero-row staircase.
-5. If an endpoint residue survives, convert it into a global divisor/degree contradiction in the original polynomial ring and only then claim fixed-degree F2 exclusion.
-6. Reconstruct every exact survivor. A row-system witness is not a Keller counterexample.
+The endpoint is no longer an unrestricted quartic calculation. Work only on the two explicit passports.
 
-Do not replace this by a raw full `St(75,125)` Groebner computation.
+1. **S22 golden passport:** impose `a^2-3ab+b^2=0` before reducing the divided forms of `E33,E34,E35`. Use both double-root Hermite cells simultaneously. Insert the forced one-jets into `Ebar_28=-kappa` and compare with the unique rational endpoint solution.
+2. **S211 passport:** scale the double root to `a=1`, fix the simple roots by `z^2-3z+3`, and combine the one double-root endpoint cell with the two fixed simple-root constraints.
+3. **Contact cells:** do not divide by `h` or `chi`. Carry raw `pbar,qbar` Hermite jets directly into the deflated endpoint.
+4. If a late native band supplies a genuinely free compatible one-jet, reconstruct the exact endpoint-compatible row-system control and close that local mechanism as interpolation-compatible.
+5. If the divided rows force a mismatch with the unique rational endpoint solution, exclude that passport in the literal original-polynomial system.
+6. Only after both passports are excluded may Family F2 be declared impossible; even then the result remains conditional on the imported fixed-degree reduction and does not settle unrestricted JC2.
+
+Do not resume the Q11/Q10 zero-row staircase and do not replace the finite passport problem by a raw full `St(75,125)` Groebner computation.
+
+## Literature boundary
+Fresh September-2026 search still finds the plane problem open. Public `(75,125)` work reports exact carrier/root-jet and terminal-residue structures but does not claim a degree-case exclusion. A public terminal-residue computation contains a quadratic whose root sum/product satisfy the same symmetric S22 relation `S^2=5P`; this is a consistency signal only and is not used as proof here.
 
 ## Branch / queue audit
-The live worker refs inspected in this wave are old provenance lanes behind `main`; no mergeable mathematical delta was found. There are no open issues or pull requests carrying a competing frontier packet.
+The four R22 worker refs are strict ancestors of current `main` with `ahead_by=0`. The R16 controller has one stale pre-R24 dashboard commit ahead of its old base and is roughly two hundred commits behind the current frontier; its mathematical evidence was already consumed. No merge is justified.
 
 ## Fallback and ranked tactics
 If F2 reaches a proved structural dead end, the standing `(2,3)` fallback is `g=42`, with packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`; the `mu=116` infinity packet is `(116,1,117,118)`.
 
-1. **Primary:** quotient the full `a=1` zero-row normal form into `Ehat_36` and compute its residue modulo `r`.
-2. **Review:** hostile-review the Q15 U-simple pole and the earlier global Q17/Q16/Q13 lifts before any evidence promotion.
-3. **External dependency:** audit `(72,108)` internally only if promotion becomes strategically necessary.
-4. **Fallback:** use `g=42` only after a proved F2 structural dead end.
-5. **Constructive symmetry:** reconstruct every exact survivor; finite row systems are not counterexamples.
+1. **Primary:** divided-Hermite compatibility on the S22 golden endpoint passport.
+2. **Secondary:** the fixed S211 endpoint passport and contact-cell raw endpoint.
+3. **Review:** hostile-review the Q15 U-simple pole and global Q17/Q16/Q13 lifts before evidence promotion.
+4. **External dependency:** audit `(72,108)` internally only if promotion becomes strategically necessary.
+5. **Fallback:** use `g=42` only after a proved F2 structural dead end.
+6. **Constructive symmetry:** reconstruct every exact survivor; row-system witnesses are not Keller counterexamples.
 
 Stop only for a full polynomial inverse or a genuine polynomial Keller counterexample with rigorous noninvertibility.
