@@ -23,3 +23,18 @@ digests of the graph node's own files plus the entry's `extra_files`
 not list), the run time, today's date and `provenance: gate-run`. A
 frozen entry reruns automatically the next time any of those files
 changes, even if nothing else about the entry was touched.
+
+## Compact proof context
+
+Agents should query the canonical graph instead of loading the complete YAML by
+default:
+
+    python3 scripts/proof_context.py --frontier --deps 1
+    python3 scripts/proof_context.py --node NODE_ID --deps 2
+    python3 scripts/proof_context.py --node NODE_ID --list-files
+
+The drift check also keeps root AGENTS.md within a small size budget, requires
+task routing/progressive disclosure, and checks the active instruction/dashboard
+surface for deprecated repository metaphors. Historical research files,
+identifiers, and precise mathematical terminology are not rewritten by that
+style check.
