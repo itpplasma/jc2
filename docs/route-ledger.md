@@ -907,3 +907,44 @@ solution to the exact `P2,...,P7` system after retaining
 coverage, contact-order implication, and characteristic-zero `msolve`
 certificate. Combined with the reviewed nonzero-`C0` controls, this closes
 the fixed normalized q=3 `[4,1,1]` cell; the triple-root partitions are next.
+
+**R29 triple-root local bundle — independently reviewed, 19 September 2026.**
+The first review found and repaired two omissions before promotion: the finite
+`s=vz` chart did not contain the projective tangent `z=infinity` on
+`C1=D0=0`, whose position-honest contribution is `3+5=8`; and the original
+`A2=0` curve gcd had the exact factor
+`Y^34 (Y-1)^56 (Y^2+1) Q4^20 P16^2`, not the older exponents. The extra
+`Y^2+1` factor is excluded by `A2=12r^2` modulo `Y^2+1` and the legal
+condition `r!=0`. On the remaining generic simple-tangent chart, the literal
+`k7` recursion has primitive `N7` fingerprint `(25,706,(5,15,15))`, and the
+original `N4=...=N7=0` system saturated by
+`r*c*Y*lambda*A2` returns characteristic-zero `msolve [-1]`, hence
+`I<=13` there. Combined with the reviewed perfect-cube (`I<=14`) and special
+strata bounds, this is a local worst-case `I<=14` for the fixed position-
+honest triple-root chart bundle. The Luna review is explicit that this does
+not yet close `[3,3]`, `[3,2,1]`, or `[3,1,1,1]`: the shared quadratic-band
+coupling and simple/double-root contributions remain the next q=3 task.
+
+**Generalization targets retained for after q=3.** The repaired fourfold
+calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are
+the required nonresonant Hensel contacts and `Lambda` is the product of the
+leakage, root-separation and simple-pivot factors, then the desired conclusion
+is a contact-ideal saturation
+
+```text
+(E_1,...,E_N) : Lambda^infty = (1),
+```
+
+equivalently a power of `Lambda` lies in the contact ideal. The old `[5,1]`
+certificate `(B*D*(A-1))^3 in (E2,...,E6)` is the first concrete instance;
+the newer `[4,2]` and `[4,1,1]` filters should be mined for the same structure,
+not treated as unrelated resultants. The next abstraction target is a
+native contact-capacity theorem for `A=v^m R(v)`, `R(0)!=0`, with a
+support-dependent finite-determinacy alternative: either a finite triangular
+jet staircase reaches a leakage contradiction, or sufficiently long contact
+forces a common polar component through the Euler identity. Each new contact
+should be affine-linear in the newest native jet; a vanishing pivot is a
+determinantal lower-dimensional stratum, not a legal division. Finally, the
+local capacities must be combined with shared-band confluent Hermite
+compatibility across distinct roots and the toric/global polar budget. These
+are OPEN post-q=3 targets, and no uniform theorem is claimed here.

@@ -54,9 +54,31 @@ P16 = s.Poly(
     +934026*Y**6-237350*Y**5+980389*Y**4-205408*Y**3
     +348040*Y**2-79520*Y+4688,
     Y, domain=s.QQ)
-expected = s.Poly(Y**34*(Y-1)**104*Q4.as_expr()**38*P16.as_expr()**2,
+expected = s.Poly(Y**34*(Y-1)**56*(Y**2+1)*Q4.as_expr()**20*P16.as_expr()**2,
                   Y, domain=s.QQ).monic()
 assert G == expected
+
+# The factor Y^2+1 is legal (it is not a factor of alpha), so it needs its
+# own exact stratum check rather than being silently discarded.  Reduce the
+# original linear remainders and A2 in Q[Y]/(Y^2+1).  The two remainders have
+# zero constant term and nonzero r-coefficient in that quotient, hence any
+# common zero forces r=0, outside the legal branch.
+Q2 = s.Poly(Y**2+1, Y, domain=s.QQ)
+def rem_q2(expr):
+    expr = expr.as_expr() if isinstance(expr, s.Poly) else expr
+    return s.factor(s.Poly(s.expand(expr), Y, domain=s.QQ[r]).rem(
+        s.Poly(Y**2+1, Y, domain=s.QQ[r])).as_expr())
+
+A2_q2 = rem_q2(A2)
+assert s.expand(A2_q2-12*r**2) == 0
+for R in (R5, R6):
+    R_q2 = rem_q2(R)
+    Rp = s.Poly(R_q2, r, domain=s.QQ[Y])
+    assert Rp.degree() == 1
+    assert Rp.coeff_monomial(1) == 0
+    lead = s.Poly(Rp.coeff_monomial(r), Y, domain=s.QQ)
+    assert not lead.rem(Q2).is_zero
+
 assert s.factor_list(P16.as_expr())[1] == [(P16.as_expr(),1)]
 assert s.gcd(P16, s.Poly(alpha.as_expr(),Y,domain=s.QQ)).degree() == 0
 

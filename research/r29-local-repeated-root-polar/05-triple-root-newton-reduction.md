@@ -93,7 +93,13 @@ K0(z)=3f+2bz+C1 z^2,
 H0(z)=4f+3bz+2C1 z^2+(lambda+ab)z^3.                 (8)
 ```
 
-If they have no common root, `I(F,G)=6`.  Thus only a common tangent matters.
+If they have no common **finite** root and `(C1,D0)!=(0,0)`, the finite
+`s=vz` chart contributes `I(F,G)=6`.  The projective tangent `z=infinity`
+is an omitted boundary of this chart: when `C1=D0=0` it contributes an
+additional branch, and the position-honest companion calculation gives
+`I(F,G)=8` (note `15-triple-root-z-infinity-chart.md`).  Thus the finite
+common-tangent chain below applies after this chart split; the omitted stratum
+is still safely below the packet-13 budget.
 
 ## 3. Exact common-tangent parameterization
 

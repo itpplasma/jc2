@@ -101,7 +101,7 @@ A2_expected=((Y-1)**2*(Y**4-6*Y**3+5*Y**2+4)*r**2
              +16*Y**2*(Y**2+1))
 assert s.expand(A2-A2_expected)==0
 assert s.factor(s.discriminant(s.Poly(A2,r),r)) == (
-    -64*Y**4*(Y-1)**2*(Y**2+1)*(Y**2-6*Y+1)))
+    -64*Y**4*(Y-1)**2*(Y**2+1)*(Y**2-6*Y+1))
 
 # On A2!=0, pseudo-reduction by Q4 is legitimate.
 R5=s.Poly(N[5],c,domain=s.QQ[r,Y]).prem(Qp).as_expr()

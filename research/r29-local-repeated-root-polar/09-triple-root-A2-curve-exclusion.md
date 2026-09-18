@@ -82,7 +82,7 @@ Exact characteristic-zero gcd gives
 
 ```text
 gcd(Phi5,Delta56)
- = Y^34 (Y-1)^104 Q4(Y)^38 P16(Y)^2                    (5)
+ = Y^34 (Y-1)^56 (Y^2+1) Q4(Y)^20 P16(Y)^2             (5)
 ```
 
 up to a nonzero rational scalar, where
@@ -120,11 +120,33 @@ c=0,                                                   (9)
 ```
 
 contradicting the legal simple-tangent branch `c=b+3!=0`.  Thus there is no
-legal common zero of `k5,k6` on the `alpha!=0` part of `A2=0`.
+legal common zero of `k5,k6` on the `alpha!=0` part of `A2=0` on the `P16`
+component.
 
-## 2. The leading-coefficient special values
+## 2. The omitted `Y^2+1` factor
 
-The remaining values are the zeros of
+The corrected gcd has one additional factor that is not part of `alpha`.  It
+must be checked separately rather than absorbed into the generic `P16` case.
+The exact audit in note 14 reduces the original coefficient `A2` modulo
+`Y^2+1` to
+
+```text
+A2 = 12 r^2 mod (Y^2+1).
+```
+
+Hence `A2=0` on this factor forces `r=0`, contradicting the legal chart
+condition `r!=0`.  Equivalently, the saturated characteristic-zero system
+
+```text
+Y^2+1=0,  A2=0,  q*r-1=0
+```
+
+has Groebner basis `[1]`.  See
+`14-triple-root-A2-y2plus1-audit.md` and its checker.
+
+## 3. The leading-coefficient special values
+
+After the `Y^2+1` factor is removed, the remaining values are the zeros of
 
 ```text
 alpha=(Y-1)^2 Q4(Y).
@@ -154,7 +176,7 @@ They are small enough to inspect without any generic division.
 This exhausts `alpha=0`.  The value `Y=0` is already excluded by the legal
 coordinate change and in any event belongs outside the generic branch.
 
-## 3. Uniform local consequence
+## 4. Uniform local consequence
 
 On the note-08 degenerate branch we already have `k1=k2=k3=k4=0`.  Sections 1--2
 prove that a legal point cannot also satisfy both
@@ -182,16 +204,16 @@ algebra (with separate treatment of any vanishing linear-remainder coefficient).
 A uniform `nu<18` closes `[3,1,1,1]`; a bound below `16` also materially
 constrains `[3,3]` and `[3,2,1]`.
 
-## 4. Evidence scope
+## 5. Evidence scope
 
 **AUTHOR-PROOF:** the direct restriction (2), the branch split by `alpha`, the
 logic from (4)--(9), and the conversion to `I<=12`.
 
 **EXACT-COMPUTATION-SCOPED:** reconstruction of the original `N5,N6`, the
-factorization (5), irreducibility/coprimality checks for `P16`, identities (8),
-and the direct quartic-field calculation (10) with nonvanishing `N5`.  The
-checker uses exact `QQ` arithmetic only and imports note 08 solely to reconstruct
-the pre-pseudo-division Hensel numerators.
+corrected factorization (5), the exact `Y^2+1` audit, irreducibility/coprimality
+checks for `P16`, identities (8), and the direct quartic-field calculation
+(10) with nonvanishing `N5`.  The checker uses exact `QQ` arithmetic only and
+imports note 08 solely to reconstruct the pre-pseudo-division Hensel numerators.
 
 Not established: emptiness of the finite `A2!=0` candidate set, complete
 exclusion of `[3,3]`, `[3,2,1]`, or `[3,1,1,1]`, any multiplicity-two

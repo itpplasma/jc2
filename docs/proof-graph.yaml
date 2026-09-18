@@ -2949,6 +2949,15 @@ nodes:
   success_condition: A uniform strict absorption gap yields affine critical points independent of mate degree; an exact critical-free survivor is reconstructed and sent to R28 rather than declared a counterexample.
   boundary: A dimension count is not a contradiction; ell=1, arbitrary terminal A(W), the immersed endpoint and general RNS coverage remain outside this node.
 
+- id: R30_CONTACT_IDEAL_FINITE_DETERMINACY
+  status: OPEN
+  lane: R27-A
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET, R30_HERMITE_ABSORPTION_GAP]
+  statement: Formulate and test a support-dependent contact-capacity theorem for a legal native source A=v^m R(v), R(0)!=0, in which successive nonresonant Hensel equations form a triangular jet system and high contact either saturates the legal divisor to the unit ideal or forces a common polar component.
+  strategy: Express the contact equations as a matrix in the newest native jets; split by pivot minors; treat rank-drop loci as determinantal strata; seek (E_1,...,E_N):Lambda^infty=(1) with Lambda containing leakage, root-separation and simple-pivot factors; and use the Euler identity to prove finite determinacy when contact persists beyond the native support.
+  success_condition: A uniform theorem with explicit quantifiers and support-dependent order, independently checked on the completed q=3 multiplicity-three and multiplicity-four systems, and strong enough to combine with shared-band Hermite compatibility and the global polar budget.
+  boundary: This is an OPEN post-q=3 generalization target. The existing finite certificates are fixed-system evidence only; no arbitrary m, r, q, ell, terminal A(W), or unrestricted JC2 conclusion is asserted.
+
 - id: R30_POLAR_PRIOR_ART_AUDIT
   status: QUOTED-CHECKED
   lane: R27-A
@@ -2960,6 +2969,33 @@ nodes:
   - docs/literature.md
   - docs/literature-provenance-crosswalk-20260915.yaml
   - docs/literature-statements.yaml
+
+- id: R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/17-triple-root-chain-luna-review.md
+  lane: R27-A
+  depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R30_POLAR_BRANCH_EULER_IDENTITY]
+  statement: In the fixed normalized packet-13 q=3, ell=0, r=2 local family, bound the position-honest strict-transform polar contribution at a triple opposite-face root across all audited finite and projective tangent strata.
+  result: "After repairing the omitted z=infinity tangent (C1=D0=0 gives I=8), correcting the A2=0 projection gcd and excluding its legal Y^2+1 factor, and extending the generic A2!=0 simple-tangent branch through k7, the exact reviewed local bundle has worst contribution I<=14; the generic A2!=0 chart has I<=13 and the perfect-cube branch gives I<=14."
+  boundary: This is local fixed-family evidence only. It does not close the [3,3], [3,2,1], or [3,1,1,1] partitions, because shared native-band/Hermite coupling and simple/double-root contributions remain open; it does not address other passports, r>2, ell=1, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/05-triple-root-newton-reduction.md
+  - research/r29-local-repeated-root-polar/06-triple-root-perfect-cube-bound.md
+  - research/r29-local-repeated-root-polar/07-triple-root-simple-tangent-special-strata.md
+  - research/r29-local-repeated-root-polar/08-triple-root-generic-contact-compression.md
+  - research/r29-local-repeated-root-polar/09-triple-root-A2-curve-exclusion.md
+  - research/r29-local-repeated-root-polar/14-triple-root-A2-y2plus1-audit.md
+  - research/r29-local-repeated-root-polar/15-triple-root-z-infinity-chart.md
+  - research/r29-local-repeated-root-polar/16-triple-root-generic-k7-exclusion.md
+  - research/r29-local-repeated-root-polar/17-triple-root-chain-luna-review.md
+  - research/r29-local-repeated-root-polar/check_triple_root_newton_reduction.py
+  - research/r29-local-repeated-root-polar/check_triple_root_perfect_cube_bound.py
+  - research/r29-local-repeated-root-polar/check_triple_root_simple_tangent_special.py
+  - research/r29-local-repeated-root-polar/check_triple_root_generic_contact_compression.py
+  - research/r29-local-repeated-root-polar/check_triple_root_A2_curve_exclusion.py
+  - research/r29-local-repeated-root-polar/check_triple_root_A2_y2plus1.py
+  - research/r29-local-repeated-root-polar/check_triple_root_z_infinity_chart.py
+  - research/r29-local-repeated-root-polar/check_triple_root_generic_k7.py
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
