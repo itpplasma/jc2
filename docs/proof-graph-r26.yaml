@@ -1,9 +1,9 @@
 metadata:
-  version: r26-degree125-frontier-20260918i
+  version: r26-degree125-frontier-20260918j
   repository_status: OPEN
   terminal_success: false
   inherits: [docs/proof-graph-r25-source-degree.yaml]
-  primary_frontier: R26_F2_A1_Q15_SECOND_RESIDUE
+  primary_frontier: R26_F2_A1_Q15_CONTACT_RESIDUAL
   secondary_frontier: R26_F2_Q16_DEGAPOS
   fallback_frontier: R26_RS23_G42_PACKET
   full_gate: NOT_RUN
@@ -17,7 +17,7 @@ nodes:
 - id: R26_72108_EXTERNAL_EXCLUSION
   status: EXTERNAL-EXACT-INDEPENDENTLY-AUDITED-CONDITIONAL
   depends_on: [R26_GGHV_PROP43_REFINEMENT]
-  statement: A 2026 exact-certificate artifact excludes both transcribed GGHV systems, with independent replay/adjudication.
+  statement: Public 2026 exact-certificate projects exclude both transcribed GGHV systems with independent replay/adjudication.
   result: Conditional on GGHV exhaustiveness, (72,108) and its reversal are excluded.
 
 - id: R26_MAX125_F2_FRONTIER
@@ -94,7 +94,7 @@ nodes:
   status: AUTHOR-PROOF
   depends_on: [R26_F2_Q17_ARTIN_QUADRATIC, R26_F2_U_SIMPLE_P10_PIVOT]
   statement: In a=1, write U=r*u,W=r*v,E=h*v-81*lambda_P^3*P11,R=3*h*u-v and E=d*tau*z. The final Q16 condition is d^2*tau|Phi with Phi=9*h*tau*z^2-R^3+d*tau*z*(4374*lambda_P^4*P10/w+18*u*R).
-  result: Q16 gives tau|R and the double-root cusp R^3=9*h*tau*z^2. Literal P11 degree<=11 and P10 degree<=12 support realizes the required finite interpolation; both quartic partitions have exact row-system witnesses through Q16.
+  result: Q16 gives tau|R and the double-root cusp R^3=9*h*tau*z^2. Literal P11 and P10 support realizes the required finite interpolation; both quartic partitions have exact row-system witnesses through Q16.
   boundary: CLOSED-COMPATIBLE at Q16; witnesses are not Keller maps.
   checker: research/r26-degree125-frontier/check_f2_a1_q16_q15.py
   files: [research/r26-degree125-frontier/08-f2-a1-q16-q15-first-residue.md]
@@ -109,22 +109,47 @@ nodes:
 - id: R26_F2_A1_Q15_FIRST_RESIDUE
   status: AUTHOR-PROOF
   depends_on: [R26_F2_A1_Q16_NATIVE_CLOSURE, R26_F2_DEPTH10_SHEAR_GAUGE]
-  statement: After imposing the Q16 quotient Phi=d^2*tau*phi, Q15 requires d^3*tau|H and H=-15*R^2*w^2*z mod d.
-  result: At every double root, Q15 plus the Q16 cusp forces R=0. Together with tau|R, sigma=rad(r) divides R=3*h*u-v.
+  statement: After imposing the Q16 quotient Phi=d^2*tau*phi, Q15 requires d^3*tau|H and the first double-root residue forces R=0 on every root of d.
+  result: sigma=rad(r) divides R=3*h*u-v; write R=d*tau*rho.
   checker: research/r26-degree125-frontier/check_f2_a1_q16_q15.py
   files: [research/r26-degree125-frontier/08-f2-a1-q16-q15-first-residue.md]
 
-- id: R26_F2_A1_Q15_SECOND_RESIDUE
-  status: OPEN
+- id: R26_F2_A1_Q15_HERMITE_COUPLING_REPAIR
+  status: AUTHOR-PROOF
   depends_on: [R26_F2_A1_Q15_FIRST_RESIDUE]
-  statement: With R=d*tau*rho, consume the d^1 and d^2 coefficients of H. The d^2 equation has a P9 pivot on z!=0 and loses it on z=0.
+  statement: If H=d*g1+d^2*g2+..., actual d^3 divisibility imposes g1(alpha)=0 and g1'(alpha)+d'(alpha)g2(alpha)=0. The formal d^1,d^2 coefficients are not independently zero.
+  result: This repairs the next-step bookkeeping in note 08 and prevents an invalid raw-coefficient inference.
+  checker: research/r26-degree125-frontier/check_f2_a1_q15_second_hermite.py
+  files: [research/r26-degree125-frontier/09-f2-a1-q15-second-hermite.md]
+
+- id: R26_F2_A1_Q15_SECOND_HERMITE
+  status: AUTHOR-PROOF
+  depends_on: [R26_F2_A1_Q15_HERMITE_COUPLING_REPAIR]
+  statement: At a double root with z=0, the first local coefficient is a perfect square fixing P10; after that value is imposed, the complete second Hermite coefficient is 5*alpha^2*d'(alpha)^2*h(alpha)*rho(alpha)^3*tau(alpha)^2.
+  result: For b=d/gcd(d,h), b divides rho, hence d*b*tau divides R. At a simple root of tau, Q15 similarly gives the perfect-square value P10=-h*w*z/(243*d*lambda_P^4).
+  checker: research/r26-degree125-frontier/check_f2_a1_q15_second_hermite.py
+  files: [research/r26-degree125-frontier/09-f2-a1-q15-second-hermite.md]
+
+- id: R26_F2_A1_Q15_CONTACT_NONZERO
+  status: AUTHOR-PROOF
+  depends_on: [R26_F2_A1_Q15_SECOND_HERMITE]
+  statement: At a double root with z(alpha)!=0, Q16 forces h(alpha)=0 and fixes P10(alpha); Q15 forces h'(alpha)^2=4*d'(alpha)^2*tau(alpha)*u(alpha).
+  result: The next Hermite coefficient has nonzero P9(alpha) coefficient 65610*alpha*d'(alpha)^2*lambda_P^5*tau(alpha)*z(alpha), so P9 is uniquely determined locally rather than obstructed.
+  boundary: At most two such point values occur; native P9 support is wide, so pointwise solvability is not a global contradiction.
+  checker: research/r26-degree125-frontier/check_f2_a1_q15_second_hermite.py
+
+- id: R26_F2_A1_Q15_CONTACT_RESIDUAL
+  status: OPEN
+  depends_on: [R26_F2_A1_Q15_SECOND_HERMITE, R26_F2_A1_Q15_CONTACT_NONZERO]
+  statement: Substitute rho=b*rho1 with b=d/gcd(d,h) into the full remaining Q15 quotient and decide the h-contact cells globally.
   strategy:
-  - Use the d^1 equation with the Q16 quotient phi.
-  - Split z=0 versus z!=0 at double roots.
-  - On z!=0 test simultaneous native P9 interpolation after solving the explicit pivot.
-  - On z=0 compute the remaining d^2/d^3 Hermite condition exactly.
-  - Reconstruct every compatible literal source-band survivor.
-  first_unsupported_implication: The new sigma|R lift does not yet decide the next Q15 Hermite layers or global native interpolation.
+  - Remove non-contact double roots from the active local unknown list because the extra rho zero is proved there.
+  - Split h-contact roots by z=0 versus z!=0.
+  - On z!=0 consume the discriminant and the fixed P10/P9 values simultaneously with deg h<=3, deg u<=3 and the quartic root partition.
+  - On z=0 retain P10=0 and compute the residual quotient without inventing a generic pivot.
+  - Test global native interpolation only after assembling every rootwise condition.
+  - Cross to Q14 only if the contact residual remains compatible and first identify any new legal homogeneous gauge.
+  first_unsupported_implication: The new divisor b|rho does not yet exclude h-contact roots or prove a global support contradiction.
 
 - id: R26_F2_Q16_DEGAPOS
   status: OPEN
@@ -147,16 +172,16 @@ nodes:
 blocked_inferences:
 - External (72,108) exclusion and published F2 classification are imported dependencies, not PROVED HERE.
 - The raw toric factor is c=w*r; do not drop w.
-- Do not assume unproved later-band endpoints.
 - Local Artin solvability does not imply native interpolation.
 - A pointwise P10/P9 pivot does not imply simultaneous global native interpolation.
 - The depth-ten resonance is target-shear gauge; do not count it as an independent obstruction-killing scalar.
+- Formal coefficients in a polynomial in d are not independent local Hermite conditions; derivatives couple adjacent layers.
 - Row-system witnesses are not Keller maps.
 - No fixed-degree result is unrestricted JC2.
 
 ranked_next_work:
-- Finish the a=1 Q15 second Hermite residue after sigma|3*h*u-v.
+- Consume the a=1 Q15 contact residual after the new divisor b|rho.
 - Then close deg a>0 Q16 cells and global native interpolation.
-- Hostile-review the global Q17/Q16 collapse and the new Q15 checker before promotion beyond AUTHOR-PROOF.
+- Hostile-review the global Q17/Q16 collapse and Q15 second-Hermite calculation before promotion beyond AUTHOR-PROOF.
 - Audit the (72,108) external chain internally only if strategically necessary.
 - Keep g=42 as fallback only after a proved F2 structural dead end.
