@@ -1,24 +1,19 @@
-# R29 — Luna review of the `[3,2,1]` simple-zero first contact
+# R29 — Luna review of note 23 `[3,2,1]` simple-zero first contact
 
-19 September 2026. **PASS at the stated first-contact scope; no simple-zero or
-`[3,2,1]` closure is claimed.** JC2 remains **OPEN**. No dashboard files were
-edited.
+19 September 2026. Independent bounded review at frozen base
+`b53e7967346e7938f1ec453c9d056c93ba96bd11`.
 
 ## Frozen inputs
 
-Base: `b53e7967346e7938f1ec453c9d056c93ba96bd11`.
+| input | SHA-256 |
+|---|---|
+| `23-triple-two-one-simple-zero-first-contact.md` | `f4606bdf05135599fe8c26912b78b7cfc78b6d60176f3098b052aedc6b26ad70` |
+| `check_triple_root_3_2_1_simple_zero_first_contact.py` | `e4e2f169bc2847ffcd012a9703c0bd2e5e5e19ec18262618f5750eef21352b46` |
+| imported note-19 checker | `87a6b4cd22bb95e354df289a914ba527fb47fce5b79e17f2138e7a7600808f73` |
 
-```text
-23-triple-two-one-simple-zero-first-contact.md
-                                         f4606bdf05135599fe8c26912b78b7cfc78b6d60176f3098b052aedc6b26ad70
-check_triple_root_3_2_1_simple_zero_first_contact.py
-                                         e4e2f169bc2847ffcd012a9703c0bd2e5e5e19ec18262618f5750eef21352b46
-19-triple-two-one-double-root-partial.md f448e1fa8d8aa3a0dabf7509f28ca1ac432a3e0f0cf9f7a6a6441b39b8d8af0b
-check_triple_root_3_2_1_double_root_partial.py
-                                         87a6b4cd22bb95e354df289a914ba527fb47fce5b79e17f2138e7a7600808f73
-```
+## Replay and audit
 
-## Fresh checker evidence
+The fresh checker exits successfully with the following exact summary:
 
 ```text
 PASS R29 [3,2,1] simple-zero first-contact reduction
@@ -30,42 +25,34 @@ shared allocation m=b*h: H5=-4*C1*h^2*q^2-3*b^2*h+5*b^2*q+4*h^5*q^3
 scope: fixed packet-13 q=3, ell=0, r=2 [3,2,1] chart through g5 only
 ```
 
-Note 19's position-honest dependency checker also passes, including the
-partition separation `h+q=d-a!=0` and the remaining simple-root unit
-`I_d=0`.
+The position-honest reconstruction retains the absolute root position `c` and
+uses `h=c-a`, `q=d-c`, `t=u-c`, with the partition conditions
+`h*q*(h+q) != 0`. The latter includes the genuine `[3,2,1]` separation from
+the simple root; it is not used as a Hensel denominator. The quadratic band is
+`B=m*t+b*t^2`, with `m != 0`, and the leakage condition
+`lambda=m+d0-2*b*c != 0` is retained. The only first-contact Hensel divisions
+are by powers of `h*q`; no division by `h+q` or `lambda` is hidden.
 
-## Audit
+The literal packet-13 family gives `F_t(0,0)=-2*h^3*q`, exact `g2`, `g3`, and
+`g4=0`. On `g2=g3=0`, the displayed `C0,d0` substitutions are legal and the
+next numerator is exactly affine in `C2`. Its coefficient is
+`16*h^5*m*q^3*H5`: the `H5 != 0` chart solves for `C2`, while the `H5=0`
+chart makes no such division and retains the separate equation `R5_0=0`.
+The shared-band allocation is checked by `B(a)=0` iff `m=b*h`, with the
+correct simple-zero derivative `B'(a)=-b*h`; the complementary allocation is
+`m != b*h`.
 
-The literal chart retains `c,h,q` and uses
+At the remaining simple root the checker verifies
+`F(0,d)=A0'(d)=(h+q)^3*q^2`, hence `I_d=0`. Combining this with the reviewed
+triple-root rule gives first-contact totals at most `5`, `6`, and `7/8` in
+the successive cases (`g2 != 0`, `g2=0,g3 != 0`, and `g2=g3=0,g5 != 0`),
+all below the imported budget `24`. The `g5=0` locus, later `H5 != 0`
+contacts, and the `H5=0` exceptional branch remain open.
 
-```text
-A=t^2(t+h)^3(t-q),   B=m*t+b*t^2,
-D=(d0-bc)-bt,        lambda=m+d0-2bc.
-```
+## Verdict
 
-The smooth-branch denominator is `F_t(0,0)=-2h^3q`; the legal chart adds
-`h+q!=0`, `m!=0`, and `lambda!=0`, but no division by `h+q` or `lambda` is
-made. Exact composition gives `g1=0`, the displayed `g2,g3,g4`, and forces
-the shown `C0,d0` only after legal division by powers of `h,q`.
-
-On the forced `g2=g3=0` locus, the exact `g5` numerator is affine in `C2`:
-
-```text
-K5*C2+R5_0,       K5=16*h^5*m*q^3*H5.
-```
-
-Since `h*q*m!=0`, the `H5!=0` chart uniquely solves `C2`; on `H5=0` the
-checker makes no such division and correctly retains the separate condition
-`R5_0=0`. The specialization `m=b*h` is exactly `B(a)=0`, with simple order
-one there (`B'(a)=-b*h`); its displayed `H5` specialization is verified.
-The complementary `m!=b*h` chart is not silently specialized away.
-
-For the low-contact ledger, `I_d=0` and the reviewed triple-root rule gives
-`I_a=2` when `m!=b*h`, `I_a=3` when `m=b*h`. Thus the first-contact outcomes
-have coupled totals at most `5` when `g2!=0`, `6` when `g2=0,g3!=0`, and
-`7/8` when `g2=g3=0,g5!=0`, all strictly below the imported budget `24`.
-The locus `g2=g3=g5=0`, including the explicit `H5=0` branch, remains open.
-
-**VERDICT: PASS. FIRST BAD BRIDGE: none within this first-contact reduction.**
-Later `H5!=0` contacts, the `H5=0` branch, other allocations/partitions,
-other cells, and unrestricted JC2 remain outside scope.
+**PASS, with exact scope:** note 23 is supported through the `g5` first-contact
+reduction in the fixed packet-13 `q=3, ell=0, r=2` `[3,2,1]` simple-zero
+chart. No flaw was found in the stated legal divisions, position conditions,
+H5 split, or low-contact accounting. This is not a closure of the simple-zero
+chart and does not claim full `[3,2,1]` closure.
