@@ -613,3 +613,39 @@ consumer must use literal native support.
 congruence chain and prove a uniform missing-incoming-mode / g-adic resonance
 termination theorem, or construct an indefinitely compatible q=3 family.
 Multiple roots of the terminal derivative gcd remain a separate branch.
+
+
+## R27 multiple-root leakage filter and resonance correction — 18 September 2026
+
+Two further corrections/refinements landed after the simple-root collision packet.
+
+1. **Total residual correction.** The packet-05 one-step formula computes the
+   *change* in the next cokernel class, not the total obstruction. With
+   `E_j=D_j-D_j^(Keller)`, after repairing `R=E_(n-1)` the next class is
+   ```text
+   Theta_n(omega)=E_n(omega)+h(omega)*((R/g)'(omega))/n.
+   ```
+   Only `Theta_n!=0` obstructs continuation. A literal native control cancels
+   old residual `-2` against forced change `+2`, so the unconditional trap
+   is false. The fixed packet-04 row-11 application survives because its old
+   next residual is zero.
+
+2. **Multiple-root jet filter.** Put `e=ord_omega g>=2`,
+   `ell=ord_omega h<e`, and `q=(Delta-1)/m`. For the first two nilpotent
+   layers:
+   ```text
+   ell=0: e(e+1)(q-1) <= (r-1)(s-1);
+   ell=1: (e+1) does not divide (q-1),
+          e(e(q-1)-1) <= (r-1)(s-1).
+   ```
+   These follow from a weighted primitive chain and the divided-difference
+   collision budget. In the strongest even-Delta sector, the `(2,3)`
+   terminal sector has no leakage at any row. For `(3,4)`, the unique
+   double-root leakage passport is `(e,ell,q)=(2,1,3)`, and an exact terminal
+   family realizes it sharply. Higher `ell>=2` remain open.
+
+**Current primary continuation:** one uniform native `q=3` chain carrying the
+ramification jet `(e,ell)`, starting from sharp controls `(1,0)` and
+`(2,1)`. The universal consumer must use the corrected total class
+`Theta`, not the old increment-only trap. The immersed `g=1` endpoint is
+a separate remaining branch.
