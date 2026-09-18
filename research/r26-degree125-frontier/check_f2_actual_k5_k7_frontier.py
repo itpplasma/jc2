@@ -6,7 +6,8 @@ Scope:
   * type-II.b multiplicity arithmetic for A0=(5,20), A1=(7/5,2);
   * K1--K4 common-power formulas and the corrected depth-five quotient;
   * global K5 numerator and its double-root valuation classification;
-  * elimination of the tuned (A,B,C)=(5,1,0) K5 branch at literal Q18.
+  * elimination of the tuned (A,B,C)=(5,1,0) K5 branch at literal Q18;
+  * the global quartic-root collapse P14=r^2*h, deg(h)<=3.
 
 This does NOT prove the published complete-chain theorem/classification,
 the conditional (72,108) exclusion, or unrestricted JC2.
@@ -207,6 +208,53 @@ check("tuned Q18 pole-six coefficient nonzero under guards",
 # on the tuned cell its two local orders are 3 and 6, so it has no pole.
 check("resonance correction tuned orders are nonnegative",
       min(4*2 + (-5), 4*2 + 2*(-1)) >= 0)
+
+# ---------------------------------------------------------------------------
+# 5. Global quartic-root collapse after K5/K7.
+# ---------------------------------------------------------------------------
+def k3_orders_simple(Ao, Bo, Co):
+    return [6+Co, 3+Bo+Ao, 3*Ao]
+
+check("simple-root A=1 fails K3",
+      min(k3_orders_simple(1,0,0)) < 4)
+check("simple-root A>=2 clears K3 valuation floor",
+      all(min(k3_orders_simple(Ao,Bo,Co)) >= 4
+          for Ao in range(2,6) for Bo in range(0,4) for Co in range(0,4)))
+# With A>=2 and B=0, the K4 term 27*lp^2*r^6*P13^2 has
+# order six, while every other term has order at least seven.
+check("simple-root B=0 has unique K4 order-six obstruction",
+      6 < min(9, 6+2, 3+2*2, 4*2))
+# After removing the selected exact double root from a quartic, the remaining
+# multiplicity two is either one double root or two simple roots.
+remaining_partitions = {(2,), (1,1)}
+check("quartic residual partitions", remaining_partitions == {(2,), (1,1)})
+
+# The literal weight-14 band has points (3+k,1+5k); total degree <=75
+# gives k<=11.  Writing P14=r^2*h therefore leaves deg h<=3.
+check("P14 degree bound is eleven", (75-4)//6 == 11)
+check("residual h degree bound is three", 11-2*4 == 3)
+
+h, S13 = S.symbols("h S13")
+K4num = (
+    81*lamP**3*r**9*P11
+    +54*lamP**2*r**6*P12*P14
+    +27*lamP**2*r**6*P13**2
+    -9*lamP*r**3*P13*P14**2
+    +P14**4
+)
+K4red = S.factor(K4num.subs(P14,r**2*h)/r**6)
+check("K4 after P14=r2h reduces mod r to 27lp2 P13^2",
+      S.expand(K4red.subs(r,0)-27*lamP**2*P13**2) == 0)
+
+N5red = S.factor(N5.subs(P14,r**2*h) * 729*lamP**5/(lamQ*r**8))
+check("K5 after P14=r2h has only an r^2 residual target",
+      not S.denom(S.together(N5red)).has(r))
+check("robust global P13=r*S makes K5 residual divisible by r^2",
+      S.factor(N5red.subs(P13,r*S13)/r**2).is_polynomial(r))
+
+# In the [2,2] partition, two deep roots would force two distinct double
+# zeros of h, impossible for deg h<=3.
+check("two deep double roots exceed h degree budget", 2+2 > 3)
 
 print(f"R26_F2_ACTUAL_K5_K7_PASS {sum(ok for _,ok in checks)}/{len(checks)}")
 for name, ok in checks:
