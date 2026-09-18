@@ -3066,6 +3066,18 @@ nodes:
   - research/r29-local-repeated-root-polar/24-triple-two-one-simple-zero-first-contact-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_first_contact.py
 
+- id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_LATER_FILTER
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_FIRST_CONTACT, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Record the exact g6/g7 later-contact filter in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
+  result: "After g2=g3=g5=0, the H5!=0 pivot gives primitive post-g5 residuals Q6 and Q7 with gcd 1; the shared allocation m=b*h has residual fingerprints (36,168) and (41,232) with gcd 1. On H5=0, g5=0 reduces to J5=0 and g6 is genuinely quadratic in C2 with nonzero leading coefficient -16*h^10*m^2*q^4. This is a finite filter only; later contacts and the common zero locus remain open."
+  boundary: This is an exact-computation-scoped later-contact filter, not a [3,2,1] closure. It remains restricted to the fixed packet-13 q=3, ell=0, r=2 cell and does not address other partitions, passports, source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/25-triple-two-one-simple-zero-later-filter.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_later_filter.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
