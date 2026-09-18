@@ -2997,6 +2997,19 @@ nodes:
   - research/r29-local-repeated-root-polar/check_triple_root_z_infinity_chart.py
   - research/r29-local-repeated-root-polar/check_triple_root_generic_k7.py
 
+- id: R29_Q3_TRIPLE_ONE_THREE_ACCOUNTING
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/18-triple-root-3-1-1-1-luna-review.md
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Exclude the fixed normalized packet-13 q=3, ell=0, r=2 opposite-face partition [3,1,1,1] by combining the reviewed triple-root local bound with exact simple-root accounting.
+  result: "For A0=(u-a)^3(u-p)(u-q)(u-r) with pairwise distinct roots, F(0,p), F(0,q), and F(0,r) are nonzero units, so the three simple roots contribute zero. The reviewed triple-root bound gives I_a<=14, while the fixed polar budget requires 24 additional opposite units; hence the total is at most 14<24."
+  boundary: This is a conditional exact-computation-scoped closure of the fixed packet-13 q=3, ell=0, r=2 [3,1,1,1] partition. It relies on the reviewed local bundle and fixed budget node; it does not close [3,3], [3,2,1], other passports or source cells, r>2, ell=1, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/16-triple-root-3-1-1-1-accounting.md
+  - research/r29-local-repeated-root-polar/18-triple-root-3-1-1-1-luna-review.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_1_1_1_accounting.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

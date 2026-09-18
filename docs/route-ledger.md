@@ -925,6 +925,18 @@ honest triple-root chart bundle. The Luna review is explicit that this does
 not yet close `[3,3]`, `[3,2,1]`, or `[3,1,1,1]`: the shared quadratic-band
 coupling and simple/double-root contributions remain the next q=3 task.
 
+**R29 `[3,1,1,1]` partition accounting — independently reviewed, 19 September 2026.**
+For the actual degree-six opposite face
+`A0=(u-a)^3(u-p)(u-q)(u-r)`, pairwise distinctness gives
+`F(0,p)=A0'(p)`, and the analogous values at `q,r`, all nonzero. Each simple
+root therefore has unit local ideal and contributes zero strict-transform
+polar units. The reviewed triple-root local bundle supplies `I_a<=14`, while
+the fixed smallest-q3 polar-budget node requires `24` additional opposite
+units. The exact checker and fresh Luna review thus give
+`I_a+I_p+I_q+I_r<=14<24`, closing only the fixed packet-13
+`q=3, ell=0, r=2` `[3,1,1,1]` partition. `[3,3]` and `[3,2,1]`, other
+passports and source cells, and unrestricted JC2 remain open.
+
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are
 the required nonresonant Hensel contacts and `Lambda` is the product of the
