@@ -7,7 +7,7 @@ metadata:
   ruling: docs/critical-review-20260918.md
   rule: presence_on_main_is_not_evidence_promotion
   terminal_success: false
-  primary_frontier: R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
+  primary_frontier: R27_Q3_SUBMERSION_COUPLED
   previous_primary_frontier: RNS_RECTANGULAR_RESIDUAL
   counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
@@ -1317,6 +1317,132 @@ nodes:
   boundary: "The critical-algebra obstruction is proved only for this explicit source family; it is not an unrestricted gradient/support theorem."
   files:
   - research/r24-common-prefix/08-native-all-face-saturation.md
+
+- id: R27_Q3_ARBITRARY_DEPTH_SHADOW
+  status: AUTHOR-PROOF-CONTROL
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on:
+  - R24_NATIVE_ARBITRARY_DEPTH_SATURATION
+  statement: In the q=3 ell=0 family P=(y^2(x^2y-1))^r+lambda x, one fixed literal source admits polynomial mates in growing RNS rectangles that shadow the terminal Keller system to arbitrarily large depth, with infinitely many coprime face exponent pairs.
+  result: No contradiction at a row depth bounded only by the fixed source, Delta, r or the finite leakage algebra can be a uniform closer. The source family itself is not Keller: its explicit critical algebra is nonzero.
+  boundary: Control family only; it does not exclude a mate-degree-dependent last-row theorem or a submersion-coupled obstruction.
+  files:
+  - research/r24-common-prefix/09-q3-arbitrary-depth-shadow-and-submersion-pivot.md
+  - research/r24-common-prefix/check_q3_arbitrary_depth_shadow.py
+
+- id: R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on:
+  - R27_Q3_ARBITRARY_DEPTH_SHADOW
+  statement: In the smallest simple-root q=3 source cell, every separable rank-one first transverse band has an affine critical point; at source exponent r=2 the conclusion extends to the complete first band Phi(H,z)=A+B H+C z with nonzero leakage.
+  result: No source consisting only of the normalized zeroth row and complete first transverse row can be a Keller component in the r=2 q=3 cell. Any escape must use genuinely later native source bands or a different ramification passport.
+  boundary: Does not treat arbitrary later source bands, r>2 nonseparable bands, ell=1, or the immersed g=1 branch.
+  files:
+  - research/r24-common-prefix/11-q3-separable-first-band-submersion.md
+  - research/r24-common-prefix/check_q3_separable_first_band.py
+  - research/r24-common-prefix/12-q3-r2-general-first-band.md
+  - research/r24-common-prefix/check_q3_r2_general_first_band.py
+
+- id: R27_Q3_SMALLEST_POLAR_BUDGET
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on:
+  - R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
+  statement: After the standard normalization of the complete smallest simple-root q=3 ell=0 source cell (u,v;r)=(2,3;2), the full literal source family has a fixed projective gradient-polar intersection 27 at the q=3 infinity point. At the opposite infinity point the intersection is 30 whenever the degree-six opposite-face polynomial A0 is squarefree.
+  result: Since both gradient polars have degree nine and their only infinity common points are the two coordinate points, Bezout leaves affine critical length 81-27-30=24 in the squarefree branch (unless the polars share a component, which already fails submersion). Thus every critical-point-free source in this normalized cell must satisfy Disc(A0)=0.
+  boundary: Eliminates the generic opposite-face branch only. Repeated-root strata of A0, r>2, ell=1 and the immersed g=1 endpoint remain open.
+  files:
+  - research/r24-common-prefix/13-q3-smallest-source-polar-budget.md
+  - research/r24-common-prefix/check_q3_smallest_polar_budget.py
+
+- id: R27_Q3_SUBMERSION_COUPLED
+  status: OPEN
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on:
+  - R27_Q3_ARBITRARY_DEPTH_SHADOW
+  - R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
+  - R27_Q3_SMALLEST_POLAR_BUDGET
+  statement: Determine whether any literal RNS source carrying a surviving q=3 leakage passport can satisfy the Keller-component submersion condition (P_x,P_y)=C[x,y]. In the complete smallest r=2 ell=0 cell it is enough next to analyze the repeated-root strata Disc(A0)=0 of the opposite degree-six face. If a critical-point-free witness survives, send it to the R28 generic-time and vertical-polar filters.
+  success_condition: Prove every q=3 ell=0,1 source has an affine critical point, or reduce all survivors to a finite explicit singular-face list that is eliminated by a P-only global invariant.
+  falsification_condition: Construct an exact critical-point-free q=3 leaking source satisfying the literal RNS hypotheses.
+
+- id: R28_ALL_ORDER_NATIVE_VARIATIONAL_GAUGE
+  status: AUTHOR-PROOF
+  lane: R28
+  owner: master
+  review: pending
+  statement: For every polynomial Keller pair and every constant target-translation direction, the complete order-N variational connection has an invertible horizontal polynomial jet gauge over C[x,y], with determinant kappa^binom(N+2,3).
+  result: All finite variational orders are rectified over the native solution field. A P-only variational obstruction can still exclude a mate; local variational complexity after assuming a Keller mate cannot by itself supply a new obstruction.
+  boundary: No global flow completeness, inverse-time monodromy, derivative-series termination or polynomial inverse follows.
+  files:
+  - research/r28-integrable-systems/01-all-order-variational-gauge.md
+  - research/r28-integrable-systems/check_all_order_variations.py
+
+- id: R28_COMPLETE_NATIVE_POLAR_TORSION
+  status: AUTHOR-PROOF
+  lane: R28
+  owner: master
+  review: pending
+  depends_on:
+  - R19_FIBRE_TORSION
+  statement: For nonsingular primitive P, the full C[P]-torsion of C[x,y]/J(P,C[x,y]) is the direct sum over fibres c of (C^(n_c)/C diagonal) tensor (C[w_c,w_c^-1]/C[w_c]); componentwise principal parts give the exact obstruction to descending a supplied rational Hamiltonian primitive to a polynomial one.
+  result: If a rational time exists, its vertical polar vectors modulo the diagonal exactly decide existence of a polynomial mate and determine the annihilator of its class.
+  boundary: Does not construct a rational time for arbitrary RNS P; nonzero torsion somewhere does not imply the distinguished time class [1] is nonzero.
+  files:
+  - research/r28-integrable-systems/02-native-polar-torsion.md
+  - research/r28-integrable-systems/check_native_polar_torsion.py
+
+- id: R28_GENERIC_TIME_DICHOTOMY
+  status: AUTHOR-PROOF
+  lane: R28
+  owner: master
+  review: pending
+  depends_on:
+  - R28_COMPLETE_NATIVE_POLAR_TORSION
+  statement: For primitive P with constant field C(P), the canonical relative differential eta_P defined by eta_P(J(P,-))=1 is -dx/P_y=dy/P_x. A rational Hamiltonian time exists iff eta_P is rationally exact; a polynomial mate exists iff in addition the resulting vertical polar class vanishes.
+  result: This separates the P-only generic de-Rham obstruction from the later affine vertical-descent obstruction. The submersion P=x+x^2y^2 has eta_P=dz/(p-z^2) and therefore no rational time.
+  boundary: Exactness of eta_P and its vertical polar class remain unknown for a general RNS survivor.
+  files:
+  - research/r28-integrable-systems/03-generic-time-dichotomy.md
+  - research/r28-integrable-systems/check_generic_time_dichotomy.py
+
+- id: R28_RNS_FACE_TIME_RESIDUE_SILENT
+  status: AUTHOR-PROOF
+  lane: R28
+  owner: master
+  review: pending
+  depends_on:
+  - R28_GENERIC_TIME_DICHOTOMY
+  - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
+  statement: On every split branch above a nonzero simple R24 face root, the canonical time form satisfies ord_t eta_P=Delta-2>=2, so its residue vanishes identically there.
+  result: The most obvious generic-time residue observable is silent on the same face-root cluster driving R24 leakage; other infinity places and the second-kind de-Rham class remain.
+  boundary: Does not imply eta_P is exact or that all infinity residues vanish.
+  files:
+  - research/r28-integrable-systems/04-rns-face-time-residue.md
+  - research/r28-integrable-systems/check_rns_face_time_residue.py
+
+- id: R28_NEWTON_EDGE_TIME_RESIDUE_FILTER
+  status: AUTHOR-PROOF
+  lane: R28
+  owner: master
+  review: pending
+  depends_on:
+  - R28_GENERIC_TIME_DICHOTOMY
+  statement: In a projective infinity chart let Phi(s,Y)=s^D(P(1/s,Y/s)-p). For a compact local Newton edge from (i0,j0) to (i1,j1), with Delta_i=i1-i0>0, Delta_j=j0-j1>0, h=gcd(Delta_i,Delta_j), and a simple nonzero edge root, the canonical time form has order R_E/h-1 where R_E=(D-2-i0)Delta_j-(j0-1)Delta_i.
+  result: If R_E=0, equivalently the local edge line passes through (D-2,1), the branch residue is forced nonzero. Hence eta_P is not rationally exact and P has no rational or polynomial Keller mate. If R_E>0 the branch residue is zero; R_E<0 requires higher Hermite analysis.
+  boundary: Does not prove every RNS/q=3 survivor has a resonant edge or decide second-kind classes when all residues vanish.
+  files:
+  - research/r28-integrable-systems/05-newton-edge-time-residue-filter.md
+  - research/r28-integrable-systems/check_newton_edge_time_residue.py
 
 - id: R24_FIRST_LEAKAGE_DIVISIBILITY
   status: OPEN
