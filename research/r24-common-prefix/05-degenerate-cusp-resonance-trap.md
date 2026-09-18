@@ -1,4 +1,4 @@
-# R24/R27 packet 05 — one-step resonance trap at a degenerate simple common critical point
+# R24/R27 packet 05 — one-step difference identity and conditional resonance trap
 
 18 September 2026. **AUTHOR-PROOF.** Terminal verdict: **JC2 OPEN**. Companion checker: `check_degenerate_cusp_resonance_trap.py`.
 
@@ -12,7 +12,7 @@ Use the R24 terminal system
 D_k = sum_{i+j=k+1} i (A_i B_j' - B_i A_j').
 ```
 
-Let two jets agree through rows `<n` and first differ at row `n` by
+Let `n>=2`. Let two jets agree through rows `<n` and first differ at row `n` by
 
 ```text
 (delta A_n, delta B_n)=(X,Y).
@@ -115,7 +115,7 @@ delta D_n(omega)=h(omega) rho/n != 0.                 (7)
 
 But every row-`n+1` correction contributes `(n+1)L`, which is divisible by `g` and therefore vanishes at `omega`. Thus it cannot cancel (7).
 
-**Lemma (one-step resonance trap).** At a simple common critical point carrying first-row leakage and satisfying the packet-03 degenerate Wronskian condition, a defect with `ord_omega R=2` (more generally (5)) can be repaired at row `n-1` only at the price of a nonzero cokernel class at the immediately following row. No later row can remove that class while the lower prefix is fixed.
+**Corrected lemma (total obstruction).** Formula (7) is the CHANGE in the next row, not its total residual. Put `E_j=D_j-D_j^(Keller)`. After repairing `R=E_(n-1)`, the actual next cokernel class is `Theta_n(omega)=E_n(omega)+h(omega)*((R/g)'(omega))/n`. Only `Theta_n(omega)!=0` obstructs later correction with the lower prefix fixed. The derivative summand alone is insufficient. An exact literal-native falsifier is recorded in packet 06: the old next residual is `-2`, the forced change is `+2`, and both rows are solved. The original conclusion remains valid under the additional premise `E_n(omega)=0`; in particular its packet-04 row-11 application survives.
 
 This is the first post-leakage obstruction that is not a weight-only row identity: it is a *difference invariant* depending on the actual instance through `h(omega)` and `((R/g)')(omega)`.
 
