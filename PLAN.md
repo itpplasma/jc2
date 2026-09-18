@@ -188,7 +188,7 @@ research/r26-degree125-frontier/18-f2-endpoint-dependent-normal-form.md
 research/r26-degree125-frontier/check_f2_endpoint_dependent_normal_form.py
 ```
 
-## New endpoint pole-matching theorem
+## Endpoint pole matching
 Put
 
 ```text
@@ -215,17 +215,6 @@ If `c=C2 s^2+C3 s^3+...` has a double root, then
 D36=K/(3C2^3)*s^-5-KC3/(3C2^4)*s^-4+O(s^-3).
 ```
 
-This is genuine nonzero-Keller information: the fifth-order pole cannot occur in the zero-Jacobian common-power control.
-
-On S22, the two double roots must simultaneously realize these fifth/fourth-order principal parts under the golden relation. On S211 the unique double root satisfies the additional exact cancellation
-
-```text
-C2=gamma*a^3,
-C3=0,
-```
-
-so the `(w-a)^-4` coefficient of `D36` must vanish. The two fixed simple roots must simultaneously realize the prescribed double poles.
-
 Packet/checker:
 
 ```text
@@ -233,27 +222,94 @@ research/r26-degree125-frontier/19-f2-endpoint-pole-matching.md
 research/r26-degree125-frontier/check_f2_endpoint_pole_matching.py
 ```
 
-## Exact next work
-Do not expand full `E36` and do not resume zero rows. Work only on the two endpoint passports.
+## Global Hermite-remainder compression
+The local pole conditions are now packaged into one exact congruence per passport. If `Delta` is the product of the distinct double-root factors and `A=B/Delta`, then
 
-1. **S211 first:** scale `a=1`. Compute the `(w-a)^-5` and `(w-a)^-4` coefficients of `[t^36]q_dep`; test the forced zero fourth-order coefficient. Then test the prescribed double poles at the two roots of `w^2-3w+3`.
-2. **S22:** impose `a^2-3ab+b^2=0` before coefficient extraction and match the fifth/fourth-order principal parts simultaneously at both double roots.
+```text
+q36=D36+A/c^2
+```
+
+is polynomial exactly when
+
+```text
+boxed: Delta*c^2*D36+B in Delta*c^2*C[w].
+```
+
+This is the preferred endpoint producer.
+
+### S211
+Scale the double root to `a=1` and put
+
+```text
+q=w^2-3w+3,
+m211=w^2*(w-1)^5*q^2.
+```
+
+Then `deg m211=11` and the complete endpoint condition is
+
+```text
+boxed: rem(m211*D36,m211)=K/(3*gamma^3),
+```
+
+provided `m211*D36` clears to a polynomial. Its exact rational target has the partial fraction
+
+```text
+K/(3 gamma^3)*(w-1)^-5
+-2K/(3 gamma^3)*(w-1)^-2
+-K/(27 gamma^3)*w^-2
+-7K/(27 gamma^3)*w^-1
++K/(9 gamma^3*q^2)
++K*(7w-2)/(27 gamma^3*q).
+```
+
+Thus at the unique double root the entire negative principal part has only orders `-5` and `-2`: the `-4,-3,-1` coefficients all vanish. More importantly, the global computation need not expand any algebraic simple root: all ten nonconstant coefficients of the degree-`<11` remainder must vanish at once.
+
+### S22
+Put
+
+```text
+m22=w^2*(w-a)^5*(w-b)^5,
+a^2-3ab+b^2=0.
+```
+
+Then `deg m22=12` and
+
+```text
+boxed:
+rem(m22*D36,m22)
+ =K*((a+b)w-3ab)/(3*gamma^3*a^2*b^2)
+```
+
+in the golden quotient. The target remainder is affine; every coefficient of degree `>=2` must vanish.
+
+Packet/checker:
+
+```text
+research/r26-degree125-frontier/20-f2-passport-hermite-congruence.md
+research/r26-degree125-frontier/check_f2_passport_hermite_congruence.py
+```
+
+## Exact next work
+Do not expand full `E36` and do not resume zero rows.
+
+1. **S211 primary:** construct `D36` from the literal `a=1` zero-row/native data, simplify `m211*D36`, and first test denominator clearance. If polynomial, reduce modulo `m211`. Any nonconstant remainder coefficient or wrong constant excludes S211.
+2. **S22 secondary:** construct `m22*D36` directly in the quotient by `a^2-3ab+b^2`; test denominator clearance and the fixed affine remainder. Keep both double roots coupled.
 3. Use the Q-jet elimination formulas rather than treating late `q_j` as interpolation freedoms.
 4. Preserve contact/non-contact separation. Never divide by `h` or `chi` on contact cells.
-5. A principal-part mismatch excludes the passport. If all principal parts match, reconstruct a literal native endpoint-compatible row-system survivor before moving to a global support/degree consumer.
+5. A remainder mismatch excludes the passport. If a target matches exactly, reconstruct a literal native endpoint-compatible row-system survivor before moving to a global support/degree consumer.
 6. Only after both passports are excluded may Family F2 be declared impossible; even then the result remains conditional on the imported fixed-degree reduction and does not settle unrestricted JC2.
 
 ## Literature boundary
 Fresh September-2026 search still finds the plane problem open. Public `(75,125)` work reports exact carrier/root-jet and terminal-residue structures but does not claim a degree-case exclusion. A public terminal-residue computation contains a quadratic whose root sum/product satisfy the same symmetric S22 relation `S^2=5P`; this is a consistency signal only and is not used as proof here.
 
 ## Branch / queue audit
-The four R22 worker refs are strict ancestors of current `main` with `ahead_by=0`. The R16 controller has one stale pre-R24 dashboard commit ahead of its old base and is roughly two hundred commits behind the current frontier; its mathematical evidence was already consumed. No merge is justified.
+The four R22 worker refs are strict ancestors of current `main` with `ahead_by=0`. The R16 controller has one stale pre-R24 dashboard commit ahead of its old base and is more than two hundred commits behind the current frontier; its mathematical evidence was already consumed. No merge is justified. There are no open issues or pull requests.
 
 ## Fallback and ranked tactics
 If F2 reaches a proved structural dead end, the standing `(2,3)` fallback is `g=42`, with packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`; the `mu=116` infinity packet is `(116,1,117,118)`.
 
-1. **Primary:** S211 endpoint principal-part matching, starting with the forced missing fourth-order pole.
-2. **Secondary:** simultaneous S22 golden-passport pole matching.
+1. **Primary:** S211 degree-11 global Hermite remainder.
+2. **Secondary:** S22 degree-12 golden-quotient Hermite remainder.
 3. **Review:** hostile-review the Q15 U-simple pole and global Q17/Q16/Q13 lifts before evidence promotion.
 4. **External dependency:** audit `(72,108)` internally only if promotion becomes strategically necessary.
 5. **Fallback:** use `g=42` only after a proved F2 structural dead end.
