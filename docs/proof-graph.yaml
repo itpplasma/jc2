@@ -1343,9 +1343,9 @@ nodes:
   result: No source consisting only of the normalized zeroth row and complete first transverse row can be a Keller component in the r=2 q=3 cell. Any escape must use genuinely later native source bands or a different ramification passport.
   boundary: Does not treat arbitrary later source bands, r>2 nonseparable bands, ell=1, or the immersed g=1 branch.
   files:
-  - research/r24-common-prefix/11-q3-separable-first-band-submersion.md
+  - research/r24-common-prefix/11-q3-separable-first-band-submersion-obstruction.md
   - research/r24-common-prefix/check_q3_separable_first_band.py
-  - research/r24-common-prefix/12-q3-r2-general-first-band.md
+  - research/r24-common-prefix/12-q3-r2-general-first-band-resultant.md
   - research/r24-common-prefix/check_q3_r2_general_first_band.py
 
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
