@@ -24,6 +24,7 @@ research/r26-degree125-frontier/01-f2-toric-recurrence-crosswalk.md
 research/r26-degree125-frontier/02-f2-primary-attachment-k5-k7.md
 research/r26-degree125-frontier/03-f2-k6-deep-elimination-robust-normal-form.md
 research/r26-degree125-frontier/04-f2-second-q18-hermite.md
+research/r26-degree125-frontier/05-f2-contactfree-q17.md
 ```
 
 Scoped exact checkers:
@@ -34,6 +35,7 @@ research/r26-degree125-frontier/check_f2_first_resonance_crosswalk.py
 research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
 research/r26-degree125-frontier/check_f2_k6_robust_normal_form.py
 research/r26-degree125-frontier/check_f2_second_q18_hermite.py
+research/r26-degree125-frontier/check_f2_contactfree_q17.py
 ```
 
 ## Conditional degree reset
@@ -62,13 +64,7 @@ Family F2, j=1,
 A0=(5,20), A0'=(1,0), A1=(7/5,2).
 ```
 
-The direct primary-source check of GGHV Theorem 2.20 confirms the type-II.b formula used by the repository: a nonzero root `lambda` of the edge polynomial has multiplicity `m_lambda`, and
-
-```text
-A1=(k0/(m l0),0)+(m_lambda/m)(-sigma/rho,1).
-```
-
-For `(rho,sigma)=(5,-1), l0=1, m=3, A1=(7/5,2)`, this gives `m_lambda=6`, `k0=3`. Since the first edge is `[x r(xy^5)]^3`, the selected nonzero root of the quartic `r` has multiplicity exactly two.
+GGHV Theorem 2.20 item (8) gives the type-II.b root formula used here. For `(rho,sigma)=(5,-1), l0=1, m=3, A1=(7/5,2)`, it gives `m_lambda=6`, `k0=3`; because the first P-edge is `[x r(xy^5)]^3`, the selected nonzero root of the quartic `r` has multiplicity exactly two.
 
 ## Literal F2 recurrence and established reductions
 
@@ -100,12 +96,12 @@ q0=lambda_Q (w r)^5.
 
 The corrected literal rows imply K1--K4 and the depth-five quotient modulo `span(r^4)`. The first resonance scalar is genuine and is not killed by polynomiality.
 
-The actual-pair K5/K7 analysis and the corrected K6 calculation now give:
+The actual-pair K5/K7 analysis and the corrected K6 calculation give:
 
 ```text
-- the tuned double-root branch is impossible at Q18;
-- the deep double-root branch is impossible already at Q19;
-- hence every double root is robust;
+- tuned double-root branch impossible at Q18;
+- deep double-root branch impossible at Q19;
+- every double root robust;
 - r^2 | P14 and r | P13.
 ```
 
@@ -116,14 +112,7 @@ P14=r^2 h,   deg h<=3,
 P13=r s,     deg s<=7.
 ```
 
-Only the root partitions
-
-```text
-S22 : [2,2],
-S211: [2,1,1]
-```
-
-remain.
+Only root partitions `S22=[2,2]` and `S211=[2,1,1]` remain.
 
 ## Robust cusp normal form
 
@@ -143,7 +132,7 @@ F6 = W^2 - 3 U^3,
 F7 = h F6 + 3 U^2 W.
 ```
 
-Their common zero is only `U=V=W=0`. Consequently every actual F2 survivor satisfies the global original-source congruences
+Their common zero is only `U=V=W=0`, so every actual F2 survivor satisfies
 
 ```text
 sigma | U,
@@ -151,63 +140,46 @@ sigma | V,
 sigma | W.
 ```
 
-This supersedes the older four `RR,DR,Rss,Dss` frontier.
-
-## New exact producer: second Q18 Hermite layer
-
-Separate the double and simple roots by
-
-```text
-d   = product of the double roots,
-tau = product of the simple roots,
-sigma=d tau,
-r=d^2 tau,
-gcd(d,tau)=1.
-```
-
-Thus `deg d=2,tau=1` in `S22`, while `deg d=1,deg tau=2` in `S211`.
+## Second Q18 Hermite layer
 
 Write
 
 ```text
+d   = product of double roots,
+tau = product of simple roots,
+sigma=d tau,
+r=d^2 tau,
+gcd(d,tau)=1,
 U=d tau u,
 W=d tau v.
 ```
 
-The full corrected `Q18` numerator has the exact decomposition
+The full corrected `Q18` numerator has
 
 ```text
 I7 = 5 w F7 + r G7,
 G7 mod r = -810 lambda_P^3 w P11 W.
 ```
 
-Since the first layer already gives `r|F7`, the second layer is exactly
+The second polynomiality layer is exactly
 
 ```text
-r | F7/r - 162 lambda_P^3 P11 W.
+d^2 | B - 162 lambda_P^3 d P11 v,
 ```
 
-Equivalently, with
+where
 
 ```text
-B = h(v^2-3 d tau u^3)+3 d tau u^2 v,
+B = h(v^2-3 d tau u^3)+3 d tau u^2 v.
 ```
 
-one obtains the double-root-only condition
+At a double root `alpha`:
 
 ```text
-d^2 | B - 162 lambda_P^3 d P11 v.
+h(alpha)!=0  =>  u(alpha)=v(alpha)=0.
 ```
 
-This has two sharp consequences at every double root `alpha`:
-
-1. if `h(alpha)!=0`, then
-
-```text
-u(alpha)=v(alpha)=0;
-```
-
-2. if `h(alpha)=0`, then either `v(alpha)=0`, or
+If `h(alpha)=0`, either `v(alpha)=0`, or
 
 ```text
 162 lambda_P^3 d'(alpha) P11(alpha)
@@ -215,20 +187,7 @@ u(alpha)=v(alpha)=0;
    +3 d'(alpha)tau(alpha)u(alpha)^2.
 ```
 
-Globally, if
-
-```text
-e=d/gcd(d,h),
-```
-
-then
-
-```text
-e|u,
-e|v.
-```
-
-In particular the generic contact-free case `gcd(d,h)=1` upgrades the radical cusp congruences to the full quartic:
+If `e=d/gcd(d,h)`, then `e|u,v`. In particular the contact-free class `gcd(d,h)=1` satisfies
 
 ```text
 r|U,
@@ -236,57 +195,116 @@ r|V,
 r|W.
 ```
 
-## Primary open producer: five finite h-contact classes
+## New exact producer: contact-free Q17
 
-The live finite frontier is now indexed by the contact divisor
-
-```text
-g=gcd(d,h).
-```
-
-Only five degree classes remain:
+In the contact-free class write
 
 ```text
-S22 : deg g=0,1,2,
-S211: deg g=0,1.
+U=r u,
+W=r v.
 ```
 
-On `d/g`, the common-power congruence automatically lifts to full multiplicity. On `g`, either the same lift occurs through `v=0`, or the exact `P11` Hermite value above is forced.
+Then
 
-### Exact next action
+```text
+s=(h^2+r u)/(3 lambda_P),
+P12=[h^3+r(v+3hu)]/(27 lambda_P^2).
+```
 
-1. Attack `gcd(d,h)=1` first; here `r|U,V,W` and the variables can be reduced before forming any matrix.
-2. Substitute those full-order congruences into the first literal `Q17` residue and use the actual band-degree bounds.
-3. Then treat the `h`-contact classes with the forced `P11` Hermite values.
-4. Form only the resulting small Hermite/cokernel matrices or resultants; do not reopen a raw `St(75,125)` Groebner system.
-5. Kill a class by an exact certificate or reconstruct an exact survivor and march only that survivor.
-6. Keep the depth-five resonance parameter throughout unless an exact row removes it.
+The depth-five logarithmic resonance has the exact zero-row transport solution
+
+```text
+L = eta t^5/(c Ahat^(1/3)),
+c=w r,
+```
+
+so, until the next independent resonance at depth ten,
+
+```text
+Bhat=Ahat^(5/3)-eta/(3c)t^5 Ahat^(4/3)+O(t^10).
+```
+
+This makes the literal depth-eight `Q17` row exact without guessing later resonance coefficients. After contact-free substitution,
+
+```text
+Q17=N17/(59049 lambda_P^8 r),
+```
+
+with
+
+```text
+N17
+ =5 lambda_Q w (h v-81 lambda_P^3 P11)^2
+  +r R17.
+```
+
+Hence actual polynomiality forces the new original-source congruence
+
+```text
+boxed:
+sigma | h v-81 lambda_P^3 P11.
+```
+
+The depth-five resonance parameter lies only in the `r R17` term and cannot alter this root residue. This is a genuine gain: `P11` values at every distinct root of `r` are fixed by lower source data.
+
+## Primary open producer: contact-free Q16 derivative layer
+
+Put
+
+```text
+E=h v-81 lambda_P^3 P11,
+E=sigma z.
+```
+
+The next literal row is depth nine (`Q16`). Exact expansion shows its denominator is `r^2`; before using `E=sigma z`, its first raw residue is proportional to
+
+```text
+h E^2.
+```
+
+Because `sigma^2` supplies only the first two orders at a double root while `r^2` requires four, the decisive information is now the double-root derivative/Hermite layer. Compute it in the reduced variables
+
+```text
+d,tau,h,u,v,z
+```
+
+rather than returning to unreduced band polynomials.
+
+The desired next result is either
+
+```text
+d | z,
+```
+
+which upgrades the Q17 congruence from `sigma|E` to `r|E`, or an explicit surviving derivative relation at each h-free double root. Once this contact-free class is closed or further reduced, return to the four h-contact classes using the exact `P11` Hermite values from the second-Q18 theorem.
+
+## Remaining h-contact classes
+
+The contact divisor `g=gcd(d,h)` leaves only:
+
+```text
+S22 : deg g=1,2,
+S211: deg g=1,
+```
+
+plus the contact-free classes already under Q16 attack. At contact roots use the exact second-Q18 `P11` value before forming any resultant/cokernel.
 
 ## `(r,s)=(2,3)` fallback
 
-Under the audited `(72,108)` chain, the next `(2,3)` gcd is `g=42`. The narrowest packet is
+Under the audited `(72,108)` chain, the next `(2,3)` gcd is `g=42`. The narrowest packet is `(u,v,e)=(10,32,53)`, `106<=mu<=116`; at `mu=116` the unique generic-infinity packet is `(e,f,a,k)=(116,1,117,118)`. Use this only after a proved F2 structural dead end.
 
-```text
-(u,v,e)=(10,32,53),
-106<=mu<=116.
-```
-
-For `mu=114,115,116` the source-degree budget forces exactly one other multiplier-one cubic and `A_inf=117`; at `mu=116` the unique generic-infinity packet is `(e,f,a,k)=(116,1,117,118)`. Use this only if the F2 contact/Hermite route reaches a proved structural dead end.
-
-## Assets, branch audit, and stop list
-
-Reuse R23/R24 methods: rootwise nonsplitting, global divisibility, original-ring native support, resonant kernels, exact Hermite cokernels, and strict separation of formal recentering from legal polynomial moves. R25 collision/conductor/monodromy/infinity work remains a control and `(2,3)` fallback.
+## Branch audit, stop list, and ranked tactics
 
 The four R22 worker refs remain strict ancestors of `main`. The R16 controller has one stale pre-R24 bookkeeping commit and is far behind current `main`; its mathematical evidence was already consumed. No merge is justified.
 
-Do not repeat: `g=36` decorated source trees as primary work; raw full `St(75,125)`/high-memory Groebner before the finite contact classes; target-only node counting; unsupported cyclic-kernel generation; the false raw normalization dropping the `w` factor; unsupported later-band endpoints; or any claim that the depth-five resonance vanishes by polynomiality.
+Do not repeat: `g=36` source trees as primary work; raw full `St(75,125)` Groebner before reduced Hermite systems; unsupported later-band endpoints; the false raw normalization dropping the `w` factor; or any claim that the depth-five resonance vanishes by polynomiality.
 
-## Ranked tactics
+Ranked tactics:
 
-1. **Primary:** close the `gcd(d,h)=1` F2 class using the full-quartic congruences and the first `Q17` residue.
-2. **Then:** close the remaining four `h`-contact degree classes using the exact `P11` Hermite jets.
-3. **Parallel review:** hostile-review notes 03--04 and replay the scoped exact checkers before promoting any node beyond `AUTHOR-PROOF`.
-4. **External dependency review:** independently audit the `(72,108)` certificate chain if promotion of the conditional degree reset becomes strategically necessary.
+1. **Primary:** compute the contact-free `Q16` double-root derivative layer after `E=sigma z` and test whether `d|z`.
+2. **Then:** close the three remaining h-contact degree classes using the exact second-Q18 `P11` jets.
+3. **Review:** hostile-review notes 03--05 and replay their scoped exact checkers before promoting beyond `AUTHOR-PROOF`.
+4. **External dependency:** independently audit the `(72,108)` chain if promotion of the conditional degree reset becomes necessary.
 5. **Fallback:** continue the `g=42` `(2,3)` packet only after a proved F2 structural dead end.
 6. **Constructive symmetry:** reconstruct every exact survivor rather than dismissing it.
 
