@@ -162,6 +162,8 @@ with discriminant `-4 C^3` as a quadratic in `X`. This is not a contradiction ov
 ## Primary open producer
 The live producer is now **Q12 after the Q13 lift/cusp quotient**, not the already-consumed Q13 value equation.
 
+Status (controller, 18 Sep 04:58): deriving the complete Q12 non-contact/contact Hermite packet after the Q13 lift; in progress.
+
 Exact next action:
 
 1. Carry `sigma b | (243 lambda_P^4 P10+w h z1)` into the complete Q12 coefficient.
