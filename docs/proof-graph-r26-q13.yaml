@@ -40,7 +40,7 @@ nodes:
 
 - id: R26_F2_DEGAPOS_Q16_SURVIVORS
   status: AUTHOR-PROOF-CLOSED-COMPATIBLE
-  statement: Every remaining deg-a>0 Q16 class has an exact native row-system survivor: S22 deg a=2, S22 deg a=1, and S211 deg a=1.
+  statement: 'Every remaining deg-a>0 Q16 class has an exact native row-system survivor: S22 deg a=2, S22 deg a=1, and S211 deg a=1.'
   result: Q16 alone is not a closer for any deg-a>0 class.
   boundary: These witnesses are row-system controls, not Keller maps.
   files: [research/r26-degree125-frontier/13-f2-degapos-q16-survivors.md]

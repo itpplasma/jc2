@@ -133,7 +133,7 @@ nodes:
   - R23_GLOBAL_COMMON_ROOT_PREFIX
   - R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
   statement: At z=z_*(t)+t^delta W derive the terminal normalization P=A(W)+O(t), Q=B(W)+O(t), deg A=r, deg B=s, C(A,B)=C(W), and exploit J_(t,W)(P,Q)=kappa*t^(delta-2)/z together with native support.
-  success_condition: Obtain more than immersion: force a target-degree drop, exclude the remaining self-intersecting normalization, give a legal polynomial descent, or produce an exact polynomial Keller survivor.
+  success_condition: 'Obtain more than immersion: force a target-degree drop, exclude the remaining self-intersecting normalization, give a legal polynomial descent, or produce an exact polynomial Keller survivor.'
   warning: A bare Bezout relation or gcd(A',B')=1 only rules out cusp-type normalization and is not terminal.
   files:
   - research/r23-frontier/02-preparameter-nonsplitting.md
