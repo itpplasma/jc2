@@ -1,10 +1,10 @@
 metadata:
-  checkpoint: 20
+  checkpoint: 21
   date: '2026-09-17'
   repository: itpplasma/jc2
   branch: worker/r16-c0-terminal-referee-20260916
-  previous_checkpoint: cd6c98db69fcdcb1e460f78c2109544686dfd12a
-  observed_main: 18a290853931e5d507b33031a4a6d47ccb9498ad
+  previous_checkpoint: bd51012164073da43622d562796cf91ae9506ddb
+  observed_main: 23017138b9b7b71a880e78a8e00c6c78bdd06359
   observed_workers:
     r22_coupled_repair: 4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b
     r22_low_faber: 961d55701526920d4316a4fbd4688de90e4dd375
@@ -16,35 +16,39 @@ metadata:
 requested_delta:
   REQUESTED_R16_R15_ONESHOT_REFS:
     label: DUPLICATE
-    statement: 'Requested live refs remain absent; integrated pins unchanged.'
-  R23_MAIN_RECONCILIATION:
-    label: DUPLICATE
-    statement: 'R22 producer mathematics is selectively integrated on main; ancestry is provenance, not promotion. New material is the review corrections below.'
+    statement: 'All ten requested live refs remain absent; integrated pins and supporting R15/R14 inputs unchanged.'
+  MAIN_R23_ADVANCE:
+    label: AUTHOR-PROOF
+    statement: 'Main adds R23 terminal synthesis and pre-parameter nonsplitting packets plus dashboard/proof-graph reconciliation.'
 
 new_results:
-  R23_CHAU_FRAME_ADAPTER:
+  R23_TORIC_RESIDUE_SIMPLE_BRANCH:
     label: INDEPENDENT-PASS
-    source: research/r23-frontier/00-branch-ingest-review.md
-    statement: 'The determinant-one shear S(X,Y)=(X+Y,Y) makes RNS P,Q monic in Y with deg=deg_Y=r(u+v),s(u+v); A_f and (r,s) are unchanged, so CHAU04-T1 applies literally.'
-  R23_TARGET_ORBIT_SIMPLE_ROOT:
+    guard: 'primitive (1,2), simple nonzero face root, source index one'
+    statement: 'For z_i=alpha+a_i t+O(t^2), Res(x dy)=-a_i/alpha; polynomial Keller exactness forces a_i=0 on every branch.'
+  R23_SIMPLE_CLUSTER_P1_DIVISIBILITY:
     label: INDEPENDENT-PASS
-    statement: 'After factoring a Chau polynomial parameterization through normalization, coordinate degrees remain (m r,m s). Combined with ell<=r mu, a simple root mu=1 gives ell=r and r index-one source branches forming one degree-r target orbit.'
-  R23_COUPLED_23_REPAIRED:
+    statement: 'ord_alpha p_j >= max(0,r-floor(j/2)) for 1<=j<2r. In a maximal-span squarefree face: even u forces p1=0; odd u gives p1=C^r z^-k T with k=floor((r-1)/2), deg T<=k.'
+    guard: 'simple nonzero roots; primitive (1,2); strongest global conclusion requires maximal-span squarefree face'
+  R23_LOW_ROWS_COMMON_ROOT_PREFIX:
     label: INDEPENDENT-PASS
-    guard: 'simple nonzero root; B-A=1; r=2,s=3; homogeneous rows 1,2; polynomial Keller mate'
-    statement: 'Row 2 forces p1(alpha)=0. Cluster trace plus individual Liouville residue exactness proves Delta=0 on the degenerate stratum, hence p1 prime(alpha)=0.'
-  R23_OLD_DELTA_REUSE:
-    label: INVALID
-    statement: 'Checkpoint 19 reused an R20 Delta=0 formula whose derivation assumed p1(alpha)!=0 after row 2 had forced p1(alpha)=0. The cluster-trace proof is required.'
-  R23_FABER_ASSOC_GRADED:
+    statement: 'In the even-u sector p1=0 => q1=0 and q2=(s/r) beta C^(s-r)p2; row-4 nonlinear forcing has the exact common-root particular D4=beta*s*(s-r)/(2r) C^(s-2)h^2.'
+    guard: 'homogeneous resonances remain when delta divides the row index'
+  R23_PREPARAMETER_NONSPLITTING:
     label: INDEPENDENT-PASS
-    statement: 'Possible leading degrees in the scalar-Faber/native-rectangle intersection satisfy m<=c or h|m; each graded degree is at most one-dimensional, giving dim <= c+1+s*g/h-floor(c/h).'
-  R22_FABER_COEFFICIENTWISE_ZERO:
-    label: INVALID
-    statement: 'Checkpoint-19 claim that every forbidden-index scalar coefficient vanishes in a full sum is not implied by the top homogeneous theorem; higher modes can contribute lower homogeneous layers.'
-  R23_SCOPED_REPLAY:
+    statement: 'At a simple root, no genuine split can occur at root order nu<delta=2v-u. Otherwise a C-valued characteristic split factors the source cluster into degree <r factors, forcing target-limit field degree <r, contradicting the reviewed degree-r orbit.'
+    result: 'z_i(t,p)=z_*(t)+O(t^delta), with common prefix coefficients in C through order delta-1.'
+    guard: 'local theorem; recentering is not a polynomial source automorphism'
+  R23_FABER_HIGH_DEGREE_BAND:
+    label: AUTHOR-PROOF
+    statement: 'Claimed coordinatewise vanishing c_m=0 for s*max(u,v)<=m<=s(u+v), h not dividing m.'
+    blocker: 'No complete all-index triangular proof independently reconstructed in this checkpoint; finite spot tests are insufficient.'
+  R23_PREPARAMETER_CHECKER:
     label: EXACT-COMPUTATION
-    statement: 'Published R23 replays: coupled 22/22; split 4741/4741 plus 79/79 oracle; low-Faber 26 direct plus 28 census plus 28 oracle; ingest 474/474.'
+    statement: 'Published artifact reports 6/6 exact symbolic checks.'
+  R23_TERMINAL_NEWTON_TRANSVERSE:
+    label: OPEN
+    statement: 'Scaling z=z_*(t)+t^delta W gives det=t^(delta-2)/z and J_(t,W)=kappa t^(delta-2)/z, but no target-degree drop, legal descent, or counterexample follows yet.'
 
 reviewed_frontier:
   U3_U4_TERMINAL: {label: OPEN, blocker: 'No universal RNS exclusion or terminating JD descent.'}
@@ -53,21 +57,21 @@ reviewed_frontier:
   P3_P2: {label: OPEN, guard: 'selected finite-image and c_E>=2 premises mandatory'}
   HC3_U4: {label: OPEN}
   X3_X2: {label: OPEN, blocker: 'No actual bracket-one pair.'}
-  RNS_GEOMETRIC:
+  RNS_SIMPLE_12_SECTOR:
     label: OPEN
-    progress: 'nonzero face root exists; every split branch has finite Q-limit; simple-root frame adapter gives r index-one source branches and one degree-r target orbit'
-    blocker: 'simultaneous original-plane polynomiality has not been shown to forbid the degree-r orbit'
-  RNS_ALGEBRAIC:
-    label: OPEN
-    progress: 'valid associated-graded Faber dimension bound; repaired narrow (2,3), B-A=1 simple-root double vanishing'
-    blocker: 'triangular lower Faber layers / arbitrary exponents and slopes / global propagation'
+    progress:
+      - 'simple-root target cluster has r index-one source branches and degree-r target orbit'
+      - 'maximal squarefree even-u sector forces p1=q1=0'
+      - 'row2 has common-root form; row4 reconstructs the quadratic correction'
+      - 'all source roots share a complex prefix through order delta-1'
+    blocker: 'Globalize the local prefix into original-ring divisibility/support or a legal decreasing move; then extract a terminal obstruction from the transverse Newton equation.'
 
 verification:
   independent_checks:
-    - 'RNS-to-Chau monic linear shear and normalization-degree divisibility reconstructed; primary CHAU04-T1 statement independently read.'
-    - 'Coupled row-2 constant recomputed retaining d=1 homogeneous mode.'
-    - 'Cluster-trace residue formula independently reconstructed at a simple root.'
-    - 'Faber native coefficient binomial identity checked on 108 rational/integral triples; all-index proof reconstructed.'
+    - 'Toric x dy residue and individual zero-residue implication reconstructed.'
+    - 'Weierstrass root-product valuation bound reconstructed; exact finite regressions for r=2..5 with nontrivial unit/root shifts.'
+    - 'Row-2 D2 identity and row-4 common-root particular cancellation recomputed symbolically.'
+    - 'Pre-parameter Hensel factor / valued residue-degree contradiction reconstructed.'
   producer_suites_wholesale: NOT_RUN
   full_repository_gate: NOT_RUN
   lean_build: NOT_RUN
