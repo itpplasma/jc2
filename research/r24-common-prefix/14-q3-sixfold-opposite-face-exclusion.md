@@ -1,4 +1,4 @@
-# R27 packet 14 — exclude the sixfold opposite-face stratum
+# R27 packet 14 — exclude the sixfold opposite-face root at the normalized opposite origin
 
 18 September 2026. **AUTHOR-PROOF + EXACT-COMPUTATION-SCOPED.** JC2 remains
 **OPEN**. Companion checker: `check_q3_sixfold_opposite_face.py`.
@@ -15,7 +15,7 @@ A0(u)=(u-alpha)^6.
 Thus concentrating all six opposite-face roots at one point does not supply
 the missing 24 units of projective polar intersection.
 
-## 1. Reduction to A0=u^6
+## 1. Exact stratum treated here
 
 Use the complete normalized source family of packet 13,
 
@@ -25,15 +25,7 @@ P=x^4 Psi(1/x,y),
 lambda=b1+d0 != 0.
 ```
 
-If `A0=(u-alpha)^6`, translate the original source coordinate
-`y -> y+alpha`. This preserves the literal source rectangle and submersion.
-In the R24 toric chart the translation changes every monomial only in orders
-shifted upward by an even positive amount, so the zeroth and first transverse
-rows, and therefore the normalized `q=3` passport and the nonzero parameter
-`lambda`, are unchanged. The opposite polynomial becomes `u^6`.
-
-Because packet 13's coefficient comparison is reversible, after translation
-the complete family is again
+This packet treats the **literal normalized stratum**
 
 ```text
 A0=u^6,
@@ -42,6 +34,14 @@ C0=c0+c1 u+c2 u^2-2u^5,
 D0=d0-b2 u,
 E0=u^4-c2 u-c1.                                      (1)
 ```
+
+No source translation is used. A translation `y -> y+alpha` preserves the
+outer rectangle and Keller property, but it does not preserve packet 13's
+coefficient normal form term-by-term; in particular the transformed
+`C0,E0` relations change. Therefore the computation below must **not** be
+promoted from `A0=u^6` to the whole family `A0=(u-alpha)^6` without a
+separate covariance/re-normalization lemma. This scope correction was made
+before the result was consumed further.
 
 ## 2. The strict-transform polar resultant
 
@@ -195,20 +195,19 @@ Both cases are impossible.
 
 ## 5. Conclusion
 
-Therefore the complete normalized smallest q=3 source family satisfies
+Therefore the complete normalized smallest q=3 source family satisfies, at
+the exact stratum treated here,
 
 ```text
 boxed:
-lambda!=0 and A0=(u-alpha)^6
+lambda!=0 and A0=u^6
   ==> P has an affine critical point.
 ```
 
-Equivalently, the sixfold opposite-face stratum cannot be a component of a
-Keller map.
-
-Together with packet 13, a critical-point-free survivor in the smallest q=3
-cell must lie on a **proper repeated-root stratum with at least two distinct
-opposite-face roots**.
+This excludes the sixfold root **at the normalized opposite origin**. The
+translated sixfold strata `A0=(u-alpha)^6`, `alpha!=0`, remain open until
+a covariance/re-normalization lemma or a direct alpha-dependent elimination is
+proved. Packet 13 still excludes the squarefree branch.
 
 The next highest-value step is to obtain a local upper bound for the extra
 strict-transform polar intersection contributed by a root of multiplicity
@@ -218,13 +217,14 @@ cell closes.
 
 ## 6. Scope
 
-**AUTHOR-PROOF:** the reduction by source translation, the two resultant case
-splits, and the contradiction above.
+**AUTHOR-PROOF:** the two resultant case splits and contradiction for the
+literal normalized stratum `A0=u^6`.
 
 **EXACT-COMPUTATION-SCOPED:** the companion checker computes the resultant from
 (1)-(2), verifies the selected coefficient identities, and checks both
 algebraic contradictions.
 
-Not established: the remaining degree-six multiplicity partitions, `r>2`,
+Not established: translated sixfold roots `A0=(u-alpha)^6` with
+`alpha!=0`, the remaining degree-six multiplicity partitions, `r>2`,
 the `ell=1` q=3 passport, the immersed `g=1` endpoint, a polynomial inverse,
 or a counterexample.
