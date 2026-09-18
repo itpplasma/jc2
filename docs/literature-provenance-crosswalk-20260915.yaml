@@ -1,4 +1,5 @@
 audit_date: 2026-09-15
+r30_update_date: 2026-09-18
 research_snapshot: 4a7add6104d021c2f2f3b0e903f66d15096b56c9
 formal_snapshot: 7d8b06100b393e86e69b888b97faecf7e865c843
 human_bibliography: research/general-pq-carry-20260911/LITERATURE-FULL-AUDIT-20260915.md
@@ -86,6 +87,12 @@ techniques:
     project: [T9, msolve-int64, Singular, Macaulay2, FLINT]
     status: external_software_exact_fixed_system_evidence
     closest_sources: [msolve-ISSAC-2021, SINGULAR, Macaulay2, FLINT]
+  r30_global_polar_hermite:
+    project: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET, R30_PRIMARY_INFINITY_FORMULA, R30_HERMITE_ABSORPTION_GAP]
+    status: classical_polar_and_infinity_framework_plus_project_specific_candidate_combination
+    closest_sources: [Teissier-1977, Le-Weber-1994, Cassou-Nogues-Dimca-1999, Gwozdziewicz-Ploski-2001, Gwozdziewicz-Ploski-2002-infinity, Gwozdziewicz-Ploski-2002-polar, Joe-2010, Artal-Cassou-Nogues-Maugendre-2003, Garcia-Barroso-Gwozdziewicz-2010, Gwozdziewicz-Lenarcik-Ploski-2010, Guccione-Guccione-Horruitiner-Valqui-2017]
+    provenance: research/r30-general-polar-rules/02-literature-prior-art-and-provenance.md
+    novelty_warning: "No exact shared finite-degree band / simultaneous Hermite-jet compatibility theorem was located. Negative search is not novelty evidence."
 open_negative_searches:
   - full_marked_H6_atlas
   - finite_two_endpoint_marked_root_projection_package

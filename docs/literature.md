@@ -11,12 +11,7 @@ It is not a status system. `PLAN.md` is the live dashboard,
 
 ## How the entries are verified
 
-Every DOI present in the 17 September corpus was resolved against the Crossref API on 17 September 2026; the García Barroso--Gwoździewicz R30 addition was verified against the canonical Numdam record on 18 September 2026. The
-the authors, year, volume and pages printed here are the values Crossref
-returned. A DOI that does not resolve is not recorded. Where a work has no DOI
-or is unpublished, the entry says so and names the secondary source in which
-the content was actually read. Reading the abstract is not reading the paper:
-entries state which was done where it matters.
+Every DOI present in the 17 September corpus was resolved against the Crossref API on 17 September 2026. R30 additions on 18 September were verified against primary or authoritative records at J-STAGE, Numdam/Centre Mersenne, KCI/KoreaScience, EMIS, De Gruyter, author publication pages, or the DOI record as stated in the R30 provenance note. The authors, year, volume and pages printed here match those records. A DOI that does not resolve is not recorded. Where a work has no DOI or is unpublished, the entry says so and names the source used. Reading an abstract is not reading the paper: entries and the R30 provenance note state the read depth where it matters.
 
 The rule that produced this file: **a literature theorem is not a verified
 applicability.** Every entry therefore carries an explicit "does not give"
@@ -44,7 +39,16 @@ opposite to the one the route needed.
 | García Barroso, Gwoździewicz 2010 | Ann. Inst. Fourier 60(2), 683-709, `10.5802/aif.2536` | Jacobian Newton polygons and polar invariants of plane branches; background language for the R30 branch-critical-value viewpoint | Its generic-polar/transversality setting is not the prescribed non-generic gradient polar used by R30; no Keller consequence is imported |
 | Briancon 1985 | **Unpublished manuscript**; the polynomial is printed in Artal Bartolo, Cassou-Nogues, Luengo, Cours Inst. Fourier S24 (1993), p. 12, and was read there | A critical-point-free polynomial with top homogeneous part `x^4y^6` | It is not a Keller pair: it supplies no second component, so it refutes a `P`-only critical-point inference and nothing more |
 | Artal Bartolo, Cassou-Nogues, Luengo 1993 | Cours Inst. Fourier S24, 11-23 (no DOI recorded) | Infinite families of critical-point-free polynomials in degrees 10, 16, `6n+4` | Shows no Newton-polygon classification of such polynomials exists |
-| Le, Weber 1994 | Kodai Math. J. 17, 374-381, `10.2996/kmj/1138040028` | Geometric approach with "no critical point" as standing hypothesis | Standing hypothesis, not a theorem about Keller pairs |
+| Lê, Weber 1994 | Kodai Math. J. 17, 374-381, `10.2996/kmj/1138040028` | Geometric approach with "no critical point" as standing hypothesis | Standing hypothesis, not a theorem about Keller pairs |
+| Cassou-Noguès, Dimca 1999 | Kodai Math. J. 22(1), 131-139, `10.2996/kmj/1138043993` | Global polar curves of smooth affine fibres; topology/Euler characteristic via polar invariants | Generic polar sections, not R30's prescribed gradient-polar/shared-band mechanism |
+| Gwoździewicz, Płoski 2001 | Univ. Iagell. Acta Math. 39, 109-133 (no DOI recorded) | Formulae for singularities at infinity; global Milnor/irregularity budgets and critical values | No shared-band Hermite compatibility theorem |
+| Gwoździewicz, Płoski 2002 (infinity) | Rocky Mountain J. Math. 32(1), 139-148, `10.1216/rmjm/1030539613` | Coordinate iff Jacobian plus discriminant degree `d-1` in the stated frame; equivalent plane-JC reformulation | Does not provide the R30 shared-coefficient jet obstruction |
+| Gwoździewicz, Płoski 2002 (polar quotients) | Kodai Math. J. 25, 43-53, `10.2996/kmj/1106171074` | Local polar quotients/contact invariants of analytic plane curves | Local analytic theory, not global original-source coupling |
+| Joe 2010 | Bull. Korean Math. Soc. 47(1), 211-219, `10.4134/BKMS.2010.47.1.211` | Abstract states an invertibility criterion under an additional polar/intersection condition | Abstract-level audit only; no equivalence with R30 |
+| Artal Bartolo, Cassou-Noguès, Maugendre 2003 | Ann. Inst. Fourier 53(2), 399-428, `10.5802/aif.1948` | Newton polygon of discriminant plus nonproperness locus linked to topology at infinity; JC consequences | No shared finite-band Hermite incompatibility result |
+| Teissier 1977 | Invent. Math. 40(3), 267-292, `10.1007/BF01425742` | Foundational polar invariants and intersection-theoretic polar viewpoint | Local singularity framework, not a plane-JC closure |
+| Gwoździewicz, Lenarcik, Płoski 2010 | Demonstratio Math. 43(2), 303-324, `10.1515/dema-2010-0207` | Intersection-theoretic polar invariants of plane curve singularities | Background only; no R30 global compatibility theorem |
+| Guccione, Guccione, Horruitiner, Valqui 2017 | arXiv:1708.09367v2 | Approximate roots and intersection-number restrictions for hypothetical JC counterexamples | Different mechanism; compare before any R30 novelty claim |
 | Jelonek 1993 | Ann. Polon. Math. 58, 259-266, `10.4064/ap-58-3-259-266` | Structure of the non-proper value set: empty or a hypersurface | Does not by itself exclude a line component |
 | Chau 1999 | Ann. Polon. Math. 71, 287-310, `10.4064/ap-71-3-287-310` | Non-zero constant Jacobian maps of `C^2`; nonproper-set structure | - |
 | Chau 2004 | Ann. Polon. Math. 84, 203-210, `10.4064/ap84-3-2` | Jacobian condition and the non-proper value set; the line-component theorem consumed by U2 and by the R17 first-face argument | The pinned statement is used at its exact scope; dicritical degree-ratio preservation does **not** imply the boundary parametrization is a power of one polynomial |

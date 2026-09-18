@@ -323,6 +323,7 @@ review debt of R23-R26.
 
 R30 proposes a global replacement for partition-by-partition local maxima. On a normalized polar branch the exact Euler identity is `G=M phi-(tau/n)phi'`; at first band, high contact at a multiplicity-at-least-three root forces a double zero of the shared coefficient polynomial `B`. Thus repeated roots compete for the same finite-degree bands. At later bands, the required jets form confluent Vandermonde/Hermite systems.
 
+- Closest prior art: Lê--Weber 1994; Cassou-Noguès--Dimca 1999; Gwoździewicz--Płoski 2001/2002; Joe 2010; Artal Bartolo--Cassou-Noguès--Maugendre 2003; Teissier and later polar-invariant/Jacobian-Newton-polygon work; Guccione et al. 2017 intersection-number restrictions. The shared-band Hermite step has no located exact match, but negative search is not novelty evidence.
 - Filter: passes. The compatibility expressions depend on the actual root positions and native coefficients, not only on the weight tuple.
 - First test: complete the open fourfold C0=0 chart and all quadratic-B allocations, using the all-branch resultant as a reference.
 - Degree-uniform test: audit the candidate selected-infinity formulas `10r^2-6r-1` and `M(D-k-1)-b` on complete higher-weight native families, including exceptional strata.

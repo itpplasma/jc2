@@ -644,3 +644,15 @@ statements:
   our_notation: "A non-restriction / boundary marker for GGV's method: below 2y=x, GGV's own technique produces no obstruction. Relevant if the repository's monomial-short-edge / first-mixed-face corner (research/r17-rns-terminal-solver-20260917/11-two-edge-coupling.md, research/r20-dicritical/01-degrees-and-comparison.md) falls in this region - GGV would supply no help there, and this explicit R,G pair is a ready-made test family."
   caveats: "This is a marker of where GGV's own necessary conditions have no force, not a claim about JC2 or about our RNS survivor set directly."
   uses: [R18_CORNER_IDENTIFICATION]
+
+
+- id: GP02-T4
+  paper: gwozdziewicz-ploski-2002-infinity
+  cite: "Gwozdziewicz and Ploski, Rocky Mountain J. Math. 32 (2002) 139-148, Theorem 4"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f in C[X,Y], deg_Y f = deg f = d"
+  statement: "Writing Delta_f = disc_Y f(X,Y), f is a coordinate polynomial if and only if f is a Jacobian polynomial and deg Delta_f = d-1."
+  our_notation: "For a component P in the frame deg_y P=deg P=d, plane JC is equivalent to proving discriminant degree d-1 for every Jacobian P."
+  uses: [R30_POLAR_PRIOR_ART_AUDIT]
+  caveats: "Prior-art comparison only. R30 does not derive its shared-band/Hermite compatibility from this theorem; the coordinate frame must be transported explicitly."

@@ -81,7 +81,7 @@ B(0)=0, B'(0)!=0, h>=3     => I(F,G)=h.
 ```
 
 For the first, `G_s(0,0)=(M-1)B(0)!=0`, so the smooth `G=0` branch has
-`s=O(v^h)), while `F` starts with `h alpha v^(h-1)`.
+`s=O(v^h)`, while `F` starts with `h alpha v^(h-1)`.
 
 For the second, `F_s(0,0)=B'(0)!=0`, so
 
@@ -279,7 +279,7 @@ exactness to the vertical polar class.
 - **U1:** make the branch-complete Euler identity a reference checker and use
   it to repair the open `C0=0` fourfold chart.
 - **U2:** enumerate every quadratic-`B` zero allocation for `[4,2]`,
-  including a double zero at the other repeated root and `B=0).
+  including a double zero at the other repeated root and `B=0`.
 - **U3:** prove or refute (A)-(D), first on the complete `r=3,4` coefficient
   spaces and then on a larger-weight literal native family. Exceptional
   specializations are mandatory.
@@ -292,3 +292,32 @@ exactness to the vertical polar class.
 Each result must state all inverted factors and separate zero strata, chart
 multiplicities, exact source constraints, and the effect on unrestricted JC2.
 Independent Luna review is required before promotion.
+
+
+## 8. Prior-art boundary and provenance
+
+The polar/infinity philosophy is established prior art. Lê--Weber (1994)
+pursue a geometric plane-JC approach at infinity; Cassou-Noguès--Dimca (1999)
+use global polar curves to encode topology of smooth affine fibres;
+Gwoździewicz--Płoski (2001, 2002) give global singularity-at-infinity formulas
+and a discriminant-degree reformulation of plane JC; Joe (2010) gives a
+sufficient polar/intersection criterion for invertibility; and
+Teissier/García Barroso/Gwoździewicz/Płoski provide the classical local
+polar-invariant/Jacobian-Newton-polygon framework. Artal
+Bartolo--Cassou-Noguès--Maugendre (2003), Moh, McKay--Wang and Guccione et al.
+supply further infinity/root/intersection-number restrictions.
+
+The candidate R30-specific step is narrower: simultaneous high-contact jets at
+different repeated roots must all be realized by the **same finite-degree
+native coefficient bands**, so the required jets must satisfy explicit
+confluent-Vandermonde/Hermite compatibility equations.
+
+No verbatim theorem of that exact shape was located in the audit. This is a
+negative search, not a novelty claim. The candidate formulas
+`10r^2-6r-1` and `M(D-k-1)-b` likewise have no located prior occurrence,
+but remain OPEN mathematical hypotheses.
+
+Exact references, source/read depth, and publication-warning language are in
+`research/r30-general-polar-rules/02-literature-prior-art-and-provenance.md`,
+`docs/literature.md`, and
+`docs/literature-provenance-crosswalk-20260915.yaml`.

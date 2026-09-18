@@ -2891,6 +2891,18 @@ nodes:
   success_condition: A uniform strict absorption gap yields affine critical points independent of mate degree; an exact critical-free survivor is reconstructed and sent to R28 rather than declared a counterexample.
   boundary: A dimension count is not a contradiction; ell=1, arbitrary terminal A(W), the immersed endpoint and general RNS coverage remain outside this node.
 
+- id: R30_POLAR_PRIOR_ART_AUDIT
+  status: QUOTED-CHECKED
+  lane: R27-A
+  statement: Map R30 against the closest global-polar, singularity-at-infinity, discriminant, root-configuration and JC intersection-number literature before any novelty wording.
+  result: The broad polar/infinity philosophy is established prior art. No exact shared finite-degree native-band / simultaneous Hermite-jet compatibility theorem, nor the candidate R30 closed formulas, was located in the audited sources.
+  boundary: Negative search is not novelty evidence. R30 remains a candidate project-specific combination until full statement-level comparison; no external result is silently imported into its proof.
+  files:
+  - research/r30-general-polar-rules/02-literature-prior-art-and-provenance.md
+  - docs/literature.md
+  - docs/literature-provenance-crosswalk-20260915.yaml
+  - docs/literature-statements.yaml
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
