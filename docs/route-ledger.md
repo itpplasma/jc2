@@ -958,6 +958,9 @@ triple-root and double-root inputs. The complete double-zero allocation
 `C1=2h^3q` staircase has `I_c<=10` and coupled total at most `12`. The
 simple-zero chart, namely allocations `(0,1)` and `(1,1)`, remains OPEN, so
 this is still a reviewed partial reduction rather than a `[3,2,1]` closure.
+The fresh simple-zero first-contact replay now records `g2`, `g3`, the Euler
+resonance `g4=0`, and the exact `H5!=0` versus `H5=0` pivot split; the later
+contacts on both branches remain open.
 
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are

@@ -3053,6 +3053,19 @@ nodes:
   - research/r29-local-repeated-root-polar/22-triple-two-one-double-exceptional-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_exceptional.py
 
+- id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_FIRST_CONTACT
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/24-triple-two-one-simple-zero-first-contact-luna-review.md
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_TWO_ONE_PARTIAL, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Record the first exact Hensel/contact reduction in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
+  result: "After legal h*q localization, g2 and g3 force C0 and d0, g4=0 is Euler resonance, and g5 is affine in C2 with pivot K5=16*h^5*m*q^3*H5. The H5!=0 branch solves C2 uniquely; H5=0 retains R5_0=0 without division. The low-contact branches are below the 24-unit budget."
+  boundary: This is a reviewed first-contact reduction only. Later contacts on H5!=0 and the H5=0 exceptional branch remain open, so allocations (0,1) and (1,1), and the full [3,2,1] partition, are not closed.
+  files:
+  - research/r29-local-repeated-root-polar/23-triple-two-one-simple-zero-first-contact.md
+  - research/r29-local-repeated-root-polar/24-triple-two-one-simple-zero-first-contact-luna-review.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_first_contact.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
