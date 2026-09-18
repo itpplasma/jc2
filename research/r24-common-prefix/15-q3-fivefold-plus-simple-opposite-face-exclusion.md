@@ -1,4 +1,4 @@
-# R27 note 15 — exclude the `[5,1]` opposite-face stratum
+# R27 note 15 — exclude the centered `[5,1]` opposite-face stratum
 
 18 September 2026. **AUTHOR-PROOF + EXACT-COMPUTATION-SCOPED.** JC2 remains
 **OPEN**. Companion checker:
@@ -14,20 +14,28 @@ characteristic-zero polynomial Keller nonautomorphism.
 a fixed gradient-polar contribution `27` at the q=3 infinity point, and a base
 contribution `30` at the opposite infinity point. Hence a critical-point-free
 source must contribute exactly `24` more units from the strict transforms at
-the opposite point. Note 14 excludes the `[6]` root partition.
+the opposite point. Note 14 excludes only the literal centered sixfold slice
+`A0=u^6`; it does not exclude translated sixfold roots.
 
-**FIRST OPEN STEP.** Exclude or realize the next most singular proper partition
-of the degree-six opposite face,
+**EXACT SLICE TREATED HERE.** Assume the multiplicity-five root of the opposite
+face is already at the normalized opposite origin:
 
 ```text
-[5,1].
+A0=u^5(u-a),   a != 0.
 ```
 
-**FAILURE CRITERION.** An exact parameter choice with nonzero q=3 residual
-scalar and opposite strict-transform polar intersection at least `24` would
-refute this exclusion and must be handed to the R28 generic-time filter.
+This is a proper slice of the `[5,1]` partition. No source translation is used.
+A translation `y -> y+alpha` does not preserve note 13's normalized coefficient
+relations or its q=3 transverse rows, so the result below must not be promoted
+to an arbitrary translated `[5,1]` face without an additional covariance or
+direct alpha-dependent argument.
 
-## 1. Legal normalization of the `[5,1]` face
+**FAILURE CRITERION.** An exact parameter choice in this centered slice with
+nonzero q=3 residual scalar and opposite strict-transform polar intersection at
+least `24` would refute this exclusion and must be handed to the R28
+generic-time filter.
+
+## 1. Legal scaling inside the centered `[5,1]` slice
 
 Start from note 13:
 
@@ -36,10 +44,7 @@ Psi(s,u)=A0+s B0+s^2 C0+s^3 D0+s^4 E0,
 P=x^4 Psi(1/x,y).
 ```
 
-If `A0` has one root of multiplicity five and one distinct simple root,
-translate the repeated root to zero. As in note 14, this source translation
-preserves the literal rectangle and does not change the zeroth/first q=3
-rows. Then
+With the repeated root already at `u=0`, write
 
 ```text
 A0=u^5(u-a),   a != 0.
@@ -53,10 +58,9 @@ s=a^(1/2) sigma,
 Psi_new(sigma,v)=a^(-6) Psi(a^(1/2) sigma, a v).
 ```
 
-This is an invertible affine-linear source change together with a nonzero
-scalar target change, so submersion and existence of a polynomial Keller mate
-are preserved. The note-13 family is preserved in form, with transformed
-parameters
+This is an invertible diagonal source change together with a nonzero scalar
+target change. Direct substitution preserves the note-13 family form, with
+transformed parameters
 
 ```text
 b0' = a^(-11/2)b0,
@@ -74,7 +78,8 @@ In particular
 lambda'=b1'+d0'=a^(-9/2)(b1+d0),
 ```
 
-so the nonzero q=3 residual condition is unchanged. We may therefore assume
+so the nonzero q=3 residual condition is unchanged. Within this centered slice
+we may therefore assume
 
 ```text
 A0=u^5(u-1).                                      (1)
@@ -275,43 +280,41 @@ contradicts (5) in the `b2!=0` branch.
 
 ## 4. Conclusion
 
-Both branches are impossible. Hence
+Both branches are impossible. Hence, for the literal centered slice,
 
 ```text
 boxed:
-lambda!=0 and mult(A0)=[5,1]
+lambda!=0 and A0=u^5(u-a), a!=0
   ==> P has an affine critical point.
 ```
 
-So the `[5,1]` opposite-face partition cannot occur for a component of a
-Keller map in the complete normalized smallest `q=3, ell=0` source cell.
+So a `[5,1]` opposite face whose multiplicity-five root is already at the
+normalized opposite origin cannot occur for a Keller component in the complete
+smallest `q=3, ell=0` source cell.
 
-Together with notes 13-14, the remaining opposite degree-six multiplicity
-partitions are
+This does **not** exclude the full translated `[5,1]` partition. The same
+translation defect identified in note 14 applies: moving an arbitrary repeated
+root to `u=0` changes the normalized coefficient relations and can reintroduce
+lower toric rows.
 
-```text
-[4,2], [4,1,1], [3,3], [3,2,1], [3,1,1,1],
-[2,2,2], [2,2,1,1], [2,1,1,1,1].
-```
-
-The next highest-value target is a **local multiplicity-four bound** reusable
-for both `[4,2]` and `[4,1,1]`, rather than another full 13-parameter global
-resultant. If multiplicity four cannot supply enough strict-transform polar
-intersection even after coupling to the other repeated roots, two partitions
-close at once. Any partition attaining the full `24` must be sent immediately
-to the R28 Newton-edge time-residue filter.
+The highest-value continuation is therefore to handle root position honestly:
+either derive a covariance/re-normalization law for the note-13 family under
+source translations, or compute the first strict-transform resultant
+coefficients directly for `A0=(u-alpha)^5(u-beta)` and show that the required
+order `24` is impossible for all `alpha!=beta`. The translated `[6]` family
+`A0=(u-alpha)^6`, `alpha!=0`, is the simplest control for that calculation.
 
 ## 5. Evidence scope
 
-**AUTHOR-PROOF:** the legal `[5,1]` normalization, the local deductions
+**AUTHOR-PROOF:** the centered `[5,1]` scaling, the local deductions
 `b0=b1=0`, the reduction of the submersion condition to (5), the branch split,
 and the weighted normalization used in the final elimination.
 
 **EXACT-COMPUTATION-SCOPED:** coefficients (8)-(10), reconstruction of
 `E10,E11,E12`, the Groebner elimination (14)-(15), and the exact gcd (16).
-The checker starts from the literal specialized family (1)-(4); it does not
-assume the displayed elimination equations independently.
+The checker starts from the literal specialized centered family (1)-(4); it
+does not assume the displayed elimination equations independently.
 
-Not established: the eight remaining proper multiplicity partitions, `r>2`,
-the `ell=1` q=3 passport, the immersed `g=1` endpoint, unrestricted JC2, or a
-counterexample.
+Not established: translated `[5,1]` faces, translated sixfold faces, the other
+degree-six multiplicity partitions, `r>2`, the `ell=1` q=3 passport, the
+immersed `g=1` endpoint, unrestricted JC2, or a counterexample.
