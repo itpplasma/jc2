@@ -586,3 +586,30 @@ coefficient must appear after the corresponding incoming native mode has left
 the allowed rectangle, or equivalently a `g`-adic derivative class must be
 generated and caught by the resonance trap. This is OPEN and must be proved
 uniformly in `(u,v;r,s,m)`; repeating the fixed cell is not progress.
+
+
+## R27 simple-leakage collision resonance — 18 September 2026
+
+Packet `research/r24-common-prefix/06-simple-leakage-collision-resonance.md`
+adds a uniform restriction for first leakage at a **simple** root of the
+terminal derivative gcd. If `m` is the first leakage order and
+`q=(Delta-1)/m`, local fibre scaling gives the exact collision order
+`2q-1`. Birationality `C(A,B)=C(W)` makes the divided-difference curves
+`S_A,S_B` coprime, and their local intersection multiplicity is
+`2(q-1)`. Bezout therefore forces
+
+```text
+m | (Delta-1),
+2(q-1) <= (r-1)(s-1).
+```
+
+In the strongest even-`Delta` sector, `q` is odd and at least three.
+Consequences: simple-root leakage is impossible for `(r,s)=(2,3)`; only
+`q=3` survives for `(2,5),(2,7),(3,4)`; only `q=3,5` survive for
+`(2,9),(3,5)`. A sharp terminal family saturates the bound, so the next
+consumer must use literal native support.
+
+**Current primary continuation:** derive the arbitrary native `q=3`
+congruence chain and prove a uniform missing-incoming-mode / g-adic resonance
+termination theorem, or construct an indefinitely compatible q=3 family.
+Multiple roots of the terminal derivative gcd remain a separate branch.
