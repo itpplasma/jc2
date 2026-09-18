@@ -1,9 +1,9 @@
 metadata:
-  version: r26-endpoint-passports-20260918
+  version: r26-endpoint-pole-matching-20260918
   repository_status: OPEN
   terminal_success: false
   inherits: [docs/proof-graph-r26-q13.yaml]
-  primary_frontier: R26_F2_ENDPOINT_PASSPORT_HERMITE_COMPATIBILITY
+  primary_frontier: R26_F2_ENDPOINT_PASSPORT_POLE_MATCHING
   secondary_frontier: R26_F2_CONTACT_DEFLATED_ENDPOINT
   fallback_frontier: R26_RS23_G42_PACKET
   full_gate: NOT_RUN
@@ -12,8 +12,7 @@ nodes:
 - id: R26_F2_ENDPOINT_RATIO_IDENTITY
   status: AUTHOR-PROOF
   statement: The first nonzero Keller information is E36=-kappa. With L=log(q^3/p^5), the full toric numerator is a scalar ratio-defect identity; zero-row first defects occur only at multiples of five.
-  files:
-  - research/r26-degree125-frontier/15-f2-endpoint-ratio-defect.md
+  files: [research/r26-degree125-frontier/15-f2-endpoint-ratio-defect.md]
   checker: research/r26-degree125-frontier/check_f2_endpoint_ratio_defect.py
 
 - id: R26_F2_DOUBLE_ROOT_ENDPOINT_DEFLATION
@@ -21,28 +20,34 @@ nodes:
   depends_on: [R26_F2_ENDPOINT_RATIO_IDENTITY]
   statement: At every root of the double-root divisor d, p0,p1,p2 and q0,...,q4 together with their first w-derivatives vanish. The endpoint deflates from weights (15,25), depth 36 to weights (12,20), depth 28 modulo d.
   result: Ebar_k=0 mod d for k!=28 and Ebar_28=-kappa mod d.
-  boundary: This is a rootwise/quotient endpoint identity, not a new Keller pair.
-  files:
-  - research/r26-degree125-frontier/16-f2-endpoint-double-root-deflation.md
+  boundary: Rootwise/quotient endpoint identity only; not a new Keller pair.
+  files: [research/r26-degree125-frontier/16-f2-endpoint-double-root-deflation.md]
 
 - id: R26_F2_DEFLATED_COMMON_POWER_JET
   status: AUTHOR-PROOF
   depends_on: [R26_F2_DOUBLE_ROOT_ENDPOINT_DEFLATION]
-  statement: The deflated leading Hermite jet is again a (3,5) common-power pair. At a non-contact double root chi=w*h/(3*lambda_P) is a unit and the principal endpoint operator is D28(ell)=4*chi*ell'+28*chi'*ell.
+  statement: The deflated leading Hermite jet is again a (3,5) common-power pair. At a non-contact double root chi=w*h/(3*lambda_P) is a unit and D28(ell)=4*chi*ell'+28*chi'*ell.
   result: The homogeneous operator alone has no non-contact local pole obstruction; divided lower-row Hermite forcing must be retained.
   boundary: Contact roots h(alpha)=0 require raw Hermite coordinates.
-  files:
-  - research/r26-degree125-frontier/17-f2-deflated-leading-jet.md
+  files: [research/r26-degree125-frontier/17-f2-deflated-leading-jet.md]
+
+- id: R26_F2_ENDPOINT_QJET_ELIMINATION
+  status: AUTHOR-PROOF
+  depends_on: [R26_F2_DOUBLE_ROOT_ENDPOINT_DEFLATION]
+  statement: At a double root, for every 5<=j<=33 the value and derivative of q_j entering E36 are fixed by the s^5,s^6 Hermite coefficients of the earlier zero row E_j. At the sole resonance j=25 the value is free but its coefficient in E36 is exactly zero; q_25' is fixed.
+  result: No late Q-side value/one-jet is a free endpoint pivot.
+  boundary: The determined Q jets still depend on P-side and lower-row data; one scalar compatibility remains.
+  files: [research/r26-degree125-frontier/18-f2-endpoint-qjet-elimination.md]
+  checker: research/r26-degree125-frontier/check_f2_endpoint_qjet_elimination.py
 
 - id: R26_F2_GLOBAL_DEPENDENT_NORMAL_FORM
   status: AUTHOR-PROOF
   depends_on: [R26_F2_ENDPOINT_RATIO_IDENTITY]
   statement: Let h=(p/lambda_P)^(1/3) in C(w)[[t]]. Every zero row through depth 35 is absorbed by q_dep=sum_{k=0}^7 beta_k*t^(5k)*h^(5-k), with beta_k constants. Thus q-q_dep=t^36*rho+O(t^37).
   result: Setting A=c^2*rho and K=kappa/(3*lambda_P) reduces the entire nonzero endpoint to 5*c*A'+c'*A=K.
-  boundary: This is a rational formal-normal-form theorem; it does not imply an original-plane coordinate change.
+  boundary: Rational formal-normal-form theorem; not a legal original-plane coordinate change.
   checker: research/r26-degree125-frontier/check_f2_endpoint_dependent_normal_form.py
-  files:
-  - research/r26-degree125-frontier/18-f2-endpoint-dependent-normal-form.md
+  files: [research/r26-degree125-frontier/18-f2-endpoint-dependent-normal-form.md]
 
 - id: R26_F2_ENDPOINT_ROOT_PASSPORTS
   status: AUTHOR-PROOF
@@ -54,40 +59,53 @@ nodes:
   converse:
     S22: A1=-K/(3*gamma*a^2*b), A2=-K/(3*gamma*a*b^2) gives a rational solution.
     S211: A1=-K/(3*gamma*a^3) gives a rational solution.
-  boundary: Both passports survive the scalar endpoint equation; this is a finite reduction, not F2 exclusion.
+  boundary: Both passports survive the scalar endpoint equation; finite reduction, not F2 exclusion.
   checker: research/r26-degree125-frontier/check_f2_endpoint_dependent_normal_form.py
-  files:
-  - research/r26-degree125-frontier/18-f2-endpoint-dependent-normal-form.md
+  files: [research/r26-degree125-frontier/18-f2-endpoint-dependent-normal-form.md]
 
-- id: R26_F2_ENDPOINT_PASSPORT_HERMITE_COMPATIBILITY
+- id: R26_F2_ENDPOINT_POLE_MATCHING
+  status: AUTHOR-PROOF
+  depends_on: [R26_F2_ENDPOINT_ROOT_PASSPORTS]
+  statement: With D36=[t^36]q_dep and actual polynomial q36, one has PP_alpha(D36)=-PP_alpha(A/c^2) at every finite root of c.
+  result:
+    simple_root: D36=-K/c1^3*s^-2+7*K*c2/(3*c1^4)*s^-1+O(1).
+    double_root: D36=K/(3*C2^3)*s^-5-K*C3/(3*C2^4)*s^-4+O(s^-3).
+    S211_double: C2=gamma*a^3 and C3=0, so the s^-4 coefficient must vanish exactly.
+  boundary: This prescribes the endpoint principal part but does not yet prove that the literal native bands fail to realize it.
+  checker: research/r26-degree125-frontier/check_f2_endpoint_pole_matching.py
+  files: [research/r26-degree125-frontier/19-f2-endpoint-pole-matching.md]
+
+- id: R26_F2_ENDPOINT_PASSPORT_POLE_MATCHING
   status: OPEN
   depends_on:
-  - R26_F2_ENDPOINT_ROOT_PASSPORTS
+  - R26_F2_ENDPOINT_POLE_MATCHING
+  - R26_F2_ENDPOINT_QJET_ELIMINATION
   - R26_F2_DEFLATED_COMMON_POWER_JET
-  statement: Insert each exact root passport into the divided E33,E34,E35 Hermite constraints and test compatibility with the unique rational endpoint solution and native late-band one-jets.
+  statement: Compute the required principal parts of [t^36]q_dep from the literal a=1 zero-row/native data on each exact root passport and compare them with the endpoint ODE prescription.
   strategy:
-  - For S22 impose a^2-3ab+b^2=0 before elimination; use both double-root Hermite cells simultaneously.
-  - For S211 scale a=1 and use b,d roots of z^2-3z+3; combine the one double-root cell with the two fixed simple-root cells.
-  - Preserve contact/non-contact separation. Do not divide by h or chi on contact cells.
-  - A free compatible native one-jet closes the local endpoint mechanism as interpolation-compatible; a forced mismatch excludes that passport.
-  success_condition: Eliminate both passports in the literal original-polynomial system, or construct an exact endpoint-compatible survivor strong enough for the next global consumer.
+  - S22: reduce by a^2-3ab+b^2=0 from the outset and match the s^-5,s^-4 coefficients simultaneously at both double roots.
+  - S211: scale a=1; first test the forced missing s^-4 coefficient at the double root, then the prescribed double poles at the two roots of z^2-3z+3.
+  - Use Q-jet elimination rather than treating late q_j values as endpoint interpolation freedoms.
+  - Preserve contact/non-contact separation; never divide by h or chi on contact cells.
+  success_condition: Exclude a passport by a principal-part mismatch, or reconstruct a literal polynomial endpoint-compatible survivor and move to the next global consumer.
 
 - id: R26_F2_CONTACT_DEFLATED_ENDPOINT
   status: OPEN
   depends_on: [R26_F2_DOUBLE_ROOT_ENDPOINT_DEFLATION]
-  statement: At h(alpha)=0 the shifted logarithmic chart degenerates. Carry raw pbar,qbar Hermite jets and the divided E33,E34,E35 rows directly into Ebar28(alpha)=-kappa.
+  statement: At h(alpha)=0 the shifted logarithmic chart degenerates. Carry raw pbar,qbar Hermite jets and divided zero rows directly into Ebar28(alpha)=-kappa.
   boundary: No division by h or chi is legal here.
 
 blocked_inferences:
 - The zero-row common-power control has J=0 and is not a counterexample.
 - The scalar endpoint ODE does not itself exclude F2; both root passports have exact rational solutions.
 - The non-contact shifted principal operator has no local pole obstruction because chi is a unit.
+- No late Q-side one-jet is free after its earlier zero-row Hermite equations are imposed.
 - A formal dependent normal form is not a legal source or target polynomial automorphism.
 - A row-system endpoint witness is not a Keller pair.
 - Fixed-degree F2 exclusion remains conditional on the imported standard-pair/complete-chain interface and would not prove unrestricted JC2.
 
 ranked_next_work:
-- Compute divided E33,E34,E35 on the S22 golden passport and test the two double-root cells simultaneously.
-- Compute the S211 passport in the scale a=1 and test its single double-root endpoint against the two simple-root constraints.
-- Hostile-review the Q15 U-simple pole and the global Q17/Q16/Q13 lifts before evidence promotion.
+- Compute S211 [t^36]q_dep at the unique double root and test the exact zero s^-4 coefficient; then test the two fixed simple roots.
+- Compute the simultaneous S22 golden-passport fifth/fourth-order pole matching at both double roots.
+- Hostile-review the Q15 U-simple pole and global Q17/Q16/Q13 lifts before evidence promotion.
 - Use g=42 only after a proved F2 structural dead end.
