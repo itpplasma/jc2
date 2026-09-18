@@ -88,15 +88,22 @@ def kummer_orbit_checks():
             assert_zero(cleared-expected, f"Kummer residue r={r} s={s}")
             checked += 1
 
-            # Also verify the partial-fraction base identity algebraically:
+            # Verify the partial-fraction base identity modulo b^r=p^s:
             # sum b_i^u/(d-b_i) = r p^s d^(u-1)/G.
-            # It is enough to check the residue at each root and decay at infinity.
+            # The proposed right side decays at infinity and its residue at b
+            # differs from b^u by a multiple of p^s-b^r.
             base_num = r*p**s*d**(u-1)
             base_res = sp.cancel(base_num.subs(d, b)/(r*b**(r-1)))
-            assert_zero(base_res-b**u, f"orbit base residue r={r} s={s}")
+            base_cleared = sp.cancel((base_res-b**u) * b**(r-u))
+            assert_zero(base_cleared-(p**s-b**r), f"orbit base residue r={r} s={s}")
             checked += 1
             if sp.degree(base_num, d) >= sp.degree(G, d):
                 raise AssertionError(f"orbit base does not decay r={r} s={s}")
+            checked += 1
+
+            # H really is polynomial: t>=1 and 0<=u-1<r.
+            if sp.degree(H, d) >= r:
+                raise AssertionError(f"Kummer numerator d-degree too large r={r} s={s}")
             checked += 1
 
     return checked
