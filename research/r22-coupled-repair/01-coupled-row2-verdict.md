@@ -104,3 +104,38 @@ No endpoint or higher-row propagation is proved here. No universal divisibility,
 global root count, or JC2 closure is claimed. The next legitimate step is an
 independent review and, only if it survives, a separately scoped attempt to
 propagate the double-vanishing condition through complete rows.
+
+## Novelty audit against R17 half-divisibility
+
+This local implication is not a duplicate of `R17_RNS_HALF_DIVISIBILITY`.
+That theorem uses the native x-edge expansion
+
+\[
+ P=\sum_i x^{ru-i}p_i(y),\qquad p_0(y)=a(y)^r,
+\]
+
+and proves `a(y)^r | p_1(y)^2`; for `r=2` it gives `a(y)|p_1(y)`.
+The present objects are instead the coefficients in the primitive oblique
+Laurent chart
+
+\[
+ x=t^{A_0}z^{m_0},\qquad y=t^{-B_0}z^{n_0},qquad
+ P=t^{-r\delta}\bigl(C(z)^r+p_1^{\rm obl}(z)t+\cdots\bigr).
+\]
+
+For the selected `A_0=1,B_0=2` chart, `m_0=1,n_0=-1`, so an original
+monomial `x^h y^k` becomes `t^{h-2k+r\delta}z^{h-k}` after factoring the
+edge. The literal closed RNS rectangle permits negative `t` and `z` exponents
+in general; note 03 explicitly retains Laurent coefficients and requires the
+inverse support test. Therefore neither `C(z)` is identified with the native
+`a(y)` nor `p_1^{obl}(z)` with the native x-row `p_1(y)` by any established
+adapter. The native half-divisibility theorem cannot be transported through
+this non-polynomial toric presentation: its proof uses polynomial native rows
+and the native all-row endpoint, while the oblique forcing carries the density
+factor `t^{K+A_0-B_0}z^{m_0+n_0-1}`.
+
+Accordingly, the conclusion here is genuinely stronger as a *different local
+oblique coefficient constraint*: in the `(2,3)` oblique sector it forces
+`p_1^{obl}(alpha)=0` and then its residue relation forces the derivative to
+vanish. It does not strengthen the native statement at the same root, and it
+does not imply any global divisibility of the original native `p_1(y)`.
