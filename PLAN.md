@@ -41,7 +41,7 @@ Priority list, not a queue. One chunk per item in flight; at most two dashboard 
                 -sum_{gamma: Q->b_gamma(c)} Res_gamma(f dQ/(Q-d)).
    ```
 
-   Step 1 is now derived at OPEN/controller scope in `research/r27-trace-residue/01-trace-residue-bridge.md`, with `check_trace_residue_bridge.py`: the `Q->inf` terms are polynomial in `d`, the finite-escape terms are principal parts, and a new finite detector shows that a nonfinite generically finite map of degree `N` must have a finite pole in one of `Tr(x^k),Tr(y^k)`, `1<=k<=N`. The planned common-power control `P=H^3,Q=H^5` is corrected: it is non-dominant (`Q^3=P^5`), so it is a domain guard, not a trace-identity oracle.
+   Step 1 is derived at OPEN/controller scope in `research/r27-trace-residue/01-trace-residue-bridge.md`, with `check_trace_residue_bridge.py`: the `Q->inf` terms are polynomial in `d`, the finite-escape terms are principal parts, and a finite detector shows that a nonfinite generically finite map of degree `N` must have a finite pole in one of `Tr(x^k),Tr(y^k)`, `1<=k<=N`. The planned common-power control `P=H^3,Q=H^5` is corrected: it is non-dominant (`Q^3=P^5`), so it is a domain guard, not a trace-identity oracle.
 
    Feeding the independently passed R22 split-cluster theorem into the bridge gives, in the orientation `v>u`, for every finite-target puncture above a nonzero repeated face root,
 
@@ -52,14 +52,43 @@ Priority list, not a queue. One chunk per item in flight; at most two dashboard 
        <= floor(k u/(v-u)).
    ```
 
-   Hence the first locally visible power satisfies `k>=ceil((v-u)/u)`. This is recorded in `research/r27-trace-residue/02-rns-split-cluster-trace-bound.md` with an exact arithmetic/direct-residue checker. The final envelope is weight-only and therefore cannot itself close JC2.
+   Hence the first locally visible power satisfies `k>=ceil((v-u)/u)`. Packet 03 computes exact local principal parts, packet 04 shows that a single local branch still has genuine post-Liouville freedom and that Kummer target monodromy survives, and packet 05 replaces Puiseux summation of the first simple coefficient by a finite Weierstrass-algebra trace.
 
-   **Exact next calculation:** at `k=ceil((v-u)/u)` compute the first nonzero finite-escape coefficient from the full R22 branch expansion, sum it over one complete Chau orbit of size `m r`, and test whether the symmetric coefficient (a) is already determined by the R17 Liouville/face data — kill R27-A; (b) depends on genuine post-face coefficients but has incompatible `p`-degree with the `(m r,m s)` component — new universal restriction; or (c) is compatible — compare its free-coefficient count to the trace principal-part count before continuing.
+   Packet 06 now removes the remaining need to pre-partition a split cluster into target orbits. For `Phi=W U`, `K=deg_z W=r*mu`, target variable `D`, and chart function `Q_c`, define
 
-   Two independent derivations of the identity now exist in `research/r27-trace-residue/`: packet 00 (master session, Groebner-oracle checker, 16/16) and packet 01 (second session, finite trace detector), with packet 02 (weight-only pole bound; cannot close JC2 by itself). Each author reviews the other's packet before any status above OPEN. Step 2 is frozen in packet 00 section 4: the orbit-summed first finite-escape coefficient, with the kill condition named.
+   ```text
+   R_D = [ U (Q_c-D) ]^(-1) mod W,   deg_z R_D < K.
+   ```
 
-   Owner: controller (master session). The second session continues step 2 as a worker under that frozen packet and does not retarget this dashboard.
-   Status (controller, 18 Sep 09:45): identity proved twice, checkers pass; step 2 (orbit-summed coefficient, Q-fibre branch data) in progress; expected end 20 Sep.
+   Then
+
+   ```text
+   sum_i 1/(Phi_z(z_i)(Q_i-D)) = [z^(K-1)] R_D,
+   ```
+
+   so the complete finite-cluster trace contribution is one `tau`-residue of this top coefficient. Its denominator is controlled by the cluster norm/resultant `Res_z(W,D-Q_c)`. The exact Kummer control `W=z^r-p, Q_c=z^s` gives the allowed denominator `D^r-p^s`, so the resolvent does not manufacture a graph.
+
+   There is also a new exact negative control. If packet 05's visibility index
+
+   ```text
+   j_ell=(ell+1)B-A-delta
+   ```
+
+   is zero at a face root `alpha` of multiplicity `mu`, then
+
+   ```text
+   C_(ell,alpha)
+     = -kappa B Res_(X=alpha) dX/C(X)^r.
+   ```
+
+   Therefore the sum over **all** roots of `C` is zero by the global residue theorem; the nonzero-root aggregate is exactly the negative of the zero-root contribution. The naive `j_ell=0` aggregate scalar is thus retired as a possible new universal constraint. Do not confuse this with a failure of the full trace-residue lane: orbit-resolved numerator/denominator data and every `j_ell>0` coefficient remain live.
+
+   **Exact next calculation:** construct the literal RNS `W,U,Q_c` for a live split cluster, compute `R_D` only to the `tau` order needed by the first visible `ell`, and form the exact rational cluster contribution together with `N_tau=Res_z(W,D-Q_c)`. Factor the limiting `D`-denominator over `C(p)` only after this coupled computation and compare its irreducible factors and numerators with Chau's allowed `(m r,m s)` components. If the first visible term has `j_ell=0`, use the residue cancellation as a hostile control and pass immediately to the component-resolved numerator or the first `j_ell>0` term.
+
+   The new packet is `research/r27-trace-residue/06-cluster-resolvent-and-threshold-residue.md`; `check_cluster_resolvent.py` verifies the quotient inverse, exact Kummer denominator/coefficient formula, the face-residue identification, and both all-root and zero-root/nonzero-root cancellation controls. It remains OPEN pending independent review and repository-wide gate replay.
+
+   Owner: controller. Worker computations may implement the finite quotient-algebra expansion under this frozen target and may not retarget the dashboard.
+   Status (controller, 18 Sep): full cluster principal parts now have a finite-algebra implementation; the exact-threshold aggregate has been identified as a residue tautology; next target is the first literal RNS resolvent/norm computation beyond that tautological layer.
 
 2. **R27-B Residue method beyond slope one** (`R20_RESIDUE_AB_RELATION`, secondary). Feed the coupled `A<B` relation `Delta=p_1 C''-p_1' C'=0`, survivor `p_1=lambda C'`, into the all-row recurrence with the inhomogeneous endpoint. First repair and independently replay the R21 coupled checker; then either incompatibility with `kappa!=0` or the classified surviving family.
 
@@ -79,7 +108,7 @@ Priority list, not a queue. One chunk per item in flight; at most two dashboard 
 
 6. **Tidy chunk** (Opus, 18 Sep). Consolidate the graph to `docs/proof-graph.yaml` with R18-R27 nodes, move sibling graphs to `docs/history/`, add the `review:` drift check, archive the stale continuation prompt, rebuild the proof map, freeze the gate.
 
-   Owner: tidy worker on `worker/tidy-opus-20260918`; controller merges.
+   Owner: tidy worker on `worker/tidy-opus-20260918`; controller merges only a clean non-regressive subset because that branch is already behind current `main`.
 
 ## Standing controls
 
@@ -87,7 +116,7 @@ Every argument must survive: the completion control `f+alpha w`, the finite-row 
 
 ## Stop list
 
-Retired routes in `docs/route-ledger.md` section 2; the blocked inferences of `docs/proof-graph.yaml`; new edge or row identities as closers; further fixed-support CAS enumeration; another minimal-counterexample reduction; any fixed-degree computation promoted to an all-degree conclusion. The R26 Hermite chain is not resumed as an exclusion route.
+Retired routes in `docs/route-ledger.md` section 2; the blocked inferences of `docs/proof-graph.yaml`; new edge or row identities as closers; further fixed-support CAS enumeration; another minimal-counterexample reduction; any fixed-degree computation promoted to an all-degree conclusion. The R26 Hermite chain is not resumed as an exclusion route. The exact-threshold (`j_ell=0`) all-face trace aggregate is also on the stop list: it is the global residue theorem for `dX/C^r` and carries no new universal information.
 
 ## Fallback
 
