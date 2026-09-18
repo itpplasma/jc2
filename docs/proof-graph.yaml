@@ -1362,6 +1362,20 @@ nodes:
   - research/r24-common-prefix/13-q3-smallest-source-polar-budget.md
   - research/r24-common-prefix/check_q3_smallest_polar_budget.py
 
+- id: R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: coordinator
+  review: pending
+  depends_on:
+  - R27_Q3_SMALLEST_POLAR_BUDGET
+  statement: In the complete normalized smallest simple-root q=3 ell=0 source cell, the maximally repeated opposite-face stratum A0=(u-alpha)^6 cannot satisfy the submersion condition when the residual parameter lambda is nonzero. After translating alpha to zero, exact strict-transform polar elimination forces b0=b1=0 and lambda=d0!=0, then two exhaustive b2 branches both contradict the requirement that the opposite strict-transform resultant vanish to order 24.
+  result: A critical-point-free source in the smallest q=3 cell cannot have a squarefree opposite face and cannot have a sixfold opposite root. Any survivor must lie on a proper repeated-root stratum with at least two distinct roots.
+  boundary: Does not yet exclude the remaining multiplicity partitions of the degree-six opposite face, r>2, ell=1, or the immersed g=1 endpoint.
+  files:
+  - research/r24-common-prefix/14-q3-sixfold-opposite-face-exclusion.md
+  - research/r24-common-prefix/check_q3_sixfold_opposite_face.py
+
 - id: R27_Q3_SUBMERSION_COUPLED
   status: OPEN
   lane: R27-A
