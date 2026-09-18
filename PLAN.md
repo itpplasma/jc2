@@ -1,6 +1,6 @@
 # JC2 — R27 uniform lanes
 
-18 September 2026. **OPEN.** Work on `main`. No polynomial inverse and no genuine characteristic-zero plane Keller counterexample has been obtained. The controller (this session) owns mathematics, strategy and tactics; `docs/critical-review-20260918.md` is the ruling behind this dashboard.
+18 September 2026. **OPEN.** Work on `main`. No polynomial inverse and no genuine characteristic-zero plane Keller counterexample has been obtained. Lanes: the master session owns mathematics, strategy, tactics and every item line of this file; lane B (the second session pushing to `main`) works packets and checkers under the frozen packets and edits only its own Status line. The master `docs/critical-review-20260918.md` is the ruling behind this dashboard.
 
 ## Evidence contract
 
@@ -34,77 +34,19 @@ The one mechanism that has closed sectors is the residue mechanism: exactness of
 
 Priority list, not a queue. One chunk per item in flight; at most two dashboard retargets per day.
 
-1. **R27-A Trace-residue bridge** (`R27_TRACE_RESIDUE_BRIDGE`, primary). For `f in C[x,y]` and generic `c`, on the compactified normalized fibre `P=c`,
+1. **R27-A Trace-residue bridge** (`R27_TRACE_RESIDUE_BRIDGE`, primary). Packets in `research/r27-trace-residue/`; the dashboard carries conclusions only.
 
-   ```text
-   Tr(f)(c,d) = -sum_{gamma: Q->inf} Res_gamma(f dQ/(Q-d))
-                -sum_{gamma: Q->b_gamma(c)} Res_gamma(f dQ/(Q-d)).
-   ```
+   - Identity `Tr(f)(c,d) = -sum_gamma Res_gamma(f dQ/(Q-d))` proved twice (packet 00, master, Groebner-oracle checker; packet 01, lane B, finite trace detector). Both OPEN until cross-reviewed.
+   - Packet 02: weight-only pole bound, first visible power `k>=ceil((v-u)/u)`; cannot close JC2 by itself.
+   - Packet 04 (negative control): the local Keller identity plus `Res(x dy)=0` leaves the simple-pole trace coefficient free, and the rational Kummer control realizes the `(mr,ms)` orbit. The load-bearing input is simultaneous original-source polynomiality of `P` and `Q`.
+   - Packet 05 (negative): the two-sided `P`-fibre versus `Q`-fibre comparison of packet 00 is automatic at a smooth component point; only the coupled native rows can violate it.
+   - Packet 07: the simple coefficient of one face-root cluster is `-kappa B Res_(X=alpha) H_(j_ell) dX` with `H_j` from the raw reciprocal recurrence; the all-cluster sum vanishes by the residue theorem, so any producer that collapses all finite punctures to one scalar is retired.
+   - Independent replay by the master (18 Sep 10:20): checkers of packets 03, 04, 05, 07 pass; `check_cluster_resolvent.py` (packet 06) fails with an AssertionError and packet 06 is not to be cited until repaired.
 
-   Step 1 is derived at OPEN/controller scope in `research/r27-trace-residue/01-trace-residue-bridge.md`, with `check_trace_residue_bridge.py`: the `Q->inf` terms are polynomial in `d`, the finite-escape terms are principal parts, and a finite detector shows that a nonfinite generically finite map of degree `N` must have a finite pole in one of `Tr(x^k),Tr(y^k)`, `1<=k<=N`. The planned common-power control `P=H^3,Q=H^5` is corrected: it is non-dominant (`Q^3=P^5`), so it is a domain guard, not a trace-identity oracle.
+   Exact next calculation: for `mu=1`, packet 07's recurrence on the literal RNS rows through the first visible `j_ell`, then compare the individual cluster residue with the reviewed degree-`r` target orbit after the coupled P/Q rows. For `mu>1`, the orbit-resolved residues, only after packet 06 is repaired. Kill condition: if the coupled rows leave the orbit-resolved coefficient free, R27-A is retired and R27-B promoted (packet 04, section 6).
 
-   Feeding the independently passed R22 split-cluster theorem into the bridge gives, in the orientation `v>u`, for every finite-target puncture above a nonzero repeated face root,
-
-   ```text
-   Res_gamma(x^k dQ/(Q-d)) = 0,
-   pole_order_(d=b) Res_gamma(y^k dQ/(Q-d))
-       <= floor(k B/(q+A-B))
-       <= floor(k u/(v-u)).
-   ```
-
-   Hence the first locally visible power satisfies `k>=ceil((v-u)/u)`. Packet 03 computes exact local principal parts, packet 04 shows that a single local branch still has genuine post-Liouville freedom and that Kummer target monodromy survives, and packet 05 replaces Puiseux summation of the first simple coefficient by a finite Weierstrass-algebra trace.
-
-   Packet 06 removes the need to pre-partition a split cluster into target orbits. For `Phi=W U`, `K=deg_z W=r*mu`, target variable `D`, and chart function `Q_c`, define
-
-   ```text
-   R_D = [ U (Q_c-D) ]^(-1) mod W,   deg_z R_D < K.
-   ```
-
-   Then
-
-   ```text
-   sum_i 1/(Phi_z(z_i)(Q_i-D)) = [z^(K-1)] R_D,
-   ```
-
-   so the complete finite-cluster trace contribution is one `tau`-residue of this top coefficient. Its denominator is controlled by the cluster norm/resultant `Res_z(W,D-Q_c)`. The exact Kummer control `W=z^r-p, Q_c=z^s` gives the allowed denominator `D^r-p^s`, so the resolvent does not manufacture a graph.
-
-   Packet 07 gives a stronger simplification for the **simple-pole coefficient**. If
-
-   ```text
-   H_j(X,p)=[tau^j] 1/Phi(X,tau;p),
-   j_ell=(ell+1)B-A-delta,
-   ```
-
-   then for each face-root cluster at `alpha`
-
-   ```text
-   C_(ell,alpha)
-     = -kappa B Res_(X=alpha) H_(j_ell)(X,p) dX.
-   ```
-
-   The `H_j` obey the raw native reciprocal recurrence
-
-   ```text
-   H_0=C^(-r),
-   H_j=-C^(-r) sum_(nu=1)^j phi_nu H_(j-nu),
-   ```
-
-   where the `phi_nu` are the literal RNS `P`-side chart rows. Thus for `mu=1` the degree-`r` orbit's simple coefficient can be computed directly from native rows, without Puiseux roots or Weierstrass factorization.
-
-   There is also a stronger exact negative control than the packet-06 threshold observation. Since `deg_X Phi=r*u>=2`,
-
-   ```text
-   sum_(C(alpha)=0) Res_alpha H_j dX = 0
-   ```
-
-   for **every** `j`, by the global residue theorem. Equivalently, after forgetting the distinct target pole locations, the all-cluster simple coefficient always sums to zero. The nonzero-root aggregate is exactly coupled to the toric zero-root cluster. This retires every producer that first collapses all finite target punctures to one unlabelled simple scalar. It does **not** kill the orbit-resolved rational trace function.
-
-   **Exact next calculation:** split by face-root multiplicity. For `mu=1`, use packet 07's raw recurrence on the literal RNS rows through the first visible `j_ell`, compute the individual cluster residue, and compare the resulting numerator with the reviewed degree-`r` target orbit after the coupled P/Q row constraints are imposed. For `mu>1`, use packet 06: compute `R_D` and `N_tau=Res_z(W,D-Q_c)` before any orbit factorization, then compare each irreducible limiting `D`-factor and its numerator with Chau's allowed `(m r,m s)` component. In neither case may the pole locations be discarded before comparison.
-
-   New files: `06-cluster-resolvent-and-threshold-residue.md`, `check_cluster_resolvent.py`, `07-simple-coefficient-as-raw-fibre-residue.md`, and `check_raw_fibre_residue.py`. Both packets remain OPEN pending independent review and repository-wide gate replay. The exact checkers pass in the controller replay, but that is not an evidence promotion.
-
-   Owner: controller. Worker computations may implement the frozen `mu=1` reciprocal-row calculation or the `mu>1` finite quotient-algebra expansion and may not retarget the dashboard.
-   Status (controller, 18 Sep): branchwise Puiseux expansion is no longer the implementation bottleneck; the remaining sharp question is whether an **individual target-orbit numerator at its actual pole location**, after coupled native P/Q rows, violates Chau's component geometry.
+   Owner: master (this session). Lane B works this item as a worker: packets and checkers only, its own Status line only, no rewriting of this item and no retargeting.
+   Status (master, 18 Sep 10:20): lane-B packets 03-07 replayed, one checker failing; next is the mu=1 orbit-resolved computation.
 
 2. **R27-B Residue method beyond slope one** (`R20_RESIDUE_AB_RELATION`, secondary). Feed the coupled `A<B` relation `Delta=p_1 C''-p_1' C'=0`, survivor `p_1=lambda C'`, into the all-row recurrence with the inhomogeneous endpoint. First repair and independently replay the R21 coupled checker; then either incompatibility with `kappa!=0` or the classified surviving family.
 
@@ -124,7 +66,7 @@ Priority list, not a queue. One chunk per item in flight; at most two dashboard 
 
 6. **Tidy chunk** (Opus, 18 Sep). Consolidate the graph to `docs/proof-graph.yaml` with R18-R27 nodes, move sibling graphs to `docs/history/`, add the `review:` drift check, archive the stale continuation prompt, rebuild the proof map, freeze the gate.
 
-   Owner: tidy worker on `worker/tidy-opus-20260918`; controller merges only a clean non-regressive subset because that branch is already behind current `main`.
+   Done 18 Sep 09:45: merged into `main` (225-node canonical graph, review field enforced, gate exit 0).
 
 ## Standing controls
 
