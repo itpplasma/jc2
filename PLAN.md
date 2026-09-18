@@ -42,6 +42,7 @@ Priority list, not a queue. One chunk per item in flight; at most two dashboard 
    Step 1: prove the identity and write `check_trace_residue_bridge.py` with an independent oracle (direct fibre solve versus branch residues) on the three controls of idea K1: `P=x+y^n,Q=y`; the non-Keller `P=xy,Q=x`; the common-power `P=H^3,Q=H^5`. Step 2: for the RNS survivor compute the principal-part sum from the R17/R20 escaping-branch data at a multiple face root and compare the algebraic dependence of the escape values `b_gamma(c)` on `c` with Chau's `(m r, m s)` parametrization of `A_f` components. Success shape: an inequality between principal-part coefficients and free branch coefficients, or a mismatch of degrees in `c`. Kill condition: the principal parts are determined by the same face data as the R17 residues (`R17_RESIDUE_METHOD_BOUNDARY`).
 
    Owner: controller.
+   Status (controller, 18 Sep 08:00): proving the global trace-residue identity and a finite trace detector for nonproperness; running the K1 controls; in flight.
 
 2. **R27-B Residue method beyond slope one** (`R20_RESIDUE_AB_RELATION`, secondary). Feed the coupled `A<B` relation `Delta=p_1 C''-p_1' C'=0`, survivor `p_1=lambda C'`, into the all-row recurrence with the inhomogeneous endpoint. First repair and independently replay the R21 coupled checker; then either incompatibility with `kappa!=0` or the classified surviving family.
 
