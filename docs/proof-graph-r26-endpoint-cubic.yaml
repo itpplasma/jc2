@@ -1,0 +1,62 @@
+metadata:
+  version: r26-endpoint-s211-cubic-20260918
+  repository_status: OPEN
+  terminal_success: false
+  inherits: [docs/proof-graph-r26-endpoint.yaml]
+  primary_frontier: R26_F2_S211_CUBIC_CHARACTER_REMAINDER
+  secondary_frontier: R26_F2_S22_GLOBAL_REMAINDER
+  fallback_frontier: R26_RS23_G42_PACKET
+  full_gate: NOT_RUN
+
+nodes:
+- id: R26_F2_ENDPOINT_NATIVE_DEGREE_CLOSURE
+  status: AUTHOR-PROOF
+  depends_on:
+  - R26_F2_GLOBAL_DEPENDENT_NORMAL_FORM
+  - R26_F2_ENDPOINT_GLOBAL_HERMITE_CONGRUENCE
+  statement: Literal source degree gives deg p_n<=floor((90-n)/6). For h=(p/lambda_P)^(1/3), deg_inf h_n<=floor((30-n)/6), and more generally deg_inf [t^N]h^m<=5m-ceil(N/6) for every integer m when the coefficient is nonzero.
+  result: The eight possible contributions to D36=[t^36]q_dep have infinity-degree bounds 19,14,10,6,2,none,-6,-11. Thus deg_inf D36<=19. Since rho=A/c^2 is proper, finite Hermite pole cancellation automatically gives a polynomial q36 of degree <=19, exactly the literal depth-36 Q band.
+  boundary: This closes the infinity-degree caveat only; it does not prove finite pole cancellation.
+  files: [research/r26-degree125-frontier/21-f2-s211-cubic-hermite-and-infinity-bound.md]
+  checker: research/r26-degree125-frontier/check_f2_s211_cubic_hermite.py
+
+- id: R26_F2_S211_CUBIC_NORMAL_FORM
+  status: AUTHOR-PROOF
+  depends_on:
+  - R26_F2_ENDPOINT_GLOBAL_HERMITE_CONGRUENCE
+  statement: On S211, after scaling the double root to w=1 and setting s=w-1, q(w)=w^2-3w+3 becomes 1-s+s^2 and w*q=1+s^3. Hence c=gamma*s^2*(1+s^3) and m211=s^5*(1+s^3)^2=s^5+2s^8+s^11.
+  result: The required double-root principal part is K/(3gamma^3)*(s^-5-2s^-2); all negative target exponents are congruent to 1 mod 3. The quotient C[s]/(m211) splits into mu_3 character dimensions (4,4,3).
+  boundary: Cubic symmetry compresses the endpoint test but does not force the literal D36 into the required character.
+  files: [research/r26-degree125-frontier/21-f2-s211-cubic-hermite-and-infinity-bound.md]
+  checker: research/r26-degree125-frontier/check_f2_s211_cubic_hermite.py
+
+- id: R26_F2_S211_CUBIC_CHARACTER_REMAINDER
+  status: OPEN
+  depends_on:
+  - R26_F2_S211_CUBIC_NORMAL_FORM
+  - R26_F2_ENDPOINT_NATIVE_DEGREE_CLOSURE
+  - R26_F2_ENDPOINT_QJET_ELIMINATION
+  statement: Construct N211=s^5*(1+s^3)^2*D36 from the literal a=1 source data, test denominator clearance, and reduce independently in the three exponent classes modulo 3.
+  strategy:
+  - Work in s=w-1 from the outset; do not expand the two algebraic simple roots separately.
+  - First test whether N211 is polynomial. A surviving denominator excludes S211.
+  - Reduction uses s^11=-2s^8-s^5 and preserves exponent class mod 3.
+  - Character-1 and character-2 remainders must vanish identically.
+  - Character-0 must reduce to the single constant K/(3gamma^3); its s^3,s^6,s^9 coordinates must vanish.
+  - Use the already-proved Q-side one-jet elimination rather than introducing late q_j pivots.
+  - An exact match must be reconstructed as a literal endpoint-compatible row system; it is not yet a Keller pair.
+  success_condition: Any exact character/remainder mismatch excludes S211. Exact matching closes this endpoint producer for S211 and moves the route to S22 or a global consumer.
+
+blocked_inferences:
+- The cubic normal form is a symmetry/compression theorem, not an S211 exclusion.
+- Finite checks do not prove the universal root-coefficient degree induction.
+- Polynomiality of q36 follows from the Hermite congruence plus the infinity-degree theorem, but existence of lower literal bands realizing D36 remains open.
+- The public carrier cyclic-cubic geometry is a consistency signal only and is not consumed as proof.
+- A row-system survivor is not a Keller counterexample.
+- A fixed-degree F2 exclusion would remain conditional on the imported standard-pair/complete-chain degree interfaces and would not settle unrestricted JC2.
+
+ranked_next_work:
+- Compute the S211 cubic-character remainder in the sparse quotient s^5*(1+s^3)^2.
+- If S211 survives exactly, compute S22 in the golden quotient.
+- Hostile-review the global dependent-normal-form and endpoint Hermite arguments before evidence promotion.
+- Use g=42 only after a proved F2 structural dead end.
