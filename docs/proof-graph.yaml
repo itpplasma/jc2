@@ -910,6 +910,7 @@ nodes:
 
 - id: R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED
   status: EXACT-COMPUTATION-SCOPED
+  import_note: 'docs/history/proof-graph-r23.yaml carries this id at status INDEPENDENT-PASS with a differently quantified statement. The R27 consolidation kept this canonical entry unchanged: an imported graph does not promote a node. The conflict is unresolved and is for the controller.'
   depends_on: [R20_FABER_SCALARITY]
   statement: "For the scalar Faber mode Phi_m(P) at an RNS corner with g=u+v, the highest total-degree form is sum_j binom(u*m/g,j) X^j Y^(m-j). In native coordinates its support fits the rectangle only when m<=min(su,sv) or (g/gcd(u,v)) divides m. Consequently every nonintegral mode with m>min(su,sv) has zero scalar coefficient in the associated-graded scalar-Faber/native-support intersection, for the enumerated g=16 splits at (r,s)=(2,3) and (3,5)."
   result: "Exact direct-Faber replay and an independent Fraction oracle pass. The first-layer surviving counts are 7--24 of 49 modes for (2,3), and 11--39 of 81 modes for (3,5), depending on the ordered unequal split."
