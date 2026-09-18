@@ -881,4 +881,17 @@ with `T`-valuations `32`, `37`, and `40`; their exact characteristic-zero
 gcd is `T^32`. Since the legal split-simple locus has `T!=0`, the allocation
 is excluded. Luna Max independently checked the interpolation bounds,
 subresultant bridge, and one-way projection argument. This closes only the
-`(1,1)` allocation; the `(2,0)` residual system remains live.
+`(1,1)` allocation; the remaining `(2,0), C0=0` chart is handled by the P7
+filter below.
+
+**R30 `(2,0), C0=0` P7 filter.** The branch-complete chart from note 03 now
+has one further exact Hensel filter. The literal recursion gives `P7` of
+degree `21` with `200` terms and
+`Res_C2(P2,P7)=unit*b^2*rho^14*F27`, where `F27` has degree `40` and `793`
+terms. The expanded characteristic-zero legal system
+`P2=...=P7=0`, `z*b*rho*(rho^2-a)-1=0` returns `[-1]` under `msolve`.
+Together with the inherited `rho=0` bound `I_a=9`, this removes the
+remaining high-contact `C0=0` subchart. A fresh Luna Max review confirms the
+literal reconstruction, the `nu>=8` necessary-condition bridge, and the
+branch/legal-divisor scope. The normalized q=3 `[4,2]` ledger can now move to
+the `[4,1,1]` frontier; no unrestricted conclusion is claimed.

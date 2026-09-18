@@ -2914,6 +2914,22 @@ nodes:
   - research/r30-general-polar-rules/check_four_two_split_simple_closure.py
   checker: research/r30-general-polar-rules/check_four_two_split_simple_closure.py
 
+- id: R30_Q3_C0_DOUBLE_P7_FILTER
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/08-four-two-c0-next-hensel-p7-luna-review.md
+  lane: R27-A
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: "In the normalized smallest q=3, ell=0, r=2 [4,2] allocation (2,0), the branch-complete C0=0 chart cannot reach the required polar budget: rho=0 has I_a=9, while the legal rho!=0 Hensel branch is excluded by the exact P2,...,P7 characteristic-zero system."
+  result: "Literal note-03 recursion gives P7 of degree 21 with 200 terms and Res_C2(P2,P7)=unit*b^2*rho^14*F27, where F27 has degree 40 and 793 terms. The expanded legal system P2=...=P7=0 with z*b*rho*(rho^2-a)-1 returns msolve [-1] over Qbar; since nu>=8 is necessary for the required nu=16, the legal branch has I_a<=14 and total I_a+I_c<=15."
+  boundary: This is an independently reviewed exact-computation-scoped exclusion of the C0=0 chart only, relying on note-03 branch accounting. It does not by itself close other (2,0) charts, other [4,2] allocations, [4,1,1], other passports, or JC2.
+  files:
+  - research/r30-general-polar-rules/03-four-two-open-allocation-compression.md
+  - research/r30-general-polar-rules/07-four-two-c0-next-hensel-p7.md
+  - research/r30-general-polar-rules/08-four-two-c0-next-hensel-p7-luna-review.md
+  - research/r30-general-polar-rules/check_four_two_open_allocation_compression.py
+  - research/r30-general-polar-rules/check_four_two_c0_hensel_p7.py
+  checker: research/r30-general-polar-rules/check_four_two_c0_hensel_p7.py
+
 - id: R30_HERMITE_ABSORPTION_GAP
   status: OPEN
   lane: R27-A
