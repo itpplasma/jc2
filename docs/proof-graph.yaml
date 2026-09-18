@@ -1277,6 +1277,30 @@ nodes:
   - research/r24-common-prefix/06-resonance-total-class-correction.md
   - research/r24-common-prefix/check_resonance_total_class.py
 
+- id: R24_NATIVE_ARBITRARY_DEPTH_SATURATION
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on: [R24_RESONANCE_TOTAL_DEFECT_CORRECTION]
+  statement: "For H=y^k(x^2y-1), P=H^r+lambda x, explicit polynomial mates Q_N in growing literal rectangles have nonzero terminal leakage and satisfy the full terminal Keller equation to order 2k(N+2)-2."
+  result: "Arbitrarily deep finite terminal agreement is possible as mate degree grows; no failure bound depending only on fixed P, Delta, r and C[W]/(g), independently of mate degree, can be universal."
+  boundary: "Every finite Q_N has an explicit nonconstant global Jacobian defect; these are controls, not Keller pairs."
+  files:
+  - research/r24-common-prefix/07-native-arbitrary-depth-saturation.md
+
+- id: R24_NATIVE_ALL_FACE_SATURATION
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on: [R24_NATIVE_ARBITRARY_DEPTH_SATURATION]
+  statement: "For arbitrary squarefree maximal face f and P=(y^k f(x^2y))^r+lambda x, polynomial Hermite assembly gives one literal native mate matching arbitrarily many terminal rows simultaneously at every face root."
+  result: "The same source family has exact critical algebra C[x,y]/(P_x,P_y) ~= C[z,X]/(k f+z f', lambda X^(2kr+1)-2kr(z^k f)^r), of dimension deg(f)(2kr+1), so no polynomial Keller mate of any degree exists for these sources."
+  boundary: "The critical-algebra obstruction is proved only for this explicit source family; it is not an unrestricted gradient/support theorem."
+  files:
+  - research/r24-common-prefix/08-native-all-face-saturation.md
+
 - id: R24_FIRST_LEAKAGE_DIVISIBILITY
   status: OPEN
   imported_from: docs/history/proof-graph-r24.yaml
