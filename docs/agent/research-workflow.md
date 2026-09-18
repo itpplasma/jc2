@@ -173,6 +173,40 @@ Every mathematical computation used as evidence states:
   on computation;
 - the precise scope of the conclusion.
 
+## Delegated local research mode
+
+A long-running research agent on a local model, driven by pi with the
+`pi-goal-list-loop-audit` package. The mathematics is decided by exact
+computation, never by the model's own judgement.
+
+Roles. GLM-5.3-Flash on faepmac1 is the research agent: it reads the packet,
+proposes structure, runs exact algebra, writes notes and checkers.
+Qwen3.8-Flash-Next on faepmac2 is the independent critic: it is configured as
+the detached auditor and the emergency compactor, so the model that claims a
+result is never the model that accepts it. Singular, SymPy and Sage are the
+only things that decide whether a statement is true. A stronger model reviews
+a promising result before any promotion.
+
+Branch discipline for this mode. Work directly on `main`. Pull before starting
+and before every commit, so the live dashboard and the other lane's results
+are always current; run `python3 scripts/gate.py`; push. Do not open a task
+branch for this mode - the point is that PLAN.md updates arrive continuously.
+Commit genuine mathematical checkpoints, not progress reports.
+
+Context. The package's own compaction keeps a long run alive. Give the agent a
+small packet: the PLAN.md item, the two or three notes it names, and their
+checkers. Do not point it at the whole proof graph; use
+`python3 scripts/proof_context.py` as described above.
+
+What the agent may not do. It may not promote a status, edit another lane's
+item lines, or record a checker-free claim above OPEN. Its output is
+EXACT-COMPUTATION-SCOPED or AUTHOR-PROOF, with the scope and the gaps written
+down. A result it cannot back with a runnable exact check is a note about an
+idea, not evidence.
+
+Standing instruction for the agent. Every time a theorem looks finished, spend
+the next iteration trying to destroy it, and record the witness when it falls.
+
 ## Commits and gates
 
 Use coherent commits: one mathematical checkpoint per commit when practical.

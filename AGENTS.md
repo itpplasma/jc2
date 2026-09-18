@@ -51,6 +51,9 @@ renamed solely for style.
 Direct work on main is allowed when PLAN.md assigns it or the user explicitly
 requests it. Otherwise use a task branch and integrate reviewed work according
 to docs/agent/research-workflow.md.
+The delegated local research mode works on main by design, pulling before every
+commit so PLAN.md and the other lane's results stay current; see
+docs/agent/research-workflow.md, "Delegated local research mode".
 Do not create another dashboard. PLAN.md remains the one live status surface.
 
 ## Evidence discipline

@@ -1369,7 +1369,7 @@ nodes:
   review: pending
   depends_on:
   - R27_Q3_SMALLEST_POLAR_BUDGET
-  statement: In the complete normalized smallest simple-root q=3 ell=0 source cell, every sixfold opposite-face stratum A0=(u-alpha)^6 fails the submersion condition when the residual parameter lambda is nonzero. The proof is local at the actual root position and does not use source translation: high polar contact first forces a double zero of B. If its quadratic coefficient is nonzero, a distinguished polar branch reduces after legal local scaling to four universal equations whose exact Groebner ideal is the unit ideal. If B=0, high contact forces C0=C1=0; two exact resultant coefficients force alpha=0, where the remaining coefficient is nonzero.
+  statement: 'In the complete normalized smallest simple-root q=3 ell=0 source cell, every sixfold opposite-face stratum A0=(u-alpha)^6 fails the submersion condition when the residual parameter lambda is nonzero. The proof is local at the actual root position and does not use source translation: high polar contact first forces a double zero of B. If its quadratic coefficient is nonzero, a distinguished polar branch reduces after legal local scaling to four universal equations whose exact Groebner ideal is the unit ideal. If B=0, high contact forces C0=C1=0; two exact resultant coefficients force alpha=0, where the remaining coefficient is nonzero.'
   result: The entire [6] opposite-face multiplicity partition is excluded. This repairs the scope limitation of note 14 without assuming translation covariance.
   boundary: The [5,1] and other proper repeated-root partitions remain open, as do r>2, ell=1 and the immersed g=1 endpoint.
   files:
