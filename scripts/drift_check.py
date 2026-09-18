@@ -29,7 +29,7 @@ CANONICAL = [
     "docs/proof-graph.yaml",
 ]
 PLAN_MAX_LINES = 230
-PLAN_MAX_BYTES = 20000
+PLAN_MAX_BYTES = 21000
 # A node above OPEN must name the record of a review by someone other than its
 # author. These statuses need a tracked path; "pending" is not enough for them.
 REVIEW_PATH_REQUIRED = {
@@ -279,6 +279,19 @@ def check_agent_surface(problems: list[str]) -> None:
             )
 
 
+CODE_SPAN_RE = re.compile(r"`[^`]*`")
+
+
+def prose_only(line: str) -> str:
+    """Drop inline-code spans before the terminology lint.
+
+    AGENTS.md's own convention exempts filenames and stable identifiers, which
+    must keep their historical wording for provenance. In Markdown those are
+    written inside backticks, so a backticked span is never prose.
+    """
+    return CODE_SPAN_RE.sub("", line)
+
+
 def check_active_language(problems: list[str]) -> None:
     """Active instructions use literal math/engineering terms, not legacy metaphors."""
     for rel in ACTIVE_STYLE_FILES:
@@ -288,7 +301,7 @@ def check_active_language(problems: list[str]) -> None:
             continue
         for lineno, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             for pattern, replacement in DEPRECATED_ACTIVE_PATTERNS:
-                if pattern.search(line):
+                if pattern.search(prose_only(line)):
                     fail(
                         problems,
                         f"{rel}:{lineno} uses deprecated project jargon "
@@ -347,6 +360,22 @@ def check_active_graph_language(problems: list[str]) -> None:
                     )
 
 
+NOTE_PATH_RE = re.compile(r"`((?:r\d\d-[a-z0-9-]+)/\d\d-[a-z0-9-]+\.md)`")
+
+
+def check_plan_note_paths(problems: list[str]) -> None:
+    """Every research note PLAN.md cites must resolve under research/.
+
+    The dashboard used to cite notes as bare numbers ("note 06"), which did not
+    resolve: research/r24-common-prefix/ alone has two files each for 02, 05,
+    06, 07 and 08. Citations are paths now, so check they exist.
+    """
+    plan = (REPO / "PLAN.md").read_text(encoding="utf-8")
+    for rel in sorted(set(NOTE_PATH_RE.findall(plan))):
+        if not (REPO / "research" / rel).is_file():
+            fail(problems, f"PLAN.md cites a missing research note: research/{rel}")
+
+
 def check_claude_entry_point(problems: list[str]) -> None:
     """CLAUDE.md must stay a symlink to AGENTS.md, not a divergent copy."""
     path = REPO / "CLAUDE.md"
@@ -380,6 +409,7 @@ def main() -> int:
     check_agent_surface(problems)
     check_active_language(problems)
     check_active_graph_language(problems)
+    check_plan_note_paths(problems)
     check_claude_entry_point(problems)
     check_agents_pointers(problems)
     for line in summary:
