@@ -1235,6 +1235,21 @@ nodes:
   - research/r24-common-prefix/05-native-leakage-first-unabsorbable-row.md
   - research/r24-common-prefix/check_native_leakage_frontier.py
 
+- id: R24_SIMPLE_LEAKAGE_COLLISION_RESONANCE
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on:
+  - R24_TERMINAL_SELF_INTERACTION_RESONANCE
+  - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
+  statement: At a simple root omega of g=gcd(A',B') supporting the first leakage row m in the strongest terminal chart, local fibre scaling and the birational normalization condition C(A,B)=C(W) force m | (Delta-1). With q=(Delta-1)/m, the two local normalization sheets have target collision order 2q-1. The divided-difference curves S_A=(A(X)-A(Y))/(X-Y) and S_B=(B(X)-B(Y))/(X-Y) are coprime and meet at (omega,omega) with multiplicity 2(q-1), hence 2(q-1) <= (r-1)(s-1).
+  result: In the strongest even-Delta sector, q is odd and 3<=q<=floor((r-1)(s-1)/2)+1. Therefore simple-root leakage is impossible for (r,s)=(2,3); for (2,5),(2,7),(3,4) only q=3 survives; for (2,9),(3,5) only q=3,5 survive. The terminal family P=W^2+t^m, Q=(1/m) integral_0^W(P-X^2)^(q-1)dX has J=t^(mq-1) and saturates the Bezout budget, so the bound is sharp at terminal level.
+  boundary: Simple roots of g only. Does not treat multiple terminal ramification roots, the immersed g=1 branch, or exclude the surviving q=3/q=5 native resonances. The local collision/Bézout theorem is AUTHOR-PROOF; the checker verifies only the sharp model family and small-ratio arithmetic filters.
+  files:
+  - research/r24-common-prefix/06-simple-leakage-collision-resonance.md
+  - research/r24-common-prefix/check_simple_leakage_collision_resonance.py
+
 - id: R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
   status: OPEN
   lane: R27-A
@@ -1243,8 +1258,9 @@ nodes:
   depends_on:
   - R24_ONE_STEP_RESONANCE_TRAP
   - R24_NATIVE_FIRST_UNABSORBABLE_ROW
+  - R24_SIMPLE_LEAKAGE_COLLISION_RESONANCE
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
-  statement: Prove for arbitrary leakage in the strongest even-delta RNS sector that the literal lattice/congruence chain carrying the leakage and endpoint class must reach a forced outgoing native coefficient after the corresponding incoming mode has left the allowed source rectangle, or equivalently must create a g-adic derivative class caught by the one-step resonance trap. Otherwise construct an indefinitely compatible native leakage chain and identify the genuinely global datum that permits it.
+  statement: Prove for arbitrary leakage in the strongest even-delta RNS sector that every surviving collision quotient q from R24_SIMPLE_LEAKAGE_COLLISION_RESONANCE, beginning with q=3, has a literal lattice/congruence chain that reaches a forced outgoing native coefficient after the corresponding incoming mode has left the allowed source rectangle, or equivalently creates a g-adic derivative class caught by the one-step resonance trap. Treat multiple roots of g separately. Otherwise construct an indefinitely compatible native leakage chain and identify the genuinely global datum that permits it.
   success_condition: A uniform missing-incoming-mode or g-adic propagation theorem excluding every nonzero leakage class, or a strict legal descent obtained from the same mechanism.
   falsification_condition: An explicit arbitrarily extendable literal native leakage family surviving the full row hierarchy without producing the derivative/cokernel obstruction.
 
