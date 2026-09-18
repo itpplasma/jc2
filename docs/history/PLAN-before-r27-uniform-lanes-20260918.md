@@ -6,7 +6,7 @@
 
 Terminal success means a polynomial inverse with all four identities, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `QUOTED-CHECKED`, `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`, `AUTHOR-PROOF`, `CONDITIONAL`, and `OPEN` distinct. Fixed-degree exclusions are not unrestricted JC2.
 
-The primary R26 endpoint graph is `docs/proof-graph-r26-endpoint-cubic.yaml`; its parent and older graphs are provenance, not evidence promotion. The full R26 detail snapshot is in `docs/route-ledger.md`.
+The primary R26 endpoint graph is `docs/history/proof-graph-r26-endpoint-cubic.yaml`; its parent and older graphs are provenance, not evidence promotion. The full R26 detail snapshot is in `docs/route-ledger.md`.
 
 ## Conditional degree reset
 

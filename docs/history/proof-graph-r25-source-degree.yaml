@@ -3,8 +3,8 @@ metadata:
   repository_status: OPEN
   terminal_success: false
   inherits:
-  - docs/proof-graph-r25-global.yaml
-  - docs/proof-graph-r25-six-sheet.yaml
+  - docs/history/proof-graph-r25-global.yaml
+  - docs/history/proof-graph-r25-six-sheet.yaml
   scope: standing terminal (r,s)=(2,3), primitive-(1,2), maximal-span squarefree even-u sector
   primary_frontier: R25_G36_DECORATED_SOURCE_PACKET
   supersedes_as_live_frontier: R25_SOURCE_DEGREE_HOSTILE_REVIEW_AND_U4V5

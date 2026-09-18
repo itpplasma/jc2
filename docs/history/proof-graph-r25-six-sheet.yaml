@@ -2,7 +2,7 @@ metadata:
   version: r25-six-sheet-20260917d
   repository_status: OPEN
   terminal_success: false
-  inherits: docs/proof-graph-r25-global.yaml
+  inherits: docs/history/proof-graph-r25-global.yaml
   scope: conditional subfrontier e=3, mu=6 in the current quadratic-cubic terminal sector
   primary_frontier: R25_SIX_SHEET_LINE_INFINITY_INERTIA
   full_gate: NOT_RUN

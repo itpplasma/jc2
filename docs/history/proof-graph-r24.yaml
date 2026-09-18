@@ -3,7 +3,7 @@ metadata:
   repository_status: OPEN
   terminal_success: false
   base: adb5263adba42d0ee930fa4036c21e4e0ff6fa33
-  inherited_graph: docs/proof-graph-r23.yaml
+  inherited_graph: docs/history/proof-graph-r23.yaml
   primary_frontier: R24_FIRST_LEAKAGE_DIVISIBILITY
   secondary_frontier: R24_IMMERSED_NODE_EXCLUSION
   full_gate: NOT_RUN

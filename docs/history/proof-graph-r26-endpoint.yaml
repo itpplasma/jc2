@@ -2,7 +2,7 @@ metadata:
   version: r26-endpoint-global-hermite-20260918
   repository_status: OPEN
   terminal_success: false
-  inherits: [docs/proof-graph-r26-q13.yaml]
+  inherits: [docs/history/proof-graph-r26-q13.yaml]
   primary_frontier: R26_F2_S211_GLOBAL_REMAINDER
   secondary_frontier: R26_F2_S22_GLOBAL_REMAINDER
   fallback_frontier: R26_RS23_G42_PACKET

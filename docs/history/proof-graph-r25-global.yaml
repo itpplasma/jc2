@@ -2,7 +2,7 @@ metadata:
   version: r25-global-monodromy-20260917
   repository_status: OPEN
   terminal_success: false
-  inherits: docs/proof-graph-r25.yaml
+  inherits: docs/history/proof-graph-r25.yaml
   override_rule: this supplement overrides the inherited primary frontier after notes 13-16
   primary_frontier: R25_SAME_MAP_INFINITY_BRAID_RELATION
   secondary_frontier: R25_GLOBAL_BRANCH_MONODROMY_CONSUMER

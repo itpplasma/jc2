@@ -2,7 +2,7 @@ metadata:
   version: r25-same-map-node-coupling-20260917
   repository_status: OPEN
   terminal_success: false
-  inherited_graph: docs/proof-graph-r24.yaml
+  inherited_graph: docs/history/proof-graph-r24.yaml
   primary_frontier: R25_GLOBAL_NODE_MEETING_OR_HIGHER_INVARIANT
   secondary_frontier: R25_COLLISION_CONDUCTOR_CONSUMER
   full_gate: NOT_RUN
@@ -31,7 +31,7 @@ nodes:
 
 - id: R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
   status: AUTHOR-PROOF
-  inherited_from: docs/proof-graph-r24.yaml
+  inherited_from: docs/history/proof-graph-r24.yaml
   statement: In the strongest primitive (1,2), maximal-span squarefree, even-u sector, R24 constructs H_+ in C[x,y] with lower-degree residual P-H_+^r.
 
 - id: R25_TARGET_EQUALIZER

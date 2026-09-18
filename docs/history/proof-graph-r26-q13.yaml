@@ -2,7 +2,7 @@ metadata:
   version: r26-endpoint-ratio-defect-20260918
   repository_status: OPEN
   terminal_success: false
-  inherits: [docs/proof-graph-r26.yaml]
+  inherits: [docs/history/proof-graph-r26.yaml]
   primary_frontier: R26_F2_A1_ENDPOINT_REDUCED_ROW
   secondary_frontier: R26_F2_A1_ENDPOINT_MOD_R
   fallback_frontier: R26_RS23_G42_PACKET

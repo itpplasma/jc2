@@ -1,13 +1,29 @@
 metadata:
-  version: r17-consolidated-20260917
+  version: r27-consolidated-20260918
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   controller_base: fd68b18d7b24fc80001263d61ba6103dd1384f02
   integration_note: docs/r16-consolidation-20260917.md
+  ruling: docs/critical-review-20260918.md
   rule: presence_on_main_is_not_evidence_promotion
   terminal_success: false
-  primary_frontier: RNS_RECTANGULAR_RESIDUAL
+  primary_frontier: R27_TRACE_RESIDUE_BRIDGE
+  previous_primary_frontier: RNS_RECTANGULAR_RESIDUAL
   counterexample_frontier: POISSON_BRACKET_ONE
+  canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
+  consolidated_from:
+  - docs/history/proof-graph-r23.yaml
+  - docs/history/proof-graph-r24.yaml
+  - docs/history/proof-graph-r25.yaml
+  - docs/history/proof-graph-r25-global.yaml
+  - docs/history/proof-graph-r25-six-sheet.yaml
+  - docs/history/proof-graph-r25-source-degree.yaml
+  - docs/history/proof-graph-r26.yaml
+  - docs/history/proof-graph-r26-endpoint.yaml
+  - docs/history/proof-graph-r26-endpoint-cubic.yaml
+  - docs/history/proof-graph-r26-q13.yaml
+  - docs/history/proof-graph-r26-q16-complete.yaml
+  demoted_lane_note: 'Every imported node whose id begins with R26_ carries execution: DEMOTED-BOUNDED-LANE. The R26 (75,125) Family F2 work is the bounded construction and oracle lane R27-D of PLAN.md, not a primary exclusion route; see docs/route-ledger.md section "R26 demotion".'
   review_note: R16-C0 checkpoints 10-12 independently passed the R17 all-row, shared-face, rigidity and conductor results; RNS remains OPEN
   terminal_bridge: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   orientation:
@@ -29,6 +45,7 @@ nodes:
 
 - id: DEGREE_ONE_FOUR_IDENTITIES
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  review: research/general-pq-carry-20260911/r15/c0-terminal-duel/06-original-degree-one-four-inverses.md
   depends_on: [ORIGINAL_DEGREE_ONE]
   statement: Original generic degree one implies x,y in C[P,Q] and yields all four polynomial inverse identities.
   source: R13/R14-C0 independent reconstruction
@@ -38,6 +55,7 @@ nodes:
 
 - id: P1_R14_RESTRICTED_CLASSES
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  review: research/general-pq-carry-20260911/r14/c0-terminal-contract/review-p1-restricted-classes.md
   statement: P1 excludes rational mates for its guarded C[x,xy] class and classifies all Keller mates for P=x+H_d.
   boundary: The guards do not cover general mixed-weight P.
   files:
@@ -45,6 +63,7 @@ nodes:
 
 - id: P1_R15_PUNCTURE_IMAGE
   status: AUTHOR-PROOF
+  review: pending
   statement: Individual-place residue image and finite-P boundary-pole contradiction at exact scope; higher moments form unbounded pole ladders.
   result: Ordinary residue is the unrestricted local cokernel; higher principal parts alone do not give independent local annihilators.
   missing: Connect the restricted global polynomial/native image to a noncancellable arbitrary-counterexample coefficient.
@@ -53,6 +72,7 @@ nodes:
 
 - id: P1_CHAT_RECOVERY
   status: AUTHOR-PROOF-CHAT-RECOVERY
+  review: pending
   statement: Recovered unpushed restricted source-module decomposition, non-finite-generation control and explicit same-value puncture selectors.
   boundary: Chat recovery only; not independently reviewed and not an unrestricted Keller theorem.
   files:
@@ -60,6 +80,7 @@ nodes:
 
 - id: P2_R15_BOUNDARY
   status: AUTHOR-PROOF
+  review: pending
   statement: Simultaneous original-source divisor/puncture dictionary, exit balance, and forced-minimal counterfamily.
   result: Minimality/tree/frame/Camacho-Sad data alone cannot supply the desired universal lower self-intersection bound.
   missing: Eliminate contracted positive attachments in the genuinely finite-image case.
@@ -68,15 +89,17 @@ nodes:
 
 - id: P2_CONTRACTED_EXIT
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md
   depends_on: [P2_R15_BOUNDARY]
   statement: Under the stated finite-image antecedents, a positive neighboring exit is forced to be contracted.
-  review: R15-C0 late-return review independently reconstructed this scoped implication.
+  review_note: R15-C0 late-return review independently reconstructed this scoped implication.
   boundary: Contracted attachments themselves are not excluded.
   files:
   - research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md
 
 - id: U1_QUADRATIC_KELLER
   status: AUTHOR-PROOF
+  review: pending
   statement: Every Keller pair with P=A(x)y^2+B(x)y+C(x) has A in C*, B^2-4AC=alpha*x+beta, explicit mate form and all four polynomial inverse identities.
   result: Complete degree_y(P)=2 classification with unrestricted mate degree.
   missing: Independent hostile review; no arbitrary-coordinate reduction to this sector.
@@ -85,6 +108,7 @@ nodes:
 
 - id: U2_CUBIC_KELLER
   status: AUTHOR-PROOF
+  review: pending
   statement: Every Keller pair with degree_y(P)=3 is a polynomial automorphism; the nonmonic theorem forces the leading coefficient to be constant and the monic analysis closes the remaining case.
   result: Complete cubic classification with unrestricted mate degree and explicit inverse assembly.
   falsifier: P=x+y^d,Q=y shows ramified generic x-projection itself is not forbidden.
@@ -101,6 +125,7 @@ nodes:
 
 - id: X2_SURFACE_DECODER
   status: CONDITIONAL-REVIEWED-CANDIDATE
+  review: research/general-pq-carry-20260911/r14/c0-terminal-contract/review-late-constructors.md
   statement: For even n, a single pair {F,G}=1 in B_n gives an exact polynomial plane Keller map with the collision (1,0)!=(-1,-2).
   missing: An actual bracket-one pair.
   boundary: The originally cited note 04-native-poisson-producer.md is absent from every merged branch; the surviving evidence is the X2 status note and C0's review of it (repaired 17 September 2026 by the drift check).
@@ -110,6 +135,7 @@ nodes:
 
 - id: X1_POISSON_EXCLUSIONS
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [X2_SURFACE_DECODER]
   statement: Unbounded no-mate theorems exclude fixed q/r, one-sided weights, weighted-homogeneous, affine-r, monomial-r, separated-potential and related Poisson-shear families.
   boundary: Arbitrary genuinely two-sided mixed F remains open.
@@ -119,9 +145,10 @@ nodes:
 
 - id: HC2_MIXED_BINOMIAL
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md
   depends_on: [X2_SURFACE_DECODER]
   statement: For F=a*r^m+q^k, m,k>=1 and a!=0, an explicit critical-quotient dual annihilates {F,G} for every polynomial G; Poisson shears transport the obstruction.
-  review: R15-C0 independently reconstructed the all-support quotient proof.
+  review_note: R15-C0 independently reconstructed the all-support quotient proof.
   boundary: This family does not cover arbitrary mixed F.
   files:
   - research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md
@@ -136,6 +163,7 @@ nodes:
 
 - id: U1_LND_PLINTH
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [X2_SURFACE_DECODER]
   statement: The exact LND classification/plinth ideal on B_n excludes every nonzero locally nilpotent direction in the Hamiltonian pencil of a bracket-one pair.
   boundary: Arbitrary Hamiltonians need not be locally nilpotent.
@@ -144,6 +172,7 @@ nodes:
 
 - id: U1_CUBIC_NATIVE_FIBRE
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [X2_SURFACE_DECODER, U2_CUBIC_KELLER]
   statement: A genuine constant-wr cubic family on B_n with distinct q=0 roots has no rational Poisson mate; the native pullback has no rational Jacobian mate in C(x,y).
   boundary: Repeated-root, variable-leading-coefficient and higher chart-degree strata remain.
@@ -164,6 +193,7 @@ nodes:
 
 - id: U4_NEGATIVE_END_EXACTNESS
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [X1_POISSON_EXCLUSIONS]
   statement: In B_2 the full fixed-F coefficient forces exactness of dw/zeta with zeta^a=F_{-a}; the two-root reciprocal obstruction excludes coprime negative depths and, by legal bottom subtraction, every negative depth one or prime.
   result: Both negative depths are composite integers at least four; no pair has both negative depths at most five, without any positive-support or mate-degree bound.
@@ -184,6 +214,7 @@ nodes:
 
 - id: U4_ALL_GENUS_ENDPOINT_CONTROL
   status: AUTHOR-PROOF
+  review: pending
   statement: Regular bottom data at fixed depths (4,6) satisfy g R A'-R' A=g R on normalized root curves of genus floor((n-1)/2) for every n>=2.
   boundary: Their mutual bracket is zero, not one. This refutes only exact-endpoint-implies-genus-zero, not JD.
   files:
@@ -212,9 +243,10 @@ nodes:
 
 - id: R16_U3_POSITIVE_WEIGHT_DESCENT
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   statement: A legal positive-weight cancellation in the original plane lowers ordinary degree after the exact source subtraction, so any positive cancellation is equivalent to ordinary leading-form degree divisibility at the stated scope.
   boundary: This does not establish that a positive cancellation exists or that arbitrary Keller pairs admit the required reduction.
-  review: R16-C0 independently audited the U3 positive-weight descent.
+  review_note: R16-C0 independently audited the U3 positive-weight descent.
   files:
   - research/general-pq-carry-20260911/r16/u3-universal-descent/01-two-ended-divisibility.md
   - research/general-pq-carry-20260911/r16/u3-universal-descent/03-legal-descent-and-termination.md
@@ -222,11 +254,12 @@ nodes:
 
 - id: R16_U5_STRUCTURAL_REDUCTION
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   depends_on: [R16_U3_POSITIVE_WEIGHT_DESCENT]
   statement: Every positive-weight cancellation in a nontriangular nondivisible minimal Keller pair is equivalent to ordinary degree divisibility; positive faces glue to one polynomial boundary root, the full nonlinear defect is retained, the ordinary leading form has at most two lines with unequal multiplicities in the two-line case, and every guarded unequal nonmonomial face admits a legal degree-lowering source shear.
   result: The exact surviving minimal form is P=H^r+U, Q=beta H^s+V with H=x^u*y^v, u,v>0 unequal, coprime r,s>1, and U,V strictly inside their literal exponent rectangles.
   boundary: This is a scoped reduction, not a proof that the residual rectangular equation is impossible and not arbitrary-plane degree divisibility.
-  review: R16-C0 independently reconstructed the four structural claims and separately checked the nonlinear defect and leading-line identities.
+  review_note: R16-C0 independently reconstructed the four structural claims and separately checked the nonlinear defect and leading-line identities.
   files:
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/01-positive-newton-fan.md
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/02-common-power-to-divisibility.md
@@ -266,6 +299,7 @@ nodes:
 
 - id: R17_RNS_SPARSE_COMPONENT_EXCLUSION
   status: AUTHOR-PROOF
+  review: pending
   statement: For arbitrary RNS parameters, neither component can have at most two nonconstant lower monomials. The proof retains the torus-critical, signed-homogeneous and resonant-potential strata and gives an all-parameter exact certificate for P=x+H^r.
   boundary: Three or more independent lower monomials and arbitrary mixed rows remain open. Independent mathematical review is required; no theorem about unrestricted RNS is claimed.
   files:
@@ -288,9 +322,10 @@ nodes:
 
 - id: R17_RNS_THREE_TERM_COMPONENT_EXCLUSION
   status: AUTHOR-PROOF
+  review: research/r17-rns-terminal-solver-20260917/reviews/three-term-independent-review.md
   statement: For arbitrary RNS parameters, either component with at most three nonconstant lower monomials is excluded with unrestricted mate degree. A reduced torus eliminant produces a native critical point except for one repeated-factor family; that family satisfies the literal U2 source-line lemma.
   boundary: The closed rectangles and all axis, zero-determinant and repeated-factor strata are retained. Scoped independent PASS is recorded, but only the controller on main may promote the author-proof label. Arbitrary components with four or more lower monomials remain OPEN; no universal RNS exclusion is claimed.
-  review: Independent reviewer Ohm reconstructed the frozen candidate and the literal U2 source-line lemma; PASS at that exact scope, no project promotion.
+  review_note: Independent reviewer Ohm reconstructed the frozen candidate and the literal U2 source-line lemma; PASS at that exact scope, no project promotion.
   files:
   - research/r17-rns-terminal-solver-20260917/05-three-lower-term-theorem.md
   - research/r17-rns-terminal-solver-20260917/reviews/three-term-independent-review.md
@@ -301,11 +336,12 @@ nodes:
 
 - id: R17_RNS_ALL_ROW_RECURRENCE
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   depends_on: [RNS_RECTANGULAR_RESIDUAL]
   statement: On an RNS edge the exact native generating identity gives L_j=u*a*T_j'-(s*u-j)*a'*T_j=0 for every 1<=j<N=u(r+s)-1, with the single inhomogeneous endpoint r*a^(r-1)*L_N=kappa, for arbitrary coprime r,s>1.
   result: All homogeneous rows are scale invariant; kappa enters only at the endpoint. The rectification h=p^(1/r), z=t*K^(-1/u) is bookkeeping in C(y)[[t]] and is never a polynomial source change.
   boundary: The corrected T_j series can be infinite for polynomial P,Q; finite native support is NOT inferred from corrected-series termination.
-  review: R16-C0 checkpoint 10 independently reconstructed the identity from the native bracket.
+  review_note: R16-C0 checkpoint 10 independently reconstructed the identity from the native bracket.
   files:
   - research/r17-rns-terminal-solver-20260917/10-generating-function-recurrence.md
   - research/r17/repeated-root-valuation-tower/01-native-kth-row-recurrence.md
@@ -313,78 +349,86 @@ nodes:
 
 - id: R17_RNS_CONSTANT_ROW_CLASSIFIER
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   depends_on: [R17_RNS_ALL_ROW_RECURRENCE]
   statement: The endpoint equation u*a*W'-a'*W=c*a with W=a^r*T_N forces W in C[y], every zero of W simple, m_gamma=u-c/W'(gamma) a nonnegative integer different from u, and a=prod (y-gamma)^m_gamma; for deg W>=2, deg a=u*deg W.
   boundary: Repeated roots are restricted, not eliminated. Negative control u=2, a=y(y-1)^3, W=-c*y(y-1) satisfies the ODE exactly and is not a Keller pair.
-  review: R16-C0 checkpoint 10, with the negative control rerun.
+  review_note: R16-C0 checkpoint 10, with the negative control rerun.
   files:
   - research/r17/repeated-root-valuation-tower/02-local-valuation-tower.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
 
 - id: R17_RNS_TWO_EDGE_MONOMIAL_SHORT_EDGE
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   depends_on: [R17_RNS_CONSTANT_ROW_CLASSIFIER]
   statement: Imposing both edge endpoint equations simultaneously forces the short-edge boundary root to be a pure monomial - b(x)=x^u if v>u, a(y)=y^v if u>v, and both monomial when the edge ratio is nonintegral.
   boundary: This controls boundary roots only, not interior native coefficients.
-  review: R16-C0 checkpoint 10.
+  review_note: R16-C0 checkpoint 10.
   files:
   - research/r17-rns-terminal-solver-20260917/11-two-edge-coupling.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
 
 - id: R17_RNS_HALF_DIVISIBILITY
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   depends_on: [R17_RNS_ALL_ROW_RECURRENCE]
   statement: For every root alpha of the edge coefficient a, 2*ord_alpha(p_1)>=r*ord_alpha(a); equivalently a^r divides p_1^2. Arbitrary coprime r,s>1; for r=2 this gives a|p_1 for every s.
   result: Strictly supersedes the earlier first-row bound and the (2,3)-only third-row argument.
   boundary: It does not propagate the remaining native rows to the U2 BP/source-line hypotheses.
-  review: R16-C0 checkpoint 11 reconstructed the valuation argument; 83650 regression tuples, no failure.
+  review_note: R16-C0 checkpoint 11 reconstructed the valuation argument; 83650 regression tuples, no failure.
   files:
   - research/r17/repeated-root-valuation-tower/02-local-valuation-tower.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
 
 - id: R17_RNS_SHARED_SIGNED_FACE
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   depends_on: [RNS_RECTANGULAR_RESIDUAL]
   statement: At the first positive slope leaving the northeast corner both components reach the same slope and their signed first forms satisfy J(f,g)=0, hence f^s=g^r and f=H_E^r, g=H_E^s for an actual polynomial H_E in C[x,y] with northeast monomial x^u*y^v.
   result: The first mixed Newton face is literally G_P(X)=C(X)^r, G_Q(X)=C(X)^s - every nonzero root multiplicity is divisible by r.
   boundary: Newton-polygon similarity and the common-power principle are classical (Lang, JPAA 72 (1991) 39-51); only the literal native adapter is proved here. H_E is not a source coordinate and P=H_E^r is not claimed.
-  review: R16-C0 checkpoint 11.
+  review_note: R16-C0 checkpoint 11.
   files:
   - research/r17/repeated-face-global-closer/03-signed-face-adapter-and-prior-art.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
 
 - id: R17_RNS_FIRST_FACE_SIMPLE_ROOT
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   depends_on: [R17_RNS_TWO_EDGE_MONOMIAL_SHORT_EDGE]
   statement: A simple nonzero root of the first mixed Newton face produces an original-plane escaping branch with polynomial target limit q_0(p), whose closed graph lies in the nonproper set, contradicting the pinned U2 line-component theorem. Hence no simple nonzero root.
   result: This is the only place so far where global polynomiality of Q is used to derive a contradiction inside RNS; its mechanism type is the one the terminal bridge needs.
   boundary: REDUNDANT as an exclusion - R17_RNS_SHARED_SIGNED_FACE already forces every nonzero root multiplicity to be divisible by r at simultaneous native scope. It must not be counted as an independent restriction.
-  review: R16-C0 checkpoint 10 (as new), superseded by the producer's own redundancy audit at checkpoint 11.
+  review_note: R16-C0 checkpoint 10 (as new), superseded by the producer's own redundancy audit at checkpoint 11.
   files:
   - research/r17-rns-terminal-solver-20260917/12-finite-support-termination.md
   - research/r17/repeated-face-global-closer/03-signed-face-adapter-and-prior-art.md
 
 - id: R17_NORMAL_COFACTOR_RIGIDITY
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   statement: For nonconstant H and 1<r<s there are no nonzero constants lambda,kappa with J(U,V)=lambda and J(U+H^r,V+H^s)=kappa simultaneously.
   result: Literal simultaneous stripping (H^r+U,H^s+V)->(U,V) is not a Keller-preserving descent; for every RNS survivor J(U,V) is nonconstant, so the lower remainder can never be discarded.
-  review: R16-C0 checkpoint 11 independently reconstructed the A1/unit-injection common-generator step.
+  review_note: R16-C0 checkpoint 11 independently reconstructed the A1/unit-injection common-generator step.
   files:
   - research/r17/repeated-face-global-closer/04-normal-cofactor-rigidity.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
 
 - id: R17_RNS_LOWER_CRITICAL_CURVE
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   depends_on: [R17_NORMAL_COFACTOR_RIGIDITY]
   statement: With W=rV-sUH^(s-r) and D0=J(U,V), the exact native identity D0+H^(r-1)J(H,W)=kappa makes C_H=Spec C[x,y]/(D0) a nonempty affine curve on which H is a unit and (H,W) has full rank; in the monomial frame the lower defect is two-sided with lambda_max(Delta)>=v, lambda_min(Delta)<=-u for arbitrary supports.
   boundary: NON-DISCRIMINATING. The identity map P=x,Q=y decomposed with H=x^u*y^v attains these bounds exactly and has the same finite lower-critical curve; a legal source shear can enlarge the signed defect width, so no decreasing source invariant follows.
-  review: R16-C0 checkpoint 12, with the identity-map negative control rerun.
+  review_note: R16-C0 checkpoint 12, with the identity-map negative control rerun.
   files:
   - research/r17/repeated-face-global-closer/continuation-20260917/06-native-defect-and-finite-curve.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
 
 - id: R17_RNS_SLOPE_ONE_ENDPOINT
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R17_RNS_SHARED_SIGNED_FACE]
   statement: In the birational log chart t=1/y, z=xy with H_E=y^d*C(xy) the canonical density is dx^dy=t^(-1)dt^dz, the endpoint index is N=(r+s)d with Jedge=-kappa*t^N, and W=C^r*T_N satisfies W=-kappa*z/(r*d)+c. Hence ord_alpha(T_N) is -r*e or 1-r*e at every root of C - the corrected endpoint of a slope-one survivor necessarily has poles.
   result: Original polynomiality imposes the explicit chart wedges i<=r*d+j for P and i<=s*d+j for Q; these, not the row algebra, are the unused hypotheses.
@@ -397,10 +441,11 @@ nodes:
 
 - id: R17_CONDUCTOR_MONOGENIC
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   statement: For monic P and primitive Q with O=C[x,P], A=O[y], B=O[Q], the trace duals are A^vee=(1/P_y)A and B^vee=(1/R_V)B, so Cnd(B,A)=H*A with H=R_V(x,p,Q)/P_y=Res_z(DP,DQ) an actual polynomial; H(a,b)=0 exactly when a finite c!=b shares x,P,Q. Norm(H)=I^2 with I the power-basis transition determinant.
   result: The multiple-sheet obstruction is geometrized as one explicit polynomial collision divisor; degree one is equivalent to H being a unit.
   boundary: INTERFACE, NOT ENGINE. Local data cannot supply the missing implication - the two formal symplectic sheets f_1=u,g_1=v and f_2=u+v^n,g_2=v+a glue with conductor v^n, so "symplectic sheets => conductor unit" is refuted.
-  review: R16-C0 checkpoint 10 reconstructed the duality, the collision criterion and the branch conductor.
+  review_note: R16-C0 checkpoint 10 reconstructed the duality, the collision criterion and the branch conductor.
   files:
   - research/r17/conductor-gluing/05-conductor-jacobian-ideal.md
   - research/r17/conductor-gluing/01-local-conductor-branches.md
@@ -409,6 +454,7 @@ nodes:
 
 - id: R17_LAST_ROW_MC_FAMILY
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [ARBITRARY_DEGREE_LAST_ROW]
   statement: For L in C[z] nonconstant with L(0)!=0, F in C[h] nonconstant and arbitrary D in C[x], the polynomial P=y*F(y*L(xy))+D(x) has no polynomial Keller mate, for every multiplicity, zero root and vanishing intermediate coefficient.
   result: An unbounded family theorem extending U2's repeated-block theorem without cluster decoupling or a simple first Newton root; the original-fibre determinant identities R_x(x,p,Q)=kappa*R_z/P_y and Norm(R_x)=(kappa/a)^d*I^2 are exact.
@@ -421,6 +467,7 @@ nodes:
 
 - id: R17_ASTRA_RATIONAL_MATE_CLASSIFICATION
   status: AUTHOR-PROOF
+  review: pending
   statement: For d>=2 and nonconstant f in C[x], P=x+f(x)y^d has a rational mate with J=kappa!=0 if and only if f=c(x-a)^(k*d+1); the explicit producer Q0=kappa*I(t)/(P-a)^k realizes every such case and every rational mate is Q0+h(P).
   result: A complete sector classification with an exact original-source polar obstruction; no rational correction removes all affine poles.
   boundary: Sector theorem, off the terminal path; it does not touch RNS or arbitrary rank.
@@ -432,6 +479,7 @@ nodes:
 
 - id: R17_CONSTRUCTIVE_SEARCH
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [POISSON_BRACKET_ONE]
   statement: Exact pole-order obstruction excluding multiplicity-four (4,6) Poisson bottoms, and an all-degree obstruction for four coupled RNS resonance chains. No bracket-one pair and no RNS solution was produced.
   boundary: Both are scoped exclusions inside their own families; they are not universal RNS or Poisson impossibility theorems.
@@ -463,6 +511,7 @@ nodes:
 
 - id: R18_LITERATURE_DEGREE_CONSTRAINTS
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [RNS_RECTANGULAR_RESIDUAL]
   statement: In RNS, deg P=r(u+v), deg Q=s(u+v) and gcd(deg P,deg Q)=u+v; the published bounds then give u+v>=16, u+v!=2p, and max(r,s)(u+v)>=125 unless (deg P,deg Q)=(72,108).
   result: Every parameter point of the finite CAS corpus is excluded for every (r,s); (32,48) is not a possible counterexample shape; (72,108) is the unique surviving shape below max degree 125 and equals (u+v,r,s)=(36,2,3).
@@ -476,6 +525,7 @@ nodes:
 
 - id: R18_CORNER_IDENTIFICATION
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R18_LITERATURE_DEGREE_CONSTRAINTS]
   statement: The RNS pair (u,v) is Heitmann's upper-right corner (D,E) of the primitive polygon P with N(f)=pP, N(g)=qP, and (r,s)=(p,q); in particular u+v=gcd(deg P,deg Q).
   result: Settled by reading Heitmann 1990 in the primary text. The 1993 corrigendum retracts only Theorem 2.5 and states the rest of the article is unaffected, so the gcd bound stands and needs no minimality bridge.
@@ -520,6 +570,7 @@ nodes:
 
 - id: R19_DEGREE_RATIO_OBSTRUCTION
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R19_NONPROPER_PRIMARY]
   statement: For a counterexample with coprime r,s>1, no component of A_f is the graph of a polynomial, since its proper parameterization degrees (1,d) cannot equal (m r, m s); consequently a limit curve coming from a Puiseux branch of face multiplicity k requires r | k.
   result: The R17 first-face exclusion follows from Chau's Theorem 1 alone, with no simple-root hypothesis and no line-component input.
@@ -531,6 +582,7 @@ nodes:
 
 - id: R19_APPROXIMATE_ROOT_FRAME
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R18_ANSATZ_ALGEBRA]
   statement: In the approximate-root frame D=delta_r(P), R=P-D^r, S=Q-beta D^s, the bound deg_y R < deg_y P - v holds BY DEFINITION (Abhyankar-Moh 1973 II Proposition 6.2), and the G-adic expansion (Lemma 5.7) gives Q = sum_{i<=s} E_i D^i uniquely with deg_y E_i < v, whence E_s is the constant beta and S = sum_{i<s} E_i D^i.
   result: The pair is encoded by D - monic of y-degree v - together with s coefficients of y-degree below v; inside RNS the rectangles bound their x-degrees too, so for fixed (u,v,r,s) the parameterization is finite dimensional.
@@ -551,6 +603,7 @@ nodes:
 
 - id: R19_EULER_ARITHMETIC
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R19_NONPROPER_PRIMARY]
   statement: From Chau 1999 Theorem C, r(chi_Q - N) = s(chi_P - N) with N the geometric degree, so coprimality gives chi_P = N + r t and chi_Q = N + s t for a single integer t, with t != 0 for a counterexample; Chau 1999 Theorem 4.6 forces at least four punctures on a generic Q-fibre, hence chi_Q <= -2 and t < 0.
   result: The (m r, m s) shape appears a third time, now in topology, alongside the A_f parameterization degrees and the face-multiplicity condition. All three are arithmetic in the same coprime pair.
@@ -562,10 +615,11 @@ nodes:
 
 - id: R17_SLOPE_ONE_SECTOR_CLOSED
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
   depends_on: [RNS_RECTANGULAR_RESIDUAL]
   statement: "The slope-one mixed sector of RNS has no polynomial Keller solution. On a Keller pair the polynomial identity dR = Q dP + kappa x dy holds with R and A_F explicit integrals; on a normalized fibre branch through a nonzero face root the exact differential contributes zero residue while Res(kappa x dy) = -kappa e alpha is nonzero."
   result: "Individual-place, and it survives ARBITRARY root multiplicity - the first mechanism here that handles repeated faces rather than avoiding them."
-  review: "R16-C0 checkpoint 13 independently reconstructed the identity and the residue computation."
+  review_note: "R16-C0 checkpoint 13 independently reconstructed the identity and the residue computation."
   boundary: "NOT NEW. Guccione-Guccione-Valqui arXiv:1605.09430v2 Corollary 1.6 states, for ANY Jacobian pair with no minimality hypothesis, that no edge of the Newton polygon of P has slope 1, and their Theorem 1.5 proves it by exactly this mechanism - an explicit primitive, exactness of the associated form, and vanishing on a Newton-Puiseux branch of P. GGV attribute the bare statement further back, to Cassou-Nogues 2011 by a method of Makar-Limanov 2014, neither held here. Verified by the controller at the source, pages 4-5. The R20 prior-art audit returned NOT FOUND because this paper was not in its corpus. Slope one only in any case; it does not touch A != B."
   files:
   - research/r17/slope-one-support-wedge/02-wedge-terminal-theorem-or-control.md
@@ -573,9 +627,10 @@ nodes:
 
 - id: R17_LIOUVILLE_RESIDUE_INVARIANT
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
   statement: "For every normalized branch gamma of a fibre of a polynomial Keller pair, Res_gamma(x dy) = 0; and for any polynomial source automorphism Phi=(X,Y) with J(Phi)=delta, X dY - delta x dy is exact, so Res(X dY) = delta Res(x dy)."
   result: "Vanishing versus non-vanishing of the Liouville residue is invariant under every legal polynomial source automorphism, so no hidden source change can manufacture or destroy it. A genuinely global, non-weight-homogeneous invariant."
-  review: "R16-C0 checkpoint 13."
+  review_note: "R16-C0 checkpoint 13."
   files:
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
 
@@ -599,26 +654,29 @@ nodes:
 
 - id: R19_FABER_CHANNEL_EQUIVALENCE
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R19_APPROXIMATE_ROOT_FRAME]
   statement: "In the legal native shear x=X+Y, y=Y with g=u+v, D=rg, E=sg and Phi_m the positive part of P_hat^(m/D), the mate's scalar channel coefficients c_m satisfy deg_Y(Q_hat - beta Phi_g^s) <= E-g if and only if c_m = 0 for every m with E-g < m < E."
   result: "The controller's G-adic question E_{s-1}=0 and the referee's Faber channel vanishing are two encodings of ONE gap, reached independently. That the same obstruction appears in both frames is evidence it is correctly located."
-  review: "R16-C0 checkpoint 15 states the equivalence; no proof of the channel vanishing, and no proof of the stronger total-degree inequality, is claimed by either side."
+  review_note: "R16-C0 checkpoint 15 states the equivalence; no proof of the channel vanishing, and no proof of the stronger total-degree inequality, is claimed by either side."
   files:
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/01-native-moments-and-fibre-torsion.md
 
 - id: R19_KALIMAN_DENOMINATOR_REMOVAL
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R18_KALIMAN_IRREDUCIBLE_FIBRES]
   statement: "If every P-c is prime then {R in C(x,y) : delta R in A} = A + C(P) and delta(C(x,y)) intersect A = delta(A); M_P embeds into its generic-fibre localization, a rational pole must be vertical, and repeated scalar remainder subtraction along the factors P-c terminates by strict decrease of denominator degree."
   result: "The first productive use of Kaliman's free hypothesis: it buys constructive denominator removal. It uses no Keller inverse and supplies no rational primitive."
-  review: "R16-C0 checkpoint 15, AUTHOR-PROOF. The repeated-face worker registered the same theorem independently; the overlap is recorded, not counted as review."
+  review_note: "R16-C0 checkpoint 15, AUTHOR-PROOF. The repeated-face worker registered the same theorem independently; the overlap is recorded, not counted as review."
   boundary: Valid as a conditional under all-fibres-prime. It may NOT be combined with the RNS normalization - Kaliman is refuted as an RNS input, see R18_KALIMAN_IRREDUCIBLE_FIBRES.
   files:
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/01-native-moments-and-fibre-torsion.md
 
 - id: R19_FIBRE_TORSION
   status: AUTHOR-PROOF
+  review: pending
   statement: "With delta = J(P,-), A = C[x,y], M_P = A/delta(A) and f = P-c, there is an exact sequence 0 -> ker(delta)/f ker(delta) -> ker(delta_bar on A/(f)) -> M_P[f] -> 0 with connecting map [G] -> [delta G / f]; for a nonsingular primitive pencil with n_c components, M_P[P-c] = C^(n_c)/C."
   result: "M_P is exactly Friedland's module, whose finite generation is equivalent to JC2 (FRIED01-MOD). The referee is computing its first torsion layer, so the imported reformulation and the native work meet on one object."
   boundary: "First torsion layer only - not a bound on higher torsion and not a finite-generation theorem."
@@ -647,6 +705,7 @@ nodes:
 
 - id: R20_DICRITICAL_RAMIFIED
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R19_DEGREE_RATIO_OBSTRUCTION, R17_RNS_SHARED_SIGNED_FACE]
   statement: "At a nonzero root alpha of the shared-face factor C with multiplicity mu, the first mixed face G=C^r has a root of multiplicity k=r*mu. IF the branch there is totally ramified - one Puiseux series of index k, hypothesis (H-gen) - then P is held exactly to p along it, Q converges to a finite polynomial limit q_0(p) with ord(dQ/dsigma)=k*M_0>=0 unconditionally, and the resulting component of A_f is the graph {(p,q_0(p))} with parameterization degrees (1, deg q_0). CHAU04-T1 then forces m r = 1, impossible for r>=2, or CHAU07-LINECOMP forbids the affine line when q_0 is constant."
   result: "Every totally-ramified repeated-root branch is excluded, extending the R17 first-face argument from simple roots to the class that was named as the open gap. It also shows note 12's simple-root case is VACUOUS once the shared-face theorem is imported, since r>=2 forces k>=2 at every nonzero root - the repeated case is the only one that ever occurs."
@@ -659,10 +718,11 @@ nodes:
 
 - id: R22_SPLIT_CLUSTER_FINITE_LIMIT
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/chris-wave-independent-reviews-20260913.md
   depends_on: [R20_DICRITICAL_RAMIFIED]
   statement: "For every normalized Puiseux subbranch tau=sigma^e of a split cluster above a nonzero root alpha of C of multiplicity mu, put delta=Bd-n=r(Bv-Au) and q=ord_tau(partial X/partial p). Then ord_sigma(dQ/dsigma)=e(q+A-B)-1. The full Newton polar, including all inter-branch contacts, gives q>=delta/(r mu)>B-A; hence Q has a finite limit on every subbranch, without total ramification."
   result: "The pole-order half of the split-cluster gap is closed at author-proof scope. The recorded quadratic split has q=1 and derivative order zero on both index-one branches; hierarchical splittings and both A<B and A>=B are included. Exact checker: 4741/4741; independent contact-tree oracle: 79/79."
-  review: "Controller review reconstructed the chart identity, contact-product inequality, strict RNS bound and target-degree distinction; the exact checker and independent contact-tree oracle were rerun. Recorded in chris-wave-independent-reviews-20260913.md on 17 September."
+  review_note: "Controller review reconstructed the chart identity, contact-product inequality, strict RNS bound and target-degree distinction; the exact checker and independent contact-tree oracle were rerun. Recorded in chris-wave-independent-reviews-20260913.md on 17 September."
   boundary: "Finiteness does not put the limit in C(p). A target-limit orbit has degree ell=m r with 1<=m<=mu by Chau, and exact rational Kummer controls realize ell=r. No graph component or unrestricted repeated-face exclusion follows."
   files:
   - research/r22-split-cluster/00-working-packet.md
@@ -688,6 +748,7 @@ nodes:
 
 - id: R20_KX_IRREDUCIBILITY_LEMMA
   status: AUTHOR-PROOF
+  review: pending
   statement: "For a polynomial monic in y, irreducibility over K((x)) implies irreducibility over C[x,y]."
   result: "Proved by Gauss's lemma and integral closure, in general rather than by finite check - the useful direction for carrying irreducibility from infinity down to the affine plane."
   boundary: "It runs the wrong way for our purpose. Kaliman supplies AFFINE fibre irreducibility, weaker than K((x))-irreducibility; and Abhyankar-Moh Theorem 7.1 gives irreducibility only for r on P's intrinsic characteristic ladder, not an arbitrary RNS r - confirmed by the hostile control, whose r=2 is not on that ladder."
@@ -724,9 +785,9 @@ nodes:
   files:
   - research/r20-residue-rank/01-rank-tables.md
 
-
 - id: R20_CARRY_SAFE_CHANNEL
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R19_DADIC_CARRY_FALSIFIER, R19_APPROXIMATE_ROOT_FRAME]
   statement: "The canonical digit of the D-adic expansion satisfies TrueDigit_k = digit(RawCoeff_k) + carry(RawCoeff_{k-1}). The unreduced sum has RawCoeff_{r+s-2} = r J(D,E_{s-1}) and nothing else, and no raw term reaches index r+s-1 at all, so channel r+s-1 can only receive carry(r J(D,E_{s-1})). Degree bounds on every competing family show it is uncontaminated whenever r=2 (any v) or v<=3 (any r), giving TrueDigit_{r+s-1} = r carry_D(J(D,E_{s-1}))."
   result: "J(P,Q)=kappa forces that digit to vanish, so the correct necessary condition at the carry-safe channel is deg_y J(D,E_{s-1}) < v - strictly WEAKER than J(D,E_{s-1})=0, which the carry falsifier had already refuted. This is the repaired version of the question the dashboard asked this afternoon."
@@ -739,6 +800,7 @@ nodes:
 
 - id: R20_COMPOSITE_FIBRE_LEMMA
   status: AUTHOR-PROOF
+  review: pending
   statement: "If D = Phi(h) with deg Phi >= 2 then D - c is reducible for every c, the repeated-root case of Phi(T)-c included."
   result: "The core lemma survives even though the P-to-D transfer that would have used it is refuted. Also: J(D,E)=0 with deg_y E < deg_y D holds exactly when E lies in C[h] with h-degree below deg Phi, so a primitive D forces E constant and a composite D admits genuine nonconstant survivors."
   boundary: "Says nothing about whether delta_r(P) can be composite under RNS - that is R20_COMPOSITE_D_RNS_TARGET."
@@ -748,6 +810,7 @@ nodes:
 
 - id: R20_RESIDUE_AB_RELATION
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R17_RESIDUE_METHOD_BOUNDARY]
   statement: "At a simple root alpha of the edge polynomial C with the transversality hypothesis p_1(alpha) != 0, the branch is fully ramified with e = r, the coefficient [tau^k]X is determined by the edge together with the native rows p_1..p_{floor(k/r)+1} of P alone and never by Q, and for the smallest A<B step Lagrange inversion gives the closed form Res_gamma(x dy) = -B [p_1(alpha) C''(alpha) - p_1'(alpha) C'(alpha)] / (2 C'(alpha)^3)."
   result: "Res_gamma(x dy)=0 therefore forces the relation Delta := p_1(alpha)C''(alpha) - p_1'(alpha)C'(alpha) = 0, a genuine constraint tying the first native row of U to the edge. It is a RELATION, not a contradiction: the one-parameter family p_1 = lambda C' satisfies it identically for every C and lambda, while a generic p_1 violates it."
@@ -760,6 +823,7 @@ nodes:
 
 - id: R20_CANONICAL_DADIC_ALLRANK
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R20_CARRY_SAFE_CHANNEL]
   statement: "The canonical D-adic digits are obtained by reducing every product before reading its channel; the highest canonical coefficient is identified at all ranks, with no spurious third carry."
   result: "Removes the r=2 / v<=3 restriction of R20_CARRY_SAFE_CHANNEL at the level of the written argument."
@@ -771,6 +835,7 @@ nodes:
 
 - id: R20_FABER_SCALARITY
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R19_FABER_CHANNEL_EQUIVALENCE]
   statement: "For a polynomial Keller mate every Faber coefficient is a complex scalar, and every canonical D-adic digit of index >= r then vanishes automatically for arbitrary scalar Faber combinations."
   result: "If sustained, high-channel algebra cannot force the high scalars to vanish, and the whole high-channel direction is a dead end by a theorem rather than by exhaustion. The live obstruction moves to the low digits C_0..C_{r-1} with the literal RNS support."
@@ -788,10 +853,11 @@ nodes:
 
 - id: R20_ZERO_ROOT_FACE_GAP
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/chris-wave-independent-reviews-20260913.md
   depends_on: [R17_RNS_SHARED_SIGNED_FACE]
   statement: "Under the exact shared signed-face/RNS hypotheses, C(X)=H_E(X,1) always has a nonzero complex root; the case C=c X^h cannot occur."
   result: "A support point attaining the first slope ties the northeast point in the signed initial form, so f=H_E^r is nonmonomial and hence H_E is nonmonomial. All monomials of H_E lie on one primitive (A,-B)-weight line, on which projection to the x exponent is injective. Thus specialization y=1 cannot merge terms. After removing the least X power, C has a nonconstant factor with nonzero constant term and therefore a root in C*. This closes the zero-root-only gap."
-  review: "Controller review independently reconstructed the support minimum, the weight-line projection, and the nonzero-root conclusion from the signed-face adapter; both exact oracles were rerun. Recorded in chris-wave-independent-reviews-20260913.md on 17 September."
+  review_note: "Controller review independently reconstructed the support minimum, the weight-line projection, and the nonzero-root conclusion from the signed-face adapter; both exact oracles were rerun. Recorded in chris-wave-independent-reviews-20260913.md on 17 September."
   boundary: "The inherited 14-check script did not establish the universal claim: it applied an exactly-two-term perfect-power lemma after proving only at least two terms. The repaired proof handles arbitrarily many terms and all zero coefficient strata. It supplies a nonzero root but does not prevent its Puiseux cluster from splitting; R20_HGEN_GAP remains OPEN."
   files:
   - research/r21-zero-root-face/00-working-packet.md
@@ -831,6 +897,7 @@ nodes:
 
 - id: R21_FABER_SUBSUMES_CARRY
   status: AUTHOR-PROOF
+  review: pending
   depends_on: [R20_FABER_SCALARITY, R20_CARRY_SAFE_CHANNEL]
   statement: "Faber scalarity subsumes the carry-safe channel. Four lemmas, independently re-derived: deg_y J(F,Theta_m) <= d-2 for Faber polynomials of any monic F; arbitrary scalar Faber combinations inherit that bound with no Keller hypothesis; the bound forces every canonical D-adic digit of index >= r to vanish by uniqueness of the digit expansion; and a genuine Keller mate is forced into the scalar-Faber family."
   result: "No basis mismatch existed. The carry-safe condition is true and, once an extraneous E_i factor is removed from the blocking family, general for all r,s,n - but it is automatically implied for any Keller mate and therefore adds zero filtering power. The high-channel direction is retired on a proved basis."
@@ -858,9 +925,10 @@ nodes:
 
 - id: R16_C0_MARKED_23_SQUAREFREE
   status: INDEPENDENT-PASS
+  review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   statement: On B_T=C[q,w,r]/(q^2r-T(w)) with square-free T, a constant-bracket pair of maximal weights (2,3) forces deg(T)<=2.
   boundary: The original two-root/Chebyshev surface is not excluded; this theorem does not prove JC2 or RNS.
-  review: R16-C0 independently checked the polynomial syzygy and repeated-root order argument.
+  review_note: R16-C0 independently checked the polynomial syzygy and repeated-root order argument.
   files:
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
   - research/marked-ramification-20260916/03-squarefree-closure.md
@@ -905,6 +973,1490 @@ nodes:
   status: BLOCKED
   depends_on: [INVERSE_THEOREM]
   statement: Kernel-checked unrestricted JC2 with no hidden preparation, H9/H10, globalization or finite-generation axiom.
+
+- id: R23_ALL_LIVE_BRANCH_RECONCILIATION
+  status: INDEPENDENT-PASS
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: research/r23-frontier/00-branch-ingest-review.md
+  statement: All five live worker heads were audited, integrated, and rechecked by ancestry against main. Referee bd51012164073da43622d562796cf91ae9506ddb, coupled-repair 4b3911bfa8bd16f6e5f7a8c55aafc692609d5d6b, low-Faber 961d55701526920d4316a4fbd4688de90e4dd375, split-cluster c209b79407654e58c3c1cdae44de76f63ab55626, and zero-root e40decb0f37822121254073da448972c53ad28c6 are all ancestors of the reconciled main line.
+  result: A fresh compare against main at 048d7ae4510e5cffbd5c9009ab3ca20103a4360d returned ahead_by=0 for every worker ref.
+  boundary: Branch enumeration is a pinned observation; future remote advances require a new audit. No synthetic merge commit is mathematically or historically warranted when the worker tips are already ancestors.
+
+- id: R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
+  status: INDEPENDENT-PASS
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: research/r23-frontier/00-branch-ingest-review.md
+  depends_on: [R22_SPLIT_CLUSTER_FINITE_LIMIT]
+  statement: The source shear (X+Y,Y) supplies Chau's monic degree frame, and factoring through normalization preserves coordinate degrees as positive multiples of (r,s). At a simple nonzero root, the target orbit has degree r and all r source branches have source index one.
+  boundary: Imported Chau theorem plus an explicit adapter; this does not exclude target monodromy.
+
+- id: R22_COUPLED_R2_LOCAL_OBSTRUCTION
+  status: INDEPENDENT-PASS
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: research/r23-frontier/00-branch-ingest-review.md
+  statement: In the B-A=1 oblique (2,3) homogeneous-row sector, p1 has double vanishing at every simple nonzero root of C.
+  proof_repairs: Retain the delta=1 row-1 kernel, and use the local cluster-trace proof on the p1(alpha)=0 stratum.
+  boundary: No repeated-root or arbitrary-exponent propagation is inferred.
+  files:
+  - research/r22-coupled-repair/01-coupled-row2-verdict.md
+  - research/r23-frontier/00-branch-ingest-review.md
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
+- id: R23_FABER_SUPPORT_ONLY_ERASURE_CONTROL
+  status: NEGATIVE-CONTROL
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: pending
+  depends_on: [R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED]
+  statement: At (u,v,r,s)=(1,15,2,3), an exact scalar combination Phi_48(P)+(768 a^2/77) Phi_4(P) has literal native Q-rectangle support with a nonzero forbidden low coefficient c4; hence support plus scalarity alone does not imply coordinatewise erasure.
+  boundary: The control is not Keller; it refutes only the support-only inference.
+  files:
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
+- id: R23_FABER_HIGH_DEGREE_VANISHING_BAND
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: pending
+  depends_on: [R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED]
+  statement: For a scalar Faber/native-rectangle combination, if s*max(u,v)<=m<=s*(u+v) and h=(u+v)/gcd(u,v) does not divide m, then the actual Faber coefficient c_m vanishes.
+  result: Genuine coordinatewise elimination only in the high-degree band where higher integral modes have no outside-support forcing.
+  boundary: Below the band the full inhomogeneous triangular support equation must be retained.
+  files:
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
+- id: R23_TORIC_RESIDUE_CLUSTER_TRACE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: pending
+  statement: In the primitive (1,2) toric chart x=t z, y=t^-2 z^-1, x dy=-2t^-2 dt-t^-1 dz/z. Polynomial Keller exactness gives zero individual branch residues, and the local cluster trace is sum Res(x dy)=Res_alpha p1/(z C^r) dz.
+  result: This repairs the transverse residue adapter and supplies a relation valid on the p1(alpha)=0 stratum.
+  boundary: Local nonzero-root statement; no assertion at the toric zero root.
+  files:
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
+- id: R23_SIMPLE_CLUSTER_P1_DIVISIBILITY
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: pending
+  depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE, R23_TORIC_RESIDUE_CLUSTER_TRACE]
+  statement: Under literal RNS hypotheses with primitive normal (1,2), v>u>0 and a simple nonzero root alpha of C, ord_alpha p_j >= max(0,r-floor(j/2)) for 1<=j<2r; in particular ord_alpha p1>=r.
+  result: For a maximal-span squarefree face, even u forces p1=0 identically; odd u leaves p1=C^r z^-k T with k=floor((r-1)/2) and deg T<=k.
+  boundary: Repeated roots, zero root, shorter faces and other primitive slopes are not covered by the strongest global consequence. No later-row vanishing or legal descent follows yet.
+  files:
+  - research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+
+- id: R23_LOW_ROWS_COMMON_ROOT_PREFIX
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: pending
+  depends_on: [R23_SIMPLE_CLUSTER_P1_DIVISIBILITY]
+  statement: In the primitive-(1,2), even-u sector where p1=0, the exact recurrence forces q1=0 and q2=(s/r) beta C^(s-r)p2. If locally p2=C^(r-1)h, the nonlinear row-4 forcing has the exact particular solution D4=beta*s*(s-r)/(2r) C^(s-2)h^2, with D4=rq4-s beta C^(s-r)p4.
+  result: Rows 1,2,4 reconstruct the low binomial expansion of a common approximate root; raw row 4 does not force p2=0.
+  boundary: Homogeneous resonances may occur when delta divides the row index. This is local row algebra, not a global polynomial approximate-root theorem.
+  checker: research/r23-frontier/check_preparameter_prefix.py
+  evidence: research/r23-frontier/preparameter-verification.json
+  files:
+  - research/r23-frontier/02-preparameter-nonsplitting.md
+
+- id: R23_PREPARAMETER_NONSPLITTING
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: pending
+  depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE]
+  statement: For mu=1 in the primitive-(1,2) chart, a genuine source-cluster split at root order nu<delta=2v-u would be governed by a characteristic polynomial over C, hence factor the degree-r source cluster over C(p)((t)) into proper subclusters. A target limit in such a subcluster would have field degree <r, contradicting the reviewed degree-r target orbit. Thus all r index-one roots share a common complex prefix through order delta-1.
+  result: z_i(t,p)=z_*(t)+O(t^delta) for i=1,...,r, with coefficients of z_* through t^(delta-1) in C.
+  boundary: Local Newton-Hensel/field-degree statement. The toric recentering is not yet a legal polynomial source move and repeated roots are not covered.
+  literature: Chau arXiv:0710.5212 contains associated Newton-Puiseux sequence machinery; no novelty claim is made for the general sequence mechanism.
+  files:
+  - research/r23-frontier/02-preparameter-nonsplitting.md
+
+- id: R23_TARGET_ELIMINANT_POLYNOMIALITY
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: research/r23-frontier/01-terminal-synthesis-and-divisibility.md
+  depends_on: [R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE]
+  statement: For mu=1 the minimal polynomial M_p(T)=T^r+b1(p)T^(r-1)+...+br(p) has b_k in C[p] and deg b_k<=floor(k*s/r).
+  result: These bounds are compatible with the Kummer polynomial T^r-beta^r p^s and therefore do not close target monodromy.
+  boundary: Consumer only; target-polynomiality by itself is no longer a producer target.
+
+- id: R23_GLOBAL_COMMON_ROOT_PREFIX
+  status: OPEN
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: pending
+  depends_on:
+  - R23_PREPARAMETER_NONSPLITTING
+  - R23_LOW_ROWS_COMMON_ROOT_PREFIX
+  - R23_FABER_HIGH_DEGREE_VANISHING_BAND
+  statement: Globalize the local common prefix through root order delta-1 using literal native RNS support, without mistaking the toric recentering for a legal polynomial source automorphism.
+  success_condition: Produce original-ring divisibility/support data strong enough to define a globally controlled approximate root, a strict target-field reduction, or a legal decreasing polynomial move.
+  first_unsupported_implication: Local common branch coefficients do not automatically assemble into a polynomial coordinate change or an original-ring approximate root.
+  strategy:
+  - Work first at mu=1, primitive (1,2), maximal-span squarefree face, even u, p1=0.
+  - Hostile-review the three load-bearing AUTHOR-PROOF inputs before consuming them.
+  - Express the common prefix coefficients symmetrically over all nonzero roots of the squarefree face and test whether native support forces them to be restrictions of one Laurent/polynomial object.
+  - Convert any rootwise compatibility into original-ring divisibility/support data; do not count a formal toric recentering as a legal move.
+  - If the only result is another common-power expansion with no target-degree drop or legal descent, stop this lane rather than extending raw rows.
+
+- id: R23_TERMINAL_NEWTON_TRANSVERSE
+  status: OPEN
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: pending
+  depends_on:
+  - R23_GLOBAL_COMMON_ROOT_PREFIX
+  - R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
+  statement: At z=z_*(t)+t^delta W derive the terminal normalization P=A(W)+O(t), Q=B(W)+O(t), deg A=r, deg B=s, C(A,B)=C(W), and exploit J_(t,W)(P,Q)=kappa*t^(delta-2)/z together with native support.
+  success_condition: 'Obtain more than immersion: force a target-degree drop, exclude the remaining self-intersecting normalization, give a legal polynomial descent, or produce an exact polynomial Keller survivor.'
+  warning: A bare Bezout relation or gcd(A',B')=1 only rules out cusp-type normalization and is not terminal.
+  files:
+  - research/r23-frontier/02-preparameter-nonsplitting.md
+
+- id: R23_TARGET_MONODROMY_POLYNOMIAL_EXCLUSION
+  status: OPEN
+  imported_from: docs/history/proof-graph-r23.yaml
+  review: pending
+  depends_on:
+  - R23_CHAU_MONIC_FRAME_AND_PROPER_DEGREE
+  - R23_GLOBAL_COMMON_ROOT_PREFIX
+  - R23_TERMINAL_NEWTON_TRANSVERSE
+  - R22_SCALAR_FABER_NATIVE_SUPPORT_ASSOCIATED
+  statement: Exclude the degree-r target orbit using simultaneous original-plane polynomiality and the nonzero Keller equations, or realize an exact polynomial counterexample.
+  first_unsupported_implication: Native polynomial support plus local common-prefix data plus J(P,Q)=kappa!=0 does not yet imply a smaller target field or a legal decreasing polynomial move.
+
+- id: R24_HOSTILE_REVIEW_SIMPLE_CLUSTER
+  status: INDEPENDENT-PASS
+  imported_from: docs/history/proof-graph-r24.yaml
+  review: research/r24-common-prefix/00-hostile-review.md
+  statement: The R23 simple-cluster first-row divisibility proof was independently reconstructed in the exact simple-root maximal-span even-u scope. Controller checkpoint 21 independently reaches the same scoped verdict.
+  boundary: No repeated-root or later-row extension.
+  files:
+  - research/r24-common-prefix/00-hostile-review.md
+
+- id: R24_HOSTILE_REVIEW_PREPARAMETER
+  status: INDEPENDENT-PASS
+  imported_from: docs/history/proof-graph-r24.yaml
+  review: research/r24-common-prefix/00-hostile-review.md
+  statement: The pre-parameter nonsplitting argument was independently reconstructed using the residue-field degree inequality over C(p)((t)); controller checkpoint 21 independently passes the same scoped inference.
+  boundary: Depends on the already reviewed degree-r target orbit and does not cover repeated face roots.
+  files:
+  - research/r24-common-prefix/00-hostile-review.md
+
+- id: R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r24.yaml
+  review: pending
+  depends_on:
+  - R24_HOSTILE_REVIEW_SIMPLE_CLUSTER
+  - R24_HOSTILE_REVIEW_PREPARAMETER
+  statement: In the primitive (1,2), maximal-span squarefree, even-u sector, the selected rth-root coefficients of the toric P-polynomial are Laurent-polynomial for all rows j<2*delta, satisfy sharp native support intervals, and through j=delta+1 pull back to an actual polynomial approximate root H_+ in C[x,y].
+  result: The local common prefix is globally assembled into original-ring polynomial data, closing the old R23_GLOBAL_COMMON_ROOT_PREFIX assembly gap in this strongest sector.
+  boundary: H_+ is not proved to lie in C[P,Q] and subtracting H_+^r is not a legal Keller descent. At j=delta+2 a negative native y-power can first occur.
+  files:
+  - research/r24-common-prefix/01-global-polynomial-prefix.md
+
+- id: R24_TERMINAL_TRANSVERSE_RECURRENCE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r24.yaml
+  review: pending
+  depends_on:
+  - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
+  statement: At z=z_*(t)+t^delta W, with P=A+sum A_n t^n and Q=B+sum B_n t^n, the exact coefficient recurrence is D_k=sum_{i+j=k+1} i(A_i B_j'-B_i A_j'), with D_k=0 for k<delta-2 and D_{delta-2}=kappa/alpha.
+  result: This is the finite terminal jet system with no tangent quotient assumed.
+  files:
+  - research/r24-common-prefix/02-terminal-transverse-dichotomy.md
+
+- id: R24_RAMIFICATION_LEAKAGE_DICHOTOMY
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r24.yaml
+  review: pending
+  depends_on:
+  - R24_TERMINAL_TRANSVERSE_RECURRENCE
+  statement: Let g=gcd(A',B'), A'=g a, B'=g b, gcd(a,b)=1. After lower rows are normalized, each vanishing transverse row has (A_m,B_m)=h_m(a,b). It is removable by a polynomial tangent reparametrization iff g divides h_m. Therefore either a first leakage row g not dividing h_m occurs before the endpoint, or all lower rows are polynomially tangent.
+  result: If all lower rows are tangent, the endpoint forces g=1 and gives A_{delta-1}B'-B_{delta-1}A'=kappa/((delta-1)alpha).
+  boundary: The immersed endpoint still permits nodal/self-intersecting polynomial normalizations; the Bezout identity alone is not terminal.
+  files:
+  - research/r24-common-prefix/02-terminal-transverse-dichotomy.md
+
+- id: R24_FIRST_LEAKAGE_DIVISIBILITY
+  status: OPEN
+  imported_from: docs/history/proof-graph-r24.yaml
+  review: pending
+  depends_on:
+  - R24_RAMIFICATION_LEAKAGE_DICHOTOMY
+  - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
+  statement: Prove, from literal native RNS support/original-plane polynomiality and the R24 global approximate root, that every pre-endpoint primitive-tangent scalar h_m is divisible by g=gcd(A',B').
+  success_condition: Eliminate all ramified terminal normalizations without assuming a nonpolynomial reparametrization.
+  falsification_condition: Produce a leakage jet satisfying all native support equations and continue it to an exact polynomial Keller pair or isolate the exact missing global constraint.
+
+- id: R24_IMMERSED_NODE_EXCLUSION
+  status: OPEN
+  imported_from: docs/history/proof-graph-r24.yaml
+  review: pending
+  depends_on:
+  - R24_FIRST_LEAKAGE_DIVISIBILITY
+  - R24_RAMIFICATION_LEAKAGE_DICHOTOMY
+  statement: After g=1 and the endpoint Bezout identity, exclude immersed self-intersections of the polynomial normalization using native support/Faber restrictions and the degree-r target orbit, or realize an exact polynomial Keller survivor.
+  boundary: Abhyankar-Moh-style embedding conclusions require injectivity/ring equality, not merely C(A,B)=C(W) and gcd(A',B')=1.
+
+- id: R25_LOCAL_FINITE_FLAT_NODE_SATURATION
+  status: AUTHOR-PROOF-CONTROL
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  statement: Completed local finite-flat algebras realize arbitrary collections of smooth target branches with prescribed positive ramification indices; fiber length is the sum of the indices and companion contacts equal the target branch-intersection multiplicities.
+  result: The selected node costs exactly two local summands of length e=delta-1 in the minimal cyclic model, giving only mu>=2e. Local rank/ramification/contact data alone do not contradict the Keller normalization.
+  files:
+  - research/r25-terminal-algebraization/13-local-finite-flat-node-saturation.md
+
+- id: R25_SELECTED_COMPONENT_COMPLEMENT_GROUP
+  status: AUTHOR-PROOF-HOSTILE-RECHECKED
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  statement: For D_i affinely equivalent to y^2=x(x-1)^2, affine Zariski-van Kampen gives pi_1(A^2-D_i)=Z generated by a component meridian.
+  files:
+  - research/r25-terminal-algebraization/14-nodal-complement-branch-forcing.md
+  - research/r25-terminal-algebraization/15-local-jet-saturation-and-global-monodromy.md
+
+- id: R25_FORCE_SECOND_BRANCH_COMPONENT
+  status: AUTHOR-PROOF-HOSTILE-RECHECKED
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  depends_on:
+  - R25_SELECTED_COMPONENT_COMPLEMENT_GROUP
+  statement: In a hypothetical noninvertible survivor the selected nodal cubic cannot be the entire branch locus. A sole component would give a connected transitive cover of a Z-complement, hence a mu-cycle generic meridian, contradicting the entire-boundary support bound w_D<=mu-1.
+  result: The actual same-map branch locus contains at least one additional irreducible component.
+  files:
+  - research/r25-terminal-algebraization/14-nodal-complement-branch-forcing.md
+  - research/r25-terminal-algebraization/15-local-jet-saturation-and-global-monodromy.md
+
+- id: R25_AFFINE_DISJOINT_SECOND_COMPONENT_CONTROL
+  status: EXACT-TARGET-CONTROL
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  import_note: dangling file reference research/r25-terminal-algebraization/check_affine_disjoint_nodal_control.py resolved to research/r25-terminal-algebraization/check_nodal_complement_control.py during the R27 consolidation; the old path exists in no commit.
+  depends_on:
+  - R25_FORCE_SECOND_BRANCH_COMPONENT
+  statement: Two rational nodal (2,3) cubics can be affine-disjoint while sharing the complete projective intersection at the common infinity point, so existence of a second component does not force an affine meeting on target geometry alone.
+  boundary: Not a Keller map or normalization.
+  files:
+  - research/r25-terminal-algebraization/14-nodal-complement-branch-forcing.md
+  - research/r25-terminal-algebraization/check_nodal_complement_control.py
+
+- id: R25_ISOLATED_NODE_UNIT_JET_SATURATION
+  status: AUTHOR-PROOF-CONTROL
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  depends_on:
+  - R25_FORCE_SECOND_BRANCH_COMPONENT
+  statement: If d_rest is a unit at the selected node, any pair of finite unit jets on the two nodal normalization branches with the same nonzero constant is the restriction of a polynomial target unit jet.
+  result: Beyond K(omega)=K(-omega), no finite local branchwise derivative/log-derivative/companion-jet comparison can be a contradiction without additional global information about d_rest or the same cover.
+  files:
+  - research/r25-terminal-algebraization/15-local-jet-saturation-and-global-monodromy.md
+
+- id: R25_MONODROMY_NONABELIAN_NECESSITY
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  statement: For mu>1 the monodromy group of the finite-etale branch-complement cover is nonabelian. Generic component meridians normally generate; if their images commuted, the support bound sum_D w_D<=mu-1 would leave a common fixed sheet, contradicting transitivity.
+  files:
+  - research/r25-terminal-algebraization/15-local-jet-saturation-and-global-monodromy.md
+
+- id: R25_ISOLATED_NODE_NORMAL_CLOSURE_TRANSFER
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  depends_on:
+  - R25_SELECTED_COMPONENT_COMPLEMENT_GROUP
+  - R25_FORCE_SECOND_BRANCH_COMPONENT
+  statement: In the isolated-node branch, filling all branch components except D_i sends pi_1(A^2-Delta) onto pi_1(A^2-D_i)=Z. The difference of the two local nodal meridians therefore lies in the normal closure of meridians of the other components. Under sheet monodromy, the selected local factors are disjoint e-cycles with e=delta-1.
+  result: The additional branch components must carry the global relation transporting the two selected nodal inertia blocks; they are not merely numerically present.
+  files:
+  - research/r25-terminal-algebraization/15-local-jet-saturation-and-global-monodromy.md
+
+- id: R25_ABSTRACT_MONODROMY_CONTROL
+  status: EXACT-ABSTRACT-CONTROL
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  statement: For every e>=3, mu=2e with a=(1...e), c=(e+1...2e), b=(e,e+1) gives <a,b,c>=S_(2e). The selected e-cycles are disjoint conjugates, the other-component transposition normally generates their switch relation, and e+2<=2e-1 satisfies the support budget. The exact numerical residual B=e-3 is nonnegative.
+  result: Transitivity, nonabelianity, disjoint conjugate selected cycles, normal-closure transport and the support budget are jointly consistent at abstract permutation level.
+  boundary: Not a plane-divisor complement, finite normalization or Keller map.
+  files:
+  - research/r25-terminal-algebraization/15-local-jet-saturation-and-global-monodromy.md
+
+- id: R25_OTHER_COMPONENT_NORMAL_CLOSURE_TRANSITIVE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  depends_on:
+  - R25_SELECTED_COMPONENT_COMPLEMENT_GROUP
+  - R25_FORCE_SECOND_BRANCH_COMPONENT
+  statement: Let q:pi_1(A^2-Delta)->pi_1(A^2-D_i)=Z fill the non-selected target components, and let N_other be the monodromy image of ker(q), equivalently the normal closure of all non-selected component inertia in the actual sheet group. Then N_other acts transitively and nonabelianly on all mu sheets.
+  proof_key: G/N_other is generated by the selected meridian. Its support is at most mu-1, hence it fixes a sheet. N_other-orbits form a transitive cyclic G/N_other-set; the orbit containing that fixed sheet is fixed by the generator, so there is only one orbit. A transitive abelian permutation group is semiregular, while every non-selected generic inertia is nonidentity with support at most mu-1, forcing nonabelianity.
+  result: The Keller cover remains connected after pullback to the infinite cyclic cover classified by the selected linking number and to every finite selected-component cyclic base change. Equivalently L=C(x,y) is linearly disjoint from K(d_i^(1/k)) over K=C(P,Q) for every k>=2.
+  boundary: ker(q) is NOT obtained by setting the selected meridian to one. The live calculation must use Reidemeister-Schreier conjugates m_0^k m_a m_0^(-k). The S_(2e) control survives, and retained etale companion primes block global Kummer-root extraction.
+  files:
+  - research/r25-terminal-algebraization/16-other-component-normal-closure-transitivity.md
+
+- id: R25_SAME_MAP_INFINITY_BRAID_RELATION
+  status: OPEN
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  depends_on:
+  - R25_FORCE_SECOND_BRANCH_COMPONENT
+  - R25_LOCAL_FINITE_FLAT_NODE_SATURATION
+  - R25_ISOLATED_NODE_UNIT_JET_SATURATION
+  - R25_MONODROMY_NONABELIAN_NECESSITY
+  - R25_ABSTRACT_MONODROMY_CONTROL
+  - R25_OTHER_COMPONENT_NORMAL_CLOSURE_TRANSITIVE
+  statement: Compute the common-infinity braid/splice relation for the complete same-map branch divisor and pass to the infinite cyclic cover for the selected linking-number map. Constrain the Reidemeister-Schreier generators m_0^k m_a m_0^(-k) using the polynomial normalizations and source-boundary maps.
+  success_condition: Force the selected cyclic-kernel monodromy image to be intransitive or abelian, contradicting R25_OTHER_COMPONENT_NORMAL_CLOSURE_TRANSITIVE; or obtain a rigid transitive nonabelian survivor that reconstructs to exact RNS data.
+  warning: Killing the selected meridian computes the wrong group. Generic support arithmetic, abstract transitivity, local fiber length, finite unit K-jets, selected-component Kummer root extraction, and pairwise target Bezout/conductor data are all separately controlled.
+
+- id: R25_GLOBAL_BRANCH_MONODROMY_CONSUMER
+  status: OPEN
+  imported_from: docs/history/proof-graph-r25-global.yaml
+  review: pending
+  depends_on:
+  - R25_SAME_MAP_INFINITY_BRAID_RELATION
+  statement: Use the special same-map infinity/boundary relation to force degree one or to specify an exact constructive candidate sufficiently rigid to test in C[x,y].
+
+- id: R25_SIX_SHEET_BUDGET_COLLAPSE
+  status: AUTHOR-PROOF-CONDITIONAL
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+  review: pending
+  statement: Under e=delta-1=3 and mu=6, the boundary identity mu=1+M+B plus the forced existence of a non-selected branch component gives M=5 and B=0. The affine boundary consists exactly of E0 with (e,f)=(3,1) and E1 with (e,f)=(2,1); there are no unramified removed components or positive correction points.
+  result: Every boundary germ is smooth cyclic. The selected node is isolated from D1 and omitted by the original map; the finite-normalization fiber there is exactly two length-three points.
+  files:
+  - research/r25-terminal-algebraization/16-minimal-six-sheet-structure.md
+
+- id: R25_SIX_SHEET_KERNEL_S6
+  status: AUTHOR-PROOF-CONDITIONAL
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+  review: pending
+  depends_on:
+  - R25_SIX_SHEET_BUDGET_COLLAPSE
+  - R25_OTHER_COMPONENT_NORMAL_CLOSURE_TRANSITIVE
+  statement: In the six-sheet subcase the only non-selected generic inertia is a transposition. Its normal closure N_other is transitive by the cyclic-kernel theorem, hence is a transitive group generated by transpositions and therefore N_other=S6. Consequently G=S6.
+  result: The infinite-cyclic kernel image already has full S6 image; merely proving large/nonabelian monodromy cannot exclude this case.
+  files:
+  - research/r25-terminal-algebraization/17-kernel-correction-and-six-sheet-merge.md
+
+- id: R25_SIX_SHEET_UNIQUE_COMPANION
+  status: AUTHOR-PROOF-CONDITIONAL
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+  review: pending
+  depends_on:
+  - R25_SIX_SHEET_BUDGET_COLLAPSE
+  statement: The unramified horizontal pullback of the selected nodal cubic is a unique irreducible divisor of residue degree three. Its normalization defines a degree-three cover psi_C:C^nu->D0^nu=A1, totally ramified at the two normalization preimages of the selected node. Every additional finite ramification point lies above D0 intersect D1.
+  files:
+  - research/r25-terminal-algebraization/16-minimal-six-sheet-structure.md
+
+- id: R25_SIX_SHEET_INTERSECTION_PARITY
+  status: AUTHOR-PROOF-CONDITIONAL
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+  review: pending
+  depends_on:
+  - R25_SIX_SHEET_UNIQUE_COMPANION
+  statement: At a smooth affine D0-D1 intersection with local multiplicity m, the index-two cyclic chart gives the companion equation u^2=h(w), ord h=m. Its normalization is ramified for psi_C iff m is odd, in which case the ramification index is two.
+  result: R_int equals the number of affine intersection branches of odd local multiplicity, and projective Riemann-Hurwitz gives 2g_C=R_int+R_inf.
+  files:
+  - research/r25-terminal-algebraization/17-kernel-correction-and-six-sheet-merge.md
+
+- id: R25_SIX_SHEET_RS_RAW_GENERATOR_SCOPE
+  status: SCOPE-REPAIR
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+  review: pending
+  depends_on:
+  - R25_SIX_SHEET_KERNEL_S6
+  statement: The conclusion N_other=S6 is valid, but without a concrete presentation of Gamma one may not identify the whole cyclic kernel with the subgroup generated only by the three raw permutations sigma^k tau sigma^(-k). Kernel conjugators can supply additional generators; the exact target fibration control exhibits extra punctured-torus kernel topology.
+  result: The shortcut 'sigma has order three, hence only three transposition edges exist' is invalid. A full van Kampen/Reidemeister-Schreier presentation is required before a global graph-size argument.
+  files:
+  - research/r25-terminal-algebraization/18-local-artin-sheet-filter.md
+
+- id: R25_SIX_SHEET_LOCAL_ARTIN_FILTER
+  status: AUTHOR-PROOF-CONDITIONAL
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+  review: pending
+  depends_on:
+  - R25_SIX_SHEET_KERNEL_S6
+  - R25_SIX_SHEET_INTERSECTION_PARITY
+  statement: At a smooth affine D0-D1 intersection of multiplicity m, the local relation (ab)^m=(ba)^m forces a transposition bridging the selected 3-cycle support to a fixed sheet only when 4 divides m. If m is odd the transposition is entirely on the three fixed/companion sheets. At a D1 self-intersection, two transposition edges sharing exactly one vertex are allowed only when 3 divides the local intersection multiplicity.
+  result: Odd D0-D1 intersections are exactly companion transposition branch points and are non-bridging. Any affine selected/companion bridge costs multiplicity at least four and forces deg K=I_aff(D0,D1)>=4. Ordinary transverse D1 self-nodes can only preserve an edge or create a disjoint edge.
+  checker: research/r25-terminal-algebraization/check_local_artin_sheet_filter.py
+  files:
+  - research/r25-terminal-algebraization/18-local-artin-sheet-filter.md
+
+- id: R25_SIX_SHEET_CHAU_ONE_INFINITY_COLLAPSE
+  status: AUTHOR-PROOF-CONDITIONAL
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+  review: pending
+  depends_on:
+  - R25_SIX_SHEET_BUDGET_COLLAPSE
+  - R25_SIX_SHEET_LOCAL_ARTIN_FILTER
+  - R25_SIX_SHEET_INTERSECTION_PARITY
+  statement: If the unique non-selected component D1 has Chau multiplier one, then its normalization has coordinate degrees (2,3), its projective closure is a rational cubic smooth at the common infinity point, and its affine singularity budget is exactly one ordinary node. That node is disjoint from D0. The two cubics share their infinity 3-jet, so q_inf=I_inf(D0,D1)>=4 and Bezout gives I_aff(D0,D1)=9-q_inf<=5.
+  result: q_inf lies in {4,5,6,7,8,9} and deg K=I_aff<=5. Any affine selected/companion bridge is unique with contact exactly four. A bridge is possible only for q_inf=4 or 5; for q_inf>=6 all selected/companion bridging required by N_other=S6 must arise at infinity. The unique D1 self-node is transverse and cannot make a one-vertex transposition edge move. In the bridge cases the degree-three companion passports are [4] with R_int=0 for q_inf=5 and [4,1] with R_int=1, R_inf=1, g_C=1 for q_inf=4.
+  files:
+  - research/r25-terminal-algebraization/19-chau-one-cubic-infinity-collapse.md
+
+- id: R25_SIX_SHEET_CHAU_ONE_INFINITY_PERMUTATION_FILTER
+  status: AUTHOR-PROOF-CONDITIONAL
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+  review: pending
+  depends_on:
+  - R25_SIX_SHEET_CHAU_ONE_INFINITY_COLLAPSE
+  - R25_SIX_SHEET_LOCAL_ARTIN_FILTER
+  statement: In the multiplier-one subcase the literal three-branch infinity germ (L_inf,D0,D1) with contacts (3,3,q_inf) has braid beta_q=(Delta^2)^3 A_23^(q_inf-3). Writing sigma=(123), tau for the non-selected transposition and lambda for target-line-at-infinity inertia, local van Kampen requires beta_q*(lambda,sigma,tau)=(lambda,sigma,tau). The projective degree relation 3[D0]+3[D1]+[L_inf]=0 forces lambda odd.
+  result: Exact S6 enumeration closes all 18 support/contact rows. For a direct selected/fixed bridge transposition, q_inf=4,5,6,8,9 each has a unique odd lambda relative to the fixed normal form, of cycle type respectively (2),(4),(2,2,2),(2),(4); q_inf=7 retains 81 odd solutions. Type-F and Type-I rows are recorded exactly in note 20. This is a filter, not a proof that the local D1 transposition must itself be the first global bridge.
+  checker: research/r25-terminal-algebraization/check_three_branch_infinity_filter.py
+  files:
+  - research/r25-terminal-algebraization/20-three-branch-infinity-permutation-filter.md
+
+- id: R25_SIX_SHEET_LINE_INFINITY_INERTIA
+  status: OPEN
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+  review: pending
+  depends_on:
+  - R25_SIX_SHEET_CHAU_ONE_INFINITY_PERMUTATION_FILTER
+  statement: Compute the actual generic inertia permutation lambda above the target line at infinity from the resolved source compactification of the same polynomial map in the mu=6, Chau-multiplier-one terminal sector. Its cycle lengths are the ramification indices of source divisors over a generic point of L_inf, repeated according to residue degrees.
+  success_condition: Compare the resulting cycle type with every allowed row of the exact note-20 table. If no row survives for a given q_inf, exclude it. If rows survive, freeze the exact infinity passport and feed it into full Reidemeister-Schreier plus the degree-three companion branch-cycle data and then back into the RNS equations.
+
+- id: R25_SIX_SHEET_INFINITY_CONNECTIVITY
+  status: OPEN
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+  review: pending
+  depends_on:
+  - R25_SIX_SHEET_KERNEL_S6
+  - R25_SIX_SHEET_UNIQUE_COMPANION
+  - R25_SIX_SHEET_LOCAL_ARTIN_FILTER
+  statement: Compute the complete common-infinity braid together with every finite D0-D1 and D1 self-identification event. The cyclic-kernel transposition graph must become connected on all six sheets, but finite bridges can occur only in the Artin-allowed multiplicity classes.
+  success_condition: If the finite events and the one infinity braid cannot realize a connected S6 transposition graph while satisfying the degree-three companion branch-cycle product, exclude mu=6. Otherwise extract the exact finite braid/passport and feed it back into the RNS equations.
+
+- id: R25_SOURCE_INFINITY_DISCREPANCY
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+  review: pending
+  statement: On a common smooth resolution of the literal source P2 and the finite target normalization, every divisor Z dominating the generic target line at infinity has ordinary source-line coefficient a_Z and target ramification e_Z satisfying a_Z>=e_Z+1.
+  proof: Keller gives k_Z-3a_Z=-2e_Z-1. The strict source line is contracted to [0:1:0] because deg Q>deg P, so every generic target-infinity divisor is exceptional over source infinity. Point-blowup induction gives k_Z>=a_Z, hence a_Z>=e_Z+1.
+  result: If f_Z is the residue degree and c_inf=sum f_Z, then sum a_Z f_Z>=mu+c_inf>=mu+1.
+  files:
+  - research/r25-terminal-algebraization/21-source-infinity-degree-discrepancy.md
+
+- id: R25_GENERIC_SOURCE_DEGREE_BUDGET
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+  review: pending
+  import_note: dangling dependency R25_NODAL_COMPLEMENT_BRANCH_FORCING resolved to R25_FORCE_SECOND_BRANCH_COMPONENT during the R27 consolidation; the old id is defined in no graph.
+  depends_on:
+  - R25_SOURCE_INFINITY_DISCREPANCY
+  - R25_FORCE_SECOND_BRANCH_COMPONENT
+  statement: A generic target projective line pulls back to a literal source plane curve of degree deg Q=3(u+v). Intersecting its strict transform with the total transform of the ordinary source line at infinity gives the exact nonnegative decomposition by affine boundary divisors and target-infinity divisors.
+  result: The selected boundary has source-line coefficient 2, residue degree 1 and cubic target image, so costs 6. A forced non-selected nonproper component costs at least 3 by Chau's (2,3) degree ratio. Generic target infinity costs at least mu+1. Therefore 3(u+v)>=mu+10.
+  files:
+  - research/r25-terminal-algebraization/21-source-infinity-degree-discrepancy.md
+
+- id: R25_E3_SECTOR_EXCLUSION
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+  review: pending
+  depends_on:
+  - R25_GENERIC_SOURCE_DEGREE_BUDGET
+  statement: The selected node gives mu>=2e with e=delta-1 and delta=2v-u. Combining with 3(u+v)>=mu+10 yields v<=5u-8. If e=3 then delta=4; positive even u and v>u force (u,v)=(2,3), contradicting v<=5u-8.
+  result: The entire e=3 (equivalently u=2) terminal sector is empty for every sheet degree and every Chau multiplier. Hence the conditional mu=6/S6 packets remain valid controls but are no longer live survivors. The next possible selected index is e>=5 and mu>=10.
+  files:
+  - research/r25-terminal-algebraization/21-source-infinity-degree-discrepancy.md
+
+- id: R25_U4V5_FINITE_BUDGET
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+  review: pending
+  depends_on:
+  - R25_GENERIC_SOURCE_DEGREE_BUDGET
+  statement: At the formerly smallest R25 arithmetic point (u,v,e)=(4,5,5), one has 10<=mu<=17 and the total source-degree contribution of all affine boundary divisors other than the selected one is at most 20-mu. Each such divisor costs at least three units.
+  result: The conditional packet arithmetic remains a valid control, but imported degree theorems exclude u+v=9 from every genuine Keller counterexample. It is not a live JC2 survivor.
+  files:
+  - research/r25-terminal-algebraization/22-smallest-survivor-boundary-budget.md
+  - research/r25-terminal-algebraization/23-imported-degree-filter-reset.md
+
+- id: R25_U4V5_TOP_INFINITY_PASSPORTS
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+  review: pending
+  depends_on:
+  - R25_U4V5_FINITE_BUDGET
+  - R25_SOURCE_INFINITY_DISCREPANCY
+  statement: Conditional on the inadmissible g=9 packet, the note-22 top-sheet source/infinity passport arithmetic follows at its stated scope.
+  result: These packets are retained only as controls. They must not be consumed as live counterexample candidates.
+  files:
+  - research/r25-terminal-algebraization/22-smallest-survivor-boundary-budget.md
+  - research/r25-terminal-algebraization/23-imported-degree-filter-reset.md
+
+- id: R25_IMPORTED_DEGREE_RESET_G36
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+  review: pending
+  depends_on:
+  - R25_GENERIC_SOURCE_DEGREE_BUDGET
+  statement: In the terminal (r,s)=(2,3) sector put g=u+v, so (deg P,deg Q)=(2g,3g). Imported primary-text-checked literature gives g>=16 and says every hypothetical counterexample pair with max degree <125 is excluded except (72,108) and its reversal.
+  proof: If g<=41 then 3g<125, so (2g,3g) must equal (72,108), hence g=36. Otherwise g>=42. Intersecting g=36 with u positive even, v>u and v<=5u-8 gives exactly u in {8,10,12,14,16}.
+  result: The corrected terminal degree frontier is g=36 or g>=42. The unique low-degree branch consists of (u,v,e)=(8,28,47),(10,26,41),(12,24,35),(14,22,29),(16,20,23), with current mu intervals [94,98],[82,98],[70,98],[58,98],[46,98].
+  files:
+  - research/r18-literature-constraints/01-degree-constraints.md
+  - research/r18-literature-constraints/02-heitmann-corner-and-kaliman.md
+  - research/r25-terminal-algebraization/23-imported-degree-filter-reset.md
+  - research/r25-terminal-algebraization/check_degree_filter_reset.py
+
+- id: R25_PAIR_ONLY_SOURCE_TREE_INSUFFICIENT
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+  review: pending
+  statement: The undecorated source discrepancy pairs (a,k) alone cannot exclude coexistence of the note-22 affine candidate (1,e1+2) and infinity candidate (18,19).
+  proof: Repeated blowups at the intersection of the newest exceptional divisor with the strict source line give (1,1),(2,2),...,(18,18); a free blowup gives (18,19). A disjoint free-point chain from a different smooth point of the first (1,1) divisor gives (1,m) for arbitrary m. Both branches coexist in one point-blowup tree.
+  result: Any terminal source-resolution contradiction must retain map decorations, at least valuations nu_E(P),nu_E(Q), residue degree and center/incidence data, rather than only (a,k).
+  files:
+  - research/r25-terminal-algebraization/23-imported-degree-filter-reset.md
+
+- id: R25_G36_DECORATED_SOURCE_PACKET
+  status: OPEN
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+  review: pending
+  depends_on:
+  - R25_IMPORTED_DEGREE_RESET_G36
+  - R25_PAIR_ONLY_SOURCE_TREE_INSUFFICIENT
+  statement: Consume the actual low-degree terminal survivor g=36 using the full map-decorated source boundary package and literal RNS support.
+  current_region: five packets (u,v,e)=(8,28,47),(10,26,41),(12,24,35),(14,22,29),(16,20,23), with 2e<=mu<=98
+  first_packet: (u,v,e)=(8,28,47), 94<=mu<=98
+  exact_budget: 108=sum_affine a_j*f_j*deg(D_j)+sum_infinity a_Z*f_Z
+  success_condition: Derive an exact valuation/incidence incompatibility with the literal RNS support for all five packets, or reconstruct a surviving decorated packet into exact RNS coefficient equations and subject it to the terminal Keller/noninvertibility test.
+
+- id: R25_KELLER_FLATNESS
+  status: LITERATURE-PROVED
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  statement: Under the Jacobian hypothesis B=C[x,y] is flat over A=C[P,Q].
+  source: Miyanishi-Robbiano-Wang, Proc. AMS 109 (1990), 327-330.
+  files:
+  - research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md
+
+- id: R25_WANG_FIELD_INTERSECTION
+  status: LITERATURE-PROVED
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  statement: In characteristic zero, C[x,y] intersect C(P,Q)=C[P,Q] for a polynomial Keller map.
+  files:
+  - research/r25-terminal-algebraization/03-wang-field-intersection.md
+
+- id: R25_ABHYANKAR_MOH_EPIMORPHISM
+  status: LITERATURE-PROVED
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  statement: If C[A(W),B(W)]=C[W] in characteristic zero, then deg A divides deg B or deg B divides deg A.
+  source: Abhyankar-Moh, J. reine angew. Math. 276 (1975), 148-166.
+  files:
+  - research/r25-terminal-algebraization/07-terminal-embedding-obstruction.md
+
+- id: R25_TARGET_EQUALIZER
+  status: PROVED
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on: [R25_KELLER_FLATNESS, R25_WANG_FIELD_INTERSECTION]
+  statement: For polynomial h, h in C(P,Q), h in C[P,Q], and Delta_h=0 in B tensor_A B are equivalent.
+  files:
+  - research/r25-terminal-algebraization/05-flatness-equalizer-collapse.md
+
+- id: R25_EXPLICIT_DIAGONAL_IDEMPOTENT
+  status: PROVED
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on: [R25_KELLER_FLATNESS]
+  statement: The divided-difference determinant satisfies D^2=kappa D and C_off=C[x1,y1,x2,y2]/(Delta_P,Delta_Q,D).
+  boundary: C_off is etale and quasi-finite but need not be finite or proper.
+  files:
+  - research/r25-terminal-algebraization/06-etale-diagonal-idempotent.md
+
+- id: R25_TERMINAL_HPLUS_TRACE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on: [R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT]
+  statement: In H_+=sum t^(j-delta)d_j(h(t)+t^delta W), all negative t-coefficients are W-independent and the t^0 W-coefficient is C'(alpha)!=0.
+  files:
+  - research/r25-terminal-algebraization/07-terminal-embedding-obstruction.md
+  - research/r25-terminal-algebraization/08-terminal-defect-transport.md
+
+- id: R25_HPLUS_OFFDIAGONAL_CLASS
+  status: AUTHOR-PROOF-NONZERO
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on:
+  - R25_TERMINAL_HPLUS_TRACE
+  - R25_ABHYANKAR_MOH_EPIMORPHISM
+  - R25_TARGET_EQUALIZER
+  - R25_EXPLICIT_DIAGONAL_IDEMPOTENT
+  statement: In the strongest R24 sector, Delta_H+ is nonzero in C_off and H_+ lies in neither C[P,Q] nor C(P,Q).
+  proof: Target membership would imply C[A,B]=C[W], contradicting Abhyankar-Moh for coprime 1<r<s.
+  files:
+  - research/r25-terminal-algebraization/07-terminal-embedding-obstruction.md
+
+- id: R25_QUADRATIC_CUBIC_NODAL_CONDUCTOR
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on: [R25_HPLUS_OFFDIAGONAL_CLASS]
+  statement: For A=W^2, B=W(beta W^2+b), the normalization is C[W], intrinsic conductor is gC[W] with g=beta W^2+b, and C[W]/C[A,B] is one-dimensional.
+  files:
+  - research/r25-terminal-algebraization/07-terminal-embedding-obstruction.md
+
+- id: R25_FULL_CONDUCTOR_FACTOR_TRANSPORT
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on: [R25_QUADRATIC_CUBIC_NODAL_CONDUCTOR]
+  statement: The represented boundary maps with degree one to target normalization; after affine coordinates psi_j(W)=W and h_j(W) is a nonzero scalar multiple of H_i(W)=g(W)K(W).
+  boundary: K records meetings with other nonproper components.
+  files:
+  - research/r25-terminal-algebraization/08-terminal-defect-transport.md
+  - docs/conductor-companion-intersection.md
+
+- id: R25_EQUAL_T_OFFDIAGONAL_ARC
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on: [R25_QUADRATIC_CUBIC_NODAL_CONDUCTOR]
+  statement: In the R24 (2,3) normal form, Delta_P=Delta_Q=0 has a unique off-diagonal formal/analytic arc with equal transverse parameter t through W_1=omega, W_2=-omega.
+  proof_key: The tangent matrix in the two W-corrections has determinant 8 b omega !=0.
+  result: With n=delta-1, W_1=omega-(3a_*/(4omega))t^n+O(t^(n+1)) and W_2=-omega+(3a_*/(4omega))t^n+O(t^(n+1)).
+  files:
+  - research/r25-terminal-algebraization/09-first-weighted-collision-coefficient.md
+
+- id: R25_WEIGHTED_COLLISION_COEFFICIENT
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on:
+  - R25_EQUAL_T_OFFDIAGONAL_ARC
+  - R25_TERMINAL_HPLUS_TRACE
+  statement: Along the equal-t off-diagonal arc, ord_t((beta P+b)Delta_H+)=delta-1 with leading coefficient -beta a_* C'(alpha) omega !=0.
+  result: beta P+b=-(beta a_*/2)t^(delta-1)+O(t^delta), Delta_H+=2C'(alpha)omega+O(t), and (beta P+b)/g(W_1)->1/3.
+  files:
+  - research/r25-terminal-algebraization/09-first-weighted-collision-coefficient.md
+
+- id: R25_SELECTED_COMPONENT_PULLBACK
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on:
+  - R25_QUADRATIC_CUBIC_NODAL_CONDUCTOR
+  statement: For d_i(X,Y)=Y^2-X(beta X+b)^2, the terminal expansion satisfies d_i(P,Q)=-a_* b g(W)t^(delta-1)+O(t^delta).
+  result: The represented source boundary has exact divisorial ramification index e_j=delta-1.
+  cross_check: This agrees with the Jacobian order e_j-1=delta-2.
+  files:
+  - research/r25-terminal-algebraization/10-selected-component-pullback-and-K.md
+  checker: research/r25-terminal-algebraization/check_selected_component_pullback.py
+  exact_regression: 7/7 PASS
+
+- id: R25_ENDPOINT_SCALAR_RESIDUE_SATURATION
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on:
+  - R25_SELECTED_COMPONENT_PULLBACK
+  statement: With n=delta-1, the R24 endpoint identity gives a_* b=kappa/(n alpha); consequently the selected and full target-equation pullbacks have exact first transverse scalar -kappa/(n alpha), and the hypersurface residue pulls back with ramification factor n.
+  result: The first transverse conductor/residue layer is internally compatible and cannot yield a scalar mismatch producer.
+  files:
+  - research/r25-terminal-algebraization/11-endpoint-scalar-and-residue.md
+
+- id: R25_EXACT_K_IDENTIFICATION
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on:
+  - R25_SELECTED_COMPONENT_PULLBACK
+  - R25_FULL_CONDUCTOR_FACTOR_TRANSPORT
+  statement: If d=d_i*d_rest is the fixed reduced nonproper equation and R_i(W)=d_rest(A(W),B(W)), then the raw full companion coefficient is -a_* b g(W)R_i(W); hence K(W) is a nonzero scalar multiple of R_i(W).
+  result: Since (A(omega),B(omega))=(A(-omega),B(-omega))=(omega^2,0), one has K(omega)=K(-omega) after any fixed normalization. There is no one-sided K-zero case.
+  files:
+  - research/r25-terminal-algebraization/10-selected-component-pullback-and-K.md
+
+- id: R25_UNIT_K_FIRST_SCALAR_COMPARISON
+  status: CLOSED-COMPATIBLE
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on:
+  - R25_EXACT_K_IDENTIFICATION
+  - R25_WEIGHTED_COLLISION_COEFFICIENT
+  - R25_ENDPOINT_SCALAR_RESIDUE_SATURATION
+  statement: If K(omega)!=0, the raw companion has the same first t^(delta-1) coefficient on both nodal branches, while (beta P+b)/g(W_k)->1/3 on both. The absolute companion scalar depends on rescaling target component equations.
+  result: No scaling-invariant contradiction exists at this first scalar order; do not repeat this producer.
+  files:
+  - research/r25-terminal-algebraization/10-selected-component-pullback-and-K.md
+  - research/r25-terminal-algebraization/11-endpoint-scalar-and-residue.md
+
+- id: R25_TARGET_ONLY_NODE_MEETING_CONTROL
+  status: REFUTED-TARGET-ONLY
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on:
+  - R25_EXACT_K_IDENTIFICATION
+  statement: Chau-style (2,3) polynomial parametrizations with one common point at infinity, simultaneous two-branch meeting at the selected node, projective Bezout, and the full target conductor degree do not by themselves exclude another component through the node.
+  control: For d_0=Y^2-X(X-1)^2 and d_c=(Y+c(X-1))^2-X(X-1)^2, c!=0,+/-2, both nodal cubics have (2,3) parametrizations and the same infinity point. On D_0 normalization, d_c=c(W^2-1)^2(2W+c).
+  result: I_aff(D_0,D_c)=5, I_infty(D_0,D_c)=4, 5+4=9=3*3, and the full selected conductor has degree 2*delta(D_0)+I_aff=2+5=7. The target-only node-meeting exclusion is therefore false at exactly the proposed scope.
+  boundary: This pair of target curves is not asserted to arise as the nonproper set of a Keller map and is not a JC2 counterexample.
+  files:
+  - research/r25-terminal-algebraization/12-chau-bezout-node-meeting-control.md
+  - research/r25-terminal-algebraization/check_node_meeting_control.py
+  exact_regression: 11/11 PASS in the scoped symbolic replay; no repository-wide gate claimed.
+
+- id: R25_EXTRA_COMPONENT_NODE_MEETING
+  status: OPEN-SAME-MAP
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on:
+  - R25_EXACT_K_IDENTIFICATION
+  - R25_TARGET_ONLY_NODE_MEETING_CONTROL
+  statement: Decide the actual Keller-map consequences of d_rest(omega^2,0)=0. If yes, another nonproper component passes through the nodal target point and necessarily meets both normalization branches of D_i there.
+  strategy: 'Target-only Chau/common-infinity/Bezout/conductor counting is refuted by the exact control. Use the SAME finite locally free normalization of the original map: compute local fiber lengths and companion intersections over the common node for all involved boundary/retained components, retaining e_j=delta-1 and (C18)-(C19), then compare with the rank-mu fiber.'
+
+- id: R25_ISOLATED_NODE_HIGHER_INVARIANT
+  status: OPEN
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on:
+  - R25_EXACT_K_IDENTIFICATION
+  - R25_UNIT_K_FIRST_SCALAR_COMPARISON
+  statement: If d_rest(omega^2,0)!=0, derive a scaling-invariant higher collision/companion jet or global intersection-at-infinity obstruction. Absolute first-order scalar comparison is retired.
+
+- id: R25_GLOBAL_NODE_MEETING_OR_HIGHER_INVARIANT
+  status: OPEN
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on:
+  - R25_EXTRA_COMPONENT_NODE_MEETING
+  - R25_ISOLATED_NODE_HIGHER_INVARIANT
+  statement: Obtain a same-map contradiction or constructive survivor from the sharpened node dichotomy. The meeting branch must now use source-normalization coupling unavailable to arbitrary target-curve controls.
+
+- id: R25_COLLISION_CONDUCTOR_CONSUMER
+  status: OPEN
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on: [R25_GLOBAL_NODE_MEETING_OR_HIGHER_INVARIANT]
+  statement: Convert the resolved node geometry into a same-map incompatibility at infinity or exact constructive collision data.
+  boundary: Generic conductor theory alone is retired.
+
+- id: R25_LEGAL_APPROXIMATE_ROOT_DESCENT
+  status: REFUTED-AT-STRONGEST-R24-SECTOR
+  imported_from: docs/history/proof-graph-r25.yaml
+  review: pending
+  depends_on: [R25_HPLUS_OFFDIAGONAL_CLASS]
+  statement: The branch requiring H_+ in C[P,Q] cannot activate in the strongest R24 sector.
+
+- id: R26_F2_ENDPOINT_NATIVE_DEGREE_CLOSURE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  statement: Literal source degree plus the formal cube-root induction gives deg_inf D36<=19, so after all finite endpoint poles cancel the resulting q36 automatically lies in the complete native depth-36 Q band.
+  result: Infinity degree is no longer an escape from the finite Hermite endpoint problem.
+  files: [research/r26-degree125-frontier/21-f2-s211-cubic-hermite-and-infinity-bound.md]
+  checker: research/r26-degree125-frontier/check_f2_s211_cubic_hermite.py
+
+- id: R26_F2_S211_CUBIC_SYMMETRY_CORE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_ENDPOINT_NATIVE_DEGREE_CLOSURE
+  statement: On S211, with s=w-1 and z=s^3, c=gamma*s^2*(1+z), m211=s^5*(1+z)^2. On the cubic-symmetric source locus D36 has character one and N211=m211*D36 is invariant.
+  result: The degree-11 endpoint congruence reduces to Ntilde(z)=C0 mod z^2(1+z)^2. The double-root pair at z=0 is already fixed; only Ntilde(-1)=C0 and Ntilde'(-1)=0 remain on the simple-root orbit.
+  boundary: Off the symmetric locus the two nontrivial cubic characters remain legitimate obstruction channels. Symmetry alone does not force the two invariant scalars.
+  files: [research/r26-degree125-frontier/22-f2-s211-cubic-symmetry-core.md]
+  checker: research/r26-degree125-frontier/check_f2_s211_cubic_symmetry_core.py
+
+- id: R26_COMMON_PREFIX_ENDPOINT_RESONANCE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  statement: In a standard common-prefix chart w=x*t^d with normalized leading powers c^r,c^s and single-formal-root zero-row absorption, the first nonzero row is d*c*A'+c'*A=K. The only integral repeated-root resonance is (d,e)=(2,2), where a nonzero Laurent residue makes the endpoint impossible.
+  boundary: The theorem applies only after the literal normalization and zero-row absorption hypotheses are proved.
+  files: [research/r26-degree125-frontier/23-universal-endpoint-ode-and-d2-resonance.md]
+  checker: research/r26-degree125-frontier/check_universal_endpoint_ode_d2.py
+
+- id: R26_RNS12_ENDPOINT_CROSSWALK
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_COMMON_PREFIX_ENDPOINT_RESONANCE
+  statement: In the primitive RNS (1,2) chart x=t*z,y=t^-2*z^-1 with delta=2v-u, the exact monomial crosswalk tau=x,w=x^2*y gives leading common root c=w^delta*C(w) and endpoint equation delta*c*A'+(delta-1)c'*A=-K.
+  result: The genuine RNS resonance is e=delta, not e=2. At e=delta a logarithmic residue excludes the cell, but on the maximal R23 face every nonzero root has e<=floor(u/2)<delta. Therefore the tempting packet-23 d=2 shortcut is closed-inapplicable for the standing RNS fallback.
+  files: [research/r26-degree125-frontier/24-rns12-endpoint-crosswalk.md]
+  checker: research/r26-degree125-frontier/check_rns12_endpoint_crosswalk.py
+
+- id: R26_F2_SIMPLE_ROOT_FILTRATION
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_S211_CUBIC_SYMMETRY_CORE
+  statement: At the native simple root w=0, literal support gives ord p_n>=max(0,3-floor(n/5)); the formal cube root satisfies ord h_n>=1-floor(n/5), and for every integer m, ord [t^N]h^m>=m-floor(N/5).
+  result: ord D36>=-2 exactly. At fixed beta_k, direct variation of any p_n with 22<=n<=36 changes D36 only by a regular germ, so none of those fifteen late P bands can directly tune the endpoint double/simple pole pair. Their only remaining indirect channels are beta_6 and beta_7, fixed at resonance depths 30 and 35; beta_5 contributes nothing to D36.
+  boundary: This does not prove beta_6,beta_7 are fixed independently of late P data. They must be eliminated using the actual depth-30/depth-35 polynomiality equations.
+  files: [research/r26-degree125-frontier/25-f2-simple-root-filtration-and-late-band-reduction.md]
+  checker: research/r26-degree125-frontier/check_f2_simple_root_filtration.py
+
+- id: R26_F2_S211_SIMPLE_ORBIT_RESONANCE_ELIMINATION
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_S211_CUBIC_SYMMETRY_CORE
+  - R26_F2_SIMPLE_ROOT_FILTRATION
+  - R26_F2_ENDPOINT_QJET_ELIMINATION
+  statement: Compute the two remaining invariant S211 simple-orbit scalars at w=0 after eliminating beta_6 and beta_7 with the depth-30 and depth-35 polynomiality equations.
+  strategy:
+  - Work at w=0; cubic symmetry represents the full C=0 orbit.
+  - Use beta_6*[t^6]h^-1 and beta_7*[t^1]h^-2 as the only late resonance channels.
+  - Eliminate beta_6 from q30 regularity and beta_7 from q35 regularity before forming the endpoint principal part.
+  - Use the simple-root filtration to discard direct p22..p36 principal-part dependence at fixed resonance constants.
+  - Compare the resulting pair exactly with Ntilde(-1)=C0 and Ntilde'(-1)=0.
+  success_condition: A nonzero residual excludes the cubic-symmetric S211 core. An identity proves this endpoint-Hermite producer structurally compatible on the core and forces a pivot to the symmetry-breaking remainder or S22/global constraints.
+
+- id: R26_F2_S211_SYMMETRY_BREAKING_REMAINDER
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_S211_CUBIC_SYMMETRY_CORE
+  statement: Off the cubic-symmetric locus construct N211=m211*D36, test denominator clearance, and project to the two nontrivial exponent classes modulo three.
+  success_condition: Any nonzero nontrivial-character remainder excludes that symmetry-breaking cell.
+
+- id: R26_F2_S22_GLOBAL_REMAINDER
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  statement: In the golden quotient a^2-3ab+b^2=0 construct m22*D36 and compare with the prescribed affine Hermite remainder at both double roots simultaneously.
+
+- id: R26_F2_ENDPOINT_RATIO_IDENTITY
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  statement: The first nonzero Keller information is E36=-kappa. With L=log(q^3/p^5), the full toric numerator is a scalar ratio-defect identity; zero-row first defects occur only at multiples of five.
+  files: [research/r26-degree125-frontier/15-f2-endpoint-ratio-defect.md]
+  checker: research/r26-degree125-frontier/check_f2_endpoint_ratio_defect.py
+
+- id: R26_F2_DOUBLE_ROOT_ENDPOINT_DEFLATION
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_ENDPOINT_RATIO_IDENTITY]
+  statement: At every root of the double-root divisor d, p0,p1,p2 and q0,...,q4 together with their first w-derivatives vanish. The endpoint deflates from weights (15,25), depth 36 to weights (12,20), depth 28 modulo d.
+  result: Ebar_k=0 mod d for k!=28 and Ebar_28=-kappa mod d.
+  boundary: Rootwise/quotient endpoint identity only; not a new Keller pair.
+  files: [research/r26-degree125-frontier/16-f2-endpoint-double-root-deflation.md]
+
+- id: R26_F2_DEFLATED_COMMON_POWER_JET
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_DOUBLE_ROOT_ENDPOINT_DEFLATION]
+  statement: The deflated leading Hermite jet is again a (3,5) common-power pair. At a non-contact double root chi=w*h/(3*lambda_P) is a unit and D28(ell)=4*chi*ell'+28*chi'*ell.
+  result: The homogeneous operator alone has no non-contact local pole obstruction; divided lower-row Hermite forcing must be retained.
+  boundary: Contact roots h(alpha)=0 require raw Hermite coordinates.
+  files: [research/r26-degree125-frontier/17-f2-deflated-leading-jet.md]
+
+- id: R26_F2_ENDPOINT_QJET_ELIMINATION
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_DOUBLE_ROOT_ENDPOINT_DEFLATION]
+  statement: At a double root, for every 5<=j<=33 the value and derivative of q_j entering E36 are fixed by the s^5,s^6 Hermite coefficients of the earlier zero row E_j. At the sole resonance j=25 the value is free but its coefficient in E36 is exactly zero; q_25' is fixed.
+  result: No late Q-side value/one-jet is a free endpoint pivot.
+  boundary: The determined Q jets still depend on P-side and lower-row data; one scalar compatibility remains.
+  files: [research/r26-degree125-frontier/18-f2-endpoint-qjet-elimination.md]
+  checker: research/r26-degree125-frontier/check_f2_endpoint_qjet_elimination.py
+
+- id: R26_F2_GLOBAL_DEPENDENT_NORMAL_FORM
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_ENDPOINT_RATIO_IDENTITY]
+  statement: Let h=(p/lambda_P)^(1/3) in C(w)[[t]]. Every zero row through depth 35 is absorbed by q_dep=sum_{k=0}^7 beta_k*t^(5k)*h^(5-k), with beta_k constants. Thus q-q_dep=t^36*rho+O(t^37).
+  result: Setting A=c^2*rho and K=kappa/(3*lambda_P) reduces the entire nonzero endpoint to 5*c*A'+c'*A=K.
+  boundary: Rational formal-normal-form theorem; not a legal original-plane coordinate change.
+  checker: research/r26-degree125-frontier/check_f2_endpoint_dependent_normal_form.py
+  files: [research/r26-degree125-frontier/18-f2-endpoint-dependent-normal-form.md]
+
+- id: R26_F2_ENDPOINT_ROOT_PASSPORTS
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_GLOBAL_DEPENDENT_NORMAL_FORM]
+  statement: Rational solvability of 5*c*A'+c'*A=K forces explicit root positions for the only two surviving quartic root partitions.
+  result:
+    S22: a^2-3*a*b+b^2=0, equivalently (a+b)^2=5*a*b.
+    S211: b+d=3*a and b*d=3*a^2.
+  converse:
+    S22: A1=-K/(3*gamma*a^2*b), A2=-K/(3*gamma*a*b^2) gives a rational solution.
+    S211: A1=-K/(3*gamma*a^3) gives a rational solution.
+  boundary: Both passports survive the scalar endpoint equation; finite reduction, not F2 exclusion.
+  checker: research/r26-degree125-frontier/check_f2_endpoint_dependent_normal_form.py
+  files: [research/r26-degree125-frontier/18-f2-endpoint-dependent-normal-form.md]
+
+- id: R26_F2_ENDPOINT_POLE_MATCHING
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_ENDPOINT_ROOT_PASSPORTS]
+  statement: With D36=[t^36]q_dep and actual polynomial q36, one has PP_alpha(D36)=-PP_alpha(A/c^2) at every finite root of c.
+  result:
+    simple_root: D36=-K/c1^3*s^-2+7*K*c2/(3*c1^4)*s^-1+O(1).
+    double_root: D36=K/(3*C2^3)*s^-5-K*C3/(3*C2^4)*s^-4+O(s^-3).
+    S211_double: C2=gamma*a^3 and C3=0, so the s^-4 coefficient must vanish exactly.
+  boundary: This prescribes the endpoint principal part but does not yet prove that the literal native bands fail to realize it.
+  checker: research/r26-degree125-frontier/check_f2_endpoint_pole_matching.py
+  files: [research/r26-degree125-frontier/19-f2-endpoint-pole-matching.md]
+
+- id: R26_F2_ENDPOINT_GLOBAL_HERMITE_CONGRUENCE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_ENDPOINT_POLE_MATCHING]
+  statement: Writing Delta for the product of distinct double-root factors and A=B/Delta, polynomiality of q36 is equivalent to Delta*c^2*D36+B lying in Delta*c^2*C[w]. Thus all local endpoint principal parts form one global Hermite congruence.
+  result:
+    S211: after scaling a=1 and q=w^2-3w+3, m211=w^2*(w-1)^5*q^2 has degree 11 and rem(m211*D36,m211)=K/(3*gamma^3), once m211*D36 is polynomial.
+    S211_double: the exact negative principal part is K/(3*gamma^3)*(w-1)^-5-2*K/(3*gamma^3)*(w-1)^-2; the orders -4,-3,-1 vanish.
+    S22: m22=w^2*(w-a)^5*(w-b)^5 has degree 12 and its D36 remainder is the prescribed affine polynomial K*((a+b)w-3ab)/(3*gamma^3*a^2*b^2) modulo a^2-3ab+b^2.
+  boundary: This is a compression of the required endpoint matching, not yet a proof that the literal D36 misses either target.
+  checker: research/r26-degree125-frontier/check_f2_passport_hermite_congruence.py
+  files: [research/r26-degree125-frontier/20-f2-passport-hermite-congruence.md]
+
+- id: R26_F2_ENDPOINT_PASSPORT_POLE_MATCHING
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_ENDPOINT_POLE_MATCHING
+  - R26_F2_ENDPOINT_QJET_ELIMINATION
+  - R26_F2_DEFLATED_COMMON_POWER_JET
+  statement: Compute the required principal parts of [t^36]q_dep from the literal a=1 zero-row/native data on each exact root passport and compare them with the endpoint ODE prescription.
+  strategy:
+  - This local formulation is retained as a cross-check; the global Hermite-remainder nodes below are now the preferred implementation.
+  success_condition: Exclude a passport by a principal-part mismatch, or reconstruct a literal polynomial endpoint-compatible survivor and move to the next global consumer.
+
+- id: R26_F2_S211_GLOBAL_REMAINDER
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_ENDPOINT_GLOBAL_HERMITE_CONGRUENCE
+  - R26_F2_ENDPOINT_QJET_ELIMINATION
+  - R26_F2_DEFLATED_COMMON_POWER_JET
+  statement: On S211, compute D36 from the literal a=1 zero-row/native data, simplify m211*D36 exactly, and test whether it is polynomial with remainder K/(3*gamma^3) modulo m211.
+  strategy:
+  - Keep q=w^2-3w+3 factored; no individual algebraic simple roots are needed.
+  - First test denominator clearance of m211*D36. Any surviving denominator excludes S211.
+  - If polynomial, compute the degree-<11 remainder. Every nonconstant coefficient must vanish and the constant must equal K/(3*gamma^3).
+  - Use the Q-jet elimination formulas for resonance bands instead of treating q_j values as free pivots.
+  - Preserve contact/non-contact separation when substituting the a=1 source lifts.
+  success_condition: Exact mismatch excludes S211; exact match must be reconstructed in literal native bands.
+
+- id: R26_F2_CONTACT_DEFLATED_ENDPOINT
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_DOUBLE_ROOT_ENDPOINT_DEFLATION]
+  statement: At h(alpha)=0 the shifted logarithmic chart degenerates. Carry raw pbar,qbar Hermite jets and divided zero rows directly into Ebar28(alpha)=-kappa.
+  boundary: No division by h or chi is legal here.
+
+- id: R26_F2_A1_Q13_NONCONTACT_P10_LIFT
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_FULL_E_LIFT]
+  statement: Let F10=243*lambda_P^4*P10+w*h*z1 and F10=sigma*K10. At every non-contact double root alpha, the q^-4 coefficient of Q13 is a nonzero unit times K10(alpha)^2.
+  result: K10 vanishes on every root of b=d/gcd(d,h), hence b|K10 and sigma*b divides F10.
+  boundary: The coefficient vanishes at h-contact roots; no extra contact multiplicity is inferred.
+  checker: research/r26-degree125-frontier/check_f2_a1_q13_zeroz_lift.py
+  files: [research/r26-degree125-frontier/11-f2-a1-q13-zeroz-lift.md]
+
+- id: R26_F2_A1_Q13_NONCONTACT_CUSP
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_Q13_NONCONTACT_P10_LIFT]
+  statement: After the P10 lift, the final non-contact Q13 pole is a nonzero unit times Y^2+C^3.
+  result: Q13 imposes the local cusp Y^2+C^3=0. For C!=0, P9 is a simple Hermite pivot; C=Y=0 is a singular compatible cell.
+  boundary: The cusp is not a contradiction over C.
+  checker: research/r26-degree125-frontier/check_f2_a1_q13_zeroz_lift.py
+  files: [research/r26-degree125-frontier/11-f2-a1-q13-zeroz-lift.md]
+
+- id: R26_F2_A1_Q12_AFTER_Q13_LIFT
+  status: AUTHOR-PROOF-CLOSED-COMPATIBLE
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_A1_Q13_NONCONTACT_P10_LIFT
+  - R26_F2_A1_Q13_NONCONTACT_CUSP
+  statement: The complete Q12 packet after the Q13 lift has a P8 Hermite pivot on nonsingular cusp cells, forces C'=Y'=0 on singular cusp cells, and admits exact contact zero-z controls.
+  result: Q12 does not close a=1. An exact original-polynomial common-power control P=H^3,Q=H^5 survives every zero row with J=0.
+  boundary: This control forbids treating further zero-row descent as a universal Keller discriminator unless genuinely nonzero endpoint information is added.
+  checker: research/r26-degree125-frontier/check_f2_a1_q12_after_q13.py
+  files: [research/r26-degree125-frontier/12-f2-a1-q12-after-q13.md]
+
+- id: R26_F2_DEGAPOS_Q16_SURVIVORS
+  status: AUTHOR-PROOF-CLOSED-COMPATIBLE
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  statement: 'Every remaining deg-a>0 Q16 class has an exact native row-system survivor: S22 deg a=2, S22 deg a=1, and S211 deg a=1.'
+  result: Q16 alone is not a closer for any deg-a>0 class.
+  boundary: These witnesses are row-system controls, not Keller maps.
+  files: [research/r26-degree125-frontier/13-f2-degapos-q16-survivors.md]
+
+- id: R26_F2_DEGAPOS_Q15_POLE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_DEGAPOS_Q16_SURVIVORS]
+  statement: At every U-simple double root, the literal Q15 row has a unique q^-5 pole whose coefficient reduces, using the Q17 quadratic t^2-3t+3=0, to a unit times 6-5t.
+  result: resultant(t^2-3t+3,6-5t)=21, so the pole cannot vanish. Every deg-a>0 class is impossible and only a=1 survives in F2.
+  boundary: Fixed-degree F2 reduction remains conditional on the imported literature interface; this is not unrestricted JC2.
+  checker: research/r26-degree125-frontier/check_f2_degapos_q15_pole.py
+  files: [research/r26-degree125-frontier/14-f2-degapos-q15-pole.md]
+
+- id: R26_F2_ENDPOINT_AFFINE_CONSTANT
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_ENDPOINT_RATIO_IDENTITY]
+  statement: Native w-support implies E36(0)=-p10'(0)q26(0)+p16(0)q20'(0)=-J(P,Q)(0,0)=-kappa.
+  result: The endpoint constant at w=0 is only the affine Jacobian determinant and carries no high-edge information.
+  boundary: Evaluating E36 only at w=0 is therefore a tautological endpoint attack.
+  checker: research/r26-degree125-frontier/check_f2_endpoint_ratio_defect.py
+  files: [research/r26-degree125-frontier/15-f2-endpoint-ratio-defect.md]
+
+- id: R26_F2_A1_ENDPOINT_REDUCED_ROW
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_ENDPOINT_RATIO_IDENTITY, R26_F2_ENDPOINT_AFFINE_CONSTANT]
+  statement: Form Ehat36=(E36+kappa)/w. For a Keller pair Ehat36=0 and deg_w(Ehat36)<=32. Eliminate the already-known ratio resonances through depths 5,10,...,35 before testing this row.
+  strategy:
+  - Work in the scalar ratio-defect variable rather than restarting the two-series recurrence.
+  - Remove the affine constant before any local endpoint test.
+  - Keep all resonance constants and late native bands until their actual endpoint coefficients are visible.
+  success_condition: Obtain a noninterpolable endpoint residue/divisor, or reconstruct an exact endpoint-compatible survivor and record the obstruction.
+
+- id: R26_F2_A1_ENDPOINT_MOD_R
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_ENDPOINT_REDUCED_ROW]
+  statement: Reduce the fully-quotiented Ehat36 modulo r, then modulo d and tau if needed. The roots of r are nonzero, so the affine-origin tautology cannot absorb this residue.
+  strategy:
+  - Determine whether late native bands span every residue class modulo r.
+  - If they do, mark the endpoint local-residue mechanism closed-compatible rather than descending further zero rows.
+  - If they do not, lift the surviving residue to an original-ring global divisor or degree contradiction.
+
+- id: R26_F2_A1_Q12_NORMAL_FORM
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_A1_Q13_NONCONTACT_P10_LIFT
+  - R26_F2_A1_Q13_NONCONTACT_CUSP
+  statement: At a non-contact double root, after unit-normalizing q=d and tau=w=lambda_P=lambda_Q=1, put C=z-h*rh+3u^2, Y=3^7*P9-3h*theta+3u(C-u^2), F=Y^2+C^3. The complete negative Q12 part is -5/3^17*(h*F/q^4+H12/q^2), with H12=3*C^2*(2*rh*u+theta)+2*Y*(C*rh+3*rh*u^2+3*theta*u-3^8*P8).
+  result: On C!=0 the P8 coefficient -2*3^8*Y is a unit. On the singular cusp C=Y=0, Q12 forces C'=Y'=0 and then has no further negative Laurent condition.
+  boundary: The singular cell is sharpened, not excluded.
+  checker: research/r26-degree125-frontier/check_f2_a1_q12_after_q13.py
+  files: [research/r26-degree125-frontier/12-f2-a1-q12-after-q13.md]
+
+- id: R26_F2_A1_Q12_CONTACT_CONTROL
+  status: EXACT-CONTROL
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  import_note: dangling dependency R26_F2_A1_Q13_CONTACT_ZERO resolved to R26_F2_A1_Q13_CONTACT_POLE during the R27 consolidation; the old id is defined in no graph.
+  depends_on: [R26_F2_A1_Q13_CONTACT_POLE]
+  statement: In the normalized contact completed local ring, h=q*H,u=R=z1=0,F10=q*K,P9=H*K/729,P8=P7=0 gives no negative Laurent coefficient in either Q13 or Q12.
+  result: Q12 cannot universally eliminate the contact zero-z cells.
+  checker: research/r26-degree125-frontier/check_f2_a1_q12_after_q13.py
+  files: [research/r26-degree125-frontier/12-f2-a1-q12-after-q13.md]
+
+- id: R26_F2_A1_ZERO_ROW_COMMON_POWER_CONTROL
+  status: EXACT-CONTROL
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  statement: With w=xy^5, r=(w-1)^2(w-2)^2, H=x*r(w)+x*y/3, P=H^3,Q=H^5, one has deg(P,Q)=(75,125), J(P,Q)=0, and in the toric chart B=A^(5/3); every zero Keller row is polynomial while the a=1 Q13/Q12 invariants vanish.
+  result: A universal a=1 contradiction using only pre-endpoint zero-row/common-power information is refuted unless it visibly uses additional nonzero-Keller data.
+  boundary: This is a Jacobian-zero hostile control, not a Keller counterexample.
+  checker: research/r26-degree125-frontier/check_f2_a1_q12_after_q13.py
+  files: [research/r26-degree125-frontier/12-f2-a1-q12-after-q13.md]
+
+- id: R26_F2_A1_Q12_CLOSURE
+  status: CLOSED-COMPATIBLE
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_A1_Q12_NORMAL_FORM
+  - R26_F2_A1_Q12_CONTACT_CONTROL
+  - R26_F2_A1_ZERO_ROW_COMMON_POWER_CONTROL
+  result: The mechanical a=1 staircase stops at Q12. Nonsingular cells have a P8 Hermite pivot; singular cells lift C,Y by one order; contact cells and the global common-power control survive.
+  boundary: This closes Q12 as the a=1 producer, not Family F2 or JC2.
+
+- id: R26_F2_Q16_SIMPLE_ROOT_CUBE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_Q16_DEGAPOS]
+  statement: At a simple root normalize r=e,U=e*u,W=e*z,h=h0 and use the Q17 value X=h0*z+O(e). The last Q16 coefficient is (z-3*h0*u)^3.
+  result: tau divides Z-3Y.
+  checker: research/r26-degree125-frontier/check_f2_degapos_q16_survivors.py
+  files: [research/r26-degree125-frontier/13-f2-degapos-q16-survivors.md]
+
+- id: R26_F2_Q16_FULLU_DOUBLE_CUSP
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_Q16_DEGAPOS]
+  statement: At a full-U-order double root normalize r=e^2,U=e^2*u,W=e^2*z,h=h0,X=h0*z+delta*e+... . The first remaining Q16 coefficient is (z-3*h0*u)^3+9*h0*delta^2. The next is 18*delta/w0*(-3*h0*u^2*w0-243*P10+u*w0*z).
+  result: The discriminant-zero full-U double-root cell is a soluble local cusp over C; off delta=0 it has a P10 pivot.
+  boundary: At h0=0 the cusp forces z=0; singular delta=0 subcells are not declared generically solved.
+  checker: research/r26-degree125-frontier/check_f2_degapos_q16_survivors.py
+  files: [research/r26-degree125-frontier/13-f2-degapos-q16-survivors.md]
+
+- id: R26_F2_Q16_DEGAPOS_EXACT_SURVIVORS
+  status: EXACT-CONTROL
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_Q16_SIMPLE_ROOT_CUBE
+  - R26_F2_Q16_FULLU_DOUBLE_CUSP
+  statement: Explicit polynomial-band representatives satisfy r|Q8(X), r^4|w*N16 and the literal degree bounds in each remaining class S22 deg(a)=2, S22 deg(a)=1, and S211 deg(a)=1.
+  result: Every deg(a)>0 combinatorial class has an exact native Q17/Q16 survivor; Q16 is not a class-elimination producer.
+  boundary: These are row-system controls, not exact Keller maps and not extensions through all later rows.
+  checker: research/r26-degree125-frontier/check_f2_degapos_q16_survivors.py
+  files: [research/r26-degree125-frontier/13-f2-degapos-q16-survivors.md]
+
+- id: R26_F2_Q16_COMPLETE
+  status: CLOSED-COMPATIBLE
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on:
+  - R26_F2_A1_Q16_NATIVE_CLOSURE
+  - R26_F2_Q16_DEGAPOS_EXACT_SURVIVORS
+  result: 'The complete Q16 class table is closure-compatible: a=1 was already compatible, and each deg(a)>0 class has an exact native survivor.'
+  retained_data:
+  - a divides (2Z-3Y) on U-simple double roots.
+  - tau divides (Z-3Y) on simple roots.
+  - Full-U double roots obey (Z-3Y)^3+9h*delta^2=0.
+
+- id: R26_F2_Q15_DEGAPOS
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_Q16_COMPLETE, R26_F2_DEPTH10_SHEAR_GAUGE]
+  statement: Carry the complete deg(a)>0 Q16 factors into the depth-ten Q15 numerator, with the target-shear gauge removed, and decide whether Q15 forces a new global divisor or again supplies only native pivots.
+  strategy:
+  - Keep a|(2Z-3Y) and tau|(Z-3Y) simultaneously.
+  - Separate U-simple double roots, full-U double roots, and simple roots before division.
+  - On the full-U cell retain the cusp singular stratum delta=0.
+  - Reconstruct any exact survivor in the literal bands rather than treating local solvability as a Keller map.
+  success_condition: Exclude every deg(a)>0 class by a uniform divisor/degree contradiction, or produce exact post-Q15 survivors and pivot to nonzero endpoint information.
+
+- id: R26_F2_ENDPOINT_UNIFORMITY
+  status: OPEN-STRATEGIC
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_ZERO_ROW_COMMON_POWER_CONTROL]
+  statement: If Q15 on deg(a)>0 is again closure-compatible, stop the pre-endpoint zero-row staircase. Any universal closer must then visibly use E_36=-kappa or another instance-varying invariant that separates Keller pairs from simultaneous-polynomial common powers.
+
+- id: R26_GGHV_PROP43_REFINEMENT
+  status: QUOTED-CHECKED
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  statement: Published GGHV work reduces the surviving sub-125 degree-(72,108) row to two explicit Laurent/Newton configurations.
+  boundary: Imported reduction; correctness and exhaustiveness remain dependencies.
+
+- id: R26_72108_EXTERNAL_EXCLUSION
+  status: EXTERNAL-EXACT-INDEPENDENTLY-AUDITED-CONDITIONAL
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_GGHV_PROP43_REFINEMENT]
+  statement: Public 2026 exact-certificate projects exclude both transcribed GGHV systems with independent replay/adjudication.
+  result: Conditional on GGHV exhaustiveness, (72,108) and its reversal are excluded.
+
+- id: R26_MAX125_F2_FRONTIER
+  status: CONDITIONAL-LITERATURE-FRONTIER
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_72108_EXTERNAL_EXCLUSION]
+  statement: The first fixed-degree frontier is conditionally Family F2 with (deg P,deg Q)=(75,125), ratio (3,5), A0=(5,20), A0'=(1,0), A1=(7/5,2).
+  boundary: Fixed-degree reduction only; not unrestricted JC2.
+
+- id: R26_F2_TORIC_RECURRENCE_CROSSWALK
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_MAX125_F2_FRONTIER]
+  statement: In w=xy^5,t=y,p=t^15P,q=t^25Q with c=w*r, E_k=sum[(i-15)p_i q_j'+(25-j)p_i' q_j], zero below k=36 with E_36=-kappa. Rows 1..4 give K1--K4; depth five has genuine quotient freedom modulo span(r^4).
+  checker: research/r26-degree125-frontier/check_f2_first_resonance_crosswalk.py
+
+- id: R26_F2_CHAIN_DOUBLE_ROOT
+  status: AUTHOR-PROOF-CONSUMING-LITERATURE
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_MAX125_F2_FRONTIER]
+  statement: GGHV Theorem 2.20 item (8) gives m_lambda=6,k0=3 for the F2 step, so the selected nonzero quartic root has multiplicity exactly two.
+  result: r has root partition [2,2] or [2,1,1].
+
+- id: R26_F2_ROBUST_REDUCTION
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_TORIC_RECURRENCE_CROSSWALK, R26_F2_CHAIN_DOUBLE_ROOT]
+  statement: Actual K5/K7 kills the tuned double-root channel; corrected K6/Q19 kills the deep channel. Every double root is robust.
+  result: P14=r^2*h, P13=r*s with deg h<=3,deg s<=7.
+  checker:
+  - research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
+  - research/r26-degree125-frontier/check_f2_k6_robust_normal_form.py
+
+- id: R26_F2_ROBUST_CUSP
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_ROBUST_REDUCTION]
+  statement: For U=3*lambda_P*s-h^2, V=27*lambda_P^2*P12-h^3, W=V-3hU, corrected Q19/Q18 residues force sigma=rad(r) to divide U and W.
+  checker: research/r26-degree125-frontier/check_f2_k6_robust_normal_form.py
+
+- id: R26_F2_SECOND_Q18_HERMITE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_ROBUST_CUSP]
+  statement: With r=d^2*tau and sigma=d*tau, the second Q18 layer yields the exact double-root Hermite divisibility recorded in note 04.
+  result: Away from h-contact roots U,W lift to full double-root order; at h-contact roots an explicit P11 Hermite alternative remains.
+  checker: research/r26-degree125-frontier/check_f2_second_q18_hermite.py
+
+- id: R26_F2_GLOBAL_Q16_LIFT
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_SECOND_Q18_HERMITE]
+  statement: The raw Q16 leading polynomial has unique W^3 lowest term if an h-contact double root has ord W=1; hence that escape is impossible. Globally r|W, r|hU, and r|U^2.
+  result: Define A=U^2/r, Y=hU/r, Z=W/r with hA=UY.
+  checker: research/r26-degree125-frontier/check_f2_q17_q16_hermite.py
+  files: [research/r26-degree125-frontier/05-f2-q17-q16-hermite-collapse.md]
+
+- id: R26_F2_Q17_ARTIN_QUADRATIC
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_GLOBAL_Q16_LIFT]
+  statement: With X=81*lambda_P^3*P11, Q17 reduces modulo r to X^2-(3A+2hZ)X+L8=0, with discriminant Delta=-3A^2+12UY^2-12UYZ+4UZ^2.
+  result: The quadratic is locally soluble in the abstract Artin quotient; Q17 alone is not a contradiction or native-support theorem.
+  checker: research/r26-degree125-frontier/check_f2_q17_q16_hermite.py
+
+- id: R26_F2_U_SIMPLE_Q16
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_Q17_ARTIN_QUADRATIC]
+  statement: At a double root with ord U=1, Q17 gives t^2-3t+3=0 and Q16 forces 3Y=2Z. For a=d/gcd(d,u), U=sigma*u, one has a|h and a|(3Y-2Z).
+  result: Finite classes are S22 deg a=0,1,2 and S211 deg a=0,1.
+  checker: research/r26-degree125-frontier/check_f2_q17_q16_hermite.py
+
+- id: R26_F2_U_SIMPLE_P10_PIVOT
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_U_SIMPLE_Q16]
+  statement: For C=X-hZ-(3/2)A, 4C^2-Delta=4Q8. At U-simple double roots Delta=-3A^2 is a unit, so the final Q16 equation determines P10 uniquely.
+  boundary: Local solvability does not prove global native interpolation.
+  checker: research/r26-degree125-frontier/check_f2_q17_q16_hermite.py
+
+- id: R26_F2_A1_Q16_NATIVE_CLOSURE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_Q17_ARTIN_QUADRATIC, R26_F2_U_SIMPLE_P10_PIVOT]
+  statement: In a=1, write U=r*u,W=r*v,E=h*v-81*lambda_P^3*P11,R=3*h*u-v and E=d*tau*z. The final Q16 condition is d^2*tau|Phi with Phi=9*h*tau*z^2-R^3+d*tau*z*(4374*lambda_P^4*P10/w+18*u*R).
+  result: Q16 gives tau|R and the double-root cusp R^3=9*h*tau*z^2. Literal P11 and P10 support realizes the required finite interpolation.
+  boundary: CLOSED-COMPATIBLE at Q16; witnesses are not Keller maps.
+  checker: research/r26-degree125-frontier/check_f2_a1_q16_q15.py
+  files: [research/r26-degree125-frontier/08-f2-a1-q16-q15-first-residue.md]
+
+- id: R26_F2_DEPTH10_SHEAR_GAUGE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_Q16_NATIVE_CLOSURE]
+  statement: The new depth-ten homogeneous kernel span((w*r)^3) contributes delta Q15=xi*lambda_Q*r^3, exactly the target shear Q->Q+(xi*lambda_Q/lambda_P)P.
+  result: The depth-ten resonance is a legal gauge direction and cannot cancel a Q15 pole/root residue.
+  checker: research/r26-degree125-frontier/check_f2_a1_q16_q15.py
+
+- id: R26_F2_A1_Q15_FIRST_RESIDUE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_Q16_NATIVE_CLOSURE, R26_F2_DEPTH10_SHEAR_GAUGE]
+  statement: After imposing the Q16 quotient Phi=d^2*tau*phi, Q15 requires d^3*tau|H and the first double-root residue forces R=0 on every root of d.
+  result: sigma=rad(r) divides R=3*h*u-v; write R=d*tau*rho.
+  checker: research/r26-degree125-frontier/check_f2_a1_q16_q15.py
+  files: [research/r26-degree125-frontier/08-f2-a1-q16-q15-first-residue.md]
+
+- id: R26_F2_A1_Q15_HERMITE_COUPLING_REPAIR
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_Q15_FIRST_RESIDUE]
+  statement: If H=d*g1+d^2*g2+..., actual d^3 divisibility imposes g1(alpha)=0 and g1'(alpha)+d'(alpha)g2(alpha)=0. The formal d^1,d^2 coefficients are not independently zero.
+  checker: research/r26-degree125-frontier/check_f2_a1_q15_second_hermite.py
+
+- id: R26_F2_A1_Q15_SECOND_HERMITE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_Q15_HERMITE_COUPLING_REPAIR]
+  statement: At a double root with z=0, the first local coefficient is a perfect square fixing P10; after that value is imposed, the complete second Hermite coefficient is 5*alpha^2*d'(alpha)^2*h(alpha)*rho(alpha)^3*tau(alpha)^2.
+  result: For b=d/gcd(d,h), b divides rho, hence d*b*tau divides R. At a simple root of tau, Q15 gives P10=-h*w*z/(243*d*lambda_P^4).
+  checker: research/r26-degree125-frontier/check_f2_a1_q15_second_hermite.py
+
+- id: R26_F2_A1_Q15_CONTACT_NONZERO
+  status: CLOSED-BY-Q13
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_Q15_SECOND_HERMITE]
+  statement: Q15 left a contact/nonzero-z cell with h'(alpha)^2=4*d'(alpha)^2*tau(alpha)*u(alpha) and pointwise P10,P9 pivots.
+  result: R26_F2_A1_Q13_CONTACT_POLE eliminates this cell before any interpolation issue can matter.
+
+- id: R26_F2_A1_Q13_CONTACT_POLE
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_Q15_SECOND_HERMITE, R26_F2_A1_Q15_CONTACT_NONZERO]
+  statement: At an h-contact double root with z(alpha)!=0, the depth-twelve coefficient has local pole bounds ord a1>=-1, ord a2>=-2, ord a3>=-3, ord a4=-5, ord ai>=-6 for 5<=i<=12. The unique pole-weight-15 monomial in [T^12]A^(5/3) is a4^3 with coefficient -5/81; resonance terms are less singular.
+  result: Q13 has unique coefficient 5*lambda_Q*alpha^2*z(alpha)^3/(81^4*lambda_P^12*d'(alpha)^5*tau(alpha)) at q^-5, hence contact/nonzero-z double roots are impossible.
+  checker: research/r26-degree125-frontier/check_f2_a1_q13_contact_nonzero.py
+  files: [research/r26-degree125-frontier/10-f2-a1-q13-contact-nonzero.md]
+
+- id: R26_F2_A1_FULL_E_LIFT
+  status: AUTHOR-PROOF
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_Q15_SECOND_HERMITE, R26_F2_A1_Q13_CONTACT_POLE]
+  statement: Q15 already forces z=0 at every non-contact double root; Q13 forces z=0 at every contact double root. Therefore d|z and, since E=d*tau*z, r=d^2*tau divides E.
+  result: Write z=d*z1 and E=r*z1. The rootwise Q15 P10 values globalize to sigma|(243*lambda_P^4*P10+w*h*z1).
+  checker: research/r26-degree125-frontier/check_f2_a1_q13_contact_nonzero.py
+  files: [research/r26-degree125-frontier/10-f2-a1-q13-contact-nonzero.md]
+
+- id: R26_F2_A1_Q13_ZERO_Z_RESIDUAL
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_A1_FULL_E_LIFT]
+  statement: Substitute z=d*z1, E=r*z1 and rho=b*rho1 into the complete Q13 numerator and decide the remaining zero-z double-root cells globally.
+  strategy:
+  - Eliminate P10 modulo sigma using sigma|(243*lambda_P^4*P10+w*h*z1).
+  - Assemble contact and non-contact zero-z roots simultaneously.
+  - Determine whether P9 and later literal source bands yield genuine global Artin interpolation or force another divisor.
+  - Reconstruct every exact survivor before descending to Q12/Q11.
+  first_unsupported_implication: The full lift r|E does not yet force a Q13 contradiction or a further universal divisor.
+
+- id: R26_F2_Q16_DEGAPOS
+  status: OPEN
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  depends_on: [R26_F2_U_SIMPLE_P10_PIVOT]
+  statement: For deg a>0, combine the U-simple unit-pivot P10 values with the remaining discriminant-zero simple/full-U-order cells and test native interpolation globally.
+
+- id: R26_RS23_G42_PACKET
+  status: FALLBACK
+  imported_from: docs/history/proof-graph-r26.yaml
+  execution: DEMOTED-BOUNDED-LANE
+  review: pending
+  statement: Standing (2,3) fallback is g=42; narrow packet (u,v,e)=(10,32,53), 106<=mu<=116, with unique mu=116 infinity packet (116,1,117,118).
+
+- id: R27_TRACE_RESIDUE_BRIDGE
+  status: OPEN
+  lane: R27-A
+  owner: controller
+  depends_on: [R17_RESIDUE_METHOD_BOUNDARY, R19_NONPROPER_PRIMARY, RNS_RECTANGULAR_RESIDUAL]
+  statement: 'For f in C[x,y] and generic c, on the compactified normalized fibre P=c, Tr(f)(c,d) = -sum_(gamma: Q->inf) Res_gamma(f dQ/(Q-d)) - sum_(gamma: Q->b_gamma(c)) Res_gamma(f dQ/(Q-d)).'
+  strategy: 'Step 1: prove the identity and write check_trace_residue_bridge.py with an independent oracle (direct fibre solve versus branch residues) on the three controls of idea K1: P=x+y^n,Q=y; the non-Keller P=xy,Q=x; the common-power P=H^3,Q=H^5. Step 2: for the RNS survivor compute the principal-part sum from the R17/R20 escaping-branch data at a multiple face root and compare the algebraic dependence of the escape values b_gamma(c) on c with Chau''s (m r, m s) parametrization of A_f components.'
+  success_condition: An inequality between principal-part coefficients and free branch coefficients, or a mismatch of degrees in c.
+  kill_condition: The principal parts are determined by the same face data as the R17 residues (R17_RESIDUE_METHOD_BOUNDARY).
+  boundary: Statement taken verbatim from the PLAN.md R27-A item of 18 September 2026; nothing here is proved.
+
+- id: R26_F2_CONSTRUCTION_ORACLE
+  status: OPEN
+  execution: DEMOTED-BOUNDED-LANE
+  lane: R27-D
+  owner: worker under a frozen packet; controller reviews
+  statement: 'Work the R26 F2 system as a construction attempt: fix a passport, solve the row system exactly (msolve, modular replay), lift any row survivor to literal P,Q. A Keller pair is terminal. An empty system is EXACT-COMPUTATION-SCOPED. Use the same system as the oracle for any identity proposed in items 1-3.'
+  boundary: Bounded construction and oracle lane only. R26 is demoted from primary; an empty fixed-degree system is never an all-degree conclusion.
+  review: pending
+
+- id: R27_AF_MINIMAL_MODEL
+  status: OPEN
+  lane: R27-E
+  owner: controller
+  depends_on: [R19_NONPROPER_PRIMARY]
+  statement: Decide whether Chau's constraints on A_f components are equivariant under target automorphisms or yield one condition per automorphism. One packet; then rank or retire.
+  boundary: Scoping item (idea K2 of docs/unorthodox-ideas.md); not an exclusion argument.
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
@@ -995,6 +2547,330 @@ blocked_inferences:
 - id: U4_arbitrary_divisorial_common_powers_imply_JD
   status: REFUTED
   reason: An exact birational divisorial chart of the identity plane map has values (2,3) and regular canonical form, but does not preserve the B_2 bracket or regularity lattice.
+- id: original_transverse_liouville_formula_may_not_be
+  status: BLOCKED-INFERENCE
+  reason: 'The original transverse Liouville formula may not be applied on p1(alpha)=0 without the cluster-trace repair.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: homogeneous_row_1_residual_not_always_zero
+  status: BLOCKED-INFERENCE
+  reason: 'The homogeneous row-1 residual is not always zero; delta=1 permits a C^2 mode.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: associated_graded_forbidden_indices_not_automatically_zero
+  status: BLOCKED-INFERENCE
+  reason: 'Associated-graded forbidden indices are not automatically zero coordinates of a full Faber expansion.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: exact_support_only_faber_countercontrol_shows_that
+  status: BLOCKED-INFERENCE
+  reason: 'The exact support-only Faber countercontrol shows that lower homogeneous pieces of higher modes can force a nonzero forbidden low coefficient.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: polynomiality_degree_bounds_for_target_eliminant_do
+  status: BLOCKED-INFERENCE
+  reason: 'Polynomiality and degree bounds for the target eliminant do not exclude the Kummer orbit.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: first_row_divisibility_including_p1_0_strongest
+  status: BLOCKED-INFERENCE
+  reason: 'First-row divisibility, including p1=0 in the strongest squarefree even-u sector, does not by itself collapse the target orbit.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: local_toric_common_prefix_recentering_not_automatically
+  status: BLOCKED-INFERENCE
+  reason: 'Local toric common-prefix recentering is not automatically a legal polynomial source automorphism.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: rootwise_common_prefix_coefficients_need_not_globalize
+  status: BLOCKED-INFERENCE
+  reason: 'Rootwise common-prefix coefficients need not globalize without a proved compatibility/assembly theorem.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: finite_target_limits_source_index_one_chau
+  status: BLOCKED-INFERENCE
+  reason: 'Finite target limits, source index one, and Chau divisibility do not exclude target monodromy.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: zero_jacobian_simultaneous_polynomial_common_power_control
+  status: BLOCKED-INFERENCE
+  reason: 'A zero-Jacobian simultaneous-polynomial common-power control and nonpolynomial rational Keller Kummer controls must both be survived by any terminal mechanism.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: polynomial_approximate_root_h_not_automatically_coordinate
+  status: BLOCKED-INFERENCE
+  reason: 'A polynomial approximate root H_+ is not automatically a coordinate and need not lie in C[P,Q].'
+  imported_from: docs/history/proof-graph-r24.yaml
+- id: formal_toric_recentering_not_automatically_legal_original
+  status: BLOCKED-INFERENCE
+  reason: 'A formal toric recentering is not automatically a legal original-plane polynomial source automorphism.'
+  imported_from: docs/history/proof-graph-r24.yaml
+- id: from_m_b_b_m_0_one
+  status: BLOCKED-INFERENCE
+  reason: 'From A_m B''-B_m A''=0 one may only conclude (A_m,B_m)=h_m(A''/g,B''/g); polynomial tangent removal additionally requires g|h_m.'
+  imported_from: docs/history/proof-graph-r24.yaml
+- id: gcd_b_1_excludes_ramification_but_does
+  status: BLOCKED-INFERENCE
+  reason: 'gcd(A'',B'')=1 excludes ramification but does not exclude nodal/self-intersecting normalization.'
+  imported_from: docs/history/proof-graph-r24.yaml
+- id: c_b_c_w_field_equality_not
+  status: BLOCKED-INFERENCE
+  reason: 'C(A,B)=C(W) is field equality, not the ring equality C[A,B]=C[W] needed for a polynomial embedding conclusion.'
+  imported_from: docs/history/proof-graph-r24.yaml
+- id: local_finite_flat_fiber_length_plus_companion
+  status: BLOCKED-INFERENCE
+  reason: 'Local finite-flat fiber length plus companion intersection is not a contradiction; the cyclic semilocal model realizes it.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: second_branch_component_forced_but_target_geometry
+  status: BLOCKED-INFERENCE
+  reason: 'A second branch component is forced, but target geometry does not force it to meet the selected node in A^2.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: isolated_node_branch_finite_branchwise_unit_companion
+  status: BLOCKED-INFERENCE
+  reason: 'In the isolated-node branch, finite branchwise unit-companion jets beyond the common value are locally arbitrary.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: nonabelianity_support_budget_alone_do_not_contradict
+  status: BLOCKED-INFERENCE
+  reason: 'Nonabelianity and the support budget alone do not contradict the required node transport; the S_(2e) control realizes them abstractly.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: logarithmic_infinity_divisor_identity_itself_degree_balanced
+  status: BLOCKED-INFERENCE
+  reason: 'The logarithmic infinity divisor identity by itself is degree-balanced; any use of infinity must produce a new relation rather than repeat the known pole correction.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: local_divisorial_ramification_e_along_removed_selected
+  status: BLOCKED-INFERENCE
+  reason: 'Local divisorial ramification e along the removed selected boundary does not imply that d_i has an e-th root in C(x,y); retained etale preimage primes have valuation one and obstruct such a global Kummer extraction.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: ker_pi_1_2_delta_z_not
+  status: BLOCKED-INFERENCE
+  reason: 'ker(pi_1(A^2-Delta)->Z) is not the quotient obtained by killing the selected meridian. Conflating the infinite cyclic cover with the filled-selected complement changes the group and invalidates the producer.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: target_curve_permutation_control_never_polynomial_keller
+  status: BLOCKED-INFERENCE
+  reason: 'A target-curve or permutation control is never a polynomial Keller counterexample.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: actual_monodromy_representation_does_not_factor_through
+  status: BLOCKED-INFERENCE
+  reason: 'The actual monodromy representation does not factor through the quotient obtained by setting the selected meridian to one; use the infinite-cyclic kernel.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: do_not_assume_that_whole_cyclic_kernel
+  status: BLOCKED-INFERENCE
+  reason: 'Do not assume that the whole cyclic kernel is generated by the at-most-three raw deck conjugates sigma^k tau sigma^(-k) before a complete presentation is proved.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: s6_itself_not_contradiction_same_map_braid
+  status: BLOCKED-INFERENCE
+  reason: 'S6 itself is not a contradiction; the same-map braid/infinity realization is the missing constraint.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: identity_2g_c_r_int_r_inf
+  status: BLOCKED-INFERENCE
+  reason: 'The identity 2g_C=R_int+R_inf is not contradictory without the actual infinity contribution.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: r_int_records_odd_non_bridging_companion
+  status: BLOCKED-INFERENCE
+  reason: 'R_int records odd, non-bridging companion transpositions; it does not count the multiplicity-4k affine events capable of bridging selected and companion sheet triples.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: multiplier_one_cubic_collapse_note_20_permutation
+  status: BLOCKED-INFERENCE
+  reason: 'The multiplier-one cubic collapse and note-20 permutation table are subcase results only; no inference for Chau multiplier m>1 is allowed without a separate infinity calculation.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: no_affine_bridge_condition_does_not_imply
+  status: BLOCKED-INFERENCE
+  reason: 'The no-affine-bridge condition does not imply that the raw local D1 meridian is itself a Type-B bridge at infinity; kernel conjugators and line-at-infinity inertia may provide connectivity.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: old_u_v_4_5_g_9
+  status: BLOCKED-INFERENCE
+  reason: 'The old (u,v)=(4,5), g=9 packets are not live counterexample sectors. Heitmann''s imported g>=16 theorem excludes them before R25 topology or monodromy.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: pair_only_source_discrepancy_data_k_insufficient
+  status: BLOCKED-INFERENCE
+  reason: 'Pair-only source discrepancy data (a,k) are insufficient; explicit point-blowup trees realize the proposed note-22 coexistence data.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: inequality_z_e_z_1_applies_divisors
+  status: BLOCKED-INFERENCE
+  reason: 'The inequality a_Z>=e_Z+1 applies to divisors dominating the generic target line at infinity. It is not asserted for affine dicritical boundary divisors.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: heitmann_s_theorem_2_25_corner_list
+  status: BLOCKED-INFERENCE
+  reason: 'Heitmann''s Theorem 2.25 corner list is explicitly submitted without proof in the primary source and is not a usable constraint.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: kaliman_s_irreducible_fibre_reduction_changes_target
+  status: BLOCKED-INFERENCE
+  reason: 'Kaliman''s irreducible-fibre reduction changes the target coordinates and cannot be inserted into a fixed RNS degree sector without proving compatibility.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: no_repository_wide_formal_proof_independent_hostile
+  status: BLOCKED-INFERENCE
+  reason: 'No repository-wide formal proof or independent hostile review of the new source-degree theorem has yet been run.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: approximate_root_status_integrality_does_not_imply
+  status: BLOCKED-INFERENCE
+  reason: 'Approximate-root status or integrality does not imply target membership.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: target_torsion_searches_closed_flatness
+  status: BLOCKED-INFERENCE
+  reason: 'Target torsion searches are closed by flatness.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: nonzero_c_off_does_not_imply_finite
+  status: BLOCKED-INFERENCE
+  reason: 'Nonzero C_off does not imply a finite-etale contradiction without properness.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: intrinsic_factor_g_need_not_equal_full
+  status: BLOCKED-INFERENCE
+  reason: 'The intrinsic factor g need not equal the full conductor H_i; K must be retained.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: one_copy_product_beta_p_b_h
+  status: BLOCKED-INFERENCE
+  reason: 'The one-copy product (beta P+b)(H_+-a)-cQ cannot replace the doubled difference unless the common negative part of H_+ is controlled.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: local_formal_recentering_not_polynomial_source_automorphism
+  status: BLOCKED-INFERENCE
+  reason: 'A local formal recentering is not a polynomial source automorphism.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: order_matching_alone_not_contradiction_when_k
+  status: BLOCKED-INFERENCE
+  reason: 'Order matching alone is not a contradiction when K is a unit.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: absolute_first_companion_coefficient_not_invariant_under
+  status: BLOCKED-INFERENCE
+  reason: 'The absolute first companion coefficient is not invariant under rescaling defining equations and cannot contradict the invariant 1/3 ratio.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: chau_polynomial_parametrizations_common_point_at_infinity
+  status: BLOCKED-INFERENCE
+  reason: 'Chau polynomial parametrizations, a common point at infinity, projective Bezout, and the target conductor formula alone do not exclude another component through the node; the explicit d_0,d_c control saturates all those counts.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: public_75_125_carrier_calculations_do_not
+  status: BLOCKED-INFERENCE
+  reason: 'The public (75,125) carrier calculations do not prove Family F2 impossible.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: external_72_108_exclusion_remains_conditional_imported
+  status: BLOCKED-INFERENCE
+  reason: 'The external (72,108) exclusion remains conditional on the imported GGHV completeness/exhaustiveness interface when used as a degree-bound statement.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: packet_23_d_e_2_2_theorem
+  status: BLOCKED-INFERENCE
+  reason: 'The packet-23 `(d,e)=(2,2)` theorem cannot be applied to an RNS `(1,2)` chart merely from the numeral 2; packet 24 gives the exact normalization crosswalk.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: simple_root_filtration_removes_direct_late_band
+  status: BLOCKED-INFERENCE
+  reason: 'The simple-root filtration removes direct late-band pole pivots only at fixed resonance constants; beta_6,beta_7 still require literal elimination.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: row_system_survivor_not_keller_counterexample
+  status: BLOCKED-INFERENCE
+  reason: 'A row-system survivor is not a Keller counterexample.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: fixed_degree_f2_exclusion_would_not_settle
+  status: BLOCKED-INFERENCE
+  reason: 'A fixed-degree F2 exclusion would not settle unrestricted JC2.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: zero_row_common_power_control_has_j
+  status: BLOCKED-INFERENCE
+  reason: 'The zero-row common-power control has J=0 and is not a counterexample.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: scalar_endpoint_ode_does_not_itself_exclude
+  status: BLOCKED-INFERENCE
+  reason: 'The scalar endpoint ODE does not itself exclude F2; both root passports have exact rational solutions.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: non_contact_shifted_principal_operator_has_no
+  status: BLOCKED-INFERENCE
+  reason: 'The non-contact shifted principal operator has no local pole obstruction because chi is a unit.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: no_late_q_side_one_jet_free
+  status: BLOCKED-INFERENCE
+  reason: 'No late Q-side one-jet is free after its earlier zero-row Hermite equations are imposed.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: global_hermite_congruence_only_packages_necessary_sufficient
+  status: BLOCKED-INFERENCE
+  reason: 'The global Hermite congruence only packages necessary-and-sufficient finite pole cancellation; it does not prove the literal D36 misses the target.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: formal_dependent_normal_form_not_legal_source
+  status: BLOCKED-INFERENCE
+  reason: 'A formal dependent normal form is not a legal source or target polynomial automorphism.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: row_system_endpoint_witness_not_keller_pair
+  status: BLOCKED-INFERENCE
+  reason: 'A row-system endpoint witness is not a Keller pair.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: fixed_degree_f2_exclusion_remains_conditional_imported
+  status: BLOCKED-INFERENCE
+  reason: 'Fixed-degree F2 exclusion remains conditional on the imported standard-pair/complete-chain interface and would not prove unrestricted JC2.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: q13_cusp_not_contradiction_over_c
+  status: BLOCKED-INFERENCE
+  reason: 'The Q13 cusp is not a contradiction over C.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: local_hermite_pivot_exact_row_system_survivor
+  status: BLOCKED-INFERENCE
+  reason: 'A local Hermite pivot or exact row-system survivor is not a Keller map.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: q12_common_power_control_has_j_0
+  status: BLOCKED-INFERENCE
+  reason: 'The Q12 common-power control has J=0; it refutes zero-row-only universal closers but is not a counterexample.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: every_deg_0_class_closed_at_q15
+  status: BLOCKED-INFERENCE
+  reason: 'Every deg-a>0 class is closed at Q15; do not spend more work on its Q16 interpolation.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: e36_0_kappa_affine_jacobian_at_origin
+  status: BLOCKED-INFERENCE
+  reason: 'E36(0)=-kappa is the affine Jacobian at the origin and is not a high-edge obstruction.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: do_not_discard_five_step_resonance_constants
+  status: BLOCKED-INFERENCE
+  reason: 'Do not discard the five-step resonance constants when forming the endpoint forcing.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: fixed_degree_f2_exclusion_would_remain_conditional
+  status: BLOCKED-INFERENCE
+  reason: 'Fixed-degree F2 exclusion would remain conditional on the literature reduction and would not prove unrestricted JC2.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: q12_singular_cusp_lift_c_y_0
+  status: BLOCKED-INFERENCE
+  reason: 'The Q12 singular cusp lift C''=Y''=0 is not a contradiction.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: exact_q16_row_system_survivors_not_keller
+  status: BLOCKED-INFERENCE
+  reason: 'Exact Q16 row-system survivors are not Keller maps or counterexamples.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: common_power_hostile_control_has_j_0
+  status: BLOCKED-INFERENCE
+  reason: 'The common-power hostile control has J=0; it refutes zero-row-only inference shapes but does not satisfy the terminal counterexample contract.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: do_not_infer_global_native_solvability_for
+  status: BLOCKED-INFERENCE
+  reason: 'Do not infer global native solvability for arbitrary data merely from the three explicit Q16 controls.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: do_not_continue_mechanically_through_q11_q10
+  status: BLOCKED-INFERENCE
+  reason: 'Do not continue mechanically through Q11/Q10 in a=1 after the exact zero-row hostile control.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: fixed_degree_f2_closure_would_remain_conditional
+  status: BLOCKED-INFERENCE
+  reason: 'Fixed-degree F2 closure would remain conditional on the imported GGHV/external degree interface and would not prove unrestricted JC2.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: external_72_108_exclusion_published_f2_classification
+  status: BLOCKED-INFERENCE
+  reason: 'External (72,108) exclusion and published F2 classification are imported dependencies, not PROVED HERE.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: raw_toric_factor_c_w_r_do
+  status: BLOCKED-INFERENCE
+  reason: 'The raw toric factor is c=w*r; do not drop w.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: local_artin_solvability_does_not_imply_native
+  status: BLOCKED-INFERENCE
+  reason: 'Local Artin solvability does not imply native interpolation.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: pointwise_p10_p9_pivot_does_not_imply
+  status: BLOCKED-INFERENCE
+  reason: 'A pointwise P10/P9 pivot does not imply simultaneous global native interpolation.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: depth_ten_resonance_target_shear_gauge_do
+  status: BLOCKED-INFERENCE
+  reason: 'The depth-ten resonance is target-shear gauge; do not count it as an independent obstruction-killing scalar.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: formal_coefficients_polynomial_d_not_independent_local
+  status: BLOCKED-INFERENCE
+  reason: 'Formal coefficients in a polynomial in d are not independent local Hermite conditions; derivatives couple adjacent layers.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: dead_contact_nonzero_z_discriminant_branch_must
+  status: BLOCKED-INFERENCE
+  reason: 'The dead contact/nonzero-z discriminant branch must not be carried beyond Q13.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: row_system_witnesses_not_keller_maps
+  status: BLOCKED-INFERENCE
+  reason: 'Row-system witnesses are not Keller maps.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: no_fixed_degree_result_unrestricted_jc2
+  status: BLOCKED-INFERENCE
+  reason: 'No fixed-degree result is unrestricted JC2.'
+  imported_from: docs/history/proof-graph-r26.yaml
 
 critical_paths:
   current_primary:

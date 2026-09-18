@@ -18,7 +18,7 @@
 
 17 September 2026. Terminal verdict: **OPEN**. The complete pre-R23 ledger is preserved in `docs/history/route-ledger-before-r23-20260917.md`; its falsifiers remain binding. This file is history and route control. `PLAN.md` is the sole live dashboard.
 
-R23 synthesis is in `research/r23-frontier/00-branch-ingest-review.md`, `01-terminal-synthesis-and-divisibility.md`, and `02-preparameter-nonsplitting.md`. R24/R25 continuation is recorded in the proof graphs and `research/r25-terminal-algebraization/`. The current R25 override graph is `docs/proof-graph-r25-global.yaml`.
+R23 synthesis is in `research/r23-frontier/00-branch-ingest-review.md`, `01-terminal-synthesis-and-divisibility.md`, and `02-preparameter-nonsplitting.md`. R24/R25 continuation is recorded in the proof graphs and `research/r25-terminal-algebraization/`. The current R25 override graph is `docs/history/proof-graph-r25-global.yaml`.
 
 ## Branch state
 
@@ -156,7 +156,7 @@ The live dashboard is kept compact to satisfy the structural drift guard. The fu
 ## Evidence contract
 Terminal success means a polynomial inverse with all four identities, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `QUOTED-CHECKED`, `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`, `AUTHOR-PROOF`, `CONDITIONAL`, and `OPEN` distinct. Fixed-degree exclusions are not unrestricted JC2.
 
-Primary R26 endpoint graph: `docs/proof-graph-r26-endpoint-cubic.yaml`. Its parent `docs/proof-graph-r26-endpoint.yaml` and older graphs remain provenance, not evidence promotion.
+Primary R26 endpoint graph: `docs/history/proof-graph-r26-endpoint-cubic.yaml`. Its parent `docs/history/proof-graph-r26-endpoint.yaml` and older graphs remain provenance, not evidence promotion.
 
 ## Conditional degree reset
 The published GGHV complete-chain/census work leaves `(72,108)` (up to reversal) as the only degree pair below maximum degree `125`; Proposition 4.3 reduces its surviving row to two Laurent/Newton systems. Public 2026 certificate projects exclude both transcribed systems, but the degree conclusion remains conditional on the correctness/exhaustiveness of the GGHV reduction.

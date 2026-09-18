@@ -2,7 +2,7 @@ metadata:
   version: r26-degree125-frontier-20260918k
   repository_status: OPEN
   terminal_success: false
-  inherits: [docs/proof-graph-r25-source-degree.yaml]
+  inherits: [docs/history/proof-graph-r25-source-degree.yaml]
   primary_frontier: R26_F2_A1_Q13_ZERO_Z_RESIDUAL
   secondary_frontier: R26_F2_Q16_DEGAPOS
   fallback_frontier: R26_RS23_G42_PACKET
