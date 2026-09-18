@@ -962,7 +962,7 @@ The fresh simple-zero first-contact replay now records `g2`, `g3`, the Euler
 resonance `g4=0`, and the exact `H5!=0` versus `H5=0` pivot split; the later
 contacts on both branches remain open.
 
-**R29 `[3,2,1]` simple-zero later-contact filter — author checkpoint, 19 September 2026.**
+**R29 `[3,2,1]` simple-zero later-contact filter — independently reviewed, 19 September 2026.**
 The exact continuation through `g7` keeps the two legal pivot strata separate.
 On `H5!=0`, eliminating `C2` from the primitive `g6` and `g7` numerators
 gives residuals of degrees/term counts `(47,350)` and `(53,586)` with
@@ -971,8 +971,8 @@ have fingerprints `(36,168)` and `(41,232)` and gcd `1` again. On `H5=0`,
 the order-five equation reduces to the explicit `J5=0`, while `g6` is genuinely
 quadratic in `C2` with leading coefficient `-16*h^10*m^2*q^4`, nonzero on the
 legal locus. This is an exact finite filter, not an emptiness or local-capacity
-bound: the common zero locus and later contacts on both branches remain OPEN,
-and the independent Luna review is pending.
+bound: the independent Luna review confirms that gcd 1 does not exclude the
+common zero locus, and later contacts on both branches remain OPEN.
 
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are

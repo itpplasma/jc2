@@ -3068,7 +3068,7 @@ nodes:
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_LATER_FILTER
   status: EXACT-COMPUTATION-SCOPED
-  review: pending
+  review: research/r29-local-repeated-root-polar/26-triple-two-one-simple-zero-later-filter-luna-review.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_FIRST_CONTACT, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the exact g6/g7 later-contact filter in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3077,6 +3077,7 @@ nodes:
   files:
   - research/r29-local-repeated-root-polar/25-triple-two-one-simple-zero-later-filter.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_later_filter.py
+  - research/r29-local-repeated-root-polar/26-triple-two-one-simple-zero-later-filter-luna-review.md
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
