@@ -1,8 +1,9 @@
 # docs/ index
 
-Four files are canonical and maintained. Everything else here is evidence from
-a route that has been superseded, retired or refuted, kept because notes cite
-it. Do not treat an old file as current because it is in `docs/`.
+The files in the table below are canonical and maintained. Everything else here
+is evidence from a route that has been superseded, retired or refuted, kept
+because notes cite it. Do not treat an old file as current because it is in
+`docs/`.
 
 ## Canonical
 
@@ -15,13 +16,33 @@ it. Do not treat an old file as current because it is in `docs/`.
 | `literature-statements.yaml` | imported theorems in our notation, with citations, hypotheses and consumers |
 | `literature-manifest.yaml` | the fetch list for `scripts/fetch_literature.py`; PDFs land in the gitignored `literature/` |
 | `target.md` | the immutable terminal contract |
+| `critical-review-20260918.md` | the current ruling: the master review of 18 September that demoted R26 and opened the R27 uniform lanes |
+| `unorthodox-ideas.md` | the idea pool (K1-K6) that the PLAN.md fallback re-ranks; ideas, not results |
+| `history/history-compressed-20260918.md` | the compressed project history, R1 to R27 |
+
+`proof-graph.yaml` is the only graph. It was consolidated on 18 September 2026
+(`version: r27-consolidated-20260918`, 225 nodes) and the eleven sibling graphs
+`proof-graph-r23.yaml` ... `proof-graph-r26-endpoint-cubic.yaml` are in
+`history/`; every node imported from them keeps its recorded status and carries
+`imported_from`. Presence on `main` is not evidence promotion: a node rises
+above `OPEN` only through the record named in its `review:` field, and
+`scripts/drift_check.py` prints how many `AUTHOR-PROOF` nodes are still
+`pending`.
+
+The R26 nodes and packets (`(75,125)` Family F2, the S211/S22 passports and the
+endpoint ODE) are evidence of a **demoted** lane: they carry
+`execution: DEMOTED-BOUNDED-LANE` and belong to the bounded construction and
+oracle lane R27-D of `PLAN.md`, not to a primary exclusion route. Read the
+"R26 demotion" section of `route-ledger.md` before citing any of them.
 
 `proof-map/` is generated from `proof-graph.yaml` by
 `python3 docs/proof-map/build_proof_map.py --build`; never edit it by hand.
 `scripts/drift_check.py`, run by the gate, enforces that the four canonical
 files exist, that the dashboard has not turned into a log, that every graph
-node points at files that exist, that at least one node carries a checker, and
-that every DOI cited in `docs/` appears in `literature.md`.
+node points at files that exist, that every node above `OPEN` names an existing
+tracked `review:` record (or, for `AUTHOR-PROOF`, the literal `pending`), that
+at least one node carries a checker, and that every DOI cited in `docs/`
+appears in `literature.md`.
 
 ## Policy and audit
 
@@ -32,8 +53,10 @@ machine could not reach).
 
 ## History
 
-`history/` holds the archived dashboards, one per route change, plus the
-archived proof graphs. The filename says which route was being replaced.
+`history/` holds the archived dashboards, one per route change, the archived
+proof graphs (including the eleven R23-R26 siblings), the compressed history,
+and in `history/prompts/` the retired continuation prompts. The filename says
+which route was being replaced. Nothing in `history/` is an instruction.
 
 ## Evidence from earlier routes
 
