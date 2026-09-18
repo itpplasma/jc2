@@ -2791,22 +2791,38 @@ nodes:
 
 
 - id: R29_Q3_FOUR_TWO_EXCLUSION
-  status: AUTHOR-PROOF
-  review: pending
+  status: OPEN
+  review: research/r29-local-repeated-root-polar/05-uniform-fourfold-independent-review.md
   lane: R27-A
-  statement: In the complete normalized smallest q=3, ell=0, r=2 source cell, the full translated opposite-face multiplicity partition [4,2] is incompatible with source submersion.
+  statement: In the complete normalized smallest q=3, ell=0, r=2 source cell, the treated high-contact [4,2] branch with a double zero of B at the fourfold root is incompatible with source submersion.
   proof: Localizing at the multiplicity-four root without translating the source gives a reusable weight-(1,2) Hensel reduction. The b=0 and generic b!=0 strata have insufficient polar intersection. On the sole high-contact [4,2] branch, the second double root contributes one unit, so the fourfold Hensel contact would need nu=17. Exact characteristic-zero elimination of the fifth Hensel coefficient and the v^11,v^12 coefficients of the local resultant gives Groebner basis {A,B^2}, contradicting the legal branch B!=0.
-  result: The degree-six opposite-face partitions [6], [5,1], and [4,2] are closed in the normalized smallest q=3 source cell.
-  boundary: This is a source-submersion exclusion in the r=2 q=3 cell, not unrestricted JC2. The [4,1,1] and lower multiplicity partitions remain open.
+  result: The stated high-contact [4,2] subbranch is excluded in the normalized smallest q=3 source cell. The omitted C0=0 fourfold chart and low-contact B distributions, including a double zero at the other repeated root, remain unresolved.
+  boundary: This is source-submersion evidence in the r=2 q=3 cell, not a complete [4,2] exclusion or unrestricted JC2 theorem. The [4,1,1] and lower multiplicity partitions remain open.
   files:
   - research/r29-local-repeated-root-polar/03-four-two-exclusion.md
   checker: research/r29-local-repeated-root-polar/check_four_two_exclusion.py
+
+- id: R29_Q3_UNIFORM_FOURFOLD_AUDIT
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/05-uniform-fourfold-independent-review.md
+  lane: R27-A
+  depends_on: [R29_Q3_FOUR_TWO_EXCLUSION, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Independent audit of R29 note 04's proposed uniform multiplicity-four bound and its [4,2]/[4,1,1] consequences.
+  result: The intermediate implication C0!=b^2/(4e) => I=6 is refuted by legal C0=0 examples with local intersections 7 and 9. The finite Hensel branch remains exact scoped evidence, while the generic C0=0 branch and coupled [4,2] accounting remain open.
+  boundary: No counterexample to the headline I<=14 bound was found. This audit does not establish either complete degree-four partition exclusion or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/04-uniform-fourfold-exclusion.md
+  - research/r29-local-repeated-root-polar/05-uniform-fourfold-independent-review.md
+  - research/r29-local-repeated-root-polar/check_uniform_fourfold_exclusion.py
+  - research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py
+  - research/r29-local-repeated-root-polar/local_polar.py
+  checker: research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py
 
 - id: R29_Q3_FOUR_ONE_ONE_FRONTIER
   status: OPEN
   review: pending
   lane: R27-A
-  depends_on: [R29_Q3_FOUR_TWO_EXCLUSION]
+  depends_on: [R29_Q3_FOUR_TWO_EXCLUSION, R29_Q3_UNIFORM_FOURFOLD_AUDIT]
   statement: Exclude or construct the complete translated opposite-face partition [4,1,1] using the reusable multiplicity-four local Hensel system.
   strategy: With d^2-4e!=0 there is no second repeated root, so the fourfold point must supply all 24 extra opposite-infinity polar units, equivalently nu=18. Saturate the successive Hensel contact equations after the forced formulas for C0,C1,C2,D0 on the legal locus b*e*(d^2-4e)*(D0-a*b)!=0.
   success_condition: Unit saturation excludes [4,1,1]; otherwise reconstruct an exact critical-free source candidate and send it to the R28 generic-time/Newton-edge and vertical-polar filters before returning to mate rows.

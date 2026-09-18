@@ -628,3 +628,19 @@ R25_TARGET_ONLY_NODE_MEETING_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.31
+R29_Q3_UNIFORM_FOURFOLD_AUDIT:
+  cap_seconds: 900
+  command:
+  - python3 research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py
+  cwd: .
+  date: '2026-09-18'
+  expect: PASS omitted C0=0 fourfold chart
+  files:
+    research/r29-local-repeated-root-polar/04-uniform-fourfold-exclusion.md: 1f70d2c5265c2e506160918ba587641c57a58d93186c4ed467f2b0042f953e06
+    research/r29-local-repeated-root-polar/05-uniform-fourfold-independent-review.md: 699d112ff573566621a91dea05946e42d86100e10688d50b0412d110897c75b4
+    research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py: 398f396a5dd2720c1b3697575a7229f1605fa471e5cb9875634842cf494e6ca6
+    research/r29-local-repeated-root-polar/check_uniform_fourfold_exclusion.py: 381aad05652cd5c8d3c275bd7fec647185715b53bc8bf716229c30b7767d8feb
+    research/r29-local-repeated-root-polar/local_polar.py: 766122e1e9d14fff6fd07f8d7d5b88aae215df742f911366ceedc416c1db974e
+  provenance: gate-run
+  result: PASS
+  seconds: 0.22
