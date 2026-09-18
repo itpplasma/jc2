@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+"""Native replay of the total-residual countercontrol (terminal row indices)."""
 import sympy as s
 x,y,t,W=s.symbols("x y t W")
 z=x**2*y
@@ -18,12 +19,16 @@ def defect(Q):
     jt=s.cancel(J(P,Q).subs(sub)*t**2/zt-15*t**2/zt)
     return s.series(jt,t,0,8).removeO().expand()
 em=defect(Qm); ep=defect(Qp)
-assert s.expand(em.coeff(t,3))==0
-assert s.expand(em.coeff(t,4))==0
-assert s.expand(em.coeff(t,5)-8*W**2)==0
-assert s.expand(em.coeff(t,6)+2)==0
-assert s.expand(ep.coeff(t,5))==0
-assert s.expand(ep.coeff(t,6))==0
+# The coordinate determinant t^2/z has already been included above.
+# Do not shift these terminal indices by two a second time.
+for j in (0,1,2):
+    assert em.coeff(t,j)==0
+assert s.expand(em.coeff(t,3)-8*W**2)==0
+assert s.expand(em.coeff(t,4)+2)==0
+assert s.expand(em.coeff(t,5))==0
+for j in range(6):
+    assert s.expand(ep.coeff(t,j))==0
+assert s.expand(ep.coeff(t,6)-60*W)==0
 rho=s.diff(8*W**2/W,W).subs(W,0)
 assert rho==8 and s.Rational(rho,4)==2
 assert -2+s.Rational(rho,4)==0

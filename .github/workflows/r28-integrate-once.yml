@@ -1,0 +1,43 @@
+name: R28 checked one-shot integration
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/r28-integrate-once.yml]
+permissions:
+  contents: write
+concurrency:
+  group: r28-checked-integration
+  cancel-in-progress: false
+jobs:
+  integrate:
+    if: contains(github.event.head_commit.message, '[r28-integrate]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Install tested checker dependencies
+        run: python3 -m pip install sympy==1.14.0 PyYAML==6.0.3
+      - name: Preserve current main, integrate, gate and fast-forward
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 research/r28-integrable-systems/integrate_checkpoint.py --apply
+            python3 scripts/gate.py --freeze --only R28_ALL_ORDER_NATIVE_VARIATIONAL_GAUGE,R28_COMPLETE_NATIVE_POLAR_TORSION,R24_RESONANCE_TOTAL_DEFECT_CORRECTION
+            python3 scripts/gate.py
+            rm -f .github/workflows/r28-integrate-once.yml
+            git add PLAN.md docs/proof-graph.yaml docs/route-ledger.md docs/unorthodox-ideas.md docs/literature.md scripts/frozen-checks.yaml docs/proof-map
+            git add -A .github/workflows/r28-integrate-once.yml
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'R28: register integrable checkpoints after repository gate'
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          echo 'Concurrent main advances prevented the checked fast-forward.' >&2
+          exit 1
