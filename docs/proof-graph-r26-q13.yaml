@@ -1,0 +1,60 @@
+metadata:
+  version: r26-q13-zeroz-lift-20260918
+  repository_status: OPEN
+  terminal_success: false
+  inherits: [docs/proof-graph-r26.yaml]
+  primary_frontier: R26_F2_A1_Q12_AFTER_Q13_LIFT
+  secondary_frontier: R26_F2_Q16_DEGAPOS
+  fallback_frontier: R26_RS23_G42_PACKET
+  full_gate: NOT_RUN
+
+nodes:
+- id: R26_F2_A1_Q13_NONCONTACT_P10_LIFT
+  status: AUTHOR-PROOF
+  depends_on: [R26_F2_A1_FULL_E_LIFT]
+  statement: Let F10=243*lambda_P^4*P10+w*h*z1 and F10=sigma*K10. At every non-contact double root alpha (a root of b=d/gcd(d,h)), the q^-4 coefficient of Q13 is 5*lambda_Q*h(alpha)^2*K10(alpha)^2/(3^14*d'(alpha)^4*lambda_P^12*tau(alpha)).
+  result: K10 vanishes on every root of b, hence b|K10 and sigma*b divides F10.
+  boundary: The coefficient vanishes at h-contact roots; no extra contact multiplicity is inferred.
+  checker: research/r26-degree125-frontier/check_f2_a1_q13_zeroz_lift.py
+  files: [research/r26-degree125-frontier/11-f2-a1-q13-zeroz-lift.md]
+
+- id: R26_F2_A1_Q13_NONCONTACT_CUSP
+  status: AUTHOR-PROOF
+  depends_on: [R26_F2_A1_Q13_NONCONTACT_P10_LIFT]
+  statement: At a non-contact double root, after K10(alpha)=0, define theta=(K10/d)(alpha), rhobar=(R/r)(alpha), C=z1-h*rhobar+3*u^2, X=3^7*lambda_P^5*P9/alpha, and Y=X-3*h*theta/alpha+3*u*(C-u^2). The q^-2 coefficient of Q13 is a nonzero unit times Y^2+C^3.
+  result: Q13 imposes the local cusp Y^2+C^3=0; as a quadratic in X its discriminant is -4*C^3.
+  boundary: Over C the value equation is pointwise soluble. Non-singular cusp values have a P9 Hermite pivot; the C=Y=0 singular cell remains a genuine downstream Hermite cell.
+  checker: research/r26-degree125-frontier/check_f2_a1_q13_zeroz_lift.py
+
+- id: R26_F2_A1_Q13_CONTACT_ZERO
+  status: OPEN-COMPATIBLE-VALUE-LAYER
+  depends_on: [R26_F2_A1_FULL_E_LIFT]
+  statement: At h-contact zero-z double roots the new q^-4 square vanishes identically. The leading Q13 value equation is quadratic in P9 with nonzero quadratic coefficient, so no universal pointwise contradiction is obtained at this layer.
+  boundary: Degenerate contact Hermite cells have not been exhausted.
+
+- id: R26_F2_A1_Q12_AFTER_Q13_LIFT
+  status: OPEN
+  depends_on:
+  - R26_F2_A1_Q13_NONCONTACT_P10_LIFT
+  - R26_F2_A1_Q13_NONCONTACT_CUSP
+  - R26_F2_A1_Q13_CONTACT_ZERO
+  statement: Carry sigma*b | (243*lambda_P^4*P10+w*h*z1) and the Q13 cusp into the complete Q12 coefficient, retaining contact cells without division by h.
+  strategy:
+  - Quotient Q12 by the already-imposed Q13 cusp before using any P8 value or derivative pivot.
+  - Treat C=Y=0 non-contact cusp cells separately from C!=0 cells.
+  - At contact roots keep K10 free and compute the coupled Q13/Q12 Hermite equations directly.
+  - If Q12 is closure-compatible, stop the a=1 staircase and return to the finite deg-a>0 Q16 classes rather than continuing rows mechanically.
+  success_condition: Force another global divisor/degree contradiction, or isolate an exact finite survivor suitable for reconstruction.
+
+blocked_inferences:
+- The Q13 cusp is not a contradiction over C.
+- A local P9 value or derivative solution is not a global Keller map.
+- The extra b factor in F10 is proved only at non-contact double roots.
+- Do not divide the contact equations by h or import the non-contact rhobar quotient there.
+- Fixed-degree F2 exclusion would still be conditional on the literature reduction and would not prove unrestricted JC2.
+
+ranked_next_work:
+- Compute the complete Q12 Hermite packet after the new non-contact P10 lift and Q13 cusp quotient.
+- In parallel/next, close the finite deg-a>0 Q16 cells if Q12 shows only interpolation-compatible pivots.
+- Hostile-review the Q15 second-Hermite, Q13 contact pole, and new Q13 zero-z lift before promotion beyond AUTHOR-PROOF.
+- Keep g=42 only as fallback after a proved F2 structural dead end.
