@@ -1,4 +1,4 @@
-# JC2 route ledger — through the R26 demotion
+# JC2 route ledger — through the R30 general polar programme
 
 18 September 2026. Terminal verdict: **OPEN**. `PLAN.md` is the sole live dashboard (R27 uniform lanes). This file is history and route control.
 
@@ -840,3 +840,16 @@ Consequently the two largest degree-six repeated partitions are both closed:
 theorem and consume it simultaneously on `[4,2]` and `[4,1,1]`. The
 opposite-infinity strict contributions over all repeated roots must still sum
 to exactly `24`.
+
+
+## R30 general polar-rule programme — 18 September 2026
+
+The independent fourfold review changed the methodological target. The finite Hensel certificate in R29 note 04 was correct on its treated branch, but the implication that the weight-(1,2) chart exhausted the generic branch was false: legal C0=0 examples have local intersections 7 and 9 because another branch lies at chart infinity. Complete [4,2] and [4,1,1] therefore remain open.
+
+**Retained derived rules.** R30 records two elementary AUTHOR-PROOF identities pending independent review. First, on every normalized branch of F=Psi_v=0 with s=tau^n, the second polar is the Euler expression G=M phi-(tau/n)phi'; this provides branch-complete local accounting. Second, for Psi=A+sB+O(s^2), generic and simple-zero first-band contacts are h-1 and h respectively (h>=3 in the simple-zero case), so unusually high contact forces higher vanishing of the same global band B. Distinct repeated roots therefore compete for a finite shared zero budget.
+
+**Degree-uniform hypothesis, not promotion.** Exact symbolic tests on complete deformation samples support I_primary=10r^2-6r-1 at r=2,3,4 (27,71,135). Sparse toric seeds support the broader pattern I_primary=M(D-k-1)-b, including the composite-weight test (a,b,k,r)=(2,9,10,2), where the exact selected-infinity resultant order is 115. These are EXACT-COMPUTATION-SCOPED tests only. The source-to-normal-form bridge, exceptional coefficient strata and general RNS coverage are open.
+
+**Proposed general mechanism.** Replace independent partition maxima by Hermite compatibility of the shared native bands. The jets demanded at all repeated roots form confluent evaluation systems; the desired theorem must exhibit a nonzero compatibility relation (or force the residual parameter lambda to vanish), not merely count more conditions than coefficients. The reference calculation is the all-branch norm Res_v(Psi_v,M Psi-s Psi_s). A critical-free source surviving this P-only test goes to the R28 generic-time/de-Rham and vertical-polar filters.
+
+**Current use.** R30 does not retarget the primary lane. The immediate R29 repair remains the omitted C0=0 fourfold chart plus every quadratic-B allocation in [4,2]. R30-U1/U2 supply the branch-complete language for that repair; U3/U5 test whether the same mechanism scales beyond the small q=3 cell. Independent Luna review is required before any theorem promotion.

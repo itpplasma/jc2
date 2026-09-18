@@ -318,6 +318,18 @@ diff the first named gaps. Agreement on the gap is evidence about the gap;
 agreement on success is not promotion. Cheap, and directly addresses the
 review debt of R23-R26.
 
+
+### K7. Shared-band polar absorption and Hermite compatibility - PROMOTED TO TEST
+
+R30 proposes a global replacement for partition-by-partition local maxima. On a normalized polar branch the exact Euler identity is `G=M phi-(tau/n)phi'`; at first band, high contact at a multiplicity-at-least-three root forces a double zero of the shared coefficient polynomial `B`. Thus repeated roots compete for the same finite-degree bands. At later bands, the required jets form confluent Vandermonde/Hermite systems.
+
+- Filter: passes. The compatibility expressions depend on the actual root positions and native coefficients, not only on the weight tuple.
+- First test: complete the open fourfold C0=0 chart and all quadratic-B allocations, using the all-branch resultant as a reference.
+- Degree-uniform test: audit the candidate selected-infinity formulas `10r^2-6r-1` and `M(D-k-1)-b` on complete higher-weight native families, including exceptional strata.
+- Desired mechanism: an explicit left-nullspace compatibility expression that is nonzero on the legal residual locus or forces `lambda=0`.
+- Failure criterion: a reconstructed legal critical-free source satisfying the full required polar budget. Such a source is sent to R28 and is not by itself a Keller counterexample.
+- Scope: `research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md`; uniform formulas and the strict absorption gap remain OPEN.
+
 ## Additions of 18 September 2026 (second foreign-field sweep, master review)
 
 The sweep deliberately searched fields without Jacobian-conjecture vocabulary

@@ -2842,6 +2842,55 @@ nodes:
   strategy: With d^2-4e!=0 there is no second repeated root, so the fourfold point must supply all 24 extra opposite-infinity polar units, equivalently nu=18. Saturate the successive Hensel contact equations after the forced formulas for C0,C1,C2,D0 on the legal locus b*e*(d^2-4e)*(D0-a*b)!=0.
   success_condition: Unit saturation excludes [4,1,1]; otherwise reconstruct an exact critical-free source candidate and send it to the R28 generic-time/Newton-edge and vertical-polar filters before returning to mate rows.
 
+
+- id: R30_POLAR_BRANCH_EULER_IDENTITY
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R29_Q3_UNIFORM_FOURFOLD_AUDIT]
+  statement: On every normalized local branch of F=Psi_v=0 with s=tau^n, the second polar restricts as G=M*phi-(tau/n)*phi', so the Euler-resonant coefficient k=M*n vanishes and local intersection is obtained by summing the first nonresonant orders over every normalized branch with multiplicity.
+  result: The identity gives branch-complete accounting and exactly replays the audited fourfold witnesses as 7=4+3 and 9=4+5 using the two necessary charts.
+  boundary: Elementary local identity only; it does not prove a fourfold bound or any JC2 sector closure.
+  files:
+  - research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md
+  - research/r30-general-polar-rules/check_general_polar_rules.py
+  checker: research/r30-general-polar-rules/check_general_polar_rules.py
+
+- id: R30_SHARED_BAND_ZERO_BUDGET
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY]
+  statement: For Psi=A(v)+sB(v)+O(s^2), a root of A of multiplicity h has I=h-1 when B(a)!=0, and for h>=3 has I=h when B(a)=0,B'(a)!=0; hence I>h forces ord_a(B)>=2 and distinct roots compete for the same finite-degree B zero budget.
+  result: The companion checker gives 36 exact resultant replays over several M and h values. The general statement rests on the displayed smooth-branch leading-term proof, not the finite tests.
+  boundary: B identically zero and the h=2 simple-zero stratum are separate; later bands may still raise contact.
+  files:
+  - research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md
+  - research/r30-general-polar-rules/check_general_polar_rules.py
+  checker: research/r30-general-polar-rules/check_general_polar_rules.py
+
+- id: R30_PRIMARY_INFINITY_FORMULA
+  status: EXACT-COMPUTATION-SCOPED
+  lane: R27-A
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Test the candidate degree-uniform selected-infinity formulas I=10r^2-6r-1 for the complete (2r)x(3r) normalized deformation family and I=M(D-k-1)-b for the broader sparse toric seed family.
+  result: Exact complete-space deterministic samples give 27,71,135 for r=2,3,4; seven sparse toric seeds satisfy the proposed formula, including (a,b,k,r)=(2,9,10,2) with selected contribution 115 and explicit affine critical length 49.
+  missing: Prove the all-coefficient source-to-normal-form bridge, all ramification/base-cover factors, and exceptional coefficient strata. The formulas themselves remain OPEN.
+  boundary: The (u,v)=(2,3) cell is a mechanism test below the reviewed u+v>=16 hard-core bound; the larger-weight seed is not a Keller pair.
+  files:
+  - research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md
+  - research/r30-general-polar-rules/check_general_polar_rules.py
+  checker: research/r30-general-polar-rules/check_general_polar_rules.py
+
+- id: R30_HERMITE_ABSORPTION_GAP
+  status: OPEN
+  lane: R27-A
+  depends_on: [R30_SHARED_BAND_ZERO_BUDGET, R30_PRIMARY_INFINITY_FORMULA]
+  statement: Prove or refute that the local jets required to absorb the complete opposite-infinity polar budget are incompatible with the shared finite-degree native bands, via explicit confluent-Vandermonde/Hermite compatibility relations or a forced lambda=0.
+  strategy: Derive the next band's affine-linear jet conditions after earlier bands are fixed, compute the left-nullspace compatibility expressions, and use the all-branch norm Res_v(Psi_v,M Psi-s Psi_s) as an independent reference calculation.
+  success_condition: A uniform strict absorption gap yields affine critical points independent of mate degree; an exact critical-free survivor is reconstructed and sent to R28 rather than declared a counterexample.
+  boundary: A dimension count is not a contradiction; ell=1, arbitrary terminal A(W), the immersed endpoint and general RNS coverage remain outside this node.
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
@@ -3259,6 +3308,14 @@ blocked_inferences:
   status: BLOCKED-INFERENCE
   reason: 'No fixed-degree result is unrestricted JC2.'
   imported_from: docs/history/proof-graph-r26.yaml
+
+- id: weighted_chart_alone_counts_all_polar_branches
+  status: BLOCKED-INFERENCE
+  reason: 'The R29 fourfold audit found a legal C0=0 branch at z=infinity in the weight-(1,2) chart. Local polar accounting must use normalized branch completeness or an all-branch resultant/norm.'
+
+- id: independent_local_polar_maxima_add_globally
+  status: BLOCKED-INFERENCE
+  reason: 'Repeated roots share the same finite-degree native bands. A high-contact requirement at one root consumes zeros/jets of those bands and cannot be maximized independently at every other root; use global zero/Hermite compatibility instead.'
 
 critical_paths:
   current_primary:

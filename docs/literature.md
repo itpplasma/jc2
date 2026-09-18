@@ -11,7 +11,7 @@ It is not a status system. `PLAN.md` is the live dashboard,
 
 ## How the entries are verified
 
-Every DOI below was resolved against the Crossref API on 17 September 2026 and
+Every DOI present in the 17 September corpus was resolved against the Crossref API on 17 September 2026; the García Barroso--Gwoździewicz R30 addition was verified against the canonical Numdam record on 18 September 2026. The
 the authors, year, volume and pages printed here are the values Crossref
 returned. A DOI that does not resolve is not recorded. Where a work has no DOI
 or is unpublished, the entry says so and names the secondary source in which
@@ -41,6 +41,7 @@ opposite to the one the route needed.
 | Lang 1991 | J. Pure Appl. Algebra 72, 39-51, `10.1016/0022-4049(91)90128-O` | **Newton polygons of Jacobian pairs**: similar polygons, opposite-sign weights | The literal native adapter used by `R17_RNS_SHARED_SIGNED_FACE` is proved in this repository; the common-power principle is Lang's, not ours |
 | Abhyankar, van der Put, Heinzer, Sathaye 1994 | Proc. Indian Acad. Sci. Math. Sci. 104, 515-542, `10.1007/BF02867118` | Newton-Puiseux, Taylor-resultant and characteristic-pair remarks; the weight-(1,0) control `C=x^2y(y+1)^3`, `D=xy(y+1)` | - |
 | Oka 1983 | Kodai Math. J. 6, 419-433, `10.2996/kmj/1138036806` | Boundary obstructions; Cor. (6.2) support constraint; Rem. (6.4) critical-point filter | Its closing question (p. 432) was answered **against** the direction this repository needed; see section C |
+| García Barroso, Gwoździewicz 2010 | Ann. Inst. Fourier 60(2), 683-709, `10.5802/aif.2536` | Jacobian Newton polygons and polar invariants of plane branches; background language for the R30 branch-critical-value viewpoint | Its generic-polar/transversality setting is not the prescribed non-generic gradient polar used by R30; no Keller consequence is imported |
 | Briancon 1985 | **Unpublished manuscript**; the polynomial is printed in Artal Bartolo, Cassou-Nogues, Luengo, Cours Inst. Fourier S24 (1993), p. 12, and was read there | A critical-point-free polynomial with top homogeneous part `x^4y^6` | It is not a Keller pair: it supplies no second component, so it refutes a `P`-only critical-point inference and nothing more |
 | Artal Bartolo, Cassou-Nogues, Luengo 1993 | Cours Inst. Fourier S24, 11-23 (no DOI recorded) | Infinite families of critical-point-free polynomials in degrees 10, 16, `6n+4` | Shows no Newton-polygon classification of such polynomials exists |
 | Le, Weber 1994 | Kodai Math. J. 17, 374-381, `10.2996/kmj/1138040028` | Geometric approach with "no critical point" as standing hypothesis | Standing hypothesis, not a theorem about Keller pairs |
