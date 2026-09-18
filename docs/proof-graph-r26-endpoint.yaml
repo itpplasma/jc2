@@ -1,10 +1,10 @@
 metadata:
-  version: r26-endpoint-pole-matching-20260918
+  version: r26-endpoint-global-hermite-20260918
   repository_status: OPEN
   terminal_success: false
   inherits: [docs/proof-graph-r26-q13.yaml]
-  primary_frontier: R26_F2_ENDPOINT_PASSPORT_POLE_MATCHING
-  secondary_frontier: R26_F2_CONTACT_DEFLATED_ENDPOINT
+  primary_frontier: R26_F2_S211_GLOBAL_REMAINDER
+  secondary_frontier: R26_F2_S22_GLOBAL_REMAINDER
   fallback_frontier: R26_RS23_G42_PACKET
   full_gate: NOT_RUN
 
@@ -52,7 +52,7 @@ nodes:
 - id: R26_F2_ENDPOINT_ROOT_PASSPORTS
   status: AUTHOR-PROOF
   depends_on: [R26_F2_GLOBAL_DEPENDENT_NORMAL_FORM]
-  statement: Rational solvability of 5*c*A'+c'*A=K forces explicit root positions for the only two surviving quartic partitions.
+  statement: Rational solvability of 5*c*A'+c'*A=K forces explicit root positions for the only two surviving quartic root partitions.
   result:
     S22: a^2-3*a*b+b^2=0, equivalently (a+b)^2=5*a*b.
     S211: b+d=3*a and b*d=3*a^2.
@@ -75,6 +75,18 @@ nodes:
   checker: research/r26-degree125-frontier/check_f2_endpoint_pole_matching.py
   files: [research/r26-degree125-frontier/19-f2-endpoint-pole-matching.md]
 
+- id: R26_F2_ENDPOINT_GLOBAL_HERMITE_CONGRUENCE
+  status: AUTHOR-PROOF
+  depends_on: [R26_F2_ENDPOINT_POLE_MATCHING]
+  statement: Writing Delta for the product of distinct double-root factors and A=B/Delta, polynomiality of q36 is equivalent to Delta*c^2*D36+B lying in Delta*c^2*C[w]. Thus all local endpoint principal parts form one global Hermite congruence.
+  result:
+    S211: after scaling a=1 and q=w^2-3w+3, m211=w^2*(w-1)^5*q^2 has degree 11 and rem(m211*D36,m211)=K/(3*gamma^3), once m211*D36 is polynomial.
+    S211_double: the exact negative principal part is K/(3*gamma^3)*(w-1)^-5-2*K/(3*gamma^3)*(w-1)^-2; the orders -4,-3,-1 vanish.
+    S22: m22=w^2*(w-a)^5*(w-b)^5 has degree 12 and its D36 remainder is the prescribed affine polynomial K*((a+b)w-3ab)/(3*gamma^3*a^2*b^2) modulo a^2-3ab+b^2.
+  boundary: This is a compression of the required endpoint matching, not yet a proof that the literal D36 misses either target.
+  checker: research/r26-degree125-frontier/check_f2_passport_hermite_congruence.py
+  files: [research/r26-degree125-frontier/20-f2-passport-hermite-congruence.md]
+
 - id: R26_F2_ENDPOINT_PASSPORT_POLE_MATCHING
   status: OPEN
   depends_on:
@@ -83,11 +95,35 @@ nodes:
   - R26_F2_DEFLATED_COMMON_POWER_JET
   statement: Compute the required principal parts of [t^36]q_dep from the literal a=1 zero-row/native data on each exact root passport and compare them with the endpoint ODE prescription.
   strategy:
-  - S22: reduce by a^2-3ab+b^2=0 from the outset and match the s^-5,s^-4 coefficients simultaneously at both double roots.
-  - S211: scale a=1; first test the forced missing s^-4 coefficient at the double root, then the prescribed double poles at the two roots of z^2-3z+3.
-  - Use Q-jet elimination rather than treating late q_j values as endpoint interpolation freedoms.
-  - Preserve contact/non-contact separation; never divide by h or chi on contact cells.
+  - This local formulation is retained as a cross-check; the global Hermite-remainder nodes below are now the preferred implementation.
   success_condition: Exclude a passport by a principal-part mismatch, or reconstruct a literal polynomial endpoint-compatible survivor and move to the next global consumer.
+
+- id: R26_F2_S211_GLOBAL_REMAINDER
+  status: OPEN
+  depends_on:
+  - R26_F2_ENDPOINT_GLOBAL_HERMITE_CONGRUENCE
+  - R26_F2_ENDPOINT_QJET_ELIMINATION
+  - R26_F2_DEFLATED_COMMON_POWER_JET
+  statement: On S211, compute D36 from the literal a=1 zero-row/native data, simplify m211*D36 exactly, and test whether it is polynomial with remainder K/(3*gamma^3) modulo m211.
+  strategy:
+  - Keep q=w^2-3w+3 factored; no individual algebraic simple roots are needed.
+  - First test denominator clearance of m211*D36. Any surviving denominator excludes S211.
+  - If polynomial, compute the degree-<11 remainder. Every nonconstant coefficient must vanish and the constant must equal K/(3*gamma^3).
+  - Use the Q-jet elimination formulas for resonance bands instead of treating q_j values as free pivots.
+  - Preserve contact/non-contact separation when substituting the a=1 source lifts.
+  success_condition: Exact mismatch excludes S211; exact match must be reconstructed in literal native bands.
+
+- id: R26_F2_S22_GLOBAL_REMAINDER
+  status: OPEN
+  depends_on:
+  - R26_F2_ENDPOINT_GLOBAL_HERMITE_CONGRUENCE
+  - R26_F2_ENDPOINT_QJET_ELIMINATION
+  statement: On S22, compute m22*D36 in the quotient by a^2-3ab+b^2 and test its degree-<12 remainder against the prescribed affine target.
+  strategy:
+  - Reduce by the golden relation before coefficient expansion.
+  - Keep both double roots coupled in one quotient-ring calculation.
+  - A surviving denominator or any coefficient of degree >=2 in the remainder excludes S22.
+  success_condition: Exact mismatch excludes S22; exact match must be reconstructed in literal native bands.
 
 - id: R26_F2_CONTACT_DEFLATED_ENDPOINT
   status: OPEN
@@ -100,12 +136,13 @@ blocked_inferences:
 - The scalar endpoint ODE does not itself exclude F2; both root passports have exact rational solutions.
 - The non-contact shifted principal operator has no local pole obstruction because chi is a unit.
 - No late Q-side one-jet is free after its earlier zero-row Hermite equations are imposed.
+- The global Hermite congruence only packages necessary-and-sufficient finite pole cancellation; it does not prove the literal D36 misses the target.
 - A formal dependent normal form is not a legal source or target polynomial automorphism.
 - A row-system endpoint witness is not a Keller pair.
 - Fixed-degree F2 exclusion remains conditional on the imported standard-pair/complete-chain interface and would not prove unrestricted JC2.
 
 ranked_next_work:
-- Compute S211 [t^36]q_dep at the unique double root and test the exact zero s^-4 coefficient; then test the two fixed simple roots.
-- Compute the simultaneous S22 golden-passport fifth/fourth-order pole matching at both double roots.
+- Compute S211 m211*D36 and test denominator clearance plus the constant degree-11 remainder target.
+- Compute S22 m22*D36 modulo the golden relation and test the affine degree-12 remainder target.
 - Hostile-review the Q15 U-simple pole and global Q17/Q16/Q13 lifts before evidence promotion.
 - Use g=42 only after a proved F2 structural dead end.
