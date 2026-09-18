@@ -3079,6 +3079,18 @@ nodes:
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_later_filter.py
   - research/r29-local-repeated-root-polar/26-triple-two-one-simple-zero-later-filter-luna-review.md
 
+- id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G8_FILTER
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_LATER_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Record the exact g8 and H5=0 resultant filters in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
+  result: "On H5!=0, Q8 has degree 70 and 1694 terms, with shared m=b*h residual degree 53 and 589 terms. On H5=0, P6,P7,P8 in C2 have degrees 2,2,3; Res_C2(P6,P7)=576*h^21*m^3*q^10*R67 with R67 degree 68 and 284 terms, coprime to J5. These are finite filters only; later contacts and the common zero loci remain open."
+  boundary: This is an exact-computation-scoped g8/resultant filter, not a local bound or [3,2,1] closure. It remains restricted to the fixed packet-13 q=3, ell=0, r=2 cell and does not address other partitions, passports, source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/26-triple-two-one-simple-zero-g8-filter.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g8_filter.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
