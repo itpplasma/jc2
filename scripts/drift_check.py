@@ -12,6 +12,7 @@ Exit code 0 means no drift; 1 means at least one violation.
 """
 from __future__ import annotations
 
+import os
 import re
 import sys
 from pathlib import Path
@@ -79,7 +80,9 @@ def check_canonical(problems: list[str]) -> None:
 def check_no_parallel_dashboard(problems: list[str]) -> None:
     """A second status surface is how the project loses its single source."""
     for p in REPO.glob("*.md"):
-        if p.name == "PLAN.md" or p.name == "AGENTS.md" or p.name == "README.md":
+        if p.name in {"PLAN.md", "AGENTS.md", "README.md", "CLAUDE.md"}:
+            # CLAUDE.md is a symlink to AGENTS.md so the Claude and Codex
+            # entry points cannot drift apart; it is not a second dashboard.
             continue
         fail(problems, f"parallel top-level document: {p.name} (dashboards live in PLAN.md)")
     for pat in ("STATUS.md", "DASHBOARD.md", "PLAN2.md", "plan.md"):
@@ -259,6 +262,20 @@ def check_active_language(problems: list[str]) -> None:
                     )
 
 
+def check_claude_entry_point(problems: list[str]) -> None:
+    """CLAUDE.md must stay a symlink to AGENTS.md, not a divergent copy."""
+    path = REPO / "CLAUDE.md"
+    if not path.is_symlink():
+        fail(
+            problems,
+            "CLAUDE.md must be a symlink to AGENTS.md so the Claude and Codex "
+            "entry points cannot drift apart; a real file would be a second, "
+            "silently stale agent guide",
+        )
+    elif os.readlink(path) != "AGENTS.md":
+        fail(problems, f"CLAUDE.md points at {os.readlink(path)}, not AGENTS.md")
+
+
 def check_agents_pointers(problems: list[str]) -> None:
     agents = (REPO / "AGENTS.md").read_text(encoding="utf-8")
     for rel in ("PLAN.md", "docs/route-ledger.md", "docs/literature.md", "docs/proof-graph.yaml"):
@@ -277,6 +294,7 @@ def main() -> int:
     check_citations(problems)
     check_agent_surface(problems)
     check_active_language(problems)
+    check_claude_entry_point(problems)
     check_agents_pointers(problems)
     for line in summary:
         print(line)
