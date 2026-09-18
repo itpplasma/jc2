@@ -855,3 +855,11 @@ The independent fourfold review changed the methodological target. The finite He
 **Proposed general mechanism.** Replace independent partition maxima by Hermite compatibility of the shared native bands. The jets demanded at all repeated roots form confluent evaluation systems; the desired theorem must exhibit a nonzero compatibility relation (or force the residual parameter lambda to vanish), not merely count more conditions than coefficients. The reference calculation is the all-branch norm Res_v(Psi_v,M Psi-s Psi_s). A critical-free source surviving this P-only test goes to the R28 generic-time/de-Rham and vertical-polar filters.
 
 **Current use.** R30 does not retarget the primary lane. The immediate R29 repair remains the omitted C0=0 fourfold chart plus every quadratic-B allocation in [4,2]. R30-U1/U2 supply the branch-complete language for that repair; U3/U5 test whether the same mechanism scales beyond the small q=3 cell. Independent Luna review is required before any theorem promotion.
+
+**Retracted C0 candidate.** A temporary R29 C0=0 chart candidate was deleted
+after independent Luna audit found that its checker interpreted Singular's
+`reduce(1,std(I))` output backwards: the unit ideal reduces `1` to `0`.
+The chart identities and `I=7+nu` decomposition survive as conditional
+evidence, but the claimed unit-ideal certificate and `I<=13` bound are
+retracted. R30 note 03's residual system `F23=F24=F25=F26=0` is the live
+scope.
