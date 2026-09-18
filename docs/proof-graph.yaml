@@ -1404,8 +1404,10 @@ nodes:
   result: The B0=0 branch has local polar intersection at most 12; the remaining Hensel branch is empty on the legal locus. Hence the entire [5,1] multiplicity partition is excluded for arbitrary repeated-root position.
   boundary: Does not exclude the remaining degree-six multiplicity partitions [4,2], [4,1,1], [3,3], [3,2,1], [3,1,1,1], [2,2,2], [2,2,1,1], [2,1,1,1,1], nor r>2, ell=1 or the immersed g=1 endpoint.
   files:
-  - research/r29-q3-submersion-search/01-translated-five-one-newton-reduction.md
-  - research/r29-q3-submersion-search/check_fivefold_translated_newton_reduction.py
+  - research/r29-local-repeated-root-polar/01-fivefold-translated-newton-reduction.md
+  - research/r29-local-repeated-root-polar/check_fivefold_translated_newton_reduction.py
+  - research/r29-local-repeated-root-polar/02-fivefold-translated-high-contact-exclusion.md
+  - research/r29-local-repeated-root-polar/check_fivefold_translated_high_contact_exclusion.py
   - research/r24-common-prefix/17-q3-five-one-Bzero-exclusion.md
   - research/r24-common-prefix/check_q3_five_one_Bzero.py
   - research/r24-common-prefix/18-q3-full-five-one-exclusion.md
