@@ -53,31 +53,57 @@ Q_m : C[W]/(g) -> C[W]/(g),   [h] -> [m h^2 Wr(a,b)].                         (3
 
 ## 3. Theorem: leakage is an early, resonant, quadratic event
 
-**Theorem B (terminal chart only).** In system (T) with `g != 1`, the first leakage row `m` (the first `m` with `g` not dividing `h_m`) satisfies
+**Theorem B (terminal chart only; corrected endpoint split).** In system (T) with `g != 1`, let `m` be the first leakage row (the first `m` with `g` not dividing `h_m`). Then
 
 ```text
-m <= (delta-1)/2      and      g | h_m^2 Wr(a,b).                            (4)
+2m-1 <= delta-2, equivalently m <= (delta-1)/2.                              (4a)
 ```
 
-Equivalently: at every root `omega` of `g`, either `ord_omega h_m >= ord_omega g`, or `2 ord_omega h_m + ord_omega Wr(a,b) >= ord_omega g`.
+If the self-interaction occurs **strictly before** the Keller endpoint,
 
-*Proof.* If `m > (delta-1)/2` then `2m-1 > delta-2`, so by Lemma A(i) every row through `delta-1` is tangent and the endpoint has no lower term: `(delta-1) L(A_{delta-1},B_{delta-1}) = kappa/alpha`, so `g | kappa/alpha`, `g = 1`, contradicting the existence of a leakage row. Hence `2m-1 <= delta-2`, row `2m-1` is a homogeneous row, and its solvability is `F_{2m-1} in im L = g.C[W]`, which by Lemma A(ii) is (4). QED.
+```text
+2m-1 < delta-2,
+```
 
-**Corollary C (simple common critical point).** If `ord_omega g = 1`, leakage at `omega` requires `h_m(omega) != 0` and `Wr(a,b)(omega) = 0`. Since at such `omega`
+then row `2m-1` is homogeneous and
+
+```text
+g | h_m^2 Wr(a,b).                                                            (4b)
+```
+
+If instead
+
+```text
+2m-1 = delta-2
+```
+
+(which can occur only for odd `delta`), the self-interaction is the endpoint row itself and the correct condition is the inhomogeneous congruence
+
+```text
+[m h_m^2 Wr(a,b)] = [kappa/alpha]  in C[W]/(g),                              (4c)
+```
+
+up to the fixed sign convention used in (T). It is **not** legitimate in this endpoint-resonant case to replace (4c) by divisibility by `g`.
+
+*Proof.* If `2m-1 > delta-2`, Lemma A(i) leaves no lower forcing at the endpoint, so the endpoint would require a nonzero constant to lie in `im L=g.C[W]`, impossible for nonconstant `g). Thus (4a). Lemma A(ii) gives the first nonlinear forcing. When its row is homogeneous, solvability is exactly membership in `im L`, giving (4b). When it coincides with the endpoint, reduction modulo `g` equates that forcing class to the prescribed nonzero endpoint class, giving (4c). QED.
+
+**Important scope.** In the strongest R24 sector used by the current plan, `u` is even and `delta=2v-u` is even. Hence equality in (4c) is impossible by parity, so every first leakage self-interaction occurs strictly before the endpoint and (4b) is valid there.
+
+**Corollary C (simple common critical point, homogeneous self-interaction case).** Assume `2m-1<delta-2`. If `ord_omega g = 1`, leakage at `omega` requires `h_m(omega) != 0` and `Wr(a,b)(omega) = 0`. Since at such `omega`
 
 ```text
 (A'',B'')(omega) = g'(omega) (a,b)(omega) != 0,
 a B''' - b A''' = 2 g'(omega) Wr(a,b)(omega),
 ```
 
-`Wr(a,b)(omega)=0` says exactly that `(A'',B'')` and `(A''',B''')` are parallel at `omega`: the terminal normalization has a **degenerate cusp** there (`A_{2k}`, `k>=2`, or worse), never an ordinary `A_2` cusp.
+`Wr(a,b)(omega)=0` says exactly that `(A'',B'')` and `(A''',B''')` are parallel at `omega`. This is a **higher-degeneracy common critical point** of the terminal normalization; after suitable local target normalization it is compatible with ramphoid/higher cusp behaviour. The derivative-parallelism statement alone does not classify the analytic singularity type.
 
-**Corollary D.** If `g` is squarefree and `gcd(g, Wr(a,b)) = 1`, then (T) forces `g = 1` outright, i.e. packet 02's Branch I, with no native input.
+**Corollary D (even-`delta` / no endpoint-resonance case).** If `delta` is even, `g` is squarefree and `gcd(g, Wr(a,b)) = 1`, then (T) forces `g = 1` outright, i.e. packet 02's Branch I, with no native input. More generally the same conclusion holds whenever the first possible leakage self-interaction is known to occur strictly before the endpoint. For odd `delta`, the endpoint-resonant alternative (4c) must be treated separately.
 
 ## 4. Consequences for the standing packets
 
 - R27 packet 09's control `A=W^2, B=W^3` has `g=W`, `Wr(a,b)=6`. It satisfies row `D_0` only. By Corollary D the full finite system (T) has **no** polynomial solution for it (checker P1). It remains a valid negative control against target-side pole counting, but it is not a leakage survivor of the terminal system.
-- Packet 02 stated the leakage branch without constraint on `m` or `h_m`. Theorem B restricts it to `m <= (delta-1)/2` and to the resonant classes `[h]` with `Q_m[h] = 0`. The open node `R24_FIRST_LEAKAGE_DIVISIBILITY` is thereby sharpened to: **native support must exclude degenerate cusps at common critical points of the terminal normalization**, or exclude the nonzero classes in `ker Q_m`. Both are finite geometric statements about `(A,B)`.
+- Packet 02 stated the leakage branch without constraint on `m` or `h_m`. Theorem B restricts it to `m <= (delta-1)/2`. In the current strongest even-`delta` sector it further restricts leakage to the resonant classes `[h]` with `Q_m[h]=0`. For odd `delta`, a separate endpoint-resonant branch `Q_m[h]=[kappa/alpha]` can occur and must not be discarded. Thus `R24_FIRST_LEAKAGE_DIVISIBILITY` is sharpened, in the even-`delta` sector, to excluding the higher-degeneracy common-critical classes in `ker Q_m` by native support, or realizing one by a native jet.
 - Leakage is not a divisibility miracle to be proved row by row. It is the vanishing of a quadratic resonance class, and the endpoint is a prescribed nonzero class. The cohomological reading proposed in the second foreign-field sweep (Massey / anomaly / Livšic cycle) is therefore literal here: the "closed cycle" is the self-pairing at row `2m-1`, and the secondary obstruction is the map (3).
 
 ## 5. Predictions and checker
@@ -100,6 +126,11 @@ The precise statement, not the categorical one: (T) has no closed finite-state u
 
 ## 7. Scope
 
-Established at AUTHOR-PROOF scope: (1)-(4), Lemma A, Theorem B, Corollaries C, D, and the three exact instances.
+Established at AUTHOR-PROOF scope after the 18 September correction: (1)-(3), Lemma A, corrected Theorem B with the homogeneous-versus-endpoint split (4a)-(4c), Corollaries C and D at their stated restricted scopes, and the three exact instances.
 
 Not established: any statement in native `x,y` coordinates; exclusion of degenerate cusps from native support; `g = 1`; a polynomial inverse or a Keller counterexample.
+
+
+## 8. Critical correction recorded after master audit
+
+The first version of this packet incorrectly called row `2m-1` homogeneous whenever `2m-1 <= delta-2`. Equality is the Keller endpoint and is inhomogeneous. The corrected Theorem B above separates `2m-1<delta-2` from `2m-1=delta-2`. This does not change the current strongest R24 even-`delta` application, where equality is impossible by parity, but it invalidates the unrestricted wording of the old Theorem B/Corollaries C-D for odd `delta`. The checker instances all have `delta=4` and are unaffected.
