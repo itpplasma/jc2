@@ -1,7 +1,8 @@
-# R29 note 04 independent review
+# R29 note 04 Astra Max discovery audit
 
-18 September 2026. **FAIL WITH SCOPE.** This review audits the candidate
-uniform multiplicity-four bound in note 04 at the frozen commit
+18 September 2026. **DISCOVERY AUDIT — LUNA MAX REVIEW PENDING.** This Astra
+Max discovery audit examines the candidate uniform multiplicity-four bound in
+note 04 at the frozen commit
 `1cc8e9e9fb9caadc0cb5f5ece0df66e4e548eb06` (tree
 `cd4c76a26799ce02e4fe4d8d275dff46d81b1532`). It does not review unrestricted
 JC2.
@@ -90,7 +91,8 @@ separate bound at the other repeated root. The committed note only proves
 the one-unit contribution there when `B=b(u-a)^2` at the fourfold root.
 
 Consequently neither the complete `[4,2]` exclusion nor the uniform
-`[4,1,1]` exclusion is independently established by note 04.
+`[4,1,1]` exclusion is established by note 04. This discovery audit is not the
+mandatory independent Luna Max review.
 
 ## Scope and reopening condition
 
@@ -103,4 +105,4 @@ claimed.
 To reopen promotion, supply (i) a complete contact bound for the generic
 `C0=0` branch including all legal divisions, and (ii) coupled `[4,2]`
 accounting for every quadratic-`B` vanishing distribution. Freeze the
-repaired candidate and obtain a fresh independent review.
+repaired candidate and obtain a fresh independent Luna Max review.

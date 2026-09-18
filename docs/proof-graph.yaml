@@ -2792,7 +2792,7 @@ nodes:
 
 - id: R29_Q3_FOUR_TWO_EXCLUSION
   status: OPEN
-  review: research/r29-local-repeated-root-polar/05-uniform-fourfold-independent-review.md
+  review: research/r29-local-repeated-root-polar/06-uniform-fourfold-luna-max-review.md
   lane: R27-A
   statement: In the complete normalized smallest q=3, ell=0, r=2 source cell, the treated high-contact [4,2] branch with a double zero of B at the fourfold root is incompatible with source submersion.
   proof: Localizing at the multiplicity-four root without translating the source gives a reusable weight-(1,2) Hensel reduction. The b=0 and generic b!=0 strata have insufficient polar intersection. On the sole high-contact [4,2] branch, the second double root contributes one unit, so the fourfold Hensel contact would need nu=17. Exact characteristic-zero elimination of the fifth Hensel coefficient and the v^11,v^12 coefficients of the local resultant gives Groebner basis {A,B^2}, contradicting the legal branch B!=0.
@@ -2804,7 +2804,7 @@ nodes:
 
 - id: R29_Q3_UNIFORM_FOURFOLD_AUDIT
   status: EXACT-COMPUTATION-SCOPED
-  review: research/r29-local-repeated-root-polar/05-uniform-fourfold-independent-review.md
+  review: research/r29-local-repeated-root-polar/06-uniform-fourfold-luna-max-review.md
   lane: R27-A
   depends_on: [R29_Q3_FOUR_TWO_EXCLUSION, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Independent audit of R29 note 04's proposed uniform multiplicity-four bound and its [4,2]/[4,1,1] consequences.
@@ -2813,6 +2813,7 @@ nodes:
   files:
   - research/r29-local-repeated-root-polar/04-uniform-fourfold-exclusion.md
   - research/r29-local-repeated-root-polar/05-uniform-fourfold-independent-review.md
+  - research/r29-local-repeated-root-polar/06-uniform-fourfold-luna-max-review.md
   - research/r29-local-repeated-root-polar/check_uniform_fourfold_exclusion.py
   - research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py
   - research/r29-local-repeated-root-polar/local_polar.py

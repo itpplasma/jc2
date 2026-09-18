@@ -637,10 +637,11 @@ R29_Q3_UNIFORM_FOURFOLD_AUDIT:
   expect: PASS omitted C0=0 fourfold chart
   files:
     research/r29-local-repeated-root-polar/04-uniform-fourfold-exclusion.md: 1f70d2c5265c2e506160918ba587641c57a58d93186c4ed467f2b0042f953e06
-    research/r29-local-repeated-root-polar/05-uniform-fourfold-independent-review.md: 699d112ff573566621a91dea05946e42d86100e10688d50b0412d110897c75b4
+    research/r29-local-repeated-root-polar/05-uniform-fourfold-independent-review.md: b3bf85b1f9095329ca65d3208bdebeefeee1e5a8a05ea2c5728809e05e44832a
+    research/r29-local-repeated-root-polar/06-uniform-fourfold-luna-max-review.md: 0460c6257ef48a54365d1a27a427be22f998aa1203de4dd15c9be6410f440b06
     research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py: 398f396a5dd2720c1b3697575a7229f1605fa471e5cb9875634842cf494e6ca6
     research/r29-local-repeated-root-polar/check_uniform_fourfold_exclusion.py: 381aad05652cd5c8d3c275bd7fec647185715b53bc8bf716229c30b7767d8feb
     research/r29-local-repeated-root-polar/local_polar.py: 766122e1e9d14fff6fd07f8d7d5b88aae215df742f911366ceedc416c1db974e
   provenance: gate-run
   result: PASS
-  seconds: 0.22
+  seconds: 0.47

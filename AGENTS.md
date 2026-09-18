@@ -56,6 +56,11 @@ commit so PLAN.md and the other lane's results stay current; see
 docs/agent/research-workflow.md, "Delegated local research mode".
 Do not create another dashboard. PLAN.md remains the one live status surface.
 
+## Model routing and review
+
+Use Luna Max for coordinator/workers and mandatory independent review of every load-bearing candidate.
+Astra Max is not a reviewer; use it only after Luna fails or for new strategy,
+tactics, pivots, replanning, or route intervention. Assigned reviewers may make scoped repairs; coordinator validates, integrates, and promotes them.
 ## Evidence discipline
 Keep PROVED HERE, INDEPENDENT-PASS, AUTHOR-PROOF,
 EXACT-COMPUTATION-SCOPED, QUOTED-CHECKED, CONDITIONAL, REFUTED, and OPEN
