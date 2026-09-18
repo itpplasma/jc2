@@ -2,34 +2,15 @@
 
 18 September 2026. **OPEN.** Work directly on `main`. No polynomial inverse and no genuine characteristic-zero plane Keller counterexample has been obtained.
 
-## Terminal and evidence contract
+## Evidence contract
 
-For arbitrary `P,Q in C[x,y]` with `J(P,Q)=kappa in C*`, terminal success means either a polynomial inverse with all four identities or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate.
-
-Keep evidence labels distinct: `PROVED HERE`, `QUOTED-CHECKED`, `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`, `AUTHOR-PROOF`, `CONDITIONAL`, `OPEN`. A fixed-degree exclusion is never unrestricted JC2.
+Terminal success means a polynomial inverse with all four identities, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `QUOTED-CHECKED`, `EXTERNAL-EXACT-INDEPENDENTLY-AUDITED`, `AUTHOR-PROOF`, `CONDITIONAL`, and `OPEN` distinct. Fixed-degree exclusions are not unrestricted JC2.
 
 Primary graph: `docs/proof-graph-r26.yaml`.
 
-Current R26 notes:
+## Conditional degree reset
 
-```text
-00-72-108-external-audit-and-reset.md
-01-f2-toric-recurrence-crosswalk.md
-02-f2-primary-attachment-k5-k7.md
-03-f2-k6-deep-elimination-robust-normal-form.md
-04-f2-second-q18-hermite.md
-05-f2-contactfree-q17.md
-06-f2-contactfree-q16-cusp.md
-07-f2-contactfree-q16-hermite.md
-```
-
-all under `research/r26-degree125-frontier/`, with correspondingly named exact scoped checkers.
-
-## Conditional global degree reset
-
-The published GGHV complete-chain/census work leaves `(72,108)` (up to reversal) as the only degree pair below maximum degree `125`; Proposition 4.3 reduces its surviving row to two explicit Laurent/Newton systems. A 2026 exact-certificate artifact excludes both transcribed systems, with an independent public replay/adjudication.
-
-Repository evidence state:
+The published GGHV complete-chain/census work leaves `(72,108)` (up to reversal) as the only degree pair below maximum degree `125`; Proposition 4.3 reduces its surviving row to two Laurent/Newton systems. A 2026 exact-certificate artifact excludes both transcribed systems, with an independent public replay/adjudication.
 
 ```text
 GGHV reduction / Prop. 4.3             QUOTED-CHECKED external input
@@ -37,11 +18,11 @@ both transcribed systems impossible    EXTERNAL-EXACT-INDEPENDENTLY-AUDITED
 (72,108) impossible                    CONDITIONAL on GGHV exhaustiveness
 ```
 
-Therefore the primary fixed-degree frontier is conditionally `(75,125)` Family F2, not the older `g=36` `(2,3)` source-tree packets.
+Conditional on those interfaces, the first fixed-degree frontier is `(75,125)` Family F2, ratio `(3,5)`. GGHV Theorem 2.20 item (8), applied to the F2 step, gives `m_lambda=6,k0=3`; since the first P-edge is `[x r(xy^5)]^3`, the selected nonzero root of the quartic `r` has multiplicity exactly two.
 
-## Family F2 literal source system
+## Literal F2 system
 
-For `(deg P,deg Q)=(75,125)`, reduced ratio `(3,5)`, use
+Use
 
 ```text
 w=x y^5,
@@ -51,7 +32,7 @@ p=t^15 P,
 q=t^25 Q.
 ```
 
-The literal Keller recurrence is
+Then
 
 ```text
 E_k=sum_{i+j=k}[(i-15)p_i q_j'+(25-j)p_i' q_j],
@@ -62,25 +43,20 @@ E_36=-kappa.
 The first-edge factor is
 
 ```text
-R0=x r(w),
-deg r=4,
-r(0)!=0,
+R0=x r(w),  deg r=4, r(0)!=0,
 p0=lambda_P (w r)^3,
 q0=lambda_Q (w r)^5.
 ```
 
-GGHV Theorem 2.20 item (8), consumed as literature, gives for the F2 step `m_lambda=6,k0=3`; hence the selected nonzero root of the quartic `r` has multiplicity exactly two. Thus `r` has partition `[2,2]` or `[2,1,1]`.
-
-## Established R26 source reductions
-
-Exact literal rows K1--K7 plus corrected K6 give:
+The corrected K1--K7/K6 chain gives
 
 ```text
-- tuned double-root channel: impossible at Q18;
-- deep double-root channel: impossible at Q19;
-- every double root is robust;
-- P14=r^2 h,  deg h<=3;
-- P13=r s,    deg s<=7.
+- tuned double-root channel impossible at Q18;
+- deep double-root channel impossible at Q19;
+- every double root robust;
+- P14=r^2 h, deg h<=3;
+- P13=r s,   deg s<=7;
+- root partition only [2,2] or [2,1,1].
 ```
 
 Define
@@ -92,199 +68,191 @@ W=V-3hU,
 sigma=rad(r).
 ```
 
-The robust Q19/Q18 residues have the cusp normal form
+The robust residues are
 
 ```text
 F6=W^2-3U^3,
 F7=hF6+3U^2W,
 ```
 
-so every survivor satisfies
+so `sigma|U,W`.
+
+## Strongest global Q17/Q16 collapse
+
+The contact-free-only notes remain valid controls/subcases, but the stronger global packet is
 
 ```text
-sigma|U,V,W.
+research/r26-degree125-frontier/05-f2-q17-q16-hermite-collapse.md
+research/r26-degree125-frontier/check_f2_q17_q16_hermite.py
 ```
 
-Separate multiple and simple roots by
-
-```text
-d   = product of double roots,
-tau = product of simple roots,
-sigma=d tau,
-r=d^2 tau.
-```
-
-The second Q18 layer gives, after `U=d tau u`, `W=d tau v`,
-
-```text
-d^2 | h(v^2-3d tau u^3)+3d tau u^2v
-      -162 lambda_P^3 d P11 v.
-```
-
-Consequences:
-
-```text
-h(alpha)!=0 at a double root => u(alpha)=v(alpha)=0;
-e=d/gcd(d,h) divides u and v.
-```
-
-At an `h`-contact double root either `v(alpha)=0` or the exact `P11` Hermite value is
-
-```text
-162 lambda_P^3 d'(alpha)P11(alpha)
- =h'(alpha)v(alpha)+3d'(alpha)tau(alpha)u(alpha)^2.
-```
-
-## Contact-free class through Q17 and Q16
-
-For `gcd(d,h)=1`, the second-Q18 theorem upgrades the radical cusp congruence to
-
-```text
-r|U,V,W.
-```
+and should be consumed first.
 
 Write
 
 ```text
-U=r u,
-W=r v.
+r=d^2 tau,
+sigma=d tau,
+```
+
+where `d` is the squarefree double-root divisor and `tau` the simple-root divisor.
+
+### Q16 kills the W-simple h-contact escape
+
+At an h-contact double root, if `ord W=1`, the raw depth-nine Q16 leading polynomial has the unique order-three term `W^3`; every other term begins at order at least four, while Q16 polynomiality requires order at least eight. Hence globally
+
+```text
+r|W,
+r|hU,
+r|U^2.
+```
+
+Introduce polynomial quotients
+
+```text
+A=U^2/r,
+Y=hU/r,
+Z=W/r,
+```
+
+with exact syzygy
+
+```text
+hA=UY.
+```
+
+This supersedes the older five `gcd(d,h)` classes as the primary organization.
+
+### Q17 becomes one quadratic over C[w]/(r)
+
+Put
+
+```text
+X=81 lambda_P^3 P11.
+```
+
+The exact Q17 residue is
+
+```text
+Q8(X)=X^2-(3A+2hZ)X+L8=0 mod r,
+```
+
+where
+
+```text
+L8=3A^2-3hYA+6hAZ-UZ^2+h^2Z^2.
+```
+
+Its discriminant is
+
+```text
+Delta=-3A^2+12UY^2-12UYZ+4UZ^2.
+```
+
+In the abstract Artin quotient `C[w]/(r)`, the quadratic is locally soluble: at simple roots and double roots with `ord U>=2`, `Delta=0`; at U-simple double roots `Delta` is a unit. This is compatibility, not a native-support theorem for `P11`.
+
+### First Q16 Hermite residue and U-simple divisor
+
+The first Q16 residue after the quotient substitutions is
+
+```text
+H16=
+ 9A^2h-4AUZ-6AXh+2UXZ
+ +X^2h-2XZh^2+Z^2h^3.
+```
+
+It is automatic on the discriminant-zero residue fields. At a double root where `ord U=1`, put `t=X/A`; Q17 gives
+
+```text
+t^2-3t+3=0,
+```
+
+and Q16 forces
+
+```text
+3Y=2Z.
+```
+
+Define the squarefree U-simple double-root divisor
+
+```text
+a=d/gcd(d,u),
+U=sigma u.
 ```
 
 Then
 
 ```text
-s=(h^2+r u)/(3 lambda_P),
-P12=[h^3+r(v+3hu)]/(27 lambda_P^2).
+a|h,
+a|(3Y-2Z).
 ```
 
-The depth-five logarithmic resonance has the exact zero-row transport
+The intrinsic finite classes are now
 
 ```text
-L=eta t^5/(w r Ahat^(1/3)),
+S22 : deg a=0,1,2,
+S211: deg a=0,1.
 ```
 
-hence through depth nine
+When `a=1`, `U` has full order at all double roots and therefore
 
 ```text
-Bhat=Ahat^(5/3)-eta/(3wr)t^5 Ahat^(4/3)+O(t^10).
+r|U,V,W.
 ```
 
-### Q17
+### Final Q16 P10 pivot
 
-The literal Q17 numerator is
+Center the Q17 quadratic with
 
 ```text
-5 lambda_Q w (h v-81 lambda_P^3 P11)^2+r R17.
+C=X-hZ-(3/2)A.
 ```
 
-Thus, with
+There is an exact identity
 
 ```text
-E=h v-81 lambda_P^3 P11,
+4C^2-Delta=4Q8(X).
 ```
 
-polynomiality forces
+The coefficient of `P10` in the final Q16 Hermite layer is, up to a nonzero unit, `C`.
 
-```text
-sigma|E.
-```
+At a U-simple double root, `Delta=-3A^2` is nonzero, so `C` is a unit and the final Q16 equation determines the required `P10` value uniquely. There is therefore no pointwise contradiction on U-simple roots.
 
-Write `E=d tau z`.
+At simple roots and double roots with `ord U>=2`, the discriminant vanishes and the P10 pivot is nonunit. These are the remaining **discriminant-zero cells**.
 
-### Q16 first residue
+The contact-free Q17/Q16 notes `05-f2-contactfree-q17.md`, `06-f2-contactfree-q16-cusp.md`, and `07-f2-contactfree-q16-hermite.md` agree with this packet on their common scope; their V/NV classification is a useful control, but it is not the sharpest global organization.
 
-After the Q17 quotient is inserted, Q16 has one remaining denominator `r=d^2 tau`. Put
+## Primary open producer: discriminant-zero final Q16 layer
 
-```text
-q=v-3hu.
-```
+This is higher leverage than marching immediately to Q15, because depth ten introduces a new homogeneous resonance while the unresolved Q16 cells contain no new resonance.
 
-At a double root the first residue is the new cusp
+Exact next action:
 
-```text
-q^3+9 h tau z^2=0.
-```
+1. Work first in the class `a=1`, where `r|U,V,W` globally.
+2. Compute the **final** Q16 Hermite layer on:
+   - simple roots of `r`;
+   - double roots with `ord U>=2`.
+3. Reduce by the Q17 quadratic, `hA=UY`, and the already-known Q16 first residue before introducing any new variables.
+4. Determine whether the remaining condition forces a new divisibility, an exact `P10` Hermite value, or a contradiction with literal P10 support.
+5. Then treat `deg a>0`, carrying the unit-pivot P10 values on U-simple roots simultaneously with the discriminant-zero conditions.
+6. Only if all Q16 cells are compatible move to Q15/depth ten, explicitly adding the new resonance `(25-10)/5=3`.
 
-At the simple-root divisor,
-
-```text
-tau|q.
-```
-
-The first Q16 residue therefore does **not** force `d|z`; that tempting multiplicity upgrade is false.
-
-### Q16 derivative/Hermite layer
-
-The coefficient linear in the double-root divisor is exactly
-
-```text
-[d^1]N16
-=-90 tau z(-243 lambda_P^4 P10+q u w).
-```
-
-At a double root `alpha`, divisibility by `d^2` is equivalent to the cusp plus
-
-```text
-w C'
-+18 d' tau z(243 lambda_P^4 P10-q u w)=0,
-C=q^3+9h tau z^2.
-```
-
-Because `h tau` is nonzero on the contact-free double roots:
-
-```text
-z=0 <=> q=0.
-```
-
-Hence every double root has one of two exact Q16 types:
-
-```text
-V  : q=z=0; Q16 imposes no P10 value there.
-NV : q,z !=0; Q16 determines P10 uniquely by
-     243 lambda_P^4 P10
-      =q u w-w C'/(18 d' tau z).
-```
-
-Therefore the contact-free branch has only five global Q16 patterns up to relabeling:
-
-```text
-S22 : VV, V-NV, NV-NV;
-S211: Vss, NVss,
-```
-
-where `ss` also carries `tau|q` at the two simple roots.
-
-## Primary open producer: Q15 with the new depth-ten resonance
-
-Depth ten is special because `(25-10)/5=3` is integral: a new homogeneous resonance may appear. The exact depth-five transport must **not** be extrapolated past depth nine without adding this new mode.
-
-Attack the five contact-free Q16 patterns separately:
-
-1. introduce the genuine depth-ten resonance explicitly;
-2. impose `tau|q`, every V condition `q=z=0`, and every NV `P10` Hermite value before expansion;
-3. compute the first literal Q15 residue and its dependence on the new resonance;
-4. determine whether one global resonance scalar can repair all required local conditions;
-5. exclude a pattern by an exact compatibility/resultant certificate or reconstruct its exact source-band survivor.
-
-Only after this contact-free system is consumed return to the remaining h-contact classes (`S22` contact degree 1 or 2; `S211` contact degree 1), where the second-Q18 `P11` Hermite value is already available.
+Do not replace this by a raw full `St(75,125)` Groebner computation.
 
 ## Fallback and branch audit
 
-If the F2 route reaches a proved structural dead end, the standing `(2,3)` fallback is `g=42`; its narrow packet is `(u,v,e)=(10,32,53)`, `106<=mu<=116`, with the unique `mu=116` infinity packet `(116,1,117,118)`.
+If the F2 route reaches a proved structural dead end, the standing `(2,3)` fallback is `g=42`, with narrow packet `(u,v,e)=(10,32,53)`, `106<=mu<=116`; the `mu=116` infinity packet is `(116,1,117,118)`.
 
-All four R22 worker refs remain strict ancestors of `main`. The R16 controller has only one stale pre-R24 bookkeeping commit and is over one hundred commits behind; its mathematical content was already consumed. No merge is justified.
+All four R22 worker refs remain strict ancestors of `main`. The R16 controller has one stale pre-R24 bookkeeping commit and is far behind; its mathematical evidence was already consumed. No merge is justified.
 
-## Stop list and ranked tactics
+## Ranked tactics
 
-Do not repeat broad carrier sweeps, raw `St(75,125)` Groebner calculations, `g=36` decorated source trees, unsupported later-band endpoints, or the false normalization dropping the `w` factor. Keep all resonance modes unless an exact row removes them.
-
-Ranked tactics:
-
-1. **Primary:** derive Q15 on the five contact-free V/NV patterns with the depth-ten resonance included.
-2. **Then:** close the remaining h-contact classes with their exact P11 Hermite jets.
-3. **Review:** hostile-review notes 03--07 and replay their scoped exact checkers before promoting beyond `AUTHOR-PROOF`.
-4. **External dependency:** audit the `(72,108)` certificate chain if internal promotion becomes strategically necessary.
-5. **Fallback:** continue the `g=42` packet only after a proved F2 structural dead end.
-6. **Constructive symmetry:** explicitly reconstruct every exact survivor.
+1. **Primary:** finish the discriminant-zero Q16 Hermite layer, starting with `a=1`.
+2. **Then:** combine U-simple P10 pivots with discriminant-zero conditions for `deg a>0`.
+3. **Only then:** move to Q15 with the new depth-ten resonance explicitly included.
+4. **Review:** hostile-review the global Q17/Q16 collapse and its checker before promoting beyond `AUTHOR-PROOF`.
+5. **External dependency:** audit `(72,108)` internally only if promotion becomes strategically necessary.
+6. **Fallback:** use `g=42` only after a proved F2 dead end.
+7. **Constructive symmetry:** reconstruct every exact survivor.
 
 Stop only for a full polynomial inverse or a genuine polynomial Keller counterexample with rigorous noninvertibility.
