@@ -59,6 +59,9 @@ DEPRECATED_ACTIVE_PATTERNS = (
     (re.compile(r"\bworker\b", re.IGNORECASE), "research agent"),
     (re.compile(r"\bcontroller\b", re.IGNORECASE), "coordinator"),
     (re.compile(r"\boracle\b", re.IGNORECASE), "reference checker/independent verifier"),
+    (re.compile(r"\bproducer\b", re.IGNORECASE), "construction method/derivation"),
+    (re.compile(r"\bblocker\b", re.IGNORECASE), "open dependency"),
+    (re.compile(r"\bkill\b", re.IGNORECASE), "invalidate/refute"),
 )
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'`\],;)]+")
 
