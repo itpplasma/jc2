@@ -40,6 +40,26 @@ REVIEW_PATH_REQUIRED = {
 # "pending" until a reviewer looks at it; the count is reported in PLAN.md.
 REVIEW_PENDING_OK_PREFIX = "AUTHOR-PROOF"
 PLAN_MAX_STATUS_LINES = 4
+AGENTS_MAX_LINES = 110
+AGENTS_MAX_BYTES = 12000
+ACTIVE_STYLE_FILES = [
+    "AGENTS.md",
+    "PLAN.md",
+    "docs/agent/research-workflow.md",
+    "research/AGENTS.md",
+]
+DEPRECATED_ACTIVE_PATTERNS = (
+    (re.compile(r"\\bterminal\\b", re.IGNORECASE), "full-scope/reduced/final, as appropriate"),
+    (re.compile(r"\\bhostile\\b", re.IGNORECASE), "stress-test/independent robustness"),
+    (re.compile(r"\\bfalsifier\\b", re.IGNORECASE), "failure criterion"),
+    (re.compile(r"\\bblacklist\\b", re.IGNORECASE), "record as retired/invalid"),
+    (re.compile(r"\\battack\\b", re.IGNORECASE), "approach/analyze/investigate"),
+    (re.compile(r"\\bexploit\\b", re.IGNORECASE), "use/apply"),
+    (re.compile(r"\\bleakage\\b", re.IGNORECASE), "residual class/cokernel class"),
+    (re.compile(r"\\bworker\\b", re.IGNORECASE), "research agent"),
+    (re.compile(r"\\bcontroller\\b", re.IGNORECASE), "coordinator"),
+    (re.compile(r"\\boracle\\b", re.IGNORECASE), "reference checker/independent verifier"),
+)
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'`\],;)]+")
 
 
@@ -175,6 +195,67 @@ def check_citations(problems: list[str]) -> None:
                 )
 
 
+def check_agent_surface(problems: list[str]) -> None:
+    """Keep the always-loaded agent guide small and task-routed."""
+    path = REPO / "AGENTS.md"
+    text = path.read_text(encoding="utf-8")
+    lines = text.splitlines()
+    size = len(text.encode("utf-8"))
+    if len(lines) > AGENTS_MAX_LINES:
+        fail(
+            problems,
+            f"AGENTS.md has {len(lines)} lines (limit {AGENTS_MAX_LINES}); "
+            "move detailed research procedure to docs/agent/research-workflow.md",
+        )
+    if size > AGENTS_MAX_BYTES:
+        fail(
+            problems,
+            f"AGENTS.md has {size} bytes (limit {AGENTS_MAX_BYTES}); "
+            "keep it as a compact task router",
+        )
+
+    required = (
+        "## Task routing",
+        "Git-only",
+        "docs/agent/research-workflow.md",
+        "scripts/proof_context.py",
+    )
+    for marker in required:
+        if marker not in text:
+            fail(problems, f"AGENTS.md is missing task-routing marker: {marker}")
+
+    lower = text.lower()
+    for phrase in (
+        "read these four files before anything else",
+        "read these files before anything else",
+        "read the complete proof graph before",
+    ):
+        if phrase in lower:
+            fail(
+                problems,
+                "AGENTS.md reintroduced blanket context loading; use progressive "
+                "task-scoped context instead",
+            )
+
+
+def check_active_language(problems: list[str]) -> None:
+    """Active instructions use literal math/engineering terms, not legacy metaphors."""
+    for rel in ACTIVE_STYLE_FILES:
+        path = REPO / rel
+        if not path.is_file():
+            fail(problems, f"active agent/style file missing: {rel}")
+            continue
+        for lineno, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            for pattern, replacement in DEPRECATED_ACTIVE_PATTERNS:
+                if pattern.search(line):
+                    fail(
+                        problems,
+                        f"{rel}:{lineno} uses deprecated project jargon "
+                        f"{pattern.pattern!r}; prefer {replacement}. Historical source "
+                        "files and stable identifiers are not rewritten by this check.",
+                    )
+
+
 def check_agents_pointers(problems: list[str]) -> None:
     agents = (REPO / "AGENTS.md").read_text(encoding="utf-8")
     for rel in ("PLAN.md", "docs/route-ledger.md", "docs/literature.md", "docs/proof-graph.yaml"):
@@ -191,6 +272,8 @@ def main() -> int:
     check_graph(problems)
     check_review_field(problems, summary)
     check_citations(problems)
+    check_agent_surface(problems)
+    check_active_language(problems)
     check_agents_pointers(problems)
     for line in summary:
         print(line)
