@@ -40,7 +40,7 @@ JC2 (proper plus etale gives a finite cover of the simply connected plane).
 
 ## 2. Checker record
 
-`check_trace_residue_bridge.py`, SymPy, 16 identity checks, 0 failures.
+`check_trace_identity_controls.py`, SymPy, 16 identity checks, 0 failures.
 Predictions stated in the file header before the run; all held:
 
 | Control | `mu` | escape | witnessed |

@@ -2442,6 +2442,14 @@ nodes:
   success_condition: An inequality between principal-part coefficients and free branch coefficients, or a mismatch of degrees in c.
   kill_condition: The principal parts are determined by the same face data as the R17 residues (R17_RESIDUE_METHOD_BOUNDARY).
   boundary: Statement taken verbatim from the PLAN.md R27-A item of 18 September 2026; nothing here is proved.
+  files:
+  - research/r27-trace-residue/00-identity-and-crux.md
+  - research/r27-trace-residue/check_trace_identity_controls.py
+  - research/r27-trace-residue/01-trace-residue-bridge.md
+  - research/r27-trace-residue/check_trace_residue_bridge.py
+  - research/r27-trace-residue/02-rns-split-cluster-trace-bound.md
+  - research/r27-trace-residue/check_rns_split_trace_bound.py
+  note: Two independent derivations of the identity exist (packet 00, Groebner-oracle checker; packet 01, finite trace detector). Each author cross-reviews the other's before any status above OPEN.
 
 - id: R26_F2_CONSTRUCTION_ORACLE
   status: OPEN
