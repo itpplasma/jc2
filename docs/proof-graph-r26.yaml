@@ -1,11 +1,11 @@
 metadata:
-  version: r26-degree125-frontier-20260918c
+  version: r26-degree125-frontier-20260918d
   repository_status: OPEN
   terminal_success: false
   inherits:
   - docs/proof-graph-r25-source-degree.yaml
   scope: unrestricted JC2 strategy reset plus standing R25 (r,s)=(2,3) fallback
-  primary_frontier: R26_F2_ACTUAL_SUPPORT_STANDARDIZATION
+  primary_frontier: R26_F2_FOUR_STRATA_HERMITE
   secondary_frontier: R26_RS23_G42_PACKET
   full_gate: NOT_RUN
 
@@ -54,9 +54,9 @@ nodes:
   status: CONDITIONAL-LITERATURE-FRONTIER
   depends_on:
   - R26_72108_EXTERNAL_EXCLUSION
-  statement: Conditional on the published degree/corner-chain classification and the audited degree-(72,108) exclusion, the first maximum-degree-125 candidate is the Family-F2 row with degree pair (75,125), gcd 25, reduced ratio (3,5), and initial corner A0=(5,20), up to swapping conventions.
+  statement: Conditional on the published degree/corner-chain classification and the audited degree-(72,108) exclusion, the first maximum-degree-125 candidate is the Family-F2 row with degree pair (75,125), gcd 25, reduced ratio (3,5), A0=(5,20), A0'=(1,0), A1=(7/5,2), up to swapping conventions.
   result: This is globally lower degree than the next (2,3) packet (84,126), so it is the highest-value fixed-degree frontier for unrestricted JC2.
-  boundary: The exact F2 row must be imported from the primary complete-chain source before it becomes a load-bearing repository theorem. Public research summaries are guidance, not proof imports.
+  boundary: The fixed-degree frontier is conditional on the published reduction/classification and the external degree-(72,108) exclusion; neither is PROVED HERE.
   files:
   - research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md
 
@@ -64,45 +64,88 @@ nodes:
   status: AUTHOR-PROOF
   depends_on:
   - R26_MAX125_F2_FRONTIER
-  statement: For the normalized F2 source edge w=x*y^5, the toric chart x=w*t^-5,y=t gives P=t^-15 p,Q=t^-25 q and E_k=sum_{i+j=k}[(i-15)p_i q_j'+(25-j)p_i' q_j], with E_k=0 for k<36 and E_36=-kappa. If p0=lambda_P R^3, q0=lambda_Q R^5 and deg R=4, the rational common-power particular is uniquely forced at depths 1..4 because every homogeneous residual obeys 5R h'-(25-d)R'h=0 and no nonzero rational solution exists for d=1..4. Polynomiality of the literal q-bands therefore forces the K2/K3/K4 divisibility conditions. At d=5 the first kernel is exactly span(R^4).
-  result: The endpoint row 36, common-power bands Q24..Q21, K2/K3/K4 source divisibility, and first five-periodic resonance are consequences of the literal source Keller recurrence once the normalized F2 support packet has been legally reached. The corrected depth-five support shift makes the resonance shear polynomial rather than forcing it to zero.
-  boundary: This still does not prove that an arbitrary actual degree-(75,125) Keller pair is carried by the published standardization into exactly the normalized F2 support packet with every coefficient guard used here. Later K5/K7 conditions also must be transported as quotient/invariant statements, not through a chosen shear representative.
+  statement: For the F2 first edge R0=x*r(w), w=x*y^5, deg r=4 and r(0)!=0. In the toric chart x=w*t^-5,y=t the raw leading coefficients are p0=lambda_P*(w*r)^3 and q0=lambda_Q*(w*r)^5, not powers of r alone. The literal recurrence is E_k=sum_{i+j=k}[(i-15)p_i q_j'+(25-j)p_i' q_j], E_k=0 for k<36 and E_36=-kappa. Rational uniqueness at depths 1..4 follows from the simple w=0 zero of c=w*r, and polynomiality forces the displayed K2/K3/K4 divisibilities. At d=5 the raw kernel span((w*r)^4) becomes the literal quotient span(r^4) after the first-lattice-point support shift.
+  result: K1--K4 and the first resonance follow from the literal first-edge source data. The earlier R26 raw normalization dropping w^3,w^5 was corrected; no unsupported far depth-five band endpoint is now used.
+  boundary: This does not by itself prove the published complete-chain theorem or the conditional degree-(75,125) reduction.
   checker: research/r26-degree125-frontier/check_f2_first_resonance_crosswalk.py
   files:
   - research/r26-degree125-frontier/01-f2-toric-recurrence-crosswalk.md
   - research/r26-degree125-frontier/check_f2_first_resonance_crosswalk.py
 
-- id: R26_F2_ACTUAL_SUPPORT_STANDARDIZATION
-  status: OPEN
+- id: R26_F2_CHAIN_DOUBLE_ROOT
+  status: AUTHOR-PROOF-CONSUMING-LITERATURE
   depends_on:
   - R26_MAX125_F2_FRONTIER
-  - R26_F2_TORIC_RECURRENCE_CROSSWALK
-  statement: Prove or refute that the published legal standardization of an actual degree-(75,125) Family-F2 Keller pair lands in the exact literal support packet consumed by the R26 toric recurrence and the corrected later F2 source-band obstructions.
-  first_unsupported_implication: The exact normalized-packet recurrence does not itself prove that every standardizing coordinate change preserves the native coefficient windows, nonvanishing guards, and depth-five quotient datum used later.
-  strategy:
-  - Import the F2 j=1 complete chain and coordinate changes exactly from the primary source.
-  - Track each support vertex/band and nonzero coefficient through every legal coordinate change.
-  - Identify R, P14, P13, P12, P11 and the depth-five quotient intrinsically on the standardized actual pair.
-  - Carry the quotient class modulo span(R^4), not a chosen target-shear representative, into the corrected K5/K7 Hermite conditions.
-  - Identify the first later condition invariant under every allowed standardization choice.
-  success_condition: Either attach an actual F2 Keller survivor to the exact K5/K7 source obstructions and derive a contradiction, or produce an exact refusal theorem that becomes a new global source constraint; a fully consistent reconstruction is a constructive counterexample lane.
+  statement: Consuming the published F2 type-II.b complete-chain formula with (rho,sigma)=(5,-1), l0=1, m=3 and A1=(7/5,2) forces m_lambda=6 and k0=3. Since the P edge is [x*r(xy^5)]^3 and the selected edge root lambda is nonzero, rho=lambda^5 is a root of r of multiplicity exactly two.
+  result: The quartic r has multiplicity partition [2,2] or [2,1,1].
+  boundary: The complete-chain theorem and Family-F2 census are imported literature statements, not proved in this repository.
+  checker: research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
   files:
-  - research/r26-degree125-frontier/00-72-108-external-audit-and-reset.md
-  - research/r26-degree125-frontier/01-f2-toric-recurrence-crosswalk.md
+  - research/r26-degree125-frontier/02-f2-primary-attachment-k5-k7.md
+
+- id: R26_F2_ACTUAL_K5
+  status: AUTHOR-PROOF
+  depends_on:
+  - R26_F2_TORIC_RECURRENCE_CROSSWALK
+  - R26_F2_CHAIN_DOUBLE_ROOT
+  statement: The literal depth-five row has Q20=(5/3)(lambda_Q/lambda_P)r^2 P10 + w*N5/r^10 + gamma*r^4 with the explicit N5 recorded in note 02. Since Q20 is polynomial and gcd(w,r)=1, every actual standardized F2 pair satisfies r^10|N5. At any double root, K3--K5 exclude A=ord(P14)=3 and reduce the survivors to robust R:(A>=4,B>=2), tuned T:(A=5,B=1,C=0), or deep D:(A>=6,B=1,C>=1).
+  result: K5 is attached directly to the actual literal first-edge source; no complete second-edge carrier support theorem is needed for this implication.
+  checker: research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
+  files:
+  - research/r26-degree125-frontier/02-f2-primary-attachment-k5-k7.md
+  - research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
+
+- id: R26_F2_TUNED_K7_EXCLUSION
+  status: AUTHOR-PROOF
+  depends_on:
+  - R26_F2_ACTUAL_K5
+  statement: The exact log-transport equation carries the depth-five resonance through depth seven. On the tuned K5 cell the literal Q18 common-power part has an unavoidable pole of order six with coefficient rho*25*c5*lambda_Q*q1^3/(486*lambda_P^4*r2^7); the resonance correction is regular and cannot cancel it.
+  result: The tuned T branch is impossible. Every double root of r is robust R or deep D.
+  checker: research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
+  files:
+  - research/r26-degree125-frontier/02-f2-primary-attachment-k5-k7.md
+  - research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
+
+- id: R26_F2_QUARTIC_COLLAPSE
+  status: AUTHOR-PROOF
+  depends_on:
+  - R26_F2_CHAIN_DOUBLE_ROOT
+  - R26_F2_TUNED_K7_EXCLUSION
+  statement: At simple roots K3/K4 force ord(P14)>=2 and ord(P13)>=1; at double roots the R/D classification forces ord(P14)>=4. Hence r^2|P14. Writing P14=r^2*h, the literal weight-14 degree bound gives deg P14<=11 and therefore deg h<=3. K4 further implies r|P13^2. The only global root strata are RR, DR, Rss and Dss; DD is impossible because two deep double roots would force at least four zeros of h.
+  result: The former open-ended actual-support/carrier attachment problem has collapsed to four finite original-source Hermite strata.
+  checker: research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
+  files:
+  - research/r26-degree125-frontier/02-f2-primary-attachment-k5-k7.md
+  - research/r26-degree125-frontier/check_f2_actual_k5_k7_frontier.py
+
+- id: R26_F2_FOUR_STRATA_HERMITE
+  status: OPEN
+  depends_on:
+  - R26_F2_QUARTIC_COLLAPSE
+  statement: Decide whether any of the four exact global source strata RR, DR, Rss, Dss can satisfy the literal K4--K7 rows and all native band-degree constraints simultaneously.
+  first_unsupported_implication: No exact finite Hermite/cokernel certificate has yet excluded or reconstructed all four strata.
+  strategy:
+  - Substitute P14=r^2*h with deg h<=3 into the exact literal K4--K7 expressions.
+  - Parameterize RR, DR, Rss and Dss by their forced root jets in P13 and P12.
+  - Use only literal degree bounds derivable from the actual source, not carrier over-approximations or unsupported second-edge endpoints.
+  - Compute the first finite Hermite/cokernel determinant or resultant for each stratum.
+  - Kill an inconsistent stratum by an exact certificate; reconstruct any survivor and march only that survivor to the next literal row.
+  success_condition: All four strata are excluded, or an exact compatible survivor is lifted far enough to become a new source theorem or constructive counterexample lane.
+  files:
+  - research/r26-degree125-frontier/02-f2-primary-attachment-k5-k7.md
 
 blocked_inferences:
-- The external degree-(72,108) exclusion is not PROVED HERE merely because two public repositories agree; its exact evidence and GGHV dependency must remain visible.
-- The GGHV Proposition 4.3 reduction is a published input, not recreated by the external certificate.
-- The current R24/R25 terminal nodal-cubic machinery is specialized to the standing (r,s)=(2,3) sector and may not be applied to the (3,5) F2 frontier without a new bridge.
-- K2/K3/K4 are forced only after the normalized F2 support packet is legally reached; this note does not prove the standardization/support transport from an arbitrary degree-(75,125) counterexample.
-- The depth-five resonance scalar is not killed by literal polynomiality after the corrected support shift; the invariant datum is a quotient class modulo span(R^4).
-- A later carrier/K5/K7 condition cannot be consumed unless it is shown invariant under the legal standardization and well-defined on that quotient.
+- The external degree-(72,108) exclusion is not PROVED HERE merely because public repositories agree; its exact evidence and GGHV dependency must remain visible.
+- The published complete-chain theorem and F2 census are imported interfaces, not repository proofs.
+- The corrected raw toric leading factor is c=w*r; do not revert to p0=lambda_P*r^3,q0=lambda_Q*r^5.
+- Do not assume far endpoints for depth-five or later bands from an unproved second-edge/carrier attachment.
+- The depth-five resonance scalar is not killed by literal polynomiality; the invariant datum is a quotient class modulo span(r^4).
+- The R24/R25 nodal-cubic machinery is specialized to the (2,3) sector and does not transfer automatically to the (3,5) F2 frontier.
 - The g=42 packets are a live (2,3)-sector fallback, not the globally first fixed-degree target after conditional closure of (72,108).
-- No exact certificate for a fixed degree pair is an unrestricted proof of JC2.
+- No fixed-degree exact certificate is an unrestricted proof of JC2.
 
 ranked_next_work:
-- Read and import the primary Family-F2 j=1 standardization for degree (75,125), including every coordinate transformation, support guard and nonzero coefficient.
-- Prove the actual standardized-pair literal support dictionary through depth five. Do not redo K1-K4 algebra: it is now forced by R26_F2_TORIC_RECURRENCE_CROSSWALK once the support packet is established.
-- Transport the depth-five quotient modulo span(R^4) into the corrected K5/K7 Hermite system and locate the first condition invariant under all legal choices.
-- Independently, keep the g=42 first packet as a regression/fallback and use the exact (116,1,117,118) infinity passport only if the (3,5) standardization lane stalls.
-- Do not spend further frontier time on g=36 decorated source trees unless the external degree-(72,108) exclusion or the GGHV reduction is specifically being hostile-audited.
+- Close RR, DR, Rss and Dss by exact Hermite/divisibility computations after substituting P14=r^2*h, deg h<=3.
+- March only exact surviving strata to later literal rows; do not reopen broad carrier sweeps.
+- Independently audit the (72,108) external certificate chain if promotion of the conditional degree reset becomes strategically necessary.
+- Keep the g=42 first packet as fallback only if the F2 four-strata route reaches a proved structural dead end.
