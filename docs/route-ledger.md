@@ -934,8 +934,29 @@ polar units. The reviewed triple-root local bundle supplies `I_a<=14`, while
 the fixed smallest-q3 polar-budget node requires `24` additional opposite
 units. The exact checker and fresh Luna review thus give
 `I_a+I_p+I_q+I_r<=14<24`, closing only the fixed packet-13
-`q=3, ell=0, r=2` `[3,1,1,1]` partition. `[3,3]` and `[3,2,1]`, other
-passports and source cells, and unrestricted JC2 remain open.
+`q=3, ell=0, r=2` `[3,1,1,1]` partition. `[3,2,1]`, other passports and
+source cells, and unrestricted JC2 remain open; the separate `[3,3]` closure is
+recorded below.
+
+**R29 `[3,3]` partition accounting — independently reviewed, 19 September 2026.**
+For nonzero global quadratic band `B`, the degree-two root-order exhaustion gives
+the six allocations `(0,0),(1,0),(0,1),(1,1),(2,0),(0,2)`, with reviewed local
+totals `4,5,5,6,16,16`, all below the fixed opposite budget `24`. On the
+shared-band stratum `B=0`, the position-honest coupled checker shows that the
+simultaneous conditions for both roots to exceed `8` saturate to the unit ideal
+after retaining `h*w!=0`; hence one root has contribution at most `8` and the
+other at most `14`, giving `22<24`. Fresh Luna reviews independently checked
+both pieces. This closes only the fixed packet-13 `q=3, ell=0, r=2` `[3,3]`
+partition; no other passport or unrestricted conclusion is claimed.
+
+**R29 `[3,2,1]` position-honest partial reduction — independently reviewed, 19 September 2026.**
+At actual roots `a,c,d`, the partition separations `h*q*(h+q)!=0` make the
+simple-root local ideal a unit. The quadratic-band allocations `(0,0),(1,0),
+(2,0)` and `B=0` are below the fixed `24`-unit budget using the reviewed
+triple-root and double-root inputs; the double-zero `C1=0` subchart is also
+bounded by the exact coefficient replay. The simple-zero chart and the
+exceptional double-zero chart `C1=2h^3q` remain OPEN, so this is a reviewed
+partial reduction rather than a `[3,2,1]` closure.
 
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are

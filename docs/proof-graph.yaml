@@ -3010,6 +3010,36 @@ nodes:
   - research/r29-local-repeated-root-polar/18-triple-root-3-1-1-1-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_1_1_1_accounting.py
 
+- id: R29_Q3_TRIPLE_THREE_PARTITION
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/22-triple-three-three-nonzero-B-luna-review.md
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Exclude the fixed normalized packet-13 q=3, ell=0, r=2 opposite-face partition [3,3] by combining the nonzero-B allocation ledger with the coupled B=0 certificate.
+  result: "For B!=0, the exhaustive degree-two allocations have totals 4,5,5,6,16,16<24. For B=0, simultaneous contribution >8 at both roots would force the exact position-honest k2 system whose saturation by h*w is the unit ideal; hence one root contributes at most 8 and the other at most 14, giving 22<24."
+  boundary: This is an exact-computation-scoped closure of only the fixed normalized packet-13 q=3, ell=0, r=2 [3,3] partition. It relies on the reviewed triple-root local bundle and fixed 24-unit budget; it does not close [3,2,1], other passports or source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/20-triple-three-three-Bzero-coupling.md
+  - research/r29-local-repeated-root-polar/21-triple-three-three-nonzero-B-accounting.md
+  - research/r29-local-repeated-root-polar/21-triple-three-three-Bzero-luna-review.md
+  - research/r29-local-repeated-root-polar/22-triple-three-three-nonzero-B-luna-review.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_3_Bzero_coupling.py
+  - research/r29-local-repeated-root-polar/check_triple_root_3_3_nonzero_B_accounting.py
+
+- id: R29_Q3_TRIPLE_TWO_ONE_PARTIAL
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/20-triple-two-one-double-partial-luna-review.md
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Record the reviewed position-honest partial reduction for the fixed normalized packet-13 q=3, ell=0, r=2 opposite-face partition [3,2,1].
+  result: "The partition separation h*q*(h+q)!=0 makes the simple root a unit contribution. B=0 and allocations (0,0),(1,0),(2,0) are below the 24-unit budget; the double-zero C1=0 subchart is bounded by Ic<=6. The simple-zero chart, the C1=2h^3q double-zero chart, and allocations (0,1),(1,1),(0,2) remain open."
+  boundary: This is a reviewed partial reduction, not a [3,2,1] closure. It is restricted to the fixed packet-13 q=3, ell=0, r=2 cell and does not address other partitions, passports, source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/19-triple-two-one-double-root-partial.md
+  - research/r29-local-repeated-root-polar/20-triple-two-one-double-partial-luna-review.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_root_partial.py
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_partial.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
