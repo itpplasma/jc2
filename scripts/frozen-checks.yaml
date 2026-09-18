@@ -574,3 +574,44 @@ R22_SPLIT_CLUSTER_FINITE_LIMIT:
   provenance: gate-run
   result: PASS
   seconds: 3.16
+R25_AFFINE_DISJOINT_SECOND_COMPONENT_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r25-terminal-algebraization/check_nodal_complement_control.py
+  cwd: .
+  date: '2026-09-18'
+  expect: 9/9 PASS
+  files:
+    research/r25-terminal-algebraization/14-nodal-complement-branch-forcing.md: b4efc9028f8bc6517c5028f37f4f412e5ce51e71c5ad59219ac407a2409190e6
+    research/r25-terminal-algebraization/check_nodal_complement_control.py: d87631c6a2ccd31fb5bebb0e66f30b00c5e80d31cd541a3d871474bb2208a1c8
+  provenance: gate-run
+  result: PASS
+  seconds: 0.3
+R25_IMPORTED_DEGREE_RESET_G36:
+  cap_seconds: 300
+  command:
+  - python3 research/r25-terminal-algebraization/check_degree_filter_reset.py
+  cwd: .
+  date: '2026-09-18'
+  expect: exact arithmetic checks PASS
+  files:
+    research/r18-literature-constraints/01-degree-constraints.md: 767ed35ba426c281ab2688ed6e8ffeb93a49f31091443e5b7bedb221eba76440
+    research/r18-literature-constraints/02-heitmann-corner-and-kaliman.md: 38e6200f249f429c7c70f4e81240b651d787c22e435b68f887ba1ad795715172
+    research/r25-terminal-algebraization/23-imported-degree-filter-reset.md: e2dbd85943a9196aa0e8145a794a384598655ad42a55dc631478f89a340c7254
+    research/r25-terminal-algebraization/check_degree_filter_reset.py: b0d14a701a0efe9e1545cff6d8f16ca70cf76110dc201f8994d9bb1428fad0dc
+  provenance: gate-run
+  result: PASS
+  seconds: 0.02
+R25_TARGET_ONLY_NODE_MEETING_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r25-terminal-algebraization/check_node_meeting_control.py
+  cwd: .
+  date: '2026-09-18'
+  expect: 11/11 PASS
+  files:
+    research/r25-terminal-algebraization/12-chau-bezout-node-meeting-control.md: e031257eaccac9821f0d7d2f2f790e1ade7d875770a4f432a6c3e76b819df7e9
+    research/r25-terminal-algebraization/check_node_meeting_control.py: dad033f54cc75bcae54889568cbd08b51fca5220ca7c279ba923b8f741370a3d
+  provenance: gate-run
+  result: PASS
+  seconds: 0.31
