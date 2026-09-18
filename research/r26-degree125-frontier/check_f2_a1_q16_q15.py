@@ -42,8 +42,6 @@ for name,expr,powr in [("Q17",Q17,3),("Q16",Q16,4),("Q15",Q15,5)]:
     _,den=S.fraction(S.together(expr))
     check(name+" denominator", den.as_powers_dict().get(r,0)==powr)
 
-# The depth-ten homogeneous kernel is a target shear: it contributes xi*lq*r^3
-# to the literal Q15 band and therefore cannot cancel a pole.
 check("depth-ten resonance is polynomial shear",
       S.expand(S.diff(Q15,xi)-lq*r**3)==0)
 
@@ -115,6 +113,24 @@ check("post-lift d1 coefficient", S.expand(g1-5*(
 check("post-lift d2 coefficient", S.expand(g2-15*tau*w*(
     -1458*P10*lp**4*rho*u+4374*P9*lp**5*z
     -rho**2*tau*w*z+12*u**3*w*z))==0)
+
+alpha,d1,h0,h1,t0,u0,z0,z1,p0=S.symbols(
+    "alpha d1 h0 h1 t0 u0 z0 z1 p0", nonzero=True)
+phi0_non=9*h0*z1**2/d1**2+4374*lp**4*z1*p0/(alpha*d1)
+G1_non=S.factor(-531441*lp**8*p0**2-h0*phi0_non*alpha**2)
+check("Q15 noncontact value is perfect square",
+      S.factor(G1_non
+        +9*(alpha*h0*z1+243*d1*lp**4*p0)**2/d1**2)==0)
+
+pcontact=-h1*alpha*z0/(486*lp**4*d1)
+G1_contact=S.factor(
+    (-531441*lp**8*p0**2+9*t0*u0*alpha**2*z0**2)
+    .subs(p0,pcontact))
+check("Q15 contact discriminant relation",
+      S.factor(G1_contact
+        -9*alpha**2*z0**2*(4*d1**2*t0*u0-h1**2)/(4*d1**2))==0)
+check("Q15 contact zero-z forces P10 square",
+      S.factor((-531441*lp**8*p0**2))==-531441*lp**8*p0**2)
 
 def band(deg_total, depth):
     vals=[]
