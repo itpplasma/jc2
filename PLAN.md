@@ -39,10 +39,23 @@ Priority list, not a queue. One chunk per item in flight; at most two dashboard 
                 -sum_{gamma: Q->b_gamma(c)} Res_gamma(f dQ/(Q-d)).
    ```
 
-   Step 1: prove the identity and write `check_trace_residue_bridge.py` with an independent oracle (direct fibre solve versus branch residues) on the three controls of idea K1: `P=x+y^n,Q=y`; the non-Keller `P=xy,Q=x`; the common-power `P=H^3,Q=H^5`. Step 2: for the RNS survivor compute the principal-part sum from the R17/R20 escaping-branch data at a multiple face root and compare the algebraic dependence of the escape values `b_gamma(c)` on `c` with Chau's `(m r, m s)` parametrization of `A_f` components. Success shape: an inequality between principal-part coefficients and free branch coefficients, or a mismatch of degrees in `c`. Kill condition: the principal parts are determined by the same face data as the R17 residues (`R17_RESIDUE_METHOD_BOUNDARY`).
+   Step 1 is now derived at OPEN/controller scope in `research/r27-trace-residue/01-trace-residue-bridge.md`, with `check_trace_residue_bridge.py`: the `Q->inf` terms are polynomial in `d`, the finite-escape terms are principal parts, and a new finite detector shows that a nonfinite generically finite map of degree `N` must have a finite pole in one of `Tr(x^k),Tr(y^k)`, `1<=k<=N`. The planned common-power control `P=H^3,Q=H^5` is corrected: it is non-dominant (`Q^3=P^5`), so it is a domain guard, not a trace-identity oracle.
+
+   Feeding the independently passed R22 split-cluster theorem into the bridge gives, in the orientation `v>u`, for every finite-target puncture above a nonzero repeated face root,
+
+   ```text
+   Res_gamma(x^k dQ/(Q-d)) = 0,
+   pole_order_(d=b) Res_gamma(y^k dQ/(Q-d))
+       <= floor(k B/(q+A-B))
+       <= floor(k u/(v-u)).
+   ```
+
+   Hence the first locally visible power satisfies `k>=ceil((v-u)/u)`. This is recorded in `research/r27-trace-residue/02-rns-split-cluster-trace-bound.md` with an exact arithmetic/direct-residue checker. The final envelope is weight-only and therefore cannot itself close JC2.
+
+   **Exact next calculation:** at `k=ceil((v-u)/u)` compute the first nonzero finite-escape coefficient from the full R22 branch expansion, sum it over one complete Chau orbit of size `m r`, and test whether the symmetric coefficient (a) is already determined by the R17 Liouville/face data — kill R27-A; (b) depends on genuine post-face coefficients but has incompatible `p`-degree with the `(m r,m s)` component — new universal restriction; or (c) is compatible — compare its free-coefficient count to the trace principal-part count before continuing.
 
    Owner: controller.
-   Status (controller, 18 Sep 08:00): proving the global trace-residue identity and a finite trace detector for nonproperness; running the K1 controls; in flight.
+   Status (controller, 18 Sep 08:15): Step 1 and the first RNS pole-order consequence committed at OPEN/controller scope; independent review and the first orbit-summed coefficient remain.
 
 2. **R27-B Residue method beyond slope one** (`R20_RESIDUE_AB_RELATION`, secondary). Feed the coupled `A<B` relation `Delta=p_1 C''-p_1' C'=0`, survivor `p_1=lambda C'`, into the all-row recurrence with the inhomogeneous endpoint. First repair and independently replay the R21 coupled checker; then either incompatibility with `kappa!=0` or the classified surviving family.
 
