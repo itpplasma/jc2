@@ -7,7 +7,7 @@ metadata:
   ruling: docs/critical-review-20260918.md
   rule: presence_on_main_is_not_evidence_promotion
   terminal_success: false
-  primary_frontier: R27_TRACE_RESIDUE_BRIDGE
+  primary_frontier: R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
   previous_primary_frontier: RNS_RECTANGULAR_RESIDUAL
   counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
@@ -1192,6 +1192,62 @@ nodes:
   - research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md
   - research/r24-common-prefix/check_terminal_self_interaction.py
 
+- id: R24_NATIVE_DEGENERATE_CUSP_CONTROL
+  status: AUTHOR-PROOF-CONTROL
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on:
+  - R24_TERMINAL_SELF_INTERACTION_RESONANCE
+  statement: In the literal RNS cell (u,v;r,s)=(2,3;2,5), with H=y^2(x^2y-1) and 15c^3=1, there is an explicit original-plane polynomial pair in the full native rectangles whose terminal normalization is A=W^2, B=W^5+W^4, g=W, h_1=c mod g nonzero and Wr(a,b)(0)=0. It satisfies the Keller terminal equation through the endpoint and, after the allowed native correction Q -> Q+(2/7)x^7, through every terminal row k<10.
+  result: The exact global defect is J(P,Q)-1=-(z-1)^2(12z^3+4z^2+4z+1) after the native correction. Thus literal rectangle support, original-plane polynomiality, the leakage class and all terminal rows through 2delta-2 do not by themselves exclude leakage.
+  boundary: This is deliberately not a Keller pair and not a counterexample. It refutes only support/finite-prefix leakage closers and is a hostile control for any universal theorem.
+  files:
+  - research/r24-common-prefix/04-native-degenerate-cusp-control.md
+  - research/r24-common-prefix/check_native_degenerate_cusp_control.py
+
+- id: R24_ONE_STEP_RESONANCE_TRAP
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on:
+  - R24_TERMINAL_SELF_INTERACTION_RESONANCE
+  statement: At a simple common critical point omega carrying leakage h(omega)!=0 and the homogeneous Wronskian degeneracy, let two solved terminal jets first differ at row n by (X,Y), repairing a row-(n-1) defect R via nL(X,Y)=-R. If ord_omega R>=2 and rho=((R/g)')(omega)!=0, then the immediately following Jacobian row acquires the nonzero cokernel class h(omega) rho/n in C[W]/(g), while all later top-row corrections lie in im L and cannot cancel it with the lower prefix fixed.
+  result: For the literal native control, cancelling the row-10 defect -21W^2 forces the next class -21c/11. This is an instance-varying difference invariant, not a weight-only row identity.
+  boundary: Does not prove every leakage trajectory eventually reaches rho!=0; multiple roots of g require a g-adic extension not established here.
+  files:
+  - research/r24-common-prefix/05-degenerate-cusp-resonance-trap.md
+  - research/r24-common-prefix/check_degenerate_cusp_resonance_trap.py
+
+- id: R24_NATIVE_FIRST_UNABSORBABLE_ROW
+  status: EXACT-COMPUTATION-SCOPED
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on:
+  - R24_NATIVE_DEGENERATE_CUSP_CONTROL
+  - R24_ONE_STEP_RESONANCE_TRAP
+  statement: For the fixed native source P=H^2+2cx in the (2,3;2,5) cell, solving the full literal Q-rectangle row system shows that native Q choices can match the Keller terminal equation through k=10 but none can match k=11. The target congruence chain is q_-29,q_-20,q_-11,q_-2,q_7,q_16,...; the rectangle forces q_16=0 while preceding Hermite conditions force a nonzero z^8 coefficient in q_7.
+  result: The unavoidable next residual is R_9(z)=-(315/11)c^4 z^9, so R_9(1)!=0. An explicit Q_* attains all earlier rows, proving sharpness of the fixed-control obstruction.
+  boundary: Fixed P and fixed RNS cell only. This is evidence for a missing-incoming-mode mechanism, not a universal native-chain theorem.
+  files:
+  - research/r24-common-prefix/05-native-leakage-first-unabsorbable-row.md
+  - research/r24-common-prefix/check_native_leakage_frontier.py
+
+- id: R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
+  status: OPEN
+  lane: R27-A
+  owner: master
+  review: pending
+  depends_on:
+  - R24_ONE_STEP_RESONANCE_TRAP
+  - R24_NATIVE_FIRST_UNABSORBABLE_ROW
+  - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
+  statement: Prove for arbitrary leakage in the strongest even-delta RNS sector that the literal lattice/congruence chain carrying the leakage and endpoint class must reach a forced outgoing native coefficient after the corresponding incoming mode has left the allowed source rectangle, or equivalently must create a g-adic derivative class caught by the one-step resonance trap. Otherwise construct an indefinitely compatible native leakage chain and identify the genuinely global datum that permits it.
+  success_condition: A uniform missing-incoming-mode or g-adic propagation theorem excluding every nonzero leakage class, or a strict legal descent obtained from the same mechanism.
+  falsification_condition: An explicit arbitrarily extendable literal native leakage family surviving the full row hierarchy without producing the derivative/cokernel obstruction.
+
 - id: R24_FIRST_LEAKAGE_DIVISIBILITY
   status: OPEN
   imported_from: docs/history/proof-graph-r24.yaml
@@ -1200,9 +1256,9 @@ nodes:
   - R24_RAMIFICATION_LEAKAGE_DICHOTOMY
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
   - R24_TERMINAL_SELF_INTERACTION_RESONANCE
-  statement: Prove, from literal native RNS support/original-plane polynomiality and the R24 global approximate root, that every pre-endpoint primitive-tangent scalar h_m is divisible by g=gcd(A',B').
-  success_condition: Eliminate all ramified terminal normalizations without assuming a nonpolynomial reparametrization.
-  falsification_condition: Produce a leakage jet satisfying all native support equations and continue it to an exact polynomial Keller pair or isolate the exact missing global constraint.
+  statement: Determine whether exact Keller propagation, not support alone, ultimately forces every pre-endpoint primitive-tangent scalar h_m to be divisible by g=gcd(A',B'). The literal native control R24_NATIVE_DEGENERATE_CUSP_CONTROL shows that rectangle support and a long finite Keller prefix do not suffice.
+  success_condition: Derive divisibility from the full native chain/global Keller equations, preferably through R27_NATIVE_LEAKAGE_CHAIN_CLOSURE or a strict legal descent.
+  falsification_condition: Produce an exact polynomial Keller pair with a surviving nonzero leakage class, or an indefinitely compatible native leakage family showing that another global invariant is required.
 
 - id: R24_IMMERSED_NODE_EXCLUSION
   status: OPEN
