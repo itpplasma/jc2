@@ -15,7 +15,7 @@ so the raw toric leading coefficients are powers of
 c(w)=w r(w),
 ```
 
-not powers of `r(w)` alone. The earlier file dropped the unavoidable `w^3` and `w^5` factors in the raw `p0,q0`. The literal band formulas K1--K4 survive the correction because the same powers of `w` cancel in the normalized ratios. At depth five the support shift is exactly what converts the raw kernel `span(c^4)` into the literal quotient `span(r^4)`.
+not powers of `r(w)` alone. The earlier file dropped the unavoidable `w^3` and `w^5` factors in the raw `p0,q0`. The literal band formulas K1--K4 survive the correction because the same powers of `w` cancel in the normalized ratios. At depth five the first admissible lattice points shift, which converts the raw kernel `span(c^4)` into the literal quotient `span(r^4)`.
 
 The correction is load-bearing for provenance and for all later resonance arguments. It does **not** change the previously displayed K2/K3/K4 divisibility formulas.
 
@@ -75,14 +75,14 @@ q_0=lambda_Q c^5,
 c=w r.
 ```
 
-For depths `d=1,2,3,4`, the literal bands have the form
+For depths `d=1,2,3,4`, nonnegative exponents on the weight lines `5i-j=15-d` and `5i-j=25-d` imply the literal factorizations
 
 ```text
 p_d=w^3 P_{15-d}(w),
-q_d=w^5 Q_{25-d}(w).
+q_d=w^5 Q_{25-d}(w),
 ```
 
-Consequently the normalized coefficients are still
+for polynomial band functions `P_{15-d},Q_{25-d}`. No second-edge or carrier-support hypothesis is needed for these common factors. Consequently
 
 ```text
 a_1=P14/(lambda_P r^3),
@@ -195,14 +195,14 @@ At `d=5`, the raw homogeneous kernel is
 span(c^4)=span(w^4 r^4).
 ```
 
-The native support changes at the same depth:
+Already from the first-edge weight and nonnegative source exponents, the depth-five bands begin at
 
 ```text
-P10: (2,0),(3,5),...,(13,55),
-Q20: (4,0),(5,5),...,(23,95).
+P10: (2,0), then (3,5), ...
+Q20: (4,0), then (5,5), ...
 ```
 
-Thus
+so there are polynomial band functions `P10,Q20` with
 
 ```text
 p_5=w^2 P10,
@@ -211,7 +211,7 @@ a_5=P10/(lambda_P w r^3),
 b_5=Q20/(lambda_Q w r^5).
 ```
 
-Dividing the raw kernel by the literal factor `w^4` shows that the genuine literal freedom is exactly
+No claim about the far endpoint of either band is needed here; those endpoints depend on later support data and must not be silently imported. Dividing the raw kernel by the literal factor `w^4` shows that the genuine literal freedom is exactly
 
 ```text
 Q20 modulo span(r^4).
