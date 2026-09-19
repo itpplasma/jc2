@@ -24,6 +24,47 @@ not list), the run time, today's date and `provenance: gate-run`. A
 frozen entry reruns automatically the next time any of those files
 changes, even if nothing else about the entry was touched.
 
+If a checker loads another file at runtime that the graph node does not
+declare in its own `files:` -- typically `importlib.util.spec_from_file_
+location(...)` pulling in a sibling checker's `SAGE_WORKER` string, as the
+q3 `[2,2,1,1]` g5-projection/generic-saturation/g7-fingerprint/g567 filter
+checkers do with `check_q3_two-two-one-one_g5_interpolation.py` -- list
+that file under the entry's `extra_files:` before freezing. Otherwise a
+later edit to the shared file leaves the derived entries FROZEN with a
+stale PASS (this was tracked as review finding R2). `scripts/
+test_frozen_invalidation.py` is a standing regression test for exactly
+this: it calls gate.py's own `digests_match()` on a copy of the registry
+whose recorded digest for the shared file has been corrupted, and asserts
+every dependent entry is reported as needing a rerun. Run it whenever a
+new checker gains an importlib/exec dependency on another checker's
+source.
+
+## Evidence consistency check
+
+`python3 scripts/check_evidence_consistency.py` is a deterministic,
+offline cross-check between `docs/proof-graph.yaml` and `scripts/
+frozen-checks.yaml`: (a) ERROR if an INDEPENDENT-PASS node's `review:`
+field is not an existing file; (b) WARNING for every INDEPENDENT-PASS or
+EXACT-COMPUTATION-SCOPED node that has a `checker:` field or a `.py` in
+`files:` but no `scripts/frozen-checks.yaml` entry recording `result:
+PASS`. WARNINGs are split into three printed classes: `active` (in the
+`depends_on` closure of `R27_Q3_SUBMERSION_COUPLED`, the current terminal
+q=3 consumer), `demoted` (`execution:` contains `DEMOTED`/`OBSOLETE`), and
+`exploratory` (everything else). `--strict` turns ERRORs and `active`
+WARNINGs into a nonzero exit; `demoted`/`exploratory` WARNINGs never fail
+`--strict` -- they are visible in the printed output, never a silent
+exemption. An id's default classification can be overridden with a
+top-level `evidence_class_overrides: {active: [...], demoted: [...],
+exploratory: [...]}` map in `scripts/frozen-checks.yaml`; every override
+actually used is printed by the check, so a reclassification is always
+visible in the diff and in the run output, never silent.
+
+`scripts/gate.py` runs this check (non-strict) as part of every push gate:
+its ERRORs fail the gate exactly like a FAIL/TIMEOUT/validation error, and
+its WARNINGs are printed but do not fail the gate. Run `python3 scripts/
+check_evidence_consistency.py --strict` by hand before a release or before
+promoting a node to INDEPENDENT-PASS, to also catch active-class gaps.
+
 ## Compact proof context
 
 Agents should query the canonical graph instead of loading the complete YAML by

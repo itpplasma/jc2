@@ -179,6 +179,18 @@ def run_drift_check() -> tuple[bool, str]:
     return proc.returncode == 0, proc.stdout + proc.stderr
 
 
+def run_evidence_consistency() -> tuple[bool, str]:
+    """Non-strict docs/proof-graph.yaml <-> scripts/frozen-checks.yaml audit
+    (scripts/check_evidence_consistency.py). ERRORs fail the gate; WARNINGs
+    are printed but never do (run with --strict separately to also fail on
+    active-class WARNINGs, e.g. before a release)."""
+    proc = subprocess.run(
+        [sys.executable, str(REPO / "scripts" / "check_evidence_consistency.py")],
+        cwd=REPO, capture_output=True, text=True, timeout=60,
+    )
+    return proc.returncode == 0, proc.stdout + proc.stderr
+
+
 def validate_yaml_json() -> list[str]:
     errors = []
     for f in changed_yaml_json_files():
@@ -295,10 +307,13 @@ def main() -> int:
     if not drift_ok:
         print(drift_out.strip())
 
+    evidence_ok, evidence_out = run_evidence_consistency()
+    print(evidence_out.strip())
+
     print_table(rows, unfrozen)
 
     failed = [nid for nid, (state, _s) in rows.items() if state in ("FAIL", "TIMEOUT")]
-    ok = not failed and not validation_errors and map_ok and drift_ok
+    ok = not failed and not validation_errors and map_ok and drift_ok and evidence_ok
     if not ok:
         print("\nGATE FAILED")
         if failed:
@@ -307,6 +322,8 @@ def main() -> int:
             print("  YAML/JSON validation errors:", len(validation_errors))
         if not map_ok:
             print("  proof map build failed")
+        if not evidence_ok:
+            print("  evidence consistency check found ERRORs (scripts/check_evidence_consistency.py)")
         if not drift_ok:
             print("  structural drift check failed (scripts/drift_check.py)")
     return 0 if ok else 1
