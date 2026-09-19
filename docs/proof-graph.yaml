@@ -3395,6 +3395,7 @@ nodes:
 - id: R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/17-triple-root-chain-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-root-local-bundle.md
   lane: R27-A
   depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R30_POLAR_BRANCH_EULER_IDENTITY]
   statement: In the fixed normalized packet-13 q=3, ell=0, r=2 local family, bound the position-honest strict-transform polar contribution at a triple opposite-face root across all audited finite and projective tangent strata.
@@ -3418,10 +3419,13 @@ nodes:
   - research/r29-local-repeated-root-polar/check_triple_root_A2_y2plus1.py
   - research/r29-local-repeated-root-polar/check_triple_root_z_infinity_chart.py
   - research/r29-local-repeated-root-polar/check_triple_root_generic_k7.py
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-root-local-bundle.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple-root-local-bundle.py
 
 - id: R29_Q3_TRIPLE_ONE_THREE_ACCOUNTING
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/18-triple-root-3-1-1-1-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-one-three-accounting.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Exclude the fixed normalized packet-13 q=3, ell=0, r=2 opposite-face partition [3,1,1,1] by combining the reviewed triple-root local bound with exact simple-root accounting.
@@ -3431,10 +3435,13 @@ nodes:
   - research/r29-local-repeated-root-polar/16-triple-root-3-1-1-1-accounting.md
   - research/r29-local-repeated-root-polar/18-triple-root-3-1-1-1-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_1_1_1_accounting.py
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-one-three-accounting.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple-one-three-accounting.py
 
 - id: R29_Q3_TRIPLE_THREE_PARTITION
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/22-triple-three-three-nonzero-B-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-three-partition.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Exclude the fixed normalized packet-13 q=3, ell=0, r=2 opposite-face partition [3,3] by combining the nonzero-B allocation ledger with the coupled B=0 certificate.
@@ -3447,6 +3454,8 @@ nodes:
   - research/r29-local-repeated-root-polar/22-triple-three-three-nonzero-B-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_3_Bzero_coupling.py
   - research/r29-local-repeated-root-polar/check_triple_root_3_3_nonzero_B_accounting.py
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-three-partition.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple-three-partition.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_PARTIAL
   status: EXACT-COMPUTATION-SCOPED
