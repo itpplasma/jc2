@@ -29,8 +29,6 @@ Author notes never promote themselves.
 | Essential-jets/06 global Euler identity; review 165 + repair review | INDEPENDENT-PASS WITH SCOPE: after the explicit finite-exceptional-set and finite-miracle-flatness repairs, N-1=sum_j e_j f_j+sum_q epsilon_q with epsilon_q=d_q-e_j ell_q>=0, so all generic missing weights sum to at most N-1. Depends on note02/note04 boundary classification; no universal contradiction follows. |
 | Essential-jets/central-curve collision; review 165 | INDEPENDENT-PASS WITH SCOPE: on the supplied algebraic chart, a nonzero collision difference phi_s(z)-phi_s(zeta z) is one Laurent monomial, with the stated support/gcd and specialization filters. The d=1 source adapter, n_s=1, one-term jets and positive primitive survivors remain open. |
 | Essential-jets/algebraic root-chart adapter; review 165 | INDEPENDENT-PASS WITH SCOPE: the generic boundary chart is algebraized in a finite root extension with normalized d=1 and finite axis coverage. The generic normal-form theorem and actual divisorial e remain hypotheses; no endpoint contradiction follows. |
-| Algebraic-root realization (bffde657) | AUTHOR-PROOF: z^m=1/x is unramified at the chosen boundary DVR; w=(y-phi(z))/z^(m+e) is rational in the finite root extension. The actual normalizer embeds in C[z,w] and the auxiliary axis covers every finite point of E. This is the explicit generic-to-algebraic d=1 adapter, pending review; not a polynomial coordinate change or positive-jet exclusion. |
-| Central source collisions (075df5f6) | AUTHOR-PROOF: roots of unity fixing both x and the horizontal target parameter force phi_s(z)-phi_s(zeta*z) to be zero or a Laurent monomial, by local injectivity at equal finite SOURCE points. For m=2,e=4,phi=z^-3+z, every horizontal degree is 1 or 3. Generic n=1 survives. |
 | Maximal cyclic/index-four budget (40be1f25) | AUTHOR-PROOF: at quotient order g=e-1>=2 the selected branch has pair (r,gr-1), local degree gr and correction g(r-1)-1, r>=2. With the actual Euler budget and finite target cycle this gives N>=2e; any e=4 missing component requires N>=8. Not an exclusion of all N=6,7 or of arbitrary positive jets. |
 | Essential-jets/06-astra-g1-source-adapter.md | Concurrent AUTHOR-DERIVATION: the nonmonic g=n=n0=1 polynomial control passes normalized source-curve primitives and J=1 modulo its curve ideal, but fails global/transverse constant Jacobian. Keep its actual scope: full quasi-finiteness and a complete nonproper multibranch record are not supplied. |
 | Essential-jets/07 all-branch periods | AUTHOR-PROOF CANDIDATE: exact polynomial primitives on every normalized branch of one actual fibre give an all-support signed-face no-mate theorem when d divides b-a, and a mixed-moment semigroup obstruction b-a notin <d_P,d_Q>. A coherent non-Keller family passes all mixed moments at one endpoint and arbitrary normal depth while a companion branch has period 4/27. The bundled checker replayed 60 exact identities; independent proof review and unrestricted source-face coverage remain OPEN. |
@@ -66,9 +64,10 @@ Its README separates the two different note04 files and concurrent provenance.
 - Preserve reviews163--164 and their exact repairs. Do not repeat unchanged
   depth, normal-form, nonpositive-jet, monic-contraction or root-quotient proofs.
 - Fresh Luna review 165 (including the repair-only pass) audits the algebraic
-  root-chart adapter, central collision filter and global Euler identity at
-  their stated conditional scopes. The remaining generic-normal-form
-  coverage and positive-essential endgame are still open.
+  root-chart adapter, central collision filter, global Euler identity and
+  literal finite-etale Y1 control at their stated conditional scopes. The
+  remaining generic-normal-form coverage, source-labelled global record and
+  positive-essential endgame are still open.
 - Preserve and test the concurrent `06-astra-g1-source-adapter.md` control;
   normalized curve primitives and a first normal derivative are not the full
   two-dimensional Jacobian equation. No new review of it is claimed here.
@@ -122,10 +121,10 @@ Astra results before any graph or status promotion. Update PLAN/graph only when
 the live strategy or evidence class changes. Keep route-ledger history out of
 this dashboard. Essential-jets/graph-additions.yaml is a candidate handoff,
 not canonical integration or a gate receipt; reconcile it with the nodes
-already integrated under reviews 163--164. The three newer frontier notes
-and the Euler identity remain author mathematics pending their own reviews.
-This connector-only continuation did not execute the repository-wide gate
-and does not promote any final JC2 node.
+already integrated under reviews 163--164. The maximal-cyclic budget,
+all-branch period candidate and g=n=1 source adapter remain author
+mathematics pending their own reviews. The reviewed Y2/Y4 controls above do
+not promote any final JC2 node.
 
 **Current status:** no unrestricted JC2 proof or characteristic-zero
 polynomial Keller counterexample is currently certified.
