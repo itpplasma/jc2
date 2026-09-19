@@ -3604,6 +3604,7 @@ nodes:
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_SHARED_G10_FILTER
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/30-triple-two-one-simple-zero-shared-g10-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-shared-g10-filter.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G9_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the independent shared-allocation g9/g10 filter in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3613,10 +3614,13 @@ nodes:
   - research/r29-local-repeated-root-polar/29-triple-two-one-simple-zero-shared-g10-filter.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_shared_g10_filter.py
   - research/r29-local-repeated-root-polar/30-triple-two-one-simple-zero-shared-g10-luna-review.md
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-shared-g10-filter.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_shared_g10_filter.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G10_CHECKPOINT
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/32-triple-two-one-simple-zero-g10-checkpoint-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-g10-checkpoint.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G9_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the exact g10 checkpoint for the complementary m!=b*h allocation in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3626,10 +3630,13 @@ nodes:
   - research/r29-local-repeated-root-polar/31-triple-two-one-simple-zero-g10-checkpoint.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g10_checkpoint.py
   - research/r29-local-repeated-root-polar/32-triple-two-one-simple-zero-g10-checkpoint-luna-review.md
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-g10-checkpoint.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_g10_checkpoint.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G10_FILTER
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/33-triple-two-one-simple-zero-h5-g10-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-h5-g10-filter.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G10_CHECKPOINT, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the exact H5=0 remainder-norm filter through g10 in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3639,10 +3646,13 @@ nodes:
   - research/r29-local-repeated-root-polar/31-triple-two-one-simple-zero-h5-g10-filter.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_h5_g10_filter.py
   - research/r29-local-repeated-root-polar/33-triple-two-one-simple-zero-h5-g10-luna-review.md
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-h5-g10-filter.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_h5_g10_filter.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G11_FILTER
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/35-triple-two-one-simple-zero-h5-g11-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-h5-g11-filter.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G10_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the exact H5=0 g11 remainder-norm filter in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3652,10 +3662,13 @@ nodes:
   - research/r29-local-repeated-root-polar/34-triple-two-one-simple-zero-h5-g11-filter.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_h5_g11_filter.py
   - research/r29-local-repeated-root-polar/35-triple-two-one-simple-zero-h5-g11-luna-review.md
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-h5-g11-filter.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_h5_g11_filter.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_GENUS_DELTA_CANDIDATE
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-genus-delta.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_PARTIAL, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Candidate genus/delta exclusion of the two remaining simple-zero [3,2,1] allocations in the fixed normalized packet-13 q=3, ell=0, r=2 cell.
@@ -3665,10 +3678,13 @@ nodes:
   - research/r29-local-repeated-root-polar/36-triple-two-one-genus-delta-candidate.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_genus_delta_candidate.py
   - research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-genus-delta.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_genus_delta.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_CLOSURE
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-closure.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_PARTIAL, R29_Q3_TRIPLE_TWO_ONE_EXCEPTIONAL_DOUBLE_ZERO, R29_Q3_TRIPLE_TWO_ONE_GENUS_DELTA_CANDIDATE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Exclude the fixed normalized packet-13 q=3, ell=0, r=2 opposite-face partition [3,2,1] by combining the reviewed partial accounting, exceptional double-zero closure, and genus/delta exclusion of both simple-zero allocations.
@@ -3682,6 +3698,7 @@ nodes:
   - research/r29-local-repeated-root-polar/36-triple-two-one-genus-delta-candidate.md
   - research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_genus_delta_candidate.py
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-closure.md
 
 - id: R29_Q3_TRIPLE_PARTITION_SYNTHESIS
   status: INDEPENDENT-PASS
