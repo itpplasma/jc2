@@ -245,6 +245,7 @@ nodes:
 - id: R16_U3_POSITIVE_WEIGHT_DESCENT
   status: INDEPENDENT-PASS
   review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+  cross_model_review: research/general-pq-carry-20260911/r16/u3-universal-descent/review-20260919-sonnet-positive-weight-descent.md
   statement: A legal positive-weight cancellation in the original plane lowers ordinary degree after the exact source subtraction, so any positive cancellation is equivalent to ordinary leading-form degree divisibility at the stated scope.
   boundary: This does not establish that a positive cancellation exists or that arbitrary Keller pairs admit the required reduction.
   review_note: R16-C0 independently audited the U3 positive-weight descent.
@@ -252,10 +253,12 @@ nodes:
   - research/general-pq-carry-20260911/r16/u3-universal-descent/01-two-ended-divisibility.md
   - research/general-pq-carry-20260911/r16/u3-universal-descent/03-legal-descent-and-termination.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+  - research/general-pq-carry-20260911/r16/u3-universal-descent/review-20260919-sonnet-positive-weight-descent.md
 
 - id: R16_U5_STRUCTURAL_REDUCTION
   status: INDEPENDENT-PASS
   review: research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+  cross_model_review: research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/review-20260919-sonnet-structural-reduction.md
   depends_on: [R16_U3_POSITIVE_WEIGHT_DESCENT]
   statement: Every positive-weight cancellation in a nontriangular nondivisible minimal Keller pair is equivalent to ordinary degree divisibility; positive faces glue to one polynomial boundary root, the full nonlinear defect is retained, the ordinary leading form has at most two lines with unequal multiplicities in the two-line case, and every guarded unequal nonmonomial face admits a legal degree-lowering source shear.
   result: The exact surviving minimal form is P=H^r+U, Q=beta H^s+V with H=x^u*y^v, u,v>0 unequal, coprime r,s>1, and U,V strictly inside their literal exponent rectangles.
@@ -267,6 +270,7 @@ nodes:
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/03-first-lower-jacobian-row.md
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/05-terminal-descent.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/terminal-status.md
+  - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/review-20260919-sonnet-structural-reduction.md
 
 - id: RNS_RECTANGULAR_RESIDUAL
   status: OPEN
