@@ -962,6 +962,17 @@ manifest, and stale-C0 audit all pass; no retracted `C0!=b^2/(4e) => I=6`
 shortcut is used. This is an `INDEPENDENT-PASS` synthesis of fixed-cell
 coverage, not a complete `[4,2]` exclusion or a source-to-chart theorem.
 
+**R30 `[4,2]` completeness synthesis.** Notes 54 and 55 close the two gaps in
+that earlier finite-chart audit at the same literal normalized cell. The
+already reviewed R29 `(0,2)` repair gives `I_a+I_c<=12`; the reviewed R30
+linear-band chart `B_0=p t`, `p!=0`, gives the same bound at the projective
+degree-drop boundary. Together with the finite `(2,0)`, `(1,1)`, and `(0,1)`
+controls and the `B_0=0`/low-allocation ledger, every degree-at-most-two band
+allocation is below the 24-unit budget or has an excluded high-contact system.
+This is an `INDEPENDENT-PASS` fixed-cell synthesis only; source/passport
+transport, collision and zero-leakage boundaries, other partitions/passports,
+the lower multiplicity-two sectors, and unrestricted JC2 remain open.
+
 **Retracted C0 candidate.** A temporary R29 C0=0 chart candidate was deleted
 after independent Luna audit found that its checker interpreted Singular's
 `reduce(1,std(I))` output backwards: the unit ideal reduces `1` to `0`.

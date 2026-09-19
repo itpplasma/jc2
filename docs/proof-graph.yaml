@@ -2947,6 +2947,31 @@ nodes:
   - research/r30-general-polar-rules/50-q3-fourfold-allocation-synthesis.md
   - research/r30-general-polar-rules/51-q3-fourfold-allocation-synthesis-luna-review.md
 
+- id: R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/53-q3-four-two-linear-b-degree-drop-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_FOURFOLD_ALLOCATION_SYNTHESIS, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Exclude the position-honest q=3 [4,2] (0,1) degree-drop boundary in which the quadratic first band becomes linear and its second projective zero is at infinity.
+  result: "For the literal packet-13 chart B0=p*t with p!=0, the fourfold root contributes Ia=3. After the forced g2/g3 contacts and Euler resonance g4=0, the direct branch-complete characteristic-zero system g5=...=g9=0 with legal divisor p*(C1+p^2+2)!=0 returns [-1], so Ic<=9 and the total is at most 12<24."
+  boundary: This is a fixed normalized q=3, ell=0, r=2 chart only. It does not transport to arbitrary source/passport data, close the finite gamma!=0 (0,1) chart, the (0,2) chart, collisions, other partitions or passports, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  files:
+  - research/r30-general-polar-rules/52-q3-four-two-linear-b-degree-drop.md
+  - research/r30-general-polar-rules/53-q3-four-two-linear-b-degree-drop-luna-review.md
+  - research/r30-general-polar-rules/check_four_two_linear_b_degree_drop.py
+
+- id: R30_Q3_FOUR_TWO_COMPLETENESS_SYNTHESIS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/55-q3-four-two-completeness-synthesis-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_FOURFOLD_ALLOCATION_SYNTHESIS, R29_Q3_FOUR_TWO_OTHER_ROOT_REPAIR, R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Synthesize the exhaustive degree-at-most-two first-band allocation exclusions for the literal normalized packet-13 q=3, ell=0, r=2 opposite-face [4,2] cell.
+  result: "The reviewed B0=0, (0,0), (1,0), (2,0), (1,1), finite (0,1), (0,2), and projective linear-B degree-drop (0,1) strata are all below the 24-unit budget or have their required high-contact systems excluded. Thus the fixed normalized [4,2] partition has no legal budget-surviving allocation at this evidence scope."
+  boundary: "This is conditional fixed-cell coverage only: it assumes the packet-13 source-coordinate image, separated roots, nonzero leakage, smooth local branches and imported 24-unit budget. It does not prove the source-to-chart/passport bridge, collision or leakage-zero boundaries, other passports or partitions, r>2, ell=1, the immersed endpoint, lower multiplicity-two sectors, or unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/54-q3-four-two-completeness-synthesis.md
+  - research/r30-general-polar-rules/55-q3-four-two-completeness-synthesis-luna-review.md
+
 
 - id: R30_POLAR_BRANCH_EULER_IDENTITY
   status: AUTHOR-PROOF

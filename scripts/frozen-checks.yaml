@@ -1228,6 +1228,19 @@ R30_Q3_SPLIT_SIMPLE_CLOSURE:
   provenance: gate-run
   result: PASS
   seconds: 35.38
+R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_four_two_linear_b_degree_drop.py
+  cwd: .
+  date: '2026-09-19'
+  files:
+    research/r30-general-polar-rules/52-q3-four-two-linear-b-degree-drop.md: 4ce6dfe9bcd6a032a2814a055cdc963550c122630c61686b67c95e95874d8ffa
+    research/r30-general-polar-rules/53-q3-four-two-linear-b-degree-drop-luna-review.md: 99c3b04383ff7d9e2009c794f7cf4bc614d533252a6852ad2cacde04288c3bfe
+    research/r30-general-polar-rules/check_four_two_linear_b_degree_drop.py: b5c45c42330aabdd090dc1eaca0330bb366ff2fbc1b2d88abb380bf26b675d15
+  provenance: gate-run
+  result: PASS
+  seconds: 0.0
 R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER:
   cap_seconds: 120
   command:
