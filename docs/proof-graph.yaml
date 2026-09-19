@@ -3112,6 +3112,7 @@ nodes:
 - id: R30_Q3_TWO_TWO_TWO_NEXT_CONTACT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/15-q3-two-two-two-next-contact-filter-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-next-contact.md
   lane: R27-A
   depends_on: [R30_CONFLUENT_HERMITE_THREE_ROOT, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Derive the position-honest q=3 [2,2,2] smooth-double-root contacts through the Euler resonance and bound the literal B0=0 stratum.
@@ -3121,11 +3122,14 @@ nodes:
   - research/r30-general-polar-rules/14-q3-two-two-two-next-contact-filter.md
   - research/r30-general-polar-rules/check_q3_two-two-two_next_contacts.py
   - research/r30-general-polar-rules/15-q3-two-two-two-next-contact-filter-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-next-contact.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_next_contact.py
   checker: research/r30-general-polar-rules/check_q3_two-two-two_next_contacts.py
 
 - id: R30_Q3_TWO_TWO_TWO_G5_STRATA
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/16-q3-two-two-two-g5-strata-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-g5-strata.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_TWO_NEXT_CONTACT]
   statement: Derive the first nonresonant g5 coefficient on nonzero quadratic B0 zero strata and test the one-double-zero and two-simple-zero patterns in the literal q=3 [2,2,2] packet.
@@ -3135,11 +3139,14 @@ nodes:
   - research/r30-general-polar-rules/15-q3-two-two-two-g5-strata.md
   - research/r30-general-polar-rules/check_q3_two-two-two_g5.py
   - research/r30-general-polar-rules/16-q3-two-two-two-g5-strata-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-g5-strata.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_g5_strata.py
   checker: research/r30-general-polar-rules/check_q3_two-two-two_g5.py
 
 - id: R30_Q3_TWO_TWO_TWO_ONE_ZERO_GENUS_DELTA
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/17-q3-two-two-two-one-zero-genus-delta-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-one-zero-genus-delta.md
   lane: R27-A
   depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R30_Q3_TWO_TWO_TWO_NEXT_CONTACT]
   statement: Exclude the literal q=3 [2,2,2] strata in which a nonzero quadratic B0 has exactly one simple or double zero, using the compactified fiber genus/delta budget.
@@ -3149,11 +3156,14 @@ nodes:
   - research/r30-general-polar-rules/16-q3-two-two-two-one-zero-genus-delta.md
   - research/r30-general-polar-rules/check_q3_two-two-two_one_zero_genus_delta.py
   - research/r30-general-polar-rules/17-q3-two-two-two-one-zero-genus-delta-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-one-zero-genus-delta.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_one_zero_genus_delta.py
   checker: research/r30-general-polar-rules/check_q3_two-two-two_one_zero_genus_delta.py
 
 - id: R30_Q3_TWO_TWO_TWO_TWO_ZERO_G6_CONTROLS
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/18-q3-two-two-two-two-zero-genus-g6-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-two-zero-g6-controls.md
   lane: R27-A
   depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R30_Q3_TWO_TWO_TWO_NEXT_CONTACT]
   statement: Record the shared-fiber bridge and bounded g6 controls for the literal q=3 [2,2,2] two-zero B0 pattern.
@@ -3163,11 +3173,14 @@ nodes:
   - research/r30-general-polar-rules/17-q3-two-two-two-two-zero-genus-g6.md
   - research/r30-general-polar-rules/check_q3_two-two-two_two_zero_genus_g6.py
   - research/r30-general-polar-rules/18-q3-two-two-two-two-zero-genus-g6-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-two-zero-g6-controls.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_two_zero_g6_controls.py
   checker: research/r30-general-polar-rules/check_q3_two-two-two_two_zero_genus_g6.py
 
 - id: R30_Q3_TWO_TWO_TWO_TWO_ZERO_GENERIC_G56
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/20-q3-two-two-two-two-zero-generic-g56-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-generic-g56.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_TWO_TWO_ZERO_G6_CONTROLS, R30_Q3_TWO_TWO_TWO_NEXT_CONTACT]
   statement: Exclude the literal q=3 [2,2,2] two-simple-zero B0 stratum on the position-honest generic chart h*k*(h-k)*(h-2*k)!=0.
@@ -3177,11 +3190,14 @@ nodes:
   - research/r30-general-polar-rules/19-q3-two-two-two-two-zero-generic-g56.md
   - research/r30-general-polar-rules/20-q3-two-two-two-two-zero-generic-g56-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-two_two_zero_g56_generic.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-generic-g56.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_generic_g56.py
   checker: research/r30-general-polar-rules/check_q3_two-two-two_two_zero_g56_generic.py
 
 - id: R30_Q3_TWO_TWO_TWO_TWO_ZERO_MIDPOINT_G56
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/21-q3-two-two-two-two-zero-midpoint-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-midpoint-g56.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_TWO_TWO_ZERO_G6_CONTROLS, R30_Q3_TWO_TWO_TWO_NEXT_CONTACT]
   statement: Exclude the literal q=3 [2,2,2] two-simple-zero B0 midpoint stratum h=2*k by rank-deficient J2/J3 compatibility and exact later contacts.
@@ -3191,11 +3207,14 @@ nodes:
   - research/r30-general-polar-rules/20-q3-two-two-two-two-zero-midpoint.md
   - research/r30-general-polar-rules/21-q3-two-two-two-two-zero-midpoint-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-two_two_zero_midpoint.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-midpoint-g56.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_midpoint_g56.py
   checker: research/r30-general-polar-rules/check_q3_two-two-two_two_zero_midpoint.py
 
 - id: R30_Q3_TWO_TWO_TWO_COMPLETENESS_SYNTHESIS
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/47-q3-two-two-two-completeness-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-completeness-synthesis.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_TWO_NEXT_CONTACT, R30_Q3_TWO_TWO_TWO_ONE_ZERO_GENUS_DELTA, R30_Q3_TWO_TWO_TWO_TWO_ZERO_GENERIC_G56, R30_Q3_TWO_TWO_TWO_TWO_ZERO_MIDPOINT_G56]
   statement: Assemble the existing reviewed contact, genus/delta, generic two-zero g5/g6, and midpoint rank-drop controls into a complete B0 zero-pattern allocation for the literal normalized q=3 [2,2,2] opposite-face cell.
@@ -3204,6 +3223,8 @@ nodes:
   files:
   - research/r30-general-polar-rules/46-q3-two-two-two-completeness-synthesis.md
   - research/r30-general-polar-rules/47-q3-two-two-two-completeness-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-completeness-synthesis.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_completeness_synthesis.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET
   status: INDEPENDENT-PASS
