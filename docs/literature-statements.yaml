@@ -656,3 +656,31 @@ statements:
   our_notation: "For a component P in the frame deg_y P=deg P=d, plane JC is equivalent to proving discriminant degree d-1 for every Jacobian P."
   uses: [R30_POLAR_PRIOR_ART_AUDIT]
   caveats: "Prior-art comparison only. R30 does not derive its shared-band/Hermite compatibility from this theorem; the coordinate frame must be transported explicitly."
+
+# --- P2 critical-values-at-infinity candidates, 19 September 2026 ---
+# Resolved and read per docs/literature.md "Critical values at infinity and
+# Newton data" section. Only the two items actually read to theorem-statement
+# depth are entered; the rest of that section's candidates are bibliographic
+# records only or secondary-review depth and are NOT entered here.
+
+- id: PAR95-T14
+  paper: parusinski-1995-bifurcation-isolated-infinity
+  cite: "Parusinski, Compositio Math. 97 (1995) 369-384, Theorem 1.4 (read via Numdam, http://www.numdam.org/item/CM_1995__97_3_369_0/)"
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "f: C^n -> C a polynomial function with isolated singularities at infinity, A={a_1,...,a_p} (Definition 1.1: the singular locus of the family of projective closures of the fibres of f is a finite set); t_0 a regular value of f."
+  statement: "TFAE: (i) f is C^infty trivial over a neighbourhood of t_0, i.e. t_0 not in B_f; (ii) grad f(x) satisfies condition (1.1), a stated lower bound relative to the distance ||x|| as x->infinity with f(x)->t_0; (iii) the families of isolated singularities (X_t, a_i x t) are mu-constant for t near t_0; (iv) the Euler characteristic chi(X_t) of the fibres is constant for t near t_0. Moreover, if t_0 IS a bifurcation point, a generic fibre X_t is obtained from X_{t_0}, up to homotopy, by attaching a finite number of n-handles."
+  our_notation: "mu here is the sum of local Milnor numbers of the isolated fibre singularities at infinity, not this repository's native residual scalar and not an arithmetic-genus or local-delta count; the closing handle-attachment clause is a vanishing-cycle statement, a fourth distinct quantity. chi(X_t) is the ordinary affine Euler characteristic of the fibre."
+  applicability: unverified for RNS family
+  caveats: "Definition 1.1's isolated-singularities-at-infinity hypothesis is not established for any RNS corner; a repeated-root leading form H=x^u y^v is exactly the kind of degeneracy that can violate it. No repository consumer node exists yet: this is a candidate interface only, entered for future P3/P4 use once (a) isolatedness is checked at the relevant corner and (b) a source-to-instance bridge from RNS fibre data to this theorem's f is constructed."
+
+- id: HALE84-FIB
+  paper: ha-le-1984-topologie-polynomes
+  cite: "Ha Huy Vui, Le Dung Trang, Acta Math. Vietnam. 9 (1984) 21-32 (no DOI recorded); statement as reported in Parusinski, Compositio Math. 97 (1995) 369-384, p.370 (\"the Ha-Le Theorem\"), and independently in zbMATH review Zbl 0597.32005 (S. Tajima)"
+  read: secondary
+  status: SECONDARY
+  hypotheses: "f: C^{n+1} -> C a polynomial map; z_0 in C."
+  statement: "f: C^{n+1} \\ f^{-1}(z_0) -> C \\ {z_0} is a locally trivial C^infty fibration in a neighbourhood of z_0 if and only if (1) z_0 is not a critical value of f, and (2) the Euler-Poincare characteristic of the fibre f^{-1}(z_0) equals that of a nearby generic fibre f^{-1}(z)."
+  our_notation: "The Euler characteristic here is the same chi(X_t) as in PAR95-T14; this entry is the un-generalized (no isolated-singularities-at-infinity hypothesis needed) ancestor of PAR95-T14's (i)<=>(iv) equivalence for n=1."
+  applicability: unverified for RNS family
+  caveats: "Not read in the 1984 primary text; both citing sources agree exactly, but neither is the paper itself, so this remains SECONDARY. No repository consumer node exists yet."
