@@ -3271,6 +3271,7 @@ nodes:
 - id: R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/23-q3-two-two-one-one-contact-budget-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-budget-filter.md
   lane: R27-A
   depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R30_Q3_TWO_TWO_TWO_ONE_ZERO_GENUS_DELTA]
   statement: Filter the literal q=3 [2,2,1,1] opposite-face profile by position-honest local contacts and the compactified fiber genus/delta budget.
@@ -3280,11 +3281,14 @@ nodes:
   - research/r30-general-polar-rules/22-q3-two-two-one-one-contact-budget.md
   - research/r30-general-polar-rules/23-q3-two-two-one-one-contact-budget-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-budget-filter.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_budget_filter.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/25-q3-two-two-one-one-g5-interpolation-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-g5-interpolation.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
   statement: Derive the literal q=3 [2,2,1,1] two-double-zero J2/J3 interpolation and exact g5 residual fingerprints in position-honest coordinates.
@@ -3294,11 +3298,14 @@ nodes:
   - research/r30-general-polar-rules/24-q3-two-two-one-one-g5-interpolation.md
   - research/r30-general-polar-rules/25-q3-two-two-one-one-g5-interpolation-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-g5-interpolation.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_g5_interpolation.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_G5_GENERIC_SATURATION
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/26-q3-two-two-one-one-g5-generic-saturation-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-g5-generic-saturation.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION]
   statement: Probe exact legal saturation of the simultaneous g5 system for the generic q=3 [2,2,1,1] two-double-zero chart.
@@ -3308,11 +3315,14 @@ nodes:
   - research/r30-general-polar-rules/25-q3-two-two-one-one-g5-generic-saturation.md
   - research/r30-general-polar-rules/26-q3-two-two-one-one-g5-generic-saturation-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-g5-generic-saturation.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_g5_generic_saturation.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_G56_RANKDROP
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-g56-rankdrop.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION]
   statement: Filter the legal S=1 rank-drop strata of the q=3 [2,2,1,1] two-double-zero chart by the simultaneous g5 and g6 contact system.
@@ -3322,11 +3332,14 @@ nodes:
   - research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop.md
   - research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-g56-rankdrop.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_g56_rankdrop.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/29-q3-two-two-one-one-rankdrop-delta-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-rankdrop-delta-closure.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET, R30_Q3_TWO_TWO_ONE_ONE_G56_RANKDROP]
   statement: Close the literal q=3 [2,2,1,1] S=1 rank-drop chart by combining the finite g5/g6 filter with the shared-fiber delta capacity.
@@ -3336,6 +3349,8 @@ nodes:
   - research/r30-general-polar-rules/28-q3-two-two-one-one-rankdrop-delta-closure.md
   - research/r30-general-polar-rules/29-q3-two-two-one-one-rankdrop-delta-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-rankdrop-delta-closure.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_rankdrop_delta_closure.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
 
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
@@ -3684,6 +3699,7 @@ nodes:
 - id: R30_Q3_TWO_TWO_ONE_ONE_G5_LEGAL_SURVIVOR_CONTROL
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-g5-legal-survivor.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION]
   statement: Construct an exact legal point of the generic q=3 [2,2,1,1] two-double-zero simultaneous-g5 system and determine its next contacts.
@@ -3693,6 +3709,8 @@ nodes:
   - research/r30-general-polar-rules/30-q3-two-two-one-one-g5-legal-survivor-control.md
   - research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md
   - research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-g5-legal-survivor.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_g5_legal_survivor.py
   checker: research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_G5_PROJECTION
