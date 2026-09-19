@@ -1446,6 +1446,21 @@ nodes:
   - research/r30-general-polar-rules/check_q3_prefix_retaining_family.py
   - research/r30-general-polar-rules/59-q3-prefix-retaining-family-luna-review.md
 
+- id: R30_Q3_PREFIX_RETAINING_UNIFORM_PRIMARY_ORDER
+  status: INDEPENDENT-PASS
+  lane: R27-A
+  owner: coordinator
+  review: research/r30-general-polar-rules/61-q3-prefix-retaining-uniform-primary-luna-review.md
+  depends_on:
+  - R30_Q3_PREFIX_RETAINING_FAMILY_CONTROL
+  statement: For every characteristic-zero specialization of the exact enlarged q=3 retained-prefix family with nonzero leakage parameter lambda, the local primary projective gradient-polar intersection at the y-axis point has order exactly 27.
+  result: "After the weighted substitution sigma=t^2, X=t^3 U, the strict transforms have three simple Hensel branches U=0,+1,-1. Their g-values are 4+O(t), -lambda*t^9/2+O(t^10), and +lambda*t^9/2+O(t^10), so Res_U(f,g)=-256*lambda^2*t^18+O(t^19). Resultant scaling gives Res_X(F,G)=-256*lambda^2*sigma^27+O(sigma^28), uniformly on lambda!=0."
+  boundary: "This is a local primary-order theorem for the displayed [0,4] x [0,6] coefficient family. It does not prove global polar properness, the q=3 passport-to-chart/source bridge, applicability of the fixed packet-13 opposite-face partitions, collisions or lambda=0 strata, other passports/cells, or unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/60-q3-prefix-retaining-uniform-primary-candidate.md
+  - research/r30-general-polar-rules/check_q3_prefix_retaining_uniform_primary.py
+  - research/r30-general-polar-rules/61-q3-prefix-retaining-uniform-primary-luna-review.md
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A

@@ -1369,13 +1369,14 @@ strategy retains `beta,gamma,delta` and proposes an enlarged source family,
 then tests whether the primary projective polar contribution remains 27 for
 nonzero `lambda`.
 
-This is **OPEN strategy**, not evidence: the enlarged coefficient family and
-the uniform 27 claim require an exact Luna reconstruction/checker and fresh
-independent review. Existing packet-13 partition classifications are only the
-zero-parameter boundary until applicability is proved. A failure criterion is
-an exact legal specialization with `lambda!=0` whose primary polar order is
-not 27, or a support/reconstruction mismatch. No graph status is promoted and
-no unrestricted q=3/JC2 conclusion follows.
+At strategy inception this was **OPEN strategy**, not evidence: the enlarged
+coefficient family and the uniform 27 claim required an exact Luna
+reconstruction/checker and fresh independent review. Notes 60 and 61 now
+discharge that local family calculation. Existing packet-13 partition
+classifications are still only the zero-parameter boundary until applicability
+is proved. The remaining failure criteria are an exact family/source mismatch,
+a global properness failure relevant to the polar budget, or a missing q=3
+source bridge. No unrestricted q=3/JC2 conclusion follows.
 
 ## R30 q=3 prefix-retaining family control — 19 September 2026
 
@@ -1388,8 +1389,11 @@ specialization is `beta=gamma=delta=0`, hence `lambda=b1+d0`.
 
 The explicit P-only nonconstant-prefix specialization has exact primary
 projective polar order 27 and leading resultant coefficient `-256`; its
-checker is frozen and replays successfully. This is a finite control, not a
-uniform primary-order theorem: the enlarged-family order-27 claim, family
-exhaustiveness for RNS/Keller sources, source bridge, and applicability of the
-existing partition classifications all remain OPEN. No Keller mate or JC2
-conclusion follows.
+checker is frozen and replays successfully. Notes 60 and 61 now independently
+pass the uniform local statement: every displayed characteristic-zero member
+with `lambda!=0` has primary resultant
+`-256*lambda^2*sigma^27+O(sigma^28)`. The proof is local and permits a global
+common component away from the primary point. Family exhaustiveness for
+RNS/Keller sources, global properness, source bridge, and applicability of the
+existing packet-13 partition classifications all remain OPEN. No Keller mate
+or JC2 conclusion follows.

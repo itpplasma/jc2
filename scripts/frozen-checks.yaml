@@ -1434,6 +1434,20 @@ R30_Q3_PREFIX_RETAINING_FAMILY_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.8
+R30_Q3_PREFIX_RETAINING_UNIFORM_PRIMARY_ORDER:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_prefix_retaining_uniform_primary.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS q=3 uniform primary-order candidate
+  files:
+    research/r30-general-polar-rules/60-q3-prefix-retaining-uniform-primary-candidate.md: cac7bfceed54785d8ea55622d0e26be26ec0276e8aad9b031bc54735e6d98484
+    research/r30-general-polar-rules/61-q3-prefix-retaining-uniform-primary-luna-review.md: c1c774c72d155c700bdcf8948895ef378669d68416a3f41920ff03868bf9807d
+    research/r30-general-polar-rules/check_q3_prefix_retaining_uniform_primary.py: 8a27e6fe825206ca4354fb0ac0e1d7b3102cc16e8743cb041dae5488ce3af2ef
+  provenance: gate-run
+  result: PASS
+  seconds: 5.1
 R30_Q3_TWO_TWO_TWO_G5_STRATA:
   cap_seconds: 300
   command:
