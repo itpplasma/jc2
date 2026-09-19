@@ -1,172 +1,156 @@
-# JC2 plan — source-native certificates and uniform nonvanishing
+# JC2 plan — actual-source survivor gluing and native obstruction
 
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.** This is the sole
-live dashboard. AGENTS.md governs execution. Preserve all concurrent Luna
-work, particularly reviews 109--123, the repaired trace packet, and compressed
-dashboard policy. The graph/ledger retain historical source and time anchors;
-a new commit or task decomposition does not promote mathematical status.
+live dashboard. AGENTS.md governs execution. Preserve concurrent main through
+85c411cb, all reviews109--133, repaired inputs and frozen checks. Read actual
+main before assignment/integration. A reviewed task formulation is not a proof
+of the task; a ready child does not close its universal parent.
 
-## Evidence and exact boundaries
+## Evidence and scope
 
-| Evidence | Scope |
+| Evidence | Exact boundary |
 | --- | --- |
-| RNS structural reductions | Preserve degree-sum minimality, legal moves and original source identity; degree-gcd minimality is not a substitute. |
-| Canonical primary 82/84; resonance 87 | Reviewed primitive formula/divisibility test on its charts; translated prefixes and resonant sectors remain open. |
-| Capacity 90; displayed families | Smoothness/retained geometry alone does not force strict capacity; displayed families are not all RNS. |
-| q3 93/95/97/99, 102/103, control 107 | H1--H3 are actual source hypotheses. Support, residual, translation and target-shear shortcuts do not supply them. |
-| Compiler/separable 105; rectangle/shear 100/101 | Preserve mixed/lambda=0/mu=0, degree-drop and actual-corner boundaries. No arbitrary-source or all-strata closure. |
-| Native source cutoff/pencil, review 109 | Scoped constant-field repair and monic normal-form interfaces, cutoff B=2D^2-D. No uniform distinguished-target nonvanishing. |
-| Target algebra/replay 108 | Exact PID/annihilator/minor/specialization controls, not full-module identification or forced nonzero target. |
-| Time-degree/budget, review 110 | Actual time-pole degree equals mate field degree; strict grouped finite-end budget needs complete certified P=p boundary. Curve controls do not prove plane-source coverage. |
-| Positive-pair certifier | Exact QQ Jacobian/ideal/degree and four inverse checks on six positive controls. Independent of the native cutoff. No degree>1 polynomial Keller pair found. |
-| Trace 112/113 | Generically finite (xy,y^N) needs the N endpoint; preserve separately the AUTHOR N-1 quasi-finite theorem and its different control. Neither forces Keller trace regularity. |
-| Irreducible-fiber 114/115 | Reviewed automorphism control retains the infinity differential pole; no arbitrary genus/ends/degree bridge. |
-| Reconstruction 118/119 | Reviewed bounded rank 9/10 at P=q. Preserve as provenance, not a reason to enlarge that Q cap. |
-| Component 117/120 | Reviewed complete degree<=2 component statement only; no degree>=3 or all-component dominance. |
-| Source-linked families | Superelliptic and vanishing-coefficient constructor controls retain field/Eisenstein/character/pole, A=0/a=1 and relevance hypotheses; not all minimal sources. |
-| Intrinsic/cyclic 01/04; review 121 | Passed at stated submersion/constant-field/smooth-fiber/cutoff scope, including all-h bridge and component-principal-part formula. Not a whole-cokernel identification. Classical prior art is recorded in 06. |
-| Trace module 02; review 122 | Preserve Luna's repaired actual-Keller trace-module, DVR, point-defect, complement-length and node-moment PASS and bounded checker. Do not overwrite the repair or widen its scope. |
-| Reconstruction screen 03; review 123 | Passed all-mate-degree exclusion for first components affine in a polynomial source coordinate on proper affine enlargements, including affine-linear P in Y_a generators. |
-| Multibranch/trace ideal 05/07 | Luna reviews 124, 126, 127 and 131 pass the retained-sheet/residue theorem, the trace-ideal/codifferent chain, ordinary-node disjoint support and retained-prime divisorial localization at their stated scopes. Review 130 passes TD-3's bounded cyclic/symmetric and torus controls. Actual source labels, valuation adaptation, global braid/coverage, unibranch and infinity cases remain open. |
-| Survivor gluing 01--03; reviews 132/133 | Review 133 passes the ordinary-node cyclic normal form and cubic cusp control, conditional on packet 01 for the retained ideal. Review 132 passes the impossibility of a same-source single finite-target boundary adapter and the canonical multi-boundary replacement. Neither supplies global source transport, a multi-boundary key-form theorem or unrestricted JC2. |
-| Boundary-degree screen 08 | Independent Luna review 125 passes after the explicit finite-etale-over-complement repair: finite Y_a reconstruction requires each boundary coordinate degree >=N-1=C+2>=3, excluding boundary-degree<=2 first components at every mate degree and monomial (m,m+1) cusp images. Upstream surface facts remain scoped dependencies. |
+| RNS/primary82/84/resonance87 | Preserve degree-sum minimality, original source/charts, mixed terms, prefixes and exceptional strata. No arbitrary-source closure. |
+| Capacity90; q3 93/95/97/99,102/103,107 | H1--H3 are actual source hypotheses, not supplied by support/residual/shear shortcuts. Weight5 is a laboratory, not a minimal-counterexample sector. |
+| Compiler105; rectangle100/101; source families | Retain lambda=0, mu=0, b=1, k=1, rank/degree drops, attained corners, and A=0/a=1. Displayed superelliptic/coefficient families are not all RNS. |
+| Cutoff109 / target108 | Scoped repaired constant field, B=2D^2-D monic pencil and exact PID/minor machinery; no uniform distinguished-class nonvanishing. |
+| Time110 / pair certifier | Complete actual P=p boundary is mandatory. Six positive QQ controls and four inverse identities are consumers, not global coverage. No degree>1 polynomial Keller pair found. |
+| Trace112/113 | Generically finite N control is reviewed; the different quasi-finite N-1 theorem remains AUTHOR. Neither forces regular traces. |
+| Intrinsic121 / trace122 / source-affine123 | Scoped passes: all-h cyclic bridge/principal parts, repaired point defect/node moments, all-mate-degree source-affine exclusion. Not a whole-cokernel identification. |
+| Irreducible115 / component120 / bounded119 | Irreducibility does not fix genus/ends; degree<=2 component result is bounded; P=q search is already excluded at every mate degree by123. |
+| Retained124 / codifferent126 / node127 / controls130 | Passed at exact scopes;129's cyclic/symmetric/torus controls are bounded. Actual global source labels and gluing are not certified by them. |
+| Boundary125 | Repaired finite-etale-complement contract: min boundary degree>=N-1>=3 on Y_a; monomial-cusp family excluded. General normalizer coverage absent. |
+| Key-form128 / adapter132 |128 reviewed an OPEN task contract.132 proves that the SAME finite-target missing valuation cannot be the sole proper boundary; the canonical algebraic replacement has multiple boundaries. No JC2 contradiction follows from failure of an optional adapter. |
+| Retained localization131 | SG01 passed: exact retained symbolic intersection/reflexive powers and smooth-local J_k=(c^k). Actual prime labels, singular non-Cartier and valuation-category adapters remain inputs. |
+| Node normal form133 | SG02 passed at its retained-ideal scope: local germs are (s^e,t) or (s,t^e), including e=1 labels. They are compatible, not exclusions. Cubic cusp control has source G_m x A1, not A2. |
+| SG04 finite-cycle/stabilizer | AUTHOR applications of checked Chau and Blanc--Stampfli inputs: full nonproper target has a finite identification cycle and finite plane stabilizer. Local/finite symmetry is not excluded. |
+| SG05 source-group filling | AUTHOR/classical topology: the actual index-N source subgroup modulo its retained meridians must be trivial. A nontrivial certified quotient excludes a supplied global survivor; its unavoidable existence is OPEN. |
+| SG06 projection/discriminant | AUTHOR: actual discriminant degree R>=N+1 via TWO generic rational components. On Y_a max boundary degree>=N+1>=5; same-value tangency compression further constrains critical values. Different-value transport independence remains OPEN. |
 
-The q3 weight sum 5 is a laboratory; a P-only weight sum >=16 is not a Keller
-passport. Source maps, all branches and exceptional strata remain mandatory.
+SG denotes `research/r30-general-polar-rules/frontier-survivor-gluing-20260919/`.
+The earlier `frontier-cross-domain-20260919/` packets and their scoped reviews
+remain evidence. Preserve source maps, all branches and coefficients; no
+new author proof is promoted just by a plan entry.
 
-## Routing and immediate priorities
+## Immediate priorities and ownership
 
-Luna Max coordinates, discovers, implements all CAS/replays/gates, and performs
-fresh independent review. Keep review and cross_model_review distinct. Astra
-Max supplies new mathematics or a justified pivot, not routine certification.
-Use `python3 scripts/live_dependency_set.py --gaps`; preserve existing q3,
-polar, prefix, resonance and source-face seeds and their evidence records.
+Luna owns ALL CAS, exact implementation, replay, gates and fresh independent
+review. Frontier supplies candidate mathematics/source adapters, not receipts.
+Use `python3 scripts/live_dependency_set.py --gaps`; preserve existing live
+seeds. Integrate or refine active workers after reading their current output;
+do not duplicate an unchanged reviewed task.
 
-1. Do not rediscover completed IT/RC/TR results: preserve reviews 121, 122 and
-   123 and their exact repaired inputs. Extend a computation only for a new
-   interface or a changed dependency.
-2. Preserve BD-1/2 after review 125. Source-affine P is already excluded at
-   every Q degree; the repaired 08 screen now excludes boundary-degree<=2
-   finite reconstructions. Merely switching to quadratic P in surface
-   generators is not enough.
-3. Review RS-1/2 and TD-1/2 independently: finite-flat trace and original-source
-   divisibility; analytic residues/finite jets; actual retained-prime ideals
-   and codifferents. The local-orbit/monodromy adapter is a separate task.
-4. Preserve 109/110 and use existing consumers only on certified source data.
-   The next q3 task is the source/passport-to-H1--H3 bridge, not more already
-   solved fixed-cell partitions. Continue genuine mixed/resonant source work.
-5. On established all-irreducible fibers, stop looking for vertical torsion.
-   Analyze the distinguished generic class or positive mate degree. Read 06:
-   connection acyclicity itself is not a new Keller-specific condition.
-6. Inspect active owners, outputs and actual heads before assigning anything.
-   Refine existing workers; do not launch duplicates because an old chat or
-   packet calls a now-reviewed result open. This plan does not contact agents.
+1. Preserve131--133: stop repeated localization proofs, ordinary-node base
+   audits and the impossible sole-boundary finite-target-E key-form search.
+   Keep the genuinely different pole-valuation, polynomial-curve and
+   multi-boundary source alternatives.
+2. Review SG04's exact imports/adapters and SG06's generic-line discriminant
+   and same-value compression proofs. Do not confuse min boundary degree>=3
+   with max>=5: a cubic first coordinate with a higher-degree mate is not
+   excluded by the latter alone.
+3. Give existing geometry/topology workers ONE strongest surviving global
+   record, including its finite algebra, exact retained/missing primes,
+   normalization graph, based meridians and infinity relations. Apply SG05
+   and SG06 to that SAME record. Anonymous permutations are not source data.
+4. At ordinary nodes, use the reviewed compatible cyclic normal form; a
+   blanket positive-deficit search there is pointless. Seek rigidity or a
+   deficit at a genuinely different germ, or an incompatibility of global
+   transports. A cusp has no ordinary local two-cycle.
+5. Keep one native/source worker on generic time-class or non-diagonal polar
+   nonvanishing. Preserve productive mixed/resonant and component work, but
+   stop q3 fixed-cell repetition, excluded P=q degree caps, and vertical
+   torsion searches on established all-irreducible fibers.
 
-## A. Source and resonant coefficients
+## A. Main discovery object: a globally realized survivor
 
-Canonical kernel membership is not a consequence of an upper rectangle or top
-monomial. Retain actual coprime scales, attained corners, common-face identities,
-signed weights, finite face roots, nonzero residuals and common prefixes.
-A formal chart change is not a global polynomial automorphism; irreducible-
-fiber target normalization need not preserve RNS. The native monic shear is
-legal, but its uniform nonvanishing remains OPEN.
+The goal is two incompatible evaluations of ONE source-derived object:
+original A2 forces zero/triviality; the surviving complete configuration
+forces nonzero/nontriviality. Useful objects are the actual retained ideal
+and trace pairing, the filled source group, transported meridian relations,
+and the section algebra on a common multi-boundary model.
 
-For B_0=t^b+v^r, the C[B_0]-module C[t,v]/J(B_0,-) has basis t^i v^j,
-0<=i<b-1, 0<=j<r-1. Apply its reduction to actual higher B/RHS with every
-mixed term and rank-drop stratum. The first post-resonance condition is
+For J_k=S intersect d^kB use131 and126 with actual retained primes. A positive
+valuation deficit has a finite sufficient k. If no deficit exists, classify
+its rigidity; do not replace passing the valuation inequality by passing the
+stronger all-k ideal containment. Ordinary nodes already have a compatible
+classification. Missing/retained intersections are not universally forbidden.
 
-    mu = sum_(b*i-a*j=b+1) [x^i y^j] Delta = 0.
+For topology, H is the actual index-N subgroup of Gamma=pi_1(A2 minus D),
+not the monodromy kernel or a linking-number kernel. Fill only the actual
+retained-prime meridians with their based words in H. A nontrivial quotient
+of H_fill is an obstruction; trivial abelianization is not trivial group,
+and trivial H_fill is not proof of a polynomial plane source.
 
-For b=1 formal solvability is automatic. For mu=0 continue actual equations,
-not an asserted higher vanishing. Keep k=1, nonunit lambda, lambda=0 and the
-source-family A=0/a=1 boundaries. No guessed mate-degree escalation.
+SG04 supplies a finite target-identification cycle after its import adapters
+are verified. It does NOT supply a surviving class in H_fill, a global fixed
+sheet, or a valuation deficit. Cusps may occur on that cyclic target. Their
+Milnor/Jacobian pairing cannot replace the missing ordinary local H2 period
+without a new source-to-pairing construction.
 
-## B. Native class and time-degree consumer
+For SG06 retain all Hurwitz matrices in one fixed meridian basis. Compression
+at one projection value is a theorem candidate; summing eliminations across
+different values requires a separate independence theorem. A parameter-tree
+picture does not prove it. Record any actual surviving dependence for the
+section-algebra/filling lane rather than hiding it.
 
-On a smooth geometrically integral generic fiber over C(P), use the reviewed
-cutoff B=2D^2-D and affine C[z] pencil with j<D, i+j<=B after deleting the
-constant column. Rational compatibility is C_P a=e0 over C(z); polynomial
-descent means polynomial coefficients in the normalized solution. Review 121
-accepts the all-h CYCLIC bridge and component polar-gauge formula in 04.
-Neither a large full cokernel nor the number of fiber components forces the
-distinguished class nonzero. Keep rational-only, nonexact, polynomial-positive,
-non-Keller, degree-drop, common-power and gauge controls separate.
+## B. Native alternative and terminal consumers
 
-Read `time-pole-degree-and-missing-sheet-budget-20260919.md` and its
-`time-degree-pair-certification-handoff-20260919.md` companion under
-`research/r30-general-polar-rules/`. A rational time has pole divisor E and
-nu=deg(E); for a polynomial mate this is the original field degree. With
-source-projective c_gamma=d_gamma-(D-2)n_gamma, plane quasi-surjectivity gives
+Retain actual RNS supports, common prefixes, signed faces, degree-sum
+minimality and all rank/zero strata. Formal/local changes are not polynomial
+coordinate operations; irreducible-fiber normalization need not preserve RNS.
+For B_0=t^b+v^r, use the C[B_0]-module reduction on actual higher rows. The
+first condition is mu=sum_(b*i-a*j=b+1)[x^i y^j]Delta=0; for mu=0 continue
+actual equations rather than impose an unproved higher vanishing.
 
-    c_gamma<0 implies -c_gamma<sum_delta [k(delta):K]*max(c_delta,0).
+Review121 identifies only the distinguished CYCLIC annihilator and its
+component polar-gauge formula. A large cokernel or computable denominator
+is not nonvanishing. On all-irreducible fibers finite-value torsion is absent;
+the remaining target is generic/ambient rigidity, not another Smith search.
 
-A simple differential pole excludes rational time. A failed strict budget
-excludes a mate only with COMPLETE actual P=p boundary provenance; critical-
-curve branches are not substitutes. Curve controls can satisfy the budget.
-For explicit QQ polynomial-positive pairs reuse `certify_native_positive` or
-`certify_keller_pair`: full Jacobian, both ideal inclusions, all S-pairs and
-complete staircase. Degree one gives four inverse identities; an actual
-polynomial Keller pair of degree>1 would be a counterexample. None was found.
-Resource caps or a source's unproved noncoordinate label are not results.
+Reuse the existing time-degree note/handoff and `keller_pair_certificates.py`
+under `research/r30-general-polar-rules/`. Rational time has pole divisor E,
+nu=deg E; polynomial mate degree is the original field degree. The strict
+grouped finite-end budget needs COMPLETE actual P=p branches. Critical-curve
+branches and curve-only controls do not supply that provenance. Explicit QQ
+positive pairs require full Jacobian, both ideal inclusions, all S-pairs,
+complete staircase and four inverse identities. No guessed cap, timeout,
+rational object or row-system shadow is a polynomial counterexample.
 
-## C. Universal parents still OPEN
+## C. Fine tasks for existing Luna workers
 
-Native: every genuinely minimal noncoordinate original source has [e0]!=0,
-or on the positive branch I_P=(1) implies nu(P)=1. A computable annihilator is
-not this full-strength theorem.
-Trace/geometry: force an actual source to violate the retained-sheet or trace-
-ideal restriction, or exclude its surviving unibranch/infinity configurations.
-Reconstruction: cover every relevant normalization class or produce a genuine
-polynomial pair. Components: prove actual dominance in every needed sector.
-These are competing routes to degree one/properness, not extra prerequisites
-that must all be solved for one proof.
-
-## D. Existing discovery lanes
-
-| Lane | Next mathematical target | Invalid shortcut |
+| Task | Packet / lane | Output and boundary |
 | --- | --- | --- |
-| A native | Use 121 to force a generic nonzero time class or a non-diagonal component principal part on actual sources. | Computability/cokernel size is mistaken for nonvanishing. |
-| B traces | Use repaired 122, then review/apply 05/07 to source multiplication and trace ideals. | Treat scalar traces as a ring or discard the compatible separate-cyclic control. |
-| C surfaces/topology | Couple actual retained/missing divisors, valuations and node inertia to same-map braid data; test 06's key-form source adapter. | Use only a dual graph/Betti count or assume an analytic contraction algebraic. |
-| D irreducible fibers | Preserve 115/121; analyze the generic distinguished class or mate degree after vertical descent. | Irreducibility, a slice or bijective connection is declared sufficient. |
-| E components | Preserve 120; seek higher-degree dominance from an actual family and certified local geometry. | Promote sampling or a singular-identity tangent count to all components. |
-| F reconstruction | Use reviewed 123; review 08 before new CAS. Require sufficient boundary degree, no source-affine reduction, submersion and finite-map provenance. | Increase Q degree for an excluded P or report a local/non-Keller shadow as a pair. |
+| RL/NN/PB base | SG01--03;131--133 | Already reviewed. Preserve exact inputs; only new applications/changed hypotheses need another check. |
+| RL-2/3 | SG01; existing TD CAS | Actual retained-prime/localization certificates, singular reflexive-power control if needed. Do not duplicate129 or infer labels from an abstract cover. |
+| CG-1/2/3 | SG04 `04-finite-cycle-and-stabilizer-rigidity.md`; imports/review | Exact Chau full-curve/disconnected interfaces, normalization graph and finite stabilizer. Classical inputs are not new discoveries. |
+| CG-4/5 | SG04; geometry/CAS | Complete complex collision/branch data and one certified cycle; attach actual local orbits and paths. A partial graph cannot certify acyclicity. |
+| GF-1/2 | SG05 `05-global-retained-meridian-filling.md`; topology | Source-subgroup/filling proof and ONE exact global Gamma presentation with all retained words and infinity. |
+| GF-3/4/5 | SG05; group/CAS+discovery | Relator-by-relator nontrivial quotient certificate, or identify the actual retained relation killing the candidate class. No sufficiency claim from a trivial quotient. |
+| PD-1/2/3 | SG06 `06-projection-rigidity-and-discriminant-budget.md`; reviewers | Generic-line discriminant/genus/TWO-rational theorem; one-value tangency compression; actual derivative gcd and critical-value distribution. |
+| PD-4/5 | SG06; existing reconstruction/topology CAS | Boundary-degree/value screens, actual Hurwitz matrices and exact ranks/Qr=0. Distinguish the normalizer discriminant from a nonmaximal-order discriminant. |
+| PD-6 | SG06; discovery | Force excessive independent transport rank using original-source data, or exhibit/explain its dependence and feed it to GF/section algebra. |
+| PB-3/4; remaining KF | SG03 and earlier cross-domain06; geometry | Multi-boundary, different pole valuation or polynomial-curve adapter. For a proper sole-boundary valuation require v(b)<0 for every nonconstant source polynomial. |
+| native / components | Existing A/D/E lanes | Source-linked class nonvanishing or genuine higher-degree component dominance; preserve120 as bounded only. |
+| shared history/literature | One synthesis worker | Cache first gaps, exact falsifiers and primary import adapters. Do not repeat whole-repo scans per small task or revive equivalent-only routes. |
 
-## E. Small cross-domain obligations
+## D. Open parents, verification and integration
 
-All packets are under `research/r30-general-polar-rules/frontier-cross-domain-20260919/`.
-Task IDs refine existing research agents, not a second scheduler.
+Still OPEN: an unavoidable global gluing/filling/trace incompatibility for
+all actual nonproper configurations; native I_P=(1)=>nu(P)=1; source/passport
+coverage where that alternative is used; and polynomial realization/class
+coverage of surviving normalizers. These are alternative endgames, not extra
+requirements that every proof must solve separately.
 
-| Tasks | Packet / owner lane | Output |
-| --- | --- | --- |
-| IT-1/3/6; RC-1; TR base | 01--04; existing 121--123 | Already scoped-reviewed. Preserve repaired inputs and upstream 109; no duplicate proof/review without an actual changed input. |
-| BD-1/2 | 08; fresh F+C reviewers | Check monic projection/meridian bound and upstream Y_a normalization, ramification and Euler hypotheses. |
-| BD-3/4 | 08; existing F CAS/discovery | Add cheap boundary-degree/target-shear screens and compare N=3+C to actual degrees; reuse the solver. |
-| IT-2/7/8 | 01/04; A | New idempotent/polar-vs-annihilator regressions only where needed, then actual source-linked nonvanishing. |
-| RS-1/2 | 05; separate C/B reviewers | Flatness, ideal separation, original-source divisibility, Artinian trace, finite-jet Grothendieck residue. |
-| RS-3/7 | 05; C topology | Reviews 127 and 133 pass the local ordinary-node orbit/normal-form adapter and disjoint node inertia; actual same-map braid presentation, cusp transport and infinity remain open. |
-| TD-1/2 | 07; C+B reviewers | Trace-dual containment, actual retained-prime ideal, analytic/algebraic valuation scope. |
-| RS-4; TD-3/4 | 05/07; existing CAS+geometry | Review 130 passes 129's bounded cyclic/symmetric and torus negative controls; source normalizer ideal/residue certificates or valuation deficits remain open. Passing is not realizability. |
-| RS-5/6; TD-5; BD-5 | 05/07/08; discovery | Force a violation, treat unibranch/infinity, or prove actual-source coverage. Universal parents stay OPEN. |
-| KF-1/2 first | 06; one geometry research agent | Review 128 passes the adapter contract as well-posed, while review 132 rules out the same-source single finite-target boundary version. Prove a multi-boundary or polynomial-curve source adapter BEFORE key-form CAS; the adapter remains OPEN. |
-| HIST/LIT; exact shuffle lead | 06; shared synthesis | Cache a full history/failure/import manifest once. Audit the prescribed Markov transition contract before exact feasibility tests. |
+After two different failed mechanisms plus repair, return the exact survivor
+and falsifier to frontier, not a larger version of the same CAS. A parent
+needs source representation, new restriction, contradiction and exceptional
+coverage; splitting it into yellow tasks does not prove it.
 
-Each task names quantified input, conclusion, parent hypothesis, mandatory
-control and first gap. After two different failed mechanisms plus repair,
-return the exact surviving locus to frontier, not the same CAS with a larger
-cap. Keep clean-room invention separate from reviews. Read 06 for classical
-Brieskorn prior art and the connection guard. Full historical traversal is
-still a task, not a completed claim.
-
-## Verification and handoff
-
-Existing replay: `python3 research/r30-general-polar-rules/check_time_degree_and_pair_certificates.py`.
-Its six positive pairs and boundary controls are scoped; review 110 is not a
-universal/full-gate claim. This frontier author ran NO CAS or full gate and
-performed NO independent self-review. Luna supplied reviews 121--123 and
-associated scoped checks. New 05/07/08 claims remain AUTHOR, including
-upstream dependencies. Register missing graph nodes only at their actual
-status. Audit transitive hashes and keep mathematical review, targeted replay,
-and full-gate coverage separate. Before substantive pushes run focused checks
-and `python3 scripts/gate.py --freeze`, restore the generated proof map, and
-retain graph/ledger provenance. Unrestricted JC2 remains OPEN.
+The frontier author supplied SG01--06 without CAS or full-gate execution.
+Luna independently reviewed SG01--03 in131--133; SG04--06 remain AUTHOR unless
+new reviews establish their exact scope. Register missing graph nodes with
+correct imports/dependencies, preserve repaired and frozen evidence, and
+verify transitive hashes. Keep proof review, targeted replay and full-gate
+coverage separate. Run the documented focused checks and full gate before
+substantive pushes; restore generated proof-map output as required. No
+unrestricted JC2 proof or genuine polynomial Keller counterexample is claimed.
