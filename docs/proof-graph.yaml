@@ -4488,6 +4488,17 @@ nodes:
   - research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
   - research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_fiber_trace.py
 
+- id: R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR
+  status: AUTHOR-DERIVATION
+  review: research/r30-general-polar-rules/151-quasi-finite-trace-dichotomy-author.md
+  lane: R27-B
+  depends_on: [R30_POSITIVE_BRANCH_TRACE_KELLER_GAP, R30_POSITIVE_BRANCH_TRACE_SMOOTH_DIVISOR_OBSTRUCTION]
+  statement: "For a dominant quasi-finite polynomial map A2_C -> A2_C and a target height-one prime h, all lower power traces of x and y are regular at h if and only if the finite normalization has no missing branch over h."
+  result: "Author derivation: every h(P,Q)=0 curve supplies a retained branch; a mixed retained/missing valuation pattern forces a pole in an elementary symmetric coefficient, hence in one lower power trace by Newton identities. This would make broad TR-Keller equivalent to absence of missing branches, and therefore to the JC2 endgame for Keller pairs."
+  boundary: "Not independently reviewed. Check the finite-normalization/open-embedding inclusion, the e_q f_q conjugate count after h-adic completion, repeated/nonprimitive coordinates, and the global codimension-two step. It is not a Keller counterexample and does not close JC2."
+  files:
+  - research/r30-general-polar-rules/151-quasi-finite-trace-dichotomy-author.md
+
 - id: R30_IRREDUCIBLE_FIBER_TIME_CONTROL
   status: AUTHOR-PROOF
   review: research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md

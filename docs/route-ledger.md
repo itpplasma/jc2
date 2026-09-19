@@ -2090,3 +2090,17 @@ the triangular Keller automorphism `(x,y)->(x,y+x^2)` transfers the tube around
 remaining valid adapter is conditional on properness over a closed tube plus a
 source-faithful compactification and a nonbounding boundary certificate. SC-4
 therefore remains OPEN at exactly the target-tube-to-whole-source bridge.
+
+The Fable clean-room M1 derivation is recorded in note 151 as an
+**AUTHOR-DERIVATION, pending fresh Luna review**. It proposes the following
+source-global dichotomy for a dominant quasi-finite polynomial map
+`A^2 -> A^2`: at a target height-one divisor `h`, all lower power traces of
+both global source coordinates are regular if and only if the finite
+normalization has no missing branch over `h`. The proof uses (i) a retained
+branch supplied by every nonconstant curve `h(P,Q)=0`, (ii) a DVR
+characteristic-polynomial dichotomy, and (iii) the unique lowest elementary
+symmetric term from the negative conjugate valuations. If reviewed, this
+reclassifies broad TR-Keller as an equivalent reformulation of eliminating
+missing branches, rather than an independent positive bridge. It does not
+construct a Keller counterexample or close JC2. The eliminant/action and
+Riemann--Hurwitz suffixes in the same response remain unpromoted.
