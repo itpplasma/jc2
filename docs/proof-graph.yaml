@@ -4361,6 +4361,20 @@ nodes:
   - research/r30-general-polar-rules/verification_superelliptic_source_certificates.json
   checker: research/r30-general-polar-rules/check_superelliptic_source_certificates.py
 
+- id: R30_VANISHING_COEFFICIENT_SOURCE_BRIDGE
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R30_SOURCE_LINKED_DUAL_TORSION_FAMILY]
+  statement: Derive the source-coefficient rigidity and signed-face exclusion for the full displayed ansatz, retaining all coefficients and boundary strata.
+  result: For P=A(y)(x y^(b+1)+q(y))^r+r d(x y^(b+1)+q(y)), the signed-weight argument excludes polynomial mates for every coefficient choice; on the smooth A!=0 locus, coefficient rigidity forces A=alpha*y^a and the exact rational-time/torsion classification applies, with separate A=0 and a=1 controls.
+  boundary: AUTHOR source-family theorem and exact controls only. It does not map arbitrary minimal RNS sources into the ansatz or prove source-uniform target nonvanishing/JC2; independent review remains pending.
+  files:
+  - research/r30-general-polar-rules/vanishing-coefficient-source-bridge-20260919.md
+  - research/r30-general-polar-rules/check_vanishing_coefficient_bridge.py
+  - research/r30-general-polar-rules/verification_vanishing_coefficient_bridge.json
+  checker: research/r30-general-polar-rules/check_vanishing_coefficient_bridge.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

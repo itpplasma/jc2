@@ -2120,3 +2120,17 @@ R30_U1_U2_COUPLED_GEOMETRY_INTERFACES:
   provenance: gate-run
   result: PASS
   seconds: 0.24
+R30_VANISHING_COEFFICIENT_SOURCE_BRIDGE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_vanishing_coefficient_bridge.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_CONTROLS
+  files:
+    research/r30-general-polar-rules/check_vanishing_coefficient_bridge.py: e320eeafc99f8d76b4b868d55d7c44cb5cb0b2986158c975042df6f363277600
+    research/r30-general-polar-rules/vanishing-coefficient-source-bridge-20260919.md: 43e35b30cdbb22b113bc2ad97ee06e840fb40b760adbc22ff9b8181f9b5fa0c7
+    research/r30-general-polar-rules/verification_vanishing_coefficient_bridge.json: c0035bb4fadd5e8afdc7b6651382a1b0e708e3d08e0192a247aee226f9c8de0e
+  provenance: gate-run
+  result: PASS
+  seconds: 4.49

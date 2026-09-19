@@ -1757,6 +1757,13 @@ sectors, uniformly in its displayed integer parameters and arbitrary prefix
 `q(y)`. Its first unsupported implication is transport from an arbitrary
 minimal RNS source to that family or to an analogous target functional.
 
+The accompanying all-coefficient bridge retains arbitrary `A(y)` and `q(y)`
+in the displayed ansatz. Its signed-weight argument excludes polynomial mates
+for every member; smoothness on the nonzero-A locus forces `A=alpha*y^a`, and
+the checker covers the coefficient-rigidity, rational-time, A=0 and a=1
+boundaries. This strengthens the constructor controls but remains an ansatz
+theorem: no arbitrary-RNS source map or uniform target nonvanishing follows.
+
 ## R30 resonance compiler independent control — 19 September 2026
 
 The independent 105 reconstruction treats the quotient by the principal
