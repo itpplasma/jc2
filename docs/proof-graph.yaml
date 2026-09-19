@@ -3094,7 +3094,7 @@ nodes:
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G9_FILTER
   status: EXACT-COMPUTATION-SCOPED
-  review: pending
+  review: research/r29-local-repeated-root-polar/29-triple-two-one-simple-zero-g9-luna-review.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G8_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the exact g9 filter in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3103,6 +3103,18 @@ nodes:
   files:
   - research/r29-local-repeated-root-polar/28-triple-two-one-simple-zero-g9-filter.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g9_filter.py
+
+- id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_SHARED_G10_FILTER
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G9_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Record the independent shared-allocation g9/g10 filter in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
+  result: "For the shared allocation m=b*h on H5!=0, independently reconstructing the literal branch gives Q9 of degree 56 and 783 terms and Q10 of degree 70 and 1542 terms; gcd(Q9,Q10), gcd(Q9,H5), and gcd(Q10,H5) are units. This is a finite filter only; the H5=0 and complementary allocations, later contacts, and local cap remain open."
+  boundary: This is an exact-computation-scoped shared-allocation filter, not a local bound or [3,2,1] closure. It remains restricted to the fixed packet-13 q=3, ell=0, r=2 cell and does not address the complementary allocation, H5=0, other partitions, passports, source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/29-triple-two-one-simple-zero-shared-g10-filter.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_shared_g10_filter.py
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

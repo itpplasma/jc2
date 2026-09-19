@@ -99,7 +99,7 @@ assert R69_residual.content() == 1
 assert sp.gcd(
     R69_residual,
     sp.Poly(J5, b, c, h, q, m, domain=sp.QQ),
-).degree() == 0
+).total_degree() == 0
 
 R69_shared = sp.Poly(
     sp.cancel(R69_residual.as_expr().subs(m, b * h) / (b**2 * h**22)),
@@ -114,7 +114,7 @@ J5_shared = sp.Poly(
 assert (R69_shared.total_degree(), len(R69_shared.terms())) == (78, 614)
 assert tuple(R69_shared.degree(v) for v in (b, c, h, q)) == (20, 12, 54, 28)
 assert R69_shared.content() == 1
-assert sp.gcd(R69_shared, J5_shared).degree() == 0
+assert sp.gcd(R69_shared, J5_shared).total_degree() == 0
 
 print("PASS R29 [3,2,1] simple-zero g9 filter")
 print("H5!=0: Q9 degree/terms", Q9.total_degree(), len(Q9.terms()))

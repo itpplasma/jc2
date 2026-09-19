@@ -994,8 +994,16 @@ cubic in `C2` with leading factor
 `-1280*h^15*m^2*q^7*(4*b*h*q+7*h*m-21*m*q)`, while
 `Res_C2(P6,P9)=102400*h^30*q^14*m^2*R69`; the residual `R69` has degree/term
 count `(102,2073)` and is coprime to `J5`, including after the shared-band
-factor removal. This is a finite filter only; independent review is pending,
-and later contacts/common zeros remain OPEN.
+factor removal. This is a finite filter only; later contacts/common zeros
+remain OPEN. The independent review repaired the two exceptional gcd checks
+to use total multivariate degree and confirmed the literal replay.
+
+**R29 `[3,2,1]` shared simple-zero g9/g10 filter — author checkpoint, 19 September 2026.**
+For the shared allocation `m=b*h`, an independent literal reconstruction
+through `g10` gives the `Q9` residual `(56,783)` and the `Q10` residual
+`(70,1542)`; their gcds with each other and with the `H5` pivot are units.
+This is a finite filter only: it does not treat `H5=0` or the complementary
+allocation, and it gives no local-contact cap. Independent review is pending.
 
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are
