@@ -1,0 +1,26 @@
+{
+  "status": "PASS_SCOPED_EXACT_IDENTITIES_ONLY",
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "checks_passed": 60,
+  "family": [
+    {"K": 1, "degree_Q": "13", "normal_error_depth": 2, "C_K": "2187/8"},
+    {"K": 2, "degree_Q": "31", "normal_error_depth": 4, "C_K": "-7971615/128"},
+    {"K": 3, "degree_Q": "49", "normal_error_depth": 6, "C_K": "13559717115/1024"},
+    {"K": 4, "degree_Q": "67", "normal_error_depth": 8, "C_K": "-88965303991515/32768"}
+  ],
+  "P": "3*x**5*y**2 - 4*x**3*y + x",
+  "Q1_factored": "(81/8)*y*(t-4/3)*(t*(t-1)**2-2/27), t=x**2*y",
+  "source_replay": {
+    "command": "python3 check_all_branch_periods.py",
+    "result": "PASS_SCOPED_EXACT_IDENTITIES_ONLY 60 checks",
+    "note_sha256": "37b50c331295b1affc8f298e12345182ca97dbedb9e06a298fa5283a87740ff6",
+    "checker_sha256": "f341e367ce853f91ee5da70b391701f63d1a7821c3b1f65e5393d8ff8cdb817f"
+  },
+  "limitations": [
+    "No independent mathematical review.",
+    "No repository gate or Lean proof was run.",
+    "Finite checks do not establish the all-parameter theorems.",
+    "No unrestricted JC2 proof or Keller counterexample is claimed."
+  ]
+}
