@@ -2,7 +2,7 @@
 
 18 September 2026. **AUTHOR-PROOF + EXACT-COMPUTATION-SCOPED.** JC2 remains
 **OPEN**. Companion checker:
-`check_q3_five_one_hensel_saturation.py`.
+`check_q3_full_five_one_hensel.py`.
 
 ## Working scope
 
