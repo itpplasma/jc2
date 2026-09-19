@@ -2003,3 +2003,12 @@ Riemann--Hurwitz bound, one-value tangency compression and Y_a derivative-gcd
 calculation pass at their stated hypotheses. The transported tangency vectors
 may still be dependent; no source-level rank lower bound, all-normalizer
 classification or unrestricted JC2 consequence is supplied.
+
+Packet 07's Kulikov source-cohomology control is independently reviewed by
+Luna 137 after a sentence-level repair. The blow-up boundary calculation,
+three-dimensional de Rham defect, explicit regular beta_i/b_i representatives,
+transverse residue/Bezout independence and homogeneous etale Jacobian identity
+pass at the stated source hypotheses. The repair proves b_i not in C[U,V] by
+the nonzero period class rather than by the source merely being non-isomorphic
+to A2. This remains a negative control: trace survival, source-faithful
+transfer from an actual target cycle and arbitrary-source coverage are open.

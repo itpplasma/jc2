@@ -151,9 +151,14 @@ along E their orders are at least 2+2-4=0. Then
 
 Thus (8) are explicit regular source coefficients whose weighted etale
 volume forms represent three independent nonzero classes. They are not
-polynomials in two globally supplied coordinates on X_K, since X_K is not
-the affine plane. They ARE honest global regular functions of its affine
-coordinate ring, with every denominator accounted for geometrically.
+polynomials in the target coordinates for a direct cohomological reason: if
+b_i=F(U,V) with F in C[U,V], choose G in C[U,V] with partial_U G=F. Then
+
+    b_i*omega=d(G(U,V) dV),
+
+so (9) would make beta_i exact, contradicting the certified nonzero period
+class above. They ARE honest global regular functions of the affine coordinate
+ring, with every denominator accounted for geometrically.
 
 For B_K=Gamma(X_K,O), etaleness supplies lifted commuting derivations D_U,D_V.
 The de Rham complex gives

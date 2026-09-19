@@ -4671,6 +4671,17 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md
   - research/r30-general-polar-rules/136-projection-rigidity-review/136-projection-rigidity-review.md
 
+- id: R30_SOURCE_COHOMOLOGY_GLOBAL_CONTROL
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/137-strong-global-control-review/137-strong-global-control-review.md
+  lane: R27-C
+  statement: The specified Kulikov affine surface has a three-dimensional full-boundary de Rham defect with explicit regular weighted two-form representatives and a repaired source-coordinate nonmembership argument.
+  result: "The blow-up boundary calculation gives dim H^2_dR(X_K)=3; the beta_i have independent transverse residues by the node-plus-four-points Bezout bound; the b_i are regular, satisfy b_i omega=lambda beta_i, and represent a basis of the source top de Rham quotient. Luna review 137 passes this scope after repairing the target-polynomial nonmembership sentence with the period/nonexactness argument."
+  boundary: "This is a Kulikov negative control, not an actual A2 source or a polynomial Keller counterexample. Field traces may annihilate the classes, and no source-uniform transfer from a target cycle, global survivor or arbitrary Keller source is proved."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
+  - research/r30-general-polar-rules/137-strong-global-control-review/137-strong-global-control-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

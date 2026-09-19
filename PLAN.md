@@ -2,7 +2,7 @@
 
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.** This is the sole
 live dashboard. AGENTS.md governs execution. Preserve concurrent main through
-85c411cb, all reviews109--136, repaired inputs and frozen checks. Read actual
+1da8f5b1, all reviews109--137, repaired inputs and frozen checks. Read actual
 main before assignment/integration. A reviewed task formulation is not a proof
 of the task; a ready child does not close its universal parent.
 
@@ -26,7 +26,7 @@ of the task; a ready child does not close its universal parent.
 | SG04 finite-cycle/stabilizer; review 134 | Luna review 134 passes the imported Chau/Arzhantsev/Blanc--Stampfli scopes, the normalization graph formula, finite-cycle necessity and finite stabilizer. A cycle remains a target-curve constraint, not a source gluing contradiction. |
 | SG05 source-group filling; review 135 | Luna review 135 passes the classical subgroup/filling lemma, source-labelled retained-word adapter and finite-quotient certificate at their stated scopes. A source-faithful global presentation and an unavoidable surviving quotient remain OPEN. |
 | SG06 projection/discriminant; review 136 | Luna review 136 passes the actual discriminant degree R>=N+1 via TWO generic rational components, the Y_a max boundary degree>=N+1>=5 and same-value tangency compression. Different-value transport independence remains OPEN. |
-| SG07 stronger global control | Classical Kulikov etale source passes pi1, factoriality and constant units but is not A2. AUTHOR derivation gives b2=3 and three explicit regular weighted two-form classes with a Bezout/residue proof. Trace may annihilate source classes; universal source-cycle construction is OPEN; review 137 is pending. |
+| SG07 stronger global control; review 137 | Luna review 137 passes, after a sentence-level repair, the Kulikov attribution, full-boundary b2=3 calculation, explicit regular weighted two-form classes, residue/Bezout independence, etale coefficient identity and source de Rham quotient. Trace survival and source-uniform transfer remain OPEN; this is a negative control, not a JC2 obstruction. |
 
 SG denotes `research/r30-general-polar-rules/frontier-survivor-gluing-20260919/`.
 The earlier `frontier-cross-domain-20260919/` packets and their scoped reviews
@@ -63,8 +63,8 @@ do not duplicate an unchanged reviewed task.
    torsion searches on established all-irreducible fibers.
 6. Use SG07 as the stronger control when a global survivor passes H_fill,
    units and divisor classes. Its de Rham representatives are already supplied;
-   review/replay them and compute their actual trace map, rather than launch
-   a general surface classification or a new representative search.
+   replay them and compute the actual trace map, rather than launch a general
+   surface classification or a new representative search.
 
 ## A. Main discovery object: a globally realized survivor
 
@@ -142,7 +142,7 @@ rational object or row-system shadow is a polynomial counterexample.
 | PD-1/2/3 | SG06 `06-projection-rigidity-and-discriminant-budget.md`; reviewers | Generic-line discriminant/genus/TWO-rational theorem; one-value tangency compression; actual derivative gcd and critical-value distribution. |
 | PD-4/5 | SG06; existing reconstruction/topology CAS | Boundary-degree/value screens, actual Hurwitz matrices and exact ranks/Qr=0. Distinguish the normalizer discriminant from a nonmaximal-order discriminant. |
 | PD-6 | SG06; discovery | Force excessive independent transport rank using original-source data, or exhibit/explain its dependence and feed it to GF/section algebra. |
-| SC-1/2 | SG07 `07-strong-global-control-and-second-cohomology.md`; imports/review | Exact Kulikov input, full boundary b2=3, regular explicit beta_i/b_i and independent residues. Preserve source/target and compact-support distinctions. |
+| SC-1/2 | SG07 `07-strong-global-control-and-second-cohomology.md`; review 137 | Luna review 137 passes the repaired Kulikov input, full-boundary b2=3, regular explicit beta_i/b_i, independent residues and source/target distinctions. Preserve compact-support hypotheses and the negative-control scope. |
 | SC-3/4 | SG07; existing differential/trace CAS and discovery | Replay supplied functions on one exact generic conic; compute their trace classes. Do not rediscover the given representatives or assume trace injectivity. Seek a source-cycle construction method only after the control is understood. |
 | PB-3/4; SC-5; remaining KF | SG03/07 and earlier cross-domain06; geometry | Multi-boundary, different pole valuation or polynomial-curve adapter; genuine source end if needed. Proper sole-boundary valuations require v(b)<0 for every nonconstant source polynomial. |
 | native / components | Existing A/D/E lanes | Source-linked class nonvanishing or genuine higher-degree component dominance; preserve120 as bounded only. |
@@ -163,7 +163,7 @@ coverage; splitting it into yellow tasks does not prove it.
 
 The frontier author supplied SG01--07 without CAS or full-gate execution.
 Luna independently reviewed SG01--03 in131--133, SG04 in134, SG05 in135 and
-SG06 in136; SG07 review137 is pending. Register missing graph nodes with
+SG06 in136 and SG07 in137 after its scoped repair. Register missing graph nodes with
 correct imports/dependencies, preserve repaired and frozen evidence, and
 verify transitive hashes. Keep proof review, targeted replay and full-gate
 coverage separate. Run the documented focused checks and full gate before
