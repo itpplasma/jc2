@@ -2,7 +2,7 @@
 
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.** This is the sole
 live dashboard. AGENTS.md governs execution. Preserve concurrent main through
-1da8f5b1, all reviews109--137, repaired inputs and frozen checks. Read actual
+cc962bd9, all reviews109--137 and note138, repaired inputs and frozen checks. Read actual
 main before assignment/integration. A reviewed task formulation is not a proof
 of the task; a ready child does not close its universal parent.
 
