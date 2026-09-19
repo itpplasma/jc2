@@ -32,11 +32,16 @@ as new discoveries here. The new derivation is the all-g maximal-quotient
 local calculation and its coupling to (1), followed by the index-four
 consequence.
 
-For the current route, use Essential-jets/02, the algebraic-root-realization
-adapter, and /06-global-missing-sheet-euler-budget.md (use the actual
-current filename from the packet README). Existing reviews are not
-promoted by this reference. Formula (1) is independently restated as an
-explicit hypothesis for every global corollary below.
+For the current route use these files in this directory:
+
+- `02-polynomialization-kummer-and-boundary-points.md`;
+- `algebraic-root-realization-of-the-generic-chart.md`;
+- `06-global-euler-missing-sheet-identity.md`.
+
+Existing reviews are not promoted by these references. Formula (1) is
+independently restated as an explicit hypothesis for every global
+corollary below. The two distinct files numbered 06 are not interchangeable:
+the Euler identity is not the g1 retained-curve countercontrol.
 
 ## 2. Local theorem at the largest allowed quotient order
 
