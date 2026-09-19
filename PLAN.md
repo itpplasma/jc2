@@ -26,6 +26,7 @@ of the task; a ready child does not close its universal parent.
 | SG04 finite-cycle/stabilizer | AUTHOR applications of checked Chau and Blanc--Stampfli inputs: full nonproper target has a finite identification cycle and finite plane stabilizer. Local/finite symmetry is not excluded. |
 | SG05 source-group filling | AUTHOR/classical topology: the actual index-N source subgroup modulo its retained meridians must be trivial. A nontrivial certified quotient excludes a supplied global survivor; its unavoidable existence is OPEN. |
 | SG06 projection/discriminant | AUTHOR: actual discriminant degree R>=N+1 via TWO generic rational components. On Y_a max boundary degree>=N+1>=5; same-value tangency compression further constrains critical values. Different-value transport independence remains OPEN. |
+| SG07 stronger global control | Classical Kulikov etale source passes pi1, factoriality and constant units but is not A2. AUTHOR derivation gives b2=3 and three explicit regular weighted two-form classes with a Bezout/residue proof. Trace may kill source classes; universal source-cycle production is OPEN. |
 
 SG denotes `research/r30-general-polar-rules/frontier-survivor-gluing-20260919/`.
 The earlier `frontier-cross-domain-20260919/` packets and their scoped reviews
@@ -60,6 +61,10 @@ do not duplicate an unchanged reviewed task.
    nonvanishing. Preserve productive mixed/resonant and component work, but
    stop q3 fixed-cell repetition, excluded P=q degree caps, and vertical
    torsion searches on established all-irreducible fibers.
+6. Use SG07 as the stronger control when a global survivor passes H_fill,
+   units and divisor classes. Its de Rham representatives are ALREADY supplied;
+   review/replay them and compute their actual trace map, rather than launch
+   a general surface classification or a new representative search.
 
 ## A. Main discovery object: a globally realized survivor
 
@@ -92,6 +97,14 @@ at one projection value is a theorem candidate; summing eliminations across
 different values requires a separate independence theorem. A parameter-tree
 picture does not prove it. Record any actual surviving dependence for the
 section-algebra/filling lane rather than hiding it.
+
+SG07 distinguishes the full source cohomology from its traced image. A
+nonzero weighted source form can have zero trace class. Its explicit Kulikov
+basis makes this a finite task on supplied functions, not a license to assume
+trace injectivity. For a candidate passing H_fill and H2, retain its actual
+end topology or polynomial-coordinate identification. The TARGET cycle and
+SOURCE boundary multigraph are different; proving their relevant relationship
+is a discovery target, not an automatic graph identification.
 
 ## B. Native alternative and terminal consumers
 
@@ -129,25 +142,27 @@ rational object or row-system shadow is a polynomial counterexample.
 | PD-1/2/3 | SG06 `06-projection-rigidity-and-discriminant-budget.md`; reviewers | Generic-line discriminant/genus/TWO-rational theorem; one-value tangency compression; actual derivative gcd and critical-value distribution. |
 | PD-4/5 | SG06; existing reconstruction/topology CAS | Boundary-degree/value screens, actual Hurwitz matrices and exact ranks/Qr=0. Distinguish the normalizer discriminant from a nonmaximal-order discriminant. |
 | PD-6 | SG06; discovery | Force excessive independent transport rank using original-source data, or exhibit/explain its dependence and feed it to GF/section algebra. |
-| PB-3/4; remaining KF | SG03 and earlier cross-domain06; geometry | Multi-boundary, different pole valuation or polynomial-curve adapter. For a proper sole-boundary valuation require v(b)<0 for every nonconstant source polynomial. |
+| SC-1/2 | SG07 `07-strong-global-control-and-second-cohomology.md`; imports/review | Exact Kulikov input, full boundary b2=3, regular explicit beta_i/b_i and independent residues. Preserve source/target and compact-support distinctions. |
+| SC-3/4 | SG07; existing differential/trace CAS and discovery | Replay supplied functions on one exact generic conic; compute their trace classes. Do not rediscover the given representatives or assume trace injectivity. Seek a source-cycle producer only after the control is understood. |
+| PB-3/4; SC-5; remaining KF | SG03/07 and earlier cross-domain06; geometry | Multi-boundary, different pole valuation or polynomial-curve adapter; genuine source end if needed. Proper sole-boundary valuations require v(b)<0 for every nonconstant source polynomial. |
 | native / components | Existing A/D/E lanes | Source-linked class nonvanishing or genuine higher-degree component dominance; preserve120 as bounded only. |
 | shared history/literature | One synthesis worker | Cache first gaps, exact falsifiers and primary import adapters. Do not repeat whole-repo scans per small task or revive equivalent-only routes. |
 
 ## D. Open parents, verification and integration
 
-Still OPEN: an unavoidable global gluing/filling/trace incompatibility for
-all actual nonproper configurations; native I_P=(1)=>nu(P)=1; source/passport
-coverage where that alternative is used; and polynomial realization/class
-coverage of surviving normalizers. These are alternative endgames, not extra
-requirements that every proof must solve separately.
+Still OPEN: an unavoidable global gluing/filling/trace or source-cohomology
+incompatibility for all actual nonproper configurations; native
+I_P=(1)=>nu(P)=1; source/passport coverage where that alternative is used;
+and polynomial realization/class coverage of surviving normalizers. These
+are alternative endgames, not extra requirements every proof must solve.
 
 After two different failed mechanisms plus repair, return the exact survivor
 and falsifier to frontier, not a larger version of the same CAS. A parent
 needs source representation, new restriction, contradiction and exceptional
 coverage; splitting it into yellow tasks does not prove it.
 
-The frontier author supplied SG01--06 without CAS or full-gate execution.
-Luna independently reviewed SG01--03 in131--133; SG04--06 remain AUTHOR unless
+The frontier author supplied SG01--07 without CAS or full-gate execution.
+Luna independently reviewed SG01--03 in131--133; SG04--07 remain AUTHOR unless
 new reviews establish their exact scope. Register missing graph nodes with
 correct imports/dependencies, preserve repaired and frozen evidence, and
 verify transitive hashes. Keep proof review, targeted replay and full-gate
