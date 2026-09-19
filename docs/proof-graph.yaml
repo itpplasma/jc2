@@ -1522,6 +1522,20 @@ nodes:
   - research/r30-general-polar-rules/71-primitive-retained-prefix-luna-review.md
   checker: research/r30-general-polar-rules/check_primitive_retained_prefix.py
 
+- id: R30_PRIMITIVE_RETAINED_PREFIX_EXTENSION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/77-primitive-retained-prefix-extension-luna-review.md
+  lane: R27-A
+  depends_on: [R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE]
+  statement: Extend the primitive retained-prefix controls with new literal-kernel cells and a complete symbolic low-jet cell.
+  result: "The exact primitive controls `(1,1,2,2)`, `(2,3,2,2)`, and `(1,1,3,2)` have primary orders 9, 41, and 11. The full six-parameter `(1,1,2,2)` kernel has resultant `sigma^9*(-4-8*q1*sigma-8*q5*sigma^2+O(sigma^3))`, uniformly order 9."
+  boundary: "This is a canonical finite-kernel control, not the all-primitive formula, a translated-prefix theorem, a source/Keller bridge, or a global polar conclusion."
+  files:
+  - research/r30-general-polar-rules/74-primitive-retained-prefix-extension.md
+  - research/r30-general-polar-rules/check_primitive_retained_prefix_extension.py
+  - research/r30-general-polar-rules/77-primitive-retained-prefix-extension-luna-review.md
+  checker: research/r30-general-polar-rules/check_primitive_retained_prefix_extension.py
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A
@@ -3969,6 +3983,49 @@ nodes:
   - research/r30-general-polar-rules/check_q3_source_mate_adapter_blocker.py
   - research/r30-general-polar-rules/72-q3-source-mate-adapter-blocker-luna-review.md
   checker: research/r30-general-polar-rules/check_q3_source_mate_adapter_blocker.py
+
+- id: R30_Q3_LEADING_FACE_COUPLING
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/76-q3-full-coupling-face-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_SOURCE_MATE_ADAPTER_BLOCKER, R27_Q3_DIAGONAL_NORMALIZATION_BRIDGE]
+  statement: Under explicit leading-face and finite-root hypotheses, derive the q=3 r=2 maximal-span coupled P/Q face from the full Keller equation.
+  result: "For wt_T(P)>=-8, wt_T(Q)>=-4s, q_s!=0 and a finite nonzero leading P-face root, the first negative Jacobian coefficient gives s*C_P'*C_Q-2*C_P*C_Q'=0. Laurent-UFD factorization yields the square face C_P=Z^-4*(Z-alpha)^2, C_Q=beta*Z^(-2s)*(Z-alpha)^s, or the monomial degree-drop branch C_P=Z^-2, C_Q=beta*Z^-s."
+  boundary: "The literal rectangles permit lower-weight monomials, so deriving the leading-face inequalities and finite-root premise from the RNS passport remains OPEN. Direct m=1, nonzero residual, constant prefix, retained lower-band image, and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/74-q3-full-coupling-face-implication.md
+  - research/r30-general-polar-rules/check_q3_full_coupling_face.py
+  - research/r30-general-polar-rules/75-q3-full-coupling-face-luna-review.md
+  - research/r30-general-polar-rules/76-q3-full-coupling-face-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_full_coupling_face.py
+
+- id: R30_FIBER_LABELED_COFACTOR_CORRIGENDUM
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/75-fiber-labelled-cofactor-corrigendum-luna-review.md
+  lane: R27-A
+  depends_on: [R30_FIBER_LABELED_VALUATION_LEMMA]
+  statement: Audit and correct the position-honest two-double-root cofactor spelling used by the R30 native-Hermite matrix.
+  result: "The printed u^2-S*(u-a)+Pi differs for nonzero a from the factor used by the matrix and checker, (u-a)^2-S*(u-a)+Pi. The corrected root values are Pi and R=1-S+Pi, and the exact determinant remains b*(1-S)/(2*Pi*R)."
+  boundary: "This is a source-spelling and matrix-consistency repair only. It does not close rank-drop strata, the remaining contact system, the source adapter, or JC2."
+  files:
+  - research/r30-general-polar-rules/73-fiber-labelled-cofactor-corrigendum.md
+  - research/r30-general-polar-rules/check_fiber_labelled_cofactor_corrigendum.py
+  - research/r30-general-polar-rules/75-fiber-labelled-cofactor-corrigendum-luna-review.md
+  checker: research/r30-general-polar-rules/check_fiber_labelled_cofactor_corrigendum.py
+
+- id: R30_Q3_TRIPLE33_LINKED_LOCAL_NORM
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/78-q3-triple33-linked-local-norm-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_PREFIX_RETAINING_UNIFORM_PRIMARY_ORDER, R30_CONTACT_STAIRCASE_HERMITE]
+  statement: Compute the packet-local finite norm for the linked native `[3,3]` q=3 band image through generic and rank-drop strata.
+  result: "On the quotient `B(0)=B(1)=0`, generic branches have local norms `-25*r0^3/27*s^3` and `25*r1^3/27*s^3`; rank-drop branches have `4*C(alpha)^2*s^4`, with explicit zero strata and positive-dimensional packet survivors."
+  boundary: "This is a linked-band packet-local control. Identifying the quotient and lambda condition with every source-faithful Keller submersion, handling zero/collision strata and the global 24-budget, and closing U4 remain OPEN."
+  files:
+  - research/r30-general-polar-rules/76-q3-triple33-linked-local-norm.md
+  - research/r30-general-polar-rules/check_q3_triple33_linked_local_norm.py
+  - research/r30-general-polar-rules/78-q3-triple33-linked-local-norm-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_triple33_linked_local_norm.py
 
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN

@@ -1474,3 +1474,53 @@ mismatch from `T^6` to `T^10`. These controls rule out replacing the literal
 source/Keller adapter by support, formal recentering, or a finite terminal
 shadow. They do not refute a legal source bridge; passport coverage,
 constant-prefix transport, and unrestricted JC2 remain OPEN.
+
+## R30 q=3 leading-face coupling repair — 19 September 2026
+
+The first source-level use of the full Keller equation is now isolated in
+notes 74/76. Under the explicit leading-face hypotheses
+`wt_T(P)>=-8`, `wt_T(Q)>=-4s`, `q_s!=0`, and a finite nonzero root of the
+leading P-face, the negative Jacobian coefficient gives
+`s*C_P'*C_Q-2*C_P*C_Q'=0`. Laurent-UFD factorization yields
+`C_P^s=kappa*C_Q^2`; for `gcd(2,s)=1` the q=3 r=2 face is either the coupled
+square `Z^-4*(Z-alpha)^2`, `beta*Z^(-2s)*(Z-alpha)^s`, or the monomial
+degree-drop branch. The checker and fresh Luna review pass this conditional
+lemma. Literal rectangles permit lower-weight monomials, so proving those
+leading-face hypotheses and the finite-root premise from the RNS passport
+remains the first source gap; direct m=1, residual, prefix and lower-band
+transport remain open.
+
+The initial Luna review (note 75) rejected the stronger rectangle-only
+wording; note 76 is the fresh post-repair PASS WITH SCOPE. The repair is
+substantive: lower-weight exclusion is now an explicit hypothesis and the
+checker records that support enumeration alone does not provide it.
+
+## R30 note-44 cofactor corrigendum — 19 September 2026
+
+Notes 73/75 audit the position-honest two-double-root cofactor. The printed
+`u^2-S*(u-a)+Pi` differs at nonzero `a` from the factor used by the matrix and
+checker, `(u-a)^2-S*(u-a)+Pi`; the corrected values are `Pi` and
+`R=1-S+Pi` at the two repeated roots. An exact checker confirms the corrected
+factor and determinant `b*(1-S)/(2*Pi*R)`. This is a source-spelling repair
+only; the rank-drop, remaining contact system, source adapter, and JC2 route
+are unchanged and open.
+
+## R30 primitive retained-prefix extension — 19 September 2026
+
+The extension bundle (notes 74/77) adds three exact primitive canonical-kernel
+controls with primary orders `9,41,11` and checks the complete six-parameter
+`(1,1,2,2)` cell uniformly at order `9`, with leading resultant coefficient
+`-4` and verified next coefficients `-8*q1`, `-8*q5`. The independent review
+repaired only checker support/coefficients and confirms the literal row
+convention. These are finite canonical controls; the all-primitive formula,
+translated prefixes, and source/Keller bridge remain open.
+
+## R30 q=3 `[3,3]` linked local norm — 19 September 2026
+
+The linked-band U4 bundle (notes 76/78) computes the actual finite local norm
+after the packet-local quotient `B(0)=B(1)=0`. Generic branches contribute
+`-25*r0^3/27*s^3` and `25*r1^3/27*s^3`; rank-drop branches contribute
+`4*C(alpha)^2*s^4`, with explicit zero strata. The independent review confirms
+the normalization and records positive-dimensional packet-local survivors. No
+generic-rank obstruction or global resultant conclusion is valid; the actual
+source/Keller quotient, zero/collision strata, and U4 closure remain open.

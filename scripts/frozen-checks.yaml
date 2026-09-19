@@ -1224,6 +1224,20 @@ R30_CONTACT_STAIRCASE_HERMITE:
   provenance: gate-run
   result: PASS
   seconds: 1.25
+R30_FIBER_LABELED_COFACTOR_CORRIGENDUM:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_fiber_labelled_cofactor_corrigendum.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 position-honest cofactor corrigendum
+  files:
+    research/r30-general-polar-rules/73-fiber-labelled-cofactor-corrigendum.md: e77382fea65a4604aa0469f0edc469e26a01cedd016df322d31ad179770bc700
+    research/r30-general-polar-rules/75-fiber-labelled-cofactor-corrigendum-luna-review.md: 4993a0e6e6d7c00c95eb8d2a6294a5c1866578bff035db9cff7a65d4579c4c7c
+    research/r30-general-polar-rules/check_fiber_labelled_cofactor_corrigendum.py: 82683ef1c3ae31d9b93a4252b77c195687f7c6d00ef2f71c71c2cfeb9ee0d0e6
+  provenance: gate-run
+  result: PASS
+  seconds: 0.22
 R30_POLAR_BRANCH_EULER_IDENTITY:
   cap_seconds: 300
   command:
@@ -1257,6 +1271,20 @@ R30_PRIMARY_INFINITY_FORMULA:
   provenance: gate-run
   result: PASS
   seconds: 1.16
+R30_PRIMITIVE_RETAINED_PREFIX_EXTENSION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_primitive_retained_prefix_extension.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS primitive retained-prefix extension controls
+  files:
+    research/r30-general-polar-rules/74-primitive-retained-prefix-extension.md: 0b50f3afb3905ec58315710db460ff5c207fe3b80c475bbc93c6ba88bcd5f235
+    research/r30-general-polar-rules/77-primitive-retained-prefix-extension-luna-review.md: 8600c959049908cb4dba84a082cdcefa3247dffa394d320bb19445b125fcf818
+    research/r30-general-polar-rules/check_primitive_retained_prefix_extension.py: 4903b1d272593d1295228480d1f5b728089f118b57e1ece646a341a1400cbdc0
+  provenance: gate-run
+  result: PASS
+  seconds: 0.51
 R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE:
   cap_seconds: 300
   command:
@@ -1321,6 +1349,21 @@ R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP:
   provenance: gate-run
   result: PASS
   seconds: 0.0
+R30_Q3_LEADING_FACE_COUPLING:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_full_coupling_face.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS q=3 full P,Q leading-face coupling
+  files:
+    research/r30-general-polar-rules/74-q3-full-coupling-face-implication.md: 5a4f8fab15bb23154cd654ea43db1b4d9806ef6d84094c2c1b3d431c5c0e99de
+    research/r30-general-polar-rules/75-q3-full-coupling-face-luna-review.md: 9588b46142a56ee036bd2bc756e7c2547760aa80cda265ee0f062ca48399d549
+    research/r30-general-polar-rules/76-q3-full-coupling-face-luna-review.md: e37dae3fa6838acef62a70f7b3c08de9a31871b7dcc43398bbef9ed1f480e73e
+    research/r30-general-polar-rules/check_q3_full_coupling_face.py: 7fa85a0fa0a595061d9d0cb54d3be7ae0813a0cbae1241462e4caf1c24738958
+  provenance: gate-run
+  result: PASS
+  seconds: 0.27
 R30_Q3_PREFIX_RETAINING_FAMILY_CONTROL:
   cap_seconds: 300
   command:
@@ -1410,6 +1453,20 @@ R30_Q3_SPLIT_SIMPLE_CLOSURE:
   provenance: gate-run
   result: PASS
   seconds: 70.82
+R30_Q3_TRIPLE33_LINKED_LOCAL_NORM:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_triple33_linked_local_norm.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS q=3 \[3,3\] linked native local norm control
+  files:
+    research/r30-general-polar-rules/76-q3-triple33-linked-local-norm.md: 8ebad8804c34f000d3add132d1517f808667eb3ac6fd2ae20eea06ed02bfbe45
+    research/r30-general-polar-rules/78-q3-triple33-linked-local-norm-luna-review.md: 5ae80f0e0bd6b27547e996bc338afae142fd67516c46c26592a0653ba3cbb80c
+    research/r30-general-polar-rules/check_q3_triple33_linked_local_norm.py: f45989ec60de0366f071a6cef9ff8a8bcdb02464753a939cd67a69472e18716e
+  provenance: gate-run
+  result: PASS
+  seconds: 0.34
 R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER:
   cap_seconds: 120
   command:

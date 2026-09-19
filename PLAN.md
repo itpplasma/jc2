@@ -85,24 +85,24 @@ formula immediately on at least one admissible u+v>=16 configuration and keep
 the source-to-normal-form and Keller hypotheses separate from the exact
 calculation.
 
-The first generalization wave has produced three scoped controls, one negative
-result, and a primitive retained-prefix candidate. Notes 63/64 and 62/64 give
-the order-115 admissible-weight control and the q=3 `[2,2,2]` residual
-`g_3=lambda`; notes 64/66 refute the unqualified native formula at the exact
-nonprimitive `(2,2,2,2)` witness (order 32 rather than 34). Notes 70/71 retain
-the primitive formula as five exact controls (27, 71, 135, 64, 115), while
-separating base-cover and translated-prefix pole terms. The primitive theorem,
-translated extension, native source bridge, and Keller applicability remain
-OPEN; keep the nonprimitive ramification failure explicit.
+The first generalization wave has produced scoped controls, one negative result,
+and a primitive retained-prefix candidate. Notes 63/64 and 62/64 give the
+order-115 control and q=3 `[2,2,2]` residual `g_3=lambda`; notes 64/66 refute
+the unqualified native formula at `(2,2,2,2)` (order 32 rather than 34).
+Notes 70/71 retain five primitive controls (27, 71, 135, 64, 115), while
+separating base-cover and translated-prefix pole terms. The primitive-extension
+bundle (R30_PRIMITIVE_RETAINED_PREFIX_EXTENSION, notes 74/77) adds orders
+9,41,11 and a symbolic six-parameter order-9 cell; the face bundle
+(R30_Q3_LEADING_FACE_COUPLING, notes 74/76) remains conditional on leading-face inequalities and a finite nonzero root; the primitive theorem, source bridge, Keller applicability, and U4 closure remain OPEN.
 
 The U1/U2 lane (notes 68/69) is independently passed as a reusable interface:
 `2 delta = J-m+b`, branch-labelled valuation accounting, ramified `delta=3`,
-and the `R_aff` correction. Note 71/72 now supplies exact q=3 source/mate
-adapter controls marking an open dependency: support or finite reduced shadows do not imply a
-Keller source. The actual source-to-chart and mate-boundary-data adapter,
-reducedness, boundary charts, `Q` expansions, and generic/special-fiber degree
-comparison remain the first open dependency; do not promote these identities or
-controls into a global JC2 restriction.
+and the `R_aff` correction. Note 71/72 supplies exact q=3 source/mate adapter
+controls marking an open dependency: support or finite reduced shadows do not
+imply a Keller source. Note 73/75 repairs the note-44 cofactor spelling, while
+74/76 supplies only the conditional leading-face coupling. The `[3,3]` linked
+norm (R30_Q3_TRIPLE33_LINKED_LOCAL_NORM, notes 76/78) has packet-local order 3/4
+controls but positive-dimensional survivors. The actual adapter, reducedness, boundary charts, `Q` expansions, and generic/special-fiber degree comparison remain open; do not promote these identities or controls globally.
 
 1. **U1 / P2:** derive `2 delta = J-m+b` from the prescribed-polar identity
    and the Milnor formula, then connect J to the complete branch-labelled
