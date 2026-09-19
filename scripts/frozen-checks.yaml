@@ -2122,6 +2122,20 @@ R30_TIME_DEGREE_MISSING_SHEET_BUDGET:
     research/r30-general-polar-rules/verification_time_degree_and_pair_certificates.json: 87022f41efa628fce1d05037d51dc242a1cb351b338699fb926ea615aa0837de
   provenance: gate-run
   result: PASS
+R30_POSITIVE_TRACE_CUTOFF_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
+  cwd: .
+  date: '2026-09-19'
+  expect: 'sharp coordinate-trace cutoff: PASS; N=2,...,8'
+  files:
+    research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py: 8fcfc8fa316a620f455e3b01e5ac54fbf1a597fd3ac0764386be8e1419b16ca5
+    research/r30-general-polar-rules/112-positive-trace-lane/sharp-coordinate-trace-cutoff.md: 4f01ca971fa226950f6eb976938d98facf1544b66d6ce88016c5f3d547b839e3
+    research/r30-general-polar-rules/113-positive-trace-review/luna-review-20260919-sharp-coordinate-trace-cutoff.md: bcddf5102c85e0834de3ca23ca72f7014b08087096e9729ea311dfe2c84f55c7
+    research/r30-general-polar-rules/113-positive-trace-review/repair-addendum-20260919.md: 7fe2da1811c62648d55830822847a72192601ab1c2884229e9e32e9d7f678447
+  provenance: gate-run
+  result: PASS
 R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION:
   cap_seconds: 300
   command:

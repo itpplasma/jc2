@@ -4434,6 +4434,21 @@ nodes:
   - research/r30-general-polar-rules/verification_time_degree_and_pair_certificates.json
   checker: research/r30-general-polar-rules/check_time_degree_and_pair_certificates.py
 
+- id: R30_POSITIVE_TRACE_CUTOFF_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/113-positive-trace-review/luna-review-20260919-sharp-coordinate-trace-cutoff.md
+  lane: R27-B
+  depends_on: [R27_TRACE_RESIDUE_BRIDGE]
+  statement: "Show that the finite detector's coordinate-power range 1<=k<=nu cannot be lowered for arbitrary dominant generically finite plane maps."
+  result: "For F_N=(xy,y^N), N>=2, the map has generic degree N and is nonfinite and non-Keller; all traces Tr(x^k), Tr(y^k) vanish for 1<=k<N, while Tr(x^N)=N*c^N/d has a genuine finite pole. An independent quotient-matrix and Laurent-residue checker passes for N=2,...,8, and the displayed root-sum formulas prove the all-N statement."
+  boundary: "Luna review 113 returns PASS WITH SCOPE after correcting the positive-dimensional fiber to F_N^{-1}(0,0). This is an unrestricted dominant-generically-finite negative control only: it does not constrain Keller pairs, actual RNS sources, or JC2, and it does not lower the detector endpoint under J=constant."
+  files:
+  - research/r30-general-polar-rules/112-positive-trace-lane/sharp-coordinate-trace-cutoff.md
+  - research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
+  - research/r30-general-polar-rules/113-positive-trace-review/luna-review-20260919-sharp-coordinate-trace-cutoff.md
+  - research/r30-general-polar-rules/113-positive-trace-review/repair-addendum-20260919.md
+  checker: research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

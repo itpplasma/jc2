@@ -1843,3 +1843,14 @@ normalization; E studies bounded-degree parameter components; and F attempts
 exact reconstruction from nonproper-value geometry. Each lane has a falsifiable
 stop condition in PLAN.md and must return a scoped theorem, an exact
 counterexample, or its first unsupported implication before promotion.
+
+Lane B's first calibration is now frozen as `R30_POSITIVE_TRACE_CUTOFF_CONTROL`.
+For `F_N=(xy,y^N)`, the dominant generically finite non-Keller map has degree
+`N`, all coordinate-power traces below `N` vanish, and
+`Tr(x^N)=N*c^N/d` has a genuine finite pole. The independent
+quotient-matrix/Laurent-residue checker passes for `N=2,...,8`, while the
+root-sum calculation gives all `N`; Luna review 113 returns PASS WITH SCOPE
+after correcting the positive-dimensional fiber to `(0,0)`. This is a
+sharpness control for the unrestricted trace detector, not a Keller-specific
+obstruction. The live B target is therefore a Keller-dependent pole
+cancellation or regularity lemma, with the endpoint `1<=j<=nu` retained.
