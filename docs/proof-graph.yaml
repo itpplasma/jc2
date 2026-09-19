@@ -4475,6 +4475,19 @@ nodes:
   - research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
   - research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_fiber_trace.py
 
+- id: R30_POSITIVE_BRANCH_TRACE_SMOOTH_DIVISOR_OBSTRUCTION
+  status: OPEN
+  review: research/r30-general-polar-rules/139-positive-branch-trace-keller-review/139-positive-branch-trace-keller-review.md
+  lane: R27-B
+  depends_on: [R30_POSITIVE_BRANCH_TRACE_KELLER_GAP, R30_TRACE_IMAGE_POINT_DEFECT_NODE_MOMENTS]
+  statement: Determine whether the constant-Jacobian traced exact-form identity can force regularity of coordinate-power traces at a smooth target divisor, rather than only killing mixed poles at an ordinary node.
+  result: "Luna note 139 derives the lifted target derivations and traced top-form identity for an actual polynomial Keller pair. In the one-axis local ring at a smooth missing divisor, every pure pole u^(-k)du^dv is exact, so the identity cannot exclude the endpoint pole exhibited by the exact quasi-finite F_m controls. The degree-one Keller automorphism replay passes as a sign and inverse sanity check."
+  boundary: "OPEN / RIGOROUS LOCAL OBSTRUCTION. This retires the current smooth-divisor residue/volume-form implication as a proof of TR-Keller; it supplies no Keller counterexample, no source-uniform trace regularity theorem, and no JC2 conclusion. A repair must use source multiplication or global compactification data beyond local one-axis exactness."
+  files:
+  - research/r30-general-polar-rules/139-positive-branch-trace-keller-review/139-positive-branch-trace-keller-review.md
+  - research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
+  - research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_fiber_trace.py
+
 - id: R30_IRREDUCIBLE_FIBER_TIME_CONTROL
   status: AUTHOR-PROOF
   review: research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md

@@ -2013,11 +2013,14 @@ the nonzero period class rather than by the source merely being non-isomorphic
 to A2. This remains a negative control: trace survival, source-faithful
 transfer from an actual target cycle and arbitrary-source coverage are open.
 
-The positive-branch trace blocker is recorded in Luna note 138. Exact replay
-of the existing trace controls passes, and the note isolates the precise
+The positive-branch trace blocker is recorded in Luna notes 138--139. Exact
+replay of the existing trace controls passes, and the notes isolate the precise
 TR-Keller implication needed for I_P=(1) to force nu(P)=1: a constant Jacobian
 must regularize all lower coordinate power traces at every missing divisor.
-The quasi-finite retained-sheet family F_m and the root-of-unity family G_N
-show that sheet counting and initial power-sum cancellation do not supply this
-identity. The Keller-specific trace bridge remains OPEN; these controls are
-non-Keller negative controls, not counterexamples.
+Note 139 further shows that the traced exact-form identity kills mixed-negative
+coefficients at ordinary nodes but leaves every pure pole at a smooth missing
+divisor locally exact. The quasi-finite retained-sheet family F_m and the
+root-of-unity family G_N show that sheet counting and initial power-sum
+cancellation do not supply this identity. The Keller-specific trace bridge
+remains OPEN; these controls are non-Keller negative controls, not
+counterexamples.
