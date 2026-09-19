@@ -4561,6 +4561,17 @@ nodes:
   - research/r30-general-polar-rules/frontier-cross-domain-20260919/08-boundary-degree-versus-sheet-degree.md
   - research/r30-general-polar-rules/125-boundary-degree-review/125-boundary-degree-review.md
 
+- id: R30_KEY_FORM_SOURCE_ADAPTER_SCOPE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/128-key-form-adapter-review/128-key-form-adapter-review.md
+  lane: R27-C
+  statement: Specify the source-faithful algebraic compactification or polynomial-curve adapter required before any coefficient-sensitive key-form obstruction can consume finite-normalizer data.
+  result: "Luna review 128 passes the KF-1/KF-2 obligation as well-posed: an actual finite normalization must be connected by a common algebraic model, or an explicit all-branch polynomial curve, preserving valuations, ramification, original rational functions and key-form coefficients."
+  boundary: "The adapter itself is not proved. An analytic contraction, one favorable Puiseux branch, or a dual graph does not establish it; key-form computations remain downstream and cannot yet constrain arbitrary Keller sources."
+  files:
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/06-literature-history-and-unorthodox-transfer.md
+  - research/r30-general-polar-rules/128-key-form-adapter-review/128-key-form-adapter-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

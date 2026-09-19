@@ -147,7 +147,7 @@ Task IDs refine existing research agents, not a second scheduler.
 | TD-1/2 | 07; C+B reviewers | Trace-dual containment, actual retained-prime ideal, analytic/algebraic valuation scope. |
 | RS-4; TD-3/4 | 05/07; existing CAS+geometry | Supplied normalizer ideal/residue certificate or valuation deficit with explicit finite k. Passing is not realizability. |
 | RS-5/6; TD-5; BD-5 | 05/07/08; discovery | Force a violation, treat unibranch/infinity, or prove actual-source coverage. Universal parents stay OPEN. |
-| KF-1/2 first | 06; one geometry research agent | Prove an algebraic-contraction or polynomial-curve source adapter BEFORE key-form CAS. |
+| KF-1/2 first | 06; one geometry research agent | Review 128 passes the adapter contract as well-posed: prove an algebraic-contraction or polynomial-curve source adapter BEFORE key-form CAS. The adapter itself remains OPEN. |
 | HIST/LIT; exact shuffle lead | 06; shared synthesis | Cache a full history/failure/import manifest once. Audit the prescribed Markov transition contract before exact feasibility tests. |
 
 Each task names quantified input, conclusion, parent hypothesis, mandatory

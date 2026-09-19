@@ -1934,3 +1934,11 @@ divisor and purity. The monic projection/transposition bound, Y_a facts (A)--
 (C), degree lower bounds and monomial cusp exclusion pass at finite-map scope.
 Boundary degree at least three is only necessary, and other normalizers,
 branch profiles and unrestricted JC2 remain open.
+
+The KF-1/KF-2 source-adapter obligation in packet 06 is independently reviewed
+by Luna 128. The review passes its formulation as a concrete, source-faithful
+deliverable: a common algebraic model or an explicit all-branch polynomial
+curve must preserve the actual finite-normalizer valuations, ramification,
+source functions and key-form coefficients. The adapter is not supplied;
+analytic contractions, dual graphs and single Puiseux branches remain
+insufficient for a JC2 inference.
