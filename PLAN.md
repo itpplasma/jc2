@@ -205,73 +205,26 @@ Lanes B--F complement the native lane rather than adding prerequisites to the
 same proof. Keep the six-lane queue subordinate to the live frontier and sync
 `PLAN.md`, the proof graph and route ledger only after a real evidence delta.
 
-### F. Cross-domain intervention: small obligations with actual consumers
+### F. Cross-domain intervention
 
-Read only the needed packet under
-`research/r30-general-polar-rules/frontier-cross-domain-20260919/`:
-`01-intrinsic-time-module-and-fiber-torsion.md`,
-`02-trace-image-point-defect-and-node-moments.md`, and
-`03-all-degree-reconstruction-screen.md`.
-These are author proofs, not additional live dashboards. Preserve the newer
-frontier-native-fiber-trace proofs and every existing Luna review. The current
-owner request assigns ALL CAS, exact-computation implementation, replay and
-gate execution to Luna; frontier work supplies candidate mathematics.
-
-| Obligation | Existing lane / role | Required output and boundary |
-| --- | --- | --- |
-| RC-1 | F / fresh review | Review both all-degree theorems and the literal Y_a application. If accepted, close P=q for every Q degree; retain 119 as bounded provenance. |
-| RC-2/3 | F / existing CAS worker | Add a regression, then choose a new source with actual deg_x>=2 and no certified coordinate reduction. Do not duplicate 118 or merely increase its Q cap. |
-| IT-1 | A/D / fresh review | Check snake sequence, lifted component idempotents and every t^k transition. Separate full principal-part torsion from the finite pencil's Smith factors. |
-| IT-2 | A / CAS worker | Export exact lifted-idempotent identities at k=1,2,3,4 for P=x+x^2y and a coordinate; reuse existing native examples. |
-| IT-3 | A / proof worker | Prove native completeness for delta(q)=h(P) for every h, not only h=1; conclude a CYCLIC class isomorphism, never full-cokernel isomorphism. |
-| IT-4/5 | D / proof then discovery | Check the connection argument against Dimca--Saito and retain nonintegral Kummer control. A bijective derivative or regular singularity alone is not an obstruction. Seek an extra ambient constraint. |
-| TR-1/2 | B / separate fresh reviews | Review the global D-module/point-defect chain and the elementary node proof separately. The latter must retain the target-coordinate unit and explicit finite precision. |
-| TR-3 | B / CAS worker | Implement bounded mixed-pole projection and multiplier jets with proved M,N,K; test T_0=A[1/U]+A[1/V], not only formal root lists. |
-| TR-4 | C/F / geometry worker | Determine the actual finite-normalizer section module O_Y(kE), with retained divisors and completion/base-change hypotheses. A local fraction alone is not an original source polynomial. |
-| TR-5 | B/C/F / discovery | Use source multiplication and trace matrices to force one prohibited mixed coefficient, or return a compatible source algebra. T_F is not a ring. |
-| TR-6/7 | B/C / discovery | Extend node test to cusps/tangencies/infinity and prove source coverage. Do not label a node theorem universal. |
-| HIST/LIT | One shared synthesis worker | Audit historical first gaps and primary literature once, cache exact theorem/hypothesis adapters, and send only new producers to discovery workers. No repeated whole-repo rereads per small task. |
-
-First validate RC to avoid wasted computation; IT-3 and the elementary TR-2
-are independent next tasks. A fresh reviewer is distinct from the author and
-from a checker replay. Assign existing workers these refinements after checking
-their actual artifacts/heads; this plan does not assert agents were contacted.
-
-For each red universal target, retain its quantifiers and divide the attempted
-proof into: representation of the actual source; a new invariant/inequality;
-a local obstruction; exceptional-stratum coverage; and the existing terminal
-consumer. A child is useful only if its conclusion discharges a named parent
-hypothesis. Splitting a red theorem into many yellow tasks does not prove it.
-After two materially different failed mechanisms plus repair, send frontier
-the exact surviving locus and controls; do not repeat the same CAS at larger
-caps. Keep one clean-room cross-domain discovery effort separate from routine
-review, using precise object-based searches that exclude conjecture names.
+The packets under
+`research/r30-general-polar-rules/frontier-cross-domain-20260919/` are author
+proposals, not dashboards. Luna owns review, CAS, replay and gate execution.
+Current obligations are: review the all-degree reconstruction screen (RC),
+audit intrinsic-time idempotents and cyclic completeness (IT), review and test
+the trace point-defect/mixed-pole chain (TR), and cache literature adapters.
+Keep quantifiers, source representation, invariant, exceptional coverage and
+consumer explicit; after two failed mechanisms plus repair, report the exact
+surviving locus to the frontier instead of repeating the same CAS.
 
 ## Verification and handoff
 
-The existing replay is
-
-    python3 research/r30-general-polar-rules/check_time_degree_and_pair_certificates.py
-
-It imports keller_pair_certificates.py and time_boundary_budget.py. The receipt
-records actual repeated execution and hashes: six supplied Keller pairs, 24
-inverse identities, non-Keller/tamper/scope controls and conditional boundary
-arithmetic. Full positive-control ideal certificates are serialized separately.
-The native backend itself and full repository gate were not run in that
-checkpoint; the local checkout was partial and github.com DNS failed. Luna
-audit 110 independently reviews the curve/plane chain and returns PASS WITH
-SCOPE. It does not review the finite implementation as a second code path and
-does not promote the receipt to a full-gate or source-uniform PASS.
-
-The cross-domain author packets have NO new execution receipt or independent
-review yet. Luna should run targeted checks and the full gate in its complete
-checkout, register transitive coverage, and integrate graph nodes only at their
-actual evidence status. Author mathematics can be explored conditionally while
-review proceeds. No old frozen status is promoted by the new plan.
-
-Run focused checkers and `python3 scripts/gate.py --freeze` before substantive
-pushes; restore generated `docs/proof-map/proof-map.tex`. Preserve concurrent
-work, exact hashes, graph dependencies and route-ledger history. New exact
-evidence remains scoped until independent Luna review and a valid source map
-are present. The arbitrary-source uniform theorem and unrestricted JC2 remain
-OPEN.
+Replay: `python3 research/r30-general-polar-rules/check_time_degree_and_pair_certificates.py`.
+It covers six supplied Keller pairs, inverse identities, non-Keller/tamper
+controls and conditional boundary arithmetic; Luna audit 110 is PASS WITH
+SCOPE, not a source-uniform or full-gate result. Cross-domain packets remain
+author proposals until targeted Luna review and replay; integrate only their
+actual evidence status. Before each push run focused checks and
+`python3 scripts/gate.py --freeze`, restore the generated proof map, and retain
+hashes, graph dependencies and route-ledger provenance. The arbitrary-source
+uniform theorem and unrestricted JC2 remain OPEN.
