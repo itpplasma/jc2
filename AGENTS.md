@@ -22,6 +22,9 @@ This guide governs model routing; older model assignments are historical.
 - Research/Goal Mode: inspect current main and PLAN; read
   `docs/agent/research-workflow.md`; use
   `python3 scripts/proof_context.py --frontier --deps 1` or exact node queries.
+  For the PLAN-named U1-U4 mathematical tasks, read the relevant section of
+  `research/r30-general-polar-rules/uniform-bridge-guidance-20260919.md`.
+  This is author guidance pending review, not an additional live dashboard.
   During a planned graph migration also query the PLAN-named tasks directly.
 - Whole-project audit: expand into history deliberately, not every cycle.
 
@@ -61,6 +64,7 @@ rank-drop strata, all branches, component identities and fiber values.
 Separate P-only hypotheses, actual polynomial mates, rational mates and
 truncated shadows. Do not apply Keller-only identities to non-Keller controls.
 Literature import requires exact hypotheses and a source-to-instance bridge.
+An aggregate classical identity is not automatically a new native restriction.
 
 ## CAS and reproducibility
 State the question before computing; inspect legal slices and dimension first.
@@ -71,8 +75,10 @@ experiments and timeouts are not characteristic-zero exclusion certificates.
 Prefer explicit polynomial/Bezout certificates for `../jc2-formal`.
 Record imported scripts/data transitively with tool versions and commands.
 A gate PASS with ungated relevant dependencies is incomplete verification.
-Never fabricate a run, digest, frozen status or review. Until gate repairs are
-implemented, inspect relevant dependency coverage manually before promotion.
+Never fabricate a run, digest, frozen status or review. Inspect the current
+gate and live-set coverage; do not infer certification from an old PASS label.
+A mathematical proof need not be replaced by a CAS run. Code checks identities;
+it does not establish an unproved geometric or source-to-chart implication.
 
 ## Main, updates and completion
 Coordinator integrates on main; parallel agents use isolated worktrees/branches.
@@ -83,7 +89,7 @@ checks; record actual results and limitations. Freeze only genuinely replayed
 evidence. Documentation-only edits do not imply a mathematical verification.
 Update PLAN, graph and ledgers at mathematical checkpoints, not every small
 operation. Retarget strategy for evidence-based reasons; avoid diary churn.
-Keep at least one productive general-theorem lane alongside required audits.
+Keep productive general-theorem work alongside required audits.
 If a lane fails, repair, reassign or escalate; do not loop on a refuted target.
 Report actual theorem/control progress, review, verification, commit and first
 open implication. Continue until the mission or a genuine execution limit;

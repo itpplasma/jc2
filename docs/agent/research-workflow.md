@@ -1,260 +1,154 @@
 # JC2 mathematical research workflow
 
-This document is loaded only for substantial mathematical work on the
-two-dimensional complex Jacobian Conjecture. The repository contains pure
-mathematics, symbolic algebra programs, exact mathematical verification scripts,
-documentation checks, and Git metadata.
+Load this for substantial mathematical work, not routine Git-only operations.
+AGENTS.md governs model routing; PLAN.md alone owns live tasks and priority.
+This document supplies procedure, not another theorem inventory or dashboard.
 
-The root AGENTS.md is the task router. Routine Git operations and focused file
-edits do not require this document.
+## Progressive context
 
-## Sources of truth
+Inspect current main and the relevant PLAN item. Query
+`python3 scripts/proof_context.py --frontier --deps 1` or exact graph nodes.
+Read only the named notes, checkers, reviews and controls. Expand into the
+route ledger and primary literature when the current implication requires it.
+For U1-U4, load the corresponding section of
+`research/r30-general-polar-rules/uniform-bridge-guidance-20260919.md`.
+Do not interpret its proposed deductions or calibration checks as promoted
+proofs. Preserve exact source hypotheses when borrowing an argument.
 
-- PLAN.md is the sole live dashboard and priority list.
-- docs/target.md states the full-scope theorem goal.
-- docs/proof-graph.yaml is the canonical dependency/evidence graph. Do not read
-  it wholesale by default; query it with scripts/proof_context.py.
-- docs/route-ledger.md is route history and records retired approaches and
-  stress-test examples. Consult only when the current step depends on that history.
-- docs/literature.md is the verified bibliography.
-- docs/literature-statements.yaml records imported theorem interfaces. Consult
-  only the entries required by the active step.
-- Archived dashboards and old research notes are evidence/history, not current
-  instructions.
+Canonical records: `docs/target.md`, `docs/proof-graph.yaml`,
+`docs/route-ledger.md`, `docs/unorthodox-ideas.md`, `docs/literature.md`,
+`docs/literature-statements.yaml`, and the current gate documentation in
+`scripts/README.md`. Archived notes remain evidence, not current instructions.
 
-## Progressive context loading
+## Assignments and mathematical output
 
-For a substantial mathematical task:
+Give each research agent one obligation, separate write scope and bounded
+resources. Before reasoning, state:
 
-1. Fetch current main and read the Status lines and relevant item in PLAN.md.
-2. Run python3 scripts/proof_context.py --frontier --deps 1, or query the exact
-   node with --node NODE --deps N.
-3. Open only the research notes/checkers named by that compact context.
-4. Consult the route ledger only for an approach whose history or stress-test
-   examples matter to the proposed step.
-5. Consult literature files only when an imported theorem is load-bearing.
-6. Expand to repository-wide history only for an explicitly repository-wide
-   synthesis or audit.
+    CLAIM: exact conclusion, hypotheses and quantifiers
+    SOURCE: literal source family and relevant current revision
+    INPUTS: proved, author-proof, conditional and open dependencies separately
+    FIRST OPEN IMPLICATION: the step this assignment should establish
+    CONTROLS: positive examples and known failures at their real hypotheses
+    PREDICTION: what each computation outcome would imply
+    CONSUMER: where a successful result is used beyond its own calculation
+    EVIDENCE: written proof and/or exact certificate, with scope boundaries
 
-Do not preload the complete proof graph, complete route ledger, complete
-literature interface database, or every research note.
+Use DISCOVER, TEST, REPAIR, REVIEW and INTEGRATE as distinct activities.
+At the first unsupported inference, expose it instead of adding a hidden
+hypothesis. Return useful proved parts even if the proposed larger claim fails.
+A standard theorem can supply an interface; a genuinely new native restriction
+requires an independent consequence not already assumed in its input.
 
-## Roles and branch convention
+## Coordination and review
 
-The coordinator integrates shared state. A research agent works one bounded
-mathematical item at a time.
+Luna Max handles coordination, research, exact computation, repairs and fresh
+independent review. The author is never the sole reviewer. A reviewer may
+repair a scoped error; substantive new mathematics needs another fresh pass.
+Freeze exact source files/digests and give the reviewer the original equations,
+not only the author's transformed system or script output.
 
-New auxiliary branches use:
+The owner's live-set cross-model policy is separate: non-Luna reviews are
+recorded as `cross_model_review:` and cover only the set computed by
+`scripts/live_dependency_set.py`. They do not replace `review:`. Complete
+coverage of the final dependency closure gates publication, not exploratory
+author work or ongoing Lean formalization. Astra is not this reviewer.
 
-    task/<slug>-<model>-<YYYYMMDD>
+Author proofs may be used conditionally while reviews proceed. If a base is
+retracted, identify affected descendants and repair their application; do not
+relabel valid conditional algebra as false. Keep the evidence classes
+PROVED HERE, INDEPENDENT-PASS, AUTHOR-PROOF, EXACT-COMPUTATION-SCOPED,
+QUOTED-CHECKED, CONDITIONAL, REFUTED and OPEN distinct.
 
-Historical branch/file names remain provenance and are not renamed solely for
-style. A research agent does not rewrite another agent's branch.
+## Uniformity and source fidelity
 
-main is merged truth. Direct work on main is permitted only when the live PLAN
-assigns it or the user explicitly requests it. Otherwise a research agent uses a
-task branch and the coordinator reviews and integrates it.
+Always retain the original polynomial pair, support, chart maps, prefixes,
+all zero/collision/rank strata, normalized branch indices and fiber values.
+A local formal coordinate operation is not automatically a global polynomial
+automorphism; an invertible jet matrix is not an obstruction; a finite limit
+of Q does not fix its ramification order.
 
-Before changing shared state, fetch main. Never overwrite concurrent work. If
-main moved, reconcile before continuing.
+A proposed generalization should either give a parameter-uniform implication,
+a useful source-level applicability bridge, or a control identifying why it
+fails. A fixed-degree cell is a calibration unless a separate coverage theorem
+says otherwise. Compare against the documented arbitrary-depth controls without
+applying Keller-only hypotheses to non-Keller shadows.
 
-## Status ownership
+Do not demand a particular number of independent constraints. One uniform
+contradiction is enough. Do not substitute Noetherian stabilization or a generic
+dimension count for the missing nonvanishing/capacity theorem.
 
-For concurrent research chunks, PLAN.md carries at most one Status line per
-active lane/session. A Status line describes the current mathematical step,
-expected completion or reason it is blocked, and is rewritten rather than
-appended.
+## Computer algebra and verification
 
-Do not create a second dashboard. Do not use research notes as hidden status
-systems.
+Mathematics is established by valid proof and checked applicability. Computer
+algebra supplies exact calculations, not automatic certification of geometry.
+The old delegated model assignments and the claim that CAS alone decides every
+mathematical statement are superseded by AGENTS.md and this workflow.
 
-## Evidence discipline
+Simplify first: linear variables, legitimate symmetries, low-degree pivots,
+legal exact slices and dimension. Split vanishing leading coefficients before
+inversion or specialization. Use resultants/subresultants or finite local
+algebra norms where they reduce unnecessary branch expansions. Preserve
+multiplicity when intersection length is the quantity being measured.
 
-Keep these evidence classes separate:
+Distinguish packet reconstruction, solver completion and the mathematical
+exclusion. A timeout is OPEN. No-real-root output is not complex emptiness.
+A modular result needs characteristic-zero reconstruction and exact replay.
+Test parser conventions, saturation/unit-ideal semantics and degree drops with
+known controls. Serialize expanded, collected exact polynomials.
 
-- PROVED HERE
-- INDEPENDENT-PASS
-- AUTHOR-PROOF
-- EXACT-COMPUTATION-SCOPED
-- QUOTED-CHECKED
-- CONDITIONAL
-- REFUTED
-- OPEN
+Prefer explicit identities `D^k=sum A_i E_i` or
+`1=sum A_i E_i+B(zD-1)`. Record coefficient ring, denominators, variable order,
+versions, commands and transitive code/data hashes. A certificate still needs a
+proved source-to-equation bridge. Finite truncation requires a bound explaining
+which coefficients or valuations it really determines.
 
-A result is promoted to PROVED HERE only with the repository's required frozen
-candidate/digests, an exact checker where applicable, an independent reference
-check, and a written review by someone other than the author.
+## Escalation and reallocation
 
-Author proofs may be used as working graph nodes, but review remains explicit.
-Finite computation proves only its stated finite system. Formal proof does not
-by itself prove that the formalized statement matches the intended theorem.
-A conditional implication does not construct its hypothesis. A special class
-does not prove unrestricted JC2. A literature theorem is an imported interface,
-not a proof of applicability.
+After materially different serious Luna approaches plus a repair cycle fail
+on the same implication, send Astra Max a compact intervention packet:
+exact target, valid inputs, exact controls, failed approaches and why they
+failed, plus the kind of new invariant or architecture needed. A counterexample
+to the central strategy permits immediate replanning. One timeout or parser
+error does not. Astra produces mathematics or a pivot, never a review PASS.
+Every resulting claim returns to fresh Luna review and the normal evidence
+policy. If no escalation tool is available, record that fact and work on other
+useful tasks; do not invent a consultation or stall the whole programme.
 
-## Algebraic scope safeguards
+## Main and checkpoint discipline
 
-Preserve exact hypotheses and quantifiers.
+Coordinator-owned integration uses current main. Parallel agents work in
+isolated scopes/worktrees; auxiliary branch convention is
+`task/<slug>-<model>-<YYYYMMDD>`. Existing names are provenance.
+Fetch before assignment and integration; preserve dirty work and concurrent
+commits. Never reset another session or force-push.
 
-- Retain zero-coefficient strata, kernel constants of root-projection normal
-  forms, and lower fractional modes.
-- Polynomial descent means explicit membership in the polynomial descent ring.
-  Fraction-field finiteness, Laurent polynomiality, or integrality are not
-  substitutes.
-- Do not truncate a row system without a proved bound that makes the truncation
-  complete.
-- Keep source-root, coefficient, and Keller-sheet covers distinct.
-- Do not promote a fixed degree pair or modular replay to an unrestricted
-  statement.
-- Do not identify different minimality notions without a proved bridge lemma.
-- When a route relies on a stress-test example recorded in the route ledger,
-  state exactly which inference it tests.
+Run targeted checks and `python3 scripts/gate.py` before substantive pushes,
+using the documented freeze workflow only for genuine completed runs. Inspect
+relevant live dependency coverage and unresolved warnings separately from the
+exit code. Do not pretend a gate, reviewer or external tool ran when it did not.
+For a tool-limited handoff, record the checks actually performed and the missing
+replay explicitly; never turn missing execution into PASS.
 
-## Working-note template
+Update PLAN, canonical graph and ledgers at mathematical checkpoints, not for
+every small operation. For guidance-only changes, do not promote graph claims
+or replace a review record. Keep exact outcomes and failure criteria in the
+route ledger; PLAN remains the single live schedule. Reuse already merged work.
 
-Before substantial new reasoning, freeze a compact note:
+## Formal handoff
 
-    FULL-SCOPE GOAL: exact theorem goal and quantifiers
-    ESTABLISHED FACTS: only facts needed by this step
-    FIRST OPEN STEP: first unsupported implication or missing construction
-    FAILURE CRITERION: what would invalidate the proposed implication/mechanism
-    KNOWN INVALID INFERENCES: relevant recorded mistakes
-    VERIFICATION: proof obligation, mathematical counterexample, source audit,
-                  or exact computation
+`../jc2-formal` may formalize author mathematics eagerly at its explicit scope;
+neither research review queue blocks that work. No open theorem may enter Lean
+as an axiom or hidden target premise. Provide original source maps, exact
+coefficient rings, compact certificates and stated geometric assumptions.
+A kernel-checked arithmetic consumer with a capacity hypothesis is not proof
+that the actual curve has that capacity. Report source gaps back to research.
+Reusable general mathematics belongs in the appropriate pinned library.
 
-Work backward from the full-scope theorem goal to the first unsupported
-implication. Use one mode at a time: DISCOVER, TEST, REPAIR, REVIEW, INTEGRATE.
-Stop an argument at its first unsupported inference and name it exactly. State
-exact predictions before a computation. If review invalidates an inference,
-record that inference as retired together with the reason; do not retire an
-entire area without justification.
+## Language
 
-## Uniformity filter
-
-JC2 requires an argument uniform across the unrestricted family. Fixed-degree
-decidability and fixed-support computations are valuable evidence but not a
-uniform theorem.
-
-Before investing heavily in a proposed mechanism, ask whether its decisive
-quantity can distinguish two instances with the same coarse weight data.
-
-- A purely weight-homogeneous identity cannot by itself separate all instances
-  at one weight.
-- An instance-varying inequality or monotone invariant is a high-value shape.
-- A quantity already proved decisive in one sector should be tested for a
-  genuinely uniform extension before starting a disconnected route.
-- Degree bounds, gcd filters, and fixed-support certificates are search
-  reductions unless accompanied by a uniform bridge.
-- A reduction that returns to the same normal form without a decreasing
-  invariant is not progress; record it as such.
-
-## Retired approaches and stress tests
-
-The authoritative retired-route table and complete stress-test list live in
-docs/route-ledger.md. Do not copy the whole list into every prompt.
-
-A task is live only if it appears in PLAN.md or is explicitly requested by the
-user. Reopening a retired approach requires identifying the recorded reason for
-retirement and showing why the new argument is not subject to it.
-
-## Exact computation
-
-The coordinator owns compute-heavy work requiring computer algebra beyond the
-standard Python environment unless PLAN.md assigns it otherwise. Bounded research
-agents may run exact computations and checkers but may not promote evidence
-status on their own.
-
-Every mathematical computation used as evidence states:
-
-- the exact finite system or symbolic identity checked;
-- the prediction made before the run;
-- the command/checker;
-- the independent reference calculation or invariant when a proof claim relies
-  on computation;
-- the precise scope of the conclusion.
-
-## Delegated local research mode
-
-A long-running research agent on a local model, driven by pi with the
-`pi-goal-list-loop-audit` package. The mathematics is decided by exact
-computation, never by the model's own judgement.
-
-Roles. GLM-5.3-Flash on faepmac1 is the research agent: it reads the packet,
-proposes structure, runs exact algebra, writes notes and checkers.
-Qwen3.8-Flash-Next on faepmac2 is the independent critic: it is configured as
-the detached auditor and the emergency compactor, so the model that claims a
-result is never the model that accepts it. Singular, SymPy and Sage are the
-only things that decide whether a statement is true. A stronger model reviews
-a promising result before any promotion.
-
-Branch discipline for this mode. Work directly on `main`. Pull before starting
-and before every commit, so the live dashboard and the other lane's results
-are always current; run `python3 scripts/gate.py`; push. Do not open a task
-branch for this mode - the point is that PLAN.md updates arrive continuously.
-Commit genuine mathematical checkpoints, not progress reports.
-
-Context. The package's own compaction keeps a long run alive. Give the agent a
-small packet: the PLAN.md item, the two or three notes it names, and their
-checkers. Do not point it at the whole proof graph; use
-`python3 scripts/proof_context.py` as described above.
-
-What the agent may not do. It may not promote a status, edit another lane's
-item lines, or record a checker-free claim above OPEN. Its output is
-EXACT-COMPUTATION-SCOPED or AUTHOR-PROOF, with the scope and the gaps written
-down. A result it cannot back with a runnable exact check is a note about an
-idea, not evidence.
-
-Standing instruction for the agent. Every time a theorem looks finished, spend
-the next iteration trying to destroy it, and record the witness when it falls.
-
-## Commits and gates
-
-Use coherent commits: one mathematical checkpoint per commit when practical.
-Before a substantive push:
-
-1. fetch/reconcile main;
-2. run python3 scripts/gate.py;
-3. update PLAN.md and the relevant proof-graph node once for the checkpoint;
-4. inspect the diff;
-5. for newly finished checker-backed evidence, update frozen digests with
-   python3 scripts/gate.py --freeze as documented in scripts/README.md.
-
-The default gate skips unchanged frozen checks. Use --fast for a smoke tier and
---all only for releases or suspected environment changes.
-
-Routine Git-only requests do not require reading mathematical evidence files.
-Running the mechanical gate does not imply that an agent should load the proof
-graph into model context.
-
-## Formalization
-
-The Lean development is in itpplasma/jc2-formal. Formalization follows the paper
-proof: a statement enters the formal development only after it has the evidence
-status required by that repository's gate. Missing hypotheses discovered during
-formalization are repaired in the mathematical note first. Reusable general
-lemmas belong in itpplasma/algebraic-analysis when appropriate.
-
-## Language convention
-
-Use literal mathematical and software-engineering terminology in new active
-prose. Prefer:
-
-- full-scope goal, completion criterion, reduced system;
-- stress-test example or negative control;
-- independent robustness review;
-- failure criterion;
-- coordinator and research agent;
-- reference checker or independent verifier;
-- research note or evidence bundle;
-- open dependency;
-- residual class, cokernel class, or residual propagation when that is the
-  actual algebraic object;
-- use, apply, analyze, test, or refute for mathematical actions.
-
-Keep precise mathematical terms such as counterexample, critical point, root,
-branch, target variety, nonproper set, and obstruction when they are the correct
-terms. Do not replace them with euphemisms.
-
-This convention is for clarity and domain disambiguation. It is not a mechanism
-for bypassing platform safeguards. Historical source text and stable identifiers
-may retain older wording when exact provenance matters.
+Use literal mathematical/software terms and preserve exact stable identifiers.
+Prefer coordinator, research agent, independent review, reference checker,
+residual class, open dependency and full-scope goal. Do not replace genuine
+mathematics with euphemisms or rename historical files for stylistic reasons.
+The convention is for clarity, not bypassing safeguards.
