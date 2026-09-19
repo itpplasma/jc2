@@ -701,6 +701,20 @@ R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET:
   provenance: gate-run
   result: PASS
   seconds: 0.87
+R30_Q3_TWO_TWO_ONE_ONE_G5_GENERIC_SATURATION:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py
+  cwd: .
+  date: '2026-09-19'
+  expect: 'OPEN: msolve timeout after 15 seconds; no saturation certificate'
+  files:
+    research/r30-general-polar-rules/25-q3-two-two-one-one-g5-generic-saturation.md: c463d83912f63c09fe166b83c0d827767c18db9ecaa1004386d836db7e501405
+    research/r30-general-polar-rules/26-q3-two-two-one-one-g5-generic-saturation-luna-review.md: 9bafaa2fd81c2f5b90bf7f8bb6161d41a16fc5251eb64815e5100493ad9f8f24
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py: ea90814439925e0413d1f61b374ef5521531c0aedc6193d9aefb2e887e4a53f0
+  provenance: gate-run
+  result: PASS
+  seconds: 17.53
 R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION:
   cap_seconds: 300
   command:

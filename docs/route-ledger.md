@@ -878,6 +878,8 @@ The independent fourfold review changed the methodological target. The finite He
 
 **R30 q=3 `[2,2,1,1]` generic two-double-zero interpolation.** Notes 24 and 25 are independently passed by Luna Max. After legal `h=1` scaling with absolute `a` retained, the J2/J3 determinant is `b*(1-S)/(2*P*(1-S+P))`; the rank-drop `S=1` minors force `a=0` or `-1`. On `S!=1`, the two exact primitive g5 residuals have fingerprints `(15,193,(4,9,10,2))` and `(15,235,(4,9,10,2))`, with all displayed separation and leakage factors retained. This is a fingerprint checkpoint only; simultaneous g5 classification, rank-drop later contacts, and closure remain open.
 
+**R30 q=3 `[2,2,1,1]` generic g5 saturation probe.** Notes 25 and 26 are independently reviewed as an OPEN computational boundary. The exact legal system uses the two regenerated g5 residuals and `D=T*P*(1-S+P)*(S^2-4P)*(S-1)*L`; the bounded characteristic-zero `msolve` run times out after 15 seconds. This is neither a unit-ideal result nor a survivor, and the rank-drop `S=1` chart remains separate.
+
 **Current use.** The fixed q=3 triple-root frontier is now closed at its stated scope; lower multiplicity-two profiles remain separate open dependencies. R30 is therefore the active post-frontier lane. The reviewed filters below close the fixed q=3 degree-four cells, while note 09 supplies the first exact sparse-seed general theorem. R30-U3/U5 now test whether the sparse formula and contact/Hermite mechanism scale to complete native deformation spaces. Independent Luna review is required before any theorem promotion.
 
 **Retracted C0 candidate.** A temporary R29 C0=0 chart candidate was deleted
