@@ -1,110 +1,86 @@
-# JC2 agent guide
+# JC2 research instructions
 
-This repository is a pure-mathematics research project on the unrestricted
-two-dimensional complex Jacobian Conjecture. Its programs perform symbolic
-algebra, exact mathematical checks, documentation validation, and Git
-maintenance.
+## Mission and authority
+Complete unrestricted JC2 over C: for every polynomial Keller pair construct
+A,B with A(P,Q)=x, B(P,Q)=y, P(A,B)=U, Q(A,B)=V; alternatively produce an
+explicit characteristic-zero polynomial Keller nonautomorphism and a rigorous
+noninvertibility certificate. `docs/target.md` is the immutable specification.
+A conditional reduction, calibration cell or collection of reviewed notes is
+not completion. Never claim a theorem merely to satisfy Goal Mode.
 
-Keep the always-loaded instructions small. Load deeper context only when the
-current task requires it.
+`PLAN.md` is the sole live strategy and task queue. `docs/proof-graph.yaml`
+records mathematical dependencies/evidence, not instructions to assume them.
+If the two disagree, preserve the weaker claim and resolve the discrepancy.
+`docs/route-ledger.md` records controls and retired inferences;
+`docs/unorthodox-ideas.md` stores proposals; `docs/literature.md` and
+`docs/literature-statements.yaml` record sources and applicability.
+This guide governs model routing; older model assignments are historical.
 
 ## Task routing
+- Git-only: perform the requested Git operation and necessary checks only.
+- Focused edit: read the file and its relevant dependencies.
+- Research/Goal Mode: inspect current main and PLAN; read
+  `docs/agent/research-workflow.md`; use
+  `python3 scripts/proof_context.py --frontier --deps 1` or exact node queries.
+  During a planned graph migration also query the PLAN-named tasks directly.
+- Whole-project audit: expand into history deliberately, not every cycle.
 
-1. **Git-only operation.** For status, diff, log, commit, push, branch inspection,
-   or another routine repository operation, perform only that operation plus the
-   mechanical checks it requires. Do not open the proof graph, route history,
-   literature database, or research notes merely because they exist.
-2. **Focused file task.** Read the named file and only its directly relevant
-   dependencies. Do not expand to repository-wide research history unless the
-   requested change alters a mathematical claim that depends on it.
-3. **Substantial mathematical research.** Read the relevant item in PLAN.md,
-   then read docs/agent/research-workflow.md. Query compact proof context with
-   python3 scripts/proof_context.py --frontier --deps 1 or an exact --node query.
-   Open only the notes/checkers named by that context.
-4. **Repository-wide mathematical synthesis or audit.** Only here should the
-   broader route history, literature interfaces, and larger proof-graph context
-   be traversed deliberately.
+## Luna Max execution and review
+Use Luna Max for coordination, parallel mathematical research, CAS, repairs
+and independent review. Give each agent one precise obligation, minimal source
+context, controls, output and bounded resources. Keep write scopes separate.
+Freeze every load-bearing candidate; a fresh Luna Max that did not author it
+checks both the proof and its implication for the intended theorem. Scoped
+repairs are allowed; substantive new proof steps require another fresh review.
+Review upstream assumptions as well as leaves. A leaf review does not certify
+an unreviewed base. Keep scope, review, execution and dependency closure distinct.
 
-## Sources of truth
-- PLAN.md: sole live dashboard, priorities, owners, and status lines.
-- docs/target.md: exact full-scope theorem specification.
-- docs/proof-graph.yaml: canonical dependency/evidence graph; query it through
-  scripts/proof_context.py rather than reading the whole file by default.
-- docs/route-ledger.md: route history, retired approaches, and mathematical
-  stress-test examples; consult when the active step depends on that history.
-- docs/literature.md: verified bibliography.
-- docs/literature-statements.yaml: imported theorem interfaces; read only the
-  entries needed by the active step.
-- docs/agent/research-workflow.md: detailed process for substantial research.
-- scripts/README.md: gate and compact-context commands.
-Archived dashboards and historical research notes are evidence/provenance, not
-current instructions.
+## Astra Max escalation
+Astra Max is for invention/replanning, NEVER the referee. Escalate after
+materially different Luna attempts and a repair/review cycle fail on the same
+task, or when an exact control defeats the central plan and a genuine pivot is
+needed. A routine error or one timeout is not a strategic failure.
+Send the exact open implication, established inputs, controls, failed methods
+and requested new idea. Route every Astra result back through fresh Luna Max
+review. If escalation is unavailable, record the packet and continue useful
+independent tasks; do not claim a consultation occurred.
 
-## Repository and branch discipline
-main is merged truth. Fetch before writing and preserve concurrent work.
-New auxiliary branches use:
+## Mathematical discipline
+Keep the repository evidence classes and explicit unresolved dependencies.
+Unreviewed results may guide conditional exploration, never certified closure.
+Prioritize high-dependency base reviews and general mechanisms. The q=3
+(2,3;2) family is a calibration outside the recorded minimal-counterexample
+range, not an admissible counterexample sector. Further casework needs a named
+reusable output and PLAN authorization. Do not measure progress by commits.
+Preserve full native support, source-coordinate transports, zero/collision and
+rank-drop strata, all branches, component identities and fiber values.
+Separate P-only hypotheses, actual polynomial mates, rational mates and
+truncated shadows. Do not apply Keller-only identities to non-Keller controls.
+Literature import requires exact hypotheses and a source-to-instance bridge.
 
-    task/<slug>-<model>-<YYYYMMDD>
+## CAS and reproducibility
+State the question before computing; inspect legal slices and dimension first.
+A legal witness refutes emptiness; an empty slice does not prove it globally.
+Use canonical exact input, explicit legal divisors, degree-drop splits and
+independent identities. No-real-root output is not complex emptiness; modular
+experiments and timeouts are not characteristic-zero exclusion certificates.
+Prefer explicit polynomial/Bezout certificates for `../jc2-formal`.
+Record imported scripts/data transitively with tool versions and commands.
+A gate PASS with ungated relevant dependencies is incomplete verification.
+Never fabricate a run, digest, frozen status or review. Until gate repairs are
+implemented, inspect relevant dependency coverage manually before promotion.
 
-Existing historical names and stable identifiers are provenance and are not
-renamed solely for style.
-Direct work on main is allowed when PLAN.md assigns it or the user explicitly
-requests it. Otherwise use a task branch and integrate reviewed work according
-to docs/agent/research-workflow.md.
-The delegated local research mode works on main by design, pulling before every
-commit so PLAN.md and the other lane's results stay current; see
-docs/agent/research-workflow.md, "Delegated local research mode".
-Do not create another dashboard. PLAN.md remains the one live status surface.
-
-## Model routing and review
-
-Use Luna Max for coordinator/workers and mandatory independent review of every load-bearing candidate.
-Astra Max is not a reviewer; use it only after Luna fails or for new strategy,
-tactics, pivots, replanning, or route intervention. Assigned reviewers may make scoped repairs; coordinator validates, integrates, and promotes them.
-## Evidence discipline
-Keep PROVED HERE, INDEPENDENT-PASS, AUTHOR-PROOF,
-EXACT-COMPUTATION-SCOPED, QUOTED-CHECKED, CONDITIONAL, REFUTED, and OPEN
-distinct.
-Finite computation proves only its stated finite system. A special class does
-not prove unrestricted JC2. A conditional implication does not construct its
-hypothesis. Imported literature is not automatically verified applicability.
-Formal proof does not by itself establish faithfulness to the intended statement.
-Promotion rules, exact algebraic scope safeguards, review requirements, and the
-working-note template live in docs/agent/research-workflow.md and are loaded for
-substantial mathematical work only.
-
-## Language convention for new active prose
-Use literal mathematical and software-engineering terminology. Prefer
-full-scope goal, completion criterion, reduced system, stress-test example,
-independent robustness review, failure criterion, coordinator, research agent,
-reference checker, research note, evidence bundle, open dependency, residual
-class, cokernel class, and residual propagation when those describe the actual
-objects or roles.
-For mathematical actions prefer use, apply, analyze, test, prove, refute, or
-construct.
-Keep precise mathematical terms such as counterexample, critical point, root,
-branch, target variety, nonproper set, and obstruction when they are correct.
-Do not replace real mathematics with euphemisms.
-The terminology convention improves clarity and domain disambiguation. It is
-not a method for bypassing platform safeguards. Historical source text,
-filenames, and stable identifiers may retain older wording when provenance
-requires exact fidelity.
-
-## Mechanical checks
-Before a substantive push run:
-
-    python3 scripts/gate.py
-
-Use the frozen-check workflow documented in scripts/README.md for newly
-finished checker-backed evidence. A routine Git-only request does not require
-loading mathematical evidence into model context merely to run the mechanical
-gate.
-The drift check enforces the compact root guide, task routing, active-prose
-terminology, graph integrity, review fields, bibliography consistency, and the
-single-dashboard rule.
-
-## Formalization
-The Lean development lives in itpplasma/jc2-formal. Formalization follows the
-paper proof and its evidence status. Missing mathematical hypotheses discovered
-during formalization are repaired in the paper/research note first. Reusable
-general lemmas belong in itpplasma/algebraic-analysis when appropriate.
+## Main, updates and completion
+Coordinator integrates on main; parallel agents use isolated worktrees/branches.
+Fetch before assignments and integration; preserve dirty work and concurrent
+commits; never reset or force-push. Use fast-forward/reconciled integration.
+Before substantive pushes run `python3 scripts/gate.py` and required targeted
+checks; record actual results and limitations. Freeze only genuinely replayed
+evidence. Documentation-only edits do not imply a mathematical verification.
+Update PLAN, graph and ledgers at mathematical checkpoints, not every small
+operation. Retarget strategy for evidence-based reasons; avoid diary churn.
+Keep at least one productive general-theorem lane alongside required audits.
+If a lane fails, repair, reassign or escalate; do not loop on a refuted target.
+Report actual theorem/control progress, review, verification, commit and first
+open implication. Continue until the mission or a genuine execution limit;
+leave an exact resumable handoff at a limit, without promises of background work.

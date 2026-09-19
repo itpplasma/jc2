@@ -1,96 +1,182 @@
-# JC2 — R27 uniform lanes
+# JC2 plan — certify foundations, develop a coupled uniform mechanism
 
-18 September 2026. **OPEN.** Work on `main`. No polynomial inverse and no genuine characteristic-zero plane Keller counterexample has been obtained. The coordinator session owns mathematics, strategy, tactics and every item line of this file; research session B (the second session pushing to `main`) works research notes and exact checkers under frozen evidence bundles and edits only its own Status line. The coordinator record `docs/critical-review-20260918.md` is the ruling behind this dashboard.
+Updated 19 September 2026. **Unrestricted JC2 remains OPEN.**
+This is a planning revision responding to Fable's `db989.md` review. No
+mathematical repair, gate change, new review, promotion or proof is performed
+by this revision. Tasks below are PLANNED unless expressly described as existing
+repository evidence. Follow current AGENTS.md for Luna/Astra routing.
 
-## Evidence contract
+## Baseline and corrected accounting
 
-Completion criterion: a polynomial inverse with all four identities of `docs/target.md`, or an explicit polynomial Keller nonautomorphism with an independently checkable noninvertibility certificate. Keep `PROVED HERE`, `INDEPENDENT-PASS`, `AUTHOR-PROOF`, `EXACT-COMPUTATION-SCOPED`, `QUOTED-CHECKED`, `CONDITIONAL` and `OPEN` distinct. Fixed-degree exclusions are not JC2. Author proofs are the working currency of the graph: build on them, mark them AUTHOR-PROOF, and review later; the `review:` field only records whether that later pass has happened.
+The review audited research c6e6c6c6 and formal fae76ebe. This revision also
+inspected research a430c5a3 (a historical audit anchor, not a moving head pin).
+New commits record the distinct-value generic g5/g6/g7 exclusion and its
+complementary same-value delta argument. Preserve these scoped advances,
+without treating their inherited base assumptions as independently certified.
+The review's numerical inventories are snapshot measurements, not live counts.
 
-The canonical graph is `docs/proof-graph.yaml`. Every other graph file is history.
+| Existing result | Honest end-to-end status until reconciliation |
+| --- | --- |
+| RNS reductions / shared-face / residues | Retain recorded scopes; audit the exact arbitrary-input bridge before treating all coverage as settled. |
+| 24-unit budget, [6], [5,1], first-band exclusion | Review reports AUTHOR-PROOF, pending review, missing frozen checks. Treat as unaudited bases pending P0, not independently certified closures. |
+| [4,2] | Several reviewed scoped filters; umbrella graph remains OPEN. Assembly, coverage and evidence reconciliation are explicit obligations. |
+| [4,1,1], [3,*], lower-double-root filters | Preserve local reviews; their full-cell consequences remain conditional on the base budget and source bridges. |
+| [2,2,1,1] | S=1, generic K0!=K1 and K0=K1 now have scoped reviewed arguments (through a430c5a3). Partition assembly and inherited foundational review/gating remain to certify end-to-end. |
+| Generic g5 control | Exact legal (6,6) controls refute g5-only emptiness; they are not submersion or Keller counterexamples. |
+| Sparse toric / smooth contact / Hermite models | Useful scoped ingredients; no unrestricted native theorem or all-strata source bridge. |
 
+The laboratory has (u,v;r)=(2,3;2), hence u+v=5, outside the recorded
+minimal-counterexample gcd range >=16 under the stated reduction. Its purpose
+is reusable mathematics and regression controls, not a new eligible JC2 sector.
 
-## Hard core, unchanged
+## Priority and allocation
 
-After the reviewed U5/C0 reduction a hypothetical survivor has
+P0 and P1 are the immediate certification priority. In parallel reserve real
+capacity for P2/P3; do not postpone general mathematics until every lab partition
+is enumerated. Default: one base-review agent, one evidence/tooling agent, one
+uniform-geometry/coupling agent, one native-jet agent, with fresh reviews as
+needed. Limit simultaneous heavy CAS to actual RAM/CPU capacity.
+No automatic new cell campaign. A bounded lab continuation must identify a
+reusable lemma, test, certificate interface or currently required coverage step.
 
-```text
-H=x^u y^v, u,v>0, u!=v, 1<r<s, gcd(r,s)=1,
-P=H^r+U, Q=beta H^s+V,
-H^(r-1) J(H, rV-beta s H^(s-r) U) + J(U,V) = kappa,
-```
+## P0 — review the dependency base and reconcile statuses [review R1,R3,R4,T1]
 
-with `U,V` in the literal closed rectangles minus the northeast corners, `g=u+v=gcd(deg P,deg Q)>=16` composite, and max degree at least 125 conditional on the GGHV reduction. Lang's positive-slope formulation is equivalent to JC2, so this is the full-scope normal form of the hard core.
+Owner: Luna mathematical agents plus fresh independent Luna reviewers.
+First inspect the actual dependency closure of R27_Q3_SUBMERSION_COUPLED.
+Review R27_Q3_SMALLEST_POLAR_BUDGET, R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION,
+R27_Q3_FULL_FIVE_ONE_EXCLUSION, R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION,
+R30_POLAR_BRANCH_EULER_IDENTITY and R30_SHARED_BAND_ZERO_BUDGET. Locate exact
+notes/checkers from the graph, starting with
+`research/r24-common-prefix/13-q3-smallest-source-polar-budget.md`.
+Independently derive 27/30/24, common-component exclusions, local branches,
+source reconstruction, coordinate changes and exact scope; rerunning the same
+script alone is not sufficient. Search for already-existing reviews first.
+Assemble or explicitly leave open the [4,2] umbrella. Record all multiplicity
+partitions, including the currently untracked [2,1,1,1,1], without launching
+its elimination automatically. Preserve historical reviews and identify
+inherited assumptions instead of relabeling all dependent algebra as false.
+Exit: a review/dependency matrix; repaired or explicitly open bases; exact
+coverage statements; truthful PLAN/graph/ledger alignment; replayed checks
+frozen with complete inputs. No blanket “all partitions independently closed”.
 
-Independently passed structure: shared signed face (`f=H_E^r`, `g=H_E^s` in the original ring), first-face simple nonzero root excluded by the escaping-branch and Chau line-component argument, normal-cofactor rigidity, slope-one sector closed by the Liouville residue (`Res(x dy)=0` on every fibre branch, forced nonzero by the face), branchwise finite `Q`-limits on every split cluster.
+## P1 — repair evidence infrastructure and process [R2,R4,R5,T2]
 
-## Ruling of 18 September
+Owner: Luna tooling agent, independently reviewed implementation later.
+Inventory ungated live checker nodes (review snapshot: 39/93); distinguish
+active proof dependencies, exploratory probes and demoted history. Design a
+strict promotion/release gate: no unregistered or stale relevant check may pass.
+Use a named exploratory mode for genuinely open work; never a silent exemption.
+Do not grind through archived routes merely to improve a count.
+Freeze transitive imports and generated inputs, not just wrapper files. Audit
+importlib/exec SAGE_WORKER chains in g5 projection, generic saturation, g7 and
+the new g567 wrapper. Test that changing the shared interpolation source
+invalidates every dependent frozen receipt; read the gate's files/extra_files
+semantics before editing its registry.
+Separate packet-replay success, solver completion and proved exclusion.
+Require return-code/output assertions; a timeout is OPEN, not an expected
+mathematical PASS. Add positive/proper-ideal, complex-only-root and saturation
+controls. Preserve the valid cubic-jet order-seven calculation (review R5).
+Plan a dependency-aware PLAN/graph/review consistency check and dated evidence
+receipts. Keep scheduling changes separate from mathematical status changes. Reconcile
+stale model/process passages in `docs/agent/research-workflow.md` with AGENTS.md;
+no older delegated-mode assignment may silently replace the Luna review policy.
+Exit: strict relevant closure coverage, transitive invalidation tests, no
+vacuous PASS, and repeatable recorded commands. Do not fabricate old receipts.
 
-R26 (`(75,125)` Family F2, S211/S22 passports) is demoted from primary to the bounded construction and reference-check lane R27-D: it is fixed-degree, conditional on an external reduction, duplicated by two public projects, and unreviewed. Its `r26-degree125-frontier/23-universal-endpoint-ode-and-d2-resonance.md` (universal endpoint ODE `d c A'+c' A=K`, `(d,e)=(2,2)` residue obstruction) is retained as a control lemma pending a literal chart crosswalk. Full record: `docs/route-ledger.md`, section "R26 demotion".
+## P2 — import precise global/local geometry interfaces [T3,T4,T9]
 
-The one mechanism that has closed sectors is the residue mechanism: exactness of `Q dP + kappa x dy = dR` turned into one local scalar per branch at infinity. R27 extends it to the trace of `F`, where the target geometry of the non-proper set `A_f` (Chau, Jelonek) is attached to the same local data.
+Owner: Luna literature/geometry agent. Read primary statements, then review.
+Queue Suzuki; Ha-Le; Broughton; Siersma-Tibar; Parusinski; Nemethi-Zaharia;
+Kouchnirenko; Bernstein, plus the already identified polar-invariant/pencil
+literature. Resolve bibliography, exact theorem numbers, hypotheses and read
+depth before adding accepted interfaces. Audit the review's secondary survey,
+Jelonek properness and Nakai-Baba/Magnus suggestions only for a named missing
+implication. Do not treat the review's unverified bibliography as verified.
+Distinguish arithmetic genus, local delta, Milnor number, vanishing-cycle
+counts and the native residual scalar; use different symbols for each lambda.
+State isolatedness, tameness, Newton nondegeneracy and compactification
+hypotheses. Literature does not automatically establish them on degenerate RNS
+faces or prove that native deformation preserves a sparse-seed count.
+Retain ramification, polar multiplicity and resonant K-value branch by branch.
+For each actual fiber derive normalization/genus accounting, including all
+components and boundary points. Component count <= actual places at infinity
+is useful; corners are not places, and raw edge lengths need an applicability
+proof before counting branches on degenerate faces. The packet's distinguished
+corner has two branches for K!=0 and one for K=0, not “two corners, one each”.
+Test complete native data outside the excluded lab. (2,19), (3,13), (5,11) are
+candidate test weights only; verify every reduction/sector condition before
+calling any admissible. One successful test is not a universal proof.
+Exit: exact imported interfaces + native applicability/gap table + one honest
+non-lab calibration, not merely restated classical identities.
 
-## Exact next work
+## P3 — couple the actual mate, restore trace as a general lane [T5,T8]
 
-Priority list, not a queue. One chunk per item in flight; at most two dashboard retargets per day.
+Owner: Luna mathematical agent. Riemann-Hurwitz is a candidate diagnostic,
+not an accepted new obstruction. Compare it first with existing R19 Euler
+arithmetic, R17 residues, R22 branch limits and R27 trace formulas.
+For an actual Keller pair and each smooth affine fiber component C, prove
+Q|C nonconstant and affine-unramified; on its smooth projective normalization
+apply 2g-2=-2d+sum_infinity(e_p-1). Keep poles and finite-limit punctures separate.
+An equivalent diagnostic to derive is d=chi(C)+sum_finite-limit(e_p).
+For a non-Keller test map include affine ramification; then the diagnostic
+has the additional +sum_affine(e_p-1) on the right. Common-power Q is constant
+on fiber components: the nonconstant-map formula is inapplicable, not “trivial”.
+Truncated polynomial shadows need not be affine-unramified; they cannot be
+required to satisfy the Keller-only infinity formula. Rational mates require
+tracking poles/domain omissions as well. Use genuine automorphisms as positive
+controls and exact hypothesis-failure controls for the other families.
+Finite Q limits alone do not determine ord(Q-Q(p)) or the ramification e_p.
+Derive these from actual expansions; do not assume the leading face fixes them.
+Inspect the existing two trace derivations and their reviews before repeating
+K1. Compare principal parts without discarding distinct target locations.
+Exit: either a new coefficient-sensitive restriction not implied by existing
+identities, or a documented redundancy/inapplicability result and reallocation.
+Retain R28 mate-sensitive filters throughout. Briancon challenges coarse
+P-only criteria, not every P-only consequence of full native Keller constraints.
+Do not require deg Q to appear explicitly if its consequences are faithfully
+retained; do not invent mates for already excluded lab sources.
 
-1. **R27-A q=3 submersion-coupled closure** (`R27_Q3_SUBMERSION_COUPLED`, primary; trace-residue and R28 time data are supporting observables). Detailed derivations live under `research/r24-common-prefix/`, `research/r27-trace-residue/`, `research/r28-integrable-systems/`, `research/r29-local-repeated-root-polar/`, and `research/r30-general-polar-rules/`.
+## P4 — true native Hermite/contact mechanism [T6,T7]
 
-   - Trace/residue structure remains the principal global complement: the trace-residue identity has two AUTHOR-PROOF derivations; simple residual escape obeys the collision/Bezout quotient filter; multiple-root jets reduce to `ell=0,1`; and arbitrary-depth q=3 shadows rule out any bounded-depth row-only closure.
-   - P-only submersion in the complete normalized smallest `q=3, ell=0, r=2` source gives the fixed polar budget `27` at the selected infinity point and `30` on a squarefree opposite face, leaving `24` affine critical units. The translated `[6]` and `[5,1]` partitions are closed.
-   - **Fourfold sector:** the repaired branch-complete audits and subsequent Luna reviews close the fixed normalized q=3, ell=0, r=2 `[4,2]` and `[4,1,1]` partitions at their stated exact-computation scopes. Historical notes 03/04 remain valid only on their stated treated branches; the omitted `C0=0` chart and every quadratic-`B` allocation were repaired before closure. No uniform R30 theorem follows.
-   - **R29 triple-root local bundle** (`05-triple-root-newton-reduction.md`, `06-triple-root-perfect-cube-bound.md`, `07-triple-root-simple-tangent-special-strata.md`, `08-triple-root-generic-contact-compression.md`, `09-triple-root-A2-curve-exclusion.md`, `14`--`17` and their checkers; EXACT-COMPUTATION-SCOPED, independently reviewed): the historical `z=infinity` omission is repaired with local contribution `8`, the corrected `A2=0` projection gcd includes and excludes the legal-factor `Y^2+1` stratum, and the generic simple-tangent `A2!=0` chart is filtered through `k7` with `msolve [-1]`, giving local `I<=13`; together with the perfect-cube bound, the reviewed local triple-root bundle has worst contribution `I<=14`. This is local evidence only; the remaining shared-band/double-root coupling is tracked by the partition nodes below.
-   - **R29 `[3,1,1,1]` partition accounting** (`16-triple-root-3-1-1-1-accounting.md`, `18-triple-root-3-1-1-1-luna-review.md`, and checker; EXACT-COMPUTATION-SCOPED, independently reviewed): at each of the three simple roots `F(0,alpha)=A0'(alpha)` is a unit, so their contributions are zero. The imported reviewed triple-root bound gives total `<=14<24`, closing this fixed packet-13 `q=3, ell=0, r=2` partition only.
-   - **R29 `[3,3]` partition accounting** (`20-triple-three-three-Bzero-coupling.md`, `21-triple-three-three-nonzero-B-accounting.md`, `21-triple-three-three-Bzero-luna-review.md`, `22-triple-three-three-nonzero-B-luna-review.md`, and checkers; EXACT-COMPUTATION-SCOPED, independently reviewed): every nonzero quadratic-band allocation has total at most `16<24`; on `B=0`, the coupled `k2` saturation shows at least one root has `I<=8`, while the other has `I<=14`, so the total is at most `22<24`. This closes the fixed normalized packet-13 `q=3, ell=0, r=2` `[3,3]` partition only.
-   - **R29 `[3,2,1]` position-honest closure** (`19-triple-two-one-double-root-partial.md`, `20-triple-two-one-double-partial-luna-review.md`, `21-triple-two-one-double-exceptional-staircase.md`, `22-triple-two-one-double-exceptional-luna-review.md`, `23-triple-two-one-simple-zero-first-contact.md`, `24-triple-two-one-simple-zero-first-contact-luna-review.md`, `25-triple-two-one-simple-zero-later-filter.md`, `26-triple-two-one-simple-zero-later-filter-luna-review.md`, `26-triple-two-one-simple-zero-g8-filter.md`, `27-triple-two-one-simple-zero-g8-luna-review.md`, `28-triple-two-one-simple-zero-g9-filter.md`, `29-triple-two-one-simple-zero-g9-luna-review.md`, `29-triple-two-one-simple-zero-shared-g10-filter.md`, `30-triple-two-one-simple-zero-shared-g10-luna-review.md`, `31-triple-two-one-simple-zero-g10-checkpoint.md`, `32-triple-two-one-simple-zero-g10-checkpoint-luna-review.md`, `31-triple-two-one-simple-zero-h5-g10-filter.md`, `33-triple-two-one-simple-zero-h5-g10-luna-review.md`, `34-triple-two-one-simple-zero-h5-g11-filter.md`, `35-triple-two-one-simple-zero-h5-g11-luna-review.md`, `36-triple-two-one-genus-delta-candidate.md`, `37-triple-two-one-genus-delta-luna-review.md`, and checkers; EXACT-COMPUTATION-SCOPED, independently reviewed): the reviewed partial accounting closes `B=0`, allocations `(0,0),(1,0),(2,0)`, and the double-zero allocation `(0,2)`. The genus/delta argument excludes both remaining simple-zero allocations `(0,1)` and `(1,1)` without further contact expansion: the `(4,6)` compactified fiber has arithmetic genus `15`, corner delta `6`, at most two components under submersion, and hence at most `10` delta away from the corner, while the polar budget forces at least `11`. This closes the fixed normalized packet-13 q=3, ell=0, r=2 `[3,2,1]` partition only; no unrestricted conclusion follows.
-   - **R30 general-polar programme** (AUTHOR-PROOF elementary identities + EXACT-COMPUTATION-SCOPED tests; uniform native claims OPEN): on a normalized polar branch `s=tau^n`, `G|gamma=M phi-(tau/n)phi'`; first-band values satisfy `B(a)!=0 => I=h-1` and, for `h>=3`, `B(a)=0,B'(a)!=0 => I=h`, so high-contact roots compete for the finite zero budget of the same band. Exact tests on complete deformation samples support the candidate selected-infinity formula `10r^2-6r-1` for `r=2,3,4` (values `27,71,135`). R30 note 09 now proves `I=M(D-k-1)-b` for the exact positive sparse seed and its displayed normalized charts, and proves the affine defect `N_crit=akr+b` as a torus lattice determinant; the larger-weight `(a,b,k,r)=(2,9,10,2)` replay gives `I=115,N_crit=49`. The source-to-normal-form bridge, exceptional native strata, and degree-uniform complete-family formula remain OPEN.
-   - R30's proposed global mechanism is **Hermite compatibility of shared native bands**: local high-contact jet requirements at distinct roots are coupled by finite-degree coefficient polynomials. A dimension count is not a proof; the target is an explicit nonzero compatibility relation or a forced `lambda=0`. The all-branch reference is `Res_v(Psi_v,M Psi-s Psi_s)`.
-   - **R30 prior-art audit:** polar/intersection geometry at infinity is classical (Lê--Weber; Cassou-Noguès--Dimca; Gwoździewicz--Płoski; Joe; Teissier and later polar-invariant work). No exact shared-band/Hermite-jet compatibility theorem was located; this is a negative search only, so novelty is explicitly unclaimed pending full statement-level comparison.
-   - **R30 `[4,2]` allocation compression** (`03-four-two-open-allocation-compression.md`, `04-four-two-simple-at-double-reduction.md`; AUTHOR-PROOF + EXACT-COMPUTATION-SCOPED): the allocation ledger is branch-complete. `(0,0)`, `(1,0)`, `(0,2)` and `B0=0` are below budget. The audited `(2,0), C0=0` chart has `I_a=7+nu`; `rho=0` gives `I_a=9`, while the legal `rho!=0` branch is now filtered by the independently reviewed characteristic-zero `P2,...,P7` system. The split-simple `(1,1)` system is excluded by the next contact and an exact characteristic-zero projection gcd. For `(0,1)`, the exceptional leading-coefficient divisor `H=0` is excluded by the exact certificate `gcd_q(Res_a(J67,J68),Res_a(J67,J69))=q^15`; the generic branch is reduced to `R6=R7=R8=R9=0`, and its necessary `R10` extension has no legal characteristic-zero solution in the independently reviewed fixed system. Thus the normalized smallest q=3, ell=0, r=2 `[4,2]` allocation ledger is closed at the stated exact-computation scope.
-   - **R30 `(0,1)` next-contact filter** (`05-four-two-simple-at-double-r10.md`, `06-four-two-simple-at-double-r10-luna-review.md`; AUTHOR-PROOF + EXACT-COMPUTATION-SCOPED, independently reviewed): extending the literal smooth branch by the next nonresonant coefficient gives primitive `R10` of degree `21` with `1366` terms. Saturation by `q*u*(u+1)*H*L` is the unit ideal over `F_32003` (exponent `3`), and the expanded characteristic-zero auxiliary system returns `[-1]` under `msolve`, excluding the displayed fixed legal `R6,...,R10` system. This is not a complete `[4,2]` exclusion.
-   - **R30 `(2,0)` `C0=0` P7 filter** (`07-four-two-c0-next-hensel-p7.md`, `08-four-two-c0-next-hensel-p7-luna-review.md`; AUTHOR-PROOF + EXACT-COMPUTATION-SCOPED, independently reviewed): extending the literal branch gives primitive `P7` of degree `21` with `200` terms and `F27` of degree `40` with `793` terms. The expanded characteristic-zero legal system `P2=...=P7=0`, `z*b*rho*(rho^2-a)-1=0` returns `[-1]`, so the legal branch has `nu<=7`; the inherited `rho=0` branch has `I_a=9`. This removes the remaining high-contact `C0=0` subchart, without claiming unrestricted JC2.
-   - **R29 `[4,1,1]` `C0=0` filter** (`research/r29-local-repeated-root-polar/12-four-one-one-c0-hensel.md`, `13-four-one-one-c0-hensel-luna-review.md`; AUTHOR-PROOF + EXACT-COMPUTATION-SCOPED, independently reviewed): the position-honest general quadratic-cofactor chart restores the omitted `v=s*w` branch. Generic `C0` strata and the reviewed `C0=b^2/(4e)` controls are below budget; on `C0=0`, `rho=0` gives `I=9`, while the legal `rho!=0` branch has no characteristic-zero solution to `P2,...,P7` after saturating by `b*rho*e*(d^2-4e)*(rho^2-a)`. Thus the fixed q=3 `[4,1,1]` cell is closed at this exact-computation scope.
+Owner: Luna native-jet agent, alongside P2/P3 rather than after the lab.
+Construct the joint native coefficient-to-jet map with linked band tails,
+remaining earlier freedom, legal denominators and K-values. Compute a concrete
+cokernel functional and its value; a unit times a nonzero residual power is a
+useful candidate, not a promised outcome. Preserve zero/rank-drop loci.
+The g5 control must remain a solution at its true truncated scope; neither
+g6 nonvanishing nor a toy Hermite model proves full native incompatibility.
+No dimension-count, Noetherian-stabilization or generic-rank shortcut; prove
+strict progress on each persistent component or expose a genuine survivor.
+Lab stopping rule: pause new partition expansion now except P0 coverage and
+bounded tests required by this lane. Resume only for a named uniform consumer
+or a comparison that cannot be obtained more cheaply. Existing finite results
+remain valuable regression/certificate assets; do not delete them as “worthless”.
+Exit: a parameter-uniform implication with an applicability bridge, an exact
+control refuting it, or a classified residual locus routed to P3/R28.
 
-   - **R30 q=3 `[2,2,2]` two-zero charts** (`19`/`20` generic-chart note/review and `20`/`21` midpoint note/review, with checkers; INDEPENDENT-PASS): for `B0=b(u-a)(u-a-h)`, the shared-fiber bridge gives `I_a+I_(a+h)=23` and both contacts at least 6. On `h*k*(h-k)*(h-2*k)!=0`, exact QQ saturation of both `g5,g6` equations leaves only `(6,17)`, excluded by the reviewed `(4,6)` genus/intercomponent argument. On `h=2*k`, legal scaling and augmented `J2/J3` minors force `p=a/k` to `0` or `-2`; the exact legal `g5` survivors have nonzero `g6` at both roots, so both contacts are 6 and violate the budget. Thus the full two-zero pattern is passed at this packet-13 scope; other `[2,2,2]` patterns and lower multiplicity-two profiles remain separate OPEN dependencies.
-   - **R30 q=3 `[2,2,1,1]` checkpoints** (`22`--`41`; independently reviewed): the position-honest budget leaves only the two-double-zero case. `S=1` is closed by the finite `g5/g6` filter and shared-fiber delta bridge. Generic `S!=1` has legal simultaneous-`g5` controls, so `g5`-only emptiness is false. The reviewed `K0!=K1` bridge forces both `g6` equations and one designated `g7`; the exact asymmetric systems are excluded by the reviewed `[-1]` certificates. The complementary `K0=K1` same-fiber delta argument now closes the remaining generic stratum at the fixed packet scope.
+## P5 — coherent graph, ledger and formal handoff [F8,T10-T12]
 
-   Exact next work: notes 30--41 are independently reviewed controls, bridges, and filters; do not rerun `g5`-only emptiness. Assemble the remaining q=3 multiplicity-two coverage, starting with the untouched `[2,1,1,1,1]` fiber/delta profile and an explicit completeness node for `[2,2,2]`. Then develop the fiber-labelled polar-to-delta bridge, joint native-band jet image, and toric polar conservation. Preserve R28 as the mate-sensitive filter for critical-free survivors.
+After reviews, update only warranted statuses/edges. Mark motivational links
+separately from proof dependencies; connect the fiber-labelled programme to
+capacity conditionally, not by declaring a missing theorem proved. Give
+jc2-formal exact source-to-equation bridges and small verified certificates,
+not polynomial fingerprints as new theorems. Geometry cannot be replaced by a
+certificate unless the certificate's source implication is itself proved.
+Retain R27-B residue beyond slope one, R27-C approximate-root low digits,
+R27-D bounded F2 construction/reference checks and R27-E nonproper-set scoping
+as existing alternatives; re-rank with stated novelty and failure criteria if
+P2-P4 stagnate. Do not silently restart retired R26 fixed-degree exclusion.
 
-   Generalization targets remain OPEN: (i) a fiber-labelled polar-to-delta theorem retaining each branch ramification, polar multiplicity, contact order and resonant value `K`; (ii) uniform compactified-fiber genus/boundary capacity from literal RNS/Newton data; (iii) the actual joint native coefficient image in confluent-Hermite jet space, not independent toy jets; (iv) native contact capacity / determinantal rank-drop staircases; (v) toric/mixed-volume critical-defect conservation for arbitrary native deformations; and (vi) full source-to-chart coverage for arbitrary `r,q,ell`, collisions, zero strata and remaining endpoints. The target is a proved incompatibility between required infinity absorption and legal native/fiber capacity, not a dimension count or fixed-support decision procedure.
+## Review disposition and definition of progress
 
-   Owner: coordinator. Lane B may produce scoped notes/checkers but does not retarget this item.
-   Status (coordinator, 19 Sep): `[6]`, `[5,1]`, `[4,2]`, `[4,1,1]`, `[3,3]`, `[3,2,1]`, and `[3,1,1,1]` are closed in the normalized smallest q=3, ell=0, r=2 cell at their stated exact-computation scopes with independent Luna review. `[2,2,2]` has reviewed one-zero and two-zero closures/checkpoints pending an integrated completeness node; `[2,2,1,1]` is now closed at fixed packet scope after the `S=1`, `K0!=K1`, and `K0=K1` strata. The untouched `[2,1,1,1,1]` profile is the next q=3 target. R30 sparse toric, contact-staircase and finite Hermite models remain reviewed scoped evidence; the uniform native/fiber theorem is the active mathematical frontier.
-   Status (R28, 18 Sep): the P-only generic-time dichotomy and Newton-edge residue filter remain available for every exact critical-free survivor.
-
-2. **R27-B Residue method beyond slope one** (`R20_RESIDUE_AB_RELATION`, secondary). Feed the coupled `A<B` relation `Delta=p_1 C''-p_1' C'=0`, survivor `p_1=lambda C'`, into the all-row recurrence with the inhomogeneous endpoint. First repair and independently replay the R21 coupled checker; then either incompatibility with `kappa!=0` or the classified surviving family.
-
-   Owner: coordinator, research-agent computation allowed with exact checker.
-
-3. **R27-C Approximate-root low digits** (`R19_APPROXIMATE_ROOT_FRAME`, `R21`, tertiary). From the independently passed scalar-Faber classification, compute the first low digit among `C_0..C_(r-1)` on which the literal RNS rectangle imposes a nontrivial restriction; quotient resonant strata by the legal target shear. Success is a support contradiction or a strictly decreasing polynomial invariant; new high-channel identities do not count.
-
-   Owner: coordinator.
-
-4. **R27-D F2 construction and reference check** (`R26_F2_CONSTRUCTION_ORACLE`, bounded). Work the R26 F2 system as a construction attempt: fix a passport, solve the row system exactly (msolve, modular replay), lift any row survivor to literal `P,Q`. An actual Keller pair satisfying the noninvertibility condition meets the completion criterion. An empty system is `EXACT-COMPUTATION-SCOPED`. Use the same system as the reference checker for any identity proposed in items 1-3.
-
-   Owner: research agent under a frozen note; coordinator reviews.
-
-5. **R27-E `A_f` minimal model** (`R27_AF_MINIMAL_MODEL`, scoping, idea K2). Decide whether Chau's constraints on `A_f` components are equivariant under target automorphisms or yield one condition per automorphism. One note; then rank or retire.
-
-   Owner: coordinator.
-
-6. **Tidy chunk** (Opus, 18 Sep). Consolidate the graph to `docs/proof-graph.yaml` with R18-R27 nodes, move sibling graphs to `docs/history/`, add the `review:` drift check, archive the stale continuation prompt, rebuild the proof map, freeze the gate.
-
-   Done 18 Sep 09:45: merged into `main` (225-node canonical graph, review field enforced, gate exit 0).
-
-## Standing controls
-
-Every argument must survive: the reduced-system cusp controls `(W^2,W^3)` (no solution of the reduced system) and `(W^2,W^4+W^5)` (residual-class survivor in the reduced system; `r24-common-prefix/03-terminal-self-interaction-and-resonance.md`), the **literal native degenerate-cusp residual class control** of `r24-common-prefix/04-native-degenerate-cusp-control.md` (after `+(2/7)x^7`, it shadows the Keller reduced rows through `k<10` but has the exact nonconstant Jacobian defect recorded there), the note-09 **fixed-source q=3 arbitrary-depth shadow** (literal coprime mate rectangles, but affine critical points), the completion control `f+alpha w`, the finite-row family, the `(32,48)` near-Keller control, the extreme-row control, the Jacobian-zero compositions, `P=x+y^n, Q=y+P^k`, the Abhyankar weight-`(1,0)` control, the rational Kummer control `P=C^r, Q=C^s+Z/(rC^(r-1))`, the common-power control `P=H^3,Q=H^5`, the node-meeting and affine-disjoint nodal target pairs, the local cyclic finite-flat model and the `S_(2e)` abstract monodromy family. `docs/route-ledger.md` section 3 is the complete list.
-
-## Stop list
-
-Retired routes in `docs/route-ledger.md` section 2; the blocked inferences of `docs/proof-graph.yaml`; new edge or row identities as closers; further fixed-support CAS enumeration; another minimal-counterexample reduction; any fixed-degree computation promoted to an all-degree conclusion. The R26 Hermite chain is not resumed as an exclusion route. Also retired: any R27 derivation that first sums the simple finite-escape coefficients over all face-root clusters while discarding their distinct target pole locations; that scalar vanishes coefficientwise by the global residue theorem for `dX/Phi`. The R27 trace-residue control also retires any **bounded-depth q=3 finite-depth contradiction independent of the actual mate degree**: a single fixed residual-bearing source has literal native shadows of arbitrary depth as `s` grows.
-
-## Fallback
-
-If R27-A and R27-B both reach a proved closed route, the pool in `docs/unorthodox-ideas.md` (K2-K6) is re-ranked before anything else is started. The `(2,3)` fallback cell after F2 is `g=42`, note `(u,v,e)=(10,32,53)`, `106<=mu<=116`; it is a construction cell, not an exclusion target.
-
-Stop only for a full polynomial inverse or a genuine polynomial Keller counterexample with rigorous noninvertibility.
+Accept the review's root-audit, evidence, lab-scope and generic-interface
+priorities. Qualify its “no contribution”, automatic literature closure,
+Newton-place count and RH-control claims as above. Its 3% forecast and earlier
+assistant forecasts are opinions, not calibrated estimates; no probability
+or completion percentage is a proof-graph fact.
+All P0-P5 tasks remain PLANNED in this revision. Next Goal Mode executes them
+under AGENTS.md, with fresh reviews, truthful gates and coherent main commits.
+A shorter dependency gap or useful uniform restriction counts as progress;
+more commits, matching remote SHAs or reviewed fingerprints alone do not.
+Review source: Fable 5.1, db989.md, 19 September 2026,
+SHA256 aa79b899ce839c25bfe87900c5d4e814ed7c43f16f0ce591f65171703fa80212.
