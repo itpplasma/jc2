@@ -4517,6 +4517,89 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/04-finite-cycle-and-stabilizer-rigidity.md
   - research/r30-general-polar-rules/frontier-cross-domain-20260919/05-multibranch-retained-sheet-and-inertia.md
 
+- id: R30_BOUNDARY_RECTIFIED_NORMAL_FORM
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_RETAINED_MISSING_ENDPOINT_PREMISE]
+  statement: "At a generic smooth point of a missing divisor, the polar source chart has x=z^-m and y=phi(z)+z^(m+e)w, and polynomial Keller exactness forces c_m=0 in the finite Laurent jet."
+  result: "Independent Luna review 163 passes the generic DVR cancellation identity, the analytic/formal normal form, and the residue calculation at their stated generic scope."
+  boundary: "Local analytic/formal coordinates only. The chart need not extend through the forced special endpoint, its roots need not glue globally, and essential Laurent/Puiseux jets remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/boundary-cancellation-and-endpoint.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md
+
+- id: R30_BOUNDARY_POLYNOMIAL_SHEAR_EXCLUSION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md
+  lane: R27-G
+  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
+  statement: "If the finite Laurent jet is H(z^-m) with H polynomial, the legal shear y-H(x) makes both regular target polynomials divisible by the sheared coordinate, contradicting J=1; in particular e=m=1 is impossible."
+  result: "Independent Luna review 163 passes the polynomial-source shear argument and its e=m=1 corollary."
+  boundary: "Only the shear-rectifiable class is excluded. Positive essential jets and generic-to-special endpoint gluing remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/boundary-cancellation-and-endpoint.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md
+
+- id: R30_BOUNDARY_ALL_ORDER_LOCALIZED_NODE_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md
+  lane: R27-G
+  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
+  statement: "Replay the all-parameter localized Jacobian-one family with an actual retained/missing endpoint over a node, exact cancellation order, and both primitive identities."
+  result: "The author identities and independent Luna checks pass for the displayed family and extra parameter values: cancellation order e+k+1 and both primitive identities hold."
+  boundary: "The source is a localization with nonconstant units and rational target functions, not C[x,y]. It is a negative local control, not a JC2 counterexample or a polynomial-plane source theorem."
+  files:
+  - research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/boundary-cancellation-and-endpoint.md
+  - research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/check_boundary_cancellation.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md
+  checker: research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/check_boundary_cancellation.py
+
+- id: R30_ESSENTIAL_JET_NONPOSITIVE_CONTRACTION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/163-y2-essential-jet-review/163-y2-essential-jet-review.md
+  lane: R27-G
+  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
+  statement: "Under the finite Laurent endpoint normal form, if the finite jet is nonpositive then a polynomial Keller source would contract to a nonconstant polynomial curve on which both target coordinates are constant, contradicting J=1."
+  result: "Fresh Luna review 163 passes the specialization argument and chain-rule contradiction under the stated finite-Laurent and nonnegative-valuation hypotheses."
+  boundary: "This is not an arbitrary endpoint theorem: the normal form, regularity, and finite Laurent range are hypotheses. The associated-graded paragraph is unreviewable and is not promoted; positive essential jets remain."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-astra-essential-jet-contraction-author.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/163-y2-essential-jet-review/163-y2-essential-jet-review.md
+
+- id: R30_ESSENTIAL_JET_DEPTH_THRESHOLD
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/163-y2-essential-jet-review/163-y2-essential-jet-review.md
+  lane: R27-G
+  statement: "For nonconstant degree-D P, a polynomial T with J(P,T)-1 in (P-p)^k either is an exact mate or has degree at least (k-1)D+2."
+  result: "Fresh Luna review 163 passes the degree threshold and the bounded-depth equivalence at all stated degrees."
+  boundary: "The theorem is elementary degree bookkeeping. It does not show that a forced endpoint makes the normal-depth minima unbounded."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/01-exact-jet-depth-and-polynomial-shadows.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/163-y2-essential-jet-review/163-y2-essential-jet-review.md
+
+- id: R30_ESSENTIAL_JET_POLYNOMIAL_SHADOW_FAMILY
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/163-y2-essential-jet-review/163-y2-essential-jet-review.md
+  lane: R27-G
+  statement: "For every r>=1 and s>=2, P=x^r y^s-y has no polynomial Jacobian mate but has coherent finite-depth polynomial shadows with exact minimum degree 1+(r+s-1)(k+ceil(k/(s-1))-1)."
+  result: "Fresh Luna review 163 passes the weight projection, invariant-ring divisibility repair, beta-moment obstruction, averaging, sharp construction, and CRT coherence."
+  boundary: "This is a non-Keller control. It proves that arbitrary finite normal compatibility does not force a polynomial mate; it supplies no endpoint-to-growth theorem for Keller sources."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/01-exact-jet-depth-and-polynomial-shadows.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/163-y2-essential-jet-review/163-y2-essential-jet-review.md
+
+- id: R30_ESSENTIAL_JET_POSITIVE_NONKELLER_CONTROL
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/163-y2-essential-jet-review/163-y2-essential-jet-review.md
+  lane: R27-G
+  statement: "The displayed polynomial non-Keller map P=x^3y-x, Q=y^4P-y realizes positive essential endpoint jets at several missing branches, with a retained curve and simultaneous primitive principal parts."
+  result: "Fresh Luna review 163 directly recomputes the Jacobian defect, degree-12 composition, displayed branch expansions, retained curve, and primitive compatibility."
+  boundary: "This is deliberately non-Keller and does not satisfy the full finite-cycle source hypotheses. It is a compatibility control, not a counterexample or an exclusion theorem."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-astra-essential-jet-contraction-author.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/163-y2-essential-jet-review/163-y2-essential-jet-review.md
+
 - id: R30_IRREDUCIBLE_FIBER_TIME_CONTROL
   status: AUTHOR-PROOF
   review: research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md

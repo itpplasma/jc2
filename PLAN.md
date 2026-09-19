@@ -19,9 +19,9 @@ Author notes never promote themselves.
 | SG07/reviews137,144,146,148,150 | Source H2, displayed traces, residues and tube periods pass at instance scope. Source-uniform transfer remains open. |
 | q3 H1/H2/review141; native dual/review142 | Scoped bridges pass; chart/source adapters remain open. |
 | BD-3/reviews151--152 | Exact finite-Y_a screen only; no arbitrary-normalizer theorem. |
-| Boundary packet | AUTHOR-PROOF plus exact replay (7 coefficient rows, 12 valuations, 16 normal forms, 15 localized nodes); fresh review and graph promotion remain open. |
-| Essential-jet note 156 | AUTHOR-DERIVATION. Nonpositive jets are excluded by polynomial-curve contraction; positive essential jets survive a non-Keller A2 control. Fresh review required. |
-| Exact jet-depth note frontier-essential-jets-20260920/01 | AUTHOR-PROOF. Uniform normal-depth theorem/control; endpoint-to-growth implication remains open. |
+| Boundary packet; review 163 | INDEPENDENT-PASS WITH SCOPE: generic DVR cancellation, formal normal form, c_m=0, and polynomial-shear exclusion pass; the localized all-order family is an exact negative control. Essential-jet realization remains OPEN. |
+| Essential-jet note 156; review 163 | INDEPENDENT-PASS WITH SCOPE for nonpositive-jet contraction under the finite-Laurent hypotheses; the associated-graded paragraph is not promoted and the positive example is non-Keller. |
+| Exact jet-depth note frontier-essential-jets-20260920/01; review 163 | INDEPENDENT-PASS WITH SCOPE after the invariant-ring repair: the all-parameter depth threshold/shadow theorem passes. Endpoint-to-growth and positive-essential exclusion remain OPEN. |
 | Y3 source-record gap; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: fixed local data admit free/commuting global completions with different stabilizers and based words. Synthetic underdetermination only; source-faithful van Kampen/path adapter OPEN. |
 | Y4 literal-source Hurwitz control; review 162 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: literal Y1 has four distinct values but rank-two kernel witnesses. Source paths and independence remain OPEN. |
 | Y5 source realization; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: finite normalization supplies source-labelled tube-boundary lifts; a non-Keller control shows this does not force properness or a nonbounding class. SC4 transfer OPEN. |

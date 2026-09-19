@@ -2475,6 +2475,19 @@ R30_Y4_ACTUAL_SOURCE_HURWITZ_ADAPTER_CONTROL:
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md: c6fb6cd4c8062e3664cd89318ee24913b8bae5985015b329229b6ff9060f7631
   provenance: gate-run
   result: PASS
+R30_BOUNDARY_ALL_ORDER_LOCALIZED_NODE_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/check_boundary_cancellation.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: 7 coefficient rows; 12 valuation pairs; 16 normal forms; 15 localized node cases\.'
+  files:
+    research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/boundary-cancellation-and-endpoint.md: 2ce5dc6d1ce3ceace3cbec4c952b3490c94738fa33aa5da2e86f81009b2b978a
+    research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/check_boundary_cancellation.py: db2e9fd283141b6476c5ed36bcf3c95b16d8e5a8457a5a59f143b36a5bff5367
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md: d46b10b8e6bf67b00216f0534608ae237142f0a170885bd09238e5940b5b8129
+  provenance: gate-run
+  result: PASS
 R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR:
   cap_seconds: 300
   command:

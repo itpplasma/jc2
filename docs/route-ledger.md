@@ -2232,10 +2232,10 @@ These controls close the coordinator-owned yellow tasks at their exact
 scopes. They do not close the external Y2 endpoint problem, the Astra-owned
 R1/R2 red parents, or unrestricted JC2.
 
-## Y2 essential-jet and jet-depth follow-up (main bdaf1b33)
+## Y2 essential-jet and jet-depth follow-up (main a11e09b8)
 
-The current-main packet `frontier-essential-jets-20260920/01` is an
-AUTHOR-PROOF handoff pending fresh Luna review. Its first theorem is a finite
+The current-main packet `frontier-essential-jets-20260920/01` is now
+INDEPENDENT-PASS WITH SCOPE after review 163. Its first theorem is a finite
 degree threshold: for a degree-(D) polynomial (P), a polynomial (T) with
 (J(P,T)-1in(P-p)^k) either is an exact mate or has
 (deg Tge(k-1)D+2). This makes endpoint-implies-growth a precise target;
@@ -2247,6 +2247,25 @@ polynomial mate but has coherent finite-depth shadows with the stated exact
 minimum degree. Its beta-moment dual and weight projection cover arbitrary
 source polynomials in that control, while the Jacobian is not constant. It
 therefore falsifies the shortcut “arbitrarily deep normal compatibility alone
-forces a mate,” not JC2. Fresh review must check the weight projection,
-divisibility equivalence, moment normalization, and Chinese-remainder
+forces a mate,” not JC2. Review 163 repairs the invariant-ring step and
+confirms the weight projection, moment normalization, and Chinese-remainder
 coherence. No essential-jet/global-polynomial source theorem is claimed.
+
+## Y2 boundary and essential-jet review 163
+
+Fresh Luna review 163 passes the boundary packet at scope after one wording
+repair: the retained-curve finiteness sentence now concerns the punctured
+curve in `X`, not its closure in the finite normalizer. The generic DVR
+cancellation identity, formal chart, exactness condition `c_m=0`, and legal
+polynomial-shear exclusion are independently checked. The all-order localized
+Jacobian-one family remains a negative control because its source is a
+localization rather than `C[x,y]`.
+
+The same review cycle passes the essential-jet depth threshold and the
+all-parameter `P=x^r y^s-y` polynomial-shadow theorem after adding the missing
+invariant-ring sentence in the divisibility step. The nonpositive-jet
+contraction in the Astra note passes under the finite-Laurent normal-form
+hypotheses. Its associated-graded paragraph is not promoted, and the
+positive-essential example is deliberately non-Keller. The live bridge is
+still endpoint record plus `J=1` to exclusion or control of all positive
+essential jets; no endpoint-to-growth theorem follows.

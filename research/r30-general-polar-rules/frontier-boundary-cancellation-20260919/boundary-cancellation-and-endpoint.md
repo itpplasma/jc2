@@ -87,10 +87,14 @@ Theorem 1 supplies `E -> D_i`. Finite surjectivity supplies `q in E` over
 This supplies exactly review 154's missing boundary-image premise. It does
 not upgrade the old review itself or re-review its other inputs.
 
-In particular at least one retained curve has an end outside `X` above a
-finite multibranch target value. Such a curve cannot itself be finite over
-its target component: if it were, its inclusion into the finite normalizer
-would be proper and its image closed, contradicting (2).
+In particular, for some irreducible retained curve `C_i` in `C_ret`, the
+punctured retained curve `C_i^o=C_i intersect X` has an end outside `X`
+above a finite multibranch target value. The *punctured* curve `C_i^o`
+cannot itself be finite over its target component `D_i`: if
+`C_i^o -> D_i` were finite, it would be proper, while `C_i -> D_i` is
+finite and hence separated. The inclusion `C_i^o -> C_i` would then be
+proper, with image both open dense and closed in the integral curve `C_i`,
+forcing `C_i^o=C_i`, contrary to the displayed boundary point in (2).
 
 The identity-map/abstract-nodal-curve control in review 154 is respected:
 for the identity, `Delta` and the ACTUAL `D` are empty. One may not substitute
