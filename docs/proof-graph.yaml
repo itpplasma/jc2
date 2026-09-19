@@ -2999,6 +2999,7 @@ nodes:
 - id: R30_Q3_FOURFOLD_ALLOCATION_SYNTHESIS
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/51-q3-fourfold-allocation-synthesis-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-fourfold-allocation-synthesis.md
   lane: R27-A
   depends_on: [R29_Q3_FOUR_TWO_EXCLUSION, R29_Q3_UNIFORM_FOURFOLD_AUDIT, R29_Q3_FOUR_ONE_ONE_FRONTIER, R30_Q3_C0_DOUBLE_P7_FILTER, R30_Q3_SIMPLE_AT_DOUBLE_R10, R30_Q3_SPLIT_SIMPLE_CLOSURE]
   statement: Synthesize the named fixed-cell degree-four allocation controls for the normalized packet-13 q=3, ell=0, r=2 opposite face.
@@ -3007,6 +3008,8 @@ nodes:
   files:
   - research/r30-general-polar-rules/50-q3-fourfold-allocation-synthesis.md
   - research/r30-general-polar-rules/51-q3-fourfold-allocation-synthesis-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-fourfold-allocation-synthesis.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_fourfold_synthesis.py
 
 - id: R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP
   status: INDEPENDENT-PASS
