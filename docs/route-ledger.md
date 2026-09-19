@@ -1146,9 +1146,11 @@ with a common polar branch. Its explicit ramified example shows why the
 smooth Morse conversion `delta=floor(order/2)` cannot be extended by a raw
 order count. The note also records the faithful native two-double-root
 Hermite map and its generic determinant `b*(1-S)/(2*Pi*R)`, while preserving
-the `S=1` rank-drop and the legal-divisor strata. This is currently
-AUTHOR-PROOF/OPEN and awaits a fresh independent Luna review; it is a
-reusable local mechanism, not a uniform contact-capacity theorem.
+the `S=1` rank-drop and the legal-divisor strata. Fresh independent Luna review
+in note 45 passes the local algebra and the displayed generic chart. This is
+now **INDEPENDENT-PASS** at that scope, not a uniform contact-capacity theorem;
+the ramified/non-Morse global delta conversion and all other strata remain
+open.
 
 
 ## R30 generic g5 legal-survivor controls and fiber-labelled pivot — 19 September 2026

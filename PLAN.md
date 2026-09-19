@@ -70,6 +70,14 @@ standard normalization to the zeroth-row `A(W)=W^2`, finite face root
 `R27_Q3_SMALLEST_POLAR_BUDGET` conditional and do not promote the dependent
 q=3 filters until that bridge and the remaining base audits are addressed.
 
+**Generalization checkpoint (19 September 2026).** The branchwise
+fiber-labelled valuation lemma in notes 44--45 is independently passed at its
+local scope. It retains ramification, polar multiplicity, and resonant
+critical-value labels, and explicitly blocks the invalid shortcut from a raw
+ramified contact order to `floor(order/2)` delta. Use it as a local interface
+for P4, not as a global capacity theorem; the ramified delta conversion and
+the native source-to-normal-form bridge remain open.
+
 ## P1 — repair evidence infrastructure and process [R2,R4,R5,T2]
 
 Owner: Luna tooling agent, independently reviewed implementation later.

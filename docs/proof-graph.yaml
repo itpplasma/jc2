@@ -3511,15 +3511,16 @@ nodes:
   - research/r30-general-polar-rules/31-fiber-labeled-polar-delta-programme.md
 
 - id: R30_FIBER_LABELED_VALUATION_LEMMA
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/45-fiber-labelled-valuation-lemma-luna-review.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY]
   statement: On every normalized branch of F=Psi_v=0 with s=tau^n, retain the ramification index, polar multiplicity and resonant critical value while converting the Euler polar order into the order of Psi-c*s^M on the labelled fiber.
   result: "The branchwise identity G|gamma=(1/n)sum_j(M*n-j)a_j*tau^j gives the three cases: N<M*n gives order N for every c; N>M*n gives order N at c=K_gamma and M*n otherwise; N=infinity forces a common polar branch. The smooth Morse case gives delta=floor(order/2), while the explicit ramified example Psi=v^4/4-s^2*v shows that conversion is not valid without a transverse-Morse hypothesis. The literal q=3 replay retains K-values and the native two-double-root Hermite map, whose generic determinant is b*(1-S)/(2*Pi*R)."
-  boundary: "AUTHOR-PROOF candidate only. The note has no independent review or exact checker, and it does not supply the ramified/non-Morse global delta conversion, a native source bridge, a uniform contact-capacity theorem, or any unrestricted JC2 conclusion."
+  boundary: "Independent-pass at the stated local valuation, q=3 smooth double-root, and generic native-Hermite-chart scope. It does not supply the ramified/non-Morse global delta conversion, a native source bridge, a uniform contact-capacity theorem, or any unrestricted JC2 conclusion."
   files:
   - research/r30-general-polar-rules/44-fiber-labelled-valuation-lemma.md
+  - research/r30-general-polar-rules/45-fiber-labelled-valuation-lemma-luna-review.md
 
 
 candidate_bypass_edges:
