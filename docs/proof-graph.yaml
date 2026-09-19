@@ -1536,6 +1536,46 @@ nodes:
   - research/r30-general-polar-rules/77-primitive-retained-prefix-extension-luna-review.md
   checker: research/r30-general-polar-rules/check_primitive_retained_prefix_extension.py
 
+- id: R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/82-primitive-primary-mechanism-luna-review.md
+  lane: R27-A
+  depends_on: [R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE, R30_RETAINED_NATIVE_PRIMARY_NONPRIMITIVE_FALSIFIER]
+  statement: Prove the primary polar-order formula on the complete primitive canonical retained jet kernel, including all root clusters and the stronger all-component repair for nonprimitive weights.
+  result: "For primitive gcd(a,b)=1 canonical-kernel deformations of P=H^r+lambda*x+Delta with lambda!=0, the exact all-root norm argument gives ord_sigma Res_X(F,G)=M*(D-k-1)-b and the displayed nonzero leading coefficient. The one-chart nonprimitive witness remains order 32 rather than 34; imposing the explicit all-component jet condition restores the formula on the stated controls."
+  boundary: "This is a canonical P-only theorem under the complete jet-kernel condition. It does not show arbitrary RNS/Keller sources lie in that kernel, does not remove translated/nonconstant prefixes, and gives no opposite-budget, source-adapter, or JC2 conclusion."
+  files:
+  - research/r30-general-polar-rules/primitive-primary-mechanism-author-proof-20260919.md
+  - research/r30-general-polar-rules/check_primitive_primary_mechanism.py
+  - research/r30-general-polar-rules/82-primitive-primary-mechanism-luna-review.md
+  checker: research/r30-general-polar-rules/check_primitive_primary_mechanism.py
+
+- id: R30_Q3_OPPOSITE_FACE_KELLER_COUPLING
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/81-q3-opposite-face-full-keller-coupling-luna-review.md
+  lane: R27-A
+  statement: Use the full literal J(P,Q)=1 equation at the opposite x-leading face of the q=3 r=2 rectangles to constrain repeated-root profiles.
+  result: "For P supported in [0,4]x[0,6] and Q in [0,2m]x[0,3m] with nonzero northeast corners, the first opposite-chart row is m*A0'*H0-2*A0*H0'=0, hence A0^m=kappa*H0^2. Odd m forces every A0 root multiplicity even and excludes [3,3] and [3,2,1]; even m forces H0=beta*A0^(m/2)."
+  boundary: "The implication is exact at the stated literal support and nonzero-corner scope. It does not derive beta!=0, mate-scale parity, the q=3 source-to-chart bridge, lower Keller rows, affine submersion, or the even-scale closure."
+  files:
+  - research/r30-general-polar-rules/79-q3-opposite-face-full-keller-coupling.md
+  - research/r30-general-polar-rules/check_q3_opposite_face_full_keller_coupling.py
+  - research/r30-general-polar-rules/81-q3-opposite-face-full-keller-coupling-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_opposite_face_full_keller_coupling.py
+
+- id: R30_Q3_SOURCE_LEADING_FACE_OBSTRUCTION
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/83-q3-source-leading-face-luna-review.md
+  lane: R27-A
+  statement: Test whether the first coupled native y-row and homogeneous Jacobian faces force the q=3 leading-weight inequalities and a finite nonzero P-face root.
+  result: "The exact first row forces d1=0 and leaves legal nondivisible p1/q1 specializations below the claimed weights for every odd s>=5. Common-power support controls also have no finite nonzero P-face root, while failing only the inhomogeneous Keller constant row."
+  boundary: "This is a reviewed source-row obstruction, not a legal Keller falsifier. Remaining inhomogeneous rows, beta degree drops, direct residual, prefixes, and the complete q=3 source bridge remain open."
+  files:
+  - research/r30-general-polar-rules/80-q3-source-leading-face-obstruction.md
+  - research/r30-general-polar-rules/check_q3_source_leading_face_obstruction.py
+  - research/r30-general-polar-rules/83-q3-source-leading-face-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_source_leading_face_obstruction.py
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A
@@ -1631,6 +1671,7 @@ nodes:
   - R27_Q3_SMALLEST_POLAR_BUDGET
   - R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION
   - R27_Q3_FULL_FIVE_ONE_EXCLUSION
+  - R30_Q3_OPPOSITE_FACE_KELLER_COUPLING
   statement: Determine whether any literal RNS source carrying a surviving q=3 residual multiplicity profile can satisfy the Keller-component submersion condition (P_x,P_y)=C[x,y]. In the complete smallest r=2 ell=0 cell it is enough next to analyze the repeated-root strata Disc(A0)=0 of the opposite degree-six face. If a critical-point-free witness survives, send it to the R28 generic-time and vertical-polar filters.
   success_condition: Prove every q=3 ell=0,1 source has an affine critical point, or reduce all survivors to a finite explicit singular-face list that is eliminated by a P-only global invariant.
   falsification_condition: Construct an exact critical-point-free q=3 leaking source satisfying the literal RNS hypotheses.

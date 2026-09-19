@@ -18,12 +18,13 @@ these are immutable audit anchors, not moving head pins.
 | 27/30/24, first-band, [6], [5,1] | Local normalized reviews/repairs exist. They do not construct the source-to-packet hypotheses. Do not repeat the repaired sixfold checker work. |
 | Prefix obstruction and enlarged q3 family | Diagonal scaling cannot remove a nonconstant prefix. Notes 58/59 reconstruct an enlarged family; 60/61 prove local primary order 27 at their exact family scope. |
 | Fixed-cell synthesis 56/57 | All eleven degree-six partitions are reconciled conditionally. Squarefree and [2,1,1,1,1] applications still need their source/geometry hypotheses; no new enumeration campaign. |
-| Primitive controls 70/71, 74/77 | Orders 27,71,135,64,115 and 9,41,11; one symbolic order-9 cell. These are controls, not the general theorem. A new author proof candidate is queued below. |
-| Nonprimitive control 64/66 | The original one-chart claim is refuted: order 32 rather than 34. The new packet explains the missing branch orbit and proposes an all-component repair; review is pending. |
+| Primitive controls 70/71, 74/77 | Orders 27,71,135,64,115 and 9,41,11; one symbolic order-9 cell. The canonical all-primitive kernel theorem is now independently reviewed in note 82, but source/Keller applicability remains open. |
+| Nonprimitive control 64/66 | The original one-chart claim is refuted: order 32 rather than 34. Note 82 independently reviews the explicit all-component repair; the one-chart result is not restored. |
 | U1/U2 68/69 | Aggregate delta, complete branch-labelled valuations and conditional RH identities are reviewed interfaces. They are not themselves a new native restriction. |
-| Native compatibility 62/64 and 76/78 | Fixed [2,2,2] leakage obstruction and [3,3] linked local norms; positive-dimensional survivors and source/stratum gaps remain. |
+| Native compatibility 62/64 and 76/78 | Fixed [2,2,2] residual-class obstruction and [3,3] linked local norms; positive-dimensional survivors and source/stratum gaps remain. |
 | Conditional face 74/76 | Uses the full Keller equation under explicit leading-weight inequalities and a finite nonzero face root. Rectangles alone do not supply those premises. |
 | Cofactor corrigendum 73/75 | The note-44 position spelling has been audited. Use the actual (u-a)^2-S*(u-a)+Pi source; do not launch the same repair again. |
+| Opposite-face coupling 79/81 | Full literal J(P,Q)=1 gives A0^m=kappa H0^2; odd mate scale excludes [3,3] and [3,2,1] at nonzero corners. Mate parity, degree drops, lower rows and source applicability remain open. |
 
 The q3 (u,v;r)=(2,3;2) family has u+v=5, below the recorded minimal-
 counterexample range under its exact reduction hypotheses. It is a laboratory.
@@ -55,7 +56,8 @@ Keep these query/live-set anchors in scope:
 `R30_FIBER_LABELED_VALUATION_LEMMA`, `R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME`,
 `R30_PRIMARY_INFINITY_FORMULA`, `R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE`,
 `R30_PRIMITIVE_RETAINED_PREFIX_EXTENSION`, `R30_Q3_LEADING_FACE_COUPLING`,
-`R30_Q3_TRIPLE33_LINKED_LOCAL_NORM`, `R27_TRACE_RESIDUE_BRIDGE`,
+`R30_Q3_TRIPLE33_LINKED_LOCAL_NORM`, `R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM`,
+`R30_Q3_OPPOSITE_FACE_KELLER_COUPLING`, `R27_TRACE_RESIDUE_BRIDGE`,
 `R30_HERMITE_ABSORPTION_GAP`.
 
 For the present continuation read the relevant sections of:
@@ -68,9 +70,9 @@ New candidate deductions are subordinate to this plan; they are not a second
 dashboard or automatically accepted theorems. Existing graph statuses remain
 unchanged until normal evidence integration.
 
-## Immediate priority — independently audit the actual general proof
+## Immediate priority — transport the reviewed canonical mechanism to actual sources
 
-The new primary packet supplies a written proof candidate, not more samples,
+The new primary packet supplied a written proof candidate, not more samples,
 for P=H^r+lambda*x+Delta, H=y^k(x^a*y^b-1), primitive (a,b), and Delta in the
 EXACT canonical kernel of notes 64/70. Its claimed result is
 
@@ -78,8 +80,8 @@ EXACT canonical kernel of notes 64/70. Its claimed result is
     leading coefficient = C0*lambda^(a*(r-1)),
     C0=(-1)^(M-1)*M^M*(kr)^(a-1)*(b/a)^(a*(r-1)).
 
-Assign one fresh Luna reviewer to the written proof and a second, independent
-norm/valuation derivation where useful. Required checks:
+Fresh Luna review 82 independently passes the written proof at its exact
+canonical scope. Required integration checks were:
 
 1. signed-weight decomposition and the exact jet-kernel divisibility condition;
 2. no perturbation below the seed Newton edge, including corner preservation;
@@ -95,12 +97,10 @@ identities. Run it as a regression, not as the proof:
 
     python3 research/r30-general-polar-rules/check_primitive_primary_mechanism.py --suite all
 
-The handoff receipt records a local PASS but NO repository-wide gate and NO
-independent Luna review. Replay/gate/register the exact new claims normally.
-If the proof passes, attach its precise scope to the canonical candidate node;
-do not promote translated prefixes, arbitrary RNS inclusion or JC2 with it.
-If it fails, return the first invalid implication and preserve valid sublemmas.
-Do not spend the next wave merely adding a ninth matching sample.
+The full checker suite and exact review are now frozen in the graph. Do not
+promote translated prefixes, arbitrary RNS inclusion or JC2 with this theorem.
+The next high-value work is the source/Keller bridge, actual opposite-chart
+capacity, and the mixed-polar native-Q image—not a ninth matching sample.
 
 ## Mathematical allocation and next independent tasks
 
@@ -118,7 +118,7 @@ The proof candidate's inner coordinate is v=H, not a truncated approximation.
 Its key local mechanism is B_v=0 implies g=-t^(E+1)*B_t/a; moving-prefix
 terms multiply B_v and disappear only after that equation is imposed.
 Prove the corresponding normal form at ALL required source clusters, with
-linked native coefficients and nonzero leakage, instead of wishing h(T) away.
+linked native coefficients and nonzero residual scalar, instead of wishing h(T) away.
 The translated family is a different affine coefficient slice from the
 canonical kernel. Preserve that distinction. Either construct a legal global
 operation or prove a local prefix-retaining theorem with the exact polar

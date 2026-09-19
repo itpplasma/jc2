@@ -1524,3 +1524,44 @@ after the packet-local quotient `B(0)=B(1)=0`. Generic branches contribute
 the normalization and records positive-dimensional packet-local survivors. No
 generic-rank obstruction or global resultant conclusion is valid; the actual
 source/Keller quotient, zero/collision strata, and U4 closure remain open.
+
+## R30 canonical primitive primary mechanism — 19 September 2026
+
+The written canonical-kernel proof (author note
+`primitive-primary-mechanism-author-proof-20260919.md`) and fresh Luna review
+82 now establish the stated P-only mechanism under its exact hypotheses:
+complete retained jet kernel, primitive `gcd(a,b)=1`, and nonzero leakage.
+Weight-group moment conditions become divisibility by `(Z-1)^s`, all polar
+clusters are exhausted by the finite Weierstrass factor, moving-center terms
+cancel on the actual polar, and cover/resultant scaling gives
+`I_primary=M*(D-k-1)-b` with the displayed nonzero coefficient. The stronger
+all-component jet condition is the valid nonprimitive repair; the original
+one-chart `(2,2,2,2)` claim remains refuted by order 32 versus 34.
+
+This is an independently reviewed canonical P-only theorem, not an arbitrary
+RNS/Keller source adapter. Membership in the complete kernel, translated or
+nonconstant-prefix transport, opposite-face capacity, and JC2 remain open.
+
+## R30 q=3 opposite-face full Keller coupling — 19 September 2026
+
+For literal `[0,4]x[0,6]` and `[0,2m]x[0,3m]` supports with both northeast
+corners nonzero, note 79 and fresh Luna review 81 derive from `J(P,Q)=1` the
+exact first opposite-chart row
+`m*A0'*H0-2*A0*H0'=0`, hence `A0^m=kappa*H0^2`. Odd mate scale forces every
+opposite-face root multiplicity even and excludes `[3,3]` and `[3,2,1]`; even
+scale forces `H0=beta*A0^(m/2)`. Lower x-bands and collisions are handled in
+the review, while beta-zero degree drop, mate parity, lower Keller rows and
+source applicability remain open. This is a conditional leading-face
+coupling, not a full q=3 closure.
+
+## R30 q=3 source-leading-face obstruction — 19 September 2026
+
+Note 80 and fresh Luna review 83 audit the first coupled native y-row in the
+literal q=3 rectangles. With the centered shared edge `b=x^2`, the exact row
+forces `d1=0` but leaves legal lower-band choices whose toric weights lie below
+the proposed leading faces for every odd `s>=5`. Two common-power controls also
+show that support and homogeneous Jacobian rows do not force a finite nonzero
+face root; both fail only the inhomogeneous constant `J=1` row. This is a
+reviewed obstruction to a shortcut, not a Keller falsifier. The remaining
+inhomogeneous rows and the full source/Keller bridge must still supply the
+leading-face premises.
