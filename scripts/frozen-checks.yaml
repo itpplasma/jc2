@@ -1198,6 +1198,19 @@ R30_Q3_C0_DOUBLE_P7_FILTER:
   provenance: gate-run
   result: PASS
   seconds: 40.56
+R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_four_two_linear_b_degree_drop.py
+  cwd: .
+  date: '2026-09-19'
+  files:
+    research/r30-general-polar-rules/52-q3-four-two-linear-b-degree-drop.md: 4ce6dfe9bcd6a032a2814a055cdc963550c122630c61686b67c95e95874d8ffa
+    research/r30-general-polar-rules/53-q3-four-two-linear-b-degree-drop-luna-review.md: 99c3b04383ff7d9e2009c794f7cf4bc614d533252a6852ad2cacde04288c3bfe
+    research/r30-general-polar-rules/check_four_two_linear_b_degree_drop.py: b5c45c42330aabdd090dc1eaca0330bb366ff2fbc1b2d88abb380bf26b675d15
+  provenance: gate-run
+  result: PASS
+  seconds: 0.0
 R30_Q3_SIMPLE_AT_DOUBLE_R10:
   cap_seconds: 300
   command:
@@ -1228,19 +1241,6 @@ R30_Q3_SPLIT_SIMPLE_CLOSURE:
   provenance: gate-run
   result: PASS
   seconds: 35.38
-R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_four_two_linear_b_degree_drop.py
-  cwd: .
-  date: '2026-09-19'
-  files:
-    research/r30-general-polar-rules/52-q3-four-two-linear-b-degree-drop.md: 4ce6dfe9bcd6a032a2814a055cdc963550c122630c61686b67c95e95874d8ffa
-    research/r30-general-polar-rules/53-q3-four-two-linear-b-degree-drop-luna-review.md: 99c3b04383ff7d9e2009c794f7cf4bc614d533252a6852ad2cacde04288c3bfe
-    research/r30-general-polar-rules/check_four_two_linear_b_degree_drop.py: b5c45c42330aabdd090dc1eaca0330bb366ff2fbc1b2d88abb380bf26b675d15
-  provenance: gate-run
-  result: PASS
-  seconds: 0.0
 R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER:
   cap_seconds: 120
   command:
@@ -1267,11 +1267,11 @@ R30_Q3_TWO_TWO_ONE_ONE_ASYMMETRIC_G567:
   files:
     research/r30-general-polar-rules/38-q3-two-two-one-one-asymmetric-g567-filter.md: e37eaa7b1a13a83fd1f91e6f0f40ace8331b9104ef6e05f6d3ca4e7306acb3ef
     research/r30-general-polar-rules/39-q3-two-two-one-one-asymmetric-g567-luna-review.md: d36be7dab0011767120e295b3e6960e0c07f9172df1b2fc520cbb9bcb8352355
-    research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py: 9cff33c7ad943dfce0a90a8f58aa99d31385c02df43ac00d527d3c878b7395ec
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 916dd2e203517365a7ff9c35cfa1dbcbf4bf4ab834a38c47fa80c3ac56464c56
+    research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py: b330fd6201d36cc83daf9ee11f75172c696094ceee90cdb3575241e9fe197d7b
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
   provenance: gate-run
   result: PASS
-  seconds: 32.99
+  seconds: 61.67
 R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET:
   cap_seconds: 300
   command:
@@ -1296,10 +1296,10 @@ R30_Q3_TWO_TWO_ONE_ONE_G56_RANKDROP:
   files:
     research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop-luna-review.md: d2786e5bd9af1a19be5c77b991299fce009ff223279d82fd62e42db38aa3c863
     research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop.md: 92a962b61890b548f6db26dc5cc3c52bcfcb3b3b033c34b28105883b7ad3e3fa
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py: 27dd4e4a8b75282db7a77f3ae0b49c78f98de604d19eb1b54ad8f689109a2210
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py: 7f3e3448ecddbe4921af5c7f4d8256ae5be22c1e34f432ba0abe118ce531b329
   provenance: gate-run
   result: PASS
-  seconds: 2.37
+  seconds: 1.07
 R30_Q3_TWO_TWO_ONE_ONE_G5_GENERIC_SATURATION:
   cap_seconds: 120
   command:
@@ -1312,11 +1312,11 @@ R30_Q3_TWO_TWO_ONE_ONE_G5_GENERIC_SATURATION:
   files:
     research/r30-general-polar-rules/25-q3-two-two-one-one-g5-generic-saturation.md: c463d83912f63c09fe166b83c0d827767c18db9ecaa1004386d836db7e501405
     research/r30-general-polar-rules/26-q3-two-two-one-one-g5-generic-saturation-luna-review.md: 9bafaa2fd81c2f5b90bf7f8bb6161d41a16fc5251eb64815e5100493ad9f8f24
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py: ea90814439925e0413d1f61b374ef5521531c0aedc6193d9aefb2e887e4a53f0
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 916dd2e203517365a7ff9c35cfa1dbcbf4bf4ab834a38c47fa80c3ac56464c56
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py: 2478d56c33acd47eb361810b2d195aa737cfbf722549ec0c3de9de97a027a86a
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
   provenance: gate-run
   result: PASS
-  seconds: 17.37
+  seconds: 16.07
 R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION:
   cap_seconds: 300
   command:
@@ -1327,10 +1327,10 @@ R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION:
   files:
     research/r30-general-polar-rules/24-q3-two-two-one-one-g5-interpolation.md: d83473e674e5aa4919a9a52a3025e87160dfc5d056cd5e1a7640e0f87694f491
     research/r30-general-polar-rules/25-q3-two-two-one-one-g5-interpolation-luna-review.md: a1aaa85bc8d5f613ba4d90b3bd3bf44994ae420b8be7476caf1d0945547d1ee7
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 916dd2e203517365a7ff9c35cfa1dbcbf4bf4ab834a38c47fa80c3ac56464c56
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
   provenance: gate-run
   result: PASS
-  seconds: 3.03
+  seconds: 1.06
 R30_Q3_TWO_TWO_ONE_ONE_G5_LEGAL_SURVIVOR_CONTROL:
   cap_seconds: 300
   command:
@@ -1357,11 +1357,11 @@ R30_Q3_TWO_TWO_ONE_ONE_G5_PROJECTION:
   files:
     research/r30-general-polar-rules/32-q3-two-two-one-one-g5-projection.md: ea69675484987212f84b5b27272bce8534738a02824faaf2eb5df34e5b1bf36d
     research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md: da9f7d256c0e903f6e5d77a835da7ea6156b0a16dd09b698eeb51adbfc17f756
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 916dd2e203517365a7ff9c35cfa1dbcbf4bf4ab834a38c47fa80c3ac56464c56
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py: 4a4c33e86e779441a31142ea3ae3f009edc254f92187799642e411b84b401856
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py: 1df73e0fa3ee6e48ac6494f81a0edf46a1505b7ff68d92c7b86e9b2a2c8470fc
   provenance: gate-run
   result: PASS
-  seconds: 2.78
+  seconds: 1.52
 R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT:
   cap_seconds: 180
   command:
@@ -1374,11 +1374,11 @@ R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT:
   files:
     research/r30-general-polar-rules/36-q3-two-two-one-one-g7-fingerprint.md: 9226d91d001d1b6bbe0edffd010329c08dcf2ea8e80e77386a783727ace168bd
     research/r30-general-polar-rules/37-q3-two-two-one-one-g7-fingerprint-luna-review.md: 4e8b7e5aaf9f22985ec6272a8215115909423f33b8ef0d91ed5db1e926bb6fcf
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 916dd2e203517365a7ff9c35cfa1dbcbf4bf4ab834a38c47fa80c3ac56464c56
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py: 37b4cb6668b7f96e0e4861e3051187c6278da9b9986a7aac4c99550baa31ec28
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py: 2181938c2dccb6ffdd2f876a71d3511c595bd712f220ba830c6a35e67b85dfd0
   provenance: gate-run
   result: PASS
-  seconds: 2.66
+  seconds: 1.4
 R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE:
   cap_seconds: 120
   command:
@@ -1416,10 +1416,10 @@ R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
   files:
     research/r30-general-polar-rules/28-q3-two-two-one-one-rankdrop-delta-closure.md: 2ccb3e032b8c0af7c8126cad826879400e4d37e406bba76bad37365a3c772c9f
     research/r30-general-polar-rules/29-q3-two-two-one-one-rankdrop-delta-luna-review.md: 82ee2c4cfc60afc585631fca68774b8eb8d4b22778a255ed319608915b1320c6
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py: 27dd4e4a8b75282db7a77f3ae0b49c78f98de604d19eb1b54ad8f689109a2210
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py: 7f3e3448ecddbe4921af5c7f4d8256ae5be22c1e34f432ba0abe118ce531b329
   provenance: gate-run
   result: PASS
-  seconds: 2.32
+  seconds: 1.07
 R30_Q3_TWO_TWO_TWO_G5_STRATA:
   cap_seconds: 300
   command:
@@ -1486,10 +1486,12 @@ R30_Q3_TWO_TWO_TWO_TWO_ZERO_GENERIC_G56:
   files:
     research/r30-general-polar-rules/19-q3-two-two-two-two-zero-generic-g56.md: 424e85ec6ed368478e6026663c64aa4e6bff96772a70fca6b0ec3ce3ab1e1072
     research/r30-general-polar-rules/20-q3-two-two-two-two-zero-generic-g56-luna-review.md: 4727d56ba4519e948f057bdc1268f577598923910898ee9521337affa41c4869
-    research/r30-general-polar-rules/check_q3_two-two-two_two_zero_g56_generic.py: b3e81b5f7199919cd3af8081414bc5fb83dc0b3c614056a2393b9c3a61457d92
+    research/r30-general-polar-rules/check_q3_two-two-two_two_zero_g56_generic.py: a5d09de9967e2efb0c19a6fc9c2fdb7492e5860318b22584602114a641a475b5
+    research/r30-general-polar-rules/review-20260919-sonnet-generic-g56.md: 244ba5f59b38010c8654c18de98145f493b7ff1f0c3c40635a03bd6c64686ed3
+    research/r30-general-polar-rules/review_20260919_sonnet_generic_g56.py: a7a58c0d86736cfc597c02fe59315f01df47c47582a86b42a8ae79a93afe9220
   provenance: gate-run
   result: PASS
-  seconds: 2.83
+  seconds: 6.14
 R30_Q3_TWO_TWO_TWO_TWO_ZERO_MIDPOINT_G56:
   cap_seconds: 300
   command:

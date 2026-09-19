@@ -1338,3 +1338,15 @@ passport-to-maximal-span/direct-row/constant-prefix bridge remains OPEN, as do
 the source-collision, vanishing-residual, and unrestricted JC2 routes. The
 next q=3 action is a source-faithful proof of the missing prefix/row facts or
 an exact critical-free passport witness with a nonconstant prefix.
+
+**SageMath 10.9 checker repair — 19 September 2026.** SageMath 10.9 removed
+the `sage -python` passthrough that eight checkers used to feed their worker
+source on stdin. Every one of them reported BLOCKED on this machine while
+their frozen entries still showed a stale PASS, because a digest match makes
+the gate skip the run. The repair writes the unchanged worker source to a
+temporary file and invokes `sage <file>`, which runs it under Sage's own
+Python exactly as the removed flag did. No worker source and no mathematical
+assertion changed. All eight were replayed and re-frozen from a real run. The
+cross-model review of the generic two-zero `g5`/`g6` chart pinned the old
+checker digest; its pin was updated and both digests are recorded in the
+review note.

@@ -104,11 +104,27 @@ print('nonclaims: no asymmetric saturation, no generic closure, no JC2 conclusio
 '''
 
 
+
+# SageMath 10.9 removed the `-python` passthrough that this checker used to
+# feed its worker on stdin (repaired 19 September 2026). The worker source is
+# unchanged; only the invocation is. `sage <file>` runs the file under Sage's
+# own Python, which is what `sage -python -` did.
+SAGE_CMD = 'sage'
+
+
+def _sage_worker_file(source: str) -> str:
+    """Write the worker to a temporary .py file and return its path."""
+    import tempfile
+    handle = tempfile.NamedTemporaryFile(
+        mode='w', suffix='.py', prefix='sage_worker_', delete=False)
+    handle.write(source)
+    handle.close()
+    return handle.name
+
 def main() -> int:
     try:
         completed = subprocess.run(
-            ['sage', '-python', '-'],
-            input=module.SAGE_WORKER + EXTRA,
+            [SAGE_CMD, _sage_worker_file(module.SAGE_WORKER + EXTRA)],
             text=True,
             capture_output=True,
             timeout=120,

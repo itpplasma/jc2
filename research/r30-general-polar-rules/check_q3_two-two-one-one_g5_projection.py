@@ -271,12 +271,28 @@ print('nonclaims: no generic g6 computation, no full survivor classification, no
 '''
 
 
+
+# SageMath 10.9 removed the `-python` passthrough that this checker used to
+# feed its worker on stdin (repaired 19 September 2026). The worker source is
+# unchanged; only the invocation is. `sage <file>` runs the file under Sage's
+# own Python, which is what `sage -python -` did.
+SAGE_CMD = 'sage'
+
+
+def _sage_worker_file(source: str) -> str:
+    """Write the worker to a temporary .py file and return its path."""
+    import tempfile
+    handle = tempfile.NamedTemporaryFile(
+        mode='w', suffix='.py', prefix='sage_worker_', delete=False)
+    handle.write(source)
+    handle.close()
+    return handle.name
+
 def main() -> int:
     worker = module.SAGE_WORKER + EXTRA
     try:
         completed = subprocess.run(
-            ['sage', '-python', '-'], input=worker,
-            text=True, capture_output=True, timeout=100,
+            [SAGE_CMD, _sage_worker_file(worker)], text=True, capture_output=True, timeout=100,
         )
     except FileNotFoundError:
         print('BLOCKED: SageMath is required for the exact projection replay.',

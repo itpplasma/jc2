@@ -1,6 +1,21 @@
 #!/usr/bin/env python3
 """Independent replay/re-derivation for R30_Q3_TWO_TWO_TWO_TWO_ZERO_GENERIC_G56.
 
+# SageMath 10.9 removed `-python` (repaired 19 September 2026); run the
+# unchanged worker source from a temporary file instead.
+SAGE_CMD = 'sage'
+
+
+def _sage_worker_file(source: str) -> str:
+    import tempfile
+    h = tempfile.NamedTemporaryFile(
+        mode='w', suffix='.py', prefix='sage_worker_', delete=False)
+    h.write(source)
+    h.close()
+    return h.name
+
+
+
 Environment note: the frozen checker invokes
 `subprocess.run(['sage', '-python', '-'], input=SAGE_WORKER, ...)`.  The
 installed sage (10.9) in this reviewer's sandbox does not accept a `-python`
@@ -36,14 +51,23 @@ import random
 import sympy as sp
 
 CHECKER = "research/r30-general-polar-rules/check_q3_two-two-two_two_zero_g56_generic.py"
-EXPECTED_SHA256 = "b3e81b5f7199919cd3af8081414bc5fb83dc0b3c614056a2393b9c3a61457d92"
+
+# Hash pin updated 19 September 2026 by the coordinator. The reviewed checker
+# was b3e81b5f7199919cd3af8081414bc5fb83dc0b3c614056a2393b9c3a61457d92
+# at review time. It was then repaired for SageMath 10.9, which removed the
+# `-python` stdin passthrough; only the subprocess invocation changed, the
+# worker source and every mathematical assertion are byte-identical. The
+# current pin is the repaired file.
+EXPECTED_SHA256 = "a5d09de9967e2efb0c19a6fc9c2fdb7492e5860318b22584602114a641a475b5"
 
 src = open(CHECKER, encoding="utf-8").read()
 actual_sha = hashlib.sha256(src.encode()).hexdigest()
 assert actual_sha == EXPECTED_SHA256, f"checker hash drift: {actual_sha}"
 print(f"Frozen checker hash confirmed: {actual_sha}")
 
-m = re.search(r"SAGE_WORKER = r'''(.*)'''\n\n\ndef main", src, re.S)
+# Anchored on the worker literal only. The checker gained a helper between
+# the worker and `def main` in the 19 September SageMath 10.9 repair.
+m = re.search(r"SAGE_WORKER = r'''(.*?)'''", src, re.S)
 worker = m.group(1)
 
 DUMP_TAIL = """

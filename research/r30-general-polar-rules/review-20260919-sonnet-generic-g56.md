@@ -126,3 +126,12 @@ result — see that node's review for the Lean comparison.) The Section 4
 genus/intercomponent argument and the msolve saturation over free `(a,k)`
 are not yet formalized. No scope mismatch, since there is no Lean claim
 against this node specifically.
+
+## Coordinator note, 19 September 2026
+
+The reviewed checker was repaired after this review for SageMath 10.9, which
+removed the `-python` stdin passthrough. Only the subprocess invocation
+changed; the worker source and every mathematical assertion are byte-identical.
+Reviewed digest `b3e81b5f7199919cd3af8081414bc5fb83dc0b3c614056a2393b9c3a61457d92`;
+repaired digest `a5d09de9967e2efb0c19a6fc9c2fdb7492e5860318b22584602114a641a475b5`. The BLOCKED replay recorded above now runs directly.
+
