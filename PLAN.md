@@ -211,3 +211,34 @@ these author notes nor the reviewed Y2/Y4 controls promote a final JC2 node.
 
 **Current status:** no unrestricted JC2 proof or characteristic-zero
 polynomial Keller counterexample is currently certified.
+
+## Maximal-gap target-pencil continuation — author checkpoint
+
+In `research/r30-general-polar-rules/frontier-semigroup-gap-20260920/`,
+notes01--05 and README now give an explicit dependency chain. For primitive
+nonmonomial H, coprime r,s>1, and b-a=(rs-r-s)D, finite polynomial target
+cancellations force two maximally nodal rational fibres. The new note04
+adapts that actual pencil to a two-value morsification and derives
+1/r+1/s>1/2; only (2,2k+1), (3,4), (3,5), up to interchange, remain in
+THIS maximal-gap class. The source-line argument also forces
+b>=(r-1)(s-1)a. Note05 identifies the surviving A-series target pencil
+exactly as V^2-T_s(U) by legal target changes and supplies its source-line
+normalization. These are AUTHOR-PROOF CANDIDATES, not independently
+reviewed exclusions or a reduction of every Keller pair to this class.
+
+Fresh review should first audit note03's finite cancellation, all-fibre
+nonproper-component argument, infinity pole orders and complete critical
+budget; then note04's Milnor-tube, vanishing-cycle and Seifert adapters;
+then note05's polynomial normalization. Preserve the concurrent exact
+D*<r,s> target-spectrum theorem: once T has weight zero, a higher-degree
+search for a same-gap target multiplier cannot succeed. The next discovery
+is the actual global source extension of the A/E6/E8 pencils, or a route
+covering proper powers, nonmaximal gaps and nonintegral (b-a)/D. All
+original source/retained-boundary hypotheses remain mandatory.
+
+The supplemental `check_maximal_gap_pencil_algebra.py` passed 302 exact
+algebra checks locally; `replay-maximal-gap-algebra.md` records the actual
+command, Python/SymPy versions, checksum and published-blob comparison.
+It does not verify the geometric adapters or supply independent review,
+a full repository gate, or terminal JC2 closure. No existing evidence
+class or canonical proof-graph status is promoted by this addition.
