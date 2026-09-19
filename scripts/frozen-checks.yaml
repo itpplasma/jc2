@@ -2306,3 +2306,19 @@ R30_SOURCE_COHOMOLOGY_GLOBAL_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.84
+R30_SOURCE_COHOMOLOGY_SC3_FIELD_TRACE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/check_sc3_trace.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_FIELD_TRACES_WITH_TARGET_POLE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/08-sc3-field-trace-replay.md: 2215fba8c80818abe7554794ba55e066731781567dded7cedccd199def21343a
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/check_sc3_trace.py: cc733e13faddd9aef48f7e65508cb2e3c6d4c715fede80fcce0b9ddd62dd831e
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/sc3-trace-replay.json: 94874a64530b13dbc1e08eca2da1d88a2a8d4e3b6f665fa9d31a799e50be8aa2
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/144-sc3-field-trace-review/144-sc3-field-trace-review.md: 94810a31f2162eda7249a7e31c73812a8a638b49cff377c8f71e208f3d2143d7
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md: 7ac16acacb2a98831010cf538235114917b8ce691ceb99368d1e7ce7d8946415
+  provenance: gate-run
+  result: PASS
+  seconds: 17.7

@@ -4712,6 +4712,22 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-sc3-quadratic-net-replay/sc3-quadratic-net-replay.json
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-sc3-quadratic-net-replay/check_sc3_quadratic_net.py
 
+- id: R30_SOURCE_COHOMOLOGY_SC3_FIELD_TRACE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/144-sc3-field-trace-review/144-sc3-field-trace-review.md
+  lane: R27-C
+  depends_on: [R30_SOURCE_COHOMOLOGY_GLOBAL_CONTROL]
+  statement: Compute the actual field traces of the three supplied regular Kulikov source sections for the displayed quadratic-net map and retain their target pole divisor.
+  result: "On the dense centered slope chart, the degree-three target quotient has a monic cubic whose discriminant is -243*Delta/(4U+2V-1)^4. Exact multiplication and an independent Sage reconstruction give Tr(b1)=18U(U+2V-1)/Delta, Tr(b2)=9(U^2+6UV-U+2V^2-V)/Delta, and Tr(b3)=18V(U+2V-1)/Delta. Delta is absolutely irreducible and squarefree; every numerator is coprime to Delta; four rational specializations agree."
+  boundary: "This is a single displayed quadratic-net/Kulikov instance. The omitted a=0 line is the t=infinity sheet over 4U+2V-1=0 and needs a second chart for fiberwise claims. Nonzero field traces and target poles do not yet prove nonzero target-complement de Rham classes; the residue/normalization adapter remains OPEN. No source-uniform transfer or JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/08-sc3-field-trace-replay.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/check_sc3_trace.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/sc3-trace-replay.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/144-sc3-field-trace-review/144-sc3-field-trace-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/check_sc3_trace.py
+
 - id: R30_Q3_MINIMAL_SOURCE_H1_H2_MATCHED
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/141-q3-minimal-source-bridge-review/141-q3-minimal-source-bridge-review.md

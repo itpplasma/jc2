@@ -2043,3 +2043,15 @@ independent replay confirms the weight cutoff and all 33 dual pairings. This
 is an exact local obstruction after the first moment vanishes, but it is not
 yet a dual for the complete native pencil `C_P`; the source-to-chart and
 local-to-native adapters are separate open implications.
+
+The SC-3 trace replay in note 143 and review 144 now computes the actual field
+traces of the three supplied Kulikov sections for the displayed quadratic net.
+On the dense centered slope chart, all three traces are nonzero rational
+functions with the common irreducible squarefree denominator `Delta`, which is
+also the cubic discriminant numerator. The omitted `a=0` line is the
+`t=infinity` sheet over `4U+2V-1=0`, so generic field data are complete while
+that special fiber still needs a second chart. The exact field-trace task is
+therefore closed at this instance scope. A genuine target-complement de Rham
+nonvanishing statement still needs the residue/normalization adapter; the
+calculation is not source-uniform and does not affect the unrestricted JC2
+status.
