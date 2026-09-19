@@ -1160,12 +1160,20 @@ and `(23,1289,(6,14,16,3))`, with only the legal interpolation/Hensel factors
 `b`, `P`, `1-S+P`, and `S-1` inverted. This is a raw next-contact row for the
 asymmetric system forced by note 34; no joint saturation or closure is claimed.
 
-**Strategic pivot.** The next generic calculation must first be justified by
-fiber geometry. Note 31 proposes retaining each polar branch's resonant
-critical value K and converting contact into delta on each actual compactified
-fiber. The first q=3 candidate is K0!=K1 and I0,I1>=7, which would make both
-g6 equations necessary before CAS. A stronger 9..15 contact range remains a
-separate author-synthesis candidate requiring component-degree review.
+**Distinct-value generic asymmetric filter — independently reviewed by Luna
+Max.** Note 38 uses both `g5` and `g6` equations and one designated `g7`
+equation, with the full legal divisor retained. Exact characteristic-zero
+`msolve` returns `[-1]` for both choices of the branch supplying `g7`.
+Consequently the fixed generic `S!=1`, `K0!=K1` chart is excluded at the
+stated packet-13 scope. The `K0=K1` generic fiber remains the live dependency;
+this result does not close the entire `[2,2,1,1]` profile.
+
+**Remaining generic target.** The distinct-value branch is now filtered by
+the reviewed asymmetric `g5/g6/g7` certificates. Continue to retain each
+polar branch's resonant critical value `K` and apply the fiber-labelled
+conversion separately on the `K0=K1` compactified fiber. The stronger
+`9..15` range remains a separate author-synthesis candidate and is not needed
+for the closed distinct-value chart.
 
 **Uniform target.** Combine a fiber-labelled polar/delta budget with the
 actual joint native coefficient-to-Hermite-jet image and the toric/projective

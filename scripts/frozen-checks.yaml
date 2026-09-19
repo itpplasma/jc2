@@ -796,6 +796,19 @@ R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT:
   provenance: gate-run
   result: PASS
   seconds: 1.0
+R30_Q3_TWO_TWO_ONE_ONE_ASYMMETRIC_G567:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py
+  cwd: .
+  expect: PASS R30 q3 \[2,2,1,1\] asymmetric g5/g6/g7 filter
+  files:
+    research/r30-general-polar-rules/38-q3-two-two-one-one-asymmetric-g567-filter.md: e37eaa7b1a13a83fd1f91e6f0f40ace8331b9104ef6e05f6d3ca4e7306acb3ef
+    research/r30-general-polar-rules/39-q3-two-two-one-one-asymmetric-g567-luna-review.md: d36be7dab0011767120e295b3e6960e0c07f9172df1b2fc520cbb9bcb8352355
+    research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py: 9cff33c7ad943dfce0a90a8f58aa99d31385c02df43ac00d527d3c878b7395ec
+  provenance: gate-run
+  result: PASS
+  seconds: 30.0
 R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
   cap_seconds: 120
   command:
