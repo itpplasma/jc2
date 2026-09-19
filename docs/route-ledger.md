@@ -1035,6 +1035,17 @@ clearing, the total-degree fingerprints, and the stated nonclosure. This
 remains an exact finite necessary filter only; the retained contact ideal and
 later contacts are open.
 
+**R29 `[3,2,1]` simple-zero H5=0 g11 filter — author checkpoint, 19 September 2026.**
+The literal H5=0 branch extends through `g11`. The cleared `P11` is quartic
+in `C2` with retained leading factor
+`-43008*h^20*m^2*q^10*(b*h*q+2*h*m-6*m*q)`. Dividing by the legal quadratic
+`P6` gives a necessary norm `S611`; after removing `h^10*q^6*m^4`, its
+primitive residual has degree/term count `(133,6424)` and is coprime to
+`J5`. On `m=b*h`, the retained `b^2*h^28` factor gives a shared quotient
+`(103,1339)`, also coprime to the shared `J5` quotient. This is a finite
+necessary filter only; no saturation, local cap, or closure is claimed, and
+independent Luna review is pending.
+
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are
 the required nonresonant Hensel contacts and `Lambda` is the product of the

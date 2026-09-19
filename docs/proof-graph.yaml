@@ -3143,6 +3143,18 @@ nodes:
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_h5_g10_filter.py
   - research/r29-local-repeated-root-polar/33-triple-two-one-simple-zero-h5-g10-luna-review.md
 
+- id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G11_FILTER
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G10_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Record the exact H5=0 g11 remainder-norm filter in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
+  result: "The literal g11 numerator P11 has C2 degree 4 and leading coefficient -43008*h^20*m^2*q^10*(b*h*q+2*h*m-6*m*q), retained without division. Dividing P11 by the legal quadratic P6 gives a necessary norm S611; after removing h^10*q^6*m^4 its primitive residual has degree 133 and 6424 terms and is coprime to J5. On m=b*h, the retained b^2*h^28 factor gives a shared quotient of degree 103 and 1339 terms, coprime to the shared J5 quotient. This is a finite necessary filter only; no saturation, local cap, or closure is claimed."
+  boundary: This is an exact-computation-scoped H5=0 g11 filter, not a [3,2,1] closure. It remains restricted to the fixed packet-13 q=3, ell=0, r=2 cell and retains h*q*(h+q)*m*lambda!=0; it does not address the generic H5!=0 branch, later contacts, other partitions, passports, source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/34-triple-two-one-simple-zero-h5-g11-filter.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_h5_g11_filter.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
