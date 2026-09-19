@@ -27,7 +27,7 @@ of the task; a ready child does not close its universal parent.
 | Retained localization131 | SG01 passed: exact retained symbolic intersection/reflexive powers and smooth-local J_k=(c^k). Actual prime labels, singular non-Cartier and valuation-category adapters remain inputs. |
 | Node normal form133 | SG02 passed at its retained-ideal scope: local germs are (s^e,t) or (s,t^e), including e=1 labels. They are compatible, not exclusions. Cubic cusp control has source G_m x A1, not A2. |
 | SG04 finite-cycle/stabilizer; review 134 | Luna review 134 passes the imported Chau/Arzhantsev/Blanc--Stampfli scopes, the normalization graph formula, finite-cycle necessity and finite stabilizer. A cycle remains a target-curve constraint, not a source gluing contradiction. |
-| Y2 retained/missing endpoint; review 154 | Conditional pass only: a finite-cycle multibranch point (p), together with an independently supplied missing divisor (E\subset Y\setminus X) dominant over a target component through (p), yields (q\in E\cap C_{\rm ret}\setminus X) by the retained-sheet inclusion. The finite-cycle result alone does not supply (E); a boundary-image lemma is the first gap. No smoothness, transversality, ramification or contradiction follows. |
+| Y2 retained/missing endpoint; review 154 + boundary-image follow-up | Pass with scope: if D_i is a component of the actual nonproper-value locus, closed-image reasoning supplies a missing prime E\subset Y\setminus X dominant over D_i; finite dominance and the reviewed retained-sheet inclusion then give q\in E\cap C_{\rm ret}\setminus X over the finite multibranch point p. No smoothness, transversality, ramification, retained-curve finiteness or source contradiction follows. |
 | SG05 source-group filling; review 135 | Luna review 135 passes the classical subgroup/filling lemma, source-labelled retained-word adapter and finite-quotient certificate at their stated scopes. A source-faithful global presentation and an unavoidable surviving quotient remain OPEN. |
 | SG06 projection/discriminant; review 136 | Luna review 136 passes the actual discriminant degree R>=N+1 via TWO generic rational components, the Y_a max boundary degree>=N+1>=5 and same-value tangency compression. Different-value transport independence remains OPEN. |
 | SG07 stronger global control; reviews 137, 144, 146, 148, 150 | Luna review 137 passes, after a sentence-level repair, the Kulikov attribution, full-boundary b2=3 calculation, explicit regular weighted two-form classes, residue/Bezout independence, etale coefficient identity and source de Rham quotient. The exact SC-3 field-trace replay 143--144 shows all three supplied sections have nonzero traces with genuine simple poles on the same irreducible squarefree target discriminant. The residue audit 145--146 proves the pulled-back residues are non-exact on the normalized affine discriminant, and the tube-period audit 147--148 proves nonzero target-complement classes for this displayed instance. The SC-4 transfer screen 149--150 rules out two tempting local/complement adapters but leaves source-uniform transfer OPEN; this is a negative control, not a JC2 obstruction. |
@@ -73,10 +73,12 @@ do not duplicate an unchanged reviewed task.
    further Astra budget on the already repaired valuation adapter; keep the
    Keller-specific trace-regularity premise and native `I_P=(1) => nu(P)=1`
    question separate, and continue the universal global gluing lane.
-8. Treat Y2/review154 as conditional: do not infer a missing divisor from the
-   finite-cycle result alone. The active endpoint lane must either prove the
-   boundary-image adapter or characterize its surviving failure class before
-   using (q\in E\cap C_{\rm ret}\setminus X).
+8. Treat Y2/review154 plus its boundary-image follow-up as scoped: the
+   adapter is valid only for a component of the actual nonproper-value locus
+   in the finite-normalizer/open-embedding setup. The active endpoint lane
+   must now derive a source-polynomial/constant-Jacobian contradiction from
+   q\in E\cap C_{\rm ret}\setminus X, or characterize the surviving endpoint
+   class. No smoothness, ramification or retained-curve finiteness is implied.
 
 ## A. Main discovery object: a globally realized survivor
 
@@ -169,11 +171,12 @@ coverage where that alternative is used; and polynomial realization/class
 coverage of surviving normalizers. These are alternative endgames, not extra
 requirements that every proof must solve separately.
 
-The Y2 endpoint is not an additional green bridge: review 154 passes only the
-conditional implication after a missing boundary divisor dominant over the
-selected target component is supplied. Proving that boundary-image adapter,
-or identifying its exact survivor class, remains part of the universal
-same-source problem.
+The Y2 endpoint is not an additional green bridge: review 154 and its
+follow-up pass the boundary-image adapter only when the selected component is
+an actual nonproper-value component of the finite-normalizer map. The first
+remaining gap is the endpoint-to-contradiction implication from
+q in E intersect C_ret outside X; no smoothness, ramification or
+retained-curve finiteness is supplied.
 
 After two different failed mechanisms plus repair, return the exact survivor
 and failure criterion to frontier, not a larger version of the same CAS. A parent
@@ -201,11 +204,12 @@ The BD-3 boundary-restriction screen is independently reviewed (152) and
 promoted only as an exact finite-Y_a control; it does not extend the Y_a
 normalizer contract to arbitrary JC2 sources.
 
-The Y2 endpoint premise was independently reviewed in note 154. The finite
-cycle gives a finite multibranch point, and finite dominance plus the reviewed
-retained-sheet inclusion gives the endpoint intersection condition. Review
-154 rejects the stronger inference that the finite cycle alone supplies a
-missing divisor over that point.
+The Y2 endpoint premise was independently reviewed in note 154 and its
+boundary-image follow-up. For an actual nonproper-value component, finite
+closed-image reasoning supplies the missing divisor; finite dominance plus
+the reviewed retained-sheet inclusion then gives the endpoint intersection
+condition. The first remaining gap is the source contradiction at that
+endpoint; no unrestricted JC2 conclusion is certified.
 Register missing graph nodes with
 correct imports/dependencies, preserve repaired and frozen evidence, and
 verify transitive hashes. Keep proof review, targeted replay and full-gate

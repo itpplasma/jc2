@@ -2124,14 +2124,19 @@ quasi-finite polynomial-plane scope. It still leaves the Keller-specific
 regularity of all lower coordinate traces open and therefore does not close
 TR-Keller or JC2.
 
-## Y2 retained/missing endpoint review (note 154)
+## Y2 retained/missing endpoint review (note 154 and follow-up)
 
-Luna review 154 audits the proposed endpoint deduction from the finite-cycle
-and retained-sheet packets. Under the additional hypothesis that a missing
-height-one divisor `E` in the finite normalizer maps finitely and dominantly
-onto a target component `D_i` through a finite multibranch point `p`, finite
-surjectivity supplies `q in E` over `p`. The retained-sheet inclusion then
-places that `q` in the closure `C_ret` of a retained source divisor, so
+Luna review 154 and its boundary-image follow-up audit the endpoint deduction
+from the finite-cycle and retained-sheet packets. Let `X` be the open source
+inside the actual finite normalizer `Y`, with finite map `pi` to the target.
+If `D_i` is a component of the **actual nonproper-value locus**, then the
+closed-image argument for `C=Y\X` shows that its generic point lies in
+`pi(C)`: otherwise an open neighborhood would have `pi^{-1}(U) subset X` and
+the source map would be finite there. A height-one point over that generic
+point closes to a missing prime divisor `E` finite and dominant over `D_i`.
+For the finite multibranch point `p`, finite dominance supplies `q in E` over
+`p`; the retained-sheet inclusion then places that `q` in the closure `C_ret`
+of a retained source divisor, so
 
 ```text
 q in E intersect C_ret \ X,   pi(q)=p.
@@ -2139,8 +2144,9 @@ q in E intersect C_ret \ X,   pi(q)=p.
 
 The result remains valid at singular, tangent, or cuspidal points, but gives
 no smoothness, transversality, positive intersection, ramification, or
-retained-curve finiteness. The finite-cycle theorem alone supplies no such
-`E`; its existence is the first unsupported boundary-image adapter. Thus Y2
-is `REVIEWED-CONDITIONAL`, not a source contradiction or a JC2 result. The
-identity finite-map/nodal-curve control shows that a normalization cycle by
-itself does not force a missing divisor.
+retained-curve finiteness. It applies to actual nonproper components, not an
+arbitrary discriminant or branch curve. The first remaining unsupported step
+is now the endpoint-to-source-contradiction implication from `q`; Y2 is still
+not a source contradiction or a JC2 result. The identity finite-map/nodal-
+curve control remains a control against applying the argument to an arbitrary
+curve.

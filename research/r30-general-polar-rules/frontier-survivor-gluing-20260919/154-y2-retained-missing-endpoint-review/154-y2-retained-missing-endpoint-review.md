@@ -1,6 +1,6 @@
 # Y2 retained/missing endpoint premise review
 
-19 September 2026. **Luna review: FAIL WITH SCOPE.** This note audits only
+19 September 2026. **Luna review: PASS WITH SCOPE.** This note audits only
 the proposed endpoint deduction; it does not review M1/review153, construct a
 source record, or prove a same-source contradiction.
 
@@ -9,8 +9,9 @@ source record, or prove a same-source contradiction.
 The review was run against `main@b3a67326` and the unchanged packets
 `frontier-survivor-gluing-20260919/04-finite-cycle-and-stabilizer-rigidity.md`
 and `frontier-cross-domain-20260919/05-multibranch-retained-sheet-and-inertia.md`.
-Both packets are author-level inputs at the relevant retained-sheet adapter;
-their exact hypotheses must remain attached to every use.
+The finite-cycle input is reviewed at its stated scope (review 134), and the
+retained-sheet inclusion is independently reviewed at the finite multibranch
+scope (review 124). Their exact hypotheses remain attached to every use.
 
 ## Conditional endpoint lemma
 
@@ -22,13 +23,18 @@ retained source divisors. Assume:
 1. (p\in\Sigma_{\rm mb}(D)) is a finite multibranch point supplied by the
    finite-cycle result;
 2. (D_i\subset D) is a component through (p);
-3. there is a missing height-one divisor (E\subset Y\setminus X) with
-   (pi|_E:E\to D_i) finite and dominant; and
+3. (D_i) is a component of the **actual nonproper-value locus**, not an
+   arbitrary discriminant or branch curve; and
 4. the retained-sheet inclusion
    (pi^{-1}(\Sigma_{\rm mb}(D))\subseteq C_{\rm ret}) holds.
 
-Then finiteness and dominance give a point (q\in E\cappi^{-1}(p)), while
-(4) gives (q\in C_{\rm ret}). Hence
+The boundary-image adapter proves that the generic point of (D_i) lies in
+the closed image (pi(Y\setminus X)). Otherwise an open neighborhood (U) of
+that generic point would satisfy (pi^{-1}(U)\subset X), making (F) finite
+over (U), contrary to generic nonproperness. A height-one point of
+(Y\setminus X) above the generic point therefore closes to a missing prime
+divisor (E) with finite dominant map (E\to D_i). Finiteness then gives a
+point (q\in E\cappi^{-1}(p)), while (4) gives (q\in C_{\rm ret}). Hence
 
 \[
 q\in E\cap C_{\rm ret}\setminus X,\qquad \pi(q)=p.
@@ -40,35 +46,30 @@ index (e_E>1), or finiteness of a retained curve over (D_i).
 
 ## First unsupported bridge
 
-The finite-cycle conclusion alone does **not** supply the missing divisor (E).
-The first unsupported implication is
+The boundary-image adapter is now proved at the stated actual-nonproper
+component scope. The first remaining unsupported implication is
 
 \[
-\beta_1(G_D)\ge1
+q\in E\cap C_{\rm ret}\setminus X
 \Longrightarrow
-\text{some }E\subset Y\setminus X\text{ is dominant over a component }D_i
-\text{ through the selected }p.
+\text{a contradiction from }J(P,Q)=1\text{ and the full source }\mathbb C[x,y].
 \]
 
-The finite-cycle packet supplies (p\in\Sigma_{\rm mb}(D)), but no boundary
-label. A separate boundary-image lemma is required: every relevant component
-of the actual nonproper locus must be the dominant image of a missing
-height-one divisor in (Y\setminus X). Until that adapter is proved, Y2 is
-only the conditional endpoint lemma above.
+No smoothness, transversality, positive intersection multiplicity, ramification
+index, or retained-curve finiteness follows. The endpoint-to-contradiction
+step remains the live Y2 frontier problem.
 
 ## Falsifier and scope controls
 
 The identity finite map (Y=X=\mathbb A^2), paired with an abstract nodal
-curve such as (y^2=x^2(x+1)), shows that a finite normalization cycle by
-itself does not force any missing divisor. This is a logical control, not a
-Keller counterexample. The cyclic/separate-cyclic, cusp, infinity, and
-automorphism controls likewise do not supply the missing boundary-image
-adapter.
+curve such as (y^2=x^2(x+1)), remains a logical control against applying the
+cycle argument to an arbitrary curve rather than the actual nonproper locus.
+It is not a Keller counterexample. The cyclic/separate-cyclic, cusp, infinity,
+and automorphism controls remain controls for the endpoint contradiction.
 
 ## Required next bridge
 
-Prove the boundary-image lemma for an actual nonproper Keller source, or
-characterize the surviving class in which a finite-cycle point has no missing
-divisor above its branches. Only after that may an endpoint argument couple
-volume-form orders, source polynomiality, fiber data, and (J=1). No Y2
-contradiction or unrestricted JC2 conclusion is certified here.
+Use the now-proved boundary-image adapter to freeze one same-source endpoint
+record, then derive a source-polynomial/constant-Jacobian incompatibility or
+characterize the surviving endpoint class. No Y2 contradiction or unrestricted
+JC2 conclusion is certified here.
