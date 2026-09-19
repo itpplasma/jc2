@@ -4414,6 +4414,17 @@ nodes:
   - research/r30-general-polar-rules/107-q3-source-h13-bridge/check_q3_source_h13_bridge.py
   checker: research/r30-general-polar-rules/107-q3-source-h13-bridge/check_q3_source_h13_bridge.py
 
+- id: R30_TIME_DEGREE_MISSING_SHEET_BUDGET
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R30_RESONANT_SEPARABLE_GLOBAL_CUTOFF, R30_NATIVE_TARGET_ANNIHILATOR_CONTROLS]
+  statement: Relate the actual generic time pole divisor to rational-mate field degree and derive the strict finite-end ramification budget supplied by the original plane.
+  result: On a smooth geometrically integral generic fiber, a rational time has pole divisor E and degree nu=deg(E); a polynomial mate has field degree nu. Plane quasi-surjectivity gives the grouped finite-end bound sum e_beta<=nu-1 and the Riemann-Hurwitz budget, with a degree-one inverse consumer and explicit curve-only etale controls.
+  boundary: AUTHOR proof pending independent review. Surjective etale curves need not have degree one, and the note does not force the budget to fail for every minimal RNS source or prove uniform target nonvanishing/JC2.
+  files:
+  - research/r30-general-polar-rules/time-pole-degree-and-missing-sheet-budget-20260919.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

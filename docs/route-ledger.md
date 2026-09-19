@@ -1802,3 +1802,11 @@ ensure affine submersion, source translation cannot erase a nonconstant prefix,
 and target shears preserve `J`/`C[P,Q]` while changing the support data required
 by H2/H3. These are exact boundary controls, not a source-to-packet theorem;
 the literal Keller passport implication remains open.
+
+The concurrent time-degree note adds a distinct author interface: on the
+actual smooth generic P-fiber, any rational time has pole divisor equal to its
+map degree, while an original-plane Keller pair forces surjectivity and a
+strict grouped finite-end budget. The degree-one branch has a complete inverse
+consumer. Its explicit surjective-etale curve controls show why this does not
+collapse to a curve-only theorem; actual source boundary data and uniform
+nonvanishing remain the open implications.
