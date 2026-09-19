@@ -2936,6 +2936,19 @@ nodes:
   - research/r30-general-polar-rules/12-two-smooth-hermite-leakage-obstruction-luna-review.md
   checker: research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py
 
+- id: R30_CONFLUENT_HERMITE_THREE_ROOT
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R30_CONTACT_STAIRCASE_HERMITE, R30_TWO_SMOOTH_HERMITE_LEAKAGE]
+  statement: Derive the exact confluent-Hermite left-nullspace for shared finite-degree bands, test a three-smooth-root leakage model, and replay the first-contact split on the literal q=3 [2,2,2] support.
+  result: "For confluent jet multiplicities mu_i, det(V)=product_{i<j}(alpha_j-alpha_i)^(mu_i*mu_j), and the compatibility functionals for degree d are e_q^T V^(-1)v for q>d. In the M=6 model W=u(u-1)(u-2), A=W^2, B=W, quadratic C, and s^3*lambda, the forced Hermite interpolant is 1/4+2*lambda*W and the degree-two residuals are (2*lambda,8*lambda,16*lambda). On the literal q=3 [2,2,2] first-contact support, a nonzero quadratic B0 leaves a g1 unit at one root, while B0=0 gives g3=lambda, so simultaneous g1=g2=g3=0 is empty on lambda!=0."
+  boundary: "The three-root model and q=3 result are finite first-contact evidence only. They do not bound later local intersections, close the [2,2,2] polar budget, cover other multiplicity-two partitions or passports, prove a uniform contact-capacity/Hermite theorem, or imply unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/13-confluent-hermite-three-root-leakage.md
+  - research/r30-general-polar-rules/check_three_root_confluent_hermite.py
+  checker: research/r30-general-polar-rules/check_three_root_confluent_hermite.py
+
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md
@@ -2989,7 +3002,7 @@ nodes:
   lane: R27-A
   depends_on: [R30_SHARED_BAND_ZERO_BUDGET, R30_PRIMARY_INFINITY_FORMULA]
   statement: Prove or refute that the local jets required to absorb the complete opposite-infinity polar budget are incompatible with the shared finite-degree native bands, via explicit confluent-Vandermonde/Hermite compatibility relations or a forced lambda=0.
-  strategy: Notes 10 and 11 supply the smooth newest-band affine pivot and a first nonzero Hermite functional in a cubic/quadratic two-root model. Derive the actual residual jet vector demanded by two or more smooth repeated-root branches in literal native source cells, track the explicit degree failure strata, compute the remaining left-nullspace compatibility expressions, and use the all-branch norm Res_v(Psi_v,M Psi-s Psi_s) as an independent reference calculation.
+  strategy: Notes 10, 11 and 13 supply the smooth newest-band affine pivot, a first nonzero two-root Hermite functional, and the general confluent-Hermite left-nullspace formula plus a three-root/q=3 first-contact replay. Derive the actual residual jet vector demanded by later contacts in literal native source cells, track the explicit degree failure strata, compute the remaining compatibility expressions, and use the all-branch norm Res_v(Psi_v,M Psi-s Psi_s) as an independent reference calculation.
   success_condition: A uniform strict absorption gap yields affine critical points independent of mate degree; an exact critical-free survivor is reconstructed and sent to R28 rather than declared a counterexample.
   boundary: A dimension count is not a contradiction; ell=1, arbitrary terminal A(W), the immersed endpoint and general RNS coverage remain outside this node.
 
