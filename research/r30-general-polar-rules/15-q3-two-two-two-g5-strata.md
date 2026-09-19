@@ -38,7 +38,7 @@ After imposing `J2=J3=0`, the exact coefficient `g5` is
 + 8*c1*d1*w^9 - 8*c1*q^3*w^4 + 32*c1*q^3*w^3*z^2
  -36*c1*q^2*r*w^4*z + 8*c1*q*r^2*w^5
  -12*c2*q^3*w^4*z + 8*c2*q^2*r*w^5 + 2*c3*q^3*w^5
- 12*d1*q^2*w^6*z - 8*d1*q*r*w^7 + 8*e1*q*w^9
+ +12*d1*q^2*w^6*z - 8*d1*q*r*w^7 + 8*e1*q*w^9
  -11*q^5*w*z + 21*q^5*z^3 + 8*q^4*r*w^2
  -41*q^4*r*w*z^2 + 24*q^3*r^2*w^2*z - 4*q^2*r^3*w^3. (3)
 ```

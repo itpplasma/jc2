@@ -2965,8 +2965,8 @@ nodes:
   checker: research/r30-general-polar-rules/check_q3_two-two-two_next_contacts.py
 
 - id: R30_Q3_TWO_TWO_TWO_G5_STRATA
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/16-q3-two-two-two-g5-strata-luna-review.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_TWO_NEXT_CONTACT]
   statement: Derive the first nonresonant g5 coefficient on nonzero quadratic B0 zero strata and test the one-double-zero and two-simple-zero patterns in the literal q=3 [2,2,2] packet.
@@ -2975,6 +2975,7 @@ nodes:
   files:
   - research/r30-general-polar-rules/15-q3-two-two-two-g5-strata.md
   - research/r30-general-polar-rules/check_q3_two-two-two_g5.py
+  - research/r30-general-polar-rules/16-q3-two-two-two-g5-strata-luna-review.md
   checker: research/r30-general-polar-rules/check_q3_two-two-two_g5.py
 
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10

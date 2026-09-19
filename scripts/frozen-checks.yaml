@@ -687,6 +687,20 @@ R30_CONTACT_STAIRCASE_HERMITE:
   provenance: gate-run
   result: PASS
   seconds: 1.19
+R30_Q3_TWO_TWO_TWO_G5_STRATA:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-two_g5.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,2\] g5 strata
+  files:
+    research/r30-general-polar-rules/15-q3-two-two-two-g5-strata.md: 18b078f24cdc6ce93ff03a837b22f0eb06a51a1de4168e011f0659880ae7f12d
+    research/r30-general-polar-rules/16-q3-two-two-two-g5-strata-luna-review.md: 011848bf18518511daa5bf563776e109f5c16f1ccacb3faa733f4820b3cdcf50
+    research/r30-general-polar-rules/check_q3_two-two-two_g5.py: faf5df9b69f3a2b44e4b3ace0524eb03c4f4cc1ba3af02b0ef7ddae043736312
+  provenance: gate-run
+  result: PASS
+  seconds: 0.53
 R30_Q3_TWO_TWO_TWO_NEXT_CONTACT:
   cap_seconds: 300
   command:
