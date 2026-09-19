@@ -628,6 +628,20 @@ R25_TARGET_ONLY_NODE_MEETING_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.31
+R27_Q3_SMALLEST_POLAR_BUDGET:
+  cap_seconds: 300
+  command:
+  - python3 research/r24-common-prefix/check_q3_smallest_polar_budget.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R27 smallest-q3 polar budget
+  files:
+    research/r24-common-prefix/13-q3-smallest-source-polar-budget.md: 3c9aa4d097721d2267951c71c039f89d7a53c80a0ec92e55c13da8c685f7d182
+    research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md: 457a9960daec57538fd73defe606d627d9efbb96cba81d727b300688448877f9
+    research/r24-common-prefix/check_q3_smallest_polar_budget.py: a0e42faf470b2be9e22cf012527bc5b6d86193f9139b6a69f5d0ecf90cdb36d0
+  provenance: gate-run
+  result: PASS
+  seconds: 0.37
 R29_Q3_FOUR_TWO_OTHER_ROOT_REPAIR:
   cap_seconds: 300
   command:

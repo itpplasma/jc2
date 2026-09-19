@@ -1349,18 +1349,19 @@ nodes:
   - research/r24-common-prefix/check_q3_r2_general_first_band.py
 
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
-  status: AUTHOR-PROOF
+  status: CONDITIONAL
   lane: R27-A
   owner: master
-  review: pending
+  review: research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md
   depends_on:
   - R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
   statement: After the standard normalization of the complete smallest simple-root q=3 ell=0 source cell (u,v;r)=(2,3;2), the full literal source family has a fixed projective gradient-polar intersection 27 at the q=3 infinity point. At the opposite infinity point the intersection is 30 whenever the degree-six opposite-face polynomial A0 is squarefree.
   result: Since both gradient polars have degree nine and their only infinity common points are the two coordinate points, Bezout leaves affine critical length 81-27-30=24 in the squarefree branch (unless the polars share a component, which already fails submersion). Thus every critical-point-free source in this normalized cell must satisfy Disc(A0)=0.
-  boundary: Eliminates the generic opposite-face branch only. Repeated-root strata of A0, r>2, ell=1 and the immersed g=1 endpoint remain open.
+  boundary: Independently audited only after the stated zeroth-row/source normalization and lambda!=0 hypotheses are granted. The 27/30/24 calculation eliminates the squarefree opposite-face branch at this normalized q=3, ell=0, r=2 scope. The normalization bridge from every claimed passport source to this chart remains OPEN; repeated-root strata of A0, r>2, ell=1 and the immersed g=1 endpoint remain open.
   files:
   - research/r24-common-prefix/13-q3-smallest-source-polar-budget.md
   - research/r24-common-prefix/check_q3_smallest_polar_budget.py
+  - research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md
 
 - id: R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION
   status: AUTHOR-PROOF
@@ -3501,13 +3502,24 @@ nodes:
   status: OPEN
   review: pending
   lane: R27-A
-  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_FIBER_LABELED_VALUATION_LEMMA, R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
   statement: Prove a uniform fiber-labelled conversion from polar contact data, including resonant critical values, to local fiber intersection/delta costs and compactified-fiber genus capacity; combine it with the actual native shared-band jet image.
   strategy: "Keep each polar branch ramification, multiplicity, contact order and K-value. Derive ord_gamma(Psi-c s^M) from the Euler identity separately for c=K_gamma and c!=K_gamma, then use relative-polar/Milnor/delta identities and normalization genus per actual fiber. In parallel compute the cokernel of the true joint native coefficient-to-jet map rather than toy independent jets."
   success_condition: "A uniform native theorem showing required infinity absorption exceeds legal fiber/native capacity, or a classification of exact critical-free survivors sent to R28."
   boundary: "The q=3 genus numbers, sparse toric seed, smooth Hermite toy models and fixed-support eliminations are calibrations only. Arbitrary r,q,ell, native deformations, collisions, rank drops, zero strata and endpoints remain open."
   files:
   - research/r30-general-polar-rules/31-fiber-labeled-polar-delta-programme.md
+
+- id: R30_FIBER_LABELED_VALUATION_LEMMA
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY]
+  statement: On every normalized branch of F=Psi_v=0 with s=tau^n, retain the ramification index, polar multiplicity and resonant critical value while converting the Euler polar order into the order of Psi-c*s^M on the labelled fiber.
+  result: "The branchwise identity G|gamma=(1/n)sum_j(M*n-j)a_j*tau^j gives the three cases: N<M*n gives order N for every c; N>M*n gives order N at c=K_gamma and M*n otherwise; N=infinity forces a common polar branch. The smooth Morse case gives delta=floor(order/2), while the explicit ramified example Psi=v^4/4-s^2*v shows that conversion is not valid without a transverse-Morse hypothesis. The literal q=3 replay retains K-values and the native two-double-root Hermite map, whose generic determinant is b*(1-S)/(2*Pi*R)."
+  boundary: "AUTHOR-PROOF candidate only. The note has no independent review or exact checker, and it does not supply the ramified/non-Morse global delta conversion, a native source bridge, a uniform contact-capacity theorem, or any unrestricted JC2 conclusion."
+  files:
+  - research/r30-general-polar-rules/44-fiber-labelled-valuation-lemma.md
 
 
 candidate_bypass_edges:

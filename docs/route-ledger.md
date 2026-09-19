@@ -711,6 +711,17 @@ the extra opposite-infinity polar intersection. A critical-free source must
 supply the missing 24 intersection units at infinity. If such a source exists,
 send it immediately to the R28 P-only time filters.
 
+**Independent base audit — conditional only.** The Luna Max review in
+`research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md`
+reconstructs the literal 13-parameter packet and independently checks the
+27-unit primary contribution, the squarefree 30-unit opposite contribution,
+the common-component exclusion, and the resulting affine length 24. It finds
+the first dependency gap at the asserted standard normalization to the finite
+face-root `alpha=1`, zeroth-row `A(W)=W^2` chart. The first-band note is
+contextual rather than the missing normalization lemma. The graph therefore
+records the budget node as **CONDITIONAL**, and all downstream uses retain the
+normalization/source bridge as an explicit open dependency.
+
 ### R28 exact two-stage mate obstruction
 
 R28 packets 01-04 bank:
@@ -1121,6 +1132,23 @@ determinantal lower-dimensional stratum, not a legal division. Finally, the
 local capacities must be combined with shared-band confluent Hermite
 compatibility across distinct roots and the toric/global polar budget. These
 are OPEN post-q=3 targets, and no uniform theorem is claimed here.
+
+**R30 fiber-labelled valuation candidate.** Note 44 records the branchwise
+identity with ramification index `n`, polar multiplicity `e`, and resonant
+critical value `K_gamma` retained:
+
+```text
+G|gamma=(1/n) sum_j (M*n-j) a_j tau^j.
+```
+
+It gives the three order cases for `Psi-c*s^M` and identifies infinite contact
+with a common polar branch. Its explicit ramified example shows why the
+smooth Morse conversion `delta=floor(order/2)` cannot be extended by a raw
+order count. The note also records the faithful native two-double-root
+Hermite map and its generic determinant `b*(1-S)/(2*Pi*R)`, while preserving
+the `S=1` rank-drop and the legal-divisor strata. This is currently
+AUTHOR-PROOF/OPEN and awaits a fresh independent Luna review; it is a
+reusable local mechanism, not a uniform contact-capacity theorem.
 
 
 ## R30 generic g5 legal-survivor controls and fiber-labelled pivot — 19 September 2026

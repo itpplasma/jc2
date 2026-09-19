@@ -18,7 +18,7 @@ The review's numerical inventories are snapshot measurements, not live counts.
 | Existing result | Honest end-to-end status until reconciliation |
 | --- | --- |
 | RNS reductions / shared-face / residues | Retain recorded scopes; audit the exact arbitrary-input bridge before treating all coverage as settled. |
-| 24-unit budget, [6], [5,1], first-band exclusion | Review reports AUTHOR-PROOF, pending review, missing frozen checks. Treat as unaudited bases pending P0, not independently certified closures. |
+| 24-unit budget, [6], [5,1], first-band exclusion | The 24-unit polar-budget calculation now has a conditional independent Luna review at its normalized scope; its source/normalization dependency bridge and the inherited [6], [5,1], first-band closure remain open and require P0 completion. |
 | [4,2] | Several reviewed scoped filters; umbrella graph remains OPEN. Assembly, coverage and evidence reconciliation are explicit obligations. |
 | [4,1,1], [3,*], lower-double-root filters | Preserve local reviews; their full-cell consequences remain conditional on the base budget and source bridges. Note 42/43 records a conditionally reviewed `[2,1,1,1,1]` leaf, not an end-to-end closure. |
 | [2,2,1,1] | S=1, generic K0!=K1 and K0=K1 now have scoped reviewed arguments (through a430c5a3). Partition assembly and inherited foundational review/gating remain to certify end-to-end. |
@@ -60,6 +60,15 @@ inherited assumptions instead of relabeling all dependent algebra as false.
 Exit: a review/dependency matrix; repaired or explicitly open bases; exact
 coverage statements; truthful PLAN/graph/ledger alignment; replayed checks
 frozen with complete inputs. No blanket “all partitions independently closed”.
+
+**P0 checkpoint (19 September 2026).** The independent Luna audit in
+`research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md` gives a
+conditional pass for the literal normalized 27/30/24 calculation and its
+checker replays. The first unsupported bridge is now explicit: the claimed
+standard normalization to the zeroth-row `A(W)=W^2`, finite face root
+`alpha=1` chart is not proved for every source in the passport. Keep
+`R27_Q3_SMALLEST_POLAR_BUDGET` conditional and do not promote the dependent
+q=3 filters until that bridge and the remaining base audits are addressed.
 
 ## P1 — repair evidence infrastructure and process [R2,R4,R5,T2]
 
