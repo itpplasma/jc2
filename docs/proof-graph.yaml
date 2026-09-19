@@ -1158,17 +1158,21 @@ nodes:
   status: AUTHOR-PROOF
   imported_from: docs/history/proof-graph-r24.yaml
   review: pending
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-terminal-transverse-recurrence.md
   depends_on:
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
   statement: At z=z_*(t)+t^delta W, with P=A+sum A_n t^n and Q=B+sum B_n t^n, the exact coefficient recurrence is D_k=sum_{i+j=k+1} i(A_i B_j'-B_i A_j'), with D_k=0 for k<delta-2 and D_{delta-2}=kappa/alpha.
   result: This is the finite reduced jet system with no tangent quotient assumed.
   files:
   - research/r24-common-prefix/02-terminal-transverse-dichotomy.md
+  - research/r24-common-prefix/review_20260919_sonnet_terminal-transverse-recurrence.py
+  - research/r24-common-prefix/review-20260919-sonnet-terminal-transverse-recurrence.md
 
 - id: R24_RAMIFICATION_LEAKAGE_DICHOTOMY
   status: AUTHOR-PROOF
   imported_from: docs/history/proof-graph-r24.yaml
   review: pending
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-ramification-leakage-dichotomy.md
   depends_on:
   - R24_TERMINAL_TRANSVERSE_RECURRENCE
   statement: Let g=gcd(A',B'), A'=g a, B'=g b, gcd(a,b)=1. After lower rows are normalized, each vanishing transverse row has (A_m,B_m)=h_m(a,b). It is removable by a polynomial tangent reparametrization iff g divides h_m. Therefore either a first residual-bearing row g not dividing h_m occurs before the endpoint, or all lower rows are polynomially tangent.
@@ -1176,12 +1180,15 @@ nodes:
   boundary: The immersed endpoint still permits nodal/self-intersecting polynomial normalizations; the Bezout identity alone is not final.
   files:
   - research/r24-common-prefix/02-terminal-transverse-dichotomy.md
+  - research/r24-common-prefix/review_20260919_sonnet_ramification-leakage-dichotomy.py
+  - research/r24-common-prefix/review-20260919-sonnet-ramification-leakage-dichotomy.md
 
 - id: R24_TERMINAL_SELF_INTERACTION_RESONANCE
   status: AUTHOR-PROOF
   lane: R27-A
   owner: master
   review: pending
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-terminal-self-interaction-resonance.md
   depends_on:
   - R24_TERMINAL_TRANSVERSE_RECURRENCE
   - R24_RAMIFICATION_LEAKAGE_DICHOTOMY
@@ -1191,6 +1198,8 @@ nodes:
   files:
   - research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md
   - research/r24-common-prefix/check_terminal_self_interaction.py
+  - research/r24-common-prefix/review_20260919_sonnet_terminal-self-interaction-resonance.py
+  - research/r24-common-prefix/review-20260919-sonnet-terminal-self-interaction-resonance.md
 
 - id: R24_NATIVE_DEGENERATE_CUSP_CONTROL
   status: AUTHOR-PROOF-CONTROL
@@ -1286,6 +1295,7 @@ nodes:
   lane: R27-A
   owner: master
   review: pending
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-resonance-total-defect-correction.md
   depends_on: [R24_TERMINAL_SELF_INTERACTION_RESONANCE]
   statement: "Packet 05's one-step formula computes the CHANGE in the next reduced cokernel class. With E_j=D_j-D_j^(Keller), after a row-n repair of R=E_(n-1), the actual next obstruction at a simple leaking root is Theta_n(omega)=E_n(omega)+h(omega)*((R/g)'(omega))/n."
   result: "The unconditional nonzero-increment trap is refuted by a literal native (2,3;2,5) control with old next residual -2 and forced change +2, so Theta_4=0. The packet-04 row-11 application survives because its old next residual is zero."
@@ -1293,6 +1303,8 @@ nodes:
   files:
   - research/r24-common-prefix/06-resonance-total-class-correction.md
   - research/r24-common-prefix/check_resonance_total_class.py
+  - research/r24-common-prefix/review_20260919_sonnet_resonance-total-defect-correction.py
+  - research/r24-common-prefix/review-20260919-sonnet-resonance-total-defect-correction.md
 
 - id: R24_NATIVE_ARBITRARY_DEPTH_SATURATION
   status: AUTHOR-PROOF
