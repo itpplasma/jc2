@@ -31,22 +31,23 @@ is reusable mathematics and regression controls, not a new eligible JC2 sector.
 
 ## Review policy (owner decision, 19 September 2026)
 
-Working reviews are required only for the **live dependency set**: the
-`depends_on` closure of the frontier nodes named in this plan, every R30 q=3
-`[2,2,2]`/`[2,2,1,1]` node, and every node that jc2-formal records as an
-upstream source. `python3 scripts/live_dependency_set.py --gaps` lists the
-set and its gaps deterministically. Nodes outside the set are historical and
-receive no review effort.
+The Luna Max review of every load-bearing candidate stays as the standard
+review and is always done; it is recorded in `review:`. Decoupled from it is
+the **cross-model independent review** (Claude or another model that is not
+Luna), recorded in `cross_model_review:`. It is required only for the **live
+dependency set**: the `depends_on` closure of the frontier nodes named in this
+plan, every R30 q=3 `[2,2,2]`/`[2,2,1,1]` node, and every node jc2-formal
+records as an upstream source. `python3 scripts/live_dependency_set.py --gaps`
+lists the set and its gaps deterministically. Historical nodes outside the set
+get no cross-model review effort.
 
-A working review is an independent check by a fresh non-author model (Luna
-Max, Claude Sonnet or another), recorded in `review:` with the model named in
-the file header. It never blocks progress: AUTHOR-PROOF remains the working
-currency to the end, later nodes build on unreviewed live nodes, and a failed
-working review propagates as a repair. Lean formalization in jc2-formal
+Neither review blocks progress: AUTHOR-PROOF remains the working currency to
+the end, later nodes build on live nodes whose reviews are pending, and a
+failed review propagates as a repair. Lean formalization in jc2-formal
 proceeds on the live set at exact scope now, tagged with the upstream evidence
-class, and is not gated on review. The final fresh Luna Max review over the
-full dependency closure of the final theorem is a publication gate only. P0
-reviews are working reviews of the live set, not a precondition for P2-P4.
+class, and is not gated on either review. A complete cross-model review over
+the full dependency closure of the final theorem is a publication gate. P0
+reviews are read under this policy, not as a precondition for P2-P4.
 
 ## Priority and allocation
 

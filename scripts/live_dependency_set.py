@@ -4,8 +4,10 @@
 The live set is the union of the depends_on closures of: the frontier nodes
 named in PLAN.md, every R30 q=3 [2,2,2]/[2,2,1,1] node, and every research
 node that the formal repository (../jc2-formal) records as upstream_node(s).
-Reviews are required only inside this set (owner policy, 19 September 2026);
-nodes outside it are historical and need no working review.
+Cross-model independent reviews (recorded in `cross_model_review:`) are required
+only inside this set (owner policy, 19 September 2026); the Luna Max review in
+`review:` remains the standard review for every node. Nodes outside the set are
+historical and need no cross-model review.
 """
 from __future__ import annotations
 import argparse, pathlib, re, sys
@@ -49,7 +51,7 @@ def live_set(ids):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--gaps", action="store_true", help="list only live nodes lacking a review file")
+    ap.add_argument("--gaps", action="store_true", help="list only live nodes lacking a cross-model review file")
     ap.add_argument("--strict", action="store_true", help="exit 1 if any gap remains")
     a = ap.parse_args()
     ids = load_nodes()
@@ -57,12 +59,12 @@ def main() -> int:
     gaps = []
     for i in sorted(live):
         n = ids[i]
-        rv = n.get("review")
+        rv = n.get("cross_model_review")
         has = isinstance(rv, str) and rv.endswith(".md") and (ROOT / rv).exists()
         if not has and not str(n.get("status", "")).startswith(OPEN_LIKE):
             gaps.append(i)
         if not a.gaps:
-            print(f"{i:<52} {str(n.get('status',''))[:26]:<26} review={'file' if has else str(rv)}")
+            print(f"{i:<52} {str(n.get('status',''))[:26]:<26} luna={str(n.get('review'))[-40:]} cross={'file' if has else 'none'}")
     print(f"live set: {len(live)} nodes from {len(roots)} roots; review gaps: {len(gaps)}")
     for i in gaps:
         print("GAP", i)

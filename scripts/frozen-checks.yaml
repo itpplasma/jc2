@@ -763,6 +763,24 @@ R27_Q3_FULL_FIVE_ONE_EXCLUSION:
   provenance: gate-run
   result: PASS
   seconds: 39.26
+R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - python3 research/r24-common-prefix/check_q3_sixfold_opposite_face.py
+  - python3 research/r24-common-prefix/check_q3_sixfold_all_positions.py
+  cwd: .
+  date: '2026-09-19'
+  files:
+    research/r24-common-prefix/14-q3-sixfold-opposite-face-exclusion.md: 404be980c7bb3def5fe0ccb464d048c25e2fb134e84281c2e4272df5c8f1b8f5
+    research/r24-common-prefix/16-q3-sixfold-all-positions.md: 8066db2c7ce5b55aef92483a681027afe2f8e460be1c16e6057c8f812787c6eb
+    research/r24-common-prefix/audit-20260919-sonnet-sixfold.md: 0e589acfc06c015e744f6adfca8d067e3fa0fd40d86a26c16b282ccc06df3dbb
+    research/r24-common-prefix/audit_20260919_sonnet_sixfold.py: 22a4f2397f3446325b00e353e533c27d4150437d474ec65027f66c796b534e2e
+    research/r24-common-prefix/audit_20260919_sonnet_sixfold_groebner.sage: 4ac06a45e2c82938ee47570eb5d52f66ff95ec929a965eb1d50940ed8298396a
+    research/r24-common-prefix/check_q3_sixfold_all_positions.py: 05b8d604fec2fd847d19c0ba0f0f70837ed859883fb8c4cc3d5f503cf5ba17d4
+    research/r24-common-prefix/check_q3_sixfold_opposite_face.py: 79d77d564b588451e716081c8a23bf0163c104edbe285a8534a6c1f8059423f0
+  provenance: gate-run
+  result: PASS
+  seconds: 11.31
 R27_Q3_SMALLEST_POLAR_BUDGET:
   cap_seconds: 300
   command:

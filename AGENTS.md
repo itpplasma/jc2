@@ -34,9 +34,10 @@ checks both the proof and its implication for the intended theorem. Scoped
 repairs are allowed; substantive new proof steps require another fresh review.
 Review upstream assumptions as well as leaves. A leaf review does not certify
 an unreviewed base. Keep scope, review, execution and dependency closure distinct.
-Working reviews cover only the live dependency set (`scripts/live_dependency_set.py`);
-any fresh non-author model may record one. They never block author-proof
-progress or Lean formalization. The final Luna Max review is a publication gate.
+Luna Max review stays standard and is always done (`review:`). The cross-model
+independent review by another model (`cross_model_review:`) covers only the
+live dependency set (`scripts/live_dependency_set.py`) and, complete, gates
+publication. Neither review blocks author-proof progress or Lean formalization.
 
 ## Astra Max escalation
 Astra Max is for invention/replanning, NEVER the referee. Escalate after
