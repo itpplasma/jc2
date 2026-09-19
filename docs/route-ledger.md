@@ -1047,6 +1047,24 @@ necessary filter only; no saturation, local cap, or closure is claimed. The
 independent Luna review confirms the literal replay, legal factors, shared
 specialization, and stated nonclosure; later contacts remain open.
 
+**R29 `[3,2,1]` simple-zero genus/delta candidate — author candidate, 19 September 2026.**
+Astra proposed replacing further contact expansion by a global fiber argument.
+For the critical value `K=[s^4]Psi(s,c+t(s))`, the compactified fiber
+`C_K: Psi(s,u)-K*s^4=0` has bidegree `(4,6)` and arithmetic genus `15`. The
+unique point over `u=infinity` has delta `6`, with two local branches for
+`K!=0` and one cusp branch for `K=0`, as checked from the literal corner
+equation `H(X,V)`. Submersion excludes horizontal components, so every other
+component meets that corner and there are at most two components; the total
+delta away from the corner is therefore at most `10`. The local Euler/Morse
+identity gives `delta_c=floor(I_c/2)`. The complementary allocation has
+`I_a=2` and requires `I_c>=22`; the shared allocation has `I_a=3`, requires
+`I_c>=21`, and has an ordinary node at `a`. Both demand at least `11` delta
+away from the corner. The exact checker validates the literal bidegree,
+corner expansion, branch counts, position-honest derivatives, node, and
+normal-form identities, but not the global normalization/component argument.
+This is an AUTHOR-PROOF candidate pending independent Luna review; no
+`[3,2,1]` closure is promoted.
+
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are
 the required nonresonant Hensel contacts and `Lambda` is the product of the
