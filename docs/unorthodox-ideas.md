@@ -442,3 +442,22 @@ rather than merely non-discriminating for the terminal recurrence; and L3
 inherited packet 03's missed endpoint-equality case. Those statements are
 corrected above. The ledger is an idea triage document, not evidence that
 unlisted areas of mathematics have been exhaustively searched.
+
+
+## K. Fiber-labelled polar/delta budget — PROMOTED AS AN R30 INGREDIENT
+
+The q=3 genus/delta closures and the generic g5 legal-survivor control show
+that local contact order alone is not the right global bookkeeping variable.
+Retain the resonant critical value K of every polar branch. Convert each
+branch's contact to an intersection/delta cost on the actual fiber carrying
+that K, then apply the normalization/genus budget fiber by fiber.
+
+This is a component of the live R30 generalization programme, not a second
+dashboard or a proved theorem. Its first falsifier is note 30: two branches
+can satisfy all generic g5 equations with distinct K-values and only contact
+6, so an argument that silently charges them to one fiber or claims g5-only
+emptiness is invalid.
+
+The complementary algebraic producer is the actual native shared-band jet
+image. Toy Hermite dimension counts are insufficient; compute an explicit
+cokernel class for the linked native coefficients or classify its zero locus.

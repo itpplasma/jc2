@@ -3398,6 +3398,33 @@ nodes:
   - research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_genus_delta_candidate.py
 
+
+- id: R30_Q3_TWO_TWO_ONE_ONE_G5_LEGAL_SURVIVOR_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION]
+  statement: Construct an exact legal point of the generic q=3 [2,2,1,1] two-double-zero simultaneous-g5 system and determine its next contacts.
+  result: "On a=0,S=0,P=p with 9p^3+13p^2-9p-1=0 and T=-2p^2(p+1)^2(p+2), the literal packet has nonzero leakage, all generic legal factors nonzero, both g5 equations zero, both g6 coefficients nonzero, contacts (6,6), and distinct resonant critical values. A nonzero (p,T) Jacobian minor shows the full generic g5 locus has a smooth two-dimensional germ there."
+  boundary: "This refutes generic g5-only emptiness only. The source does not satisfy the full 24-unit budget and is not asserted to be a submersion, Keller pair, or JC2 counterexample. Fresh Luna review is required before promotion."
+  files:
+  - research/r30-general-polar-rules/30-q3-two-two-one-one-g5-legal-survivor-control.md
+  - research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py
+  checker: research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py
+
+- id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
+  status: OPEN
+  review: pending
+  lane: R27-A
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
+  statement: Prove a uniform fiber-labelled conversion from polar contact data, including resonant critical values, to local fiber intersection/delta costs and compactified-fiber genus capacity; combine it with the actual native shared-band jet image.
+  strategy: "Keep each polar branch ramification, multiplicity, contact order and K-value. Derive ord_gamma(Psi-c s^M) from the Euler identity separately for c=K_gamma and c!=K_gamma, then use relative-polar/Milnor/delta identities and normalization genus per actual fiber. In parallel compute the cokernel of the true joint native coefficient-to-jet map rather than toy independent jets."
+  success_condition: "A uniform native theorem showing required infinity absorption exceeds legal fiber/native capacity, or a classification of exact critical-free survivors sent to R28."
+  boundary: "The q=3 genus numbers, sparse toric seed, smooth Hermite toy models and fixed-support eliminations are calibrations only. Arbitrary r,q,ell, native deformations, collisions, rank drops, zero strata and endpoints remain open."
+  files:
+  - research/r30-general-polar-rules/31-fiber-labeled-polar-delta-programme.md
+
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

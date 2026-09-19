@@ -143,3 +143,29 @@ on failure, against `https://doi.org/<doi>`.
 - `research/general-pq-carry-20260911/PROVENANCE-FULL-AUDIT-20260915.md`.
 - `docs/literature-provenance-crosswalk-20260915.yaml`.
 - `docs/external-source-and-copyright-policy.md` - what may be quoted and how.
+
+
+## Fiber-labelled polar/delta intervention — 19 September 2026
+
+- **Gwozdziewicz, Lenarcik, Ploski (2010),** *Polar invariants of plane curve
+  singularities: intersection theoretical approach*, Demonstratio Math. 43,
+  303--324; arXiv:0901.1552. Targeted interface for R30 note 31: the
+  Jacobian/polar intersection identity and the section on pencils f-t*l^N.
+  Exact hypotheses must be checked before importing a theorem into
+  docs/literature-statements.yaml; in particular, do not silently replace the
+  prescribed relative polar by a generic one.
+
+- **Stacks Project, normalization/delta for reduced curves.** Use the
+  normalization exact sequence and delta length with reducible fibers when
+  auditing compactified-fiber genus budgets. This is supporting reference
+  material, not an automatically imported JC2 theorem.
+
+- **Assi, arXiv:1807.03991.** The arXiv record is withdrawn because the main
+  argument was incomplete. Do not import its stronger rational-fiber claim as
+  a theorem or use it to shortcut the fiber-genus programme.
+
+- **msolve documentation.** For rational zero-dimensional systems the default
+  solving path isolates real solutions; use Groebner/dimension/elimination
+  modes or exact algebraic certificates for complex emptiness. The documented
+  parser expects one occurrence of each monomial, so serialize expanded and
+  collected polynomials and audit the round trip.

@@ -1121,3 +1121,29 @@ determinantal lower-dimensional stratum, not a legal division. Finally, the
 local capacities must be combined with shared-band confluent Hermite
 compatibility across distinct roots and the toric/global polar budget. These
 are OPEN post-q=3 targets, and no uniform theorem is claimed here.
+
+
+## R30 generic g5 legal-survivor control and fiber-labelled pivot — 19 September 2026
+
+**Exact control, review pending.** Note 30 constructs a literal packet-13
+generic S!=1 [2,2,1,1] source on a=0,S=0 with
+9p^3+13p^2-9p-1=0 and T=-2p^2(p+1)^2(p+2). All displayed generic legal
+factors and leakage are nonzero; both g5 equations vanish, both g6 equations
+are nonzero, the contacts are exactly (6,6), and the two resonant critical
+values differ. A transverse Jacobian minor is nonzero, so this is a smooth
+two-dimensional germ of the generic g5 locus. Therefore generic g5-only
+emptiness is a false target. This does not refute the polar/genus route:
+the control fails the required 24-unit budget.
+
+**Strategic pivot.** The next generic calculation must first be justified by
+fiber geometry. Note 31 proposes retaining each polar branch's resonant
+critical value K and converting contact into delta on each actual compactified
+fiber. The first q=3 candidate is K0!=K1 and I0,I1>=7, which would make both
+g6 equations necessary before CAS. A stronger 9..15 contact range remains a
+separate author-synthesis candidate requiring component-degree review.
+
+**Uniform target.** Combine a fiber-labelled polar/delta budget with the
+actual joint native coefficient-to-Hermite-jet image and the toric/projective
+polar conservation law. Do not aggregate contacts belonging to different
+critical values into one fiber, and do not replace the native coefficient
+image by independent toy jets.
