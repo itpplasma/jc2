@@ -21,18 +21,26 @@ Author notes never promote themselves.
 | BD-3/reviews151--152 | Exact finite-Y_a screen only; no arbitrary-normalizer theorem. |
 | Boundary packet; review 163 | INDEPENDENT-PASS WITH SCOPE: generic DVR cancellation, formal normal form, c_m=0, and polynomial-shear exclusion pass; the localized all-order family is an exact negative control. Essential-jet realization remains OPEN. |
 | Essential-jet note 156; review 163 | INDEPENDENT-PASS WITH SCOPE for nonpositive-jet contraction under the finite-Laurent hypotheses; the associated-graded paragraph is not promoted and the positive example is non-Keller. |
-| Exact jet-depth note frontier-essential-jets-20260920/01; review 163 | INDEPENDENT-PASS WITH SCOPE after the invariant-ring repair: the all-parameter depth threshold/shadow theorem passes. Endpoint-to-growth and positive-essential exclusion remain OPEN. |
+| Essential-jets/01 normal depth; review 163 | INDEPENDENT-PASS WITH SCOPE after the invariant-ring repair: exact degree threshold, all-support formula and coherent shadows for P=x^r y^s-y. Endpoint-to-growth remains OPEN. |
+| Essential-jets/02 root-normalizer cover | AUTHOR-PROOF: primitive gcd, polynomial auxiliary cover reaching all finite E-points, disjoint missing A1 components and cyclic quotient 1/g(1,-e); g>1 implies g<e. Its special-point/quotient adapters need fresh review. |
+| Essential-jets/03--04 degree/budget | AUTHOR-PROOF: horizontal n divides e,N and is coprime to m; support congruences; simultaneous sum_i b_(i,p) M_i<=N using actual missing weights. The root-normalizer/disjointness input is unreviewed; positive g=n=1 survivors remain. |
+| Essential-jets/04 monic-key note (65d72fbe) | Concurrent AUTHOR-PROOF: monic polynomial contraction excludes a stated positive two-term class; central-curve principal-part interpolation does not give a global obstruction. Nonmonic and other jets remain. |
+| Essential-jets/05 prior-art audit | Orevkov's primary article statement excludes N=3; Makar-Limanov reports N>=6 for a counterexample. Underlying low-sheet proofs were not reconstructed here. Cubic budget examples are calibration, not a live minimum. |
 | Y3 source-record gap; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: fixed local data admit free/commuting global completions with different stabilizers and based words. Synthetic underdetermination only; source-faithful van Kampen/path adapter OPEN. |
 | Y4 literal-source Hurwitz control; review 162 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: literal Y1 has four distinct values but rank-two kernel witnesses. Source paths and independence remain OPEN. |
 | Y5 source realization; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: finite normalization supplies source-labelled tube-boundary lifts; a non-Keller control shows this does not force properness or a nonbounding class. SC4 transfer OPEN. |
+
+Essential-jets denotes `research/r30-general-polar-rules/frontier-essential-jets-20260920/`.
+Its README separates the two different note04 files and concurrent provenance.
 
 ## Red parents
 
 1. **Universal same-source contradiction:** every actual nonproper Keller
    source must violate a source-global filling, transport, valuation, trace,
    cohomology or section-algebra law.
-2. **Positive-essential endpoint:** prove that a positive essential jet cannot
-   coexist with the full polynomial source and J(P,Q)=1, or characterize it.
+2. **Positive-essential endpoint:** exclude the remaining primitive positive
+   jets, including g=n=1, using simultaneous polynomial membership and the
+   actual retained-prime ideal, not merely local cancellation or incidence.
 3. **Native endgame:** prove Keller-specific trace regularity/nonvanishing,
    equivalently close the remaining native implication without assuming it.
 4. **Source coverage:** every proposed adapter must handle special points,
@@ -44,11 +52,15 @@ Author notes never promote themselves.
 - The other machine owns yellow Y1/Y3--Y7 reviews and the common source record.
 - Frontier supplies new mathematics/source adapters, not receipts or reviews.
 - Luna owns exact replay, CAS, gates and independent proof audits.
-- Current local review: audit note 156 against main@3a81d972; do not promote it.
+- Preserve review163 and its exact repairs; do not redo unchanged depth,
+  normal-form or nonpositive-jet proofs.
+- Freshly audit Essential-jets/02's normalizer open immersion, going-down
+  and stabilizer argument before consuming its boundary classification or
+  note04's simultaneous budget. Audit the concurrent monic-key note separately.
 - Do not repeat M1, BD-3, q3 fixed cells, ordinary-node classifications or
   arbitrary cancellation rows already covered on main.
-- After review, either derive a J=1-specific restriction for positive jets or
-  record its exact failure criterion and first unsupported implication.
+- After review, apply the new restrictions to one source record and its
+  actual retained ideal. Keep g=n=1 and nonmonic key-polynomial survivors.
 
 ## Main discovery object
 
@@ -61,14 +73,15 @@ normalization graph, based meridians, infinity relations, Hurwitz data,
 valuations of x,y,P,Q, primitive identities, discriminant and source H2.
 Evaluate the same object by source polynomiality and by boundary transport.
 Anonymous covers, target-only cycles and mixed control examples are not a
-source record.
+source record. A synthetic provenance fixture is not the geometric record.
 
 ## Native lane
 
 Preserve RNS supports, common prefixes, signed faces, degree minimality and
 all exceptional strata. The local dual and time-degree controls are
 consumers, not universal coverage. Do not replace a whole-cokernel theorem
-with a cyclic annihilator or a finite normal-order shadow.
+with a cyclic annihilator or a finite normal-order shadow. For a Keller pair,
+Q already bounds all d_k; endpoint-forced growth needs an independent proof.
 
 ## Mandatory controls and nonclaims
 
@@ -87,7 +100,10 @@ Resolve concurrent commits mathematically; never reset or force-push. Freeze
 author results with exact base SHA and evidence class. Fresh Luna review checks
 Astra results before any graph or status promotion. Update PLAN/graph only when
 the live strategy or evidence class changes. Keep route-ledger history out of
-this dashboard.
+this dashboard. Essential-jets/graph-additions.yaml is a candidate handoff,
+not canonical integration or a gate receipt; reconcile it with the nodes
+already integrated under review163. This frontier run did not execute the
+repository-wide gate or claim a new independent review of notes02--04.
 
 **Current status:** no unrestricted JC2 proof or characteristic-zero
 polynomial Keller counterexample is currently certified.
