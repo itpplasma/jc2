@@ -1298,6 +1298,19 @@ R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM:
     research/r30-general-polar-rules/82-primitive-primary-mechanism-luna-review.md: 9aea896a9df2856cf49aac7a9a36c7e865d1efee56fd8a4f5beec7a7964f6f61
   provenance: gate-run
   result: PASS
+R30_PRIMITIVE_RETAINED_PREFIX_GENERAL_FORMULA:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_primitive_retained_prefix_general.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS primitive canonical retained-prefix general formula
+  files:
+    research/r30-general-polar-rules/80-primitive-retained-prefix-general-formula.md: c88f016cb75d7966cbb018a3ccafbc3f822c4417f60aeafd99f7583fccb0ebc8
+    research/r30-general-polar-rules/check_primitive_retained_prefix_general.py: 85e5da040787b85c57044d4b811eeb43240b3fe59d2695322fd021cdf2e901e5
+    research/r30-general-polar-rules/84-primitive-retained-prefix-general-formula-luna-review.md: 5b904c559a1294694d6b3d182b9556984286cb705615ec746440aa95baed7220
+  provenance: gate-run
+  result: PASS
 R30_Q3_OPPOSITE_FACE_KELLER_COUPLING:
   cap_seconds: 300
   command:

@@ -18,7 +18,7 @@ these are immutable audit anchors, not moving head pins.
 | 27/30/24, first-band, [6], [5,1] | Local normalized reviews/repairs exist. They do not construct the source-to-packet hypotheses. Do not repeat the repaired sixfold checker work. |
 | Prefix obstruction and enlarged q3 family | Diagonal scaling cannot remove a nonconstant prefix. Notes 58/59 reconstruct an enlarged family; 60/61 prove local primary order 27 at their exact family scope. |
 | Fixed-cell synthesis 56/57 | All eleven degree-six partitions are reconciled conditionally. Squarefree and [2,1,1,1,1] applications still need their source/geometry hypotheses; no new enumeration campaign. |
-| Primitive controls 70/71, 74/77 | Orders 27,71,135,64,115 and 9,41,11; one symbolic order-9 cell. The canonical all-primitive kernel theorem is now independently reviewed in note 82, but source/Keller applicability remains open. |
+| Primitive controls 70/71, 74/77 | Orders 27,71,135,64,115 and 9,41,11; one symbolic order-9 cell. Notes 82 and 84 independently pass the canonical all-primitive kernel mechanism in two representations, but source/Keller applicability remains open. |
 | Nonprimitive control 64/66 | The original one-chart claim is refuted: order 32 rather than 34. Note 82 independently reviews the explicit all-component repair; the one-chart result is not restored. |
 | U1/U2 68/69 | Aggregate delta, complete branch-labelled valuations and conditional RH identities are reviewed interfaces. They are not themselves a new native restriction. |
 | Native compatibility 62/64 and 76/78 | Fixed [2,2,2] residual-class obstruction and [3,3] linked local norms; positive-dimensional survivors and source/stratum gaps remain. |
@@ -57,7 +57,8 @@ Keep these query/live-set anchors in scope:
 `R30_PRIMARY_INFINITY_FORMULA`, `R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE`,
 `R30_PRIMITIVE_RETAINED_PREFIX_EXTENSION`, `R30_Q3_LEADING_FACE_COUPLING`,
 `R30_Q3_TRIPLE33_LINKED_LOCAL_NORM`, `R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM`,
-`R30_Q3_OPPOSITE_FACE_KELLER_COUPLING`, `R27_TRACE_RESIDUE_BRIDGE`,
+`R30_Q3_OPPOSITE_FACE_KELLER_COUPLING`, `R30_PRIMITIVE_RETAINED_PREFIX_GENERAL_FORMULA`,
+`R27_TRACE_RESIDUE_BRIDGE`,
 `R30_HERMITE_ABSORPTION_GAP`.
 
 For the present continuation read the relevant sections of:

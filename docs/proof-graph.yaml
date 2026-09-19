@@ -1550,6 +1550,20 @@ nodes:
   - research/r30-general-polar-rules/82-primitive-primary-mechanism-luna-review.md
   checker: research/r30-general-polar-rules/check_primitive_primary_mechanism.py
 
+- id: R30_PRIMITIVE_RETAINED_PREFIX_GENERAL_FORMULA
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/84-primitive-retained-prefix-general-formula-luna-review.md
+  lane: R27-A
+  depends_on: [R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM]
+  statement: Independently derive the primitive canonical retained-prefix primary formula by weight-group moments and a finite Newton-edge recurrence.
+  result: "For every Delta in the literal primitive kernel with the sparse x coefficient fixed to one, the moment/divisibility basis, strict edge separation, all-root norm, and resultant scaling give I_primary=M*(D-k-1)-b with the displayed leading coefficient."
+  boundary: "This is a redundant P-only canonical-kernel derivation. It does not cover arbitrary lambda, translated prefixes, nonprimitive one-chart kernels, opposite-face capacity, actual RNS/Keller sources, or JC2."
+  files:
+  - research/r30-general-polar-rules/80-primitive-retained-prefix-general-formula.md
+  - research/r30-general-polar-rules/check_primitive_retained_prefix_general.py
+  - research/r30-general-polar-rules/84-primitive-retained-prefix-general-formula-luna-review.md
+  checker: research/r30-general-polar-rules/check_primitive_retained_prefix_general.py
+
 - id: R30_Q3_OPPOSITE_FACE_KELLER_COUPLING
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/81-q3-opposite-face-full-keller-coupling-luna-review.md

@@ -1542,6 +1542,17 @@ This is an independently reviewed canonical P-only theorem, not an arbitrary
 RNS/Keller source adapter. Membership in the complete kernel, translated or
 nonconstant-prefix transport, opposite-face capacity, and JC2 remain open.
 
+## R30 independent primitive retained-prefix derivation — 19 September 2026
+
+Note 80 and fresh Luna review 84 independently rederive the same primitive
+canonical order through weight-group moments rather than the companion proof's
+cluster presentation. Short support lines are handled by the full Vandermonde
+block, every polar cluster is included in the Newton recurrence, and the cover
+scaling gives the same order and leading coefficient. This is useful
+independent confirmation, but deliberately redundant: it still assumes the
+literal primitive kernel and fixed sparse x coefficient. The RNS/Keller and
+translated-prefix bridges remain open.
+
 ## R30 q=3 opposite-face full Keller coupling — 19 September 2026
 
 For literal `[0,4]x[0,6]` and `[0,2m]x[0,3m]` supports with both northeast
