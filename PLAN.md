@@ -3,7 +3,9 @@
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.** PLAN.md is the
 sole live dashboard; AGENTS.md governs execution and routing. Provenance
 anchors are 6393f616, 1c58b085, bfd2fe78, a6e7c08e, 8c4e11b6, fe6efbf7,
-c08f6584 and c7772a54. They do not promote an author result or old review.
+c08f6584 and c7772a54. The time-degree proof and executable consumer checkpoints
+are 2cb7b1ce and 59da61ad, preserving the concurrent 109 audit through 4ce3a379.
+These anchors do not promote an author result or old review.
 
 ## Evidence and boundaries
 
@@ -18,7 +20,8 @@ c08f6584 and c7772a54. They do not promote an author result or old review.
 | Rectangle/shear 100/101 | Under an attained P rectangle, the actual Q rectangle and odd-scale reduction follow; passport, prefix and residual hypotheses remain open. |
 | Native mate pencil | AUTHOR fixed-source trace-dual construction with (B=2D^2-D), affine (C[z]) pencil and descent test. Luna review 109 repairs the constant-field step at stated hypotheses; source transport and target nonvanishing remain open. |
 | Target annihilator/specialization | AUTHOR target ideal, minor-ratio and fixed-degree specialization interfaces; independent yellow replay 108 passes PID, native-source and transport controls. They do not identify the full cokernel with the native module or force a nonzero target class. |
-| Time-degree/missing-sheet budget | AUTHOR bridge from the generic time pole divisor to [C(x,y):C(P,Q)], with a strict plane finite-end budget and degree-one inverse consumer; curve-only etale controls show the remaining source constraint is genuine. |
+| Time-degree/missing-sheet budget | AUTHOR exact bridge from the generic time pole divisor to [C(x,y):C(P,Q)], with a strict grouped plane finite-end budget. Executable boundary arithmetic is conditional on complete actual source data; curve-only etale controls satisfy the budget without being plane Keller pairs. |
+| Positive-pair certificate consumer | Implemented exact QQ Keller-pair checks, tracked generic-fiber ideal/basis certificates, full standard-monomial degree and all four inverse identities. Six positive controls pass; no degree-greater-than-one Keller pair was found. This consumer does not require the source-pencil cutoff. |
 | Source-linked families | AUTHOR superelliptic dual/torsion and vanishing-coefficient source bridge for displayed ansatzes. These are constructor controls, not arbitrary minimal-RNS coverage. |
 
 The q3 weight sum 5 is a laboratory; a P-only weight sum at least 16 is not a
@@ -50,7 +53,7 @@ seeds: `R27_Q3_SUBMERSION_COUPLED`, `R27_Q3_SMALLEST_POLAR_BUDGET`,
 `R30_Q3_COLLISION_LOWER_ROW_SCALE_OBSTRUCTION`, `R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT`,
 `R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL`, `R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT`,
 `R30_Q3_ACTUAL_RECTANGLE_FIXED_CELL_CONSUMER`, `R27_TRACE_RESIDUE_BRIDGE`,
-`R30_HERMITE_ABSORPTION_GAP`.
+`R30_HERMITE_ABSORPTION_GAP`, `R30_TIME_DEGREE_MISSING_SHEET_BUDGET`.
 
 ## Immediate tasks
 
@@ -66,10 +69,12 @@ seeds: `R27_Q3_SUBMERSION_COUPLED`, `R27_Q3_SMALLEST_POLAR_BUDGET`,
    dual certificate and normalized coefficient poles/local Smith torsion on
    rationally compatible sources. Require a source-to-family map before using
    a solved cyclic model and retain the 109 applicability boundaries.
-4. Keep two discovery lanes on actual admissible sources: source-uniform dual
-   certificates for the full pencil, and normalized coefficient poles/local
-   Smith torsion on rationally compatible sources. Require a source-to-family
-   map before applying a solved cyclic model; use actual native coefficients.
+4. Review the time-degree/missing-sheet proof and replay its new exact checker.
+   Route actual polynomial-positive outputs to keller_pair_certificates.py;
+   apply time_boundary_budget.py only to complete certified branches of P=p.
+   A passing necessary budget leaves the source open, and a resource limit
+   leaves the pair unclassified. The detailed proof/input contract is in the
+   time-degree-pair-certification handoff, not an additional live queue.
 5. Preserve q3 controls 97, 99, and 102/103. Do not redo fixed-cell [6]/[4,2]
    work; the next q3 result must supply the missing source/passport-to-H1–H3
    bridge or an explicitly different unrestricted consumer.
@@ -124,21 +129,63 @@ Keep rational-positive, formal-but-nonrational, polynomial, coordinate,
 non-Keller, degree-drop and common-power controls distinct. A resource cap is
 not a mathematical result, and cokernel dimension does not force ([e_0]\ne0).
 
+### C2. Exact time degree and the positive-output consumer
+
+Read `research/r30-general-polar-rules/time-pole-degree-and-missing-sheet-budget-20260919.md`
+and its `time-degree-pair-certification-handoff-20260919.md` companion.
+For a rational time, its pole divisor is exactly E, so nu(P)=deg(E) is its
+map degree; for a polynomial mate it is [C(x,y):C(P,Q)]. Original-plane
+quasi-surjectivity forces every grouped finite-end degree sum to be at most
+nu-1. In the source projective chart c_gamma=d_gamma-(D-2)n_gamma, this gives
+
+    c_gamma<0 implies -c_gamma<sum_delta [k(delta):K]*max(c_delta,0).
+
+A simple eta pole excludes rational time. Failure of the strict inequality
+excludes a polynomial mate once the COMPLETE actual-source boundary is proved.
+These are branches of P=p, not of the critical curve P_x=0. The code's degree
+and divisor checks cannot replace geometric provenance. The surjective-etale
+punctured-curve controls satisfy the necessary budget and are not plane Keller
+pairs, so no uniform closure follows from this arithmetic alone.
+
+For an explicit QQ polynomial-positive mate, call `certify_native_positive`
+or `certify_keller_pair` in keller_pair_certificates.py. The implementation
+verifies the full Jacobian, both generic-ideal inclusions, all S-pairs, and the
+complete standard-monomial staircase. Degree one produces a polynomial inverse
+with all four identities checked. Degree greater than one would certify an
+actual counterexample only for a verified polynomial Keller pair; none was
+found here. This positive-pair verification does not use the native cutoff.
+Save the exact pair and its ideal certificate; do not discard a positive result
+based only on an unproved label that its source is noncoordinate.
+
 ## D. Uniform obstruction target
 
 Broad P-only strict capacity and Smith complementarity are insufficient. The
 central target is
 
     every genuinely minimal noncoordinate original source has
-    [e0] != 0 in coker_(C[z]) C_P,
+    [e0] != 0 in coker_(C[z]) C_P.
 
-after the source-pencil theorem is reviewed. Produce either a rational dual or
-a normalized torsion/pole certificate on every actual-source stratum. A
-positive matrix solution must be reconstructed as a polynomial Keller pair and
-assessed for coordinate/noninvertibility evidence. One source-uniform theorem
-could close this route; the finite algorithm and displayed families do not.
+Preserve the source-pencil scope and repair in review 109. Produce either a
+rational dual or a normalized torsion/pole certificate on every actual-source
+stratum. Equivalently the positive branch needs I_P=(1) to imply nu(P)=1;
+that is a full-strength reformulation, not a theorem proved by the new budget.
+One source-uniform theorem could close this route; the finite algorithm,
+displayed families and successful inverse-control tests do not.
 
 ## Verification and handoff
+
+The new replay is
+
+    python3 research/r30-general-polar-rules/check_time_degree_and_pair_certificates.py
+
+It imports keller_pair_certificates.py and time_boundary_budget.py. The receipt
+records actual repeated execution and hashes: six supplied Keller pairs, 24
+inverse identities, non-Keller/tamper/scope controls and conditional boundary
+arithmetic. Full positive-control ideal certificates are serialized separately.
+The native backend itself and full repository gate were not run in that
+checkpoint; the local checkout was partial and github.com DNS failed. The
+new author result has no independent review yet. Do not promote this receipt
+to a full-gate or source-uniform PASS.
 
 Run focused checkers and `python3 scripts/gate.py --freeze` before substantive
 pushes; restore generated `docs/proof-map/proof-map.tex`. Preserve concurrent
