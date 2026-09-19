@@ -1317,12 +1317,15 @@ nodes:
   lane: R27-A
   owner: master
   review: pending
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-native-arbitrary-depth-saturation.md
   depends_on: [R24_RESONANCE_TOTAL_DEFECT_CORRECTION]
   statement: "For H=y^k(x^2y-1), P=H^r+lambda x, explicit polynomial mates Q_N in growing literal rectangles have nonzero reduced-chart residual class and satisfy the full reduced Keller equation to order 2k(N+2)-2."
   result: "Arbitrarily deep finite reduced-chart agreement is possible as mate degree grows; no failure bound depending only on fixed P, Delta, r and C[W]/(g), independently of mate degree, can be universal."
   boundary: "Every finite Q_N has an explicit nonconstant global Jacobian defect; these are controls, not Keller pairs."
   files:
   - research/r24-common-prefix/07-native-arbitrary-depth-saturation.md
+  - research/r24-common-prefix/review-20260919-sonnet-native-arbitrary-depth-saturation.md
+  - research/r24-common-prefix/review_20260919_sonnet_native_arbitrary_depth_saturation.py
 
 - id: R24_NATIVE_ALL_FACE_SATURATION
   status: AUTHOR-PROOF
@@ -1341,6 +1344,7 @@ nodes:
   lane: R27-A
   owner: master
   review: pending
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-q3-arbitrary-depth-shadow.md
   depends_on:
   - R24_NATIVE_ARBITRARY_DEPTH_SATURATION
   statement: In the q=3 ell=0 family P=(y^2(x^2y-1))^r+lambda x, one fixed literal source admits polynomial mates in growing RNS rectangles that shadow the reduced Keller system to arbitrarily large depth, with infinitely many coprime face exponent pairs.
@@ -1349,6 +1353,8 @@ nodes:
   files:
   - research/r24-common-prefix/09-q3-arbitrary-depth-shadow-and-submersion-pivot.md
   - research/r24-common-prefix/check_q3_arbitrary_depth_shadow.py
+  - research/r24-common-prefix/review-20260919-sonnet-q3-arbitrary-depth-shadow.md
+  - research/r24-common-prefix/review_20260919_sonnet_q3_arbitrary_depth_shadow.py
 
 - id: R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
   status: INDEPENDENT-PASS
@@ -1387,12 +1393,15 @@ nodes:
   lane: R27-A
   owner: coordinator
   review: research/r24-common-prefix/21-q3-normalization-bridge-luna-review.md
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-q3-normalization-bridge.md
   statement: Under the literal maximal-span q=3, ell=0, r=2 face hypothesis C(Z)^2=Z^(-4)(Z-alpha)^2 with alpha nonzero and normalized P-corner, diagonal source/target scaling sends the finite face root to alpha=1 and the zeroth local row to A(W)=W^2 while preserving support, Jacobian normalization, residual nonvanishing and polar intersection multiplicity.
   result: The explicit scaling sigma=a^2*b=alpha, mu=a^(-4)*b^(-6), with the optional Q-corner constraint a^(4s+7)=alpha^(3s+5), gives Z=alpha*z, T=t/(a*b), Ctilde(z)^2=z^(-4)(z-1)^2, and lambdatilde=a^(-5)b^(-7)lambda. The packet-13 coefficient comparison is reversible once the four displayed hypotheses are already known.
   boundary: This is a conditional legal coordinate lemma, not the RNS source-reduction theorem. Notes 01-03 do not yet prove that every claimed q=3 passport source has the maximal-span face, normalized corner and direct m=1 row, or remove a nonconstant common prefix h(T). The source-to-chart implication remains OPEN.
   files:
   - research/r24-common-prefix/20-q3-normalization-bridge-review.md
   - research/r24-common-prefix/21-q3-normalization-bridge-luna-review.md
+  - research/r24-common-prefix/review-20260919-sonnet-q3-normalization-bridge.md
+  - research/r24-common-prefix/review_20260919_sonnet_q3_normalization_bridge.py
 
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
@@ -1440,6 +1449,7 @@ nodes:
   lane: R27-A
   owner: research-agent
   review: pending
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-q3-centered-five-one.md
   depends_on:
   - R27_Q3_SMALLEST_POLAR_BUDGET
   statement: In the complete normalized smallest q=3 ell=0 source cell, the centered [5,1] slice A0=u^5(u-a), a!=0, cannot satisfy the submersion condition when the residual scalar lambda is nonzero. After legal diagonal scaling to A0=u^5(u-1), exact strict-transform elimination forces b0=b1=0 and then both b2 branches are inconsistent with order-24 polar contact.
@@ -1448,6 +1458,8 @@ nodes:
   files:
   - research/r24-common-prefix/15-q3-fivefold-plus-simple-opposite-face-exclusion.md
   - research/r24-common-prefix/check_q3_fivefold_plus_simple_opposite_face.py
+  - research/r24-common-prefix/review-20260919-sonnet-q3-centered-five-one.md
+  - research/r24-common-prefix/review_20260919_sonnet_q3_centered_five_one.py
 
 - id: R27_Q3_FULL_FIVE_ONE_EXCLUSION
   status: INDEPENDENT-PASS
