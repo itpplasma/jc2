@@ -3404,6 +3404,7 @@ nodes:
 - id: R29_Q3_TRIPLE_TWO_ONE_PARTIAL
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/20-triple-two-one-double-partial-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-partial.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the reviewed position-honest partial reduction for the fixed normalized packet-13 q=3, ell=0, r=2 opposite-face partition [3,2,1].
@@ -3414,10 +3415,13 @@ nodes:
   - research/r29-local-repeated-root-polar/20-triple-two-one-double-partial-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_root_partial.py
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_partial.py
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-partial.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_partial.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_EXCEPTIONAL_DOUBLE_ZERO
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/22-triple-two-one-double-exceptional-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-exceptional-double-zero.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_PARTIAL, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Bound the exceptional C1=2h^3q branch of the [3,2,1] allocation with a double zero of the global quadratic band at the double root.
@@ -3427,10 +3431,13 @@ nodes:
   - research/r29-local-repeated-root-polar/21-triple-two-one-double-exceptional-staircase.md
   - research/r29-local-repeated-root-polar/22-triple-two-one-double-exceptional-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_exceptional.py
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-exceptional-double-zero.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_exceptional_double_zero.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_FIRST_CONTACT
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/24-triple-two-one-simple-zero-first-contact-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-first-contact.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_PARTIAL, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the first exact Hensel/contact reduction in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3440,10 +3447,13 @@ nodes:
   - research/r29-local-repeated-root-polar/23-triple-two-one-simple-zero-first-contact.md
   - research/r29-local-repeated-root-polar/24-triple-two-one-simple-zero-first-contact-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_first_contact.py
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-first-contact.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_simple_first_contact.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_LATER_FILTER
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/26-triple-two-one-simple-zero-later-filter-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-later-filter.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_FIRST_CONTACT, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the exact g6/g7 later-contact filter in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3453,10 +3463,13 @@ nodes:
   - research/r29-local-repeated-root-polar/25-triple-two-one-simple-zero-later-filter.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_later_filter.py
   - research/r29-local-repeated-root-polar/26-triple-two-one-simple-zero-later-filter-luna-review.md
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-later-filter.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_simple_later_filter.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G8_FILTER
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/27-triple-two-one-simple-zero-g8-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-g8-filter.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_LATER_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the exact g8 and H5=0 resultant filters in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3466,10 +3479,13 @@ nodes:
   - research/r29-local-repeated-root-polar/26-triple-two-one-simple-zero-g8-filter.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g8_filter.py
   - research/r29-local-repeated-root-polar/27-triple-two-one-simple-zero-g8-luna-review.md
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-g8-filter.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_simple_g8_filter.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G9_FILTER
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/29-triple-two-one-simple-zero-g9-luna-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-g9-filter.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G8_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the exact g9 filter in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3478,6 +3494,8 @@ nodes:
   files:
   - research/r29-local-repeated-root-polar/28-triple-two-one-simple-zero-g9-filter.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g9_filter.py
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-g9-filter.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_simple_g9_filter.py
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_SHARED_G10_FILTER
   status: EXACT-COMPUTATION-SCOPED
