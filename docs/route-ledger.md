@@ -1614,6 +1614,18 @@ same sparse P-only control has primary/opposite/affine orders `27/45/9`.
 This is a fixed-P restriction; m>=3, retained-prefix P, source transport and
 any universal capacity statement remain open.
 
+## R30 q=3 repeated-profile closure — 19 September 2026
+
+Notes 85/93 independently audit the actual-scale step behind the opposite-face
+coupling. The top homogeneous row of a full Keller mate forces the actual Q
+degree to be `5*m_*` with a nonzero `(x^2 y^3)^(m_*)` corner; exact reduced
+r=2 then makes `m_*` odd. The two coordinate leading rows and
+`A0^m=kappa*H0^2` exclude distinct `[3,3]` and `[3,2,1]` profiles. The
+review repaired only the y-chart determinant sign (`+tau^(-2)`), which leaves
+the ODE unchanged. The first unsupported bridge is still identifying an
+advertised rectangle scale with the actual reduced scale and corner; `[6]`,
+`[4,2]`, even scales, degree drops and lower Keller rows remain open.
+
 ## R30 P-only capacity saturation control — 19 September 2026
 
 Notes `capacity-saturation-family-20260919.md` and `90-capacity-saturation-family-luna-review.md`
@@ -1627,3 +1639,18 @@ P-only stress test: it refutes a strict capacity inference from moving-prefix
 geometry alone, but is neither a Keller source nor a refutation of the
 canonical-kernel theorem. The remaining source bridge and resonant mate
 sectors are explicit.
+
+## R30 smooth-family global mate obstruction — 19 September 2026
+
+Notes `smooth-family-global-mate-obstruction-20260919.md` and
+`92-smooth-family-global-mate-obstruction-luna-review.md` classify a broader
+smooth moving-center family `P=y^(2n+2)(x*y^b-1)^2+2*d*y*(x*y^b-1)`.
+The explicit source algebra has no affine critical points. In the exact chart
+the local equation is `V^2-d^2*t^(2n)` with source determinant
+`t^(b+n-1)`, so the reviewed resonance test excludes `2n` not dividing
+`b+n`. In the resonant cases the finite Laurent chain gives an explicit
+rational primitive; its pole at one reduced zero-fiber component cannot be
+cancelled by a function of `P` without creating poles on the other components.
+Thus this whole displayed family has no polynomial mate. It is a reviewed
+source-family restriction, not a reduction of arbitrary RNS input or the full
+resonant canonical kernel.

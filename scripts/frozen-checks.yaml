@@ -1339,6 +1339,18 @@ R30_P_ONLY_CAPACITY_SATURATION_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.38
+R30_Q3_REPEATED_PROFILE_CLOSURE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_repeated_profile_closure.py
+  cwd: .
+  expect: q3 profile exclusion is conditional on exact reduced RNS scale and corners
+  files:
+    research/r30-general-polar-rules/85-q3-repeated-profile-closure.md: cfddac04396cb877334d42d1aeff22e2b4c35a6c0044d97fdc922dfe8cf924b2
+    research/r30-general-polar-rules/check_q3_repeated_profile_closure.py: 38db9bee581eb8adb75abd93d504a4eb0e76bde905a0f0ab2bc4b00e40bcf5aa
+    research/r30-general-polar-rules/93-q3-repeated-profile-closure-luna-review.md: 59b3686ac5d608a18b1a0f487282a5b9576c9446743d86e64c7bd7da22b9d00e
+  provenance: gate-run
+  result: PASS
 R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION:
   cap_seconds: 300
   command:
@@ -1349,6 +1361,18 @@ R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION:
     research/r30-general-polar-rules/86-q3-actual-q-mixed-polar-obstruction.md: 861fcdf3a5709b9c85989ce50c2505a93d4cff087264c284c2f1a45d07b92730
     research/r30-general-polar-rules/89-q3-actual-q-mixed-polar-luna-review.md: 94a7240f208f0c9ab54e465bcda88eef6f532aeaa9848cb7bae269f80db207f6
     research/r30-general-polar-rules/check_q3_actual_q_mixed_polar.py: 48d7ee58a10088499b0fcdb705e7a418eeb7ca56b7a6db580868d760df2ecfd8
+  provenance: gate-run
+  result: PASS
+R30_SMOOTH_FAMILY_GLOBAL_MATE_OBSTRUCTION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_global_mate_descent_family.py
+  cwd: .
+  expect: PASS smooth-family local/global mate controls; author proof review pending
+  files:
+    research/r30-general-polar-rules/smooth-family-global-mate-obstruction-20260919.md: 7f91497f41864fc5665642f20f4d9466f8a7db38dd3acfa725a78d4aa79a929c
+    research/r30-general-polar-rules/check_global_mate_descent_family.py: d9d502ad87fd72418aaf570139d061edc526d9e72aceae54d974e0e0aa7cdab3
+    research/r30-general-polar-rules/92-smooth-family-global-mate-obstruction-luna-review.md: fbbe34d8ff7ca0ce75b2244da59abe8ff3eb1e2a7370f85f01e16ca3bbaa733e
   provenance: gate-run
   result: PASS
 R30_Q3_C0_DOUBLE_P7_FILTER:

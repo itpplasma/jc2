@@ -1632,6 +1632,20 @@ nodes:
   - research/r30-general-polar-rules/89-q3-actual-q-mixed-polar-luna-review.md
   checker: research/r30-general-polar-rules/check_q3_actual_q_mixed_polar.py
 
+- id: R30_Q3_REPEATED_PROFILE_CLOSURE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/93-q3-repeated-profile-closure-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_OPPOSITE_FACE_KELLER_COUPLING]
+  statement: Close the distinct-root q=3 [3,3] and [3,2,1] opposite-face profiles after deriving actual reduced mate scale and corner parity.
+  result: "For the literal q=3 P rectangle with an attained P corner and a full Keller mate, the top homogeneous row forces the actual Q scale m_* and a nonzero corner; on the exact reduced r=2 interface m_* is odd. The reviewed opposite-face coupling then excludes distinct [3,3] and [3,2,1] profiles in both coordinate charts. Collision survivors [6] and [4,2] and all degree-drop branches remain."
+  boundary: "Independent-pass only after the advertised rectangle scale is identified with the actual reduced Q scale and its nonzero northeast corner. It does not close [6], [4,2], even scales, lower Keller rows, prefixes, affine submersion, the source bridge, or JC2. The y-chart determinant sign was repaired textually without changing its ODE."
+  files:
+  - research/r30-general-polar-rules/85-q3-repeated-profile-closure.md
+  - research/r30-general-polar-rules/check_q3_repeated_profile_closure.py
+  - research/r30-general-polar-rules/93-q3-repeated-profile-closure-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_repeated_profile_closure.py
+
 - id: R30_P_ONLY_CAPACITY_SATURATION_CONTROL
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/90-capacity-saturation-family-luna-review.md
@@ -1645,6 +1659,20 @@ nodes:
   - research/r30-general-polar-rules/check_capacity_saturation_family.py
   - research/r30-general-polar-rules/90-capacity-saturation-family-luna-review.md
   checker: research/r30-general-polar-rules/check_capacity_saturation_family.py
+
+- id: R30_SMOOTH_FAMILY_GLOBAL_MATE_OBSTRUCTION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/92-smooth-family-global-mate-obstruction-luna-review.md
+  lane: R27-A
+  depends_on: [R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION]
+  statement: Classify polynomial mates for the all-parameter smooth moving-center family and audit its rational primitives and global descent.
+  result: "For W=x*y^b-1 and P=y^(2n+2)W^2+2*d*y*W with n,b>=1 and d!=0, the source is smooth with an explicit gradient Bezout certificate. The moving chart gives V^2-d^2*t^(2n); nonresonant b not congruent to n modulo 2n has no polynomial mate, while resonant b=(2j+1)n has an explicit rational primitive whose componentwise pole prevents a polynomial mate."
+  boundary: "Independent-pass for this displayed smooth family and its local/global mate analysis. It does not reduce arbitrary RNS sources to the family, close the full resonant canonical kernel, or prove JC2."
+  files:
+  - research/r30-general-polar-rules/smooth-family-global-mate-obstruction-20260919.md
+  - research/r30-general-polar-rules/check_global_mate_descent_family.py
+  - research/r30-general-polar-rules/92-smooth-family-global-mate-obstruction-luna-review.md
+  checker: research/r30-general-polar-rules/check_global_mate_descent_family.py
 
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
@@ -1742,6 +1770,7 @@ nodes:
   - R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION
   - R27_Q3_FULL_FIVE_ONE_EXCLUSION
   - R30_Q3_OPPOSITE_FACE_KELLER_COUPLING
+  - R30_Q3_REPEATED_PROFILE_CLOSURE
   statement: Determine whether any literal RNS source carrying a surviving q=3 residual multiplicity profile can satisfy the Keller-component submersion condition (P_x,P_y)=C[x,y]. In the complete smallest r=2 ell=0 cell it is enough next to analyze the repeated-root strata Disc(A0)=0 of the opposite degree-six face. If a critical-point-free witness survives, send it to the R28 generic-time and vertical-polar filters.
   success_condition: Prove every q=3 ell=0,1 source has an affine critical point, or reduce all survivors to a finite explicit singular-face list that is eliminated by a P-only global invariant.
   falsification_condition: Construct an exact critical-point-free q=3 leaking source satisfying the literal RNS hypotheses.

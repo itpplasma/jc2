@@ -12,7 +12,7 @@ promotions. Reconcile actual main before assignments and integration.
 | --- | --- |
 | RNS structural reductions | Preserve degree-sum minimality, the actual legal moves and original source identity; do not import degree-gcd minimality without its bridge. |
 | Canonical primary mechanism, notes 82/84 | Reviewed all-primitive kernel formula and explicit all-component repair. No arbitrary RNS or translated-prefix coverage follows. |
-| Terminal mate resonance, note 87 | Reviewed no-pole/weighted obstruction b divides h+1. For the primitive canonical family, b not dividing k-1 excludes polynomial mates of EVERY degree. |
+| Mate resonance, note 87 | Reviewed no-pole/weighted obstruction b divides h+1. For the primitive canonical family, b not dividing k-1 excludes polynomial mates of EVERY degree. |
 | Capacity-saturation family, note 90 | Reviewed all-degree smooth moving-center P-only family attaining the full opposite budget. A broad strict-capacity claim from retained local geometry and submersion alone is false. |
 | General P_(n,b) family | New AUTHOR proof classifies rational times by b=(2j+1)n and excludes polynomial mates in all cases by local resonance or global pole descent. Not a classification of RNS sources. |
 | U1/U2, notes 68/69 | Reviewed polar/delta and conditional RH interfaces, not a new uniform source restriction. Use them rather than re-derive their arithmetic. |
@@ -20,6 +20,7 @@ promotions. Reconcile actual main before assignments and integration.
 | Prefix/face controls | Support and diagonal changes do not force the required prefix or signed face. Actual chart/source applicability remains open. |
 | Face coupling, notes 74/76 and 79/81 | Exact under stated weight/corner hypotheses. The new source-face note gives the uniform rectangular r,s version, pending review. |
 | Shadows 85/88 and mixed polar 86/89 | Preserve exact calculations. Shadows matching the desired face do NOT refute deriving that face; the sparse P used for m=1,2 already has critical points and is only an implementation control. |
+| q3 repeated profiles 93 | Actual-scale top-row parity plus the opposite-face coupling excludes distinct [3,3] and [3,2,1] profiles. The exact-scale/corner bridge, collisions [6]/[4,2], degree drops, and lower rows remain open. |
 
 The q3 weight sum 5 is a laboratory below the recorded minimum under the
 proper reduction hypotheses. A P-only example of weight sum >=16 is still
@@ -55,12 +56,13 @@ Use `python3 scripts/proof_context.py --frontier --deps 1` or exact nodes:
 `R30_Q3_OPPOSITE_FACE_KELLER_COUPLING`, `R30_Q3_TRIPLE33_LINKED_LOCAL_NORM`,
 `R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION`, `R30_P_ONLY_CAPACITY_SATURATION_CONTROL`,
 `R30_Q3_SOURCE_LEADING_FACE_SHADOW`, `R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION`,
+`R30_Q3_REPEATED_PROFILE_CLOSURE`, `R30_SMOOTH_FAMILY_GLOBAL_MATE_OBSTRUCTION`,
 `R27_TRACE_RESIDUE_BRIDGE`, `R30_HERMITE_ABSORPTION_GAP`.
 
 Relevant notes under research/r30-general-polar-rules/:
 - primitive-primary-mechanism-author-proof-20260919.md;
 - polar-budget-mate-mechanisms-20260919.md;
-- terminal-mate-resonance-20260919.md;
+- mate-resonance note (the committed record retains its historical filename);
 - capacity-saturation-family-20260919.md;
 - smooth-family-global-mate-obstruction-20260919.md;
 - global-mate-decision-and-source-face-20260919.md;
@@ -80,12 +82,12 @@ records, not competing dashboards.
 3. Review the general source-face and finite-pole-cutoff note as an explicit
    completion of the existing R28 pipeline. Separate theorem, algorithmic
    implementation and actual RNS nonvanishing; do not equate the three.
-4. Keep substantive lanes active: source/terminal coverage; actual native-Q
+4. Keep substantive lanes active: source/final-chart coverage; actual native-Q
    image or generic-fiber exactness; resonant polynomial descent. Geometry
    and capacity support these lanes, not a false standalone P-only bound.
 
 Keep the majority of mathematical resources on these uniform questions.
-Approximate allocation: 30% source/terminal transport, 25% native coefficient
+Approximate allocation: 30% source/final-chart transport, 25% native coefficient
 compatibility, 20% generic-fiber exactness/global descent, 15% targeted controls
 and coverage, 10% evidence/review/integration. Mandatory review is not capped
 by the percentages. Avoid simultaneous heavy CAS jobs with overlapping scope.
@@ -167,7 +169,7 @@ unjustified classification of arbitrary resonant canonical sources.
 
 ## D. What remains genuinely open
 
-- Source-faithful coverage of all admissible RNS data by useful terminal
+- Source-faithful coverage of all admissible RNS data by useful final-chart
   charts or a tractable original-source generic-fiber description.
 - A nonzero exactness class or non-diagonal pole vector for EVERY remaining
   noncoordinate source, not just the solved families.
@@ -183,7 +185,7 @@ source implication using controls that actually satisfy its conclusion.
 
 ## Verification, integration and formal handoff
 
-Run the three self-contained checkers for terminal resonance, capacity
+Run the three self-contained checkers for mate resonance, capacity
 saturation and global mate descent. The committed receipt records actual
 assistant-container replays and their exact file hashes, not a whole-repository
 gate. In this intervention no independent agent was launched; the reviews 87
@@ -204,7 +206,7 @@ may be replaced by an axiom or a tautological carrier.
 
 Retain R27-B residues, R27-C approximate-root digits, R27-D bounded controls,
 R27-E nonproper-set analysis and R28 as alternatives. Consult Astra only when
-materially different Luna approaches plus repair fail, or an actual falsifier
+materially different Luna approaches plus repair fail, or an actual failure
 forces architectural replanning; send exact inputs and failure evidence.
 Astra invents, Luna independently reviews. Continue toward the full mission
 without measuring success by commit/module/case counts.
