@@ -1909,3 +1909,11 @@ of all mixed-negative Laurent moments at an ordinary node. The bounded node
 projector/residue/T0 checker passes. This remains an actual-Keller and
 ordinary-node result; source-forced mixed moments, singularity coverage and
 the TR-4/TR-7 source-realization bridge are OPEN.
+
+The trace-ideal/codifferent packet 07 is now independently reviewed by Luna
+126. Its finite trace-ideal containment and codifferent module inclusion pass
+under the finite-flat normalization supplied by packet 05. The valuative
+inequality also passes conditionally, but an application must compute the
+actual retained-prime localization `(J_k)_q=(c^k)` and certify the
+analytic-to-algebraic valuation adapter. No source-uniform valuation deficit,
+unibranch/infinity coverage or unrestricted JC2 conclusion is claimed.

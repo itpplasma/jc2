@@ -27,7 +27,7 @@ a new commit or task decomposition does not promote mathematical status.
 | Intrinsic/cyclic 01/04; review 121 | Passed at stated submersion/constant-field/smooth-fiber/cutoff scope, including all-h bridge and component-principal-part formula. Not a whole-cokernel identification. Classical prior art is recorded in 06. |
 | Trace module 02; review 122 | Preserve Luna's repaired actual-Keller trace-module, DVR, point-defect, complement-length and node-moment PASS and bounded checker. Do not overwrite the repair or widen its scope. |
 | Reconstruction screen 03; review 123 | Passed all-mate-degree exclusion for first components affine in a polynomial source coordinate on proper affine enlargements, including affine-linear P in Y_a generators. |
-| Multibranch/trace ideal 05/07 | AUTHOR retained-sheet incidence, local-inertia adapter, trace-ideal/codifferent and valuative tests. Fresh review still required; no forced global violation or unibranch/infinity coverage. |
+| Multibranch/trace ideal 05/07 | Luna review 126 passes the trace-ideal/codifferent chain and valuative implication at its stated finite-flat scope, conditional on certifying retained-divisor localization and the analytic-to-algebraic valuation adapter. Retained-sheet incidence and local inertia in 05 still await review; no forced global violation or unibranch/infinity coverage. |
 | Boundary-degree screen 08 | AUTHOR: finite Y_a reconstruction requires each boundary coordinate degree >=N-1=C+2>=3. Excludes boundary-degree<=2 first components at every mate degree and monomial (m,m+1) cusp images. Upstream surface facts are dependencies. |
 
 The q3 weight sum 5 is a laboratory; a P-only weight sum >=16 is not a Keller
@@ -54,7 +54,7 @@ polar, prefix, resonance and source-face seeds and their evidence records.
    The next q3 task is the source/passport-to-H1--H3 bridge, not more already
    solved fixed-cell partitions. Continue genuine mixed/resonant source work.
 5. On established all-irreducible fibers, stop looking for vertical torsion.
-   Attack the distinguished generic class or positive mate degree. Read 06:
+   Analyze the distinguished generic class or positive mate degree. Read 06:
    connection acyclicity itself is not a new Keller-specific condition.
 6. Inspect active owners, outputs and actual heads before assigning anything.
    Refine existing workers; do not launch duplicates because an old chat or
@@ -126,14 +126,14 @@ that must all be solved for one proof.
 | A native | Use 121 to force a generic nonzero time class or a non-diagonal component principal part on actual sources. | Computability/cokernel size is mistaken for nonvanishing. |
 | B traces | Use repaired 122, then review/apply 05/07 to source multiplication and trace ideals. | Treat scalar traces as a ring or discard the compatible separate-cyclic control. |
 | C surfaces/topology | Couple actual retained/missing divisors, valuations and node inertia to same-map braid data; test 06's key-form source adapter. | Use only a dual graph/Betti count or assume an analytic contraction algebraic. |
-| D irreducible fibers | Preserve 115/121; attack the generic distinguished class or mate degree after vertical descent. | Irreducibility, a slice or bijective connection is declared sufficient. |
+| D irreducible fibers | Preserve 115/121; analyze the generic distinguished class or mate degree after vertical descent. | Irreducibility, a slice or bijective connection is declared sufficient. |
 | E components | Preserve 120; seek higher-degree dominance from an actual family and certified local geometry. | Promote sampling or a singular-identity tangent count to all components. |
 | F reconstruction | Use reviewed 123; review 08 before new CAS. Require sufficient boundary degree, no source-affine reduction, submersion and finite-map provenance. | Increase Q degree for an excluded P or report a local/non-Keller shadow as a pair. |
 
 ## E. Small cross-domain obligations
 
 All packets are under `research/r30-general-polar-rules/frontier-cross-domain-20260919/`.
-Task IDs refine existing workers, not a second scheduler.
+Task IDs refine existing research agents, not a second scheduler.
 
 | Tasks | Packet / owner lane | Output |
 | --- | --- | --- |
@@ -146,7 +146,7 @@ Task IDs refine existing workers, not a second scheduler.
 | TD-1/2 | 07; C+B reviewers | Trace-dual containment, actual retained-prime ideal, analytic/algebraic valuation scope. |
 | RS-4; TD-3/4 | 05/07; existing CAS+geometry | Supplied normalizer ideal/residue certificate or valuation deficit with explicit finite k. Passing is not realizability. |
 | RS-5/6; TD-5; BD-5 | 05/07/08; discovery | Force a violation, treat unibranch/infinity, or prove actual-source coverage. Universal parents stay OPEN. |
-| KF-1/2 first | 06; one geometry worker | Prove an algebraic-contraction or polynomial-curve source adapter BEFORE key-form CAS. |
+| KF-1/2 first | 06; one geometry research agent | Prove an algebraic-contraction or polynomial-curve source adapter BEFORE key-form CAS. |
 | HIST/LIT; exact shuffle lead | 06; shared synthesis | Cache a full history/failure/import manifest once. Audit the prescribed Markov transition contract before exact feasibility tests. |
 
 Each task names quantified input, conclusion, parent hypothesis, mandatory

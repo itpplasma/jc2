@@ -4525,6 +4525,18 @@ nodes:
   - research/r30-general-polar-rules/122-trace-defect-review/check_node_mixed_block.py
   checker: research/r30-general-polar-rules/122-trace-defect-review/check_node_mixed_block.py
 
+- id: R30_TRACE_IDEAL_CODIFFERENT_VALUATIVE_TEST
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/126-trace-ideal-review/126-trace-ideal-review.md
+  lane: R27-B
+  depends_on: [R30_TRACE_IMAGE_POINT_DEFECT_NODE_MOMENTS]
+  statement: Establish the finite trace-ideal containment, codifferent module inclusion and conditional valuative inequality for retained divisors over a multibranch nonproper value.
+  result: "Luna review 126 passes packet 07 equations (2)--(4) under packet 05 finite-flat normalization, and passes the deduction (5)--(6) once the actual retained-prime localization (J_k)_q=(c^k) and analytic-to-algebraic valuation adapter are independently certified. The unit factor, trace-module distinction and separate-factor controls are preserved."
+  boundary: "No source-uniform valuation deficit or normalizer obstruction follows. The retained-divisor equality and valuation-field adapter are the first non-automatic application obligations; unibranch, infinity and global source coverage remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/07-trace-ideal-codifferent-and-valuative-test.md
+  - research/r30-general-polar-rules/126-trace-ideal-review/126-trace-ideal-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
