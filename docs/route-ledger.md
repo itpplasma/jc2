@@ -1299,3 +1299,23 @@ actual joint native coefficient-to-Hermite-jet image and the toric/projective
 polar conservation law. Do not aggregate contacts belonging to different
 critical values into one fiber, and do not replace the native coefficient
 image by independent toy jets.
+
+## R30 all-partition q=3 fixed-cell synthesis — 19 September 2026
+
+Notes 56 and 57 provide an independently reviewed reconciliation of all eleven
+degree-six opposite-face partitions at the literal normalized packet-13 cell
+`q=3, ell=0, r=2`. The frozen manifest covers `[1^6]`, `[6]`, `[5,1]`,
+`[4,2]`, `[4,1,1]`, `[3,3]`, `[3,2,1]`, `[3,1,1,1]`, `[2,2,2]`,
+`[2,2,1,1]`, and `[2,1,1,1,1]`. Seven named repeated-root syntheses are
+`INDEPENDENT-PASS` at their recorded scopes. The squarefree budget row and the
+`[2,1,1,1,1]` fiber/delta row remain `CONDITIONAL`; their reviews do not
+promote those graph statuses.
+
+The aggregate node `R30_Q3_ALL_PARTITION_FIXED_CELL_SYNTHESIS` is therefore
+`CONDITIONAL`. Its hypotheses retain nonzero leakage, pairwise root separation,
+affine submersion/reduced fibers, finite contacts, and the inherited 24-unit
+opposite-infinity budget. The first unsupported implication is still the open
+source-to-chart/passport transport (with diagonal normalization only a
+conditional coordinate lemma). Collisions, leakage-zero strata, other
+passports/cells, endpoints, and unrestricted JC2 remain open. This entry is a
+bounded evidence reconciliation, not an end-to-end q=3 theorem.

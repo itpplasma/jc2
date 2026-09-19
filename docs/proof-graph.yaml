@@ -3662,6 +3662,18 @@ nodes:
   - research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
   checker: research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
 
+- id: R30_Q3_ALL_PARTITION_FIXED_CELL_SYNTHESIS
+  status: CONDITIONAL
+  review: research/r30-general-polar-rules/57-q3-all-partition-fixed-cell-synthesis-luna-review.md
+  lane: R27-A
+  depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION, R27_Q3_FULL_FIVE_ONE_EXCLUSION, R30_Q3_FOUR_TWO_COMPLETENESS_SYNTHESIS, R30_Q3_FOURFOLD_ALLOCATION_SYNTHESIS, R29_Q3_TRIPLE_PARTITION_SYNTHESIS, R30_Q3_TWO_TWO_TWO_COMPLETENESS_SYNTHESIS, R30_Q3_TWO_TWO_ONE_ONE_COMPLETENESS_SYNTHESIS, R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER]
+  statement: Reconcile the reviewed evidence for all eleven degree-six opposite-face partitions in the literal normalized packet-13 q=3, ell=0, r=2 cell.
+  result: "At the fixed packet-13 cell with nonzero leakage, pairwise-separated roots, affine submersion/reduced fibers, finite contacts and inherited opposite-infinity budget 24, every degree-six partition is represented. The seven named repeated-root syntheses are independently passed at their recorded scopes; the squarefree [1^6] budget row and [2,1,1,1,1] fiber/delta row remain conditional."
+  boundary: "This is a bounded fixed-cell reconciliation, not a source-to-chart or arbitrary-passport theorem. It does not close the source/normalization bridge, collisions, leakage-zero strata, other cells/passports, r>2, ell=1, the immersed endpoint, or unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/56-q3-all-partition-fixed-cell-synthesis.md
+  - research/r30-general-polar-rules/57-q3-all-partition-fixed-cell-synthesis-luna-review.md
+
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN
   review: pending
