@@ -12,7 +12,7 @@ c08f6584 and c7772a54. They do not promote an author result or old review.
 | RNS structural reductions | Preserve degree-sum minimality, legal moves and original source identity; degree-gcd minimality is not a substitute. |
 | Canonical primary 82/84; mate resonance 87 | Reviewed primitive formula and (b\mid h+1) test under their source charts; translated prefixes and resonant sectors remain open. |
 | Capacity 90; (P_{(n,b)}) family | Smoothness/retained geometry alone does not give strict capacity; the family is not all RNS. |
-| q3 audits 93,95,97,99 and consumer 102/103 | Actual-scale and endpoint consequences are conditional on H1–H3; the fixed-cell inventory is not an unrestricted q3 theorem. |
+| q3 audits 93,95,97,99 and consumer 102/103 | Actual-scale and endpoint consequences are conditional on H1–H3; exact boundary control 107 refutes support, residual, translation and target-shear shortcuts. The fixed-cell inventory is not an unrestricted q3 theorem. |
 | Resonance compiler and separable classification | AUTHOR proofs of the principal module, recursive formal rows, first native moment, and the displayed separable subclass. Mixed terms require the full compiler. Independent control 105 passes finite module/gauge/recursion checks. |
 | Global pole cutoff and quadratic solver | AUTHOR (\deg E\le D(D-1)) bound and exact quadratic rational stage; boundary checker passes finite separable/residue/branch controls, but neither supplies arbitrary-source polynomial descent. |
 | Rectangle/shear 100/101 | Under an attained P rectangle, the actual Q rectangle and odd-scale reduction follow; passport, prefix and residual hypotheses remain open. |

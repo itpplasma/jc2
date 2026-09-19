@@ -1618,6 +1618,19 @@ R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT:
     research/r30-general-polar-rules/check_q3_source_face_applicability.py: d4e8d70883a8bbcfb0d89ce933cfce49decdfe3f352cc802719c81da787b686b
   provenance: gate-run
   result: PASS
+R30_Q3_SOURCE_H13_BRIDGE_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/107-q3-source-h13-bridge/check_q3_source_h13_bridge.py
+  cwd: .
+  date: '2026-09-19'
+  expect: 'scope: exact non-Keller controls; no universal source-to-H1--H3 bridge'
+  files:
+    research/r30-general-polar-rules/107-q3-source-h13-bridge/check_q3_source_h13_bridge.py: ce700d4e58f25affcb3a0c93ed3600477430cba5271f79ab2a9fdbfcd1341746
+    research/r30-general-polar-rules/107-q3-source-h13-bridge/q3-source-h13-bridge-control.md: 587ac77f4a961dd67c74677d9b61e246e462220961c9e97a1b3caa8fbb107ed0
+  provenance: gate-run
+  result: PASS
+  seconds: 0.4
 R30_Q3_SOURCE_LEADING_FACE_OBSTRUCTION:
   cap_seconds: 300
   command:

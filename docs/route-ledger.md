@@ -1795,3 +1795,10 @@ three native-source outcomes (`I=(1)`, torsion, and free obstruction), and two
 legal source/target transports pass exactly. This is a yellow control only:
 the source-pencil completeness theorem and the implication from minimal RNS
 source to nonzero/free target class remain open.
+
+The independent 107 q3 source/H1-H3 control rejects four tempting adapters:
+support bounds do not ensure an attained corner, nonzero residual does not
+ensure affine submersion, source translation cannot erase a nonconstant prefix,
+and target shears preserve `J`/`C[P,Q]` while changing the support data required
+by H2/H3. These are exact boundary controls, not a source-to-packet theorem;
+the literal Keller passport implication remains open.
