@@ -750,7 +750,10 @@ R27_Q3_FULL_FIVE_ONE_EXCLUSION:
   date: '2026-09-19'
   files:
     research/r24-common-prefix/17-q3-five-one-Bzero-exclusion.md: e7c305fe6bca1e37b1b6b37a5e8a6bfb1beaadbcde9ed61b89b69307357bfe63
-    research/r24-common-prefix/18-q3-full-five-one-exclusion.md: 674798841525fbeba609cc3b03a42124d7faec7c956d66198af208ad1a99ea17
+    research/r24-common-prefix/18-q3-full-five-one-exclusion.md: 246d55363c28c01685b9d1fce307628da5417922c8b3abf9b2217d5fd7a39b99
+    research/r24-common-prefix/audit-20260919-sonnet-five-one.md: 174605c97d2eb4e24e69928d5203bc75cecf6cfbad8f7cca87ca436824ca366a
+    research/r24-common-prefix/audit_20260919_sonnet_five_one.py: 4b26dc92b3235f8d99db41056ab96bea583e284a44fcb25b6dcc88ef8f763de8
+    research/r24-common-prefix/audit_20260919_sonnet_five_one_groebner.sage: 55d190a28a99f753e555b571ac70e471aa55bb1ca64725ea42b8a74df9d54103
     research/r24-common-prefix/check_q3_five_one_Bzero.py: cb2c2daf170caebeb0599dbf4a813cf6593b10dcf589affe954b68635b87b88b
     research/r24-common-prefix/check_q3_full_five_one_hensel.py: 1a1c08f6e978389ed1d20c85c1c383b5c957ba616b88461053b1f6acb50ac82c
     research/r29-local-repeated-root-polar/01-fivefold-translated-newton-reduction.md: d33866485520a9ab01addc698fd9ba2bf868f2b6cfd7bf011489dde0ccccb47e
@@ -759,7 +762,7 @@ R27_Q3_FULL_FIVE_ONE_EXCLUSION:
     research/r29-local-repeated-root-polar/check_fivefold_translated_newton_reduction.py: bbe6ee7ff84cd3304cb6ca3ebd9acee5f028755dd952130f89854f0d56932355
   provenance: gate-run
   result: PASS
-  seconds: 38.02
+  seconds: 39.26
 R27_Q3_SMALLEST_POLAR_BUDGET:
   cap_seconds: 300
   command:
