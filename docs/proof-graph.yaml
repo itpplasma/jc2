@@ -1403,6 +1403,24 @@ nodes:
   - research/r24-common-prefix/review-20260919-sonnet-q3-normalization-bridge.md
   - research/r24-common-prefix/review_20260919_sonnet_q3_normalization_bridge.py
 
+- id: R27_Q3_SOURCE_BRIDGE_OBSTRUCTION_CONTROL
+  status: INDEPENDENT-PASS
+  lane: R27-A
+  owner: coordinator
+  review: research/r24-common-prefix/25-q3-source-bridge-current-main-obstruction-luna-review.md
+  depends_on:
+  - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
+  - R24_TERMINAL_TRANSVERSE_RECURRENCE
+  - R24_TERMINAL_SELF_INTERACTION_RESONANCE
+  - R27_Q3_ARBITRARY_DEPTH_SHADOW
+  - R27_Q3_DIAGONAL_NORMALIZATION_BRIDGE
+  statement: Record the source-faithful obstruction to closing the q=3 passport-to-packet bridge by diagonal normalization or support/face data alone.
+  result: "Diagonal source/target scaling sends each common-prefix coefficient h_k to h_k/(alpha*(a*b)^k), so a nonconstant prefix is preserved if and only if it was nonconstant. The exact native P-only control P_ctrl=K^2+K+x has the literal packet support, maximal-span face and prefix h(T)=1-T^2-T^3+O(T^4), while lambda=b1+d0 remains an explicit nonzero-leakage hypothesis. The bounded controls therefore refute only the diagonal-only/support-only bridge inference; they do not construct a Keller counterexample."
+  boundary: "This is an independently reviewed obstruction/control, not a source-to-chart theorem. The arbitrary RNS passport-to-maximal-span/direct-row/constant-prefix implication remains OPEN; the P-only control is not Keller, and no q=3 or JC2 closure follows."
+  files:
+  - research/r24-common-prefix/24-q3-source-bridge-current-main-obstruction.md
+  - research/r24-common-prefix/25-q3-source-bridge-current-main-obstruction-luna-review.md
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A

@@ -1319,3 +1319,22 @@ source-to-chart/passport transport (with diagonal normalization only a
 conditional coordinate lemma). Collisions, leakage-zero strata, other
 passports/cells, endpoints, and unrestricted JC2 remain open. This entry is a
 bounded evidence reconciliation, not an end-to-end q=3 theorem.
+
+## R27 q=3 source-to-chart obstruction control — 19 September 2026
+
+Notes 24 and 25 are an independently reviewed control for the remaining q=3
+source bridge. Under the legal diagonal source/target map, a common-prefix
+coefficient transforms as
+`h_k -> h_k/(alpha*(a*b)^k)`, so a nonconstant prefix is preserved exactly;
+diagonal normalization cannot remove it. The native polynomial control
+`P_ctrl=K^2+K+x` has the literal `[0,4] x [0,6]` support, maximal-span face,
+and prefix `h(T)=1-T^2-T^3+O(T^4)`. The packet coefficient family also leaves
+the direct scalar `lambda=b1+d0` as an explicit nonzero-residual hypothesis.
+
+This is a useful obstruction, not a counterexample: `P_ctrl` is P-only and is
+not a Keller pair. It falsifies only the inference from support/face data or
+diagonal scaling alone to a constant prefix. The arbitrary RNS
+passport-to-maximal-span/direct-row/constant-prefix bridge remains OPEN, as do
+the source-collision, vanishing-residual, and unrestricted JC2 routes. The
+next q=3 action is a source-faithful proof of the missing prefix/row facts or
+an exact critical-free passport witness with a nonconstant prefix.
