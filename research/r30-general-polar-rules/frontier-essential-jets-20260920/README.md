@@ -14,7 +14,7 @@ Y1/Y3--Y7 work. PLAN.md remains the only live task dashboard.
 | 02-polynomialization-kummer-and-boundary-points.md | Primitive root arithmetic; polynomial auxiliary plane over the actual normalizer reaching every finite point of E; missing divisors are disjoint A1, with at most one specified cyclic quotient point on each; g<e for g>1. | Depends on the author's generic boundary normal form. The normalizer/open-immersion/going-down/quotient argument requires fresh review before use as certified geometry. |
 | 03-horizontal-degree-and-common-source-survivor.md | Generic horizontal n divides e and N, gcd(n,m)=1, with support congruences; central-curve power map; explicit polynomial control and multi-boundary torsor. | The n=g=1 positive-tail class remains. A root-cover torsor is not automatically an original-plane compactification. |
 | 04-simultaneous-missing-sheet-budget.md | For actual missing weights M_i and analytic branch counts b_(i,p), sum_i b_(i,p)M_i<=N at every finite value; boundary purity and Euler consistency. | Uses the new unreviewed disjointness theorem. Its cubic illustration is a calibration, not a live degree frontier; read note05. |
-| 04-monic-key-contraction-and-positive-jet-survivor.md | Concurrent author result: monic normal-monomial basis yields contraction, explicit positive two-term jet exclusions, and a nonmonic survivor. | Separate authorship/provenance at commit65d72fbe; no independent review is implied by listing it here. |
+| 04-monic-key-contraction-and-positive-jet-survivor.md | Author result: monic normal-monomial basis yields contraction, explicit positive two-term jet exclusions, and a nonmonic survivor. | Fresh Luna review passes with scope; global monic-adapter implication and universal positive-jet closure remain open. See the paired review note. |
 | 05-prior-art-and-degree-scope-audit.md | Primary-source reading on Orevkov's cubic exclusion, Makar-Limanov's reported N>=6 bound, and Peretz's geometric-basis framework. | Bibliographic read depths are explicit. This is not a reconstruction of every cited proof. |
 
 The strongest new geometric chain is
@@ -62,7 +62,9 @@ Do not ask for a contradiction from cancellation order or zero residue alone.
 ## Execution and canonical graph status
 
 The frontier author supplied written proofs and tool-grounded source reads.
-No new CAS execution, fresh Luna review, or repository-wide gate was run.
+The monic note now has a fresh Luna review with scope; no repository-wide
+gate was run for that review. Existing replay receipts and review files were
+not overwritten.
 Existing replay receipts and review files were not overwritten.
 
 `graph-additions.yaml` is a reconciled author-level integration handoff,
