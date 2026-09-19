@@ -1351,10 +1351,10 @@ nodes:
   - research/r24-common-prefix/check_q3_arbitrary_depth_shadow.py
 
 - id: R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS
   lane: R27-A
   owner: master
-  review: pending
+  review: research/r24-common-prefix/23-q3-base-luna-review.md
   cross_model_review: research/r24-common-prefix/audit-20260919-sonnet-first-band.md
   depends_on:
   - R27_Q3_ARBITRARY_DEPTH_SHADOW
@@ -1368,6 +1368,19 @@ nodes:
   - research/r24-common-prefix/check_q3_r2_general_first_band.py
   - research/r24-common-prefix/audit-20260919-sonnet-first-band.md
   - research/r24-common-prefix/audit_20260919_sonnet_first_band.py
+  - research/r24-common-prefix/23-q3-base-luna-review.md
+
+- id: R27_Q3_SOURCE_TO_CHART_BRIDGE
+  status: OPEN
+  lane: R27-A
+  owner: coordinator
+  review: research/r24-common-prefix/23-q3-source-bridge-luna-review.md
+  statement: Establish that every literal q=3, ell=0, r=2 RNS passport source entering the smallest-cell route has the maximal-span face, normalized corner, nonzero direct m=1 residual row, and removable constant common prefix required by the packet-13 chart.
+  result: Notes 01--03 assume the maximal-span face and retain a general common prefix; they do not derive m=1, nonzero residual, or a constant prefix from an arbitrary passport source. Note 22 supplies an exact native non-Keller prefix control and a legal diagonal repair only after those hypotheses are supplied.
+  boundary: This is the explicit upstream source-to-chart dependency for the conditional q=3 polar-budget and partition calculations. The diagonal normalization preserves a nonconstant prefix, so no source translation or rational recentering is silently allowed. The bridge remains OPEN.
+  files:
+  - research/r24-common-prefix/22-q3-rns-source-bridge-audit.md
+  - research/r24-common-prefix/23-q3-source-bridge-luna-review.md
 
 - id: R27_Q3_DIAGONAL_NORMALIZATION_BRIDGE
   status: INDEPENDENT-PASS
@@ -1389,6 +1402,7 @@ nodes:
   cross_model_review: research/r24-common-prefix/audit-20260919-sonnet-polar-budget.md
   depends_on:
   - R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
+  - R27_Q3_SOURCE_TO_CHART_BRIDGE
   - R27_Q3_DIAGONAL_NORMALIZATION_BRIDGE
   statement: After the standard normalization of the complete smallest simple-root q=3 ell=0 source cell (u,v;r)=(2,3;2), the full literal source family has a fixed projective gradient-polar intersection 27 at the q=3 infinity point. At the opposite infinity point the intersection is 30 whenever the degree-six opposite-face polynomial A0 is squarefree.
   result: Since both gradient polars have degree nine and their only infinity common points are the two coordinate points, Bezout leaves affine critical length 81-27-30=24 in the squarefree branch (unless the polars share a component, which already fails submersion). Thus every critical-point-free source in this normalized cell must satisfy Disc(A0)=0.
@@ -1401,10 +1415,10 @@ nodes:
   - research/r24-common-prefix/audit_20260919_sonnet_polar_budget.py
 
 - id: R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS
   lane: R27-A
   owner: coordinator
-  review: pending
+  review: research/r24-common-prefix/23-q3-base-luna-review.md
   cross_model_review: research/r24-common-prefix/audit-20260919-sonnet-sixfold.md
   depends_on:
   - R27_Q3_SMALLEST_POLAR_BUDGET
@@ -1419,6 +1433,7 @@ nodes:
   - research/r24-common-prefix/audit-20260919-sonnet-sixfold.md
   - research/r24-common-prefix/audit_20260919_sonnet_sixfold.py
   - research/r24-common-prefix/audit_20260919_sonnet_sixfold_groebner.sage
+  - research/r24-common-prefix/23-q3-base-luna-review.md
 
 - id: R27_Q3_CENTERED_FIVE_ONE_EXCLUSION
   status: AUTHOR-PROOF
@@ -1435,10 +1450,10 @@ nodes:
   - research/r24-common-prefix/check_q3_fivefold_plus_simple_opposite_face.py
 
 - id: R27_Q3_FULL_FIVE_ONE_EXCLUSION
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS
   lane: R27-A
   owner: coordinator
-  review: pending
+  review: research/r24-common-prefix/23-q3-base-luna-review.md
   cross_model_review: research/r24-common-prefix/audit-20260919-sonnet-five-one.md
   depends_on:
   - R27_Q3_CENTERED_FIVE_ONE_EXCLUSION
@@ -1458,6 +1473,7 @@ nodes:
   - research/r24-common-prefix/audit-20260919-sonnet-five-one.md
   - research/r24-common-prefix/audit_20260919_sonnet_five_one.py
   - research/r24-common-prefix/audit_20260919_sonnet_five_one_groebner.sage
+  - research/r24-common-prefix/23-q3-base-luna-review.md
 
 - id: R27_Q3_SUBMERSION_COUPLED
   status: OPEN
@@ -3558,6 +3574,18 @@ nodes:
   - research/r30-general-polar-rules/41-q3-two-two-one-one-same-critical-value-delta-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
+
+- id: R30_Q3_TWO_TWO_ONE_ONE_COMPLETENESS_SYNTHESIS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/49-q3-two-two-one-one-completeness-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET, R30_Q3_TWO_TWO_ONE_ONE_ASYMMETRIC_G567, R30_Q3_TWO_TWO_ONE_ONE_KSAME_DELTA_CLOSURE, R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA]
+  statement: Assemble the reviewed contact-budget, critical-value, generic later-contact, rank-drop and delta controls into a complete conditional closure of the literal root-separated q=3 [2,2,1,1] opposite-face cell.
+  result: "Under the literal packet-13 normalization, pairwise root separation, nonzero leakage, affine submersion/reduced fibers, finite contacts and the fixed 24-unit budget, the quadratic B0 split leaves only two-double-zero contacts with I0+I1=24 and Ii>=6. K0=K1 is excluded by same-fiber delta capacity; K0!=K1 splits into generic S!=1, where both direct g5/g6/g7 systems return [-1], and S=1, where g5+g6 forces {6,18} and the shared-fiber delta budget contradicts capacity. The timed-out g5-only saturation remains OPEN and is not used."
+  boundary: "This is a conditional literal-cell synthesis, not a source-to-packet or normalization theorem. Projection-only probes, retained-pivot charts outside the legal divisor, root collisions, lambda=0, other A0 partitions/passports, r>2, ell=1, and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/48-q3-two-two-one-one-completeness-synthesis.md
+  - research/r30-general-polar-rules/49-q3-two-two-one-one-completeness-luna-review.md
 
 - id: R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER
   status: CONDITIONAL

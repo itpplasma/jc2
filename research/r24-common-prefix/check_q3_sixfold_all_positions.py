@@ -146,10 +146,12 @@ target18=256*(8*alpha**6*C2**5+8*alpha**3*C2**6
 assert s.expand(r18-target18)==0
 # Once r15=0 and d0!=0, C2!=0. Then r16=0 forces alpha=0.
 # At alpha=0 the r18 coefficient is the note-14 contradiction.
-r18_center0=r18.subs(alpha,0)
-r18_center=s.rem(s.Poly(r18_center0,C2),
-                  s.Poly(C2**3+s.Rational(27,4)*d0**2,C2)).as_expr()
-assert s.expand(r18_center-7776*C2*d0**4)==0
+r18_center=s.factor(r18.subs(alpha,0))
+# Reduce modulo the relation 4*C2**3+27*d0**2=0; a direct ``subs``
+# does not rewrite the C2**6 term in SymPy's expression tree.
+r18_mod=s.rem(s.Poly(r18_center,C2),
+              s.Poly(4*C2**3+27*d0**2,C2)).as_expr()
+assert s.expand(r18_mod-7776*C2*d0**4)==0
 
 print("PASS q=3 sixfold exclusion at every opposite-root position")
 print("b!=0 distinguished-branch ideal = 1; b=0 forces alpha=0 then contradicts r18")

@@ -18,10 +18,10 @@ The review's numerical inventories are snapshot measurements, not live counts.
 | Existing result | Honest end-to-end status until reconciliation |
 | --- | --- |
 | RNS reductions / shared-face / residues | Retain recorded scopes; audit the exact arbitrary-input bridge before treating all coverage as settled. |
-| 24-unit budget, [6], [5,1], first-band exclusion | The 24-unit polar-budget calculation now has a conditional independent Luna review at its normalized scope; its source/normalization dependency bridge and the inherited [6], [5,1], first-band closure remain open and require P0 completion. |
+| 24-unit budget, [6], [5,1], first-band exclusion | The 24-unit budget is independently reviewed at its normalized scope, and fresh Luna review now passes the first-band, [6] (with a scoped checker repair), and full translated [5,1] exclusions there. The passport-to-chart/source-prefix bridge remains OPEN. |
 | [4,2] | Several reviewed scoped filters; umbrella graph remains OPEN. Assembly, coverage and evidence reconciliation are explicit obligations. |
 | [4,1,1], [3,*], lower-double-root filters | Preserve local reviews; their full-cell consequences remain conditional on the base budget and source bridges. Note 42/43 records a conditionally reviewed `[2,1,1,1,1]` leaf, and notes 46/47 now give an independently reviewed existing-controls synthesis for the literal normalized `[2,2,2]` cell; neither is an end-to-end closure. |
-| [2,2,1,1] | S=1, generic K0!=K1 and K0=K1 now have scoped reviewed arguments (through a430c5a3). Partition assembly and inherited foundational review/gating remain to certify end-to-end. |
+| [2,2,1,1] | Notes 48/49 give an independently reviewed conditional synthesis of the literal root-separated cell: K0=K1 delta closure, generic S!=1 g5/g6/g7 exclusion, and S=1 rank-drop/delta closure. The source-to-packet bridge and excluded collision/lambda-zero charts remain open. |
 | Generic g5 control | Exact legal (6,6) controls refute g5-only emptiness; they are not submersion or Keller counterexamples. |
 | Sparse toric / smooth contact / Hermite models | Useful scoped ingredients; no unrestricted native theorem or all-strata source bridge. |
 

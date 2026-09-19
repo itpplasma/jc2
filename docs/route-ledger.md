@@ -733,6 +733,18 @@ hypotheses for every RNS passport source or remove the lower common prefix,
 so the source-to-chart implication remains OPEN and is now an explicit graph
 dependency rather than an implicit normalization.
 
+**q=3 source-to-chart audit.** Notes 22 and 23 independently audit the first
+unsupported bridge. Notes 01--03 assume rather than derive the maximal-span
+face, the direct nonzero `m=1` leakage row, and a constant terminal prefix.
+The exact native `Pctrl` control has `h(T)=1-T^2-T^3+...`, so diagonal scaling
+cannot remove a nonconstant prefix; note 20 remains a legal repair only after
+those hypotheses are supplied. The bridge is therefore an explicit OPEN node.
+
+**q=3 base reviews.** Note 23 independently passes the first-band exclusion,
+the sixfold exclusion after repairing the sign/remainder assertions in its
+all-position checker, and the full translated `[5,1]` exclusion, all at the
+normalized packet scope. No source-to-passport or unrestricted claim follows.
+
 ### R28 exact two-stage mate obstruction
 
 R28 packets 01-04 bank:
@@ -916,6 +928,17 @@ source/normalization bridge and every other passport remain outside scope.
 **R30 q=3 `[2,2,1,1]` `S=1` rank-drop `g5/g6` filter.** Notes 27 and its Luna review are independently passed. The compatibility split is position-honest: `S=1` forces `a=0` or `a=-1`, and each rank-three `J2/J3` system retains one free packet coefficient. Saturation by `D=T*p*(1-4*p)*L` is non-unit for the necessary two-`g5` system, while adjoining both displayed `g6` equations returns `[-1]` in each stratum. This excludes only simultaneous `g5=g6` at both marked roots; asymmetric later-contact allocations and the generic chart remain open.
 
 **R30 q=3 `[2,2,1,1]` `S=1` rank-drop delta closure.** Notes 28 and 29 are independently passed. The finite filter forces any remaining allocation to `{6,18}`; on the shared high-critical-value fiber, the marked branches contribute delta `9` and at least `2`, exceeding the reviewed away-corner capacity `10`. Thus the entire `S=1` rank-drop chart is closed at the fixed packet scope; generic `S!=1` remains open.
+
+**R30 q=3 `[2,2,1,1]` completeness synthesis.** Notes 48 and 49 are
+independently passed by Luna Max. Under the retained packet-13,
+root-separated, nonzero-leakage, submersion/reduced-fiber and 24-unit-budget
+hypotheses, the exhaustive `B0` split leaves only the two-double-zero case.
+The same-critical-value stratum is excluded by delta capacity; distinct
+critical values use the direct generic g5/g6/g7 unit systems, while `S=1`
+uses the g5+g6 filter followed by the `{6,18}` delta contradiction. The
+g5-only timeout and projection-only probes remain OPEN and are not used as
+certificates. This is conditional literal-cell coverage, not an unrestricted
+q=3 theorem.
 
 **Current use.** The fixed q=3 triple-root frontier is now closed at its stated scope; lower multiplicity-two profiles remain separate open dependencies. R30 is therefore the active post-frontier lane. The reviewed filters below close the fixed q=3 degree-four cells, while note 09 supplies the first exact sparse-seed general theorem. R30-U3/U5 now test whether the sparse formula and contact/Hermite mechanism scale to complete native deformation spaces. Independent Luna review is required before any theorem promotion.
 
