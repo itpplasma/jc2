@@ -119,6 +119,92 @@ z in L because every field embedding L -> L_nu is injective. Do not try to
 prove this false base-change assertion. Find a genuinely different global use
 of P,Q in C[x,y].
 
+ALREADY ATTACKED WITH ASTRA: REPLAY, REPAIR, OR RETIRE
+
+The following routes were already attacked in separate Astra clean-room
+passes. You must explicitly revisit each one: rederive its key identity, try
+one genuinely new repair using the full polynomial-plane hypothesis, and then
+either prove the repair or state its exact first failure. Merely renaming a
+route, or presenting its conditional suffix as a theorem, is not progress.
+
+1. SOURCE-LINE CONDUCTOR AND PAIRED-SHEET ACTION.
+
+For a generic linear source coordinate h and a monic transverse coordinate z,
+the prior pass proposed an eliminant H(h,U,V), a conductor c_h, and
+
+  H_U(h,P,Q)=-Q_z*c_h,
+  H_V(h,P,Q)= P_z*c_h,
+  H_h(h,P,Q)= kappa*c_h.
+
+On an ordered coincidence curve it also derived, from a polynomial primitive G,
+
+  d(G(h,z_2)-G(h,z_1))=-kappa*(z_2-z_1)*dh,
+
+with the ordered cocycle. The finite-end valuation gap was derived, but the
+closure step
+
+  N>1 => a nonzero residue of (z_2-z_1) dh at an h=infinity end
+
+was not proved. The exact Laurent Keller source A1_h x G_m,z with
+P=z^2 and Q=1/(8z^3)-h/(2z) satisfies the action laws and has zero relevant
+residues, so action exactness alone is not a global obstruction. Also not yet
+proved: existence of the conductor adapter in every specialization, and the
+claim that N>1 supplies the required ordered curve. Repair only if these
+missing implications are independently derived for an actual C[x,y] source.
+
+2. ETR / TRACE-ZERO SOURCE EULER RESIDUES.
+
+The prior pass used T=Tr(B), Z=ker(Tr:B->K), the commuting derivations D_U,D_V,
+and a candidate comparison
+
+  H^1(C(T)) ~= H^1(C(A[D^{-1}])) ~= Z/(D_U Z+D_V Z).
+
+It produced missing-divisor residue charges and isolated the forcing target
+
+  (P*D_U+Q*D_V+2)(Z)=Z.
+
+This is an author candidate, not an established input. The first failures are
+the point-supported projector, non-finite-generation and intersection/infinity
+support, the connecting maps, and the radial-surjectivity equation itself.
+The localized rational source B_* with degree two and Tr(t)=1/u is an exact
+control: formal source contractions and action identities do not imply the
+forcing equation on a non-A2 source. Do not assume ETR-1 or radial
+surjectivity; if you cannot repair them, record the exact obstruction and move
+on.
+
+3. TRACE-DUAL / DIAGONAL KERNEL / VALUATION / UNIT ROUTES.
+
+For R=A_(h), S=B tensor_A R, the proposed conductor ideal
+
+  C_h={b in S: Tr(b*S) subset R}
+
+is D_U,D_V- and source-partial-stable, hence conditionally 0 or S. A nonzero
+Hom_R(S,R) conditionally forces S finite, so an actual missing branch gives
+C_h=0 and Hom_R(S,R)=0. This is a useful obstruction to an integral
+retained-sheet counit, not coordinate-trace regularity. The polynomial diagonal
+idempotent Delta has no integral counit; completion descent is false because a
+completed retained projection need not descend. The localized Jacobian-one
+control B*=C[x,x^-1,(x-2)^-1,y] has Tr(x)=-1/U and defeats coframe-only
+regularity. Monomial source-boundary valuations are excluded, but nonmonomial
+cancellation (for example H-y^(m-1)*x=1 in F_m) survives. Constant units and
+canonical/boundary classes alone also do not close the argument (quadric
+control). Do not count any of these scoped lemmas as TR-Keller.
+
+4. WHAT IS NOW NEW IN THE REPOSITORY.
+
+SC-3 was independently reviewed: in the explicit Kulikov quadratic-net control,
+three field traces are nonzero and have genuine simple poles on one irreducible
+squarefree target discriminant. This only gives source H^2 classes with real
+target poles; it does not yet imply a nonzero target-complement de Rham class.
+SC-4 therefore remains open: residues on the target-discriminant
+normalization (including t=infinity) must be converted into a
+source-labelled cycle/transport statement. A coherent actual-source record
+carrying finite algebra, retained/missing primes, normalization graph, based
+meridians, infinity relations, Hurwitz data, discriminant data,
+trace/codifferent, and source cohomology is also not yet assembled.
+These are the complementary unresolved structures. You may use them only as
+authoritative status, not as proved closure.
+
 ADDITIONAL R2 CONTROLS
 
 Localized Jacobian-one control:
