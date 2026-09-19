@@ -1811,6 +1811,12 @@ and target shears preserve `J`/`C[P,Q]` while changing the support data required
 by H2/H3. These are exact boundary controls, not a source-to-packet theorem;
 the literal Keller passport implication remains open.
 
+Luna audit 111 returns PASS WITH SCOPE for 107. It validates all four exact
+non-Keller controls and supplies two scoped proof-text repairs: the full
+`K^2+K+x` branch follows the same first prefix cancellations from
+`A^2+t^4A+t^9Z=0`, and H1 normalization makes the displayed face coefficient
+`gamma^2=1`. The passport-to-H1--H3 bridge remains open.
+
 The concurrent time-degree note adds a distinct author interface: on the
 actual smooth generic P-fiber, any rational time has pole divisor equal to its
 map degree, while an original-plane Keller pair forces surjectivity and a
@@ -1828,3 +1834,12 @@ scoped: supplied pair and boundary provenance, native-pencil end-to-end
 transport, and source-uniform nonvanishing remain open. Luna audit 110 returns
 PASS WITH SCOPE for the proof chain; it does not independently review the
 finite implementation as a second code path or promote source coverage.
+
+The next Luna research wave is deliberately diversified rather than six copies
+of the same nonvanishing request. Lane A keeps the native source certificate;
+B targets finite coordinate-power trace poles on the positive branch; C studies
+whole-surface boundary realizability; D drops RNS in an irreducible-fiber
+normalization; E studies bounded-degree parameter components; and F attempts
+exact reconstruction from nonproper-value geometry. Each lane has a falsifiable
+stop condition in PLAN.md and must return a scoped theorem, an exact
+counterexample, or its first unsupported implication before promotion.

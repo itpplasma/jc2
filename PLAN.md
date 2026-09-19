@@ -172,6 +172,27 @@ that is a full-strength reformulation, not a theorem proved by the new budget.
 One source-uniform theorem could close this route; the finite algorithm,
 displayed families and successful inverse-control tests do not.
 
+### E. Luna diversification portfolio
+
+Run these as genuinely different lanes; do not give every research agent the
+same request to prove `I_P != (1)`. Each lane returns a proved scoped lemma, an
+exact counterexample to its stated hypotheses, or the first unsupported
+implication. Author work is followed by exact replay and an independent Luna
+Max review; Astra Max is reserved for repeated Luna failure or a route change.
+
+| Lane | Object and deliverable | Stop condition |
+| --- | --- | --- |
+| A native obstruction | Actual source coefficients imply a rational dual, normalized torsion/pole coefficient, or a complete vanishing-locus descent for `C_P`/`I_P`. | The certificate is a known identity or assumes its own nonvanishing; return that precise locus. |
+| B positive traces | For a genuine polynomial mate, eliminate finite poles of `Tr(x^j),Tr(y^j)` for `1<=j<=nu`, or give an exact pole/cancellation obstruction using the plane map. | Dominance or curve arithmetic alone leaves a trace pole; preserve the countercontrol. |
+| C whole-surface geometry | Compactify the actual plane map and identify a boundary realizability restriction beyond the curve budget; topology at infinity must interact with the map. | The invariant is only a Newton/Euler tree or simple connectedness; retire that formulation. |
+| D irreducible-fiber normalization | Drop RNS support deliberately and derive a generic-time or boundary restriction for the transformed irreducible-fiber Keller pair, with published smooth-fiber controls. | A lost RNS hypothesis is silently reused or irreducibility is declared sufficient. |
+| E parameter components | In a bounded-degree Jacobian-one component, prove dominance plus generic invertibility or construct a certified noninvertible component; tangent counts alone do not suffice. | A single automorphism or a specialization is treated as component-wide evidence. |
+| F reconstruction | Lift compatible nonproper-value geometry to an actual polynomial pair, then run the full pair certifier; otherwise record the first impossible coefficient extension. | A rational/local/boundary object is reported as a Keller counterexample. |
+
+Lanes B--F complement the native lane rather than adding prerequisites to the
+same proof. Keep the six-lane queue subordinate to the live frontier and sync
+`PLAN.md`, the proof graph and route ledger only after a real evidence delta.
+
 ## Verification and handoff
 
 The new replay is

@@ -55,9 +55,12 @@ still has face `(Z-1)/Z^2`, but substitution
 
 Thus its approximate common prefix begins
 `Z=1-(c+1)t^2-t^3+O(t^4)`, for every `c`; the prefix is not made constant.
-The full `P_prefix=K^2+K+x` branch has the same displayed coefficients,
-because the extra terms enter later at this face order. Therefore source
-translation covariance cannot justify the H3 “removable constant prefix.”
+For the full `P_prefix=K^2+K+x` branch, put `A=t^4K`; its zero equation is
+`A^2+t^4A+t^9Z=0`. Since `A=O(t^2)` on the displayed branch, the `t^2`
+and `t^3` coefficients of this equation force the same two cancellations
+`a_2+c+1=0` and `a_3+1=0`; the extra terms first enter at order `t^4`.
+Therefore source translation covariance cannot justify the H3 “removable
+constant prefix.”
 
 An `x -> x+c` translation is also a polynomial automorphism and preserves
 the bidegree box, but it is not torus-compatible: the transformed carrier
@@ -144,7 +147,9 @@ The strongest source-faithful statement currently justified is conditional:
 
 > If a literal source already has the attained normalized P corner, the
 > actual Q scale/corner, the maximal face
-> `C(Z)^2=gamma^2 Z^(-4)(Z-alpha)^2` with `alpha*gamma != 0`, a nonzero
+> `C(Z)^2=gamma^2 Z^(-4)(Z-alpha)^2` with `alpha*gamma != 0` (here
+> `gamma^2` is the old `x^4y^6` face coefficient, so H1 normalization gives
+> `gamma^2=1`), a nonzero
 > direct row, and a constant common prefix, then an invertible diagonal
 > source/target scaling with `a^2b=alpha` transports it to the packet chart.
 > It preserves J, bidegree supports, finite-root multiplicities, and

@@ -4404,15 +4404,16 @@ nodes:
 
 - id: R30_Q3_SOURCE_H13_BRIDGE_CONTROL
   status: EXACT-COMPUTATION-SCOPED
-  review: pending
+  review: research/r30-general-polar-rules/111-q3-source-h13-review/111-q3-source-h13-review.md
   lane: R27-A
   depends_on: [R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT, R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT]
   statement: Audit the proposed q=3 source/passport-to-H1-H3 bridge against translations, prefixes, residual specializations, submersion, attained corners, and target shears.
   result: Exact controls show that upper support does not force an attained corner, nonzero residual does not imply submersion, source translation cannot remove a nonconstant prefix, and target shears preserve J and C[P,Q] while potentially destroying H2/H3 support data.
-  boundary: Non-Keller and algebraic boundary controls only. They refute shortcuts but do not construct the literal q=3 source-to-H1-H3 bridge or close q=3/JC2.
+  boundary: Independent Luna audit 111 returns PASS WITH SCOPE for the exact non-Keller controls and repairs the full-prefix justification and normalized-face coefficient wording. They refute shortcuts but do not construct the literal q=3 source-to-H1-H3 bridge or close q=3/JC2.
   files:
   - research/r30-general-polar-rules/107-q3-source-h13-bridge/q3-source-h13-bridge-control.md
   - research/r30-general-polar-rules/107-q3-source-h13-bridge/check_q3_source_h13_bridge.py
+  - research/r30-general-polar-rules/111-q3-source-h13-review/111-q3-source-h13-review.md
   checker: research/r30-general-polar-rules/107-q3-source-h13-bridge/check_q3_source_h13_bridge.py
 
 - id: R30_TIME_DEGREE_MISSING_SHEET_BUDGET
