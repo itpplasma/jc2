@@ -4633,6 +4633,24 @@ nodes:
   - research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_surface_component.py
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/check_bd3_boundary_degree.py
 
+- id: R30_BOUNDARY_RESTRICTION_BD4_PROFILE_SCREEN
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-bd4-boundary-review/154-bd4-boundary-review.md
+  lane: R27-F
+  depends_on: [R30_BOUNDARY_RESTRICTION_BD3_SCREEN, R30_BOUNDARY_DEGREE_SHEET_SCREEN]
+  statement: "Replay the finite-Y_a degree-three/four boundary-profile contract, including derivative-gcd sheet bounds, exact birationality, legal target-shear screens, and monomial cusp controls."
+  result: "The exact finite screen forces (C,deg B)=(1,>=5) when deg A=3 and allows only (C,deg B)=(1,>=5) or (2,>=6) when deg A=4. Equal-degree controls shear below the minimum bound; the displayed non-monomial profiles (3,5), (4,5), and (4,6) survive the necessary screens. Luna review 154 independently reruns the checker and passes with scope."
+  boundary: "Exact finite Y_a profile computation only. The surviving profiles are not finite Keller normalizers. The source-to-Y_a contract, all degree-at-least-three profile classification, and any arbitrary-source or JC2 implication remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/153-bd4-boundary-profiles/153-bd4-boundary-profiles.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/153-bd4-boundary-profiles/check_bd4_boundary_profiles.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/153-bd4-boundary-profiles/bd4-boundary-profiles.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-bd4-boundary-review/154-bd4-boundary-review.md
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/08-boundary-degree-versus-sheet-degree.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/151-bd3-boundary-degree-screen.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/152-bd3-boundary-degree-review/152-bd3-boundary-degree-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/153-bd4-boundary-profiles/check_bd4_boundary_profiles.py
+
 - id: R30_KEY_FORM_SOURCE_ADAPTER_SCOPE
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/128-key-form-adapter-review/128-key-form-adapter-review.md
@@ -4730,6 +4748,75 @@ nodes:
   files:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/05-global-retained-meridian-filling.md
   - research/r30-general-polar-rules/135-global-retained-meridian-review/135-global-retained-meridian-review.md
+
+- id: R30_Y1_COMMON_SOURCE_RECORD_INTERFACE
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-y1-common-record-review/156-y1-common-record-review.md
+  lane: R27-C
+  depends_on: [R30_GLOBAL_RETAINED_MERIDIAN_FILLING, R30_GENERIC_DISCRIMINANT_BUDGET_SCREEN, R30_SOURCE_COHOMOLOGY_GLOBAL_CONTROL]
+  statement: "Validate one common source-labelled missing-divisor record consumed by the global filling, Hurwitz, discriminant, trace/codifferent, and source-cohomology lanes."
+  result: "The exact interface requires one source_id, frozen base commit, and source-pair digest in finite algebra, retained/missing primes, normalization graph, based meridians, infinity relations, Hurwitz data, discriminant data, trace/codifferent, and source cohomology. Independent review 156 repairs the provenance checks and verifies behavioral rejection of mutations in all three coordinates."
+  boundary: "The frozen fixture is explicitly synthetic and unrealized. It proves only cross-lane provenance/schema behavior; constructing the complete record from an actual hypothetical Keller pair remains OPEN, as do all geometric consumers and JC2."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/155-y1-common-record.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/check_y1_common_record.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/y1-common-record.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/y1-common-record-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-y1-common-record-review/156-y1-common-record-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/04-finite-cycle-and-stabilizer-rigidity.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/05-global-retained-meridian-filling.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/check_y1_common_record.py
+
+- id: R30_GF3_SOURCE_FILLING_INTERFACE
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-gf3-filling-review/155-gf3-filling-review.md
+  lane: R27-C
+  depends_on: [R30_GLOBAL_RETAINED_MERIDIAN_FILLING, R30_Y1_COMMON_SOURCE_RECORD_INTERFACE]
+  statement: "Replay the GF-3/GF-4/GF-5 Schreier and retained-meridian filling interface, including infinity relators, source-labelled based words, and finite quotient tests."
+  result: "For the frozen synthetic Gamma=<a,b|a^2=1> degree-two action, the repaired checker derives the index-two stabilizer and exact non-tree Schreier generators, verifies a surviving Z/2 quotient after one retained relation, and identifies the exact retained word that kills that candidate after the second filling. Independent review 155 passes after requiring complete subgroup-generator coverage."
+  boundary: "Synthetic presentation and action only. It is not pi_1(A^2-D), an actual Keller cover, or a source-labelled retained-divisor record; no universal surviving quotient, filling contradiction, or JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-gf3-filling-certificate/154-gf3-filling-certificate.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-gf3-filling-certificate/check_gf3_filling_certificate.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-gf3-filling-certificate/gf3-synthetic-record.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-gf3-filling-certificate/gf3-filling-certificate.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-gf3-filling-review/155-gf3-filling-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/05-global-retained-meridian-filling.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-gf3-filling-certificate/check_gf3_filling_certificate.py
+
+- id: R30_HURWITZ_TRANSPORT_DEPENDENCE_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-y4-hurwitz-transport-review/156-y4-hurwitz-transport-review.md
+  lane: R27-F
+  depends_on: [R30_GENERIC_DISCRIMINANT_BUDGET_SCREEN, R30_Y1_COMMON_SOURCE_RECORD_INTERFACE]
+  statement: "Test the signed/unimodular Hurwitz transport convention and the rank of transported same-value tangency relations in a frozen degree-three synthetic record."
+  result: "The exact checker verifies all pairings, transposition updates, transport determinants, Qr=0, relation rank three, and the dependence r1+r2+r3-r4=0 for four transported relations. Independent review 156 passes and confirms the control falsifies naive d-N+2 independence counting."
+  boundary: "The record is synthetic, not a Y_a boundary braid or source-labelled Keller record. Source-level retained labels, filling, and any rank restriction beyond Qr=0 remain OPEN; no transport-independence theorem or JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/154-y4-hurwitz-transport.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/check_y4_hurwitz_transport.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/y4-hurwitz-transport.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-y4-hurwitz-transport-review/156-y4-hurwitz-transport-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/check_y4_hurwitz_transport.py
+
+- id: R30_Y4_ACTUAL_SOURCE_HURWITZ_ADAPTER_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/162-y1-source-hurwitz-control-review/162-y1-source-hurwitz-control-review.md
+  lane: R27-F
+  depends_on: [R30_HURWITZ_TRANSPORT_DEPENDENCE_CONTROL, R30_Y1_COMMON_SOURCE_RECORD_INTERFACE]
+  statement: "Test the different-value Hurwitz adapter on the literal Y1 source rather than on the synthetic transport record."
+  result: "The literal source q=x, w=1+xy, r=y(1+xy), s=y(y(1+xy)-1) has the certified boundary path, a degree-three generic fiber with four distinct finite branch values, an unramified infinity branch, and the exact critical-image polynomial. An admissible transposition factorization has rank-two root relations with two explicit kernel witnesses."
+  boundary: "The pair (q,s) is deliberately non-Keller, and the displayed factorization is not assigned to named source paths. A source-faithful path/Hurwitz adapter and source-uniform independence theorem remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y1-source-hurwitz-control/161-y1-source-hurwitz-control.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y1-source-hurwitz-control/check_y1_source_hurwitz_control.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y1-source-hurwitz-control/y1-source-hurwitz-control.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/162-y1-source-hurwitz-control-review/162-y1-source-hurwitz-control-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y1-source-hurwitz-control/check_y1_source_hurwitz_control.py
 
 - id: R30_GENERIC_DISCRIMINANT_BUDGET_SCREEN
   status: INDEPENDENT-PASS
@@ -4856,6 +4943,94 @@ nodes:
   - research/r30-general-polar-rules/140-native-rns-dual-discovery/check_mixed_resonant_dual.py
   - research/r30-general-polar-rules/142-native-rns-dual-review/142-native-rns-dual-review.md
   checker: research/r30-general-polar-rules/140-native-rns-dual-discovery/check_mixed_resonant_dual.py
+
+- id: R30_NATIVE_LOCAL_GLOBAL_ADAPTER_SCREEN
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/158-y6-native-local-global-review/158-y6-native-local-global-review.md
+  lane: R28-NATIVE
+  depends_on: [R30_NATIVE_LOCAL_CYCLIC_DUAL_MU_ZERO, R30_NATIVE_MATE_PENCIL_SOURCE_BRIDGE]
+  statement: "Test whether the reviewed weighted local cyclic dual can be transported to the complete native finite mate pencil on an explicit source chart."
+  result: "The exact adapter replay passes its negative control: the natural chart map has determinant t^2, the native q=y column has a t^-2 pole, the response has negative Laurent terms, the naive regular-part pairing is -71/8, and the displayed slice has affine critical points for every parameter. Thus the local dual is not a dual of the complete native pencil at this chart and the native completeness hypotheses are unavailable."
+  boundary: "Negative adapter screen only. It neither refutes the local dual nor proves arbitrary-source nonvanishing; a different source-faithful chart or a complete native-pole construction remains OPEN."
+  files:
+  - research/r30-general-polar-rules/156-y6-native-local-global-adapter/156-y6-native-local-global-adapter.md
+  - research/r30-general-polar-rules/156-y6-native-local-global-adapter/check_y6_native_local_global_adapter.py
+  - research/r30-general-polar-rules/158-y6-native-local-global-review/158-y6-native-local-global-review.md
+  - research/r30-general-polar-rules/140-q3-minimal-source-bridge/140-q3-minimal-source-bridge.md
+  - research/r30-general-polar-rules/141-q3-minimal-source-bridge-review/141-q3-minimal-source-bridge-review.md
+  checker: research/r30-general-polar-rules/156-y6-native-local-global-adapter/check_y6_native_local_global_adapter.py
+
+- id: R30_SOURCE_COHOMOLOGY_SC4_SOURCE_LABELLED_TRANSFER
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/158-sc4-source-labelled-transfer-review/158-sc4-source-labelled-transfer-review.md
+  lane: R27-C
+  depends_on: [R30_SOURCE_COHOMOLOGY_SC4_TRANSFER_SCREEN, R30_Y1_COMMON_SOURCE_RECORD_INTERFACE]
+  statement: "Replay the SC-4 source-labelled transfer interface from a compactified source record to target-complement classes, with explicit proper-tube and source-lift gates."
+  result: "The exact checker passes the conditional pushforward lemma and three source-labelled adapter gates. The controls distinguish a triangular automorphism, a non-Keller map, and a localized non-plane contract; the repaired review confirms that the localized control does not supply properness."
+  boundary: "Conditional adapter screen only. It does not construct a proper closed tube, complete source-labelled lifts, or a nonbounding full-source class for an arbitrary Keller source; source-uniform transfer remains OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/157-sc4-source-labelled-transfer.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/check_sc4_source_labelled_transfer.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/sc4-source-labelled-transfer.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/158-sc4-source-labelled-transfer-review/158-sc4-source-labelled-transfer-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/149-sc4-source-transfer-screen.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/check_sc4_source_transfer_controls.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/sc4-source-transfer-controls.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/150-sc4-source-transfer-review/150-sc4-source-transfer-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/check_sc4_source_labelled_transfer.py
+
+- id: R30_Q3_ELEMENTARY_CHART_ADAPTER_NO_GO
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/158-y7-q3-chart-adapter-review/158-y7-q3-chart-adapter-review.md
+  lane: R30-Q3
+  depends_on: [R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION, R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT]
+  statement: "Screen the elementary polynomial source/target automorphisms and linear mixing operations as possible adapters from the front-end q=3 chart to the packet-13 native chart."
+  result: "The exact replay excludes diagonal scalings, x/y translations, nonconstant triangular shears, general linear mixing, and target shears as universal adapters under the tested source and residual constraints. The repaired receipt separates the y-translation branch from its diagonal subbranch and the independent review passes the metadata repair."
+  boundary: "Scoped no-go for the tested elementary transformations. It does not identify the complete chart, prove H3, or exclude composed/non-elementary polynomial coordinate changes or toric descent; q=3 and JC2 remain OPEN."
+  files:
+  - research/r30-general-polar-rules/157-y7-q3-chart-adapter/157-y7-q3-chart-adapter.md
+  - research/r30-general-polar-rules/157-y7-q3-chart-adapter/check_y7_q3_chart_adapter.py
+  - research/r30-general-polar-rules/157-y7-q3-chart-adapter/y7-q3-chart-adapter.json
+  - research/r30-general-polar-rules/158-y7-q3-chart-adapter-review/158-y7-q3-chart-adapter-review.md
+  - research/r30-general-polar-rules/140-q3-minimal-source-bridge/140-q3-minimal-source-bridge.md
+  - research/r30-general-polar-rules/141-q3-minimal-source-bridge-review/141-q3-minimal-source-bridge-review.md
+  - research/r30-general-polar-rules/107-q3-source-h13-bridge/q3-source-h13-bridge-control.md
+  - research/r30-general-polar-rules/111-q3-source-h13-review/111-q3-source-h13-review.md
+  checker: research/r30-general-polar-rules/157-y7-q3-chart-adapter/check_y7_q3_chart_adapter.py
+
+- id: R30_SOURCE_COHOMOLOGY_SC4_SOURCE_REALIZATION_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y5-source-realization-review/161-y5-source-realization-review.md
+  lane: R27-C
+  depends_on: [R30_SOURCE_COHOMOLOGY_SC4_SOURCE_LABELLED_TRANSFER, R30_Y1_COMMON_SOURCE_RECORD_INTERFACE]
+  statement: "Test the source-realization part of SC-4 on an actual polynomial Keller source and an explicit quasi-finite non-Keller control."
+  result: "For a hypothetical polynomial Keller pair, finite normalization gives source-labelled compact closed lifts over a normal-tube boundary disjoint from the nonproper locus. The explicit non-Keller control has a finite normalization, nodal nonproper curve, nonzero normalized residue, and the same closed-lift behavior, while no proper tube or nonbounding full-source class follows."
+  boundary: "Exact source-realization control only. It does not construct the proper tube, a source-uniform relative/boundary class, or an SC-4 contradiction; source-uniform transfer remains OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/159-y5-source-realization-control.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/check_y5_source_realization_control.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/y5-source-realization-control.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y5-source-realization-review/161-y5-source-realization-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/157-sc4-source-labelled-transfer.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/check_y5_source_realization_control.py
+
+- id: R30_GF3_SOURCE_RECORD_GAP_UNDERDETERMINATION
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y3-source-record-gap-review/161-y3-source-record-gap-review.md
+  lane: R27-C
+  depends_on: [R30_GF3_SOURCE_FILLING_INTERFACE, R30_Y1_COMMON_SOURCE_RECORD_INTERFACE]
+  statement: "Test whether the visible local normalization packet and degree-N sheet action determine the global complement group, stabilizer, infinity relations, paths, and source-labelled retained words needed by GF3."
+  result: "The repaired exact control fixes the local action and retained-meridian label but admits two global completions, Gamma_F=C2*Z and Gamma_C=C2xZ. Their index-two stabilizers have mod-two abelianization ranks 2 and 1, and based H-words u and vuv^-1 share the local sheet action while remaining distinct in the free completion. Fresh Luna review 161 passes with scope."
+  boundary: "Synthetic underdetermination control only. Neither completion is asserted to be pi_1(A2-D) for a Keller source, no H_fill quotient is evaluated, and a source-faithful van Kampen/path adapter remains OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/159-y3-source-record-gap.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/check_source_record_gap.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/source-record-gap-control.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/source-record-gap-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/160-y3-source-record-gap-review/160-y3-source-record-gap-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y3-source-record-gap-review/161-y3-source-record-gap-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/05-global-retained-meridian-filling.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/check_source_record_gap.py
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

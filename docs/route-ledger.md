@@ -2150,3 +2150,103 @@ is now the endpoint-to-source-contradiction implication from `q`; Y2 is still
 not a source contradiction or a JC2 result. The identity finite-map/nodal-
 curve control remains a control against applying the argument to an arbitrary
 curve.
+
+## Coordinator-owned yellow controls (notes 153--158)
+
+The remaining yellow lanes were completed as separate, source-faithful
+interfaces and controls. They are recorded here so a later worker does not
+reopen the same synthetic calculation as if it were a source theorem.
+
+### Y1 common-source record
+
+The common-record validator in note 155 requires one `source_id`, frozen base
+commit, and source-pair digest in every finite-algebra, retained/missing-prime,
+normalization-graph, based-meridian, infinity-relation, Hurwitz,
+discriminant, trace/codifferent, and source-cohomology block. Review 156
+repairs the provenance checks and mutates each coordinate behaviorally. The
+fixture is synthetic: no actual Keller pair has yet supplied all fields.
+
+### GF3 filling and Y4 transport
+
+The GF3 checker in note 154 derives the exact index-two Schreier data and
+tests a retained-meridian quotient that survives one relation and is killed
+by the second. Review 155 requires complete coverage of the canonical
+non-tree generators. It is a presentation/action control, not
+`pi_1(A^2-D)` data.
+
+The Y4 checker in note 154 replays signed Hurwitz transports in a fixed basis.
+Its four relations have `Qr=0`, with the exact dependence
+`r1+r2+r3-r4=0`; review 156 confirms that naive different-value independence
+counting is false in this synthetic record. No source-labelled independence
+theorem follows.
+
+### Y3 source-record gap
+
+The source-record-gap control in note 159 keeps the visible local normalization
+packet and degree-two sheet action fixed while comparing the free completion
+`C2 * Z` with the commuting completion `C2 x Z`. Their index-two stabilizers
+have different mod-two ranks, and based retained words can differ while their
+local sheet action agrees. Fresh Luna review 161 passes with scope. This is a
+synthetic underdetermination result only: a source-faithful plane-curve
+van-Kampen/path adapter must still construct the actual global group and
+source-labelled words.
+
+### Y5 source-labelled cohomology transfer
+
+The SC4 packet in note 157 proves and checks only the conditional
+proper-closed-tube pushforward lemma plus explicit source-labelled adapter
+gates. The controls include a triangular automorphism, a non-Keller map, and
+a localized non-plane contract. Review 158 repairs the description of the
+localized control: it does not provide properness. The first unsupported
+bridge is still the construction of a proper tube, complete source-labelled
+lifts, and a nonbounding full-source class for an arbitrary Keller source.
+
+The source-realization packet in note 159 supplies the finite-normalization
+part for an actual polynomial Keller pair: the tube boundary has compact,
+source-labelled closed lifts. Fresh Luna review 161 passes after repairs to
+the normal-tube interpretation and the extra-branch avoidance in the explicit
+quasi-finite non-Keller control. That control has a nodal nonproper-value
+curve and nonzero normalized residue but still no proper tube or nonbounding
+class, so the source-uniform SC4 transfer remains OPEN.
+
+### Y6 native local-to-global adapter
+
+The Y6 note/checker and review 158 give a negative adapter screen. In the
+displayed chart the native `q=y` column has a `t^-2` pole, the response has
+negative Laurent terms, the naive regular-part pairing is `-71/8`, and the
+slice has affine critical points for every parameter. Therefore the local
+cyclic dual is not silently promoted to a dual of the complete native pencil.
+This does not refute the local dual or prove source-uniform nonvanishing.
+
+### Y7 elementary q=3 chart adapter
+
+The Y7 note/checker tests diagonal scalings, translations, nonconstant
+triangular shears, general linear mixing, and target shears. The exact
+replay finds no universal packet-13 adapter under the stated constraints.
+Review 158 repairs the receipt metadata by distinguishing the `c=0`
+y-translation branch from its `d=0` diagonal subbranch; the post-repair
+assertions pass. Composed/non-elementary changes, direct chart
+identification, and H3 remain open.
+
+These controls close the coordinator-owned yellow tasks at their exact
+scopes. They do not close the external Y2 endpoint problem, the Astra-owned
+R1/R2 red parents, or unrestricted JC2.
+
+## Y2 essential-jet and jet-depth follow-up (main bdaf1b33)
+
+The current-main packet `frontier-essential-jets-20260920/01` is an
+AUTHOR-PROOF handoff pending fresh Luna review. Its first theorem is a finite
+degree threshold: for a degree-(D) polynomial (P), a polynomial (T) with
+(J(P,T)-1in(P-p)^k) either is an exact mate or has
+(deg Tge(k-1)D+2). This makes endpoint-implies-growth a precise target;
+the threshold itself is elementary and cannot supply the missing geometric
+input.
+
+The packet's all-parameter control (P=x^r y^s-y), (rge1,sge2), has no
+polynomial mate but has coherent finite-depth shadows with the stated exact
+minimum degree. Its beta-moment dual and weight projection cover arbitrary
+source polynomials in that control, while the Jacobian is not constant. It
+therefore falsifies the shortcut “arbitrarily deep normal compatibility alone
+forces a mate,” not JC2. Fresh review must check the weight projection,
+divisibility equivalence, moment normalization, and Chinese-remainder
+coherence. No essential-jet/global-polynomial source theorem is claimed.

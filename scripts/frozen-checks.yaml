@@ -2388,6 +2388,93 @@ R30_BOUNDARY_RESTRICTION_BD3_SCREEN:
     research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_surface_component.py: 2354f4fb5c6fc2a0960d9d8ee0fa3a7bc2fece26d34e192e317c25fcae6170b4
   provenance: gate-run
   result: PASS
+R30_BOUNDARY_RESTRICTION_BD4_PROFILE_SCREEN:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/153-bd4-boundary-profiles/check_bd4_boundary_profiles.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_BD4_FINITE_BOUNDARY_PROFILE_SCREEN_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/153-bd4-boundary-profiles/153-bd4-boundary-profiles.md: 72a1d3a8ebe89695f37ea74a050c4db75a5bacef64156efedd92b793fb253cee
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/153-bd4-boundary-profiles/check_bd4_boundary_profiles.py: 5e8dfd6a16069beb8923d07b5bb22896c1a96c2703688d6f8605d47d485d7c40
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/153-bd4-boundary-profiles/bd4-boundary-profiles.json: a0dbb9211c2786ec87cd2785470cfa7a6d95150b061ac4bf10c0a4619b952edd
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-bd4-boundary-review/154-bd4-boundary-review.md: b484ed666097a507b4e8002d7f4d2e9ef76cd329aa0369b9a9f1effd631736b9
+    research/r30-general-polar-rules/frontier-cross-domain-20260919/08-boundary-degree-versus-sheet-degree.md: 78c0d3f8f699cd8fedeef2b6a0ddfc8086c05bc9f8093088f175d8e81013c02d
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/151-bd3-boundary-degree-screen.md: 4f74013bf5c893266c713ece18c40163eccd17ce45fa7ab63303d9fb4eef9de5
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/152-bd3-boundary-degree-review/152-bd3-boundary-degree-review.md: d03e13ffbb49b538298e70cafd9b5486e2952d1ab091ece4956f8f4c5cfbab26
+  provenance: gate-run
+  result: PASS
+  seconds: 0.4
+R30_Y1_COMMON_SOURCE_RECORD_INTERFACE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/check_y1_common_record.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_Y1_COMMON_RECORD_INTERFACE_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/155-y1-common-record.md: af34695c798c0d37211cc2a455bfea0ade0765951c9922a95ec68156e27b8e34
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/check_y1_common_record.py: be4d92942d491f8a7e62aaa0a162feab25f6ade8db073c8f809af5d885dfa221
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/y1-common-record.json: 6c0713acc520b68b217eb9ce6cc74ea5415a73e124408063c68b85a5022f7d7c
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/y1-common-record-receipt.json: e76d6eed7ff967dcedf183a34a1abb53b72c471f9a23ee4cce13d42fc0e1e3f9
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-y1-common-record-review/156-y1-common-record-review.md: 231abf4b93f95e7758be7746098f21cf68c60914ae05e18479d371b536fa422a
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/04-finite-cycle-and-stabilizer-rigidity.md: 36161a93c7a2c2a691005b951cebb20596b842973dd05fd706823981c4ea591b
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/05-global-retained-meridian-filling.md: 925a6be3614e0dea4af9ec011164f718026237b833d202fbb47b9ac71e8559de
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md: c6fb6cd4c8062e3664cd89318ee24913b8bae5985015b329229b6ff9060f7631
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md: 7ac16acacb2a98831010cf538235114917b8ce691ceb99368d1e7ce7d8946415
+  provenance: gate-run
+  result: PASS
+  seconds: 0.4
+R30_GF3_SOURCE_FILLING_INTERFACE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-gf3-filling-certificate/check_gf3_filling_certificate.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_GF3_SCHREIER_FILLING_CONTROLS
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-gf3-filling-certificate/154-gf3-filling-certificate.md: afb59abfd0ea3bddfddfbc5ab92c235d5f8b2d48afa1c76d57456ef457861bd6
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-gf3-filling-certificate/check_gf3_filling_certificate.py: 0d80775409143ad33b09a7eb490a065b4289f644591d40c1ca0a1a7e6cc85c3d
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-gf3-filling-certificate/gf3-synthetic-record.json: ca345058d7ea616d5029ca2aab3c4341625a4d6c6ce62ef69d3801b26e60c01c
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-gf3-filling-certificate/gf3-filling-certificate.json: b933ffa9f33264c3346ed84a6247c8ffa288d6f106bf821925beddf96ee3916d
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-gf3-filling-review/155-gf3-filling-review.md: 1e81b01ce155558743ce6e9dbd950e0f00edeeaa2c3d69f5a71321ad4f8cd3cd
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/05-global-retained-meridian-filling.md: 925a6be3614e0dea4af9ec011164f718026237b833d202fbb47b9ac71e8559de
+  provenance: gate-run
+  result: PASS
+  seconds: 0.2
+R30_HURWITZ_TRANSPORT_DEPENDENCE_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/check_y4_hurwitz_transport.py --write-receipt
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_SYNTHETIC_HURWITZ_DEPENDENCE_CONTROL
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/154-y4-hurwitz-transport.md: ca15fae8dcb706271ac0ef900c122788c74753b239e5c879530e55342aaf5720
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/check_y4_hurwitz_transport.py: 9516920281b1797aea95bfea415a4c2e06cad2620bfe710196323c49bb4e0966
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y4-hurwitz-transport/y4-hurwitz-transport.json: 4f27b28f31ab5320ffab79d780046ad0b0262f3fa490c7f760dddf24cd16fc8a
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-y4-hurwitz-transport-review/156-y4-hurwitz-transport-review.md: 4e89d1bf8eff1c4c091177c6ed377dc962ccee26664b1b242f6c48a45a5e4751
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md: c6fb6cd4c8062e3664cd89318ee24913b8bae5985015b329229b6ff9060f7631
+    research/r30-general-polar-rules/136-projection-rigidity-review/136-projection-rigidity-review.md: 41a4ed9db70234eafa64d61f0fd157c9c75f2e24a68956407f14ee03ef4ebbf8
+  provenance: gate-run
+  result: PASS
+  seconds: 0.2
+R30_Y4_ACTUAL_SOURCE_HURWITZ_ADAPTER_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y1-source-hurwitz-control/check_y1_source_hurwitz_control.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_SCOPED_ACTUAL_Y1_SOURCE_CONTROL_ADAPTER_OPEN
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y1-source-hurwitz-control/161-y1-source-hurwitz-control.md: 00808f91d773d378aa186fb11ad3535d97db87449562d9bb68f62543553178de
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y1-source-hurwitz-control/check_y1_source_hurwitz_control.py: ebb98efc41c0b746912002e7dd51d2598a83d70d256f03f992caf280abe0294c
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y1-source-hurwitz-control/y1-source-hurwitz-control.json: 7a28f51a8ffb12be4b69b9505015750f2e57c2c6ca59f812224f5615a54b53fc
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/162-y1-source-hurwitz-control-review/162-y1-source-hurwitz-control-review.md: bd1d1805b1f848035e132b71b85c58eb684ae09f28bb8cc76a2552f5aec56ba8
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md: c6fb6cd4c8062e3664cd89318ee24913b8bae5985015b329229b6ff9060f7631
+  provenance: gate-run
+  result: PASS
 R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR:
   cap_seconds: 300
   command:
@@ -2403,3 +2490,89 @@ R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR:
     research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py: 8fcfc8fa316a620f455e3b01e5ac54fbf1a597fd3ac0764386be8e1419b16ca5
   provenance: gate-run
   result: PASS
+
+R30_NATIVE_LOCAL_GLOBAL_ADAPTER_SCREEN:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/156-y6-native-local-global-adapter/check_y6_native_local_global_adapter.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_NATIVE_ADAPTER_GAP_CONTROL
+  files:
+    research/r30-general-polar-rules/156-y6-native-local-global-adapter/156-y6-native-local-global-adapter.md: 98b03185d69fe934b6b483f19c5c705ac658d6c36b3e2f2b6ce2083f7c5cf5a0
+    research/r30-general-polar-rules/156-y6-native-local-global-adapter/check_y6_native_local_global_adapter.py: e0f8048e7bda3d404c583eb5161a6bc9eb4fa2fe6be66b0b2cfdb7f8d9879a58
+    research/r30-general-polar-rules/158-y6-native-local-global-review/158-y6-native-local-global-review.md: 15891d5a4b6e7e3c2a710a93b5582a4d54004b21b0f9711a7ca4625ffc28edcd
+  provenance: gate-run
+  result: PASS
+  seconds: 0.3
+R30_SOURCE_COHOMOLOGY_SC4_SOURCE_LABELLED_TRANSFER:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/check_sc4_source_labelled_transfer.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_CONDITIONAL_SOURCE_LABELLED_ADAPTER_SCREEN
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/157-sc4-source-labelled-transfer.md: 6cfd5c774009855362610aa1442d2f15d47ed433b7daa45e549b7ba881346134
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/check_sc4_source_labelled_transfer.py: a2202b2460bce3da007cb0491b8d7624854ce09818ea45e976c39aec6b1e6cc4
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/sc4-source-labelled-transfer.json: 72fdbad0f2b51331442c0f8c921407c22508f37a3580c58f7a4b7c8a0cdb5d7a
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/158-sc4-source-labelled-transfer-review/158-sc4-source-labelled-transfer-review.md: 9790c60f6386ad59ece52e810f8612a10df70efcc1ffbb216ee3e32dea8b909e
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/149-sc4-source-transfer-screen.md: 32009aa595c39e7b140416a8428881518b1dba94c511fe0213dfad43c0d3b9fb
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/check_sc4_source_transfer_controls.py: 5bcd4c7d72d92b2b5decffebf5e09cbd121c267ee51e8ea4fb7be8b59313ecdf
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/sc4-source-transfer-controls.json: ca5e304e4756099fe4be01e19d83655e87b6e4eaf9e4664809559baaab11a63b
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/150-sc4-source-transfer-review/150-sc4-source-transfer-review.md: 32b04c8b12ce1736dca0f5aa91cc9b103b97933810c1ad5809f0f8ecde2b1677
+  provenance: gate-run
+  result: PASS
+  seconds: 0.3
+R30_SOURCE_COHOMOLOGY_SC4_SOURCE_REALIZATION_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/check_y5_source_realization_control.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_Y5_SOURCE_REALIZATION_CONTROL_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/159-y5-source-realization-control.md: c1c40b57319ee46beaccef8ec80fc28fd568daa55e2c7610952e5a5b69f632db
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/check_y5_source_realization_control.py: 5fa2a252c6199f9c3a6085d16089fc6e1b4bfb201813afe42de1c908b1d955e7
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/y5-source-realization-control.json: 6d5f87e4f58b316a85be3c940db389ceef5addcd3d37778650bddc06f8147595
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y5-source-realization-review/161-y5-source-realization-review.md: 207669e0c413e868467a43e6a4da2a465c9be8652c82658193f912db30fe3831
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/157-sc4-source-labelled-transfer.md: 6cfd5c774009855362610aa1442d2f15d47ed433b7daa45e549b7ba881346134
+  provenance: gate-run
+  result: PASS
+R30_Q3_ELEMENTARY_CHART_ADAPTER_NO_GO:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/157-y7-q3-chart-adapter/check_y7_q3_chart_adapter.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_SCOPED_ELEMENTARY_CHART_NO_GO_WITH_REMAINING_ROUTE_OPEN
+  files:
+    research/r30-general-polar-rules/157-y7-q3-chart-adapter/157-y7-q3-chart-adapter.md: 6938f33fbdde4361bd82e15c1e6d806f8748efdc8545d628c36ea7ce03ef2c17
+    research/r30-general-polar-rules/157-y7-q3-chart-adapter/check_y7_q3_chart_adapter.py: ded29191f8b091c38a8416c31607081bbe0948fc299bf2f0fbe42fbfe5a708f0
+    research/r30-general-polar-rules/157-y7-q3-chart-adapter/y7-q3-chart-adapter.json: ca720ad65018329cb7317054faa276a5068b6dcceaaa7cddd899d1ced00b12dd
+    research/r30-general-polar-rules/158-y7-q3-chart-adapter-review/158-y7-q3-chart-adapter-review.md: 9c484d2a852e82e55b464bb3ab94a7fb4806a1574484bbc8337a58065675cba8
+    research/r30-general-polar-rules/140-q3-minimal-source-bridge/140-q3-minimal-source-bridge.md: b98e9f069d9514adc6a715514a545e178a293f372303fe490e30247253541663
+    research/r30-general-polar-rules/141-q3-minimal-source-bridge-review/141-q3-minimal-source-bridge-review.md: 74c504ebf5dd16309175eb6dd70278f671ce0a9831d94efd680c900ddb76f2cf
+    research/r30-general-polar-rules/107-q3-source-h13-bridge/q3-source-h13-bridge-control.md: f047d66d164b5d84e2b8341379a7a478e15f1d049ca37aba36e5298356dcb0d0
+    research/r30-general-polar-rules/111-q3-source-h13-review/111-q3-source-h13-review.md: 8e165d0efa20e5802f76f4c577ee746c5246b6dbe678851418ab5ee44eaa103a
+  provenance: gate-run
+  result: PASS
+  seconds: 0.3
+R30_GF3_SOURCE_RECORD_GAP_UNDERDETERMINATION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/check_source_record_gap.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_LOCAL_PACKET_UNDERDETERMINATION_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/159-y3-source-record-gap.md: d6e50c6f8b991215c50fb2706f4fc50d869ae16bf7a78f7a5d7853eaf1cefdf4
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/check_source_record_gap.py: 41870ae85cbc2ad64fbcf972f800b98f617d5d95f77146a1d2772dd1013775e3
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/source-record-gap-control.json: 577858988fb056e72e1d48b47c4b25eb0e0d2f4ff37146a9d700eaa5daabb556f2
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/source-record-gap-receipt.json: 5c2df0345c8b72017aac33871f3a2959e60f78f1190dd166e1970ae04cc7ddd6
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/160-y3-source-record-gap-review/160-y3-source-record-gap-review.md: 853faa3cb6218fe11373fc6a45341f08273cdbf203098705f9517c30e269fac3
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y3-source-record-gap-review/161-y3-source-record-gap-review.md: 337e06a4118ca3fd0bce1b6983ce3d2c5d20209218e9ff5e71e37d5b660e4936
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/05-global-retained-meridian-filling.md: 925a6be3614e0dea4af9ec011164f718026237b833d202fbb47b9ac71e8559de
+  provenance: gate-run
+  result: PASS
+  seconds: 0.1

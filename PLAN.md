@@ -22,6 +22,9 @@ Author notes never promote themselves.
 | Boundary packet | AUTHOR-PROOF plus exact replay (7 coefficient rows, 12 valuations, 16 normal forms, 15 localized nodes); fresh review and graph promotion remain open. |
 | Essential-jet note 156 | AUTHOR-DERIVATION. Nonpositive jets are excluded by polynomial-curve contraction; positive essential jets survive a non-Keller A2 control. Fresh review required. |
 | Exact jet-depth note frontier-essential-jets-20260920/01 | AUTHOR-PROOF. Uniform normal-depth theorem/control; endpoint-to-growth implication remains open. |
+| Y3 source-record gap; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: fixed local data admit free/commuting global completions with different stabilizers and based words. Synthetic underdetermination only; source-faithful van Kampen/path adapter OPEN. |
+| Y4 literal-source Hurwitz control; review 162 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: literal Y1 has four distinct values but rank-two kernel witnesses. Source paths and independence remain OPEN. |
+| Y5 source realization; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: finite normalization supplies source-labelled tube-boundary lifts; a non-Keller control shows this does not force properness or a nonbounding class. SC4 transfer OPEN. |
 
 ## Red parents
 
@@ -45,7 +48,7 @@ Author notes never promote themselves.
 - Do not repeat M1, BD-3, q3 fixed cells, ordinary-node classifications or
   arbitrary cancellation rows already covered on main.
 - After review, either derive a J=1-specific restriction for positive jets or
-  record its exact falsifier and first unsupported implication.
+  record its exact failure criterion and first unsupported implication.
 
 ## Main discovery object
 
@@ -86,5 +89,5 @@ Astra results before any graph or status promotion. Update PLAN/graph only when
 the live strategy or evidence class changes. Keep route-ledger history out of
 this dashboard.
 
-**Terminal status:** no unrestricted JC2 proof or characteristic-zero
+**Current status:** no unrestricted JC2 proof or characteristic-zero
 polynomial Keller counterexample is currently certified.
