@@ -2123,3 +2123,24 @@ intersection all pass. The result is an independent-pass equivalence at the
 quasi-finite polynomial-plane scope. It still leaves the Keller-specific
 regularity of all lower coordinate traces open and therefore does not close
 TR-Keller or JC2.
+
+## Y2 retained/missing endpoint review (note 154)
+
+Luna review 154 audits the proposed endpoint deduction from the finite-cycle
+and retained-sheet packets. Under the additional hypothesis that a missing
+height-one divisor `E` in the finite normalizer maps finitely and dominantly
+onto a target component `D_i` through a finite multibranch point `p`, finite
+surjectivity supplies `q in E` over `p`. The retained-sheet inclusion then
+places that `q` in the closure `C_ret` of a retained source divisor, so
+
+```text
+q in E intersect C_ret \ X,   pi(q)=p.
+```
+
+The result remains valid at singular, tangent, or cuspidal points, but gives
+no smoothness, transversality, positive intersection, ramification, or
+retained-curve finiteness. The finite-cycle theorem alone supplies no such
+`E`; its existence is the first unsupported boundary-image adapter. Thus Y2
+is `REVIEWED-CONDITIONAL`, not a source contradiction or a JC2 result. The
+identity finite-map/nodal-curve control shows that a normalization cycle by
+itself does not force a missing divisor.

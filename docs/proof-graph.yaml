@@ -4504,6 +4504,19 @@ nodes:
   - research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
   checker: research/r30-general-polar-rules/153-quasi-finite-trace-dichotomy-review/check_quasi_finite_trace_dichotomy.py
 
+- id: R30_Y2_RETAINED_MISSING_ENDPOINT_PREMISE
+  status: REVIEWED-CONDITIONAL
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y2-retained-missing-endpoint-review/154-y2-retained-missing-endpoint-review.md
+  lane: R27-G
+  depends_on: [R30_FINITE_CYCLE_STABILIZER_FILTER, R30_RETAINED_SHEET_ORIGINAL_RESIDUE]
+  statement: "If a finite-cycle multibranch point p lies on a target component D_i that is the finite dominant image of a missing normalizer divisor E, then the retained-sheet inclusion places a point q in E intersect C_ret outside the original source over p."
+  result: "Luna review passes the endpoint implication at the stated conditional scope: finite dominance supplies q over p, and the retained-sheet inclusion puts every normalizer point over a multibranch value in the closure of a retained source divisor."
+  boundary: "The finite-cycle result alone does not produce the missing divisor E or a boundary-image lemma. No smoothness, transversality, ramification, retained-curve finiteness, source contradiction, or JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/154-y2-retained-missing-endpoint-review/154-y2-retained-missing-endpoint-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/04-finite-cycle-and-stabilizer-rigidity.md
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/05-multibranch-retained-sheet-and-inertia.md
+
 - id: R30_IRREDUCIBLE_FIBER_TIME_CONTROL
   status: AUTHOR-PROOF
   review: research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md
