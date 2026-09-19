@@ -1957,3 +1957,26 @@ implementations, while the compactified two-axis-missing torus rows give the
 intended negative control and become trivial after localization to the actual
 torus. This remains bounded model evidence: no actual retained-prime ideal,
 valuation adapter, source-uniform deficit, or global coverage is supplied.
+
+Frontier packet 01 is independently reviewed by Luna 131. Under the stated
+normal-domain open-embedding hypotheses, the retained height-one intersection,
+reflexive/divisorial powers, smooth-local principalization, faithful analytic
+base change and cyclic-node control all pass. Combined with review 126 this
+closes the localization interface and yields only the conditional
+no-positive-deficit inequality; actual retained labels, an
+analytic-to-algebraic valuation adapter, and any positive source-uniform
+deficit remain open.
+
+Frontier packet 02 and Luna review 133 pass the ordinary-node local cyclic
+normal form and the explicit cubic cusp control. The local statement is
+conditional on the retained-prime localization needed for J_k=(t^k), and the
+cusp example deliberately has source A1 x G_m rather than A2. No global node
+or cusp production, transport, or infinity argument is supplied.
+
+Frontier packet 03 and Luna review 132 pass a short adapter-failure theorem:
+a proper normal compactification of the same A2 source with only one
+finite-target boundary cannot carry that boundary valuation, because P and Q
+are regular there and would extend to constants. The canonical finite
+normalization over target P2 is necessarily multi-boundary. This retires only
+the sole-boundary finite-target adapter; a different valuation, polynomial
+curve, or all-boundary key-form theorem remains open.

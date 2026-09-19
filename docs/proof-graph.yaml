@@ -4600,6 +4600,42 @@ nodes:
   - research/r30-general-polar-rules/130-trace-ideal-controls-review/130-trace-ideal-controls-review.md
   checker: research/r30-general-polar-rules/129-trace-ideal-controls/check_trace_ideal_controls.py
 
+- id: R30_RETAINED_IDEAL_DIVISORIAL_LOCALIZATION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/131-retained-ideal-localization-review/131-retained-ideal-localization-review.md
+  lane: R27-B
+  depends_on: [R30_RETAINED_SHEET_ORIGINAL_RESIDUE, R30_TRACE_IDEAL_CODIFFERENT_VALUATIVE_TEST]
+  statement: Identify the retained height-one primes of the finite Keller normalization and prove the symbolic/divisorial formulas for J_k=S intersect d^k B, including smooth-point principalization.
+  result: "Frontier packet 01 proves the finite height-one intersection, reflexive-power identity and smooth-local equality (J_k)_q=(c^k) with the actual retained primes and multiplicities, and derives the conditional no-positive-deficit inequality. Luna review 131 passes equations (1)--(4), the cyclic-node control and the stated analytic scope."
+  boundary: "This closes the localization interface under the stated open-embedding hypotheses, but does not identify retained primes for an arbitrary source, supply an analytic-to-algebraic valuation adapter, produce a positive valuation deficit or establish a source-uniform obstruction. Singular non-Cartier points, global coverage, unibranch and infinity remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/01-retained-ideal-localization.md
+  - research/r30-general-polar-rules/131-retained-ideal-localization-review/131-retained-ideal-localization-review.md
+
+- id: R30_NODE_CYCLIC_CUSP_LOCAL_BOUNDARY
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/133-node-cusp-review/133-node-cusp-review.md
+  lane: R27-C
+  depends_on: [R30_RETAINED_SHEET_NODE_MONODROMY, R30_RETAINED_IDEAL_DIVISORIAL_LOCALIZATION]
+  statement: At a finite ordinary node with retained-sheet coverage, classify each local normal germ as U=s^e,V=t or U=s,V=t^e and retain the cubic cusp as an explicit non-A2 control.
+  result: "Luna review 133 passes the finite-local orbit adapter, commuting-meridian cyclic normal form including e=1, the exact cusp identity and source A1 times G_m control, and the stated conditional retained ideal."
+  boundary: "The result is local and conditional on packet 01 for J_k=(t^k). It does not force a node or cusp globally, transport the local data through the actual source, cover higher singularities or infinity, or yield unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/02-node-normal-form-and-cusp-obstruction-boundary.md
+  - research/r30-general-polar-rules/133-node-cusp-review/133-node-cusp-review.md
+
+- id: R30_SOLE_BOUNDARY_ADAPTER_IMPOSSIBILITY
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/132-primitive-boundary-adapter-review/132-primitive-boundary-adapter-review.md
+  lane: R27-C
+  depends_on: [R30_KEY_FORM_SOURCE_ADAPTER_SCOPE]
+  statement: A proper normal one-boundary compactification of the same source plane cannot carry a finite-target missing-divisor valuation when a nonconstant target polynomial is regular along that boundary.
+  result: "Luna review 132 passes the valuation/properness contradiction and the canonical multi-boundary normalization over target projective space."
+  boundary: "This rules out only the same-source single finite-target boundary adapter. It does not rule out a different pole valuation, a source-changing polynomial-curve adapter or a key-form theorem for the full multi-boundary model; no unrestricted JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/03-primitive-boundary-adapter-impossibility.md
+  - research/r30-general-polar-rules/132-primitive-boundary-adapter-review/132-primitive-boundary-adapter-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

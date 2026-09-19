@@ -27,7 +27,8 @@ a new commit or task decomposition does not promote mathematical status.
 | Intrinsic/cyclic 01/04; review 121 | Passed at stated submersion/constant-field/smooth-fiber/cutoff scope, including all-h bridge and component-principal-part formula. Not a whole-cokernel identification. Classical prior art is recorded in 06. |
 | Trace module 02; review 122 | Preserve Luna's repaired actual-Keller trace-module, DVR, point-defect, complement-length and node-moment PASS and bounded checker. Do not overwrite the repair or widen its scope. |
 | Reconstruction screen 03; review 123 | Passed all-mate-degree exclusion for first components affine in a polynomial source coordinate on proper affine enlargements, including affine-linear P in Y_a generators. |
-| Multibranch/trace ideal 05/07 | Luna reviews 124, 126 and 127 pass the retained-sheet/residue theorem, the trace-ideal/codifferent chain and the ordinary-node disjoint-support adapter at their stated scopes. Review 130 passes TD-3's bounded cyclic/symmetric and torus controls. Frontier packet 01 gives an author proof of retained-prime divisorial localization, pending independent review; global braid/coverage, unibranch and infinity cases remain open. |
+| Multibranch/trace ideal 05/07 | Luna reviews 124, 126, 127 and 131 pass the retained-sheet/residue theorem, the trace-ideal/codifferent chain, ordinary-node disjoint support and retained-prime divisorial localization at their stated scopes. Review 130 passes TD-3's bounded cyclic/symmetric and torus controls. Actual source labels, valuation adaptation, global braid/coverage, unibranch and infinity cases remain open. |
+| Survivor gluing 01--03; reviews 132/133 | Review 133 passes the ordinary-node cyclic normal form and cubic cusp control, conditional on packet 01 for the retained ideal. Review 132 passes the impossibility of a same-source single finite-target boundary adapter and the canonical multi-boundary replacement. Neither supplies global source transport, a multi-boundary key-form theorem or unrestricted JC2. |
 | Boundary-degree screen 08 | Independent Luna review 125 passes after the explicit finite-etale-over-complement repair: finite Y_a reconstruction requires each boundary coordinate degree >=N-1=C+2>=3, excluding boundary-degree<=2 first components at every mate degree and monomial (m,m+1) cusp images. Upstream surface facts remain scoped dependencies. |
 
 The q3 weight sum 5 is a laboratory; a P-only weight sum >=16 is not a Keller
@@ -143,11 +144,11 @@ Task IDs refine existing research agents, not a second scheduler.
 | BD-3/4 | 08; existing F CAS/discovery | Add cheap boundary-degree/target-shear screens and compare N=3+C to actual degrees; reuse the solver. |
 | IT-2/7/8 | 01/04; A | New idempotent/polar-vs-annihilator regressions only where needed, then actual source-linked nonvanishing. |
 | RS-1/2 | 05; separate C/B reviewers | Flatness, ideal separation, original-source divisibility, Artinian trace, finite-jet Grothendieck residue. |
-| RS-3/7 | 05; C topology | Review 127 passes the local-orbit adapter and disjoint node inertia; actual same-map braid presentation remains open. |
+| RS-3/7 | 05; C topology | Reviews 127 and 133 pass the local ordinary-node orbit/normal-form adapter and disjoint node inertia; actual same-map braid presentation, cusp transport and infinity remain open. |
 | TD-1/2 | 07; C+B reviewers | Trace-dual containment, actual retained-prime ideal, analytic/algebraic valuation scope. |
-| RS-4; TD-3/4 | 05/07; existing CAS+geometry | 129 supplies bounded cyclic/symmetric and torus negative controls; source normalizer ideal/residue certificates or valuation deficits remain open. Passing is not realizability. |
+| RS-4; TD-3/4 | 05/07; existing CAS+geometry | Review 130 passes 129's bounded cyclic/symmetric and torus negative controls; source normalizer ideal/residue certificates or valuation deficits remain open. Passing is not realizability. |
 | RS-5/6; TD-5; BD-5 | 05/07/08; discovery | Force a violation, treat unibranch/infinity, or prove actual-source coverage. Universal parents stay OPEN. |
-| KF-1/2 first | 06; one geometry research agent | Review 128 passes the adapter contract as well-posed: prove an algebraic-contraction or polynomial-curve source adapter BEFORE key-form CAS. The adapter itself remains OPEN. |
+| KF-1/2 first | 06; one geometry research agent | Review 128 passes the adapter contract as well-posed, while review 132 rules out the same-source single finite-target boundary version. Prove a multi-boundary or polynomial-curve source adapter BEFORE key-form CAS; the adapter remains OPEN. |
 | HIST/LIT; exact shuffle lead | 06; shared synthesis | Cache a full history/failure/import manifest once. Audit the prescribed Markov transition contract before exact feasibility tests. |
 
 Each task names quantified input, conclusion, parent hypothesis, mandatory
