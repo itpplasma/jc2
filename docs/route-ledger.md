@@ -1777,3 +1777,14 @@ This is exact field-level and finite source evidence only. It does not close
 the `lambda=0` or `mu=0` strata, transport the compiler to arbitrary RNS
 sources, prove polynomial mate descent globally, or advance the unrestricted
 JC2 conclusion.
+
+## R30 separable resonance and source-degree pole cutoff — 19 September 2026
+
+The separable/global-cutoff note supplies a yellow interface. Its character
+recurrence classifies formal separable rows, while the actual generic-fiber
+differential satisfies the branch valuation formula and the source-degree
+bound `deg(E)<=D(D-1)`. The checker passes five compatible and nine
+incompatible separable rows, mixed compensation and formal-but-nonrational
+controls, and 19 projective branch controls. It remains AUTHOR-PROOF:
+normalization/basis construction and transport to arbitrary native sources are
+open, so the bound is not a uniform target obstruction.

@@ -4375,6 +4375,19 @@ nodes:
   - research/r30-general-polar-rules/verification_vanishing_coefficient_bridge.json
   checker: research/r30-general-polar-rules/check_vanishing_coefficient_bridge.py
 
+- id: R30_RESONANT_SEPARABLE_GLOBAL_CUTOFF
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION]
+  statement: Classify the separable formal resonant rows and bound the pole divisor of the source time differential by the original source degree.
+  result: The character recurrence gives the exact separable criterion A/phi' in C[[phi]], and the generic-fiber branch identity plus Bezout gives deg(E)<=D(D-1) for smooth geometrically integral fibers; finite controls cover mixed compensation, residue failure, and two-end branches.
+  boundary: AUTHOR derivation and finite controls only. Normalization/basis construction, polynomial descent, arbitrary native-source transport, exceptional strata, and uniform target nonvanishing remain open; independent review is pending.
+  files:
+  - research/r30-general-polar-rules/resonant-separable-and-global-cutoff-20260919.md
+  - research/r30-general-polar-rules/check_resonant_global_boundary.py
+  checker: research/r30-general-polar-rules/check_resonant_global_boundary.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

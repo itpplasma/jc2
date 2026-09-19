@@ -2011,6 +2011,19 @@ R30_RESONANCE_COMPILER_INDEPENDENT_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 3.99
+R30_RESONANT_SEPARABLE_GLOBAL_CUTOFF:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_resonant_global_boundary.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS exact controls
+  files:
+    research/r30-general-polar-rules/check_resonant_global_boundary.py: 7d22140cc42cb47f5e422db2eb7b3745129a30f12c53cd5c367daab1ab510361
+    research/r30-general-polar-rules/resonant-separable-and-global-cutoff-20260919.md: 63fa8f2ac4c9dedac14da23718090b920efbe531b9ba580ae0365253b084c514
+  provenance: gate-run
+  result: PASS
+  seconds: 0.82
 R30_RETAINED_NATIVE_PRIMARY_NONPRIMITIVE_FALSIFIER:
   cap_seconds: 300
   command:

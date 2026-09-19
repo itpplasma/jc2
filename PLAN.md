@@ -14,7 +14,7 @@ c08f6584 and c7772a54. They do not promote an author result or old review.
 | Capacity 90; (P_{(n,b)}) family | Smoothness/retained geometry alone does not give strict capacity; the family is not all RNS. |
 | q3 audits 93,95,97,99 and consumer 102/103 | Actual-scale and endpoint consequences are conditional on H1–H3; the fixed-cell inventory is not an unrestricted q3 theorem. |
 | Resonance compiler and separable classification | AUTHOR proofs of the principal module, recursive formal rows, first native moment, and the displayed separable subclass. Mixed terms require the full compiler. Independent control 105 passes finite module/gauge/recursion checks. |
-| Global pole cutoff and quadratic solver | AUTHOR (\deg E\le D(D-1)) bound and exact quadratic rational stage; neither supplies arbitrary-source polynomial descent. |
+| Global pole cutoff and quadratic solver | AUTHOR (\deg E\le D(D-1)) bound and exact quadratic rational stage; boundary checker passes finite separable/residue/branch controls, but neither supplies arbitrary-source polynomial descent. |
 | Rectangle/shear 100/101 | Under an attained P rectangle, the actual Q rectangle and odd-scale reduction follow; passport, prefix and residual hypotheses remain open. |
 | Native mate pencil | AUTHOR fixed-source trace-dual construction with (B=2D^2-D), affine (C[z]) pencil and descent test. Replays 104/106 pass finite controls; source-uniform proof review and target nonvanishing remain open. |
 | Target annihilator/specialization | AUTHOR target ideal, minor-ratio and fixed-degree specialization interfaces. They do not identify the full cokernel with the native module or force a nonzero target class. |
