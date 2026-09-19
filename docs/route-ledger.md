@@ -2024,3 +2024,22 @@ root-of-unity family G_N show that sheet counting and initial power-sum
 cancellation do not supply this identity. The Keller-specific trace bridge
 remains OPEN; these controls are non-Keller negative controls, not
 counterexamples.
+
+Luna packet 140 and independent reviews 141--142 make two scoped additions.
+First, the audited globally minimal-source front end supplies the q=3
+consumer's H1/H2 data when its parameters genuinely match
+`(alpha,beta,p)=(2,3,2)`: the normalized P corner is `x^4 y^6`, the actual Q
+rectangle has a nonzero corner, and the actual Q scale is odd. The packet-13
+selected native weight level nevertheless contains `(0,4)` and `(2,5)`, which
+violate the front-end signed strip, so the chart/passport adapter and every
+H3 premise remain open. This is a conditional matched-chart lemma, not a q=3
+closure.
+
+Second, on the mixed canonical residual slice
+`Delta=c*(x^4*y^4-x^2*y)` with `(a,b,k,r)=(2,3,1,2)`, the exact weighted local
+Jacobian system has a nine-term polynomial dual with
+`ell_c C_loc(c)=0` and `ell_c(t^2)=1` for every `c`, including `c=0`. The
+independent replay confirms the weight cutoff and all 33 dual pairings. This
+is an exact local obstruction after the first moment vanishes, but it is not
+yet a dual for the complete native pencil `C_P`; the source-to-chart and
+local-to-native adapters are separate open implications.

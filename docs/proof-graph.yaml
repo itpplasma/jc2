@@ -4712,6 +4712,36 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-sc3-quadratic-net-replay/sc3-quadratic-net-replay.json
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-sc3-quadratic-net-replay/check_sc3_quadratic_net.py
 
+- id: R30_Q3_MINIMAL_SOURCE_H1_H2_MATCHED
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/141-q3-minimal-source-bridge-review/141-q3-minimal-source-bridge-review.md
+  lane: R27-A
+  statement: Under the independently audited minimal-source front end, derive the attained normalized q=3 H1/H2 rectangle and actual odd Q scale at the matched parameters (alpha,beta,p)=(2,3,2).
+  result: "At a genuine globally ordinary-degree-sum-minimal Keller source whose front-end parameters match (alpha,beta,p)=(2,3,2), the front end gives top(P)=x^4y^6, support(P) in [0,4]x[0,6] with nonzero corner, and support(Q) in [0,2s]x[0,3s] with nonzero corner. Since 2 does not divide s by minimality, the actual Q scale s is odd. Independent review 141 and the exact checker pass."
+  boundary: "Conditional matched-chart lemma only. The literal packet-13 q=3 passport has not been identified with this front-end chart: its selected native weight level contains (0,4) and (2,5), which violate the front-end signed strip j-i<=2. Packet-13 H3 data (face, residual, prefix, submersion, fibers and budget) remain OPEN; no q=3 or JC2 closure follows."
+  files:
+  - research/r30-general-polar-rules/140-q3-minimal-source-bridge/140-q3-minimal-source-bridge.md
+  - research/r30-general-polar-rules/140-q3-minimal-source-bridge/check_q3_minimal_source_bridge.py
+  - research/r30-general-polar-rules/140-q3-minimal-source-bridge/q3-minimal-source-bridge.json
+  - research/r30-general-polar-rules/141-q3-minimal-source-bridge-review/141-q3-minimal-source-bridge-review.md
+  - research/general-pq-carry-20260911/unrestricted-minimal-source-front-end.md
+  - research/r24-common-prefix/13-q3-smallest-source-polar-budget.md
+  checker: research/r30-general-polar-rules/140-q3-minimal-source-bridge/check_q3_minimal_source_bridge.py
+
+- id: R30_NATIVE_LOCAL_CYCLIC_DUAL_MU_ZERO
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/142-native-rns-dual-review/142-native-rns-dual-review.md
+  lane: R27-A
+  depends_on: [R30_RESONANCE_COMPILER_INDEPENDENT_CONTROL, R30_NATIVE_TARGET_ANNIHILATOR_CONTROLS]
+  statement: Exhibit and independently replay a source-linked cyclic dual on the mixed canonical residual slice after the first native moment vanishes.
+  result: "For (a,b,k,r)=(2,3,1,2), Delta=c*(x^4*y^4-x^2*y), the exact chart pullback has principal part v^2+t^3 and a finite weighted Jacobian system with 33 columns and 35 rows. A nine-term polynomial dual ell_c satisfies ell_c*C_loc(c)=0 and ell_c(t^2)=1 for every c, with no parameter inversion; the exact checker and an independent review pass."
+  boundary: "Exact local obstruction only. It does not identify C_loc with the complete native pencil C_P, lift the dual to the global target ideal, or show that an arbitrary minimal/RNS source reaches this chart and residual slice. The first global adapter remains OPEN; no source-uniform I_P nonvanishing or JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/140-native-rns-dual-discovery/140-native-rns-dual-discovery.md
+  - research/r30-general-polar-rules/140-native-rns-dual-discovery/check_mixed_resonant_dual.py
+  - research/r30-general-polar-rules/142-native-rns-dual-review/142-native-rns-dual-review.md
+  checker: research/r30-general-polar-rules/140-native-rns-dual-discovery/check_mixed_resonant_dual.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

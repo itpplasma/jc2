@@ -2,7 +2,7 @@
 
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.** This is the sole
 live dashboard. AGENTS.md governs execution. Preserve concurrent main through
-28c29c27, all reviews109--137 and notes138--139, repaired inputs and frozen checks. Read actual
+0ca03b08, all reviews109--142 and notes138--140, repaired inputs and frozen checks. Read actual
 main before assignment/integration. A reviewed task formulation is not a proof
 of the task; a ready child does not close its universal parent.
 
@@ -17,6 +17,8 @@ of the task; a ready child does not close its universal parent.
 | Time110 / pair certifier | Complete actual P=p boundary is mandatory. Six positive QQ controls and four inverse identities are consumers, not global coverage. No degree>1 polynomial Keller pair found. |
 | Trace112/113 | Generically finite N control is reviewed; the different quasi-finite N-1 theorem remains AUTHOR. Neither forces regular traces. |
 | Positive branch trace 138--139 | Luna Max replayed the exact trace controls and isolates the first unsupported bridge: constant Jacobian plus polynomial source must force regularity of all lower coordinate traces at missing divisors. Note 139 shows that the traced top-form identity kills mixed poles at nodes but every pure pole at a smooth missing divisor is locally exact, so this residue route cannot supply the bridge. The quasi-finite F_m and root-of-unity controls show why retained-sheet counting and cancellation alone do not suffice. |
+| q=3 H1/H2 bridge 140--141 | Under the independently audited minimal-source front end, if the matched parameters are exactly (alpha,beta,p)=(2,3,2), H1 and H2 follow: the normalized P corner is x^4 y^6, the actual Q rectangle and nonzero corner are supplied, and the actual scale is odd. Independent review 141 passes this scope and confirms the exact adapter warning: packet-13's selected native face terms (0,4) and (2,5) violate the front-end signed strip, so the chart identification and all H3 hypotheses remain open. |
+| Native local dual 140/142 | On the mixed canonical residual slice after the first moment vanishes, the weighted local Jacobian system has an explicit polynomial dual pairing to 1 for every residual parameter. Independent review 142 confirms the exact cutoff and dual identities. This is local only: the source-to-chart and local-to-complete-native-pencil adapters remain open. |
 | Intrinsic121 / trace122 / source-affine123 | Scoped passes: all-h cyclic bridge/principal parts, repaired point defect/node moments, all-mate-degree source-affine exclusion. Not a whole-cokernel identification. |
 | Irreducible115 / component120 / bounded119 | Irreducibility does not fix genus/ends; degree<=2 component result is bounded; P=q search is already excluded at every mate degree by123. |
 | Retained124 / codifferent126 / node127 / controls130 | Passed at exact scopes;129's cyclic/symmetric/torus controls are bounded. Actual global source labels and gluing are not certified by them. |
@@ -144,6 +146,7 @@ rational object or row-system shadow is a polynomial counterexample.
 | PD-4/5 | SG06; existing reconstruction/topology CAS | Boundary-degree/value screens, actual Hurwitz matrices and exact ranks/Qr=0. Distinguish the normalizer discriminant from a nonmaximal-order discriminant. |
 | PD-6 | SG06; discovery | Force excessive independent transport rank using original-source data, or exhibit/explain its dependence and feed it to GF/section algebra. |
 | SC-1/2 | SG07 `07-strong-global-control-and-second-cohomology.md`; review 137 | Luna review 137 passes the repaired Kulikov input, full-boundary b2=3, regular explicit beta_i/b_i, independent residues and source/target distinctions. Preserve compact-support hypotheses and the negative-control scope. |
+| Q3-H1/H2 | `140-q3-minimal-source-bridge.md`; review 141 | Under the matched minimal-source front-end parameters, H1/H2 pass. Keep the packet-13/front-end chart adapter and all H3 data explicitly OPEN; do not import the front-end strip into packet 13. |
 | SC-3/4 | SG07; existing differential/trace CAS and discovery | Replay supplied functions on one exact generic conic; compute their trace classes. Do not rediscover the given representatives or assume trace injectivity. Seek a source-cycle construction method only after the control is understood. |
 | PB-3/4; SC-5; remaining KF | SG03/07 and earlier cross-domain06; geometry | Multi-boundary, different pole valuation or polynomial-curve adapter; genuine source end if needed. Proper sole-boundary valuations require v(b)<0 for every nonconstant source polynomial. |
 | native / components | Existing A/D/E lanes | Source-linked class nonvanishing or genuine higher-degree component dominance; preserve120 as bounded only. |
@@ -164,9 +167,12 @@ coverage; splitting it into yellow tasks does not prove it.
 
 The frontier author supplied SG01--07 without CAS or full-gate execution.
 Luna independently reviewed SG01--03 in131--133, SG04 in134, SG05 in135 and
-SG06 in136 and SG07 in137 after its scoped repair. Luna notes 138--139 record the
+SG06 in136 and SG07 in137 after its scoped repair. Luna notes 138--140 and
+independent reviews 141--142 record the
 positive-branch trace gap and exact non-Keller controls; note 139 additionally
 retires the smooth-divisor pure-pole residue step by an exact local obstruction.
+The q=3 matched H1/H2 suffix and the native local dual are independently
+reviewed but retain their chart/adaptor boundaries.
 Register missing graph nodes with
 correct imports/dependencies, preserve repaired and frozen evidence, and
 verify transitive hashes. Keep proof review, targeted replay and full-gate
