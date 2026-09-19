@@ -3119,7 +3119,7 @@ nodes:
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G10_CHECKPOINT
   status: EXACT-COMPUTATION-SCOPED
-  review: pending
+  review: research/r29-local-repeated-root-polar/32-triple-two-one-simple-zero-g10-checkpoint-luna-review.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G9_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the exact g10 checkpoint for the complementary m!=b*h allocation in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3128,6 +3128,19 @@ nodes:
   files:
   - research/r29-local-repeated-root-polar/31-triple-two-one-simple-zero-g10-checkpoint.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g10_checkpoint.py
+  - research/r29-local-repeated-root-polar/32-triple-two-one-simple-zero-g10-checkpoint-luna-review.md
+
+- id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G10_FILTER
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G10_CHECKPOINT, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Record the exact H5=0 remainder-norm filter through g10 in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
+  result: "On H5=0, retain J5=0 and divide P10 by the quadratic P6 over the legal rational function field. The linear remainder yields the necessary quadratic norm S610; after clearing the legal m^8 denominator and removing h^10*q^6*m^4, its primitive residual has total degree 127 and 3903 terms and is coprime to J5. On the shared allocation m=b*h, the h^26 quotient has degree 101 and 978 terms and is coprime to the shared J5 quotient. This is a necessary finite filter only, not an emptiness or local-capacity conclusion."
+  boundary: This is an exact-computation-scoped H5=0 remainder filter, not a [3,2,1] closure. It remains restricted to the fixed packet-13 q=3, ell=0, r=2 cell, retains h*q*(h+q)*m*lambda!=0, and does not address the complementary H5!=0 chart, later contacts, other partitions, passports, source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/31-triple-two-one-simple-zero-h5-g10-filter.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_h5_g10_filter.py
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

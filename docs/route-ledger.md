@@ -1007,7 +1007,7 @@ allocation, and it gives no local-contact cap. The independent Luna review
 confirmed the literal replay, the legal `h^2` cancellation, and the stated
 nonclosure.
 
-**R29 `[3,2,1]` complementary simple-zero g10 checkpoint — author checkpoint, 19 September 2026.**
+**R29 `[3,2,1]` complementary simple-zero g10 checkpoint — independently reviewed, 19 September 2026.**
 For the complementary allocation `m!=b*h`, the literal recurrence through
 `g10` gives a primitive `Q10` of total degree/term count `(92,5593)` on the
 `H5!=0` chart after removing only the legal `h^20*q^12*m` factor. On `H5=0`,
@@ -1016,7 +1016,19 @@ the retained `J5` equation is accompanied by `P6,...,P10` of `C2` degrees
 `[C2^4]P10=-3072*h^20*m^2*q^10`. A bounded exact attempt at
 `Res_C2(P6,P10)` did not finish, so no saturation, local-capacity, or closure
 claim is made. The checkpoint retains `h*q*(h+q)*m*lambda!=0`, `H5=0`, and
-`m!=b*h`; it is pending independent Luna review.
+`m!=b*h`. The independent Luna review confirms the literal recurrence, legal
+divisions, and the stated nonclosure; `g11+` contacts and the retained
+exceptional ideal remain open.
+
+**R29 `[3,2,1]` simple-zero H5=0 g10 remainder filter — author checkpoint, 19 September 2026.**
+On the exceptional `H5=0` chart, retain `J5=0` and divide the quartic `P10`
+by the legal quadratic `P6` over `Q(b,c,h,q,m)`. The linear remainder gives a
+necessary quadratic norm `S610`; after clearing the legal `m^8` denominator
+and removing `h^10*q^6*m^4`, the primitive residual has degree/term count
+`(127,3903)` and is coprime to `J5`. On the shared allocation `m=b*h`, the
+legal `h^26` quotient has `(101,978)` and is coprime to the shared `J5`
+quotient. This is a finite necessary filter only, not an emptiness or
+local-capacity conclusion, and is pending independent Luna review.
 
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are
