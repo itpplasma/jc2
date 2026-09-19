@@ -3680,6 +3680,7 @@ nodes:
 - id: R30_Q3_TWO_TWO_ONE_ONE_G5_PROJECTION
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-g5-projection.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION, R30_Q3_TWO_TWO_ONE_ONE_G5_LEGAL_SURVIVOR_CONTROL]
   statement: Record the exact generic q=3 [2,2,1,1] simultaneous-g5 T-projection and an independent legal witness replay.
@@ -3689,11 +3690,14 @@ nodes:
   - research/r30-general-polar-rules/32-q3-two-two-one-one-g5-projection.md
   - research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-g5-projection.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_g5_projection.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/35-q3-two-two-one-one-different-critical-value-budget-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-kdiff-budget-bridge.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
   statement: Derive the fixed q=3 [2,2,1,1] later-contact necessities on the distinct-critical-value fiber stratum.
@@ -3703,11 +3707,14 @@ nodes:
   - research/r30-general-polar-rules/34-q3-two-two-one-one-different-critical-value-budget.md
   - research/r30-general-polar-rules/35-q3-two-two-one-one-different-critical-value-budget-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_different_critical_value_budget.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-kdiff-budget-bridge.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_kdiff_budget_bridge.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_different_critical_value_budget.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/37-q3-two-two-one-one-g7-fingerprint-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-g7-fingerprint.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION, R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE]
   statement: Compute the exact generic q=3 [2,2,1,1] cubic-jet g7 fingerprints needed by the asymmetric later-contact system.
@@ -3717,11 +3724,14 @@ nodes:
   - research/r30-general-polar-rules/36-q3-two-two-one-one-g7-fingerprint.md
   - research/r30-general-polar-rules/37-q3-two-two-one-one-g7-fingerprint-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-g7-fingerprint.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_g7_fingerprint.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_ASYMMETRIC_G567
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/39-q3-two-two-one-one-asymmetric-g567-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-asymmetric-g567.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE, R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT]
   statement: Exclude the fixed generic S!=1 q=3 [2,2,1,1] distinct-critical-value necessary later-contact systems.
@@ -3731,11 +3741,14 @@ nodes:
   - research/r30-general-polar-rules/38-q3-two-two-one-one-asymmetric-g567-filter.md
   - research/r30-general-polar-rules/39-q3-two-two-one-one-asymmetric-g567-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-asymmetric-g567.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_asymmetric_g567.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_KSAME_DELTA_CLOSURE
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/41-q3-two-two-one-one-same-critical-value-delta-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-ksame-delta-closure.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
   statement: Exclude the fixed q=3 [2,2,1,1] same-critical-value stratum by the shared compactified-fiber delta budget.
@@ -3745,6 +3758,8 @@ nodes:
   - research/r30-general-polar-rules/40-q3-two-two-one-one-same-critical-value-delta-closure.md
   - research/r30-general-polar-rules/41-q3-two-two-one-one-same-critical-value-delta-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-ksame-delta-closure.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_ksame_delta_closure.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_COMPLETENESS_SYNTHESIS
