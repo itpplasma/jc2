@@ -3441,6 +3441,20 @@ nodes:
   - research/r30-general-polar-rules/check_q3_two-two-one-one_different_critical_value_budget.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_different_critical_value_budget.py
 
+- id: R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/37-q3-two-two-one-one-g7-fingerprint-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION, R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE]
+  statement: Compute the exact generic q=3 [2,2,1,1] cubic-jet g7 fingerprints needed by the asymmetric later-contact system.
+  result: "The literal cubic critical graph is stationary through order three, and the order-seven Euler coefficient is exact. After the legal b^2=T encoding, the two primitive g7 residuals have fingerprints (23,993,(6,14,16,3)) and (23,1289,(6,14,16,3)); their denominator supports are (S-1)^3*P^11*(1-S+P)^6 and (S-1)^3*P^6*(1-S+P)^11."
+  boundary: "This is a raw generic S!=1 g7 fingerprint only. The joint g5/g6/g7 system, rank-drop and degree-drop strata, asymmetric closure, other partitions/passports, and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/36-q3-two-two-one-one-g7-fingerprint.md
+  - research/r30-general-polar-rules/37-q3-two-two-one-one-g7-fingerprint-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py
+
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN
   review: pending

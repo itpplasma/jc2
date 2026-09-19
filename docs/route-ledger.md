@@ -1152,6 +1152,14 @@ Together with `I0+I1=24` and the reviewed `I_i>=6`, this forces
 `g7` equation are consequently necessary. This is a fixed geometric filter,
 not a generic closure; the stronger `9..15` range remains open.
 
+**Cubic-jet `g7` fingerprint — independently reviewed by Luna Max.** Note 36
+replays the literal generic `S!=1` packet through the cubic critical graph
+jet. Stationarity through order three makes the order-seven Euler coefficient
+exact, and the primitive residual fingerprints are `(23,993,(6,14,16,3))`
+and `(23,1289,(6,14,16,3))`, with only the legal interpolation/Hensel factors
+`b`, `P`, `1-S+P`, and `S-1` inverted. This is a raw next-contact row for the
+asymmetric system forced by note 34; no joint saturation or closure is claimed.
+
 **Strategic pivot.** The next generic calculation must first be justified by
 fiber geometry. Note 31 proposes retaining each polar branch's resonant
 critical value K and converting contact into delta on each actual compactified

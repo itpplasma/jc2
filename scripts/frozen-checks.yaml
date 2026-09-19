@@ -783,6 +783,19 @@ R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE:
   provenance: gate-run
   result: PASS
   seconds: 0.1
+R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT:
+  cap_seconds: 180
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py
+  cwd: .
+  expect: PASS R30 q3 \[2,2,1,1\] cubic-jet g7 fingerprints
+  files:
+    research/r30-general-polar-rules/36-q3-two-two-one-one-g7-fingerprint.md: 9226d91d001d1b6bbe0edffd010329c08dcf2ea8e80e77386a783727ace168bd
+    research/r30-general-polar-rules/37-q3-two-two-one-one-g7-fingerprint-luna-review.md: 4e8b7e5aaf9f22985ec6272a8215115909423f33b8ef0d91ed5db1e926bb6fcf
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py: 37b4cb6668b7f96e0e4861e3051187c6278da9b9986a7aac4c99550baa31ec28
+  provenance: gate-run
+  result: PASS
+  seconds: 1.0
 R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
   cap_seconds: 120
   command:
