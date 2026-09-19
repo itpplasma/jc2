@@ -3132,7 +3132,7 @@ nodes:
 
 - id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G10_FILTER
   status: EXACT-COMPUTATION-SCOPED
-  review: pending
+  review: research/r29-local-repeated-root-polar/33-triple-two-one-simple-zero-h5-g10-luna-review.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G10_CHECKPOINT, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Record the exact H5=0 remainder-norm filter through g10 in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
@@ -3141,6 +3141,7 @@ nodes:
   files:
   - research/r29-local-repeated-root-polar/31-triple-two-one-simple-zero-h5-g10-filter.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_h5_g10_filter.py
+  - research/r29-local-repeated-root-polar/33-triple-two-one-simple-zero-h5-g10-luna-review.md
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
