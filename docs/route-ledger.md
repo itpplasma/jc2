@@ -998,12 +998,14 @@ factor removal. This is a finite filter only; later contacts/common zeros
 remain OPEN. The independent review repaired the two exceptional gcd checks
 to use total multivariate degree and confirmed the literal replay.
 
-**R29 `[3,2,1]` shared simple-zero g9/g10 filter — author checkpoint, 19 September 2026.**
+**R29 `[3,2,1]` shared simple-zero g9/g10 filter — independently reviewed, 19 September 2026.**
 For the shared allocation `m=b*h`, an independent literal reconstruction
 through `g10` gives the `Q9` residual `(56,783)` and the `Q10` residual
 `(70,1542)`; their gcds with each other and with the `H5` pivot are units.
 This is a finite filter only: it does not treat `H5=0` or the complementary
-allocation, and it gives no local-contact cap. Independent review is pending.
+allocation, and it gives no local-contact cap. The independent Luna review
+confirmed the literal replay, the legal `h^2` cancellation, and the stated
+nonclosure.
 
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are

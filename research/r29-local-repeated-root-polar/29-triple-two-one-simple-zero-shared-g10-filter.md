@@ -51,9 +51,9 @@ H5 = -4*C1*h^2*q^2 + 4*h^5*q^3 - 3*b^2*h + 5*b^2*q.
 
 On the displayed legal subchart `H5 != 0`, clear the exact pivot by setting
 `C2=-R5_0/K5`, where `R5_0` is the constant coefficient of the canceled
-`g5` numerator. This `H5` differs from the unreduced generic expression only
-by the legal factor `h^2`. No division by `h+q` or by the leakage scalar is
-used.
+`g5` numerator. The unreduced generic expression is `h^2*H5`; this legal
+factor was canceled before the displayed pivot. No division by `h+q` or by
+the leakage scalar is used.
 
 ## Independent `g9` and `g10` residuals
 
