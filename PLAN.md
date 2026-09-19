@@ -79,7 +79,7 @@ consume the mathematical capacity.
 The retained-prefix order-27 result (notes 60/61) is the trigger for this
 allocation change. Its q=3 family theorem is not itself general evidence, but
 it is now a load-bearing conjectural mechanism: after one symbolic derivation
-and one independent control, assign a second Luna Max representation to attack
+and one independent control, assign a second Luna Max representation to analyze
 the same general theorem before moving to another small case. Test a promising
 formula immediately on at least one admissible u+v>=16 configuration and keep
 the source-to-normal-form and Keller hypotheses separate from the exact
