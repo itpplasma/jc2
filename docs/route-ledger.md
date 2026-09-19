@@ -1882,3 +1882,21 @@ point. The exact replay passes; independent Luna review 120 returns PASS at
 this scope and separately checks the both-affine boundary. This is genuine
 component-wide evidence, but it supplies no degree-three-or-higher
 parameterization or unrestricted JC2 bridge.
+
+The all-degree reconstruction screen is now independently reviewed by Luna
+123. The Theorem A/B argument excludes any regular Keller mate on the proper
+`Y_a` enlargement whose first component pulls back with `deg_x<=1`, including
+all mate degrees and all `a!=0` boundary parameters; it therefore closes the
+fixed `P=q` degree-cap escalation as a research direction. The first remaining
+reconstruction gap is a genuinely `deg_x>=2` first component or a proved
+source-coordinate reduction. No universal source theorem is claimed.
+
+The intrinsic time-module packets 01 and 04 are now independently reviewed by
+Luna 121. Under the stated polynomial-submersion, algebraically closed
+constant-field, smooth-fiber and reviewed-cutoff hypotheses, the review passes
+the relative module identification, all finite nilpotent layers, the direct
+principal-part limit, the cyclic native-target bridge, and the componentwise
+denominator formula. It explicitly preserves the distinction between the
+cyclic target class and the whole finite pencil cokernel. The first open step
+is still arbitrary minimal/RNS source to the canonical chart and nonzero
+cyclic obstruction (or a valid polynomial descent on the positive branch).

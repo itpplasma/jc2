@@ -4293,6 +4293,19 @@ nodes:
   - research/r30-general-polar-rules/verification_native_mate_pencil.json
   checker: research/r30-general-polar-rules/check_native_mate_pencil.py
 
+- id: R30_INTRINSIC_TIME_MODULE_CYCLIC_BRIDGE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/121-intrinsic-module-review/121-intrinsic-module-review.md
+  lane: R27-A
+  depends_on: [R30_NATIVE_MATE_PENCIL_SOURCE_BRIDGE]
+  statement: Identify the relative time module, its finite-value principal-part torsion, and the cyclic target bridge for a polynomial submersion under the reviewed native cutoff.
+  result: "Luna review 121 passes the snake/idempotent description of M_P=B/delta B, all (P-c)^k torsion layers and their direct principal-part limit, the equality of the native target ideal with the intrinsic cyclic ideal, and the componentwise denominator formula for a supplied rational time. The all-irreducible-fiber rational-to-polynomial descent and the Koszul bijective-connection consequence also pass at their stated scopes; an exact replay checks compatible idempotent lifts for P=x+x^2*y at k=1,...,4."
+  boundary: "The result is conditional on submersion, algebraically closed constants, smooth fiber data and the reviewed fixed-source cutoff. It does not identify the whole finite pencil cokernel with M_P, produce a rational time for every source, prove [e0]!=0, or establish the arbitrary minimal/RNS source-to-chart bridge."
+  files:
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/01-intrinsic-time-module-and-fiber-torsion.md
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/04-cyclic-bridge-and-component-principal-parts.md
+  - research/r30-general-polar-rules/121-intrinsic-module-review/121-intrinsic-module-review.md
+
 - id: R30_RESONANCE_COMPILER_INDEPENDENT_CONTROL
   status: EXACT-COMPUTATION-SCOPED
   review: pending
@@ -4487,6 +4500,17 @@ nodes:
   - research/r30-general-polar-rules/117-parameter-component-lane/check_degree_two_keller_component.py
   - research/r30-general-polar-rules/120-parameter-component-review/120-parameter-component-review.md
   checker: research/r30-general-polar-rules/117-parameter-component-lane/check_degree_two_keller_component.py
+
+- id: R30_ALL_DEGREE_RECONSTRUCTION_SCREEN
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/123-reconstruction-screen-review/123-reconstruction-screen-review.md
+  lane: R27-F
+  statement: Exclude every regular Keller mate on the proper Y_a enlargement when the first component pulls back with x-degree at most one.
+  result: "For P=xF(y)+G(y) and J(P,Q)=kappa!=0, arbitrary mate degree elimination gives F constant and Q=(kappa/F)y+H(P), so P is a coordinate. A proper affine enlargement containing the plane cannot contain such a mate because the complementary coordinate v would then lie in the smaller coordinate ring. Applied to Y_a (a!=0), this excludes every affine-linear surface-generator first component and every source polynomial with pulled-back x-degree <=1, including P=q for all Q degrees."
+  boundary: "Independent Luna review 123 returns PASS at this scope, including F=0, all a!=0 boundary parameters, and the proper-enlargement argument. The first unsupported bridge is a genuinely deg_x(P)>=2 component or an unproved source-coordinate reduction; no unrestricted JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/03-all-degree-reconstruction-screen.md
+  - research/r30-general-polar-rules/123-reconstruction-screen-review/123-reconstruction-screen-review.md
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

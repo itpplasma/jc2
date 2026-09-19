@@ -15,7 +15,6 @@ If the two disagree, preserve the weaker claim and resolve the discrepancy.
 `docs/unorthodox-ideas.md` stores proposals; `docs/literature.md` and
 `docs/literature-statements.yaml` record sources and applicability.
 This guide governs model routing; older model assignments are historical.
-
 ## Task routing
 - Git-only: perform the requested Git operation and necessary checks only.
 - Focused edit: read the file and its relevant dependencies.
@@ -27,7 +26,6 @@ This guide governs model routing; older model assignments are historical.
   This is author guidance pending review, not an additional live dashboard.
   During a planned graph migration also query the PLAN-named tasks directly.
 - Whole-project audit: expand into history deliberately, not every cycle.
-
 ## Luna Max execution and review
 Use Luna Max for coordination, parallel mathematical research, CAS, repairs
 and independent review. Give each agent one precise obligation, minimal source
@@ -41,7 +39,6 @@ Luna Max review stays standard and is always done (`review:`). The cross-model
 independent review by another model (`cross_model_review:`) covers only the
 live dependency set (`scripts/live_dependency_set.py`) and, complete, gates
 publication. Neither review blocks author-proof progress or Lean formalization.
-
 ## Astra Max escalation
 Astra Max is for invention/replanning, NEVER the referee. Escalate after
 materially different Luna attempts and a repair/review cycle fail on the same
@@ -51,7 +48,6 @@ Send the exact open implication, established inputs, controls, failed methods
 and requested new idea. Route every Astra result back through fresh Luna Max
 review. If escalation is unavailable, record the packet and continue useful
 independent tasks; do not claim a consultation occurred.
-
 ## Mathematical discipline
 Keep the repository evidence classes and explicit unresolved dependencies.
 Unreviewed results may guide conditional exploration, never certified closure.
@@ -65,32 +61,24 @@ Separate P-only hypotheses, actual polynomial mates, rational mates and
 truncated shadows. Do not apply Keller-only identities to non-Keller controls.
 Literature import requires exact hypotheses and a source-to-instance bridge.
 An aggregate classical identity is not automatically a new native restriction.
+## Shared task contracts and discovery
+Before assigning a task, read the current head and any existing owner, artifact
+and review. Integrate or refine a running task; do not launch another research
+agent merely because an old chat called it open. Each task names its quantified
+input, exact conclusion, parent hypothesis, mandatory control, output file and
+first unsupported implication. Separate source representation, new restriction,
+local exclusion, exceptional coverage and final consumer; task readiness is not
+proof status.
 
-## Small-blocker contracts and shared discovery
-Before assigning a task, read the actual current head and any existing owner,
-artifact and review for that obligation. Integrate or refine a running task;
-do not launch another worker merely because an old chat called it open.
-Each small task names its quantified input, exact conclusion, parent hypothesis
-it discharges, mandatory control, output file and first unsupported implication.
-Separate source representation, new restriction, local exclusion, exceptional
-coverage and terminal consumer. Task readiness is not proof status; a parent
-stays OPEN when one of these children lacks a proof.
-
-Under the current owner request, Luna owns ALL CAS implementation, execution,
-exact replay and gate runs. Frontier supplies candidate mathematics and source
-adapters; it does not fabricate computation receipts or review itself. Before
-raising a degree cap, check for an all-degree source theorem that already
-excludes the fixed input. Preserve successful bounded controls as provenance.
-
-Cache one shared history/failure audit and primary-literature dossier rather
-than have every worker reread the whole repository. Follow a historical failed
-route back to its exact falsifier before reopening it. A failure of one
-formulation does not ban an entire area of mathematics: reopening needs a
-new theorem, an actual source adapter and a named consumer surviving that
-falsifier. Use object-based literature searches outside conjecture terminology
-as well as the direct literature; distinguish abstract-only leads, checked
-statements, applicable imports, and original deductions. Verify the field and
-hypotheses of every nearby or higher-dimensional counterexample.
+Luna owns all CAS implementation, execution, exact replay and gate runs.
+Frontier supplies candidate mathematics and source adapters, not receipts or
+reviews. Before raising a degree cap, check for an all-degree source theorem
+that already excludes the fixed input and preserve bounded controls as
+provenance. Cache one shared history/failure audit and literature dossier.
+Follow a failed route to its exact failure criterion before reopening it; a new
+attempt needs a theorem, source adapter and named consumer. Use object-based
+literature searches, distinguish abstract-only leads from checked statements,
+and verify fields and hypotheses of nearby or higher-dimensional examples.
 
 ## CAS and reproducibility
 State the question before computing; inspect legal slices and dimension first.
