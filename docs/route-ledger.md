@@ -1350,3 +1350,29 @@ assertion changed. All eight were replayed and re-frozen from a real run. The
 cross-model review of the generic two-zero `g5`/`g6` chart pinned the old
 checker digest; its pin was updated and both digests are recorded in the
 review note.
+
+## Astra q=3 retained-prefix/x-parameter pivot — strategy only, 19 September 2026
+
+After the Luna source-bridge route stalled, Astra was consulted for a new
+strategy, not for review. The proposed U3 pivot retains the lower prefix and
+uses the original `x` as terminal parameter:
+
+```text
+y = x^(-2) + a + beta*x + (gamma+w)*x^2 + delta*x^3.
+```
+
+The chart determinant is exactly `x^2`, so a Keller equation transports to
+`J_(x,w)(P_hat,Q_hat)=x^2` without dividing by a moving prefix. A constant
+`y`-translation removes `a`; removing `beta` by a shear changes the highest
+form and therefore cannot be silently used to recover packet-13 support. The
+strategy retains `beta,gamma,delta` and proposes an enlarged source family,
+then tests whether the primary projective polar contribution remains 27 for
+nonzero `lambda`.
+
+This is **OPEN strategy**, not evidence: the enlarged coefficient family and
+the uniform 27 claim require an exact Luna reconstruction/checker and fresh
+independent review. Existing packet-13 partition classifications are only the
+zero-parameter boundary until applicability is proved. A failure criterion is
+an exact legal specialization with `lambda!=0` whose primary polar order is
+not 27, or a support/reconstruction mismatch. No graph status is promoted and
+no unrestricted q=3/JC2 conclusion follows.
