@@ -1900,3 +1900,12 @@ denominator formula. It explicitly preserves the distinction between the
 cyclic target class and the whole finite pencil cokernel. The first open step
 is still arbitrary minimal/RNS source to the canonical chart and nonzero
 cyclic obstruction (or a valid polynomial descent on the positive branch).
+
+The actual-source trace-image packet is now independently reviewed by Luna
+122 after its exact composition-factor support repair. Claims A--C pass at
+their stated scope: derivative-stable trace submodule, codimension-one DVR
+saturation, finite point defect and complement-length identity, and vanishing
+of all mixed-negative Laurent moments at an ordinary node. The bounded node
+projector/residue/T0 checker passes. This remains an actual-Keller and
+ordinary-node result; source-forced mixed moments, singularity coverage and
+the TR-4/TR-7 source-realization bridge are OPEN.

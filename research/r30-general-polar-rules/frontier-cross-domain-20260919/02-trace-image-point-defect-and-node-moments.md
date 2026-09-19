@@ -70,10 +70,15 @@ normalizes this to h^-(k+1). Multiplication by h and iteration therefore give
 
     (T_F)_(h)=K=(R_D)_(h), h contained in D.          (2)
 
-The quotient vanishes generically and at every height-one point. Holonomic
-modules have finite length, hence closed support with finitely many irreducible
-components. Here that support is a finite set of closed points. This is the
-precise sense of 'point defect'; C_F is usually NOT finite dimensional over C.
+The quotient vanishes generically and at every height-one point. To pass from
+this codimension-one statement to point support, take a finite composition
+series of the holonomic Weyl module C_F. A simple factor with two-dimensional
+support would remain nonzero at K, while a simple factor with one-dimensional
+support on V(h) would remain nonzero at the generic point of A_(h). Since both
+localizations vanish, every simple factor has zero-dimensional support. There
+are finitely many factors, so the support is a finite set of closed points.
+This is the precise sense of 'point defect'; C_F is usually NOT finite
+dimensional over C.
 
 ## 3. Why its multiplicity is fixed by complement cohomology
 

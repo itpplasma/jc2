@@ -2162,6 +2162,19 @@ R30_DEGREE_TWO_KELLER_COMPONENT:
     research/r30-general-polar-rules/120-parameter-component-review/120-parameter-component-review.md: ca08d6f4ac9a01c8554e9bc58e75cf5993875ea6e5b07f531405e954c20a5d2e
   provenance: gate-run
   result: PASS
+R30_TRACE_IMAGE_POINT_DEFECT_NODE_MOMENTS:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/122-trace-defect-review/check_node_mixed_block.py
+  cwd: .
+  date: '2026-09-19'
+  expect: 'PASS: bounded node projector, exact-residue, and T0 checks'
+  files:
+    research/r30-general-polar-rules/frontier-cross-domain-20260919/02-trace-image-point-defect-and-node-moments.md: 5d4f00b02fcb1cffeb587749a3794b7ee86203574923c8345d4d9841abe49c49
+    research/r30-general-polar-rules/122-trace-defect-review/trace-image-point-defect-review.md: 064eaffdbc14803ec376430bacbbd0da3ffb40a1a90946612ee0f0e47bfa17db
+    research/r30-general-polar-rules/122-trace-defect-review/check_node_mixed_block.py: 6d7e4fb8d1e6b326e95bc7e6325a1af3f6876331350c1bee08b54e544e9f987d
+  provenance: gate-run
+  result: PASS
 R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION:
   cap_seconds: 300
   command:

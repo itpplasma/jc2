@@ -4512,6 +4512,19 @@ nodes:
   - research/r30-general-polar-rules/frontier-cross-domain-20260919/03-all-degree-reconstruction-screen.md
   - research/r30-general-polar-rules/123-reconstruction-screen-review/123-reconstruction-screen-review.md
 
+- id: R30_TRACE_IMAGE_POINT_DEFECT_NODE_MOMENTS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/122-trace-defect-review/trace-image-point-defect-review.md
+  lane: R27-B
+  statement: For an actual polynomial Keller pair, establish the trace-image Weyl submodule, codimension-one saturation, finite point defect, complement-length identity and ordinary-node mixed-pole vanishing.
+  result: "After the scoped composition-factor support repair, Luna review 122 passes Claims A-C: T_F=Tr(B) is a derivative-stable A-submodule rather than a ring; it is full at height one; the holonomic quotient has finite point support with Weyl length equal to complement H^2 de Rham dimension; and all trace mixed-negative Laurent coefficients vanish at an ordinary node. The exact bounded projector, residue and T0 control also pass."
+  boundary: "This uses an actual polynomial Keller pair and the stated D-module/local-node hypotheses. It does not prove T_F=A, trace regularity, a source-forced mixed moment, coverage of cusps/tangencies/infinity, or unrestricted JC2. The first open bridge is TR-4/TR-7 source realization and all-singularity coverage."
+  files:
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/02-trace-image-point-defect-and-node-moments.md
+  - research/r30-general-polar-rules/122-trace-defect-review/trace-image-point-defect-review.md
+  - research/r30-general-polar-rules/122-trace-defect-review/check_node_mixed_block.py
+  checker: research/r30-general-polar-rules/122-trace-defect-review/check_node_mixed_block.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
