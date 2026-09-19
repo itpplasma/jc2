@@ -1672,3 +1672,19 @@ first open implication is an inhomogeneous Keller-specific identity or a
 source-faithful theorem identifying the actual reduced scale and northeast
 corner. No [6]/[4,2] exclusion, source bridge, uniform primary order, or JC2
 conclusion follows.
+
+## R30 q=3 source-face applicability audit — 19 September 2026
+
+Notes 96 and 97 independently separate an actual-scale consequence from the
+open passport-to-packet bridge. If the literal P corner is attained and a
+polynomial mate has actual degree `5*m_*`, the top homogeneous Keller row
+forces `Q_top=beta*(x^2*y^3)^m_*` with `beta!=0`; the exact reduced `r=2`
+interface then forces `m_*` odd. This does not identify an advertised upper
+rectangle with the actual scale.
+
+The exact controls reproduce the degree-drop common-power shadows, the packet
+residual `lambda=b1+d0` zero specialization, and a nonconstant toric prefix
+whose coefficients remain nonzero under legal diagonal scaling. These are
+source-boundary controls, not Keller pairs. The first open implication remains
+the broad literal q=3 passport to maximal-span face, attained advertised
+scale/corner, nonzero direct residual, and removable-prefix hypotheses.

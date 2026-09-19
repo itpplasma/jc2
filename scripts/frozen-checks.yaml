@@ -1387,6 +1387,18 @@ R30_Q3_COLLISION_LOWER_ROW_SCALE_OBSTRUCTION:
     research/r30-general-polar-rules/95-q3-collision-lower-row-scale-obstruction-luna-review.md: b8dcd5da7199e20add6bed3bd1b99f027d99159c3dcafbd8afb9ff878cabf465
   provenance: gate-run
   result: PASS
+R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_source_face_applicability.py
+  cwd: .
+  expect: 'scope: source-faithful actual-scale lemma plus non-Keller boundaries'
+  files:
+    research/r30-general-polar-rules/96-q3-source-face-applicability-audit.md: 096e54ccd78e464130302c996169bf5980f02cec75c2e40c20c708a06cd17a02
+    research/r30-general-polar-rules/check_q3_source_face_applicability.py: d4e8d70883a8bbcfb0d89ce933cfce49decdfe3f352cc802719c81da787b686b
+    research/r30-general-polar-rules/97-q3-source-face-applicability-luna-review.md: a4a9ff2effc289022fc168cd57cba2b0d1012a32f1753667336f2097064e376c
+  provenance: gate-run
+  result: PASS
 R30_Q3_C0_DOUBLE_P7_FILTER:
   cap_seconds: 300
   command:
