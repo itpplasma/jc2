@@ -4,7 +4,8 @@ scripts/frozen-checks.yaml. No network access; no checker execution.
 
 (a) ERROR: every INDEPENDENT-PASS node must carry a `review:` field that
     names an existing file.
-(b) WARNING: every node whose status is INDEPENDENT-PASS or
+(b) WARNING: every node whose status is INDEPENDENT-PASS or (any status
+    inside the active closure) or
     EXACT-COMPUTATION-SCOPED, and which has a `checker:` field or a .py
     entry in `files:`, must have a scripts/frozen-checks.yaml entry with
     result: PASS. Nodes that fail this are split into three classes:
@@ -112,7 +113,9 @@ def main() -> int:
     override_used: list[str] = []
 
     for n in nodes:
-        if n.get("status") not in QUALIFYING_STATUSES:
+        # Inside the active closure every status counts: an AUTHOR-PROOF node
+        # whose checker fails is a live-dependency risk, not history.
+        if n.get("status") not in QUALIFYING_STATUSES and n["id"] not in active_closure:
             continue
         if not node_checker_files(n):
             continue
