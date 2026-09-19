@@ -2935,6 +2935,18 @@ nodes:
   - research/r29-local-repeated-root-polar/check_four_one_one_c0_hensel.py
   checker: research/r29-local-repeated-root-polar/check_four_one_one_c0_hensel.py
 
+- id: R30_Q3_FOURFOLD_ALLOCATION_SYNTHESIS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/51-q3-fourfold-allocation-synthesis-luna-review.md
+  lane: R27-A
+  depends_on: [R29_Q3_FOUR_TWO_EXCLUSION, R29_Q3_UNIFORM_FOURFOLD_AUDIT, R29_Q3_FOUR_ONE_ONE_FRONTIER, R30_Q3_C0_DOUBLE_P7_FILTER, R30_Q3_SIMPLE_AT_DOUBLE_R10, R30_Q3_SPLIT_SIMPLE_CLOSURE]
+  statement: Synthesize the named fixed-cell degree-four allocation controls for the normalized packet-13 q=3, ell=0, r=2 opposite face.
+  result: "At the literal normalized cell, [4,1,1] is exhausted under the retained 24-unit budget and position-honest C0=0 controls. The named finite quadratic [4,2] charts close (2,0), (1,1), and finite (0,1) allocations, while (0,2) and the linear-B degree-drop boundary b2=0 (projective j=infinity, u=0) remain open. All seven replay commands pass and no stale C0 implication is used."
+  boundary: This is an independently reviewed fixed-cell synthesis, not a complete [4,2] exclusion or unrestricted JC2 result. The two stated [4,2] strata, source-to-chart transport, other passports or source cells, r>2, ell=1, the immersed endpoint, and the lower multiplicity-two sector remain open.
+  files:
+  - research/r30-general-polar-rules/50-q3-fourfold-allocation-synthesis.md
+  - research/r30-general-polar-rules/51-q3-fourfold-allocation-synthesis-luna-review.md
+
 
 - id: R30_POLAR_BRANCH_EULER_IDENTITY
   status: AUTHOR-PROOF
@@ -3501,6 +3513,18 @@ nodes:
   - research/r29-local-repeated-root-polar/36-triple-two-one-genus-delta-candidate.md
   - research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_genus_delta_candidate.py
+
+- id: R29_Q3_TRIPLE_PARTITION_SYNTHESIS
+  status: INDEPENDENT-PASS
+  review: research/r29-local-repeated-root-polar/39-q3-triple-partition-synthesis-luna-review.md
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_THREE_PARTITION, R29_Q3_TRIPLE_TWO_ONE_CLOSURE, R29_Q3_TRIPLE_ONE_THREE_ACCOUNTING, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Synthesize the reviewed fixed-cell exclusions of every degree-six opposite-face partition containing a triple root in the normalized packet-13 q=3, ell=0, r=2 cell.
+  result: "At the literal position-honest opposite face with the imported 24-unit budget, [3,3], [3,2,1], and [3,1,1,1] are each excluded: their reviewed maxima are 22, 17, and 14, respectively, with the remaining [3,2,1] simple-zero allocations covered by the independently reviewed genus/delta bridge. All 15 named checker replays and the inherited budget replay pass."
+  boundary: This is an independently reviewed synthesis at one normalized packet-13 cell. It does not prove the source-to-chart bridge, other source cells or passports, r>2, ell=1, the immersed endpoint, the lower multiplicity-two sector, or unrestricted JC2; the imported budget and submersion premise remain dependencies.
+  files:
+  - research/r29-local-repeated-root-polar/38-q3-triple-partition-synthesis.md
+  - research/r29-local-repeated-root-polar/39-q3-triple-partition-synthesis-luna-review.md
 
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_G5_LEGAL_SURVIVOR_CONTROL

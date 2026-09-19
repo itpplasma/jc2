@@ -942,6 +942,26 @@ q=3 theorem.
 
 **Current use.** The fixed q=3 triple-root frontier is now closed at its stated scope; lower multiplicity-two profiles remain separate open dependencies. R30 is therefore the active post-frontier lane. The reviewed filters below close the fixed q=3 degree-four cells, while note 09 supplies the first exact sparse-seed general theorem. R30-U3/U5 now test whether the sparse formula and contact/Hermite mechanism scale to complete native deformation spaces. Independent Luna review is required before any theorem promotion.
 
+**R29 triple-partition synthesis.** Notes 38 and 39 independently synthesize the
+reviewed fixed-cell controls for `[3,3]`, `[3,2,1]`, and `[3,1,1,1]`. With the
+imported 24-unit budget and the stated packet-13 submersion/reduced-fiber
+hypotheses, their maxima are `22`, `17`, and `14`; the two remaining
+`[3,2,1]` simple-zero allocations are covered by the reviewed genus/delta
+bridge. All fifteen named checker replays plus the inherited budget replay
+pass. This is an `INDEPENDENT-PASS` synthesis only at the literal normalized
+`q=3, ell=0, r=2` cell; source transport, other passports, the lower
+multiplicity-two sector, and unrestricted JC2 remain open.
+
+**R30 degree-four allocation synthesis.** Notes 50 and 51 independently audit
+the named finite controls at the same literal cell. The position-honest
+`[4,1,1]` split is exhausted below the 24-unit budget. For `[4,2]`, the
+`(2,0)`, `(1,1)`, and finite `(0,1)` quadratic-band charts are covered, while
+the separate-root double-zero `(0,2)` chart and the linear-band degree-drop
+boundary `b_2=0` (`j=infinity`, `u=0`) remain open. The seven replay commands,
+manifest, and stale-C0 audit all pass; no retracted `C0!=b^2/(4e) => I=6`
+shortcut is used. This is an `INDEPENDENT-PASS` synthesis of fixed-cell
+coverage, not a complete `[4,2]` exclusion or a source-to-chart theorem.
+
 **Retracted C0 candidate.** A temporary R29 C0=0 chart candidate was deleted
 after independent Luna audit found that its checker interpreted Singular's
 `reduce(1,std(I))` output backwards: the unit ideal reduces `1` to `0`.
