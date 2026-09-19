@@ -4462,6 +4462,19 @@ nodes:
   - research/r30-general-polar-rules/113-positive-trace-review/repair-addendum-20260919.md
   checker: research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
 
+- id: R30_POSITIVE_BRANCH_TRACE_KELLER_GAP
+  status: OPEN
+  review: research/r30-general-polar-rules/138-positive-branch-trace-review/138-positive-branch-trace-review.md
+  lane: R27-B
+  depends_on: [R30_POSITIVE_TRACE_CUTOFF_CONTROL, R30_TIME_DEGREE_MISSING_SHEET_BUDGET]
+  statement: Prove the Keller-specific positive-branch trace regularity needed to force nu(P)=1 from I_P=(1), namely regularity of all lower coordinate power traces at every target missing divisor.
+  result: "Luna note 138 replays the exact trace controls and reduces the positive branch to TR-Keller: constant Jacobian plus polynomial source must exclude the first endpoint pole before Newton integrality. The quasi-finite F_m family and root-of-unity G_N family show that retained-sheet counting and lower power-sum cancellation alone do not imply regularity."
+  boundary: "OPEN. The note proves no Keller-specific cancellation identity, source-uniform trace regularity, or JC2 conclusion. Its two exact controls are non-Keller and are negative controls only."
+  files:
+  - research/r30-general-polar-rules/138-positive-branch-trace-review/138-positive-branch-trace-review.md
+  - research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
+  - research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_fiber_trace.py
+
 - id: R30_IRREDUCIBLE_FIBER_TIME_CONTROL
   status: AUTHOR-PROOF
   review: research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md
@@ -4681,6 +4694,10 @@ nodes:
   files:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
   - research/r30-general-polar-rules/137-strong-global-control-review/137-strong-global-control-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-sc3-quadratic-net-replay/README.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-sc3-quadratic-net-replay/check_sc3_quadratic_net.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-sc3-quadratic-net-replay/sc3-quadratic-net-replay.json
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-sc3-quadratic-net-replay/check_sc3_quadratic_net.py
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

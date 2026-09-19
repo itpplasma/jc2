@@ -16,6 +16,7 @@ of the task; a ready child does not close its universal parent.
 | Cutoff109 / target108 | Scoped repaired constant field, B=2D^2-D monic pencil and exact PID/minor machinery; no uniform distinguished-class nonvanishing. |
 | Time110 / pair certifier | Complete actual P=p boundary is mandatory. Six positive QQ controls and four inverse identities are consumers, not global coverage. No degree>1 polynomial Keller pair found. |
 | Trace112/113 | Generically finite N control is reviewed; the different quasi-finite N-1 theorem remains AUTHOR. Neither forces regular traces. |
+| Positive branch trace 138 | Luna Max replayed the exact trace controls and isolates the first unsupported bridge: constant Jacobian plus polynomial source must force regularity of all lower coordinate traces at missing divisors. The quasi-finite F_m and root-of-unity controls show why retained-sheet counting and cancellation alone do not suffice. |
 | Intrinsic121 / trace122 / source-affine123 | Scoped passes: all-h cyclic bridge/principal parts, repaired point defect/node moments, all-mate-degree source-affine exclusion. Not a whole-cokernel identification. |
 | Irreducible115 / component120 / bounded119 | Irreducibility does not fix genus/ends; degree<=2 component result is bounded; P=q search is already excluded at every mate degree by123. |
 | Retained124 / codifferent126 / node127 / controls130 | Passed at exact scopes;129's cyclic/symmetric/torus controls are bounded. Actual global source labels and gluing are not certified by them. |
@@ -163,7 +164,8 @@ coverage; splitting it into yellow tasks does not prove it.
 
 The frontier author supplied SG01--07 without CAS or full-gate execution.
 Luna independently reviewed SG01--03 in131--133, SG04 in134, SG05 in135 and
-SG06 in136 and SG07 in137 after its scoped repair. Register missing graph nodes with
+SG06 in136 and SG07 in137 after its scoped repair. Luna note 138 records the
+positive-branch trace gap and exact non-Keller controls. Register missing graph nodes with
 correct imports/dependencies, preserve repaired and frozen evidence, and
 verify transitive hashes. Keep proof review, targeted replay and full-gate
 coverage separate. Run the documented focused checks and full gate before
