@@ -2884,13 +2884,28 @@ nodes:
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Test the candidate degree-uniform selected-infinity formulas I=10r^2-6r-1 for the complete (2r)x(3r) normalized deformation family and I=M(D-k-1)-b for the broader sparse toric seed family.
-  result: Exact complete-space deterministic samples give 27,71,135 for r=2,3,4; seven sparse toric seeds satisfy the proposed formula, including (a,b,k,r)=(2,9,10,2) with selected contribution 115 and explicit affine critical length 49.
-  missing: Prove the all-coefficient source-to-normal-form bridge, all ramification/base-cover factors, and exceptional coefficient strata. The formulas themselves remain OPEN.
+  result: Exact complete-space deterministic samples give 27,71,135 for r=2,3,4. The broader sparse-seed formula is now proved for the displayed normalized sparse chart and its companion chart in R30 note 09; seven exact seeds, including (a,b,k,r)=(2,9,10,2), replay the formula and the affine critical length 49.
+  missing: Prove the all-coefficient source-to-normal-form bridge, all ramification/base-cover factors, and exceptional coefficient strata. The degree-uniform formula for arbitrary native deformation spaces remains OPEN.
   boundary: The (u,v)=(2,3) cell is a mechanism test below the reviewed u+v>=16 hard-core bound; the larger-weight seed is not a Keller pair.
   files:
   - research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md
+  - research/r30-general-polar-rules/09-toric-primary-critical-determinant.md
   - research/r30-general-polar-rules/check_general_polar_rules.py
+  - research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
   checker: research/r30-general-polar-rules/check_general_polar_rules.py
+
+- id: R30_TORIC_PRIMARY_CRITICAL_DETERMINANT
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY]
+  statement: For positive integers a,b,k and r>=2, prove the selected primary resultant formula and affine critical-point count for the exact sparse seed H=y^k(x^a y^b-1), P_*=H^r+lambda*x, together with the displayed normalized primary and opposite charts.
+  result: "The exact factorization F=ar X^(a-1)U^(r-1)+s^(D-1), G=r U^(r-1)((k+b)X^a-k s^(a+b)) gives ord_s Res_X(F,G)=M(D-k-1)-b. The original critical equations are two torus binomials with exponent determinant akr+b, so N_crit=akr+b. The companion chart contributes (M-1)(N-1), and the remaining arithmetic identity is (D-1)^2-I_primary-N(N-1)-(M-1)(N-1)=akr+b."
+  boundary: "Exact for the displayed positive sparse seed and normalized charts only. The native-deformation source-to-normal-form bridge, omitted toric/base-cover branches, zero residual strata, arbitrary Newton data, Keller conclusion, and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/09-toric-primary-critical-determinant.md
+  - research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
+  checker: research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
 
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
