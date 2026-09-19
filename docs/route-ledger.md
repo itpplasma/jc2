@@ -896,6 +896,17 @@ The independent fourfold review changed the methodological target. The finite He
 
 **R30 q=3 `[2,2,2]` midpoint rank-drop closure.** Notes 20 and 21 are independently passed by Luna Max. Legal scaling by `k` normalizes `h=2*k` to roots `p,p+2,p+1` without translation or division by the rank-drop factor. The augmented `J2/J3` minors force `p*(p+2)=0`; exact g5 systems leave only legal survivors `(p,T,t)=(0,-32/3,4)` and `(-2,32/3,-4)`, and both roots have nonzero g6. Thus both contacts are exactly 6, contradicting the shared-fiber budget `I_p+I_(p+2)=23`. Together with the generic chart, the two-zero pattern is passed at the stated packet-13 scope; other `[2,2,2]` patterns and lower multiplicity-two profiles remain open.
 
+**R30 q=3 `[2,2,2]` completeness synthesis.** Notes 46 and 47 are now
+independently passed by Luna Max. Note 46 assembles notes
+13--21 without new elimination. Under the literal packet-13 normalization,
+distinct roots, submersion, reduced fibers, nonzero residual and the fixed
+24-unit budget, the `B0` patterns are exhaustive: zero band, no roots, one
+simple or double zero, and two simple zeros. The zero/no-root/one-zero cases
+are already excluded; the two-zero case is split into the generic `h!=2*k`
+and legal midpoint `h=2*k` charts, both covered by the reviewed g5/g6
+controls. This is an independently reviewed conditional synthesis; the
+source/normalization bridge and every other passport remain outside scope.
+
 **R30 q=3 `[2,2,1,1]` contact-budget filter.** Notes 22 and 23 are independently passed by Luna Max. For the position-honest literal profile `A0=(u-a)^2(u-a-h)^2(u-c)(u-d)`, simple roots carry no origin-side polar contact, while each double root has exact alternatives `1,2,3,5,>=6`. The exhaustive quadratic `B0` split closes the zero, no-double-root-zero, and exactly-one-double-root-zero strata; the last would require contact 23 and delta at least 11 against the reviewed away-corner capacity 10. The only remaining two-double-zero stratum has both contacts at least 6 and hence simultaneous `g5=0`; its later-contact system remains open.
 
 **R30 q=3 `[2,2,1,1]` generic two-double-zero interpolation.** Notes 24 and 25 are independently passed by Luna Max. After legal `h=1` scaling with absolute `a` retained, the J2/J3 determinant is `b*(1-S)/(2*P*(1-S+P))`; the rank-drop `S=1` minors force `a=0` or `-1`. On `S!=1`, the two exact primitive g5 residuals have fingerprints `(15,193,(4,9,10,2))` and `(15,235,(4,9,10,2))`, with all displayed separation and leakage factors retained. This is a fingerprint checkpoint only; simultaneous g5 classification, rank-drop later contacts, and closure remain open.

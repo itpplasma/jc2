@@ -1351,15 +1351,16 @@ nodes:
   - research/r24-common-prefix/audit_20260919_sonnet_first_band.py
 
 - id: R27_Q3_DIAGONAL_NORMALIZATION_BRIDGE
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS
   lane: R27-A
   owner: coordinator
-  review: pending
+  review: research/r24-common-prefix/21-q3-normalization-bridge-luna-review.md
   statement: Under the literal maximal-span q=3, ell=0, r=2 face hypothesis C(Z)^2=Z^(-4)(Z-alpha)^2 with alpha nonzero and normalized P-corner, diagonal source/target scaling sends the finite face root to alpha=1 and the zeroth local row to A(W)=W^2 while preserving support, Jacobian normalization, residual nonvanishing and polar intersection multiplicity.
   result: The explicit scaling sigma=a^2*b=alpha, mu=a^(-4)*b^(-6), with the optional Q-corner constraint a^(4s+7)=alpha^(3s+5), gives Z=alpha*z, T=t/(a*b), Ctilde(z)^2=z^(-4)(z-1)^2, and lambdatilde=a^(-5)b^(-7)lambda. The packet-13 coefficient comparison is reversible once the four displayed hypotheses are already known.
   boundary: This is a conditional legal coordinate lemma, not the RNS source-reduction theorem. Notes 01-03 do not yet prove that every claimed q=3 passport source has the maximal-span face, normalized corner and direct m=1 row, or remove a nonconstant common prefix h(T). The source-to-chart implication remains OPEN.
   files:
   - research/r24-common-prefix/20-q3-normalization-bridge-review.md
+  - research/r24-common-prefix/21-q3-normalization-bridge-luna-review.md
 
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
@@ -3050,6 +3051,18 @@ nodes:
   - research/r30-general-polar-rules/21-q3-two-two-two-two-zero-midpoint-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-two_two_zero_midpoint.py
   checker: research/r30-general-polar-rules/check_q3_two-two-two_two_zero_midpoint.py
+
+- id: R30_Q3_TWO_TWO_TWO_COMPLETENESS_SYNTHESIS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/47-q3-two-two-two-completeness-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_TWO_NEXT_CONTACT, R30_Q3_TWO_TWO_TWO_ONE_ZERO_GENUS_DELTA, R30_Q3_TWO_TWO_TWO_TWO_ZERO_GENERIC_G56, R30_Q3_TWO_TWO_TWO_TWO_ZERO_MIDPOINT_G56]
+  statement: Assemble the existing reviewed contact, genus/delta, generic two-zero g5/g6, and midpoint rank-drop controls into a complete B0 zero-pattern allocation for the literal normalized q=3 [2,2,2] opposite-face cell.
+  result: "The B0 partition is exhaustive under distinct roots: zero band, no roots, one simple or double zero, and two simple zeros. The zero, no-root, and one-zero cases are excluded by the existing local or genus/delta controls. Two simple zeros split into h*k*(h-k)*(h-2*k)!=0 and the legal midpoint h=2*k; notes 19-21 exclude both after the shared 23-unit allocation. Thus the literal [2,2,2] cell is conditionally covered, subject to the inherited packet-13 normalization, submersion, root-separation, reduced-fiber and 24-unit-budget hypotheses."
+  boundary: "Synthesis only; it adds no new elimination. It does not prove the source/normalization bridge, cover root collisions or lambda=0, other A0 partitions, r>2, ell=1, the immersed g=1 endpoint, or unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/46-q3-two-two-two-completeness-synthesis.md
+  - research/r30-general-polar-rules/47-q3-two-two-two-completeness-luna-review.md
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET
   status: INDEPENDENT-PASS
