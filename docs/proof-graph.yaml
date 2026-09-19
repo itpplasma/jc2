@@ -4728,6 +4728,24 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/check_sc3_trace.py
 
+- id: R30_SOURCE_COHOMOLOGY_SC3_TARGET_RESIDUE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/146-sc3-target-residue-review/146-sc3-target-residue-review.md
+  lane: R27-C
+  depends_on: [R30_SOURCE_COHOMOLOGY_SC3_FIELD_TRACE]
+  statement: Audit the normalization of the displayed SC-3 target pole divisor and compute the residues of the three traced two-forms.
+  result: >-
+    The rational normalization U=(t-1)^2/E, V=t^2(t-1)^2/E satisfies Delta=0 with E=2t^4-4t^3+6t^2-2t+1. The affine singular parameters are t=0,1,infinity; the four simple E-roots are the affine-discriminant points at infinity. The normalized residues are rho_1=-9 dt/E, rho_2=-9t dt/E, rho_3=-9t^2 dt/E, with nonzero simple residues at every E-root and regularity at infinity, so they are non-exact on the normalized affine discriminant.
+  boundary: "This is a single displayed quadratic-net/Kulikov instance. It does not prove a residue-map comparison to target-complement de Rham H^2 for the singular divisor, a second source-fiber chart statement over 4U+2V-1=0, source-uniform trace survival, or any JC2 conclusion."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/09-sc3-target-residue-audit.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/check_sc3_target_residue.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/sc3-target-residue-audit.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/146-sc3-target-residue-review/146-sc3-target-residue-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/08-sc3-field-trace-replay.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/check_sc3_target_residue.py
+
 - id: R30_Q3_MINIMAL_SOURCE_H1_H2_MATCHED
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/141-q3-minimal-source-bridge-review/141-q3-minimal-source-bridge-review.md

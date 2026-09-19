@@ -2055,3 +2055,16 @@ therefore closed at this instance scope. A genuine target-complement de Rham
 nonvanishing statement still needs the residue/normalization adapter; the
 calculation is not source-uniform and does not affect the unrestricted JC2
 status.
+
+The SC-3 target-residue audit in note 145 and review 146 normalizes the common
+trace pole divisor with
+`U=(t-1)^2/E`, `V=t^2(t-1)^2/E`, where
+`E=2t^4-4t^3+6t^2-2t+1`. The four simple roots of `E` are the affine
+discriminant's points at infinity; the finite singular parameters are
+`t=0,1,infinity`. Pulling back the three target residues gives
+`-9 dt/E`, `-9t dt/E`, and `-9t^2 dt/E`. Their residues at every `E`-root are
+nonzero and they are regular at `t=infinity`, so none is an exact rational
+differential on the normalized affine discriminant. This closes only the
+normalization-level residue calculation. The singular-target residue map to
+target-complement de Rham `H^2`, the omitted source-fiber chart over
+`4U+2V-1=0`, and source-uniform transfer remain OPEN.

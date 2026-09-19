@@ -2322,3 +2322,20 @@ R30_SOURCE_COHOMOLOGY_SC3_FIELD_TRACE:
   provenance: gate-run
   result: PASS
   seconds: 17.7
+R30_SOURCE_COHOMOLOGY_SC3_TARGET_RESIDUE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/check_sc3_target_residue.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_NORMALIZED_RESIDUES_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/09-sc3-target-residue-audit.md: 60aa5b1ddd5339b2e646dff1f9596e5dff95133965701b97e130f942545d1df7
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/check_sc3_target_residue.py: ce19e02b4fe51429b6d7a610fd19915431065ca2c8508647478d909d3ae0ea4d
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/sc3-target-residue-audit.json: 8a77f97c6e39ecf6c07b86474c31221e50b66d5f4835a65ba29fdcc82513a95c
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/146-sc3-target-residue-review/146-sc3-target-residue-review.md: 82c92a7d8b9d8e942dc987094ef8d08194a8ffab6f8377a00cb43a61d8220308
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/08-sc3-field-trace-replay.md: 2215fba8c80818abe7554794ba55e066731781567dded7cedccd199def21343a
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md: 7ac16acacb2a98831010cf538235114917b8ce691ceb99368d1e7ce7d8946415
+  provenance: gate-run
+  result: PASS
+  seconds: 0.5

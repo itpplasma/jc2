@@ -2,7 +2,7 @@
 
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.** This is the sole
 live dashboard. AGENTS.md governs execution. Preserve concurrent main through
-a87211f7, all reviews109--144 and notes138--143, repaired inputs and frozen checks. Read actual
+02977af3, all reviews109--146 and notes138--145, repaired inputs and frozen checks. Read actual
 main before assignment/integration. A reviewed task formulation is not a proof
 of the task; a ready child does not close its universal parent.
 
@@ -29,7 +29,7 @@ of the task; a ready child does not close its universal parent.
 | SG04 finite-cycle/stabilizer; review 134 | Luna review 134 passes the imported Chau/Arzhantsev/Blanc--Stampfli scopes, the normalization graph formula, finite-cycle necessity and finite stabilizer. A cycle remains a target-curve constraint, not a source gluing contradiction. |
 | SG05 source-group filling; review 135 | Luna review 135 passes the classical subgroup/filling lemma, source-labelled retained-word adapter and finite-quotient certificate at their stated scopes. A source-faithful global presentation and an unavoidable surviving quotient remain OPEN. |
 | SG06 projection/discriminant; review 136 | Luna review 136 passes the actual discriminant degree R>=N+1 via TWO generic rational components, the Y_a max boundary degree>=N+1>=5 and same-value tangency compression. Different-value transport independence remains OPEN. |
-| SG07 stronger global control; review 137 | Luna review 137 passes, after a sentence-level repair, the Kulikov attribution, full-boundary b2=3 calculation, explicit regular weighted two-form classes, residue/Bezout independence, etale coefficient identity and source de Rham quotient. The exact SC-3 field-trace replay 143--144 now shows all three supplied sections have nonzero traces with genuine simple poles on the same irreducible squarefree target discriminant. Target-complement de Rham nonvanishing and source-uniform transfer remain OPEN; this is a negative control, not a JC2 obstruction. |
+| SG07 stronger global control; reviews 137, 144, 146 | Luna review 137 passes, after a sentence-level repair, the Kulikov attribution, full-boundary b2=3 calculation, explicit regular weighted two-form classes, residue/Bezout independence, etale coefficient identity and source de Rham quotient. The exact SC-3 field-trace replay 143--144 shows all three supplied sections have nonzero traces with genuine simple poles on the same irreducible squarefree target discriminant. The residue audit 145--146 proves the pulled-back residues are non-exact on the normalized affine discriminant. Target-complement de Rham nonvanishing and source-uniform transfer remain OPEN; this is a negative control, not a JC2 obstruction. |
 
 SG denotes `research/r30-general-polar-rules/frontier-survivor-gluing-20260919/`.
 The earlier `frontier-cross-domain-20260919/` packets and their scoped reviews
@@ -147,7 +147,7 @@ rational object or row-system shadow is a polynomial counterexample.
 | PD-6 | SG06; discovery | Force excessive independent transport rank using original-source data, or exhibit/explain its dependence and feed it to GF/section algebra. |
 | SC-1/2 | SG07 `07-strong-global-control-and-second-cohomology.md`; review 137 | Luna review 137 passes the repaired Kulikov input, full-boundary b2=3, regular explicit beta_i/b_i, independent residues and source/target distinctions. Preserve compact-support hypotheses and the negative-control scope. |
 | Q3-H1/H2 | `140-q3-minimal-source-bridge.md`; review 141 | Under the matched minimal-source front-end parameters, H1/H2 pass. Keep the packet-13/front-end chart adapter and all H3 data explicitly OPEN; do not import the front-end strip into packet 13. |
-| SC-3/4 | SG07; notes 143--144 | SC-3 field traces are independently replayed for the displayed quadratic net: all three traces are nonzero and have the explicit common pole divisor Delta. Do not promote this to target de Rham nonvanishing; next audit residues on the normalized target discriminant, retaining the t=infinity chart over 4U+2V-1=0. SC-4 still needs a source-labelled cycle/transport construction. |
+| SC-3/4 | SG07; notes 143--146 | SC-3 field traces and the normalized target residues are independently replayed for the displayed quadratic net: all three traces are nonzero, have the explicit common pole divisor Delta, and pull back to non-exact forms on the normalized affine discriminant. Do not promote this to target-complement de Rham nonvanishing; the singular-divisor residue comparison and source transfer remain OPEN, retaining the t=infinity chart over 4U+2V-1=0. SC-4 still needs a source-labelled cycle/transport construction. |
 | PB-3/4; SC-5; remaining KF | SG03/07 and earlier cross-domain06; geometry | Multi-boundary, different pole valuation or polynomial-curve adapter; genuine source end if needed. Proper sole-boundary valuations require v(b)<0 for every nonconstant source polynomial. |
 | native / components | Existing A/D/E lanes | Source-linked class nonvanishing or genuine higher-degree component dominance; preserve120 as bounded only. |
 | shared history/literature | One synthesis research agent | Cache first gaps, exact failure criteria and primary import adapters. Do not repeat whole-repo scans per small task or revive equivalent-only routes. |
@@ -167,13 +167,14 @@ coverage; splitting it into yellow tasks does not prove it.
 
 The frontier author supplied SG01--07 without CAS or full-gate execution.
 Luna independently reviewed SG01--03 in131--133, SG04 in134, SG05 in135 and
-SG06 in136 and SG07 in137 after its scoped repair. Luna notes 138--143 and
-independent reviews 141--144 record the
+SG06 in136 and SG07 in137 after its scoped repair. Luna notes 138--145 and
+independent reviews 141--146 record the
 positive-branch trace gap and exact non-Keller controls; note 139 additionally
 retires the smooth-divisor pure-pole residue step by an exact local obstruction.
-The q=3 matched H1/H2 suffix, native local dual, and SC-3 field traces are
-independently reviewed but retain their chart/adaptor boundaries. The new
-trace result does not close the target-complement residue/cohomology step.
+The q=3 matched H1/H2 suffix, native local dual, SC-3 field traces, and the
+normalized SC-3 residue audit are independently reviewed but retain their
+chart/adaptor boundaries. The new residue result does not close the
+target-complement residue/cohomology step.
 Register missing graph nodes with
 correct imports/dependencies, preserve repaired and frozen evidence, and
 verify transitive hashes. Keep proof review, targeted replay and full-gate
