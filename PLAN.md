@@ -117,6 +117,43 @@ full nonmonic valuation algebra and signed-face semigroup gaps remain live.
 No local cyclic symmetry may be silently promoted to a global source
 factorization. Keep the new notes at AUTHOR-PROOF until fresh review.
 
+## Polynomial membership and multiplier continuation — author proofs
+
+The following additions are AUTHOR-PROOF CANDIDATES, not promoted graph
+nodes or independent reviews. They preserve the four red parents above.
+
+- In Essential-jets, `nonmonic-odd-pole-family-and-explicit-moment-functional.md`
+  extends the concurrent fixed-family algebra to every odd n>=r>=1 in
+  x=z^-2, y=c z^-n+d z^r+z^(n+2r+h)w, h>=1. It gives an exact all-support
+  normal basis, finite generators, and an explicit linear period. The
+  existing g1 control is detected by Lambda(P_lambda^2 Q_lambda)
+  =-257 lambda^2/2100. This is not an exclusion of every pair in the algebra.
+- In `research/r30-general-polar-rules/frontier-semigroup-gap-20260920/`,
+  preserve and review the concurrent notes01--03: polynomial cancellation,
+  the actual source line, and the maximal-gap two-nodal-fibre pencil are
+  conditional source reductions, not unrestricted coverage.
+- In that same directory, `cancelled-multiplier-residue-quotient-and-cubic-spectrum.md`
+  gives the arbitrary-multiplier test B mod rad(f)=0 and the necessary
+  off-face root budget. `maximal-gap-target-algebra-normal-form.md` proves
+  that AFTER a monic relation T=W(P,Q) of weight zero is supplied, the
+  ENTIRE target weight spectrum is D*<r,s>. No target polynomial of ANY
+  semigroup-gap weight exists. Do not keep raising multiplier degree caps
+  in this already reduced setting; use another source direction or confront
+  the actual global polynomial extension of the nodal-pencil data.
+- Fresh review should check these exact source interfaces and normal-form
+  proofs. `Essential-jets/check_odd_pole_and_multiplier_claims.py` is the
+  reproducible supplemental checker (expand Essential-jets to the directory
+  above). Its 91 finite exact checks passed locally with Python 3.13.5 and
+  SymPy 1.14.0; this was neither independent Luna review nor a repository
+  gate run. No finite screen proves target-subalgebra vanishing universally.
+
+The next source-algebra obligation is to exclude an ACTUAL J(P,Q)=kappa
+pair, with the retained ideal and all other boundary data, in the remaining
+explicit algebras. A full membership description or vanishing of finitely
+many moments does not supply that exclusion. The maximal-gap extension
+obligation must likewise retain all original source support and cannot be
+replaced by the impossible same-weight multiplier search just identified.
+
 ## Main discovery object
 
 Use one hypothetical source
