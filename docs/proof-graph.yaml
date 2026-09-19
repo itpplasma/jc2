@@ -2922,6 +2922,19 @@ nodes:
   - research/r30-general-polar-rules/11-contact-staircase-hermite-luna-review.md
   checker: research/r30-general-polar-rules/check_contact_staircase_hermite.py
 
+- id: R30_TWO_SMOOTH_HERMITE_LEAKAGE
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R30_CONTACT_STAIRCASE_HERMITE, R30_HERMITE_ABSORPTION_GAP]
+  statement: Test whether two smooth repeated-root branches can satisfy the lower Euler contact equations using the same finite-degree native bands, and compute the first Hermite compatibility functional.
+  result: "For A=u^2(u-h)^2, cubic B=u(u-h)(gamma*u+delta), quadratic C, and fixed nonzero s^3*lambda, the exact lower contacts g1=g2=g3=0 force four quadratic Hermite data. Their left-nullspace functional is K_C=-2*gamma*h^3*lambda/(delta*(delta+gamma*h)), nonzero on h*gamma*delta*(delta+gamma*h)*lambda!=0. The obstruction disappears for degree-two B (gamma=0) or degree-three C, so this is a rank/pivot certificate with explicit failure strata."
+  boundary: "Finite characteristic-zero two-smooth-root model only; it is not the literal packet-13 source, has no native RNS rectangle or global polar budget, and does not prove a uniform Hermite incompatibility, contact-capacity theorem, Keller exclusion, or JC2."
+  files:
+  - research/r30-general-polar-rules/11-two-smooth-hermite-leakage-obstruction.md
+  - research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py
+  checker: research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py
+
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md
@@ -2975,7 +2988,7 @@ nodes:
   lane: R27-A
   depends_on: [R30_SHARED_BAND_ZERO_BUDGET, R30_PRIMARY_INFINITY_FORMULA]
   statement: Prove or refute that the local jets required to absorb the complete opposite-infinity polar budget are incompatible with the shared finite-degree native bands, via explicit confluent-Vandermonde/Hermite compatibility relations or a forced lambda=0.
-  strategy: Note 10 supplies the smooth newest-band affine pivot and the first quadratic Hermite left-nullspace relation. Derive the actual residual jet vector demanded by two or more smooth repeated-root branches, compute the remaining left-nullspace compatibility expressions, and use the all-branch norm Res_v(Psi_v,M Psi-s Psi_s) as an independent reference calculation.
+  strategy: Notes 10 and 11 supply the smooth newest-band affine pivot and a first nonzero Hermite functional in a cubic/quadratic two-root model. Derive the actual residual jet vector demanded by two or more smooth repeated-root branches in literal native source cells, track the explicit degree failure strata, compute the remaining left-nullspace compatibility expressions, and use the all-branch norm Res_v(Psi_v,M Psi-s Psi_s) as an independent reference calculation.
   success_condition: A uniform strict absorption gap yields affine critical points independent of mate degree; an exact critical-free survivor is reconstructed and sent to R28 rather than declared a counterexample.
   boundary: A dimension count is not a contradiction; ell=1, arbitrary terminal A(W), the immersed endpoint and general RNS coverage remain outside this node.
 
