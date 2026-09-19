@@ -1,220 +1,210 @@
-# JC2 plan — prove the primary mechanism, retain source and mate data
+# JC2 plan — resonant source coverage and global polynomial-mate descent
 
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.**
 PLAN.md is the sole live strategy; AGENTS.md governs execution and routing.
-The canonical graph records exact evidence, not assumptions to treat as proved.
-This revision records the reviewed canonical mechanism and final-chart resonance
-restriction while retaining their exact source boundaries. Reconcile actual
-main before work or integration.
+This checkpoint preserves concurrent main through abeed525 and its Luna
+reviews. New author notes are not independent reviews or automatic graph
+promotions. Reconcile actual main before assignments and integration.
 
-## Current evidence and scope
+## Current evidence and exact boundaries
 
-Historical audits from Fable's db989 and the source-prefix work remain
-provenance. This intervention inspected c6fe97d9 and reconciled 6ce4739;
-these are immutable audit anchors, not moving head pins.
-
-| Existing evidence | Boundary to retain |
+| Evidence | Boundary |
 | --- | --- |
-| RNS reductions | Keep exact minimality, legal moves and arbitrary-input coverage distinct. Degree-sum and degree-gcd minimality are not interchangeable without a bridge. |
-| 27/30/24, first-band, [6], [5,1] | Local normalized reviews/repairs exist. They do not construct the source-to-packet hypotheses. Do not repeat the repaired sixfold checker work. |
-| Prefix obstruction and enlarged q3 family | Diagonal scaling cannot remove a nonconstant prefix. Notes 58/59 reconstruct an enlarged family; 60/61 prove local primary order 27 at their exact family scope. |
-| Fixed-cell synthesis 56/57 | All eleven degree-six partitions are reconciled conditionally. Squarefree and [2,1,1,1,1] applications still need their source/geometry hypotheses; no new enumeration campaign. |
-| Primitive controls 70/71, 74/77 | Orders 27,71,135,64,115 and 9,41,11; one symbolic order-9 cell. Notes 82 and 84 independently pass the canonical all-primitive kernel mechanism in two representations, but source/Keller applicability remains open. |
-| Nonprimitive control 64/66 | The original one-chart claim is refuted: order 32 rather than 34. Note 82 independently reviews the explicit all-component repair; the one-chart result is not restored. |
-| U1/U2 68/69 | Aggregate delta, complete branch-labelled valuations and conditional RH identities are reviewed interfaces. They are not themselves a new native restriction. |
-| Native compatibility 62/64 and 76/78 | Fixed [2,2,2] residual-class obstruction and [3,3] linked local norms; positive-dimensional survivors and source/stratum gaps remain. |
-| Conditional face 74/76 | Uses the full Keller equation under explicit leading-weight inequalities and a finite nonzero face root. Rectangles alone do not supply those premises. |
-| Cofactor corrigendum 73/75 | The note-44 position spelling has been audited. Use the actual (u-a)^2-S*(u-a)+Pi source; do not launch the same repair again. |
-| Opposite-face coupling 79/81 | Full literal J(P,Q)=1 gives A0^m=kappa H0^2; odd mate scale excludes [3,3] and [3,2,1] at nonzero corners. Mate parity, degree drops, lower rows and source applicability remain open. |
-| Final-chart resonance 87 | The formal canonical chart forces b | h+1; on the primitive canonical kernel this excludes b not dividing a(k-1), independently of mate degree. Arbitrary RNS/source transport and resonant sectors remain open. |
-| q3 source/mate controls 85/88 and 86/89 | Full native-row shadows can persist to arbitrary displayed final depth, while the fixed sparse primary finite algebra excludes native Q scales m=1,2. Neither result supplies the missing source bridge or covers all mate scales. |
-| P-only capacity saturation 90 | A smooth all-degree moving-center family attains the full rectangular opposite budget but has no polynomial mate by final-chart resonance. Any useful capacity theorem must retain actual full-Keller/mate-image restrictions. |
+| RNS structural reductions | Preserve degree-sum minimality, the actual legal moves and original source identity; do not import degree-gcd minimality without its bridge. |
+| Canonical primary mechanism, notes 82/84 | Reviewed all-primitive kernel formula and explicit all-component repair. No arbitrary RNS or translated-prefix coverage follows. |
+| Terminal mate resonance, note 87 | Reviewed no-pole/weighted obstruction b divides h+1. For the primitive canonical family, b not dividing k-1 excludes polynomial mates of EVERY degree. |
+| Capacity-saturation family, note 90 | Reviewed all-degree smooth moving-center P-only family attaining the full opposite budget. A broad strict-capacity claim from retained local geometry and submersion alone is false. |
+| General P_(n,b) family | New AUTHOR proof classifies rational times by b=(2j+1)n and excludes polynomial mates in all cases by local resonance or global pole descent. Not a classification of RNS sources. |
+| U1/U2, notes 68/69 | Reviewed polar/delta and conditional RH interfaces, not a new uniform source restriction. Use them rather than re-derive their arithmetic. |
+| q3 normalized cell | Conditional synthesis and exact local certificates retained. No automatic partition or next-cell campaign. |
+| Prefix/face controls | Support and diagonal changes do not force the required prefix or signed face. Actual chart/source applicability remains open. |
+| Face coupling, notes 74/76 and 79/81 | Exact under stated weight/corner hypotheses. The new source-face note gives the uniform rectangular r,s version, pending review. |
+| Shadows 85/88 and mixed polar 86/89 | Preserve exact calculations. Shadows matching the desired face do NOT refute deriving that face; the sparse P used for m=1,2 already has critical points and is only an implementation control. |
 
-The q3 (u,v;r)=(2,3;2) family has u+v=5, below the recorded minimal-
-counterexample range under its exact reduction hypotheses. It is a laboratory.
-Likewise u+v>=16 for a P-only example is not a certified Keller passport.
-A successful larger-weight control is useful, but does not establish coverage.
+The q3 weight sum 5 is a laboratory below the recorded minimum under the
+proper reduction hypotheses. A P-only example of weight sum >=16 is still
+not a certified RNS/Keller passport. Neither review count nor large examples
+prove source coverage or unrestricted JC2.
 
-## Model and review policy — preserve the owner's decision
+## Model and review policy
 
-Luna Max coordinates, computes, proves, repairs and performs fresh independent
-reviews. An author never reviews its own candidate; substantive review repairs
-need another fresh pass. Record the standard review in `review:`.
-Separate non-Luna review in `cross_model_review:` applies only to the live
-dependency set: the closure of PLAN-named frontiers, designated R30 lower-
-double-root nodes and sources consumed by jc2-formal. Use
-`python3 scripts/live_dependency_set.py --gaps`. Do not review archived routes
-merely to improve a count. Full coverage of the final dependency closure gates
-publication; neither queue blocks explicit AUTHOR-PROOF work or faithful Lean.
-Astra is the inventor/replanner, NEVER the referee. Apply AGENTS.md's repeated-
-failure/pivot criteria; one timeout or a routine bug is not an escalation.
+Luna Max coordinates, proves, computes, repairs and performs fresh independent
+review; authors do not review their own claims. Substantive repairs receive
+another fresh pass. Keep standard review in `review:` and the separate
+non-Luna live-set review in `cross_model_review:`. Full final-dependency
+coverage gates publication, not explicit author exploration or faithful Lean.
+Astra is inventor/replanner, NEVER referee. Use AGENTS.md's repeated-failure
+or genuine-pivot criteria; do not escalate one timeout or an ordinary bug.
 
-## Load the right mathematical packet
+Preserve the live-set query anchors below and inspect
+`python3 scripts/live_dependency_set.py --gaps`. Do not shrink review coverage
+by silently dropping node IDs; historical nodes outside the live set receive
+no automatic campaign.
 
-Use `python3 scripts/proof_context.py --frontier --deps 1` or exact queries.
-Keep these query/live-set anchors in scope:
+## Load the active mathematics
+
+Use `python3 scripts/proof_context.py --frontier --deps 1` or exact nodes:
 `R27_Q3_SUBMERSION_COUPLED`, `R27_Q3_SMALLEST_POLAR_BUDGET`,
 `R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION`, `R27_Q3_FULL_FIVE_ONE_EXCLUSION`,
 `R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION`, `R27_Q3_DIAGONAL_NORMALIZATION_BRIDGE`,
 `R30_POLAR_BRANCH_EULER_IDENTITY`, `R30_SHARED_BAND_ZERO_BUDGET`,
 `R30_FIBER_LABELED_VALUATION_LEMMA`, `R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME`,
 `R30_PRIMARY_INFINITY_FORMULA`, `R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE`,
-`R30_PRIMITIVE_RETAINED_PREFIX_EXTENSION`, `R30_Q3_LEADING_FACE_COUPLING`,
-`R30_Q3_TRIPLE33_LINKED_LOCAL_NORM`, `R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM`,
-`R30_Q3_OPPOSITE_FACE_KELLER_COUPLING`, `R30_PRIMITIVE_RETAINED_PREFIX_GENERAL_FORMULA`,
-`R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION`,
+`R30_PRIMITIVE_RETAINED_PREFIX_EXTENSION`, `R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM`,
+`R30_PRIMITIVE_RETAINED_PREFIX_GENERAL_FORMULA`, `R30_Q3_LEADING_FACE_COUPLING`,
+`R30_Q3_OPPOSITE_FACE_KELLER_COUPLING`, `R30_Q3_TRIPLE33_LINKED_LOCAL_NORM`,
+`R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION`, `R30_P_ONLY_CAPACITY_SATURATION_CONTROL`,
 `R30_Q3_SOURCE_LEADING_FACE_SHADOW`, `R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION`,
-`R30_P_ONLY_CAPACITY_SATURATION_CONTROL`,
-`R27_TRACE_RESIDUE_BRIDGE`,
-`R30_HERMITE_ABSORPTION_GAP`.
+`R27_TRACE_RESIDUE_BRIDGE`, `R30_HERMITE_ABSORPTION_GAP`.
 
-For the present continuation read the relevant sections of:
+Relevant notes under research/r30-general-polar-rules/:
+- primitive-primary-mechanism-author-proof-20260919.md;
+- polar-budget-mate-mechanisms-20260919.md;
+- terminal-mate-resonance-20260919.md;
+- capacity-saturation-family-20260919.md;
+- smooth-family-global-mate-obstruction-20260919.md;
+- global-mate-decision-and-source-face-20260919.md;
+- source-shadow-logic-scope-20260919.md.
+The older uniform-bridge guidance remains useful, but completed interfaces
+and repaired source spellings are not new tasks. These notes are mathematical
+records, not competing dashboards.
 
-- `research/r30-general-polar-rules/primitive-primary-mechanism-author-proof-20260919.md`
-- `research/r30-general-polar-rules/polar-budget-mate-mechanisms-20260919.md`
+## Immediate actions and research allocation
 
-The earlier `uniform-bridge-guidance-20260919.md` remains useful for U1-U4.
-New candidate deductions are subordinate to this plan; they are not a second
-dashboard or automatically accepted theorems. Existing graph statuses remain
-unchanged until normal evidence integration.
+1. Fresh Luna review of the new P_(n,b) rational-exactness/descent proof and
+   its precise scope. Preserve the already integrated reviews 87 and 90;
+   do not repeat them merely because this plan mentions their results.
+2. Fresh audit of the shadow-logic note. Keep the valid Q_N calculations;
+   correct the unsupported A_N=>face impossibility inference without
+   pretending to have proved the source bridge.
+3. Review the general source-face and finite-pole-cutoff note as an explicit
+   completion of the existing R28 pipeline. Separate theorem, algorithmic
+   implementation and actual RNS nonvanishing; do not equate the three.
+4. Keep substantive lanes active: source/terminal coverage; actual native-Q
+   image or generic-fiber exactness; resonant polynomial descent. Geometry
+   and capacity support these lanes, not a false standalone P-only bound.
 
-## Immediate priority — transport the reviewed canonical mechanism to actual sources
+Keep the majority of mathematical resources on these uniform questions.
+Approximate allocation: 30% source/terminal transport, 25% native coefficient
+compatibility, 20% generic-fiber exactness/global descent, 15% targeted controls
+and coverage, 10% evidence/review/integration. Mandatory review is not capped
+by the percentages. Avoid simultaneous heavy CAS jobs with overlapping scope.
 
-The new primary packet supplied a written proof candidate, not more samples,
-for P=H^r+lambda*x+Delta, H=y^k(x^a*y^b-1), primitive (a,b), and Delta in the
-EXACT canonical kernel of notes 64/70. Its claimed result is
+## A. Source coverage: derive, or bypass, the required local form
 
-    I_primary = M*(D-k-1)-b,
-    leading coefficient = C0*lambda^(a*(r-1)),
-    C0=(-1)^(M-1)*M^M*(kr)^(a-1)*(b/a)^(a*(r-1)).
+The reviewed primary theorem assumes the COMPLETE canonical jet kernel; it
+cannot be consumed for a source merely sharing a rectangle or top monomial.
+Retain moving prefixes and all leading-face components. Do not set uncomputed
+prefix coefficients to zero or assume the direct residual has order one.
 
-Fresh Luna review 82 independently passes the written proof at its exact
-canonical scope. Required integration checks were:
+The actual rectangular leading faces satisfy A=C_y^r and B=beta*C_y^s when
+r,s are the original coprime source scales. The general proof is in the new
+source-face note; review it and use this coupling before native jet assembly.
+It does not prove the signed leading-weight inequalities or the finite-root
+premises needed by the special chart. Source identities and exceptional
+strata remain real mathematical obligations, not bookkeeping.
 
-1. signed-weight decomposition and the exact jet-kernel divisibility condition;
-2. no perturbation below the seed Newton edge, including corner preservation;
-3. every polar root cluster, including multiple/ramified roots and a=1;
-4. the transverse derivative cancellation on the actual polar;
-5. resultant scaling, cover factors and the explicit nonzero leading coefficient;
-6. nonprimitive missing-orbit control and the stronger all-component condition.
+Where a chart has B=v^r+lambda*t^b+higher weighted terms and bracket exponent
+h, use the reviewed b|(h+1) restriction. In the canonical primitive family,
+nonresonant b not dividing k-1 is already excluded for every mate degree.
+Focus new discovery on b dividing k-1, including b=1; the exact local
+primitives prevent claiming that the same lowest-weight equation closes them.
 
-The control suite compares the proposed basis with the original jet matrix,
-checks fresh full-kernel examples (also ak<=b and lambda not equal to one),
-resolves the order-32 witness into branch orders, and tests the budget/mate
-identities. Run it as a regression, not as the proof:
+An alternative need not pass through the canonical family: start with the
+actual smooth generic fiber of the original P, as in C below. This bypasses
+a special normal form, not the computation of the source geometry itself.
 
-    python3 research/r30-general-polar-rules/check_primitive_primary_mechanism.py --suite all
+## B. Capacity and native-Q image: use the correct target
 
-The full checker suite and exact review are now frozen in the graph. Do not
-promote translated prefixes, arbitrary RNS inclusion or JC2 with this theorem.
-The next high-value work is the source/Keller bridge, actual opposite-chart
-capacity, and the mixed-polar native-Q image—not a ninth matching sample.
+The exact rectangular budget is
 
-## Mathematical allocation and next independent tasks
+    L_aff=(D-1)^2-I_primary-N(N-1)-B_extra.
 
-Keep the majority of effort on uniform mathematics, not q3 enumeration.
-Retain the approximate discovery allocation 30% primary/source transport,
-25% native compatibility, 20% geometry/mate, 15% targeted nonlab controls or
-source coverage, 10% review/evidence/integration; adapt to actual dependencies
-and machine capacity. The mandatory new-proof review must not be starved by
-these approximate percentages. Coordinator owns integration; avoid competing
-heavy CAS jobs and shared-file edits.
-
-### U3 / primary and genuine source coverage
-
-The proof candidate's inner coordinate is v=H, not a truncated approximation.
-Its key local mechanism is B_v=0 implies g=-t^(E+1)*B_t/a; moving-prefix
-terms multiply B_v and disappear only after that equation is imposed.
-Prove the corresponding normal form at ALL required source clusters, with
-linked native coefficients and nonzero residual scalar, instead of wishing h(T) away.
-The translated family is a different affine coefficient slice from the
-canonical kernel. Preserve that distinction. Either construct a legal global
-operation or prove a local prefix-retaining theorem with the exact polar
-transformation; a local chart need not be a polynomial source automorphism.
-Use the existing face-coupling lemma only after its weight/finite-root premises
-are supplied. Delta=3m+1 does not force m=1, and support does not force lambda!=0.
-
-### Opposite chart / uniform rectangular budget
-
-Audit the new exact resultant scaling
-
-    Res_Y(F_op,G_op)=s^(N*(N-1))*Res_y(M*Psi-s*Psi_s,Psi_y).
-
-For a rectangle with corner one, isolate B_extra as the latter resultant's
-order. Once the primary theorem applies and the polars intersect properly,
+If the reviewed primary formula applies, this becomes
 
     L_aff=(M-1)*(N-1)+M*k+b-B_extra.
 
-For a true Keller pair, polynomial coefficients Q_y/kappa and -Q_x/kappa
-already certify the gradient ideal is the unit ideal; do not re-prove global
-properness for all P-only family members, where it is false. The unsolved
-P-side task is an attainable B_extra bound or an exclusion of equality using
-Q. The required B_extra is 24 in the lab, 160 in the M=4,N=38 example.
-Do not assume that a repeated-root partition in the old packet transfers to
-the larger source family. Keep all repeated-root local algebras and degrees.
+For Keller, the displayed Bezout identity from Q already gives L_aff=0 and
+proper affine gradients. Do not prove properness for all P-only family members.
+The smooth P_n counterexample ATTAINS the required B_extra in a larger moving-
+prefix family. Any strict-capacity theorem now needs additional actual-source
+restrictions escaping that example, or must be combined with a mate obstruction.
+The counterexample does not belong to the canonical kernel; do not over-retire
+that narrower possible theorem or promote P_n into a Keller counterexample.
 
-### U4 / actual Q image, not just determinants
+Retain the mixed-polar multiplication identity M_G*M_FQ=-kappa*sigma^S I,
+Smith complements, and the actual coefficient image. Its uniform contradiction
+is still open. Test genuine automorphisms and mate-free submersions, not only
+sparse seeds whose affine critical point already excludes all Q degrees.
+Finite compatibility is not a mate; finite incompatibility is useful only at
+the actual source scope. Parameter rank drops and degree drops stay explicit.
 
-Test the mixed-polar equation F*G_Q-G*F_Q=kappa*sigma^(D+deg(Q)-2) in the
-finite algebra of F. Multiplication gives
+## C. Fixed-source mate search without a guessed degree bound
 
-    M_G*M_FQ = -kappa*sigma^S I.
+For a supplied smooth primitive P, work on its smooth projective generic fiber
+Cbar over K=C(P). Let eta=-dx/P_y=dy/P_x and
 
-Review the Smith-exponent complement and determinant identities, then compute
-the image of the ACTUAL native Q coefficient map containing the required
-class -kappa*sigma^S/G. For fixed P this is linear in Q; for parametric P
-retain the earlier-equation quotient, legal localization and all rank drops.
-Finite incompatibility is useful; finite compatibility does not construct Q.
-Compare with R17/R19/R27/R28 before claiming independent information.
-In parallel retain the native P coefficient-to-contact maps. An invertible
-low-jet map has no cokernel; later nonlinear constraints must supply the
-obstruction. Do not replace them with dimension counts or finite stabilization.
+    E=sum max(poleOrder(eta)-1,0) [boundary point].
 
-### U1/U2 / use the interfaces on actual fibers
+A rational primitive, if any, belongs to H^0(Cbar,O(E)). Thus exactness is a
+finite K-linear derivative-image test with at most deg(E) nonconstant basis
+coefficients. This is a classical finite-dimensional interface, NOT a proof
+that every RNS source fails it. Construct the actual curve, pole divisor,
+basis and exact derivative matrix; do not assume a generic basis survives
+specialization or omit conjugate/ramified points.
 
-Notes 68/69 already establish the aggregate delta and conditional RH interfaces.
-Do not re-derive their arithmetic each cycle. Construct the reduced local fiber,
-complete boundary charts, actual mate expansions and generic/special degree
-comparison needed to use them. Retain each resonant value K, branch multiplicity
-and ramification. A raw polar branch order is not its fiber delta.
-Test whether the new attainable-capacity or Q-image calculation supplies a
-constraint beyond existing identities. If only redundant identities remain,
-retain the adapter and shift discovery effort to R28 relative exactness or
-trace. Zero residues do not give a primitive; polynomial trace needs a proof
-of integrality, and principal parts must be grouped by the same target value.
+If exactness fails, exclude every polynomial mate. If it succeeds, reconstruct
+R in C(x,y) and verify J(P,R)=1 exactly. Then use R28's componentwise principal
+parts: R can be adjusted by rho(P) to a polynomial precisely when the pole
+vectors are diagonal on every reducible finite fiber. Zero residues alone do
+not imply exactness; rational exactness alone does not imply polynomial descent.
 
-## P0/P1 — foundation and evidence work in parallel, not an embargo
+The P_(n,b) family is the full two-stage control. Rational times exist exactly
+for b=(2j+1)n; those times have incompatible componentwise poles, so no
+polynomial mate exists even there. Use the explicit field equation and
+anti-involution/Laurent recurrence as a completed worked mechanism, not as an
+unjustified classification of arbitrary resonant canonical sources.
 
-Use current audits before assigning repairs. The sixfold and cofactor fixes
-are already recorded; the source-prefix obstruction is a control, not a source
-construction. Preserve conditional cell syntheses and review their actual
-transitive assumptions. No blanket end-to-end q3 closure is justified.
+## D. What remains genuinely open
 
-Keep transitive checker/data hashes and actual gate receipts. Packet replay,
-solver completion and complex emptiness differ. A timeout, finite-field result
-or real-root exclusion is not a characteristic-zero empty-ideal proof.
-Use exact canonical input, degree-drop strata, expected output/exit assertions
-and original-source reconstruction. Do not fabricate runs, digests or reviews.
-A whole-gate PASS with missing live evidence is not publication certification.
+- Source-faithful coverage of all admissible RNS data by useful terminal
+  charts or a tractable original-source generic-fiber description.
+- A nonzero exactness class or non-diagonal pole vector for EVERY remaining
+  noncoordinate source, not just the solved families.
+- A native capacity/compatibility theorem on the remaining canonical and
+  translated resonant sectors, with all zero/collision/degree strata.
+- One complete original-input reduction and assembly to all four inverse
+  identities. Existing conditional inverse consumers do not supply the
+  missing source or uniform obstruction.
 
-## Integration, literature and formal handoff
+Do not mark these solved because an exact finite test exists, or because
+individual all-degree families are solved. Conversely, do not abandon a
+source implication using controls that actually satisfy its conclusion.
 
-Primary-source interfaces and exact read scope are recorded in the new notes.
-Classical Newton-Puiseux/Weierstrass, Bezout, normalization and RH inputs are
-not novelty claims. Check applicability before importing them as source facts.
-After real review, update the canonical graph/ledger with the exact theorem,
-dependencies, falsifiers and first remaining implication; do not erase the
-old nonprimitive counterexample or its original evidence status.
+## Verification, integration and formal handoff
 
-Give ../jc2-formal the weight-band kernel equivalence, generic norm/length and
-resultant-scaling lemmas, moving-center cancellation, opposite-chart identity
-and mixed-polar matrix identity. Source existence and the ultimate B_extra
-bound stay explicit open contracts. No new wrapper may hide unrestricted JC2.
+Run the three self-contained checkers for terminal resonance, capacity
+saturation and global mate descent. The committed receipt records actual
+assistant-container replays and their exact file hashes, not a whole-repository
+gate. In this intervention no independent agent was launched; the reviews 87
+and 90 were separately observed on concurrent main. Other new claims stay
+AUTHOR pending fresh review. Preserve all concurrent commits and frozen evidence.
 
-Retain R27-B residues, R27-C approximate-root digits, R27-D bounded F2 checks,
-R27-E nonproper-set scope and R28 as alternatives. Reopening a retired inference
-requires escaping its exact recorded control. After materially different Luna
-attempts and repair fail on the same implication, request Astra invention or
-replanning and then fresh Luna review. Never use Astra as certification.
-Progress is a discharged dependency, a useful general restriction or an exact
-control changing the theorem, not commits, module counts or moving head pins.
+Before normal integration run targeted tests and scripts/gate.py, with live
+input coverage and expected outcomes. A timeout or modular/real-root result
+is not complex characteristic-zero exclusion. Never fabricate a gate/review.
+Keep original-source reconstruction distinct from a certificate identity.
+
+After fresh review, integrate exact claims into the canonical graph/ledgers;
+do not rewrite older review bytes or promote an entire conjectural route.
+Give ../jc2-formal the no-pole lemma, weighted kernel/recurrence, source face
+coupling and finite-pole theorem interfaces with all hypotheses. The rational
+primitive and pole mismatch are useful exact controls. No open geometric fact
+may be replaced by an axiom or a tautological carrier.
+
+Retain R27-B residues, R27-C approximate-root digits, R27-D bounded controls,
+R27-E nonproper-set analysis and R28 as alternatives. Consult Astra only when
+materially different Luna approaches plus repair fail, or an actual falsifier
+forces architectural replanning; send exact inputs and failure evidence.
+Astra invents, Luna independently reviews. Continue toward the full mission
+without measuring success by commit/module/case counts.
