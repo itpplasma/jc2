@@ -729,6 +729,20 @@ R30_Q3_TWO_TWO_TWO_ONE_ZERO_GENUS_DELTA:
   provenance: gate-run
   result: PASS
   seconds: 0.32
+R30_Q3_TWO_TWO_TWO_TWO_ZERO_G6_CONTROLS:
+  cap_seconds: 600
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-two_two_zero_genus_g6.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,2\] two-zero bridge and bounded g6 controls
+  files:
+    research/r30-general-polar-rules/17-q3-two-two-two-two-zero-genus-g6.md: 68fa7cc4881dc45487b29f1f87bd9baeaac19a3bbe65cb10ee7976e7ffcbe104
+    research/r30-general-polar-rules/18-q3-two-two-two-two-zero-genus-g6-luna-review.md: 3c903ce73078e6513309d0b02e45e6024824924609fdf03283c7b3e1327f31da
+    research/r30-general-polar-rules/check_q3_two-two-two_two_zero_genus_g6.py: 42b092ec4df278b90966820b92cc5b0b2549fb936a577b7b827d3996f5daa40c
+  provenance: gate-run
+  result: PASS
+  seconds: 2.04
 R30_TORIC_PRIMARY_CRITICAL_DETERMINANT:
   cap_seconds: 300
   command:

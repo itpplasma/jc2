@@ -46,6 +46,7 @@ for order in (12, 13):
 
 # Position-honest two-simple pivot and horizontal-component pivots.
 aa, hh, kk, bb = sp.symbols("aa hh kk bb")
+assert hh != 0 and kk != 0 and hh - kk != 0 and bb != 0
 t = sp.symbols("t")
 Q0, Q1, Q2, DD0 = sp.symbols("Q0 Q1 Q2 DD0")
 roots = [aa, aa+hh, aa+kk]
@@ -154,7 +155,8 @@ def local_contacts(Wpoly, Bpoly, Cpoly, Dpoly, Epoly, root, substitutions):
 
 
 # Generic-pivot control slice h=1, k=2.
-a, b = sp.symbols("a b")
+a = sp.symbols("a")
+b = sp.symbols("b", nonzero=True)
 roots_g = [a, a+1, a+2]
 Wg = sp.expand(sp.prod(u-root for root in roots_g))
 Ag = sp.expand(Wg**2)
@@ -246,7 +248,7 @@ assert [sp.factor(poly.as_expr()) for poly in groebner_g6.polys] == [T, a*(a+1)]
 
 # Midpoint h=2, k=1: compatibility, g5 resultants, and g6 values.
 am = sp.symbols("am")
-bm = sp.symbols("bm")
+bm = sp.symbols("bm", nonzero=True)
 M0, M1, M2, md0 = sp.symbols("M0 M1 M2 md0")
 Wm = sp.expand((u-am)*(u-am-2)*(u-am-1))
 Am = sp.expand(Wm**2)

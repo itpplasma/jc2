@@ -74,8 +74,9 @@ f_K(s,u)=Psi(s,u)-K*s^4.
 
 This is the affine equation of the fiber `P-K=0` after multiplication by
 `s^4`. Its closure has bidegree `(4,6)`: the `s^4` band has monic degree four
-in `u`, while the leading `u^6` term comes from `A0=W^2`. Thus its arithmetic
-genus is
+in `u`, while the leading `u^6` term comes from `A0=W^2`. These monic leading
+coefficients rule out both boundary lines; the only point over `u=infinity`
+is the corner below. Thus its arithmetic genus is
 
 ```text
 p_a=(4-1)*(6-1)=15.                          (2)
@@ -205,7 +206,7 @@ and a nonzero complex square root `b`; (7) then has `lambda != 0`. Thus a
 g5-only exclusion on the generic-pivot slice is false.
 
 The next exact contact is nevertheless finite on this slice. The local
-critical-graph calculation gives `g6(a)=-Q6(a,T)/442368`; the checker prints
+critical-graph calculation gives `g6(a)=-Q6(a,T)/442368`; the checker embeds
 the full integer polynomial `Q6` and verifies the characteristic-zero
 Groebner certificate
 
