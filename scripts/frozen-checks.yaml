@@ -659,6 +659,20 @@ R29_Q3_UNIFORM_FOURFOLD_AUDIT:
   provenance: gate-run
   result: PASS
   seconds: 0.47
+R30_CONTACT_STAIRCASE_HERMITE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_contact_staircase_hermite.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 smooth contact staircase/Hermite compatibility checkpoint
+  files:
+    research/r30-general-polar-rules/10-contact-staircase-hermite.md: f859ccdb160f70f43231e62046d01e8d3ed1eac833be932775de23512b807e0d
+    research/r30-general-polar-rules/11-contact-staircase-hermite-luna-review.md: 848000a2ad6ae7490d366a944da937daf7feb72a4d29bfe823bd9ed1a9d811e2
+    research/r30-general-polar-rules/check_contact_staircase_hermite.py: 8689bc70cdbb42a52e2c03eedad48b0ef2bc7d45cde77659967f499df7516f0b
+  provenance: gate-run
+  result: PASS
+  seconds: 1.19
 R30_TORIC_PRIMARY_CRITICAL_DETERMINANT:
   cap_seconds: 300
   command:

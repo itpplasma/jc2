@@ -2909,8 +2909,8 @@ nodes:
   checker: research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
 
 - id: R30_CONTACT_STAIRCASE_HERMITE
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/11-contact-staircase-hermite-luna-review.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET]
   statement: Derive and test the smooth repeated-root contact staircase and the finite Hermite compatibility relation for a shared native band.
@@ -2919,6 +2919,7 @@ nodes:
   files:
   - research/r30-general-polar-rules/10-contact-staircase-hermite.md
   - research/r30-general-polar-rules/check_contact_staircase_hermite.py
+  - research/r30-general-polar-rules/11-contact-staircase-hermite-luna-review.md
   checker: research/r30-general-polar-rules/check_contact_staircase_hermite.py
 
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
