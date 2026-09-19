@@ -22,17 +22,21 @@ Author notes never promote themselves.
 | Boundary packet; review 163 | INDEPENDENT-PASS WITH SCOPE: generic DVR cancellation, formal normal form, c_m=0, and polynomial-shear exclusion pass; the localized all-order family is an exact negative control. Essential-jet realization remains OPEN. |
 | Essential-jet note 156; review 163 | INDEPENDENT-PASS WITH SCOPE for nonpositive-jet contraction under the finite-Laurent hypotheses; the associated-graded paragraph is not promoted and the positive example is non-Keller. |
 | Essential-jets/01 normal depth; review 163 | INDEPENDENT-PASS WITH SCOPE after the invariant-ring repair: exact degree threshold, all-support formula and coherent shadows for P=x^r y^s-y. Endpoint-to-growth remains OPEN. |
-| Essential-jets/02 root-normalizer cover; review 164 | INDEPENDENT-PASS WITH SCOPE after the local-stabilizer wording repair: Kummer arithmetic, polynomialization, finite-point coverage, disjoint missing lines, cyclic quotient and g>1 => g<e pass conditional on the algebraic d=1 chart and finite-normalizer embedding. The generic normal-form-to-Kummer adapter remains open. |
+| Essential-jets/02 root-normalizer cover; review 164 | INDEPENDENT-PASS WITH SCOPE after the local-stabilizer wording repair: Kummer arithmetic, polynomialization, finite-point coverage, disjoint missing lines, cyclic quotient and g>1 => g<e pass conditional on the algebraic d=1 chart and finite-normalizer embedding. The new algebraic-root note supplies an AUTHOR proof of that adapter; independent review remains required. |
 | Essential-jets/03--04 degree/budget; review 164 | INDEPENDENT-PASS WITH SCOPE after the target-field and central-curve wording repairs: horizontal n divides e,N, gcd(n,m)=1, support congruences, and sum_i b_(i,p) M_i<=N pass conditional on the actual root chart and finite-flat/disjoint boundary classification. Positive g=n=1 survivors remain. |
 | Essential-jets/04 monic-key note; review 164 | INDEPENDENT-PASS WITH SCOPE: monic polynomial contraction excludes the stated positive two-term class and the 313-row replay passes. Existence of a qualifying monic key for every survivor remains open; nonmonic and constant-residue survivors remain. |
 | Essential-jets/05 prior-art audit | Orevkov's primary article statement excludes N=3; Makar-Limanov reports N>=6 for a counterexample. Underlying low-sheet proofs were not reconstructed here. Cubic budget examples are calibration, not a live minimum. |
-| Essential-jets/06 global Euler identity | AUTHOR-PROOF: N-1=sum_j e_j f_j+sum_q epsilon_q with epsilon_q=d_q-e_j ell_q>=0, so all generic missing weights sum to at most N-1. Depends on note02's unreviewed disjoint-A1 boundary theorem; no universal contradiction follows. |
+| Essential-jets/06 global Euler identity | AUTHOR-PROOF: N-1=sum_j e_j f_j+sum_q epsilon_q with epsilon_q=d_q-e_j ell_q>=0, so all generic missing weights sum to at most N-1. Uses the disjoint-A1 boundary classification at its conditional review164 scope; the Euler proof still needs its own review. |
+| Algebraic-root realization (bffde657) | AUTHOR-PROOF: z^m=1/x is unramified at the chosen boundary DVR; w=(y-phi(z))/z^(m+e) is rational in the finite root extension. The actual normalizer embeds in C[z,w] and the auxiliary axis covers every finite point of E. This is the explicit generic-to-algebraic d=1 adapter, pending review; not a polynomial coordinate change or positive-jet exclusion. |
+| Central source collisions (075df5f6) | AUTHOR-PROOF: roots of unity fixing both x and the horizontal target parameter force phi_s(z)-phi_s(zeta*z) to be zero or a Laurent monomial, by local injectivity at equal finite SOURCE points. For m=2,e=4,phi=z^-3+z, every horizontal degree is 1 or 3. Generic n=1 survives. |
+| Maximal cyclic/index-four budget (40be1f25) | AUTHOR-PROOF: at quotient order g=e-1>=2 the selected branch has pair (r,gr-1), local degree gr and correction g(r-1)-1, r>=2. With the actual Euler budget and finite target cycle this gives N>=2e; any e=4 missing component requires N>=8. Not an exclusion of all N=6,7 or of arbitrary positive jets. |
+| Essential-jets/06-astra-g1-source-adapter.md | Concurrent AUTHOR-DERIVATION: the nonmonic g=n=n0=1 polynomial control passes normalized source-curve primitives and J=1 modulo its curve ideal, but fails global/transverse constant Jacobian. Keep its actual scope: full quasi-finiteness and a complete nonproper multibranch record are not supplied. |
 | Y3 source-record gap; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: fixed local data admit free/commuting global completions with different stabilizers and based words. Synthetic underdetermination only; source-faithful van Kampen/path adapter OPEN. |
 | Y4 literal-source Hurwitz control; review 162 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: literal Y1 has four distinct values but rank-two kernel witnesses. Source paths and independence remain OPEN. |
 | Y5 source realization; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: finite normalization supplies source-labelled tube-boundary lifts; a non-Keller control shows this does not force properness or a nonbounding class. SC4 transfer OPEN. |
 
 Essential-jets denotes `research/r30-general-polar-rules/frontier-essential-jets-20260920/`.
-Its README separates the two different note04 files and concurrent provenance.
+Its README separates the duplicate numeric prefixes and concurrent provenance.
 
 ## Red parents
 
@@ -53,13 +57,19 @@ Its README separates the two different note04 files and concurrent provenance.
 - The other machine owns yellow Y1/Y3--Y7 reviews and the common source record.
 - Frontier supplies new mathematics/source adapters, not receipts or reviews.
 - Luna owns exact replay, CAS, gates and independent proof audits.
-- Preserve review163 and the monic review at their exact scopes; do not redo
-  unchanged depth, normal-form, nonpositive-jet or monic-contraction proofs.
-- Fresh Luna review 164 has audited Essential-jets/02--04 at the stated
-  conditional scopes; consume their boundary classification and budgets only
-  with the explicit algebraic d=1 chart and finite-normalization hypotheses.
-  Note06's global Euler identity remains author-level until separately
-  reviewed.
+- Preserve reviews163--164 and their exact repairs. Do not repeat unchanged
+  depth, normal-form, nonpositive-jet, monic-contraction or root-quotient proofs.
+- Review `algebraic-root-realization-of-the-generic-chart.md` against review164's
+  precise open adapter. Check the unramified unit-root extension, rational w,
+  Gauss valuation and finite axis coverage. Do not remove the recorded
+  conditional premise until this separate proof passes.
+- Review `central-curve-collisions-and-horizontal-specialization.md` and
+  `maximal-cyclic-boundary-and-index-four-budget.md` separately. The latter's
+  global consequences also require `06-global-euler-missing-sheet-identity.md`.
+  Its local quotient calculation has independently stated hypotheses.
+- Preserve and test the concurrent `06-astra-g1-source-adapter.md` control;
+  normalized curve primitives and a first normal derivative are not the full
+  two-dimensional Jacobian equation. No new review of it is claimed here.
 - Do not repeat M1, BD-3, q3 fixed cells, ordinary-node classifications or
   arbitrary cancellation rows already covered on main.
 - After review, apply both local and global budgets to one source record and
@@ -89,9 +99,11 @@ Q already bounds all d_k; endpoint-forced growth needs an independent proof.
 ## Mandatory controls and nonclaims
 
 Every new mechanism must test: note156's positive-essential polynomial
-control; localized J=1 node controls; the coherent P=x^r y^s-y normal-depth
-family; F_m and G_N at their non-Keller scopes; cusps and unibranch germs;
-separate-cyclic models; boundary-unit and B_* controls; automorphisms.
+control; the nonmonic g1 curve control; localized J=1 node controls; the
+coherent P=x^r y^s-y normal-depth family; F_m and G_N at their non-Keller
+scopes; cusps and unibranch germs; separate-cyclic models; boundary-unit
+and B_* controls; automorphisms. The explicit cyclic quotient germ in the
+maximal-cyclic note attains its local bound and is not a polynomial plane.
 No localized/rational map, finite truncation, row-system shadow or
 nonconstant-Jacobian pair is a JC2 counterexample.
 
@@ -105,8 +117,10 @@ Astra results before any graph or status promotion. Update PLAN/graph only when
 the live strategy or evidence class changes. Keep route-ledger history out of
 this dashboard. Essential-jets/graph-additions.yaml is a candidate handoff,
 not canonical integration or a gate receipt; reconcile it with the nodes
-already integrated under reviews 163--164. This integration does not promote
-note06's author-level Euler identity or any final JC2 node.
+already integrated under reviews 163--164. The three newer frontier notes
+and the Euler identity remain author mathematics pending their own reviews.
+This connector-only continuation did not execute the repository-wide gate
+and does not promote any final JC2 node.
 
 **Current status:** no unrestricted JC2 proof or characteristic-zero
 polynomial Keller counterexample is currently certified.
