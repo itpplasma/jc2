@@ -1384,7 +1384,7 @@ nodes:
   status: AUTHOR-PROOF
   lane: R27-A
   owner: coordinator
-  review: pending
+  review: research/r24-common-prefix/audit-20260919-sonnet-sixfold.md
   depends_on:
   - R27_Q3_SMALLEST_POLAR_BUDGET
   statement: 'In the complete normalized smallest simple-root q=3 ell=0 source cell, every sixfold opposite-face stratum A0=(u-alpha)^6 fails the submersion condition when the residual parameter lambda is nonzero. The proof is local at the actual root position and does not use source translation: high polar contact first forces a double zero of B. If its quadratic coefficient is nonzero, a distinguished polar branch reduces after legal local scaling to four universal equations whose exact Groebner ideal is the unit ideal. If B=0, high contact forces C0=C1=0; two exact resultant coefficients force alpha=0, where the remaining coefficient is nonzero.'
@@ -1395,6 +1395,9 @@ nodes:
   - research/r24-common-prefix/check_q3_sixfold_opposite_face.py
   - research/r24-common-prefix/16-q3-sixfold-all-positions.md
   - research/r24-common-prefix/check_q3_sixfold_all_positions.py
+  - research/r24-common-prefix/audit-20260919-sonnet-sixfold.md
+  - research/r24-common-prefix/audit_20260919_sonnet_sixfold.py
+  - research/r24-common-prefix/audit_20260919_sonnet_sixfold_groebner.sage
 
 - id: R27_Q3_CENTERED_FIVE_ONE_EXCLUSION
   status: AUTHOR-PROOF
@@ -1414,7 +1417,7 @@ nodes:
   status: AUTHOR-PROOF
   lane: R27-A
   owner: coordinator
-  review: pending
+  review: research/r24-common-prefix/audit-20260919-sonnet-five-one.md
   depends_on:
   - R27_Q3_CENTERED_FIVE_ONE_EXCLUSION
   - R27_Q3_SMALLEST_POLAR_BUDGET
@@ -1430,6 +1433,9 @@ nodes:
   - research/r24-common-prefix/check_q3_five_one_Bzero.py
   - research/r24-common-prefix/18-q3-full-five-one-exclusion.md
   - research/r24-common-prefix/check_q3_full_five_one_hensel.py
+  - research/r24-common-prefix/audit-20260919-sonnet-five-one.md
+  - research/r24-common-prefix/audit_20260919_sonnet_five_one.py
+  - research/r24-common-prefix/audit_20260919_sonnet_five_one_groebner.sage
 
 - id: R27_Q3_SUBMERSION_COUPLED
   status: OPEN

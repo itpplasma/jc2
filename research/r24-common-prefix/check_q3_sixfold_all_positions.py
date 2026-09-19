@@ -114,7 +114,7 @@ P5=(-64*a**6*y-288*a**5*x**2*y-180*a**4*x**4*y+64*a**4*x**3
     +60*a**3*x**5+64*a**3*x*y**3+9*a**2*x**7+160*a**2*x**3*y**3
     -48*a**2*x*y-32*a**2-80*a*x**4*y**2-48*a*x**3*y
     -21*x**6*y**2-10*x**5*y+x**4-16*x**2*y**5)
-assert s.expand(gamma[2]+P2/4)==0
+assert s.expand(gamma[2]-P2/4)==0
 assert s.expand(gamma[3]-P3/32)==0
 assert s.expand(gamma[4]-3*P4/32)==0
 assert s.expand(gamma[5]-P5/16)==0
@@ -146,7 +146,9 @@ target18=256*(8*alpha**6*C2**5+8*alpha**3*C2**6
 assert s.expand(r18-target18)==0
 # Once r15=0 and d0!=0, C2!=0. Then r16=0 forces alpha=0.
 # At alpha=0 the r18 coefficient is the note-14 contradiction.
-r18_center=s.factor(r18.subs(alpha,0).subs(C2**3,-s.Rational(27,4)*d0**2))
+r18_center0=r18.subs(alpha,0)
+r18_center=s.rem(s.Poly(r18_center0,C2),
+                  s.Poly(C2**3+s.Rational(27,4)*d0**2,C2)).as_expr()
 assert s.expand(r18_center-7776*C2*d0**4)==0
 
 print("PASS q=3 sixfold exclusion at every opposite-root position")
