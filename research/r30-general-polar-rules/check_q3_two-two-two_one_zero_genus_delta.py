@@ -76,6 +76,7 @@ Cpos = sp.expand(
 )
 
 root_separation = (aa - cc) * (aa - dd) * (cc - dd)
+assert root_separation != 0
 for root in (aa, cc, dd):
     wroot = sp.factor(sp.diff(W, u).subs(u, root))
     assert sp.factor(sp.diff(Apos, u).subs(u, root)) == 0
@@ -83,6 +84,10 @@ for root in (aa, cc, dd):
 
 # Exactly one simple zero of B0 among the three A0 roots.
 Bsimple = sp.expand(beta * (u - aa) * (u - rho))
+assert beta != 0
+assert aa - rho != 0
+assert cc - rho != 0
+assert dd - rho != 0
 Bsimple_a = sp.factor(Bsimple.subs(u, aa))
 Bsimple_c = sp.factor(Bsimple.subs(u, cc))
 Bsimple_d = sp.factor(Bsimple.subs(u, dd))
@@ -94,6 +99,7 @@ assert sp.factor(sp.Poly(Bsimple, u).coeff_monomial(u**2) - beta) == 0
 
 # Exactly one double zero of B0 among the three A0 roots.
 Bdouble = sp.expand(beta * (u - aa) ** 2)
+assert beta != 0
 assert Bdouble.subs(u, aa) == 0
 assert sp.diff(Bdouble, u).subs(u, aa) == 0
 assert sp.factor(sp.diff(Bdouble, u, 2).subs(u, aa) / 2 - beta) == 0
