@@ -1,10 +1,10 @@
-# A stronger global survivor: after filling, test the weighted two-forms
+# A stronger global survivor: explicit weighted two-form defects after filling
 
 19 September 2026. AUTHOR deductions with explicitly attributed classical
-inputs; independent review pending. Inspected main at this continuation:
+inputs; independent review pending. Initial read for this continuation:
 991863042c24378d9de9e970a09564f3ee22222e. This refines SG05, not a second
-scheduler. No CAS, explicit de Rham representative computation, independent
-review or full gate was executed. Luna owns those tasks.
+scheduler. No CAS, independent review or full gate was executed. The explicit
+representatives below are derived on paper; Luna owns replay and review.
 
 ## 1. A stronger control than the cubic torus-open source
 
@@ -22,23 +22,23 @@ local Jacobian problems, Russian Acad. Sci. Izv. Math.41(2) (1993),351--365.
 That older proof was not independently reconstructed in this run.
 https://arxiv.org/html/1210.5281
 
-Therefore the conjunction
+Thus the conjunction
 
     rational smooth affine source + factorial + only constant units
     + simply connected + etale generically finite map to A2
 
-is NOT enough to recover the polynomial plane. In particular this source
-passes SG05's filled-fundamental-group test. Do not turn that test into a
-sufficiency claim, even after adding unit and divisor-class checks.
+does NOT recover the polynomial plane. This source passes SG05's filled-
+fundamental-group test; adding units and divisor classes does not make that
+test sufficient. It is not asserted to pass every other repository condition,
+including polynomial parametrization of the nonproper curve or trace moments.
 
-The useful next discrepancy can be computed from the very same global source:
+The next discrepancy is on the very same global source:
 
     dim_C H^2_dR(X_K)=3, whereas H^2_dR(A2)=0.            (1)
 
-We supply a short derivation, rather than treating the literature's
-nonisomorphism assertion as the desired obstruction.
+We derive both this dimension and explicit independent regular two-forms.
 
-## 2. Exact boundary calculation for the Kulikov source
+## 2. Exact boundary calculation
 
 The construction uses Z=Bl_p(P2), where p is the ordinary node of an
 irreducible cubic R. A generic smooth conic C passes through p transversely
@@ -46,154 +46,193 @@ to both branches of R. The source is
 
     X_K=Z minus (R_tilde union C_tilde).
 
-Write H for the line class and E for the exceptional class. The two boundary
-classes and their intersections are
+Write H for the line class and E for the exceptional class. Then
 
-    [R_tilde]=3H-2E,  [C_tilde]=2H-E,
+    [R_tilde]=3H-2E, [C_tilde]=2H-E,
     R_tilde^2=5, C_tilde^2=3, R_tilde.C_tilde=4.          (2)
 
-Indeed H^2=1, H.E=0, E^2=-1; Bezout gives 6 intersections before the blowup,
-and the two transverse node branches consume multiplicity2 at p. After
-blowing up, four transverse distinct intersections remain for the generic
-conic. Both strict transforms are P1, and their union B_inf is a simple-
-normal-crossing divisor with two vertices and FOUR distinct edges.
-The exceptional curve E itself is not an additional deleted component.
+Here H^2=1, H.E=0, E^2=-1. Bezout gives six intersections before blowing
+up; the two transverse node branches consume multiplicity2 at p. Four
+transverse distinct intersections remain for the generic conic. Both strict
+transforms are P1. Their SNC union B_inf has two vertices and FOUR distinct
+edges. The exceptional curve E is not an additional deleted component.
 
-Thus
+Consequently
 
-    chi(Z)=4,
-    chi(B_inf)=2+2-4=0,
-    chi(X_K)=4,
+    chi(Z)=4, chi(B_inf)=2+2-4=0, chi(X_K)=4,
     dim H^1(B_inf;C)=4-2+1=3.                         (3)
 
-The class matrix of R_tilde,C_tilde in the basis H,E has determinant1 up to
-sign. Equivalently their intersection matrix is [[5,4],[4,3]], determinant
--1. Hence the restriction map
-
-    H^2(Z;C) -> H^2(B_inf;C)
-
-is an isomorphism. Since H^1(Z;C)=0, the cohomology sequence of the pair gives
+The class matrix of the two boundary components in H,E has determinant1
+up to sign; their intersection matrix [[5,4],[4,3]] has determinant-1.
+Thus H^2(Z;C)->H^2(B_inf;C) is an isomorphism. With H^1(Z;C)=0, the pair
+exact sequence gives
 
     H^2(Z,B_inf;C) ~= H^1(B_inf;C) ~= C^3.             (4)
 
-Excision identifies the relative group with compactly supported H^2(X_K).
-Poincare duality for the smooth real four-manifold X_K identifies its dual
-with ordinary H^2(X_K). This proves b2=3. Algebraic de Rham comparison gives
-(1). The argument uses the FULL source boundary, not just the ramification
-curve or the target nonproper curve.
+Excision identifies this with compactly supported H^2(X_K), whose dual is
+ordinary H^2(X_K) by Poincare duality for the smooth real four-manifold.
+Algebraic de Rham comparison proves (1). No target graph has been substituted
+for this FULL source boundary.
 
-This derivation is numerical-free exact intersection/topology reasoning;
-no checker output is claimed. A regression could verify (2)--(4), but cannot
-replace the imported source construction and its open-set identification.
+## 3. Explicit three-dimensional basis, without solving the intersection points
 
-## 3. Precisely what the etale algebra forgets
+Use homogeneous coordinates X1,X2,X3 and p=(1:1:1). Let r be the homogeneous
+cubic equation of R, and let q be the chosen generic conic equation of C.
+Define the standard homogeneous two-form
 
-Let B_K=Gamma(X_K,O), and let U,V denote the two target coordinates pulled
-back along the Kulikov map. Etaleness gives
+    Omega = X1 dX2 wedge dX3 - X2 dX1 wedge dX3
+            + X3 dX1 wedge dX2.
 
-    Omega^1_(B_K/C)=B_K dU direct_sum B_K dV,
-    Omega^2_(B_K/C)=B_K omega, omega=dU wedge dV.
+Let ell_1=X1-X3, ell_2=X2-X3 and take
 
-Let D_U,D_V be the lifted commuting derivations. The two-term end of the
-algebraic de Rham complex gives the vector-space quotient
+    h_1=ell_1^2, h_2=ell_1*ell_2, h_3=ell_2^2,
+    beta_i=h_i*Omega/(r*q).                          (5)
 
-    H^2_dR(X_K)
-      ~= B_K/(D_U B_K + D_V B_K) * omega,
-    dim_C B_K/(D_U B_K+D_V B_K)=3.                    (5)
+The homogeneous degrees 2+3=3+2 make these rational two-forms on P2. Their
+only possible divisorial poles are R and C. At the exceptional divisor of
+the blowup, the numerator h_i has order2, Omega acquires order1, and r*q
+has order3. Hence their pullbacks have order0 or higher on E. Since Z is
+smooth, absence of poles at every retained prime implies they are regular
+on X_K. No local fraction is being silently made a source section.
 
-The denominator is a SUM OF LINEAR IMAGES, not claimed to be an ideal.
-For the actual polynomial source B=C[x,y], the same quotient is zero by
-polynomial two-form exactness. This is a same-object obstruction after unit,
-factoriality and pi1 checks have already passed.
+At each of the four transverse points z_j of R_tilde intersect C_tilde,
+a small two-torus linking both local branches lies in X_K. In affine
+coordinates its period is, up to the common nonzero normalization,
 
-Notice that omega ITSELF is exact: omega=d(U dV). Every polynomial target
-multiple of omega is exact as well, by integration in a target coordinate.
-Thus it is essential to use source coefficients b in B_K outside the target
-subring; checking just the constant volume form cannot detect (5).
+    Res_(R,C),z_j beta_h = h(z_j)/J(r,q)(z_j),       (6)
 
-No particular b representing a nonzero class in (5) is supplied here. Its
-existence follows from the computed dimension. Constructing explicit regular
-source representatives and period/dual certificates is a small, meaningful
-Luna task. The source ring and every pole divisor of those representatives
-must be retained; a local rational expression is not automatically in B_K.
+where h is a linear combination of the h_i and the affine volume-unit factor
+is retained when charts change. Only nonvanishing and linear independence are
+used, so no numerical choice of root or chart is needed.
 
-A further warning: field trace can kill a nonzero source cohomology class.
-This packet does NOT say the three classes necessarily remain nonzero after
-trace to the target complement. If one wants to use the existing scalar
-trace-module obstruction, the trace map on these particular classes must be
-computed or proved. The full source de Rham condition is stronger information
-than a scalar trace test by itself.
+If all four residues vanish, h vanishes at all four points. But h has a double
+zero at p, so I_p(R,{h=0})>=2*2=4. Four further zeros contribute at least4.
+Since R is irreducible of degree3 and a nonzero h has degree2, they have no
+common component; Bezout allows total intersection only6. The inequality
+8<=6 is impossible. Hence h=0.
 
-## 4. General completion interface, not a new graph-only closer
+Thus the period map is injective on the three-dimensional space spanned by
+h_1,h_2,h_3. An exact regular two-form has zero integral over each closed
+torus by Stokes. Therefore the classes of beta_1,beta_2,beta_3 are linearly
+independent. By (1) they are a BASIS of H^2_dR(X_K).
 
-Let X=Z minus B_inf where Z is a smooth projective rational surface and B_inf
-is a connected SNC union of rational curves. If its component classes give
-an isomorphism H^2(Z;C)->H^2(B_inf;C), the same relative sequence and duality
-show
+This is a degree-uniform statement for every generic conic in the specified
+construction, including all coefficients satisfying the stated transversality.
+It does not require four explicit algebraic intersection coordinates. Those
+can be supplied by Luna for a rational control instance if useful.
 
-    dim H^2(X;C)=beta_1(dual multigraph of B_inf).     (6)
+## 4. Explicit source coefficients of the etale volume form
 
-Every transverse intersection supplies an edge. Retain multiple edges; a
-pair of curves meeting four times is not a two-vertex tree. Without the
-class-map hypothesis, its kernel contributes additional relative H2, and
-(6) must be replaced by the actual exact sequence. Positive genus of boundary
-components adds H1 terms and must not be suppressed.
+The construction uses the quadratic net
 
-For a genuine A2 source, any source-faithful SNC completion must yield the
-known vanishing source groups. In particular the complete boundary cannot
-have a cycle contributing through (6). This is classical boundary topology,
-already related to earlier repository tree controls. Its value is the exact
-source-cohomology consumer, not a claim that an arbitrary target cycle forces
-a source-boundary cycle.
+    Q_i=3X_i^2-X1*X2-X1*X3-X2*X3, i=1,2,3.
 
-The missing NEW theorem would connect SG04's REQUIRED finite TARGET
-identification cycle, with all covering and retained-divisor labels, to a
-nonzero class in the FULL source's relative sequence or in H_fill. Those
-are different graphs in different spaces. Equating them would assume the
-very gluing statement the programme still needs.
+The chosen q is a generic linear combination of this net. Choose q_1,q_2
+completing it to a basis, and put U=q_1/q, V=q_2/q. These are regular target
+coordinates on X_K. The homogeneous Jacobian formula gives
 
-## 5. If both pi1 and H2 vanish, infinity still matters
+    omega=dU wedge dV=lambda*r*Omega/q^3,
+    lambda in C*.                                    (7)
+
+Indeed the homogeneous Jacobian is a nonzero cubic whose divisor is the
+ramification cubic R; changes of basis in the quadratic net multiply it by
+a nonzero scalar. The constant Euler factor in the projective formula is
+absorbed in lambda. This is a separate algebraic identity for independent
+replay; its nonvanishing follows from the generically finite construction.
+
+Define homogeneous degree-zero rational functions
+
+    b_i=h_i*q^2/r^2.                                  (8)
+
+They are regular on X_K: away from E only the deleted R can cause a pole;
+along E their orders are at least 2+2-4=0. Then
+
+    b_i*omega=lambda*beta_i.                          (9)
+
+Thus (8) are explicit regular source coefficients whose weighted etale
+volume forms represent three independent nonzero classes. They are not
+polynomials in two globally supplied coordinates on X_K, since X_K is not
+the affine plane. They ARE honest global regular functions of its affine
+coordinate ring, with every denominator accounted for geometrically.
+
+For B_K=Gamma(X_K,O), etaleness supplies lifted commuting derivations D_U,D_V.
+The de Rham complex gives
+
+    H^2_dR(X_K)=B_K/(D_U B_K+D_V B_K)*omega,            (10)
+
+and the classes of b_i form a basis of this three-dimensional vector-space
+quotient. The denominator is a sum of LINEAR IMAGES, not an asserted ideal.
+For the polynomial plane source the same quotient is zero.
+
+The unweighted volume form omega is exact: omega=d(U dV). Every polynomial
+target multiple is exact by integration in a target coordinate. Therefore
+checking only omega, or only coefficients in the target subring, misses the
+actual obstruction (8)--(10).
+
+A further boundary remains: field trace can kill a nonzero source class.
+No claim is made that Tr(b_i) necessarily produces a nonzero class on the
+target complement. The actual trace map on these supplied functions is now
+a concrete next task, not an assumed injection. Full source exactness and
+scalar trace exactness are different tests.
+
+## 5. General full-boundary interface, not a new graph-only closer
+
+For X=Z minus B_inf with Z smooth projective rational and B_inf a connected
+SNC union of rational curves, if H^2(Z;C)->H^2(B_inf;C) is an isomorphism,
+the same pair sequence and duality give
+
+    dim H^2(X;C)=beta_1(dual MULTIGRAPH of B_inf).      (11)
+
+Keep every intersection edge. Without the class-map hypothesis its kernel
+also contributes; positive genera of components contribute H1 as well.
+Use the actual exact sequence instead of (11) when these hypotheses fail.
+
+An actual A2 source has vanishing H^2, so its full source boundary cannot
+contribute such a cycle. This is classical boundary topology, related to
+older tree controls, not a new universal theorem. The NEW missing implication
+is a source-faithful map from SG04's required finite TARGET identification
+cycle and the actual cover/retained labels to a nonzero class in this SOURCE
+sequence or in H_fill. Those two graphs are not the same object.
+
+## 6. If filling and H2 both vanish, infinity still matters
 
 Acyclicity alone is not a source-coordinate certificate. Ramanujam's classical
 contractible affine surface is a separate control against this inference;
-its nontrivial topology at infinity distinguishes it from A2. No etale map
-from the Ramanujam surface to A2 is asserted here. Its role differs from the
-actual degree-three Kulikov etale example.
+its topology at infinity is nontrivial. No etale map from that surface to A2
+is asserted here. Its role differs from the degree-three Kulikov example.
 
 For a supplied algebraic SNC completion, the boundary of a regular
-neighborhood of the FULL divisor is a three-manifold describing the end.
-A nontrivial fundamental-group quotient of that actual end excludes A2,
-whose end is S3. A graph-only candidate without the source-faithful completion,
-normal bundles, all intersections and the relevant end identification is not
-such a certificate. One must not count the finite nonproper divisor alone
-as the entire source boundary.
+neighborhood of its FULL divisor is a three-manifold describing the end.
+A certified nontrivial group quotient of that actual end excludes A2, whose
+end is S3. A graph without its source-faithful completion, normal bundles,
+all intersections and end identification is not such a certificate. The
+finite nonproper divisor alone is not the source boundary at infinity.
+This uses the multi-boundary replacement from SG03, not its impossible sole-E
+adapter. It supplies no universal nontrivial end group for Keller maps.
 
-This replaces the impossible one-boundary finite-target adapter of SG03 with
-checks on the genuine multi-boundary model. It does not claim a universal
-nontrivial end group for every hypothetical Keller map.
+## 7. Refined Luna tasks: no representative rediscovery
 
-## 6. Refined Luna tasks: use the strongest control that passes
+SC-1 IMPORT/REVIEW: verify the Kulikov source and generic conic with its four
+post-blowup intersections. Retain attribution of simple connectivity and the
+unramified map to the 1993 input; the older proof has not been re-audited here.
+SC-2 REVIEW: reconstruct (2)--(11), the compact-support duality, regularity
+along E, and the Bezout proof of independent periods. Confirm the affine-
+chart units and the homogeneous Jacobian factor in (7).
+SC-3 CAS: replay one exact generic q instance and the supplied b_i, using
+ideal/saturation certificates for the required transversality. Do not search
+anew for de Rham representatives: (5)/(8) supply them. Then compute the actual
+field traces of b_i and determine which classes survive; retain all target
+poles and original section provenance. Reuse existing trace machinery.
+SC-4 DISCOVER: force an analogous source H2 class from the actual global
+cycle/transport data after SG05 filling. Name the source correspondence;
+a target graph cycle alone is insufficient.
+SC-5 GEOMETRY: for a survivor passing units, H_fill and H2, retain full end
+topology or a genuine polynomial-coordinate identification as a further test.
+Finite tests passing do not assert source=A2.
 
-SC-1 IMPORT/REVIEW: verify the Kulikov source, the precise generic conic and
-all four post-blowup intersections. Keep the unramified/simple-connectivity
-input attributed to Kulikov via the inspected paper; do not silently
-upgrade this to an independent review of the 1993 proof.
-SC-2 REVIEW: reconstruct (2)--(6), compact-support versus ordinary cohomology,
-all boundary components and the class-map hypothesis.
-SC-3 CAS: for this ONE supplied surface, construct regular representatives
-of the three de Rham classes with exact non-exactness certificates. Check
-whether the scalar trace kills them; do not assume either answer. Reuse
-existing differential/trace tools rather than create another generic solver.
-SC-4 DISCOVER: try to force an analogous source H2 class from the actual
-cycle/transport data left after SG05 filling. A target graph cycle alone is
-insufficient; name the source correspondence and its rank.
-SC-5 GEOMETRY: if an actual candidate passes units, H_fill and H2, retain its
-full end topology or polynomial-coordinate identification as a further test.
-A finite test passing does not assert source=A2.
-
-This is a strong negative control and a concrete source-cohomology interface,
-not an unrestricted proof. Generic degree3 is already a very special class;
-exclude no general source merely because this classical example fails.
+This is a stronger negative control and explicit source-cohomology interface,
+not an unrestricted proof. Degree3 is a special calibration; no general
+source is excluded merely because this example fails.
 Primary source: https://arxiv.org/html/1210.5281 , construction and Theorem1.
-Classical topological tools are the pair exact sequence and four-dimensional
-Poincare duality; the application and all scope boundaries are given above.
+The explicit forms and independent-period proof are author deductions from
+that supplied geometry, with no claim of historical novelty or CAS execution.
