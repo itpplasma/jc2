@@ -54,18 +54,18 @@ seeds: `R27_Q3_SUBMERSION_COUPLED`, `R27_Q3_SMALLEST_POLAR_BUDGET`,
 
 ## Immediate tasks
 
-1. Fresh Luna review the source-native pencil: constant-field argument,
-   trace-dual cutoff, affine-in-P matrix, deleted-constant-column uniqueness,
-   and polynomial-coefficient descent. Keep this separate from replay 104/106
-   and preserve actual-rectangle/odd-scale applicability boundaries.
-2. Fresh Luna review the target ideal, denominator/minor-ratio witness and
-   equality with the cyclic native time annihilator. Track (A v=h e), gcd
-   normalization, dual certificates, positive/rational-only controls, and the
-   fixed-degree specialization failure loci.
-3. Continue the resonance compiler, separable theorem and (D(D-1)) cutoff
-   review with their original hypotheses. Control (b=1), (k=1), nonunit
-   nonzero lambda, mixed cancellation, the (\mu=0) continuation, and generic
-   fiber normalization; do not infer arbitrary-RNS closure from 105.
+1. Preserve Luna audit 109 as the scoped review of the source-native pencil,
+   target ideal and polynomial cutoff. Its constant-field injectivity repair is
+   accepted at the stated hypotheses; source transport, actual native
+   coefficients and target nonvanishing remain open.
+2. Continue the resonance compiler and separable theorem only on their stated
+   source charts. Control (b=1), (k=1), nonunit nonzero lambda, mixed
+   cancellation, the (\mu=0) continuation and generic-fiber normalization;
+   do not infer arbitrary-RNS closure from 105 or audit 109.
+3. Keep two discovery lanes on actual admissible sources: a source-uniform
+   dual certificate and normalized coefficient poles/local Smith torsion on
+   rationally compatible sources. Require a source-to-family map before using
+   a solved cyclic model and retain the 109 applicability boundaries.
 4. Keep two discovery lanes on actual admissible sources: source-uniform dual
    certificates for the full pencil, and normalized coefficient poles/local
    Smith torsion on rationally compatible sources. Require a source-to-family
