@@ -768,12 +768,14 @@ R27_Q3_SMALLEST_POLAR_BUDGET:
   date: '2026-09-19'
   expect: PASS R27 smallest-q3 polar budget
   files:
-    research/r24-common-prefix/13-q3-smallest-source-polar-budget.md: 3c9aa4d097721d2267951c71c039f89d7a53c80a0ec92e55c13da8c685f7d182
+    research/r24-common-prefix/13-q3-smallest-source-polar-budget.md: 1a969cc39a047430d1649a533f6774cde43f5b34105a2d813d23a9fd235240c4
     research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md: 457a9960daec57538fd73defe606d627d9efbb96cba81d727b300688448877f9
+    research/r24-common-prefix/audit-20260919-sonnet-polar-budget.md: 0761ab092ed80ad1c435e5efe1c58340634d7df1e8b770330a2bbd5d3c5de4c6
+    research/r24-common-prefix/audit_20260919_sonnet_polar_budget.py: b2d8295b86c3a7275500392c9537daa3ec93600ab903ae8208d91f993753b41b
     research/r24-common-prefix/check_q3_smallest_polar_budget.py: a0e42faf470b2be9e22cf012527bc5b6d86193f9139b6a69f5d0ecf90cdb36d0
   provenance: gate-run
   result: PASS
-  seconds: 0.37
+  seconds: 0.69
 R28_ALL_ORDER_NATIVE_VARIATIONAL_GAUGE:
   cap_seconds: 300
   command:
