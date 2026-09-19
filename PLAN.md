@@ -44,8 +44,10 @@ Its README separates the duplicate numeric prefixes and concurrent provenance.
    source must violate a source-global filling, transport, valuation, trace,
    cohomology or section-algebra law.
 2. **Positive-essential endpoint:** exclude the remaining primitive positive
-   jets, including g=n=1, using simultaneous polynomial membership and the
-   actual retained-prime ideal, not merely local cancellation or incidence.
+   jets, including g=n=1 and the genuine signed-face semigroup gaps surviving
+   Essential-jets/07, using simultaneous polynomial membership, all relevant
+   branches of one actual fibre and the actual retained-prime ideal; do not
+   rely on one-endpoint cancellation, moments or incidence alone.
 3. **Native endgame:** prove Keller-specific trace regularity/nonvanishing,
    equivalently close the remaining native implication without assuming it.
 4. **Source coverage:** every proposed adapter must handle special points,
@@ -74,6 +76,12 @@ Its README separates the duplicate numeric prefixes and concurrent provenance.
   arbitrary cancellation rows already covered on main.
 - After review, apply both local and global budgets to one source record and
   its actual retained ideal. Keep g=n=1 and nonmonic key-polynomial survivors.
+- Fresh Luna review should audit Essential-jets/07: branchwise exactness with
+  meromorphic Q, Newton-Puiseux coverage of every nonzero face root, the
+  critical-value lemma, common-power/semigroup restriction, and the coherent
+  all-K blind-endpoint control. If it passes, apply it to the ACTUAL signed
+  source faces and record exact semigroup gaps rather than deepening a single
+  endpoint that may be blind.
 
 ## Main discovery object
 
@@ -87,6 +95,9 @@ valuations of x,y,P,Q, primitive identities, discriminant and source H2.
 Evaluate the same object by source polynomiality and by boundary transport.
 Anonymous covers, target-only cycles and mixed control examples are not a
 source record. A synthetic provenance fixture is not the geometric record.
+When an exact polynomial primitive couples branches of an actual fibre, keep
+all normalized branches together: one selected endpoint may have zero moments
+while a companion branch on the same source carries the obstruction.
 
 ## Native lane
 
