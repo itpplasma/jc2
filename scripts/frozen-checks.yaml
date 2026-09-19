@@ -659,3 +659,17 @@ R29_Q3_UNIFORM_FOURFOLD_AUDIT:
   provenance: gate-run
   result: PASS
   seconds: 0.47
+R30_TORIC_PRIMARY_CRITICAL_DETERMINANT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 sparse toric primary/critical determinant theorem
+  files:
+    research/r30-general-polar-rules/09-toric-primary-critical-determinant.md: b56d3ba4aaafac5aa1b3dfd6e84dcbc036956e51a1c94260d6e02fdbc2492184
+    research/r30-general-polar-rules/10-toric-primary-critical-determinant-luna-review.md: df328eb5eedabb1931982de3c535bf7c001a7d42ad77886a7e5051890590c208
+    research/r30-general-polar-rules/check_toric_primary_critical_determinant.py: 5d8e22e2d86d7a89d7e1a467e689271b8951cee7a62f3de4e3227600007e1336
+  provenance: gate-run
+  result: PASS
+  seconds: 0.28

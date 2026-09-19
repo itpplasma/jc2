@@ -2895,8 +2895,8 @@ nodes:
   checker: research/r30-general-polar-rules/check_general_polar_rules.py
 
 - id: R30_TORIC_PRIMARY_CRITICAL_DETERMINANT
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/10-toric-primary-critical-determinant-luna-review.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY]
   statement: For positive integers a,b,k and r>=2, prove the selected primary resultant formula and affine critical-point count for the exact sparse seed H=y^k(x^a y^b-1), P_*=H^r+lambda*x, together with the displayed normalized primary and opposite charts.
@@ -2905,6 +2905,7 @@ nodes:
   files:
   - research/r30-general-polar-rules/09-toric-primary-critical-determinant.md
   - research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
+  - research/r30-general-polar-rules/10-toric-primary-critical-determinant-luna-review.md
   checker: research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
 
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
