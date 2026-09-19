@@ -2,9 +2,9 @@
 
 20 September 2026. The universal positive-essential-jet gap remains OPEN.
 Initial main was 0b9e4ce6. Concurrent notes 156, the monic-key contraction,
-review163, and the Y1/Y3--Y7 work were read and preserved. PLAN.md remains
-the only live task dashboard. The entries below distinguish independent
-reviews from newer author proofs.
+reviews163--164, the Y1/Y3--Y7 work and the g1 retained-curve countercontrol
+were read and preserved. PLAN.md remains the only live task dashboard.
+The entries below distinguish independent reviews from newer author proofs.
 
 ## Results and exact dependency order
 
@@ -12,44 +12,69 @@ reviews from newer author proofs.
 | --- | --- | --- |
 | 01-exact-jet-depth-and-polynomial-shadows.md | A nonexact depth-k solution has deg T >= (k-1)deg P+2. For P=x^r y^s-y, d_k=1+(r+s-1)(k+ceil(k/(s-1))-1), with coherent minimum-degree lifts and no exact mate. | Review163 PASS WITH SCOPE after the explicit invariant-ring repair. No endpoint-to-growth theorem follows. |
 | 02-polynomialization-kummer-and-boundary-points.md | Primitive root arithmetic; polynomial auxiliary plane over the actual normalizer reaching every finite point of E; disjoint missing A1 components and specified cyclic quotient points; g<e for g>1. | INDEPENDENT-PASS WITH SCOPE after review164 and the local-stabilizer wording repair. Conditional on the algebraic d=1 root chart and finite-normalizer embedding. |
+| algebraic-root-realization-of-the-generic-chart.md | Explicit z^m=1/x unit-root extension is unramified at the boundary DVR; w=(y-phi(z))/z^(m+e) is rational in that extension. Normalizer polynomialization and finite axis coverage follow. | AUTHOR-PROOF in bffde657. Supplies the exact generic-to-algebraic adapter left open in review164; requires its own independent review before removing that condition. |
 | 03-horizontal-degree-and-common-source-survivor.md | Generic horizontal n divides e and N, gcd(n,m)=1, support congruences, a central-curve power map, a polynomial control and multi-boundary torsor. | INDEPENDENT-PASS WITH SCOPE after review164 and target-field/central-curve wording repairs. The n=g=1 positive-tail class remains. |
+| central-curve-collisions-and-horizontal-specialization.md | Equal finite SOURCE points with distinct curve branches prohibit their identification on the target normalization. For each slice, the appropriate root-of-unity difference is zero or a Laurent monomial; the nonmonic m=2,e=4 example has only n_s=1 or 3. | AUTHOR-PROOF in 075df5f6. The central source curve is not silently identified with a retained prime. n_s=1 remains possible. |
 | 04-simultaneous-missing-sheet-budget.md | For actual missing weights M_i and analytic branch counts b_(i,p), sum_i b_(i,p)M_i<=N; boundary purity and Euler consistency. | INDEPENDENT-PASS WITH SCOPE after review164, conditional on note02's actual finite-flat/disjoint boundary classification. Cubic examples are calibration. |
 | 04-monic-key-contraction-and-positive-jet-survivor.md | Concurrent monic normal-monomial contraction, positive two-term jet exclusions, and a nonmonic survivor. | INDEPENDENT-PASS WITH SCOPE after review164. The universal monic-adapter and positive-jet closure remain open. |
 | 05-prior-art-and-degree-scope-audit.md | Orevkov's cubic exclusion, Makar-Limanov's reported N>=6 bound, and geometric-basis overlap with Peretz. | Read depths are explicit; this is not a reconstruction of every cited proof. |
+| 06-global-euler-missing-sheet-identity.md | Same-source exact identity N-1=sum e_j f_j+sum epsilon_q with nonnegative local corrections. | AUTHOR-PROOF. Preserve its boundary-classification dependencies and historical precursor in docs/normalization-boundary-budget.md; no independent review is inferred from the reviews of local budgets. |
+| maximal-cyclic-boundary-and-index-four-budget.md | For quotient order g=e-1>=2, the selected branch has pair (r,gr-1), local degree gr and correction g(r-1)-1. Coupling to the global budget gives N>=2e; any e=4 missing prime requires N>=8. | AUTHOR-PROOF in 40be1f25, reference repaired in fa332d7d. Local hypotheses are explicit; global consequences require the algebraic-root/boundary and Euler inputs. Other indices and arbitrary positive jets remain. |
+| 06-astra-g1-source-adapter.md | Concurrent nonmonic g=n=n0=1 polynomial control with normalized curve primitives, J=1 modulo the curve ideal and a finite escaping end; full transverse/global Jacobian fails. | AUTHOR-DERIVATION. Not a full Keller/source-normalizer record; whole-source quasi-finiteness and an actual nonproper multibranch identification are not claimed. |
+
+The duplicated prefixes 04 and 06 name DIFFERENT notes. Cite their full
+filenames rather than saying only "note04" or "note06".
 
 Concurrent SG note156's nonpositive-jet contraction and the earlier boundary
-normal form now have review163 at their stated scopes. The undefined
+normal form have review163 at their stated scopes. The undefined
 associated-graded paragraph of note156 was not promoted.
 
-Review 164 independently audits notes 02--04. The Kummer/polynomialization,
+Review164 independently audits notes02--04. The Kummer/polynomialization,
 horizontal-degree and missing-sheet statements are conditional on an actual
-algebraic `d=1` root chart and the finite-normalizer boundary classification.
+algebraic d=1 root chart and the finite-normalizer boundary classification.
 The monic-key contraction passes at its fixed-valuation hypotheses, including
-the two-term positive-jet corollary and the explicit nonmonic survivor replay.
-The review artifacts are the three files under
-`164-y2-polynomialization-review/`, `164-y2-horizontal-budget-review/`, and
-`164-monic-key-contraction-review/`. The note02 local-stabilizer and note03
-target-field/central-curve repairs are textual; no terminal JC2 implication
-is promoted.
+the two-term positive-jet corollary and explicit nonmonic survivor replay.
+The review artifacts are under `164-y2-polynomialization-review/`,
+`164-y2-horizontal-budget-review/` and `164-monic-key-contraction-review/`.
+The note02 local-stabilizer and note03 target-field/central-curve repairs
+remain intact. No terminal JC2 implication is promoted.
 
-The strongest new, still author-level geometric chain is
+## The new algebraic adapter and dependency boundary
 
-    actual polynomial source + reviewed generic root normal form
-       -> every finite-normalizer function polynomializes
-       -> auxiliary plane is open in a finite Galois normalization
-       -> all finite boundary points are covered
+The new author proof constructs the finite root field using the same
+source x, rather than trying to algebraize an arbitrary infinite formal
+coordinate change. Its key equalities are
+
+    z^m=1/x,
+    w=(y-phi(z))/z^(m+e),
+    L(z)=C(z,w).
+
+An unramified DVR extension identifies the chosen z-adic valuation with
+the normalized actual E-valuation. A polynomial in x,y substitutes to a
+finite Laurent polynomial in z,w. Nonnegative E-value therefore forces
+polynomiality in z, including for every actual normalizer element. A
+nonconstant polynomial on the auxiliary axis then makes that axis finite
+and surjective over E. This is intended to supply the premise left open
+by review164, not to relabel that review retroactively.
+
+If this adapter passes, the conditional geometric chain can be used for
+the original missing divisor:
+
+    actual polynomial source + reviewed generic normal form
+       -> algebraic d=1 root chart
+       -> auxiliary plane open in a finite Galois normalization
+       -> every finite boundary point covered
        -> disjoint missing affine lines / specified cyclic quotients
-       -> simultaneous missing-sheet budget at a multibranch value.
+       -> simultaneous and global missing-sheet budgets.
 
-The new arrows are now independently reviewed at their conditional scopes.
-A flaw in the still-open generic-normal-form-to-Kummer adapter would affect
-all descendants, not the independently reviewed degree theorem in01.
+Until its separate review, the adapter is AUTHOR-PROOF and that dependency
+must remain explicit. The global Euler proof and the new cyclic-budget
+applications also have their own review obligations.
 
 ## What became smaller
 
 The nonpositive contraction leaves at least one positive coefficient c_r.
-The new root/symmetry arguments further require, with M=m+e and
-J=support(phi),
+With M=m+e and J=support(phi), the root/symmetry arguments require
 
     gcd(m,e,J)=1,
     g=gcd(m,J),  g>1 => g<e,
@@ -61,28 +86,41 @@ The source functions must satisfy simultaneous membership in
     C[z,w] intersect C[z^-m,phi(z)+z^M w]
 
 and their Jacobian must be exactly -m z^(e-1). The actual retained ideals
-and all other boundary records must belong to this same source. The
-monic-key theorem excludes an additional explicit positive class. None of
-these deductions eliminates every positive primitive jet.
+and all other boundary records must belong to this same source. The monic
+key theorem excludes a class. The new source-collision theorem restricts
+exceptional horizontal degrees, and the cyclic-budget theorem restricts
+which ramification components fit into a given global field degree.
+None of these deductions eliminates every positive primitive jet.
+
+For the explicit nonmonic example m=2,e=4,phi=z^-3+z, the two new author
+consequences are n_s in {1,3} on every horizontal slice and N>=8 for any
+actual Keller realization. They are compatible with a remaining N>=8,
+g=n=1 class and are not a universal contradiction. The concurrent g1
+countercontrol shows why normalized curve primitives and first normal
+order do not replace the full transverse Jacobian equation.
 
 ## Next exact mathematical interface
 
 Pull the ACTUAL retained-prime symbolic ideal at q through the finite-cover
-chart of note02, and couple it to simultaneous polynomial membership and
-the constant-Jacobian identity. Prove an additional restriction on the
-remaining g=n=1 class or exhibit exact compatible source-level data.
-Do not replace the retained curve by the arbitrary central curve w=0.
-Do not seek a contradiction from cancellation order or zero residue alone.
+chart and couple it to simultaneous polynomial membership and the constant
+Jacobian identity. Preserve the full transverse equations away from the
+retained curve as well. Do not replace the retained prime by the arbitrary
+central curve w=0, and do not infer exclusion from cancellation order or
+zero residue alone.
+
+The source-collision note supplies a finite specialization test once a
+specific polynomial pair G is given. This is not an exhaustive algorithm
+at fixed N without further bounds on the unknown source data.
 
 ## Execution and canonical graph status
 
 The frontier author supplied written proofs and primary-source reads.
-No new CAS or repository-wide gate execution is claimed by the frontier
-author. Luna supplied the separately cited independent reviews; their receipts
-and repaired sources were preserved, not manufactured by the frontier author.
+No new CAS or repository-wide gate execution is claimed for the three
+latest notes. Luna supplied the separately cited independent reviews;
+their receipts and repaired sources were preserved.
 
-The canonical graph contains the depth and boundary nodes integrated under
-reviews 163--164; the newer root-cover, horizontal-degree, budget and monic
-nodes are integrated by the coordinator with their review files. The frontier
-`graph-additions.yaml` remains an author-level handoff and is not a gate
-receipt. No terminal JC2 node closes here.
+The canonical graph retains the nodes integrated under reviews163--164
+and their explicit boundaries. The three latest proofs remain author
+material pending separate reviews. `graph-additions.yaml` is an older
+candidate handoff, not a gate receipt or an authority to overwrite the
+canonical graph. No terminal JC2 node closes here.
