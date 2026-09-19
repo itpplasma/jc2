@@ -1411,6 +1411,18 @@ R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL:
     research/r30-general-polar-rules/99-q3-terminal-endpoint-native-control-luna-review.md: 956056b9771e6439b6557bf66b1a7366a5dc66259cc468f8407966f8b6564191
   provenance: gate-run
   result: PASS
+R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_extreme_degree_shear_descent.py
+  cwd: .
+  expect: 'scope: exact degree/shear algebra; controls are not Keller pairs and no passport bridge'
+  files:
+    research/r30-general-polar-rules/100-q3-extreme-degree-shear-descent.md: 8754314b08e46f34b3cdd9c84c0f3a7648752eac7b6b762fc2132c4e2b39d0c3
+    research/r30-general-polar-rules/check_q3_extreme_degree_shear_descent.py: 0b2ce539f459423549f004f1446db4490fe11353642ed466ac8df61e7e114c76
+    research/r30-general-polar-rules/101-q3-extreme-degree-shear-descent-luna-review.md: e34bf2de9a9b4b549aa1825f2e5e7cd8b151072a13989af00f6bf1a26c940d76
+  provenance: gate-run
+  result: PASS
 R30_Q3_C0_DOUBLE_P7_FILTER:
   cap_seconds: 300
   command:

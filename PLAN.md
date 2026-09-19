@@ -3,7 +3,7 @@
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.**
 PLAN.md is the sole live strategy; AGENTS.md governs execution and routing.
 The discovery checkpoint preserves the source/endpoint audits through 6393f616,
-the terminal/separable/quadratic work through 1c58b085, and the source-native
+the resonance/separable/quadratic work through 1c58b085, and the source-native
 pencil contribution bfd2fe78. These are provenance anchors, not moving-head
 claims. New author results require fresh Luna review; no old graph status or
 frozen review is promoted by this plan.
@@ -19,11 +19,11 @@ frozen review is promoted by this plan.
 | P_(n,b) smooth family | Existing author theorem classifies rational times and excludes polynomial descent. Preserve its actual review status; it is not all RNS. |
 | U1/U2 68/69 | Reviewed geometric interfaces, not a new universal obstruction. Do not repeat their arithmetic. |
 | q3 source/endpoint audits 93,95,97,99 | Preserve actual-scale and conditional nodal-endpoint consequences. The endpoint coefficient is not automatically the packet residual; same-jet controls remain non-Keller. Advertised boxes and endpoint jets do not construct the full source bridge. |
-| New terminal compiler | AUTHOR proof of the principal cokernel, recursive formal obstructions and a first post-resonance native coefficient condition. Finite tests are not an all-source proof. |
+| New resonance compiler | AUTHOR proof of the principal cokernel, recursive formal obstructions and a first post-resonance native coefficient condition. Finite tests are not an all-source proof. |
 | New separable classification | AUTHOR proof of complete formal solvability for B=v^r+phi(t), RHS depending only on t. Mixed native terms require the full compiler. |
 | New global pole cutoff | AUTHOR bound deg(E)<=D(D-1) for smooth geometrically integral degree-D generic fibers, D>=2. This bounds search dimension, not obstruction nonvanishing. |
 | New quadratic generic solver | Implemented rational-time decision for actual quadratic-in-x QQ sources, with proved bounds and exact certificates. This backend does not implement arbitrary-rank or polynomial descent. |
-| New actual-rectangle reduction | AUTHOR all-positive-weight proof derives the entire actual Q rectangle and corner from an attained P rectangle; P-fixed target cancellation reduces r=2 to odd scale. Does not derive the P passport, prefix or residual hypotheses. |
+| Reviewed actual-rectangle reduction 100/101 | Under an attained P rectangle, both extreme rows derive the entire actual Q rectangle and corner; P-fixed target cancellation reduces r=2 to odd scale. Does not derive the P passport, prefix or residual hypotheses. |
 | New source-native mate pencil | AUTHOR source/trace-dual proof gives B=2D^2-D and a complete fixed-source affine pencil over C[P]. Implemented for QQ inputs, with rational and polynomial outcomes. Fresh review pending; no universal source-family nonvanishing is proved. |
 
 The q3 weight sum 5 is a laboratory. A P-only weight sum >=16 is not a
@@ -54,29 +54,17 @@ Use `python3 scripts/live_dependency_set.py --gaps`; preserve these query seeds:
 `R30_Q3_REPEATED_PROFILE_CLOSURE`, `R30_SMOOTH_FAMILY_GLOBAL_MATE_OBSTRUCTION`,
 `R30_Q3_COLLISION_LOWER_ROW_SCALE_OBSTRUCTION`, `R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT`,
 `R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL`,
+`R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT`,
 `R27_TRACE_RESIDUE_BRIDGE`, `R30_HERMITE_ABSORPTION_GAP`.
 Register distinct new scoped nodes after the normal evidence audit; do not
 silently drop old live dependencies or label author files independent-pass.
 
-## Read the right packet
+## Discovery packet
 
-Under research/r30-general-polar-rules/, the new discovery packet is:
-- resonant-terminal-compiler-20260919.md;
-- resonant-separable-and-global-cutoff-20260919.md;
-- quadratic-generic-exactness-solver-20260919.md;
-- native-mate-pencil-and-source-bridge-20260919.md;
-- all-blocker-continuation-20260919.md.
-
-The last file gives precise source-coverage, collision, dual-certificate,
-resonant-torsion and inverse-assembly assignments. It is supporting mathematics,
-not a second live queue. Its companion native_mate_pencil.py is runnable.
-
-Keep the existing primitive-primary, polar-budget-mate-mechanisms,
-terminal-mate-resonance, capacity-saturation-family, smooth-family-global-mate-
-obstruction, global-mate-decision-and-source-face, and source-shadow-logic-scope
-notes as named dependencies. Use exact filenames from the tree. Completed
-reviews and corrected source spellings are not new tasks. These records are
-mathematics and provenance, not competing live plans.
+The resonance, separable, quadratic, native-pencil and open-dependency records under
+`research/r30-general-polar-rules/` support the active tasks below. They are
+mathematical evidence, not another queue; graph statuses and fresh reviews
+remain authoritative.
 
 ## Immediate tasks and allocation
 
@@ -85,7 +73,7 @@ mathematics and provenance, not competing live plans.
    after deleting the constant column, and polynomial-coefficient descent.
    Build an independent reference constructor; the author's tests are not
    an independent proof. Review the actual-rectangle/odd-scale lemma separately.
-2. Fresh Luna review the terminal compiler: module rather than ideal, exact
+2. Fresh Luna review the resonance compiler: module rather than ideal, exact
    normal-form/primitive certificates, invariant gauge, recursive completeness,
    and the ORIGINAL-source first moment mu=0. Check nonunit lambda and k=1.
 3. Fresh review the separable theorem and D(D-1) global cutoff. In the separable
@@ -99,9 +87,9 @@ mathematics and provenance, not competing live plans.
    dual certificates for the full pencil, and normalized coefficient poles /
    local Smith torsion on rationally compatible sources. Use the actual native
    coefficients, not a growing guessed Q-degree cap. The detailed finite dual
-   recurrence, minor bounds and torsion tests are in the blocker handoff.
+   recurrence, minor bounds and torsion tests are in the open-dependency handoff.
 6. Retain source audit 97 and endpoint control 99. For q3 collisions, the new
-   rectangle lemma removes the even-scale terminal ambiguity only after its
+   rectangle lemma removes the even-scale final-chart ambiguity only after its
    attained-P-rectangle hypotheses; it does not exclude [6]/[4,2]. Use a named
    unrestricted consumer before further casework.
 
@@ -126,7 +114,7 @@ without assuming degree-gcd minimality. Rebuild rows at that scale, and do not
 assert that every RNS passport condition survives an intermediate target move.
 For [6]/[4,2] the collision obstruction itself still requires proof.
 
-The global route starts directly from original P, bypassing a special terminal
+The global route starts directly from original P, bypassing a special final
 chart. The geometric backend constructs curve/pole data. The new native-pencil
 backend instead uses an explicit invertible shear and fixed monomial space;
 its author proof removes normalization as an implementation prerequisite for
@@ -151,7 +139,7 @@ For the complete canonical family and b>=2, the first new necessary condition is
 It excludes a genuine coefficient slice even in leading resonance. The example
 (2,9,10,2), Delta=c*x^2*y^4 gives the exact class
 42560*c*z^3/134937. This is not a submersion theorem or all-RNS exclusion.
-Attack mu=0 with subsequent actual rows; do not infer all higher coefficients
+Analyze mu=0 with subsequent actual rows; do not infer all higher coefficients
 vanish from the first one or merely increase another truncated mate ansatz.
 
 For separable B=v^r+phi(t), J(B,q)=t^h is formally solvable exactly when
@@ -229,35 +217,14 @@ reconstructed as a polynomial Keller pair and assessed using actual coordinate
 or noninvertibility evidence, not discarded by a label. The locus mu=0,
 mixed cancellations and globally compatible data remain. One decisive uniform
 theorem could close this route; existence of the finite algorithm does not.
-The four-identity inverse consumer is specified in the blocker handoff, but
+The four-identity inverse consumer is specified in the open-dependency handoff, but
 final original-input coverage is not marked proved.
 
-## Verification, integration and formal handoff
+## Verification and handoff
 
-New standalone commands under research/r30-general-polar-rules/:
-  python3 check_resonant_obstruction_compiler.py
-  python3 check_resonant_global_boundary.py
-  python3 quadratic_generic_mate_solver.py
-  python3 check_native_mate_pencil.py
-Run from that directory or use repository-relative script paths. The second
-imports the first; the last imports native_mate_pencil.py. Preserve transitive
-hashes. Receipts record real assistant-container runs and exact file hashes.
-The native-pencil controls passed polynomial, rational-only and nonexact smooth
-sources, weighted/trace identities, and all-degree-family regressions. Python
-compilation also passed. NO independent Luna review or full repository gate
-was run by that intervention; the connector checkout was partial and network
-cloning failed. Do not freeze these as independently certified.
-
-Normal integration requires focused tests, scripts/gate.py, current-source
-reconciliation and honest coverage limits. Preserve concurrent work; no resets
-or force pushes. After review, update graph/ledgers at the exact theorem scope.
-No open-source geometry or final nonvanishing may enter Lean as an axiom.
-Give ../jc2-formal the explicit principal quotient/certificate identities,
-source moment implication, and exact finite solver certificates. The new
-trace-dual/source-field adapters require their actual proofs, not a numeric
-structure assuming their conclusions. The final uniform theorem remains open.
-
-Retain R27/R28 alternate routes. Escalate repeated materially different failures
-or an actual architectural obstruction to Astra, then return new claims to
-fresh Luna review. Do not use Astra as certification or report probabilities
-from commit counts. Continue on mathematical dependencies, not diary churn.
+Run focused checkers and `python3 scripts/gate.py --freeze` before substantive
+pushes, restore generated proof-map output, and record exact hashes. Preserve
+concurrent work and honest evidence boundaries; update the graph and ledger only
+at mathematical checkpoints. Keep R27/R28 alternate routes. Escalate repeated
+materially different Luna failures or an architectural obstruction to Astra;
+return every new claim to fresh Luna review. The uniform theorem remains open.

@@ -1702,3 +1702,19 @@ This is an exact-computation-scoped conditional endpoint result. It does not
 identify the chart or `b` with a literal q=3 passport residual, derive the
 advertised Q scale or removable prefix, or close the full native Keller rows.
 The source-to-packet bridge remains open.
+
+## R30 q=3 extreme-degree shear descent — 19 September 2026
+
+Notes 100 and 101 independently verify a new all-degree reduction under an
+attained `[0,4]x[0,6]` P corner. With `n=deg_x Q`, `e=deg_y Q`, the two
+extreme Jacobian rows give `deg_y([x^n]Q)=3n/2<=e` and
+`deg_x([y^e]Q)=2e/3<=n`; hence `n=2s`, `e=3s` and the Q corner is nonzero.
+For even `s`, the target shear `Q-beta P^(s/2)` preserves the Jacobian and
+the generated polynomial algebra while lowering degree, so a representative
+of odd actual scale remains. Under global degree-sum minimality the `s=1`
+edge is removed by the reverse shear in `P`.
+
+This is an independently reviewed conditional algebra lemma. It does not
+derive the attained P face from a q=3 passport, identify `s` with an
+advertised scale, prove the residual/prefix hypotheses, or close q=3/JC2.
+Any downstream Q-row calculation must be restarted after the target shear.
