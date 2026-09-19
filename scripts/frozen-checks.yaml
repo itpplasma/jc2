@@ -687,6 +687,20 @@ R30_CONTACT_STAIRCASE_HERMITE:
   provenance: gate-run
   result: PASS
   seconds: 1.19
+R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] position-honest contact-budget filter
+  files:
+    research/r30-general-polar-rules/22-q3-two-two-one-one-contact-budget.md: 7b37b31b1ac89ccacfb26b6efe54fd154e60f4128be0de8bc4cadb0cce523066
+    research/r30-general-polar-rules/23-q3-two-two-one-one-contact-budget-luna-review.md: 3e251caaa623447fd636ce53221ce6c2f480e19f551647a12ed052b3beef29d5
+    research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py: 5c49cb851fa9ad701a368ca0afcab1f3af2df698d58b0b3a65fc12d1faecd79b
+  provenance: gate-run
+  result: PASS
+  seconds: 0.87
 R30_Q3_TWO_TWO_TWO_G5_STRATA:
   cap_seconds: 300
   command:

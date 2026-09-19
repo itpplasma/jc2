@@ -3034,6 +3034,20 @@ nodes:
   - research/r30-general-polar-rules/check_q3_two-two-two_two_zero_midpoint.py
   checker: research/r30-general-polar-rules/check_q3_two-two-two_two_zero_midpoint.py
 
+- id: R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/23-q3-two-two-one-one-contact-budget-luna-review.md
+  lane: R27-A
+  depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R30_Q3_TWO_TWO_TWO_ONE_ZERO_GENUS_DELTA]
+  statement: Filter the literal q=3 [2,2,1,1] opposite-face profile by position-honest local contacts and the compactified fiber genus/delta budget.
+  result: "The two simple A0 roots have no origin-side polar branch. For the two double roots, the exact contact alternatives are 1,2,3,5,or >=6. The exhaustive quadratic B0 zero split excludes B0=0, no double-root zero, and exactly one double-root zero (the latter forces contact 23 and delta at least 11 against capacity 10). If both double roots are B0 zeros, the shared-fiber bridge forces both contacts >=6 and hence both g5 equations; that two-double-zero later-contact system remains open."
+  boundary: "Conditional on pairwise root separation, the literal packet-13 reconstruction, affine submersion, lambda!=0, and fixed 24-unit budget. This is a contact-budget filter only; it does not close the two-double-zero later contacts, other partitions/passports, or unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/22-q3-two-two-one-one-contact-budget.md
+  - research/r30-general-polar-rules/23-q3-two-two-one-one-contact-budget-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py
+
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md
