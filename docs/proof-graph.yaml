@@ -3157,15 +3157,33 @@ nodes:
   - research/r29-local-repeated-root-polar/35-triple-two-one-simple-zero-h5-g11-luna-review.md
 
 - id: R29_Q3_TRIPLE_TWO_ONE_GENUS_DELTA_CANDIDATE
-  status: AUTHOR-PROOF
-  review: pending
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md
   lane: R27-A
   depends_on: [R29_Q3_TRIPLE_TWO_ONE_PARTIAL, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Candidate genus/delta exclusion of the two remaining simple-zero [3,2,1] allocations in the fixed normalized packet-13 q=3, ell=0, r=2 cell.
-  result: "For a critical-point-free source, choose the fiber through the double-root critical graph and subtract its s^4 critical-value coefficient K. The compactified fiber has bidegree (4,6), arithmetic genus 15, and a unique point over u=infinity with delta 6 and two branches for K!=0 or one branch for K=0. Submersion excludes horizontal components, so every remaining component meets that corner and there are at most two components; hence all other delta is at most 10. The local Euler/Morse identity gives delta_c=floor(I_c/2). The complementary allocation has I_a=2 and requires I_c>=22, while the shared allocation has I_a=3, I_c>=21, and an ordinary node delta_a=1. Both demand at least 11 other delta, a contradiction. The exact checker validates the literal bidegree, corner, derivative, node, and local normal-form identities; global normalization and contact-to-delta bridges remain pending independent review."
-  boundary: AUTHOR-PROOF candidate only. It is restricted to the fixed packet-13 q=3, ell=0, r=2 [3,2,1] simple-zero allocations and does not yet close [3,2,1], other partitions, passports, source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  result: "For a critical-point-free source, choose the fiber through the double-root critical graph and subtract its s^4 critical-value coefficient K. The compactified fiber has bidegree (4,6), arithmetic genus 15, and a unique point over u=infinity with delta 6 and two branches for K!=0 or one branch for K=0. Submersion excludes horizontal components, so every remaining component meets that corner and there are at most two components; hence all other delta is at most 10. The local Euler/Morse identity gives delta_c=floor(I_c/2). The complementary allocation has I_a=2 and requires I_c>=22, while the shared allocation has I_a=3, I_c>=21, and an ordinary node delta_a=1. Both demand at least 11 other delta, a contradiction. Independent Luna review confirms the compactification, component count, corner delta, contact-to-delta identity, node, and budget accounting at this fixed scope."
+  boundary: This is an independently reviewed exact-computation-scoped exclusion of the two simple-zero [3,2,1] allocations in the fixed packet-13 q=3, ell=0, r=2 cell. It does not by itself close the other [3,2,1] allocations, other partitions, passports, source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
   files:
   - research/r29-local-repeated-root-polar/36-triple-two-one-genus-delta-candidate.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_genus_delta_candidate.py
+  - research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md
+
+- id: R29_Q3_TRIPLE_TWO_ONE_CLOSURE
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_TWO_ONE_PARTIAL, R29_Q3_TRIPLE_TWO_ONE_EXCEPTIONAL_DOUBLE_ZERO, R29_Q3_TRIPLE_TWO_ONE_GENUS_DELTA_CANDIDATE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Exclude the fixed normalized packet-13 q=3, ell=0, r=2 opposite-face partition [3,2,1] by combining the reviewed partial accounting, exceptional double-zero closure, and genus/delta exclusion of both simple-zero allocations.
+  result: "The reviewed partial reduction closes B=0, allocations (0,0),(1,0),(2,0), and the double-zero allocation (0,2). The genus/delta argument excludes both remaining simple-zero allocations (0,1) and (1,1), so the complete fixed normalized [3,2,1] partition is excluded at the stated exact scope."
+  boundary: This closes only the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] partition. It does not close other passports or source cells, r>2, ell=1, the immersed endpoint, the post-q=3 general theorem, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/19-triple-two-one-double-root-partial.md
+  - research/r29-local-repeated-root-polar/20-triple-two-one-double-partial-luna-review.md
+  - research/r29-local-repeated-root-polar/21-triple-two-one-double-exceptional-staircase.md
+  - research/r29-local-repeated-root-polar/22-triple-two-one-double-exceptional-luna-review.md
+  - research/r29-local-repeated-root-polar/36-triple-two-one-genus-delta-candidate.md
+  - research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_genus_delta_candidate.py
 
 candidate_bypass_edges:

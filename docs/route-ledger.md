@@ -1047,7 +1047,7 @@ necessary filter only; no saturation, local cap, or closure is claimed. The
 independent Luna review confirms the literal replay, legal factors, shared
 specialization, and stated nonclosure; later contacts remain open.
 
-**R29 `[3,2,1]` simple-zero genus/delta candidate — author candidate, 19 September 2026.**
+**R29 `[3,2,1]` simple-zero genus/delta exclusion — independently reviewed, 19 September 2026.**
 Astra proposed replacing further contact expansion by a global fiber argument.
 For the critical value `K=[s^4]Psi(s,c+t(s))`, the compactified fiber
 `C_K: Psi(s,u)-K*s^4=0` has bidegree `(4,6)` and arithmetic genus `15`. The
@@ -1061,9 +1061,12 @@ identity gives `delta_c=floor(I_c/2)`. The complementary allocation has
 `I_c>=21`, and has an ordinary node at `a`. Both demand at least `11` delta
 away from the corner. The exact checker validates the literal bidegree,
 corner expansion, branch counts, position-honest derivatives, node, and
-normal-form identities, but not the global normalization/component argument.
-This is an AUTHOR-PROOF candidate pending independent Luna review; no
-`[3,2,1]` closure is promoted.
+normal-form identities. The independent Luna review confirms the global
+normalization/component argument, contact-to-delta conversion, and budget
+contradiction at this fixed scope. Thus both simple-zero allocations are
+excluded; together with the reviewed partial accounting and exceptional
+double-zero closure, the fixed normalized `[3,2,1]` partition is closed.
+No unrestricted q=3 or JC2 conclusion is promoted.
 
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are
