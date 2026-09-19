@@ -1508,6 +1508,20 @@ nodes:
   - research/r30-general-polar-rules/66-retained-native-primary-generalization-luna-review.md
   checker: research/r30-general-polar-rules/check_retained_native_primary_generalization.py
 
+- id: R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/71-primitive-retained-prefix-luna-review.md
+  lane: R27-A
+  depends_on: [R30_RETAINED_NATIVE_PRIMARY_NONPRIMITIVE_FALSIFIER, R30_TORIC_PRIMARY_CRITICAL_DETERMINANT]
+  statement: Test the primitive canonical low-jet retained-prefix repair of the primary-order formula after separating nonprimitive base-cover effects.
+  result: "Five exact gcd(a,b)=1 full-kernel controls give primary orders 27, 71, 135, 64, and 115, matching M*(D-k-1)-b. The nonprimitive (2,2,2,2) order-32 witness converts to t-order 64 and primitive-base order 32; the translated q=3 prefix has order 27 but leaks t^-2-2*w*t^-1 on the canonical slice."
+  boundary: "These are exact controls only. The primitive all-parameter theorem, translated-prefix extension, source/Keller bridge, and global polar-budget interpretation remain OPEN."
+  files:
+  - research/r30-general-polar-rules/70-primitive-retained-prefix-candidate.md
+  - research/r30-general-polar-rules/check_primitive_retained_prefix.py
+  - research/r30-general-polar-rules/71-primitive-retained-prefix-luna-review.md
+  checker: research/r30-general-polar-rules/check_primitive_retained_prefix.py
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A
@@ -3941,6 +3955,20 @@ nodes:
   - research/r30-general-polar-rules/check_u1_u2_coupled_geometry.py
   - research/r30-general-polar-rules/69-u1-u2-coupled-geometry-luna-review.md
   checker: research/r30-general-polar-rules/check_u1_u2_coupled_geometry.py
+
+- id: R30_Q3_SOURCE_MATE_ADAPTER_BLOCKER
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/72-q3-source-mate-adapter-blocker-luna-review.md
+  lane: R27-A
+  depends_on: [R27_Q3_SOURCE_BRIDGE_OBSTRUCTION_CONTROL, R30_Q3_PREFIX_RETAINING_FAMILY_CONTROL]
+  statement: Locate the first unsupported q=3 source-to-retained-prefix/mate implication with exact support and Jacobian controls.
+  result: "A P-only retained-prefix control has an exact proper zero-dimensional critical ideal, so it cannot have a Keller mate. An actual native-shaped polynomial pair and a support-legal x^7 correction have explicit nonzero Jacobian defects; the correction delays the displayed terminal mismatch from T^6 to T^10."
+  boundary: "This is a reviewed bounded blocker, not a source-faithful falsifier. The literal Keller source adapter, passport coverage, constant-prefix assertion, and JC2 remain OPEN."
+  files:
+  - research/r30-general-polar-rules/71-q3-source-mate-adapter-blocker.md
+  - research/r30-general-polar-rules/check_q3_source_mate_adapter_blocker.py
+  - research/r30-general-polar-rules/72-q3-source-mate-adapter-blocker-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_source_mate_adapter_blocker.py
 
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN

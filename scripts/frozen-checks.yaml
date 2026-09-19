@@ -1257,6 +1257,20 @@ R30_PRIMARY_INFINITY_FORMULA:
   provenance: gate-run
   result: PASS
   seconds: 1.16
+R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_primitive_retained_prefix.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS bounded primitive retained-prefix candidate
+  files:
+    research/r30-general-polar-rules/70-primitive-retained-prefix-candidate.md: 134a88922e4392092ed3cf1536f6d781b37453afa19889c11d9545fa6d6fe446
+    research/r30-general-polar-rules/71-primitive-retained-prefix-luna-review.md: 83d816ea7e729c5ce9a15510f0278aecbb0ffebcebca9fcb15087f704641a8a6
+    research/r30-general-polar-rules/check_primitive_retained_prefix.py: 44cf261d72a412b928b229c44ee367b0e3931f77d3be15a5286c17b63f9be583
+  provenance: gate-run
+  result: PASS
+  seconds: 3.97
 R30_Q3_C0_DOUBLE_P7_FILTER:
   cap_seconds: 300
   command:
@@ -1365,6 +1379,20 @@ R30_Q3_SIMPLE_AT_DOUBLE_R10:
   provenance: gate-run
   result: PASS
   seconds: 54.27
+R30_Q3_SOURCE_MATE_ADAPTER_BLOCKER:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_source_mate_adapter_blocker.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS bounded q=3 source/mate adapter controls
+  files:
+    research/r30-general-polar-rules/71-q3-source-mate-adapter-blocker.md: 744971810fac3e6754f6165d9354b0248021f0ec947e58d460760d25140da55c
+    research/r30-general-polar-rules/72-q3-source-mate-adapter-blocker-luna-review.md: 1f37fe498ec5f1400f0158b5c02930849d085fcea6fbcffbbc2252a7694f60b1
+    research/r30-general-polar-rules/check_q3_source_mate_adapter_blocker.py: cf44c86479b26860b7eb26125ff28a354f023ef1e526c8169af82bebf874afcd
+  provenance: gate-run
+  result: PASS
+  seconds: 15.69
 R30_Q3_SPLIT_SIMPLE_CLOSURE:
   cap_seconds: 300
   command:

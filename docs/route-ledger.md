@@ -1449,3 +1449,28 @@ boundary-data adapter: reducedness, every boundary chart and branch, actual
 `Q` expansions, and generic/special-fiber degree comparison. No global JC2
 restriction follows, and this lane does not replace the native polar/delta
 programme.
+
+## R30 primitive retained-prefix candidate — 19 September 2026
+
+Notes 70 and 71 independently replay five primitive canonical full-kernel
+controls for the retained-prefix primary-order candidate
+`I_primary=M*(D-k-1)-b`: the orders are `27, 71, 135, 64, 115` for
+`(a,b,k,r)=(2,1,2,2),(2,1,2,3),(2,1,2,4),(3,2,2,2),(2,9,10,2)`.
+The exact nonprimitive `(2,2,2,2)` witness remains order `32` rather than
+`34`; base-cover conversion accounts for its `t`-order `64` and primitive-base
+order `32`. A translated q=3 prefix has order `27` but leaks negative powers
+on the canonical slice. This is an independently reviewed control bundle, not
+the primitive all-parameter theorem, translated-prefix extension, source/Keller
+bridge, or global polar-budget result.
+
+## R30 q=3 source/mate adapter blocker — 19 September 2026
+
+Notes 71 and 72 independently replay exact bounded controls for the remaining
+q=3 laboratory bridge. A P-only retained-prefix control has a proper
+zero-dimensional critical ideal and therefore no Keller mate. A native-shaped
+polynomial pair, including a support-legal `x^7` correction, has an explicit
+nonzero Jacobian defect; the correction only postpones the displayed terminal
+mismatch from `T^6` to `T^10`. These controls rule out replacing the literal
+source/Keller adapter by support, formal recentering, or a finite terminal
+shadow. They do not refute a legal source bridge; passport coverage,
+constant-prefix transport, and unrestricted JC2 remain OPEN.

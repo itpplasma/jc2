@@ -85,26 +85,24 @@ formula immediately on at least one admissible u+v>=16 configuration and keep
 the source-to-normal-form and Keller hypotheses separate from the exact
 calculation.
 
-The first generalization wave has now produced three scoped controls and one
-negative result. Note 63/its independent review confirms the order-115
-retained-prefix primary calculation at the admissible-weight P-only control;
-note 62/its independent review identifies the q=3 `[2,2,2]` native residual
-`g_3=lambda` after the earlier contact quotient; and the retained-native
-counterexample note/its independent review (note 66) refute the unqualified
-all-positive-parameter native formula at the exact
-nonprimitive `(a,b,k,r)=(2,2,2,2)` witness (order 32 rather than 34). The
-primitive all-parameter formula, translated-prefix extension, native source
-bridge, and Keller applicability remain OPEN. Do not promote the nonprimitive
-counterexample into a primitive theorem; use it to narrow the target and to retain
-the ramification-index failure mode in the next Luna waves.
+The first generalization wave has produced three scoped controls, one negative
+result, and a primitive retained-prefix candidate. Notes 63/64 and 62/64 give
+the order-115 admissible-weight control and the q=3 `[2,2,2]` residual
+`g_3=lambda`; notes 64/66 refute the unqualified native formula at the exact
+nonprimitive `(2,2,2,2)` witness (order 32 rather than 34). Notes 70/71 retain
+the primitive formula as five exact controls (27, 71, 135, 64, 115), while
+separating base-cover and translated-prefix pole terms. The primitive theorem,
+translated extension, native source bridge, and Keller applicability remain
+OPEN; keep the nonprimitive ramification failure explicit.
 
-The U1/U2 lane (notes 68/69) is now independently passed as a reusable
-interface: `2 delta = J-m+b`, complete branch-labelled valuation accounting,
-the ramified `delta=3` control, and the `R_aff` correction in the conditional
-Riemann-Hurwitz identity. It yields no new native obstruction. Keep the actual
-source-to-chart and mate-boundary-data adapter, reducedness, boundary charts,
-`Q` expansions, and generic/special-fiber degree comparison as the first open
-dependency; do not promote these identities into a global JC2 restriction.
+The U1/U2 lane (notes 68/69) is independently passed as a reusable interface:
+`2 delta = J-m+b`, branch-labelled valuation accounting, ramified `delta=3`,
+and the `R_aff` correction. Note 71/72 now supplies exact q=3 source/mate
+adapter controls marking an open dependency: support or finite reduced shadows do not imply a
+Keller source. The actual source-to-chart and mate-boundary-data adapter,
+reducedness, boundary charts, `Q` expansions, and generic/special-fiber degree
+comparison remain the first open dependency; do not promote these identities or
+controls into a global JC2 restriction.
 
 1. **U1 / P2:** derive `2 delta = J-m+b` from the prescribed-polar identity
    and the Milnor formula, then connect J to the complete branch-labelled
