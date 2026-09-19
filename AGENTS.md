@@ -66,6 +66,32 @@ truncated shadows. Do not apply Keller-only identities to non-Keller controls.
 Literature import requires exact hypotheses and a source-to-instance bridge.
 An aggregate classical identity is not automatically a new native restriction.
 
+## Small-blocker contracts and shared discovery
+Before assigning a task, read the actual current head and any existing owner,
+artifact and review for that obligation. Integrate or refine a running task;
+do not launch another worker merely because an old chat called it open.
+Each small task names its quantified input, exact conclusion, parent hypothesis
+it discharges, mandatory control, output file and first unsupported implication.
+Separate source representation, new restriction, local exclusion, exceptional
+coverage and terminal consumer. Task readiness is not proof status; a parent
+stays OPEN when one of these children lacks a proof.
+
+Under the current owner request, Luna owns ALL CAS implementation, execution,
+exact replay and gate runs. Frontier supplies candidate mathematics and source
+adapters; it does not fabricate computation receipts or review itself. Before
+raising a degree cap, check for an all-degree source theorem that already
+excludes the fixed input. Preserve successful bounded controls as provenance.
+
+Cache one shared history/failure audit and primary-literature dossier rather
+than have every worker reread the whole repository. Follow a historical failed
+route back to its exact falsifier before reopening it. A failure of one
+formulation does not ban an entire area of mathematics: reopening needs a
+new theorem, an actual source adapter and a named consumer surviving that
+falsifier. Use object-based literature searches outside conjecture terminology
+as well as the direct literature; distinguish abstract-only leads, checked
+statements, applicable imports, and original deductions. Verify the field and
+hypotheses of every nearby or higher-dimensional counterexample.
+
 ## CAS and reproducibility
 State the question before computing; inspect legal slices and dimension first.
 A legal witness refutes emptiness; an empty slice does not prove it globally.
