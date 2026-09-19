@@ -1134,19 +1134,25 @@ nodes:
   status: INDEPENDENT-PASS
   imported_from: docs/history/proof-graph-r24.yaml
   review: research/r24-common-prefix/00-hostile-review.md
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-hostile-review-simple-cluster.md
   statement: The R23 simple-cluster first-row divisibility proof was independently reconstructed in the exact simple-root maximal-span even-u scope. Coordinator checkpoint 21 independently reaches the same scoped verdict.
   boundary: No repeated-root or later-row extension.
   files:
   - research/r24-common-prefix/00-hostile-review.md
+  - research/r24-common-prefix/review-20260919-sonnet-hostile-review-simple-cluster.md
+  - research/r24-common-prefix/review_20260919_sonnet_hostile_review.py
 
 - id: R24_HOSTILE_REVIEW_PREPARAMETER
   status: INDEPENDENT-PASS
   imported_from: docs/history/proof-graph-r24.yaml
   review: research/r24-common-prefix/00-hostile-review.md
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-hostile-review-preparameter.md
   statement: The pre-parameter nonsplitting argument was independently reconstructed using the residue-field degree inequality over C(p)((t)); coordinator checkpoint 21 independently passes the same scoped inference.
   boundary: Depends on the already reviewed degree-r target orbit and does not cover repeated face roots.
   files:
   - research/r24-common-prefix/00-hostile-review.md
+  - research/r24-common-prefix/review-20260919-sonnet-hostile-review-preparameter.md
+  - research/r24-common-prefix/review_20260919_sonnet_hostile_review.py
 
 - id: R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
   status: AUTHOR-PROOF
@@ -2910,6 +2916,7 @@ nodes:
 - id: R29_Q3_UNIFORM_FOURFOLD_AUDIT
   status: EXACT-COMPUTATION-SCOPED
   review: research/r29-local-repeated-root-polar/06-uniform-fourfold-luna-max-review.md
+  cross_model_review: research/r29-local-repeated-root-polar/review-20260919-sonnet-fourfold-audit.md
   lane: R27-A
   depends_on: [R29_Q3_FOUR_TWO_EXCLUSION, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Independent audit of R29 note 04's proposed uniform multiplicity-four bound and its [4,2]/[4,1,1] consequences.
@@ -2922,6 +2929,8 @@ nodes:
   - research/r29-local-repeated-root-polar/check_uniform_fourfold_exclusion.py
   - research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py
   - research/r29-local-repeated-root-polar/local_polar.py
+  - research/r29-local-repeated-root-polar/review-20260919-sonnet-fourfold-audit.md
+  - research/r29-local-repeated-root-polar/review_20260919_sonnet_fourfold_audit.py
   checker: research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py
 
 - id: R29_Q3_FOUR_TWO_OTHER_ROOT_REPAIR
@@ -3299,6 +3308,7 @@ nodes:
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-simple-at-double-r10.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: In the normalized smallest q=3, ell=0, r=2 [4,2] allocation where the quadratic band has a simple zero at the double root, the next nonresonant smooth-branch contact coefficient R10 must vanish together with R6,...,R9 on the legal generic locus.
@@ -3310,11 +3320,14 @@ nodes:
   - research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md
   - research/r30-general-polar-rules/check_four_two_simple_at_double.py
   - research/r30-general-polar-rules/check_four_two_simple_at_double_r10.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-simple-at-double-r10.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_simple_at_double_r10.py
   checker: research/r30-general-polar-rules/check_four_two_simple_at_double_r10.py
 
 - id: R30_Q3_SPLIT_SIMPLE_CLOSURE
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/06-four-two-split-simple-closure-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-split-simple-closure.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: The normalized smallest q=3, ell=0, r=2 [4,2] split-simple quadratic-band allocation (1,1) is excluded by its next contact equation and an exact characteristic-zero projection certificate.
@@ -3326,11 +3339,14 @@ nodes:
   - research/r30-general-polar-rules/05-four-two-split-simple-closure.md
   - research/r30-general-polar-rules/06-four-two-split-simple-closure-luna-review.md
   - research/r30-general-polar-rules/check_four_two_split_simple_closure.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-split-simple-closure.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_split_simple_closure.py
   checker: research/r30-general-polar-rules/check_four_two_split_simple_closure.py
 
 - id: R30_Q3_C0_DOUBLE_P7_FILTER
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/08-four-two-c0-next-hensel-p7-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-c0-double-p7.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: "In the normalized smallest q=3, ell=0, r=2 [4,2] allocation (2,0), the branch-complete C0=0 chart cannot reach the required polar budget: rho=0 has I_a=9, while the legal rho!=0 Hensel branch is excluded by the exact P2,...,P7 characteristic-zero system."
@@ -3342,6 +3358,8 @@ nodes:
   - research/r30-general-polar-rules/08-four-two-c0-next-hensel-p7-luna-review.md
   - research/r30-general-polar-rules/check_four_two_open_allocation_compression.py
   - research/r30-general-polar-rules/check_four_two_c0_hensel_p7.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-c0-double-p7.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_c0_double_p7.py
   checker: research/r30-general-polar-rules/check_four_two_c0_hensel_p7.py
 
 - id: R30_HERMITE_ABSORPTION_GAP
