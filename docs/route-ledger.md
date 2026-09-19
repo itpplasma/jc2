@@ -2068,3 +2068,14 @@ differential on the normalized affine discriminant. This closes only the
 normalization-level residue calculation. The singular-target residue map to
 target-complement de Rham `H^2`, the omitted source-fiber chart over
 `4U+2V-1=0`, and source-uniform transfer remain OPEN.
+
+The SC-3 target-tube-period audit in note 147 and review 148 applies the local
+Poincare-residue identity to a small loop around each of the four simple
+`E`-roots. The loop lies in the smooth affine discriminant, and its normal
+tube in the target complement has period
+`(2*pi*i)^2*(-9*alpha^j/E'(alpha))` for the `j`-th traced form. This is
+nonzero for every end and every `j=0,1,2`, so the three displayed trace
+two-forms are nonzero in target-complement analytic/algebraic de Rham at this
+quadratic-net/Kulikov instance. The result is not source-uniform: the omitted
+source-fiber chart, source-labelled cycle transfer, and arbitrary-source trace
+survival remain OPEN.

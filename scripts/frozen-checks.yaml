@@ -2339,3 +2339,20 @@ R30_SOURCE_COHOMOLOGY_SC3_TARGET_RESIDUE:
   provenance: gate-run
   result: PASS
   seconds: 0.5
+R30_SOURCE_COHOMOLOGY_SC3_TARGET_TUBE_PERIOD:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/check_sc3_target_tube_period.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_TUBE_PERIOD_CERTIFICATE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/10-sc3-target-tube-period.md: 1566283a0d7c30413c8d22a5c5480712dd5860975f284bc85434b1da1978e75e
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/check_sc3_target_tube_period.py: 430b0d58d1d277a737ad25d8991d2f96381b008bc53290d4071e3954ceae0114
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/sc3-target-tube-period.json: 4c9eb713cd4e2c47dd17e935dce670b8c9704e8a5d9f8fb92f800897df6626ce
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/148-sc3-target-tube-period-review/148-sc3-target-tube-period-review.md: c81de14fc4557d490a901b6e5679bc6692991f12c96e9dc7fb29a5c2f3fbdb5a
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/09-sc3-target-residue-audit.md: 60aa5b1ddd5339b2e646dff1f9596e5dff95133965701b97e130f942545d1df7
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md: 7ac16acacb2a98831010cf538235114917b8ce691ceb99368d1e7ce7d8946415
+  provenance: gate-run
+  result: PASS
+  seconds: 0.4

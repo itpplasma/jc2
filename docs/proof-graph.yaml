@@ -4746,6 +4746,24 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/check_sc3_target_residue.py
 
+- id: R30_SOURCE_COHOMOLOGY_SC3_TARGET_TUBE_PERIOD
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/148-sc3-target-tube-period-review/148-sc3-target-tube-period-review.md
+  lane: R27-C
+  depends_on: [R30_SOURCE_COHOMOLOGY_SC3_TARGET_RESIDUE]
+  statement: Apply the local tube-residue identity to the four normalized ends of the displayed SC-3 target pole divisor.
+  result: >-
+    At each simple E-root alpha, the normalized branch has a smooth affine loop and a target-complement normal tube. The period of the i-th traced two-form is (2*pi*i)^2*(-9*alpha^(i-1)/E'(alpha)), which is nonzero for i=1,2,3. Hence all three traced two-forms are nonzero in analytic/algebraic de Rham H^2 of this displayed affine target complement.
+  boundary: "Instance-level quadratic-net/Kulikov target statement only. It does not supply the omitted source-fiber chart over 4U+2V-1=0, a source-labelled cycle transfer, source-uniform trace survival, or any JC2 conclusion."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/10-sc3-target-tube-period.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/check_sc3_target_tube_period.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/sc3-target-tube-period.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/148-sc3-target-tube-period-review/148-sc3-target-tube-period-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/09-sc3-target-residue-audit.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/check_sc3_target_tube_period.py
+
 - id: R30_Q3_MINIMAL_SOURCE_H1_H2_MATCHED
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/141-q3-minimal-source-bridge-review/141-q3-minimal-source-bridge-review.md
