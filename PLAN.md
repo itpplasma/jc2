@@ -34,6 +34,9 @@ Author notes never promote themselves.
 | Essential-jets/07 all-branch periods | AUTHOR-PROOF CANDIDATE: exact polynomial primitives on every normalized branch of one actual fibre give an all-support signed-face no-mate theorem when d divides b-a, and a mixed-moment semigroup obstruction b-a notin <d_P,d_Q>. A coherent non-Keller family passes all mixed moments at one endpoint and arbitrary normal depth while a companion branch has period 4/27. The bundled checker replayed 60 exact identities; independent proof review and unrestricted source-face coverage remain OPEN. |
 | Essential-jets/nonmonic survivor valuation algebra | AUTHOR-PROOF: for the fixed phi=z^-3+z family, compute the entire nonnegative valuation algebra at all source degrees; for e=4 it is C[H,K,xK^2,yK^3,yHK,yH^2], and for every e>=4 explicit finite generators are given. The residue ring and associated graded are polynomial and the full algebra does not contract H=0. Supplemental exact replay passes; fresh proof review and any J=1 exclusion remain OPEN. |
 | Essential-jets/heavy missing-prime Euler refinement | AUTHOR-PROOF: using the reviewed global Euler identity plus Orevkov Lemma 5.2 at its stated local-rigidity interface, e_j>N/2 forces f_j=1, another nonproper component, a positive point defect, and e_j<=N-r-1; hence e_j<=N-3 for N>=5. For e=4 this gives N>=7 generally, while the existing maximal-cyclic theorem gives N>=8 under stronger quotient hypotheses. Fresh review required; no universal positive-jet exclusion follows. |
+| Smooth Morse costs and non-Morse controls (d351a10d, 7aaf433b) | AUTHOR-PROOF: corank-one and Morse corank-two costs give N>=2e at their global hypotheses. Explicit finite non-Keller maps have e=s(j+1), d=2e-s and epsilon=sj, s>=3,j>=1; they refute a uniform local d>=2e-2 bound. Their deleted source is A1 x G_m, not A2. |
+| Low-cost quadratic classification (37e833f4) | AUTHOR-PROOF: all quadratic corank-two germs with d<2e-2 have a square transverse to E and the composite-index leading type e=s(j+1), d=2e-s, image pair (2,2j+1). The opposite tangency has d>=2e-2. Smooth missing indices 5 and 7 require N>=2e; index 6 below N=12 leaves only the explicit N=11 distribution. Higher-order germs and nontrivial quotient points remain. |
+| Ramified-only cycle (b0655496) | AUTHOR-PROOF: the ACTUAL finite-map branch divisor B, not merely the nonproper D, must have a finite identification cycle. For an acyclic B, primary curve classification gives a global contracting model; local-to-global monodromy forces d_q=N while the same source Euler budget gives N-1>=d_q. A heavy prime needs another ramified target component. This excludes the N=11 index-six distribution and gives N>=2e for smooth e in {5,6,7}; with the explicit Orevkov local-rigidity input, e_j<=N-4 for N>=7. Independent review is required throughout. |
 | Y3 source-record gap; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: fixed local data admit free/commuting global completions with different stabilizers and based words. Synthetic underdetermination only; source-faithful van Kampen/path adapter OPEN. |
 | Y4 literal-source Hurwitz control; review 162 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: literal Y1 has four distinct values but rank-two kernel witnesses. Source paths and independence remain OPEN. |
 | Y4 literal finite-etale S3 control; review 165 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: the deliberately non-Keller literal Y1 source has a rank-three finite-etale algebra off P h=0 and an exact S3 quotient; its branch divisor is not contained in the nonproper line, so no Keller common-record conclusion follows. |
@@ -79,6 +82,37 @@ Its README separates the two different note04 files and concurrent provenance.
 - After review, apply both local and global budgets to one source record and
   its actual retained ideal. Keep g=n=1 and nonmonic key-polynomial survivors.
 
+## New author discovery and review sequence
+
+The four files below are a linked proof packet, not independent review
+receipts. Review the global theorem first; its ramified-cycle conclusion
+uses the recorded boundary/Euler inputs and classical curve classification,
+not the local classification in the first three files.
+
+1. `ramified-only-cycle-and-global-monodromy-euler-obstruction.md`:
+   distinguish B from D, check purity, the Lin--Zaidenberg classification
+   consequence for CONNECTED components, scaling with basepoints, actual
+   local fiber blocks, transitivity, and k_q=f at the singleton vertex fiber.
+   Its N-4 refinement separately depends on the Orevkov local-rigidity import.
+2. `smooth-boundary-morse-cost-and-heavy-components.md` and
+   `non-morse-cyclic-cusp-controls.md`: check the cusp integral coefficient,
+   axis lengths and saturated Euler argument, then replay the explicit
+   countercontrol. The uniform local bound d>=2e-2 is false without scope.
+3. `low-cost-quadratic-germs-and-smooth-index-five-seven.md`: check the
+   weighted coefficient recurrence, homogeneous kernel, both tangencies,
+   normalization intersection lengths and use of f=1 before k_q=1. Its
+   index-six distribution is subsequently excluded by the global theorem.
+
+After the ramified-only cycle proof passes, use a shortest cycle in the
+ACTUAL G_B as the discovery object and preserve all original source labels.
+Do not satisfy the cycle requirement merely by appending an unramified
+missing component. The surviving cycle may still be perfectly compatible;
+no universal filling or polynomial-source contradiction is yet supplied.
+The higher-order and s>=4 non-Morse cases, nontrivial quotient points, the
+full nonmonic valuation algebra and signed-face semigroup gaps remain live.
+No local cyclic symmetry may be silently promoted to a global source
+factorization. Keep the new notes at AUTHOR-PROOF until fresh review.
+
 ## Main discovery object
 
 Use one hypothetical source
@@ -111,6 +145,9 @@ coherent P=x^r y^s-y normal-depth family; F_m and G_N at their non-Keller
 scopes; cusps and unibranch germs; separate-cyclic models; boundary-unit
 and B_* controls; automorphisms. The explicit cyclic quotient germ in the
 maximal-cyclic note attains its local bound and is not a polynomial plane.
+The new non-Morse cyclic-cusp control is finite polynomial but has a
+nonconstant Jacobian; deleting its critical axis gives A1 x G_m with
+Euler characteristic zero, not the polynomial Keller source A2.
 No localized/rational map, finite truncation, row-system shadow or
 nonconstant-Jacobian pair is a JC2 counterexample.
 
@@ -124,10 +161,12 @@ Astra results before any graph or status promotion. Update PLAN/graph only when
 the live strategy or evidence class changes. Keep route-ledger history out of
 this dashboard. Essential-jets/graph-additions.yaml is a candidate handoff,
 not canonical integration or a gate receipt; reconcile it with the nodes
-already integrated under reviews 163--164. The maximal-cyclic budget,
-all-branch period candidate and g=n=1 source adapter remain author
-mathematics pending their own reviews. The reviewed Y2/Y4 controls above do
-not promote any final JC2 node.
+already integrated under reviews 163--165. The new ramified-cycle/local-germ
+packet, maximal-cyclic budget, all-branch period candidate and g=n=1 source
+adapter remain author mathematics pending their own reviews. This frontier
+continuation did not run a full repository gate; GitHub DNS failure prevented
+a full checkout, while the authorized connector writes succeeded. Neither
+these author notes nor the reviewed Y2/Y4 controls promote a final JC2 node.
 
 **Current status:** no unrestricted JC2 proof or characteristic-zero
 polynomial Keller counterexample is currently certified.
