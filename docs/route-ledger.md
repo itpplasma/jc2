@@ -2112,3 +2112,14 @@ controls for `m=2,...,7` together with the old cubic non-Keller calibration.
 Its first unsupported bridge is applying the finite-Y_a normalizer contract
 to an arbitrary JC2 source or covering all degree-at-least-three non-monomial
 boundary profiles. It is not a source-uniform obstruction or a JC2 result.
+
+The M1 quasi-finite trace dichotomy in note 151 was independently reviewed by
+Luna in review 153. The review repaired two precise scope/adapter issues: M1
+is stated for `N>=2`, and the retained branch is obtained by identifying the
+localized source DVR with the intersected normalization DVR inside the source
+valuation ring. The completed valuation count `e_q f_q`, unique lowest
+elementary-symmetric term, Newton pole certificate, and the global normality
+intersection all pass. The result is an independent-pass equivalence at the
+quasi-finite polynomial-plane scope. It still leaves the Keller-specific
+regularity of all lower coordinate traces open and therefore does not close
+TR-Keller or JC2.

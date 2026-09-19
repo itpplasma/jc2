@@ -2388,3 +2388,18 @@ R30_BOUNDARY_RESTRICTION_BD3_SCREEN:
     research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_surface_component.py: 2354f4fb5c6fc2a0960d9d8ee0fa3a7bc2fece26d34e192e317c25fcae6170b4
   provenance: gate-run
   result: PASS
+R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/153-quasi-finite-trace-dichotomy-review/check_quasi_finite_trace_dichotomy.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_M1_SUPPORTING_CONTROLS_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/151-quasi-finite-trace-dichotomy-author.md: 87a482a5e61d2bed4ae09610240ddb0e79578c1813234b5c43e788c832a6e23e
+    research/r30-general-polar-rules/153-quasi-finite-trace-dichotomy-review/153-quasi-finite-trace-dichotomy-review.md: ae032612dfa170bcef9e9ffd15aa20ca47663788da28f4d98cc0e540af109280
+    research/r30-general-polar-rules/153-quasi-finite-trace-dichotomy-review/check_quasi_finite_trace_dichotomy.py: 4059ef2db5546fd83008b88d28e1bfe0ba19454422b02b92bfacb83244b51299
+    research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_fiber_trace.py: f8c4da08a622c66cb9fc7f8f85b3c81a1198841c59ed660ffa0294aa978cc996
+    research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py: 8fcfc8fa316a620f455e3b01e5ac54fbf1a597fd3ac0764386be8e1419b16ca5
+  provenance: gate-run
+  result: PASS

@@ -2,7 +2,7 @@
 
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.** This is the sole
 live dashboard. AGENTS.md governs execution. Preserve concurrent main through
-580b8e66, all reviews109--152 and notes138--151, repaired inputs and frozen checks. Read actual
+580b8e66, all reviews109--153 and notes138--151, repaired inputs and frozen checks. Read actual
 main before assignment/integration. A reviewed task formulation is not a proof
 of the task; a ready child does not close its universal parent.
 
@@ -16,7 +16,7 @@ of the task; a ready child does not close its universal parent.
 | Cutoff109 / target108 | Scoped repaired constant field, B=2D^2-D monic pencil and exact PID/minor machinery; no uniform distinguished-class nonvanishing. |
 | Time110 / pair certifier | Complete actual P=p boundary is mandatory. Six positive QQ controls and four inverse identities are consumers, not global coverage. No degree>1 polynomial Keller pair found. |
 | Trace112/113 | Generically finite N control is reviewed; the different quasi-finite N-1 theorem remains AUTHOR. Neither forces regular traces. |
-| Positive branch trace 138--139; author M1 note 151 | Luna Max replayed the exact trace controls and note 139 shows that the traced top-form identity cannot exclude smooth pure poles. Fable's unreviewed M1 derivation proposes a source-global valuation theorem: for a dominant quasi-finite polynomial plane map, all lower coordinate traces are regular at a target height-one divisor iff that divisor has no missing normalization branch. The retained-branch lemma, characteristic-polynomial valuation dichotomy and Newton pole certificate are explicit, but require fresh Luna review. If they pass, broad TR-Keller is an equivalence to eliminating missing branches/JC2, not an independent positive route. |
+| Positive branch trace 138--139; M1 note151 / review153 | Luna Max replayed the exact trace controls and note 139 shows that the traced top-form identity cannot exclude smooth pure poles. After the explicit retained-branch DVR and N>=2 repairs, review153 passes M1: for a dominant quasi-finite polynomial plane map, all lower coordinate traces are regular at a target height-one divisor iff that divisor has no missing normalization branch. This is a scoped equivalence; the Keller-specific regularity premise remains open, so broad TR-Keller is an equivalent missing-branch endgame rather than an independent positive route. |
 | q=3 H1/H2 bridge 140--141 | Under the independently audited minimal-source front end, if the matched parameters are exactly (alpha,beta,p)=(2,3,2), H1 and H2 follow: the normalized P corner is x^4 y^6, the actual Q rectangle and nonzero corner are supplied, and the actual scale is odd. Independent review 141 passes this scope and confirms the exact adapter warning: packet-13's selected native face terms (0,4) and (2,5) violate the front-end signed strip, so the chart identification and all H3 hypotheses remain open. |
 | Native local dual 140/142 | On the mixed canonical residual slice after the first moment vanishes, the weighted local Jacobian system has an explicit polynomial dual pairing to 1 for every residual parameter. Independent review 142 confirms the exact cutoff and dual identities. This is local only: the source-to-chart and local-to-complete-native-pencil adapters remain open. |
 | Intrinsic121 / trace122 / source-affine123 | Scoped passes: all-h cyclic bridge/principal parts, repaired point defect/node moments, all-mate-degree source-affine exclusion. Not a whole-cokernel identification. |
@@ -68,11 +68,10 @@ do not duplicate an unchanged reviewed task.
    units and divisor classes. Its de Rham representatives are already supplied;
    replay them and compute the actual trace map, rather than launch a general
    surface classification or a new representative search.
-7. Freshly review note151's M1 valuation/conjugate-count argument before
-   spending further Astra budget on broad TR-Keller. If it passes, retire the
-   broad trace-regularity target as an independent bridge; keep the native
-   `I_P=(1) => nu(P)=1` question separate and continue the universal global
-   gluing lane.
+7. Treat M1/review153 as the scoped missing-branch equivalence. Do not spend
+   further Astra budget on the already repaired valuation adapter; keep the
+   Keller-specific trace-regularity premise and native `I_P=(1) => nu(P)=1`
+   question separate, and continue the universal global gluing lane.
 
 ## A. Main discovery object: a globally realized survivor
 
@@ -172,8 +171,8 @@ coverage; splitting it into yellow tasks does not prove it.
 
 The frontier author supplied SG01--07 without CAS or full-gate execution.
 Luna independently reviewed SG01--03 in131--133, SG04 in134, SG05 in135 and
-SG06 in136 and SG07 in137 after its scoped repair. Luna notes 138--149 and
-independent reviews 141--150 record the
+SG06 in136 and SG07 in137 after its scoped repair. Luna notes 138--149,
+independent reviews 141--153 and the repaired M1 note record the
 positive-branch trace gap and exact non-Keller controls; note 139 additionally
 retires the smooth-divisor pure-pole residue step by an exact local obstruction.
 The q=3 matched H1/H2 suffix, native local dual, SC-3 field traces, normalized

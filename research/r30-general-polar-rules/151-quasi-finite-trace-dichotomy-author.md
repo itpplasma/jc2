@@ -26,6 +26,10 @@ localization of `B` with fraction field `L`, `S'` is contained in `S`. A
 prime `q` of `S'` is retained when its DVR contains `x,y`, and missing
 otherwise.
 
+For the trace equivalence below assume `N>=2`. The empty trace range at
+`N=1` is deliberately excluded; that birational quasi-finite case requires
+a separate argument and is not used in the Keller consequence.
+
 ## Author theorem candidate
 
 \[
@@ -49,8 +53,21 @@ localized controls whose pullback of `h` is a unit.
 The polynomial `h(P,Q)` is nonconstant. Every irreducible component `D` of
 its zero set is a curve in `A^2`. Quasi-finiteness prevents `D` from being
 contracted, so `F(D)` is dense in the irreducible target curve `V(h)`. The
-DVR `B_D` therefore dominates `R`, and its corresponding prime `q_0` in
-`S'` is retained. Thus
+DVR `B_D` therefore dominates `R`. Since `F(D)` is dense in `V(h)`, no
+element of `A\setminus(h)` vanishes on `D`, so `S` embeds in `B_D`. Every
+element of `S'` is integral over `R` and hence belongs to the integrally
+closed valuation ring `B_D`. The normalization `S'` is finite over `R` and
+has fraction field `L`. Put
+
+\[
+q_0=S'\cap\mathfrak m_{B_D}.
+\]
+
+Then `q_0` is a height-one prime over `h`, and
+`S'_{q_0}\subseteq B_D` are DVR valuation rings of the same field `L`.
+They are equal: a proper DVR overring of `S'_{q_0}` in `L` would contain an
+element of negative `S'_{q_0}`-valuation, hence invert a uniformizer and be
+the field. Consequently `B_D=S'_{q_0}`, so this prime is retained. Thus
 
 \[
 v_{q_0}(x),v_{q_0}(y)\ge0.
@@ -108,15 +125,30 @@ the dichotomy force `x,y` to lie in `S'`, hence
 S=R[x,y]\subseteq S'\subseteq S,
 \]
 
-so `S=S'` and no branch is missing. Conversely, if `S=S'`, finiteness
-and integrality give regularity of all traces. This proves (M1), subject to
-the valuation/conjugate-count and normalization adapters listed below.
+so `S=S'` and no branch is missing. More explicitly, the first inclusion
+uses that `S'` is the intersection of its height-one DVR localizations and
+that every prime is retained. Conversely, if `S=S'`, finiteness and
+integrality give regularity of all traces. This proves (M1) for `N>=2`,
+subject to the completed valuation/conjugate-count adapter made explicit in
+Section 3.
 
 ## Consequence for the Keller route
 
 For a Keller pair, `J(P,Q)=1` implies quasi-finiteness. If `N>1`, the
-absence of missing branches would make the source finite over `A`, hence
-finite étale and therefore degree one over `C`. Thus any hypothetical
+absence of missing branches over every target height-one prime makes the
+source finite over `A`: for each `h`, local equality `S=S'` puts every
+characteristic coefficient of `x` and `y` in `A_(h)`. Since
+`A\simeq C[U,V]` is normal,
+
+\[
+A=\bigcap_{\operatorname{ht}(h)=1}A_{(h)}\subset K.
+\]
+
+Thus all those coefficients lie in `A`, so `x` and `y` are integral over
+`A` and `B=A[x,y]` is finite. This intersection is the codimension-two
+normality step; no separate closed-point branch argument is being assumed.
+For `N>1`, a Keller map with no missing branches is therefore finite étale
+and hence degree one over `C`. Thus any hypothetical
 noninvertible Keller map must have a missing divisor, and (M1) says that at
 that divisor at least one lower coordinate trace has a pole.
 
