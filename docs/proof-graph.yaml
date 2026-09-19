@@ -4417,14 +4417,21 @@ nodes:
 
 - id: R30_TIME_DEGREE_MISSING_SHEET_BUDGET
   status: AUTHOR-PROOF
-  review: pending
+  review: research/r30-general-polar-rules/110-time-degree-budget-review/110-time-degree-budget-review.md
   lane: R27-A
   depends_on: [R30_RESONANT_SEPARABLE_GLOBAL_CUTOFF, R30_NATIVE_TARGET_ANNIHILATOR_CONTROLS]
   statement: Relate the actual generic time pole divisor to rational-mate field degree and derive the strict finite-end ramification budget supplied by the original plane.
-  result: On a smooth geometrically integral generic fiber, a rational time has pole divisor E and degree nu=deg(E); a polynomial mate has field degree nu. Plane quasi-surjectivity gives the grouped finite-end bound sum e_beta<=nu-1 and the Riemann-Hurwitz budget, with a degree-one inverse consumer and explicit curve-only etale controls.
-  boundary: AUTHOR proof pending independent review. Surjective etale curves need not have degree one, and the note does not force the budget to fail for every minimal RNS source or prove uniform target nonvanishing/JC2.
+  result: On a smooth geometrically integral generic fiber, a rational time has pole divisor E and degree nu=deg(E); a polynomial mate has field degree nu. Plane quasi-surjectivity gives the grouped finite-end bound sum e_beta<=nu-1 and the Riemann-Hurwitz budget, with a degree-one inverse consumer and explicit curve-only etale controls. The exact companion replay certifies six supplied polynomial pairs, inverse identities, projective valuation controls, rational-time families, grouped budgets, and rejected non-Keller/tampered/incomplete inputs.
+  boundary: Luna audit 110 returns PASS WITH SCOPE for the proof chain under its stated hypotheses. The replay consumes supplied complete-boundary records and explicit pairs; it does not certify their geometric provenance, execute the native pencil end to end, force the budget to fail for every minimal RNS source, or prove uniform target nonvanishing/JC2. Surjective etale curves need not have degree one.
   files:
   - research/r30-general-polar-rules/time-pole-degree-and-missing-sheet-budget-20260919.md
+  - research/r30-general-polar-rules/time-degree-pair-certification-handoff-20260919.md
+  - research/r30-general-polar-rules/keller_pair_certificates.py
+  - research/r30-general-polar-rules/time_boundary_budget.py
+  - research/r30-general-polar-rules/check_time_degree_and_pair_certificates.py
+  - research/r30-general-polar-rules/generic_pair_control_certificates.json
+  - research/r30-general-polar-rules/verification_time_degree_and_pair_certificates.json
+  checker: research/r30-general-polar-rules/check_time_degree_and_pair_certificates.py
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

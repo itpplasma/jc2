@@ -1818,3 +1818,13 @@ strict grouped finite-end budget. The degree-one branch has a complete inverse
 consumer. Its explicit surjective-etale curve controls show why this does not
 collapse to a curve-only theorem; actual source boundary data and uniform
 nonvanishing remain the open implications.
+
+The concurrent follow-up `59da61ad` adds an executable companion for that
+interface. Its producer/verifier checks six supplied polynomial Keller pairs,
+all four inverse identities, generic-ideal certificates, projective valuation
+records, rational-time families, grouped finite-end budgets, and deliberate
+non-Keller, tampered and incomplete-input rejections. The replay is exact but
+scoped: supplied pair and boundary provenance, native-pencil end-to-end
+transport, and source-uniform nonvanishing remain open. Luna audit 110 returns
+PASS WITH SCOPE for the proof chain; it does not independently review the
+finite implementation as a second code path or promote source coverage.

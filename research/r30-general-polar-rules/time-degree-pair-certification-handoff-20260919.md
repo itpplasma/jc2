@@ -129,5 +129,7 @@ cannot be replaced by abstract surjective-etale curve arithmetic.
 
 The old q3 H1-H3 source bridge remains open. This implementation does not
 reopen its already accounted-for partition calculations or promote a control
-family into a new minimal-source exclusion. Current proof graph status remains
-AUTHOR pending independent review and actual source applicability.
+family into a new minimal-source exclusion. Luna audit 110 subsequently
+reviewed the curve/plane proof chain and returned PASS WITH SCOPE; the finite
+implementation remains an exact author control, and actual-source
+applicability is still open.
