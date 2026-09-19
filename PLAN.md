@@ -62,10 +62,28 @@ It gives hypotheses, derivations, controls, failure criteria and the next
 unknown for U1-U4. Its deductions are author guidance pending review, not
 already accepted imported theorems.
 
-Default mathematical allocation: one geometry agent (U1/U2), one native-source
-agent (U3), one native-algebra agent (U4), with coordinator-owned integration
-and fresh reviewers. Maintain required P0/P1 repairs alongside this research;
-do not let auditing or repeated synchronization consume all mathematical work.
+Default mathematical allocation: prioritize uniform generalization over further
+fixed-q3 partition discovery. Run two independent retained-prefix/resultant
+lanes, one admissible-weight calibration, one native-algebra compatibility lane,
+and one coupled U1/U2 geometry lane in successive Luna Max waves, with
+coordinator-owned integration and fresh Luna review. Allocate roughly 30% of
+discovery to retained-prefix/resultant generalization, 25% to native Hermite /
+finite-local compatibility, 20% to polar-delta plus actual P,Q coupling, 15%
+to an admissible u+v>=16 calibration or arbitrary RNS transport, and 10% to
+review/evidence/integration. Keep at most one optional opposite-chart lane
+alive. A new fixed-q3 calculation is justified only as a control or a named
+input to one of these uniform statements. Maintain required P0/P1 repairs
+alongside this research; do not let auditing or repeated synchronization
+consume the mathematical capacity.
+
+The retained-prefix order-27 result (notes 60/61) is the trigger for this
+allocation change. Its q=3 family theorem is not itself general evidence, but
+it is now a load-bearing conjectural mechanism: after one symbolic derivation
+and one independent control, assign a second Luna Max representation to attack
+the same general theorem before moving to another small case. Test a promising
+formula immediately on at least one admissible u+v>=16 configuration and keep
+the source-to-normal-form and Keller hypotheses separate from the exact
+calculation.
 
 1. **U1 / P2:** derive `2 delta = J-m+b` from the prescribed-polar identity
    and the Milnor formula, then connect J to the complete branch-labelled
