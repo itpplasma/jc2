@@ -1702,6 +1702,20 @@ nodes:
   - research/r30-general-polar-rules/97-q3-source-face-applicability-luna-review.md
   checker: research/r30-general-polar-rules/check_q3_source_face_applicability.py
 
+- id: R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/99-q3-terminal-endpoint-native-control-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT, R30_Q3_COLLISION_LOWER_ROW_SCALE_OBSTRUCTION]
+  statement: Audit the inhomogeneous endpoint jet in the q=3 final chart and test whether native support and endpoint data alone force a Keller source.
+  result: "At the displayed delta=4 endpoint, the exact determinant and quadratic-cubic jet identity force the nodal endpoint coefficient b to be nonzero; a same-support, same-corner native control realizes the endpoint jet but has nonconstant Jacobian."
+  boundary: "Exact-computation-scoped conditional endpoint result. It does not identify the final chart or b with a literal q=3 passport/source residual, establish advertised Q scale or removable prefix, or close q=3/JC2. The full native Keller rows and source bridge remain open."
+  files:
+  - research/r30-general-polar-rules/98-q3-terminal-endpoint-native-control.md
+  - research/r30-general-polar-rules/check_q3_terminal_endpoint_native_control.py
+  - research/r30-general-polar-rules/99-q3-terminal-endpoint-native-control-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_terminal_endpoint_native_control.py
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A
@@ -1801,6 +1815,7 @@ nodes:
   - R30_Q3_REPEATED_PROFILE_CLOSURE
   - R30_Q3_COLLISION_LOWER_ROW_SCALE_OBSTRUCTION
   - R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT
+  - R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL
   statement: Determine whether any literal RNS source carrying a surviving q=3 residual multiplicity profile can satisfy the Keller-component submersion condition (P_x,P_y)=C[x,y]. In the complete smallest r=2 ell=0 cell it is enough next to analyze the repeated-root strata Disc(A0)=0 of the opposite degree-six face. If a critical-point-free witness survives, send it to the R28 generic-time and vertical-polar filters.
   success_condition: Prove every q=3 ell=0,1 source has an affine critical point, or reduce all survivors to a finite explicit singular-face list that is eliminated by a P-only global invariant.
   falsification_condition: Construct an exact critical-point-free q=3 leaking source satisfying the literal RNS hypotheses.

@@ -1399,6 +1399,18 @@ R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT:
     research/r30-general-polar-rules/97-q3-source-face-applicability-luna-review.md: a4a9ff2effc289022fc168cd57cba2b0d1012a32f1753667336f2097064e376c
   provenance: gate-run
   result: PASS
+R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_terminal_endpoint_native_control.py
+  cwd: .
+  expect: 'scope: terminal endpoint implication plus source-shaped control; no bridge'
+  files:
+    research/r30-general-polar-rules/98-q3-terminal-endpoint-native-control.md: b598234213cc16b62d1e1344eda2ede0a5221b2f0561e7bd55e52da0d2a9bab8
+    research/r30-general-polar-rules/check_q3_terminal_endpoint_native_control.py: a2c8e5b4c9305eabcdf3a0ab0cabedd77f8d291e039cd2c9e2a48ed97e6d7866
+    research/r30-general-polar-rules/99-q3-terminal-endpoint-native-control-luna-review.md: 956056b9771e6439b6557bf66b1a7366a5dc66259cc468f8407966f8b6564191
+  provenance: gate-run
+  result: PASS
 R30_Q3_C0_DOUBLE_P7_FILTER:
   cap_seconds: 300
   command:

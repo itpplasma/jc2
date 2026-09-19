@@ -20,7 +20,7 @@ promotions. Reconcile actual main before assignments and integration.
 | Prefix/face controls | Support and diagonal changes do not force the required prefix or signed face. Actual chart/source applicability remains open. |
 | Face coupling, notes 74/76 and 79/81 | Exact under stated weight/corner hypotheses. The new source-face note gives the uniform rectangular r,s version, pending review. |
 | Shadows 85/88 and mixed polar 86/89 | Preserve exact calculations. Shadows matching the desired face do NOT refute deriving that face; the sparse P used for m=1,2 already has critical points and is only an implementation control. |
-| q3 profiles 93, collision controls 95, source-face audit 97 | Actual-scale top-row parity plus the opposite-face coupling excludes distinct [3,3] and [3,2,1] profiles. The collision control shows that even-scale native common-power shadows satisfy every homogeneous opposite row but are non-Keller. The source-face audit proves the actual-scale top-row lemma and isolates the advertised-scale, residual, and prefix bridge; no broad passport theorem follows. |
+| q3 profiles 93, collision controls 95, source-face audit 97, endpoint control 99 | Actual-scale top-row parity plus the opposite-face coupling excludes distinct [3,3] and [3,2,1] profiles. The collision control shows that even-scale native common-power shadows satisfy every homogeneous opposite row but are non-Keller. The source-face audit proves the actual-scale top-row lemma, while the endpoint control forces a conditional nodal coefficient but leaves the full source/Keller bridge open. |
 
 The q3 weight sum 5 is a laboratory below the recorded minimum under the
 proper reduction hypotheses. A P-only example of weight sum >=16 is still
@@ -59,6 +59,7 @@ Use `python3 scripts/proof_context.py --frontier --deps 1` or exact nodes:
 `R30_Q3_REPEATED_PROFILE_CLOSURE`, `R30_SMOOTH_FAMILY_GLOBAL_MATE_OBSTRUCTION`,
 `R30_Q3_COLLISION_LOWER_ROW_SCALE_OBSTRUCTION`,
 `R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT`,
+`R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL`,
 `R27_TRACE_RESIDUE_BRIDGE`, `R30_HERMITE_ABSORPTION_GAP`.
 
 Relevant notes under research/r30-general-polar-rules/:

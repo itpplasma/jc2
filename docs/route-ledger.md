@@ -1688,3 +1688,17 @@ whose coefficients remain nonzero under legal diagonal scaling. These are
 source-boundary controls, not Keller pairs. The first open implication remains
 the broad literal q=3 passport to maximal-span face, attained advertised
 scale/corner, nonzero direct residual, and removable-prefix hypotheses.
+
+## R30 q=3 endpoint native control — 19 September 2026
+
+Notes 98 and 99 independently audit the inhomogeneous endpoint in the
+`delta=4` terminal chart. The coordinate determinant and the quadratic-cubic
+jet identity imply that the displayed nodal coefficient `b` is nonzero; the
+`b=0` self-interaction has odd order and cannot supply the required order-two
+Jacobian term. A same-support, same-corner native control has the same endpoint
+jet but a nonconstant Jacobian, so endpoint data alone do not imply `J=1`.
+
+This is an exact-computation-scoped conditional endpoint result. It does not
+identify the chart or `b` with a literal q=3 passport residual, derive the
+advertised Q scale or removable prefix, or close the full native Keller rows.
+The source-to-packet bridge remains open.
