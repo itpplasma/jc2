@@ -3117,6 +3117,18 @@ nodes:
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_shared_g10_filter.py
   - research/r29-local-repeated-root-polar/30-triple-two-one-simple-zero-shared-g10-luna-review.md
 
+- id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G10_CHECKPOINT
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G9_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Record the exact g10 checkpoint for the complementary m!=b*h allocation in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
+  result: "On H5!=0, the literal g10 recurrence gives a primitive Q10 of total degree 92 and 5593 terms after removing the legal h^20*q^12*m factor. On H5=0, the retained J5 equation is accompanied by P6,...,P10 of C2 degrees 2,2,3,3,4, with [C2^4]P10=-3072*h^20*m^2*q^10 nonzero on the legal h*q*m locus. A bounded Res_C2(P6,P10) attempt did not finish, so no saturation, local cap, or closure is claimed."
+  boundary: This is an exact-computation-scoped g10 checkpoint, not a [3,2,1] closure. It remains restricted to the fixed packet-13 q=3, ell=0, r=2 cell and retains h*q*(h+q)*m*lambda!=0, H5=0, and m!=b*h; it does not address the shared allocation, later contacts, other partitions, passports, source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/31-triple-two-one-simple-zero-g10-checkpoint.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g10_checkpoint.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

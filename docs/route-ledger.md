@@ -1007,6 +1007,17 @@ allocation, and it gives no local-contact cap. The independent Luna review
 confirmed the literal replay, the legal `h^2` cancellation, and the stated
 nonclosure.
 
+**R29 `[3,2,1]` complementary simple-zero g10 checkpoint — author checkpoint, 19 September 2026.**
+For the complementary allocation `m!=b*h`, the literal recurrence through
+`g10` gives a primitive `Q10` of total degree/term count `(92,5593)` on the
+`H5!=0` chart after removing only the legal `h^20*q^12*m` factor. On `H5=0`,
+the retained `J5` equation is accompanied by `P6,...,P10` of `C2` degrees
+`2,2,3,3,4`, with nonzero legal leading coefficient
+`[C2^4]P10=-3072*h^20*m^2*q^10`. A bounded exact attempt at
+`Res_C2(P6,P10)` did not finish, so no saturation, local-capacity, or closure
+claim is made. The checkpoint retains `h*q*(h+q)*m*lambda!=0`, `H5=0`, and
+`m!=b*h`; it is pending independent Luna review.
+
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are
 the required nonresonant Hensel contacts and `Lambda` is the product of the
