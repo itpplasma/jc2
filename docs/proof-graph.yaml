@@ -3048,6 +3048,7 @@ nodes:
 - id: R30_TORIC_PRIMARY_CRITICAL_DETERMINANT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/10-toric-primary-critical-determinant-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-toric-primary-critical-determinant.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY]
   statement: For positive integers a,b,k and r>=2, prove the selected primary resultant formula and affine critical-point count for the exact sparse seed H=y^k(x^a y^b-1), P_*=H^r+lambda*x, together with the displayed normalized primary and opposite charts.
@@ -3057,11 +3058,13 @@ nodes:
   - research/r30-general-polar-rules/09-toric-primary-critical-determinant.md
   - research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
   - research/r30-general-polar-rules/10-toric-primary-critical-determinant-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-toric-primary-critical-determinant.md
   checker: research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
 
 - id: R30_CONTACT_STAIRCASE_HERMITE
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/11-contact-staircase-hermite-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-contact-staircase-hermite.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET]
   statement: Derive and test the smooth repeated-root contact staircase and the finite Hermite compatibility relation for a shared native band.
@@ -3071,11 +3074,13 @@ nodes:
   - research/r30-general-polar-rules/10-contact-staircase-hermite.md
   - research/r30-general-polar-rules/check_contact_staircase_hermite.py
   - research/r30-general-polar-rules/11-contact-staircase-hermite-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-contact-staircase-hermite.md
   checker: research/r30-general-polar-rules/check_contact_staircase_hermite.py
 
 - id: R30_TWO_SMOOTH_HERMITE_LEAKAGE
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/12-two-smooth-hermite-leakage-obstruction-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-two-smooth-hermite-leakage.md
   lane: R27-A
   depends_on: [R30_CONTACT_STAIRCASE_HERMITE, R30_HERMITE_ABSORPTION_GAP]
   statement: Test whether two smooth repeated-root branches can satisfy the lower Euler contact equations using the same finite-degree native bands, and compute the first Hermite compatibility functional.
@@ -3085,11 +3090,13 @@ nodes:
   - research/r30-general-polar-rules/11-two-smooth-hermite-leakage-obstruction.md
   - research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py
   - research/r30-general-polar-rules/12-two-smooth-hermite-leakage-obstruction-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-two-smooth-hermite-leakage.md
   checker: research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py
 
 - id: R30_CONFLUENT_HERMITE_THREE_ROOT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/14-confluent-hermite-three-root-leakage-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-confluent-hermite-three-root.md
   lane: R27-A
   depends_on: [R30_CONTACT_STAIRCASE_HERMITE, R30_TWO_SMOOTH_HERMITE_LEAKAGE]
   statement: Derive the exact confluent-Hermite left-nullspace for shared finite-degree bands, test a three-smooth-root leakage model, and replay the first-contact split on the literal q=3 [2,2,2] support.
@@ -3099,6 +3106,7 @@ nodes:
   - research/r30-general-polar-rules/13-confluent-hermite-three-root-leakage.md
   - research/r30-general-polar-rules/check_three_root_confluent_hermite.py
   - research/r30-general-polar-rules/14-confluent-hermite-three-root-leakage-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-confluent-hermite-three-root.md
   checker: research/r30-general-polar-rules/check_three_root_confluent_hermite.py
 
 - id: R30_Q3_TWO_TWO_TWO_NEXT_CONTACT
@@ -3711,6 +3719,7 @@ nodes:
 - id: R30_FIBER_LABELED_VALUATION_LEMMA
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/45-fiber-labelled-valuation-lemma-luna-review.md
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-fiber-labelled-valuation-lemma.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY]
   statement: On every normalized branch of F=Psi_v=0 with s=tau^n, retain the ramification index, polar multiplicity and resonant critical value while converting the Euler polar order into the order of Psi-c*s^M on the labelled fiber.
@@ -3719,6 +3728,7 @@ nodes:
   files:
   - research/r30-general-polar-rules/44-fiber-labelled-valuation-lemma.md
   - research/r30-general-polar-rules/45-fiber-labelled-valuation-lemma-luna-review.md
+  - research/r30-general-polar-rules/review-20260919-sonnet-fiber-labelled-valuation-lemma.md
 
 
 candidate_bypass_edges:
