@@ -687,6 +687,37 @@ R30_CONTACT_STAIRCASE_HERMITE:
   provenance: gate-run
   result: PASS
   seconds: 1.19
+R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,1,1,1,1\] position-honest fiber/delta filter
+  files:
+    research/r30-general-polar-rules/42-q3-two-one-one-one-one-fiber-delta-closure.md: 960ff90f1d8a1ce5cd5ae7ccccbf781fcd1a56be7a0be037fb0f727684a02f5a
+    research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md: e2c3288e686fa7f9a04b51557a08fe169d088b972e5b5999e94c415a3b137079
+    research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py: df50b03c5723a3849a8bede9324798283537eba3892c6c936abb116da2782d75
+  provenance: gate-run
+  result: PASS
+  seconds: 0.7
+R30_Q3_TWO_TWO_ONE_ONE_ASYMMETRIC_G567:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] asymmetric g5/g6/g7 filter
+  extra_files:
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+  files:
+    research/r30-general-polar-rules/38-q3-two-two-one-one-asymmetric-g567-filter.md: e37eaa7b1a13a83fd1f91e6f0f40ace8331b9104ef6e05f6d3ca4e7306acb3ef
+    research/r30-general-polar-rules/39-q3-two-two-one-one-asymmetric-g567-luna-review.md: d36be7dab0011767120e295b3e6960e0c07f9172df1b2fc520cbb9bcb8352355
+    research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py: 9cff33c7ad943dfce0a90a8f58aa99d31385c02df43ac00d527d3c878b7395ec
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 916dd2e203517365a7ff9c35cfa1dbcbf4bf4ab834a38c47fa80c3ac56464c56
+  provenance: gate-run
+  result: PASS
+  seconds: 32.99
 R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET:
   cap_seconds: 300
   command:
@@ -722,13 +753,16 @@ R30_Q3_TWO_TWO_ONE_ONE_G5_GENERIC_SATURATION:
   cwd: .
   date: '2026-09-19'
   expect: 'OPEN: msolve timeout after 15 seconds; no saturation certificate'
+  extra_files:
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
   files:
     research/r30-general-polar-rules/25-q3-two-two-one-one-g5-generic-saturation.md: c463d83912f63c09fe166b83c0d827767c18db9ecaa1004386d836db7e501405
     research/r30-general-polar-rules/26-q3-two-two-one-one-g5-generic-saturation-luna-review.md: 9bafaa2fd81c2f5b90bf7f8bb6161d41a16fc5251eb64815e5100493ad9f8f24
     research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py: ea90814439925e0413d1f61b374ef5521531c0aedc6193d9aefb2e887e4a53f0
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 916dd2e203517365a7ff9c35cfa1dbcbf4bf4ab834a38c47fa80c3ac56464c56
   provenance: gate-run
   result: PASS
-  seconds: 17.53
+  seconds: 17.37
 R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION:
   cap_seconds: 300
   command:
@@ -762,14 +796,35 @@ R30_Q3_TWO_TWO_ONE_ONE_G5_PROJECTION:
   command:
   - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py
   cwd: .
+  date: '2026-09-19'
   expect: PASS R30 q3 \[2,2,1,1\] generic g5 T-projection replay
+  extra_files:
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
   files:
     research/r30-general-polar-rules/32-q3-two-two-one-one-g5-projection.md: ea69675484987212f84b5b27272bce8534738a02824faaf2eb5df34e5b1bf36d
     research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md: da9f7d256c0e903f6e5d77a835da7ea6156b0a16dd09b698eeb51adbfc17f756
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 916dd2e203517365a7ff9c35cfa1dbcbf4bf4ab834a38c47fa80c3ac56464c56
     research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py: 4a4c33e86e779441a31142ea3ae3f009edc254f92187799642e411b84b401856
   provenance: gate-run
   result: PASS
-  seconds: 1.0
+  seconds: 2.78
+R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT:
+  cap_seconds: 180
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] cubic-jet g7 fingerprints
+  extra_files:
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+  files:
+    research/r30-general-polar-rules/36-q3-two-two-one-one-g7-fingerprint.md: 9226d91d001d1b6bbe0edffd010329c08dcf2ea8e80e77386a783727ace168bd
+    research/r30-general-polar-rules/37-q3-two-two-one-one-g7-fingerprint-luna-review.md: 4e8b7e5aaf9f22985ec6272a8215115909423f33b8ef0d91ed5db1e926bb6fcf
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 916dd2e203517365a7ff9c35cfa1dbcbf4bf4ab834a38c47fa80c3ac56464c56
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py: 37b4cb6668b7f96e0e4861e3051187c6278da9b9986a7aac4c99550baa31ec28
+  provenance: gate-run
+  result: PASS
+  seconds: 2.66
 R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE:
   cap_seconds: 120
   command:
@@ -783,32 +838,6 @@ R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE:
   provenance: gate-run
   result: PASS
   seconds: 0.1
-R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT:
-  cap_seconds: 180
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py
-  cwd: .
-  expect: PASS R30 q3 \[2,2,1,1\] cubic-jet g7 fingerprints
-  files:
-    research/r30-general-polar-rules/36-q3-two-two-one-one-g7-fingerprint.md: 9226d91d001d1b6bbe0edffd010329c08dcf2ea8e80e77386a783727ace168bd
-    research/r30-general-polar-rules/37-q3-two-two-one-one-g7-fingerprint-luna-review.md: 4e8b7e5aaf9f22985ec6272a8215115909423f33b8ef0d91ed5db1e926bb6fcf
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py: 37b4cb6668b7f96e0e4861e3051187c6278da9b9986a7aac4c99550baa31ec28
-  provenance: gate-run
-  result: PASS
-  seconds: 1.0
-R30_Q3_TWO_TWO_ONE_ONE_ASYMMETRIC_G567:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py
-  cwd: .
-  expect: PASS R30 q3 \[2,2,1,1\] asymmetric g5/g6/g7 filter
-  files:
-    research/r30-general-polar-rules/38-q3-two-two-one-one-asymmetric-g567-filter.md: e37eaa7b1a13a83fd1f91e6f0f40ace8331b9104ef6e05f6d3ca4e7306acb3ef
-    research/r30-general-polar-rules/39-q3-two-two-one-one-asymmetric-g567-luna-review.md: d36be7dab0011767120e295b3e6960e0c07f9172df1b2fc520cbb9bcb8352355
-    research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py: 9cff33c7ad943dfce0a90a8f58aa99d31385c02df43ac00d527d3c878b7395ec
-  provenance: gate-run
-  result: PASS
-  seconds: 30.0
 R30_Q3_TWO_TWO_ONE_ONE_KSAME_DELTA_CLOSURE:
   cap_seconds: 120
   command:
@@ -837,20 +866,6 @@ R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
   provenance: gate-run
   result: PASS
   seconds: 2.32
-R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER:
-  cap_seconds: 120
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R30 q3 \[2,1,1,1,1\] position-honest fiber/delta filter
-  files:
-    research/r30-general-polar-rules/42-q3-two-one-one-one-one-fiber-delta-closure.md: 960ff90f1d8a1ce5cd5ae7ccccbf781fcd1a56be7a0be037fb0f727684a02f5a
-    research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md: e2c3288e686fa7f9a04b51557a08fe169d088b972e5b5999e94c415a3b137079
-    research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py: df50b03c5723a3849a8bede9324798283537eba3892c6c936abb116da2782d75
-  provenance: gate-run
-  result: PASS
-  seconds: 0.7
 R30_Q3_TWO_TWO_TWO_G5_STRATA:
   cap_seconds: 300
   command:
