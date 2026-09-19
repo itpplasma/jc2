@@ -27,6 +27,7 @@ import argparse
 import sys
 from pathlib import Path
 
+import pathlib
 import yaml
 
 REPO = Path(__file__).resolve().parent.parent
@@ -59,7 +60,13 @@ def node_checker_files(n: dict) -> list[str]:
         c = n["checker"]
         out.extend(c if isinstance(c, list) else [c])
     files = n.get("files", [])
-    out.extend(f for f in files if isinstance(f, str) and f.endswith(".py"))
+    # Review and audit scripts belong to a reviewer, not to the node's own
+    # evidence: they are replayed by their review note, never gate-frozen.
+    out.extend(
+        f for f in files
+        if isinstance(f, str) and f.endswith(".py")
+        and not pathlib.PurePath(f).name.startswith(("review_", "audit_"))
+    )
     return out
 
 
