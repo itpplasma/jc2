@@ -1431,3 +1431,21 @@ reduced-fiber and finite-contact hypotheses. The review repair distinguishes
 that earlier global bridge from the packet-local prerequisites. No additional
 coefficient casework is justified; the fixed cell is conditionally complete,
 not an end-to-end q=3 or JC2 closure.
+
+## R30 U1/U2 coupled geometry interfaces — 19 September 2026
+
+Notes 68 and 69 independently pass the bounded U1/U2 lane. For a reduced
+plane-fiber germ with finite prescribed-polar intersection, the exact identity
+`2*delta=J-m+b` follows from the polar/Milnor formulas. The complete
+branch-labelled Euler sum retains ramification indices and critical-value
+labels; the control `f=v^4/4-s^2*v` has `J=8,m=4,b=2,delta=3`, so the
+branchwise-Morse shortcut giving 4 is invalid. The conditional U2
+normalization/Riemann-Hurwitz identity also passes its coordinate, hyperbola,
+and affine-ramification controls, including the required `R_aff` correction.
+
+This is a reusable local and curve interface, not a new native restriction.
+The first open implication is still the actual source-to-chart and mate
+boundary-data adapter: reducedness, every boundary chart and branch, actual
+`Q` expansions, and generic/special-fiber degree comparison. No global JC2
+restriction follows, and this lane does not replace the native polar/delta
+programme.

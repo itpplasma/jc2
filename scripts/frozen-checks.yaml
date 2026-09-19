@@ -1737,3 +1737,16 @@ R30_TWO_SMOOTH_HERMITE_LEAKAGE:
   provenance: gate-run
   result: PASS
   seconds: 0.83
+R30_U1_U2_COUPLED_GEOMETRY_INTERFACES:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_u1_u2_coupled_geometry.py
+  cwd: .
+  date: '2026-09-19'
+  files:
+    research/r30-general-polar-rules/68-u1-u2-coupled-geometry-candidate.md: 687ebd03fa18c24292880e591ae0a1095e551850db81e0a55870d250d7545461
+    research/r30-general-polar-rules/69-u1-u2-coupled-geometry-luna-review.md: b4da2f212ceb264224c37a93ed9328a07b2c6cd3345b7fbcaad3faedfd132dbc
+    research/r30-general-polar-rules/check_u1_u2_coupled_geometry.py: bcb168dc47bf4c0a0495b9144bb6a6a3ccfed5e263bd103e5c5452528af6f87e
+  provenance: gate-run
+  result: PASS
+  seconds: 0.24

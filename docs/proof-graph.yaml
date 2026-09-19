@@ -3928,6 +3928,20 @@ nodes:
   - research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
   - research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md
 
+- id: R30_U1_U2_COUPLED_GEOMETRY_INTERFACES
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/69-u1-u2-coupled-geometry-luna-review.md
+  lane: R27-A
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R19_EULER_ARITHMETIC]
+  statement: Establish the aggregate prescribed-polar/Milnor delta identity and the branch-labelled valuation adapter, then audit the conditional normalization/Riemann-Hurwitz identity for actual fiber mates.
+  result: "For a reduced plane fiber germ with finite polar intersection, 2*delta=J-m+b follows exactly from J=mu+m-1 and mu=2*delta-b+1. The complete branch-labelled Euler sum retains ramification indices and critical-value labels, and the ramified control f=v^4/4-s^2*v gives J=8,m=4,b=2,delta=3 rather than the invalid branchwise-Morse value 4. U2 normalization/Riemann-Hurwitz controls require the affine ramification correction R_aff and are arithmetically consistent."
+  boundary: These are reusable local/curve interfaces, not a new native restriction. The actual source-to-chart and mate-boundary-data adapter, reducedness, complete boundary charts, Q expansions, and generic/special-fiber degree comparison remain OPEN.
+  files:
+  - research/r30-general-polar-rules/68-u1-u2-coupled-geometry-candidate.md
+  - research/r30-general-polar-rules/check_u1_u2_coupled_geometry.py
+  - research/r30-general-polar-rules/69-u1-u2-coupled-geometry-luna-review.md
+  checker: research/r30-general-polar-rules/check_u1_u2_coupled_geometry.py
+
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN
   review: pending

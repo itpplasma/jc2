@@ -21,7 +21,7 @@ audit anchors; inspect newer main before acting.
 | q3 partition filters and completeness syntheses | Notes 56/57 now reconcile all eleven degree-six fixed-cell partitions at the literal packet-13 scope. Seven partition syntheses are independently passed; the squarefree [1^6] budget row and [2,1,1,1,1] fiber/delta row remain conditional. Notes 24/25 record an independently reviewed obstruction to diagonal-only prefix removal. Notes 58/59 pass the enlarged retained-prefix family/control, and notes 60/61 independently pass the uniform local primary order 27 for every displayed retained-prefix specialization with nonzero lambda. Note 62/its review gives a fixed separated [2,2,2] native compatibility obstruction, while note 65 and its review audit the two conditional leaves to precise source/geometry hard stops. The source-to-chart bridge, global properness, collisions, vanishing residual, existing partition applicability, other passports/cells, and unrestricted JC2 remain open. |
 | Sixfold checker | The reported sign and cubic-substitution repairs are already present in the inspected tree. Do not repeat them or infer a full theorem review from a code repair. |
 | Generic g5 controls | Legal (6,6) points refute g5-only emptiness, not the full-budget programme. |
-| R30 notes 44/45 | General local valuation identity at its recorded scope; U1 below supplies a precise proposed aggregate delta adapter. Check the cofactor spelling discrepancy before using the displayed native source. |
+| R30 notes 44/45 | General local valuation identity at its recorded scope; the independently reviewed U1/U2 lane (notes 68/69) supplies the aggregate delta and Riemann-Hurwitz interfaces, but no native restriction. Check the cofactor spelling discrepancy before using the displayed native source. |
 | Sparse toric and Hermite examples | Calibrations, not a native all-parameter theorem. |
 
 The (u,v;r)=(2,3;2) family has u+v=5, outside the recorded minimal-counterexample
@@ -97,6 +97,14 @@ primitive all-parameter formula, translated-prefix extension, native source
 bridge, and Keller applicability remain OPEN. Do not promote the nonprimitive
 counterexample into a primitive theorem; use it to narrow the target and to retain
 the ramification-index failure mode in the next Luna waves.
+
+The U1/U2 lane (notes 68/69) is now independently passed as a reusable
+interface: `2 delta = J-m+b`, complete branch-labelled valuation accounting,
+the ramified `delta=3` control, and the `R_aff` correction in the conditional
+Riemann-Hurwitz identity. It yields no new native obstruction. Keep the actual
+source-to-chart and mate-boundary-data adapter, reducedness, boundary charts,
+`Q` expansions, and generic/special-fiber degree comparison as the first open
+dependency; do not promote these identities into a global JC2 restriction.
 
 1. **U1 / P2:** derive `2 delta = J-m+b` from the prescribed-polar identity
    and the Milnor formula, then connect J to the complete branch-labelled
@@ -216,8 +224,7 @@ After materially different Luna attempts and a repair cycle fail on the same
 implication, consult Astra Max for new mathematics or a genuine pivot. A
 control defeating the central plan permits immediate replanning. Do not
 escalate routine errors, one timeout, or already-solved tasks.
-
 Progress is a discharged dependency, a useful uniform restriction, or an exact
 control that changes the theorem. More commits, reviewed arithmetic and moving
-head pins are not progress measures. Continue toward the full target, while
+head pins are not progress measures; continue toward the full target while
 keeping unresolved claims and actual execution limits explicit.
