@@ -1654,3 +1654,21 @@ cancelled by a function of `P` without creating poles on the other components.
 Thus this whole displayed family has no polynomial mate. It is a reviewed
 source-family restriction, not a reduction of arbitrary RNS input or the full
 resonant canonical kernel.
+
+## R30 q=3 collision lower-row scale obstruction — 19 September 2026
+
+Notes 94 and 95 independently audit the remaining collision faces `[6]` and
+`[4,2]` through the first opposite-chart lower rows. Direct differentiation
+gives
+`C_n=sum_{i+j=n}((i-4)A_i H_j'-(j-2m)A_i' H_j)` with the correct target-row
+indexing. For even `m`, the native-supported common-power shadow
+`Q=P^(m/2)` annihilates every homogeneous opposite row on both collision
+faces, but its Jacobian is identically zero, so it is deliberately not a
+Keller mate. The checker also reproduces the advertised-box degree-drop and
+gcd boundary.
+
+This is an exact-computation-scoped obstruction, not a collision closure. The
+first open implication is an inhomogeneous Keller-specific identity or a
+source-faithful theorem identifying the actual reduced scale and northeast
+corner. No [6]/[4,2] exclusion, source bridge, uniform primary order, or JC2
+conclusion follows.

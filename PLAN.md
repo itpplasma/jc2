@@ -20,7 +20,7 @@ promotions. Reconcile actual main before assignments and integration.
 | Prefix/face controls | Support and diagonal changes do not force the required prefix or signed face. Actual chart/source applicability remains open. |
 | Face coupling, notes 74/76 and 79/81 | Exact under stated weight/corner hypotheses. The new source-face note gives the uniform rectangular r,s version, pending review. |
 | Shadows 85/88 and mixed polar 86/89 | Preserve exact calculations. Shadows matching the desired face do NOT refute deriving that face; the sparse P used for m=1,2 already has critical points and is only an implementation control. |
-| q3 repeated profiles 93 | Actual-scale top-row parity plus the opposite-face coupling excludes distinct [3,3] and [3,2,1] profiles. The exact-scale/corner bridge, collisions [6]/[4,2], degree drops, and lower rows remain open. |
+| q3 repeated profiles 93 and collision controls 95 | Actual-scale top-row parity plus the opposite-face coupling excludes distinct [3,3] and [3,2,1] profiles. The collision control shows that even-scale native common-power shadows satisfy every homogeneous opposite row but are non-Keller; the inhomogeneous Keller/source-scale bridge for [6]/[4,2] remains open. |
 
 The q3 weight sum 5 is a laboratory below the recorded minimum under the
 proper reduction hypotheses. A P-only example of weight sum >=16 is still
@@ -57,6 +57,7 @@ Use `python3 scripts/proof_context.py --frontier --deps 1` or exact nodes:
 `R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION`, `R30_P_ONLY_CAPACITY_SATURATION_CONTROL`,
 `R30_Q3_SOURCE_LEADING_FACE_SHADOW`, `R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION`,
 `R30_Q3_REPEATED_PROFILE_CLOSURE`, `R30_SMOOTH_FAMILY_GLOBAL_MATE_OBSTRUCTION`,
+`R30_Q3_COLLISION_LOWER_ROW_SCALE_OBSTRUCTION`,
 `R27_TRACE_RESIDUE_BRIDGE`, `R30_HERMITE_ABSORPTION_GAP`.
 
 Relevant notes under research/r30-general-polar-rules/:
@@ -73,15 +74,16 @@ records, not competing dashboards.
 
 ## Immediate actions and research allocation
 
-1. Fresh Luna review of the new P_(n,b) rational-exactness/descent proof and
-   its precise scope. Preserve the already integrated reviews 87 and 90;
-   do not repeat them merely because this plan mentions their results.
-2. Fresh audit of the shadow-logic note. Keep the valid Q_N calculations;
-   correct the unsupported A_N=>face impossibility inference without
-   pretending to have proved the source bridge.
-3. Review the general source-face and finite-pole-cutoff note as an explicit
-   completion of the existing R28 pipeline. Separate theorem, algorithmic
-   implementation and actual RNS nonvanishing; do not equate the three.
+1. Continue the q=3 collision lane after note 95: seek an inhomogeneous
+   Keller-specific identity or an exact source/actual-scale bridge for [6] and
+   [4,2]. Treat the even-scale common-power calculation as a non-Keller
+   control, not as a closure or counterexample.
+2. Finish the q=3 source/face applicability audit, including degree drops,
+   lower Keller rows, and the actual northeast Q corner. Preserve the exact
+   first unsupported implication rather than adding it as a hypothesis.
+3. Keep the general source-face, finite-pole-cutoff and P_(n,b) descent work as
+   a separate parallel lane. Separate theorem, algorithmic implementation and
+   actual RNS nonvanishing; do not equate the three.
 4. Keep substantive lanes active: source/final-chart coverage; actual native-Q
    image or generic-fiber exactness; resonant polynomial descent. Geometry
    and capacity support these lanes, not a false standalone P-only bound.
