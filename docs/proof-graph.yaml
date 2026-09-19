@@ -1368,6 +1368,7 @@ nodes:
   lane: R27-A
   owner: master
   review: research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md
+  cross_model_review: research/r24-common-prefix/audit-20260919-sonnet-polar-budget.md
   depends_on:
   - R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
   - R27_Q3_DIAGONAL_NORMALIZATION_BRIDGE
