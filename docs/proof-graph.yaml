@@ -4598,6 +4598,23 @@ nodes:
   - research/r30-general-polar-rules/frontier-cross-domain-20260919/08-boundary-degree-versus-sheet-degree.md
   - research/r30-general-polar-rules/125-boundary-degree-review/125-boundary-degree-review.md
 
+- id: R30_BOUNDARY_RESTRICTION_BD3_SCREEN
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/152-bd3-boundary-degree-review/152-bd3-boundary-degree-review.md
+  lane: R27-F
+  depends_on: [R30_BOUNDARY_DEGREE_SHEET_SCREEN]
+  statement: Replay the finite-Y_a boundary restriction and degree-drop controls for coordinate-degree-at-most-two inputs, legal target shears, monomial cusps, and the old cubic non-Keller calibration.
+  result: "The exact checker replays the Y_a surface controls, verifies all 15 coordinate-degree-at-most-two monomials restrict to degree at most two on E, checks two Jacobian-preserving target-shear degree drops, and verifies the monomial cusp contradictions for m=2,...,7. The old cubic control is explicitly non-Keller. Luna review 152 passes with scope."
+  boundary: "Finite Y_a computation only. It does not derive the finite-normalizer contract for arbitrary JC2 sources, classify degree-at-least-three non-monomial boundary profiles, prove a finite Keller normalizer exists, or imply unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/151-bd3-boundary-degree-screen.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/check_bd3_boundary_degree.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/bd3-boundary-degree-screen.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/152-bd3-boundary-degree-review/152-bd3-boundary-degree-review.md
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/08-boundary-degree-versus-sheet-degree.md
+  - research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_surface_component.py
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/check_bd3_boundary_degree.py
+
 - id: R30_KEY_FORM_SOURCE_ADAPTER_SCOPE
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/128-key-form-adapter-review/128-key-form-adapter-review.md

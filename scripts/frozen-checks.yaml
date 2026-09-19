@@ -2372,3 +2372,19 @@ R30_SOURCE_COHOMOLOGY_SC4_TRANSFER_SCREEN:
   provenance: gate-run
   result: PASS
   seconds: 0.3
+R30_BOUNDARY_RESTRICTION_BD3_SCREEN:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/check_bd3_boundary_degree.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_BD3_BOUNDARY_SCREEN_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/151-bd3-boundary-degree-screen.md: 4f74013bf5c893266c713ece18c40163eccd17ce45fa7ab63303d9fb4eef9de5
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/check_bd3_boundary_degree.py: 90947816746b592731547a2d8c41750467911a90427f3072494783cc10e9b87b
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/151-bd3-boundary-degree-screen/bd3-boundary-degree-screen.json: 0831e21b2279a57b1b6d2a89dc3fb96eed3467b4cd3137989fafe1a3ea5b2ec8
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/152-bd3-boundary-degree-review/152-bd3-boundary-degree-review.md: d03e13ffbb49b538298e70cafd9b5486e2952d1ab091ece4956f8f4c5cfbab26
+    research/r30-general-polar-rules/frontier-cross-domain-20260919/08-boundary-degree-versus-sheet-degree.md: 78c0d3f8f699cd8fedeef2b6a0ddfc8086c05bc9f8093088f175d8e81013c02d
+    research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_surface_component.py: 2354f4fb5c6fc2a0960d9d8ee0fa3a7bc2fece26d34e192e317c25fcae6170b4
+  provenance: gate-run
+  result: PASS

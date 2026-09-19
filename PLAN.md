@@ -2,7 +2,7 @@
 
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.** This is the sole
 live dashboard. AGENTS.md governs execution. Preserve concurrent main through
-3fdce574, all reviews109--150 and notes138--151, repaired inputs and frozen checks. Read actual
+580b8e66, all reviews109--152 and notes138--151, repaired inputs and frozen checks. Read actual
 main before assignment/integration. A reviewed task formulation is not a proof
 of the task; a ready child does not close its universal parent.
 
@@ -22,7 +22,7 @@ of the task; a ready child does not close its universal parent.
 | Intrinsic121 / trace122 / source-affine123 | Scoped passes: all-h cyclic bridge/principal parts, repaired point defect/node moments, all-mate-degree source-affine exclusion. Not a whole-cokernel identification. |
 | Irreducible115 / component120 / bounded119 | Irreducibility does not fix genus/ends; degree<=2 component result is bounded; P=q search is already excluded at every mate degree by123. |
 | Retained124 / codifferent126 / node127 / controls130 | Passed at exact scopes;129's cyclic/symmetric/torus controls are bounded. Actual global source labels and gluing are not certified by them. |
-| Boundary125 | Repaired finite-etale-complement contract: min boundary degree>=N-1>=3 on Y_a; monomial-cusp family excluded. General normalizer coverage absent. |
+| Boundary125 / BD-3 151--152 | Repaired finite-etale-complement contract: min boundary degree>=N-1>=3 on Y_a; the exact BD-3 replay checks all coordinate-degree<=2 restrictions, two target-shear degree drops, and monomial-cusp controls m=2,...,7. General normalizer coverage and degree>=3 non-monomial profiles remain absent. |
 | Key-form128 / adapter132 |128 reviewed an OPEN task contract.132 proves that the SAME finite-target missing valuation cannot be the sole proper boundary; the canonical algebraic replacement has multiple boundaries. No JC2 contradiction follows from failure of an optional adapter. |
 | Retained localization131 | SG01 passed: exact retained symbolic intersection/reflexive powers and smooth-local J_k=(c^k). Actual prime labels, singular non-Cartier and valuation-category adapters remain inputs. |
 | Node normal form133 | SG02 passed at its retained-ideal scope: local germs are (s^e,t) or (s,t^e), including e=1 labels. They are compatible, not exclusions. Cubic cusp control has source G_m x A1, not A2. |
@@ -148,7 +148,7 @@ rational object or row-system shadow is a polynomial counterexample.
 | GF-1/2 | SG05 `05-global-retained-meridian-filling.md`; topology | Review 135 passes the source-subgroup/filling proof; still need ONE exact global Gamma presentation with all retained words and infinity. |
 | GF-3/4/5 | SG05; group/CAS+discovery | Relator-by-relator nontrivial quotient certificate, or identify the actual retained relation killing the candidate class. No sufficiency claim from a trivial quotient. |
 | PD-1/2/3 | SG06 `06-projection-rigidity-and-discriminant-budget.md`; reviewers | Generic-line discriminant/genus/TWO-rational theorem; one-value tangency compression; actual derivative gcd and critical-value distribution. |
-| PD-4/5 | SG06; existing reconstruction/topology CAS | Boundary-degree/value screens, actual Hurwitz matrices and exact ranks/Qr=0. Distinguish the normalizer discriminant from a nonmaximal-order discriminant. |
+| PD-4/5 | SG06; existing reconstruction/topology CAS | Boundary-degree/value screens, actual Hurwitz matrices and exact ranks/Qr=0. BD-3 151--152 is an exact finite-Y_a screen only; continue distinguishing the normalizer discriminant from a nonmaximal-order discriminant. |
 | PD-6 | SG06; discovery | Force excessive independent transport rank using original-source data, or exhibit/explain its dependence and feed it to GF/section algebra. |
 | SC-1/2 | SG07 `07-strong-global-control-and-second-cohomology.md`; review 137 | Luna review 137 passes the repaired Kulikov input, full-boundary b2=3, regular explicit beta_i/b_i, independent residues and source/target distinctions. Preserve compact-support hypotheses and the negative-control scope. |
 | Q3-H1/H2 | `140-q3-minimal-source-bridge.md`; review 141 | Under the matched minimal-source front-end parameters, H1/H2 pass. Keep the packet-13/front-end chart adapter and all H3 data explicitly OPEN; do not import the front-end strip into packet 13. |
@@ -186,6 +186,9 @@ The Fable M1 note 151 is an author derivation only. It may reclassify the
 broad TR-Keller target as equivalent to absence of missing branches, but no
 review or promotion is claimed until its valuation, normalization and
 codimension-two adapters pass.
+The BD-3 boundary-restriction screen is independently reviewed (152) and
+promoted only as an exact finite-Y_a control; it does not extend the Y_a
+normalizer contract to arbitrary JC2 sources.
 Register missing graph nodes with
 correct imports/dependencies, preserve repaired and frozen evidence, and
 verify transitive hashes. Keep proof review, targeted replay and full-gate

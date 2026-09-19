@@ -2104,3 +2104,11 @@ reclassifies broad TR-Keller as an equivalent reformulation of eliminating
 missing branches, rather than an independent positive bridge. It does not
 construct a Keller counterexample or close JC2. The eliminant/action and
 Riemann--Hurwitz suffixes in the same response remain unpromoted.
+The BD-3 boundary-restriction screen in note 151 and Luna review 152 is an
+exact finite-Y_a computation. It replays the surface controls, checks all 15
+coordinate-degree-at-most-two monomials on the boundary line, verifies two
+Jacobian-preserving target-shear degree drops, and checks the monomial cusp
+controls for `m=2,...,7` together with the old cubic non-Keller calibration.
+Its first unsupported bridge is applying the finite-Y_a normalizer contract
+to an arbitrary JC2 source or covering all degree-at-least-three non-monomial
+boundary profiles. It is not a source-uniform obstruction or a JC2 result.
