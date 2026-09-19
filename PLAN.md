@@ -29,6 +29,29 @@ The laboratory has (u,v;r)=(2,3;2), hence u+v=5, outside the recorded
 minimal-counterexample gcd range >=16 under the stated reduction. Its purpose
 is reusable mathematics and regression controls, not a new eligible JC2 sector.
 
+## Review policy (owner decision, 19 September 2026)
+
+Working reviews are required only for the **live dependency set**: the
+`depends_on` closure of the frontier nodes named in this plan, every R30 q=3
+`[2,2,2]`/`[2,2,1,1]` node, and every node that jc2-formal records as an
+upstream source. `python3 scripts/live_dependency_set.py --gaps` lists the
+set and its gaps deterministically. Nodes outside the set are historical and
+receive no review effort.
+
+A working review is an independent check by a fresh model that did not author
+the note (Luna Max, Claude Sonnet or another model), recorded in the node's
+`review:` field with the model named in the file header. It never blocks
+progress: AUTHOR-PROOF remains the working currency to the end, later nodes
+build on unreviewed live nodes, and a failed working review propagates as a
+repair, not as a stop. Lean formalization in jc2-formal proceeds on the live
+set at exact scope immediately, tagged with the upstream evidence class, and
+is not gated on any review.
+
+The final independent review (fresh Luna Max over the full dependency closure
+of the final theorem, statement fidelity included) is a publication gate for
+the paper and the Palomar release only. P0 below is read under this policy:
+its reviews are working reviews of the live set, not a precondition for P2-P4.
+
 ## Priority and allocation
 
 P0 and P1 are the immediate certification priority. In parallel reserve real

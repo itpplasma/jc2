@@ -1336,7 +1336,7 @@ nodes:
   status: AUTHOR-PROOF
   lane: R27-A
   owner: master
-  review: pending
+  review: research/r24-common-prefix/audit-20260919-sonnet-first-band.md
   depends_on:
   - R27_Q3_ARBITRARY_DEPTH_SHADOW
   statement: In the smallest simple-root q=3 source cell, every separable rank-one first transverse band has an affine critical point; at source exponent r=2 the conclusion extends to the complete first band Phi(H,z)=A+B H+C z with a nonzero residual class.
