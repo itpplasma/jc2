@@ -743,6 +743,33 @@ R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION:
   provenance: gate-run
   result: PASS
   seconds: 3.03
+R30_Q3_TWO_TWO_ONE_ONE_G5_LEGAL_SURVIVOR_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py
+  cwd: .
+  date: '2026-09-19'
+  expect: 'PASS: both generic g5 equations vanish, all legal factors nonzero, both contacts exactly 6.'
+  files:
+    research/r30-general-polar-rules/30-q3-two-two-one-one-g5-legal-survivor-control.md: 60c071fb7d7f3f83a23fbf6b731bc7f03ac37fdcc47c35eb8fc5f9e5c6374260
+    research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md: da9f7d256c0e903f6e5d77a835da7ea6156b0a16dd09b698eeb51adbfc17f756
+    research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py: dcd247dbf631e5095ec54530196076a96cb8d9a092824f8f7c0cc49ba766a6c2
+  provenance: gate-run
+  result: PASS
+  seconds: 0.46
+R30_Q3_TWO_TWO_ONE_ONE_G5_PROJECTION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py
+  cwd: .
+  expect: PASS R30 q3 \[2,2,1,1\] generic g5 T-projection replay
+  files:
+    research/r30-general-polar-rules/32-q3-two-two-one-one-g5-projection.md: ea69675484987212f84b5b27272bce8534738a02824faaf2eb5df34e5b1bf36d
+    research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md: da9f7d256c0e903f6e5d77a835da7ea6156b0a16dd09b698eeb51adbfc17f756
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py: 4a4c33e86e779441a31142ea3ae3f009edc254f92187799642e411b84b401856
+  provenance: gate-run
+  result: PASS
+  seconds: 1.0
 R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
   cap_seconds: 120
   command:

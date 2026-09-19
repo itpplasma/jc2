@@ -74,6 +74,8 @@ assert H_raw == (QQ(H_raw.leading_coefficient())
 assert fingerprint(H) == (22, 814, (6, 17, 13))
 for legal_projection_factor in (PP, Rsep, SS - 1, disc):
     assert gcd(H, legal_projection_factor).total_degree() == 0
+for retained_position_factor in (aa, aa + 1):
+    assert gcd(H, retained_position_factor).total_degree() == 0
 
 # Eliminate T^2 by q12*Q0-q02*Q1.  The common factor consists only of legal
 # generic factors.  The resulting relation is U*T+V=0; U=0 is retained as a
@@ -103,6 +105,7 @@ print('PASS R30 q3 [2,2,1,1] generic g5 T-projection replay')
 print('resultant factor: const*a*(a+1)*P^8*R^8*(S-1)^8*H')
 print('H fingerprint (degree,terms,deg_a,deg_S,deg_P):', fingerprint(H))
 print('gcd(H,P*R*(S-1)*(S^2-4P)) = 1')
+print('gcd(H,a*(a+1)) = 1')
 print('linear subresultant: U*T+V=0')
 print('linear reduced fingerprint:',
       fingerprint(linear_reduced, (aa, SS, PP, T)))

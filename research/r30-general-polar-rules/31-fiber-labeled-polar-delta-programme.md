@@ -15,12 +15,12 @@ resonant critical value on the i-th smooth critical graph.
 
 Candidate for fresh Luna review:
 
-1. K0!=K1: equality puts both high-contact singularities on one compactified
+1. K0=K1: equality puts both high-contact singularities on one compactified
    fiber, where their deltas sum to at least 11 against reviewed capacity 10.
-2. On the fiber through branch i, the other branch with different critical
-   value contributes a Y^2+s^4*unit singularity of delta two. Hence Ii>=18 is
-   impossible; total 24 then gives I0,I1>=7. Both g6 equations are therefore
-   necessary on every legal generic survivor.
+2. K0!=K1: on the fiber through branch i, the other branch with different
+   critical value contributes a Y^2+s^4*unit singularity of delta two. Hence
+   Ii>=18 is impossible; total 24 then gives I0,I1>=7. Both g6 equations are
+   therefore necessary on every legal generic survivor.
 3. Stronger candidate, requiring a separate component-degree audit:
    9<=I0,I1<=15. If valid, g5,g6,g7,g8 are all necessary. Do not consume this
    stronger range without independent review.

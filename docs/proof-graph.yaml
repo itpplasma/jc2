@@ -3400,17 +3400,32 @@ nodes:
 
 
 - id: R30_Q3_TWO_TWO_ONE_ONE_G5_LEGAL_SURVIVOR_CONTROL
-  status: EXACT-COMPUTATION-SCOPED
-  review: pending
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION]
   statement: Construct an exact legal point of the generic q=3 [2,2,1,1] two-double-zero simultaneous-g5 system and determine its next contacts.
   result: "On a=0,S=0,P=p with 9p^3+13p^2-9p-1=0 and T=-2p^2(p+1)^2(p+2), the literal packet has nonzero leakage, all generic legal factors nonzero, both g5 equations zero, both g6 coefficients nonzero, contacts (6,6), and distinct resonant critical values. A nonzero (p,T) Jacobian minor shows the full generic g5 locus has a smooth two-dimensional germ there."
-  boundary: "This refutes generic g5-only emptiness only. The source does not satisfy the full 24-unit budget and is not asserted to be a submersion, Keller pair, or JC2 counterexample. Fresh Luna review is required before promotion."
+  boundary: "This refutes generic g5-only emptiness only. The source does not satisfy the full 24-unit budget and is not asserted to be a submersion, Keller pair, or JC2 counterexample. Generic S!=1 later contacts and closure remain open."
   files:
   - research/r30-general-polar-rules/30-q3-two-two-one-one-g5-legal-survivor-control.md
+  - research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md
   - research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py
   checker: research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py
+
+- id: R30_Q3_TWO_TWO_ONE_ONE_G5_PROJECTION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION, R30_Q3_TWO_TWO_ONE_ONE_G5_LEGAL_SURVIVOR_CONTROL]
+  statement: Record the exact generic q=3 [2,2,1,1] simultaneous-g5 T-projection and an independent legal witness replay.
+  result: "The literal residual resultant factors as const*a*(a+1)*P^8*R^8*(S-1)^8*H, with H fingerprint (22,814,(6,17,13)); H is coprime to P, R, S-1, S^2-4P, a and a+1. The retained linear subresultant U*T+V and U=0 branch are recorded without division. Exact a=0,S=2 witness replay gives contacts (6,6), so the projection is a checkpoint, not a generic closure."
+  boundary: "Generic S!=1 only; the H=0, U=0 and position-slice probes remain open, as do later contacts, other partitions/passports, and unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/32-q3-two-two-one-one-g5-projection.md
+  - research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py
 
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN
