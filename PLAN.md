@@ -38,19 +38,15 @@ upstream source. `python3 scripts/live_dependency_set.py --gaps` lists the
 set and its gaps deterministically. Nodes outside the set are historical and
 receive no review effort.
 
-A working review is an independent check by a fresh model that did not author
-the note (Luna Max, Claude Sonnet or another model), recorded in the node's
-`review:` field with the model named in the file header. It never blocks
-progress: AUTHOR-PROOF remains the working currency to the end, later nodes
-build on unreviewed live nodes, and a failed working review propagates as a
-repair, not as a stop. Lean formalization in jc2-formal proceeds on the live
-set at exact scope immediately, tagged with the upstream evidence class, and
-is not gated on any review.
-
-The final independent review (fresh Luna Max over the full dependency closure
-of the final theorem, statement fidelity included) is a publication gate for
-the paper and the Palomar release only. P0 below is read under this policy:
-its reviews are working reviews of the live set, not a precondition for P2-P4.
+A working review is an independent check by a fresh non-author model (Luna
+Max, Claude Sonnet or another), recorded in `review:` with the model named in
+the file header. It never blocks progress: AUTHOR-PROOF remains the working
+currency to the end, later nodes build on unreviewed live nodes, and a failed
+working review propagates as a repair. Lean formalization in jc2-formal
+proceeds on the live set at exact scope now, tagged with the upstream evidence
+class, and is not gated on review. The final fresh Luna Max review over the
+full dependency closure of the final theorem is a publication gate only. P0
+reviews are working reviews of the live set, not a precondition for P2-P4.
 
 ## Priority and allocation
 
