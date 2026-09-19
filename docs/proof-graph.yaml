@@ -678,12 +678,15 @@ nodes:
 - id: R19_FIBRE_TORSION
   status: AUTHOR-PROOF
   review: pending
+  cross_model_review: research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/review-20260919-sonnet-fibre-torsion.md
   statement: "With delta = J(P,-), A = C[x,y], M_P = A/delta(A) and f = P-c, there is an exact sequence 0 -> ker(delta)/f ker(delta) -> ker(delta_bar on A/(f)) -> M_P[f] -> 0 with connecting map [G] -> [delta G / f]; for a nonsingular primitive pencil with n_c components, M_P[P-c] = C^(n_c)/C."
   result: "M_P is exactly Friedland's module, whose finite generation is equivalent to JC2 (FRIED01-MOD). The referee is computing its first torsion layer, so the imported reformulation and the native work meet on one object."
   boundary: "First torsion layer only - not a bound on higher torsion and not a finite-generation theorem."
   files:
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/01-native-moments-and-fibre-torsion.md
   - docs/literature-statements.yaml
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/review-20260919-sonnet-fibre-torsion.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/execution-20260917/review_20260919_sonnet_fibre_torsion.py
 
 - id: R19_DADIC_CARRY_FALSIFIER
   status: REFUTED
@@ -1145,6 +1148,7 @@ nodes:
   status: AUTHOR-PROOF
   imported_from: docs/history/proof-graph-r24.yaml
   review: pending
+  cross_model_review: research/r24-common-prefix/review-20260919-sonnet-global-polynomial-prefix.md
   depends_on:
   - R24_HOSTILE_REVIEW_SIMPLE_CLUSTER
   - R24_HOSTILE_REVIEW_PREPARAMETER
@@ -1153,6 +1157,8 @@ nodes:
   boundary: H_+ is not proved to lie in C[P,Q] and subtracting H_+^r is not a legal Keller descent. At j=delta+2 a negative native y-power can first occur.
   files:
   - research/r24-common-prefix/01-global-polynomial-prefix.md
+  - research/r24-common-prefix/review-20260919-sonnet-global-polynomial-prefix.md
+  - research/r24-common-prefix/review_20260919_sonnet_global_polynomial_prefix.py
 
 - id: R24_TERMINAL_TRANSVERSE_RECURRENCE
   status: AUTHOR-PROOF
@@ -1463,6 +1469,7 @@ nodes:
   lane: R28
   owner: master
   review: pending
+  cross_model_review: research/r28-integrable-systems/review-20260919-sonnet-native-polar-torsion.md
   depends_on:
   - R19_FIBRE_TORSION
   statement: For nonsingular primitive P, the full C[P]-torsion of C[x,y]/J(P,C[x,y]) is the direct sum over fibres c of (C^(n_c)/C diagonal) tensor (C[w_c,w_c^-1]/C[w_c]); componentwise principal parts give the exact obstruction to descending a supplied rational Hamiltonian primitive to a polynomial one.
@@ -1471,12 +1478,15 @@ nodes:
   files:
   - research/r28-integrable-systems/02-native-polar-torsion.md
   - research/r28-integrable-systems/check_native_polar_torsion.py
+  - research/r28-integrable-systems/review-20260919-sonnet-native-polar-torsion.md
+  - research/r28-integrable-systems/review_20260919_sonnet_native_polar_torsion.py
 
 - id: R28_GENERIC_TIME_DICHOTOMY
   status: AUTHOR-PROOF
   lane: R28
   owner: master
   review: pending
+  cross_model_review: research/r28-integrable-systems/review-20260919-sonnet-generic-time-dichotomy.md
   depends_on:
   - R28_COMPLETE_NATIVE_POLAR_TORSION
   statement: For primitive P with constant field C(P), the canonical relative differential eta_P defined by eta_P(J(P,-))=1 is -dx/P_y=dy/P_x. A rational Hamiltonian time exists iff eta_P is rationally exact; a polynomial mate exists iff in addition the resulting vertical polar class vanishes.
@@ -1485,12 +1495,15 @@ nodes:
   files:
   - research/r28-integrable-systems/03-generic-time-dichotomy.md
   - research/r28-integrable-systems/check_generic_time_dichotomy.py
+  - research/r28-integrable-systems/review-20260919-sonnet-generic-time-dichotomy.md
+  - research/r28-integrable-systems/review_20260919_sonnet_generic_time_dichotomy.py
 
 - id: R28_RNS_FACE_TIME_RESIDUE_SILENT
   status: AUTHOR-PROOF
   lane: R28
   owner: master
   review: pending
+  cross_model_review: research/r28-integrable-systems/review-20260919-sonnet-rns-face-time-residue.md
   depends_on:
   - R28_GENERIC_TIME_DICHOTOMY
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
@@ -1500,6 +1513,8 @@ nodes:
   files:
   - research/r28-integrable-systems/04-rns-face-time-residue.md
   - research/r28-integrable-systems/check_rns_face_time_residue.py
+  - research/r28-integrable-systems/review-20260919-sonnet-rns-face-time-residue.md
+  - research/r28-integrable-systems/review_20260919_sonnet_rns_face_time_residue.py
 
 - id: R28_NEWTON_EDGE_TIME_RESIDUE_FILTER
   status: AUTHOR-PROOF
