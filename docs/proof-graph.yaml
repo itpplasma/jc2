@@ -3427,6 +3427,20 @@ nodes:
   - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py
 
+- id: R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/35-q3-two-two-one-one-different-critical-value-budget-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
+  statement: Derive the fixed q=3 [2,2,1,1] later-contact necessities on the distinct-critical-value fiber stratum.
+  result: "Using the reviewed literal two-double-zero compactification, each K0!=K1 fiber has away-corner capacity 10 and a companion Y^2+unit*s^4 singularity of delta 2. Hence each marked contact is at most 17; with I0+I1=24 and I0,I1>=6, both are at least 7 and one is at least 12. Therefore both g6 equations and one designated g7 equation are necessary."
+  boundary: "This is a fixed packet-13 geometric necessity filter for K0!=K1. It does not close generic S!=1, classify K0=K1, prove the stronger 9..15 range, or address other partitions/passports or unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/34-q3-two-two-one-one-different-critical-value-budget.md
+  - research/r30-general-polar-rules/35-q3-two-two-one-one-different-critical-value-budget-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_different_critical_value_budget.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-one-one_different_critical_value_budget.py
+
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN
   review: pending

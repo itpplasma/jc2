@@ -1142,6 +1142,16 @@ factors and to a(a+1); the retained U=0 branch and position slices remain
 open. Literal replay again gives contacts (6,6). These are controls and
 projection checkpoints, not a generic closure.
 
+**Different-critical-value budget bridge — independently reviewed by Luna Max.**
+Note 34 and its checker use the reviewed note-22 compactification facts on the
+literal two-double-zero stratum. On a fiber through branch `i`, `K0!=K1`
+adds the companion singularity `Y^2+unit*s^4`, of delta two, to the branch
+delta `floor(I_i/2)`. The away-corner capacity ten therefore gives `I_i<=17`.
+Together with `I0+I1=24` and the reviewed `I_i>=6`, this forces
+`I0,I1>=7` and one contact at least 12. Both `g6` equations and one designated
+`g7` equation are consequently necessary. This is a fixed geometric filter,
+not a generic closure; the stronger `9..15` range remains open.
+
 **Strategic pivot.** The next generic calculation must first be justified by
 fiber geometry. Note 31 proposes retaining each polar branch's resonant
 critical value K and converting contact into delta on each actual compactified
