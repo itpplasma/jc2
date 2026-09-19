@@ -99,11 +99,16 @@ The unique degree-`<6` Hermite interpolant is
 H(u)=1/4+2*lambda*W(u),                              (8)
 ```
 
-whose degree-three coefficient is `2*lambda`. Applying (4) to (7) gives
+whose degree-three coefficient is `2*lambda`. Applying the three displayed
+left-null rows in (4) to (7) gives
 
 ```text
-(ell_3,ell_4,ell_5)=(2*lambda,8*lambda,16*lambda).  (9)
+(2*lambda,8*lambda,16*lambda).                      (9)
 ```
+
+These values use the displayed row basis (4), rather than the particular
+`e_q^T V^(-1)` basis in (2); the basis change does not affect the
+compatibility conclusion.
 
 Consequently the degree-two `C` band cannot satisfy all six lower contacts
 on `lambda!=0`. The leakage survives as a nonzero first forbidden Hermite
@@ -113,8 +118,9 @@ model: it uses `M=6`, `B=W`, and a prescribed `s^3` band.
 The exact failure strata are visible. At `lambda=0`, the data reduce to the
 constant polynomial `C=1/4`; with a degree-three `C`, (8) is realizable; and
 when roots collide, the smooth confluent chart itself fails. With only two
-roots and degree two, `1/4+2*lambda*W` has degree two, so this model gives no
-obstruction. No division by `lambda` is used in deriving (6)--(9).
+roots and a degree-two band, the corresponding four Hermite data are
+interpolable by a quadratic, so this model gives no obstruction. No division
+by `lambda` is used in deriving (6)--(9).
 
 ## 3. Literal q=3 lower multiplicity-two support
 
@@ -150,6 +156,9 @@ Hence the simultaneous lower-contact system
 `lambda!=0`: the nonzero quadratic case has a first-contact unit, while the
 zero quadratic case has the leakage unit at the third contact. This is a
 position-independent first-contact split, not a total polar-budget bound.
+The final checker treats the displayed packet-13 band relations as its input
+slice and verifies their local consequence; it does not rebuild the full
+`C0/E0` coefficient relations from the general degree-six source.
 
 ## Scope and nonclaims
 

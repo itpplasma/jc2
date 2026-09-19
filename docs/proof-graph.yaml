@@ -2937,8 +2937,8 @@ nodes:
   checker: research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py
 
 - id: R30_CONFLUENT_HERMITE_THREE_ROOT
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/14-confluent-hermite-three-root-leakage-luna-review.md
   lane: R27-A
   depends_on: [R30_CONTACT_STAIRCASE_HERMITE, R30_TWO_SMOOTH_HERMITE_LEAKAGE]
   statement: Derive the exact confluent-Hermite left-nullspace for shared finite-degree bands, test a three-smooth-root leakage model, and replay the first-contact split on the literal q=3 [2,2,2] support.
@@ -2947,7 +2947,21 @@ nodes:
   files:
   - research/r30-general-polar-rules/13-confluent-hermite-three-root-leakage.md
   - research/r30-general-polar-rules/check_three_root_confluent_hermite.py
+  - research/r30-general-polar-rules/14-confluent-hermite-three-root-leakage-luna-review.md
   checker: research/r30-general-polar-rules/check_three_root_confluent_hermite.py
+
+- id: R30_Q3_TWO_TWO_TWO_NEXT_CONTACT
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R30_CONFLUENT_HERMITE_THREE_ROOT, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Derive the position-honest q=3 [2,2,2] smooth-double-root contacts through the Euler resonance and bound the literal B0=0 stratum.
+  result: "For W=(u-a)(u-c)(u-d), A0=W^2 and the packet-13 bands, the local coefficients are g1=3p, g2=2J2, g3=J3, and g4=0, with only the root derivative w=W'(alpha) inverted. A nonzero quadratic B0 has only the exhaustive zero patterns none, one simple, two simple, or one double; the first unresolved coefficient after J2=J3=0 is g5. On B0=0, D0=lambda!=0 and every branch stops by g3, giving total local contribution at most 9<24. The checker reconstructs the literal band shapes and verifies these identities over characteristic-zero rational functions."
+  boundary: "The nonzero B0 strata remain open at g5 and later. This does not close [2,2,2], other multiplicity-two partitions, the full polar budget, any other passport, or unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/14-q3-two-two-two-next-contact-filter.md
+  - research/r30-general-polar-rules/check_q3_two-two-two_next_contacts.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-two_next_contacts.py
 
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
@@ -3002,7 +3016,7 @@ nodes:
   lane: R27-A
   depends_on: [R30_SHARED_BAND_ZERO_BUDGET, R30_PRIMARY_INFINITY_FORMULA]
   statement: Prove or refute that the local jets required to absorb the complete opposite-infinity polar budget are incompatible with the shared finite-degree native bands, via explicit confluent-Vandermonde/Hermite compatibility relations or a forced lambda=0.
-  strategy: Notes 10, 11 and 13 supply the smooth newest-band affine pivot, a first nonzero two-root Hermite functional, and the general confluent-Hermite left-nullspace formula plus a three-root/q=3 first-contact replay. Derive the actual residual jet vector demanded by later contacts in literal native source cells, track the explicit degree failure strata, compute the remaining compatibility expressions, and use the all-branch norm Res_v(Psi_v,M Psi-s Psi_s) as an independent reference calculation.
+  strategy: Notes 10, 11, 13 and the q=3 note 14 supply the smooth newest-band affine pivot, finite two-/three-root Hermite functionals, the confluent-Hermite left-nullspace formula, and the position-honest `[2,2,2]` contacts through Euler resonance. Derive the actual residual jet vector demanded by later contacts in literal native source cells, track the explicit degree failure strata, compute the remaining compatibility expressions, and use the all-branch norm Res_v(Psi_v,M Psi-s Psi_s) as an independent reference calculation.
   success_condition: A uniform strict absorption gap yields affine critical points independent of mate degree; an exact critical-free survivor is reconstructed and sent to R28 rather than declared a counterexample.
   boundary: A dimension count is not a contradiction; ell=1, arbitrary terminal A(W), the immersed endpoint and general RNS coverage remain outside this node.
 
