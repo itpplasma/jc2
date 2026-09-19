@@ -4572,6 +4572,34 @@ nodes:
   - research/r30-general-polar-rules/frontier-cross-domain-20260919/06-literature-history-and-unorthodox-transfer.md
   - research/r30-general-polar-rules/128-key-form-adapter-review/128-key-form-adapter-review.md
 
+- id: R30_RETAINED_SHEET_NODE_MONODROMY
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/127-retained-sheet-monodromy-review/127-retained-sheet-monodromy-review.md
+  lane: R27-C
+  depends_on: [R30_RETAINED_SHEET_ORIGINAL_RESIDUE]
+  statement: Under retained-sheet coverage, prove the finite-local orbit adapter and disjoint-support rule for the two meridians at an ordinary node of the nonfinite divisor.
+  result: "Luna review 127 passes the local finite-cover/orbit decomposition, ramification-index-one fixed-sheet implication, commuting-meridian transitivity argument and the deduction that retained coverage makes the two node-meridian supports disjoint."
+  boundary: "This is a finite ordinary-node local result. It does not produce such a node globally, extend to cusps/higher singularities/infinity, or supply a same-map braid contradiction or unrestricted JC2 coverage."
+  files:
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/05-multibranch-retained-sheet-and-inertia.md
+  - research/r30-general-polar-rules/127-retained-sheet-monodromy-review/127-retained-sheet-monodromy-review.md
+
+- id: R30_TRACE_IDEAL_LOCAL_CONTROLS
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/130-trace-ideal-controls-review/130-trace-ideal-controls-review.md
+  lane: R27-B
+  depends_on: [R30_TRACE_IDEAL_CODIFFERENT_VALUATIVE_TEST]
+  statement: Exact bounded cyclic/symmetric retained-factor and two-axis-missing torus controls test the trace-dual/codifferent module criterion and its valuation deficit.
+  result: "The checker passes all cyclic and symmetric controls for e=2,3,4 and k=1,2,3, with two independent membership tests, and records the expected compactified torus negative control for (e,f) in {(2,2),(2,3),(3,2),(3,3)}. Independent Luna review 130 replays the checker and confirms the row coverage, JSON metadata and scope."
+  boundary: "This is a bounded exact control, not a source-realization or source-uniform theorem. The torus origin is absent from the actual torus; retained-prime labels, analytic-to-algebraic valuation, global normalizer coverage, unibranch and infinity cases remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/07-trace-ideal-codifferent-and-valuative-test.md
+  - research/r30-general-polar-rules/129-trace-ideal-controls/129-trace-ideal-controls.md
+  - research/r30-general-polar-rules/129-trace-ideal-controls/check_trace_ideal_controls.py
+  - research/r30-general-polar-rules/129-trace-ideal-controls/trace-ideal-controls.json
+  - research/r30-general-polar-rules/130-trace-ideal-controls-review/130-trace-ideal-controls-review.md
+  checker: research/r30-general-polar-rules/129-trace-ideal-controls/check_trace_ideal_controls.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

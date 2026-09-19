@@ -1942,3 +1942,18 @@ curve must preserve the actual finite-normalizer valuations, ramification,
 source functions and key-form coefficients. The adapter is not supplied;
 analytic contractions, dual graphs and single Puiseux branches remain
 insufficient for a JC2 inference.
+
+The retained-sheet local-monodromy adapter in packet 05 is independently
+reviewed by Luna 127. Assuming the RS-1/RS-2 retained coverage theorem, the
+local finite-cover orbit decomposition, ramification-one fixed-sheet rule and
+ordinary-node commuting-meridian argument pass; the two meridian supports are
+therefore disjoint on every local orbit. This remains a local node statement:
+no global node production, cusp/infinity extension or same-map braid
+contradiction is supplied.
+
+The bounded TD-3 trace-ideal control is independently reviewed by Luna 130.
+The exact cyclic and symmetric retained-factor rows pass two membership
+implementations, while the compactified two-axis-missing torus rows give the
+intended negative control and become trivial after localization to the actual
+torus. This remains bounded model evidence: no actual retained-prime ideal,
+valuation adapter, source-uniform deficit, or global coverage is supplied.

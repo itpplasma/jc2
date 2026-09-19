@@ -2175,6 +2175,21 @@ R30_TRACE_IMAGE_POINT_DEFECT_NODE_MOMENTS:
     research/r30-general-polar-rules/122-trace-defect-review/check_node_mixed_block.py: 6d7e4fb8d1e6b326e95bc7e6325a1af3f6876331350c1bee08b54e544e9f987d
   provenance: gate-run
   result: PASS
+R30_TRACE_IDEAL_LOCAL_CONTROLS:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/129-trace-ideal-controls/check_trace_ideal_controls.py --json-out research/r30-general-polar-rules/129-trace-ideal-controls/trace-ideal-controls.json
+  cwd: .
+  date: '2026-09-19'
+  expect: 'PASS_WITH_NEGATIVE_CONTROL: cyclic=True, symmetric=True, torus-negative=True'
+  files:
+    research/r30-general-polar-rules/frontier-cross-domain-20260919/07-trace-ideal-codifferent-and-valuative-test.md: 4875db32054d70bfe4e4aec8e133269652923449f4002c3d024497bf8a0172f0
+    research/r30-general-polar-rules/129-trace-ideal-controls/129-trace-ideal-controls.md: 180418a94ce9db99ece990865544715ef731c7b001d02c891d18cb22a2734b53
+    research/r30-general-polar-rules/129-trace-ideal-controls/check_trace_ideal_controls.py: 07c410aeef0c544b0c754cc528b903fbc43e7a3c6eb13d4492d36713d4705e2d
+    research/r30-general-polar-rules/129-trace-ideal-controls/trace-ideal-controls.json: 7e7b879f2dfa27d27ca06e805b3d7fe905ed84d1d29d1fc2fb37cf2e53adb4cd
+    research/r30-general-polar-rules/130-trace-ideal-controls-review/130-trace-ideal-controls-review.md: 02a5c110291e219a2118fcb7c046133df58cfb777a90d1863df0bae7cda1d6ea
+  provenance: gate-run
+  result: PASS
 R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION:
   cap_seconds: 300
   command:

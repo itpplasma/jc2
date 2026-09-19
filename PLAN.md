@@ -27,7 +27,7 @@ a new commit or task decomposition does not promote mathematical status.
 | Intrinsic/cyclic 01/04; review 121 | Passed at stated submersion/constant-field/smooth-fiber/cutoff scope, including all-h bridge and component-principal-part formula. Not a whole-cokernel identification. Classical prior art is recorded in 06. |
 | Trace module 02; review 122 | Preserve Luna's repaired actual-Keller trace-module, DVR, point-defect, complement-length and node-moment PASS and bounded checker. Do not overwrite the repair or widen its scope. |
 | Reconstruction screen 03; review 123 | Passed all-mate-degree exclusion for first components affine in a polynomial source coordinate on proper affine enlargements, including affine-linear P in Y_a generators. |
-| Multibranch/trace ideal 05/07 | Luna reviews 124 and 126 pass the retained-sheet/original-polynomial residue theorem and the trace-ideal/codifferent chain at their stated finite-flat scopes. Packet 07 remains conditional on retained-divisor localization and the analytic valuation adapter; packet 05's local inertia adapter and global coverage remain open. |
+| Multibranch/trace ideal 05/07 | Luna reviews 124, 126 and 127 pass the retained-sheet/residue theorem, the trace-ideal/codifferent chain and the ordinary-node disjoint-support adapter at their stated scopes. Review 130 passes TD-3's bounded cyclic/symmetric and torus controls. Frontier packet 01 gives an author proof of retained-prime divisorial localization, pending independent review; global braid/coverage, unibranch and infinity cases remain open. |
 | Boundary-degree screen 08 | Independent Luna review 125 passes after the explicit finite-etale-over-complement repair: finite Y_a reconstruction requires each boundary coordinate degree >=N-1=C+2>=3, excluding boundary-degree<=2 first components at every mate degree and monomial (m,m+1) cusp images. Upstream surface facts remain scoped dependencies. |
 
 The q3 weight sum 5 is a laboratory; a P-only weight sum >=16 is not a Keller
@@ -143,9 +143,9 @@ Task IDs refine existing research agents, not a second scheduler.
 | BD-3/4 | 08; existing F CAS/discovery | Add cheap boundary-degree/target-shear screens and compare N=3+C to actual degrees; reuse the solver. |
 | IT-2/7/8 | 01/04; A | New idempotent/polar-vs-annihilator regressions only where needed, then actual source-linked nonvanishing. |
 | RS-1/2 | 05; separate C/B reviewers | Flatness, ideal separation, original-source divisibility, Artinian trace, finite-jet Grothendieck residue. |
-| RS-3/7 | 05; C topology | Local-orbit adapter and disjoint node inertia, then actual same-map braid presentation. |
+| RS-3/7 | 05; C topology | Review 127 passes the local-orbit adapter and disjoint node inertia; actual same-map braid presentation remains open. |
 | TD-1/2 | 07; C+B reviewers | Trace-dual containment, actual retained-prime ideal, analytic/algebraic valuation scope. |
-| RS-4; TD-3/4 | 05/07; existing CAS+geometry | Supplied normalizer ideal/residue certificate or valuation deficit with explicit finite k. Passing is not realizability. |
+| RS-4; TD-3/4 | 05/07; existing CAS+geometry | 129 supplies bounded cyclic/symmetric and torus negative controls; source normalizer ideal/residue certificates or valuation deficits remain open. Passing is not realizability. |
 | RS-5/6; TD-5; BD-5 | 05/07/08; discovery | Force a violation, treat unibranch/infinity, or prove actual-source coverage. Universal parents stay OPEN. |
 | KF-1/2 first | 06; one geometry research agent | Review 128 passes the adapter contract as well-posed: prove an algebraic-contraction or polynomial-curve source adapter BEFORE key-form CAS. The adapter itself remains OPEN. |
 | HIST/LIT; exact shuffle lead | 06; shared synthesis | Cache a full history/failure/import manifest once. Audit the prescribed Markov transition contract before exact feasibility tests. |
