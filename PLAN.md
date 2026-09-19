@@ -2,7 +2,7 @@
 
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.** This is the sole
 live dashboard. AGENTS.md governs execution. Preserve concurrent main through
-580b8e66, all reviews109--153 and notes138--151, repaired inputs and frozen checks. Read actual
+b3a67326, all reviews109--153 and notes138--151, repaired inputs and frozen checks. Read actual
 main before assignment/integration. A reviewed task formulation is not a proof
 of the task; a ready child does not close its universal parent.
 
@@ -15,7 +15,7 @@ of the task; a ready child does not close its universal parent.
 | Compiler105; rectangle100/101; source families | Retain lambda=0, mu=0, b=1, k=1, rank/degree drops, attained corners, and A=0/a=1. Displayed superelliptic/coefficient families are not all RNS. |
 | Cutoff109 / target108 | Scoped repaired constant field, B=2D^2-D monic pencil and exact PID/minor machinery; no uniform distinguished-class nonvanishing. |
 | Time110 / pair certifier | Complete actual P=p boundary is mandatory. Six positive QQ controls and four inverse identities are consumers, not global coverage. No degree>1 polynomial Keller pair found. |
-| Trace112/113 | Generically finite N control is reviewed; the different quasi-finite N-1 theorem remains AUTHOR. Neither forces regular traces. |
+| Trace112/113 | Generically finite N control is reviewed; the separately recorded quasi-finite M1 equivalence is independently reviewed at note151/review153. Neither result forces Keller trace regularity. |
 | Positive branch trace 138--139; M1 note151 / review153 | Luna Max replayed the exact trace controls and note 139 shows that the traced top-form identity cannot exclude smooth pure poles. After the explicit retained-branch DVR and N>=2 repairs, review153 passes M1: for a dominant quasi-finite polynomial plane map, all lower coordinate traces are regular at a target height-one divisor iff that divisor has no missing normalization branch. This is a scoped equivalence; the Keller-specific regularity premise remains open, so broad TR-Keller is an equivalent missing-branch endgame rather than an independent positive route. |
 | q=3 H1/H2 bridge 140--141 | Under the independently audited minimal-source front end, if the matched parameters are exactly (alpha,beta,p)=(2,3,2), H1 and H2 follow: the normalized P corner is x^4 y^6, the actual Q rectangle and nonzero corner are supplied, and the actual scale is odd. Independent review 141 passes this scope and confirms the exact adapter warning: packet-13's selected native face terms (0,4) and (2,5) violate the front-end signed strip, so the chart identification and all H3 hypotheses remain open. |
 | Native local dual 140/142 | On the mixed canonical residual slice after the first moment vanishes, the weighted local Jacobian system has an explicit polynomial dual pairing to 1 for every residual parameter. Independent review 142 confirms the exact cutoff and dual identities. This is local only: the source-to-chart and local-to-complete-native-pencil adapters remain open. |
@@ -181,10 +181,11 @@ independently reviewed but retain their chart/adaptor boundaries. The new
 instance-level target nonvanishing result does not close source-uniform trace
 survival or the target-to-source transfer step; the screen records the first
 failed positive adapter rather than a closure.
-The Fable M1 note 151 is an author derivation only. It may reclassify the
-broad TR-Keller target as equivalent to absence of missing branches, but no
-review or promotion is claimed until its valuation, normalization and
-codimension-two adapters pass.
+The Fable M1 note 151 was independently reviewed in review 153. Its
+quasi-finite polynomial-plane equivalence is promoted only at that exact
+N>=2 scope: lower coordinate traces are regular at a target height-one
+divisor iff there is no missing normalization branch. It does not prove the
+Keller-specific regularity premise, close TR-Keller, or close JC2.
 The BD-3 boundary-restriction screen is independently reviewed (152) and
 promoted only as an exact finite-Y_a control; it does not extend the Y_a
 normalizer contract to arbitrary JC2 sources.
