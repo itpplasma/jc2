@@ -3092,6 +3092,18 @@ nodes:
   - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g8_filter.py
   - research/r29-local-repeated-root-polar/27-triple-two-one-simple-zero-g8-luna-review.md
 
+- id: R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G9_FILTER
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: R27-A
+  depends_on: [R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G8_FILTER, R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE, R27_Q3_SMALLEST_POLAR_BUDGET]
+  statement: Record the exact g9 filter in the simple-zero double-root chart of the fixed normalized packet-13 q=3, ell=0, r=2 [3,2,1] cell.
+  result: "On H5!=0, Q9 has degree 75 and 2535 terms, with shared m=b*h residual degree 56 and 783 terms. On H5=0, P9 is cubic in C2 and Res_C2(P6,P9)=102400*h^30*q^14*m^2*R69, where R69 has degree 102 and 2073 terms and is coprime to J5, including the shared-band quotient. This is a finite filter only; later contacts and common zero loci remain open."
+  boundary: This is an exact-computation-scoped g9 filter, not a local bound or [3,2,1] closure. It remains restricted to the fixed packet-13 q=3, ell=0, r=2 cell and does not address other partitions, passports, source cells, r>2, ell=1, the immersed endpoint, or unrestricted JC2.
+  files:
+  - research/r29-local-repeated-root-polar/28-triple-two-one-simple-zero-g9-filter.md
+  - research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g9_filter.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

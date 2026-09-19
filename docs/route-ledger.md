@@ -986,6 +986,17 @@ common zeros and later contacts remain OPEN. The independent review repaired
 two exceptional-branch checker assertions to use total multivariate degree;
 the literal replay confirms the unit gcds.
 
+**R29 `[3,2,1]` simple-zero g9 filter — author checkpoint, 19 September 2026.**
+The exact continuation through `g9` keeps `H5!=0` and `H5=0` separate. The
+generic primitive `Q9` has degree/term count `(75,2535)` and, after the shared
+allocation `m=b*h`, the legal quotient has `(56,783)`. On `H5=0`, `P9` is
+cubic in `C2` with leading factor
+`-1280*h^15*m^2*q^7*(4*b*h*q+7*h*m-21*m*q)`, while
+`Res_C2(P6,P9)=102400*h^30*q^14*m^2*R69`; the residual `R69` has degree/term
+count `(102,2073)` and is coprime to `J5`, including after the shared-band
+factor removal. This is a finite filter only; independent review is pending,
+and later contacts/common zeros remain OPEN.
+
 **Generalization targets retained for after q=3.** The repaired fourfold
 calculations repeatedly have the same algebraic shape: if `E_1,...,E_N` are
 the required nonresonant Hensel contacts and `Lambda` is the product of the
