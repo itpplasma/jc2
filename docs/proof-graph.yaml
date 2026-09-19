@@ -1604,6 +1604,48 @@ nodes:
   - research/r30-general-polar-rules/87-terminal-mate-resonance-luna-review.md
   checker: research/r30-general-polar-rules/check_terminal_mate_resonance.py
 
+- id: R30_Q3_SOURCE_LEADING_FACE_SHADOW
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/88-q3-source-leading-face-shadow-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_SOURCE_LEADING_FACE_OBSTRUCTION, R30_Q3_OPPOSITE_FACE_KELLER_COUPLING]
+  statement: Test whether finite complete native Jacobian rows force the q=3 leading-face and prefix hypotheses by constructing exact source-shaped shadows.
+  result: "The explicit native family Q_N has J(P,Q_N)-1 vanishing to arbitrary displayed terminal depth, while preserving legal support, nonzero actual corners, finite face roots, and the beta-zero and nonconstant-prefix controls. No member is a Keller source."
+  boundary: "This is an exact finite-depth source-shaped obstruction, not a universal impossibility theorem for every row basis. It does not derive the leading-weight bounds, attained Q corner, finite P-face root, prefix behavior, or a source-to-chart bridge from a full RNS/Keller passport."
+  files:
+  - research/r30-general-polar-rules/85-q3-source-leading-face-shadow.md
+  - research/r30-general-polar-rules/check_q3_source_leading_face_shadow.py
+  - research/r30-general-polar-rules/88-q3-source-leading-face-shadow-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_source_leading_face_shadow.py
+
+- id: R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/89-q3-actual-q-mixed-polar-luna-review.md
+  lane: R27-A
+  depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R30_Q3_OPPOSITE_FACE_KELLER_COUPLING]
+  statement: Compute the actual native-Q image in the finite primary polar algebra for the sparse q=3,r=2 seed.
+  result: "The full mixed-polar identity excludes every literal native Q at scales m=1 and m=2, including zero-corner and degree-drop specializations: the required X^2 coefficient has no possible sigma^4 term at m=1 and no sigma^9 term at m=2. The same sparse P-only control has primary/opposite/affine orders 27/45/9."
+  boundary: "This is a fixed sparse-P restricted-image obstruction only. It does not cover m>=3, the enlarged retained-prefix family, arbitrary RNS/source data, a universal opposite capacity, or JC2."
+  files:
+  - research/r30-general-polar-rules/86-q3-actual-q-mixed-polar-obstruction.md
+  - research/r30-general-polar-rules/check_q3_actual_q_mixed_polar.py
+  - research/r30-general-polar-rules/89-q3-actual-q-mixed-polar-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_actual_q_mixed_polar.py
+
+- id: R30_P_ONLY_CAPACITY_SATURATION_CONTROL
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/90-capacity-saturation-family-luna-review.md
+  lane: R27-A
+  depends_on: [R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION]
+  statement: Audit an all-degree smooth P-only moving-center family that attains the rectangular infinity capacity while remaining mate-free.
+  result: "For P_n=y^(2n+2)(x*y^(2n)-1)^2+2*d*y*(x*y^(2n)-1), n>=1 and d!=0, the explicit Bezout certificate gives no affine critical points, the moving chart has P_n=v^2-d^2*t^(2n), the primary order is 8n+4, and the opposite excess equals the full rectangular submersion value 10n+3. The reviewed resonance obstruction excludes every polynomial mate."
+  boundary: "This is a P-only control and a refutation of an overbroad strict-capacity inference under the enlarged moving-prefix hypotheses. It is not an RNS/Keller source, does not refute the canonical-kernel theorem, and leaves resonant mate sectors and source transport open."
+  files:
+  - research/r30-general-polar-rules/capacity-saturation-family-20260919.md
+  - research/r30-general-polar-rules/check_capacity_saturation_family.py
+  - research/r30-general-polar-rules/90-capacity-saturation-family-luna-review.md
+  checker: research/r30-general-polar-rules/check_capacity_saturation_family.py
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A

@@ -1271,6 +1271,19 @@ R30_PRIMARY_INFINITY_FORMULA:
   provenance: gate-run
   result: PASS
   seconds: 1.16
+R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_primitive_primary_mechanism.py --suite all
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS primitive-primary mechanism exact controls
+  files:
+    research/r30-general-polar-rules/82-primitive-primary-mechanism-luna-review.md: 9aea896a9df2856cf49aac7a9a36c7e865d1efee56fd8a4f5beec7a7964f6f61
+    research/r30-general-polar-rules/check_primitive_primary_mechanism.py: f9d9e1131c22f198b411d914096041b058b13649512a419def69650305a5ce04
+    research/r30-general-polar-rules/primitive-primary-mechanism-author-proof-20260919.md: 52018048180c2276aad4da2feeca56e9e1e8f801ac94edbab7eda51c8d62c4c0
+  provenance: gate-run
+  result: PASS
 R30_PRIMITIVE_RETAINED_PREFIX_EXTENSION:
   cap_seconds: 300
   command:
@@ -1285,19 +1298,6 @@ R30_PRIMITIVE_RETAINED_PREFIX_EXTENSION:
   provenance: gate-run
   result: PASS
   seconds: 0.51
-R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_primitive_primary_mechanism.py --suite all
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS primitive-primary mechanism exact controls
-  files:
-    research/r30-general-polar-rules/primitive-primary-mechanism-author-proof-20260919.md: 52018048180c2276aad4da2feeca56e9e1e8f801ac94edbab7eda51c8d62c4c0
-    research/r30-general-polar-rules/check_primitive_primary_mechanism.py: f9d9e1131c22f198b411d914096041b058b13649512a419def69650305a5ce04
-    research/r30-general-polar-rules/82-primitive-primary-mechanism-luna-review.md: 9aea896a9df2856cf49aac7a9a36c7e865d1efee56fd8a4f5beec7a7964f6f61
-  provenance: gate-run
-  result: PASS
 R30_PRIMITIVE_RETAINED_PREFIX_GENERAL_FORMULA:
   cap_seconds: 300
   command:
@@ -1307,46 +1307,8 @@ R30_PRIMITIVE_RETAINED_PREFIX_GENERAL_FORMULA:
   expect: PASS primitive canonical retained-prefix general formula
   files:
     research/r30-general-polar-rules/80-primitive-retained-prefix-general-formula.md: c88f016cb75d7966cbb018a3ccafbc3f822c4417f60aeafd99f7583fccb0ebc8
-    research/r30-general-polar-rules/check_primitive_retained_prefix_general.py: 85e5da040787b85c57044d4b811eeb43240b3fe59d2695322fd021cdf2e901e5
     research/r30-general-polar-rules/84-primitive-retained-prefix-general-formula-luna-review.md: 5b904c559a1294694d6b3d182b9556984286cb705615ec746440aa95baed7220
-  provenance: gate-run
-  result: PASS
-R30_Q3_OPPOSITE_FACE_KELLER_COUPLING:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_opposite_face_full_keller_coupling.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS q=3 opposite-face full Keller leading coupling
-  files:
-    research/r30-general-polar-rules/79-q3-opposite-face-full-keller-coupling.md: 665f22c1042f72024984b198541b14880b20f942e4012473ce61ea7118c1623a
-    research/r30-general-polar-rules/check_q3_opposite_face_full_keller_coupling.py: af5c1dfcf3bbf39655747061b2c1e4b7f21d7af56fa3df7b70eb7b1df6f0e39f
-    research/r30-general-polar-rules/81-q3-opposite-face-full-keller-coupling-luna-review.md: a5d25acf49420883a1e89288889a4bb682d999f1d4b047d55863614de1f35b3f
-  provenance: gate-run
-  result: PASS
-R30_Q3_SOURCE_LEADING_FACE_OBSTRUCTION:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_source_leading_face_obstruction.py
-  cwd: .
-  date: '2026-09-19'
-  expect: 'PASS: q=3 source leading-face obstruction checks'
-  files:
-    research/r30-general-polar-rules/80-q3-source-leading-face-obstruction.md: f90c0e75a1e76bb15e5025ce5b75769b6643995f32d059c44300410569262b48
-    research/r30-general-polar-rules/check_q3_source_leading_face_obstruction.py: 265ac00a940ec200a7b0316d9dc6e34550541ddfa63d3d1cd36470d521076889
-    research/r30-general-polar-rules/83-q3-source-leading-face-luna-review.md: cda454529b88b40948e897257cc817fb74e5eaf4cfaf862f93bc11b4a9aa4768
-  provenance: gate-run
-  result: PASS
-R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_terminal_mate_resonance.py
-  cwd: .
-  expect: PASS exact terminal mate resonance controls; author theorem review pending
-  files:
-    research/r30-general-polar-rules/terminal-mate-resonance-20260919.md: a22c0e12c57a7117e83f5184a99a17efe0ae89f202aa24ad76303083da084070
-    research/r30-general-polar-rules/check_terminal_mate_resonance.py: a7b560f7686077de91adb8591f4024ae6fc66915e069ded63824e9a1aeb0235d
-    research/r30-general-polar-rules/87-terminal-mate-resonance-luna-review.md: 0c150b098bfea3bf5973cbbf03e73853fbeddb5af848940faabd946ac5e76a32
+    research/r30-general-polar-rules/check_primitive_retained_prefix_general.py: 85e5da040787b85c57044d4b811eeb43240b3fe59d2695322fd021cdf2e901e5
   provenance: gate-run
   result: PASS
 R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE:
@@ -1363,6 +1325,32 @@ R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE:
   provenance: gate-run
   result: PASS
   seconds: 3.97
+R30_P_ONLY_CAPACITY_SATURATION_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_capacity_saturation_family.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS capacity saturation family controls; author review pending
+  files:
+    research/r30-general-polar-rules/90-capacity-saturation-family-luna-review.md: ea33571b0de72c338c321a2f32f9888fac7e91d9cc2c44361ec9a38e5ff078fb
+    research/r30-general-polar-rules/capacity-saturation-family-20260919.md: 7ba2f865738d1fd73b507207e9291b84c7c503bd40d7efdf1ca061c6b9574910
+    research/r30-general-polar-rules/check_capacity_saturation_family.py: b7b58a271a4345c3ac8ae3777b90c6d28a7d246915a66f77852f66a5d70233e1
+  provenance: gate-run
+  result: PASS
+  seconds: 0.38
+R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_actual_q_mixed_polar.py
+  cwd: .
+  expect: 'PASS: exact finite-algebra mixed-polar obstruction and sparse opposite control'
+  files:
+    research/r30-general-polar-rules/86-q3-actual-q-mixed-polar-obstruction.md: 861fcdf3a5709b9c85989ce50c2505a93d4cff087264c284c2f1a45d07b92730
+    research/r30-general-polar-rules/89-q3-actual-q-mixed-polar-luna-review.md: 94a7240f208f0c9ab54e465bcda88eef6f532aeaa9848cb7bae269f80db207f6
+    research/r30-general-polar-rules/check_q3_actual_q_mixed_polar.py: 48d7ee58a10088499b0fcdb705e7a418eeb7ca56b7a6db580868d760df2ecfd8
+  provenance: gate-run
+  result: PASS
 R30_Q3_C0_DOUBLE_P7_FILTER:
   cap_seconds: 300
   command:
@@ -1428,6 +1416,19 @@ R30_Q3_LEADING_FACE_COUPLING:
   provenance: gate-run
   result: PASS
   seconds: 0.27
+R30_Q3_OPPOSITE_FACE_KELLER_COUPLING:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_opposite_face_full_keller_coupling.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS q=3 opposite-face full Keller leading coupling
+  files:
+    research/r30-general-polar-rules/79-q3-opposite-face-full-keller-coupling.md: 665f22c1042f72024984b198541b14880b20f942e4012473ce61ea7118c1623a
+    research/r30-general-polar-rules/81-q3-opposite-face-full-keller-coupling-luna-review.md: a5d25acf49420883a1e89288889a4bb682d999f1d4b047d55863614de1f35b3f
+    research/r30-general-polar-rules/check_q3_opposite_face_full_keller_coupling.py: af5c1dfcf3bbf39655747061b2c1e4b7f21d7af56fa3df7b70eb7b1df6f0e39f
+  provenance: gate-run
+  result: PASS
 R30_Q3_PREFIX_RETAINING_FAMILY_CONTROL:
   cap_seconds: 300
   command:
@@ -1486,6 +1487,31 @@ R30_Q3_SIMPLE_AT_DOUBLE_R10:
   provenance: gate-run
   result: PASS
   seconds: 54.27
+R30_Q3_SOURCE_LEADING_FACE_OBSTRUCTION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_source_leading_face_obstruction.py
+  cwd: .
+  date: '2026-09-19'
+  expect: 'PASS: q=3 source leading-face obstruction checks'
+  files:
+    research/r30-general-polar-rules/80-q3-source-leading-face-obstruction.md: f90c0e75a1e76bb15e5025ce5b75769b6643995f32d059c44300410569262b48
+    research/r30-general-polar-rules/83-q3-source-leading-face-luna-review.md: cda454529b88b40948e897257cc817fb74e5eaf4cfaf862f93bc11b4a9aa4768
+    research/r30-general-polar-rules/check_q3_source_leading_face_obstruction.py: 265ac00a940ec200a7b0316d9dc6e34550541ddfa63d3d1cd36470d521076889
+  provenance: gate-run
+  result: PASS
+R30_Q3_SOURCE_LEADING_FACE_SHADOW:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_source_leading_face_shadow.py
+  cwd: .
+  expect: PASS q=3 source-leading-face shadow controls
+  files:
+    research/r30-general-polar-rules/85-q3-source-leading-face-shadow.md: f956a4dbee6ce990021545726a821fdc3b6e1dc86573189db9bc35f2a976199a
+    research/r30-general-polar-rules/88-q3-source-leading-face-shadow-luna-review.md: 4957da4a7ca2aeba0c11504adb557c9ee6a8b77e2e345976721b1443cf3a72f0
+    research/r30-general-polar-rules/check_q3_source_leading_face_shadow.py: 25047e774de6f22b42e870c449b8757f690fae98ecebf795bb48fc8033609458
+  provenance: gate-run
+  result: PASS
 R30_Q3_SOURCE_MATE_ADAPTER_BLOCKER:
   cap_seconds: 300
   command:
@@ -1856,6 +1882,18 @@ R30_SHARED_BAND_ZERO_BUDGET:
   provenance: gate-run
   result: PASS
   seconds: 1.14
+R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_terminal_mate_resonance.py
+  cwd: .
+  expect: PASS exact terminal mate resonance controls; author theorem review pending
+  files:
+    research/r30-general-polar-rules/87-terminal-mate-resonance-luna-review.md: 0c150b098bfea3bf5973cbbf03e73853fbeddb5af848940faabd946ac5e76a32
+    research/r30-general-polar-rules/check_terminal_mate_resonance.py: a7b560f7686077de91adb8591f4024ae6fc66915e069ded63824e9a1aeb0235d
+    research/r30-general-polar-rules/terminal-mate-resonance-20260919.md: a22c0e12c57a7117e83f5184a99a17efe0ae89f202aa24ad76303083da084070
+  provenance: gate-run
+  result: PASS
 R30_TORIC_PRIMARY_CRITICAL_DETERMINANT:
   cap_seconds: 300
   command:

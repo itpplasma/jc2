@@ -1590,3 +1590,40 @@ classes therefore have no polynomial mate of any degree. The review confirms
 the recurrence, the source determinant and the exact scope. This does not
 transport the canonical normal form to arbitrary RNS inputs or translated
 prefixes, and it leaves `b | a*(k-1)`, `b=1`, and `k=1` open.
+
+## R30 q=3 source-leading-face shadows — 19 September 2026
+
+Notes 85/88 give an exact source-shaped finite-depth control. The native
+polynomials `Q_N` satisfy an explicit identity whose Jacobian defect vanishes
+to orders `6,14,22` at the checked depths, while support, actual corners,
+finite face roots, a beta-zero degree-drop embedding, and a nonconstant prefix
+remain visible. The displayed family is not Keller: its critical ideal is
+nonempty. The review narrows the conclusion to the displayed terminal
+filtration; it does not rule out a different complete-row argument. The first
+open implication remains full q=3 RNS plus `J=1` forcing the leading weights,
+attained Q corner, finite P-face root, and prefix behavior.
+
+## R30 q=3 actual-Q mixed-polar image — 19 September 2026
+
+Notes 86/89 compute the actual native-Q image for the sparse q=3,r=2 seed.
+In the rank-three primary algebra, the mixed identity forces
+`Delta*h2+72*kappa*sigma^(5m-1)=0`. Native support gives `h2=0` at `m=1`,
+and only sigma orders 1 through 7 at `m=2`, so both scales are excluded for
+nonzero Jacobian constant, including coefficient and degree-drop strata. The
+same sparse P-only control has primary/opposite/affine orders `27/45/9`.
+This is a fixed-P restriction; m>=3, retained-prefix P, source transport and
+any universal capacity statement remain open.
+
+## R30 P-only capacity saturation control — 19 September 2026
+
+Notes `capacity-saturation-family-20260919.md` and `90-capacity-saturation-family-luna-review.md`
+audit the all-degree family
+`P_n=y^(2n+2)(x*y^(2n)-1)^2+2*d*y*(x*y^(2n)-1)`. An explicit polynomial
+Bezout certificate gives no affine critical points; the moving chart is
+`v^2-d^2*t^(2n)`, the primary order is `8n+4`, and the opposite excess is
+exactly the full rectangular submersion value `10n+3`. The reviewed
+final-chart resonance obstruction rules out every polynomial mate. This is a
+P-only stress test: it refutes a strict capacity inference from moving-prefix
+geometry alone, but is neither a Keller source nor a refutation of the
+canonical-kernel theorem. The remaining source bridge and resonant mate
+sectors are explicit.

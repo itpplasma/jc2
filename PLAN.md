@@ -27,6 +27,8 @@ these are immutable audit anchors, not moving head pins.
 | Cofactor corrigendum 73/75 | The note-44 position spelling has been audited. Use the actual (u-a)^2-S*(u-a)+Pi source; do not launch the same repair again. |
 | Opposite-face coupling 79/81 | Full literal J(P,Q)=1 gives A0^m=kappa H0^2; odd mate scale excludes [3,3] and [3,2,1] at nonzero corners. Mate parity, degree drops, lower rows and source applicability remain open. |
 | Final-chart resonance 87 | The formal canonical chart forces b | h+1; on the primitive canonical kernel this excludes b not dividing a(k-1), independently of mate degree. Arbitrary RNS/source transport and resonant sectors remain open. |
+| q3 source/mate controls 85/88 and 86/89 | Full native-row shadows can persist to arbitrary displayed final depth, while the fixed sparse primary finite algebra excludes native Q scales m=1,2. Neither result supplies the missing source bridge or covers all mate scales. |
+| P-only capacity saturation 90 | A smooth all-degree moving-center family attains the full rectangular opposite budget but has no polynomial mate by final-chart resonance. Any useful capacity theorem must retain actual full-Keller/mate-image restrictions. |
 
 The q3 (u,v;r)=(2,3;2) family has u+v=5, below the recorded minimal-
 counterexample range under its exact reduction hypotheses. It is a laboratory.
@@ -61,6 +63,8 @@ Keep these query/live-set anchors in scope:
 `R30_Q3_TRIPLE33_LINKED_LOCAL_NORM`, `R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM`,
 `R30_Q3_OPPOSITE_FACE_KELLER_COUPLING`, `R30_PRIMITIVE_RETAINED_PREFIX_GENERAL_FORMULA`,
 `R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION`,
+`R30_Q3_SOURCE_LEADING_FACE_SHADOW`, `R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION`,
+`R30_P_ONLY_CAPACITY_SATURATION_CONTROL`,
 `R27_TRACE_RESIDUE_BRIDGE`,
 `R30_HERMITE_ABSORPTION_GAP`.
 
