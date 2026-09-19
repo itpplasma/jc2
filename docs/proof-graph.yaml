@@ -1347,6 +1347,8 @@ nodes:
   - research/r24-common-prefix/check_q3_separable_first_band.py
   - research/r24-common-prefix/12-q3-r2-general-first-band-resultant.md
   - research/r24-common-prefix/check_q3_r2_general_first_band.py
+  - research/r24-common-prefix/audit-20260919-sonnet-first-band.md
+  - research/r24-common-prefix/audit_20260919_sonnet_first_band.py
 
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
@@ -1362,6 +1364,8 @@ nodes:
   - research/r24-common-prefix/13-q3-smallest-source-polar-budget.md
   - research/r24-common-prefix/check_q3_smallest_polar_budget.py
   - research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md
+  - research/r24-common-prefix/audit-20260919-sonnet-polar-budget.md
+  - research/r24-common-prefix/audit_20260919_sonnet_polar_budget.py
 
 - id: R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION
   status: AUTHOR-PROOF

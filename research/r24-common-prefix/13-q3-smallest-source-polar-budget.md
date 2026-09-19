@@ -127,7 +127,7 @@ g(0,U)=2(U-1)(U+1)(3U^2-2).                          (7)
 The only common roots on the exceptional weighted line are `U=+1,-1`,
 and they are simple roots of `f(0,U)`.
 
-The root of `f(tau,U)=0` near either sign moves first at order
+The root of `f(tau,U)=0` near either sign moves at order at least
 `tau^6`. More precisely, for `epsilon=+-1`,
 
 ```text
