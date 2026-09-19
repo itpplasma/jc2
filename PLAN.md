@@ -24,8 +24,11 @@ These anchors do not promote an author result or old review.
 | Positive-pair certificate consumer | Implemented exact QQ Keller-pair checks, tracked generic-fiber ideal/basis certificates, full standard-monomial degree and all four inverse identities. Six positive controls pass; no degree-greater-than-one Keller pair was found. This consumer does not require the source-pencil cutoff. |
 | Positive trace cutoff control | The exact family `(xy,y^N)` shows the unrestricted dominant-generically-finite trace detector is sharp: all coordinate traces below `k=N` vanish while `Tr(x^N)=N*c^N/d` has a pole. Luna review 113 returns PASS WITH SCOPE after the `(0,0)` fiber wording repair. This is not a Keller-specific restriction. |
 | Irreducible-fiber time control | A target-sheared polynomial automorphism has smooth irreducible finite fibers but still has `eta=-dt` with a differential pole at its unique infinity point. Luna review 115 returns PASS WITH SCOPE. Irreducibility alone does not supply the one-place/genus/degree bridge for an arbitrary transformed Keller pair. |
-| Y1 reconstruction control | The explicit `Y1` boundary line lifts to a cubic regular candidate, but its Jacobian is nonconstant; with `P=q` fixed, the complete coordinate-degree-`<=2` target ansatz has an exact rank `9/10` obstruction to `Q_y=1`. Luna review 119 returns PASS WITH SCOPE. Higher degree and alternate boundary/surface extensions remain open. |
+| Y1 reconstruction control | The explicit `Y1` boundary line lifts to a cubic regular candidate, but its Jacobian is nonconstant; with `P=q` fixed, the complete coordinate-degree-`<=2` target ansatz has an exact rank `9/10` obstruction to `Q_y=1`. Luna review 119 returns PASS WITH SCOPE. Preserve this bounded result; the new all-degree screen below requires its own review. |
 | Source-linked families | AUTHOR superelliptic dual/torsion and vanishing-coefficient source bridge for displayed ansatzes. These are constructor controls, not arbitrary minimal-RNS coverage. |
+| Intrinsic time module, frontier 15f728ba | AUTHOR proof identifies `M_P=B/J(P,B)`, its full finite-value principal-part torsion, and the precise cyclic-class bridge required from the finite pencil. Not a whole-cokernel identification or uniform nonvanishing theorem. |
+| Trace-image point defect, frontier b1b0f116 | AUTHOR actual-source trace-module and all-moment node proofs; `T=Tr(B)` is not a ring. Compatible localization control remains. Forced mixed moments and all-singularity coverage are OPEN. |
+| All-degree reconstruction screen, frontier c3fd01e | AUTHOR proof eliminates all mate degrees for every `P` affine in one polynomial source coordinate on a proper affine enlargement of A2; in particular all affine-linear `P` in `q,w,r,s` on Y_a. No claim about genuinely higher-degree first coordinates. |
 
 The q3 weight sum 5 is a laboratory; a P-only weight sum at least 16 is not a
 Keller passport. Finite matrices and formal modules prove only their stated
@@ -71,7 +74,9 @@ seeds: `R27_Q3_SUBMERSION_COUPLED`, `R27_Q3_SMALLEST_POLAR_BUDGET`,
 3. Keep two discovery lanes on actual admissible sources: a source-uniform
    dual certificate and normalized coefficient poles/local Smith torsion on
    rationally compatible sources. Require a source-to-family map before using
-   a solved cyclic model and retain the 109 applicability boundaries.
+   a solved cyclic model and retain the 109 applicability boundaries. On an
+   established all-irreducible-fiber normalization, review/apply the new
+   torsion-free theorem instead of continuing to search for vertical torsion.
 4. Preserve Luna audit 110 as the scoped review of the time-degree/missing-sheet
    proof. Replay its exact checker; route actual polynomial-positive outputs to
    keller_pair_certificates.py and apply time_boundary_budget.py only to
@@ -84,6 +89,10 @@ seeds: `R27_Q3_SUBMERSION_COUPLED`, `R27_Q3_SMALLEST_POLAR_BUDGET`,
 6. Use source-linked superelliptic and vanishing-coefficient calculations as
    constructor controls. Review field/Eisenstein, character projection, pole,
    annihilator, A=0 and a=1 boundaries before any relevance promotion.
+7. Integrate the cross-domain packets through section F below. Keep active
+   workers and their write scopes; assign only missing obligations, not new
+   copies of the same native, trace, or Y1 experiment. Review RC first to avoid
+   wasting computation on a fixed-P degree escalation already excluded on paper.
 
 ## A. Source coverage
 
@@ -127,7 +136,6 @@ rational mate is consistency of (C_Pa=e_0); polynomial descent requires the
 normalized rational solution to have polynomial z-coefficients. The target
 ideal (I_P=\{h:h e_0\in C_P C[z]^n\}) and gcd/minor ratio are exact target
 certificates, not a claim that (I_P\ne(1)) for every noncoordinate source.
-
 Keep rational-positive, formal-but-nonrational, polynomial, coordinate,
 non-Keller, degree-drop and common-power controls distinct. A resource cap is
 not a mathematical result, and cokernel dimension does not force ([e_0]\ne0).
@@ -185,20 +193,62 @@ Max review; Astra Max is reserved for repeated Luna failure or a route change.
 
 | Lane | Object and deliverable | Stop condition |
 | --- | --- | --- |
-| A native obstruction | Actual source coefficients imply a rational dual, normalized torsion/pole coefficient, or a complete vanishing-locus descent for `C_P`/`I_P`. | The certificate is a known identity or assumes its own nonvanishing; return that precise locus. |
-| B positive traces | First result: the exact non-Keller family `(xy,y^N)` proves that the unrestricted detector endpoint `1<=j<=nu` is sharp; Luna review 113 passes with scope. Next ask for a Keller-specific pole cancellation/regularity lemma using the original plane, not a lowered cutoff. | Dominance or curve arithmetic alone leaves a trace pole; preserve the countercontrol. |
-| C whole-surface geometry | Compactify the actual plane map and identify a boundary realizability restriction beyond the curve budget; topology at infinity must interact with the map. | The invariant is only a Newton/Euler tree or simple connectedness; retire that formulation. |
-| D irreducible-fiber normalization | First control: target-sheared automorphisms have smooth irreducible finite fibers but retain the infinity differential pole; Luna review 115 passes with scope. Next seek a genuinely non-automorphic source restriction on genus, ends, or mate degree without restoring RNS assumptions. | A lost RNS hypothesis is silently reused or irreducibility is declared sufficient. |
+| A native obstruction | Actual source coefficients imply a rational dual, normalized torsion/pole coefficient, or a complete vanishing-locus descent for `C_P`/`I_P`; use IT-3 for the intrinsic cyclic bridge. | The certificate is a known identity or assumes its own nonvanishing; return that precise locus. |
+| B positive traces | Preserve 112/113 and the quasi-finite N-1 scope separately. Review the new actual-source trace module and node mixed moments, then seek a source-forced forbidden coefficient. | Dominance, curve arithmetic or a trace module alone leaves compatible poles; preserve T_0 and do not multiply scalar traces as ring elements. |
+| C whole-surface geometry | Compactify the actual plane map and identify a boundary realizability restriction beyond the curve budget; connect actual normalizer sections to TR-4/5, not just a boundary graph. | The invariant is only a Newton/Euler tree or simple connectedness; retire that formulation. |
+| D irreducible-fiber normalization | Preserve 114/115. Review IT-1/4 and seek an ambient restriction on the torsion-free time class/connection, genus, ends or mate degree without restoring RNS assumptions. | Lost RNS hypotheses are reused, irreducibility is declared sufficient, or the Kummer connection control is incorrectly excluded. |
 | E parameter components | In a bounded-degree Jacobian-one component, prove dominance plus generic invertibility or construct a certified noninvertible component; tangent counts alone do not suffice. | A single automorphism or a specialization is treated as component-wide evidence. |
-| F reconstruction | First bounded result: the realized `Y1` boundary line gives a degree-3 candidate rejected by the full pair certifier, and the complete coordinate-degree-`<=2` regular extension has a rank `9/10` Keller obstruction; Luna review 119 passes with scope. Next vary degree or boundary only if the coefficient extension remains a genuinely new target. | A rational/local/boundary object is reported as a Keller counterexample. |
+| F reconstruction | Preserve 118/119. Review the all-degree RC screen before more CAS: fixed P=q and every source-affine first component are excluded, regardless of Q degree. Reuse the existing solver on a genuinely different higher-degree P after submersion/boundary screening. | A rational/local/boundary object is reported as a Keller counterexample, or the Q cap is raised for a first component already excluded by RC. |
 
 Lanes B--F complement the native lane rather than adding prerequisites to the
 same proof. Keep the six-lane queue subordinate to the live frontier and sync
 `PLAN.md`, the proof graph and route ledger only after a real evidence delta.
 
+### F. Cross-domain intervention: small obligations with actual consumers
+
+Read only the needed packet under
+`research/r30-general-polar-rules/frontier-cross-domain-20260919/`:
+`01-intrinsic-time-module-and-fiber-torsion.md`,
+`02-trace-image-point-defect-and-node-moments.md`, and
+`03-all-degree-reconstruction-screen.md`.
+These are author proofs, not additional live dashboards. Preserve the newer
+frontier-native-fiber-trace proofs and every existing Luna review. The current
+owner request assigns ALL CAS, exact-computation implementation, replay and
+gate execution to Luna; frontier work supplies candidate mathematics.
+
+| Obligation | Existing lane / role | Required output and boundary |
+| --- | --- | --- |
+| RC-1 | F / fresh review | Review both all-degree theorems and the literal Y_a application. If accepted, close P=q for every Q degree; retain 119 as bounded provenance. |
+| RC-2/3 | F / existing CAS worker | Add a regression, then choose a new source with actual deg_x>=2 and no certified coordinate reduction. Do not duplicate 118 or merely increase its Q cap. |
+| IT-1 | A/D / fresh review | Check snake sequence, lifted component idempotents and every t^k transition. Separate full principal-part torsion from the finite pencil's Smith factors. |
+| IT-2 | A / CAS worker | Export exact lifted-idempotent identities at k=1,2,3,4 for P=x+x^2y and a coordinate; reuse existing native examples. |
+| IT-3 | A / proof worker | Prove native completeness for delta(q)=h(P) for every h, not only h=1; conclude a CYCLIC class isomorphism, never full-cokernel isomorphism. |
+| IT-4/5 | D / proof then discovery | Check the connection argument against Dimca--Saito and retain nonintegral Kummer control. A bijective derivative or regular singularity alone is not an obstruction. Seek an extra ambient constraint. |
+| TR-1/2 | B / separate fresh reviews | Review the global D-module/point-defect chain and the elementary node proof separately. The latter must retain the target-coordinate unit and explicit finite precision. |
+| TR-3 | B / CAS worker | Implement bounded mixed-pole projection and multiplier jets with proved M,N,K; test T_0=A[1/U]+A[1/V], not only formal root lists. |
+| TR-4 | C/F / geometry worker | Determine the actual finite-normalizer section module O_Y(kE), with retained divisors and completion/base-change hypotheses. A local fraction alone is not an original source polynomial. |
+| TR-5 | B/C/F / discovery | Use source multiplication and trace matrices to force one prohibited mixed coefficient, or return a compatible source algebra. T_F is not a ring. |
+| TR-6/7 | B/C / discovery | Extend node test to cusps/tangencies/infinity and prove source coverage. Do not label a node theorem universal. |
+| HIST/LIT | One shared synthesis worker | Audit historical first gaps and primary literature once, cache exact theorem/hypothesis adapters, and send only new producers to discovery workers. No repeated whole-repo rereads per small task. |
+
+First validate RC to avoid wasted computation; IT-3 and the elementary TR-2
+are independent next tasks. A fresh reviewer is distinct from the author and
+from a checker replay. Assign existing workers these refinements after checking
+their actual artifacts/heads; this plan does not assert agents were contacted.
+
+For each red universal target, retain its quantifiers and divide the attempted
+proof into: representation of the actual source; a new invariant/inequality;
+a local obstruction; exceptional-stratum coverage; and the existing terminal
+consumer. A child is useful only if its conclusion discharges a named parent
+hypothesis. Splitting a red theorem into many yellow tasks does not prove it.
+After two materially different failed mechanisms plus repair, send frontier
+the exact surviving locus and controls; do not repeat the same CAS at larger
+caps. Keep one clean-room cross-domain discovery effort separate from routine
+review, using precise object-based searches that exclude conjecture names.
+
 ## Verification and handoff
 
-The new replay is
+The existing replay is
 
     python3 research/r30-general-polar-rules/check_time_degree_and_pair_certificates.py
 
@@ -211,6 +261,12 @@ checkpoint; the local checkout was partial and github.com DNS failed. Luna
 audit 110 independently reviews the curve/plane chain and returns PASS WITH
 SCOPE. It does not review the finite implementation as a second code path and
 does not promote the receipt to a full-gate or source-uniform PASS.
+
+The cross-domain author packets have NO new execution receipt or independent
+review yet. Luna should run targeted checks and the full gate in its complete
+checkout, register transitive coverage, and integrate graph nodes only at their
+actual evidence status. Author mathematics can be explored conditionally while
+review proceeds. No old frozen status is promoted by the new plan.
 
 Run focused checkers and `python3 scripts/gate.py --freeze` before substantive
 pushes; restore generated `docs/proof-map/proof-map.tex`. Preserve concurrent
