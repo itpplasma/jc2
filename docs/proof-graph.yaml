@@ -3020,6 +3020,20 @@ nodes:
   - research/r30-general-polar-rules/check_q3_two-two-two_two_zero_g56_generic.py
   checker: research/r30-general-polar-rules/check_q3_two-two-two_two_zero_g56_generic.py
 
+- id: R30_Q3_TWO_TWO_TWO_TWO_ZERO_MIDPOINT_G56
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/21-q3-two-two-two-two-zero-midpoint-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_TWO_TWO_ZERO_G6_CONTROLS, R30_Q3_TWO_TWO_TWO_NEXT_CONTACT]
+  statement: Exclude the literal q=3 [2,2,2] two-simple-zero B0 midpoint stratum h=2*k by rank-deficient J2/J3 compatibility and exact later contacts.
+  result: "Legal scaling by k normalizes the midpoint to roots p,p+2,p+1 while retaining p=a/k. The augmented J2/J3 minors force p*(p+2)=0 without dividing the rank-drop factor. Exact g5 Groebner systems leave only legal survivors (p,T,t)=(0,-32/3,4) and (-2,32/3,-4); at both positions both root g6 values are nonzero, so both contacts are 6, contradicting the bridge budget I_p+I_(p+2)=23."
+  boundary: "Conditional on the literal packet-13 reconstruction, affine submersion, and fixed 24-unit budget. This covers only h=2*k in the two-simple-zero pattern; the generic h!=2*k chart is a separate node, other partitions/passports, finite fields, and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/20-q3-two-two-two-two-zero-midpoint.md
+  - research/r30-general-polar-rules/21-q3-two-two-two-two-zero-midpoint-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-two-two_two_zero_midpoint.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-two_two_zero_midpoint.py
+
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md
