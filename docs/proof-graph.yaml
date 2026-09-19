@@ -3076,6 +3076,20 @@ nodes:
   - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py
 
+- id: R30_Q3_TWO_TWO_ONE_ONE_G56_RANKDROP
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION]
+  statement: Filter the legal S=1 rank-drop strata of the q=3 [2,2,1,1] two-double-zero chart by the simultaneous g5 and g6 contact system.
+  result: "At a=0 and a=-1, the literal rank-three J2/J3 packet has one free coefficient and legal divisor D=T*p*(1-4*p)*L. The g5-only saturation is non-unit and remains OPEN; adjoining both g6 equations returns [-1] in each stratum. Thus simultaneous g5=g6 at both marked double roots is excluded at this finite contact order."
+  boundary: "The asymmetric later-contact allocations, the generic S!=1 chart, contacts beyond g6, other partitions/passports, and unrestricted JC2 remain open; the finite g5+g6 filter is not full rank-drop closure."
+  files:
+  - research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop.md
+  - research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
+
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md
