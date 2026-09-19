@@ -3341,35 +3341,37 @@ nodes:
 
 
 - id: R30_POLAR_BRANCH_EULER_IDENTITY
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-polar-euler-shared-band-review/165-polar-euler-shared-band-review.md
   cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-polar-branch-euler-identity.md
   lane: R27-A
   depends_on: [R29_Q3_UNIFORM_FOURFOLD_AUDIT]
   statement: On every normalized local branch of F=Psi_v=0 with s=tau^n, the second polar restricts as G=M*phi-(tau/n)*phi', so the Euler-resonant coefficient k=M*n vanishes and local intersection is obtained by summing the first nonresonant orders over every normalized branch with multiplicity.
-  result: The identity gives branch-complete accounting and exactly replays the audited fourfold witnesses as 7=4+3 and 9=4+5 using the two necessary charts.
-  boundary: Elementary local identity only; it does not prove a fourfold bound or any JC2 sector closure.
+  result: "Fresh Luna review 165 replays the Euler restriction on 16 ramified and 6 unramified branches, including the sole resonance at k=M*n, and confirms the branch-multiplicity accounting and fourfold witnesses 7=4+3 and 9=4+5 at the supplied normalized-branch scope."
+  boundary: "The identity remains conditional on complete normalized branches, finite intersection and no common component, and does not itself provide complete global/projective branch accounting, a fourfold bound or any JC2 sector closure."
   files:
   - research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md
   - research/r30-general-polar-rules/check_general_polar_rules.py
   - research/r30-general-polar-rules/review-20260919-sonnet-polar-branch-euler-identity.md
   - research/r30-general-polar-rules/review_20260919_sonnet_polar-branch-euler-identity.py
+  - research/r30-general-polar-rules/165-polar-euler-shared-band-review/165-polar-euler-shared-band-review.md
   checker: research/r30-general-polar-rules/check_general_polar_rules.py
 
 - id: R30_SHARED_BAND_ZERO_BUDGET
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-polar-euler-shared-band-review/165-polar-euler-shared-band-review.md
   cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-shared-band-zero-budget.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY]
   statement: For Psi=A(v)+sB(v)+O(s^2), a root of A of multiplicity h has I=h-1 when B(a)!=0, and for h>=3 has I=h when B(a)=0,B'(a)!=0; hence I>h forces ord_a(B)>=2 and distinct roots compete for the same finite-degree B zero budget.
-  result: The companion checker gives 36 exact resultant replays over several M and h values. The general statement rests on the displayed smooth-branch leading-term proof, not the finite tests.
-  boundary: B identically zero and the h=2 simple-zero stratum are separate; later bands may still raise contact.
+  result: "Fresh Luna review 165 passes the first-band rules and the necessary 2H+D<=deg B zero-budget condition on ten simultaneous multi-root instances, with the explicit higher-order omitted-stratum control I=6."
+  boundary: "B identically zero, h=2 simple-zero, ord_a(B)>=2, later bands and global conversion remain separate; the first-band budget does not by itself give a total contact-capacity or global absorption theorem."
   files:
   - research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md
   - research/r30-general-polar-rules/check_general_polar_rules.py
   - research/r30-general-polar-rules/review-20260919-sonnet-shared-band-zero-budget.md
   - research/r30-general-polar-rules/review_20260919_sonnet_shared-band-zero-budget.py
+  - research/r30-general-polar-rules/165-polar-euler-shared-band-review/165-polar-euler-shared-band-review.md
   checker: research/r30-general-polar-rules/check_general_polar_rules.py
 
 - id: R30_PRIMARY_INFINITY_FORMULA
@@ -4264,6 +4266,20 @@ nodes:
   files:
   - research/r30-general-polar-rules/31-fiber-labeled-polar-delta-programme.md
 
+- id: R30_FIBER_LABELED_NONMORSE_BINOMIAL_CONVERSION_CONTROL
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md
+  lane: R27-A
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_FIBER_LABELED_VALUATION_LEMMA]
+  statement: "For the coprime binomial-Euler family Psi=v^(m+1)/(m+1)-s^q v with Mm>q(m+1), compute the ramified fiber delta contribution from the labelled polar order N and ramification n."
+  result: "Fresh Luna review passes the exact family, seven coprime replays and the independent Milnor-quotient dimension check; it confirms delta=(N-n+1)/2 and the m=3,q=2 correction to floor(N/2)."
+  boundary: "A bounded single-edge/binomial family with one reduced polar branch and e=1 only. Arbitrary native branches, multiple polar branches or multiplicities, several Newton edges, collisions, nonreduced factors and global source transfer remain open."
+  files:
+  - research/r30-general-polar-rules/165-fiber-delta-repair/165-euler-binomial-nonmorse-conversion.md
+  - research/r30-general-polar-rules/165-fiber-delta-repair/check_euler_binomial_nonmorse_delta.py
+  - research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md
+  checker: research/r30-general-polar-rules/165-fiber-delta-repair/check_euler_binomial_nonmorse_delta.py
+
 - id: R30_FIBER_LABELED_VALUATION_LEMMA
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/45-fiber-labelled-valuation-lemma-luna-review.md
@@ -4599,6 +4615,18 @@ nodes:
   files:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-astra-essential-jet-contraction-author.md
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/163-y2-essential-jet-review/163-y2-essential-jet-review.md
+
+- id: R30_Y2_G1_NONMONIC_SOURCE_ADAPTER_CONTROL
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/06-astra-g1-source-adapter-luna-review.md
+  lane: R27-G
+  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
+  statement: "The displayed nonmonic g=n=n0=1 source-adapter control has normalized curve primitives, source collisions and a finite escaping end, while its full polynomial Jacobian fails the Keller identity at the selected boundary."
+  result: "Fresh Luna review passes the curve normalization, node pairing, primitive identities, local fibre length and generic horizontal-degree calculations, and independently verifies the full Jacobian defect and boundary valuation."
+  boundary: "Deliberately non-Keller control only: it does not supply a full quasi-finite map, actual retained-prime ideal, complete multibranch source record, or endpoint contradiction. The remaining g=n=1 survivor still requires the whole-source equation J=1."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/06-astra-g1-source-adapter.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/06-astra-g1-source-adapter-luna-review.md
 
 - id: R30_Y2_KUMMER_BOUNDARY_POLYNOMIALIZATION
   status: INDEPENDENT-PASS
@@ -4936,6 +4964,21 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/check_y1_common_record.py
+
+- id: R30_Y1_COORDINATE_KUMMER_VANKAMPEN_ADAPTER_CONTROL
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md
+  lane: R27-C
+  depends_on: [R30_Y1_COMMON_SOURCE_RECORD_INTERFACE, R30_GLOBAL_RETAINED_MERIDIAN_FILLING]
+  statement: "For the literal non-Keller coordinate map (P,Q)=(x^3,y) and D=V(PQ), construct a complete source-faithful finite-etale cover record with based van-Kampen meridians, subgroup H and transported infinity word."
+  result: "After the scoped word repair, fresh Luna review passes the rank-three etale algebra, Gamma=<a,b|[a,b]=1>, transitive 3-cycle monodromy, H=<a^3,b>, finite-boundary words E_P=alpha=a^3 and E_Q=beta=b, and the separate formal source relation gamma=(alpha beta)^(-1)."
+  boundary: "Deliberately non-Keller bounded control. The target infinity meridian c=(a b)^(-1) has no based closed lift in this cover; gamma is only a formal source-lattice relation. The packet does not realize a hypothetical Keller nonproper divisor, provide a general singular-divisor van-Kampen algorithm, or produce a universal H_fill quotient or JC2 contradiction."
+  files:
+  - research/r30-general-polar-rules/165-y1-source-record-adapter/165-coordinate-kummer-vankampen-adapter.md
+  - research/r30-general-polar-rules/165-y1-source-record-adapter/check_coordinate_kummer_vankampen_adapter.py
+  - research/r30-general-polar-rules/165-y1-source-record-adapter/coordinate-kummer-vankampen-receipt.json
+  - research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md
+  checker: research/r30-general-polar-rules/165-y1-source-record-adapter/check_coordinate_kummer_vankampen_adapter.py
 
 - id: R30_GF3_SOURCE_FILLING_INTERFACE
   status: EXACT-COMPUTATION-SCOPED

@@ -1351,6 +1351,7 @@ R30_POLAR_BRANCH_EULER_IDENTITY:
     research/r30-general-polar-rules/check_general_polar_rules.py: 2959ac48d78d26ed10ba488da1961db96b1d83eaa7d3d1627d2528db7a7eee59
     research/r30-general-polar-rules/review-20260919-sonnet-polar-branch-euler-identity.md: 6535a78543d5f796c4f1b3919f1bb6a36ea0c032efb3ba37664e2e06fc0c90e2
     research/r30-general-polar-rules/review_20260919_sonnet_polar-branch-euler-identity.py: a6278119f114e08b89351564cf9fe211a6230c32c4a103503c5e90252ae07c01
+    research/r30-general-polar-rules/165-polar-euler-shared-band-review/165-polar-euler-shared-band-review.md: 9a652f7c8f200356afc6e7a8dff131238942ef37959414ea6ffcf299cbf9dac0
   provenance: gate-run
   result: PASS
   seconds: 1.13
@@ -2093,6 +2094,7 @@ R30_SHARED_BAND_ZERO_BUDGET:
     research/r30-general-polar-rules/check_general_polar_rules.py: 2959ac48d78d26ed10ba488da1961db96b1d83eaa7d3d1627d2528db7a7eee59
     research/r30-general-polar-rules/review-20260919-sonnet-shared-band-zero-budget.md: fd025c68338e50629d48ff22d3c012ea85cb77145e5eab33a1a1e9057320346f
     research/r30-general-polar-rules/review_20260919_sonnet_shared-band-zero-budget.py: 40bdab497fc6b75aa2f681ce345e702af511dcb6215e1632f3d991f3cd1585e4
+    research/r30-general-polar-rules/165-polar-euler-shared-band-review/165-polar-euler-shared-band-review.md: 9a652f7c8f200356afc6e7a8dff131238942ef37959414ea6ffcf299cbf9dac0
   provenance: gate-run
   result: PASS
   seconds: 1.14
@@ -2603,3 +2605,28 @@ R30_GF3_SOURCE_RECORD_GAP_UNDERDETERMINATION:
   provenance: gate-run
   result: PASS
   seconds: 0.1
+R30_FIBER_LABELED_NONMORSE_BINOMIAL_CONVERSION_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/165-fiber-delta-repair/check_euler_binomial_nonmorse_delta.py
+  cwd: .
+  expect: PASS scoped Euler/binomial non-Morse delta conversion
+  files:
+    research/r30-general-polar-rules/165-fiber-delta-repair/165-euler-binomial-nonmorse-conversion.md: e5dd9a26d8cf30a3bf7c6f7386548377c7920e067a877b8cd5f4ba8ce0d804c9
+    research/r30-general-polar-rules/165-fiber-delta-repair/check_euler_binomial_nonmorse_delta.py: 51f49ec99213f86f628949c68757c0ebc63ae8c250bce416c3146221045630df
+    research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md: 88e8df3b9fde9757221d5a432994dbfbcba242cacc988dd11c397abf5838430b
+  provenance: gate-run
+  result: PASS
+R30_Y1_COORDINATE_KUMMER_VANKAMPEN_ADAPTER_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/165-y1-source-record-adapter/check_coordinate_kummer_vankampen_adapter.py
+  cwd: .
+  expect: PASS_EXACT_SOURCE_FAITHFUL_COORDINATE_KUMMER_ADAPTER_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/165-y1-source-record-adapter/165-coordinate-kummer-vankampen-adapter.md: 54878e16fbb5b376bea948ac1aef3a0b4d80d326f5994257c38dc0b5b8c2459b
+    research/r30-general-polar-rules/165-y1-source-record-adapter/check_coordinate_kummer_vankampen_adapter.py: 816821cff7fc50a3f5c00d3b998506e3bf1fa7330eacbf55980ca6b2d4b295e9
+    research/r30-general-polar-rules/165-y1-source-record-adapter/coordinate-kummer-vankampen-receipt.json: 11806cd63ca745267715607996802bf7dcc21f0349af3f4d3bd00aa2f14765f6
+    research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md: 3efd94e8b85ffc97d62119e3df68d24105ee096f3aca21e44131fa08f417f273
+  provenance: gate-run
+  result: PASS

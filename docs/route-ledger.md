@@ -2375,3 +2375,59 @@ Keller common record, filling quotient, transport-independence theorem or JC2
 obstruction. The exact remaining adapter is a genuine Keller source whose
 branch divisor lies in its nonproper divisor with based `(Gamma,H)` paths and
 retained labels.
+
+## Y2 nonmonic g=n=1 source-adapter control (fresh Luna review)
+
+The concurrent nonmonic `g=n=n0=1` construction is now independently audited
+as a control. The normalized curve has the stated `C*` parameter, two paired
+ordinary nodes, the displayed primitive identities, finite local fibre length,
+and generic/central horizontal degree one. The full polynomial Jacobian is
+not constant: its value vanishes at the selected boundary and its auxiliary
+axis leading term has the recorded nonzero linear factor. Thus the control
+cannot be promoted to a Keller source.
+
+Its exact value is adversarial: normalized curve primitives and first
+normal-order data do not replace the whole-source equation `J=1`. The actual
+retained ideal, complete quasi-finite/multibranch record, and a source-uniform
+positive-essential contradiction remain open.
+
+## R30 Euler/shared-band review 165
+
+Fresh Luna Max review 165 independently replays the normalized-branch Euler
+identity on ramified and unramified controls, confirms that the only Euler
+resonance is the coefficient order `k=M*n`, and checks branch-multiplicity
+accounting together with the fourfold `7=4+3` and `9=4+5` witnesses. The
+same review passes the first-band contact rules and the necessary simultaneous
+zero budget `2H+D <= deg(B)` on ten multi-root instances, including an
+explicit higher-order omitted-stratum control.
+
+These are local/selected-chart results. Complete projective branch accounting,
+later-band effects, and conversion of the first-band budget into a global
+contact-capacity or polar-absorption theorem remain open.
+
+## R30 bounded ramified delta conversion
+
+The new binomial-Euler family
+`Psi=v^(m+1)/(m+1)-s^q*v`, with coprime `m,q` and `M*m>q*(m+1)`, gives a
+source-independent warning correction in one explicit non-Morse family. Its
+labelled polar order is `N=q*(m+1)`, ramification is `n=m`, and the fiber
+union formula gives `delta=(N-n+1)/2`; the checker passes seven coprime
+instances and recovers the earlier `m=3,q=2` warning. Fresh Luna review 165
+passes it at this bounded scope. It does not
+reduce arbitrary native branches, multiple Newton edges, collisions or
+nonreduced fibers to the binomial model.
+
+## Y1 coordinate/Kummer van-Kampen adapter
+
+The literal non-Keller control `(P,Q)=(x^3,y)` over `D=V(PQ)` now supplies a
+complete bounded source-faithful adapter after Luna review 165 repaired its
+word bookkeeping: the rank-three finite-etale algebra,
+`Gamma=<a,b | [a,b]=1>`, infinity relation `abc=1`, transitive monodromy,
+`H=<a^3,b>`, and based finite-boundary words are all checked exactly. The
+target infinity meridian `c=(a*b)^(-1)` has no based closed lift in this
+degree-three cover; `gamma=(alpha*beta)^(-1)` is retained only as a formal
+source-lattice relation, not as an infinity lift. This is a bounded adapter
+control, not a Keller source. The missing general step is to obtain the same
+data from the actual nonproper divisor and finite normalization of a
+hypothetical Keller pair, with certified paths, retained/missing labels and
+any projective source-boundary word.
