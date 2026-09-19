@@ -621,6 +621,7 @@ nodes:
 - id: R17_SLOPE_ONE_SECTOR_CLOSED
   status: INDEPENDENT-PASS
   review: research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+  cross_model_review: research/r17/slope-one-support-wedge/review-20260919-sonnet-slope-one-sector-closed.md
   depends_on: [RNS_RECTANGULAR_RESIDUAL]
   statement: "The slope-one mixed sector of RNS has no polynomial Keller solution. On a Keller pair the polynomial identity dR = Q dP + kappa x dy holds with R and A_F explicit integrals; on a normalized fibre branch through a nonzero face root the exact differential contributes zero residue while Res(kappa x dy) = -kappa e alpha is nonzero."
   result: "Individual-place, and it survives ARBITRARY root multiplicity - the first mechanism here that handles repeated faces rather than avoiding them."
@@ -629,15 +630,20 @@ nodes:
   files:
   - research/r17/slope-one-support-wedge/02-wedge-terminal-theorem-or-control.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+  - research/r17/slope-one-support-wedge/review-20260919-sonnet-slope-one-sector-closed.md
+  - research/r17/slope-one-support-wedge/review_20260919_sonnet_slope_one_sector_closed.py
 
 - id: R17_LIOUVILLE_RESIDUE_INVARIANT
   status: INDEPENDENT-PASS
   review: research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+  cross_model_review: research/general-pq-carry-20260911/r16/c0-terminal-referee/review-20260919-sonnet-liouville-residue-invariant.md
   statement: "For every normalized branch gamma of a fibre of a polynomial Keller pair, Res_gamma(x dy) = 0; and for any polynomial source automorphism Phi=(X,Y) with J(Phi)=delta, X dY - delta x dy is exact, so Res(X dY) = delta Res(x dy)."
   result: "Vanishing versus non-vanishing of the Liouville residue is invariant under every legal polynomial source automorphism, so no hidden source change can manufacture or destroy it. A genuinely global, non-weight-homogeneous invariant."
   review_note: "R16-C0 checkpoint 13."
   files:
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/review-20260919-sonnet-liouville-residue-invariant.md
+  - research/general-pq-carry-20260911/r16/c0-terminal-referee/review_20260919_sonnet_liouville_residue_invariant.py
 
 - id: R17_RESIDUE_METHOD_BOUNDARY
   status: OPEN
@@ -1629,6 +1635,7 @@ nodes:
   lane: R28
   owner: master
   review: pending
+  cross_model_review: research/r28-integrable-systems/review-20260919-sonnet-newton-edge-time-residue-filter.md
   depends_on:
   - R28_GENERIC_TIME_DICHOTOMY
   statement: In a projective infinity chart let Phi(s,Y)=s^D(P(1/s,Y/s)-p). For a compact local Newton edge from (i0,j0) to (i1,j1), with Delta_i=i1-i0>0, Delta_j=j0-j1>0, h=gcd(Delta_i,Delta_j), and a simple nonzero edge root, the canonical time form has order R_E/h-1 where R_E=(D-2-i0)Delta_j-(j0-1)Delta_i.
@@ -1637,6 +1644,8 @@ nodes:
   files:
   - research/r28-integrable-systems/05-newton-edge-time-residue-filter.md
   - research/r28-integrable-systems/check_newton_edge_time_residue.py
+  - research/r28-integrable-systems/review-20260919-sonnet-newton-edge-time-residue-filter.md
+  - research/r28-integrable-systems/review_20260919_sonnet_newton_edge_time_residue_filter.py
 
 - id: R24_FIRST_LEAKAGE_DIVISIBILITY
   status: OPEN
