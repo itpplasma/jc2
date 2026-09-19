@@ -687,3 +687,17 @@ R30_TORIC_PRIMARY_CRITICAL_DETERMINANT:
   provenance: gate-run
   result: PASS
   seconds: 0.28
+R30_TWO_SMOOTH_HERMITE_LEAKAGE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 two-smooth-root Hermite leakage obstruction
+  files:
+    research/r30-general-polar-rules/11-two-smooth-hermite-leakage-obstruction.md: 382dc6e9be4c95998a447fcf36ba14505d1021a2c6a7b20d27b057cbde8687d4
+    research/r30-general-polar-rules/12-two-smooth-hermite-leakage-obstruction-luna-review.md: 4949ae52f7736bca0790ac10d33450b560332c093b5121070ea23c2f5ce974d1
+    research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py: ed025bd8f1fd1f4047fe77e0c4e033ce1acec9c9db200c2d5914b5af7aa75cc9
+  provenance: gate-run
+  result: PASS
+  seconds: 0.73

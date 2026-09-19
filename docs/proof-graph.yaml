@@ -2923,8 +2923,8 @@ nodes:
   checker: research/r30-general-polar-rules/check_contact_staircase_hermite.py
 
 - id: R30_TWO_SMOOTH_HERMITE_LEAKAGE
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/12-two-smooth-hermite-leakage-obstruction-luna-review.md
   lane: R27-A
   depends_on: [R30_CONTACT_STAIRCASE_HERMITE, R30_HERMITE_ABSORPTION_GAP]
   statement: Test whether two smooth repeated-root branches can satisfy the lower Euler contact equations using the same finite-degree native bands, and compute the first Hermite compatibility functional.
@@ -2933,6 +2933,7 @@ nodes:
   files:
   - research/r30-general-polar-rules/11-two-smooth-hermite-leakage-obstruction.md
   - research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py
+  - research/r30-general-polar-rules/12-two-smooth-hermite-leakage-obstruction-luna-review.md
   checker: research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py
 
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
