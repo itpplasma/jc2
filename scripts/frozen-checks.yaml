@@ -1420,6 +1420,20 @@ R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
   provenance: gate-run
   result: PASS
   seconds: 1.07
+R30_Q3_PREFIX_RETAINING_FAMILY_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_prefix_retaining_family.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS q=3 prefix-retaining family and control
+  files:
+    research/r30-general-polar-rules/58-q3-prefix-retaining-family-candidate.md: 5fe7fbcf21614d58b46b50d9f4dcb2adcc398d966b74ff8f2d77f99e201a8bdb
+    research/r30-general-polar-rules/59-q3-prefix-retaining-family-luna-review.md: b08e0d1ba3f90b6f69c78bd1551b256a766729ca535421813fe07e1cb8fa157a
+    research/r30-general-polar-rules/check_q3_prefix_retaining_family.py: d8c2a0b81ffe918d32d488e465ba8168b0e2d1bb350cc3d47d8e199a993fd1a5
+  provenance: gate-run
+  result: PASS
+  seconds: 0.8
 R30_Q3_TWO_TWO_TWO_G5_STRATA:
   cap_seconds: 300
   command:

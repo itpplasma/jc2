@@ -1376,3 +1376,20 @@ zero-parameter boundary until applicability is proved. A failure criterion is
 an exact legal specialization with `lambda!=0` whose primary polar order is
 not 27, or a support/reconstruction mismatch. No graph status is promoted and
 no unrestricted q=3/JC2 conclusion follows.
+
+## R30 q=3 prefix-retaining family control — 19 September 2026
+
+Notes 58 and 59 independently pass the bounded U3 replay. In the literal
+`[0,4] x [0,6]` rectangle, the enlarged retained-prefix family has exact chart
+rows `P_hat=w^2+lambda*x+O(x^2)` under
+`y=x^(-2)+beta*x+(gamma+w)*x^2+delta*x^3`, with chart determinant `x^2` and
+`lambda=d0+b1+beta*c2+2*beta*a3-beta^3-2*gamma*delta`. The packet-13
+specialization is `beta=gamma=delta=0`, hence `lambda=b1+d0`.
+
+The explicit P-only nonconstant-prefix specialization has exact primary
+projective polar order 27 and leading resultant coefficient `-256`; its
+checker is frozen and replays successfully. This is a finite control, not a
+uniform primary-order theorem: the enlarged-family order-27 claim, family
+exhaustiveness for RNS/Keller sources, source bridge, and applicability of the
+existing partition classifications all remain OPEN. No Keller mate or JC2
+conclusion follows.

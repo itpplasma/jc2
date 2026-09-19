@@ -1431,6 +1431,21 @@ nodes:
   - research/r24-common-prefix/24-q3-source-bridge-current-main-obstruction.md
   - research/r24-common-prefix/25-q3-source-bridge-current-main-obstruction-luna-review.md
 
+- id: R30_Q3_PREFIX_RETAINING_FAMILY_CONTROL
+  status: INDEPENDENT-PASS
+  lane: R27-A
+  owner: coordinator
+  review: research/r30-general-polar-rules/59-q3-prefix-retaining-family-luna-review.md
+  depends_on:
+  - R27_Q3_SOURCE_BRIDGE_OBSTRUCTION_CONTROL
+  statement: Verify the enlarged q=3 prefix-retaining coefficient family and one nonconstant-prefix primary-polar control without assuming packet-13 prefix removal.
+  result: "The exact [0,4] x [0,6] family has P_hat=w^2+lambda*x+O(x^2) in the retained-prefix chart y=x^(-2)+beta*x+(gamma+w)*x^2+delta*x^3, with lambda=d0+b1+beta*c2+2*beta*a3-beta^3-2*gamma*delta and chart determinant x^2. The explicit P-only control at beta=1, gamma=delta=0 has primary projective polar order 27 with leading coefficient -256."
+  boundary: "This is a finite family/control replay only. Uniform primary order 27 for every legal lambda!=0 member, exhaustiveness for arbitrary RNS/Keller sources, the source bridge, existing partition applicability, and unrestricted JC2 remain OPEN."
+  files:
+  - research/r30-general-polar-rules/58-q3-prefix-retaining-family-candidate.md
+  - research/r30-general-polar-rules/check_q3_prefix_retaining_family.py
+  - research/r30-general-polar-rules/59-q3-prefix-retaining-family-luna-review.md
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A
