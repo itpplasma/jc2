@@ -3,8 +3,9 @@
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.**
 PLAN.md is the sole live strategy; AGENTS.md governs execution and routing.
 The canonical graph records exact evidence, not assumptions to treat as proved.
-This revision adds AUTHOR-PROOF candidates and guidance, not independent review
-or graph promotion. Reconcile actual main before work or integration.
+This revision records the reviewed canonical mechanism and final-chart resonance
+restriction while retaining their exact source boundaries. Reconcile actual
+main before work or integration.
 
 ## Current evidence and scope
 
@@ -25,6 +26,7 @@ these are immutable audit anchors, not moving head pins.
 | Conditional face 74/76 | Uses the full Keller equation under explicit leading-weight inequalities and a finite nonzero face root. Rectangles alone do not supply those premises. |
 | Cofactor corrigendum 73/75 | The note-44 position spelling has been audited. Use the actual (u-a)^2-S*(u-a)+Pi source; do not launch the same repair again. |
 | Opposite-face coupling 79/81 | Full literal J(P,Q)=1 gives A0^m=kappa H0^2; odd mate scale excludes [3,3] and [3,2,1] at nonzero corners. Mate parity, degree drops, lower rows and source applicability remain open. |
+| Final-chart resonance 87 | The formal canonical chart forces b | h+1; on the primitive canonical kernel this excludes b not dividing a(k-1), independently of mate degree. Arbitrary RNS/source transport and resonant sectors remain open. |
 
 The q3 (u,v;r)=(2,3;2) family has u+v=5, below the recorded minimal-
 counterexample range under its exact reduction hypotheses. It is a laboratory.
@@ -58,6 +60,7 @@ Keep these query/live-set anchors in scope:
 `R30_PRIMITIVE_RETAINED_PREFIX_EXTENSION`, `R30_Q3_LEADING_FACE_COUPLING`,
 `R30_Q3_TRIPLE33_LINKED_LOCAL_NORM`, `R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM`,
 `R30_Q3_OPPOSITE_FACE_KELLER_COUPLING`, `R30_PRIMITIVE_RETAINED_PREFIX_GENERAL_FORMULA`,
+`R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION`,
 `R27_TRACE_RESIDUE_BRIDGE`,
 `R30_HERMITE_ABSORPTION_GAP`.
 

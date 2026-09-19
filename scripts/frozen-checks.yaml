@@ -1337,6 +1337,18 @@ R30_Q3_SOURCE_LEADING_FACE_OBSTRUCTION:
     research/r30-general-polar-rules/83-q3-source-leading-face-luna-review.md: cda454529b88b40948e897257cc817fb74e5eaf4cfaf862f93bc11b4a9aa4768
   provenance: gate-run
   result: PASS
+R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_terminal_mate_resonance.py
+  cwd: .
+  expect: PASS exact terminal mate resonance controls; author theorem review pending
+  files:
+    research/r30-general-polar-rules/terminal-mate-resonance-20260919.md: a22c0e12c57a7117e83f5184a99a17efe0ae89f202aa24ad76303083da084070
+    research/r30-general-polar-rules/check_terminal_mate_resonance.py: a7b560f7686077de91adb8591f4024ae6fc66915e069ded63824e9a1aeb0235d
+    research/r30-general-polar-rules/87-terminal-mate-resonance-luna-review.md: 0c150b098bfea3bf5973cbbf03e73853fbeddb5af848940faabd946ac5e76a32
+  provenance: gate-run
+  result: PASS
 R30_PRIMITIVE_RETAINED_PREFIX_PRIMARY_CANDIDATE:
   cap_seconds: 300
   command:

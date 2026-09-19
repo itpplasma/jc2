@@ -1590,6 +1590,20 @@ nodes:
   - research/r30-general-polar-rules/83-q3-source-leading-face-luna-review.md
   checker: research/r30-general-polar-rules/check_q3_source_leading_face_obstruction.py
 
+- id: R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/87-terminal-mate-resonance-luna-review.md
+  lane: R27-A
+  depends_on: [R24_TERMINAL_SELF_INTERACTION_RESONANCE, R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM]
+  statement: Derive the terminal weighted resonance condition for a polynomial mate in the canonical primitive local source chart.
+  result: "If B=v^r+lambda*t^b+higher terms has a Laurent mate with J(B,q)=t^h times a unit, then b divides h+1. On the reviewed primitive canonical kernel this gives b divides a*(k-1); hence every canonical family with gcd(a,b)=1 and b not dividing k-1 has no polynomial Keller mate, independently of mate degree."
+  boundary: "Independent-pass only for the displayed formal terminal chart and complete primitive canonical kernel. The source pullback must actually be a finite-power Laurent series; arbitrary RNS inputs, translated prefixes, and the resonant sectors b divides a*(k-1) (including b=1 and k=1) remain open. This is not a JC2 proof."
+  files:
+  - research/r30-general-polar-rules/terminal-mate-resonance-20260919.md
+  - research/r30-general-polar-rules/check_terminal_mate_resonance.py
+  - research/r30-general-polar-rules/87-terminal-mate-resonance-luna-review.md
+  checker: research/r30-general-polar-rules/check_terminal_mate_resonance.py
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A

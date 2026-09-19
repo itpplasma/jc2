@@ -1576,3 +1576,17 @@ face root; both fail only the inhomogeneous constant `J=1` row. This is a
 reviewed obstruction to a shortcut, not a Keller falsifier. The remaining
 inhomogeneous rows and the full source/Keller bridge must still supply the
 leading-face premises.
+
+## R30 terminal mate resonance — 19 September 2026
+
+Notes `terminal-mate-resonance-20260919.md` and `87-terminal-mate-resonance-luna-review.md`
+independently establish a formal local restriction. If
+`B=v^r+lambda*t^b+higher` has a Laurent mate whose bracket is a regular
+monomial times a unit, no-pole regularity first makes the mate formal, and the
+weighted first-integral subtraction/character recurrence forces `b | h+1`.
+For the complete primitive canonical kernel, the actual source chart has
+Jacobian exponent `h=a*k+b-a-1`, hence `b | a*(k-1)`; primitive nonresonant
+classes therefore have no polynomial mate of any degree. The review confirms
+the recurrence, the source determinant and the exact scope. This does not
+transport the canonical normal form to arbitrary RNS inputs or translated
+prefixes, and it leaves `b | a*(k-1)`, `b=1`, and `k=1` open.
