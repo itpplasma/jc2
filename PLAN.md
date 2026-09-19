@@ -20,7 +20,7 @@ These anchors do not promote an author result or old review.
 | Rectangle/shear 100/101 | Under an attained P rectangle, the actual Q rectangle and odd-scale reduction follow; passport, prefix and residual hypotheses remain open. |
 | Native mate pencil | AUTHOR fixed-source trace-dual construction with (B=2D^2-D), affine (C[z]) pencil and descent test. Luna review 109 repairs the constant-field step at stated hypotheses; source transport and target nonvanishing remain open. |
 | Target annihilator/specialization | AUTHOR target ideal, minor-ratio and fixed-degree specialization interfaces; independent yellow replay 108 passes PID, native-source and transport controls. They do not identify the full cokernel with the native module or force a nonzero target class. |
-| Time-degree/missing-sheet budget | AUTHOR exact bridge from the generic time pole divisor to [C(x,y):C(P,Q)], with a strict grouped plane finite-end budget. Executable boundary arithmetic is conditional on complete actual source data; curve-only etale controls satisfy the budget without being plane Keller pairs. |
+| Time-degree/missing-sheet budget | AUTHOR exact bridge from the generic time pole divisor to [C(x,y):C(P,Q)], with a strict grouped plane finite-end budget. Luna audit 110 passes this chain with scope; executable boundary arithmetic is conditional on complete actual source data, and curve-only etale controls satisfy the budget without being plane Keller pairs. |
 | Positive-pair certificate consumer | Implemented exact QQ Keller-pair checks, tracked generic-fiber ideal/basis certificates, full standard-monomial degree and all four inverse identities. Six positive controls pass; no degree-greater-than-one Keller pair was found. This consumer does not require the source-pencil cutoff. |
 | Source-linked families | AUTHOR superelliptic dual/torsion and vanishing-coefficient source bridge for displayed ansatzes. These are constructor controls, not arbitrary minimal-RNS coverage. |
 
@@ -69,12 +69,12 @@ seeds: `R27_Q3_SUBMERSION_COUPLED`, `R27_Q3_SMALLEST_POLAR_BUDGET`,
    dual certificate and normalized coefficient poles/local Smith torsion on
    rationally compatible sources. Require a source-to-family map before using
    a solved cyclic model and retain the 109 applicability boundaries.
-4. Review the time-degree/missing-sheet proof and replay its new exact checker.
-   Route actual polynomial-positive outputs to keller_pair_certificates.py;
-   apply time_boundary_budget.py only to complete certified branches of P=p.
-   A passing necessary budget leaves the source open, and a resource limit
-   leaves the pair unclassified. The detailed proof/input contract is in the
-   time-degree-pair-certification handoff, not an additional live queue.
+4. Preserve Luna audit 110 as the scoped review of the time-degree/missing-sheet
+   proof. Replay its exact checker; route actual polynomial-positive outputs to
+   keller_pair_certificates.py and apply time_boundary_budget.py only to
+   complete certified branches of P=p. A passing necessary budget leaves the
+   source open, and a resource limit leaves the pair unclassified. The detailed
+   proof/input contract is in the time-degree-pair-certification handoff.
 5. Preserve q3 controls 97, 99, and 102/103. Do not redo fixed-cell [6]/[4,2]
    work; the next q3 result must supply the missing source/passport-to-H1–H3
    bridge or an explicitly different unrestricted consumer.
@@ -183,9 +183,10 @@ records actual repeated execution and hashes: six supplied Keller pairs, 24
 inverse identities, non-Keller/tamper/scope controls and conditional boundary
 arithmetic. Full positive-control ideal certificates are serialized separately.
 The native backend itself and full repository gate were not run in that
-checkpoint; the local checkout was partial and github.com DNS failed. The
-new author result has no independent review yet. Do not promote this receipt
-to a full-gate or source-uniform PASS.
+checkpoint; the local checkout was partial and github.com DNS failed. Luna
+audit 110 independently reviews the curve/plane chain and returns PASS WITH
+SCOPE. It does not review the finite implementation as a second code path and
+does not promote the receipt to a full-gate or source-uniform PASS.
 
 Run focused checkers and `python3 scripts/gate.py --freeze` before substantive
 pushes; restore generated `docs/proof-map/proof-map.tex`. Preserve concurrent
