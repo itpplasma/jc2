@@ -878,19 +878,6 @@ R28_RNS_FACE_TIME_RESIDUE_SILENT:
   provenance: gate-run
   result: PASS
   seconds: 0.26
-R29_Q3_FOUR_TWO_EXCLUSION:
-  cap_seconds: 300
-  command:
-  - python3 research/r29-local-repeated-root-polar/check_four_two_exclusion.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R29 [4,2] exclusion
-  files:
-    research/r29-local-repeated-root-polar/03-four-two-exclusion.md: 5d7fc0f0efbc55fd7474477070f07ab8787c1bd13df84f3b0df7b92652a9df09
-    research/r29-local-repeated-root-polar/check_four_two_exclusion.py: 6ef3c1f1c9743800f5f40adf38444d8c391146f310cba3544cf0c09781d0c49e
-  provenance: gate-run
-  result: PASS
-  seconds: 23.0
 R29_Q3_FOUR_ONE_ONE_FRONTIER:
   cap_seconds: 300
   command:
@@ -907,6 +894,19 @@ R29_Q3_FOUR_ONE_ONE_FRONTIER:
   provenance: gate-run
   result: PASS
   seconds: 75.62
+R29_Q3_FOUR_TWO_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - python3 research/r29-local-repeated-root-polar/check_four_two_exclusion.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R29 [4,2] exclusion
+  files:
+    research/r29-local-repeated-root-polar/03-four-two-exclusion.md: 5d7fc0f0efbc55fd7474477070f07ab8787c1bd13df84f3b0df7b92652a9df09
+    research/r29-local-repeated-root-polar/check_four_two_exclusion.py: 6ef3c1f1c9743800f5f40adf38444d8c391146f310cba3544cf0c09781d0c49e
+  provenance: gate-run
+  result: PASS
+  seconds: 23.0
 R29_Q3_FOUR_TWO_OTHER_ROOT_REPAIR:
   cap_seconds: 300
   command:
@@ -1251,6 +1251,64 @@ R30_FIBER_LABELED_COFACTOR_CORRIGENDUM:
   provenance: gate-run
   result: PASS
   seconds: 0.22
+R30_NATIVE_MATE_PENCIL_REFERENCE_REPLAY:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/104-native-pencil-reference/check_reference_native_pencil.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_INDEPENDENT_SCOPED_REPLAY
+  files:
+    research/r30-general-polar-rules/104-native-pencil-reference/104-native-pencil-reference-replay-20260919.md: 9f70edcc762657f0f6440a4f24bd852684b1db42ba0a8794465d38eb0a86e38e
+    research/r30-general-polar-rules/104-native-pencil-reference/check_reference_native_pencil.py: e31e7bc4ed679011be9fd929022d1741ba17a83d7e816daebadd7a4525a7fd36
+    research/r30-general-polar-rules/104-native-pencil-reference/reference_native_pencil.py: b89e90df6d31e2cbac7f9179cf3d737d863dc5c2b08ee7374db02b5e91386192
+  provenance: gate-run
+  result: PASS
+  seconds: 11.52
+R30_NATIVE_MATE_PENCIL_SOURCE_BRIDGE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_native_mate_pencil.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_CONTROLS_NOT_UNIVERSAL_REVIEW
+  files:
+    research/r30-general-polar-rules/check_native_mate_pencil.py: eb34f4d980c279fac760a05fe8ae2302a82a4a13848279ab3dc7dd15a484b67e
+    research/r30-general-polar-rules/native-mate-pencil-and-source-bridge-20260919.md: 7f3150c983f21ff9d4144281afd4a7fc21e34a79b1b891c5da4c6c78620a72c4
+    research/r30-general-polar-rules/native_mate_pencil.py: 68f062d7190c07ba2c562905bdb5eb7dc5f22fb437830b84d53f94e999ec5d8a
+    research/r30-general-polar-rules/verification_native_mate_pencil.json: 4d519889670717719bb2e297d01e2a31283a83b6ccfe99b0246597cddf8435cf
+  provenance: gate-run
+  result: PASS
+  seconds: 7.33
+R30_NATIVE_QUADRATIC_PENCIL_CROSSCHECK:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/106-quadratic-pencil-crosscheck/check_quadratic_pencil_crosscheck.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_QUADRATIC_NATIVE_PENCIL_CROSSCHECK
+  files:
+    research/r30-general-polar-rules/106-quadratic-pencil-crosscheck/README.md: ce0815987ecf84821b88d1e578de8b37f670cbf97fc4790804d12f4cf79a57a2
+    research/r30-general-polar-rules/106-quadratic-pencil-crosscheck/check_quadratic_pencil_crosscheck.py: 5494fc8d449f0328680b7c0a50fd1c121751640d2068e5abeca37341a6c53caf
+    research/r30-general-polar-rules/106-quadratic-pencil-crosscheck/crosscheck-receipt.json: a232986a452939246de484031b0395954f3c9290c5563a310037194ab0d2dcc6
+  provenance: gate-run
+  result: PASS
+  seconds: 19.17
+R30_NATIVE_TARGET_ANNIHILATOR_CONTROLS:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_target_class_certificates.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_CONTROLS
+  files:
+    research/r30-general-polar-rules/check_target_class_certificates.py: edb01d761cd68015dfdce4f5f40aca558952ba3054ca4b8f5e951b46b5803233
+    research/r30-general-polar-rules/target-annihilator-and-specialization-20260919.md: d596395b24c88e82776e6103866ff5d7e865b53ae153c57b5bad735fabfae66c
+    research/r30-general-polar-rules/target_class_certificates.py: 75dddf0f36658fd324e17854b53fbcf379040a4f0495327c795ea8ae64fe3e87
+    research/r30-general-polar-rules/verification_target_class_certificates.json: 2dcbf707ee5415cb183da67395b6b006c6b1bf8f839c2243cd9328d70b69121c
+  provenance: gate-run
+  result: PASS
+  seconds: 6.07
 R30_POLAR_BRANCH_EULER_IDENTITY:
   cap_seconds: 300
   command:
@@ -1352,18 +1410,6 @@ R30_P_ONLY_CAPACITY_SATURATION_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.38
-R30_Q3_REPEATED_PROFILE_CLOSURE:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_repeated_profile_closure.py
-  cwd: .
-  expect: q3 profile exclusion is conditional on exact reduced RNS scale and corners
-  files:
-    research/r30-general-polar-rules/85-q3-repeated-profile-closure.md: cfddac04396cb877334d42d1aeff22e2b4c35a6c0044d97fdc922dfe8cf924b2
-    research/r30-general-polar-rules/check_q3_repeated_profile_closure.py: 38db9bee581eb8adb75abd93d504a4eb0e76bde905a0f0ab2bc4b00e40bcf5aa
-    research/r30-general-polar-rules/93-q3-repeated-profile-closure-luna-review.md: 59b3686ac5d608a18b1a0f487282a5b9576c9446743d86e64c7bd7da22b9d00e
-  provenance: gate-run
-  result: PASS
 R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION:
   cap_seconds: 300
   command:
@@ -1376,66 +1422,6 @@ R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION:
     research/r30-general-polar-rules/check_q3_actual_q_mixed_polar.py: 48d7ee58a10088499b0fcdb705e7a418eeb7ca56b7a6db580868d760df2ecfd8
   provenance: gate-run
   result: PASS
-R30_SMOOTH_FAMILY_GLOBAL_MATE_OBSTRUCTION:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_global_mate_descent_family.py
-  cwd: .
-  expect: PASS smooth-family local/global mate controls; author proof review pending
-  files:
-    research/r30-general-polar-rules/smooth-family-global-mate-obstruction-20260919.md: 7f91497f41864fc5665642f20f4d9466f8a7db38dd3acfa725a78d4aa79a929c
-    research/r30-general-polar-rules/check_global_mate_descent_family.py: d9d502ad87fd72418aaf570139d061edc526d9e72aceae54d974e0e0aa7cdab3
-    research/r30-general-polar-rules/92-smooth-family-global-mate-obstruction-luna-review.md: fbbe34d8ff7ca0ce75b2244da59abe8ff3eb1e2a7370f85f01e16ca3bbaa733e
-  provenance: gate-run
-  result: PASS
-R30_Q3_COLLISION_LOWER_ROW_SCALE_OBSTRUCTION:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_collision_lower_rows.py
-  cwd: .
-  expect: 'scope: non-Keller shadow/lower rows only; no collision closure or source bridge'
-  files:
-    research/r30-general-polar-rules/94-q3-collision-lower-row-scale-obstruction.md: 6adfa02d6c071706d3fec412a27f7d3533d7feade694db4b01520539c081de83
-    research/r30-general-polar-rules/check_q3_collision_lower_rows.py: e9fe4847015335af32d7e233a70ff983826b9e97a36e3b082af2c8083039f9f0
-    research/r30-general-polar-rules/95-q3-collision-lower-row-scale-obstruction-luna-review.md: b8dcd5da7199e20add6bed3bd1b99f027d99159c3dcafbd8afb9ff878cabf465
-  provenance: gate-run
-  result: PASS
-R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_source_face_applicability.py
-  cwd: .
-  expect: 'scope: source-faithful actual-scale lemma plus non-Keller boundaries'
-  files:
-    research/r30-general-polar-rules/96-q3-source-face-applicability-audit.md: 096e54ccd78e464130302c996169bf5980f02cec75c2e40c20c708a06cd17a02
-    research/r30-general-polar-rules/check_q3_source_face_applicability.py: d4e8d70883a8bbcfb0d89ce933cfce49decdfe3f352cc802719c81da787b686b
-    research/r30-general-polar-rules/97-q3-source-face-applicability-luna-review.md: a4a9ff2effc289022fc168cd57cba2b0d1012a32f1753667336f2097064e376c
-  provenance: gate-run
-  result: PASS
-R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_terminal_endpoint_native_control.py
-  cwd: .
-  expect: 'scope: terminal endpoint implication plus source-shaped control; no bridge'
-  files:
-    research/r30-general-polar-rules/98-q3-terminal-endpoint-native-control.md: b598234213cc16b62d1e1344eda2ede0a5221b2f0561e7bd55e52da0d2a9bab8
-    research/r30-general-polar-rules/check_q3_terminal_endpoint_native_control.py: a2c8e5b4c9305eabcdf3a0ab0cabedd77f8d291e039cd2c9e2a48ed97e6d7866
-    research/r30-general-polar-rules/99-q3-terminal-endpoint-native-control-luna-review.md: 956056b9771e6439b6557bf66b1a7366a5dc66259cc468f8407966f8b6564191
-  provenance: gate-run
-  result: PASS
-R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_extreme_degree_shear_descent.py
-  cwd: .
-  expect: 'scope: exact degree/shear algebra; controls are not Keller pairs and no passport bridge'
-  files:
-    research/r30-general-polar-rules/100-q3-extreme-degree-shear-descent.md: 8754314b08e46f34b3cdd9c84c0f3a7648752eac7b6b762fc2132c4e2b39d0c3
-    research/r30-general-polar-rules/check_q3_extreme_degree_shear_descent.py: 0b2ce539f459423549f004f1446db4490fe11353642ed466ac8df61e7e114c76
-    research/r30-general-polar-rules/101-q3-extreme-degree-shear-descent-luna-review.md: e34bf2de9a9b4b549aa1825f2e5e7cd8b151072a13989af00f6bf1a26c940d76
-  provenance: gate-run
-  result: PASS
 R30_Q3_ACTUAL_RECTANGLE_FIXED_CELL_CONSUMER:
   cap_seconds: 300
   command:
@@ -1444,8 +1430,8 @@ R30_Q3_ACTUAL_RECTANGLE_FIXED_CELL_CONSUMER:
   expect: 'scope: inventory arithmetic only; no source bridge or partition proof'
   files:
     research/r30-general-polar-rules/102-q3-actual-rectangle-fixed-cell-consumer-inventory.md: 5a99d93defbca4ab4baabb58a4f73dfb9614e8a66c02bfaf5c51dbadacb3f62a
-    research/r30-general-polar-rules/check_q3_actual_rectangle_fixed_cell_inventory.py: 455799c77d717478b19391fc3f5466eeb41023f92fdbbe1c9fac0b334a112642
     research/r30-general-polar-rules/103-q3-actual-rectangle-fixed-cell-consumer-inventory-luna-review.md: 4c5f331a3b0a490738bcb40d082fedcefdb3764f2a7463170e36adb53a01a6c9
+    research/r30-general-polar-rules/check_q3_actual_rectangle_fixed_cell_inventory.py: 455799c77d717478b19391fc3f5466eeb41023f92fdbbe1c9fac0b334a112642
   provenance: gate-run
   result: PASS
 R30_Q3_C0_DOUBLE_P7_FILTER:
@@ -1465,6 +1451,18 @@ R30_Q3_C0_DOUBLE_P7_FILTER:
   provenance: gate-run
   result: PASS
   seconds: 24.75
+R30_Q3_COLLISION_LOWER_ROW_SCALE_OBSTRUCTION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_collision_lower_rows.py
+  cwd: .
+  expect: 'scope: non-Keller shadow/lower rows only; no collision closure or source bridge'
+  files:
+    research/r30-general-polar-rules/94-q3-collision-lower-row-scale-obstruction.md: 6adfa02d6c071706d3fec412a27f7d3533d7feade694db4b01520539c081de83
+    research/r30-general-polar-rules/95-q3-collision-lower-row-scale-obstruction-luna-review.md: b8dcd5da7199e20add6bed3bd1b99f027d99159c3dcafbd8afb9ff878cabf465
+    research/r30-general-polar-rules/check_q3_collision_lower_rows.py: e9fe4847015335af32d7e233a70ff983826b9e97a36e3b082af2c8083039f9f0
+  provenance: gate-run
+  result: PASS
 R30_Q3_CONDITIONAL_LEAF_FIXED_CELL_HARD_STOP:
   cap_seconds: 300
   command:
@@ -1485,6 +1483,18 @@ R30_Q3_CONDITIONAL_LEAF_FIXED_CELL_HARD_STOP:
   provenance: gate-run
   result: PASS
   seconds: 1.12
+R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_extreme_degree_shear_descent.py
+  cwd: .
+  expect: 'scope: exact degree/shear algebra; controls are not Keller pairs and no passport bridge'
+  files:
+    research/r30-general-polar-rules/100-q3-extreme-degree-shear-descent.md: 8754314b08e46f34b3cdd9c84c0f3a7648752eac7b6b762fc2132c4e2b39d0c3
+    research/r30-general-polar-rules/101-q3-extreme-degree-shear-descent-luna-review.md: e34bf2de9a9b4b549aa1825f2e5e7cd8b151072a13989af00f6bf1a26c940d76
+    research/r30-general-polar-rules/check_q3_extreme_degree_shear_descent.py: 0b2ce539f459423549f004f1446db4490fe11353642ed466ac8df61e7e114c76
+  provenance: gate-run
+  result: PASS
 R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP:
   cap_seconds: 300
   command:
@@ -1554,6 +1564,18 @@ R30_Q3_PREFIX_RETAINING_UNIFORM_PRIMARY_ORDER:
   provenance: gate-run
   result: PASS
   seconds: 5.1
+R30_Q3_REPEATED_PROFILE_CLOSURE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_repeated_profile_closure.py
+  cwd: .
+  expect: q3 profile exclusion is conditional on exact reduced RNS scale and corners
+  files:
+    research/r30-general-polar-rules/85-q3-repeated-profile-closure.md: cfddac04396cb877334d42d1aeff22e2b4c35a6c0044d97fdc922dfe8cf924b2
+    research/r30-general-polar-rules/93-q3-repeated-profile-closure-luna-review.md: 59b3686ac5d608a18b1a0f487282a5b9576c9446743d86e64c7bd7da22b9d00e
+    research/r30-general-polar-rules/check_q3_repeated_profile_closure.py: 38db9bee581eb8adb75abd93d504a4eb0e76bde905a0f0ab2bc4b00e40bcf5aa
+  provenance: gate-run
+  result: PASS
 R30_Q3_RETAINED_NATIVE_COMPATIBILITY:
   cap_seconds: 300
   command:
@@ -1584,6 +1606,18 @@ R30_Q3_SIMPLE_AT_DOUBLE_R10:
   provenance: gate-run
   result: PASS
   seconds: 54.27
+R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_source_face_applicability.py
+  cwd: .
+  expect: 'scope: source-faithful actual-scale lemma plus non-Keller boundaries'
+  files:
+    research/r30-general-polar-rules/96-q3-source-face-applicability-audit.md: 096e54ccd78e464130302c996169bf5980f02cec75c2e40c20c708a06cd17a02
+    research/r30-general-polar-rules/97-q3-source-face-applicability-luna-review.md: a4a9ff2effc289022fc168cd57cba2b0d1012a32f1753667336f2097064e376c
+    research/r30-general-polar-rules/check_q3_source_face_applicability.py: d4e8d70883a8bbcfb0d89ce933cfce49decdfe3f352cc802719c81da787b686b
+  provenance: gate-run
+  result: PASS
 R30_Q3_SOURCE_LEADING_FACE_OBSTRUCTION:
   cap_seconds: 300
   command:
@@ -1640,6 +1674,18 @@ R30_Q3_SPLIT_SIMPLE_CLOSURE:
   provenance: gate-run
   result: PASS
   seconds: 70.82
+R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_terminal_endpoint_native_control.py
+  cwd: .
+  expect: 'scope: terminal endpoint implication plus source-shaped control; no bridge'
+  files:
+    research/r30-general-polar-rules/98-q3-terminal-endpoint-native-control.md: b598234213cc16b62d1e1344eda2ede0a5221b2f0561e7bd55e52da0d2a9bab8
+    research/r30-general-polar-rules/99-q3-terminal-endpoint-native-control-luna-review.md: 956056b9771e6439b6557bf66b1a7366a5dc66259cc468f8407966f8b6564191
+    research/r30-general-polar-rules/check_q3_terminal_endpoint_native_control.py: a2c8e5b4c9305eabcdf3a0ab0cabedd77f8d291e039cd2c9e2a48ed97e6d7866
+  provenance: gate-run
+  result: PASS
 R30_Q3_TRIPLE33_LINKED_LOCAL_NORM:
   cap_seconds: 300
   command:
@@ -1952,6 +1998,19 @@ R30_Q3_TWO_TWO_TWO_TWO_ZERO_MIDPOINT_G56:
   provenance: gate-run
   result: PASS
   seconds: 1.32
+R30_RESONANCE_COMPILER_INDEPENDENT_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/105-resonance-compiler-control/check_resonance_compiler_control.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS exact independent controls
+  files:
+    research/r30-general-polar-rules/105-resonance-compiler-control/check_resonance_compiler_control.py: 6b1b148afa112292ee2f7ea137afb4eb190c4d6c32ba6d7ed9cd8268e266e617
+    research/r30-general-polar-rules/105-resonance-compiler-control/resonance-compiler-control-note.md: 1ae2d13e9e9335a63f43b77411305d1511a967baaed3a765e268747f58b918a3
+  provenance: gate-run
+  result: PASS
+  seconds: 3.99
 R30_RETAINED_NATIVE_PRIMARY_NONPRIMITIVE_FALSIFIER:
   cap_seconds: 300
   command:
@@ -1979,6 +2038,33 @@ R30_SHARED_BAND_ZERO_BUDGET:
   provenance: gate-run
   result: PASS
   seconds: 1.14
+R30_SMOOTH_FAMILY_GLOBAL_MATE_OBSTRUCTION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_global_mate_descent_family.py
+  cwd: .
+  expect: PASS smooth-family local/global mate controls; author proof review pending
+  files:
+    research/r30-general-polar-rules/92-smooth-family-global-mate-obstruction-luna-review.md: fbbe34d8ff7ca0ce75b2244da59abe8ff3eb1e2a7370f85f01e16ca3bbaa733e
+    research/r30-general-polar-rules/check_global_mate_descent_family.py: d9d502ad87fd72418aaf570139d061edc526d9e72aceae54d974e0e0aa7cdab3
+    research/r30-general-polar-rules/smooth-family-global-mate-obstruction-20260919.md: 7f91497f41864fc5665642f20f4d9466f8a7db38dd3acfa725a78d4aa79a929c
+  provenance: gate-run
+  result: PASS
+R30_SOURCE_LINKED_DUAL_TORSION_FAMILY:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_superelliptic_source_certificates.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_CONTROLS
+  files:
+    research/r30-general-polar-rules/check_superelliptic_source_certificates.py: eefb0f5ffe7425c77688e699c93f3cb046a01de4bf441d83cb5aafd6b16bb281
+    research/r30-general-polar-rules/superelliptic-dual-torsion-20260919.md: a3fbde5c8e2a427e11bf79c54bd518cd25944d296084dc9914eb5ecbd0f5a684
+    research/r30-general-polar-rules/superelliptic_source_certificates.py: fd92e276095b970c7225a769f4399b1303ac773c8fb49c3cb7245a332e4ad2b7
+    research/r30-general-polar-rules/verification_superelliptic_source_certificates.json: 9e2639bbf04b241dc347107ad6499eb097ce186e26818ff33cc1ff398e5ce3ee
+  provenance: gate-run
+  result: PASS
+  seconds: 8.35
 R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION:
   cap_seconds: 300
   command:

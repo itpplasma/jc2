@@ -4279,6 +4279,88 @@ nodes:
   - research/r30-general-polar-rules/review-20260919-sonnet-fiber-labelled-valuation-lemma.md
 
 
+- id: R30_NATIVE_MATE_PENCIL_SOURCE_BRIDGE
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  statement: Construct a complete fixed-source native mate pencil from the original polynomial source, with a source-degree cutoff and exact rational-versus-polynomial descent criterion.
+  result: The author construction uses an invertible shear, a monic generic-fiber equation, the cutoff B=2D^2-D, and an affine C[z] pencil whose deleted constant column has full rational rank on the submersion locus. Exact controls classify polynomial, rational-only, and no-rational-mate examples without a guessed mate-degree cap.
+  boundary: Author proof pending independent review of the constant-field bridge, valuation cutoff, trace normalization, and polynomial descent. It does not prove a nonzero target class for every source, arbitrary RNS coverage, or unrestricted JC2.
+  files:
+  - research/r30-general-polar-rules/native-mate-pencil-and-source-bridge-20260919.md
+  - research/r30-general-polar-rules/native_mate_pencil.py
+  - research/r30-general-polar-rules/check_native_mate_pencil.py
+  - research/r30-general-polar-rules/verification_native_mate_pencil.json
+  checker: research/r30-general-polar-rules/check_native_mate_pencil.py
+
+- id: R30_RESONANCE_COMPILER_INDEPENDENT_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: R27-A
+  depends_on: [R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION, R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM]
+  statement: Independently reconstruct the resonant native module compiler, its invariant gauge and recursive first-obstruction interface, including nonunit lambda and the canonical post-resonance moment.
+  result: The separate checker passes module-not-ideal, lambda-normal-form, invariant-gauge, recursion-completeness, k=1, b=1, mixed-cancellation, and literal canonical-source mu-not-equal-to-zero controls without a guessed mate-degree cutoff.
+  boundary: Exact field-level and finite source controls only. The lambda=0 boundary, mu=0 continuation, arbitrary RNS/source transport, global mate descent, and unrestricted JC2 remain open.
+  files:
+  - research/r30-general-polar-rules/105-resonance-compiler-control/resonance-compiler-control-note.md
+  - research/r30-general-polar-rules/105-resonance-compiler-control/check_resonance_compiler_control.py
+  checker: research/r30-general-polar-rules/105-resonance-compiler-control/check_resonance_compiler_control.py
+
+- id: R30_NATIVE_TARGET_ANNIHILATOR_CONTROLS
+  status: EXACT-COMPUTATION-SCOPED
+  lane: R27-A
+  depends_on: [R30_NATIVE_MATE_PENCIL_SOURCE_BRIDGE]
+  statement: Check target-specific annihilator, determinantal-divisor, specialization, and bounded polynomial-image certificates for the native pencil interface.
+  result: Exact controls pass on seven synthetic matrices, five minor-ratio cases, three native sources, nine specializations, and three explicit scope rejections; target annihilators distinguish polynomial image, nonzero torsion, and free obstruction in the checked examples.
+  boundary: These are target-specific matrix and fixed-source controls. They do not identify the full cokernel with the source critical algebra, prove source-uniform nonvanishing, or close JC2; independent mathematical review remains pending.
+  files:
+  - research/r30-general-polar-rules/target-annihilator-and-specialization-20260919.md
+  - research/r30-general-polar-rules/target_class_certificates.py
+  - research/r30-general-polar-rules/check_target_class_certificates.py
+  - research/r30-general-polar-rules/verification_target_class_certificates.json
+  checker: research/r30-general-polar-rules/check_target_class_certificates.py
+
+- id: R30_NATIVE_MATE_PENCIL_REFERENCE_REPLAY
+  status: EXACT-COMPUTATION-SCOPED
+  lane: R27-A
+  depends_on: [R30_NATIVE_MATE_PENCIL_SOURCE_BRIDGE]
+  statement: Independently replay the native mate-pencil coefficient ordering, monic remainder map, cutoff dimensions, trace-dual identities, and finite source outcomes without importing the author implementation.
+  result: The separate reference constructor passes seven low-degree QQ submersions, a degree-five cutoff control, 25 trace-dual identities, three quadratic-backend comparisons, constant-column deletion, rational-only behavior, and a dual certificate.
+  boundary: Bounded independent replay only. The universal source constant-field/cutoff proof, target nonvanishing, arbitrary RNS transport, and unrestricted JC2 remain open.
+  files:
+  - research/r30-general-polar-rules/104-native-pencil-reference/104-native-pencil-reference-replay-20260919.md
+  - research/r30-general-polar-rules/104-native-pencil-reference/reference_native_pencil.py
+  - research/r30-general-polar-rules/104-native-pencil-reference/check_reference_native_pencil.py
+  checker: research/r30-general-polar-rules/104-native-pencil-reference/check_reference_native_pencil.py
+
+- id: R30_NATIVE_QUADRATIC_PENCIL_CROSSCHECK
+  status: EXACT-COMPUTATION-SCOPED
+  lane: R27-A
+  depends_on: [R30_NATIVE_MATE_PENCIL_SOURCE_BRIDGE]
+  statement: Cross-check the quadratic generic-field exactness solver against the arbitrary-degree native pencil on shared exact QQ sources, including exceptional infinity and degree-drop controls.
+  result: The fixed-source regression agrees on rational existence and Jacobian-one reconstruction for polynomial, rational-only, exceptional-even-infinity, and degree-drop cases; non-submersion shadows are kept diagnostic and outside the complete interface.
+  boundary: Exact finite cross-check only. It does not decide polynomial descent for every quadratic source, prove arbitrary-rank nonvanishing, or imply a universal JC2 exclusion.
+  files:
+  - research/r30-general-polar-rules/106-quadratic-pencil-crosscheck/README.md
+  - research/r30-general-polar-rules/106-quadratic-pencil-crosscheck/check_quadratic_pencil_crosscheck.py
+  - research/r30-general-polar-rules/106-quadratic-pencil-crosscheck/crosscheck-receipt.json
+  checker: research/r30-general-polar-rules/106-quadratic-pencil-crosscheck/check_quadratic_pencil_crosscheck.py
+
+- id: R30_SOURCE_LINKED_DUAL_TORSION_FAMILY
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-A
+  depends_on: [R30_NATIVE_TARGET_ANNIHILATOR_CONTROLS]
+  statement: Establish an all-parameter source-linked dual and finite-fiber torsion certificate for the displayed superelliptic family with arbitrary rank, prefix, and source degree.
+  result: For P=y^(r*n)*(x*y^(b+1)+q(y))^r+r*d*(x*y^(b+1)+q(y)), exact cyclic field reduction gives a rational mate criterion, a canonical dual in nonexact sectors, and annihilator (p-c)^b in compatible sectors; controls cover prefixes, ranks, and exceptional factorization.
+  boundary: This is an explicit source-family theorem, not arbitrary RNS coverage. The field/Eisenstein, character projection, pole reduction, and annihilator proof require independent review; no unrestricted JC2 conclusion follows.
+  files:
+  - research/r30-general-polar-rules/superelliptic-dual-torsion-20260919.md
+  - research/r30-general-polar-rules/superelliptic_source_certificates.py
+  - research/r30-general-polar-rules/check_superelliptic_source_certificates.py
+  - research/r30-general-polar-rules/verification_superelliptic_source_certificates.json
+  checker: research/r30-general-polar-rules/check_superelliptic_source_certificates.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

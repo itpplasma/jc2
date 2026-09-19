@@ -1733,3 +1733,40 @@ This is a conditional inventory, not an unrestricted q=3 theorem. The first
 open implication is the arbitrary source/passport to H1-H3 bridge, and target
 shears do not automatically preserve H3. No new partition elimination is
 claimed.
+
+## R30 source-native pencil and source-linked controls — 19 September 2026
+
+The source-native pencil note gives an author-level fixed-source construction:
+an invertible shear, the source-degree cutoff `B=2D^2-D`, an affine `C[z]`
+pencil with the constant column removed, and a rational-versus-polynomial
+descent test. The target-annihilator note adds exact target-specific lattice
+certificates and specialization controls. Neither result claims that the
+distinguished target class is nonzero for every noncoordinate source.
+
+Luna's independent reference replay 104 recomputes the remainder map without
+importing the author implementation and passes seven low-degree submersions,
+the degree-five size control, 25 trace-dual identities, and the dual/rational
+controls. Cross-check 106 agrees with the quadratic generic-field solver on
+polynomial, rational-only, exceptional-infinity and degree-drop inputs. These
+are exact finite replays; the universal constant-field/cutoff proof and source
+family coverage remain open.
+
+The source-linked superelliptic family in the same wave has an explicit cyclic
+dual in nonexact sectors and finite-fiber annihilator `(p-c)^b` in compatible
+sectors, uniformly in its displayed integer parameters and arbitrary prefix
+`q(y)`. Its first unsupported implication is transport from an arbitrary
+minimal RNS source to that family or to an analogous target functional.
+
+## R30 resonance compiler independent control — 19 September 2026
+
+The independent 105 reconstruction treats the quotient by the principal
+Jacobian row as a `C[z]`-module rather than an ideal quotient, verifies the
+explicit lambda-dependent normal form and invariant gauge, and replays the
+weighted recursive obstruction interface. Its exact controls include `b=1`,
+`k=1`, nonunit nonzero lambda, mixed-term cancellation, and the literal
+canonical-source first moment `mu != 0`.
+
+This is exact field-level and finite source evidence only. It does not close
+the `lambda=0` or `mu=0` strata, transport the compiler to arbitrary RNS
+sources, prove polynomial mate descent globally, or advance the unrestricted
+JC2 conclusion.
