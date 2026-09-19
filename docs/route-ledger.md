@@ -1181,10 +1181,12 @@ stratum at the fixed packet-13/submersion/budget scope; no stronger `9..15`
 range is used.
 
 **Remaining q=3 target.** Notes 22--41 now close the fixed normalized
-`[2,2,1,1]` profile after separating `S=1`, `K0!=K1`, and `K0=K1`. The
-untouched `[2,1,1,1,1]` profile is the next fiber/delta coverage target;
-`[2,2,2]` still needs an integrated allocation/completeness node even though
-its individual one-zero and two-zero pieces have reviewed evidence.
+`[2,2,1,1]` profile after separating `S=1`, `K0!=K1`, and `K0=K1`. Notes
+42--43 record a conditionally reviewed `[2,1,1,1,1]` fiber/delta leaf: its
+local contradiction is complete under the displayed 24-unit budget and
+submersion hypotheses, but those inherited bases remain in the P0 audit. The
+`[2,2,2]` profile still needs an integrated allocation/completeness node even
+though its individual one-zero and two-zero pieces have reviewed evidence.
 
 **Uniform target.** Combine a fiber-labelled polar/delta budget with the
 actual joint native coefficient-to-Hermite-jet image and the toric/projective

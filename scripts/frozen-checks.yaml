@@ -837,6 +837,20 @@ R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
   provenance: gate-run
   result: PASS
   seconds: 2.32
+R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,1,1,1,1\] position-honest fiber/delta filter
+  files:
+    research/r30-general-polar-rules/42-q3-two-one-one-one-one-fiber-delta-closure.md: 960ff90f1d8a1ce5cd5ae7ccccbf781fcd1a56be7a0be037fb0f727684a02f5a
+    research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md: e2c3288e686fa7f9a04b51557a08fe169d088b972e5b5999e94c415a3b137079
+    research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py: df50b03c5723a3849a8bede9324798283537eba3892c6c936abb116da2782d75
+  provenance: gate-run
+  result: PASS
+  seconds: 0.7
 R30_Q3_TWO_TWO_TWO_G5_STRATA:
   cap_seconds: 300
   command:

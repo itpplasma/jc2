@@ -3483,6 +3483,20 @@ nodes:
   - research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
 
+- id: R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER
+  status: CONDITIONAL
+  review: research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md
+  lane: R27-A
+  depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R30_POLAR_BRANCH_EULER_IDENTITY]
+  statement: Filter the fixed q=3 [2,1,1,1,1] opposite-face profile by the literal fiber/delta capacity under the retained budget and submersion hypotheses.
+  result: "For A0=(u-a)^2 product_j(u-c_j) with pairwise-separated roots, gcd(A0,A0')=u-a and the simple roots carry no origin-side contact. The fixed 24-unit budget therefore forces I_a=24. The exhaustive B0 split leaves only simple/double B0(a)=0 high-contact strata, whose horizontal pivots are B0'(a) and D0'(a)=-b2. The literal (4,6) fiber has genus 15, corner delta 6 and away capacity 10, while contact 24 contributes delta 12; the displayed packet profile is therefore impossible under those retained hypotheses."
+  boundary: "Conditionally excludes only the literal q=3, ell=0, r=2 [2,1,1,1,1] packet under pairwise root separation, lambda!=0, affine submersion, finite contacts and the fixed 24-unit budget. The inherited budget/source/submersion bases remain P0 audit dependencies; no end-to-end q=3 or unrestricted JC2 conclusion is promoted."
+  files:
+  - research/r30-general-polar-rules/42-q3-two-one-one-one-one-fiber-delta-closure.md
+  - research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
+  checker: research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
+
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN
   review: pending

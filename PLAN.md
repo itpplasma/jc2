@@ -20,7 +20,7 @@ The review's numerical inventories are snapshot measurements, not live counts.
 | RNS reductions / shared-face / residues | Retain recorded scopes; audit the exact arbitrary-input bridge before treating all coverage as settled. |
 | 24-unit budget, [6], [5,1], first-band exclusion | Review reports AUTHOR-PROOF, pending review, missing frozen checks. Treat as unaudited bases pending P0, not independently certified closures. |
 | [4,2] | Several reviewed scoped filters; umbrella graph remains OPEN. Assembly, coverage and evidence reconciliation are explicit obligations. |
-| [4,1,1], [3,*], lower-double-root filters | Preserve local reviews; their full-cell consequences remain conditional on the base budget and source bridges. |
+| [4,1,1], [3,*], lower-double-root filters | Preserve local reviews; their full-cell consequences remain conditional on the base budget and source bridges. Note 42/43 records a conditionally reviewed `[2,1,1,1,1]` leaf, not an end-to-end closure. |
 | [2,2,1,1] | S=1, generic K0!=K1 and K0=K1 now have scoped reviewed arguments (through a430c5a3). Partition assembly and inherited foundational review/gating remain to certify end-to-end. |
 | Generic g5 control | Exact legal (6,6) controls refute g5-only emptiness; they are not submersion or Keller counterexamples. |
 | Sparse toric / smooth contact / Hermite models | Useful scoped ingredients; no unrestricted native theorem or all-strata source bridge. |
@@ -53,7 +53,9 @@ source reconstruction, coordinate changes and exact scope; rerunning the same
 script alone is not sufficient. Search for already-existing reviews first.
 Assemble or explicitly leave open the [4,2] umbrella. Record all multiplicity
 partitions, including the currently untracked [2,1,1,1,1], without launching
-its elimination automatically. Preserve historical reviews and identify
+its elimination automatically. The new note 42/43 `[2,1,1,1,1]` leaf is a
+conditional local filter only; preserve it while auditing its inherited bases.
+Preserve historical reviews and identify
 inherited assumptions instead of relabeling all dependent algebra as false.
 Exit: a review/dependency matrix; repaired or explicitly open bases; exact
 coverage statements; truthful PLAN/graph/ledger alignment; replayed checks
