@@ -2,7 +2,7 @@
 
 Updated 19 September 2026. **Unrestricted JC2 remains OPEN.** This is the sole
 live dashboard. AGENTS.md governs execution. Preserve concurrent main through
-15a44ffe, all reviews109--154 and notes138--151, repaired inputs and frozen checks. Read actual
+632ba020, all reviews109--154 and notes138--151, repaired inputs and frozen checks. Read actual
 main before assignment/integration. A reviewed task formulation is not a proof
 of the task; a ready child does not close its universal parent.
 
@@ -28,6 +28,7 @@ of the task; a ready child does not close its universal parent.
 | Node normal form133 | SG02 passed at its retained-ideal scope: local germs are (s^e,t) or (s,t^e), including e=1 labels. They are compatible, not exclusions. Cubic cusp control has source G_m x A1, not A2. |
 | SG04 finite-cycle/stabilizer; review 134 | Luna review 134 passes the imported Chau/Arzhantsev/Blanc--Stampfli scopes, the normalization graph formula, finite-cycle necessity and finite stabilizer. A cycle remains a target-curve constraint, not a source gluing contradiction. |
 | Y2 retained/missing endpoint; review 154 + boundary-image follow-up | Pass with scope: if D_i is a component of the actual nonproper-value locus, closed-image reasoning supplies a missing prime E\subset Y\setminus X dominant over D_i; finite dominance and the reviewed retained-sheet inclusion then give q\in E\cap C_{\rm ret}\setminus X over the finite multibranch point p. No smoothness, transversality, ramification, retained-curve finiteness or source contradiction follows. |
+| Boundary cancellation follow-up | AUTHOR-PROOF with exact author replay: generic local form x=z^-m, y=phi(z)+z^(m+e)w, c_m=0; the polynomial-shear-rectifiable class (in particular e=m=1) is excluded. An explicit localized Jacobian-one family satisfies every cancellation order and has an actual retained/missing endpoint over a node. Generic-to-special-point and essential-jet polynomial realization remain OPEN. Preserve concurrent632ba020's reviewed boundary-image adapter. |
 | SG05 source-group filling; review 135 | Luna review 135 passes the classical subgroup/filling lemma, source-labelled retained-word adapter and finite-quotient certificate at their stated scopes. A source-faithful global presentation and an unavoidable surviving quotient remain OPEN. |
 | SG06 projection/discriminant; review 136 | Luna review 136 passes the actual discriminant degree R>=N+1 via TWO generic rational components, the Y_a max boundary degree>=N+1>=5 and same-value tangency compression. Different-value transport independence remains OPEN. |
 | SG07 stronger global control; reviews 137, 144, 146, 148, 150 | Luna review 137 passes, after a sentence-level repair, the Kulikov attribution, full-boundary b2=3 calculation, explicit regular weighted two-form classes, residue/Bezout independence, etale coefficient identity and source de Rham quotient. The exact SC-3 field-trace replay 143--144 shows all three supplied sections have nonzero traces with genuine simple poles on the same irreducible squarefree target discriminant. The residue audit 145--146 proves the pulled-back residues are non-exact on the normalized affine discriminant, and the tube-period audit 147--148 proves nonzero target-complement classes for this displayed instance. The SC-4 transfer screen 149--150 rules out two tempting local/complement adapters but leaves source-uniform transfer OPEN; this is a negative control, not a JC2 obstruction. |
@@ -79,6 +80,14 @@ do not duplicate an unchanged reviewed task.
    must now derive a source-polynomial/constant-Jacobian contradiction from
    q\in E\cap C_{\rm ret}\setminus X, or characterize the surviving endpoint
    class. No smoothness, ramification or retained-curve finiteness is implied.
+9. The existing endpoint lane should review the new packet
+   `research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/`:
+   the exact normal form/residue restriction, polynomial-shear exclusion,
+   and all-order localized node control. The boundary-image result already
+   landed concurrently in632ba020; do not repeat its completed assignment.
+   Stop treating higher cancellation rows alone as a forcing mechanism.
+   After review, attack essential Laurent/Puiseux jets not removable by a
+   legal polynomial shear, with actual common-source and special-point data.
 
 ## A. Main discovery object: a globally realized survivor
 
@@ -210,6 +219,15 @@ closed-image reasoning supplies the missing divisor; finite dominance plus
 the reviewed retained-sheet inclusion then gives the endpoint intersection
 condition. The first remaining gap is the source contradiction at that
 endpoint; no unrestricted JC2 conclusion is certified.
+
+The boundary-cancellation packet supplies written author proofs and an actual
+standalone exact replay (7 coefficient rows, 12 valuation pairs, 16 normal
+forms, 15 localized node cases). It has NOT received fresh independent
+review, full-repository gate execution or canonical graph promotion. Its
+`graph-additions.yaml` is an integration handoff, not a second live graph.
+Review the new results at exact scope; do not turn the compatible localized
+family into a polynomial counterexample or a full-JC2 obstruction.
+
 Register missing graph nodes with
 correct imports/dependencies, preserve repaired and frozen evidence, and
 verify transitive hashes. Keep proof review, targeted replay and full-gate
