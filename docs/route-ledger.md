@@ -882,6 +882,8 @@ The independent fourfold review changed the methodological target. The finite He
 
 **R30 q=3 `[2,2,1,1]` `S=1` rank-drop `g5/g6` filter.** Notes 27 and its Luna review are independently passed. The compatibility split is position-honest: `S=1` forces `a=0` or `a=-1`, and each rank-three `J2/J3` system retains one free packet coefficient. Saturation by `D=T*p*(1-4*p)*L` is non-unit for the necessary two-`g5` system, while adjoining both displayed `g6` equations returns `[-1]` in each stratum. This excludes only simultaneous `g5=g6` at both marked roots; asymmetric later-contact allocations and the generic chart remain open.
 
+**R30 q=3 `[2,2,1,1]` `S=1` rank-drop delta closure.** Notes 28 and 29 are independently passed. The finite filter forces any remaining allocation to `{6,18}`; on the shared high-critical-value fiber, the marked branches contribute delta `9` and at least `2`, exceeding the reviewed away-corner capacity `10`. Thus the entire `S=1` rank-drop chart is closed at the fixed packet scope; generic `S!=1` remains open.
+
 **Current use.** The fixed q=3 triple-root frontier is now closed at its stated scope; lower multiplicity-two profiles remain separate open dependencies. R30 is therefore the active post-frontier lane. The reviewed filters below close the fixed q=3 degree-four cells, while note 09 supplies the first exact sparse-seed general theorem. R30-U3/U5 now test whether the sparse formula and contact/Hermite mechanism scale to complete native deformation spaces. Independent Luna review is required before any theorem promotion.
 
 **Retracted C0 candidate.** A temporary R29 C0=0 chart candidate was deleted

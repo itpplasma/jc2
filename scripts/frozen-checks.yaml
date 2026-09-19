@@ -743,6 +743,20 @@ R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION:
   provenance: gate-run
   result: PASS
   seconds: 3.03
+R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] S=1 rank-drop packet/g5/g6 replay
+  files:
+    research/r30-general-polar-rules/28-q3-two-two-one-one-rankdrop-delta-closure.md: 2ccb3e032b8c0af7c8126cad826879400e4d37e406bba76bad37365a3c772c9f
+    research/r30-general-polar-rules/29-q3-two-two-one-one-rankdrop-delta-luna-review.md: 82ee2c4cfc60afc585631fca68774b8eb8d4b22778a255ed319608915b1320c6
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py: 27dd4e4a8b75282db7a77f3ae0b49c78f98de604d19eb1b54ad8f689109a2210
+  provenance: gate-run
+  result: PASS
+  seconds: 2.32
 R30_Q3_TWO_TWO_TWO_G5_STRATA:
   cap_seconds: 300
   command:

@@ -3090,6 +3090,20 @@ nodes:
   - research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
 
+- id: R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/29-q3-two-two-one-one-rankdrop-delta-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET, R30_Q3_TWO_TWO_ONE_ONE_G56_RANKDROP]
+  statement: Close the literal q=3 [2,2,1,1] S=1 rank-drop chart by combining the finite g5/g6 filter with the shared-fiber delta capacity.
+  result: "The reviewed budget gives contacts summing to 24 and each at least 6. The exact rank-drop filter prevents both g6 coefficients from vanishing, so any legal survivor has contacts {6,18}. On the shared K_high fiber the order-18 branch has delta 9 and the order-6 branch has delta 2 or 3, exceeding the reviewed away-corner capacity 10."
+  boundary: "This closes only S=1 at the fixed q=3, ell=0, r=2 packet-13 scope; generic S!=1 saturation, other partitions/passports, and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/28-q3-two-two-one-one-rankdrop-delta-closure.md
+  - research/r30-general-polar-rules/29-q3-two-two-one-one-rankdrop-delta-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
+
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md
