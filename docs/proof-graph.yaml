@@ -2874,6 +2874,7 @@ nodes:
 - id: R30_POLAR_BRANCH_EULER_IDENTITY
   status: AUTHOR-PROOF
   review: pending
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-polar-branch-euler-identity.md
   lane: R27-A
   depends_on: [R29_Q3_UNIFORM_FOURFOLD_AUDIT]
   statement: On every normalized local branch of F=Psi_v=0 with s=tau^n, the second polar restricts as G=M*phi-(tau/n)*phi', so the Euler-resonant coefficient k=M*n vanishes and local intersection is obtained by summing the first nonresonant orders over every normalized branch with multiplicity.
@@ -2882,11 +2883,14 @@ nodes:
   files:
   - research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md
   - research/r30-general-polar-rules/check_general_polar_rules.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-polar-branch-euler-identity.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_polar-branch-euler-identity.py
   checker: research/r30-general-polar-rules/check_general_polar_rules.py
 
 - id: R30_SHARED_BAND_ZERO_BUDGET
   status: AUTHOR-PROOF
   review: pending
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-shared-band-zero-budget.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY]
   statement: For Psi=A(v)+sB(v)+O(s^2), a root of A of multiplicity h has I=h-1 when B(a)!=0, and for h>=3 has I=h when B(a)=0,B'(a)!=0; hence I>h forces ord_a(B)>=2 and distinct roots compete for the same finite-degree B zero budget.
@@ -2895,10 +2899,13 @@ nodes:
   files:
   - research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md
   - research/r30-general-polar-rules/check_general_polar_rules.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-shared-band-zero-budget.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_shared-band-zero-budget.py
   checker: research/r30-general-polar-rules/check_general_polar_rules.py
 
 - id: R30_PRIMARY_INFINITY_FORMULA
   status: EXACT-COMPUTATION-SCOPED
+  cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-primary-infinity-formula.md
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Test the candidate degree-uniform selected-infinity formulas I=10r^2-6r-1 for the complete (2r)x(3r) normalized deformation family and I=M(D-k-1)-b for the broader sparse toric seed family.
@@ -2910,6 +2917,8 @@ nodes:
   - research/r30-general-polar-rules/09-toric-primary-critical-determinant.md
   - research/r30-general-polar-rules/check_general_polar_rules.py
   - research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
+  - research/r30-general-polar-rules/review-20260919-sonnet-primary-infinity-formula.md
+  - research/r30-general-polar-rules/review_20260919_sonnet_primary-infinity-formula.py
   checker: research/r30-general-polar-rules/check_general_polar_rules.py
 
 - id: R30_TORIC_PRIMARY_CRITICAL_DETERMINANT
