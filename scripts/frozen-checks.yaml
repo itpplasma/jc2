@@ -809,6 +809,20 @@ R30_Q3_TWO_TWO_ONE_ONE_ASYMMETRIC_G567:
   provenance: gate-run
   result: PASS
   seconds: 30.0
+R30_Q3_TWO_TWO_ONE_ONE_KSAME_DELTA_CLOSURE:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] K0=K1 same-fiber delta closure
+  files:
+    research/r30-general-polar-rules/40-q3-two-two-one-one-same-critical-value-delta-closure.md: 2b4810f4742668ec99c5b11a39e2f0ed790e9071be39b4a21d8ec6e2edd806e2
+    research/r30-general-polar-rules/41-q3-two-two-one-one-same-critical-value-delta-luna-review.md: cb017ad30a9b0bf345ceedbae5ee0f0801adf055848039103f3bfd1f8d639516
+    research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py: 9a08263b74a07fa0eb7cf325c581a72e55def4de9f0447b8dd8dba0c1b99df5b
+  provenance: gate-run
+  result: PASS
+  seconds: 0.1
 R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
   cap_seconds: 120
   command:

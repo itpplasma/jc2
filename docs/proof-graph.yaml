@@ -3462,12 +3462,26 @@ nodes:
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE, R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT]
   statement: Exclude the fixed generic S!=1 q=3 [2,2,1,1] distinct-critical-value necessary later-contact systems.
   result: "The literal g5/g6/g7 numerator systems have fingerprints (15,193), (22,780), (23,993) at a and (15,235), (22,865), (23,1289) at a+1. Saturation by T*P*(1-S+P)*(S^2-4P)*(S-1)*L and exact characteristic-zero msolve returns [-1] for both choices of the branch supplying g7."
-  boundary: "This excludes only the fixed packet-13 generic S!=1 chart under the K0!=K1 budget necessity. K0=K1, rank-drop/degree-drop charts outside this generic interpolation chart, other partitions/passports, and unrestricted JC2 remain open."
+  boundary: "This excludes only the fixed packet-13 generic S!=1 chart under the K0!=K1 budget necessity. The complementary K0=K1 stratum is handled by R30_Q3_TWO_TWO_ONE_ONE_KSAME_DELTA_CLOSURE; rank-drop/degree-drop charts outside this generic interpolation chart, other partitions/passports, and unrestricted JC2 remain open."
   files:
   - research/r30-general-polar-rules/38-q3-two-two-one-one-asymmetric-g567-filter.md
   - research/r30-general-polar-rules/39-q3-two-two-one-one-asymmetric-g567-luna-review.md
   - research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py
+
+- id: R30_Q3_TWO_TWO_ONE_ONE_KSAME_DELTA_CLOSURE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/41-q3-two-two-one-one-same-critical-value-delta-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
+  statement: Exclude the fixed q=3 [2,2,1,1] same-critical-value stratum by the shared compactified-fiber delta budget.
+  result: "In the literal packet-13 two-double-zero stratum, the reviewed (4,6) fiber has arithmetic genus 15, corner delta 6, and at most two global components, hence away-corner capacity 10. If K0=K1, both marked contacts lie on one fiber and contribute floor(I0/2)+floor(I1/2) with I0+I1=24 and I0,I1>=6; the minimum is 11, so the stratum is impossible."
+  boundary: "This closes only the same-critical-value stratum at the fixed q=3, ell=0, r=2 packet-13, pairwise-separated, lambda!=0, submersion and fixed-budget scope. Other q=3 profiles, passports, source cells, and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/40-q3-two-two-one-one-same-critical-value-delta-closure.md
+  - research/r30-general-polar-rules/41-q3-two-two-one-one-same-critical-value-delta-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
 
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN

@@ -1165,15 +1165,26 @@ Max.** Note 38 uses both `g5` and `g6` equations and one designated `g7`
 equation, with the full legal divisor retained. Exact characteristic-zero
 `msolve` returns `[-1]` for both choices of the branch supplying `g7`.
 Consequently the fixed generic `S!=1`, `K0!=K1` chart is excluded at the
-stated packet-13 scope. The `K0=K1` generic fiber remains the live dependency;
-this result does not close the entire `[2,2,1,1]` profile.
+stated packet-13 scope. At that point the complementary `K0=K1` generic fiber
+was still the live dependency; note 40 below closes it by a separate
+same-fiber delta argument.
 
-**Remaining generic target.** The distinct-value branch is now filtered by
-the reviewed asymmetric `g5/g6/g7` certificates. Continue to retain each
-polar branch's resonant critical value `K` and apply the fiber-labelled
-conversion separately on the `K0=K1` compactified fiber. The stronger
-`9..15` range remains a separate author-synthesis candidate and is not needed
-for the closed distinct-value chart.
+**Same-critical-value delta closure — independently reviewed by Luna Max.**
+Note 40 and its arithmetic checker use the reviewed note-22 compactification
+on the literal two-double-zero stratum. If `K0=K1`, both marked branches lie
+on one `(4,6)` fiber. Its arithmetic genus is `15`, its corner delta is `6`,
+and the audited horizontal pivots give at most two global components, leaving
+away-corner delta capacity `10`. The contact budget `I0+I1=24` with
+`I0,I1>=6` gives
+`floor(I0/2)+floor(I1/2)>=11`, a contradiction. This closes the same-value
+stratum at the fixed packet-13/submersion/budget scope; no stronger `9..15`
+range is used.
+
+**Remaining q=3 target.** Notes 22--41 now close the fixed normalized
+`[2,2,1,1]` profile after separating `S=1`, `K0!=K1`, and `K0=K1`. The
+untouched `[2,1,1,1,1]` profile is the next fiber/delta coverage target;
+`[2,2,2]` still needs an integrated allocation/completeness node even though
+its individual one-zero and two-zero pieces have reviewed evidence.
 
 **Uniform target.** Combine a fiber-labelled polar/delta budget with the
 actual joint native coefficient-to-Hermite-jet image and the toric/projective
