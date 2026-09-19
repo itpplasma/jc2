@@ -2136,6 +2136,19 @@ R30_POSITIVE_TRACE_CUTOFF_CONTROL:
     research/r30-general-polar-rules/113-positive-trace-review/repair-addendum-20260919.md: 7fe2da1811c62648d55830822847a72192601ab1c2884229e9e32e9d7f678447
   provenance: gate-run
   result: PASS
+R30_Y1_RECONSTRUCTION_BOUNDARY_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/118-reconstruction-lane/reconstruct_y1_boundary.py
+  cwd: .
+  date: '2026-09-19'
+  expect: '"status": "BOUNDED_RECONSTRUCTION_OBSTRUCTED"'
+  files:
+    research/r30-general-polar-rules/118-reconstruction-lane/README.md: 882dee79c0339621a1a794be242c284f938540c5074b26ccbe43de31fca140ed
+    research/r30-general-polar-rules/118-reconstruction-lane/reconstruct_y1_boundary.py: dfa7a35554e0170e0d17ad9f825140045e593ab903d343e2d0ad936d7b945959
+    research/r30-general-polar-rules/119-reconstruction-review/119-reconstruction-review.md: c4234d6aa1835aea0a36a91ecf880d2cf1082cb6bf65cf8b144e648caf1512d5
+  provenance: gate-run
+  result: PASS
 R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION:
   cap_seconds: 300
   command:

@@ -4461,6 +4461,20 @@ nodes:
   - research/r30-general-polar-rules/114-irreducible-fiber-lane/irreducible-fiber-time-control.md
   - research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md
 
+- id: R30_Y1_RECONSTRUCTION_BOUNDARY_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/119-reconstruction-review/119-reconstruction-review.md
+  lane: R27-F
+  depends_on: [R19_NONPROPER_PRIMARY, R30_TIME_DEGREE_MISSING_SHEET_BUDGET]
+  statement: Test a bounded reverse reconstruction from a realized nonproper-value line on the explicit Y1 finite-normalization surface.
+  result: "The boundary path realizes (q,w,r,s)->(0,0,1,t) for the regular candidate P=q, Q=s, whose generic degree is 3 but whose Jacobian is 3*x*y^2+2*y-1. The full pair certifier rejects it exactly. With P=q fixed, every coordinate-degree<=2 regular Q has derivative-span rank 9 while the Q_y=1 augmentation has rank 10, giving a left-null obstruction value 30."
+  boundary: "Independent Luna review 119 returns PASS WITH SCOPE. This is a bounded reconstruction control only: higher coordinate degree, other boundary coordinates, other surfaces, and any Keller/noninvertible conclusion remain open."
+  files:
+  - research/r30-general-polar-rules/118-reconstruction-lane/README.md
+  - research/r30-general-polar-rules/118-reconstruction-lane/reconstruct_y1_boundary.py
+  - research/r30-general-polar-rules/119-reconstruction-review/119-reconstruction-review.md
+  checker: research/r30-general-polar-rules/118-reconstruction-lane/reconstruct_y1_boundary.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

@@ -1863,3 +1863,13 @@ Independent Luna review 115 returns PASS WITH SCOPE. This defeats the shortcut
 that irreducible finite fibers remove the infinity boundary. It does not give a
 source-uniform genus/ends/mate-degree theorem, and it deliberately uses no RNS
 support or approximate-root hypothesis.
+
+Lane F has a bounded reconstruction control on the explicit `Y1` surface. Its
+actual boundary path reaches `(q,w,r,s)=(0,0,1,t)` and the regular candidate
+`(P,Q)=(q,s)` has generic degree three, but the exact pair certifier rejects it
+because `J=3*x*y^2+2*y-1`. Keeping `P=q`, the full coordinate-degree-`<=2`
+regular target span has derivative rank 9 and augmented rank 10 for `Q_y=1`,
+with a left-null obstruction value 30. Independent Luna review 119 returns
+PASS WITH SCOPE. This is an exact bounded obstruction, not a Keller
+counterexample; higher degree, alternate boundaries and alternate surfaces
+remain open.
