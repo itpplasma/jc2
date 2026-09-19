@@ -2356,3 +2356,19 @@ R30_SOURCE_COHOMOLOGY_SC3_TARGET_TUBE_PERIOD:
   provenance: gate-run
   result: PASS
   seconds: 0.4
+R30_SOURCE_COHOMOLOGY_SC4_TRANSFER_SCREEN:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/check_sc4_source_transfer_controls.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_SC4_TRANSFER_CONTROLS
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/149-sc4-source-transfer-screen.md: 32009aa595c39e7b140416a8428881518b1dba94c511fe0213dfad43c0d3b9fb
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/check_sc4_source_transfer_controls.py: 5bcd4c7d72d92b2b5decffebf5e09cbd121c267ee51e8ea4fb7be8b59313ecdf
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/sc4-source-transfer-controls.json: ca5e304e4756099fe4be01e19d83655e87b6e4eaf9e4664809559baaab11a63b
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/150-sc4-source-transfer-review/150-sc4-source-transfer-review.md: 32b04c8b12ce1736dca0f5aa91cc9b103b97933810c1ad5809f0f8ecde2b1677
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md: 7ac16acacb2a98831010cf538235114917b8ce691ceb99368d1e7ce7d8946415
+  provenance: gate-run
+  result: PASS
+  seconds: 0.3

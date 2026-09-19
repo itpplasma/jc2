@@ -2079,3 +2079,14 @@ two-forms are nonzero in target-complement analytic/algebraic de Rham at this
 quadratic-net/Kulikov instance. The result is not source-uniform: the omitted
 source-fiber chart, source-labelled cycle transfer, and arbitrary-source trace
 survival remain OPEN.
+
+The SC-4 source-transfer screen in note 149 and review 150 records two distinct
+failed adapters. Etale/local lifting does not produce a proper closed lift: the
+finite control `(x,y)->(x^2,y)` exchanges sheets around one target meridian.
+Even a perfect complement-level transfer does not produce a whole-plane class:
+the triangular Keller automorphism `(x,y)->(x,y+x^2)` transfers the tube around
+`uv=1`, but filling the divisor kills it in `H_2(A2)`. The localized control
+`(x,y)->(x,xy)` is an isomorphism over `x!=0` while globally nonproper. The only
+remaining valid adapter is conditional on properness over a closed tube plus a
+source-faithful compactification and a nonbounding boundary certificate. SC-4
+therefore remains OPEN at exactly the target-tube-to-whole-source bridge.

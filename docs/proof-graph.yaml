@@ -4764,6 +4764,23 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/check_sc3_target_tube_period.py
 
+- id: R30_SOURCE_COHOMOLOGY_SC4_TRANSFER_SCREEN
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/150-sc4-source-transfer-review/150-sc4-source-transfer-review.md
+  lane: R27-C
+  depends_on: [R30_SOURCE_COHOMOLOGY_SC3_TARGET_TUBE_PERIOD]
+  statement: Test whether a nonzero target tube class transfers canonically to a nonzero whole-source cycle for an actual polynomial Keller map.
+  result: >-
+    Two distinct adapters fail at their first positive bridge. Local etaleness does not provide a proper closed lift (the finite map (x^2,y) already exchanges sheets around one meridian), and even a perfect complement-level transfer dies after filling the source plane (the triangular automorphism control around uv=1). A localized isomorphism (x,xy) supplies a nonproper control. The only valid remaining adapter is conditional on properness over a closed tube plus a source-faithful compactification and boundary nonbounding certificate.
+  boundary: "Negative route screen only. The topological controls are not a source-uniform obstruction, do not close SC-4, and do not imply a JC2 conclusion. The first positive bridge target tube -> canonical nonzero whole-source class/boundary relation remains OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/149-sc4-source-transfer-screen.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/check_sc4_source_transfer_controls.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/sc4-source-transfer-controls.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/150-sc4-source-transfer-review/150-sc4-source-transfer-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/149-sc4-source-transfer-screen/check_sc4_source_transfer_controls.py
+
 - id: R30_Q3_MINIMAL_SOURCE_H1_H2_MATCHED
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/141-q3-minimal-source-bridge-review/141-q3-minimal-source-bridge-review.md
