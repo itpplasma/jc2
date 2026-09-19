@@ -15,10 +15,15 @@ native pencil and of packets 01/02/04/05/07.
 
 ## 1. Abstract covering lemma with a precise source contract
 
-Let pi:Y->A2 be finite of degree N, with Y irreducible. Assume its only branch
-curve is an irreducible D, and a generic meridian of D acts on the N sheets by
-ONE transposition, fixing the other N-2 sheets. Suppose the normalization of D
-is A1, with polynomial parametrization
+Let pi:Y->A2 be finite of degree N, with Y irreducible. Assume explicitly that
+the restriction
+
+    pi^(-1)(A2 minus D) -> A2 minus D
+
+is finite etale, so D is the complete branch locus relevant to this cover. A
+generic meridian of the irreducible curve D acts on the N sheets by ONE
+transposition, fixing the other N-2 sheets. Suppose the normalization of D is
+A1, with polynomial parametrization
 
     U=A(s), V=B(s),  C(A(s),B(s))=C(s).
 
@@ -83,7 +88,10 @@ For clarity, (B) is not presumed from birational pictures: its proof uses
 rank one of the map along E and the nonzero derivative of the image slope
 at a cusp to show E->D^nu is unramified; both curves are A1. Claim (C) uses
 chi_c(Y_a)=2, finite flat fiber degrees, and the excluded smooth-line case.
-These are the exact upstream review obligations.
+These are the exact upstream review obligations. In this application Y_a and
+the target A2 are smooth, so (A), together with purity of the branch locus,
+also supplies the explicit finite-etale-over-A2-minus-D hypothesis in the
+abstract lemma; no isolated non-etale point is left outside D=pi(E).
 
 By (A)/(B) a generic point of D has exactly one ramified point of index two,
 so its inertia is one transposition. Write

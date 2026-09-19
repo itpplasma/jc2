@@ -4549,6 +4549,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-cross-domain-20260919/05-multibranch-retained-sheet-and-inertia.md
   - research/r30-general-polar-rules/124-retained-sheet-review/124-retained-sheet-review.md
 
+- id: R30_BOUNDARY_DEGREE_SHEET_SCREEN
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/125-boundary-degree-review/125-boundary-degree-review.md
+  lane: R27-F
+  depends_on: [R30_ALL_DEGREE_RECONSTRUCTION_SCREEN]
+  statement: Under the finite Y_a reconstruction contract, bound the sheet degree by every nonconstant boundary coordinate degree and exclude boundary-degree-at-most-two first components at arbitrary mate degree.
+  result: "After adding the explicit finite-etale-over-A2-minus-D hypothesis, Luna review 125 passes the monic projection/transposition-graph lemma N<=deg(P|E)+1, the Y_a ramification/normalization/Euler facts (A)--(C) at their finite-map scope, the lower bounds deg(P|E),deg(Q|E)>=C+2>=3, and the monomial cusp family exclusion."
+  boundary: "This is necessary finite-Y_a reconstruction data, not a classification of normalizers or an existence theorem. It leaves boundary degree at least three, non-monomial branch profiles, other surfaces, and unrestricted JC2 open; the finite-etale-over-complement hypothesis must be supplied in every abstract application."
+  files:
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/08-boundary-degree-versus-sheet-degree.md
+  - research/r30-general-polar-rules/125-boundary-degree-review/125-boundary-degree-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

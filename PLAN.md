@@ -28,7 +28,7 @@ a new commit or task decomposition does not promote mathematical status.
 | Trace module 02; review 122 | Preserve Luna's repaired actual-Keller trace-module, DVR, point-defect, complement-length and node-moment PASS and bounded checker. Do not overwrite the repair or widen its scope. |
 | Reconstruction screen 03; review 123 | Passed all-mate-degree exclusion for first components affine in a polynomial source coordinate on proper affine enlargements, including affine-linear P in Y_a generators. |
 | Multibranch/trace ideal 05/07 | Luna reviews 124 and 126 pass the retained-sheet/original-polynomial residue theorem and the trace-ideal/codifferent chain at their stated finite-flat scopes. Packet 07 remains conditional on retained-divisor localization and the analytic valuation adapter; packet 05's local inertia adapter and global coverage remain open. |
-| Boundary-degree screen 08 | AUTHOR: finite Y_a reconstruction requires each boundary coordinate degree >=N-1=C+2>=3. Excludes boundary-degree<=2 first components at every mate degree and monomial (m,m+1) cusp images. Upstream surface facts are dependencies. |
+| Boundary-degree screen 08 | Independent Luna review 125 passes after the explicit finite-etale-over-complement repair: finite Y_a reconstruction requires each boundary coordinate degree >=N-1=C+2>=3, excluding boundary-degree<=2 first components at every mate degree and monomial (m,m+1) cusp images. Upstream surface facts remain scoped dependencies. |
 
 The q3 weight sum 5 is a laboratory; a P-only weight sum >=16 is not a Keller
 passport. Source maps, all branches and exceptional strata remain mandatory.
@@ -44,9 +44,10 @@ polar, prefix, resonance and source-face seeds and their evidence records.
 1. Do not rediscover completed IT/RC/TR results: preserve reviews 121, 122 and
    123 and their exact repaired inputs. Extend a computation only for a new
    interface or a changed dependency.
-2. Review BD-1/2 BEFORE the next reconstruction CAS. Source-affine P is already
-   excluded at every Q degree; 08 proposes the stronger boundary-degree<=2
-   screen. Merely switching to quadratic P in surface generators is not enough.
+2. Preserve BD-1/2 after review 125. Source-affine P is already excluded at
+   every Q degree; the repaired 08 screen now excludes boundary-degree<=2
+   finite reconstructions. Merely switching to quadratic P in surface
+   generators is not enough.
 3. Review RS-1/2 and TD-1/2 independently: finite-flat trace and original-source
    divisibility; analytic residues/finite jets; actual retained-prime ideals
    and codifferents. The local-orbit/monodromy adapter is a separate task.

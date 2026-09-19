@@ -1925,3 +1925,12 @@ contradiction pass, including tangencies. The result forces every finite
 normalizer point over a multibranch value onto a retained divisor, but it does
 not supply the RS-3 local-inertia adapter or global coverage of multibranch,
 unibranch, infinity and retained-companion configurations.
+
+The boundary-degree/sheet-degree packet 08 is now independently reviewed by
+Luna 125 after its scoped repair. The abstract covering lemma explicitly
+assumes finite etaleness over the complement of the complete branch curve;
+the smooth Y_a application supplies this through the reviewed ramification
+divisor and purity. The monic projection/transposition bound, Y_a facts (A)--
+(C), degree lower bounds and monomial cusp exclusion pass at finite-map scope.
+Boundary degree at least three is only necessary, and other normalizers,
+branch profiles and unrestricted JC2 remain open.
