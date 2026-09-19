@@ -24,8 +24,9 @@ Author notes never promote themselves.
 | Essential-jets/01 normal depth; review 163 | INDEPENDENT-PASS WITH SCOPE after the invariant-ring repair: exact degree threshold, all-support formula and coherent shadows for P=x^r y^s-y. Endpoint-to-growth remains OPEN. |
 | Essential-jets/02 root-normalizer cover | AUTHOR-PROOF: primitive gcd, polynomial auxiliary cover reaching all finite E-points, disjoint missing A1 components and cyclic quotient 1/g(1,-e); g>1 implies g<e. Its special-point/quotient adapters need fresh review. |
 | Essential-jets/03--04 degree/budget | AUTHOR-PROOF: horizontal n divides e,N and is coprime to m; support congruences; simultaneous sum_i b_(i,p) M_i<=N using actual missing weights. The root-normalizer/disjointness input is unreviewed; positive g=n=1 survivors remain. |
-| Essential-jets/04 monic-key note (65d72fbe) | Concurrent AUTHOR-PROOF: monic polynomial contraction excludes a stated positive two-term class; central-curve principal-part interpolation does not give a global obstruction. Nonmonic and other jets remain. |
+| Essential-jets/04 monic-key note and paired Luna review | PASS WITH SCOPE in the paired review: monic polynomial contraction excludes a stated positive two-term class; central-curve principal-part interpolation supplies no global obstruction. Universal monic-adapter and canonical promotion remain open. |
 | Essential-jets/05 prior-art audit | Orevkov's primary article statement excludes N=3; Makar-Limanov reports N>=6 for a counterexample. Underlying low-sheet proofs were not reconstructed here. Cubic budget examples are calibration, not a live minimum. |
+| Essential-jets/06 global Euler identity | AUTHOR-PROOF: N-1=sum_j e_j f_j+sum_q epsilon_q with epsilon_q=d_q-e_j ell_q>=0, so all generic missing weights sum to at most N-1. Depends on note02's unreviewed disjoint-A1 boundary theorem; no universal contradiction follows. |
 | Y3 source-record gap; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: fixed local data admit free/commuting global completions with different stabilizers and based words. Synthetic underdetermination only; source-faithful van Kampen/path adapter OPEN. |
 | Y4 literal-source Hurwitz control; review 162 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: literal Y1 has four distinct values but rank-two kernel witnesses. Source paths and independence remain OPEN. |
 | Y5 source realization; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: finite normalization supplies source-labelled tube-boundary lifts; a non-Keller control shows this does not force properness or a nonbounding class. SC4 transfer OPEN. |
@@ -52,15 +53,15 @@ Its README separates the two different note04 files and concurrent provenance.
 - The other machine owns yellow Y1/Y3--Y7 reviews and the common source record.
 - Frontier supplies new mathematics/source adapters, not receipts or reviews.
 - Luna owns exact replay, CAS, gates and independent proof audits.
-- Preserve review163 and its exact repairs; do not redo unchanged depth,
-  normal-form or nonpositive-jet proofs.
+- Preserve review163 and the monic review at their exact scopes; do not redo
+  unchanged depth, normal-form, nonpositive-jet or monic-contraction proofs.
 - Freshly audit Essential-jets/02's normalizer open immersion, going-down
-  and stabilizer argument before consuming its boundary classification or
-  note04's simultaneous budget. Audit the concurrent monic-key note separately.
+  and stabilizer argument before consuming its boundary classification,
+  note04's simultaneous budget, or note06's global Euler identity.
 - Do not repeat M1, BD-3, q3 fixed cells, ordinary-node classifications or
   arbitrary cancellation rows already covered on main.
-- After review, apply the new restrictions to one source record and its
-  actual retained ideal. Keep g=n=1 and nonmonic key-polynomial survivors.
+- After review, apply both local and global budgets to one source record and
+  its actual retained ideal. Keep g=n=1 and nonmonic key-polynomial survivors.
 
 ## Main discovery object
 
@@ -103,7 +104,7 @@ the live strategy or evidence class changes. Keep route-ledger history out of
 this dashboard. Essential-jets/graph-additions.yaml is a candidate handoff,
 not canonical integration or a gate receipt; reconcile it with the nodes
 already integrated under review163. This frontier run did not execute the
-repository-wide gate or claim a new independent review of notes02--04.
+repository-wide gate or claim independent review of notes02--04 or06.
 
 **Current status:** no unrestricted JC2 proof or characteristic-zero
 polynomial Keller counterexample is currently certified.
