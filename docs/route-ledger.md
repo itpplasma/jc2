@@ -1718,3 +1718,18 @@ This is an independently reviewed conditional algebra lemma. It does not
 derive the attained P face from a q=3 passport, identify `s` with an
 advertised scale, prove the residual/prefix hypotheses, or close q=3/JC2.
 Any downstream Q-row calculation must be restarted after the target shear.
+
+## R30 q=3 actual-rectangle fixed-cell consumer — 19 September 2026
+
+Notes 102 and 103 reconcile the reviewed actual-rectangle/shear lemma with
+the fixed-cell partition evidence. Under H1 (attained P corner and constant
+Jacobian), H2 (the actual `[0,2s]x[0,3s]` Q rectangle with an odd representative),
+and H3 (the literal packet face, residual, prefix, separated roots, submersion,
+reduced fibers and inherited budget), all eleven degree-six partitions have
+consumer conclusions. Nine rows are backed by `INDEPENDENT-PASS` nodes; the
+squarefree and `[2,1,1,1,1]` rows remain conditional.
+
+This is a conditional inventory, not an unrestricted q=3 theorem. The first
+open implication is the arbitrary source/passport to H1-H3 bridge, and target
+shears do not automatically preserve H3. No new partition elimination is
+claimed.

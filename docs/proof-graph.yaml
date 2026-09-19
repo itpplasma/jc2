@@ -1730,6 +1730,30 @@ nodes:
   - research/r30-general-polar-rules/101-q3-extreme-degree-shear-descent-luna-review.md
   checker: research/r30-general-polar-rules/check_q3_extreme_degree_shear_descent.py
 
+- id: R30_Q3_ACTUAL_RECTANGLE_FIXED_CELL_CONSUMER
+  status: CONDITIONAL
+  review: research/r30-general-polar-rules/103-q3-actual-rectangle-fixed-cell-consumer-inventory-luna-review.md
+  lane: R27-A
+  depends_on:
+  - R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT
+  - R27_Q3_SMALLEST_POLAR_BUDGET
+  - R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION
+  - R27_Q3_FULL_FIVE_ONE_EXCLUSION
+  - R30_Q3_FOUR_TWO_COMPLETENESS_SYNTHESIS
+  - R30_Q3_FOURFOLD_ALLOCATION_SYNTHESIS
+  - R29_Q3_TRIPLE_PARTITION_SYNTHESIS
+  - R30_Q3_TWO_TWO_TWO_COMPLETENESS_SYNTHESIS
+  - R30_Q3_TWO_TWO_ONE_ONE_COMPLETENESS_SYNTHESIS
+  - R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER
+  statement: Consume the reviewed actual-rectangle/shear lemma and fixed-cell partition nodes as a conditional q=3 inventory under explicit H1-H3 hypotheses.
+  result: "Under H1 attained P corner and J=1, H2 actual Q rectangle with odd representative, and H3 literal packet-13 face/residual/prefix/submersion/fiber/budget hypotheses, all eleven degree-six opposite-face partitions have consumer conclusions. Nine rows use INDEPENDENT-PASS nodes; [1^6] and [2,1,1,1,1] retain CONDITIONAL status."
+  boundary: "Conditional consumer only. The arbitrary literal q=3 passport/source to H1-H3 bridge remains OPEN; target shears do not automatically preserve H3. Collisions outside the packet, lambda=0, r>2, ell=1, the immersed endpoint and JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/102-q3-actual-rectangle-fixed-cell-consumer-inventory.md
+  - research/r30-general-polar-rules/check_q3_actual_rectangle_fixed_cell_inventory.py
+  - research/r30-general-polar-rules/103-q3-actual-rectangle-fixed-cell-consumer-inventory-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_actual_rectangle_fixed_cell_inventory.py
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A
@@ -1831,6 +1855,7 @@ nodes:
   - R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT
   - R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL
   - R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT
+  - R30_Q3_ACTUAL_RECTANGLE_FIXED_CELL_CONSUMER
   statement: Determine whether any literal RNS source carrying a surviving q=3 residual multiplicity profile can satisfy the Keller-component submersion condition (P_x,P_y)=C[x,y]. In the complete smallest r=2 ell=0 cell it is enough next to analyze the repeated-root strata Disc(A0)=0 of the opposite degree-six face. If a critical-point-free witness survives, send it to the R28 generic-time and vertical-polar filters.
   success_condition: Prove every q=3 ell=0,1 source has an affine critical point, or reduce all survivors to a finite explicit singular-face list that is eliminated by a P-only global invariant.
   falsification_condition: Construct an exact critical-point-free q=3 leaking source satisfying the literal RNS hypotheses.
@@ -3309,7 +3334,7 @@ nodes:
   depends_on: [R30_Q3_FOURFOLD_ALLOCATION_SYNTHESIS, R29_Q3_FOUR_TWO_OTHER_ROOT_REPAIR, R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Synthesize the exhaustive degree-at-most-two first-band allocation exclusions for the literal normalized packet-13 q=3, ell=0, r=2 opposite-face [4,2] cell.
   result: "The reviewed B0=0, (0,0), (1,0), (2,0), (1,1), finite (0,1), (0,2), and projective linear-B degree-drop (0,1) strata are all below the 24-unit budget or have their required high-contact systems excluded. Thus the fixed normalized [4,2] partition has no legal budget-surviving allocation at this evidence scope."
-  boundary: "This is conditional fixed-cell coverage only: it assumes the packet-13 source-coordinate image, separated roots, nonzero leakage, smooth local branches and imported 24-unit budget. It does not prove the source-to-chart/passport bridge, collision or leakage-zero boundaries, other passports or partitions, r>2, ell=1, the immersed endpoint, lower multiplicity-two sectors, or unrestricted JC2."
+  boundary: "This is conditional fixed-cell coverage only: it assumes the packet-13 source-coordinate image, separated roots, nonzero residual class, smooth local branches and imported 24-unit budget. It does not prove the source-to-chart/passport bridge, collision or zero residual-class boundaries, other passports or partitions, r>2, ell=1, the immersed endpoint, lower multiplicity-two sectors, or unrestricted JC2."
   files:
   - research/r30-general-polar-rules/54-q3-four-two-completeness-synthesis.md
   - research/r30-general-polar-rules/55-q3-four-two-completeness-synthesis-luna-review.md
@@ -3422,7 +3447,7 @@ nodes:
   cross_model_review: research/r30-general-polar-rules/review-20260919-sonnet-confluent-hermite-three-root.md
   lane: R27-A
   depends_on: [R30_CONTACT_STAIRCASE_HERMITE, R30_TWO_SMOOTH_HERMITE_LEAKAGE]
-  statement: Derive the exact confluent-Hermite left-nullspace for shared finite-degree bands, test a three-smooth-root leakage model, and replay the first-contact split on the literal q=3 [2,2,2] support.
+  statement: Derive the exact confluent-Hermite left-nullspace for shared finite-degree bands, test a three-smooth-root residual-class model, and replay the first-contact split on the literal q=3 [2,2,2] support.
   result: "For confluent jet multiplicities mu_i, det(V)=product_{i<j}(alpha_j-alpha_i)^(mu_i*mu_j), and the compatibility functionals for degree d are e_q^T V^(-1)v for q>d. In the M=6 model W=u(u-1)(u-2), A=W^2, B=W, quadratic C, and s^3*lambda, the forced Hermite interpolant is 1/4+2*lambda*W and the degree-two residuals are (2*lambda,8*lambda,16*lambda). On the literal q=3 [2,2,2] first-contact support, a nonzero quadratic B0 leaves a g1 unit at one root, while B0=0 gives g3=lambda, so simultaneous g1=g2=g3=0 is empty on lambda!=0."
   boundary: "The three-root model and q=3 result are finite first-contact evidence only. They do not bound later local intersections, close the [2,2,2] polar budget, cover other multiplicity-two partitions or passports, prove a uniform contact-capacity/Hermite theorem, or imply unrestricted JC2."
   files:
@@ -3573,7 +3598,7 @@ nodes:
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
   statement: Derive the literal q=3 [2,2,1,1] two-double-zero J2/J3 interpolation and exact g5 residual fingerprints in position-honest coordinates.
-  result: "After legal h=1 scaling with absolute a retained, the J2/J3 determinant is b*(1-S)/(2*P*(1-S+P)); the S=1 augmented minors force a*(a+1)=0 without dividing the rank-drop factor. On S!=1 the two primitive g5 numerators have fingerprints (15,193,(4,9,10,2)) and (15,235,(4,9,10,2)); the leakage numerator is recorded with fingerprint (6,17,(2,3,4,1)). This is an exact generic-fingerprint checkpoint, not a saturation or closure."
+  result: "After legal h=1 scaling with absolute a retained, the J2/J3 determinant is b*(1-S)/(2*P*(1-S+P)); the S=1 augmented minors force a*(a+1)=0 without dividing the rank-drop factor. On S!=1 the two primitive g5 numerators have fingerprints (15,193,(4,9,10,2)) and (15,235,(4,9,10,2)); the residual-class numerator is recorded with fingerprint (6,17,(2,3,4,1)). This is an exact generic-fingerprint checkpoint, not a saturation or closure."
   boundary: "Conditional on the literal packet, root separation, submersion, lambda!=0, and fixed 24-unit budget. It covers generic S!=1 fingerprints and the necessary S=1 position split; simultaneous g5 classification, rank-drop later contacts, other partitions, and unrestricted JC2 remain open."
   files:
   - research/r30-general-polar-rules/24-q3-two-two-one-one-g5-interpolation.md
@@ -3698,7 +3723,7 @@ nodes:
   statement: Prove or refute that the local jets required to absorb the complete opposite-infinity polar budget are incompatible with the shared finite-degree native bands, via explicit confluent-Vandermonde/Hermite compatibility relations or a forced lambda=0.
   strategy: Notes 10, 11, 13 and the q=3 note 14 supply the smooth newest-band affine pivot, finite two-/three-root Hermite functionals, the confluent-Hermite left-nullspace formula, and the position-honest `[2,2,2]` contacts through Euler resonance. Derive the actual residual jet vector demanded by later contacts in literal native source cells, track the explicit degree failure strata, compute the remaining compatibility expressions, and use the all-branch norm Res_v(Psi_v,M Psi-s Psi_s) as an independent reference calculation.
   success_condition: A uniform strict absorption gap yields affine critical points independent of mate degree; an exact critical-free survivor is reconstructed and sent to R28 rather than declared a counterexample.
-  boundary: A dimension count is not a contradiction; ell=1, arbitrary terminal A(W), the immersed endpoint and general RNS coverage remain outside this node.
+  boundary: A dimension count is not a contradiction; ell=1, arbitrary final-chart A(W), the immersed endpoint and general RNS coverage remain outside this node.
 
 - id: R30_CONTACT_IDEAL_FINITE_DETERMINACY
   status: OPEN
@@ -4103,7 +4128,7 @@ nodes:
   lane: R27-A
   depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET, R30_Q3_TWO_TWO_ONE_ONE_ASYMMETRIC_G567, R30_Q3_TWO_TWO_ONE_ONE_KSAME_DELTA_CLOSURE, R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA]
   statement: Assemble the reviewed contact-budget, critical-value, generic later-contact, rank-drop and delta controls into a complete conditional closure of the literal root-separated q=3 [2,2,1,1] opposite-face cell.
-  result: "Under the literal packet-13 normalization, pairwise root separation, nonzero leakage, affine submersion/reduced fibers, finite contacts and the fixed 24-unit budget, the quadratic B0 split leaves only two-double-zero contacts with I0+I1=24 and Ii>=6. K0=K1 is excluded by same-fiber delta capacity; K0!=K1 splits into generic S!=1, where both direct g5/g6/g7 systems return [-1], and S=1, where g5+g6 forces {6,18} and the shared-fiber delta budget contradicts capacity. The timed-out g5-only saturation remains OPEN and is not used."
+  result: "Under the literal packet-13 normalization, pairwise root separation, nonzero residual class, affine submersion/reduced fibers, finite contacts and the fixed 24-unit budget, the quadratic B0 split leaves only two-double-zero contacts with I0+I1=24 and Ii>=6. K0=K1 is excluded by same-fiber delta capacity; K0!=K1 splits into generic S!=1, where both direct g5/g6/g7 systems return [-1], and S=1, where g5+g6 forces {6,18} and the shared-fiber delta budget contradicts capacity. The timed-out g5-only saturation remains OPEN and is not used."
   boundary: "This is a conditional literal-cell synthesis, not a source-to-packet or normalization theorem. Projection-only probes, retained-pivot charts outside the legal divisor, root collisions, lambda=0, other A0 partitions/passports, r>2, ell=1, and unrestricted JC2 remain open."
   files:
   - research/r30-general-polar-rules/48-q3-two-two-one-one-completeness-synthesis.md
@@ -4131,7 +4156,7 @@ nodes:
   lane: R27-A
   depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION, R27_Q3_FULL_FIVE_ONE_EXCLUSION, R30_Q3_FOUR_TWO_COMPLETENESS_SYNTHESIS, R30_Q3_FOURFOLD_ALLOCATION_SYNTHESIS, R29_Q3_TRIPLE_PARTITION_SYNTHESIS, R30_Q3_TWO_TWO_TWO_COMPLETENESS_SYNTHESIS, R30_Q3_TWO_TWO_ONE_ONE_COMPLETENESS_SYNTHESIS, R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER]
   statement: Reconcile the reviewed evidence for all eleven degree-six opposite-face partitions in the literal normalized packet-13 q=3, ell=0, r=2 cell.
-  result: "At the fixed packet-13 cell with nonzero leakage, pairwise-separated roots, affine submersion/reduced fibers, finite contacts and inherited opposite-infinity budget 24, every degree-six partition is represented. The seven named repeated-root syntheses are independently passed at their recorded scopes; the squarefree [1^6] budget row and [2,1,1,1,1] fiber/delta row remain conditional."
+  result: "At the fixed packet-13 cell with nonzero residual class, pairwise-separated roots, affine submersion/reduced fibers, finite contacts and inherited opposite-infinity budget 24, every degree-six partition is represented. The seven named repeated-root syntheses are independently passed at their recorded scopes; the squarefree [1^6] budget row and [2,1,1,1,1] fiber/delta row remain conditional."
   boundary: "This is a bounded fixed-cell reconciliation, not a source-to-chart or arbitrary-passport theorem. It does not close the source/normalization bridge, collisions, leakage-zero strata, other cells/passports, r>2, ell=1, the immersed endpoint, or unrestricted JC2."
   files:
   - research/r30-general-polar-rules/56-q3-all-partition-fixed-cell-synthesis.md

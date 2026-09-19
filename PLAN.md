@@ -18,7 +18,7 @@ frozen review is promoted by this plan.
 | Capacity saturation 90 | Broad strict-capacity claims from smoothness and retained geometry alone are false. Additional native/mate restrictions are necessary. |
 | P_(n,b) smooth family | Existing author theorem classifies rational times and excludes polynomial descent. Preserve its actual review status; it is not all RNS. |
 | U1/U2 68/69 | Reviewed geometric interfaces, not a new universal obstruction. Do not repeat their arithmetic. |
-| q3 source/endpoint audits 93,95,97,99 | Preserve actual-scale and conditional nodal-endpoint consequences. The endpoint coefficient is not automatically the packet residual; same-jet controls remain non-Keller. Advertised boxes and endpoint jets do not construct the full source bridge. |
+| q3 source/endpoint audits 93,95,97,99 and consumer 102/103 | Preserve actual-scale and conditional nodal-endpoint consequences. The endpoint coefficient is not automatically the packet residual; same-jet controls remain non-Keller. The fixed-cell consumer excludes all eleven profiles only under H1-H3; the arbitrary source/passport bridge remains open. |
 | New resonance compiler | AUTHOR proof of the principal cokernel, recursive formal obstructions and a first post-resonance native coefficient condition. Finite tests are not an all-source proof. |
 | New separable classification | AUTHOR proof of complete formal solvability for B=v^r+phi(t), RHS depending only on t. Mixed native terms require the full compiler. |
 | New global pole cutoff | AUTHOR bound deg(E)<=D(D-1) for smooth geometrically integral degree-D generic fibers, D>=2. This bounds search dimension, not obstruction nonvanishing. |
@@ -53,8 +53,8 @@ Use `python3 scripts/live_dependency_set.py --gaps`; preserve these query seeds:
 `R30_Q3_SOURCE_LEADING_FACE_SHADOW`, `R30_Q3_ACTUAL_Q_MIXED_POLAR_OBSTRUCTION`,
 `R30_Q3_REPEATED_PROFILE_CLOSURE`, `R30_SMOOTH_FAMILY_GLOBAL_MATE_OBSTRUCTION`,
 `R30_Q3_COLLISION_LOWER_ROW_SCALE_OBSTRUCTION`, `R30_Q3_SOURCE_FACE_APPLICABILITY_AUDIT`,
-`R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL`,
-`R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT`,
+`R30_Q3_TERMINAL_ENDPOINT_NATIVE_CONTROL`, `R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT`,
+`R30_Q3_ACTUAL_RECTANGLE_FIXED_CELL_CONSUMER`,
 `R27_TRACE_RESIDUE_BRIDGE`, `R30_HERMITE_ABSORPTION_GAP`.
 Register distinct new scoped nodes after the normal evidence audit; do not
 silently drop old live dependencies or label author files independent-pass.
@@ -88,10 +88,10 @@ remain authoritative.
    local Smith torsion on rationally compatible sources. Use the actual native
    coefficients, not a growing guessed Q-degree cap. The detailed finite dual
    recurrence, minor bounds and torsion tests are in the open-dependency handoff.
-6. Retain source audit 97 and endpoint control 99. For q3 collisions, the new
-   rectangle lemma removes the even-scale final-chart ambiguity only after its
-   attained-P-rectangle hypotheses; it does not exclude [6]/[4,2]. Use a named
-   unrestricted consumer before further casework.
+6. Retain source audit 97, endpoint control 99, and the conditional fixed-cell
+   consumer 102/103. The rectangle lemma removes even-scale ambiguity only
+   after its attained-P-rectangle hypotheses; H3 and the passport bridge remain
+   open, so do not promote the inventory to unrestricted q=3.
 
 Allocation remains mainly uniform research: source transport, native recursive
 classes, generic-fiber exactness/descent, targeted controls, and independent

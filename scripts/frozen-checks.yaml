@@ -878,6 +878,19 @@ R28_RNS_FACE_TIME_RESIDUE_SILENT:
   provenance: gate-run
   result: PASS
   seconds: 0.26
+R29_Q3_FOUR_TWO_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - python3 research/r29-local-repeated-root-polar/check_four_two_exclusion.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R29 [4,2] exclusion
+  files:
+    research/r29-local-repeated-root-polar/03-four-two-exclusion.md: 5d7fc0f0efbc55fd7474477070f07ab8787c1bd13df84f3b0df7b92652a9df09
+    research/r29-local-repeated-root-polar/check_four_two_exclusion.py: 6ef3c1f1c9743800f5f40adf38444d8c391146f310cba3544cf0c09781d0c49e
+  provenance: gate-run
+  result: PASS
+  seconds: 23.0
 R29_Q3_FOUR_ONE_ONE_FRONTIER:
   cap_seconds: 300
   command:
@@ -1421,6 +1434,18 @@ R30_Q3_EXTREME_DEGREE_SHEAR_DESCENT:
     research/r30-general-polar-rules/100-q3-extreme-degree-shear-descent.md: 8754314b08e46f34b3cdd9c84c0f3a7648752eac7b6b762fc2132c4e2b39d0c3
     research/r30-general-polar-rules/check_q3_extreme_degree_shear_descent.py: 0b2ce539f459423549f004f1446db4490fe11353642ed466ac8df61e7e114c76
     research/r30-general-polar-rules/101-q3-extreme-degree-shear-descent-luna-review.md: e34bf2de9a9b4b549aa1825f2e5e7cd8b151072a13989af00f6bf1a26c940d76
+  provenance: gate-run
+  result: PASS
+R30_Q3_ACTUAL_RECTANGLE_FIXED_CELL_CONSUMER:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_actual_rectangle_fixed_cell_inventory.py
+  cwd: .
+  expect: 'scope: inventory arithmetic only; no source bridge or partition proof'
+  files:
+    research/r30-general-polar-rules/102-q3-actual-rectangle-fixed-cell-consumer-inventory.md: 5a99d93defbca4ab4baabb58a4f73dfb9614e8a66c02bfaf5c51dbadacb3f62a
+    research/r30-general-polar-rules/check_q3_actual_rectangle_fixed_cell_inventory.py: 455799c77d717478b19391fc3f5466eeb41023f92fdbbe1c9fac0b334a112642
+    research/r30-general-polar-rules/103-q3-actual-rectangle-fixed-cell-consumer-inventory-luna-review.md: 4c5f331a3b0a490738bcb40d082fedcefdb3764f2a7463170e36adb53a01a6c9
   provenance: gate-run
   result: PASS
 R30_Q3_C0_DOUBLE_P7_FILTER:
