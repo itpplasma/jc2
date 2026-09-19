@@ -18,7 +18,7 @@ audit anchors; inspect newer main before acting.
 | RNS, shared-face, residue reductions | Audit the exact arbitrary-input coverage; normal-form hypotheses are not automatically constructed. |
 | 27/30/24 and the first-band/[6]/[5,1] bases | Current Luna reviews pass at their literal normalized scopes, including the scoped sixfold checker repair. Full passport-to-chart/source-prefix applicability remains OPEN. |
 | Diagonal normalization | Reviewed conditional scaling. The latest source audit/control proves that diagonal scaling cannot remove a nonzero lower prefix coefficient; use U3 without repeating that test. |
-| q3 partition filters and completeness syntheses | Notes 56/57 now reconcile all eleven degree-six fixed-cell partitions at the literal packet-13 scope. Seven partition syntheses are independently passed; the squarefree [1^6] budget row and [2,1,1,1,1] fiber/delta row remain conditional. Notes 24/25 record an independently reviewed obstruction to diagonal-only prefix removal. Notes 58/59 pass the enlarged retained-prefix family/control, and notes 60/61 independently pass the uniform local primary order 27 for every displayed retained-prefix specialization with nonzero lambda. The source-to-chart bridge, global properness, collisions, vanishing residual, existing partition applicability, other passports/cells, and unrestricted JC2 remain open. |
+| q3 partition filters and completeness syntheses | Notes 56/57 now reconcile all eleven degree-six fixed-cell partitions at the literal packet-13 scope. Seven partition syntheses are independently passed; the squarefree [1^6] budget row and [2,1,1,1,1] fiber/delta row remain conditional. Notes 24/25 record an independently reviewed obstruction to diagonal-only prefix removal. Notes 58/59 pass the enlarged retained-prefix family/control, and notes 60/61 independently pass the uniform local primary order 27 for every displayed retained-prefix specialization with nonzero lambda. Note 62/its review gives a fixed separated [2,2,2] native compatibility obstruction, while note 65 and its review audit the two conditional leaves to precise source/geometry hard stops. The source-to-chart bridge, global properness, collisions, vanishing residual, existing partition applicability, other passports/cells, and unrestricted JC2 remain open. |
 | Sixfold checker | The reported sign and cubic-substitution repairs are already present in the inspected tree. Do not repeat them or infer a full theorem review from a code repair. |
 | Generic g5 controls | Legal (6,6) points refute g5-only emptiness, not the full-budget programme. |
 | R30 notes 44/45 | General local valuation identity at its recorded scope; U1 below supplies a precise proposed aggregate delta adapter. Check the cofactor spelling discrepancy before using the displayed native source. |
@@ -84,6 +84,19 @@ the same general theorem before moving to another small case. Test a promising
 formula immediately on at least one admissible u+v>=16 configuration and keep
 the source-to-normal-form and Keller hypotheses separate from the exact
 calculation.
+
+The first generalization wave has now produced three scoped controls and one
+negative result. Note 63/its independent review confirms the order-115
+retained-prefix primary calculation at the admissible-weight P-only control;
+note 62/its independent review identifies the q=3 `[2,2,2]` native residual
+`g_3=lambda` after the earlier contact quotient; and the retained-native
+counterexample note/its independent review (note 66) refute the unqualified
+all-positive-parameter native formula at the exact
+nonprimitive `(a,b,k,r)=(2,2,2,2)` witness (order 32 rather than 34). The
+primitive all-parameter formula, translated-prefix extension, native source
+bridge, and Keller applicability remain OPEN. Do not promote the nonprimitive
+counterexample into a primitive theorem; use it to narrow the target and to retain
+the ramification-index failure mode in the next Luna waves.
 
 1. **U1 / P2:** derive `2 delta = J-m+b` from the prescribed-polar identity
    and the Milnor formula, then connect J to the complete branch-labelled

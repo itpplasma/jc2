@@ -1467,6 +1467,47 @@ nodes:
   - research/r30-general-polar-rules/check_q3_prefix_retaining_uniform_primary.py
   - research/r30-general-polar-rules/61-q3-prefix-retaining-uniform-primary-luna-review.md
 
+- id: R30_Q3_RETAINED_NATIVE_COMPATIBILITY
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/64-q3-retained-native-compatibility-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_PREFIX_RETAINING_UNIFORM_PRIMARY_ORDER, R30_CONTACT_STAIRCASE_HERMITE]
+  statement: In the separated retained-prefix q=3 native `[2,2,2]` cell with roots 0,1,2, simultaneous first three contacts on all three double-root branches force the retained leakage parameter to vanish.
+  result: "After the six g1/g2 contact equations, the fixed Vandermonde pivots give b0=0, b1=12*beta-4*delta, b2=-22*beta+6*delta, c0=9*beta^2-6*beta*delta+delta^2, c1=-6*beta^2+2*beta*delta-4*gamma-8, c2=beta^2+6*gamma+24. All three g3 rows reduce to R=d0+6*beta*gamma+12*beta-2*delta*gamma-4*delta, and the retained leakage lambda equals R. Hence g1=g2=g3=0 on all branches implies lambda=0; the legal lambda!=0 locus is obstructed."
+  boundary: This is a fixed separated `[2,2,2]` native retained-prefix obstruction. It does not prove that a global polar budget demands these contacts, and it does not cover collisions, other partitions, source-to-chart transport, global properness, or unrestricted JC2.
+  files:
+  - research/r30-general-polar-rules/62-q3-retained-native-compatibility.md
+  - research/r30-general-polar-rules/check_q3_retained_native_compatibility.py
+  - research/r30-general-polar-rules/64-q3-retained-native-compatibility-luna-review.md
+  checker: research/r30-general-polar-rules/check_q3_retained_native_compatibility.py
+
+- id: R30_ADMISSIBLE_WEIGHT_RETAINED_PREFIX_CONTROL
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/64-admissible-weight-retained-prefix-candidate-luna-review.md
+  lane: R27-A
+  depends_on: [R30_TORIC_PRIMARY_CRITICAL_DETERMINANT]
+  statement: At the admissible-weight control `(a,b,k,r)=(2,9,10,2)`, the displayed retained-prefix P-only family has exact primary projective polar order 115 for every lambda!=0 specialization.
+  result: "For H=x^2*y^19-y^10 and P=(H+beta*x)^2+lambda*x, the ramified retained chart gives P_hat=w^2+lambda*t^9+O((t^9)^2), the homogeneous polar factorization is explicit, and Res_X(F,G) has order 115=M*(D-k-1)-b. The sparse beta=0 member has the separate affine critical-length control 49; beta-deformed members are not assigned that count."
+  boundary: This is a P-only local control at u+v=21, not a native source theorem, opposite-chart/global budget result, Keller-pair construction, or JC2 conclusion.
+  files:
+  - research/r30-general-polar-rules/63-admissible-weight-retained-prefix-candidate.md
+  - research/r30-general-polar-rules/check_admissible_weight_retained_prefix.py
+  - research/r30-general-polar-rules/64-admissible-weight-retained-prefix-candidate-luna-review.md
+  checker: research/r30-general-polar-rules/check_admissible_weight_retained_prefix.py
+
+- id: R30_RETAINED_NATIVE_PRIMARY_NONPRIMITIVE_FALSIFIER
+  status: REFUTED
+  review: research/r30-general-polar-rules/66-retained-native-primary-generalization-luna-review.md
+  lane: R27-A
+  statement: The unqualified all-positive-parameter extension of the retained-native primary formula `I_primary=M*(D-k-1)-b` is false.
+  result: "The exact native low-jet kernel member at `(a,b,k,r)=(2,2,2,2)` has lambda=1, stable polar degrees `(3,4)`, affine and homogeneous polar gcd 1, and primary order 32, while the proposed formula predicts 34. The discrepancy is a genuine nonprimitive-weight counterexample, not a degree-drop or common-component artifact. Primitive samples 27,71,135,64,115 remain controls only."
+  boundary: The primitive gcd(a,b)=1 all-parameter theorem, translated-prefix extension, source/Keller bridge, and global polar interpretation remain OPEN. This node retires only the unqualified positive-integer formula.
+  files:
+  - research/r30-general-polar-rules/64-retained-native-primary-generalization-falsifier.md
+  - research/r30-general-polar-rules/check_retained_native_primary_generalization.py
+  - research/r30-general-polar-rules/66-retained-native-primary-generalization-luna-review.md
+  checker: research/r30-general-polar-rules/check_retained_native_primary_generalization.py
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A
@@ -3084,9 +3125,9 @@ nodes:
   lane: R27-A
   depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Test the candidate degree-uniform selected-infinity formulas I=10r^2-6r-1 for the complete (2r)x(3r) normalized deformation family and I=M(D-k-1)-b for the broader sparse toric seed family.
-  result: Exact complete-space deterministic samples give 27,71,135 for r=2,3,4. The broader sparse-seed formula is now proved for the displayed normalized sparse chart and its companion chart in R30 note 09; seven exact seeds, including (a,b,k,r)=(2,9,10,2), replay the formula and the affine critical length 49.
-  missing: Prove the all-coefficient source-to-normal-form bridge, all ramification/base-cover factors, and exceptional coefficient strata. The degree-uniform formula for arbitrary native deformation spaces remains OPEN.
-  boundary: The (u,v)=(2,3) cell is a mechanism test below the reviewed u+v>=16 hard-core bound; the larger-weight seed is not a Keller pair.
+  result: "Exact complete-space deterministic samples give 27,71,135 for r=2,3,4. The broader sparse-seed formula is proved for the displayed normalized sparse chart and its companion chart in R30 note 09; seven exact sparse seeds, including (a,b,k,r)=(2,9,10,2), replay the formula and the sparse beta=0 affine critical length 49. The unqualified extension to the complete native low-jet family is refuted by the reviewed nonprimitive `(2,2,2,2)` witness: its primary order is 32 rather than the predicted 34."
+  missing: Prove or repair the primitive gcd(a,b)=1 all-coefficient source-to-normal-form bridge, account for ramification/base-cover factors and exceptional coefficient strata, and test translated prefixes. The degree-uniform formula for arbitrary native deformation spaces remains OPEN after the nonprimitive falsifier.
+  boundary: The (u,v)=(2,3) cell is a mechanism test below the reviewed u+v>=16 hard-core bound; the larger-weight seed and retained-prefix controls are not Keller pairs.
   files:
   - research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md
   - research/r30-general-polar-rules/09-toric-primary-critical-determinant.md
@@ -3094,6 +3135,9 @@ nodes:
   - research/r30-general-polar-rules/check_toric_primary_critical_determinant.py
   - research/r30-general-polar-rules/review-20260919-sonnet-primary-infinity-formula.md
   - research/r30-general-polar-rules/review_20260919_sonnet_primary-infinity-formula.py
+  - research/r30-general-polar-rules/64-retained-native-primary-generalization-falsifier.md
+  - research/r30-general-polar-rules/check_retained_native_primary_generalization.py
+  - research/r30-general-polar-rules/66-retained-native-primary-generalization-luna-review.md
   checker: research/r30-general-polar-rules/check_general_polar_rules.py
 
 - id: R30_TORIC_PRIMARY_CRITICAL_DETERMINANT
@@ -3864,6 +3908,25 @@ nodes:
   files:
   - research/r30-general-polar-rules/56-q3-all-partition-fixed-cell-synthesis.md
   - research/r30-general-polar-rules/57-q3-all-partition-fixed-cell-synthesis-luna-review.md
+
+- id: R30_Q3_CONDITIONAL_LEAF_FIXED_CELL_HARD_STOP
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/66-q3-conditional-leaf-fixed-cell-hard-stop-luna-review.md
+  lane: R27-A
+  depends_on: [R27_Q3_SMALLEST_POLAR_BUDGET, R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER, R30_Q3_ALL_PARTITION_FIXED_CELL_SYNTHESIS]
+  statement: Audit the two remaining conditional leaves in the literal normalized q=3 fixed cell and record their first unsupported bridges without promoting them to source-level exclusions.
+  result: "The [1^6] checker/review replay supports the literal 27+30 budget and stops at the source-to-chart/normalization bridge. The [2,1,1,1,1] checker/review replay supports the literal 24-versus-10 fiber/delta contradiction after packet placement, but globally the same source bridge precedes the packet-local fixed-budget, submersion, reduced-fiber and finite-contact hypotheses. No additional coefficient casework repairs either leaf."
+  boundary: This is an exact audit of the fixed-cell evidence and its open premises. It does not close the source bridge, arbitrary passports, collisions, lambda=0, other q=3 cells, Keller, or JC2.
+  files:
+  - research/r30-general-polar-rules/65-q3-conditional-leaf-fixed-cell-hard-stop.md
+  - research/r30-general-polar-rules/66-q3-conditional-leaf-fixed-cell-hard-stop-luna-review.md
+  - research/r30-general-polar-rules/67-q3-conditional-leaf-fixed-cell-hard-stop-luna-review.md
+  - research/r24-common-prefix/13-q3-smallest-source-polar-budget.md
+  - research/r24-common-prefix/check_q3_smallest_polar_budget.py
+  - research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md
+  - research/r30-general-polar-rules/42-q3-two-one-one-one-one-fiber-delta-closure.md
+  - research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
+  - research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md
 
 - id: R30_FIBER_LABELED_POLAR_DELTA_PROGRAMME
   status: OPEN

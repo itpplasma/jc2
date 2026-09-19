@@ -1397,3 +1397,37 @@ common component away from the primary point. Family exhaustiveness for
 RNS/Keller sources, global properness, source bridge, and applicability of the
 existing packet-13 partition classifications all remain OPEN. No Keller mate
 or JC2 conclusion follows.
+
+## R30 retained-prefix generalization wave — 19 September 2026
+
+The first generalization wave separates a useful primitive target from a false
+unqualified formula. Note 63, independently reviewed, gives an admissible
+`(a,b,k,r)=(2,9,10,2)` P-only retained-prefix control with primary order
+`115=M*(D-k-1)-b` for every displayed `lambda!=0` specialization; the affine
+critical count `49` is retained only for the sparse `beta=0` member. Note 62,
+independently reviewed, gives a native q=3 separated `[2,2,2]` compatibility
+certificate: after the six earlier contacts, all three next rows equal the
+retained leakage `lambda`, so simultaneous three-branch persistence forces
+`lambda=0`.
+
+The broader claim that the same primary formula holds for the complete native
+low-jet family at all positive weights is **REFUTED** by notes 64 and 66. In
+the exact nonprimitive case `(a,b,k,r)=(2,2,2,2)`, the literal kernel member
+has `lambda=1`, stable polar degrees and no common component, but primary order
+`32` instead of the predicted `34`. Primitive samples `(27,71,135,64,115)`
+are controls only. The live target is therefore a primitive-weight theorem
+with any ramification correction made explicit, followed by a source/Keller
+bridge; translated prefixes and global polar budgets remain OPEN.
+
+## R30 q=3 conditional-leaf audit — 19 September 2026
+
+Note 65 and independent Luna reviews 66/67 complete the bounded laboratory
+audit of the two remaining conditional leaves in the literal normalized q=3
+cell. The `[1^6]` replay supports the local `27+30` budget and stops at the
+source-to-chart/normalization bridge. The `[2,1,1,1,1]` replay supports the
+local fiber/delta comparison `10<12` after packet placement, but its global
+use still requires source-level derivation of the fixed budget, submersion,
+reduced-fiber and finite-contact hypotheses. The review repair distinguishes
+that earlier global bridge from the packet-local prerequisites. No additional
+coefficient casework is justified; the fixed cell is conditionally complete,
+not an end-to-end q=3 or JC2 closure.

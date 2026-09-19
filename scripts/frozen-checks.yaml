@@ -631,9 +631,11 @@ R24_RESONANCE_TOTAL_DEFECT_CORRECTION:
   files:
     research/r24-common-prefix/06-resonance-total-class-correction.md: f786a2cafd2ded94f6a8042e8297d3110321f80c368d900dcb2e9ed27c03e11e
     research/r24-common-prefix/check_resonance_total_class.py: 8248cf33bfe61c063a534f0c649639e9c4cd230ae459763d9e9add00cede691d
+    research/r24-common-prefix/review-20260919-sonnet-resonance-total-defect-correction.md: ded9c689a0920ba54c9765f5aa06ebe4a3f95116f8b9a9da2f74191912f58af5
+    research/r24-common-prefix/review_20260919_sonnet_resonance-total-defect-correction.py: 970672bd60ae266d9a00baea96d02e5f2935a6e7a7ebf16e6138500e45fb781f
   provenance: gate-run
   result: PASS
-  seconds: 0.54
+  seconds: 0.35
 R24_SIMPLE_LEAKAGE_COLLISION_RESONANCE:
   cap_seconds: 300
   command:
@@ -651,14 +653,16 @@ R24_TERMINAL_SELF_INTERACTION_RESONANCE:
   command:
   - python3 research/r24-common-prefix/check_terminal_self_interaction.py
   cwd: .
-  date: '2026-09-18'
+  date: '2026-09-19'
   expect: 8/8 PASS
   files:
-    research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md: 2ea1682b606463bf3dd1d4b1ad1388b7b81060b8cf49b32fe358f81e62274487
+    research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md: 3ef78a4b44be842cbc0ac28b74fdadb71d87df72a13c6deb2d2e60ff1433b4d7
     research/r24-common-prefix/check_terminal_self_interaction.py: 26eb63805e084a7e18fda6a68a5bcfa23e4109c5c5d30eff305de0fd277e9567
+    research/r24-common-prefix/review-20260919-sonnet-terminal-self-interaction-resonance.md: 81983069eebe970b618d442f9f2a55e5ea9c6523a266dfafb0f60e303553d7af
+    research/r24-common-prefix/review_20260919_sonnet_terminal-self-interaction-resonance.py: 8af630a1b909dc26f7fbac433433ff06264c62668b9cc6e8b6a84c21870678a9
   provenance: gate-run
   result: PASS
-  seconds: 0.63
+  seconds: 0.46
 R25_AFFINE_DISJOINT_SECOND_COMPONENT_CONTROL:
   cap_seconds: 300
   command:
@@ -709,9 +713,11 @@ R27_Q3_ARBITRARY_DEPTH_SHADOW:
   files:
     research/r24-common-prefix/09-q3-arbitrary-depth-shadow-and-submersion-pivot.md: bc39da6af2a4e38e98f763db6e3a24d9269fc173c624f25f3533b345cb19c2dc
     research/r24-common-prefix/check_q3_arbitrary_depth_shadow.py: 97f6216ab2a882e8f8eeaa38628a6a34ce79ae9619cd78a2bd8d29daaedc4fd5
+    research/r24-common-prefix/review-20260919-sonnet-q3-arbitrary-depth-shadow.md: ecbd34f6d379df0399ad6f945ac2c7f7e080da088a63dd2853a8bc15c46e34dc
+    research/r24-common-prefix/review_20260919_sonnet_q3_arbitrary_depth_shadow.py: 26a38f4d3d744554c61d0c035775c39cf4a60b0bfe83a5d1448a0a3b7182a34a
   provenance: gate-run
   result: PASS
-  seconds: 1.67
+  seconds: 0.97
 R27_Q3_CENTERED_FIVE_ONE_EXCLUSION:
   cap_seconds: 300
   command:
@@ -721,9 +727,11 @@ R27_Q3_CENTERED_FIVE_ONE_EXCLUSION:
   files:
     research/r24-common-prefix/15-q3-fivefold-plus-simple-opposite-face-exclusion.md: be05821d74fc7819543a79f48274f958214e541b76caf62a7af65b0766d19852
     research/r24-common-prefix/check_q3_fivefold_plus_simple_opposite_face.py: 2c9a1408994c3667eff8bb1fbd544b6d5ef0db16486fd4bc08be8c3a3a7dc887
+    research/r24-common-prefix/review-20260919-sonnet-q3-centered-five-one.md: 5e3054e82f4b3be4e5008471f421481bb0973afd7440cabd514920168cd9c3d1
+    research/r24-common-prefix/review_20260919_sonnet_q3_centered_five_one.py: 617ce79021114ca129e8cbef37c4d0fc7267ff95d35e46ddb3b7699ace888d2b
   provenance: gate-run
   result: PASS
-  seconds: 16.3
+  seconds: 15.73
 R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION:
   cap_seconds: 300
   command:
@@ -734,11 +742,14 @@ R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION:
   files:
     research/r24-common-prefix/11-q3-separable-first-band-submersion-obstruction.md: d1fe9f5c9be126f77611e6dfac996af21b8477a7c923b9d3aaca4299a3e6541a
     research/r24-common-prefix/12-q3-r2-general-first-band-resultant.md: 3ec860b20cc8e858108a0ae1a88b48a3a8d65d26ef2f75f2390bda9c098a141f
+    research/r24-common-prefix/23-q3-base-luna-review.md: c022e5cfecba0c97c64d33b9f87a442b7efd505fa26738eb134155fa1566da10
+    research/r24-common-prefix/audit-20260919-sonnet-first-band.md: f9e2dced4fbe9bd63bf4907fb9e86d0e99915fddfbfb3f467b12eac009b668b3
+    research/r24-common-prefix/audit_20260919_sonnet_first_band.py: 611eefc32df07c7140eed2d182937f657276a2ffa459ff532d8a9266ac3c1ae9
     research/r24-common-prefix/check_q3_r2_general_first_band.py: 015ae1c4aa38ff5bb2dea2481efb9afb85354b892bfa23deca705a35561c8223
     research/r24-common-prefix/check_q3_separable_first_band.py: d8635fd37da26ec4cf0da918db1a10c80cea7a33ea5cc008e34f41a931648eb9
   provenance: gate-run
   result: PASS
-  seconds: 1.31
+  seconds: 0.84
 R27_Q3_FULL_FIVE_ONE_EXCLUSION:
   cap_seconds: 300
   command:
@@ -751,6 +762,7 @@ R27_Q3_FULL_FIVE_ONE_EXCLUSION:
   files:
     research/r24-common-prefix/17-q3-five-one-Bzero-exclusion.md: e7c305fe6bca1e37b1b6b37a5e8a6bfb1beaadbcde9ed61b89b69307357bfe63
     research/r24-common-prefix/18-q3-full-five-one-exclusion.md: 246d55363c28c01685b9d1fce307628da5417922c8b3abf9b2217d5fd7a39b99
+    research/r24-common-prefix/23-q3-base-luna-review.md: c022e5cfecba0c97c64d33b9f87a442b7efd505fa26738eb134155fa1566da10
     research/r24-common-prefix/audit-20260919-sonnet-five-one.md: 174605c97d2eb4e24e69928d5203bc75cecf6cfbad8f7cca87ca436824ca366a
     research/r24-common-prefix/audit_20260919_sonnet_five_one.py: 4b26dc92b3235f8d99db41056ab96bea583e284a44fcb25b6dcc88ef8f763de8
     research/r24-common-prefix/audit_20260919_sonnet_five_one_groebner.sage: 55d190a28a99f753e555b571ac70e471aa55bb1ca64725ea42b8a74df9d54103
@@ -762,7 +774,7 @@ R27_Q3_FULL_FIVE_ONE_EXCLUSION:
     research/r29-local-repeated-root-polar/check_fivefold_translated_newton_reduction.py: bbe6ee7ff84cd3304cb6ca3ebd9acee5f028755dd952130f89854f0d56932355
   provenance: gate-run
   result: PASS
-  seconds: 39.26
+  seconds: 29.65
 R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION:
   cap_seconds: 300
   command:
@@ -773,14 +785,15 @@ R27_Q3_SIXFOLD_OPPOSITE_FACE_EXCLUSION:
   files:
     research/r24-common-prefix/14-q3-sixfold-opposite-face-exclusion.md: 404be980c7bb3def5fe0ccb464d048c25e2fb134e84281c2e4272df5c8f1b8f5
     research/r24-common-prefix/16-q3-sixfold-all-positions.md: 8066db2c7ce5b55aef92483a681027afe2f8e460be1c16e6057c8f812787c6eb
+    research/r24-common-prefix/23-q3-base-luna-review.md: c022e5cfecba0c97c64d33b9f87a442b7efd505fa26738eb134155fa1566da10
     research/r24-common-prefix/audit-20260919-sonnet-sixfold.md: 0e589acfc06c015e744f6adfca8d067e3fa0fd40d86a26c16b282ccc06df3dbb
     research/r24-common-prefix/audit_20260919_sonnet_sixfold.py: 22a4f2397f3446325b00e353e533c27d4150437d474ec65027f66c796b534e2e
     research/r24-common-prefix/audit_20260919_sonnet_sixfold_groebner.sage: 4ac06a45e2c82938ee47570eb5d52f66ff95ec929a965eb1d50940ed8298396a
-    research/r24-common-prefix/check_q3_sixfold_all_positions.py: 05b8d604fec2fd847d19c0ba0f0f70837ed859883fb8c4cc3d5f503cf5ba17d4
+    research/r24-common-prefix/check_q3_sixfold_all_positions.py: 004da89812cb5640e712a6b9356a344bac9a36a64e1a50c29dd9da5347de3e82
     research/r24-common-prefix/check_q3_sixfold_opposite_face.py: 79d77d564b588451e716081c8a23bf0163c104edbe285a8534a6c1f8059423f0
   provenance: gate-run
   result: PASS
-  seconds: 11.31
+  seconds: 8.38
 R27_Q3_SMALLEST_POLAR_BUDGET:
   cap_seconds: 300
   command:
@@ -818,9 +831,11 @@ R28_COMPLETE_NATIVE_POLAR_TORSION:
   files:
     research/r28-integrable-systems/02-native-polar-torsion.md: 8bfb66679c6bb296b8e76cae4dfd6bf4048cf5da9755871dd457734be9a740ee
     research/r28-integrable-systems/check_native_polar_torsion.py: 4affc6550820f4f803c53d075991b180cfa34ed54db6574ae28577c3dff9cb9c
+    research/r28-integrable-systems/review-20260919-sonnet-native-polar-torsion.md: b041b6d1f97cd92712f6d9da3356ecb80826a0fb84de69e13efff3d706b0832a
+    research/r28-integrable-systems/review_20260919_sonnet_native_polar_torsion.py: d52967d1aa04dd233cb89ac97dfc7be4049783a1128438abe2ad8b73876887f7
   provenance: gate-run
   result: PASS
-  seconds: 1.37
+  seconds: 0.81
 R28_GENERIC_TIME_DICHOTOMY:
   cap_seconds: 300
   command:
@@ -830,9 +845,11 @@ R28_GENERIC_TIME_DICHOTOMY:
   files:
     research/r28-integrable-systems/03-generic-time-dichotomy.md: f55bc69adb8e63cf0d01af48db40852a3215172ae5ee375d25bf6198c2764618
     research/r28-integrable-systems/check_generic_time_dichotomy.py: fc0a2981d61542ca8ec8478a1d4c96808f747dbab593290e9aabc10d6472875a
+    research/r28-integrable-systems/review-20260919-sonnet-generic-time-dichotomy.md: 88c8e21558c3582e3fbdfd4da71471acd36c358e1e717a478a518701128a69ed
+    research/r28-integrable-systems/review_20260919_sonnet_generic_time_dichotomy.py: 9c811c3eed39f095ba138d12f4416d5ca6817d2b688c15f39a9a775ea20e8588
   provenance: gate-run
   result: PASS
-  seconds: 0.42
+  seconds: 0.25
 R28_NEWTON_EDGE_TIME_RESIDUE_FILTER:
   cap_seconds: 300
   command:
@@ -842,9 +859,11 @@ R28_NEWTON_EDGE_TIME_RESIDUE_FILTER:
   files:
     research/r28-integrable-systems/05-newton-edge-time-residue-filter.md: 7110a8515428d12a69231b84ac0eae45bff1625f266f84154efbecfad302c7a3
     research/r28-integrable-systems/check_newton_edge_time_residue.py: 79336f32d1dc737bea25ecddf62768100866edac7f0970e4fe67ae1fd251d3ab
+    research/r28-integrable-systems/review-20260919-sonnet-newton-edge-time-residue-filter.md: acb5c536c89f842e9cb6e796a32764791f6cd77a602231fda45a539d2dd8ebc7
+    research/r28-integrable-systems/review_20260919_sonnet_newton_edge_time_residue_filter.py: 4c2873732018504740ba90fc42bdad96e3f646123744108302384b8339b617a9
   provenance: gate-run
   result: PASS
-  seconds: 0.42
+  seconds: 0.28
 R28_RNS_FACE_TIME_RESIDUE_SILENT:
   cap_seconds: 300
   command:
@@ -854,9 +873,11 @@ R28_RNS_FACE_TIME_RESIDUE_SILENT:
   files:
     research/r28-integrable-systems/04-rns-face-time-residue.md: a0cd806c7cd104b17dd9757df1e61c4ce3b160df94eb27b464d8604c0590be5c
     research/r28-integrable-systems/check_rns_face_time_residue.py: 17e393430fc6b81f39581d9f60140f8c8f3462a5a7f92b2697dc61cb911f9361
+    research/r28-integrable-systems/review-20260919-sonnet-rns-face-time-residue.md: 23e49b802f2e063bb7a47ff96e2762c5ff9781036572f3a90c5c350727b63f0d
+    research/r28-integrable-systems/review_20260919_sonnet_rns_face_time_residue.py: af60e3287e5bf07a5ab0d1b6989481fe600fc37b982354c2dd9307102a47e570
   provenance: gate-run
   result: PASS
-  seconds: 0.38
+  seconds: 0.26
 R29_Q3_FOUR_ONE_ONE_FRONTIER:
   cap_seconds: 300
   command:
@@ -897,9 +918,11 @@ R29_Q3_TRIPLE_ONE_THREE_ACCOUNTING:
     research/r29-local-repeated-root-polar/16-triple-root-3-1-1-1-accounting.md: 58acd29fd942326e3a5926d06221d5003ba2645ba8f0893c33b8b949120852b5
     research/r29-local-repeated-root-polar/18-triple-root-3-1-1-1-luna-review.md: 435c0d5b6afa84b9cc3b218475e1471b191fcf038fd8b995905980e190934405
     research/r29-local-repeated-root-polar/check_triple_root_3_1_1_1_accounting.py: 2e3daebd2d638de08b8b9c29bf1f3dde743c8424ffddfe716aaca2c00271051e
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-one-three-accounting.md: 515b746f2bb7f55f678784e85fc970743fe86e9e1e58a558326d9e9287767e38
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple-one-three-accounting.py: 55e5d26c89e428ad939749421d491d62d8483bea23f2920dd045f08c5122b5c6
   provenance: gate-run
   result: PASS
-  seconds: 0.51
+  seconds: 0.31
 R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE:
   cap_seconds: 300
   command:
@@ -931,9 +954,11 @@ R29_Q3_TRIPLE_ROOT_LOCAL_BUNDLE:
     research/r29-local-repeated-root-polar/check_triple_root_perfect_cube_bound.py: 8e07805b752d80029eebc189718e2180b2c7975bd62f48822cf1feb735507e55
     research/r29-local-repeated-root-polar/check_triple_root_simple_tangent_special.py: 7ca7b4d762e0840d381570d614b2d3e7f610129975a47ae63ddec8d237215889
     research/r29-local-repeated-root-polar/check_triple_root_z_infinity_chart.py: a6525508531592ba27b0202997c9dbc7ea7626bbc23a4815f33bdba080ad17cf
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-root-local-bundle.md: 674926078d67b8bbb3ad3ac6402c3ebed835f7f6b9099e9d01dba906630d3ab3
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple-root-local-bundle.py: 3d3a7bff2e97d422646e8d155540d33a75e0cf0ee44c5cda5cec16e143ada0f2
   provenance: gate-run
   result: PASS
-  seconds: 74.27
+  seconds: 46.21
 R29_Q3_TRIPLE_THREE_PARTITION:
   cap_seconds: 300
   command:
@@ -948,9 +973,11 @@ R29_Q3_TRIPLE_THREE_PARTITION:
     research/r29-local-repeated-root-polar/22-triple-three-three-nonzero-B-luna-review.md: 2d66926d8413ba05867c8dd9104292ebea2406175e1607d6ea42380c34e62d20
     research/r29-local-repeated-root-polar/check_triple_root_3_3_Bzero_coupling.py: e7bf24428f967fc967b139cc295b253437799aa02a83e300d823fb6d06aac610
     research/r29-local-repeated-root-polar/check_triple_root_3_3_nonzero_B_accounting.py: 306ae7f24e52faf1e2fa9542acad3e606c401787575ddbe13e047c901e9dfdb6
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-three-partition.md: 43970557558a8994dca367f13ec016ded295250be9f6577e739ff5dbb74d5552
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple-three-partition.py: b9a0ffe76842cd03489d778d0a78f2d00158d4e5baf9a6c8c03959c03f9818cb
   provenance: gate-run
   result: PASS
-  seconds: 2.05
+  seconds: 1.33
 R29_Q3_TRIPLE_TWO_ONE_CLOSURE:
   cap_seconds: 300
   command:
@@ -965,9 +992,10 @@ R29_Q3_TRIPLE_TWO_ONE_CLOSURE:
     research/r29-local-repeated-root-polar/36-triple-two-one-genus-delta-candidate.md: b6effa0f5a73c9f2bd1825b58989336776824b206f884b364a914c637a2b0956
     research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md: 602f12a5b9fc1d9bed2bb868ef55a7f859183939cdd5d10f4625964b3c8b666f
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_genus_delta_candidate.py: 7eac4486b1662bb71418ad9f960f6ace1021ba871a2eb082513fbe6cae532502
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-closure.md: 5552d968df5fe3c5dd7ecf6a2689a5f093a24b59c8d40fefb83143ab7208a384
   provenance: gate-run
   result: PASS
-  seconds: 0.88
+  seconds: 0.57
 R29_Q3_TRIPLE_TWO_ONE_EXCEPTIONAL_DOUBLE_ZERO:
   cap_seconds: 300
   command:
@@ -978,9 +1006,11 @@ R29_Q3_TRIPLE_TWO_ONE_EXCEPTIONAL_DOUBLE_ZERO:
     research/r29-local-repeated-root-polar/21-triple-two-one-double-exceptional-staircase.md: 8fa39293318f909ad96f2e1244215a731973070e90b58904732baac799b3e0eb
     research/r29-local-repeated-root-polar/22-triple-two-one-double-exceptional-luna-review.md: 7fd7efad6ddc2124b146454591c0ea80750f988911b13e7eb4ad86f864cbd9f8
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_exceptional.py: 5db8c6c6be2475ebfc61a23b7367dff15c5b496de89ae57ef0aff7b043bb8048
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-exceptional-double-zero.md: 6636c9a60982b20f47ee23501111304200091698ed83f435fd0da7b2765ab49f
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_exceptional_double_zero.py: f27044cd205166a3263757979381921c1cdcc040e749c4366758e014016f5811
   provenance: gate-run
   result: PASS
-  seconds: 4.45
+  seconds: 2.72
 R29_Q3_TRIPLE_TWO_ONE_GENUS_DELTA_CANDIDATE:
   cap_seconds: 300
   command:
@@ -991,9 +1021,11 @@ R29_Q3_TRIPLE_TWO_ONE_GENUS_DELTA_CANDIDATE:
     research/r29-local-repeated-root-polar/36-triple-two-one-genus-delta-candidate.md: b6effa0f5a73c9f2bd1825b58989336776824b206f884b364a914c637a2b0956
     research/r29-local-repeated-root-polar/37-triple-two-one-genus-delta-luna-review.md: 602f12a5b9fc1d9bed2bb868ef55a7f859183939cdd5d10f4625964b3c8b666f
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_genus_delta_candidate.py: 7eac4486b1662bb71418ad9f960f6ace1021ba871a2eb082513fbe6cae532502
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-genus-delta.md: 196c9c3820b3de5271cc11fcec57338b416bfddd8ee4b5b9b8acd95eb0c00521
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_genus_delta.py: 5b2b2c21d4e7e87007418c1fe4dc41939f77a8439934f4853ec7f909e8851ca0
   provenance: gate-run
   result: PASS
-  seconds: 0.93
+  seconds: 0.57
 R29_Q3_TRIPLE_TWO_ONE_PARTIAL:
   cap_seconds: 300
   command:
@@ -1006,9 +1038,11 @@ R29_Q3_TRIPLE_TWO_ONE_PARTIAL:
     research/r29-local-repeated-root-polar/20-triple-two-one-double-partial-luna-review.md: 45b5528b61d7868a6e516d3ff432977f7970a2f5806c0e07e739674c3ab5d83d
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_partial.py: c32e0bc6e8e7eab4611b607e5ffee7dcf1c7a56992309cba74211d96cef3b2cf
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_double_root_partial.py: 87a6b4cd22bb95e354df289a914ba527fb47fce5b79e17f2138e7a7600808f73
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-partial.md: 6c823e387100e67403460b3e51b78cfa289b3e274b7b17026ec3951a231ac690
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_partial.py: 26d450a74b10ca0f8e70f76b301ada8af37a033f7ab674dbe6cdcbd515ed8e85
   provenance: gate-run
   result: PASS
-  seconds: 1.89
+  seconds: 1.13
 R29_Q3_TRIPLE_TWO_ONE_SIMPLE_FIRST_CONTACT:
   cap_seconds: 300
   command:
@@ -1019,9 +1053,11 @@ R29_Q3_TRIPLE_TWO_ONE_SIMPLE_FIRST_CONTACT:
     research/r29-local-repeated-root-polar/23-triple-two-one-simple-zero-first-contact.md: f4606bdf05135599fe8c26912b78b7cfc78b6d60176f3098b052aedc6b26ad70
     research/r29-local-repeated-root-polar/24-triple-two-one-simple-zero-first-contact-luna-review.md: a96f3d27cd7cb5dcc9d098426b567cef96792e37414de0242a41a3c6be9ff80e
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_first_contact.py: e4e2f169bc2847ffcd012a9703c0bd2e5e5e19ec18262618f5750eef21352b46
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-first-contact.md: b967a17e8b80065a050094556a016918950319f59bcc8d0c8b078770396f55a9
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_simple_first_contact.py: 7fa1c168f0e857959441cd1a0a3d9dffb1b35807b686a3018378da2f0d056cda
   provenance: gate-run
   result: PASS
-  seconds: 1.55
+  seconds: 0.91
 R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G10_CHECKPOINT:
   cap_seconds: 300
   command:
@@ -1032,9 +1068,11 @@ R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G10_CHECKPOINT:
     research/r29-local-repeated-root-polar/31-triple-two-one-simple-zero-g10-checkpoint.md: 477ac31f9055b790445aeb52287f8ceb1847472d1a0ae4dd6bf0d1151e1a124b
     research/r29-local-repeated-root-polar/32-triple-two-one-simple-zero-g10-checkpoint-luna-review.md: 00e5375b9ce04a4afd7d19efec7f4fb88a4dfa2a255f46d948d18304fbf95825
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g10_checkpoint.py: 58afb65e86f813dcb092dcbd80cc689c59915e8fd189358cf6560d501dcc6522
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-g10-checkpoint.md: e3786db82833ad1acee065224f59bea9d240fe22e911fffbd11ac5aff56af3ae
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_g10_checkpoint.py: ae4eb2fb4140e3c254f2def24cd6b27db81de5b3f28ae6e685c890b060782c6e
   provenance: gate-run
   result: PASS
-  seconds: 105.66
+  seconds: 65.67
 R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G8_FILTER:
   cap_seconds: 300
   command:
@@ -1045,9 +1083,11 @@ R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G8_FILTER:
     research/r29-local-repeated-root-polar/26-triple-two-one-simple-zero-g8-filter.md: a8b7e84318ee330aab41156efdc2bdf4e06d213ecc6bce645ebbb8a53b40aad9
     research/r29-local-repeated-root-polar/27-triple-two-one-simple-zero-g8-luna-review.md: a9fda35a7769360eab85b4357180dedd38e59a5c587a69c5db254c2405574c6b
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g8_filter.py: 0983e66ea062af8e2ced3ad2dd17db06199918efefe80b1e7a7d37bfbdc1cc39
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-g8-filter.md: 1b0d5aa9686a4b3cd36b1f8ff73478984a329090f8cfa1e1a60ce54f9b029aa6
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_simple_g8_filter.py: e05e34d7b11d3367c9e8d33dbcfa9d7a82b5c4f655970ea6db2d7655c48f3fcb
   provenance: gate-run
   result: PASS
-  seconds: 25.35
+  seconds: 38.55
 R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G9_FILTER:
   cap_seconds: 300
   command:
@@ -1057,9 +1097,11 @@ R29_Q3_TRIPLE_TWO_ONE_SIMPLE_G9_FILTER:
   files:
     research/r29-local-repeated-root-polar/28-triple-two-one-simple-zero-g9-filter.md: b706b78f3f015d08757a86d113fc77bf1d1b2eaf32e044a97e5561026d9c3ca7
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_g9_filter.py: 8956442372fbce5327caf13ca4ea653bc27d41c9bf8110db1c24940d8c65e043
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-g9-filter.md: bc169f30f4ffe330295c8783202c42d6933c1de09dd460b31a3db9583f7bfb66
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_simple_g9_filter.py: 1e3096c5c0d93be61d644e69b47b358889139c756bd4a9e5da9d1567f06b0db4
   provenance: gate-run
   result: PASS
-  seconds: 86.77
+  seconds: 98.78
 R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G10_FILTER:
   cap_seconds: 300
   command:
@@ -1070,9 +1112,11 @@ R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G10_FILTER:
     research/r29-local-repeated-root-polar/31-triple-two-one-simple-zero-h5-g10-filter.md: cd80d7e8857acb11567137612073039a7ea59379f14e94993c172653ab34d402
     research/r29-local-repeated-root-polar/33-triple-two-one-simple-zero-h5-g10-luna-review.md: 1b5d6107c97380c9679ef646b16b1a6f0adfc5246de1caf1d8ec435b5585573e
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_h5_g10_filter.py: bec190f0be9773288c3f88bda4942c2468db568ca6b28deb8eeb60b6d083b673
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-h5-g10-filter.md: c9ddf12c1653785f1f957a62568b96dae1171489801942ca7061ba3a27e472f6
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_h5_g10_filter.py: 79f4f4a7750f64554a95a9e8ccc2a35aac746cde60a926cfaa517a3fdcf42a7a
   provenance: gate-run
   result: PASS
-  seconds: 52.74
+  seconds: 32.04
 R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G11_FILTER:
   cap_seconds: 300
   command:
@@ -1083,9 +1127,11 @@ R29_Q3_TRIPLE_TWO_ONE_SIMPLE_H5_G11_FILTER:
     research/r29-local-repeated-root-polar/34-triple-two-one-simple-zero-h5-g11-filter.md: 0c5c358b460a7358d6539e3763a1ea9c58aef67199fbb1a824555b04f04b943a
     research/r29-local-repeated-root-polar/35-triple-two-one-simple-zero-h5-g11-luna-review.md: f84bf20c479132e3a461615939827c05d0e213f534ba856e5e787eb72d07bbbc
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_h5_g11_filter.py: 725e116057a14e42aa226b94433fed96fc55e80286784bff392127e6244ebe81
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-h5-g11-filter.md: 5d8050cbf10c0ff16cab3b2c7b63f2123a4c12025c731289eda8b1f012b80dc8
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_h5_g11_filter.py: b457867a141e6b9f2da11f5bac06898e4e7d26ab49d0fcdb10ca4d992ca573e3
   provenance: gate-run
   result: PASS
-  seconds: 112.62
+  seconds: 67.86
 R29_Q3_TRIPLE_TWO_ONE_SIMPLE_LATER_FILTER:
   cap_seconds: 300
   command:
@@ -1096,9 +1142,11 @@ R29_Q3_TRIPLE_TWO_ONE_SIMPLE_LATER_FILTER:
     research/r29-local-repeated-root-polar/25-triple-two-one-simple-zero-later-filter.md: 9580e8f72c86c2fe3da191ad1c6b2d5422309f6180787c319e85fec21825f18e
     research/r29-local-repeated-root-polar/26-triple-two-one-simple-zero-later-filter-luna-review.md: c358ae7b532d5c374fc68a2e54f9cd4c19dae5f94ad6c2a6eae2ea8dd5d7568a
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_later_filter.py: 24a42a00089d75995a783c59b9575afb07bd402bba3104e1d336d0a248e28e27
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-simple-later-filter.md: 7a68271b8d525d716b1e399d850030b6be0fc1a1fa5b6a8b897ecb80035fa305
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_simple_later_filter.py: 89eedb3da475856ed5aab7fce730793ba45e644ea91e60fda76f9e38da0aa465
   provenance: gate-run
   result: PASS
-  seconds: 9.08
+  seconds: 28.63
 R29_Q3_TRIPLE_TWO_ONE_SIMPLE_SHARED_G10_FILTER:
   cap_seconds: 300
   command:
@@ -1109,15 +1157,17 @@ R29_Q3_TRIPLE_TWO_ONE_SIMPLE_SHARED_G10_FILTER:
     research/r29-local-repeated-root-polar/29-triple-two-one-simple-zero-shared-g10-filter.md: 218cc995ee7d0cef5aa84ccb69fe410e02eed3106b886024c239c412821cc7b2
     research/r29-local-repeated-root-polar/30-triple-two-one-simple-zero-shared-g10-luna-review.md: c68e6bff4581a67aae47da5381d464deed868331b9f2e930ce343ef5deab5ab2
     research/r29-local-repeated-root-polar/check_triple_root_3_2_1_simple_zero_shared_g10_filter.py: 8a142cf8d52095aeb8a005f46306b2771b1b15310535b74b20d7fcc6db717b2f
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-triple-two-one-shared-g10-filter.md: d5c0e1354dabb79fe8c3c2b1e926e146f0c19c1df0c5145db2ca99fd717b7753
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_triple_two_one_shared_g10_filter.py: d43ab110798d67b34f8fc7dd7d4672a1f839a69b1d57d772cd6cc4e06b83dd22
   provenance: gate-run
   result: PASS
-  seconds: 37.14
+  seconds: 43.17
 R29_Q3_UNIFORM_FOURFOLD_AUDIT:
   cap_seconds: 900
   command:
   - python3 research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py
   cwd: .
-  date: '2026-09-18'
+  date: '2026-09-19'
   expect: PASS omitted C0=0 fourfold chart
   files:
     research/r29-local-repeated-root-polar/04-uniform-fourfold-exclusion.md: 1f70d2c5265c2e506160918ba587641c57a58d93186c4ed467f2b0042f953e06
@@ -1126,9 +1176,24 @@ R29_Q3_UNIFORM_FOURFOLD_AUDIT:
     research/r29-local-repeated-root-polar/check_uniform_fourfold_audit.py: 398f396a5dd2720c1b3697575a7229f1605fa471e5cb9875634842cf494e6ca6
     research/r29-local-repeated-root-polar/check_uniform_fourfold_exclusion.py: 381aad05652cd5c8d3c275bd7fec647185715b53bc8bf716229c30b7767d8feb
     research/r29-local-repeated-root-polar/local_polar.py: 766122e1e9d14fff6fd07f8d7d5b88aae215df742f911366ceedc416c1db974e
+    research/r29-local-repeated-root-polar/review-20260919-sonnet-fourfold-audit.md: 17d443bbd6a2e94b2796b247b699290620b33d50b275e10ff817b5e538b8d2ac
+    research/r29-local-repeated-root-polar/review_20260919_sonnet_fourfold_audit.py: a6658d1d06cb89a2b008645757eb6d4e8e5d11b867571274e474bb7d563413e0
   provenance: gate-run
   result: PASS
-  seconds: 0.47
+  seconds: 0.26
+R30_ADMISSIBLE_WEIGHT_RETAINED_PREFIX_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_admissible_weight_retained_prefix.py
+  cwd: .
+  date: '2026-09-19'
+  files:
+    research/r30-general-polar-rules/63-admissible-weight-retained-prefix-candidate.md: 9fad5b1ac0ef810a2f1aef04ef409e67106ff3faa4e4f11d4e07156cd78a5635
+    research/r30-general-polar-rules/64-admissible-weight-retained-prefix-candidate-luna-review.md: 0c832364423e423d53566a474dc812934478e24204172a3a2c08dcd7617cbcc8
+    research/r30-general-polar-rules/check_admissible_weight_retained_prefix.py: c173e59ebe6da513efaa3c18693a5323f62e9278d3d579a0ced953a26bfd2e99
+  provenance: gate-run
+  result: PASS
+  seconds: 2.18
 R30_CONFLUENT_HERMITE_THREE_ROOT:
   cap_seconds: 300
   command:
@@ -1140,9 +1205,10 @@ R30_CONFLUENT_HERMITE_THREE_ROOT:
     research/r30-general-polar-rules/13-confluent-hermite-three-root-leakage.md: 5747d51c3b21f864eb3a70c78be4dc743d6fa5297dde49c7c7a0c400d1d2bfd6
     research/r30-general-polar-rules/14-confluent-hermite-three-root-leakage-luna-review.md: 5df5a1f6fb97792b6f1e2f6823cd6b8212a7bdaf59cc525fd4af52e36f5096ba
     research/r30-general-polar-rules/check_three_root_confluent_hermite.py: 00d51b91f6fb9213a8ced1db0de1a4409de7dcd845f22ca8ef59e42b67c67112
+    research/r30-general-polar-rules/review-20260919-sonnet-confluent-hermite-three-root.md: 4c9644fb16f2f4ceb5580282e4d85ebf1fdd14e7c01e87e1b9367d0a810ea235
   provenance: gate-run
   result: PASS
-  seconds: 0.84
+  seconds: 0.85
 R30_CONTACT_STAIRCASE_HERMITE:
   cap_seconds: 300
   command:
@@ -1154,9 +1220,10 @@ R30_CONTACT_STAIRCASE_HERMITE:
     research/r30-general-polar-rules/10-contact-staircase-hermite.md: f859ccdb160f70f43231e62046d01e8d3ed1eac833be932775de23512b807e0d
     research/r30-general-polar-rules/11-contact-staircase-hermite-luna-review.md: 848000a2ad6ae7490d366a944da937daf7feb72a4d29bfe823bd9ed1a9d811e2
     research/r30-general-polar-rules/check_contact_staircase_hermite.py: 8689bc70cdbb42a52e2c03eedad48b0ef2bc7d45cde77659967f499df7516f0b
+    research/r30-general-polar-rules/review-20260919-sonnet-contact-staircase-hermite.md: 2555cde2120a884544fff41d6a6a4a0fa1d2f58a2883a9e79bc758b77e2bbdb9
   provenance: gate-run
   result: PASS
-  seconds: 1.19
+  seconds: 1.25
 R30_POLAR_BRANCH_EULER_IDENTITY:
   cap_seconds: 300
   command:
@@ -1166,9 +1233,11 @@ R30_POLAR_BRANCH_EULER_IDENTITY:
   files:
     research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md: 33255d3f1bbe27dfc29535577b6f05db5e61dc2ea621af17bea079817e1f574b
     research/r30-general-polar-rules/check_general_polar_rules.py: 2959ac48d78d26ed10ba488da1961db96b1d83eaa7d3d1627d2528db7a7eee59
+    research/r30-general-polar-rules/review-20260919-sonnet-polar-branch-euler-identity.md: 6535a78543d5f796c4f1b3919f1bb6a36ea0c032efb3ba37664e2e06fc0c90e2
+    research/r30-general-polar-rules/review_20260919_sonnet_polar-branch-euler-identity.py: a6278119f114e08b89351564cf9fe211a6230c32c4a103503c5e90252ae07c01
   provenance: gate-run
   result: PASS
-  seconds: 2.02
+  seconds: 1.13
 R30_PRIMARY_INFINITY_FORMULA:
   cap_seconds: 300
   command:
@@ -1178,11 +1247,16 @@ R30_PRIMARY_INFINITY_FORMULA:
   files:
     research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md: 33255d3f1bbe27dfc29535577b6f05db5e61dc2ea621af17bea079817e1f574b
     research/r30-general-polar-rules/09-toric-primary-critical-determinant.md: b56d3ba4aaafac5aa1b3dfd6e84dcbc036956e51a1c94260d6e02fdbc2492184
+    research/r30-general-polar-rules/64-retained-native-primary-generalization-falsifier.md: 4482a4b03835566cec22b96b2e61503f7d4bc63bf7d35b19d07bc4e8caed99bd
+    research/r30-general-polar-rules/66-retained-native-primary-generalization-luna-review.md: a24f25273d6417191ef94a324e59282f85b170e98146f015a4c6edcd80470cc0
     research/r30-general-polar-rules/check_general_polar_rules.py: 2959ac48d78d26ed10ba488da1961db96b1d83eaa7d3d1627d2528db7a7eee59
+    research/r30-general-polar-rules/check_retained_native_primary_generalization.py: 02344e580f527e5c43233147b0af145ca0f524950c7d56595e474ab1739915b6
     research/r30-general-polar-rules/check_toric_primary_critical_determinant.py: 5d8e22e2d86d7a89d7e1a467e689271b8951cee7a62f3de4e3227600007e1336
+    research/r30-general-polar-rules/review-20260919-sonnet-primary-infinity-formula.md: ea3da6661191078adefa2b76b5b069045ca469edbd1b819070b5260f2889af7a
+    research/r30-general-polar-rules/review_20260919_sonnet_primary-infinity-formula.py: e1a507e1a9e031088b4fa11c145637aac4920126d2b94b172d103d4a2552f92f
   provenance: gate-run
   result: PASS
-  seconds: 1.94
+  seconds: 1.16
 R30_Q3_C0_DOUBLE_P7_FILTER:
   cap_seconds: 300
   command:
@@ -1195,9 +1269,31 @@ R30_Q3_C0_DOUBLE_P7_FILTER:
     research/r30-general-polar-rules/08-four-two-c0-next-hensel-p7-luna-review.md: 907a371a7f2969782e94cd9a3ecf4477c420c6337b09bbe98760dd57098890a7
     research/r30-general-polar-rules/check_four_two_c0_hensel_p7.py: 67d002eb8b90caf2b3a8200b518306a01c312d78b0b993fb77169fb133bf7638
     research/r30-general-polar-rules/check_four_two_open_allocation_compression.py: 73914e3ca40704541cef99606bec421d813933189757acc8d4d18e58e8673447
+    research/r30-general-polar-rules/review-20260919-sonnet-c0-double-p7.md: 3aaa677dbfbb8e444bcd870a05fa9c721d002b0a6949312047c8cef087ae655f
+    research/r30-general-polar-rules/review_20260919_sonnet_c0_double_p7.py: 284ce441bb43c98998181b8a12b96c330d5fb8c60ed2195b1651f8b12c8e5c7c
   provenance: gate-run
   result: PASS
-  seconds: 40.56
+  seconds: 24.75
+R30_Q3_CONDITIONAL_LEAF_FIXED_CELL_HARD_STOP:
+  cap_seconds: 300
+  command:
+  - python3 research/r24-common-prefix/check_q3_smallest_polar_budget.py
+  - python3 research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
+  cwd: .
+  date: '2026-09-19'
+  files:
+    research/r24-common-prefix/13-q3-smallest-source-polar-budget.md: 1a969cc39a047430d1649a533f6774cde43f5b34105a2d813d23a9fd235240c4
+    research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md: 457a9960daec57538fd73defe606d627d9efbb96cba81d727b300688448877f9
+    research/r24-common-prefix/check_q3_smallest_polar_budget.py: a0e42faf470b2be9e22cf012527bc5b6d86193f9139b6a69f5d0ecf90cdb36d0
+    research/r30-general-polar-rules/42-q3-two-one-one-one-one-fiber-delta-closure.md: 960ff90f1d8a1ce5cd5ae7ccccbf781fcd1a56be7a0be037fb0f727684a02f5a
+    research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md: e2c3288e686fa7f9a04b51557a08fe169d088b972e5b5999e94c415a3b137079
+    research/r30-general-polar-rules/65-q3-conditional-leaf-fixed-cell-hard-stop.md: dda139cc2b848474552c9a0925bbc8990573cf2c05e66776e55be49117d4ed15
+    research/r30-general-polar-rules/66-q3-conditional-leaf-fixed-cell-hard-stop-luna-review.md: 3d91ea54e5752568ccec2c53196d009756f538022ee19ca6374c9917067a6371
+    research/r30-general-polar-rules/67-q3-conditional-leaf-fixed-cell-hard-stop-luna-review.md: 46d9e8e3c2f7b5010195436ec3b0bdd002ab0acfa4061dfb4d13f97e6d075efb
+    research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py: df50b03c5723a3849a8bede9324798283537eba3892c6c936abb116da2782d75
+  provenance: gate-run
+  result: PASS
+  seconds: 1.12
 R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP:
   cap_seconds: 300
   command:
@@ -1211,215 +1307,6 @@ R30_Q3_FOUR_TWO_LINEAR_B_DEGREE_DROP:
   provenance: gate-run
   result: PASS
   seconds: 0.0
-R30_Q3_SIMPLE_AT_DOUBLE_R10:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_four_two_simple_at_double_r10.py
-  cwd: .
-  date: '2026-09-19'
-  files:
-    research/r30-general-polar-rules/04-four-two-simple-at-double-reduction.md: 3b90cf8de5023ab589768e8b20cd463e039199092562aef623901aa645d755e0
-    research/r30-general-polar-rules/05-four-two-simple-at-double-r10.md: 96ef96ace10ed6a1f82871a620c128e444e891e1fce443d3e23954e5b535ec37
-    research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md: 7927637a78b78dc6327e8050441036da246e4854b19a68432d4dddbcfcba444c
-    research/r30-general-polar-rules/check_four_two_simple_at_double.py: 92bc8cb3baf65a707d66bdd98bd3135630f6bc7195575248669e64e1e5c722be
-    research/r30-general-polar-rules/check_four_two_simple_at_double_r10.py: 390b427d044e94a5455891c32adb7e5de3abe5385daad010b9acffc2f08dcad1
-  provenance: gate-run
-  result: PASS
-  seconds: 85.28
-R30_Q3_SPLIT_SIMPLE_CLOSURE:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_four_two_split_simple_closure.py
-  cwd: .
-  date: '2026-09-19'
-  files:
-    research/r30-general-polar-rules/01-four-two-allocation-ledger.md: c34691dcc354111ba500679df83c1943023ea03a7c615b134d01726b2bdd3a76
-    research/r30-general-polar-rules/03-four-two-open-allocation-compression.md: 471ef83a3abe0012c681a98ac1020dc09146c2bc1a8217cd74c7ce598c5ac4d2
-    research/r30-general-polar-rules/05-four-two-split-simple-closure.md: 4dbb219fbf024e3b3fe2e3deca28ab69c5f31380e86922f7b271199d71b5c02b
-    research/r30-general-polar-rules/06-four-two-split-simple-closure-luna-review.md: 873295e757b663cb3c4e63d2cea6b23a099a7d4d1b06f374bda6501d16633b9c
-    research/r30-general-polar-rules/check_four_two_split_simple_closure.py: 4cd2e96c592f4e11e55a6677844990fdc856457ae6af9270bdb7f129081e7872
-  provenance: gate-run
-  result: PASS
-  seconds: 35.38
-R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER:
-  cap_seconds: 120
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R30 q3 \[2,1,1,1,1\] position-honest fiber/delta filter
-  files:
-    research/r30-general-polar-rules/42-q3-two-one-one-one-one-fiber-delta-closure.md: 960ff90f1d8a1ce5cd5ae7ccccbf781fcd1a56be7a0be037fb0f727684a02f5a
-    research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md: e2c3288e686fa7f9a04b51557a08fe169d088b972e5b5999e94c415a3b137079
-    research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py: df50b03c5723a3849a8bede9324798283537eba3892c6c936abb116da2782d75
-  provenance: gate-run
-  result: PASS
-  seconds: 0.7
-R30_Q3_TWO_TWO_ONE_ONE_ASYMMETRIC_G567:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R30 q3 \[2,2,1,1\] asymmetric g5/g6/g7 filter
-  extra_files:
-  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
-  files:
-    research/r30-general-polar-rules/38-q3-two-two-one-one-asymmetric-g567-filter.md: e37eaa7b1a13a83fd1f91e6f0f40ace8331b9104ef6e05f6d3ca4e7306acb3ef
-    research/r30-general-polar-rules/39-q3-two-two-one-one-asymmetric-g567-luna-review.md: d36be7dab0011767120e295b3e6960e0c07f9172df1b2fc520cbb9bcb8352355
-    research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py: b330fd6201d36cc83daf9ee11f75172c696094ceee90cdb3575241e9fe197d7b
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
-  provenance: gate-run
-  result: PASS
-  seconds: 61.67
-R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R30 q3 \[2,2,1,1\] position-honest contact-budget filter
-  files:
-    research/r30-general-polar-rules/22-q3-two-two-one-one-contact-budget.md: 7b37b31b1ac89ccacfb26b6efe54fd154e60f4128be0de8bc4cadb0cce523066
-    research/r30-general-polar-rules/23-q3-two-two-one-one-contact-budget-luna-review.md: 3e251caaa623447fd636ce53221ce6c2f480e19f551647a12ed052b3beef29d5
-    research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py: 5c49cb851fa9ad701a368ca0afcab1f3af2df698d58b0b3a65fc12d1faecd79b
-  provenance: gate-run
-  result: PASS
-  seconds: 0.87
-R30_Q3_TWO_TWO_ONE_ONE_G56_RANKDROP:
-  cap_seconds: 120
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R30 q3 \[2,2,1,1\] S=1 rank-drop packet/g5/g6 replay
-  files:
-    research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop-luna-review.md: d2786e5bd9af1a19be5c77b991299fce009ff223279d82fd62e42db38aa3c863
-    research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop.md: 92a962b61890b548f6db26dc5cc3c52bcfcb3b3b033c34b28105883b7ad3e3fa
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py: 7f3e3448ecddbe4921af5c7f4d8256ae5be22c1e34f432ba0abe118ce531b329
-  provenance: gate-run
-  result: PASS
-  seconds: 1.07
-R30_Q3_TWO_TWO_ONE_ONE_G5_GENERIC_SATURATION:
-  cap_seconds: 120
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py
-  cwd: .
-  date: '2026-09-19'
-  expect: 'OPEN: msolve timeout after 15 seconds; no saturation certificate'
-  extra_files:
-  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
-  files:
-    research/r30-general-polar-rules/25-q3-two-two-one-one-g5-generic-saturation.md: c463d83912f63c09fe166b83c0d827767c18db9ecaa1004386d836db7e501405
-    research/r30-general-polar-rules/26-q3-two-two-one-one-g5-generic-saturation-luna-review.md: 9bafaa2fd81c2f5b90bf7f8bb6161d41a16fc5251eb64815e5100493ad9f8f24
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py: 2478d56c33acd47eb361810b2d195aa737cfbf722549ec0c3de9de97a027a86a
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
-  provenance: gate-run
-  result: PASS
-  seconds: 16.07
-R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R30 q3 \[2,2,1,1\] generic J2/J3 and g5 fingerprints
-  files:
-    research/r30-general-polar-rules/24-q3-two-two-one-one-g5-interpolation.md: d83473e674e5aa4919a9a52a3025e87160dfc5d056cd5e1a7640e0f87694f491
-    research/r30-general-polar-rules/25-q3-two-two-one-one-g5-interpolation-luna-review.md: a1aaa85bc8d5f613ba4d90b3bd3bf44994ae420b8be7476caf1d0945547d1ee7
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
-  provenance: gate-run
-  result: PASS
-  seconds: 1.06
-R30_Q3_TWO_TWO_ONE_ONE_G5_LEGAL_SURVIVOR_CONTROL:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py
-  cwd: .
-  date: '2026-09-19'
-  expect: 'PASS: both generic g5 equations vanish, all legal factors nonzero, both contacts exactly 6.'
-  files:
-    research/r30-general-polar-rules/30-q3-two-two-one-one-g5-legal-survivor-control.md: 60c071fb7d7f3f83a23fbf6b731bc7f03ac37fdcc47c35eb8fc5f9e5c6374260
-    research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md: da9f7d256c0e903f6e5d77a835da7ea6156b0a16dd09b698eeb51adbfc17f756
-    research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py: dcd247dbf631e5095ec54530196076a96cb8d9a092824f8f7c0cc49ba766a6c2
-  provenance: gate-run
-  result: PASS
-  seconds: 0.46
-R30_Q3_TWO_TWO_ONE_ONE_G5_PROJECTION:
-  cap_seconds: 300
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R30 q3 \[2,2,1,1\] generic g5 T-projection replay
-  extra_files:
-  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
-  files:
-    research/r30-general-polar-rules/32-q3-two-two-one-one-g5-projection.md: ea69675484987212f84b5b27272bce8534738a02824faaf2eb5df34e5b1bf36d
-    research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md: da9f7d256c0e903f6e5d77a835da7ea6156b0a16dd09b698eeb51adbfc17f756
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py: 1df73e0fa3ee6e48ac6494f81a0edf46a1505b7ff68d92c7b86e9b2a2c8470fc
-  provenance: gate-run
-  result: PASS
-  seconds: 1.52
-R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT:
-  cap_seconds: 180
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R30 q3 \[2,2,1,1\] cubic-jet g7 fingerprints
-  extra_files:
-  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
-  files:
-    research/r30-general-polar-rules/36-q3-two-two-one-one-g7-fingerprint.md: 9226d91d001d1b6bbe0edffd010329c08dcf2ea8e80e77386a783727ace168bd
-    research/r30-general-polar-rules/37-q3-two-two-one-one-g7-fingerprint-luna-review.md: 4e8b7e5aaf9f22985ec6272a8215115909423f33b8ef0d91ed5db1e926bb6fcf
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py: 2181938c2dccb6ffdd2f876a71d3511c595bd712f220ba830c6a35e67b85dfd0
-  provenance: gate-run
-  result: PASS
-  seconds: 1.4
-R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE:
-  cap_seconds: 120
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_different_critical_value_budget.py
-  cwd: .
-  expect: PASS R30 q3 \[2,2,1,1\] K0!=K1 budget bridge
-  files:
-    research/r30-general-polar-rules/34-q3-two-two-one-one-different-critical-value-budget.md: b0db3890b4d17231cd955969c3b9d9b9167dc4afd0ffae301ad8e519e846b2f1
-    research/r30-general-polar-rules/35-q3-two-two-one-one-different-critical-value-budget-luna-review.md: 63cba83017851995626383fd6d10f35944ae4f7ae18347ca3b605267051ce48a
-    research/r30-general-polar-rules/check_q3_two-two-one-one_different_critical_value_budget.py: 2f1db9749b3656c45b5f5f16e6a00b8511e269456d5bda4dc3a1bf130d6bf0df
-  provenance: gate-run
-  result: PASS
-  seconds: 0.1
-R30_Q3_TWO_TWO_ONE_ONE_KSAME_DELTA_CLOSURE:
-  cap_seconds: 120
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R30 q3 \[2,2,1,1\] K0=K1 same-fiber delta closure
-  files:
-    research/r30-general-polar-rules/40-q3-two-two-one-one-same-critical-value-delta-closure.md: 2b4810f4742668ec99c5b11a39e2f0ed790e9071be39b4a21d8ec6e2edd806e2
-    research/r30-general-polar-rules/41-q3-two-two-one-one-same-critical-value-delta-luna-review.md: cb017ad30a9b0bf345ceedbae5ee0f0801adf055848039103f3bfd1f8d639516
-    research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py: 9a08263b74a07fa0eb7cf325c581a72e55def4de9f0447b8dd8dba0c1b99df5b
-  provenance: gate-run
-  result: PASS
-  seconds: 0.1
-R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
-  cap_seconds: 120
-  command:
-  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
-  cwd: .
-  date: '2026-09-19'
-  expect: PASS R30 q3 \[2,2,1,1\] S=1 rank-drop packet/g5/g6 replay
-  files:
-    research/r30-general-polar-rules/28-q3-two-two-one-one-rankdrop-delta-closure.md: 2ccb3e032b8c0af7c8126cad826879400e4d37e406bba76bad37365a3c772c9f
-    research/r30-general-polar-rules/29-q3-two-two-one-one-rankdrop-delta-luna-review.md: 82ee2c4cfc60afc585631fca68774b8eb8d4b22778a255ed319608915b1320c6
-    research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py: 7f3e3448ecddbe4921af5c7f4d8256ae5be22c1e34f432ba0abe118ce531b329
-  provenance: gate-run
-  result: PASS
-  seconds: 1.07
 R30_Q3_PREFIX_RETAINING_FAMILY_CONTROL:
   cap_seconds: 300
   command:
@@ -1448,6 +1335,255 @@ R30_Q3_PREFIX_RETAINING_UNIFORM_PRIMARY_ORDER:
   provenance: gate-run
   result: PASS
   seconds: 5.1
+R30_Q3_RETAINED_NATIVE_COMPATIBILITY:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_retained_native_compatibility.py
+  cwd: .
+  date: '2026-09-19'
+  files:
+    research/r30-general-polar-rules/62-q3-retained-native-compatibility.md: ffeb0d83d7c61174bceec2091216c1714197705e1081ccb201ddd600cfc25289
+    research/r30-general-polar-rules/64-q3-retained-native-compatibility-luna-review.md: 3c77476316dfb9d24c118a3fa1a5678c2e3862e9fbc325518cb5d4b73bee71b3
+    research/r30-general-polar-rules/check_q3_retained_native_compatibility.py: d753530bf4ebe16f07f37088a14c360026a25157196a80a74746c5d7a002576a
+  provenance: gate-run
+  result: PASS
+  seconds: 4.08
+R30_Q3_SIMPLE_AT_DOUBLE_R10:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_four_two_simple_at_double_r10.py
+  cwd: .
+  date: '2026-09-19'
+  files:
+    research/r30-general-polar-rules/04-four-two-simple-at-double-reduction.md: 3b90cf8de5023ab589768e8b20cd463e039199092562aef623901aa645d755e0
+    research/r30-general-polar-rules/05-four-two-simple-at-double-r10.md: 96ef96ace10ed6a1f82871a620c128e444e891e1fce443d3e23954e5b535ec37
+    research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md: 7927637a78b78dc6327e8050441036da246e4854b19a68432d4dddbcfcba444c
+    research/r30-general-polar-rules/check_four_two_simple_at_double.py: 92bc8cb3baf65a707d66bdd98bd3135630f6bc7195575248669e64e1e5c722be
+    research/r30-general-polar-rules/check_four_two_simple_at_double_r10.py: 390b427d044e94a5455891c32adb7e5de3abe5385daad010b9acffc2f08dcad1
+    research/r30-general-polar-rules/review-20260919-sonnet-simple-at-double-r10.md: 4da1bf2ad6c82e5dad48e85621789e359bf1add6b1cff1c382d65a84f0b7b40a
+    research/r30-general-polar-rules/review_20260919_sonnet_simple_at_double_r10.py: 5d5058c0b71f17e529f7d34b2d25c4d1d5a92080294dbe5efd1a6fe14eef4f30
+  provenance: gate-run
+  result: PASS
+  seconds: 54.27
+R30_Q3_SPLIT_SIMPLE_CLOSURE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_four_two_split_simple_closure.py
+  cwd: .
+  date: '2026-09-19'
+  files:
+    research/r30-general-polar-rules/01-four-two-allocation-ledger.md: c34691dcc354111ba500679df83c1943023ea03a7c615b134d01726b2bdd3a76
+    research/r30-general-polar-rules/03-four-two-open-allocation-compression.md: 471ef83a3abe0012c681a98ac1020dc09146c2bc1a8217cd74c7ce598c5ac4d2
+    research/r30-general-polar-rules/05-four-two-split-simple-closure.md: 4dbb219fbf024e3b3fe2e3deca28ab69c5f31380e86922f7b271199d71b5c02b
+    research/r30-general-polar-rules/06-four-two-split-simple-closure-luna-review.md: 873295e757b663cb3c4e63d2cea6b23a099a7d4d1b06f374bda6501d16633b9c
+    research/r30-general-polar-rules/check_four_two_split_simple_closure.py: 4cd2e96c592f4e11e55a6677844990fdc856457ae6af9270bdb7f129081e7872
+    research/r30-general-polar-rules/review-20260919-sonnet-split-simple-closure.md: f11dc4bcda86724cecfd3f814548dea334a92106e21294ba7e0ec1189ba25d1b
+    research/r30-general-polar-rules/review_20260919_sonnet_split_simple_closure.py: add10d5d70e184deafd34ecf58d60cf19777906bb72f97571acfbcf83632e2c5
+  provenance: gate-run
+  result: PASS
+  seconds: 70.82
+R30_Q3_TWO_ONE_ONE_ONE_ONE_DELTA_FILTER:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,1,1,1,1\] position-honest fiber/delta filter
+  files:
+    research/r30-general-polar-rules/42-q3-two-one-one-one-one-fiber-delta-closure.md: 960ff90f1d8a1ce5cd5ae7ccccbf781fcd1a56be7a0be037fb0f727684a02f5a
+    research/r30-general-polar-rules/43-q3-two-one-one-one-one-fiber-delta-luna-review.md: e2c3288e686fa7f9a04b51557a08fe169d088b972e5b5999e94c415a3b137079
+    research/r30-general-polar-rules/check_q3_two-one-one-one-one_fiber_delta.py: df50b03c5723a3849a8bede9324798283537eba3892c6c936abb116da2782d75
+  provenance: gate-run
+  result: PASS
+  seconds: 0.7
+R30_Q3_TWO_TWO_ONE_ONE_ASYMMETRIC_G567:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] asymmetric g5/g6/g7 filter
+  extra_files:
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+  files:
+    research/r30-general-polar-rules/38-q3-two-two-one-one-asymmetric-g567-filter.md: e37eaa7b1a13a83fd1f91e6f0f40ace8331b9104ef6e05f6d3ca4e7306acb3ef
+    research/r30-general-polar-rules/39-q3-two-two-one-one-asymmetric-g567-luna-review.md: d36be7dab0011767120e295b3e6960e0c07f9172df1b2fc520cbb9bcb8352355
+    research/r30-general-polar-rules/check_q3_two-two-one-one_asymmetric_g567_filter.py: b330fd6201d36cc83daf9ee11f75172c696094ceee90cdb3575241e9fe197d7b
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
+    research/r30-general-polar-rules/review-20260919-sonnet-asymmetric-g567.md: 193ca783752239c2d779e99bfb2af74c9a4207761d636437d5082e97d3635218
+    research/r30-general-polar-rules/review_20260919_sonnet_asymmetric_g567.py: e697b1db3ccc47716074527fe26573bbaaa0dd08c8e0dd9882672fa38baf1bc2
+  provenance: gate-run
+  result: PASS
+  seconds: 36.88
+R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] position-honest contact-budget filter
+  files:
+    research/r30-general-polar-rules/22-q3-two-two-one-one-contact-budget.md: 7b37b31b1ac89ccacfb26b6efe54fd154e60f4128be0de8bc4cadb0cce523066
+    research/r30-general-polar-rules/23-q3-two-two-one-one-contact-budget-luna-review.md: 3e251caaa623447fd636ce53221ce6c2f480e19f551647a12ed052b3beef29d5
+    research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py: 5c49cb851fa9ad701a368ca0afcab1f3af2df698d58b0b3a65fc12d1faecd79b
+    research/r30-general-polar-rules/review-20260919-sonnet-budget-filter.md: bf1d0cb0614ce0fe5e6827483032f694ce12117b2b3d853594cf498a9f7e2371
+    research/r30-general-polar-rules/review_20260919_sonnet_budget_filter.py: 248bd9c86412208bfb4ebc784981adca2a21f192cfde01ff804f89691c4dc72f
+  provenance: gate-run
+  result: PASS
+  seconds: 0.76
+R30_Q3_TWO_TWO_ONE_ONE_G56_RANKDROP:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] S=1 rank-drop packet/g5/g6 replay
+  files:
+    research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop-luna-review.md: d2786e5bd9af1a19be5c77b991299fce009ff223279d82fd62e42db38aa3c863
+    research/r30-general-polar-rules/27-q3-two-two-one-one-g56-rankdrop.md: 92a962b61890b548f6db26dc5cc3c52bcfcb3b3b033c34b28105883b7ad3e3fa
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py: 7f3e3448ecddbe4921af5c7f4d8256ae5be22c1e34f432ba0abe118ce531b329
+    research/r30-general-polar-rules/review-20260919-sonnet-g56-rankdrop.md: 17ba8cdafab35a89602c48a06c37e931e76c904ec602655535a26628fc9b1f54
+    research/r30-general-polar-rules/review_20260919_sonnet_g56_rankdrop.py: 93b7da17fbf235260ca41d28444aaa9416e9fe038a58175c1ca9a2e8c48e73dc
+  provenance: gate-run
+  result: PASS
+  seconds: 2.53
+R30_Q3_TWO_TWO_ONE_ONE_G5_GENERIC_SATURATION:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py
+  cwd: .
+  date: '2026-09-19'
+  expect: 'OPEN: msolve timeout after 15 seconds; no saturation certificate'
+  extra_files:
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+  files:
+    research/r30-general-polar-rules/25-q3-two-two-one-one-g5-generic-saturation.md: c463d83912f63c09fe166b83c0d827767c18db9ecaa1004386d836db7e501405
+    research/r30-general-polar-rules/26-q3-two-two-one-one-g5-generic-saturation-luna-review.md: 9bafaa2fd81c2f5b90bf7f8bb6161d41a16fc5251eb64815e5100493ad9f8f24
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_generic_saturation.py: 2478d56c33acd47eb361810b2d195aa737cfbf722549ec0c3de9de97a027a86a
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
+    research/r30-general-polar-rules/review-20260919-sonnet-g5-generic-saturation.md: badbff0165589b70898795cbf9e36284f3830d069f0e5f40fd33507fc897862f
+    research/r30-general-polar-rules/review_20260919_sonnet_g5_generic_saturation.py: e3de7e27036ce5fca44a133361635d48f40f835ea30226a55f31250ea7871db1
+  provenance: gate-run
+  result: PASS
+  seconds: 17.58
+R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] generic J2/J3 and g5 fingerprints
+  files:
+    research/r30-general-polar-rules/24-q3-two-two-one-one-g5-interpolation.md: d83473e674e5aa4919a9a52a3025e87160dfc5d056cd5e1a7640e0f87694f491
+    research/r30-general-polar-rules/25-q3-two-two-one-one-g5-interpolation-luna-review.md: a1aaa85bc8d5f613ba4d90b3bd3bf44994ae420b8be7476caf1d0945547d1ee7
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
+    research/r30-general-polar-rules/review-20260919-sonnet-g5-interpolation.md: 7409e52ed19f32b722511ebfab71b319a1d2d61e97160f584fd5adffc0d4d600
+    research/r30-general-polar-rules/review_20260919_sonnet_g5_interpolation.py: d5c4f41649618f4c791c12e429206358b13dd4ebe88780871a49fb1f161119e6
+  provenance: gate-run
+  result: PASS
+  seconds: 2.53
+R30_Q3_TWO_TWO_ONE_ONE_G5_LEGAL_SURVIVOR_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py
+  cwd: .
+  date: '2026-09-19'
+  expect: 'PASS: both generic g5 equations vanish, all legal factors nonzero, both contacts exactly 6.'
+  files:
+    research/r30-general-polar-rules/30-q3-two-two-one-one-g5-legal-survivor-control.md: 60c071fb7d7f3f83a23fbf6b731bc7f03ac37fdcc47c35eb8fc5f9e5c6374260
+    research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md: da9f7d256c0e903f6e5d77a835da7ea6156b0a16dd09b698eeb51adbfc17f756
+    research/r30-general-polar-rules/check_q3_two_two_one_one_g5_legal_survivor.py: dcd247dbf631e5095ec54530196076a96cb8d9a092824f8f7c0cc49ba766a6c2
+    research/r30-general-polar-rules/review-20260919-sonnet-g5-legal-survivor.md: 63433e5db571087316b8c573f77f6df06f262a7595384a71893417e4da465ed3
+    research/r30-general-polar-rules/review_20260919_sonnet_g5_legal_survivor.py: cf125fdcdf5b8a18f4c7303a5725e56d0049d820d76241dd8cf12635954a1341
+  provenance: gate-run
+  result: PASS
+  seconds: 0.37
+R30_Q3_TWO_TWO_ONE_ONE_G5_PROJECTION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] generic g5 T-projection replay
+  extra_files:
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+  files:
+    research/r30-general-polar-rules/32-q3-two-two-one-one-g5-projection.md: ea69675484987212f84b5b27272bce8534738a02824faaf2eb5df34e5b1bf36d
+    research/r30-general-polar-rules/33-q3-two-two-one-one-g5-projection-luna-review.md: da9f7d256c0e903f6e5d77a835da7ea6156b0a16dd09b698eeb51adbfc17f756
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_projection.py: 1df73e0fa3ee6e48ac6494f81a0edf46a1505b7ff68d92c7b86e9b2a2c8470fc
+    research/r30-general-polar-rules/review-20260919-sonnet-g5-projection.md: c4c6713fd2195c432eb949a454546c2d3ebea7fb976c9fbf88bfaf471ed8f94c
+    research/r30-general-polar-rules/review_20260919_sonnet_g5_projection.py: 7a3091bebcc4581581194f12d9df81769269879df0b37201dbe7a9d4d011e5a0
+  provenance: gate-run
+  result: PASS
+  seconds: 3.01
+R30_Q3_TWO_TWO_ONE_ONE_G7_FINGERPRINT:
+  cap_seconds: 180
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] cubic-jet g7 fingerprints
+  extra_files:
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+  files:
+    research/r30-general-polar-rules/36-q3-two-two-one-one-g7-fingerprint.md: 9226d91d001d1b6bbe0edffd010329c08dcf2ea8e80e77386a783727ace168bd
+    research/r30-general-polar-rules/37-q3-two-two-one-one-g7-fingerprint-luna-review.md: 4e8b7e5aaf9f22985ec6272a8215115909423f33b8ef0d91ed5db1e926bb6fcf
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 9865b305e7831ea34f245ffd969860795b632e80982fe456e3e281f17d160021
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g7_fingerprint.py: 2181938c2dccb6ffdd2f876a71d3511c595bd712f220ba830c6a35e67b85dfd0
+    research/r30-general-polar-rules/review-20260919-sonnet-g7-fingerprint.md: bdc665e6aed3c38b157e49486d263845fd1371b606a6f84757055e05b67163e6
+    research/r30-general-polar-rules/review_20260919_sonnet_g7_fingerprint.py: 0885ea0173074d2381426be212b46736fd03cdd9f4ca0b328416355dec23c986
+  provenance: gate-run
+  result: PASS
+  seconds: 3.0
+R30_Q3_TWO_TWO_ONE_ONE_KDIFF_BUDGET_BRIDGE:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_different_critical_value_budget.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] K0!=K1 budget bridge
+  files:
+    research/r30-general-polar-rules/34-q3-two-two-one-one-different-critical-value-budget.md: b0db3890b4d17231cd955969c3b9d9b9167dc4afd0ffae301ad8e519e846b2f1
+    research/r30-general-polar-rules/35-q3-two-two-one-one-different-critical-value-budget-luna-review.md: 63cba83017851995626383fd6d10f35944ae4f7ae18347ca3b605267051ce48a
+    research/r30-general-polar-rules/check_q3_two-two-one-one_different_critical_value_budget.py: 2f1db9749b3656c45b5f5f16e6a00b8511e269456d5bda4dc3a1bf130d6bf0df
+    research/r30-general-polar-rules/review-20260919-sonnet-kdiff-budget-bridge.md: 0f8ea8e22edbaf1c7c17c0bae1d7c636b7c1e681d90cea790c34edc2909019bc
+    research/r30-general-polar-rules/review_20260919_sonnet_kdiff_budget_bridge.py: f0505721097bdb0aa46df73e08da799d8a7d0108fc0c8237af34b6e170e03b65
+  provenance: gate-run
+  result: PASS
+  seconds: 0.03
+R30_Q3_TWO_TWO_ONE_ONE_KSAME_DELTA_CLOSURE:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] K0=K1 same-fiber delta closure
+  files:
+    research/r30-general-polar-rules/40-q3-two-two-one-one-same-critical-value-delta-closure.md: 2b4810f4742668ec99c5b11a39e2f0ed790e9071be39b4a21d8ec6e2edd806e2
+    research/r30-general-polar-rules/41-q3-two-two-one-one-same-critical-value-delta-luna-review.md: cb017ad30a9b0bf345ceedbae5ee0f0801adf055848039103f3bfd1f8d639516
+    research/r30-general-polar-rules/check_q3_two-two-one-one_same_critical_value_delta.py: 9a08263b74a07fa0eb7cf325c581a72e55def4de9f0447b8dd8dba0c1b99df5b
+    research/r30-general-polar-rules/review-20260919-sonnet-ksame-delta-closure.md: 45bce1e3193bfc8f56f9363561a1f625f0ca9c6c1eb74925aa578bad07225335
+    research/r30-general-polar-rules/review_20260919_sonnet_ksame_delta_closure.py: 0c5cbc1a4bf11122fbea6eb4c4e1a8e1b3897774610a0b00cdbff0a5952883d7
+  provenance: gate-run
+  result: PASS
+  seconds: 0.03
+R30_Q3_TWO_TWO_ONE_ONE_S1_RANKDROP_DELTA:
+  cap_seconds: 120
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] S=1 rank-drop packet/g5/g6 replay
+  files:
+    research/r30-general-polar-rules/28-q3-two-two-one-one-rankdrop-delta-closure.md: 2ccb3e032b8c0af7c8126cad826879400e4d37e406bba76bad37365a3c772c9f
+    research/r30-general-polar-rules/29-q3-two-two-one-one-rankdrop-delta-luna-review.md: 82ee2c4cfc60afc585631fca68774b8eb8d4b22778a255ed319608915b1320c6
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g56_rankdrop.py: 7f3e3448ecddbe4921af5c7f4d8256ae5be22c1e34f432ba0abe118ce531b329
+    research/r30-general-polar-rules/review-20260919-sonnet-rankdrop-delta-closure.md: fc67123f37164956dd7abeb1af7d0e7c87da9aae0b7ce769413b05e8c0765117
+    research/r30-general-polar-rules/review_20260919_sonnet_rankdrop_delta_closure.py: 5c8d8e0cb802d6aa1eb050710030fa40f2555db1a06ec9cc58e774f36c246fe2
+  provenance: gate-run
+  result: PASS
+  seconds: 2.56
 R30_Q3_TWO_TWO_TWO_G5_STRATA:
   cap_seconds: 300
   command:
@@ -1459,9 +1595,11 @@ R30_Q3_TWO_TWO_TWO_G5_STRATA:
     research/r30-general-polar-rules/15-q3-two-two-two-g5-strata.md: 18b078f24cdc6ce93ff03a837b22f0eb06a51a1de4168e011f0659880ae7f12d
     research/r30-general-polar-rules/16-q3-two-two-two-g5-strata-luna-review.md: 011848bf18518511daa5bf563776e109f5c16f1ccacb3faa733f4820b3cdcf50
     research/r30-general-polar-rules/check_q3_two-two-two_g5.py: faf5df9b69f3a2b44e4b3ace0524eb03c4f4cc1ba3af02b0ef7ddae043736312
+    research/r30-general-polar-rules/review-20260919-sonnet-g5-strata.md: bbcde92793e3f6ebf18e82a0e831555690dcc2f6b98ff7e6e068640924dab8a2
+    research/r30-general-polar-rules/review_20260919_sonnet_g5_strata.py: afa2285f8d916629d1c9a0915af0f1a87f4a890cbb7dce63cdcc23fdbbead45a
   provenance: gate-run
   result: PASS
-  seconds: 0.53
+  seconds: 0.57
 R30_Q3_TWO_TWO_TWO_NEXT_CONTACT:
   cap_seconds: 300
   command:
@@ -1473,9 +1611,11 @@ R30_Q3_TWO_TWO_TWO_NEXT_CONTACT:
     research/r30-general-polar-rules/14-q3-two-two-two-next-contact-filter.md: 4382e43da0dc57f51b8a51b1e39a9f1ff34cc744f192bd2200d85ca3c0c414d7
     research/r30-general-polar-rules/15-q3-two-two-two-next-contact-filter-luna-review.md: 47a08aeb1eabceac47a180d448a8a413f4a6245f78fd4d5431f9c4daf0033534
     research/r30-general-polar-rules/check_q3_two-two-two_next_contacts.py: 491c5127e92a30b3da73aa2a57204b8d90c51d879e476ee5f5d7a994133ff5a4
+    research/r30-general-polar-rules/review-20260919-sonnet-next-contact.md: e286ad3994825383334b72e34d395cef3e6656d6b35489e0ebcf3394e58b4ffe
+    research/r30-general-polar-rules/review_20260919_sonnet_next_contact.py: 72fa08dbbc104ac5061007515b0fdc11a9a93817d0b27cfee1e03ebb82f9edc6
   provenance: gate-run
   result: PASS
-  seconds: 3.07
+  seconds: 3.16
 R30_Q3_TWO_TWO_TWO_ONE_ZERO_GENUS_DELTA:
   cap_seconds: 300
   command:
@@ -1487,9 +1627,11 @@ R30_Q3_TWO_TWO_TWO_ONE_ZERO_GENUS_DELTA:
     research/r30-general-polar-rules/16-q3-two-two-two-one-zero-genus-delta.md: 231f89eaba030bec2364eca18380bd09d87af52d59b7195403a33fb8fc955d6e
     research/r30-general-polar-rules/17-q3-two-two-two-one-zero-genus-delta-luna-review.md: f61953e835b022e4d1c02db854d26fdb95537c592321b4a22b0229b532da7b36
     research/r30-general-polar-rules/check_q3_two-two-two_one_zero_genus_delta.py: 9112f18585612a380c6aa2f19bc7076f9796d25f64008b7c97ae6b9b409e8521
+    research/r30-general-polar-rules/review-20260919-sonnet-one-zero-genus-delta.md: d03236576ca6438d36fb52f4fed9e1114c1550f79ee9836234fd729275c9d502
+    research/r30-general-polar-rules/review_20260919_sonnet_one_zero_genus_delta.py: 7d2738e0d5dbc5b5ab8a9b3671448c92435aab4b793f5e917e9a5e3487e50175
   provenance: gate-run
   result: PASS
-  seconds: 0.32
+  seconds: 0.34
 R30_Q3_TWO_TWO_TWO_TWO_ZERO_G6_CONTROLS:
   cap_seconds: 600
   command:
@@ -1501,9 +1643,11 @@ R30_Q3_TWO_TWO_TWO_TWO_ZERO_G6_CONTROLS:
     research/r30-general-polar-rules/17-q3-two-two-two-two-zero-genus-g6.md: 68fa7cc4881dc45487b29f1f87bd9baeaac19a3bbe65cb10ee7976e7ffcbe104
     research/r30-general-polar-rules/18-q3-two-two-two-two-zero-genus-g6-luna-review.md: 3c903ce73078e6513309d0b02e45e6024824924609fdf03283c7b3e1327f31da
     research/r30-general-polar-rules/check_q3_two-two-two_two_zero_genus_g6.py: 42b092ec4df278b90966820b92cc5b0b2549fb936a577b7b827d3996f5daa40c
+    research/r30-general-polar-rules/review-20260919-sonnet-two-zero-g6-controls.md: 0c4ffcdc43b8b8329d8ee98da43f6c732c058e69c0058d7e778c501951b64f45
+    research/r30-general-polar-rules/review_20260919_sonnet_two_zero_g6_controls.py: 6ff139bf7fd514dacfa171f9d25b4902f4a93d728abc7edca98ce1056cb1bf52
   provenance: gate-run
   result: PASS
-  seconds: 2.04
+  seconds: 2.06
 R30_Q3_TWO_TWO_TWO_TWO_ZERO_GENERIC_G56:
   cap_seconds: 600
   command:
@@ -1531,9 +1675,24 @@ R30_Q3_TWO_TWO_TWO_TWO_ZERO_MIDPOINT_G56:
     research/r30-general-polar-rules/20-q3-two-two-two-two-zero-midpoint.md: 6d785c38837702316615b18991a4f2b55bc3433f05c7d716152644286e75521c
     research/r30-general-polar-rules/21-q3-two-two-two-two-zero-midpoint-luna-review.md: 0e7c2a245104a4ea95036fc6f8e5a2a740c95b68b52e5eeaa05305223e742832
     research/r30-general-polar-rules/check_q3_two-two-two_two_zero_midpoint.py: 3bf091f24f37dd7a32ca9350cdea5ab510995a6754628468f4860df1db17edf2
+    research/r30-general-polar-rules/review-20260919-sonnet-midpoint-g56.md: b23de40c93cca2a964795cd9a057828c50941902c25c6ab258ca70167d4bd7d8
+    research/r30-general-polar-rules/review_20260919_sonnet_midpoint_g56.py: eeb2f7075f109d5cc010b2ac0a329a1c42de2757930fe2dfb7614297c0c8ada3
   provenance: gate-run
   result: PASS
-  seconds: 1.38
+  seconds: 1.32
+R30_RETAINED_NATIVE_PRIMARY_NONPRIMITIVE_FALSIFIER:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_retained_native_primary_generalization.py
+  cwd: .
+  date: '2026-09-19'
+  files:
+    research/r30-general-polar-rules/64-retained-native-primary-generalization-falsifier.md: 4482a4b03835566cec22b96b2e61503f7d4bc63bf7d35b19d07bc4e8caed99bd
+    research/r30-general-polar-rules/66-retained-native-primary-generalization-luna-review.md: a24f25273d6417191ef94a324e59282f85b170e98146f015a4c6edcd80470cc0
+    research/r30-general-polar-rules/check_retained_native_primary_generalization.py: 02344e580f527e5c43233147b0af145ca0f524950c7d56595e474ab1739915b6
+  provenance: gate-run
+  result: PASS
+  seconds: 2.29
 R30_SHARED_BAND_ZERO_BUDGET:
   cap_seconds: 300
   command:
@@ -1543,9 +1702,11 @@ R30_SHARED_BAND_ZERO_BUDGET:
   files:
     research/r30-general-polar-rules/00-general-polar-rules-and-falsification-programme.md: 33255d3f1bbe27dfc29535577b6f05db5e61dc2ea621af17bea079817e1f574b
     research/r30-general-polar-rules/check_general_polar_rules.py: 2959ac48d78d26ed10ba488da1961db96b1d83eaa7d3d1627d2528db7a7eee59
+    research/r30-general-polar-rules/review-20260919-sonnet-shared-band-zero-budget.md: fd025c68338e50629d48ff22d3c012ea85cb77145e5eab33a1a1e9057320346f
+    research/r30-general-polar-rules/review_20260919_sonnet_shared-band-zero-budget.py: 40bdab497fc6b75aa2f681ce345e702af511dcb6215e1632f3d991f3cd1585e4
   provenance: gate-run
   result: PASS
-  seconds: 1.96
+  seconds: 1.14
 R30_TORIC_PRIMARY_CRITICAL_DETERMINANT:
   cap_seconds: 300
   command:
@@ -1557,9 +1718,10 @@ R30_TORIC_PRIMARY_CRITICAL_DETERMINANT:
     research/r30-general-polar-rules/09-toric-primary-critical-determinant.md: b56d3ba4aaafac5aa1b3dfd6e84dcbc036956e51a1c94260d6e02fdbc2492184
     research/r30-general-polar-rules/10-toric-primary-critical-determinant-luna-review.md: df328eb5eedabb1931982de3c535bf7c001a7d42ad77886a7e5051890590c208
     research/r30-general-polar-rules/check_toric_primary_critical_determinant.py: 5d8e22e2d86d7a89d7e1a467e689271b8951cee7a62f3de4e3227600007e1336
+    research/r30-general-polar-rules/review-20260919-sonnet-toric-primary-critical-determinant.md: 711520f5cf7608a9ed49d5647c95b9da9df3b0aab201b3493cd3930cbb260979
   provenance: gate-run
   result: PASS
-  seconds: 0.28
+  seconds: 0.3
 R30_TWO_SMOOTH_HERMITE_LEAKAGE:
   cap_seconds: 300
   command:
@@ -1571,6 +1733,7 @@ R30_TWO_SMOOTH_HERMITE_LEAKAGE:
     research/r30-general-polar-rules/11-two-smooth-hermite-leakage-obstruction.md: 382dc6e9be4c95998a447fcf36ba14505d1021a2c6a7b20d27b057cbde8687d4
     research/r30-general-polar-rules/12-two-smooth-hermite-leakage-obstruction-luna-review.md: 4949ae52f7736bca0790ac10d33450b560332c093b5121070ea23c2f5ce974d1
     research/r30-general-polar-rules/check_two_smooth_hermite_leakage_obstruction.py: ed025bd8f1fd1f4047fe77e0c4e033ce1acec9c9db200c2d5914b5af7aa75cc9
+    research/r30-general-polar-rules/review-20260919-sonnet-two-smooth-hermite-leakage.md: eeb3c77c5fe5332344223705df419769693e75e38efc04f6f77afab649e6b4e5
   provenance: gate-run
   result: PASS
-  seconds: 0.73
+  seconds: 0.83
