@@ -70,6 +70,13 @@ standard normalization to the zeroth-row `A(W)=W^2`, finite face root
 `R27_Q3_SMALLEST_POLAR_BUDGET` conditional and do not promote the dependent
 q=3 filters until that bridge and the remaining base audits are addressed.
 
+Note 20 now supplies the scoped diagonal/source-target repair: once the
+maximal-span `C(Z)^2=Z^(-4)(Z-alpha)^2`, normalized-corner, and direct `m=1`
+hypotheses are already established, it legally sends `alpha` to one and
+recovers `A(W)=W^2` while preserving the residual scalar. It does not prove
+those source-reduction hypotheses or remove the lower common prefix, so the
+bridge remains an explicit open dependency.
+
 **Generalization checkpoint (19 September 2026).** The branchwise
 fiber-labelled valuation lemma in notes 44--45 is independently passed at its
 local scope. It retains ramification, polar multiplicity, and resonant

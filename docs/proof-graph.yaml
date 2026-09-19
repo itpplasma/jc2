@@ -1348,6 +1348,17 @@ nodes:
   - research/r24-common-prefix/12-q3-r2-general-first-band-resultant.md
   - research/r24-common-prefix/check_q3_r2_general_first_band.py
 
+- id: R27_Q3_DIAGONAL_NORMALIZATION_BRIDGE
+  status: AUTHOR-PROOF
+  lane: R27-A
+  owner: coordinator
+  review: pending
+  statement: Under the literal maximal-span q=3, ell=0, r=2 face hypothesis C(Z)^2=Z^(-4)(Z-alpha)^2 with alpha nonzero and normalized P-corner, diagonal source/target scaling sends the finite face root to alpha=1 and the zeroth local row to A(W)=W^2 while preserving support, Jacobian normalization, residual nonvanishing and polar intersection multiplicity.
+  result: The explicit scaling sigma=a^2*b=alpha, mu=a^(-4)*b^(-6), with the optional Q-corner constraint a^(4s+7)=alpha^(3s+5), gives Z=alpha*z, T=t/(a*b), Ctilde(z)^2=z^(-4)(z-1)^2, and lambdatilde=a^(-5)b^(-7)lambda. The packet-13 coefficient comparison is reversible once the four displayed hypotheses are already known.
+  boundary: This is a conditional legal coordinate lemma, not the RNS source-reduction theorem. Notes 01-03 do not yet prove that every claimed q=3 passport source has the maximal-span face, normalized corner and direct m=1 row, or remove a nonconstant common prefix h(T). The source-to-chart implication remains OPEN.
+  files:
+  - research/r24-common-prefix/20-q3-normalization-bridge-review.md
+
 - id: R27_Q3_SMALLEST_POLAR_BUDGET
   status: CONDITIONAL
   lane: R27-A
@@ -1355,6 +1366,7 @@ nodes:
   review: research/r24-common-prefix/19-q3-smallest-polar-budget-luna-review.md
   depends_on:
   - R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
+  - R27_Q3_DIAGONAL_NORMALIZATION_BRIDGE
   statement: After the standard normalization of the complete smallest simple-root q=3 ell=0 source cell (u,v;r)=(2,3;2), the full literal source family has a fixed projective gradient-polar intersection 27 at the q=3 infinity point. At the opposite infinity point the intersection is 30 whenever the degree-six opposite-face polynomial A0 is squarefree.
   result: Since both gradient polars have degree nine and their only infinity common points are the two coordinate points, Bezout leaves affine critical length 81-27-30=24 in the squarefree branch (unless the polars share a component, which already fails submersion). Thus every critical-point-free source in this normalized cell must satisfy Disc(A0)=0.
   boundary: Independently audited only after the stated zeroth-row/source normalization and lambda!=0 hypotheses are granted. The 27/30/24 calculation eliminates the squarefree opposite-face branch at this normalized q=3, ell=0, r=2 scope. The normalization bridge from every claimed passport source to this chart remains OPEN; repeated-root strata of A0, r>2, ell=1 and the immersed g=1 endpoint remain open.

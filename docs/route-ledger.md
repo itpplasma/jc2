@@ -722,6 +722,17 @@ contextual rather than the missing normalization lemma. The graph therefore
 records the budget node as **CONDITIONAL**, and all downstream uses retain the
 normalization/source bridge as an explicit open dependency.
 
+**Scoped diagonal repair.** Note 20 writes the missing legal scaling under
+the exact maximal-span face hypothesis
+`C(Z)^2=Z^(-4)(Z-alpha)^2`, normalized `P` corner, and direct `m=1` row. With
+`sigma=a^2 b=alpha`, `mu=a^(-4)b^(-6)`, it gives `Z=alpha z`,
+`T=t/(ab)`, `Ctilde(z)^2=z^(-4)(z-1)^2`, and
+`lambdatilde=a^(-5)b^(-7)lambda`; hence the packet-13 `A(W)=W^2` chart is
+legally reversible at that scope. The note does not establish those
+hypotheses for every RNS passport source or remove the lower common prefix,
+so the source-to-chart implication remains OPEN and is now an explicit graph
+dependency rather than an implicit normalization.
+
 ### R28 exact two-stage mate obstruction
 
 R28 packets 01-04 bank:
