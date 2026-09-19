@@ -1873,3 +1873,12 @@ with a left-null obstruction value 30. Independent Luna review 119 returns
 PASS WITH SCOPE. This is an exact bounded obstruction, not a Keller
 counterexample; higher degree, alternate boundaries and alternate surfaces
 remain open.
+
+Lane E has a bounded component theorem at total degree at most two. The full
+reduced locus `J(P,Q)=1` is covered by an irreducible
+`SL_2`-frame/triangular-shear parameter source, including quadratic-zero and
+affine degree-drop strata, and the displayed inverse is polynomial at every
+point. The exact replay passes; independent Luna review 120 returns PASS at
+this scope and separately checks the both-affine boundary. This is genuine
+component-wide evidence, but it supplies no degree-three-or-higher
+parameterization or unrestricted JC2 bridge.

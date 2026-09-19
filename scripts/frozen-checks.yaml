@@ -2149,6 +2149,19 @@ R30_Y1_RECONSTRUCTION_BOUNDARY_CONTROL:
     research/r30-general-polar-rules/119-reconstruction-review/119-reconstruction-review.md: c4234d6aa1835aea0a36a91ecf880d2cf1082cb6bf65cf8b144e648caf1512d5
   provenance: gate-run
   result: PASS
+R30_DEGREE_TWO_KELLER_COMPONENT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/117-parameter-component-lane/check_degree_two_keller_component.py
+  cwd: .
+  date: '2026-09-19'
+  expect: 'PASS degree-two Keller component exact replay'
+  files:
+    research/r30-general-polar-rules/117-parameter-component-lane/degree-two-keller-component.md: fa4190d09db3be1893a1242d6407c1577e199cecbecb5e158d9c5ac375beac8c
+    research/r30-general-polar-rules/117-parameter-component-lane/check_degree_two_keller_component.py: acc333b3e5750e4aa1acc2ab3dcfa2a8140fe233ff1274ec198324e072e2ff3d
+    research/r30-general-polar-rules/120-parameter-component-review/120-parameter-component-review.md: ca08d6f4ac9a01c8554e9bc58e75cf5993875ea6e5b07f531405e954c20a5d2e
+  provenance: gate-run
+  result: PASS
 R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION:
   cap_seconds: 300
   command:

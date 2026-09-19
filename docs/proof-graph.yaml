@@ -4475,6 +4475,19 @@ nodes:
   - research/r30-general-polar-rules/119-reconstruction-review/119-reconstruction-review.md
   checker: research/r30-general-polar-rules/118-reconstruction-lane/reconstruct_y1_boundary.py
 
+- id: R30_DEGREE_TWO_KELLER_COMPONENT
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/120-parameter-component-review/120-parameter-component-review.md
+  lane: R27-E
+  statement: Classify the complete total-degree-at-most-two coefficient locus with constant Jacobian one by an irreducible frame and triangular-shear parameterization.
+  result: "Every pair in V_2^2 with J(P,Q)=1 has P=pL+r(T+lambda L^2)+p0 and Q=qL+u(T+lambda L^2)+q0 for S,M in SL_2. The parameter source is irreducible and surjects onto the reduced coefficient locus; the displayed inverse is polynomial, so every degree-two point and the geometric generic point are automorphisms."
+  boundary: "Independent Luna review 120 returns PASS strictly at total degree <=2, including quadratic-zero strata, affine degree drops, reduced-locus irreducibility, and the inverse. No degree >=3 component or unrestricted JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/117-parameter-component-lane/degree-two-keller-component.md
+  - research/r30-general-polar-rules/117-parameter-component-lane/check_degree_two_keller_component.py
+  - research/r30-general-polar-rules/120-parameter-component-review/120-parameter-component-review.md
+  checker: research/r30-general-polar-rules/117-parameter-component-lane/check_degree_two_keller_component.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
