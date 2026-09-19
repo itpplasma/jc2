@@ -4281,11 +4281,11 @@ nodes:
 
 - id: R30_NATIVE_MATE_PENCIL_SOURCE_BRIDGE
   status: AUTHOR-PROOF
-  review: pending
+  review: research/r30-general-polar-rules/109-native-pencil-cutoff-review/109-native-pencil-cutoff-review.md
   lane: R27-A
   statement: Construct a complete fixed-source native mate pencil from the original polynomial source, with a source-degree cutoff and exact rational-versus-polynomial descent criterion.
   result: The author construction uses an invertible shear, a monic generic-fiber equation, the cutoff B=2D^2-D, and an affine C[z] pencil whose deleted constant column has full rational rank on the submersion locus. Exact controls classify polynomial, rational-only, and no-rational-mate examples without a guessed mate-degree cap.
-  boundary: Author proof pending independent review of the constant-field bridge, valuation cutoff, trace normalization, and polynomial descent. It does not prove a nonzero target class for every source, arbitrary RNS coverage, or unrestricted JC2.
+  boundary: Luna review 109 repairs the constant-field injectivity step and validates the listed interfaces at their stated hypotheses. It does not prove a nonzero target class for every source, arbitrary RNS coverage, or unrestricted JC2.
   files:
   - research/r30-general-polar-rules/native-mate-pencil-and-source-bridge-20260919.md
   - research/r30-general-polar-rules/native_mate_pencil.py
@@ -4308,11 +4308,12 @@ nodes:
 
 - id: R30_NATIVE_TARGET_ANNIHILATOR_CONTROLS
   status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/109-native-pencil-cutoff-review/109-native-pencil-cutoff-review.md
   lane: R27-A
   depends_on: [R30_NATIVE_MATE_PENCIL_SOURCE_BRIDGE]
   statement: Check target-specific annihilator, determinantal-divisor, specialization, and bounded polynomial-image certificates for the native pencil interface.
   result: Exact controls pass on seven synthetic matrices, five minor-ratio cases, three native sources, nine specializations, and three explicit scope rejections; target annihilators distinguish polynomial image, nonzero torsion, and free obstruction in the checked examples.
-  boundary: These are target-specific matrix and fixed-source controls. They do not identify the full cokernel with the source critical algebra, prove source-uniform nonvanishing, or close JC2; independent mathematical review remains pending.
+  boundary: These are target-specific matrix and fixed-source controls. Review 109 validates the PID algebra conditionally on the source-pencil cutoff; the controls do not identify the full cokernel with the source critical algebra, prove source-uniform nonvanishing, or close JC2.
   files:
   - research/r30-general-polar-rules/target-annihilator-and-specialization-20260919.md
   - research/r30-general-polar-rules/target_class_certificates.py
@@ -4377,12 +4378,12 @@ nodes:
 
 - id: R30_RESONANT_SEPARABLE_GLOBAL_CUTOFF
   status: AUTHOR-PROOF
-  review: pending
+  review: research/r30-general-polar-rules/109-native-pencil-cutoff-review/109-native-pencil-cutoff-review.md
   lane: R27-A
   depends_on: [R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION]
   statement: Classify the separable formal resonant rows and bound the pole divisor of the source time differential by the original source degree.
   result: The character recurrence gives the exact separable criterion A/phi' in C[[phi]], and the generic-fiber branch identity plus Bezout gives deg(E)<=D(D-1) for smooth geometrically integral fibers; finite controls cover mixed compensation, residue failure, and two-end branches.
-  boundary: AUTHOR derivation and finite controls only. Normalization/basis construction, polynomial descent, arbitrary native-source transport, exceptional strata, and uniform target nonvanishing remain open; independent review is pending.
+  boundary: Review 109 accepts the derivation with the constant-field repair at stated hypotheses. Normalization/basis construction, polynomial descent, arbitrary native-source transport, exceptional strata, and uniform target nonvanishing remain open.
   files:
   - research/r30-general-polar-rules/resonant-separable-and-global-cutoff-20260919.md
   - research/r30-general-polar-rules/check_resonant_global_boundary.py

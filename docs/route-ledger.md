@@ -1796,6 +1796,14 @@ legal source/target transports pass exactly. This is a yellow control only:
 the source-pencil completeness theorem and the implication from minimal RNS
 source to nonzero/free target class remain open.
 
+Luna review 109 audits the native pencil, source-degree cutoff, target PID
+algebra and resonance interface. It returns `PASS WITH SCOPE / SCOPED REPAIR`:
+the finite integral-domain constant-field argument needs an explicit
+localization-to-a-field injectivity step, which is supplied in the review;
+the remaining source-to-canonical-chart and target-nonvanishing implication is
+still open. The review does not identify the finite cokernel with the native
+module and does not promote any family control to JC2.
+
 The independent 107 q3 source/H1-H3 control rejects four tempting adapters:
 support bounds do not ensure an attained corner, nonzero residual does not
 ensure affine submersion, source translation cannot erase a nonconstant prefix,
