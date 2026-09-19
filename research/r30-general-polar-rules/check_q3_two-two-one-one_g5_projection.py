@@ -247,8 +247,8 @@ def even_b_to_T(value):
     return convert(numerator)/convert(denominator)
 
 
-g6_a = even_b_to_T(g6_at(a))
-g6_a1 = even_b_to_T(g6_at(a+1))
+g6_a = even_b_to_T(g6_at(F(a)))
+g6_a1 = even_b_to_T(g6_at(F(a+1)))
 g6_map = QT.hom([0, 2, p, T_survivor], RP)
 g6_a_survivor = RP(g6_map(g6_a.numerator()))/RP(g6_map(g6_a.denominator()))
 g6_a1_survivor = RP(g6_map(g6_a1.numerator()))/RP(g6_map(g6_a1.denominator()))
