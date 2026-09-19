@@ -1,30 +1,18 @@
-# Integration handoff, NOT the canonical proof graph and NOT a review receipt.
-# Append reconciled nodes only after checking actual current graph/status.
-# The boundary normal-form source remains an explicit unreviewed dependency
-# of the root-chart applications. No checker or independent PASS is invented.
+# Candidate integration handoff, NOT the canonical proof graph or a review receipt.
+# Review163 already integrated these results; DO NOT add duplicate nodes:
+#   R30_ESSENTIAL_JET_DEPTH_THRESHOLD
+#   R30_ESSENTIAL_JET_POLYNOMIAL_SHADOW_FAMILY
+#   R30_BOUNDARY_RECTIFIED_NORMAL_FORM
+#   R30_ESSENTIAL_JET_NONPOSITIVE_CONTRACTION
+# The following further root-cover/degree/budget proofs are still AUTHOR.
+# Reconcile actual main and all dependencies before canonical integration.
 nodes:
-  - id: R30_NORMAL_JET_FINITE_DEGREE_THRESHOLD
-    status: AUTHOR-PROOF
-    review: pending
-    statement: For nonconstant P of degree D, a nonexact polynomial normal-depth-k solution has degree at least (k-1)D+2; a bounded degree at all depths is equivalent to an exact polynomial mate.
-    boundary: This does not derive degree growth from an actual retained/missing endpoint.
-    files:
-      - research/r30-general-polar-rules/frontier-essential-jets-20260920/01-exact-jet-depth-and-polynomial-shadows.md
-
-  - id: R30_NORMAL_JET_UNIFORM_POLYNOMIAL_SHADOWS
-    status: AUTHOR-PROOF
-    review: pending
-    statement: For P=x^r*y^s-y with r>=1 and s>=2, prove d_k=1+(r+s-1)*(k+ceil(k/(s-1))-1), no exact mate, and coherent minimum-degree normal lifts.
-    boundary: Parameter-uniform non-Keller polynomial-source control; not a Keller counterexample or arbitrary-source endpoint theorem.
-    files:
-      - research/r30-general-polar-rules/frontier-essential-jets-20260920/01-exact-jet-depth-and-polynomial-shadows.md
-      - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-astra-normal-jet-depth-author.md
-
   - id: R30_ESSENTIAL_JET_KUMMER_ARITHMETIC
     status: AUTHOR-PROOF
     review: pending
+    depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
     statement: For x=z^(-m), y=phi(z)+z^(m+e)*w, compute the cyclic root extension, decomposition group g=gcd(m,support(phi)), inertia d=gcd(m,e,support(phi)), and residue field; normalized actual charts require d=1.
-    boundary: Bare divisorial realization does not imply a polynomial Keller realization. The generic normal-form theorem remains an explicit author input for actual-source applications.
+    boundary: Bare divisorial realization does not imply a polynomial Keller realization. The additional root-field and residue arguments require fresh review beyond review163's generic normal form.
     files:
       - research/r30-general-polar-rules/frontier-essential-jets-20260920/02-polynomialization-kummer-and-boundary-points.md
       - research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/boundary-cancellation-and-endpoint.md
@@ -34,7 +22,7 @@ nodes:
     review: pending
     depends_on: [R30_ESSENTIAL_JET_KUMMER_ARITHMETIC]
     statement: Under the actual polynomial-source normal-form setup, every normalizer function polynomializes; the auxiliary plane maps quasi-finitely to the actual normalizer and its axis covers E^nu=A1 through eta=w^g, including all finite points.
-    boundary: This is a finite-cover adapter, not a polynomial coordinate change or an independent review of the normal form. Actual retained-prime ideals must still be pulled back.
+    boundary: This is a finite-cover adapter, not a polynomial coordinate change. Actual retained-prime ideals must still be pulled back, and special-point extension is not covered by review163 alone.
     files:
       - research/r30-general-polar-rules/frontier-essential-jets-20260920/02-polynomialization-kummer-and-boundary-points.md
       - research/r30-general-polar-rules/frontier-boundary-cancellation-20260919/boundary-cancellation-and-endpoint.md
@@ -63,18 +51,20 @@ nodes:
     status: AUTHOR-PROOF
     review: pending
     depends_on: [R30_ESSENTIAL_JET_BOUNDARY_QUOTIENT, R30_FINITE_CYCLE_STABILIZER_FILTER, R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR]
-    statement: With actual generic missing weights M_i=sum e_j*f_j and analytic branch counts b_(i,p), prove sum_i b_(i,p)*M_i<=N at every finite nonproper value. For N=3 every finite identification cycle uses a weight-one unramified missing component.
-    boundary: The new boundary-disjointness theorem is an unreviewed upstream input. The weighted budget is not by itself a filling contradiction or an exclusion of N=3.
+    statement: With actual generic missing weights M_i=sum e_j*f_j and analytic branch counts b_(i,p), prove sum_i b_(i,p)*M_i<=N at every finite nonproper value.
+    boundary: The new boundary-disjointness theorem is an unreviewed upstream input. The weighted budget is not by itself a filling contradiction. The cubic illustration is calibration only; the low-sheet literature guard in note05 must be retained.
     files:
       - research/r30-general-polar-rules/frontier-essential-jets-20260920/04-simultaneous-missing-sheet-budget.md
       - research/r30-general-polar-rules/frontier-essential-jets-20260920/02-polynomialization-kummer-and-boundary-points.md
+      - research/r30-general-polar-rules/frontier-essential-jets-20260920/05-prior-art-and-degree-scope-audit.md
 
   - id: R30_POSITIVE_ESSENTIAL_JET_GLOBAL_REALIZATION
     status: OPEN
-    depends_on: [R30_ESSENTIAL_JET_BOUNDARY_QUOTIENT, R30_ESSENTIAL_JET_HORIZONTAL_DEGREE, R30_SIMULTANEOUS_MISSING_SHEET_BUDGET]
+    depends_on: [R30_ESSENTIAL_JET_NONPOSITIVE_CONTRACTION, R30_ESSENTIAL_JET_BOUNDARY_QUOTIENT, R30_ESSENTIAL_JET_HORIZONTAL_DEGREE, R30_SIMULTANEOUS_MISSING_SHEET_BUDGET]
     statement: Exclude the remaining positive primitive jets by a new simultaneous polynomial-membership and actual retained-prime constraint on one common Keller source, including the g=n=1 survivor.
-    boundary: Neither local exactness, the torsor realization, the existing trace equivalence, nor automatic degree growth after assuming no mate supplies this theorem. Note156 and its independent review retain their separate provenance.
+    boundary: Neither local exactness, the torsor realization, the existing trace equivalence, nor automatic degree growth after assuming no mate supplies this theorem. Preserve note156/review163 and the concurrent monic-key exclusion at their distinct scopes.
     files:
       - research/r30-general-polar-rules/frontier-essential-jets-20260920/03-horizontal-degree-and-common-source-survivor.md
       - research/r30-general-polar-rules/frontier-essential-jets-20260920/04-simultaneous-missing-sheet-budget.md
+      - research/r30-general-polar-rules/frontier-essential-jets-20260920/04-monic-key-contraction-and-positive-jet-survivor.md
       - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-astra-essential-jet-contraction-author.md
