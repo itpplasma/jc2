@@ -4604,13 +4604,25 @@ nodes:
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/frontier-essential-jets-20260920/164-y2-polynomialization-review/164-y2-polynomialization-review.md
   lane: R27-G
-  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
+  depends_on: [R30_Y2_ALGEBRAIC_ROOT_CHART_ADAPTER]
   statement: "Given an actual algebraic boundary chart x=z^-m, y=phi(z)+z^(m+e)w with z a normalized uniformizer, the source polynomial ring and finite normalizer polynomialize in C[z,w]; every finite point of the missing line is covered by the auxiliary axis, missing lines are disjoint, the only possible quotient singularity is the stated cyclic point, and g>1 implies g<e."
   result: "Fresh Luna review 164 passes the Kummer arithmetic, finite-point normalization, quasi-finite auxiliary morphism, local-stabilizer quotient, going-down disjointness, and invariant-Jacobian order estimate."
-  boundary: "Conditional on upgrading the generic analytic/formal normal form to this algebraic d=1 chart and embedding the actual finite-normalizer ring. It does not exclude positive jets or prove the source-to-chart adapter."
+  boundary: "Conditional on the reviewed generic boundary normal form and the actual missing-divisor chart supplied by R30_Y2_ALGEBRAIC_ROOT_CHART_ADAPTER. It does not exclude positive jets or prove an endpoint contradiction."
   files:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/02-polynomialization-kummer-and-boundary-points.md
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/164-y2-polynomialization-review/164-y2-polynomialization-review.md
+
+- id: R30_Y2_ALGEBRAIC_ROOT_CHART_ADAPTER
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/165-y2-algebraic-chart-review/165-y2-algebraic-chart-review.md
+  lane: R27-G
+  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM, R30_Y2_RETAINED_MISSING_ENDPOINT_PREMISE]
+  statement: "Given the reviewed generic boundary normal form at an actual missing divisor E of the finite normalizer, adjoining z with z^m=1/x and defining w=(y-phi(z))/z^(m+e) yields an algebraic d=1 chart: the source and normalizer rings embed in C[z,w], the axis maps finitely and surjectively onto all of E, and the auxiliary map is quasi-finite and birational onto the normalized Kummer surface."
+  result: "Fresh Luna review 165 passes the algebraic Kummer root, unramified valuation, finite Laurent rationality of w, Gauss valuation, polynomialization, finite axis coverage, and Zariski-main open-immersion steps."
+  boundary: "The generic analytic/formal normal form, finite constant Laurent jet, and identification of e with the divisorial ramification index remain hypotheses. The root extension is auxiliary and not a polynomial automorphism of the original source; no endpoint contradiction or JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/algebraic-root-realization-of-the-generic-chart.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/165-y2-algebraic-chart-review/165-y2-algebraic-chart-review.md
 
 - id: R30_Y2_HORIZONTAL_FIELD_DEGREE_RESTRICTION
   status: INDEPENDENT-PASS
@@ -4635,6 +4647,31 @@ nodes:
   files:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/04-simultaneous-missing-sheet-budget.md
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/164-y2-horizontal-budget-review/164-y2-horizontal-budget-review.md
+
+- id: R30_Y2_CENTRAL_CURVE_COLLISION_RESTRICTION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/165-y2-central-curve-collision-review/165-y2-central-curve-collision-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_KUMMER_BOUNDARY_POLYNOMIALIZATION, R30_Y2_HORIZONTAL_FIELD_DEGREE_RESTRICTION]
+  statement: "For a supplied common-source polynomialized chart and horizontal slice, if zeta^m=zeta^n_s=1 and phi_s(z)-phi_s(zeta z) is nonzero, then it is a single Laurent monomial; hence at most one supported exponent is exceptional modulo the order of zeta, with the stated gcd and specialization consequences."
+  result: "Fresh Luna review 165 passes the slice normalization, g_s|n_s, source-branch collision argument, arithmetic support filters, m=2 control, and finite coefficient-specialization test."
+  boundary: "Conditional on the algebraic d=1 chart and a supplied same-source polynomial G. It leaves n_s=1, one-term jets, positive primitive survivors, and the source-chart adapter open; it is not an endpoint contradiction or JC2 proof."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/central-curve-collisions-and-horizontal-specialization.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/165-y2-central-curve-collision-review/165-y2-central-curve-collision-review.md
+
+- id: R30_Y2_GLOBAL_MISSING_SHEET_EULER_IDENTITY
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/165-y2-global-euler-repair-review/165-y2-global-euler-repair-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_KUMMER_BOUNDARY_POLYNOMIALIZATION, R30_Y2_SIMULTANEOUS_MISSING_SHEET_BUDGET]
+  statement: "For an actual finite-flat normalizer with disjoint smooth affine-line missing divisors and finite A1 curve maps, the nonnegative local excesses epsilon_q=d_q-e_j ell_q have finite support and satisfy N-1=sum_j e_j f_j+sum_q epsilon_q, hence sum_i M_i<=N-1."
+  result: "Fresh Luna review 165 plus repair review pass finite miracle flatness, the local excess inequality, the explicit finite exceptional set, Euler stratification, curve-ramification cancellation, and the exact identity."
+  boundary: "Conditional on the note02/note04 source boundary classification and local finite-degree inequality. It is a global budget only; it does not exclude M_i=1 or positive essential jets and gives no unrestricted JC2 conclusion."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/06-global-euler-missing-sheet-identity.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/165-y2-global-euler-review/165-y2-global-euler-review.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/165-y2-global-euler-repair-review/165-y2-global-euler-repair-review.md
 
 - id: R30_Y2_MONIC_KEY_CONTRACTION
   status: INDEPENDENT-PASS

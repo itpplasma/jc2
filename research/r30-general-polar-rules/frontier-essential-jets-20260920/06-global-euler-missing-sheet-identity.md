@@ -80,11 +80,26 @@ The disjointness and purity inputs are crucial here. If boundary curves
 intersected, intersection corrections would be required; if the source
 were localized rather than A2, its Euler characteristic would change.
 
+The finite map pi is finite flat of rank N in this actual-normalizer
+setting: Y is a normal surface, hence Cohen--Macaulay, and finite
+miracle flatness over the regular two-dimensional target T makes the
+finite dominant map locally free of constant rank N. We use this below
+for every fiber-length identity; finite dominance and equal dimension
+are part of the stated normalization hypotheses.
+
 ## 4. Stratify the finite map
 
-Choose a finite set S0 in D containing all intersections, singularities,
-critical values of the curve maps a_j, singular normalizer images, and any
-other exceptional values needed for the following finite stratification.
+Choose S0 explicitly as the union of the following finite subsets of D:
+the singular points of the D_i together with the images in D_i of the
+corresponding normalization preimages, the
+images of singular points of Y, the images of every intersection with a
+second boundary/retained component, the critical values of each curve
+map a_j, and the images of the branch/discriminant locus of the finite
+map along E_j. The generic transverse cyclic model is valid away from
+this union. Consequently every q with d_q != e_j ell_q lies over S0;
+equivalently, S0 contains the finite support of the epsilon_q without
+defining that support circularly. Enlarge S0 by finitely many target
+points if a chosen finite-flat stratification requires it.
 For p in S0 write b_(i,p)=#(D_i^nu over p). Then
 
     chi_c(D_i minus S0)=1-sum_(p in S0) b_(i,p).          (7)

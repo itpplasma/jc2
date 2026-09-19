@@ -2301,3 +2301,54 @@ These are conditional source controls, not a universal endpoint theorem. The
 first unsupported bridge remains actual missing divisor -> the algebraic
 `d=1` chart and, separately, actual survivor -> existence of the monic key.
 The `n=g=1`, unramified, nonmonic and constant-residue survivors remain open.
+
+## Y2 central collisions and global Euler budget (review 165)
+
+Fresh Luna Max review 165 passes the central-curve collision theorem at its
+supplied algebraic-chart scope. For a horizontal slice with
+`zeta^m=zeta^n_s=1`, a nonzero source difference
+`phi_s(z)-phi_s(zeta z)` has no nonzero root and therefore is one Laurent
+monomial. The resulting support, gcd, `m=2` calibration, and finite
+coefficient-specialization filters are valid. The review preserves the
+`n_s=1`, one-term-jet, positive-primitive, and source-adapter gaps; it is not
+an endpoint contradiction.
+
+The same review cycle audits the global missing-sheet identity. After an
+explicit finite exceptional target set and the finite-miracle-flatness input
+are stated, the actual finite-flat normalizer with disjoint affine-line
+missing divisors satisfies
+
+```text
+N - 1 = sum_j e_j f_j + sum_q epsilon_q,
+epsilon_q = d_q - e_j ell_q >= 0.
+```
+
+Thus `sum_i M_i <= N-1` is a genuine same-source global budget. It does not
+bound Laurent depth or eliminate the surviving `M_i=1`, `g=n=1` classes.
+The source boundary classification and local finite-degree inequality remain
+load-bearing dependencies. Repair-only review 165 confirms that the explicit
+exceptional-set and flatness repairs are sufficient.
+
+## Y2 algebraic root-chart adapter (review 165)
+
+The formerly open generic-to-algebraic step is now independently passed at a
+conditional scope. Starting from the reviewed generic boundary normal form at
+an actual missing divisor, the Kummer root `z^m=1/x` is algebraic and
+unramified over the divisor, so the normalized chart has `d=1`. The finite
+Laurent jet makes
+
+```text
+w = (y - phi(z)) / z^(m+e)
+```
+
+an element of the finite root extension rather than a merely formal
+coordinate. The resulting valuation is the z-adic Gauss valuation; the actual
+source and finite-normalizer rings embed in `C[z,w]`; and the auxiliary axis
+maps finitely and surjectively onto every point of the missing line. The
+quasi-finite birational map into the normalized Kummer surface then supplies
+the local-stabilizer premise used by the reviewed polynomialization packet.
+
+This does not prove the generic boundary normal form, the finite constant jet,
+or the identification of `e` with the actual divisorial ramification index.
+The root extension is auxiliary, not a polynomial automorphism of the source,
+and no endpoint contradiction or JC2 conclusion follows.
