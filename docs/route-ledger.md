@@ -1917,3 +1917,11 @@ inequality also passes conditionally, but an application must compute the
 actual retained-prime localization `(J_k)_q=(c^k)` and certify the
 analytic-to-algebraic valuation adapter. No source-uniform valuation deficit,
 unibranch/infinity coverage or unrestricted JC2 conclusion is claimed.
+
+The retained-sheet/source-residue packet 05 is independently reviewed by Luna
+124 at RS-1/RS-2. The finite-normalizer flatness, ideal separation, original
+polynomial divisibility, Artin-fiber trace and multibranch Grothendieck-residue
+contradiction pass, including tangencies. The result forces every finite
+normalizer point over a multibranch value onto a retained divisor, but it does
+not supply the RS-3 local-inertia adapter or global coverage of multibranch,
+unibranch, infinity and retained-companion configurations.

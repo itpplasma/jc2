@@ -4537,6 +4537,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-cross-domain-20260919/07-trace-ideal-codifferent-and-valuative-test.md
   - research/r30-general-polar-rules/126-trace-ideal-review/126-trace-ideal-review.md
 
+- id: R30_RETAINED_SHEET_ORIGINAL_RESIDUE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/124-retained-sheet-review/124-retained-sheet-review.md
+  lane: R27-C
+  depends_on: [R30_TRACE_IMAGE_POINT_DEFECT_NODE_MOMENTS]
+  statement: At a finite multibranch nonproper value of an actual polynomial Keller map, every finite-normalizer point lies on a retained divisor, via an original-source polynomial trace residue contradiction.
+  result: "Luna review 124 passes finite-normalizer finiteness/flatness, affine ideal separation, divisibility of h^k/d(P,Q) in B, Artin-fiber trace nonvanishing, exactness for all target-multiplied source forms, and the two-branch Grothendieck residue contradiction including tangencies."
+  boundary: "The theorem is scoped to finite multibranch values and certifies only RS-1/RS-2. It does not review the local monodromy/equal-edge adapter (RS-3), produce a multibranch value with a point outside the retained union, or cover unibranch points, infinity, retained-companion configurations, or unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/frontier-cross-domain-20260919/05-multibranch-retained-sheet-and-inertia.md
+  - research/r30-general-polar-rules/124-retained-sheet-review/124-retained-sheet-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
