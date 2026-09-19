@@ -2475,6 +2475,20 @@ R30_Y4_ACTUAL_SOURCE_HURWITZ_ADAPTER_CONTROL:
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md: c6fb6cd4c8062e3664cd89318ee24913b8bae5985015b329229b6ff9060f7631
   provenance: gate-run
   result: PASS
+R30_Y4_LITERAL_FINITE_ETALE_S3_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/check_y1_etale_quotient_control.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_LITERAL_Y1_FINITE_ETale_S3_CONTROL_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/164-y1-etale-quotient-control.md: fcf4272dcfcf1ce4f09370a114d9def8c67139ccf7f93c1b581a43038bb37789
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/check_y1_etale_quotient_control.py: 98560f8e90d6156885ac31cbe958a78678c11a863edf661106c8bbffec915e41
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/y1-etale-quotient-control.json: 86874f7cc31a23435a256bc702a5249baa9d4f5e1e3851fa6fbadfe7835a9509
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/165-y4-etale-quotient-review/165-y4-etale-quotient-review.md: 011201b9bad01d6eb351313027640176e08c1e7d5a1e5dda394779855c8682ae
+  provenance: gate-run
+  result: PASS
 R30_BOUNDARY_ALL_ORDER_LOCALIZED_NODE_CONTROL:
   cap_seconds: 300
   command:

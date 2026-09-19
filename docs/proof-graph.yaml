@@ -4986,6 +4986,21 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/161-y1-source-hurwitz-control/check_y1_source_hurwitz_control.py
 
+- id: R30_Y4_LITERAL_FINITE_ETALE_S3_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/165-y4-etale-quotient-review/165-y4-etale-quotient-review.md
+  lane: R27-F
+  depends_on: [R30_Y4_ACTUAL_SOURCE_HURWITZ_ADAPTER_CONTROL, R30_Y1_COMMON_SOURCE_RECORD_INTERFACE]
+  statement: "For the literal Y1 source P=x, Q=xy^3+y^2-y, the source relation defines a rank-three finite-etale algebra over C[P,Q,1/(P h)] with h=27P^2Q^2-18PQ-4P-4Q-1, and the irreducible cubic has nonsquare discriminant, giving an exact S3 finite quotient control."
+  result: "The checker and fresh Luna review pass the source relation, Jacobian/non-Keller scope, discriminant/resultant, derivative unit certificate, irreducibility argument, nonsquare discriminant and finite-etale S3 quotient."
+  boundary: "This is a deliberately non-Keller literal-source control; h=0 is not contained in its nonproper line P=0. It does not supply a Keller common record, based paths, H_fill, transport independence or a JC2 obstruction."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/164-y1-etale-quotient-control.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/check_y1_etale_quotient_control.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/y1-etale-quotient-control.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/165-y4-etale-quotient-review/165-y4-etale-quotient-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/164-y1-etale-quotient-control/check_y1_etale_quotient_control.py
+
 - id: R30_GENERIC_DISCRIMINANT_BUDGET_SCREEN
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/136-projection-rigidity-review/136-projection-rigidity-review.md

@@ -2352,3 +2352,26 @@ This does not prove the generic boundary normal form, the finite constant jet,
 or the identification of `e` with the actual divisorial ramification index.
 The root extension is auxiliary, not a polynomial automorphism of the source,
 and no endpoint contradiction or JC2 conclusion follows.
+
+## Y4 literal finite-etale quotient control (review 165)
+
+The literal Y1 source
+
+```text
+P = x,   Q = x y^3 + y^2 - y
+```
+
+now has a frozen exact finite-algebra control. Eliminating `y` gives
+`F=P y^3+y^2-y-Q`; after inverting `P h`, with
+`h=27P^2Q^2-18PQ-4P-4Q-1`, the quotient is a rank-three finite-etale
+algebra. The supplied derivative certificate, irreducible cubic argument and
+nonsquare discriminant give the natural transitive `S3` quotient. Luna review
+165 independently replays the checker and validates these claims.
+
+This source is deliberately non-Keller: `J(P,Q)=3xy^2+2y-1`, and the
+critical-image divisor `h=0` is not contained in its nonproper line `P=0`.
+Accordingly the packet is a source-faithful finite-algebra stress test, not a
+Keller common record, filling quotient, transport-independence theorem or JC2
+obstruction. The exact remaining adapter is a genuine Keller source whose
+branch divisor lies in its nonproper divisor with based `(Gamma,H)` paths and
+retained labels.
