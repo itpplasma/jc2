@@ -3048,6 +3048,20 @@ nodes:
   - research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py
   checker: research/r30-general-polar-rules/check_q3_two-two-one-one_budget_filter.py
 
+- id: R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/25-q3-two-two-one-one-g5-interpolation-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET]
+  statement: Derive the literal q=3 [2,2,1,1] two-double-zero J2/J3 interpolation and exact g5 residual fingerprints in position-honest coordinates.
+  result: "After legal h=1 scaling with absolute a retained, the J2/J3 determinant is b*(1-S)/(2*P*(1-S+P)); the S=1 augmented minors force a*(a+1)=0 without dividing the rank-drop factor. On S!=1 the two primitive g5 numerators have fingerprints (15,193,(4,9,10,2)) and (15,235,(4,9,10,2)); the leakage numerator is recorded with fingerprint (6,17,(2,3,4,1)). This is an exact generic-fingerprint checkpoint, not a saturation or closure."
+  boundary: "Conditional on the literal packet, root separation, submersion, lambda!=0, and fixed 24-unit budget. It covers generic S!=1 fingerprints and the necessary S=1 position split; simultaneous g5 classification, rank-drop later contacts, other partitions, and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/24-q3-two-two-one-one-g5-interpolation.md
+  - research/r30-general-polar-rules/25-q3-two-two-one-one-g5-interpolation-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md

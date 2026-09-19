@@ -701,6 +701,20 @@ R30_Q3_TWO_TWO_ONE_ONE_CONTACT_BUDGET:
   provenance: gate-run
   result: PASS
   seconds: 0.87
+R30_Q3_TWO_TWO_ONE_ONE_G5_INTERPOLATION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,1,1\] generic J2/J3 and g5 fingerprints
+  files:
+    research/r30-general-polar-rules/24-q3-two-two-one-one-g5-interpolation.md: d83473e674e5aa4919a9a52a3025e87160dfc5d056cd5e1a7640e0f87694f491
+    research/r30-general-polar-rules/25-q3-two-two-one-one-g5-interpolation-luna-review.md: a1aaa85bc8d5f613ba4d90b3bd3bf44994ae420b8be7476caf1d0945547d1ee7
+    research/r30-general-polar-rules/check_q3_two-two-one-one_g5_interpolation.py: 916dd2e203517365a7ff9c35cfa1dbcbf4bf4ab834a38c47fa80c3ac56464c56
+  provenance: gate-run
+  result: PASS
+  seconds: 3.03
 R30_Q3_TWO_TWO_TWO_G5_STRATA:
   cap_seconds: 300
   command:
