@@ -3006,6 +3006,20 @@ nodes:
   - research/r30-general-polar-rules/18-q3-two-two-two-two-zero-genus-g6-luna-review.md
   checker: research/r30-general-polar-rules/check_q3_two-two-two_two_zero_genus_g6.py
 
+- id: R30_Q3_TWO_TWO_TWO_TWO_ZERO_GENERIC_G56
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/20-q3-two-two-two-two-zero-generic-g56-luna-review.md
+  lane: R27-A
+  depends_on: [R30_Q3_TWO_TWO_TWO_TWO_ZERO_G6_CONTROLS, R30_Q3_TWO_TWO_TWO_NEXT_CONTACT]
+  statement: Exclude the literal q=3 [2,2,2] two-simple-zero B0 stratum on the position-honest generic chart h*k*(h-k)*(h-2*k)!=0.
+  result: "After the shared-fiber bridge forces both zero roots into contacts at least 6, exact characteristic-zero saturation of g5 and g6 at both roots has no legal solution: the reconstructed packet gives primitive fingerprints (20,63,2), (30,180,3), (20,66,2), (30,179,3), and msolve returns [-1] after saturating by T*k*(k-1)*(2*k-1)*L. Hence one contact is 6 and the budget forces the other to be 17; the independently audited (4,6) genus/intercomponent argument excludes that (6,17) allocation."
+  boundary: "Conditional on the literal packet-13 reconstruction, affine submersion, and fixed 24-unit budget. This covers only h*k*(h-k)*(h-2*k)!=0 in the two-simple-zero pattern; the midpoint h=2*k, collisions, b=0, lambda=0, other partitions/passports, and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/19-q3-two-two-two-two-zero-generic-g56.md
+  - research/r30-general-polar-rules/20-q3-two-two-two-two-zero-generic-g56-luna-review.md
+  - research/r30-general-polar-rules/check_q3_two-two-two_two_zero_g56_generic.py
+  checker: research/r30-general-polar-rules/check_q3_two-two-two_two_zero_g56_generic.py
+
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/06-four-two-simple-at-double-r10-luna-review.md
