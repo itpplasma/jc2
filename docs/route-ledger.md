@@ -1788,3 +1788,10 @@ incompatible separable rows, mixed compensation and formal-but-nonrational
 controls, and 19 projective branch controls. It remains AUTHOR-PROOF:
 normalization/basis construction and transport to arbitrary native sources are
 open, so the bound is not a uniform target obstruction.
+
+The independent 108 target replay checks the target-specific PID ideal without
+importing the target-certificate implementation. Four synthetic matrices,
+three native-source outcomes (`I=(1)`, torsion, and free obstruction), and two
+legal source/target transports pass exactly. This is a yellow control only:
+the source-pencil completeness theorem and the implication from minimal RNS
+source to nonzero/free target class remain open.

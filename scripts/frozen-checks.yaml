@@ -2078,6 +2078,19 @@ R30_SOURCE_LINKED_DUAL_TORSION_FAMILY:
   provenance: gate-run
   result: PASS
   seconds: 8.35
+R30_TARGET_IDEAL_YELLOW_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/108-uniform-target-nonvanishing/check_108_target_ideal_control.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS_EXACT_YELLOW_CONTROL
+  files:
+    research/r30-general-polar-rules/108-uniform-target-nonvanishing/108-target-ideal-yellow-control.md: db9e15a851d614ae3e92c874588859f1294bc9d2fabcf300a8ee4501dd45f328
+    research/r30-general-polar-rules/108-uniform-target-nonvanishing/check_108_target_ideal_control.py: fdfc062f51f1d8d920ddcb7c7718b0ed05dedb12fb8388339bfb7f98d7a4324c
+  provenance: gate-run
+  result: PASS
+  seconds: 7.7
 R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION:
   cap_seconds: 300
   command:

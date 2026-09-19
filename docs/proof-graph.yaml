@@ -4388,6 +4388,19 @@ nodes:
   - research/r30-general-polar-rules/check_resonant_global_boundary.py
   checker: research/r30-general-polar-rules/check_resonant_global_boundary.py
 
+- id: R30_TARGET_IDEAL_YELLOW_CONTROL
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: R27-A
+  depends_on: [R30_NATIVE_TARGET_ANNIHILATOR_CONTROLS]
+  statement: Independently replay the target-specific PID ideal, determinantal-divisor ratio, native-source outcomes, and legal source/target transport controls.
+  result: The independent checker passes four synthetic matrix cases, three native sources with polynomial/torsion/free outcomes, and determinant-one source plus affine-target transports.
+  boundary: Bounded target-specific control only. It does not review the complete source-pencil theorem, supply a source-uniform nonvanishing certificate, or close JC2; source completeness and exceptional RNS transport remain open.
+  files:
+  - research/r30-general-polar-rules/108-uniform-target-nonvanishing/108-target-ideal-yellow-control.md
+  - research/r30-general-polar-rules/108-uniform-target-nonvanishing/check_108_target_ideal_control.py
+  checker: research/r30-general-polar-rules/108-uniform-target-nonvanishing/check_108_target_ideal_control.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

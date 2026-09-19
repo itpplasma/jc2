@@ -17,7 +17,7 @@ c08f6584 and c7772a54. They do not promote an author result or old review.
 | Global pole cutoff and quadratic solver | AUTHOR (\deg E\le D(D-1)) bound and exact quadratic rational stage; boundary checker passes finite separable/residue/branch controls, but neither supplies arbitrary-source polynomial descent. |
 | Rectangle/shear 100/101 | Under an attained P rectangle, the actual Q rectangle and odd-scale reduction follow; passport, prefix and residual hypotheses remain open. |
 | Native mate pencil | AUTHOR fixed-source trace-dual construction with (B=2D^2-D), affine (C[z]) pencil and descent test. Replays 104/106 pass finite controls; source-uniform proof review and target nonvanishing remain open. |
-| Target annihilator/specialization | AUTHOR target ideal, minor-ratio and fixed-degree specialization interfaces. They do not identify the full cokernel with the native module or force a nonzero target class. |
+| Target annihilator/specialization | AUTHOR target ideal, minor-ratio and fixed-degree specialization interfaces; independent yellow replay 108 passes PID, native-source and transport controls. They do not identify the full cokernel with the native module or force a nonzero target class. |
 | Source-linked families | AUTHOR superelliptic dual/torsion and vanishing-coefficient source bridge for displayed ansatzes. These are constructor controls, not arbitrary minimal-RNS coverage. |
 
 The q3 weight sum 5 is a laboratory; a P-only weight sum at least 16 is not a
