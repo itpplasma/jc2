@@ -2269,3 +2269,35 @@ hypotheses. Its associated-graded paragraph is not promoted, and the
 positive-essential example is deliberately non-Keller. The live bridge is
 still endpoint record plus `J=1` to exclusion or control of all positive
 essential jets; no endpoint-to-growth theorem follows.
+
+## Y2 algebraic-chart and positive-jet reviews 164
+
+Fresh Luna Max reviews at the frozen head `main@410d3b84` pass the next Y2
+author packet with scope. The Kummer arithmetic, source polynomialization,
+finite-point coverage of the actual missing line, cyclic quotient description,
+and the `g<e` Jacobian restriction are valid once the generic analytic chart
+has been upgraded to an algebraic chart with `z` an actual normalized
+uniformizer (`d=1`) and the finite-normalizer ring embedded in
+`C[z,w]`. The note now states explicitly that the Zariski-main auxiliary open
+need not be globally `mu_m`-invariant; local stabilizers suffice for the
+completed quotient.
+
+The horizontal note passes the conditional restrictions
+`n|e`, `n|N`, `gcd(n,m)=1`, and `n|(r-m)` on supported exponents, after
+renaming the finite automorphism base to `C(G1,G2)=C(P,Q)` and expanding the
+central-curve degree argument. The simultaneous missing-sheet inequality
+
+    sum_i b_(i,p) M_i <= N
+
+passes under the actual finite-flat normalization and disjoint missing-prime
+classification. The monic-key note also passes: a global monic
+`y`-degree-`m` key with coprime pole orders and nonconstant leading boundary
+residue forces every regular source polynomial into `C+HB`, so no
+quasi-finite constant-Jacobian pair can be regular at that valuation. Its
+two-term positive-jet corollary and 313-row replay pass at their displayed
+scope.
+
+These are conditional source controls, not a universal endpoint theorem. The
+first unsupported bridge remains actual missing divisor -> the algebraic
+`d=1` chart and, separately, actual survivor -> existence of the monic key.
+The `n=g=1`, unramified, nonmonic and constant-residue survivors remain open.

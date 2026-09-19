@@ -11,15 +11,26 @@ reviews from newer author proofs.
 | Note | Mathematical content | Status and boundary |
 | --- | --- | --- |
 | 01-exact-jet-depth-and-polynomial-shadows.md | A nonexact depth-k solution has deg T >= (k-1)deg P+2. For P=x^r y^s-y, d_k=1+(r+s-1)(k+ceil(k/(s-1))-1), with coherent minimum-degree lifts and no exact mate. | Review163 PASS WITH SCOPE after the explicit invariant-ring repair. No endpoint-to-growth theorem follows. |
-| 02-polynomialization-kummer-and-boundary-points.md | Primitive root arithmetic; polynomial auxiliary plane over the actual normalizer reaching every finite point of E; disjoint missing A1 components and specified cyclic quotient points; g<e for g>1. | AUTHOR-PROOF. Review163 covers the generic normal-form input, NOT the additional normalizer/open-immersion/going-down/quotient arguments here. |
-| 03-horizontal-degree-and-common-source-survivor.md | Generic horizontal n divides e and N, gcd(n,m)=1, support congruences, a central-curve power map, a polynomial control and multi-boundary torsor. | AUTHOR-PROOF. The n=g=1 positive-tail class remains; a root-cover torsor is not automatically a completion of the original plane. |
-| 04-simultaneous-missing-sheet-budget.md | For actual missing weights M_i and analytic branch counts b_(i,p), sum_i b_(i,p)M_i<=N; boundary purity and Euler consistency. | AUTHOR-PROOF, dependent on note02's unreviewed disjointness. Cubic examples are calibration, not a live degree frontier; read note05. |
-| 04-monic-key-contraction-and-positive-jet-survivor.md | Concurrent monic normal-monomial contraction, positive two-term jet exclusions, and a nonmonic survivor. | The paired fresh Luna review is recorded with scope. The universal monic-adapter and positive-jet closure remain open. |
+| 02-polynomialization-kummer-and-boundary-points.md | Primitive root arithmetic; polynomial auxiliary plane over the actual normalizer reaching every finite point of E; disjoint missing A1 components and specified cyclic quotient points; g<e for g>1. | INDEPENDENT-PASS WITH SCOPE after review164 and the local-stabilizer wording repair. Conditional on the algebraic d=1 root chart and finite-normalizer embedding. |
+| 03-horizontal-degree-and-common-source-survivor.md | Generic horizontal n divides e and N, gcd(n,m)=1, support congruences, a central-curve power map, a polynomial control and multi-boundary torsor. | INDEPENDENT-PASS WITH SCOPE after review164 and target-field/central-curve wording repairs. The n=g=1 positive-tail class remains. |
+| 04-simultaneous-missing-sheet-budget.md | For actual missing weights M_i and analytic branch counts b_(i,p), sum_i b_(i,p)M_i<=N; boundary purity and Euler consistency. | INDEPENDENT-PASS WITH SCOPE after review164, conditional on note02's actual finite-flat/disjoint boundary classification. Cubic examples are calibration. |
+| 04-monic-key-contraction-and-positive-jet-survivor.md | Concurrent monic normal-monomial contraction, positive two-term jet exclusions, and a nonmonic survivor. | INDEPENDENT-PASS WITH SCOPE after review164. The universal monic-adapter and positive-jet closure remain open. |
 | 05-prior-art-and-degree-scope-audit.md | Orevkov's cubic exclusion, Makar-Limanov's reported N>=6 bound, and geometric-basis overlap with Peretz. | Read depths are explicit; this is not a reconstruction of every cited proof. |
 
 Concurrent SG note156's nonpositive-jet contraction and the earlier boundary
 normal form now have review163 at their stated scopes. The undefined
 associated-graded paragraph of note156 was not promoted.
+
+Review 164 independently audits notes 02--04. The Kummer/polynomialization,
+horizontal-degree and missing-sheet statements are conditional on an actual
+algebraic `d=1` root chart and the finite-normalizer boundary classification.
+The monic-key contraction passes at its fixed-valuation hypotheses, including
+the two-term positive-jet corollary and the explicit nonmonic survivor replay.
+The review artifacts are the three files under
+`164-y2-polynomialization-review/`, `164-y2-horizontal-budget-review/`, and
+`164-monic-key-contraction-review/`. The note02 local-stabilizer and note03
+target-field/central-curve repairs are textual; no terminal JC2 implication
+is promoted.
 
 The strongest new, still author-level geometric chain is
 
@@ -30,9 +41,9 @@ The strongest new, still author-level geometric chain is
        -> disjoint missing affine lines / specified cyclic quotients
        -> simultaneous missing-sheet budget at a multibranch value.
 
-The new arrows are proved in notes02 and04, not certified by review163.
-A flaw in that chain would affect its descendants, not the independently
-reviewed degree theorem in01.
+The new arrows are now independently reviewed at their conditional scopes.
+A flaw in the still-open generic-normal-form-to-Kummer adapter would affect
+all descendants, not the independently reviewed degree theorem in01.
 
 ## What became smaller
 
@@ -66,13 +77,12 @@ Do not seek a contradiction from cancellation order or zero residue alone.
 ## Execution and canonical graph status
 
 The frontier author supplied written proofs and primary-source reads.
-No new CAS or repository-wide gate execution was performed by this run.
-Luna supplied the separately cited independent reviews; their receipts and
-repaired sources were preserved, not manufactured by the frontier author.
+No new CAS or repository-wide gate execution is claimed by the frontier
+author. Luna supplied the separately cited independent reviews; their receipts
+and repaired sources were preserved, not manufactured by the frontier author.
 
-The canonical graph already contains the depth and boundary nodes integrated
-under review163. `graph-additions.yaml` has been reconciled to avoid
-duplicating those nodes. It remains a pending handoff for the newer
-root-cover, horizontal-degree and budget candidates, NOT their canonical
-integration or a review receipt. The large concurrent canonical graph was
-not rewritten by this frontier run. No terminal JC2 node closes here.
+The canonical graph contains the depth and boundary nodes integrated under
+reviews 163--164; the newer root-cover, horizontal-degree, budget and monic
+nodes are integrated by the coordinator with their review files. The frontier
+`graph-additions.yaml` remains an author-level handoff and is not a gate
+receipt. No terminal JC2 node closes here.

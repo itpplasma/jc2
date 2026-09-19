@@ -184,10 +184,14 @@ coordinate w near the latter point would give a function regular near the
 former. Formula (5) instead has a pole along z=0, impossible. For zeta in
 mu_g, the action on the whole auxiliary plane is linear. At w0!=0 its
 stabilizer is the inertia kernel mu_d={1}; at w0=0 the stabilizer is mu_g.
-For a finite characteristic-zero Galois quotient, the completed local ring
-of the quotient is the invariant ring of the completed local ring at a
-chosen preimage under its stabilizer. The auxiliary local ring is regular,
-so this gives smoothness away from zero and exactly (10) at zero.
+The open auxiliary plane need not be globally mu_m-invariant: a root
+automorphism outside mu_g may send a point of it outside the open chart.
+It cannot send (0,w0) to another point of the chart, by the pole argument
+above. This is harmless for the local quotient. For a finite
+characteristic-zero Galois quotient, the completed local ring of the
+quotient at h(0,w0) is the invariant ring of the completed local ring at
+the chosen preimage under its stabilizer. The auxiliary local ring is
+regular, so this gives smoothness away from zero and exactly (10) at zero.
 
 **Proof of (c).** Taking the quotient of z=0 in (10) gives C[[w^g]];
 invariants are exact in characteristic zero. At other points the map is

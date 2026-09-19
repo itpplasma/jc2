@@ -4600,6 +4600,54 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/156-astra-essential-jet-contraction-author.md
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/163-y2-essential-jet-review/163-y2-essential-jet-review.md
 
+- id: R30_Y2_KUMMER_BOUNDARY_POLYNOMIALIZATION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/164-y2-polynomialization-review/164-y2-polynomialization-review.md
+  lane: R27-G
+  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
+  statement: "Given an actual algebraic boundary chart x=z^-m, y=phi(z)+z^(m+e)w with z a normalized uniformizer, the source polynomial ring and finite normalizer polynomialize in C[z,w]; every finite point of the missing line is covered by the auxiliary axis, missing lines are disjoint, the only possible quotient singularity is the stated cyclic point, and g>1 implies g<e."
+  result: "Fresh Luna review 164 passes the Kummer arithmetic, finite-point normalization, quasi-finite auxiliary morphism, local-stabilizer quotient, going-down disjointness, and invariant-Jacobian order estimate."
+  boundary: "Conditional on upgrading the generic analytic/formal normal form to this algebraic d=1 chart and embedding the actual finite-normalizer ring. It does not exclude positive jets or prove the source-to-chart adapter."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/02-polynomialization-kummer-and-boundary-points.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/164-y2-polynomialization-review/164-y2-polynomialization-review.md
+
+- id: R30_Y2_HORIZONTAL_FIELD_DEGREE_RESTRICTION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/164-y2-horizontal-budget-review/164-y2-horizontal-budget-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_KUMMER_BOUNDARY_POLYNOMIALIZATION]
+  statement: "For the common-source polynomialized chart, the generic horizontal degree n satisfies n|e, n|N, gcd(n,m)=1, and n|(r-m) for every supported exponent r not divisible by m; the central curve has the stated power-map restriction."
+  result: "Fresh Luna review 164 passes the one-variable normalization, finite target-field automorphism group, commutator, divisibility, and central-curve degree arguments."
+  boundary: "A conditional horizontal restriction only. It inherits the algebraic d=1 chart and does not exclude the n=g=1 survivor or identify the central image with the nonproper divisor."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/03-horizontal-degree-and-common-source-survivor.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/164-y2-horizontal-budget-review/164-y2-horizontal-budget-review.md
+
+- id: R30_Y2_SIMULTANEOUS_MISSING_SHEET_BUDGET
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/164-y2-horizontal-budget-review/164-y2-horizontal-budget-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_KUMMER_BOUNDARY_POLYNOMIALIZATION, R30_Y2_RETAINED_MISSING_ENDPOINT_PREMISE]
+  statement: "For the actual finite-flat normalization with disjoint missing primes, missing-sheet weights M_i=sum_j e_j f_j obey sum_i b_(i,p) M_i <= N at every finite target value p."
+  result: "Fresh Luna review 164 passes the local finite-flat degree inequality, branchwise summation, no-double-counting use of disjointness, retained-branch bound M_i<=N-1, and the N=3 calibration."
+  boundary: "Conditional on the actual finite-normalizer boundary classification and retained generic branches. It is a same-source budget, not a universal contradiction or a positive-jet exclusion."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/04-simultaneous-missing-sheet-budget.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/164-y2-horizontal-budget-review/164-y2-horizontal-budget-review.md
+
+- id: R30_Y2_MONIC_KEY_CONTRACTION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/164-monic-key-contraction-review/164-monic-key-contraction-review.md
+  lane: R27-G
+  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
+  statement: "At a fixed valuation with v(x)=-m, v(y)=-n, gcd(m,n)=1, a global monic y-degree-m key H with nonconstant leading boundary residue forces A_v subset C+HB; hence no quasi-finite polynomial pair regular at that valuation can have nonzero constant Jacobian. The displayed two-term positive-jet rows with a<=s are excluded."
+  result: "Fresh Luna review 164 passes the normal-basis valuation separation, Jacobian divisibility, quasi-finiteness contradiction, Corollary 3 parameter conditions, and the explicit nonmonic survivor replay."
+  boundary: "The source-faithful existence of such a monic H for every surviving missing valuation is OPEN. Nonmonic keys, constant residues, multiple Puiseux pairs, and n or g equal to one remain outside this node."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/04-monic-key-contraction-and-positive-jet-survivor.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/164-monic-key-contraction-review/164-monic-key-contraction-review.md
+
 - id: R30_IRREDUCIBLE_FIBER_TIME_CONTROL
   status: AUTHOR-PROOF
   review: research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md

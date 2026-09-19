@@ -23,6 +23,11 @@ subring is essential:
     B_phi=C[z^-m,phi(z)+z^(m+e)w],
     G1,G2 belong to B_phi intersect C[z,w].               (2)
 
+Write K_0=C(G1,G2)=C(P,Q) for the target function field. The auxiliary
+parameter field k=C(w) is used only for the generic horizontal-line
+calculation; root automorphisms need not fix w and are therefore not
+automorphisms over k(G1,G2).
+
 A polynomial map G having the monomial Jacobian in (1), without (2), is
 not a polynomial-plane Keller realization of the jet.
 
@@ -79,7 +84,7 @@ The transformations
 
     tau_epsilon(z,w)=(epsilon z,w),  epsilon^n=1,
 
-fix G1,G2, and hence are automorphisms over the target field K.
+fix G1,G2, and hence are automorphisms over the target field K_0.
 So are the root automorphisms from note02,
 
     sigma_zeta(z)=zeta z,
@@ -87,7 +92,7 @@ So are the root automorphisms from note02,
     delta_zeta=(phi(z)-phi(zeta z))/z^M,
     zeta^m=1, M=m+e.                                    (6)
 
-Both groups lie in the finite group Aut(C(z,w)/K), because that function
+Both groups lie in the finite group Aut(C(z,w)/K_0), because that function
 field extension has degree mN. A commutator of a tau and a sigma fixes z
 and sends w to w+a(z). A nonzero translation in characteristic zero has
 infinite order. Therefore all these commutators vanish.
@@ -124,7 +129,10 @@ Because the jet has a positive coefficient, the curve parametrized by
     (x,y)=(z^-m,phi(z)),  z in C*,                        (8)
 
 has normalization C* with coordinate xi=z^g. Indeed
-C(z^-m,phi(z))=C(z^g) by the same cyclic stabilizer calculation. Both ends
+The generic fiber of z -> (z^m,phi(z)) consists of the roots epsilon z,
+epsilon^m=1, for which phi(epsilon z)=phi(z); this stabilizer is exactly
+mu_g. Hence the map has degree g, and
+C(z^-m,phi(z))=C(z^g) by the degree comparison. Both ends
 are missing: x has a pole at z=0 and phi has a pole at z=infinity.
 Algebraically C[x,y] restricted to this curve has integral closure
 C[xi,xi^-1]. For example xi^-1 is integral using x, and the highest
