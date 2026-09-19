@@ -4449,6 +4449,18 @@ nodes:
   - research/r30-general-polar-rules/113-positive-trace-review/repair-addendum-20260919.md
   checker: research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
 
+- id: R30_IRREDUCIBLE_FIBER_TIME_CONTROL
+  status: AUTHOR-PROOF
+  review: research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md
+  lane: R27-D
+  depends_on: [R30_TIME_DEGREE_MISSING_SHEET_BUDGET]
+  statement: Test whether smooth irreducible finite fibers remove the generic time boundary after a target-shear normalization.
+  result: "For the target-sheared automorphism P_h=y+psi_h(x+y^2), Q_h=-(x+y^2), every finite P_h-fiber is a smooth irreducible graph, while the generic fiber is K(t), eta=-dt, with one point at infinity and E=[infinity], nu=1. The actual inverse and complete boundary are explicit for every polynomial h."
+  boundary: "Luna review returns PASS WITH SCOPE. The family is an automorphism control outside RNS and shows irreducibility does not remove the infinity pole. The bridge from arbitrary irreducible fibers of a transformed Keller pair to one-place P^1 normalization and degree-one mate remains open; no RNS hypothesis or JC2 conclusion is claimed."
+  files:
+  - research/r30-general-polar-rules/114-irreducible-fiber-lane/irreducible-fiber-time-control.md
+  - research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

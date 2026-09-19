@@ -1854,3 +1854,12 @@ after correcting the positive-dimensional fiber to `(0,0)`. This is a
 sharpness control for the unrestricted trace detector, not a Keller-specific
 obstruction. The live B target is therefore a Keller-dependent pole
 cancellation or regularity lemma, with the endpoint `1<=j<=nu` retained.
+
+Lane D now has a complementary scoped control. The target-sheared automorphism
+`P_h=y+psi_h(x+y^2), Q_h=-(x+y^2)` has smooth irreducible affine fibers for
+every polynomial `h`, but its generic time is `eta=-dt` and has the usual
+differential pole at the unique point at infinity; `E=[infinity]` and `nu=1`.
+Independent Luna review 115 returns PASS WITH SCOPE. This defeats the shortcut
+that irreducible finite fibers remove the infinity boundary. It does not give a
+source-uniform genus/ends/mate-degree theorem, and it deliberately uses no RNS
+support or approximate-root hypothesis.
