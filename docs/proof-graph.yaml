@@ -2951,8 +2951,8 @@ nodes:
   checker: research/r30-general-polar-rules/check_three_root_confluent_hermite.py
 
 - id: R30_Q3_TWO_TWO_TWO_NEXT_CONTACT
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/15-q3-two-two-two-next-contact-filter-luna-review.md
   lane: R27-A
   depends_on: [R30_CONFLUENT_HERMITE_THREE_ROOT, R27_Q3_SMALLEST_POLAR_BUDGET]
   statement: Derive the position-honest q=3 [2,2,2] smooth-double-root contacts through the Euler resonance and bound the literal B0=0 stratum.
@@ -2961,6 +2961,7 @@ nodes:
   files:
   - research/r30-general-polar-rules/14-q3-two-two-two-next-contact-filter.md
   - research/r30-general-polar-rules/check_q3_two-two-two_next_contacts.py
+  - research/r30-general-polar-rules/15-q3-two-two-two-next-contact-filter-luna-review.md
   checker: research/r30-general-polar-rules/check_q3_two-two-two_next_contacts.py
 
 - id: R30_Q3_SIMPLE_AT_DOUBLE_R10

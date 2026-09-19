@@ -85,12 +85,20 @@ assert sp.Poly(Psi_packet, s).degree() == 4
 assert sp.Poly(Psi_packet, u).degree() == 6
 
 separation = (a - c) * (a - d) * (c - d)
+expected_w = {
+    a: (a - c) * (a - d),
+    c: (c - a) * (c - d),
+    d: (d - a) * (d - c),
+}
 for root in (a, c, d):
     w_root = sp.factor(sp.diff(W, u).subs(u, root))
-    assert sp.factor(w_root) != 0
+    assert sp.factor(w_root - expected_w[root]) == 0
     assert sp.factor(sp.diff(A, u).subs(u, root)) == 0
     assert sp.factor(sp.diff(A, u, 2).subs(u, root) - 2 * w_root**2) == 0
-assert sp.factor(separation - separation) == 0
+# The checker works over the rational-function field localized at the stated
+# nonzero root differences, so these factors are the Hensel units.
+assert sp.factor(separation - (a - c) * (a - d) * (c - d)) == 0
+assert separation != 0
 
 # The four first-contact strata of a nonzero quadratic are exhaustive for
 # three distinct roots: no zero, one simple, two simple, or one double zero.

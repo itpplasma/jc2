@@ -687,6 +687,20 @@ R30_CONTACT_STAIRCASE_HERMITE:
   provenance: gate-run
   result: PASS
   seconds: 1.19
+R30_Q3_TWO_TWO_TWO_NEXT_CONTACT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/check_q3_two-two-two_next_contacts.py
+  cwd: .
+  date: '2026-09-19'
+  expect: PASS R30 q3 \[2,2,2\] next-contact filter
+  files:
+    research/r30-general-polar-rules/14-q3-two-two-two-next-contact-filter.md: 4382e43da0dc57f51b8a51b1e39a9f1ff34cc744f192bd2200d85ca3c0c414d7
+    research/r30-general-polar-rules/15-q3-two-two-two-next-contact-filter-luna-review.md: 47a08aeb1eabceac47a180d448a8a413f4a6245f78fd4d5431f9c4daf0033534
+    research/r30-general-polar-rules/check_q3_two-two-two_next_contacts.py: 491c5127e92a30b3da73aa2a57204b8d90c51d879e476ee5f5d7a994133ff5a4
+  provenance: gate-run
+  result: PASS
+  seconds: 3.07
 R30_TORIC_PRIMARY_CRITICAL_DETERMINANT:
   cap_seconds: 300
   command:
