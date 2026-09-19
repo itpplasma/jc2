@@ -97,22 +97,29 @@ Cartier with local equation c. Then the divisorial description of (1) gives
 
 for every k. One must check this actual retained-divisor identification;
 replacing c by a missing divisor or by the entire preimage of D changes it.
-The same description holds after analytic completion at q, since a Cartier
-ideal is locally principal and finite-module base change preserves it.
+After analytic base change at p and localization at q the same ideal is
+principal. Denote the resulting analytic local ring by T. In what follows
+f(P,Q),g(P,Q) are germs in T, not presumed rational functions in C(x,y).
 
-Choose a fixed nonzero a in the local normalizer ring clearing denominators
-of the finite codifferent, so a*S^vee is contained in S there. From (4):
+Choose a fixed nonzero a in T clearing denominators of the finite trace-dual
+module at q, so a*S^vee is contained in T there. From (4):
 
-    a*c^k belongs to (f(P,Q)^k, g(P,Q)^k) S_q        (5)
+    a*c^k belongs to (f(P,Q)^k, g(P,Q)^k) T          (5)
 
-for every k. For any discrete divisorial valuation v of the source function
-field centered at q, (5) implies
+for every k. For any discrete divisorial valuation v of the meromorphic
+function field of this analytic source germ, centered at its closed point,
+(5) implies
 
     v(a)+k*v(c) >= k*min(v(f(P,Q)),v(g(P,Q))).
 
 Letting k increase gives the uniform necessary condition
 
     v(c) >= min(v(f(P,Q)),v(g(P,Q))).                 (6)
+
+If the branch factors are represented in an algebraic local model and that
+adapter is certified, one may instead use the corresponding algebraic
+function-field valuations. Analytic branch factors must not silently be
+regarded as elements of the original rational function field.
 
 No asymptotic genericity is used; a is fixed before k changes. If the right
 side exceeds v(c) by a positive integer Delta, the explicit finite test
@@ -126,9 +133,10 @@ Condition (6) is closely related to the valuative criterion for integral
 closure of the ideal (f(P,Q),g(P,Q)); that interpretation is optional. The
 inequality itself is derived above and does not require importing a hidden
 integral-closure classification. To replace infinitely many valuations by
-Rees valuations, Luna must provide the exact ideal and a certified blow-up or
-integral-closure computation. That is a computation on supplied geometry,
-not a theorem of source-uniform violation.
+Rees valuations, Luna must provide the exact local ideal and a certified
+blow-up or integral-closure computation in the appropriate analytic/algebraic
+category. That is a computation on supplied geometry, not a theorem of
+source-uniform violation.
 
 At q outside the retained divisor, c is a unit and both f(P,Q),g(P,Q) vanish.
 A centered divisorial valuation violates (6), recovering packet 05's
@@ -162,7 +170,8 @@ its preimages are retained and add compulsory vanishing to J_k. Do not use
 TD-1 REVIEW: prove (2) by local duality and all target multipliers, and verify
 the finite-flat trace-dual identity (3) independently. Keep the unit u.
 TD-2 GEOMETRY: construct the exact ideals J_k=S intersect d^kB from retained
-prime data; verify the Cartier/localization adapter before using (5).
+prime data; verify the Cartier/localization and analytic-field adapters before
+using (5)--(6).
 TD-3 CAS: at supplied k, compute the trace-pairing matrix, its dual module,
 and test (4). Export ideal membership in both directions where an equality
 is used. A nonzero residue class gives the falsifier; a timeout does not.
