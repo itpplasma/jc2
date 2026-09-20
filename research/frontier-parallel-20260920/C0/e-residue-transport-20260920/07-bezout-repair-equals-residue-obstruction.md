@@ -1,209 +1,103 @@
-# E continuation: the Bezout infinity matrix has exactly the old residue obstruction
+# E continuation: the Bezout repair has exactly the old generic residue obstruction
 
-20 September 2026. **AUTHOR-PROOF; fresh Luna review required.**
-Authoring route: GPT-6 Astra Pro. Pre-write main: `2dbc314378aad99caf6fd7eb84ff129325e554b6`.
-No CAS, gate, Lean or independent review is claimed.
+20 September 2026. **AUTHOR-PROOF / AUTHOR-REPAIR; fresh Luna review required for this revision.**
+Authoring route: GPT-6 Astra Pro. Original pre-write main: `2dbc314378aad99caf6fd7eb84ff129325e554b6`. Repair pre-write main: `a2cee18da3a678b86d940bebd960c28ab6016b7b`; freshly read old blob `304c12d92d7fa39991d26a4a3cbf2d3f507e5b13`. No mathematical CAS, gate, Lean or independent review of this revision is claimed.
 
-## 0. Result
+This revision fixes a substantive notation error: principal parts are GLOBAL SECTIONS OF A QUOTIENT SHEAF, not the quotient of global section spaces. The latter is already the image and cannot have the asserted cokernel. The corrected exact sequence below proves the retained conclusion. Formulas damaged by escaped control characters are rewritten in plain mathematical notation.
 
-Packet 06 reduced division by (Delta_q) to a finite infinity repair matrix.
-The natural hope was that whole-plane polynomiality might make that matrix
-surjective. It does not: its unique cokernel coordinate is EXACTLY the
-already-known E residue functional (Lambda), multiplied by the base
-discriminant.
+## 1. Exact input and target
 
-Thus the Bezout/Hamiltonian route is now completely evaluated. It neither
-adds nor removes the generic obstruction.
+Use one actual generic curve, its complete E bounds and the notation of the repaired packets 05--06. The coefficient field is k=C(t); q=Q; Kq=div(dq). For f in Fcal, let
 
-## 1. Strong finite condition for a harmless repair
+    U*Delta+V*Delta_q=R_delta(t),
+    C_f=V*Delta_t*f,
+    R_delta*D0f=G_f+Dq(C_f),                            (1)
 
-At a finite omitted point (b), write
-[
-q=alpha+u z^e,qquad ege1.
-]
-Then
-[
-v_b(D_qr)ge v_b(r)-e.
-]
-To ensure
-[
-D_qrinmathcal F
-]
-at every finite omitted point it is sufficient and sharp at the valuation
-level to impose
-[
-v_b(r)ge1-e.                                           	ag{1.1}
-]
+where U,V are target polynomials and R_delta=Res_q(Delta,Delta_q) is nonzero. It is a scalar in k, not the base derivation. Packet 06 proves C_f and G_f satisfy the required finite bounds; it does NOT assert that D0f and Dq(C_f) separately satisfy them.
 
-Because
-[
-K_q=operatorname{div}(dq)
-]
-has coefficient (e-1) at such a point, (1.1) is exactly the finite
-condition
-[
-rin L(K_q+	ext{an infinity divisor}).
-]
-This is stronger than the (mathcal A) finite allowance
-(v_bge1-2e).
+We want a correction r regular at retained finite points, satisfying
 
-## 2. Infinity repair is a canonical principal-parts problem
+    v_b(r)>=1-e_b at every finite omission,
+    r-C_f=O(z_a^(m_a+1)) at EVERY q-pole.               (2)
 
-Let (J_infty) be the smallest effective divisor supported at the
-(Q)-poles such that the forbidden infinity principal part of
-[
-C_f=BDelta_t f
-]
-from packet 06 is represented by a section of
-[
-L(K_q+J_infty)/L(K_q).
-]
+Then a=C_f-r is in Acal, g=G_f+Dq r is in Fcal, and (1) becomes the strict bounded equation R_delta*D0f=g+Dq a. The converse is proved in packet 06, including e_b=1.
 
-A repair (r) satisfying (1.1) and matching those forbidden coefficients
-exists exactly when this principal-part class lifts through
-[
-L(K_q+J_infty)	o
-L(K_q+J_infty)/L(K_q).                                 	ag{2.1}
-]
+The finite condition in (2) is exactly membership in O_C(Kq) away from the q-poles. This uses the COMPLETE differential divisor, not a selected boundary component.
 
-Serre duality gives
-[
-H^1(C,mathcal O(K_q))
-simeq H^0(C,mathcal O)^*
-simeq k.
-]
-Therefore (2.1) has a ONE-DIMENSIONAL cokernel. Under the canonical
-identification using (dq), its obstruction is the total residue
-[
-oxed{
-sum_{ain S_infty}
-operatorname{Tr}_{kappa(a)/k}operatorname{Res}_a(C_f,dq).
-}                                                       	ag{2.2}
-]
+## 2. The correct principal-parts sheaf and exact sequence
 
-If (J_infty=0), there is no repair to perform and the same conclusion is
-read as zero obstruction.
+Choose an effective divisor J supported on the q-poles, with coefficient at a at least
 
-This is the standard full principal-parts exact sequence, with all closed
-points and residue traces retained.
+    max(0,m_a+1-v_a(C_f)).
 
-## 3. Evaluate the obstruction exactly
+Its coefficients before splitting use the actual closed points. Let
 
-Let
-[
-ho(f)(alpha)
-=
-sum_{b:q(b)=alpha}operatorname{Res}_b(f,dq)
-]
-be the source residue vector in the finite value algebra
-[
-V=k[T]/(Delta).
-]
-Let (	au=operatorname{Tr}_{V/k}).
+    Q_J=O_C(Kq+J)/O_C(Kq),
+    P_J=H0(C,Q_J).
 
-The global residue theorem gives
-[
-sum_{infty}operatorname{Res}(C_f,dq)
-=
--	au(BDelta_t,ho(f)).                              	ag{3.1}
-]
+The local forbidden coefficients of C_f define a class u_f in P_J. This definition is local at J and does not presume C_f itself lies in L(Kq+J) globally: it may have larger finite poles. The desired r exists if and only if u_f lies in the image of
 
-On a root (T=alpha(t)) of (Delta),
-[
-Delta_t(t,alpha)+Delta_q(t,alpha)alpha'=0.
-]
-The Bezout identity of packet 06 reads
-[
-ADelta+BDelta_q=delta(t),
-]
-so on the same root
-[
-B(t,alpha)Delta_q(t,alpha)=delta(t).
-]
-Hence
-[
-B(t,alpha)Delta_t(t,alpha)
-=
--delta(t)alpha'(t).                                  	ag{3.2}
-]
+    ev_J:L(Kq+J)->P_J.                                 (3)
 
-Substitute (3.2) in (3.1):
-[
-oxed{
-sum_{infty}operatorname{Res}(C_f,dq)
-=
-delta(t),
-	au(alpha'ho(f))
-=
-delta(t)Lambda(f).
-}                                                       	ag{3.3}
-]
+For J nonzero, curve duality gives H1(O(Kq+J))=0 and H1(O(Kq))=k. The divisor sequence therefore gives
 
-All repeated source points above one value are already summed inside
-(ho(f)); all distinct values and residue-field traces are retained.
+    0 -> L(Kq) -> L(Kq+J) -> P_J -> k -> 0.             (4)
 
-Because (delta(t)
-e0) in (k=mathbf C(t)),
-[
-oxed{
-	ext{Bezout infinity repair exists}
-iff
-Lambda(f)=0.
-}                                                       	ag{3.4}
-]
+The final map is total differential residue after multiplying by dq:
 
-## 4. Consequence
+    u -> sum_a Tr_(kappa(a)/k) Res_a(u_a*dq).            (5)
 
-Packets 06--07 now prove that denominator clearing by the discriminant and
-the source-global Hamiltonian is EXACTLY equivalent to the original bounded
-one-step criterion. It supplies no hidden extra whole-plane relation.
+It vanishes on global sections by the global residue theorem, is nonzero on the full principal-part space, and its one-dimensional target follows from (4). Consequently (5) is the entire obstruction, not only a necessary condition. All residue-field traces and all points are retained.
 
-In particular the following inference is retired:
+If J=0, P_J=0 and no infinity repair is required; (5) is identically zero. There is no one-dimensional cokernel claim in that branch.
 
-> source-global stability of
-> (I_M^{-1}(A^ee)^2), plus a polynomial Bezout inverse for
-> (Delta_q), forces the bounded E correction.
+The old expression L(Kq+J)/L(Kq) is the IMAGE of (3), not P_J. Replacing P_J with that image would assume the lifting condition being tested.
 
-It forces that correction if and only if the old distinguished residue
-class already vanishes.
+## 3. Evaluate the one generic obstruction
 
-This is useful negative progress: the finite infinity matrix need not be
-computed on unknown sources. Its only cokernel coordinate is known in closed
-form.
+At finite omitted b, f*dq has pole order at most e_b, while q-alpha_b vanishes to order e_b. For any target polynomial H(t,q),
 
-## 5. Relation to the filtered polynomial core
+    Res_b(H*f*dq)=H(t,alpha_b)*Res_b(f*dq).             (6)
 
-Packet 05 identifies the remaining class as
-[
-Theta(f)in
-M_B/(M_F+D_qM_A).
-]
-Packet 07 shows that the Bezout/Hamiltonian construction evaluates the free
-generic coordinate of this class as
-[
-delta(t)Lambda(f).
-]
-Thus it does not create a second independent evaluation of (Theta(f)).
+This calculation includes missing unramified points. Define the aggregate residue vector rho(f) in the distinct-value algebra Vval=k[T]/Delta as in packet 01, and let tau be its trace. This is not the source-field trace.
 
-Any terminal E proof must now add genuinely new whole-plane information:
-for example a source theorem killing this filtered class, or a different
-source invariant whose value is incompatible with (Lambda(f)
-e0).
+There are no poles of C_f*dq away from the finite omitted points and the q-poles. Thus the global residue theorem and (6) give
 
-## 6. Controls and review obligations
+    sum_infty Tr Res(C_f*dq) = -tau((V*Delta_t)*rho(f)). (7)
 
-The localized hyperelliptic controls can have (Lambda
-e0); equation
-(3.3) then predicts a nonzero infinity principal-parts obstruction, exactly
-as required. No plane hypothesis was used to erase it.
+At every simple root alpha of the generic reduced Delta,
 
-Fresh Luna review should verify:
+    Delta_t(t,alpha)+Delta_q(t,alpha)*alpha'=0,
+    V(t,alpha)*Delta_q(t,alpha)=R_delta(t).
 
-1. the finite strengthening (v(r)ge1-e);
-2. the divisor identification with (K_q);
-3. the Serre-dual one-dimensional cokernel;
-4. the sign in (3.1)--(3.3);
-5. the rootwise Bezout substitution;
-6. that no field trace, source trace, or source-cover monodromy is conflated.
+Hence V(t,alpha)*Delta_t(t,alpha)=-R_delta(t)*alpha'. Substitution into (7) gives the exact evaluation
 
-No E closure or JC2 conclusion is claimed.
+    sum_infty Tr Res(C_f*dq)
+       =R_delta(t)*tau(c*rho(f))
+       =R_delta(t)*Lambda(f).                          (8)
+
+Both ramified and unramified missing points enter rho before value aggregation. Repeated source points with one value may cancel, but none is discarded. Their individual residue-field factors are already in the trace pushforward.
+
+Since R_delta is nonzero in k, equations (3)--(8) prove
+
+    generic Bezout repair exists  iff  Lambda(f)=0.     (9)
+
+For a step starting at R_delta*f, add R_delta'(t)*f to the bounded right-hand term; this does not change the criterion.
+
+## 4. Generic repair versus original-polynomial specialization
+
+The r furnished by (4) is a rational function on the ACTUAL curve and is regular on the original generic affine source, so it belongs to k tensor_C[P] C[x,y]. It need not be an original polynomial before base-denominator clearing. Therefore (9) does NOT assert that the particular multiplier R_delta alone clears all finite-parameter denominators of a polynomial correction.
+
+Those additional conditions are retained in packet 03's finite C[P]-module and its torsion factors. Packet 12 supplies a simultaneous original-polynomial connection with one fixed base multiplier on the maximal flat-residue domain. Neither statement kills a nonzero generic Lambda.
+
+## 5. What this evaluates and what remains open
+
+The discriminant/Bezout construction is not an independent second evaluation of the distinguished E class. Its generic cokernel coordinate is precisely R_delta*Lambda. Finite Hamiltonian stability, a polynomial Bezout identity, and the global residue theorem do not force that coordinate to vanish.
+
+The remaining source problem is an independent whole-plane theorem supplying a forbidden bounded correction for a nonflat residue direction, or a different incompatible source identity. This packet does not produce it. No source curve is replaced by an anonymous covering or by the normalization of its target image.
+
+## 6. Controls and finite review obligations
+
+For the non-affine localized hyperelliptic controls, Lambda can be nonzero; (8) then predicts a nonzero infinity principal-part obstruction. For the isotrivial controls the same scalar can vanish without removing their exceptional unscaled base poles. The source remains localized, not the polynomial plane.
+
+Fresh Luna must verify the distinction P_J versus a quotient of global sections, exactness and the J=0 branch of (4), the local multiplier rule (6), the sign in (7)--(8), and the generic/polynomial distinction in Section 4. No earlier review is claimed to have checked this revised proof. No E or unrestricted JC2 closure is asserted.
