@@ -9664,15 +9664,42 @@ nodes:
     The reviewed cross-factor identity then gives R_fin<=0, contradicting
     R_fin>=(s-1)(mu-1)>0 for every nonbirational generic-centred survivor.
   boundary: >-
-    The sign is false for arbitrary plane curves with arbitrary rational
-    differentials; the proof must use the actual global factors of the same
-    literal Keller/RNS polynomial or its source boundary tree.
+    The sign is false for arbitrary plane curves, localized exact-Jacobian
+    controls, and even polynomial literal-RNS controls satisfying J=1 to
+    arbitrary finite order along a selected actual factor. Any proof must use
+    genuinely global Keller information away from each single factor,
+    simultaneous interaction of all factors, or the full source boundary tree.
   files:
   - research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md
   - research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md
   - research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
   - research/frontier-parallel-20260920/B0/48-luna-review-adjunction-sign-frontier.md
   - research/frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md
+  - research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md
+  - research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md
+
+- id: B0_20260920_ADJUNCTION_SIGN_ARBITRARY_JET_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md
+  lane: B0
+  depends_on:
+  - B0_20260920_CROSS_FACTOR_ADJUNCTION
+  statement: >-
+    For every finite n there are polynomial literal-RNS pairs with the allowed
+    central cancellation, an actual irreducible zero-fibre factor f, and
+    J(P_n,Q_n)=1 mod f^n, but with positive finite-missing adjunction defect
+    ord(eta_f)-ord(T_n/f)=1 on that factor.
+  result: >-
+    Literal RNS support, the selected global factor, and any fixed finite
+    transverse Keller jet do not force the desired adjunction sign. The pair is
+    not globally Keller: its Jacobian vanishes at a finite source point.
+  boundary: >-
+    This is a scoped falsifier, not a Keller counterexample. It leaves open a
+    proof using the full global identity J(P,Q)=1, simultaneous all-factor
+    relations, or the complete source boundary tree.
+  files:
+  - research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md
+  - research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md
 
 - id: B0_20260920_CUSP_AGGREGATE_DEFICIT
   status: REFUTED
