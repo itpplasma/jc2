@@ -9036,6 +9036,18 @@ nodes:
     Not Luna reviewed.
   files:
   - research/unblock-round-20260920/packets/P-S12-unit-fibre.md
+
+- id: B0_20260920_FIBRE_PERIOD_OBSTRUCTION_SCOPE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/verifier-reports/INV-B-5-luna-review.md
+  lane: B0
+  statement: For a polynomial constant-Jacobian pair, [x dy] vanishes on every smooth irreducible P- or Q-fibre; its de Rham residue sequence splits into puncture residues and 2g projective periods, and the supplied squarefree superelliptic controls satisfy the period equation only in the stated family.
+  result: The fibrewise exactness and period/residue decomposition are independently checked and give a valid necessary condition for a polynomial Jacobian mate.
+  boundary: The packet does not prove the claimed universal exclusion of genus-one or genus-two one-place fibres, nor an all-genus period obstruction or JC2 closure.
+  files:
+  - research/unblock-round-20260920/packets/P-INV-B-fibres-5.md
+  - research/unblock-round-20260920/verifier-reports/INV-B-5-luna-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

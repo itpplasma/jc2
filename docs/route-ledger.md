@@ -4742,3 +4742,13 @@ See `research/frontier-parallel-20260920/external-candidates/03-queue-boundary-c
   adjustment as independent ways to force the distinguished class to zero.
   Reopen only with a genuinely independent whole-plane identity killing that
   moment or a different source obstruction.
+
+## B0 fibre-period obstruction (20 September 2026)
+
+The unblock-round packet `P-INV-B-fibres-5` has a scoped Luna review in
+`verifier-reports/INV-B-5-luna-review.md`. Polynomial de Rham exactness gives
+`[x dy]=0` on every smooth irreducible fibre, and the residue sequence cleanly
+separates puncture residues from projective periods; the supplied squarefree
+superelliptic calculation passes. The claimed universal genus-one/two
+one-place exclusion is not proved and remains open. This is a necessary
+fibrewise condition, not B0 or JC2 closure.
