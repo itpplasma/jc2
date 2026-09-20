@@ -313,6 +313,16 @@ nodes:
   - research/r30-general-polar-rules/frontier-rns-e-cokernel-sieve-20260920/01-e-cokernel-sieve-scoped.md
   - research/r30-general-polar-rules/frontier-rns-e-cokernel-sieve-20260920/01-e-cokernel-sieve-review.md
 
+- id: RNS_CENTER_PRESERVING_HAMILTONIAN_DESCENT
+  status: REFUTED
+  review: research/r30-general-polar-rules/frontier-rns-center-flow-20260920/01-center-flow-no-go.md
+  depends_on: [RNS_HAMILTONIAN_IMAGE_SIEVE]
+  statement: A formal Hamiltonian flow preserving the full coupled RNS residual cannot supply a nontrivial polynomial center-preserving source descent when H=x^u y^v and u+v>2; the associated saturation/division step is also false.
+  result: Exact monomial orbit and UFD rigidity identities, plus a rational-flow and saturation countercontrol, are independently reviewed.
+  boundary: This retires only the center-preserving flow/division mechanism. Target shears, the coupled W recurrence, generator-graph termination, and the unrestricted RNS residual remain open.
+  files:
+  - research/r30-general-polar-rules/frontier-rns-center-flow-20260920/01-center-flow-no-go.md
+
 - id: R17_RNS_SPARSE_COMPONENT_EXCLUSION
   status: AUTHOR-PROOF
   review: pending

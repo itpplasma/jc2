@@ -126,6 +126,9 @@ Three viable mechanisms are currently distinct:
   condition `1-J(U,V)\in J(H,B)` and explicit low/resonant coefficient
   annihilators, but does not supply the missing legal peel; see
   `frontier-rns-e-cokernel-sieve-20260920/`.
+  The center-preserving Hamiltonian-flow/division descent is now refuted with
+  an exact polynomial-orbit and saturation control; see
+  `frontier-rns-center-flow-20260920/`.
 - **B3 submersion-coupled / polar-time route.** The complete smallest `q=3`
   cell has strong projective-polar and repeated-root restrictions. Surviving
   critical-free sources should be consumed by the R28 rational-time,
