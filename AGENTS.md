@@ -207,12 +207,22 @@ Continue autonomously until the terminal theorem/counterexample or a genuine
 execution limit. At a limit, leave a precise resumable handoff: what is proved,
 what failed, and the first open implication.
 
-## 8. Goal Mode prompt
+## 8. Goal Mode prompts
 
-The repository is designed so either machine can be started with only:
+Use two deliberately different short prompts so each machine's role is explicit.
 
-> Advance unrestricted JC2 as far as possible from current main. Follow
-> `AGENTS.md` and `PLAN.md`, work autonomously, and commit/push rigorous progress.
+### Frontier machine — Astra Max + Luna Max
 
-The model availability determines whether the run is frontier Astra+Luna or
-Luna review/execution.
+> Advance unrestricted JC2 as far as possible from current main. Use Astra Max
+> for new mathematical inventions and strategic pivots, Luna Max for context,
+> implementation, checking and integration, and the local clean-room idea
+> ensemble as specified in `AGENTS.md`. Follow `PLAN.md`, work autonomously,
+> and commit/push rigorous progress.
+
+### Review/execution machine — Luna Max
+
+> Advance unrestricted JC2 as far as possible from current main. Prioritize
+> fresh independent review of load-bearing candidates, then execute and close
+> the highest-value tasks in `PLAN.md`. Use repository history, proof graph,
+> route ledger, controls and literature as needed. Work autonomously and
+> commit/push rigorous progress.
