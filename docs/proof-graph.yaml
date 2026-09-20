@@ -8817,8 +8817,8 @@ nodes:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor-luna-review.md
 
 - id: UNBLOCK_20260920_FIBRE_RIEMANN_HURWITZ_AND_ESCAPE_IDENTITY
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-fibre-escape-identity.md
   lane: UNBLOCK-ROUND
   statement: >-
     For a plane Keller pair every component C of every fibre P = c is a smooth affine curve on which Q is
@@ -8832,11 +8832,16 @@ nodes:
     ramification term R_aff. S09 corrects the framework: the excess intersection m'_i (s - r) at the
     common point at infinity is the multiplicity of the branch, not a tangency. Singular-point
     corrections of E(c) are in UNBLOCK_20260920_ESCAPE_DEFECT_UNCONDITIONAL.
+  result: The fibrewise identity and degree sum pass. The generic E(c)=rW
+    budget is valid only after imposing the packet's transverse generic
+    missing-divisor model and Chau degree hypotheses; singular/special-point
+    corrections remain a separate consumer.
   files:
   - research/unblock-round-20260920/packets/P-S02-escape-identity.md
   - research/unblock-round-20260920/packets/P-INV-C-algebra-6.md
   - research/unblock-round-20260920/packets/P-S12-unit-fibre.md
   - research/unblock-round-20260920/packets/P-S09-infinity-asymmetry.md
+  - research/unblock-round-20260920/02-luna-review-fibre-escape-identity.md
 - id: UNBLOCK_20260920_ESCAPE_DEFECT_UNCONDITIONAL
   status: AUTHOR-PROOF
   review: pending

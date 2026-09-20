@@ -4675,6 +4675,12 @@ Source: `research/unblock-round-20260920/` (author packets with Opus adversarial
 
 ## B0 cusp-component ramification (20 September 2026)
 
+Luna Max also independently reviewed the S02/INV-C/S12 fibrewise
+Riemann--Hurwitz package. The corrected affine-ramification identity and the
+degree sum pass; the generic E(c)=rW budget remains conditional on the
+transverse generic missing-divisor model and Chau degree input. Singular and
+special-point corrections remain an open downstream consumer.
+
 Luna Max subsequently reviewed the standalone abelian-complement corollary and
 promoted `UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM` to
 `INDEPENDENT-PASS-WITH-SCOPE`. The transfer argument is source-specific and
