@@ -7483,6 +7483,91 @@ blocked_inferences:
   - research/r30-general-polar-rules/path-e-high-genus-20260920/README.md
   - research/r30-general-polar-rules/path-e-high-genus-20260920/03-terminal-consumer-and-handoff.md
 
+- id: R30_B0_EULER_POTENTIAL_MEMBERSHIP
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/08-luna-review.md
+  lane: R30-B0
+  statement: >-
+    For a polynomial Keller pair, membership of the exact Euler potential
+    `S` in C[P,Q] is equivalent to polynomial automorphy; under centering,
+    a polynomial annihilator for its positive Euler derivation gives target
+    membership.
+  result: >-
+    Gcd/content preservation and polynomial integration construct target
+    companions and prove all four inverse identities. The centered formal
+    spectrum proves the finite-orbit membership criterion.
+  boundary: >-
+    Native/RNS support has not been shown to give a finite orbit or target
+    membership for this potential. This is a consumer, not B0 closure.
+  files:
+  - research/frontier-parallel-20260920/B0/07-potential-membership-and-spectral-source-adapter.md
+  - research/frontier-parallel-20260920/B0/08-luna-review.md
+
+- id: R30_E_SPECIAL_FINITE_SYMMETRY_DESCENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-SPECIAL/07-luna-review-centroid.md
+  lane: R30-E
+  statement: >-
+    Under irreducible closed P-fibres and a complete nonproper locus finite
+    over P, an actual finite-order automorphism of the complete generic
+    affine fibre descends through the finite normalization to the original
+    source and forces a polynomial inverse.
+  result: >-
+    Source units make the generic action affine in Q; the centroid of all
+    finite omitted values makes its translation polynomial. Purity and
+    horizontality preserve the actual source, and a fixed affine line gives
+    the inverse consumer.
+  boundary: >-
+    Existence of a nonidentity finite-order generic-fibre symmetry is not
+    proved for every E survivor. Projective, unpointed, or extension-defined
+    symmetries do not satisfy the hypothesis.
+  files:
+  - research/frontier-parallel-20260920/E-SPECIAL/06-integral-centroid-symmetry-descent.md
+  - research/frontier-parallel-20260920/E-SPECIAL/07-luna-review-centroid.md
+
+- id: R30_A0_OPEN_SOURCE_CODIFFERENT_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/07-luna-review-open-source.md
+  lane: R27-B
+  depends_on: [R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR]
+  statement: >-
+    For an actual polynomial Keller source, the finite normalization embeds
+    openly in the source; locally at a target height-one prime the source is
+    `S[1/a]`, and the polynomial codifferent lies in the source. The
+    differential hull and its completed normal residue sectors therefore have
+    the reviewed source adapter.
+  result: >-
+    Etaleness plus Zariski Main gives the open immersion; semilocal
+    approximation gives `T=S[1/a]`; retained DVR codifferent exponents are
+    zero and the height-one-saturated hull has the stated local equality.
+  boundary: >-
+    Holonomicity is an external dependency for the finite-point support
+    assertions, and the nonzero normal M1 residue is not globally annihilated.
+    Tangential derivatives can kill it, so A0 remains open.
+  files:
+  - research/frontier-parallel-20260920/A0/05-open-source-codifferent-and-global-residue-extension.md
+  - research/frontier-parallel-20260920/A0/07-luna-review-open-source.md
+
+- id: R30_B0_EULER_PRIMITIVE_FIELD_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/09-luna-review-primitive-element.md
+  lane: R30-B0
+  depends_on: [R30_B0_EULER_POTENTIAL_MEMBERSHIP]
+  statement: >-
+    For the canonical Euler potential `S` of a polynomial Keller pair,
+    C(P,Q,S)=C(x,y); moreover C[x,y] intersect C(P,Q)=C[P,Q].
+  result: >-
+    Target derivations and the source Euler projectors preserve C(P,Q,S);
+    the literal x=0 Jacobian row plus the one-variable derivative-coprime
+    lemma recovers x,y rationally. Pullback gcd preservation proves the
+    polynomial intersection statement.
+  boundary: >-
+    The adapter is field-level. It does not show S in C(P,Q), integrality,
+    finite Euler orbit, degree one or polynomial invertibility.
+  files:
+  - research/frontier-parallel-20260920/B0/08-canonical-potential-primitive-element.md
+  - research/frontier-parallel-20260920/B0/09-luna-review-primitive-element.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR

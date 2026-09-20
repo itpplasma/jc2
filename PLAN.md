@@ -21,8 +21,21 @@ work and never promote an author result without fresh Luna review.
 - **Differential-hull residue.** The A0-04 differential saturation
   `H=D_A Cbar` has a reviewed local completion: a missing branch contributes
   an ordinary `F/O` normal sector, and an M1 pole yields a nonzero residue
-  class after multiplying by the pole denominator. This is conditional on the
-  A0-03 source/completion adapter; the global annihilation step remains open.
+  class after multiplying by the pole denominator. A0/05 now supplies the
+  reviewed open-immersion, local `T=S[1/a]`, codifferent and height-one
+  saturation adapter. The global annihilation step remains open; tangential
+  derivatives can kill the normal class in total de Rham cohomology.
+- **Euler-potential consumer.** B0/07 is independently reviewed
+  `PASS-WITH-SCOPE`: membership of its exact Euler potential `S` in
+  `C[P,Q]` is equivalent to polynomial invertibility and gives all four
+  inverse identities. The positive-spectrum adapter turns a polynomial
+  annihilator into target membership under centering. Native support has not
+  supplied the required finite orbit.
+- **Euler primitive adapter.** B0/08 is independently reviewed
+  `PASS-WITH-SCOPE`: adjoining the canonical potential `S` recovers the full
+  source field, and `C[x,y] intersect C(P,Q)=C[P,Q]` follows from pullback
+  gcd preservation. This is a field adapter only; it does not put `S` in the
+  target field or lower the extension degree.
 - **Native/RNS filters.** Mixed-sign pruning, recurrence/resonance,
   approximate-root and deep-jet screens, the Hamiltonian image sieve and
   saturated-seed Poisson-content lemma pass at their stated scopes. R17's
@@ -43,6 +56,11 @@ work and never promote an author result without fresh Luna review.
   independent pass at their stated scope. Generic jet-class vanishing,
   exceptional-value extension, and original-source provenance remain open
   bridges; localized controls are not Keller examples.
+- **E finite-symmetry consumer.** E-SPECIAL/06 is independently reviewed
+  `PASS-WITH-SCOPE`: an actual finite-order automorphism of the complete
+  generic affine fibre descends through the finite normalization and forces a
+  polynomial inverse via a fixed affine line. Existence of such a symmetry is
+  not proved for the remaining E survivors.
 
 ## Red parents
 
@@ -69,7 +87,12 @@ The image sieve and angular ideal are necessary filters only. The
 center-preserving Hamiltonian-flow/division route and the angular-critical
 ideal obstruction are refuted; generator-graph compression remains unresolved
 because accumulated cross-brackets are not controlled. The one-seed
-Poisson-content consumer is conditional on a missing source adapter.
+Poisson-content consumer is conditional on a missing source adapter. The
+reviewed Euler-potential consumer supplies a valid endpoint once finite
+`X`-orbit/membership is established, but does not provide that orbit.
+B0/08 adds a reviewed source-field adapter: the same potential is primitive
+for `C(x,y)/C(P,Q)`. Even so, field primitivity does not give polynomial
+membership or finite `X`-orbit.
 
 ### C0 — One-source global gluing
 
@@ -85,7 +108,9 @@ extension step; keep only the safe Zariski–Main/open-embedding facts.
 Complete the generic jet-class vanishing and extension over every exceptional
 value on a proper model of the same source, or replace the route by a stronger
 source-global invariant. Do not infer compactified lifts from affine commuting
-flows or from vanishing cycles alone.
+flows or from vanishing cycles alone. The reviewed finite-symmetry consumer
+closes only the symmetry sector; producing a nonidentity finite generic-fibre
+symmetry remains open.
 
 ## Frontier-idea triage — 20 September 2026
 

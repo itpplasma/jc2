@@ -3877,8 +3877,56 @@ by the actual hull `H=D_A Cbar` inside the original polynomial source. Two
 fresh Luna reviews pass the local calculation with scope: after completion at
 a target divisor, a missing factor contributes `F/O` in the ordinary normal
 sector, ramified fractional sectors are absorbed, and an M1 pole of order
-`k` gives a nonzero residue class represented by `h^(k-1)b`. One review flags
-that the global open-localization adapter still needs its explicit
-quasi-finite/Zariski-Main proof. The result also does not prove that the class
-is globally annihilated or incompatible with a Keller source. It is therefore
-a reviewed conditional structural lemma, not an A0 closure.
+`k` gives a nonzero residue class represented by `h^(k-1)b`. The subsequent
+A0/05 packet and its review supply the quasi-finite/Zariski-Main and local
+open-localization adapter. The result still does not prove that the class is
+globally annihilated or incompatible with a Keller source. It is therefore a
+reviewed conditional structural lemma, not an A0 closure.
+
+### A0 open-source/codifferent adapter (independent review, 20 September 2026)
+
+`research/frontier-parallel-20260920/A0/05-open-source-codifferent-and-global-residue-extension.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/A0/07-luna-review-open-source.md`.
+Etaleness plus Zariski Main gives the actual open immersion into the finite
+normalization; after localizing at a target height-one prime, semilocal
+approximation gives `T=S[1/a]` and completion separates retained integral DVRs
+from missing fraction fields. Under Keller, the polynomial codifferent lies in
+the original source and the height-one-saturated differential hull has the
+reviewed local residue sectors. The normal M1 class is not globally
+annihilated: tangential derivatives can kill it, and finite-point support uses
+an external holonomicity input. A0 remains open.
+
+## Reviewed B0 Euler-potential consumer (20 September 2026)
+
+`research/frontier-parallel-20260920/B0/07-potential-membership-and-spectral-source-adapter.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/B0/08-luna-review.md`. For a Keller pair,
+membership of the exact Euler potential `S` in `C[P,Q]` is equivalent to
+polynomial automorphy: gcd/content preservation produces a closed target
+one-form and an explicit companion, with all four inverse identities. Under
+the stated centering, a polynomial annihilator for the Euler derivation gives
+target membership by positive formal spectrum. The unresolved bridge is native
+RNS support to a finite orbit (or equivalent membership); no B0 closure follows.
+
+`research/frontier-parallel-20260920/B0/08-canonical-potential-primitive-element.md`
+is independently reviewed `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/B0/09-luna-review-primitive-element.md`.
+It proves the canonical potential is primitive for the full source field and
+proves `C[x,y] intersect C(P,Q)=C[P,Q]`. This retains every reconstruction
+denominator and does not imply `S in C(P,Q)`, polynomial membership, or degree
+one.
+
+## Reviewed E finite-symmetry consumer (20 September 2026)
+
+`research/frontier-parallel-20260920/E-SPECIAL/06-integral-centroid-symmetry-descent.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/E-SPECIAL/07-luna-review-centroid.md`.
+Under irreducible closed `P`-fibres, a complete nonproper locus finite over
+`P`, and an actual finite-order automorphism of the complete generic affine
+fibre, source units force an affine `Q` action; the centroid of the complete
+omitted-value set makes it polynomial, and normalization/purity descends it to
+the original plane. A nontrivial descended symmetry gives a fixed affine line
+and hence a polynomial inverse. The unresolved bridge is existence of such a
+symmetry for every E survivor; projective or extension-defined symmetries do
+not count.
