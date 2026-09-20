@@ -1,5 +1,4 @@
 # JC2 research instructions
-
 ## Mission and authority
 Complete unrestricted JC2 over C: for every polynomial Keller pair construct
 A,B with A(P,Q)=x, B(P,Q)=y, P(A,B)=U, Q(A,B)=V; alternatively produce an
@@ -7,7 +6,6 @@ explicit characteristic-zero polynomial Keller nonautomorphism and a rigorous
 noninvertibility certificate. `docs/target.md` is the immutable specification.
 A conditional reduction, calibration cell or collection of reviewed notes is
 not completion. Never claim a theorem merely to satisfy Goal Mode.
-
 `PLAN.md` is the sole live strategy and task queue. `docs/proof-graph.yaml`
 records mathematical dependencies/evidence, not instructions to assume them.
 If the two disagree, preserve the weaker claim and resolve the discrepancy.
@@ -86,7 +84,6 @@ Follow a failed route to its exact failure criterion before reopening it; a new
 attempt needs a theorem, source adapter and named consumer. Use object-based
 literature searches, distinguish abstract-only leads from checked statements,
 and verify fields and hypotheses of nearby or higher-dimensional examples.
-
 ## CAS and reproducibility
 State the question before computing; inspect legal slices and dimension first.
 A legal witness refutes emptiness; an empty slice does not prove it globally.
@@ -100,7 +97,6 @@ Never fabricate a run, digest, frozen status or review. Inspect the current
 gate and live-set coverage; do not infer certification from an old PASS label.
 A mathematical proof need not be replaced by a CAS run. Code checks identities;
 it does not establish an unproved geometric or source-to-chart implication.
-
 ## Main, updates and completion
 Coordinator integrates on main; parallel agents use isolated worktrees/branches.
 Fetch before assignments and integration; preserve dirty work and concurrent
