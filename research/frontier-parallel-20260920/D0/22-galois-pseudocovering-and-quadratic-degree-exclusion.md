@@ -4,8 +4,11 @@
 review required before graph promotion.** No unrestricted JC2 conclusion is
 claimed.
 
-Live pre-write `main`: `352103381713b0b4c948b3da3f8592cb0da292ea`.
-This packet writes only the D0 lane.
+Original pre-write main: `352103381713b0b4c948b3da3f8592cb0da292ea`.
+Audit correction: section 6's symmetry-breaking assertion was false and is
+replaced below. The proofs of GP and Q2 do not use that assertion. The
+Miyanishi section-2.5 primary statement was checked again during the ed7c4
+audit. No new independent review or full gate execution is asserted.
 
 ## 1. Exact source and reviewed input
 
@@ -31,141 +34,124 @@ The present theorem strengthens only the degree statement.
 ## 2. Primary theorem actually used
 
 M. Miyanishi, *Lectures on Geometry and Topology of Polynomials -- Surrounding
-the Jacobian Conjecture*, arXiv:1504.07179v1, section 2.5, lines corresponding
-to Lemma 2.5.1 and the paragraph immediately after it.
+the Jacobian Conjecture*, arXiv:1504.07179v1, section 2.5, Lemma 2.5.1 and
+the paragraph immediately after it:
+https://arxiv.org/html/1504.07179v1 .
 
-The primary HTML text states:
+An affine pseudo-covering is an etale, almost-surjective morphism with affine
+source. For a Galois affine pseudo-covering Y->X of smooth affine varieties,
+the normalization of X in C(Y) is finite etale over X.
 
-- an affine pseudo-covering is called Galois when k(Y)/k(X) is Galois;
-- if f:Y->X is a Galois affine pseudo-covering with group G and
-  \tilde Y is the normalization of X in k(Y), then Y is open in \tilde Y,
-  G acts freely on \tilde Y, and purity of branch loci implies
-
-      \tilde Y -> X
-
-  is finite etale and \tilde Y is smooth.
-
-This is CLASSICAL-IMPORTED mathematics. The application below is the new
-source adapter.
+The codimension-one reason is worth keeping explicit: almost-surjectivity
+supplies a retained unramified prime over every target divisor; Galois
+transitivity makes all primes above that divisor unramified. Purity then
+removes codimension-two branching. This is classical imported mathematics,
+not a new source-forcing theorem for JC2.
 
 ## 3. Universal Galois exclusion for the terminal D0 map
 
-THEOREM GP. Let F,G in R_n satisfy {F,G}=kappa in C*. Put
+**Theorem GP.** Let F,G in R_n satisfy {F,G}=kappa in C*. Put
 
     K=Frac(R_n), E=C(F,G), m=[K:E].
 
 Then K/E is NOT Galois.
 
-Proof. By the reviewed D0/21 interface, H:X_n->A2 is an affine
-pseudo-covering and its induced function-field extension is K/E.
+Proof. By D0/21, H:X_n->A2 is an affine pseudo-covering. If K/E were Galois,
+the normalization Ybar of A2 in K would be a connected finite etale cover
+of degree m by the primary theorem above. Connectedness follows because K
+is a field. Over C, A2 has no nontrivial connected finite etale covers,
+so m=1. D0/21 excludes m=1 using the cyclic decoder and its explicit plane
+collision. Contradiction. QED.
 
-Assume K/E is Galois. Let Ybar be the normalization of A2 in K. By the
-Miyanishi theorem quoted above,
-
-    Ybar -> A2
-
-is a connected finite etale morphism of degree m. Connectedness follows
-because K is a field.
-
-But over C the affine plane has trivial finite etale fundamental group. Hence
-a connected finite etale cover of A2 has degree one. Thus m=1.
-
-D0/21 already excludes m=1 by the cyclic decoder/collision argument. This is a
-contradiction. Therefore K/E is non-Galois. QED.
-
-The theorem does not use the finite-normalizer of the decoded plane map and
-does not infer anything from a formal deck symmetry. It applies directly to
-the terminal pseudo-covering H.
+The theorem concerns the actual target-map extension K/E, not a formal deck
+symmetry on a chart.
 
 ## 4. Quadratic generic degree is impossible
 
-COROLLARY Q2. Every bracket-one pair in R_n satisfies
+**Corollary Q2.** Every bracket-one pair in R_n satisfies m>=3.
 
-    m>=3.                                               (1)
+Indeed D0/21 gives m>=2, and a separable quadratic extension is Galois.
+Thus m=2 contradicts GP. The decoded plane map consequently has degree
 
-Indeed D0/21 gives m>=2. Every separable quadratic extension in characteristic
-zero is Galois, so m=2 contradicts Theorem GP.
+    [C(x,y):C(P,Q)] = n*m >= 3n.
 
-Consequently the decoded polynomial plane Keller map has geometric degree
-
-    [C(x,y):C(P,Q)] = n*m >= 3n.                       (2)
-
-In particular, for n=2 the degree of any decoded counterexample from this
-producer is at least six.
-
-This is an actual exclusion, not a heuristic lower bound from support or
-polynomial degree.
+For n=2 its degree is at least six. This is a restriction within this
+constructor, not an exclusion or realization of every plane map of degree
+six. Polynomial degree, this field degree, and local ramification indices
+must not be identified.
 
 ## 5. Exact degree-three group structure
 
-Suppose m=3. Since K/E is separable and non-Galois, its normal closure has
-Galois group S_3.
+For m=3, the normal closure of the separable non-Galois cubic K/E has group
+S_3. It has a quadratic resolvent subfield. There must be nontrivial
+finite-divisor inertia in the normal closure: otherwise purity would give
+a nontrivial finite etale cover of A2. The inertia is supported outside the
+etale source; it is not ramification of H on X_n.
 
-Thus every minimal surviving degree-three pseudo-covering has:
+No claim promotes the quadratic resolvent to a regular pseudo-covering
+source. D0/23 supplies the more precise retained/missing cubic pattern.
 
-- a unique quadratic resolvent subfield in its normal closure;
-- three conjugate degree-three sheets over the generic target;
-- nontrivial transposition inertia somewhere in the finite normalization of
-  the target, because an everywhere-unramified normal closure over A2 would be
-  a nontrivial finite etale cover.
+## 6. Correct relation to the cyclic decoder
 
-This last statement concerns the NORMAL CLOSURE compact/finite-normalizer
-boundary, not ramification of H on X_n: H itself is etale. Any inertia is
-supported entirely in the omitted boundary of the normalization.
+The field tower is
 
-No claim is made that the quadratic resolvent embeds as a regular
-pseudo-covering source. Treating it that way would be an invalid source
-adapter.
+    E=C(F,G) subset K=Frac(R_n) subset L=C(x,y),
+    Gal(L/K)=C_n.
 
-## 6. Relation to the cyclic decoder
+EVERY element of Gal(L/K) fixes K pointwise, and therefore fixes E pointwise.
+There is no target-field symmetry-breaking requirement. In particular for
+n=2 the decoder involution restricts to the IDENTITY on E.
 
-The plane decoder supplies a cyclic Galois extension
+What does NOT follow is that L/E is Galois. Galoisness of the upper step in
+a tower does not imply normality of the composite. If L/E were Galois, the
+Galois case of the plane Jacobian theorem would contradict the explicit
+decoder collision. Thus a survivor needs a NONNORMAL full extension L/E,
+not failure of its existing automorphisms to fix the target.
 
-    L=C(x,y) / K
+A field-theoretic control is
 
-of degree n. Theorem GP concerns K/E.
+    L=C(z), K=C(t), t=z^2, E=C(w), w=t^3+t.
 
-These extensions must not be conflated. In particular, the cyclic decoder
-group need not preserve E=C(F,G), so L/E need not be Galois. If it did preserve
-E and made L/E Galois, the usual Galois Jacobian theorem would immediately
-contradict the explicit decoded collision.
+The involution z->-z fixes E. Nevertheless [L:E]=6 and L/E is not Galois:
+an E-automorphism must fix the unique pole of w, so z->az+b; comparison of
+z^5, z^6 and z^2 in (az+b)^6+(az+b)^2=z^6+z^2 gives b=0 and a=+/-1.
+There are only two automorphisms, not six. This is a field control, not a
+polynomial Keller counterexample.
 
-Hence a surviving D0 pair necessarily breaks the decoder cyclic symmetry at
-the target-field level in addition to having non-Galois K/E.
+For n=2,m=3 there is also a useful necessary square-class test. Let d be the
+discriminant of any separable cubic primitive polynomial for K/E, taken as
+a class in E*/E*^2. Since L=K(sqrt(u)), a survivor must satisfy
 
-For n=2 this says the involution of L/K cannot descend to an automorphism of
-the target field E through the decoded pair.
+    [d] != [u] in K*/K*^2.
 
-## 7. New exact terminal degree-three target
+Otherwise L=K(sqrt(d)) would be the S_3 normal closure of the cubic K/E,
+and hence Galois over E, giving the preceding contradiction. The class of
+d is nontrivial in K because [K:E] is odd. Replacing the cubic generator
+changes d by a square and does not change this test. This is a constructor
+filter; it neither supplies F,G nor proves any universal JC2 statement.
+The new test requires fresh independent review before reliance.
 
-After D0/22 the first unresolved generic degree is m=3.
+## 7. Exact terminal degree-three target
 
-To close it, one needs a source-faithful obstruction to an S_3 normal closure
-whose degree-three open sheet is exactly X_n and whose ramification lies only
-on the omitted boundary of the finite normalization over A2.
+The first unresolved degree of H is m=3. The source-faithful task is to
+construct or exclude a non-Galois cubic H:X_n->A2, retaining the cyclic
+upper extension L/K, pi_1(X_n)=Z/nZ, Pic(X_n)=Z/nZ, constant units,
+etaleness/almost-surjectivity, and the full missing boundary.
 
-Useful possible consumers must retain:
-
-1. the cyclic decoder extension L/K;
-2. pi_1(X_n)=Z/nZ and Pic(X_n)=Z/nZ;
-3. constant units of R_n;
-4. the fact H is etale/almost-surjective but nonproper;
-5. S_3 inertia only on omitted divisors, never inside X_n.
-
-A naked statement that "S_3 has a quadratic subfield" is insufficient.
+An anonymous S_3 group or the mere existence of a quadratic resolvent is
+insufficient. A no-go for this constructor does not cover all plane Keller
+pairs without an additional all-source theorem.
 
 ## 8. Fresh-Luna obligations
 
-1. Verify the exact Miyanishi section-2.5 statement from primary text.
-2. Reconstruct why the normalization in a Galois affine pseudo-covering is
-   finite etale, including the purity input.
-3. Verify trivial connected finite etale covers of A2 over C.
-4. Check the m=2 corollary and the degree multiplication by the decoder.
-5. For m=3, keep the normal closure, degree-three field and quadratic resolvent
-   distinct; do not promote the resolvent to a regular source.
-6. Check the statement about inertia being boundary-supported rather than
-   source ramification.
+Check the Miyanishi hypotheses, retained-prime/purity argument, m=2
+corollary and degree multiplication. Keep E, K, L, the cubic normal closure
+and the full normal closure distinct. Verify the corrected fixed-subfield
+statement and square-class filter; do not use the removed symmetry-breaking
+sentence. Separate generic divisorial inertia from singular/intersection
+points and source ramification.
 
-Executed: live GitHub synchronization, primary-text verification, and exact
-field-theoretic reasoning. Not executed: CAS, Lean, repository gate, or
-independent review.
+Executed in the original packet: live GitHub synchronization and primary
+text reading. Audit addition: direct field-theoretic reconstruction above.
+Not asserted: CAS verification of all-degree theorems, Lean, full repository
+gate, or fresh independent review of this correction.
