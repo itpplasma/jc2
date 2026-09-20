@@ -161,10 +161,11 @@ The reviewed suffix is:
 The new generic-translation/ramification/toric packets are independently
 reviewed as necessary conditions. In one simultaneous clean-centre frame they
 give `d_alpha >= m'_alpha*r*(s-1)`, `D >= (s-1)*(mu-1)`, and the corresponding
-genus/toric capacity inequalities. This floor does not refute `D<=mu-2`; it
-makes that upper bound a possible contradiction if a literal same-source
-theorem proves it. The live B0 target is therefore either that upper bound or
-the cross-factor adjunction sign forcing `R_fin=0`.
+genus/toric capacity inequalities. The aggregate target `D<=mu-2` is refuted
+in that frame and is retired. The only live B0 target is the source-global
+adjunction/defect exclusion forcing `R_fin=0`; at clean transverse points its
+local defect is `e/g-1`, so the missing theorem must use all factors or the
+complete source boundary tree, not another local estimate.
 
 The live red implication is **complete literal RNS equations => O=0**.
 Do not use the refuted southwest-corner closure or the localized Euler-pencil

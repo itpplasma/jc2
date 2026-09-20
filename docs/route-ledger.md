@@ -4917,6 +4917,11 @@ arbitrary polynomial fibres. The curve has affine critical points and only a
 rational Jacobian mate, so it is not a Keller fibre or a JC2 counterexample;
 the actual Keller multi-place classification remains open.
 
+Fresh Luna review `B0/51-luna-review-period-multiplace-classification.md`
+corrects the sign in the Q-fibre primitive identity and keeps the universal
+multi-place classification OPEN/PARKED. It does not authorize new degree
+searches while the B0 adjunction-sign and C marked-gluing lanes are active.
+
 ## Strategy retarget after unblock round
 
 Current priority order after the executed round and Luna period review:
@@ -4925,14 +4930,10 @@ Current priority order after the executed round and Luna period review:
    First prove a local ramification-to-`A_F cap C_beta` intersection comparison,
    then subtract the common infinity contact from projective intersection.
    Keep the all-`f_i=1` branch separate. Raw Bezout is not a closer.
-2. **Fibre periods — HIGH UPSIDE, MULTI-PLACE ONLY.** The Luna review passes
-   `[x dy]=0`, the residue/period split and the squarefree superelliptic
-   calculation. It rejects the packet's claimed universal genus-one/two
-   one-place conclusion as unproved. A modern literature check also says the
-   one-place coordinate-fibre case is already classically sufficient for
-   invertibility; verify the primary Abhyankar-Moh/Moh chain before formal
-   import. The live problem is positive-genus **multi-place** fibres, first
-   two places, using `J(g,G)=y G_y mod G`.
+2. **Fibre periods — PARKED.** The reviewed necessary identities and exact
+   countercontrol remain available, but the Keller-specific multi-place
+   classification is still open and has lower priority than B0 sign and C
+   marked gluing.
 3. **Nonabelian monodromy — UNIVERSAL, REVIEW-GATED.** Review the abelian
    complement theorem and the generation bound. Then attack an actual
    two-component common-slope complement using Zariski-van Kampen/plumbing and

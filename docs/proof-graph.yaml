@@ -9614,6 +9614,7 @@ nodes:
   lane: B0
   depends_on:
   - B0_20260920_GENERIC_CONTACT_DEGREE_FLOOR
+  - UNBLOCK_20260920_MONODROMY_GENERATION_BOUND
   statement: >-
     Generic contact plus the reviewed monodromy-generation bound force
     R_fin>=(s-1)(mu-1). Riemann--Hurwitz then yields
@@ -9677,6 +9678,7 @@ nodes:
   - research/frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md
   - research/frontier-parallel-20260920/B0/49-arbitrary-jet-adjunction-sign-control.md
   - research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md
+  - research/frontier-parallel-20260920/B0/52-luna-review-adjunction-sign-strata.md
 
 - id: B0_20260920_ADJUNCTION_SIGN_ARBITRARY_JET_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -9771,7 +9773,7 @@ nodes:
 
 - id: B0_20260920_PERIOD_MULTIPLACE_CLASSIFICATION
   status: OPEN
-  review: pending
+  review: research/frontier-parallel-20260920/B0/51-luna-review-period-multiplace-classification.md
   lane: B0
   depends_on: [B0_20260920_FIBRE_PERIOD_OBSTRUCTION_SCOPE]
   statement: Use the reviewed condition [x dy]=0 to exclude an infinite class of smooth positive-genus fibre components with at least two places at infinity, beyond the R17 residue constraints.
@@ -9780,6 +9782,7 @@ nodes:
   files:
   - research/unblock-round-20260920/packets/P-INV-B-fibres-5.md
   - research/unblock-round-20260920/verifier-reports/INV-B-5-luna-review.md
+  - research/frontier-parallel-20260920/B0/51-luna-review-period-multiplace-classification.md
 
 - id: B0_20260920_PERIOD_MULTIPLACE_EXACT_COUNTERCONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -9870,7 +9873,7 @@ nodes:
 
 - id: UNBLOCK_20260920_COVER_RANK_DEFICIT
   status: EXACT-COMPUTATION-SCOPED
-  review: research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
+  review: research/unblock-round-20260920/torsion/13-luna-review-cover-rank-replay.md
   lane: UNBLOCK-TOPO
   statement: >-
     Exact computation: for the nodal nonproper components of Chau type (r,s) in
@@ -9886,10 +9889,10 @@ nodes:
     abelian-complement theorem.
   boundary: >-
     The theoretical implication "positive boundary-rank deficit excludes a
-    plane source complement" is independently reviewed. The 11104-cover table
-    itself was not replayed in that review: exhaustive cells retain only their
-    stated finite scope and sampled cells are evidence only. The r=3 affine
-    complement group and retained/special-point bookkeeping remain separate
+    plane source complement" is independently reviewed. Fresh Luna replay
+    verifies every feasible exhaustive finite cell and the recorded controls;
+    larger cells remain sampled. The plumbing/Tietze presentation, r=3 affine
+    complement group, and retained/special-point bookkeeping remain separate
     applicability obligations.
   files:
   - research/unblock-round-20260920/torsion/01-resolution-and-plumbing-presentation.md
@@ -9897,6 +9900,8 @@ nodes:
   - research/unblock-round-20260920/torsion/02-cover-homology-table.md
   - research/unblock-round-20260920/torsion/02_cover_homology.py
   - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
+  - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
+  - research/unblock-round-20260920/torsion/13-luna-review-cover-rank-replay.md
 - id: UNBLOCK_20260920_RETAINED_FILLED_BOUNDARY_SPHERE
   status: CONDITIONAL
   review: research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
