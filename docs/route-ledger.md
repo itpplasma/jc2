@@ -4050,3 +4050,83 @@ adapter and inverse consumer pass for genuine polynomial Keller pairs. The
 remaining bridge is unchanged: the proper-power RNS residual has not been
 shown to force the spectral annihilator or target membership of the canonical
 potential.
+
+
+## External-model Source-to-SV candidates and controls (20 September 2026)
+
+A hostile triage of clean-room Gemini, DeepSeek and Grok outputs is preserved in
+\`research/frontier-parallel-20260920/external-candidates/01-source-to-sv-and-local-controls.md\`.
+Status is **CANDIDATE / UNREVIEWED**; no proof-graph promotion is implied.
+
+The strongest positive candidate is conditional on one common affine-linear
+source form being regular at every missing divisor. Normality then puts that
+form in the finite normalization; after a source affine change \(y\) is regular
+on every missing divisor, and the two-form identity gives the scoped local
+candidate
+\[
+y|_E=c_E\in\mathbf C.
+\]
+In the resulting valuation setup
+\[
+x=s^{-a}(X_0+\cdots),\qquad y-c_E=s^k(Y_0+\cdots),
+\]
+the primitive zero-weight residue
+\[
+\tau_0=X_0^{k/g}Y_0^{a/g}
+\]
+is conjecturally forced constant by the full polynomial identity \(J(P,Q)=1\);
+this implication has not received independent review.
+
+Two exact controls are retained. First,
+\[
+x=w/s,\qquad y=s/w+s^2
+\]
+has \(a=k=1\), constant \(\tau_0\), and
+\[
+dx\wedge dy=-2\,ds\wedge dw,
+\]
+so the proposed inequality \(k\ge a+1\) is false. Second, the exact local
+formal chart
+\[
+x=w/s,\quad y=s/w+s^2,\quad
+P=w^3-\frac{2s}{1+2w},\quad Q=w+w^2
+\]
+satisfies
+\[
+dP\wedge dQ=dx\wedge dy
+\]
+but its boundary motion
+\[
+p_E=w^3,\qquad q_E=w+w^2
+\]
+is not SV over \(\mathbf C(w^3)\). This proves only that local exact volume plus
+one regular coordinate does not force SV; here \(P,Q\) are not whole-plane
+polynomials in \(x,y\).
+
+The constant-\(\tau_0\) associated graded need not be singly generated. For
+\[
+a=2,\ k=3,\quad
+x=s^{-2}w^2,\quad
+y-c=s^3w^{-3}(1+s/2),
+\]
+the proposed generator has boundary class \(w^2\), while another valuation-zero
+source polynomial has boundary class \(w\). The next candidate object is the
+full restriction algebra
+\[
+\mathcal R_E=
+\operatorname{im}\bigl(
+\{F\in\mathbf C[x,y]:v_E(F)\ge0\}\to\mathbf C(E)
+\bigr),
+\]
+including its graded semigroup, normalization, conductor and higher normal-jet
+leakage.
+
+The triage also hard-retires several recurring external suggestions: the wrong
+conductor quotient \(Cbar/B\); affine \(H^1\) obstruction on
+\(\operatorname{Spec}B/H^N\); traces of target coordinates as M1 witnesses;
+normal residue identified with tangential velocity; the universal discrepancy
+bound \(a_E\le2k_E\); one-generator constant-\(\tau_0\) restriction algebra;
+and the elliptic local trace falsifier whose claimed field trace was undefined
+and whose quadratic motion actually satisfied SV. Normal A0 residue classes
+must be coupled to a genuine tangential connection before they can be used for
+Source-to-SV.
