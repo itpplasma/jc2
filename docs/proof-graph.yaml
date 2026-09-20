@@ -5377,6 +5377,38 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/05-global-retained-meridian-filling.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y3-source-record-gap/check_source_record_gap.py
 
+- id: R30_Y3_COORDINATE_HFILL_CONTROL
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill-review/166-y3-coordinate-hfill-review.md
+  lane: R27-C
+  depends_on: [R30_GF3_SOURCE_RECORD_GAP_UNDERDETERMINATION, R30_Y1_COMMON_SOURCE_RECORD_INTERFACE]
+  statement: "Compute the retained-relation filling quotient on a source-faithful coordinate-Kummer record in the source subgroup basis, including all relation subsets and finite quotient controls."
+  result: "For Gamma=Z^2 with H=<a^3,b>, the exact H-basis relation vectors E_P=(1,0), E_Q=(0,1), and formal infinity=(-1,-1) give the seven stated Smith quotients: the empty set gives Z^2, a singleton gives Z, and every listed pair gives the trivial quotient. The mod-three alpha/beta killer controls pass. Independent Luna review 166 passes with scope."
+  boundary: "This is a supplied non-Keller coordinate-Kummer record. Infinity is a formal/projective source relation, not an affine retained prime. The actual hypothetical Keller normalization must still supply Gamma, H, paths, and retained/missing labels; no universal H_fill=1 or filling contradiction follows."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill/166-y3-coordinate-hfill.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill/check_y3_coordinate_hfill.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill/y3-coordinate-hfill-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill-review/166-y3-coordinate-hfill-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/05-global-retained-meridian-filling.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill/check_y3_coordinate_hfill.py
+
+- id: R30_Y4_SOURCE_FAITHFUL_BRANCH_CYCLE_CONTROL
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz-review/166-y4-source-hurwitz-review.md
+  lane: R27-F
+  depends_on: [R30_Y4_ACTUAL_SOURCE_HURWITZ_ADAPTER_CONTROL, R30_Y1_COMMON_SOURCE_RECORD_INTERFACE]
+  statement: "Reconstruct the degree-three branch-cycle tuple of the literal Y1 projection from its actual branch values, fixed projective sheets, and radial-star continuation, rather than inserting an abstract admissible tuple."
+  result: "The source-faithful non-Keller projection has derivative numerator y^4-2y^3+4y-2, branch polynomial 108x^4-36x^2-12x-1 with discriminant -80621568, and branch tuple ((0 infinity),(1 infinity),(0 1),(1 infinity)) in counterclockwise order. The exact root matrix has rank two with kernel basis (-1,1,1,0),(0,-1,0,1); the product, transitivity, H1(1), and transported-root controls pass. Independent Luna review 166 passes with scope."
+  boundary: "The checker hard-codes the tuple, while the packet supplies its source-level real/conjugate/product derivation; radial identity means open-tail sheet identification, not closed monodromy. The pair is deliberately non-Keller and no transported tangency rows, plane complement presentation, retained/missing labels, source-uniform independence, H_fill, or JC2 contradiction is established."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz/166-y4-source-hurwitz.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz/check_y4_source_hurwitz.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz/y4-source-hurwitz-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz-review/166-y4-source-hurwitz-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz/check_y4_source_hurwitz.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

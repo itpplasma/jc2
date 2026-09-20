@@ -2477,6 +2477,21 @@ R30_Y4_ACTUAL_SOURCE_HURWITZ_ADAPTER_CONTROL:
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md: c6fb6cd4c8062e3664cd89318ee24913b8bae5985015b329229b6ff9060f7631
   provenance: gate-run
   result: PASS
+R30_Y4_SOURCE_FAITHFUL_BRANCH_CYCLE_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz/check_y4_source_hurwitz.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_SOURCE_HURWITZ_BRANCH_CYCLE_CONTROL
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz/166-y4-source-hurwitz.md: 00715a98b2e8921e79b781492e9af2caf01f91722ec142c6d84b045e767b01ee
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz/check_y4_source_hurwitz.py: b6e79ab6cee048d9a0a3f12bcdd5396088bd78ecf8d6f752ae21268ea8d6d779
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz/y4-source-hurwitz-receipt.json: 675d34e3c1d5d67d6be11b9322e97e2be49ce26927df5c607e8b91877805bf60
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz-review/166-y4-source-hurwitz-review.md: 275f38d1a614ddcb991739ffe0873c9bb3f6a7e866b57d954eea0bb20efe82f3
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md: c6fb6cd4c8062e3664cd89318ee24913b8bae5985015b329229b6ff9060f7631
+  provenance: gate-run
+  result: PASS
 R30_Y4_LITERAL_FINITE_ETALE_S3_CONTROL:
   cap_seconds: 300
   command:
@@ -2605,6 +2620,21 @@ R30_GF3_SOURCE_RECORD_GAP_UNDERDETERMINATION:
   provenance: gate-run
   result: PASS
   seconds: 0.1
+R30_Y3_COORDINATE_HFILL_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill/check_y3_coordinate_hfill.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_SOURCE_HFILL_COORDINATE_KUMMER_CONTROL
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill/166-y3-coordinate-hfill.md: 870f440b8a1a7650ade4991cdb5ab0be48d40a62847eb420b0d28aa3efa9b246
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill/check_y3_coordinate_hfill.py: f3a23376ae37746ac74b67a735ffa95536b0a33e03c1714c374fc638f660bec5
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill/y3-coordinate-hfill-receipt.json: eb6005c186d5c394298fba9ef6fe753eff108bdf6da0beec6a36883f725af1ba
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y3-coordinate-hfill-review/166-y3-coordinate-hfill-review.md: 6e43a4c3211be8a8162b979c11755602c6320d9eb24706c72046852398c40db8
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/05-global-retained-meridian-filling.md: 925a6be3614e0dea4af9ec011164f718026237b833d202fbb47b9ac71e8559de
+  provenance: gate-run
+  result: PASS
 R30_FIBER_LABELED_NONMORSE_BINOMIAL_CONVERSION_CONTROL:
   cap_seconds: 300
   command:

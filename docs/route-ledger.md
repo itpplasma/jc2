@@ -2491,3 +2491,40 @@ The first unsupported bridge is unchanged and is now explicit:
 The candidate does not exclude a Keller pair, establish arbitrary source
 coverage, or close the positive-essential endpoint. The non-Keller
 `(P*,Q*)=(xK^2,H)` control remains a control only.
+
+## Y3 coordinate H_fill and Y4 source-Hurwitz reviews 166
+
+Two coordinator-owned source controls now have fresh Luna Max
+independent reviews, each promoted only at its bounded scope.
+
+The Y3 coordinate-Kummer packet computes the filling quotient in the actual
+source subgroup basis for the finite cover ((x,y)mapsto(x^3,y)). With
+(Gamma=mathbb Z^2), (H=langle a^3,bangle), and source basis
+((alpha,eta)=(a^3,b)), the relation vectors are
+(E_P=(1,0)), (E_Q=(0,1)), and the formal/projective infinity vector
+((-1,-1)). Its seven Smith-quotient cases and the two mod-three
+alpha/beta quotient killers replay exactly. Review 166 is **PASS WITH
+SCOPE**.
+
+This is a non-Keller coordinate control. The word called infinity is not an
+additional affine retained prime, and the calculation does not provide the
+actual (Gamma,H), based paths, or retained/missing labels of a
+hypothetical Keller normalization. The first unsupported bridge remains the
+source-faithful adapter from that actual normalization to a certified
+(H_{m fill}) record.
+
+The Y4 packet reconstructs the degree-three branch cycles of the literal Y1
+projection (f(y)=y(1-y)/(y^3-2)) from its four simple branch values and
+fixed projective sheets (0,1,infty). The tuple
+(((0,infty),(1,infty),(0,1),(1,infty))), its ordered product,
+transitivity, rank-two root kernel, (H_1(1)) block and transported-root
+convention replay exactly. Review 166 is **PASS WITH SCOPE**.
+
+The checker records the source-derived tuple, while the packet's
+real/conjugate/unramified-infinity argument supplies its identification;
+radial identity means open-tail sheet identification rather than closed-loop
+monodromy. The pair is deliberately non-Keller, and the packet supplies no
+plane-complement presentation, transported tangency rows,
+retained/missing labels, or source-uniform transport independence. Thus the
+first unsupported bridge is still from source-fiber branch cycles to based
+retained-prime words and a global (H_{m fill}).

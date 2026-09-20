@@ -44,12 +44,11 @@ Author notes never promote themselves.
 | Branchwise nonresonant Euler-band pivot; review 165 | INDEPENDENT-PASS WITH SCOPE: under an existing normalized branch lift, the first variation has coefficient (M-k)R(alpha), with the sole Euler resonance k=M and a separately recorded root-jet resonance when R(alpha)=0. It is not a global contact-capacity theorem. |
 | Y5 positive-essential/SC4 transfer packet; review 165 | INDEPENDENT-PASS WITH SCOPE: the source-labelled transfer, odd nonmonic valuation/period family, and positive-essential degree-12 control replay at their stated compactification and non-Keller scopes. The first unsupported bridge remains source-labelled compactification/nonbounding data for an arbitrary Keller source. |
 | Y3 source-record gap; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: fixed local data admit free/commuting global completions with different stabilizers and based words. Synthetic underdetermination only; source-faithful van Kampen/path adapter OPEN. |
+| Y3 coordinate H_fill; review 166 | INDEPENDENT-PASS WITH SCOPE: exact Smith quotients and mod-3 killers for supplied non-Keller H=<a^3,b> record; formal infinity only, actual Keller adapter remains OPEN. |
 | Y4 literal-source Hurwitz control; review 162 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: literal Y1 has four distinct values but rank-two kernel witnesses. Source paths and independence remain OPEN. |
+| Y4 source-faithful branch cycles; review 166 | INDEPENDENT-PASS WITH SCOPE: exact source-derived degree-three tuple and rank-two root kernel for non-Keller Y1 projection; retained-word/global transport adapter remains OPEN. |
 | Y4 literal finite-etale S3 control; review 165 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: the deliberately non-Keller literal Y1 source has a rank-three finite-etale algebra off P h=0 and an exact S3 quotient; its branch divisor is not contained in the nonproper line, so no Keller common-record conclusion follows. |
 | Y5 source realization; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: finite normalization supplies source-labelled tube-boundary lifts; a non-Keller control shows this does not force properness or a nonbounding class. SC4 transfer OPEN. |
-
-Essential-jets denotes `research/r30-general-polar-rules/frontier-essential-jets-20260920/`.
-Its README separates the two different note04 files and concurrent provenance.
 
 ## Red parents
 
