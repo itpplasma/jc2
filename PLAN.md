@@ -400,7 +400,7 @@ C/68 proposes a direct marked complement isomorphism for Zariski-generic
 fixed-direction coefficient slices. C/73 passes the group/topology comparison
 conditional on the stated generic fibration, divisor nonverticality and
 van Kampen inputs; their concrete all-degree seed verification is being
-written explicitly. The cited
+written explicitly in C/76 and under fresh review. The cited
 general-plane theorem does not itself apply to these slices. Extension
 to every simple-flex/simple-bitangent member still needs a verified family
 isotopy including infinity. Surjectivity onto B_n alone is insufficient.
@@ -412,8 +412,10 @@ arithmetic survives, but the source exclusions and dependent torsion/18
 dessin interpretation require actual attachment data. A slope-independent
 boundary-piece obstruction in C/65 received C/69's independent repair review:
 the relative embedding and arbitrary-gluing quotient pass; genus zero needs
-the explicit normal-circle submanifold now inserted. A fresh repair review
-is running. These claims were not supplied by the earlier C/03 review.
+the explicit normal-circle submanifold now inserted. C/75 independently
+passes that repair at scope. C/74 proposes actual exterior connectedness
+for every reduced affine plane curve; its review is running. These claims
+were not supplied by the earlier C/03 review.
 Fable's newer exact filling-group
 computations still require the missing framing and source attachment data.
 
