@@ -6,5 +6,9 @@ for H in LowIndexSubgroupsFpGroup(G, 12) do mu := Index(G, H); if mu <> 12 then 
   genus := (2 - (Length(Orbits(Group(ind(xp)),[1..D])) + Length(Orbits(Group(ind(yp)),[1..D])) - D + Length(Orbits(Group(ind(pa)),[1..D]))))/2;
   fx := function(gens) return Number([1..12], s -> ForAll(gens, g -> s^g = s)); end;
   chi := 12 - 3*d + fx([pa,pc]) + fx([pa,pb]) + fx([pc, pb^-1*pa*pb]);
-  Print("mu=12 cyc(sigma)=", CycleStructurePerm(pa), " d=", d, " N=", N, " genus=", genus, " chi(X_H)=", chi, " pi(H)=S4:", Size(Image(pi,H)) = 24, " H^ab=", AbelianInvariants(H), " image order=", Size(Image(act)), "\n");
+  xb := ind(xp); yb := ind(yp); exc := [];
+  for o in Orbits(Group(xb), [1..D]) do if Length(o) < 3 then Add(exc, 3/Length(o)); fi; od;
+  for o in Orbits(Group(yb), [1..D]) do if Length(o) < 4 then Add(exc, 4/Length(o)); fi; od;
+  lamp := D2 * pa^-12; for o in Orbits(Group(pa, lamp), [1..12]) do if o[1]^pa = o[1] then continue; fi; cf := Order(RestrictedPerm(D2, o)); cl := Order(RestrictedPerm(lamp, o)); ordr := cf*cl*12/Length(o); if ordr <> 1 then Add(exc, ordr); fi; od;
+  Print("mu=12 exc=", exc, " cyc(sigma)=", CycleStructurePerm(pa), " d=", d, " N=", N, " genus=", genus, " chi(X_H)=", chi, " pi(H)=S4:", Size(Image(pi,H)) = 24, " H^ab=", AbelianInvariants(H), " image order=", Size(Image(act)), "\n");
 od;
