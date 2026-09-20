@@ -6467,6 +6467,33 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/186-generic-fiber-picard-record/186-generic-fiber-picard-record-luna-review.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/186-generic-fiber-picard-record/check_generic_fiber_picard_identity.py
 
+- id: R30_IRREDUCIBLE_FIBER_GENUS_FILTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/187-irreducible-fiber-genus-filter/187-irreducible-fiber-genus-filter-luna-review.md
+  lane: R30-Y1-Y2
+  depends_on: [R30_GENERIC_FIBER_PICARD_BOUNDARY_IDENTITY, R30_TIME_DEGREE_MISSING_SHEET_BUDGET]
+  statement: >-
+    Under the irreducible-fiber and imported Kaliman target-choice hypotheses,
+    the actual Keller generic fiber cannot have genus one; genus zero forces
+    N=0 and then degree one through the same-source Picard identity and
+    finite-normalizer budget.
+  result: >-
+    The nowhere-zero generic differential argument, the unit-group input, the
+    genus-zero consumer, and the finite nonvertical target-direction exclusions
+    pass independent Luna review. Exact automorphism and reducible non-Keller
+    controls replay successfully.
+  boundary: >-
+    Kaliman's irreducible-fiber theorem is imported, not proved here. The
+    genus>=2 irreducible-fiber case remains open; no universal rank bound,
+    properness, or JC2 conclusion follows.
+  files:
+  - docs/irreducible-fiber-genus.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/187-irreducible-fiber-genus-filter/187-irreducible-fiber-genus-filter.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/187-irreducible-fiber-genus-filter/check_irreducible_fiber_genus_filter.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/187-irreducible-fiber-genus-filter/irreducible-fiber-genus-filter-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/187-irreducible-fiber-genus-filter/187-irreducible-fiber-genus-filter-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/187-irreducible-fiber-genus-filter/check_irreducible_fiber_genus_filter.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

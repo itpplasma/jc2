@@ -3617,3 +3617,19 @@ force \(N=0\), or close JC2. The first unsupported implication remains a
 source-uniform rank bound or an equivalent exclusion of the reducible-fiber
 term. See
 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/186-generic-fiber-picard-record/.
+
+## Irreducible-fiber genus filter (20 September 2026)
+
+The independently reviewed generic-fiber differential argument excludes genus
+one after the imported irreducible-fiber target choice: with units
+\(\mathbf C(P)^*\) and \(\Omega^1=B\,dQ\), a nowhere-zero elliptic differential
+would make \(dQ\) extend across a pole of \(Q\). In genus zero the same-source
+Picard identity gives \(0=N+n_\infty-1\), so \(N=0\) and the finite-normalizer
+budget gives degree one.
+
+Kaliman's irreducible-fiber theorem and the finite nonvertical direction
+choice are explicitly imported hypotheses. The remaining genus-\(\ge2\)
+irreducible-fiber case is still open; this filter supplies a reduction, not a
+universal rank bound or JC2 closure. Exact automorphism and reducible
+non-Keller controls are in
+research/r30-general-polar-rules/frontier-survivor-gluing-20260919/187-irreducible-fiber-genus-filter/.

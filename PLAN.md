@@ -67,9 +67,9 @@ planning metadata only. Move it sharply only when a red parent is removed.
    The R28 all-order native variational gauge now has an independent scoped
    pass; it rectifies finite jets after a mate is assumed but does not imply
    complete flow, polynomial inversion or a new source obstruction.
-   The same-source generic-fiber identity adds `rank Pic^0(C(r))=N+n_inf-nu_P-1>=0`
-   with Hurwitz data; it is accounting only, not a rank bound or an `N=0` theorem.
-
+   The same-source generic-fiber identity adds `rank Pic^0(C(r))=N+n_inf-nu_P-1>=0` with Hurwitz data;
+   with imported irreducible-fiber reduction, genus 1 is excluded
+   and genus 0 forces `N=0`; the genus>=2 case remains open.
 6. **GREEN — important negative controls.** Finite-depth Keller jets,
    source-faithful non-Keller normalizers, anonymous cover data, local
    power-sum cancellation, and fixed-`(P,B)` repair can imitate the desired
