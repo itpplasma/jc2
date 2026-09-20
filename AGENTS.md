@@ -51,26 +51,16 @@ Astra result back through fresh Luna Max review. Astra should not be used as an
 the packet and continue useful independent tasks; do not claim a consultation
 occurred.
 ## OpenCode model routes
-The canonical local launcher is `/usr/bin/opencode` v2, through
-`/home/ert/code/prompts/scripts/opencode-run.sh` or its math fan-out. The five
-online local routes are `llamacpp/qwen` (host-local Qwen),
-`faepmac1-glm/glm-5.3-flash`, `faepmac2-qwen/qwen3.8-flash-next:125b-mlx`,
-`shiro/qwen` (Qwen 27B at `http://shiro:8080/v1`), and `macbook/qwen` (the
-LAN MacBook Qwen endpoint). Shiro and MacBook credentials are owner-only and
-never enter Git. The active online cloud pool includes seven verified
-Cloudflare Workers AI free-plan routes. SiliconFlow models are configured but
-inactive until its account balance permits a real completion smoke test. For
-`opencode/*`
-and `opencode-go/*` hosted models use normal context and built-in `plan`; all
-other endpoints use wrapper `--bare`, so project instructions, MCP, skills and
-tools do not leak into clean-room prompts. Fan-out is not reviewed mathematics:
+Machine 1 owns `/usr/bin/opencode` v2, local-LLM health and full-pool fan-out.
+Routes are host `llamacpp/qwen`, faepmac1 GLM, faepmac2 Qwen, shiro Qwen and
+MacBook Qwen, plus authenticated cloud providers and seven verified Cloudflare
+free-plan routes. SiliconFlow is configured but inactive while balance is zero;
+credentials remain owner-only. Hosted `opencode/*` routes use normal context;
+all other endpoints use isolated `--bare` prompts. Fan-out is discovery only:
 Astra invents, fresh Luna reviews, and the coordinator integrates.
-Use fan-out across **all configured routes** for breadth, not replication: assign
-A0/B0/C0/E mechanism slots and
-falsifier slots, request compact packets (new object, derivation, controls,
-first gap, one decisive test), triage locally, then send only top survivors to
-Astra. Re-run independent blind controls after Astra; Luna owns CAS, triage and
-review. Keep bare output bounded and never promote raw fan-out volume.
+Use fan-out across **all configured routes** for breadth, not replication.
+Request compact mechanism/control packets, triage locally, send only survivors
+to Astra, and run independent blind checks afterward; Luna owns CAS and review.
 ## Mathematical discipline
 Keep evidence classes and unresolved dependencies explicit; unreviewed results
 guide conditional exploration, never certified closure. Prioritize high-

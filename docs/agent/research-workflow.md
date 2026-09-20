@@ -146,6 +146,20 @@ which coefficients or valuations it really determines.
 
 ## Invention, escalation and reallocation
 
+### Full-pool discovery loop
+
+Machine 1 owns the OpenCode launcher, local-LLM service health and fan-out.
+The fan-out launches every configured route; provider buckets, not an
+arbitrary model count, enforce concurrency and rate limits. Assign distinct
+A0/B0/C0/E mechanism slots and failure-test slots rather than asking every
+model the same question. Require each compact packet to contain: new object,
+derivation, control verdict, first unsupported implication, and one decisive
+Luna check. Luna triages all outputs as `KILL`, `LOCAL`, `TESTABLE`,
+`PROMISING`, or `FRONTIER`; only the last two enter an Astra dossier. After an
+Astra proposal, rerun blind independent controls on the original target, then
+have Luna reconstruct, test, repair and review the candidate. Fan-out volume
+is discovery evidence only, never promotion evidence.
+
 Astra Max may be assigned directly to a PLAN red parent when the task is
 mathematical invention, a new universal invariant, proof architecture or a
 genuine pivot. No prior Luna failure is required for that role. For a bounded
