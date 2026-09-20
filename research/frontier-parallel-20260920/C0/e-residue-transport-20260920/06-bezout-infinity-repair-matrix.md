@@ -1,217 +1,95 @@
-# E continuation: Bezout descent reduces denominator clearing to a finite infinity matrix
+# E continuation: the Bezout decomposition and its finite repair problem
 
-20 September 2026. **AUTHOR-PROOF; fresh Luna review required.**
-Authoring route: GPT-6 Astra Pro. Pre-write main: `8427ed9fadf4843faa0b88938019abed661276f7`.
-No CAS, gate, Lean or independent review is claimed.
+20 September 2026. **AUTHOR-PROOF / AUTHOR-REPAIR; fresh Luna review required for this revision.**
+Authoring route: GPT-6 Astra Pro. Original pre-write main: `8427ed9fadf4843faa0b88938019abed661276f7`. Repair pre-write main: `820852a9afb119ab5baba32f7e6b7549eb5bdacb`; old blob `61ce9386fc66a34b2422a5edc1d2eaaea0973a3d`. No CAS, gate, Lean or independent review of this revision is claimed.
 
-## 0. Exact question
+This version restores legible formulas and repairs the overstatement that EVERY term of the decomposition satisfies the common finite pole bound. C_f and G_f do; D0f and Dq(C_f) need not do so separately. Packet 07 computes the generic repair obstruction exactly, so this is no longer an unevaluated extra route to E.
 
-E-GENERIC/14--15 give a source-global stable Hamiltonian
-[
-\mathscr H=\Delta_QD_0-\Delta_PD_Q
-]
-on the finite-boundary lattice, while the desired bounded step uses the
-undivided (D_0). Division by (Delta_Q) is legal in the generic value
-algebra but not automatically in a source subspace.
+## 1. Fixed source and polynomial Bezout identity
 
-This packet proves that the division problem has no infinite-dimensional
-part: after one base discriminant multiplier it reduces to a finite
-principal-part problem at the (Q)-poles.
+Use the one actual source and complete generic-curve bounds of packets 01 and 05. Let Delta(t,q) in C[t,q] be the monic reduced equation of its complete nonproper image, of q-degree d, and put
 
-## 1. Polynomial Bezout identity
+    R_delta(t)=Res_q(Delta,Delta_q) != 0.
 
-Let
-[
-\Delta(t,q)\in\mathbf C[t,q]
-]
-be monic and squarefree in (q), of degree (d). Put
-[
-\delta(t)=\operatorname{Res}_q(\Delta,\Delta_q)\ne0.
-]
-The Sylvester identity gives polynomials (A,B\in\mathbf C[t,q]) with
-[
-oxed{A\Delta+B\Delta_q=\delta(t).}                 	ag{1.1}
-]
-We may take (deg_qB<d). This is the standard resultant Bezout identity;
-no inverse in an unspecified source ring is assumed.
+Sylvester's polynomial identity supplies U,V in C[t,q] with
 
-For any source function (f),
-[
-\mathscr Hf=\Delta_qD_0f-\Delta_tD_qf.
-]
-Multiplying by (B) and using (1.1) gives
-[
-\delta D_0f
-=
-A\Delta D_0f+B\mathscr Hf+B\Delta_tD_qf.
-]
-Leibniz rewrites the last term:
-[
-B\Delta_tD_qf
-=
-D_q(B\Delta_t f)-D_q(B\Delta_t)f.
-]
-Hence the exact source identity
-[
-oxed{
-\delta D_0f
-=
-G_f+D_qC_f
-}                                                       	ag{1.2}
-]
-with
-[
-C_f=B\Delta_t f,
-]
-[
-G_f=A\Delta D_0f+B\mathscr Hf-D_q(B\Delta_t)f.       	ag{1.3}
-]
+    U*Delta+V*Delta_q=R_delta(t).                       (1)
 
-All symbols in (1.2) are literal rational functions on the SAME source.
-If (f) is an original polynomial then (C_f,G_f) are original
-polynomials. No trace or branch selector enters.
+Here V can be chosen with q-degree less than d. R_delta is a polynomial parameter multiplier, not the derivation delta=d/dt and not the source field degree.
 
-## 2. Finite missing-boundary legality
+For H=Delta_q*D0-Delta_t*Dq define
 
-Let (mathfrak M=I_M^{-1}(A^\vee)^2) be E-GENERIC/15's finite stable
-lattice. It is an (A)-module and is (mathscr H)-stable.
+    C_f=V*Delta_t*f,
+    G_f=U*Delta*D0f+V*Hf-Dq(V*Delta_t)*f.
 
-At a finite omitted point, multiplication by target polynomials preserves
-membership in (mathfrak M_k). Thus for (f\in\mathcal F\subset
-\mathfrak M_k), every term in (1.2) belongs to the same finite
-missing-point lattice. The only possible failure of
-[
-C_f\in\mathcal A,qquad G_f\in\mathcal F
-]
-is at projective (Q)-poles.
+Expanding the Leibniz rule gives the exact identity
 
-This uses the stable finite lattice only at its stated scope; it does not
-claim that target multiplication preserves the stronger infinity
-filtration.
+    R_delta*D0f=G_f+Dq(C_f).                           (2)
 
-## 3. The defect is finite dimensional
+If f is an original source polynomial, C_f and G_f are original polynomials. No trace selector, finite cover replacement, or division by Delta_q on the source occurs in (2).
 
-Fix a (Q)-pole (a) of order (m_a). The legal bounds are
-[
-v_a(C)\ge m_a+1,qquad v_a(G)\ge2m_a+1.
-]
-The explicit (C_f=B\Delta_t f) can violate the first bound by only
-finitely many Laurent coefficients, because (B\Delta_t) is one fixed
-rational function on the complete generic curve. Let
-[
-J_A(C_f)
-]
-be the vector of coefficients of the forbidden powers
-(z^r, r<m_a+1), at every (Q)-pole, retaining residue fields and all
-conjugates. This lies in a finite-dimensional (k=\mathbf C(t))-space
-(J_A).
+## 2. Correct finite-boundary membership
 
-Similarly define the forbidden coefficient vector (J_F(G_f)) below
-(2m_a+1).
+At each finite omitted point b, after splitting write q=alpha+unit*z^e. The E bound is v_b(f)>=1-2e. Then
 
-Equation (1.2) itself imposes a relation between them. Locally
-[
-D_q\sim u(z)z^{m_a+1}\frac d{dz},
-qquad u(0)\ne0.
-]
-Thus every forbidden coefficient of (D_qC_f) is a linear function of the
-finite forbidden jet of (C_f). Since (delta D_0f) is already legal at
-infinity (C0/e-residue-transport/05), one has
-[
-oxed{
-J_F(G_f)=-J_F(D_qC_f).
-}                                                       	ag{3.1}
-]
-Therefore there is only ONE finite infinity-defect vector, not two
-independent defects.
+    v_b(D0f)>=1-3e,
+    v_b(Delta)=e,
+    v_b(Delta*D0f)>=1-2e.
 
-## 4. Exact repair criterion
+The local logarithmic Hamiltonian calculation gives v_b(Hf)>=v_b(f). Every target polynomial is regular at b, and Dq of a target polynomial is still a target polynomial. Consequently C_f and G_f both satisfy v_b>=1-2e. The same conclusions hold on the original retained affine source, where all expressions are regular. These arguments include e=1 and all residue fields.
 
-Let
-[
-\operatorname{pp}_\infty:\mathcal A_{\rm finite}
-\longrightarrow J_A
-]
-denote the principal-part map from functions satisfying all finite
-missing-point bounds but with no infinity restriction. Its legal kernel is
-exactly (mathcal A).
+It is NOT asserted that the two separate terms R_delta*D0f and Dq(C_f) satisfy the finite bound 1-2e. Their worse principal parts can cancel in (2). The old phrase 'every term in (1.2)' was too strong.
 
-A bounded correction for (delta f) exists if and only if the defect
-(J_A(C_f)) lies in the image of the same principal-part map restricted to
-functions (r) whose (D_qr) has no new finite-boundary defect. In that
-case choose such (r), put
-[
-a=C_f-r,
-qquad
-g=G_f+D_qr.
-]
-Then (a\in\mathcal A), and (3.1) makes (g\in\mathcal F), while
-[
-\delta D_0f=g+D_qa.
-]
+Thus C_f and G_f can fail membership in Acal and Fcal, respectively, only at the q-poles. This is a generic-curve statement. It does not assert equality of ordinary products and reflexive hulls on the finite normalization surface.
 
-Conversely any legal decomposition of (delta D_0f) differs from (1.2)
-by precisely such an (r). Hence this finite principal-part condition is
-necessary and sufficient.
+## 3. One coupled finite infinity defect
 
-This is just the divisor exact sequence on the complete curve, applied to
-the explicitly fixed source lattice; no dimension count is substituted for
-surjectivity.
+At a q-pole of order m, the required bounds are
 
-## 5. Consequence for computation and proof
+    v(C)>=m+1, v(G)>=2m+1.
 
-The denominator-clearing problem is now a finite matrix problem once complete
-bases of the relevant Riemann--Roch spaces are certified. Its matrix consists
-only of Laurent coefficients at the actual (Q)-poles. It retains:
+A fixed target polynomial V*Delta_t and the bounded space Fcal give a finite lower bound for C_f's order. Therefore only finitely many Laurent coefficients violate its threshold, at the COMPLETE set of q-poles. Let pp_infty(C_f) denote their tuple. Residue degrees and all geometric conjugates are retained.
 
-* every infinity point and residue degree;
-* the exact pole order (m_a);
-* every finite missing-boundary constraint through (mathfrak M);
-* the literal source functions (A,B,\Delta,\Delta_t);
-* the base discriminant factor (delta(t)).
+Packet 05's corrected local formula proves that D0f already satisfies the Fcal infinity bound. Also Dq raises order by at least m. Taking the forbidden jets in (2) therefore gives
 
-A vanishing determinant/minor statement for this matrix would be a genuine
-source-forcing theorem. A nonzero cokernel vector would be an exact surviving
-infinity class. Either outcome is stronger than the previous statement
-"division by (Delta_q) may be illegal."
+    pp_F(G_f)=-pp_F(Dq C_f).                           (3)
 
-## 6. Why a base multiplier cannot hide the obstruction
+The two defects are coupled by the exact source equation; they are not independent obstructions.
 
-The multiplier (delta(t)) is a unit on the generic (P)-fiber. It changes
-no (Q)-pole valuation. Therefore it cannot repair a failed infinity bound.
-Its only role is to replace the value-algebra inverse of (Delta_q) by the
-literal polynomial Bezout identity (1.1).
+## 4. Necessary and sufficient repair condition
 
-At exceptional finite parameters, zeros of (delta(t)) must be retained in
-the polynomial lattice/Smith-form analysis; they are not cancelled.
+A strict bounded decomposition of R_delta*D0f exists exactly when there is a rational r on the same curve with:
 
-## 7. Controls
+    r regular at every retained finite point,
+    v_b(r)>=1-e_b at every finite omitted b,
+    r-C_f has order >=m_a+1 at every q-pole a.          (4)
 
-For a simple (Q)-pole (m=1),
-[
-D_q\sim u z^2d/dz.
-]
-A correction coefficient of order (z^0) is invisible to (D_q), whereas
-a (z^{-1}) coefficient maps to order (z^0). Thus the local jet matrix
-has a genuine kernel; one must solve the full global principal-part problem
-rather than invert a diagonal order count.
+Given r, set a=C_f-r and g=G_f+Dq r. Its finite bound in (4) implies that Dq r satisfies the finite Fcal bound. Its infinity jets and (3) prove a in Acal and g in Fcal, with
 
-For the localized hyperelliptic controls, the same finite matrix may have a
-nonzero defect. This does not refute a whole-plane theorem because their
-source ring is not (mathbf C[x,y]).
+    R_delta*D0f=g+Dq a.
 
-## 8. Remaining theorem
+Conversely a legal decomposition gives r=C_f-a. It satisfies the infinity condition, is regular at the retained points, and Dq r=g-G_f has the finite Fcal bound. If r had a negative leading term z^l with l<1-e, differentiating it would give a nonzero term of order l-e<1-2e. Thus such a term cannot occur; the finite bound in (4) is necessary as well. For e=1 the same argument excludes all poles of r.
 
-The exact open statement is now:
+Condition (4) is a principal-parts lifting problem for O_C(Kq), with a finite extra divisor at infinity. It is not a claim that every tuple lifts. Packet 07 states the quotient-SHEAF exact sequence and computes its total-residue obstruction.
 
-> For the actual whole-plane Keller source and the distinguished E section,
-> the finite infinity defect vector produced by (1.2) belongs to the legal
-> principal-part image.
+For the corresponding step applied to R_delta*f rather than R_delta*D0f, add R_delta'(t)*f to g. This term is still in Fcal and does not change the obstruction.
 
-Equivalently, prove the corresponding finite cokernel class vanishes by a
-whole-plane source identity. This packet does not prove that final
-vanishing.
+## 5. What a finite matrix can and cannot prove
 
-Fresh Luna obligations: verify (1.1)--(1.3), the finite-lattice membership,
-the local (D_q) jet map, and the necessity/sufficiency of the repair
-criterion. No E or JC2 closure is claimed.
+With a complete Riemann--Roch basis, (4) is a finite linear system. Its source contains the finite principal-part restrictions and its target contains every forbidden infinity coefficient. A quotient of global sections is not a replacement for the sections of the quotient sheaf: the latter are precisely where failure of lifting is measured.
+
+The generic cokernel evaluation is computed in packet 07 as
+
+    R_delta(t)*Lambda(f).
+
+Thus this matrix is not an independent source invariant whose vanishing can be presumed from Hamiltonian stability. The factor R_delta is a unit over k=C(t) and cannot change a nonzero generic obstruction. Its finite zeros must nevertheless be kept in the ORIGINAL polynomial-lattice specialization record.
+
+The exact source-polynomial module formulation in packet 03 and the maximal bounded construction in packet 12 retain those distinctions. None of them asserts that a nonflat residue class has a strict bounded correction.
+
+## 6. Controls and review obligations
+
+For a simple q-pole, Dq is a unit times z^2*partial_z. A constant coefficient is killed, so local order counts alone do not invert the jet map. At finite ramification, cancellation between R_delta*D0f and Dq(C_f) is allowed and can be necessary; it must not be replaced by separate integrality.
+
+The localized hyperelliptic controls can have a nonzero repair obstruction. They do not identify their source with the polynomial plane.
+
+Fresh Luna should verify (1)--(4), especially the repaired finite membership and the converse bound on r, then check packet 07's quotient-sheaf residue calculation. No new run, review, E closure or JC2 conclusion is claimed.
