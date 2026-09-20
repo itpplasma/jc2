@@ -1,6 +1,6 @@
 # The peripheral subgroup of a dual-of-graph curve is the centralizer of the half-twist
 
-Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR-PROOF with one literature import (Fenn-Rolfsen-Zhu, 10.1142/s0218216598000462 , statement to be read at theorem level) and one structural input verified for the quartic by C/21 and stated for general n from the path-tree structure of note 14. Not Luna-reviewed. Consumer: the C64/C61 bridge named in PLAN ("peripheral normal group image = full half-twist centralizer"), C/54.
+Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR-PROOF with one literature import (Fenn-Rolfsen-Zhu, L'Enseignement Math. (2) 42 (1996), 75-96, no DOI resolved; NOT the 1998 paper 'The singular braid monoid embeds in a group' whose DOI a Crossref query returned by mistake; , statement to be read at theorem level) and one structural input verified for the quartic by C/21 and stated for general n from the path-tree structure of note 14. Not Luna-reviewed. Consumer: the C64/C61 bridge named in PLAN ("peripheral normal group image = full half-twist centralizer"), C/54.
 
 **Scope qualification.** Part (iii) is still an unproved geometric input.
 A vanishing tree is not necessarily an Artin path (C/68), and independently
