@@ -224,3 +224,29 @@ comparison and PLAN. Their full proofs were not all re-audited in this
 session. The graph migration/installer remains guarded against still later
 concurrent changes; it does not overwrite these arriving files. No remote
 commit or push was performed by this session.
+
+## Subsequent integration status
+
+The execution-boundary paragraph above describes the original audit stage:
+at that time this session had not yet exposed an authenticated GitHub write
+action. In the follow-up synchronization turn, write-capable GitHub actions
+were discovered, live `main` was refreshed, and the audit was rebased and
+pushed incrementally to `main`.
+
+Concurrent work was preserved. In particular, current D0/22 already contained
+the field-tower correction, C0/07 already contained the quotient-sheaf repair,
+and `scripts/proof_context.py` already contained the independent indexing/
+unknown-dependency repair. They were not replaced by stale local copies.
+
+Remote integration includes the rewritten PLAN and strategy, this response
+dossier, corrected mathematics, theorem-level literature interfaces,
+route/idea/novelty updates, the canonical graph migration/new scoped nodes,
+the human proof-tree view, exact symbolic controls, and a fail-closed graph
+integrity helper. All writes used fresh file SHAs/current parents; no force
+push was used.
+
+A full live-checkout repository gate or Lean build is still **not** claimed.
+The audit control script was rerun locally with Python 3.13.5 / SymPy 1.14.0
+and passed its exact bounded checks. That is not independent mathematical
+review and does not certify unrestricted JC2.
+
