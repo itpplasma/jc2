@@ -299,11 +299,12 @@ numerical bound for finding the bases or for their degrees is claimed.
 
 ## 7. Exact controls and rejected shortcuts
 
-* Tame module t^-n S: the sum of exponents in (4.2) is
-  e(e-1)/2-en. At e=1,n=1 it is -1; at e=3,n=1 it is 0; at e=3,n=2 it
-  is -1 after division by e in the dh/h expression. Do not confuse the
-  latter coefficient with the dt/t coefficient, which is -1 for e=3,n=2.
-  The precise dh/h coefficient there is -1/3.
+* Tame module t^-n S: the sum of exponents before division by e is
+  e(e-1)/2-en. The dt/t coefficient is (e-1)/2-n, and the dh/h
+  coefficient is ((e-1)/2-n)/e. The latter is -1 at (e,n)=(1,1),
+  zero at (3,1), and -1/3 at (3,2); the dt/t coefficient at (3,2)
+  is -1. Test signs before and after h=t^e. This corrects the contradictory
+  wording of this control in the initial version; formula (4.2) is unchanged.
 * Polynomial F_m=(x,xy^m+y) is not Keller. The finite divisorial modules
   exist, but their trace duals can have poles along retained ramification.
   At m=2 the explicit dual denominator 1+2xy already violates DF1. One
