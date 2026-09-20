@@ -3093,3 +3093,13 @@ degree-six control passes, while the proposed principality shortcut is
 correctly rejected: valuation-semigroup gaps mean that `(J_n)_E=S_E` is an
 extra hypothesis. A Keller-specific selector or section obstruction remains
 open.
+
+## Y4 characteristic-two boundary profiles (20 September 2026)
+
+Under note 02's four source-labelled inputs, Luna independently passes the
+rank-one boundary normalization, the e=2 rank-zero exclusion, and the global
+Euler accounting. Every missing line has normalization degree one and the
+only profiles are `(C,u)=(0,2r-1)` and `(1,r-1)`; hence N>=8 forces
+unramified missing lines. The remaining task is to exclude or realize these
+profiles on a complete polynomial Keller source, including the unresolved
+rank-zero/e>=3 and infinity strata.

@@ -6198,6 +6198,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/11-m2-coordinate-residue-and-section-control.md
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/11-m2-coordinate-residue-and-section-control-luna-review.md
 
+- id: R30_Y4_CHARACTERISTIC_TWO_BOUNDARY_PROFILES
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-monodromy-global-20260920/03-characteristic-two-boundary-accounting-luna-review.md
+  lane: R30-Y4
+  depends_on: [R30_Y4_INERTIA_SUPPORT_AFFINE_MONODROMY, R30_Y2_GLOBAL_MISSING_SHEET_EULER_IDENTITY]
+  statement: "Under the note-02 source package, the characteristic-two affine residual has only two global boundary profiles after rank-one normalization and cusp accounting."
+  result: "All missing components have f_j=1; the profiles are (C,u)=(0,2r-1) and (1,r-1), so N>=8 forces unramified missing lines."
+  boundary: "The two profiles are not excluded or realized by a complete polynomial Keller source; arbitrary rank-zero/e>=3 and infinity cases remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/03-characteristic-two-boundary-accounting.md
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/03-characteristic-two-boundary-accounting-luna-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
