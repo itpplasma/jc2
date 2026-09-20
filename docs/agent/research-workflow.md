@@ -43,6 +43,44 @@ hypothesis. Return useful proved parts even if the proposed larger claim fails.
 A standard theorem can supply an interface; a genuinely new native restriction
 requires an independent consequence not already assumed in its input.
 
+## Prior art, novelty and provenance
+
+Proof status and novelty status are separate. A theorem can be fully proved here
+and still be classical; conversely a candidate-original statement can remain
+unproved. Use `docs/state-of-art-and-novelty.md` for the current comparison
+boundary and never infer novelty from an independent derivation.
+
+Before a result is described as candidate-original, new, or stronger than the
+literature:
+
+1. search `docs/literature.md` and `docs/literature-statements.yaml`;
+2. search primary literature and current public arXiv/Zenodo/research records
+   using the mathematical objects and hypotheses, not only repository names;
+3. pin DOI/URL, exact version/date, theorem/page when available, and read depth;
+4. compare hypotheses and conclusions explicitly and record whether the result
+   is `CLASSICAL-IMPORTED`, `INDEPENDENT-REDERIVATION`,
+   `CANDIDATE-ORIGINAL`, `COLLIDES-WITH-PRIOR-ART`, or
+   `NOVELTY-UNRESOLVED`;
+5. add a new bibliographic record to `docs/literature.md` in the same
+   checkpoint that first relies on it, and add a reusable exact theorem to
+   `docs/literature-statements.yaml` only at its actual read depth;
+6. treat concurrent unreviewed public manuscripts as priority/prior-art
+   evidence, not as imported proof, until independently audited.
+
+For substantive machine-assisted work record enough provenance to reconstruct
+authorship and verification: authoring model/route or external handoff when
+material, source commit, output file, exact checker/receipt hashes, independent
+reviewer and integration commit. Model output is not mathematical evidence by
+itself. Copyright/provenance review under
+`docs/external-source-and-copyright-policy.md` is separate from mathematical
+review.
+
+At publication time rerun the current-literature search, live dependency
+review, exact certificate replay and copyright/provenance audit. Do not claim
+that the repository's research-engineering workflow itself is novel without a
+separate methodology comparison; other current programmes also use exact
+certificates, persisted experiment histories and adversarial validation.
+
 ## Coordination and review
 
 Luna Max handles coordination, research, exact computation, repairs and fresh
