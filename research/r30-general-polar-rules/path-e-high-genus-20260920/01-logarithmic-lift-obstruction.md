@@ -1,13 +1,13 @@
-# D-HG1: a finite boundary-jet obstruction to a logarithmic horizontal lift
+# E1: a finite boundary-jet obstruction to a logarithmic horizontal lift
 
-20 September 2026. **AUTHOR-PROOF; independent Luna review pending.**
+20 September 2026. **INDEPENDENT-PASS-WITH-SCOPE; reviewed in `04-luna-review.md`.**
 Novelty: **NOVELTY-UNRESOLVED**. This is an explicit Riemann--Roch / pointed-curve deformation formulation, not a claim to have invented that theory.
 Initial repository read: `20b58140699da4dba686bccd2ebb5761b392cfce`.
 Concurrent main reread before integration: `70e6951fbf925557387ba727e7c1948dc3dbbb77`.
 Author: ChatGPT frontier session, at the user's request to develop path D.
 No independent review or full repository gate is claimed.
 
-`D-HG` denotes the high-genus/infinity research path. It does not rename or delete the existing D counterexample lane. PLAN.md alone schedules work.
+`E` denotes the high-genus/infinity research path. It does not rename or delete the existing D counterexample lane. PLAN.md alone schedules work.
 
 ## 1. Exact input and distinctions
 
