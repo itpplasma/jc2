@@ -2817,6 +2817,21 @@ R30_Y2_SIGNED_FACTOR_BALANCE:
   provenance: gate-run
   result: PASS
 
+R30_Y2_HK_RESIDUAL_CONDUCTORS:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_residual_conductors.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_HK_RESIDUAL_CONDUCTORS
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors.md: ad22313544922f67a404d3273f7f4c2fb24057d7b45ed0ee8d687a7fd51d1c5a
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_residual_conductors.py: 77d495688e617195eb5af4d7589379015455bd1586bfa4ae6ed1294687448734
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors-receipt.json: 98140e3081444a93cf53b23d72ad13942f37599e363f8a86bd6ef24657459624
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors-luna-review.md: 44bdbed6c0c298ad1896064b1aae401454d3d0a9f02754662a4d68f8123c277b
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT:
   cap_seconds: 300
   command:

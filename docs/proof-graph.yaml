@@ -4857,6 +4857,21 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/17-astra-signed-factor-balance-luna-review.md
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_signed_factor_balance.py
 
+- id: R30_Y2_HK_RESIDUAL_CONDUCTORS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_HK_SIX_GENERATOR_ELIMINATION]
+  statement: "Compute and independently audit the normalization conductor and component incidence for the residual curves in the explicit six-generator HK algebra."
+  result: "For K=0, the normalization is C[z] with H=z^2 and W=z(1+z^4), the conductor is (1+H^2)C[z], and its contraction is (1+H^2,W). The H=0,K=-1 curve U^2=L^3+2L is smooth and disjoint from E; the K=0 curve meets E only at H=K=V=W=L=U=0."
+  boundary: "Exact residual-curve conductor and incidence only. The conductor is supported at H^2+1=0, not the HK collision. A global C[V] coefficient adapter, infinity obstruction, boundary-constancy theorem and source transfer remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_residual_conductors.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors-receipt.json
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_residual_conductors.py
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md

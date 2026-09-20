@@ -2642,6 +2642,20 @@ order-four/squarefree survivor class. The signed partitions, conductor,
 branch-switching, infinity realization, and source-global exclusion remain
 open.
 
+## Y2 residual HK conductors (Luna review)
+
+The explicit `K=0` residual curve has normalization `C[z]` with
+`H=z^2`, `W=z(1+z^4)`. Writing `d=1+H^2`, its coordinate ring is
+`C[H]+z*d*C[H]`; testing both `q` and `zq` shows that the normalization
+conductor is `d*C[z]`, with contraction `(d,W)`. The residual
+`H=0,K=-1` curve `U^2=L^3+2L` is smooth and disjoint from `E`; the `K=0`
+curve meets `E` only at the origin of the displayed boundary coordinates.
+
+The exact checker and fresh Luna Max review are **PASS WITH SCOPE**. This
+locates the residual conductor at `H^2+1=0`, not at the HK collision. It does
+not produce the global `C[V]` adapter, infinity obstruction, or source-global
+boundary constancy.
+
 The Y4 packet reconstructs the degree-three branch cycles of the literal Y1
 projection (f(y)=y(1-y)/(y^3-2)) from its four simple branch values and
 fixed projective sheets (0,1,infty). The tuple
