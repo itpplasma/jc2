@@ -73,10 +73,13 @@ detected precisely because it is non-Keller.
 ## Collision and formal scope
 
 At `V=0`, the collision ring is `C[[t,s]]/(t*s^3)` with differential
-relation `s^3 dt+3*t*s^2 ds=0`.  The same `Lambda_3` identity applies to a
-formal `s^4` lift.  Restricting the displayed values to `t=0` gives zero;
-the `10*t^2*[s^3 dt]` control class is killed by `t*s^3=0`.  Hence the
-collision stratum supplies no nonzero alpha value and no Keller contradiction.
+relation `s^3 dt+3*t*s^2 ds=0`.  `Lambda_3` is a functional on the formal
+`s^4` lift, not an intrinsic functional on the collision quotient: the
+coefficient rule does not respect all collision relations.  Separately,
+`t*[s^3 dt]=0` in the collision quotient, so the displayed
+`10*t^2*[s^3 dt]` control class is killed there.  The collision stratum
+therefore supplies no nonzero alpha value or Keller contradiction from this
+calculation.
 A genuine obstruction would have to begin at the next row, where the source
 volume's `s^3` coefficient is present, or use a global conductor/infinity
 functional not captured by this local coefficient.
