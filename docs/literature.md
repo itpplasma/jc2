@@ -254,3 +254,22 @@ retrieval of the Friedland PDF failed in this E session; no fresh primary
 verification of its exact Corollary 5.2 wording is claimed. The corresponding
 `FRIEDLAND99-C52` registry wording needs that source-level reconciliation before
 use without the additional noninvertible-survivor qualification.
+
+<!-- JC2-CRITICAL-REVIEW-20260920:docs/literature.md -->
+## Critical-review imports — 20 September 2026
+
+The accompanying AUDIT-* literature-statements records give hypotheses,
+conclusions and limits. Primary texts actually inspected were BKK's dimension
+arrows; Neumann–Norbury's irreducible rational-fibre theorem; Orevkov's theorem
+and general boundary-budget lemmas; Domrina's degree-four theorem page;
+Chau's Vitushkin-covering theorem and proof; Kallstrom's lifting theorem page;
+and Miyanishi's pseudo-covering/Galois paragraph. This is not a claim of
+independent full-proof verification of all these papers.
+
+The new Chau reference is *A remark on Vitushkin’s covering*, Acta Math.
+Vietnam. 24 (1999), 109–115, https://math.ac.vn/uploads/files/9901109.pdf .
+It is distinct from Chau's other 1999 nonzero-Jacobian paper. The cusp is
+already excluded as a complete nonproper locus, not a novel U4 target.
+Orevkov's general-budget comparison needs the full compactification-to-
+normalizer adapter, not just matching the numeral mu in two formulas.
+<!-- END JC2-CRITICAL-REVIEW-20260920 -->
