@@ -36,13 +36,28 @@ scope review is required before load-bearing use; cross-model review gates
 publication under the repository workflow.
 
 The formal mirror `../jc2-formal` now has a Current-C intake at
-`main@1cdfd75`: kernel-checked C1/C2 monodromy, C3P retained-orbit count,
-C4 covering-subgroup generation, C5/PB rank, braid and filled-end consumers,
-plus a single full source-labelled record and conditional unrestricted
-assembly. Its source-to-record construction, geometric braid inputs and universal
-incompatibility remain explicit open hypotheses; this mirror is plumbing, not
-a JC2 proof. Keep research evidence and formal interfaces synchronized at
-reviewed checkpoints.
+`main@4f65897`: kernel-checked C1/C2 monodromy, C3P retained-orbit count,
+C4 covering-subgroup generation, C5/PB rank, braid, source-Euler and
+filled-end consumers, plus coherent C2/C4 and local C5 package interfaces and
+conditional unrestricted assembly. Its source-to-record construction, actual
+C5/source-end geometry, geometric braid inputs and universal incompatibility
+remain explicit open hypotheses; this mirror is plumbing, not a JC2 proof.
+Keep research evidence and formal interfaces synchronized at reviewed
+checkpoints.
+
+## Candidate C endgame: reconstructed-source trichotomy
+
+At author scope, `torsion/11-ramanujam-equivalence.md` recasts a hypothetical
+counterexample as a marked finite normalization cover `X_(H,R)`.  The proposed
+terminal C theorem is that no admissible nontrivial record can simultaneously
+have retained filling `pi_1(X_(H,R))=1`, Euler condition `H_2(X_(H,R))=0`, and
+trivial fundamental group at infinity.  If all three are supplied, the
+Fujita/Ramanujam/purity bridge would identify the reconstructed source with
+`A^2` and yield a counterexample; if one always fails, it proves JC2.  This is
+the intended unifying C architecture, but the classical imports, exact source
+reconstruction, and universal trichotomy are all **AUTHOR-PROOF / OPEN** until
+fresh review.  The fixed-pencil Kaliman filter is only conditional after its
+target-coordinate correction.
 
 The finite `K=16` passport enumeration and the single-cusp filling test are
 independently replayed as exact scoped computations. They exclude no
