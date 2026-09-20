@@ -4843,3 +4843,15 @@ frontier therefore starts strictly in the **nonabelian** complement class.
 Do not spend review capacity on the abelian corollary again; review the
 generation bound/C1--C5 inputs and attack group-level filling for an actual
 nonabelian common-slope divisor.
+
+### E compact-isotrivial polar correspondence — scoped pass
+
+The Astra packet `research/frontier-parallel-20260920/E-GENERIC/compact-inertia-20260920/02-polar-correspondence-and-hodge-exclusion.md` now has a Luna
+`INDEPENDENT-PASS-WITH-SCOPE / REPAIR` in `03-luna-review-polar-correspondence.md`.
+For a genus-at-least-two compact-isotrivial generic fibre with
+(mathcal O(U)^*=k^*), nowhere-zero (dq), faithful minimal splitting, and
+the actual pole divisor, the source forces a nonzero equivariant polar
+correspondence. Rationality kills invariant Hodge tensors, so dual-stable
+source Hodge support is excluded; the weighted finite-rational-fibre budget
+also passes. The first unsupported bridge is universal coverage: no theorem
+forces every polynomial Keller source into this compact-isotrivial branch.

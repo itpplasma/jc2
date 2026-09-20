@@ -8308,6 +8308,33 @@ nodes:
   - research/frontier-parallel-20260920/E-GENERIC/05-polarization-and-ramification-obstruction.md
   - research/frontier-parallel-20260920/E-GENERIC/06-luna-review-polarization.md
 
+- id: R30_E_POLAR_CORRESPONDENCE_DUAL_TYPE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/compact-inertia-20260920/03-luna-review-polar-correspondence.md
+  lane: R30-E
+  depends_on: [R30_E_LOGARITHMIC_LIFT_OBSTRUCTION, R30_IRREDUCIBLE_FIBER_GENUS_FILTER]
+  statement: >-
+    In the compact-isotrivial genus-at-least-two branch, with relatively
+    algebraically closed base, constant affine units, nowhere-zero fibre
+    differential, faithful minimal splitting, and the actual pole divisor,
+    the horizontal polar correspondence gives a nonzero equivariant Jacobian
+    homomorphism and a nonzero Hodge map. Rationality of C(x,y) forces the
+    tensor of the two Hodge spaces to have no invariants, so every image type
+    has absent contragredient source type; dual-stable source Hodge support is
+    impossible. The faithful cover also satisfies the stated weighted
+    Riemann--Hurwitz finite-rational-fibre budget.
+  result: >-
+    The correspondence retains all pole multiplicities and survives branch
+    collisions; the quotient-resolution two-form extension and representation
+    argument pass at scope.
+  boundary: >-
+    No argument forces an arbitrary polynomial Keller source into this
+    compact-isotrivial high-genus branch. Genus zero/one, non-isotrivial
+    compact generic curves, and missing boundary-preserving lifts remain open.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/compact-inertia-20260920/02-polar-correspondence-and-hodge-exclusion.md
+  - research/frontier-parallel-20260920/E-GENERIC/compact-inertia-20260920/03-luna-review-polar-correspondence.md
+
 - id: R30_D0_UNIT_POWER_FIBRE_MONODROMY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/D0/20-unit-power-degree-and-monodromy-luna-review.md
