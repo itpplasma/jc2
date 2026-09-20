@@ -63,7 +63,7 @@ Section 1 makes H a scalar coordinate. Its weight is positive, so that coordinat
 
 **Exact stopping boundary.** If H=A^r with r>1, the centralizer gives powers of A, not necessarily powers of H. The subtraction c P^(s/r) is illegal when r does not divide s. This is precisely the coprime proper-power obstruction, not a solution of it. There is also no termination assertion here when delta<=0.
 
-Literature calibration: the abstract of Charles P. McKay and Stuart S.-S. Wang, *Newton polygons of jacobian pairs*, Journal of Pure and Applied Algebra 72 (1991), 39-51, DOI 10.1016/0022-4049(91)90128-O, states that excluding positive-slope Newton edges in general is equivalent to the plane Jacobian problem. The present elementary proof covers only the explicitly stated non-power sector; no priority claim or consumption of the full external theorem is needed.
+Literature calibration: the abstract of Jeffrey Lang, *Newton polygons of jacobian pairs*, Journal of Pure and Applied Algebra 72 (1991), 39-51, DOI 10.1016/0022-4049(91)90128-O, states that excluding positive-slope Newton edges in general is equivalent to the plane Jacobian problem. The present elementary proof covers only the explicitly stated non-power sector; no priority claim or consumption of the full external theorem is needed. The attribution was checked against Lang's own 2025 paper *Characteristic p approaches to the Jacobian conjecture*, DOI 10.1016/j.jpaa.2024.107797, whose references identify the 1991 paper. An incorrect author attribution in this note's first commit has been corrected; it had no role in the proof.
 
 ## 4. Correct bounds for an arbitrary geometric divisorial valuation
 
