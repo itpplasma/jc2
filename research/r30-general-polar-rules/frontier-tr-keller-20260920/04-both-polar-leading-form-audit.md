@@ -1,193 +1,114 @@
-# TR-Keller packet 04 — audit of the proposed both-polar leading-form exclusion
+# TR-Keller packet 04 — corrected both-polar leading-layer audit
 
-20 September 2026. **AUTHOR-AUDIT / REFUTED CLOSER.**
-Base synchronized to `main@b00c894a5bbf99e1d98e983bec8326585ccf8b27`.
+20 September 2026. **AUTHOR-AUDIT / CORRECTED CONTROL.**
+Base synchronized to `main@e5355175736e2c4b1ea1d7725b718d6064a48369` before
+review. This packet does not
+prove TR-Keller, JC2, or a counterexample.
 
-This packet audits the proposed theorem that a missing Keller valuation cannot
-have both source coordinates polar. The conclusion remains OPEN. The proposed
-proof fails at the passage from vanishing of the highest weighted Jacobian
-layer to a pole of the full Jacobian.
+The proposed both-polar shortcut claimed that cancellation of the highest
+weighted Jacobian layer forces a pole in the full Jacobian. The exact control
+below shows why a *local branchwise* cancellation statement is insufficient:
+lower weighted terms can restore valuation zero. The control is deliberately
+non-Keller, so it does not refute the stronger implication that uses the global
+identity `J(P,Q)=kappa`.
 
-PARENT: 3, native endgame.
-CONSUMER: prevent reuse of a false leading-layer implication in the both-polar lane.
+## 1. Safe weighted statement
 
-## 1. Setup
+Let a divisorial valuation have
 
-Let
-[
-J(P,Q)=kappainmathbf C^	imes
-]
-and let a divisorial valuation satisfy
-[
-v(x)=-a<0,qquad v(y)=-b<0,qquad a,b>0.
-]
-Give source monomials positive weight
-[
-deg_{a,b}(x^iy^j)=ai+bj.
-]
-Write
-[
-d=deg_{a,b}P,qquad e=deg_{a,b}Q
-]
-and let (P_d,Q_e) be the highest weighted pieces.
+```text
+v(x)=-a<0, v(y)=-b<0, a,b>0,
+```
 
-If the valuation has a torus residue direction
-[
-x=t^{-a}X,qquad y=t^{-b}Y,qquad X(0)=X_0
-e0,quad Y(0)=Y_0
-e0
-]
-and (P,Q) are regular at the valuation, then the coefficient of the
-first possible pole must vanish:
-[
-P_d(X_0,Y_0)=0,qquad Q_e(X_0,Y_0)=0.
-]
-This is the safe content of the first step. One must not identify the full
-valuation of (P) with the valuation of (P_d) after this cancellation;
-lower weighted pieces and higher coefficients of (X(t),Y(t)) can interact
-at subsequent orders.
+and give `x^i*y^j` weight `a*i+b*j`. If `P_d` and `Q_e` are the highest
+weighted pieces of source polynomials regular at the valuation, then their
+values at the torus residue direction must vanish whenever the corresponding
+positive pole would otherwise survive. Under the additional global hypothesis
+`J(P,Q)=kappa` in `C*`, every positive-weight layer of the full Jacobian
+vanishes. The case `d+e>a+b` therefore gives the polynomial identity
 
-## 2. Correct weighted Jacobian bookkeeping
-
-Both products in the Jacobian of the two highest pieces have the SAME
-weighted degree
-[
-(d-a)+(e-b)=d+e-a-b.
-]
-The expression (d+e-min(a,b)) is incorrect.
-
-Because the full Jacobian is the nonzero constant (kappa), every positive
-weighted layer of (J(P,Q)) vanishes. Hence if (d+e>a+b),
-[
+```text
 J(P_d,Q_e)=0.
-]
+```
 
-If (d+e=a+b), then (J(P_d,Q_e)) has weight zero and is therefore a
-constant. At the common torus zero, weighted Euler gives
-[
-aX_0(P_d)_x+bY_0(P_d)_y=dP_d(X_0,Y_0)=0,
-]
-and similarly for (Q_e). Thus the two gradients are both orthogonal to
-the same nonzero vector ((aX_0,bY_0)), so their determinant vanishes at
-that point. Therefore the constant is zero:
-[
-J(P_d,Q_e)=0.
-]
+This is a reduction to a common-power/algebraic-dependence face, not a
+contradiction. At the boundary `d+e=a+b`, the top Jacobian is weighted
+homogeneous of degree zero and therefore constant; weighted Euler vanishing at
+the actual torus residue direction consequently gives the global identity
+`J(P_d,Q_e)=0`. The full constant-Jacobian hypothesis is needed for the
+positive-degree layer argument and for the subsequent lower-layer chain, not
+for this degree-zero inference.
 
-Thus the valid leading conclusion is the familiar one:
-[
-oxed{J(P_d,Q_e)=0.}
-]
-In characteristic zero this gives algebraic dependence of the highest
-weighted forms, and under the usual primitive homogeneous reduction they
-are common powers of one homogeneous polynomial. This is a reduction, not
-a contradiction.
+## 2. Corrected exact control
 
-## 3. Fatal step: lower weighted layers can restore valuation zero
+Use the both-polar chart
 
-The rejected argument claims that once
-[
-J(P_d,Q_e)=0,
-]
-the first nonzero term of the full Jacobian must have negative valuation,
-so the full Jacobian has a pole. This is false.
+```text
+x = z^(-2),
+y = z^(-3) + z + z^6*w,
+```
 
-Use the exact both-polar survivor chart already present in the repository:
-[
-x=z^{-2},qquad y=z^{-3}+z+z^6w.
-]
-Define original source polynomials
-[
-H=y^2-x^3-2x,qquad W=yH^2.
-]
-Their exact expansions begin
-[
-H=z^2+2z^3w+2z^7w+z^{12}w^2,
-]
-so
-[
-v(H)=2,qquad v(W)=v(y)+2v(H)=-3+4=1.
-]
-Thus BOTH (H) and (W) are regular at this both-polar valuation.
+and the polynomial source pair
 
-For weights ((a,b)=(2,3)),
-[
-H_{m top}=y^2-x^3,
-]
-and
-[
-W_{m top}=y(y^2-x^3)^2.
-]
-They vanish at the torus direction ((X_0,Y_0)=(1,1)), and
-[
-J(H_{m top},W_{m top})=0.
-]
+```text
+H = y^2 - x^3 - 2*x,
+W = y*H^2.
+```
 
-Nevertheless the FULL Jacobian is
-[
-oxed{
-J(H,W)=-(3x^2+2)H^2.
-}
-]
-After substitution,
-[
-J(H,W)=-3-12wz-12w^2z^2+O(z^4),
-]
-so
-[
-oxed{v(J(H,W))=0.}
-]
+Direct substitution gives `v(H)=2` and `v(W)=1`, so both source polynomials
+are regular at this valuation. Their highest pieces for weights `(2,3)` are
 
-Therefore the proposed implication
-[
-	ext{common vanishing highest forms and }J(P_d,Q_e)=0
-Longrightarrow
-v(J(P,Q))<0
-]
-is false even when BOTH source polynomials are regular at the same
-both-polar valuation and their highest forms vanish on the actual torus
-direction.
+```text
+H_top = y^2 - x^3,
+W_top = y*(y^2-x^3)^2.
+```
 
-The control is not Keller because (J(H,W)) is not globally constant.
-That distinction is exactly the point: a valid both-polar exclusion must
-use the GLOBAL identity (J(P,Q)=kappa), or an equivalent full
-cancellation-chain constraint, not merely the local valuation of the
-Jacobian.
+Both top pieces vanish at the residue direction `(X0,Y0)=(1,1)`. The
+polynomial highest-form Jacobian is not zero:
 
-## 4. Consequence for the frontier
+```text
+J(H_top,W_top) = -3*x^2*(x^3-y^2)^2.
+```
 
-The proposed theorem "no both-polar missing prime" is NOT proved.
+However it vanishes at `(1,1)`, which is the only branchwise fact used by the
+local cancellation shortcut. The full exact Jacobian is
 
-What survives is only:
+```text
+J(H,W) = -(3*x^2+2)*H^2,
+```
 
-1. regularity at a both-polar valuation forces cancellation of the highest
-   source-weight pieces on the residue direction;
-2. the highest weighted Jacobian layer vanishes;
-3. hence the highest forms are algebraically dependent/common-power at the
-   standard homogeneous scope.
+and substitution has constant coefficient `-3`, hence `v(J(H,W))=0`.
+The exact checker also verifies the two source valuations, the displayed
+highest-form Jacobian, its residue-direction value, the full Jacobian formula,
+and the nonzero substituted constant term.
 
-Those facts are already compatible with the repository's proper-power/RNS
-frontier. The open problem is the entire lower-layer cancellation chain down
-to the constant Jacobian layer.
+Thus the implication
 
-The existing low-index coprime-pole theorem remains valid at its own scope:
-for an actual Keller root chart with coprime pole orders (m,n),
-[
-elemin(m,n)
-]
-is excluded by a global monic-key producer. It does NOT exclude all
+```text
+top forms vanish on the branch
+  and the top Jacobian vanishes on the branch
+  => v(J(P,Q))<0
+```
+
+is false without the global Keller identity. The earlier stronger wording
+`J(H_top,W_top)=0` was an algebraic error and is removed here.
+
+## 3. Frontier consequence
+
+The control does not exclude a both-polar missing place for a Keller pair. It
+does establish a precise stop condition: a valid both-polar proof must use the
+full constant-Jacobian cancellation chain (or another source-global input),
+not only the residue-direction values of the highest forms. The existing
+coprime low-index monic-key theorem remains separate and does not cover all
 both-polar valuations.
 
-## 5. Evidence
+## 4. Verification and evidence class
 
-The companion checker verifies symbolically:
-[
-J(H,W)=-(3x^2+2)H^2,
-]
-[
-J(H_{m top},W_{m top})=0,
-]
-and the substituted Jacobian has nonzero constant coefficient (-3).
+```text
+PYTHONDONTWRITEBYTECODE=1 python3 \
+  research/r30-general-polar-rules/frontier-tr-keller-20260920/check_both_polar_leading_form.py
+```
 
-**Verdict:** proposed Target-B proof rejected; leading common-power reduction
-retained; full both-polar Keller exclusion remains OPEN.
+This is a corrected exact control, not a TR-Keller theorem. The remaining
+classes are the common-power face, `W<0` cancellation and all genuinely
+both-polar Keller source adapters.

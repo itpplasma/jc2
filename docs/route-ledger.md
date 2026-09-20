@@ -3526,3 +3526,14 @@ The exact checker replays two finite-contact examples and an identically
 resonant example. The conclusion is deliberately projective: a component at
 infinity, the native simple-branch/source adapter, the required contact-order
 bound and ramified branches remain open, so this is not a q3 or JC2 closure.
+
+## Corrected both-polar leading-layer audit (20 September 2026)
+
+The first version of the both-polar audit asserted incorrectly that the
+highest-form Jacobian of `H=y^2-x^3-2*x` and `W=y*H^2` was the zero polynomial;
+the exact checker caught that error. After repair, the top Jacobian is
+`-3*x^2*(x^3-y^2)^2`, which vanishes at the residue direction `(1,1)` but not
+identically, while the full pair has `v(H)=2`, `v(W)=1` and
+`v(J(H,W))=0`. Luna review passes this corrected scope. It retires only the
+local branchwise shortcut from top cancellation to a full-Jacobian pole; the
+Keller-specific lower-layer/both-polar problem remains open.

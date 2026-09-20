@@ -6322,6 +6322,20 @@ nodes:
   - research/r30-general-polar-rules/frontier-tr-keller-20260920/03-w0-homogeneous-keller.md
   - research/r30-general-polar-rules/frontier-tr-keller-20260920/03-w0-homogeneous-keller-luna-review.md
 
+- id: R30_NATIVE_TR_KELLER_BOTH_POLAR_LEADING_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-tr-keller-20260920/04-both-polar-leading-form-audit-luna-review.md
+  lane: R30-NATIVE
+  depends_on: [R30_NATIVE_TR_KELLER_WEIGHTED_MIXED_SIGN]
+  statement: "A local branchwise cancellation of the highest weighted forms does not by itself force a pole in the full Jacobian: the corrected both-polar polynomial control has regular source coordinates, top Jacobian zero at the residue direction, and full Jacobian valuation zero."
+  result: "The exact replay verifies v(H)=2, v(W)=1, J(H,W)=-(3*x^2+2)H^2, J(H_top,W_top)=-3*x^2*(x^3-y^2)^2, its value zero at (1,1), and v(J(H,W))=0. The degree-zero weighted boundary is recorded correctly as a global zero identity when the top Jacobian has degree zero."
+  boundary: "The control is deliberately non-Keller and only retires the local branchwise shortcut. It does not refute a full Keller lower-layer argument, exclude both-polar Keller places, close TR-Keller, or imply JC2. Common-power, W<0, and source-global cancellation remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/04-both-polar-leading-form-audit.md
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/check_both_polar_leading_form.py
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/04-both-polar-leading-form-audit-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-tr-keller-20260920/check_both_polar_leading_form.py
+
 - id: R30_Y2_ALL_TAIL_LOW_INDEX_MONIC_KEY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-monodromy-global-20260920/05-uniform-low-index-monic-key-producer-luna-review.md
