@@ -27,3 +27,17 @@ if w == "a4_35":         # (3,5): A4 (ramphoid cusp): p' and q' share a root at 
     run(w, xi^2 + 0*xi, xi^5 + xi^4)
 if w == "a4_36":         # (3,6)? gcd 3 not coprime; use (3,7): p = xi^3, q = xi^7 + xi^6 -> branch (t^3, t^6 + t^7): E-type; instead p = xi^2 + xi^3? keep simple A4 sample: p = xi^2 + 2*xi^3, q = xi^4 + xi^5
     run(w, 2*xi^3 + xi^2, xi^5 + xi^4)
+if w == "cusp_tacnode35":   # (3,5): cusp at xi=1 (p'(1)=q'(1)=0) and tacnode between 2 and -1 as before
+    p = xi^3 - 3*xi; c = list(var('c0 c1 c2 c3'))
+    qq = xi^5 + c[3]*xi^3 + c[2]*xi^2 + c[1]*xi + c[0]
+    eqs = [qq(xi=2) - qq(xi=-1), diff(qq, xi)(xi=2)*p.derivative()(-1) - diff(qq, xi)(xi=-1)*p.derivative()(2), diff(qq, xi)(xi=1), c[0] == 0]
+    sol = solve(eqs, c, solution_dict=True)[0]; run(w, p, S(str(qq.subs(sol))))
+if w == "two_tacnodes45":   # (4,5): p = (xi^2-1)(xi^2-4): tacnodes on the pairs (1,-1) and (2,-2)
+    p = xi^4 - 5*xi^2 + 4; c = list(var('c0 c1 c2 c3'))
+    qq = xi^5 + c[3]*xi^3 + c[2]*xi^2 + c[1]*xi + c[0]
+    eqs = [qq(xi=1) - qq(xi=-1), diff(qq, xi)(xi=1)*p.derivative()(-1) - diff(qq, xi)(xi=-1)*p.derivative()(1), qq(xi=2) - qq(xi=-2), diff(qq, xi)(xi=2)*p.derivative()(-2) - diff(qq, xi)(xi=-2)*p.derivative()(2)]
+    sols = solve(eqs, c, solution_dict=True)
+    if sols: run(w, p, S(str(qq.subs(sols[0]))))
+    else: print("== two_tacnodes45: no solution", flush=True)
+if w == "e6_cusp45":        # (4,5): E6 at 0 (p' double root, q' triple root) plus a cusp at 1
+    p = ((xi^2)*(xi - 1)).integral(); q = ((xi^3)*(xi - 1)).integral(); run(w, p, q)
