@@ -3957,3 +3957,25 @@ infinite-order degree-zero boundary divisor and a Picard contradiction. The
 consumer is source-compatible under its stated spreading hypotheses, but no
 actual Keller source has yet been shown to produce the required lift; genus
 zero and automorphism strata remain uncovered.
+
+## A0 global missing-curve realization (20 September 2026)
+
+The A0/07 packet has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/A0/08-luna-review-global-missing-curves.md`.
+Under the A0-04/A0-05 source and saturation hypotheses, the socle and normal
+connection decompose by the actual normalized missing curves; finite
+pushforward costalks exclude point-supported defects, and the de Rham shift
+forces each normalized missing curve to be `A^1` while producing the stated
+normal quotient basis. The extension across exceptional points is still
+conditional on A0-05 holonomicity/saturation, and restricted-primitive
+vanishing remains the A0 bridge.
+
+## B0 Euler continuation (20 September 2026)
+
+The B0/10 packet has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/B0/11-luna-review-continuation.md`.
+After centering, its Euler identities, finite spectral cutoff, source-field
+adapter and inverse consumer pass for genuine polynomial Keller pairs. The
+remaining bridge is unchanged: the proper-power RNS residual has not been
+shown to force the spectral annihilator or target membership of the canonical
+potential.

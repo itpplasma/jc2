@@ -7644,6 +7644,48 @@ blocked_inferences:
   - research/frontier-parallel-20260920/E-GENERIC/04-two-orbit-picard-obstruction.md
   - research/frontier-parallel-20260920/E-GENERIC/05-luna-review-two-orbit-picard.md
 
+- id: R30_A0_GLOBAL_MISSING_CURVE_REALIZATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/08-luna-review-global-missing-curves.md
+  lane: R27-B
+  depends_on: [R30_A0_OPEN_SOURCE_CODIFFERENT_ADAPTER]
+  statement: >-
+    Under the actual normalization/open-source and saturation hypotheses, the
+    socle and normal connection decompose by normalized missing curves; finite
+    pushforward costalks remove point-supported defects, and the source
+    de Rham shift forces every normalized missing curve to be A^1.
+  result: >-
+    Residue degrees, finite ramification, cusps, tangencies and multiple
+    preimages are retained, and the connecting classes give the stated normal
+    quotient basis.
+  boundary: >-
+    Extension across exceptional points still uses the A0-05 holonomicity and
+    saturation input; restricted-primitive vanishing is not proved, so A0 is
+    open.
+  files:
+  - research/frontier-parallel-20260920/A0/07-global-missing-curve-realization-and-polynomial-classes.md
+  - research/frontier-parallel-20260920/A0/08-luna-review-global-missing-curves.md
+
+- id: R30_B0_EULER_CONTINUATION_SPECTRAL_CONSUMER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/11-luna-review-continuation.md
+  lane: R30-B0
+  depends_on: [R30_B0_EULER_POTENTIAL_MEMBERSHIP, R30_B0_EULER_PRIMITIVE_FIELD_ADAPTER]
+  statement: >-
+    After centering a polynomial Keller pair, the Euler identities and finite
+    spectral cutoff characterize target membership of the canonical potential,
+    and the source-field/right-inverse consumer is valid.
+  result: >-
+    The stated degree cutoff follows from top-H cancellation, with the
+    convention that the larger weight is used; rational controls remain
+    explicitly outside scope.
+  boundary: >-
+    The proper-power RNS residual has not been shown to force the spectral
+    annihilator, target membership, or degree one.
+  files:
+  - research/frontier-parallel-20260920/B0/10-continuation-integration-and-exact-gap.md
+  - research/frontier-parallel-20260920/B0/11-luna-review-continuation.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR

@@ -25,6 +25,12 @@ work and never promote an author result without fresh Luna review.
   reviewed open-immersion, local `T=S[1/a]`, codifferent and height-one
   saturation adapter. The global annihilation step remains open; tangential
   derivatives can kill the normal class in total de Rham cohomology.
+- **A0 missing-curve realization.** A0/07--08 independently pass with scope:
+  the actual missing normalizations, socle residue degrees, generic normal
+  connections and finite-pushforward costalk calculations give the stated
+  `A^1` normalization and normal de Rham basis, conditional on the A0-05
+  saturation/no-point-submodule input. Extension across exceptional points
+  and restricted-primitive vanishing remain open.
 - **Euler-potential consumer.** B0/07 is independently reviewed
   `PASS-WITH-SCOPE`: membership of its exact Euler potential `S` in
   `C[P,Q]` is equivalent to polynomial invertibility and gives all four
@@ -36,6 +42,11 @@ work and never promote an author result without fresh Luna review.
   source field, and `C[x,y] intersect C(P,Q)=C[P,Q]` follows from pullback
   gcd preservation. This is a field adapter only; it does not put `S` in the
   target field or lower the extension degree.
+- **Euler continuation.** B0/10--11 independently pass with scope: after
+  centering, the Euler derivation's finite spectral annihilator is equivalent
+  to target membership of the canonical potential, with a finite degree
+  cutoff and a valid source-field/right-inverse consumer. The proper-power
+  RNS residual has not been shown to force that annihilator.
 - **Native/RNS filters.** Mixed-sign pruning, recurrence/resonance,
   approximate-root and deep-jet screens, the Hamiltonian image sieve and
   saturated-seed Poisson-content lemma pass at their stated scopes. R17's
