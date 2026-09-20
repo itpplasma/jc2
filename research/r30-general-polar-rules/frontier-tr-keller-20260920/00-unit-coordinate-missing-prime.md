@@ -23,11 +23,13 @@ cancellation). Equivalently: if x is integral at a missing place where y is
 polar, then at least one of P,Q is resonant at that place.
 
 **Claim B (not proved).** The resonant mixed-sign places cannot occur for
-Keller pairs either; or, if they occur, the first polar power sum of the
-polar coordinate is still forced to have a pole whose principal part is
-incompatible with ∂_U Tr = Tr ∘ D_U.
+Keller pairs either; or the LOWER coordinate-trace pole already forced by
+M1 at such a missing branch is incompatible with the two Keller derivations
+∂_U Tr = Tr ∘ D_U and ∂_V Tr = Tr ∘ D_V.
 
-Claim A is the content of this packet. Claim B is refined in 01.
+Claim A is the content of this packet. Claim B is refined in 01. The task is
+not to re-prove existence of a trace pole: M1 already supplies one below
+degree N at its reviewed scope.
 
 ## ESTABLISHED
 
@@ -44,6 +46,33 @@ Claim A is the content of this packet. Claim B is refined in 01.
   pole is locally exact. F_m=(x, x y^m + y) is the mandatory stress test.
 - Note 112, EXACT-COMPUTATION-SCOPED: G_N=(x y, y^N) kills lowering the
   detector range without using kappa.
+
+## Trace boundary: Newton identities are weaker than M1
+
+There is an elementary field-theoretic sanity check. Let R be a DVR in K,
+let L/K have degree N, let S be the integral closure of R in L, and let q be
+a prime of S. If v_q(y)<0, then at least one power sum
+
+    Tr_(L/K)(y^j),  1<=j<=N,
+
+does not lie in R. Indeed, if all N power sums were in R, Newton identities
+would put every coefficient of the characteristic polynomial of multiplication
+by y in R. Then y would be integral over R, hence lie in S and have
+nonnegative valuation at every q, contradiction.
+
+The upper bound N is sharp for this elementary argument. With K=C((pi)) and
+alpha^N=pi^(-1), one has
+
+    Tr(alpha^j)=0 for 1<=j<N,
+    Tr(alpha^N)=N pi^(-1).
+
+Thus Newton identities alone do NOT force a pole below N. In the actual
+quasi-finite plane normalization, reviewed M1 is stronger: a missing branch
+already forces a pole in one of the LOWER coordinate traces 1<=j<N.
+Accordingly the native endgame is now precisely Keller-specific regularity
+or incompatibility of that M1 pole, especially on the resonant mixed-sign
+and both-polar classes. Do not spend a new lane merely proving that some
+power trace has a pole.
 
 ## Proof of Claim A
 
