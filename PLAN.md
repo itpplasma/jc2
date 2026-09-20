@@ -70,6 +70,9 @@ more bounded cases or compatible identities are accumulated.
    The R28 native polar-torsion decomposition and supplied-time annihilator
    criterion also have an independent scoped pass; they still require a
    source-specific rational time and nonzero distinguished class.
+   The R28 generic-time dichotomy and the face-root residue filter likewise
+   pass at their stated hypotheses; the latter is a documented silent
+   observable, not a closure of the remaining infinity places or de-Rham class.
    The R28 all-order native variational gauge now has an independent scoped
    pass; it rectifies finite jets after a mate is assumed but does not imply
    complete flow, polynomial inversion or a new source obstruction.

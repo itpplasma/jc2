@@ -1922,39 +1922,41 @@ nodes:
   - research/r28-integrable-systems/review-20260920-luna-native-polar-torsion.md
 
 - id: R28_GENERIC_TIME_DICHOTOMY
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R28
   owner: master
-  review: pending
+  review: research/r28-integrable-systems/review-20260920-luna-generic-time-dichotomy.md
   cross_model_review: research/r28-integrable-systems/review-20260919-sonnet-generic-time-dichotomy.md
   depends_on:
   - R28_COMPLETE_NATIVE_POLAR_TORSION
   statement: For primitive P with constant field C(P), the canonical relative differential eta_P defined by eta_P(J(P,-))=1 is -dx/P_y=dy/P_x. A rational Hamiltonian time exists iff eta_P is rationally exact; a polynomial mate exists iff in addition the resulting vertical polar class vanishes.
-  result: This separates the P-only generic de-Rham obstruction from the later affine vertical-descent obstruction. The submersion P=x+x^2y^2 has eta_P=dz/(p-z^2) and therefore no rational time.
+  result: Luna Max independently passes the canonical time form, exactness equivalence and conditional vertical-descent criterion. This separates the P-only generic de-Rham obstruction from the later affine vertical-descent obstruction. The submersion P=x+x^2y^2 has eta_P=dz/(p-z^2) and therefore no rational time.
   boundary: Exactness of eta_P and its vertical polar class remain unknown for a general RNS survivor.
   files:
   - research/r28-integrable-systems/03-generic-time-dichotomy.md
   - research/r28-integrable-systems/check_generic_time_dichotomy.py
   - research/r28-integrable-systems/review-20260919-sonnet-generic-time-dichotomy.md
   - research/r28-integrable-systems/review_20260919_sonnet_generic_time_dichotomy.py
+  - research/r28-integrable-systems/review-20260920-luna-generic-time-dichotomy.md
 
 - id: R28_RNS_FACE_TIME_RESIDUE_SILENT
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R28
   owner: master
-  review: pending
+  review: research/r28-integrable-systems/review-20260920-luna-rns-face-time-residue.md
   cross_model_review: research/r28-integrable-systems/review-20260919-sonnet-rns-face-time-residue.md
   depends_on:
   - R28_GENERIC_TIME_DICHOTOMY
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
   statement: On every split branch above a nonzero simple R24 face root, the canonical time form satisfies ord_t eta_P=Delta-2>=2, so its residue vanishes identically there.
-  result: The most obvious generic-time residue observable is silent on the same face-root cluster driving R24 leakage; other infinity places and the second-kind de-Rham class remain.
+  result: Luna Max independently passes the chart identity, branch separation, order computation and residue vanishing. The most obvious generic-time residue observable is silent on the same face-root cluster driving R24 leakage; other infinity places and the second-kind de-Rham class remain.
   boundary: Does not imply eta_P is exact or that all infinity residues vanish.
   files:
   - research/r28-integrable-systems/04-rns-face-time-residue.md
   - research/r28-integrable-systems/check_rns_face_time_residue.py
   - research/r28-integrable-systems/review-20260919-sonnet-rns-face-time-residue.md
   - research/r28-integrable-systems/review_20260919_sonnet_rns_face_time_residue.py
+  - research/r28-integrable-systems/review-20260920-luna-rns-face-time-residue.md
 
 - id: R28_NEWTON_EDGE_TIME_RESIDUE_FILTER
   status: AUTHOR-PROOF

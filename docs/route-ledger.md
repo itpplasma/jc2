@@ -95,6 +95,22 @@ rational primitive. The 196-check replay and the `(d,k)=(6,5)` control pass.
 The result remains conditional on a rational time and a nonzero distinguished
 class `[1]`; it does not supply either uniformly for an RNS source.
 
+## R28 generic-time dichotomy (20 September 2026)
+
+An independent Luna Max review passes the canonical relative time form, the
+rational-exactness equivalence, and the conditional vertical-polar descent
+criterion. The 13-check replay and the non-exact submersion controls pass. The
+source-uniform tasks—exactness of `eta_P` and vanishing of its distinguished
+vertical class for a general RNS source—remain open.
+
+## R28 face-time residue filter (20 September 2026)
+
+An independent Luna Max review passes the toric chart identity and the
+`delta-2` order calculation, with 19 exact checks. The residue vanishes on the
+reviewed nonzero simple face-root cluster (`delta>=4`), so this observable is
+silent there. Other infinity places, the second-kind class and the source
+adapter remain open.
+
 
 ## R26 demotion (18 September 2026)
 

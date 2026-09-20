@@ -976,13 +976,14 @@ R28_GENERIC_TIME_DICHOTOMY:
   command:
   - python3 research/r28-integrable-systems/check_generic_time_dichotomy.py
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-20'
   files:
     research/r28-integrable-systems/03-generic-time-dichotomy.md: f55bc69adb8e63cf0d01af48db40852a3215172ae5ee375d25bf6198c2764618
     research/r28-integrable-systems/check_generic_time_dichotomy.py: fc0a2981d61542ca8ec8478a1d4c96808f747dbab593290e9aabc10d6472875a
     research/r28-integrable-systems/review-20260919-sonnet-generic-time-dichotomy.md: 88c8e21558c3582e3fbdfd4da71471acd36c358e1e717a478a518701128a69ed
     research/r28-integrable-systems/review_20260919_sonnet_generic_time_dichotomy.py: 9c811c3eed39f095ba138d12f4416d5ca6817d2b688c15f39a9a775ea20e8588
-  provenance: gate-run
+    research/r28-integrable-systems/review-20260920-luna-generic-time-dichotomy.md: 9134782ff6d15478e1cf12344c1dcfc63240853408117e8e04674b6a921ef066
+  provenance: luna-independent-review
   result: PASS
   seconds: 0.25
 R28_NEWTON_EDGE_TIME_RESIDUE_FILTER:
@@ -1004,13 +1005,14 @@ R28_RNS_FACE_TIME_RESIDUE_SILENT:
   command:
   - python3 research/r28-integrable-systems/check_rns_face_time_residue.py
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-20'
   files:
     research/r28-integrable-systems/04-rns-face-time-residue.md: a0cd806c7cd104b17dd9757df1e61c4ce3b160df94eb27b464d8604c0590be5c
     research/r28-integrable-systems/check_rns_face_time_residue.py: 17e393430fc6b81f39581d9f60140f8c8f3462a5a7f92b2697dc61cb911f9361
     research/r28-integrable-systems/review-20260919-sonnet-rns-face-time-residue.md: 23e49b802f2e063bb7a47ff96e2762c5ff9781036572f3a90c5c350727b63f0d
     research/r28-integrable-systems/review_20260919_sonnet_rns_face_time_residue.py: af60e3287e5bf07a5ab0d1b6989481fe600fc37b982354c2dd9307102a47e570
-  provenance: gate-run
+    research/r28-integrable-systems/review-20260920-luna-rns-face-time-residue.md: 7515ae2ec23cd9937bd06f722657f1d34da340b0359fe5f043c7145552000640
+  provenance: luna-independent-review
   result: PASS
   seconds: 0.26
 R29_Q3_FOUR_ONE_ONE_FRONTIER:
