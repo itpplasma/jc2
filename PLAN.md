@@ -467,9 +467,15 @@ Connectivity exclusions need that pencil transport; C/35 is unaffected.
   Euler forces meridian order two or three, and the Coxeter/cubic quotients
   contradict the descended C22/C32 consequences. A fresh Luna review of
   this frozen packet is running; its cubic presentation replay passes.
-  Discovery is now split between nonaffine product/diagonal actions (Astra)
-  and almost-simple residual fixed-point bounds (Sol). Neither is a
-  universal exclusion yet.
+  C/45 now gives an author uniform nonaffine reduction: every primitive
+  B4 image neither affine nor almost simple has meridian fixed fraction
+  at most one fifth, contradicting Euler, and the exclusion survives
+  transitive refinements. A fresh Luna review is running. Together with
+  C/42 this would leave almost-simple primitive quotients for the quartic,
+  not arbitrary nonproper divisors. Sol's almost-simple FPR analysis leaves
+  alternating subset/classical subspace families and an involution equality
+  boundary. Astra is attacking that boundary after Sol isolated the exact
+  fixed-set incidence; do not assume powers of braid generators braid.
   Do not assume C4 passes to block quotients: transport the specific
   transitivity and lattice consequences, or use Euler alone.
   C/38 extends the regular-perfect Euler bounds to reducible complete

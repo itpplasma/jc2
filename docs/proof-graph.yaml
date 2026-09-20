@@ -10460,6 +10460,30 @@ nodes:
   - research/frontier-global-20260920/C/42-affine-primitive-euler.md
   - research/frontier-global-20260920/C/check_cubic_fold.g
 
+- id: C_20260921_NONAFFINE_PRIMITIVE_REDUCTION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  statement: >-
+    Every faithful finite primitive B4 image which is neither affine nor
+    almost simple has standard-meridian fixed-point fraction at most 1/5.
+    Its quartic Euler defect is at least two, as is that of every transitive
+    refinement up to the positive fiber multiplier.
+  result: >-
+    Normal generation forces nontrivial top projection in product actions;
+    diagonal cosets are counted with their common multiplier. The two-factor
+    swap case uses the noninvolutory meridian, since an involutory B4 image
+    is a solvable S4 quotient. Regular perfect cases use the C/34 argument.
+  boundary: >-
+    Uses the classical O'Nan--Scott theorem and the explicit source Euler
+    input. Bounded A5 controls do not prove the universal counting argument.
+    Fresh independent review is pending. Almost-simple images remain open.
+  files:
+  - research/frontier-global-20260920/C/45-nonaffine-primitive-reduction.md
+  - research/frontier-global-20260920/C/check_nonaffine_primitive.py
+
 - id: C_20260920_LOCAL_RETENTION_EULER
   status: AUTHOR-PROOF
   review: pending
