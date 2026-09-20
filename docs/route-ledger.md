@@ -3703,6 +3703,19 @@ filter, not a source adapter or JC2 closure. See
 `frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/` and proof
 graph node `R30_SMOOTH_COMPANION_RIGIDITY_FILTER`.
 
+## Dicritical terminality control (20 September 2026)
+
+The proposed terminality bridge is not valid for an arbitrary SNC
+compactification. Blowing up two smooth points of an existing finite
+dicritical boundary component leaves the original \(\mathbb A^2\), the target
+map and its constant-Jacobian identity unchanged, but adds two boundary
+leaves and raises the dicritical valence. Thus tree topology and the Keller
+identity do not force terminality. A usable replacement would need a fixed
+relatively minimal compactification plus a theorem distinguishing essential
+polar support from removable exceptional attachments; neither follows from
+the current endpoint record. See
+`frontier-survivor-gluing-20260919/190-dicritical-terminality-countercontrol/`.
+
 ## Path E high-genus / infinity logarithmic-lift route (20 September 2026)
 
 The high-genus path now has an independent Luna Max review at its stated
