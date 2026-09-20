@@ -294,3 +294,28 @@ Records resolved live through the Crossref or zbMATH Open APIs on 20 September 2
 | Cassou-Noguès 2011 | CRM Proc. Lecture Notes 54, 1-19, `10.1090/crmp/054/01` (bibliographic) | Newton trees at infinity of plane curves, the input for Zariski-van Kampen presentations of complements | Not read |
 | Miyanishi, Sugie 1980 | Osaka J. Math. 17, 339-362, zbMATH 0457.13006 (bibliographic) | Generically rational polynomials | Not read |
 | Alpöge with Claude Fable 5, July 2026; T. Tao, 21 July 2026; Gao 2026 | https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/ ; arXiv:2608.00222 | The Jacobian conjecture is false in dimension three and above; the plane case is explicitly stated to remain open; the three-variable map is the repository control (`docs/control-normalization.md`, `research/cx-20260910/README.md`) | No plane counterexample; the mechanism needs unequal degrees (idea pool row 33) |
+
+## One-place-at-infinity strategy collision (20 September 2026)
+
+A current literature check found a likely collision with the low-genus
+one-place direction of the fibre-period packet. Mello--Xavier,
+*Dynamics, points and places at infinity, and the inversion of polynomial
+self-maps of R^2*, Expositiones Math. 38 (2020), states in its abstract that
+by Abhyankar--Moh theory a polynomial local biholomorphism
+`G=(G_1,G_2):C^2->C^2` is injective if `G_1` has one place at infinity.
+The associated review attributes the complex statement to Abhyankar's
+expansion theory and T. T. Moh, *On analytic irreducibility at infinity of a
+pencil of curves*, Proc. AMS 44 (1974), 22--24.
+
+Status here: **SECONDARY / VERIFY AT THEOREM LEVEL BEFORE GRAPH IMPORT.**
+Moh's paper itself establishes persistence of analytic irreducibility in the
+pencil; the exact classical chain from that result plus the Jacobian condition
+to injectivity must be read in the primary sources before use. Until then this
+is a strategic prior-art warning, not a formal premise.
+
+Consequence for research allocation: do not spend frontier effort proving a
+weaker genus-one/genus-two one-place period exclusion. The reviewed period
+condition should instead be tested on positive-genus fibres with at least two
+places at infinity, where its 2g projective-period coordinates may add
+information not already covered by the classical one-place theory.
+
