@@ -192,9 +192,25 @@ remain missing by C/03's full-inverse-image rule.
 
 Thus, under the connectedness hypothesis, (4) forces every missing prime
 to have exactly one place at infinity. At least one exists because it is
-an affine curve finite over a target curve. Applying section 3 to this
-normal-circle-bundle piece also forces its compact normalization to have
-genus zero. Its AFFINE NORMALIZATION is therefore `A1`.
+an affine curve finite over a target curve.
+
+To justify genus zero independently of the finite attachments, let `P_j`
+be the unit normal circle bundle over the smooth strict transform after
+removing small discs at every finite crossing/resolution point and every
+infinity point. The SNC plumbing realizes `P_j` as a connected compact
+codimension-zero Seifert submanifold of `Z_can`, with torus boundary.
+Apply section 2 to `P_j` itself, with all its complementary pieces left
+arbitrary. Killing its boundary torus groups kills the fibre and each
+puncture loop, giving
+
+    pi_1(Z_can) ->> Q(P_j)
+                = pi_1(compact normalization of E_j).
+
+Thus `Z_can=S3` forces genus zero. This argument does not discard finite
+plumbing pieces: they belong to the complement killed by the quotient.
+Together with the one-place conclusion, the AFFINE NORMALIZATION is `A1`.
+This explicit submanifold step is the repair supplied in C/69; fresh
+review of the repaired packet is pending.
 
 This does not identify a singular prime with its normalization or give a
 disc neighborhood in the unresolved surface. A cusp can invalidate that
