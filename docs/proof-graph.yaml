@@ -8891,7 +8891,7 @@ nodes:
 
 - id: UNBLOCK_20260920_FILLED_END_SPHERE_CONSUMER
   status: AUTHOR-PROOF-CONDITIONAL
-  review: research/unblock-round-20260920/boundary-torsion/11-luna-review-filled-end-sphere.md
+  review: research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
   lane: UNBLOCK-TOPO
   depends_on:
   - UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE
@@ -9784,9 +9784,34 @@ nodes:
   - research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md
   - research/unblock-round-20260920/packets/P-INV-A-topology-2.md
 
+- id: UNBLOCK_20260920_COVER_RANK_INTERSECTION_IDENTITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_PLANE_BOUNDARY_HOMOLOGY
+  - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
+  statement: >-
+    For a connected finite cover W~ of the compact target complement core
+    having the homotopy type of a finite 2-complex, once C3 gives b1(W~)=c,
+    the deficit
+    2c-chi(Sigma)-rank H1(partial W~)
+    equals the rank of the intersection map
+    H2(W~)->H2(W~,partial W~).
+  result: >-
+    A positive computed deficit is exactly a nonzero intersection form and
+    therefore excludes realization as a plane-source complement, whose
+    intersection map vanishes by PB.
+  boundary: >-
+    This does not prove that every nontrivial admissible cover has positive
+    deficit. The universal positivity theorem remains open.
+  files:
+  - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
+  - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
+
 - id: UNBLOCK_20260920_COVER_RANK_DEFICIT
-  status: AUTHOR-PROOF
-  review: pending
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
   lane: UNBLOCK-TOPO
   statement: >-
     Exact computation: for the nodal nonproper components of Chau type (r,s) in
@@ -9801,12 +9826,12 @@ nodes:
     complement group is Z, so those rows were already excluded by the
     abelian-complement theorem.
   boundary: >-
-    Exhaustive only in the small cells, sampled elsewhere; for r = 3 the complement
-    group is not yet determined, so the enumeration is a superset of the
-    Keller-relevant monodromies (no survivor transfers down). Under (C3) the
-    deficit equals the rank of the intersection form on H_2 of the abstract cover,
-    which vanishes for a plane complement; that rank identity, not torsion, is
-    the sharp filter. Scripts alongside; not frozen in the gate; not Luna reviewed.
+    The theoretical implication "positive boundary-rank deficit excludes a
+    plane source complement" is independently reviewed. The 11104-cover table
+    itself was not replayed in that review: exhaustive cells retain only their
+    stated finite scope and sampled cells are evidence only. The r=3 affine
+    complement group and retained/special-point bookkeeping remain separate
+    applicability obligations.
   files:
   - research/unblock-round-20260920/torsion/01-resolution-and-plumbing-presentation.md
   - research/unblock-round-20260920/torsion/plumbing_presentation.py
@@ -9814,21 +9839,19 @@ nodes:
   - research/unblock-round-20260920/torsion/02_cover_homology.py
   - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
 - id: UNBLOCK_20260920_RETAINED_FILLED_BOUNDARY_SPHERE
-  status: AUTHOR-PROOF
-  review: pending
+  status: CONDITIONAL
+  review: research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
   lane: UNBLOCK-TOPO
   statement: >-
-    Condition (C6): for a Keller pair, the closed graph manifold Z_rho obtained from
-    the mu-fold cover of the boundary manifold of closure(S_F) union L_infinity by
-    removing the retained pieces and Dehn-filling their ends is the 3-sphere,
-    because it bounds the compact contractible core of A^2 whose complement is a
-    product neighbourhood of infinity. It implies H_1(Z_rho) = 0 (a determinant
-    equal to plus or minus one) and subsumes the link-filling theorem; S^3 is
-    rigid among graph manifolds, so (C6) is decidable by plumbing calculus.
+    Conditional consumer: if the assembled source-labelled retained/missing
+    filling is identified relative to its boundary with a standard compact
+    core of C^2 whose exterior is S3 x [0,infinity), then the filled boundary
+    Z_rho is S3.
   boundary: >-
-    Two steps still need written proofs: the product structure of the end via a
-    proper semialgebraic exhaustion whose level set is Z_rho, and the bookkeeping
-    of retained sheets that escape at special points. Not Luna reviewed.
+    The relative source-end identification and the complete attachment
+    bookkeeping through special escaping/retained ends are unproved. PB gives
+    homology only, not boundary fundamental group or diffeomorphism type. C6
+    is not yet an available necessary condition for arbitrary Keller data.
   files:
   - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
 candidate_bypass_edges:
