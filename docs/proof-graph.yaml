@@ -9166,6 +9166,30 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/02-meridional-link-group-exclusion.md
   - research/unblock-round-20260920/boundary-torsion/03-luna-review-meridional-link-group-exclusion.md
   - research/unblock-round-20260920/boundary-torsion/03-luna-review-exact-boundary-cover-controls.md
+- id: UNBLOCK_20260920_CYCLIC_BRAID_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/05-luna-review-cyclic-braid-adapter.md
+  lane: UNBLOCK-ROUND
+  depends_on: [UNBLOCK_20260920_MERIDIONAL_LINK_FILLING_OBSTRUCTION]
+  statement: >-
+    For a reduced affine plane divisor with a monic finite projection and one
+    fixed braid framing, if every finite braid is a literal common power of one
+    braid, affine van Kampen identifies its marked component-meridian group
+    with the closure of the gcd power. The sector v^n=h(u) gives torus-link
+    groups and is therefore consumable by the reviewed meridional filling
+    obstruction under its source-cover hypotheses.
+  result: >-
+    The gcd/Bézout quotient, axis filling, component-orbit and meridian
+    identifications pass. The family v^3=u^2(u-1)^6 is a checked trefoil
+    instance; u=t^3, v=t^4+t^2 is a fixed-frame noncyclic control.
+  boundary: >-
+    Common-power braid monodromy is sufficient, not necessary. The first
+    universal gap is proving that an arbitrary polynomial Keller nonproper
+    divisor admits such a projection or another meridian-preserving link
+    adapter. No arbitrary nonabelian complement or JC2 closure follows.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/04-astra-cyclic-braid-adapter.md
+  - research/unblock-round-20260920/boundary-torsion/05-luna-review-cyclic-braid-adapter.md
 - id: UNBLOCK_20260920_B0_EQUILIBRIUM_ROUTE_CLOSED
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/02-luna-review-b0-equilibrium-route.md

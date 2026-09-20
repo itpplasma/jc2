@@ -4754,6 +4754,13 @@ controls, finite trefoil fillings, normalization checks, and mutation rejects.
 It does not extend the link-group adapter, and its finite-degree enumeration
 is not an all-degree classification.
 
+The cyclic-braid adapter is now independently reviewed with scope in
+`UNBLOCK_20260920_CYCLIC_BRAID_ADAPTER`. Literal common-power monodromies for
+a monic projection reduce by gcd/Bézout to a closed-braid marked complement;
+the family `v^n=h(u)` is included. A cusp/node curve gives a fixed-frame
+noncyclic control. This is a sufficient sector only: no arbitrary
+Keller-divisor projection or universal meridian-preserving adapter follows.
+
 `research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md`
 has an independent Luna `PASS-WITH-SCOPE` in
 `29-cusp-component-normalization-and-nonproper-ramification-luna-review.md`.
