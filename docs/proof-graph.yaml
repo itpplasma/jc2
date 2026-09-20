@@ -8779,6 +8779,17 @@ nodes:
   - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/02-all-strata-logarithmic-source-lifting.md
   - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/05-luna-review-all-strata-source-lifting.md
 
+- id: E_20260920_SINGLE_MULTIPLIER_DEFECT_AUTHOR
+  status: AUTHOR-PROOF
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect-luna-review.md
+  lane: E
+  depends_on: [E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_DI]
+  statement: Assuming the all-fibre interpolation input, a single original-source polynomial multiplier reaches arbitrary relative classes; transporting a nonflat witness through the bounded connection has moment exactly -h(P)*Lambda(g).
+  result: Independent Luna review passes the Ore-adjoint and moment calculations conditionally on the stronger all-fibre DI packet. The source-access claim is therefore conditional on verifying finite freeness and base saturation for each module used, especially M_star.
+  boundary: The packet does not prove those module hypotheses, existence of a nonflat witness g with Lambda(g) != 0, a bounded primitive, Lambda vanishing, or E/C0/JC2 closure. The meromorphic commutator representative must be interpreted through its regular comparison class.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
@@ -8794,20 +8805,6 @@ candidate_bypass_edges:
 - from: P1_R15_PUNCTURE_IMAGE
   via: P2_R15_BOUNDARY
   to: ARBITRARY_DEGREE_LAST_ROW
-
-
-- id: E_20260920_SINGLE_MULTIPLIER_DEFECT_AUTHOR
-  status: AUTHOR-PROOF
-  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect-luna-review.md
-  lane: E
-  depends_on: [E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_DI]
-  statement: Assuming the all-fibre interpolation input, a single original-source polynomial multiplier reaches arbitrary relative classes; transporting a nonflat witness through the bounded connection has moment exactly -h(P)*Lambda(g).
-  result: Independent Luna review passes the Ore-adjoint and moment calculations conditionally on the stronger all-fibre DI packet. The source-access claim is therefore conditional on verifying finite freeness and base saturation for each module used, especially M_star.
-  boundary: The packet does not prove those module hypotheses, existence of a nonflat witness g with Lambda(g) != 0, a bounded primitive, Lambda vanishing, or E/C0/JC2 closure. The meromorphic commutator representative must be interpreted through its regular comparison class.
-  files:
-  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect.md
-
-
 blocked_inferences:
 - id: nonzero_resonance_increment_is_total_obstruction
   status: REFUTED
