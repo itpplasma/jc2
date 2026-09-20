@@ -4664,3 +4664,13 @@ Source: `research/unblock-round-20260920/` (author packets with Opus adversarial
 None of these changes unrestricted JC2 status. The B0/29 bridge is a
 mechanism candidate; C0/14 is chiefly a no-go against a weak E mechanism.
 
+- **C0/15 single-multiplier access — REVIEW WITH /14, THEN RETIRE THE
+  INTERPOLATION CLOSER.** AUTHOR-PROOF. Formal adjunction converts the /14
+  differential interpolation into one polynomial multiplier accessing
+  arbitrary relative classes on the original source, but the attempted
+  bounded transport has exact moment `-h(P) Lambda(g)`. If reviewed, this
+  closes higher-order interpolation, multiplier access and annihilator
+  adjustment as independent ways to force the distinguished class to zero.
+  Reopen only with a genuinely independent whole-plane identity killing that
+  moment or a different source obstruction.
+
