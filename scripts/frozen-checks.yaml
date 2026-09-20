@@ -3294,3 +3294,11 @@ R30_U1_RELATIVE_POLAR_DELTA_REPLAY:
     research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/179-u1-relative-polar-delta-luna-review.md: 6a55ae37ff514f829306cdd1c18296eca73b43ca4eca291449feee357d0d4bd0
   provenance: gate-run
   result: PASS
+
+R30_E_EXACT_CONTROLS:
+  cap_seconds: 60
+  command:
+  - python3 research/r30-general-polar-rules/path-e-high-genus-20260920/e_exact.py
+  - --self-test
+  cwd: .
+  expect: AUTHOR_EXECUTED_EXACT_CONTROLS
