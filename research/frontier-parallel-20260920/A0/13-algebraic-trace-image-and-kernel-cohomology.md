@@ -4,12 +4,20 @@
 Historical novelty: **NOVELTY-UNRESOLVED**.
 
 Initial live main in this continuation: `0b29f37d47a931aa0812acb6a8a42151d15ba253`.
-Pre-write refresh: `b3543966b38486504e53e605f72135169e770931`.
+Original pre-write refresh: `b3543966b38486504e53e605f72135169e770931`.
 The comparison adds C0/E material, not changes to A0-04/05/09/10/11.
 This integrates the previously delivered but unpushed algebraic trace-image
 attachment. It does not claim that the earlier local artifact commits were
 remote commits. A0-12's source-kernel review and the live PLAN were read.
 Only the authorized A0 directory is written; no dashboard is promoted.
+
+Repair checkpoint: `b8db915e193164d7888dc6a4f56e4307e4105d0e`.
+The incoming `14-luna-review-algebraic-trace-image.md` accepts the stated
+results with a required finite-flat proof repair. Section 2 now inserts that
+Cohen--Macaulay/Auslander--Buchsbaum argument explicitly, rather than relying
+on height-one information alone. The same argument was already supplied in
+A0-14 Section 9. No theorem or hypothesis is strengthened by this insertion;
+no independent review of this edited version is claimed.
 
 ## 1. Quantified result and exact dependency change
 
@@ -62,12 +70,20 @@ close A0. This is a dependency bypass, not a terminal JC2 theorem.
 
 Fix an actual missing E over h_i, and put f=[C(E):C(V(h_i))]. Its height-one
 prime I=p_E is the rank-one reflexive ideal O_X(-E) in the normal affine S.
-It is finite over S and over A. Grouping its height-one DVR lattices by the
-target primes identifies it with the intersection of its target height-one
-localizations. Thus I is A-reflexive. The same applies to S. Reflexive finite
-modules on the regular surface Spec(A) are locally free; Quillen--Suslin
-makes them free over A, of rank mu. This is the finite-divisorial adapter
-of A0-10, at D=-E; no freeness of B over A is assumed.
+It is finite over S and over A. We prove finite local freeness over A with
+codimension two INCLUDED. The normal surface S is Cohen--Macaulay. A coherent
+reflexive S-module I has depth two at every closed point and is therefore
+maximal Cohen--Macaulay there. At a maximal target ideal m, the two regular
+parameters of A_m form a system of parameters in every S_q above m: the
+finite fiber is zero-dimensional and dim S_q=2. They are consequently
+I_q-regular. Regularity can be checked at all these localizations, giving
+depth_(A_m) I_m=2. Auslander--Buchsbaum over the regular local ring A_m
+makes I_m free. The same reasoning applies to S itself. Thus I and S are
+finite locally free A-modules, not merely locally free in codimension one.
+Quillen--Suslin makes them free over A, of rank mu. This is the repaired
+finite-divisorial adapter of A0-10, at D=-E; no freeness of B over A is
+assumed. Height-one lattices are used below to compute determinants, not as
+a substitute for this depth argument.
 
 Trace duality identifies I^vee={z in L:Tr(zI) subset A} with Hom_A(I,A),
 and likewise for S. BOTH halves of these frames lie in the original B.
@@ -286,8 +302,8 @@ image is the ENTIRE H^2(K0), without a C0 intersection-module input.
 
 ## 9. Finite Luna obligations and exact graph boundary
 
-T-L1 reconstruct the finite prime-ideal/reflexive A-module and BOTH polynomial
-trace-dual frames; retain f rather than ef and the O_X(-E) sign.
+T-L1 reconstruct the finite prime-ideal/Cohen--Macaulay A-module argument and
+BOTH polynomial trace-dual frames; retain f rather than ef and the O_X(-E) sign.
 T-L2 verify the Gram derivative and determinant identity globally.
 T-L3 prove the arbitrary-size point-module decomposition and all Koszul indices.
 T-L4 verify localization of Tlog, reducedness of d, and finiteness of the
@@ -298,26 +314,31 @@ K-L2 check both long exact sequences and the entire C^r conclusion.
 K-L3 test the same-image trace-blind combinations without identifying K0
 with Hsat_0.
 
-Proposed effect, pending review: remove the analytic/minimal-intersection
-comparison as a dependency for C0/02's EQUALITY T=Tlog and its trace-kernel
-basis. Do not declare the IC identification, exact branch-count multiplicities,
-all singular trace numerator ideals, C0, E or A0 closed from this alone.
-The independent restricted-primitive annihilation remains OPEN.
+Proposed effect, pending review of the repaired version: remove the
+analytic/minimal-intersection comparison as a dependency for C0/02's EQUALITY
+T=Tlog and its trace-kernel basis. Do not declare the IC identification, exact
+branch-count multiplicities, all singular trace numerator ideals, C0, E or
+A0 closed from this alone. The independent restricted-primitive annihilation
+remains OPEN.
 
 ## 10. Sources and execution
 
 Classical finite-module statements rechecked in primary HTML on this
 continuation: Stacks 0AVB (height-one characterization of reflexivity),
-0AVT (reflexive sheaves on a regular surface are locally free), and
+0AVT (especially the depth property of reflexive sheaves on normal schemes,
+and local freeness on a regular surface), 00R4 (miracle flatness), and
 Quillen--Suslin as in Dicks, arXiv:2112.02272v1, Section 6. The source and
 codifferent hypotheses are reconstructed in Section 2 and in reviewed
 A0-05. The point-module and rational-form results are proved here.
 URLs: https://stacks.math.columbia.edu/tag/0AVB ;
 https://stacks.math.columbia.edu/tag/0AVT ;
+https://stacks.math.columbia.edu/tag/00R4 ;
 https://arxiv.org/html/2112.02272v1 . No novelty claim follows from this search.
 
-No CAS, repository gate, Lean or fresh independent review was executed.
-A new direct Git ls-remote attempt failed with 'Could not resolve host:
-github.com'. Repository writes use the currently exposed GitHub contents
-API. The missing local repository/gate execution is not a PASS. Remote
-verification and exact commit SHAs are recorded by the continuation handoff.
+No CAS, repository gate, Lean or fresh independent review was executed by
+this author. An incoming independent review is cited as an upstream record,
+not claimed as this author's execution. Direct Git ls-remote failed with
+'Could not resolve host: github.com'. Repository writes use the currently
+exposed GitHub contents API. Missing local repository/gate execution is not a
+PASS. Remote verification and exact commit SHAs are recorded by the
+continuation handoff.
