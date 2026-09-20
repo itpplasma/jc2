@@ -23,3 +23,7 @@ Planar bipartite maps with vertex degrees (r, s), a fraction 4/11 of digon faces
 ## 4. Evidence
 
 `t3_lowindex_10.log`: none of the 28 covers of B_4 to index 10 with a fixed sheet is S^3-compatible; the run to index 13 is `t3_lowindex_13.log`. The two Burau covers of degree 342 fail by genus 8, by 17 exceptional missing fillings, and by a missing component with 16 places at infinity.
+
+## 5. A consequence for the pure braid group (input for the stabilizer analysis)
+
+Under T3 every cycle of rho(sigma) of length > 1 has length a multiple of rs on the base sheets, hence at least rs on Omega, with at most two exceptions. So the pure braid A_12 = sigma^2 and all its conjugates act with only fixed points and cycles of length at least rs/2 (6 for the quartic), again with at most two exceptions; in particular no conjugate of A_12 has a 2-, 3-, 4- or 5-cycle. Since the conjugates of A_12 generate P_k and P_k acts transitively (C/22), this is a strong constraint on the stabilizer H cap P_k that the finite-image analysis (C/54) can use: the image of every pure generator in the finite quotient has cycle type (1^d, >= rs/2, ...).
