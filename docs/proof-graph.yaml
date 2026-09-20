@@ -10142,11 +10142,15 @@ nodes:
     its universal nontrivial-cover obstruction remains open.
     Previously chosen fillings still need an identification with it. No
     universal C or JC2 closure follows yet.
+    C/28 supplies author target-curve controls against the proposed
+    Nori-defective-to-graph-dual classification; a replacement classification
+    would need genuinely additional actual-Keller hypotheses.
   files:
   - research/frontier-global-20260920/C/01-nori-nodal-exclusion.md
   - research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
   - research/unblock-round-20260920/boundary-torsion/15-luna-review-two-component-torus-link-all-k.md
   - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
+  - research/frontier-global-20260920/C/28-nori-failure-geometry.md
 
 - id: C_20260920_NORI_COPRIME_NODAL_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -10320,6 +10324,72 @@ nodes:
   - research/frontier-global-20260920/C/22-braid-strand-image-obstruction.md
   - research/frontier-global-20260920/C/23-luna-review-braid-strand-obstruction.md
   - research/frontier-global-20260920/C/check_braid_strand_obstruction.py
+
+- id: C_20260920_QUARTIC_PERIPHERAL_TRANSPORT
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_TWO_CUSP_QUARTIC_MARKED_B4
+  statement: >-
+    For the canonical two-cusp quartic in the specified common root frame,
+    the actual peripheral image is <a,c,ba^2b>; the two cusp local images
+    are <a,b> and <a,c^-1bc>, and the node local image is <a,c>.
+  boundary: >-
+    Exact Sage interval transport is author evidence pending independent
+    geometric/code review. Framing, coefficient paths and actual local
+    groups matter; centralizer identities alone would not prove the adapter.
+    No universal cover exclusion follows from these words.
+  files:
+  - research/frontier-global-20260920/C/21-quartic-peripheral-words.md
+  - research/frontier-global-20260920/C/30-quartic-local-subgroups.md
+  - research/frontier-global-20260920/C/check_quartic_peripheral_words.sage
+  - research/frontier-global-20260920/C/check_quartic_local_subgroups.sage
+
+- id: C_20260920_AFFINE_B4_ALL_MODULUS_OBSTRUCTION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  statement: >-
+    For a(x,y)=(x,y+x), b(x,y)=(x-y,y), c(x,y)=(x,y+x-1) on (Z/n)^2,
+    every n>=2 has a nonzero rational character of the point stabilizer
+    annihilating all contained conjugate half-twists. Hence this entire
+    family fails C4, subject to independent review of the author proof.
+  result: >-
+    The punctured-torus cover module and central averaging construct the
+    character, without extrapolating finite ranks. The earlier exact n=3,5
+    computations have independent scoped review in C/25.
+    C/32 gives an author corollary for any full-fold stabilizer whose
+    intersection with the free fold kernel has a proper abelianization
+    lattice, including even moduli and without a contained B3 section.
+  boundary: >-
+    The finite review does not promote the all-modulus proof. This is one
+    explicit action family, not all full-image B4 subgroups or a Keller source.
+  files:
+  - research/frontier-global-20260920/C/29-affine-family-universal-obstruction.md
+  - research/frontier-global-20260920/C/32-braid-abelian-quotient-reduction.md
+  - research/frontier-global-20260920/C/24-affine-braid-residual-control.md
+  - research/frontier-global-20260920/C/25-luna-review-affine-braid-control.md
+  - research/frontier-global-20260920/C/check_affine_braid_residual.py
+
+- id: C_20260920_LOCAL_RETENTION_EULER
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_NORMALIZATION_FILLED_END
+  statement: >-
+    In an affine etale source embedded in the finite normalization, a target
+    fiber over D consists exactly of local-group fixed sheets for which all
+    incident divisor branches are retained. There are no additional smooth
+    exceptional values on D. Stratification then gives an exact source Euler
+    formula from these local counts and the generic retained degrees.
+  boundary: >-
+    Independent review is pending. The quartic specialization depends on the
+    separate author local-group transport. Affineness and the complete missing
+    divisor set are essential. No universal B4 or JC2 contradiction is proved.
+  files:
+  - research/frontier-global-20260920/C/31-local-retention-and-source-euler.md
 
 - id: C_20260920_COMPLEMENT_INTERSECTION_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE

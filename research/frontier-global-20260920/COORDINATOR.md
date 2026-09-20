@@ -18,10 +18,12 @@ Then read only the selected proof, its review, and the dependencies actually
 used. Graph indexing is not a dependency-closure proof. Preserve weaker claims
 when a note, graph entry, and review disagree.
 
-The user has now authorized parallel cheap Luna workers for bounded mechanical
-proof work and independent checks. Earlier no-agent instructions are superseded
-at that scope. The controller owns the difficult global mathematics and all
-authoritative integration. Do not restart the parked local/free-model fleet.
+The user now authorizes Astra-low workers for distinct proof attempts and
+Sol-low if a review is needed. A separate process handles new reviews; finish
+existing frozen reviews without creating duplicate assignments. Earlier
+no-agent instructions and the repository's Astra pause are superseded at this
+scope. Authors never promote their own packets. The controller owns
+integration. Do not restart the parked local/free-model fleet.
 
 ## The mathematical input
 
@@ -158,10 +160,25 @@ polynomial source. Ordinary strand permutations and covering-sheet
 permutations are distinct; `ac^-1` belongs to the fold kernel but only its
 square belongs to `P4`.
 
+The next frozen author inputs are C/21 (actual peripheral words), C/29
+(all-modulus affine-family character), and C/31 (local retention/source Euler).
+C/24 has a scoped independent review in C/25 at moduli 3 and 5; it does not
+review C/29. C/30 transports local singular groups for C/31's quartic use.
+Treat new author packets as conditional until the other review process has
+reconstructed them. C/27 records the residual free-kernel character quotient;
+its positivity is still missing. Do not replace that gap by free-kernel rank.
+C/32 extends the author C/29 character to proper abelianization lattices of
+the fold-kernel stabilizer, through an affine cocycle calculation. Its
+characteristic perfect-quotient control passes all solvable-image filters;
+it is not a C4 survivor or a Keller source. Review C/29 before its corollary.
+
 For Nori-failure classification choose a minimal admissible simultaneous
 resolution or quantify over all possible positive resolutions. Arbitrarily
 adding boundary blowups can manufacture negative margins. No reviewed
 theorem yet classifies all defective actual Keller divisors into braid types.
+The explicit author controls in C/28 already defeat the proposed geometry-only
+graph-dual/cusp-extremal dichotomy. Their remaining applicability limitation is
+that they are polynomial target curves, not actual Keller nonproper sets.
 
 ## Workers, review, and integration
 

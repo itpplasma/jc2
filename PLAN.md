@@ -389,6 +389,10 @@ bounded queue. Current distinct assignments are:
   family at moduli 3 and 5. C/29 supplies an **unreviewed all-modulus proof**
   using a puncture-homology character and central averaging. C/27 isolates
   the remaining full-image quotient, rather than claiming its positivity.
+  C/32 extends C/29 at author scope: full-fold stabilizers with a proper
+  fold-kernel abelianization lattice are excluded. The remaining lattice
+  is all Z^2; its characteristic A5 control shows that solvable-quotient
+  iteration alone cannot finish the theorem.
   C/31 derives exact local retention counts and a source Euler test at
   author scope; its quartic specialization depends on the local transport.
   No inference from quotient fingerprints alone.
