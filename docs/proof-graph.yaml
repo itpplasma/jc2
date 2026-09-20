@@ -10388,34 +10388,37 @@ nodes:
   - research/frontier-global-20260920/C/check_quartic_local_subgroups.sage
 
 - id: C_20260920_AFFINE_B4_ALL_MODULUS_OBSTRUCTION
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/43-luna-review-lattice.md
   lane: UNBLOCK-TOPO
   statement: >-
     For a(x,y)=(x,y+x), b(x,y)=(x-y,y), c(x,y)=(x,y+x-1) on (Z/n)^2,
     every n>=2 has a nonzero rational character of the point stabilizer
     annihilating all contained conjugate half-twists. Hence this entire
-    family fails C4, subject to independent review of the author proof.
+    family fails C4. Fresh review reconstructs the all-modulus character
+    and the full-fold-stabilizer lattice corollary at their algebraic scope.
   result: >-
     The punctured-torus cover module and central averaging construct the
     character, without extrapolating finite ranks. The earlier exact n=3,5
     computations have independent scoped review in C/25.
-    C/32 gives an author corollary for any full-fold stabilizer whose
+    C/32 gives a reviewed corollary for any full-fold stabilizer whose
     intersection with the free fold kernel has a proper abelianization
     lattice, including even moduli and without a contained B3 section.
   boundary: >-
-    The finite review does not promote the all-modulus proof. This is one
-    explicit action family, not all full-image B4 subgroups or a Keller source.
+    The full-fold image and actual retained-half-twist hypotheses must be
+    supplied by the marked source adapter. This is not an exclusion of all
+    full-image B4 subgroups or a proof about every Keller source.
   files:
   - research/frontier-global-20260920/C/29-affine-family-universal-obstruction.md
   - research/frontier-global-20260920/C/32-braid-abelian-quotient-reduction.md
   - research/frontier-global-20260920/C/24-affine-braid-residual-control.md
   - research/frontier-global-20260920/C/25-luna-review-affine-braid-control.md
   - research/frontier-global-20260920/C/check_affine_braid_residual.py
+  - research/frontier-global-20260920/C/43-luna-review-lattice.md
 
 - id: C_20260921_NILPOTENT_FOLD_IMAGE
   status: AUTHOR-PROOF
-  review: pending
+  review: research/frontier-global-20260920/C/44-luna-review-nilpotent-fold.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
@@ -10425,11 +10428,13 @@ nodes:
     abelianization image of its fold stabilizer is trivial if the fold
     image is nilpotent. This includes every action of the t=-1 Burau image.
   boundary: >-
-    The group lemma is elementary, but its C4 application depends on the
-    author C/32 lattice theorem and C/29. Neither is promoted here.
+    The abstract group lemma passed review. The t=-1 row-action sign was
+    repaired after review and awaits fresh confirmation. C/29--32 now have
+    an algebraic scope review; actual marked source hypotheses remain needed.
     No exclusion of arbitrary nonnilpotent fold images follows.
   files:
   - research/frontier-global-20260920/C/41-nilpotent-fold-image.md
+  - research/frontier-global-20260920/C/44-luna-review-nilpotent-fold.md
 
 - id: C_20260921_AFFINE_PRIMITIVE_QUOTIENT
   status: AUTHOR-PROOF

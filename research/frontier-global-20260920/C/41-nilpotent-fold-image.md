@@ -37,15 +37,19 @@ field. On the normalized dual affine plane their generators are
 
     a(x,y)=(x,y+x), b(x,y)=(x-y,y), c(x,y)=(x,y+x-1).
 
-Composition acts rightmost first. The fold generator x0=c a^-1 is the
+These are the C/35 row/right actions: matrix words act left-to-right on
+rows, so the affine map of gh is the map of h after the map of g.
+The fold generator x0=c a^-1 is the
 translation by (0,-1). The other free generator
-z0=(b x0 b^-1)x0^-1 is the translation by (1,0).
+z0=(b x0 b^-1)x0^-1 is the translation by (-1,0).
 Thus the fold image is precisely the additive group F_p^2. These two
 translations commute and generate all its elements, so no classification
 of finite matrix groups is needed. Every transitive action factoring
 through this matrix image has abelian fold image (possibly a quotient),
 and the preceding theorem applies. This is an all-action exclusion
 conditional on C/32, not just an exclusion of the natural affine action.
+The C4 application also requires the marked retained-half-twist hypotheses
+of C/22 (reviewed in C/23); the geometric source adapter is separate.
 
 The displayed affine action faithfully represents the original matrix
 image: a linear map fixing the distinguished vector and acting trivially

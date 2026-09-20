@@ -421,7 +421,8 @@ Connectivity exclusions need that pencil transport; C/35 is unaffected.
   family at moduli 3 and 5. C/29 supplies an **unreviewed all-modulus proof**
   using a puncture-homology character and central averaging. C/27 isolates
   the remaining full-image quotient, rather than claiming its positivity.
-  C/32 extends C/29 at author scope: full-fold stabilizers with a proper
+  C/43 independently reviews C/29 and C/32 at algebraic scope. Full-fold
+  stabilizers with a proper
   fold-kernel abelianization lattice are excluded. The remaining lattice
   is all Z^2; its characteristic A5 control shows that solvable-quotient
   iteration alone cannot finish the theorem.
@@ -457,9 +458,11 @@ Connectivity exclusions need that pencil transport; C/35 is unaffected.
   The live Burau gap is proper finite images and degenerate t^4=1
   parameters, not more actions of these full classical images. Arbitrary
   non-Burau B4 representations and the geometric coverage remain open.
-  C/41 excludes nilpotent fold images, including all actions at t=-1,
-  conditional on C/32. Fresh separate Luna reviews are running on C/40,
-  C/41, and the C/29--32 dependency at frozen main 9d314318.
+  C/41 excludes nilpotent fold images, including all actions at t=-1.
+  C/44 passes the abstract lemma and requests a right-row sign clarification
+  in the Burau application; that clarification is applied and awaits a fresh
+  check. C/43 passes C/29--32 under the full-fold and marked-half-twist
+  hypotheses, not as a universal geometric adapter. C/40 review is running.
   C/42 now excludes all affine primitive block quotients at author scope:
   Euler forces meridian order two or three, and the Coxeter/cubic quotients
   contradict the descended C22/C32 consequences. A fresh Luna review of
