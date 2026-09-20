@@ -4527,3 +4527,21 @@ sharp boundary: when `a != b` and `e >= g`, an explicit three-bracket identity
 puts `1` in the C-linear span of source brackets. This is an exact failure of
 linear-annihilator routes, not a single Jacobian-one pair. The remaining bridge
 is a single-bracket or genuinely P,Q-coupled source-global obstruction.
+
+## B0 band-Poisson candidate (20 September 2026)
+
+The queue candidate `deepseek-cloud__deepseek-flash.task1526` proposed a
+Poisson band decomposition for the RNS equation. Fresh Luna triage killed it
+as stated. With (E=uy\partial_y-vx\partial_x), the exact expansion is
+
+\[
+J(H^r+U,\beta H^s+V)=J(U,V)+x^{ur-1}y^{vr-1}E(W),
+\]
+
+so the packet's later plus-sign recurrence was internally inconsistent. The
+claimed band module (M_\delta=\mathbf C[H]m_\delta) also requires
+\(\gcd(u,v)=1\); for nonprimitive ((u,v)), and when a top component
+vanishes, the asserted rank-one conclusion fails. The thresholded top-band
+calculation is therefore only conditional and supplies no B0 closure. The
+explicit (u=1,v=2,r=2,s=3,U=x,V=y) replay detects the sign error. Preserve
+this as a reusable falsifier for future band/generator proposals.
