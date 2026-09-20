@@ -391,11 +391,12 @@ controls are not counterexamples.
 
 ## Review and execution
 
-- This checkout is the Machine 2 support/review lane. Its coordinator owns
-  PLAN.md, the proof graph, and the route ledger; parallel work is limited to
+- This checkout is the single-machine support/review lane. Its Luna
+  coordinator owns PLAN.md, the proof graph, the route ledger, all exact
+  replay, repair, integration and promotion; parallel work is limited to
   support and review of the B0 and C lanes above.
-- Machine 1 owns the remaining frontier discovery and will pull this policy
-  checkpoint from main before continuing its frontier assignments.
+- A separate Astra frontier agent may continue in this shared directory, but
+  its packets remain unreviewed until frozen and reconstructed by fresh Luna.
 - Luna Max is the active coordinator, author, exact-computation research agent, repairer,
   and mandatory independent reviewer. Every load-bearing result gets a fresh
   Luna Max reconstruction before promotion.
