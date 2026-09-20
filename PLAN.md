@@ -319,7 +319,7 @@ the marked braid adapter.
 
 Machine 2 is unavailable. This machine owns all Luna review, checker replay,
 repair, integration and promotion; existing Luna tasks may run concurrently
-under this controller. Astra frontier work and local/free discovery fanout are
+under this coordinator. Astra frontier work and local/free discovery fanout are
 paused in this lane. The restart contract is
 `research/frontier-global-20260920/COORDINATOR.md`; this section remains the
 bounded queue. Current distinct assignments are:
@@ -338,17 +338,22 @@ bounded queue. Current distinct assignments are:
 - arbitrary-component and arbitrary-infinity Nori intersection/genus ledger:
   `C/06-general-nori-ledger.md`, independently reviewed in `C/11`; now supply
   actual simultaneous resolutions with strict componentwise positivity;
-- exact simultaneous-resolution controls using arbitrarily many translated
-  nodal cubics, with collision and tangency checks:
-  `C/07-translated-nodal-controls.md`;
+- the translated nodal-cubic family is independently reviewed in `C/12`;
+  `C/16-general-translated-nori.md` now proposes the all-coprime-degree,
+  arbitrary-component extension with Nori margin `r-1`, under fresh review;
 - primary-literature scope for Nori and Orevkov, distinguishing an abelian
   Orevkov quotient from the full complement group:
   `C/08-nori-orevkov-primary-scope.md`;
 - compactification-to-complement intersection-form linear algebra, including
-  degenerate boundary spans: `C/09-complement-intersection-ledger.md`.
+  degenerate boundary spans: `C/09-complement-intersection-ledger.md`, reviewed
+  in `C/13` after repairing the target/source Euler notation;
+- the first two-cusp `(3,4)` survivor: identify its full marked group from
+  Claude's actual presentation in `C/14`; no inference from quotient
+  fingerprints or a singularity list alone. Keep the Kulikov control `C/10`
+  and review `C/17` as guards against dropping the plane Euler or Chau inputs.
 
 All `C/` paths above are relative to `research/frontier-global-20260920/`.
-Review packets return frozen evidence; only this controller edits authoritative
+Review packets return frozen evidence; only this coordinator edits authoritative
 state and promotes reviewed results. Refill with distinct review or
 implementation tasks as results arrive, not duplicate invention. Check the
 existing Claude log and new artifacts at coordination checkpoints; its current

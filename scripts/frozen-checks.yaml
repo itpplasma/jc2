@@ -2,8 +2,30 @@ C_20260920_NORMALIZATION_FILLED_END:
   cap_seconds: 30
   command:
   - python3 research/frontier-global-20260920/C/check_normalization_filling.py
+  - python3 research/frontier-global-20260920/C/check_filling_independent.py
   cwd: .
   expect: 'PASS: identity, mixed-crossing mutation, localized negative control'
+
+C_20260920_SIMULTANEOUS_NORI_LEDGER:
+  cap_seconds: 30
+  command:
+  - python3 research/frontier-global-20260920/C/check_general_nori_ledger.py
+  cwd: .
+  expect: 'PASS: 3 global-center rational profiles'
+
+C_20260920_TRANSLATED_NODAL_CUBICS:
+  cap_seconds: 30
+  command:
+  - python3 research/frontier-global-20260920/C/check_translated_nodal_controls.py
+  cwd: .
+  expect: 'PASS:'
+
+C_20260920_COMPLEMENT_INTERSECTION_LEDGER:
+  cap_seconds: 30
+  command:
+  - python3 research/frontier-global-20260920/C/check_complement_intersection_ledger.py
+  cwd: .
+  expect: 'PASS: exact complement rank identity'
 
 R17_ASTRA_RATIONAL_MATE_CLASSIFICATION:
   cap_seconds: 600

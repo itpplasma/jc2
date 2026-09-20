@@ -10127,6 +10127,57 @@ nodes:
   - research/frontier-global-20260920/C/11-luna-review-general-nori-ledger.md
   - research/frontier-global-20260920/C/check_general_nori_ledger.py
 
+- id: C_20260920_TRANSLATED_NODAL_CUBICS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/12-luna-review-translated-nodal.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_SIMULTANEOUS_NORI_LEDGER
+  statement: >-
+    For any finite number of distinct constants a_i with
+    27(a_i-a_j)^2 unequal to 16, the complete divisor with components
+    (v-a_i)^2=u^2(u+1) has abelian complement and cannot be the complete
+    nonproper divisor of a noninvertible Keller map, at any covering degree.
+  result: >-
+    A simultaneous six-center infinity resolution gives each strict component
+    square three and one self-node, so its Nori margin is one. All affine
+    pair intersections are transverse and no affine triple intersections occur.
+  boundary: >-
+    Exact generic translated family, not arbitrary reducible nodal divisors.
+    Tangent differences and coincident components are explicitly excluded.
+    The proposed all-coprime-degree extension in C/16 requires its own review.
+  imported_from:
+  - NORI83-P327
+  files:
+  - research/frontier-global-20260920/C/07-translated-nodal-controls.md
+  - research/frontier-global-20260920/C/12-luna-review-translated-nodal.md
+  - research/frontier-global-20260920/C/check_translated_nodal_controls.py
+
+- id: C_20260920_COMPLEMENT_INTERSECTION_LEDGER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/13-luna-review-intersection-ledger.md
+  lane: UNBLOCK-TOPO
+  statement: >-
+    For a closed oriented smooth four-manifold X, a compact codimension-zero
+    neighborhood N, W=X minus int(N), and V=image H2(N;Q) in H2(X;Q),
+    rank I_W=b2(X)-dim(V)-dim(V intersection Vperp). No vanishing of H1(X)
+    and no nondegeneracy of the restricted boundary span are required.
+  result: >-
+    Excision, the pair sequence and Poincare-Lefschetz duality identify the
+    image of H2(W;Q) with Vperp. Independent exact replay includes degenerate
+    and isotropic boundary spans. The source-Euler notation was repaired and
+    re-reviewed separately from the rank identity.
+  boundary: >-
+    Does not force positive rank for nontrivial covers. Rewriting the rank as
+    2c-chi(Sigma)-b1(boundary Wtilde) requires b1(Wtilde)=c and the separate
+    source Euler identity chi(Wtilde)=mu chi(Wtarget)=1-chi(Sigma), plus the
+    stated compact-core hypotheses. No integral torsion or source realization
+    follows from the rational formula alone.
+  files:
+  - research/frontier-global-20260920/C/09-complement-intersection-ledger.md
+  - research/frontier-global-20260920/C/13-luna-review-intersection-ledger.md
+  - research/frontier-global-20260920/C/check_complement_intersection_ledger.py
+
 - id: UNBLOCK_20260920_COVER_RANK_DEFICIT
   status: EXACT-COMPUTATION-SCOPED
   review: research/unblock-round-20260920/torsion/13-luna-review-cover-rank-replay.md
