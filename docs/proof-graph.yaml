@@ -10161,6 +10161,33 @@ nodes:
   - research/unblock-round-20260920/torsion/09-burau-survivor-and-euler-bound.md
   - research/frontier-global-20260920/C/36-kaliman-pencil-transfer.md
 
+- id: C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
+  statement: >-
+    For an admissible marked finite normalization cover, reconstruct the open
+    source X_(H,R).  A nontrivial cover cannot simultaneously satisfy retained
+    filling pi_1(X_(H,R))=1, H_2(X_(H,R))=0, and trivial fundamental group at
+    infinity; otherwise the reconstructed source is A2 and supplies a Keller
+    counterexample.
+  result: >-
+    Author reduction using the intended Fujita, Ramanujam and purity bridges.
+    It reframes C as a three-condition source-topology incompatibility and
+    places C4, source Euler, and canonical filled-end data on one object.
+  boundary: >-
+    Not independently reviewed. The exact X_(H,R) reconstruction, smoothness
+    and etaleness, classical theorem hypotheses, and the universal exclusion
+    of simultaneous C4/Euler/end conditions are unproved here. This node does
+    not promote any finite Burau computation, fixed-pencil Kaliman condition,
+    or formal conditional consumer to a JC2 theorem.
+  files:
+  - research/unblock-round-20260920/torsion/11-ramanujam-equivalence.md
+  - research/unblock-round-20260920/torsion/10-kaliman-fibre-connectivity-condition.md
+  - research/frontier-global-20260920/C/36-kaliman-pencil-transfer.md
+
 - id: C_20260920_NORI_COPRIME_NODAL_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
