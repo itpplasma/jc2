@@ -192,8 +192,9 @@ Live C obligations:
 - cover projection degree at least three and genuinely noncyclic braid images,
   multiple components, and infinity. The reviewed cyclic-braid adapter closes
   every common-power monic projection sector but is not universal.
-- retain the all-degree nodal-cubic plumbing calculation as an AUTHOR-PROOF
-  calibration pending fresh Luna review. The quadratic-projection sector now
+- retain the all-degree nodal-cubic plumbing calculation as an
+  INDEPENDENT-PASS-WITH-SCOPE cyclic calibration; its retained-sheet
+  contradiction is not a universal nonabelian adapter. The quadratic-projection sector now
   has an INDEPENDENT-PASS-WITH-SCOPE: under the literal irreducible monic
   quadratic and meridian-preserving link-group hypotheses, LF excludes every
   covering degree mu>1. Neither packet supplies the universal marked
@@ -210,6 +211,9 @@ Live C obligations:
 - the filled-end `Z_rho=S3` condition remains only a conditional consumer.
   The source-end relative product identification and complete retained/missing
   attachment bookkeeping are still unproved.
+- the two-component common-slope target has a fresh Luna scope review and
+  remains OPEN: the generation bound is sharp, so the next artifact must be a
+  concrete marked peripheral presentation with retained-sheet filling.
 
 The universal statement “every admissible nonabelian marked factorization
 violates C1--C5” remains OPEN. What is no longer open conceptually is the

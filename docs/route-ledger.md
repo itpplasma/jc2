@@ -5219,3 +5219,10 @@ not a C or JC2 closure.
 ## Torsion lane: rank, not torsion (20 September 2026, evening)
 
 Source: `research/unblock-round-20260920/torsion/`. For four nodal Chau families, 11104 transitive monodromies gave no cover whose boundary first homology has the plane rank 2c - chi(Sigma); torsion-free covers occur but never with the right rank. The handover's expectation that torsion is the uniform obstruction is retired: given (C3) and the rank identity, torsion-freeness is automatic. The live condition is the vanishing of the intersection form of the cover (equivalently the rank identity) and the closed-manifold condition (C6) that the retained-filled boundary cover is S^3. For r = 2 the complement group is Z and the families are excluded by the abelian-complement theorem; for r = 3 the complement group is not yet computed.
+
+The remaining live B0 sign has a fresh Luna scope note at
+`frontier-parallel-20260920/B0/48-luna-review-adjunction-sign-frontier.md`:
+the defect identity is valid, but no source-global sign is known. The C
+two-component common-slope node likewise has a fresh Luna OPEN review at
+`boundary-torsion/05-luna-review-two-component-common-slope.md`; its
+generation inequality is sharp and needs a concrete marked presentation.

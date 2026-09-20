@@ -9650,7 +9650,7 @@ nodes:
 
 - id: B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN
   status: OPEN
-  review: pending
+  review: research/frontier-parallel-20260920/B0/48-luna-review-adjunction-sign-frontier.md
   lane: B0
   depends_on:
   - B0_20260920_CROSS_FACTOR_ADJUNCTION
@@ -9671,6 +9671,7 @@ nodes:
   - research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md
   - research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md
   - research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
+  - research/frontier-parallel-20260920/B0/48-luna-review-adjunction-sign-frontier.md
 
 - id: B0_20260920_CUSP_AGGREGATE_DEFICIT
   status: REFUTED
@@ -9775,7 +9776,7 @@ nodes:
 
 - id: UNBLOCK_20260920_MONODROMY_TWO_COMPONENT_COMMON_SLOPE
   status: OPEN
-  review: pending
+  review: research/unblock-round-20260920/boundary-torsion/05-luna-review-two-component-common-slope.md
   lane: UNBLOCK-TOPO
   depends_on:
   - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
@@ -9786,6 +9787,7 @@ nodes:
   files:
   - research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md
   - research/unblock-round-20260920/packets/P-INV-A-topology-2.md
+  - research/unblock-round-20260920/boundary-torsion/05-luna-review-two-component-common-slope.md
 
 - id: UNBLOCK_20260920_COVER_RANK_INTERSECTION_IDENTITY
   status: INDEPENDENT-PASS-WITH-SCOPE
