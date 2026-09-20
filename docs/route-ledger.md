@@ -2166,6 +2166,37 @@ discriminant, trace/codifferent, and source-cohomology block. Review 156
 repairs the provenance checks and mutates each coordinate behaviorally. The
 fixture is synthetic: no actual Keller pair has yet supplied all fields.
 
+### Y1 actual nonproper source record (Luna review 168)
+
+The source-faithful control in note 168 uses the literal polynomial map
+
+```text
+F(x,y)=(U,V)=(x,y+x*y^2),   J(F)=1+2*x*y.
+```
+
+It is quasi-finite and nonproper but deliberately non-Keller. With `W=x*y`,
+the finite normalization is
+
+```text
+N=C[U,V,W]/(W^2+W-U*V).
+```
+
+The two components over `U=0` are `R=(U,W)` (retained) and
+`E=(U,W+1)` (missing). The target branch is `1+4*U*V=0`, whose source pullback
+is `(1+2*x*y)^2`. On the complements, `T=4*U*V` and `t=2*x*y` satisfy
+`T=t*(t+2)`, so the exact degree-two etale cover has
+
+```text
+Gamma=<a,b | [a,b]=1>,  H=<a,b^2>,  H_fill=1.
+```
+
+The trace/different identities and the complement `H^2` class replay as well.
+Luna review 168 passes the exact checker and its provenance mutations. This
+is a source-faithful actual-plane record, but it is a negative control: the
+missing divisor alone leaves no surviving filling quotient. The first open
+bridge is still an actual hypothetical Keller source to a record carrying a
+surviving filling or nonbounding global obstruction.
+
 ### GF3 filling and Y4 transport
 
 The GF3 checker in note 154 derives the exact index-two Schreier data and

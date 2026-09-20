@@ -2956,3 +2956,19 @@ R30_Y5_POSITIVE_TRANSFER_SCOPE:
     research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md: 6dd15b5d4e9e7a761c519da67f803f83f3b2fe0cd8c6a036561b71114eebd63e
   provenance: gate-run
   result: PASS
+
+R30_Y1_ACTUAL_NONPROPER_SOURCE_RECORD_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/check_y1_actual_nonproper_record.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_ACTUAL_NONPROPER_SOURCE_RECORD_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/168-y1-actual-nonproper-record.md: b79db3192e3220e33bc82c5cd62d547a652a06cf576c3f9719789d1109cb2765
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/check_y1_actual_nonproper_record.py: 44c7a7684b1f8e10d263e919217d314f277ddfbde8571059b288c9e5a4fda666
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-record.json: 0e22f603a87985982ccc17742d83916298fc0aaf891f8f44e2ebe980222a9ff2
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-receipt.json: 5d5f9a437a235ce639b55788eb84d6e11964f6ada01e6a902732495c5f4a3fa1
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-review/168-y1-actual-nonproper-review.md: 9694b1c806136ed681b00cd106d32d6ddf8df50e1830016cee42fce9af5649a8
+  provenance: gate-run
+  result: PASS

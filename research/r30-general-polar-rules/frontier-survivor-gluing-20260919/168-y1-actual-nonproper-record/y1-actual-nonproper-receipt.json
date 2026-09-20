@@ -1,0 +1,47 @@
+{
+  "base_commit": "400859db",
+  "checker_sha256": "44c7a7684b1f8e10d263e919217d314f277ddfbde8571059b288c9e5a4fda666",
+  "complement_group": "Z^2=<a,b>",
+  "cover_degree": 2,
+  "digest_mutation_rejected": true,
+  "elapsed_seconds": 0.029675,
+  "filling_quotient": "1",
+  "first_unsupported_bridge": "actual hypothetical Keller source -> source-labelled record with a surviving filling or nonbounding global obstruction",
+  "full_source_H2_rank": 0,
+  "input_sha256": "0e22f603a87985982ccc17742d83916298fc0aaf891f8f44e2ebe980222a9ff2",
+  "missing_primes": [
+    "M_U"
+  ],
+  "monodromy": {
+    "a": "identity",
+    "b": "transposition"
+  },
+  "nonclaims": [
+    "The source pair is non-Keller and is only a behavioral control.",
+    "The actual missing divisor does not force H_fill to be nontrivial.",
+    "No arbitrary Keller adapter or JC2 conclusion follows."
+  ],
+  "normalization": "smooth degree-two N=C[U,V,W]/(W^2+W-UV)",
+  "note_sha256": "b79db3192e3220e33bc82c5cd62d547a652a06cf576c3f9719789d1109cb2765",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "record_id": "y1-actual-quadratic-nonproper-control-v1",
+  "retained_primes": [
+    "R_U",
+    "R_B"
+  ],
+  "schema": "jc2.y1.actual-nonproper-record-receipt.v1",
+  "source_complement_H2_rank": 1,
+  "source_id": "literal-quadratic-nonproper-v1",
+  "source_mutation_rejected": true,
+  "source_pair_is_keller": false,
+  "source_pair_sha256": "e3b6552047a33fff6f101c6fb56b3a09cdd8f4bcf8d970532fa79ea260b71101",
+  "source_realized": true,
+  "source_subgroup": "<a,b^2>",
+  "status": "PASS_EXACT_ACTUAL_NONPROPER_SOURCE_RECORD_WITH_SCOPE",
+  "trace": {
+    "Tr(1)": 2,
+    "Tr(W)": -1,
+    "different": "2W+1"
+  }
+}

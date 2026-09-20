@@ -5299,6 +5299,22 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-strong-global-control-and-second-cohomology.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/155-y1-common-record/check_y1_common_record.py
 
+- id: R30_Y1_ACTUAL_NONPROPER_SOURCE_RECORD_CONTROL
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-review/168-y1-actual-nonproper-review.md
+  lane: R27-C
+  depends_on: [R30_Y1_COMMON_SOURCE_RECORD_INTERFACE, R30_GLOBAL_RETAINED_MERIDIAN_FILLING]
+  statement: "Populate the Y1 common-record fields from one literal quasi-finite nonproper polynomial-plane source with an actual retained/missing normalization split."
+  result: "For F=(x,y+x*y^2), the smooth normalization N=C[U,V,W]/(W^2+W-UV) has retained R=(U,W), missing E=(U,W+1), branch B=1+4UV, and complement cover T=t(t+2) of degree two. The exact source subgroup is H=<a,b^2> in Gamma=Z^2; filling both retained meridians gives H_fill=1, and the trace/different/cohomology blocks replay."
+  boundary: "Actual source control only and deliberately non-Keller (J=1+2xy). It shows that the common record can be source-faithful and that a missing divisor alone need not leave a filling quotient. It does not supply a Keller source adapter, a surviving global obstruction, or JC2."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/168-y1-actual-nonproper-record.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/check_y1_actual_nonproper_record.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-record.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-review/168-y1-actual-nonproper-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/check_y1_actual_nonproper_record.py
+
 - id: R30_Y1_COORDINATE_KUMMER_VANKAMPEN_ADAPTER_CONTROL
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md
