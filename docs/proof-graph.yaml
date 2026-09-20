@@ -8705,6 +8705,29 @@ nodes:
     OPEN and is the MONO lane's target after the Orevkov and Chau imports.
   files:
   - research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md
+
+- id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR
+  status: AUTHOR-PROOF
+  review: pending
+  lane: E
+  statement: Every C[P]-linear map on a finite free base-saturated source module has a finite-order polynomial
+    D_q-differential realization, with the packet's explicit all-fibre order bound.
+  boundary: No Lambda vanishing, bounded primitive, derivation, or left D_q-divisibility follows. Fresh independent
+    review is required before using this as a no-go for differential representability.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-all-fibre-polynomial-differential-interpolation.md
+
+- id: B0_20260920_CUSP_NONPROPER_RAMIFICATION_AUTHOR
+  status: AUTHOR-PROOF
+  review: pending
+  lane: B0
+  statement: On each normalized component of the special-cancellation cusp, residue degree f_i greater than one
+    forces finite boundary ramification on the actual nonproper set, with R_fin,i at least f_i-1.
+  boundary: Requires fresh review of normalization parameter, affine unramifiedness and Riemann-Hurwitz bookkeeping.
+    It does not bound the finite intersection/contact with A_F and does not eliminate the all-f_i=1 branch.
+  files:
+  - research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
