@@ -157,6 +157,51 @@ statements:
   our_notation: "Free structural facts about the fibration of P for any Keller pair."
   uses: [R18_KALIMAN_IRREDUCIBLE_FIBRES]
 
+- id: FRIEDLAND99-C52
+  paper: friedland-1999-monodromy
+  cite: "Friedland, Ann. Polon. Math. 72 (1999) 219-249, Corollary 5.2, p.243 in the scanned text; DOI 10.4064/ap-72-3-219-249"
+  read: primary-text
+  status: QUOTED-CHECKED
+  novelty: CLASSICAL-IMPORTED
+  hypotheses: "F=(f,g) is a plane Jacobian pair and every fibre V_t of f is irreducible."
+  statement: "The monodromy action on H^1(V_t) of a regular affine fibre has no nontrivial fixed element. In particular, the genus of the projective closure Sigma_t of a regular fibre is at least two."
+  our_notation: "After the Kaliman irreducible-fibre target reduction, genus 0 and genus 1 are already excluded in the literature; the repository R30 genus filter is an independent rederivation/consumer, not a novelty claim."
+  uses: [R30_IRREDUCIBLE_FIBER_GENUS_FILTER]
+  caveats: "Friedland explicitly credits earlier genus inequalities to Razar, Heitmann and Le--Weber. The theorem does not settle the genus>=2 case."
+
+- id: CHAU08-SIMPLE
+  paper: chau-2008-simple-polynomials
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 93 (2008) 247-251, DOI 10.4064/ap93-3-5; publisher abstract/theorem statement"
+  read: publisher-primary-abstract
+  status: QUOTED-CHECKED
+  novelty: CLASSICAL-IMPORTED
+  hypotheses: "F=(P,Q):C^2->C^2 has nonzero constant Jacobian and P is simple: on a regular compactification p:X->P^1, p restricted to every irreducible boundary component has degree 0 or 1."
+  statement: "F has a polynomial inverse."
+  our_notation: "Any boundary-degree argument that reaches the simple-polynomial hypothesis closes by Chau's theorem; the missing work is proving simplicity from the actual Keller source."
+  uses: []
+
+- id: CHAU12-SAMEGENUS
+  paper: chau-2012-same-genus
+  cite: "Nguyen Van Chau, Ann. Polon. Math. 105 (2012) 13-19, DOI 10.4064/ap105-1-2; publisher/Mathdoc abstract"
+  read: publisher-primary-abstract
+  status: QUOTED-CHECKED
+  novelty: CLASSICAL-IMPORTED
+  hypotheses: "P:C^2->C is a polynomial whose fibres are irreducible curves of one constant genus."
+  statement: "P is a coordinate. Consequently no plane Jacobian counterexample can have all fibres of P irreducible of the same genus."
+  our_notation: "After Kaliman's irreducible-fibre reduction, a hypothetical counterexample must have varying fibre topology; this is prior art. A high-genus/infinity route must prove a new Keller-specific implication beyond this."
+  uses: [R30_IRREDUCIBLE_FIBER_GENUS_FILTER]
+
+- id: NGUYEN25-DEG104
+  paper: nguyen-2025-degree104
+  cite: "Thuy Nguyen, Quaestiones Mathematicae 48(9) (2025) 1291-1305, DOI 10.2989/16073606.2025.2482655; publisher abstract"
+  read: publisher-primary-abstract
+  status: QUOTED-CHECKED
+  novelty: CLASSICAL-IMPORTED
+  statement: "The paper proves specified classes of the two-dimensional Jacobian conjecture and states that the complex conjecture holds through degree 104 by Newton-polygon methods."
+  our_notation: "Peer-reviewed published degree-104 frontier. It is numerically weaker than the GGHV arXiv:2204.14178 degree-108 preprint bound, so publication status and strongest public numerical claim must be tracked separately."
+  uses: [R18_LITERATURE_DEGREE_CONSTRAINTS]
+  caveats: "Only the publisher abstract was audited in this update; do not import proof details without reading the paper."
+
 - id: GGV17-B16
   paper: ggv-2017-shape
   cite: "Guccione, Guccione, Valqui, J. Algebra 471 (2017) 13-74, sections 6-7 and abstract"
