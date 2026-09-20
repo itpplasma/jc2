@@ -8,12 +8,15 @@ counterexample. This file is the live task queue; evidence status lives in
 
 ## Priority
 
+This is a focused unblock phase. Only two mathematical lanes are active:
+
 1. **B0 — finite cusp/contact RNS route (primary).**
 2. **C — source-faithful nonabelian complement/gluing.**
-3. **B — multi-place fibre periods.**
-4. **C0 — trace-image/source primitive.**
-5. **E — plane-specific weighted moment only.**
-6. **D0 — one protected counterexample slot.**
+
+B (fibre periods), C0 (trace/source primitive), E (whole-plane weighted
+obstruction), and D0 (counterexample construction) remain documented and
+protected, but are parked: do not start broad discovery or queue new work in
+those lanes until B0 or C reaches a reviewed checkpoint.
 
 No author packet, exact script, or Opus report promotes a claim. Fresh Luna
 scope review is required before load-bearing use; cross-model review gates
@@ -88,11 +91,13 @@ Live C obligations:
 
 - the plane-boundary theorem PB and meridional-link filling theorem LF are
   independently reviewed and may be consumed at scope;
-- the abstract C3 source component formula is now
-  **INDEPENDENT-PASS-WITH-SCOPE**: for each target component, irreducible
-  source components are exactly the retained orbits of the actual punctured
-  peripheral circle-bundle group. This does not compute the group or retained
-  labels from a coarse passport;
+- the C3 source component formula now has an
+  INDEPENDENT-PASS-WITH-SCOPE from fresh Luna review: for an actual polynomial
+  Keller source with its complete nonproper divisor, finite-open etale cover,
+  actual peripheral circle-bundle group, and retained labels, irreducible
+  source components are exactly the retained Gamma_i-orbits. It is not a
+  coarse-passport theorem; the target-to-peripheral presentation/gluing adapter
+  for arbitrary singular, multi-component, and infinity data remains open;
 - the remaining universal bridge is now explicit target-to-peripheral
   computation: build the actual inclusion of every peripheral group into
   pi_1(A^2\S_F), with singular/infinity gluing and retained labels, from
@@ -100,6 +105,15 @@ Live C obligations:
 - cover projection degree at least three and genuinely noncyclic braid images,
   multiple components, and infinity. The reviewed cyclic-braid adapter closes
   every common-power monic projection sector but is not universal.
+- retain the all-degree nodal-cubic plumbing calculation as an AUTHOR-PROOF
+  calibration pending fresh Luna review. The quadratic-projection sector now
+  has an INDEPENDENT-PASS-WITH-SCOPE: under the literal irreducible monic
+  quadratic and meridian-preserving link-group hypotheses, LF excludes every
+  covering degree mu>1. Neither packet supplies the missing arbitrary-source
+  target-to-peripheral adapter;
+- do not promote determinant/torsion growth as a universal mechanism. Plane
+  boundary homology makes torsion redundant at maximal source rank, and graph-
+  manifold covers can lose torsion periodically.
 
 The universal statement “every admissible nonabelian passport violates
 C1--C5” remains OPEN. What is no longer open conceptually is the source-side
@@ -148,17 +162,22 @@ controls are not counterexamples.
 
 ## Review and execution
 
-- Machine 1 integrates main, triages the focused reviews, and gives Astra only
-  compressed frontier dossiers.
-- **Current pivot (20 September 2026):** the broad local/free discovery pool is
-  deliberately paused. Focus only on Astra invention plus fresh Luna review on
-  B0 finite cusp contact and C source-labelled peripheral gluing. Do not restart
-  the fanout unless the coordinator explicitly reopens breadth.
-- Astra supplies invention/replanning, never certification. Every Astra result
-  gets a fresh Luna review with exact scope and first unsupported implication.
-- Machine 2 independently reconstructs frozen candidates before promotion.
-- Local/free models remain breadth-only and non-authoritative; they are paused
-  in the current pivot and must not be treated as referees.
+- This checkout is the Machine 2 support/review lane. Its coordinator owns
+  PLAN.md, the proof graph, and the route ledger; parallel work is limited to
+  support and review of the B0 and C lanes above.
+- Machine 1 owns the remaining frontier discovery and will pull this policy
+  checkpoint from main before continuing its frontier assignments.
+- Luna Max is the active coordinator, author, exact-computation research agent, repairer,
+  and mandatory independent reviewer. Every load-bearing result gets a fresh
+  Luna Max reconstruction before promotion.
+- Sol Max is escalation only: use it after materially different Luna attempts
+  plus a repair cycle fail for a difficult proof or tactic. Sol results return
+  to fresh Luna review and are never self-certifying.
+- Astra Max is not invoked on this support/review checkout. Machine 1 may use
+  its separately assigned Astra escalation for frontier red blockers; any
+  resulting candidate returns here for fresh Luna review.
+- Local/free/cloud pools are not invoked on this checkout. Do not schedule
+  them, and do not broaden the exploration portfolio while B0/C are live.
 - Before each substantive integration: fetch main, inspect the dependency
   slice, preserve dirty concurrent work, run targeted checks and the gate, and
   push a small coherent commit. Never force-push.

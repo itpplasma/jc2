@@ -8808,16 +8808,19 @@ nodes:
     equals the number of Gamma_i-orbits on retained sheets. Summing over i
     gives the exact component count c and hence rank H_1(A2\Sigma)=c.
   result: >-
-    The proof uses only quasi-finiteness of the source curve maps, ambient
-    etaleness, finite-open reduction for curve maps, and covering-space orbit
-    classification. No node-by-node push-off identification is needed for the
-    abstract theorem.
+    Fresh Luna review passes the orbit identity under the literal actual-Keller
+    hypotheses: the finite-open etale source-curve cover, the actual peripheral
+    circle-bundle subgroup, and the retained finite-limit sheet labels. The
+    normal meridian acts trivially on retained sheets, horizontal peripheral
+    transport has the source-curve monodromy, and connected source components
+    are exactly the Gamma_i-orbits. No node-by-node push-off identification is
+    needed once that actual peripheral bundle and its labels are supplied.
   boundary: >-
     The review requires the actual punctured tubular boundary and retained
     radial labels. It does not compute Gamma_i from coarse passport cycle
     types. The live gap is the source-faithful target-to-peripheral
-    presentation/gluing adapter for arbitrary singular and multi-component
-    nonproper divisors.
+    presentation/gluing adapter for arbitrary singular, multi-component, and
+    infinity data.
   files:
   - research/unblock-round-20260920/boundary-torsion/06-retained-peripheral-orbit-theorem.md
   - research/unblock-round-20260920/boundary-torsion/07-luna-review-retained-peripheral-orbit.md
@@ -9228,6 +9231,57 @@ nodes:
   files:
   - research/unblock-round-20260920/boundary-torsion/04-astra-cyclic-braid-adapter.md
   - research/unblock-round-20260920/boundary-torsion/05-luna-review-cyclic-braid-adapter.md
+- id: UNBLOCK_20260920_NODAL_CUBIC_ALL_DEGREE_CALIBRATION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
+  statement: >-
+    For the explicitly presented nodal-cubic plumbing model, every covering degree n>=1 has
+    H_1(M_n;Z) = Z^2 \oplus Z/n \oplus coker(B^n-I), with B=[[0,-1],[1,1]]; in particular the
+    boundary has nonzero torsion for every n>1. This is an all-degree calibration for the
+    cyclic nodal complement, not a universal nonabelian obstruction.
+  result: >-
+    The author derivation gives the full peripheral presentation and the closed formula. Exact
+    SNF/Fox controls were independently replayed at their stated scope. The geometry-to-
+    presentation identification and an independent proof review of the all-degree theorem remain
+    pending.
+  boundary: >-
+    The complete nodal complement is cyclic and already fails the retained fixed-sheet condition;
+    torsion here is calibration only. No arbitrary nonabelian, multi-component, or JC2 conclusion
+    follows.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/03-nodal-cubic-all-degree-calculation.md
+  - research/unblock-round-20260920/boundary-torsion/03-luna-review-exact-boundary-cover-controls.md
+- id: UNBLOCK_20260920_QUADRATIC_PROJECTION_SECTOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/07-luna-review-quadratic-projection-sector.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MERIDIONAL_LINK_FILLING_OBSTRUCTION
+  statement: >-
+    Under the reviewed meridian-preserving link-group hypotheses, an irreducible entire nonproper
+    curve admitting a monic quadratic projection in a target coordinate is impossible in every
+    covering degree. In an applicable Chau frame this includes the k=1, polynomial-normalization
+    projection-degree-two sector (m' r=2).
+  result: >-
+    Fresh Luna review passes the irreducible monic quadratic sector in every
+    covering degree under the reviewed meridian-preserving link-group
+    hypotheses. The marked quadratic van Kampen presentation reduces the
+    complement to the (2,q) torus-knot group, q odd, and the all-degree
+    meridional filling obstruction gives the contradiction for mu>1. The
+    polynomial-normalization degree-two adapter also passes under its literal
+    hypotheses.
+  boundary: >-
+    This is a sector theorem about the nonproper divisor and its marked
+    projection, not a theorem about source polynomial degree two. It depends
+    on the LF adapter and does not cover arbitrary projections, multiple
+    components, non-link-group complements, or the literature-to-coordinate
+    adapter for the Chau frame.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/04-quadratic-projection-sector.md
+  - research/unblock-round-20260920/boundary-torsion/07-luna-review-quadratic-projection-sector.md
 - id: UNBLOCK_20260920_B0_EQUILIBRIUM_ROUTE_CLOSED
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/02-luna-review-b0-equilibrium-route.md

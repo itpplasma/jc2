@@ -5052,3 +5052,37 @@ universal topology bridge is the explicit target-to-peripheral
 Zariski--van Kampen/plumbing adapter, including subgroup inclusions, singular
 and infinity gluing, and retained labels. PB supplies the independently
 reviewed source boundary homology once that data and (chi(\Sigma)) are known.
+
+## Boundary-torsion handover consolidation (20 September 2026)
+
+The topology/torsion packet now has the following durable scope. The plane
+boundary theorem PB and the meridional link-group filling theorem LF are
+independently reviewed interfaces. The cyclic-braid adapter is independently
+reviewed for literal common-power monodromy, including the `v^n=h(u)` sector.
+The all-degree nodal-cubic plumbing calculation remains an AUTHOR-PROOF
+calibration with review pending. The monic quadratic-projection sector now has
+an independent Luna PASS-WITH-SCOPE in
+`research/unblock-round-20260920/boundary-torsion/07-luna-review-quadratic-projection-sector.md`:
+under the literal irreducible monic quadratic and meridian-preserving
+link-group hypotheses, the marked van Kampen reduction plus LF excludes every
+covering degree mu>1. Its polynomial-normalization degree-two adapter passes
+only under its stated hypotheses. Neither packet replaces the
+geometry-to-presentation adapter for arbitrary sources.
+
+The retained-peripheral-orbit theorem C3P now has an independent Luna
+PASS-WITH-SCOPE in
+`research/unblock-round-20260920/boundary-torsion/07-luna-review-retained-peripheral-orbit.md`.
+For an actual polynomial Keller source, its complete nonproper divisor,
+finite-open etale cover, actual peripheral subgroup, and retained labels, it
+identifies source components over each target component with the retained
+Gamma_i-orbits. Thus C3 is no longer an abstract component-count problem at
+that scope. It is not computable from coarse passport data. The remaining
+universal C bridge is the source-faithful Zariski--van Kampen/plumbing
+construction of the subgroup inclusions, including singular and infinity
+gluing and retained labels.
+
+The proposed universal determinant/torsion-growth mechanism is not promoted:
+torsion can disappear in graph-manifold covers, and PB plus maximal source
+boundary rank already forces torsion-freeness. The packet excludes the marked
+link-group sector and specified projection sectors only; it does not close C,
+B0, C0, E, D0, or JC2.

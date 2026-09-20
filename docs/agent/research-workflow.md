@@ -55,6 +55,12 @@ Before enlarging a search, compare the exact proposed family with existing all-d
 
 Machine 1 owns `/usr/bin/opencode`, local service health and the existing `/home/ert/code/prompts/scripts/opencode-math-queue.sh`. Use the configured provider buckets and isolated bare envelopes for non-hosted routes; keep credentials owner-only and out of prompts/Git. `opencode-math-fanout.sh` remains available for bounded experiments. Preserve the configured local and cloud pool; route availability, balances and context limits are verified from actual configuration/completions, not inferred from a dated provider list.
 
+Current synchronized support phase: the Machine 2 checkout does not invoke
+the local/free/cloud pool or Astra. It handles only support and independent
+review on the active B0 and C lanes with Luna Max; Sol Max is reserved for a
+difficult-proof escalation. Machine 1 may use its explicitly assigned frontier
+routes and must pull the resulting checkpoints before integration.
+
 Assign distinct mechanism or failure-test slots. Suitable outputs are a concrete invariant with a formula, a source/family surviving named controls, an exact failure criterion, a finite reduction/candidate certificate, stress-test inputs, or a different-field theorem with its missing source adapter identified. A proposed proof is allowed, but it is an untrusted candidate to mine for mathematics—not a review PASS. Do not turn the entire pool into generic critics or prohibit positive invention.
 
 Every packet states one main new object, derivation, control result, first gap and cheapest decisive stronger-model check. Preserve the raw proposal and subsequent correction separately. A model's own claim to have run a script is not an execution receipt unless the actual command/artifact is independently available.
