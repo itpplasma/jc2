@@ -338,9 +338,10 @@ bounded queue. Current distinct assignments are:
 - arbitrary-component and arbitrary-infinity Nori intersection/genus ledger:
   `C/06-general-nori-ledger.md`, independently reviewed in `C/11`; now supply
   actual simultaneous resolutions with strict componentwise positivity;
-- the translated nodal-cubic family is independently reviewed in `C/12`;
-  `C/16-general-translated-nori.md` now proposes the all-coprime-degree,
-  arbitrary-component extension with Nori margin `r-1`, under fresh review;
+- the translated nodal family is now independently excluded at every
+  coprime degree and every component count: `C/16`, reviewed in `C/18`, gives
+  `C_i^2-2n_i=r-1>0` for a nodal union of distinct vertical translates.
+  This subsumes the cubic control, not arbitrary reducible nodal divisors;
 - primary-literature scope for Nori and Orevkov, distinguishing an abelian
   Orevkov quotient from the full complement group:
   `C/08-nori-orevkov-primary-scope.md`;

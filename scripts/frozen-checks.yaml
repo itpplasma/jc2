@@ -20,6 +20,14 @@ C_20260920_TRANSLATED_NODAL_CUBICS:
   cwd: .
   expect: 'PASS:'
 
+C_20260920_TRANSLATED_COPRIME_NODAL_EXCLUSION:
+  cap_seconds: 30
+  command:
+  - python3 research/frontier-global-20260920/C/check_translated_coprime_intersections.py
+  - python3 research/frontier-global-20260920/C/check_translated_nori_independent.py
+  cwd: .
+  expect: 'PASS: independent coprime pair counts'
+
 C_20260920_COMPLEMENT_INTERSECTION_LEDGER:
   cap_seconds: 30
   command:

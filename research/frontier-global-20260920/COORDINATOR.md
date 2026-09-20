@@ -69,6 +69,12 @@ multiplicity profile. Positivity for every component permits Nori; the
 identity does not force positivity for actual sources. The arithmetic checker
 does not certify that a profile is geometrically realizable.
 
+The first simultaneous infinite class is `C/16`, independently reviewed in
+`C/18`: a nodal union of any finite number of distinct vertical translates of
+a coprime-degree `(r,s)` nodal polynomial curve has component margin `r-1>0`
+and full complement `Z^k`. The proof includes the entire shared infinity
+resolution. Do not extend it to unrelated components, tangencies, or cusps.
+
 After pruning, every survivor passes through the same marked-cover tests:
 transitivity; actually retained fixed meridian sheets; complete peripheral
 orbits; normal generation by retained meridian lifts; and plane homology and
@@ -129,6 +135,13 @@ hypothetical Keller assumptions; it only shows how strong that upper bound is.
 Do not restart nodal cover tables already subsumed by Nori. Do not replace
 universal proofs by finite passports, period/genus counts alone, or model
 agreement. A non-plane or localized control is not a Keller counterexample.
+
+Claude's first nonabelian primitive examples have degree `(3,4)` and two
+ordinary cusps. Their normalized model is `p=t^3-3t, q=t^4-2t^2`; the affine
+normal-form and marked-group packet is `C/14`. Consult PLAN and its exact
+review before use. The next useful data are the actual peripheral words,
+not more quotient fingerprints or finite covering-degree tables. An abstract
+`B4` isomorphism alone does not transport retained labels or prove C4.
 
 ## Workers, review, and integration
 

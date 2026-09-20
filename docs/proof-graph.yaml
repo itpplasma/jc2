@@ -10145,13 +10145,46 @@ nodes:
   boundary: >-
     Exact generic translated family, not arbitrary reducible nodal divisors.
     Tangent differences and coincident components are explicitly excluded.
-    The proposed all-coprime-degree extension in C/16 requires its own review.
+    The all-coprime-degree extension has its separate C/18 review and node.
   imported_from:
   - NORI83-P327
   files:
   - research/frontier-global-20260920/C/07-translated-nodal-controls.md
   - research/frontier-global-20260920/C/12-luna-review-translated-nodal.md
   - research/frontier-global-20260920/C/check_translated_nodal_controls.py
+
+- id: C_20260920_TRANSLATED_COPRIME_NODAL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/18-luna-review-translated-coprime.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_NORI_COPRIME_NODAL_EXCLUSION
+  - C_20260920_SIMULTANEOUS_NORI_LEDGER
+  statement: >-
+    Let C have a polynomial parametrization of coprime degrees 2<=r<s and
+    only ordinary affine nodes. Any nodal union of finitely many distinct
+    vertical translates C+(0,a_i) has full affine complement Z^k. Such nodal
+    tuples form a nonempty Zariski-open set for every finite k. As a complete
+    nonproper divisor this family is excluded at every Keller covering degree.
+  result: >-
+    Every nonzero pair shift has finite intersection (r-1)s and infinity
+    intersection s(s-r+1). Noether's formula forces the common individual
+    infinity resolution followed by exactly s shared smooth centers. The
+    final component square is s(r-1), giving Nori margin r-1>0 independently
+    of k. Pair tangencies, node collisions, and triple incidences are tracked.
+  boundary: >-
+    Does not say that arbitrary Chau components are translates. Nonnodal
+    singularities, noncoprime degrees, and nongeneric nonnodal unions are
+    outside scope. The r=1 graph family gives a free-group negative control.
+    Exact oracle cases support the symbolic proof, not its universal range.
+  imported_from:
+  - NORI83-P327
+  files:
+  - research/frontier-global-20260920/C/16-general-translated-nori.md
+  - research/frontier-global-20260920/C/15-translated-coprime-intersections.md
+  - research/frontier-global-20260920/C/18-luna-review-translated-coprime.md
+  - research/frontier-global-20260920/C/check_translated_coprime_intersections.py
+  - research/frontier-global-20260920/C/check_translated_nori_independent.py
 
 - id: C_20260920_COMPLEMENT_INTERSECTION_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE
