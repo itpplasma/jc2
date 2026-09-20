@@ -6140,6 +6140,21 @@ nodes:
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/09-rns-signed-endpoint-polynomiality.md
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/09-rns-signed-endpoint-polynomiality-luna-review.md
 
+- id: R30_Y2_M2_COORDINATE_RESIDUE_SECTION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/11-m2-coordinate-residue-and-section-control-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA]
+  statement: >-
+    For an open polynomial-plane source with a missing height-one divisor, a source-coordinate pencil has constant generic residue; the Rees filtration and logarithmic two-form identity do not by themselves yield a branch selector.
+  result: >-
+    The valuation/pencil lemma and the explicit degree-six polynomial-plane non-Keller control pass. The principality shortcut is corrected: valuation-semigroup gaps mean (J_n)_E=S_E is an additional hypothesis.
+  boundary: >-
+    A Keller-specific selector or section obstruction, all missing components, target infinity, cusps and unibranch strata remain OPEN; this is not a JC2 conclusion.
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/11-m2-coordinate-residue-and-section-control.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/11-m2-coordinate-residue-and-section-control-luna-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

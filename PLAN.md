@@ -22,7 +22,7 @@ Author notes never promote themselves.
 | Y2 key survivor replay; review 174 | EXACT-COMPUTATION-SCOPED: residual criterion and e=4 nonmonic survivor replay pass; higher-key universal coverage OPEN. |
 | Y2 source-degree; rev175/178 | PASS SCOPE: e=4 degree-9 defect; gcd∈<6,8,9>; coprime powers OPEN. |
 | Y2 coprime/polar; rev177,179 | PASS SCOPE: shears fail; polar identities pass; c→z adapter OPEN. |
-| Y2 hyperbolic/M2/RNS | PASS SCOPE: descent/M2 controls; coupled and signed-face RNS drops; proper-power descent, node aggregation and source adapters OPEN. |
+| Y2 hyperbolic/M2/RNS | PASS SCOPE: M2 coordinate-pencil and coupled/signed-face controls; Keller selector, proper-power descent, node aggregation and adapters OPEN. |
 | Y2 signed balance/ideals; rev170,175--177 | PASS SCOPE: non-Keller balance/powers; Keller bridge OPEN. |
 | SG04/review134 | Finite target cycle/stabilizer and normalization graph pass. Target-cycle data are not a source gluing contradiction. |
 | SG05/review135 | Filling lemma and source-labelled adapter pass at stated scope. A universal surviving quotient is open. |
