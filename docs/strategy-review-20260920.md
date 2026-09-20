@@ -227,3 +227,25 @@ are being committed incrementally to current-parent `main`, without a force
 push. No full live-checkout repository gate or Lean build is claimed by this
 integration; local symbolic controls and graph-regression checks are separate
 from independent mathematical review.
+
+## Latest concurrent-packet refresh
+
+The final synchronization also inspected B0/28's Luna review, B0/29 and C0
+transport/14. B0/28's constant-content logarithmic lemma is independently
+valid at scope, while its Rees determinant does not by itself supply the
+missing unit/lattice hypotheses. C0/14 is a substantial negative
+clarification at AUTHOR-PROOF scope: finite saturated source modules admit
+polynomial finite-order differential realizations of arbitrary C[P]-linear
+assignments. If independently confirmed, mere differential-operator
+realizability cannot force Lambda=0; E-INF must demand the stricter left-image
+or bounded-primitive property.
+
+B0/29 is more encouraging because it claims a new same-source bridge. On a
+special-cancellation cusp component it identifies the normalization parameter
+and turns residue degree f_i>1 into at least f_i-1 units of finite boundary
+ramification lying on the actual nonproper set. This is not covered by Chau's
+exclusion of an *entire* nonproper locus homeomorphic to C. It deserves fresh
+review, followed—if it survives—by an exact finite intersection/contact budget
+between A_F and the special-cancellation cusp, with the all-f_i=1 branch kept
+separate. This does not yet change the red unrestricted root.
+
