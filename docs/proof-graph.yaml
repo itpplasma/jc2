@@ -9134,8 +9134,8 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/01-plane-boundary-theorem.md
   - research/unblock-round-20260920/boundary-torsion/02-luna-review-plane-boundary-theorem.md
 - id: UNBLOCK_20260920_B0_EQUILIBRIUM_ROUTE_CLOSED
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-b0-equilibrium-route.md
   lane: UNBLOCK-ROUND
   statement: >-
     The B0 equilibrium identities I_X = (S_x, S_y + (r+s) x) = (P,Q) and det Hess(S) - (r+s) S_xy = rs
@@ -9143,12 +9143,20 @@ nodes:
     minus the escape count over the origin; the equilibrium route therefore adds no constraint beyond
     the escape and Euler identities.
   boundary: >-
-    Two Opus adversarial verdicts CONFIRMED-WITH-SCOPE; not Luna reviews. Route closed at this scope;
-    the reviewed B0 membership and spectral consumers are untouched.
+    The route is closed as a reparameterization of the raw fibre/escape count. The finite-normalization
+    flatness, reduced-fibre Bezout, and leading-form statements retain their named hypotheses; no new
+    infinity bound, source contradiction, or JC2 closure follows. Downstream B0 membership and spectral
+    consumers are untouched.
+  result: >-
+    Independent Luna reconstruction proves the canonical eigenfield and Hessian identities, the exact
+    flat-fibre relation N(t)=mu-E_0(t), and equality of the raw and eigenfield Bezout deficiencies.
+    The resonant degree mutation is explicitly handled. Any future progress must bound raw Puiseux
+    infinity intersections from source data rather than reuse the eigenfield equations.
   files:
   - research/unblock-round-20260920/packets/P-S11-B0-bezout.md
   - research/unblock-round-20260920/verifier-reports/V-S11-B0-bezout-mathematics.md
   - research/unblock-round-20260920/verifier-reports/V-S11-B0-bezout-replication.md
+  - research/unblock-round-20260920/02-luna-review-b0-equilibrium-route.md
 - id: UNBLOCK_20260920_FROBENIUS_ROUTE_NOUSIAINEN
   status: REFUTED
   review: pending

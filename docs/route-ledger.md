@@ -4715,6 +4715,14 @@ The R25 infinity-row parity argument genuinely does not transfer, so this
 removes one decorated-tree coordinate without supplying a source-degree lower
 bound or a JC2 contradiction.
 
+The B0 equilibrium/Bezout packet is independently reviewed with scope in
+`UNBLOCK_20260920_B0_EQUILIBRIUM_ROUTE_CLOSED`. The canonical eigenfield exists
+for every Keller pair, its equilibrium ideal is exactly `(P,Q)`, and the
+eigenfield infinity deficit equals the raw fibre/escape deficit. The Hessian
+identity cannot fail at a finite equilibrium. This route therefore adds no
+constraint; only a new source-faithful raw Puiseux infinity estimate could
+reopen it.
+
 The integral torsion packet is independently reviewed with scope in
 `UNBLOCK_20260920_INTEGRAL_TORSION_FILTER`. Borel--Moore duality gives the
 free meridian basis for `H_1(A^2\\Sigma)`, the retained-support/rank filters

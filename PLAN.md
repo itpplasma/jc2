@@ -36,7 +36,8 @@ detectors:
   removes one decorated-tree coordinate but gives no source-degree bound. The
   integral torsion packet now passes with scope for its affine-plane homology,
   support/rank filters, generated-meridian lemma, and finite computation; its
-  cycle-rank conjecture remains open.
+  cycle-rank conjecture remains open. The B0 equilibrium route is now also
+  independently closed as an exact reparameterization of the raw escape count.
 - E/C0 interpolation is no longer a promising closer: the reviewed localized
   control and the single-multiplier calculation show that broad all-fibre,
   finite-free, Euler-ledger, and higher-order differential-access hypotheses
@@ -73,7 +74,10 @@ Priority reviews:
 6. **Integral torsion:** `UNBLOCK_20260920_INTEGRAL_TORSION_FILTER` now passes
    with scope for N0--N2, Lemma C, and its finite Fox/SNF computation. Do not
    consume the packet's conjectural cycle-rank inequality E.
-7. **Period:** the core period theorem has now passed with scope. Do NOT consume
+7. **B0 equilibrium:** `UNBLOCK_20260920_B0_EQUILIBRIUM_ROUTE_CLOSED` now passes
+   with scope and is closed as a restatement of the fibre/escape deficiency.
+   Only a new raw Puiseux infinity bound could reopen it.
+8. **Period:** the core period theorem has now passed with scope. Do NOT consume
    the packet's claimed universal genus-one/genus-two one-place exclusion:
    Luna explicitly found that proof missing.
 
