@@ -4558,6 +4558,17 @@ nodes:
   - research/r30-general-polar-rules/112-positive-trace-lane/check_sharp_coordinate_trace_cutoff.py
   - research/r30-general-polar-rules/frontier-native-fiber-trace-20260919/check_fiber_trace.py
 
+- id: R30_A0_DILATION_TORSION_CANDIDATE
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  review: research/r30-general-polar-rules/frontier-a0-dilation-torsion-20260920/01-dilation-torsion-scoped.md
+  lane: R27-B
+  depends_on: [R30_POSITIVE_BRANCH_TRACE_KELLER_GAP]
+  statement: "Under explicit smooth-pencil hypotheses, a disconnected source fibre yields intrinsic relative de Rham torsion (M_P[z^k]≅(R/(z^k))^{N_c-1}); Keller target derivations generate an unbounded torsion tower via ([D,z]=1). The uniform target-dilation presentation packages the same component-constant kernel when its etale/open-immersion adapter is supplied."
+  result: "Fresh Luna review passes the torsion filtration and connection identities at the stated submersion scope."
+  boundary: "The tower supplies no contradiction: the first adapter gap is identifying the native finite-pencil cokernel with the full intrinsic module, and no source-global boundedness theorem is known. Non-Keller and localized controls realize the tower. This is not trace regularity or a JC2 conclusion."
+  files:
+  - research/r30-general-polar-rules/frontier-a0-dilation-torsion-20260920/01-dilation-torsion-scoped.md
+
 - id: R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/153-quasi-finite-trace-dichotomy-review/153-quasi-finite-trace-dichotomy-review.md

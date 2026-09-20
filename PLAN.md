@@ -100,7 +100,7 @@ Live subroutes:
   in `research/r30-general-polar-rules/frontier-trace-lattice-20260920/01-filtered-codifferent-author.md`:
   finite-DVR codifferent identities survive, but the proposed source-to-normalization contraction fails: Keller derivations preserve `B`, not the
   finite normalization automatically. Do not reopen that inference without
-  a genuine source adapter and an infinity balance. The fixed-source native mate-pencil/cutoff interface and time-degree/missing-sheet budget now have independent scoped passes, but their source-uniform target nonvanishing bridge remains open.
+  a genuine source adapter and an infinity balance. The fixed-source native mate-pencil/cutoff interface and time-degree/missing-sheet budget now have independent scoped passes, but their source-uniform target nonvanishing bridge remains open. The reviewed A0 dilation-torsion candidate supplies an unbounded connection tower under smooth-pencil hypotheses, but no closure; see `frontier-a0-dilation-torsion-20260920/`.
 A universal theorem ruling out all missing valuations is much more valuable
 than further casework.
 ### B. Proper-power / RNS endgame — YELLOW, red parent B0
