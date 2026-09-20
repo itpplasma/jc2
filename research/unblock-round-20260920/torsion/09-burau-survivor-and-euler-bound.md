@@ -27,3 +27,7 @@ The group-level conditions do not close the family; (EB) plus C4 do not obviousl
 ## 4. Combined scan (EB) + C4 through finite quotients (`eb_c4_scan.g`)
 
 All transitive B_4-actions factoring through a nonabelian group of order at most 120 (every epimorphism class, every subgroup as point stabilizer, sigma_1 with a fixed point and a moved point): 152 actions, 106 satisfy mu <= 1 + 3d, none passes C4 (all fail at the abelianization of H/N_half; `eb_c4_scan_120.log`). The scan to order 400 is `eb_c4_scan_400.log`.
+
+## 5. Euler test on all small covers (`euler_lowindex_b4.g`, `euler_lowindex_b4.log`)
+
+Among the 118 conjugacy classes of subgroups of B_4 of index at most 13 in which sigma_1 has a fixed point, the exact Euler equality chi(X_H) = 1 (with all fixed sheets retained and the local counts at the node and the two cusps) holds for exactly one: the degree-3 exceptional action, which fails C4. So at small degree test 2 alone is decisive.
