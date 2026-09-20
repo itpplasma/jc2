@@ -4633,6 +4633,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/positive-source-degree-receipt.json
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-luna-review.md
 
+- id: R30_Y2_COPRIME_POWER_BRIDGE_NEGATIVE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/177-coprime-power-bridge-negative-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_POSITIVE_SOURCE_DEGREE_INITIAL_DEFECT]
+  statement: "For the fixed survivor, a single target shear cannot descend coprime highest powers r,s>=2; the endpoint primitive gives only a linear Jacobian span, not a decomposable Keller pair."
+  result: "Fresh Luna review 177 passes the shear degree analysis, cancellation Jacobian, endpoint scheme/localizations, W^3 volume form, primitive span, and P*/Q* non-Keller control."
+  boundary: "Repeated shears/linear mixing, coprime-power exclusion, endpoint-constant restriction, arbitrary endpoints, and JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/177-coprime-power-bridge-negative.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/177-coprime-power-bridge-negative-luna-review.md
+
 - id: R30_Y2_ACTUAL_SIGNED_NORM_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md

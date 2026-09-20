@@ -20,8 +20,9 @@ Author notes never promote themselves.
 | Y2 Koszul/residue blindness; review 172 | INDEPENDENT-PASS WITH SCOPE: transverse source residue duality sees only the retained Artin factor; the missing factor has length beta and is invisible. Beta-only residue closure is FALSIFIED. |
 | Y2 monic key; review 173 | PASS WITH SCOPE: a global monic positive-residual key forces \(A_v\subset C+HB\), excluding Keller/quasi-finite pairs. Universal production and nonmonic/constant cases remain OPEN. |
 | Y2 key survivor replay; review 174 | EXACT-COMPUTATION-SCOPED: residual criterion and e=4 nonmonic survivor replay pass; higher-key universal coverage OPEN. |
-| Y2 source-degree; rev175/178 | INDEPENDENT-PASS WITH SCOPE: e=4 degree-9 defect; gcd(d,e)∈<6,8,9>; coprime powers OPEN. |
-| Y2 signed balance/retained ideals; reviews170,175,176, handoff177 | INDEPENDENT-PASS WITH SCOPE: non-Keller balance/powers pass; symbolic/Keller-uniform bridge OPEN. |
+| Y2 source-degree; rev175/178 | PASS SCOPE: e=4 degree-9 defect; gcd∈<6,8,9>; coprime powers OPEN. |
+| Y2 coprime; rev177 | PASS: shears/linear Jacobian span do not close coprime powers; exclusion OPEN. |
+| Y2 signed balance/ideals; rev170,175--177 | PASS SCOPE: non-Keller balance/powers; Keller bridge OPEN. |
 | SG04/review134 | Finite target cycle/stabilizer and normalization graph pass. Target-cycle data are not a source gluing contradiction. |
 | SG05/review135 | Filling lemma and source-labelled adapter pass at stated scope. A universal surviving quotient is open. |
 | SG06/review136 | Discriminant/boundary degree and same-value compression pass. Different-value transport independence is open. |
