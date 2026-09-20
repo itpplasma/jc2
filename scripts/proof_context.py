@@ -57,7 +57,107 @@ def index_nodes(data: dict[str, Any]) -> dict[str, dict[str, Any]]:
 def dependencies(node: dict[str, Any]) -> list[str]:
     result = []
     for key in DEPENDENCY_FIELDS:
-        values = node.get(key, []) or []:
-            pass
+        values = node.get(key, []) or []
+        if not isinstance(values, list) or any(not isinstance(x,str) or not x for x in values):
+            raise ValueError(f'{node.get("id")}: {key} must be a list of nonempty ids')
         result.extend(values)
     return list(dict.fromkeys(result))
+
+
+def diagnostics(data: dict[str, Any], nodes: dict[str, dict[str, Any]]) -> dict[str, Any]:
+    misplaced = [node_id for container,node_id,_ in records(data) if container != 'nodes']
+    dangling = [{'node':node_id,'dependency':dep}
+                for node_id,node in nodes.items() for dep in dependencies(node) if dep not in nodes]
+    metadata = data.get('metadata', {}) or {}
+    if not isinstance(metadata,dict):
+        raise ValueError('metadata must be a mapping')
+    absent_roots = {key:metadata[key] for key in ('primary_frontier','counterexample_frontier')
+                    if metadata.get(key) and metadata[key] not in nodes}
+    return {'indexed_nodes':len(nodes),'misplaced_node_records':misplaced,
+            'unknown_dependencies':dangling,'unknown_metadata_roots':absent_roots,
+            'dependency_certificate':False,
+            'warning':'Recorded statuses are not effective proof closure. Legacy depends_on may include provenance; review scope and applicability separately.'}
+
+
+def dependency_closure(selected: set[str], nodes: dict[str, dict[str, Any]], depth: int) -> set[str]:
+    """depth=-1 visits every ancestor. Unknown visited dependencies are fatal."""
+    if depth < -1:
+        raise ValueError('depth must be -1 or nonnegative')
+    result, frontier = set(selected), set(selected)
+    unknown = result - nodes.keys()
+    if unknown:
+        raise ValueError('unknown proof-graph node(s): '+', '.join(sorted(unknown)))
+    level = 0
+    while frontier and (depth == -1 or level < depth):
+        nxt = set()
+        for node_id in sorted(frontier):
+            for dep in dependencies(nodes[node_id]):
+                if dep not in nodes:
+                    raise ValueError(f'{node_id}: unknown dependency {dep}; closure is incomplete')
+                if dep not in result:
+                    nxt.add(dep)
+        result.update(nxt)
+        frontier = nxt
+        level += 1
+    return result
+
+
+def compact_node(node: dict[str, Any]) -> dict[str, Any]:
+    return {key:node[key] for key in DISPLAY_FIELDS if key in node}
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--graph',type=Path,default=GRAPH_PATH)
+    parser.add_argument('--frontier',action='store_true')
+    parser.add_argument('--counterexample-frontier',action='store_true')
+    parser.add_argument('--node',action='append',default=[])
+    parser.add_argument('--status')
+    parser.add_argument('--deps',type=int,default=0)
+    parser.add_argument('--all-deps',action='store_true',help='visit all ancestors; unknown ids fail')
+    parser.add_argument('--validate',action='store_true',help='report layout/index defects; exit 2 while defects remain')
+    parser.add_argument('--list-files',action='store_true')
+    args = parser.parse_args()
+    if args.deps < 0:
+        parser.error('--deps must be nonnegative; use --all-deps')
+    try:
+        data = load_graph(args.graph)
+        nodes = index_nodes(data)
+        report = diagnostics(data,nodes)
+        if args.validate:
+            print(yaml.safe_dump(report,sort_keys=False,width=100).rstrip())
+            return 2 if any(report[k] for k in ('misplaced_node_records','unknown_dependencies','unknown_metadata_roots')) else 0
+        metadata = data.get('metadata',{}) or {}
+        selected = set(args.node)
+        for requested,key in ((args.frontier,'primary_frontier'),(args.counterexample_frontier,'counterexample_frontier')):
+            if requested:
+                if not metadata.get(key):
+                    raise ValueError(f'missing metadata.{key}')
+                selected.add(str(metadata[key]))
+        if args.status:
+            selected.update(k for k,v in nodes.items() if v.get('status')==args.status)
+        if not selected:
+            parser.error('select --frontier, --counterexample-frontier, --node, --status, or --validate')
+        selected = dependency_closure(selected,nodes,-1 if args.all_deps else args.deps)
+        origins = {node_id:container for container,node_id,_ in records(data)}
+        if args.list_files:
+            if report['misplaced_node_records'] or report['unknown_dependencies'] or report['unknown_metadata_roots']:
+                print('WARNING: graph defects remain; run --validate. This file list is not a dependency certificate.',file=sys.stderr)
+            paths = set()
+            for node_id in selected:
+                node = nodes[node_id]
+                if node.get('file'): paths.add(str(node['file']))
+                paths.update(str(p) for p in node.get('files',[]) or [])
+            for path in sorted(paths): print(path)
+            return 0
+        summary = {'graph':str(args.graph),'repository_status':metadata.get('repository_status'),
+                   'primary_frontier':metadata.get('primary_frontier'),'integrity':report,
+                   'selected_nodes':[dict(compact_node(nodes[k]),record_container=origins[k]) for k in sorted(selected)]}
+        print(yaml.safe_dump(summary,sort_keys=False,width=100).rstrip())
+        return 0
+    except (OSError,ValueError,yaml.YAMLError) as exc:
+        print(f'proof_context: {exc}',file=sys.stderr)
+        return 2
+
+if __name__ == '__main__':
+    raise SystemExit(main())
