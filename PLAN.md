@@ -361,9 +361,13 @@ bounded queue. Current distinct assignments are:
 - compactification-to-complement intersection-form linear algebra, including
   degenerate boundary spans: `C/09-complement-intersection-ledger.md`, reviewed
   in `C/13` after repairing the target/source Euler notation;
-- the first two-cusp `(3,4)` survivor: identify its full marked group from
-  Claude's actual presentation in `C/14`; no inference from quotient
-  fingerprints or a singularity list alone. Keep the Kulikov control `C/10`
+- the first two-cusp `(3,4)` survivor now has a reviewed marked `B4` group
+  and affine normal form in `C/14`, with independent Sage/GAP replay in
+  `C/20`. Obtain its actual peripheral words in `C/21`. Review the new
+  all-degree strand-image and link-quotient obstructions in `C/22`; their
+  unresolved case is pure-braid-transitive monodromy not factoring through
+  the fold `a=c`. No inference from quotient fingerprints alone.
+  Keep the Kulikov control `C/10`
   and review `C/17` as guards against dropping the plane Euler or Chau inputs.
 
 All `C/` paths above are relative to `research/frontier-global-20260920/`.

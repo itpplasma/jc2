@@ -10228,6 +10228,53 @@ nodes:
   - research/frontier-global-20260920/C/check_translated_coprime_intersections.py
   - research/frontier-global-20260920/C/check_translated_nori_independent.py
 
+- id: C_20260920_TWO_CUSP_QUARTIC_MARKED_B4
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/20-luna-review-cuspidal-quartic-group.md
+  lane: UNBLOCK-TOPO
+  statement: >-
+    Every proper polynomial parametrization of degrees (3,4) with two
+    distinct ordinary cusp parameters is affinely equivalent to
+    (t^3-3t,t^4-2t^2). The canonical affine image has complement presentation
+    <a,b,c | aba=bab,bcb=cbc,ac=ca>=B4, with a,b,c the specified actual
+    fiber meridians.
+  result: >-
+    The normal form follows from the common quadratic derivative factor.
+    Independent Sage braid and raw affine van Kampen replays, followed by
+    a fixed-generator reversible GAP Tietze chain, establish the canonical
+    meridian-marked group. This is stronger than bounded quotient fingerprints.
+  boundary: >-
+    The topology computation is external exact Sage/GAP evidence, not a Lean
+    kernel certificate. Other sample-specific fiber bases require explicit
+    transport. Full peripheral words and the universal cover exclusion do
+    not follow merely from the marked group. Not a theorem for arbitrary
+    two-cuspidal quartics without the stated polynomial parametrization.
+  files:
+  - research/frontier-global-20260920/C/14-cuspidal-quartic-marked-group.md
+  - research/frontier-global-20260920/C/20-luna-review-cuspidal-quartic-group.md
+  - research/frontier-global-20260920/C/check_cuspidal_quartic_group.g
+
+- id: C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  status: AUTHOR-PROOF
+  lane: UNBLOCK-TOPO
+  statement: >-
+    For a finite-index subgroup H of B_n with strand image K in S_n, the
+    quotient by all contained B_n-conjugate half-twists has rational first
+    homology rank at least the number of K-orbits of pairs whose transposition
+    is absent from K. Thus retained normal generation would force K=S_n,
+    equivalently transitivity of the pure braid image on covering sheets.
+  result: >-
+    Author proof uses integral crossing-cocycle orbit characters. A separate
+    epimorphism-to-link argument excludes actions of B4 factoring through
+    its meridian-preserving fold a=c. Both statements are independent of
+    covering degree; fresh review and a labelled-strand oracle are pending.
+  boundary: >-
+    Does not exclude pure-braid-transitive B4 actions with distinct images of
+    a and c, does not construct peripheral words, and does not close C or JC2.
+    Apply to curves only through an independently reviewed meridian adapter.
+  files:
+  - research/frontier-global-20260920/C/22-braid-strand-image-obstruction.md
+
 - id: C_20260920_COMPLEMENT_INTERSECTION_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-global-20260920/C/13-luna-review-intersection-ledger.md
