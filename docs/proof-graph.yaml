@@ -8744,6 +8744,17 @@ candidate_bypass_edges:
   via: P2_R15_BOUNDARY
   to: ARBITRARY_DEGREE_LAST_ROW
 
+
+- id: E_20260920_SINGLE_MULTIPLIER_DEFECT_AUTHOR
+  status: AUTHOR-PROOF
+  review: pending
+  lane: E
+  statement: Assuming the all-fibre interpolation input, a single original-source polynomial multiplier reaches arbitrary relative classes; transporting a nonflat witness through the bounded connection has moment exactly -h(P)*Lambda(g).
+  boundary: Fresh review required. This constructs algebraic access but not a bounded primitive or Lambda vanishing; changing interpolation cannot force left D_q-divisibility unless the prescribed relative classes are already zero.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect.md
+
+
 blocked_inferences:
 - id: nonzero_resonance_increment_is_total_obstruction
   status: REFUTED
