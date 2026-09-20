@@ -4593,6 +4593,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-koszul-retained-missing-blindness.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-koszul-retained-missing-blindness-luna-review.md
 
+- id: R30_Y2_MONIC_KEY_STAIRCASE_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-key-staircase-endpoint-exclusion-luna-review.md
+  lane: R27-G
+  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM, R30_Y2_RETAINED_MISSING_ENDPOINT_PREMISE]
+  statement: "If an actual endpoint valuation admits a global monic degree-m key with positive valuation and nonconstant transverse residual, then every source polynomial regular at the endpoint lies in C+HB; a polynomial pair cannot be quasi-finite with nonzero constant Jacobian."
+  result: "Fresh Luna review passes the value-basis argument, divisibility of the full Jacobian, and the explicit two-term key formula. The m=2,n=3,r=1,e=4 case is an exact constant-residue/nonmonic survivor."
+  boundary: "Universal production of a global monic key with nonconstant residual is unproved. Nonmonic keys, constant residues, multiple Puiseux pairs, special points, cusp/branch/infinity strata remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-key-staircase-endpoint-exclusion.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-key-staircase-endpoint-exclusion-luna-review.md
+
 - id: R30_Y2_ACTUAL_SIGNED_NORM_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md
