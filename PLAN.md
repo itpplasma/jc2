@@ -10,6 +10,12 @@ period review. Presence on main, Opus referee reports, exact scripts, or an
 AUTHOR-PROOF packet are not evidence promotion. Luna/independent scope review
 remains the gate for load-bearing use.
 
+**Focused boundary-theorem checkpoint:** the user's latest request preserves
+the other approaches. The completed author proofs and executed first test are
+in `research/unblock-round-20260920/boundary-torsion/README.md`. Review that
+packet without abandoning B0, C0, E, D0 or unrestricted invention. No new
+independent-PASS label or primary-frontier promotion is implied here.
+
 ## 1. What changed
 
 The programme now has several actual-source mechanisms, not merely cleaner
@@ -31,7 +37,8 @@ detectors:
   `INDEPENDENT-PASS-WITH-SCOPE` records. The nonabelian C1--C5 packet and the
   integral torsion filter remain AUTHOR-PROOF pending review. The elementary
   monodromy conditions C1/C2/C4/C5 are now separately reviewed; the C3
-  pushed-off-orbit adapter and compact-boundary homology formula remain open.
+  pushed-off-orbit adapter remains open. The boundary-homology part now has
+  the complete PB author proof in the focused packet, with review pending.
   The affine-boundary discrepancy row is also independently reviewed: it
   removes one decorated-tree coordinate but gives no source-degree bound. The
   integral torsion packet now passes with scope for its affine-plane homology,
@@ -67,11 +74,14 @@ Priority reviews:
    subject to the named Abhyankar--Moh--Suzuki and Chau inputs.
 3. **Topology:** the abelian-complement theorem and monodromy-generation
    bound are independently reviewed with scope. C1/C2/C4/C5 are now a
-   separate scoped record. The next open bridge is
-   `UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE`, which must supply
-   C3 and the integral compact-boundary calculation before a nonabelian
-   contradiction can consume them. Opus confirmations are supporting
-   evidence, not the final gate.
+   separate scoped record. Review the new focused PB proof of integral
+   compact-boundary homology, then LF's retained-Dehn-filling theorem and
+   QP's quadratic-projection adapter. The existing
+   `UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE` still has the separate
+   C3 pushed-off-orbit obligation; do not close that parent wholesale. LF
+   instead consumes the already reviewed normal-generation condition and
+   does not assume C3 or PB. Opus confirmations are supporting evidence,
+   not the final gate.
 4. **Degree arithmetic:** `UNBLOCK_20260920_MU_DEGREE_INEQUALITY` now passes
    with scope. It is a necessary numerical ceiling only; it does not exclude
    a degree shape and does not use ESC/FIB.
@@ -220,11 +230,12 @@ The reviewed basic conditions are:
     C4 normal generation by retained meridian lifts;
     C5 torsion-free abelianization;
 
-The C3 Betti/component identity and compact-boundary rank/torsion bridge are
-still open; do not consume them as if they followed from affine-plane
-Alexander duality alone.
+The C3 pushed-off-orbit adapter remains open. The compact-boundary formula
+now has a complete author proof PB, pending independent review; it includes
+Alexander duality, the actual embedding, the integral intersection map,
+Poincare--Lefschetz duality and the splitting over free H1.
 
-plus the proposed generation inequality
+The reviewed generation inequality is
 
     r * sum_i m'_i * kappa_i >= mu-1,
     kappa_i = sum_j (e_j-1) f_j.
@@ -233,22 +244,49 @@ Consume the reviewed abelian-complement theorem immediately as a filter.
 The quasi-homogeneous/cusp cases are calibration or prior art, not live
 targets.
 
-### C1. No more blind passport enumeration
+### C1. Completed focused theorem/test; review rather than rederive
 
-The K=16 enumeration found no exclusion in its tested box. Do not scale the
-same arithmetic search without a new theorem.
+Source: `research/unblock-round-20260920/boundary-torsion/`.
 
-### C2. First uniform nonabelian class
+- PB proves the full integral plane-boundary formula. Its rank/torsion
+  corollary needs free H1, the two-dimensional homology conditions AND the
+  plane Euler identity. Under those inputs maximal rank already forces no
+  torsion; do not count those as independent obstructions.
+- NC completes the nodal-cubic calculation in EVERY covering degree:
+  `H1(M_n)=Z^2 + Z/n + coker(B^n-I)`, with `B=[[0,-1],[1,1]]`.
+  Direct Smith computations for n=1..12 agree. This pilot has cyclic
+  complement and is a calibration, not a new nonabelian closure.
+- LF proves that every nontrivial transitive representation of a MERIDIONAL
+  LINK GROUP leaves nonzero rational H1 after even all fixed-meridian lifts
+  are filled. A full marked-group isomorphism is essential; a link at
+  infinity or a quotient of a knot group is insufficient.
+- QP applies LF to the entire irreducible monic-quadratic target-curve
+  sector. In particular k=1 with polynomial-normalization projection degree
+  two is excluded at AUTHOR-PROOF level for every mu. The explicit
+  nonabelian families are `v^2=u^d(u-1)^(2dk)`, odd d>=3, k>=1.
 
-Use an actual Zariski--van Kampen/plumbing presentation and prove that C1--C5
-cannot all hold for a genuine **two-component common-slope nonproper set**, or
-derive a comparably broad nonabelian class theorem. Group-level filling is
-load-bearing; abelianization alone is a filter.
+All new theorems remain AUTHOR-PROOF. The executed checker has seven mutation
+controls and its remote bytes match the recorded hash. Review the geometry,
+peripheral maps, Dehn filling, and quadratic projection adapter, not only the
+code. No other research direction is retired by this checkpoint.
 
-A finite permutation survivor is not a polynomial candidate.
+### C2. Remaining uniform nonabelian problem
+
+After reviewing LF/QP, do not re-enumerate the covered degree-two projection
+sector. For an irreducible polynomial curve, the next source-faithful test
+needs projection degree at least three and a full marked complement group
+outside the link-group theorem. Multiple-component common-slope divisors
+remain another live target. Use an actual Zariski--van Kampen/plumbing
+presentation; cycle types alone do not determine its gluing or fillings.
+
+The K=16 arithmetic enumeration is not improved by merely enlarging its
+box. A finite permutation or torsion-free survivor is not a polynomial map.
+The universal assertion that every admissible cover violates C1--C5 remains
+OPEN; the focused packet does not claim it.
 
 **Success condition for Approach C:** exclude a topological class containing
-infinitely many admissible nonproper curves, not one fixed cusp/degree.
+infinitely many admissible nonproper curves, with all-degree source coverage,
+or identify an exact surviving class and its additional algebraic obstruction.
 
 ## 6. C0 trace-image route — SECONDARY
 
@@ -279,7 +317,9 @@ feature missing from those controls, for example:
 - a whole-plane class-group or intersection constraint.
 
 Do not reopen higher-order interpolation, raw stability, Euler-ledger or
-generic localized arguments unchanged.
+generic localized arguments unchanged. The focused topology checkpoint does
+not retire new plane-specific E mechanisms, including the current
+compact-inertia/polar-correspondence packets at their actual review scope.
 
 ## 8. D0 counterexample construction — one protected slot
 
