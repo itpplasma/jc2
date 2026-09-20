@@ -85,8 +85,11 @@ every C[P]-linear map on a finite saturated source module has a finite-order
 polynomial D_q-differential realization. Its scalar root-budget supplement is
 restricted to target-only operators preserving the full formal lattice, and
 does not apply to packet12's module connection. Packet 15 remains
-**AUTHOR-PROOF** and requires its own fresh review. Packet 15 uses
-formal adjunction to produce a SINGLE polynomial multiplier reaching arbitrary
+**AUTHOR-PROOF** after Luna found a denominator/special-fibre repair: packet
+14 does not by itself justify denominator-free all-source interpolation.
+The Ore-adjoint and moment calculations survive conditionally, but packet 15's
+single-multiplier access and regular-class claims are not promoted. It uses
+formal adjunction to propose a SINGLE polynomial multiplier reaching arbitrary
 relative classes and computes the exact transported bounded defect:
 
     ell_q([C_(b,u) dq]) = -h(P) Lambda(g).

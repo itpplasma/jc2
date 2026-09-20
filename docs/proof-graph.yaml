@@ -8749,10 +8749,11 @@ candidate_bypass_edges:
 
 - id: E_20260920_SINGLE_MULTIPLIER_DEFECT_AUTHOR
   status: AUTHOR-PROOF
-  review: pending
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect-luna-review.md
   lane: E
   statement: Assuming the all-fibre interpolation input, a single original-source polynomial multiplier reaches arbitrary relative classes; transporting a nonflat witness through the bounded connection has moment exactly -h(P)*Lambda(g).
-  boundary: Fresh review required. This constructs algebraic access but not a bounded primitive or Lambda vanishing; changing interpolation cannot force left D_q-divisibility unless the prescribed relative classes are already zero.
+  result: Independent Luna review passes the Ore-adjoint and moment calculations conditionally on exact interpolation; the source access and regular-class claims require the repair recorded in the review.
+  boundary: No denominator-free interpolation, arbitrary relative-class access, bounded primitive, Lambda vanishing, or E/C0/JC2 closure is established. Changing interpolation cannot force left D_q-divisibility unless the prescribed classes are already zero.
   files:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect.md
 
