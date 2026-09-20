@@ -8486,6 +8486,80 @@ blocked_inferences:
   - research/frontier-parallel-20260920/E-GENERIC/05-polarization-and-ramification-obstruction.md
   - research/frontier-parallel-20260920/E-GENERIC/06-luna-review-polarization.md
 
+- id: R30_D0_UNIT_POWER_FIBRE_MONODROMY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/D0/20-unit-power-degree-and-monodromy-luna-review.md
+  lane: D0
+  depends_on: [X2_SURFACE_DECODER]
+  statement: >-
+    For a polynomial Keller map with irreducible fibre C=P^{-1}(0), if a
+    nonconstant unit z in O(C) satisfies Q|_C=z^d with d>=2, then, conditional
+    on the restriction degree [C(C):C(Q|_C)] being the full map degree N, one
+    has d|N; the fibrewise monodromies over 0 and infinity have cycle lengths
+    divisible by d; and the root-of-unity collision gives noninjectivity.
+  result: >-
+    Fresh Luna review passes the tower degree, projective multiplicities,
+    fibrewise monodromy and collision certificate. Conditional on the full
+    restriction degree, the retained-prime calculation leaves only a
+    codimension-two omitted value over (0,0).
+  boundary: >-
+    The full restriction degree is not proved in the packet: it uses a
+    no-A1-component theorem for the nonproper-value curve at exactly the
+    noninvertible plane-Keller scope. The result does not exclude the
+    unit-power fibre or close D0/JC2.
+  files:
+  - research/frontier-parallel-20260920/D0/20-unit-power-degree-and-monodromy.md
+  - research/frontier-parallel-20260920/D0/20-unit-power-degree-and-monodromy-luna-review.md
+
+- id: R30_E_STABLE_FINITE_POLE_LATTICE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/16-luna-review-stable-finite-pole-lattice.md
+  lane: R30-E
+  depends_on: [R30_E_GLOBAL_HAMILTONIAN_ENDPOINT]
+  statement: >-
+    Under the actual open-immersion, affine-etale and complete-horizontal
+    boundary hypotheses, the source-global fractional module
+    M=I_M^{-1}(A^vee)^2 is stable under the nonproper Hamiltonian and has
+    generic missing valuation 1-2e_E. The finite parts of the E-T spaces
+    share this lower bound; only Q-pole infinity conditions differ.
+  result: >-
+    Fresh Luna review passes the tame codifferent calculation, idealizer
+    stability and valuation bound. The generic-fibre finite-lattice reduction
+    is valid at the stated scope.
+  boundary: >-
+    E14 transport was reviewed only in the first-visible-transverse sector;
+    E15's all-components extension is unsupported for constant-residue,
+    no-regular-direction, both-polar, intersection and complete-infinity
+    strata. Even after that repair, finite-lattice stability does not imply
+    bounded infinity repair or vanishing of the distinguished E class.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/15-stable-finite-pole-lattice-and-infinity-defect.md
+  - research/frontier-parallel-20260920/E-GENERIC/16-luna-review-stable-finite-pole-lattice.md
+
+- id: R30_C0_COMPONENTWISE_RESIDUE_QUARTIC_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/09-luna-review-astra-quartic-componentwise-residue.md
+  lane: C0
+  depends_on: [R30_C0_FILTERED_DERHAM_BEZOUT_REPAIR]
+  statement: >-
+    In the localized quartic control q=w^4+sw, E=s+4w^3, t=s+q^2,
+    every polynomially weighted component residue of the witness
+    f=w^3/E^3 is exact, while the aggregated Lambda has nonzero
+    critical-value residues; all stated infinity bounds hold.
+  result: >-
+    Fresh Luna replay passes the Jacobian-one localized two-form identity,
+    residue and trace formulas, critical-value certificate and infinity
+    valuations, including cancellation at the exceptional cusp value.
+  boundary: >-
+    The source is B*=C[x,x^-1,y], t contains x^-1, and the pre-localization
+    Jacobian is E rather than a nonzero constant. This kills componentwise
+    exactness as a universal bridge but supplies no whole-plane Keller
+    contradiction or counterexample.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/08-astra-quartic-componentwise-residue-control.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/09-luna-review-astra-quartic-componentwise-residue.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/09-luna-review-astra-quartic-receipt.json
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR

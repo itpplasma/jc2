@@ -1975,6 +1975,20 @@ passes `b=2,3,4,5`. The review verifies the unsquared critical-point
 recovery, no-infinity/no-boundary analysis, residual Bezout count and native
 decoder. The arbitrary RNS/source adapter remains open.
 
+## D0 unit-power fibre monodromy (Luna review, 20 September 2026)
+
+The unit-power packet is independently passed at scope. If an irreducible
+Keller fibre \(C=P^{-1}(0)\) carries a nonconstant unit \(z\) with
+\(Q|_C=z^d\), \(d\ge2\), then—conditional on
+\([\\mathbf C(C):\\mathbf C(Q|_C)]=N\)—the tower gives \(d\mid N\), the
+fibrewise monodromies over \(0\) and \(\infty\) have all cycle lengths
+divisible by \(d\), and a root-of-unity collision proves noninjectivity.
+The retained-prime calculation then leaves the omitted value over \((0,0)\)
+as codimension two along the retained fibre. The first unsupported bridge is
+the full restriction-degree equality, which invokes a no-\(\mathbb A^1\)
+component theorem for the nonproper-value curve. This is not a D0 or JC2
+closure; global-plane and fibrewise monodromy remain distinct.
+
 ## R30 q=3 source-face applicability audit — 19 September 2026
 
 Notes 96 and 97 independently separate an actual-scale consequence from the
@@ -4263,6 +4277,16 @@ chart and volume calculation force a singular target image point. Preservation
 of the bounded residue image under the undivided connection, exclusion of the
 singular endpoint, and all other missing-prime sectors remain open.
 
+The continuation packet E-GENERIC/15-stable-finite-pole-lattice-and-infinity-defect.md
+has a fresh PASS-WITH-SCOPE in E-GENERIC/16-luna-review-stable-finite-pole-lattice.md.
+The source-global fractional module
+\(\mathfrak M=I_M^{-1}(A^\vee)^2\) is Hamiltonian-stable at the reviewed
+finite-normalization scope and has generic missing valuation \(1-2e_E\).
+This only localizes the remaining issue to the infinity filtration: E14's
+transport was not established for constant-residue, no-regular-direction,
+both-polar, intersection, or complete-infinity strata, and finite-lattice
+stability does not imply a bounded repair in \(\mathcal F/D_Q\mathcal A\).
+
 ## E integral-direction zero-weight rigidity (20 September 2026)
 
 `research/frontier-parallel-20260920/E-GENERIC/08-integral-direction-zero-weight-rigidity.md`
@@ -4376,6 +4400,17 @@ principal-part criterion are valid. The first unsupported bridge is that the
 whole-plane Keller defect lies in the legal filtered/Rees image; certified
 Riemann--Roch bounds, all infinity points/residue fields and zeros of
 `delta(t)` remain. No C0/E/JC2 closure follows.
+
+The Astra clean-room quartic packet
+C0/e-residue-transport-20260920/08-astra-quartic-componentwise-residue-control.md
+has an independent PASS-WITH-SCOPE in packet 09. In the localized
+Jacobian-one control, every componentwise polynomially weighted residue of
+\(f=w^3/E^3=-x^{12}y^3\) is exact, but the aggregate \(\Lambda\) has
+nonzero critical-value residues; the infinity bounds pass and the exceptional
+cusp value cancels. This kills componentwise exactness as a universal
+vanishing bridge. The source is \(B_*=\mathbf C[x,x^{-1},y]\), \(t\) contains
+\(x^{-1}\), and the pre-localization Jacobian is \(E\), so it is not a
+polynomial Keller counterexample.
 
 ## B0 content-sensitive Euler control (20 September 2026)
 
