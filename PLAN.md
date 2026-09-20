@@ -397,7 +397,10 @@ normalization-bundle argument is now written in C/70, at author scope,
 and under fresh independent review. It proves the peripheral image in
 the root braid group, not injectivity of the full complement root map.
 C/68 proposes a direct marked complement isomorphism for Zariski-generic
-fixed-direction coefficient slices; fresh review is running. The cited
+fixed-direction coefficient slices. C/73 passes the group/topology comparison
+conditional on the stated generic fibration, divisor nonverticality and
+van Kampen inputs; their concrete all-degree seed verification is being
+written explicitly. The cited
 general-plane theorem does not itself apply to these slices. Extension
 to every simple-flex/simple-bitangent member still needs a verified family
 isotopy including infinity. Surjectivity onto B_n alone is insufficient.
