@@ -4605,6 +4605,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-key-staircase-endpoint-exclusion.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-key-staircase-endpoint-exclusion-luna-review.md
 
+- id: R30_Y2_MONIC_KEY_SURVIVOR_REPLAY
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-key-staircase-survivor-replay-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_MONIC_KEY_STAIRCASE_EXCLUSION]
+  statement: "The two-term residual criterion is exact; the m=2,n=3,r=1,e=4 endpoint has no positive-valued monic quadratic repair, while a nonmonic key makes the regular source algebra surject onto B/(H)."
+  result: "Luna exact replay passes the residual orders, all-monic-quadratic classification, and explicit ideal congruences."
+  boundary: "This is a scoped survivor control, not a universal higher-degree/nonmonic classification or an actual Keller counterexample."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-key-staircase-survivor-replay.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-key-staircase-survivor-replay-luna-review.md
+
 - id: R30_Y2_ACTUAL_SIGNED_NORM_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md
