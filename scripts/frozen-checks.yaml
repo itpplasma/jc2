@@ -3340,6 +3340,20 @@ R30_A0_TRACE_IMAGE_KERNEL_COHOMOLOGY:
   provenance: gate-run
   result: PASS
 
+R30_E_KFLAT_VALUE_ALGEBRA_CONTROL:
+  cap_seconds: 180
+  command:
+  - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_kflat_control.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: independent K_flat value-algebra control'
+  files:
+    docs/strategy-control-kflat-20260920.md: 3aba7b8535b7c347e626d721f98a68beedc3f341cb70cd2193aa91cb22f18daa
+    docs/strategy-control-kflat-20260920-luna-review.md: 1e00c3c5e00bcab99aab80c613952b646ccdb4628b7e5e07fea3c3c9ed929852
+    research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_kflat_control.py: ca8d35d7ac494dfac865610eb13dd797afd75ad862380b3f321e1462ed2a911e
+  provenance: gate-run
+  result: PASS
+
 R30_E_EXACT_CONTROLS:
   cap_seconds: 60
   command:

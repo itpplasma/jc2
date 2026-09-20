@@ -4258,6 +4258,18 @@ excludes a nontrivial pair. The both-polar/no-common-direction sector is not
 covered, and the restriction algebra may be a proper numerical-semigroup
 subalgebra; E and JC2 remain open.
 
+## E K_flat value-algebra control (20 September 2026)
+
+`docs/strategy-control-kflat-20260920.md` has an independent Luna
+`PASS-WITH-SCOPE` in `docs/strategy-control-kflat-20260920-luna-review.md`.
+The exact quotient algebra `C(t)[T]/(T^4+tT^2-t^3)` has a nonzero
+connection-stable `K_flat` line while its four-point branch configuration has
+nonconstant projective cross-ratio. A Newton-sum replay independently checks
+the connection, rank-three cyclic span, rational A1 normalization and varying
+cross-ratio. This is a value-algebra negative control only: it is not an
+original polynomial Keller source and does not refute the separate
+source/projection hypotheses of the E continuation packet.
+
 ## External-model Source-to-SV candidates and controls (20 September 2026)
 
 A hostile triage of clean-room Gemini, DeepSeek and Grok outputs is preserved in

@@ -6917,6 +6917,28 @@ nodes:
   - research/frontier-parallel-20260920/C0/E-continuation/04-quartic-boundary-pole-tradeoff.md
   - research/frontier-parallel-20260920/C0/E-continuation/05-luna-review-quartic-boundary-pole-tradeoff.md
 
+- id: R30_E_KFLAT_VALUE_ALGEBRA_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: docs/strategy-control-kflat-20260920-luna-review.md
+  lane: R30-E
+  statement: >-
+    The explicit irreducible value algebra
+    `C(t)[T]/(T^4+tT^2-t^3)` has a nonzero connection-stable
+    `K_flat` line while its four-point branch configuration has nonconstant
+    projective cross-ratio.
+  result: >-
+    An independent Newton-sum trace replay verifies the connection, rank
+    three cyclic span, flat line, rational A1 normalization, and varying
+    cross-ratio exactly.
+  boundary: >-
+    This is a value-algebra negative control only. It is not an original
+    polynomial Keller source and does not refute the separate packet-02
+    source/projection theorem or close E/JC2.
+  files:
+  - docs/strategy-control-kflat-20260920.md
+  - docs/strategy-control-kflat-20260920-luna-review.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_kflat_control.py
+
 - id: R30_E_PROJECTIVE_BRANCH_MOTION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/E-GENERIC/08-luna-review-projective-branch-motion.md
