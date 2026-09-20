@@ -1,0 +1,3 @@
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+group k56c4s1_full: generators 5, relators 10, AbelianInvariants [ 0 ]
