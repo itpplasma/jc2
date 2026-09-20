@@ -392,8 +392,11 @@ is being checked separately. C/64 derives the general graph-dual
 Euler/support identity conditional on full peripheral-centralizer image;
 C/66 independently passes that conditional argument. An all-degree
 normalization-bundle argument for the peripheral image is in discovery.
-The separate special-coefficient-slice complement isomorphism must also
-be verified: surjectivity onto B_n alone does not identify the source group.
+C/68 proposes a direct marked complement isomorphism for Zariski-generic
+fixed-direction coefficient slices; fresh review is running. The cited
+general-plane theorem does not itself apply to these slices. Extension
+to every simple-flex/simple-bitangent member still needs a verified family
+isotopy including infinity. Surjectivity onto B_n alone is insufficient.
 
 C/58 rejects the source-filling bridge in torsion/17 at the recorded scope.
 One place at infinity does not supply smooth disc caps or zero framing,
