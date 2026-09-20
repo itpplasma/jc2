@@ -675,6 +675,13 @@ bounded only by the fixed source/local terminal leakage data cannot be uniform
 in mate degree. The primary R27 consumer is hence the global P-only submersion
 condition, not another bounded terminal staircase.
 
+The 20 September Luna Max audit independently replays the 39-assertion
+checker and a direct bivariate Jacobian reconstruction. It passes the control
+at the stated fixed-family scope and confirms the first open bridge: extending
+the obstruction to every `q=3`, `ell` in `{0,1}` RNS source, or proving a
+degree-dependent last-row theorem. The control remains non-Keller and does not
+close q=3.
+
 ### Submersion-coupled q=3 progress
 
 Packets 11-12 prove:
