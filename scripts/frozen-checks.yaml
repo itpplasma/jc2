@@ -3071,6 +3071,20 @@ R30_Y2_RETAINED_IDEAL_PULLBACK_CONTROL:
   result: PASS
   seconds: 0.07
 
+R30_Y2_LOW_INDEX_SOURCE_ADAPTER_NEGATIVE_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-monodromy-global-20260920/check_07_low_index_source_adapter_falsifier.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_CONTROL
+  files:
+    research/r30-general-polar-rules/frontier-monodromy-global-20260920/07-low-index-source-adapter-falsifier.md: 68ee742dc4e92be5272910a7f9c649d5b9a994bb750452490025483c96abc245
+    research/r30-general-polar-rules/frontier-monodromy-global-20260920/07-low-index-source-adapter-falsifier-luna-review.md: ada493d6da2e024a3dc5b03e9bb7c2f50bba15105111d534b74c62b9d6012758
+    research/r30-general-polar-rules/frontier-monodromy-global-20260920/check_07_low_index_source_adapter_falsifier.py: b1c2bfee54f74fca11ec077c991109a7c8a6b408c3a9da2fc015b98945ad708e
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_RETAINED_IDEAL_ORDINARY_POWERS_CONTROL:
   cap_seconds: 300
   command:

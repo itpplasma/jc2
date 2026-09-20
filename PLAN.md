@@ -19,7 +19,7 @@ Author notes never promote themselves.
 | Y2 target-slice defect; review 170 | INDEPENDENT-PASS WITH SCOPE: finite-flat target-slice length equals retained source intersections plus a nonnegative missing-fiber defect. Beta-zero and any affine leading-growth upgrade remain OPEN. |
 | Y2 beta K-theory profile; review 171 | INDEPENDENT-PASS WITH SCOPE: an explicit normalization/conductor sequence gives the missing-module beta profile and generic ramification/residue-degree slope. Source-plane beta-zero bridge remains OPEN. |
 | Y2 Koszul/residue blindness; review 172 | INDEPENDENT-PASS WITH SCOPE: transverse source residue duality sees only the retained Artin factor; the missing factor has length beta and is invisible. Beta-only residue closure is FALSIFIED. |
-| Y2 all-tail low-index monic key; review | INDEPENDENT-PASS WITH SCOPE: a Kummer norm key excludes coprime polar orders when \(e\le\min(m,n)\); universal production and noncoprime/nonpolar cases remain OPEN. |
+| Y2 all-tail low-index monic key; reviews | INDEPENDENT-PASS WITH SCOPE: a Kummer norm key excludes coprime polar orders when \(e\le\min(m,n)\); source-only forcing is falsified by a non-Keller control; Keller-specific production and noncoprime/nonpolar cases remain OPEN. |
 | Y2 key survivor replay; review 174 | EXACT-COMPUTATION-SCOPED: residual criterion and e=4 nonmonic survivor replay pass; higher-key universal coverage OPEN. |
 | Y2 retained critical locus; review | INDEPENDENT-PASS WITH SCOPE: every fixed \(P=p(x^2y^2-x)+A(y)\) with both parts nonconstant has an affine critical point; arbitrary source coverage remains OPEN. |
 | Y2 source-degree; rev175/178 | PASS SCOPE: e=4 degree-9 defect; gcd∈<6,8,9>; coprime powers OPEN. |

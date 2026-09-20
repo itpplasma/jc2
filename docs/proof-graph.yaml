@@ -6302,6 +6302,19 @@ nodes:
   - research/r30-general-polar-rules/frontier-monodromy-global-20260920/06-retained-critical-locus-of-the-jet-family.md
   - research/r30-general-polar-rules/frontier-monodromy-global-20260920/06-retained-critical-locus-of-the-jet-family-luna-review.md
 
+- id: R30_Y2_LOW_INDEX_SOURCE_ADAPTER_NEGATIVE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-monodromy-global-20260920/07-low-index-source-adapter-falsifier-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_ALL_TAIL_LOW_INDEX_MONIC_KEY]
+  statement: "Source-faithful finite-normalizer data alone do not force the coprime positive-pole and low-index hypotheses used by the all-tail monic-key theorem."
+  result: "The literal smooth normalizer with retained and missing branches has a legal shear with pole orders (2,2), gcd 2, and e=3>min(2,2); the exact checker passes after correcting the retained-branch z^4 sign."
+  boundary: "The control is deliberately non-Keller. A Keller-specific source-global argument must still produce the chart hypotheses or an alternative obstruction for every actual missing valuation."
+  files:
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/07-low-index-source-adapter-falsifier.md
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/07-low-index-source-adapter-falsifier-luna-review.md
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/check_07_low_index_source_adapter_falsifier.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

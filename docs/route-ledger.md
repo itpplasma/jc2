@@ -3143,6 +3143,16 @@ component fixed, including every finite depth. It does not cover arbitrary
 invariant or non-invariant first components and is not a universal Keller
 obstruction.
 
+## Y2 low-index source-adapter falsifier (20 September 2026)
+
+Fresh Luna review passes the corrected literal finite-normalizer control. The
+smooth source-faithful record has retained and missing branches, but the legal
+shear ((x,x+y)) gives pole orders ((2,2)) and (e=3>min(2,2)), so neither
+coprimality nor the low-index inequality follows from source/normalizer data
+alone. The control is deliberately non-Keller; the first live bridge is a
+Keller-specific argument producing the monic-key hypotheses (or a replacement
+obstruction) for every actual missing valuation.
+
 ## Native both-polar leading-form closer (20 September 2026)
 
 The proposed both-polar shortcut is refuted by its own exact control. For
