@@ -147,6 +147,14 @@ The reviewed suffix is:
     O=0  <=>  S in C[P,Q]  <=>  (P,Q) is a polynomial automorphism
        => all four inverse identities.
 
+The new generic-translation/ramification/toric packets are independently
+reviewed as necessary conditions. In one simultaneous clean-centre frame they
+give `d_alpha >= m'_alpha*r*(s-1)`, `D >= (s-1)*(mu-1)`, and the corresponding
+genus/toric capacity inequalities. This floor does not refute `D<=mu-2`; it
+makes that upper bound a possible contradiction if a literal same-source
+theorem proves it. The live B0 target is therefore either that upper bound or
+the cross-factor adjunction sign forcing `R_fin=0`.
+
 The live red implication is **complete literal RNS equations => O=0**.
 Do not use the refuted southwest-corner closure or the localized Euler-pencil
 adapter. The content-sensitive control has `Delta=T` nonconstant; the exact

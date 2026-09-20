@@ -9,7 +9,7 @@
     "target slice beta=1"
   ],
   "checker_sha256": "e6e2a72d71a7ac350afb78a094f0950f95027602be48e665d5ebb95aeaefc755",
-  "elapsed_seconds": 0.025636,
+  "elapsed_seconds": 0.042563,
   "first_unsupported_bridge": "an arbitrary hypothetical Keller source -> the same complete source-labelled record with a global incompatible condition",
   "input_sha256": "0ef0164d547e90940ce29e5e6d22fd12ce222c1cfba1e77de0e8fc34ef0ee7b0",
   "nonclaims": [
@@ -18,8 +18,8 @@
     "No arbitrary Keller adapter, universal Y1/Y2 theorem, or JC2 conclusion follows."
   ],
   "note_sha256": "89ed1e8ed20742b902060bb92e4e2be33a698fd0217b16254d64b8ac72b3e7a7",
-  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
-  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "Linux-7.2.6-arch2-1-x86_64-with-glibc2.44",
+  "python": "3.14.7 (main, Aug 14 2026, 06:38:32) [GCC 16.2.1 20260810]",
   "record_id": "y1-y2-common-record-assembly-v1",
   "schema": "jc2.y1-y2.common-record-receipt.v1",
   "slice": {

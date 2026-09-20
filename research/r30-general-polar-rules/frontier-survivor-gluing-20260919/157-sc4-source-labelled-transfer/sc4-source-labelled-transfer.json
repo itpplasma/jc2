@@ -116,7 +116,7 @@
     }
   },
   "environment": {
-    "python": "3.14.6",
+    "python": "3.14.7",
     "sympy": "1.14.0"
   },
   "first_unsupported_bridge": "SC-3/SG07 do not yet construct the source-labelled compactification, closed full-source lifts, or nonbounding certificate for an arbitrary Keller source.",

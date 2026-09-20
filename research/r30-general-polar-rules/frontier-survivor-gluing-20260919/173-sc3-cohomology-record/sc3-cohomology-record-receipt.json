@@ -1,5 +1,5 @@
 {
-  "elapsed_seconds": 0.086288,
+  "elapsed_seconds": 0.202156,
   "first_unsupported_bridge": "Kulikov source H2 class -> source-labelled class surviving a general Keller target transfer",
   "input_sha256": {
     "field_trace": "94874a64530b13dbc1e08eca2da1d88a2a8d4e3b6f665fa9d31a799e50be8aa2",
@@ -17,7 +17,7 @@
   "note_sha256": "8635183f3c4d37cc380789792369efcf65c6ae15327a26e0e10b7c432eb921b9",
   "packet_sha256": "7ac16acacb2a98831010cf538235114917b8ce691ceb99368d1e7ce7d8946415",
   "period_mutation_rejected": true,
-  "python": "3.14.6",
+  "python": "3.14.7",
   "record_id": "SC3_SOURCE_TARGET_COHOMOLOGY_COMMON_RECORD",
   "record_sha256": "90664344033635c87a0c9dec4950fb5cfc533e23857419d48ea3092a566951b3",
   "schema": "jc2.sc3.cohomology-record-receipt.v1",

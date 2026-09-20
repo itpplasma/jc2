@@ -56,19 +56,20 @@ to obtain the native necessary inequality
     mu (r(s-1)-1)
       <= 2k^2pq-k(p+q)+s-1.                               (6)
 
-This dominates the ordinary-degree inequality of B0/45 because
-`2pq<=(p+q)^2`, strictly for positive `p,q`.
+This is no weaker than the ordinary-degree inequality of B0/45 because
+`2pq<=(p+q)^2`; equality occurs in the minimal case `k=p=q=1`, so no strict
+improvement is claimed there.
 
 There is also an exact factorization deficit:
 
     (kp)(kq)-sum_i A_iB_i=sum_(i!=j) A_iB_j.              (7)
 
-Consequently every proof that the actual factors have positive degree in
-both variables improves (6) by twice the positive cross-factor sum in (7).
-No such positivity is silently assumed here; axis-degree-zero factors must be
-kept until excluded from the literal source equations.
+If there are at least two factors and all have positive degree in both
+variables, (7) gives a strict cross-factor improvement. No such positivity or
+multi-factor hypothesis is silently assumed here; axis-degree-zero and
+irreducible one-factor cases must be kept until excluded by the literal source
+equations.
 
 Equation (6) is a genuine all-degree RNS obstruction, but it does not exclude
 arbitrarily large `k`.  Universal closure still requires a bound on the
 surviving corner exponent or the cross-factor adjunction sign.
-

@@ -5187,3 +5187,35 @@ or an equivalent contradiction such as `R_fin=0`. It must use additional
 same-source literal Keller/RNS structure, plausibly a simultaneous
 next-coefficient/common-prefix relation across all contact polynomials.
 Another componentwise loss compatible with `D>=mu-1` is not a closer.
+
+## B0 capacity review (20 September 2026)
+
+Fresh Luna and Sol reviews pass the weighted Euler/contact identities and the
+generic translation floor in B0/44--46 at their dependency scope. The floor
+`D >= (s-1)(mu-1)` does not disprove the proposed upper target `D<=mu-2`; it
+turns that target into a potential contradiction. The toric comparison is
+non-strict at `k=p=q=1`, and strict cross-factor improvement needs explicit
+multi-factor positive-bidegree hypotheses. The remaining B0 bridge is a
+same-source upper bound or the cross-factor adjunction sign.
+
+## C calibration reviews (20 September 2026)
+
+The nodal-cubic all-degree plumbing/Fox calculation now has an independent
+Luna pass at `boundary-torsion/04-luna-review-nodal-cubic-all-degree.md`.
+It remains a cyclic calibration: its retained-sheet contradiction is not a
+universal nonabelian adapter. The monodromy C1--C5 aggregate is only a
+scope-repair pointer to separately reviewed component nodes. The two-component
+common-slope theorem remains open.
+
+## Filled-end sphere consumer reviewed (20 September 2026)
+
+`research/unblock-round-20260920/boundary-torsion/11-luna-review-filled-end-sphere.md`
+passes the filled-end consumer only conditionally: a marked filling identified
+relative to a standard product end of the actual `C2` has boundary `S3`.
+Contractibility, homology, PB, LF, and the marked braid adapter do not supply
+that relative source-end identification. The node remains conditional and is
+not a C or JC2 closure.
+
+## Torsion lane: rank, not torsion (20 September 2026, evening)
+
+Source: `research/unblock-round-20260920/torsion/`. For four nodal Chau families, 11104 transitive monodromies gave no cover whose boundary first homology has the plane rank 2c - chi(Sigma); torsion-free covers occur but never with the right rank. The handover's expectation that torsion is the uniform obstruction is retired: given (C3) and the rank identity, torsion-freeness is automatic. The live condition is the vanishing of the intersection form of the cover (equivalently the rank identity) and the closed-manifold condition (C6) that the retained-filled boundary cover is S^3. For r = 2 the complement group is Z and the families are excluded by the abelian-complement theorem; for r = 3 the complement group is not yet computed.

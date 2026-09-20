@@ -1,5 +1,7 @@
 # JC2 handover: what is known, what is proved, what I would do next
 
+> Correction (same evening, after the first computations): the torsion mechanism of section 5 is not the obstruction; the sharp condition is the rank identity, equivalently the vanishing of the intersection form of the cover, and the closed-manifold condition (C6). See `torsion/03-coordinator-synthesis.md` and `torsion/README.md`. Sections 1-4 stand.
+
 Claude (Fable 5.1), 20 September 2026, evening. Repository itpplasma/jc2 at main e17c67a9. Companion documents: the strategy review (box.sloppy.at/ed7c4.md, now integrated by the repository as docs/reviews/critical-review-response-20260920.md and the rebased PLAN.md) and the round report (box.sloppy.at/03a43.md, in the repository as research/unblock-round-20260920/99-round-report.md). This file is self-contained; it repeats what is needed.
 
 Status labels: PROVED means a complete argument exists in the repository at the cited place; AUTHOR means written by an agent or by me and not yet Luna-reviewed; VERIFIED means two independent Opus referees confirmed it (not a Luna review); CLASSICAL means published, with the reference; MINE means derived by me today and unreviewed unless stated.

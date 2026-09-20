@@ -31,3 +31,7 @@ The PLAN lanes MONO and COUPLE consume this directory: MONO imports Chau 1999 Th
 Identity and shear automorphisms; F_m = (x, xy^m + y) (non-Keller, keeps the affine ramification term); (x, y^3 + xy) (finite, cuspidal quasi-homogeneous discriminant, positive control for the 3-manifold counting); the Kulikov surface (unramified degree-3 map to A^2 from a factorial simply connected surface: the plane hypothesis fails there); the three-variable counterexample of Alpoge (July 2026; docs/control-normalization.md) as the dimension-three control.
 
 Graph nodes registered for this round: 17 `UNBLOCK_20260920_*` records (three for the coordinator packet, fourteen for the executed round), all AUTHOR-PROOF or REFUTED with review pending.
+
+## Torsion lane (same evening)
+
+`torsion/` holds the first computations toward the lemma: resolution and plumbing presentation (01), cover homology for four nodal families with no survivor of the plane rank identity (02, regenerated with receipt), and the coordinator synthesis correcting the mechanism from torsion to the intersection-form rank and stating condition (C6) (03). Reviewer guide in `torsion/README.md`.

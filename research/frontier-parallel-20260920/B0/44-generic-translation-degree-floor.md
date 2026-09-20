@@ -2,14 +2,15 @@
 
 20 September 2026. **AUTHOR PROOF; independent review required.**
 
-This note falsifies the proposed closing target
+This note supplies a lower bound relevant to the proposed closing target
 
     D=sum_alpha m_alpha deg(G_alpha) <= mu-2.
 
-The obstruction is universal in the same generic-centred RNS frame used to
-exclude the all-`f_i=1` branch.  It does not construct a control outside the
-Keller problem: it applies to the actual contact polynomials of any putative
-Keller source.
+The bound is universal in the same generic-centred RNS frame used to exclude
+the all-`f_i=1` branch.  It does not construct a control outside the Keller
+problem: it applies to the actual contact polynomials of any putative Keller
+source. It does not itself disprove the upper target; proving that upper target
+from additional same-source structure would instead give a contradiction.
 
 ## 1. Translated contact polynomial
 
@@ -92,8 +93,9 @@ Since `s>=2` and a nonbirational pair has `mu>1`,
 
     D_c >= mu-1 > mu-2.                                   (6)
 
-Thus the advertised terminal upper bound `D<=mu-2` cannot hold after the
-generic legal recentering on which the current B0 branch split depends.
+Consequently, any proof of `D<=mu-2` in the same hypothetical-survivor scope
+would contradict this floor and close the B0 branch. The floor does not itself
+prove or refute that upper bound.
 
 ## 4. What remains viable
 
@@ -105,8 +107,8 @@ and the new lower bound (2) leave a translation-stable band of width at most
 `n_alpha r-1`.  A second leading-coefficient cancellation inside that band
 does not approach the proposed global inequality (6).
 
-The viable contradiction target is instead the one isolated by the reviewed
-cross-factor adjunction theorem B0/42--43:
+The viable contradiction targets remain the upper bound above and the one
+isolated by the reviewed cross-factor adjunction theorem B0/42--43:
 
     R_fin
       =sum_p (ord_p eta_i-ord_p(prod_(k!=i)T_k)).
@@ -115,4 +117,3 @@ Generic centering forces `R_fin>=1`.  Therefore B0 can close by proving the
 opposite sign for this actual source adjunction divisor, or by an equivalent
 source-boundary theorem forcing `R_fin=0`.  It cannot close through the
 discarded degree target without contradicting Theorem 2.1.
-
