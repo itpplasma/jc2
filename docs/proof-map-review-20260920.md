@@ -39,12 +39,13 @@ statuses. `PLAN.md` owns assignments.
 │   └── 🔴 independent source-forced incompatibility
 │            (not recomputation of an equivalent detector)
 │
-├── 🟡 COUPLE / MONODROMY — BOUNDED MECHANISM TESTS
+├── 🟡 COUPLE / MONODROMY — BOUNDED + UNIVERSAL TOPOLOGICAL TESTS
 │   ├── 🟢 Orevkov general local-degree budget imported at stated scope
 │   ├── 🟡 E1 + corrected RH with affine ramification + higher-trace controls
-│   ├── 🟡 compactification↔normalization dictionary / actual filling relators
-│   └── 🔴 new coefficient relation or universal source-filling theorem
-│            for loci not already excluded by Chau
+│   ├── 🟡 abelian-complement ⇒ automorphism (AUTHOR-PROOF; review pending)
+│   ├── 🟡 C1–C5 actual-cover monodromy filters; nonabelian cases remain
+│   └── 🔴 new coefficient/source-filling theorem covering admissible
+│            nonabelian multi-component loci
 │
 └── 🟡 D0 — EXACT COUNTEREXAMPLE CONSTRUCTION
     ├── 🟢 reviewed decoder/collision and family filters at scope
