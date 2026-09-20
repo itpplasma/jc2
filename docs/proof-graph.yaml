@@ -9325,8 +9325,8 @@ nodes:
   - research/unblock-round-20260920/packets/P-S03-monodromy-cusp.md
   - research/unblock-round-20260920/02-luna-review-cusp-filling.md
 - id: UNBLOCK_20260920_PUNCTURE_UNIT_DICTIONARY
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-puncture-unit-dictionary.md
   lane: UNBLOCK-ROUND
   statement: >-
     For a smooth irreducible affine fibre C of a Keller pair, nonconstant units of O(C) correspond to
@@ -9334,10 +9334,18 @@ nodes:
     single puncture has only constant units. This supplies the first unsupported bridge recorded in
     D0/20 for the unit-power stratum of D0/18.
   boundary: >-
-    Author packet S12, status PARTIAL for the D0/18 target itself; the one-puncture case is proved.
-    Not Luna reviewed.
+    Promotion covers the divisor/puncture unit dictionary, the one-puncture consequence, the
+    restriction-degree identity at the recorded Chau scope, and the unit-power Euler no-go.
+    Universal exclusion of unit-power irreducible Keller fibres remains OPEN; the n_0=0 stratum is
+    conditional on the earlier singular-point escape formula and E2 scope. No D0 or JC2 closure
+    follows.
+  result: >-
+    Independent reconstruction and the mate, degree, and hyperelliptic exact controls pass. The
+    Euler package is equivalent to Riemann--Hurwitz for a unit and cannot supply the missing global
+    source obstruction.
   files:
   - research/unblock-round-20260920/packets/P-S12-unit-fibre.md
+  - research/unblock-round-20260920/02-luna-review-puncture-unit-dictionary.md
 
 - id: B0_20260920_FIBRE_PERIOD_OBSTRUCTION_SCOPE
   status: INDEPENDENT-PASS-WITH-SCOPE

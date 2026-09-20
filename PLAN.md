@@ -25,6 +25,13 @@ unrestricted passport: the first is finite only after fixing `K`, and the
 second reaches only `mu <= 9` for one trefoil complement. Their finite outputs
 are calibration records, not universal source coverage.
 
+The puncture/unit dictionary is independently reviewed at scope: divisor
+relations on the completed fibre, the one-puncture constant-unit consequence,
+the restriction-degree identity under the recorded Chau hypothesis, and the
+unit-power Euler/Riemann--Hurwitz equivalence are usable interfaces. The
+universal exclusion of an irreducible Keller fibre carrying a unit power is
+still OPEN; the packet does not close D0 or JC2.
+
 ## B0: finite cusp/contact
 
 Reviewed input for the centred literal RNS pair:

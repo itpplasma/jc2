@@ -4988,6 +4988,22 @@ are rejected. The all-degree trefoil-cover filling statement, arbitrary
 nonproper sets and multi-component sets remain open; this is calibration, not
 an unrestricted topological closure.
 
+## Puncture/unit dictionary — scoped independent pass (20 September 2026)
+
+The Luna Max review
+`research/unblock-round-20260920/02-luna-review-puncture-unit-dictionary.md`
+passes the divisor/puncture dictionary for regular units on a smooth affine
+fibre, the one-puncture constant-unit consequence, and the restriction-degree
+identity at the packet's recorded Chau hypothesis. It also reconstructs the
+unit-power calculation and confirms that its Euler package is exactly the
+Riemann--Hurwitz identity for the unit map, so it supplies no additional
+contradiction. The mate, degree, and hyperelliptic exact controls pass.
+
+This promotes only the stated interfaces. Excluding every irreducible Keller
+fibre with a nonconstant unit power remains OPEN; the proposed `n_0=0` stratum
+is conditional on the earlier singular-point escape formula and E2 scope. No
+D0 or JC2 closure follows.
+
 ## Retained peripheral orbit C3 theorem (20 September 2026)
 
 The new packet
@@ -5007,4 +5023,3 @@ universal topology bridge is the explicit target-to-peripheral
 Zariski--van Kampen/plumbing adapter, including subgroup inclusions, singular
 and infinity gluing, and retained labels. PB supplies the independently
 reviewed source boundary homology once that data and (chi(\Sigma)) are known.
-
