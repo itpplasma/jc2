@@ -170,3 +170,26 @@ Before calling a result new or submitting it:
 
 This file should be updated whenever a live theorem acquires a materially
 different prior-art status.
+
+<!-- JC2-CRITICAL-REVIEW-20260920:docs/state-of-art-and-novelty.md -->
+## Critical-review source checks — 20 September 2026
+
+Chau, *A remark on Vitushkin’s covering* (1999), Theorem 1.1 already excludes
+an entire nonproper locus homeomorphic to C, including a cusp. No uniform
+cusp exclusion should be advertised as new. Orevkov (1987), Lemma 4.2 and
+Corollary 4.3 already give an arbitrary-degree local-degree Euler budget in
+the specified compactification; degree-three specialization comes later.
+A comparison with E2 requires the e versus ef/tangential-ramification dictionary.
+
+Kallstrom's liftable-derivation theorem is classical. The source-specific
+complete-missing-locus, e=1 and ordinary-fractional-product adapter is a
+separate claim, not a newly invented general lifting theorem. All new author
+derivations in the response packet remain NOVELTY-UNRESOLVED and pending
+independent review. Correctness, applicability, novelty and execution must not
+share one status. No new unrestricted JC2 sector closure is claimed.
+
+Primary read depths and exact limitations are recorded in the accompanying
+literature-statements entries. The uploaded critique's 25-item bibliography
+was not exhaustively reverified by this session, and an identifier match is
+not a theorem import.
+<!-- END JC2-CRITICAL-REVIEW-20260920 -->
