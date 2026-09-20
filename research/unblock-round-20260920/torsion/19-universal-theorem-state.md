@@ -16,7 +16,7 @@ For an admissible nonproper set h (Jelonek-Chau) and a candidate (H, R) (finite-
 |---|---|---|
 | T1 | H / << conjugates of the meridians lying in H at the retained sheets >> trivial: abelianization, then coset enumeration | `test_c1_c4_v2.g`, `burau_c4n.g` |
 | T2 | mu nu = 1 + d(beta - 1) - sum_p n_p with n_p the number of retained sheets fixed by the local group at the singular point p (node: two commuting meridians; cusp: two braided meridians) | `euler_exact.g`, `euler_lowindex_b4.g` |
-| T3 | every missing component has one place at infinity (orbit count), then pi_1 of the knot-group pullback H' modulo lifted meridians (retained tori) and lifted longitudes (missing tori) trivial: coset enumeration | `t3_pi1.g`, `t3_pi1_lowindex.g`; necessary Seifert conditions in `t3_general.g` |
+| T3 | every smooth missing component has one place at infinity (orbit count), then the base-genus condition; the exact test (pi_1 of the filled cover) needs the missing-filling framings from the lifted resolution, NOT yet implemented (note 17 section 9) | genus part of `t3_general.g`; `t3_pi1*.g` are conditional on an unjustified framing and are not evidence |
 
 All three use only rho and the marked braid data (the local pairs at the singular points for T2, the knot-group words x, y for T3). For the dual-of-graph curves h of type (r, r+1) the group is B_(r+1) (notes 07, 13, 14) with the meridian sigma_1, x = (sigma_1 .. sigma_r) sigma_1, y = sigma_1 .. sigma_r.
 
@@ -24,12 +24,12 @@ All three use only rho and the marked braid data (the local pairs at the singula
 
 | class of covers | T1 | T2 | T3 |
 |---|---|---|---|
-| all 118 covers of index <= 13 with a fixed sheet | 0 pass | 1 passes (degree 3) | 1 passes (degree 12) |
+| all 118 covers of index <= 13 with a fixed sheet | 0 pass | 1 passes (degree 3) | genus condition: 1 candidate (degree 12); exact test not available |
 | all 152 actions through nonabelian groups of order <= 120 | 0 pass | 49 pass the equality (all degree 3) | not run |
 | Burau over GF(7), degree 342 (two covers) | pass | fail (chi >= 198) | fail (b_1(Z_can) = 16; a missing component with 16 places at infinity) |
 | Burau over every field (Astra, all-field theorem) | | fail | |
 
-No cover passes two tests simultaneously in these ranges. The degree-3 T2 survivor and the degree-12 T3 survivor both fail T1 (and the other test). For B_3 (cuspidal cubic) T3 holds for 13 covers while T1 always fails (theorem, note 08); for B_5 no small cover passes T3.
+No cover passes two tests simultaneously in these ranges. The degree-3 T2 survivor fails T1 and the T3 genus condition; the degree-12 T3-genus candidate fails T1 and T2. The exact T3 test awaits the framing data (note 17 section 9).
 
 ## 4. What remains
 

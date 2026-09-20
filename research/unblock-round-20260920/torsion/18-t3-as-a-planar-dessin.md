@@ -2,14 +2,6 @@
 
 Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR derivation; not Luna-reviewed. Consumer: note 17, Astra's finite-image programme, PLAN lane C.
 
-**Integration scope notice (21 September).** The source-filling assumptions
-in note 17 failed independent review at the scope recorded in C/58.
-The dessin and quotient computations here, including sections 6--7,
-describe the stipulated longitude-filling model. Computing its group
-exactly does not identify it with `Z_can`: actual missing attachments,
-framings, and retained labels remain required. Preserve the computed
-models as controls, not unconditional source-boundary exclusions.
-
 ## 1. Reformulation
 
 Let h be an irreducible m' = 1 nonproper set of type (r, s), K = T(r, s) its link at infinity, pi = < x, y | x^r = y^s > the knot group, h_K = x^r the fibre, mu_K = y^-1 x the meridian in the discriminant-slice normalization (note 17 section 1; for other (r, s) the meridian is the corresponding word). A transitive rho of degree mu with N = order of rho(h_K) induces a transitive action of pi / < h_K > = Z/r * Z/s on the D = mu/N base sheets. Define the bipartite map (dessin) M(rho): black vertices the < xbar >-orbits, white vertices the < ybar^-1 >-orbits, edges the base sheets, faces the cycles of sigmabar = ybar^-1 xbar (faces of a dessin for the pair (xbar, ybar^-1) are the cycles of the inverse product, conjugate to sigmabar). Euler's formula for the map, V - E + F = 2 - 2g, is exactly note 17's genus formula n_r + n_s - D + tbar = 2 - 2g. Hence:
@@ -43,3 +35,7 @@ Once every missing component has one place at infinity (forced by note 17, Theor
 ## 7. Exact T3 results (`t3_pi1_lowindex.log`, `t3_pi1.log`)
 
 Z_can = S^3 holds exactly for all 13 Seifert-compatible covers of B_3 to index 14 (consistent: for the cuspidal cubic T3 can hold while T1 always fails, note 08), for none of B_5 to index 10 (the mu = 10 candidate has H_1(Z_can) = Z/3), and for exactly one cover of B_4 to index 13, of degree 12. That cover fails T2 (the only B_4 cover to index 13 with chi(X_H) = 1 has degree 3, note 09 section 5) and T1 (all 118 fail C4). The standard degree-4 cover has H_1(Z_can) = Z/3; the degree-342 Burau cover has b_1(Z_can) = 16. Conclusion for B_4 to index 13: T1, T2, T3 are jointly unsatisfiable, and each single test has survivors, so the universal theorem must genuinely combine them; T2 (the Euler equality) is the test with the fewest survivors (one), T3 the next (one), T1 the weakest at small index (none pass, but the Burau covers pass at large index).
+
+## 8. CORRECTION (see note 17 section 9)
+
+Sections 2 and 5 (the bound fbar >= 4D/11 and the "cycles a multiple of rs" statement) and the exact-test results of sections 6-7 rest on the 0-framing lift for the missing fillings, which the audit C/58 shows to be unjustified; they are withdrawn. Section 1 stands in the weakened form: planarity of the dessin with digon faces at the fixed sheets and no constraint on the other face degrees; the resulting count is tbar >= D(1 - 1/r - 1/s) + 2 - (short-orbit corrections), i.e. the meridian has many short cycles on the base sheets, not necessarily fixed points.
