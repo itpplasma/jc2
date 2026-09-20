@@ -3103,3 +3103,15 @@ only profiles are `(C,u)=(0,2r-1)` and `(1,r-1)`; hence N>=8 forces
 unramified missing lines. The remaining task is to exclude or realize these
 profiles on a complete polynomial Keller source, including the unresolved
 rank-zero/e>=3 and infinity strata.
+
+## Y4 full-source arbitrary-depth negative control (20 September 2026)
+
+The full-source arbitrary-depth packet now has an independent Luna pass. Its
+smooth rank-two normalization, retained/missing boundary labels, exact volume
+form, polynomial row induction, norm/degree calculation, and D=1 replay all
+check as stated. The anti-invariant Jacobian term proves that every constructed
+pair is genuinely non-Keller. This is therefore a useful negative control:
+finite-depth Jacobian-one jets, even with the complete normalization and
+boundary data, do not realize the characteristic-two Keller profiles or imply
+a global Keller map. Each depth uses a different pair; no unrestricted
+source-level conclusion follows.

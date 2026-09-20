@@ -6210,6 +6210,17 @@ nodes:
   - research/r30-general-polar-rules/frontier-monodromy-global-20260920/03-characteristic-two-boundary-accounting.md
   - research/r30-general-polar-rules/frontier-monodromy-global-20260920/03-characteristic-two-boundary-accounting-luna-review.md
 
+- id: R30_Y4_FULL_SOURCE_ARBITRARY_DEPTH_NEGATIVE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-monodromy-global-20260920/04-full-source-arbitrary-depth-unramified-controls-luna-review.md
+  lane: R30-Y4
+  statement: "A smooth full finite normalization of a polynomial-plane source admits arbitrary finite-depth Jacobian-one jets on retained and missing lines while its global Jacobian is nonconstant."
+  result: "The explicit row induction is polynomial for every prescribed finite depth, the full normalization and degree N=4M are certified, and the anti-invariant Jacobian term gives an exact non-Keller witness."
+  boundary: "Each depth uses a different pair; finite jets, exact volume and boundary labels do not realize the note-03 Keller profiles or imply a global Keller result."
+  files:
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/04-full-source-arbitrary-depth-unramified-controls.md
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/04-full-source-arbitrary-depth-unramified-controls-luna-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
