@@ -4987,3 +4987,24 @@ set with trefoil complement, all nontrivial representations through `mu=9`
 are rejected. The all-degree trefoil-cover filling statement, arbitrary
 nonproper sets and multi-component sets remain open; this is calibration, not
 an unrestricted topological closure.
+
+## Retained peripheral orbit C3 theorem (20 September 2026)
+
+The new packet
+`research/unblock-round-20260920/boundary-torsion/06-retained-peripheral-orbit-theorem.md`
+is **AUTHOR-PROOF / review pending**. For each irreducible target nonproper
+component (h_i), remove finitely many singular/special values and let
+(Gamma_i) be the image of the boundary circle-bundle peripheral group in
+the actual complement group. Retained sheets are (Gamma_i)-invariant and
+the normal meridian acts trivially on them. The number of irreducible source
+components over (h_i) is exactly the number of (Gamma_i)-orbits on the
+retained sheets. Summing gives the exact source component count (c), hence
+the C3 rank (H_1(A^2\setminus\Sigma)=Z^c).
+
+This removes the abstract pushed-off-orbit/component-count gap. It does **not**
+make C3 computable from cycle types or the coarse passport alone. The remaining
+universal topology bridge is the explicit target-to-peripheral
+Zariski--van Kampen/plumbing adapter, including subgroup inclusions, singular
+and infinity gluing, and retained labels. PB supplies the independently
+reviewed source boundary homology once that data and (chi(\Sigma)) are known.
+
