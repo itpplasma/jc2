@@ -3379,3 +3379,14 @@ rather than giving the claimed strict contraction. The localized Jacobian-one
 control remains a falsifier. No trace regularity, infinity balance, or JC2
 closure follows; see the focused author note under
 `research/r30-general-polar-rules/frontier-trace-lattice-20260920/`.
+The independent failure-boundary record is
+`research/r30-general-polar-rules/frontier-trace-lattice-20260920/review-20260920-luna-filtered-codifferent.md`.
+
+## R30 resonant compiler control (20 September 2026)
+
+An independent Luna Max review passes the field-level resonant module compiler,
+nonunit-`lambda` normal forms, invariant gauge, finite recursion, mixed
+cancellation and canonical-source moment controls. The exact replay records
+1176 normal-form certificates and 324 image-annihilation controls. The source
+adapter to arbitrary minimal/RNS data, the `lambda=0` stratum and the
+`mu=0` continuation remain open.

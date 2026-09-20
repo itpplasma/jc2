@@ -94,7 +94,9 @@ Live subroutes:
 
 - **A1 native valuation closure:** consume the full Keller identity through the
   common-power/resonant cancellation chain, `W<0`, and both-polar classes.
-  Do not use a highest-layer-only argument.
+  Do not use a highest-layer-only argument. The resonant compiler control now
+  has an independent scoped pass, but its canonical-source/no-pole adapter is
+  not source-uniform.
 - **A2 monic-key route:** the all-tail Kummer/monic-key theorem excludes
   coprime low-index positive-pole cases. What remains is a genuinely
   Keller-specific construction of those hypotheses, or a replacement
@@ -102,11 +104,10 @@ Live subroutes:
 - **A3 trace/retained-ideal route:** combine source multiplication,
   trace/codifferent data, symbolic retained ideals and compactification/global
   information. Smooth-divisor local exactness by itself cannot exclude a pure
-  trace pole. The filtered-codifferent/exponential-charge candidate was
-  audited in `research/r30-general-polar-rules/frontier-trace-lattice-20260920/01-filtered-codifferent-author.md`:
-  finite-DVR codifferent identities survive, but the proposed source-to-
-  normalization contraction fails because Keller derivations preserve `B`, not
-  automatically the finite normalization. Do not reopen that inference without
+  trace pole. The filtered-codifferent/exponential-charge candidate was audited
+  in `research/r30-general-polar-rules/frontier-trace-lattice-20260920/01-filtered-codifferent-author.md`:
+  finite-DVR codifferent identities survive, but the proposed source-to-normalization contraction fails: Keller derivations preserve `B`, not the
+  finite normalization automatically. Do not reopen that inference without
   a genuine source adapter and an infinity balance.
 
 A universal theorem ruling out all missing valuations is much more valuable

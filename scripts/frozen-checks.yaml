@@ -2170,12 +2170,13 @@ R30_RESONANCE_COMPILER_INDEPENDENT_CONTROL:
   command:
   - python3 research/r30-general-polar-rules/105-resonance-compiler-control/check_resonance_compiler_control.py
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-20'
   expect: PASS exact independent controls
   files:
     research/r30-general-polar-rules/105-resonance-compiler-control/check_resonance_compiler_control.py: 6b1b148afa112292ee2f7ea137afb4eb190c4d6c32ba6d7ed9cd8268e266e617
     research/r30-general-polar-rules/105-resonance-compiler-control/resonance-compiler-control-note.md: 1ae2d13e9e9335a63f43b77411305d1511a967baaed3a765e268747f58b918a3
-  provenance: gate-run
+    research/r30-general-polar-rules/105-resonance-compiler-control/review-20260920-luna-resonance-compiler.md: 128b7e8e1a26bca84bbe0c79dfc1c25780e6b8a7d310ff1f6958031bc8313e3b
+  provenance: luna-independent-review
   result: PASS
   seconds: 3.99
 R30_RESONANT_SEPARABLE_GLOBAL_CUTOFF:

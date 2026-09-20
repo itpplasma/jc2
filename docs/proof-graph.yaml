@@ -4359,16 +4359,17 @@ nodes:
   - research/r30-general-polar-rules/121-intrinsic-module-review/121-intrinsic-module-review.md
 
 - id: R30_RESONANCE_COMPILER_INDEPENDENT_CONTROL
-  status: EXACT-COMPUTATION-SCOPED
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/105-resonance-compiler-control/review-20260920-luna-resonance-compiler.md
   lane: R27-A
   depends_on: [R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION, R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM]
   statement: Independently reconstruct the resonant native module compiler, its invariant gauge and recursive first-obstruction interface, including nonunit lambda and the canonical post-resonance moment.
-  result: The separate checker passes module-not-ideal, lambda-normal-form, invariant-gauge, recursion-completeness, k=1, b=1, mixed-cancellation, and literal canonical-source mu-not-equal-to-zero controls without a guessed mate-degree cutoff.
+  result: Luna Max independently passes the module-not-ideal, lambda-normal-form, invariant-gauge, recursion-completeness, k=1, b=1, mixed-cancellation, and literal canonical-source mu-not-equal-to-zero controls without a guessed mate-degree cutoff.
   boundary: Exact field-level and finite source controls only. The lambda=0 boundary, mu=0 continuation, arbitrary RNS/source transport, global mate descent, and unrestricted JC2 remain open.
   files:
   - research/r30-general-polar-rules/105-resonance-compiler-control/resonance-compiler-control-note.md
   - research/r30-general-polar-rules/105-resonance-compiler-control/check_resonance_compiler_control.py
+  - research/r30-general-polar-rules/105-resonance-compiler-control/review-20260920-luna-resonance-compiler.md
   checker: research/r30-general-polar-rules/105-resonance-compiler-control/check_resonance_compiler_control.py
 
 - id: R30_NATIVE_TARGET_ANNIHILATOR_CONTROLS
