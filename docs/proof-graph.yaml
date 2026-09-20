@@ -7573,6 +7573,28 @@ nodes:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology-luna-review.md
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology-second-luna-review.md
 
+- id: R30_E_MAXIMAL_BOUNDED_SOURCE_MODULE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/12-maximal-polynomial-bounded-connection-luna-review.md
+  lane: R30-C0-E
+  depends_on: [R30_C0_BOUNDED_SOURCE_COHOMOLOGY]
+  statement: >-
+    On the reviewed generic source curve, the flat residue subspace admits a
+    maximal finite-free original-source polynomial module with one fixed base
+    multiplier and a bounded corrected transport; its rank and maximality are
+    determined by the residue connection.
+  result: >-
+    The leading-monomial C[P]-basis, fixed denominator clearing, bounded-step
+    correction, semilinear Leibniz rule, induction and maximality argument pass
+    at the stated scope. The operator is a module connection, not a derivation.
+  boundary: >-
+    No theorem enlarges the flat residue subspace, makes the multiplier
+    constant, supplies a scalar whole-curve lift, or forces the missing
+    source-global E/C0/JC2 contradiction.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/12-maximal-polynomial-bounded-connection.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/12-maximal-polynomial-bounded-connection-luna-review.md
+
 - id: R30_D0_CURVED_FAMILY_BRANCH_CLOSURE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/D0/16-luna-review-intermediate-branch-closure.md

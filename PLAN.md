@@ -58,6 +58,12 @@ horizontal, preserve `Fcal`, or provide an unscaled polynomial lift; the
 nonzero quotient `H_bnd/H_zero` remains the source-global gap. The repair is
 the full product-rule identity `D_{c+Delta*b}(f)-D_c(f)=D_q(Delta*b*f)`.
 
+Packet 12 now also has an independent scoped pass: the flat residue subspace
+has a maximal finite-free original-source module with one fixed base multiplier
+and bounded corrected transport. This is a module connection, not a scalar
+derivation; its first open bridge is to force a residue direction outside
+`K_flat` or prove a different source-global incompatibility.
+
 **Next theorem:** derive a constraint on the ACTUAL image `rho(Fcal)` under the bounded tangential correction, or on its nonflat quotient, from the original polynomial Keller equations. The reviewed finite-multiplication escape shows that a nonzero residue image necessarily leaves the bounded space after some `Q`-iterate; the missing step is a source-global weighted-moment cancellation or a proof that such an iterate cannot admit the required bounded decomposition. When separately justified source-surjectivity gives `rho(Fcal)=W`, forcing preservation of the whole balanced space `W` would give affine motion. One surviving flat vector is insufficient.
 
 **Immediate correction:** do not pursue `K_flat!=0 => constant cross-ratios` as a value-algebra theorem. [The author control](docs/strategy-control-kflat-20260920.md) now has an independent Newton-sum replay and `PASS-WITH-SCOPE` review: it has a nonzero flat line and varying cross-ratios on an irreducible polynomially parametrized curve. It uses a special imprimitive projection and does NOT refute packet 02's proposed generic-projection classification. Review that classification's simultaneous monodromy and legal initial-direction hypotheses separately.
