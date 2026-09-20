@@ -7,7 +7,7 @@ metadata:
   ruling: PLAN.md
   rule: presence_on_main_is_not_evidence_promotion
   completion_criterion_met: false
-  primary_frontier: B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN
+  primary_frontier: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
   previous_primary_frontier: AUDIT_20260920_E_NONZERO_RESIDUE_PRODUCER
   counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
@@ -9897,6 +9897,38 @@ nodes:
     deficit. The universal positivity theorem remains open.
   files:
   - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
+  - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
+
+- id: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
+  - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
+  - UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE
+  - UNBLOCK_20260920_COVER_RANK_INTERSECTION_IDENTITY
+  statement: >-
+    For every admissible Jelonek--Chau complete nonproper divisor with its full
+    marked braid/plumbing data, exclude every transitive degree-mu>1 cover with
+    retained labels satisfying C2, C3P, C4 and the plane-boundary condition.
+    Equivalently, prove that every such nontrivial cover has positive
+    intersection-form rank or fails the retained-filled source-end condition.
+  result: >-
+    Reviewed sector exclusions now include the complete irreducible coprime
+    nodal m'=1 class and the all-k two-component torus-link class, in addition
+    to the abelian, quasi-homogeneous, cyclic/common-power, link-group and
+    other recorded scoped sectors.
+  boundary: >-
+    Remaining geometry includes non-nodal singularities above the Nori
+    resolution-cost threshold, multiple components outside torus-link/common-
+    power sectors, m'>1/nonprimitive infinity data, and their combinations.
+    C6 remains conditional until the relative source-end identification is
+    proved. No universal C or JC2 closure follows yet.
+  files:
+  - research/frontier-global-20260920/C/01-nori-nodal-exclusion.md
+  - research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
+  - research/unblock-round-20260920/boundary-torsion/15-luna-review-two-component-torus-link-all-k.md
   - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
 
 - id: C_20260920_NORI_COPRIME_NODAL_EXCLUSION
