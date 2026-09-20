@@ -35,6 +35,13 @@ No author packet, exact script, or Opus report promotes a claim. Fresh Luna
 scope review is required before load-bearing use; cross-model review gates
 publication under the repository workflow.
 
+The formal mirror `../jc2-formal` now has a Current-C intake at
+`main@ca239a2`: a kernel-checked peripheral-saturation lemma, an explicit
+source-labelled marked-cover carrier, and a conditional degree-one assembly.
+Its source-to-cover producer and universal incompatibility remain explicit
+open hypotheses; this mirror is plumbing, not a JC2 proof. Keep research
+evidence and formal interfaces synchronized at reviewed checkpoints.
+
 The finite `K=16` passport enumeration and the single-cusp filling test are
 independently replayed as exact scoped computations. They exclude no
 unrestricted passport: the first is finite only after fixing `K`, and the
