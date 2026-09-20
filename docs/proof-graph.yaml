@@ -7362,8 +7362,10 @@ nodes:
   result: >-
     The dual-form splitting, coprime-denominator argument, Jacobian identity,
     rational logarithmic-derivative step and explicit Delta=1 control pass at
-    scope. Cotangent-index and Noetherian differential-module termination do
-    not yield a constant spectral annihilator.
+    scope. The auxiliary Rees Smith calculation is conditional on its stated
+    unit-entry/nonnegative-lattice hypotheses. Cotangent-index and Noetherian
+    differential-module termination do not yield a constant spectral
+    annihilator.
   boundary: >-
     The result does not show that literal RNS rectangles force a finite Euler
     orbit, O=0, ORIGINAL_DEGREE_ONE, a counterexample, or JC2.

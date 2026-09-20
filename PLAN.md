@@ -116,6 +116,8 @@ native coefficient system that survives the known rational, formal and
 non-Keller controls; then show how it reaches the consumer. A new equivalent
 wording of S in C[P,Q], finite orbit, or one-point fibres is not a checkpoint.
 Do not promote the restricted angular family to all RNS sources.
+The auxiliary Rees Smith index in B0/28 is conditional on a verified unit
+entry and nonnegative Rees-lattice hypotheses; it is not a descent theorem.
 
 ### MONO — literature dictionary before a bounded monodromy pilot
 
