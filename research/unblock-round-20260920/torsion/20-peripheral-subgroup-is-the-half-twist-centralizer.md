@@ -2,6 +2,17 @@
 
 Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR-PROOF with one literature import (Fenn-Rolfsen-Zhu, 10.1142/s0218216598000462 , statement to be read at theorem level) and one structural input verified for the quartic by C/21 and stated for general n from the path-tree structure of note 14. Not Luna-reviewed. Consumer: the C64/C61 bridge named in PLAN ("peripheral normal group image = full half-twist centralizer"), C/54.
 
+**Scope qualification.** Part (iii) is still an unproved geometric input.
+A vanishing tree is not necessarily an Artin path (C/68), and independently
+conjugating generators by centralizer elements need not preserve the
+subgroup they generate. For example, in `B_5`, set `u=sigma_3`,
+`v=sigma_4`, and `h=(uv)^(-1)`. The braid relation gives `h v h^(-1)=u`.
+Both `h` and `u,v` centralize `sigma_1`, yet the independently conjugated
+pair `(u,h v h^(-1))=(u,u)` generates a cyclic subgroup instead of
+`<u,v> ~= B_3`. This is a control of the inference, not a counterexample
+to the proposed geometric theorem. The actual simultaneous path transport
+or a different peripheral-surjectivity proof is required in all degrees.
+
 ## 1. Statement
 
 Let h be a dual-of-graph curve of degree n (type (n-1, n), simple flexes and bitangents), G = pi_1(A^2 minus h) = B_n with the fibre meridian sigma_1 (note 14), and Gamma the peripheral subgroup: the image of pi_1 of the normal circle bundle over h^o = h minus its special points (the reviewed C3P definition), based at a fibre over the base point. Then
