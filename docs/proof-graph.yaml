@@ -4896,6 +4896,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/20-luna-c1-factor-saturation.md
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/20-luna-c1-factor-saturation-review.md
 
+- id: R30_Y2_TARGET_PULLBACK_DARBOUX_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/21-luna-darboux-cofactor-audit-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_C1_FACTOR_SATURATION_AUDIT, R30_Y2_SIGNED_FACTOR_BALANCE]
+  statement: "Audit whether target-pullback Hamiltonian cofactors or the pulled-back gradient ideal exclude the signed HK factor records."
+  result: "For f=h(P,Q), delta_h=J(-,f) makes every squarefree factor Darboux with cofactors summing to zero, and J(P,Q)=1 gives (f_x,f_y)=(h_U(P,Q),h_V(P,Q)). The exact f_n signed controls satisfy the leading cofactor sum identically, so no new boundary restriction follows."
+  boundary: "The cofactor/gradient identities are necessary but not sufficient for target-pullback realization; singularities, infinity and factorwise regularity remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/21-luna-darboux-cofactor-audit.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/21-luna-darboux-cofactor-audit-review.md
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
