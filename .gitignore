@@ -239,6 +239,13 @@ sympy-plots-for-*.tex/
 *.pytxcode
 pythontex-files-*/
 
+## Repository-generated renderings and mutable checker transcripts
+/docs/proof-map/proof-map.tex
+/research/unblock-round-20260920/torsion/sage/test2_k56c4s1.log
+/research/unblock-round-20260920/torsion/sage/test2_k56c4s2.log
+/research/unblock-round-20260920/torsion/sage/test2_k67c5s1.log
+/research/unblock-round-20260920/torsion/sage/test_cusp34b.log
+
 # tcolorbox
 *.listing
 
