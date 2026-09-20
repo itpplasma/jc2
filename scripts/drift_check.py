@@ -28,8 +28,10 @@ CANONICAL = [
     "docs/literature.md",
     "docs/proof-graph.yaml",
 ]
-PLAN_MAX_LINES = 230
-PLAN_MAX_BYTES = 21000
+# Keep the dashboard compact without forcing repeated lossy rewrites whenever
+# a new reviewed route is integrated.  History still belongs in the ledger.
+PLAN_MAX_LINES = 320
+PLAN_MAX_BYTES = 28000
 NOTE_PATH_RE = re.compile(r"`((?:r\d\d-[a-z0-9-]+)/\d\d-[a-z0-9-]+\.md)`")
 # A node above OPEN must name the record of a review by someone other than its
 # author. These statuses need a tracked path; "pending" is not enough for them.
