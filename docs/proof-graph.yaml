@@ -9182,8 +9182,8 @@ nodes:
   - research/unblock-round-20260920/packets/P-INV-C-algebra-1.md
   - research/unblock-round-20260920/02-luna-review-affine-boundary-discrepancy.md
 - id: UNBLOCK_20260920_PERIOD_OBSTRUCTION_XDY
-  status: AUTHOR-PROOF
-  review: pending
+  status: SCOPE-REPAIR
+  review: research/unblock-round-20260920/04-luna-review-period-obstruction-xdy.md
   lane: UNBLOCK-ROUND
   statement: >-
     For a Keller pair and every irreducible component C of every fibre of P or of Q, the class
@@ -9197,6 +9197,7 @@ nodes:
     in the round report as the one candidate mechanism of the round.
   files:
   - research/unblock-round-20260920/packets/P-INV-B-fibres-5.md
+  - research/unblock-round-20260920/04-luna-review-period-obstruction-xdy.md
 - id: UNBLOCK_20260920_INTEGRAL_TORSION_FILTER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/02-luna-review-integral-torsion-filter.md
