@@ -2787,6 +2787,21 @@ R30_Y2_HK_LAMBDA3_REPAIR:
   provenance: gate-run
   result: PASS
 
+R30_Y2_HK_SIX_GENERATOR_ELIMINATION:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_elimination.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_SIX_GENERATOR_KERNEL
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/16-luna-six-generator-elimination.md: 8629a41c4aed8ddc12ee802b55f1c2d652eac3a8b681bccffc992994b0f141f0
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_elimination.py: 38fef684616be8df863404adf21df56f84f0e8e9c29af5f1f09451fbc37e3945
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/16-luna-six-generator-elimination-receipt.json: 08dbf366b7bd56200c061c86b9903b39a3357af76de5800b029e75de5bad7f17
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/16-luna-six-generator-elimination-review.md: 8307c1b85b52651ba99d9b43eb5b253547c5aaa84be00aafef2b838fae5f1a45
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT:
   cap_seconds: 300
   command:

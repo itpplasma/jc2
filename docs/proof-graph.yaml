@@ -4827,6 +4827,21 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/15-luna-lambda3-review.md
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_lambda3_repair.py
 
+- id: R30_Y2_HK_SIX_GENERATOR_ELIMINATION
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/16-luna-six-generator-elimination-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_CONORMAL_RECURRENCE_REPLAY, R30_Y2_HK_SURFACE_REPAIR]
+  statement: "Compute and independently audit the complete characteristic-zero kernel presentation of the explicit six-generator HK source algebra and its boundary components."
+  result: "Singular elimination gives 46 generators and the eight displayed relations generate the same ideal in both directions. Modulo (H,K), the boundary is C[V,W]/(W^2,VW); the completed HK quotient is C[[t,s]]/(t*s^3); the K=0 and H=0 residual curves and their intersection/disjointness are as stated."
+  boundary: "Exact source-algebra presentation only. The completed collision calculation applies to S/(HK), not the regular local ring of S or E. A global C[V] coefficient adapter, conductor/infinity restriction lattice, boundary-constancy theorem, and source transfer remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/16-luna-six-generator-elimination.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_elimination.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/16-luna-six-generator-elimination-receipt.json
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/16-luna-six-generator-elimination-review.md
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_elimination.py
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
