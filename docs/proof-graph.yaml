@@ -6847,9 +6847,9 @@ critical_paths:
     The coordinator's approximately 25 percent programme-level success estimate
     is planning metadata only and is not a node status or proof claim.
   primary_positive:
-  - U1_QUADRATIC_KELLER
-  - U2_CUBIC_KELLER
-  - ARBITRARY_DEGREE_LAST_ROW
+  - R30_POSITIVE_BRANCH_TRACE_KELLER_GAP
+  - R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
+  - R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA
   - ORIGINAL_DEGREE_ONE
   - DEGREE_ONE_FOUR_IDENTITIES
   - INVERSE_THEOREM
