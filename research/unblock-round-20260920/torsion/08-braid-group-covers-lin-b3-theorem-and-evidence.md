@@ -71,3 +71,21 @@ The character one would like is "the number of steps of the lifted loop at which
 | dual of a generic degree-6 graph | nonabelian, Z, 8 classes of index <= 6 (as B_6) | as expected |
 
 Reproduce: `gap -q -b -c 'name := "B3"; mumax := 14;' lemmaC_test.g`, `gap -q -b -c 'name := "B4"; mumax := 10;' moving_cocycle.g`, `gap -q -b -c 'mumax := 12;' b4_to_b3.g`, `sage union_curves.sage two_dual34`.
+
+## 7. Correction (21 September 2026, later): Conjecture H is false as stated; Burau covers with full strand image
+
+`burau_covers.g` builds the reduced Burau representation of B_k over GF(p) at t = Z(p)^e and the permutation action on nonzero vectors; every orbit containing both a sigma_1-fixed and a moved vector gives a transitive cover with pi(H) = S_k (`burau_covers.log`). Results for b_1(X_H) = rank (H/N_half)^ab:
+
+| group, p, t | mu | cycle type of sigma_1 | H^ab | (H/N_half)^ab |
+|---|---|---|---|---|
+| B_4, 3 | 9, 9, 8 | 3 fixed, 2-cycles | Z^2, Z^2, Z^2+Z/3 | Z, Z, Z+Z/3 |
+| B_5, 3 | 80 | 26 fixed, 18 3-cycles | Z^3 | Z |
+| B_5, 5, t = 2 or 3 | 624 | 124 fixed, 125 4-cycles | Z | trivial |
+| B_5, 5, t = 4 | 624 | 124 fixed, 100 5-cycles | Z+Z/5 | Z/5 |
+| B_5, 7, t = 3, 5 | 2400 | 342 fixed, 343 6-cycles | Z | trivial |
+| B_5, 7, t = 6 | 2400 | 342 fixed, 294 7-cycles | Z+Z/7 | Z/7 |
+| B_5, 7, t = 3, 5 | 240 | 72 fixed, 56 3-cycles | Z^3 | Z^2 |
+| B_5, 7, t = 3, 5 | 2160 | 270 fixed, 630 3-cycles | Z^5 | Z^3 |
+| B_6, 3 | 81, 81, 80 | 27 or 26 fixed, 18 3-cycles | Z^2, Z^2, Z^2+(Z/3)^2 | Z, Z, (Z/3)^2 |
+
+So b_1(X_H) = 0 does occur with pi(H) = S_k (B_5 mod 5 and mod 7, B_6 mod 3): the abelianization form of the half-twist statement fails for k = 5, 6, and section 4's Conjecture H must be weakened to "H/N_half is nontrivial", which is the actual C4. For the degree-624 and 2400 covers even that is undecided at the abelian level: H^ab = Z is torsion-free with b_1 = 1 <= #Fix (crude C3 passes) and (H/N_half)^ab = 0. `burau_c4.g` runs a bounded coset enumeration of H/N_half for them; its outcome decides whether these are the first covers of a braid group passing C2, crude C3 and C4, in which case they become the first honest topological candidates and must be sent through C3P, PB and the source adapters. Until that enumeration finishes, nothing here is a survivor claim.

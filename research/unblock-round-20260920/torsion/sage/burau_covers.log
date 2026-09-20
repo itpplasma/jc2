@@ -1,0 +1,14 @@
+B5 p=5 t=Z(5) mu=624 cyc(s1)=[ ,, 125 ] #fix=124 |pi(H)|=120 pi(H)=S_k:true H^ab=[ 0 ] (H/N_half)^ab=[  ] b1(X_H)=0
+B5 p=5 t=Z(5)^2 mu=624 cyc(s1)=[ ,,, 100 ] #fix=124 |pi(H)|=120 pi(H)=S_k:true H^ab=[ 0, 5 ] (H/N_half)^ab=[ 5 ] b1(X_H)=0
+B5 p=5 t=Z(5)^3 mu=624 cyc(s1)=[ ,, 125 ] #fix=124 |pi(H)|=120 pi(H)=S_k:true H^ab=[ 0 ] (H/N_half)^ab=[  ] b1(X_H)=0
+B6 p=3 t=Z(3) mu=81 cyc(s1)=[ , 18 ] #fix=27 |pi(H)|=720 pi(H)=S_k:true H^ab=[ 0, 0 ] (H/N_half)^ab=[ 0 ] b1(X_H)=1
+B6 p=3 t=Z(3) mu=81 cyc(s1)=[ , 18 ] #fix=27 |pi(H)|=720 pi(H)=S_k:true H^ab=[ 0, 0 ] (H/N_half)^ab=[ 0 ] b1(X_H)=1
+B6 p=3 t=Z(3) mu=80 cyc(s1)=[ , 18 ] #fix=26 |pi(H)|=720 pi(H)=S_k:true H^ab=[ 0, 0, 3, 3 ] (H/N_half)^ab=[ 3, 3 ] b1(X_H)=0
+B5 p=7 t=Z(7) mu=240 cyc(s1)=[ , 56 ] #fix=72 |pi(H)|=120 pi(H)=S_k:true H^ab=[ 0, 0, 0 ] (H/N_half)^ab=[ 0, 0 ] b1(X_H)=2
+B5 p=7 t=Z(7) mu=2160 cyc(s1)=[ , 630 ] #fix=270 |pi(H)|=120 pi(H)=S_k:true H^ab=[ 0, 0, 0, 0, 0 ] (H/N_half)^ab=[ 0, 0, 0 ] b1(X_H)=3
+B5 p=7 t=Z(7)^2 mu=2400 cyc(s1)=[ ,,,, 343 ] #fix=342 |pi(H)|=120 pi(H)=S_k:true H^ab=[ 0 ] (H/N_half)^ab=[  ] b1(X_H)=0
+B5 p=7 t=Z(7)^3 mu=2400 cyc(s1)=[ ,,,,, 294 ] #fix=342 |pi(H)|=120 pi(H)=S_k:true H^ab=[ 0, 7 ] (H/N_half)^ab=[ 7 ] b1(X_H)=0
+B5 p=7 t=Z(7)^4 mu=2400 cyc(s1)=[ ,,,, 343 ] #fix=342 |pi(H)|=120 pi(H)=S_k:true H^ab=[ 0 ] (H/N_half)^ab=[  ] b1(X_H)=0
+B5 p=7 t=Z(7)^5 mu=240 cyc(s1)=[ , 56 ] #fix=72 |pi(H)|=120 pi(H)=S_k:true H^ab=[ 0, 0, 0 ] (H/N_half)^ab=[ 0, 0 ] b1(X_H)=2
+B5 p=7 t=Z(7)^5 mu=2160 cyc(s1)=[ , 630 ] #fix=270 |pi(H)|=120 pi(H)=S_k:true H^ab=[ 0, 0, 0, 0, 0 ] (H/N_half)^ab=[ 0, 0, 0 ] b1(X_H)=3
+done
