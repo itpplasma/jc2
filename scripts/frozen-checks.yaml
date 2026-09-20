@@ -3405,3 +3405,17 @@ R30_E_DISTINGUISHED_SINGULAR_ENDPOINT:
     research/frontier-parallel-20260920/E-GENERIC/check_actual_toric_endpoint.py: 2773fb1dfea53675dd034970c60f25a6c9d69d6ac0b8135aa12a43784f411c14
   provenance: gate-run
   result: PASS
+
+R30_A0_FRAME_CONTRACTION_INDEX:
+  cap_seconds: 180
+  command:
+  - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/A0/check_frame_contraction_index.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: independent A0 frame-contraction index controls'
+  files:
+    research/frontier-parallel-20260920/A0/20-astra-frame-contraction-index.md: 5a5de69cb9896ffe182721a029bde07708ace9d5257735cc3865dad2a9ab6848
+    research/frontier-parallel-20260920/A0/21-luna-review-frame-contraction-index.md: 870f0918a08b147ba4ddd6a14ee8417a892e9dd2b058089a4e71d8396eb3ab26
+    research/frontier-parallel-20260920/A0/check_frame_contraction_index.py: cb7b2710a14268de010b4bbef0c1b8a49f4fdab60302cf00c3dab1ef28240938
+  provenance: gate-run
+  result: PASS

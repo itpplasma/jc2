@@ -7411,6 +7411,28 @@ nodes:
   - research/frontier-parallel-20260920/A0/21-branch-primitive-and-dual-jet-integration.md
   - research/frontier-parallel-20260920/A0/22-luna-review-mixed-dual-jet.md
   - research/frontier-parallel-20260920/A0/22-mixed-dual-jet-receipt.json
+
+- id: R30_A0_FRAME_CONTRACTION_INDEX
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/21-luna-review-frame-contraction-index.md
+  lane: R30-A0
+  statement: >-
+    Contracting polynomial sections of a degree-mu trace-dual frame at a
+    source parameter gives a rank-one specialization; restoring duality has
+    determinant order at least mu-1 and logarithmic parameter residue equal
+    to that order.
+  result: >-
+    The rank-one determinant bound, trace-log identity, constant frame-change
+    invariance and local equality model pass with exact controls.
+  boundary: >-
+    This is a negative control for contract-then-restore-duality. The
+    parameter residue is not identified with the target A0 class, and no
+    source-global restricted primitive or JC2 contradiction follows.
+  files:
+  - research/frontier-parallel-20260920/A0/20-astra-frame-contraction-index.md
+  - research/frontier-parallel-20260920/A0/21-luna-review-frame-contraction-index.md
+  - research/frontier-parallel-20260920/A0/check_frame_contraction_index.py
+  checker: research/frontier-parallel-20260920/A0/check_frame_contraction_index.py
 - id: R30_B0_FORCED_NEGATIVE_FACE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/B0/20-luna-review-negative-face-rational-time.md

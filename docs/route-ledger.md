@@ -4470,12 +4470,16 @@ plus `Delta=1` implying `O=0`; no B0 or JC2 closure follows.
 
 ## A0 frame-contraction index control (20 September 2026)
 
-`A0/20-astra-frame-contraction-index.md` is an `AUTHOR-DERIVATION`. Contracting
-polynomial trace-frame sections by a source parameter makes the specialization
-matrix rank one, so its determinant has order at least `mu-1`; restoring trace
-duality contributes the reciprocal residue `d log det M`. This defeats the
-proposed source-contractibility-to-zero-curvature adapter but does not identify
-the parameter residue with the target A0 class. Fresh Luna review is required.
+`A0/20-astra-frame-contraction-index.md` now has an independent
+`PASS-WITH-SCOPE` in `A0/21-luna-review-frame-contraction-index.md` with exact
+controls. Contracting polynomial trace-frame sections by a source parameter
+makes the specialization matrix rank one, so its determinant has order at
+least `mu-1`; restoring trace duality contributes the reciprocal residue
+`d log det M`. This defeats the proposed source-contractibility-to-zero-
+curvature adapter but does not identify the parameter residue with the target
+A0 class. Non-Keller finite-extension controls show that the index is not
+itself a Keller contradiction; the source-global restricted-primitive bridge
+remains open.
 
 ## A0 mixed-dual jet pairing (20 September 2026)
 
