@@ -2772,6 +2772,21 @@ R30_Y2_HK_SURFACE_REPAIR:
   provenance: gate-run
   result: PASS
 
+R30_Y2_HK_LAMBDA3_REPAIR:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_lambda3_repair.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_HK_LAMBDA3_REPAIR
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/15-luna-lambda3-repair.md: 624702ed3ef5c0c8e9652928d52acc154e203733d4b36a67b63b6da3eed71c7c
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_lambda3_repair.py: 6d6d37306bc585e0e5daa57e05d17cec3d125654e6b6fd6104d68f90c75d2853
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/15-luna-lambda3-repair-receipt.json: 55b66391dcf2f268fb2dff135273733250e660174b8fcbc626212db1a60cb44e
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/15-luna-lambda3-review.md: 57b74e2dcfd580919bab3e50eae37dd4cc08751aef53f6adcb770df69b3cd57a
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT:
   cap_seconds: 300
   command:

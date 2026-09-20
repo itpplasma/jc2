@@ -2593,6 +2593,21 @@ it remains only a formal local repair. Constructing the completed conductor or
 infinity quotient, proving retained-ideal/boundary constancy, and transferring
 the result to an actual polynomial Keller source remain open.
 
+## Y2 HK Lambda_3 repair (Luna review)
+
+The next formal coefficient does not recover the invalidated obstruction. In
+the `s^4` lift,
+`Lambda_3(theta)=a_3-(1/3)*partial_t(b_2)` and
+`Lambda_3(P dQ)=-(1/3)*[s^2](dP wedge dQ)`, so the `s^2` Keller row forces
+the value to vanish. Direct surface replay gives `Lambda_3(alpha)=0`, the
+corrected Keller control zero, and the non-Keller control `10*t^2`.
+
+At the collision, `C[[t,s]]/(t*s^3)` kills
+`10*t^2*[s^3 dt]`; moreover the coefficient rule is not intrinsic on the
+collision quotient. The exact checker and fresh Luna Max review are **PASS
+WITH SCOPE**. This closes the local Lambda_3 attempt as a no-go, not the
+global conductor/retained-ideal or source-transfer problem.
+
 The Y4 packet reconstructs the degree-three branch cycles of the literal Y1
 projection (f(y)=y(1-y)/(y^3-2)) from its four simple branch values and
 fixed projective sheets (0,1,infty). The tuple
