@@ -5329,7 +5329,7 @@ nodes:
   lane: R27-C
   depends_on: [R30_Y1_COMMON_SOURCE_RECORD_INTERFACE, R30_GLOBAL_RETAINED_MERIDIAN_FILLING]
   statement: "Populate the Y1 common-record fields from one literal quasi-finite nonproper polynomial-plane source with an actual retained/missing normalization split."
-  result: "For F=(x,y+x*y^2), the smooth normalization N=C[U,V,W]/(W^2+W-UV) has retained R=(U,W), missing E=(U,W+1), branch B=1+4UV, and complement cover T=t(t+2) of degree two. The exact source subgroup is H=<a,b^2> in Gamma=Z^2; filling both retained meridians gives H_fill=1, and the trace/different/cohomology blocks replay."
+  result: "For F=(x,y+x*y^2), the smooth normalization N=C[U,V,W]/(W^2+W-UV) has retained R=(U,W), missing E=(U,W+1), branch B=1+4UV, and complement cover T=t(t+2) of degree two. The exact source subgroup is H=<a,b^2> in Gamma=Z^2; filling both retained meridians gives H_fill=1. The trace block also gives Tr(x)=2U and Tr(y)=-1/U, with the pole on the missing line."
   boundary: "Actual source control only and deliberately non-Keller (J=1+2xy). It shows that the common record can be source-faithful and that a missing divisor alone need not leave a filling quotient. It does not supply a Keller source adapter, a surviving global obstruction, or JC2."
   files:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/168-y1-actual-nonproper-record.md

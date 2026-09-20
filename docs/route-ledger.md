@@ -2191,6 +2191,14 @@ Gamma=<a,b | [a,b]=1>,  H=<a,b^2>,  H_fill=1.
 ```
 
 The trace/different identities and the complement `H^2` class replay as well.
+The coordinate traces are explicit:
+
+```text
+Tr(x)=2*U,   Tr(y)=-1/U.
+```
+
+The simple pole of `Tr(y)` lies exactly on the missing-value line `U=0`, so
+this actual source is also a literal M1 trace/missing-branch control.
 Luna review 168 passes the exact checker and its provenance mutations. This
 is a source-faithful actual-plane record, but it is a negative control: the
 missing divisor alone leaves no surviving filling quotient. The first open
