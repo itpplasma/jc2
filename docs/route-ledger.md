@@ -4697,6 +4697,15 @@ is a necessary numerical ceiling, not a degree-shape exclusion or a JC2
 contradiction; the packet's `(36,2,3,M'=1)` instance was already present in
 the repository, and primary-literature novelty remains unverified.
 
+The general monodromy packet was then split at its first unsupported bridge.
+Luna Max independently confirmed the elementary conditions C1 (transitive
+cover), C2 (a retained fixed sheet for each target meridian), C4 (normal
+generation by retained meridian lifts), and C5 (torsion-free affine-plane
+abelianization). The pushed-off-orbit C3 formula and the compact-boundary
+integral rank/torsion formula remain OPEN in
+`UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE`; a finite permutation
+survivor is still not a polynomial Keller candidate.
+
 `research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md`
 has an independent Luna `PASS-WITH-SCOPE` in
 `29-cusp-component-normalization-and-nonproper-ramification-luna-review.md`.

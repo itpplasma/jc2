@@ -29,7 +29,9 @@ detectors:
   identities, line-component rigidity, abelian-complement theorem, monodromy
   generation bound, and the mu-degree inequality now have Luna
   `INDEPENDENT-PASS-WITH-SCOPE` records. The nonabelian C1--C5 packet and the
-  integral torsion filter remain AUTHOR-PROOF pending review.
+  integral torsion filter remain AUTHOR-PROOF pending review. The elementary
+  monodromy conditions C1/C2/C4/C5 are now separately reviewed; the C3
+  pushed-off-orbit adapter and compact-boundary homology formula remain open.
 - E/C0 interpolation is no longer a promising closer: the reviewed localized
   control and the single-multiplier calculation show that broad all-fibre,
   finite-free, Euler-ledger, and higher-order differential-access hypotheses
@@ -50,11 +52,13 @@ Priority reviews:
 2. **Line-component rigidity:** independently reviewed with scope. An A1 fibre
    component has degree-one Q-restriction and carries no finite-valued escape,
    subject to the named Abhyankar--Moh--Suzuki and Chau inputs.
-3. **Topology:** the abelian-complement theorem and the monodromy-generation
-   bound are independently reviewed with scope. Review the exact C1--C5
-   inputs that the first nonabelian theorem will consume:
-   `UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS`. Opus confirmations are
-   supporting evidence, not the final gate.
+3. **Topology:** the abelian-complement theorem and monodromy-generation
+   bound are independently reviewed with scope. C1/C2/C4/C5 are now a
+   separate scoped record. The next open bridge is
+   `UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE`, which must supply
+   C3 and the integral compact-boundary calculation before a nonabelian
+   contradiction can consume them. Opus confirmations are supporting
+   evidence, not the final gate.
 4. **Degree arithmetic:** `UNBLOCK_20260920_MU_DEGREE_INEQUALITY` now passes
    with scope. It is a necessary numerical ceiling only; it does not exclude
    a degree shape and does not use ESC/FIB.
@@ -187,13 +191,16 @@ newest steps.
 The abelian-complement case is independently reviewed and closed: any
 hypothetical counterexample must have a **nonabelian** complement group.
 
-After the remaining priority reviews pass, retain:
+The reviewed basic conditions are:
 
     C1 transitive cover monodromy;
     C2 retained fixed sheets for meridians;
-    C3 Betti/component identity;
     C4 normal generation by retained meridian lifts;
     C5 torsion-free abelianization;
+
+The C3 Betti/component identity and compact-boundary rank/torsion bridge are
+still open; do not consume them as if they followed from affine-plane
+Alexander duality alone.
 
 plus the proposed generation inequality
 
