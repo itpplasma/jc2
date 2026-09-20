@@ -4724,6 +4724,13 @@ independent Alexander-resultant oracle passes on the listed finite examples.
 The cycle-rank inequality observed in the scan remains a conjecture and is
 not promoted; no universal nonabelian obstruction follows.
 
+The companion boundary theorem `UNBLOCK_20260920_PLANE_BOUNDARY_HOMOLOGY` is
+also independently reviewed with scope. For the genuine compact source core,
+Alexander/Poincare--Lefschetz duality and the embedding in `C^2` give the
+integral boundary rank and zero intersection map, including singular and
+reducible missing curves. This does not compute the source boundary from
+target plumbing; once maximal C3 rank is known, torsion is redundant.
+
 `research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md`
 has an independent Luna `PASS-WITH-SCOPE` in
 `29-cusp-component-normalization-and-nonproper-ramification-luna-review.md`.

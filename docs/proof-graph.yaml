@@ -9111,6 +9111,28 @@ nodes:
   files:
   - research/unblock-round-20260920/packets/P-INV-D-construction-3.md
   - research/unblock-round-20260920/02-luna-review-integral-torsion-filter.md
+- id: UNBLOCK_20260920_PLANE_BOUNDARY_HOMOLOGY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/02-luna-review-plane-boundary-theorem.md
+  lane: UNBLOCK-ROUND
+  depends_on: [UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS]
+  statement: >-
+    For a reduced pure affine curve Sigma in C^2 and an actual compact
+    regular-neighborhood exterior N of its complement, Alexander duality and
+    integral Poincare--Lefschetz duality give H_1(N)=Z^c, H_2(N)=Z^(c-chi_c),
+    zero integral intersection map, and H_1(partial N)=Z^(2c-chi_c). The
+    same applies to the genuine compact source core of a Keller covering.
+  result: >-
+    Singular and reducible curves are covered; the source embedding is required
+    for the vanishing intersection map. Maximal boundary rank already implies
+    torsion-free boundary homology.
+  boundary: >-
+    Target plumbing/passport data do not determine the source peripheral cover
+    or gluing. The theorem supplies necessary source homology only and does not
+    exclude any general nonabelian passport or close JC2.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/01-plane-boundary-theorem.md
+  - research/unblock-round-20260920/boundary-torsion/02-luna-review-plane-boundary-theorem.md
 - id: UNBLOCK_20260920_B0_EQUILIBRIUM_ROUTE_CLOSED
   status: AUTHOR-PROOF
   review: pending
