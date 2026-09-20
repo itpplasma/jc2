@@ -318,6 +318,12 @@ Preferred mechanisms, in order:
    not `S3`;
 4. sharpen the Nori/resolution-cost argument to multi-component, `m'>1`, or
    non-nodal singularities using the marked Newton/splice tree.
+5. the first nonabelian irreducible sector is the dual-of-graph family of type
+   `(r,r+1)` with `r-1` cusps, complement group `B_(r+1)` (exact for `r=3`,
+   `research/unblock-round-20260920/torsion/07-dual-of-graph-family-braid-group-and-keller-covers.md`):
+   there the task is representation theory of one braid group per `k=r+1`;
+   Artin/Lin cover `mu<=2k` up to three explicit degree-`2k` cases, and
+   `mu>=2k+1` is the open problem.
 
 Do not spend effort enumerating already-excluded nodal families or rebuilding
 the marked braid adapter.

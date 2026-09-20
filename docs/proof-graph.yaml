@@ -9042,6 +9042,48 @@ nodes:
   - research/unblock-round-20260920/torsion/sage/test_c1_c4_v2.g
   - research/unblock-round-20260920/torsion/07-luna-review-cuspidal-multicomponent-computation.md
 
+- id: UNBLOCK_20260921_DUAL_OF_GRAPH_FAMILY_BRAID_GROUP
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_CUSPIDAL_MULTICOMPONENT_COMPLEMENT_COMPUTATION
+  - UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS
+  - UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM
+  statement: >-
+    (1) Exact: the certified complement presentation of the (3,4) two-cusp
+    one-node polynomial curve is the braid group B_4 with the meridian a
+    standard generator. (2) Author derivation: an irreducible polynomial curve
+    of type (r,r+1) with r-1 ordinary cusps is the affine dual of a polynomial
+    graph y=P_1(x), deg P_1=r+1, and its complement is the (a_1,a_0)-plane
+    section of the discriminant of monic degree r+1 polynomials; Conjecture G
+    says this group is B_(r+1) for all r (fingerprints match B_5 and B_6 for
+    the (4,5) three-cusp and (5,6) four-cusp samples). (3) Lemma A: a
+    transitive monodromy with cyclic image has no retained fixed sheet.
+    Lemma B: every representation through S_k with an intransitive point
+    stabilizer, in particular the standard one, fails C4, because the strand
+    linking number between stabilizer orbits is a homomorphism H->Z killing
+    all meridian lifts. (4) Import at abstract level (Artin 1947, Lin 2004):
+    for k>=7 every noncyclic transitive B_k->S_mu with mu<=2k is the standard
+    one or one of three imprimitive ones of degree 2k.
+  result: >-
+    Conditional on Conjecture G and the imports, a Keller counterexample whose
+    nonproper set is a dual-of-graph curve of type (r,r+1), k=r+1>=7, has
+    covering degree 2k (three explicit representations to test) or at least
+    2k+1. The family is reduced to a representation problem of one explicit
+    group per k. Computation: B_4 to degree 8, B_5..B_7 to degree 7 have no
+    survivor of C1-C4.
+  boundary: >-
+    Conjecture G is proved only for r=3; the Dolgachev-Libgober and Zariski
+    statements were not read at theorem level; Lin's theorem was read at
+    abstract level only. Degrees mu>=2k+1 are open. Nothing about m'>1
+    relatives or reducible unions. Not Luna-reviewed.
+  files:
+  - research/unblock-round-20260920/torsion/07-dual-of-graph-family-braid-group-and-keller-covers.md
+  - research/unblock-round-20260920/torsion/sage/braid_fingerprint.g
+  - research/unblock-round-20260920/torsion/sage/braid_fingerprint.log
+  - research/unblock-round-20260920/torsion/sage/test2_B4.log
+
 - id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-astra-finite-order-source-realization-luna-review.md
