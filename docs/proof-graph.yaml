@@ -8933,21 +8933,31 @@ nodes:
   - research/unblock-round-20260920/verifier-reports/V-INV-A-topology-2-replication.md
   - research/unblock-round-20260920/02-luna-review-monodromy-generation.md
 - id: UNBLOCK_20260920_MU_DEGREE_INEQUALITY
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-mu-degree-inequality.md
   lane: UNBLOCK-ROUND
   statement: >-
     With deg P = K r, deg Q = K s, gcd(r,s) = 1 and M' = sum_i m'_i the total Chau multiplicity of the
     nonproper set: mu <= K r s (K - M'), hence M' <= K - 1 and mu <= (1 - 1/K) deg P deg Q. Derived from
-    Jelonek's degree bound, Chau's parametrization degrees and the escape identity.
+    Jelonek's degree bound, proper Chau parametrization degrees, and elementary degree arithmetic.
   boundary: >-
-    Two Opus adversarial verdicts CONFIRMED-WITH-SCOPE; not Luna reviews. The degree ledger
-    research/r18-literature-constraints/01-degree-constraints.md did not contain a bound involving mu.
-    Small cases checked exactly; no case excluded.
+    The promotion is restricted to Lemma 1 and its corollaries. Jelonek's and Chau's
+    theorem-level applicability remain QUOTED-CHECKED imported inputs; the proper-parametrization
+    reduction needs gcd(r,s)=1 and the normalized component A^1. The escape identity, genus formulas,
+    Proposition 3, and Lemma 4 are not promoted. The inequality is necessary arithmetic only and
+    excludes no degree shape. The special (36,2,3,M'=1) instance already occurs in the repository;
+    primary-literature novelty remains unverified.
+  result: >-
+    Independent Luna reconstruction confirms mu <= K r s (K-M'), M' <= K-1,
+    deg S_F <= deg Q-s, and mu <= (1-1/K)deg P deg Q. The packet's missing
+    divisibility line is repaired using nu | gcd(m_i r,m_i s)=m_i. No ESC/FIB
+    input is used, so this node is a scoped numerical ceiling rather than a
+    source contradiction or JC2 closure.
   files:
   - research/unblock-round-20260920/packets/P-S07-degree-arithmetic.md
   - research/unblock-round-20260920/verifier-reports/V-S07-degree-arithmetic-mathematics.md
   - research/unblock-round-20260920/verifier-reports/V-S07-degree-arithmetic-replication.md
+  - research/unblock-round-20260920/02-luna-review-mu-degree-inequality.md
 - id: UNBLOCK_20260920_AFFINE_BOUNDARY_DISCREPANCY_ROW
   status: AUTHOR-PROOF
   review: pending

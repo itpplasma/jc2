@@ -4687,6 +4687,16 @@ promoted `UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM` to
 does not address nonabelian complements; the earlier author label above is
 historical provenance.
 
+Luna Max also reviewed the standalone degree-arithmetic packet and promoted
+`UNBLOCK_20260920_MU_DEGREE_INEQUALITY` to `INDEPENDENT-PASS-WITH-SCOPE`.
+The proper Chau parametrization plus Jelonek's degree bound gives
+`mu <= K r s (K-M')`, hence `M' <= K-1` and
+`deg S_F <= deg Q-s`. The review repairs the packet's missing
+`gcd(r,s)=1` divisibility line and removes ESC/FIB from the proof scope. This
+is a necessary numerical ceiling, not a degree-shape exclusion or a JC2
+contradiction; the packet's `(36,2,3,M'=1)` instance was already present in
+the repository, and primary-literature novelty remains unverified.
+
 `research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md`
 has an independent Luna `PASS-WITH-SCOPE` in
 `29-cusp-component-normalization-and-nonproper-ramification-luna-review.md`.

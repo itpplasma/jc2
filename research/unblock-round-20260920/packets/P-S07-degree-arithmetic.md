@@ -3,10 +3,10 @@
 **Route:** executor for idea S07-degree-arithmetic (unblocking round, 20 September 2026).
 **Author:** Opus executor, single pass, no repository writes.
 **Status:** **PARTIAL.**
-Two statements are PROVED-HERE (Lemma 1, Lemma 4), one is EXACT-COMPUTATION
-(section 4: no admissible degree shape is excluded), one is a structural
-negative result (section 3.3: (E2) is *not* independent of (ESC)+Suzuki, so the
-two cannot contradict each other). Nothing here excludes a counterexample.
+Lemma 1 is PROVED-HERE from the quoted Jelonek and Chau inputs. Lemma 4 and
+Proposition 3 are conditional on the unreviewed escape/fibre inputs recorded
+below. Section 4 is EXACT-COMPUTATION (no admissible degree shape is excluded).
+Nothing here excludes a counterexample.
 
 **What is new.** One exact inequality that is not in the repository's existing
 degree ledger (`research/r18-literature-constraints/01-degree-constraints.md`,
@@ -133,9 +133,10 @@ two points at infinity of high multiplicity, `delta_P` can be anywhere in
 with `deg p_i = m'_i r`, `deg q_i = m'_i s`. If that parametrization has
 degree `nu > 1` onto `h_i`, factor it through the normalization: the proper
 parametrization has coordinate degrees `(m'_i r/nu, m'_i s/nu)`, which is again
-of Chau's form with the smaller integer `m'_i/nu` (both entries are integers
-because `nu` divides the degree of the map onto the image, hence divides both
-coordinate degrees). So we may and do take `m'_i` proper. For a proper
+of Chau's form with the smaller integer `m'_i/nu`. Indeed, `nu` divides both
+coordinate degrees and `gcd(r,s)=1`, so
+`nu | gcd(m'_i r,m'_i s)=m'_i`; the normalized component is `A^1` by the
+Chau input. Thus we may and do take `m'_i` proper. For a proper
 parametrization, the degree of the image plane curve is the number of
 preimages of a generic line `alpha u + beta v + gamma = 0`, i.e. the number of
 roots of `alpha p_i + beta q_i + gamma`, which is `max(m'_i r, m'_i s) = m'_i s`
@@ -192,7 +193,7 @@ sum to `mu`) and `n - n_pole` escape places (whose `e_p` sum to `E`) gives
 identifies where Keller is used. Control C5 of section 5 exhibits the failure
 when affine ramification is present.
 
-### 3.3 Proposition 3 (PROVED-HERE, structural negative): (E2) is not independent
+### 3.3 Proposition 3 (CONDITIONAL structural observation): (E2) is not independent
 
 > Under (ESC), (SUZ) and the framework's local escape computation, the
 > inequality (E2) `Sm <= mu - 1` is **equivalent** to the statement
@@ -214,11 +215,12 @@ Substituting into (*):
 So `Sm <= mu - 1` holds iff `sum_q eps_q >= 0` iff `corr <= 0`, which is the
 framework's own assertion about the local excesses. QED
 
-**Consequence for the strategy.** The apparent "tension" between a large
+**Consequence for the strategy at the present level of the packet.** The apparent "tension" between a large
 escape weight `rW >= mu + 4` and the budget `Sm <= mu - 1` is an illusion: the
 same identity produces both. Any genuine contradiction must come from an input
-*outside* the (ESC)/(SUZ)/(E2) triangle — i.e. from (JEL)+(CHAU) (Lemma 1), from
-the plane-curve genus formula, or from something not on this list.
+outside the triangle **unless the singular-point correction `corr` is evaluated
+independently**. An exact evaluation of those corrections could still produce a
+contradiction within this bookkeeping framework.
 This is confirmed numerically by mutation control MUT-3 (section 4).
 
 ### 3.4 Lemma 4 (PROVED-HERE modulo (ESC)): the `r = 1` case needs `m' >= 2`
@@ -460,8 +462,12 @@ by `constraints.py`, 21 exact checks) records exactly four degree facts:
   (`K=16, r=2, s=3`) does not appear — it is already discarded by GGHV, in
   agreement with the r18 note.
 
-**Prior-art collision found: none.** Prior-art *dependence*: total — every
-input is imported, and the only assembly work is Lemma 1 and Proposition 3.
+**Repository-level prior-art correction.** The special case
+`(K,r,s,M')=(36,2,3,1)` already occurs in
+`research/r21-reverse-af/01-first-layer.md`; the genuinely incremental
+repository outputs are the all-`M'` inequality, the proper-parametrization
+reduction, and its corollaries. Priority against the primary literature remains
+unverified. Prior-art *dependence* is total: every input is imported.
 
 ---
 
@@ -484,17 +490,18 @@ been needed and is not supported:
 
 **Lemmas that survive independently of that failure:**
 
-1. **Lemma 1** — `M' <= K - 1`, `deg S_F <= deg Q - s`, `mu <= (1-1/K) deg P deg Q`,
-   and `M <= K - 1` for Chau's normal-form exponent. PROVED-HERE from
+1. **Lemma 1** — `M' <= K - 1`, `deg S_F <= deg Q - s`, and
+   `mu <= (1-1/K) deg P deg Q`. If the Chau leading coefficient is reduced,
+   this also gives `M <= K - 1` for its normal-form exponent. PROVED-HERE from
    QUOTED-CHECKED inputs only; independent of every `(F)` item; unaffected by
    the failure above. Consumable by any route that needs to bound the number or
    the degree of the components of `S_F` (e.g. the monodromy formulation (TOP),
    where `deg S_F <= deg Q - s` bounds the complexity of
    `pi_1(T \ S_F)`).
-2. **Proposition 3** — (E2) is derivable from (ESC)+(SUZ)+the local escape
-   computation. This is a *retirement* result: the (ESC)/(SUZ)/(E2) triangle is
-   closed and cannot be made to contradict itself. Any future packet proposing
-   to "combine (E2) with the escape identity" should be redirected.
+2. **Proposition 3** — (E2) is algebraically equivalent to the residual sign
+   condition while `corr` is unevaluated, conditional on (ESC)+(SUZ)+the local
+   escape computation. An independent exact evaluation of the singular-point
+   corrections could still produce a contradiction.
 3. **Lemma 2's cross relation** `2(r g_Q - s g_P) = (s-r)(mu-2) + s n_P - r n_Q`
    and the congruences `mu = chi(F_gen) mod r`, `mu = chi(F'_gen) mod s` —
    CONDITIONAL on (ESC), but a usable passport constraint: it is the only

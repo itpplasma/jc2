@@ -25,10 +25,11 @@ detectors:
   calculation passes at scope.
 - The universal C0 trace-image theorem and all-strata E finite-source lifting
   are independently reviewed at scope.
-- The unblock round produced useful AUTHOR-PROOF source constraints:
-  fibre/escape identities, line-component rigidity, an abelian-complement
-  theorem, a monodromy generation bound, a mu-degree inequality, and an
-  integral torsion filter. They are NOT Luna-reviewed yet.
+- The unblock round produced useful scoped constraints: the fibre/escape
+  identities, line-component rigidity, abelian-complement theorem, monodromy
+  generation bound, and the mu-degree inequality now have Luna
+  `INDEPENDENT-PASS-WITH-SCOPE` records. The nonabelian C1--C5 packet and the
+  integral torsion filter remain AUTHOR-PROOF pending review.
 - E/C0 interpolation is no longer a promising closer: the reviewed localized
   control and the single-multiplier calculation show that broad all-fibre,
   finite-free, Euler-ledger, and higher-order differential-access hypotheses
@@ -49,13 +50,15 @@ Priority reviews:
 2. **Line-component rigidity:** independently reviewed with scope. An A1 fibre
    component has degree-one Q-restriction and carries no finite-valued escape,
    subject to the named Abhyankar--Moh--Suzuki and Chau inputs.
-3. **Topology:** the abelian-complement theorem is now independent
-  `PASS-WITH-SCOPE`. Review `UNBLOCK_20260920_MONODROMY_GENERATION_BOUND`
-  and the exact C1--C5 inputs that the first nonabelian theorem will consume.
-   The generation bound is now independently reviewed with scope; next review
+3. **Topology:** the abelian-complement theorem and the monodromy-generation
+   bound are independently reviewed with scope. Review the exact C1--C5
+   inputs that the first nonabelian theorem will consume:
    `UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS`. Opus confirmations are
    supporting evidence, not the final gate.
-4. **Period:** the core period theorem has now passed with scope. Do NOT consume
+4. **Degree arithmetic:** `UNBLOCK_20260920_MU_DEGREE_INEQUALITY` now passes
+   with scope. It is a necessary numerical ceiling only; it does not exclude
+   a degree shape and does not use ESC/FIB.
+5. **Period:** the core period theorem has now passed with scope. Do NOT consume
    the packet's claimed universal genus-one/genus-two one-place exclusion:
    Luna explicitly found that proof missing.
 
