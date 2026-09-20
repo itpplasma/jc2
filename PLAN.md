@@ -300,12 +300,15 @@ The primary theorem is now the universal source-labelled incompatibility:
 
 Preferred mechanisms, in order:
 
-1. prove a uniform positive intersection-form/rank deficit for every remaining
+1. apply the reviewed peripheral-saturation obstruction to a full remaining
+   factorization; the live adapter is to prove `Gamma_i=G` or
+   `rho(Gamma_i)` transitive for one component;
+2. prove a uniform positive intersection-form/rank deficit for every remaining
    admissible nontrivial cover;
-2. prove the relative source-end identification needed to make the filled
+3. use the reviewed relative source-end identification to make the filled
    boundary `Z_rho=S3`, then show every nontrivial retained/missing filling is
    not `S3`;
-3. sharpen the Nori/resolution-cost argument to multi-component, `m'>1`, or
+4. sharpen the Nori/resolution-cost argument to multi-component, `m'>1`, or
    non-nodal singularities using the marked Newton/splice tree.
 
 Do not spend effort enumerating already-excluded nodal families or rebuilding
@@ -322,6 +325,9 @@ bounded queue. Current distinct assignments are:
 
 - canonical source-end adapter: reviewed at scope in
   `C/04-luna-review-normalization-filled-end.md`;
+- peripheral-saturation obstruction: reviewed at scope in
+  `boundary-torsion/16-luna-review-peripheral-saturation.md`; next prove its
+  subgroup-saturation adapter for one new full marked factorization;
 - independent specification/code review of the filling controls:
   `C/05-luna-review-filling-checker.md`;
 - arbitrary-component and arbitrary-infinity Nori intersection/genus ledger:

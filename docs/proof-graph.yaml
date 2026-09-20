@@ -8889,6 +8889,34 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/08-luna-review-noncyclic-degree3.md
   - research/unblock-round-20260920/boundary-torsion/09-sol-cross-review-noncyclic-degree3.md
 
+- id: UNBLOCK_20260920_PERIPHERAL_SATURATION_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/16-luna-review-peripheral-saturation.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
+  - UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE
+  statement: >-
+    For a complete marked nonproper divisor, if one component's tracked
+    peripheral subgroup Gamma_i equals the full complement group G, then no
+    transitive degree-mu>1 monodromy can be an actual Keller source. More
+    generally, an individual action is excluded when rho(Gamma_i) is
+    transitive.
+  result: >-
+    Retained sheets over the component are nonempty and Gamma_i-invariant by
+    C3P. Saturation or action-level transitivity therefore forces every sheet
+    to be retained, contradicting genuine nonproperness. The proof is
+    source-labelled and does not use C4, PB, or the S3 consumer.
+  boundary: >-
+    The universal implication from an arbitrary nonmonic/nonabelian
+    two-component factorization to Gamma_i=G (or action-level transitivity)
+    is open. Cusp samples without peripheral labels and abelian two-component
+    samples do not establish it.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/16-luna-review-peripheral-saturation.md
+  - research/unblock-round-20260920/boundary-torsion/06-retained-peripheral-orbit-theorem.md
+  - research/unblock-round-20260920/boundary-torsion/08-universal-marked-braid-adapter.md
+
 - id: UNBLOCK_20260920_FILLED_END_SPHERE_CONSUMER
   status: AUTHOR-PROOF-CONDITIONAL
   review: research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
