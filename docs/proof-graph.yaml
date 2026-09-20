@@ -6990,6 +6990,26 @@ blocked_inferences:
   files:
   - research/r30-general-polar-rules/frontier-e4-boundary-collision-20260920/01-boundary-collision-filter-reviewed.md
 
+- id: R30_RNS_APERIODIC_FULL_SUPPORT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: fresh Luna replay and center correction, 20 September 2026
+  lane: R30-B0
+  statement: >-
+    A polynomial non-Keller family satisfies the literal proper-power RNS
+    rectangles, full support lattices, a polynomial-submersion first
+    component, and arbitrarily long coupled cancellation prefixes; its
+    prescribed H-centered residual has an explicit nonzero defect.
+  result: >-
+    The binomial recurrence, corrected H-centered W_0 identity, Jacobian
+    defect, Bezout certificate and small parameter replays are exact.
+  boundary: >-
+    The family is not Keller. It refutes support/aperiodicity/prefix-only
+    closures, not a theorem consuming every coefficient of J(P,Q)=1. The
+    shorter translated B-centered residual cannot replace W_0.
+  depends_on: [R30_RNS_ANGULAR_PROJECTION_BOUNDARY]
+  files:
+  - research/r30-general-polar-rules/frontier-rns-aperiodic-control-20260920/01-full-support-rectangle-control-reviewed.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR

@@ -3515,6 +3515,18 @@ jets remain. This is a conditional collision filter only; it does not connect
 the central curve to the retained ideal or close C0. See
 `research/r30-general-polar-rules/frontier-e4-boundary-collision-20260920/`.
 
+## Aperiodic full-support RNS control (20 September 2026)
+
+Fresh Astra construction plus Luna replay gives a parameter family in the
+literal RNS rectangles with full support lattices, a polynomial-submersion
+first component, and arbitrarily long binomial cancellation prefixes. The
+prescribed (H)-centered residual must include translation terms; the shorter
+(B)-centered formula is not interchangeable. The exact Jacobian has two
+distinct nonconstant defect monomials, so this is a non-Keller control. It
+defeats support/aperiodicity and prefix-completeness closures, but not a
+theorem using every coefficient of (J=1). See
+`research/r30-general-polar-rules/frontier-rns-aperiodic-control-20260920/`.
+
 ## Simple-branch contact finite determinacy by Bézout (20 September 2026)
 
 An independently reviewed scoped lemma repairs the overstrong contact-ideal
