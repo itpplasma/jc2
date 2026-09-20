@@ -9530,8 +9530,8 @@ nodes:
   - research/frontier-parallel-20260920/B0/36-independent-review-generic-centre-all-fi1.md
 
 - id: B0_20260920_CUSP_FORCED_CONTACT_DROP
-  status: SCOPE-REPAIR
-  review: research/frontier-parallel-20260920/B0/40-independent-review-forced-contact-degree-drop.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md
   cross_model_review: research/frontier-parallel-20260920/B0/41-sol-cross-review-forced-contact-degree-drop.md
   lane: B0
   depends_on:
@@ -9547,16 +9547,43 @@ nodes:
     legal recentering. The exact target-side control B0/39 shows that a
     one-degree deficit is sharp under degrees and one-place geometry alone.
   boundary: >-
-    Sol identifies the load-bearing citation repair: B0/33--36 record degree
-    pairs but not, by themselves, the stronger source-pinned coefficient ratio.
-    Even after that clause is supplied, the one-degree loss is compatible with
-    D>=mu-1; the next target is D<=mu-2 or an equivalent aggregate/source
-    contradiction. No B0 or JC2 closure follows.
+    The exact Chau Theorem 1 coefficient clause has now been checked: every
+    component parametrization carries the same source leading coefficients
+    A,B in the auxiliary source frame, so the normalization argument supplies
+    the required ratio. The one-degree loss remains target-sharp and does not
+    imply D<=mu-2; the live target is the cross-factor adjunction sign or an
+    equivalent aggregate source contradiction.
   files:
   - research/frontier-parallel-20260920/B0/38-forced-contact-degree-drop.md
   - research/frontier-parallel-20260920/B0/39-one-degree-drop-sharp-control.md
   - research/frontier-parallel-20260920/B0/40-independent-review-forced-contact-degree-drop.md
   - research/frontier-parallel-20260920/B0/41-sol-cross-review-forced-contact-degree-drop.md
+
+- id: B0_20260920_CROSS_FACTOR_ADJUNCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md
+  lane: B0
+  depends_on:
+  - B0_20260920_CUSP_ALL_FI1_BRANCH
+  statement: >-
+    For every irreducible zero-fibre factor T_i, with H_i=T/T_i and
+    P=z^r,Q=beta*z^s on its normalization, the intrinsic Poincare-residue
+    differential eta_i satisfies
+    H_i dz=kappa*beta^(r-1)*z^((r-1)(s-1))*eta_i.
+    At every generic-centred clean finite missing point this identifies the
+    normalized-base-change ramification exactly with the cross-factor
+    adjunction defect ord_p(eta_i)-ord_p(H_i).
+  result: >-
+    The finite ramification obstruction is now a same-source divisor defect,
+    not a separate target-contact inequality. The intrinsic differential must
+    be read patchwise if one partial derivative vanishes identically.
+  boundary: >-
+    No sign of the adjunction defect is proved. A pointwise or aggregate
+    source-global sign forcing R_fin=0 would contradict the reviewed
+    generic-centre R_fin>=1 and close the surviving B0 branch.
+  files:
+  - research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md
+  - research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md
 
 - id: B0_20260920_CUSP_AGGREGATE_DEFICIT
   status: OPEN
