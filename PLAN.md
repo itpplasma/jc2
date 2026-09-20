@@ -36,16 +36,16 @@ scope review is required before load-bearing use; cross-model review gates
 publication under the repository workflow.
 
 The formal mirror `../jc2-formal` now has a Current-C intake at
-`main@e8f7bcd`: kernel-checked C1/C2 monodromy, C3P retained-orbit count,
+`main@3bf96f8`: kernel-checked C1/C2 monodromy, C3P retained-orbit count,
 C4 covering-subgroup generation, C5/PB rank, braid, source-Euler and
 filled-end consumers, plus coherent C2/C4 and local C5 package interfaces and
 conditional unrestricted assembly. Its source-to-record construction, actual
 C5/source-end geometry, geometric braid inputs and universal incompatibility
 remain explicit open hypotheses; this mirror is plumbing, not a JC2 proof.
 Keep research evidence and formal interfaces synchronized at reviewed
-checkpoints.  The latest intake adds a source-end-to-C4 retained-lift transfer
-and the scoped T2 closed-form Euler arithmetic; their geometric producers
-remain open.
+checkpoints. The latest intake adds a source-end-to-C4 retained-lift transfer,
+scoped T2 Euler arithmetic, and local braid-support transport lemmas; their
+geometric producers and the global support theorem remain open.
 
 ## Candidate C endgame: reconstructed-source trichotomy
 
