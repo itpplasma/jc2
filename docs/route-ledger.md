@@ -4739,6 +4739,15 @@ integral boundary rank and zero intersection map, including singular and
 reducible missing curves. This does not compute the source boundary from
 target plumbing; once maximal C3 rank is known, torsion is redundant.
 
+The all-degree packet `UNBLOCK_20260920_MERIDIONAL_LINK_FILLING_OBSTRUCTION`
+has an independent `PASS-WITH-SCOPE`. For a tame link complement, every
+nontrivial transitive cover leaves an unfilled peripheral torus after all
+fixed-sheet meridian fillings, so the retained-filling quotient has positive
+rational (H_1). This excludes the scoped family
+(y^2=x^d(x-1)^{2dk}) for odd (d\ge3), (k\ge1), and target-automorphic
+images. The first universal gap is the meridian-preserving link-group/source
+adapter for arbitrary nonproper divisors.
+
 `research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md`
 has an independent Luna `PASS-WITH-SCOPE` in
 `29-cusp-component-normalization-and-nonproper-ramification-luna-review.md`.

@@ -9133,6 +9133,31 @@ nodes:
   files:
   - research/unblock-round-20260920/boundary-torsion/01-plane-boundary-theorem.md
   - research/unblock-round-20260920/boundary-torsion/02-luna-review-plane-boundary-theorem.md
+- id: UNBLOCK_20260920_MERIDIONAL_LINK_FILLING_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/03-luna-review-meridional-link-group-exclusion.md
+  lane: UNBLOCK-ROUND
+  depends_on: [UNBLOCK_20260920_PLANE_BOUNDARY_HOMOLOGY, UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS]
+  statement: >-
+    For a nontrivial transitive finite action of a tame link group, filling all
+    degree-one peripheral tori (equivalently all fixed-sheet meridian lifts)
+    leaves a connected 3-manifold with positive rational first homology. Hence
+    retained-meridian filling cannot make the covering subgroup trivial. The
+    polynomial family y^2=x^d(x-1)^(2dk), odd d>=3, k>=1, has the (2,d)
+    torus-knot complement group and is excluded as a complete nonproper set
+    under a meridian-preserving link-group adapter.
+  result: >-
+    Peripheral-orbit constancy, the exact filling quotient, the unfilled-torus
+    homology argument, and the family’s affine van Kampen calculation pass at
+    scope. The result is all-degree within the stated link-group sector.
+  boundary: >-
+    No universal meridian-preserving link-group model is known for arbitrary
+    polynomial nonproper divisors. Link-at-infinity or abstract graph-group
+    data without peripheral labels is insufficient; general nonabelian,
+    multi-component and repeated-root sectors remain open.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/02-meridional-link-group-exclusion.md
+  - research/unblock-round-20260920/boundary-torsion/03-luna-review-meridional-link-group-exclusion.md
 - id: UNBLOCK_20260920_B0_EQUILIBRIUM_ROUTE_CLOSED
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/02-luna-review-b0-equilibrium-route.md
