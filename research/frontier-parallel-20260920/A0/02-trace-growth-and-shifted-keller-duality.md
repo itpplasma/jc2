@@ -3,8 +3,10 @@
 20 September 2026. **AUTHOR-PROOF; fresh independent Luna review pending.**
 
 Dependency: A0-01 at commit `72c138c322007c263042350196efa5e2219c4039`,
-blob `327f9c10240cecbfe494075a2a5c886077ccc93b`. Pre-write main refresh returned
-that same commit. This is not an independent review of A0-01.
+blob `327f9c10240cecbfe494075a2a5c886077ccc93b`. Initial pre-write main refresh
+returned that commit. The proof-clarification update was based on live main
+`9bb084063710bc6f58dba2f2850232ec18a80c4b` and a freshly read file SHA.
+This is not an independent review of A0-01.
 
 ## 1. Quantified trace/codifferent theorem
 
@@ -69,10 +71,13 @@ Every fractional S-ideal is invertible. For such an ideal J,
 
     J^vee = J^(-1) S^vee.
 
-Indeed Tr(zJ) subset R is equivalent to zJ subset S^vee: multiplication by
-every s in S is allowed since Js=J as a subset after taking its generated
-ideal (and Js subset J for each s suffices). This proves the equality by
-invertibility. Dualizing I^(d-c) subset F_d subset I^d proves (2.1).
+Indeed, assume Tr(zJ) subset R. For j in J and s in S, js belongs to J,
+so Tr((zj)s) lies in R. Thus zj belongs to S^vee for every j in J.
+Conversely zJ subset S^vee implies Tr(zJ) subset R by testing against 1.
+The resulting equality follows by invertibility of J. The only ideal-stability
+statement used is Js subset J for s in S; equality is not required and is
+false for general nonunit s. Dualizing I^(d-c) subset F_d subset I^d proves
+(2.1).
 
 For completeness, choose an R-basis m_1,...,m_mu of F_d and use Smith normal
 form for the inclusion S subset F_d. Up to unimodular basis changes a basis
