@@ -8891,7 +8891,7 @@ nodes:
 
 - id: UNBLOCK_20260920_FILLED_END_SPHERE_CONSUMER
   status: AUTHOR-PROOF-CONDITIONAL
-  review: pending
+  review: research/unblock-round-20260920/boundary-torsion/11-luna-review-filled-end-sphere.md
   lane: UNBLOCK-TOPO
   depends_on:
   - UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE
@@ -9702,6 +9702,53 @@ nodes:
   - research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md
   - research/unblock-round-20260920/packets/P-INV-A-topology-2.md
 
+- id: UNBLOCK_20260920_COVER_RANK_DEFICIT
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  statement: >-
+    Exact computation: for the nodal nonproper components of Chau type (r,s) in
+    {(2,3),(3,4),(2,5),(3,5)} with the forced delta = (r-1)(s-1)/2 nodes and
+    mu = 2..8 (9 in two cases), 11104 transitive monodromies with the
+    Keller-necessary meridian cycle type were enumerated and the first homology
+    of the induced cover of the boundary manifold of closure(S_F) union L_infinity
+    computed by Reidemeister-Schreier and Smith normal form (cross-checked against
+    the full plumbing presentation and GAP). None satisfies the plane rank
+    identity rank H_1 = 2c - chi(Sigma); 184 covers are torsion-free but the rank
+    deficit is at least one everywhere and grows with mu and delta. For r = 2 the
+    complement group is Z, so those rows were already excluded by the
+    abelian-complement theorem.
+  boundary: >-
+    Exhaustive only in the small cells, sampled elsewhere; for r = 3 the complement
+    group is not yet determined, so the enumeration is a superset of the
+    Keller-relevant monodromies (no survivor transfers down). Under (C3) the
+    deficit equals the rank of the intersection form on H_2 of the abstract cover,
+    which vanishes for a plane complement; that rank identity, not torsion, is
+    the sharp filter. Scripts alongside; not frozen in the gate; not Luna reviewed.
+  files:
+  - research/unblock-round-20260920/torsion/01-resolution-and-plumbing-presentation.md
+  - research/unblock-round-20260920/torsion/plumbing_presentation.py
+  - research/unblock-round-20260920/torsion/02-cover-homology-table.md
+  - research/unblock-round-20260920/torsion/02_cover_homology.py
+  - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
+- id: UNBLOCK_20260920_RETAINED_FILLED_BOUNDARY_SPHERE
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  statement: >-
+    Condition (C6): for a Keller pair, the closed graph manifold Z_rho obtained from
+    the mu-fold cover of the boundary manifold of closure(S_F) union L_infinity by
+    removing the retained pieces and Dehn-filling their ends is the 3-sphere,
+    because it bounds the compact contractible core of A^2 whose complement is a
+    product neighbourhood of infinity. It implies H_1(Z_rho) = 0 (a determinant
+    equal to plus or minus one) and subsumes the link-filling theorem; S^3 is
+    rigid among graph manifolds, so (C6) is decidable by plumbing calculus.
+  boundary: >-
+    Two steps still need written proofs: the product structure of the end via a
+    proper semialgebraic exhaustion whose level set is Z_rho, and the bookkeeping
+    of retained sheets that escape at special points. Not Luna reviewed.
+  files:
+  - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
