@@ -273,3 +273,24 @@ already excluded as a complete nonproper locus, not a novel U4 target.
 Orevkov's general-budget comparison needs the full compactification-to-
 normalizer adapter, not just matching the numeral mu in two formulas.
 <!-- END JC2-CRITICAL-REVIEW-20260920 -->
+
+## Unblock round additions — 20 September 2026
+
+Records resolved live through the Crossref or zbMATH Open APIs on 20 September 2026 (table in `research/unblock-round-20260920/`). Read depth is stated per row; "bibliographic" means the record was verified and the theorem text was NOT read in this round. Items already imported by the critical-review response (Chau 1999, Orevkov 1987, Domrina 2000, Neumann-Norbury 1998, BKK) are not repeated.
+
+| Work | Verified reference | What it gives us | What it does not give |
+|---|---|---|---|
+| Nguyen Van Chau 2003 | Ann. Polon. Math. 82, 39-44; arXiv:math/0408048 (read in primary HTML by `research/frontier-parallel-20260920/C0/04-integration-and-review-contract.md`) | Corollary 3: for a plane Keller map the exceptional set equals the nonproper set and cannot be simply connected; no line component | Does not classify non-simply-connected nonproper sets; the topological rederivation in the unblock round is a special case |
+| Zaidenberg, Lin 1983 | Sov. Math. Dokl. 28, 200-204, zbMATH 0564.14014 (statement used at theorem level via `research/general-pq-carry-20260911/nonproper-curve-singularities-20260913.md`) | An irreducible simply connected affine plane curve is equivalent to `u^a = v^b`, coprime a, b | Not a no-cusp theorem; combined with Chau 2003 it is not needed for the exclusion |
+| Vitushkin 1971 / 1975 | Math. USSR-Izv. 5, 278-288, zbMATH 0248.32020; Manifolds-Tokyo 1973, 415-417, zbMATH 0309.14010 (bibliographic) | The covering-over-the-complement programme that the sheet packets re-enter | Theorem text not read; Orevkov and Domrina are the worked cases |
+| Ax 1968 | Ann. of Math. 88, 239-271, `10.2307/1970573` (bibliographic) | Injective polynomial maps of affine space are surjective | Not needed where a direct algebraic consumer exists |
+| Razar 1979 | Israel J. Math. 32, 97-106, `10.1007/bf02764906` (bibliographic) | Earliest genus bound for fibres of constant-Jacobian maps, credited by Friedland | Exact statement not read |
+| Pinchuk 1994 | Math. Z. 217, 1-4, `10.1007/bf02571929` (bibliographic) | Real counterexample with nowhere-vanishing nonconstant Jacobian: every plane mechanism must use constancy, not only nonvanishing | Not a complex statement |
+| Gwoździewicz 1993 | Bull. Soc. Sci. Lett. Łódź 43, Sér. Rech. Déform. 15, 59-60, zbMATH 0872.14006 (bibliographic) | Injectivity on one line implies automorphism | Exact hypotheses not read |
+| Rusek, Winiarski 1984 | Univ. Iagel. Acta Math. 24, 143-149, zbMATH 0551.32020 (bibliographic) | Inverse degree bound `deg F^-1 <= (deg F)^(n-1)`, with Bass-Connell-Wright; makes the B0 annihilator cutoff finite | - |
+| Adjamagbo, van den Essen 2007 | Acta Math. Vietnam. 32, 205-214, zbMATH 1137.14046 (bibliographic) | Equivalence of Dixmier, Jacobian and Poisson conjectures for all n | Not a fixed-dimension equivalence; see the critical-review response on BKK |
+| Tsuchimoto 2005 | Osaka J. Math. 42, 435-452, zbMATH 1105.16024 (bibliographic) | `JC_2n => DC_n` via p-curvature | No route from A_1 to plane inverses |
+| Abhyankar 2010; Abhyankar, Luengo 2011; Abhyankar, Heinzer 2012 | Indian J. Pure Appl. Math. 41, 77-97, `10.1007/s13226-010-0017-x`; Amer. J. Math. 133, 1713-1732, `10.1353/ajm.2011.0045`; Amer. J. Math. 134, 171-192, `10.1353/ajm.2012.0002` (bibliographic) | Dicritical-divisor theory of the Jacobian problem | The repository's "dicritical" vocabulary is its own; no theorem imported yet |
+| Cassou-Noguès 2011 | CRM Proc. Lecture Notes 54, 1-19, `10.1090/crmp/054/01` (bibliographic) | Newton trees at infinity of plane curves, the input for Zariski-van Kampen presentations of complements | Not read |
+| Miyanishi, Sugie 1980 | Osaka J. Math. 17, 339-362, zbMATH 0457.13006 (bibliographic) | Generically rational polynomials | Not read |
+| Alpöge with Claude Fable 5, July 2026; T. Tao, 21 July 2026; Gao 2026 | https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/ ; arXiv:2608.00222 | The Jacobian conjecture is false in dimension three and above; the plane case is explicitly stated to remain open; the three-variable map is the repository control (`docs/control-normalization.md`, `research/cx-20260910/README.md`) | No plane counterexample; the mechanism needs unequal degrees (idea pool row 33) |

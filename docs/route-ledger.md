@@ -4630,3 +4630,12 @@ See reviews/critical-review-response-20260920.md and the corrected-mathematics
 packet. Preserve the concurrent ed7c4 audit and repaired context helper. This
 integration changes no historical mathematical status without its own review.
 <!-- END JC2-CRITICAL-REVIEW-20260920 -->
+
+## Unblock round, topological passport lane (20 September 2026)
+
+Source: `research/unblock-round-20260920/` (author packets with Opus adversarial referee reports; Luna review pending).
+
+- **Retired as new:** "a quasi-homogeneous (in particular irreducible simply connected) nonproper set is impossible" is a special case of Chau, Ann. Polon. Math. 82 (2003), Corollary 3 (nonproper set not simply connected) and of Chau, Acta Math. Vietnam. 24 (1999), Theorem 1.1 (Vitushkin's covering). The 3-manifold rederivation is kept as an INDEPENDENT-REDERIVATION because it shows the exact plane input (first Betti number of a curve complement equals its component count); the Kulikov surface escapes it through its second homology. The cusp x^2 = y^3 is a known-impossible calibration, not a target.
+- **New control-type theorem (author):** abelian fundamental group of the complement of the nonproper set forces an automorphism (`UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM`); it removes the ramified-sheet hypothesis of `R30_Y2_CYCLIC_COMPLEMENT_RAMIFIED_SHEET_OBSTRUCTION`.
+- **Specification for MONO:** five finite necessary conditions on the complement monodromy (`UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS`), including torsion-freeness of the covering subgroup's abelianization and a rank identity for the covering boundary of the compact model; a finite survivor is not a polynomial candidate.
+- **Exact computation retained:** all transitive representations of the trefoil group of degree 2..6 with first Betti numbers and torsion of the covering subgroups (four methods, GAP as external reference); positive control against the Alexander polynomial; a relator mutation that fails.
