@@ -160,6 +160,19 @@ Astra proposal, rerun blind independent controls on the original target, then
 have Luna reconstruct, test, repair and review the candidate. Fan-out volume
 is discovery evidence only, never promotion evidence.
 
+Machine 1 is the discovery engine: Astra depth plus local/free breadth plus
+Luna selection, reconstruction and first review. Machine 2 is the closure
+engine: a fresh Luna independently rebuilds only frozen candidates, checks
+dependencies and controls, repairs or strengthens them, and returns either an
+exact defect or a promotion-ready result. Raw fan-out responses never bypass
+Machine 1 Luna triage.
+
+Fan-out review is asynchronous: each `<route>.final.md` is a review unit as
+soon as it appears; do not wait for `summary.tsv`. The coordinator records the
+route, commit and packet digest, classifies it, and immediately hands only a
+`PROMISING`/`FRONTIER` packet (plus controls) to fresh Luna review. Late or
+failed routes remain independent queue items and never block earlier review.
+
 Astra Max may be assigned directly to a PLAN red parent when the task is
 mathematical invention, a new universal invariant, proof architecture or a
 genuine pivot. No prior Luna failure is required for that role. For a bounded

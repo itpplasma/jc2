@@ -61,6 +61,8 @@ Astra invents, fresh Luna reviews, and the coordinator integrates.
 Use fan-out across **all configured routes** for breadth, not replication.
 Request compact mechanism/control packets, triage locally, send only survivors
 to Astra, and run independent blind checks afterward; Luna owns CAS and review.
+Machine 2 is the independent closure lane: it receives frozen candidates with
+dependencies and controls, not raw fan-out volume.
 ## Mathematical discipline
 Keep evidence classes and unresolved dependencies explicit; unreviewed results
 guide conditional exploration, never certified closure. Prioritize high-
