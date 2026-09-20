@@ -3348,3 +3348,18 @@ returns J(H_top,W_top)=-3x^2(y^2-x^3)^2. The full substituted Jacobian has
 valuation zero, so leading-form cancellation cannot by itself force a pole.
 Only the common-power reduction at the stated scope survives; the full
 both-polar Keller exclusion remains open.
+
+## Filtered trace-lattice / exponential-charge route (20 September 2026)
+
+Astra proposed measuring a missing branch by
+`I_h = sum_E f_E max(0,-v_E(x),-v_E(y))` and comparing source-degree
+trace-discriminant growth with polynomial-plane twisted de Rham contraction.
+Fresh Luna review passes only the corrected finite-DVR codifferent identities
+and branch different/residue-degree bookkeeping. The proposed normalization
+inclusion in the polynomial degree lattice is unsupported (and reverses the
+available integrality direction), while Keller derivations preserve `B` but
+not automatically the finite normalization; the filtration shifts by `D(h)`
+rather than giving the claimed strict contraction. The localized Jacobian-one
+control remains a falsifier. No trace regularity, infinity balance, or JC2
+closure follows; see the focused author note under
+`research/r30-general-polar-rules/frontier-trace-lattice-20260920/`.
