@@ -1,6 +1,7 @@
 # Canonical retained filling from the finite normalization
 
-20 September 2026. **AUTHOR-PROOF; independent review pending.**
+20 September 2026. **AUTHOR-PROOF; INDEPENDENT-PASS-WITH-SCOPE after the
+explicit repairs recorded in the Luna review.**
 Source: `7f598e8d3ca69d10a24fbe03cb6e08c53f37c938`.
 Author: this Codex session, without delegation.
 Novelty: classical normalization, resolution, and surface topology applied to
@@ -161,12 +162,14 @@ fibers. Its collar therefore descends to a genuine end of the original source.
 Here is a direct algebraic-topological identification of its cross-section.
 The source coordinates give a birational map `X --> P2_source` regular on
 `X\E_miss`. Resolve its indeterminacies by blowups supported on `E_miss`.
-On the resulting surface `X'`, the morphism to `P2_source` is a sequence of
-point blowups. Moreover its inverse image of `A2_source` is precisely the
-inverse image of `X\E_miss`: this open subset is proper over `A2_source`, so
-its inclusion into the full inverse image is both open and closed, and dense.
-Consequently the total transform of the source line at infinity is exactly
-the missing boundary on `X'`.
+On the resulting surface `X'`, the morphism to `P2_source` is a composition
+of blowdowns, equivalently `X'` is obtained from `P2_source` by point
+blowups. Let `U'` be the inverse image of `X\E_miss` and `V'` the inverse
+image of `A2_source`. The inclusion `U' -> V'` is open. It is proper over
+`A2_source`: its graph is closed in the fiber product because `U'` is proper
+over the base and `V'` is separated. Hence this open immersion is also closed;
+density gives `U'=V'`. Consequently the total transform of the source line at
+infinity is exactly the missing boundary on `X'`.
 
 The line at infinity in `P2_source` has normal disc bundle of Euler number
 `+1`, whose boundary is `S3` by the Hopf fibration. Blowups over that line

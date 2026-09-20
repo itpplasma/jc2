@@ -8911,8 +8911,8 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/12-sol-cross-review-filled-end-sphere.md
 
 - id: C_20260920_NORMALIZATION_FILLED_END
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/04-luna-review-normalization-filled-end.md
   lane: UNBLOCK-TOPO
   depends_on:
   - R30_Y2_ZM_BOUNDARY_CLASS_GROUP
@@ -8928,12 +8928,13 @@ nodes:
     exceptional curve over a mixed retained/missing crossing. Filling the
     other components with their actual normal-disc bundles leaves precisely
     the missing-divisor plumbing boundary. Surface blowups identify the
-    actual plane-source boundary with the Hopf S3.
+    actual plane-source boundary with the Hopf S3 after the
+    proper-open-immersion repair.
   boundary: >-
-    Independent review pending. Does not identify an arbitrary passport or
-    previously chosen surgery with this canonical construction, and does not
-    prove that degree greater than one forces a nonspherical result. The
-    checker verifies marking and blowup arithmetic, not the general theorem.
+    Does not identify an arbitrary passport or previously chosen surgery with
+    this canonical construction, and does not prove that degree greater than
+    one forces a nonspherical result. The checker verifies marking and blowup
+    arithmetic, not the general universal C contradiction.
   imported_from:
   - STACKS-0BCV
   - STACKS-0C5Q
@@ -9981,8 +9982,9 @@ nodes:
     Remaining geometry includes non-nodal singularities above the Nori
     resolution-cost threshold, multiple components outside torus-link/common-
     power sectors, m'>1/nonprimitive infinity data, and their combinations.
-    A canonical normalization-based source-end adapter now has an author
-    proof, C_20260920_NORMALIZATION_FILLED_END, pending independent review.
+    A canonical normalization-based source-end adapter now has an
+    INDEPENDENT-PASS-WITH-SCOPE review in C_20260920_NORMALIZATION_FILLED_END;
+    its universal nontrivial-cover obstruction remains open.
     Previously chosen fillings still need an identification with it. No
     universal C or JC2 closure follows yet.
   files:

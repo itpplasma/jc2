@@ -248,15 +248,16 @@ Live C obligations:
   `research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md`.
   Further enumeration of those nodal families is unnecessary for this exclusion;
 - the old unspecified filled-end `Z_rho=S3` condition remains conditional.
-  A new author proof supplies a canonical alternative: normalize the actual
+  A reviewed source-end adapter supplies a canonical alternative: normalize the actual
   algebraic target in the complement-cover field, remove the closed missing
   divisors, and fill retained components on a compatible log resolution.
   Affineness excludes extra isolated omitted points; exceptional curves over
   retained/missing intersections stay missing. For actual Keller data the
   constructed boundary is a source-end `S3`. See
-  `research/frontier-global-20260920/C/03-normalization-filled-end.md`.
-  Independent review is pending. Existing filled plumbings need their full
-  slopes and markings compared with this construction before using it;
+  `research/frontier-global-20260920/C/03-normalization-filled-end.md`; see
+  its Luna review in `C/04-luna-review-normalization-filled-end.md`.
+  Existing filled plumbings still need their full slopes and markings compared
+  with this construction before using them;
 - the two-component common-slope target has a fresh Luna scope review and
   remains OPEN in general. The all-degree torus-link subclass `D_k=(v-u^k)
   (v+u^k)`, `k>=2`, is now excluded at every covering degree under its
@@ -271,8 +272,8 @@ source-side C3 component count, C5 boundary homology, or construction of the
 marked peripheral object; the live red theorem is the source-labelled
 incompatibility itself. The next proof target is a universal positive
 intersection-form rank obstruction, or exclusion of the canonical sphere
-filling after its source adapter is reviewed. Neither follows from sampled
-cells. The older filled-end consumer is not promoted by the new author proof.
+filling for every nontrivial marked cover. Neither follows from sampled cells.
+The adapter is reviewed, but its universal consumer remains open.
 
 ### Current C frontier after Nori and all-k torus-link exclusions
 
