@@ -4533,6 +4533,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/04-finite-cycle-and-stabilizer-rigidity.md
   - research/r30-general-polar-rules/frontier-cross-domain-20260919/05-multibranch-retained-sheet-and-inertia.md
 
+- id: R30_Y2_ZM_BOUNDARY_CLASS_GROUP
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-zariski-main-boundary-class-group-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_RETAINED_MISSING_ENDPOINT_PREMISE]
+  statement: "For the Zariski–Main finite normalizer of a dominant polynomial Keller map with source X=A2, the normalizer has only constant units; the localization sequence identifies its class group with the free group on missing codimension-one boundary components, and codimension-one ramification is supported on that boundary."
+  result: "Independent Luna audit passes the unit restriction, normal localization sequence, and codimension-one ramification support. The canonical relation is reflexive in the singular normalizer."
+  boundary: "This is a source-global boundary-class lemma only. Pullbacks of target divisors contain retained and missing primes together, so class-group freeness and ramification support do not yet exclude a mixed boundary or prove JC2."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-zariski-main-boundary-class-group.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-zariski-main-boundary-class-group-luna-review.md
+
 - id: R30_BOUNDARY_RECTIFIED_NORMAL_FORM
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md
