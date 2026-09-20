@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact D-HG control/certificate consumer over QQ(r); not a JC2 solver.
+"""Exact path-E control/certificate consumer over QQ(r); not a JC2 solver.
 
 The general geometric input (complete boundary, Riemann--Roch basis and jets)
 MUST be certified separately. This module verifies only a supplied finite
@@ -230,7 +230,7 @@ def main() -> None:
     require(args.self_test, 'Use --self-test; no arbitrary-source geometry backend is implemented')
     results = self_test()
     receipt = {
-        'schema': 'jc2.dhg.author-controls.v1',
+        'schema': 'jc2.e.author-controls.v1',
         'status': 'AUTHOR_EXECUTED_EXACT_CONTROLS',
         'independent_review': 'PENDING', 'full_repository_gate': 'NOT_RUN',
         'python': platform.python_version(), 'sympy': sp.__version__,
