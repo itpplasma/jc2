@@ -1,14 +1,14 @@
 metadata:
-  version: r27-consolidated-20260918
+  version: r30-live-20260920
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
-  coordinator_base: fd68b18d7b24fc80001263d61ba6103dd1384f02
-  integration_note: docs/r16-consolidation-20260917.md
-  ruling: docs/critical-review-20260918.md
+  coordinator_base: 48cb1252ac74e35d2e6201add73664eaa7f137cb
+  integration_note: docs/route-ledger.md
+  ruling: PLAN.md
   rule: presence_on_main_is_not_evidence_promotion
   completion_criterion_met: false
-  primary_frontier: R27_Q3_SUBMERSION_COUPLED
-  previous_primary_frontier: RNS_RECTANGULAR_RESIDUAL
+  primary_frontier: R30_POSITIVE_BRANCH_TRACE_KELLER_GAP
+  previous_primary_frontier: R27_Q3_SUBMERSION_COUPLED
   counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
   consolidated_from:
