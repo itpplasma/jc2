@@ -6357,6 +6357,32 @@ nodes:
   - research/r30-general-polar-rules/frontier-monodromy-global-20260920/07-low-index-source-adapter-falsifier-luna-review.md
   - research/r30-general-polar-rules/frontier-monodromy-global-20260920/check_07_low_index_source_adapter_falsifier.py
 
+- id: R30_CONTACT_IDEAL_POST_RESONANCE_FALSIFIER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/contact-ideal-finite-determinacy-review-20260920.md
+  lane: R30-B1
+  statement: "The nonresonant newest-band pivot and Euler resonance do not by themselves imply a unit saturated contact ideal or a common polar component: for Psi=v^2+s^4(1+cv), E_1,...,E_7 vanish while (F,G) has gcd one and E_8=c^2."
+  result: "Fresh Luna replay passes the smooth post-resonance falsifier, the later-band falsifier, the m=3,4 Newton-warning controls, and the reviewed branchwise/contact/Hermite controls. The simple-branch pivot remains valid at its stated scope."
+  boundary: "This is a local exact falsifier, not a Keller source or a contact-capacity theorem. A repaired uniform theorem must track resonant leakage/post-resonant order and supply Newton-chart and branch-lift hypotheses; no source-uniform or JC2 conclusion follows."
+  depends_on: [R30_CONTACT_IDEAL_FINITE_DETERMINACY, R30_Y2_BRANCHWISE_NONRESONANT_BAND_PIVOT]
+  files:
+  - research/r30-general-polar-rules/contact-ideal-finite-determinacy-falsifier-20260920.md
+  - research/r30-general-polar-rules/check_contact_ideal_finite_determinacy_falsifier.py
+  - research/r30-general-polar-rules/contact-ideal-finite-determinacy-review-20260920.md
+
+- id: R30_HERMITE_2211_CONSTANT_BAND_COKERNEL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-hermite-absorption-20260920/01-2211-constant-band-cokernel-review.md
+  lane: R30-B1
+  statement: "In the literal normalized q=3, ell=0, r=2 [2,2,1,1] packet, the legal g5 control has a nonzero order-six residual difference between the two double-root branches, so a degree-zero newest band cannot absorb both residuals."
+  result: "Fresh Luna replay passes the exact g6/g7 residuals, individual and difference nonvanishing modulo 9p^3+13p^2-9p-1, the degree-one interpolation determinant, the distinct critical-value control, and neighboring q3/R24 controls."
+  boundary: "This is only a degree-zero cokernel obstruction for one fixed partition with contacts (6,6), below the full 24-unit budget. A degree-one band interpolates the residuals; the native source-degree adapter and uniform q3 Hermite theorem remain open."
+  depends_on: [R30_HERMITE_ABSORPTION_GAP, R30_Y2_BRANCHWISE_NONRESONANT_BAND_PIVOT]
+  files:
+  - research/r30-general-polar-rules/frontier-hermite-absorption-20260920/01-2211-constant-band-cokernel.md
+  - research/r30-general-polar-rules/frontier-hermite-absorption-20260920/check_2211_constant_band_cokernel.py
+  - research/r30-general-polar-rules/frontier-hermite-absorption-20260920/01-2211-constant-band-cokernel-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

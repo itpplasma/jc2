@@ -112,10 +112,10 @@ literal native support contradiction or a legal polynomial descent.
 
 Three viable mechanisms are currently distinct:
 
-- **B1 native residual-class/Hermite chain.** Close the surviving `q=3`, `ell=0,1`
-  passports in literal native support, then `q=5` and remaining passports as
-  needed. A degree-dependent last-row/Hermite theorem is allowed; a fixed-depth
-  theorem is not enough because the arbitrary-depth shadow control survives.
+- **B1 native residual-class/Hermite chain.** Close surviving `q=3`, `ell=0,1`
+  passports, then `q=5` as needed. Degree-dependent last-row/Hermite is
+  allowed; fixed-depth is insufficient because arbitrary-depth shadows survive.
+  New contact/Hermite controls leave the native support/degree adapter open.
 - **B2 approximate-root/descent.** In the strongest squarefree sector an actual
   polynomial approximate root `H_+` exists. The missing theorem is
   `H_+ in C[P,Q]`, an alternative legal first-generator change, or another

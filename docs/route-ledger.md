@@ -3478,3 +3478,17 @@ but their determinants are nonconstant; arbitrary source-origin jet depth does
 not algebraize an exact Keller pair.  Root extraction from `c^2,c^3` is false;
 the live bridge is a single-pair, source-global degree-nine/mate obstruction.
 See `research/r30-general-polar-rules/frontier-e4-conductor-defect-20260920/`.
+
+## Contact-ideal and Hermite-absorption controls (20 September 2026)
+
+Independent Luna replay records two scoped boundaries. For
+`Psi=v^2+s^4(1+c*v)`, the first seven contact coefficients vanish while the
+polar ideal has gcd one and the eighth coefficient is `c^2`; hence
+nonresonant triangularity plus Euler resonance is not a finite-determinacy
+theorem without a post-resonant order/leakage rule and Newton-chart
+hypotheses. In the literal q3 `[2,2,1,1]` packet, the order-six residuals at
+the two double roots have a nonzero difference, excluding a constant newest
+band, but a degree-one band interpolates them. These controls do not close q3
+or JC2; the remaining bridge is a source-uniform native support/degree
+theorem. See the two review packets under
+`research/r30-general-polar-rules/`.
