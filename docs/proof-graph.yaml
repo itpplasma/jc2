@@ -4545,6 +4545,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-zariski-main-boundary-class-group.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-zariski-main-boundary-class-group-luna-review.md
 
+- id: R30_Y2_TARGET_PULLBACK_NORM_MATRIX
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/169-target-pullback-norm-matrix-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_ZM_BOUNDARY_CLASS_GROUP]
+  statement: "For one actual irreducible target pullback, the source factors, missing-boundary valuations, divisor classes, residue degrees, norms, and canonical/residue divisor satisfy the corrected identities (N1)–(N6), with signed valuations and scalar normalization retained."
+  result: "Fresh Luna review passes the divisor decomposition, weighted row sums, class relation, residue-degree norm formula, scalar-corrected norm product, and reflexive volume-divisor identity with conductor/infinity scope."
+  boundary: "Necessary matrix identities only. No effective-norm or sign inequality, no exclusion of the HK-style signed survivor class, and no JC2 conclusion."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/169-target-pullback-norm-matrix.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/169-target-pullback-norm-matrix-luna-review.md
+
 - id: R30_BOUNDARY_RECTIFIED_NORMAL_FORM
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md
