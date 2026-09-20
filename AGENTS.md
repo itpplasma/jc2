@@ -21,10 +21,12 @@ This guide governs model routing; older model assignments are historical.
 - Research/Goal Mode: inspect current main and PLAN; read
   `docs/agent/research-workflow.md`; use
   `python3 scripts/proof_context.py --frontier --deps 1` or exact node queries.
-  For the PLAN-named U1-U4 mathematical tasks, read the relevant section of
-  `research/r30-general-polar-rules/uniform-bridge-guidance-20260919.md`.
-  This is author guidance pending review, not an additional live dashboard.
-  During a planned graph migration also query the PLAN-named tasks directly.
+  Select work from the current PLAN red parents or yellow execution tasks, then
+  read the exact graph dependencies, route-ledger controls and relevant source
+  notes for that task. Historical package labels are not live assignments.
+  `research/r30-general-polar-rules/uniform-bridge-guidance-20260919.md` is
+  author guidance pending review and may be consulted where its objects match
+  the current task; it is not an additional dashboard.
 - Whole-project audit: expand into history deliberately, not every cycle.
 ## Luna Max execution and review
 Use Luna Max for coordination, parallel mathematical research, CAS, repairs
@@ -39,15 +41,20 @@ Luna Max review stays standard and is always done (`review:`). The cross-model
 independent review by another model (`cross_model_review:`) covers only the
 live dependency set (`scripts/live_dependency_set.py`) and, complete, gates
 publication. Neither review blocks author-proof progress or Lean formalization.
-## Astra Max escalation
-Astra Max is for invention/replanning, NEVER the referee. Escalate after
-materially different Luna attempts and a repair/review cycle fail on the same
-task, or when an exact control defeats the central plan and a genuine pivot is
-needed. A routine error or one timeout is not a strategic failure.
-Send the exact open implication, established inputs, controls, failed methods
-and requested new idea. Route every Astra result back through fresh Luna Max
-review. If escalation is unavailable, record the packet and continue useful
-independent tasks; do not claim a consultation occurred.
+## Astra Max invention and escalation
+Astra Max is for invention/replanning, NEVER the referee. New proof
+architecture, a universal theorem aimed at a PLAN red parent, or a genuine
+pivot may be assigned to Astra directly; no prior Luna failure is required.
+For a bounded execution task that should normally be within Luna's scope,
+escalate only after materially different Luna attempts and a repair/review
+cycle fail, or when an exact control defeats the current mechanism. A routine
+error or one timeout is not a strategic failure.
+Send Astra the exact open implication, established inputs, controls, failed
+methods when relevant, and the requested new mathematical object. Route every
+Astra result back through fresh Luna Max review. Astra should not be used as an
+"independent audit" of its own results. If escalation is unavailable, record
+the packet and continue useful independent tasks; do not claim a consultation
+occurred.
 ## Mathematical discipline
 Keep the repository evidence classes and explicit unresolved dependencies.
 Unreviewed results may guide conditional exploration, never certified closure.
