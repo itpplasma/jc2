@@ -1,6 +1,6 @@
 # JC2 live plan
 
-Updated 20 September 2026. **Unrestricted JC2 is OPEN.**
+Updated 20 September 2026 at `main@7558a58d`. **Unrestricted JC2 is OPEN.**
 This is the sole live strategy/task dashboard. `docs/proof-graph.yaml` records
 evidence and dependencies; `docs/route-ledger.md` records dead ends, controls
 and route history; `AGENTS.md` governs model routing. Fetch current `main`
@@ -11,7 +11,6 @@ Either prove every `P,Q in C[x,y]` with `J(P,Q) in C*` is a polynomial
 automorphism, including the inverse identities in `docs/target.md`, or exhibit
 an explicit characteristic-zero polynomial Keller nonautomorphism with a
 rigorous noninvertibility certificate.
-No intermediate milestone is the objective.
 ## Coordinator verdict
 The programme now has **three serious proof architectures**, plus the explicit
 counterexample lane. None is complete.
@@ -20,12 +19,8 @@ Color convention:
 - **YELLOW** = viable route with substantial reviewed machinery, but at least
   one source-uniform or legal-descent bridge is still missing.
 - **RED** = the first genuinely universal theorem still needed for that route.
-Current programme-level estimate for obtaining a complete proof from the present
-architecture: **about 25%**, with a rough subjective range **15--35%**. This is a
-strategy/confidence estimate only, not mathematical evidence and not a proof
-status.
-The estimate should move sharply only when a red parent is removed, not because
-more bounded cases or compatible identities are accumulated.
+Current programme-level estimate: **about 25%** (rough range **15--35%**),
+planning metadata only. Move it sharply only when a red parent is removed.
 ## Secure foundations
 1. **GREEN — actual nonproper-source setup.** Reviewed reductions supply the
    finite normalizer/source record, retained and missing divisors, and an actual
@@ -78,6 +73,9 @@ more bounded cases or compatible identities are accumulated.
    power-sum cancellation, and fixed-`(P,B)` repair can imitate much of the
    desired structure without proving JC2. The final step must therefore use a
    genuinely Keller-specific and source-global invariant.
+
+   Recent both-polar/contact/RNS/embedded-row audits are scoped controls only;
+   none supplies an arbitrary-source adapter or removes a red parent.
 ## Viable proof tracks
 ### A. Native Keller / trace endgame — YELLOW, red parent A0
 **Red parent A0:** prove that an actual Keller source cannot support the M1
@@ -145,9 +143,10 @@ The most viable consumers are:
   two-section and branch-separated identities to a global selector/transition
   contradiction.
 - **C2 source-labelled monodromy/filling:** abelian and nilpotent/subnormal
-  cases are already dead. Analyze the remaining nonnilpotent/nonaffine
-  monodromy using the actual transported retained words and infinity relations,
-  not anonymous cover data.
+  cases are already dead. The cyclic-complement ramified-sheet obstruction is
+  now isolated and reviewed at the nodal-cubic calibration; analyze the
+  remaining nonnilpotent/nonaffine monodromy using the actual transported
+  retained words and infinity relations, not anonymous cover data.
 - **C3 affine characteristic-two residual:** the reviewed affine route is
   reduced to narrow boundary profiles; exclude or realize those profiles on a
   complete polynomial Keller source, including rank-zero/`e>=3` and infinity
@@ -184,6 +183,7 @@ For execution/refinement work, highest-value yellow tasks are:
 - retained symbolic-ideal base change and global section transitions;
 - complete source-labelled filling/transport for nonabelian monodromy;
 - characteristic-two residual profiles.
+
 ## Dead routes that must not be reopened unchanged
 - both-polar exclusion from highest weighted forms alone;
 - fixed-`(P,B)` RNS repair/descent inside `C[P,B]`;

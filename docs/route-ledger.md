@@ -3225,6 +3225,20 @@ contributes a nontrivial cycle, contradicting transitive cyclic monodromy.
 The corollary is explicitly restricted to the ramified sector; the
 unramified cyclic case is handled separately by the abelian-monodromy node.
 
+## Y2 cyclic-complement ramified-sheet obstruction (20 September 2026)
+
+The nodal-cubic argument has been extracted as a reusable theorem: whenever
+the **entire** nonproper/branch curve has cyclic affine complement, the actual
+finite-normalizer complement cover is connected and etale, and a generic
+meridian has both a retained fixed sheet and a genuinely ramified missing
+cycle, transitive cyclic monodromy is impossible. The new checker replays the
+nodal-cubic parametrization, discriminant, Tietze presentation
+`<a,b | a=b,[a,b]> = Z`, and mixed-versus-full permutation cycles for
+degrees 3--8. This is a source-global Y2 mechanism, not another nodal-cubic
+case calculation. Its first open bridge is a cyclic-complement/source adapter
+for arbitrary Keller records, or a replacement using nonabelian filling.
+See `frontier-survivor-gluing-20260919/185-y2-cyclic-complement-obstruction/`.
+
 ## Y2 boundary-map rigidity (20 September 2026)
 
 At the reviewed root-normalizer scope, a smooth missing line has a
