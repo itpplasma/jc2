@@ -535,3 +535,26 @@ The active order is now:
 Do not send rejected entries back into the persistent discovery queue without
 the stated reopen condition. In particular, false-premise entries 24, 30, 32
 and 33 are hard stops, not low-priority ideas.
+
+<!-- JC2-CRITICAL-REVIEW-20260920:docs/unorthodox-ideas.md -->
+## Critical-review response — proposal dispositions (20 September 2026)
+
+This is not a second task queue. These dispositions correct the uploaded
+review, while PLAN selects actual work.
+
+| Proposal | Disposition | Exact next admission condition |
+|---|---|---|
+| One numerical passport replaces all source algebra | REPAIR | Decorate it with actual maps, polynomial modules, pole bounds and coefficient data; numerical counts alone lose trace coefficients. |
+| General Euler budget | IMPORT / COMPARE | Map Orevkov Lemma 4.2 variables to the actual finite normalization before claiming a new E2 extension. |
+| Cusp monodromy at mu=5,6,7 | CALIBRATION ONLY | Chau 1999 excludes this entire nonproper locus for polynomial Keller sources; diagnose omitted source constraints in an abstract survivor. |
+| Trace plus fibre RH | BOUNDED TEST | Keep R_aff on non-Keller controls and justified higher trace powers; demonstrate a new mixed coefficient relation. |
+| Force restricted primitive / finite orbit / SV by restating it | PARK | Exhibit an independent source theorem with a distinguishing valid control. |
+| Ban Weyl research from JC2=>DC1 | REJECT NO-GO | A reverse known arrow is not an impossibility proof. New unconditional producer and lawful dimension transfer still required. |
+| Raw E infinity defect forces scalar obstruction | REJECT / REVIEW CONTROL | E03 supplies a trace-zero bounded-repair countercontrol; keep the exact scalar projection and test nonzero-residue source data. |
+| D0 decoder symmetry must fail to preserve target | REJECT | Gal(L/K) fixes the target field E subset K pointwise; nonnormality of L/E is a different issue. |
+| A bounded test failure refutes the whole K1 programme | REJECT | State the tested formulation; preserve other reopen conditions. |
+
+Retain protected unrestricted invention and exact construction. Cheap/local
+models may originate ideas and objects, but independent review comes from a
+separate qualified checker; do not assign them authority to certify Astra.
+<!-- END JC2-CRITICAL-REVIEW-20260920 -->
