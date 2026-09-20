@@ -80,9 +80,12 @@ original-source module with bounded corrected transport. These strengthen the
 finite/bounded side but do not force horizontality of the nonzero residue
 quotient or a universal polynomial repair.
 
-Fresh C0/14--15 are **AUTHOR-PROOF** and require one focused paired review.
-Packet 14 claims every C[P]-linear map on a finite saturated source module has
-a finite-order polynomial D_q-differential realization. Packet 15 then uses
+Packet 14 is now **INDEPENDENT-PASS-WITH-SCOPE** after focused Luna review:
+every C[P]-linear map on a finite saturated source module has a finite-order
+polynomial D_q-differential realization. Its scalar root-budget supplement is
+restricted to target-only operators preserving the full formal lattice, and
+does not apply to packet12's module connection. Packet 15 remains
+**AUTHOR-PROOF** and requires its own fresh review. Packet 15 uses
 formal adjunction to produce a SINGLE polynomial multiplier reaching arbitrary
 relative classes and computes the exact transported bounded defect:
 

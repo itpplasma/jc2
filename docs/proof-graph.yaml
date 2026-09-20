@@ -8707,15 +8707,17 @@ nodes:
   - research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md
 
 - id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-astra-finite-order-source-realization-luna-review.md
   lane: E
   statement: Every C[P]-linear map on a finite free base-saturated source module has a finite-order polynomial
     D_q-differential realization, with the packet's explicit all-fibre order bound.
-  boundary: No Lambda vanishing, bounded primitive, derivation, or left D_q-divisibility follows. Fresh independent
-    review is required before using this as a no-go for differential representability.
+  boundary: The scalar root-budget supplement applies only to target-only scalar operators preserving the full formal
+    coefficient lattice; it is not a module-connection or finite-bounded-space theorem. No Lambda vanishing, bounded
+    primitive, derivation, left D_q-divisibility, or E/C0/JC2 closure follows.
   files:
-  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-all-fibre-polynomial-differential-interpolation.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-astra-finite-order-source-realization.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-astra-finite-order-source-realization-luna-review.md
 
 - id: B0_20260920_CUSP_NONPROPER_RAMIFICATION_AUTHOR
   status: AUTHOR-PROOF
