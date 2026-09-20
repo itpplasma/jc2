@@ -16,7 +16,7 @@ This is a focused unblock phase. Only two mathematical lanes are active:
 The retarget is evidence-driven. The irreducible coprime nodal m'=1 class is
 now independently excluded by Nori plus the reviewed abelian-complement
 theorem, and the two-component torus-link family is excluded for every k and
-covering degree under its marked source adapter. In contrast, hostile B0
+covering degree under its marked source adapter. In contrast, stress-test B0
 controls show that its remaining adjunction sign cannot follow from one-factor,
 boundary-degree, or any fixed finite Keller-jet argument; it requires a
 JC2-strength global whole-plane mechanism.
