@@ -6221,6 +6221,75 @@ nodes:
   - research/r30-general-polar-rules/frontier-monodromy-global-20260920/04-full-source-arbitrary-depth-unramified-controls.md
   - research/r30-general-polar-rules/frontier-monodromy-global-20260920/04-full-source-arbitrary-depth-unramified-controls-luna-review.md
 
+- id: R30_NATIVE_TR_KELLER_UNIT_COORDINATE_RESTRICTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-tr-keller-20260920/00-unit-coordinate-missing-prime-luna-review.md
+  lane: R30-NATIVE
+  statement: "At a missing prime with v(x)>=0>v(y), nonvanishing initial forms of both Keller coordinates are impossible; the same holds after swapping coordinates."
+  result: "The support-minimum argument forces both coordinates into C+x C[x,y], making the Jacobian divisible by x; the exact checker passes."
+  boundary: "Resonant mixed-sign and both-polar places remain; this is not TR-Keller or JC2 closure."
+  files:
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/00-unit-coordinate-missing-prime.md
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/00-unit-coordinate-missing-prime-luna-review.md
+
+- id: R30_NATIVE_TR_KELLER_UNIT_RESIDUE_RESTRICTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-tr-keller-20260920/01-unit-residue-or-contracted-line-luna-review.md
+  lane: R30-NATIVE
+  depends_on: [R30_NATIVE_TR_KELLER_UNIT_COORDINATE_RESTRICTION]
+  statement: "For a mixed-sign missing Keller place with v(x)=0, a nonconstant residue or a constant residue with both specialized coordinates constant is impossible."
+  result: "Distinct y-valuations force the nonconstant-residue case into an automorphism or zero Jacobian; the constant-residue case contracts an affine line."
+  boundary: "The positive-degree constant-residue slice, v(x)>0 resonant slice, and both-polar places remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/01-unit-residue-or-contracted-line.md
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/01-unit-residue-or-contracted-line-luna-review.md
+
+- id: R30_NATIVE_TR_KELLER_WEIGHTED_MIXED_SIGN
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-tr-keller-20260920/02-mixed-sign-weighted-jacobian-luna-review.md
+  lane: R30-NATIVE
+  depends_on: [R30_NATIVE_TR_KELLER_UNIT_RESIDUE_RESTRICTION]
+  statement: "After legal translation to positive mixed-sign weights, the nonzero weighted initial Jacobian has weight W<=0."
+  result: "The support-minimum contradiction and weighted leading-term calculation pass, with an exact symbolic checker."
+  boundary: "W=0, W<0, common-power faces and both-polar places remain; no TR-Keller closure follows."
+  files:
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/02-mixed-sign-weighted-jacobian.md
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/02-mixed-sign-weighted-jacobian-luna-review.md
+
+- id: R30_NATIVE_TR_KELLER_W0_POLAR_INITIALS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-tr-keller-20260920/03-w0-homogeneous-keller-luna-review.md
+  lane: R30-NATIVE
+  depends_on: [R30_NATIVE_TR_KELLER_WEIGHTED_MIXED_SIGN]
+  statement: "The W=0 mixed-sign slice with nonzero weighted initial Jacobian is impossible at a missing Keller place."
+  result: "Weighted-homogeneous constant-Jacobian pairs are only (a x,b y) and (a y,b x), and nonzero branch residues contradict regularity of P,Q."
+  boundary: "Zero initial Jacobian/common-power faces, W<0 branch cancellation and both-polar places remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/03-w0-homogeneous-keller.md
+  - research/r30-general-polar-rules/frontier-tr-keller-20260920/03-w0-homogeneous-keller-luna-review.md
+
+- id: R30_Y2_ALL_TAIL_LOW_INDEX_MONIC_KEY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-monodromy-global-20260920/05-uniform-low-index-monic-key-producer-luna-review.md
+  lane: R30-Y2
+  statement: "For a finite Laurent root chart with coprime positive pole orders and e<=min(m,n), c_m=0 produces a global monic polynomial key whose valuation forces every quasi-finite polynomial pair regular at the place to fail."
+  result: "The Kummer norm truncation, nonconstant transverse residue and monic-basis no-cancellation argument pass; the 178-check replay passes."
+  boundary: "Universal key production for actual Keller missing valuations, noncoprime orders, nonpolar companions and higher Puiseux stages remains open."
+  files:
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/05-uniform-low-index-monic-key-producer.md
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/05-uniform-low-index-monic-key-producer-luna-review.md
+
+- id: R30_Y2_RETAINED_CRITICAL_LOCUS_JET_FAMILY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-monodromy-global-20260920/06-retained-critical-locus-of-the-jet-family-luna-review.md
+  lane: R30-Y2
+  statement: "Every separated invariant first component P=p(x^2y^2-x)+A(y) with p and A nonconstant has an affine critical point."
+  result: "On 2xy^2=1, P_x vanishes and P_y is a Laurent derivative with nonzero constant and leading coefficients; the note04 family has critical polynomial 4t^5 A_D'(t)-1."
+  boundary: "This excludes only the fixed invariant/separated family; arbitrary invariant and non-invariant source coverage remains open."
+  files:
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/06-retained-critical-locus-of-the-jet-family.md
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/06-retained-critical-locus-of-the-jet-family-luna-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

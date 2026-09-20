@@ -3115,3 +3115,40 @@ finite-depth Jacobian-one jets, even with the complete normalization and
 boundary data, do not realize the characteristic-two Keller profiles or imply
 a global Keller map. Each depth uses a different pair; no unrestricted
 source-level conclusion follows.
+
+## Native TR-Keller mixed-sign restrictions (20 September 2026)
+
+Luna independently passes packets 00--03. At a mixed-sign missing place,
+nonresonant support minima, nonconstant residues, contracted constant-residue
+lines, and every W\ge0 nonzero weighted initial Jacobian are excluded. The
+exact checkers pass. The common-power, W<0 branch-cancellation, positive-degree
+constant-residue and both-polar classes remain open; this is not TR-Keller
+closure.
+
+## Y2 all-tail low-index monic key (20 September 2026)
+
+The all-tail Kummer norm packet has an independent PASS WITH SCOPE. For
+coprime polar orders with (e\le\min(m,n)), exactness gives (c_m=0), the
+truncated norm supplies a monic key with nonconstant transverse residue, and
+the monic polynomial basis forces failure of quasi-finiteness. The 178-check
+replay passes. Universal production for every actual Keller missing valuation,
+noncoprime orders, nonpolar companions and higher Puiseux stages remain open.
+
+## Y2 retained critical locus of the jet family (20 September 2026)
+
+The separated invariant family (P=p(x^2y^2-x)+A(y)), with both parts
+nonconstant, has an independently verified affine critical point on
+(2xy^2=1). This closes completion attempts that keep the note04 first
+component fixed, including every finite depth. It does not cover arbitrary
+invariant or non-invariant first components and is not a universal Keller
+obstruction.
+
+## Native both-polar leading-form closer (20 September 2026)
+
+The proposed both-polar shortcut is refuted by its own exact control. For
+H=y^2-x^3-2x and W=yH^2, the highest forms vanish at the selected torus
+direction, but the claimed identity J(H_top,W_top)=0 is false: the checker
+returns J(H_top,W_top)=-3x^2(y^2-x^3)^2. The full substituted Jacobian has
+valuation zero, so leading-form cancellation cannot by itself force a pole.
+Only the common-power reduction at the stated scope survives; the full
+both-polar Keller exclusion remains open.
