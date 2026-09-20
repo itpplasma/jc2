@@ -20,6 +20,14 @@ claim.**
   normalizer points gives \(\beta_h(d)\ge0\).
 - Factorization of \(h(P,Q)\) and intersection-length additivity give (S4)
   with multiplicities \(a_j\), at the stated coprime zero-dimensional scope.
+- The sharper intrinsic identity is
+  \[
+  \beta_h(d)=\sum_{q\in E\cap g^{-1}(V(h,d))}
+  \length_{\bar B_q}\bar B_q/(h,d).
+  \]
+  It is valid for nontransverse slices. Conductor/different terms appear only
+  after replacing these local scheme lengths by normalized boundary-curve
+  intersections; projective infinity remains separate.
 - The claim that beta has a target-independent leading affine degree is not
   established. Infinity and conductor corrections can contribute, so only
   the local-length definition is unconditional.

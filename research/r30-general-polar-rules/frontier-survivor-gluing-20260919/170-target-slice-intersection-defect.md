@@ -46,6 +46,21 @@ points of \(V(h,d)\), etaleness gives the scoped formula
 \ell_{\mathbf C}\bigl(A_p/(h,d)\bigr). \tag{S3}
 \]
 
+Equivalently, if \(Z=V_A(h,d)\) and \(E=\bar X\setminus X\), the intrinsic
+scheme-theoretic formula is
+
+\[
+\boxed{\;
+\beta_h(d)=
+\sum_{q\in E\cap g^{-1}(Z)}
+\length_{\bar B_q}\bigl(\bar B_q/(h,d)\bigr).
+\;} \tag{S3'}
+\]
+
+This remains valid for nontransverse \(d\). Replacing (S3') by an
+intersection on a normalized boundary curve introduces conductor/different
+corrections; at infinity, projective intersection terms must also be kept.
+
 If \(h(P,Q)=c\prod_j\rho_j^{a_j}\) is the factorization in \(B\),
 quasi-finiteness gives coprimality of the source factors with \(d(P,Q)\),
 and intersection-length additivity yields

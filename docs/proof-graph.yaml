@@ -4563,7 +4563,7 @@ nodes:
   lane: R27-G
   depends_on: [R30_Y2_TARGET_PULLBACK_NORM_MATRIX]
   statement: "For one actual quasi-finite Keller source and a coprime zero-dimensional target slice (h,d), finite-flat normalization length equals the retained source intersection length plus a nonnegative missing-fiber defect beta_h(d)."
-  result: "Fresh Luna review passes the finite-flat length identity, finite source quotient, nonnegative deleted-boundary defect, and factor-intersection additivity at the stated scope. The unconditional object is the local-length beta, not an affine degree or leading-growth formula."
+  result: "Fresh Luna review passes the finite-flat length identity, finite source quotient, nonnegative deleted-boundary defect, and factor-intersection additivity at the stated scope. A follow-up exact audit identifies beta with the intrinsic local scheme-theoretic intersection over the omitted boundary; conductor/different corrections appear only after normalization, and the unconditional object is not an affine degree or leading-growth formula."
   boundary: "The terminal implication beta_h(d)=0 for every generic slice is unproved and is another form of the same-source missing-boundary obstruction. Infinity, conductor, singular-slice and nonreduced corrections remain explicit."
   files:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-target-slice-intersection-defect.md
