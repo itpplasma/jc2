@@ -86,13 +86,13 @@ weighted ratio. The normalization cancellation and the one-degree conclusion
 are valid once that clause is stated with its hypotheses.
 
 An exact one-place target control attains this one-degree loss on arbitrarily
-many same-slope components. Therefore the only terminal B0 task is to use
+many same-slope components. Therefore the remaining B0 task is to use
 additional same-source literal Keller/RNS structure to prove
 
     D=sum_alpha m_alpha d_alpha<=mu-2,
 
 or an equivalent contradiction such as `R_fin=0`. Another compatible
-componentwise loss is not enough. The intended attack is a simultaneous
+componentwise loss is not enough. The intended approach is a simultaneous
 next-coefficient/common-prefix theorem across all `G_alpha`, followed by
 vertical review of the complete chain.
 
