@@ -329,6 +329,10 @@ bounded queue. Current distinct assignments are:
 - peripheral-saturation obstruction: reviewed at scope in
   `boundary-torsion/16-luna-review-peripheral-saturation.md`; next prove its
   subgroup-saturation adapter for one new full marked factorization;
+- cuspidal/multicomponent complement batch: representative replays are
+  reviewed as exact computation only in
+  `torsion/07-luna-review-cuspidal-multicomponent-computation.md`; retain the
+  finite-degree and source-label limits and do not promote it to C coverage;
 - independent specification/code review of the filling controls:
   `C/05-luna-review-filling-checker.md`;
 - arbitrary-component and arbitrary-infinity Nori intersection/genus ledger:
