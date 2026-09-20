@@ -36,7 +36,7 @@ scope review is required before load-bearing use; cross-model review gates
 publication under the repository workflow.
 
 The formal mirror `../jc2-formal` now has a Current-C intake at
-`main@3549279`: a kernel-checked peripheral-saturation lemma, an explicit
+`main@c131905`: a kernel-checked peripheral-saturation lemma, an explicit
 source-labelled marked-cover carrier, and a conditional degree-one assembly.
 Its source-to-cover producer and universal incompatibility remain explicit
 open hypotheses; this mirror is plumbing, not a JC2 proof. Keep research
