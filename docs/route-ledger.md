@@ -2282,6 +2282,15 @@ cancellation do not supply this identity. The Keller-specific trace bridge
 remains OPEN; these controls are non-Keller negative controls, not
 counterexamples.
 
+Luna Max's independent review 139 now marks the smooth-divisor
+residue/volume-form route **REFUTED WITH SCOPE**. In the one-axis completed
+ring `C[[u,v]][1/u]`, every pure Laurent top form is exact, including the
+`u^(-1) du wedge dv` endpoint pole; only mixed-negative node coefficients are
+killed by the two-axis projector. The exact `F_m=(x,xy^m+y)` family remains a
+non-Keller stress test, not a counterexample. The local route is retired; the
+open Keller-specific trace bridge must use source multiplication or global
+compactification data.
+
 Luna packet 140 and independent reviews 141--142 make two scoped additions.
 First, the audited globally minimal-source front end supplies the q=3
 consumer's H1/H2 data when its parameters genuinely match
