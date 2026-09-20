@@ -361,14 +361,23 @@ conductor formula is unnecessary here.
 At every zero of \(\psi'\), the numerator in (6.1)--(6.2) must vanish to
 sufficient order. This recovers Section 4 and records multiplicities.
 
-## 7. A useful one-critical-value corollary
+## 7. A useful one-normalization-value corollary
 
-Suppose the singular locus of \(D\) has only one point in the affine curve.
-Then every finite critical point of \(\psi\) maps to one normalization value
-\(t_0\).
+Let
+\[
+\Sigma_D:=\nu^{-1}(\operatorname{Sing}D)\subset\widetilde D=\mathbf A^1_t.
+\]
+Section 4 proves that every finite critical value of \(\psi\) belongs to
+\(\Sigma_D\).
 
-After affine changes of \(z\) and \(t\), a polynomial with only one finite
-critical value is a pure power:
+Suppose now that \(\Sigma_D\) consists of a SINGLE normalization point
+\(t_0\). This holds, for example, when the affine singular locus consists of
+one unibranch singularity. It does NOT follow merely from saying that \(D\)
+has one singular target point: a node has two normalization preimages.
+
+Under the stated single-normalization-point hypothesis, every finite critical
+point of \(\psi\) maps to \(t_0\). After affine changes of \(z\) and \(t\), a
+polynomial with only one finite critical value is a pure power:
 \[
 \boxed{
 \psi(z)=\alpha(z-\beta)^{f_E}+t_0
@@ -383,14 +392,14 @@ of \(\psi\). If \(\psi\) had two distinct roots, its logarithmic derivative
 =
 \sum_i\frac{m_i}{z-a_i}
 \]
-would have a numerator of degree at least one whose zeros are not roots of
+would have a numerator of positive degree whose zeros are not roots of
 \(\psi\), producing an additional critical point with nonzero critical
 value. Hence \(\psi\) has one root, proving (7.1).
 
-Therefore in the one-affine-singularity sector the tangential cover is
-cyclic in the boundary coordinate. This gives a concrete finite family for
-the next source/Jacobian compatibility test rather than an arbitrary
-degree-\(f_E\) polynomial.
+Therefore in the single-singular-normalization-value sector the tangential
+cover is cyclic in the boundary coordinate. For a multibranch singularity,
+or several singular points, the finite critical-value set is the full set
+\(\Sigma_D\) and no pure-power conclusion is asserted.
 
 This corollary is about the tangential map \(E\to\widetilde D\), not the
 normal ramification \(e_E\) and not a claim that the full finite cover
@@ -428,7 +437,7 @@ The next exact tasks are:
    of \(D\) at its actual source scope;
 2. insert the reviewed missing-sheet/correction budget to bound the total
    degree of \(r c\);
-3. in the one-singularity branch use (7.1) to test the cyclic tangential cover
+3. in the single-singular-normalization-value branch use (7.1) to test the cyclic tangential cover
    against the normal index \(e_E=k-a+\sigma\) and the Keller volume identity;
 4. handle deeper resonance, where E-GENERIC/09's first corrected residue is
    constant.
@@ -441,7 +450,7 @@ Fresh Luna obligations:
 4. test the smooth-image implication without importing the affine-line
    consumer into the theorem;
 5. check the normalization factorization and pole-cancellation statement;
-6. stress-test the one-critical-value power-map corollary.
+6. stress-test the single-normalization-value power-map corollary, including a nodal two-preimage mutation.
 
 No universal regular-direction theorem, conductor equality, source-velocity
 equation, or unrestricted JC2 conclusion is claimed.
