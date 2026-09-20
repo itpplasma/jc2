@@ -862,6 +862,17 @@ statements:
     Do not confuse L/K with K/E or import a different pseudo-plane parametrization.
   uses: []
 
+- id: CLT26-BURAU-FINITE-IMAGE
+  paper: chen-lubotzky-tiep-2026
+  cite: "Comment. Math. Helv. 101 (2026), 305-344, Definition 2.7, Lemma 4.1, Theorem 4.3, Proposition 4.4; DOI 10.4171/CMH/600"
+  url: https://ems.press/content/serial-article-files/52481
+  read: primary-statements-and-generator-matrices
+  status: QUOTED-CHECKED
+  statement: Finite Burau specializations supply the full classical images used in C/39.
+  caveats: Existential parameters; no all-parameter claim. C/39's source applicability awaits independent review.
+  uses:
+  - C_20260921_BURAU_FINITE_IMAGE_CONSUMER
+
 - id: NORI83-P327
   paper: nori-1983-zariski
   cite: "Zariski's conjecture and related problems, Ann. Sci. ENS (4) 16 (1983), 305-344, Proposition 3.27, p. 331"

@@ -10437,6 +10437,34 @@ nodes:
   - research/frontier-global-20260920/C/34-regular-perfect-source-euler-exclusion.md
   - research/frontier-global-20260920/C/33-perfect-kernel-boundary-character.md
 
+- id: C_20260921_BURAU_FINITE_IMAGE_CONSUMER
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_HERMITIAN_ORBIT_EULER_EXCLUSION
+  - C_20260920_LOCAL_RETENTION_EULER
+  statement: >-
+    The finite-image specializations supplied by Chen--Lubotzky--Tiep
+    yield actual full unitary projective strata over every field size s>=4,
+    and full split projective actions over every field size q>=7. These
+    natural actions and every transitive finite refinement violate the
+    canonical-quartic source Euler inequality.
+  result: >-
+    C/39 discharges the image/transitivity hypothesis for an infinite
+    actual-specialization family. The generator matrices were matched to
+    the primary source; the projective transitivity and refinement consumers
+    are explicit. The split Euler difference is q^2-2q-5.
+  boundary: >-
+    The literature theorem is existential in its parameter, not an
+    all-parameter classification. Arbitrary permutation representations of
+    the same finite groups need not refine these natural actions. Source
+    Euler and the new applicability argument await independent review;
+    unrestricted B4 and JC2 remain open.
+  files:
+  - research/frontier-global-20260920/C/39-burau-finite-image-consumer.md
+  - docs/literature-statements.yaml
+
 - id: C_20260920_HERMITIAN_ORBIT_EULER_EXCLUSION
   status: AUTHOR-PROOF
   review: pending

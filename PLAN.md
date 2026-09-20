@@ -430,8 +430,11 @@ Connectivity exclusions need that pencil transport; C/35 is unaffected.
   and every finite transitive refinement. The F4 isotropic degree-nine
   boundary is explicitly conjugate to reviewed C/24 at modulus three;
   its rational C4 character excludes every refinement, including degree 27.
-  Actual finite Burau image/transitivity beyond these checked parameters
-  remains a separate gap; preserving a Hermitian form is insufficient.
+  C/39 supplies actual infinite specialization families using the primary
+  Chen--Lubotzky--Tiep finite-image theorem: unitary fields s>=4 and split
+  fields q>=7. Their natural projective orbits and every transitive
+  refinement are excluded at author scope. This is existential in the
+  parameter and does not cover every action of the resulting finite group.
   C/38 extends the regular-perfect Euler bounds to reducible complete
   divisors with explicit active/inactive meridians and incidence assignments.
   It does not force the needed incidence inequality universally.

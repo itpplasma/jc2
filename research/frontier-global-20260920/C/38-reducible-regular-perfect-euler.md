@@ -193,4 +193,3 @@ assignment with `U_sigma<=0`, or enough active meridians to make `L>=2`.
     NON-CLAIMS: inactive meridians need not activate across incidence; no
       fibre connectivity, quotient enumeration, universal C theorem, or JC2.
     NEXT DISTINCT ACTION: source-faithful active-incidence/assignment lemma.
-

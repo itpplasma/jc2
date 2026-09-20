@@ -113,3 +113,20 @@ def check_small_field_rows():
 
 
 check_small_field_rows()
+
+
+def check_split(q):
+    field = GF(q, name="z")
+    lam = field.multiplicative_generator()
+    assert lam != 1
+    project = lambda v: tuple(v/next(x for x in v if x))
+    points = {project(v) for v in VectorSpace(field,3) if v}
+    fixed = sum(project(vector(field,[v[0],v[1],lam*v[2]])) == v
+                for v in points)
+    assert len(points) == q*q+q+1 and fixed == q+2
+    assert len(points)-3*fixed == q*q-2*q-5 > 1
+    print(f"split q={q}: projective size={len(points)}, fixed={fixed}; PASS")
+
+
+for q in (4, 5, 7):
+    check_split(q)

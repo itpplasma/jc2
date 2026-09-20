@@ -30,8 +30,11 @@ integration. Do not restart the parked local/free-model fleet.
 The Sol discovery wave added C/37 (Hermitian projective strata and finite
 refinements, with an exact F4 right-row conjugacy) and C/38 (reducible
 regular-perfect incidence bounds), both author proofs awaiting independent
-review. The highest-information follow-up is an actual finite Burau image
-theorem supplying projective transitivity, not another fixed-field scan.
+review. C/39 now supplies projective transitivity for actual infinite
+specialization families using Chen--Lubotzky--Tiep's finite-image theorem,
+checked in the primary text. Arbitrary parameters and other subgroup
+actions are still outside that result; do not repeat the completed
+natural-projective-orbit calculation.
 C/36 guards against using Kaliman connectivity in an unchanged quartic
 pencil. Claude's new contractible/end-topology packet is separate author
 work; it is not automatically a proof or a decision procedure.
