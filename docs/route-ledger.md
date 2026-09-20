@@ -2704,6 +2704,22 @@ defect is supported over `V=0` in the boundary projection. The exact checker
 and independent Luna review are **PASS WITH SCOPE**. The quotient is not an
 actual retained ideal and supplies no global boundary-constancy obstruction.
 
+## Y2 actual signed-norm control (Luna review 170)
+
+The same literal non-Keller source `F=(x,y+xy^2)` now supplies a direct
+negative control for the proposed effective norm/sign inequality. In
+`N=C[U,V,W]/(W^2+W-UV)`, with `E=(U,W+1)` missing and `R=(U,W)` retained,
+the target factor `V=y(1+xy)` has exact rows `E=(-1,+1)` and `R=(0,0)`.
+The conjugate calculation gives `Norm(y)=-V/U`, `Norm(1+xy)=-UV`, and
+product `V^2`. Fresh Luna Max review is **PASS WITH SCOPE**.
+
+Thus the corrected N1--N6 divisor/class/norm identities, source
+polynomiality, and a retained/missing split do not imply an effective sign
+inequality. The first unsupported bridge is now explicitly Keller-specific:
+signed norm/class identities for an actual source must be supplemented by a
+retained-ideal, `J=1`, or other source-global restriction. The packet is not a
+Keller source and gives no JC2 conclusion.
+
 ## Y3/Y4 source-faithful VK/Hurwitz controls (Luna review)
 
 Two literal polynomial-plane records now pass. The Keller automorphism

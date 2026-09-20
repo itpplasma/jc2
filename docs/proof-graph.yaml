@@ -4569,6 +4569,22 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-target-slice-intersection-defect.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-target-slice-intersection-defect-luna-review.md
 
+- id: R30_Y2_ACTUAL_SIGNED_NORM_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_TARGET_PULLBACK_NORM_MATRIX, R30_Y1_ACTUAL_NONPROPER_SOURCE_RECORD_CONTROL]
+  statement: "Replay the corrected signed divisor/class/norm identities on the same literal quasi-finite nonproper source and test whether they imply an effective boundary sign inequality."
+  result: "For F=(x,y+x*y^2), the target factor V=y(1+x*y) has exact missing/retained valuation rows (-1,+1) and (0,0), while Norm(y)=-V/U, Norm(1+x*y)=-U*V, and the product is V^2. Independent Luna review passes the quotient-relation derivation, target row sums, norm calculation, and mutation controls."
+  boundary: "Deliberately non-Keller control only. N1--N6, source polynomiality, and a retained/missing split do not imply an effective sign inequality; any exclusion must add J=1 or another source-global restriction. The arbitrary Keller adapter, retained-ideal bridge, and JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/170-y2-actual-signed-norm-control.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/check_y2_actual_signed_norm_control.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/y2-actual-signed-norm-control.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/y2-actual-signed-norm-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/check_y2_actual_signed_norm_control.py
+
 - id: R30_BOUNDARY_RECTIFIED_NORMAL_FORM
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md

@@ -2972,3 +2972,20 @@ R30_Y1_ACTUAL_NONPROPER_SOURCE_RECORD_CONTROL:
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-review/168-y1-actual-nonproper-review.md: 887695d44e509707e11120d43257389bf15c151c929d03f73fe09783b420ec3f
   provenance: gate-run
   result: PASS
+
+R30_Y2_ACTUAL_SIGNED_NORM_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/check_y2_actual_signed_norm_control.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_ACTUAL_SIGNED_NORM_CONTROL_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/170-y2-actual-signed-norm-control.md: a88cdb5ea141e02de8c51fc4ff106e3484f4b89ae3de6f672fe57b33a00e16b8
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/check_y2_actual_signed_norm_control.py: ae99a221cd4cf92f3c04d8e4c60169c2cce8d80a8c748db674c43613dd9a2d60
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/y2-actual-signed-norm-control.json: aa4b50bef1a4bd2723745c88d3af6f4a4136272299d167aba888c2bcbab5c224
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/y2-actual-signed-norm-receipt.json: a377a91d634ee8cc50f763c0583e50ab1e59f1033392e4101d6e25cf1ab9ead7
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md: dca409d03037557e35e965346cedf89bf58707d0ffff2ca3f8aaf6cf5fa0404b
+  provenance: gate-run
+  result: PASS
+  seconds: 0.22
