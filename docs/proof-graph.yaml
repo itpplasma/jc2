@@ -4750,6 +4750,22 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/12-conormal-recurrence-luna-review.md
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_conormal_recurrence.py
 
+- id: R30_Y2_HK_QUOTIENT_INVERSE_AUDIT
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/13-hk-quotient-inverse-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_CONDUCTOR_PRIMITIVE_REPLAY]
+  statement: "Audit the displayed W,V inverse in the concurrent HK differential-quotient packet against its own literal source chart."
+  result: "Exact replay refutes the stated inverse: V-t=12t^4s^3+O(s^4) and W-s=ts^2-2t^2s^3+O(s^4). Corrected coefficients z=s-2ts^2+9t^2s^3 and w=t/2-(t^2/2)s+2t^3s^2-11t^4s^3 invert through the checked order; fresh Luna Max review passes."
+  boundary: "This refutes only the displayed chart inverse and therefore suspends the downstream transformed differential/class expansions until repair. It does not refute the abstract completed-quotient idea or make any JC2 conclusion."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/12-luna-hk-quotient.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/13-hk-quotient-inverse-audit.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_quotient_inverse.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/hk-quotient-inverse-audit-receipt.json
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/13-hk-quotient-inverse-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_quotient_inverse.py
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md

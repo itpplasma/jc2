@@ -2710,6 +2710,22 @@ R30_Y2_CONORMAL_RECURRENCE_REPLAY:
   provenance: gate-run
   result: PASS
 
+R30_Y2_HK_QUOTIENT_INVERSE_AUDIT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_quotient_inverse.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_HK_INVERSE_AUDIT
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/12-luna-hk-quotient.md: eccb2bbb381f49f5e1d637455c8c5e2f91df141264c3664b3958e38de695d367
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/13-hk-quotient-inverse-audit.md: 921ae82414ef4154019c131cba0d4bd6a96c6d1c663b8061c8e5bdb036ea5094
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_quotient_inverse.py: 6fd98e9ac1cb6a267e287c2a1fac6fd7c1d5a4ee2bd1d0adad92fcb4ba69cc01
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/hk-quotient-inverse-audit-receipt.json: 5fe1d6e8bcf7631e330c3c25747b3642d4dca147a406137c0e7a9605b51243a0
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/13-hk-quotient-inverse-luna-review.md: 92196abaf41eabd61bc1a55e9e744a111d98050dc7689810f4ef5157b0b487a6
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT:
   cap_seconds: 300
   command:

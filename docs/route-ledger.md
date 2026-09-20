@@ -2546,6 +2546,21 @@ This is finite formal recurrence evidence, not an all-order completion or a
 Keller pair. The first unsupported bridge is from compatible finite conormal
 recurrences to an exact source-global conclusion beyond every W-jet.
 
+## Y2 HK quotient inverse audit (Luna review)
+
+The concurrent HK differential-quotient packet has a coefficient-level defect.
+For its literal chart `x=z^-2, y=z^-3+z+z^6w`, direct expansion gives
+`V=2w+4w^2z+O(z^4)` and `W=z+4wz^2+4w^2z^3+O(z^4)`. Substitution of the
+packet's stated inverse produces `V-t=12t^4s^3+O(s^4)` and
+`W-s=ts^2-2t^2s^3+O(s^4)`. The corrected initial inverse is
+`z=s-2ts^2+9t^2s^3` and
+`w=t/2-(t^2/2)s+2t^3s^2-11t^4s^3`.
+
+The exact checker and fresh Luna Max review are **PASS WITH SCOPE** for this
+refutation. It suspends the transformed differential and quotient-class
+expansions in the concurrent packet until they are recomputed. The abstract
+completed-quotient idea is not refuted, and no JC2 conclusion follows.
+
 The Y4 packet reconstructs the degree-three branch cycles of the literal Y1
 projection (f(y)=y(1-y)/(y^3-2)) from its four simple branch values and
 fixed projective sheets (0,1,infty). The tuple
