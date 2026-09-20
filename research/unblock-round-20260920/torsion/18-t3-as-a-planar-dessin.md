@@ -2,6 +2,14 @@
 
 Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR derivation; not Luna-reviewed. Consumer: note 17, Astra's finite-image programme, PLAN lane C.
 
+**Integration scope notice (21 September).** The source-filling assumptions
+in note 17 failed independent review at the scope recorded in C/58.
+The dessin and quotient computations here, including sections 6--7,
+describe the stipulated longitude-filling model. Computing its group
+exactly does not identify it with `Z_can`: actual missing attachments,
+framings, and retained labels remain required. Preserve the computed
+models as controls, not unconditional source-boundary exclusions.
+
 ## 1. Reformulation
 
 Let h be an irreducible m' = 1 nonproper set of type (r, s), K = T(r, s) its link at infinity, pi = < x, y | x^r = y^s > the knot group, h_K = x^r the fibre, mu_K = y^-1 x the meridian in the discriminant-slice normalization (note 17 section 1; for other (r, s) the meridian is the corresponding word). A transitive rho of degree mu with N = order of rho(h_K) induces a transitive action of pi / < h_K > = Z/r * Z/s on the D = mu/N base sheets. Define the bipartite map (dessin) M(rho): black vertices the < xbar >-orbits, white vertices the < ybar^-1 >-orbits, edges the base sheets, faces the cycles of sigmabar = ybar^-1 xbar (faces of a dessin for the pair (xbar, ybar^-1) are the cycles of the inverse product, conjugate to sigmabar). Euler's formula for the map, V - E + F = 2 - 2g, is exactly note 17's genus formula n_r + n_s - D + tbar = 2 - 2g. Hence:

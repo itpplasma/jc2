@@ -2,6 +2,15 @@
 
 Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR-PROOF plus exact computation (`t3_seifert.g`, `t3_lowindex.g`); not Luna-reviewed. Consumer: notes 11, 12; PLAN lane C.
 
+**Integration scope notice (21 September).** Independent review
+`../../frontier-global-20260920/C/58-luna-review-seifert-source.md`
+returns FAIL WITH SCOPE for the source-to-filling inference below.
+One place at infinity does not establish smooth disc caps, zero framing,
+or the use of every meridian-fixed sheet as retained. The arithmetic and
+group computations remain conditional on those missing source inputs.
+The historical author derivation is preserved below; no reported filling
+is yet identified with the actual canonical source boundary by this note.
+
 ## 1. The end at infinity
 
 Let h be a dual-of-graph curve of type (k-1, k) (one place at infinity, Puiseux type (k-1, k)), so its link at infinity K = h cap S^3_R is the torus knot T(k-1, k), and E_K = S^3_R minus N(K) is Seifert fibred over the disc with two cone points of orders k-1 and k, with regular fibre h_K = (k-1)k mu_K + lambda_K in the basis (meridian, 0-framed longitude) of the boundary torus. By the affine Lefschetz theorem (A^2 minus h is Stein, the distance function has critical points of index at most 2, so the part outside a large ball carries pi_1 onto the whole), pi_1(E_K) -> pi_1(A^2 minus h) = B_k is onto; the meridian mu_K maps to a half-twist sigma and the fibre h_K to the full twist Delta^2 (the weighted C^*-action on the (a_1, a_0)-plane with weights (k-1, k) is the scaling of the roots). For k = 4 the cores of the two exceptional fibres map to x = sigma_1 sigma_2 sigma_3 sigma_1 (x^3 = Delta^2, the Z/3-symmetric polynomials x^4 + a_1 x) and y = sigma_1 sigma_2 sigma_3 (y^4 = Delta^2, the polynomials x^4 + a_0).

@@ -384,13 +384,21 @@ Euler-to-weight adapter remains a separate open task. C/62 passes the
 general local source-Euler formula and supplies the cusp compatibility
 argument, with an empty-retained-set repair to its affine-family suffix.
 The repair and actual global marked transport still require closure.
+C/63 independently replays the quartic words and supplies the explicit
+C/30 path/label repair. The standard centralizer identification is being
+checked separately. C/64 derives the general graph-dual Euler/support
+identity conditional on full peripheral-centralizer image; an all-degree
+normalization-bundle argument for that image is in discovery.
 
 C/58 rejects the source-filling bridge in torsion/17 at the recorded scope.
 One place at infinity does not supply smooth disc caps or zero framing,
 and incompressibility need not survive other fillings. Conditional Seifert
 arithmetic survives, but the source exclusions and dependent torsion/18
 dessin interpretation require actual attachment data. A slope-independent
-boundary-piece obstruction is being investigated separately.
+boundary-piece obstruction is proposed in C/65 and under fresh independent
+review. Its new relative-neighborhood and missing-prime incidence claims
+are not supplied by the earlier C/03 review. Fable's newer exact filling-group
+computations still require the missing framing and source attachment data.
 
 The user's latest instruction selects bounded **Sol-low proof discovery**
 in distinct scopes. A separate process handles new reviews; do not duplicate

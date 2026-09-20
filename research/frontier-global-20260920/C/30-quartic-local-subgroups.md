@@ -120,6 +120,27 @@ local subgroup*, not merely the fixed points of the C21 longitudinal word
 around the normalization parameter.  In particular the node test uses both
 branch labels, and the two cusp tests use the transported pairs above.
 
+For the C/31 source formula, choose its transported branch labels using
+exactly the connectors and positive local squares (2) above. At a smooth
+slice point the square is a positive normal meridian; transporting its
+retained sections to the anchor gives its actual retained set. If C/21's
+peripheral group equals the full centralizer, C/52's conjugator-independent
+set `R_s` equals this transported set for the displayed word `s`.
+
+For each cusp pair `(s,t)`, a sheet fixed by the entire local group extends
+to a degree-one section over the local ball by C/31. On that section the
+missing locus is divisorial. Its status along the punctured irreducible cusp
+branch is constant, so the two slice points impose the same retained test.
+Writing `S_q` for the one analytic branch test and `L=Fix(rho(<s,t>))`,
+
+    L intersect S_q = L intersect R_s = L intersect R_t.
+
+Thus the actual cusp count is `|R_s intersect R_t|`. At the node the two
+analytic branches supply the two separate tests directly. This is the
+source-path compatibility repair from the independent marked-transport
+review; its use remains conditional on the centralizer equality and the
+reviewed local normalization argument, not just the computed word table.
+
 This note does not itself assert the global source purity/Euler formula or a
 cover exclusion.  It supplies the missing marked local subgroup input for
 that later test.  It also does not identify local subgroups for an exported
