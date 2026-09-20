@@ -192,7 +192,16 @@ Live C obligations:
   incompatibility theorem;
 - do not promote determinant/torsion growth as a universal mechanism. Plane
   boundary homology makes torsion redundant at maximal source rank, and graph-
-  manifold covers can lose torsion periodically.
+  manifold covers can lose torsion periodically;
+- the new rank-deficit identity is independently reviewed: once C3 fixes
+  `b1=c`, the deficit
+  `2c-chi(Sigma)-rank H1(partial W~)` is exactly the rank of the abstract
+  cover's intersection form. A positive deficit therefore excludes a plane
+  source. The 11104-cover nodal table is computation-scoped pending independent
+  replay; sampled cells are not proofs;
+- the filled-end `Z_rho=S3` condition remains only a conditional consumer.
+  The source-end relative product identification and complete retained/missing
+  attachment bookkeeping are still unproved.
 
 The universal statement “every admissible nonabelian marked factorization
 violates C1--C5” remains OPEN. What is no longer open conceptually is the
