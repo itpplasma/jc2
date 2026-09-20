@@ -139,7 +139,6 @@ target shear and is **not** a descent.
 ### C. One-source global gluing / monodromy endgame — YELLOW, red parent C0
 **Red parent C0:** show that all locally legal retained/missing records cannot
 coexist on one polynomial source `A^2` with `J=1`.
-
 The most viable consumers are:
 
 - **C1 retained symbolic ideal / section obstruction:** upgrade the local

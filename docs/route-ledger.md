@@ -3681,3 +3681,43 @@ qualification is therefore part of the theorem. This is a scoped Y1/Y2
 filter, not a source adapter or JC2 closure. See
 `frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/` and proof
 graph node `R30_SMOOTH_COMPANION_RIGIDITY_FILTER`.
+
+## D-HG logarithmic-lift path (20 September 2026)
+
+The high-genus path now has an independent Luna Max review at its stated
+conditional scope. For a smooth projective generic fibre, the semilinear
+boundary-preserving lift is exactly `V=D0+h Dq`, with `h` in `L(E)` and a
+finite Riemann--Roch jet condition at every finite marked point, including
+unramified omitted points. The divisor, degree, injectivity, cokernel and
+split-field descent formulas pass when the full conjugate marked system is
+retained.
+
+The hyperelliptic controls pass as exact negative controls: one family has a
+nonzero full jet obstruction, while an isotrivial family has a unique generic
+lift whose coefficient has an unavoidable `1/r` special-value pole. The
+transvection calculation retires only the bare inference that vanishing
+cycles force a common invariant class. The two universal arrows remain open:
+an actual polynomial Keller source must force the full jet class to vanish,
+and a generic lift must extend across every exceptional parameter on one
+compactification of the original source. See
+`path-d-high-genus-20260920/` and graph nodes
+`R30_DHG_LOGARITHMIC_LIFT_OBSTRUCTION`,
+`R30_DHG_TERMINAL_CONSUMER` and `R30_DHG_EXACT_CONTROLS`.
+
+## Hamiltonian image sieve (20 September 2026)
+
+The proper-power RNS residual has the exact identity
+
+```text
+1-J(U,V) = H^(min(r,s)-1) J(H,W) in J(H,C[x,y]),
+```
+
+so low and resonant monomial coefficients of `1-J(U,V)` vanish. The
+corrected statement uses `1-J(U,V)` in the resonant constant and, for
+`gcd(u,v)>1`, the kernel is `C[x^(u/d)y^(v/d)]`, not `C[H]`. Luna's scoped
+review passes the identity and the coupled recurrence, while explicitly
+rejecting the unsupported step to a legal centralizer peel. The new exact
+checker covers both exponent orderings, primitive/nonprimitive controls and
+the triangular automorphism. This remains a reusable filter, not RNS or JC2
+closure. See `frontier-rns-e-cokernel-sieve-20260920/` and graph node
+`RNS_HAMILTONIAN_IMAGE_SIEVE`.
