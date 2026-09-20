@@ -7,8 +7,8 @@ metadata:
   ruling: PLAN.md
   rule: presence_on_main_is_not_evidence_promotion
   completion_criterion_met: false
-  primary_frontier: R30_POSITIVE_BRANCH_TRACE_KELLER_GAP
-  previous_primary_frontier: R27_Q3_SUBMERSION_COUPLED
+  primary_frontier: AUDIT_20260920_E_NONZERO_RESIDUE_PRODUCER
+  previous_primary_frontier: R30_POSITIVE_BRANCH_TRACE_KELLER_GAP
   counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
   consolidated_from:
@@ -7647,437 +7647,6 @@ nodes:
   - research/frontier-parallel-20260920/D0/16-luna-review-intermediate-branch-closure.md
   checker: research/frontier-parallel-20260920/D0/check_intermediate_branch_closure.py
 
-candidate_bypass_edges:
-- from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
-  to: RNS_RECTANGULAR_RESIDUAL
-- from: RNS_RECTANGULAR_RESIDUAL
-  to: ORIGINAL_DEGREE_ONE
-- from: ARBITRARY_DEGREE_LAST_ROW
-  to: ORIGINAL_DEGREE_ONE
-- from: LEGACY_H9_H10_TO_INVERSE
-  to: INVERSE_THEOREM
-- from: POISSON_BRACKET_ONE
-  via: X2_SURFACE_DECODER
-  to: POISSON_COUNTEREXAMPLE
-- from: P1_R15_PUNCTURE_IMAGE
-  via: P2_R15_BOUNDARY
-  to: ARBITRARY_DEGREE_LAST_ROW
-
-blocked_inferences:
-- id: nonzero_resonance_increment_is_total_obstruction
-  status: REFUTED
-  reason: "Packet 05 computes a difference delta E_n, not the total next residual. A literal native control has E_4=-2 before repair and delta E_4=+2, hence total Theta_4=0. Only the total class can obstruct."
-  imported_from: research/r24-common-prefix/06-resonance-total-class-correction.md
-- id: total_degree_domination_identifies_the_top_dadic_channel
-  status: REFUTED
-  reason: Carry. Reduction modulo D moves unreduced terms into higher channels, so comparing total degrees of the unreduced terms says nothing about which term occupies the top channel. Witness in R19_DADIC_CARRY_FALSIFIER.
-- id: irreducible_fibres_of_P_imply_noncomposite_approximate_root
-  status: REFUTED
-  reason: P = x + (y^2+y)^2, Q = y is an automorphism with all fibres of P irreducible and delta_2(P) composite. Witness in R19_KALIMAN_TRANSFER_FALSIFIER.
-- id: approximate_root_frame_is_an_rns_descent
-  status: REFUTED
-  reason: R16-C0 checkpoint 14 - the monic-y approximate-root statement may not be relabeled a degree-lowering RNS move without an explicit legal source-frame adapter. The frame algebra passed independently; the descent did not.
-- id: kaliman_irreducibility_is_free_inside_rns
-  status: REFUTED
-  reason: Kaliman's reduction composes with a target automorphism and changes degrees; irreducible fibres may not be assumed simultaneously with the RNS normalization or degree minimality without a proved bridge.
-- id: heitmann_corner_families_are_a_constraint
-  status: REFUTED
-  reason: Heitmann's Theorem 2.25 and Corollary 2.26 are submitted without proof from a computer search; they are target lists, not exclusions.
-- id: simultaneous_stripping_preserves_keller
-  status: REFUTED
-  reason: R17 normal-cofactor rigidity - J(U,V)=lambda and J(U+H^r,V+H^s)=kappa cannot both be nonzero constants for nonconstant H.
-- id: repeated_first_face_is_an_independent_restriction
-  status: REFUTED
-  reason: The shared signed face already forces G_P=C(X)^r, so "no simple nonzero root" adds no exclusion; upgrading repeated to perfect power does not cross the frontier.
-- id: corrected_endpoint_pole_implies_original_pole
-  status: REFUTED
-  reason: H=y^2(xy-alpha), P=H^2+1/y, Q=H^3+(3/2)y(xy-alpha) has J=3/2, polynomial Q and a corrected endpoint pole; only P leaves the chart wedge.
-- id: two_sided_lower_defect_is_a_contradiction
-  status: REFUTED
-  reason: The identity map decomposed with H=x^u*y^v attains the extreme defect grades exactly and has the same rank-one lower-critical curve.
-- id: local_symplectic_sheets_imply_conductor_unit
-  status: REFUTED
-  reason: f_1=u,g_1=v and f_2=u+v^n,g_2=v+a are individually symplectic and glue with conductor v^n.
-- id: edge_and_row_identities_alone_close_rns
-  status: REFUTED
-  reason: P=C^r, Q=C^s+Z/(r*C^(r-1)) with C=x(1+xy), Z=y/(1+xy) satisfies bracket one, monomial boundary roots and every edge tower, but has finite poles.
-- id: finite_dual_corpus_yields_support_independent_certificate
-  status: REFUTED
-  reason: Mechanism extraction over all 1005 exact duals finds only the normalization row constant; every correction row depends on the support.
-- id: polynomial_primitive_implies_unramified_projection
-  status: REFUTED
-  reason: P=x+y^d,Q=y has J=1, ramified generic x-projection and an original polynomial primitive.
-- id: finite_jet_incompatibility_closes_poisson
-  status: REFUTED
-  reason: X1/HC2 construct compatible polynomial approximants to arbitrary finite q-adic depth.
-- id: higher_principal_parts_give_new_local_cokernel
-  status: REFUTED
-  reason: P1 computes the unrestricted local differential cokernel as ordinary residue only; higher moments transgress.
-- id: finite_punctures_imply_brieskorn_coherence
-  status: REFUTED
-  reason: P1 produces unbounded higher pole ladders.
-- id: boundary_minimality_gives_universal_lower_bound
-  status: REFUTED
-  reason: P2 forced-minimal identity-map family saturates the available upper/index constraints for unbounded parameters.
-- id: lnd_classification_excludes_all_hamiltonians
-  status: REFUTED
-  reason: U1 uses the LND classification only for LND directions; arbitrary Hamiltonians need not be LND.
-- id: sum_of_brackets_is_single_bracket
-  status: REFUTED
-  reason: X2/X1 explicitly separate bracket width one from a sum representation.
-- id: finite_support_exclusion_is_universal
-  status: REFUTED
-  reason: Exact bounded systems prove only their recorded support/cap.
-- id: rational_darboux_descent_is_polynomial_descent
-  status: REFUTED
-  reason: R13 NC4/NC5 controls remain in force.
-- id: aggregate_residue_replaces_individual_punctures
-  status: REFUTED
-  reason: P1/P2 retain distinct missing places, including same target value and unramified points.
-- id: U4_exact_root_differential_implies_genus_zero
-  status: REFUTED
-  reason: U4 gives regular (4,6) endpoint data with an exact root differential and arbitrarily large normalized root-curve genus; these are not bracket-one pairs.
-- id: U4_arbitrary_divisorial_common_powers_imply_JD
-  status: REFUTED
-  reason: An exact birational divisorial chart of the identity plane map has values (2,3) and regular canonical form, but does not preserve the B_2 bracket or regularity lattice.
-- id: original_transverse_liouville_formula_may_not_be
-  status: BLOCKED-INFERENCE
-  reason: 'The original transverse Liouville formula may not be applied on p1(alpha)=0 without the cluster-trace repair.'
-  imported_from: docs/history/proof-graph-r23.yaml
-- id: homogeneous_row_1_residual_not_always_zero
-  status: BLOCKED-INFERENCE
-  reason: 'The homogeneous row-1 residual is not always zero; delta=1 permits a C^2 mode.'
-  imported_from: docs/history/proof-graph-r23.yaml
-- id: associated_graded_forbidden_indices_not_automatically_zero
-  status: BLOCKED-INFERENCE
-  reason: 'Associated-graded forbidden indices are not automatically zero coordinates of a full Faber expansion.'
-  imported_from: docs/history/proof-graph-r23.yaml
-- id: exact_support_only_faber_countercontrol_shows_that
-  status: BLOCKED-INFERENCE
-  reason: 'The exact support-only Faber countercontrol shows that lower homogeneous pieces of higher modes can force a nonzero forbidden low coefficient.'
-  imported_from: docs/history/proof-graph-r23.yaml
-- id: polynomiality_degree_bounds_for_target_eliminant_do
-  status: BLOCKED-INFERENCE
-  reason: 'Polynomiality and degree bounds for the target eliminant do not exclude the Kummer orbit.'
-  imported_from: docs/history/proof-graph-r23.yaml
-- id: first_row_divisibility_including_p1_0_strongest
-  status: BLOCKED-INFERENCE
-  reason: 'First-row divisibility, including p1=0 in the strongest squarefree even-u sector, does not by itself collapse the target orbit.'
-  imported_from: docs/history/proof-graph-r23.yaml
-- id: local_toric_common_prefix_recentering_not_automatically
-  status: BLOCKED-INFERENCE
-  reason: 'Local toric common-prefix recentering is not automatically a legal polynomial source automorphism.'
-  imported_from: docs/history/proof-graph-r23.yaml
-- id: rootwise_common_prefix_coefficients_need_not_globalize
-  status: BLOCKED-INFERENCE
-  reason: 'Rootwise common-prefix coefficients need not globalize without a proved compatibility/assembly theorem.'
-  imported_from: docs/history/proof-graph-r23.yaml
-- id: finite_target_limits_source_index_one_chau
-  status: BLOCKED-INFERENCE
-  reason: 'Finite target limits, source index one, and Chau divisibility do not exclude target monodromy.'
-  imported_from: docs/history/proof-graph-r23.yaml
-- id: zero_jacobian_simultaneous_polynomial_common_power_control
-  status: BLOCKED-INFERENCE
-  reason: 'A zero-Jacobian simultaneous-polynomial common-power control and nonpolynomial rational Keller Kummer controls must both be survived by any terminal mechanism.'
-  imported_from: docs/history/proof-graph-r23.yaml
-- id: polynomial_approximate_root_h_not_automatically_coordinate
-  status: BLOCKED-INFERENCE
-  reason: 'A polynomial approximate root H_+ is not automatically a coordinate and need not lie in C[P,Q].'
-  imported_from: docs/history/proof-graph-r24.yaml
-- id: formal_toric_recentering_not_automatically_legal_original
-  status: BLOCKED-INFERENCE
-  reason: 'A formal toric recentering is not automatically a legal original-plane polynomial source automorphism.'
-  imported_from: docs/history/proof-graph-r24.yaml
-- id: from_m_b_b_m_0_one
-  status: BLOCKED-INFERENCE
-  reason: 'From A_m B''-B_m A''=0 one may only conclude (A_m,B_m)=h_m(A''/g,B''/g); polynomial tangent removal additionally requires g|h_m.'
-  imported_from: docs/history/proof-graph-r24.yaml
-- id: gcd_b_1_excludes_ramification_but_does
-  status: BLOCKED-INFERENCE
-  reason: 'gcd(A'',B'')=1 excludes ramification but does not exclude nodal/self-intersecting normalization.'
-  imported_from: docs/history/proof-graph-r24.yaml
-- id: c_b_c_w_field_equality_not
-  status: BLOCKED-INFERENCE
-  reason: 'C(A,B)=C(W) is field equality, not the ring equality C[A,B]=C[W] needed for a polynomial embedding conclusion.'
-  imported_from: docs/history/proof-graph-r24.yaml
-- id: local_finite_flat_fiber_length_plus_companion
-  status: BLOCKED-INFERENCE
-  reason: 'Local finite-flat fiber length plus companion intersection is not a contradiction; the cyclic semilocal model realizes it.'
-  imported_from: docs/history/proof-graph-r25-global.yaml
-- id: second_branch_component_forced_but_target_geometry
-  status: BLOCKED-INFERENCE
-  reason: 'A second branch component is forced, but target geometry does not force it to meet the selected node in A^2.'
-  imported_from: docs/history/proof-graph-r25-global.yaml
-- id: isolated_node_branch_finite_branchwise_unit_companion
-  status: BLOCKED-INFERENCE
-  reason: 'In the isolated-node branch, finite branchwise unit-companion jets beyond the common value are locally arbitrary.'
-  imported_from: docs/history/proof-graph-r25-global.yaml
-- id: nonabelianity_support_budget_alone_do_not_contradict
-  status: BLOCKED-INFERENCE
-  reason: 'Nonabelianity and the support budget alone do not contradict the required node transport; the S_(2e) control realizes them abstractly.'
-  imported_from: docs/history/proof-graph-r25-global.yaml
-- id: logarithmic_infinity_divisor_identity_itself_degree_balanced
-  status: BLOCKED-INFERENCE
-  reason: 'The logarithmic infinity divisor identity by itself is degree-balanced; any use of infinity must produce a new relation rather than repeat the known pole correction.'
-  imported_from: docs/history/proof-graph-r25-global.yaml
-- id: local_divisorial_ramification_e_along_removed_selected
-  status: BLOCKED-INFERENCE
-  reason: 'Local divisorial ramification e along the removed selected boundary does not imply that d_i has an e-th root in C(x,y); retained etale preimage primes have valuation one and obstruct such a global Kummer extraction.'
-  imported_from: docs/history/proof-graph-r25-global.yaml
-- id: ker_pi_1_2_delta_z_not
-  status: BLOCKED-INFERENCE
-  reason: 'ker(pi_1(A^2-Delta)->Z) is not the quotient obtained by killing the selected meridian. Conflating the infinite cyclic cover with the filled-selected complement changes the group and invalidates the producer.'
-  imported_from: docs/history/proof-graph-r25-global.yaml
-- id: target_curve_permutation_control_never_polynomial_keller
-  status: BLOCKED-INFERENCE
-  reason: 'A target-curve or permutation control is never a polynomial Keller counterexample.'
-  imported_from: docs/history/proof-graph-r25-global.yaml
-- id: actual_monodromy_representation_does_not_factor_through
-  status: BLOCKED-INFERENCE
-  reason: 'The actual monodromy representation does not factor through the quotient obtained by setting the selected meridian to one; use the infinite-cyclic kernel.'
-  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
-- id: do_not_assume_that_whole_cyclic_kernel
-  status: BLOCKED-INFERENCE
-  reason: 'Do not assume that the whole cyclic kernel is generated by the at-most-three raw deck conjugates sigma^k tau sigma^(-k) before a complete presentation is proved.'
-  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
-- id: s6_itself_not_contradiction_same_map_braid
-  status: BLOCKED-INFERENCE
-  reason: 'S6 itself is not a contradiction; the same-map braid/infinity realization is the missing constraint.'
-  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
-- id: identity_2g_c_r_int_r_inf
-  status: BLOCKED-INFERENCE
-  reason: 'The identity 2g_C=R_int+R_inf is not contradictory without the actual infinity contribution.'
-  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
-- id: r_int_records_odd_non_bridging_companion
-  status: BLOCKED-INFERENCE
-  reason: 'R_int records odd, non-bridging companion transpositions; it does not count the multiplicity-4k affine events capable of bridging selected and companion sheet triples.'
-  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
-- id: multiplier_one_cubic_collapse_note_20_permutation
-  status: BLOCKED-INFERENCE
-  reason: 'The multiplier-one cubic collapse and note-20 permutation table are subcase results only; no inference for Chau multiplier m>1 is allowed without a separate infinity calculation.'
-  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
-- id: no_affine_bridge_condition_does_not_imply
-  status: BLOCKED-INFERENCE
-  reason: 'The no-affine-bridge condition does not imply that the raw local D1 meridian is itself a Type-B bridge at infinity; kernel conjugators and line-at-infinity inertia may provide connectivity.'
-  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
-- id: old_u_v_4_5_g_9
-  status: BLOCKED-INFERENCE
-  reason: 'The old (u,v)=(4,5), g=9 packets are not live counterexample sectors. Heitmann''s imported g>=16 theorem excludes them before R25 topology or monodromy.'
-  imported_from: docs/history/proof-graph-r25-source-degree.yaml
-- id: pair_only_source_discrepancy_data_k_insufficient
-  status: BLOCKED-INFERENCE
-  reason: 'Pair-only source discrepancy data (a,k) are insufficient; explicit point-blowup trees realize the proposed note-22 coexistence data.'
-  imported_from: docs/history/proof-graph-r25-source-degree.yaml
-- id: inequality_z_e_z_1_applies_divisors
-  status: BLOCKED-INFERENCE
-  reason: 'The inequality a_Z>=e_Z+1 applies to divisors dominating the generic target line at infinity. It is not asserted for affine dicritical boundary divisors.'
-  imported_from: docs/history/proof-graph-r25-source-degree.yaml
-- id: heitmann_s_theorem_2_25_corner_list
-  status: BLOCKED-INFERENCE
-  reason: 'Heitmann''s Theorem 2.25 corner list is explicitly submitted without proof in the primary source and is not a usable constraint.'
-  imported_from: docs/history/proof-graph-r25-source-degree.yaml
-- id: kaliman_s_irreducible_fibre_reduction_changes_target
-  status: BLOCKED-INFERENCE
-  reason: 'Kaliman''s irreducible-fibre reduction changes the target coordinates and cannot be inserted into a fixed RNS degree sector without proving compatibility.'
-  imported_from: docs/history/proof-graph-r25-source-degree.yaml
-- id: no_repository_wide_formal_proof_independent_hostile
-  status: BLOCKED-INFERENCE
-  reason: 'No repository-wide formal proof or independent hostile review of the new source-degree theorem has yet been run.'
-  imported_from: docs/history/proof-graph-r25-source-degree.yaml
-- id: approximate_root_status_integrality_does_not_imply
-  status: BLOCKED-INFERENCE
-  reason: 'Approximate-root status or integrality does not imply target membership.'
-  imported_from: docs/history/proof-graph-r25.yaml
-- id: target_torsion_searches_closed_flatness
-  status: BLOCKED-INFERENCE
-  reason: 'Target torsion searches are closed by flatness.'
-  imported_from: docs/history/proof-graph-r25.yaml
-- id: nonzero_c_off_does_not_imply_finite
-  status: BLOCKED-INFERENCE
-  reason: 'Nonzero C_off does not imply a finite-etale contradiction without properness.'
-  imported_from: docs/history/proof-graph-r25.yaml
-- id: intrinsic_factor_g_need_not_equal_full
-  status: BLOCKED-INFERENCE
-  reason: 'The intrinsic factor g need not equal the full conductor H_i; K must be retained.'
-  imported_from: docs/history/proof-graph-r25.yaml
-- id: one_copy_product_beta_p_b_h
-  status: BLOCKED-INFERENCE
-  reason: 'The one-copy product (beta P+b)(H_+-a)-cQ cannot replace the doubled difference unless the common negative part of H_+ is controlled.'
-  imported_from: docs/history/proof-graph-r25.yaml
-- id: local_formal_recentering_not_polynomial_source_automorphism
-  status: BLOCKED-INFERENCE
-  reason: 'A local formal recentering is not a polynomial source automorphism.'
-  imported_from: docs/history/proof-graph-r25.yaml
-- id: order_matching_alone_not_contradiction_when_k
-  status: BLOCKED-INFERENCE
-  reason: 'Order matching alone is not a contradiction when K is a unit.'
-  imported_from: docs/history/proof-graph-r25.yaml
-- id: absolute_first_companion_coefficient_not_invariant_under
-  status: BLOCKED-INFERENCE
-  reason: 'The absolute first companion coefficient is not invariant under rescaling defining equations and cannot contradict the invariant 1/3 ratio.'
-  imported_from: docs/history/proof-graph-r25.yaml
-- id: chau_polynomial_parametrizations_common_point_at_infinity
-  status: BLOCKED-INFERENCE
-  reason: 'Chau polynomial parametrizations, a common point at infinity, projective Bezout, and the target conductor formula alone do not exclude another component through the node; the explicit d_0,d_c control saturates all those counts.'
-  imported_from: docs/history/proof-graph-r25.yaml
-- id: public_75_125_carrier_calculations_do_not
-  status: BLOCKED-INFERENCE
-  reason: 'The public (75,125) carrier calculations do not prove Family F2 impossible.'
-  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
-- id: external_72_108_exclusion_remains_conditional_imported
-  status: BLOCKED-INFERENCE
-  reason: 'The external (72,108) exclusion remains conditional on the imported GGHV completeness/exhaustiveness interface when used as a degree-bound statement.'
-  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
-- id: packet_23_d_e_2_2_theorem
-  status: BLOCKED-INFERENCE
-  reason: 'The packet-23 `(d,e)=(2,2)` theorem cannot be applied to an RNS `(1,2)` chart merely from the numeral 2; packet 24 gives the exact normalization crosswalk.'
-  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
-- id: simple_root_filtration_removes_direct_late_band
-  status: BLOCKED-INFERENCE
-  reason: 'The simple-root filtration removes direct late-band pole pivots only at fixed resonance constants; beta_6,beta_7 still require literal elimination.'
-  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
-- id: row_system_survivor_not_keller_counterexample
-  status: BLOCKED-INFERENCE
-  reason: 'A row-system survivor is not a Keller counterexample.'
-  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
-- id: fixed_degree_f2_exclusion_would_not_settle
-  status: BLOCKED-INFERENCE
-  reason: 'A fixed-degree F2 exclusion would not settle unrestricted JC2.'
-  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
-- id: zero_row_common_power_control_has_j
-  status: BLOCKED-INFERENCE
-  reason: 'The zero-row common-power control has J=0 and is not a counterexample.'
-  imported_from: docs/history/proof-graph-r26-endpoint.yaml
-- id: scalar_endpoint_ode_does_not_itself_exclude
-  status: BLOCKED-INFERENCE
-  reason: 'The scalar endpoint ODE does not itself exclude F2; both root passports have exact rational solutions.'
-  imported_from: docs/history/proof-graph-r26-endpoint.yaml
-- id: non_contact_shifted_principal_operator_has_no
-  status: BLOCKED-INFERENCE
-  reason: 'The non-contact shifted principal operator has no local pole obstruction because chi is a unit.'
-  imported_from: docs/history/proof-graph-r26-endpoint.yaml
-- id: no_late_q_side_one_jet_free
-  status: BLOCKED-INFERENCE
-  reason: 'No late Q-side one-jet is free after its earlier zero-row Hermite equations are imposed.'
-  imported_from: docs/history/proof-graph-r26-endpoint.yaml
-- id: global_hermite_congruence_only_packages_necessary_sufficient
-  status: BLOCKED-INFERENCE
-  reason: 'The global Hermite congruence only packages necessary-and-sufficient finite pole cancellation; it does not prove the literal D36 misses the target.'
-  imported_from: docs/history/proof-graph-r26-endpoint.yaml
-- id: formal_dependent_normal_form_not_legal_source
-  status: BLOCKED-INFERENCE
-  reason: 'A formal dependent normal form is not a legal source or target polynomial automorphism.'
-  imported_from: docs/history/proof-graph-r26-endpoint.yaml
-- id: row_system_endpoint_witness_not_keller_pair
-  status: BLOCKED-INFERENCE
-  reason: 'A row-system endpoint witness is not a Keller pair.'
-  imported_from: docs/history/proof-graph-r26-endpoint.yaml
-- id: fixed_degree_f2_exclusion_remains_conditional_imported
-  status: BLOCKED-INFERENCE
-  reason: 'Fixed-degree F2 exclusion remains conditional on the imported standard-pair/complete-chain interface and would not prove unrestricted JC2.'
-  imported_from: docs/history/proof-graph-r26-endpoint.yaml
-- id: q13_cusp_not_contradiction_over_c
-  status: BLOCKED-INFERENCE
-  reason: 'The Q13 cusp is not a contradiction over C.'
-  imported_from: docs/history/proof-graph-r26-q13.yaml
-- id: local_hermite_pivot_exact_row_system_survivor
-  status: BLOCKED-INFERENCE
-  reason: 'A local Hermite pivot or exact row-system survivor is not a Keller map.'
-  imported_from: docs/history/proof-graph-r26-q13.yaml
-- id: q12_common_power_control_has_j_0
-  status: BLOCKED-INFERENCE
-  reason: 'The Q12 common-power control has J=0; it refutes zero-row-only universal closers but is not a counterexample.'
-  imported_from: docs/history/proof-graph-r26-q13.yaml
-- id: every_deg_0_class_closed_at_q15
-  status: BLOCKED-INFERENCE
-  reason: 'Every deg-a>0 class is closed at Q15; do not spend more work on its Q16 interpolation.'
-  imported_from: docs/history/proof-graph-r26-q13.yaml
-- id: e36_0_kappa_affine_jacobian_at_origin
-  status: BLOCKED-INFERENCE
-  reason: 'E36(0)=-kappa is the affine Jacobian at the origin and is not a high-edge obstruction.'
-  imported_from: docs/history/proof-graph-r26-q13.yaml
-- id: do_not_discard_five_step_resonance_constants
-  status: BLOCKED-INFERENCE
-  reason: 'Do not discard the five-step resonance constants when forming the endpoint forcing.'
-  imported_from: docs/history/proof-graph-r26-q13.yaml
-- id: fixed_degree_f2_exclusion_would_remain_conditional
-  status: BLOCKED-INFERENCE
-  reason: 'Fixed-degree F2 exclusion would remain conditional on the literature reduction and would not prove unrestricted JC2.'
-  imported_from: docs/history/proof-graph-r26-q13.yaml
-- id: q12_singular_cusp_lift_c_y_0
-  status: BLOCKED-INFERENCE
-  reason: 'The Q12 singular cusp lift C''=Y''=0 is not a contradiction.'
-  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
-- id: exact_q16_row_system_survivors_not_keller
-  status: BLOCKED-INFERENCE
-  reason: 'Exact Q16 row-system survivors are not Keller maps or counterexamples.'
-  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
-- id: common_power_hostile_control_has_j_0
-  status: BLOCKED-INFERENCE
-  reason: 'The common-power hostile control has J=0; it refutes zero-row-only inference shapes but does not satisfy the terminal counterexample contract.'
-  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
-- id: do_not_infer_global_native_solvability_for
-  status: BLOCKED-INFERENCE
-  reason: 'Do not infer global native solvability for arbitrary data merely from the three explicit Q16 controls.'
-  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
-- id: do_not_continue_mechanically_through_q11_q10
-  status: BLOCKED-INFERENCE
-  reason: 'Do not continue mechanically through Q11/Q10 in a=1 after the exact zero-row hostile control.'
-  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
-- id: fixed_degree_f2_closure_would_remain_conditional
-  status: BLOCKED-INFERENCE
-  reason: 'Fixed-degree F2 closure would remain conditional on the imported GGHV/external degree interface and would not prove unrestricted JC2.'
-  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
-- id: external_72_108_exclusion_published_f2_classification
-  status: BLOCKED-INFERENCE
-  reason: 'External (72,108) exclusion and published F2 classification are imported dependencies, not PROVED HERE.'
-  imported_from: docs/history/proof-graph-r26.yaml
-- id: raw_toric_factor_c_w_r_do
-  status: BLOCKED-INFERENCE
-  reason: 'The raw toric factor is c=w*r; do not drop w.'
-  imported_from: docs/history/proof-graph-r26.yaml
-- id: local_artin_solvability_does_not_imply_native
-  status: BLOCKED-INFERENCE
-  reason: 'Local Artin solvability does not imply native interpolation.'
-  imported_from: docs/history/proof-graph-r26.yaml
-- id: pointwise_p10_p9_pivot_does_not_imply
-  status: BLOCKED-INFERENCE
-  reason: 'A pointwise P10/P9 pivot does not imply simultaneous global native interpolation.'
-  imported_from: docs/history/proof-graph-r26.yaml
-- id: depth_ten_resonance_target_shear_gauge_do
-  status: BLOCKED-INFERENCE
-  reason: 'The depth-ten resonance is target-shear gauge; do not count it as an independent obstruction-killing scalar.'
-  imported_from: docs/history/proof-graph-r26.yaml
-- id: formal_coefficients_polynomial_d_not_independent_local
-  status: BLOCKED-INFERENCE
-  reason: 'Formal coefficients in a polynomial in d are not independent local Hermite conditions; derivatives couple adjacent layers.'
-  imported_from: docs/history/proof-graph-r26.yaml
-- id: dead_contact_nonzero_z_discriminant_branch_must
-  status: BLOCKED-INFERENCE
-  reason: 'The dead contact/nonzero-z discriminant branch must not be carried beyond Q13.'
-  imported_from: docs/history/proof-graph-r26.yaml
-- id: row_system_witnesses_not_keller_maps
-  status: BLOCKED-INFERENCE
-  reason: 'Row-system witnesses are not Keller maps.'
-  imported_from: docs/history/proof-graph-r26.yaml
-- id: no_fixed_degree_result_unrestricted_jc2
-  status: BLOCKED-INFERENCE
-  reason: 'No fixed-degree result is unrestricted JC2.'
-  imported_from: docs/history/proof-graph-r26.yaml
-
-- id: weighted_chart_alone_counts_all_polar_branches
-  status: BLOCKED-INFERENCE
-  reason: 'The R29 fourfold audit found a legal C0=0 branch at z=infinity in the weight-(1,2) chart. Local polar accounting must use normalized branch completeness or an all-branch resultant/norm.'
-
-- id: independent_local_polar_maxima_add_globally
-  status: BLOCKED-INFERENCE
-  reason: 'Repeated roots share the same finite-degree native bands. A high-contact requirement at one root consumes zeros/jets of those bands and cannot be maximized independently at every other root; use global zero/Hermite compatibility instead.'
-
-- id: both_polar_highest_layer_zero_implies_full_jacobian_pole
-  status: REFUTED
-  reason: 'The exact both-polar control H=y^2-x^3-2x, W=yH^2 has vanishing highest-form value at the branch but J(H_top,W_top)=-3x^2(y^2-x^3)^2 and the full Jacobian has valuation zero. A lower-layer cancellation chain must use the global Keller identity.'
-  imported_from: research/r30-general-polar-rules/frontier-tr-keller-20260920/04-both-polar-leading-form-audit.md
-
 - id: R30_SEMIGROUP_GAP_TARGET_ALGEBRA_NORMAL_FORM
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-semigroup-gap-20260920/maximal-gap-target-algebra-normal-form-luna-review.md
@@ -8530,8 +8099,8 @@ blocked_inferences:
   lane: R27-B
   depends_on: [R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR]
   statement: >-
-    For an actual polynomial Keller source, the finite normalization embeds
-    openly in the source; locally at a target height-one prime the source is
+    For an actual polynomial Keller source, the polynomial source embeds
+    openly in its finite normalization; locally at a target height-one prime the source is
     `S[1/a]`, and the polynomial codifferent lies in the source. The
     differential hull and its completed normal residue sectors therefore have
     the reviewed source adapter.
@@ -8962,6 +8531,580 @@ blocked_inferences:
   files:
   - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/04-astra-polynomial-weyl-orbit-control.md
   - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/04-astra-polynomial-weyl-orbit-control-luna-review.md
+
+- id: AUDIT_20260920_EULER_E1
+  status: AUTHOR-PROOF
+  review: pending
+  lane: AUDIT
+  statement: For a literal Keller plane and a complete finite stratification of its polynomial nonproper
+    curve, sum_p(mu-n_p)=mu-1+sum_i m_i(beta_i-1).
+  boundary: Euler consistency identity only; not a vanishing theorem. No smooth/disjoint missing-boundary
+    assumption is added.
+  files:
+  - research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: AUDIT_20260920_RH_WITH_AFFINE_RAMIFICATION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: AUDIT
+  statement: For a smooth affine curve and nonconstant regular q, deg(q)=chi_c(C)+E_C+R_aff.
+  boundary: R_aff=0 requires an unramified restriction; non-Keller controls cannot omit it.
+  files:
+  - research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: AUDIT_20260920_FIRST_TRACE_BLIND_CONTROL
+  status: AUTHOR-PROOF
+  review: pending
+  lane: AUDIT
+  statement: For F_m,a=(x,xy^m+a*y), m>=3,a!=0, first coordinate traces are regular but Tr(y^(m-1))=-(m-1)*a/U
+    has a pole.
+  boundary: Quasi-finite non-Keller control, not a plane Keller counterexample. All-degree Newton-identity
+    argument needs independent review.
+  files:
+  - research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: AUDIT_20260920_TRACE_INTEGRALITY_NORMAL_C
+  status: AUTHOR-PROOF
+  review: pending
+  lane: AUDIT
+  statement: For normal C-algebra R and a finite separable extension L/Frac(R) of degree mu, z is integral
+    iff Tr(z^j) lies in R for 1<=j<=mu.
+  boundary: Does not prove the shorter j<mu trace dichotomy; no automatic source applicability.
+  files:
+  - research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: AUDIT_20260920_D0_FIELD_TOWER_CORRECTION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: AUDIT
+  statement: If E subset K subset L and L/K is Galois, Gal(L/K) fixes E pointwise. Thus D0/22 section
+    6 cannot demand failure to preserve E.
+  boundary: This does not imply L/E is Galois and does not refute the separately stated pseudo-covering
+    degree filter.
+  files:
+  - research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: AUDIT_20260920_PRINCIPAL_PARTS_NOTATION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: AUDIT
+  statement: The relevant map is H0(O(K+J))->H0(O(K+J)/O(K)), not the automatically surjective quotient-of-global-sections
+    projection.
+  boundary: For positive effective J on a connected smooth projective curve its cokernel is H1(O(K));
+    J=0 is separate. Preserve the source obstruction and residue weights.
+  files:
+  - research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: AUDIT_20260920_EXACT_CONTROLS
+  status: EXACT-COMPUTATION-SCOPED
+  review: pending
+  lane: AUDIT
+  statement: Exact symbolic checks validate E1 rearrangement, F_m,a controls, pole derivatives and D0
+    decoder generators at the recorded finite ranges.
+  boundary: Finite exact controls and script audit are not independent review or unrestricted JC2 verification.
+  files:
+  - research/critical-review-response-20260920/01-corrected-mathematics.md
+  - research/critical-review-response-20260920/check_controls.py
+  checker: research/critical-review-response-20260920/check_controls.py
+  execution: Executed locally; receipt supplied with change set, not a repository gate receipt.
+
+- id: AUDIT_20260920_E_NONZERO_RESIDUE_PRODUCER
+  status: OPEN
+  review: pending
+  lane: AUDIT
+  statement: Force a genuinely new whole-plane constraint on the nonzero-residue quotient giving the required
+    bounded infinity repair, or an incompatible actual-source invariant.
+  boundary: Do not repeat finite stability, raw infinity stability, or solvable trace-zero kernel results.
+  files:
+  - research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: AUDIT_20260920_COUPLED_COEFFICIENT_TEST
+  status: OPEN
+  review: pending
+  lane: AUDIT
+  statement: Determine whether corrected fibre RH and justified higher trace principal parts produce a
+    new source coefficient relation beyond existing identities.
+  boundary: A bounded failed experiment refutes only its tested formulation; it does not refute every
+    K1 bridge.
+  files:
+  - research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: AUDIT_20260920_MONODROMY_UNCOVERED_SOURCE
+  status: OPEN
+  review: pending
+  lane: AUDIT
+  statement: Treat actual source-labelled monodromy for nonproper loci not excluded by Chau 1999, with
+    complete infinity and filling data.
+  boundary: Finite permutation images do not certify normal generation of infinite subgroups; no all-k
+    coverage theorem is supplied.
+  files:
+  - research/critical-review-response-20260920/01-corrected-mathematics.md
+
+candidate_bypass_edges:
+- from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
+  to: RNS_RECTANGULAR_RESIDUAL
+- from: RNS_RECTANGULAR_RESIDUAL
+  to: ORIGINAL_DEGREE_ONE
+- from: ARBITRARY_DEGREE_LAST_ROW
+  to: ORIGINAL_DEGREE_ONE
+- from: LEGACY_H9_H10_TO_INVERSE
+  to: INVERSE_THEOREM
+- from: POISSON_BRACKET_ONE
+  via: X2_SURFACE_DECODER
+  to: POISSON_COUNTEREXAMPLE
+- from: P1_R15_PUNCTURE_IMAGE
+  via: P2_R15_BOUNDARY
+  to: ARBITRARY_DEGREE_LAST_ROW
+
+blocked_inferences:
+- id: nonzero_resonance_increment_is_total_obstruction
+  status: REFUTED
+  reason: "Packet 05 computes a difference delta E_n, not the total next residual. A literal native control has E_4=-2 before repair and delta E_4=+2, hence total Theta_4=0. Only the total class can obstruct."
+  imported_from: research/r24-common-prefix/06-resonance-total-class-correction.md
+- id: total_degree_domination_identifies_the_top_dadic_channel
+  status: REFUTED
+  reason: Carry. Reduction modulo D moves unreduced terms into higher channels, so comparing total degrees of the unreduced terms says nothing about which term occupies the top channel. Witness in R19_DADIC_CARRY_FALSIFIER.
+- id: irreducible_fibres_of_P_imply_noncomposite_approximate_root
+  status: REFUTED
+  reason: P = x + (y^2+y)^2, Q = y is an automorphism with all fibres of P irreducible and delta_2(P) composite. Witness in R19_KALIMAN_TRANSFER_FALSIFIER.
+- id: approximate_root_frame_is_an_rns_descent
+  status: REFUTED
+  reason: R16-C0 checkpoint 14 - the monic-y approximate-root statement may not be relabeled a degree-lowering RNS move without an explicit legal source-frame adapter. The frame algebra passed independently; the descent did not.
+- id: kaliman_irreducibility_is_free_inside_rns
+  status: REFUTED
+  reason: Kaliman's reduction composes with a target automorphism and changes degrees; irreducible fibres may not be assumed simultaneously with the RNS normalization or degree minimality without a proved bridge.
+- id: heitmann_corner_families_are_a_constraint
+  status: REFUTED
+  reason: Heitmann's Theorem 2.25 and Corollary 2.26 are submitted without proof from a computer search; they are target lists, not exclusions.
+- id: simultaneous_stripping_preserves_keller
+  status: REFUTED
+  reason: R17 normal-cofactor rigidity - J(U,V)=lambda and J(U+H^r,V+H^s)=kappa cannot both be nonzero constants for nonconstant H.
+- id: repeated_first_face_is_an_independent_restriction
+  status: REFUTED
+  reason: The shared signed face already forces G_P=C(X)^r, so "no simple nonzero root" adds no exclusion; upgrading repeated to perfect power does not cross the frontier.
+- id: corrected_endpoint_pole_implies_original_pole
+  status: REFUTED
+  reason: H=y^2(xy-alpha), P=H^2+1/y, Q=H^3+(3/2)y(xy-alpha) has J=3/2, polynomial Q and a corrected endpoint pole; only P leaves the chart wedge.
+- id: two_sided_lower_defect_is_a_contradiction
+  status: REFUTED
+  reason: The identity map decomposed with H=x^u*y^v attains the extreme defect grades exactly and has the same rank-one lower-critical curve.
+- id: local_symplectic_sheets_imply_conductor_unit
+  status: REFUTED
+  reason: f_1=u,g_1=v and f_2=u+v^n,g_2=v+a are individually symplectic and glue with conductor v^n.
+- id: edge_and_row_identities_alone_close_rns
+  status: REFUTED
+  reason: P=C^r, Q=C^s+Z/(r*C^(r-1)) with C=x(1+xy), Z=y/(1+xy) satisfies bracket one, monomial boundary roots and every edge tower, but has finite poles.
+- id: finite_dual_corpus_yields_support_independent_certificate
+  status: REFUTED
+  reason: Mechanism extraction over all 1005 exact duals finds only the normalization row constant; every correction row depends on the support.
+- id: polynomial_primitive_implies_unramified_projection
+  status: REFUTED
+  reason: P=x+y^d,Q=y has J=1, ramified generic x-projection and an original polynomial primitive.
+- id: finite_jet_incompatibility_closes_poisson
+  status: REFUTED
+  reason: X1/HC2 construct compatible polynomial approximants to arbitrary finite q-adic depth.
+- id: higher_principal_parts_give_new_local_cokernel
+  status: REFUTED
+  reason: P1 computes the unrestricted local differential cokernel as ordinary residue only; higher moments transgress.
+- id: finite_punctures_imply_brieskorn_coherence
+  status: REFUTED
+  reason: P1 produces unbounded higher pole ladders.
+- id: boundary_minimality_gives_universal_lower_bound
+  status: REFUTED
+  reason: P2 forced-minimal identity-map family saturates the available upper/index constraints for unbounded parameters.
+- id: lnd_classification_excludes_all_hamiltonians
+  status: REFUTED
+  reason: U1 uses the LND classification only for LND directions; arbitrary Hamiltonians need not be LND.
+- id: sum_of_brackets_is_single_bracket
+  status: REFUTED
+  reason: X2/X1 explicitly separate bracket width one from a sum representation.
+- id: finite_support_exclusion_is_universal
+  status: REFUTED
+  reason: Exact bounded systems prove only their recorded support/cap.
+- id: rational_darboux_descent_is_polynomial_descent
+  status: REFUTED
+  reason: R13 NC4/NC5 controls remain in force.
+- id: aggregate_residue_replaces_individual_punctures
+  status: REFUTED
+  reason: P1/P2 retain distinct missing places, including same target value and unramified points.
+- id: U4_exact_root_differential_implies_genus_zero
+  status: REFUTED
+  reason: U4 gives regular (4,6) endpoint data with an exact root differential and arbitrarily large normalized root-curve genus; these are not bracket-one pairs.
+- id: U4_arbitrary_divisorial_common_powers_imply_JD
+  status: REFUTED
+  reason: An exact birational divisorial chart of the identity plane map has values (2,3) and regular canonical form, but does not preserve the B_2 bracket or regularity lattice.
+- id: original_transverse_liouville_formula_may_not_be
+  status: BLOCKED-INFERENCE
+  reason: 'The original transverse Liouville formula may not be applied on p1(alpha)=0 without the cluster-trace repair.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: homogeneous_row_1_residual_not_always_zero
+  status: BLOCKED-INFERENCE
+  reason: 'The homogeneous row-1 residual is not always zero; delta=1 permits a C^2 mode.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: associated_graded_forbidden_indices_not_automatically_zero
+  status: BLOCKED-INFERENCE
+  reason: 'Associated-graded forbidden indices are not automatically zero coordinates of a full Faber expansion.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: exact_support_only_faber_countercontrol_shows_that
+  status: BLOCKED-INFERENCE
+  reason: 'The exact support-only Faber countercontrol shows that lower homogeneous pieces of higher modes can force a nonzero forbidden low coefficient.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: polynomiality_degree_bounds_for_target_eliminant_do
+  status: BLOCKED-INFERENCE
+  reason: 'Polynomiality and degree bounds for the target eliminant do not exclude the Kummer orbit.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: first_row_divisibility_including_p1_0_strongest
+  status: BLOCKED-INFERENCE
+  reason: 'First-row divisibility, including p1=0 in the strongest squarefree even-u sector, does not by itself collapse the target orbit.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: local_toric_common_prefix_recentering_not_automatically
+  status: BLOCKED-INFERENCE
+  reason: 'Local toric common-prefix recentering is not automatically a legal polynomial source automorphism.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: rootwise_common_prefix_coefficients_need_not_globalize
+  status: BLOCKED-INFERENCE
+  reason: 'Rootwise common-prefix coefficients need not globalize without a proved compatibility/assembly theorem.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: finite_target_limits_source_index_one_chau
+  status: BLOCKED-INFERENCE
+  reason: 'Finite target limits, source index one, and Chau divisibility do not exclude target monodromy.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: zero_jacobian_simultaneous_polynomial_common_power_control
+  status: BLOCKED-INFERENCE
+  reason: 'A zero-Jacobian simultaneous-polynomial common-power control and nonpolynomial rational Keller Kummer controls must both be survived by any terminal mechanism.'
+  imported_from: docs/history/proof-graph-r23.yaml
+- id: polynomial_approximate_root_h_not_automatically_coordinate
+  status: BLOCKED-INFERENCE
+  reason: 'A polynomial approximate root H_+ is not automatically a coordinate and need not lie in C[P,Q].'
+  imported_from: docs/history/proof-graph-r24.yaml
+- id: formal_toric_recentering_not_automatically_legal_original
+  status: BLOCKED-INFERENCE
+  reason: 'A formal toric recentering is not automatically a legal original-plane polynomial source automorphism.'
+  imported_from: docs/history/proof-graph-r24.yaml
+- id: from_m_b_b_m_0_one
+  status: BLOCKED-INFERENCE
+  reason: 'From A_m B''-B_m A''=0 one may only conclude (A_m,B_m)=h_m(A''/g,B''/g); polynomial tangent removal additionally requires g|h_m.'
+  imported_from: docs/history/proof-graph-r24.yaml
+- id: gcd_b_1_excludes_ramification_but_does
+  status: BLOCKED-INFERENCE
+  reason: 'gcd(A'',B'')=1 excludes ramification but does not exclude nodal/self-intersecting normalization.'
+  imported_from: docs/history/proof-graph-r24.yaml
+- id: c_b_c_w_field_equality_not
+  status: BLOCKED-INFERENCE
+  reason: 'C(A,B)=C(W) is field equality, not the ring equality C[A,B]=C[W] needed for a polynomial embedding conclusion.'
+  imported_from: docs/history/proof-graph-r24.yaml
+- id: local_finite_flat_fiber_length_plus_companion
+  status: BLOCKED-INFERENCE
+  reason: 'Local finite-flat fiber length plus companion intersection is not a contradiction; the cyclic semilocal model realizes it.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: second_branch_component_forced_but_target_geometry
+  status: BLOCKED-INFERENCE
+  reason: 'A second branch component is forced, but target geometry does not force it to meet the selected node in A^2.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: isolated_node_branch_finite_branchwise_unit_companion
+  status: BLOCKED-INFERENCE
+  reason: 'In the isolated-node branch, finite branchwise unit-companion jets beyond the common value are locally arbitrary.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: nonabelianity_support_budget_alone_do_not_contradict
+  status: BLOCKED-INFERENCE
+  reason: 'Nonabelianity and the support budget alone do not contradict the required node transport; the S_(2e) control realizes them abstractly.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: logarithmic_infinity_divisor_identity_itself_degree_balanced
+  status: BLOCKED-INFERENCE
+  reason: 'The logarithmic infinity divisor identity by itself is degree-balanced; any use of infinity must produce a new relation rather than repeat the known pole correction.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: local_divisorial_ramification_e_along_removed_selected
+  status: BLOCKED-INFERENCE
+  reason: 'Local divisorial ramification e along the removed selected boundary does not imply that d_i has an e-th root in C(x,y); retained etale preimage primes have valuation one and obstruct such a global Kummer extraction.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: ker_pi_1_2_delta_z_not
+  status: BLOCKED-INFERENCE
+  reason: 'ker(pi_1(A^2-Delta)->Z) is not the quotient obtained by killing the selected meridian. Conflating the infinite cyclic cover with the filled-selected complement changes the group and invalidates the producer.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: target_curve_permutation_control_never_polynomial_keller
+  status: BLOCKED-INFERENCE
+  reason: 'A target-curve or permutation control is never a polynomial Keller counterexample.'
+  imported_from: docs/history/proof-graph-r25-global.yaml
+- id: actual_monodromy_representation_does_not_factor_through
+  status: BLOCKED-INFERENCE
+  reason: 'The actual monodromy representation does not factor through the quotient obtained by setting the selected meridian to one; use the infinite-cyclic kernel.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: do_not_assume_that_whole_cyclic_kernel
+  status: BLOCKED-INFERENCE
+  reason: 'Do not assume that the whole cyclic kernel is generated by the at-most-three raw deck conjugates sigma^k tau sigma^(-k) before a complete presentation is proved.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: s6_itself_not_contradiction_same_map_braid
+  status: BLOCKED-INFERENCE
+  reason: 'S6 itself is not a contradiction; the same-map braid/infinity realization is the missing constraint.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: identity_2g_c_r_int_r_inf
+  status: BLOCKED-INFERENCE
+  reason: 'The identity 2g_C=R_int+R_inf is not contradictory without the actual infinity contribution.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: r_int_records_odd_non_bridging_companion
+  status: BLOCKED-INFERENCE
+  reason: 'R_int records odd, non-bridging companion transpositions; it does not count the multiplicity-4k affine events capable of bridging selected and companion sheet triples.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: multiplier_one_cubic_collapse_note_20_permutation
+  status: BLOCKED-INFERENCE
+  reason: 'The multiplier-one cubic collapse and note-20 permutation table are subcase results only; no inference for Chau multiplier m>1 is allowed without a separate infinity calculation.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: no_affine_bridge_condition_does_not_imply
+  status: BLOCKED-INFERENCE
+  reason: 'The no-affine-bridge condition does not imply that the raw local D1 meridian is itself a Type-B bridge at infinity; kernel conjugators and line-at-infinity inertia may provide connectivity.'
+  imported_from: docs/history/proof-graph-r25-six-sheet.yaml
+- id: old_u_v_4_5_g_9
+  status: BLOCKED-INFERENCE
+  reason: 'The old (u,v)=(4,5), g=9 packets are not live counterexample sectors. Heitmann''s imported g>=16 theorem excludes them before R25 topology or monodromy.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: pair_only_source_discrepancy_data_k_insufficient
+  status: BLOCKED-INFERENCE
+  reason: 'Pair-only source discrepancy data (a,k) are insufficient; explicit point-blowup trees realize the proposed note-22 coexistence data.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: inequality_z_e_z_1_applies_divisors
+  status: BLOCKED-INFERENCE
+  reason: 'The inequality a_Z>=e_Z+1 applies to divisors dominating the generic target line at infinity. It is not asserted for affine dicritical boundary divisors.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: heitmann_s_theorem_2_25_corner_list
+  status: BLOCKED-INFERENCE
+  reason: 'Heitmann''s Theorem 2.25 corner list is explicitly submitted without proof in the primary source and is not a usable constraint.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: kaliman_s_irreducible_fibre_reduction_changes_target
+  status: BLOCKED-INFERENCE
+  reason: 'Kaliman''s irreducible-fibre reduction changes the target coordinates and cannot be inserted into a fixed RNS degree sector without proving compatibility.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: no_repository_wide_formal_proof_independent_hostile
+  status: BLOCKED-INFERENCE
+  reason: 'No repository-wide formal proof or independent hostile review of the new source-degree theorem has yet been run.'
+  imported_from: docs/history/proof-graph-r25-source-degree.yaml
+- id: approximate_root_status_integrality_does_not_imply
+  status: BLOCKED-INFERENCE
+  reason: 'Approximate-root status or integrality does not imply target membership.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: target_torsion_searches_closed_flatness
+  status: BLOCKED-INFERENCE
+  reason: 'Target torsion searches are closed by flatness.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: nonzero_c_off_does_not_imply_finite
+  status: BLOCKED-INFERENCE
+  reason: 'Nonzero C_off does not imply a finite-etale contradiction without properness.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: intrinsic_factor_g_need_not_equal_full
+  status: BLOCKED-INFERENCE
+  reason: 'The intrinsic factor g need not equal the full conductor H_i; K must be retained.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: one_copy_product_beta_p_b_h
+  status: BLOCKED-INFERENCE
+  reason: 'The one-copy product (beta P+b)(H_+-a)-cQ cannot replace the doubled difference unless the common negative part of H_+ is controlled.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: local_formal_recentering_not_polynomial_source_automorphism
+  status: BLOCKED-INFERENCE
+  reason: 'A local formal recentering is not a polynomial source automorphism.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: order_matching_alone_not_contradiction_when_k
+  status: BLOCKED-INFERENCE
+  reason: 'Order matching alone is not a contradiction when K is a unit.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: absolute_first_companion_coefficient_not_invariant_under
+  status: BLOCKED-INFERENCE
+  reason: 'The absolute first companion coefficient is not invariant under rescaling defining equations and cannot contradict the invariant 1/3 ratio.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: chau_polynomial_parametrizations_common_point_at_infinity
+  status: BLOCKED-INFERENCE
+  reason: 'Chau polynomial parametrizations, a common point at infinity, projective Bezout, and the target conductor formula alone do not exclude another component through the node; the explicit d_0,d_c control saturates all those counts.'
+  imported_from: docs/history/proof-graph-r25.yaml
+- id: public_75_125_carrier_calculations_do_not
+  status: BLOCKED-INFERENCE
+  reason: 'The public (75,125) carrier calculations do not prove Family F2 impossible.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: external_72_108_exclusion_remains_conditional_imported
+  status: BLOCKED-INFERENCE
+  reason: 'The external (72,108) exclusion remains conditional on the imported GGHV completeness/exhaustiveness interface when used as a degree-bound statement.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: packet_23_d_e_2_2_theorem
+  status: BLOCKED-INFERENCE
+  reason: 'The packet-23 `(d,e)=(2,2)` theorem cannot be applied to an RNS `(1,2)` chart merely from the numeral 2; packet 24 gives the exact normalization crosswalk.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: simple_root_filtration_removes_direct_late_band
+  status: BLOCKED-INFERENCE
+  reason: 'The simple-root filtration removes direct late-band pole pivots only at fixed resonance constants; beta_6,beta_7 still require literal elimination.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: row_system_survivor_not_keller_counterexample
+  status: BLOCKED-INFERENCE
+  reason: 'A row-system survivor is not a Keller counterexample.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: fixed_degree_f2_exclusion_would_not_settle
+  status: BLOCKED-INFERENCE
+  reason: 'A fixed-degree F2 exclusion would not settle unrestricted JC2.'
+  imported_from: docs/history/proof-graph-r26-endpoint-cubic.yaml
+- id: zero_row_common_power_control_has_j
+  status: BLOCKED-INFERENCE
+  reason: 'The zero-row common-power control has J=0 and is not a counterexample.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: scalar_endpoint_ode_does_not_itself_exclude
+  status: BLOCKED-INFERENCE
+  reason: 'The scalar endpoint ODE does not itself exclude F2; both root passports have exact rational solutions.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: non_contact_shifted_principal_operator_has_no
+  status: BLOCKED-INFERENCE
+  reason: 'The non-contact shifted principal operator has no local pole obstruction because chi is a unit.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: no_late_q_side_one_jet_free
+  status: BLOCKED-INFERENCE
+  reason: 'No late Q-side one-jet is free after its earlier zero-row Hermite equations are imposed.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: global_hermite_congruence_only_packages_necessary_sufficient
+  status: BLOCKED-INFERENCE
+  reason: 'The global Hermite congruence only packages necessary-and-sufficient finite pole cancellation; it does not prove the literal D36 misses the target.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: formal_dependent_normal_form_not_legal_source
+  status: BLOCKED-INFERENCE
+  reason: 'A formal dependent normal form is not a legal source or target polynomial automorphism.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: row_system_endpoint_witness_not_keller_pair
+  status: BLOCKED-INFERENCE
+  reason: 'A row-system endpoint witness is not a Keller pair.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: fixed_degree_f2_exclusion_remains_conditional_imported
+  status: BLOCKED-INFERENCE
+  reason: 'Fixed-degree F2 exclusion remains conditional on the imported standard-pair/complete-chain interface and would not prove unrestricted JC2.'
+  imported_from: docs/history/proof-graph-r26-endpoint.yaml
+- id: q13_cusp_not_contradiction_over_c
+  status: BLOCKED-INFERENCE
+  reason: 'The Q13 cusp is not a contradiction over C.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: local_hermite_pivot_exact_row_system_survivor
+  status: BLOCKED-INFERENCE
+  reason: 'A local Hermite pivot or exact row-system survivor is not a Keller map.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: q12_common_power_control_has_j_0
+  status: BLOCKED-INFERENCE
+  reason: 'The Q12 common-power control has J=0; it refutes zero-row-only universal closers but is not a counterexample.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: every_deg_0_class_closed_at_q15
+  status: BLOCKED-INFERENCE
+  reason: 'Every deg-a>0 class is closed at Q15; do not spend more work on its Q16 interpolation.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: e36_0_kappa_affine_jacobian_at_origin
+  status: BLOCKED-INFERENCE
+  reason: 'E36(0)=-kappa is the affine Jacobian at the origin and is not a high-edge obstruction.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: do_not_discard_five_step_resonance_constants
+  status: BLOCKED-INFERENCE
+  reason: 'Do not discard the five-step resonance constants when forming the endpoint forcing.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: fixed_degree_f2_exclusion_would_remain_conditional
+  status: BLOCKED-INFERENCE
+  reason: 'Fixed-degree F2 exclusion would remain conditional on the literature reduction and would not prove unrestricted JC2.'
+  imported_from: docs/history/proof-graph-r26-q13.yaml
+- id: q12_singular_cusp_lift_c_y_0
+  status: BLOCKED-INFERENCE
+  reason: 'The Q12 singular cusp lift C''=Y''=0 is not a contradiction.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: exact_q16_row_system_survivors_not_keller
+  status: BLOCKED-INFERENCE
+  reason: 'Exact Q16 row-system survivors are not Keller maps or counterexamples.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: common_power_hostile_control_has_j_0
+  status: BLOCKED-INFERENCE
+  reason: 'The common-power hostile control has J=0; it refutes zero-row-only inference shapes but does not satisfy the terminal counterexample contract.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: do_not_infer_global_native_solvability_for
+  status: BLOCKED-INFERENCE
+  reason: 'Do not infer global native solvability for arbitrary data merely from the three explicit Q16 controls.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: do_not_continue_mechanically_through_q11_q10
+  status: BLOCKED-INFERENCE
+  reason: 'Do not continue mechanically through Q11/Q10 in a=1 after the exact zero-row hostile control.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: fixed_degree_f2_closure_would_remain_conditional
+  status: BLOCKED-INFERENCE
+  reason: 'Fixed-degree F2 closure would remain conditional on the imported GGHV/external degree interface and would not prove unrestricted JC2.'
+  imported_from: docs/history/proof-graph-r26-q16-complete.yaml
+- id: external_72_108_exclusion_published_f2_classification
+  status: BLOCKED-INFERENCE
+  reason: 'External (72,108) exclusion and published F2 classification are imported dependencies, not PROVED HERE.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: raw_toric_factor_c_w_r_do
+  status: BLOCKED-INFERENCE
+  reason: 'The raw toric factor is c=w*r; do not drop w.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: local_artin_solvability_does_not_imply_native
+  status: BLOCKED-INFERENCE
+  reason: 'Local Artin solvability does not imply native interpolation.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: pointwise_p10_p9_pivot_does_not_imply
+  status: BLOCKED-INFERENCE
+  reason: 'A pointwise P10/P9 pivot does not imply simultaneous global native interpolation.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: depth_ten_resonance_target_shear_gauge_do
+  status: BLOCKED-INFERENCE
+  reason: 'The depth-ten resonance is target-shear gauge; do not count it as an independent obstruction-killing scalar.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: formal_coefficients_polynomial_d_not_independent_local
+  status: BLOCKED-INFERENCE
+  reason: 'Formal coefficients in a polynomial in d are not independent local Hermite conditions; derivatives couple adjacent layers.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: dead_contact_nonzero_z_discriminant_branch_must
+  status: BLOCKED-INFERENCE
+  reason: 'The dead contact/nonzero-z discriminant branch must not be carried beyond Q13.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: row_system_witnesses_not_keller_maps
+  status: BLOCKED-INFERENCE
+  reason: 'Row-system witnesses are not Keller maps.'
+  imported_from: docs/history/proof-graph-r26.yaml
+- id: no_fixed_degree_result_unrestricted_jc2
+  status: BLOCKED-INFERENCE
+  reason: 'No fixed-degree result is unrestricted JC2.'
+  imported_from: docs/history/proof-graph-r26.yaml
+
+- id: weighted_chart_alone_counts_all_polar_branches
+  status: BLOCKED-INFERENCE
+  reason: 'The R29 fourfold audit found a legal C0=0 branch at z=infinity in the weight-(1,2) chart. Local polar accounting must use normalized branch completeness or an all-branch resultant/norm.'
+
+- id: independent_local_polar_maxima_add_globally
+  status: BLOCKED-INFERENCE
+  reason: 'Repeated roots share the same finite-degree native bands. A high-contact requirement at one root consumes zeros/jets of those bands and cannot be maximized independently at every other root; use global zero/Hermite compatibility instead.'
+
+- id: both_polar_highest_layer_zero_implies_full_jacobian_pole
+  status: REFUTED
+  reason: 'The exact both-polar control H=y^2-x^3-2x, W=yH^2 has vanishing highest-form value at the branch but J(H_top,W_top)=-3x^2(y^2-x^3)^2 and the full Jacobian has valuation zero. A lower-layer cancellation chain must use the global Keller identity.'
+  imported_from: research/r30-general-polar-rules/frontier-tr-keller-20260920/04-both-polar-leading-form-audit.md
+
+- id: audit_20260920_finite_support_bounds_poles
+  status: BLOCKED-INFERENCE
+  reason: A rational function on one divisor has derivative poles of unbounded order; finite support/noetherianity
+    alone supplies no bound.
+  source: research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: audit_20260920_non_keller_unramified_rh
+  status: BLOCKED-INFERENCE
+  reason: Non-Keller fibre controls may have R_aff>0, so d=chi+E cannot be used without checking ramification.
+  source: research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: audit_20260920_dixmier_reverse_arrow_ban
+  status: BLOCKED-INFERENCE
+  reason: JC_(2n)=>DC_n does not logically exclude an unconditional converse mechanism; stable equivalence
+    is not fixed-rank equivalence.
+  source: research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: audit_20260920_missing_fixed_equals_retained
+  status: BLOCKED-INFERENCE
+  reason: Missing unramified sheets also have meridian cycle length one; the source labels are additional
+    data.
+  source: research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: audit_20260920_finite_permutation_certifies_filling
+  status: BLOCKED-INFERENCE
+  reason: Normal generation in the actual infinite covering subgroup cannot be inferred merely from its
+    finite permutation image.
+  source: research/critical-review-response-20260920/01-corrected-mathematics.md
+
+- id: audit_20260920_cusp_novel_admissible_target
+  status: BLOCKED-INFERENCE
+  reason: Chau 1999 Theorem 1.1 already excludes a complete nonproper locus homeomorphic to C; a cusp
+    permutation survivor is not a new admissible polynomial passport.
+  source: research/critical-review-response-20260920/01-corrected-mathematics.md
 
 critical_paths:
   current_primary:
