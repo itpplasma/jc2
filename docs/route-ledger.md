@@ -3682,7 +3682,7 @@ filter, not a source adapter or JC2 closure. See
 `frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/` and proof
 graph node `R30_SMOOTH_COMPANION_RIGIDITY_FILTER`.
 
-## D-HG logarithmic-lift path (20 September 2026)
+## Path E high-genus / infinity logarithmic-lift route (20 September 2026)
 
 The high-genus path now has an independent Luna Max review at its stated
 conditional scope. For a smooth projective generic fibre, the semilinear
@@ -3700,9 +3700,9 @@ cycles force a common invariant class. The two universal arrows remain open:
 an actual polynomial Keller source must force the full jet class to vanish,
 and a generic lift must extend across every exceptional parameter on one
 compactification of the original source. See
-`path-d-high-genus-20260920/` and graph nodes
-`R30_DHG_LOGARITHMIC_LIFT_OBSTRUCTION`,
-`R30_DHG_TERMINAL_CONSUMER` and `R30_DHG_EXACT_CONTROLS`.
+`path-e-high-genus-20260920/` and graph nodes
+`R30_E_LOGARITHMIC_LIFT_OBSTRUCTION`,
+`R30_E_TERMINAL_CONSUMER` and `R30_E_EXACT_CONTROLS`.
 
 ## Hamiltonian image sieve (20 September 2026)
 
