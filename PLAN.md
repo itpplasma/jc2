@@ -476,6 +476,13 @@ Connectivity exclusions need that pencil transport; C/35 is unaffected.
   alternating subset/classical subspace families and an involution equality
   boundary. Astra is attacking that boundary after Sol isolated the exact
   fixed-set incidence; do not assume powers of braid generators braid.
+  C/47 now excludes that equality boundary at author scope using a
+  finite-set braid bijection and exact source Euler. Equality lifts from
+  blocks to actual sheets without transferring local Euler to the quotient.
+  Fresh Luna review is running; strict AS exception families remain open.
+  C/48 reviews C/40 with one endpoint repair: the uniform imported bound
+  starts at field size greater than 16, while size 16 uses the odd-prime
+  argument. The repair is applied and under fresh independent check.
   Do not assume C4 passes to block quotients: transport the specific
   transitivity and lattice consequences, or use Euler alone.
   C/38 extends the regular-perfect Euler bounds to reducible complete

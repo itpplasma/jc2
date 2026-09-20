@@ -74,7 +74,7 @@ https://seis.bristol.ac.uk/~tb13602/docs/BG_fpr_final.pdf.
 
 Lemma 4.11 gives fpr(y)<=1/(r+1) for prime-order r elements in primitive
 non-subspace actions with socle L3^epsilon(u). Its proof, using Theorem 4.5,
-records fpr(y)<=4/(3u) for u>=16, with no exceptional L3^epsilon entries
+records fpr(y)<=4/(3u) for u>16, with no exceptional L3^epsilon entries
 in that range. Both statements and their scope were read directly.
 The argument below does not require an unread small-field exception list
 from Liebeck--Saxl (1991).
@@ -87,8 +87,13 @@ degree at least five, since S4 is solvable. Thus
 
     |Lambda|-3|Fix_Lambda(a)| >= |Lambda|/4 > 1.           (4)
 
-For field size u>=16, the uniform bound instead gives at least
+For field size u>16, the uniform bound instead gives at least
 |Lambda|(1-4/u)>=15/4>1. Integers then give (1) on Lambda.
+
+At field size 16 use (4), not the subsidiary uniform estimate. In the
+split case ord(-t) divides 15 and is nontrivial; in the unitary case it
+divides 17 and is nontrivial. Each has an odd prime divisor, so (4)
+applies. This separates the endpoint not covered by the cited u>16 bound.
 
 In the split fields 7,8,11,13, the order of -t divides respectively
 6,7,10,12. Since t^4!=1, it must have an odd prime divisor. In the unitary

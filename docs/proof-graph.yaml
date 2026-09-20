@@ -10487,6 +10487,31 @@ nodes:
   - research/frontier-global-20260920/C/45-nonaffine-primitive-reduction.md
   - research/frontier-global-20260920/C/check_nonaffine_primitive.py
 
+- id: C_20260921_INVOLUTION_EQUALITY_EXCLUSION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  statement: >-
+    With actual quartic local-group and retained-label Euler inputs, no
+    nontrivial source action has meridian fixed fraction exactly one third.
+    No block quotient has an involution power of its meridian with fixed
+    fraction exactly one third either.
+  result: >-
+    Exact Euler forces full retention, zero cusp counts and one node point.
+    A finite-set braid lemma forces equal distant fixed sets and degree
+    three, contradicting pure-braid or fold transitivity. Block equality
+    lifts to actual sheets; local Euler is not assumed on the quotient.
+  boundary: >-
+    Fresh independent review pending. Requires C/30 marked local groups
+    and C/31 exact retention, unlike weak Euler-only reductions.
+    Strict fixed-point-ratio exception families are not excluded.
+  files:
+  - research/frontier-global-20260920/C/47-involution-equality-exclusion.md
+  - research/frontier-global-20260920/C/check_involution_equality.g
+
 - id: C_20260920_LOCAL_RETENTION_EULER
   status: AUTHOR-PROOF
   review: pending
@@ -10540,7 +10565,7 @@ nodes:
 
 - id: C_20260921_FULL_CLASSICAL_ALL_ACTIONS
   status: AUTHOR-PROOF
-  review: pending
+  review: research/frontier-global-20260920/C/48-luna-review-full-classical.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260920_LOCAL_RETENTION_EULER
