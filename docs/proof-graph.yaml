@@ -4884,6 +4884,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/18-luna-signed-factor-constraints.md
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/18-luna-signed-factor-constraints-luna-review.md
 
+- id: R30_Y2_C1_FACTOR_SATURATION_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/20-luna-c1-factor-saturation-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_SIGNED_FACTOR_CONSTRAINTS]
+  statement: "Audit the proposed conductor-saturated leading-coefficient implication for signed factors in the fixed HK chart."
+  result: "The exact generic leading-coefficient lattice is L_m=C[t] for every integer m, so the weak product-section assertion is tautological. The explicit squarefree family f_n with valuation pattern (-n,1,...,1) has a negative factor with a pole on C while the product is regular; factorwise conductor saturation fails."
+  boundary: "Fixed-chart algebra only. The f_n are not target pullbacks h(P,Q) for Keller pairs; excluding their signed records from one actual source factorization remains open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/20-luna-c1-factor-saturation.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/20-luna-c1-factor-saturation-review.md
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
