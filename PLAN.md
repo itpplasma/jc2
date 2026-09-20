@@ -78,8 +78,18 @@ connection. The bounded-source cohomology packets `/11--13` now have independent
 reviews/integration on main. Packet 12 also identifies a maximal finite-free
 original-source module with bounded corrected transport. These strengthen the
 finite/bounded side but do not force horizontality of the nonzero residue
-quotient or a universal polynomial repair. Attack that NONZERO-residue quotient,
-not a known solvable kernel or the already characterized raw-stability criterion.
+quotient or a universal polynomial repair.
+
+Fresh C0/14 is **AUTHOR-PROOF** and now requires one focused review. It claims
+an all-fibre polynomial differential interpolation theorem: every C[P]-linear
+map on a finite saturated source module has a finite-order polynomial
+D_q-differential realization, with an explicit Bezout order bound. If this
+passes, retire **polynomial differential representability itself** as a
+source-forcing mechanism—it realizes zero and nonzero Lambda alike. The
+changed target is stricter: left divisibility by D_q in the relative
+differential-operator algebra, or an actual bounded primitive/connection on
+the nonzero-residue quotient. Attack that quotient, not a known solvable
+kernel, raw stability, or mere existence of a global finite-order operator.
 
 Entry conditions: preserve ordinary versus reflexive fractional products,
 complete unramified missing points, all residue fields, and the precise
@@ -116,8 +126,27 @@ native coefficient system that survives the known rational, formal and
 non-Keller controls; then show how it reaches the consumer. A new equivalent
 wording of S in C[P,Q], finite orbit, or one-point fibres is not a checkpoint.
 Do not promote the restricted angular family to all RNS sources.
-The auxiliary Rees Smith index in B0/28 is conditional on a verified unit
-entry and nonnegative Rees-lattice hypotheses; it is not a descent theorem.
+B0/28's constant-content logarithmic lemma now has an independent
+`PASS-WITH-SCOPE`; its explicit polynomial-field survivor remains a control,
+not a Keller pair. The auxiliary Rees Smith index is still conditional on a
+verified unit entry and nonnegative Rees-lattice hypotheses; it is not a
+descent theorem.
+
+Fresh B0/29 is **AUTHOR-PROOF** and deserves priority review because it is a
+genuine same-source bridge rather than another membership detector. On each
+component of the special-cancellation cusp it constructs the normalization
+parameter z, identifies residue degree f_i with deg(z), and claims
+
+    R_fin,i = 2 g_i - 2 + f_i + n_inf,i >= f_i - 1,
+
+so f_i>1 forces finite escaping ramification at an actual point of A_F on the
+cusp. If the proof passes, the next B-NATIVE theorem is the finite
+intersection/contact budget for A_F with this cusp, compared with
+sum_i(f_i-1); then handle the all-f_i=1 split branch separately. Keep the
+centering hypothesis explicit: the cusp origin lies outside A_F, so the cusp
+itself cannot be an A_F component and the finite-intersection problem is
+well-posed. Do not substitute raw projective Bezout before subtracting the
+common infinity contact.
 
 ### MONO — literature dictionary before a bounded monodromy pilot
 
