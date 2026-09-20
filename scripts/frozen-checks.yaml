@@ -671,6 +671,7 @@ R24_SIMPLE_LEAKAGE_COLLISION_RESONANCE:
   files:
     research/r24-common-prefix/06-simple-leakage-collision-resonance.md: 273aca17053f9b8e09788f267b5e943d66d18ee7d471df5d8e8ffbf67e679461
     research/r24-common-prefix/check_simple_leakage_collision_resonance.py: ea196f5201138fb6aaea4798d6cd4819f9679d4d41bcf919fdb8ceeb92f9db45
+    research/r24-common-prefix/review-20260920-luna-simple-leakage-collision-resonance.md: 8f7b693c56c91b3fda4401f3b82071d83135981a3691c9b63aab48cf967b0a9e
   provenance: gate-run
   result: PASS
   seconds: 0.43

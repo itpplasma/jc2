@@ -1268,19 +1268,20 @@ nodes:
   - research/r24-common-prefix/check_native_leakage_frontier.py
 
 - id: R24_SIMPLE_LEAKAGE_COLLISION_RESONANCE
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R27-A
   owner: master
-  review: pending
+  review: research/r24-common-prefix/review-20260920-luna-simple-leakage-collision-resonance.md
   depends_on:
   - R24_TERMINAL_SELF_INTERACTION_RESONANCE
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
   statement: At a simple root omega of g=gcd(A',B') supporting the first leakage row m in the strongest terminal chart, local fibre scaling and the birational normalization condition C(A,B)=C(W) force m | (Delta-1). With q=(Delta-1)/m, the two local normalization sheets have target collision order 2q-1. The divided-difference curves S_A=(A(X)-A(Y))/(X-Y) and S_B=(B(X)-B(Y))/(X-Y) are coprime and meet at (omega,omega) with multiplicity 2(q-1), hence 2(q-1) <= (r-1)(s-1).
-  result: In the strongest even-Delta sector, q is odd and 3<=q<=floor((r-1)(s-1)/2)+1. Therefore simple-root leakage is impossible for (r,s)=(2,3); for (2,5),(2,7),(3,4) only q=3 survives; for (2,9),(3,5) only q=3,5 survive. The terminal family P=W^2+t^m, Q=(1/m) integral_0^W(P-X^2)^(q-1)dX has J=t^(mq-1) and saturates the Bezout budget, so the bound is sharp at terminal level.
-  boundary: Simple roots of g only. Does not treat multiple terminal ramification roots, the immersed g=1 branch, or exclude the surviving q=3/q=5 native resonances. The local collision/Bézout theorem is AUTHOR-PROOF; the checker verifies only the sharp model family and small-ratio arithmetic filters.
+  result: Luna Max independently passes the weighted fibre scaling, analytic involution and odd collision-order calculation, the divisibility m | (Delta-1), the divided-difference coprimality/intersection argument, the affine Bezout bound, the even-Delta parity filters, and the sharp terminal family. Two independent reviews found no repair; the 28/28 exact replay passes. The result is a terminal/local restriction, not a native-source exclusion.
+  boundary: Simple roots of g only. Does not treat multiple terminal ramification roots, the immersed g=1 branch, odd-Delta endpoint resonance, or exclude the surviving q=3/q=5 native resonances. The first unsupported bridge is transfer from the terminal chart to an arbitrary literal RNS source; no JC2 conclusion follows.
   files:
   - research/r24-common-prefix/06-simple-leakage-collision-resonance.md
   - research/r24-common-prefix/check_simple_leakage_collision_resonance.py
+  - research/r24-common-prefix/review-20260920-luna-simple-leakage-collision-resonance.md
 
 - id: R24_MULTIPLE_ROOT_LEAKAGE_JET_FILTER
   status: INDEPENDENT-PASS-WITH-SCOPE

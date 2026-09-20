@@ -706,6 +706,17 @@ unsupported bridge is literal native RNS support for the surviving passports;
 it does not replace the separate packet-08 deep-jet result or close the native
 q=3 chain.
 
+Packet 06's two independent Luna Max audits pass the simple-root collision
+calculation at its stated terminal scope. The weighted fibre scaling and
+analytic involution give the odd collision order `2q-1`, hence
+`m | (Delta-1)`; divided-difference coprimality and local intersection give
+`2(q-1) <= (r-1)(s-1)`. The even-`Delta` filters and the sharp terminal family
+replay (`28/28`) also pass. Simple terminal roots only are covered: multiple
+roots, the immersed endpoint, odd-`Delta` resonance, and the surviving native
+`q=3/q=5` passports remain open. The first unsupported bridge is transfer from
+this terminal chart to an arbitrary literal RNS source, so the packet is not a
+JC2 conclusion.
+
 ### Submersion-coupled q=3 progress
 
 Packets 11-12 prove:

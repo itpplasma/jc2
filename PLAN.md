@@ -42,6 +42,11 @@ No intermediate milestone is the objective.
    native support contradiction for the surviving passports remains open;
    the separate packet-08 argument independently excludes `ell>=2` in the
    same reduced local model.
+   Packet 06 is now independently reviewed at reduced/local scope: a simple
+   residual class gives `m | (Delta-1)`, collision order `2q-1`, and the sharp
+   divided-difference Bézout bound. Its first unsupported bridge is still
+   transfer to arbitrary literal native RNS support, especially the surviving
+   `q=3/q=5` passports.
    Packet 03’s endpoint split and self-interaction Wronskian formula are now
    independently reviewed after correcting Corollary D: strict pre-endpoint
    timing alone gives divisibility, while `g=1` still needs the squarefree and
