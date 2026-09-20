@@ -2872,7 +2872,7 @@ independent reviews, each promoted only at its bounded scope.
 The Y3 coordinate-Kummer packet computes the filling quotient in the actual
 source subgroup basis for the finite cover ((x,y)mapsto(x^3,y)). With
 (Gamma=mathbb Z^2), (H=langle a^3,bangle), and source basis
-((alpha,eta)=(a^3,b)), the relation vectors are
+((alpha,beta)=(a^3,b)), the relation vectors are
 (E_P=(1,0)), (E_Q=(0,1)), and the formal/projective infinity vector
 ((-1,-1)). Its seven Smith-quotient cases and the two mod-three
 alpha/beta quotient killers replay exactly. Review 166 is **PASS WITH
@@ -3643,8 +3643,8 @@ closure in the finite normalizer, its normalization has degree
 (mu-m_i); finite ramification is supported where retained branches meet
 missing boundary points, with the point at infinity kept as a separate
 Hurwitz term. The normalization-budget correction is the total own-branch
-local degree (b_j(t)=B(z,	au)). Its Hurwitz contribution is instead
-(B-eta=b_j(t)-eta), and cross-branch (B-eta) terms at multibranch
+local degree b_j(t)=B(z,tau). Its Hurwitz contribution is instead
+B-beta=b_j(t)-beta, and cross-branch B-beta terms at multibranch
 target points must remain in the formula. The quoted Suzuki inequality gives
 the scoped pointwise correction bound, not universal vanishing.
 
@@ -3655,3 +3655,20 @@ record for an arbitrary hypothetical Keller source and extracting a global
 incompatibility. See
 `frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/` and proof
 graph node `R30_RETAINED_COMPANION_HURWITZ_RECORD`.
+
+## Smooth retained companion rigidity (20 September 2026)
+
+The retained-companion Hurwitz record now has a reviewed downstream filter.
+If every selected image branch at every finite boundary value represented in
+the retained closure is smooth, Corollary 7.5 applies to all boundary points
+above each value and forces every own correction b_j(t) to vanish. Packet 188
+then removes finite ramification. For a connected closure component of degree
+n, the infinity contribution is at most n-1, so 2g-2 <= -2n+(n-1)=-n-1;
+thus n=1. A finite retained/missing endpoint over such a smooth value would
+itself give b_j(t)>0, so it is excluded. Luna review 189 repaired the
+hypothesis: smoothness of one target component alone is not enough when
+another singular image branch passes through the same value. The all-branches
+qualification is therefore part of the theorem. This is a scoped Y1/Y2
+filter, not a source adapter or JC2 closure. See
+`frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/` and proof
+graph node `R30_SMOOTH_COMPANION_RIGIDITY_FILTER`.

@@ -1,6 +1,6 @@
 # JC2 live plan
 
-Updated 20 September 2026 at `main@37c8c299`. **Unrestricted JC2 is OPEN.**
+Updated 20 September 2026 at `main@756903dd`. **Unrestricted JC2 is OPEN.**
 This is the sole live strategy/task dashboard. `docs/proof-graph.yaml` records
 evidence and dependencies; `docs/route-ledger.md` records dead ends, controls
 and route history; `AGENTS.md` governs model routing. Fetch current `main` before acting. A newer mathematical discovery overrides this plan only after its scope and first unsupported implication are recorded.
@@ -69,13 +69,13 @@ independent rederivation, and a candidate-original statement may still be open.
    pass; it rectifies finite jets after a mate is assumed but does not imply
    complete flow, polynomial inversion or a new source obstruction.
    The same-source generic-fiber identity adds `rank Pic^0(C(r))=N+n_inf-nu_P-1>=0` with Hurwitz data;
-   its independently reviewed retained-companion packet keeps `mu-m_i`, own/cross corrections,
-   and companion Hurwitz terms source-labelled. **Prior-art boundary:** Friedland 1999, Cor. 5.2 already proves
-   that for a Jacobian pair with all fibres of the chosen component irreducible, monodromy on `H^1`
-   has no nontrivial fixed class and the compactified regular fibre has genus at least two; Chau 2012
-   also rules out the irreducible constant-genus case. Therefore the repository genus-0/1 filter is an
-   independent rederivation/consumer, not a novelty claim. The candidate-original frontier is the
-   same-source Picard/retained-companion/Hurwitz coupling and any new source-uniform contradiction in genus>=2.
+   The reviewed companion packets keep `mu-m_i`, own/cross corrections and Hurwitz terms source-labelled.
+   **Prior-art boundary:** Friedland 1999, Cor. 5.2 already gives no nontrivial fixed class in `H^1`
+   for the all-fibres-irreducible component and genus at least two; Chau 2012 rules out the irreducible
+   constant-genus case. The repository genus-0/1 filter is an independent rederivation/consumer, not a novelty claim.
+   The all-branches smooth-companion filter forces retained components to degree one and excludes endpoints there.
+   The candidate-original frontier is same-source Picard/companion/Hurwitz coupling and a source-uniform
+   contradiction in genus>=2; genus 1 is excluded under imported irreducible-fiber reduction and genus 0 forces `N=0`.
 6. **GREEN — important negative controls.** Finite-depth Keller jets,
    source-faithful non-Keller normalizers, anonymous cover data, local
    power-sum cancellation, and fixed-`(P,B)` repair can imitate the desired

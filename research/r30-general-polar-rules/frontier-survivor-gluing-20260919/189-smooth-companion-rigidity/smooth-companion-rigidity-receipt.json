@@ -39,8 +39,8 @@
       "infinity_ramification_upper_bound": 6
     }
   ],
-  "elapsed_seconds": 0.158447,
-  "note_sha256": "b6677da06d7058b009e10d0d955bc1b187d4e2ec9f2e9cbea129b575c6eb4c42",
+  "elapsed_seconds": 0.191807,
+  "note_sha256": "62ed725debb3c1c5507dea8ed32693a6ceb4e0dd365ea804b8e67029ffe0ac41",
   "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
   "power_cover_models": [
     {

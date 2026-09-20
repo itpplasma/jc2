@@ -6524,6 +6524,35 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/188-retained-companion-hurwitz-luna-review.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/check_retained_companion_hurwitz.py
 
+- id: R30_SMOOTH_COMPANION_RIGIDITY_FILTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/189-smooth-companion-rigidity-luna-review.md
+  lane: R30-Y1-Y2
+  depends_on: [R30_RETAINED_COMPANION_HURWITZ_RECORD]
+  statement: >-
+    If every selected image branch at every finite boundary value relevant to
+    a retained companion is smooth, then the reviewed point-correction bound
+    kills all own corrections, the retained closure has no finite ramification,
+    and every nonempty connected companion component has degree one over the
+    normalized target line.
+  result: >-
+    The repaired packet applies Corollary 7.5 to all boundary points above a
+    value (not just to one target component), then uses tame Riemann-Hurwitz
+    with the infinity contribution at most n-1. Luna review 189 passes the
+    all-branches hypothesis, degree-zero case, endpoint exclusion, and exact
+    power-cover/Hurwitz controls.
+  boundary: >-
+    Smoothness of one D_i alone is insufficient when another singular image
+    branch passes through the same target value; the all-branches hypothesis
+    is essential. The packet does not construct that hypothesis for an
+    arbitrary Keller source or yield a global contradiction.
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/189-smooth-companion-rigidity.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/check_smooth_companion_rigidity.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/smooth-companion-rigidity-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/189-smooth-companion-rigidity-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/check_smooth_companion_rigidity.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
