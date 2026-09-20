@@ -729,3 +729,101 @@ statements:
   our_notation: "The Euler characteristic here is the same chi(X_t) as in PAR95-T14; this entry is the un-generalized (no isolated-singularities-at-infinity hypothesis needed) ancestor of PAR95-T14's (i)<=>(iv) equivalence for n=1."
   applicability: unverified for RNS family
   caveats: "Not read in the 1984 primary text; both citing sources agree exactly, but neither is the paper itself, so this remains SECONDARY. No repository consumer node exists yet."
+
+- id: AUDIT-BKK-DIM
+  paper: belov-kanel-kontsevich-2007
+  cite: "BKK, arXiv math/0512171, introduction, printed pp.1–2"
+  url: https://arxiv.org/pdf/math/0512171
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Characteristic zero; n counts Weyl algebra pairs / polynomial variables as specified in
+    the paper.
+  statement: DC_n implies JC_n and JC_(2n) implies DC_n; the conjectures are stably equivalent.
+  caveats: Not fixed-n equivalence or strict separation. Statement/dimension read, not an independent
+    reconstruction of the full proof.
+  uses: []
+- id: AUDIT-NN98-T2
+  paper: neumann-norbury-1998
+  cite: Nontrivial rational polynomials in two variables have reducible fibres, Theorem 2
+  url: https://arxiv.org/pdf/math/9805093
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: A rational polynomial in two complex variables with every fibre irreducible.
+  statement: The polynomial is a coordinate.
+  caveats: Rational generic fibre alone is insufficient; a Kaliman target change must be transported explicitly.
+  uses: []
+- id: AUDIT-OREV87-T11
+  paper: orevkov-1987
+  cite: On three-sheeted polynomial mappings of C2, Theorem 1.1, printed p.587
+  url: https://www.mathnet.ru/eng/im1571
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: A polynomial map of C2 of geometric degree 2 or 3.
+  statement: A nonsingular such map is bijective; in particular a noninvertible Keller plane map does
+    not have geometric degree 2 or 3.
+  caveats: Geometric degree is not polynomial total degree; read the original formulation before reuse.
+  uses:
+  - AUDIT_20260920_MONODROMY_UNCOVERED_SOURCE
+- id: AUDIT-OREV87-L42
+  paper: orevkov-1987
+  cite: Same paper, Lemma 4.2 and Corollary 4.3, printed p.593
+  url: https://www.mathnet.ru/eng/im1571
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: "The finite-fibre, nonzero constant-Jacobian map and regular extension/contraction constructed in Sections 2–4."
+  statement: N-1 equals the sum over nonconstant finite boundary components of their generic local degrees
+    plus the finite-point excess local degrees; hence the sum of generic local degrees is at most N-1.
+  caveats: 'This identity precedes the degree-three case analysis. Local degree is not automatically e*f:
+    prove the source-compactification to normalization dictionary including tangential ramification. Only
+    the stated portions were read.'
+  uses:
+  - AUDIT_20260920_MONODROMY_UNCOVERED_SOURCE
+- id: AUDIT-DOM00-T1
+  paper: domrina-2000
+  cite: Four-sheeted polynomial mappings of C2. II. The general case, opening theorem
+  url: https://www.mathnet.ru/eng/im273
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Polynomial map of the complex plane of geometric degree 4.
+  statement: Such a map has a critical point; hence no Keller counterexample has geometric degree 4.
+  caveats: Primary theorem page read; the complete 33-page proof was not independently audited here.
+  uses: []
+- id: AUDIT-CHAU99-VIT-T11
+  paper: chau-1999-vitushkin
+  cite: "A remark on Vitushkin’s covering, Acta Math. Vietnam. 24 (1999), 109–115, Theorem 1.1"
+  url: https://math.ac.vn/uploads/files/9901109.pdf
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Polynomial Keller map C2->C2; a curve Gamma homeomorphic to C; the map over C2 minus Gamma
+    is an unbranched covering.
+  statement: The map is bijective.
+  caveats: The entire nonproper locus being a cusp meets this condition. Not a statement about arbitrary
+    finite permutation representations, all irreducible polynomial curves, or multiple-component loci.
+  uses:
+  - AUDIT_20260920_MONODROMY_UNCOVERED_SOURCE
+- id: AUDIT-KALLSTROM-LIFT
+  paper: kallstrom-liftable-derivations
+  cite: "arXiv math/0604559v3, Theorem 2.2.1 (L2–L3)"
+  url: https://arxiv.org/pdf/math/0604559
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Normal/Krull finite tame generically separably algebraic setting with the residue-field
+    hypotheses in Theorem 2.2.1.
+  statement: "Under the theorem’s hypotheses, target derivations tangent to the reduced discriminant lift to the normal source, with the stated equality in the algebraic-residue case."
+  caveats: 'The complete missing locus can strictly exceed the discriminant: missing e=1 components need
+    additional ideal-tangency arguments. The repository LS adapter remains separately reviewable.'
+  uses: []
+- id: AUDIT-MIY-PSEUDO-GALOIS
+  paper: miyanishi-2015-lectures
+  cite: arXiv 1504.07179v1, Section 2.5, Lemma 2.5.1 and immediately following Galois paragraph
+  url: https://arxiv.org/html/1504.07179v1
+  read: primary-text
+  status: QUOTED-CHECKED
+  hypotheses: Affine pseudo-covering as defined there; for the Galois assertion its function-field extension
+    is Galois.
+  statement: The Galois normalization over the target is finite etale. Lemma 2.5.1 supplies pseudo-covering
+    under its target Picard and source-unit assumptions.
+  caveats: Application to D0 uses the separately reviewed decoder, units and pseudo-covering interface.
+    Do not confuse L/K with K/E or import a different pseudo-plane parametrization.
+  uses: []
+
