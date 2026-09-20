@@ -60,7 +60,7 @@ opposite to the one the route needed.
 | Chau 1999 | Ann. Polon. Math. 71, 287-310, `10.4064/ap-71-3-287-310` | Non-zero constant Jacobian maps of `C^2`; nonproper-set structure | - |
 | Chau 2004 | Ann. Polon. Math. 84, 203-210, `10.4064/ap84-3-2` | Jacobian condition and the non-proper value set; the line-component theorem consumed by U2 and by the R17 first-face argument | The pinned statement is used at its exact scope; dicritical degree-ratio preservation does **not** imply the boundary parametrization is a power of one polynomial |
 | Kaliman 1993 | Proc. AMS 117, 45-51, `10.1090/S0002-9939-1993-1106179-7` | Reduction of JC2 to a target component whose every fibre is irreducible; repository statement KAL93-T1 is primary-text checked | The target change alters degree/Newton data, so it cannot be silently combined with an RNS/minimal-degree normalization |
-| Friedland 1999 | Ann. Polon. Math. 72, 219-249, `10.4064/ap-72-3-219-249` | Cor. 5.2: for a Jacobian pair with every fibre of the selected component irreducible, monodromy on H^1 of a regular affine fibre has no nontrivial fixed element; in particular the compactified regular fibre has genus at least two. Friedland credits earlier genus bounds to Razar, Heitmann and Le--Weber | Does not close the genus>=2 case; therefore the repository genus-0/1 filter is an independent rederivation/consumer, not a novelty claim |
+| Friedland 1999 | Ann. Polon. Math. 72, 219-249, `10.4064/ap-72-3-219-249` | Classical genus/monodromy restrictions used after the irreducible-fiber reduction; earlier audit associates these with Cor. 5.2 and credits Razar, Heitmann and Le--Weber. Apply genus-at-least-two only to a hypothetical noninvertible survivor | The previous unqualified genus-at-least-two sentence fails the polynomial-automorphism control. Its exact primary wording must be rechecked; D-HG does not rely on that unqualified formulation. Genus zero is a positive degree-one case, not impossible. The genus>=2 case remains open |
 | Chau 2008 | Ann. Polon. Math. 93, 247-251, `10.4064/ap93-3-5`; https://www.impan.pl/en/publishing-house/journals-and-series/annales-polonici-mathematici/all/93/3/85382/plane-jacobian-conjecture-for-simple-polynomials | A Keller map is invertible when one component is simple: every compactification-boundary component maps with degree 0 or 1 | Simplicity of an arbitrary Keller component is not known |
 | Chau 2012 | Ann. Polon. Math. 105, 13-19, `10.4064/ap105-1-2`; https://geodesic.mathdoc.fr/articles/10.4064/ap105-1-2/ | Every polynomial C^2->C with irreducible fibres of the same genus is a coordinate; hence a counterexample cannot have all P-fibres irreducible of one constant genus | Does not exclude varying higher-genus fibres; any high-genus/infinity lane must start beyond this theorem |
 | McKay, Wang 1991 | Proc. AMS 111, 35, `10.2307/2047856` | Jacobian condition with two points at infinity | - |
@@ -232,3 +232,25 @@ must be checked, not assumed, at each corner.
 | Nakai, Baba 1977 | Osaka J. Math. 14, 403-409, 1977 (no DOI recorded; Osaka J. Math. has no Crossref registration at all; verified via zbMATH Zbl 0373.12010 and the Project Euclid landing page) | [Read: bibliographic record only.] A generalization of a degree-structure theorem attributed to "Magnus"; candidate background for the "nondivisible" hypothesis of the hard core | The identity of the "Magnus" theorem being generalized was not established here (see the Magnus 1955 rejection below); do not cite Nakai-Baba as the source of the nondivisible hypothesis without first re-deriving that chain, or use Heitmann instead as this repository already does |
 
 **Not added — could not be resolved.** "W. Magnus, Monatsh. Math. 59 (1955)," as given in the 19 September review, does not resolve. The full table of contents of Monatshefte fur Mathematik vol. 59 (1955) (30 items, checked against both Crossref's journal listing and zbMATH) contains no paper by any Magnus, and a zbMATH author search for Wilhelm Magnus in 1955 returns three papers, none in Monatshefte fur Mathematik and none about polynomial degree or Jacobian identities. This citation is not recorded here and should not be relied on; if a Magnus-attributed degree theorem is needed, find and verify its actual source before using Nakai-Baba 1977 or any other secondary attribution.
+
+## D-HG boundary-lift sources and scope correction — 20 September 2026
+
+| Source | Exact reference and read depth | Use | Does not supply |
+|---|---|---|---|
+| Stacks Project, Riemann--Roch | Section 53.5, Lemma 53.5.2, tag 0B5B, https://stacks.math.columbia.edu/tag/0B5B ; primary statement, degree and duality formulas inspected 20 September 2026 | Standard curve cohomology for the exact evaluation map L(E) -> O_Z and its cokernel dimension in D-HG note 01 | No vanishing of the distinguished Keller jet class; no special-value extension |
+| Chau, constant-genus criterion | arXiv:1005.3866v2 (3 June 2010), Theorem 3, first page, https://arxiv.org/abs/1005.3866v2 ; primary theorem page and journal metadata inspected; published reference remains the Chau 2012 entry above | Final consumer after constant genus of ALL irreducible P-fibers is proved | Generic isotriviality, a lift over C(r), or a finite sample of regular fibers does not establish the hypothesis |
+
+D-HG's scoped proofs, code, exact controls and read-depth provenance are in
+`research/r30-general-polar-rules/path-d-high-genus-20260920/`. Their novelty is
+**NOVELTY-UNRESOLVED**: pointed-curve deformation and Riemann--Roch methods are
+classical. Author execution is not independent review or proof of a new JC2 case.
+
+**Scope correction controlling future imports:** the earlier unqualified
+Friedland genus-at-least-two wording must not be applied to all Keller pairs.
+The automorphism P=x, Q=y has irreducible genus-zero fibers and is an immediate
+positive control. D-HG uses high genus only on a hypothetical noninvertible
+reduced branch and keeps genus-zero degree-one closure separate. Fresh direct
+retrieval of the Friedland PDF failed in this D-HG session; no fresh primary
+verification of its exact Corollary 5.2 wording is claimed. The corresponding
+`FRIEDLAND99-C52` registry wording needs that source-level reconciliation before
+use without the additional noninvertible-survivor qualification.
