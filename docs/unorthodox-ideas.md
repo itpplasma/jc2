@@ -461,3 +461,77 @@ emptiness is invalid.
 The complementary algebraic producer is the actual native shared-band jet
 image. Toy Hermite dimension counts are insufficient; compute an explicit
 cokernel class for the linked native coefficients or classify its zero locus.
+
+
+## Frontier red-parent pool triage — 20 September 2026
+
+This section records the hostile triage of the 40-item A0/B0/C0/E/construction
+pool submitted after `main@f18ef30d` and rechecked against the live main,
+the current PLAN, the uniformity filter and the retired-inference ledger.
+`PROMOTE` means a falsifiable research packet is justified; it is not proof
+evidence. `PARK` means the idea has a precise reopen condition. `MERGE`
+means the content already belongs to an existing lane. `REJECT` means the
+proposal as stated has a false premise, is undefined/circular, or is only a
+rephrasing of a blocked mechanism.
+
+| # | Short name | Verdict | Triage / exact reopen condition |
+|---|---|---|---|
+| 1 | Duality pairing for the M1 pole | **PROMOTE A0** | Formulate the pole class and Grothendieck-duality/residue pairing on the actual finite normalization and source compactification. Must replay differently on missing versus retained controls and use the regular Keller volume form. |
+| 2 | Contou-Carrere/tame symbol `{P,x}_v` | **REJECT AS STATED** | No theorem supplied forces this symbol to be (1), a root of unity, or incompatible with a pole. Reopen only with a proved Keller-specific reciprocity statement on the actual source. |
+| 3 | Codifferent versus trace-pole order | **PROMOTE A0 — PRIMARY** | The codifferent is already source-localized. Seek an exact valuation inequality whose equality/strictness genuinely uses `J in C*`; test first on M1 controls. |
+| 4 | Source-unit bound on dilation torsion | **PARK — THEOREM DEPENDENT** | The claimed Brieskorn-module multiplier theorem and the passage from a base multiplier to a source unit are not yet verified at the required scope. Reopen after those two statements are frozen and checked. |
+| 5 | Saito higher-residue pairing | **PARK** | No established map from the M1 coordinate-trace pole to the proposed higher-residue class; the use of `[1]=0` is not currently justified. Reopen with an explicit complex and control computation. |
+| 6 | Formal inverse Gevrey class versus pole | **PARK LOW** | A missing-place pole at infinity has not been shown to force the claimed Gevrey growth of a local formal inverse. Reopen with one exact coefficient-growth theorem derived from Puiseux data. |
+| 7 | Abhyankar-Moh on the missing branch | **REJECT AS STATED** | A missing divisor of the finite normalization is not automatically an embedded polynomial curve in the original `A^2` to which AMS applies. Reopen only after constructing such an embedding from the actual source. |
+| 8 | Differential Galois group of the dilation ODE | **PARK LOW** | No Keller theorem makes the proposed Galois group trivial, and this risks the already-killed connectivity/L9 mechanisms. Reopen with a concrete nonabelian invariant of the actual dilation torsion. |
+| 9 | Apolar inverse system of the Jacobian polynomial | **REJECT AS STATED** | Constant Jacobian does not make the coefficient-form inverse system one-dimensional in the asserted way. A precise apolar algebra would need to be defined and proved relevant first. |
+| 10 | Mixed-volume descent | **PROMOTE B0 — CONDITIONAL** | Useful only as a coefficient-sensitive, well-founded quantity coupled to Poisson content and a **legal** source/target operation. Pure support mixed volume is another Newton invariant and cannot close B0. |
+| 11 | SAGBI obstruction for `C[P,Q]` | **PARK** | No theorem supplied says a Keller subalgebra with full RNS support must have a finite/special SAGBI basis. Reopen with a literal initial-algebra obstruction that survives tame automorphism controls. |
+| 12 | Cluster/Laurent phenomenon | **REJECT AS CURRENT CLOSER** | Collides with ledger L2: the terminal recurrence is already bilinear and no native-support-changing mutation is supplied. Reopen only with an explicit new variable that changes the source support/gauge problem. |
+| 13 | Discrete support divergence / “support fire” | **PARK** | Potentially useful language, but presently another rewriting of the Hamiltonian image identity. Reopen with a global conserved quantity that distinguishes two same-support coefficient instances. |
+| 14 | Castelnuovo-Mumford regularity descent | **PROMOTE B0 — SECONDARY** | Worth testing if an angular/source module is fixed and a legal row operation strictly lowers regularity while bounding accumulated cross-brackets. Otherwise it is bookkeeping only. |
+| 15 | Characteristic variety of the Hamiltonian field | **PARK** | The proposed singularity/multiplicity obstruction is not derived and may merely encode (dP). Reopen with a computable Lagrangian multiplicity that uses `dP wedge dQ=kappa dx wedge dy` and varies by instance. |
+| 16 | Ehrhart generating function of the rectangle | **REJECT** | Support-only and therefore fails the uniformity filter unless actual coefficient/face-root data enter a new invariant. |
+| 17 | Groebner walk between Newton orders | **PARK / INFRASTRUCTURE** | Wall crossings can organize exact reductions, but termination to contradiction/R17 has not been proved and may repeat generator-graph bookkeeping. Reopen as a proof route only with a monotone source invariant. |
+| 18 | Source adapter for one-seed Poisson content | **PROMOTE B0 — PRIMARY** | Build it from the actual finite-normalization/conductor record. Do not assume the conductor is a power of (H); prove the needed principal/one-seed statement or extract a C0 mismatch when it fails. |
+| 19 | Inductive legal term contraction | **PROMOTE B0 — PRIMARY** | R17 provides the sparse base case. Seek an actual polynomial source automorphism or target shear removing one lower term while preserving the Keller/proper-power class. One successful universal step is major progress. |
+| 20 | Jet-scheme dimension of the RNS locus | **PARK DIAGNOSTIC** | Fixed-support dimension counts are exploratory. Reopen as a theorem only with a symbolic all-degree dimension/codimension statement compatible with the automorphism locus. |
+| 21 | Height pairing on generic-fibre Mordell-Weil | **PROMOTE C0 — PRIMARY, REPAIRED** | The reviewed Picard/MW record is real, but (x,y) are rational functions, not automatically MW sections. First construct a canonical degree-zero boundary divisor class, then compute a height/intersection pairing two ways. |
+| 22 | Logarithmic Chern numbers of the same source | **PROMOTE C0 — SECONDARY** | Source-global and potentially strong. Fix one proper source model and full boundary first; then derive exact log-Chern identities. Do not invoke BMY/Noether before checking hypotheses and correction terms. |
+| 23 | GRR on the graph in a fixed compactification | **PARK** | A fixed actual-source graph can avoid the old anonymous-graph failure, but the boundary correction is not yet defined. Reopen after naming the precise (K)-class and the term that R25’s missing infinity relation would control. |
+| 24 | “conductor is ((J)=1)” | **REJECT — FALSE IDENTIFICATION** | The Jacobian ideal is not the conductor of `C[P,Q] subset C[x,y]`, and the latter extension is not globally finite. This cannot be used to erase missing normalization branches. |
+| 25 | Iitaka/log-canonical divisor contradiction | **PARK / C0 FALLBACK** | Plausible source-global numerical invariant, but “log Calabi-Yau versus big” is not established. Reopen after computing (K_Y+D) on the actual compactification including every discrepancy. |
+| 26 | Units + `pi_1(A^2)=1` character obstruction | **REJECT AS STATED** | Boundary meridians live in a complement/normalization with nontrivial fundamental group; source units do not force every monodromy character to be trivial. |
+| 27 | Two computations of `chi(O_Y(-M))` | **PROMOTE C0/E — HIGHEST LEVERAGE** | Put the Path-C retained/missing divisor and Path-E jet exact sequence on one proper source model and compute one Euler characteristic/degree defect by both packages. Must keep all boundary and exceptional-value terms. |
+| 28 | Distinguished jet class as an Ext/log-form class | **PROMOTE E1 — CONDITIONAL** | Valuable if the existing cokernel is identified with a concrete Ext class and the Keller (2)-form gives an actual map/splitting killing **that** class. Mere relabelling is not progress. |
+| 29 | Uniqueness of minimal good resolution/model | **REJECT AS STATED; REPAIR** | The required uniqueness of a minimal pencil/MMP model is too strong. Replace by a canonical relative log/stable model or another functorial model with a proved extension property. |
+| 30 | Algebraic period map on `A^1` must be constant | **REJECT — FALSE PREMISE** | Nonconstant algebraic variations/period maps exist; polynomial source does not imply constancy. |
+| 31 | Atypical-value list from Newton data | **PARK AS E2 ORGANIZER** | Useful to enumerate/check finitely many special values, but Newton data alone fail the uniformity filter and do not prove extension of the lift. |
+| 32 | Source-provenance image of global (2)-forms is one-dimensional | **REJECT — FALSE PREMISE** | (H^0(A^2,Omega^2)=C[x,y],dx wedge dy), not a one-dimensional space. A repaired provenance map would need a bounded/logarithmic subspace selected by the compactification. |
+| 33 | Restrict a false JC3 example to a nonlinear plane | **REJECT — FALSE PREMISE** | The complex Jacobian conjecture in dimension three is not known false; no “Alpoege 3-fold” counterexample is an available input. |
+| 34 | Reconstruct from link of (A_f) at infinity | **MERGE WITH EXISTING B/K3 CONSTRUCTION LANE** | Useful candidate generator for the bounded reverse-(A_f) programme; no new proof lane. |
+| 35 | Escape-time/Lyapunov construction search | **MERGE WITH K5 DIAGNOSTIC** | Numerical search may produce exact candidates; non-escape proves nothing. |
+| 36 | Fourier-Mukai/derived graph invariant | **REJECT AS CURRENT ROUTE** | No computed derived invariant beyond the existing properness/trace data is supplied; presently a rephrasing. |
+| 37 | Log-Calabi-Yau mirror degree | **REJECT AS CURRENT ROUTE** | Mirror degree is not defined or proved invariant for the actual source compactification; explicitly heuristic. |
+| 38 | Nonabelian-Hodge energy | **REJECT AS STATED** | No theorem says a polynomial Keller source gives zero harmonic energy, while missing sheets give positive energy. |
+| 39 | Tame-generation cocycle | **REJECT / CIRCULAR** | Jung-van der Kulk describes automorphisms; a hypothetical nonautomorphism has no factorization in that amalgam from which the proposed cocycle is defined. |
+| 40 | Prismatic/syntomic annihilator | **PARK DORMANT** | This correctly names the missing transfer theorem that killed the old `Spec Z` idea, but neither the prismatic lift of the actual dilation class nor a characteristic-zero torsion bound is supplied. Reopen only after both are explicit. |
+
+### Staffing consequence
+
+The active order is now:
+
+1. **C27 + corrected C21** — same-source Euler/height invariants using already
+   reviewed global objects.
+2. **A3 + A1** — codifferent pole-order arithmetic and a duality/residue
+   pairing for the already-proved M1 trace pole.
+3. **B18 + B19**, with B10/B14 only as monotones after a legal source operation
+   exists.
+4. **E28 plus a repaired E2 canonical-model/extension theorem**; E31 only
+   organizes special values.
+5. Existing bounded reverse-(A_f)/F2 construction; entries 34/35 are candidate
+   generators, not proof evidence.
+
+Do not send rejected entries back into the persistent discovery queue without
+the stated reopen condition. In particular, false-premise entries 24, 30, 32
+and 33 are hard stops, not low-priority ideas.
