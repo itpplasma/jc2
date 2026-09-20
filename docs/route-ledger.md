@@ -4816,6 +4816,16 @@ all-`f_i=1` branch. No B0 or JC2 closure follows.
   parameters. This is a lower-bound restriction only: the localized
   Jacobian-one control realizes the same pattern, and no `L_i=0` or upper
   contact budget follows.
+- **B0 finite contact capacity — SCOPE-REPAIR.** Packet B0/33 has a Luna
+  review in `B0/34-luna-review-finite-contact-capacity.md` and a Sol
+  cross-model review in `B0/35-sol-cross-review-finite-contact-repair.md`.
+  The exact polynomial capacity
+  `I_fin(D_alpha,C_beta)=deg(q_alpha^r-beta^r p_alpha^s)<=m'_alpha*r*s`
+  and the projective infinity subtraction pass. The clean-point formula
+  `w^e=t^I`, with total ramification `f(e-gcd(e,I))`, needs explicit tame
+  completed-local-cover hypotheses; generic DVR data alone do not supply it.
+  The all-`f_i=1` relation `rho(m_alpha)^I=1` is valid at clean points. No
+  upper ramification/contact bound or B0 closure follows.
 - **B0/28 constant-content lemma — REVIEWED CONTROL.** The logarithmic
   splitting/control passes at scope. Its Rees determinant does not supply
   the separate unit-entry/nonnegative-lattice hypotheses and is not a

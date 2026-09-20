@@ -53,13 +53,17 @@ pullback contact is `f_i I_y(A_F,C_beta)`. The tempting pointwise bounds
 `e_p-1 <= I_y` and `R_fin <= I` are false under the recorded
 finite-normalizer control. Do not reopen them.
 
-Next obligation A2: compute finite contact capacity
+The finite contact capacity is now computed at reviewed scope:
 
     I_fin(A_F,C_beta) = I_projective - I_infinity
 
-using the actual one-place-at-infinity parametrization. Raw Bezout is not the
-desired estimate. If the target strict inequality fails, classify equality
-survivors exactly.
+using the actual one-place-at-infinity parametrization, with
+`I_fin(D_alpha,C_beta)=deg(q_alpha^r-beta^r*p_alpha^s)<=m'_alpha*r*s`.
+The clean-point base-change formula is usable only after the explicit tame
+completed-local-cover hypotheses in the scope repair; generic DVR data alone
+do not justify `w^e=t^I`. The next target is an RNS-specific degree drop,
+singular-gluing/divisibility pattern, or source-global unit-lattice inequality.
+If the strict inequality fails, classify equality survivors exactly.
 
 Next obligation A3: treat the all-`f_i=1` branch separately. Do not infer an
 `f_i>1` component from `mu>1`. The reviewed unit-lattice lemma now gives a

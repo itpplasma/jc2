@@ -9447,16 +9447,35 @@ nodes:
   - research/unblock-round-20260920/verifier-reports/INV-B-5-luna-review.md
 
 - id: B0_20260920_CUSP_FINITE_CONTACT_BUDGET
-  status: OPEN
-  review: pending
+  status: SCOPE-REPAIR
+  review: research/frontier-parallel-20260920/B0/34-luna-review-finite-contact-capacity.md
+  cross_model_review: research/frontier-parallel-20260920/B0/35-sol-cross-review-finite-contact-repair.md
   lane: B0
   depends_on: [B0_20260920_CUSP_NONPROPER_RAMIFICATION_AUTHOR]
-  statement: Prove a source-faithful local ramification-to-intersection comparison and compute the finite intersection/contact capacity of the actual nonproper set A_F with the special-cancellation cusp after subtracting their common infinity contact.
-  success_condition: Derive an upper bound strong enough to contradict R_fin,total >= mu-#components(T), or classify the equality/survivor cases exactly.
-  boundary: Raw projective Bezout is insufficient. Local residue degrees, multiple branches and the shared r:s infinity slope must be kept explicitly.
+  statement: >-
+    The exact finite contact capacity is
+    I_fin(D_alpha,C_beta)=deg(q_alpha^r-beta^r p_alpha^s)<=m'_alpha*r*s,
+    with the corresponding projective infinity subtraction and summed bound
+    I_fin(A_F,C_beta)<=r*s*sum(m'_alpha). At a clean smooth point, after the
+    explicit tame local-cover hypotheses, the normalized base change
+    w^e=t^I has gcd(e,I) branches and total ramification f(e-gcd(e,I));
+    in the all-f_i=1 split branch, rho(m_alpha)^I=1.
+  success_condition: >-
+    Derive an RNS-specific degree drop, singular-gluing/divisibility pattern,
+    or source-global unit-lattice inequality strong enough to contradict the
+    reviewed ramification lower bound or classify every equality survivor.
+  boundary: >-
+    Sol identifies a repair: generic DVR data alone do not justify the closed
+    point model w^e=t^I. The local formula is usable only at clean smooth
+    points with the added tame/strictly-henselian hypotheses. Raw capacity,
+    the repaired local formula, and the all-f_i=1 arithmetic do not close B0.
   files:
   - research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md
   - research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification-luna-review.md
+  - research/frontier-parallel-20260920/B0/30-luna-review-contact-comparison.md
+  - research/frontier-parallel-20260920/B0/33-finite-contact-capacity-and-basechange.md
+  - research/frontier-parallel-20260920/B0/34-luna-review-finite-contact-capacity.md
+  - research/frontier-parallel-20260920/B0/35-sol-cross-review-finite-contact-repair.md
 
 - id: B0_20260920_CUSP_ALL_FI1_BRANCH
   status: OPEN
