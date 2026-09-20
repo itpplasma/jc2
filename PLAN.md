@@ -72,18 +72,24 @@ model divisors, and no universal target-to-source peripheral adapter.
 
 Live C obligations:
 
-- review and consume the boundary packet without treating plumbing torsion as
-  a universal obstruction;
-- analyze C3/source-labelled pushed-off-orbit and compact-boundary adapters;
-- cover projection degree at least three, multiple components, cusps,
-  repeated roots, and infinity with actual van Kampen/plumbing data;
-- use the cyclic-braid adapter only under its common-trivialization and monic
-  hypotheses. Its first open implication is that an arbitrary Keller divisor
-  admits such a finite projection or another meridian-preserving link model.
+- the plane-boundary theorem PB and meridional-link filling theorem LF are
+  independently reviewed and may be consumed at scope;
+- the abstract C3 source component formula now has an AUTHOR-PROOF:
+  for each target component, irreducible source components are exactly the
+  retained orbits of the actual peripheral circle-bundle group. Send this
+  theorem to fresh Luna review before promoting it;
+- the remaining universal bridge is now explicit target-to-peripheral
+  computation: build the actual inclusion of every peripheral group into
+  pi_1(A^2\S_F), with singular/infinity gluing and retained labels, from
+  Zariski--van Kampen/plumbing data;
+- cover projection degree at least three and genuinely noncyclic braid images,
+  multiple components, and infinity. The reviewed cyclic-braid adapter closes
+  every common-power monic projection sector but is not universal.
 
 The universal statement “every admissible nonabelian passport violates
-C1--C5” remains OPEN. Cycle types or anonymous graphs do not determine the
-source gluing.
+C1--C5” remains OPEN. What is no longer open conceptually is the source-side
+C3 component count or C5 boundary homology; the live red theorem is the
+source-faithful target-to-peripheral presentation/gluing adapter.
 
 ## B: fibre periods
 
