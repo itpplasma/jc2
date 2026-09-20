@@ -1,9 +1,6 @@
 # JC2 research instructions
 ## Mission and authority
-Complete unrestricted JC2 over C: for every polynomial Keller pair construct
-A,B with A(P,Q)=x, B(P,Q)=y, P(A,B)=U, Q(A,B)=V; alternatively produce an
-explicit characteristic-zero polynomial Keller nonautomorphism and a rigorous
-noninvertibility certificate. `docs/target.md` is the immutable specification.
+Complete unrestricted JC2 over C: for every polynomial Keller pair construct A,B with A(P,Q)=x, B(P,Q)=y, P(A,B)=U, Q(A,B)=V; alternatively produce an explicit characteristic-zero polynomial Keller nonautomorphism and a rigorous noninvertibility certificate. `docs/target.md` is the immutable specification.
 A conditional reduction, calibration cell or collection of reviewed notes is
 not completion. Never claim a theorem merely to satisfy Goal Mode.
 `PLAN.md` is the sole live strategy and task queue. `docs/proof-graph.yaml`
