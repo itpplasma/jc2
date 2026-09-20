@@ -362,6 +362,15 @@ the marked braid adapter.
 
 ### Current C review queue
 
+Latest integration: C/80 independently passes the entire C/72 canonical
+quartic exclusion at frozen commit 62594dfb. This excludes every covering
+degree for the complete curve (t^3-3t,t^4-2t^2), and explicitly supplied
+affine target equivalents. C/71 discharges the exact centralizer import;
+the repaired C/30 paths and C/31 source labels pass vertical composition.
+The earlier pending quartic items below are superseded at this exact scope.
+Next: complete the general marked root-isomorphism review and compose it
+with C/70/C/77 and C/64/C/66. Universal geometry remains open.
+
 The immediate quartic discovery target has simplified: C/51 and C/53
 give elementary zero/singleton common-support obstructions. A nontrivial
 finite transitive B4 action with transitive P4 must have at least two

@@ -10744,15 +10744,15 @@ nodes:
   - research/frontier-global-20260920/C/58-luna-review-seifert-source.md
 
 - id: C_20260921_QUARTIC_RETAINED_SUPPORT_CANDIDATE
-  status: AUTHOR-PROOF
-  review: pending final source-composition review
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/80-luna-review-quartic-vertical.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260920_LOCAL_RETENTION_EULER
   - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
   - C_20260921_GENERAL_BRAID_SUPPORT_WEIGHT
   statement: >-
-    Conditional canonical-quartic exclusion: actual transported retained
+    Complete canonical-quartic exclusion: actual transported retained
     labels plus the source Euler identity imply that at most one sheet is
     moved by all three standard meridians, while transitive pure-braid image
     forces support weight at least two.
@@ -10764,14 +10764,15 @@ nodes:
     independently replays the quartic words and isolates the exact marked-path
     compatibility needed for the retained sets.
   boundary: >-
-    The final quartic composition still needs the exact global marked
-    peripheral input: Gamma must be identified with the full half-twist
-    centralizer and the C/30 connector paths must be the source-label paths
-    consumed by C/31.  The same-analytic-branch cusp repair is now explicit in
-    C/30/C/67, but the global centralizer/source-path composition remains to be
-    independently discharged.  No arbitrary-divisor coverage or unrestricted
-    JC2 conclusion follows.
+    C/80 vertically passes C/72 at 62594dfb, including C/71's exact FRZ
+    centralizer import and the repaired C/30 source-label paths. The complete
+    nonproper divisor must be (t^3-3t,t^4-2t^2), or an explicitly supplied
+    invertible affine target equivalent. No arbitrary two-cuspidal quartic,
+    arbitrary-divisor coverage or unrestricted JC2 conclusion follows.
   files:
+  - research/frontier-global-20260920/C/71-luna-review-half-twist-centralizer.md
+  - research/frontier-global-20260920/C/72-canonical-quartic-exclusion.md
+  - research/frontier-global-20260920/C/80-luna-review-quartic-vertical.md
   - research/frontier-global-20260920/C/51-single-common-moved-point.md
   - research/frontier-global-20260920/C/52-equivariant-retained-sets.md
   - research/frontier-global-20260920/C/53-zero-common-moved-blocks.md
