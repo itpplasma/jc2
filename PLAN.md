@@ -50,6 +50,10 @@ detectors:
   budget, and Kaliman bound `E(c) >= mu` are promoted. Pointwise excess
   nonnegativity at multibranch points, the old `nu_i` seed inequality at
   singular/special values, and all passport consequences remain open.
+- The K1 trace-residue bridge is independently reviewed with scope. Its
+  generic residue identity, escaping-value dictionary, pole-order bounds, and
+  exact R17 specialization are usable interfaces; the RNS-survivor
+  computation and the two-sided P/Q source comparison remain open.
 - E/C0 interpolation is no longer a promising closer: the reviewed localized
   control and the single-multiplier calculation show that broad all-fibre,
   finite-free, Euler-ledger, and higher-order differential-access hypotheses
@@ -289,6 +293,10 @@ infinitely many admissible nonproper curves, with all-degree source coverage,
 or identify an exact surviving class and its additional algebraic obstruction.
 
 ## 6. C0 trace-image route — SECONDARY
+
+The K1 trace-residue identity is now independently reviewed with scope and
+should be used as an interface, not as a new vanishing theorem. Its original
+source-level bridge remains open.
 
 The reviewed source-global trace identity retains residue degrees,
 unramified missing factors, self-identifications and finite branch defects.

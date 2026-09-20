@@ -9204,8 +9204,8 @@ nodes:
   files:
   - research/unblock-round-20260920/packets/P-INV-D-construction-8.md
 - id: UNBLOCK_20260920_TRACE_RESIDUE_BRIDGE_IDENTITY
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-trace-residue-bridge.md
   lane: UNBLOCK-ROUND
   statement: >-
     The trace-residue identity of idea K1 is proved self-contained with explicit genericity
@@ -9214,11 +9214,19 @@ nodes:
     Q-poles and at the escaping punctures; an escaping puncture is a point of the fibre on a missing
     divisor E_j with multiplicity e_j.
   boundary: >-
-    Supplies the statement that R27_TRACE_RESIDUE_BRIDGE records as unproved. Whether the identity
-    adds a constraint beyond R17_RESIDUE_METHOD_BOUNDARY is discussed in the packet's section 9 and is
-    not decided here. Checker with an independent reference computation in the packet. Not Luna reviewed.
+    Promotion covers the generic trace-residue identity, its pole/principal-part order bounds, the
+    escaping-value dictionary at the stated open-immersion/generic-line hypotheses, and the
+    Gelfand--Leray/R17 specialization. The per-branch equality m_gamma=e_j needs E2; outside E2 only
+    aggregate contact is promoted. No RNS-survivor computation, two-sided P/Q comparison, or source-
+    forcing vanishing theorem is proved. Chau, Jelonek and Zariski inputs retain their recorded imported
+    scope.
+  result: >-
+    Independent algebra-trace and parametrized-fibre oracles agree on the finite controls; the R17,
+    mutation and degree checkers pass. The packet confirms that K1 is a larger residue family and a
+    target-side assembly interface, not a JC2 closer; the original R27 bridge remains open at source scope.
   files:
   - research/unblock-round-20260920/packets/P-S06-trace-residue-bridge.md
+  - research/unblock-round-20260920/02-luna-review-trace-residue-bridge.md
 - id: UNBLOCK_20260920_PASSPORT_ENUMERATION_K16
   status: AUTHOR-PROOF
   review: pending

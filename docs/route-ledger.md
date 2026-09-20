@@ -4942,3 +4942,20 @@ points open. The old `nu_i` seed inequality is not promoted through singular or
 special values, and no passport or JC2 exclusion follows. Both exact control
 scripts pass at the frozen base; the first unresolved ancestor is a
 source-faithful multibranch intersection/additivity theorem.
+
+## K1 trace-residue bridge — scoped independent pass (20 September 2026)
+
+The Luna Max review
+`research/unblock-round-20260920/02-luna-review-trace-residue-bridge.md`
+reconstructs the generic trace formula by applying the residue theorem to
+`f dQ/(Q-d)` on normalized compactified fibres. It independently checks the
+pole and escaping principal-part orders, the missing-divisor/escape-value
+dictionary, the Gelfand--Leray exactness family, and the R17 specialization.
+The algebra-trace and parametrized-fibre oracles, mutation suite and degree
+checks all pass.
+
+This is an interface and cross-check, not a closer. The per-branch
+`m_gamma=e_j` statement keeps the E2 smoothness scope; outside it only the
+aggregate contact is used. The packet does not compute the RNS survivor or
+prove the two-sided P/Q target assembly, so the original R27 bridge remains
+open at source-forcing scope.
