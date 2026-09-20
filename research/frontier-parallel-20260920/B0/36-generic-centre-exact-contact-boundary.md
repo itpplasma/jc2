@@ -24,10 +24,14 @@ C_beta+c can be chosen simultaneously so that:
 3. no intersection lies on another D_gamma;
 4. every intersection avoids every horizontal branch value of every
    E_j^nu -> D_alpha^nu;
-5. c lies in the finite-etale target open used for the RNS recentering.
+5. every intersection avoids the finite target image of the singular locus of
+   the normal finite carrier Y and the finite exceptional closed-point set
+   where the one-divisor tame completed-local model is unavailable;
+6. c lies in the finite-etale target open used for the RNS recentering.
 
 Each excluded condition is a proper algebraic subset of the two-dimensional
-translation parameter space; there are finitely many components and maps.
+translation parameter space; there are finitely many components, maps and
+exceptional target points.
 The dominance/transversality argument of packet 35 gives a nonempty open set
 after all exclusions.
 
@@ -44,8 +48,10 @@ Its intersection multiplicity is
     I_y(C_beta,D_alpha)=1.                                (1)
 
 Let the missing divisors over D_alpha have ramification/residue data
-(e_j,f_j). Because y avoids horizontal branch values, there are f_j distinct
-points of E_j^nu above y. Packet 33's normalized local base change with I=1 is
+(e_j,f_j). Because y avoids horizontal branch values and the finite carrier's singular/
+exceptional closed-point set, there are f_j distinct regular points of
+E_j^nu above y and the repaired tame strictly-henselian local-cover theorem
+used in the B0/33 review applies. With I=1 the normalized local base change is
 
     w^(e_j)=t.                                            (2)
 
