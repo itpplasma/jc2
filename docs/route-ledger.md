@@ -4100,6 +4100,22 @@ retained/missing factors and Gram-determinant trace transfer are valid under
 the preceding A0 adapters. It produces and measures the same nonzero hull
 class, but supplies no `Hsat_0`-valued primitive or annihilation theorem.
 
+## A0 source-kernel matrix factorization (20 September 2026)
+
+`research/frontier-parallel-20260920/A0/11-source-kernel-matrix-factorization-and-trace-transfer.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/A0/12-luna-review-source-kernel-matrix-factorization.md`.
+The actual source kernel `J_a`, fractional lattice `I_(D_a)`, square matrix
+factorization, determinant/Fitting orders, reflexive powers, and exact
+branchwise/scalar trace-transfer kernel were reconstructed with all
+unramified and same-image cases retained. The independent checker
+`A0/check_source_kernel_matrix_factorization.py` passes its tame, `F_m`, Gram,
+and matrix controls. The review repairs one proof paragraph by replacing a
+too-quick A-reflexivity assertion with the two-dimensional
+Cohen--Macaulay/Auslander--Buchsbaum argument. The first gap remains a
+ source-global restricted primitive or annihilation theorem for the resulting
+ nonzero hull class; no A0 or JC2 closure is claimed.
+
 ## C0/E quartic boundary-pole tradeoff (20 September 2026)
 
 `research/frontier-parallel-20260920/C0/E-continuation/04-quartic-boundary-pole-tradeoff.md`

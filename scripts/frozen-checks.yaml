@@ -3310,6 +3310,21 @@ D0_REFLECTION_ODD_ASYMMETRIC_CLOSURE:
   provenance: gate-run
   result: PASS
 
+R30_A0_SOURCE_KERNEL_MATRIX_FACTORIZATION:
+  cap_seconds: 180
+  command:
+  - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/A0/check_source_kernel_matrix_factorization.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: A0-11 tame, F_m, Gram, and matrix-factorization controls'
+  files:
+    research/frontier-parallel-20260920/A0/11-source-kernel-matrix-factorization-and-trace-transfer.md: 7c6b50a2bb3ad77126a7e258d2117ec6014309be5434b7fb5f4c8a9a44ac5392
+    research/frontier-parallel-20260920/A0/12-luna-review-source-kernel-matrix-factorization.md: 105fd740202369cd56795980ab38f516bbf55c7cceff675e43e8b00d45c5e998
+    research/frontier-parallel-20260920/A0/check_source_kernel_matrix_factorization.py: 2283e1c0d5017873527550268fbd54e5327c2cf024cf59c8b90e65254dee4a35
+    research/frontier-parallel-20260920/A0/12-source-kernel-receipt.json: 8a6654f8bd27a8be16c7d181cb924671d63e326c035f1be1cf6d1139b941a12e
+  provenance: gate-run
+  result: PASS
+
 R30_E_EXACT_CONTROLS:
   cap_seconds: 60
   command:

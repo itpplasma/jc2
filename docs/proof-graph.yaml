@@ -7019,6 +7019,37 @@ nodes:
   - research/frontier-parallel-20260920/A0/11-source-kernel-matrix-factorization-and-trace-transfer.md
   - research/frontier-parallel-20260920/A0/12-luna-review-source-kernel-matrix.md
 
+- id: R30_A0_SOURCE_KERNEL_MATRIX_FACTORIZATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/12-luna-review-source-kernel-matrix-factorization.md
+  lane: R30-A0
+  depends_on: [R30_A0_ALL_MISSING_DIVISORIAL_CLASSES]
+  statement: >-
+    For an actual polynomial Keller source and target polynomial a, the finite
+    source kernel J_a=Cbar intersect aB and lattice L_a=B intersect a^(-1)Cbar
+    admit the stated fractional-divisor description, square matrix
+    factorization, determinant/Fitting orders, reflexive all-power formula,
+    and exact branchwise/scalar trace-transfer identities.
+  result: >-
+    Independent reconstruction and exact controls pass SK1--SK7 and TK,
+    retaining unramified missing factors, residue degrees, same-image branch
+    cancellation, and the distinction between Hsat_0 and the scalar trace
+    kernel. The finite-freeness proof is repaired by the
+    Cohen--Macaulay/Auslander--Buchsbaum argument recorded in the review.
+  boundary: >-
+    The result is a finite source-kernel producer under the reviewed actual
+    open-source, codifferent, and height-one-saturated-hull adapters. It does
+    not annihilate c_a or c_full, prove trace regularity, make B/Cbar or Hsat
+    finite over A, close A0/C0/E, or prove JC2. The first open bridge is a
+    source-global restricted-primitive/annihilation theorem or another
+    contradiction for the constructed class.
+  files:
+  - research/frontier-parallel-20260920/A0/11-source-kernel-matrix-factorization-and-trace-transfer.md
+  - research/frontier-parallel-20260920/A0/12-luna-review-source-kernel-matrix-factorization.md
+  - research/frontier-parallel-20260920/A0/check_source_kernel_matrix_factorization.py
+  - research/frontier-parallel-20260920/A0/12-source-kernel-receipt.json
+  checker: research/frontier-parallel-20260920/A0/check_source_kernel_matrix_factorization.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

@@ -35,11 +35,9 @@ work and never promote an author result without fresh Luna review.
   trace-dual frame, ramification residue class, and discriminant pairing are
   valid under the reviewed codifferent/saturation adapter. The restricted
   primitive/annihilation bridge remains open; this is not trace regularity.
-- **A0 all-missing classes.** A0/10--11 independently pass with scope: signed
-  divisorial trace-dual frames give the exact logarithmic scalar formula and
-  injective branchwise residue classes, including unramified components. A0/11--12
-  additionally pass with scope: finite source-kernel matrix factorizations and
-  determinant transfer recover the same classes from the original polynomial
+- **A0 all-missing classes.** A0/10--12 independently pass with scope: signed
+  divisorial frames and the source-kernel matrix factorization give exact
+  logarithmic/branchwise classes and determinant transfer from the original
   source. No polynomial-primitive/annihilation contradiction follows yet.
 - **Euler-potential consumer.** B0/07 is independently reviewed
   `PASS-WITH-SCOPE`: membership of its exact Euler potential `S` in
