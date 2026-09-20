@@ -4050,3 +4050,35 @@ adapter and inverse consumer pass for genuine polynomial Keller pairs. The
 remaining bridge is unchanged: the proper-power RNS residual has not been
 shown to force the spectral annihilator or target membership of the canonical
 potential.
+
+## A0 polynomial trace frame (20 September 2026)
+
+`research/frontier-parallel-20260920/A0/09-polynomial-trace-frame-and-ramification-class.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/A0/10-luna-review-polynomial-trace-frame.md`.
+Under the reviewed open-source/codifferent adapter, the finite trace-dual
+frame, Gram determinant identity, tame normal residue
+`(e-1)/(2e) dh/h`, and discriminant-rank pairing are valid. The upstream
+codifferent/saturation and restricted-primitive/annihilation steps remain
+unproved, and the resulting hull class is not yet a contradiction. Do not
+promote this to trace regularity or A0 closure.
+
+## C0/E quartic boundary-pole tradeoff (20 September 2026)
+
+`research/frontier-parallel-20260920/C0/E-continuation/04-quartic-boundary-pole-tradeoff.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/C0/E-continuation/05-luna-review-quartic-boundary-pole-tradeoff.md`.
+The quartic normalization, discriminant, trace pole bounds and Laurent-cylinder
+volume-form control are exact under the stated hypotheses. The cylinder is not
+`A^2`; transfer to an actual polynomial Keller source and the E-bounded source
+space remain open.
+
+## E isotrivial polynomial control (20 September 2026)
+
+`research/frontier-parallel-20260920/E-GENERIC/06-isotrivial-polynomial-control-and-polar-motion.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/E-GENERIC/07-luna-review-isotrivial-polynomial-control.md`.
+The finite isotrivialization, regular unpointed lift and polar-motion pairing
+pass at generic scope, while retained ramification exposes the missing Keller
+coframe. The source-global lift/vanishing producer is not proved; the control
+is non-Keller and does not close E or JC2.

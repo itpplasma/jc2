@@ -31,6 +31,10 @@ work and never promote an author result without fresh Luna review.
   `A^1` normalization and normal de Rham basis, conditional on the A0-05
   saturation/no-point-submodule input. Extension across exceptional points
   and restricted-primitive vanishing remain open.
+- **A0 trace frame.** A0/09--10 independently pass with scope: the polynomial
+  trace-dual frame, ramification residue class, and discriminant pairing are
+  valid under the reviewed codifferent/saturation adapter. The restricted
+  primitive/annihilation bridge remains open; this is not trace regularity.
 - **Euler-potential consumer.** B0/07 is independently reviewed
   `PASS-WITH-SCOPE`: membership of its exact Euler potential `S` in
   `C[P,Q]` is equivalent to polynomial invertibility and gives all four
@@ -85,6 +89,14 @@ work and never promote an author result without fresh Luna review.
   behaviour would make it torsion. The source-global producer for that lift
   or vanishing condition is not proved; low-genus and non-Keller controls are
   outside scope.
+- **E isotrivial control.** E-GENERIC/06--07 independently pass with scope:
+  the finite isotrivialization and polar-motion calculation are valid, while
+  the source-global regular lift/vanishing producer is absent. This is a
+  conditional consumer, not a Keller restriction.
+- **C0/E quartic tradeoff.** C0/E continuation 04--05 independently pass with
+  scope: the quartic normalization, trace pole bounds, and Laurent-cylinder
+  control are exact. The transfer to a whole polynomial Keller plane remains
+  open; the control is not a JC2 counterexample.
 
 ## Red parents
 

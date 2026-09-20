@@ -6874,6 +6874,65 @@ nodes:
   - research/frontier-parallel-20260920/E-SPECIAL/05-literal-jacobian-one-cuspidal-control.md
   - research/frontier-parallel-20260920/E-SPECIAL/05-literal-jacobian-one-cuspidal-control-luna-review.md
 
+- id: R30_E_ISOTRIVIAL_POLYNOMIAL_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/07-luna-review-isotrivial-polynomial-control.md
+  lane: R30-E
+  statement: >-
+    The stated high-genus isotrivial polynomial control and polar-motion
+    pairing are consistent at generic scope, and its retained ramification
+    records the missing Keller coframe.
+  result: >-
+    The finite isotrivialization, differential basis, pairing, and controls
+    pass under the note's hypotheses; the example is non-Keller.
+  boundary: >-
+    No actual Keller source has been shown to supply the required regular
+    unpointed lift with vanishing velocity functional or tangency condition.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/06-isotrivial-polynomial-control-and-polar-motion.md
+  - research/frontier-parallel-20260920/E-GENERIC/07-luna-review-isotrivial-polynomial-control.md
+
+- id: R30_E_QUARTIC_BOUNDARY_POLE_TRADEOFF
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/E-continuation/05-luna-review-quartic-boundary-pole-tradeoff.md
+  lane: R30-C0-E
+  statement: >-
+    The quartic normalization `q=w^4+s w` has the stated discriminant,
+    ramification profile and exact trace pole tradeoff; its Laurent-cylinder
+    adapter realizes the volume identity but is not an affine polynomial
+    plane.
+  result: >-
+    The trace formulas, pole-order exclusions, and infinity/genus controls
+    pass under the stated coprimality hypotheses.
+  boundary: >-
+    No source-global transfer to an actual polynomial Keller plane has been
+    proved, and unrestricted trace membership in the E-bounded source space
+    remains open.
+  files:
+  - research/frontier-parallel-20260920/C0/E-continuation/04-quartic-boundary-pole-tradeoff.md
+  - research/frontier-parallel-20260920/C0/E-continuation/05-luna-review-quartic-boundary-pole-tradeoff.md
+
+- id: R30_A0_POLYNOMIAL_TRACE_FRAME_RAMIFICATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/10-luna-review-polynomial-trace-frame.md
+  lane: R30-A0
+  depends_on: [R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR]
+  statement: >-
+    Under the reviewed actual-source/codifferent adapter, a finite
+    trace-dual frame produces a canonical logarithmic Gram determinant class;
+    at a tame factor its normal coefficient is `(e-1)/(2e)`, and the
+    first-derivative pairing has rank equal to the discriminant order.
+  result: >-
+    The trace-frame identity, local ramification blocks, source polynomial
+    representatives, and nonvanishing residue calculation pass with scope.
+  boundary: >-
+    The codifferent/saturation and restricted-primitive/annihilation inputs
+    remain open. A nonzero hull class has not been shown to contradict the
+    polynomial Keller source or to imply trace regularity.
+  files:
+  - research/frontier-parallel-20260920/A0/09-polynomial-trace-frame-and-ramification-class.md
+  - research/frontier-parallel-20260920/A0/10-luna-review-polynomial-trace-frame.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
