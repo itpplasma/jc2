@@ -4706,6 +4706,15 @@ integral rank/torsion formula remain OPEN in
 `UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE`; a finite permutation
 survivor is still not a polynomial Keller candidate.
 
+The affine-boundary discrepancy packet is independently reviewed with scope
+in `UNBLOCK_20260920_AFFINE_BOUNDARY_DISCREPANCY_ROW`. The codimension-one
+different formula gives `k_Z-3a_Z=e_Z-1` over an affine target divisor and
+forces log discrepancy `k_Z+1-a_Z=2a_Z+e_Z>=3`; its centre-localization
+statement puts missing centres on the zero set of the common leading form.
+The R25 infinity-row parity argument genuinely does not transfer, so this
+removes one decorated-tree coordinate without supplying a source-degree lower
+bound or a JC2 contradiction.
+
 `research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md`
 has an independent Luna `PASS-WITH-SCOPE` in
 `29-cusp-component-normalization-and-nonproper-ramification-luna-review.md`.

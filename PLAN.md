@@ -32,6 +32,8 @@ detectors:
   integral torsion filter remain AUTHOR-PROOF pending review. The elementary
   monodromy conditions C1/C2/C4/C5 are now separately reviewed; the C3
   pushed-off-orbit adapter and compact-boundary homology formula remain open.
+  The affine-boundary discrepancy row is also independently reviewed: it
+  removes one decorated-tree coordinate but gives no source-degree bound.
 - E/C0 interpolation is no longer a promising closer: the reviewed localized
   control and the single-multiplier calculation show that broad all-fibre,
   finite-free, Euler-ledger, and higher-order differential-access hypotheses
@@ -62,7 +64,10 @@ Priority reviews:
 4. **Degree arithmetic:** `UNBLOCK_20260920_MU_DEGREE_INEQUALITY` now passes
    with scope. It is a necessary numerical ceiling only; it does not exclude
    a degree shape and does not use ESC/FIB.
-5. **Period:** the core period theorem has now passed with scope. Do NOT consume
+5. **Affine discrepancy:** `UNBLOCK_20260920_AFFINE_BOUNDARY_DISCREPANCY_ROW`
+   now passes with scope. Its affine different row is not an R25 degree-budget
+   closure; keep the separate R25 source-infinity inequality under review.
+6. **Period:** the core period theorem has now passed with scope. Do NOT consume
    the packet's claimed universal genus-one/genus-two one-place exclusion:
    Luna explicitly found that proof missing.
 

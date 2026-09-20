@@ -9051,8 +9051,8 @@ nodes:
   - research/unblock-round-20260920/verifier-reports/V-S07-degree-arithmetic-replication.md
   - research/unblock-round-20260920/02-luna-review-mu-degree-inequality.md
 - id: UNBLOCK_20260920_AFFINE_BOUNDARY_DISCREPANCY_ROW
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-affine-boundary-discrepancy.md
   lane: UNBLOCK-ROUND
   statement: >-
     For pi: Y -> A^2 finite dominant, Y normal, h an affine irreducible target curve and Z a
@@ -9061,10 +9061,18 @@ nodes:
     Keller map v_Z(dx wedge dy) = e_Z - 1. The affine-boundary row of the R25 discrepancy computation is
     k_Z - 3 a_Z + v_Z(J) = e_Z ord_h(dP wedge dQ) + (e_Z - 1).
   boundary: >-
-    Closes the affine row left open by the blocked inference inequality_z_e_z_1_applies_divisors and
-    shows the R25 parity route cannot run on that row. Five exact controls in the packet. Not Luna reviewed.
+    Promotion covers the codimension-one different formula, the affine row, centre localization, and the
+    decorated-row consequences stated in the review. R25's separate `k_Z >= a_Z` assertion, the E2 sum,
+    and Jelonek/Chau applicability remain imported with scope. The row gives no source-degree lower bound,
+    excludes no sector, and does not close JC2.
+  result: >-
+    Independent Luna reconstruction gives k_Z-3a_Z=e_Z-1 for affine target divisors and
+    A_Z=k_Z+1-a_Z=2a_Z+e_Z>=3. It also confirms that the infinity-row parity argument
+    genuinely fails on affine divisors; the common leading form forces every missing
+    centre onto G=0. Exact controls pass, including the v_Z(J)>0 mutation.
   files:
   - research/unblock-round-20260920/packets/P-INV-C-algebra-1.md
+  - research/unblock-round-20260920/02-luna-review-affine-boundary-discrepancy.md
 - id: UNBLOCK_20260920_PERIOD_OBSTRUCTION_XDY
   status: AUTHOR-PROOF
   review: pending
