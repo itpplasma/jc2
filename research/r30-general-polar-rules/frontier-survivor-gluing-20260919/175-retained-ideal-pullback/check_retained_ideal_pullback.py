@@ -27,6 +27,23 @@ def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def validate_record(record: dict) -> None:
+    """Reject label/source mutations before doing the algebraic replay."""
+    assert record["schema"] == "jc2.retained-ideal-pullback-control.v1"
+    assert record["source_id"] == "literal-quadratic-nonproper-v1"
+    assert record["normalization"] == "N=C[U,V,W]/(W^2+W-U*V)"
+    assert record["target_divisor"] == "d=U*(1+4*U*V)"
+    assert [p["id"] for p in record["retained_primes"]] == ["R_U", "R_B"]
+    assert [p["ideal"] for p in record["retained_primes"]] == [
+        "(U,W)",
+        "(2*W+1)",
+    ]
+    assert [p["order"] for p in record["retained_primes"]] == [1, 2]
+    assert [p["id"] for p in record["missing_primes"]] == ["E_U"]
+    assert [p["ideal"] for p in record["missing_primes"]] == ["(U,W+1)"]
+    assert [p["order"] for p in record["missing_primes"]] == [1]
+
+
 def main() -> None:
     U, V, W, x, y, z, w = sp.symbols("U V W x y z w")
     relation = sp.expand(W**2 + W - U * V)
@@ -123,15 +140,19 @@ def main() -> None:
     assert source_payload["finite_algebra"]["retained_divisor"] == "R=(U,W)"
 
     record = json.loads(RECORD.read_text())
-    assert record["retained_primes"][0]["id"] == "R_U"
-    assert record["missing_primes"][0]["id"] == "E_U"
+    validate_record(record)
 
     # Metadata mutation: a missing label cannot be silently accepted as a
     # retained label by this adapter.
     mutated = json.loads(json.dumps(record))
     mutated["retained_primes"].append(mutated["missing_primes"][0])
-    assert len(mutated["retained_primes"]) != len(record["retained_primes"])
-    assert [p["id"] for p in record["retained_primes"]] == ["R_U", "R_B"]
+    try:
+        validate_record(mutated)
+    except AssertionError:
+        metadata_mutation_rejected = True
+    else:
+        metadata_mutation_rejected = False
+    assert metadata_mutation_rejected
 
     output = {
         "status": "PASS_EXACT_RETAINED_IDEAL_PULLBACK_CONTROL_WITH_SCOPE",
@@ -148,6 +169,7 @@ def main() -> None:
         "central_chart": "x=z, y=-z^-1+w, V=-w+z*w^2",
         "central_actual_restriction": ["z", "-1"],
         "central_mutated_restriction": ["z", "0"],
+        "metadata_mutation_rejected": metadata_mutation_rejected,
         "source_pair_is_keller": False,
         "first_unsupported_bridge": (
             "literal retained-ideal pullback -> source-uniform Keller "

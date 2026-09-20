@@ -28,6 +28,7 @@
     "z",
     "0"
   ],
+  "metadata_mutation_rejected": true,
   "source_pair_is_keller": false,
   "first_unsupported_bridge": "literal retained-ideal pullback -> source-uniform Keller positive-essential obstruction",
   "nonclaims": [
