@@ -6128,6 +6128,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/08-rns-coupled-upper-face-drop.md
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/08-rns-coupled-upper-face-drop-luna-review.md
 
+- id: R30_Y2_RNS_SIGNED_ENDPOINT_POLYNOMIALITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/09-rns-signed-endpoint-polynomiality-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_RNS_COUPLED_UPPER_FACE_DROP]
+  statement: "Extract the signed-face endpoint sigma with J(h,sigma)=kappa h and prove its one-variable coefficient W is polynomial, yielding a bounded-multiplicity obstruction for axis-reaching faces."
+  result: "The repaired endpoint extraction and ODE force W polynomial and squarefree, rad(C) divides W, d deg(W)=u-v, and an axis-reaching face has a root of C above the d/k multiplicity threshold; the maximal-squarefree (1,2) sector is excluded."
+  boundary: "The native-to-original support condition involving lower correction rows remains OPEN; repeated-root survivors, proper powers and unrestricted RNS are not closed."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/09-rns-signed-endpoint-polynomiality.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/09-rns-signed-endpoint-polynomiality-luna-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

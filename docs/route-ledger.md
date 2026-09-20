@@ -3041,3 +3041,14 @@ saturation dichotomy gives an exact split: injective restriction to
 C[x,y]/(H) makes the H-local saturation trivial; otherwise H divides p(S),
 and at nonzero seed weight H divides S^n. The divisor-constant and
 weight-zero branches remain open.
+
+## Y2 signed-face endpoint polynomiality (20 September 2026)
+
+The repaired endpoint packet extracts a rational homogeneous sigma with
+J(h,sigma)=kappa h and reduces it to a one-variable ODE. Pole analysis makes
+W polynomial; root evaluation makes rad(C) divide W and, after the explicit
+squarefreeness repair, the axis-reaching multiplicity sum forces a root above
+the d/k threshold. The maximal-squarefree (1,2) sector is thereby excluded.
+The remaining bridge is the original-support condition for sigma/(r h^r)
+plus the lower correction rows; repeated roots and unrestricted RNS remain
+open.
