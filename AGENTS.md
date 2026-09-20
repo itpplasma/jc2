@@ -44,10 +44,9 @@ context deliberately: give a model the smallest *complete* context, not a large
 repository dump. Preserve hypotheses, source labels, all branches, exceptional
 strata and known failures.
 
-## 3. Automatic machine roles
+## 3. Machine roles
 
-Use the same short Goal Mode prompt on either machine. Determine the role from
-available models.
+Use the dedicated Goal Mode prompt for each machine in section 8.
 
 ### If Astra Max is available: frontier machine
 
@@ -101,39 +100,60 @@ long-running background **idea-generation** jobs active, one on each model:
 - `faepmac1/glm-5.3-flash`
 - `llamacpp/qwen`
 
-Their purpose is model-family diversity: alternative mechanisms, invariants,
-falsifiers, constructions and proof routes that Astra/Luna may not generate.
-They are not default reviewers and never certify anything.
+Their sole role is **independent mathematical invention and model-family
+diversity**: alternative mechanisms, invariants, constructions, counterexample
+ideas and proof routes that Astra/Luna may not generate.
+
+**Do not use these local models as reviewers, auditors, referees, verifiers or
+critics of Astra/Luna results.** Never send them an Astra proof candidate with
+instructions such as “audit this”, “check this proof”, “find the flaw”,
+“independently verify”, or “review this theorem”. Review of Astra results belongs
+to fresh Luna Max only.
+
+By default, local models should not even see the current unreviewed Astra
+solution. Give them the **underlying open mathematical problem independently**
+so that they explore a genuinely different part of idea space. They may consume
+already reviewed repository facts and explicit dead ends. If a reviewed Astra
+theorem later becomes part of current main, it may of course be included as an
+established input for a new invention task.
 
 Luna prepares every prompt. The local model receives a bounded, self-contained
 clean-room problem containing the exact target, equations, established inputs
 with evidence scope, relevant controls, important dead ends and forbidden
-shortcuts, plus a precise output contract. The local model must not browse the
-internet, inspect the repository, use tools, run agents, modify files, or ask
-for more context. No exploratory repository work: one prompt, one mathematical
-response.
+shortcuts. The local model must not browse the internet, inspect the repository,
+use tools, run agents, modify files, or ask for more context. No exploratory
+repository work: one prompt, one mathematical response.
 
 Default output contract:
 
-- `PROPOSAL`: exact new mechanism/theorem/construction;
-- `DERIVATION`: enough mathematics to check it;
-- `CONTROL CHECK`: test against supplied positive and negative controls;
-- `FALSIFIER`: strongest attempted counterexample to the proposal;
-- `FIRST GAP`: first step not actually proved, if any;
-- `LUNA HANDOFF`: finite exact checks or lemmas that Luna can verify next.
+- `NEW IDEA`: the proposed mechanism/theorem/construction and why it differs
+  from the supplied routes;
+- `DERIVATION`: enough mathematics to make the idea concrete;
+- `WHY IT COULD CLOSE THE TARGET`: exact bridge from the idea to the stated
+  JC2 obstruction;
+- `KNOWN OBSTACLES`: which supplied controls/dead ends it must overcome;
+- `FIRST GAP`: the first step the model cannot presently prove, if any;
+- `LUNA HANDOFF`: finite lemmas, calculations or source checks Luna should
+  perform to decide whether the idea is worth pursuing.
 
-Prefer genuinely different ideas over paraphrases of the current plan. It is
-fine to assign the three models different bounded angles on the same red parent.
+Self-criticism inside a proposal is welcome, but the assignment itself must be
+an invention task, not a review task. Prefer genuinely different ideas over
+paraphrases of the current plan. It is fine to assign the three models different
+bounded angles on the same red parent.
+
 `llamacpp/qwen` is normally the fastest. The other two may be much slower and
 may fail or time out; allow multi-hour runs and do not impose short timeouts.
 Their failure must never block the main programme.
 
-Luna reviews **all** output from other models before use. For local-model
-outputs, reconstruct the mathematics against current main, literature,
-proof-graph dependencies, controls and route-ledger failures. Reject scope
-errors aggressively. If an idea survives, turn it into an explicit author
-candidate and, if load-bearing, send it through the normal fresh-Luna review.
-For Astra output, fresh Luna review is mandatory before promotion.
+Luna reviews **all** local-model output before it affects the project. Luna
+reconstructs each proposed idea against current main, literature, proof-graph
+dependencies, controls and route-ledger failures, rejecting scope errors
+aggressively. A surviving local idea becomes an author candidate developed by
+Luna/Astra as appropriate; if load-bearing, it then receives the normal fresh
+Luna review.
+
+For Astra output, fresh Luna Max review is mandatory before promotion. Local
+models play no role in that review.
 
 ## 5. Compact delegation contract
 
