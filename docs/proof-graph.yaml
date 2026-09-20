@@ -8799,6 +8799,17 @@ nodes:
   files:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect.md
 
+- id: E_20260920_ALL_FIBRE_LOCALIZED_SURVIVOR_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor-luna-review.md
+  lane: E
+  statement: A localized exact-Jacobian source can have smooth irreducible localized P-fibres, finite-free saturated coefficient intersections, Euler characteristic one, and a nonzero complete weighted moment.
+  result: The displayed Laurent construction and collision residue pass at scope, so all-fibre/Euler-characteristic data alone do not force the moment to vanish.
+  boundary: The source is not C[x,y], has nonconstant units, loses retained sheets over u=0, and has a singular undeleted fibre at the collision value. Membership in the complete bounded module and the full multiplier-quotient implication remain conditional.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor-luna-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

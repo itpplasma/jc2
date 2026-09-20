@@ -4710,6 +4710,17 @@ all-`f_i=1` branch. No B0 or JC2 closure follows.
 None of these changes unrestricted JC2 status. The B0/29 bridge is a
 mechanism candidate; C0/14 is chiefly a no-go against a weak E mechanism.
 
+## E/C0 all-fibre localized survivor (20 September 2026)
+
+The Astra 16 localized construction has an independent `PASS-WITH-SCOPE /
+REPAIR`. Its Laurent exact-Jacobian map has finite-free rank-two normalization,
+localized smooth irreducible fibres away from the explicitly identified
+collision, and a nonzero weighted moment. It kills the adapter
+"all-fibre/Euler-characteristic data force moment zero". The source has
+nonconstant units, loses retained sheets over `u=0`, and the undeleted fibre at
+the collision is singular; no whole-plane or JC2 implication follows. See
+`research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor-luna-review.md`.
+
 ### Queue boundary-current candidate — killed (20 September 2026)
 
 The external queue's proposed source-boundary divergence current misapplied
