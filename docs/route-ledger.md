@@ -2821,6 +2821,23 @@ This remains an ordinary-power, explicitly non-Keller control. It does not
 identify ordinary and symbolic powers or supply the source-uniform Keller
 retained-ideal bridge.
 
+## Y2 positive source-degree replay (20 September 2026)
+
+The fixed `m=2,e=4` survivor algebra now has a frozen exact replay of the
+reviewed source-degree calculation. The checker verifies the `(2,3)`-weighted
+initials, the normalization relation
+`a*c^2-b^3-a^4`, the isolated singular locus of the normalization, the
+degree-nine one-dimensional graded defect represented by `c`, and the exact
+gaps `{1,2,3,4,5,7,10,11,13,19}` of `<6,8,9>` (conductor 20). It also
+replays the common-power Jacobian identity and the non-Keller control with
+initials `c^2,c^3`. Independent Luna review 178 is **PASS WITH SCOPE**.
+
+This is a fixed-source exact computation, not an exhaustive classification of
+coprime powers and not a source-uniform obstruction. The first unsupported
+bridge remains excluding an actual constant-Jacobian pair in this survivor
+algebra whose highest forms are coprime powers `R^r,R^s` with `r,s>=2`.
+Replay packet: `frontier-survivor-gluing-20260919/178-positive-source-degree-replay/`.
+
 ## Lane B Y2 blocker handoff (20 September 2026)
 
 The reviewed Y2 controls now freeze one narrow source-global target for Lane A:

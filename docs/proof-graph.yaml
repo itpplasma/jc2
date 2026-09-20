@@ -4619,7 +4619,7 @@ nodes:
 
 - id: R30_Y2_POSITIVE_SOURCE_DEGREE_INITIAL_DEFECT
   status: INDEPENDENT-PASS-WITH-SCOPE
-  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-positive-source-degree-initial-defect-luna-review.md
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-luna-review.md
   lane: R27-G
   depends_on: [R30_Y2_MONIC_KEY_SURVIVOR_REPLAY, R30_Y2_NONMONIC_VALUATION_ALGEBRA]
   statement: "For the fixed m=2,e=4 nonmonic survivor algebra, the positive (2,3)-degree initial algebra has normalization defect only in degree nine; any constant-Jacobian pair in that algebra has weighted-degree gcd in <6,8,9>."
@@ -4628,6 +4628,10 @@ nodes:
   files:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-positive-source-degree-initial-defect.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-positive-source-degree-initial-defect-luna-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-replay.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/check_positive_source_degree.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/positive-source-degree-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-luna-review.md
 
 - id: R30_Y2_ACTUAL_SIGNED_NORM_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE

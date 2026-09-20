@@ -3089,3 +3089,18 @@ R30_Y2_RETAINED_IDEAL_ORDINARY_POWERS_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.00
+
+R30_Y2_POSITIVE_SOURCE_DEGREE_INITIAL_DEFECT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/check_positive_source_degree.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_POSITIVE_SOURCE_DEGREE_REPLAY_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-replay.md: 910c24a66244837cf7a4015d9100e7607eb308982f7ef77866053ee3f1f875ca
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/check_positive_source_degree.py: a451bf55a6cedddb9ecd483f5c0032272ae066c3870772eb27086361cf730e88
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/positive-source-degree-receipt.json: 4cbc670b2aca70158286c9ee71e2af3a1087cfc401418caaef9c055a45548a83
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-luna-review.md: e60e373bdead73ecdff9bde67d9777f99453758225fd05fa993555743672845c
+  provenance: gate-run
+  result: PASS
