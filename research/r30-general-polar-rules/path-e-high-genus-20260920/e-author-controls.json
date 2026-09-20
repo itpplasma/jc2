@@ -1,6 +1,6 @@
 {
   "full_repository_gate": "NOT_RUN",
-  "independent_review": "PENDING",
+  "independent_review": "PASS_WITH_SCOPE: 04-luna-review.md (logic reviewed before nomenclature-only migration)",
   "python": "3.13.5",
   "results": {
     "5": {
@@ -8,11 +8,25 @@
         "geometric_source_certified_by_this_code": false,
         "pairing": "-500*r**2/(3125*r**4 + 256)",
         "status": "OBSTRUCTION_FOR_SUPPLIED_SYSTEM",
-        "witness": ["0", "0", "1", "0", "0", "0", "0", "0", "0", "0"]
+        "witness": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
       },
       "generic_solution": {
         "geometric_source_certified_by_this_code": false,
-        "solution": ["0", "1/(5*r)"],
+        "solution": [
+          "0",
+          "1/(5*r)"
+        ],
         "status": "COMPATIBLE_FOR_SUPPLIED_SYSTEM",
         "unique": true
       },
@@ -34,11 +48,29 @@
         "geometric_source_certified_by_this_code": false,
         "pairing": "-100842*r**4/(823543*r**6 + 46656)",
         "status": "OBSTRUCTION_FOR_SUPPLIED_SYSTEM",
-        "witness": ["0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"]
+        "witness": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
       },
       "generic_solution": {
         "geometric_source_certified_by_this_code": false,
-        "solution": ["0", "1/(7*r)"],
+        "solution": [
+          "0",
+          "1/(7*r)"
+        ],
         "status": "COMPATIBLE_FOR_SUPPLIED_SYSTEM",
         "unique": true
       },
@@ -63,9 +95,11 @@
     },
     "mutations": "non-squarefree, floating-point and incomplete-boundary inputs rejected"
   },
-  "schema": "jc2.dhg.author-controls.v1",
-  "script_sha256": "6d2c5b4609ce46311ee3cd518892910af519ee86eefaa8ef42a8f73b8078e01c",
+  "schema": "jc2.e.author-controls.v1",
+  "script_sha256": "PENDING_POST_RENAME_GATE_DIGEST",
   "source_scope": "Theorem/control notes 01 and 02; not universal Keller-source coverage",
-  "status": "AUTHOR_EXECUTED_EXACT_CONTROLS",
-  "sympy": "1.14.0"
+  "status": "REVIEWED_SCOPED_CONTROLS_NOMENCLATURE_MIGRATED",
+  "sympy": "1.14.0",
+  "pre_rename_executed_script_sha256": "6d2c5b4609ce46311ee3cd518892910af519ee86eefaa8ef42a8f73b8078e01c",
+  "post_rename_replay": "PENDING_NEXT_GATE"
 }
