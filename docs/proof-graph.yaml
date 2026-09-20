@@ -7347,6 +7347,30 @@ nodes:
   - research/frontier-parallel-20260920/B0/21-luna-review-content-sensitive-euler-pencil.md
   - research/frontier-parallel-20260920/B0/21-content-sensitive-euler-receipt.json
 
+- id: R30_B0_CONSTANT_CONTENT_LOGARITHMIC_RIGIDITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/28-luna-review-constant-content-logarithmic-rigidity.md
+  lane: R30-B0
+  depends_on: [R30_B0_CONTENT_SENSITIVE_EULER_CONTROL]
+  statement: >-
+    Commuting polynomial divergence-one fields on A2 with coprime contents
+    f,g and determinant fg admit a polynomial logarithmic splitting
+    omega_1=df/f+dF, omega_2=dg/g-dF. Rational eigen-coordinates then force
+    F constant and are constant multiples of f,g. A separate Delta=1
+    polynomial-field control has transcendental eigen-coordinates and an
+    infinite Euler-potential orbit.
+  result: >-
+    The dual-form splitting, coprime-denominator argument, Jacobian identity,
+    rational logarithmic-derivative step and explicit Delta=1 control pass at
+    scope. Cotangent-index and Noetherian differential-module termination do
+    not yield a constant spectral annihilator.
+  boundary: >-
+    The result does not show that literal RNS rectangles force a finite Euler
+    orbit, O=0, ORIGINAL_DEGREE_ONE, a counterexample, or JC2.
+  files:
+  - research/frontier-parallel-20260920/B0/28-astra-constant-content-logarithmic-rigidity.md
+  - research/frontier-parallel-20260920/B0/28-luna-review-constant-content-logarithmic-rigidity.md
+
 - id: R30_C0_FILTERED_DERHAM_BEZOUT_REPAIR
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/07-luna-review-filtered-de-rham-core.md

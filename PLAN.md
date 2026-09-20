@@ -85,6 +85,14 @@ After the recorded centering, use the SAME source potential `S`, Euler lift `X`,
 
 B0/16 passes the special angular-family classification but rejects its arbitrary-RNS application. B0/17--19 pass with scope for invariant-source-line/one-ray exclusions and a formal non-Keller control; B0/20--21 now pass with scope as a content-sensitive Euler control killing finite-fixed-point/formal-orbit shortcuts. No theorem produces an invariant line or finite spectral annihilator for every source. An identity for `X+ad_S` is not an identity for `X`.
 
+B0/28 now has an independent scoped pass: constant coefficient-content plus
+commuting divergence-one fields admit a logarithmic splitting, and rational
+eigen-coordinates are forced to be polynomial multiples of the contents. Its
+explicit `Delta=1` polynomial-field control still has an infinite potential
+orbit, so the remaining bridge is unchanged: literal RNS rectangles must force
+the finite spectral annihilator without using Noetherian stabilization as a
+substitute.
+
 The old B19 degree-descent assignment is not automatic: confront the exact B0/06 orbit-barrier statement and its evidence before proposing the same descent again. A different lawful operation or invariant is welcome; name it and prove strict decrease rather than assuming it.
 
 ### AC-P — Force the right primitive or a genuinely new global incompatibility
