@@ -1,0 +1,174 @@
+# C programme restart guide
+
+20 September 2026. This is a handoff for a fresh Luna coordinator.
+`PLAN.md` remains the only live task queue and `docs/proof-graph.yaml` owns
+evidence status. This guide records the mathematical contracts and execution
+rules, not a competing queue. JC2 remains open.
+
+## Start with the current source
+
+Work in `/home/ert/proj/jc2`. Read its `AGENTS.md`, `PLAN.md`, and
+`docs/agent/research-workflow.md`. Fetch main and compare with the shared
+checkout without resetting, switching, cleaning, or stashing another session's
+work. Query the canonical node:
+
+    python3 scripts/proof_context.py --node C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY --deps 1
+
+Then read only the selected proof, its review, and the dependencies actually
+used. Graph indexing is not a dependency-closure proof. Preserve weaker claims
+when a note, graph entry, and review disagree.
+
+The user has now authorized parallel cheap Luna workers for bounded mechanical
+proof work and independent checks. Earlier no-agent instructions are superseded
+at that scope. The controller owns the difficult global mathematics and all
+authoritative integration. Do not restart the parked local/free-model fleet.
+
+## The mathematical input
+
+For a hypothetical noninvertible Keller map, use its **complete** nonproper
+divisor `D=union h_i`, not a selected component in isolation. Each component
+has normalization `A1`; all meet the same target point at infinity. In the
+fixed legal Chau frame its polynomial parametrization has degrees
+
+    (m'_i*r, m'_i*s),    gcd(r,s)=1, r<s,
+
+with the shared leading-coefficient ratio. Track the actual legal coordinate
+transport. Do not replace `m'_i` by the generic covering degree `mu`.
+
+Organize geometry by component count, the `m'_i`, finite singularities, and
+relative infinity contacts. These data help organize exclusions; a coarse
+splice or resolution tree does **not** determine the full marked braid words.
+The complete geometric braid data remain part of the cover input.
+
+## Two-stage elimination
+
+First discard target classes whose **whole** complement group is abelian, or
+whose complete marked link-group/common-power adapter has a reviewed
+retained-filling obstruction. No covering-degree enumeration is needed there.
+
+The reviewed coprime irreducible Nori application is in `C/01` and `C/02`.
+For `m'=1` and ordinary affine nodes it gives cyclic complement at every
+degree. Resolving the other finite singularities leaves the margin
+
+    C^2 - 2*nodes = r+s-1-E_fin.
+
+Thus a survivor must have `E_fin>=r+s-1`. An ordinary cusp costs four in the
+specified resolution. This is not an exclusion of all cusps, all irreducible
+curves, or any component considered inside a larger divisor.
+
+The next target-only calculation is simultaneous resolution for arbitrary
+component counts and `m'_i`. Keep the multiplicity of **each strict component**
+at every center, including zero, and include smooth centers forced by another
+branch and the final transversality blowups. The general ledger, independently
+reviewed in `C/11`, is
+
+    C_i^2 - 2*n_i = 3*d_i-2-sum_b multiplicity_b(C_i).
+
+It requires an actual simultaneous embedded resolution, not a synthetic
+multiplicity profile. Positivity for every component permits Nori; the
+identity does not force positivity for actual sources. The arithmetic checker
+does not certify that a profile is geometrically realizable.
+
+After pruning, every survivor passes through the same marked-cover tests:
+transitivity; actually retained fixed meridian sheets; complete peripheral
+orbits; normal generation by retained meridian lifts; and plane homology and
+Euler conditions. The possible final obstructions are failure of normal
+generation, nonzero intersection form, or a nonspherical canonical filled end.
+None has been proved universally.
+
+## Rank and Euler hypotheses
+
+For a connected compact oriented four-manifold with the homotopy type of a
+finite two-complex, the boundary rank is
+
+    b1(boundary W~)=b1(W~)+b2(W~)-rank(I).
+
+To rewrite this using `2c-chi(Sigma)` requires both `b1(W~)=c` and
+
+    chi(W~)=mu*chi(W)=1-chi(Sigma).
+
+The latter is a separate plane Euler constraint. Derive the actual Euler
+characteristic of the retained source curve with all singular and puncture
+corrections; do not define it by this desired equality and then claim an
+independent verification. Retained orbit counts alone do not determine it.
+
+Keep integral freeness hypotheses when converting a rank equality into the
+full PB condition. A zero rational intersection rank is not, on arbitrary
+synthetic data, all the topology of a plane complement.
+
+## Canonical filled end
+
+The source-end construction is `C/03-normalization-filled-end.md`, originally
+committed as `f560349aea60790f576f2378506cd390a5923441`. Its review and current
+scope are recorded in the graph; inspect the exact reviewed text before use.
+
+Normalize `A2` and `P2` in the complement-cover function field. The full labels
+give a closed union `M` of missing divisors. Affineness of an actual source
+rules out additional isolated omitted points, so the source is `Y\M`.
+On a compatible log resolution, mark the full inverse image of missing
+divisors and infinity. An exceptional curve over a retained/missing crossing
+is **missing**. Fill the remaining components with their actual normal-disc
+bundles. The result is the missing-divisor plumbing boundary.
+
+For a plane source, surface factorization identifies that boundary with `S3`
+and its exterior with a relative product collar. This construction uses no
+contractible-core-to-sphere shortcut. An older abstract surgery is covered
+only after its slopes and all finite/infinity pieces are identified with it.
+The unresolved theorem is that no nontrivial admissible marked cover survives
+all the plane conditions; a canonical construction alone does not imply it.
+
+## B0 contributions and prohibited shortcuts
+
+B0 supplies same-source ramification, support, infinity, factor, and boundary
+constraints when they add information to C. Its arbitrary finite-jet control
+prevents deriving the adjunction sign from one selected factor or local RNS
+support. Whole-plane `J=1` remains essential. A lower bound on contact degree
+does not logically refute a proposed contradictory upper bound under the full
+hypothetical Keller assumptions; it only shows how strong that upper bound is.
+
+Do not restart nodal cover tables already subsumed by Nori. Do not replace
+universal proofs by finite passports, period/genus counts alone, or model
+agreement. A non-plane or localized control is not a Keller counterexample.
+
+## Workers, review, and integration
+
+Workers have distinct files and return an exact source pin, theorem or
+countercontrol, proof, executable evidence, and scope. They do not edit PLAN,
+the graph, registries, or other workers' proofs, and do not commit, push,
+stash, reset, or switch the shared worktree. Keep useful slots occupied with
+distinct bounded tasks; do not duplicate open-ended invention to fill slots.
+
+Use `math-frontier` for discovery and `proof-audit` for independent review.
+An author cannot independently review their own proof. A substantive repair
+gets a fresh review. Freeze uncommitted inputs with base commit plus file or
+patch SHA256; a hashed uncommitted packet is reproducible evidence.
+
+The controller reads every returned proof, checks the source-to-statement
+bridge, runs the relevant independent oracle, and integrates coherent explicit
+paths. A code PASS does not promote a mathematical theorem. Keep execution,
+correctness review, applicability, and publication review separate.
+
+Refresh main before writes and integrations. Never force-push. Concurrent
+reviewers have used the same checkout: inspect the index before committing and
+use explicit paths, including `git commit --only <paths>` if unrelated work
+is staged. Resolve only understood conflicts and preserve unrelated changes.
+
+Run focused checks and `scripts/gate.py --only <node>`. The gate rebuilds the
+proof map, so use a detached temporary worktree when the shared generated map
+is dirty. The source-end gate passed at `a0d1429d37be06d1a2841bc8a28efc0485c280ab`
+with two existing exploratory evidence warnings; log SHA256
+`738051971e376d0c6833eef15023d197cd0c2c739f82dba2aa19318245cd1651`.
+The log is `/tmp/jc2-filled-end-gate.o8KNxb/gate-a0d1429d.log` on this machine.
+This execution covered marking arithmetic, not the general source-end proof.
+
+## Concurrent Claude clues
+
+At coordination checkpoints, inspect the existing Claude session's recent
+text/tool outputs and newly written research files. Do not launch another
+Claude task or duplicate its running batch. The session log is
+`/home/ert/.claude/projects/-home-ert-proj-jc2/0466a1d3-54e7-4ee4-9ce9-043f3321fdf2.jsonl`;
+its current artifacts are under `research/unblock-round-20260920/torsion/`.
+Read only task-relevant records, not private thinking blocks or unrelated
+sessions. Treat a reported result as a clue until its proof or exact output
+and applicability have been checked. A log's latest assertion is not a graph
+promotion.

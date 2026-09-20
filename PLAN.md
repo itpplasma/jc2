@@ -232,7 +232,8 @@ Live C obligations:
   boundary homology makes torsion redundant at maximal source rank, and graph-
   manifold covers can lose torsion periodically;
 - the new rank-deficit identity is independently reviewed: once C3 fixes
-  `b1=c`, the deficit
+  `b1=c` and the separate plane Euler identity
+  `chi(W~)=mu*chi(W)=1-chi(Sigma)` holds, the deficit
   `2c-chi(Sigma)-rank H1(partial W~)` is exactly the rank of the abstract
   cover's intersection form. A positive deficit therefore excludes a plane
   source. The 11104-cover nodal table remains computation-scoped; its feasible
@@ -331,7 +332,8 @@ bounded queue. Current distinct assignments are:
 - independent specification/code review of the filling controls:
   `C/05-luna-review-filling-checker.md`;
 - arbitrary-component and arbitrary-infinity Nori intersection/genus ledger:
-  `C/06-general-nori-ledger.md`;
+  `C/06-general-nori-ledger.md`, independently reviewed in `C/11`; now supply
+  actual simultaneous resolutions with strict componentwise positivity;
 - exact simultaneous-resolution controls using arbitrarily many translated
   nodal cubics, with collision and tangency checks:
   `C/07-translated-nodal-controls.md`;

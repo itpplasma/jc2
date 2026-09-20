@@ -8970,6 +8970,9 @@ nodes:
   files:
   - research/frontier-global-20260920/C/03-normalization-filled-end.md
   - research/frontier-global-20260920/C/check_normalization_filling.py
+  - research/frontier-global-20260920/C/04b-luna-independent-end-review.md
+  - research/frontier-global-20260920/C/05-luna-review-filling-checker.md
+  - research/frontier-global-20260920/C/check_filling_independent.py
 
 - id: UNBLOCK_20260920_NODAL_COMPLEMENT_COMPUTATION
   status: EXACT-COMPUTATION-CALIBRATION
@@ -10088,6 +10091,37 @@ nodes:
   - research/frontier-global-20260920/C/01-nori-nodal-exclusion.md
   - research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
   - research/frontier-global-20260920/C/check_nori_resolution.py
+
+- id: C_20260920_SIMULTANEOUS_NORI_LEDGER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/11-luna-review-general-nori-ledger.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM
+  statement: >-
+    For a simultaneous embedded resolution of rational plane components of
+    projective degrees d_i leaving only ordinary self-nodes n_i,
+    C_i^2-2n_i=3d_i-2-sum_b m_i,b. The sum includes every actual strict-transform
+    multiplicity, including smooth shared and terminal transversality centers.
+    If every margin is positive, the remaining union is nodal, and the full
+    exceptional and infinity boundary meets it transversely, Nori makes the
+    complete affine complement abelian.
+  result: >-
+    The identity allows multiple components, arbitrary infinity trees and
+    m'_i greater than one. Pair nodes are not self-nodes. The full boundary
+    has simply connected complement A2 minus finitely many points; finite
+    centers must lie over the original divisor.
+  boundary: >-
+    No claim that every actual Keller divisor satisfies positivity. Synthetic
+    integer profiles are arithmetic controls, not realizable plane curves.
+    The source application requires the complete nonproper divisor.
+  imported_from:
+  - NORI83-P327
+  files:
+  - research/frontier-global-20260920/C/06-general-nori-ledger.md
+  - research/frontier-global-20260920/C/08-nori-orevkov-primary-scope.md
+  - research/frontier-global-20260920/C/11-luna-review-general-nori-ledger.md
+  - research/frontier-global-20260920/C/check_general_nori_ledger.py
 
 - id: UNBLOCK_20260920_COVER_RANK_DEFICIT
   status: EXACT-COMPUTATION-SCOPED
