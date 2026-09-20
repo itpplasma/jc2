@@ -4720,6 +4720,21 @@ nodes:
   - research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review-receipt.json
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_algebra.py
 
+- id: R30_Y2_CONDUCTOR_PRIMITIVE_REPLAY
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/11-conductor-primitive-replay-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_NONMONIC_VALUATION_ALGEBRA]
+  statement: "Replay the finite source-algebra decomposition, conductor-primitive identities, and explicit non-Keller falsifier for the m=2,e=4 nonmonic positive-essential chart."
+  result: "Exact checker verifies the surface identities, even/odd Jacobian decomposition, central chart, primitive differential and conductor actions; the explicit control pair has original-plane Jacobian divisible by H^2. Fresh Luna Max review passes with scope."
+  boundary: "A scoped source-algebra/non-Keller control only. It does not prove primitive descent R in S for a hypothetical Keller pair, construct the actual retained-prime ideal, or prove that J=1 forces constant boundary restrictions; the positive-essential endpoint and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/11-conductor-primitive-replay.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_conductor_primitive_replay.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/conductor-primitive-replay-receipt.json
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/11-conductor-primitive-replay-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_conductor_primitive_replay.py
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md

@@ -2680,6 +2680,21 @@ R30_Y2_NONMONIC_VALUATION_ALGEBRA:
   provenance: gate-run
   result: PASS
 
+R30_Y2_CONDUCTOR_PRIMITIVE_REPLAY:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_conductor_primitive_replay.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_CONDUCTOR_PRIMITIVE_NONKELLER_CONTROL
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/11-conductor-primitive-replay.md: 38675307e55c12c878542cb1e75c1909073658eaff1a238acd749ba73115b45a
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_conductor_primitive_replay.py: 28c29d5166b2ad5a882d5d9597d4a85f3e3be0da878a6f474ba83c68bac94437
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/conductor-primitive-replay-receipt.json: 716f380b9ee332a601f80b9e4f5262a22b92c242b2a2f3bcc315caf6470de69b
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/11-conductor-primitive-replay-luna-review.md: f34932ba48767cbd1469365a5b1d91c197ae4b99bde510ce72db5f12ae9a6af6
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT:
   cap_seconds: 300
   command:

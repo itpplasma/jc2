@@ -2513,6 +2513,24 @@ hypothetical Keller normalization. The first unsupported bridge remains the
 source-faithful adapter from that actual normalization to a certified
 (H_{m fill}) record.
 
+## Y2 conductor primitive replay (Luna review)
+
+The conductor-primitive packet is now independently replayed at its bounded
+source-algebra scope. The checker verifies the six surface identities, the
+even/odd Jacobian decomposition, the central chart, the primitive differential
+and the conductor actions for the finite Laurent model. It also verifies the
+explicit control pair and its original-plane failure: the pair factors as
+`P_c=H(1+yK)` and `Q_c=H^2(1/4+W(28+27H^2))`, so its Jacobian is divisible by
+`H^2`. The phrase `1+O(W)` is therefore only a local/formal quotient
+description, not a Keller identity in the original plane.
+
+Luna Max review is **PASS WITH SCOPE**. The result is an exact bounded
+source-algebra/conductor replay and a non-Keller falsifier. It does not prove
+primitive descent `R in S` for a hypothetical Keller pair, construct the
+actual retained-prime ideal, or establish the implication that `J=1` forces
+both boundary restrictions to be constant. The positive-essential endpoint
+and unrestricted JC2 remain open.
+
 The Y4 packet reconstructs the degree-three branch cycles of the literal Y1
 projection (f(y)=y(1-y)/(y^3-2)) from its four simple branch values and
 fixed projective sheets (0,1,infty). The tuple
