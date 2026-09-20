@@ -8909,8 +8909,8 @@ nodes:
   - research/unblock-round-20260920/packets/P-INV-D-construction-6.md
   - research/unblock-round-20260920/02-luna-review-a1-fibre-rigidity.md
 - id: UNBLOCK_20260920_MONODROMY_GENERATION_BOUND
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-monodromy-generation.md
   lane: UNBLOCK-ROUND
   statement: >-
     Generation bound (Theorem GB): for a Keller pair with mu >= 2, with F_i = sum_(j over i) f_j,
@@ -8923,10 +8923,15 @@ nodes:
     Two Opus adversarial verdicts CONFIRMED-WITH-SCOPE (mathematics; replication); not Luna reviews.
     Consequence at scope: a counterexample has at least one ramified missing divisor (kappa > 0).
     Sharpens the normal-generation condition of UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS.
+  result: The spanning-graph permutation lemma and the r-weighted generation
+    inequality pass. The result is conditional on the imported affine
+    Zariski--van Kampen generation theorem and Chau degree parametrization;
+    the finite passport filters remain scoped.
   files:
   - research/unblock-round-20260920/packets/P-INV-A-topology-2.md
   - research/unblock-round-20260920/verifier-reports/V-INV-A-topology-2-mathematics.md
   - research/unblock-round-20260920/verifier-reports/V-INV-A-topology-2-replication.md
+  - research/unblock-round-20260920/02-luna-review-monodromy-generation.md
 - id: UNBLOCK_20260920_MU_DEGREE_INEQUALITY
   status: AUTHOR-PROOF
   review: pending

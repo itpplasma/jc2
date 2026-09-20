@@ -50,9 +50,11 @@ Priority reviews:
    component has degree-one Q-restriction and carries no finite-valued escape,
    subject to the named Abhyankar--Moh--Suzuki and Chau inputs.
 3. **Topology:** the abelian-complement theorem is now independent
-   `PASS-WITH-SCOPE`. Review `UNBLOCK_20260920_MONODROMY_GENERATION_BOUND`
-   and the exact C1--C5 inputs that the first nonabelian theorem will consume.
-   Opus confirmations are supporting evidence, not the final gate.
+  `PASS-WITH-SCOPE`. Review `UNBLOCK_20260920_MONODROMY_GENERATION_BOUND`
+  and the exact C1--C5 inputs that the first nonabelian theorem will consume.
+   The generation bound is now independently reviewed with scope; next review
+   `UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS`. Opus confirmations are
+   supporting evidence, not the final gate.
 4. **Period:** the core period theorem has now passed with scope. Do NOT consume
    the packet's claimed universal genus-one/genus-two one-place exclusion:
    Luna explicitly found that proof missing.
