@@ -8864,6 +8864,28 @@ blocked_inferences:
   - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/03-sharp-infinity-defect-and-bounded-kernel.md
   - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/03-sharp-infinity-defect-and-bounded-kernel-luna-review.md
 
+- id: R30_E_Weyl_ORBIT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/04-astra-polynomial-weyl-orbit-control-luna-review.md
+  lane: R30-E
+  depends_on: [R30_E_SHARP_INFINITY_DEFECT]
+  statement: >-
+    An all-degree localized quartic Jacobian-one family has bounded witnesses
+    with nonzero weighted residue, arbitrarily long literal polynomial Weyl
+    operator prefixes, complete moment recurrences and a polynomial Bezout
+    unit row; the full orbit eventually leaves the polynomial ring.
+  result: >-
+    The valuation bounds, quartic trace, critical-value residue and Bezout
+    identity pass independently. Fixed finite orbit windows, moment recurrences
+    and unit-row generation are therefore insufficient source-global bridges.
+  boundary: >-
+    The source is localized and prelocalization has Jacobian E, not a constant.
+    The result supplies no cancellation theorem for an actual polynomial Keller
+    source.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/04-astra-polynomial-weyl-orbit-control.md
+  - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/04-astra-polynomial-weyl-orbit-control-luna-review.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR

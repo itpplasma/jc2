@@ -43,6 +43,13 @@ the normalized bounded lift preserves the complete space exactly when
 `deg_q(c)<=1`, including its sole resonance. Its infinity defect can still lie
 in the kernel of the scalar residue functional, so this is not a closure.
 
+The all-degree Weyl-orbit control now has an independent scoped pass: localized
+quartic witnesses retain nonzero weighted residues despite arbitrarily long
+polynomial operator prefixes, complete moment recurrences and a polynomial
+Bezout unit row. Fixed finite windows and unit generation are therefore
+retired as source-global bridges; the actual weighted-moment cancellation
+remains open.
+
 **Next theorem:** derive a constraint on the ACTUAL image `rho(Fcal)` under the bounded tangential correction, or on its nonflat quotient, from the original polynomial Keller equations. The reviewed finite-multiplication escape shows that a nonzero residue image necessarily leaves the bounded space after some `Q`-iterate; the missing step is a source-global weighted-moment cancellation or a proof that such an iterate cannot admit the required bounded decomposition. When separately justified source-surjectivity gives `rho(Fcal)=W`, forcing preservation of the whole balanced space `W` would give affine motion. One surviving flat vector is insufficient.
 
 **Immediate correction:** do not pursue `K_flat!=0 => constant cross-ratios` as a value-algebra theorem. [The author control](docs/strategy-control-kflat-20260920.md) now has an independent Newton-sum replay and `PASS-WITH-SCOPE` review: it has a nonzero flat line and varying cross-ratios on an irreducible polynomially parametrized curve. It uses a special imprimitive projection and does NOT refute packet 02's proposed generic-projection classification. Review that classification's simultaneous monodromy and legal initial-direction hypotheses separately.
