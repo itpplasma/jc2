@@ -55,14 +55,22 @@ of real codimension two. This proves the claimed fibre surjectivity.
 The singular points of D lie in a compact ball. On its smooth part,
 the critical values of the squared norm form a semialgebraic subset
 of the real line. Sard's theorem makes this subset measure zero, hence
-it is finite. Choose R beyond all those values and all singular points.
+it is finite. Choose R with R squared beyond those critical values and
+with every singular point inside the radius-R ball.
 
 On each compact radial annulus outside R, the radial function is a
-submersion both on the ambient manifold and on D. A smooth vector field
-with radial derivative one can be chosen tangent to D along D: start
-with such a field on D, extend across a tubular neighborhood, and patch
-with the ordinary radial field using a partition of unity. All fields
-have the same radial derivative, so patching preserves it. On compact
+submersion both on the ambient manifold and on D. Write `rho=|z|^2`.
+On D choose `W_D=grad_D(rho)/|grad_D(rho)|^2`, so `d rho(W_D)=1`.
+Extend it smoothly to `W_0` on a tubular neighborhood and put
+
+    R_0(z)=z/(2|z|^2),
+    W_1=W_0+(1-d rho(W_0))*R_0.
+
+Then `d rho(W_1)=1` throughout that neighborhood, and `W_1=W_D` on D.
+Patch `W_1` to `R_0` with a smooth cutoff equal to one near D. The
+resulting field has radial derivative one everywhere and is tangent to
+D along D. This is the explicit C/78 repair of the extension step.
+On compact
 annuli the flow exists for the required finite time and preserves D.
 Exhausting the end by these annuli gives a product identification of the
 pair outside R with `(S_R,K) times [R,infinity)`.
