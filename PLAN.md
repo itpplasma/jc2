@@ -1,5 +1,5 @@
 # JC2 live plan
-Updated 20 September 2026; integrated through `main@f0a8951f`, preserving concurrent RNS and smooth-companion work. **Unrestricted JC2 is OPEN.**
+Updated 20 September 2026; integrated through `main@aab06039`, preserving concurrent RNS and smooth-companion work. **Unrestricted JC2 is OPEN.**
 This is the sole live strategy/task dashboard. `docs/proof-graph.yaml` records
 evidence and dependencies; `docs/route-ledger.md` records dead ends, controls
 and route history; `AGENTS.md` governs model routing. Fetch current `main` before acting. A newer mathematical discovery overrides this plan only after its scope and first unsupported implication are recorded.
