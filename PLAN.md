@@ -374,6 +374,36 @@ covering degree, under exactly squarefree H_c. Universal geometry remains
 open. Next: degenerations and actual reducible product/peripheral adapters;
 do not treat Fable's A' or P as proved or as alternative complete routes.
 
+Current primary proof obligations (ownership is in AGENTS.md):
+
+1. **Reducible source consumer, Codex.** C/87 gives a direct union-Euler
+   contradiction under the marked product and actual peripheral hypotheses,
+   without descending Euler to a block quotient. C/90 requested explicit
+   independent node-transport and all-k C4 arguments; both are now inserted
+   and under fresh review. C/86--89 prove the exact finite intersection
+   count n(n-2)+deg(g-f), not transverse-node geometry by themselves.
+2. **Reducible geometric producer, Codex/Astra.** C/93 proves at author
+   scope the full peripheral image in the tuple root product for ordinary
+   transverse vertical translates, and simultaneous surjectivity. Its
+   fresh review is running. Injectivity is NOT established. An emerging
+   total-root-braid kernel control must be checked before further reliance
+   on P; a surjective root map is not a marked product isomorphism.
+3. **First E6 degeneration, Codex/Sol/Astra.** The source Euler candidate
+   is 1=T-C_E, not the ordinary T=1. Consecutive-window counting handles
+   n>=6 and an author singleton-support argument handles n=5; fresh review
+   is running. The actual marked group/root-kernel and peripheral adapter
+   are still separate open hypotheses. Ordinary-family closure does not
+   silently include degenerations.
+4. **Universal geometry, Fable.** Continue the maximal-cusp X_b and
+   remaining-stratum investigations in torsion/22--24. Consume C/88's
+   exact coordinate, degeneration and half-twist controls before claiming
+   A' or its universal consequence. Their independent review is running.
+   Neither finite samples nor one half twist prove a classification.
+
+Only one universal contradiction is required. Complete the primary
+source/Euler mechanism if possible; do not expand the fallback merely to
+close every historical yellow node. Unrestricted JC2 remains OPEN.
+
 C/81 now passes C/76's concrete generic seed, importing the C/68 normality
 lemma. C/79 gives explicit simultaneous finite and infinity charts and a
 compact projective pair flow; fresh C/82 passes propagation of the literal
@@ -385,7 +415,9 @@ Separately C/83 passes repaired C/74:
 restriction of a connected finite complement cover to the actual exterior
 is connected. This does not discharge C/65's relative-boundary interface.
 
-The immediate quartic discovery target has simplified: C/51 and C/53
+The following records describe superseded quartic discovery/review stages,
+not new assignments; C/80 and C/85 above resolve their ordinary-scope tasks.
+The immediate quartic discovery target had simplified: C/51 and C/53
 give elementary zero/singleton common-support obstructions. A nontrivial
 finite transitive B4 action with transitive P4 must have at least two
 sheets moved by all three standard meridians. C/52 proposes the exact
@@ -442,12 +474,14 @@ were not supplied by the earlier C/03 review.
 Fable's newer exact filling-group
 computations still require the missing framing and source attachment data.
 
-The user's latest instruction selects bounded **Sol-low proof discovery**
-in distinct scopes. A separate process handles new reviews; do not duplicate
-that review process. Author proofs remain unpromoted until the required independent
-review. Local/free discovery fanout stays parked. The restart contract is
+The user's live instruction selects bounded **Sol-low proof discovery**,
+Astra Max for hard gaps, and fresh Luna Max review in distinct scopes.
+AGENTS.md now assigns Codex integration and Fable geometry ownership in the
+same checkout; it supersedes the historical model and machine assignments
+below. Author proofs remain unpromoted until independent review.
+Local/free discovery fanout stays parked. The historical restart contract is
 `research/frontier-global-20260920/COORDINATOR.md`; this section remains the
-bounded queue. Current distinct assignments are:
+bounded queue. The following assignments are historical, not live ownership:
 
 Fable/Claude has pivoted to finite-quotient Euler/C4 searches, including B4,
 after its higher-braid and degree-342 controls. Do not repeat its enumeration.
