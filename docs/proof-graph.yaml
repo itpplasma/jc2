@@ -10464,6 +10464,35 @@ nodes:
   - research/frontier-global-20260920/C/34-regular-perfect-source-euler-exclusion.md
   - research/frontier-global-20260920/C/33-perfect-kernel-boundary-character.md
 
+- id: C_20260921_FULL_CLASSICAL_ALL_ACTIONS
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260920_HERMITIAN_ORBIT_EULER_EXCLUSION
+  - C_20260921_BURAU_FINITE_IMAGE_CONSUMER
+  statement: >-
+    Every nontrivial finite transitive action of a full classical B4 Burau
+    image in C/40 has degree minus three times meridian fixed count at least
+    two. The hypotheses are t^4!=1 and containment of SL3(F_q), q>=7, or
+    nondegenerate unitary containment of SU3(F_s), s>=4. Thus no such action
+    is canonical-quartic Keller monodromy, conditional on C/31.
+  result: >-
+    Primitive block quotients are cyclic regular or almost simple after
+    eliminating the scalar kernel. Burness--Guralnick covers non-subspace
+    actions; exact projective counts cover subspace actions. ATLAS-origin
+    maximal lists and involution counts settle unitary field 7 and split
+    field 9. This removes the natural-projective-action restriction of C/39.
+  boundary: >-
+    New proof, literature applicability, and C/31 require independent review.
+    Proper finite matrix images, degenerate parameters, non-Burau B4
+    representations, and universal geometric source coverage remain open.
+    The data checker does not prove completeness of the imported maximal lists.
+  files:
+  - research/frontier-global-20260920/C/40-full-classical-all-actions.md
+  - research/frontier-global-20260920/C/check_classical_exception_counts.g
+
 - id: C_20260921_BURAU_FINITE_IMAGE_CONSUMER
   status: AUTHOR-PROOF
   review: pending

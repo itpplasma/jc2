@@ -862,6 +862,28 @@ statements:
     Do not confuse L/K with K/E or import a different pseudo-plane parametrization.
   uses: []
 
+- id: BG22-CLASSICAL-RANK3-FPR
+  paper: burness-guralnick-2022
+  cite: "Adv. Math. 411 (2022), 108778, Theorem 4.5 and Lemma 4.11; DOI 10.1016/j.aim.2022.108778"
+  url: https://seis.bristol.ac.uk/~tb13602/docs/BG_fpr_final.pdf
+  read: primary-statements-and-lemma-proof
+  status: QUOTED-CHECKED
+  statement: The rank-three prime-order fixed-point bounds used in C/40 hold for primitive non-subspace actions.
+  caveats: C/40 separately treats subspace actions and small-field strictness. Its applicability awaits independent review.
+  uses:
+  - C_20260921_FULL_CLASSICAL_ALL_ACTIONS
+
+- id: ATLAS-RANK3-SMALL-FPR
+  paper: atlas-character-table-library
+  cite: "ATLAS-origin GAP Character Table Library records U3(7), L3(9), U3(3), L3(3)"
+  url: https://www.math.rwth-aachen.de/~Thomas.Breuer/ctbllib/ctbltoc/data/L3(9).html
+  read: complete-maximal-lists-and-class-data
+  status: QUOTED-CHECKED
+  statement: The two complete maximal-subgroup lists and four involution counts used in C/40.
+  caveats: Local GAP replay checks numerical class data, not a new proof of maximal-subgroup classification.
+  uses:
+  - C_20260921_FULL_CLASSICAL_ALL_ACTIONS
+
 - id: CLT26-BURAU-FINITE-IMAGE
   paper: chen-lubotzky-tiep-2026
   cite: "Comment. Math. Helv. 101 (2026), 305-344, Definition 2.7, Lemma 4.1, Theorem 4.3, Proposition 4.4; DOI 10.4171/CMH/600"

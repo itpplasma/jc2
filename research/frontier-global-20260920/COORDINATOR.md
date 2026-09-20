@@ -35,6 +35,15 @@ specialization families using Chen--Lubotzky--Tiep's finite-image theorem,
 checked in the primary text. Arbitrary parameters and other subgroup
 actions are still outside that result; do not repeat the completed
 natural-projective-orbit calculation.
+C/40 strengthens this to all transitive actions of every full classical
+image in its stated field ranges. Three Sol tasks supplied the primitive
+reduction and split/unitary estimates; the controller closed both small-field
+cases using the ATLAS-origin maximal lists and replayed involution counts.
+This is author evidence, not independent review. The next distinct
+discovery scopes are proper semisimple finite images and degenerate
+parameters t^4=1. Non-Burau B4 actions remain outside this specialization
+programme. Frozen source for review is the commit containing C/40 plus
+its explicit C/31 and primary-literature dependencies.
 C/36 guards against using Kaliman connectivity in an unchanged quartic
 pencil. Claude's new contractible/end-topology packet is separate author
 work; it is not automatically a proof or a decision procedure.

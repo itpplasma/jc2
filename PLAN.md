@@ -49,7 +49,7 @@ checkpoints.
 
 At author scope, `torsion/11-ramanujam-equivalence.md` recasts a hypothetical
 counterexample as a marked finite normalization cover `X_(H,R)`.  The proposed
-terminal C theorem is that no admissible nontrivial record can simultaneously
+full-scope C theorem is that no admissible nontrivial record can simultaneously
 have retained filling `pi_1(X_(H,R))=1`, Euler condition `H_2(X_(H,R))=0`, and
 trivial fundamental group at infinity.  If all three are supplied, the
 Fujita/Ramanujam/purity bridge would identify the reconstructed source with
@@ -450,6 +450,13 @@ Connectivity exclusions need that pencil transport; C/35 is unaffected.
   fields q>=7. Their natural projective orbits and every transitive
   refinement are excluded at author scope. This is existential in the
   parameter and does not cover every action of the resulting finite group.
+  C/40 now removes that last action restriction for full classical images:
+  every nontrivial transitive action violates the quartic Euler bound.
+  The proof uses primitive quotients, primary fixed-point-ratio bounds,
+  and complete small-field maximal lists for PSU3(7) and PSL3(9).
+  The live Burau gap is proper finite images and degenerate t^4=1
+  parameters, not more actions of these full classical images. Arbitrary
+  non-Burau B4 representations and the geometric coverage remain open.
   C/38 extends the regular-perfect Euler bounds to reducible complete
   divisors with explicit active/inactive meridians and incidence assignments.
   It does not force the needed incidence inequality universally.
