@@ -2878,4 +2878,25 @@ monodromy. The pair is deliberately non-Keller, and the packet supplies no
 plane-complement presentation, transported tangency rows,
 retained/missing labels, or source-uniform transport independence. Thus the
 first unsupported bridge is still from source-fiber branch cycles to based
-retained-prime words and a global (H_{m fill}).
+retained-prime words and a global (H_{\\rm fill}).
+
+## U1 relative-polar/delta replay (20 September 2026)
+
+The exact local replay checks the reduced-germ identity
+
+\[
+2\delta=J-m+b,
+\]
+
+where `m` is the transverse order, `J` the finite relative-polar
+intersection, and `b` the local branch count. It covers the binomial family,
+30 cases of `v^m/m-s^k v`, the ramified control with
+`(J,m,b,delta)=(8,4,2,3)`, smooth/repeated-polar/reducible controls, and
+rejects nonreduced and `s`-component invalid strata. The checker and receipt
+are frozen in `179-u1-relative-polar-delta-replay/`; independent Luna review
+is **PASS WITH SCOPE**.
+
+This is a local exact adapter only. The first unsupported bridge remains the
+complete actual-source branch adapter, including vertical, nonreduced,
+infinite and missing-boundary strata. No global polar-capacity or JC2
+conclusion follows.

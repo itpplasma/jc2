@@ -5889,6 +5889,20 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-review/167-y3-y4-source-faithful-review.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-controls/check_source_faithful_controls.py
 
+- id: R30_U1_RELATIVE_POLAR_DELTA_REPLAY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/179-u1-relative-polar-delta-luna-review.md
+  lane: R30-U1
+  statement: "Replay the local relative-polar identity 2 delta = J - m + b for reduced germs with finite polar intersection, including ramified, repeated-polar and reducible controls."
+  result: "The exact checker passes the binomial family, 30-parameter family controls, the ramified case (J,m,b,delta)=(8,4,2,3), smooth/repeated-polar/reducible controls, and rejects nonreduced and s-component invalid strata."
+  boundary: "Local exact adapter only. It does not provide the complete actual-source branch adapter for vertical, nonreduced, infinite or missing-boundary strata, and gives no global polar-capacity or JC2 conclusion."
+  files:
+  - research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/179-u1-relative-polar-delta-replay.md
+  - research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/check_u1_relative_polar_delta.py
+  - research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/u1-relative-polar-delta-receipt.json
+  - research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/179-u1-relative-polar-delta-luna-review.md
+  checker: research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/check_u1_relative_polar_delta.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

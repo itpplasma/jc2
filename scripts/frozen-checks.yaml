@@ -3104,3 +3104,18 @@ R30_Y2_POSITIVE_SOURCE_DEGREE_INITIAL_DEFECT:
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/178-positive-source-degree-replay/178-positive-source-degree-luna-review.md: e60e373bdead73ecdff9bde67d9777f99453758225fd05fa993555743672845c
   provenance: gate-run
   result: PASS
+
+R30_U1_RELATIVE_POLAR_DELTA_REPLAY:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/check_u1_relative_polar_delta.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_U1_RELATIVE_POLAR_DELTA_WITH_SCOPE
+  files:
+    research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/179-u1-relative-polar-delta-replay.md: 16723609806bfafa82f3c1bad4e5923831db348da5d0c5a934ff3f0885deae3b
+    research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/check_u1_relative_polar_delta.py: 6a91ffd630fce9d3da1fd0a0074403f3fffde5f4c9ca26b9b28e2cf0093f5cb5
+    research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/u1-relative-polar-delta-receipt.json: b6eefbe0d7991d512653e07d360fa37a404e25b792e5f767759a65c855badc1b
+    research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/179-u1-relative-polar-delta-luna-review.md: 6a55ae37ff514f829306cdd1c18296eca73b43ca4eca291449feee357d0d4bd0
+  provenance: gate-run
+  result: PASS
