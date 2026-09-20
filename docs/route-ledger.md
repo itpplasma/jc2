@@ -4214,6 +4214,23 @@ control: formal eigenpairs do not imply polynomial eigenfunctions. The first
 open bridge remains complete native RNS equations plus literal support
 implying the finite spectral annihilator `O=0`.
 
+## B0 forced negative face and resonance test (20 September 2026)
+
+`research/frontier-parallel-20260920/B0/13-forced-negative-potential-and-dominant-face-slice.md`
+and `14-negative-face-resonance-budget-and-exact-time-test.md` have an
+independent `PASS-WITH-SCOPE / SCOPED REPAIR` in
+`research/frontier-parallel-20260920/B0/20-luna-review-negative-face-rational-time.md`.
+The canonical potential of a centered literal RNS pair has a negative angular
+face; the finite target-eigenvalue argument supplies a noncentral leading
+Hamiltonian orbit, a rational face time, and, for the forced negative face,
+an element of `C[x,y,1/h]`. The cyclic face-field reduction gives the exact
+scalar ODE and finite polynomial identity, including repeated roots,
+ordinary points, `T=0` and infinity. The opening contract was repaired to
+state the `rho!=0` condition needed for the pole-on-`h` localization. The
+exact decoder, nonresonant inconsistency and resonant controls pass in
+`B0/check_negative_face_rational_time.py`. Monomial/resonant faces and full
+higher-row continuation remain open; B0 and JC2 are not closed.
+
 ## E visible-transverse valuative rows (20 September 2026)
 
 `research/frontier-parallel-20260920/E-GENERIC/valuative-rows-and-first-transverse-exclusion.md`

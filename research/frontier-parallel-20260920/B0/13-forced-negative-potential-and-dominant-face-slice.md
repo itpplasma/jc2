@@ -7,7 +7,7 @@ Continuation source: actual main `ca84cd0aa0225c1e4ce393f0b46733ab253516e3`. The
 
 ## 0. Contract and source fidelity
 
-CLAIM: the canonical potential of every centered literal RNS Keller pair has a genuinely negative angular monomial. Moreover, every strictly dominant negative-weight Hamiltonian face of the potential has a rational Hamiltonian time whose poles lie on that face's zero fiber. A finite target-degree bound constructs the latter witness.
+CLAIM: the canonical potential of every centered literal RNS Keller pair has a genuinely negative angular monomial. Moreover, every strictly dominant negative-weight Hamiltonian face of the potential has a rational Hamiltonian time; when its weight `rho` is nonzero, the time's poles lie on that face's zero fiber. A finite target-degree bound constructs the latter witness.
 
 SOURCE: the original polynomial plane, not a toric completion. Let
 

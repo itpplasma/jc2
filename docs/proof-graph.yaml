@@ -7363,6 +7363,46 @@ nodes:
   - research/frontier-parallel-20260920/A0/21-branch-primitive-and-dual-jet-integration.md
   - research/frontier-parallel-20260920/A0/22-luna-review-mixed-dual-jet.md
   - research/frontier-parallel-20260920/A0/22-mixed-dual-jet-receipt.json
+- id: R30_B0_FORCED_NEGATIVE_FACE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/20-luna-review-negative-face-rational-time.md
+  lane: R30-B0
+  statement: >-
+    For a centered literal RNS Keller pair, the canonical Euler potential has
+    a negative angular face; every strictly dominant negative face has a
+    rational Hamiltonian time, and the forced face has one in `C[x,y,1/h]`.
+  result: >-
+    The one-sided angular escape formula, finite target-eigenvalue annihilator,
+    invariant-dimension bound and Euler denominator support argument pass
+    under the literal centered RNS hypotheses.
+  boundary: >-
+    This is a source-to-face result only. It does not exclude rational-time
+    compatible faces, prove finite X-orbit, or supply the upstream RNS
+    rectangle/corner adapter.
+  files:
+  - research/frontier-parallel-20260920/B0/13-forced-negative-potential-and-dominant-face-slice.md
+  - research/frontier-parallel-20260920/B0/20-luna-review-negative-face-rational-time.md
+
+- id: R30_B0_NEGATIVE_FACE_RESONANCE_TEST
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/20-luna-review-negative-face-rational-time.md
+  lane: R30-B0
+  depends_on: [R30_B0_FORCED_NEGATIVE_FACE]
+  statement: >-
+    A dominant face `h=x^a y^b f(x^p y^q)` has a rational Hamiltonian time
+    exactly when its scalar character ODE admits the finite polynomial
+    identity (10); the resonance budget and all pole strata are explicit.
+  result: >-
+    The cyclic face-field reduction, character decoder, finite pole audit,
+    nonresonant zero budget and resonant controls pass exactly.
+  boundary: >-
+    Monomial and resonant faces survive. The test does not constrain the full
+    higher-angular continuation of the original potential and does not close
+    B0 or JC2.
+  files:
+  - research/frontier-parallel-20260920/B0/14-negative-face-resonance-budget-and-exact-time-test.md
+  - research/frontier-parallel-20260920/B0/20-luna-review-negative-face-rational-time.md
+  - research/frontier-parallel-20260920/B0/check_negative_face_rational_time.py
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

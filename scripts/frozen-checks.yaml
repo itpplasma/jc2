@@ -3361,3 +3361,18 @@ R30_E_EXACT_CONTROLS:
   - --self-test
   cwd: .
   expect: AUTHOR_EXECUTED_EXACT_CONTROLS
+
+R30_B0_NEGATIVE_FACE_RESONANCE_TEST:
+  cap_seconds: 180
+  command:
+  - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/B0/check_negative_face_rational_time.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: independent B0 negative-face rational-time controls'
+  files:
+    research/frontier-parallel-20260920/B0/13-forced-negative-potential-and-dominant-face-slice.md: f25a05899e0746a5ebca1cba474d165de976d090e70e461d1cdc393e9d722e95
+    research/frontier-parallel-20260920/B0/14-negative-face-resonance-budget-and-exact-time-test.md: b71d72e5953e8269454326591bf3d816dfbd470da2497a836fd2bc2b55457bda
+    research/frontier-parallel-20260920/B0/20-luna-review-negative-face-rational-time.md: 615501a9f08268880b01660a39bdb74c8a6029d99f350559250827fd5e8c77e2
+    research/frontier-parallel-20260920/B0/check_negative_face_rational_time.py: a83e5a0e603f5f8ec6414c19b84be849a76caa0841bf33204c3a28c658dfb479
+  provenance: gate-run
+  result: PASS

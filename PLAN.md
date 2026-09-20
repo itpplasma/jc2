@@ -40,7 +40,7 @@ The transport/flat-core packets are AUTHOR-PROOF until reviewed. Their finite va
 
 ### B-F — Forced negative faces, then full native continuation
 
-**Read:** B0/07--12 for the reviewed inverse consumer; B0/13--14 for the negative-face/time packets; B0/15--16 for the reviewed special family; B0/17--18 now pass with scope for the invariant-line and one-ray consumer, but do not supply an arbitrary-RNS adapter.
+**Read:** B0/07--12 for the reviewed inverse consumer; B0/13--14 now have an independent `PASS-WITH-SCOPE / SCOPED REPAIR` review plus exact face controls; B0/15--16 for the reviewed special family; B0/17--18 now pass with scope for the invariant-line and one-ray consumer, but do not supply an arbitrary-RNS adapter.
 
 After the recorded centering, use the SAME source potential `S`, Euler lift `X`, `D=max(deg P,deg Q)` and `e=deg S`. The reviewed endpoint is
 
@@ -89,8 +89,8 @@ Astra may pursue a different universal theorem, use a new source invariant, conn
 
 Review only changed or newly load-bearing claims and their necessary ancestors. Reuse exact unchanged reviews; never certify a new application from a title or a leaf PASS.
 
-1. **E transport/control:** the new K_flat countercontrol; transport 01--02's full-space, projection and simultaneous-monodromy claims; source-surjectivity and bounded-pole adapters. Keep all three monodromies distinct.
-2. **Native B0:** 13--14 source-to-face and exact ODE; B0/17--19's invariant-line consumer and formal control when selected. The reviewed 15 special-family algebra needs no duplicate review, but every new RNS application does.
+1. **E transport/control:** the reviewed K_flat countercontrol is now frozen; transport 01--02's full-space, projection and simultaneous-monodromy claims; source-surjectivity and bounded-pole adapters remain to be reviewed. Keep all three monodromies distinct.
+2. **Native B0:** 13--14 source-to-face and exact ODE now pass with scope; B0/17--19's invariant-line consumer and formal control when selected. The reviewed 15 special-family algebra needs no duplicate review, but every new RNS application does.
 3. **Source modules:** E09--11's boundary-ring/normalization distinction and D0's new intermediate-field exclusions still need review before application. A0/13--22, B0/17--21 and E12--15 plus valuative rows are reviewed only at their recorded scopes. C0/05--07 now passes with scope for the filtered quotient and Bezout repair, but does not place the whole-plane Keller defect in the legal image. The A0 full-frame curvature/source-global contradiction remains open.
 4. **One bounded evidence-index repair:** inspected graph entries after `blocked_inferences` are not indexed by `proof_context.py`, which reads only `nodes` and silently skips unknown dependencies. Reconcile record placement, aliases and missing IDs without changing mathematical statuses; add deliberate unknown-ID/duplicate/scope regressions. Until verified, exact file pointers here supplement the helper. This is a finite integration task, not permission for another orchestration project.
 
