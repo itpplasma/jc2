@@ -4807,6 +4807,15 @@ all-`f_i=1` branch. No B0 or JC2 closure follows.
   finite contact budget after subtracting common infinity contact, with the
   all-`f_i=1` branch separate. The centered cusp origin is outside A_F, so
   the cusp cannot itself be an A_F component.
+- **B0 all-`f_i=1` unit lattice — PASS-WITH-SCOPE / REPAIRED.** Astra's note
+  `research/frontier-parallel-20260920/B0/31-astra-contact-budget.md` has an
+  independent Luna review in `.../32-luna-review-contact-budget.md`. In the
+  all-degree-one branch, the semigroup-gap moment lattice classifies units on
+  each normalized component. If `mu>1`, every maximal-total-degree factor has
+  a nonconstant cross-component unit and at least `min(r,s)` finite missing
+  parameters. This is a lower-bound restriction only: the localized
+  Jacobian-one control realizes the same pattern, and no `L_i=0` or upper
+  contact budget follows.
 - **B0/28 constant-content lemma — REVIEWED CONTROL.** The logarithmic
   splitting/control passes at scope. Its Rees determinant does not supply
   the separate unit-entry/nonnegative-lattice hypotheses and is not a

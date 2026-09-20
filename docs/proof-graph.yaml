@@ -9378,13 +9378,21 @@ nodes:
 
 - id: B0_20260920_CUSP_ALL_FI1_BRANCH
   status: OPEN
-  review: pending
+  review: research/frontier-parallel-20260920/B0/32-luna-review-contact-budget.md
   lane: B0
   depends_on: [B0_20260920_CUSP_NONPROPER_RAMIFICATION_AUTHOR]
-  statement: Exclude or classify the branch in which every special-cancellation component has residue degree f_i=1, so the residue-field component count is mu and each normalized z-map has degree one.
-  boundary: Packet 29 does not imply existence of any f_i>1 component. Use actual RNS support, component intersections and reviewed puncture/unit data only after their own applicability is checked.
+  statement: In the all-f_i=1 branch, classify the actual unit lattice on each
+    normalized cusp component and use it to exclude the branch or derive a
+    source-global contradiction. The reviewed Astra lemma gives a nonconstant
+    cross-component unit on every maximal-degree factor and at least
+    min(r,s) finite missing parameters.
+  boundary: The unit lattice lower bound does not force L_i=0 and does not give an
+    upper finite contact budget. The localized Jacobian-one control has the same
+    all-f_i=1 unit pattern. A universal RNS/Keller exclusion remains open.
   files:
   - research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md
+  - research/frontier-parallel-20260920/B0/31-astra-contact-budget.md
+  - research/frontier-parallel-20260920/B0/32-luna-review-contact-budget.md
 
 - id: B0_20260920_PERIOD_MULTIPLACE_CLASSIFICATION
   status: OPEN

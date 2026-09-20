@@ -59,7 +59,10 @@ desired estimate. If the target strict inequality fails, classify equality
 survivors exactly.
 
 Next obligation A3: treat the all-`f_i=1` branch separately. Do not infer an
-`f_i>1` component from `mu>1`.
+`f_i>1` component from `mu>1`. The reviewed unit-lattice lemma now gives a
+nonconstant cross-component unit on each maximal-degree factor and at least
+`min(r,s)` finite missing parameters, but does not force a contradiction; the
+remaining target is `L_i=0` for some factor or an upper contact bound.
 
 The reviewed suffix is:
 
