@@ -39,7 +39,7 @@ both the "R26 demotion" section and the 20 September coordinator triage in
 `proof-map/` is generated from `proof-graph.yaml` by
 `python3 docs/proof-map/build_proof_map.py --build`; never edit it by hand.
 `scripts/drift_check.py`, run by the gate, enforces that the four canonical
-files exist, that the dashboard has not turned into a log, that every graph
+files exist, that the dashboard carries one status line per lane, that every graph
 node points at files that exist, that every node above `OPEN` names an existing
 tracked `review:` record (or, for `AUTHOR-PROOF`, the literal `pending`), that
 at least one node carries a checker, and that every DOI cited in `docs/`
