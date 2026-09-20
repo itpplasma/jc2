@@ -1,320 +1,115 @@
 # JC2 live plan
 
-**Mission.** For every `P,Q in C[x,y]` with `J(P,Q) in C*`, prove polynomial
-invertibility with all four identities, or give an explicit characteristic-zero
-polynomial Keller nonautomorphism with a rigorous certificate. JC2 remains
-open; a conditional reduction or control is not completion.
+## Mission and decision rule
 
-`PLAN.md` is the live strategy queue. `docs/proof-graph.yaml` is the evidence
-graph; `docs/route-ledger.md` records controls and retired implications.
-Refresh `origin/main` before assignments and integration. Preserve concurrent
-work and never promote an author result without fresh Luna review.
+Prove unrestricted JC2 over C with all four polynomial inverse identities, or construct an exact characteristic-zero polynomial Keller nonautomorphism with a rigorous certificate. [The target](docs/target.md) is unchanged. **JC2 remains OPEN.**
 
-## Evidence already usable
+This is the sole live strategy and task queue. [AGENTS.md](AGENTS.md) governs roles; [the workflow](docs/agent/research-workflow.md) governs execution. The [proof graph](docs/proof-graph.yaml) records evidence, the [route ledger](docs/route-ledger.md) records controls, and the [strategy review](docs/strategy-review-20260920.md) explains this revision. None is permission to assume an unresolved source adapter.
 
-- **Source record.** Minimal-source reductions, finite normalization, open embedding `A^2 -> Y`,
-  retained/missing primes, endpoint coverage and trace/codifferent localization are independently reviewed.
-- **Trace dichotomy.** For `N>=2`, lower coordinate traces are regular at a target divisor iff no
-  normalization branch is missing (M1/review 153); this equivalence is not an independent proof.
-- **Differential-hull residue.** The A0-04 differential saturation
-  `H=D_A Cbar` has a reviewed local completion: a missing branch contributes
-  an ordinary `F/O` normal sector, and an M1 pole yields a nonzero residue
-  class after multiplying by the pole denominator. A0/05 now supplies the
-  reviewed open-immersion, local `T=S[1/a]`, codifferent and height-one
-  saturation adapter. The global annihilation step remains open; tangential
-  derivatives can annihilate the normal class in total de Rham cohomology.
-- **A0 missing-curve realization.** A0/07--08 independently pass with scope: missing
-  normalizations, socle degrees, normal connections and finite-pushforward
-  costalks give the `A^1` normalization/basis, conditional on A0-05; extension
-  across exceptional points and restricted-primitive vanishing remain open.
-- **A0 trace frame.** A0/09--10 independently pass with scope: the polynomial
-  trace-dual frame, ramification residue class, and discriminant pairing are
-  valid under the reviewed codifferent/saturation adapter. The restricted
-  primitive/annihilation bridge remains open; this is not trace regularity.
-- **A0 all-missing classes.** A0/10--12 independently pass with scope: signed
-  divisorial frames and the source-kernel matrix factorization give exact
-  logarithmic/branchwise classes and determinant transfer from the original
-  source. No polynomial-primitive/annihilation contradiction follows yet.
-- **Euler-potential consumer.** B0/07 is independently reviewed
-  `PASS-WITH-SCOPE`: membership of its exact Euler potential `S` in
-  `C[P,Q]` is equivalent to polynomial invertibility and gives all four
-  inverse identities. The positive-spectrum adapter turns a polynomial
-  annihilator into target membership under centering. Native support has not
-  supplied the required finite orbit.
-- **Euler primitive adapter.** B0/08 is independently reviewed
-  `PASS-WITH-SCOPE`: adjoining the canonical potential `S` recovers the full
-  source field, and `C[x,y] intersect C(P,Q)=C[P,Q]` follows from pullback
-  gcd preservation. This is a field adapter only; it does not put `S` in the
-  target field or lower the extension degree.
-- **Euler continuation.** B0/10--11 independently pass with scope: after
-  centering, the Euler derivation's finite spectral annihilator is equivalent
-  to target membership of the canonical potential, with a finite degree
-  cutoff and a valid source-field/right-inverse consumer. The proper-power
-  RNS residual has not been shown to force that annihilator.
-- **Angular-module classification.** B0/15--16 independently pass with scope: all finite
-  `X`-orbit cases for `S=-sxy+a(xy)N+Phi(N)` are classified, and an exact
-  infinite-orbit non-Keller control defeats support shortcuts. No adapter puts
-  an arbitrary coupled RNS potential in this restricted module.
-- **Native/RNS filters.** Mixed-sign pruning, recurrence/resonance,
-  approximate-root and deep-jet screens, the Hamiltonian image sieve and
-  saturated-seed Poisson-content lemma pass at their stated scopes. R17's
-  at-most-three-lower-term component exclusion now has an independent Luna
-  pass with 8961 exact replay assertions. Legal source descent from arbitrary
-  full rectangular support remains open.
-- **Global restrictions.** Retained-sheet coverage, finite-cycle/filling
-  inputs, discriminant bounds, source `H^2`, source-labelled monodromy,
-  Euler/missing-sheet budgets and SC-3 trace/residue data are reviewed at
-  their recorded hypotheses. R25's global branch-monodromy consumer is only a
-  repaired conditional interface: the complete same-map infinity/boundary
-  relation is still missing. None is a universal same-source contradiction.
-- **Endpoint machinery.** Kummer polynomialization, horizontal degree and
-  missing-sheet budgets, central-curve collision filters, and the
-  nonpositive-jet contraction pass conditionally. Positive essential jets
-  remain the endpoint survivor class.
-- **Path E scope.** The logarithmic-lift cokernel and exact controls have an
-  independent pass at their stated scope. Generic jet-class vanishing,
-  exceptional-value extension, and original-source provenance remain open
-  bridges; localized controls are not Keller examples.
-- **E finite-symmetry consumer.** E-SPECIAL/06 is independently reviewed
-  `PASS-WITH-SCOPE`: an actual finite-order automorphism of the complete
-  generic affine fibre descends through the finite normalization and forces a
-  polynomial inverse via a fixed affine line. Existence of such a symmetry is
-  not proved for the remaining E survivors.
-- **E trace lattice.** C0/E continuation 01--02 now has an independent
-  `PASS-WITH-SCOPE`: conditional on the unreviewed trace-image
-  identification `Tr(B)/R=L(D,Y)`, all-order target numerator ideals and
-  their `k^2` branch-intersection lengths are exact, with capacity and
-  unramified-slice consequences under the reviewed boundary package. The
-  trace-image adapter and the E pole-bounded lift remain open.
-- **C0 same-source records.** The universal trace-section module has an
-  independent pass at its stated conditional scope. The C27 Path-C/Path-E
-  calculation now has an independent `PASS-WITH-SCOPE` for its finite-
-  normalization/generic-fibre identities and exact replay. It repackages the
-  existing Picard, boundary-budget, and generic-fibre length identities rather
-  than supplying a new degree theorem; its source-uniform upper bound remains
-  open.
-- **E polarization consumer.** E-GENERIC/05--06 independently pass with
-  scope: on a geometrically integral genus-at-least-two generic fibre with
-  constant affine units and nowhere-zero `dq`, the pole-line-bundle class has
-  infinite order, while a regular horizontal lift with the stated polarized
-  behaviour would make it torsion. The source-global construction method for that lift
-  or vanishing condition is not proved; low-genus and non-Keller controls are
-  outside scope.
-- **E isotrivial control.** E-GENERIC/06--07 independently pass with scope:
-  the finite isotrivialization and polar-motion calculation are valid, while
-  the source-global regular lift/vanishing construction is absent. This is a
-  conditional consumer, not a Keller restriction.
-- **E projective branch motion.** E-GENERIC/07--08 independently pass with
-  scope: the three-branch interpolation, Wronski map and constant-projective
-  motion exclusion are valid under the reviewed source/flow inputs. The
-  nonconstant-cross-ratio high-genus sector remains open.
-- **E zero-weight rigidity.** E-GENERIC/08--09 independently pass with
-  scope: when one affine source direction is regular and the complementary
-  direction is polar, valuation faces force the regular direction into the
-  constant primitive sector, and the constant-Jacobian support argument
-  excludes the resulting nontrivial pair. The both-polar/no-common-direction
-  sector and the possible numerical-semigroup restriction algebra remain open.
-- **C0/E quartic tradeoff.** C0/E continuation 04--05 independently pass with
-  scope: the quartic normalization, trace pole bounds, and Laurent-cylinder
-  control are exact. The transfer to a whole polynomial Keller plane remains
-  open; the control is not a JC2 counterexample.
+Revision source: `583dad5e8fcb21267a2886e8d95ecd48eb44ea46`, with the arriving A0/14 statement checked at `5155446c36db146749d78f0799d5e78ea391e542`. Refresh main and compare the selected dependency slice before acting. File numbers below identify packets, not automatic review status.
 
-## Red parents
+**Optimize for a new source-forcing implication, a genuinely larger proved scope, a reusable falsifier of a live mechanism, or an exact candidate.** A new formulation of an equivalent target, another review of an unchanged proof, or another count of compatible jets is not automatically progress. Keep a serious construction lane and an unrestricted invention slot; the preferred mechanisms may be replaced.
 
-### A0 — Keller trace/valuation incompatibility
+## What we have, and what is still missing
 
-Prove that an actual polynomial Keller source cannot realize the M1 missing
-branch/trace pole. The reviewed A0-04 differential hull now converts a pole
-into a nonzero normal residue class, conditional on the source/completion
-adapter. The remaining red implication is a source-global annihilation (or
-incompatibility) theorem for that class. Do not reprove M1 or use local
-smooth-divisor exactness alone.
+| Route | Reusable mathematics at its recorded scope | Exact unresolved obligation |
+|---|---|---|
+| **A0** | M1 trace-pole dichotomy; actual open-source/codifferent adapters; differential residue sectors; reviewed divisorial frames and finite source-kernel classes | Independently force a primitive in the specified trace-regular subcomplex for an already nonzero source-derived class, or prove another incompatible source realization |
+| **B0** | Reviewed canonical-potential membership, primitive-field adapter and finite spectral inverse consumer; scoped RNS filters | Force the actual canonical potential's finite Euler orbit, or contradict the complete native eigenpair through its surviving faces/rows |
+| **C0** | Same-source retained/missing record; conditional trace-section module; reviewed C27 weighted identity and conditional trace lattices | A new source-uniform inequality, closed-lift theorem, multiplicative trace theorem, or actual source-labelled global relation—not a repetition of the identity |
+| **E** | Full logarithmic obstruction; reviewed generic-lift/monodromy, symmetry, polarization and projective-motion consumers; scoped integral-direction rigidity | Supply a sufficient lift/transport condition from the WHOLE polynomial source, or exclude the nonconstant-moduli/no-regular-direction survivors by a different argument |
+| **D0** | Exact decoder and independently reviewed two-layer, balanced three-layer, reflection-odd and monic-family exclusions | Construct a pair outside the applicable exclusions; new nonmonic/intermediate-field exclusions are used only at their own reviewed scope |
 
-### B0 — Native/RNS closure
+A scoped PASS certifies its theorem, not unresolved upstream applicability. A0/C0/E share dependencies; these rows are not independent success probabilities. Do not infer distance to proof from the number of green nodes, commits, failed ansatzes, or an uncalibrated percentage.
 
-For the reduced proper-power sector
+## Active research priorities
 
-\[
-H=x^u y^v,quad P=H^r+U,quad Q=\beta H^s+V,quad
-1-J(U,V)=H^{r-1}J(H,W),
-\]
+Use the existing owner/queue records. Continue a running investigation rather than duplicating it. The priorities below are mathematical opportunities, not a requirement to launch all of them or a claim that agents have been launched. Pair each selected invention with an independent, finite review obligation.
 
-derive a literal support contradiction or a legal polynomial degree descent.
-The image sieve and angular ideal are necessary filters only. The
-center-preserving Hamiltonian-flow/division route and the angular-critical
-ideal obstruction are refuted; generator-graph compression remains unresolved
-because accumulated cross-brackets are not controlled. The one-seed
-Poisson-content consumer is conditional on a missing source adapter. The
-reviewed Euler-potential consumer supplies a valid endpoint once finite
-`X`-orbit/membership is established, but does not provide that orbit.
-B0/08 adds a reviewed source-field adapter: the same potential is primitive
-for `C(x,y)/C(P,Q)`. Even so, field primitivity does not give polynomial
-membership or finite `X`-orbit.
+### E-T — Tangential transport of the actual pole-bounded source image
 
-### C0 — One-source global gluing
+**Read:** `research/frontier-parallel-20260920/C0/e-residue-transport-20260920/01-finite-order-transport-and-polynomialization.md` and `02-boundary-monodromy-and-complete-flat-core.md`; the full source/residue definitions in E-GENERIC/03; the quartic tradeoff and its C0/E-continuation/05 review.
 
-Using one actual normalization record, prove that retained/missing divisors,
-infinity relations, Hurwitz transport, trace/codifferent data and source
-polynomiality cannot coexist. Anonymous covers, target-only periods, and
-principality/graph-blowup claims without a source adapter are insufficient.
-The projective-extension/codifferent proposal was rejected at its first
-extension step; keep only the safe Zariski–Main/open-embedding facts.
+The transport/flat-core packets are AUTHOR-PROOF until reviewed. Their finite value algebra is `V=k[T]/Delta`, with `nabla=partial_t+c partial_T`, `c=-Delta_t/Delta_T mod Delta`. Keep this separate from the source field trace. The exact finite cutoff does not prove that a required bounded correction exists.
 
-### E — high-genus/infinity source bridges
+**Next theorem:** derive a constraint on the ACTUAL image `rho(Fcal)` under the bounded tangential correction, or on its nonflat quotient, from the original polynomial Keller equations. When separately justified source-surjectivity gives `rho(Fcal)=W`, forcing preservation of the whole balanced space `W` would give affine motion. One surviving flat vector is insufficient.
 
-Complete the generic jet-class vanishing and extension over every exceptional
-value on a proper model of the same source, or replace the route by a stronger
-source-global invariant. Do not infer compactified lifts from affine commuting
-flows or from vanishing cycles alone. The reviewed finite-symmetry consumer
-closes only the symmetry sector; producing a nonidentity finite generic-fibre
-symmetry remains open. The reviewed all-order trace lattice is a conditional
-section interface only: first establish its actual-source trace-image theorem,
-then connect its numerator factors to E's pole-bounded source space and the
-velocity functional. The reviewed polarization consumer adds another
-conditional obstruction for genus at least two, but does not produce the
-required regular lift or vanishing class from an arbitrary Keller source.
+**Immediate correction:** do not pursue `K_flat!=0 => constant cross-ratios` as a value-algebra theorem. [The new author control](docs/strategy-control-kflat-20260920.md) has a nonzero flat line and varying cross-ratios on an irreducible polynomially parametrized curve. Review it independently. It uses a special imprimitive projection and does NOT refute packet 02's proposed generic-projection classification. Review that classification's simultaneous monodromy and legal initial-direction hypotheses separately.
 
-## Frontier-idea triage — 20 September 2026
+**Useful output:** a source-controlled bounded step with its exact pole bounds; a complete obstruction surviving those bounds; or a corrected theorem for the actual nonflat source quotient. Do not substitute unrestricted trace membership, a normal residue, or ordinary two-form exactness for bounded tangential transport.
 
-A 40-item red-parent idea pool was checked against the current source objects,
-the uniformity filter and the retired-inference ledger. Promotion below means
-"worth a falsifiable frontier packet", not evidence promotion.
+### B-F — Forced negative faces, then full native continuation
 
-- **A0 primary experiments:** (A3) derive an exact codifferent/conductor bound
-  on the pole order of the M1 coordinate traces and test whether `J in C*`
-  forces a strict incompatibility; (A1) in parallel, formulate a genuine
-  Grothendieck-duality pairing of the M1 pole class with the source volume form
-  and replay it on the existing missing/retained controls. The proposed
-  source-unit multiplier argument is parked until its Brieskorn-module
-  multiplier theorem is stated and verified at the needed scope.
-- **B0 primary experiments:** (B18) build the missing one-seed adapter from the
-  actual finite-normalization/conductor record, not from a formal RNS chart;
-  (B19) search for a legal polynomial source/target operation that removes one
-  lower term while preserving the proper-power Keller class. A mixed-volume
-  or syzygy-regularity quantity (B10/B14) is admissible only if it is
-  coefficient-sensitive and is proved to decrease under that legal operation;
-  a support-only Newton invariant is rejected.
-- **C0 primary experiments:** (C27) put the Path-E Riemann--Roch jet sequence
-  and the Path-C retained/missing divisor on one proper source model and compute
-  the same Euler characteristic/degree defect two ways; (C21) use the reviewed
-  generic-fibre Picard/Mordell--Weil record to construct a degree-zero boundary
-  class and a canonical height/intersection pairing. Source coordinates are
-  rational functions, not automatically Mordell--Weil sections. Log-Chern
-  numbers (C22) are a secondary route only after the compactification and
-  boundary divisor are fixed source-faithfully.
-- **E experiments:** an Ext/log-cotangent realization of the distinguished jet
-  class (E28) is useful only if the Keller two-form supplies an actual map
-  killing that exact class. For E2 seek a canonical relative log/stable model
-  or extension theorem; do not assume uniqueness of a minimal pencil model.
-  Newton atypical-value lists may organize the finite special values but are
-  not a closer by themselves.
-- **External Source-to-SV candidates:** preserve the scoped whole-plane branch
-  in `research/frontier-parallel-20260920/external-candidates/01-source-to-sv-and-local-controls.md`.
-  Candidate lemma: if one affine-linear source form is regular on every missing
-  divisor, it lies in the finite normalization and is constant on each missing
-  line. Under that hypothesis, the primitive zero-weight residue `tau_0`
-  may be forced constant by `J=1`, but this is UNREVIEWED. Exact local formal
-  controls show that regular volume, one regular coordinate, and constant
-  `tau_0` still do not force SV without whole-plane polynomiality. The live
-  object is the full restriction algebra `R_E`, not a guessed one-generator
-  graded algebra. Normal M1 residue data must be coupled to the tangential
-  connection explicitly; do not infer boundary velocity from a normal residue.
-- **Counterexample/search:** retain the existing bounded `A_f` reconstruction
-  and F2 construction lanes. Link-at-infinity and escape-time calculations are
-  generators/diagnostics only. Do not use the proposed "JC3 is false"
-  restriction idea: complex JC3 is not known false, and no such final input
-  exists in this programme.
+**Read:** B0/07--12 for the reviewed inverse consumer; `B0/13-forced-negative-potential-and-dominant-face-slice.md`, `B0/14-negative-face-resonance-budget-and-exact-time-test.md`; `B0/15-astra-finite-angular-module-classification.md` with its **16** review; the arriving **17** invariant-line packet.
 
-Rejected as posed are the tame-symbol shortcut, AMS treatment of a missing
-normalization divisor as an embedded polynomial line, apolar/cluster/Ehrhart
-support-only closers, the unit-conductor claim `conductor=(J)`, the
-character-from-units shortcut, constancy of every algebraic period map,
-one-dimensionality of `H^0(A^2,Omega^2)`, and the derived/mirror/Hodge/tame
-reformulations without a new computed invariant. The prismatic idea is parked
-behind an explicit mixed-characteristic transfer theorem and a constructed
-lift of the actual dilation class.
+After the recorded centering, use the SAME source potential `S`, Euler lift `X`, `D=max(deg P,deg Q)` and `e=deg S`. The reviewed endpoint is
 
-## Priority queue
+    O = product_(j=0)^(max(r,s)*D*e) (X-j) S = 0
+        <=> S in C[P,Q] <=> polynomial invertibility.
 
-1. **C0 joint invariant:** execute C27 first on the same proper source used by
-   the retained/missing and Path-E records; in parallel construct the corrected
-   C21 degree-zero boundary class/height pairing. Promote only an exact
-   incompatible equality or inequality.
-2. **A0 pole incompatibility:** investigate A3 (codifferent/conductor pole-order
-   inequality) and A1 (duality/residue pairing) against the reviewed M1
-   controls. The target is a Keller-specific contradiction, not another trace
-   reformulation.
-3. **B0 legal source adapter/descent:** execute B18 and B19. Use B10/B14 only
-   after a legal operation is supplied and prove strict well-founded decrease;
-   keep all full-support, resonant, axis and cross-bracket strata.
-4. **E source bridges:** identify the distinguished jet class as an actual
-   source-global cohomology class and prove its Keller annihilation; separately
-   prove extension across every exceptional value on one canonical/source
-   model. Keep E1 and E2 independent.
-5. **Counterexample lane:** continue only exact polynomial reconstruction
-   lanes. Accept only explicit `P,Q in C[x,y]`, exact constant Jacobian and a
-   rigorous noninvertibility certificate.
+**Next theorem:** use the source-forced negative face and complete eigenpair equations to exclude a rational-time-compatible resonant continuation, or supply another mechanism forcing `O=0`. Packets 13--14 claim a source adapter plus a finite exact face ODE; first review those exact statements, then retain monomial faces, resonant poles, repeated roots, axes and every higher row.
 
-## Retired or insufficient routes
+B0/16 passes the special angular-family classification but rejects its arbitrary-RNS application. Do not assume the actual potential has that form. B0/17 offers a different AUTHOR-PROOF invariant-source-line consumer and stronger family exclusions; no theorem produces such a line for every source. An identity for `X+ad_S` is not an identity for `X`.
 
-Do not reopen unchanged: highest-layer/both-polar arguments; fixed-`(P,B)`
-repair; monic-key hypotheses inferred from normalization alone; beta/residue
-closure; finite-depth jet compatibility; independent branchwise budgets;
-anonymous monodromy; trace regularity presented as a new theorem; the
-center-flow/division descent; the angular-critical ideal as an obstruction;
-and projective graph/line-bundle principality without a Keller source adapter.
-Each may return only with a changed hypothesis, a new source adapter, or a
-named global consumer.
+The old B19 degree-descent assignment is not automatic: confront the exact B0/06 orbit-barrier statement and its evidence before proposing the same descent again. A different lawful operation or invariant is welcome; name it and prove strict decrease rather than assuming it.
 
-## Work protocol
+### AC-P — Force the right primitive or a genuinely new global incompatibility
 
-- Coordinator integrates on `main`; workers use isolated worktrees and return
-  evidence. Fetch before assignments, reviews, commits and pushes.
-- Every task states quantified hypotheses, exact conclusion, mandatory
-  controls, output artifact and first unsupported implication.
-- Astra invents/replans; it is never the referee. Every Astra result receives
-  fresh Luna review. Luna owns CAS, exact replay, gates and promotion.
-- Preserve full source coordinates, zeros/collisions/rank drops, all boundary
-  components and target-infinity strata. A finite computation is exploratory
-  unless an all-degree theorem or exact certificate is supplied.
-- Before substantive pushes run the relevant targeted checks and
-  `python3 scripts/gate.py`; report any unrelated gate limitation explicitly.
+**Read:** `A0/11-source-kernel-matrix-factorization-and-trace-transfer.md`, its **12** reviews, A0/10--11 divisorial-frame review, and C0/02 with its review. Read arriving A0/**13** algebraic trace-image and **14** multiplier/idealizer claims before attempting their mechanisms.
 
-## Model routing
+**Direction matters:** `[c_a]` is already proved nonzero in the stated `H^2_dR(Hsat_0)` under the packet's hypotheses. A polynomial `B`-valued primitive already exists. The missing contradiction would be an INDEPENDENT whole-plane theorem forcing an `Hsat_0`-valued primitive for this particular source-kernel class, or an incompatible realization theorem. Reproving absence of that restricted primitive merely repeats nonvanishing.
 
-Use `/usr/bin/opencode` v2 through the persistent
-`/home/ert/code/prompts/scripts/opencode-math-queue.sh` for heterogeneous
-discovery; use `opencode-math-fanout.sh` only for bounded smoke rounds.
-Non-OpenCode routes use the bare isolated envelope; hosted `opencode/*` routes
-use normal OpenCode context.
+A0/13 proposes an algebraic bypass of C0's analytic trace-image adapter; it does not automatically supply the intersection-complex interpretation or point multiplicities. A0/14 proposes exact stabilizer obstructions to radial/multiplier contractions; do not assume source multiplication or source derivatives preserve the hull. Both need their own review before use.
 
-Local/free/compact routes are low-trust breadth, primarily for falsifiers,
-stress-test inputs, explicit survivor families, new invariants and finite exact
-reductions. Do not use them as independent referees or let them certify their
-own proofs/scripts. Every raw packet is triaged by Luna; only
-`PROMISING`/`FRONTIER` survivors are developed by Astra or passed into the
-closure lane. A refuted proposal counts as useful only when it yields a
-reusable exact control, scope correction or dead-route certificate.
+C27 is now a reviewed consistency identity, not a new degree theorem. Use it only with a genuinely independent upper bound on the SAME weighted defect. Similarly, `r_a b_a=a^mu` does not force units and `[c_(a^n)]=n[c_a]` supplies no extra independent directions. Off-diagonal fiber-product cohomology is not source `H^2(A2)`.
 
-For deterministic claims, Luna owns the mathematical specification and
-certification: inspect or rewrite model-drafted scripts, check the
-specification-to-code map, run controls/mutations and exact replay, and use an
-independent second reference checker when practical. Machine 2 uses a fresh Luna to rebuild
-frozen candidates independently before promotion.
+### E-V — Complete or delimit the visible-transverse source branch
 
-Always-on local routes: host `llamacpp/qwen`, `faepmac1` GLM-5.3-Flash,
-`faepmac2` Qwen3.8 Flash Next, `shiro/qwen`, and `macbook/qwen`. The active
-cloud pool includes authenticated DeepSeek, Mistral, Groq, Gemini, OpenRouter,
-NVIDIA, Hugging Face, OpenCode and seven verified Cloudflare Workers AI routes,
-each in a separate provider bucket. SiliconFlow models are configured but
-inactive while the current account returns insufficient balance; activate only
-after a successful completion smoke test. Credentials stay in owner-only files
-and never enter Git.
+**Read:** the external-candidates/01 packet; E-GENERIC/**08** with **09-luna-review-integral-direction-zero-weight.md**; author **09** corrected transverse generator, **10** normalization-surjection, **11** gradient factorization and **12** conductor pullback.
 
-## Completion test
+The reviewed integral-direction result requires a regular affine source direction and a genuinely polar complementary coordinate. It forces constant primitive zero-weight residue; it does NOT establish SV or eliminate every such missing divisor. Subsequent restriction/coordinate/conductor claims remain author proofs unless their specific review arrives.
 
-The mission is complete only after a universally quantified proof reaches
-`N=1` and constructs the four polynomial inverse identities, or after an exact
-characteristic-zero polynomial Keller counterexample and noninvertibility
-certificate is independently verified. Otherwise record the strongest scoped
-lemma and its first open bridge.
+**Next theorem:** handle deeper constant-residue/key layers, derive a source-specific constraint on the actual restriction algebra and its tangential motion, or treat missing primes with NO regular affine direction. Componentwise regular directions do not imply one common direction across all components.
+
+**Applicability review first:** distinguish a boundary component from its normalization. `E^nu=A1` does not itself give `C[E]=C[w]` or a normalizer lift of `w`. Verify E10's stronger input or repair the normalized-curve statement and finite-point extension before propagating it into E11--12. Preserve the newly repaired target normalization factorization and all conductor/ramification indices.
+
+### D-C — Genuine exact construction, with early admissibility tests
+
+Retain one serious constructor outside the reviewed excluded families. Read current D0 integration records and **15-intermediate-branch-curves-and-curved-family-closure.md** before reopening the curved quartic or polynomial-curvature families. That all-parameter closure is AUTHOR-PROOF pending its own review; do not keep searching a family whose stated obstruction has not been addressed.
+
+Test a proposed intermediate field and its actual affine TARGET branch images early. A genus argument needs the genus of the image, not merely an auxiliary critical curve; prove the image map's degree. Rational repairs, finite jets and correct boundary Jacobians are not polynomial Keller candidates.
+
+The positive checkpoint is explicit `P,Q in C[x,y]`, exact constant nonzero Jacobian and a rigorous collision/degree certificate. An all-degree no-go on a NEW constructor is useful, but cannot substitute indefinitely for trying a materially different surviving construction. Failure of selected ansatzes is not evidence of universal coverage.
+
+### PIVOT — Protected unrestricted invention
+
+Astra may attack a different universal theorem, exploit a new source invariant, connect two lanes by a proved adapter, or invent an entirely different construction. No prior failed Luna execution is required for genuine invention. State the new implication and its discriminating control; do not constrain all discoveries to the present vocabulary. Preserve enough uninterrupted depth to develop a survivor after initial falsification.
+
+## Review and integration queue
+
+Review only changed or newly load-bearing claims and their necessary ancestors. Reuse exact unchanged reviews; never certify a new application from a title or a leaf PASS.
+
+1. **E transport/control:** the new K_flat countercontrol; transport 01--02's full-space, projection and simultaneous-monodromy claims; source-surjectivity and bounded-pole adapters. Keep all three monodromies distinct.
+2. **Native B0:** 13--14 source-to-face and exact ODE; 17's invariant-line consumer when selected. The reviewed 15 special-family algebra needs no duplicate review, but every new RNS application does.
+3. **Source modules:** A0/13--14 if used to replace a dependency or build a primitive; E09--12's boundary-ring/normalization distinction before descendant promotion; D0's new intermediate-field exclusions before applying them to a constructor.
+4. **One bounded evidence-index repair:** inspected graph entries after `blocked_inferences` are not indexed by `proof_context.py`, which reads only `nodes` and silently skips unknown dependencies. Reconcile record placement, aliases and missing IDs without changing mathematical statuses; add deliberate unknown-ID/duplicate/scope regressions. Until verified, exact file pointers here supplement the helper. This is a finite integration task, not permission for another orchestration project.
+
+The review queue does not halt conditional exploration or formalization. It does gate reliance on a claim as established. No new review/model execution is asserted by this plan.
+
+## Controls that remain binding
+
+Use the relevant smallest distinguishing controls, not an indiscriminate replay of the whole archive: identity/shear automorphisms; rational/localized exact-Jacobian pairs; same-source non-Keller polynomial controls; arbitrary-prefix and second-seed RNS controls; normal-versus-tangential residues; wrong-operator spectral controls; quartic pole-bound tradeoff; value-curve versus source-cover monodromy; singular boundary normalization; mixed-pole constructors; the new K_flat proper-subspace control.
+
+Do not reopen highest-layer/both-polar, root-extraction, conductor=(J), anonymous-monodromy, moment-only, raw-generator compression, principal-open, or local-to-global lift claims unchanged. A new hypothesis, a repaired source adapter or an independent stronger invariant can justify reopening. A local countercontrol refutes only claims whose actual hypotheses it satisfies.
+
+## Two-machine execution and measurable breadth
+
+**Machine 1:** owns current main integration, local services and the existing OpenCode queue; coordinates Astra depth, heterogeneous local/cloud proposals and Luna selection/reconstruction. **Machine 2:** independently rebuilds, strengthens and finalizes frozen candidates and their applications. Keep existing write scopes/owners; do not relaunch an active lane from an old chat.
+
+Retain the configured local/cloud pool, credentials and isolated envelopes through `/home/ert/code/prompts/scripts/opencode-math-queue.sh`; fanout is a bounded experiment, not a goal. Actual route health/cost comes from configuration and successful calls, not this dated plan. Local/free models may propose mechanisms, explicit objects, tests or draft code; they never certify their own output or referee frontier proofs.
+
+Admission is by a new mechanism/control and affordable verification cost. Deduplicate against the ledger, give Luna every raw packet a triage disposition, and send only promising survivors for deep development. If review arrivals exceed capacity, pause redundant generations or redirect them to already-specified tests. Do not require every endpoint to stay busy.
+
+Record originating route, developer, reviewer, source pin, changed implication, retained artifact and measured review/execution cost in the EXISTING queue. Compare finite searches with systematic/random baselines before scaling. Sonnet/systematic R29 results are not local-Qwen/GLM attribution. Refuted proposals count only when they add a reusable new control or resolve a real uncertainty.
+
+At substantive checkpoints, update this task queue by REPLACING stale assignments, not appending another results inventory. Commit meaningful packets, refresh main, preserve concurrent edits, verify remote content, and report actual tests and limitations. Completion still requires the unrestricted target and all four inverse identities or an independently verified exact polynomial counterexample.
