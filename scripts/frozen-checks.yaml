@@ -659,9 +659,24 @@ R24_RESONANCE_TOTAL_DEFECT_CORRECTION:
     research/r24-common-prefix/check_resonance_total_class.py: 8248cf33bfe61c063a534f0c649639e9c4cd230ae459763d9e9add00cede691d
     research/r24-common-prefix/review-20260919-sonnet-resonance-total-defect-correction.md: ded9c689a0920ba54c9765f5aa06ebe4a3f95116f8b9a9da2f74191912f58af5
     research/r24-common-prefix/review_20260919_sonnet_resonance-total-defect-correction.py: 970672bd60ae266d9a00baea96d02e5f2935a6e7a7ebf16e6138500e45fb781f
+    research/r24-common-prefix/review-20260920-luna-resonance-total-defect-correction.md: 2aafe179be10b32abefc14982ae699d4f60c4fcf882e14a3a2b99fd2cfdeec35
   provenance: gate-run
   result: PASS
   seconds: 0.35
+R24_RAMIFICATION_LEAKAGE_DICHOTOMY:
+  cap_seconds: 300
+  command:
+  - python3 research/r24-common-prefix/review_20260919_sonnet_ramification-leakage-dichotomy.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 10/10 PASS
+  files:
+    research/r24-common-prefix/02-terminal-transverse-dichotomy.md: e1dfdd31110482b21de01ae5b90ff6057dc5c2618ffe54e1dfd3a2c5f695dfa0
+    research/r24-common-prefix/review_20260919_sonnet_ramification-leakage-dichotomy.py: 85db74fb8c13b66fb54e96011d1e5ed00320e550fa2bbb7a7221f9f4deb0e8bb
+    research/r24-common-prefix/review-20260919-sonnet-ramification-leakage-dichotomy.md: c0b6ce39fb5f6a10af4bc8a91ed5f3c532f7e1b79ce1effac82d31a43978a6c4
+    research/r24-common-prefix/review-20260920-luna-ramification-leakage-dichotomy.md: b0f9ff6947342ba6e154a30068e23a43fbd4ba668be2ad5d964da681e893efa5
+  provenance: luna-independent-review
+  result: PASS
 R24_SIMPLE_LEAKAGE_COLLISION_RESONANCE:
   cap_seconds: 300
   command:

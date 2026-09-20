@@ -680,6 +680,15 @@ requires the squarefree and Wronskian-coprimality hypotheses. Odd-`Delta`
 endpoint resonance and native exclusion of degenerate-cusp residuals remain
 open.
 
+Packet 02’s 20 September Luna Max review independently passes the reduced
+coefficient recurrence consumer, the `C[W]` UFD factorization
+`(A_m,B_m)=h_m(a,b)`, the functional tangent-shift criterion `g|h_m`, and
+the endpoint degree argument. If all lower rows are removable, `g` is a unit
+and the constant Bezout relation follows. This is reduced terminal algebra
+only: native divisibility, original-plane exclusion of the ramification branch,
+and immersed nodal normalizations remain open. The related exact replay is
+`78/78`.
+
 ### Arbitrary-depth q=3 shadows kill bounded-depth closure
 
 Packet 09 constructs one fixed `q=3, ell=0` source with literal mates in

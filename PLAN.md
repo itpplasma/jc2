@@ -51,6 +51,10 @@ No intermediate milestone is the objective.
    independently reviewed after correcting Corollary D: strict pre-endpoint
    timing alone gives divisibility, while `g=1` still needs the squarefree and
    Wronskian-coprimality hypotheses.
+   Packet 02’s reduced recurrence and gcd/tangent-removability dichotomy is
+   also independently reviewed. It cleanly separates a non-removable
+   ramification branch from the immersed endpoint, but does not transfer that
+   algebra to native RNS support or exclude immersed nodes.
 
 4. **Proper-power/RNS structure.** M2, signed/coupled RNS and upper-face control
    are real inputs. Repair rigidity proves that fixed-`(P,B)` corrections merely

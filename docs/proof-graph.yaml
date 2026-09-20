@@ -1191,19 +1191,20 @@ nodes:
   - research/r24-common-prefix/review-20260919-sonnet-terminal-transverse-recurrence.md
 
 - id: R24_RAMIFICATION_LEAKAGE_DICHOTOMY
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   imported_from: docs/history/proof-graph-r24.yaml
-  review: pending
+  review: research/r24-common-prefix/review-20260920-luna-ramification-leakage-dichotomy.md
   cross_model_review: research/r24-common-prefix/review-20260919-sonnet-ramification-leakage-dichotomy.md
   depends_on:
   - R24_TERMINAL_TRANSVERSE_RECURRENCE
   statement: Let g=gcd(A',B'), A'=g a, B'=g b, gcd(a,b)=1. After lower rows are normalized, each vanishing transverse row has (A_m,B_m)=h_m(a,b). It is removable by a polynomial tangent reparametrization iff g divides h_m. Therefore either a first residual-bearing row g not dividing h_m occurs before the endpoint, or all lower rows are polynomially tangent.
-  result: If all lower rows are tangent, the endpoint forces g=1 and gives A_{delta-1}B'-B_{delta-1}A'=kappa/((delta-1)alpha).
-  boundary: The immersed endpoint still permits nodal/self-intersecting polynomial normalizations; the Bezout identity alone is not final.
+  result: Luna Max independently passes the UFD row factorization, the functional tangent-shift removability criterion g|h_m, and the endpoint degree argument. The related reduced Newton replay returns 78/78 exact checks. If every lower row is removable, the endpoint forces g to be a unit and gives A_{delta-1}B'-B_{delta-1}A'=kappa/((delta-1)alpha).
+  boundary: Reduced algebra only. It does not prove native RNS divisibility g|h_m, exclude an abstract residual-class branch using original-plane polynomiality, or eliminate immersed nodal/self-intersecting normalizations.
   files:
   - research/r24-common-prefix/02-terminal-transverse-dichotomy.md
   - research/r24-common-prefix/review_20260919_sonnet_ramification-leakage-dichotomy.py
   - research/r24-common-prefix/review-20260919-sonnet-ramification-leakage-dichotomy.md
+  - research/r24-common-prefix/review-20260920-luna-ramification-leakage-dichotomy.md
 
 - id: R24_TERMINAL_SELF_INTERACTION_RESONANCE
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -1332,20 +1333,21 @@ nodes:
   falsification_condition: An explicit arbitrarily extendable literal native leakage family surviving the full row hierarchy without producing the derivative/cokernel obstruction.
 
 - id: R24_RESONANCE_TOTAL_DEFECT_CORRECTION
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R27-A
   owner: master
-  review: pending
+  review: research/r24-common-prefix/review-20260920-luna-resonance-total-defect-correction.md
   cross_model_review: research/r24-common-prefix/review-20260919-sonnet-resonance-total-defect-correction.md
   depends_on: [R24_TERMINAL_SELF_INTERACTION_RESONANCE]
   statement: "Packet 05's one-step formula computes the CHANGE in the next reduced cokernel class. With E_j=D_j-D_j^(Keller), after a row-n repair of R=E_(n-1), the actual next obstruction at a simple leaking root is Theta_n(omega)=E_n(omega)+h(omega)*((R/g)'(omega))/n."
-  result: "The unconditional nonzero-increment trap is refuted by a literal native (2,3;2,5) control with old next residual -2 and forced change +2, so Theta_4=0. The packet-04 row-11 application survives because its old next residual is zero."
-  boundary: "This repairs the universal consumer only. It does not exclude a nonzero residual class, alter the independent fixed-rectangle row-11 theorem, or prove JC2."
+  result: "Luna Max independently passes the coefficient-support derivation and corrected total-class formula. In the literal native (2,3;2,5) control, E_3=8W^2, E_4=-2, g=W and h(0)=1 give increment +2 and Theta_4=0; the exact replay passes. Thus the nonzero-increment trap is correctly refuted, while the packet-04 row-11 application survives because its old next residual is zero."
+  boundary: "Simple-root correction only. It repairs the universal consumer but does not exclude a nonzero total residual, treat higher g-adic multiplicity, alter the independent fixed-rectangle row-11 theorem, or prove JC2."
   files:
   - research/r24-common-prefix/06-resonance-total-class-correction.md
   - research/r24-common-prefix/check_resonance_total_class.py
   - research/r24-common-prefix/review_20260919_sonnet_resonance-total-defect-correction.py
   - research/r24-common-prefix/review-20260919-sonnet-resonance-total-defect-correction.md
+  - research/r24-common-prefix/review-20260920-luna-resonance-total-defect-correction.md
 
 - id: R24_NATIVE_ARBITRARY_DEPTH_SATURATION
   status: AUTHOR-PROOF
