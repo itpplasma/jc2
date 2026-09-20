@@ -50,7 +50,6 @@ Astra result back through fresh Luna Max review. Astra should not be used as an
 "independent audit" of its own results. If escalation is unavailable, record
 the packet and continue useful independent tasks; do not claim a consultation
 occurred.
-
 ## OpenCode model routes
 The canonical local launcher is `/usr/bin/opencode` v2, through
 `/home/ert/code/prompts/scripts/opencode-run.sh` or its math fan-out. The four

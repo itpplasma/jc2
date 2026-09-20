@@ -1,6 +1,5 @@
 # JC2 live plan
-
-Updated 20 September 2026 at `main@756903dd`. **Unrestricted JC2 is OPEN.**
+Updated 20 September 2026 at `main@b3bd5468`. **Unrestricted JC2 is OPEN.**
 This is the sole live strategy/task dashboard. `docs/proof-graph.yaml` records
 evidence and dependencies; `docs/route-ledger.md` records dead ends, controls
 and route history; `AGENTS.md` governs model routing. Fetch current `main` before acting. A newer mathematical discovery overrides this plan only after its scope and first unsupported implication are recorded.
@@ -27,12 +26,10 @@ independent rederivation, and a candidate-original statement may still be open.
    finite normalizer/source record, retained and missing divisors, and an actual
    missing endpoint over a finite target value. Every final argument must attach
    to one literal polynomial source.
-
 2. **GREEN — M1 trace dichotomy.** For `N>=2`, a missing branch forces a pole in
    a lower coordinate power trace; conversely, regular lower traces mean no
    missing height-one branch. Do not reprove existence of a trace pole. The live
    problem is the Keller-specific incompatibility of that pole with `J=1`.
-
 3. **GREEN — native mixed-sign pruning.** Reviewed TR-Keller packets exclude
    nonresonant support minima, nonconstant residues, contracted
    constant-residue lines, and the `W>=0` slice with nonzero weighted initial
@@ -40,7 +37,6 @@ independent rederivation, and a candidate-original statement may still be open.
    `W<0` cancellation, positive-degree constant residue, and genuinely
    both-polar valuations. Highest weighted forms alone do **not** exclude the
    both-polar class; an exact control refutes that shortcut.
-
 4. **GREEN — R24 final-stage machinery at scoped hypotheses.** The transverse
    recurrence, ramification/residual-class dichotomy, simple-root resonance,
    one-step resonance increment, multiple-root filters and deep-jet exclusion
@@ -52,7 +48,6 @@ independent rederivation, and a candidate-original statement may still be open.
    support contradiction or a legal descent. The all-face saturation control
    now has an independent pass as an explicit non-Keller family with a finite
    critical algebra; it does not transfer to arbitrary RNS sources.
-
 5. **GREEN — substantial global source restrictions.** Retained-sheet coverage,
    class/norm identities, Euler budgets, source-labelled local monodromy,
    retained ideals, trace/codifferent modules and boundary profiles are real
@@ -87,9 +82,7 @@ independent rederivation, and a candidate-original statement may still be open.
 **Red parent A0:** prove that an actual Keller source cannot support the M1
 lower-trace pole, equivalently exclude every surviving missing valuation by a
 Keller-specific global argument.
-
 Live subroutes:
-
 - **A1 native valuation closure:** consume the full Keller identity through the
   common-power/resonant cancellation chain, `W<0`, and both-polar classes.
   Do not use a highest-layer-only argument. The resonant compiler control now
@@ -107,15 +100,12 @@ Live subroutes:
   finite-DVR codifferent identities survive, but the proposed source-to-normalization contraction fails: Keller derivations preserve `B`, not the
   finite normalization automatically. Do not reopen that inference without
   a genuine source adapter and an infinity balance. The fixed-source native mate-pencil/cutoff interface and time-degree/missing-sheet budget now have independent scoped passes, but their source-uniform target nonvanishing bridge remains open.
-
 A universal theorem ruling out all missing valuations is much more valuable
 than further casework.
 ### B. Proper-power / RNS endgame — YELLOW, red parent B0
 **Red parent B0:** turn the reviewed final-stage/RNS structure into either a
 literal native support contradiction or a legal polynomial descent.
-
 Three viable mechanisms are currently distinct:
-
 - **B1 native residual-class/Hermite chain.** Close surviving `q=3`, `ell=0,1`
   passports, then `q=5` as needed. Degree-dependent last-row/Hermite is
   allowed; fixed-depth is insufficient because arbitrary-depth shadows survive.
@@ -136,7 +126,6 @@ Three viable mechanisms are currently distinct:
   critical-free sources should be consumed by the R28 rational-time,
   Newton-edge and vertical-polar/de-Rham obstructions. The source-to-normalized
   packet bridge must remain explicit.
-
 The reviewed fixed-`(P,B)` correction only recovers the original mate up to
 target shear and is **not** a descent.
 ### C. One-source global gluing / monodromy endgame — YELLOW, red parent C0
