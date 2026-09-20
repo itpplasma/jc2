@@ -7148,6 +7148,18 @@ blocked_inferences:
   files:
   - research/r30-general-polar-rules/frontier-rns-angular-period-20260920/01-angular-projection-boundary-reviewed.md
 
+- id: R30_RNS_ANGULAR_CRITICAL_IDEAL_NO_GO
+  status: REFUTED
+  review: research/r30-general-polar-rules/frontier-rns-angular-critical-20260920/02-angular-critical-ideal-luna-review.md
+  lane: R30-B0
+  depends_on: [RNS_HAMILTONIAN_IMAGE_SIEVE]
+  statement: "The proposed angular-critical ideal obstruction for the RNS proper-power sector is not independent: under J(P,Q)=1, (LU,LV)=(LU,LW)=(x,y) follows tautologically from the invertible source coframe and the coupled definition of W."
+  result: "Fresh Luna review passes the exact ideal certificates and the survivor/control replay, but rejects the proposed implication that the full recurrence forces a non-origin zero or a rank-decreasing legal generator transition."
+  boundary: "The angular ideal is conserved and supplies no RNS residual closure, proper-power descent, source adapter, or JC2 conclusion. Future progress must use a distinct recurrence invariant or source-global mechanism."
+  files:
+  - research/r30-general-polar-rules/frontier-rns-angular-critical-20260920/01-angular-critical-ideal-no-go.md
+  - research/r30-general-polar-rules/frontier-rns-angular-critical-20260920/02-angular-critical-ideal-luna-review.md
+
 - id: R30_ENDPOINT_COLLISION_FILTER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: fresh Luna review, 20 September 2026

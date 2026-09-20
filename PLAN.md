@@ -1,180 +1,141 @@
 # JC2 live plan
 
-Updated 20 September 2026; synchronized with fetched `main@a36bd4c5` before
-this checkpoint. **Unrestricted JC2 is OPEN.** This is the sole live strategy
-and task dashboard.
-`docs/proof-graph.yaml` records evidence/dependencies,
-`docs/route-ledger.md` records route history and controls, and `AGENTS.md`
-governs routing. Fetch `main` before writing; a new discovery overrides this
-plan only after its scope and first unsupported bridge are recorded.
+**Mission.** For every `P,Q in C[x,y]` with `J(P,Q) in C*`, prove polynomial
+invertibility with all four identities, or give an explicit characteristic-zero
+polynomial Keller nonautomorphism with a rigorous certificate. JC2 remains
+open; a conditional reduction or control is not completion.
 
-## Full-scope objective
+`PLAN.md` is the live strategy queue. `docs/proof-graph.yaml` is the evidence
+graph; `docs/route-ledger.md` records controls and retired implications.
+Refresh `origin/main` before assignments and integration. Preserve concurrent
+work and never promote an author result without fresh Luna review.
 
-Prove that every `P,Q in C[x,y]` with `J(P,Q) in C*` is a polynomial
-automorphism, including the inverse identities in `docs/target.md`, or exhibit
-an explicit characteristic-zero polynomial Keller nonautomorphism with a
-rigorous noninvertibility certificate.
+## Evidence already usable
 
-## Coordinator verdict
+- **Source record.** Minimal-source reductions, finite normalization, the open
+  embedding `A^2 -> Y`, retained/missing primes, actual endpoint coverage and
+  trace/codifferent localization are independently reviewed.
+- **Trace dichotomy.** For `N>=2`, lower coordinate traces are regular at a
+  target height-one divisor iff no normalization branch is missing there
+  (M1/review 153). This is an equivalence, not an independent proof of JC2.
+- **Native/RNS filters.** Mixed-sign pruning, recurrence/resonance,
+  approximate-root and deep-jet screens, the Hamiltonian image sieve and
+  saturated-seed Poisson-content lemma pass at their stated scopes. Legal
+  source descent and full rectangular closure remain open.
+- **Global restrictions.** Retained-sheet coverage, finite-cycle/filling
+  inputs, discriminant bounds, source `H^2`, source-labelled monodromy,
+  Euler/missing-sheet budgets and SC-3 trace/residue data are reviewed at
+  their recorded hypotheses. None is a universal same-source contradiction.
+- **Endpoint machinery.** Kummer polynomialization, horizontal degree and
+  missing-sheet budgets, central-curve collision filters, and the
+  nonpositive-jet contraction pass conditionally. Positive essential jets
+  remain the endpoint survivor class.
+- **Path E scope.** The logarithmic-lift cokernel and exact controls have an
+  independent pass at their stated scope. Generic jet-class vanishing,
+  exceptional-value extension, and original-source provenance remain open
+  bridges; localized controls are not Keller examples.
 
-The active architectures are native/trace, proper-power/RNS, one-source global
-gluing, path E (high-genus/infinity), and path D (explicit counterexample construction). None is complete. **GREEN** means independently reviewed and usable at
-stated scope; **YELLOW** means viable but missing a source-uniform/legal bridge;
-**RED** is the first universal theorem still required. Current programme-level
-estimate: **about 25%** (rough range **15--35%**), planning metadata only.
+## Red parents
 
-## Secure foundations
+### A0 — Keller trace/valuation incompatibility
 
-1. **GREEN — nonproper source setup.** Reviewed reductions supply a finite
-   normalizer/source record, retained and missing divisors, and an actual missing
-   endpoint over a finite target value. Every final argument must use one literal
-   polynomial source.
-2. **GREEN — M1 trace dichotomy.** For `N>=2`, a missing branch is equivalent to
-   a pole in a lower coordinate-power trace. Do not reprove the trace pole; the
-   live issue is its Keller-specific incompatibility.
-3. **GREEN — native mixed-sign pruning.** Reviewed TR-Keller packets remove
-   nonresonant minima, nonconstant residues, contracted constant-residue lines,
-   and the `W>=0` slice with nonzero weighted initial Jacobian. Surviving classes
-   are common-power/resonant cancellation, `W<0`, positive-degree constant
-   residue, and both-polar valuations; highest forms alone do not close the last.
-4. **GREEN — R24/RNS scoped machinery.** Transverse recurrence, residual-class
-   dichotomy, simple/multiple-root filters, deep-jet exclusion, `ell>=2`, and
-   the primitive `(1,2)` squarefree approximate-root assembly have independent
-   passes. Source-uniform support contradiction and legal descent remain open.
-   All-face saturation and Hamiltonian image-sieve controls are explicit scoped
-   non-Keller families; center-preserving Hamiltonian flow/descent is refuted.
-5. **GREEN — global scoped restrictions.** Retained-sheet coverage, class/norm
-   identities, Euler/Hurwitz budgets, source-labelled local monodromy, retained
-   ideals, trace/codifferent modules, boundary profiles, the R28 polar-torsion
-   decomposition, supplied-time annihilator criterion, generic-time dichotomy,
-   face-root residue filter, and all-order variational gauge pass at stated
-   hypotheses. Abelian monodromy is excluded; nilpotent/subnormal stabilizers
-   force degree one. These are not source-uniform infinity or de-Rham closures;
-   Kaliman/Friedland and Chau prior-art boundaries remain tracked.
-6. **GREEN — negative controls.** Finite-depth Keller jets, source-faithful
-   non-Keller normalizers, anonymous covers, local power-sum cancellation, and
-   fixed-`(P,B)` repair can imitate the desired structure without proving JC2.
+Prove that an actual polynomial Keller source cannot realize the M1 missing
+branch/trace pole. The reviewed dilation construction gives an intrinsic
+relative-de-Rham torsion tower, but boundedness and source-global annihilation
+are unproved. Do not reprove M1 or use local smooth-divisor exactness alone.
 
-## Viable proof tracks
+### B0 — Native/RNS closure
 
-### A. Native Keller / trace endgame — YELLOW, red parent A0
+For the reduced proper-power sector
 
-**A0:** prove an actual Keller source cannot support the M1 lower-trace pole,
-equivalently exclude every surviving missing valuation by a Keller-specific
-global argument.
+\[
+H=x^u y^v,quad P=H^r+U,quad Q=\beta H^s+V,quad
+1-J(U,V)=H^{r-1}J(H,W),
+\]
 
-- **A1:** consume the full Keller identity through common-power/resonant,
-  `W<0`, and both-polar classes. The resonant compiler has a scoped pass, but
-  its canonical-source/no-pole adapter is not uniform.
-- **A2:** the all-tail Kummer/monic-key theorem excludes coprime low-index
-  positive-pole cases; constructing its hypotheses from a source is open.
-- **A3:** combine source multiplication, trace/codifferent data, retained ideals,
-  compactification, and the native mate-pencil/time-degree interface. The
-  filtered-codifferent contraction failed without a source adapter/infinity
-  balance; do not reopen it unchanged. The reviewed A0 dilation-torsion tower
-  is an unclosed candidate (`frontier-a0-dilation-torsion-20260920/`).
+derive a literal support contradiction or a legal polynomial degree descent.
+The image sieve and angular ideal are necessary filters only. The
+center-preserving Hamiltonian-flow/division route and the angular-critical
+ideal obstruction are refuted; generator-graph compression remains unresolved
+because accumulated cross-brackets are not controlled. The one-seed
+Poisson-content consumer is conditional on a missing source adapter.
 
-### B. Proper-power / RNS endgame — YELLOW, red parent B0
+### C0 — One-source global gluing
 
-**B0:** obtain a literal native support contradiction or a legal polynomial
-descent.
+Using one actual normalization record, prove that retained/missing divisors,
+infinity relations, Hurwitz transport, trace/codifferent data and source
+polynomiality cannot coexist. Anonymous covers, target-only periods, and
+principality/graph-blowup claims without a source adapter are insufficient.
+The projective-extension/codifferent proposal was rejected at its first
+extension step; keep only the safe Zariski–Main/open-embedding facts.
 
-- **B1:** close surviving `q=3`, `ell=0,1` and then `q=5` passports with
-  degree-dependent Hermite/contact data; native support and infinity adapters
-  remain open.
-- **B2:** prove the reviewed polynomial approximate root `H_+` lies in
-  `C[P,Q]`, or find another Keller-preserving first-generator change.
-- **B2a:** the reviewed Poisson-content lemma needs a legal one-seed adapter;
-  the two-seed control shows later tied rows can add generators. The Hamiltonian
-  image sieve gives `1-J(U,V) in J(H,B)` and exact annihilators, but no legal
-  peel (`frontier-rns-e-cokernel-sieve-20260920/`).
-- **B3:** use the complete smallest `q=3` polar/time restrictions with the R28
-  rational-time, Newton-edge, and vertical-polar/de-Rham obstructions; keep the
-  source-to-normalized-cell bridge explicit.
+### E — high-genus/infinity source bridges
 
-### C. One-source global gluing / monodromy — YELLOW, red parent C0
+Complete the generic jet-class vanishing and extension over every exceptional
+value on a proper model of the same source, or replace the route by a stronger
+source-global invariant. Do not infer compactified lifts from affine commuting
+flows or from vanishing cycles alone.
 
-**C0:** show that all locally legal retained/missing records cannot coexist on
-one polynomial source `A^2` with `J=1`.
+## Priority queue
 
-- C1: global retained-ideal selector/transition obstruction.
-- C2: source-labelled nonabelian monodromy/filling using transported words and
-  infinity relations; anonymous cover data are invalid.
-- C3: complete the narrow affine characteristic-two boundary profiles,
-  including rank-zero, `e>=3`, and infinity strata.
-- C4: compare one retained ideal, trace, discriminant, period, norm, or filling
-  class from source polynomiality and boundary transport.
+1. **B0:** couple the exact `E`-cokernel recurrence to literal rectangles;
+   seek a well-founded generator/valuation invariant or a verified final
+   row. Keep all angularly aperiodic/resonant and axis strata.
+2. **C0:** finish the single source-faithful Y1--Y7 record and analyze a
+   source-labelled filling/section transition on that same object.
+3. **A0:** seek a Keller-specific annihilator for the dilation torsion or a
+   new global trace/codifferent balance; controls may guide but cannot close.
+4. **E:** track exact bases, denominators, exceptional values and source
+   provenance; keep generic and special-value bridges separate.
+5. **Counterexample lane:** only accept explicit `P,Q in C[x,y]`, exact
+   constant Jacobian and a rigorous noninvertibility certificate.
 
-### E. High-genus / infinity experiment — YELLOW, red source bridges
+## Retired or insufficient routes
 
-Package: `research/r30-general-polar-rules/path-e-high-genus-20260920/`;
-executable `e_exact.py`. Luna review 04 is
-**INDEPENDENT-PASS-WITH-SCOPE**; controls are
-**EXACT-COMPUTATION-SCOPED**. The theorem is not a JC2 closure.
+Do not reopen unchanged: highest-layer/both-polar arguments; fixed-`(P,B)`
+repair; monic-key hypotheses inferred from normalization alone; beta/residue
+closure; finite-depth jet compatibility; independent branchwise budgets;
+anonymous monodromy; trace regularity presented as a new theorem; the
+center-flow/division descent; the angular-critical ideal as an obstruction;
+and projective graph/line-bundle principality without a Keller source adapter.
+Each may return only with a changed hypothesis, a new source adapter, or a
+named global consumer.
 
-The exact object is `o_log=[j]` in the cokernel of the complete evaluation map
-`L(E) -> direct_sum O_b/(z_b^e_b)`, where `E` is the actual pole divisor of
-Q and `j=(d alpha_b/dr)` at every finite omitted point. The reviewed
-conditional equivalence is with a boundary-preserving generic horizontal lift;
-in genus `>=2` it is unique if it exists. Basis completeness and
-original-source provenance are separate geometric hypotheses.
+## Work protocol
 
-Sufficient chain and first unsupported arrows:
-
-    actual reduced Keller plane
-      -> RED E-GENERIC: distinguished full jet class vanishes
-      -> REVIEWED E1: unique generic logarithmic lift
-      -> RED E-SPECIAL: extension over every finite exceptional value
-           on a proper model of the same source
-      -> conditional local-flow consumer: constant genus
-      -> classical Chau: coordinate P -> polynomial inverse.
-
-The controls `y^2=q^n+q+r` (nonzero full obstruction) and
-`y^2=q^n+r` (generic lift but unavoidable `1/r` pole) are localized etale
-sources, not polynomial Keller examples. Polynomial-in-Q interpolation is only
-a subtest unless `L(E)=span{1,Q}` is proved; transvections refute the bare
-invariant-cycle shortcut. Keep E-GENERIC and E-SPECIAL separate.
-
-### D. Explicit counterexample lane — RED (historical label retained)
-
-A candidate must be polynomial in the original ring, satisfy `J in C*` globally,
-and carry a rigorous noninvertibility certificate. Localized/formal systems,
-finite jets, row survivors, and nonconstant-J maps are controls only.
-
-## Priority and execution
-
-For frontier invention: **A0**, **B0**, **C0**, then **E** source bridges, then path **D** counterexample construction. For yellow execution: literal `q=3/q=5` Hermite closure;
-`H_+` membership/descent; source-to-cell adapters; retained-ideal transitions;
-source-labelled nonabelian filling/transport; characteristic-two profiles; and
-E independent source-to-jet records with tracked denominators.
-
-Dead routes: highest-form-only both-polar exclusion; fixed-`(P,B)` descent;
-monic-key hypotheses without Keller input; beta/residue-only closure; finite-depth
-global arguments; independent branchwise budgets; anonymous covers; row survivors
-as counterexamples; reproving M1; commuting affine lifts as compactified lifts;
-generic logarithmic lifting as all-value regularity; and transvections as a common
-invariant. A retired route needs a changed hypothesis, source adapter, or new
-global consumer.
+- Coordinator integrates on `main`; workers use isolated worktrees and return
+  evidence. Fetch before assignments, reviews, commits and pushes.
+- Every task states quantified hypotheses, exact conclusion, mandatory
+  controls, output artifact and first unsupported implication.
+- Astra invents/replans; it is never the referee. Every Astra result receives
+  fresh Luna review. Luna owns CAS, exact replay, gates and promotion.
+- Preserve full source coordinates, zeros/collisions/rank drops, all boundary
+  components and target-infinity strata. A finite computation is exploratory
+  unless an all-degree theorem or exact certificate is supplied.
+- Before substantive pushes run the relevant targeted checks and
+  `python3 scripts/gate.py`; report any unrelated gate limitation explicitly.
 
 ## Model routing
 
-1. **Astra frontier machine:** invent on A0/B0/C0/E or replace architecture;
-   never serve as its own reviewer.
-2. **Frontier Luna:** build exact context, run CAS, implement frontier ideas, and
-   freeze candidates.
-3. **Pure Luna:** independently review every load-bearing candidate, make scoped
-   repairs, and execute yellow tasks. The coordinator validates and promotes.
-4. **Local clean-room models:** bounded heterogeneous ideas/literature leads;
-   Luna reviews all outputs before repository promotion.
+Use `/usr/bin/opencode` v2 through
+`/home/ert/code/prompts/scripts/opencode-math-fanout.sh` for heterogeneous
+discovery. Non-OpenCode routes use the bare isolated envelope; hosted
+`opencode/*` routes use normal OpenCode context. Default bare final output is
+4096 tokens; prompts should request compact proof packets.
 
-Escalate execution only after repeated Luna failure; new architecture is Astra's
-normal role. Keep publication cross-model policy separate from discovery.
+Always-on local routes: host `llamacpp/qwen`, `faepmac1` GLM-5.3-Flash,
+`faepmac2` Qwen3.8 Flash Next, `shiro/qwen`, and `macbook/qwen`. The active
+cloud pool includes authenticated DeepSeek, Mistral, Groq, Gemini, OpenRouter,
+NVIDIA, Hugging Face, OpenCode and seven verified Cloudflare Workers AI routes,
+each in a separate provider bucket. SiliconFlow models are configured but
+inactive while the current account returns insufficient balance; activate only
+after a successful completion smoke test. Credentials stay in owner-only files
+and never enter Git.
 
-## Cycle success
+## Completion test
 
-Prefer: (1) full proof or explicit Keller counterexample; (2) a universal theorem
-removing A0/B0/C0 or completing E; (3) a decisive mechanism with a finite
-verification path; (4) a precise failure criterion that retires a major route;
-(5) rigorous review/implementation making an existing yellow candidate usable.
-More notes, degree searches, bounded eliminations, or compatible identities count
-only when they change the final frontier.
+The mission is complete only after a universally quantified proof reaches
+`N=1` and constructs the four polynomial inverse identities, or after an exact
+characteristic-zero polynomial Keller counterexample and noninvertibility
+certificate is independently verified. Otherwise record the strongest scoped
+lemma and its first open bridge.

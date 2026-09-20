@@ -52,15 +52,25 @@ the packet and continue useful independent tasks; do not claim a consultation
 occurred.
 ## OpenCode model routes
 The canonical local launcher is `/usr/bin/opencode` v2, through
-`/home/ert/code/prompts/scripts/opencode-run.sh` or its math fan-out. The four
+`/home/ert/code/prompts/scripts/opencode-run.sh` or its math fan-out. The five
 online local routes are `llamacpp/qwen` (host-local Qwen),
 `faepmac1-glm/glm-5.3-flash`, `faepmac2-qwen/qwen3.8-flash-next:125b-mlx`,
-and `shiro/qwen` (Qwen 27B at `http://shiro:8080/v1`); its owner-only key is
-`~/.config/shiro/api.key` and credentials never enter Git. For `opencode/*`
+`shiro/qwen` (Qwen 27B at `http://shiro:8080/v1`), and `macbook/qwen` (the
+LAN MacBook Qwen endpoint). Shiro and MacBook credentials are owner-only and
+never enter Git. The active online cloud pool includes seven verified
+Cloudflare Workers AI free-plan routes. SiliconFlow models are configured but
+inactive until its account balance permits a real completion smoke test. For
+`opencode/*`
 and `opencode-go/*` hosted models use normal context and built-in `plan`; all
 other endpoints use wrapper `--bare`, so project instructions, MCP, skills and
 tools do not leak into clean-room prompts. Fan-out is not reviewed mathematics:
 Astra invents, fresh Luna reviews, and the coordinator integrates.
+Use fan-out across **all configured routes** for breadth, not replication: assign
+A0/B0/C0/E mechanism slots and
+falsifier slots, request compact packets (new object, derivation, controls,
+first gap, one decisive test), triage locally, then send only top survivors to
+Astra. Re-run independent blind controls after Astra; Luna owns CAS, triage and
+review. Keep bare output bounded and never promote raw fan-out volume.
 ## Mathematical discipline
 Keep evidence classes and unresolved dependencies explicit; unreviewed results
 guide conditional exploration, never certified closure. Prioritize high-
@@ -102,9 +112,7 @@ CAS checks identities but does not establish an unproved geometric bridge.
 Coordinator integrates on main; parallel agents use isolated worktrees/branches.
 Fetch before assignments/integration, preserve dirty/concurrent work, never
 reset or force-push, and use fast-forward/reconciled integration. Before pushes
-run `python3 scripts/gate.py` and targeted checks; record actual results and
-limitations and freeze only replayed evidence. Update PLAN/graph/ledgers at
-mathematical checkpoints, keep general-theorem work alongside audits, and
-repair/reassign/escalate failed lanes. Report theorem/control progress, review,
-verification, commit and first open implication; leave an exact handoff at any
-execution limit, with no background-work promises.
+run `python3 scripts/gate.py` and targeted checks; record results/limitations
+and freeze only replayed evidence. Update PLAN/graph at checkpoints, keep
+general-theorem work alongside audits, repair/reassign/escalate failed lanes,
+and leave an exact handoff at execution limits.
