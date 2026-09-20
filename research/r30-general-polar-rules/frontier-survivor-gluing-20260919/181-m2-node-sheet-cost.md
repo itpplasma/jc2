@@ -113,7 +113,9 @@ The M2 same-branch theorem from note 180 excludes any retained divisor
 through \(q\) mapping to the branch \(u=0\). The retained-sheet inclusion
 therefore supplies a retained divisor mapping to the other branch \(v=0\).
 
-No second missing component passes through \(q\). Hence the divisor of
+By the disjoint-boundary theorem (Theorem 3(a) of
+frontier-essential-jets-20260920/02-polynomialization-kummer-and-boundary-points.md),
+no second missing component passes through \(q\). Hence the divisor of
 \(u\circ\pi\) near \(q\) is exactly \(eE\). Thus
 \[
 u\circ\pi=s^e A(s,t)

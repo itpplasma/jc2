@@ -1673,6 +1673,46 @@ source-faithful theorem identifying the actual reduced scale and northeast
 corner. No [6]/[4,2] exclusion, source bridge, uniform primary order, or JC2
 conclusion follows.
 
+## Hyperbolic weight packets (20 September 2026)
+
+The mixed-sign homogeneous mate theorem is now independently reviewed:
+nonconstant homogeneous \(F\) with a polynomial constant-Jacobian mate is a
+coordinate up to scalar, and a genuine multi-term hyperbolic edge has no
+polynomial mate. The filtered maximal-positive descent is also
+**PASS WITH SCOPE** after the explicit exchange-of-entries wording repair:
+constant leading components are removed by target translation, non-power
+initials descend by finitely many legal target shears, and arbitrary
+divisorial derivative bounds carry the discrepancy term. The coprime
+proper-power sector and actual missing-end valuation adapter remain open.
+
+The companion shortcut audit is **PASS WITH SCOPE** and rejects the proposed
+coordinate-to-missing-divisor implication: a missing valuation need not be
+hyperbolic, a weighted initial need not be valuation-initial, and monomial
+comparison can fail. Its conditional common-root salvage now states \(r\ge1\).
+No source-uniform or JC2 conclusion follows.
+
+## M2 cross-branch section algebra (20 September 2026)
+
+The reviewed smooth endpoint theorem excludes same-analytic-branch
+retained/missing incidence when the finite normalization has one missing
+component through a smooth point; the surviving endpoint is cross-branch.
+The exact local control, symbolic localization
+\((J_k)_q=(c^k)\), normality identity
+\(B=\bigcup_{k\ge0}d^{-k}J_k\), two-section generation, and logarithmic
+two-form identity pass independent Luna review. The first unsupported bridge is
+the global two-section/branch-selector implication that would rule out the
+missing boundary. Cross-branch, cusp, multiple-boundary, and source-coverage
+cases remain open.
+
+## Lowest hyperbolic layers (20 September 2026)
+
+After target translation, correction of the untied post-leading layer, and an
+explicit Gauss monomial valuation definition, the lowest-layer dichotomy and
+finite negative-chain frontier are **PASS WITH SCOPE**. A multi-term primitive
+common root cannot jump directly to a weight-zero post-leading layer in the
+literal grading. The Poisson-generation conclusion for the finite negative
+chain and the actual missing-divisor valuation adapter remain open.
+
 ## R30 q=3 source-face applicability audit — 19 September 2026
 
 Notes 96 and 97 independently separate an actual-scale consequence from the
@@ -2900,3 +2940,59 @@ This is a local exact adapter only. The first unsupported bridge remains the
 complete actual-source branch adapter, including vertical, nonreduced,
 infinite and missing-boundary strata. No global polar-capacity or JC2
 conclusion follows.
+
+## Y2 M2 node sheet cost (20 September 2026)
+
+The ordinary-node packet now has an independent Luna Max pass with scope.
+Across the two fibres of the missing component over the two normalization
+points of a node, the polynomial ramification count forces at least two
+unramified points. After the reviewed disjoint-boundary dependency is made
+explicit, one smooth endpoint has local form u=s^e, v=t; the retained
+cross-branch sheet has residue degree at least e, giving N >= e(f+1).
+The first unsupported bridge is global node-cycle aggregation without
+double-counting a retained component, together with coverage of cycles having
+no ordinary node.
+
+## Y2 branch-separated symbolic containment (20 September 2026)
+
+The branch-separated divisorial containment is automatic when the selected
+target branch group carries no missing height-one prime through the source
+point: I_n(FG)=G^n I_n(F) and hence containment in (F^n,G^n). Luna Max
+passes the valuation and branch-kernel argument. This remains a local
+route limitation; a global section/transition obstruction still requires
+the single-missing-germ and normal/reflexive base-change adapters.
+
+## Y2 finite nodal nonmonic source family (20 September 2026)
+
+The explicit rank-six/full-normalizer construction supplies a genuine
+characteristic-zero non-Keller calibration with a nodal boundary value and
+transverse index four. Luna independently replays the norm/valuation
+finiteness, Smith-normal-form degree, nodal parametrization, and boundary
+value. It is not a Keller contradiction or a universal source theorem.
+
+## Y2 proper-power residual audit (20 September 2026)
+
+The proper-power audit retains the exact residual identity, the positive
+weight primitive J(U,V)=1 branch, and finite centralizer-peeling bounds.
+Luna confirms that the proposed Case-B closure is invalid: a zero Jacobian
+does not force both entries into C[A], and U_0+A^r is not homogeneous.
+The missing legal descent when a new centralizer generator appears remains
+the proper-power obstruction.
+
+## Y2 one-boundary immersive exclusion (20 September 2026)
+
+For a complete one-boundary same-source normalization with immersive
+boundary, local fibre length, finite-flat counting, and Euler integration
+give N=e+1; two boundary points over one finite value are impossible.
+Luna passes the argument. Extra missing components and boundary critical
+points are not covered, so reaching this sector for every Keller source is
+still open.
+
+## Y2 southwest-corner negative control (20 September 2026)
+
+The encoding-repaired southwest audit is independently passed as a negative
+control. The explicit H=x y^2, U=x, V=y+x^2 y^4 example satisfies the
+uncoupled quotient/image equation while its predicted southwest coefficient
+vanishes. The reducible primitive A=y(1+xy) also refutes blanket
+polynomial monomialization. The coupled Hamiltonian relation and the
+native-to-original support/conductor bridge remain open.

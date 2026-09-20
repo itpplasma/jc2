@@ -21,7 +21,7 @@ The first result supplies a legitimate finite target-shear consumer of the homog
 
 Fix coprime positive integers a,b, put wt(x)=-a, wt(y)=b, sigma=b-a, and T=x^b y^a. If a homogeneous H has a polynomial mate R with J(H,R)=kappa nonzero, taking the weight-zero Jacobian component supplies a homogeneous mate of weight sigma-wt(H).
 
-The invertible Jacobian at the origin forces independent nonzero linear parts. Since x and y have different weights, after exchanging coordinates H=x f(T) and the relevant mate is y g(T). Direct differentiation gives
+The invertible Jacobian at the origin forces independent nonzero linear parts. Since x and y have different weights, after exchanging the two polynomial entries if necessary, H=x f(T) and the relevant mate is y g(T) (with the y-like case giving the final conclusion H~y). Direct differentiation gives
 
     J(x f(T),y g(T)) = f g + b T f' g + a T f g'.
 

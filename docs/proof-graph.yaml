@@ -5915,6 +5915,135 @@ nodes:
   - research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/179-u1-relative-polar-delta-luna-review.md
   checker: research/r30-general-polar-rules/179-u1-relative-polar-delta-replay/check_u1_relative_polar_delta.py
 
+- id: R30_Y2_HYPERBOLIC_WEIGHT_MATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/179-hyperbolic-weight-jacobian-mate-luna-review.md
+  lane: R30-Y2
+  statement: "For coprime positive mixed-sign weights, a nonconstant homogeneous polynomial with a polynomial constant-Jacobian mate is a coordinate up to scalar; a genuine multi-term hyperbolic edge has no polynomial mate."
+  result: "The weighted normal form, mixed-sign monomial argument, a=b=1 edge exclusion, and weight-component extraction of a mate all pass independent review."
+  boundary: "The complete first Jacobian layer may contain several cross terms; reducing an actual missing-end expansion to one homogeneous mate remains OPEN. Proper-power and source/valuation adapters are not covered."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/179-hyperbolic-weight-jacobian-mate.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/179-hyperbolic-weight-jacobian-mate-luna-review.md
+
+- id: R30_Y2_FILTERED_HYPERBOLIC_DESCENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/01-filtered-hyperbolic-descent-and-differential-bound-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_HYPERBOLIC_WEIGHT_MATE]
+  statement: "For a polynomial Keller pair, a positive maximal mixed-sign initial form that is not a proper power admits a finite legal target-shear descent to a constant-Jacobian homogeneous mate; the arbitrary divisorial derivative estimate carries the discrepancy correction."
+  result: "Independent review passes the non-power descent, constant-leading subtraction, finite integer termination, corrected valuation inequalities, fixed e=4 replay, and polynomial multi-pair cancellation control."
+  boundary: "The coprime proper-power maximal-initial sector and the actual missing-end valuation/source adapter remain OPEN; no unrestricted JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/01-filtered-hyperbolic-descent-and-differential-bound.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/01-filtered-hyperbolic-descent-and-differential-bound-luna-review.md
+
+- id: R30_Y2_COORDINATE_MISSING_SHORTCUT_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/02-coordinate-missing-shortcut-audit-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_FILTERED_HYPERBOLIC_DESCENT]
+  statement: "Audit the proposed implication from a coordinate hyperbolic common root to exclusion of a missing divisor."
+  result: "Independent review confirms the valuation/weight proportionality, weighted-initial/valuation-initial, and monomial-comparison shortcuts fail; the conditional common-root salvage is valid only with r>=1."
+  boundary: "Negative shortcut audit. A missing-divisor-to-hyperbolic-valuation adapter and valuation-leading-term equality remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/02-coordinate-missing-shortcut-audit.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/02-coordinate-missing-shortcut-audit-luna-review.md
+
+- id: R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/180-m2-ufd-cross-branch-section-algebra-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_RETAINED_MISSING_ENDPOINT_PREMISE, R30_Y2_RETAINED_IDEAL_PULLBACK_CONTROL]
+  statement: "At a smooth retained/missing endpoint with one missing boundary component, exclude same-analytic-branch incidence and recover the polynomial source from the retained symbolic filtration."
+  result: "Independent review passes the ramification-factor argument, cross-branch local control, symbolic localization, B=union d^-k J_k, two-section generation, and logarithmic two-form identity."
+  boundary: "The first unsupported bridge is the global two-section/branch-selector implication that rules out the missing boundary. Cross-branch endpoints, cusps, multiple missing components, and universal source coverage remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/180-m2-ufd-cross-branch-section-algebra.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/180-m2-ufd-cross-branch-section-algebra-luna-review.md
+
+- id: R30_Y2_LOWEST_HYPERBOLIC_LAYERS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/03-lowest-layers-and-finite-negative-chain-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_HYPERBOLIC_WEIGHT_MATE]
+  statement: "For a literal mixed-sign Gauss grading, classify the lowest Jacobian layer and show that a multi-term primitive common root cannot jump directly to a weight-zero post-leading layer."
+  result: "After target-translation, untied-layer correction, and explicit Gauss-valuation definition, independent review passes the homogeneous dependence lemma, lowest-layer dichotomy, weight-zero analysis, and finite negative-chain scope."
+  boundary: "The Poisson-generation conclusion for the finite negative chain and the actual missing-divisor-to-hyperbolic-valuation adapter remain OPEN; proper-power and JC2 claims are not promoted."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/03-lowest-layers-and-finite-negative-chain.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/03-lowest-layers-and-finite-negative-chain-luna-review.md
+
+- id: R30_Y2_M2_NODE_SHEET_COST
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/181-m2-node-sheet-cost-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA]
+  statement: "At an ordinary node of an irreducible nonproper component, a smooth unramified point on a missing component forces a retained degree-e sheet over the same target component and hence N >= e(f+1)."
+  result: "The two-fibre ramification count, local u=s^e,v=t form, retained cross-branch sheet, and generic degree inequality pass after an explicit disjoint-boundary dependency repair."
+  boundary: "Global node-cycle aggregation without double-counting retained components remains OPEN; the note does not show that every finite cycle contains an ordinary node or that all source strata satisfy its hypotheses."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/181-m2-node-sheet-cost.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/181-m2-node-sheet-cost-luna-review.md
+
+- id: R30_Y2_BRANCH_SEPARATED_CONTAINMENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/02-branch-separated-symbolic-containment-is-automatic-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA]
+  statement: "When a target branch group carries no missing prime through a source point, the branch-separated retained symbolic containment follows automatically from height-one valuation theory."
+  result: "The divisorial-ideal equality I_n(FG)=G^n I_n(F), branch-kernel argument, and normal/reflexive base-change caveat pass independent review."
+  boundary: "A global section/transition obstruction and the JC2 conclusion remain OPEN; application is conditional on the single-missing-germ theorem and analytic base-change identification."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/02-branch-separated-symbolic-containment-is-automatic.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/02-branch-separated-symbolic-containment-is-automatic-luna-review.md
+
+- id: R30_Y2_FINITE_NODAL_NONMONIC_SOURCE_FAMILY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/03-finite-nodal-nonmonic-source-family-luna-review.md
+  lane: R30-Y2
+  statement: "Construct an explicit characteristic-zero finite-normalizer nonmonic source family with a nodal boundary value and transverse index four as a non-Keller calibration."
+  result: "The norm/valuation finiteness argument, degree 6M computation, nodal parametrization, index-four boundary calculation, and independent boundary-value replay pass."
+  boundary: "This family is explicitly non-Keller and conditional on the reviewed rank-six/full-normalizer surface input; it supplies no universal Keller contradiction or all-source classification."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/03-finite-nodal-nonmonic-source-family.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/03-finite-nodal-nonmonic-source-family-luna-review.md
+
+- id: R30_Y2_PROPER_POWER_RESIDUAL_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/04-proper-power-residual-audit-and-peeling-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_FILTERED_HYPERBOLIC_DESCENT]
+  statement: "Audit the proper-power residual sector and retain the valid positive-weight J(U,V)=1 branch and finite centralizer-peeling bounds."
+  result: "The residual identity, primitive positive-weight branch, and terminal-weight bounds pass; the proposed Case-B closure is correctly rejected."
+  boundary: "No proper-power exclusion is proved. The first missing step is a legal target-shear, Euclidean, or approximate-root descent when centralizer peeling produces a new generator."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/04-proper-power-residual-audit-and-peeling.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/04-proper-power-residual-audit-and-peeling-luna-review.md
+
+- id: R30_Y2_ONE_BOUNDARY_IMMERSIVE_GLOBAL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/05-one-boundary-immersive-global-exclusion-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA]
+  statement: "Exclude a finite one-boundary immersive sector by combining local fibre length, finite-flat counting, and compactly supported Euler integration."
+  result: "Under the complete same-source hypotheses, N=e+1 and at most one boundary point lies over each finite target value; a multibranch image is impossible."
+  boundary: "It does not exclude extra missing components or boundary critical points. Reaching this complete sector, or ruling out both alternatives, for every Keller source remains OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/05-one-boundary-immersive-global-exclusion.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/05-one-boundary-immersive-global-exclusion-luna-review.md
+
+- id: R30_Y2_RNS_SOUTHWEST_CORNER_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/05-rns-southwest-corner-audit-luna-review.md
+  lane: R30-Y2
+  statement: "Audit the southwest-corner and primitive-to-monomial arguments for the rectangular RNS residual equation."
+  result: "An explicit polynomial quotient/image control falsifies the uncoupled corner-forcing step, and a reducible positive-weight primitive falsifies blanket polynomial monomialization."
+  boundary: "This is a negative control, not an RNS exclusion. The coupled Hamiltonian relation and the native-to-original support/conductor bridge remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/05-rns-southwest-corner-audit.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/05-rns-southwest-corner-audit-luna-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

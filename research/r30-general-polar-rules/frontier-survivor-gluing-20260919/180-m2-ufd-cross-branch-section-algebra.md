@@ -84,7 +84,9 @@ target branch with local equation \(u=0\). Suppose
 2. \(E\) lies in the pullback of \(D^\mathrm{an}\) with multiplicity \(e\ge1\);
 3. a distinct retained divisor \(C\) through \(q\) also maps to
    \(D^\mathrm{an}\);
-4. \(\pi\) is étale on \(X\).
+4. \(\pi\) is finite and generically separable, so \(E\to D^\mathrm{an}\)
+   is generically nonconstant; and
+5. \(\pi\) is étale on \(X\).
 
 Then these assumptions are incompatible.
 
@@ -180,7 +182,8 @@ the two branches \(uv=0\). Then, up to units,
 \[
 d\circ\pi=s^e c,                                        \tag{6.1}
 \]
-where \(c=0\) is the product of the retained branch germs through \(q\).
+where \(c=0\) is the product of all non-\(E\) retained branch germs through
+\(q\).
 The reviewed symbolic/localization theorem gives
 \[
 (J_k)_q=(c^k).                                           \tag{6.2}
@@ -258,8 +261,9 @@ d\,da\wedge db-kb\,da\wedge dd+ka\,db\wedge dd
 }                                                           \tag{8.1}
 \]
 
-All entries on the left belong to the finite normalizer \(S\); the right side
-has its exact boundary order fixed by the finite map.
+The identity is an equality in \(\Omega_B^2\); its left-hand 2-form is
+regular over the finite normalizer because \(a,b,d\in S\), while the right
+side has its exact boundary order fixed by the finite map.
 
 Equation (8.1), together with (6.2)--(7.2), is a concrete source-global
 replacement for the earlier request for an unspecified "section-algebra

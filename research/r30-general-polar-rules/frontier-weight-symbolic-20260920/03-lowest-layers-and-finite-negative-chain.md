@@ -91,7 +91,9 @@ Let
 P=P_0+P_1+cdots,qquad
 Q=Q_0+Q_1+cdots
 ]
-be decomposed by strictly increasing (w)-weight, and write
+be decomposed by strictly increasing (w)-weight. First replace P and Q by
+P-P(0) and Q-Q(0), respectively; this target translation preserves the
+Jacobian and makes P_0 and Q_0 nonconstant. Write
 [
 p_0=w(P_0),qquad q_0=w(Q_0),qquad
 lambda=p_0+q_0+a-b.
@@ -171,8 +173,9 @@ H,,
 alpha Q_1-eta sH^{s-1}P_1
 ight),
 ]
-and in the untied case it is simply (J(H,alpha Q_1)).
-The case (s=1) is symmetric. Hence a weight-zero constant layer produces a
+and in the untied case with (mu_1<mu_2) it is simply (J(H,alpha Q_1));
+with (mu_2<mu_1) it is (-beta sH^{s-1}J(H,P_1)). The case (s=1) is
+symmetric. Hence a weight-zero constant layer produces a
 polynomial Jacobian mate of (H), and the homogeneous no-mate theorem forces
 (H) to be a scalar coordinate.
 
@@ -226,26 +229,13 @@ This Poisson-generation implication is OPEN.
 
 ## 6. Scoped monomial-valuation statement
 
-Let (
-u) be the monomial valuation
+Let (nu) be the literal Gauss monomial valuation
 [
-
-u(x)=-a,qquad 
-u(y)=b.
+nu(sum c_ij x^i y^j)=min_{c_ij!=0}(-ai+bj),
+nu(x)=-a,qquad nu(y)=b.
 ]
-For this literal monomial valuation,
-[
-
-u(x^iy^j)=w(x^iy^j).
-]
-
-If (P,Q) are regular for (
-u),
-[
-
-u(P),
-u(Q)ge0,
-]
+For this literal monomial valuation, nu(x^i y^j)=w(x^i y^j) on every
+monomial. If P and Q are regular for nu, then nu(P),nu(Q)>=0.
 then the case (lambda=0) of Section 3 is impossible. Indeed the homogeneous
 classification would give one of (P_0,Q_0) equal to a nonzero scalar
 multiple of (x), hence the corresponding polynomial would have value
@@ -257,9 +247,8 @@ lambda<0
 ]
 for this literal monomial valuation.
 
-The sign in the proposed draft was misstated: (
-u) equals the displayed
-weight on monomials; it is not its negative.
+The sign in the proposed draft was misstated: nu equals the displayed weight
+on monomials; it is not its negative.
 
 ## 7. Missing-divisor adapter remains open
 

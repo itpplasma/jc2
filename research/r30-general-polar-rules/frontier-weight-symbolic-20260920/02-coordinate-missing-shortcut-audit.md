@@ -144,7 +144,7 @@ A genuinely valid conditional statement is much narrower.
 
 If, for one actual missing divisor (E),
 
-1. (G=x) and (P) has a common-root leading term (alpha x^r);
+1. (G=x) and (P) has a common-root leading term (alpha x^r) with r>=1;
 2. that term is also the unique lowest (
 u_E)-piece of (P); and
 3. (
