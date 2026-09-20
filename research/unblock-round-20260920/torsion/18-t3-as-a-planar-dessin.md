@@ -1,0 +1,25 @@
+# T3 as a planar dessin: the combinatorial form of the end condition, and what it does and does not force
+
+Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR derivation; not Luna-reviewed. Consumer: note 17, Astra's finite-image programme, PLAN lane C.
+
+## 1. Reformulation
+
+Let h be an irreducible m' = 1 nonproper set of type (r, s), K = T(r, s) its link at infinity, pi = < x, y | x^r = y^s > the knot group, h_K = x^r the fibre, mu_K = y^-1 x the meridian in the discriminant-slice normalization (note 17 section 1; for other (r, s) the meridian is the corresponding word). A transitive rho of degree mu with N = order of rho(h_K) induces a transitive action of pi / < h_K > = Z/r * Z/s on the D = mu/N base sheets. Define the bipartite map (dessin) M(rho): black vertices the < xbar >-orbits, white vertices the < ybar^-1 >-orbits, edges the base sheets, faces the cycles of sigmabar = ybar^-1 xbar (faces of a dessin for the pair (xbar, ybar^-1) are the cycles of the inverse product, conjugate to sigmabar). Euler's formula for the map, V - E + F = 2 - 2g, is exactly note 17's genus formula n_r + n_s - D + tbar = 2 - 2g. Hence:
+
+Theorem 1.1. T3 (with one-place missing components) holds only if M(rho) is planar, every black vertex has degree r except at most two (an exceptional fibre each), every white vertex degree s except at most two, every face has degree 2 (a fixed sheet of sigmabar: a digon, i.e. a pair of parallel edges) or degree 2 rs c for some c >= 1 (a missing cycle of length rs c), except at most two faces, with at most two exceptions in all and, if two, coprime orders.
+
+## 2. Counting consequences
+
+With D edges, D/r + D/s vertices (up to the exceptions) and F = 2 + D(1 - 1/r - 1/s) faces, the face-degree sum 2D = 2 fbar + sum over long faces (>= 2rs each) gives
+
+    fbar >= D (rs - r - s - 1)/(rs - 1) - 2rs/(rs - 1),
+
+for (3,4): fbar >= 4D/11 - 24/11. So more than a third of the base sheets are digon faces (fixed by sigmabar) and every other face is very long. This is the precise content of "T3 forces many fixed sheets".
+
+## 3. What is not forced
+
+Planar bipartite maps with vertex degrees (r, s), a fraction 4/11 of digon faces and long faces otherwise exist combinatorially (a digon is a pair of parallel edges between a black and a white vertex; a trivalent black vertex can carry up to three digons, so the corner count permits fbar up to D). So T3 alone does not exclude mu > 1 at the level of Z/r * Z/s-actions; the further constraints are (i) the action must factor through pi_1(A^2 minus h) (for the dual-of-graph curve, through B_k / < Delta^2 >, a proper quotient of Z/r * Z/s), (ii) the retained sheets in Omega (not only base sheets) must satisfy T2, and (iii) T1. Both T2 and T3 push toward many fixed sheets; T1 has only been observed with few (Burau). The universal theorem is therefore "T1 together with the fixed-sheet abundance forced by T2 or T3 is impossible", and note 17's cycle-length condition (all missing cycles of length a multiple of rs) is the sharpest input from T3 to that statement: a half-twist whose permutation has a third fixed points and otherwise only cycles of length >= rs (with two exceptions) must not generate, with its conjugates inside the stabilizer, the whole stabilizer.
+
+## 4. Evidence
+
+`t3_lowindex_10.log`: none of the 28 covers of B_4 to index 10 with a fixed sheet is S^3-compatible; the run to index 13 is `t3_lowindex_13.log`. The two Burau covers of degree 342 fail by genus 8, by 17 exceptional missing fillings, and by a missing component with 16 places at infinity.
