@@ -8698,6 +8698,28 @@ blocked_inferences:
   - research/frontier-parallel-20260920/D0/24-multiple-fibre-retained-companion.md
   - research/frontier-parallel-20260920/D0/24-multiple-fibre-retained-companion-luna-review.md
 
+- id: R30_D0_CUBIC_BRANCH_PATTERN
+  status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
+  review: research/frontier-parallel-20260920/D0/23-cubic-retained-missing-simple-branch-pattern-luna-review.md
+  lane: D0
+  depends_on: [X2_SURFACE_DECODER]
+  statement: >-
+    Under the D0 pseudo-plane and degree-three separable hypotheses, every
+    divisorial branch component has one retained birational prime with e=f=1
+    and one missing birational prime with e=2,f=1; the tame different exponent
+    is one and the generic field discriminant is reduced.
+  result: >-
+    The degree-three fundamental equality, purity, normal-closure transposition
+    inertia and same-map divisor relation pass after deriving the residue
+    degrees by positivity.
+  boundary: >-
+    D0/21--22 and the imported A1/one-place nonproper-curve restrictions remain
+    conditional. Singular/intersection points and the final D0 contradiction
+    are not covered.
+  files:
+  - research/frontier-parallel-20260920/D0/23-cubic-retained-missing-simple-branch-pattern.md
+  - research/frontier-parallel-20260920/D0/23-cubic-retained-missing-simple-branch-pattern-luna-review.md
+
 - id: R30_E_STABLE_FINITE_POLE_LATTICE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/E-GENERIC/16-luna-review-stable-finite-pole-lattice.md

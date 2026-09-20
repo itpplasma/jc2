@@ -21,8 +21,9 @@ Revision source: `583dad5e8fcb21267a2886e8d95ecd48eb44ea46`, with the arriving A
 | **D0** | Exact decoder and independently reviewed two-layer, balanced three-layer, reflection-odd and monic-family exclusions; scoped unit-power fibre divisibility/monodromy/collision theorem; reviewed reduction to nonproper étale maps \(S(n,n,1)\to\mathbf A^2\) | Construct a pair outside the applicable exclusions, or exclude the remaining pseudo-plane map; the unit-power restriction-degree bridge and all-family coverage remain open |
 
 The D0 multiple-fibre packet now has an independent scoped pass: the
-class-group argument forces a retained companion over its image. Its cubic
-branch-pattern consequence remains conditional on the separate D0/23 review.
+class-group argument forces a retained companion over its image. D0/23 also
+has a scoped cubic branch-pattern pass after a residue-degree repair; its
+application to the imported nonproper-curve consumers remains conditional.
 
 A scoped PASS certifies its theorem, not unresolved upstream applicability. A0/C0/E share dependencies; these rows are not independent success probabilities. Do not infer distance to proof from the number of green nodes, commits, failed ansatzes, or an uncalibrated percentage.
 
