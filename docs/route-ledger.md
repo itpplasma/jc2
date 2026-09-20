@@ -3930,3 +3930,30 @@ the original plane. A nontrivial descended symmetry gives a fixed affine line
 and hence a polynomial inverse. The unresolved bridge is existence of such a
 symmetry for every E survivor; projective or extension-defined symmetries do
 not count.
+
+## E all-order trace lattice (20 September 2026)
+
+The C0/E continuation packets have an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/C0/E-continuation/03-luna-review-trace-lattice.md`.
+Conditional on the author-level trace-image identification
+`Tr(C[x,y])/R = L(D,Y)` and its analytic adapter, the target numerator ideal
+for `a/d^k` is locally `(prod_{j != i} f_j^k)`, with colength `k^2` times
+the complete pairwise branch-intersection sum. The denominator argument,
+colon sequence, regular-sequence lengths and node/tangency/cusp/triple
+controls pass. The same-source capacity identity and the negative-Euler
+exclusion of a single everywhere-unramified slice also pass under the
+inherited boundary package. The trace-image theorem itself, E's
+pole-bounded source lift and the velocity-functional vanishing remain open;
+target numerator ideals must not be conflated with normalizer retained ideals.
+
+## E two-orbit Picard consumer (20 September 2026)
+
+`research/frontier-parallel-20260920/E-GENERIC/04-two-orbit-picard-obstruction.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/E-GENERIC/05-luna-review-two-orbit-picard.md`.
+For a geometrically integral generic fibre of genus at least two, a regular
+horizontal lift preserving two distinct closed boundary orbits gives an
+infinite-order degree-zero boundary divisor and a Picard contradiction. The
+consumer is source-compatible under its stated spreading hypotheses, but no
+actual Keller source has yet been shown to produce the required lift; genus
+zero and automorphism strata remain uncovered.

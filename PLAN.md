@@ -61,6 +61,12 @@ work and never promote an author result without fresh Luna review.
   generic affine fibre descends through the finite normalization and forces a
   polynomial inverse via a fixed affine line. Existence of such a symmetry is
   not proved for the remaining E survivors.
+- **E trace lattice.** C0/E continuation 01--02 now has an independent
+  `PASS-WITH-SCOPE`: conditional on the unreviewed trace-image
+  identification `Tr(B)/R=L(D,Y)`, all-order target numerator ideals and
+  their `k^2` branch-intersection lengths are exact, with capacity and
+  unramified-slice consequences under the reviewed boundary package. The
+  trace-image adapter and the E pole-bounded lift remain open.
 
 ## Red parents
 
@@ -110,7 +116,10 @@ value on a proper model of the same source, or replace the route by a stronger
 source-global invariant. Do not infer compactified lifts from affine commuting
 flows or from vanishing cycles alone. The reviewed finite-symmetry consumer
 closes only the symmetry sector; producing a nonidentity finite generic-fibre
-symmetry remains open.
+symmetry remains open. The reviewed all-order trace lattice is a conditional
+section interface only: first establish its actual-source trace-image theorem,
+then connect its numerator factors to E's pole-bounded source space and the
+velocity functional.
 
 ## Frontier-idea triage — 20 September 2026
 
