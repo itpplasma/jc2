@@ -4348,3 +4348,34 @@ and the elliptic local trace falsifier whose claimed field trace was undefined
 and whose quadratic motion actually satisfied SV. Normal A0 residue classes
 must be coupled to a genuine tangential connection before they can be used for
 Source-to-SV.
+
+## C0 filtered de-Rham and Bezout repair (20 September 2026)
+
+Packets `05--06` in `frontier-parallel-20260920/C0/e-residue-transport-20260920/`
+have a fresh `PASS-WITH-SCOPE` in packet `07`. Under the completed-branch,
+source-lattice and one-dimensional generic-cohomology hypotheses, the filtered
+quotient, valuation estimates, Bezout identity, Leibniz decomposition and
+principal-part criterion are valid. The first unsupported bridge is that the
+whole-plane Keller defect lies in the legal filtered/Rees image; certified
+Riemann--Roch bounds, all infinity points/residue fields and zeros of
+`delta(t)` remain. No C0/E/JC2 closure follows.
+
+## B0 content-sensitive Euler control (20 September 2026)
+
+`B0/20-astra-content-sensitive-euler-pencil-control.md` has a fresh Luna
+`PASS-WITH-SCOPE` in `B0/21`. A localized rational Jacobian-one pair has a
+commuting polynomial Euler pencil with correct finite fixed-point tests and
+formal compatibility, but nonconstant coefficient-content defect and an
+infinite canonical-potential orbit. It kills finite-fixed-point/formal-orbit
+adapters, while failing the literal RNS rectangles and polynomial-source
+hypotheses. The surviving bridge is still complete coupled RNS rectangles
+plus `Delta=1` implying `O=0`; no B0 or JC2 closure follows.
+
+## A0 frame-contraction index control (20 September 2026)
+
+`A0/20-astra-frame-contraction-index.md` is an `AUTHOR-DERIVATION`. Contracting
+polynomial trace-frame sections by a source parameter makes the specialization
+matrix rank one, so its determinant has order at least `mu-1`; restoring trace
+duality contributes the reciprocal residue `d log det M`. This defeats the
+proposed source-contractibility-to-zero-curvature adapter but does not identify
+the parameter residue with the target A0 class. Fresh Luna review is required.

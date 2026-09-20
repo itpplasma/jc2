@@ -7279,6 +7279,48 @@ nodes:
   - research/frontier-parallel-20260920/E-GENERIC/15-luna-review-global-hamiltonian-connection.md
   - research/frontier-parallel-20260920/E-GENERIC/15-global-hamiltonian-receipt.json
 
+- id: R30_B0_CONTENT_SENSITIVE_EULER_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/21-luna-review-content-sensitive-euler-pencil.md
+  lane: R30-B0
+  statement: >-
+    A localized rational Jacobian-one control carries a commuting polynomial
+    Euler pencil with correct finite fixed-point eigenvalues and formal
+    compatibility, while its coefficient-content defect is nonconstant and
+    its canonical potential has an infinite orbit.
+  result: >-
+    The control kills finite-fixed-point and formal-orbit shortcuts; it is not
+    a polynomial Keller source and does not satisfy literal RNS rectangles.
+  boundary: >-
+    The native implication from complete coupled RNS rectangles and Delta=1 to
+    the finite spectral annihilator O=0 remains open.
+  files:
+  - research/frontier-parallel-20260920/B0/20-astra-content-sensitive-euler-pencil-control.md
+  - research/frontier-parallel-20260920/B0/21-luna-review-content-sensitive-euler-pencil.md
+  - research/frontier-parallel-20260920/B0/21-content-sensitive-euler-receipt.json
+
+- id: R30_C0_FILTERED_DERHAM_BEZOUT_REPAIR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/07-luna-review-filtered-de-rham-core.md
+  lane: R30-C0
+  statement: >-
+    Under the completed-branch, source-lattice and one-dimensional generic
+    cohomology hypotheses, the filtered tangential de-Rham quotient, Bezout
+    identity, Leibniz decomposition and principal-part repair criterion have
+    the stated algebraic identities.
+  result: >-
+    The valuation estimates, filtered quotient, Bezout/Leibniz formulas and
+    principal-part relation pass at scope.
+  boundary: >-
+    The whole-plane Keller defect is not shown to lie in the legal filtered
+    image. Certified Riemann--Roch bounds, every infinity point/residue field,
+    and zeros of delta remain; C0, E and JC2 are open.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/05-filtered-polynomial-de-rham-core.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/06-bezout-infinity-repair-matrix.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/07-luna-review-filtered-de-rham-core.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/07-filtered-de-rham-receipt.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
