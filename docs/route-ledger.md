@@ -4781,13 +4781,19 @@ all-`f_i=1` branch. No B0 or JC2 closure follows.
   representability cannot force the distinguished residue scalar to vanish.
   Reopen only with the stricter left-image D_q*D_rel condition, a derivation/
   horizontal-lift condition, or the actual bounded primitive.
-- **B0/29 cusp/nonproper ramification — PRIORITY REVIEW.** AUTHOR-PROOF.
-  It claims each special-cancellation component of residue degree f_i>1
-  contributes at least f_i-1 finite ramification units at actual A_F points.
-  If reviewed, next compare this lower bound with the exact finite
-  A_F-versus-cusp intersection/contact budget after subtracting infinity
-  contact. The all-f_i=1 branch is separate. The centered cusp origin is
-  outside A_F, so the cusp cannot itself be an A_F component.
+- **B0/29 cusp/nonproper ramification — INDEPENDENT-PASS-WITH-SCOPE /
+  REPAIRED.** The review passes the component normalization, affine
+  unramifiedness, finite-etale A1 argument, and Riemann--Hurwitz lower bound
+  `R_fin,i >= f_i-1` under the centered-origin hypotheses. The follow-up
+  contact review proves the exact local identity
+  `ord_t h_alpha(P,Q)=e_p I_y(D_alpha,C_beta)` and, after residue weighting,
+  `sum_(p|y) f(p/y)e_p=f_i`, hence total pullback contact is
+  `f_i I_y(A_F,C_beta)`. The tempting bounds
+  `e_p-1 <= I_y(A_F,C_beta)` and `R_fin <= I(A_F,C_beta)` are explicitly
+  false under a finite-normalizer control. The remaining bridge is an upper
+  finite contact budget after subtracting common infinity contact, with the
+  all-`f_i=1` branch separate. The centered cusp origin is outside A_F, so
+  the cusp cannot itself be an A_F component.
 - **B0/28 constant-content lemma — REVIEWED CONTROL.** The logarithmic
   splitting/control passes at scope. Its Rees determinant does not supply
   the separate unit-entry/nonnegative-lattice hypotheses and is not a

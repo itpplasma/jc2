@@ -8885,10 +8885,13 @@ nodes:
     forces finite boundary ramification on the actual nonproper set, with R_fin,i at least f_i-1.
   boundary: The review passes the normalization, affine unramifiedness, finite-etale A1 argument and
     Riemann-Hurwitz budget under the centered-origin hypothesis. It does not bound the finite
-    intersection/contact with A_F and does not eliminate the all-f_i=1 branch.
+    intersection/contact with A_F and does not eliminate the all-f_i=1 branch. The follow-up review
+    rejects the stronger pointwise ramification/contact inequality and retains only the exact
+    residue-weighted contact identity.
   files:
   - research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md
   - research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification-luna-review.md
+  - research/frontier-parallel-20260920/B0/30-luna-review-contact-comparison.md
 
 - id: R30_E_ALL_STRATA_LOGARITHMIC_SOURCE_LIFTING
   status: INDEPENDENT-PASS-WITH-SCOPE
