@@ -47,7 +47,7 @@ No coprimality, ordering r<s, or nonresonance of the eigenvalues is needed for T
 
 ### Explicit coordinate-curve version
 
-The same conclusion holds if a supplied polynomial source automorphism Theta maps a coordinate line onto an X-invariant curve. Conjugate the vector field and compose P,Q with Theta, apply Theorem 21 to the coordinate line, then compose the inverse with Theta^{-1}. This uses the supplied inverse; an arbitrary rational curve is NOT silently rectified.
+The same conclusion holds if a supplied polynomial source automorphism Theta maps a coordinate line onto an X-invariant curve. Conjugate the vector field and compose F=(P,Q) with Theta. Theorem 21's proof is unchanged for any nonzero constant Jacobian, so it applies to F composed with Theta on the coordinate line. If H is the polynomial inverse of F composed with Theta, the ORIGINAL inverse is Theta composed with H: F composed with Theta composed with H is the identity, and Theta composed with H composed with F is the identity. This is the corrected transport direction, not composition of H with Theta^{-1}. It uses the supplied polynomial source automorphism and its inverse for conjugation; an arbitrary rational curve is NOT silently rectified.
 
 For example, the graph y=f(x), f polynomial, is explicitly rectified by (x,y)->(x,y+f(x)). From (2), it is invariant exactly when
 
