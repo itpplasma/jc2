@@ -368,16 +368,20 @@ degree for the complete curve (t^3-3t,t^4-2t^2), and explicitly supplied
 affine target equivalents. C/71 discharges the exact centralizer import;
 the repaired C/30 paths and C/31 source labels pass vertical composition.
 The earlier pending quartic items below are superseded at this exact scope.
-Next: complete the general marked root-isomorphism review and compose it
-with C/70/C/77 and C/64/C/66. Universal geometry remains open.
+The general composition now has a fresh vertical PASS in C/85: C/84
+excludes the complete ordinary graph-dual family for every n>=4 and every
+covering degree, under exactly squarefree H_c. Universal geometry remains
+open. Next: degenerations and actual reducible product/peripheral adapters;
+do not treat Fable's A' or P as proved or as alternative complete routes.
 
 C/81 now passes C/76's concrete generic seed, importing the C/68 normality
 lemma. C/79 gives explicit simultaneous finite and infinity charts and a
 compact projective pair flow; fresh C/82 passes propagation of the literal
 root-map isomorphism throughout the squarefree-H ordinary family. The
 bounded algebra checker passes n=4 through 12; it is not the topology proof.
-The whole-family source-label/Euler composition is the next author task,
-not yet a promoted exclusion. Separately C/83 passes repaired C/74:
+The whole-family source-label/Euler composition is now reviewed in C/85,
+including actual cusp paths rather than abstract pair types alone.
+Separately C/83 passes repaired C/74:
 restriction of a connected finite complement cover to the actual exterior
 is connected. This does not discharge C/65's relative-boundary interface.
 

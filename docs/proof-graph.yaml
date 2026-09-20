@@ -10677,10 +10677,9 @@ nodes:
     incompatible with the reviewed pure-braid transitivity condition.
   boundary: >-
     This is a reviewed conditional consumer, not the missing geometric
-    producer.  At integration time C/70 is only AUTHOR-PROOF, and the generic
-    marked complement theorem C/68 is also awaiting review and does not cover
-    all degenerate slices.  Therefore the all-degree graph-dual family is not
-    promoted to excluded status here.
+    producer. C/77 and C/81--82 now supply the ordinary-locus geometric
+    hypotheses; the complete composition is C/84--85. Degenerate slices
+    remain outside that exclusion.
   files:
   - research/frontier-global-20260920/C/64-general-euler-support-adapter.md
   - research/frontier-global-20260920/C/66-luna-review-general-euler-support.md
@@ -10689,11 +10688,10 @@ nodes:
 
 
 - id: C_20260921_GENERIC_MARKED_BRAID_SLICE
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: C/73 conditional comparison plus C/81 concrete generic-seed PASS
   lane: UNBLOCK-TOPO
-  depends_on:
-  - UNBLOCK_20260921_DUAL_OF_GRAPH_FAMILY_BRAID_GROUP
+  depends_on: []
   statement: >-
     On a Zariski-open generic set of fixed higher coefficients, the
     two-coefficient graph-dual discriminant slice has marked complement group
@@ -10704,13 +10702,46 @@ nodes:
     triviality for the nonproper algebraic family and normal generation by
     discriminant meridians, avoiding an inapplicable general-plane citation.
   boundary: >-
-    Extension from the generic open set to every simple-flex/simple-bitangent
-    coefficient vector is not proved.  Exact equisingular-family hypotheses,
-    including the infinity branch, still need theorem-level verification.
-    No peripheral saturation or Keller-source conclusion is contained in this
-    node.
+    C/76 and C/81 discharge the concrete generic fibration hypotheses.
+    C/79 and C/82 separately extend the literal marking over the squarefree
+    locus by explicit embedded-pair charts and flow, including infinity.
+    Nonsquarefree coefficients are not covered. This node alone does not
+    assert a source exclusion.
   files:
   - research/frontier-global-20260920/C/68-generic-marked-braid-slice.md
+  - research/frontier-global-20260920/C/76-generic-braid-seed-details.md
+  - research/frontier-global-20260920/C/79-all-ordinary-marked-braid-isomorphism.md
+  - research/frontier-global-20260920/C/81-luna-review-generic-seed-details.md
+  - research/frontier-global-20260920/C/82-luna-review-all-ordinary-braid.md
+
+- id: C_20260921_ALL_ORDINARY_GRAPH_DUAL_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/85-luna-review-all-ordinary-exclusion.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_GENERIC_MARKED_BRAID_SLICE
+  - C_20260921_GENERAL_PERIPHERAL_SATURATION
+  - C_20260921_GENERAL_EULER_SUPPORT_ADAPTER
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  - C_20260921_GENERAL_BRAID_SUPPORT_WEIGHT
+  statement: >-
+    For every monic f_c of degree n>=4 with squarefree
+    H_c(t)=f_c''(t) disc_z(q_(c,t)), its complete ordinary graph-dual
+    divisor cannot be the nonproper set of a Keller map of generic degree
+    greater than one.
+  result: >-
+    C/85 independently passes the entire C/84 composition at frozen
+    f09ea628 dependencies: actual root marking, full peripheral centralizer,
+    local node/cusp retained paths and source Euler give W<=1; C4 and the
+    reviewed pure-braid support theorem give W>=2.
+  boundary: >-
+    No nonsquarefree degeneration, arbitrary irreducible divisor, reducible
+    union, or unrestricted JC2 conclusion follows. This is a reviewed paper
+    proof, not a Lean/kernel certificate.
+  files:
+  - research/frontier-global-20260920/C/84-all-ordinary-graph-dual-exclusion.md
+  - research/frontier-global-20260920/C/85-luna-review-all-ordinary-exclusion.md
 
 
 - id: C_20260921_SEIFERT_BOUNDARY_PIECE_REPAIR
