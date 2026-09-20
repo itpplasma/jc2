@@ -8910,6 +8910,31 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/11-luna-review-filled-end-sphere.md
   - research/unblock-round-20260920/boundary-torsion/12-sol-cross-review-filled-end-sphere.md
 
+- id: UNBLOCK_20260920_NODAL_COMPLEMENT_COMPUTATION
+  status: EXACT-COMPUTATION-CALIBRATION
+  review: research/unblock-round-20260920/torsion/05-luna-review-nodal-computation.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_NORI_COPRIME_NODAL_EXCLUSION
+  statement: >-
+    Sage/SIROCCO computations reproduce cyclic complement groups for fourteen
+    explicit nodal-curve inputs, with nodal and cuspidal controls. This is
+    exact evidence for the supplied inputs only.
+  result: >-
+    The batch is a reproducible calibration and is subsumed, for the
+    irreducible birational one-place coprime ordinary-nodal class, by the
+    reviewed Nori exclusion. The numerical braid and bounded-index subgroup
+    checks do not establish a universal statement.
+  boundary: >-
+    No coverage of cusps or worse singularities, non-primitive infinity,
+    multiple components, arbitrary marked peripheral factorizations, or the
+    universal source-labelled gluing contradiction. Fourteen samples do not
+    imply Conjecture N.
+  files:
+  - research/unblock-round-20260920/torsion/04-nodal-nonproper-sets-have-abelian-complement.md
+  - research/unblock-round-20260920/torsion/05-luna-review-nodal-computation.md
+  - research/unblock-round-20260920/torsion/sage/nodal_groups.sage
+
 - id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-astra-finite-order-source-realization-luna-review.md
