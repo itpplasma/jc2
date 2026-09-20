@@ -2630,3 +2630,117 @@ R30_Y1_COORDINATE_KUMMER_VANKAMPEN_ADAPTER_CONTROL:
     research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md: 3efd94e8b85ffc97d62119e3df68d24105ee096f3aca21e44131fa08f417f273
   provenance: gate-run
   result: PASS
+
+R30_Y2_NONMONIC_VALUATION_ALGEBRA:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_algebra.py
+  cwd: .
+  date: '2026-09-20'
+  expect: '"status": "PASS"'
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-survivor-valuation-algebra.md: e2f6fe1283ccd063e293c398d35ecf9419ee368eae206b234852d96ddc90554e
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_algebra.py: de737ca4af0b49e62e3f95379eb3929a632db56d418830d6f7e73e63034b6145
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-odd-pole-family-and-explicit-moment-functional.md: 416ea39e3ac663fe06aa4e485c94e54b1677086e45c1493d2854f59046aa4194
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_odd_pole_and_multiplier_claims.py: 1247c8497e827eaf0333fc3a46edcf8d1d856f771939faee3ebdff70c56b08d9
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/09-astra-nonmonic-surface-and-exact-volume.md: 932711f1add588ddc1636b2a5dd2d13704cf4aef0c0b69a6018397b95dc29227
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/09-astra-nonmonic-surface-and-exact-volume-luna-review.md: cd03f4ef00efc5d95b9d502138afd6f1191a0435e1257572196bc0394c83082e
+    research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md: 33d30a8783c3a129874d46c4081193f578a40d9020d3b6d3238f2cc8d93f8aca
+    research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review-receipt.json: 61d618710bf58bc158426fee84476168571878edd9a517f5b18fbae0645d8656
+  provenance: gate-run
+  result: PASS
+
+R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_algebra.py
+  cwd: .
+  date: '2026-09-20'
+  expect: '"status": "PASS"'
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/heavy-missing-primes-and-classical-euler-adapter.md: a594251e03747347e8c7b7c430c992f9e7bcec5f72864cca254ea7f001f158cc
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/06-global-euler-missing-sheet-identity.md: dc971cae9e4cfee3fc0d15f76686f4e37bd516db897b157d739fae88bb3cf048
+    research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md: 33d30a8783c3a129874d46c4081193f578a40d9020d3b6d3238f2cc8d93f8aca
+    research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review-receipt.json: 61d618710bf58bc158426fee84476168571878edd9a517f5b18fbae0645d8656
+  provenance: gate-run
+  result: PASS
+
+R30_Y2_RAMIFIED_ONLY_CYCLE_MONODROMY:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_SCOPED_EXACT_IDENTITIES_ONLY 60 checks
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/ramified-only-cycle-and-global-monodromy-euler-obstruction.md: 76c242fb084e17ab142c24023857d9091162f5b7d0eefce565ac70d536568f91
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/smooth-boundary-morse-cost-and-heavy-components.md: 35dea22bf81846e8e9bdd01afcbc43b86b9d5950a5df853a21df783d24a56869
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/non-morse-cyclic-cusp-controls.md: c391772f5039e0d6bca4c8bf7728c7d908548f58c8874e2f270eaff469e0f74c
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/low-cost-quadratic-germs-and-smooth-index-five-seven.md: 375a3ba19b4c214da653f22aa22564a6963864c2f9a7c3506faf3cd970aff2cc
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py: 26d9859a25cea9351f84574063e104bffcf19cb841de61724bde8876af2730cd
+    research/r30-general-polar-rules/165-ramified-cycle-review/165-ramified-cycle-review.md: 5b4a6c398d6a02264c6074a6a7c19e961fa38c2c27e731dcbdd0334c5658127b
+  provenance: gate-run
+  result: PASS
+
+R30_Y2_SMOOTH_MORSE_AND_NONMORSE_COSTS:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_SCOPED_EXACT_IDENTITIES_ONLY 60 checks
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/smooth-boundary-morse-cost-and-heavy-components.md: 35dea22bf81846e8e9bdd01afcbc43b86b9d5950a5df853a21df783d24a56869
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/non-morse-cyclic-cusp-controls.md: c391772f5039e0d6bca4c8bf7728c7d908548f58c8874e2f270eaff469e0f74c
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py: 26d9859a25cea9351f84574063e104bffcf19cb841de61724bde8876af2730cd
+    research/r30-general-polar-rules/165-ramified-cycle-review/165-ramified-cycle-review.md: 5b4a6c398d6a02264c6074a6a7c19e961fa38c2c27e731dcbdd0334c5658127b
+  provenance: gate-run
+  result: PASS
+
+R30_Y2_BRANCHWISE_NONRESONANT_BAND_PIVOT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/165-contact-pivot/check_branchwise_nonresonant_band_pivot.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS branchwise nonresonant Euler-band pivot'
+  files:
+    research/r30-general-polar-rules/165-contact-pivot/165-branchwise-nonresonant-band-pivot.md: 4b3160b99e2aa2fe1f7f3c27945c4b4a51d2382251937c43202ef194fdfbb682
+    research/r30-general-polar-rules/165-contact-pivot/check_branchwise_nonresonant_band_pivot.py: 7b511529e0854ebc1ec42036cae66d233ccdc456f77cde8e956c237242359e06
+    research/r30-general-polar-rules/165-contact-pivot/165-branchwise-nonresonant-band-pivot-review.md: e68c7d9927e9999a5385598f78ed37fcfdd31f6726b817217764175da8308faf
+  provenance: gate-run
+  result: PASS
+
+R30_Y2_ALL_BRANCH_PERIODS:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_SCOPED_EXACT_IDENTITIES_ONLY 60 checks
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/07-astra-multiboundary-positive-control.md: 87765dfc52d7519a3d66578cbeac4e98bad0214108b8aa968a92c4169c895d28
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-odd-pole-family-and-explicit-moment-functional.md: 416ea39e3ac663fe06aa4e485c94e54b1677086e45c1493d2854f59046aa4194
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/07-all-branch-weighted-periods-and-blind-endpoint.md: 19027c98ca5b5f1a3b15076cdb133cb497bdf158e0d080e524bc4c6e910996db
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/all-branch-period-verification.json: 39a4baec29bec8c1800b23e8955f2603c7e59e19f7b9e4626326f1a870c9b4be
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py: 26d9859a25cea9351f84574063e104bffcf19cb841de61724bde8876af2730cd
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-odd-pole-family-and-explicit-moment-functional-luna-review.md: c830bad124fa0e30ee1ed5b6884be9d9e461271a85ac84fc81bf1ea34dc74343
+    research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md: 6dd15b5d4e9e7a761c519da67f803f83f3b2fe0cd8c6a036561b71114eebd63e
+  provenance: gate-run
+  result: PASS
+
+R30_Y5_POSITIVE_TRANSFER_SCOPE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/check_sc4_source_labelled_transfer.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_CONDITIONAL_SOURCE_LABELLED_ADAPTER_SCREEN
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/157-sc4-source-labelled-transfer.md: 6cfd5c774009855362610aa1442d2f15d47ed433b7daa45e549b7ba881346134
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/check_sc4_source_labelled_transfer.py: a2202b2460bce3da007cb0491b8d7624854ce09818ea45e976c39aec6b1e6cc4
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/sc4-source-labelled-transfer.json: 72fdbad0f2b51331442c0f8c921407c22508f37a3580c58f7a4b7c8a0cdb5d7a
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/159-y5-source-realization-control.md: c1c40b57319ee46beaccef8ec80fc28fd568daa55e2c7610952e5a5b69f632db
+    research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md: 6dd15b5d4e9e7a761c519da67f803f83f3b2fe0cd8c6a036561b71114eebd63e
+  provenance: gate-run
+  result: PASS

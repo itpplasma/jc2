@@ -4701,6 +4701,125 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/165-y2-global-euler-review/165-y2-global-euler-review.md
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/165-y2-global-euler-repair-review/165-y2-global-euler-repair-review.md
 
+- id: R30_Y2_NONMONIC_VALUATION_ALGEBRA
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/09-astra-nonmonic-surface-and-exact-volume-luna-review.md
+  lane: R27-G
+  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
+  statement: "For the fixed finite-Laurent family and the explicit nonmonic surface model Y=Spec(S), compute the all-support valuation algebra, exact moment functional, residue/graded controls and Jacobian-span identities."
+  result: "Independent Luna reviews 165--167 pass the seven exact valuation relations, the e=4 and all-e>=4 generator construction, the all-support odd-pole algebra and exact Lambda, the explicit smooth surface/open gluing, the U^2 relation, and the six-term Jacobian-span replay."
+  boundary: "This is a chart/localization and explicit-surface theorem. The source adapter is conditional; the first unsupported bridge is J=1 => P|E and Q|E constant. It does not exclude a Keller pair, prove source-to-chart coverage, or close the nonmonic positive-essential class."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-survivor-valuation-algebra.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_algebra.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-odd-pole-family-and-explicit-moment-functional.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_odd_pole_and_multiplier_claims.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/09-astra-nonmonic-surface-and-exact-volume.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/09-astra-nonmonic-surface-and-exact-volume-luna-review.md
+  - research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
+  - research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review-receipt.json
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_algebra.py
+
+- id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_GLOBAL_MISSING_SHEET_EULER_IDENTITY, R30_FINITE_CYCLE_STABILIZER_FILTER]
+  statement: "Under the reviewed actual-source Euler, finite-cycle and Orevkov local-rigidity hypotheses, a missing prime with e_j>N/2 has f_j=1, forces another ramified component and a positive point defect, and obeys e_j<=N-r-1."
+  result: "Independent Luna review 165 passes the repaired Euler decomposition and the heavy-prime deductions; in particular e_j<=N-3 for N>=5, with the stated e=4 and maximal-cyclic calibrations."
+  boundary: "The theorem is conditional on the finite-normalizer boundary classification, actual source record, no-A1/finite-cycle inputs and the imported Orevkov comparison. It does not exclude N>=7 survivors, positive essential jets or unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/heavy-missing-primes-and-classical-euler-adapter.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/06-global-euler-missing-sheet-identity.md
+  - research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
+  - research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review-receipt.json
+
+- id: R30_Y2_SMOOTH_MORSE_AND_NONMORSE_COSTS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-ramified-cycle-review/165-ramified-cycle-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_GLOBAL_MISSING_SHEET_EULER_IDENTITY]
+  statement: "Audit the corank-one/Morse boundary costs and the explicit non-Morse cyclic-cusp controls used by the ramified-cycle packet."
+  result: "Independent Luna review 165 passes the cusp coefficient, axis-length and saturated-Euler calculations, and replays the finite non-Keller controls with e=s(j+1), d=2e-s and epsilon=sj."
+  boundary: "The controls are conditional local/global boundary statements; the deleted source is A1 x G_m and the local d>=2e-2 inequality is false outside the recorded scope. Higher-order germs and nontrivial quotient points remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/smooth-boundary-morse-cost-and-heavy-components.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/non-morse-cyclic-cusp-controls.md
+  - research/r30-general-polar-rules/165-ramified-cycle-review/165-ramified-cycle-review.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py
+
+- id: R30_Y2_LOW_COST_QUADRATIC_GERMS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-ramified-cycle-review/165-ramified-cycle-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_SMOOTH_MORSE_AND_NONMORSE_COSTS]
+  statement: "Classify the low-cost quadratic corank-two germs and their smooth index-five/seven consequences at the recorded finite-normalizer scope."
+  result: "Independent Luna review 165 passes the weighted recurrence, homogeneous kernel, tangency alternatives, normalization lengths and the use of f=1 before k_q=1; the recorded index-six distribution is consumed by the ramified-cycle theorem."
+  boundary: "This does not cover higher-order germs, nontrivial quotient points, arbitrary source charts or the surviving positive-jet endpoint."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/low-cost-quadratic-germs-and-smooth-index-five-seven.md
+  - research/r30-general-polar-rules/165-ramified-cycle-review/165-ramified-cycle-review.md
+
+- id: R30_Y2_RAMIFIED_ONLY_CYCLE_MONODROMY
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-ramified-cycle-review/165-ramified-cycle-review.md
+  lane: R27-G
+  depends_on: [R30_FINITE_CYCLE_STABILIZER_FILTER, R30_Y2_GLOBAL_MISSING_SHEET_EULER_IDENTITY, R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT]
+  statement: "For the actual finite-map branch divisor B, the reviewed purity, affine-line classification and source monodromy argument force a finite identification cycle; an acyclic B would force d_q=N and contradict the same-source Euler budget."
+  result: "Independent Luna review 165 passes the distinction B versus D, the connected-component classification at its stated hypotheses, local fibre blocks, transitivity and the heavy-prime suffix. It excludes the recorded N=11 index-six distribution and yields the stated N>=2e/e_j<=N-4 consequences in the reviewed scopes."
+  boundary: "This is a conditional necessary cycle constraint, not a contradiction: the surviving cycle need not violate filling, transport or polynomiality. The source-to-packet bridge, higher-order strata and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/ramified-only-cycle-and-global-monodromy-euler-obstruction.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/smooth-boundary-morse-cost-and-heavy-components.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/non-morse-cyclic-cusp-controls.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/low-cost-quadratic-germs-and-smooth-index-five-seven.md
+  - research/r30-general-polar-rules/165-ramified-cycle-review/165-ramified-cycle-review.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py
+
+- id: R30_Y2_BRANCHWISE_NONRESONANT_BAND_PIVOT
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-contact-pivot/165-branchwise-nonresonant-band-pivot-review.md
+  lane: R27-A
+  depends_on: [R30_POLAR_BRANCH_EULER_IDENTITY, R30_SHARED_BAND_ZERO_BUDGET]
+  statement: "Under an existing normalized critical-branch lift, the first variation from a newest band s^k R(v) has leading Euler coefficient (M-k)R(alpha); k=M is the sole generic Euler resonance, while R(alpha)=0 requires a separate root-jet analysis."
+  result: "Independent Luna review 165 passes the first-variation identity, the branch-motion cancellation, the generic pivot, the k=M resonance and the root-jet caveat; the exact checker covers 450 cases including 15 resonant and 15 root-jet cases."
+  boundary: "The branch-lift hypothesis is load-bearing. The packet does not prove branch existence/coverage, a contact-capacity theorem, a global saturation identity or a source adapter; it is an input to later Hermite/global work only."
+  files:
+  - research/r30-general-polar-rules/165-contact-pivot/165-branchwise-nonresonant-band-pivot.md
+  - research/r30-general-polar-rules/165-contact-pivot/check_branchwise_nonresonant_band_pivot.py
+  - research/r30-general-polar-rules/165-contact-pivot/165-branchwise-nonresonant-band-pivot-review.md
+  checker: research/r30-general-polar-rules/165-contact-pivot/check_branchwise_nonresonant_band_pivot.py
+
+- id: R30_Y2_ALL_BRANCH_PERIODS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md
+  lane: R27-G
+  depends_on: [R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
+  statement: "For the displayed normalized fibre family, evaluate exact polynomial primitives on every normalized branch and derive the signed-face no-mate condition d|(b-a) together with the mixed-moment semigroup obstruction b-a notin <d_P,d_Q>."
+  result: "Independent Luna reviews 165 replay 60 all-branch identities, the odd nonmonic valuation/period formula and the positive-essential degree-12 control; the companion branch carries a nonzero period despite one endpoint's cancellations."
+  boundary: "The packet is a family-level and non-Keller control. It does not prove Newton-Puiseux branch coverage, actual-source retained-ideal membership or a source-uniform positive-essential obstruction."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/07-astra-multiboundary-positive-control.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-odd-pole-family-and-explicit-moment-functional.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/07-all-branch-weighted-periods-and-blind-endpoint.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_all_branch_periods.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-odd-pole-family-and-explicit-moment-functional-luna-review.md
+  - research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md
+
+- id: R30_Y5_POSITIVE_TRANSFER_SCOPE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md
+  lane: R27-C
+  depends_on: [R30_SOURCE_COHOMOLOGY_SC4_SOURCE_LABELLED_TRANSFER, R30_SOURCE_COHOMOLOGY_SC4_SOURCE_REALIZATION_CONTROL, R30_Y2_ALL_BRANCH_PERIODS]
+  statement: "Independently audit the positive-essential, odd nonmonic and SC4 source-labelled transfer interfaces before consuming them in the same-source endgame."
+  result: "Luna review 165 passes the supplied compactification/lift/extension/nonbounding conditional transfer, the family-level period controls and the non-Keller positive-essential countercontrol."
+  boundary: "The first unsupported bridge remains constructing the required source-labelled compactification and nonbounding class, or an equivalent Keller-specific restriction, for an arbitrary source. This node is not a trace-regularity theorem or JC2 closure."
+  files:
+  - research/r30-general-polar-rules/165-positive-transfer-review/165-positive-transfer-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/157-sc4-source-labelled-transfer.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/157-sc4-source-labelled-transfer/check_sc4_source_labelled_transfer.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/159-y5-source-realization-control/159-y5-source-realization-control.md
+
 - id: R30_Y2_MONIC_KEY_CONTRACTION
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/frontier-essential-jets-20260920/164-monic-key-contraction-review/164-monic-key-contraction-review.md

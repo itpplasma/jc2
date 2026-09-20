@@ -150,9 +150,11 @@ Then:
 (c) some point q in E_j has d_q>e_j, hence epsilon_(j,q)>0;
 (d) e_j <= N-r-1 and sum_i M_i<=N-2.
 
-**Proof.** The retained-branch existence of M1 gives e_j f_j<=N-1.
-Since e_j>N/2, this forces f_j=1. If distinct q,q' on E_j mapped to the
-same target point, (1) and d_q,d_q'>=e_j would give N>=2e_j, impossible.
+**Proof.** The Euler decomposition in Theorem 2 gives
+e_j f_j<=N-1; M1 supplies the retained-branch existence and mixed local
+record used elsewhere in this source setup. Since e_j>N/2, this forces
+f_j=1. If distinct q,q' on E_j mapped to the same target point, (1) and
+d_q,d_q'>=e_j would give N>=2e_j, impossible.
 Thus the finite normalization parametrization E_j=A1 -> D_i is injective.
 In particular D_i is topologically an affine line: a finite bijective
 normalization is a proper continuous bijection and hence a homeomorphism.

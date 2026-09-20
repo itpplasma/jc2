@@ -35,12 +35,14 @@ Author notes never promote themselves.
 | R30 shared-band zero budget; review 165 | INDEPENDENT-PASS WITH SCOPE: the reviewed first-band contact rules and simultaneous zero budget pass with omitted-stratum controls. Later bands and conversion to a total global absorption bound remain open. |
 | R30 fiber/delta non-Morse conversion; review 165 | INDEPENDENT-PASS WITH SCOPE: for the coprime binomial-Euler family with one reduced polar branch and e=1, δ=(N-n+1)/2 is derived and replayed, correcting the transverse-Morse floor(N/2) shortcut. Arbitrary native branches, multiple edges and source transfer remain open. |
 | Y1 coordinate/Kummer source-record adapter; review 165 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE after word repair: the literal non-Keller map (P,Q)=(x^3,y) supplies a finite-etale, based finite-boundary and formal source-lattice record. Its target infinity meridian has no based closed lift in this cover; generalization to an actual Keller nonproper divisor and common source record remains open. |
-| Essential-jets/07 all-branch periods | AUTHOR-PROOF CANDIDATE: exact polynomial primitives on every normalized branch of one actual fibre give an all-support signed-face no-mate theorem when d divides b-a, and a mixed-moment semigroup obstruction b-a notin <d_P,d_Q>. A coherent non-Keller family passes all mixed moments at one endpoint and arbitrary normal depth while a companion branch has period 4/27. The bundled checker replayed 60 exact identities; independent proof review and unrestricted source-face coverage remain OPEN. |
-| Essential-jets/nonmonic survivor valuation algebra; reviews 166, 167 | INDEPENDENT-PASS WITH SCOPE: the all-support odd-pole algebra, exact Lambda, and the explicit surface Y=Spec(S) pass. The source adapter and six-term Jacobian-span identity are valid, but the first gap is still `J=1 => P|E,Q|E constant`; no pair exclusion or JC2 closure follows. |
-| Essential-jets/heavy missing-prime Euler refinement | AUTHOR-PROOF: using the reviewed global Euler identity plus Orevkov Lemma 5.2 at its stated local-rigidity interface, e_j>N/2 forces f_j=1, another nonproper component, a positive point defect, and e_j<=N-r-1; hence e_j<=N-3 for N>=5. For e=4 this gives N>=7 generally, while the existing maximal-cyclic theorem gives N>=8 under stronger quotient hypotheses. Fresh review required; no universal positive-jet exclusion follows. |
-| Smooth Morse costs and non-Morse controls (d351a10d, 7aaf433b) | AUTHOR-PROOF: corank-one and Morse corank-two costs give N>=2e at their global hypotheses. Explicit finite non-Keller maps have e=s(j+1), d=2e-s and epsilon=sj, s>=3,j>=1; they refute a uniform local d>=2e-2 bound. Their deleted source is A1 x G_m, not A2. |
-| Low-cost quadratic classification (37e833f4) | AUTHOR-PROOF: all quadratic corank-two germs with d<2e-2 have a square transverse to E and the composite-index leading type e=s(j+1), d=2e-s, image pair (2,2j+1). The opposite tangency has d>=2e-2. Smooth missing indices 5 and 7 require N>=2e; index 6 below N=12 leaves only the explicit N=11 distribution. Higher-order germs and nontrivial quotient points remain. |
-| Ramified-only cycle (b0655496) | AUTHOR-PROOF: the ACTUAL finite-map branch divisor B, not merely the nonproper D, must have a finite identification cycle. For an acyclic B, primary curve classification gives a global contracting model; local-to-global monodromy forces d_q=N while the same source Euler budget gives N-1>=d_q. A heavy prime needs another ramified target component. This excludes the N=11 index-six distribution and gives N>=2e for smooth e in {5,6,7}; with the explicit Orevkov local-rigidity input, e_j<=N-4 for N>=7. Independent review is required throughout. |
+| Essential-jets/07 all-branch periods; review 165 | INDEPENDENT-PASS WITH SCOPE: exact polynomial primitives on every normalized branch of one displayed fibre give an all-support signed-face no-mate theorem when d divides b-a, and a mixed-moment semigroup obstruction b-a notin <d_P,d_Q>. The coherent family passes 60 exact identities, but is non-Keller and does not provide unrestricted source-face coverage. |
+| Essential-jets/nonmonic survivor valuation algebra; reviews 166--167 | INDEPENDENT-PASS WITH SCOPE: the all-support odd-pole algebra, exact Lambda, and the explicit surface Y=Spec(S) pass. The source adapter and six-term Jacobian-span identity are valid, but the first gap is still `J=1 => P|E,Q|E constant`; no pair exclusion or JC2 closure follows. |
+| Essential-jets/heavy missing-prime Euler refinement; review 165 | INDEPENDENT-PASS WITH SCOPE: under the reviewed global Euler identity, finite-cycle/Orevkov local-rigidity and actual-source boundary hypotheses, e_j>N/2 forces f_j=1, another ramified component, a positive point defect, and e_j<=N-r-1 (hence e_j<=N-3 for N>=5). No universal positive-jet exclusion follows. |
+| Smooth Morse costs and non-Morse controls; review 165 | INDEPENDENT-PASS WITH SCOPE: the corank-one/Morse costs and the explicit A1 x G_m non-Keller controls pass at their global hypotheses; the latter refute a local d>=2e-2 bound outside the stated source scope. |
+| Low-cost quadratic classification; review 165 | INDEPENDENT-PASS WITH SCOPE: the quadratic corank-two classification, tangency alternatives, and index-five/seven costs pass at the recorded local/global hypotheses; higher-order germs and nontrivial quotient points remain open. |
+| Ramified-only cycle; review 165 | INDEPENDENT-PASS WITH SCOPE: for the actual finite-map branch divisor B, the reviewed purity/classification/monodromy argument forces a finite identification cycle (and excludes the recorded acyclic/heavy distributions) under its explicit boundary, no-A1, Orevkov and source-Euler hypotheses. It does not close the surviving cycle or source-coverage bridge. |
+| Branchwise nonresonant Euler-band pivot; review 165 | INDEPENDENT-PASS WITH SCOPE: under an existing normalized branch lift, the first variation has coefficient (M-k)R(alpha), with the sole Euler resonance k=M and a separately recorded root-jet resonance when R(alpha)=0. It is not a global contact-capacity theorem. |
+| Y5 positive-essential/SC4 transfer packet; review 165 | INDEPENDENT-PASS WITH SCOPE: the source-labelled transfer, odd nonmonic valuation/period family, and positive-essential degree-12 control replay at their stated compactification and non-Keller scopes. The first unsupported bridge remains source-labelled compactification/nonbounding data for an arbitrary Keller source. |
 | Y3 source-record gap; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: fixed local data admit free/commuting global completions with different stabilizers and based words. Synthetic underdetermination only; source-faithful van Kampen/path adapter OPEN. |
 | Y4 literal-source Hurwitz control; review 162 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: literal Y1 has four distinct values but rank-two kernel witnesses. Source paths and independence remain OPEN. |
 | Y4 literal finite-etale S3 control; review 165 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: the deliberately non-Keller literal Y1 source has a rank-three finite-etale algebra off P h=0 and an exact S3 quotient; its branch divisor is not contained in the nonproper line, so no Keller common-record conclusion follows. |
@@ -67,33 +69,42 @@ Its README separates the two different note04 files and concurrent provenance.
 
 ## Ownership and immediate work
 
-- The other machine owns yellow Y1/Y3--Y7 reviews and the common source record.
+- The coordinator owns yellow Y1/Y2/Y3--Y7 integration and promotion. The
+  other machine remains on the frontier red parents and assigned interventions;
+  unmerged work is not evidence.
 - Frontier supplies new mathematics/source adapters, not receipts or reviews.
 - Luna owns exact replay, CAS, gates and independent proof audits.
 - Preserve reviews163--164 and their exact repairs. Do not repeat unchanged
   depth, normal-form, nonpositive-jet, monic-contraction or root-quotient proofs.
-- Fresh Luna review 165 (including the repair-only pass) audits the algebraic
-  root-chart adapter, central collision filter, global Euler identity and
-  literal finite-etale Y1 control at their stated conditional scopes. The
-  remaining generic-normal-form coverage, source-labelled global record and
-  positive-essential endgame are still open.
+- Fresh Luna reviews 165--167 (including the repair-only pass) audit the
+  nonmonic valuation algebra and explicit surface, heavy-prime refinement,
+  ramified-only cycle, branchwise Euler pivot, and positive-transfer packet at
+  their stated conditional scopes. The remaining generic-normal-form
+  coverage, source-labelled global record and positive-essential endgame are
+  still open.
 - Preserve and test the concurrent `06-astra-g1-source-adapter.md` control;
   normalized curve primitives and a first normal derivative are not the full
   two-dimensional Jacobian equation. No new review of it is claimed here.
 - Do not repeat M1, BD-3, q3 fixed cells, ordinary-node classifications or
   arbitrary cancellation rows already covered on main.
-- Freshly review the nonmonic valuation-algebra basis/generator theorem and the heavy-prime Orevkov adapter before consuming them as certified restrictions.
+- Consume the reviewed nonmonic valuation-algebra basis/generator theorem and
+  heavy-prime Orevkov adapter only at their recorded conditional scopes.
 - After review, apply both local and global budgets to one source record and
   its actual retained ideal. Keep g=n=1 and nonmonic key-polynomial survivors.
 
-## New author packet
+## Reviewed linked packet and remaining source obligations
 
-The ramified-cycle, Morse/non-Morse, and low-cost quadratic files are one
-linked AUTHOR-PROOF packet, not independent receipts. Review the actual
-finite-map cycle/source adapter before consuming the local classifications;
-retain all source labels and do not append an anonymous unramified component.
-Higher-order/non-Morse cases, quotient points, the full nonmonic algebra and
-signed-face gaps remain live. No local symmetry is a global factorization.
+Luna review 165 passes this linked packet with scope: the actual branch
+divisor B must have a finite identification cycle under the recorded purity,
+curve-classification, Euler and Orevkov hypotheses. The local costs and
+quadratic filters are inputs, not a source contradiction. Preserve source
+labels; the surviving cycle, higher-order/non-Morse strata, and source
+coverage remain open. The packet is conditional, not an independent source
+contradiction: review the finite-map cycle/source adapter before consuming
+the local classifications, retain all source labels, and do not append an
+anonymous unramified component. Higher-order/non-Morse cases, quotient
+points, the full nonmonic algebra and signed-face gaps remain live. No local
+symmetry is a global factorization.
 
 ## Polynomial membership and multiplier continuation — author proofs
 

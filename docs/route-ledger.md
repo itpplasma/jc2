@@ -2431,3 +2431,63 @@ control, not a Keller source. The missing general step is to obtain the same
 data from the actual nonproper divisor and finite normalization of a
 hypothetical Keller pair, with certified paths, retained/missing labels and
 any projective source-boundary word.
+
+## R30 yellow-packet integration (review 165)
+
+The remaining coordinator-owned yellow packets were independently audited by
+Luna Max and are now frozen as scoped results. They are useful inputs, not
+terminal contradictions.
+
+**Nonmonic valuation algebra.** For the fixed finite-Laurent family
+`x=z^-2, y=z^-3+z+z^6 w`, review 165 passes the exact seven relations, the
+all-degree finite-generator construction (including
+`C[H,K,xK^2,yK^3,yHK,yH^2]` at `e=4`), and the polynomial residue and graded
+controls. The family is a localization/chart control; it does not realize a
+polynomial Keller source or exclude every pair in its algebra.
+
+**Heavy missing-prime refinement.** The repaired Euler statement and the
+Orevkov comparison pass conditionally: `e_j>N/2` gives `f_j=1`, another
+ramified component, a positive point defect, and `e_j<=N-r-1`. The first
+global gap is still the actual source-to-boundary package, and the remaining
+`N>=7`/positive-essential classes are not removed.
+
+**Morse/non-Morse and quadratic packets.** Review 165 passes the linked
+corank-one/Morse costs, the explicit cyclic-cusp controls, and the low-cost
+quadratic classification at their recorded finite-normalizer hypotheses. The
+deleted controls live on `A1 x G_m` or are non-Keller; higher-order germs and
+nontrivial quotient points remain live.
+
+**Ramified-only cycle.** For the actual finite-map branch divisor `B`, the
+reviewed purity, curve-classification and local-to-global monodromy argument
+forces a finite identification cycle under its explicit hypotheses and
+removes the recorded acyclic/heavy distributions. A cycle is still
+compatible with the source record; no filling or polynomiality contradiction
+has been obtained.
+
+**Branchwise pivot.** Under an existing normalized branch lift, the newest
+band first variation has coefficient `(M-k)R(alpha)`, with `k=M` the Euler
+resonance and a separate root-jet stratum when `R(alpha)=0`. This is a
+reviewed conditional pivot, not a branch-completeness or contact-capacity
+theorem.
+
+**All-branch periods and SC4 transfer.** Review 165 passes the 60 exact
+all-branch identities, the odd nonmonic period family, the positive-essential
+non-Keller control, and the conditional source-labelled transfer interface.
+The first unsupported bridge remains construction of source-labelled
+compactification/nonbounding data (or an equivalent Keller restriction) for
+an arbitrary source. These packets do not close the two red parents.
+
+## Nonmonic surface review 166--167
+
+The later Luna review of Astra's explicit nonmonic surface candidate is now
+integrated at its stated scope. It replays the all-support odd-pole algebra,
+the exact moment functional, the smooth open surface and reduced boundary,
+the `U^2` relation, localizations, fibre equations and the six-term
+Jacobian-span identity. The finite-normalizer/open-immersion adapter is valid
+for a hypothetical `J(P,Q)=1` pair with nonconstant boundary image.
+
+The first unsupported bridge is unchanged and is now explicit:
+`dP wedge dQ = dx wedge dy` must force both `P|E` and `Q|E` to be constant.
+The candidate does not exclude a Keller pair, establish arbitrary source
+coverage, or close the positive-essential endpoint. The non-Keller
+`(P*,Q*)=(xK^2,H)` control remains a control only.
