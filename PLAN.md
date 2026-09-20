@@ -18,8 +18,7 @@ rigorous noninvertibility certificate.
 ## Coordinator verdict
 
 The active architectures are native/trace, proper-power/RNS, one-source global
-gluing, the D-HG high-genus/infinity experiment, and an explicit counterexample
-lane. None is complete. **GREEN** means independently reviewed and usable at
+gluing, path E (high-genus/infinity), and path D (explicit counterexample construction). None is complete. **GREEN** means independently reviewed and usable at
 stated scope; **YELLOW** means viable but missing a source-uniform/legal bridge;
 **RED** is the first universal theorem still required. Current programme-level
 estimate: **about 25%** (rough range **15--35%**), planning metadata only.
@@ -106,10 +105,10 @@ one polynomial source `A^2` with `J=1`.
 - C4: compare one retained ideal, trace, discriminant, period, norm, or filling
   class from source polynomiality and boundary transport.
 
-### D-HG. High-genus / infinity experiment — YELLOW, red source bridges
+### E. High-genus / infinity experiment — YELLOW, red source bridges
 
-Package: `research/r30-general-polar-rules/path-d-high-genus-20260920/`;
-executable `dhg_exact.py`. Luna review 04 is
+Package: `research/r30-general-polar-rules/path-e-high-genus-20260920/`;
+executable `e_exact.py`. Luna review 04 is
 **INDEPENDENT-PASS-WITH-SCOPE**; controls are
 **EXACT-COMPUTATION-SCOPED**. The theorem is not a JC2 closure.
 
@@ -123,9 +122,9 @@ original-source provenance are separate geometric hypotheses.
 Sufficient chain and first unsupported arrows:
 
     actual reduced Keller plane
-      -> RED DHG-GENERIC: distinguished full jet class vanishes
-      -> REVIEWED D-HG1: unique generic logarithmic lift
-      -> RED DHG-SPECIAL: extension over every finite exceptional value
+      -> RED E-GENERIC: distinguished full jet class vanishes
+      -> REVIEWED E1: unique generic logarithmic lift
+      -> RED E-SPECIAL: extension over every finite exceptional value
            on a proper model of the same source
       -> conditional local-flow consumer: constant genus
       -> classical Chau: coordinate P -> polynomial inverse.
@@ -134,7 +133,7 @@ The controls `y^2=q^n+q+r` (nonzero full obstruction) and
 `y^2=q^n+r` (generic lift but unavoidable `1/r` pole) are localized etale
 sources, not polynomial Keller examples. Polynomial-in-Q interpolation is only
 a subtest unless `L(E)=span{1,Q}` is proved; transvections refute the bare
-invariant-cycle shortcut. Keep DHG-GENERIC and DHG-SPECIAL separate.
+invariant-cycle shortcut. Keep E-GENERIC and E-SPECIAL separate.
 
 ### D. Explicit counterexample lane — RED (historical label retained)
 
@@ -144,11 +143,10 @@ finite jets, row survivors, and nonconstant-J maps are controls only.
 
 ## Priority and execution
 
-For frontier invention: **A0**, **B0**, **C0**, then D-HG source bridges, then a
-real counterexample. For yellow execution: literal `q=3/q=5` Hermite closure;
+For frontier invention: **A0**, **B0**, **C0**, then **E** source bridges, then path **D** counterexample construction. For yellow execution: literal `q=3/q=5` Hermite closure;
 `H_+` membership/descent; source-to-cell adapters; retained-ideal transitions;
 source-labelled nonabelian filling/transport; characteristic-two profiles; and
-D-HG independent source-to-jet records with tracked denominators.
+E independent source-to-jet records with tracked denominators.
 
 Dead routes: highest-form-only both-polar exclusion; fixed-`(P,B)` descent;
 monic-key hypotheses without Keller input; beta/residue-only closure; finite-depth
@@ -160,7 +158,7 @@ global consumer.
 
 ## Model routing
 
-1. **Astra frontier machine:** invent on A0/B0/C0/D-HG or replace architecture;
+1. **Astra frontier machine:** invent on A0/B0/C0/E or replace architecture;
    never serve as its own reviewer.
 2. **Frontier Luna:** build exact context, run CAS, implement frontier ideas, and
    freeze candidates.
@@ -175,7 +173,7 @@ normal role. Keep publication cross-model policy separate from discovery.
 ## Cycle success
 
 Prefer: (1) full proof or explicit Keller counterexample; (2) a universal theorem
-removing A0/B0/C0 or completing D-HG; (3) a decisive mechanism with a finite
+removing A0/B0/C0 or completing E; (3) a decisive mechanism with a finite
 verification path; (4) a precise failure criterion that retires a major route;
 (5) rigorous review/implementation making an existing yellow candidate usable.
 More notes, degree searches, bounded eliminations, or compatible identities count
