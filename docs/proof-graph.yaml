@@ -4623,7 +4623,7 @@ nodes:
   lane: R27-G
   depends_on: [R30_Y2_MONIC_KEY_SURVIVOR_REPLAY, R30_Y2_NONMONIC_VALUATION_ALGEBRA]
   statement: "For the fixed m=2,e=4 nonmonic survivor algebra, the positive (2,3)-degree initial algebra has normalization defect only in degree nine; any constant-Jacobian pair in that algebra has weighted-degree gcd in <6,8,9>."
-  result: "Fresh Luna review 175 passes the all-support initial algebra, normality, corrected one-dimensional graded defect, common-power Jacobian argument, semigroup restriction, and the explicit non-Keller c^2/c^3 control."
+  result: "Luna reviews 175 and 178 pass the all-support initial algebra, normality, corrected one-dimensional graded defect, common-power Jacobian argument, semigroup restriction, exact replay, and the explicit non-Keller c^2/c^3 control."
   boundary: "This is a fixed-survivor source-degree restriction. It does not exclude coprime-power exponents at least two, the degree-nine root, arbitrary endpoints, or unrestricted JC2."
   files:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-positive-source-degree-initial-defect.md
