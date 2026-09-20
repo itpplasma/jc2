@@ -12,12 +12,10 @@ work and never promote an author result without fresh Luna review.
 
 ## Evidence already usable
 
-- **Source record.** Minimal-source reductions, finite normalization, the open
-  embedding `A^2 -> Y`, retained/missing primes, actual endpoint coverage and
-  trace/codifferent localization are independently reviewed.
-- **Trace dichotomy.** For `N>=2`, lower coordinate traces are regular at a
-  target height-one divisor iff no normalization branch is missing there
-  (M1/review 153). This is an equivalence, not an independent proof of JC2.
+- **Source record.** Minimal-source reductions, finite normalization, open embedding `A^2 -> Y`,
+  retained/missing primes, endpoint coverage and trace/codifferent localization are independently reviewed.
+- **Trace dichotomy.** For `N>=2`, lower coordinate traces are regular at a target divisor iff no
+  normalization branch is missing (M1/review 153); this equivalence is not an independent proof.
 - **Differential-hull residue.** The A0-04 differential saturation
   `H=D_A Cbar` has a reviewed local completion: a missing branch contributes
   an ordinary `F/O` normal sector, and an M1 pole yields a nonzero residue
@@ -25,12 +23,10 @@ work and never promote an author result without fresh Luna review.
   reviewed open-immersion, local `T=S[1/a]`, codifferent and height-one
   saturation adapter. The global annihilation step remains open; tangential
   derivatives can annihilate the normal class in total de Rham cohomology.
-- **A0 missing-curve realization.** A0/07--08 independently pass with scope:
-  the actual missing normalizations, socle residue degrees, generic normal
-  connections and finite-pushforward costalk calculations give the stated
-  `A^1` normalization and normal de Rham basis, conditional on the A0-05
-  saturation/no-point-submodule input. Extension across exceptional points
-  and restricted-primitive vanishing remain open.
+- **A0 missing-curve realization.** A0/07--08 independently pass with scope: missing
+  normalizations, socle degrees, normal connections and finite-pushforward
+  costalks give the `A^1` normalization/basis, conditional on A0-05; extension
+  across exceptional points and restricted-primitive vanishing remain open.
 - **A0 trace frame.** A0/09--10 independently pass with scope: the polynomial
   trace-dual frame, ramification residue class, and discriminant pairing are
   valid under the reviewed codifferent/saturation adapter. The restricted
@@ -55,11 +51,10 @@ work and never promote an author result without fresh Luna review.
   to target membership of the canonical potential, with a finite degree
   cutoff and a valid source-field/right-inverse consumer. The proper-power
   RNS residual has not been shown to force that annihilator.
-- **Angular-module classification.** B0/15--16 independently pass with
-  scope: for `S=-sxy+a(xy)N+Phi(N)`, the finite `X`-orbit cases are classified
-  in all degrees, and an exact infinite-orbit non-Keller control defeats
-  support/divergence shortcuts. The first universal gap is unchanged: no
-  adapter puts an arbitrary coupled RNS potential in this restricted module.
+- **Angular-module classification.** B0/15--16 independently pass with scope: all finite
+  `X`-orbit cases for `S=-sxy+a(xy)N+Phi(N)` are classified, and an exact
+  infinite-orbit non-Keller control defeats support shortcuts. No adapter puts
+  an arbitrary coupled RNS potential in this restricted module.
 - **Native/RNS filters.** Mixed-sign pruning, recurrence/resonance,
   approximate-root and deep-jet screens, the Hamiltonian image sieve and
   saturated-seed Poisson-content lemma pass at their stated scopes. R17's
