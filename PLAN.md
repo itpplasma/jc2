@@ -1,5 +1,5 @@
 # JC2 live plan
-Updated 20 September 2026 at `main@b3bd5468`. **Unrestricted JC2 is OPEN.**
+Updated 20 September 2026 at `main@fded363b`. **Unrestricted JC2 is OPEN.**
 This is the sole live strategy/task dashboard. `docs/proof-graph.yaml` records
 evidence and dependencies; `docs/route-ledger.md` records dead ends, controls
 and route history; `AGENTS.md` governs model routing. Fetch current `main` before acting. A newer mathematical discovery overrides this plan only after its scope and first unsupported implication are recorded.
@@ -18,9 +18,8 @@ Color convention:
 - **RED** = the first genuinely universal theorem still needed for that route.
 Current programme-level estimate: **about 25%** (rough range **15--35%**),
 planning metadata only. Move it sharply only when a red parent is removed.
-Prior-art/novelty status is tracked separately in
-`docs/state-of-art-and-novelty.md`: a green proof node may be classical or an
-independent rederivation, and a candidate-original statement may still be open.
+Prior-art/novelty is tracked in `docs/state-of-art-and-novelty.md`; green nodes
+may be classical rederivations and candidate-original statements may remain open.
 ## Secure foundations
 1. **GREEN — actual nonproper-source setup.** Reviewed reductions supply the
    finite normalizer/source record, retained and missing divisors, and an actual
@@ -121,6 +120,10 @@ Three viable mechanisms are currently distinct:
   automatic: later tied rows can introduce a new transverse generator. See
   `frontier-rns-saturated-seed-20260920/` and
   `frontier-rns-generator-graph-20260920/`.
+  The independently reviewed Hamiltonian image sieve adds the necessary
+  condition `1-J(U,V)\in J(H,B)` and explicit low/resonant coefficient
+  annihilators, but does not supply the missing legal peel; see
+  `frontier-rns-e-cokernel-sieve-20260920/`.
 - **B3 submersion-coupled / polar-time route.** The complete smallest `q=3`
   cell has strong projective-polar and repeated-root restrictions. Surviving
   critical-free sources should be consumed by the R28 rational-time,
@@ -212,11 +215,9 @@ global consumer.
    literature leads on bounded self-contained subproblems. Luna reviews every
    output before it becomes repository evidence.
 
-If a well-defined execution task repeatedly defeats serious Luna attempts on
-both machines, freeze the exact dependency and escalate that execution task to
-Astra. This restriction does **not** apply to new proof architecture: invention
-is Astra's normal role.
-## Success criterion for each cycle
+Escalate an execution task only after repeated Luna failure; new proof
+architecture is Astra's normal role.
+## Cycle success
 Prefer, in order:
 1. full-scope proof or explicit Keller counterexample;
 2. a universal theorem that removes A0, B0 or C0;
@@ -226,5 +227,4 @@ Prefer, in order:
 5. rigorous implementation/review that makes an existing yellow candidate
    usable.
 
-More notes, larger degree searches, bounded eliminations or additional
-compatible identities are not progress unless they change the final frontier.
+More notes, degree searches, bounded eliminations, or compatible identities count only when they change the final frontier.

@@ -302,6 +302,17 @@ nodes:
   - research/r17-rns-terminal-solver-20260917/scripts/check_rns.py
   checker: research/r17-rns-terminal-solver-20260917/scripts/check_rns.py
 
+- id: RNS_HAMILTONIAN_IMAGE_SIEVE
+  status: CONDITIONAL-REVIEWED-CANDIDATE
+  review: research/r30-general-polar-rules/frontier-rns-e-cokernel-sieve-20260920/01-e-cokernel-sieve-review.md
+  depends_on: [RNS_RECTANGULAR_RESIDUAL]
+  statement: For the proper-power RNS residual form with H=x^u y^v, the Keller identity implies 1-J(U,V) lies in the polynomial Hamiltonian image J(H,C[x,y]); hence all low and resonant monomial coefficients of 1-J(U,V) vanish, and the coupled W recurrence holds at the stated ordering.
+  result: Necessary source-polynomial sieve and exact recurrence independently checked at scope.
+  boundary: Does not force a legal centralizer peel, a polynomial mate, generator-graph termination, or any unrestricted RNS/JC2 conclusion. The degree-balance suffix remains conditional.
+  files:
+  - research/r30-general-polar-rules/frontier-rns-e-cokernel-sieve-20260920/01-e-cokernel-sieve-scoped.md
+  - research/r30-general-polar-rules/frontier-rns-e-cokernel-sieve-20260920/01-e-cokernel-sieve-review.md
+
 - id: R17_RNS_SPARSE_COMPONENT_EXCLUSION
   status: AUTHOR-PROOF
   review: pending
