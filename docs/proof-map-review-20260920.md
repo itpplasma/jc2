@@ -42,7 +42,7 @@ mathematical statuses. `PLAN.md` is the live task queue.
 │
 ├── 🟡 ATTACK C — NONABELIAN COMPLEMENT MONODROMY
 │   │
-│   ├── 🟡 abelian complement ⇒ automorphism (author/refereed; Luna pending)
+│   ├── 🟢 abelian complement ⇒ automorphism (independent PASS-WITH-SCOPE)
 │   ├── 🟡 C1–C5 actual-cover conditions (author)
 │   ├── 🟡 generation bound
 │   │         r Σ m'_i κ_i ≥ μ-1                  (Luna pending)
