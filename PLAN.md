@@ -80,16 +80,23 @@ original-source module with bounded corrected transport. These strengthen the
 finite/bounded side but do not force horizontality of the nonzero residue
 quotient or a universal polynomial repair.
 
-Fresh C0/14 is **AUTHOR-PROOF** and now requires one focused review. It claims
-an all-fibre polynomial differential interpolation theorem: every C[P]-linear
-map on a finite saturated source module has a finite-order polynomial
-D_q-differential realization, with an explicit Bezout order bound. If this
-passes, retire **polynomial differential representability itself** as a
-source-forcing mechanism—it realizes zero and nonzero Lambda alike. The
-changed target is stricter: left divisibility by D_q in the relative
-differential-operator algebra, or an actual bounded primitive/connection on
-the nonzero-residue quotient. Attack that quotient, not a known solvable
-kernel, raw stability, or mere existence of a global finite-order operator.
+Fresh C0/14--15 are **AUTHOR-PROOF** and require one focused paired review.
+Packet 14 claims every C[P]-linear map on a finite saturated source module has
+a finite-order polynomial D_q-differential realization. Packet 15 then uses
+formal adjunction to produce a SINGLE polynomial multiplier reaching arbitrary
+relative classes and computes the exact transported bounded defect:
+
+    ell_q([C_(b,u) dq]) = -h(P) Lambda(g).
+
+If these proofs pass, retire **polynomial differential representability,
+single-multiplier cohomology access, and changing the interpolation to force
+left D_q-divisibility** as source-forcing mechanisms. Packet 15 shows the
+last operation is possible exactly when the prescribed relative classes are
+already zero. Algebraic access to a nonflat class is no longer the gap; the
+decisive missing theorem is an INDEPENDENT whole-plane identity forcing the
+nonzero moment in (7.4) to vanish, or a materially different source
+obstruction. Attack that exact class, not a known solvable kernel, raw
+stability, higher operator order, or another interpolation.
 
 Entry conditions: preserve ordinary versus reflexive fractional products,
 complete unramified missing points, all residue fields, and the precise
