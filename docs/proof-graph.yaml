@@ -6921,6 +6921,47 @@ blocked_inferences:
   files:
   - research/r30-general-polar-rules/frontier-e4-conductor-defect-20260920/01-conductor-root-extraction-falsifier.md
 
+- id: R30_RNS_ANGULAR_PROJECTION_BOUNDARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: fresh Luna review, 20 September 2026
+  lane: R30-B0
+  statement: >-
+    For a proper-power RNS pair, normalized cyclic projections obey the exact
+    character-dependent Keller bracket identity; the zero-character periodic
+    branch is excluded using the polynomial-plane kernel and the origin, while
+    the proposed period/support closure fails in the resonant aperiodic sector.
+  result: >-
+    The determinant factor is k-(a-b); nonselected components are in C[P]
+    only under the reviewed plane-kernel theorem, and the degree contradiction
+    is valid when the H^s corner is nonselected. The congruence step
+    d|r*omega(H) => d|omega(H) or d|a-b is false when (d,r)>1.
+  boundary: >-
+    This does not prove that an RNS survivor has a nontrivial period or
+    violates its support lattice. The full coupled rows must still exclude
+    the angularly aperiodic/resonant sector.
+  depends_on: [R30_RNS_GENERATOR_COMPRESSION_GAP]
+  files:
+  - research/r30-general-polar-rules/frontier-rns-angular-period-20260920/01-angular-projection-boundary-reviewed.md
+
+- id: R30_ENDPOINT_COLLISION_FILTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: fresh Luna review, 20 September 2026
+  lane: R30-C0
+  statement: >-
+    In the explicitly polynomialized endpoint chart, a nonzero root-of-unity
+    collision difference forced by local invertibility is a Laurent monomial;
+    the m=2,e=4 control leaves n_s=1 and one-term jets.
+  result: >-
+    The divided-difference calculation and its local collision contradiction
+    replay under the stated chart and polynomial-slice hypotheses.
+  boundary: >-
+    The actual missing-divisor construction has not supplied this chart with
+    G in C[z,w]^2, d=1 and the actual e, and the filter does not connect the
+    central curve to the retained ideal. No C0 or JC2 conclusion follows.
+  depends_on: [R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA]
+  files:
+  - research/r30-general-polar-rules/frontier-e4-boundary-collision-20260920/01-boundary-collision-filter-reviewed.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR

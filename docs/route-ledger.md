@@ -3492,3 +3492,25 @@ band, but a degree-one band interpolates them. These controls do not close q3
 or JC2; the remaining bridge is a source-uniform native support/degree
 theorem. See the two review packets under
 `research/r30-general-polar-rules/`.
+
+## Angular projection boundary (20 September 2026)
+
+The normalized cyclic projection for a proper-power RNS pair is exact: a
+nonselected character has zero bracket with the invariant component, and the
+selected character has the Keller bracket. With the reviewed plane-kernel
+theorem, a nonselected component containing the `H^s` corner would force
+`r|s`. The proposed global conclusion is not valid: the congruence argument
+fails when the projection order shares a factor with `r`, leaving a resonant
+nonzero selected character. The zero-character branch is excluded at the
+origin, but the angularly aperiodic/resonant sector remains open. See
+`research/r30-general-polar-rules/frontier-rns-angular-period-20260920/`.
+
+## Polynomialized endpoint collision filter (20 September 2026)
+
+Under the explicit polynomialized endpoint chart, divided differences force any
+nonzero root-of-unity collision difference forced by local invertibility to be
+a Laurent monomial. The calculation is exact, but the actual-source adapter
+to a polynomialized chart is not reviewed, and the surviving one-term/`n_s=1`
+jets remain. This is a conditional collision filter only; it does not connect
+the central curve to the retained ideal or close C0. See
+`research/r30-general-polar-rules/frontier-e4-boundary-collision-20260920/`.
