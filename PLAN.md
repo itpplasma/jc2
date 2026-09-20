@@ -131,16 +131,27 @@ hence
 
 These are strong filters but do not close arbitrary corner size.
 
-Accordingly the **sole terminal B0 target** is now the same-source adjunction
-sign from B0/42--43:
+Accordingly the **sole terminal B0 target** remains the same-source
+adjunction sign from B0/42--43:
 
     ord_p(eta_i) <= ord_p(H_i)
 
 at every finite missing point, or an aggregate effective-divisor inequality
 with the same consequence. Either forces `R_fin<=0`, contradicting the
-reviewed positive lower bound above. The source boundary tree/literal RNS
-support must supply the sign; more contact-degree cancellation is not a
-terminal route.
+reviewed positive lower bound above.
+
+However this target is now sharply scoped by two reviewed falsifiers. The sign
+fails on a localized exact-Jacobian source, and there are honest polynomial
+literal-RNS pairs for every finite n with an actual cancellation factor and
+
+    J(P_n,Q_n)=1 mod f^n
+
+whose finite-missing adjunction defect is still positive. Therefore **no proof
+from boundary degree, one selected factor, or any fixed finite transverse
+Keller jet can work**. A closing proof must use the global polynomial identity
+`J(P,Q)=1` away from every selected factor, simultaneous relations among all
+factors, or the complete source boundary tree. More local/contact-degree
+cancellation is not a terminal route.
 
 The reviewed suffix is:
 
