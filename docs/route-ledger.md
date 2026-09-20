@@ -665,6 +665,13 @@ after legal weighted target shears the endpoint primitive equation has a pure
 `W^(ell-1)`. Thus the local leakage templates are exhaustively
 `ell=0` and `ell=1`.
 
+The 20 September Luna Max review independently passes packet 08 at this
+reduced/local scope. The indecomposability/centralizer step and the explicit
+`W^(ell-1)` Hamiltonian-image obstruction are valid, and the exact checker
+replays its representative kernels and sharp zeroth-jet controls. The first
+remaining q=3 implication is therefore native support for the surviving
+`ell=0,1` passports, not another deeper-jet case.
+
 ### Arbitrary-depth q=3 shadows kill bounded-depth closure
 
 Packet 09 constructs one fixed `q=3, ell=0` source with literal mates in

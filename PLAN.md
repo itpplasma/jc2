@@ -39,7 +39,9 @@ No intermediate milestone is the objective.
    The multiple-root residual-jet filter is also independently reviewed at
    reduced/local scope: `ell=0,1` weighted budgets and the sharp `(2,1,3)`
    double-root control pass after a non-vacuous checker repair. The literal
-   native support contradiction for the surviving passports remains open.
+   native support contradiction for the surviving passports remains open;
+   the separate packet-08 argument independently excludes `ell>=2` in the
+   same reduced local model.
 
 4. **Proper-power/RNS structure.** M2, signed/coupled RNS and upper-face control
    are real inputs. Repair rigidity proves that fixed-`(P,B)` corrections merely

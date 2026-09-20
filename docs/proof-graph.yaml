@@ -1297,6 +1297,21 @@ nodes:
   - research/r24-common-prefix/check_multiple_root_leakage_jet_filter.py
   - research/r24-common-prefix/review-20260920-luna-multiple-root-leakage-jet-filter.md
 
+- id: R24_DEEP_LEAKAGE_JET_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  lane: R27-A
+  owner: master
+  review: research/r24-common-prefix/review-20260920-luna-deep-leakage-jet-exclusion.md
+  depends_on:
+  - R24_MULTIPLE_ROOT_LEAKAGE_JET_FILTER
+  statement: "For the reduced local first-leakage model P0=W^(e+1)+W^ell*t^m with 0<=ell<e, every ell>=2 jet is impossible after legal lower-row target shears: P0 is indecomposable, ker(D0)=C[P0], and the Hamiltonian image is divisible by W^(ell-1) while the first Keller right side is a pure t power."
+  result: Luna Max independently passes the indecomposability/centralizer bridge and the W^(ell-1)-image obstruction at the stated reduced-local scope. The exact checker also passes representative kernel calculations and the sharp zeroth-jet controls.
+  boundary: Does not exclude the surviving ell=0,1 native passports, prove a literal RNS missing-mode theorem, address the immersed or odd-Delta endpoint branches, or prove JC2. The finite kernel checks are corroborating controls, not the universal argument.
+  files:
+  - research/r24-common-prefix/08-deep-leakage-jet-exclusion.md
+  - research/r24-common-prefix/check_deep_leakage_jet_exclusion.py
+  - research/r24-common-prefix/review-20260920-luna-deep-leakage-jet-exclusion.md
+
 - id: R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
   status: OPEN
   lane: R27-A
@@ -1308,8 +1323,9 @@ nodes:
   - R24_NATIVE_FIRST_UNABSORBABLE_ROW
   - R24_SIMPLE_LEAKAGE_COLLISION_RESONANCE
   - R24_MULTIPLE_ROOT_LEAKAGE_JET_FILTER
+  - R24_DEEP_LEAKAGE_JET_EXCLUSION
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
-  statement: Prove for arbitrary leakage in the strongest even-delta RNS sector that every surviving q=3 passport, retaining ramification jet parameters (e,ell) beginning with the sharp controls (1,0) and (2,1), has a literal lattice/congruence chain that reaches a forced outgoing native coefficient after the corresponding incoming mode leaves the source rectangle, or produces a nonzero total cokernel class Theta after allowed repairs. Then treat q=5 and deeper multiple-root jets ell>=2 if still necessary. Otherwise construct an indefinitely compatible native leakage family and identify the genuinely global datum that permits it.
+  statement: Prove for arbitrary leakage in the strongest even-delta RNS sector that every surviving q=3 passport, retaining the two possible ramification jets ell=0,1 beginning with the sharp controls (1,0) and (2,1), has a literal lattice/congruence chain that reaches a forced outgoing native coefficient after the corresponding incoming mode leaves the source rectangle, or produces a nonzero total cokernel class Theta after allowed repairs. Then treat q=5 under the same two-jet classification. Otherwise construct an indefinitely compatible native leakage family and identify the genuinely global datum that permits it.
   success_condition: A uniform missing-incoming-mode or g-adic propagation theorem excluding every nonzero leakage class, or a strict legal descent obtained from the same mechanism.
   falsification_condition: An explicit arbitrarily extendable literal native leakage family surviving the full row hierarchy without producing the derivative/cokernel obstruction.
 

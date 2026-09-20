@@ -599,6 +599,19 @@ R24_MULTIPLE_ROOT_LEAKAGE_JET_FILTER_LUNA_REVIEW:
     research/r24-common-prefix/review-20260920-luna-multiple-root-leakage-jet-filter.md: 00432618a4c079157990c8df15888bb0587a6673f2716cb066a02bc564c1ff33
   provenance: luna-independent-review
   result: PASS-WITH-SCOPE
+R24_DEEP_LEAKAGE_JET_EXCLUSION:
+  cap_seconds: 300
+  command:
+  - python3 research/r24-common-prefix/check_deep_leakage_jet_exclusion.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS deep leakage jets: ell>=2 image obstruction; representative kernels; sharp zeroth-jet controls'
+  files:
+    research/r24-common-prefix/08-deep-leakage-jet-exclusion.md: 96cb29809fb57d7242030cc9abc2342b7d762073359f43cc6cb4a2081a186268
+    research/r24-common-prefix/check_deep_leakage_jet_exclusion.py: 2066e5a314fa2314c61226dce5e5cb41909e9dcaebd5b0cd85f133e515081767
+    research/r24-common-prefix/review-20260920-luna-deep-leakage-jet-exclusion.md: 024c4cdb5455c188fd3ad2c4e7c4fde0d9b9303af8e074eabad70c83f5a4feaf
+  provenance: luna-independent-review
+  result: PASS-WITH-SCOPE
 R24_NATIVE_DEGENERATE_CUSP_CONTROL:
   cap_seconds: 300
   command:
