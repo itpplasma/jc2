@@ -68,6 +68,27 @@ when A0, B0 or C0 is removed or replaced by a strictly stronger universal
 parent. Local controls that imitate Keller jets without being Keller maps are
 evidence that the final bridge must be source-global and Keller-specific.
 
+## R17 three-lower-term exclusion review (20 September 2026)
+
+Fresh Luna Max review independently passes the exact three-lower-term RNS
+component theorem at its written scope. The replay returns 8961 assertions,
+including the torus eliminant, D=0 branch, all h-sign strata, the
+repeated-factor exception, axes, zero rows and scalar normalization. The
+result is now `INDEPENDENT-PASS-WITH-SCOPE`, not an unrestricted RNS result.
+The first unsupported bridge is still arbitrary full-support RNS data to at
+most three lower monomials or to the literal U2 source-line hypothesis.
+Four-or-more lower supports, arbitrary RNS emptiness and JC2 remain open.
+
+## R25 branch-monodromy consumer repair (20 September 2026)
+
+Fresh Luna Max review repairs `R25_GLOBAL_BRANCH_MONODROMY_CONSUMER` to a
+conditional interface. The named local and permutation controls replay, but
+the first unsupported implication is an unspecified same-map
+infinity/boundary relation forcing degree one or an exact source-realizable
+candidate. The required complete van Kampen/splice/Reidemeister--Schreier
+relation and its lift to the actual source-labelled monodromy are still
+open; abstract nonabelianity is not a contradiction.
+
 ## R24 one-step resonance increment (20 September 2026)
 
 An independent Luna Max review passes the one-step reduced-cokernel identity

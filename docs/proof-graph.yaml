@@ -349,14 +349,16 @@ nodes:
   checker: research/r17-rns-terminal-solver-20260917/scripts/check_mate_modules.py
 
 - id: R17_RNS_THREE_TERM_COMPONENT_EXCLUSION
-  status: AUTHOR-PROOF
-  review: research/r17-rns-terminal-solver-20260917/reviews/three-term-independent-review.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r17-rns-terminal-solver-20260917/reviews/three-term-luna-max-review.md
   statement: For arbitrary RNS parameters, either component with at most three nonconstant lower monomials is excluded with unrestricted mate degree. A reduced torus eliminant produces a native critical point except for one repeated-factor family; that family satisfies the literal U2 source-line lemma.
-  boundary: The closed rectangles and all axis, zero-determinant and repeated-factor strata are retained. Scoped independent PASS is recorded, but only the controller on main may promote the author-proof label. Arbitrary components with four or more lower monomials remain OPEN; no universal RNS exclusion is claimed.
-  review_note: Independent reviewer Ohm reconstructed the frozen candidate and the literal U2 source-line lemma; PASS at that exact scope, no project promotion.
+  result: Fresh Luna Max review reconstructs the eliminant, D=0 branch, all h-sign strata, repeated-factor exception, axes, zero rows and scalar normalization. The exact checker replay passes all 8961 assertions.
+  boundary: The theorem covers a northeast monomial with a,b>=2 and at most three nonconstant lower monomials in the closed rectangle, with unrestricted mate degree. The first unsupported bridge is arbitrary full-support RNS data to this sparse class or to the literal U2 source-line hypothesis; four-or-more lower supports and unrestricted RNS remain OPEN.
+  review_note: Independent Luna Max review 20 September 2026 gives INDEPENDENT-PASS-WITH-SCOPE. The frozen review does not claim arbitrary RNS emptiness or JC2.
   files:
   - research/r17-rns-terminal-solver-20260917/05-three-lower-term-theorem.md
   - research/r17-rns-terminal-solver-20260917/reviews/three-term-independent-review.md
+  - research/r17-rns-terminal-solver-20260917/reviews/three-term-luna-max-review.md
   - research/r17-rns-terminal-solver-20260917/scripts/check_three_term.py
   - research/r17-rns-terminal-solver-20260917/results/three-term-checks.json
   - research/general-pq-carry-20260911/r15/u2-arbitrary-degree-fibre/continuation/02-arbitrary-mixed-subring-classification.md
@@ -2136,12 +2138,16 @@ nodes:
   warning: Killing the selected meridian computes the wrong group. Generic support arithmetic, abstract transitivity, local fiber length, finite unit K-jets, selected-component Kummer root extraction, and pairwise target Bezout/conductor data are all separately controlled.
 
 - id: R25_GLOBAL_BRANCH_MONODROMY_CONSUMER
-  status: OPEN
+  status: SCOPE-REPAIR
   imported_from: docs/history/proof-graph-r25-global.yaml
-  review: pending
+  review: research/r25-terminal-algebraization/reviews/20260920-global-branch-monodromy-consumer-review.md
   depends_on:
   - R25_SAME_MAP_INFINITY_BRAID_RELATION
   statement: Use the special same-map infinity/boundary relation to force degree one or to specify an exact constructive candidate sufficiently rigid to test in C[x,y].
+  result: "Fresh Luna Max review repairs this to a conditional consumer: an explicitly computed complete same-map braid/splice/Reidemeister-Schreier relation must force the cyclic-kernel image to be intransitive or abelian, or produce a complete source-labelled branch-cycle passport for exact reconstruction."
+  boundary: The required same-map infinity relation has not been computed. Local saturation, abstract transitivity/nonabelianity and target-only controls do not imply degree one or source realizability; no JC2 conclusion follows.
+  files:
+  - research/r25-terminal-algebraization/reviews/20260920-global-branch-monodromy-consumer-review.md
 
 - id: R25_SIX_SHEET_BUDGET_COLLAPSE
   status: AUTHOR-PROOF-CONDITIONAL
