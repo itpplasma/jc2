@@ -5,6 +5,8 @@ Novelty: **NOVELTY-UNRESOLVED**. The arguments below are self-contained; no clas
 
 Live main immediately before creation: `d5a7c2025ce352f6c821dca47cccdfea2b12b47d`. Comparison from this lane's `dec41ba71e26579dd005ded3639607fa19f90c8e` changed no B0 source packet or proof input. Shared dashboards are not edited.
 
+Author correction after remote verification of commit `1e2a15c0f8b51256f338edbd00ea5847c38d41d3`: the shear-control coefficient in section 7 was mistyped as r(N-1); its correct numerator is rN-s. The complete theorem and proofs are unchanged. The corrected control now includes the actual target primitive and gcd reconstruction. Pre-correction main was refreshed to `c5ae7ee234081691982b232fa9fae36a1237cb63`; no concurrent change touched this file.
+
 ## 1. Quantified statement
 
 Let P,Q in B=C[x,y] satisfy J(P,Q)=1. Let r,s be positive integers and C=r+s. Write A=C[P,Q] and use Z,T for independent target variables. Define
@@ -184,7 +186,7 @@ More generally a newly exposed NATIVE polynomial seed f may be assigned target p
 3. Check (6)-(8) and the separate right-inverse argument. This is the actual companion construction missing for a generic approximate root.
 4. Check the completed-local argument coefficientwise, positivity of r,s, repeated roots of chi, and the exact finite coefficient set in (9).
 5. Automorphism control P=x, Q=y: S=-sxy, F=-sZT, eta=Z dT, h=Z, K=T; the construction returns U=Z,V=T.
-6. Shear control P=x, Q=y+x^N, N>=2: S=-sxy+r(N-1)x^(N+1)/(N+1). Replacing y by T-Z^N gives an explicit F in A; check (5)-(8) against the known inverse, rather than assuming the produced gcd has a chosen normalization.
+6. Shear control P=x, Q=y+x^N, N>=2: the CORRECT potential is S=-sxy+(rN-s)x^(N+1)/(N+1). Replacing y by T-Z^N gives F=-sZT+N(r+s)Z^(N+1)/(N+1). Then eta=-N Z^N dZ+Z dT, h=Z, sigma=-N Z^(N-1)dZ+dT, K=T-Z^N. With lambda=1 and c_0=0 the construction returns the actual inverse (Z,T-Z^N). Differentiating S directly checks the corrected coefficient; no CAS replay is claimed.
 7. Rational Keller control: the polynomial-coefficient gcd/curve argument and the existence of a regular completed source point fail at genuine finite poles. It is not covered.
 8. The one-seed and aperiodic RNS controls do not have J=1, so neither the gcd preservation nor the finite-spectrum membership conclusion may be imported for them.
 
