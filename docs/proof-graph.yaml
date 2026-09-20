@@ -9791,8 +9791,9 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/05-luna-review-two-component-common-slope.md
 
 - id: UNBLOCK_20260920_MONODROMY_TWO_COMPONENT_TORUS_LINK_SUBCLASS
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/13-luna-review-two-component-torus-link-subclass.md
+  cross_model_review: research/unblock-round-20260920/boundary-torsion/14-sol-cross-review-two-component-torus-link-subclass.md
   lane: UNBLOCK-TOPO
   depends_on:
   - UNBLOCK_20260920_MONODROMY_TWO_COMPONENT_COMMON_SLOPE
@@ -9803,16 +9804,17 @@ nodes:
     retained fixed sheets but has an unfilled-orbit H_1 quotient, so it
     violates retained normal generation.
   result: >-
-    This is an exact marked target subclass calculation and a
-    reusable obstruction under the complete-divisor/peripheral-adapter
-    hypotheses. It does not classify arbitrary common-slope factorizations.
+    This is an exact marked target subclass calculation and a reusable
+    obstruction for a complete divisor target-equivalent to D_3 when the
+    source-labelled degree-three action matches it. It does not classify
+    arbitrary k, degree, or common-slope factorizations.
   boundary: >-
     The note is not an actual polynomial Keller source and the universal
-    marked peripheral presentation/gluing theorem remains open. Infinity
-    framing and the Fox/Reidemeister--Schreier calculation require fresh
-    cross-review.
+    marked peripheral presentation/gluing theorem remains open. The
+    calculation does not supply a source adapter for arbitrary maps.
   files:
   - research/unblock-round-20260920/boundary-torsion/13-luna-review-two-component-torus-link-subclass.md
+  - research/unblock-round-20260920/boundary-torsion/14-sol-cross-review-two-component-torus-link-subclass.md
 
 - id: UNBLOCK_20260920_COVER_RANK_INTERSECTION_IDENTITY
   status: INDEPENDENT-PASS-WITH-SCOPE

@@ -1,6 +1,6 @@
 # Luna review: two-component common-slope torus-link subclass
 
-20 September 2026. **LUNA RESULT; AUTHOR-LEVEL SUBCLASS, FRESH CROSS-REVIEW REQUIRED.**
+20 September 2026. **LUNA/SOL PASS-WITH-SCOPE; SUBCLASS ONLY.**
 
 This is a concrete source-labelled calculation for a narrow two-component
 common-slope family. It is not the universal C incompatibility theorem.
@@ -32,7 +32,8 @@ Then `z` acts trivially. The `a`-meridian fixes sheet `3`, and the `b`-meridian
 fixes sheet `1`, so C2 holds. The unfilled peripheral orbits are `{1,2}` for
 `a` and `{2,3}` for `b`.
 
-The marked meridional-link filling calculation gives
+The marked meridional-link filling calculation gives, for this displayed
+`k=3`, degree-three action,
 
     dim_Q H_1(H/N_fix;Q) >= 2,
 
@@ -43,15 +44,17 @@ hypotheses are unavailable for the abstract action.
 
 ## Scope
 
-This excludes the displayed action, and conditionally excludes a complete
-nonproper divisor target-equivalent to `D_k` whenever the full source-labelled
-peripheral adapter and source filling hypotheses hold. It does not cover an
-arbitrary two-component common-slope curve, an additional target component,
-or a target-only permutation action without a polynomial source adapter.
+This excludes the displayed degree-three action, and conditionally excludes a
+complete nonproper divisor target-equivalent to `D_3` when its source-labelled
+peripheral and retention data identify with that action. It does not exclude
+`D_k` for arbitrary `k` or covering degree, an arbitrary two-component
+common-slope curve, an additional target component, or a target-only
+permutation action without a polynomial source adapter.
 
 **First unsupported implication:** an arbitrary admissible two-component
-Jelonek--Chau divisor has this marked presentation and retains the same filling
-quotient. The universal C theorem remains open.
+Jelonek--Chau divisor has this marked presentation and a source-labelled
+degree-three action with the same filling quotient. The universal C theorem
+remains open.
 
 ## Finite replay
 
