@@ -23,3 +23,7 @@ Degree-342 Burau cover (note 09): < ab, c > and < b^-1abc, b > are transitive, b
 ## 4. Caveats
 
 The colliding pairs and third meridians are read off the relators of the certified unsimplified presentation (note 07); the transport of the third meridian at cusp 2 is fixed by the product invariance, an author step. (K) is necessary, not sufficient. For k >= 5 the same condition needs the explicit braid monodromy of the (r, r+1) curve, which the certified pipeline provides.
+
+## 5. Correction (21 September, after the other coordinator's reading of Kaliman 1993)
+
+Kaliman's theorem supplies a *changed* target coordinate whose fibres are irreducible, not irreducibility of the fibres of the fixed coordinate P = u of the pencil used above. Section 1 therefore proves (K) only for that transformed pencil; applying it to the fixed vertical pencil of the (3,4) curve requires a transport statement that is not proved here. The degree-342 exclusion of section 2 is accordingly CONDITIONAL on that transport; its unconditional exclusion rests on the Euler/H_2 condition of note 09. The scans of section 3 remain exact computations of the fixed-pencil condition, to be read as conditional filters. The repository's exact wording of Kaliman's statement (docs/literature.md) governs.
