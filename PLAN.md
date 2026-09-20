@@ -7,18 +7,14 @@ evidence and dependencies; `docs/route-ledger.md` records dead ends, controls
 and route history; `AGENTS.md` governs model routing. Fetch current `main`
 before acting. A newer mathematical discovery overrides this plan only after its
 scope and first unsupported implication are recorded.
-
 ## Full-scope objective
-
 Either prove every `P,Q in C[x,y]` with `J(P,Q) in C*` is a polynomial
 automorphism, including the inverse identities in `docs/target.md`, or exhibit
 an explicit characteristic-zero polynomial Keller nonautomorphism with a
 rigorous noninvertibility certificate.
 
 No intermediate milestone is the objective.
-
 ## Coordinator verdict
-
 The programme now has **three serious proof architectures**, plus the explicit
 counterexample lane. None is complete.
 
@@ -36,9 +32,7 @@ status.
 
 The estimate should move sharply only when a red parent is removed, not because
 more bounded cases or compatible identities are accumulated.
-
 ## Secure foundations
-
 1. **GREEN — actual nonproper-source setup.** Reviewed reductions supply the
    finite normalizer/source record, retained and missing divisors, and an actual
    missing endpoint over a finite target value. Every final argument must attach
@@ -57,10 +51,10 @@ more bounded cases or compatible identities are accumulated.
    both-polar valuations. Highest weighted forms alone do **not** exclude the
    both-polar class; an exact control refutes that shortcut.
 
-4. **GREEN — R24 terminal machinery at scoped hypotheses.** The transverse
-   recurrence, ramification/leakage dichotomy, simple-root resonance,
+4. **GREEN — R24 final-stage machinery at scoped hypotheses.** The transverse
+   recurrence, ramification/residual-class dichotomy, simple-root resonance,
    multiple-root filters and deep-jet exclusion have independent passes.
-   `ell>=2` is excluded in the reduced local leakage model. The primitive
+   `ell>=2` is excluded in the reduced local residual-class model. The primitive
    `(1,2)`, even-`u`, maximal-span squarefree sector also has an independently
    reviewed polynomial approximate-root assembly through the required rows
    (`660/660` exact replay). What is not proved is the source-uniform native
@@ -78,11 +72,8 @@ more bounded cases or compatible identities are accumulated.
    power-sum cancellation, and fixed-`(P,B)` repair can imitate much of the
    desired structure without proving JC2. The final step must therefore use a
    genuinely Keller-specific and source-global invariant.
-
 ## Viable proof tracks
-
 ### A. Native Keller / trace endgame — YELLOW, red parent A0
-
 **Red parent A0:** prove that an actual Keller source cannot support the M1
 lower-trace pole, equivalently exclude every surviving missing valuation by a
 Keller-specific global argument.
@@ -98,20 +89,18 @@ Live subroutes:
   obstruction. Source/normalizer data alone do not force them.
 - **A3 trace/retained-ideal route:** combine source multiplication,
   trace/codifferent data, symbolic retained ideals and compactification/global
-  information. Smooth-divisor local exactness by itself cannot kill a pure
+  information. Smooth-divisor local exactness by itself cannot exclude a pure
   trace pole.
 
 A universal theorem ruling out all missing valuations is much more valuable
 than further casework.
-
 ### B. Proper-power / RNS endgame — YELLOW, red parent B0
-
-**Red parent B0:** turn the reviewed terminal/RNS structure into either a
+**Red parent B0:** turn the reviewed final-stage/RNS structure into either a
 literal native support contradiction or a legal polynomial descent.
 
 Three viable mechanisms are currently distinct:
 
-- **B1 native leakage/Hermite chain.** Close the surviving `q=3`, `ell=0,1`
+- **B1 native residual-class/Hermite chain.** Close the surviving `q=3`, `ell=0,1`
   passports in literal native support, then `q=5` and remaining passports as
   needed. A degree-dependent last-row/Hermite theorem is allowed; a fixed-depth
   theorem is not enough because the arbitrary-depth shadow control survives.
@@ -127,9 +116,7 @@ Three viable mechanisms are currently distinct:
 
 The reviewed fixed-`(P,B)` correction only recovers the original mate up to
 target shear and is **not** a descent.
-
 ### C. One-source global gluing / monodromy endgame — YELLOW, red parent C0
-
 **Red parent C0:** show that all locally legal retained/missing records cannot
 coexist on one polynomial source `A^2` with `J=1`.
 
@@ -139,7 +126,7 @@ The most viable consumers are:
   two-section and branch-separated identities to a global selector/transition
   contradiction.
 - **C2 source-labelled monodromy/filling:** abelian and nilpotent/subnormal
-  cases are already dead. Attack the remaining nonnilpotent/nonaffine
+  cases are already dead. Analyze the remaining nonnilpotent/nonaffine
   monodromy using the actual transported retained words and infinity relations,
   not anonymous cover data.
 - **C3 affine characteristic-two residual:** the reviewed affine route is
@@ -153,17 +140,13 @@ The most viable consumers are:
 
 Do not assemble a synthetic source by mixing compatible pieces from unrelated
 control examples.
-
 ### D. Explicit counterexample lane — RED
-
 Remain open to a characteristic-zero polynomial Keller nonautomorphism. A
 candidate must satisfy `J in C*` globally in the original polynomial ring and
 have a rigorous noninvertibility certificate. Localized/formal systems,
 finite-jet solutions, row-system survivors and nonconstant-J maps are controls,
 not counterexamples.
-
 ## Priority order
-
 For frontier invention, prefer the first item that can remove a red parent:
 
 1. **A0:** a universal Keller-specific trace/valuation contradiction.
@@ -176,15 +159,13 @@ For frontier invention, prefer the first item that can remove a red parent:
 
 For execution/refinement work, highest-value yellow tasks are:
 
-- literal `q=3`/`q=5` native leakage-Hermite compatibility;
+- literal `q=3`/`q=5` native residual-class/Hermite compatibility;
 - the algebraic membership/descent status of the reviewed `H_+`;
 - source-to-normalized-cell adapters for the submersion/polar-time route;
 - retained symbolic-ideal base change and global section transitions;
 - complete source-labelled filling/transport for nonabelian monodromy;
 - characteristic-two residual profiles.
-
 ## Dead routes that must not be reopened unchanged
-
 - both-polar exclusion from highest weighted forms alone;
 - fixed-`(P,B)` RNS repair/descent inside `C[P,B]`;
 - forcing coprime/low-index monic-key hypotheses from source-normalizer data
@@ -199,9 +180,7 @@ For execution/refinement work, highest-value yellow tasks are:
 A retired route may return only if the new argument changes the failed
 hypothesis, supplies a new source adapter, or names a genuinely different
 global consumer.
-
 ## Model routing
-
 1. **Astra frontier machine:** invent on A0/B0/C0 or replace the architecture.
    Astra is not mainly a critic and does not need Luna failure before pursuing
    new proof architecture. It may rewrite this plan after a real discovery.
@@ -218,9 +197,7 @@ If a well-defined execution task repeatedly defeats serious Luna attempts on
 both machines, freeze the exact dependency and escalate that execution task to
 Astra. This restriction does **not** apply to new proof architecture: invention
 is Astra's normal role.
-
 ## Success criterion for each cycle
-
 Prefer, in order:
 
 1. full-scope proof or explicit Keller counterexample;
