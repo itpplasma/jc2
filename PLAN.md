@@ -20,6 +20,10 @@ Revision source: `583dad5e8fcb21267a2886e8d95ecd48eb44ea46`, with the arriving A
 | **E** | Full logarithmic obstruction; reviewed generic-lift/monodromy, symmetry, polarization and projective-motion consumers; scoped integral-direction rigidity; source-global finite-pole lattice \(\mathfrak M=I_M^{-1}(A^\vee)^2\) with valuation \(1-2e_E\) | First cover E14's missing strata (constant residue, no regular direction, both-polar, intersections, infinity); then prove finite-lattice stability yields a bounded infinity repair/vanishing filtered class. Finite stability alone is insufficient |
 | **D0** | Exact decoder and independently reviewed two-layer, balanced three-layer, reflection-odd and monic-family exclusions; scoped unit-power fibre divisibility/monodromy/collision theorem; reviewed reduction to nonproper étale maps \(S(n,n,1)\to\mathbf A^2\) | Construct a pair outside the applicable exclusions, or exclude the remaining pseudo-plane map; the unit-power restriction-degree bridge and all-family coverage remain open |
 
+The D0 multiple-fibre packet now has an independent scoped pass: the
+class-group argument forces a retained companion over its image. Its cubic
+branch-pattern consequence remains conditional on the separate D0/23 review.
+
 A scoped PASS certifies its theorem, not unresolved upstream applicability. A0/C0/E share dependencies; these rows are not independent success probabilities. Do not infer distance to proof from the number of green nodes, commits, failed ansatzes, or an uncalibrated percentage.
 
 ## Active research priorities

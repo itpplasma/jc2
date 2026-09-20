@@ -8677,6 +8677,27 @@ blocked_inferences:
   - research/frontier-parallel-20260920/D0/20-unit-power-degree-and-monodromy.md
   - research/frontier-parallel-20260920/D0/20-unit-power-degree-and-monodromy-luna-review.md
 
+- id: R30_D0_MULTIPLE_FIBRE_RETAINED_COMPANION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/D0/24-multiple-fibre-retained-companion-luna-review.md
+  lane: D0
+  depends_on: [X2_SURFACE_DECODER]
+  statement: >-
+    In the D0 pseudo-plane terminal setup, the multiple-fibre line has
+    class-group class generating Cl(X_n)=Z/nZ and its immersed image has
+    normalization degree one. It cannot be the sole retained prime over its
+    target image; a second retained companion is forced.
+  result: >-
+    The localization/class-group computation, normalization-degree argument,
+    and principal-divisor contradiction pass at scope.
+  boundary: >-
+    The cubic consequences require the separate D0/23 branch-pattern theorem,
+    which remains unreviewed. The image curve is not shown nonproper and D0 or
+    JC2 is not closed.
+  files:
+  - research/frontier-parallel-20260920/D0/24-multiple-fibre-retained-companion.md
+  - research/frontier-parallel-20260920/D0/24-multiple-fibre-retained-companion-luna-review.md
+
 - id: R30_E_STABLE_FINITE_POLE_LATTICE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/E-GENERIC/16-luna-review-stable-finite-pole-lattice.md
