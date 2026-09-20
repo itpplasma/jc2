@@ -7912,6 +7912,27 @@ blocked_inferences:
   - research/frontier-parallel-20260920/B0/10-continuation-integration-and-exact-gap.md
   - research/frontier-parallel-20260920/B0/11-luna-review-continuation.md
 
+- id: R30_E_POLARIZED_RAMIFICATION_CONSUMER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/06-luna-review-polarization.md
+  lane: R30-E
+  depends_on: [R30_E_LOGARITHMIC_LIFT_OBSTRUCTION, R30_IRREDUCIBLE_FIBER_GENUS_FILTER]
+  statement: >-
+    On a geometrically integral genus-at-least-two generic fibre with constant
+    affine units and nowhere-zero dq, the pole-line-bundle class has infinite
+    order; a regular horizontal lift with the stated polarized behaviour would
+    make it torsion, giving a contradiction.
+  result: >-
+    The complete pole and ramification divisors, quotient/norm argument,
+    principal-parts pairing and square-root connection pass at scope.
+  boundary: >-
+    No actual polynomial Keller source is shown to produce the required lift
+    or vanishing class. Genus zero/one, non-geometric and dq=0 strata remain
+    outside scope.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/05-polarization-and-ramification-obstruction.md
+  - research/frontier-parallel-20260920/E-GENERIC/06-luna-review-polarization.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR

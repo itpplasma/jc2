@@ -4017,6 +4017,18 @@ consumer is source-compatible under its stated spreading hypotheses, but no
 actual Keller source has yet been shown to produce the required lift; genus
 zero and automorphism strata remain uncovered.
 
+## E polarized ramification consumer (20 September 2026)
+
+`research/frontier-parallel-20260920/E-GENERIC/05-polarization-and-ramification-obstruction.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/E-GENERIC/06-luna-review-polarization.md`.
+For a geometrically integral genus-at-least-two generic fibre with
+`O(U)^*=C` and nowhere-zero `dq`, the pole-line-bundle divisor class has
+infinite order; a regular horizontal lift with the packet's polarized
+behaviour would make the same class torsion. The source-global producer for
+that lift or vanishing condition is not proved. Genus zero/one, non-geometric
+fibres and `dq=0` strata remain outside scope.
+
 ## A0 global missing-curve realization (20 September 2026)
 
 The A0/07 packet has an independent `PASS-WITH-SCOPE` in
