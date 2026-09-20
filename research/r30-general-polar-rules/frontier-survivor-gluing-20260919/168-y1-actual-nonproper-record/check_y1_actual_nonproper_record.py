@@ -132,6 +132,12 @@ def main() -> None:
     assert sp.expand(sp.discriminant(W**2 + W - U * V, W) - (1 + 4 * U * V)) == 0
     assert sp.expand((2 * W + 1) - sp.diff(W**2 + W - U * V, W)) == 0
     assert sp.expand((W + (-W - 1)) + 1) == 0  # Tr(W)=-1.
+    W_conjugate = -W - 1
+    trace_x = U + U
+    trace_y = sp.together(W / U + W_conjugate / U)
+    assert sp.expand(trace_x - 2 * U) == 0
+    assert sp.simplify(trace_y + 1 / U) == 0  # Tr(y)=Tr(W/U)=-1/U.
+    assert sp.simplify(U * trace_y + 1) == 0
 
     record = json.loads(INPUT.read_text(encoding="utf-8"))
     validate_record(record)
@@ -174,7 +180,14 @@ def main() -> None:
         "filling_quotient": "1",
         "cover_degree": 2,
         "monodromy": {"a": "identity", "b": "transposition"},
-        "trace": {"Tr(1)": 2, "Tr(W)": -1, "different": "2W+1"},
+        "trace": {
+            "Tr(1)": 2,
+            "Tr(W)": -1,
+            "Tr(x)": "2U",
+            "Tr(y)": "-1/U",
+            "coordinate_trace_pole": "U=0 (missing-value line)",
+            "different": "2W+1",
+        },
         "source_complement_H2_rank": 1,
         "full_source_H2_rank": 0,
         "source_mutation_rejected": source_mutation_rejected,

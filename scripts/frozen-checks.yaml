@@ -2965,10 +2965,10 @@ R30_Y1_ACTUAL_NONPROPER_SOURCE_RECORD_CONTROL:
   date: '2026-09-20'
   expect: PASS_EXACT_ACTUAL_NONPROPER_SOURCE_RECORD_WITH_SCOPE
   files:
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/168-y1-actual-nonproper-record.md: b79db3192e3220e33bc82c5cd62d547a652a06cf576c3f9719789d1109cb2765
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/check_y1_actual_nonproper_record.py: 44c7a7684b1f8e10d263e919217d314f277ddfbde8571059b288c9e5a4fda666
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/168-y1-actual-nonproper-record.md: 98093bf84cbc6346666afa4e1405f9acd9fd269246185987c377af7e662efb99
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/check_y1_actual_nonproper_record.py: 607fde940b2f549027d2e38a32a0003de218f0f957be74c34e4f8fb100c343f1
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-record.json: 0e22f603a87985982ccc17742d83916298fc0aaf891f8f44e2ebe980222a9ff2
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-receipt.json: 5d5f9a437a235ce639b55788eb84d6e11964f6ada01e6a902732495c5f4a3fa1
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-review/168-y1-actual-nonproper-review.md: 9694b1c806136ed681b00cd106d32d6ddf8df50e1830016cee42fce9af5649a8
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-receipt.json: 6e3a15609f1ef37fd93697764cba50bd099c624da9850f29191ecd8722ddbf0a
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-review/168-y1-actual-nonproper-review.md: 887695d44e509707e11120d43257389bf15c151c929d03f73fe09783b420ec3f
   provenance: gate-run
   result: PASS

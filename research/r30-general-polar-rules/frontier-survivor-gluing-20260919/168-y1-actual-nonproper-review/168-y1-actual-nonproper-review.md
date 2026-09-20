@@ -1,14 +1,15 @@
 # Luna review: actual nonproper Y1 source record
 
-20 September 2026. **PASS WITH SCOPE.** Independent Luna Max review of the
-literal control
+20 September 2026. **PASS WITH SCOPE.** Independent Luna Max repair review of
+the literal control
 
 \[
 F(x,y)=(U,V)=(x,y+xy^2).
 \]
 
-The exact replay returns
-`PASS_EXACT_ACTUAL_NONPROPER_SOURCE_RECORD_WITH_SCOPE`.
+The final exact replay returns
+`PASS_EXACT_ACTUAL_NONPROPER_SOURCE_RECORD_WITH_SCOPE` at the packet's frozen
+source base `400859db`.
 
 ## Verified claims
 
@@ -28,12 +29,22 @@ The review reconstructs and checks:
 * \(\Gamma=\mathbf Z^2\), \(H=\langle a,b^2\rangle\), sheet action
   \(a\mapsto1\), \(b\mapsto(12)\), and
   \(H_{\mathrm{fill}}=1\) after both retained meridians are filled;
-* trace, different, and discriminant identities; and
+* trace, different, and discriminant identities;
+* the repaired coordinate-trace calculation: with the conjugate root
+  \(W'=-W-1\), the checker computes
+  \(\operatorname{Tr}(x)=U+U=2U\) and
+  \(\operatorname{Tr}(y)=W/U+W'/U=-1/U\). The latter has valuation \(-1\)
+  along the target line \(U=0\), so the stated simple-pole control is exact;
+  it is not a regularity or Keller theorem; and
 * the complement \(H^2\) class together with its death after filling.
 
 Both source-provenance mutation tests are rejected. The packet is therefore a
 source-faithful actual-plane control, not the earlier synthetic common-record
-fixture.
+fixture. The first draft of the trace patch used self-comparison assertions;
+the reviewed checker version repairs that defect by explicitly summing the two
+conjugate roots. An independent multiplication-matrix check in the basis
+\(1,W\), using \(W^2=UV-W\), reproduces both coordinate traces and the simple
+pole.
 
 ## First unsupported bridge
 
@@ -49,7 +60,7 @@ control. No Keller conclusion or JC2 result follows.
 
 ## Frozen hashes
 
-* note: `b79db3192e3220e33bc82c5cd62d547a652a06cf576c3f9719789d1109cb2765`
-* checker: `44c7a7684b1f8e10d263e919217d314f277ddfbde8571059b288c9e5a4fda666`
+* note: `98093bf84cbc6346666afa4e1405f9acd9fd269246185987c377af7e662efb99`
+* checker: `607fde940b2f549027d2e38a32a0003de218f0f957be74c34e4f8fb100c343f1`
 * record: `0e22f603a87985982ccc17742d83916298fc0aaf891f8f44e2ebe980222a9ff2`
-* receipt: `5d5f9a437a235ce639b55788eb84d6e11964f6ada01e6a902732495c5f4a3fa1`
+* receipt: `6e3a15609f1ef37fd93697764cba50bd099c624da9850f29191ecd8722ddbf0a`

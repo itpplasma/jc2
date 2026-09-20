@@ -154,6 +154,18 @@ filling the retained source divisors the full source is \(\mathbf A^2\), so
 \(H^2(\mathbf A^2;\mathbf C)=0\). The packet records the class and its
 filling death explicitly; it does not turn that death into a contradiction.
 
+The coordinate traces expose the missing branch without any genericity
+assumption:
+
+\[
+ \operatorname{Tr}(x)=2U,\qquad
+ \operatorname{Tr}(y)=\operatorname{Tr}(W/U)=-\frac1U.
+\]
+
+Thus the lower coordinate trace has a simple pole exactly on the missing-value
+line \(U=0\). This is a literal source control for the M1 trace/missing-branch
+dichotomy; it is not a Keller regularity theorem.
+
 ## First unsupported bridge
 
 This literal source record proves that the common-record schema can be
