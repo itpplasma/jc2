@@ -249,3 +249,22 @@ review, followed—if it survives—by an exact finite intersection/contact budg
 between A_F and the special-cancellation cusp, with the all-f_i=1 branch kept
 separate. This does not yet change the red unrestricted root.
 
+### Topological constraint arriving during synchronization
+
+A concurrent unblock packet supplies an AUTHOR-PROOF argument that an abelian
+fundamental group of the complement of the complete nonproper set forces
+automorphy. The core argument is materially different from a detector:
+transfer in the finite étale complement cover forces each target meridian to
+have a retained fixed sheet; a faithful transitive abelian permutation group
+acts regularly, hence such a meridian must act trivially; target meridians
+normally generate the complement group, so monodromy is trivial and mu=1.
+The packet also states C1--C5 necessary conditions for arbitrary complement
+monodromy.
+
+This deserves priority Luna review. If confirmed, it is a genuine universal
+source restriction, though still coarse: a counterexample may simply have
+nonabelian complement. The quasi-homogeneous companion theorem is prior-art
+subsumed by Chau 2003. This arrival strengthens MONO and refutes the claim
+that the current programme has produced *no* nonclassical source constraint,
+but it does not materially change the six-month forecast or close the root.
+
