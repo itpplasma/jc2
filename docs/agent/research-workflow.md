@@ -148,9 +148,10 @@ which coefficients or valuations it really determines.
 
 ### Full-pool discovery loop
 
-Machine 1 owns the OpenCode launcher, local-LLM service health and fan-out.
-The fan-out launches every configured route; provider buckets, not an
-arbitrary model count, enforce concurrency and rate limits. Assign distinct
+Machine 1 owns the OpenCode launcher, local-LLM service health and persistent
+queue. The queue refills each configured route when its previous call ends;
+provider buckets, not an arbitrary model count, enforce concurrency and rate
+limits. Assign distinct
 A0/B0/C0/E mechanism slots and failure-test slots rather than asking every
 model the same question. Require each compact packet to contain: new object,
 derivation, control verdict, first unsupported implication, and one decisive
@@ -167,9 +168,9 @@ dependencies and controls, repairs or strengthens them, and returns either an
 exact defect or a promotion-ready result. Raw fan-out responses never bypass
 Machine 1 Luna triage.
 
-Fan-out review is asynchronous: each `<route>.final.md` is a review unit as
-soon as it appears; do not wait for `summary.tsv`. The coordinator records the
-route, commit and packet digest, classifies it, and immediately hands only a
+Queue review is asynchronous: each packet in `.state/review-queue.tsv` is a
+review unit as soon as it appears; do not wait for `summary.tsv`. The
+coordinator records the route, commit and packet digest, classifies it, and immediately hands only a
 `PROMISING`/`FRONTIER` packet (plus controls) to fresh Luna review. Late or
 failed routes remain independent queue items and never block earlier review.
 

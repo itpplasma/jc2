@@ -117,11 +117,13 @@ named global consumer.
 
 ## Model routing
 
-Use `/usr/bin/opencode` v2 through
-`/home/ert/code/prompts/scripts/opencode-math-fanout.sh` for heterogeneous
-discovery. Non-OpenCode routes use the bare isolated envelope; hosted
+Use `/usr/bin/opencode` v2 through the persistent
+`/home/ert/code/prompts/scripts/opencode-math-queue.sh` for heterogeneous
+discovery; use `opencode-math-fanout.sh` only for bounded smoke rounds.
+Non-OpenCode routes use the bare isolated envelope; hosted
 `opencode/*` routes use normal OpenCode context. Default bare final output is
-4096 tokens; prompts should request compact proof packets.
+4096 tokens; queue prompts request compact proof packets and vary creative
+mechanisms/sampling settings without weakening reasoning.
 
 Always-on local routes: host `llamacpp/qwen`, `faepmac1` GLM-5.3-Flash,
 `faepmac2` Qwen3.8 Flash Next, `shiro/qwen`, and `macbook/qwen`. The active

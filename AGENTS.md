@@ -51,18 +51,17 @@ Astra result back through fresh Luna Max review. Astra should not be used as an
 the packet and continue useful independent tasks; do not claim a consultation
 occurred.
 ## OpenCode model routes
-Machine 1 owns `/usr/bin/opencode` v2, local-LLM health and full-pool fan-out.
+Machine 1 owns `/usr/bin/opencode` v2, local-LLM health and the persistent
+full-pool queue (`opencode-math-queue.sh`); finite fan-out remains a smoke test.
 Routes are host `llamacpp/qwen`, faepmac1 GLM, faepmac2 Qwen, shiro Qwen and
 MacBook Qwen, plus authenticated cloud providers and seven verified Cloudflare
 free-plan routes. SiliconFlow is configured but inactive while balance is zero;
 credentials remain owner-only. Hosted `opencode/*` routes use normal context;
-all other endpoints use isolated `--bare` prompts. Fan-out is discovery only:
-Astra invents, fresh Luna reviews, and the coordinator integrates.
-Use fan-out across **all configured routes** for breadth, not replication.
-Request compact mechanism/control packets, triage locally, send only survivors
-to Astra, and run independent blind checks afterward; Luna owns CAS and review.
-Machine 2 is the independent closure lane: it receives frozen candidates with
-dependencies and controls, not raw fan-out volume.
+other endpoints use isolated `--bare` prompts; Astra invents, fresh Luna reviews,
+and the coordinator integrates. Keep all routes refilled with distinct compact
+variants/sampling settings and consume `.state/review-queue.tsv` immediately;
+finite fan-out is for smoke/bounded rounds. Triage packets before Astra, and
+keep Machine 2 as the independent closure lane for frozen candidates.
 ## Mathematical discipline
 Keep evidence classes and unresolved dependencies explicit; unreviewed results
 guide conditional exploration, never certified closure. Prioritize high-
