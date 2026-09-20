@@ -18,7 +18,7 @@ Degree-342 Burau cover (note 09): < ab, c > and < b^-1abc, b > are transitive, b
 
 ## 3. Scan
 
-`kal_scan.g` applies the Euler bound and (K) to every transitive B_4-action through a nonabelian group of order <= 120 (log `kal_scan_120.log`); `euler_exact.g` tests the exact Euler equality mu = 1 + 3d - n_node - n_c1 - n_c2 with the local fixed-point counts (log `euler_exact_120.log`). Results are in the logs; see the commit message for the counts.
+`kal_scan.g` applies the Euler bound and (K) to every transitive B_4-action through a nonabelian group of order <= 120 (log `kal_scan_120.log`); `euler_exact.g` tests the exact Euler equality mu = 1 + 3d - n_node - n_c1 - n_c2 with the local fixed-point counts (log `euler_exact_120.log`). Order <= 120: 152 actions; 106 pass the Euler bound, 51 pass (K), 28 pass both, all of degree at most 4 and all failing C4; 49 pass the exact Euler equality, every one of degree 3. `combined_scan.g` applies exact Euler, (K) and C4 together (log `combined_scan_300.log`).
 
 ## 4. Caveats
 
