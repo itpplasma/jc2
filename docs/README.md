@@ -16,12 +16,13 @@ because notes cite it. Do not treat an old file as current because it is in
 | `literature-statements.yaml` | imported theorems in our notation, with citations, hypotheses and consumers |
 | `literature-manifest.yaml` | the fetch list for `scripts/fetch_literature.py`; PDFs land in the gitignored `literature/` |
 | `target.md` | the immutable terminal contract |
-| `critical-review-20260918.md` | the current ruling: the master review of 18 September that demoted R26 and opened the R27 uniform lanes |
+| `frontier-agent-prompt.md` | generic frontier Goal Mode convenience prompt; `PLAN.md` remains authoritative |
+| `critical-review-20260918.md` | historical 18 September ruling that demoted R26; superseded for live routing by `PLAN.md` and the 20 September route-ledger triage |
 | `unorthodox-ideas.md` | the idea pool (K1-K6) that the PLAN.md fallback re-ranks; ideas, not results |
 | `history/history-compressed-20260918.md` | the compressed project history, R1 to R27 |
 
 `proof-graph.yaml` is the only graph. It was consolidated on 18 September 2026
-(`version: r27-consolidated-20260918`, 225 nodes) and the eleven sibling graphs
+and its live metadata is now `version: r30-live-20260920`; the eleven sibling graphs
 `proof-graph-r23.yaml` ... `proof-graph-r26-endpoint-cubic.yaml` are in
 `history/`; every node imported from them keeps its recorded status and carries
 `imported_from`. Presence on `main` is not evidence promotion: a node rises
@@ -30,10 +31,10 @@ above `OPEN` only through the record named in its `review:` field, and
 `pending`.
 
 The R26 nodes and packets (`(75,125)` Family F2, the S211/S22 passports and the
-endpoint ODE) are evidence of a **demoted** lane: they carry
-`execution: DEMOTED-BOUNDED-LANE` and belong to the bounded construction and
-oracle lane R27-D of `PLAN.md`, not to a primary exclusion route. Read the
-"R26 demotion" section of `route-ledger.md` before citing any of them.
+endpoint ODE) are evidence of a **demoted** historical lane: they carry
+`execution: DEMOTED-BOUNDED-LANE` and are not a primary exclusion route. Read
+both the "R26 demotion" section and the 20 September coordinator triage in
+`route-ledger.md` before citing any of them.
 
 `proof-map/` is generated from `proof-graph.yaml` by
 `python3 docs/proof-map/build_proof_map.py --build`; never edit it by hand.
