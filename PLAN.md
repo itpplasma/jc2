@@ -117,7 +117,7 @@ the uniformity filter and the retired-inference ledger. Promotion below means
 - **Counterexample/search:** retain the existing bounded `A_f` reconstruction
   and F2 construction lanes. Link-at-infinity and escape-time calculations are
   generators/diagnostics only. Do not use the proposed "JC3 is false"
-  restriction idea: complex JC3 is not known false, and no such terminal input
+  restriction idea: complex JC3 is not known false, and no such final input
   exists in this programme.
 
 Rejected as posed are the tame-symbol shortcut, AMS treatment of a missing
@@ -135,7 +135,7 @@ lift of the actual dilation class.
    the retained/missing and Path-E records; in parallel construct the corrected
    C21 degree-zero boundary class/height pairing. Promote only an exact
    incompatible equality or inequality.
-2. **A0 pole incompatibility:** attack A3 (codifferent/conductor pole-order
+2. **A0 pole incompatibility:** investigate A3 (codifferent/conductor pole-order
    inequality) and A1 (duality/residue pairing) against the reviewed M1
    controls. The target is a Keller-specific contradiction, not another trace
    reformulation.
