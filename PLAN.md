@@ -373,6 +373,10 @@ almost-simple classification. It does not cover arbitrary nonproper
 divisors. Fresh reviews separately cover the two permutation lemmas,
 the retained-set algebra, and the actual marked geometry. Do not promote
 this composition before those reviews; the source transport is load-bearing.
+The two permutation lemmas now have independent PASS reviews in C/56--57.
+C/55 independently passes the earlier C/47 equality argument at its stated
+source-adapter scope. The actual retained-label and marked geometry reviews
+are still running; these are the current quartic bottleneck, not enumeration.
 
 The user's latest instruction selects bounded **Sol-low proof discovery**
 in distinct scopes. A separate process handles new reviews; do not duplicate

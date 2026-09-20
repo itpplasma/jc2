@@ -10490,8 +10490,8 @@ nodes:
   - research/frontier-global-20260920/C/49-luna-review-nonaffine.md
 
 - id: C_20260921_INVOLUTION_EQUALITY_EXCLUSION
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/55-luna-review-equality.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260920_LOCAL_RETENTION_EULER
@@ -10507,12 +10507,13 @@ nodes:
     three, contradicting pure-braid or fold transitivity. Block equality
     lifts to actual sheets; local Euler is not assumed on the quotient.
   boundary: >-
-    Fresh independent review pending. Requires C/30 marked local groups
+    Independent review passed the conditional argument. Requires C/30 marked local groups
     and C/31 exact retention, unlike weak Euler-only reductions.
     Strict fixed-point-ratio exception families are not excluded.
   files:
   - research/frontier-global-20260920/C/47-involution-equality-exclusion.md
   - research/frontier-global-20260920/C/check_involution_equality.g
+  - research/frontier-global-20260920/C/55-luna-review-equality.md
 
 - id: C_20260921_QUARTIC_RETAINED_SUPPORT_CANDIDATE
   status: AUTHOR-PROOF
@@ -10532,7 +10533,9 @@ nodes:
     the original generators are not involutions. Equivariant retained sets
     supply the opposing cardinality inequality without full retention.
   boundary: >-
-    Source and composition reviews pending. In particular Gamma must equal
+    The zero and singleton permutation lemmas have independent scoped PASS
+    reviews in C/56--57. Source and composition reviews remain pending.
+    In particular Gamma must equal
     the actual half-twist centralizer, and both node branches and cusp
     connectors must carry the claimed retained sets. No universal geometry
     coverage or unrestricted JC2 conclusion follows.
@@ -10543,6 +10546,8 @@ nodes:
   - research/frontier-global-20260920/C/54-half-twist-centralizer.md
   - research/frontier-global-20260920/C/21-quartic-peripheral-words.md
   - research/frontier-global-20260920/C/30-quartic-local-subgroups.md
+  - research/frontier-global-20260920/C/56-luna-review-single-common-support.md
+  - research/frontier-global-20260920/C/57-luna-review-zero-common-support.md
 
 - id: C_20260920_LOCAL_RETENTION_EULER
   status: AUTHOR-PROOF
