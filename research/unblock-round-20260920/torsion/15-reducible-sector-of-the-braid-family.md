@@ -8,7 +8,14 @@ By Chau (1999, 2004; recorded in docs/literature.md) every component of the nonp
 
 ## 2. Computed groups (`union_curves.sage`, logs `run_two_dual34.log`, `run_dual34_plus_nodal34*.log`, `run_three_dual34.log`, fingerprints `fp_unions.log`, `li6_*`, `quot_*`)
 
-Results are recorded in the logs and summarized in the commit messages that add them; the table is completed as the runs land.
+| union | certified group data | fingerprint (classes per index 1..6; epimorphisms onto S3, A4, S4, A5, S5) | identification |
+|---|---|---|---|
+| two dual-of-graph (3,4) curves through O (`two_dual34`) | 6 gens, 15 rels, abelianization Z^2 | [1, 3, 6, 15, 8, 61]; 2, 2, 6, 2, 0 | identical to B_4 x B_4 (`G_B4xB4.g`); the central amalgam B_4 *_(Delta^2) B_4 is far off ([1, 3, 25, 848, ...]) |
+| dual-of-graph (3,4) + transverse line (control, not admissible) | 4 gens, 6 rels, Z^2 | [1, 3, 5, 11, 7, 36]; 1, 1, 3, 1, 0 | identical to B_4 x Z |
+| dual-of-graph (3,4) + nodal (3,4) curve through O (`dual34_plus_nodal34`, two samples) | 4 gens, 6 rels, Z^2 | pending (`fp_unions2.log`) | expected B_4 x Z |
+| three dual-of-graph (3,4) curves through O (`three_dual34`) | 9 gens, 36 rels, Z^3 | pending | expected B_4^3 |
+
+Cover test for `two_dual34` (`test2_two_dual34.log`, degree <= 6): 11 candidates, none passes the crude C3 (b_1 of the stabilizer exceeds the fixed-point count in every case). The B_4 x B_4 identification is a fingerprint, not a proof; if it holds in general, the complement group of k dual-of-graph (3,4) curves through O is B_4^k with the meridians of the i-th component in the i-th factor, and a transitive action of a direct product with each factor's meridian fixing a retained sheet is a strong constraint: the factors commute, so the retained set of component i is invariant under the other factors, and C3P per component becomes a statement about product actions.
 
 ## 3. What a theorem for this sector needs
 
