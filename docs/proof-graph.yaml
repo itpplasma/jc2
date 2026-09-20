@@ -6917,6 +6917,24 @@ nodes:
   - research/frontier-parallel-20260920/C0/E-continuation/04-quartic-boundary-pole-tradeoff.md
   - research/frontier-parallel-20260920/C0/E-continuation/05-luna-review-quartic-boundary-pole-tradeoff.md
 
+- id: R30_E_PROJECTIVE_BRANCH_MOTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/08-luna-review-projective-branch-motion.md
+  lane: R30-E
+  statement: >-
+    Under the reviewed source/flow inputs, the at-most-three branch-value
+    sector is equivalent to constant projective branch motion; the Wronski
+    map and three-branch interpolation supply the stated exclusion consumer.
+  result: >-
+    Repeated ramification, unramified omitted points, Galois descent and the
+    finite Wronski-fibre converse pass at scope.
+  boundary: >-
+    No source-global theorem excludes the complementary high-genus sector
+    with nonconstant branch cross-ratios or arbitrary branch count.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/07-projective-branch-motion-and-three-value-exclusion.md
+  - research/frontier-parallel-20260920/E-GENERIC/08-luna-review-projective-branch-motion.md
+
 - id: R30_A0_POLYNOMIAL_TRACE_FRAME_RAMIFICATION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/A0/10-luna-review-polynomial-trace-frame.md

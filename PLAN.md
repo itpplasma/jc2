@@ -104,6 +104,10 @@ work and never promote an author result without fresh Luna review.
   the finite isotrivialization and polar-motion calculation are valid, while
   the source-global regular lift/vanishing construction is absent. This is a
   conditional consumer, not a Keller restriction.
+- **E projective branch motion.** E-GENERIC/07--08 independently pass with
+  scope: the three-branch interpolation, Wronski map and constant-projective
+  motion exclusion are valid under the reviewed source/flow inputs. The
+  nonconstant-cross-ratio high-genus sector remains open.
 - **C0/E quartic tradeoff.** C0/E continuation 04--05 independently pass with
   scope: the quartic normalization, trace pole bounds, and Laurent-cylinder
   control are exact. The transfer to a whole polynomial Keller plane remains

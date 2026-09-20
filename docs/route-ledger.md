@@ -4098,6 +4098,15 @@ pass at generic scope, while retained ramification exposes the missing Keller
 coframe. The source-global lift/vanishing producer is not proved; the control
 is non-Keller and does not close E or JC2.
 
+## E projective branch motion (20 September 2026)
+
+`research/frontier-parallel-20260920/E-GENERIC/07-projective-branch-motion-and-three-value-exclusion.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/E-GENERIC/08-luna-review-projective-branch-motion.md`.
+The three-branch interpolation, Wronski map, and constant-projective-motion
+consumer pass under the reviewed source/flow inputs. The complementary
+nonconstant-cross-ratio high-genus sector remains open.
+
 ## External-model Source-to-SV candidates and controls (20 September 2026)
 
 A hostile triage of clean-room Gemini, DeepSeek and Grok outputs is preserved in
