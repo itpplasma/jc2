@@ -41,10 +41,14 @@ Reviewed input for the centred literal RNS pair:
     deg(z:Cbar_i -> P1)=f_i,  sum_i f_i=mu,
     R_fin,i = 2g_i - 2 + f_i + n_inf,i >= f_i - 1.
 
-Next obligation A1: prove the local comparison between ramification of
+Reviewed A1: the local comparison between ramification of
 `z|Cbar_i` and intersection multiplicity of the actual nonproper set with
-`C_beta`, including residue-degree and multiple-branch factors. Do not assume
-the comparison by notation.
+`C_beta`, including residue-degree and multiple-branch factors. **A1 is now
+reviewed at the repaired scope:** for a branch with ramification `e_p`,
+`ord_t h_alpha(P,Q)=e_p I_y(D_alpha,C_beta)`, and residue-weighted total
+pullback contact is `f_i I_y(A_F,C_beta)`. The tempting pointwise bounds
+`e_p-1 <= I_y` and `R_fin <= I` are false under the recorded
+finite-normalizer control. Do not reopen them.
 
 Next obligation A2: compute finite contact capacity
 
