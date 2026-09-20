@@ -4959,3 +4959,24 @@ This is an interface and cross-check, not a closer. The per-branch
 aggregate contact is used. The packet does not compute the RNS survivor or
 prove the two-sided P/Q target assembly, so the original R27 bridge remains
 open at source-forcing scope.
+
+## Finite passport enumeration — exact scoped replay (20 September 2026)
+
+The Luna Max review
+`research/unblock-round-20260920/02-luna-review-passport-enumeration.md`
+replays the `K=16`, `mu=5..12`, `k<=2` passport enumerator and its controls.
+Every listed cell has survivors; the output confirms the binding role of E2
+and the growth of the passport set as `K` increases. The result is finite only
+after fixing `K` and supplies no upper bound on `K` or all-degree exclusion.
+The conditional E1 one-special-point lemma remains open.
+
+## Single-cusp monodromy filling — exact scoped replay (20 September 2026)
+
+The Luna Max review
+`research/unblock-round-20260920/02-luna-review-cusp-filling.md` replays the
+presentation, symmetric-group enumeration, Reidemeister--Schreier/SNF filling,
+mutation, extended and low-index controls. For the single cuspidal nonproper
+set with trefoil complement, all nontrivial representations through `mu=9`
+are rejected. The all-degree trefoil-cover filling statement, arbitrary
+nonproper sets and multi-component sets remain open; this is calibration, not
+an unrestricted topological closure.

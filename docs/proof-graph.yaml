@@ -9228,8 +9228,8 @@ nodes:
   - research/unblock-round-20260920/packets/P-S06-trace-residue-bridge.md
   - research/unblock-round-20260920/02-luna-review-trace-residue-bridge.md
 - id: UNBLOCK_20260920_PASSPORT_ENUMERATION_K16
-  status: AUTHOR-PROOF
-  review: pending
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/unblock-round-20260920/02-luna-review-passport-enumeration.md
   lane: UNBLOCK-ROUND
   statement: >-
     Exploratory exact enumeration: at the Heitmann minimum K = 16, for mu <= 12 and at most two
@@ -9237,13 +9237,20 @@ nodes:
     identity, Jelonek's degree bound, no line component, nontrivial monodromy) exclude no cell; (E2) is
     the binding constraint and Jelonek's bound is the only one bounding m'_i above.
   boundary: >-
-    Negative exploratory result, scripts in the packet; the enumeration is finite only after K is
-    fixed. Not Luna reviewed.
+    Independent replay promotes only the finite K=16, mu<=12, k<=2 output and the K-sweep observation.
+    The enumeration excludes no cell, is finite only after K is fixed, carries its recorded imported
+    constraints, and gives no all-degree or JC2 conclusion. The conditional E1 lemma and any uniform
+    K/m-prime bound remain open.
+  result: >-
+    Enumerator and controls reproduce the listed survivors, binding E2 behaviour, mutations and
+    unbounded-K growth. The control import needed a temporary path symlink; the hashed repository
+    enumerator bytes were unchanged.
   files:
   - research/unblock-round-20260920/packets/P-S04-passport-enumeration.md
+  - research/unblock-round-20260920/02-luna-review-passport-enumeration.md
 - id: UNBLOCK_20260920_CUSP_FILLING_TEST_EMPTY
-  status: AUTHOR-PROOF
-  review: pending
+  status: EXACT-COMPUTATION-SCOPED
+  review: research/unblock-round-20260920/02-luna-review-cusp-filling.md
   lane: UNBLOCK-ROUND
   statement: >-
     Exact computation: for the nonproper set {y^2 = x^3} the normal-generation filling test on
@@ -9251,10 +9258,16 @@ nodes:
     reduction lemmas proved; the all-degree statement is a conjecture in the packet and is implied by
     Chau 1999 Theorem 1.1, which excludes any nonproper set homeomorphic to C.
   boundary: >-
-    Calibration only: the cusp is known-impossible by Chau 1999; the computation checks the
-    monodromy formalism, not JC2. Not Luna reviewed.
+    Independent replay covers only the single cuspidal nonproper-set passport and degrees mu<=9. The
+    all-degree statement, arbitrary nonproper sets, multi-component sets, and the imported classical
+    theorem remain outside scope; no JC2 closure follows.
+  result: >-
+    Presentation, symmetric-group, Reidemeister--Schreier, integer-SNF filling, mutation and low-index
+    controls agree. Every nontrivial row in the finite range has an exact nontrivial filling obstruction;
+    the first unresolved step is the all-degree trefoil-cover filling theorem.
   files:
   - research/unblock-round-20260920/packets/P-S03-monodromy-cusp.md
+  - research/unblock-round-20260920/02-luna-review-cusp-filling.md
 - id: UNBLOCK_20260920_PUNCTURE_UNIT_DICTIONARY
   status: AUTHOR-PROOF
   review: pending

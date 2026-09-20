@@ -19,6 +19,12 @@ No author packet, exact script, or Opus report promotes a claim. Fresh Luna
 scope review is required before load-bearing use; cross-model review gates
 publication under the repository workflow.
 
+The finite `K=16` passport enumeration and the single-cusp filling test are
+independently replayed as exact scoped computations. They exclude no
+unrestricted passport: the first is finite only after fixing `K`, and the
+second reaches only `mu <= 9` for one trefoil complement. Their finite outputs
+are calibration records, not universal source coverage.
+
 ## B0: finite cusp/contact
 
 Reviewed input for the centred literal RNS pair:
