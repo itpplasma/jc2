@@ -8,7 +8,9 @@ records mathematical dependencies/evidence, not instructions to assume them.
 If the two disagree, preserve the weaker claim and resolve the discrepancy.
 `docs/route-ledger.md` records controls and retired inferences;
 `docs/unorthodox-ideas.md` stores proposals; `docs/literature.md` and
-`docs/literature-statements.yaml` record sources and applicability.
+`docs/literature-statements.yaml` record sources and applicability;
+`docs/state-of-art-and-novelty.md` records priority/novelty boundaries.
+Proof status and novelty status are orthogonal.
 This guide governs model routing; older model assignments are historical.
 ## Task routing
 - Git-only: perform the requested Git operation and necessary checks only.
