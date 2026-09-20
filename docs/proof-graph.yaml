@@ -4581,6 +4581,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-beta-k-theory-profile.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-beta-k-theory-profile-luna-review.md
 
+- id: R30_Y2_KOSZUL_RETAINED_MISSING_BLINDNESS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-koszul-retained-missing-blindness-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_TARGET_SLICE_INTERSECTION_DEFECT]
+  statement: "On a finite transverse target slice, the source Koszul/residue algebra is exactly the retained Artin factor; the missing normalizer factor has length beta and is invisible to this source pairing."
+  result: "Fresh Luna review passes the complete-intersection identity, Chinese-remainder retained/missing split, beta length, and nondegenerate retained residue pairing."
+  boundary: "This falsifies beta-only Koszul/residue closure: source residue data do not reach the missing factor. Nontransverse, singular, nonreduced, conductor, branch and infinity strata need separate corrections."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-koszul-retained-missing-blindness.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-koszul-retained-missing-blindness-luna-review.md
+
 - id: R30_Y2_ACTUAL_SIGNED_NORM_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md
