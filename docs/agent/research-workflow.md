@@ -10,10 +10,13 @@ Inspect current main and the relevant PLAN item. Query
 `python3 scripts/proof_context.py --frontier --deps 1` or exact graph nodes.
 Read only the named notes, checkers, reviews and controls. Expand into the
 route ledger and primary literature when the current implication requires it.
-For U1-U4, load the corresponding section of
-`research/r30-general-polar-rules/uniform-bridge-guidance-20260919.md`.
-Do not interpret its proposed deductions or calibration checks as promoted
-proofs. Preserve exact source hypotheses when borrowing an argument.
+For a current PLAN red parent or yellow task, load the exact graph dependencies,
+route-ledger controls and source notes named by that task. Historical package
+labels are not live assignments. Where
+`research/r30-general-polar-rules/uniform-bridge-guidance-20260919.md`
+contains the same mathematical objects, it may be used as author guidance
+pending review; do not interpret its proposed deductions or calibration checks
+as promoted proofs. Preserve exact source hypotheses when borrowing an argument.
 
 Canonical records: `docs/target.md`, `docs/proof-graph.yaml`,
 `docs/route-ledger.md`, `docs/unorthodox-ideas.md`, `docs/literature.md`,
@@ -103,14 +106,20 @@ versions, commands and transitive code/data hashes. A certificate still needs a
 proved source-to-equation bridge. Finite truncation requires a bound explaining
 which coefficients or valuations it really determines.
 
-## Escalation and reallocation
+## Invention, escalation and reallocation
 
-After materially different serious Luna approaches plus a repair cycle fail
-on the same implication, send Astra Max a compact intervention packet:
-exact target, valid inputs, exact controls, failed approaches and why they
-failed, plus the kind of new invariant or architecture needed. A counterexample
-to the central strategy permits immediate replanning. One timeout or parser
-error does not. Astra produces mathematics or a pivot, never a review PASS.
+Astra Max may be assigned directly to a PLAN red parent when the task is
+mathematical invention, a new universal invariant, proof architecture or a
+genuine pivot. No prior Luna failure is required for that role. For a bounded
+execution/refinement task that should normally be within Luna's scope, escalate
+only after materially different serious Luna approaches plus a repair cycle
+fail on the same implication.
+
+Give Astra a compact intervention packet: exact target, valid inputs, exact
+controls, failed approaches when relevant, and the kind of new invariant or
+architecture sought. A counterexample to the central strategy permits immediate
+replanning. One timeout or parser error does not. Astra produces mathematics or
+a pivot, never a review PASS and never an independent audit of its own result.
 Every resulting claim returns to fresh Luna review and the normal evidence
 policy. If no escalation tool is available, record that fact and work on other
 useful tasks; do not invent a consultation or stall the whole programme.
