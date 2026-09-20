@@ -268,3 +268,20 @@ subsumed by Chau 2003. This arrival strengthens MONO and refutes the claim
 that the current programme has produced *no* nonclassical source constraint,
 but it does not materially change the six-month forecast or close the root.
 
+### Single-multiplier packet arriving at the final E refresh
+
+C0 transport/15 is AUTHOR-PROOF and should be reviewed together with /14.
+Assuming /14's interpolation theorem, formal adjunction yields one polynomial
+multiplier that reaches arbitrary relative cohomology classes on the original
+source. Crucially, transporting a nonflat class through the bounded connection
+does not create a new cancellation: the packet computes the distinguished
+defect as exactly `-h(P) Lambda(g)`, independent of interpolation choices.
+
+If the pair passes review, this is a useful *negative* closure of a tempting
+mechanism. Neither higher differential order, arbitrary polynomial
+realizability, one-multiplier access, nor adjustment by annihilating operators
+can manufacture the required relative primitive. The E frontier becomes
+cleaner: produce an independent whole-plane reason for the nonzero moment to
+vanish, or replace the obstruction mechanism entirely. This sharpens the gap
+without making JC2 closer by itself.
+
