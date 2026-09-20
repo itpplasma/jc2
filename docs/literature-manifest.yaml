@@ -202,3 +202,44 @@ papers:
   cite: "Makar-Limanov, On the Newton polytope of a Jacobian pair, arXiv:2106.06869 (2021)"
   why: "the Newton polytope of a minimal counterexample, a sharper geometric-degree estimate, and a new proof of Abhyankar two-characteristic-pair. NOT by GGV - the audit's attribution was wrong."
   priority: 1
+- key: ramanujam-1971
+  doi: 10.2307/1970735
+  title: A topological characterisation of the affine plane as an algebraic variety
+  priority: 1
+  consumer: research/unblock-round-20260920/torsion/11-ramanujam-equivalence.md
+- key: fujita-1982-noncomplete
+  title: On the topology of non-complete algebraic surfaces (J. Fac. Sci. Univ. Tokyo IA 29, 503-566)
+  url: https://repository.dl.itc.u-tokyo.ac.jp/records/39528
+  priority: 1
+  consumer: research/unblock-round-20260920/torsion/11-ramanujam-equivalence.md
+- key: nori-1983
+  doi: 10.24033/asens.1450
+  url: http://www.numdam.org/article/ASENS_1983_4_16_2_305_0.pdf
+  title: Zariski's conjecture and related problems
+  priority: 1
+- key: lin-2004-braids-permutations
+  arxiv: math/0404528
+  title: Braids and permutations
+  priority: 1
+  consumer: research/unblock-round-20260920/torsion/08-braid-group-covers-lin-b3-theorem-and-evidence.md
+- key: artin-1947-braids
+  doi: 10.2307/1969218
+  title: Theory of braids
+  priority: 2
+- key: artin-1947-braids-permutations
+  doi: 10.2307/1969131
+  title: Braids and permutations
+  priority: 2
+- key: dolgachev-libgober-1981
+  doi: 10.1007/bfb0090888
+  title: On the fundamental group of the complement to a discriminant variety
+  priority: 2
+  consumer: research/unblock-round-20260920/torsion/07-dual-of-graph-family-braid-group-and-keller-covers.md
+- key: nagata-1959-purity
+  doi: 10.1215/ijm/1255455255
+  title: On the purity of branch loci in regular local rings
+  priority: 3
+- key: gurjar-miyanishi-1988
+  doi: 10.1016/b978-0-12-348031-6.50014-0
+  title: Affine surfaces with kappa <= 1
+  priority: 3
