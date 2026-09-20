@@ -102,9 +102,10 @@ affine-pseudo-covering lemma. Localizing at u gives
 
     R_n[u^(-1)] = C[u,u^(-1),q].
 
-Hence every unit of R_n is c u^j for c in C* and j in Z. Along the irreducible
-line L={u=q=0}, the relation q^n=u(1+ur), with 1+ur a unit, gives
-ord_L(u)=n. A unit must have zero valuation, hence j=0. Therefore
+Hence every unit of R_n is c u^j for c in C* and j in Z. At the generic point
+of the irreducible line L={u=q=0}, the factor 1+ur is a unit in the local
+ring, so q^n=u(1+ur) gives ord_L(u)=n. A global unit must have zero
+valuation, hence j=0. Therefore
 
     R_n^*=C*.                                          (5)
 

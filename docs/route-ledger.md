@@ -1989,6 +1989,36 @@ the full restriction-degree equality, which invokes a no-\(\mathbb A^1\)
 component theorem for the nonproper-value curve. This is not a D0 or JC2
 closure; global-plane and fibrewise monodromy remain distinct.
 
+## D0 terminal pseudo-plane handoff (Luna review, 20 September 2026)
+
+The exact decoder and terminal handoff in D0/21 have an independent
+PASS-WITH-SCOPE. A bracket-one pair in
+\(R_n=\mathbf C[u,q,r]/(q^n-u-u^2r)\) decodes to a characteristic-zero
+polynomial Keller map with an explicit collision; the Poisson surface is
+smooth, its units are \(\mathbf C^*\), and any such map
+\(S(n,n,1)\to\mathbf A^2\) is a nonproper étale pseudo-covering. The decoder
+field extension is cyclic of degree \(n\), and the degree-one intermediate
+case is excluded by the Galois-case Jacobian theorem. The remaining D0 object
+is therefore exactly a nonproper étale map \(S(n,n,1)\to\mathbf A^2\) with
+coordinates in its ring and generic degree at least two. No such map is
+constructed or excluded; the self-maps \(S(n,n,1)\to S(n,n,1)\) do not solve
+the target problem. The author wording that \(1+ur\) is a global unit was
+corrected to a generic-point local-unit statement.
+
+## A0/C0 trace-dual determinant count (Luna review, 20 September 2026)
+
+For a finite normalizer over a smooth target surface, the trace-dual
+determinant has generic valuation \(\sum f_P(e_P-1)\), and at a geometric
+smooth value
+\[
+d=\#\{\text{retained points}\}+v_c(\delta_F)+m(c).
+\]
+This is valid finite-normalizer bookkeeping. Missing unramified branches
+\(e_P=1\) contribute to \(m(c)\) but not to \(v_c(\delta_F)\), so
+\(\operatorname{Supp}(\delta_F)\) need not equal the full nonproper curve and
+the stronger \(2m(c)\) bound is not valid without a ramification hypothesis.
+No M1 or JC2 closure follows.
+
 ## R30 q=3 source-face applicability audit — 19 September 2026
 
 Notes 96 and 97 independently separate an actual-scale consequence from the

@@ -8605,6 +8605,26 @@ blocked_inferences:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/09-luna-review-astra-quartic-componentwise-residue.md
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/09-luna-review-astra-quartic-receipt.json
 
+- id: R30_TRACE_DUAL_DETERMINANT_COUNT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/10-luna-review-trace-dual-determinant-count.md
+  lane: A0-C0
+  depends_on: [R30_SOURCE_COHOMOLOGY_GLOBAL_CONTROL]
+  statement: >-
+    For a finite normalizer over a smooth target surface, the trace-dual
+    determinant has generic valuation sum f_P(e_P-1), and at a geometric
+    smooth value the degree identity is d=#retained+v(delta_F)+m for
+    missing branches.
+  result: >-
+    The finite torsion-free/reflexive/free module argument and different
+    bookkeeping pass at the stated generic smooth scope.
+  boundary: >-
+    Missing branches need not be ramified: e=1 contributes to m but not to
+    v(delta_F). Therefore neither Supp(delta_F)=the full nonproper curve nor
+    the stronger 2m bound follows, and no M1/JC2 closure is obtained.
+  files:
+  - research/frontier-parallel-20260920/C0/10-luna-review-trace-dual-determinant-count.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR
