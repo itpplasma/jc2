@@ -19,6 +19,9 @@ Color convention:
 - **RED** = the first genuinely universal theorem still needed for that route.
 Current programme-level estimate: **about 25%** (rough range **15--35%**),
 planning metadata only. Move it sharply only when a red parent is removed.
+Prior-art/novelty status is tracked separately in
+`docs/state-of-art-and-novelty.md`: a green proof node may be classical or an
+independent rederivation, and a candidate-original statement may still be open.
 ## Secure foundations
 1. **GREEN — actual nonproper-source setup.** Reviewed reductions supply the
    finite normalizer/source record, retained and missing divisors, and an actual
@@ -67,8 +70,12 @@ planning metadata only. Move it sharply only when a red parent is removed.
    complete flow, polynomial inversion or a new source obstruction.
    The same-source generic-fiber identity adds `rank Pic^0(C(r))=N+n_inf-nu_P-1>=0` with Hurwitz data;
    its independently reviewed retained-companion packet keeps `mu-m_i`, own/cross corrections,
-   and companion Hurwitz terms source-labelled. With imported irreducible-fiber reduction, genus 1 is excluded,
-   genus 0 forces `N=0`, and the genus>=2 case plus source adapter remain open.
+   and companion Hurwitz terms source-labelled. **Prior-art boundary:** Friedland 1999, Cor. 5.2 already proves
+   that for a Jacobian pair with all fibres of the chosen component irreducible, monodromy on `H^1`
+   has no nontrivial fixed class and the compactified regular fibre has genus at least two; Chau 2012
+   also rules out the irreducible constant-genus case. Therefore the repository genus-0/1 filter is an
+   independent rederivation/consumer, not a novelty claim. The candidate-original frontier is the
+   same-source Picard/retained-companion/Hurwitz coupling and any new source-uniform contradiction in genus>=2.
 6. **GREEN — important negative controls.** Finite-depth Keller jets,
    source-faithful non-Keller normalizers, anonymous cover data, local
    power-sum cancellation, and fixed-`(P,B)` repair can imitate the desired
@@ -154,6 +161,11 @@ The most viable consumers are:
   discriminant, period, norm or filling class should be computed once from
   source polynomiality and once from boundary transport until the values are
   incompatible.
+- **High-genus/infinity consumer (cross-route, not yet a separate architecture):**
+  any use of varying high-genus fibres, invariant cycles or vanishing cycles at
+  infinity must begin beyond Friedland 1999, Chau 2012 and the general
+  Siersma--Tibăr monodromy-at-infinity machinery. Promote it to a separate lane
+  only after a genuinely new Keller/source bridge is identified.
 
 Do not assemble a synthetic source by mixing compatible pieces from unrelated
 control examples.
