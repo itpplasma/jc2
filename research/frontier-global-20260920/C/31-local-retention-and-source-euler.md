@@ -99,6 +99,9 @@ values. This is a source-to-counting adapter, not universal incompatibility.
 
 ## Conditional quartic consequence
 
+In this section `a,b,c` denote the repaired C/21 root generators `A,B,C`.
+They are not an identification with C/14's protected lowercase tuple.
+
 The canonical quartic has two ordinary cusps and one ordinary node. Its
 normalization is `A1`, with four parameters above those three points. Hence
 

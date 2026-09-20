@@ -32,26 +32,27 @@ Its discriminant is `-2^8*3^3 F(p,q)`, and on the normalization
 \]
 
 Thus the double root is the branch whose positive split meridian is called
-`a`; the other two roots collide at `t=+/-sqrt(3)`.  The cusps are at
+`A`; the other two roots collide at `t=+/-sqrt(3)`.  The cusps are at
 `t=+/-1`.  The C/14 calculation gives the full **affine** group, with no
-projective relation, as `G ~= B_4`.  In the root-braid marking write
+projective relation, as `G ~= B_4`.  Use distinct uppercase letters for the
+root-braid frame (the protected C/14 tuple remains lowercase):
 
 \[
- B_4=\langle a,b,c\mid aba=bab,\ bcb=cbc,\ ac=ca\rangle,
- \qquad u:=ba^2b.                                    \tag{2}
+ B_4=\langle A,B,C\mid ABA=BAB,\ BCB=CBC,\ AC=CA\rangle,
+ \qquad U:=BA^2B.                                    \tag{2}
 \]
 
 The result of the transport is
 
 \[
- \boxed{\Gamma=\langle a,c,u\rangle},\qquad u=ba^2b.  \tag{3}
+ \boxed{\Gamma=\langle A,C,U\rangle},\qquad U=BA^2B.  \tag{3}
 \]
 
 Here `Gamma` is the image of the oriented normal-circle bundle over the
 normalization with the four finite singular parameters deleted, together
 with the projective end loop recorded below.  The standard Artin
 half-twist centralizer lemma separately identifies the right side of (3)
-with `C_{B_4}(a)`.  That lemma is not used to manufacture any generator in
+with `C_{B_4}(A)`.  That lemma is not used to manufacture any generator in
 (3): all three generators are recovered from explicitly transported loops.
 
 ## Source-to-root adapter
@@ -71,16 +72,16 @@ square paths used by the checker.  Exact interval continuation of the four
 roots gives, in the common root frame,
 
 \[
- (a,\ b,\ bcb^{-1}).                                  \tag{4}
+ (A,\ B,\ BCB^{-1}).                                  \tag{4}
 \]
 
-These contain `a`, `b`, and `c` (the last as `b^{-1}(bcb^{-1})b`), so the induced map
+These contain `A`, `B`, and `C` (the last as `B^{-1}(BCB^{-1})B`), so the induced map
 from the C/14 affine group onto the root `B_4` is surjective.  Combining this
 with the exact C/14 presentation and the standard Hopfianity of `B_4`
 (equivalently, its residual finiteness) identifies the root frame with the
-full marked group, not merely with an Orevkov quotient.  If one elects not to
-import that standard group lemma, (4) still certifies the root-braid image;
-the only remaining adapter gap is injectivity of this surjection.
+full unmarked source group, not merely with an Orevkov quotient.  No literal
+identification of the C/14 protected tuple `(a,b,c)` with `(A,B,BCB^{-1})`
+is made: the frozen C/14 raw relators do not vanish under that substitution.
 
 The source-to-equation bridge is important: `H` is a polynomial family whose
 discriminant is exactly `F=0`, and (4) checks onto-ness on actual generic
@@ -119,44 +120,71 @@ single transverse section
 \]
 
 At the base point the positive normal square is the analogous loop in the
-`q`-coordinate around `q(t_0)`, with `p=p_0` fixed.  Its image is `a`.  A
+`q`-coordinate around `q(t_0)`, with `p=p_0` fixed.  Its image is `A`.  A
 different oriented normal framing changes a horizontal word by a power of
-`a`; it does not change the subgroup in (3).  All four finite paths and the
+`A`; it does not change the subgroup in (3).  All four finite paths and the
 normal square use the same root ordering at `t_0`.
+
+## Radial homotopy certificate
+
+The finite section in (5) is homotopic through nonzero normal offsets to an
+infinitesimal normal-circle section.  The exact identity used by the checker
+is
+
+```text
+F(p(t),q(t)+r) = -r * (r^2 + 3*r*(t^4-2*t^2-2)
+                         + 3*(t-1)^3*(t+1)^3*(t^2-3)).
+```
+
+On every directed segment of all four small squares, the large square, and
+their common basepaths, the checker adaptively subdivides the rational
+parameter interval using 212-bit complex intervals.  It proves
+
+```text
+|3*(t-1)^3*(t+1)^3*(t^2-3)|
+    > |epsilon|^2 + 3*|epsilon|*|t^4-2*t^2-2|,
+```
+
+and also checks the fixed base point `t=t_0` for the normal square.  The
+reverse triangle inequality therefore excludes the quadratic factor for
+every complex `r` with `0 < |r| <= |epsilon|`.  This proves that scaling the
+chosen section to a sufficiently small tubular normal circle introduces no
+root collision; the local tubular identification then supplies the intended
+normal meridian `A`.
 
 ## Exact transported words
 
 The Sage interval continuation gives the following words.  The second column
-is the raw standard-generator word; the last column is its exact equality in
-(2).
+is the raw root-frame word in `A,B,C`; the last column is its exact equality
+in (2).
 
-| normalization loop | raw word in `a,b,c` | exact structural form |
+| normalization loop | raw word in `A,B,C` | exact structural form |
 |---|---|---|
-| cusp `t=+1` | `b*a*c*b*c^-1*b*c*a^-1*b^-1` | `a^-1*c^-1*u*c` |
-| cusp `t=-1` | `b*a^2*b*a^-1` | `u*a^-1` |
-| node branch `t=+sqrt(3)` | `b*a*c*b*a*b^-1*c^-1*a^-1*b^-1` | `a*c*a^-1` |
-| node branch `t=-sqrt(3)` | `a*c*a^-1` | `a*c*a^-1` |
-| positive normal square | `a` | `a` |
+| cusp `t=+1` | `B*A*C*B*C^-1*B*C*A^-1*B^-1` | `A^-1*C^-1*U*C` |
+| cusp `t=-1` | `B*A^2*B*A^-1` | `U*A^-1` |
+| node branch `t=+sqrt(3)` | `B*A*C*B*A*B^-1*C^-1*A^-1*B^-1` | `A*C*A^-1` |
+| node branch `t=-sqrt(3)` | `A*C*A^-1` | `A*C*A^-1` |
+| positive normal square | `A` | `A` |
 
-The two node forms equal `c` by `ac=ca`, but retaining `a*c*a^-1` records
+The two node forms equal `C` by `AC=CA`, but retaining `A*C*A^-1` records
 the actual common basepath conjugation.  Direct B4 equality also gives
 
 \[
- [a,w]=1\quad\text{for every displayed finite word }w,
- \qquad (ab)^3=a^2u.                                  \tag{6}
+ [A,w]=1\quad\text{for every displayed finite word }w,
+ \qquad (AB)^3=A^2U.                                  \tag{6}
 \]
 
 Therefore the finite image is exactly (3): every word lies in
-`<a,c,u>`, while
+`<A,C,U>`, while
 
 \[
- c=a^{-1}w_{\mathrm{node}}a,qquad
- u=w_{-1}a
+ C=A^{-1}w_{\mathrm{node}}A,\qquad
+ U=w_{-1}A
 \]
 
-recover `c` and `u` from the transported words.  Equation (6) explains the
-framing-dependent comparison of the `t=-1` cusp word with `(ab)^3`: in this
-frame `w_{-1}=u a^{-1}=a^{-3}(ab)^3`.
+recover `C` and `U` from the transported words.  Equation (6) explains the
+framing-dependent comparison of the `t=-1` cusp word with `(AB)^3`: in this
+frame `w_{-1}=U A^{-1}=A^{-3}(AB)^3`.
 
 ## The infinity representative
 
@@ -166,7 +194,7 @@ plane, with corners `4-4i,4+4i,-4+4i,-4-4i` and the same basepath from
 
 \[
 w_{\mathrm{large}}=
-b a c b a c^{-1} b c a b c a^{-1}.                     \tag{7}
+B A C B A C^{-1} B C A B C A^{-1}.                     \tag{7}
 \]
 
 With the chosen paths this is exactly
@@ -180,13 +208,13 @@ inverse of the positive large affine loop, namely
 
 \[
 w_{\infty}=
-a c^{-1}b^{-1}a^{-1}c^{-1}b^{-1}c a^{-1}b^{-1}c^{-1}a^{-1}b^{-1}.
+A C^{-1}B^{-1}A^{-1}C^{-1}B^{-1}C A^{-1}B^{-1}C^{-1}A^{-1}B^{-1}.
                                                                     \tag{8}
 \]
 
 The end loop is not an additional affine generator: it is the inverse of the
 finite product under this explicit convention.  It contributes no generator
-beyond (3), and a change of end framing again only inserts powers of `a`.
+beyond (3), and a change of end framing again only inserts powers of `A`.
 
 ## Replay, scope, and nonclaims
 
@@ -199,7 +227,8 @@ timeout 180s sage research/frontier-global-20260920/C/check_quartic_peripheral_w
 
 It exited `0` under Sage `10.9` and printed the five words in the table,
 the root-fiber triple `(s0,s1,s1*s2*s1^-1)`, (7), (8), and
-`normal and four finite loops: exact transport checks passed`.  The script
+`normal and four finite loops: exact transport checks passed`.  It also
+certifies the radial homotopy bound on all 31 t-segments.  The script
 uses exact `QQbar` coefficients and Sage's interval root continuation on
 each affine segment; it is a finite computational certificate, not a formal
 proof of the interval implementation.
@@ -207,6 +236,6 @@ proof of the interval implementation.
 This applies to the canonical model and to the explicit proper `(3,4)`
 two-ordinary-cusp parametrization class only after the C/14 affine normal-form
 transport.  An exported curve still needs its affine/fiber coordinate map to
-identify its named meridian with this `a`.  No assertion is made for arbitrary
+identify its named meridian with this root-frame `A`.  No assertion is made for arbitrary
 two-cuspidal quartics, for a projective complement group, or for a coarse
 resolution/splice tree without the marked paths and strand labels.

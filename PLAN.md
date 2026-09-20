@@ -352,6 +352,12 @@ review. Local/free discovery fanout stays parked. The restart contract is
 `research/frontier-global-20260920/COORDINATOR.md`; this section remains the
 bounded queue. Current distinct assignments are:
 
+Fable/Claude owns the half-twist theorem for `B_k`, `k>=5`. This discovery
+team owns the residual `B4` problem and its source-local adapters. The separate
+formal process owns the formal mirror. Check their files before assigning
+anything in those scopes; Conjecture G is not silently included in either
+half-twist claim.
+
 - canonical source-end adapter: reviewed at scope in
   `C/04-luna-review-normalization-filled-end.md`;
 - peripheral-saturation obstruction: reviewed at scope in
@@ -379,7 +385,10 @@ bounded queue. Current distinct assignments are:
 - the first two-cusp `(3,4)` survivor now has a reviewed marked `B4` group
   and affine normal form in `C/14`, with independent Sage/GAP replay in
   `C/20`. Its actual peripheral words are now an author packet in `C/21`,
-  under frozen independent review; local singular groups are tracked in C/30.
+  with C/26's scoped failed review requiring a root-basis/framing repair;
+  the repaired author packet now distinguishes root generators and supplies
+  interval radial bounds for the normal push-off homotopy. Fresh repair
+  review is pending. Local singular groups are tracked in C/30.
   The all-degree
   strand-image and link-quotient obstructions in `C/22` are independently
   reviewed in `C/23`: every C4 survivor has both pure-braid image and fold-
@@ -393,6 +402,17 @@ bounded queue. Current distinct assignments are:
   fold-kernel abelianization lattice are excluded. The remaining lattice
   is all Z^2; its characteristic A5 control shows that solvable-quotient
   iteration alone cannot finish the theorem.
+  C/33 supplies an author A5 control showing that C/29's central averaging
+  does not by itself isolate boundary homology in that perfect-kernel case.
+  The residual abelianization-surjective subgroups are not all asserted to
+  be normal or to come from perfect quotient groups.
+  C/34 now supplies an **author source-Euler exclusion** of the normal
+  perfect-quotient residue: regular normal perfect monodromy has meridian
+  fixed fraction at most 1/5, incompatible with the plane Euler equation.
+  It applies more generally to the primitive nodal-cuspidal class specified
+  there. Combined with C/32, the candidate quartic residue is nonnormal L
+  with full abelianization. This depends on fresh review of C/31 and C/34;
+  it does not prove the abstract half-twist theorem for perfect quotients.
   C/31 derives exact local retention counts and a source Euler test at
   author scope; its quartic specialization depends on the local transport.
   No inference from quotient fingerprints alone.

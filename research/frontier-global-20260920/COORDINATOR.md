@@ -171,6 +171,25 @@ C/32 extends the author C/29 character to proper abelianization lattices of
 the fold-kernel stabilizer, through an affine cocycle calculation. Its
 characteristic perfect-quotient control passes all solvable-image filters;
 it is not a C4 survivor or a Keller source. Review C/29 before its corollary.
+C/33 shows that central averaging alone fails for that control: a closed
+surface quotient retains central-invariant homology. It does not exclude
+other boundary-character extensions. The general residue is abelianization-
+surjective subgroups, not exclusively normal kernels of perfect quotients.
+The new C/34 author theorem bypasses that character gap for actual sources:
+regular normal perfect monodromy forces d<=mu/5, contradicting the primitive
+nodal-cuspidal source Euler bound. The quartic normal-kernel case is included.
+Review C/31's affine-open retention proof and C/34 before promotion. Combined
+with C/32, the candidate quartic residue is nonnormal L with ab(L)=Z^2;
+this is not a proof of the abstract half-twist theorem.
+
+C/26 rejects the unrepaired C/21 framing/basis claim while reproducing the
+finite root-frame braid words. A repair must distinguish the root basis from
+C/14's protected basis and certify epsilon-scaling to an actual normal
+push-off. Do not promote the peripheral node while this review gap remains.
+The author repair now provides uppercase root generators and a 212-bit
+interval bound over every radial epsilon disk along the normalization paths;
+both Sage replays pass. C/26 concerns the original frozen input, not this
+repair. A fresh repair review still needs to check the current files.
 
 For Nori-failure classification choose a minimal admissible simultaneous
 resolution or quantify over all possible positive resolutions. Arbitrarily
@@ -187,6 +206,8 @@ countercontrol, proof, executable evidence, and scope. They do not edit PLAN,
 the graph, registries, or other workers' proofs, and do not commit, push,
 stash, reset, or switch the shared worktree. Keep useful slots occupied with
 distinct bounded tasks; do not duplicate open-ended invention to fill slots.
+Fable/Claude owns `B_k` for `k>=5`; this team owns residual `B4` and local
+source constraints. The separate formal process owns the formal mirror.
 
 Use `math-frontier` for discovery and `proof-audit` for independent review.
 An author cannot independently review their own proof. A substantive repair

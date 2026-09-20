@@ -1,7 +1,7 @@
 # Canonical quartic: local singular-point subgroups in the global root frame
 
 **Status (20 September 2026).**  This is an independent local-slice
-transport for the canonical quartic.  C21 is not edited or imported as a
+transport for the canonical quartic.  This checker does not import C21 as a
 file.  The calculation uses the same exact anchor, root ordering, and
 approach paths as C21, but computes local meridians in transverse generic
 fibres; consequently the result is not inferred from the longitudinal
@@ -19,7 +19,7 @@ Use
 with
 
 \[
- B_4=\langle a,b,c\mid aba=bab, bcb=cbc, ac=ca\rangle.
+ B_4=\langle A,B,C\mid ABA=BAB, BCB=CBC, AC=CA\rangle.
 \]
 
 The global anchor is
@@ -37,7 +37,8 @@ and
 \]
 
 This is the same root-braid base frame in which C21's normal meridian is
-`a`.  For each singular parameter `s`, the connector first follows
+`A`; the lowercase C/14 protected tuple is not identified with this root
+tuple.  For each singular parameter `s`, the connector first follows
 `t:t_0 -> s-i/25` with the section `q=q(t)+epsilon`, then follows one
 straight coefficient segment to the local transverse slice below.  All
 segments are checked by exact `QQbar` root continuation, so each transported
@@ -49,7 +50,7 @@ For `s` in `{+1,-1,+sqrt(3),-sqrt(3)}`, put
 
 \[
  (p_s,q_s)=(p(s),q(s)),\qquad
- P_s=p_s+1/100,qquad Q_s=q_s+i/10.             \tag{1}
+ P_s=p_s+1/100,\qquad Q_s=q_s+i/10.             \tag{1}
 \]
 
 At fixed `p=P_s`, the equation `F(P_s,q)=0` has exactly two roots in the
@@ -68,28 +69,40 @@ just described and records the two words in their local-root order.  This is
 the standard local Zariski--van Kampen slice: a cusp gives a three-strand
 cluster and a node gives two disjoint two-strand clusters.
 
+The two-parameter radial issue from the C21 review is also checked on each of
+the four approach segments: the same 212-bit interval inequality excludes
+`F(p(t),q(t)+r)=0` for every `0<|r|<=|epsilon|`.  The subsequent straight
+coefficient connector and every local q-square are checked directly by
+four-root interval continuation.  The selected two roots are separated from
+the third q-root by more than one unit, while the local squares have radius
+`1/10000`; hence the displayed q-meridians do not accidentally include the
+far smooth fibre point.  The only topological input is the standard local
+Zariski--van Kampen identification of a generic transverse slice with the
+local branch-meridian group; no centrality or longitudinal word is used for
+that identification.
+
 ## Exact branch-marked words
 
 Write
 
 \[
- d:=c^{-1}bc.
+ d:=C^{-1}BC.
 \]
 
 Exact equality in `B_4` gives the following transported pairs:
 
 | singular point | two local branch meridians in the common global frame | local subgroup |
 |---|---|---|
-| cusp `t=-1`, `(p,q)=(2,-1)` | `(a,b)` | `\langle a,b\rangle\cong B_3` |
-| cusp `t=+1`, `(p,q)=(-2,-1)` | `(d a d^{-1},d)` | `\langle a,d\rangle=\langle a,c^{-1}bc\rangle\cong B_3` |
-| node branch pair `t=+sqrt(3)`, `(p,q)=(0,3)` | `(c,c^{-1}ac)` | `\langle a,c\rangle\cong\mathbb Z^2` |
-| node branch pair `t=-sqrt(3)`, `(p,q)=(0,3)` | `(a,aca^{-1})` | `\langle a,c\rangle\cong\mathbb Z^2` |
+| cusp `t=-1`, `(p,q)=(2,-1)` | `(A,B)` | `\langle A,B\rangle\cong B_3` |
+| cusp `t=+1`, `(p,q)=(-2,-1)` | `(d A d^{-1},d)` | `\langle A,d\rangle=\langle A,C^{-1}BC\rangle\cong B_3` |
+| node branch pair `t=+sqrt(3)`, `(p,q)=(0,3)` | `(C,C^{-1}AC)` | `\langle A,C\rangle\cong\mathbb Z^2` |
+| node branch pair `t=-sqrt(3)`, `(p,q)=(0,3)` | `(A,ACA^{-1})` | `\langle A,C\rangle\cong\mathbb Z^2` |
 
 The raw continuation output before the exact simplifications is retained by
 the checker.  For example, the `t=-1` first word is
-`b*a*b*a^-1*b^-1`, which is `a` by `bab=aba`; the `t=+1` second word is
-`c^-1*b*c`.  At `+sqrt(3)` the first word simplifies to `c`, while at
-`-sqrt(3)` it is `a`.
+`B*A*B*A^-1*B^-1`, which is `A` by `BAB=ABA`; the `t=+1` second word is
+`C^-1*B*C`.  At `+sqrt(3)` the first word simplifies to `C`, while at
+`-sqrt(3)` it is `A`.
 
 The cusp pairs satisfy the Artin relation `xyx=yxy`; the node pairs commute.
 Thus these are the actual local `B_3` and `Z^2` images, not merely two
@@ -124,4 +137,5 @@ timeout 180s sage research/frontier-global-20260920/C/check_quartic_local_subgro
 under Sage `10.9`, with exit status `0`.  It uses exact `QQbar` coefficient
 paths and `braid_in_segment`; no cover/passport enumeration is used.  The
 checker explicitly tests the two cusp braid relations, both node commutators,
-and the subgroup generator recoveries in the table.
+the subgroup generator recoveries in the table, and the four radial approach
+bounds.

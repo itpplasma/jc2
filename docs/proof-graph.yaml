@@ -10326,22 +10326,27 @@ nodes:
   - research/frontier-global-20260920/C/check_braid_strand_obstruction.py
 
 - id: C_20260920_QUARTIC_PERIPHERAL_TRANSPORT
-  status: AUTHOR-PROOF
-  review: pending
+  status: OPEN
+  review: research/frontier-global-20260920/C/26-luna-review-quartic-peripheral-words.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260920_TWO_CUSP_QUARTIC_MARKED_B4
   statement: >-
-    For the canonical two-cusp quartic in the specified common root frame,
-    the actual peripheral image is <a,c,ba^2b>; the two cusp local images
-    are <a,b> and <a,c^-1bc>, and the node local image is <a,c>.
+    Establish the canonical quartic's actual peripheral image <a,c,ba^2b>
+    in the root frame, with cusp local images <a,b>, <a,c^-1bc> and node
+    local image <a,c>, through certified normal framing and transport.
   boundary: >-
-    Exact Sage interval transport is author evidence pending independent
-    geometric/code review. Framing, coefficient paths and actual local
-    groups matter; centralizer identities alone would not prove the adapter.
+    C/26 independently replays the finite root-frame words but requires a
+    distinct root-basis convention and proof that the finite epsilon offset
+    is homotopic to a normal push-off. The author has supplied distinct root
+    notation and interval radial bounds; fresh repair review is pending.
+    Do not identify the root tuple with C/14's protected tuple. The local
+    C/30 computation remains author scope. Centralizer identities do not
+    prove the adapter.
     No universal cover exclusion follows from these words.
   files:
   - research/frontier-global-20260920/C/21-quartic-peripheral-words.md
+  - research/frontier-global-20260920/C/26-luna-review-quartic-peripheral-words.md
   - research/frontier-global-20260920/C/30-quartic-local-subgroups.md
   - research/frontier-global-20260920/C/check_quartic_peripheral_words.sage
   - research/frontier-global-20260920/C/check_quartic_local_subgroups.sage
@@ -10390,6 +10395,38 @@ nodes:
     divisor set are essential. No universal B4 or JC2 contradiction is proved.
   files:
   - research/frontier-global-20260920/C/31-local-retention-and-source-euler.md
+
+- id: C_20260920_REGULAR_PERFECT_SOURCE_EULER_EXCLUSION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  statement: >-
+    An actual Keller cover whose complete irreducible nonproper curve has
+    normalization A1, v ordinary nodes and c ordinary cusps with 3v-c>=1
+    has no regular normal perfect subgroup in its finite monodromy group.
+  result: >-
+    A fixed meridian acts as a nonidentity automorphism of the regular
+    perfect group. Its fixed subgroup has index at least five, since S4 is
+    solvable. Thus d<=mu/5 while the source Euler equation forces
+    1>=mu*(3v-c+1)/5>=2. The condition covers coprime primitive polynomial
+    nodal-cuspidal targets except the separately excluded single cusp.
+    In the quartic full-fold case this excludes normal free-kernel
+    stabilizers with full abelianization, including the characteristic A5
+    control, without a boundary-character extension.
+    More generally the Euler argument applies when the total analytic
+    branch surplus v and number ell of singular points satisfy 4v-ell>=1.
+  boundary: >-
+    Author proof depends on the separately unreviewed local-retention
+    source adapter C/31. It does not use the unrepaired peripheral transport
+    or assert the half-twist theorem. Transitive but nonregular perfect
+    subgroups are not covered. Combined with author C/32, the candidate
+    quartic residue has nonnormal free-kernel stabilizer and full
+    abelianization. No universal C or JC2 conclusion follows.
+  files:
+  - research/frontier-global-20260920/C/34-regular-perfect-source-euler-exclusion.md
+  - research/frontier-global-20260920/C/33-perfect-kernel-boundary-character.md
 
 - id: C_20260920_COMPLEMENT_INTERSECTION_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE
