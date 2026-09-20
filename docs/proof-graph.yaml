@@ -4645,6 +4645,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/177-coprime-power-bridge-negative.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/177-coprime-power-bridge-negative-luna-review.md
 
+- id: R30_Y2_POLAR_RESIDUAL_ENDPOINT_IDENTITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/179-polar-residual-endpoint-identity-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_COPRIME_POWER_BRIDGE_NEGATIVE, R30_BOUNDARY_RECTIFIED_NORMAL_FORM]
+  statement: "For a reduced irreducible nonconstant endpoint image at a generic smooth point of the fixed completion chart, J=1 forces order-four pullback and the undivided polar identities 4A p'=h_V and 4A q'=-h_U."
+  result: "Fresh Luna review 179 passes the chart, wedge sign, node control, formal cusp control, generic order-four calculation, undivided identities and conditional endpoint formula."
+  boundary: "Reduced/generic completion-chart scope only. Positive source initial degree does not determine endpoint degrees or birationality; constant endpoints, other infinity charts, the nilpotent point, source realization and JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/179-polar-residual-endpoint-identity.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/179-polar-residual-endpoint-identity-luna-review.md
+
 - id: R30_Y2_ACTUAL_SIGNED_NORM_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md
