@@ -4908,6 +4908,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/21-luna-darboux-cofactor-audit.md
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/21-luna-darboux-cofactor-audit-review.md
 
+- id: R30_Y2_TJURINA_PULLBACK_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/22-luna-tjurina-pullback-audit-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_TARGET_PULLBACK_DARBOUX_AUDIT]
+  statement: "Audit the target-pullback gradient/Tjurina quotient and its possible use against missing normalization branches."
+  result: "For f=h(P,Q), J(P,Q)=1 gives the exact tensor quotient B/(f,fx,fy)=B tensor_A A/(h,hU,hV), no common pulled-back gradient factor under quasi-finiteness, and the retained-point Tjurina length sum."
+  boundary: "The length counts only affine retained points; it gives no comparison with missing E-branches or compactified adjunction. That source-global adapter remains open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/22-luna-tjurina-pullback-audit.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/22-luna-tjurina-pullback-audit-review.md
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
