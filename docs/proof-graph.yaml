@@ -9123,6 +9123,98 @@ nodes:
   - research/unblock-round-20260920/torsion/sage/lemmaC2_B3.log
   - research/unblock-round-20260920/torsion/sage/lemmaC2_B4.log
 
+- id: UNBLOCK_20260921_RAMANUJAM_EQUIVALENCE
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS
+  statement: >-
+    A Keller counterexample with nonproper set h exists iff some finite
+    cover X_(H,R) of the complement of h (normalization minus the missing
+    components) is contractible and simply connected at infinity; the
+    reverse arrow uses Fujita (contractible smooth surfaces are affine) and
+    Ramanujam (contractible affine surface simply connected at infinity is
+    C^2). Three tests: pi_1 = 1, chi = 1 (H_2 = 0), Z_can = S^3; with a
+    connected end, H_3 vanishes by Lefschetz duality.
+  boundary: >-
+    Fujita and Ramanujam imported at statement level only (PDFs in
+    literature/). Precedent: Orevkov 1986, 1990; Kulikov, Nollet-Xavier.
+    Orevkov 1988's retracted reduction is the standing warning; reviewer
+    checklist in section 5, answers in section 7. Not Luna-reviewed.
+  files:
+  - research/unblock-round-20260920/torsion/11-ramanujam-equivalence.md
+  - research/unblock-round-20260920/torsion/12-test-three-is-a-homology-sphere-question.md
+  - research/unblock-round-20260920/torsion/19-universal-theorem-state.md
+
+- id: UNBLOCK_20260921_SLICE_GROUP_IS_BK
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260921_DUAL_OF_GRAPH_FAMILY_BRAID_GROUP
+  statement: >-
+    The complement group of every dual-of-graph curve (simple flexes and
+    bitangents) is B_k with fibre meridians a standard half-twist system:
+    the slice is the fibre of the coordinate projection of the discriminant
+    complement, the image of its pi_1 is normal and contains meridians of
+    both components of the bifurcation set, so the Zariski-van Kampen
+    relations of the slice present B_k; equisingular invariance extends
+    from generic to all such slices.
+  boundary: >-
+    Equisingular invariance of pi_1 (Zariski 1937) imported at statement
+    level; degenerate flexes or bitangents are outside the family.
+    Independently, C/70 (Astra) proves the peripheral statement by a
+    root-fibration argument. Not Luna-reviewed.
+  files:
+  - research/unblock-round-20260920/torsion/13-slice-group-surjects-onto-braid-group.md
+  - research/unblock-round-20260920/torsion/14-conjecture-g-for-generic-slices.md
+
+- id: UNBLOCK_20260921_PERIPHERAL_SUBGROUP_IS_CENTRALIZER
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260921_SLICE_GROUP_IS_BK
+  statement: >-
+    For every dual-of-graph curve the peripheral subgroup Gamma (image of
+    pi_1 of the normal circle bundle over h minus its special points) equals
+    the centralizer C(sigma_1) = < sigma_1, sigma_3..sigma_(k-1),
+    sigma_2 sigma_1^2 sigma_2 > of the half-twist in B_k: the punctured curve
+    is the fibre of the coordinate projection restricted to the smooth
+    discriminant locus, whose pi_1 is B_(1,k-2); the image of pi_1 of the
+    fibre is normal and contains a half-twist and the fat-point generator,
+    hence everything. This is statement (P) of C/64.
+  boundary: >-
+    Fenn-Rolfsen-Zhu 1996 generating set of the centralizer imported at
+    statement level (citation without DOI). Corroborated for k = 4 by the
+    C/21 words. Not Luna-reviewed; C/70 is an independent author proof.
+  files:
+  - research/unblock-round-20260920/torsion/20-peripheral-subgroup-is-the-half-twist-centralizer.md
+
+- id: UNBLOCK_20260921_T3_GENUS_CONDITION
+  status: AUTHOR-PROOF-CORRECTED
+  review: research/frontier-global-20260920/C/58-luna-review-seifert-source.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260921_RAMANUJAM_EQUIVALENCE
+  statement: >-
+    For an irreducible m'=1 nonproper set with smooth one-place missing
+    components, the end of X_(H,R) is the cover of the torus-knot exterior
+    at infinity with retained tori filled along the canonical meridians
+    (regular fibres) and missing tori filled along the disc framings;
+    Z_can = S^3 forces the filled base to have genus zero and every missing
+    component to have one place at infinity (incompressible tori otherwise).
+  boundary: >-
+    After the C/58 audit: the missing-filling slopes are NOT the lifted
+    0-framings, so the exceptional-order formula, the long-cycle bounds and
+    the exact pi_1 computations are withdrawn (note 17 section 9); only the
+    genus condition, the regular retained fillings and Theorem 6.1 stand.
+    The exact T3 test needs the framings from the lifted resolution.
+  files:
+  - research/unblock-round-20260920/torsion/17-t3-seifert-criterion.md
+  - research/unblock-round-20260920/torsion/18-t3-as-a-planar-dessin.md
+
 - id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-astra-finite-order-source-realization-luna-review.md
