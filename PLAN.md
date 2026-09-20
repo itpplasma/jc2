@@ -86,36 +86,14 @@ Its README separates the two different note04 files and concurrent provenance.
 - After review, apply both local and global budgets to one source record and
   its actual retained ideal. Keep g=n=1 and nonmonic key-polynomial survivors.
 
-## New author discovery and review sequence
+## New author packet
 
-The four files below are a linked proof packet, not independent review
-receipts. Review the global theorem first; its ramified-cycle conclusion
-uses the recorded boundary/Euler inputs and classical curve classification,
-not the local classification in the first three files.
-
-1. `ramified-only-cycle-and-global-monodromy-euler-obstruction.md`:
-   distinguish B from D, check purity, the Lin--Zaidenberg classification
-   consequence for CONNECTED components, scaling with basepoints, actual
-   local fiber blocks, transitivity, and k_q=f at the singleton vertex fiber.
-   Its N-4 refinement separately depends on the Orevkov local-rigidity import.
-2. `smooth-boundary-morse-cost-and-heavy-components.md` and
-   `non-morse-cyclic-cusp-controls.md`: check the cusp integral coefficient,
-   axis lengths and saturated Euler argument, then replay the explicit
-   countercontrol. The uniform local bound d>=2e-2 is false without scope.
-3. `low-cost-quadratic-germs-and-smooth-index-five-seven.md`: check the
-   weighted coefficient recurrence, homogeneous kernel, both tangencies,
-   normalization intersection lengths and use of f=1 before k_q=1. Its
-   index-six distribution is subsequently excluded by the global theorem.
-
-After the ramified-only cycle proof passes, use a shortest cycle in the
-ACTUAL G_B as the discovery object and preserve all original source labels.
-Do not satisfy the cycle requirement merely by appending an unramified
-missing component. The surviving cycle may still be perfectly compatible;
-no universal filling or polynomial-source contradiction is yet supplied.
-The higher-order and s>=4 non-Morse cases, nontrivial quotient points, the
-full nonmonic valuation algebra and signed-face semigroup gaps remain live.
-No local cyclic symmetry may be silently promoted to a global source
-factorization. Keep the new notes at AUTHOR-PROOF until fresh review.
+The ramified-cycle, Morse/non-Morse, and low-cost quadratic files are one
+linked AUTHOR-PROOF packet, not independent receipts. Review the actual
+finite-map cycle/source adapter before consuming the local classifications;
+retain all source labels and do not append an anonymous unramified component.
+Higher-order/non-Morse cases, quotient points, the full nonmonic algebra and
+signed-face gaps remain live. No local symmetry is a global factorization.
 
 ## Polynomial membership and multiplier continuation — author proofs
 
@@ -212,33 +190,15 @@ these author notes nor the reviewed Y2/Y4 controls promote a final JC2 node.
 **Current status:** no unrestricted JC2 proof or characteristic-zero
 polynomial Keller counterexample is currently certified.
 
-## Maximal-gap target-pencil continuation — author checkpoint
+## Maximal-gap target-pencil checkpoint
 
-In `research/r30-general-polar-rules/frontier-semigroup-gap-20260920/`,
-notes01--05 and README now give an explicit dependency chain. For primitive
-nonmonomial H, coprime r,s>1, and b-a=(rs-r-s)D, finite polynomial target
-cancellations force two maximally nodal rational fibres. The new note04
-adapts that actual pencil to a two-value morsification and derives
-1/r+1/s>1/2; only (2,2k+1), (3,4), (3,5), up to interchange, remain in
-THIS maximal-gap class. The source-line argument also forces
-b>=(r-1)(s-1)a. Note05 identifies the surviving A-series target pencil
-exactly as V^2-T_s(U) by legal target changes and supplies its source-line
-normalization. These are AUTHOR-PROOF CANDIDATES, not independently
-reviewed exclusions or a reduction of every Keller pair to this class.
-
-Fresh review should first audit note03's finite cancellation, all-fibre
-nonproper-component argument, infinity pole orders and complete critical
-budget; then note04's Milnor-tube, vanishing-cycle and Seifert adapters;
-then note05's polynomial normalization. Preserve the concurrent exact
-D*<r,s> target-spectrum theorem: once T has weight zero, a higher-degree
-search for a same-gap target multiplier cannot succeed. The next discovery
-is the actual global source extension of the A/E6/E8 pencils, or a route
-covering proper powers, nonmaximal gaps and nonintegral (b-a)/D. All
-original source/retained-boundary hypotheses remain mandatory.
-
-The supplemental `check_maximal_gap_pencil_algebra.py` passed 302 exact
-algebra checks locally; `replay-maximal-gap-algebra.md` records the actual
-command, Python/SymPy versions, checksum and published-blob comparison.
-It does not verify the geometric adapters or supply independent review,
-a full repository gate, or terminal JC2 closure. No existing evidence
-class or canonical proof-graph status is promoted by this addition.
+Notes01--05 in `frontier-semigroup-gap-20260920/` are AUTHOR-PROOF
+candidates only. Under their primitive nonmonomial hypotheses, finite
+cancellations yield two maximally nodal rational fibres; the two-value
+morsification leaves only `(2,2k+1)`, `(3,4)`, `(3,5)`, and note05 puts the
+A-series target in Chebyshev form `V^2-T_s(U)` with an explicit source line.
+The exact target-spectrum result says that, after a weight-zero monic
+relation, no higher-degree same-gap multiplier exists. Fresh review must
+audit note03's source adapter and note04--05's Milnor/Seifert and
+normalization steps before any use. The 302-check replay is algebra-only;
+no source extension, graph promotion, or final JC2 result follows.
