@@ -1,16 +1,16 @@
-# D-HG: high-genus boundary-lift experiment
+# E: high-genus / infinity boundary-lift route
 
-20 September 2026. PLAN.md owns priorities. This is the index of a mathematical package, not another live dashboard. D-HG preserves the existing D counterexample lane and all historical identifiers.
+20 September 2026. PLAN.md owns priorities. This is the index of a mathematical package, not another live dashboard. E is the high-genus/infinity route. The historical D label remains exclusively the explicit counterexample lane.
 
 ## What is implemented
 
 | File | Content | Evidence boundary |
 | --- | --- | --- |
-| 01-logarithmic-lift-obstruction.md | Full Riemann--Roch jet criterion for a logarithmic horizontal lift; local proof, uniqueness, dimension and dual certificate | AUTHOR-PROOF, fresh Luna review pending |
-| 02-value-motion-and-controls.md | Polynomial-in-Q subtest, infinity-order formula, two all-odd-degree high-genus controls, symplectic invariant-vector control | AUTHOR-PROOF, fresh Luna review pending |
-| dhg_exact.py | Exact QQ(r) solution/dual-witness consumer and independently reproducible test families | Author-executed, not a source-normalization engine or a geometric proof |
-| author-controls.json | Actual local run, exact answers, software versions and script hash | Not an independent review or a full repository gate |
-| 03-terminal-consumer-and-handoff.md | Conditional compactification-to-inverse argument; complete source gaps; review order and parallel invention contracts | Conditional consumer written; universal source implications OPEN |
+| 01-logarithmic-lift-obstruction.md | Full Riemann--Roch jet criterion for a logarithmic horizontal lift; local proof, uniqueness, dimension and dual certificate | INDEPENDENT-PASS-WITH-SCOPE (`04-luna-review.md`) |
+| 02-value-motion-and-controls.md | Polynomial-in-Q subtest, infinity-order formula, two all-odd-degree high-genus controls, symplectic invariant-vector control | INDEPENDENT-PASS-WITH-SCOPE (`04-luna-review.md`) |
+| e_exact.py | Exact QQ(r) solution/dual-witness consumer and independently reproducible test families | Author-executed, not a source-normalization engine or a geometric proof |
+| e-author-controls.json | Actual local run, exact answers, software versions and script hash | Not an independent review or a full repository gate |
+| 03-terminal-consumer-and-handoff.md | Conditional compactification-to-inverse argument; complete source gaps; review order and parallel invention contracts | INDEPENDENT-PASS-WITH-SCOPE; universal source implications OPEN |
 
 The exact graph is a sufficient route, with AND between its two red source obligations:
 
@@ -20,16 +20,16 @@ The exact graph is a sufficient route, with AND between its two red source oblig
     construct COMPLETE generic curve, boundary, RR basis and jets
       |                 (general source construction not implemented)
       v
-    DHG-GENERIC: force [j]=0 in coker(L(E) -> O_Z)       OPEN
+    E-GENERIC: force [j]=0 in coker(L(E) -> O_Z)       OPEN
       |
       v
-    D-HG1: unique generic logarithmic lift              AUTHOR-PROOF
+    E1: unique generic logarithmic lift              AUTHOR-PROOF
       |
       v
-    DHG-SPECIAL: regular extension at EVERY finite r    OPEN
+    E-SPECIAL: regular extension at EVERY finite r    OPEN
       |
       v
-    D-HG3: proper boundary-preserving local flows       CONDITIONAL AUTHOR-PROOF
+    E3: proper boundary-preserving local flows       CONDITIONAL AUTHOR-PROOF
       |
       v
     constant genus + all fibers irreducible
@@ -44,7 +44,7 @@ The existing genus-zero automorphism branch is a positive case, not a contradict
 
 ## Reproduce the exact controls
 
-    python3 research/r30-general-polar-rules/path-d-high-genus-20260920/dhg_exact.py --self-test
+    python3 research/r30-general-polar-rules/path-e-high-genus-20260920/e_exact.py --self-test
 
 The optional `--receipt PATH` writes a new AUTHOR-EXECUTED receipt, never a reviewer PASS. The original run used Python 3.13.5 and SymPy 1.14.0. Script SHA-256:
 
@@ -73,6 +73,6 @@ The new local proofs and examples are independently written. Their novelty is NO
 
 ## Integration and parallel work
 
-Follow the three review obligations and separate DHG-GENERIC / DHG-SPECIAL / DHG-SOURCE / optional DHG-MON contracts in note 03. Discovery may proceed conditionally during review. Preserve active A/B/C and counterexample work and the two existing Goal Mode prompts. Local/free models supply independent ideas; fresh Luna reviews load-bearing results; Astra invents rather than referees itself.
+Follow the three review obligations and separate E-GENERIC / E-SPECIAL / E-SOURCE / optional E-MON contracts in note 03. Discovery may proceed conditionally during review. Preserve active A/B/C and counterexample work and the two existing Goal Mode prompts. Local/free models supply independent ideas; fresh Luna reviews load-bearing results; Astra invents rather than referees itself.
 
 Canonical graph and frozen-check registration remain a coordinator integration task, followed by the actual repository gate. New author notes and this index do not silently promote graph statuses. No independent worker launch, full gate, Lean verification or local git pull is claimed; this session synchronized and committed through the authorized GitHub connector after direct GitHub DNS failed in the execution container.
