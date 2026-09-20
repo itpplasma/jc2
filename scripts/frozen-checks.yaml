@@ -586,6 +586,19 @@ R24_MULTIPLE_ROOT_LEAKAGE_JET_FILTER:
   provenance: gate-run
   result: PASS
   seconds: 0.42
+R24_MULTIPLE_ROOT_LEAKAGE_JET_FILTER_LUNA_REVIEW:
+  cap_seconds: 300
+  command:
+  - python3 research/r24-common-prefix/check_multiple_root_leakage_jet_filter.py
+  cwd: .
+  date: '2026-09-20'
+  expect: '36/36 exact checks PASS'
+  files:
+    research/r24-common-prefix/07-multiple-root-leakage-jet-filter.md: 75fe3dc64dab46198d0e1e1da2fc26379339963d1ffb1f986ba20ab98a5887aa
+    research/r24-common-prefix/check_multiple_root_leakage_jet_filter.py: 8ceb58f9f011fa9522459fdab2d165036ed6e82c789a4d75abad1a6c915f0965
+    research/r24-common-prefix/review-20260920-luna-multiple-root-leakage-jet-filter.md: 00432618a4c079157990c8df15888bb0587a6673f2716cb066a02bc564c1ff33
+  provenance: luna-independent-review
+  result: PASS-WITH-SCOPE
 R24_NATIVE_DEGENERATE_CUSP_CONTROL:
   cap_seconds: 300
   command:

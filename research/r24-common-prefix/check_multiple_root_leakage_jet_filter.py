@@ -98,7 +98,14 @@ def b1(e, q):
 checks.append(("(3,4) ell0 q3 excluded", b0(2, 3) > 6))
 checks.append(("(3,4) ell1 q3 saturates", b1(2, 3) == 6))
 checks.append(("(3,4) ell1 q5 excluded", b1(2, 5) > 6))
-checks.append(("(2,3) multiple root impossible by degree", 1 < 2))  # deg A'=1, so e<=1.
+A_23 = W**2
+deg_A23_prime = sp.degree(sp.diff(A_23, W), W)
+checks.append(
+    (
+        "(2,3) multiple root impossible by degree",
+        deg_A23_prime == 1 and 2 > deg_A23_prime,
+    )
+)  # deg A'=1, so a multiple root e>=2 cannot occur.
 
 failed = [name for name, ok in checks if not bool(ok)]
 print(f"{len(checks)-len(failed)}/{len(checks)} exact checks PASS")

@@ -1282,19 +1282,20 @@ nodes:
   - research/r24-common-prefix/check_simple_leakage_collision_resonance.py
 
 - id: R24_MULTIPLE_ROOT_LEAKAGE_JET_FILTER
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R27-A
   owner: master
-  review: pending
+  review: research/r24-common-prefix/review-20260920-luna-multiple-root-leakage-jet-filter.md
   depends_on:
   - R24_TERMINAL_SELF_INTERACTION_RESONANCE
   - R24_SIMPLE_LEAKAGE_COLLISION_RESONANCE
   statement: Let e=ord_omega g>=2 and ell=ord_omega h<e at a multiple root supporting first leakage. For ell=0 or ell=1, a weighted primitive reduction gives m | (Delta-1), q=(Delta-1)/m, and explicit collision budgets. For ell=0 the necessary bound is e(e+1)(q-1) <= (r-1)(s-1). For ell=1 polynomial weighted solvability additionally requires (e+1) not dividing (q-1), and e(e(q-1)-1) <= (r-1)(s-1).
-  result: In the strongest even-Delta sector, the (2,3) terminal sector has no leakage at any row because deg A'=1 makes all roots simple and packet 06 excludes them. For (3,4), the only double-root leakage passport is (e,ell,q)=(2,1,3), and an exact terminal family P=W^3+W t^m, Q=-t^(2m)/(2m)-(3/m)t^mW^2-(9/(4m))W^4 realizes it and saturates the Bezout budget. Higher e with ell>=2 remain open.
-  boundary: Terminal/local classification only. Does not prove a native support contradiction for the surviving q=3 passports or treat deeper nilpotent leakage jets ell>=2.
+  result: Luna Max independently passes the weighted-chain divisibility, internal-resonance, and collision-budget calculations at the stated terminal scope. In the strongest even-Delta sector, the (2,3) terminal sector has no leakage at any row because deg A'=1 makes all roots simple and packet 06 excludes them. For (3,4), the only double-root leakage passport is (e,ell,q)=(2,1,3), and an exact terminal family P=W^3+W t^m, Q=-t^(2m)/(2m)-(3/m)t^mW^2-(9/(4m))W^4 realizes it and saturates the Bezout budget. The checker’s vacuous (2,3) degree assertion was repaired to an explicit derivative-degree test; the 36/36 replay passes.
+  boundary: Terminal/local classification only. Does not prove a native support contradiction for the surviving q=3 passports, the immersed endpoint, q=5, the global source bridge, or unrestricted JC2. The separate deep-jet packet is not re-audited here.
   files:
   - research/r24-common-prefix/07-multiple-root-leakage-jet-filter.md
   - research/r24-common-prefix/check_multiple_root_leakage_jet_filter.py
+  - research/r24-common-prefix/review-20260920-luna-multiple-root-leakage-jet-filter.md
 
 - id: R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
   status: OPEN

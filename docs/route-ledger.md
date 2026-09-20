@@ -682,6 +682,15 @@ the obstruction to every `q=3`, `ell` in `{0,1}` RNS source, or proving a
 degree-dependent last-row theorem. The control remains non-Keller and does not
 close q=3.
 
+The same-day Luna Max audit of packet 07 passes the `ell=0/1` weighted-chain,
+internal-resonance, and collision-budget classification, including the sharp
+`(e,ell,q)=(2,1,3)` double-root control. It also repairs the checker’s vacuous
+`(2,3)` degree assertion with an explicit derivative-degree test; the replay is
+`36/36` exact checks. This is still terminal/local evidence only. The first
+unsupported bridge is literal native RNS support for the surviving passports;
+it does not replace the separate packet-08 deep-jet result or close the native
+q=3 chain.
+
 ### Submersion-coupled q=3 progress
 
 Packets 11-12 prove:
