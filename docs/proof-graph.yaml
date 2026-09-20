@@ -10464,8 +10464,8 @@ nodes:
   - research/frontier-global-20260920/C/46-luna-review-affine-primitive.md
 
 - id: C_20260921_NONAFFINE_PRIMITIVE_REDUCTION
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/49-luna-review-nonaffine.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260920_LOCAL_RETENTION_EULER
@@ -10482,10 +10482,12 @@ nodes:
   boundary: >-
     Uses the classical O'Nan--Scott theorem and the explicit source Euler
     input. Bounded A5 controls do not prove the universal counting argument.
-    Fresh independent review is pending. Almost-simple images remain open.
+    Fresh independent group-theoretic review passed; the actual source
+    adapter is separate. Almost-simple images remain open.
   files:
   - research/frontier-global-20260920/C/45-nonaffine-primitive-reduction.md
   - research/frontier-global-20260920/C/check_nonaffine_primitive.py
+  - research/frontier-global-20260920/C/49-luna-review-nonaffine.md
 
 - id: C_20260921_INVOLUTION_EQUALITY_EXCLUSION
   status: AUTHOR-PROOF
@@ -10564,8 +10566,8 @@ nodes:
   - research/frontier-global-20260920/C/33-perfect-kernel-boundary-character.md
 
 - id: C_20260921_FULL_CLASSICAL_ALL_ACTIONS
-  status: AUTHOR-PROOF
-  review: research/frontier-global-20260920/C/48-luna-review-full-classical.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/50-luna-review-classical-repair.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260920_LOCAL_RETENTION_EULER

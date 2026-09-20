@@ -467,10 +467,10 @@ Connectivity exclusions need that pencil transport; C/35 is unaffected.
   Euler forces meridian order two or three, and the Coxeter/cubic quotients
   contradict the descended C22/C32 consequences. C/46 independently passes
   this frozen packet, including a separate polycyclic cubic-group replay.
-  C/45 now gives an author uniform nonaffine reduction: every primitive
+  C/45 now gives a reviewed uniform nonaffine reduction (C/49): every primitive
   B4 image neither affine nor almost simple has meridian fixed fraction
   at most one fifth, contradicting Euler, and the exclusion survives
-  transitive refinements. A fresh Luna review is running. Together with
+  transitive refinements. C/49 verifies the group-theoretic scope. Together with
   C/42 this would leave almost-simple primitive quotients for the quartic,
   not arbitrary nonproper divisors. Sol's almost-simple FPR analysis leaves
   alternating subset/classical subspace families and an involution equality
@@ -482,7 +482,13 @@ Connectivity exclusions need that pencil transport; C/35 is unaffected.
   Fresh Luna review is running; strict AS exception families remain open.
   C/48 reviews C/40 with one endpoint repair: the uniform imported bound
   starts at field size greater than 16, while size 16 uses the odd-prime
-  argument. The repair is applied and under fresh independent check.
+  argument. C/50 independently passes that repair; C/40's group scope is
+  reviewed, with actual source Euler still a separate dependency.
+  Fable's torsion/17 section 5 now says T2 and its proposed T3 criterion
+  point in the same direction, not opposite directions. Do not claim a
+  T2+T3 orbit-count contradiction. Its missing-component disc and filling
+  slopes are under focused review; Astra is attempting a source-faithful
+  repair separately from the active braid/source-Euler proof.
   Do not assume C4 passes to block quotients: transport the specific
   transitivity and lattice consequences, or use Euler alone.
   C/38 extends the regular-perfect Euler bounds to reducible complete
