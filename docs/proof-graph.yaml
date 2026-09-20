@@ -10606,8 +10606,8 @@ nodes:
 
 
 - id: C_20260921_GENERAL_PERIPHERAL_SATURATION
-  status: AUTHOR-PROOF
-  review: pending fresh independent Luna review
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/77-luna-review-general-peripheral.md
   lane: UNBLOCK-TOPO
   depends_on: []
   statement: >-
@@ -10622,7 +10622,7 @@ nodes:
     braid group, and restoring the normal circle supplies the full half-twist
     centralizer.  Bounded exact controls agree with the theorem.
   boundary: >-
-    Fresh independent review is pending.  The theorem is a statement about
+    C/77 independently passes the stated scope. The theorem is a statement about
     the peripheral image under the root map; it does not prove injectivity of
     the whole complement root map.  Application to an actual Keller source
     therefore also needs the marked B_n complement identification or a
@@ -10630,6 +10630,7 @@ nodes:
     Euler/local-label hypotheses.  No unrestricted JC2 conclusion follows.
   files:
   - research/frontier-global-20260920/C/70-general-peripheral-saturation.md
+  - research/frontier-global-20260920/C/77-luna-review-general-peripheral.md
   - research/frontier-global-20260920/C/check_general_peripheral.py
   - research/unblock-round-20260920/torsion/20-peripheral-subgroup-is-the-half-twist-centralizer.md
 

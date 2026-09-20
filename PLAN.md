@@ -393,8 +393,8 @@ centralizer as external premises. The standard centralizer identification
 is being checked separately. C/64 derives the general graph-dual
 Euler/support identity conditional on full peripheral-centralizer image;
 C/66 independently passes that conditional argument. An all-degree
-normalization-bundle argument is now written in C/70, at author scope,
-and under fresh independent review. It proves the peripheral image in
+normalization-bundle argument C/70 now has independent scoped PASS in C/77.
+It proves the peripheral image in
 the root braid group, not injectivity of the full complement root map.
 C/68 proposes a direct marked complement isomorphism for Zariski-generic
 fixed-direction coefficient slices. C/73 passes the group/topology comparison
