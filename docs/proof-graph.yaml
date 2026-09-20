@@ -10413,6 +10413,48 @@ nodes:
   - research/frontier-global-20260920/C/25-luna-review-affine-braid-control.md
   - research/frontier-global-20260920/C/check_affine_braid_residual.py
 
+- id: C_20260921_NILPOTENT_FOLD_IMAGE
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  - C_20260920_AFFINE_B4_ALL_MODULUS_OBSTRUCTION
+  statement: >-
+    A finite transitive B4 action with transitive fold image and full
+    abelianization image of its fold stabilizer is trivial if the fold
+    image is nilpotent. This includes every action of the t=-1 Burau image.
+  boundary: >-
+    The group lemma is elementary, but its C4 application depends on the
+    author C/32 lattice theorem and C/29. Neither is promoted here.
+    No exclusion of arbitrary nonnilpotent fold images follows.
+  files:
+  - research/frontier-global-20260920/C/41-nilpotent-fold-image.md
+
+- id: C_20260921_AFFINE_PRIMITIVE_QUOTIENT
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_NILPOTENT_FOLD_IMAGE
+  - C_20260920_LOCAL_RETENTION_EULER
+  statement: >-
+    A transitive B4 action satisfying the quartic fixed-point Euler bound,
+    a retained fixed meridian, pure/fold transitivity and full fold-stabilizer
+    abelianization has no nontrivial affine primitive block quotient.
+  result: >-
+    Fixed-point arithmetic forces meridian order two or three. The former
+    contradicts pure-braid transitivity; the cubic presentation has nilpotent
+    fold image. Lattice containment and kernel transitivity pass to blocks;
+    descent of C4 itself is not asserted.
+  boundary: >-
+    C/29--32 and source Euler remain explicit author dependencies.
+    The cubic presentation computation requires independent review.
+    Almost-simple primitive quotients and universal geometry remain open.
+  files:
+  - research/frontier-global-20260920/C/42-affine-primitive-euler.md
+  - research/frontier-global-20260920/C/check_cubic_fold.g
+
 - id: C_20260920_LOCAL_RETENTION_EULER
   status: AUTHOR-PROOF
   review: pending
