@@ -24,31 +24,70 @@ Keep unrestricted mathematical invention and exact counterexample construction a
 
 Each task names the literal source and revision, quantified conclusion, established versus conditional inputs, first open implication, decisive controls, output and consumer. After initial falsification, give a promising mechanism sustained depth. Reopen a retired method only with a materially changed hypothesis, a repaired source adapter, or a new independent invariant—not new terminology.
 
-## Single-machine review and frontier roles
+## Shared-checkout ownership
 
-Machine 2 is no longer available. This checkout is the single Luna review and
-integration machine: Luna Max owns coordination, exact replay, repair,
-independent review, evidence promotion and all authoritative Git integration.
-There is no second closure coordinator. Keep review inputs source-pinned and
-send every load-bearing candidate through a fresh Luna review that did not
-author it.
+Effective 21 September 2026, by the user's explicit instruction. Codex and
+Fable/Claude work directly in this same `jc2` checkout on `main`. Do not
+create or use another Git worktree for this task. `CLAUDE.md` is a symlink
+to this file; preserve it. These live assignments supersede older model-role
+and machine-role instructions in historical workflow notes.
 
-A separate Astra research agent may run frontier invention directly in this same
-directory. Astra work is currently **on hold for this review lane**: do not
-start new Astra calls, rewrite or reset its files, or treat its output as
-reviewed. Watch its commits and packets, preserve them, and review only a
-frozen candidate after it arrives. Astra is an inventor, never a referee or
-promoter; the single Luna coordinator remains authoritative.
+The objective is ONE complete, correct proof of unrestricted JC2, with
+independent review. Completing every backup route is not required. The
+current primary route is source-labelled Euler/support exclusion; end
+topology is a fallback. A' and P are complementary conjectural hypotheses
+of one proposed geometric reduction, not two alternative complete proofs.
 
-The local/free-model discovery fanout is disabled in this phase. Do not restart
-its queue or local model services as a side effect of review. Remote daemons may
-remain available but are not evidence. If the user explicitly reactivates a
-route, assign it a bounded failure-criterion or replay task and keep its output
-separate from Luna certification.
+| Owner | Mathematical responsibility | Primary files |
+| --- | --- | --- |
+| Codex controller | Compose and review source-to-contradiction proofs; ordinary graph-dual exclusion; direct reducible Euler theorem; actual product/peripheral adapters; first graph-dual degeneration repair | `research/frontier-global-20260920/C/` |
+| Fable/Claude | Discover and sharpen the remaining geometry: maximal-cusp `X_b` spaces, a correctly scoped replacement for A', nonprimitive infinity, singular strata; produce exact examples and marked presentations that test or feed the product adapters | `research/unblock-round-20260920/torsion/` and its `sage/` directory |
+| Fresh Luna Max reviewers, coordinated by Codex | Independently reconstruct frozen candidates and their source applicability; return evidence and exact repairs | Scratch reports until controller integration |
+| Codex controller | Own authoritative PLAN/graph status, dependency reconciliation and promotion after review | `PLAN.md`, `docs/proof-graph.yaml`, route/provenance registries |
 
-Astra Max is for invention and genuine replanning, never the referee of its own result. In this phase it is paused here; any separate Astra packet must return through fresh Luna review before use. A timeout is not strategic failure. No model is forbidden from finding new mathematics; role allocation does not confer proof authority.
+Current division within the primary route:
 
-Luna Max handles coordination, mathematical follow-through, implementation, exact replay, repair and independent review. Freeze every load-bearing candidate; a fresh Luna that did not author it checks both the proof and its intended application. Substantive mathematics introduced during repair needs another fresh review. Every output remains conditional until its required review and applicability are established.
+- Codex finishes C/84--85 ordinary-family integration and the direct
+  product-union Euler proof. Its Astra worker owns the general marked
+  product/peripheral proof attempt for ordinary translated graph duals.
+  Fable's concrete union calculations feed that attempt; they do not certify
+  the universal product theorem.
+- Codex owns the first E6 graph-dual degeneration's root-map and Euler
+  adapter. Fable owns the broader singular-stratum geometry and `X_b`
+  mechanism in torsion/22--24. A new overlapping theorem needs an explicit
+  handoff before another worker is launched.
+- Codex's already-running A' falsification worker returns its bounded
+  coordinate/envelope controls to Fable's geometry lane; it is not a second
+  independent classification programme.
+- Do not promote a conjecture from a finite table or a group fingerprint.
+  Degenerate graph duals need not have group B_n, and arbitrary retained
+  fillings/source conditions do not automatically descend to block actions.
+
+Both controllers may commit and push coherent evidence in their owned files.
+Codex may also commit meaningful Fable edits, as the user authorized, after
+checking that the exact files form a complete checkpoint and are not being
+written by a live computation. Preserve authorship/provenance; this permission
+does not make an author packet independently reviewed. Fable supplies proposed
+status changes with evidence; Codex performs authoritative promotion.
+
+Before assigning work, inspect current HEAD, `git status`, recent commits and
+the relevant other owner's notes. Fetch before integration. Use fast-forward
+updates when possible; never reset, clean, switch branches, force-push, or
+stash another process's work. Shared HEAD and the index can change between
+commands: stage explicit owned paths and inspect the staged diff immediately
+before committing. If another process has staged unrelated work, coordinate
+instead of committing it accidentally. Do not use `git add .` or `git add -A`.
+
+Use parallel Sol-low workers for bounded proof development and escalate hard
+mathematical gaps to Astra Max when useful. Astra is an author, not its own
+referee. Every substantive proof or repair receives fresh Luna Max review of
+the exact source revision or patch digest. Workers return scratch evidence;
+they do not self-promote or edit authoritative state. Do not launch duplicate
+workers merely to fill slots. Each response/tool output is limited to about
+300 lines / 8k tokens; write long packets incrementally.
+
+The local/free-model discovery fanout remains disabled. Do not restart its
+queue, services or remote jobs as a side effect of these assignments.
 
 ## Low-trust breadth and computational trust
 
