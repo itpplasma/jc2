@@ -27,4 +27,10 @@ for o in Orbits(Group(pa, lam), Om) do
   if ordr <> 1 then Add(missexc, ordr); fi;
 od;
 Print(pfile, ": mu=", mu, " N=|Delta^2|=", N, " base sheets D=", D, " n3=", n3, " n4=", n4, " boundary tori(base)=", tb, " genus of filled base=", genus, " cone exceptional fibres=", exc, " missing tori=", nmiss, " missing-filling exceptional orders=", missexc, "  S3 possible only if genus=0 and #exceptional<=2: ", genus = 0 and Length(exc) + Length(missexc) <= 2, "\n");
+
+# places at infinity of each missing component: Gamma = <a, c, b a^2 b> orbits on non-fixed sheets, each split into <sigma, lambda_K>-orbits
+Gam := Group(pa, pc, pb*pa^2*pb);;
+plist := [];;
+for O in Orbits(Gam, Om) do if O[1]^pa = O[1] then continue; fi; Add(plist, Length(Orbits(Group(pa, lam), O))); od;
+Print(pfile, ": missing components (Gamma-orbits of moved sheets): ", Length(plist), ", places at infinity per component: ", plist, "  (T3 requires all ones)\n");
 QUIT;
