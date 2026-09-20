@@ -33,17 +33,17 @@ There is no second closure coordinator. Keep review inputs source-pinned and
 send every load-bearing candidate through a fresh Luna review that did not
 author it.
 
-A separate Astra worker may run frontier invention directly in this same
+A separate Astra research agent may run frontier invention directly in this same
 directory. Astra work is currently **on hold for this review lane**: do not
 start new Astra calls, rewrite or reset its files, or treat its output as
 reviewed. Watch its commits and packets, preserve them, and review only a
 frozen candidate after it arrives. Astra is an inventor, never a referee or
-promoter; the single Luna controller remains authoritative.
+promoter; the single Luna coordinator remains authoritative.
 
 The local/free-model discovery fanout is disabled in this phase. Do not restart
 its queue or local model services as a side effect of review. Remote daemons may
 remain available but are not evidence. If the user explicitly reactivates a
-route, assign it a bounded falsifier or replay task and keep its output
+route, assign it a bounded failure-criterion or replay task and keep its output
 separate from Luna certification.
 
 Astra Max is for invention and genuine replanning, never the referee of its own result. In this phase it is paused here; any separate Astra packet must return through fresh Luna review before use. A timeout is not strategic failure. No model is forbidden from finding new mathematics; role allocation does not confer proof authority.

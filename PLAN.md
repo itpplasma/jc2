@@ -134,7 +134,7 @@ hence
 
 These are strong filters but do not close arbitrary corner size.
 
-Accordingly the **sole terminal B0 target** remains the same-source
+Accordingly the **sole live B0 target** remains the same-source
 adjunction sign from B0/42--43:
 
     ord_p(eta_i) <= ord_p(H_i)
@@ -154,9 +154,9 @@ from boundary degree, one selected factor, or any fixed finite transverse
 Keller jet can work**. A closing proof must use the global polynomial identity
 `J(P,Q)=1` away from every selected factor, simultaneous relations among all
 factors, or the complete source boundary tree. More local/contact-degree
-cancellation is not a terminal route.
+cancellation is not a final route.
 
-The reviewed suffix is:
+The reviewed final suffix is:
 
     O=0  <=>  S in C[P,Q]  <=>  (P,Q) is a polynomial automorphism
        => all four inverse identities.
