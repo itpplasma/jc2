@@ -3829,15 +3829,27 @@ closure. See `frontier-rns-e-cokernel-sieve-20260920/` and graph node
 ## Async frontier controls (20 September 2026)
 
 Several compact-model proposals were immediately falsified and should not be
-reopened unchanged. On the localized Jacobian-one control
-\(U=(1-x)/x^2,\ V=x^3y/(x-2)\), the Keller differential defect
+reopened unchanged. The proposed localized Keller differential-defect
+calculation is **not accepted**: for
+\(U=(1-x)/x^2,\ V=x^3y/(x-2)\), the asserted identity
+\(d(xy-UV)=x\,dy-y\,dx-(P\,dQ-Q\,dP)\) has the wrong antisymmetric signs.
+The displayed derivative is instead the derivative of the corresponding
+symmetric expression. Thus the claimed polynomial primitive for the
+antisymmetric defect, and the resulting trace-pole countercontrol, are not
+evidence until an exact corrected identity is supplied.
+
+The valid scoped lesson is narrower: exact rational differentials do not by
+themselves imply pole-freeness, since a pure term \(U^{-2}dU\) has zero
+logarithmic residue. On the localized Jacobian-one control
+\(U=(1-x)/x^2,\ V=x^3y/(x-2)\), retain this only as a warning against the
+implication "zero residue \(\Rightarrow\) regular trace". The Keller
+differential defect
 
 \[
 \eta=x\,dy-y\,dx-(P\,dQ-Q\,dP)
 \]
 
-has a polynomial primitive while \(\operatorname{Tr}(x)=-1/U\); hence a trace
-pole does not force a nonzero source residue. The escape-fan face count fails
+has not been shown to have the claimed primitive there. The escape-fan face count fails
 by leading cancellation even for an automorphism and for \(F_m\), and the
 forward Ext-to-next-graded-piece shift fails already for \(R/(t^2)\); only
 the usual filtration-reversing duality remains. The dicritical-terminality
