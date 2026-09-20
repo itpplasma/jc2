@@ -84,7 +84,9 @@ Let y be a finite point of D_alpha cap C_beta satisfying:
 - y is a smooth point of D_alpha and C_beta;
 - no other component of A_F passes through y;
 - E_j is a missing divisor over D_alpha with ramification index e_j and
-  residue degree f_j.
+  generic residue degree f_j;
+- y is outside the finite branch-value set of the normalized horizontal map
+  E_j^nu -> D_alpha^nu (so the f_j generic points remain distinct over y).
 
 Write
 
@@ -118,10 +120,11 @@ Consequences:
 3. If the whole pulled-back cusp is degree-one componentwise at y, every
    missing ramification index meeting y must divide I.
 
-The formula is asserted only at the clean smooth target points above. Singular
-points of A_F, component collisions and points where several branch divisors
-meet require their full local normalization and are not silently folded into
-(8).
+The formula is asserted only at the clean smooth target points above, including
+horizontal-unramifiedness of E_j^nu -> D_alpha^nu. Singular points of A_F,
+horizontal branch values, component collisions and points where several branch
+divisors meet require their full local normalization and are not silently
+folded into (8).
 
 ## 4. What A2 now says
 
@@ -147,7 +150,8 @@ Assume all f_i=1. Then the restricted complement cover over
     C_beta minus (A_F cap C_beta)
 
 is the disjoint union of mu degree-one sheets, hence its monodromy is trivial.
-At every clean smooth intersection y as in Section 3, a small loop on C_beta
+At every clean smooth, horizontally unramified intersection y as in Section 3,
+a small loop on C_beta
 maps to a conjugate of the D_alpha meridian raised to I_y. Therefore
 
     rho(m_alpha)^(I_y)=1.                                (10)
