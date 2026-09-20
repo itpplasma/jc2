@@ -6128,6 +6128,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/08-rns-coupled-upper-face-drop.md
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/08-rns-coupled-upper-face-drop-luna-review.md
 
+- id: R30_Y2_RNS_REPAIR_RIGIDITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/12-rns-repair-rigidity-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_RNS_COUPLED_UPPER_FACE_DROP]
+  statement: "In the primitive proper-power RNS Keller sector, the coupled upper-face expression W° has a nonconstant Jacobian with P; every correction in C[P,B] that restores a constant Jacobian merely recovers the original mate up to scaling and a target shear, and target-legal repairs preserve the exposed noncentral face."
+  result: "Fresh Luna reviews pass the exact Leibniz identity, primitive-kernel/nonunit hypotheses, repair integration, positive-face inequality and stated controls."
+  boundary: "This is not a descent or RNS exclusion. Changes of the first generator, extra generators, signed/zero/axis weights, nonprimitive sectors, r>s without swapping, and excursions outside the rectangles remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/12-rns-repair-rigidity.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/12-rns-repair-rigidity-luna-review.md
+
 - id: R30_Y2_RNS_SIGNED_ENDPOINT_POLYNOMIALITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/09-rns-signed-endpoint-polynomiality-luna-review.md
