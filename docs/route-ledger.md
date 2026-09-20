@@ -3858,3 +3858,14 @@ boundary blowups raise valence; any repair must fix a relatively minimal
 polar-support model. These are controls, not JC2 counterexamples. The
 remaining charge/trace/residue and RNS projection survivors are escalated as
 separate frontier packets with explicit first unsupported implications.
+
+Fresh Astra/Luna checks add three scope limits. First, the antisymmetric
+source defect has no accepted localized polynomial primitive; the symmetric
+identity \(d(xy-UV)\) must not be substituted for it. Second, on a common
+normalizer \(d\log h\wedge d\sigma\) is exact, while
+\(d\log h\wedge d\log\sigma\) can carry a retained polar divisor; its
+residue does not become a filled-source obstruction without the missing M2
+source adapter. Third, a logarithmic pullback cokernel has a unit normal
+coefficient at a pole, but the tangential rank-two quotient and boundary
+intersections remain; target shears can change the marked fan arbitrarily.
+These are reviewed controls, not universal contradictions.
