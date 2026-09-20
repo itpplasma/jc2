@@ -175,6 +175,17 @@ the uniformity filter and the retired-inference ledger. Promotion below means
   or extension theorem; do not assume uniqueness of a minimal pencil model.
   Newton atypical-value lists may organize the finite special values but are
   not a closer by themselves.
+- **External Source-to-SV candidates:** preserve the scoped whole-plane branch
+  in `research/frontier-parallel-20260920/external-candidates/01-source-to-sv-and-local-controls.md`.
+  Candidate lemma: if one affine-linear source form is regular on every missing
+  divisor, it lies in the finite normalization and is constant on each missing
+  line. Under that hypothesis, the primitive zero-weight residue `tau_0`
+  may be forced constant by `J=1`, but this is UNREVIEWED. Exact local formal
+  controls show that regular volume, one regular coordinate, and constant
+  `tau_0` still do not force SV without whole-plane polynomiality. The live
+  object is the full restriction algebra `R_E`, not a guessed one-generator
+  graded algebra. Normal M1 residue data must be coupled to the tangential
+  connection explicitly; do not infer boundary velocity from a normal residue.
 - **Counterexample/search:** retain the existing bounded `A_f` reconstruction
   and F2 construction lanes. Link-at-infinity and escape-time calculations are
   generators/diagnostics only. Do not use the proposed "JC3 is false"
