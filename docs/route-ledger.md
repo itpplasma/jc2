@@ -5155,9 +5155,11 @@ does not follow from a coarse passport, degrees, or a resolution graph.
 Accordingly the C red is retargeted: the adapter is no longer the blocker.
 The live theorem is to exclude every transitive degree-`mu>1` representation
 with retained labels satisfying C2, C3P, C4 and PB for every admissible
-one-place/common-slope marked factorization. The filled-end sphere note
-`boundary-torsion/10-filled-end-sphere-candidate.md` remains only a conditional
-consumer because the relative source-end identification is unproved.
+one-place/common-slope marked factorization. The canonical normalization-based
+source-end adapter in `C/03-normalization-filled-end.md`, reviewed in
+`C/04-luna-review-normalization-filled-end.md`, now supplies the relative
+source-end identification at scope. It still does not prove that every
+nontrivial marked cover has nonspherical filled boundary.
 
 ## B0 generic-centre degree drop (20 September 2026)
 
@@ -5211,11 +5213,18 @@ common-slope theorem remains open.
 ## Filled-end sphere consumer reviewed (20 September 2026)
 
 `research/unblock-round-20260920/boundary-torsion/11-luna-review-filled-end-sphere.md`
-passes the filled-end consumer only conditionally: a marked filling identified
-relative to a standard product end of the actual `C2` has boundary `S3`.
-Contractibility, homology, PB, LF, and the marked braid adapter do not supply
-that relative source-end identification. The node remains conditional and is
-not a C or JC2 closure.
+passes the earlier filled-end consumer only conditionally: a marked filling
+identified relative to a standard product end of the actual `C2` has boundary
+`S3`. The canonical normalization source-end adapter is now independently
+passed at scope in `C/04-luna-review-normalization-filled-end.md`; it does not
+identify arbitrary prechosen surgeries or prove the universal nonspherical
+cover obstruction. The node remains a consumer, not a C or JC2 closure.
+
+The adapter does not close B0. A local boundary chart
+`E={u=0}`, `C_e={u=v^k}`, `z=lambda+v^e` has the same end plumbing for every
+`e` while `Delta=ord(eta)-ord(H)=e-1` varies. Therefore
+`Z_can=S3 => Delta<=0` (or `R_fin=0`) is unsupported and retired; B0 needs an
+independent source-global ramification theorem.
 
 ## Torsion lane: rank, not torsion (20 September 2026, evening)
 

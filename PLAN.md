@@ -311,6 +311,38 @@ Preferred mechanisms, in order:
 Do not spend effort enumerating already-excluded nodal families or rebuilding
 the marked braid adapter.
 
+### Current C review queue
+
+Machine 2 is unavailable. This machine owns all Luna review, checker replay,
+repair, integration and promotion; existing Luna tasks may run concurrently
+under this controller. Astra frontier work and local/free discovery fanout are
+paused in this lane. The restart contract is
+`research/frontier-global-20260920/COORDINATOR.md`; this section remains the
+bounded queue. Current distinct assignments are:
+
+- canonical source-end adapter: reviewed at scope in
+  `C/04-luna-review-normalization-filled-end.md`;
+- independent specification/code review of the filling controls:
+  `C/05-luna-review-filling-checker.md`;
+- arbitrary-component and arbitrary-infinity Nori intersection/genus ledger:
+  `C/06-general-nori-ledger.md`;
+- exact simultaneous-resolution controls using arbitrarily many translated
+  nodal cubics, with collision and tangency checks:
+  `C/07-translated-nodal-controls.md`;
+- primary-literature scope for Nori and Orevkov, distinguishing an abelian
+  Orevkov quotient from the full complement group:
+  `C/08-nori-orevkov-primary-scope.md`;
+- compactification-to-complement intersection-form linear algebra, including
+  degenerate boundary spans: `C/09-complement-intersection-ledger.md`.
+
+All `C/` paths above are relative to `research/frontier-global-20260920/`.
+Review packets return frozen evidence; only this controller edits authoritative
+state and promotes reviewed results. Refill with distinct review or
+implementation tasks as results arrive, not duplicate invention. Check the
+existing Claude log and new artifacts at coordination checkpoints; its current
+cuspidal batch must not be duplicated. B0 remains support for these
+source-global tests.
+
 ## B: fibre periods
 
 For every smooth irreducible component `C` of a P- or Q-fibre, the reviewed
