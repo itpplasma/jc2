@@ -21,3 +21,6 @@ if which == "dual_deg5_triple":       # dual of graph y = P(x), deg 5, with a tr
     P1 = (x^2 - 1)^2 * (x - 2)^2; P1 = S(str(P1).replace('x', 'xi')); p = P1.derivative(); q = xi * p - P1; run(which, impl(p, q))
 if which == "dual_deg6_generic":
     P1 = xi^6 + xi^4 - 3*xi^3 + xi; p = P1.derivative(); q = xi * p - P1; run(which, impl(p, q))
+if which == "dual34_plus_nodal34":  run(which, D34 * impl(xi^3 - 3*xi + 1, xi^4 + 2*xi^2 - xi))        # (3,4) dual-of-graph + nodal (3,4) curve, both through O
+if which == "dual34_plus_nodal34b": run(which, D34 * impl(xi^3 + xi, xi^4 - 2*xi^3 + 3*xi))
+if which == "three_dual34":         run(which, D34 * impl(xi^3 - 3*xi + 1, xi^4 + 4*xi^3 - 2*xi^2 - 12*xi + 3) * impl(xi^3 - 3*xi - 2, xi^4 + 4*xi^3 - 2*xi^2 - 12*xi - 5))
