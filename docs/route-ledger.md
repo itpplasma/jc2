@@ -4710,6 +4710,17 @@ all-`f_i=1` branch. No B0 or JC2 closure follows.
 None of these changes unrestricted JC2 status. The B0/29 bridge is a
 mechanism candidate; C0/14 is chiefly a no-go against a weak E mechanism.
 
+### Queue boundary-current candidate — killed (20 September 2026)
+
+The external queue's proposed source-boundary divergence current misapplied
+the identity map on a localized open plane: deleted lines were treated as
+missing finite-normalization branches without an open-immersion/normalizer
+record. Its differential identity is true but gives no source-labelled
+residue cancellation, and its quotient example is codimension two and not an
+admissible boundary. First unsupported implication: polar growth along a
+valuation implies an unramified branch outside the actual nonproper locus.
+See `research/frontier-parallel-20260920/external-candidates/03-queue-boundary-current-luna-kill.md`.
+
 - **C0/15 single-multiplier access — REVIEW WITH /14, THEN RETIRE THE
   INTERPOLATION CLOSER.** AUTHOR-PROOF. Formal adjunction converts the /14
   differential interpolation into one polynomial multiplier accessing
