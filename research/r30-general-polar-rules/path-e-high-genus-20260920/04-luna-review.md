@@ -1,12 +1,14 @@
-# Luna Max independent review: D-HG path-D packets
+# Luna Max independent review: path E high-genus packets
 
-Review base: `0cc74ee1`. The four D-HG inputs were unchanged in the merged
+Nomenclature note: this file was renamed from the former high-genus label to **E** after review; the mathematical content and verdict are unchanged.
+
+Review base: `0cc74ee1`. The four E inputs were unchanged in the merged
 head `395baa8b`, which adds only the terminal handoff packet. Reviewed inputs:
 
 * `01-logarithmic-lift-obstruction.md`
 * `02-value-motion-and-controls.md`
 * `03-terminal-consumer-and-handoff.md`
-* `dhg_exact.py` and `author-controls.json`
+* `e_exact.py` and `e-author-controls.json`
 
 ## Verdict
 
@@ -55,7 +57,7 @@ vanishing cycles force a common invariant class.
 ## Replay and evidence boundary
 
 ```text
-python3 research/r30-general-polar-rules/path-d-high-genus-20260920/dhg_exact.py --self-test
+python3 research/r30-general-polar-rules/path-e-high-genus-20260920/e_exact.py --self-test
 ```
 
 The replay exits successfully with script hash
@@ -65,6 +67,6 @@ generic solutions `1/(n*r)` in the isotrivial controls, zero common
 symplectic invariants, and mutation rejection. The committed receipt is
 author provenance (Python 3.13.5); no full gate is inferred.
 
-The universal source bridge (`DHG-GENERIC`) and exceptional-value extension
-(`DHG-SPECIAL`) remain OPEN. D-HG is conditional mathematics and negative
+The universal source bridge (`E-GENERIC`) and exceptional-value extension
+(`E-SPECIAL`) remain OPEN. E is conditional mathematics and negative
 controls, not unrestricted JC2 coverage.
