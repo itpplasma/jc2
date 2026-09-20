@@ -10255,8 +10255,11 @@ nodes:
   - research/frontier-global-20260920/C/check_cuspidal_quartic_group.g
 
 - id: C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/23-luna-review-braid-strand-obstruction.md
   lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MERIDIONAL_LINK_FILLING_OBSTRUCTION
   statement: >-
     For a finite-index subgroup H of B_n with strand image K in S_n, the
     quotient by all contained B_n-conjugate half-twists has rational first
@@ -10264,16 +10267,20 @@ nodes:
     is absent from K. Thus retained normal generation would force K=S_n,
     equivalently transitivity of the pure braid image on covering sheets.
   result: >-
-    Author proof uses integral crossing-cocycle orbit characters. A separate
-    epimorphism-to-link argument excludes actions of B4 factoring through
-    its meridian-preserving fold a=c. Both statements are independent of
-    covering degree; fresh review and a labelled-strand oracle are pending.
+    Integral crossing-cocycle orbit characters prove the rank bound.
+    For any meridian-preserving epimorphism to a link group, C4 also forces
+    the stabilizer image to be the whole quotient, equivalently transitivity
+    of the quotient kernel on original sheets. In particular a surviving
+    B4 action has both P4 and the fold kernel (a=c) acting transitively.
+    Fresh review and an independent labelled-strand oracle pass at scope.
   boundary: >-
-    Does not exclude pure-braid-transitive B4 actions with distinct images of
-    a and c, does not construct peripheral words, and does not close C or JC2.
+    Does not exclude all actions satisfying both kernel-transitivity
+    conditions, does not construct peripheral words, and does not close C or JC2.
     Apply to curves only through an independently reviewed meridian adapter.
   files:
   - research/frontier-global-20260920/C/22-braid-strand-image-obstruction.md
+  - research/frontier-global-20260920/C/23-luna-review-braid-strand-obstruction.md
+  - research/frontier-global-20260920/C/check_braid_strand_obstruction.py
 
 - id: C_20260920_COMPLEMENT_INTERSECTION_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE

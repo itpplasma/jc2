@@ -143,6 +143,26 @@ review before use. The next useful data are the actual peripheral words,
 not more quotient fingerprints or finite covering-degree tables. An abstract
 `B4` isomorphism alone does not transport retained labels or prove C4.
 
+The next group-theoretic restriction is `C/22`, independently reviewed in
+`C/23`. If `H<B_n` has finite index and its ordinary strand image `K<S_n`
+is proper, missing-pair orbit crossing characters survive every retained
+half-twist filling. Thus C4 requires `rho(P_n)` transitive. A meridian-
+preserving epimorphism `phi:G->L` to a link group also forces `phi(H)=L`,
+equivalently `rho(ker phi)` transitive; merely having such a quotient is not
+itself a contradiction. Apply this to the fold `B4->B3`, `a=c`.
+
+The exact remaining quartic sector therefore has two transitive normal
+subgroup images, from `P4` and the fold kernel. The affine family on `F_p^2`
+in `C/24` is a concrete stress test, not an exhaustive classification or a
+polynomial source. Ordinary strand permutations and covering-sheet
+permutations are distinct; `ac^-1` belongs to the fold kernel but only its
+square belongs to `P4`.
+
+For Nori-failure classification choose a minimal admissible simultaneous
+resolution or quantify over all possible positive resolutions. Arbitrarily
+adding boundary blowups can manufacture negative margins. No reviewed
+theorem yet classifies all defective actual Keller divisors into braid types.
+
 ## Workers, review, and integration
 
 Workers have distinct files and return an exact source pin, theorem or

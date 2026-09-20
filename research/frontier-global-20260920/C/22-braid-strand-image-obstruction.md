@@ -111,18 +111,25 @@ the equivalence in (2).
 
 There is a useful directional extension of the reviewed link-group theorem.
 Suppose `phi:G -> L` is an epimorphism carrying every designated meridian
-of `G` to a conjugate of a link meridian or its inverse, and suppose the
-given transitive action factors as `rho=rho_L phi`. Let `H,H_L` be the two
-point stabilizers. Then `phi(H)=H_L`. Moreover, every fixed-meridian lift
-in `H` maps to a fixed-meridian lift in `H_L`. Consequently
+of `G` to a conjugate of a link meridian or its inverse. For any finite-index
+`H<G`, put `H_L=phi(H)`. It has finite index in `L`. Every retained meridian
+in `H` maps to a meridian conjugate lying in `H_L`, hence to a fixed-meridian
+lift for the coset action of `L` on `L/H_L`. Consequently
 
     H/N_ret ->> H_L/N_fix,L.                            (6)
 
-When `L` is a nonempty link group and `mu>1`, Theorem LF makes the right
-side have nonzero rational first homology. Thus (6) contradicts C4.
-This uses a quotient **from the actual group onto a link group through
-which this action factors**. It does not use the invalid reverse inference
-that every quotient of a link group inherits LF.
+When `L` is a nonempty link group and `[L:H_L]>1`, Theorem LF makes the
+right side have nonzero rational first homology. Thus C4 forces
+
+    phi(H)=L,
+    rho(ker phi) transitive on the original cover sheets. (6a)
+
+The equivalence follows from `H ker(phi)=phi^-1(phi(H))`. This conclusion
+does not require the original action to factor through `phi`. In the special
+case where it does factor, `ker(phi)<=H` and `H=phi^-1(H_L)`, so a
+nontrivial original action has `[L:H_L]=mu>1` and is excluded.
+The map goes **from the actual group onto a link group**. This is not the
+invalid reverse inference that every quotient of a link group inherits LF.
 
 For `B_4=<a,b,c | aba=bab,bcb=cbc,ac=ca>`, the map
 
@@ -148,9 +155,11 @@ Both paths are relative to `research/unblock-round-20260920/`.
 Once C/14's actual meridian-marked `B_4` adapter is reviewed, any surviving
 Keller cover of that complete divisor must have both
 
-    rho(P_4) transitive,       rho(a) != rho(c),
+    rho(P_4) transitive,
+    rho(ker(B_4 -> B_3, a=c)) transitive,
 
 as well as all the independently required C2/C3P/C4/Euler/PB/end conditions.
+The second condition in particular implies `rho(a)!=rho(c)` for `mu>1`.
 In particular its meridian permutation cannot have order at most two:
 `P_4` is normally generated in `B_4` by the squares of standard half-twists,
 since adding those square relations gives the Coxeter presentation of `S_4`.

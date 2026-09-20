@@ -363,12 +363,21 @@ bounded queue. Current distinct assignments are:
   in `C/13` after repairing the target/source Euler notation;
 - the first two-cusp `(3,4)` survivor now has a reviewed marked `B4` group
   and affine normal form in `C/14`, with independent Sage/GAP replay in
-  `C/20`. Obtain its actual peripheral words in `C/21`. Review the new
-  all-degree strand-image and link-quotient obstructions in `C/22`; their
-  unresolved case is pure-braid-transitive monodromy not factoring through
-  the fold `a=c`. No inference from quotient fingerprints alone.
+  `C/20`. Obtain its actual peripheral words in `C/21`. The all-degree
+  strand-image and link-quotient obstructions in `C/22` are independently
+  reviewed in `C/23`: every C4 survivor has both pure-braid image and fold-
+  kernel image transitive. This is stronger than merely not factoring
+  through `a=c`. Analyze this residual sector without degree enumeration;
+  `C/24` tests one explicit affine family, not all such actions.
+  No inference from quotient fingerprints alone.
   Keep the Kulikov control `C/10`
   and review `C/17` as guards against dropping the plane Euler or Chau inputs.
+
+For geometric classification, Nori failure means failure of a positive
+simultaneous admissible resolution, or a specified minimal such resolution.
+Extra boundary blowups lower margins artificially. The proposed reduction of
+all remaining divisors to a short list of braid families is still conjectural;
+the finite cusp batch does not supply that source classification.
 
 All `C/` paths above are relative to `research/frontier-global-20260920/`.
 Review packets return frozen evidence; only this coordinator edits authoritative

@@ -1,3 +1,10 @@
+C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION:
+  cap_seconds: 30
+  command:
+  - python3 research/frontier-global-20260920/C/check_braid_strand_obstruction.py
+  cwd: .
+  expect: 'PASS: strand-following Artin relations'
+
 C_20260920_NORMALIZATION_FILLED_END:
   cap_seconds: 30
   command:
