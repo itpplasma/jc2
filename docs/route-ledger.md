@@ -2220,6 +2220,37 @@ source-labelled non-Keller integration control. The positive slice defect and
 mixed norm row are not Keller contradictions; the actual hypothetical-Keller
 adapter and a global incompatible condition remain open.
 
+### SC-3 common source/target cohomology record (Luna review 172)
+
+The coordinator-owned packet 172 freezes one common exact record for the
+reviewed SC-3/Kulikov control. Its checker joins packets 07, 08, 09 and 10,
+replays the common packet hash, and independently reconstructs
+
+\[
+T_1=\frac{18U(U+2V-1)}{\Delta},\quad
+T_2=\frac{9(U^2+6UV-U+2V^2-V)}{\Delta},\quad
+T_3=\frac{18V(U+2V-1)}{\Delta},
+\]
+
+the normalization
+
+\[
+E(t)=2t^4-4t^3+6t^2-2t+1,\quad
+U=(t-1)^2/E,\quad V=t^2(t-1)^2/E,
+\]
+
+the residues \(-9t^jdt/E\), and the three nonzero tube-period coefficients
+\(-9\alpha^j/E'(\alpha)\) at all four simple \(E\)-roots. The source
+classes \(b_1,b_2,b_3\) and target classes \(\omega_1,\omega_2,\omega_3\)
+are kept source/target labelled.
+
+Fresh Luna Max review 172 passes this integration with scope. The packet is
+not an actual \(\mathbb A^2\) Keller source: source A2 realization, the
+second source-fiber chart over \(4U+2V-1=0\), and the source-labelled
+trace/period transfer for a general Keller source remain OPEN. This packet is
+therefore a control and a frozen target for SC-4, not a same-source
+contradiction.
+
 ### GF3 filling and Y4 transport
 
 The GF3 checker in note 154 derives the exact index-two Schreier data and
