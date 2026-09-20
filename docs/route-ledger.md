@@ -4224,6 +4224,28 @@ Keller order constraints pass for the visible nonconstant-corrected-residue
 sector. Constant-corrected residues, no regular affine direction and the
 both-polar sector remain open; no E or JC2 closure follows.
 
+## A0 trace-primitive continuation (20 September 2026)
+
+`research/frontier-parallel-20260920/A0/17-trace-primitive-continuation-integration.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/A0/18-luna-review-trace-primitive-continuation.md`.
+The residue-zero continuation through the finite-point quotient, the centered
+integral-bracket primitive, and the diagonal/complementary determinant defect
+pass under the A0-13 hypotheses. The finite-frame curvature is not decomposed
+into that bracket subspace plus restricted boundaries, and source-module
+preservation is not proved; A0 and JC2 remain open.
+
+## E global Hamiltonian endpoint (20 September 2026)
+
+`research/frontier-parallel-20260920/E-GENERIC/14-global-nonproper-hamiltonian-connection.md`
+and its toric endpoint companion have an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/E-GENERIC/15-luna-review-global-hamiltonian-connection.md`.
+In the first-visible-transverse sector, the denominator-cleared Hamiltonian
+preserves the actual finite normalization and missing ideals; the quotient
+chart and volume calculation force a singular target image point. Preservation
+of the bounded residue image under the undivided connection, exclusion of the
+singular endpoint, and all other missing-prime sectors remain open.
+
 ## E integral-direction zero-weight rigidity (20 September 2026)
 
 `research/frontier-parallel-20260920/E-GENERIC/08-integral-direction-zero-weight-rigidity.md`

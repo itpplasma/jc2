@@ -7212,6 +7212,51 @@ nodes:
   - research/frontier-parallel-20260920/E-GENERIC/valuative-rows-luna-review.md
   - research/frontier-parallel-20260920/E-GENERIC/valuative-rows-receipt.json
 
+- id: R30_A0_TRACE_PRIMITIVE_CONTINUATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/18-luna-review-trace-primitive-continuation.md
+  lane: R30-A0
+  depends_on: [R30_A0_CANONICAL_RADIAL_RESIDUES]
+  statement: >-
+    The radial residue-zero continuation through the finite-point quotient and
+    the centered integral-bracket primitive are valid under the reviewed A0
+    trace-image/codifferent hypotheses; the complementary determinant defect
+    remains a nonzero same-source object in the localized control.
+  result: >-
+    The source primitive, module lift, and diagonal/complementary base-change
+    distinction pass at scope.
+  boundary: >-
+    The finite-frame curvature is not decomposed into integral brackets plus
+    restricted boundaries, and source Euler/radial preservation is not shown.
+    A0 and JC2 remain open.
+  files:
+  - research/frontier-parallel-20260920/A0/17-trace-primitive-continuation-integration.md
+  - research/frontier-parallel-20260920/A0/18-luna-review-trace-primitive-continuation.md
+  - research/frontier-parallel-20260920/A0/18-trace-primitive-continuation-receipt.json
+
+- id: R30_E_GLOBAL_HAMILTONIAN_ENDPOINT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/15-luna-review-global-hamiltonian-connection.md
+  lane: R30-E
+  depends_on: [R30_E_VALUATIVE_ROWS_FIRST_TRANSVERSE, R30_E_CONDUCTOR_PULLBACK_LENGTH]
+  statement: >-
+    In the first-visible-transverse sector, the denominator-cleared target
+    Hamiltonian preserves the actual finite normalization and missing ideals;
+    the invariant-ring endpoint chart, open-immersion coverage and volume
+    calculation force a singular target image point.
+  result: >-
+    The height-one stability estimate, actual source-to-chart adapter and
+    cyclic quotient endpoint replay pass with scope.
+  boundary: >-
+    Preservation of the bounded residue image under the undivided connection
+    and exclusion of the singular endpoint are unproved. Constant-corrected,
+    no-regular-direction and both-polar sectors remain open.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/14-global-nonproper-hamiltonian-connection.md
+  - research/frontier-parallel-20260920/E-GENERIC/actual-toric-neighborhood-and-distinguished-endpoint.md
+  - research/frontier-parallel-20260920/E-GENERIC/15-luna-review-global-hamiltonian-connection.md
+  - research/frontier-parallel-20260920/E-GENERIC/15-global-hamiltonian-receipt.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

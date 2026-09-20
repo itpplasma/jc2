@@ -59,7 +59,7 @@ The old B19 degree-descent assignment is not automatic: confront the exact B0/06
 
 **Direction matters:** `[c_a]` is already proved nonzero in the stated `H^2_dR(Hsat_0)` under the packet's hypotheses. A polynomial `B`-valued primitive already exists. The missing contradiction would be an INDEPENDENT whole-plane theorem forcing an `Hsat_0`-valued primitive for this particular source-kernel class, or an incompatible realization theorem. Reproving absence of that restricted primitive merely repeats nonvanishing.
 
-A0/13--16 now have Luna `PASS-WITH-SCOPE`: the trace-image/cohomology bypass, multiplier rigidity, radial residue evaluator and integral-bracket annihilation are valid at scope. The finite-frame curvature decomposition and source-multiplier preservation remain open.
+A0/13--18 now have Luna `PASS-WITH-SCOPE`: the trace-image/cohomology bypass, multiplier rigidity, radial continuation and integral-bracket annihilation are valid at scope. The finite-frame curvature decomposition and source-module preservation remain open.
 
 C27 is now a reviewed consistency identity, not a new degree theorem. Use it only with a genuinely independent upper bound on the SAME weighted defect. Similarly, `r_a b_a=a^mu` does not force units and `[c_(a^n)]=n[c_a]` supplies no extra independent directions. Off-diagonal fiber-product cohomology is not source `H^2(A2)`.
 
@@ -67,7 +67,7 @@ C27 is now a reviewed consistency identity, not a new degree theorem. Use it onl
 
 **Read:** the external-candidates/01 packet; E-GENERIC/**08** with **09-luna-review-integral-direction-zero-weight.md**; author **09** corrected transverse generator, **10** normalization-surjection, **11** gradient factorization, and reviewed **12--13** conductor pullback.
 
-The reviewed integral-direction result requires a regular affine source direction and a genuinely polar complementary coordinate. It forces constant primitive zero-weight residue; it does NOT establish SV or eliminate every such missing divisor. E-GENERIC/12--13 and the valuative-row review pass with scope; constant-corrected residues, no regular direction and both-polar sectors remain open.
+The reviewed integral-direction result requires a regular affine source direction and a genuinely polar complementary coordinate. It forces constant primitive zero-weight residue; it does NOT establish SV or eliminate every such missing divisor. E-GENERIC/12--15 and the valuative-row review pass with scope in the first-visible-transverse sector; undivided-connection preservation, constant-corrected residues, no regular direction and both-polar sectors remain open.
 
 **Next theorem:** handle deeper constant-residue/key layers, derive a source-specific constraint on the actual restriction algebra and its tangential motion, or treat missing primes with NO regular affine direction. Componentwise regular directions do not imply one common direction across all components.
 
@@ -91,7 +91,7 @@ Review only changed or newly load-bearing claims and their necessary ancestors. 
 
 1. **E transport/control:** the new K_flat countercontrol; transport 01--02's full-space, projection and simultaneous-monodromy claims; source-surjectivity and bounded-pole adapters. Keep all three monodromies distinct.
 2. **Native B0:** 13--14 source-to-face and exact ODE; B0/17--19's invariant-line consumer and formal control when selected. The reviewed 15 special-family algebra needs no duplicate review, but every new RNS application does.
-3. **Source modules:** E09--11's boundary-ring/normalization distinction and D0's new intermediate-field exclusions still need review before application. A0/13--16, B0/17--19 and E12--13 plus valuative rows are reviewed only at their recorded scopes.
+3. **Source modules:** E09--11's boundary-ring/normalization distinction and D0's new intermediate-field exclusions still need review before application. A0/13--18, B0/17--19 and E12--15 plus valuative rows are reviewed only at their recorded scopes.
 4. **One bounded evidence-index repair:** inspected graph entries after `blocked_inferences` are not indexed by `proof_context.py`, which reads only `nodes` and silently skips unknown dependencies. Reconcile record placement, aliases and missing IDs without changing mathematical statuses; add deliberate unknown-ID/duplicate/scope regressions. Until verified, exact file pointers here supplement the helper. This is a finite integration task, not permission for another orchestration project.
 
 The review queue does not halt conditional exploration or formalization. It does gate reliance on a claim as established. No new review/model execution is asserted by this plan.
