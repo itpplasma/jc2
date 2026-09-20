@@ -29,3 +29,15 @@ The same slice description holds for m' > 1 (p, q of degrees m'r, m's) inside E(
 ## 5. What this does and does not give
 
 It gives an organizing principle and a way to compute the group of the generic member of any stratum from a universal space, and it shows that abelian complement (hence exclusion) is the generic case in every sector, including m' > 1 and reducible ones. It does not classify the nonabelian strata, and it does not prove any T1-T3 statement on them; each nonabelian stratum needs its own group (computable by SIROCCO for representatives and, when the stratum is a universal slice, by the argument of note 14) and then the three tests.
+
+## 6. First strata data (certified, `strata_curves.sage`)
+
+| stratum | curve | affine singular length | complement group |
+|---|---|---|---|
+| tacnode (A_3) on (3,5) | p = xi^3 - 3xi, q with a tacnode at the fibre pair (2, -1) | 6 (= 4 nodes-equivalent + 2) | Z |
+| ordinary triple point (D_4) on (4,5) | p = (xi^2-1)(xi^2-4), q with q(1) = q(-1) = q(2) | 7 | Z |
+| E_6 on (4,5) | p' = xi^2(xi-1), q' = xi^3(xi+2) | 9 | Z |
+| A_4 on (3,5) | p = 2xi^3 + xi^2, q = xi^5 + xi^4 | 6 | Z |
+| (control) A_4 with p of degree 2 | p = xi^2, q = xi^5 + xi^4 | 4 | Z (r = 2, always abelian) |
+
+Together with note 06 (21 abelian cusp cells, all cells with s >= r + 2 or c <= r - 2 abelian) and note 07, every certified irreducible m' = 1 curve with a nonabelian complement is a dual-of-graph curve (s = r + 1, q' a linear multiple of p'). Conjecture A' (sharpened). An irreducible polynomial curve of coprime type (r, s) has nonabelian complement only if s = r + 1 and q' = (alpha xi + beta) p', i.e. only on the dual-of-graph stratum and its degenerations. Heuristic: the polynomial envelopes of families of lines y = g(xi) x - P(xi) are polynomial curves only for linear g, so the dual-of-graph stratum is the only "discriminant slice" stratum among polynomial curves, and section 2 makes abelian the generic case of every other stratum sampled so far. If Conjecture A' holds, the entire irreducible m' = 1 sector of the hard geometry reduces to the graph-dual family already under attack (C61/C64/C70 and notes 13-14, 20), plus its degenerations.
