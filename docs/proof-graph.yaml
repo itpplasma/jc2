@@ -1372,16 +1372,17 @@ nodes:
   - research/r24-common-prefix/review-20260920-luna-native-arbitrary-depth-saturation.md
 
 - id: R24_NATIVE_ALL_FACE_SATURATION
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R27-A
   owner: master
-  review: pending
+  review: research/r24-common-prefix/review-20260920-luna-native-all-face-saturation.md
   depends_on: [R24_NATIVE_ARBITRARY_DEPTH_SATURATION]
   statement: "For arbitrary squarefree maximal face f and P=(y^k f(x^2y))^r+lambda x, polynomial Hermite assembly gives one literal native mate matching arbitrarily many terminal rows simultaneously at every face root."
-  result: "The same source family has exact critical algebra C[x,y]/(P_x,P_y) ~= C[z,X]/(k f+z f', lambda X^(2kr+1)-2kr(z^k f)^r), of dimension deg(f)(2kr+1), so no polynomial Keller mate of any degree exists for these sources."
+  result: "Luna Max independently passes the all-face Hermite assembly and critical-algebra identity. The same source family has exact critical algebra C[x,y]/(P_x,P_y) ~= C[z,X]/(k f+z f', lambda X^(2kr+1)-2kr(z^k f)^r), of dimension deg(f)(2kr+1), so no polynomial Keller mate of any degree exists for these sources."
   boundary: "The critical-algebra obstruction is proved only for this explicit source family; it is not an unrestricted gradient/support theorem."
   files:
   - research/r24-common-prefix/08-native-all-face-saturation.md
+  - research/r24-common-prefix/review-20260920-luna-native-all-face-saturation.md
 
 - id: R27_Q3_ARBITRARY_DEPTH_SHADOW
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -1959,21 +1960,22 @@ nodes:
   - research/r28-integrable-systems/review-20260920-luna-rns-face-time-residue.md
 
 - id: R28_NEWTON_EDGE_TIME_RESIDUE_FILTER
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R28
   owner: master
-  review: pending
+  review: research/r28-integrable-systems/review-20260920-luna-newton-edge-time-residue-filter.md
   cross_model_review: research/r28-integrable-systems/review-20260919-sonnet-newton-edge-time-residue-filter.md
   depends_on:
   - R28_GENERIC_TIME_DICHOTOMY
   statement: In a projective infinity chart let Phi(s,Y)=s^D(P(1/s,Y/s)-p). For a compact local Newton edge from (i0,j0) to (i1,j1), with Delta_i=i1-i0>0, Delta_j=j0-j1>0, h=gcd(Delta_i,Delta_j), and a simple nonzero edge root, the canonical time form has order R_E/h-1 where R_E=(D-2-i0)Delta_j-(j0-1)Delta_i.
-  result: If R_E=0, equivalently the local edge line passes through (D-2,1), the branch residue is forced nonzero. Hence eta_P is not rationally exact and P has no rational or polynomial Keller mate. If R_E>0 the branch residue is zero; R_E<0 requires higher Hermite analysis.
+  result: Luna Max independently passes the chart identity, edge-order formula and resonant/nonresonant controls. If R_E=0, equivalently the local edge line passes through (D-2,1), the branch residue is forced nonzero. Hence eta_P is not rationally exact and P has no rational or polynomial Keller mate. If R_E>0 the branch residue is zero; R_E<0 requires higher Hermite analysis.
   boundary: Does not prove every RNS/q=3 survivor has a resonant edge or decide second-kind classes when all residues vanish.
   files:
   - research/r28-integrable-systems/05-newton-edge-time-residue-filter.md
   - research/r28-integrable-systems/check_newton_edge_time_residue.py
   - research/r28-integrable-systems/review-20260919-sonnet-newton-edge-time-residue-filter.md
   - research/r28-integrable-systems/review_20260919_sonnet_newton_edge_time_residue_filter.py
+  - research/r28-integrable-systems/review-20260920-luna-newton-edge-time-residue-filter.md
 
 - id: R24_FIRST_LEAKAGE_DIVISIBILITY
   status: OPEN

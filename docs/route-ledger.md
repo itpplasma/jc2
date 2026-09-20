@@ -111,6 +111,22 @@ reviewed nonzero simple face-root cluster (`delta>=4`), so this observable is
 silent there. Other infinity places, the second-kind class and the source
 adapter remain open.
 
+## R24 all-face saturation control (20 September 2026)
+
+An independent Luna Max review passes the CRT/Hermite gluing and the exact
+critical-algebra calculation for the explicit squarefree family
+`P=(y^k f(x^2y))^r+lambda*x`. The referenced finite-depth replay passes. This
+is a non-Keller control with a source-family critical algebra, not a theorem
+about arbitrary native RNS survivors.
+
+## R28 Newton-edge time filter (20 September 2026)
+
+An independent Luna Max review passes the projective chart identity and the
+edge order formula `ord(eta_P)=R_E/h-1`, with fresh resonant and nonresonant
+edge controls. A simple edge through `(D-2,1)` gives a nonzero residue. The
+remaining source adapter is to force such an edge on every relevant survivor;
+higher-pole and second-kind cases remain open.
+
 
 ## R26 demotion (18 September 2026)
 

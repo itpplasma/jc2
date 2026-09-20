@@ -617,11 +617,12 @@ R24_NATIVE_DEGENERATE_CUSP_CONTROL:
   command:
   - python3 research/r24-common-prefix/check_native_degenerate_cusp_control.py
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-20'
   files:
     research/r24-common-prefix/04-native-degenerate-cusp-control.md: a767bf6b61e7de9aeb955bbd26d87013f3406afcab6af73f8e259eabc9925d52
     research/r24-common-prefix/check_native_degenerate_cusp_control.py: bd7087e88131912e325fb0c27a8f6c1fdfac896df265b4e5448aeb0700222e4b
-  provenance: gate-run
+    research/r24-common-prefix/review-20260920-luna-native-degenerate-cusp-control.md: 2a966234cdb8bcca5dc3c4507174e24856687a1010db5108f4028500e3c85c55
+  provenance: luna-independent-review
   result: PASS
   seconds: 2.37
 R24_NATIVE_FIRST_UNABSORBABLE_ROW:
@@ -705,6 +706,19 @@ R24_NATIVE_ARBITRARY_DEPTH_SATURATION:
     research/r24-common-prefix/review-20260919-sonnet-native-arbitrary-depth-saturation.md: accfa7bdb9cb5bc37e7f011c6107c33de0662374dd5bbdcf61c7e7c574879414
     research/r24-common-prefix/review_20260919_sonnet_native_arbitrary_depth_saturation.py: 0e3f2e55ff919ab1bd25026514340c5ca8c60e49d91b9409bbe4e88c8f48b062
     research/r24-common-prefix/review-20260920-luna-native-arbitrary-depth-saturation.md: acb87adf94b6b7b8166254f12f2fa01c212802a9521845dad9a4cc8a16f0701f
+  provenance: luna-independent-review
+  result: PASS
+R24_NATIVE_ALL_FACE_SATURATION:
+  cap_seconds: 300
+  command:
+  - python3 research/r24-common-prefix/review_20260919_sonnet_native_arbitrary_depth_saturation.py
+  cwd: .
+  date: '2026-09-20'
+  expect: ALL CHECKS PASS
+  files:
+    research/r24-common-prefix/08-native-all-face-saturation.md: f973047b3b561db9d3d24291c32c2a950ddf2b9793989b9885e5db7fa0df78d6
+    research/r24-common-prefix/review_20260919_sonnet_native_arbitrary_depth_saturation.py: 0e3f2e55ff919ab1bd25026514340c5ca8c60e49d91b9409bbe4e88c8f48b062
+    research/r24-common-prefix/review-20260920-luna-native-all-face-saturation.md: 00656fc8201146aa3c979556f172916c30ef72ae20f02a1d549934f3cf97c435
   provenance: luna-independent-review
   result: PASS
 R24_TERMINAL_TRANSVERSE_RECURRENCE:
@@ -991,13 +1005,14 @@ R28_NEWTON_EDGE_TIME_RESIDUE_FILTER:
   command:
   - python3 research/r28-integrable-systems/check_newton_edge_time_residue.py
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-20'
   files:
     research/r28-integrable-systems/05-newton-edge-time-residue-filter.md: 7110a8515428d12a69231b84ac0eae45bff1625f266f84154efbecfad302c7a3
     research/r28-integrable-systems/check_newton_edge_time_residue.py: 79336f32d1dc737bea25ecddf62768100866edac7f0970e4fe67ae1fd251d3ab
     research/r28-integrable-systems/review-20260919-sonnet-newton-edge-time-residue-filter.md: acb5c536c89f842e9cb6e796a32764791f6cd77a602231fda45a539d2dd8ebc7
     research/r28-integrable-systems/review_20260919_sonnet_newton_edge_time_residue_filter.py: 4c2873732018504740ba90fc42bdad96e3f646123744108302384b8339b617a9
-  provenance: gate-run
+    research/r28-integrable-systems/review-20260920-luna-newton-edge-time-residue-filter.md: 4c8f7027fb3c9e9147deaeae1b5399f651c4e58ca406baa7285fa5c60ea43026
+  provenance: luna-independent-review
   result: PASS
   seconds: 0.28
 R28_RNS_FACE_TIME_RESIDUE_SILENT:

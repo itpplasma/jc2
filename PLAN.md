@@ -59,7 +59,9 @@ more bounded cases or compatible identities are accumulated.
    `(1,2)`, even-`u`, maximal-span squarefree sector also has an independently
    reviewed polynomial approximate-root assembly through the required rows
    (`660/660` exact replay). What is not proved is the source-uniform native
-   support contradiction or a legal descent.
+   support contradiction or a legal descent. The all-face saturation control
+   now has an independent pass as an explicit non-Keller family with a finite
+   critical algebra; it does not transfer to arbitrary RNS sources.
 
 5. **GREEN — substantial global source restrictions.** Retained-sheet coverage,
    class/norm identities, Euler budgets, source-labelled local monodromy,
