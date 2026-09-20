@@ -689,6 +689,23 @@ only: native divisibility, original-plane exclusion of the ramification branch,
 and immersed nodal normalizations remain open. The related exact replay is
 `78/78`.
 
+The upstream transverse-recurrence node is now independently reviewed as
+well. The coordinate determinant `t^(Delta-2)/z`, the coefficient identity
+`D_k=sum_{i+j=k+1} i(A_i B_j'-B_i A_j')`, and the endpoint split
+`D_(Delta-2)=kappa/alpha` pass the same `78/78` exact replay. This remains a
+reduced-jet identity conditional on the global Keller hypothesis; it does not
+construct the terminal chart from an arbitrary source or supply native
+residual-class exclusion.
+
+The upstream global approximate-root node is also independently reviewed in
+the primitive `(1,2)`, even-`u`, maximal-span squarefree-face sector. The
+centered Weierstrass argument removes nonzero-face-root poles below
+`2*Delta`, exact endpoint convolution gives the native support interval, and
+the pullback through `Delta+1` is polynomial. The `660/660` replay and a fresh
+`(u,v,r)=(2,5,2)` instance pass. This supplies polynomial approximate-root
+data only: `H_+` need not lie in `C[P,Q]`, so no legal Keller descent or
+source-uniform conclusion follows.
+
 ### Arbitrary-depth q=3 shadows kill bounded-depth closure
 
 Packet 09 constructs one fixed `q=3, ell=0` source with literal mates in

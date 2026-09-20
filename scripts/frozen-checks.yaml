@@ -677,6 +677,36 @@ R24_RAMIFICATION_LEAKAGE_DICHOTOMY:
     research/r24-common-prefix/review-20260920-luna-ramification-leakage-dichotomy.md: b0f9ff6947342ba6e154a30068e23a43fbd4ba668be2ad5d964da681e893efa5
   provenance: luna-independent-review
   result: PASS
+R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT:
+  cap_seconds: 900
+  command:
+  - python3 research/r24-common-prefix/check_global_prefix.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: 660/660 exact checks'
+  files:
+    research/r24-common-prefix/01-global-polynomial-prefix.md: 64c351aa8b245feac6bf38e5e731d507a479d1b45f1c590658adb19fe045cd4
+    research/r24-common-prefix/check_global_prefix.py: c2ecc972cd19d0954402b45896e1b68253bdd2c89c62139e36705595c3715fda
+    research/r24-common-prefix/review-20260919-sonnet-global-polynomial-prefix.md: 81b6de0214b4c50f60c5f379a7fc2cbc1e574370d307febab24665eaa588cb1a
+    research/r24-common-prefix/review_20260919_sonnet_global_polynomial_prefix.py: 1c0cafee69618da0c922c9bea76733b8a152c5438e257499c052f3c1eab7226c
+    research/r24-common-prefix/review-20260920-luna-global-polynomial-approximate-root.md: c2ae9616ea6bc32d6f46edeb677225bf1bcd835abccce82be44b5c367b7a9db6
+  provenance: luna-independent-review
+  result: PASS
+R24_TERMINAL_TRANSVERSE_RECURRENCE:
+  cap_seconds: 900
+  command:
+  - python3 research/r24-common-prefix/check_terminal_newton.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: 78/78 exact checks'
+  files:
+    research/r24-common-prefix/02-terminal-transverse-dichotomy.md: e1dfdd31110482b21de01ae5b90ff6057dc5c2618ffe54e1dfd3a2c5f695dfa0
+    research/r24-common-prefix/check_terminal_newton.py: 1af2b0b57360cb3552829c94b08c0dbfbe3c5407796e7ca5f33513f0575c4320
+    research/r24-common-prefix/review_20260919_sonnet_terminal-transverse-recurrence.py: 279af14e068ab47631cd17fb33125ece88dda6b1a21769fe85cdc250fc6a85e2
+    research/r24-common-prefix/review-20260919-sonnet-terminal-transverse-recurrence.md: 7b1cfeca1721cc69ddcf5a05116072ba000264431c95e4f62c28a1f168c36c95
+    research/r24-common-prefix/review-20260920-luna-terminal-transverse-recurrence.md: 56876b6e789aed85a526099a887d41690c17f1032c4af65eacca15d3e272a4e9
+  provenance: luna-independent-review
+  result: PASS
 R24_SIMPLE_LEAKAGE_COLLISION_RESONANCE:
   cap_seconds: 300
   command:

@@ -1161,34 +1161,39 @@ nodes:
   - research/r24-common-prefix/review_20260919_sonnet_hostile_review.py
 
 - id: R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   imported_from: docs/history/proof-graph-r24.yaml
-  review: pending
+  review: research/r24-common-prefix/review-20260920-luna-global-polynomial-approximate-root.md
   cross_model_review: research/r24-common-prefix/review-20260919-sonnet-global-polynomial-prefix.md
   depends_on:
   - R24_HOSTILE_REVIEW_SIMPLE_CLUSTER
   - R24_HOSTILE_REVIEW_PREPARAMETER
   statement: In the primitive (1,2), maximal-span squarefree, even-u sector, the selected rth-root coefficients of the toric P-polynomial are Laurent-polynomial for all rows j<2*delta, satisfy sharp native support intervals, and through j=delta+1 pull back to an actual polynomial approximate root H_+ in C[x,y].
-  result: The local common prefix is globally assembled into original-ring polynomial data, closing the old R23_GLOBAL_COMMON_ROOT_PREFIX assembly gap in this strongest sector.
-  boundary: H_+ is not proved to lie in C[P,Q] and subtracting H_+^r is not a legal Keller descent. At j=delta+2 a negative native y-power can first occur.
+  result: Luna Max independently passes the centered-root pole removal, sharp native support interval, and polynomial pullback through j=delta+1. The exact replay returns 660/660 checks, with a fresh (u,v,r)=(2,5,2) instance at face root z=2.
+  boundary: The stated primitive (1,2), even-u, maximal-span squarefree-face scope is essential. H_+ is not proved to lie in C[P,Q] and subtracting H_+^r is not a legal Keller descent. At j=delta+2 a negative native y-power can first occur; repeated roots, other sectors and source transfer remain open.
   files:
   - research/r24-common-prefix/01-global-polynomial-prefix.md
+  - research/r24-common-prefix/check_global_prefix.py
   - research/r24-common-prefix/review-20260919-sonnet-global-polynomial-prefix.md
   - research/r24-common-prefix/review_20260919_sonnet_global_polynomial_prefix.py
+  - research/r24-common-prefix/review-20260920-luna-global-polynomial-approximate-root.md
 
 - id: R24_TERMINAL_TRANSVERSE_RECURRENCE
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   imported_from: docs/history/proof-graph-r24.yaml
-  review: pending
+  review: research/r24-common-prefix/review-20260920-luna-terminal-transverse-recurrence.md
   cross_model_review: research/r24-common-prefix/review-20260919-sonnet-terminal-transverse-recurrence.md
   depends_on:
   - R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT
   statement: At z=z_*(t)+t^delta W, with P=A+sum A_n t^n and Q=B+sum B_n t^n, the exact coefficient recurrence is D_k=sum_{i+j=k+1} i(A_i B_j'-B_i A_j'), with D_k=0 for k<delta-2 and D_{delta-2}=kappa/alpha.
-  result: This is the finite reduced jet system with no tangent quotient assumed.
+  result: Luna Max independently passes the coordinate determinant, the exact Leibniz recurrence, the endpoint coefficient split, and the native stress-test controls; the exact replay returns 78/78 checks. This is the finite reduced jet system with no tangent quotient assumed.
+  boundary: The row split is conditional on the inherited global Keller hypothesis. The recurrence does not construct a global source, derive native support, or exclude residual classes.
   files:
   - research/r24-common-prefix/02-terminal-transverse-dichotomy.md
+  - research/r24-common-prefix/check_terminal_newton.py
   - research/r24-common-prefix/review_20260919_sonnet_terminal-transverse-recurrence.py
   - research/r24-common-prefix/review-20260919-sonnet-terminal-transverse-recurrence.md
+  - research/r24-common-prefix/review-20260920-luna-terminal-transverse-recurrence.md
 
 - id: R24_RAMIFICATION_LEAKAGE_DICHOTOMY
   status: INDEPENDENT-PASS-WITH-SCOPE

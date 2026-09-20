@@ -51,10 +51,16 @@ No intermediate milestone is the objective.
    independently reviewed after correcting Corollary D: strict pre-endpoint
    timing alone gives divisibility, while `g=1` still needs the squarefree and
    Wronskian-coprimality hypotheses.
-   Packet 02’s reduced recurrence and gcd/tangent-removability dichotomy is
-   also independently reviewed. It cleanly separates a non-removable
+   Packet 02’s reduced recurrence and gcd/tangent-removability dichotomy are
+   independently reviewed. The determinant and exact coefficient recurrence
+   pass the 78-check replay, and the dichotomy cleanly separates a non-removable
    ramification branch from the immersed endpoint, but does not transfer that
    algebra to native RNS support or exclude immersed nodes.
+   The global polynomial approximate-root assembly is independently reviewed
+   in the primitive `(1,2)`, even-`u`, maximal-span squarefree-face sector:
+   centered-root pole removal, sharp support, and the polynomial `H_+` pullback
+   pass `660/660` exact checks. Membership `H_+ in C[P,Q]` and legal descent
+   remain open.
 
 4. **Proper-power/RNS structure.** M2, signed/coupled RNS and upper-face control
    are real inputs. Repair rigidity proves that fixed-`(P,B)` corrections merely
