@@ -1,6 +1,73 @@
 # JC2 route ledger — through the R30 general polar programme
 
-18 September 2026. Terminal verdict: **OPEN**. `PLAN.md` is the sole live dashboard (R27 uniform lanes). This file is history and route control.
+20 September 2026. Terminal verdict: **OPEN**. `PLAN.md` is the sole live
+strategy/task dashboard. This file is history, controls and route triage.
+Historical entries below preserve the status language of their checkpoint;
+when they conflict with a later review, the current proof graph and `PLAN.md`
+win.
+
+## Coordinator route triage — 20 September 2026
+
+The current architecture has three viable proof tracks and one counterexample
+lane. The programme-level chance estimate is **about 25%** (rough subjective
+range **15--35%**); this is planning metadata, not mathematical evidence.
+
+### Track A — native Keller / trace endgame: YELLOW
+
+**Green inputs:** actual missing endpoint; M1 lower-trace-pole dichotomy;
+mixed-sign TR-Keller pruning; scoped low-index monic-key exclusion.
+
+**Red parent A0:** prove that `J=1` on one actual polynomial source is
+incompatible with the M1 trace pole / every surviving missing valuation.
+
+**Live survivors:** common-power/resonant cancellation, `W<0`,
+positive-degree constant residue and both-polar places. The highest-form-only
+both-polar closer is refuted and stays dead.
+
+### Track B — proper-power / RNS endgame: YELLOW
+
+**Green inputs:** coupled RNS/M2 structure, upper-face drop, repair rigidity,
+independently reviewed terminal recurrence, ramification/leakage dichotomy,
+simple- and multiple-root filters, reduced-local `ell>=2` exclusion, and the
+scoped global polynomial approximate root.
+
+**Red parent B0:** obtain either a literal native support/Hermite contradiction
+for the surviving passports or a legal polynomial descent.
+
+The three live mechanisms are: native `q=3/q=5` leakage propagation;
+approximate-root/first-generator descent; and the submersion-coupled
+projective-polar/R28 rational-time route. Fixed finite-depth jet closure and
+fixed-`(P,B)` repair descent remain retired.
+
+### Track C — one-source global gluing / monodromy: YELLOW
+
+**Green inputs:** retained-sheet coverage, retained ideals, trace/codifferent
+constraints, Euler/source-labelled local monodromy, abelian-monodromy
+completion, nilpotent/subnormal-stabilizer completion, and scoped affine
+monodromy/boundary-profile reductions.
+
+**Red parent C0:** prove that the complete retained/missing record cannot occur
+on one literal polynomial Keller source.
+
+The live consumers are retained symbolic-ideal/section transition,
+source-labelled nonabelian filling/transport, the characteristic-two affine
+residual profiles, and any invariant admitting two incompatible evaluations
+from source polynomiality and boundary transport.
+
+### Track D — explicit counterexample: RED
+
+No repository survivor is a characteristic-zero polynomial Keller
+nonautomorphism. A valid candidate must have globally constant nonzero
+Jacobian in the original polynomial ring and a rigorous noninvertibility
+certificate.
+
+### Global route ruling
+
+Do not measure progress by the number of scoped passes. Raise confidence only
+when A0, B0 or C0 is removed or replaced by a strictly stronger universal
+parent. Local controls that imitate Keller jets without being Keller maps are
+evidence that the final bridge must be source-global and Keller-specific.
+
 
 ## R26 demotion (18 September 2026)
 
