@@ -4758,3 +4758,41 @@ separates puncture residues from projective periods; the supplied squarefree
 superelliptic calculation passes. The claimed universal genus-one/two
 one-place exclusion is not proved and remains open. This is a necessary
 fibrewise condition, not B0 or JC2 closure.
+
+## Strategy retarget after unblock round
+
+Current priority order after the executed round and Luna period review:
+
+1. **B0 finite cusp contact — PRIMARY.** Consume the reviewed B0/29 theorem.
+   First prove a local ramification-to-`A_F cap C_beta` intersection comparison,
+   then subtract the common infinity contact from projective intersection.
+   Keep the all-`f_i=1` branch separate. Raw Bezout is not a closer.
+2. **Fibre periods — HIGH UPSIDE, MULTI-PLACE ONLY.** The Luna review passes
+   `[x dy]=0`, the residue/period split and the squarefree superelliptic
+   calculation. It rejects the packet's claimed universal genus-one/two
+   one-place conclusion as unproved. A modern literature check also says the
+   one-place coordinate-fibre case is already classically sufficient for
+   invertibility; verify the primary Abhyankar-Moh/Moh chain before formal
+   import. The live problem is positive-genus **multi-place** fibres, first
+   two places, using `J(g,G)=y G_y mod G`.
+3. **Nonabelian monodromy — UNIVERSAL, REVIEW-GATED.** Review the abelian
+   complement theorem and the generation bound. Then attack an actual
+   two-component common-slope complement using Zariski-van Kampen/plumbing and
+   group-level filling. Do not scale the K=16 passport enumeration unchanged.
+4. **C0 trace image — SECONDARY.** Only a new closed trace-zero lift or
+   multiplicative theorem counts.
+5. **E weighted moment — PARKED.** The localized survivor kills broad
+   all-fibre/Euler/interpolation adapters. Reopen only with a specifically
+   polynomial-plane input (constant units, retained sheets, class group,
+   intersection theory).
+6. **D0 — ONE protected constructor.** No repeated excluded ansatz families.
+
+Review debt is now the bottleneck: FIB/ESC, line-component rigidity, abelian
+complement and monodromy-generation are useful enough to review; the remaining
+unblock-round author packets should not all be reviewed automatically.
+
+The B0 equilibrium route is retired at its recorded scope: the unblock-round
+packet identifies its fibre count with the escape identity and adds no new
+constraint. The K1 trace-residue identity is useful as an interface; only the
+two-sided P/Q-fibre comparison remains a potentially independent bounded test.
+
