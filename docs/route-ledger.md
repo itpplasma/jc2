@@ -5086,3 +5086,24 @@ torsion can disappear in graph-manifold covers, and PB plus maximal source
 boundary rank already forces torsion-freeness. The packet excludes the marked
 link-group sector and specified projection sectors only; it does not close C,
 B0, C0, E, D0, or JC2.
+
+## Noncyclic trigonal peripheral control (20 September 2026)
+
+The Astra packet
+`research/unblock-round-20260920/boundary-torsion/07-astra-noncyclic-degree3.md`
+has two independent fresh Luna reviews recorded in
+`research/unblock-round-20260920/boundary-torsion/08-luna-review-noncyclic-degree3.md`.
+For the explicit curve
+`v^3-3u^2v-u^4-u^2=0`, with marked factors `A^2`, `B^2`, `(AB)^2`, the
+affine van-Kampen quotient is `Z`, all meridians agree, and the affine
+peripheral image is the whole group. The infinity-line meridian is `m^-4`
+without imposing a projective filling. Therefore this curve, when it is the
+complete nonproper divisor of a Keller map of degree `mu>1`, is excluded by
+the retained-sheet requirement: a transitive action makes the meridian a full
+cycle, while a nonconstant defining polynomial supplies a retained source
+curve.
+
+This is a scoped noncyclic control, not the universal C adapter. It does not
+cover a component of a larger nonproper divisor, arbitrary marked
+van-Kampen/plumbing data, or arbitrary nonabelian peripheral images. The
+remaining C red is still the source-faithful target-to-peripheral adapter.

@@ -8850,6 +8850,34 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/01-plane-boundary-theorem.md
   - research/unblock-round-20260920/boundary-torsion/02-luna-review-plane-boundary-theorem.md
 
+- id: UNBLOCK_20260920_NONCYCLIC_TRIGONAL_PERIPHERAL_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/08-luna-review-noncyclic-degree3.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
+  statement: >-
+    For the explicit noncyclic trigonal divisor
+    v^3-3u^2v-u^4-u^2=0 with marked braid factors A^2, B^2, (AB)^2,
+    the affine marked van Kampen quotient and the actual peripheral image are
+    both infinite cyclic, with every meridian equal. If this divisor is the
+    complete nonproper divisor of a polynomial Keller map of degree mu>1,
+    transitivity makes its meridian a full cycle and the retained-sheet
+    requirement gives a contradiction.
+  result: >-
+    The discriminant, normalization, noncommuting braid factors, Artin
+    quotient, horizontal peripheral images, and affine infinity meridian
+    m^-4 pass two independent Luna reviews. The Kummer covers provide a
+    non-A2 full-cycle control, not a counterexample.
+  boundary: >-
+    This excludes only the displayed complete divisor (and target-polynomial
+    images). It does not compute or constrain the peripheral presentation of
+    an arbitrary divisor, a component of a larger nonproper set, or arbitrary
+    nonabelian gluing. The universal target-to-peripheral adapter remains OPEN.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/07-astra-noncyclic-degree3.md
+  - research/unblock-round-20260920/boundary-torsion/08-luna-review-noncyclic-degree3.md
+
 - id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-astra-finite-order-source-realization-luna-review.md
