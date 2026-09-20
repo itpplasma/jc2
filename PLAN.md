@@ -187,10 +187,22 @@ named global consumer.
 Use `/usr/bin/opencode` v2 through the persistent
 `/home/ert/code/prompts/scripts/opencode-math-queue.sh` for heterogeneous
 discovery; use `opencode-math-fanout.sh` only for bounded smoke rounds.
-Non-OpenCode routes use the bare isolated envelope; hosted
-`opencode/*` routes use normal OpenCode context. Default bare final output is
-4096 tokens; queue prompts request compact proof packets and vary creative
-mechanisms/sampling settings without weakening reasoning.
+Non-OpenCode routes use the bare isolated envelope; hosted `opencode/*` routes
+use normal OpenCode context.
+
+Local/free/compact routes are low-trust breadth, primarily for falsifiers,
+hostile inputs, explicit survivor families, new invariants and finite exact
+reductions. Do not use them as independent referees or let them certify their
+own proofs/scripts. Every raw packet is triaged by Luna; only
+`PROMISING`/`FRONTIER` survivors are developed by Astra or passed into the
+closure lane. A refuted proposal counts as useful only when it yields a
+reusable exact control, scope correction or dead-route certificate.
+
+For deterministic claims, Luna owns the mathematical specification and
+certification: inspect or rewrite model-drafted scripts, check the
+specification-to-code map, run controls/mutations and exact replay, and use an
+independent second oracle when practical. Machine 2 uses a fresh Luna to rebuild
+frozen candidates independently before promotion.
 
 Always-on local routes: host `llamacpp/qwen`, `faepmac1` GLM-5.3-Flash,
 `faepmac2` Qwen3.8 Flash Next, `shiro/qwen`, and `macbook/qwen`. The active
