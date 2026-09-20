@@ -42,16 +42,32 @@ f=c\prod_i\rho_i,\qquad
 \]
 
 The individual \(\rho_i\) need not be regular on \(Y\), so their boundary
-valuations are signed. On a smooth completion \(\overline Y\), factorization
-gives the divisor-class balance
+valuations are signed. To state the global divisor identity, choose a smooth
+completion \(\overline Y\supset Y\), write
+\(B_\infty=\overline Y\setminus Y\), and define the signed infinity divisor
+\[
+D_\infty^{\rm sgn}(f):=-\operatorname{div}_{\overline Y}(f)|_{B_\infty}.
+\]
+Thus positive coefficients record poles and negative coefficients record
+zeros at infinity. With \(\overline E\) and \(\overline{V(\rho_i)}\) denoting
+the closures of the corresponding interior divisors, factorization gives
+\[
+\operatorname{div}_{\overline Y}(f)
+=4[\overline E]+\sum_i[\overline{V(\rho_i)}]
+-D_\infty^{\rm sgn}(f),
+\]
+and hence the divisor-class balance
 
 \[
-4[E]+\sum_i[\overline{V(\rho_i)}]-[D_\infty(f)]=0. \tag{A'}
+4[\overline E]+\sum_i[\overline{V(\rho_i)}]
+-[D_\infty^{\rm sgn}(f)]=0. \tag{A'}
 \]
 
 This couples a finite-target boundary order, actual polynomial factors,
-retained source curves, and all infinity poles. It is invisible to finite
-\(s\)-jets of the HK quotient.
+retained source curves, and the complete signed infinity contribution. It is
+invisible to finite \(s\)-jets of the HK quotient. The effective pole divisor
+alone is insufficient; possible infinity zeros must remain in the signed
+term.
 
 ## Three mechanisms and verdicts
 
@@ -79,9 +95,10 @@ divisor of one polynomial \(f\), rather than anonymous local sheets.
 
 If \(P,Q\in S\), \(J(P,Q)=1\), and \(E\) has nonconstant image \(D\), then
 the generic pullback \(h(P,Q)\) is squarefree in \(B\), has boundary order four,
-and its irreducible factors satisfy (A) and (A'). This is only a scoped
-surface lemma; it does not assert that such a pair exists or that the signed
-balance is impossible.
+and its irreducible factors satisfy (A). After choosing a smooth completion and
+the signed divisor above, its principal-divisor identity is (A'). This is only
+a scoped surface lemma; it does not assert that such a pair exists or that the
+signed balance is impossible.
 
 ## First unsupported implication
 
