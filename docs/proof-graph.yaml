@@ -7,7 +7,7 @@ metadata:
   ruling: PLAN.md
   rule: presence_on_main_is_not_evidence_promotion
   completion_criterion_met: false
-  primary_frontier: B0_20260920_CUSP_AGGREGATE_DEFICIT
+  primary_frontier: B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN
   previous_primary_frontier: AUDIT_20260920_E_NONZERO_RESIDUE_PRODUCER
   counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
@@ -9585,30 +9585,112 @@ nodes:
   - research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md
   - research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md
 
-- id: B0_20260920_CUSP_AGGREGATE_DEFICIT
+- id: B0_20260920_GENERIC_CONTACT_DEGREE_FLOOR
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
+  lane: B0
+  depends_on:
+  - B0_20260920_CUSP_FORCED_CONTACT_DROP
+  statement: >-
+    After simultaneous generic legal recentering,
+    deg G_alpha>=m'_alpha*r*(s-1) for every nonproper component. Hence
+    D=sum m_alpha deg G_alpha>=(s-1)(mu-1).
+  result: >-
+    The coefficient at degree m'_alpha*r*(s-1) is a nonconstant affine
+    function of the first target translation coordinate with nonzero slope;
+    finitely many exceptional centres can be avoided simultaneously.
+  boundary: >-
+    This is a lower bound, not a closer. It refutes the former target
+    D<=mu-2 in the same generic-centred frame.
+  files:
+  - research/frontier-parallel-20260920/B0/44-generic-translation-degree-floor.md
+  - research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
+
+- id: B0_20260920_RAMIFICATION_GENUS_CAPACITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
+  lane: B0
+  depends_on:
+  - B0_20260920_GENERIC_CONTACT_DEGREE_FLOOR
+  statement: >-
+    Generic contact plus the reviewed monodromy-generation bound force
+    R_fin>=(s-1)(mu-1). Riemann--Hurwitz then yields
+    2G+N_inf-2N>=(s-2)mu-(s-1), and ordinary plane genus bounds give
+    mu*(r*(s-1)-1)<=delta^2-2delta+s-1.
+  boundary: >-
+    These are necessary source-topology/degree constraints and do not bound
+    arbitrary native corner size.
+  files:
+  - research/frontier-parallel-20260920/B0/45-ramification-genus-degree-obstruction.md
+  - research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
+
+- id: B0_20260920_TORIC_RAMIFICATION_CAPACITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
+  lane: B0
+  depends_on:
+  - B0_20260920_RAMIFICATION_GENUS_CAPACITY
+  statement: >-
+    For factor bidegrees A_i=deg_x T_i and B_i=deg_y T_i,
+    R_fin<=2*sum_i A_iB_i-k(p+q)-mu((r-1)(s-1)-1), hence
+    mu*(r*(s-1)-1)<=2*k^2*p*q-k(p+q)+s-1.
+  result: >-
+    P1xP1 arithmetic genus and the affine-boundary branch count give the
+    native toric capacity. The comparison with the ordinary-degree bound is
+    valid after the reviewed wording repair.
+  boundary: >-
+    The cross-factor deficit is strictly positive from positive bidegrees
+    only when at least two factors are present. Axis-degree-zero factors are
+    retained. The inequality does not exclude unbounded k.
+  files:
+  - research/frontier-parallel-20260920/B0/46-toric-ramification-capacity.md
+  - research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
+
+- id: B0_20260920_CROSS_FACTOR_ADJUNCTION_SIGN
   status: OPEN
   review: pending
+  lane: B0
+  depends_on:
+  - B0_20260920_CROSS_FACTOR_ADJUNCTION
+  - B0_20260920_RAMIFICATION_GENUS_CAPACITY
+  statement: >-
+    Prove from literal RNS support or the actual source boundary tree that at
+    every finite missing point on every normalized zero-fibre factor,
+    ord_p(eta_i)<=ord_p(H_i), or prove an aggregate effective-divisor
+    inequality with the same consequence.
+  success_condition: >-
+    The reviewed cross-factor identity then gives R_fin<=0, contradicting
+    R_fin>=(s-1)(mu-1)>0 for every nonbirational generic-centred survivor.
+  boundary: >-
+    The sign is false for arbitrary plane curves with arbitrary rational
+    differentials; the proof must use the actual global factors of the same
+    literal Keller/RNS polynomial or its source boundary tree.
+  files:
+  - research/frontier-parallel-20260920/B0/42-global-cross-factor-adjunction.md
+  - research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md
+  - research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
+
+- id: B0_20260920_CUSP_AGGREGATE_DEFICIT
+  status: REFUTED
+  review: research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
   lane: B0
   depends_on:
   - B0_20260920_CUSP_FORCED_CONTACT_DROP
   - B0_20260920_CUSP_ALL_FI1_BRANCH
   statement: >-
-    Use the complete literal RNS/Keller source record, beyond the universal
-    one-degree contact loss, to prove
-    D=sum_alpha m_alpha*d_alpha<=mu-2 or an equivalent contradiction such as
-    R_fin=0. The same-source argument must retain all component identities,
-    normalization factors, infinity contact and ramification budgets.
-  success_condition: >-
-    A source-uniform next-coefficient/common-prefix theorem, a larger
-    aggregate degree deficit, or an exact contradiction with D>=mu-1 and the
-    reviewed generation/ramification inequalities.
+    Proposed terminal target D=sum_alpha m_alpha*d_alpha<=mu-2 in the
+    generic-centred literal RNS frame.
+  result: >-
+    The reviewed generic translation floor gives
+    d_alpha>=m'_alpha*r*(s-1) simultaneously and therefore
+    D>=(s-1)(mu-1)>=mu-1 for every nonbirational survivor. The proposed
+    upper target is incompatible with the same frame and is retired.
   boundary: >-
-    B0/39 realizes the one-degree loss on arbitrary target-side one-place
-    curves, so another compatible componentwise loss is not progress. The
-    required extra input must use the same polynomial Keller source.
+    This refutes only the aggregate-contact closer. The live replacement is
+    the cross-factor adjunction sign forcing R_fin=0.
   files:
-  - research/frontier-parallel-20260920/B0/38-forced-contact-degree-drop.md
-  - research/frontier-parallel-20260920/B0/39-one-degree-drop-sharp-control.md
+  - research/frontier-parallel-20260920/B0/44-generic-translation-degree-floor.md
+  - research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
 
 - id: B0_20260920_GENERIC_CONTACT_SATURATION
   status: AUTHOR-PROOF
