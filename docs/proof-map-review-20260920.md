@@ -22,9 +22,10 @@ statuses. `PLAN.md` owns assignments.
 │   ├── 🟢 reviewed finite transport / obstruction consumers at scope
 │   ├── 🟢 E03: full infinity defect ≠ scalar Lambda; trace-zero control
 │   ├── 🟢 bounded source-cohomology / transport modules at reviewed scope
-│   ├── 🟡 C0/14 all-fibre differential interpolation (AUTHOR-PROOF)
-│   │        if reviewed: mere finite-order realizability is not a closer
-│   └── 🔴 left-divisible/bounded primitive constraint on NONZERO-residue quotient
+│   ├── 🟡 C0/14–15 interpolation + single-multiplier access (AUTHOR-PROOF)
+│   │        transported defect is exactly -h·Lambda(g), if review passes
+│   └── 🔴 independent whole-plane identity killing the NONZERO moment
+│            or a materially different source obstruction
 │            forcing bounded infinity repair / contradiction
 │
 ├── 🟡 B-NATIVE — FULL POLYNOMIAL KELLER EQUATIONS
