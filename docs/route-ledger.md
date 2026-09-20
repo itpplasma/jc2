@@ -4673,6 +4673,19 @@ Source: `research/unblock-round-20260920/` (author packets with Opus adversarial
 - **Specification for MONO:** five finite necessary conditions on the complement monodromy (`UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS`), including torsion-freeness of the covering subgroup's abelianization and a rank identity for the covering boundary of the compact model; a finite survivor is not a polynomial candidate.
 - **Exact computation retained:** all transitive representations of the trefoil group of degree 2..6 with first Betti numbers and torsion of the covering subgroups (four methods, GAP as external reference); positive control against the Alexander polynomial; a relator mutation that fails.
 
+## B0 cusp-component ramification (20 September 2026)
+
+`research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`29-cusp-component-normalization-and-nonproper-ramification-luna-review.md`.
+The component normalization parameter `z`, affine unramifiedness, finite
+etale-cover argument and Riemann--Hurwitz calculation pass under the centered
+origin-outside-`A_F` hypothesis, giving
+`R_fin,i=2g_i-2+f_i+n_inf,i >= f_i-1` and the summed lower bound. The first
+open consumer is a finite `A_F`--cusp intersection/contact budget after
+subtracting common infinity contact, or a separate elimination of the
+all-`f_i=1` branch. No B0 or JC2 closure follows.
+
 ### Latest source-forcing arrivals — B0/29 and C0/14
 
 - **C0/14 differential interpolation — REVIEW THEN RETIRE THE WEAK TARGET.**

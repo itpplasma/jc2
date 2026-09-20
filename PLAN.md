@@ -155,10 +155,9 @@ not a Keller pair. The auxiliary Rees Smith index is still conditional on a
 verified unit entry and nonnegative Rees-lattice hypotheses; it is not a
 descent theorem.
 
-Fresh B0/29 is **AUTHOR-PROOF** and deserves priority review because it is a
-genuine same-source bridge rather than another membership detector. On each
-component of the special-cancellation cusp it constructs the normalization
-parameter z, identifies residue degree f_i with deg(z), and claims
+Fresh B0/29 now has an independent Luna `PASS-WITH-SCOPE`. On each component
+of the special-cancellation cusp it constructs the normalization parameter z,
+identifies residue degree f_i with deg(z), and proves
 
     R_fin,i = 2 g_i - 2 + f_i + n_inf,i >= f_i - 1,
 
@@ -169,7 +168,9 @@ sum_i(f_i-1); then handle the all-f_i=1 split branch separately. Keep the
 centering hypothesis explicit: the cusp origin lies outside A_F, so the cusp
 itself cannot be an A_F component and the finite-intersection problem is
 well-posed. Do not substitute raw projective Bezout before subtracting the
-common infinity contact.
+common infinity contact. The review's first unsupported implication is exactly
+that finite contact-budget comparison (or an exclusion of the all-f_i=1
+branch); B0 and JC2 remain open.
 
 ### MONO — literature dictionary before a bounded monodromy pilot
 
