@@ -378,9 +378,12 @@ C/55 independently passes the earlier C/47 equality argument at its stated
 source-adapter scope. C/59's retained-label review requires a same-branch
 lemma at each cusp: on local-group-fixed sheets the two slice-meridian
 retained tests must coincide. The source reviewers are checking this step.
-C/60 generalizes the support-weight obstruction to all B_n, n >= 4,
-at author scope; independent review is running. Its geometric
-Euler-to-weight adapter remains a separate open task.
+C/60 generalizes the support-weight obstruction to all B_n, n >= 4;
+C/61 independently passes this finite permutation theorem. Its geometric
+Euler-to-weight adapter remains a separate open task. C/62 passes the
+general local source-Euler formula and supplies the cusp compatibility
+argument, with an empty-retained-set repair to its affine-family suffix.
+The repair and actual global marked transport still require closure.
 
 C/58 rejects the source-filling bridge in torsion/17 at the recorded scope.
 One place at infinity does not supply smooth disc caps or zero framing,

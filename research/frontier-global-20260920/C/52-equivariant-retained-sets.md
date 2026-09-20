@@ -1,7 +1,9 @@
 # Equivariant retained sets for the canonical quartic
 
 21 September 2026. Bounded source-label derivation at `jc2@51f49ac4`, using
-C/21, C/30 and C/31. No subgroup scan, repository edit, review, or promotion.
+C/21, C/30 and C/31. **Conditional source composition.** C/59 independently
+requires the cusp compatibility premise stated below; its actual geometric
+verification remains pending.
 
 ## Theorem
 
@@ -25,7 +27,17 @@ For the three standard meridians put
 
     R_a=R_1,       R_b=R_2,       R_c=R_3.
 
-The actual C/30/C31 local retained counts are
+Assume also that the C/30 common-frame paths transport the unique analytic
+cusp branch consistently: for each cusp pair `(s,t)`, its C/31 branch set
+`S_q` satisfies, with `L_q=Fix(rho(<s,t>))`,
+
+    L_q intersect S_q = L_q intersect R_s
+                     = L_q intersect R_t.                 (C)
+
+This is a geometric compatibility premise, not a consequence merely of
+`R_s subset Fix(s)`. It says that two slice meridians test the same analytic
+branch on sheets fixed by the whole local group. Under this premise the
+actual C/30/C31 local retained counts are
 
     n_- = |R_a intersect R_b|,
     n_+ = |R_b intersect R_c|,
@@ -107,9 +119,11 @@ C/30 gives the branch-marked local pairs
     node:     (a,c)                                      (9)
 
 in the common root frame (the two node connector descriptions generate the
-same marked pair). Since each `R_s` is already contained in `Fix(s)`, C/31's
-local formula says that the retained point count for a pair `(s,t)` is
-simply
+same marked pair). At a node C/31 tests both analytic branch labels.
+At a cusp it tests one analytic branch, and premise (C) identifies that
+test with both slice-meridian tests on local-group-fixed sheets. Since
+`R_s intersect R_t` is already contained in `Fix(rho(<s,t>))`, the retained
+point count in either case is
 
     |R_s intersect R_t|.                                 (10)
 
@@ -198,4 +212,3 @@ NON-CLAIMS: Equation (6) does not say the unique retained-complement sheet
 is moved by all ordinary meridians, nor that the ordinary common-moved set
 is nonempty. No C4 descent, subgroup enumeration, or JC2 conclusion is
 claimed.
-

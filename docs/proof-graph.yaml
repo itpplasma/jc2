@@ -10515,6 +10515,26 @@ nodes:
   - research/frontier-global-20260920/C/check_involution_equality.g
   - research/frontier-global-20260920/C/55-luna-review-equality.md
 
+- id: C_20260921_GENERAL_BRAID_SUPPORT_WEIGHT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: C/61 independent Luna PASS
+  lane: UNBLOCK-TOPO
+  depends_on: []
+  statement: >-
+    In a finite nontrivial transitive B_n action, n >= 4, with transitive
+    pure-braid image, the sum over sheets of binomial(max(t-1,0),2) is
+    at least two, where t counts the standard generators moving a sheet.
+  result: >-
+    Zero weight forces the standard n-block strand quotient. Weight one
+    forces a three-sheet S3 orbit and trivial pure-braid image. Neither
+    argument assumes transitivity of a restricted three-generator subgroup.
+  boundary: >-
+    The geometric Euler-to-weight adapter is not proved here. No arbitrary
+    Keller divisor coverage or JC2 conclusion follows from this group theorem.
+  files:
+  - research/frontier-global-20260920/C/60-general-braid-support-weight.md
+  - research/frontier-global-20260920/C/61-luna-review-general-braid-support.md
+
 - id: C_20260921_QUARTIC_RETAINED_SUPPORT_CANDIDATE
   status: AUTHOR-PROOF
   review: pending
