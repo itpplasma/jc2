@@ -9165,6 +9165,7 @@ nodes:
   files:
   - research/unblock-round-20260920/boundary-torsion/02-meridional-link-group-exclusion.md
   - research/unblock-round-20260920/boundary-torsion/03-luna-review-meridional-link-group-exclusion.md
+  - research/unblock-round-20260920/boundary-torsion/03-luna-review-exact-boundary-cover-controls.md
 - id: UNBLOCK_20260920_B0_EQUILIBRIUM_ROUTE_CLOSED
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/02-luna-review-b0-equilibrium-route.md

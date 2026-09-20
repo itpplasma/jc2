@@ -4748,6 +4748,12 @@ rational (H_1). This excludes the scoped family
 images. The first universal gap is the meridian-preserving link-group/source
 adapter for arbitrary nonproper divisors.
 
+The companion exact-cover replay now has an independent `PASS-WITH-SCOPE`:
+`check_boundary_torsion.py` reproduces the listed cyclic-cover SNF/Fox
+controls, finite trefoil fillings, normalization checks, and mutation rejects.
+It does not extend the link-group adapter, and its finite-degree enumeration
+is not an all-degree classification.
+
 `research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md`
 has an independent Luna `PASS-WITH-SCOPE` in
 `29-cusp-component-normalization-and-nonproper-ramification-luna-review.md`.
