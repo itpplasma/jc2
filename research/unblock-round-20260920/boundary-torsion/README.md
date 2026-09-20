@@ -6,10 +6,12 @@
 
 | File | Result | Evidence status |
 |---|---|---|
-| 01-plane-boundary-theorem.md | PB: for the actual plane exterior, H1(boundary N;Z)=Z^(2c-chi(Sigma)); integral intersection map zero; actual finite-cover adapter. IR: with the free-homology and plane-Euler inputs, maximal boundary rank already forces torsion-freeness. | Complete AUTHOR-PROOF; fresh review pending. Classical topology, not a novelty claim. |
-| 02-meridional-link-group-exclusion.md | LF: for every transitive degree mu>1 representation of a meridional link group, filling even ALL fixed-meridian lifts leaves nonzero rational H1. Gives an all-degree obstruction to the actual retained-filling condition. Includes nonabelian polynomial-curve family y^2=x^d(x-1)^(2dk). | Complete AUTHOR-PROOF; fresh review pending; novelty unresolved. |
+| 01-plane-boundary-theorem.md | PB: for the actual plane exterior, H1(boundary N;Z)=Z^(2c-chi(Sigma)); integral intersection map zero; actual finite-cover adapter. IR: with the free-homology and plane-Euler inputs, maximal boundary rank already forces torsion-freeness. | **INDEPENDENT-PASS-WITH-SCOPE** in 02-luna-review-plane-boundary-theorem.md. Classical topology, not a novelty claim. |
+| 02-meridional-link-group-exclusion.md | LF: for every transitive degree mu>1 representation of a meridional link group, filling even ALL fixed-meridian lifts leaves nonzero rational H1. Gives an all-degree obstruction to the actual retained-filling condition. Includes nonabelian polynomial-curve family y^2=x^d(x-1)^(2dk). | **INDEPENDENT-PASS-WITH-SCOPE** in 03-luna-review-meridional-link-group-exclusion.md; novelty unresolved. |
 | 03-nodal-cubic-all-degree-calculation.md | NC: explicit node/infinity resolution, full peripheral presentation and H1(M_n)=Z^2 + Z/n + coker(B^n-I) for every n>=1, B=[[0,-1],[1,1]]. Nonzero torsion for every n>1. | Complete AUTHOR-PROOF; exact controls now independently passed at scope. Geometry-to-presentation and full theorem review remain separate. |
 | 04-quadratic-projection-sector.md | QP: an irreducible entire nonproper curve with a monic quadratic equation in a target coordinate is impossible in every covering degree. In particular excludes k=1 with polynomial-normalization projection degree two (m' r=2 in an applicable Chau frame). | Complete AUTHOR-PROOF; depends on LF; fresh review pending. Not a theorem about source polynomial degree two. |
+| 04-astra-cyclic-braid-adapter.md | CB: a monic projection whose finite braids are literal common powers of one braid has a meridian-preserving closed-braid model; includes all v^n=h(u) sectors. | **INDEPENDENT-PASS-WITH-SCOPE** in 05-luna-review-cyclic-braid-adapter.md. |
+| 06-retained-peripheral-orbit-theorem.md | C3P: actual irreducible source components over h_i are exactly retained orbits of the actual peripheral circle-bundle group. | Complete AUTHOR-PROOF; fresh independent review pending. |
 
 The unrestricted handover target, that EVERY admissible nontrivial peripheral cover violates C1--C5, is NOT proved. The completed result excludes meridional link-group complements and the specified infinite quadratic-projection sector. Complements outside that class and general multiple-component divisors remain.
 
@@ -54,7 +56,7 @@ separate. The full repository gate and Lean were not run by this author session.
 
 ## How this changes the next mathematical step
 
-The PB boundary theorem no longer needs to be invented; it needs a fresh review of the complete source-to-exterior proof. The separate C3 pushed-off-orbit formula for arbitrary singular divisors remains unproved. It must not be promoted with PB.
+PB is independently reviewed and no longer needs proof work. The abstract C3 component-count theorem is now supplied by packet 06 at AUTHOR-PROOF level: retained peripheral orbits equal irreducible source components over each target component. The remaining gap is not the orbit theorem itself but computing the actual peripheral subgroup inclusions and gluing from arbitrary target singular/infinity data. Packet 06 still needs fresh independent review before promotion.
 
 The first nodal-cubic test is complete in all degrees, not merely mu<=8. It succeeds, but the complete complement group is Z and already fails retained fixed sheets. Its successful torsion table is a calibration, not evidence that torsion eliminates every nonabelian case.
 
