@@ -67,6 +67,12 @@ more bounded cases or compatible identities are accumulated.
    inputs. Abelian monodromy is completely excluded; nilpotent monodromy or a
    subnormal source stabilizer forces degree one. Several ramified nodal and
    odd-characteristic affine sectors are also excluded at their reviewed scope.
+   The R28 native polar-torsion decomposition and supplied-time annihilator
+   criterion also have an independent scoped pass; they still require a
+   source-specific rational time and nonzero distinguished class.
+   The R28 all-order native variational gauge now has an independent scoped
+   pass; it rectifies finite jets after a mate is assumed but does not imply
+   complete flow, polynomial inversion or a new source obstruction.
 
 6. **GREEN — important negative controls.** Finite-depth Keller jets,
    source-faithful non-Keller normalizers, anonymous cover data, local

@@ -78,6 +78,23 @@ claimed value. This is an increment identity only: the total class includes
 the pre-existing residual, and no universal higher-`g`-adic or source-global
 exclusion follows. Multiple roots remain outside scope.
 
+## R28 all-order native variational gauge (20 September 2026)
+
+An independent Luna Max review passes the finite-order native jet-gauge
+construction: translated target differences are horizontal, the graded blocks
+are symmetric powers of the Jacobian matrix, and the determinant is
+`kappa^binom(N+2,3)`. The exact replay has 492 assertions. This remains a
+post-mate local rectification result; it does not give complete global flow,
+series termination, a polynomial inverse, or a source-uniform obstruction.
+
+## R28 complete native polar torsion (20 September 2026)
+
+An independent Luna Max review passes the componentwise principal-part module,
+CRT realization, polynomial-time criterion and exact annihilator for a supplied
+rational primitive. The 196-check replay and the `(d,k)=(6,5)` control pass.
+The result remains conditional on a rational time and a nonzero distinguished
+class `[1]`; it does not supply either uniformly for an RNS source.
+
 
 ## R26 demotion (18 September 2026)
 

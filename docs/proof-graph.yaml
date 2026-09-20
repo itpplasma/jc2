@@ -1891,33 +1891,35 @@ nodes:
   falsification_condition: Construct an exact critical-point-free q=3 leaking source satisfying the literal RNS hypotheses.
 
 - id: R28_ALL_ORDER_NATIVE_VARIATIONAL_GAUGE
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R28
   owner: master
-  review: pending
+  review: research/r28-integrable-systems/review-20260920-luna-all-order-variational-gauge.md
   statement: For every polynomial Keller pair and every constant target-translation direction, the complete order-N variational connection has an invertible horizontal polynomial jet gauge over C[x,y], with determinant kappa^binom(N+2,3).
-  result: All finite variational orders are rectified over the native solution field. A P-only variational obstruction can still exclude a mate; local variational complexity after assuming a Keller mate cannot by itself supply a new obstruction.
+  result: Luna Max independently passes the all-order jet-gauge determinant and the finite controls. All finite variational orders are rectified over the native solution field. A P-only variational obstruction can still exclude a mate; local variational complexity after assuming a Keller mate cannot by itself supply a new obstruction.
   boundary: No global flow completeness, inverse-time monodromy, derivative-series termination or polynomial inverse follows.
   files:
   - research/r28-integrable-systems/01-all-order-variational-gauge.md
   - research/r28-integrable-systems/check_all_order_variations.py
+  - research/r28-integrable-systems/review-20260920-luna-all-order-variational-gauge.md
 
 - id: R28_COMPLETE_NATIVE_POLAR_TORSION
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R28
   owner: master
-  review: pending
+  review: research/r28-integrable-systems/review-20260920-luna-native-polar-torsion.md
   cross_model_review: research/r28-integrable-systems/review-20260919-sonnet-native-polar-torsion.md
   depends_on:
   - R19_FIBRE_TORSION
   statement: For nonsingular primitive P, the full C[P]-torsion of C[x,y]/J(P,C[x,y]) is the direct sum over fibres c of (C^(n_c)/C diagonal) tensor (C[w_c,w_c^-1]/C[w_c]); componentwise principal parts give the exact obstruction to descending a supplied rational Hamiltonian primitive to a polynomial one.
-  result: If a rational time exists, its vertical polar vectors modulo the diagonal exactly decide existence of a polynomial mate and determine the annihilator of its class.
+  result: Luna Max independently passes the direct-sum torsion decomposition, componentwise principal-part criterion and supplied-time annihilator formula. If a rational time exists, its vertical polar vectors modulo the diagonal exactly decide existence of a polynomial mate and determine the annihilator of its class.
   boundary: Does not construct a rational time for arbitrary RNS P; nonzero torsion somewhere does not imply the distinguished time class [1] is nonzero.
   files:
   - research/r28-integrable-systems/02-native-polar-torsion.md
   - research/r28-integrable-systems/check_native_polar_torsion.py
   - research/r28-integrable-systems/review-20260919-sonnet-native-polar-torsion.md
   - research/r28-integrable-systems/review_20260919_sonnet_native_polar_torsion.py
+  - research/r28-integrable-systems/review-20260920-luna-native-polar-torsion.md
 
 - id: R28_GENERIC_TIME_DICHOTOMY
   status: AUTHOR-PROOF
