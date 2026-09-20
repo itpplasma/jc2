@@ -345,11 +345,9 @@ the marked braid adapter.
 
 ### Current C review queue
 
-The user's latest instruction reactivates bounded **Astra-low proof discovery**
-in distinct scopes, superseding the earlier Astra pause. A separate process
-handles new reviews; existing frozen Luna reviews may finish here. Sol-low is
-authorized if a new review is actually needed, but do not duplicate the other
-review process. Author proofs remain unpromoted until the required independent
+The user's latest instruction selects bounded **Sol-low proof discovery**
+in distinct scopes. A separate process handles new reviews; do not duplicate
+that review process. Author proofs remain unpromoted until the required independent
 review. Local/free discovery fanout stays parked. The restart contract is
 `research/frontier-global-20260920/COORDINATOR.md`; this section remains the
 bounded queue. Current distinct assignments are:
@@ -359,6 +357,14 @@ after its higher-braid and degree-342 controls. Do not repeat its enumeration.
 This discovery team owns universal `B4` source-Euler/invariant arguments and
 the source-local adapters. The separate formal process owns the formal mirror.
 Conjecture G is not silently included in any group calculation.
+
+The active Sol discovery scopes are nonnormal fold stabilizers, proper
+Burau orbits, and reducible-divisor Euler extensions. They return evidence
+without editing authoritative state. Claude owns finite-quotient searches
+and its new fiber-connectivity lane. C/36 records a source-pinned scope
+correction for that lane: Kaliman gives a transformed coordinate with
+irreducible fibers, not irreducibility of the fixed quartic pencils.
+Connectivity exclusions need that pencil transport; C/35 is unaffected.
 
 - canonical source-end adapter: reviewed at scope in
   `C/04-luna-review-normalization-filled-end.md`;

@@ -10148,7 +10148,10 @@ nodes:
     Fable's degree-342 Burau control reports a trivial half-twist quotient
     and replays in GAP, while violating the source Euler bound. Thus the
     proposed group-only half-twist theorem is suspended pending independent
-    review of this exact falsifier; the combined source theorem stays open.
+    review of this exact falsifier; the combined source theorem stays open. C/36 records an author
+    correction to the newer Kaliman connectivity filter: irreducibility holds after a target-coordinate
+    reduction, not automatically in the fixed quartic pencils. Its use requires the missing pencil
+    transport or an independent irreducibility proof in those coordinates.
   files:
   - research/frontier-global-20260920/C/01-nori-nodal-exclusion.md
   - research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
@@ -10156,6 +10159,7 @@ nodes:
   - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
   - research/frontier-global-20260920/C/28-nori-failure-geometry.md
   - research/unblock-round-20260920/torsion/09-burau-survivor-and-euler-bound.md
+  - research/frontier-global-20260920/C/36-kaliman-pencil-transfer.md
 
 - id: C_20260920_NORI_COPRIME_NODAL_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE

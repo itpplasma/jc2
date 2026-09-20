@@ -18,8 +18,8 @@ Then read only the selected proof, its review, and the dependencies actually
 used. Graph indexing is not a dependency-closure proof. Preserve weaker claims
 when a note, graph entry, and review disagree.
 
-The user now authorizes Astra-low workers for distinct proof attempts and
-Sol-low if a review is needed. A separate process handles new reviews; finish
+The user now requests Sol-low workers for distinct proof attempts.
+A separate process handles new reviews; finish
 existing frozen reviews without creating duplicate assignments. Earlier
 no-agent instructions and the repository's Astra pause are superseded at this
 scope. Authors never promote their own packets. The controller owns
