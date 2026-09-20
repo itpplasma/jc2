@@ -173,7 +173,19 @@ It also gives the exact replacement source adapter
        => actual target expression for S_bar
        => explicit four-identity inverse.
 
-By note 06, an RNS pair cannot be a polynomial automorphism. Thus any proof of this exact finite-orbit condition for all native survivors gives a direct contradiction. It need not manufacture an ordinary-degree-lowering source/target coordinate move, which note 06 has excluded.
+For a literal RNS pair satisfying the hypotheses of note 06, a polynomial
+automorphism would supply the source automorphism
+`Theta=(P,Q)^(-1)` and the target identity `Psi`. Applying note 06, Theorem 8
+to these two maps gives
+
+    2 = deg(id_1)+deg(id_2)
+      >= (u*deg(Theta_1)+v*deg(Theta_2))*(r+s)
+      >= (u+v)*(r+s) > 2,
+
+which is impossible. Thus the RNS pair is not a polynomial automorphism, and
+any proof of the exact finite-orbit condition for all native survivors gives a
+direct contradiction. It need not manufacture an ordinary-degree-lowering
+source/target coordinate move, which note 06 has excluded.
 
 More generally a newly exposed NATIVE polynomial seed f may be assigned target provenance once an exact finite-orbit relation under X_bar is supplied. Addition, multiplication, and Jacobians of such seeds stay in A. For eigenvectors the weights of products add, and a nonzero Jacobian has weight lambda+mu-(r+s), by the constant-divergence identity. Accumulated brackets are retained literally. No claim is made that all native seeds automatically have finite orbits.
 

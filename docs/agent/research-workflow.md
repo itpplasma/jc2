@@ -150,7 +150,7 @@ the original mathematical specification separately from the implementation;
 have Luna inspect the specification-to-code map, replay positive and negative
 controls plus deliberate mutations, and inspect exceptional branches, parser
 semantics, saturation/localization conventions and degree drops. Prefer an
-independently written second oracle for the decisive quantity. If that is not
+independently written second reference checker for the decisive quantity. If that is not
 practical, a fresh Luna must deeply audit or rewrite the checker before its
 output can become evidence. The model that proposed a script or certificate is
 never its certifier.
@@ -170,11 +170,11 @@ Do not ask every route the same broad question. Assign distinct A0/B0/C0/E
 mechanism slots and explicit failure-test slots. Prefer these outputs, roughly
 in this order:
 
-1. an exact falsifier of one proposed implication;
+1. an exact failure criterion for one proposed implication;
 2. a new invariant with an explicit formula and a control where it changes;
 3. a concrete source/family surviving named existing controls;
 4. a reduction to a finite exact computation or certificate;
-5. hostile examples for an existing checker or proof lemma;
+5. stress-test examples for an existing checker or proof lemma;
 6. a mechanism imported from a different field with the exact missing theorem
    and source adapter stated.
 
@@ -186,7 +186,7 @@ falsification/check, and the retired mechanism it is not merely restating.
 
 Luna triages each raw packet as `KILL`, `LOCAL`, `TESTABLE`, `PROMISING`
 or `FRONTIER`. A `KILL` can still be valuable when it supplies an exact
-reusable falsifier or exposes a checker/proof scope hole. Only `PROMISING` and
+reusable failure criterion or exposes a checker/proof scope hole. Only `PROMISING` and
 `FRONTIER` packets enter an Astra dossier. Agreement among cheap models is
 discovery information only; it never substitutes for reconstruction.
 
@@ -198,11 +198,11 @@ exact defect or a promotion-ready result. Raw fan-out responses never bypass
 Machine 1 Luna triage.
 
 Use proposer/certifier loops asymmetrically. Cheap models may generate
-polynomials, valuations, candidate certificates, mutations, hostile inputs or
-draft code. Luna owns the independent mathematical oracle and certification.
+polynomials, valuations, candidate certificates, mutations, stress-test inputs or
+draft code. Luna owns the independent mathematical verifier and certification.
 For deterministic work, either Luna writes the checker from the frozen
 specification or a fresh Luna deeply audits/rewrites model-drafted code and,
-when practical, supplies a second independent oracle. Review the scripts in
+when practical, supplies a second independent verifier. Review the scripts in
 depth as well as their outputs.
 
 Queue review is asynchronous: each packet in `.state/review-queue.tsv` is a

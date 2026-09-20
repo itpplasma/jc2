@@ -24,7 +24,7 @@ work and never promote an author result without fresh Luna review.
   class after multiplying by the pole denominator. A0/05 now supplies the
   reviewed open-immersion, local `T=S[1/a]`, codifferent and height-one
   saturation adapter. The global annihilation step remains open; tangential
-  derivatives can kill the normal class in total de Rham cohomology.
+  derivatives can annihilate the normal class in total de Rham cohomology.
 - **A0 missing-curve realization.** A0/07--08 independently pass with scope:
   the actual missing normalizations, socle residue degrees, generic normal
   connections and finite-pushforward costalk calculations give the stated
@@ -78,6 +78,23 @@ work and never promote an author result without fresh Luna review.
   their `k^2` branch-intersection lengths are exact, with capacity and
   unramified-slice consequences under the reviewed boundary package. The
   trace-image adapter and the E pole-bounded lift remain open.
+- **A3/A1 pole adapter.** The codifferent threshold, coefficient-sensitive
+  trace-pole bound, conditional primitive-conductor estimate and
+  source-volume Grothendieck-duality pairing now have an independent Luna
+  pass. They remain local/source-record adapters: no scalar coordinate
+  denominator or global residue-vanishing theorem is established.
+- **C0 same-source records.** The universal trace-section module has an
+  independent pass at its stated conditional scope. The C27 Path-C/Path-E
+  calculation is an author result recording the exact weighted Euler defect;
+  its source-uniform upper bound remains open.
+- **D0 constructor filters.** The balanced three-layer `B_n` exclusion and
+  the reflection-odd asymmetric `B_2` closure have independent Luna passes.
+  Both retain the arbitrary-source/RNS adapter as their first unsupported
+  bridge.
+- **E localized control.** The literal high-genus Jacobian-one localized
+  source now has an independent Luna pass for its normalization, irreducible
+  fibres, retained/missing sheets and nonzero Path-E obstruction. It is a
+  non-Keller control; whole-plane source transfer remains open.
 
 ## Red parents
 
@@ -183,17 +200,19 @@ lift of the actual dilation class.
 
 ## Priority queue
 
-1. **C0 joint invariant:** execute C27 first on the same proper source used by
-   the retained/missing and Path-E records; in parallel construct the corrected
-   C21 degree-zero boundary class/height pairing. Promote only an exact
-   incompatible equality or inequality.
-2. **A0 pole incompatibility:** investigate A3 (codifferent/conductor pole-order
-   inequality) and A1 (duality/residue pairing) against the reviewed M1
-   controls. The target is a Keller-specific contradiction, not another trace
-   reformulation.
-3. **B0 legal source adapter/descent:** execute B18 and B19. Use B10/B14 only
-   after a legal operation is supplied and prove strict well-founded decrease;
-   keep all full-support, resonant, axis and cross-bracket strata.
+1. **C0 joint invariant:** C27 now supplies the exact same-source weighted
+   Euler defect. Continue only with a source-uniform upper bound or the
+   corrected C21 degree-zero boundary class/height pairing; do not relabel the
+   equality as a contradiction.
+2. **A0 pole incompatibility:** A3/A1 now supply the reviewed local adapter.
+   Continue only with a scalar source denominator or a global
+   source-volume residue-vanishing theorem that contradicts the M1 witness.
+3. **B0 legal source adapter/descent:** continue B18/B19 only with a legal
+   operation and a strict well-founded decrease. The potential-membership
+   packet now has an independent Luna pass after the corrected shear and
+   explicit inverse-source degree-barrier step; target the still-open
+   finite-orbit implication. Keep all full-support, resonant, axis and
+   cross-bracket strata.
 4. **E source bridges:** identify the distinguished jet class as an actual
    source-global cohomology class and prove its Keller annihilation; separately
    prove extension across every exceptional value on one canonical/source
@@ -235,8 +254,8 @@ discovery; use `opencode-math-fanout.sh` only for bounded smoke rounds.
 Non-OpenCode routes use the bare isolated envelope; hosted `opencode/*` routes
 use normal OpenCode context.
 
-Local/free/compact routes are low-trust breadth, primarily for falsifiers,
-hostile inputs, explicit survivor families, new invariants and finite exact
+Local/free/compact routes are low-trust breadth, primarily for failure
+criteria, stress-test inputs, explicit survivor families, new invariants and finite exact
 reductions. Do not use them as independent referees or let them certify their
 own proofs/scripts. Every raw packet is triaged by Luna; only
 `PROMISING`/`FRONTIER` survivors are developed by Astra or passed into the
@@ -246,7 +265,7 @@ reusable exact control, scope correction or dead-route certificate.
 For deterministic claims, Luna owns the mathematical specification and
 certification: inspect or rewrite model-drafted scripts, check the
 specification-to-code map, run controls/mutations and exact replay, and use an
-independent second oracle when practical. Machine 2 uses a fresh Luna to rebuild
+independent second reference checker when practical. Machine 2 uses a fresh Luna to rebuild
 frozen candidates independently before promotion.
 
 Always-on local routes: host `llamacpp/qwen`, `faepmac1` GLM-5.3-Flash,

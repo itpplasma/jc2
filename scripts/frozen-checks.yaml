@@ -3295,6 +3295,21 @@ R30_U1_RELATIVE_POLAR_DELTA_REPLAY:
   provenance: gate-run
   result: PASS
 
+D0_REFLECTION_ODD_ASYMMETRIC_CLOSURE:
+  cap_seconds: 300
+  command:
+  - python3 research/frontier-parallel-20260920/D0/check_reflection_odd_asymmetric.py
+  cwd: .
+  date: '2026-09-20'
+  expect: "'status': 'PASS'"
+  files:
+    research/frontier-parallel-20260920/D0/06-reflection-odd-asymmetric-closure.md: 2a4ebc4f9411130157e114f80b8271feaf19124564150c904a0432c58de191b5
+    research/frontier-parallel-20260920/D0/06-reflection-odd-asymmetric-closure-luna-review.md: a708347cdea5fb6b720e1f7e0eed0f495584c886d7d315d6a9825f528fa81461
+    research/frontier-parallel-20260920/D0/check_reflection_odd_asymmetric.py: 41da882e45b402f0182d68e2552cd9dadf9ed26294ff2baa2a26fb1d31b17c92
+    research/frontier-parallel-20260920/D0/06-reflection-odd-asymmetric-closure-receipt.json: a09f974458b6fc093bef9da041f064296777bee6a8a8a0014b1340dd40b87482
+  provenance: gate-run
+  result: PASS
+
 R30_E_EXACT_CONTROLS:
   cap_seconds: 60
   command:

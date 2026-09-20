@@ -4,7 +4,7 @@
   "complement_group": "Z^2=<a,b>",
   "cover_degree": 2,
   "digest_mutation_rejected": true,
-  "elapsed_seconds": 0.029499,
+  "elapsed_seconds": 0.045478,
   "filling_quotient": "1",
   "first_unsupported_bridge": "actual hypothetical Keller source -> source-labelled record with a surviving filling or nonbounding global obstruction",
   "full_source_H2_rank": 0,

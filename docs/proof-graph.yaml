@@ -6648,6 +6648,232 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/189-smooth-companion-rigidity-luna-review.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/189-smooth-companion-rigidity/check_smooth_companion_rigidity.py
 
+- id: R30_C0_UNIVERSAL_TRACE_SECTION_MODULE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/02-universal-trace-sections-and-kernel-classes-luna-review.md
+  lane: R27-C
+  depends_on: [R30_Y1_COMMON_SOURCE_RECORD_INTERFACE, R30_SOURCE_COHOMOLOGY_GLOBAL_CONTROL]
+  statement: >-
+    For one actual polynomial Keller source with finite normalization and
+    reduced missing image D, the additive source trace image is the minimal
+    intersection-homology D-module
+    R + D_R*(d_U/d) + D_R*(d_V/d). Its finite point quotient is the branch
+    value defect, and the trace-zero source kernel has the component classes
+    supplied by the logarithmic target sections.
+  result: >-
+    Fresh Luna Max review passes the inverse-Jacobian frame, generic trace
+    saturation including residue degrees and e=1 missing factors, the
+    algebraic/analytic Torrelli adapter at its named scope, the punctual
+    D-module lemma, normalization branch cokernel and the de Rham connecting
+    classes. The packet keeps T as an additive D-module rather than a ring.
+  boundary: >-
+    The result remains conditional on the named classical minimal-module
+    adapter. The first unsupported bridge is a nonzero trace-zero class to a
+    closed polynomial lift (or an equivalent multiplicative trace theorem).
+    It does not prove C0, a Keller contradiction or JC2.
+  files:
+  - research/frontier-parallel-20260920/C0/02-universal-trace-sections-and-kernel-classes.md
+  - research/frontier-parallel-20260920/C0/02-universal-trace-sections-and-kernel-classes-luna-review.md
+
+- id: R30_C27_COMMON_SOURCE_EULER_DEFECT
+  status: AUTHOR-PROOF
+  review: pending
+  lane: R27-C
+  depends_on: [R30_Y1_COMMON_SOURCE_RECORD_INTERFACE, R30_TIME_DEGREE_MISSING_SHEET_BUDGET]
+  statement: >-
+    On one actual finite-normalization/generic-P-fibre record, the Path-C
+    retained/missing data and the Path-E jet divisor satisfy
+    sum_i lambda_i M_i = deg(Z_Q) = mu+2g-2+s and
+    chi_c(U_eta)=1+epsilon-sum_i(lambda_i-1)M_i. Hence g>=2 forces
+    sum_i(lambda_i-1)M_i >= 4+epsilon.
+  result: >-
+    The source-faithful adapter retains ramification indices, residue degrees,
+    horizontal target degrees and retained-sheet corrections. It computes the
+    same degree and Euler defect from the normalization and from the smooth
+    projective generic P-fibre, with the Riemann--Roch jet sequence as a third
+    degree check.
+  boundary: >-
+    This is an author result awaiting independent review. The unweighted
+    budget sum_i M_i+epsilon=mu-1 gives no upper bound on the weighted defect
+    sum_i(lambda_i-1)M_i; no C0/E or JC2 contradiction follows.
+  files:
+  - research/frontier-parallel-20260920/C0/03-path-e-retained-common-source-euler.md
+
+- id: D0_BALANCED_THREE_LAYER_POISSON_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/D0/02-balanced-three-layer-no-mate-luna-review.md
+  lane: D0
+  depends_on: [D0_TWO_LAYER_POISSON_EXCLUSION]
+  statement: >-
+    In B_n=C[q,w,r]/(q^n r-w(w-1)), every balanced three-layer element
+    F=q^(-a)H(w)+C(w)+q^bK(w), with a,b>=1, nonzero H,K and
+    T^ceil(a/n)|H, has no polynomial mate G in B_n with nonzero constant
+    bracket. Under the stated congruence subfamily, its native pullback has
+    an actual critical point and hence no native polynomial mate.
+  result: >-
+    Fresh Luna Max review passes the weight-membership and halfspace lemma,
+    legal positive/negative end descents, both boundary-origin cases, the
+    arbitrary-profile theorem and the reduced-gcd eliminant/native decoder
+    branch. The finite exact replay of the decoder and endpoint primitive
+    passes for n=2..6.
+  boundary: >-
+    The first unsupported bridge is an arbitrary minimal RNS/JC2 source to
+    this exact B_n balanced form and decoder. Two-negative/one-positive and
+    one-negative/two-positive profiles, rational mates and arbitrary native
+    sources remain open; no B0 or JC2 closure follows.
+  files:
+  - research/frontier-parallel-20260920/D0/02-balanced-three-layer-no-mate.md
+  - research/frontier-parallel-20260920/D0/02-balanced-three-layer-no-mate-luna-review.md
+
+- id: D0_REFLECTION_ODD_ASYMMETRIC_CLOSURE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/D0/06-reflection-odd-asymmetric-closure-luna-review.md
+  lane: D0
+  depends_on: [X2_SURFACE_DECODER]
+  statement: >-
+    For the B_2 reflection-odd asymmetric constructor
+    F=q^(-4)T^6+lambda*q^(-2)T+mu*q^b+sigma*(2w-1), b>=2 and all
+    lambda,mu,sigma nonzero, the exact critical equations have a legal
+    q*T!=0 solution by a projective Bezout/Newton-Puiseux argument. Its
+    native pullback therefore has a critical point.
+  result: >-
+    Fresh Luna Max review passes the all-parameter proof: no common point at
+    infinity, local resultant order 24 at the origin, residual intersection
+    number at least 42, the unsquared critical-point recovery and the native
+    decoder. The exact checker passes b=2,3,4,5 at unit parameters.
+  boundary: >-
+    This closes only the displayed B_2 repair and supplies no adapter from
+    arbitrary RNS sources, no rational-mate theorem beyond D0/03, and no B0
+    or JC2 conclusion. The first unsupported bridge remains reduction of an
+    arbitrary minimal source to this exact reflection-odd family.
+  files:
+  - research/frontier-parallel-20260920/D0/06-reflection-odd-asymmetric-closure.md
+  - research/frontier-parallel-20260920/D0/check_reflection_odd_asymmetric.py
+  - research/frontier-parallel-20260920/D0/06-reflection-odd-asymmetric-closure-receipt.json
+
+- id: R30_A3_A1_M1_POLE_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-trace-lattice-20260920/02-a3-a1-m1-pole-bound.md
+  lane: R27-A
+  depends_on: [R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR, R30_TRACE_IDEAL_CODIFFERENT_VALUATIVE_TEST, R30_Y1_COMMON_SOURCE_RECORD_INTERFACE]
+  statement: >-
+    At a target height-one DVR, an M1 lower coordinate-trace pole obeys the
+    exact codifferent threshold rho_j(z)>0 => j*a_q(z)>=e_q and the
+    coefficient-sensitive bound rho_j(z)<=floor(j*max_q(a_q(z)/e_q)). A
+    primitive-presentation conductor gives the sharper norm bound only when
+    delta z^j is separately certified in the finite source algebra. The same
+    record carries a genuine local Grothendieck-duality/residue pairing, and
+    the Keller source volume cancels the codifferent order without forcing
+    the residue class to vanish.
+  result: >-
+    Fresh Luna Max review replays M1, trace-ideal, fibre-trace,
+    finite-etale, conductor-primitive and common-record controls. The
+    codifferent implication, valuation upper bound, conditional conductor
+    estimate and source-volume pairing are exact at their displayed scope,
+    including unramified missing branches.
+  boundary: >-
+    This is a local adapter, not a Keller contradiction. The finite carrier
+    does not bound the coordinate pole orders; no scalar source denominator
+    or global vanishing theorem is supplied for the M1 residue. Do not
+    promote it to A0, trace regularity or JC2.
+  files:
+  - research/r30-general-polar-rules/frontier-trace-lattice-20260920/02-a3-a1-m1-pole-bound.md
+
+- id: R30_A0_DIFFERENTIAL_HULL_NORMAL_RESIDUE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/04-differential-hull-and-normal-residue-class-luna-review.md
+  lane: R27-A
+  depends_on: [R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR, R30_SOURCE_COHOMOLOGY_GLOBAL_CONTROL]
+  statement: >-
+    For an actual polynomial Keller pair, the differential hull
+    H=D_A(Cbar) inside the original source has trace image A. At a target
+    height-one divisor, each missing factor contributes a normal F/O sector,
+    including e=1, while retained factors contribute none; an M1 trace pole
+    gives a nonzero normal de Rham residue class after multiplication by its
+    pole denominator.
+  result: >-
+    Fresh Luna Max review passes the D_A hull construction, completion and
+    differential descent, residue-degree bookkeeping, unramified missing
+    factors, trace protection and the normal-residue representative.
+  boundary: >-
+    The first unsupported bridge is source-global Keller annihilation of this
+    normal class (or exclusion of all missing primes). The packet supplies no
+    universal contradiction, target-trace regularity theorem or JC2 proof.
+  files:
+  - research/frontier-parallel-20260920/A0/04-differential-hull-and-normal-residue-class.md
+  - research/frontier-parallel-20260920/A0/04-differential-hull-and-normal-residue-class-luna-review.md
+
+- id: D0_ALL_DEGREE_MONIC_NO_RATIONAL_MATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/D0/07-parameter-onset-and-all-degree-monic-obstruction-luna-review.md
+  lane: D0
+  depends_on: [X2_SURFACE_DECODER]
+  statement: >-
+    In the literal native ring R_n=C[u,q,r]/(q^n-u-u^2r), every first
+    coordinate monic in r in the displayed reduced normal form has no
+    rational Poisson mate, with no bound on the r-degree, coefficient
+    degrees or mate degree.
+  result: >-
+    Fresh Luna Max review passes the parameter-onset lemma, repeated-cluster
+    handling, time-form valuation/equality cases, all-degree finite-place
+    integrality, trace transfer to arbitrary native rational mates, the
+    decoder scope and the exact R_n/native identity controls.
+  boundary: >-
+    This is a literal constant-leading monic-r R_n theorem (with the guarded
+    B_n specialization). The first unsupported bridge is an arbitrary
+    Keller/RNS source to this monic normal form; omitted profiles and the
+    unrestricted B0/JC2 conclusion remain open.
+  files:
+  - research/frontier-parallel-20260920/D0/07-parameter-onset-and-all-degree-monic-obstruction.md
+  - research/frontier-parallel-20260920/D0/07-parameter-onset-and-all-degree-monic-obstruction-luna-review.md
+
+- id: R30_B0_POTENTIAL_MEMBERSHIP_SPECTRAL_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/08-luna-potential-membership-review.md
+  lane: B0
+  statement: >-
+    For a polynomial Keller pair, the Euler potential S defined by
+    dS=(rP dQ-sQ dP)-(r+s)x dy belongs to C[P,Q] if and only if the pair is
+    a polynomial automorphism. Under a finite source point with P=Q=0,
+    membership is equivalent to finite-dimensionality of the orbit of S
+    under the Euler derivation X; membership yields target polynomials giving
+    all four inverse identities.
+  result: >-
+    Fresh Luna Max review passes Theorems 10--11, evaluation injectivity,
+    gcd/content pullback, centering and the four-identity inverse construction
+    on the corrected frozen candidate. The review also supplies the exact
+    inverse-source argument needed when applying the RNS degree barrier.
+  boundary: >-
+    The first unsupported B0 bridge is native bounded support equations
+    implying a finite orbit of the centered Euler potential. The result does
+    not provide an arbitrary RNS/source adapter, rational Keller coverage or
+    B0/JC2 closure.
+  files:
+  - research/frontier-parallel-20260920/B0/07-potential-membership-and-spectral-source-adapter.md
+  - research/frontier-parallel-20260920/B0/08-luna-potential-membership-review.md
+
+- id: R30_E_SPECIAL_LITERAL_JACOBIAN_ONE_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-SPECIAL/05-literal-jacobian-one-cuspidal-control-luna-review.md
+  lane: E
+  depends_on: []
+  statement: >-
+    For every k>=3, the displayed localized smooth source has exact
+    J(P,Q)=1, irreducible smooth selected fibres, a rational nonproper curve,
+    and retained/missing sheets, while its complete generic Path-E jet
+    obstruction is nonzero.
+  result: >-
+    Fresh Luna Max review passes the literal normalization, localized J=1,
+    fibre irreducibility and smoothness, complete nonproper cusp,
+    retained/missing factorization and full coefficient obstruction.
+  boundary: >-
+    This is a localized non-Keller control only. The first unsupported bridge
+    is a whole-plane polynomial Keller source implying the common
+    affine-velocity/zero-obstruction equation; no E or JC2 closure follows.
+  files:
+  - research/frontier-parallel-20260920/E-SPECIAL/05-literal-jacobian-one-cuspidal-control.md
+  - research/frontier-parallel-20260920/E-SPECIAL/05-literal-jacobian-one-cuspidal-control-luna-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
