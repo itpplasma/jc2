@@ -13,7 +13,7 @@ Coordinator: Claude (Fable 5.1). Companion to the strategy review uploaded as ed
 | check_trefoil_covers_replication.py | the enumeration script; `python3 check_trefoil_covers_replication.py` prints the table and `VERDICT: ALL CHECKS PASS` (sympy 1.14.0; GAP optional) | exact computation |
 | check_trefoil_covers_referee.py | the mathematics referee's independent smaller check | exact computation |
 
-Packets from the executed idea round (framework seeds S01-S12 and the screened inventor ideas) are added in a second commit with their Opus verifier reports and scripts, each labelled by its verdict.
+Packets from the executed idea round (framework seeds S01-S12 and the screened inventor ideas) are in `packets/` with their scripts, the eight Opus verifier reports in `verifier-reports/` and the idea and screening files in `ideas/`; the verification stage was stopped at the user's request after all executors finished, so nineteen packets are unverified author packets. The round report is `99-round-report.md`.
 
 ## What this round established
 
