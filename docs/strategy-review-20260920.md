@@ -1,113 +1,229 @@
-# Strategy review: turn the existing machinery into source-forcing theorems
+# Strategy review: source-forcing after the external critical audit
 
-20 September 2026. **Strategic assessment, not a mathematical review or a second task queue.** `PLAN.md` owns current assignments; `AGENTS.md` and `docs/agent/research-workflow.md` own procedure. This record explains the revision and preserves its evidence. It does not promote any proof node.
+20 September 2026. **Strategic assessment, not proof-status promotion.**
+`PLAN.md` is the sole live task queue. This record explains the evidence behind
+that plan and supersedes the earlier allocation discussion in this file.
+The detailed claim-by-claim audit is
+`docs/reviews/critical-review-response-20260920.md`; corrected derivations
+and controls are in
+`research/critical-review-response-20260920/01-corrected-mathematics.md`.
 
-Audit started at actual main `1a6b0728a050f916d48a5cfc541104ddf71c087d`. Dependency refreshes incorporated `0b29f37d47a931aa0812acb6a8a42151d15ba253`, `b3543966b38486504e53e605f72135169e770931`, and pre-write `9386faf898950b34d6737d11e8b27d9ac4df4a6e`. This is a targeted architecture/history audit, not an independent reproof of the repository or an exhaustive novelty audit.
+## 1. Central conclusion
 
-## 1. What actually improved
+The critique is correct on the most important point: the programme has become
+good at constructing **detectors/consumers** of noninvertibility, while no
+independently reviewed theorem yet forces the decisive detector to vanish for
+every polynomial Keller source. An exact equivalence with automorphy is useful
+as a consumer, but it is not a producer of its own hypothesis. Commit counts,
+green scoped children, or multiple correlated formulations do not measure
+distance to unrestricted JC2.
 
-The useful change was from weak shadows to explicit source objects and exact terminal interfaces. B0 has a canonical polynomial potential with a reviewed membership-to-inverse consumer. A0 constructs specific missing-component classes from finite source kernels rather than anonymous local cohomology. E has complete pole/jet spaces and consumers requiring less than the oldest all-value extension route. D0 now tests actual intermediate fields and their affine branch curves rather than only trying to clear denominators in a convenient chart.
+That does **not** imply that A0, B0, C0 and E are one identical mathematical
+method or should all be abolished. They share source data and some endpoints,
+but their possible producers are different: bounded transport at infinity,
+native polynomial coefficient equations, trace/cohomological source
+realization, and construction can fail for different reasons. The correct
+response is a **shared actual-source dossier plus a small complementary
+portfolio**, with duplicated endpoint work cancelled.
 
-These are substantive improvements. They are not four statistically independent approaches: A0, C0 and E share the same normalization, boundary, trace and cohomology inputs; B0 supplies a different native algebraic presentation of a source-global problem. Counting green child nodes or four red labels is not a measure of remaining difficulty.
+The source dossier must retain literal P,Q and legal coordinate changes, the
+finite normalization, retained and missing branches including e=1, residue
+fields and e/f weights, actual curve maps and special strata, Laurent/principal
+part data, polynomial/source lattices and pole bounds. A finite list of sheet
+counts or genera is not a replacement for this information.
 
-A theorem characterizing invertibility by O=0 is an exact target, not evidence that O must vanish. A reviewed implication under a lift hypothesis is not a producer of that lift. A no-mate theorem for an unlimited-degree ansatz is still an ansatz theorem unless there is an all-source coverage theorem. The next major gain must be a new source-forcing argument, a strictly weaker sufficient target with an actual producer, or a genuine polynomial counterexample.
+## 2. Corrections established by the audit
 
-## 2. Correct the direction of the next theorem
+### Non-Keller fibre controls need affine ramification
 
-### A0: do not prove the already-proved nonvanishing again
+For a smooth affine curve C and nonconstant q:C->A1,
 
-A0/11, section 3, explicitly has beta_a in polynomial one-forms, d beta_a=c_a dP wedge dQ, and a NONZERO class [c_a] in H^2_dR(Hsat_0) when the chosen divisor meets missing components. An arbitrary B-valued primitive already exists: beta_a. The obstruction is precisely the absence of a primitive inside Hsat_0.
+    deg(q) = chi_c(C) + E_C + R_aff,
 
-Therefore the missing contradiction would come from an independent whole-plane theorem FORCING an Hsat_0-valued primitive for this particular source-kernel class, or from another incompatible source realization. Asking again to prove that the class has no such primitive repeats its nonvanishing theorem. Asking for ordinary H^2_dR(A2)=0 loses the subcomplex restriction. These are different statements and must remain different tasks.
+where E_C is the total pole degree carried by punctures mapping to finite
+values and R_aff is the total affine ramification. Keller fibre restrictions
+have R_aff=0; non-Keller controls need not. Therefore a non-Keller experiment
+cannot use deg(q)=chi+E without checking this hypothesis.
 
-The determinant identity r_a b_a=a^mu does not force either factor to be a unit. Taking powers also creates no new independent direction: the packet proves [c_(a^n)]=n[c_a]. Finite frames, determinant transfer and nonvanishing are now resources, not reasons for another producer-only sequence.
+The family
 
-### B0: characterize the actual potential, not a convenient potential family
+    F_(m,a)=(x, x y^m + a y),  a!=0,
 
-The reviewed suffix in B0/07--12 is source-specific: after centering, O=product_(j=0)^(max(r,s) D e)(X-j)S=0 is equivalent to target membership and gives all four inverse identities. The finite cutoff is parameter-dependent, not a uniform constant that solves all degrees by enumeration.
+is an exact control: on a generic x=c fibre, deg(q)=m and R_aff=m-1.
+It also shows why first traces are insufficient. For m>=3,
 
-B0/13--14 author proofs add a more discriminating source restriction: a negative angular face is forced, and an actual finite-target-orbit argument gives it a rational Hamiltonian time. The exact face ODE retains resonant poles, monomial cases and repeated roots. The next question is compatibility of those surviving faces with ALL higher rows and the original eigenpair, not whether arbitrary faces admit a rational time.
+    Tr(x)=mU,  Tr(y)=0,
+    Tr(y^(m-1))=-(m-1)a/U.
 
-The arriving B0/16 review passes B0/15's restricted angular-module classification but explicitly FAILS its unrestricted RNS application. Keep that distinction. The identity for X+ad_S is for the wrong operator and cannot establish a spectral identity for X. Also, B0/06 claims a full ordinary-degree orbit barrier: no task should keep assuming the old B19 descent exists without first confronting that exact statement and its review boundary.
+Thus both first coordinate traces can be regular while a higher justified
+trace detects the missing sheet. A trace/fibre pilot must use the theorem's
+actual power range.
 
-### E: an invariant subspace is not an invariant source space
+### Finite pole support does not bound pole order
 
-The earlier chat's suggested implication K_flat!=0 => projectively constant motion was too strong as a value-algebra theorem. [The new exact control](strategy-control-kflat-20260920.md) has Delta=T^4+tT^2-t^3, an irreducible rational polynomially parametrized value curve, K_flat=k(T^2+t/2), and a varying cross-ratio. Its proof and author replay await independent review; it is not a Keller source.
+Repeated differentiation of 1/U gives
 
-The correct distinction is between one surviving flat direction and preservation of the FULL source-derived residue image. Let W={r:tau(r)=tau(Tr)=0}. Whole-space preservation W=K_flat would imply c=-Delta_t/Delta_T belongs to span{1,T}; K_flat!=0 need not. Any source-surjectivity claim rho(Fcal)=W must itself retain its reviewed hypotheses.
+    partial_U^n(U^-1)=(-1)^n n! U^(-n-1).
 
-The concurrently arriving C0/e-residue-transport/02 is relevant: it proposes a complete flat-core classification after a LEGAL cofinite initial projection, with full simultaneous boundary-value monodromy and component-centroid constraints. This is author work, not an assumption. Our control uses a special imprimitive projection and does not refute that generic-projection theorem. Even if its flat-core classification passes, a failed bounded correction chain is not a source contradiction until the whole-plane equations force the required correction. Review the projection, simultaneous product monodromy and source-image steps separately.
+Noetherianity or finiteness of the set of missing primes therefore gives no
+uniform pole-order bound. The uploaded critique was right to reject that
+inference, but its proposed F_(m,a) refutation does **not** share polynomial
+inverse Keller derivations; use the direct rational-function control instead.
 
-E also has weaker sufficient targets than full SV: the reviewed projective branch-motion/ramification consumer needs the complete ramification data, not automatic preservation of every omitted unramified point. Do not turn the older all-finite-value extension theorem into a mandatory parent of every replacement route. Preserve that old theorem as open on its own terms.
+### Trace integrality must distinguish all powers from the lower-power result
 
-### E visible-transverse branch: keep the missing cases visible
+Over a normal characteristic-zero base R and a finite separable extension of
+degree mu, Newton identities give:
 
-The external clean-room candidates led to E08's integral-direction argument, now reviewed with scope, and Sol's author E09--11 restriction/coordinate/gradient development. This is useful conditional mathematics. It still requires a regular affine source direction and control of deeper constant-residue layers. Componentwise regular directions need not have a common intersection, and some components may have no regular direction at all.
+    z integral over R
+      iff Tr(z^j) in R for j=1,...,mu.
 
-A separate high-priority review check is normalizing the boundary curve versus asserting its coordinate ring already equals C[w]. E10 uses a surjection from the finite normalizer to the component ring. A statement about the NORMALIZATION being A1 does not alone identify the component ring with C[w]. Check whether the needed stronger input is proved; otherwise repair the conclusion to the normalized curve with a separate finite-point argument. Do not propagate the stronger version into E11 by title alone.
+This does not automatically prove the repository's stronger lower-power
+j<mu trace theorem, whose extra source hypotheses must be retained.
 
-### C0 and D0: use the right object and the right quantifier
+### D0 and C0 literal corrections
 
-C27's independent review identifies the weighted Euler calculation as a repackaging of existing identities. It is a shared consistency check. A genuinely new, source-uniform upper bound on the same weighted defect would be an advance; recomputing the identity is not.
+For E subset K subset L with L/K Galois, Gal(L/K) fixes E pointwise. It is
+false to demand that a decoder automorphism fail to preserve E. What may fail
+is normality of the composite L/E. Current main already contains the repaired
+D0/22 paragraph; preserve it and review its separate degree filters at scope.
 
-The scalar trace image is additive, not automatically a ring. Off-diagonal fiber-product cohomology is not the cohomology of the original A2. An off-diagonal H^2 class therefore needs a new source transfer before it can contradict source acyclicity.
+For the residue-repair argument, the relevant map is
 
-D0/15's author intermediate-branch restriction is a valuable candidate screening theorem: a branch divisor of an actual intermediate field must belong to the original polynomial map's nonproper set. Its application requires proof that the computed curve is the AFFINE TARGET branch image and, when genus is used, that the image has that genus. Positive genus of an auxiliary critical curve alone is insufficient. Keep D0 as a genuine construction lane outside excluded families; failures of chosen constructors do not statistically favor JC2 without a justified coverage model.
+    H0(O(K+J)) -> H0(O(K+J)/O(K)),
 
-## 3. The process defects currently wasting effort
+not the tautologically surjective projection to
+H0(O(K+J))/H0(O(K)). Current main already contains this repair in C0/07.
 
-**Stale task text.** At the initial pin PLAN still says to execute C27 after its reviewed result exists, produce several A0 adapters after they have been supplied, and seek an old degree descent without confronting B0/06. Replacing those entries is more useful than appending another achievements section.
+### Stable equivalence is not a ban on all Weyl/Hessian ideas
 
-**Status multiplication.** A reviewed conditional child can look green while an upstream source adapter remains author-proof or open. Every selected route needs its effective dependency status, including applicability. Never silently import two incompatible source normalizations or replace ordinary powers by reflexive powers.
+Known dimension arrows include JC_(2n)=>DC_n=>JC_n and stable equivalence.
+They do not establish fixed-n equivalence, strict separation, or the
+impossibility of discovering another sufficient Weyl/Hessian producer.
+Park routes that merely re-encode the target without a new producer; do not
+declare the entire subject logically incapable of contributing.
 
-**Context extraction can omit the frontier.** The inspected graph tail places B0 Euler records after `blocked_inferences`, while `scripts/proof_context.py:index_nodes` reads only `nodes`. Its dependency traversal silently skips IDs absent from that index. Its `--frontier` also selects only metadata.primary_frontier, not every lane. These are concrete source-inspection findings; no full-checkout helper execution is claimed. Until a bounded repair is independently checked, exact PLAN file pointers and explicit dependency reads must supplement the helper. A schema/integration repair must preserve existing statuses, not reinterpret placement as promotion.
+## 3. Literature corrections that change the proposed replacement programme
 
-**Reviewing the same claim repeatedly.** A unchanged frozen proof needs no new review merely because main advanced in an unrelated lane. A changed hypothesis, dependency, or proof step does. Compare blobs and exact theorem scopes before launching a reviewer.
+Orevkov's 1987 three-sheet paper already contains a general local-degree Euler
+budget (Lemma 4.2 and Corollary 4.3) before specializing to small degree.
+Before claiming a new E2 extension, write the exact dictionary from his
+compactification/local multiplicities to the repository's finite-normalization
+e,f data, including tangential ramification. Matching symbols is not a proof.
 
-**Unmeasured breadth.** Provider count is not idea diversity. Five endpoints running the same model and mechanism may be useful sampling, but are not five independent mathematical viewpoints. A false proposal is valuable only when checking it adds a new reusable control, removes a real contemplated route, or exposes a genuine verification gap. Repeating a known failure is overhead.
+Nguyen Van Chau, *A remark on Vitushkin's covering* (1999), Theorem 1.1,
+excludes a polynomial Keller map whose entire nonproper locus is a curve
+homeomorphic to C. The cusp x^2=y^3 is therefore already impossible in every
+degree. A finite cusp-monodromy computation is useful only as a **calibration**:
+a surviving abstract permutation representation exposes omitted source
+constraints; it is not a new polynomial-counterexample passport.
 
-**Probability ratcheting.** The earlier chat's successive percentage increases were subjective judgements, not calibrated evidence. Do not raise a forecast automatically with commits, reviews, excluded ansatzes or fewer labels. No programme probability is adopted as an operational metric in this revision.
+Orevkov and Domrina exclude geometric degrees 2,3,4 at their exact published
+scopes. Neumann–Norbury's coordinate conclusion needs a rational polynomial
+whose fibres are all irreducible. Kallstrom's derivation-lifting theorem is a
+classical interface, while complete missing-locus/e=1 adaptation remains a
+separate source claim. These theorem-level interfaces are now recorded in
+`docs/literature-statements.yaml`.
 
-## 4. What the provenance does and does not show
+## 4. Revised portfolio
 
-The recent mainline contains substantial Astra-authored work and independent Luna reconstruction. It also contains a concrete external-candidate-to-Sol-to-Luna development path. Role assignment should preserve this diversity rather than claim that only one model can originate mathematics.
+### E-INF — primary source-forcing investigation
 
-The local/free pool has not acquired certification authority. The external-candidates file names clean-room Gemini, DeepSeek and Grok jointly; it does not support assigning a particular lemma to one provider, nor labeling every such route local or free. Keep the originating packet, author of the corrected theorem and reviewer as distinct provenance fields.
+The strongest current finite/bounded machinery now includes the scoped E03
+defect/Lambda separation and independently reviewed bounded source-cohomology
+packets /11--13. These results make repeated finite-stability and trace-zero
+kernel work low value. The remaining high-value target is the **actual
+nonzero-residue quotient**: derive a whole-plane polynomial identity that
+forces the required bounded infinity repair, or prove an incompatible
+source-global invariant. One nonzero raw infinity coefficient is not enough;
+E03 provides controls where the scalar projection vanishes.
 
-The older R29 test is an instructive verification result, not a local-model success benchmark. Its note records 275 agreements from a systematic sweep and 17 from 24 Sonnet-proposed cases, plus a shape-position limitation. It does not justify attributing the entire 292-case result or the particular blind spot to Qwen/GLM/free models. Measure new runs with matched systematic/random baselines and actual review cost before claiming a model-specific improvement.
+New concurrent E packets may strengthen interpolation or source lattices, but
+they change the programme only when their exact reviewed application reaches
+this nonzero-residue/source-global gap.
 
-Retain the owner's architecture: Machine 1 manages local services, heterogeneous discovery, Astra invention and Luna selection/reconstruction; Machine 2 independently reviews, strengthens and finalizes frozen candidates. Do not turn Machine 2 into another discovery coordinator or the cheap pool into reviewers of Astra.
+### COUPLE — one corrected fibre/trace experiment
 
-## 5. Allocation principle: marginal mathematical information per verification cost
+Run the fibre Riemann–Hurwitz and trace-principal-part calculations on the
+same literal source. Keep R_aff for non-Keller controls, normalize singular
+fibres first, and use the justified higher trace range. Separate identities
+already implied by R17/Euler bookkeeping from any genuinely new mixed
+coefficient relation. Failure parks this **formulation**; it does not refute
+every trace-residue mechanism.
 
-Use a small active portfolio, not a single favorite equivalence and not mandatory saturation of every endpoint. Preserve one unrestricted invention slot and one serious exact-construction slot alongside the highest-leverage source-interface tasks. Astra can replace a mechanism when the mathematics warrants it; these priorities are not a ban on unexpected routes.
+### B-NATIVE — only genuinely new native polynomial restrictions
 
-Before expanding a promising idea into a long proof, make its new implication falsifiable on the closest controls. After a candidate survives that test, give it uninterrupted depth rather than endlessly generating alternatives. Review workload is part of the budget: when arrivals outpace Luna's ability to inspect them, reassign generation to already-specified exact tests or pause redundant slots. Do not accumulate unreviewed prose to keep hardware busy.
+Keep B0's membership/spectral theorems as exact inverse consumers. The new
+constant-content/Rees controls show that polynomial commuting fields,
+Delta=1 and module stabilization do not by themselves force a finite Euler
+orbit when literal polynomial eigen-coordinates are absent. Therefore the
+next B0 result must use the full native polynomial pair and produce a
+restriction not already equivalent to S in C[P,Q] or one-point fibres.
 
-For each batch retain a compact row in the EXISTING queue: source pin, exact claim, mechanism fingerprint, originating route, developer, decisive control, review outcome, retained artifact, and measured review/execution cost when available. Do not invent missing timings. Evaluate reusable new mathematical information, changed source coverage and saved verification effort, not PASS count. Deduplicate before expensive review. A failed mechanism can be reopened with a stated changed hypothesis or different source adapter; mere renamed terminology does not qualify.
+### MONO — bounded experiment after the literature dictionary
 
-## 6. The immediate scientific work, not another management layer
+Use Chau's theorem as a calibration constraint and Orevkov's general budget
+as imported prior art. For uncovered nonproper loci, retain exact meridian
+words, source labels, missing unramified fixed points, infinity data and
+filling relators. Enumerating finite permutation images cannot by itself
+prove normal generation inside the infinite covering subgroup. A k=1 theorem
+would still require an all-component bridge before unrestricted JC2.
 
-The revised PLAN should direct research toward three concrete interfaces while retaining construction and pivot capacity:
+### D-CONSTRUCT and PIVOT
 
-1. E: the actual pole-bounded source image under tangential transport, with the new flat-core classification reviewed independently. In parallel, close or delimit the regular-direction/finite-key restriction branch without suppressing both-polar or deeper-resonance cases.
-2. B0: the source-forced negative face and its exact rational-time test, followed by a new full-row/eigenpair restriction on the resonant survivors. The known angular model is a test case, not an all-source normal form.
-3. A0/C0: a source-controlled primitive or genuinely incompatible source transfer for existing classes. C27 and determinant powers are reference identities; any new claimed bound must be logically independent of those identities.
+Keep one serious exact construction slot and one unrestricted invention slot.
+D0's later degree-six, cubic and branch-pattern packets constrain its
+pseudo-plane constructor at their recorded scopes; none is all-source coverage
+without a new adapter. Search a genuinely different constructor when a family
+is already excluded. Astra may replace the preferred mechanism entirely, but
+must state the new source implication/consumer and closest distinguishing
+control.
 
-D0 should attempt candidates outside its all-degree exclusions and use verified intermediate-field admissibility early. A proof or counterexample of a proposed bridge is an acceptable checkpoint; an untested possibility list is not the default end product. No terminal parent has been closed by this audit.
+A0/C0 criteria remain shared interfaces until a concrete independent
+source-forcing theorem is proposed. Do not staff 'force the primitive',
+'force the finite orbit' or 'force SV' merely by repeating their already known
+equivalence with the desired terminal behavior.
 
-## 7. External methodology comparison and its limit
+## 5. Graph/process implications and confidence
 
-Primary developer accounts checked on 20 September 2026:
+The concurrent `scripts/proof_context.py` repair is preserved. The canonical
+graph integration migrates misplaced theorem records without status promotion,
+rejects duplicates/unknown visited dependencies, and records the audit's
+new derivations as AUTHOR-PROOF or OPEN rather than green terminal results.
+Logical premises, applicability and historical provenance must remain
+distinguishable.
 
-- DeepMind, *FunSearch: Making new discoveries in mathematical sciences using Large Language Models*, 14 December 2023: https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/ . The described mechanism couples program proposals to executable evaluation and maintains diversity. This supports explicit-object search, not trusting generated proofs.
-- DeepMind, *AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms*, 14 May 2025: https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/ . Its breadth/depth ensemble and automated metrics are relevant where a valid evaluator exists. Our unresolved source adapters are not such evaluators; benchmark percentages from that work cannot estimate JC2 success.
-- Anthropic, *Building effective agents*, 19 December 2024, live page checked: https://www.anthropic.com/engineering/building-effective-agents . The useful principles are simple composition, independent subtasks, explicit feedback and added complexity only when it improves outcomes. Product examples have changed; no product recommendation or current model ranking is imported.
+Machine 1 continues to coordinate live main, local services, heterogeneous
+proposal breadth, Astra depth and Luna reconstruction/review selection.
+Machine 2 independently rebuilds, strengthens and finalizes frozen claims.
+Local/free models may originate mechanisms, objects or deterministic tests;
+they do not certify their own mathematics or serve as independent referees.
 
-These are methodology references, not mathematical premises or evidence that this exact orchestration has a measured speedup. The Nature full-paper link was inaccessible in this run, so no full-paper read is claimed.
+The programme should time-box experiments and reallocate based on retained
+mathematical information, not impose a blanket calendar shutdown. Protect at
+least one invention route and one exact-construction route even when review
+debt grows.
 
-## 8. Read/validation boundary and follow-through
+My subjective six-month forecast after this audit is about **3%** for a
+complete independently checked proof of unrestricted JC2 from this programme,
+with a deliberately broad **1–10%** judgement range. This is not a statistical
+estimate and should not be ratcheted upward by commits, scoped reviews, or
+excluded uncovered ansatzes. It should move materially only after an
+independently verified stronger source restriction with a route to universality,
+or an exact candidate satisfying the terminal obligations.
 
-Direct reads included current instructions/target/PLAN, relevant graph and ledger slices, A0/11 and its class direction, B0/14--16, E08 review and E10--11, the new C0 transport/flat-core statements, the R29 primary note, and `scripts/proof_context.py`. Earlier lane proofs and reviews were used at their recorded scopes, not independently re-certified. Old chat attributions and speculative suggestions were not treated as evidence.
+## Integration status
 
-The K_flat control was committed separately at `d7df6caed033304bb451bccdcc5721dfa47eafc7` with a full written argument and explicit self-replay boundary. It awaits independent proof/code review. No full repository gate, Lean build, remote model call or independent reviewer ran in this audit. Git clone failed at DNS resolution; all main synchronization and authorized commits use the GitHub connector. Later plan/instruction commits and their final remote verification are reported separately rather than predicted here.
+The audit was subsequently rebased onto live `main` after the repository had
+advanced through `3c51e09aac2ba5f570589b7ade6e8cf171dfb46b` and continued
+to advance during integration. Current D0/22, C0/07 and
+`scripts/proof_context.py` already contained concurrent repairs and were
+preserved rather than overwritten. New C0 bounded-cohomology and B0/D0/E
+author/review packets were incorporated only at their recorded scopes.
+
+The strategy, response dossier, corrected mathematics, theorem-level
+literature interfaces, route/idea/novelty ledgers and proof-map corrections
+are being committed incrementally to current-parent `main`, without a force
+push. No full live-checkout repository gate or Lean build is claimed by this
+integration; local symbolic controls and graph-regression checks are separate
+from independent mathematical review.
