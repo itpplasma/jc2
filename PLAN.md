@@ -24,7 +24,7 @@ work and never promote an author result without fresh Luna review.
   class after multiplying by the pole denominator. A0/05 now supplies the
   reviewed open-immersion, local `T=S[1/a]`, codifferent and height-one
   saturation adapter. The global annihilation step remains open; tangential
-  derivatives can kill the normal class in total de Rham cohomology.
+  derivatives can annihilate the normal class in total de Rham cohomology.
 - **A0 missing-curve realization.** A0/07--08 independently pass with scope:
   the actual missing normalizations, socle residue degrees, generic normal
   connections and finite-pushforward costalk calculations give the stated
@@ -86,16 +86,23 @@ work and never promote an author result without fresh Luna review.
   their `k^2` branch-intersection lengths are exact, with capacity and
   unramified-slice consequences under the reviewed boundary package. The
   trace-image adapter and the E pole-bounded lift remain open.
+- **C0 same-source records.** The universal trace-section module has an
+  independent pass at its stated conditional scope. The C27 Path-C/Path-E
+  calculation now has an independent `PASS-WITH-SCOPE` for its finite-
+  normalization/generic-fibre identities and exact replay. It repackages the
+  existing Picard, boundary-budget, and generic-fibre length identities rather
+  than supplying a new degree theorem; its source-uniform upper bound remains
+  open.
 - **E polarization consumer.** E-GENERIC/05--06 independently pass with
   scope: on a geometrically integral genus-at-least-two generic fibre with
   constant affine units and nowhere-zero `dq`, the pole-line-bundle class has
   infinite order, while a regular horizontal lift with the stated polarized
-  behaviour would make it torsion. The source-global producer for that lift
+  behaviour would make it torsion. The source-global construction method for that lift
   or vanishing condition is not proved; low-genus and non-Keller controls are
   outside scope.
 - **E isotrivial control.** E-GENERIC/06--07 independently pass with scope:
   the finite isotrivialization and polar-motion calculation are valid, while
-  the source-global regular lift/vanishing producer is absent. This is a
+  the source-global regular lift/vanishing construction is absent. This is a
   conditional consumer, not a Keller restriction.
 - **C0/E quartic tradeoff.** C0/E continuation 04--05 independently pass with
   scope: the quartic normalization, trace pole bounds, and Laurent-cylinder
@@ -272,7 +279,7 @@ Non-OpenCode routes use the bare isolated envelope; hosted `opencode/*` routes
 use normal OpenCode context.
 
 Local/free/compact routes are low-trust breadth, primarily for falsifiers,
-hostile inputs, explicit survivor families, new invariants and finite exact
+stress-test inputs, explicit survivor families, new invariants and finite exact
 reductions. Do not use them as independent referees or let them certify their
 own proofs/scripts. Every raw packet is triaged by Luna; only
 `PROMISING`/`FRONTIER` survivors are developed by Astra or passed into the
@@ -282,7 +289,7 @@ reusable exact control, scope correction or dead-route certificate.
 For deterministic claims, Luna owns the mathematical specification and
 certification: inspect or rewrite model-drafted scripts, check the
 specification-to-code map, run controls/mutations and exact replay, and use an
-independent second oracle when practical. Machine 2 uses a fresh Luna to rebuild
+independent second reference checker when practical. Machine 2 uses a fresh Luna to rebuild
 frozen candidates independently before promotion.
 
 Always-on local routes: host `llamacpp/qwen`, `faepmac1` GLM-5.3-Flash,

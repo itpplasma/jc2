@@ -6676,8 +6676,8 @@ nodes:
   - research/frontier-parallel-20260920/C0/02-universal-trace-sections-and-kernel-classes-luna-review.md
 
 - id: R30_C27_COMMON_SOURCE_EULER_DEFECT
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/05-luna-path-e-retained-common-source-euler-review.md
   lane: R27-C
   depends_on: [R30_Y1_COMMON_SOURCE_RECORD_INTERFACE, R30_TIME_DEGREE_MISSING_SHEET_BUDGET]
   statement: >-
@@ -6693,11 +6693,16 @@ nodes:
     projective generic P-fibre, with the Riemann--Roch jet sequence as a third
     degree check.
   boundary: >-
-    This is an author result awaiting independent review. The unweighted
-    budget sum_i M_i+epsilon=mu-1 gives no upper bound on the weighted defect
-    sum_i(lambda_i-1)M_i; no C0/E or JC2 contradiction follows.
+    Independent review passes C27.3--C27.11, the horizontal-degree/residue
+    adapter, and the exact arithmetic/divisor controls under the named
+    finite-normalization and generic-direction hypotheses. The calculation is
+    a source-faithful recombination of existing Picard, boundary-budget, and
+    generic-fibre length identities, not an independent new degree theorem.
+    The unweighted budget sum_i M_i+epsilon=mu-1 gives no upper bound on the
+    weighted defect sum_i(lambda_i-1)M_i; no C0/E or JC2 contradiction follows.
   files:
   - research/frontier-parallel-20260920/C0/03-path-e-retained-common-source-euler.md
+  - research/frontier-parallel-20260920/C0/05-luna-path-e-retained-common-source-euler-review.md
 
 - id: D0_BALANCED_THREE_LAYER_POISSON_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE

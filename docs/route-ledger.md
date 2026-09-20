@@ -3788,15 +3788,20 @@ image is not a ring. See
 `research/frontier-parallel-20260920/C0/02-universal-trace-sections-and-kernel-classes-luna-review.md`
 and graph node `R30_C0_UNIVERSAL_TRACE_SECTION_MODULE`.
 
-The C27 same-source calculation is recorded as an author result pending
-independent review. On one actual finite-normalization/generic-`P`-fibre
-record it proves
+The C27 same-source calculation now has an independent `PASS-WITH-SCOPE` for
+its finite-normalization/generic-`P`-fibre identities and exact arithmetic
+replay. On one actual finite-normalization/generic-`P`-fibre record it proves
 `sum_i lambda_i M_i = mu+2g-2+s` and
 `chi_c(U_eta)=1+epsilon-sum_i(lambda_i-1)M_i`; hence `g>=2` forces a weighted
-horizontal defect of at least `4+epsilon`. The unweighted normalization budget
+horizontal defect of at least `4+epsilon`. The review finds that the identities
+are a source-faithful recombination of the existing Picard, boundary-budget,
+and generic-fibre length results, with `lambda_i` and `epsilon` retained; it is
+not an independent new degree theorem. The unweighted normalization budget
 does not bound this quantity, so no contradiction is claimed. See
 `research/frontier-parallel-20260920/C0/03-path-e-retained-common-source-euler.md`
-and graph node `R30_C27_COMMON_SOURCE_EULER_DEFECT`.
+and its independent review
+`research/frontier-parallel-20260920/C0/05-luna-path-e-retained-common-source-euler-review.md`,
+plus graph node `R30_C27_COMMON_SOURCE_EULER_DEFECT`.
 
 ## A3/A1 M1 pole, codifferent and source-volume adapter (20 September 2026)
 
