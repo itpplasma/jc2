@@ -391,7 +391,9 @@ centralizer as external premises. The standard centralizer identification
 is being checked separately. C/64 derives the general graph-dual
 Euler/support identity conditional on full peripheral-centralizer image;
 C/66 independently passes that conditional argument. An all-degree
-normalization-bundle argument for the peripheral image is in discovery.
+normalization-bundle argument is now written in C/70, at author scope,
+and under fresh independent review. It proves the peripheral image in
+the root braid group, not injectivity of the full complement root map.
 C/68 proposes a direct marked complement isomorphism for Zariski-generic
 fixed-direction coefficient slices; fresh review is running. The cited
 general-plane theorem does not itself apply to these slices. Extension
@@ -403,9 +405,11 @@ One place at infinity does not supply smooth disc caps or zero framing,
 and incompressibility need not survive other fillings. Conditional Seifert
 arithmetic survives, but the source exclusions and dependent torsion/18
 dessin interpretation require actual attachment data. A slope-independent
-boundary-piece obstruction is proposed in C/65 and under fresh independent
-review. Its new relative-neighborhood and missing-prime incidence claims
-are not supplied by the earlier C/03 review. Fable's newer exact filling-group
+boundary-piece obstruction in C/65 received C/69's independent repair review:
+the relative embedding and arbitrary-gluing quotient pass; genus zero needs
+the explicit normal-circle submanifold now inserted. A fresh repair review
+is running. These claims were not supplied by the earlier C/03 review.
+Fable's newer exact filling-group
 computations still require the missing framing and source attachment data.
 
 The user's latest instruction selects bounded **Sol-low proof discovery**

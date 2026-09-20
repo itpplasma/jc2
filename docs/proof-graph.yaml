@@ -10515,6 +10515,27 @@ nodes:
   - research/frontier-global-20260920/C/check_involution_equality.g
   - research/frontier-global-20260920/C/55-luna-review-equality.md
 
+- id: C_20260921_GENERAL_PERIPHERAL_SATURATION
+  status: AUTHOR-PROOF
+  review: pending fresh independent Luna review
+  lane: UNBLOCK-TOPO
+  depends_on: []
+  statement: >-
+    For an ordinary graph-dual polynomial of degree n >= 4 with squarefree
+    H(t)=f''(t) discriminant(q_t), the actual normal peripheral image under
+    the literal polynomial-root map is the full half-twist centralizer in B_n.
+  result: >-
+    A constant-degree puncture bundle makes its fibre image normal in the
+    universal smooth discriminant. Cusp and node meridians normally generate
+    the mixed braid group; restoring the normal circle supplies the centralizer.
+  boundary: >-
+    The full complement root map is not proved injective here. Application to
+    arbitrary source monodromy still needs that isomorphism or factorization,
+    and the reviewed source-label Euler hypotheses. No unrestricted JC2 result.
+  files:
+  - research/frontier-global-20260920/C/70-general-peripheral-saturation.md
+  - research/frontier-global-20260920/C/check_general_peripheral.py
+
 - id: C_20260921_GENERAL_BRAID_SUPPORT_WEIGHT
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: C/61 independent Luna PASS
