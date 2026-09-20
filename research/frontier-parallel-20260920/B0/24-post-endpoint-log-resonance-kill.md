@@ -1,183 +1,109 @@
-# B0 — Canonical potential kills the first post-endpoint logarithmic resonance
+# B0 — Post-endpoint logarithmic resonance: exact identity, but no new constraint
 
-20 September 2026. **AUTHOR-PROOF; fresh Luna review required.** B0 remains OPEN.
+20 September 2026. **CORRECTED AUTHOR ANALYSIS.** B0 remains OPEN.
 
-This packet returns to the complete x-edge generating series of R17 note 10 and adds one source-global condition that is invisible in the Jacobian edge equation alone.
+This file supersedes its initial version at commit `7ed31233`. The no-log
+identity is correct, but the initially suggested interpretation as an
+additional source-global constraint was too strong. A direct native-degree
+calculation shows that its scalar vanishes automatically for every finite
+rectangular p,q of the stated degrees. It is therefore a consistency identity,
+not a new B0 restriction.
 
-## 1. Exact setup
+## 1. Setup and correct no-log identity
 
-Use the literal x-edge notation
+Use R17 note 10:
 
-    P=x^(ru) p(t,y),   Q=x^(su) q(t,y),   t=x^(-1),
-    p=h^r,             h(0,y)=a(y),
-    K=h/a,
-    z=t K^(-1/u).
+    P=x^(ru) p(t,y), Q=x^(su) q(t,y), t=x^(-1),
+    p=h^r, h(0,y)=a,
+    K=h/a, z=t K^(-1/u),
+    q=beta h^s+K^s Theta,
+    Theta=sum_(j>=1) T_j z^j.
 
-Put C=r+s and n=uC. R17 note 10 constructs the unique series
+Put C=r+s and n=uC. For the canonical polynomial potential
 
-    Theta(z,y)=sum_(j>=1) T_j(y) z^j
+    dS=rP dQ-sQ dP-C x dy,
 
-such that
+set G=x^u h. Then P=G^r, Q=G^s F with
+F=beta+a^(-s)Theta, and exactly
 
-    q=beta h^s+K^s Theta.                                (1)
+    rP dQ-sQ dP=r G^C dF.
 
-Its exact Jacobian recurrence has endpoint N=n-1.
+Because G=a z^(-u),
 
-Now use the ACTUAL canonical polynomial potential S defined by
+    S_z = r a^r sum_(j>=1) j T_j z^(j-n-1).              (1)
 
-    dS=rP dQ-sQ dP-C x dy.                              (2)
+A polynomial S pulls back to a Laurent series in z with finite lower bound,
+so its derivative has zero z^(-1) coefficient. Hence
 
-No target-membership or finite-orbit premise is used.
+    T_n=0, n=u(r+s).                                      (2)
 
-## 2. A differential identity in the rectified formal coordinate
+The identity itself is correct.
 
-Set
+## 2. Native residue formula
 
-    G=x^u h.
-
-Then P=G^r and Q=G^s F with
-
-    F=q/h^s=beta+a^(-s)Theta.
-
-The common-root terms cancel identically:
-
-    rP dQ-sQ dP = r G^C dF.                             (3)
-
-Since z=t K^(-1/u),
-
-    G=a z^(-u).                                         (4)
-
-Substituting (4) and F into (2) gives, in the Laurent-series field over C(y),
-
-    dS =
-      r a^r z^(-n) Theta_z dz
-      + r a^r z^(-n)(Theta_y-s a'/a Theta)dy
-      - C x dy.                                         (5)
-
-This is an equality obtained from the original polynomial S; z is only a formal parameter at the x-edge.
-
-## 3. The resonance kill
-
-Differentiate the pulled-back polynomial S with respect to z at fixed y.
-Because x(z,y)=z^(-1) times a unit in C(y)[[z]], every polynomial in x,y
-pulls back to a Laurent series in z with a finite lower bound. The derivative
-of a Laurent series has zero z^(-1) coefficient.
-
-The dz coefficient of (5) is
-
-    S_z = r a^r sum_(j>=1) j T_j z^(j-n-1).              (6)
-
-The z^(-1) coefficient is exactly
-
-    r a^r n T_n.
-
-Therefore
-
-    BOXED: T_(u(r+s)) = 0.                               (7)
-
-This is stronger than the diagonal Jacobian equation at that index.
-
-## 4. Why R17's generating equation does not already give (7)
-
-Write
-
-    L_j=u a T_j'-(su-j)a' T_j.
-
-R17 note 10 proves
-
-    M(t,y) sum_(j>=1) L_j z^j=t^(n-1),                  (8)
-
-with M a unit. Equation (8) implies L_n=0: the coefficient immediately after
-the endpoint cancels identically when the unit and t<->z change are expanded.
-
-But the homogeneous equation L_n=0 has the nonzero rational solutions
-
-    T_n=c a^(-r), c in C.                               (9)
-
-Thus (8) leaves one scalar resonance constant c completely free. Equation (7)
-uses the existence of the same SOURCE-GLOBAL polynomial potential S to kill
-precisely this constant.
-
-This is not a finite-depth extrapolation: it is the exact residue-zero property
-of the derivative of a Laurent series.
-
-## 5. Residue formula in native t-data
-
-The scalar can be extracted without inverting the z-series explicitly:
+Coefficient extraction under z=t K^(-1/u) gives
 
     T_n = Res_(t=0) (q-beta h^s) K^r
-                    (1-(1/u) Dlog K) t^(-n-1) dt,        (10)
+                    (1-(1/u)Dlog K) t^(-n-1) dt.          (3)
 
-where D=t d/dt.
+Since K^r=p/a^r and DlogK=(1/r)Dp/p,
 
-Indeed Theta=K^(-s)(q-beta h^s) and
+    a^r T_n
+      =[t^n]{ p q - q Dp/(ur)
+               - beta h^C(1-(1/u)DlogK) }.               (4)
 
-    z^(-n-1) dz
-      =t^(-n-1) K^C(1-(1/u)Dlog K)dt.
+For the last term,
+D(h^C)=C(DlogK)h^C and n=uC, so
 
-Since C-s=r, (10) follows from coefficient extraction
-T_n=Res Theta z^(-n-1)dz.
+    h^C(1-(1/u)DlogK)
+      =h^C-(1/n)D(h^C).                                  (5)
 
-For an actual polynomial Keller source, (7) says that the literal residue
-in (10) vanishes. Formula (10) depends only on the finite native p,q together
-with the uniquely defined formal root h=p^(1/r); it is an exact scalar source
-condition, not a free formal normalization.
+The coefficient of t^n in (5) is identically zero.
 
-## 6. Symmetric endpoint
+For the finite native term, deg_t p<=ru and deg_t q<=su, so deg_t(pq)<=n.
+At coefficient t^n, only the top product can contribute. If it is present,
 
-Exchange x and y and use the corresponding highest-y edge construction. If
-the exchanged primitive edge exponent is v, its complete corrected series
-satisfies the symmetric condition
+    [t^n] q Dp/(ur)
+      =(ru)/(ur) [t^n]pq
+      =[t^n]pq.                                           (6)
 
-    T^y_(v(r+s))=0.                                      (11)
+If either top coefficient vanishes, both sides of (6) vanish. Therefore
 
-Both scalar resonance constants therefore vanish on the same original
-polynomial source.
+    [t^n](p q-q Dp/(ur))=0.                               (7)
 
-No claim is made that (7),(11) are already inconsistent.
+Equations (4)--(7) prove T_n=0 directly from the finite native degree bounds.
 
-## 7. Relation to the canonical S equation
+## 3. Correct interpretation
 
-Integrating the dz coefficient in (5) for j!=n gives
+The homogeneous diagonal equation at j=n has kernel
 
-    S_j = r a^r [j/(j-n)] T_j z^(j-n).
+    T_n=c a^(-r).
 
-At j=n an ordinary primitive would contain log z unless T_n=0. Thus (7) is
-equivalently the absence of a logarithmic term in the canonical potential.
+The canonical potential excludes c!=0, but finite native rectangular support
+already forces the same c=0. Thus the no-log condition is not independent of
+the original finite support.
 
-The dy coefficient of (5) recovers R17's endpoint equation at j=n-1; the
-missing z^(-1) term is exactly supplied by -C x dy. Hence the new scalar is
-consistent with, but not contained in, the previous endpoint ODE.
+It remains a useful internal consistency check connecting:
+- the all-row generating series,
+- the canonical one-form,
+- and the finite endpoint degrees.
 
-## 8. Exact consumer and remaining gap
+It must NOT be counted as a new source restriction, a new graph edge, or
+evidence that B0 is closer to closure.
 
-A complete RNS solution must now satisfy simultaneously:
+The symmetric highest-y identity is equally automatic.
 
-    all native Jacobian rows;
-    the inhomogeneous endpoint L_(n-1);
-    the post-endpoint resonance kill T_n=0;
-    its exchanged y-edge analogue;
-    the reviewed negative-face rational-time conditions;
-    the global equilibrium ideal/determinant condition.
+## 4. What survives from the exploration
 
-A useful next theorem would express (10) in the first repeated mixed-face data
-or prove that the two vanishing resonance constants are incompatible with
-finite native support.
+The calculation clarifies where genuinely new information must enter:
+not at the first post-endpoint logarithmic channel, but in a higher/global
+coupling that is not already implied by the finite x/y degrees.
 
-No such theorem is asserted here. The rational bracket-one controls are
-allowed to carry nonzero resonance constants because their source functions
-have finite poles and need not possess a whole-plane polynomial S.
-
-## 9. Fresh review obligations
-
-1. Re-derive (3)--(6) from the original P,Q and sign convention.
-2. Verify that a polynomial S pulls back to a Laurent series with no logarithm
-   under the formal z change.
-3. Check n=u(r+s), and that the resonant coefficient is exactly T_n.
-4. Independently expand (8) one step beyond the endpoint and verify L_n=0.
-5. Verify the homogeneous kernel T_n=c a^(-r).
-6. Derive residue formula (10), including the Jacobian dz/dt factor.
-7. Repeat the argument on the exchanged edge and keep both constants attached
-   to the same source.
+The live candidates remain:
+- the reviewed negative-face rational-time condition;
+- complete repeated/resonant continuation;
+- the equilibrium ideal and determinant congruence;
+- a source-global intersection/residue calculation at infinity;
+- or the reviewed finite-X-orbit endpoint.
 
 No CAS/gate/Lean or independent review is claimed.
