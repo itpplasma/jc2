@@ -4797,6 +4797,21 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/14-paired-hk-coefficient-audit-luna-review.md
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_paired_hk_candidate.py
 
+- id: R30_Y2_HK_SURFACE_REPAIR
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/15-hk-surface-repair-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_PAIRED_HK_COEFFICIENT_AUDIT]
+  statement: "Recompute the HK quotient-form classes from the exact surface equations after the displayed quotient inverse and paired-coefficient candidate are refuted."
+  result: "Exact formal surface recursion passes the displayed alpha expansion and corrected quotient classes through the s^2 order: Lambda_1(alpha)=Lambda_2(alpha)=0, Lambda_1(Pc dQc-alpha)=Lambda_2(Pc dQc-alpha)=0, and Lambda_2(Pstar dQstar-alpha)=-2t. Fresh Luna Max review passes the replay and identifies the prior inverse as the invalidated input."
+  boundary: "This is a finite formal surface-series repair only. It does not construct the completed conductor/infinity quotient, prove retained-ideal or boundary constancy, transfer the class to an actual polynomial Keller source, or advance JC2 beyond the stated local order."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/15-hk-surface-repair.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_surface_repair.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/15-hk-surface-repair-receipt.json
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/15-hk-surface-repair-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_surface_repair.py
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md

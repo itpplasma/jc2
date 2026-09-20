@@ -2757,6 +2757,21 @@ R30_Y2_PAIRED_HK_COEFFICIENT_AUDIT:
   provenance: gate-run
   result: PASS
 
+R30_Y2_HK_SURFACE_REPAIR:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_surface_repair.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_HK_SURFACE_REPAIR
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/15-hk-surface-repair.md: bdbf376b784d3b2f0cc82f49b297513f48420983f9bc20c2814feaae89792e42
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_surface_repair.py: dc86ae5d7292955676ceee0156c666c2e23270f5d63340f3605b2b74608d726b
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/15-hk-surface-repair-receipt.json: b93ee42ad669b75a5b5130675f75d07fc424a1b84edf82b5713ebcc154062ac7
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/15-hk-surface-repair-luna-review.md: 9624124507fb2db00c4b5423418b30498a0f7f9ff0725aaddefc1a6ee998d560
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT:
   cap_seconds: 300
   command:

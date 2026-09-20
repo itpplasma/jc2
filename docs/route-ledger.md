@@ -2577,6 +2577,22 @@ conclusion are therefore suspended. This is a local refutation only; the
 global `C[t]` coefficient adapter and the retained-prime obstruction remain
 open.
 
+## Y2 HK surface repair (Luna review)
+
+The quotient inverse and paired-HK coefficient candidate above are not valid
+inputs for the downstream class calculation. Replaying the exact surface
+equations directly gives `alpha_dt=8/5-(16/5)t*s+(96/5)t^2*s^2+O(s^3)` and
+`alpha_ds=-(8/5)t^2+(64/5)t^3*s+O(s^2)`, with both displayed alpha
+functionals zero. For the corrected surface forms, the finite classes are
+`Lambda_1(Pc dQc-alpha)=Lambda_2(Pc dQc-alpha)=0` and
+`Lambda_2(Pstar dQstar-alpha)=-2t`.
+
+The exact replay and fresh Luna Max review are **PASS WITH SCOPE**. This
+supersedes the invalid downstream quotient-class values at the checked order;
+it remains only a formal local repair. Constructing the completed conductor or
+infinity quotient, proving retained-ideal/boundary constancy, and transferring
+the result to an actual polynomial Keller source remain open.
+
 The Y4 packet reconstructs the degree-three branch cycles of the literal Y1
 projection (f(y)=y(1-y)/(y^3-2)) from its four simple branch values and
 fixed projective sheets (0,1,infty). The tuple
