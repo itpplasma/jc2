@@ -35,7 +35,14 @@ The actual finite-pole complex
 
     N^vee --Dq--> I_(S_f)^(-1)*(N^vee)^2
 
-computes H1_dR(U). The projectable density connection induces the actual Gauss--Manin connection, independent of the chosen polynomial representative of the boundary velocity. Consequently the cohomology represented by bounded trace-zero functions is a genuine differential submodule of dimension 2g+s_f-d.
+computes H1_dR(U). The projectable density connection is the actual
+Gauss--Manin connection on this open-curve complex and is independent of the
+chosen polynomial representative of the boundary velocity. The vector-space
+preimage of the source-trace-zero residue kernel has dimension
+`2g+s_f-d` and has complete bounded representatives. The reviewed packet does
+not establish that this preimage is a Gauss--Manin differential submodule:
+preservation of the filled-pole space and its infinity residue conditions
+requires a separate `T`-preserving lift.
 
 The remaining bounded residue quotient is exactly the d-2 dimensional space
 

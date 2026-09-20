@@ -57,6 +57,8 @@ complete finite-pole representatives. It does not make that moment hyperplane
 horizontal, preserve `Fcal`, or provide an unscaled polynomial lift; the
 nonzero quotient `H_bnd/H_zero` remains the source-global gap. The repair is
 the full product-rule identity `D_{c+Delta*b}(f)-D_c(f)=D_q(Delta*b*f)`.
+The independent arithmetic/local-pole replay is frozen in
+`C0/e-residue-transport-20260920/check_bounded_representatives.py`.
 
 Packet 12 now also has an independent scoped pass: the flat residue subspace
 has a maximal finite-free original-source module with one fixed base multiplier

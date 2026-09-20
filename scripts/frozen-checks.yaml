@@ -3433,3 +3433,18 @@ R30_D0_CURVED_FAMILY_BRANCH_CLOSURE:
     research/frontier-parallel-20260920/D0/check_intermediate_branch_closure.py: 8ca947679b965799139bf067d8a1d8260825b2dbd8f332815dffb741edb5a306
   provenance: gate-run
   result: PASS
+
+R30_C0_BOUNDED_SOURCE_COHOMOLOGY:
+  cap_seconds: 180
+  command:
+  - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_bounded_representatives.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: independent E bounded-representative controls'
+  files:
+    research/frontier-parallel-20260920/C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology.md: fb8389e36535032d84ea3b260e12311ce59e8c51f0ec9b3f2abacb1119677580
+    research/frontier-parallel-20260920/C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology-luna-review.md: 8b9f401c540d2e1ea55ba97edef312228ecc833f41bb0b602f4441c8142d0470
+    research/frontier-parallel-20260920/C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology-second-luna-review.md: 651bb3069bca24dcbbf907b7b9e7d30ceda51740ffc49484ca1d8778f7a027f3
+    research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_bounded_representatives.py: aeb44fe8ac580ec6614a63913665b3faeecfd90ed0bf4854dc38aea3d00f23c8
+  provenance: gate-run
+  result: PASS

@@ -4571,3 +4571,27 @@ genuinely different constructor, the unit-power restriction-degree bridge,
 the terminal pseudo-plane map, and arbitrary-family/source coverage. The
 replay is
 `PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/D0/check_intermediate_branch_closure.py`.
+
+## E complete bounded source representatives (20 September 2026)
+
+The packet `C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology.md`
+now has two independent Luna `PASS-WITH-SCOPED-REPAIR` reviews. Under the
+smooth complete-boundary genus-at-least-two hypotheses, the complete bounded
+coefficient space maps onto the value-weighted moment hyperplane in
+`H^1_dR(W)`. The local omitted-Laurent complex, Riemann--Roch dimensions,
+independent constant jets at q-poles, moment equality, source/value trace
+distinction, and finite denominator-clearing adapter pass at that scope.
+
+The review repair is the full product-rule identity for changing the
+interpolation polynomial,
+`D_{c+Delta*b}(f)-D_c(f)=D_q(Delta*b*f)`. The vector-space trace-zero
+preimage is not promoted to a Gauss--Manin differential submodule: preserving
+the filled-pole space and its infinity residue conditions would require a
+separate `T`-preserving lift. The nonzero quotient
+`H_bnd/H_zero` remains the first source-global gap. The independent replay is
+`PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_bounded_representatives.py`.
+
+Packet 12 has a separate independent scoped pass: the flat residue subspace
+has a maximal finite-free original-source module with one fixed base
+multiplier and bounded corrected transport. This is a module connection, not
+a scalar derivation, and does not supply the missing E/C0/JC2 contradiction.
