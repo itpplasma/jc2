@@ -3357,10 +3357,15 @@ R30_E_KFLAT_VALUE_ALGEBRA_CONTROL:
 R30_E_EXACT_CONTROLS:
   cap_seconds: 60
   command:
-  - python3 research/r30-general-polar-rules/path-e-high-genus-20260920/e_exact.py
-  - --self-test
+  - python3 research/r30-general-polar-rules/path-e-high-genus-20260920/e_exact.py --self-test
   cwd: .
   expect: AUTHOR_EXECUTED_EXACT_CONTROLS
+  files:
+    research/r30-general-polar-rules/path-e-high-genus-20260920/e_exact.py: a79a1c8586b0388a81b53add798be23c2a6b1b62dacb219f87b5a332c231a92e
+    research/r30-general-polar-rules/path-e-high-genus-20260920/e-author-controls.json: 7192b3f83fed7b936b5b3de712d0ef34dda86f498f305791c70567acd4938471
+    research/r30-general-polar-rules/path-e-high-genus-20260920/04-luna-review.md: 03ad9df510138ffafeddb9e87ca38e92607f39d6451b0c6aae0019a65494915e
+  provenance: gate-run
+  result: PASS
 
 R30_B0_NEGATIVE_FACE_RESONANCE_TEST:
   cap_seconds: 180

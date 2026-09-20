@@ -4596,6 +4596,25 @@ has a maximal finite-free original-source module with one fixed base
 multiplier and bounded corrected transport. This is a module connection, not
 a scalar derivation, and does not supply the missing E/C0/JC2 contradiction.
 
+## E all-strata logarithmic source lifting (20 September 2026)
+
+`E-GENERIC/logarithmic-transport-20260920/02-all-strata-logarithmic-source-lifting.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`05-luna-review-all-strata-source-lifting.md`. Under the actual normal
+finite-normalization and open-immersion hypotheses, the tame DVR argument
+retains residue fields, negative valuation lattices and unramified `e=1`
+missing primes. Height-one globalization preserves every missing prime and
+the ordinary fractional module
+`Mcal=I_M^{-1}(A^vee)^2` inside the original polynomial source. Base-only
+denominator clearing then gives the normalized finite-boundary connection
+`V_c`/`nabla_c` without dividing by `Delta_q(P,Q)` on the source.
+
+This repairs the finite-boundary applicability gap in the older coordinate
+sector, but it does not control q-infinity pole bounds, special-value
+extension, the packet-01 polarized equation, or the source-global E/JC2
+bridge. The similarly named finite-multiplication review is a distinct
+control and is not evidence for this packet.
+
 <!-- JC2-CRITICAL-REVIEW-20260920:docs/route-ledger.md -->
 ## Critical-review response — scoped disposition, 20 September 2026
 

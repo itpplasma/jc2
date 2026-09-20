@@ -2,7 +2,7 @@
 
 20 September 2026 — critical-review response. **JC2 OPEN.** No full inverse
 or polynomial Keller counterexample has been supplied. `docs/target.md`
-remains the terminal contract. This file is the sole current task queue;
+remains the full-scope contract. This file is the sole current task queue;
 `docs/strategy-review-20260920.md` records the rationale, not another queue.
 Rebased after the audit onto the live 20 September main line. The integration
 commit must record its actual parent SHA in git history; continue to refresh main
@@ -14,7 +14,7 @@ before every substantive write. The detailed source audit remains in
 Produce an unrestricted polynomial inverse with all four identities, or
 an exact characteristic-zero polynomial Keller collision/non-surjectivity
 certificate. Equivalent detectors, bounded searches, scoped no-mate
-families and synthetic passports are resources, not terminal progress.
+families and synthetic passports are resources, not completion evidence.
 A successful new checkpoint changes an actual-source constraint, its proven
 applicability, a construction, or a genuinely contemplated mechanism.
 
@@ -35,16 +35,19 @@ Machine 2, in parallel with discovery, first reviews these bounded changes:
   `nodes`, preserving every status and proof. Make unknown dependencies,
   duplicate IDs, cycles and non-node frontier IDs explicit errors. Treat
   `depends_on` conservatively until logical premises and provenance are
-  separated. An OPEN goal with no producer is allowed, not a proved root.
+  separated. An OPEN goal with no construction method is allowed, not a proved root.
 - Fix the reversed open-immersion sentence in the A0 codifferent graph node:
   the polynomial source embeds in its finite normalization, not conversely.
 - Correct D0/22 Section 6: Gal(L/K) fixes E subset K. Preserve its independent
   Galois-pseudo-covering degree exclusion, subject to its own review.
 - Repair the quotient-sheaf/global-sections notation in C0 residue transport
   07 before reusing its one-dimensional obstruction argument.
-- Independently review the newer all-strata logarithmic lifting packet.
-  If it passes, retire only the superseded FINITE chart-coverage tasks;
-  infinity-filtration preservation and bounded repair remain unproved.
+- The newer all-strata logarithmic lifting packet now has an independent
+  `PASS-WITH-SCOPE`: finite-boundary tame lifting, unramified and `e=1`
+  missing-prime preservation, ordinary source-module membership and base-only
+  denominator clearing are covered under the actual open-immersion hypotheses.
+  Retire only the superseded FINITE chart-coverage tasks; infinity-filtration
+  preservation and bounded repair remain unproved.
 
 Do not claim that all historical graph counts, source statements or frozen
 checkers were independently replayed by this audit. Run the full repository
@@ -101,14 +104,14 @@ last operation is possible exactly when the prescribed relative classes are
 already zero. Algebraic access to a nonflat class is no longer the gap; the
 decisive missing theorem is an INDEPENDENT whole-plane identity forcing the
 nonzero moment in (7.4) to vanish, or a materially different source
-obstruction. Attack that exact class, not a known solvable kernel, raw
+obstruction. Analyze that exact class, not a known solvable kernel, raw
 stability, higher operator order, or another interpolation.
 
 Entry conditions: preserve ordinary versus reflexive fractional products,
 complete unramified missing points, all residue fields, and the precise
 infinity bounds. Finite-module stability is not stability of a bounded
 Riemann–Roch/source subspace. The generic lift and its source-global consumer
-are separate from a universal source-vanishing producer.
+are separate from a universal source-vanishing construction method.
 
 ### COUPLE — corrected fibre/trace experiment (bounded, then decision)
 
@@ -133,7 +136,7 @@ or an equilibrium-count argument. The new special-cancellation packets force
 a nonzero infinity bifurcation in their stated setting, while the Astra
 constant-content memo supplies a strong survivor control: polynomial commuting
 fields with `Delta=1` still need not have a finite potential orbit without the
-literal polynomial eigen-coordinate hypotheses. Treat that as a falsifier of
+literal polynomial eigen-coordinate hypotheses. Treat that as a failure control for
 the generic stabilization shortcut, not as a JC2 obstruction. Produce a restriction on the literal
 native coefficient system that survives the known rational, formal and
 non-Keller controls; then show how it reaches the consumer. A new equivalent
@@ -221,7 +224,7 @@ such new proof.
 Astra may propose a genuinely different mechanism at any time. Weyl, Hessian,
 arithmetic, topological or categorical ideas are not banned because a known
 implication points the other way. Require an explicit new implication or
-construction, an exact consumer and the closest falsifier. Do not reopen an
+construction, an exact consumer and the closest failure control. Do not reopen an
 unchanged failed inference merely under a new name.
 
 ## 4. The A0/C0 reference layer
