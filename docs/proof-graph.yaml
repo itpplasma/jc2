@@ -9026,8 +9026,9 @@ nodes:
     nonproper set by the abelian-complement theorem.
   boundary: >-
     Exact evidence for the listed inputs only; random integer coefficients
-    sample the generic stratum of each cell. The (5,6) c=4 and (6,7) c=5
-    groups are undecided within the recorded bounds. No universal statement
+    sample the generic stratum of each cell. One (5,6) c=4 sample is
+    nonabelian (S6 quotient); the other and the (6,7) c=5 sample are
+    undecided within the recorded bounds. No universal statement
     for cells beyond Nori, for m'>1, for several components, or for worse
     singularities; the mu<=7 exclusion for the nonabelian curves is finite
     and uses the crude form of (C3). Not Luna-reviewed.
