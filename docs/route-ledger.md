@@ -2568,6 +2568,15 @@ refutation. It suspends the transformed differential and quotient-class
 expansions in the concurrent packet until they are recomputed. The abstract
 completed-quotient idea is not refuted, and no JC2 conclusion follows.
 
+The paired-HK coefficient candidate was then audited independently. With its
+own definition of `Lambda_2`, direct expansion gives
+`Lambda_2(P dQ)=-[s^1](dP wedge dQ)/2`; the claimed reduction to `p0*q2'` is
+false, and the exact surface equations give `Lambda_2(alpha)=0` rather than
+the inherited `-16*t^2/5`. The candidate's (A1,A2) and boundary-constancy
+conclusion are therefore suspended. This is a local refutation only; the
+global `C[t]` coefficient adapter and the retained-prime obstruction remain
+open.
+
 The Y4 packet reconstructs the degree-three branch cycles of the literal Y1
 projection (f(y)=y(1-y)/(y^3-2)) from its four simple branch values and
 fixed projective sheets (0,1,infty). The tuple

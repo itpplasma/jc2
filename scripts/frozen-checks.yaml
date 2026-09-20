@@ -2741,6 +2741,22 @@ R30_Y2_HK_QUOTIENT_INVERSE_AUDIT:
   provenance: gate-run
   result: PASS
 
+R30_Y2_PAIRED_HK_COEFFICIENT_AUDIT:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_paired_hk_candidate.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_PAIRED_HK_COEFFICIENT_AUDIT
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/13-astra-paired-hk-coefficient-candidate.md: 87cda0565d1118a28b2d49f8cea0c87431dab112592e6c58eb21574690771f18
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/14-paired-hk-coefficient-audit.md: 09ce0b3946bbb4930aa0b136ac93a2c4be921ca41d6298f62f4cd994f4ad5544
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_paired_hk_candidate.py: 87146fb3554fa9417ceb2eb9a7acc1a39522897c6ff6b7ebc86ada2085bccfa9
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/14-paired-hk-coefficient-audit-receipt.json: 96139b04068695da17433a7bb6079a78bc9e65248fe3da88f31483d5ec661457
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/14-paired-hk-coefficient-audit-luna-review.md: 4aa07a5d451fda7ea06b468b6222c1ad9410fb164d24b691a95e48ac596bc5c3
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT:
   cap_seconds: 300
   command:

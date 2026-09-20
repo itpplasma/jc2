@@ -4781,6 +4781,22 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/13-hk-quotient-inverse-luna-review.md
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_quotient_inverse.py
 
+- id: R30_Y2_PAIRED_HK_COEFFICIENT_AUDIT
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/14-paired-hk-coefficient-audit-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_HK_QUOTIENT_INVERSE_AUDIT]
+  statement: "Audit the paired-HK candidate's Lambda_2 coefficient reduction and its inherited nonzero alpha class using the exact surface equations."
+  result: "Exact replay gives Lambda_2(P dQ)=-[s^1](dP wedge dQ)/2, so the vanishing s^1 row forces Lambda_2(PdQ)=0 rather than p0*q2'; the exact surface series also gives Lambda_2(alpha)=0. Fresh Luna Max review passes the local refutation."
+  boundary: "This refutes the candidate's equations (A1,A2) and boundary-constancy conclusion only. The global C[t] coefficient adapter, retained ideal and JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/13-astra-paired-hk-coefficient-candidate.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/14-paired-hk-coefficient-audit.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_paired_hk_candidate.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/14-paired-hk-coefficient-audit-receipt.json
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/14-paired-hk-coefficient-audit-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_paired_hk_candidate.py
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
