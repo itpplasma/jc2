@@ -4063,6 +4063,16 @@ codifferent/saturation and restricted-primitive/annihilation steps remain
 unproved, and the resulting hull class is not yet a contradiction. Do not
 promote this to trace regularity or A0 closure.
 
+## A0 all-missing divisorial classes (20 September 2026)
+
+`research/frontier-parallel-20260920/A0/10-finite-divisorial-frames-and-all-missing-classes.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/A0/11-luna-review-finite-divisorial-frames.md`.
+Signed divisorial trace-dual frames give the exact logarithmic scalar formula
+and injective branchwise residue classes, including unramified components.
+The first gap is unchanged: no allowed polynomial primitive has been ruled out,
+so this does not annihilate A0 or close JC2.
+
 ## C0/E quartic boundary-pole tradeoff (20 September 2026)
 
 `research/frontier-parallel-20260920/C0/E-continuation/04-quartic-boundary-pole-tradeoff.md`

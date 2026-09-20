@@ -6933,6 +6933,26 @@ nodes:
   - research/frontier-parallel-20260920/A0/09-polynomial-trace-frame-and-ramification-class.md
   - research/frontier-parallel-20260920/A0/10-luna-review-polynomial-trace-frame.md
 
+- id: R30_A0_ALL_MISSING_DIVISORIAL_CLASSES
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/11-luna-review-finite-divisorial-frames.md
+  lane: R30-A0
+  depends_on: [R30_A0_POLYNOMIAL_TRACE_FRAME_RAMIFICATION]
+  statement: >-
+    Signed divisorial trace-dual frames on one actual Keller source produce
+    the scalar logarithmic formula `Tr(beta_D)=-sum_h w_h(D) dh/h` and
+    injective branchwise residue classes for all missing components,
+    including unramified ones.
+  result: >-
+    The finite-module, fractional-discriminant, signed local-frame and
+    residue-separation calculations pass under the reviewed A0 adapters.
+  boundary: >-
+    No restricted-primitive/source-realization contradiction is shown for the
+    resulting nonzero hull classes; A0 annihilation and JC2 remain open.
+  files:
+  - research/frontier-parallel-20260920/A0/10-finite-divisorial-frames-and-all-missing-classes.md
+  - research/frontier-parallel-20260920/A0/11-luna-review-finite-divisorial-frames.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
