@@ -59,7 +59,7 @@ online local routes are `llamacpp/qwen` (host-local Qwen),
 and `shiro/qwen` (Qwen 27B at `http://shiro:8080/v1`). The latter uses the
 owner-only key at `~/.config/shiro/api.key`; never commit credentials.
 
-For `opencode/*` hosted models, use the normal OpenCode context and built-in
+For `opencode/*` and `opencode-go/*` hosted models, use the normal OpenCode context and built-in
 `plan` agent. For every other endpoint, use the wrapper's `--bare` mode so no
 project `AGENTS.md`, MCP, skills, or tools leak into the supplied clean-room
 prompt. Do not treat fan-out output as reviewed mathematics: Astra invents,
