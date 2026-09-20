@@ -371,6 +371,16 @@ The earlier pending quartic items below are superseded at this exact scope.
 Next: complete the general marked root-isomorphism review and compose it
 with C/70/C/77 and C/64/C/66. Universal geometry remains open.
 
+C/81 now passes C/76's concrete generic seed, importing the C/68 normality
+lemma. C/79 gives explicit simultaneous finite and infinity charts and a
+compact projective pair flow; fresh C/82 passes propagation of the literal
+root-map isomorphism throughout the squarefree-H ordinary family. The
+bounded algebra checker passes n=4 through 12; it is not the topology proof.
+The whole-family source-label/Euler composition is the next author task,
+not yet a promoted exclusion. Separately C/83 passes repaired C/74:
+restriction of a connected finite complement cover to the actual exterior
+is connected. This does not discharge C/65's relative-boundary interface.
+
 The immediate quartic discovery target has simplified: C/51 and C/53
 give elementary zero/singleton common-support obstructions. A nontrivial
 finite transitive B4 action with transitive P4 must have at least two
