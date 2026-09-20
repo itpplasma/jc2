@@ -7231,10 +7231,10 @@ blocked_inferences:
   - research/r30-general-polar-rules/frontier-adapter-volume-20260920/01-volume-center-anti-adapter.md
   - research/r30-general-polar-rules/frontier-adapter-volume-20260920/01-volume-center-anti-adapter-luna-review.md
 
-- id: R30_DHG_LOGARITHMIC_LIFT_OBSTRUCTION
+- id: R30_E_LOGARITHMIC_LIFT_OBSTRUCTION
   status: INDEPENDENT-PASS-WITH-SCOPE
-  review: research/r30-general-polar-rules/path-d-high-genus-20260920/04-luna-review.md
-  lane: R30-DHG
+  review: research/r30-general-polar-rules/path-e-high-genus-20260920/04-luna-review.md
+  lane: R30-E
   statement: >-
     For a smooth projective generic fibre C/k with a marked divisor S
     containing all poles of q and zeros of dq, a semilinear derivation lifting
@@ -7249,14 +7249,14 @@ blocked_inferences:
     class remains OPEN. A polynomial-in-q test is only a subspace test, and no
     source-uniform compactification extension is supplied.
   files:
-  - research/r30-general-polar-rules/path-d-high-genus-20260920/01-logarithmic-lift-obstruction.md
-  - research/r30-general-polar-rules/path-d-high-genus-20260920/04-luna-review.md
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/01-logarithmic-lift-obstruction.md
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/04-luna-review.md
 
-- id: R30_DHG_TERMINAL_CONSUMER
+- id: R30_E_TERMINAL_CONSUMER
   status: INDEPENDENT-PASS-WITH-SCOPE
-  review: research/r30-general-polar-rules/path-d-high-genus-20260920/04-luna-review.md
-  lane: R30-DHG
-  depends_on: [R30_DHG_LOGARITHMIC_LIFT_OBSTRUCTION]
+  review: research/r30-general-polar-rules/path-e-high-genus-20260920/04-luna-review.md
+  lane: R30-E
+  depends_on: [R30_E_LOGARITHMIC_LIFT_OBSTRUCTION]
   statement: >-
     If a regular boundary-preserving horizontal lift exists on every compact
     fibre of one proper compactification containing the original A2, then
@@ -7268,34 +7268,75 @@ blocked_inferences:
     parameter and all boundary intersections in the hypotheses, and derives
     the degree-one and four-identity consumer conditionally.
   boundary: >-
-    DHG-GENERIC and DHG-SPECIAL are both OPEN. Generic lifting does not imply
+    E-GENERIC and E-SPECIAL are both OPEN. Generic lifting does not imply
     extension across exceptional parameters; the localized 1/r-pole control
     is an exact negative control.
   files:
-  - research/r30-general-polar-rules/path-d-high-genus-20260920/03-terminal-consumer-and-handoff.md
-  - research/r30-general-polar-rules/path-d-high-genus-20260920/04-luna-review.md
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/03-terminal-consumer-and-handoff.md
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/04-luna-review.md
 
-- id: R30_DHG_EXACT_CONTROLS
+- id: R30_E_EXACT_CONTROLS
   status: EXACT-COMPUTATION-SCOPED
-  review: research/r30-general-polar-rules/path-d-high-genus-20260920/04-luna-review.md
-  lane: R30-DHG
-  depends_on: [R30_DHG_LOGARITHMIC_LIFT_OBSTRUCTION]
+  review: research/r30-general-polar-rules/path-e-high-genus-20260920/04-luna-review.md
+  lane: R30-E
+  depends_on: [R30_E_LOGARITHMIC_LIFT_OBSTRUCTION]
   statement: >-
-    The committed D-HG checker replays the two hyperelliptic jet systems, the
+    The committed E checker replays the two hyperelliptic jet systems, the
     localized source determinant, the special-value pole, symplectic
     transvection invariants and mutation rejection exactly.
   result: >-
-    `dhg_exact.py --self-test` passes for n=5,7 with exact left obstructions,
+    `e_exact.py --self-test` passes for n=5,7 with exact left obstructions,
     unique generic isotrivial solutions, zero common transvection invariants
     and rejected malformed inputs.
   boundary: >-
     The checker consumes supplied curve/boundary data and does not certify an
-    actual polynomial Keller source, either universal D-HG arrow, or JC2.
+    actual polynomial Keller source, either universal E arrow, or JC2.
   files:
-  - research/r30-general-polar-rules/path-d-high-genus-20260920/dhg_exact.py
-  - research/r30-general-polar-rules/path-d-high-genus-20260920/author-controls.json
-  - research/r30-general-polar-rules/path-d-high-genus-20260920/04-luna-review.md
-  checker: research/r30-general-polar-rules/path-d-high-genus-20260920/dhg_exact.py
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/e_exact.py
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/e-author-controls.json
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/04-luna-review.md
+  checker: research/r30-general-polar-rules/path-e-high-genus-20260920/e_exact.py
+
+- id: R30_E_GENERIC_KELLER_COMPATIBILITY
+  status: OPEN
+  review: pending
+  lane: R30-E
+  depends_on: [R30_E_LOGARITHMIC_LIFT_OBSTRUCTION, R30_IRREDUCIBLE_FIBER_GENUS_FILTER]
+  statement: >-
+    For an actual reduced polynomial Keller source on the high-genus branch,
+    prove that the complete distinguished jet datum lies in ev L(E), or replace
+    this sufficient mechanism by another source-global contradiction.
+  boundary: >-
+    Affine etaleness, commuting lifts, dimension counts and the polynomial-in-Q
+    subtest do not establish this source-uniform implication.
+  files:
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/03-terminal-consumer-and-handoff.md
+
+- id: R30_E_ALL_FINITE_VALUE_EXTENSION
+  status: OPEN
+  review: pending
+  lane: R30-E
+  depends_on: [R30_E_GENERIC_KELLER_COMPATIBILITY, R30_E_LOGARITHMIC_LIFT_OBSTRUCTION]
+  statement: >-
+    Given the unique generic logarithmic lift for an actual Keller plane,
+    extend it regularly over every finite base value on a proper model of the
+    same source, tangent to the full compactification boundary.
+  boundary: >-
+    Generic compatibility is insufficient; the reviewed localized 1/r-pole
+    family is the mandatory negative control.
+  files:
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/03-terminal-consumer-and-handoff.md
+
+- id: R30_E_TERMINAL_SOURCE_CHAIN
+  status: OPEN
+  review: pending
+  lane: R30-E
+  depends_on: [R30_IRREDUCIBLE_FIBER_GENUS_FILTER, R30_E_GENERIC_KELLER_COMPATIBILITY, R30_E_ALL_FINITE_VALUE_EXTENSION, R30_E_TERMINAL_CONSUMER]
+  statement: Complete the two source-uniform implications and the reviewed conditional consumer for path E.
+  boundary: No unrestricted JC2 proof or Keller counterexample is supplied by the current E package.
+  files:
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/README.md
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/03-terminal-consumer-and-handoff.md
 
 critical_paths:
   current_primary:
@@ -7310,10 +7351,13 @@ critical_paths:
   - R30_Y1_Y3_GALOIS_INTERMEDIATE_NILPOTENT_EXCLUSION
   - R30_Y4_INERTIA_SUPPORT_AFFINE_MONODROMY
   - R30_Y4_CHARACTERISTIC_TWO_BOUNDARY_PROFILES
+  - R30_E_GENERIC_KELLER_COMPATIBILITY
+  - R30_E_ALL_FINITE_VALUE_EXTENSION
   current_primary_note: >-
     These are parallel viable frontier heads, not a proved implication chain.
     PLAN.md groups them under red parents A0 (Keller trace/valuation), B0
-    (native RNS support or legal descent), and C0 (one-source global gluing).
+    (native RNS support or legal descent), C0 (one-source global gluing), and
+    the two open source bridges of path E (high-genus/infinity).
     The coordinator's approximately 25 percent programme-level success estimate
     is planning metadata only and is not a node status or proof claim.
   primary_positive:
