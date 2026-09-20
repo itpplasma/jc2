@@ -1,0 +1,10 @@
+SizeScreen([4000,24]);; Read("G_B4.g");; Sk := SymmetricGroup(4);; pi := GroupHomomorphismByImages(G, Sk, GeneratorsOfGroup(G), [(1,2),(2,3),(3,4)]);;
+for H in LowIndexSubgroupsFpGroup(G, 12) do mu := Index(G, H); if mu <> 12 then continue; fi;
+  act := FactorCosetAction(G, H); pa := Image(act, G.1); pb := Image(act, G.2); pc := Image(act, G.3); d := Number([1..12], s -> s^pa = s); if d = 0 then continue; fi;
+  yp := pa*pb*pc; xp := yp*pa; D2 := yp^4; N := Order(D2); base := Orbits(Group(D2), [1..12]); D := Length(base);
+  ind := function(g) return PermList(List(base, o -> Position(base, First(base, b -> o[1]^g in b)))); end;
+  genus := (2 - (Length(Orbits(Group(ind(xp)),[1..D])) + Length(Orbits(Group(ind(yp)),[1..D])) - D + Length(Orbits(Group(ind(pa)),[1..D]))))/2;
+  fx := function(gens) return Number([1..12], s -> ForAll(gens, g -> s^g = s)); end;
+  chi := 12 - 3*d + fx([pa,pc]) + fx([pa,pb]) + fx([pc, pb^-1*pa*pb]);
+  Print("mu=12 cyc(sigma)=", CycleStructurePerm(pa), " d=", d, " N=", N, " genus=", genus, " chi(X_H)=", chi, " pi(H)=S4:", Size(Image(pi,H)) = 24, " H^ab=", AbelianInvariants(H), " image order=", Size(Image(act)), "\n");
+od;
