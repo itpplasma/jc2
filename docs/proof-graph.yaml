@@ -8793,24 +8793,56 @@ nodes:
   - research/unblock-round-20260920/packets/P-INV-A-topology-2.md
   - research/unblock-round-20260920/02-luna-review-monodromy-basic-conditions.md
 
+- id: UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
+  statement: >-
+    For each irreducible component h_i of the actual nonproper divisor, remove
+    finitely many singular/special values and let Gamma_i be the image in the
+    complement group of the boundary circle-bundle peripheral group. The
+    retained sheets form a Gamma_i-invariant subset, the meridian acts
+    trivially there, and the number of irreducible source components over h_i
+    equals the number of Gamma_i-orbits on retained sheets. Summing over i
+    gives the exact component count c and hence rank H_1(A2\Sigma)=c.
+  result: >-
+    The proof uses only quasi-finiteness of the source curve maps, ambient
+    etaleness, finite-open reduction for curve maps, and covering-space orbit
+    classification. No node-by-node push-off identification is needed for the
+    abstract theorem.
+  boundary: >-
+    This does not compute Gamma_i from coarse passport cycle types. The live
+    gap is the source-faithful target-to-peripheral presentation/gluing adapter
+    for arbitrary singular and multi-component nonproper divisors.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/06-retained-peripheral-orbit-theorem.md
+
 - id: UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE
   status: OPEN
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
   - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
+  - UNBLOCK_20260920_PLANE_BOUNDARY_HOMOLOGY
+  - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
   statement: >-
-    For an arbitrary admissible nonproper set, prove the pushed-off surface-group orbit
-    formula for b_1(H) and the claimed integral torsion-free rank formula for the compact
-    covering boundary, with all node/branch and plumbing maps source-faithfully identified.
+    Convert an arbitrary admissible Keller nonproper divisor, including all
+    finite singularities and infinity data, into a source-labelled peripheral
+    presentation whose induced finite cover can be checked against the exact
+    retained-orbit component count and the reviewed integral plane-boundary
+    homology formula.
   boundary: >-
-    The quasi-homogeneous link-exterior calculation does not provide the general adapter.
-    A finite permutation computation or a rational Euler-characteristic count is insufficient;
-    the missing step is an integral singularity/plumbing theorem for the actual Keller source.
+    The source-side C3 component theorem is now AUTHOR-PROOF and the integral
+    boundary theorem is independently reviewed. The remaining universal gap is
+    the target-to-peripheral van Kampen/plumbing adapter: cycle types or
+    anonymous graphs do not determine the actual subgroup inclusions, gluing,
+    or retained labels.
   files:
-  - research/unblock-round-20260920/99-round-report.md
-  - research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md
-  - research/unblock-round-20260920/packets/P-INV-A-topology-2.md
+  - research/unblock-round-20260920/boundary-torsion/06-retained-peripheral-orbit-theorem.md
+  - research/unblock-round-20260920/boundary-torsion/01-plane-boundary-theorem.md
+  - research/unblock-round-20260920/boundary-torsion/02-luna-review-plane-boundary-theorem.md
 
 - id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR
   status: INDEPENDENT-PASS-WITH-SCOPE
