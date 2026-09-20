@@ -2412,6 +2412,7 @@ R30_VANISHING_COEFFICIENT_SOURCE_BRIDGE:
     research/r30-general-polar-rules/check_vanishing_coefficient_bridge.py: e320eeafc99f8d76b4b868d55d7c44cb5cb0b2986158c975042df6f363277600
     research/r30-general-polar-rules/vanishing-coefficient-source-bridge-20260919.md: 43e35b30cdbb22b113bc2ad97ee06e840fb40b760adbc22ff9b8181f9b5fa0c7
     research/r30-general-polar-rules/verification_vanishing_coefficient_bridge.json: c0035bb4fadd5e8afdc7b6651382a1b0e708e3d08e0192a247aee226f9c8de0e
+    research/r30-general-polar-rules/vanishing-coefficient-source-bridge-review.md: 6309e7bc945c86ed7b2846add4c6d69d3e0930eac5167269d243c322bca1b505
   provenance: gate-run
   result: PASS
   seconds: 4.49
