@@ -4569,6 +4569,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-target-slice-intersection-defect.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-target-slice-intersection-defect-luna-review.md
 
+- id: R30_Y2_BETA_K_THEORY_PROFILE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-beta-k-theory-profile-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_TARGET_SLICE_INTERSECTION_DEFECT]
+  statement: "For a generic reduced target divisor, finite-flat base change gives the K0 class of the full slice; under an explicit normalization/conductor exact sequence, the missing-slice module has generic rank weighted by ramification and residue degree and controls the beta profile up to conductor torsion."
+  result: "Fresh Luna review passes the finite-flat K0 identity, conditional normalization/conductor decomposition, corrected beta formula with conductor subtraction, and generic-rank O(1) slice profile."
+  boundary: "The exact sequence is not automatic from branch labels, and no polynomial-plane identity removes the missing module or forces beta-zero. Singular, nonreduced, conductor and infinity strata remain scoped."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-beta-k-theory-profile.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-beta-k-theory-profile-luna-review.md
+
 - id: R30_Y2_ACTUAL_SIGNED_NORM_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md
