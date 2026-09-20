@@ -86,15 +86,35 @@ weighted ratio. The normalization cancellation and the one-degree conclusion
 are valid once that clause is stated with its hypotheses.
 
 An exact one-place target control attains this one-degree loss on arbitrarily
-many same-slope components. Therefore the remaining B0 task is to use
-additional same-source literal Keller/RNS structure to prove
+many same-slope components. The Sol citation repair is now discharged by
+Nguyen Van Chau's Theorem 1 (Ann. Polon. Math. 84 (2004)): in the auxiliary
+source frame every nonproper component has a parametrization with the same
+leading source coefficients A,B. The normalization factorization therefore
+gives the required ratio, and the one-degree drop is
+**INDEPENDENT-PASS-WITH-SCOPE**.
 
-    D=sum_alpha m_alpha d_alpha<=mu-2,
+The new cross-factor adjunction identity is also independently reviewed. On
+the normalization of each actual zero-fibre factor, with H_i=T/T_i,
 
-or an equivalent contradiction such as `R_fin=0`. Another compatible
-componentwise loss is not enough. The intended approach is a simultaneous
-next-coefficient/common-prefix theorem across all `G_alpha`, followed by
-vertical review of the complete chain.
+    H_i dz = kappa beta^(r-1) z^((r-1)(s-1)) eta_i.
+
+At every generic-centred clean finite missing point this turns the exact
+base-change ramification into the same-source divisor defect
+
+    ord_p(eta_i)-ord_p(H_i).
+
+Therefore the fastest terminal B0 target is now sharper than another contact
+degree estimate: prove a literal-RNS/source-boundary sign
+
+    ord_p(eta_i) <= ord_p(H_i)
+
+at all finite missing points, or an aggregate effective-divisor version. That
+would force `R_fin=0`, contradicting the reviewed `R_fin>=1`. If the
+pointwise sign is false, the fallback terminal target remains
+
+    D=sum_alpha m_alpha d_alpha<=mu-2.
+
+Another compatible componentwise loss is not enough.
 
 The reviewed suffix is:
 
