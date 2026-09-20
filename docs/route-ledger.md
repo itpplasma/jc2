@@ -4837,6 +4837,12 @@ all-`f_i=1` branch. No B0 or JC2 closure follows.
   aggregate deficit follows from degrees and one-place geometry alone. The
   live target is `D<=mu-2` (or an equivalent source/RNS contradiction), not
   another compatible one-degree loss.
+
+The canonical B0 frontier is now `B0_20260920_CUSP_AGGREGATE_DEFICIT`: the
+remaining proof task is a same-source next-coefficient/common-prefix theorem,
+a larger aggregate deficit, or an equivalent contradiction with the reviewed
+`D>=mu-1` and ramification/generation budgets. B0/39 shows why target-side
+one-place curve data cannot supply this by themselves.
 - **B0/28 constant-content lemma — REVIEWED CONTROL.** The logarithmic
   splitting/control passes at scope. Its Rees determinant does not supply
   the separate unit-entry/nonnegative-lattice hypotheses and is not a

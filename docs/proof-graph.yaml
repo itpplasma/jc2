@@ -7,7 +7,7 @@ metadata:
   ruling: PLAN.md
   rule: presence_on_main_is_not_evidence_promotion
   completion_criterion_met: false
-  primary_frontier: B0_20260920_CUSP_FINITE_CONTACT_BUDGET
+  primary_frontier: B0_20260920_CUSP_AGGREGATE_DEFICIT
   previous_primary_frontier: AUDIT_20260920_E_NONZERO_RESIDUE_PRODUCER
   counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
@@ -9557,6 +9557,31 @@ nodes:
   - research/frontier-parallel-20260920/B0/39-one-degree-drop-sharp-control.md
   - research/frontier-parallel-20260920/B0/40-independent-review-forced-contact-degree-drop.md
   - research/frontier-parallel-20260920/B0/41-sol-cross-review-forced-contact-degree-drop.md
+
+- id: B0_20260920_CUSP_AGGREGATE_DEFICIT
+  status: OPEN
+  review: pending
+  lane: B0
+  depends_on:
+  - B0_20260920_CUSP_FORCED_CONTACT_DROP
+  - B0_20260920_CUSP_ALL_FI1_BRANCH
+  statement: >-
+    Use the complete literal RNS/Keller source record, beyond the universal
+    one-degree contact loss, to prove
+    D=sum_alpha m_alpha*d_alpha<=mu-2 or an equivalent contradiction such as
+    R_fin=0. The same-source argument must retain all component identities,
+    normalization factors, infinity contact and ramification budgets.
+  success_condition: >-
+    A source-uniform next-coefficient/common-prefix theorem, a larger
+    aggregate degree deficit, or an exact contradiction with D>=mu-1 and the
+    reviewed generation/ramification inequalities.
+  boundary: >-
+    B0/39 realizes the one-degree loss on arbitrary target-side one-place
+    curves, so another compatible componentwise loss is not progress. The
+    required extra input must use the same polynomial Keller source.
+  files:
+  - research/frontier-parallel-20260920/B0/38-forced-contact-degree-drop.md
+  - research/frontier-parallel-20260920/B0/39-one-degree-drop-sharp-control.md
 
 - id: B0_20260920_GENERIC_CONTACT_SATURATION
   status: AUTHOR-PROOF
