@@ -85,10 +85,11 @@ Live C obligations:
 
 - the plane-boundary theorem PB and meridional-link filling theorem LF are
   independently reviewed and may be consumed at scope;
-- the abstract C3 source component formula now has an AUTHOR-PROOF:
-  for each target component, irreducible source components are exactly the
-  retained orbits of the actual peripheral circle-bundle group. Send this
-  theorem to fresh Luna review before promoting it;
+- the abstract C3 source component formula is now
+  **INDEPENDENT-PASS-WITH-SCOPE**: for each target component, irreducible
+  source components are exactly the retained orbits of the actual punctured
+  peripheral circle-bundle group. This does not compute the group or retained
+  labels from a coarse passport;
 - the remaining universal bridge is now explicit target-to-peripheral
   computation: build the actual inclusion of every peripheral group into
   pi_1(A^2\S_F), with singular/infinity gluing and retained labels, from

@@ -8794,8 +8794,8 @@ nodes:
   - research/unblock-round-20260920/02-luna-review-monodromy-basic-conditions.md
 
 - id: UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/07-luna-review-retained-peripheral-orbit.md
   lane: UNBLOCK-TOPO
   depends_on:
   - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
@@ -8813,11 +8813,14 @@ nodes:
     classification. No node-by-node push-off identification is needed for the
     abstract theorem.
   boundary: >-
-    This does not compute Gamma_i from coarse passport cycle types. The live
-    gap is the source-faithful target-to-peripheral presentation/gluing adapter
-    for arbitrary singular and multi-component nonproper divisors.
+    The review requires the actual punctured tubular boundary and retained
+    radial labels. It does not compute Gamma_i from coarse passport cycle
+    types. The live gap is the source-faithful target-to-peripheral
+    presentation/gluing adapter for arbitrary singular and multi-component
+    nonproper divisors.
   files:
   - research/unblock-round-20260920/boundary-torsion/06-retained-peripheral-orbit-theorem.md
+  - research/unblock-round-20260920/boundary-torsion/07-luna-review-retained-peripheral-orbit.md
 
 - id: UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE
   status: OPEN

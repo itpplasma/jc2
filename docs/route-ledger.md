@@ -5027,14 +5027,15 @@ D0 or JC2 closure follows.
 
 The new packet
 `research/unblock-round-20260920/boundary-torsion/06-retained-peripheral-orbit-theorem.md`
-is **AUTHOR-PROOF / review pending**. For each irreducible target nonproper
-component (h_i), remove finitely many singular/special values and let
-(Gamma_i) be the image of the boundary circle-bundle peripheral group in
-the actual complement group. Retained sheets are (Gamma_i)-invariant and
-the normal meridian acts trivially on them. The number of irreducible source
-components over (h_i) is exactly the number of (Gamma_i)-orbits on the
-retained sheets. Summing gives the exact source component count (c), hence
-the C3 rank (H_1(A^2\setminus\Sigma)=Z^c).
+has an independent `PASS-WITH-SCOPE / REPAIRED` in
+`research/unblock-round-20260920/boundary-torsion/07-luna-review-retained-peripheral-orbit.md`.
+For each irreducible target nonproper component (h_i), remove finitely many
+singular/special values and let (Gamma_i) be the image of the actual punctured
+boundary circle-bundle peripheral group in the complement group. Retained
+sheets are (Gamma_i)-invariant and the normal meridian acts trivially on them.
+The number of irreducible source components over (h_i) is exactly the number
+of (Gamma_i)-orbits on the retained sheets. Summing gives the exact source
+component count (c), hence the C3 rank (H_1(A^2\setminus\Sigma)=Z^c).
 
 This removes the abstract pushed-off-orbit/component-count gap. It does **not**
 make C3 computable from cycle types or the coarse passport alone. The remaining
