@@ -8745,6 +8745,31 @@ blocked_inferences:
   - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/02-astra-finite-multiplication-escape.md
   - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/02-astra-finite-multiplication-escape-luna-review.md
 
+- id: R30_E_SHARP_INFINITY_DEFECT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/03-sharp-infinity-defect-and-bounded-kernel-luna-review.md
+  lane: R30-E
+  depends_on: [R30_E_STABLE_FINITE_POLE_LATTICE, R30_E_BOUNDED_POLARIZED_EQUATION]
+  statement: >-
+    On the complete generic curve, the unnormalised Hamiltonian cannot preserve
+    a nonzero finite-dimensional base-field space. For the normalized lift,
+    bounded-space preservation is equivalent, under the stated genus,
+    retained-ramification and complete-divisor hypotheses, to deg_q(c)<=1,
+    including the sole resonance. The infinity residue projection is
+    Lambda(f)=-sum_{p at infinity} Res_p(c f dq).
+  result: >-
+    The commutator obstruction, Riemann--Roch jet calculation, resonance repair,
+    residue sign and odd-sector control all pass. The control realizes a
+    nonzero infinity defect in the kernel of Lambda.
+  boundary: >-
+    The result does not show that an actual polynomial Keller source supplies
+    the regular lift or bounded correction, nor that its infinity defect has
+    nonzero Lambda. Genus 0/1, incomplete boundary strata and source-global
+    production remain open.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/03-sharp-infinity-defect-and-bounded-kernel.md
+  - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/03-sharp-infinity-defect-and-bounded-kernel-luna-review.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR
