@@ -83,17 +83,15 @@ original-source module with bounded corrected transport. These strengthen the
 finite/bounded side but do not force horizontality of the nonzero residue
 quotient or a universal polynomial repair.
 
-Packet 14 is now **INDEPENDENT-PASS-WITH-SCOPE** after focused Luna review:
-every C[P]-linear map on a finite saturated source module has a finite-order
-polynomial D_q-differential realization. Its scalar root-budget supplement is
-restricted to target-only operators preserving the full formal lattice, and
-does not apply to packet12's module connection. Packet 15 remains
-**AUTHOR-PROOF** after Luna found a denominator/special-fibre repair: packet
-14 does not by itself justify denominator-free all-source interpolation.
-The Ore-adjoint and moment calculations survive conditionally, but packet 15's
-single-multiplier access and regular-class claims are not promoted. It uses
-formal adjunction to propose a SINGLE polynomial multiplier reaching arbitrary
-relative classes and computes the exact transported bounded defect:
+The older packet14 `h(P)` interpolation is **INDEPENDENT-PASS-WITH-SCOPE**;
+the distinct all-fibre DI packet is also now **INDEPENDENT-PASS-WITH-SCOPE**
+under affine-critical-free `P`, irreducible closed fibres, and finite-free
+base-saturated modules. Its scalar root-budget supplement remains restricted
+to target-only operators preserving the full formal lattice. Packet 15 remains
+**AUTHOR-PROOF**, with its exact MD/AK algebra conditional on DI and explicit
+module checks. Luna also requires the regular comparison representative for
+the moment class. The remaining source inputs are finite freeness/saturation
+for `M_star` and a nonflat witness with `Lambda(g) != 0`. Packet 15 computes:
 
     ell_q([C_(b,u) dq]) = -h(P) Lambda(g).
 

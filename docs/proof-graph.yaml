@@ -8720,6 +8720,26 @@ nodes:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-astra-finite-order-source-realization.md
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-astra-finite-order-source-realization-luna-review.md
 
+- id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_DI
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-all-fibre-polynomial-differential-interpolation-luna-review.md
+  lane: E
+  depends_on: [E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR]
+  statement: >-
+    If P is affine-critical-point-free with every closed fibre irreducible and
+    M is finite free and base-saturated over C[P], every C[P]-linear map M->S
+    has an exact finite-order polynomial D_q differential realization on S,
+    with no base denominator.
+  result: >-
+    Saturation, fibrewise Bezout contact bounds, D-jet rank at every source
+    point, and the polynomial maximal-minor/adjugate construction pass.
+  boundary: >-
+    Applicability to M_F or M_star requires separate finite-freeness and
+    base-saturation checks. This is not a bounded-connection or JC2 closure.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-all-fibre-polynomial-differential-interpolation.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-all-fibre-polynomial-differential-interpolation-luna-review.md
+
 - id: B0_20260920_CUSP_NONPROPER_RAMIFICATION_AUTHOR
   status: AUTHOR-PROOF
   review: pending
@@ -8780,9 +8800,10 @@ candidate_bypass_edges:
   status: AUTHOR-PROOF
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect-luna-review.md
   lane: E
+  depends_on: [E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_DI]
   statement: Assuming the all-fibre interpolation input, a single original-source polynomial multiplier reaches arbitrary relative classes; transporting a nonflat witness through the bounded connection has moment exactly -h(P)*Lambda(g).
-  result: Independent Luna review passes the Ore-adjoint and moment calculations conditionally on exact interpolation; the source access and regular-class claims require the repair recorded in the review.
-  boundary: No denominator-free interpolation, arbitrary relative-class access, bounded primitive, Lambda vanishing, or E/C0/JC2 closure is established. Changing interpolation cannot force left D_q-divisibility unless the prescribed classes are already zero.
+  result: Independent Luna review passes the Ore-adjoint and moment calculations conditionally on the stronger all-fibre DI packet. The source-access claim is therefore conditional on verifying finite freeness and base saturation for each module used, especially M_star.
+  boundary: The packet does not prove those module hypotheses, existence of a nonflat witness g with Lambda(g) != 0, a bounded primitive, Lambda vanishing, or E/C0/JC2 closure. The meromorphic commutator representative must be interpreted through its regular comparison class.
   files:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/15-single-multiplier-cohomology-and-commutator-defect.md
 

@@ -18,21 +18,21 @@ C_{b,u}=hD_0(b)u+bv-D_q(b)a,
 has the displayed form. The correction term `-D_q(b)a` is essential. This
 still gives no bounded primitive or source contradiction.
 
-## Repair boundary
+## Scope repair
 
-The two Luna passes disagree on whether packet14's multiplier can be removed
-under the packet's exact hypotheses. The conservative disposition is to retain
-packet14's displayed base multiplier unless a denominator-free specialization
-lemma is separately proved. On that conservative reading, packet15's claimed
-all-source surjectivity of `nu_M`, the kernel theorem `AK`, rank-one identity
-`S=uS+D(S)`, and arbitrary nonflat access (6.1) require repair. Also, the
-meromorphic `C_{b,u}dq` should not itself be called a class in the regular
+The newer all-fibre DI packet has now passed independently under its stronger
+hypotheses, so packet15's exact MD/AK algebra is valid **conditionally** when
+each used module is finite free and base-saturated over `C[P]`. The older
+packet14 memo alone would provide only an `h(P)`-multiplied statement; packet15
+must cite DI rather than the older memo.
+
+The meromorphic `C_{b,u}dq` should not itself be called a class in the regular
 open-curve complex; define the class using the regular representative
 `hD_0(g)dq` and use (7.2) only as a meromorphic exact comparison.
 
-The remaining source implication is the existence of a finite-free saturated
-`M_star` and a witness `g` with `Lambda(g) != 0`; neither is supplied by the
-formal adjunction. No E/C0/JC2 closure follows.
+The remaining source implications are finite freeness/base saturation for
+`M_star` (and any other module used) and existence of a witness `g` with
+`Lambda(g) != 0`. No E/C0/JC2 closure follows.
 
 ## Finite checks
 
