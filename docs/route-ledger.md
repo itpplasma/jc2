@@ -4311,6 +4311,21 @@ cross-ratio. This is a value-algebra negative control only: it is not an
 original polynomial Keller source and does not refute the separate
 source/projection hypotheses of the E continuation packet.
 
+## E finite transport and boundary flat core (20 September 2026)
+
+The E continuation packets 01--02 have an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/C0/e-residue-transport-20260920/08-luna-review-finite-transport-monodromy.md`.
+The local principal-part criterion, exact `d-2` stopping cutoff and finite
+Leibniz polynomialization adapter pass under the complete-boundary source
+hypotheses. After a legal cofinite projection direction, the quoted
+finite-exception theorem, private folds and based conjugation give the
+product value monodromy; splitting-field descent and the centroid matrix give
+the complete `K_flat` sector, with full residue surjectivity at the stated
+scope. The exact controls pass in
+`check_finite_transport_and_monodromy.py`, including the localized
+two-component countercontrol. The source-global bounded-step implication and
+the distinction from source-fibre/mapping-class monodromy remain open.
+
 ## External-model Source-to-SV candidates and controls (20 September 2026)
 
 A hostile triage of clean-room Gemini, DeepSeek and Grok outputs is preserved in

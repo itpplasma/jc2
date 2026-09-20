@@ -7404,6 +7404,51 @@ nodes:
   - research/frontier-parallel-20260920/B0/20-luna-review-negative-face-rational-time.md
   - research/frontier-parallel-20260920/B0/check_negative_face_rational_time.py
 
+- id: R30_E_FINITE_BOUND_TRANSPORT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/08-luna-review-finite-transport-monodromy.md
+  lane: R30-C0-E
+  statement: >-
+    On a smooth generic source curve with complete boundary, the bounded
+    tangential correction has the scalar residue criterion `Lambda=0`, an
+    exact `d-2` finite stopping cutoff, and a finite-chain polynomialization
+    adapter with the required Leibniz corrections.
+  result: >-
+    Local principal-part, residue, triangular-pairing and finite denominator
+    arguments pass under the complete-boundary Keller hypotheses, including
+    unramified omitted points and q-poles.
+  boundary: >-
+    No source-global bounded step or infinite-chain polynomialization is
+    produced; the actual Keller image obstruction remains open.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/01-finite-order-transport-and-polynomialization.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/08-luna-review-finite-transport-monodromy.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_finite_transport_and_monodromy.py
+
+- id: R30_E_BOUNDARY_MONODROMY_FLAT_CORE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/08-luna-review-finite-transport-monodromy.md
+  lane: R30-C0-E
+  depends_on: [R30_E_FINITE_BOUND_TRANSPORT]
+  statement: >-
+    After a cofinite legal projection direction, actual boundary-image
+    monodromy is the product of the component symmetric groups, and the
+    persistent value-residue core is `k tensor_C ker(M_D)` for the affine
+    centroid matrix `M_D`.
+  result: >-
+    The quoted finite-exception projection theorem, private-fold/product
+    argument, splitting-field descent, centroid calculation and complete
+    residue-surjectivity adapter pass at their stated scope.
+  boundary: >-
+    Value monodromy is not source-fibre or mapping-class monodromy. The
+    localized two-component control shows that the flat core and arbitrary
+    finite chains do not by themselves contradict whole-plane polynomiality.
+    E and JC2 remain open.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/02-boundary-monodromy-and-complete-flat-core.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/08-luna-review-finite-transport-monodromy.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_finite_transport_and_monodromy.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

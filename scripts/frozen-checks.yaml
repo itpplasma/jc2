@@ -3376,3 +3376,18 @@ R30_B0_NEGATIVE_FACE_RESONANCE_TEST:
     research/frontier-parallel-20260920/B0/check_negative_face_rational_time.py: a83e5a0e603f5f8ec6414c19b84be849a76caa0841bf33204c3a28c658dfb479
   provenance: gate-run
   result: PASS
+
+R30_E_BOUNDARY_MONODROMY_FLAT_CORE:
+  cap_seconds: 180
+  command:
+  - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_finite_transport_and_monodromy.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: independent finite-transport, polynomialization, and flat-core controls'
+  files:
+    research/frontier-parallel-20260920/C0/e-residue-transport-20260920/01-finite-order-transport-and-polynomialization.md: 730ac6a21793dd41648639cef49409305c4ed954db7f67406bc6274ac2e0a724
+    research/frontier-parallel-20260920/C0/e-residue-transport-20260920/02-boundary-monodromy-and-complete-flat-core.md: b8143be108c8ec94fbf486d125527fbe60f8c527326f8b80bbc685ec39fdb8f8
+    research/frontier-parallel-20260920/C0/e-residue-transport-20260920/08-luna-review-finite-transport-monodromy.md: 8dcc6ac87a9b81e638e3b111387d5cefb26e1fc31c307f557eb14b88d3d186d7
+    research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_finite_transport_and_monodromy.py: fde8ef4507b1084da61acd3954b3ef4fc85c7b765f73272bcbf44d3eec597ba3
+  provenance: gate-run
+  result: PASS
