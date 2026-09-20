@@ -3900,6 +3900,19 @@ generic jet class, followed by the separate generic-to-special issue. See
 `research/frontier-parallel-20260920/E-SPECIAL/02-luna-review.md` and graph
 node `R30_E_SPECIAL_EXTENSION_DEFECTS`.
 
+### Logarithmic-degeneracy proposal — repaired hard stop (20 September 2026)
+
+The queue proposal in task 2636 was triaged against the resolved logarithmic
+boundary identity. The identity itself is valid, and a boundary curve already
+known to contract to a finite target point has positive logarithmic determinant
+order. The first proposed bridge is false: nonproperness does not force such a
+finite-point contraction; a dicritical component may map dominantly to the
+nonproper-value curve. The localized Jacobian-one control maps its omitted
+divisors to target infinity, so it does not refute the identity. The quotient
+singularity check is branched and outside Keller scope. Reopen only with a
+finite-contraction forcing theorem or an explicit resolution-tree contradiction.
+See `research/frontier-parallel-20260920/E-GENERIC/2636-luna-review-log-degeneracy.md`.
+
 The companion finite-monodromy consumer is now independently reviewed at its
 stated scope. For a whole-plane polynomial submersion with all closed fibres
 irreducible, finite puncture-preserving geometric monodromy at finite
