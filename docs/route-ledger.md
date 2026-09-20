@@ -4078,6 +4078,15 @@ and injective branchwise residue classes, including unramified components.
 The first gap is unchanged: no allowed polynomial primitive has been ruled out,
 so this does not annihilate A0 or close JC2.
 
+The source-kernel extension in
+`research/frontier-parallel-20260920/A0/11-source-kernel-matrix-factorization-and-trace-transfer.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/A0/12-luna-review-source-kernel-matrix.md`.
+Its finite free matrix factorization, determinant/Fitting orders, completed
+retained/missing factors and Gram-determinant trace transfer are valid under
+the preceding A0 adapters. It produces and measures the same nonzero hull
+class, but supplies no `Hsat_0`-valued primitive or annihilation theorem.
+
 ## C0/E quartic boundary-pole tradeoff (20 September 2026)
 
 `research/frontier-parallel-20260920/C0/E-continuation/04-quartic-boundary-pole-tradeoff.md`

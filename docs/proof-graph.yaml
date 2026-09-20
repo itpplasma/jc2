@@ -6976,6 +6976,28 @@ nodes:
   - research/frontier-parallel-20260920/A0/10-finite-divisorial-frames-and-all-missing-classes.md
   - research/frontier-parallel-20260920/A0/11-luna-review-finite-divisorial-frames.md
 
+- id: R30_A0_SOURCE_KERNEL_TRACE_TRANSFER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/12-luna-review-source-kernel-matrix.md
+  lane: R30-A0
+  depends_on: [R30_A0_ALL_MISSING_DIVISORIAL_CLASSES]
+  statement: >-
+    For a single actual polynomial Keller source, the finite source kernel
+    `J_a=Cbar intersect aB` and its divisorial lattice admit finite free
+    matrix factorizations with determinant/Fitting orders weighted by
+    ramification and residue degree. The Gram determinant ratio transfers the
+    resulting logarithmic trace class and its branchwise residues exactly.
+  result: >-
+    The source-kernel, matrix, completed-factor, reflexive-power and trace
+    transfer identities pass under the reviewed A0 adapters.
+  boundary: >-
+    No `Hsat_0`-valued primitive or source-global annihilation follows; the
+    class is produced and measured but A0, trace regularity and JC2 remain
+    open. A0-05 and A0-09/10 hypotheses remain prerequisites.
+  files:
+  - research/frontier-parallel-20260920/A0/11-source-kernel-matrix-factorization-and-trace-transfer.md
+  - research/frontier-parallel-20260920/A0/12-luna-review-source-kernel-matrix.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
