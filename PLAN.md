@@ -1,5 +1,5 @@
 # JC2 live plan
-Updated 20 September 2026 at `main@fded363b`. **Unrestricted JC2 is OPEN.**
+Updated 20 September 2026; integrated through `main@395baa8b`, preserving concurrent RNS and smooth-companion work. **Unrestricted JC2 is OPEN.**
 This is the sole live strategy/task dashboard. `docs/proof-graph.yaml` records
 evidence and dependencies; `docs/route-ledger.md` records dead ends, controls
 and route history; `AGENTS.md` governs model routing. Fetch current `main` before acting. A newer mathematical discovery overrides this plan only after its scope and first unsupported implication are recorded.
@@ -9,12 +9,13 @@ automorphism, including the inverse identities in `docs/target.md`, or exhibit
 an explicit characteristic-zero polynomial Keller nonautomorphism with a
 rigorous noninvertibility certificate.
 ## Coordinator verdict
-The programme now has **three serious proof architectures**, plus the explicit
-counterexample lane. None is complete.
+The programme has three established proof architectures, the user-requested
+**D-HG high-genus/infinity experiment**, and the explicit counterexample lane.
+None is complete. D-HG does not rename the historical D counterexample lane.
 Color convention:
 - **GREEN** = independently reviewed and usable at its stated scope.
-- **YELLOW** = viable route with substantial reviewed machinery, but at least
-  one source-uniform or legal-descent bridge is still missing.
+- **YELLOW** = viable route with substantial machinery, but a source-uniform
+  or legal-descent bridge is missing. New author results remain unreviewed.
 - **RED** = the first genuinely universal theorem still needed for that route.
 Current programme-level estimate: **about 25%** (rough range **15--35%**),
 planning metadata only. Move it sharply only when a red parent is removed.
@@ -62,11 +63,12 @@ may be classical rederivations and candidate-original statements may remain open
    The R28 all-order native variational gauge now has an independent scoped
    pass; it rectifies finite jets after a mate is assumed but does not imply
    complete flow, polynomial inversion or a new source obstruction.
-   The same-source generic-fiber identity adds `rank Pic^0(C(r))=N+n_inf-nu_P-1>=0` with Hurwitz data;
+   The same-source generic-fiber identity adds `rank Pic^0(C(r))=N+n_inf-nu_P-1>=0` with Hurwitz data.
    The reviewed companion packets keep `mu-m_i`, own/cross corrections and Hurwitz terms source-labelled.
-   **Prior-art boundary:** Friedland 1999, Cor. 5.2 already gives no nontrivial fixed class in `H^1`
-   for the all-fibres-irreducible component and genus at least two; Chau 2012 rules out the irreducible
-   constant-genus case. The repository genus-0/1 filter is an independent rederivation/consumer, not a novelty claim.
+   **Prior-art boundary:** the irreducible-fiber genus reduction and monodromy restrictions are classical
+   (Kaliman/Friedland), and Chau 2012 handles irreducible constant-genus fibers. Apply genus-at-least-two
+   only on the hypothetical NONINVERTIBLE reduced branch: a coordinate polynomial has genus zero.
+   The repository genus-0/1 filter is an independent rederivation/consumer, not a novelty claim.
    The all-branches smooth-companion filter forces retained components to degree one and excludes endpoints there.
    The candidate-original frontier is same-source Picard/companion/Hurwitz coupling and a source-uniform
    contradiction in genus>=2; genus 1 is excluded under imported irreducible-fiber reduction and genus 0 forces `N=0`.
@@ -153,29 +155,77 @@ The most viable consumers are:
   discriminant, period, norm or filling class should be computed once from
   source polynomiality and once from boundary transport until the values are
   incompatible.
-- **High-genus/infinity consumer (cross-route, not yet a separate architecture):**
-  any use of varying high-genus fibres, invariant cycles or vanishing cycles at
-  infinity must begin beyond Friedland 1999, Chau 2012 and the general
-  Siersma--Tibăr monodromy-at-infinity machinery. Promote it to a separate lane
-  only after a genuinely new Keller/source bridge is identified.
+- **High-genus/infinity connection:** the user-requested D-HG experiment below
+  supplies an explicit jet class rather than assuming a global invariant cycle
+  or a compactified lift. Classical genus/monodromy statements remain inputs,
+  not new theorems and not automatic source bridges.
 
 Do not assemble a synthetic source by mixing compatible pieces from unrelated
 control examples.
-### D. Explicit counterexample lane — RED
+### D-HG. High-genus / infinity experiment — YELLOW work, RED source bridges
+The package is `research/r30-general-polar-rules/path-d-high-genus-20260920/`.
+Read `01-logarithmic-lift-obstruction.md`, `02-value-motion-and-controls.md`,
+and `03-terminal-consumer-and-handoff.md`; the executable is `dhg_exact.py`.
+These are **AUTHOR-PROOF / author-executed controls**, not independent passes.
+
+The new exact object is `o_log=[j]` in the cokernel of the complete evaluation
+map `L(E) -> direct_sum O_b/(z_b^e_b)`, with `E` the actual pole divisor of Q
+and `j=(d alpha_b/dr)` at every finite omitted point. Note 01 proves the
+conditional equivalence with a boundary-preserving generic horizontal lift;
+in genus>=2 the lift is unique if it exists. A certified matrix gives either
+an exact solution or a dual obstruction witness. Basis/boundary completeness
+and original-source provenance are geometric inputs, not inferred by code.
+
+The full sufficient chain and its gaps are:
+
+    actual reduced Keller plane
+      -> RED DHG-GENERIC: force the distinguished FULL jet class to vanish
+      -> AUTHOR D-HG1: unique generic logarithmic lift
+      -> RED DHG-SPECIAL: extend over EVERY finite exceptional base value
+           on a proper model of the SAME original source
+      -> AUTHOR conditional local-flow consumer: constant genus
+      -> CLASSICAL Chau: coordinate P
+      -> polynomial inverse, with the original target change reversed.
+
+The two all-odd-degree hyperelliptic controls are mandatory: `y^2=q^n+q+r`
+has nonzero full obstruction, whereas `y^2=q^n+r` has a generic lift with an
+unavoidable `1/r` pole. Both are localized etale sources, not polynomial Keller
+counterexamples. Polynomial-in-Q interpolation is only a subtest unless
+`L(E)=span{1,Q}` is proved. Vanishing cycles alone do not force a common fixed
+class; the symplectic transvection control explicitly defeats that shortcut.
+
+**Review and execution order, without serializing discovery:** fresh Luna
+REV1 checks the semilinear jet theorem and source hypotheses; REV2 can in
+parallel reconstruct the controls/bases and replay the code; REV3 checks the
+special-value consumer and exact literature hypotheses. Then integrate graph,
+checker registration and genuine gate receipts at their actual statuses.
+Author tests do not replace any of these reviews. The full private-repository
+gate was not run by this frontier session; no frozen or independent PASS is
+claimed. Canonical graph registration remains a coordinator task.
+
+**Parallel discovery:** keep DHG-GENERIC and DHG-SPECIAL as separate frontier
+invention tasks; let Luna develop complete source/basis/jet records and local
+models propose independent mechanisms from self-contained problem statements.
+Retain optional actual-fibration monodromy research, but never confuse it with
+finite-sheet monodromy of F. Preserve the two existing Goal Mode prompts,
+A/B/C work, the counterexample lane and current owners. The handoff specifies
+obligations; it does not claim workers were launched or consulted.
+### D. Explicit counterexample lane — RED (historical label retained)
 Remain open to a characteristic-zero polynomial Keller nonautomorphism. A
 candidate must satisfy `J in C*` globally in the original polynomial ring and
 have a rigorous noninvertibility certificate. Localized/formal systems,
 finite-jet solutions, row-system survivors and nonconstant-J maps are controls,
 not counterexamples.
 ## Priority order
-For frontier invention, prefer the first item that can remove a red parent:
+For frontier invention, prefer an item that can remove a red parent:
 
 1. **A0:** a universal Keller-specific trace/valuation contradiction.
 2. **B0:** literal native RNS support closure or a legal first-generator /
    approximate-root descent.
 3. **C0:** a one-source global gluing contradiction, especially source-labelled
    nonabelian monodromy or retained-ideal transition data.
-4. A genuinely new invariant that bypasses A/B/C.
+4. **D-HG:** develop the requested generic jet-class and special-value extension
+   bridges in parallel with A/B/C, or replace them with a stronger invariant.
 5. Counterexample construction if a real constant-J candidate emerges.
 
 For execution/refinement work, highest-value yellow tasks are:
@@ -185,7 +235,9 @@ For execution/refinement work, highest-value yellow tasks are:
 - source-to-normalized-cell adapters for the submersion/polar-time route;
 - retained symbolic-ideal base change and global section transitions;
 - complete source-labelled filling/transport for nonabelian monodromy;
-- characteristic-two residual profiles.
+- characteristic-two residual profiles;
+- D-HG independent reviews, complete source-to-jet records, and tracked
+  parameter denominators, following its three-step review order.
 
 ## Dead routes that must not be reopened unchanged
 - both-polar exclusion from highest weighted forms alone;
@@ -197,30 +249,36 @@ For execution/refinement work, highest-value yellow tasks are:
 - independently maximizing branchwise/local budgets across one source;
 - anonymous monodromy/cover models detached from the actual polynomial source;
 - row-system/local-algebra survivors presented as Keller counterexamples;
-- reproving the M1 trace pole instead of consuming it.
+- reproving the M1 trace pole instead of consuming it;
+- D-HG: commuting affine lifts imply compactified logarithmic lifts;
+- D-HG: generic logarithmic lifting implies regularity at every finite value;
+- D-HG: local vanishing-cycle transvections force a common invariant vector.
 
 A retired route may return only if the new argument changes the failed
 hypothesis, supplies a new source adapter, or names a genuinely different
 global consumer.
 ## Model routing
-1. **Astra frontier machine:** invent on A0/B0/C0 or replace the architecture.
+1. **Astra frontier machine:** invent on A0/B0/C0/D-HG or replace the architecture.
    Astra is not mainly a critic and does not need Luna failure before pursuing
    new proof architecture. It may rewrite this plan after a real discovery.
 2. **Frontier Luna:** continuously build exact repository/literature/history
    context for Astra and clean-room models, explore viable derivations, run CAS,
    implement Astra ideas, and turn surviving ideas into frozen candidates.
 3. **Pure Luna machine:** independently review load-bearing candidates, then
-   execute yellow implementation tasks and sharpen exact handoffs.
+   execute yellow implementation tasks and sharpen exact handoffs. Independent
+   reviews may run concurrently with explicitly conditional discovery.
 4. **Local clean-room models:** supply heterogeneous mathematical ideas and
-   literature leads on bounded self-contained subproblems. Luna reviews every
-   output before it becomes repository evidence.
+   literature leads on bounded self-contained subproblems. Give them the
+   underlying problem, not Astra/Luna results as an independent-audit assignment.
+   Luna reviews every output before it becomes repository evidence.
 
 Escalate an execution task only after repeated Luna failure; new proof
-architecture is Astra's normal role.
+architecture is Astra's normal role. Keep the existing publication cross-model
+policy separate from discovery, and never use Astra as its own referee.
 ## Cycle success
 Prefer, in order:
 1. full-scope proof or explicit Keller counterexample;
-2. a universal theorem that removes A0, B0 or C0;
+2. a universal theorem that removes A0, B0, C0 or completes D-HG's source chain;
 3. a decisive mechanism with a finite verification path;
 4. an exact failure criterion that kills a major route and identifies the next
    viable mechanism;
