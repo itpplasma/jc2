@@ -2821,6 +2821,19 @@ This remains an ordinary-power, explicitly non-Keller control. It does not
 identify ordinary and symbolic powers or supply the source-uniform Keller
 retained-ideal bridge.
 
+## Lane B Y2 blocker handoff (20 September 2026)
+
+The reviewed Y2 controls now freeze one narrow source-global target for Lane A:
+for the same actual hypothetical Keller source, exclude the complete signed
+`E`-factor/infinity record or prove incompatibility of the actual symbolic
+retained ideal at `q in E intersect C_ret \ X`. Effective norm signs, finite
+valuation/conductor equations, factorwise saturation, Darboux cofactors,
+Tjurina lengths, and arbitrary localized cancellation have all been tested as
+insufficient. The quadratic retained-power packet is ordinary-power only and
+the HK signed-factor controls are a separate algebra; they must not be mixed
+into a synthetic source record. The frozen handoff is
+`frontier-survivor-gluing-20260919/177-lane-b-y2-blocker-handoff.md`.
+
 ## Y3/Y4 source-faithful VK/Hurwitz controls (Luna review)
 
 Two literal polynomial-plane records now pass. The Keller automorphism
