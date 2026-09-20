@@ -4872,6 +4872,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors-luna-review.md
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_residual_conductors.py
 
+- id: R30_Y2_SIGNED_FACTOR_CONSTRAINTS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/18-luna-signed-factor-constraints-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_HK_SIX_GENERATOR_ELIMINATION, R30_Y2_HK_RESIDUAL_CONDUCTORS]
+  statement: "Compute the exact signed E-valuation and residual-conductor constraints on squarefree polynomial factor records in the fixed HK source algebra."
+  result: "The normal-basis valuation is -2i-3j+2ell+a with no cancellation and the nonnegative valuation algebra is exactly S. Irreducible source polynomials realize every negative valuation and infinitely many value-one factors. The quotient S/(H,K) and residual conductors impose no finite signed-partition obstruction: for every n>=1 a squarefree product with partition (-n,1,...,1) of total 4 lies in S and satisfies the finite E/C/C_H constraints."
+  boundary: "Exact fixed-chart algebra only. These products are not shown to be h(P,Q) for a Keller pair; source-global factor realizability, target identification, retained ideals, infinity gluing and JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/18-luna-signed-factor-constraints.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/18-luna-signed-factor-constraints-luna-review.md
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
