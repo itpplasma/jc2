@@ -5205,6 +5205,34 @@ nodes:
   - research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
   - research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review-receipt.json
 
+- id: R30_Y2_MAXIMAL_CYCLIC_INDEX_BOUND
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/166-maximal-cyclic-boundary-and-index-four-budget-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_GLOBAL_MISSING_SHEET_EULER_IDENTITY, R30_Y2_ALGEBRAIC_ROOT_CHART_ADAPTER, R30_FINITE_CYCLE_STABILIZER_FILTER]
+  statement: >-
+    Under the actual cyclic quotient 1/g(1,-1), e=g+1, smooth lifted
+    boundary, finite pi, and the stated local ramification hypotheses, the
+    selected branch has Puiseux pair (r,gr-1), k_q=1, d_q=gr and
+    epsilon_q=g(r-1)-1. Coupled to the same-source Euler identity this gives
+    N>=2e, and in particular an index-four missing prime requires N>=8,
+    under the imported finite-cycle and boundary package.
+  result: >-
+    Fresh Luna Max review 166 passes the invariant quotient calculation,
+    tangent/eigendirection selection, resonant-order exclusion, local-degree
+    and partial-fraction formula, residue-degree bookkeeping, borderline
+    equality argument, and the e=4 rank-one/rank-zero consumer. The bounded
+    SymPy replay covers 20 compatible-germ cases.
+  boundary: >-
+    Conditional on the actual generic-to-algebraic boundary package, the
+    note-06 Euler identity, note-02 normalized-chart classification, and
+    SG04/Chau finite-cycle/no-A1 inputs. It does not exclude g=1, other
+    ramification, arbitrary positive essential jets, N>=8 survivors, or JC2;
+    the source-to-packet bridge remains open.
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/maximal-cyclic-boundary-and-index-four-budget.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/166-maximal-cyclic-boundary-and-index-four-budget-review.md
+
 - id: R30_Y2_SMOOTH_MORSE_AND_NONMORSE_COSTS
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-ramified-cycle-review/165-ramified-cycle-review.md

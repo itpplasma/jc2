@@ -20,12 +20,16 @@ work and never promote an author result without fresh Luna review.
   (M1/review 153). This is an equivalence, not an independent proof of JC2.
 - **Native/RNS filters.** Mixed-sign pruning, recurrence/resonance,
   approximate-root and deep-jet screens, the Hamiltonian image sieve and
-  saturated-seed Poisson-content lemma pass at their stated scopes. Legal
-  source descent and full rectangular closure remain open.
+  saturated-seed Poisson-content lemma pass at their stated scopes. R17's
+  at-most-three-lower-term component exclusion now has an independent Luna
+  pass with 8961 exact replay assertions. Legal source descent from arbitrary
+  full rectangular support remains open.
 - **Global restrictions.** Retained-sheet coverage, finite-cycle/filling
   inputs, discriminant bounds, source `H^2`, source-labelled monodromy,
   Euler/missing-sheet budgets and SC-3 trace/residue data are reviewed at
-  their recorded hypotheses. None is a universal same-source contradiction.
+  their recorded hypotheses. R25's global branch-monodromy consumer is only a
+  repaired conditional interface: the complete same-map infinity/boundary
+  relation is still missing. None is a universal same-source contradiction.
 - **Endpoint machinery.** Kummer polynomialization, horizontal degree and
   missing-sheet budgets, central-curve collision filters, and the
   nonpositive-jet contraction pass conditionally. Positive essential jets
@@ -76,19 +80,75 @@ value on a proper model of the same source, or replace the route by a stronger
 source-global invariant. Do not infer compactified lifts from affine commuting
 flows or from vanishing cycles alone.
 
+## Frontier-idea triage — 20 September 2026
+
+A 40-item red-parent idea pool was checked against the current source objects,
+the uniformity filter and the retired-inference ledger. Promotion below means
+"worth a falsifiable frontier packet", not evidence promotion.
+
+- **A0 primary experiments:** (A3) derive an exact codifferent/conductor bound
+  on the pole order of the M1 coordinate traces and test whether `J in C*`
+  forces a strict incompatibility; (A1) in parallel, formulate a genuine
+  Grothendieck-duality pairing of the M1 pole class with the source volume form
+  and replay it on the existing missing/retained controls. The proposed
+  source-unit multiplier argument is parked until its Brieskorn-module
+  multiplier theorem is stated and verified at the needed scope.
+- **B0 primary experiments:** (B18) build the missing one-seed adapter from the
+  actual finite-normalization/conductor record, not from a formal RNS chart;
+  (B19) search for a legal polynomial source/target operation that removes one
+  lower term while preserving the proper-power Keller class. A mixed-volume
+  or syzygy-regularity quantity (B10/B14) is admissible only if it is
+  coefficient-sensitive and is proved to decrease under that legal operation;
+  a support-only Newton invariant is rejected.
+- **C0 primary experiments:** (C27) put the Path-E Riemann--Roch jet sequence
+  and the Path-C retained/missing divisor on one proper source model and compute
+  the same Euler characteristic/degree defect two ways; (C21) use the reviewed
+  generic-fibre Picard/Mordell--Weil record to construct a degree-zero boundary
+  class and a canonical height/intersection pairing. Source coordinates are
+  rational functions, not automatically Mordell--Weil sections. Log-Chern
+  numbers (C22) are a secondary route only after the compactification and
+  boundary divisor are fixed source-faithfully.
+- **E experiments:** an Ext/log-cotangent realization of the distinguished jet
+  class (E28) is useful only if the Keller two-form supplies an actual map
+  killing that exact class. For E2 seek a canonical relative log/stable model
+  or extension theorem; do not assume uniqueness of a minimal pencil model.
+  Newton atypical-value lists may organize the finite special values but are
+  not a closer by themselves.
+- **Counterexample/search:** retain the existing bounded `A_f` reconstruction
+  and F2 construction lanes. Link-at-infinity and escape-time calculations are
+  generators/diagnostics only. Do not use the proposed "JC3 is false"
+  restriction idea: complex JC3 is not known false, and no such final input
+  exists in this programme.
+
+Rejected as posed are the tame-symbol shortcut, AMS treatment of a missing
+normalization divisor as an embedded polynomial line, apolar/cluster/Ehrhart
+support-only closers, the unit-conductor claim `conductor=(J)`, the
+character-from-units shortcut, constancy of every algebraic period map,
+one-dimensionality of `H^0(A^2,Omega^2)`, and the derived/mirror/Hodge/tame
+reformulations without a new computed invariant. The prismatic idea is parked
+behind an explicit mixed-characteristic transfer theorem and a constructed
+lift of the actual dilation class.
+
 ## Priority queue
 
-1. **B0:** couple the exact `E`-cokernel recurrence to literal rectangles;
-   seek a well-founded generator/valuation invariant or a verified final
-   row. Keep all angularly aperiodic/resonant and axis strata.
-2. **C0:** finish the single source-faithful Y1--Y7 record and analyze a
-   source-labelled filling/section transition on that same object.
-3. **A0:** seek a Keller-specific annihilator for the dilation torsion or a
-   new global trace/codifferent balance; controls may guide but cannot close.
-4. **E:** track exact bases, denominators, exceptional values and source
-   provenance; keep generic and special-value bridges separate.
-5. **Counterexample lane:** only accept explicit `P,Q in C[x,y]`, exact
-   constant Jacobian and a rigorous noninvertibility certificate.
+1. **C0 joint invariant:** execute C27 first on the same proper source used by
+   the retained/missing and Path-E records; in parallel construct the corrected
+   C21 degree-zero boundary class/height pairing. Promote only an exact
+   incompatible equality or inequality.
+2. **A0 pole incompatibility:** investigate A3 (codifferent/conductor pole-order
+   inequality) and A1 (duality/residue pairing) against the reviewed M1
+   controls. The target is a Keller-specific contradiction, not another trace
+   reformulation.
+3. **B0 legal source adapter/descent:** execute B18 and B19. Use B10/B14 only
+   after a legal operation is supplied and prove strict well-founded decrease;
+   keep all full-support, resonant, axis and cross-bracket strata.
+4. **E source bridges:** identify the distinguished jet class as an actual
+   source-global cohomology class and prove its Keller annihilation; separately
+   prove extension across every exceptional value on one canonical/source
+   model. Keep E1 and E2 independent.
+5. **Counterexample lane:** continue only exact polynomial reconstruction
+   lanes. Accept only explicit `P,Q in C[x,y]`, exact constant Jacobian and a
+   rigorous noninvertibility certificate.
 
 ## Retired or insufficient routes
 

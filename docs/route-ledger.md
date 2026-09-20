@@ -3138,6 +3138,25 @@ the HK signed-factor controls are a separate algebra; they must not be mixed
 into a synthetic source record. The frozen handoff is
 `frontier-survivor-gluing-20260919/177-lane-b-y2-blocker-handoff.md`.
 
+## Y2 maximal cyclic boundary and index-four budget (Luna review 166)
+
+The maximal-cyclic packet now has an independent Luna Max pass at its stated
+conditional scope. For a cyclic quotient `1/g(1,-1)` with `e=g+1`, the
+selected boundary branch has Puiseux pair `(r,gr-1)`, local degree `k_q=1`,
+`d_q=gr`, and excess `epsilon_q=g(r-1)-1`. Coupling this local formula to the
+same-source Euler identity preserves the residue degree and gives `N>=2e`
+under the reviewed finite-cycle and normalized-boundary hypotheses. In
+particular, an index-four missing prime cannot occur for `N<8` in that packet.
+The exact replay passes 20 compatible-germ/partial-fraction cases.
+
+This is a useful scoped budget consumer, not a universal endpoint
+contradiction. The first unsupported bridge remains every polynomial Keller
+source to the full generic-to-algebraic boundary package (including the
+actual `d=1` chart, complete endpoint coverage and the no-`A1`/finite-cycle
+inputs). It does not exclude `g=1`, other ramification, arbitrary positive
+essential jets or `N>=8` survivors. See
+`frontier-essential-jets-20260920/166-maximal-cyclic-boundary-and-index-four-budget-review.md`.
+
 ## Y3/Y4 source-faithful VK/Hurwitz controls (Luna review)
 
 Two literal polynomial-plane records now pass. The Keller automorphism
