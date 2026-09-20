@@ -3527,6 +3527,17 @@ defeats support/aperiodicity and prefix-completeness closures, but not a
 theorem using every coefficient of (J=1). See
 `research/r30-general-polar-rules/frontier-rns-aperiodic-control-20260920/`.
 
+## Embedded zero-row obstruction (20 September 2026)
+
+The corrected C1 result is a real source-algebra theorem. For
+(S_{A,B}=C[t,xA(t),yB(t)]), (t=xy), the weight-zero part of every Jacobian
+is (Theta'(t)) with (Theta\in tA(t)B(t)C[t]). A constant nonzero
+Jacobian is therefore impossible when (AB) is nonconstant. The earlier claim
+that the full Jacobian coinvariant quotient has dimension (deg(AB)) was
+false; rowwise coinvariants are finite but their direct sum is infinite. The
+live bridge is the adapter from an actual C1 normalizer record to this embedded
+row class. See `frontier-c1-zero-row-obstruction-20260920/`.
+
 ## Simple-branch contact finite determinacy by Bézout (20 September 2026)
 
 An independently reviewed scoped lemma repairs the overstrong contact-ideal

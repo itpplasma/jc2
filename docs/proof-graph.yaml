@@ -7010,6 +7010,26 @@ blocked_inferences:
   files:
   - research/r30-general-polar-rules/frontier-rns-aperiodic-control-20260920/01-full-support-rectangle-control-reviewed.md
 
+- id: R30_C1_EMBEDDED_ZERO_ROW_OBSTRUCTION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: fresh Luna correction/review, 20 September 2026
+  lane: R30-C0
+  statement: >-
+    For S=C[t,xA(t),yB(t)] inside C[x,y], t=xy, the weight-zero part of
+    every Jacobian is the derivative of an element of t*A*B*C[t]; hence no
+    pair in S has a nonzero constant Jacobian when A*B is nonconstant.
+  result: >-
+    The row decomposition and bracket identity {u^i p,v^i q}=(i f^i p q)'
+    prove the zero-row obstruction. The previous finite-dimensional global
+    coinvariant assertion is explicitly retired.
+  boundary: >-
+    No adapter from an arbitrary actual C1 finite-normalizer record to this
+    embedded row algebra has been proved. The explicit three-factor cusp
+    source is non-Keller and is a control, not a JC2 counterexample.
+  depends_on: [R30_M2_LOCALIZED_TWO_SECTION_REES_FALSIFIER]
+  files:
+  - research/r30-general-polar-rules/frontier-c1-zero-row-obstruction-20260920/01-embedded-row-theorem-reviewed.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR
