@@ -3774,3 +3774,24 @@ checker covers both exponent orderings, primitive/nonprimitive controls and
 the triangular automorphism. This remains a reusable filter, not RNS or JC2
 closure. See `frontier-rns-e-cokernel-sieve-20260920/` and graph node
 `RNS_HAMILTONIAN_IMAGE_SIEVE`.
+
+## Async frontier controls (20 September 2026)
+
+Several compact-model proposals were immediately falsified and should not be
+reopened unchanged. On the localized Jacobian-one control
+\(U=(1-x)/x^2,\ V=x^3y/(x-2)\), the Keller differential defect
+
+\[
+\eta=x\,dy-y\,dx-(P\,dQ-Q\,dP)
+\]
+
+has a polynomial primitive while \(\operatorname{Tr}(x)=-1/U\); hence a trace
+pole does not force a nonzero source residue. The escape-fan face count fails
+by leading cancellation even for an automorphism and for \(F_m\), and the
+forward Ext-to-next-graded-piece shift fails already for \(R/(t^2)\); only
+the usual filtration-reversing duality remains. The dicritical-terminality
+proposal also fails on arbitrary SNC compactifications because harmless
+boundary blowups raise valence; any repair must fix a relatively minimal
+polar-support model. These are controls, not JC2 counterexamples. The
+remaining charge/trace/residue and RNS projection survivors are escalated as
+separate frontier packets with explicit first unsupported implications.
