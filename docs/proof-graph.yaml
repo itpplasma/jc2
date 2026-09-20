@@ -10148,7 +10148,7 @@ nodes:
     Fable's degree-342 Burau control reports a trivial half-twist quotient
     and replays in GAP, while violating the source Euler bound. Thus the
     proposed group-only half-twist theorem is suspended pending independent
-    review of this exact falsifier; the combined source theorem stays open. C/36 records an author
+    review of this exact countercontrol; the combined source theorem stays open. C/36 records an author
     correction to the newer Kaliman connectivity filter: irreducibility holds after a target-coordinate
     reduction, not automatically in the fixed quartic pencils. Its use requires the missing pencil
     transport or an independent irreducibility proof in those coordinates.
@@ -10436,6 +10436,58 @@ nodes:
   files:
   - research/frontier-global-20260920/C/34-regular-perfect-source-euler-exclusion.md
   - research/frontier-global-20260920/C/33-perfect-kernel-boundary-character.md
+
+- id: C_20260920_HERMITIAN_ORBIT_EULER_EXCLUSION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  statement: >-
+    For three-dimensional nondegenerate unitary reflection actions with meridian
+    eigenvalues 1,1,lambda and lambda nonidentity, full isotropic projective
+    strata over F_(s^2) for s>=3 and anisotropic strata for s>=2 have
+    degree minus three times meridian fixed count greater than one.
+    Every finite transitive refinement is therefore excluded from actual
+    canonical-quartic Keller monodromy, conditional on C/31.
+  result: >-
+    The F4 reduced Burau isotropic degree-nine action is explicitly conjugate
+    in the right-row convention to the independently reviewed C/24 action
+    at modulus three. Its nonzero rational all-half-twist character restricts
+    nontrivially to every finite-index stabilizer refinement, excluding the
+    degree-27 lift without the source-local peripheral calculation.
+  boundary: >-
+    Orbit fullness and nondegeneracy are hypotheses, not consequences of
+    preservation of a form. Arbitrary proper projective suborbits and
+    nonsemisimple reflections remain outside the count. Independent review
+    of the new conjugacy and refinement proof is pending. The finite-field
+    oracle does not prove a universal finite-image theorem.
+  files:
+  - research/frontier-global-20260920/C/37-hermitian-orbit-euler.md
+  - research/frontier-global-20260920/C/check_hermitian_euler.py
+  - research/frontier-global-20260920/C/24-affine-braid-residual-control.md
+  - research/frontier-global-20260920/C/25-luna-review-affine-braid-control.md
+
+- id: C_20260920_REDUCIBLE_REGULAR_PERFECT_EULER
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
+  statement: >-
+    For a complete nonproper divisor with A1 component normalizations and
+    regular normal perfect complement monodromy, retained degrees lie in
+    [1,floor(mu/5)] on nontrivial-meridian components and [1,mu-1] on
+    trivial-meridian components. The incidence-weighted lower bound L and
+    every assignment upper bound U_sigma of C/38 bracket the source Euler
+    characteristic one; L>=2 or U_sigma<=0 excludes the source.
+  boundary: >-
+    The local-retention adapter C/31 and this extension await independent
+    review. Individual component meridians need not be nontrivial; the
+    bound does not force a universally excluding incidence pattern.
+  files:
+  - research/frontier-global-20260920/C/38-reducible-regular-perfect-euler.md
 
 - id: C_20260920_FULL_VECTOR_BURAU_EULER_EXCLUSION
   status: AUTHOR-PROOF

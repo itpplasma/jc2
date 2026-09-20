@@ -27,6 +27,20 @@ integration. Do not restart the parked local/free-model fleet.
 
 ## The mathematical input
 
+The Sol discovery wave added C/37 (Hermitian projective strata and finite
+refinements, with an exact F4 right-row conjugacy) and C/38 (reducible
+regular-perfect incidence bounds), both author proofs awaiting independent
+review. The highest-information follow-up is an actual finite Burau image
+theorem supplying projective transitivity, not another fixed-field scan.
+C/36 guards against using Kaliman connectivity in an unchanged quartic
+pencil. Claude's new contractible/end-topology packet is separate author
+work; it is not automatically a proof or a decision procedure.
+
+The independent Sage count oracle for C/37 uses the installed command
+`sage research/frontier-global-20260920/C/check_hermitian_euler.py`.
+This installation does not support `sage -python`. Exact tests check
+s=2,3,4,5 and the F4 marked conjugacy, not orbit fullness in all fields.
+
 For a hypothetical noninvertible Keller map, use its **complete** nonproper
 divisor `D=union h_i`, not a selected component in isolation. Each component
 has normalization `A1`; all meet the same target point at infinity. In the

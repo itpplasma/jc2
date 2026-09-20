@@ -426,6 +426,15 @@ Connectivity exclusions need that pencil transport; C/35 is unaffected.
   the actual marked curve adapter; it needs no C4 calculation for q>=3.
   This strictly supersedes repeating individual large Burau C4 tests as a
   source-exclusion task. Proper vector orbits are not covered automatically.
+  C/37 extends the author Euler argument to full Hermitian projective strata
+  and every finite transitive refinement. The F4 isotropic degree-nine
+  boundary is explicitly conjugate to reviewed C/24 at modulus three;
+  its rational C4 character excludes every refinement, including degree 27.
+  Actual finite Burau image/transitivity beyond these checked parameters
+  remains a separate gap; preserving a Hermitian form is insufficient.
+  C/38 extends the regular-perfect Euler bounds to reducible complete
+  divisors with explicit active/inactive meridians and incidence assignments.
+  It does not force the needed incidence inequality universally.
   C/31 derives exact local retention counts and a source Euler test at
   author scope; its quartic specialization depends on the local transport.
   No inference from quotient fingerprints alone.
