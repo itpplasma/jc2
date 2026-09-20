@@ -4332,17 +4332,18 @@ nodes:
 
 
 - id: R30_NATIVE_MATE_PENCIL_SOURCE_BRIDGE
-  status: AUTHOR-PROOF
-  review: research/r30-general-polar-rules/109-native-pencil-cutoff-review/109-native-pencil-cutoff-review.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/109-native-pencil-cutoff-review/review-20260920-luna-native-mate-pencil-source-bridge.md
   lane: R27-A
   statement: Construct a complete fixed-source native mate pencil from the original polynomial source, with a source-degree cutoff and exact rational-versus-polynomial descent criterion.
-  result: The author construction uses an invertible shear, a monic generic-fiber equation, the cutoff B=2D^2-D, and an affine C[z] pencil whose deleted constant column has full rational rank on the submersion locus. Exact controls classify polynomial, rational-only, and no-rational-mate examples without a guessed mate-degree cap.
-  boundary: Luna review 109 repairs the constant-field injectivity step and validates the listed interfaces at their stated hypotheses. It does not prove a nonzero target class for every source, arbitrary RNS coverage, or unrestricted JC2.
+  result: The fixed-source construction uses an invertible shear, a monic generic-fiber equation, the cutoff B=2D^2-D, and an affine C[z] pencil whose deleted constant column has full rational rank on the submersion locus. Luna Max independently passes the finite-pencil, cutoff, target-class, and polynomial-descent interfaces after repairing the localization-to-a-field injectivity step. Exact controls classify polynomial, rational-only, and no-rational-mate examples without a guessed mate-degree cap.
+  boundary: This is an independently reviewed fixed-source result. It does not prove a nonzero target class for every source, arbitrary RNS coverage, or unrestricted JC2; the source-to-canonical-chart and target-nonvanishing bridge remain open.
   files:
   - research/r30-general-polar-rules/native-mate-pencil-and-source-bridge-20260919.md
   - research/r30-general-polar-rules/native_mate_pencil.py
   - research/r30-general-polar-rules/check_native_mate_pencil.py
   - research/r30-general-polar-rules/verification_native_mate_pencil.json
+  - research/r30-general-polar-rules/109-native-pencil-cutoff-review/review-20260920-luna-native-mate-pencil-source-bridge.md
   checker: research/r30-general-polar-rules/check_native_mate_pencil.py
 
 - id: R30_INTRINSIC_TIME_MODULE_CYCLIC_BRIDGE

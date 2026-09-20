@@ -108,7 +108,7 @@ Live subroutes:
   in `research/r30-general-polar-rules/frontier-trace-lattice-20260920/01-filtered-codifferent-author.md`:
   finite-DVR codifferent identities survive, but the proposed source-to-normalization contraction fails: Keller derivations preserve `B`, not the
   finite normalization automatically. Do not reopen that inference without
-  a genuine source adapter and an infinity balance.
+  a genuine source adapter and an infinity balance. The fixed-source native mate-pencil/cutoff interface now has an independent scoped pass, but its source-uniform target nonvanishing bridge remains open.
 
 A universal theorem ruling out all missing valuations is much more valuable
 than further casework.
