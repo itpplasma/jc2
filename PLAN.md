@@ -106,10 +106,12 @@ obstruction. Analyze that exact class, not a known solvable kernel, raw
 stability, higher operator order, or another interpolation.
 
 Astra 16 now supplies an independently reviewed localized countercontrol:
-smooth/irreducible localized fibres, finite-free saturation and Euler number
-one can coexist with a nonzero complete moment. Its exact failure is the
-polynomial-plane/retained-sheet bridge, and the undeleted collision fibre is
-singular; do not treat it as an actual-source obstruction.
+after the stated deletions, the finite-free normalization, irreducible fibre
+claims and Euler number one coexist with a nonzero complete moment. The
+undeleted model has an explicit collision singularity, so smoothness of every
+localized fibre is not promoted as an input theorem. Its exact failure is the
+polynomial-plane/retained-sheet bridge; do not treat it as an actual-source
+obstruction.
 
 Entry conditions: preserve ordinary versus reflexive fractional products,
 complete unramified missing points, all residue fields, and the precise

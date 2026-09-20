@@ -8803,9 +8803,9 @@ nodes:
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor-luna-review.md
   lane: E
-  statement: A localized exact-Jacobian source can have smooth irreducible localized P-fibres, finite-free saturated coefficient intersections, Euler characteristic one, and a nonzero complete weighted moment.
-  result: The displayed Laurent construction and collision residue pass at scope, so all-fibre/Euler-characteristic data alone do not force the moment to vanish.
-  boundary: The source is not C[x,y], has nonconstant units, loses retained sheets over u=0, and has a singular undeleted fibre at the collision value. Membership in the complete bounded module and the full multiplier-quotient implication remain conditional.
+  statement: A localized exact-Jacobian source has the displayed finite-free normalization, irreducible fibres and nonzero complete weighted moment after the stated deletions, while its undeleted model has an explicit collision singularity.
+  result: The Laurent formulas and collision residue pass at scope; after deleting the singular u=0 locus, the control is compatible with the proposed fibre/Euler adapter, but all-fibre smoothness is not an input theorem.
+  boundary: The source is not C[x,y], has nonconstant units, loses retained sheets over u=0, and its undeleted fibre at the collision value is singular. Membership in the complete bounded module and the full multiplier-quotient implication remain conditional.
   files:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor.md
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor-luna-review.md

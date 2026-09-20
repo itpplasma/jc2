@@ -4714,8 +4714,9 @@ mechanism candidate; C0/14 is chiefly a no-go against a weak E mechanism.
 
 The Astra 16 localized construction has an independent `PASS-WITH-SCOPE /
 REPAIR`. Its Laurent exact-Jacobian map has finite-free rank-two normalization,
-localized smooth irreducible fibres away from the explicitly identified
-collision, and a nonzero weighted moment. It kills the adapter
+irreducible fibres and a nonzero weighted moment after the stated deletions;
+the undeleted model has an explicitly identified collision singularity. It
+kills the adapter
 "all-fibre/Euler-characteristic data force moment zero". The source has
 nonconstant units, loses retained sheets over `u=0`, and the undeleted fibre at
 the collision is singular; no whole-plane or JC2 implication follows. See
