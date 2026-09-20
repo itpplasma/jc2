@@ -36,6 +36,10 @@ No intermediate milestone is the objective.
    arbitrary-depth shadow is now independently reviewed as a fixed-family
    non-Keller control; it rules out only bounded-depth native closers, not a
    degree-dependent last-row theorem or the submersion-coupled route.
+   The broader arbitrary-depth native saturation identity is independently
+   reviewed at general `k` through fresh `k=3`, `N=1,2` controls. It confirms
+   that mate-degree-independent finite-depth closure is unavailable; it does
+   not supply a Keller/source-submersion obstruction.
    The multiple-root residual-jet filter is also independently reviewed at
    reduced/local scope: `ell=0,1` weighted budgets and the sharp `(2,1,3)`
    double-root control pass after a non-vacuous checker repair. The literal

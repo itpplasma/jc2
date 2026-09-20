@@ -723,6 +723,14 @@ the obstruction to every `q=3`, `ell` in `{0,1}` RNS source, or proving a
 degree-dependent last-row theorem. The control remains non-Keller and does not
 close q=3.
 
+The general native saturation packet is now independently reviewed as well.
+Fresh `k=3`, `N=1,2` exact Jacobian identities and orders pass, together with
+the existing `k=2` controls. The integral construction therefore supplies
+arbitrarily deep finite reduced agreement as mate degree grows. This is a
+non-Keller stress-test hierarchy: it rules out only mate-degree-independent
+finite-depth closers, not a degree-dependent theorem or a source-submersion
+contradiction.
+
 The same-day Luna Max audit of packet 07 passes the `ell=0/1` weighted-chain,
 internal-resonance, and collision-budget classification, including the sharp
 `(e,ell,q)=(2,1,3)` double-root control. It also repairs the checker’s vacuous

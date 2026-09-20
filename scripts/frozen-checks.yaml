@@ -692,6 +692,20 @@ R24_GLOBAL_POLYNOMIAL_APPROXIMATE_ROOT:
     research/r24-common-prefix/review-20260920-luna-global-polynomial-approximate-root.md: c2ae9616ea6bc32d6f46edeb677225bf1bcd835abccce82be44b5c367b7a9db6
   provenance: luna-independent-review
   result: PASS
+R24_NATIVE_ARBITRARY_DEPTH_SATURATION:
+  cap_seconds: 300
+  command:
+  - python3 research/r24-common-prefix/review_20260919_sonnet_native_arbitrary_depth_saturation.py
+  cwd: .
+  date: '2026-09-20'
+  expect: ALL CHECKS PASS
+  files:
+    research/r24-common-prefix/07-native-arbitrary-depth-saturation.md: 1b15668a7880e864e331c6c3f97d59eedd05e0519c98720805b840f9cd960ad3
+    research/r24-common-prefix/review-20260919-sonnet-native-arbitrary-depth-saturation.md: accfa7bdb9cb5bc37e7f011c6107c33de0662374dd5bbdcf61c7e7c574879414
+    research/r24-common-prefix/review_20260919_sonnet_native_arbitrary_depth_saturation.py: 0e3f2e55ff919ab1bd25026514340c5ca8c60e49d91b9409bbe4e88c8f48b062
+    research/r24-common-prefix/review-20260920-luna-native-arbitrary-depth-saturation.md: acb87adf94b6b7b8166254f12f2fa01c212802a9521845dad9a4cc8a16f0701f
+  provenance: luna-independent-review
+  result: PASS
 R24_TERMINAL_TRANSVERSE_RECURRENCE:
   cap_seconds: 900
   command:

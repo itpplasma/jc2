@@ -1355,19 +1355,20 @@ nodes:
   - research/r24-common-prefix/review-20260920-luna-resonance-total-defect-correction.md
 
 - id: R24_NATIVE_ARBITRARY_DEPTH_SATURATION
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R27-A
   owner: master
-  review: pending
+  review: research/r24-common-prefix/review-20260920-luna-native-arbitrary-depth-saturation.md
   cross_model_review: research/r24-common-prefix/review-20260919-sonnet-native-arbitrary-depth-saturation.md
   depends_on: [R24_RESONANCE_TOTAL_DEFECT_CORRECTION]
   statement: "For H=y^k(x^2y-1), P=H^r+lambda x, explicit polynomial mates Q_N in growing literal rectangles have nonzero reduced-chart residual class and satisfy the full reduced Keller equation to order 2k(N+2)-2."
-  result: "Arbitrarily deep finite reduced-chart agreement is possible as mate degree grows; no failure bound depending only on fixed P, Delta, r and C[W]/(g), independently of mate degree, can be universal."
-  boundary: "Every finite Q_N has an explicit nonconstant global Jacobian defect; these are controls, not Keller pairs."
+  result: "Luna Max independently passes the general-k closed-form Jacobian identity, Lagrange-inversion coefficient/order calculation, and the k=3 depth-1/2 controls; the existing q3 shadow checker also passes 39 assertions. Arbitrarily deep finite reduced-chart agreement is possible as mate degree grows, so no failure bound depending only on fixed P, Delta, r and C[W]/(g), independently of mate degree, can be universal."
+  boundary: "Every finite Q_N has an explicit nonconstant global Jacobian defect; these are stress-test controls, not Keller pairs. The result does not give a source-submersion theorem, native exclusion, or JC2."
   files:
   - research/r24-common-prefix/07-native-arbitrary-depth-saturation.md
   - research/r24-common-prefix/review-20260919-sonnet-native-arbitrary-depth-saturation.md
   - research/r24-common-prefix/review_20260919_sonnet_native_arbitrary_depth_saturation.py
+  - research/r24-common-prefix/review-20260920-luna-native-arbitrary-depth-saturation.md
 
 - id: R24_NATIVE_ALL_FACE_SATURATION
   status: AUTHOR-PROOF
