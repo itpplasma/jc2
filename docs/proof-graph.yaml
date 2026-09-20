@@ -1356,10 +1356,10 @@ nodes:
   - research/r24-common-prefix/08-native-all-face-saturation.md
 
 - id: R27_Q3_ARBITRARY_DEPTH_SHADOW
-  status: AUTHOR-PROOF-CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R27-A
   owner: master
-  review: pending
+  review: research/r24-common-prefix/review-20260920-luna-q3-arbitrary-depth-shadow.md
   cross_model_review: research/r24-common-prefix/review-20260919-sonnet-q3-arbitrary-depth-shadow.md
   depends_on:
   - R24_NATIVE_ARBITRARY_DEPTH_SATURATION
@@ -1371,6 +1371,8 @@ nodes:
   - research/r24-common-prefix/check_q3_arbitrary_depth_shadow.py
   - research/r24-common-prefix/review-20260919-sonnet-q3-arbitrary-depth-shadow.md
   - research/r24-common-prefix/review_20260919_sonnet_q3_arbitrary_depth_shadow.py
+  - research/r24-common-prefix/review-20260920-luna-q3-arbitrary-depth-shadow.md
+  - research/r24-common-prefix/review_20260920_luna_q3_arbitrary_depth_shadow.py
 
 - id: R27_Q3_FIRST_BAND_SUBMERSION_EXCLUSION
   status: INDEPENDENT-PASS

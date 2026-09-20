@@ -32,7 +32,10 @@ No intermediate milestone is the objective.
    mixed-sign cases and the `W>=0` slice with nonzero initial Jacobian. The live
    native survivors are the common-power/resonant cancellation chain, `W<0`,
    and genuinely both-polar places. The tempting both-polar leading-form
-   implication is refuted: lower layers can restore valuation zero.
+   implication is refuted: lower layers can restore valuation zero. The q=3
+   arbitrary-depth shadow is now independently reviewed as a fixed-family
+   non-Keller control; it rules out only bounded-depth native closers, not a
+   degree-dependent last-row theorem or the submersion-coupled route.
 
 4. **Proper-power/RNS structure.** M2, signed/coupled RNS and upper-face control
    are real inputs. Repair rigidity proves that fixed-`(P,B)` corrections merely

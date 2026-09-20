@@ -718,6 +718,20 @@ R27_Q3_ARBITRARY_DEPTH_SHADOW:
   provenance: gate-run
   result: PASS
   seconds: 0.97
+R27_Q3_ARBITRARY_DEPTH_SHADOW_LUNA_REVIEW:
+  cap_seconds: 300
+  command:
+  - python3 research/r24-common-prefix/review_20260920_luna_q3_arbitrary_depth_shadow.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_LUNA_INDEPENDENT_Q3_SHADOW
+  files:
+    research/r24-common-prefix/09-q3-arbitrary-depth-shadow-and-submersion-pivot.md: bc39da6af2a4e38e98f763db6e3a24d9269fc173c624f25f3533b345cb19c2dc
+    research/r24-common-prefix/check_q3_arbitrary_depth_shadow.py: 97f6216ab2a882e8f8eeaa38628a6a34ce79ae9619cd78a2bd8d29daaedc4fd5
+    research/r24-common-prefix/review-20260920-luna-q3-arbitrary-depth-shadow.md: ceed9d867034979e526a9cd499f8aefa0e4be57ef398f0e95c1f53f061633870
+    research/r24-common-prefix/review_20260920_luna_q3_arbitrary_depth_shadow.py: dddc7db0bba20c56e2a04cbc4672ed3afd9d62e6c7c158adedd8d4b47c455b97
+  provenance: gate-run
+  result: PASS
 R27_Q3_CENTERED_FIVE_ONE_EXCLUSION:
   cap_seconds: 300
   command:
