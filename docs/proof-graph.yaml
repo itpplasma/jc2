@@ -8826,26 +8826,34 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/07-luna-review-retained-peripheral-orbit.md
 
 - id: UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE
-  status: OPEN
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/09-independent-review-universal-marked-braid-adapter.md
   lane: UNBLOCK-TOPO
   depends_on:
   - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
   - UNBLOCK_20260920_PLANE_BOUNDARY_HOMOLOGY
   - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
   statement: >-
-    Convert an arbitrary admissible Keller nonproper divisor, including all
-    finite singularities and infinity data, into a source-labelled peripheral
-    presentation whose induced finite cover can be checked against the exact
-    retained-orbit component count and the reviewed integral plane-boundary
-    homology formula.
+    For an admissible affine plane nonproper divisor supplied with its full
+    geometric braid factorization, generic finite projection and affine
+    Zariski--van Kampen construct the marked complement group, component
+    meridians, infinity monodromy, and each actual peripheral image Gamma_i.
+    The construction is compatible with the retained-orbit and plane-boundary
+    interfaces on the same marked object.
+  result: >-
+    The full braid factorization, strand paths and labels determine the marked
+    presentation and tracked-strand peripheral generators up to marked
+    isomorphism. Coarse degrees, cycle passports, or resolution graphs alone
+    do not determine these words.
   boundary: >-
-    The source-side C3 component theorem is now AUTHOR-PROOF and the integral
-    boundary theorem is independently reviewed. The remaining universal gap is
-    the target-to-peripheral van Kampen/plumbing adapter: cycle types or
-    anonymous graphs do not determine the actual subgroup inclusions, gluing,
-    or retained labels.
+    The universal gap is no longer construction of the marked adapter. It is
+    the incompatibility theorem: exclude every transitive rho of degree
+    mu>1 with retained labels satisfying C2, C3P, C4 and PB for every
+    admissible one-place/common-slope marked factorization. Singular and
+    infinity data remain part of that universal quantifier.
   files:
+  - research/unblock-round-20260920/boundary-torsion/08-universal-marked-braid-adapter.md
+  - research/unblock-round-20260920/boundary-torsion/09-independent-review-universal-marked-braid-adapter.md
   - research/unblock-round-20260920/boundary-torsion/06-retained-peripheral-orbit-theorem.md
   - research/unblock-round-20260920/boundary-torsion/01-plane-boundary-theorem.md
   - research/unblock-round-20260920/boundary-torsion/02-luna-review-plane-boundary-theorem.md
@@ -8853,6 +8861,7 @@ nodes:
 - id: UNBLOCK_20260920_NONCYCLIC_TRIGONAL_PERIPHERAL_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/boundary-torsion/08-luna-review-noncyclic-degree3.md
+  cross_model_review: research/unblock-round-20260920/boundary-torsion/09-sol-cross-review-noncyclic-degree3.md
   lane: UNBLOCK-TOPO
   depends_on:
   - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
@@ -8873,10 +8882,31 @@ nodes:
     This excludes only the displayed complete divisor (and target-polynomial
     images). It does not compute or constrain the peripheral presentation of
     an arbitrary divisor, a component of a larger nonproper set, or arbitrary
-    nonabelian gluing. The universal target-to-peripheral adapter remains OPEN.
+    nonabelian incompatibility. The full marked adapter is reviewed separately;
+    the universal C contradiction remains OPEN.
   files:
   - research/unblock-round-20260920/boundary-torsion/07-astra-noncyclic-degree3.md
   - research/unblock-round-20260920/boundary-torsion/08-luna-review-noncyclic-degree3.md
+  - research/unblock-round-20260920/boundary-torsion/09-sol-cross-review-noncyclic-degree3.md
+
+- id: UNBLOCK_20260920_FILLED_END_SPHERE_CONSUMER
+  status: AUTHOR-PROOF-CONDITIONAL
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MONODROMY_BOUNDARY_HOMOLOGY_BRIDGE
+  - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
+  statement: >-
+    If the full source-labelled peripheral filling is identified relative to
+    the standard product end of the actual source A2, the resulting filled
+    boundary is S3. This is a conditional consumer of a relative end
+    identification, not a consequence of contractibility or homology alone.
+  boundary: >-
+    The source-to-filled-end relative product identification is unproved; PB
+    controls first homology but not the boundary fundamental group or
+    diffeomorphism type. No C or JC2 closure follows.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/10-filled-end-sphere-candidate.md
 
 - id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR
   status: INDEPENDENT-PASS-WITH-SCOPE

@@ -100,12 +100,16 @@ Live C obligations:
   Keller source with its complete nonproper divisor, finite-open etale cover,
   actual peripheral circle-bundle group, and retained labels, irreducible
   source components are exactly the retained Gamma_i-orbits. It is not a
-  coarse-passport theorem; the target-to-peripheral presentation/gluing adapter
-  for arbitrary singular, multi-component, and infinity data remains open;
-- the remaining universal bridge is now explicit target-to-peripheral
-  computation: build the actual inclusion of every peripheral group into
-  pi_1(A^2\S_F), with singular/infinity gluing and retained labels, from
-  Zariski--van Kampen/plumbing data;
+  coarse-passport theorem;
+- the full marked target-to-peripheral adapter is now independently reviewed:
+  generic finite projection plus the complete geometric braid factorization
+  constructs the marked complement group, component meridians, infinity
+  monodromy and each actual Gamma_i. Full strand paths and labels are
+  essential; coarse passports and resolution graphs do not suffice;
+- the remaining universal C theorem is source-labelled incompatibility:
+  exclude every transitive rho of degree mu>1 with retained labels satisfying
+  C2, C3P, C4 and PB for every admissible one-place/common-slope marked
+  factorization;
 - cover projection degree at least three and genuinely noncyclic braid images,
   multiple components, and infinity. The reviewed cyclic-braid adapter closes
   every common-power monic projection sector but is not universal.
@@ -113,16 +117,18 @@ Live C obligations:
   calibration pending fresh Luna review. The quadratic-projection sector now
   has an INDEPENDENT-PASS-WITH-SCOPE: under the literal irreducible monic
   quadratic and meridian-preserving link-group hypotheses, LF excludes every
-  covering degree mu>1. Neither packet supplies the missing arbitrary-source
-  target-to-peripheral adapter;
+  covering degree mu>1. Neither packet supplies the universal marked
+  incompatibility theorem;
 - do not promote determinant/torsion growth as a universal mechanism. Plane
   boundary homology makes torsion redundant at maximal source rank, and graph-
   manifold covers can lose torsion periodically.
 
-The universal statement “every admissible nonabelian passport violates
-C1--C5” remains OPEN. What is no longer open conceptually is the source-side
-C3 component count or C5 boundary homology; the live red theorem is the
-source-faithful target-to-peripheral presentation/gluing adapter.
+The universal statement “every admissible nonabelian marked factorization
+violates C1--C5” remains OPEN. What is no longer open conceptually is the
+source-side C3 component count, C5 boundary homology, or construction of the
+marked peripheral object; the live red theorem is the source-labelled
+incompatibility itself. The filled-end sphere note is only a conditional
+consumer because the relative source-end identification is unproved.
 
 ## B: fibre periods
 

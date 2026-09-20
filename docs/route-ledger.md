@@ -5103,6 +5103,9 @@ The Astra packet
 `research/unblock-round-20260920/boundary-torsion/07-astra-noncyclic-degree3.md`
 has two independent fresh Luna reviews recorded in
 `research/unblock-round-20260920/boundary-torsion/08-luna-review-noncyclic-degree3.md`.
+The cross-model Sol review
+`research/unblock-round-20260920/boundary-torsion/09-sol-cross-review-noncyclic-degree3.md`
+independently passes the same calculation and exact complete-divisor scope.
 For the explicit curve
 `v^3-3u^2v-u^4-u^2=0`, with marked factors `A^2`, `B^2`, `(AB)^2`, the
 affine van-Kampen quotient is `Z`, all meridians agree, and the affine
@@ -5116,4 +5119,24 @@ curve.
 This is a scoped noncyclic control, not the universal C adapter. It does not
 cover a component of a larger nonproper divisor, arbitrary marked
 van-Kampen/plumbing data, or arbitrary nonabelian peripheral images. The
-remaining C red is still the source-faithful target-to-peripheral adapter.
+remaining C red was the source-faithful target-to-peripheral adapter at this
+packet's scope; the full marked adapter is promoted in the following update.
+
+## Marked braid adapter promoted (20 September 2026)
+
+The synthesis
+`research/unblock-round-20260920/boundary-torsion/08-universal-marked-braid-adapter.md`
+has an independent applicability pass in
+`research/unblock-round-20260920/boundary-torsion/09-independent-review-universal-marked-braid-adapter.md`.
+For a full geometric braid factorization of an admissible affine divisor,
+generic finite projection and affine Zariski--van Kampen determine the marked
+complement presentation, component meridians, infinity monodromy, and the
+tracked-strand peripheral images `Gamma_i`, up to marked isomorphism. This
+does not follow from a coarse passport, degrees, or a resolution graph.
+
+Accordingly the C red is retargeted: the adapter is no longer the blocker.
+The live theorem is to exclude every transitive degree-`mu>1` representation
+with retained labels satisfying C2, C3P, C4 and PB for every admissible
+one-place/common-slope marked factorization. The filled-end sphere note
+`boundary-torsion/10-filled-end-sphere-candidate.md` remains only a conditional
+consumer because the relative source-end identification is unproved.
