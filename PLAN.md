@@ -10,13 +10,26 @@ counterexample. This file is the live task queue; evidence status lives in
 
 This is a focused unblock phase. Only two mathematical lanes are active:
 
-1. **B0 — finite cusp/contact RNS route (primary).**
-2. **C — source-faithful nonabelian complement/gluing.**
+1. **C — source-faithful nonabelian complement/gluing (primary).**
+2. **B0 — finite cusp/contact RNS route (support/fallback).**
+
+The retarget is evidence-driven. The irreducible coprime nodal m'=1 class is
+now independently excluded by Nori plus the reviewed abelian-complement
+theorem, and the two-component torus-link family is excluded for every k and
+covering degree under its marked source adapter. In contrast, hostile B0
+controls show that its remaining adjunction sign cannot follow from one-factor,
+boundary-degree, or any fixed finite Keller-jet argument; it requires a
+JC2-strength global whole-plane mechanism.
+
+Use B0 when it supplies source-boundary, ramification, infinity, or
+factor-incidence constraints to C, or when a genuinely global Keller identity
+appears. Do not restart local/contact-coefficient discovery merely because B0
+has a compact formula.
 
 B (fibre periods), C0 (trace/source primitive), E (whole-plane weighted
 obstruction), and D0 (counterexample construction) remain documented and
 protected, but are parked: do not start broad discovery or queue new work in
-those lanes until B0 or C reaches a reviewed checkpoint.
+those lanes until C or global-B0 reaches a reviewed checkpoint.
 
 No author packet, exact script, or Opus report promotes a claim. Fresh Luna
 scope review is required before load-bearing use; cross-model review gates
@@ -251,6 +264,42 @@ source-side C3 component count, C5 boundary homology, or construction of the
 marked peripheral object; the live red theorem is the source-labelled
 incompatibility itself. The filled-end sphere note is only a conditional
 consumer because the relative source-end identification is unproved.
+
+### Current C frontier after Nori and all-k torus-link exclusions
+
+The reviewed C exclusions now remove:
+
+- complete irreducible coprime-degree one-place nodal `m'=1` divisors, at
+  every covering degree;
+- every complete marked torus-link divisor
+  `(v-u^k)(v+u^k)=0`, `k>=2`, at every covering degree;
+- the previously reviewed abelian, quasi-homogeneous, cyclic/common-power,
+  quadratic/link-group and scoped noncyclic sectors.
+
+A surviving counterexample must therefore use genuinely harder geometry:
+non-nodal singularities with enough finite resolution cost, multiple components
+outside the torus-link/common-power classes, `m'>1`/nonprimitive infinity
+data, or a combination of these.
+
+The primary theorem is now the universal source-labelled incompatibility:
+
+    admissible Jelonek--Chau marked divisor
+      + transitive mu>1 cover
+      + C2/C3P/C4/PB
+      => contradiction.
+
+Preferred mechanisms, in order:
+
+1. prove a uniform positive intersection-form/rank deficit for every remaining
+   admissible nontrivial cover;
+2. prove the relative source-end identification needed to make the filled
+   boundary `Z_rho=S3`, then show every nontrivial retained/missing filling is
+   not `S3`;
+3. sharpen the Nori/resolution-cost argument to multi-component, `m'>1`, or
+   non-nodal singularities using the marked Newton/splice tree.
+
+Do not spend effort enumerating already-excluded nodal families or rebuilding
+the marked braid adapter.
 
 ## B: fibre periods
 
