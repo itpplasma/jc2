@@ -2825,10 +2825,11 @@ R30_Y2_SIGNED_FACTOR_BALANCE:
   date: '2026-09-20'
   expect: PASS_SCOPED_SIGNED_FACTOR_BALANCE
   files:
-    research/r30-general-polar-rules/frontier-essential-jets-20260920/17-astra-signed-factor-balance.md: 83b45de125fbef9131b6c5bcddf3917a5bce01ac723d30807246b18033ba814e
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/17-astra-signed-factor-balance.md: 6a6c9cb949f9a2a20d49d19d13643d0f4134fc08defb60c12f22b6f40c22ef6b
     research/r30-general-polar-rules/frontier-essential-jets-20260920/check_signed_factor_balance.py: f038108303540414be730bf5aab90b7988dcd842037bf1736ff3f693a703d499
     research/r30-general-polar-rules/frontier-essential-jets-20260920/17-signed-factor-balance-receipt.json: ff114bcdc9b1cc49114bf8e9cfc527638a85bff92fb7dea98894533ba5719ae4
     research/r30-general-polar-rules/frontier-essential-jets-20260920/17-astra-signed-factor-balance-luna-review.md: 574e7109422d391793158fa7c05907eb8f0311328129b51d7f0ec17897ed33cf
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/17-signed-factor-balance-luna-review-20260920.md: bde8cfe953a5bb38872ceaaa558f26e2bb42ca87e9b4372a3218d9957f28af2f
   provenance: gate-run
   result: PASS
 

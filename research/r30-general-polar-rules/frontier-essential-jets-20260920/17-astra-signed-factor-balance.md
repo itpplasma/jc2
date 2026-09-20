@@ -98,7 +98,10 @@ the generic pullback \(h(P,Q)\) is squarefree in \(B\), has boundary order four,
 and its irreducible factors satisfy (A). After choosing a smooth completion and
 the signed divisor above, its principal-divisor identity is (A'). This is only
 a scoped surface lemma; it does not assert that such a pair exists or that the
-signed balance is impossible.
+signed balance is impossible. In the completed identity, each
+\(\overline{V(\rho_i)}\) means the closure of the effective zero divisor on
+\(X=Y\setminus E\), with \(\overline E\) excluded; all signed \(E\)-orders
+are aggregated in the displayed \(4[\overline E]\) term.
 
 ## First unsupported implication
 

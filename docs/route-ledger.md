@@ -2745,10 +2745,12 @@ E-orders summing to four.
 The original divisor-class equation was not sufficiently specified: Luna
 rejected it because the completion and signed infinity divisor were absent.
 The author note now repairs it by choosing a smooth completion and defining a
-fully signed infinity term. Review is **FAIL WITH SCOPE**: retain only the
-order-four/squarefree survivor class. The signed partitions, conductor,
-branch-switching, infinity realization, and source-global exclusion remain
-open.
+fully signed infinity term. Fresh Luna review is **PASS WITH SCOPE** for the
+order-four/squarefree core and the repaired identity, provided each
+factor-zero closure excludes `E` and all signed `E`-orders are aggregated in
+the `4[E]` term. The signed partitions, conductor, branch-switching, infinity
+realization, and source-global exclusion remain open; the historical failed
+review is retained as the record for the unrepaired wording.
 
 ## Y2 residual HK conductors (Luna review)
 
