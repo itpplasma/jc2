@@ -4826,6 +4826,17 @@ all-`f_i=1` branch. No B0 or JC2 closure follows.
   completed-local-cover hypotheses; generic DVR data alone do not supply it.
   The all-`f_i=1` relation `rho(m_alpha)^I=1` is valid at clean points. No
   upper ramification/contact bound or B0 closure follows.
+- **B0 forced contact degree drop — SCOPE-REPAIR.** Packet B0/38 has Luna's
+  independent review in `B0/40-independent-review-forced-contact-degree-drop.md`
+  and Sol's cross-model repair in
+  `B0/41-sol-cross-review-forced-contact-degree-drop.md`. Conditional on the
+  exact source-pinned Chau leading-coefficient ratio for every component,
+  `lc(q_alpha)^r=beta^r*lc(p_alpha)^s` and
+  `deg(q_alpha^r-beta^r*p_alpha^s)<=m'_alpha*r*s-1` hold componentwise.
+  The target-side control B0/39 attains one lost degree, so no stronger
+  aggregate deficit follows from degrees and one-place geometry alone. The
+  live target is `D<=mu-2` (or an equivalent source/RNS contradiction), not
+  another compatible one-degree loss.
 - **B0/28 constant-content lemma — REVIEWED CONTROL.** The logarithmic
   splitting/control passes at scope. Its Rees determinant does not supply
   the separate unit-entry/nonnegative-lattice hypotheses and is not a
@@ -5140,3 +5151,33 @@ with retained labels satisfying C2, C3P, C4 and PB for every admissible
 one-place/common-slope marked factorization. The filled-end sphere note
 `boundary-torsion/10-filled-end-sphere-candidate.md` remains only a conditional
 consumer because the relative source-end identification is unproved.
+
+## B0 generic-centre degree drop (20 September 2026)
+
+The generic-centre exclusion in B0/35 has an independent pass in B0/36. For
+`mu>1`, some zero-fibre component has `f_i>1`, so the reviewed finite
+ramification budget is nonzero. At author scope B0/36's exact-contact packet
+makes every finite contact clean and transverse and proves
+
+    B=D=sum_alpha m_alpha*d_alpha,
+    R_fin=sum_alpha kappa_alpha*d_alpha.
+
+The forced-degree packet B0/38 has an independent reconstruction in B0/40.
+The literal RNS top forms and Chau's shared leading coefficients give
+
+    lc(q_alpha)^r=beta^r lc(p_alpha)^s,
+    d_alpha<=m'_alpha*r*s-1
+
+for every actual nonproper component. Hence raw capacity equality is
+impossible on every component. B0/39 is an exact target control attaining the
+one-degree deficit on proper one-place parametrizations with the same leading
+data; a stronger deficit cannot follow from target Chau geometry alone.
+
+The live terminal B0 theorem is now
+
+    D=sum_alpha m_alpha*d_alpha<=mu-2,
+
+or an equivalent contradiction such as `R_fin=0`. It must use additional
+same-source literal Keller/RNS structure, plausibly a simultaneous
+next-coefficient/common-prefix relation across all contact polynomials.
+Another componentwise loss compatible with `D>=mu-1` is not a closer.

@@ -9508,22 +9508,100 @@ nodes:
   - research/frontier-parallel-20260920/B0/35-sol-cross-review-finite-contact-repair.md
 
 - id: B0_20260920_CUSP_ALL_FI1_BRANCH
-  status: OPEN
-  review: research/frontier-parallel-20260920/B0/32-luna-review-contact-budget.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/36-independent-review-generic-centre-all-fi1.md
   lane: B0
   depends_on: [B0_20260920_CUSP_NONPROPER_RAMIFICATION_AUTHOR]
-  statement: In the all-f_i=1 branch, classify the actual unit lattice on each
-    normalized cusp component and use it to exclude the branch or derive a
-    source-global contradiction. The reviewed Astra lemma gives a nonconstant
-    cross-component unit on every maximal-degree factor and at least
-    min(r,s) finite missing parameters.
-  boundary: The unit lattice lower bound does not force L_i=0 and does not give an
-    upper finite contact budget. The localized Jacobian-one control has the same
-    all-f_i=1 unit pattern. A universal RNS/Keller exclusion remains open.
+  statement: >-
+    After a generic legal RNS recentering, the translated cusp meets every
+    nonproper component at a finite smooth transverse point. If every f_i=1,
+    the restricted pullback is a disjoint union of mu trivial sheets, so all
+    component meridians act trivially; normal generation and transitivity
+    force mu=1. Hence a non-birational survivor has some f_i>1.
+  result: The all-degree-one split branch is excluded and R_fin>=1.
+  boundary: >-
+    The factorization and f_i may change under recentering. This gives no
+    upper ramification bound and does not close the surviving f_i>1 branch.
   files:
   - research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md
   - research/frontier-parallel-20260920/B0/31-astra-contact-budget.md
   - research/frontier-parallel-20260920/B0/32-luna-review-contact-budget.md
+  - research/frontier-parallel-20260920/B0/35-generic-centre-all-fi1-exclusion.md
+  - research/frontier-parallel-20260920/B0/36-independent-review-generic-centre-all-fi1.md
+
+- id: B0_20260920_CUSP_FORCED_CONTACT_DROP
+  status: SCOPE-REPAIR
+  review: research/frontier-parallel-20260920/B0/40-independent-review-forced-contact-degree-drop.md
+  cross_model_review: research/frontier-parallel-20260920/B0/41-sol-cross-review-forced-contact-degree-drop.md
+  lane: B0
+  depends_on:
+  - B0_20260920_CUSP_FINITE_CONTACT_BUDGET
+  statement: >-
+    Conditional on the source-pinned Chau leading-coefficient ratio for every
+    actual nonproper component, the literal RNS top forms force
+    lc(q_alpha)^r=beta^r*lc(p_alpha)^s and hence
+    deg(q_alpha^r-beta^r*p_alpha^s)<=m'_alpha*r*s-1 componentwise.
+  result: >-
+    Luna independently reconstructs the source-frame top forms, normalization
+    factorization, coefficient cancellation, nonzero contact polynomial and
+    legal recentering. The exact target-side control B0/39 shows that a
+    one-degree deficit is sharp under degrees and one-place geometry alone.
+  boundary: >-
+    Sol identifies the load-bearing citation repair: B0/33--36 record degree
+    pairs but not, by themselves, the stronger source-pinned coefficient ratio.
+    Even after that clause is supplied, the one-degree loss is compatible with
+    D>=mu-1; the next target is D<=mu-2 or an equivalent aggregate/source
+    contradiction. No B0 or JC2 closure follows.
+  files:
+  - research/frontier-parallel-20260920/B0/38-forced-contact-degree-drop.md
+  - research/frontier-parallel-20260920/B0/39-one-degree-drop-sharp-control.md
+  - research/frontier-parallel-20260920/B0/40-independent-review-forced-contact-degree-drop.md
+  - research/frontier-parallel-20260920/B0/41-sol-cross-review-forced-contact-degree-drop.md
+
+- id: B0_20260920_GENERIC_CONTACT_SATURATION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: B0
+  depends_on:
+  - B0_20260920_CUSP_FINITE_CONTACT_BUDGET
+  - B0_20260920_CUSP_ALL_FI1_BRANCH
+  statement: >-
+    A generic legal centre avoids the horizontal branch and exceptional tame
+    loci, so every finite contact has I=1 and the boundary ledger is exact:
+    B=sum m_alpha*d_alpha, R_fin=sum kappa_alpha*d_alpha, and
+    n_fin=sum F_alpha*d_alpha. Conditionally on the Suzuki--Gavrilov packet,
+    lambda_0(T)=0.
+  boundary: >-
+    The identities are compatible with all reviewed lower budgets. The
+    Suzuki--Gavrilov interpretation retains its separate review gate.
+  files:
+  - research/frontier-parallel-20260920/B0/34-suzuki-gavrilov-weighted-contact-budget.md
+  - research/frontier-parallel-20260920/B0/36-generic-centre-exact-contact-boundary.md
+
+- id: B0_20260920_FORCED_CONTACT_DEGREE_DROP
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/40-independent-review-forced-contact-degree-drop.md
+  lane: B0
+  depends_on:
+  - B0_20260920_CUSP_FINITE_CONTACT_BUDGET
+  - B0_20260920_GENERIC_CONTACT_SATURATION
+  statement: >-
+    The literal RNS top forms and Chau's common component leading
+    coefficients imply lc(q_alpha)^r=beta^r*lc(p_alpha)^s after passage to
+    every proper normalization parametrization. Hence
+    deg(q_alpha^r-beta^r*p_alpha^s)<=m'_alpha*r*s-1 for every actual
+    nonproper component.
+  result: >-
+    Equality in the raw contact capacity is impossible componentwise, giving
+    D<=r*s*sum(m_alpha*m'_alpha)-sum(m_alpha).
+  boundary: >-
+    The one-degree deficit is target-sharp. The terminal open theorem is
+    D<=mu-2, or an equivalent contradiction, from additional same-source
+    literal Keller/RNS structure.
+  files:
+  - research/frontier-parallel-20260920/B0/38-forced-contact-degree-drop.md
+  - research/frontier-parallel-20260920/B0/39-one-degree-drop-sharp-control.md
+  - research/frontier-parallel-20260920/B0/40-independent-review-forced-contact-degree-drop.md
 
 - id: B0_20260920_PERIOD_MULTIPLACE_CLASSIFICATION
   status: OPEN

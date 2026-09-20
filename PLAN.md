@@ -61,15 +61,40 @@ using the actual one-place-at-infinity parametrization, with
 `I_fin(D_alpha,C_beta)=deg(q_alpha^r-beta^r*p_alpha^s)<=m'_alpha*r*s`.
 The clean-point base-change formula is usable only after the explicit tame
 completed-local-cover hypotheses in the scope repair; generic DVR data alone
-do not justify `w^e=t^I`. The next target is an RNS-specific degree drop,
-singular-gluing/divisibility pattern, or source-global unit-lattice inequality.
-If the strict inequality fails, classify equality survivors exactly.
+do not justify `w^e=t^I`.
 
-Next obligation A3: treat the all-`f_i=1` branch separately. Do not infer an
-`f_i>1` component from `mu>1`. The reviewed unit-lattice lemma now gives a
-nonconstant cross-component unit on each maximal-degree factor and at least
-`min(r,s)` finite missing parameters, but does not force a contradiction; the
-remaining target is `L_i=0` for some factor or an upper contact bound.
+The generic-centre theorem is independently passed: if `mu>1`, the branch
+`f_i=1` for every zero-fibre component is impossible. Thus some `f_i>1` and
+`R_fin>=1`. At author scope the same generic centre makes every finite contact
+clean and transverse and gives
+
+    B=D=sum_alpha m_alpha d_alpha,
+    R_fin=sum_alpha kappa_alpha d_alpha,
+    d_alpha=deg(q_alpha^r-beta^r p_alpha^s).
+
+The forced contact degree drop is now independently passed. The literal RNS
+common top form plus Chau's shared component coefficients give, for every
+actual nonproper component,
+
+    lc(q_alpha)^r=beta^r lc(p_alpha)^s,
+    d_alpha<=m'_alpha*r*s-1.
+
+Sol's cross-model audit identifies the exact citation repair: B0/33--36 record
+the component degree pairs, but promotion of this drop requires the source-
+pinned Chau clause that every component's leading coefficients preserve the
+weighted ratio. The normalization cancellation and the one-degree conclusion
+are valid once that clause is stated with its hypotheses.
+
+An exact one-place target control attains this one-degree loss on arbitrarily
+many same-slope components. Therefore the only terminal B0 task is to use
+additional same-source literal Keller/RNS structure to prove
+
+    D=sum_alpha m_alpha d_alpha<=mu-2,
+
+or an equivalent contradiction such as `R_fin=0`. Another compatible
+componentwise loss is not enough. The intended attack is a simultaneous
+next-coefficient/common-prefix theorem across all `G_alpha`, followed by
+vertical review of the complete chain.
 
 The reviewed suffix is:
 
