@@ -6839,6 +6839,28 @@ blocked_inferences:
   - research/r30-general-polar-rules/frontier-semigroup-gap-20260920/05-chebyshev-rigidity-of-the-surviving-a-series.md
   - research/r30-general-polar-rules/frontier-semigroup-gap-20260920/semigroup-gap-packet-luna-review.md
 
+- id: R30_RNS_SATURATED_SEED_POISSON_CONTENT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: controller-routed Luna review of Astra saturated-seed packet, 20 September 2026
+  lane: R30-B0
+  statement: "For M=x^a y^b with a,b>0 primitive and S in C[x,y], the Poisson-content ideal of (C[M,M^(-1),S] intersect C[x,y]) is proper; no polynomial Keller pair lies in a one-transverse-seed saturated algebra."
+  result: "Chain-rule persistence of non-axis factors of J(M,S), or the axis-only exponent semigroup, forces every bracket to lie in a proper ideal. The argument is weight-free and allows central proper powers."
+  boundary: "This is only a conditional consumer. The native recurrence may introduce a second transverse generator; proving one-seed membership is the unresolved source adapter. The explicit two-seed control is non-Keller."
+  depends_on: [R27_NATIVE_LEAKAGE_CHAIN_CLOSURE]
+  files:
+  - research/r30-general-polar-rules/frontier-rns-saturated-seed-20260920/01-saturated-seed-poisson-content-reviewed.md
+
+- id: R30_RNS_GENERATOR_COMPRESSION_GAP
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: controller-routed Luna review of Astra generator-graph packet, 20 September 2026
+  lane: R30-B0
+  statement: "Exact coupled face subtraction has a nontrivial accumulated defect with old-generator cross-brackets; finite face-count termination does not imply a legal polynomial compression or Keller mate."
+  result: "The defect update is exact. The algebra C[x+y,xy,xy^2] supplies a non-Keller infinite cancellation control with non-finitely-generated initial algebra and stabilized numerical semigroup."
+  boundary: "The control does not refute a future Keller-specific adapter. The live bridge is a global rank/source construction that removes all accumulated cross-brackets while preserving literal RNS rectangles."
+  depends_on: [R30_RNS_SATURATED_SEED_POISSON_CONTENT]
+  files:
+  - research/r30-general-polar-rules/frontier-rns-generator-graph-20260920/01-generator-compression-failure-reviewed.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR

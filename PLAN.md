@@ -1,7 +1,6 @@
 # JC2 live plan
 
 Updated 20 September 2026. **Unrestricted JC2 is OPEN.**
-
 This is the sole live strategy/task dashboard. `docs/proof-graph.yaml` records
 evidence and dependencies; `docs/route-ledger.md` records dead ends, controls
 and route history; `AGENTS.md` governs model routing. Fetch current `main`
@@ -12,24 +11,19 @@ Either prove every `P,Q in C[x,y]` with `J(P,Q) in C*` is a polynomial
 automorphism, including the inverse identities in `docs/target.md`, or exhibit
 an explicit characteristic-zero polynomial Keller nonautomorphism with a
 rigorous noninvertibility certificate.
-
 No intermediate milestone is the objective.
 ## Coordinator verdict
 The programme now has **three serious proof architectures**, plus the explicit
 counterexample lane. None is complete.
-
 Color convention:
-
 - **GREEN** = independently reviewed and usable at its stated scope.
 - **YELLOW** = viable route with substantial reviewed machinery, but at least
   one source-uniform or legal-descent bridge is still missing.
 - **RED** = the first genuinely universal theorem still needed for that route.
-
 Current programme-level estimate for obtaining a complete proof from the present
 architecture: **about 25%**, with a rough subjective range **15--35%**. This is a
 strategy/confidence estimate only, not mathematical evidence and not a proof
 status.
-
 The estimate should move sharply only when a red parent is removed, not because
 more bounded cases or compatible identities are accumulated.
 ## Secure foundations
@@ -126,6 +120,13 @@ Three viable mechanisms are currently distinct:
   polynomial approximate root `H_+` exists. The missing theorem is
   `H_+ in C[P,Q]`, an alternative legal first-generator change, or another
   algebraic invariant that makes the degree drop Keller-preserving.
+- **B2a saturated-seed obstruction (scoped).** If the full native recurrence
+  can be adapted to one transverse seed after inverting powers of the monomial
+  center, the independently reviewed Poisson-content lemma rules out a
+  constant Jacobian. The exact two-seed control shows that this adapter is not
+  automatic: later tied rows can introduce a new transverse generator. See
+  `frontier-rns-saturated-seed-20260920/` and
+  `frontier-rns-generator-graph-20260920/`.
 - **B3 submersion-coupled / polar-time route.** The complete smallest `q=3`
   cell has strong projective-polar and repeated-root restrictions. Surviving
   critical-free sources should be consumed by the R28 rational-time,
@@ -217,7 +218,6 @@ Astra. This restriction does **not** apply to new proof architecture: invention
 is Astra's normal role.
 ## Success criterion for each cycle
 Prefer, in order:
-
 1. full-scope proof or explicit Keller counterexample;
 2. a universal theorem that removes A0, B0 or C0;
 3. a decisive mechanism with a finite verification path;

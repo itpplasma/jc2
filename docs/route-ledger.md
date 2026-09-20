@@ -3413,3 +3413,28 @@ negative control: irreducibility of affine fibres does not remove a time pole at
 infinity. The arbitrary transformed-Keller implication from irreducible fibres
 to one-place `P^1` normalization and degree-one mate is still open, so this
 lane supplies no RNS bridge or JC2 conclusion.
+
+## RNS saturated one-seed obstruction and generator-compression failure (20 September 2026)
+
+Fresh Astra invention plus independent Luna review gives a reusable scoped
+lemma: for `M=x^a y^b` with `a,b>0`, the Poisson-content ideal of
+`C[M,M^(-1),S] intersect C[x,y]` is proper for every polynomial seed `S`.
+The proof is by chain-rule persistence of any non-axis factor of `J(M,S)`, or
+by a one-sided exponent semigroup forcing one source partial derivative to
+vanish at the origin. Thus a one-seed saturated RNS adapter would contradict
+`J(P,Q) in C*`.
+
+The same review passes the exact two-seed control
+`H=xy^2`, `U=H^2*y+x`, `V=(4/3)*H*U+y`, where `W=3*y` and the first tied
+negative layers cancel, but `x` lies outside `C[H,H^(-1),H^2*y]`. Its full
+Jacobian is nonconstant. The first unsupported bridge is therefore the
+source-to-one-seed assertion, not the Poisson-content lemma.
+
+A separate generator-graph review passes the exact defect update while
+rejecting the proposed compression. Fixed-weight face deletion terminates only
+as support bookkeeping; old-generator cross-brackets remain. The control
+`T=C[x+y,xy,xy^2]` has perpetual one-step upper-face cancellations and
+`in_w(T)=C+x*C[x,y]` is not finitely generated, while its numerical semigroup
+stays `<2,3>`. This is a non-Keller control, so it retires semigroup/face-count
+termination as a standalone closer but does not refute a future
+Keller-specific source adapter. See the two focused research notes.
