@@ -1,161 +1,99 @@
-# E continuation: the remaining obstruction is a filtered polynomial de Rham class
+# E continuation: the filtered polynomial correction class
 
-20 September 2026. **AUTHOR-PROOF / reduction; fresh Luna review required.**
-Authoring route: GPT-6 Astra Pro. Pre-write main: `cefdd4148f0bad3754df1905c4257dd896d2d8c6`.
-No CAS, gate, Lean or independent review is claimed.
+20 September 2026. **AUTHOR-PROOF / AUTHOR-REPAIR; fresh Luna review required for this revision.**
+Authoring route: GPT-6 Astra Pro. Original authoring snapshot: `cefdd4148f0bad3754df1905c4257dd896d2d8c6`. Repair snapshot: `76ef17b5e6e6271f2b86f740d118bd46f600a4a2`; freshly read old blob `f46eda4d9097a6c1cd092450c8695e70128e15a8`. No mathematical CAS, gate, Lean or independent review of this revision is claimed.
 
-## 0. Purpose
+This revision repairs the omitted unit derivative in the local formula, restores legible formulas, and withdraws the unsupported identification with a Rees construction using only finite missing valuations. The original bounded quotient is retained. The old scoped review does not automatically certify these repairs.
 
-E-GENERIC/15 identifies the stable finite-boundary lattice
-[
-\mathfrak M=I_M^{-1}(A^\vee)^2
-]
-and shows that the finite pole bounds of the E transport problem are already
-source-global. Its remaining mismatch is at projective infinity. This note
-separates two issues which should not be conflated:
+## 1. One original source and the complete bounds
 
-* the literal Keller derivation (D_0) preserves the E infinity filtration;
-* the denominator-cleared Hamiltonian (mathscr L) can lose that filtration.
+Use one polynomial Keller source S=C[x,y], t=P, q=Q, J(P,Q)=1. Put k=C(t) and take the actual smooth projective generic P-fibre with its COMPLETE affine boundary. Keep every finite omitted point, every q-pole, and all residue-field degrees. Set
 
-Thus infinity loss of (mathscr L) is an artifact of denominator clearing,
-not the original one-step obstruction. The actual unresolved class is a
-filtered polynomial de Rham class at the finite missing boundary.
+    E=sum_(q-poles a) m_a*a,
+    Z=sum_(finite omitted b) e_b*b,
+    Kq=div(dq)=Z-E-Sigma,
+    Fcal=L(Kq+Z-E), Acal=L(Kq+Z), Bcal=L(Kq+2Z-E).
 
-## 1. Literal (D_0) has no infinity defect
+The finite bounds are v_b(f),v_b(a)>=1-2e_b. At a q-pole of order m the bounds are v_a(f)>=2m+1 and v_a(a)>=m+1. Unramified finite omissions e_b=1 are included. D0(t)=1,D0(q)=0 and Dq(t)=0,Dq(q)=1 are the original polynomial Keller derivations.
 
-On the complete generic (P)-fiber write at a (Q)-pole (a)
-[
-Q=u z^{-m},qquad u\in\mathcal O_a^*.
-]
-The coefficientwise derivation defining (D_0) fixes (Q). In the local
-coordinate (z),
-[
-0=D_0(Q)=\delta_z(u)z^{-m}-m u z^{-m-1}D_0(z),
-]
-hence
-[
-D_0(z)=\frac{z\,\delta_z(u)}{m u}.
-]
-Therefore (D_0(z)\in z\mathcal O_a): the literal horizontal Keller field
-is regular and tangent at every (Q)-pole of the generic curve. Consequently
-for every rational function (f),
-[
-v_a(D_0f)\ge v_a(f).
-]
-In particular (D_0) preserves both infinity thresholds occurring in
-(mathcal F) and (mathcal A).
+## 2. Exact infinity formula and its scope
 
-By contrast E-GENERIC/15's estimate for the global Hamiltonian
-(mathscr H=\Delta_QD_0-\Delta_PD_Q) loses up to ((d-1)m). This loss
-comes from multiplication by the high-pole coefficient (Delta_Q(P,Q)).
-It must not be promoted to an obstruction for (D_0) itself.
+After finite separable coefficient splitting, at a q-pole write
 
-## 2. (D_Q\mathcal A) cannot repair a bad infinity term anyway
+    q=u(t,z)*z^(-m), u a unit.
 
-At the same pole,
-[
-D_Q=\frac1{Q_z}\frac d{dz}
-]
-up to the coefficientwise convention. Since (v(Q_z)=-m-1),
-[
-v_a(D_Q h)\ge v_a(h)+m.
-]
-Thus
-[
-h\in\mathcal A,quad v_a(h)\ge m+1
-\Longrightarrow
-v_a(D_Qh)\ge2m+1,
-]
-which is already the (mathcal F) threshold. Hence a correction
-(D_Qh) cannot cancel any term of order below the (mathcal F) threshold.
-The bounded equation
-[
-D_0f=g+D_Qh,qquad f,g\in\mathcal F, h\in\mathcal A
-]
-has no independent infinity-repair freedom: infinity is automatically legal
-on both terms once (f,h) satisfy their stated bounds.
+Let delta_z differentiate coefficients while fixing z. Since D0(q)=0,
 
-Therefore the one-step obstruction is entirely the finite missing-point
-principal-part class already measured by the E residue functional (Lambda).
+    D0(z)=z*delta_z(u)/(m*u-z*u_z),
+    Dq=z^(m+1)/(z*u_z-m*u)*partial_z.                  (1)
 
-## 3. Exact filtered polynomial complex
+The denominators are units. Therefore
 
-Return to the original source (S=\mathbf C[x,y]). Let
-[
-M_F=S\cap\mathcal F,qquad M_A=S\cap\mathcal A,qquad
-M_B=S\cap\mathcal B
-]
-be the finite free (mathbf C[P])-lattices of C0/e-residue-transport/03.
-Define the two-term filtered source complex
-[
-K^0=M_A
-\xrightarrow{\ D_Q\ }
-K^1=M_B/M_F.
-]
-For (f\in M_F), its horizontal derivative gives
-[
-\Theta(f)=[D_0f]\in H^1(K)=M_B/(M_F+D_QM_A).
-]
+    v_a(D0 f)>=v_a(f),
+    v_a(Dq a)>=v_a(a)+m.                              (2)
 
-The generic fiber of (H^1(K)) is one-dimensional and its coordinate is
-exactly (Lambda(f)). Thus the remaining E producer is equivalent to the
-vanishing of one specified class in this **filtered polynomial source
-complex**. Ordinary polynomial de Rham exactness proves only that
-(D_0f) has an unrestricted polynomial primitive; it does not put that
-primitive in (M_A).
+The earlier formula with denominator m*u was missing z*u_z. It has the same valuation consequence but is not the correct equality for a general unit u(t,z).
 
-This is the same logical shape as A0's reviewed restricted-primitive gap:
-acyclicity of the ambient polynomial de Rham complex does not imply
-acyclicity of a valuation-filtered subcomplex.
+It follows that D0 preserves the Fcal infinity thresholds, and Dq maps the Acal infinity thresholds into those of Fcal. Hence, in a strict equation
 
-## 4. Rees formulation
+    D0 f=g+Dq a, f,g in Fcal, a in Acal,               (3)
 
-Let the complete finite missing divisorial valuations be (v_1,\ldots,v_s).
-For the finite thresholds defining (M_A,M_F,M_B), form the multi-Rees
-modules
-[
-\mathcal R(M)=
-\bigoplus_{\nu\in\mathbf Z^s}
-F_\nu(M)\,T^\nu,
-qquad
-F_\nu(M)=\{f\in S:v_i(f)\ge\nu_i\ \forall i\}.
-]
-The bounded primitive problem is a homogeneous cohomology problem for the
-Rees lift of the Keller de Rham differential. A theorem asserting exactness
-of the relevant homogeneous degree would close the generic E bridge.
-Forgetting the Rees grading recovers the ordinary exact polynomial complex
-and therefore loses precisely the information at issue.
+the generic infinity inequalities are already satisfied once f and a have the stated bounds. This does not supply the required GLOBAL a: the finite principal parts must still be realizable by a differential obeying its infinity restrictions.
 
-This gives a finite algebraic target: prove the required homogeneous
-cohomology vanishes for the actual Keller divisorial filtration, or exhibit
-its nonzero source class. No compactification flow or anonymous cover is
-needed for this formulation.
+The density connection associated with Vc=D0+cDq is different. It is Dc(f)=D0f+Dq(c*f); the product c*f may violate Acal's infinity threshold. Likewise the unnormalized Hamiltonian has high-pole target coefficients. Neither of their defects can be attributed to D0 alone. The correction to the nonprojectable Hamiltonian residue formula is in packet 10.
 
-## 5. Mandatory control
+## 3. The exact finite polynomial quotient
 
-The localized hyperelliptic and quartic controls remain legal because their
-source rings are not (\mathbf C[x,y]); their filtered complexes can have
-the corresponding nonzero class. Any proposed Rees-exactness theorem must
-use a genuinely whole-plane Keller hypothesis and must be tested against
-those controls after removing that hypothesis.
+Define the complete polynomial lattices
 
-The argument also explains why the stable module (mathfrak M) of
-E-GENERIC/15 is useful but not terminal: stability under the
-denominator-cleared Hamiltonian does not imply exactness of this filtered
-(D_Q)-complex.
+    M_F=S intersect Fcal, M_A=S intersect Acal,
+    M_B=S intersect Bcal.
 
-## 6. First open implication
+They are finite free C[P]-modules by the source-basis argument in packet 03, reconstructed independently in packet 12. In particular both the finite and infinity constraints occur in their definitions. The local derivative bounds give
 
-The lane is reduced to the following source theorem:
+    D0(M_F) subset M_B, Dq(M_A) subset M_B.
 
-> For the actual divisorial filtration arising from the complete missing
-> boundary of a polynomial Keller map, the distinguished class
-> (Theta(f_*)) in the relevant homogeneous Rees/de Rham quotient vanishes.
+The precise two-term complex is
 
-Equivalently one may prove that this class is necessarily nonzero and then
-derive an incompatible independent source evaluation. No such theorem is
-proved here.
+    M_A --Dq--> M_B/M_F.
 
-Fresh Luna review should check the local infinity formulas, compare the
-filtered complex with C0/e-residue-transport/03, and verify that no claim of
-ambient-to-filtered exactness has slipped into the reduction.
+Its degree-one cohomology and the distinguished class are
+
+    C_pol=M_B/(M_F+Dq M_A),
+    Theta(f)=[D0f].                                   (4)
+
+The map Theta is C[P]-linear: the extra p'(P)f in D0(p(P)f) lies in M_F. The generic quotient has dimension one; its evaluation on Theta(f) is the complete residue functional
+
+    Lambda(f)=sum_b Tr_(kappa(b)/k)
+                      (delta(alpha_b)*Res_b(f dq)).   (5)
+
+Packet 01 proves this through the complete differential principal parts, and packet 03 retains the possible finite-parameter torsion. This statement does not claim that the quotient or its distinguished element vanishes.
+
+Ordinary H2_dR(A2)=0 supplies unrestricted polynomial ONE-FORM primitives. It neither gives a Dq-primitive of every coefficient nor places a chosen primitive in M_A. In fact the ambient primitive of D0f*dP wedge dQ is already f*dQ. The substantive issue is the constrained decomposition (3), not the existence of an ambient primitive.
+
+## 4. Withdrawn Rees identification
+
+The previous version proposed a multi-Rees module using only the finite missing divisorial valuations and treated its homogeneous cohomology as (4). That identification was not established: M_F,M_A,M_B additionally impose every q-pole bound, and the derivations have different valuation shifts.
+
+A valid Rees presentation would have to include those infinity constraints, specify the shifted differential on each graded term, and prove that its selected graded piece is exactly the complex in (4). No such presentation or Rees finite-generation/exactness theorem is asserted here. The explicit finite quotient (4) is the retained mathematical object.
+
+## 5. What the later source construction supplies
+
+Packet 11 proves that the bounded forms f*dq represent every compact generic-fibre de Rham class, not just holomorphic forms. Packet 12 constructs a simultaneous bounded polynomial connection on exactly
+
+    Mstar=S intersect rho^(-1)(Kflat),
+
+with ONE fixed base multiplier h(P):
+
+    h(P)D0 f=T_h f+Dq A(f),
+    T_h(Mstar) subset Mstar, A(Mstar) subset M_A.
+
+This does not prove Theta(f)=0 for arbitrary f in M_F. Nonflat residue directions remain outside that maximal domain. The operator T_h is a module connection, not a derivation on S or a compactified source flow.
+
+## 6. Remaining source implication and controls
+
+The open source step is an INDEPENDENT whole-plane argument forcing a strict bounded correction for a selected nonflat residue class, or another incompatible source evaluation. Describing that class by (4)--(5) is not its annihilation.
+
+The localized hyperelliptic and quartic controls can have nonzero Lambda and genuine parameter/infinity defects. Their nonplane hypothesis is not erased. They refute ambient-exactness-only or finite-stability-only shortcuts, not a future theorem genuinely using the entire polynomial Keller source.
+
+Finite Luna obligations: rederive (1) with z-dependent u; verify the derivative shifts and inclusion in M_B; keep the complete infinity constraints in (4); distinguish an ambient polynomial one-form primitive from a relative Dq primitive; and do not restore the withdrawn Rees equivalence without its missing graded-source proof. No E or JC2 completion is claimed.
