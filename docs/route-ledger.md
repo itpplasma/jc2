@@ -4380,6 +4380,16 @@ duality contributes the reciprocal residue `d log det M`. This defeats the
 proposed source-contractibility-to-zero-curvature adapter but does not identify
 the parameter residue with the target A0 class. Fresh Luna review is required.
 
+## A0 mixed-dual jet pairing (20 September 2026)
+
+The A0/20 mixed-dual calculation and A0/21 integration now have an independent
+`PASS-WITH-SCOPE` in A0/22. The tame finite-jet pairing, its rank and radicals,
+coefficientwise saturation test, centered primitive when all individual
+pairings vanish, uniform domain `Z=S`, and dual-divisor identity all replay
+under the existing A0-19 saturation/trace-descent hypotheses. The full
+missing-frame vector remains nonzero, so a source-global incompatibility is
+still required; no A0 or JC2 closure follows.
+
 ## E visible linear-bracket boundary (20 September 2026)
 
 `E-GENERIC/sharp-linear-bracket-boundary.md` has a fresh

@@ -7342,6 +7342,28 @@ nodes:
   - research/frontier-parallel-20260920/E-GENERIC/sharp-linear-bracket-boundary-luna-review.md
   - research/frontier-parallel-20260920/E-GENERIC/sharp-linear-bracket-boundary-receipt.json
 
+- id: R30_A0_MIXED_DUAL_JET_PAIRING
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/22-luna-review-mixed-dual-jet.md
+  lane: R30-A0
+  depends_on: [R30_A0_TRACE_PRIMITIVE_CONTINUATION]
+  statement: >-
+    Actual signed divisorial lattices and trace duals have an exact finite
+    tame-jet residue pairing; vanishing of all individual pairings gives the
+    conditional Hsat centered primitive, and the uniform correction domain is
+    exactly the integral normalization S.
+  result: >-
+    Jet rank/radicals, e=1 cases, coefficientwise saturation, finite-generator
+    witnesses and the dual divisor identity replay at scope.
+  boundary: >-
+    The actual full missing-frame pairing is nonzero. A source-global
+    incompatibility for that vector is still open; A0 and JC2 are not closed.
+  files:
+  - research/frontier-parallel-20260920/A0/20-mixed-dual-jet-pairing-and-maximal-integral-annihilation.md
+  - research/frontier-parallel-20260920/A0/21-branch-primitive-and-dual-jet-integration.md
+  - research/frontier-parallel-20260920/A0/22-luna-review-mixed-dual-jet.md
+  - research/frontier-parallel-20260920/A0/22-mixed-dual-jet-receipt.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
