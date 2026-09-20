@@ -22,15 +22,16 @@ statuses. `PLAN.md` owns assignments.
 │   ├── 🟢 reviewed finite transport / obstruction consumers at scope
 │   ├── 🟢 E03: full infinity defect ≠ scalar Lambda; trace-zero control
 │   ├── 🟢 bounded source-cohomology / transport modules at reviewed scope
-│   ├── 🟡 newer all-fibre/source interpolation packets: exact current scope required
-│   └── 🔴 actual whole-plane constraint on NONZERO-residue quotient
+│   ├── 🟡 C0/14 all-fibre differential interpolation (AUTHOR-PROOF)
+│   │        if reviewed: mere finite-order realizability is not a closer
+│   └── 🔴 left-divisible/bounded primitive constraint on NONZERO-residue quotient
 │            forcing bounded infinity repair / contradiction
 │
 ├── 🟡 B-NATIVE — FULL POLYNOMIAL KELLER EQUATIONS
 │   ├── 🟢 potential-membership / spectral inverse consumers
-│   ├── 🟢 scoped face, content and special-cancellation restrictions
-│   ├── 🟡 constant-content/Rees survivor controls delimit shortcuts
-│   └── 🔴 new literal-source coefficient restriction reaching the consumer
+│   ├── 🟢 scoped face/content restrictions; constant-content lemma reviewed
+│   ├── 🟡 B0/29 cusp normalization → actual A_F ramification bridge
+│   └── 🔴 finite intersection/contact bound, then all-f_i=1 split branch
 │
 ├── 🟡 A0 / C0 — SHARED SOURCE INTERFACES
 │   ├── 🟢 trace dichotomy / reviewed kernel and weighted identities at scope
