@@ -10571,8 +10571,8 @@ nodes:
   - research/frontier-global-20260920/C/57-luna-review-zero-common-support.md
 
 - id: C_20260920_LOCAL_RETENTION_EULER
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: C/62 repair followed by fresh C/67 conditional-scope PASS
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260920_NORMALIZATION_FILLED_END
@@ -10583,11 +10583,14 @@ nodes:
     exceptional values on D. Stratification then gives an exact source Euler
     formula from these local counts and the generic retained degrees.
   boundary: >-
-    Independent review is pending. The quartic specialization depends on the
-    separate author local-group transport. Affineness and the complete missing
+    The general local formula and repaired suffix pass C/67 review.
+    The quartic specialization still requires the separately reviewed
+    actual marked paths and centralizer. Affineness and the complete missing
     divisor set are essential. No universal B4 or JC2 contradiction is proved.
   files:
   - research/frontier-global-20260920/C/31-local-retention-and-source-euler.md
+  - research/frontier-global-20260920/C/62-luna-review-local-source-euler.md
+  - research/frontier-global-20260920/C/67-luna-review-cusp-retention-repair.md
 
 - id: C_20260920_REGULAR_PERFECT_SOURCE_EULER_EXCLUSION
   status: AUTHOR-PROOF

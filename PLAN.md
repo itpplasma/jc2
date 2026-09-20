@@ -385,10 +385,15 @@ general local source-Euler formula and supplies the cusp compatibility
 argument, with an empty-retained-set repair to its affine-family suffix.
 The repair and actual global marked transport still require closure.
 C/63 independently replays the quartic words and supplies the explicit
-C/30 path/label repair. The standard centralizer identification is being
-checked separately. C/64 derives the general graph-dual Euler/support
-identity conditional on full peripheral-centralizer image; an all-degree
-normalization-bundle argument for that image is in discovery.
+C/30 path/label repair. C/67 independently passes the repaired local
+normalization/cusp/Euler argument, retaining the actual global paths and
+centralizer as external premises. The standard centralizer identification
+is being checked separately. C/64 derives the general graph-dual
+Euler/support identity conditional on full peripheral-centralizer image;
+C/66 independently passes that conditional argument. An all-degree
+normalization-bundle argument for the peripheral image is in discovery.
+The separate special-coefficient-slice complement isomorphism must also
+be verified: surjectivity onto B_n alone does not identify the source group.
 
 C/58 rejects the source-filling bridge in torsion/17 at the recorded scope.
 One place at infinity does not supply smooth disc caps or zero framing,
