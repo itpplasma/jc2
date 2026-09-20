@@ -42,6 +42,10 @@ No intermediate milestone is the objective.
    native support contradiction for the surviving passports remains open;
    the separate packet-08 argument independently excludes `ell>=2` in the
    same reduced local model.
+   Packet 03’s endpoint split and self-interaction Wronskian formula are now
+   independently reviewed after correcting Corollary D: strict pre-endpoint
+   timing alone gives divisibility, while `g=1` still needs the squarefree and
+   Wronskian-coprimality hypotheses.
 
 4. **Proper-power/RNS structure.** M2, signed/coupled RNS and upper-face control
    are real inputs. Repair rigidity proves that fixed-`(P,B)` corrections merely

@@ -672,6 +672,14 @@ replays its representative kernels and sharp zeroth-jet controls. The first
 remaining q=3 implication is therefore native support for the surviving
 `ell=0,1` passports, not another deeper-jet case.
 
+Packet 03’s 20 September Luna Max review also passes the corrected endpoint
+split, self-interaction Wronskian identity, even-`Delta` parity restriction,
+and P1--P4 controls. It repairs Corollary D’s overbroad sentence: strict
+pre-endpoint timing supplies only divisibility; the conclusion `g=1` still
+requires the squarefree and Wronskian-coprimality hypotheses. Odd-`Delta`
+endpoint resonance and native exclusion of degenerate-cusp residuals remain
+open.
+
 ### Arbitrary-depth q=3 shadows kill bounded-depth closure
 
 Packet 09 constructs one fixed `q=3, ell=0` source with literal mates in

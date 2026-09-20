@@ -98,7 +98,7 @@ a B''' - b A''' = 2 g'(omega) Wr(a,b)(omega),
 
 `Wr(a,b)(omega)=0` says exactly that `(A'',B'')` and `(A''',B''')` are parallel at `omega`. This is a **higher-degeneracy common critical point** of the terminal normalization; after suitable local target normalization it is compatible with ramphoid/higher cusp behaviour. The derivative-parallelism statement alone does not classify the analytic singularity type.
 
-**Corollary D (even-`delta` / no endpoint-resonance case).** If `delta` is even, `g` is squarefree and `gcd(g, Wr(a,b)) = 1`, then (T) forces `g = 1` outright, i.e. packet 02's Branch I, with no native input. More generally the same conclusion holds whenever the first possible leakage self-interaction is known to occur strictly before the endpoint. For odd `delta`, the endpoint-resonant alternative (4c) must be treated separately.
+**Corollary D (even-`delta` / no endpoint-resonance case).** If `delta` is even, `g` is squarefree and `gcd(g, Wr(a,b)) = 1`, then (T) forces `g = 1` outright, i.e. packet 02's Branch I, with no native input. More generally, whenever the first possible leakage self-interaction is known to occur strictly before the endpoint, the same conclusion follows **provided** the preceding squarefree and `gcd(g, Wr(a,b)) = 1` hypotheses also hold. Strict timing alone only gives the divisibility condition (4b). For odd `delta`, the endpoint-resonant alternative (4c) must be treated separately.
 
 ## 4. Consequences for the standing packets
 

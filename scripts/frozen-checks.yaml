@@ -679,14 +679,15 @@ R24_TERMINAL_SELF_INTERACTION_RESONANCE:
   command:
   - python3 research/r24-common-prefix/check_terminal_self_interaction.py
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-20'
   expect: 8/8 PASS
   files:
-    research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md: 3ef78a4b44be842cbc0ac28b74fdadb71d87df72a13c6deb2d2e60ff1433b4d7
+    research/r24-common-prefix/03-terminal-self-interaction-and-resonance.md: e8d9a60daf78bc8a1ade1700e017de052d3518970dcbf90cc3a132a6de563062
     research/r24-common-prefix/check_terminal_self_interaction.py: 26eb63805e084a7e18fda6a68a5bcfa23e4109c5c5d30eff305de0fd277e9567
     research/r24-common-prefix/review-20260919-sonnet-terminal-self-interaction-resonance.md: 81983069eebe970b618d442f9f2a55e5ea9c6523a266dfafb0f60e303553d7af
     research/r24-common-prefix/review_20260919_sonnet_terminal-self-interaction-resonance.py: 8af630a1b909dc26f7fbac433433ff06264c62668b9cc6e8b6a84c21870678a9
-  provenance: gate-run
+    research/r24-common-prefix/review-20260920-luna-terminal-self-interaction-resonance.md: b7725c8e91c410d3106bed780d23632c2eb86919eaaaa45accc598ac5f45119c
+  provenance: luna-independent-review
   result: PASS
   seconds: 0.46
 R25_AFFINE_DISJOINT_SECOND_COMPONENT_CONTROL:
