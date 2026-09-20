@@ -17,7 +17,7 @@ Revision source: `583dad5e8fcb21267a2886e8d95ecd48eb44ea46`, with the arriving A
 | **A0** | M1 trace-pole dichotomy; actual open-source/codifferent adapters; differential residue sectors; reviewed divisorial frames and finite source-kernel classes; trace-dual determinant degree count | Independently force a primitive in the specified trace-regular subcomplex for an already nonzero source-derived class, or prove another incompatible source realization; determinant bookkeeping does not exclude unramified missing branches |
 | **B0** | Reviewed canonical-potential membership, primitive-field adapter and finite spectral inverse consumer; scoped RNS filters | Force the actual canonical potential's finite Euler orbit, or contradict the complete native eigenpair through its surviving faces/rows |
 | **C0** | Same-source retained/missing record; conditional trace-section module; reviewed C27 weighted identity and conditional trace lattices | A new source-uniform inequality, closed-lift theorem, multiplicative trace theorem, or actual source-labelled global relation—not a repetition of the identity |
-| **E** | Full logarithmic obstruction; reviewed generic-lift/monodromy, symmetry, polarization and projective-motion consumers; scoped integral-direction rigidity; source-global finite-pole lattice \(\mathfrak M=I_M^{-1}(A^\vee)^2\) with valuation \(1-2e_E\) | First cover E14's missing strata (constant residue, no regular direction, both-polar, intersections, infinity); then prove finite-lattice stability yields a bounded infinity repair/vanishing filtered class. Finite stability alone is insufficient |
+| **E** | Full logarithmic obstruction; reviewed generic-lift/monodromy, symmetry, polarization and projective-motion consumers; scoped integral-direction rigidity; source-global finite-pole lattice \(\mathfrak M=I_M^{-1}(A^\vee)^2\) with valuation \(1-2e_E\); reviewed complete bounded representatives on the generic source curve | First cover E14's missing strata (constant residue, no regular direction, both-polar, intersections, infinity); then connect the reviewed bounded image \(\ker\ell_q\) to a whole-plane horizontal/vanishing moment or bounded-repair theorem. Finite stability and representative existence alone are insufficient |
 | **D0** | Exact decoder and independently reviewed two-layer, balanced three-layer, reflection-odd and monic-family exclusions; scoped unit-power fibre divisibility/monodromy/collision theorem; reviewed reduction to nonproper étale maps \(S(n,n,1)\to\mathbf A^2\) | Construct a pair outside the applicable exclusions, or exclude the remaining pseudo-plane map; the unit-power restriction-degree bridge and all-family coverage remain open |
 
 The D0 multiple-fibre packet now has an independent scoped pass: the
@@ -49,6 +49,14 @@ polynomial operator prefixes, complete moment recurrences and a polynomial
 Bezout unit row. Fixed finite windows and unit generation are therefore
 retired as source-global bridges; the actual weighted-moment cancellation
 remains open.
+
+The complete bounded-representative theorem now has an independent
+`PASS-WITH-SCOPED-REPAIR` review pair. Under its smooth complete-boundary hypotheses,
+`Fcal -> H^1_dR(W)` has image exactly `ker(ell_q)`, and compact classes have
+complete finite-pole representatives. It does not make that moment hyperplane
+horizontal, preserve `Fcal`, or provide an unscaled polynomial lift; the
+nonzero quotient `H_bnd/H_zero` remains the source-global gap. The repair is
+the full product-rule identity `D_{c+Delta*b}(f)-D_c(f)=D_q(Delta*b*f)`.
 
 **Next theorem:** derive a constraint on the ACTUAL image `rho(Fcal)` under the bounded tangential correction, or on its nonflat quotient, from the original polynomial Keller equations. The reviewed finite-multiplication escape shows that a nonzero residue image necessarily leaves the bounded space after some `Q`-iterate; the missing step is a source-global weighted-moment cancellation or a proof that such an iterate cannot admit the required bounded decomposition. When separately justified source-surjectivity gives `rho(Fcal)=W`, forcing preservation of the whole balanced space `W` would give affine motion. One surviving flat vector is insufficient.
 

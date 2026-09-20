@@ -7544,6 +7544,35 @@ nodes:
   - research/frontier-parallel-20260920/D0/15-intermediate-branch-curves-and-curved-family-closure.md
   - research/frontier-parallel-20260920/D0/16-luna-review-intermediate-branch-closure.md
 
+- id: R30_C0_BOUNDED_SOURCE_COHOMOLOGY
+  status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology-luna-review.md
+  lane: R30-C0-E
+  depends_on: [R30_E_FINITE_BOUND_TRANSPORT, R30_E_BOUNDARY_MONODROMY_FLAT_CORE]
+  statement: >-
+    For a smooth geometrically integral genus-at-least-two generic source
+    curve with complete finite-omission and q-pole boundary, the complete
+    bounded coefficient space Fcal maps by f -> [f dq] onto the value-weighted
+    moment hyperplane ker(ell_q) in H^1_dR(W). The finite-pole coefficient
+    complex computes the actual open-curve de Rham group, and the projectable
+    connection is independent up to chain homotopy of the interpolation choice.
+  result: >-
+    The omitted-Laurent acyclicity, Riemann--Roch dimensions, infinity-jet
+    kernel, moment equality, source/value trace distinction and finite
+    denominator-clearing adapter pass under the displayed hypotheses. A second
+    independent Luna review found and repaired the product-rule omission in
+    the interpolation-change chain-homotopy paragraph.
+  boundary: >-
+    The theorem does not show that the actual whole-plane Keller equations make
+    the moving moment functional vanish or horizontal, does not preserve the
+    sharper Fcal space under the connection, and does not provide an unscaled
+    polynomial lift or an A0/C0/E/JC2 contradiction. The nonzero quotient
+    H_bnd/H_zero remains the first source-global gap.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology-luna-review.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology-second-luna-review.md
+
 - id: R30_D0_CURVED_FAMILY_BRANCH_CLOSURE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/D0/16-luna-review-intermediate-branch-closure.md
