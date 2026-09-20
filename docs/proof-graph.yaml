@@ -6044,14 +6044,86 @@ nodes:
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/05-rns-southwest-corner-audit.md
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/05-rns-southwest-corner-audit-luna-review.md
 
+- id: R30_Y2_M2_NODAL_CUBIC_MONODROMY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/182-m2-nodal-cubic-monodromy-closer-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_M2_NODE_SHEET_COST]
+  statement: "For the irreducible nodal cubic q^2=p(p-1)^2, use the cyclic complement group and retained/missing generic sheets to exclude a ramified nonproper Keller normalizer."
+  result: "The affine van Kampen computation gives pi_1(C^2 minus D)=Z; cyclic transitivity conflicts with a retained fixed sheet and a generically ramified missing cycle."
+  boundary: "The corollary is scoped to the ramified missing sector after repair. Multi-component or noncyclic nonproper curves remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/182-m2-nodal-cubic-monodromy-closer.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/182-m2-nodal-cubic-monodromy-closer-luna-review.md
+
+- id: R30_Y2_BOUNDARY_MAP_RIGIDITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/183-m2-boundary-map-rigidity-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_M2_NODE_SHEET_COST]
+  statement: "At the reviewed root-normalizer scope, smooth missing lines have a one-critical-point target-normalization map; in particular g=1 forces f=1."
+  result: "The local Jacobian argument gives psi(eta)=A eta^f+B and concentrates finite ramification at the unique cyclic quotient point."
+  boundary: "Deriving smoothness/disjointness and the root-normalizer hypotheses from arbitrary boundary jets remains OPEN; g>1 is only restricted to a power map."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/183-m2-boundary-map-rigidity.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/183-m2-boundary-map-rigidity-luna-review.md
+
+- id: R30_Y2_NODAL_CONDUCTOR_SATURATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/184-m2-nodal-conductor-saturation-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_M2_NODE_SHEET_COST, R30_Y2_BOUNDARY_MAP_RIGIDITY]
+  statement: "For an irreducible nodal component, combine the individual companion-scheme length with node preimage counting to force a reduced endpoint divisor and spend all boundary-map ramification at nodes."
+  result: "The lower bound f(2 delta-1)+1 matches the exact companion length; all endpoint intersections are reduced and the g>1,f>1 case is excluded at the recorded ordinary-node scope."
+  boundary: "Conditional on the imported companion-scheme identity and ordinary-node smoothness. The individual-component companion must not be replaced by a multi-component conductor."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/184-m2-nodal-conductor-saturation.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/184-m2-nodal-conductor-saturation-luna-review.md
+
+- id: R30_Y2_ABELIAN_MONODROMY_COMPLETION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/06-abelian-monodromy-retained-sheet-completion-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_M2_NODAL_CUBIC_MONODROMY]
+  statement: "If the actual finite-normalizer monodromy over the complement of the entire nonproper locus is abelian, retained generic sheets force degree one."
+  result: "Every generic meridian has a retained fixed sheet; transitive abelian monodromy makes each meridian trivial, normal generation makes the image trivial, and N=1 gives a polynomial automorphism."
+  boundary: "The nonabelian monodromy/source-labelled filling problem remains OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/06-abelian-monodromy-retained-sheet-completion.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/06-abelian-monodromy-retained-sheet-completion-luna-review.md
+
+- id: R30_Y2_MIXED_HYPERBOLIC_ASSEMBLY_AUDIT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/06-mixed-hyperbolic-assembly-audit-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_PROPER_POWER_RESIDUAL_AUDIT]
+  statement: "Audit the mixed-hyperbolic terminal assembly and retain the exact Hamiltonian identity while falsifying its saturation step."
+  result: "The assembly and centralizer warnings pass; the H^m K in C[H,S] implies K in C[H,S] inference is falsified by an explicit homogeneous control."
+  boundary: "The opposite-sign contradiction and same-sign reduction are not established; proper-power, weight-zero, and source-global adapters remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/06-mixed-hyperbolic-assembly-audit.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/06-mixed-hyperbolic-assembly-audit-luna-review.md
+
+- id: R30_Y2_SATURATION_DICHOTOMY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/07-saturation-dichotomy-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_MIXED_HYPERBOLIC_ASSEMBLY_AUDIT]
+  statement: "For algebraically independent H,S in C[x,y], classify H-local saturation of C[H,S] by injectivity of C[Z] to C[x,y]/(H)."
+  result: "Injectivity gives C[H,S][H^-1] intersect C[x,y]=C[H,S]; failure gives H dividing p(S), and nonzero seed weight gives H dividing S^n."
+  boundary: "The divisor-constant H|S^n branch and the separate weight-zero branch still require a Keller contradiction."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/07-saturation-dichotomy.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/07-saturation-dichotomy-luna-review.md
+
 - id: R30_Y2_RNS_COUPLED_UPPER_FACE_DROP
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/08-rns-coupled-upper-face-drop-luna-review.md
   lane: R30-Y2
   depends_on: [R30_Y2_PROPER_POWER_RESIDUAL_AUDIT, R30_Y2_RNS_SOUTHWEST_CORNER_AUDIT]
-  statement: "For the literal proper-power RNS residual, central-ray normalization forces tied positive-weight upper faces and a strict drop of the exposed coupled residual W°; no nonconstant central-only Jacobian-preserving perturbation exists."
+  statement: "For the literal proper-power RNS residual, central-ray normalization forces tied positive-weight upper faces and a strict drop of the exposed coupled residual W; no nonconstant central-only Jacobian-preserving perturbation exists."
   result: "Fresh Luna review 185 passes the Pi decomposition, weight comparison, primitive-monomial kernel, formula/sign/nonvanishing, origin rigidity, and controls."
-  boundary: "Positive weights and literal rectangles only. The upper-face drop is not a Keller-preserving descent; signed/zero weights, later generator adapters, source coverage and JC2 remain open."
+  boundary: "Positive weights and literal rectangles only. The upper-face drop is not a Keller-preserving descent; signed/zero weights, later generator adapters, source coverage and JC2 remain OPEN."
   files:
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/08-rns-coupled-upper-face-drop.md
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/08-rns-coupled-upper-face-drop-luna-review.md

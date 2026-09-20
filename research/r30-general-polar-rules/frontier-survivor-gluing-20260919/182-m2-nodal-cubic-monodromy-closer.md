@@ -157,13 +157,15 @@ therefore
 The common meridian maps to the generator of \(H_1\), hence is a generator
 of this infinite cyclic group. This proves (3.1).
 
-## 4. Keller exclusion for the full nodal-cubic record
+## 4. Keller exclusion in the ramified nodal-cubic sector
 
 **Corollary.** There is no hypothetical nonproper polynomial Keller map whose
 entire nonproper-value curve is the irreducible nodal cubic
 \[
-q^2=p(p-1)^2.
+q^2=p(p-1)^2
 \]
+and whose finite normalizer has a generically ramified missing component over
+this curve.
 
 ### Proof
 
@@ -176,9 +178,12 @@ contrary to cyclic transitivity.
 In the fixed index-four situation its cycle type contains a \(4\)-cycle and
 at least one fixed point, so the contradiction is immediate. QED.
 
-If a selected missing component were generically unramified
-(\(e=1\)), it would not by itself give the nontrivial cycle in section 1.
-The index-four control and current positive survivor are not in that case.
+If every missing component were generically unramified (\(e=1\)), this
+corollary would not apply: an unramified missing sheet contributes no
+nontrivial generic meridian cycle. The separate abelian-monodromy theorem
+in frontier-weight-symbolic-20260920/06-abelian-monodromy-retained-sheet-completion.md
+handles that narrower cyclic/abelian complement case. The index-four control
+and current positive survivor lie in the ramified sector covered here.
 
 ## 5. Why the new full finite non-Keller control survives
 
