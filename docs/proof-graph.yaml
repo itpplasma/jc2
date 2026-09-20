@@ -8727,8 +8727,8 @@ nodes:
   - research/unblock-round-20260920/01-referee-replication-opus.md
   - research/unblock-round-20260920/02-luna-review-abelian-complement.md
 - id: UNBLOCK_20260920_QUASIHOMOGENEOUS_NONPROPER_REDERIVATION
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-abelian-complement.md
   lane: UNBLOCK-TOPO
   statement: A plane Keller map whose complete nonproper set is, after a target
     automorphism, a nonempty quasi-homogeneous curve is an automorphism. Proof by the
@@ -8749,8 +8749,8 @@ nodes:
   - research/unblock-round-20260920/01-referee-replication-opus.md
   - research/unblock-round-20260920/check_trefoil_covers_replication.py
 - id: UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS
-  status: AUTHOR-PROOF
-  review: pending
+  status: SCOPE-REPAIR
+  review: research/unblock-round-20260920/03-luna-review-monodromy-aggregate.md
   lane: UNBLOCK-TOPO
   statement: For a Keller map with complete nonproper set S_F and monodromy rho of
     the finite etale cover of its complement, the following are necessary. rho is
@@ -8907,6 +8907,8 @@ nodes:
     diffeomorphism type. No C or JC2 closure follows.
   files:
   - research/unblock-round-20260920/boundary-torsion/10-filled-end-sphere-candidate.md
+  - research/unblock-round-20260920/boundary-torsion/11-luna-review-filled-end-sphere.md
+  - research/unblock-round-20260920/boundary-torsion/12-sol-cross-review-filled-end-sphere.md
 
 - id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -9290,8 +9292,8 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/04-astra-cyclic-braid-adapter.md
   - research/unblock-round-20260920/boundary-torsion/05-luna-review-cyclic-braid-adapter.md
 - id: UNBLOCK_20260920_NODAL_CUBIC_ALL_DEGREE_CALIBRATION
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/04-luna-review-nodal-cubic-all-degree.md
   lane: UNBLOCK-TOPO
   depends_on:
   - UNBLOCK_20260920_MONODROMY_BASIC_CONDITIONS
@@ -9693,8 +9695,8 @@ nodes:
   - research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
 
 - id: B0_20260920_GENERIC_CONTACT_SATURATION
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/47-luna-review-contact-capacity.md
   lane: B0
   depends_on:
   - B0_20260920_CUSP_FINITE_CONTACT_BUDGET
@@ -9711,6 +9713,7 @@ nodes:
   files:
   - research/frontier-parallel-20260920/B0/34-suzuki-gavrilov-weighted-contact-budget.md
   - research/frontier-parallel-20260920/B0/36-generic-centre-exact-contact-boundary.md
+  - research/frontier-parallel-20260920/B0/47-luna-review-contact-capacity.md
 
 - id: B0_20260920_FORCED_CONTACT_DEGREE_DROP
   status: INDEPENDENT-PASS-WITH-SCOPE
