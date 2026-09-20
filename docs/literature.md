@@ -8,10 +8,17 @@ new reference is added here in the same commit that first uses it.
 It is not a status system. `PLAN.md` is the live dashboard,
 `docs/route-ledger.md` is the history of what was tried, and
 `docs/proof-graph.yaml` is the dependency graph.
+`docs/state-of-art-and-novelty.md` is the companion priority/novelty ledger:
+proof status and novelty status are deliberately separate.
 
 ## How the entries are verified
 
 Every DOI present in the 17 September corpus was resolved against the Crossref API on 17 September 2026. R30 additions on 18 September were verified against primary or authoritative records at J-STAGE, Numdam/Centre Mersenne, KCI/KoreaScience, EMIS, De Gruyter, author publication pages, or the DOI record as stated in the R30 provenance note. The authors, year, volume and pages printed here match those records. A DOI that does not resolve is not recorded. Where a work has no DOI or is unpublished, the entry says so and names the source used. Reading an abstract is not reading the paper: entries and the R30 provenance note state the read depth where it matters.
+The 20 September state-of-art audit additionally checked Friedland 1999,
+Chau 2008/2012, Siersma--Tibăr 2000, GGHV arXiv:2204.14178, Nguyen 2025,
+and the explicitly versioned 2026 CAOS/SuperMind public records. Concurrent
+web/repository claims are recorded as such and are not promoted to imported
+theorems without manuscript-level review.
 
 The rule that produced this file: **a literature theorem is not a verified
 applicability.** Every entry therefore carries an explicit "does not give"
