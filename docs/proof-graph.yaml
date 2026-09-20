@@ -4617,6 +4617,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-key-staircase-survivor-replay.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-key-staircase-survivor-replay-luna-review.md
 
+- id: R30_Y2_POSITIVE_SOURCE_DEGREE_INITIAL_DEFECT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-positive-source-degree-initial-defect-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_MONIC_KEY_SURVIVOR_REPLAY, R30_Y2_NONMONIC_VALUATION_ALGEBRA]
+  statement: "For the fixed m=2,e=4 nonmonic survivor algebra, the positive (2,3)-degree initial algebra has normalization defect only in degree nine; any constant-Jacobian pair in that algebra has weighted-degree gcd in <6,8,9>."
+  result: "Fresh Luna review 175 passes the all-support initial algebra, normality, corrected one-dimensional graded defect, common-power Jacobian argument, semigroup restriction, and the explicit non-Keller c^2/c^3 control."
+  boundary: "This is a fixed-survivor source-degree restriction. It does not exclude coprime-power exponents at least two, the degree-nine root, arbitrary endpoints, or unrestricted JC2."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-positive-source-degree-initial-defect.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-positive-source-degree-initial-defect-luna-review.md
+
 - id: R30_Y2_ACTUAL_SIGNED_NORM_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md
