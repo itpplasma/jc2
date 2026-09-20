@@ -5379,6 +5379,22 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-review/168-y1-actual-nonproper-review.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/check_y1_actual_nonproper_record.py
 
+- id: R30_Y1_Y2_COMMON_RECORD_ASSEMBLY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-y1-y2-common-record-review/171-y1-y2-common-record-review.md
+  lane: R27-C
+  depends_on: [R30_Y1_ACTUAL_NONPROPER_SOURCE_RECORD_CONTROL, R30_Y2_TARGET_PULLBACK_NORM_MATRIX, R30_Y2_TARGET_SLICE_INTERSECTION_DEFECT, R30_Y2_ACTUAL_SIGNED_NORM_CONTROL]
+  statement: "Assemble the reviewed Y1/Y2 normalization, trace, filling, signed-norm, and target-slice blocks on one literal source-labelled record and recompute their common source data."
+  result: "For F=(x,y+x*y^2), the checker derives the same smooth degree-two normalization, Tr(y)=-1/U, H=<a,b^2> with H_fill=1, signed rows (-1,+1)/(0,0), norms with product V^2, and the exact slice lengths target=1, normalizer=2, source=1, beta=1. Independent Luna review passes the common source identity and mutation controls."
+  boundary: "Deliberately non-Keller integration control. The positive beta and mixed signed row are not Keller contradictions; the arbitrary hypothetical-Keller adapter and a global incompatible condition remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-y1-y2-common-record-assembly/171-y1-y2-common-record-assembly.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-y1-y2-common-record-assembly/check_y1_y2_common_record_assembly.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-y1-y2-common-record-assembly/y1-y2-common-record-assembly.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-y1-y2-common-record-assembly/y1-y2-common-record-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-y1-y2-common-record-review/171-y1-y2-common-record-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/171-y1-y2-common-record-assembly/check_y1_y2_common_record_assembly.py
+
 - id: R30_Y1_COORDINATE_KUMMER_VANKAMPEN_ADAPTER_CONTROL
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-y1-delta-review/165-y1-delta-review.md

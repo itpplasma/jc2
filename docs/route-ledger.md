@@ -2205,6 +2205,21 @@ missing divisor alone leaves no surviving filling quotient. The first open
 bridge is still an actual hypothetical Keller source to a record carrying a
 surviving filling or nonbounding global obstruction.
 
+### Y1/Y2 common-record assembly (Luna review 171)
+
+The coordinator-owned note 171 assembles the reviewed blocks on this same
+literal source rather than switching source models between invariants. The
+checker recomputes the normalization, `Tr(y)=-1/U`,
+`H=<a,b^2>, H_fill=1`, the signed `V` rows `(-1,+1)` and `(0,0)`, and the
+norm product `V^2`. It also computes the target slice `(U,V)=(0,0)`:
+the target length is one, the finite-normalizer length is two, the source
+length is one, and the deleted-boundary defect is `beta=1`.
+
+Fresh Luna Max review 171 is **PASS WITH SCOPE**. This is a complete
+source-labelled non-Keller integration control. The positive slice defect and
+mixed norm row are not Keller contradictions; the actual hypothetical-Keller
+adapter and a global incompatible condition remain open.
+
 ### GF3 filling and Y4 transport
 
 The GF3 checker in note 154 derives the exact index-two Schreier data and
