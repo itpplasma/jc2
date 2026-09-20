@@ -4735,6 +4735,21 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/11-conductor-primitive-replay-luna-review.md
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_conductor_primitive_replay.py
 
+- id: R30_Y2_CONORMAL_RECURRENCE_REPLAY
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/12-conormal-recurrence-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_CONDUCTOR_PRIMITIVE_REPLAY]
+  statement: "Replay the bounded conormal correction recurrence in the W,V boundary chart, including the source-generator corrections and both conductor-node invariants."
+  result: "Exact checker and fresh Luna Max review pass the H-series through W^7, the corrected determinant rows [W^0..W^2]D=0, [W^3]D=-1, [W^4]D=12V, the original-plane H^2-divisible non-Keller control, and zero correction action/tangent modulo a^4+1."
+  boundary: "Finite formal recurrence only. It does not prove all-order convergence or polynomial completion, construct a J=1 pair in S, or provide a source-global obstruction beyond every W-jet; the positive-essential endpoint and unrestricted JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/12-conormal-recurrence-replay.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_conormal_recurrence.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/conormal-recurrence-receipt.json
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/12-conormal-recurrence-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_conormal_recurrence.py
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md

@@ -2531,6 +2531,21 @@ actual retained-prime ideal, or establish the implication that `J=1` forces
 both boundary restrictions to be constant. The positive-essential endpoint
 and unrestricted JC2 remain open.
 
+## Y2 conormal recurrence replay (Luna review)
+
+The finite conormal repair packet now has an exact bounded replay. In the
+formal W,V chart, the source relation gives the H-series
+`h2=1, h3=-3V, h4=15V^2, h5=-91V^3, h6=612V^4-2,
+h7=-4389V^5+28V`. After the recorded source-generator corrections, the
+determinant rows are `[W^0..W^2]D=0`, `[W^3]D=-1`, and `[W^4]D=12V`.
+The correction preserves both conductor-node action/tangent tests modulo
+`a^4+1` and vanishes on the disjoint H=0 curve. Luna Max review is **PASS
+WITH SCOPE**.
+
+This is finite formal recurrence evidence, not an all-order completion or a
+Keller pair. The first unsupported bridge is from compatible finite conormal
+recurrences to an exact source-global conclusion beyond every W-jet.
+
 The Y4 packet reconstructs the degree-three branch cycles of the literal Y1
 projection (f(y)=y(1-y)/(y^3-2)) from its four simple branch values and
 fixed projective sheets (0,1,infty). The tuple

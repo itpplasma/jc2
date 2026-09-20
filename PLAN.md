@@ -49,7 +49,7 @@ Author notes never promote themselves.
 | Y4 source-faithful branch cycles; review 166 | INDEPENDENT-PASS WITH SCOPE: source-derived degree-three tuple and rank-two root kernel for non-Keller Y1; retained-word/global transport adapter remains OPEN. |
 | Y4 literal finite-etale S3 control; review 165 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: non-Keller literal Y1 has rank-three finite-etale algebra off P h=0 and an S3 quotient; its branch divisor is not in the nonproper line, so no Keller common-record conclusion follows. |
 | Y5 source realization; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: finite normalization supplies source-labelled tube lifts; a non-Keller control does not force properness or a nonbounding class. SC4 transfer OPEN. |
-| Y2 conductor replay; Luna review | INDEPENDENT-PASS WITH SCOPE: source-algebra/conductor identities and an H^2-divisible non-Keller control. Primitive descent, retained ideal and `J=1` boundary constancy remain OPEN. |
+| Y2 conductor/conormal; Luna | INDEPENDENT-PASS WITH SCOPE: source identities, H^2-divisible non-Keller control, W,V recurrence through W^4. Primitive descent, completion, retained ideal and J=1 constancy remain OPEN. |
 
 ## Red parents
 

@@ -2695,6 +2695,21 @@ R30_Y2_CONDUCTOR_PRIMITIVE_REPLAY:
   provenance: gate-run
   result: PASS
 
+R30_Y2_CONORMAL_RECURRENCE_REPLAY:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_conormal_recurrence.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_CONORMAL_RECURRENCE_REPLAY
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/12-conormal-recurrence-replay.md: 5b1b809b6e492097c68eac543ae8d86ad37768885e8af024e4e42245524ab05c
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_conormal_recurrence.py: 7ae290bbfa410d7736b361074396d26895da49dad9a9f0c9386855f31b310d92
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/conormal-recurrence-receipt.json: 9176438e2a3c80fa1076bcd12214bf19c1bcad1c5d640ece75a83f1342c1f6f4
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/12-conormal-recurrence-luna-review.md: 845014a65b70b4ffa8d70774d9f37ddadcd6787f850f602cb4d9fc163d0a0f88
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT:
   cap_seconds: 300
   command:
