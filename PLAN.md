@@ -1,7 +1,7 @@
 # JC2 live strategy
 
 20 September 2026. **JC2 remains OPEN.** See `docs/target.md` for the
-immutable terminal contract: prove all four polynomial inverse identities for
+immutable full-scope contract: prove all four polynomial inverse identities for
 every Keller pair, or give an exact characteristic-zero polynomial
 counterexample. This file is the live task queue; evidence status lives in
 `docs/proof-graph.yaml` and `docs/route-ledger.md`.
@@ -68,7 +68,7 @@ Live C obligations:
 
 - review and consume the boundary packet without treating plumbing torsion as
   a universal obstruction;
-- attack C3/source-labelled pushed-off-orbit and compact-boundary adapters;
+- analyze C3/source-labelled pushed-off-orbit and compact-boundary adapters;
 - cover projection degree at least three, multiple components, cusps,
   repeated roots, and infinity with actual van Kampen/plumbing data;
 - use the cyclic-braid adapter only under its common-trivialization and monic
@@ -101,7 +101,7 @@ class but do not prove its annihilation.
 The live bridge is a **closed trace-zero polynomial lift** or a multiplicative
 closure theorem strong enough to force one. Do not repeat additive trace
 identities, completion descent, ETR radial surjectivity, or generic
-localized controls; each has an explicit falsifier.
+localized controls; each has an explicit failure criterion.
 
 ## E: plane-specific weighted moment
 
@@ -127,13 +127,13 @@ controls are not counterexamples.
   gets a fresh Luna review with exact scope and first unsupported implication.
 - Machine 2 independently reconstructs frozen candidates before promotion.
 - Local/free models generate diverse mechanisms, explicit families, and
-  falsifiers; they are not referees. Queue work asynchronously and judge
+failure criteria; they are not referees. Queue work asynchronously and judge
   outputs immediately; do not promote volume as proof progress.
 - Before each substantive integration: fetch main, inspect the dependency
   slice, preserve dirty concurrent work, run targeted checks and the gate, and
   push a small coherent commit. Never force-push.
 
-## Terminal red parents
+## Final red parents
 
 The remaining universal bridges are:
 
