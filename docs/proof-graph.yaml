@@ -6728,6 +6728,11 @@ blocked_inferences:
   status: BLOCKED-INFERENCE
   reason: 'Repeated roots share the same finite-degree native bands. A high-contact requirement at one root consumes zeros/jets of those bands and cannot be maximized independently at every other root; use global zero/Hermite compatibility instead.'
 
+- id: both_polar_highest_layer_zero_implies_full_jacobian_pole
+  status: REFUTED
+  reason: 'The exact both-polar control H=y^2-x^3-2x, W=yH^2 has vanishing highest-form value at the branch but J(H_top,W_top)=-3x^2(y^2-x^3)^2 and the full Jacobian has valuation zero. A lower-layer cancellation chain must use the global Keller identity.'
+  imported_from: research/r30-general-polar-rules/frontier-tr-keller-20260920/04-both-polar-leading-form-audit.md
+
 critical_paths:
   current_primary:
   - R16_U5_STRUCTURAL_REDUCTION
