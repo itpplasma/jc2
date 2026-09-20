@@ -36,10 +36,10 @@ scope review is required before load-bearing use; cross-model review gates
 publication under the repository workflow.
 
 The formal mirror `../jc2-formal` now has a Current-C intake at
-`main@d50e4be`: kernel-checked C1/C2 monodromy, C3P retained-orbit count,
+`main@1cdfd75`: kernel-checked C1/C2 monodromy, C3P retained-orbit count,
 C4 covering-subgroup generation, C5/PB rank, braid and filled-end consumers,
 plus a single full source-labelled record and conditional unrestricted
-assembly. Its source-to-record producer, geometric braid inputs and universal
+assembly. Its source-to-record construction, geometric braid inputs and universal
 incompatibility remain explicit open hypotheses; this mirror is plumbing, not
 a JC2 proof. Keep research evidence and formal interfaces synchronized at
 reviewed checkpoints.
@@ -311,7 +311,7 @@ The primary theorem is now the universal source-labelled incompatibility:
 Preferred mechanisms, in order:
 
 0. finish the actual two-cusp quartic peripheral/local subgroup transport,
-   then attack full-image `B4` stabilizers using C4 and the exact source Euler
+   then analyze full-image `B4` stabilizers using C4 and the exact source Euler
    identity. C/21 supplies an author transport, C/30 the local singular groups,
    and C/31 an author affine-open/local-retention adapter. The universal
    residual theorem remains open; these inputs are not its conclusion;
