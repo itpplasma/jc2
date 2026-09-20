@@ -8139,21 +8139,28 @@ nodes:
   - research/frontier-parallel-20260920/B0/09-luna-review-primitive-element.md
 
 - id: R30_E_TRACE_IMAGE_D_MODULE_AUTHOR
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/11-luna-review-trace-image-current-base.md
   lane: R30-E
   statement: >-
     For the actual polynomial source, the additive field-trace image modulo
     the target ring is the minimal intersection-homology D-module of the
     reduced complete missing image.
   result: >-
-    This is the source theorem consumed by the all-order numerator calculation.
+    Fresh Luna review passes the same-source DVR saturation with residue
+    degrees, unramified missing factors and self-identifications, the
+    finite-point branch-value quotient, and the trace-kernel classes. The
+    exact controls replay the localized cusp norm and whole-plane coframe
+    exactness.
   boundary: >-
-    The source-global trace-image identification and its analytic-to-algebraic
-    adapter remain unreviewed; no E or C0 closure is claimed.
+    The analytic-to-algebraic Torrelli adapter remains a named conditional
+    input. After accepting it, the first downstream gap is a closed trace-zero
+    polynomial lift (or multiplicative closure of the trace image); no E, C0
+    or JC2 closure is claimed.
   files:
   - research/frontier-parallel-20260920/C0/02-universal-trace-sections-and-kernel-classes.md
   - research/frontier-parallel-20260920/C0/04-integration-and-review-contract.md
+  - research/frontier-parallel-20260920/C0/11-luna-review-trace-image-current-base.md
 
 - id: R30_E_ALL_ORDER_TRACE_SEPARATION
   status: INDEPENDENT-PASS-WITH-SCOPE

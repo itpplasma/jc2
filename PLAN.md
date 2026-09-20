@@ -111,6 +111,15 @@ infinity bounds. Finite-module stability is not stability of a bounded
 Riemann–Roch/source subspace. The generic lift and its source-global consumer
 are separate from a universal source-vanishing construction method.
 
+The universal C0 trace-image packet now has an independent
+`PASS-WITH-SCOPE`: same-source DVR saturation retains residue degrees,
+unramified missing factors and self-identifications; the finite branch-value
+defect and the `C^r` trace-kernel classes are source-derived. The
+analytic-to-algebraic Torrelli adapter remains conditional. After that named
+input, the first downstream gap is a closed trace-zero polynomial lift (or
+multiplicative closure of the trace image), not another trace-section
+calculation.
+
 ### COUPLE — corrected fibre/trace experiment (bounded, then decision)
 
 Use the same literal source for `d_C=chi(C)+E_C+R_aff` and its trace principal

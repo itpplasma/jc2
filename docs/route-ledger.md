@@ -4039,6 +4039,20 @@ and hence a polynomial inverse. The unresolved bridge is existence of such a
 symmetry for every E survivor; projective or extension-defined symmetries do
 not count.
 
+## C0 universal trace image and kernel classes (20 September 2026)
+
+`research/frontier-parallel-20260920/C0/02-universal-trace-sections-and-kernel-classes.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`C0/11-luna-review-trace-image-current-base.md`. For the same actual
+polynomial source, the review passes the additive trace identity
+`T=R+D_R(d_U/d,d_V/d)`, the finite branch-value quotient
+`R[1/d]/T=direct_sum_p delta_p^(r_p-1)`, and the source-polynomial
+trace-kernel classes `K0/(D_U K0+D_V K0)=C^r`, retaining residue degrees,
+unramified missing factors, self-identifications, cusps and infinity terms.
+The analytic-to-algebraic Torrelli adapter remains a named conditional input.
+The first downstream gap is a closed trace-zero polynomial lift (or
+multiplicative closure of `T`); no C0, E or JC2 closure follows.
+
 ## E all-order trace lattice (20 September 2026)
 
 The C0/E continuation packets have an independent Luna `PASS-WITH-SCOPE` in
@@ -4692,4 +4706,3 @@ mechanism candidate; C0/14 is chiefly a no-go against a weak E mechanism.
   adjustment as independent ways to force the distinguished class to zero.
   Reopen only with a genuinely independent whole-plane identity killing that
   moment or a different source obstruction.
-
