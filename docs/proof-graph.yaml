@@ -6862,6 +6862,39 @@ blocked_inferences:
   files:
   - research/r30-general-polar-rules/frontier-rns-generator-graph-20260920/01-generator-compression-failure-reviewed.md
 
+- id: R30_M2_LOCALIZED_TWO_SECTION_REES_FALSIFIER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: controller-routed Luna reviews, 20 September 2026
+  lane: R30-C0
+  statement: "A finite-normalizer localized Jacobian-one source can carry a retained/missing nodal cycle, finitely generated retained Rees algebra, two-section source generation and the logarithmic volume identity without a branch selector."
+  result: "For S=C[s,t], Delta=s+4t^3+2t and B=S[Delta^(-1)], the exact identities d=Delta^2 c, J_k=(c^k), the two-section generation and volume equation all replay."
+  boundary: "The source is C[x,x^(-1),y] with a nonconstant unit and rational target coordinates, not C[x,y] with polynomial Keller coordinates. The polynomial-plane principal-open/source adapter remains open."
+  depends_on: [R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA]
+  files:
+  - research/r30-general-polar-rules/frontier-m2-rees-falsifier-20260920/01-localized-two-section-falsifier.md
+
+- id: R30_COUPLED_TORIC_MOMENT_BLIND_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: controller-routed Luna review, 20 September 2026
+  lane: R30-B0
+  statement: "The exact coupled toric-moment hierarchy has an all-order polynomial rectangle control with every tested moment zero and nonconstant full Jacobian."
+  result: "The family H=xy^v, U=x+y^v, T=y+x^2+y^(2v), V=3HU/2+T has W=2T, literal support and J(P,Q) nonconstant; the residue hierarchy reads 0=0 for every moment order."
+  boundary: "This refutes moment completeness only. It is non-Keller and does not exclude a stronger invariant using discarded angular coefficients, submersion data or the full residual equation."
+  depends_on: [R30_RNS_GENERATOR_COMPRESSION_GAP]
+  files:
+  - research/r30-general-polar-rules/frontier-toric-moment-blind-20260920/01-coupled-toric-moment-blind-family.md
+
+- id: R30_E4_CONDUCTOR_ROOT_EXTRACTION_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: controller-routed Luna review, 20 September 2026
+  lane: R30-B0
+  statement: "In the fixed e=4 nonmonic survivor, the conductor and relative differential defect is exactly one normalization class and does not distinguish coprime proper-power leading pairs."
+  result: "For T=C[a,b,c^2,c^3,ac,bc] inside A=T[c], the conductor is (a,b,c^2), A/T is Cc, and Omega_A/(A dT) is C dc. Explicit polynomial products realize all coprime c^r,c^s leading classes but have nonconstant determinant."
+  boundary: "Root extraction c^2,c^3 => c is false; arbitrary source-origin jet depth remains a non-Keller control. A single-pair global degree-nine/mate obstruction is still open."
+  depends_on: [R30_Y2_PROPER_POWER_RESIDUAL_AUDIT]
+  files:
+  - research/r30-general-polar-rules/frontier-e4-conductor-defect-20260920/01-conductor-root-extraction-falsifier.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR

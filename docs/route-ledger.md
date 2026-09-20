@@ -3441,3 +3441,40 @@ as support bookkeeping; old-generator cross-brackets remain. The control
 stays `<2,3>`. This is a non-Keller control, so it retires semigroup/face-count
 termination as a standalone closer but does not refute a future
 Keller-specific source adapter. See the two focused research notes.
+
+## R30 localized two-section/Rees falsifier (20 September 2026)
+
+Fresh Astra invention and two independent Luna replays pass an exact finite
+normalizer control with `S=C[s,t]`, `Delta=s+4t^3+2t`, and
+`B=S[Delta^(-1)]=C[x,x^(-1),y]`.  The removed divisor maps to a nodal/cuspidal
+discriminant curve; `d=Delta^2*c`, `J_k=S cap d^k B=(c^k)`, and explicit two
+sections generate `B` and satisfy the reviewed logarithmic two-form identity.
+The Rees algebra and blowup remain trivial while the retained/missing cycle is
+present.  This falsifies any C0/M2 selector using only two-section generation,
+finite Rees data and the volume identity.  The control is not a polynomial
+plane: `Delta^(-1)` is a nonconstant unit and the target coordinates are
+rational.  The first bridge is the polynomial-plane principal-open/source
+adapter; no JC2 conclusion follows.  See
+`research/r30-general-polar-rules/frontier-m2-rees-falsifier-20260920/`.
+
+## R30 coupled toric-moment blind family (20 September 2026)
+
+Fresh Astra invention and Luna review pass an all-order non-Keller control in
+the literal RNS rectangles.  Its exact coupled moments satisfy the proposed
+hierarchy and vanish for every order, while the full Jacobian is visibly
+nonconstant.  The failed implication is moment completeness: zero toric
+residues do not control zero-weight central rows or cross-cancellation.  This
+retires moment-only closure, not stronger Keller-specific angular or
+submersion invariants.  See
+`research/r30-general-polar-rules/frontier-toric-moment-blind-20260920/`.
+
+## R30 fixed e=4 conductor/root-extraction control (20 September 2026)
+
+Fresh Astra invention and Luna review pass the conductor and relative
+differential calculation for `T=C[a,b,c^2,c^3,ac,bc]` inside its normalization
+`A=T[c]`: the missing class is exactly `C*c`, and proper powers remain in `T`.
+Explicit polynomial products realize every coprime proper-power leading class,
+but their determinants are nonconstant; arbitrary source-origin jet depth does
+not algebraize an exact Keller pair.  Root extraction from `c^2,c^3` is false;
+the live bridge is a single-pair, source-global degree-nine/mate obstruction.
+See `research/r30-general-polar-rules/frontier-e4-conductor-defect-20260920/`.
