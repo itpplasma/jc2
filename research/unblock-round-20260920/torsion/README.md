@@ -15,3 +15,17 @@ Per-cell summary at mu = 8:   (2,3,1) mu=8 : passports=55  rho=215   tf=44   rk=
 Graph nodes: UNBLOCK_20260920_COVER_RANK_DEFICIT, UNBLOCK_20260920_RETAINED_FILLED_BOUNDARY_SPHERE (this directory); UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS, UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM (parent directory). Consumes at recorded scope the other coordinator's UNBLOCK_20260920_PLANE_BOUNDARY_HOMOLOGY (INDEPENDENT-PASS-WITH-SCOPE), the link-filling theorem, the cyclic-braid adapter and the retained-orbit component count.
 
 Open items, in order: (1) done in 04/06: G = Z for nodal curves (now the reviewed Nori exclusion) and for most cuspidal cells, nonabelian first at (r,r+1) with r-1 cusps; (2) rank of the intersection form and the S^3 test (C6) on the Keller-relevant monodromies; (3) the uniform statement for k = 1: a nontrivial cover of the complement of a nodal polynomial curve has nonzero intersection form on H_2; (4) m' > 1 and several components through O.
+
+## Notes 06-15 (21 September 2026), reading order for reviewers
+
+| note | content | status |
+|---|---|---|
+| 11 | Ramanujam equivalence: a Keller counterexample with nonproper set h is exactly a finite cover X_(H,R) that is contractible and simply connected at infinity (Fujita + Ramanujam); precedents (Orevkov 1986/1990, Kulikov/Nollet-Xavier) and the Orevkov-1988 warning with the reviewer checklist | AUTHOR, review first |
+| 12 | T3 is automatic at homology level given T1+T2; the residual is whether Z_can is a plumbed homology sphere other than S^3 | AUTHOR |
+| 07 | (3,4) two-cusp complement is B_4 exactly; the nonabelian family is the duals of polynomial graphs | AUTHOR (B_4 part reviewed on main) |
+| 13, 14 | every dual-of-graph complement surjects onto B_k; for simple-flex simple-bitangent curves it equals B_k (Zariski-van Kampen + normal generation + equisingular invariance) | AUTHOR |
+| 08 | Lin's degree-2k representations excluded; B_3 half-twist theorem; B_4 reduction; enumeration evidence; section 7: the half-twist conjecture is FALSE (Burau covers) | AUTHOR / exact |
+| 09 | the degree-342 B_4 cover passes C2, C3, C3P, C4; the Euler bound mu*nu <= 1 + d(beta-1) excludes it; combined scans | exact + AUTHOR |
+| 10 | Kaliman fibre connectivity, conditional on pencil transport (correction in section 5) | AUTHOR, conditional |
+| 06 | certified complement groups: cusps, m'=2, two components; Nori threshold rederived | exact (reviewed as calibration) |
+| 15 | the admissible reducible sector (all components share the Chau type); computed unions | exact |
