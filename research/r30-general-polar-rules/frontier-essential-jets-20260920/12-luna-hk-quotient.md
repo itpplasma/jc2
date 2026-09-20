@@ -1,6 +1,8 @@
 # Luna exact computation: the HK differential quotient
 
 20 September 2026. Exact local computation, scoped to the HK candidate.
+**Superseded:** the inverse used below was later audited and found wrong;
+use `15-luna-lambda3-repair.md` for the corrected source-chart results.
 The fetched base is `origin/main@4f118bfa2c47d15bad87d3893b56ce3afce0abd5`.
 No JC2 implication is claimed.
 
