@@ -14,14 +14,12 @@ This guide governs model routing; older model assignments are historical.
 - Git-only: perform the requested Git operation and necessary checks only.
 - Focused edit: read the file and its relevant dependencies.
 - Research/Goal Mode: inspect current main and PLAN; read
-  `docs/agent/research-workflow.md`; use
-  `python3 scripts/proof_context.py --frontier --deps 1` or exact node queries.
-  Select work from the current PLAN red parents or yellow execution tasks, then
-  read the exact graph dependencies, route-ledger controls and relevant source
-  notes for that task. Historical package labels are not live assignments.
-  `research/r30-general-polar-rules/uniform-bridge-guidance-20260919.md` is
-  author guidance pending review and may be consulted where its objects match
-  the current task; it is not an additional dashboard.
+  `docs/agent/research-workflow.md`; query
+  `python3 scripts/proof_context.py --frontier --deps 1` or an exact node.
+  Select current PLAN red/yellow work, then read its graph dependencies,
+  route-ledger controls and source notes. Historical package labels are not
+  live assignments. `research/r30-general-polar-rules/uniform-bridge-guidance-20260919.md`
+  is author guidance pending review, not an additional dashboard.
 - Whole-project audit: expand into history deliberately, not every cycle.
 ## Luna Max execution and review
 Use Luna Max for coordination, parallel mathematical research, CAS, repairs
@@ -56,35 +54,30 @@ The canonical local launcher is `/usr/bin/opencode` v2, through
 `/home/ert/code/prompts/scripts/opencode-run.sh` or its math fan-out. The four
 online local routes are `llamacpp/qwen` (host-local Qwen),
 `faepmac1-glm/glm-5.3-flash`, `faepmac2-qwen/qwen3.8-flash-next:125b-mlx`,
-and `shiro/qwen` (Qwen 27B at `http://shiro:8080/v1`). The latter uses the
-owner-only key at `~/.config/shiro/api.key`; never commit credentials.
-
-For `opencode/*` and `opencode-go/*` hosted models, use the normal OpenCode context and built-in
-`plan` agent. For every other endpoint, use the wrapper's `--bare` mode so no
-project `AGENTS.md`, MCP, skills, or tools leak into the supplied clean-room
-prompt. Do not treat fan-out output as reviewed mathematics: Astra invents,
-fresh Luna reviews, and the coordinator integrates.
+and `shiro/qwen` (Qwen 27B at `http://shiro:8080/v1`); its owner-only key is
+`~/.config/shiro/api.key` and credentials never enter Git. For `opencode/*`
+and `opencode-go/*` hosted models use normal context and built-in `plan`; all
+other endpoints use wrapper `--bare`, so project instructions, MCP, skills and
+tools do not leak into clean-room prompts. Fan-out is not reviewed mathematics:
+Astra invents, fresh Luna reviews, and the coordinator integrates.
 ## Mathematical discipline
-Keep the repository evidence classes and explicit unresolved dependencies.
-Unreviewed results may guide conditional exploration, never certified closure.
-Prioritize high-dependency base reviews and general mechanisms. The q=3
-(2,3;2) family is a calibration outside the recorded minimal-counterexample
-range, not an admissible counterexample sector. Further casework needs a named
-reusable output and PLAN authorization. Do not measure progress by commits.
-Preserve full native support, source-coordinate transports, zero/collision and
-rank-drop strata, all branches, component identities and fiber values.
-Separate P-only hypotheses, actual polynomial mates, rational mates and
-truncated shadows. Do not apply Keller-only identities to non-Keller controls.
-Literature import requires exact hypotheses and a source-to-instance bridge.
-An aggregate classical identity is not automatically a new native restriction.
+Keep evidence classes and unresolved dependencies explicit; unreviewed results
+guide conditional exploration, never certified closure. Prioritize high-
+dependency reviews and general mechanisms. The q=3 `(2,3;2)` family is a
+calibration outside the minimal-counterexample range, not an admissible sector;
+new casework needs named reusable output and PLAN authorization, not commit
+count. Preserve native support, coordinate transports, all strata/branches,
+component identities and fiber values. Separate P-only hypotheses, polynomial
+mates, rational mates and truncated shadows; import literature only with exact
+hypotheses and a source-to-instance bridge. Aggregate identities are not new
+native restrictions automatically.
 ## Shared task contracts and discovery
-Before assigning a task, read the current head and any existing owner, artifact
-and review. Integrate or refine a running task; do not launch another research
-agent merely because an old chat called it open. Each task names its quantified
-input, exact conclusion, parent hypothesis, mandatory control, output file and
-first unsupported implication. Separate source representation, new restriction,
-local exclusion, exceptional coverage and final consumer; task readiness is not
-proof status.
+Before assigning a task, read current head and existing owner, artifact and
+review. Integrate/refine running work rather than relaunching an old chat. Each
+task names quantified input, exact conclusion, parent hypothesis, mandatory
+control, output file and first unsupported implication; separate source
+representation, restriction, local exclusion, exceptional coverage and final
+consumer. Readiness is not proof status.
 Luna owns all CAS implementation, execution, exact replay and gate runs.
 Frontier supplies candidate mathematics and source adapters, not receipts or
 reviews. Before raising a degree cap, check for an all-degree source theorem
@@ -95,29 +88,22 @@ attempt needs a theorem, source adapter and named consumer. Use object-based
 literature searches, distinguish abstract-only leads from checked statements,
 and verify fields and hypotheses of nearby or higher-dimensional examples.
 ## CAS and reproducibility
-State the question before computing; inspect legal slices and dimension first.
-A legal witness refutes emptiness; an empty slice does not prove it globally.
-Use canonical exact input, explicit legal divisors, degree-drop splits and
-independent identities. No-real-root output is not complex emptiness; modular
-experiments and timeouts are not characteristic-zero exclusion certificates.
-Prefer explicit polynomial/Bezout certificates for `../jc2-formal`.
-Record imported scripts/data transitively with tool versions and commands.
-A gate PASS with ungated relevant dependencies is incomplete verification.
-Never fabricate a run, digest, frozen status or review. Inspect the current
-gate and live-set coverage; do not infer certification from an old PASS label.
-A mathematical proof need not be replaced by a CAS run. Code checks identities;
-it does not establish an unproved geometric or source-to-chart implication.
+State the question before computing and inspect legal slices/dimension first. A
+legal witness refutes emptiness; an empty slice does not prove it globally. Use
+canonical exact input, legal divisors, degree-drop splits and independent
+identities; no-real-root output, modular experiments or timeouts are not
+characteristic-zero exclusion certificates. Prefer explicit polynomial/Bezout
+certificates for `../jc2-formal`; record scripts/data transitively with tool
+versions and commands. A gate PASS with ungated dependencies is incomplete.
+Never fabricate runs/digests/statuses/reviews; inspect gate/live-set coverage.
+CAS checks identities but does not establish an unproved geometric bridge.
 ## Main, updates and completion
 Coordinator integrates on main; parallel agents use isolated worktrees/branches.
-Fetch before assignments and integration; preserve dirty work and concurrent
-commits; never reset or force-push. Use fast-forward/reconciled integration.
-Before substantive pushes run `python3 scripts/gate.py` and required targeted
-checks; record actual results and limitations. Freeze only genuinely replayed
-evidence. Documentation-only edits do not imply a mathematical verification.
-Update PLAN, graph and ledgers at mathematical checkpoints, not every small
-operation. Retarget strategy for evidence-based reasons; avoid diary churn.
-Keep productive general-theorem work alongside required audits.
-If a lane fails, repair, reassign or escalate; do not loop on a refuted target.
-Report actual theorem/control progress, review, verification, commit and first
-open implication. Continue until the mission or a genuine execution limit;
-leave an exact resumable handoff at a limit, without promises of background work.
+Fetch before assignments/integration, preserve dirty/concurrent work, never
+reset or force-push, and use fast-forward/reconciled integration. Before pushes
+run `python3 scripts/gate.py` and targeted checks; record actual results and
+limitations and freeze only replayed evidence. Update PLAN/graph/ledgers at
+mathematical checkpoints, keep general-theorem work alongside audits, and
+repair/reassign/escalate failed lanes. Report theorem/control progress, review,
+verification, commit and first open implication; leave an exact handoff at any
+execution limit, with no background-work promises.

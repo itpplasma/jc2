@@ -641,11 +641,12 @@ R24_ONE_STEP_RESONANCE_TRAP:
   command:
   - python3 research/r24-common-prefix/check_degenerate_cusp_resonance_trap.py
   cwd: .
-  date: '2026-09-19'
+  date: '2026-09-20'
   files:
     research/r24-common-prefix/05-degenerate-cusp-resonance-trap.md: 3a1f8ac8b9c031ef37dae030864067d29cf22ad62000f74cf5b8afa7da69078f
     research/r24-common-prefix/check_degenerate_cusp_resonance_trap.py: d5099e9b12a54b457e3bc093d00a9d95681bff9a88830af8d19e13ac36ce2c0b
-  provenance: gate-run
+    research/r24-common-prefix/review-20260920-luna-one-step-resonance-trap.md: 630a814d57b9f54e18c262f29ecab995f571142a918b0a9eccc226a058bfec3c
+  provenance: luna-independent-review
   result: PASS
   seconds: 0.34
 R24_RESONANCE_TOTAL_DEFECT_CORRECTION:

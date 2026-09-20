@@ -277,7 +277,7 @@ nodes:
   depends_on: [R16_U5_STRUCTURAL_REDUCTION]
   statement: For H=x^u*y^v with u,v>0 unequal, 1<r<s coprime, and beta,kappa nonzero, decide whether H^(r-1) J(H,rV-beta*s*H^(s-r)U)+J(U,V)=kappa has a polynomial solution with U,V in the closed integer rectangles minus only their northeast corners.
   result: Exclusion would close the positive degree-divisibility route; one solution would produce a genuine nondivisible-degree Keller counterexample. All mixed terms and literal rectangular support conditions are retained.
-  boundary: Finite parameter or support computations are not universal; the equation is the current arbitrary-parameter terminal target.
+  boundary: Finite parameter or support computations are not universal; the equation is the current arbitrary-parameter final target.
   files:
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/04-universal-existence.md
   - research/general-pq-carry-20260911/r16/u5-positive-weight-cancellation/06-proof-or-falsifier.md
@@ -566,7 +566,7 @@ nodes:
 
 - id: R19_NONPROPER_PRIMARY
   status: OPEN
-  statement: Make the non-proper value set A_f the primary object - JC2 for a Keller pair is equivalent to A_f being empty (Chau) - and exploit its imported structure - uniruled of bounded degree (Jelonek), components parameterized with coordinate degrees (m r, m s), one point at infinity, explicit defining polynomial R_0 with (r,s)-weighted leading part (A^s u^s - B^r v^r)^M (Chau 2004).
+  statement: Make the non-proper value set A_f the primary object - JC2 for a Keller pair is equivalent to A_f being empty (Chau) - and use its imported structure - uniruled of bounded degree (Jelonek), components parameterized with coordinate degrees (m r, m s), one point at infinity, explicit defining polynomial R_0 with (r,s)-weighted leading part (A^s u^s - B^r v^r)^M (Chau 2004).
   result: A finite, global, non-weight-homogeneous invariant, which the RNS row algebra provably cannot produce.
   boundary: Imported statements are interfaces at their exact hypotheses; Chau's frame uses deg = deg_y and its invariance must be carried explicitly to the RNS monomial leading form.
   files:
@@ -626,7 +626,7 @@ nodes:
   statement: "The slope-one mixed sector of RNS has no polynomial Keller solution. On a Keller pair the polynomial identity dR = Q dP + kappa x dy holds with R and A_F explicit integrals; on a normalized fibre branch through a nonzero face root the exact differential contributes zero residue while Res(kappa x dy) = -kappa e alpha is nonzero."
   result: "Individual-place, and it survives ARBITRARY root multiplicity - the first mechanism here that handles repeated faces rather than avoiding them."
   review_note: "R16-C0 checkpoint 13 independently reconstructed the identity and the residue computation."
-  boundary: "NOT NEW. Guccione-Guccione-Valqui arXiv:1605.09430v2 Corollary 1.6 states, for ANY Jacobian pair with no minimality hypothesis, that no edge of the Newton polygon of P has slope 1, and their Theorem 1.5 proves it by exactly this mechanism - an explicit primitive, exactness of the associated form, and vanishing on a Newton-Puiseux branch of P. GGV attribute the bare statement further back, to Cassou-Nogues 2011 by a method of Makar-Limanov 2014, neither held here. Verified by the controller at the source, pages 4-5. The R20 prior-art audit returned NOT FOUND because this paper was not in its corpus. Slope one only in any case; it does not touch A != B."
+  boundary: "NOT NEW. Guccione-Guccione-Valqui arXiv:1605.09430v2 Corollary 1.6 states, for ANY Jacobian pair with no minimality hypothesis, that no edge of the Newton polygon of P has slope 1, and their Theorem 1.5 proves it by exactly this mechanism - an explicit primitive, exactness of the associated form, and vanishing on a Newton-Puiseux branch of P. GGV attribute the bare statement further back, to Cassou-Nogues 2011 by a method of Makar-Limanov 2014, neither held here. Verified from the source, pages 4-5. The R20 prior-art audit returned NOT FOUND because this paper was not in its corpus. Slope one only in any case; it does not touch A != B."
   files:
   - research/r17/slope-one-support-wedge/02-wedge-terminal-theorem-or-control.md
   - research/general-pq-carry-20260911/r16/c0-terminal-referee/checkpoint-13-slope-one-and-liouville.md
@@ -1245,18 +1245,19 @@ nodes:
   - research/r24-common-prefix/check_native_degenerate_cusp_control.py
 
 - id: R24_ONE_STEP_RESONANCE_TRAP
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   lane: R27-A
   owner: master
-  review: pending
+  review: research/r24-common-prefix/review-20260920-luna-one-step-resonance-trap.md
   depends_on:
   - R24_TERMINAL_SELF_INTERACTION_RESONANCE
   statement: At a simple common critical point omega carrying leakage h(omega)!=0 and the homogeneous Wronskian degeneracy, let two solved terminal jets first differ at row n by (X,Y), repairing a row-(n-1) defect R via nL(X,Y)=-R. The exact change in the next cokernel class is h(omega)*((R/g)'(omega))/n.
-  result: This is a difference identity, not by itself an obstruction. If E_j=D_j-D_j^(Keller), the actual next obstruction is the total class Theta_n(omega)=E_n(omega)+h(omega)*((R/g)'(omega))/n. A literal native control cancels old residual -2 against forced change +2, refuting the unconditional trap. The packet-04 row-11 application survives because its old next residual is zero.
+  result: Luna Max independently passes the one-step difference identity and the packet-04 specialization. If E_j=D_j-D_j^(Keller), the actual next obstruction is the total class Theta_n(omega)=E_n(omega)+h(omega)*((R/g)'(omega))/n. A literal native control cancels old residual -2 against forced change +2, refuting the unconditional trap. The packet-04 row-11 application survives because its old next residual is zero.
   boundary: Use only together with R24_RESONANCE_TOTAL_DEFECT_CORRECTION. It does not prove every leakage trajectory creates a nonzero total class; multiple roots require separate g-adic analysis.
   files:
   - research/r24-common-prefix/05-degenerate-cusp-resonance-trap.md
   - research/r24-common-prefix/check_degenerate_cusp_resonance_trap.py
+  - research/r24-common-prefix/review-20260920-luna-one-step-resonance-trap.md
 
 - id: R24_NATIVE_FIRST_UNABSORBABLE_ROW
   status: EXACT-COMPUTATION-SCOPED
@@ -1624,9 +1625,9 @@ nodes:
   review: research/r30-general-polar-rules/87-terminal-mate-resonance-luna-review.md
   lane: R27-A
   depends_on: [R24_TERMINAL_SELF_INTERACTION_RESONANCE, R30_PRIMITIVE_CANONICAL_PRIMARY_MECHANISM]
-  statement: Derive the terminal weighted resonance condition for a polynomial mate in the canonical primitive local source chart.
+  statement: Derive the final weighted resonance condition for a polynomial mate in the canonical primitive local source chart.
   result: "If B=v^r+lambda*t^b+higher terms has a Laurent mate with J(B,q)=t^h times a unit, then b divides h+1. On the reviewed primitive canonical kernel this gives b divides a*(k-1); hence every canonical family with gcd(a,b)=1 and b not dividing k-1 has no polynomial Keller mate, independently of mate degree."
-  boundary: "Independent-pass only for the displayed formal terminal chart and complete primitive canonical kernel. The source pullback must actually be a finite-power Laurent series; arbitrary RNS inputs, translated prefixes, and the resonant sectors b divides a*(k-1) (including b=1 and k=1) remain open. This is not a JC2 proof."
+  boundary: "Independent-pass only for the displayed formal final chart and complete primitive canonical kernel. The source pullback must actually be a finite-power Laurent series; arbitrary RNS inputs, translated prefixes, and the resonant sectors b divides a*(k-1) (including b=1 and k=1) remain open. This is not a JC2 proof."
   files:
   - research/r30-general-polar-rules/terminal-mate-resonance-20260919.md
   - research/r30-general-polar-rules/check_terminal_mate_resonance.py
@@ -3232,7 +3233,7 @@ nodes:
   owner: controller
   depends_on: [R17_RESIDUE_METHOD_BOUNDARY, R19_NONPROPER_PRIMARY, RNS_RECTANGULAR_RESIDUAL]
   statement: 'For f in C[x,y] and generic c, on the compactified normalized fibre P=c, Tr(f)(c,d) = -sum_(gamma: Q->inf) Res_gamma(f dQ/(Q-d)) - sum_(gamma: Q->b_gamma(c)) Res_gamma(f dQ/(Q-d)).'
-  strategy: 'Step 1: prove the identity and write check_trace_residue_bridge.py with an independent oracle (direct fibre solve versus branch residues) on the three controls of idea K1: P=x+y^n,Q=y; the non-Keller P=xy,Q=x; the common-power P=H^3,Q=H^5. Step 2: for the RNS survivor compute the principal-part sum from the R17/R20 escaping-branch data at a multiple face root and compare the algebraic dependence of the escape values b_gamma(c) on c with Chau''s (m r, m s) parametrization of A_f components.'
+  strategy: 'Step 1: prove the identity and write check_trace_residue_bridge.py with an independent reference checker (direct fibre solve versus branch residues) on the three controls of idea K1: P=x+y^n,Q=y; the non-Keller P=xy,Q=x; the common-power P=H^3,Q=H^5. Step 2: for the RNS survivor compute the principal-part sum from the R17/R20 escaping-branch data at a multiple face root and compare the algebraic dependence of the escape values b_gamma(c) on c with Chau''s (m r, m s) parametrization of A_f components.'
   success_condition: An inequality between principal-part coefficients and free branch coefficients, or a mismatch of degrees in c.
   kill_condition: The principal parts are determined by the same face data as the R17 residues (R17_RESIDUE_METHOD_BOUNDARY).
   boundary: Statement taken verbatim from the PLAN.md R27-A item of 18 September 2026; nothing here is proved.
@@ -3243,7 +3244,7 @@ nodes:
   - research/r27-trace-residue/check_trace_residue_bridge.py
   - research/r27-trace-residue/02-rns-split-cluster-trace-bound.md
   - research/r27-trace-residue/check_rns_split_trace_bound.py
-  note: Two independent derivations of the identity exist (packet 00, Groebner-oracle checker; packet 01, finite trace detector). Each author cross-reviews the other's before any status above OPEN.
+  note: Two independent derivations of the identity exist (packet 00, Groebner reference checker; packet 01, finite trace detector). Each author cross-reviews the other's before any status above OPEN.
 
 - id: R26_F2_CONSTRUCTION_ORACLE
   status: OPEN

@@ -68,6 +68,16 @@ when A0, B0 or C0 is removed or replaced by a strictly stronger universal
 parent. Local controls that imitate Keller jets without being Keller maps are
 evidence that the final bridge must be source-global and Keller-specific.
 
+## R24 one-step resonance increment (20 September 2026)
+
+An independent Luna Max review passes the one-step reduced-cokernel identity
+at a simple common critical point under the packet's explicit hypotheses. The
+row repair changes the next class by
+`h(omega)*((R/g)'(omega))/n`; the packet-04 specialization reproduces the
+claimed value. This is an increment identity only: the total class includes
+the pre-existing residual, and no universal higher-`g`-adic or source-global
+exclusion follows. Multiple roots remain outside scope.
+
 
 ## R26 demotion (18 September 2026)
 

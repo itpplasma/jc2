@@ -53,7 +53,8 @@ more bounded cases or compatible identities are accumulated.
 
 4. **GREEN — R24 final-stage machinery at scoped hypotheses.** The transverse
    recurrence, ramification/residual-class dichotomy, simple-root resonance,
-   multiple-root filters and deep-jet exclusion have independent passes.
+   one-step resonance increment, multiple-root filters and deep-jet exclusion
+   have independent passes.
    `ell>=2` is excluded in the reduced local residual-class model. The primitive
    `(1,2)`, even-`u`, maximal-span squarefree sector also has an independently
    reviewed polynomial approximate-root assembly through the required rows
