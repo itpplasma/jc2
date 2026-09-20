@@ -24,28 +24,39 @@ Keep unrestricted mathematical invention and exact counterexample construction a
 
 Each task names the literal source and revision, quantified conclusion, established versus conditional inputs, first open implication, decisive controls, output and consumer. After initial falsification, give a promising mechanism sustained depth. Reopen a retired method only with a materially changed hypothesis, a repaired source adapter, or a new independent invariant—not new terminology.
 
-## Two machines and model roles
+## Single-machine review and frontier roles
 
-**Machine 1** owns frontier discovery, local-model services, the existing OpenCode queue and frontier integration: Astra depth/invention plus Luna selection and reconstruction when explicitly assigned. **Machine 2** independently rebuilds, strengthens, reviews and finalizes frozen candidates; it is not a second discovery coordinator. Respect existing write scopes and avoid duplicate assignments.
+Machine 2 is no longer available. This checkout is the single Luna review and
+integration machine: Luna Max owns coordination, exact replay, repair,
+independent review, evidence promotion and all authoritative Git integration.
+There is no second closure coordinator. Keep review inputs source-pinned and
+send every load-bearing candidate through a fresh Luna review that did not
+author it.
 
-For the current synchronized support phase, this checkout is Machine 2:
-use Luna Max for coordination, exact replay, repair and independent review, and
-Sol Max only as a difficult-proof escalation. Do not invoke Astra or any
-local/free/cloud route here. Machine 1 may continue the remaining frontier
-work under its separate assignment and will pull the resulting checkpoints.
+A separate Astra worker may run frontier invention directly in this same
+directory. Astra work is currently **on hold for this review lane**: do not
+start new Astra calls, rewrite or reset its files, or treat its output as
+reviewed. Watch its commits and packets, preserve them, and review only a
+frozen candidate after it arrives. Astra is an inventor, never a referee or
+promoter; the single Luna controller remains authoritative.
 
-Astra Max is for invention and genuine replanning, never the referee of its own result. Assign a new universal theorem or pivot directly without requiring prior Luna failure. Escalate routine bounded execution only after materially different Luna attempts and a repair/review cycle fail, or an exact control defeats the method. A timeout is not strategic failure. No model is forbidden from finding new mathematics; role allocation does not confer proof authority.
+The local/free-model discovery fanout is disabled in this phase. Do not restart
+its queue or local model services as a side effect of review. Remote daemons may
+remain available but are not evidence. If the user explicitly reactivates a
+route, assign it a bounded falsifier or replay task and keep its output
+separate from Luna certification.
+
+Astra Max is for invention and genuine replanning, never the referee of its own result. In this phase it is paused here; any separate Astra packet must return through fresh Luna review before use. A timeout is not strategic failure. No model is forbidden from finding new mathematics; role allocation does not confer proof authority.
 
 Luna Max handles coordination, mathematical follow-through, implementation, exact replay, repair and independent review. Freeze every load-bearing candidate; a fresh Luna that did not author it checks both the proof and its intended application. Substantive mathematics introduced during repair needs another fresh review. Every output remains conditional until its required review and applicability are established.
 
 ## Low-trust breadth and computational trust
 
-Keep `/usr/bin/opencode` and configured local/cloud routes under the existing
-workflow only for an explicitly assigned frontier machine; credentials remain
-owner-only, and non-hosted routes use isolated context. On this Machine 2
-support checkout those routes are parked. Cheap/local/free models are not
-scheduled here and cannot certify frontier proofs or code. Preserve originating
-route, subsequent developer and reviewer separately.
+Keep `/usr/bin/opencode` and configured local/cloud routes parked in this
+review phase; credentials remain owner-only and non-hosted routes use isolated
+context. Cheap/local/free models are not scheduled here and cannot certify
+frontier proofs or code. Preserve originating route, subsequent developer and
+reviewer separately.
 
 Assign distinct mechanisms rather than identical broad prompts. Luna triages every raw packet; only promising survivors consume frontier development or Machine 2 closure work. Deduplicate known failures. A refuted proposal is useful only when it adds a reusable exact control or resolves an actual uncertainty. When generation outruns review, pause redundant slots or redirect them to already-specified tests; do not fill a queue merely to keep endpoints busy.
 

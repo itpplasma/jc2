@@ -9876,8 +9876,8 @@ nodes:
   - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
 
 - id: C_20260920_NORI_COPRIME_NODAL_EXCLUSION
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
   lane: UNBLOCK-TOPO
   depends_on:
   - UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM
@@ -9893,14 +9893,15 @@ nodes:
     has self-intersection rs and twice its affine node count is (r-1)(s-1).
     This subsumes the four nodal target families of the 11104-cover table.
   boundary: >-
-    Author application of a classical imported theorem, independent review
-    pending. Requires the whole nonproper divisor to be this irreducible
-    curve. Multiple components, m'>1 and non-nodal singularities exceeding
-    the stated resolution budget are not excluded. No universal C closure.
+    Reviewed application of a classical imported theorem. Requires the whole
+    nonproper divisor to be this irreducible curve. Multiple components, m'>1,
+    and non-nodal singularities exceeding the stated resolution budget are not
+    excluded. No universal C closure.
   imported_from:
   - NORI83-P327
   files:
   - research/frontier-global-20260920/C/01-nori-nodal-exclusion.md
+  - research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
   - research/frontier-global-20260920/C/check_nori_resolution.py
 
 - id: UNBLOCK_20260920_COVER_RANK_DEFICIT

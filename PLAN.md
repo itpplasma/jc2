@@ -224,14 +224,15 @@ Live C obligations:
   cover's intersection form. A positive deficit therefore excludes a plane
   source. The 11104-cover nodal table remains computation-scoped; its feasible
   exhaustive cells have scoped replay, and sampled cells are not proofs.
-  A new author proof applies Nori's Proposition 3.27 to the entire irreducible
+  Luna independently passed the Nori application for the entire irreducible
   nodal `m'=1` class: resolving only infinity gives `C^2=rs`, while
   `2*nodes=(r-1)(s-1)`, so the complement is cyclic for all coprime `r<s`.
-  This would exclude all four table families at every covering degree through
-  the reviewed abelian-complement theorem. The proof also forces finite
+  This excludes all four table families at every covering degree through the
+  reviewed abelian-complement theorem. The proof also forces finite
   non-nodal resolution cost at least `r+s-1` for a surviving complete
-  irreducible `m'=1` divisor. Independent review is pending; see
-  `research/frontier-global-20260920/C/01-nori-nodal-exclusion.md`.
+  irreducible `m'=1` divisor. Scope repairs and the first unsupported general
+  C implication are recorded in
+  `research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md`.
   Further enumeration of those nodal families is unnecessary for this exclusion;
 - the filled-end `Z_rho=S3` condition remains only a conditional consumer.
   The source-end relative product identification and complete retained/missing
