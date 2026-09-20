@@ -38,6 +38,11 @@ detectors:
   support/rank filters, generated-meridian lemma, and finite computation; its
   cycle-rank conjecture remains open. The B0 equilibrium route is now also
   independently closed as an exact reparameterization of the raw escape count.
+- The unconditional escape-defect review now passes with scope: the exact
+  fibrewise/Keller escape identities, normalization-count correction, global
+  budget, and Kaliman bound `E(c) >= mu` are promoted. Pointwise excess
+  nonnegativity at multibranch points, the old `nu_i` seed inequality at
+  singular/special values, and all passport consequences remain open.
 - E/C0 interpolation is no longer a promising closer: the reviewed localized
   control and the single-multiplier calculation show that broad all-fibre,
   finite-free, Euler-ledger, and higher-order differential-access hypotheses
@@ -53,8 +58,10 @@ Review only claims that will be consumed.
 Priority reviews:
 
 1. **FIB/ESC core:** independently reviewed with scope. The corrected
-   affine-ramification term `R_aff`, the all-c value degree sum, and the
-   generic rW formula are recorded; singular/special-value corrections remain open.
+   affine-ramification term `R_aff`, the all-c value degree sum, the
+   normalization-count correction, and the Kaliman bound `E(c) >= mu` are
+   recorded; pointwise multibranch excess and singular/special-value source
+   adapters remain open.
 2. **Line-component rigidity:** independently reviewed with scope. An A1 fibre
    component has degree-one Q-restriction and carries no finite-valued escape,
    subject to the named Abhyankar--Moh--Suzuki and Chau inputs.

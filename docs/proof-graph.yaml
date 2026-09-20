@@ -8958,21 +8958,28 @@ nodes:
   - research/unblock-round-20260920/packets/P-S09-infinity-asymmetry.md
   - research/unblock-round-20260920/02-luna-review-fibre-escape-identity.md
 - id: UNBLOCK_20260920_ESCAPE_DEFECT_UNCONDITIONAL
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-escape-defect.md
   lane: UNBLOCK-ROUND
   statement: >-
-    Unconditional form of the escape identity: for every c, E(c) = sum_i m_i rho_i(c) + Theta(c), where
-    rho_i(c) counts normalization points of h_i on the line P = c, the local term at any point q of S_F on
-    the line is the fibre-count defect mu - |F^(-1)(q)|, and Theta(c) >= 0 collects the singular and
-    special points; in Kaliman form E(c) >= mu for every c.
+    The exact fibrewise escape identity and its Keller specialization hold at every admissible target line:
+    E(c) is the sum of the fibre-count defects mu - |F^(-1)(q)| over q in l_c cap S_F. The branch lower
+    bound delta(q) >= m_i, the global budget mu - 1 = sum_i m_i + sum_q epsilon_q, and the normalization-count
+    decomposition E(c) = sum_i m_i rho_i(c) + Theta(c) are valid at the recorded hypotheses. In Kaliman form,
+    mu > 1 implies E(c) >= mu for every c.
   boundary: >-
-    Author packet S05, status PARTIAL: off the finite set Sing(S_F) union Sp the seed inequality
-    sum_i m_i nu_i(c) >= mu holds; through singular or special points sum_i m_i nu_i(c) may be smaller
-    than E(c) and the seed inequality is not proved by this route. The framework's generic local model
-    z^e = s^I is only the generic picture.
+    Promotion does not include the seed inequality sum_i m_i nu_i(c) >= mu - 1 at singular or special
+    values, pointwise nonnegativity of epsilon_q at multibranch points, or any all-degree passport
+    consequence. The packet's global excess sign uses the recorded Orevkov theorem; the singular/special
+    point correction remains a source-faithful open ancestor. Smooth-component exclusion is conditional on
+    the named AMS, Kaliman and Chau inputs and cannot be combined with RNS normalization after a target change.
+  result: >-
+    Independent reconstruction and both exact control scripts pass. The first unresolved implication is
+    pointwise multibranch additivity / intersection control; the promoted identities and E(c) >= mu leave
+    nontrivial Keller degree possible.
   files:
   - research/unblock-round-20260920/packets/P-S05-kaliman-escape-bound.md
+  - research/unblock-round-20260920/02-luna-review-escape-defect.md
 - id: UNBLOCK_20260920_LINE_COMPONENTS_CARRY_NO_ESCAPE
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/02-luna-review-a1-fibre-rigidity.md

@@ -4917,3 +4917,22 @@ de Rham classes, so vertical partial fractions do not generate the whole
 kernel; literal polynomial and localized generic-fibre rings must also be
 separated. The bounded-residue span remains unproved and this route is not a
 TR-Keller shortcut.
+
+## Unconditional escape defect — scoped independent pass (20 September 2026)
+
+The Luna Max review
+`research/unblock-round-20260920/02-luna-review-escape-defect.md` independently
+reconstructs the exact fibrewise escape identity from projective
+Riemann--Hurwitz while retaining affine ramification and the normalization
+gluing defect. It promotes the Keller form
+`E(c) = sum_{q in l_c cap S_F} (mu - |F^(-1)(q)|)`, the local lower bound
+`delta(q) >= m_i`, the global Euler/escape budget, and the normalization-count
+correction `E(c) = sum_i m_i rho_i(c) + Theta(c)` at their recorded hypotheses.
+It also verifies the Kaliman consequence `E(c) >= mu` for `mu > 1` and the
+smooth-component exclusion conditional on the named AMS/Kaliman/Chau inputs.
+
+The review explicitly leaves pointwise excess nonnegativity at multibranch
+points open. The old `nu_i` seed inequality is not promoted through singular or
+special values, and no passport or JC2 exclusion follows. Both exact control
+scripts pass at the frozen base; the first unresolved ancestor is a
+source-faithful multibranch intersection/additivity theorem.
