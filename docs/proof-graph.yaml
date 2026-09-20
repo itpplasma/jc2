@@ -9672,6 +9672,7 @@ nodes:
   - research/frontier-parallel-20260920/B0/43-independent-review-cross-factor-adjunction.md
   - research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
   - research/frontier-parallel-20260920/B0/48-luna-review-adjunction-sign-frontier.md
+  - research/frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md
 
 - id: B0_20260920_CUSP_AGGREGATE_DEFICIT
   status: REFUTED
@@ -9788,6 +9789,30 @@ nodes:
   - research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md
   - research/unblock-round-20260920/packets/P-INV-A-topology-2.md
   - research/unblock-round-20260920/boundary-torsion/05-luna-review-two-component-common-slope.md
+
+- id: UNBLOCK_20260920_MONODROMY_TWO_COMPONENT_TORUS_LINK_SUBCLASS
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MONODROMY_TWO_COMPONENT_COMMON_SLOPE
+  statement: >-
+    For the complete two-component divisor D_k:(v-u^k)(v+u^k)=0, k>=2,
+    the marked group is <a,b | (ab)^k=(ba)^k> with infinity relation
+    sz=1, z=(ab)^k. The displayed degree-three action at k=3 satisfies
+    retained fixed sheets but has an unfilled-orbit H_1 quotient, so it
+    violates retained normal generation.
+  result: >-
+    This is an exact marked target subclass calculation and a
+    reusable obstruction under the complete-divisor/peripheral-adapter
+    hypotheses. It does not classify arbitrary common-slope factorizations.
+  boundary: >-
+    The note is not an actual polynomial Keller source and the universal
+    marked peripheral presentation/gluing theorem remains open. Infinity
+    framing and the Fox/Reidemeister--Schreier calculation require fresh
+    cross-review.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/13-luna-review-two-component-torus-link-subclass.md
 
 - id: UNBLOCK_20260920_COVER_RANK_INTERSECTION_IDENTITY
   status: INDEPENDENT-PASS-WITH-SCOPE

@@ -5179,14 +5179,14 @@ impossible on every component. B0/39 is an exact target control attaining the
 one-degree deficit on proper one-place parametrizations with the same leading
 data; a stronger deficit cannot follow from target Chau geometry alone.
 
-The live terminal B0 theorem is now
-
-    D=sum_alpha m_alpha*d_alpha<=mu-2,
-
-or an equivalent contradiction such as `R_fin=0`. It must use additional
-same-source literal Keller/RNS structure, plausibly a simultaneous
-next-coefficient/common-prefix relation across all contact polynomials.
-Another componentwise loss compatible with `D>=mu-1` is not a closer.
+The aggregate target `D<=mu-2` is retired in the generic-centre frame: the
+reviewed translation floor gives `D>=(s-1)(mu-1)`. The live terminal B0
+theorem is instead the cross-factor adjunction sign (or an aggregate
+effective-divisor substitute) forcing `R_fin<=0`. The exact control
+`frontier-parallel-20260920/B0/49-luna-localized-adjunction-sign-control.md`
+shows why boundary/divisor degree and `J=1` alone cannot supply that sign:
+on a Laurent localization the proposed pointwise inequality fails. A literal
+RNS/source-boundary lemma is still required.
 
 ## B0 capacity review (20 September 2026)
 
@@ -5225,4 +5225,9 @@ The remaining live B0 sign has a fresh Luna scope note at
 the defect identity is valid, but no source-global sign is known. The C
 two-component common-slope node likewise has a fresh Luna OPEN review at
 `boundary-torsion/05-luna-review-two-component-common-slope.md`; its
-generation inequality is sharp and needs a concrete marked presentation.
+generation inequality is sharp and needs a concrete marked presentation. A
+new narrow subclass calculation in
+`boundary-torsion/13-luna-review-two-component-torus-link-subclass.md`
+computes the marked group and a retained-label filling failure for
+`D_k:(v-u^k)(v+u^k)=0`, `k>=2`; it remains author-level pending fresh
+cross-review and does not cover arbitrary factorizations.
