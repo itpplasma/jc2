@@ -7145,6 +7145,68 @@ nodes:
   - research/frontier-parallel-20260920/B0/17-invariant-line-and-nonlinear-ray-exclusion.md
   - research/frontier-parallel-20260920/B0/18-luna-review-invariant-line-ray.md
 
+- id: R30_A0_CANONICAL_RADIAL_RESIDUES
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/16-luna-review-canonical-radial-residues.md
+  lane: R30-A0
+  depends_on: [R30_A0_MULTIPLIER_DIFFERENTIAL_RIGIDITY]
+  statement: >-
+    Assuming the reviewed A0 trace-image and codifferent inputs, the canonical
+    radial primitive gives the residue evaluator on `K0`; centered brackets of
+    integral normalization elements lie in `Hsat_0` and are annihilated there.
+  result: >-
+    The radial identities, residue quotient, tame codifferent input and
+    integral-bracket primitive pass with the supplied controls.
+  boundary: >-
+    The finite-frame curvature is not shown to decompose into centered
+    integral brackets plus restricted boundaries; source Euler differentiation
+    need not preserve `K0`. A0 and JC2 remain open.
+  files:
+  - research/frontier-parallel-20260920/A0/15-canonical-radial-residues-and-integral-bracket-annihilation.md
+  - research/frontier-parallel-20260920/A0/16-luna-review-canonical-radial-residues.md
+  - research/frontier-parallel-20260920/A0/16-canonical-radial-residue-receipt.json
+
+- id: R30_B0_FORMAL_ALL_ORDER_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/19-luna-review-formal-control.md
+  lane: R30-B0
+  depends_on: [R30_B0_INVARIANT_LINE_NONLINEAR_RAY]
+  statement: >-
+    The supplied vector-field control has a valid nonresonant formal
+    all-order Keller eigenpair and infinite Euler orbit, while its fixed-point
+    linearization rules out polynomial eigenfunctions.
+  result: >-
+    The fixed point, eigenvalues, rational-time face, formal recursion,
+    constant-Jacobian identity and infinite-orbit calculation replay.
+  boundary: >-
+    Formal compatibility does not imply polynomiality. Complete native RNS
+    equations plus literal support implying the finite spectral annihilator
+    `O=0` remains unproved; packets 13--14 are still author-level.
+  files:
+  - research/frontier-parallel-20260920/B0/18-all-order-formal-control-and-integration.md
+  - research/frontier-parallel-20260920/B0/19-luna-review-formal-control.md
+  - research/frontier-parallel-20260920/B0/19-formal-control-receipt.json
+
+- id: R30_E_VALUATIVE_ROWS_FIRST_TRANSVERSE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/valuative-rows-luna-review.md
+  lane: R30-E
+  depends_on: [R30_E_INTEGRAL_DIRECTION_ZERO_WEIGHT_RIGIDITY, R30_E_CONDUCTOR_PULLBACK_LENGTH]
+  statement: >-
+    In the visible-transverse, nonconstant-corrected-residue sector, the
+    valuation rows and shifted Poisson bracket exclude equal and subcritical
+    orders; a Keller missing prime satisfies `gcd(g,e_E)=1` and `e_E>=g`.
+  result: >-
+    The value-group, row, bracket-shift and differential-order calculations
+    pass with the stated controls.
+  boundary: >-
+    Constant-corrected-residue, no-regular-direction and both-polar sectors
+    remain uncovered. No all-prime E or JC2 closure follows.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/valuative-rows-and-first-transverse-exclusion.md
+  - research/frontier-parallel-20260920/E-GENERIC/valuative-rows-luna-review.md
+  - research/frontier-parallel-20260920/E-GENERIC/valuative-rows-receipt.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

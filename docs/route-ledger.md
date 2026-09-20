@@ -4190,6 +4190,38 @@ The three-branch interpolation, Wronski map, and constant-projective-motion
 consumer pass under the reviewed source/flow inputs. The complementary
 nonconstant-cross-ratio high-genus sector remains open.
 
+## A0 canonical radial residues (20 September 2026)
+
+`research/frontier-parallel-20260920/A0/15-canonical-radial-residues-and-integral-bracket-annihilation.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/A0/16-luna-review-canonical-radial-residues.md`.
+The radial primitive, residue evaluator on `K0`, tame codifferent input and
+annihilation of centered brackets of integral normalization elements in
+`Hsat_0` pass under A0-13's hypotheses. The finite-frame curvature is not
+shown to decompose into that bracket subspace plus restricted boundaries, and
+source Euler differentiation need not preserve `K0`; A0 and JC2 remain open.
+
+## B0 formal all-order control (20 September 2026)
+
+`research/frontier-parallel-20260920/B0/18-all-order-formal-control-and-integration.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/B0/19-luna-review-formal-control.md`.
+The fixed-point, eigenvalue, rational-face, nonresonant formal recursion,
+formal Jacobian and infinite-orbit calculations replay. It is a non-Keller
+control: formal eigenpairs do not imply polynomial eigenfunctions. The first
+open bridge remains complete native RNS equations plus literal support
+implying the finite spectral annihilator `O=0`.
+
+## E visible-transverse valuative rows (20 September 2026)
+
+`research/frontier-parallel-20260920/E-GENERIC/valuative-rows-and-first-transverse-exclusion.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/E-GENERIC/valuative-rows-luna-review.md`.
+The row decomposition, shifted bracket, equal/subcritical exclusions and
+Keller order constraints pass for the visible nonconstant-corrected-residue
+sector. Constant-corrected residues, no regular affine direction and the
+both-polar sector remain open; no E or JC2 closure follows.
+
 ## E integral-direction zero-weight rigidity (20 September 2026)
 
 `research/frontier-parallel-20260920/E-GENERIC/08-integral-direction-zero-weight-rigidity.md`
