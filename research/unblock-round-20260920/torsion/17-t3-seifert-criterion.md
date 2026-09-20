@@ -1,0 +1,37 @@
+# T3 made explicit: the end of X_(H,R) is a filled Seifert cover of the torus-knot exterior, and Z_can = S^3 forces genus zero and at most two exceptional fibres
+
+Author: coordinator (Fable 5.1), 21 September 2026. AUTHOR-PROOF plus exact computation (`t3_seifert.g`, `t3_lowindex.g`); not Luna-reviewed. Consumer: notes 11, 12; PLAN lane C.
+
+## 1. The end at infinity
+
+Let h be a dual-of-graph curve of type (k-1, k) (one place at infinity, Puiseux type (k-1, k)), so its link at infinity K = h cap S^3_R is the torus knot T(k-1, k), and E_K = S^3_R minus N(K) is Seifert fibred over the disc with two cone points of orders k-1 and k, with regular fibre h_K = (k-1)k mu_K + lambda_K in the basis (meridian, 0-framed longitude) of the boundary torus. By the affine Lefschetz theorem (A^2 minus h is Stein, the distance function has critical points of index at most 2, so the part outside a large ball carries pi_1 onto the whole), pi_1(E_K) -> pi_1(A^2 minus h) = B_k is onto; the meridian mu_K maps to a half-twist sigma and the fibre h_K to the full twist Delta^2 (the weighted C^*-action on the (a_1, a_0)-plane with weights (k-1, k) is the scaling of the roots). For k = 4 the cores of the two exceptional fibres map to x = sigma_1 sigma_2 sigma_3 sigma_1 (x^3 = Delta^2, the Z/3-symmetric polynomials x^4 + a_1 x) and y = sigma_1 sigma_2 sigma_3 (y^4 = Delta^2, the polynomials x^4 + a_0).
+
+Let rho: B_k -> Sym(Omega) be transitive of degree mu, with retained set R = Fix(rho(sigma)) (the maximal choice; a smaller Gamma-invariant R only removes retained fillings). Let Sbar = F^-1(S^3_R) in the normalization Ybar_H, the mu-fold cover of S^3_R branched along K, and M~ the unbranched mu-fold cover of E_K with monodromy rho restricted to pi_1(E_K). M~ is Seifert fibred over the orbifold cover B~ of D^2(k-1, k): fibre degree N = the order of rho(Delta^2) (a central element of a transitive group has all cycles of the same length), base degree D = mu/N; the base sheets are the <Delta^2>-orbits, on which x, y, sigma induce permutations xbar, ybar, sigmabar with xbar^(k-1) = ybar^k = 1. The boundary tori of M~ are the <sigma, Delta^2>-orbits on Omega, i.e. the <sigmabar>-orbits on the base sheets, tbar of them; the preimages of the cone points are the <xbar>- and <ybar>-orbits, n_(k-1) and n_k of them, an orbit of length l giving a cone point of order (k-1)/l resp. k/l. Riemann-Hurwitz for the underlying surface: chi(B~) = n_(k-1) + n_k - D.
+
+## 2. The fillings
+
+The compact core of X_(H,R) is Ybar cap F^-1(B^4) minus the neighbourhoods of the missing components; its boundary Z_can is M~ with every boundary torus filled or glued: (i) a retained torus T_O (sigma fixes the sheets of O, |O| = N) is filled by the solid torus that is the neighbourhood of the retained circle over K; the filling slope is the lifted meridian mu~. On T_O the stabilizer lattice is Z + NZ, the lifted fibre is N h_K = ((k-1)kN, N), and mu~ = (1, 0): intersection number -1, so a retained filling produces a regular fibre, never an exceptional one. (ii) A missing torus T_O (sigma moves the sheets of O) belongs to a missing component E_j; if E_j has one place at infinity (E_j cap B^4 is a disc D_j), the neighbourhood of D_j is a solid torus glued along T_O with meridian the boundary of D_j, i.e. the longitude of the circle L~_O = E_j cap Sbar framed by D_j; since F(D_j) = h cap B^4 is a disc bounded by K in B^4, that framing is the lift of the 0-framed longitude of K, so the filling slope is the lift c_l lambda_K with c_l the order of rho(lambda_K) = rho(Delta^2 sigma^(-(k-1)k)) on O. With c_f the order of rho(Delta^2) on O, the exceptional order of the filled fibre is
+
+    q_O = det( c_f((k-1)k, 1), (0, c_l) ) / |O| = (k-1) k c_f c_l / |O|.
+
+(iii) If E_j has p_j >= 2 places at infinity, the neighbourhood boundary of E_j cap B^4 is a Seifert piece over a p_j-punctured sphere glued along p_j tori, and Z_can is a graph manifold; this case is not treated here beyond the remark that S^3 contains no incompressible torus.
+
+## 3. Criterion
+
+Theorem 3.1 (all missing components with one place at infinity). If Z_can = S^3 then the closed Seifert manifold obtained from M~ by the fillings of section 2 is S^3, hence: (a) the filled base has genus 0, i.e. n_(k-1) + n_k - D + tbar = 2; (b) the exceptional fibres, namely the cone points of order > 1 (xbar-orbits of length < k-1, ybar-orbits of length < k) and the missing fillings with q_O > 1, number at most two; (c) if two, their orders are coprime (and the Euler number is +-1/(pq), not checked here). Each quantity is computed from rho alone (`t3_seifert.g`).
+
+Proof. Z_can is the closed Seifert manifold described (fillings along non-fibre slopes keep the Seifert structure, adding an exceptional fibre of order |slope . fibre|); S^3 is Seifert fibred only over S^2 with at most two exceptional fibres, of coprime orders. QED.
+
+## 4. Results
+
+| cover | mu | N | genus of filled base | exceptional fibres | S^3-compatible |
+|---|---|---|---|---|---|
+| standard B_4 -> S_4 | 4 | 1 | 0 | cone 3, missing filling 6 | no (3, 6 not coprime) |
+| Burau mod 7, degree 342 (passes T1) | 342 | 3 | 8 | 1 cone of order 2, 17 missing fillings of orders 6..18 | no |
+| all 28 covers of B_4 of index <= 10 with a fixed sheet (`t3_lowindex_10.log`) | | | | | none compatible |
+
+So T3, in this explicit form, independently excludes every small cover and the T1-surviving Burau cover; it is the third leg of note 11 made computable, for the irreducible braid family under the one-place hypothesis on the missing components. That hypothesis is itself computable (the number of <sigma, lambda_K>-orbits inside each missing peripheral orbit) and should be added to the script; when it fails, the graph-manifold case (iii) applies.
+
+## 5. Why this matters for the universal theorem
+
+T3 does not need T1 or T2: it is a condition on rho restricted to the torus-knot group at infinity, a much smaller group than B_k, and it is expressed by orbit counts (genus zero) and by at most two exceptional fibres. For large mu the genus formula 2 - 2g = n_(k-1) + n_k - D + tbar with n_(k-1) <= D, n_k <= D, tbar <= D forces the base action of the knot group to be almost free of orbits, while T2 (Euler) forces many fixed points of sigma (tbar large). The two are in tension and a uniform contradiction from T2 + T3 alone, independent of T1, is a concrete target: it would close the family without the finite-image classification.
