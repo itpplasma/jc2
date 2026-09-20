@@ -83,7 +83,9 @@ linearization shortcut while preserving its other formal features.
 ## 4. Controls and first unsupported implication
 
 - The southwest control with `H=xy^2,r=2,s=3,U=x,V=y+x^2y^4` has an
-  uncoupled `W_0=2x`, but the coupled `W_c` gives
+  independently chosen uncoupled comparison `W_0=2x`, but the displayed
+  coupled definition actually gives
+  `W_c=2y+2x^2y^4-3 beta x^2y^2` and
   `J(P,Q)=1+4x^2y^3+2xy^4+6 beta x^3y^5`; no spectral conclusion transfers.
 - Automorphisms give the finite endpoint `S=-sxy`; legal shears do not create
   a source coordinate. The localized Keller pair `P=x^d,Q=y/(d x^(d-1))`

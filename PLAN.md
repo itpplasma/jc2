@@ -57,6 +57,11 @@ work and never promote an author result without fresh Luna review.
   to target membership of the canonical potential, with a finite degree
   cutoff and a valid source-field/right-inverse consumer. The proper-power
   RNS residual has not been shown to force that annihilator.
+- **Angular-module classification.** B0/15--16 independently pass with
+  scope: for `S=-sxy+a(xy)N+Phi(N)`, the finite `X`-orbit cases are classified
+  in all degrees, and an exact infinite-orbit non-Keller control defeats
+  support/divergence shortcuts. The first universal gap is unchanged: no
+  adapter puts an arbitrary coupled RNS potential in this restricted module.
 - **Native/RNS filters.** Mixed-sign pruning, recurrence/resonance,
   approximate-root and deep-jet screens, the Hamiltonian image sieve and
   saturated-seed Poisson-content lemma pass at their stated scopes. R17's

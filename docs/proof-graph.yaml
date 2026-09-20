@@ -8057,6 +8057,29 @@ blocked_inferences:
   - research/frontier-parallel-20260920/B0/10-continuation-integration-and-exact-gap.md
   - research/frontier-parallel-20260920/B0/11-luna-review-continuation.md
 
+- id: R30_B0_FINITE_ANGULAR_MODULE_CLASSIFICATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/16-luna-review-astra-finite-angular-module.md
+  lane: R30-B0
+  depends_on: [R30_B0_EULER_CONTINUATION_SPECTRAL_CONSUMER]
+  statement: >-
+    In the explicit angular family `S=-sxy+a(xy)N+Phi(N)` with
+    `N=x^m y^n` and `m!=n`, the finite orbit of
+    `X=Cx partial_x-J(S,-)` is classified in all degrees; an explicit
+    three-factor annihilator follows in the finite cases.
+  result: >-
+    The coupled differential identities, restricted-family recurrence,
+    `R_Phi` classification, and factorial infinite-orbit non-Keller control
+    pass at their displayed scope. The southwest wording is corrected in the
+    author note.
+  boundary: >-
+    No source adapter forces an arbitrary literal RNS canonical potential into
+    this angular family or its Phi condition. General RNS support, axis and
+    resonance strata remain open; B0 and JC2 are not closed.
+  files:
+  - research/frontier-parallel-20260920/B0/15-astra-finite-angular-module-classification.md
+  - research/frontier-parallel-20260920/B0/16-luna-review-astra-finite-angular-module.md
+
 - id: R30_E_POLARIZED_RAMIFICATION_CONSUMER
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/E-GENERIC/06-luna-review-polarization.md

@@ -4056,6 +4056,19 @@ remaining bridge is unchanged: the proper-power RNS residual has not been
 shown to force the spectral annihilator or target membership of the canonical
 potential.
 
+## B0 finite angular-module classification (20 September 2026)
+
+The Astra candidate
+`research/frontier-parallel-20260920/B0/15-astra-finite-angular-module-classification.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/B0/16-luna-review-astra-finite-angular-module.md`.
+The explicit `S=-sxy+a(xy)N+Phi(N)` family is classified in all degrees, and
+the factorial tail gives an exact non-Keller control against support,
+divergence and origin-spectrum shortcuts. The coupled RNS identities pass,
+but no source adapter puts an arbitrary RNS potential in this restricted
+angular family; B0 remains open. The southwest comparison wording was
+corrected in the author note.
+
 ## A0 polynomial trace frame (20 September 2026)
 
 `research/frontier-parallel-20260920/A0/09-polynomial-trace-frame-and-ramification-class.md`
