@@ -10514,6 +10514,36 @@ nodes:
   - research/frontier-global-20260920/C/47-involution-equality-exclusion.md
   - research/frontier-global-20260920/C/check_involution_equality.g
 
+- id: C_20260921_QUARTIC_RETAINED_SUPPORT_CANDIDATE
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  statement: >-
+    Conditional canonical-quartic exclusion: with the actual full peripheral
+    centralizer and transported retained-label local counts, exact source
+    Euler leaves at most one sheet moved by all three meridians. Elementary
+    braid support arguments forbid this under transitive pure-braid image.
+  result: >-
+    A common-support singleton forces a three-sheet S3 orbit. Empty common
+    support forces four equal blocks with standard S4 action, even when
+    the original generators are not involutions. Equivariant retained sets
+    supply the opposing cardinality inequality without full retention.
+  boundary: >-
+    Source and composition reviews pending. In particular Gamma must equal
+    the actual half-twist centralizer, and both node branches and cusp
+    connectors must carry the claimed retained sets. No universal geometry
+    coverage or unrestricted JC2 conclusion follows.
+  files:
+  - research/frontier-global-20260920/C/51-single-common-moved-point.md
+  - research/frontier-global-20260920/C/52-equivariant-retained-sets.md
+  - research/frontier-global-20260920/C/53-zero-common-moved-blocks.md
+  - research/frontier-global-20260920/C/54-half-twist-centralizer.md
+  - research/frontier-global-20260920/C/21-quartic-peripheral-words.md
+  - research/frontier-global-20260920/C/30-quartic-local-subgroups.md
+
 - id: C_20260920_LOCAL_RETENTION_EULER
   status: AUTHOR-PROOF
   review: pending

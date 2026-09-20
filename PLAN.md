@@ -360,6 +360,20 @@ the marked braid adapter.
 
 ### Current C review queue
 
+The immediate quartic discovery target has simplified: C/51 and C/53
+give elementary zero/singleton common-support obstructions. A nontrivial
+finite transitive B4 action with transitive P4 must have at least two
+sheets moved by all three standard meridians. C/52 proposes the exact
+source-labelled opposite inequality: peripheral-centralizer invariance
+makes three equivariant retained sets, and actual local Euler says their
+union misses exactly one sheet. C/54 supplies the centralizer argument.
+If the C/21, C/30 and C/31 source interfaces and this composition pass,
+this excludes the complete canonical quartic in every degree without
+almost-simple classification. It does not cover arbitrary nonproper
+divisors. Fresh reviews separately cover the two permutation lemmas,
+the retained-set algebra, and the actual marked geometry. Do not promote
+this composition before those reviews; the source transport is load-bearing.
+
 The user's latest instruction selects bounded **Sol-low proof discovery**
 in distinct scopes. A separate process handles new reviews; do not duplicate
 that review process. Author proofs remain unpromoted until the required independent
