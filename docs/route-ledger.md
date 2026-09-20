@@ -2632,12 +2632,15 @@ has a fixed order: if `h(P,Q)=s^e u`, then
 `ord_E(dh(P,Q) wedge d ell(P,Q))=e-1`, while the pulled-back plane volume
 form has order three. Thus `e=4`. Etale base change preserves reducedness,
 so `h(P,Q)` is squarefree in `C[x,y]` and its distinct factors have signed
-E-orders summing to four. The corresponding divisor-class balance is valid
-when effective source closures and signed boundary orders are kept separate.
+E-orders summing to four.
 
-The exact local checker and fresh Luna Max review are **PASS WITH SCOPE**.
-They do not exclude the signed partitions or supply the missing conductor,
-branch-switching, infinity, or source-global realization argument.
+The original divisor-class equation was not sufficiently specified: Luna
+rejected it because the completion and signed infinity divisor were absent.
+The author note now repairs it by choosing a smooth completion and defining a
+fully signed infinity term. Review is **FAIL WITH SCOPE**: retain only the
+order-four/squarefree survivor class. The signed partitions, conductor,
+branch-switching, infinity realization, and source-global exclusion remain
+open.
 
 The Y4 packet reconstructs the degree-three branch cycles of the literal Y1
 projection (f(y)=y(1-y)/(y^3-2)) from its four simple branch values and
