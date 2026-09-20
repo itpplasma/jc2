@@ -3050,3 +3050,22 @@ R30_SOURCE_COHOMOLOGY_SC3_SECOND_CHART_ADAPTER:
   provenance: gate-run
   result: PASS
   seconds: 0.04
+
+R30_Y2_RETAINED_IDEAL_PULLBACK_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/check_retained_ideal_pullback.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_RETAINED_IDEAL_PULLBACK_CONTROL_WITH_SCOPE
+  extra_files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-record.json
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/175-retained-ideal-pullback.md: 45e946ed1fcefc8b8609f649c501863402996fff7d92e5d3b075401a494d3de0
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/175-retained-ideal-pullback-review.md: 0a1befceadb7b02673bf33c55afa4e93397378130a1ef6b8b360cf0691f3e4ba
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/check_retained_ideal_pullback.py: e8487a5c7b7a03946c4f82a25e9f00e5fb0e6b97d462322d830012578dfea203
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/retained-ideal-pullback-receipt.json: d7e9c408b04c3ec9f64c03e888a7e7360d80ab41006cb0b14b979a806a2621c0
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/retained-ideal-pullback.json: bcfae16bb0c36767f2b82903f3e86290cb3858799394bd4fcfc0490fb1d30049
+  provenance: gate-run
+  result: PASS
+  seconds: 0.07

@@ -4633,6 +4633,22 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-review/170-y2-actual-signed-norm-review.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/170-y2-actual-signed-norm-control/check_y2_actual_signed_norm_control.py
 
+- id: R30_Y2_RETAINED_IDEAL_PULLBACK_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/175-retained-ideal-pullback-review.md
+  lane: R27-G
+  depends_on: [R30_Y1_ACTUAL_NONPROPER_SOURCE_RECORD_CONTROL, R30_RETAINED_IDEAL_DIVISORIAL_LOCALIZATION]
+  statement: "Pull the actual retained height-one ideals through the literal quadratic normalization and reject a missing-prime relabelling and central-curve shortcut."
+  result: "For N=C[U,V,W]/(W^2+W-UV), the retained one-step ideal is (U(2W+1)^2,W(2W+1)^2); it localizes to the unit ideal at the missing E_U=(U,W+1), whereas the relabelled ideal is nonunit. The exact missing chart and repaired record validator pass independent Luna review."
+  boundary: "Exact source-faithful non-Keller retained-ideal adapter only. It does not construct an arbitrary Keller normalization, prove a source-uniform retained-ideal obstruction, or close the positive-essential endpoint/JC2."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/175-retained-ideal-pullback.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/check_retained_ideal_pullback.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/retained-ideal-pullback.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/retained-ideal-pullback-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/175-retained-ideal-pullback-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/check_retained_ideal_pullback.py
+
 - id: R30_BOUNDARY_RECTIFIED_NORMAL_FORM
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md

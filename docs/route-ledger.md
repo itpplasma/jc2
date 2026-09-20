@@ -2789,6 +2789,21 @@ signed norm/class identities for an actual source must be supplemented by a
 retained-ideal, `J=1`, or other source-global restriction. The packet is not a
 Keller source and gives no JC2 conclusion.
 
+## Y2 retained-ideal pullback (Luna review 175)
+
+The literal quadratic normalization now has an exact retained-prime pullback
+control. For `N=C[U,V,W]/(W^2+W-UV)`, the retained primes
+`R_U=(U,W)` and `R_B=(2W+1)` give
+`J_1=(U(2W+1)^2,W(2W+1)^2)`. At the missing prime
+`E_U=(U,W+1)`, the second generator is a unit, while a relabelled missing
+prime is nonunit. The exact chart `x=z, y=-z^-1+w` gives the same distinction
+on the central slice. Luna review 175 passes the repaired schema/source
+validator and mutation rejection.
+
+This is a source-faithful non-Keller adapter only. It prevents replacing an
+actual retained ideal by the central curve or a missing equation, but does not
+provide the source-uniform Keller positive-essential obstruction.
+
 ## Y3/Y4 source-faithful VK/Hurwitz controls (Luna review)
 
 Two literal polynomial-plane records now pass. The Keller automorphism
