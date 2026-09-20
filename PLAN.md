@@ -144,14 +144,17 @@ controls are not counterexamples.
 
 ## Review and execution
 
-- Machine 1 integrates main, runs the async local/free discovery pool, triages
-  controls, and gives Astra only compressed frontier dossiers.
+- Machine 1 integrates main, triages the focused reviews, and gives Astra only
+  compressed frontier dossiers.
+- **Current pivot (20 September 2026):** the broad local/free discovery pool is
+  deliberately paused. Focus only on Astra invention plus fresh Luna review on
+  B0 finite cusp contact and C source-labelled peripheral gluing. Do not restart
+  the fanout unless the coordinator explicitly reopens breadth.
 - Astra supplies invention/replanning, never certification. Every Astra result
   gets a fresh Luna review with exact scope and first unsupported implication.
 - Machine 2 independently reconstructs frozen candidates before promotion.
-- Local/free models generate diverse mechanisms, explicit families, and
-failure criteria; they are not referees. Queue work asynchronously and judge
-  outputs immediately; do not promote volume as proof progress.
+- Local/free models remain breadth-only and non-authoritative; they are paused
+  in the current pivot and must not be treated as referees.
 - Before each substantive integration: fetch main, inspect the dependency
   slice, preserve dirty concurrent work, run targeted checks and the gate, and
   push a small coherent commit. Never force-push.
