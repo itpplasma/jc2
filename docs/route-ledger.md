@@ -4734,6 +4734,18 @@ nonconstant units, loses retained sheets over `u=0`, and the undeleted fibre at
 the collision is singular; no whole-plane or JC2 implication follows. See
 `research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor-luna-review.md`.
 
+## E/C0 retained-companion moment control (20 September 2026)
+
+The Astra degree-four localized source has an independent
+`PASS-WITH-SCOPE / REPAIR` in
+`research/frontier-parallel-20260920/C0/e-residue-transport-20260920/17-astra-retained-companion-control-luna-review.md`.
+Its normalization, six transverse missing-curve intersections, ordinary
+triple point, cusp fibre, and nonzero complete moment replay pass. It defeats
+the weakened claim that retained companions force moment cancellation. The
+source has nonconstant units and principal deleted divisors; the infinity
+bounded-module check and the unit-free polynomial-source generation theorem
+remain open.
+
 ### Queue boundary-current candidate — killed (20 September 2026)
 
 The external queue's proposed source-boundary divergence current misapplied
@@ -4810,4 +4822,3 @@ frontier therefore starts strictly in the **nonabelian** complement class.
 Do not spend review capacity on the abelian corollary again; review the
 generation bound/C1--C5 inputs and attack group-level filling for an actual
 nonabelian common-slope divisor.
-

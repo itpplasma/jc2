@@ -8816,6 +8816,29 @@ nodes:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor.md
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/16-astra-all-fibre-localized-survivor-luna-review.md
 
+- id: E_20260920_RETAINED_COMPANION_MOMENT_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/17-astra-retained-companion-control-luna-review.md
+  lane: E
+  depends_on: [E_20260920_ALL_FIBRE_LOCALIZED_SURVIVOR_CONTROL]
+  statement: >-
+    A connected degree-four localized Jacobian-one source can retain companions
+    at every finite multibranch missing value while a bounded witness has a
+    nonzero complete weighted moment.
+  result: >-
+    The normalization, Jacobian, six transverse intersections, ordinary triple
+    point, cusp fibre, valuation at the ramified deletion, and nonzero residue
+    replay pass. The control defeats retained-companion cancellation and
+    logarithmic-residue generation at localized scope.
+  boundary: >-
+    The source has nonconstant units and principal deleted divisors, and the
+    infinity bounded-module thresholds remain conditional. It is not a
+    polynomial-plane Keller pair and gives no JC2 counterexample. The required
+    unit-free polynomial-source generation theorem remains open.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/17-astra-retained-companion-control.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/17-astra-retained-companion-control-luna-review.md
+
 - id: UNBLOCK_20260920_FIBRE_RIEMANN_HURWITZ_AND_ESCAPE_IDENTITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/02-luna-review-fibre-escape-identity.md
