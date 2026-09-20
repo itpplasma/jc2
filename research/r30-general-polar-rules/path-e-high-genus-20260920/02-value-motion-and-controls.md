@@ -1,11 +1,11 @@
-# D-HG2: finite-value motion, infinity poles, and exact high-genus controls
+# E2: finite-value motion, infinity poles, and exact high-genus controls
 
-20 September 2026. **AUTHOR-PROOF; independent Luna review pending.**
+20 September 2026. **INDEPENDENT-PASS-WITH-SCOPE for the stated theorem/control scope; reviewed in `04-luna-review.md`.**
 Novelty: **NOVELTY-UNRESOLVED**; the ingredients are classical branched-cover deformation and Riemann--Roch theory. This note continues 01-logarithmic-lift-obstruction.md, not a new status dashboard. No JC2 conclusion is claimed.
 
 ## 1. A computable subspace of the full logarithmic-lift problem
 
-Retain C,q,S,delta from D-HG1. Let Delta(r,T) in k[T] be the monic squarefree polynomial of the DISTINCT finite values q(S_fin), with all conjugates. These include unramified omitted points; a branch-discriminant alone is insufficient when additional finite points are omitted. Use the actual normalization, not the discriminant of an arbitrary nonmaximal order.
+Retain C,q,S,delta from E1. Let Delta(r,T) in k[T] be the monic squarefree polynomial of the DISTINCT finite values q(S_fin), with all conjugates. These include unramified omitted points; a branch-discriminant alone is insufficient when additional finite points are omitted. Use the actual normalization, not the discriminant of an arbitrary nonmaximal order.
 
 Assume Delta has positive T-degree. Separability gives the unique residue class
 
@@ -16,7 +16,7 @@ At each root alpha, differentiating Delta(r,alpha)=0 proves
 
     c(r,alpha)=delta(alpha).
 
-For h=c(r,q), the finite jet conditions of D-HG1 are satisfied: q-alpha has order e, so c(r,q)-delta(alpha) has order at least e. ALL polynomial h=a(r,q) satisfying those conditions form the congruence class
+For h=c(r,q), the finite jet conditions of E1 are satisfied: q-alpha has order e, so c(r,q)-delta(alpha) has order at least e. ALL polynomial h=a(r,q) satisfying those conditions form the congruence class
 
     a = c mod Delta.                                    (V2)
 
@@ -30,7 +30,7 @@ Indeed q_z has order -m-1, delta_0 q has order at least -m, and the leading term
 
 Therefore a logarithmic lift with h in k[q] exists iff (V2) has an affine-linear representative. If deg Delta>=2, this is equivalent to deg c<=1. If deg Delta=1 it always has a constant representative; if S_fin is empty there is no finite value condition.
 
-This polynomial-in-q test is ONLY A SUFFICIENT SUBSPACE of the full D-HG1 test unless L(E)=span{1,q}. Its failure does not exclude solutions h in L(E) that are not polynomials in q. Every use must either prove that span is complete or use the full Riemann--Roch evaluation matrix.
+This polynomial-in-q test is ONLY A SUFFICIENT SUBSPACE of the full E1 test unless L(E)=span{1,q}. Its failure does not exclude solutions h in L(E) that are not polynomials in q. Every use must either prove that span is complete or use the full Riemann--Roch evaluation matrix.
 
 ## 2. An all-genus localized etale control with a NONZERO obstruction
 
@@ -78,7 +78,7 @@ So the unique generic logarithmic lift exists. In source coordinates it is
 
     V = (x/n * partial_x + y/2 * partial_y)/r.          (V6)
 
-Direct differentiation gives V(r)=1 and V(q)=q/(nr). At a generic point of the fiber r=0 in X, its numerator is nonzero and (V6) has a pole. No alternative generic logarithmic lift removes this pole, because uniqueness was proved in D-HG1.
+Direct differentiation gives V(r)=1 and V(q)=q/(nr). At a generic point of the fiber r=0 in X, its numerator is nonzero and (V6) has a pole. No alternative generic logarithmic lift removes this pole, because uniqueness was proved in E1.
 
 The generic compactified fiber has genus (n-1)/2, while y^2=x^n at r=0 has rational normalization. The special affine fiber in X is smooth and irreducible (the singular point at the origin has been removed). Thus even zero generic obstruction does NOT imply constant genus at all values, and commuting regular lifts on the affine source do not imply a compactified lift regular at every parameter.
 
@@ -110,14 +110,14 @@ This is a representation control only, not a constructed polynomial fibration. I
 
 The implemented discovery target is now two exact problems, not the old vague connection argument:
 
-    DHG-GENERIC: for the actual reduced Keller source,
+    E-GENERIC: for the actual reduced Keller source,
        force [j]=0 in the FULL Riemann--Roch jet cokernel,
        or find another source-global contradiction.
 
-    DHG-SPECIAL: if the unique generic lift exists,
+    E-SPECIAL: if the unique generic lift exists,
        control its poles across every finite exceptional r
        on one compactification of the original source.
 
-The first control defeats a coframe-only proof of DHG-GENERIC. The second defeats generic-to-global completion without DHG-SPECIAL. Neither refutes a proof using the entire polynomial plane.
+The first control defeats a coframe-only proof of E-GENERIC. The second defeats generic-to-global completion without E-SPECIAL. Neither refutes a proof using the entire polynomial plane.
 
 All algebraic examples and local formulas here are independently written. Riemann--Roch source: Stacks tag 0B5B. The final constant-genus consumer is Chau, arXiv:1005.3866v2, Theorem 3 (published Ann. Polon. Math. 105 (2012), 13--19), already in the repository bibliography.
