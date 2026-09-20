@@ -28,6 +28,10 @@ CANONICAL = [
     "docs/literature.md",
     "docs/proof-graph.yaml",
 ]
+# Keep the dashboard compact without forcing repeated lossy rewrites whenever
+# a new reviewed route is integrated.  History still belongs in the ledger.
+PLAN_MAX_LINES = 320
+PLAN_MAX_BYTES = 28000
 NOTE_PATH_RE = re.compile(r"`((?:r\d\d-[a-z0-9-]+)/\d\d-[a-z0-9-]+\.md)`")
 # A node above OPEN must name the record of a review by someone other than its
 # author. These statuses need a tracked path; "pending" is not enough for them.
@@ -41,6 +45,8 @@ REVIEW_PATH_REQUIRED = {
 # "pending" until a reviewer looks at it; the count is reported in PLAN.md.
 REVIEW_PENDING_OK_PREFIX = "AUTHOR-PROOF"
 PLAN_MAX_STATUS_LINES = 4
+AGENTS_MAX_LINES = 110
+AGENTS_MAX_BYTES = 12000
 ACTIVE_STYLE_FILES = [
     "AGENTS.md",
     "PLAN.md",
@@ -124,7 +130,26 @@ def check_no_parallel_dashboard(problems: list[str]) -> None:
 
 def check_plan_is_not_a_diary(problems: list[str]) -> None:
     plan = (REPO / "PLAN.md").read_text(encoding="utf-8").splitlines()
+    if len(plan) > PLAN_MAX_LINES:
+        fail(
+            problems,
+            f"PLAN.md has {len(plan)} lines (limit {PLAN_MAX_LINES}); it is a dashboard, "
+            "not a log - compress it and move history to docs/route-ledger.md or a packet",
+        )
     status = [l for l in plan if l.startswith("Status (")]
+    raw = (REPO / "PLAN.md").read_text(encoding="utf-8")
+    # Resolvable note citations are navigation, not dashboard prose, and every
+    # lane adding one should not be pushed toward bare ambiguous labels again.
+    size = len(NOTE_PATH_RE.sub("", raw).encode("utf-8"))
+    if size > PLAN_MAX_BYTES:
+        fail(
+            problems,
+            f"PLAN.md has {size} bytes of prose (limit {PLAN_MAX_BYTES}); the "
+            "dashboard's context cost is bytes, not lines - a few very long "
+            "lines are as expensive as many short ones. Note-path citations are "
+            "excluded from this count; compress prose or move history to "
+            "docs/route-ledger.md",
+        )
     if len(status) > PLAN_MAX_STATUS_LINES:
         fail(
             problems,
@@ -233,6 +258,20 @@ def check_agent_surface(problems: list[str]) -> None:
     """Keep the always-loaded agent guide small and task-routed."""
     path = REPO / "AGENTS.md"
     text = path.read_text(encoding="utf-8")
+    lines = text.splitlines()
+    size = len(text.encode("utf-8"))
+    if len(lines) > AGENTS_MAX_LINES:
+        fail(
+            problems,
+            f"AGENTS.md has {len(lines)} lines (limit {AGENTS_MAX_LINES}); "
+            "move detailed research procedure to docs/agent/research-workflow.md",
+        )
+    if size > AGENTS_MAX_BYTES:
+        fail(
+            problems,
+            f"AGENTS.md has {size} bytes (limit {AGENTS_MAX_BYTES}); "
+            "keep it as a compact task router",
+        )
 
     required = (
         "## Task routing",
