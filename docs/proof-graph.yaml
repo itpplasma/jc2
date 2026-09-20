@@ -10417,8 +10417,8 @@ nodes:
   - research/frontier-global-20260920/C/43-luna-review-lattice.md
 
 - id: C_20260921_NILPOTENT_FOLD_IMAGE
-  status: AUTHOR-PROOF
-  review: research/frontier-global-20260920/C/44-luna-review-nilpotent-fold.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/46-luna-review-affine-primitive.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
@@ -10429,16 +10429,17 @@ nodes:
     image is nilpotent. This includes every action of the t=-1 Burau image.
   boundary: >-
     The abstract group lemma passed review. The t=-1 row-action sign was
-    repaired after review and awaits fresh confirmation. C/29--32 now have
+    repaired after review and freshly confirmed in C/46. C/29--32 now have
     an algebraic scope review; actual marked source hypotheses remain needed.
     No exclusion of arbitrary nonnilpotent fold images follows.
   files:
   - research/frontier-global-20260920/C/41-nilpotent-fold-image.md
   - research/frontier-global-20260920/C/44-luna-review-nilpotent-fold.md
+  - research/frontier-global-20260920/C/46-luna-review-affine-primitive.md
 
 - id: C_20260921_AFFINE_PRIMITIVE_QUOTIENT
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/46-luna-review-affine-primitive.md
   lane: UNBLOCK-TOPO
   depends_on:
   - C_20260921_NILPOTENT_FOLD_IMAGE
@@ -10453,12 +10454,14 @@ nodes:
     fold image. Lattice containment and kernel transitivity pass to blocks;
     descent of C4 itself is not asserted.
   boundary: >-
-    C/29--32 and source Euler remain explicit author dependencies.
-    The cubic presentation computation requires independent review.
+    C/29--32 have separate algebraic review; source Euler and the marked
+    source interface remain explicit dependencies. The cubic presentation
+    was independently replayed using a polycyclic conversion.
     Almost-simple primitive quotients and universal geometry remain open.
   files:
   - research/frontier-global-20260920/C/42-affine-primitive-euler.md
   - research/frontier-global-20260920/C/check_cubic_fold.g
+  - research/frontier-global-20260920/C/46-luna-review-affine-primitive.md
 
 - id: C_20260921_NONAFFINE_PRIMITIVE_REDUCTION
   status: AUTHOR-PROOF

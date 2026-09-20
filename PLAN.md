@@ -460,13 +460,13 @@ Connectivity exclusions need that pencil transport; C/35 is unaffected.
   non-Burau B4 representations and the geometric coverage remain open.
   C/41 excludes nilpotent fold images, including all actions at t=-1.
   C/44 passes the abstract lemma and requests a right-row sign clarification
-  in the Burau application; that clarification is applied and awaits a fresh
-  check. C/43 passes C/29--32 under the full-fold and marked-half-twist
+  in the Burau application; C/46 independently confirms that correction.
+  C/43 passes C/29--32 under the full-fold and marked-half-twist
   hypotheses, not as a universal geometric adapter. C/40 review is running.
-  C/42 now excludes all affine primitive block quotients at author scope:
+  C/42 now excludes all affine primitive block quotients at reviewed scope:
   Euler forces meridian order two or three, and the Coxeter/cubic quotients
-  contradict the descended C22/C32 consequences. A fresh Luna review of
-  this frozen packet is running; its cubic presentation replay passes.
+  contradict the descended C22/C32 consequences. C/46 independently passes
+  this frozen packet, including a separate polycyclic cubic-group replay.
   C/45 now gives an author uniform nonaffine reduction: every primitive
   B4 image neither affine nor almost simple has meridian fixed fraction
   at most one fifth, contradicting Euler, and the exclusion survives
