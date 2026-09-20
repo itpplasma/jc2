@@ -8673,6 +8673,56 @@ blocked_inferences:
   files:
   - research/frontier-parallel-20260920/C0/10-luna-review-trace-dual-determinant-count.md
 
+- id: R30_E_BOUNDED_POLARIZED_EQUATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/01-integral-polarized-equation-luna-review.md
+  lane: R30-E
+  depends_on: [R30_E_STABLE_FINITE_POLE_LATTICE]
+  statement: >-
+    For a smooth geometrically integral projective generic fibre of genus at
+    least two, with all finite q-ramification retained, existence of a
+    regular lift of the coefficient derivation together with a regular
+    connection on O(E) is equivalent to the complete bounded equation
+    r-qa-c(t,q) in the ramification Fitting ideal, with r in L(E) and a in
+    L(T). The criterion includes unramified points, poles, residue-field
+    descent and the scalar gauge.
+  result: >-
+    Fresh Luna review passes the local pole/ramification equations, Fitting
+    ideal, descent, scalar kernel and stated controls. The source-localization
+    adapter is valid conditionally on the actual open immersion and generic
+    fibre hypotheses.
+  boundary: >-
+    The criterion does not show that an actual polynomial Keller source
+    supplies a solution, a regular lift, or the polarization tangency needed
+    by the consumer. Ambient dimension counts are not existence proofs.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/01-integral-polarized-equation.md
+  - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/01-integral-polarized-equation-luna-review.md
+
+- id: R30_E_FINITE_MULTIPLICATION_ESCAPE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/02-finite-multiplication-escape-luna-review.md
+  lane: R30-E
+  depends_on: [R30_E_STABLE_FINITE_POLE_LATTICE, R30_E_FINITE_BOUND_TRANSPORT]
+  statement: >-
+    For the generic finite algebra T=k[X]/(Delta), W={r:tau(r)=tau(Tr)=0},
+    and a bounded witness f with nonzero residue image r=rho(f) in W,
+    some 1<=n<=d-2 has Q^n f in the finite-pole polynomial lattice but no
+    decomposition Q^n f=g+D_Q a with g in the bounded filtered space, even
+    for rational a on the complete generic curve.
+  result: >-
+    Fresh Luna review passes the trace-pairing argument, residue preservation
+    under multiplication, the arbitrary-rational-primitive contradiction,
+    and the quartic/non-Keller controls. For d<=2 the statement is vacuous.
+  boundary: >-
+    This escape is not yet a contradiction for an actual Keller source. The
+    missing bridge is either a source-global bounded decomposition for all
+    multiplication iterates or the canonical weighted higher-moment identity
+    that would annihilate the escaping class.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/02-astra-finite-multiplication-escape.md
+  - research/frontier-parallel-20260920/E-GENERIC/logarithmic-transport-20260920/02-astra-finite-multiplication-escape-luna-review.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR
