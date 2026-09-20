@@ -8859,8 +8859,8 @@ nodes:
   files:
   - research/unblock-round-20260920/packets/P-S05-kaliman-escape-bound.md
 - id: UNBLOCK_20260920_LINE_COMPONENTS_CARRY_NO_ESCAPE
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-a1-fibre-rigidity.md
   lane: UNBLOCK-ROUND
   statement: >-
     If a component C of a fibre P = c of a Keller pair is isomorphic to A^1, then Q|_C has degree one,
@@ -8875,11 +8875,16 @@ nodes:
     not Luna reviews. Theorem B(iv) and Corollary C use CHAU04-T1 at its recorded scope. INV-D-6 gives
     a five-line proof of the one-puncture statement from the two Keller facts. Novelty relative to Chau
     2012 (constant genus) unresolved.
+  result: The affine-line component restriction is affine-linear with one
+    pole and zero finite-valued escape. A disjoint union of n such components
+    gives the stated mu=n or vertical-nonproper-line dichotomy; literature
+    dependencies remain conditional.
   files:
   - research/unblock-round-20260920/packets/P-INV-B-fibres-1.md
   - research/unblock-round-20260920/verifier-reports/V-INV-B-fibres-1-mathematics.md
   - research/unblock-round-20260920/verifier-reports/V-INV-B-fibres-1-replication.md
   - research/unblock-round-20260920/packets/P-INV-D-construction-6.md
+  - research/unblock-round-20260920/02-luna-review-a1-fibre-rigidity.md
 - id: UNBLOCK_20260920_MONODROMY_GENERATION_BOUND
   status: AUTHOR-PROOF
   review: pending

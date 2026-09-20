@@ -1,6 +1,6 @@
 # JC2 live strategy — source-forcing after the 20 September unblock round
 
-20 September 2026. **JC2 remains OPEN.** The terminal contract is
+20 September 2026. **JC2 remains OPEN.** The full-scope contract is
 `docs/target.md`: either construct the polynomial inverse with all four
 composition identities or an exact characteristic-zero polynomial Keller
 counterexample. This file is the sole live task queue.
@@ -43,14 +43,12 @@ Review only claims that will be consumed.
 
 Priority reviews:
 
-1. **FIB/ESC core:** review the generic fibre identity
-      d_C = chi(C)+E_C,
-   its summed generic form, and the exact hypotheses of the proposed
-   all-special-value correction. Keep the non-Keller affine-ramification
-   correction `R_aff` explicit.
-2. **Line-component rigidity:** review the claim that an A1 fibre component
-   has degree-one Q-restriction and carries no escape. This is cheap and will
-   be used by the fibre/topology routes.
+1. **FIB/ESC core:** independently reviewed with scope. The corrected
+   affine-ramification term `R_aff`, the all-c value degree sum, and the
+   generic rW formula are recorded; singular/special-value corrections remain open.
+2. **Line-component rigidity:** independently reviewed with scope. An A1 fibre
+   component has degree-one Q-restriction and carries no finite-valued escape,
+   subject to the named Abhyankar--Moh--Suzuki and Chau inputs.
 3. **Topology:** the abelian-complement theorem is now independent
    `PASS-WITH-SCOPE`. Review `UNBLOCK_20260920_MONODROMY_GENERATION_BOUND`
    and the exact C1--C5 inputs that the first nonabelian theorem will consume.
@@ -61,7 +59,7 @@ Priority reviews:
 
 No review is needed merely because main advanced in an unrelated lane.
 
-## 3. ATTACK A — B0 finite cusp contact (PRIMARY)
+## 3. APPROACH A — B0 finite cusp contact (PRIMARY)
 
 ### Reviewed input
 
@@ -119,11 +117,11 @@ isomorphically to P1_z. Use the actual RNS support, component count, puncture/
 unit data, and pairwise intersection structure to exclude it or reduce it to
 a smaller explicit class. Do not infer an f_i>1 component merely from mu>1.
 
-**Success condition for Attack A:** either close the special-cancellation RNS
+**Success condition for Approach A:** either close the special-cancellation RNS
 survivor or reduce it to a strictly smaller, explicitly described all-f_i=1
 class. This is currently the most concrete reviewed source-forcing route.
 
-## 4. ATTACK B — fibre periods, redirected to MULTI-PLACE fibres
+## 4. APPROACH B — fibre periods, redirected to MULTI-PLACE fibres
 
 ### Reviewed input
 
@@ -135,7 +133,7 @@ R17 uses only the n_C-1 residue coordinates. The additional 2g_C projective
 period coordinates are genuine extra constraints. The squarefree
 superelliptic computation passes at scope.
 
-### What NOT to attack
+### What NOT to investigate
 
 The unblock packet did NOT prove its advertised universal genus-one/genus-two
 one-place theorem. Moreover modern accounts explicitly attribute to
@@ -146,7 +144,7 @@ frontier effort reproving a weaker one-place exclusion.
 
 ### B1. Multi-place classification
 
-Attack the first genuinely new case:
+Analyze the first genuinely new case:
 
     smooth positive-genus affine plane curve,
     at least two places at infinity,
@@ -172,11 +170,11 @@ one of:
 Once a multi-place period restriction is proved, combine it with reviewed
 FIB/ESC data. Do not use the one-place period conjecture as a hidden parent.
 
-**Success condition for Attack B:** a new infinite family of fibre types
+**Success condition for Approach B:** a new infinite family of fibre types
 excluded by the 2g period coordinates, beyond R17 and beyond the classical
 one-place criterion.
 
-## 5. ATTACK C — actual nonabelian complement monodromy
+## 5. APPROACH C — actual nonabelian complement monodromy
 
 The topological route is universal in principle but still author-level at its
 newest steps.
@@ -215,7 +213,7 @@ load-bearing; abelianization alone is a filter.
 
 A finite permutation survivor is not a polynomial candidate.
 
-**Success condition for Attack C:** exclude a topological class containing
+**Success condition for Approach C:** exclude a topological class containing
 infinitely many admissible nonproper curves, not one fixed cusp/degree.
 
 ## 6. C0 trace-image route — SECONDARY
