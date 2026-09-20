@@ -51,10 +51,10 @@ Priority reviews:
 2. **Line-component rigidity:** review the claim that an A1 fibre component
    has degree-one Q-restriction and carries no escape. This is cheap and will
    be used by the fibre/topology routes.
-3. **Topology:** review
-   `UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM` and
-   `UNBLOCK_20260920_MONODROMY_GENERATION_BOUND`. Opus confirmations are
-   supporting evidence, not the final gate.
+3. **Topology:** the abelian-complement theorem is now independent
+   `PASS-WITH-SCOPE`. Review `UNBLOCK_20260920_MONODROMY_GENERATION_BOUND`
+   and the exact C1--C5 inputs that the first nonabelian theorem will consume.
+   Opus confirmations are supporting evidence, not the final gate.
 4. **Period:** the core period theorem has now passed with scope. Do NOT consume
    the packet's claimed universal genus-one/genus-two one-place exclusion:
    Luna explicitly found that proof missing.
@@ -181,7 +181,10 @@ one-place criterion.
 The topological route is universal in principle but still author-level at its
 newest steps.
 
-After the priority reviews pass, retain:
+The abelian-complement case is independently reviewed and closed: any
+hypothetical counterexample must have a **nonabelian** complement group.
+
+After the remaining priority reviews pass, retain:
 
     C1 transitive cover monodromy;
     C2 retained fixed sheets for meridians;
@@ -194,7 +197,7 @@ plus the proposed generation inequality
     r * sum_i m'_i * kappa_i >= mu-1,
     kappa_i = sum_j (e_j-1) f_j.
 
-The abelian-complement theorem should be consumed only after Luna review.
+Consume the reviewed abelian-complement theorem immediately as a filter.
 The quasi-homogeneous/cusp cases are calibration or prior art, not live
 targets.
 
