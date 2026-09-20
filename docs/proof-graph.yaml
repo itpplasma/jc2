@@ -10145,12 +10145,17 @@ nodes:
     C/28 supplies author target-curve controls against the proposed
     Nori-defective-to-graph-dual classification; a replacement classification
     would need genuinely additional actual-Keller hypotheses.
+    Fable's degree-342 Burau control reports a trivial half-twist quotient
+    and replays in GAP, while violating the source Euler bound. Thus the
+    proposed group-only half-twist theorem is suspended pending independent
+    review of this exact falsifier; the combined source theorem stays open.
   files:
   - research/frontier-global-20260920/C/01-nori-nodal-exclusion.md
   - research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
   - research/unblock-round-20260920/boundary-torsion/15-luna-review-two-component-torus-link-all-k.md
   - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
   - research/frontier-global-20260920/C/28-nori-failure-geometry.md
+  - research/unblock-round-20260920/torsion/09-burau-survivor-and-euler-bound.md
 
 - id: C_20260920_NORI_COPRIME_NODAL_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -10427,6 +10432,32 @@ nodes:
   files:
   - research/frontier-global-20260920/C/34-regular-perfect-source-euler-exclusion.md
   - research/frontier-global-20260920/C/33-perfect-kernel-boundary-character.md
+
+- id: C_20260920_FULL_VECTOR_BURAU_EULER_EXCLUSION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  statement: >-
+    Every reduced Burau B4 action transitive on all nonzero vectors of F_q^3,
+    for any prime power q and nonzero parameter, is excluded from actual
+    canonical-quartic Keller monodromy. For q>=3 the fixed hyperplane count
+    gives source Euler characteristic at least q^2(q-3)+2>=2; q=2 has
+    involutory meridians and is excluded by C/22.
+  result: >-
+    This all-field author argument covers Fable's degree-342 example even
+    though its all-half-twist quotient is trivial. A corresponding formula
+    covers full-vector higher-braid actions conditionally on the actual
+    marked coprime-degree cusp-extremal curve adapter.
+  boundary: >-
+    Fresh independent review of C/31 and this argument is pending. Proper
+    vector orbits are not full-vector actions. The higher-braid geometric
+    adapter is not supplied; no universal half-twist or C theorem follows.
+  files:
+  - research/frontier-global-20260920/C/35-full-vector-burau-euler-exclusion.md
+  - research/unblock-round-20260920/torsion/09-burau-survivor-and-euler-bound.md
 
 - id: C_20260920_COMPLEMENT_INTERSECTION_LEDGER
   status: INDEPENDENT-PASS-WITH-SCOPE

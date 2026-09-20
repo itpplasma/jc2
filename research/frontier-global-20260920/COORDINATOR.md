@@ -206,8 +206,17 @@ countercontrol, proof, executable evidence, and scope. They do not edit PLAN,
 the graph, registries, or other workers' proofs, and do not commit, push,
 stash, reset, or switch the shared worktree. Keep useful slots occupied with
 distinct bounded tasks; do not duplicate open-ended invention to fill slots.
-Fable/Claude owns `B_k` for `k>=5`; this team owns residual `B4` and local
-source constraints. The separate formal process owns the formal mirror.
+Fable/Claude now runs finite-quotient Euler/C4 searches, including B4; do not
+repeat its enumeration. This team owns universal source-Euler arguments and
+local source constraints. The separate formal process owns the formal mirror.
+
+The degree-342 Burau control in `torsion/09` reports a trivial half-twist
+quotient and has been replayed here; fresh independent review is pending.
+Suspend the universal half-twist conjecture rather than pursuing it as a
+theorem. Its logged parameter is `t=Z(7)^2=2`, not the original prose's `3`.
+C/35 excludes the entire full-vector Burau family at author scope by Euler;
+its higher-braid extension keeps Conjecture G explicit. The live universal
+target combines retained labels, C4, source Euler and PB, not C4 alone.
 
 Use `math-frontier` for discovery and `proof-audit` for independent review.
 An author cannot independently review their own proof. A substantive repair
@@ -226,11 +235,14 @@ is staged. Resolve only understood conflicts and preserve unrelated changes.
 
 Run focused checks and `scripts/gate.py --only <node>`. The gate rebuilds the
 proof map, so use a detached temporary worktree when the shared generated map
-is dirty. The source-end gate passed at `a0d1429d37be06d1a2841bc8a28efc0485c280ab`
-with two existing exploratory evidence warnings; log SHA256
-`738051971e376d0c6833eef15023d197cd0c2c739f82dba2aa19318245cd1651`.
-The log is `/tmp/jc2-filled-end-gate.o8KNxb/gate-a0d1429d.log` on this machine.
-This execution covered marking arithmetic, not the general source-end proof.
+is dirty. The braid-strand gate passed at `fb36704d` with two existing
+exploratory evidence warnings and no errors; checker log SHA256
+`6509a58c402c6408360c926005500a164b498ed56afba0000dafc522c73a8630`.
+The log is in `/tmp/jc2-euler-gate.wwTRvx/scripts/gate-logs/` on this machine.
+This covers the C/22 oracle and structural gate, not new author theorems.
+Both repaired quartic Sage scripts also exited zero after interval endpoint
+arithmetic was kept outward-rounded; their mathematical repair review remains
+pending. Do not infer proof promotion from these replays.
 
 ## Concurrent Claude clues
 
