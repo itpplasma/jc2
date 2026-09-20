@@ -103,18 +103,44 @@ base-change ramification into the same-source divisor defect
 
     ord_p(eta_i)-ord_p(H_i).
 
-Therefore the fastest terminal B0 target is now sharper than another contact
-degree estimate: prove a literal-RNS/source-boundary sign
+The generic-translation degree floor, ramification/genus obstruction and
+native toric capacity are now independently reviewed. In the same generic
+centre,
+
+    deg G_alpha >= m'_alpha*r*(s-1),
+
+so
+
+    D >= (s-1)(mu-1).
+
+Therefore the previous fallback target `D<=mu-2` is **refuted** in the very
+frame used to exclude the split branch and must not be pursued.
+
+The ramification ledger is much stronger:
+
+    R_fin >= (s-1)(mu-1),
+
+while native toric geometry gives the necessary upper capacity
+
+    R_fin <= 2*k^2*p*q-k*(p+q)-mu*((r-1)*(s-1)-1),
+
+hence
+
+    mu*(r*(s-1)-1)
+      <= 2*k^2*p*q-k*(p+q)+s-1.
+
+These are strong filters but do not close arbitrary corner size.
+
+Accordingly the **sole terminal B0 target** is now the same-source adjunction
+sign from B0/42--43:
 
     ord_p(eta_i) <= ord_p(H_i)
 
-at all finite missing points, or an aggregate effective-divisor version. That
-would force `R_fin=0`, contradicting the reviewed `R_fin>=1`. If the
-pointwise sign is false, the fallback terminal target remains
-
-    D=sum_alpha m_alpha d_alpha<=mu-2.
-
-Another compatible componentwise loss is not enough.
+at every finite missing point, or an aggregate effective-divisor inequality
+with the same consequence. Either forces `R_fin<=0`, contradicting the
+reviewed positive lower bound above. The source boundary tree/literal RNS
+support must supply the sign; more contact-degree cancellation is not a
+terminal route.
 
 The reviewed suffix is:
 
