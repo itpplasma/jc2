@@ -4545,3 +4545,29 @@ vanishes, the asserted rank-one conclusion fails. The thresholded top-band
 calculation is therefore only conditional and supplies no B0 closure. The
 explicit (u=1,v=2,r=2,s=3,U=x,V=y) replay detects the sign error. Preserve
 this as a reusable falsifier for future band/generator proposals.
+
+## D0 intermediate branch curves and curved-family closure (20 September 2026)
+
+The D0/15 intermediate-branch packet now has an independent
+`PASS-WITH-SCOPE` review in D0/16 with exact controls. For an actual
+polynomial Keller map and a finite intermediate field, ramification in the
+finite tower forces the identified affine target branch into the
+nonproperness set. At the quoted polynomial-parametrization scope, a branch
+with positive genus or a nonconstant affine unit cannot occur. This adapter is
+source-faithful only after the field embedding and target-image identification;
+an auxiliary critical curve cannot be substituted for the actual branch.
+
+The review closes the displayed quartic family `g_lambda` for every scalar
+parameter, including the two genus-one exceptional values: the derivative,
+discriminant, repeated-root resultant, finite critical values, third pole and
+birational critical-value map all replay exactly. It also closes the full
+arbitrary-polynomial-curvature family with nonzero profile `A` through the
+exact branch equation and nonconstant-unit identity; `A=0` is retained as an
+explicit automorphism control, and the rational two-pole example is not a
+polynomial parametrization.
+
+This is a constructor result, not D0 or JC2 coverage. Remaining work is a
+genuinely different constructor, the unit-power restriction-degree bridge,
+the terminal pseudo-plane map, and arbitrary-family/source coverage. The
+replay is
+`PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/D0/check_intermediate_branch_closure.py`.

@@ -7519,6 +7519,57 @@ nodes:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/08-luna-review-finite-transport-monodromy.md
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_finite_transport_and_monodromy.py
 
+- id: R30_D0_INTERMEDIATE_BRANCH_ADMISSIBILITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/D0/16-luna-review-intermediate-branch-closure.md
+  lane: D0
+  depends_on: []
+  statement: >-
+    For an actual polynomial Keller map and a finite intermediate field
+    C(P,Q) subset E subset C(x,y), every ramified height-one branch of the
+    finite intermediate normalization lies over the nonproperness set. At
+    the quoted polynomial-parametrization scope, its identified affine target
+    branch is rational and has no nonconstant units; the adapter is not valid
+    for an auxiliary critical curve without a field and image identification.
+  result: >-
+    Independent review passes the ramification multiplication, proper-etale
+    open, and unit-pullback arguments at the displayed source scope. The
+    polynomial-parametrization input remains an explicitly imported
+    prerequisite rather than a new unrestricted theorem.
+  boundary: >-
+    This is an applicability adapter only. It does not cover arbitrary
+    intermediate fields without an identified target image, nor does it
+    exclude rationally parametrized branch curves or prove JC2.
+  files:
+  - research/frontier-parallel-20260920/D0/15-intermediate-branch-curves-and-curved-family-closure.md
+  - research/frontier-parallel-20260920/D0/16-luna-review-intermediate-branch-closure.md
+
+- id: R30_D0_CURVED_FAMILY_BRANCH_CLOSURE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/D0/16-luna-review-intermediate-branch-closure.md
+  lane: D0
+  depends_on: [R30_D0_INTERMEDIATE_BRANCH_ADMISSIBILITY]
+  statement: >-
+    The displayed quartic critical-value family is excluded for every scalar
+    parameter, including its genus-one exceptional parameters, because its
+    identified target branch has positive genus. The arbitrary-polynomial
+    curvature family is excluded for every nonzero curvature profile by its
+    exact nonconstant-unit identity; the zero-profile case is an explicit
+    polynomial automorphism control.
+  result: >-
+    Independent exact replay passes the derivative, discriminant, resultant,
+    exceptional-root, target-birationality controls, the arbitrary-curvature
+    branch equation and unit identity, and the rational two-pole control.
+  boundary: >-
+    The result closes only the two displayed constructor families. It does not
+    cover arbitrary D0/RNS sources, rationally parametrized branch curves, the
+    unit-power restriction-degree bridge, the terminal pseudo-plane map, or
+    unrestricted JC2.
+  files:
+  - research/frontier-parallel-20260920/D0/15-intermediate-branch-curves-and-curved-family-closure.md
+  - research/frontier-parallel-20260920/D0/16-luna-review-intermediate-branch-closure.md
+  checker: research/frontier-parallel-20260920/D0/check_intermediate_branch_closure.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

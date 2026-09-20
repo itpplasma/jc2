@@ -81,7 +81,16 @@ The reviewed integral-direction result requires a regular affine source directio
 
 ### D-C — Genuine exact construction, with early admissibility tests
 
-Retain one serious constructor outside the reviewed excluded families. Read current D0 integration records and **15-intermediate-branch-curves-and-curved-family-closure.md** before reopening the curved quartic or polynomial-curvature families. That all-parameter closure is AUTHOR-PROOF pending its own review; do not keep searching a family whose stated obstruction has not been addressed.
+Retain one serious constructor outside the reviewed excluded families. The
+curved quartic and arbitrary-polynomial-curvature families in
+**15-intermediate-branch-curves-and-curved-family-closure.md** now have an
+independent `PASS-WITH-SCOPE`: the actual intermediate-branch adapter and the
+two displayed constructor closures are replayed exactly. Do not reopen those
+families as if they were unresolved. This does **not** cover arbitrary D0/RNS
+sources, rationally parametrized branch curves, or the remaining
+pseudo-plane map. The next D-C task is a genuinely different constructor,
+together with the unit-power restriction-degree bridge and all-family
+coverage.
 
 Test a proposed intermediate field and its actual affine TARGET branch images early. A genus argument needs the genus of the image, not merely an auxiliary critical curve; prove the image map's degree. Rational repairs, finite jets and correct boundary Jacobians are not polynomial Keller candidates.
 

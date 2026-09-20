@@ -3419,3 +3419,17 @@ R30_A0_FRAME_CONTRACTION_INDEX:
     research/frontier-parallel-20260920/A0/check_frame_contraction_index.py: cb7b2710a14268de010b4bbef0c1b8a49f4fdab60302cf00c3dab1ef28240938
   provenance: gate-run
   result: PASS
+
+R30_D0_CURVED_FAMILY_BRANCH_CLOSURE:
+  cap_seconds: 180
+  command:
+  - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/D0/check_intermediate_branch_closure.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: independent D0 intermediate-branch closure controls'
+  files:
+    research/frontier-parallel-20260920/D0/15-intermediate-branch-curves-and-curved-family-closure.md: 3a93780df58584262c77f65570300dba33788d534643636cd9521340b7c7b4ea
+    research/frontier-parallel-20260920/D0/16-luna-review-intermediate-branch-closure.md: c0ce6992896834aeed5379898f3266da777e3d426f1b981a72ebdcb379f30a45
+    research/frontier-parallel-20260920/D0/check_intermediate_branch_closure.py: 8ca947679b965799139bf067d8a1d8260825b2dbd8f332815dffb741edb5a306
+  provenance: gate-run
+  result: PASS
