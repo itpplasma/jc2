@@ -3070,3 +3070,22 @@ R30_Y2_RETAINED_IDEAL_PULLBACK_CONTROL:
   provenance: gate-run
   result: PASS
   seconds: 0.07
+
+R30_Y2_RETAINED_IDEAL_ORDINARY_POWERS_CONTROL:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/check_retained_ideal_powers.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_RETAINED_IDEAL_ORDINARY_POWERS_WITH_SCOPE
+  extra_files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/168-y1-actual-nonproper-record/y1-actual-nonproper-record.json
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/176-retained-ideal-powers.md: 67c46cfb6eb2befcf2df453dde4b4a49e04e804460b441c88db321f1d575ffaf
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/176-retained-ideal-powers-luna-review.md: 60e1dfcabd8acc4f00712be750ea4465f98bd70c6acbd6d113e36c8a170e4629
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/check_retained_ideal_powers.py: ba671586f4439cedca1a9979220c5242741bc04d5a64657e0d5d3ebb225d253a
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/retained-ideal-powers-receipt.json: 5ac32edf4858e7d379ba47ae453d953f6489d27ddc6c567449a5654bfc28412e
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/retained-ideal-powers.json: 8e61a64fc6fafcca3e865d34e3176d0cd271c214198fb1f7cf0dcb6f085ca141
+  provenance: gate-run
+  result: PASS
+  seconds: 0.00

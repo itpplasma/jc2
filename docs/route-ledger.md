@@ -2806,6 +2806,21 @@ This is a source-faithful non-Keller adapter only. It prevents replacing an
 actual retained ideal by the central curve or a missing equation, but does not
 provide the source-uniform Keller positive-essential obstruction.
 
+## Y2 retained-ideal ordinary powers (Luna review 176)
+
+The same literal normalization now has an exact ordinary-power extension. For
+`N=C[U,V,W]/(W^2+W-UV)`, the products
+`J_k=(U,W)^k(2W+1)^(2k)` for `k=1,...,4` have generators
+`(2W+1)^(2k) U^(k-i) W^i`, `0<=i<=k`. Exact Groebner checks verify the
+powered comaximality. At the actual missing prime `E_U=(U,W+1)`, the last
+actual generator is the unit `(-1)^k`; the mutated generators all vanish, and
+on the missing chart their central restrictions generate `(z^k)`. Luna review
+176 passes the replay.
+
+This remains an ordinary-power, explicitly non-Keller control. It does not
+identify ordinary and symbolic powers or supply the source-uniform Keller
+retained-ideal bridge.
+
 ## Y3/Y4 source-faithful VK/Hurwitz controls (Luna review)
 
 Two literal polynomial-plane records now pass. The Keller automorphism

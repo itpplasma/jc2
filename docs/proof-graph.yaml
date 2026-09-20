@@ -4649,6 +4649,22 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/175-retained-ideal-pullback-review.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/175-retained-ideal-pullback/check_retained_ideal_pullback.py
 
+- id: R30_Y2_RETAINED_IDEAL_ORDINARY_POWERS_CONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/176-retained-ideal-powers-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_RETAINED_IDEAL_PULLBACK_CONTROL]
+  statement: "Extend the literal retained-prime pullback to tested ordinary products and reject missing-prime relabelling at every tested power."
+  result: "For N=C[U,V,W]/(W^2+W-UV), the ordinary products J_k=(U,W)^k(2W+1)^(2k), k=1..4, have generators (2W+1)^(2k)U^(k-i)W^i. Exact Groebner checks verify comaximality and the actual missing localization is unit, while the mutated generators vanish at E_U and restrict to (z^k) on the central chart. Fresh Luna replay passes."
+  boundary: "Exact ordinary-power non-Keller adapter only. It does not identify ordinary with symbolic powers, construct a Keller normalization, prove a source-uniform retained-ideal obstruction, or close JC2."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/176-retained-ideal-powers.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/check_retained_ideal_powers.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/retained-ideal-powers.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/retained-ideal-powers-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/176-retained-ideal-powers-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/176-retained-ideal-powers/check_retained_ideal_powers.py
+
 - id: R30_BOUNDARY_RECTIFIED_NORMAL_FORM
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/163-y2-boundary-cancellation-review/163-y2-boundary-cancellation-review.md
