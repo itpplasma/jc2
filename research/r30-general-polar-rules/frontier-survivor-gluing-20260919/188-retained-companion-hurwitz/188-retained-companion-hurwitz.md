@@ -63,9 +63,10 @@ Writing \(\widehat C_i=\bigsqcup_l\widehat C_{i,l}\) with compactified genera
 \tag{RC-H}
 \]
 
-The own-branch terms in (RC-H) are the (b_j(t)). Nodal or multibranch target
-points can contribute additional cross-branch terms; dropping those terms is
-not legal.
+For an own branch, \(B(z,\tau)=b_j(t)\), so its actual Hurwitz summand in
+(RC-H) is \(b_j(t)-\beta(z,\tau)\). Nodal or multibranch target points can
+contribute additional cross-branch terms \(B(z,\tau')-\beta(z,\tau')\);
+dropping those terms is not legal.
 
 ## Proof and scope boundary
 

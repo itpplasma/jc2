@@ -6494,6 +6494,36 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/187-irreducible-fiber-genus-filter/187-irreducible-fiber-genus-filter-luna-review.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/187-irreducible-fiber-genus-filter/check_irreducible_fiber_genus_filter.py
 
+- id: R30_RETAINED_COMPANION_HURWITZ_RECORD
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/188-retained-companion-hurwitz-luna-review.md
+  lane: R30-Y1-Y2
+  depends_on: [R30_Y1_COMMON_SOURCE_RECORD_INTERFACE, R30_TIME_DEGREE_MISSING_SHEET_BUDGET]
+  statement: >-
+    For an actual polynomial Keller source, the retained companion over a
+    nonproper target curve is etale on the affine source; its closure
+    normalization has degree mu-m_i, finite ramification only at missing
+    boundary points, and branchwise point corrections b_j(t) that feed a
+    componentwise tame Hurwitz identity.
+  result: >-
+    Proposition 7.1 and Corollary 7.2 are packaged with the open-versus-finite
+    distinction, own-branch B=b_j(t) versus Hurwitz summand B-beta, cross-branch
+    contributions, and the quoted Suzuki point-correction bound. Luna review
+    188 passes the base-change, degree, ramification-support, and bookkeeping
+    steps; the exact curve controls exercise arbitrary power ramification and
+    own/cross profiles.
+  boundary: >-
+    The packet does not construct complete branch labels from an arbitrary
+    hypothetical Keller source, prove a surviving global incompatibility, or
+    close the source-uniform missing-divisor problem. The quoted Suzuki input
+    is not reproved here.
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/188-retained-companion-hurwitz.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/check_retained_companion_hurwitz.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/retained-companion-hurwitz-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/188-retained-companion-hurwitz-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/check_retained_companion_hurwitz.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

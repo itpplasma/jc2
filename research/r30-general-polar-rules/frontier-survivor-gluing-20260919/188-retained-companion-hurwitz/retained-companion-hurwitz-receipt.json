@@ -69,14 +69,14 @@
       "own_branch_beta": 1
     }
   ],
-  "elapsed_seconds": 0.47871,
+  "elapsed_seconds": 0.028323,
   "generic_degree_control": {
     "missing_degree": 3,
     "mu": 7,
     "retained_degree": 4
   },
   "invalid_profile_rejected": true,
-  "note_sha256": "5f84da765ae853d0b12e7c91231fbc780b96981ecf63219f418c16ea8e2fcd97",
+  "note_sha256": "92008c8cc578d016c21138efffc5ab2142c4528f8660ff896ee7f01d1abace4a",
   "own_cross_branch_control": {
     "hurwitz_local_sum": 3,
     "local": {

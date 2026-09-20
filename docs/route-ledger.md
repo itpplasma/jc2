@@ -3633,3 +3633,25 @@ irreducible-fiber case is still open; this filter supplies a reduction, not a
 universal rank bound or JC2 closure. Exact automorphism and reducible
 non-Keller controls are in
 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/187-irreducible-fiber-genus-filter/.
+
+## Retained companion and point-correction Hurwitz record (20 September 2026)
+
+The retained companion packet is independently reviewed at its same-source
+scope. For a nonproper target curve (D_i), the affine companion is etale but
+need not be finite. After base change to the normalization of (D_i) and
+closure in the finite normalizer, its normalization has degree
+(mu-m_i); finite ramification is supported where retained branches meet
+missing boundary points, with the point at infinity kept as a separate
+Hurwitz term. The normalization-budget correction is the total own-branch
+local degree (b_j(t)=B(z,	au)). Its Hurwitz contribution is instead
+(B-eta=b_j(t)-eta), and cross-branch (B-eta) terms at multibranch
+target points must remain in the formula. The quoted Suzuki inequality gives
+the scoped pointwise correction bound, not universal vanishing.
+
+Luna review 188 passes the base-change, degree, finite/infinite ramification,
+own/cross bookkeeping, and exact power-cover controls. The first unsupported
+bridge is still constructing a complete source-labelled companion/Hurwitz
+record for an arbitrary hypothetical Keller source and extracting a global
+incompatibility. See
+`frontier-survivor-gluing-20260919/188-retained-companion-hurwitz/` and proof
+graph node `R30_RETAINED_COMPANION_HURWITZ_RECORD`.
