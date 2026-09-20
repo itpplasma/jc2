@@ -144,22 +144,51 @@ versions, commands and transitive code/data hashes. A certificate still needs a
 proved source-to-equation bridge. Finite truncation requires a bound explaining
 which coefficients or valuations it really determines.
 
+Treat model-written code as an untrusted draft. A load-bearing checker is not
+verified merely because it runs or reproduces its own expected output. Freeze
+the original mathematical specification separately from the implementation;
+have Luna inspect the specification-to-code map, replay positive and negative
+controls plus deliberate mutations, and inspect exceptional branches, parser
+semantics, saturation/localization conventions and degree drops. Prefer an
+independently written second oracle for the decisive quantity. If that is not
+practical, a fresh Luna must deeply audit or rewrite the checker before its
+output can become evidence. The model that proposed a script or certificate is
+never its certifier.
+
 ## Invention, escalation and reallocation
 
 ### Full-pool discovery loop
 
 Machine 1 owns the OpenCode launcher, local-LLM service health and persistent
-queue. The queue refills each configured route when its previous call ends;
-provider buckets, not an arbitrary model count, enforce concurrency and rate
-limits. Assign distinct
-A0/B0/C0/E mechanism slots and failure-test slots rather than asking every
-model the same question. Require each compact packet to contain: new object,
-derivation, control verdict, first unsupported implication, and one decisive
-Luna check. Luna triages all outputs as `KILL`, `LOCAL`, `TESTABLE`,
-`PROMISING`, or `FRONTIER`; only the last two enter an Astra dossier. After an
-Astra proposal, rerun blind independent controls on the original target, then
-have Luna reconstruct, test, repair and review the candidate. Fan-out volume
-is discovery evidence only, never promotion evidence.
+queue. Local/free/compact routes are deliberately **low-trust breadth**. They
+are mathematical mutation/fuzzing engines: their value is the rate at which
+they produce useful countercontrols, checker blind spots, concrete survivor
+families and genuinely different mechanisms, not the rate at which their
+claimed proofs survive.
+
+Do not ask every route the same broad question. Assign distinct A0/B0/C0/E
+mechanism slots and explicit failure-test slots. Prefer these outputs, roughly
+in this order:
+
+1. an exact falsifier of one proposed implication;
+2. a new invariant with an explicit formula and a control where it changes;
+3. a concrete source/family surviving named existing controls;
+4. a reduction to a finite exact computation or certificate;
+5. hostile examples for an existing checker or proof lemma;
+6. a mechanism imported from a different field with the exact missing theorem
+   and source adapter stated.
+
+A cheap route may also attempt a proof, but such prose is only a proposal to
+mine for objects and lemmas; it is never a review PASS or proof evidence.
+Require every compact packet to contain: exact new object, derivation, known
+control verdict, first unsupported implication, easiest decisive Luna
+falsification/check, and the retired mechanism it is not merely restating.
+
+Luna triages each raw packet as `KILL`, `LOCAL`, `TESTABLE`, `PROMISING`
+or `FRONTIER`. A `KILL` can still be valuable when it supplies an exact
+reusable falsifier or exposes a checker/proof scope hole. Only `PROMISING` and
+`FRONTIER` packets enter an Astra dossier. Agreement among cheap models is
+discovery information only; it never substitutes for reconstruction.
 
 Machine 1 is the discovery engine: Astra depth plus local/free breadth plus
 Luna selection, reconstruction and first review. Machine 2 is the closure
@@ -168,11 +197,20 @@ dependencies and controls, repairs or strengthens them, and returns either an
 exact defect or a promotion-ready result. Raw fan-out responses never bypass
 Machine 1 Luna triage.
 
+Use proposer/certifier loops asymmetrically. Cheap models may generate
+polynomials, valuations, candidate certificates, mutations, hostile inputs or
+draft code. Luna owns the independent mathematical oracle and certification.
+For deterministic work, either Luna writes the checker from the frozen
+specification or a fresh Luna deeply audits/rewrites model-drafted code and,
+when practical, supplies a second independent oracle. Review the scripts in
+depth as well as their outputs.
+
 Queue review is asynchronous: each packet in `.state/review-queue.tsv` is a
 review unit as soon as it appears; do not wait for `summary.tsv`. The
-coordinator records the route, commit and packet digest, classifies it, and immediately hands only a
-`PROMISING`/`FRONTIER` packet (plus controls) to fresh Luna review. Late or
-failed routes remain independent queue items and never block earlier review.
+coordinator records route, commit and packet digest, classifies it, and hands
+only `PROMISING`/`FRONTIER` packets (plus controls) to fresh Luna review.
+Late or failed routes remain independent queue items and never block earlier
+review.
 
 Astra Max may be assigned directly to a PLAN red parent when the task is
 mathematical invention, a new universal invariant, proof architecture or a
