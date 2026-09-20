@@ -29,3 +29,17 @@ Open items, in order: (1) done in 04/06: G = Z for nodal curves (now the reviewe
 | 10 | Kaliman fibre connectivity, conditional on pencil transport (correction in section 5) | AUTHOR, conditional |
 | 06 | certified complement groups: cusps, m'=2, two components; Nori threshold rederived | exact (reviewed as calibration) |
 | 15 | the admissible reducible sector (all components share the Chau type); computed unions | exact |
+
+## Notes 16-22 (21 September 2026, continued)
+
+| note | content | status |
+|---|---|---|
+| 16 | k-component Euler bound; product-action lemma for unions (hypotheses P, H*) | AUTHOR |
+| 17 | T3 as a Seifert criterion on the torus-knot cover at infinity; CORRECTED in section 9 after the Luna audit C/58: the missing-filling slopes need the disc framings from the lifted resolution; what stands: regular retained fillings, base-genus condition, Theorem 6.1 (smooth components with >= 2 places at infinity are excluded) | AUTHOR, corrected |
+| 18 | T3 genus condition as planarity of the base dessin; sections 2, 5-7 withdrawn (section 8) | AUTHOR, corrected |
+| 19 | the universal theorem as three decidable tests; evidence table; closed-form T2 for the (k-1,k) family; exact retained sets | synthesis |
+| 20 | peripheral subgroup = centralizer of the half-twist (statement (P) of C/64), via the fibration of the smooth discriminant locus over the coefficient space; independent parallel proof C/70 | AUTHOR |
+| 21 | lifts along a peripheral orbit coincide: T1 is normal generation of the stabilizer by c half-twists, one per retained component | AUTHOR |
+| 22 | polynomial curves as slices of the coprime-pair space: generic curve abelian, nonabelian only on singularity strata; certified strata data; Conjecture A' (nonabelian irreducible m'=1 only on the dual-of-graph stratum) | AUTHOR + exact |
+
+Scripts and receipts are in `sage/` (all `.log` files force-tracked). Superseded or invalid outputs: `t3_pi1*.log` (framing assumption), the exceptional-fibre columns of `t3_lowindex_*.log` and `t3_general.log` (genus columns valid).
