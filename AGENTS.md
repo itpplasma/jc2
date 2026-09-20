@@ -50,6 +50,20 @@ Astra result back through fresh Luna Max review. Astra should not be used as an
 "independent audit" of its own results. If escalation is unavailable, record
 the packet and continue useful independent tasks; do not claim a consultation
 occurred.
+
+## OpenCode model routes
+The canonical local launcher is `/usr/bin/opencode` v2, through
+`/home/ert/code/prompts/scripts/opencode-run.sh` or its math fan-out. The four
+online local routes are `llamacpp/qwen` (host-local Qwen),
+`faepmac1-glm/glm-5.3-flash`, `faepmac2-qwen/qwen3.8-flash-next:125b-mlx`,
+and `shiro/qwen` (Qwen 27B at `http://shiro:8080/v1`). The latter uses the
+owner-only key at `~/.config/shiro/api.key`; never commit credentials.
+
+For `opencode/*` hosted models, use the normal OpenCode context and built-in
+`plan` agent. For every other endpoint, use the wrapper's `--bare` mode so no
+project `AGENTS.md`, MCP, skills, or tools leak into the supplied clean-room
+prompt. Do not treat fan-out output as reviewed mathematics: Astra invents,
+fresh Luna reviews, and the coordinator integrates.
 ## Mathematical discipline
 Keep the repository evidence classes and explicit unresolved dependencies.
 Unreviewed results may guide conditional exploration, never certified closure.
