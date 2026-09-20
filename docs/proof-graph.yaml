@@ -7057,6 +7057,30 @@ blocked_inferences:
   files:
   - research/r30-general-polar-rules/frontier-c1-zero-row-obstruction-20260920/01-embedded-row-theorem-reviewed.md
 
+- id: R30_C1_VOLUME_CENTER_ANTI_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-adapter-volume-20260920/01-volume-center-anti-adapter-luna-review.md
+  lane: R30-C0
+  statement: >-
+    For a smooth finite normalization with source volume form regular and
+    vanishing on a boundary divisor, a row algebra
+    C[tau,xi*A(tau),eta*B(tau)] with nonconstant A*B cannot contain the
+    target ring if that boundary divisor has a codimension-one center in the
+    row algebra: the row volume has order zero at every height-one prime.
+  result: >-
+    The row algebra is normal and its two chart formulas give order zero for
+    dxi wedge deta. If a boundary divisor survives as a height-one center,
+    the positive source-volume order gives a contradiction.
+  boundary: >-
+    The adapter does not force such a height-one center. In the explicit
+    smooth S_n controls the boundary valuation can have a pole on one row
+    generator or a codimension-two center. The displayed endpoint pair has
+    nonconstant Jacobian, so this is a control and not a Keller obstruction.
+  depends_on: [R30_C1_EMBEDDED_ZERO_ROW_OBSTRUCTION, R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA]
+  files:
+  - research/r30-general-polar-rules/frontier-adapter-volume-20260920/01-volume-center-anti-adapter.md
+  - research/r30-general-polar-rules/frontier-adapter-volume-20260920/01-volume-center-anti-adapter-luna-review.md
+
 critical_paths:
   current_primary:
   - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR

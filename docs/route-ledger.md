@@ -3574,3 +3574,21 @@ identically, while the full pair has `v(H)=2`, `v(W)=1` and
 `v(J(H,W))=0`. Luna review passes this corrected scope. It retires only the
 local branchwise shortcut from top cancellation to a full-Jacobian pole; the
 Keller-specific lower-layer/both-polar problem remains open.
+
+## Volume-center anti-adapter (20 September 2026)
+
+Astra proposed using the source-volume divisor to rule out every nontrivial
+embedded row algebra `T=C[tau,xi*A(tau),eta*B(tau)]`. Luna passes the
+conditional calculation: `T` is normal, its row volume has order zero at
+every height-one prime, and a boundary divisor with a codimension-one center
+would contradict a positive source-volume order.
+
+The universal step fails. A boundary valuation may give a pole on one row
+generator or center only in codimension two, so `S subset T` does not force a
+height-one center. The explicit `S_n` endpoint family and
+`P=h+q^2, Q=q^3-q` provide a characteristic-zero non-Keller control with
+the chart, endpoint, retained-ideal and two-section data but
+`J(P,Q)=(3q^2-1)(n*b-x)`. This is a useful falsifier of adapter-only
+arguments, not a Keller obstruction. See
+`research/r30-general-polar-rules/frontier-adapter-volume-20260920/` and
+proof-graph node `R30_C1_VOLUME_CENTER_ANTI_ADAPTER`.
