@@ -6,6 +6,10 @@ Resolve unrestricted JC2 over C: for every polynomial Keller pair construct A,B 
 
 `PLAN.md` is the sole live strategy/task queue. `docs/proof-graph.yaml` records mathematical evidence and dependencies; `docs/route-ledger.md` records controls and retired implications. `docs/unorthodox-ideas.md` is a proposal pool, not a second schedule. Literature, applicability and novelty live in `docs/literature.md`, `docs/literature-statements.yaml` and `docs/state-of-art-and-novelty.md`. Preserve the weaker claim when records disagree and reconcile the exact scope. This file governs roles; historical model assignments are not live instructions.
 
+## Task routing
+
+Git-only operations stay focused; research reads the current PLAN and workflow, then queries `scripts/proof_context.py` for the selected frontier and dependencies.
+
 ## Start from the actual frontier
 
 For research, resolve current main, read PLAN and `docs/agent/research-workflow.md`, then the selected source notes, relevant controls and dependency reviews. Check the existing owner and frozen artifact before assigning work. Cache a source-pinned dossier; on refresh inspect changed dependencies rather than rereading the entire repository. Git-only and focused edits stay focused.

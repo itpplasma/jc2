@@ -8,7 +8,7 @@ This is the sole live strategy and task queue. [AGENTS.md](AGENTS.md) governs ro
 
 Revision source: `583dad5e8fcb21267a2886e8d95ecd48eb44ea46`, with the arriving A0/14 statement checked at `5155446c36db146749d78f0799d5e78ea391e542`. Refresh main and compare the selected dependency slice before acting. File numbers below identify packets, not automatic review status.
 
-**Optimize for a new source-forcing implication, a genuinely larger proved scope, a reusable falsifier of a live mechanism, or an exact candidate.** A new formulation of an equivalent target, another review of an unchanged proof, or another count of compatible jets is not automatically progress. Keep a serious construction lane and an unrestricted invention slot; the preferred mechanisms may be replaced.
+**Optimize for a new source-forcing implication, a genuinely larger proved scope, a reusable failure criterion for a live mechanism, or an exact candidate.** A new formulation of an equivalent target, another review of an unchanged proof, or another count of compatible jets is not automatically progress. Keep a serious construction lane and an unrestricted invention slot; the preferred mechanisms may be replaced.
 
 ## What we have, and what is still missing
 
@@ -83,7 +83,7 @@ The positive checkpoint is explicit `P,Q in C[x,y]`, exact constant nonzero Jaco
 
 ### PIVOT — Protected unrestricted invention
 
-Astra may attack a different universal theorem, exploit a new source invariant, connect two lanes by a proved adapter, or invent an entirely different construction. No prior failed Luna execution is required for genuine invention. State the new implication and its discriminating control; do not constrain all discoveries to the present vocabulary. Preserve enough uninterrupted depth to develop a survivor after initial falsification.
+Astra may pursue a different universal theorem, use a new source invariant, connect two lanes by a proved adapter, or invent an entirely different construction. No prior failed Luna execution is required for genuine invention. State the new implication and its discriminating control; do not constrain all discoveries to the present vocabulary. Preserve enough uninterrupted depth to develop a survivor after initial falsification.
 
 ## Review and integration queue
 

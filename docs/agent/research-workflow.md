@@ -25,7 +25,7 @@ Before significant work, freeze this information in the task record rather than 
 
 A task may discover a stronger route or an exact counterexample to its preferred mechanism. Change the contract explicitly rather than hiding new premises. Distinguish DISCOVER, TEST, REPAIR, REVIEW and INTEGRATE. A failed proof can return a valid lemma or reusable control; an unsupported proof suffix must remain visible.
 
-Before investing in a long derivation ask: is the next claim new, and does it distinguish something not already assumed? An equivalence with JC2 can define a useful endpoint, but proving another equivalence does not force that endpoint. Do not mistake a conditional consumer for a source producer, a dimension count for surjectivity, a finite certificate test for an all-source existence theorem, or an ansatz theorem for universal coverage.
+Before investing in a long derivation ask: is the next claim new, and does it distinguish something not already assumed? An equivalence with JC2 can define a useful endpoint, but proving another equivalence does not force that endpoint. Do not mistake a conditional consumer for a source construction method, a dimension count for surjectivity, a finite certificate test for an all-source existence theorem, or an ansatz theorem for universal coverage.
 
 ## 3. Source passport and transfer contract
 
@@ -47,7 +47,7 @@ Keep a small active portfolio of genuinely different mechanisms, including unres
 
 Use the smallest decisive test before a large proof or solver run. A control with weaker hypotheses can disprove a claimed intermediate implication but cannot refute a theorem requiring hypotheses it lacks. Write which premise separates the control from an actual Keller source. Do not call a rational or localized J=1 example a polynomial counterexample.
 
-After a mechanism passes initial tests, protect uninterrupted work on it. Do not replace depth with an endless fresh list of methods. At a genuine mathematical checkpoint either strengthen its source scope, extract a reusable result, change mechanism at the first exact failure, or park it with a precise reopening condition. Arbitrary timeouts and repeated known falsifiers are not advances.
+After a mechanism passes initial tests, protect uninterrupted work on it. Do not replace depth with an endless fresh list of methods. At a genuine mathematical checkpoint either strengthen its source scope, extract a reusable result, change mechanism at the first exact failure, or park it with a precise reopening condition. Arbitrary timeouts and repeated known failure criteria are not advances.
 
 Before enlarging a search, compare the exact proposed family with existing all-degree exclusions and prove that the parameter slice is legitimate. The q=3 calibration is not the admissible minimal-counterexample sector. An empty slice does not prove an empty full system; arbitrary-depth compatible jets do not provide one terminating polynomial pair.
 
@@ -55,7 +55,7 @@ Before enlarging a search, compare the exact proposed family with existing all-d
 
 Machine 1 owns `/usr/bin/opencode`, local service health and the existing `/home/ert/code/prompts/scripts/opencode-math-queue.sh`. Use the configured provider buckets and isolated bare envelopes for non-hosted routes; keep credentials owner-only and out of prompts/Git. `opencode-math-fanout.sh` remains available for bounded experiments. Preserve the configured local and cloud pool; route availability, balances and context limits are verified from actual configuration/completions, not inferred from a dated provider list.
 
-Assign distinct mechanism or failure-test slots. Suitable outputs are a concrete invariant with a formula, a source/family surviving named controls, an exact falsifier, a finite reduction/candidate certificate, stress-test inputs, or a different-field theorem with its missing source adapter identified. A proposed proof is allowed, but it is an untrusted candidate to mine for mathematics—not a review PASS. Do not turn the entire pool into generic critics or prohibit positive invention.
+Assign distinct mechanism or failure-test slots. Suitable outputs are a concrete invariant with a formula, a source/family surviving named controls, an exact failure criterion, a finite reduction/candidate certificate, stress-test inputs, or a different-field theorem with its missing source adapter identified. A proposed proof is allowed, but it is an untrusted candidate to mine for mathematics—not a review PASS. Do not turn the entire pool into generic critics or prohibit positive invention.
 
 Every packet states one main new object, derivation, control result, first gap and cheapest decisive stronger-model check. Preserve the raw proposal and subsequent correction separately. A model's own claim to have run a script is not an execution receipt unless the actual command/artifact is independently available.
 
@@ -97,7 +97,7 @@ Check all degree drops and denominators before inversion/saturation, preserve mu
 
 Use exact arithmetic for decisive identities. Serialize canonical polynomials, coefficient fields, variable order, localization/saturation conventions, versions and transitive code/data hashes. Prefer certificates such as `D^k=sum A_i E_i` or `1=sum A_i E_i+B(zD-1)` with direct independent replay. Modular computations need characteristic-zero reconstruction and verification; numerical evidence is exploratory.
 
-Replay positive, negative and deliberate mutation controls. Include implementation failure regimes, not just the curated cases the code already handles: shape-position assumptions, parser differences, missing branches, trace conventions and wrong multiplicities. Invalid input, timeout, solver error and no-real-root output are not complex emptiness. Nontermination is not a falsifier. A script that runs or reproduces its own expected values has not thereby been certified.
+Replay positive, negative and deliberate mutation controls. Include implementation failure regimes, not just the curated cases the code already handles: shape-position assumptions, parser differences, missing branches, trace conventions and wrong multiplicities. Invalid input, timeout, solver error and no-real-root output are not complex emptiness. Nontermination is not a failure criterion. A script that runs or reproduces its own expected values has not thereby been certified.
 
 A claimed universal result from finite experiments requires a coverage/termination theorem. Conversely, one exact valid counterexample can refute a universal intermediate claim at its stated scope. Record actual command, output, environment and artifact digest; do not turn an ephemeral or copied upstream receipt into a new execution claim.
 
@@ -119,4 +119,4 @@ At mathematical checkpoints replace completed or invalid PLAN assignments, prese
 
 `../jc2-formal` may formalize scoped author mathematics eagerly. Supply original maps, exact rings, certificates and explicit hypotheses; no open source adapter may enter as an axiom or hidden target premise. The owner's separate `cross_model_review:` covers the actual final live dependency closure and gates publication; it never replaces standard `review:` and is not assigned to the cheap proposal pool.
 
-The terminal check is universal source coverage plus all four polynomial inverse identities, or an independently verified exact characteristic-zero polynomial Keller counterexample and noninvertibility certificate. A rational/formal inverse, finite computation, reviewed conditional suffix or completed task queue is not the terminal result. Report useful partial results and their exact boundary without promising an unsupported future completion.
+The final check is universal source coverage plus all four polynomial inverse identities, or an independently verified exact characteristic-zero polynomial Keller counterexample and noninvertibility certificate. A rational/formal inverse, finite computation, reviewed conditional suffix or completed task queue is not the final result. Report useful partial results and their exact boundary without promising an unsupported future completion.

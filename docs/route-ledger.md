@@ -4119,8 +4119,8 @@ Cohen--Macaulay/Auslander--Buchsbaum argument. The first gap remains a
 ## A0 trace image and kernel cohomology (20 September 2026)
 
 `research/frontier-parallel-20260920/A0/13-algebraic-trace-image-and-kernel-cohomology.md`
-has an independent `PASS-WITH-SCOPE` in
-`research/frontier-parallel-20260920/A0/14-luna-review-algebraic-trace-image.md`.
+has an independent `PASS-WITH-SCOPE / SCOPED REPAIR` in
+`research/frontier-parallel-20260920/A0/14-luna-review-algebraic-trace-image-and-kernel.md`.
 After repairing the finite-flat step with normal-surface
 Cohen--Macaulayness, miracle flatness and Quillen--Suslin, the algebraic
 trace-image equality `T=Tlog` in `A[1/d]`, the finite-point D-module lemma,
@@ -4128,6 +4128,8 @@ and the identifications `H^1_dR(T)=C^r` and `H^2_dR(K0)=C^r` are valid. The
 result gives polynomial representatives for the existing source-kernel
 classes but no `Hsat_0` primitive or source-global annihilation; A0 and JC2
 remain open. The codimension-two repair is part of the accepted scope.
+The exact local trace-module, point-coinvariant, coframe and mixed-pole
+controls pass in `A0/check_algebraic_trace_image_kernel.py`.
 
 ## A0 multiplier and differential-operator rigidity (20 September 2026)
 
