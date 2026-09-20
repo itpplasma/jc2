@@ -7,8 +7,8 @@ metadata:
   ruling: PLAN.md
   rule: presence_on_main_is_not_evidence_promotion
   completion_criterion_met: false
-  primary_frontier: AUDIT_20260920_E_NONZERO_RESIDUE_PRODUCER
-  previous_primary_frontier: R30_POSITIVE_BRANCH_TRACE_KELLER_GAP
+  primary_frontier: B0_20260920_CUSP_FINITE_CONTACT_BUDGET
+  previous_primary_frontier: AUDIT_20260920_E_NONZERO_RESIDUE_PRODUCER
   counterexample_frontier: POISSON_BRACKET_ONE
   canonical_graph_note: 'This is the only graph. The R23-R26 sibling graphs were folded in on 18 September 2026 and moved to docs/history/; each imported node keeps its recorded status and carries imported_from. Presence on main is not evidence promotion: a node is promoted only by an independent review recorded in its review: field.'
   consolidated_from:
@@ -9053,6 +9053,53 @@ nodes:
   files:
   - research/unblock-round-20260920/packets/P-INV-B-fibres-5.md
   - research/unblock-round-20260920/verifier-reports/INV-B-5-luna-review.md
+
+- id: B0_20260920_CUSP_FINITE_CONTACT_BUDGET
+  status: OPEN
+  review: pending
+  lane: B0
+  depends_on: [B0_20260920_CUSP_NONPROPER_RAMIFICATION_AUTHOR]
+  statement: Prove a source-faithful local ramification-to-intersection comparison and compute the finite intersection/contact capacity of the actual nonproper set A_F with the special-cancellation cusp after subtracting their common infinity contact.
+  success_condition: Derive an upper bound strong enough to contradict R_fin,total >= mu-#components(T), or classify the equality/survivor cases exactly.
+  boundary: Raw projective Bezout is insufficient. Local residue degrees, multiple branches and the shared r:s infinity slope must be kept explicitly.
+  files:
+  - research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md
+  - research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification-luna-review.md
+
+- id: B0_20260920_CUSP_ALL_FI1_BRANCH
+  status: OPEN
+  review: pending
+  lane: B0
+  depends_on: [B0_20260920_CUSP_NONPROPER_RAMIFICATION_AUTHOR]
+  statement: Exclude or classify the branch in which every special-cancellation component has residue degree f_i=1, so the residue-field component count is mu and each normalized z-map has degree one.
+  boundary: Packet 29 does not imply existence of any f_i>1 component. Use actual RNS support, component intersections and reviewed puncture/unit data only after their own applicability is checked.
+  files:
+  - research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md
+
+- id: B0_20260920_PERIOD_MULTIPLACE_CLASSIFICATION
+  status: OPEN
+  review: pending
+  lane: B0
+  depends_on: [B0_20260920_FIBRE_PERIOD_OBSTRUCTION_SCOPE]
+  statement: Use the reviewed condition [x dy]=0 to exclude an infinite class of smooth positive-genus fibre components with at least two places at infinity, beyond the R17 residue constraints.
+  strategy: Work algebraically with J(g,G)=y*G_y mod (G), starting from two-place passport-compatible curves; prove an infinite-family theorem or construct an exact positive-genus multi-place counter-curve with vanishing period class.
+  boundary: The unblock packet does not prove the advertised universal genus-one/two one-place exclusion. The one-place direction likely collides with the classical Abhyankar-Moh/Moh Jacobian criterion and requires theorem-level literature verification before further work.
+  files:
+  - research/unblock-round-20260920/packets/P-INV-B-fibres-5.md
+  - research/unblock-round-20260920/verifier-reports/INV-B-5-luna-review.md
+
+- id: UNBLOCK_20260920_MONODROMY_TWO_COMPONENT_COMMON_SLOPE
+  status: OPEN
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS
+  - UNBLOCK_20260920_MONODROMY_GENERATION_BOUND
+  statement: For an actual admissible two-component nonproper set with the Chau common point/slope at infinity, prove that the retained-sheet monodromy conditions, filling/normal-generation condition, Betti/component identity and torsion-free integral homology cannot all hold.
+  boundary: The abelian and quasi-homogeneous cases do not cover the general nonabelian class. Finite permutation enumeration or abelianization alone is not enough; use an actual Zariski-van Kampen/plumbing presentation.
+  files:
+  - research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md
+  - research/unblock-round-20260920/packets/P-INV-A-topology-2.md
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
