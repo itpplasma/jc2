@@ -1,3 +1,10 @@
+C_20260920_NORMALIZATION_FILLED_END:
+  cap_seconds: 30
+  command:
+  - python3 research/frontier-global-20260920/C/check_normalization_filling.py
+  cwd: .
+  expect: 'PASS: identity, mixed-crossing mutation, localized negative control'
+
 R17_ASTRA_RATIONAL_MATE_CLASSIFICATION:
   cap_seconds: 600
   command:

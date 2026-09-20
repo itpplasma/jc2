@@ -16,6 +16,41 @@
 
 statements:
 
+- id: STACKS-0BCV
+  paper: stacks-project
+  cite: "Lemma 31.17.5, tag 0BCV"
+  url: https://stacks.math.columbia.edu/tag/0BCV
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: Dense affine open in a separated locally Noetherian scheme.
+  statement: Every irreducible component of the omitted closed subset has codimension one.
+  caveats: Used on the normal finite surface containing the affine Keller source.
+  uses: [C_20260920_NORMALIZATION_FILLED_END]
+
+- id: STACKS-0C5Q
+  paper: stacks-project
+  cite: "Section 54.17, Lemmas 54.17.1 and 54.17.2; tags 0C5R and 0C5Q"
+  url: https://stacks.math.columbia.edu/tag/0C5Q
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: Proper birational morphism between regular integral Noetherian surfaces;
+    for a common resolution, proper birational regular surfaces.
+  statement: Such morphisms factor into point blowups; proper birational regular surfaces
+    admit a common resolution obtained by point blowups on both sides.
+  caveats: Neighborhood-boundary preservation and the missing labels are proved in the application.
+  uses: [C_20260920_NORMALIZATION_FILLED_END]
+
+- id: MILNE-LEC210-RET
+  paper: milne-lectures-etale-2008
+  cite: "Lectures on Etale Cohomology, version 2.10, Theorems 3.4 and 21.3, pp. 28 and 125-126"
+  url: https://www.jmilne.org/math/CourseNotes/LEC210.pdf
+  read: primary-statement-and-proof-sketch
+  status: QUOTED-CHECKED
+  hypotheses: Nonsingular complex algebraic variety.
+  statement: Analytification identifies finite etale algebraic covers with finite topological covers.
+  caveats: Does not assert that the normalized retained open is affine, smooth, or a plane.
+  uses: [C_20260920_NORMALIZATION_FILLED_END]
+
 - id: JEL93-T15
   paper: jelonek-1993-nonproper
   cite: "Jelonek, Ann. Polon. Math. 58 (1993) 259-266, Theorem 15"

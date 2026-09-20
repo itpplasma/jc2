@@ -247,9 +247,16 @@ Live C obligations:
   C implication are recorded in
   `research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md`.
   Further enumeration of those nodal families is unnecessary for this exclusion;
-- the filled-end `Z_rho=S3` condition remains only a conditional consumer.
-  The source-end relative product identification and complete retained/missing
-  attachment bookkeeping are still unproved.
+- the old unspecified filled-end `Z_rho=S3` condition remains conditional.
+  A new author proof supplies a canonical alternative: normalize the actual
+  algebraic target in the complement-cover field, remove the closed missing
+  divisors, and fill retained components on a compatible log resolution.
+  Affineness excludes extra isolated omitted points; exceptional curves over
+  retained/missing intersections stay missing. For actual Keller data the
+  constructed boundary is a source-end `S3`. See
+  `research/frontier-global-20260920/C/03-normalization-filled-end.md`.
+  Independent review is pending. Existing filled plumbings need their full
+  slopes and markings compared with this construction before using it;
 - the two-component common-slope target has a fresh Luna scope review and
   remains OPEN in general. The all-degree torus-link subclass `D_k=(v-u^k)
   (v+u^k)`, `k>=2`, is now excluded at every covering degree under its
@@ -262,8 +269,10 @@ The universal statement “every admissible nonabelian marked factorization
 violates C1--C5” remains OPEN. What is no longer open conceptually is the
 source-side C3 component count, C5 boundary homology, or construction of the
 marked peripheral object; the live red theorem is the source-labelled
-incompatibility itself. The filled-end sphere note is only a conditional
-consumer because the relative source-end identification is unproved.
+incompatibility itself. The next proof target is a universal positive
+intersection-form rank obstruction, or exclusion of the canonical sphere
+filling after its source adapter is reviewed. Neither follows from sampled
+cells. The older filled-end consumer is not promoted by the new author proof.
 
 ### Current C frontier after Nori and all-k torus-link exclusions
 

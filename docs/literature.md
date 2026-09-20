@@ -276,6 +276,17 @@ normalizer adapter, not just matching the numeral mu in two formulas.
 
 ## Unblock round additions — 20 September 2026
 
+The canonical filled-end construction in
+`research/frontier-global-20260920/C/03-normalization-filled-end.md` uses three
+classical inputs checked at statement level: affine-open boundary purity
+([Stacks 0BCV](https://stacks.math.columbia.edu/tag/0BCV)); surface birational
+factorization ([Stacks 0C5Q](https://stacks.math.columbia.edu/tag/0C5Q)); and
+general Riemann existence ([Milne, version 2.10, Theorems 3.4 and
+21.3](https://www.jmilne.org/math/CourseNotes/LEC210.pdf)). The Stacks proofs
+and Milne's Section 21 sketch were read. Registry entries `STACKS-0BCV`,
+`STACKS-0C5Q`, and `MILNE-LEC210-RET` state their scope. Their application to
+the source-end filling remains an author proof, not an independent review.
+
 Records resolved live through the Crossref or zbMATH Open APIs on 20 September 2026 (table in `research/unblock-round-20260920/`). Read depth is stated per row; "bibliographic" means the record was verified and the theorem text was NOT read in this round. Items already imported by the critical-review response (Chau 1999, Orevkov 1987, Domrina 2000, Neumann-Norbury 1998, BKK) are not repeated.
 
 | Work | Verified reference | What it gives us | What it does not give |

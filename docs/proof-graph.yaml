@@ -8910,12 +8910,44 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/11-luna-review-filled-end-sphere.md
   - research/unblock-round-20260920/boundary-torsion/12-sol-cross-review-filled-end-sphere.md
 
+- id: C_20260920_NORMALIZATION_FILLED_END
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - R30_Y2_ZM_BOUNDARY_CLASS_GROUP
+  - UNBLOCK_20260920_RETAINED_PERIPHERAL_ORBIT_C3
+  statement: >-
+    An actual algebraic target divisor, finite complement cover, and complete
+    retained/missing divisor labels determine a canonical filled end through
+    normalization and compatible resolution. For a polynomial Keller source
+    A2 this boundary is S3 and bounds a compact source core with relative
+    product exterior. Affineness rules out isolated omitted points.
+  result: >-
+    Mark the full inverse image of the closed missing set, including every
+    exceptional curve over a mixed retained/missing crossing. Filling the
+    other components with their actual normal-disc bundles leaves precisely
+    the missing-divisor plumbing boundary. Surface blowups identify the
+    actual plane-source boundary with the Hopf S3.
+  boundary: >-
+    Independent review pending. Does not identify an arbitrary passport or
+    previously chosen surgery with this canonical construction, and does not
+    prove that degree greater than one forces a nonspherical result. The
+    checker verifies marking and blowup arithmetic, not the general theorem.
+  imported_from:
+  - STACKS-0BCV
+  - STACKS-0C5Q
+  - MILNE-LEC210-RET
+  files:
+  - research/frontier-global-20260920/C/03-normalization-filled-end.md
+  - research/frontier-global-20260920/C/check_normalization_filling.py
+
 - id: UNBLOCK_20260920_NODAL_COMPLEMENT_COMPUTATION
   status: EXACT-COMPUTATION-CALIBRATION
   review: research/unblock-round-20260920/torsion/05-luna-review-nodal-computation.md
   lane: UNBLOCK-TOPO
   depends_on:
-  - UNBLOCK_20260920_NORI_COPRIME_NODAL_EXCLUSION
+  - C_20260920_NORI_COPRIME_NODAL_EXCLUSION
   statement: >-
     Sage/SIROCCO computations reproduce cyclic complement groups for fourteen
     explicit nodal-curve inputs, with nodal and cuspidal controls. This is
@@ -9937,8 +9969,9 @@ nodes:
     For every admissible Jelonek--Chau complete nonproper divisor with its full
     marked braid/plumbing data, exclude every transitive degree-mu>1 cover with
     retained labels satisfying C2, C3P, C4 and the plane-boundary condition.
-    Equivalently, prove that every such nontrivial cover has positive
-    intersection-form rank or fails the retained-filled source-end condition.
+    Proposed closing mechanisms are positive intersection-form rank or
+    failure of a necessary retained-filled source-end condition; neither
+    mechanism is asserted to be logically equivalent to all C filters.
   result: >-
     Reviewed sector exclusions now include the complete irreducible coprime
     nodal m'=1 class and the all-k two-component torus-link class, in addition
@@ -9948,8 +9981,10 @@ nodes:
     Remaining geometry includes non-nodal singularities above the Nori
     resolution-cost threshold, multiple components outside torus-link/common-
     power sectors, m'>1/nonprimitive infinity data, and their combinations.
-    C6 remains conditional until the relative source-end identification is
-    proved. No universal C or JC2 closure follows yet.
+    A canonical normalization-based source-end adapter now has an author
+    proof, C_20260920_NORMALIZATION_FILLED_END, pending independent review.
+    Previously chosen fillings still need an identification with it. No
+    universal C or JC2 closure follows yet.
   files:
   - research/frontier-global-20260920/C/01-nori-nodal-exclusion.md
   - research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
