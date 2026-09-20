@@ -74,7 +74,6 @@ input, exact conclusion, parent hypothesis, mandatory control, output file and
 first unsupported implication. Separate source representation, new restriction,
 local exclusion, exceptional coverage and final consumer; task readiness is not
 proof status.
-
 Luna owns all CAS implementation, execution, exact replay and gate runs.
 Frontier supplies candidate mathematics and source adapters, not receipts or
 reviews. Before raising a degree cap, check for an all-degree source theorem
