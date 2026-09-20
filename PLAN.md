@@ -110,6 +110,12 @@ work and never promote an author result without fresh Luna review.
   scope: the three-branch interpolation, Wronski map and constant-projective
   motion exclusion are valid under the reviewed source/flow inputs. The
   nonconstant-cross-ratio high-genus sector remains open.
+- **E zero-weight rigidity.** E-GENERIC/08--09 independently pass with
+  scope: when one affine source direction is regular and the complementary
+  direction is polar, valuation faces force the regular direction into the
+  constant primitive sector, and the constant-Jacobian support argument
+  excludes the resulting nontrivial pair. The both-polar/no-common-direction
+  sector and the possible numerical-semigroup restriction algebra remain open.
 - **C0/E quartic tradeoff.** C0/E continuation 04--05 independently pass with
   scope: the quartic normalization, trace pole bounds, and Laurent-cylinder
   control are exact. The transfer to a whole polynomial Keller plane remains

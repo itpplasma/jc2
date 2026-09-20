@@ -4116,6 +4116,18 @@ The three-branch interpolation, Wronski map, and constant-projective-motion
 consumer pass under the reviewed source/flow inputs. The complementary
 nonconstant-cross-ratio high-genus sector remains open.
 
+## E integral-direction zero-weight rigidity (20 September 2026)
+
+`research/frontier-parallel-20260920/E-GENERIC/08-integral-direction-zero-weight-rigidity.md`
+has an independent Luna `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/E-GENERIC/09-luna-review-integral-direction-zero-weight.md`.
+When one affine source direction is regular and the complementary direction is
+polar, the DVR and weight-face argument forces the regular direction into the
+constant primitive sector, and the constant-Jacobian support calculation
+excludes a nontrivial pair. The both-polar/no-common-direction sector is not
+covered, and the restriction algebra may be a proper numerical-semigroup
+subalgebra; E and JC2 remain open.
+
 ## External-model Source-to-SV candidates and controls (20 September 2026)
 
 A hostile triage of clean-room Gemini, DeepSeek and Grok outputs is preserved in

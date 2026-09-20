@@ -6935,6 +6935,27 @@ nodes:
   - research/frontier-parallel-20260920/E-GENERIC/07-projective-branch-motion-and-three-value-exclusion.md
   - research/frontier-parallel-20260920/E-GENERIC/08-luna-review-projective-branch-motion.md
 
+- id: R30_E_INTEGRAL_DIRECTION_ZERO_WEIGHT_RIGIDITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/09-luna-review-integral-direction-zero-weight.md
+  lane: R30-E
+  statement: >-
+    At a missing component, if one affine source direction is regular and
+    the complementary direction is polar, valuation-face factorization puts
+    the regular direction in the constant primitive sector; the constant
+    Jacobian support equation then excludes a nontrivial pair. The corrected
+    Laurent ratio gives the valuation-zero boundary parameter.
+  result: >-
+    The DVR, weight-face, constant-Jacobian and coordinate-change calculations
+    pass with scope, including the supplied controls.
+  boundary: >-
+    No theorem supplies a regular affine direction at every missing component.
+    The both-polar sector and equality of the full restriction algebra with a
+    Laurent polynomial ring remain open; E and JC2 are not closed.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/08-integral-direction-zero-weight-rigidity.md
+  - research/frontier-parallel-20260920/E-GENERIC/09-luna-review-integral-direction-zero-weight.md
+
 - id: R30_A0_POLYNOMIAL_TRACE_FRAME_RAMIFICATION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/A0/10-luna-review-polynomial-trace-frame.md
