@@ -6044,6 +6044,18 @@ nodes:
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/05-rns-southwest-corner-audit.md
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/05-rns-southwest-corner-audit-luna-review.md
 
+- id: R30_Y2_RNS_COUPLED_UPPER_FACE_DROP
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/08-rns-coupled-upper-face-drop-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_PROPER_POWER_RESIDUAL_AUDIT, R30_Y2_RNS_SOUTHWEST_CORNER_AUDIT]
+  statement: "For the literal proper-power RNS residual, central-ray normalization forces tied positive-weight upper faces and a strict drop of the exposed coupled residual W°; no nonconstant central-only Jacobian-preserving perturbation exists."
+  result: "Fresh Luna review 185 passes the Pi decomposition, weight comparison, primitive-monomial kernel, formula/sign/nonvanishing, origin rigidity, and controls."
+  boundary: "Positive weights and literal rectangles only. The upper-face drop is not a Keller-preserving descent; signed/zero weights, later generator adapters, source coverage and JC2 remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/08-rns-coupled-upper-face-drop.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/08-rns-coupled-upper-face-drop-luna-review.md
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
