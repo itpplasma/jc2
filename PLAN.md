@@ -375,8 +375,19 @@ the retained-set algebra, and the actual marked geometry. Do not promote
 this composition before those reviews; the source transport is load-bearing.
 The two permutation lemmas now have independent PASS reviews in C/56--57.
 C/55 independently passes the earlier C/47 equality argument at its stated
-source-adapter scope. The actual retained-label and marked geometry reviews
-are still running; these are the current quartic bottleneck, not enumeration.
+source-adapter scope. C/59's retained-label review requires a same-branch
+lemma at each cusp: on local-group-fixed sheets the two slice-meridian
+retained tests must coincide. The source reviewers are checking this step.
+C/60 generalizes the support-weight obstruction to all B_n, n >= 4,
+at author scope; independent review is running. Its geometric
+Euler-to-weight adapter remains a separate open task.
+
+C/58 rejects the source-filling bridge in torsion/17 at the recorded scope.
+One place at infinity does not supply smooth disc caps or zero framing,
+and incompressibility need not survive other fillings. Conditional Seifert
+arithmetic survives, but the source exclusions and dependent torsion/18
+dessin interpretation require actual attachment data. A slope-independent
+boundary-piece obstruction is being investigated separately.
 
 The user's latest instruction selects bounded **Sol-low proof discovery**
 in distinct scopes. A separate process handles new reviews; do not duplicate

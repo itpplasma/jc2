@@ -10534,7 +10534,8 @@ nodes:
     supply the opposing cardinality inequality without full retention.
   boundary: >-
     The zero and singleton permutation lemmas have independent scoped PASS
-    reviews in C/56--57. Source and composition reviews remain pending.
+    reviews in C/56--57. C/59 requires the same-analytic-branch retained-test
+    lemma at each cusp. Source and composition reviews remain pending.
     In particular Gamma must equal
     the actual half-twist centralizer, and both node branches and cusp
     connectors must carry the claimed retained sets. No universal geometry
