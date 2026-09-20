@@ -144,6 +144,32 @@ nodes:
   - research/general-pq-carry-20260911/r15/x1-poisson-counterexample/05-unbounded-theorem-or-counterexample.md
   - research/general-pq-carry-20260911/r15/x1-poisson-counterexample/10-separated-potential-obstruction.md
 
+- id: D0_TWO_LAYER_POISSON_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/D0/02-two-layer-critical-algebra-luna-review.md
+  lane: D0
+  depends_on: [X2_SURFACE_DECODER]
+  statement: >-
+    For n>=2 in B_n=C[q,w,r]/(q^n r-w(w-1)), every polynomial element
+    F=gamma+q^(-a)H(w)+q^b K(w) with a,b>=1, T^ceil(a/n)|H and T=w(w-1),
+    has a nonempty critical scheme on qHK!=0 of length
+    (a+b)(s-1), where s is the number of distinct roots of HK. Its native
+    pullback therefore has no polynomial constant-Jacobian mate, including
+    mates outside B_n.
+  result: >-
+    Fresh Luna Max review independently reconstructs the weight membership,
+    repeated/common-root Lambda elimination, arbitrary gcd(a,b) case, exact
+    decoder identities and the n-sheet source critical-point lift. The
+    bounded exact replay passes for n=2..6 and the displayed endpoint control.
+  boundary: >-
+    The first unsupported bridge is an arbitrary minimal RNS/JC2 coordinate
+    to this B_n decoder with exactly one negative and one positive nonzero-
+    weight layer. It does not cover three layers, rational mates, or arbitrary
+    sources; no Poisson or JC2 conclusion follows.
+  files:
+  - research/frontier-parallel-20260920/D0/01-two-layer-critical-algebra.md
+  - research/frontier-parallel-20260920/D0/02-two-layer-critical-algebra-luna-review.md
+
 - id: HC2_MIXED_BINOMIAL
   status: INDEPENDENT-PASS
   review: research/general-pq-carry-20260911/r15/c0-terminal-duel/08-late-return-review.md
@@ -182,9 +208,9 @@ nodes:
 
 - id: POISSON_BRACKET_ONE
   status: OPEN
-  depends_on: [X2_SURFACE_DECODER, X1_POISSON_EXCLUSIONS, HC2_MIXED_BINOMIAL, U1_LND_PLINTH, U1_CUBIC_NATIVE_FIBRE]
+  depends_on: [X2_SURFACE_DECODER, X1_POISSON_EXCLUSIONS, D0_TWO_LAYER_POISSON_EXCLUSION, HC2_MIXED_BINOMIAL, U1_LND_PLINTH, U1_CUBIC_NATIVE_FIBRE]
   statement: Find a surviving genuinely mixed F,G in B_n with {F,G}=1, or prove a universal no-pair theorem for the remaining class.
-  missing: Surviving candidates must be genuinely two-sided, chart-degree >=3, outside all known critical/dual/shear families and with no LND pencil direction.
+  missing: Surviving candidates must be genuinely two-sided beyond the excluded two-layer form, chart-degree >=3, outside all known critical/dual/shear families and with no LND pencil direction.
 
 - id: POISSON_COUNTEREXAMPLE
   status: OPEN
@@ -7297,6 +7323,79 @@ blocked_inferences:
   files:
   - research/r30-general-polar-rules/path-e-high-genus-20260920/01-logarithmic-lift-obstruction.md
   - research/r30-general-polar-rules/path-e-high-genus-20260920/04-luna-review.md
+
+- id: R30_E_SPECIAL_EXTENSION_DEFECTS
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-SPECIAL/02-luna-review.md
+  lane: R30-E
+  depends_on: [R30_E_LOGARITHMIC_LIFT_OBSTRUCTION]
+  statement: >-
+    On the original-plane submersion/all-irreducible-fiber class, the affine
+    polynomial frame detects every generic lift denominator; the local
+    logarithmic image ideal gives the exact pointwise boundary obstruction,
+    and the stated Euler replacement forces one affine-line exceptional fiber
+    when its special-fiber trichotomy holds. The odd-n localized family is a
+    negative control for source-global extension.
+  result: >-
+    Fresh Luna Max review passes the frame decomposition, irreducible-fiber
+    pole criterion, SNC logarithmic ideals, vertical and crossing obstructions,
+    V_bad control, odd-n Euler calculation and the integer Euler lemma. The
+    exact supplied E control replay also passes.
+  boundary: >-
+    The first unsupported bridge remains actual polynomial Keller source =>
+    vanishing of the complete generic jet class. Generic compatibility does
+    not imply extension across special values; the packet supplies no
+    source-uniform lift, constant-genus theorem or JC2 conclusion.
+  files:
+  - research/frontier-parallel-20260920/E-SPECIAL/01-extension-defects-and-euler-replacement.md
+  - research/frontier-parallel-20260920/E-SPECIAL/02-luna-review.md
+  - research/r30-general-polar-rules/path-e-high-genus-20260920/e_exact.py
+
+- id: R30_E_SPECIAL_FINITE_MONODROMY_COORDINATE
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-SPECIAL/04-luna-finite-monodromy-review.md
+  lane: R30-E
+  statement: >-
+    A nonconstant polynomial submersion C2->C whose every closed fibre is
+    irreducible is a coordinate if every finite bifurcation has finite
+    puncture-preserving geometric monodromy.
+  result: >-
+    Fresh Luna Max review passes the corrected Zaidenberg finite-degeneration
+    adapter, the all-value Euler calculation including (g,s)=(1,1), AMS
+    rectification in the original plane, and the genus-zero Chau consumer.
+    Finite action on H^1 is not substituted for geometric monodromy.
+  boundary: >-
+    The theorem is a scoped P-only consumer. It does not derive finite
+    geometric monodromy or a complete generic logarithmic lift from an
+    arbitrary Keller source, and it does not assert JC2.
+  files:
+  - research/frontier-parallel-20260920/E-SPECIAL/02-finite-monodromy-keller-consumer.md
+  - research/frontier-parallel-20260920/E-SPECIAL/04-luna-finite-monodromy-review.md
+
+- id: R30_E_SPECIAL_GENERIC_LIFT_CONSUMER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-SPECIAL/04-luna-finite-monodromy-review.md
+  lane: R30-E
+  depends_on: [R30_E_SPECIAL_FINITE_MONODROMY_COORDINATE, R30_E_LOGARITHMIC_LIFT_OBSTRUCTION]
+  statement: >-
+    On the original-plane submersion/all-irreducible-fibre class with generic
+    genus at least two, a regular generic lift of d/dt preserving the complete
+    affine boundary is impossible. If E-GENERIC supplies this lift
+    conditionally, the finite-monodromy consumer gives a contradiction without
+    a separate special-value lift-extension theorem.
+  result: >-
+    Fresh Luna Max review passes the complete-boundary spreading, compact
+    pointed flows, finite geometric mapping-class monodromy, source-preserving
+    target change and inverse identities, with the corrected Zaidenberg and
+    whole-plane Euler hypotheses kept explicit.
+  boundary: >-
+    Generic lift existence is not produced. This is a source-faithful
+    conditional consumer, not a proof that the distinguished Keller jet class
+    vanishes, a universal E bridge or unrestricted JC2.
+  files:
+  - research/frontier-parallel-20260920/E-SPECIAL/01-extension-defects-and-euler-replacement.md
+  - research/frontier-parallel-20260920/E-SPECIAL/02-finite-monodromy-keller-consumer.md
+  - research/frontier-parallel-20260920/E-SPECIAL/04-luna-finite-monodromy-review.md
 
 - id: R30_E_TERMINAL_CONSUMER
   status: INDEPENDENT-PASS-WITH-SCOPE

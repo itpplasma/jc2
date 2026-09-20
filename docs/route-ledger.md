@@ -1936,6 +1936,26 @@ common root cannot jump directly to a weight-zero post-leading layer in the
 literal grading. The Poisson-generation conclusion for the finite negative
 chain and the actual missing-divisor valuation adapter remain open.
 
+## D0 two-layer Poisson exclusion (Luna review, 20 September 2026)
+
+The new D0 packet is independently reviewed at its stated scope. In the
+surface algebra
+`B_n=C[q,w,r]/(q^n r-w(w-1))`, every polynomial
+`F=gamma+q^(-a)H(w)+q^bK(w)` with `a,b>=1` and
+`T^ceil(a/n)` dividing `H`, where `T=w(w-1)`, has a critical scheme on `qHK != 0` of
+length `(a+b)(s-1)`, including repeated and common roots and arbitrary
+`gcd(a,b)`. The exact decoder identities and the finite source lift then
+produce an actual critical point for the native polynomial pullback, so no
+polynomial mate can have nonzero constant Jacobian, even outside `B_n`.
+
+This is a real narrowing of the Poisson counterexample lane, not a universal
+RNS result. The first unsupported bridge is still an arbitrary minimal/RNS
+coordinate to this exact B_n decoder and exactly-two-layer form. Three-layer
+profiles, rational mates and arbitrary sources remain open. The independent
+replay covered the decoder for `n=2..6`, the critical-algebra reduction, the
+endpoint primitive and the source lift. See
+`research/frontier-parallel-20260920/D0/02-two-layer-critical-algebra-luna-review.md`.
+
 ## R30 q=3 source-face applicability audit — 19 September 2026
 
 Notes 96 and 97 independently separate an actual-scale consequence from the
@@ -3756,6 +3776,37 @@ compactification of the original source. See
 `path-e-high-genus-20260920/` and graph nodes
 `R30_E_LOGARITHMIC_LIFT_OBSTRUCTION`,
 `R30_E_TERMINAL_CONSUMER` and `R30_E_EXACT_CONTROLS`.
+
+The companion E-SPECIAL extension-defect packet now has an independent Luna
+Max pass. The affine frame gives the exact denominator criterion on an
+all-irreducible-fiber source; the logarithmic image ideals identify critical,
+ramified, crossing and vertical boundary obstructions; and the whole-plane
+Euler calculation forces an affine-line exceptional fiber under its explicit
+special-fiber trichotomy. The odd-`n` localized hyperelliptic family remains
+the required negative control: it has a generic logarithmic lift and finite
+geometric behavior but `chi=0`, not the original-plane `chi=1`.
+
+This is a conditional source-faithful consumer, not a Keller closure. The
+first open bridge is still actual Keller source to vanishing of the complete
+generic jet class, followed by the separate generic-to-special issue. See
+`research/frontier-parallel-20260920/E-SPECIAL/02-luna-review.md` and graph
+node `R30_E_SPECIAL_EXTENSION_DEFECTS`.
+
+The companion finite-monodromy consumer is now independently reviewed at its
+stated scope. For a whole-plane polynomial submersion with all closed fibres
+irreducible, finite puncture-preserving geometric monodromy at finite
+bifurcations forces an affine-line fibre by the corrected Zaidenberg
+finite-degeneration trichotomy and the whole-plane Euler identity; AMS
+rectification and the genus-zero Chau theorem then make the first polynomial a
+coordinate. On the generic genus-at-least-two branch, a complete
+boundary-preserving logarithmic lift spreads to pointed compact fibres and
+forces finite geometric monodromy, so it is an effective conditional
+consumer without any generic-to-special extension claim. The first unsupported
+bridge remains the existence of that complete generic lift for an actual
+Keller source. See
+`research/frontier-parallel-20260920/E-SPECIAL/04-luna-finite-monodromy-review.md`
+and graph nodes `R30_E_SPECIAL_FINITE_MONODROMY_COORDINATE` and
+`R30_E_SPECIAL_GENERIC_LIFT_CONSUMER`.
 
 ## Hamiltonian image sieve (20 September 2026)
 

@@ -119,7 +119,7 @@ Proof. Let a and b count the A^1 and C* exceptional fibers, and put k=a+b. Addit
 
     1 = -d + a(1+d) + b*d = a+(k-1)d.                       (6.1)
 
-Smooth complex curves have the same ordinary and compactly supported Euler characteristic, so these are the usual genus/puncture values. If k=0 the right side is -d. If k>=2 it is at least d>=2. Hence k=1, and then a=1 and b=0. Fibers with zero Euler defect do not enter this calculation. QED.
+Smooth complex curves have the same ordinary and compactly supported Euler characteristic, so these are the usual genus/puncture values. If k=0 the right side is -d. If k>=2 it is at least d>=2. Hence k=1, and then a=1 and b=0. Fibers with zero Euler defect contribute no separate defect term, but they remain among the k exceptional values in (6.1). QED.
 
 For the high-genus branch, d=2g+s-2>=3, because a nonempty affine curve has s>=1. The localized control satisfies the analogous formula with chi(X)=0 and k=b=1, so it survives exactly where it should.
 
