@@ -26,7 +26,7 @@ SOURCE:
 After the actual field substitution r=(q^n-u)/u^2, this ring embeds into
 C(u)[q]. For nonzero F of positive q-degree, write
 
-    F=A(u)q^N+..., N,D>=1, A in C[u,u^(-1)] minus {0}.
+    F=A(u)q^N+lower q powers, N>=1, A in C[u,u^(-1)] minus {0}.
 
 Define an integer from the WHOLE leading divisor:
 
@@ -182,56 +182,51 @@ actual highest-y coefficient is the POLYNOMIAL
 
 For M=floor(N/n), e=N-nM, its zero order at x=0 is
 
-    ord_0 L=n ord_0(a)+n(n-1) N.                     (7a)
+    ord_0 L=n ord_0(a)+n(n-1)M+(n+1)e>0.              (7a)
 
-A nonzero root alpha of a, of multiplicity m, gives each n-th root of
-alpha as a nonzero root of L, still of multiplicity m. Therefore
+This includes M=0, where e=N>0. Thus L is nonconstant, and P_y cannot be
+a nonzero constant. A nonzero root alpha of a lifts to n nonzero roots
+of a(x^n), each with the SAME multiplicity, since x->x^n is unramified
+away from zero.
 
-    delta(F)=gcd(N,ord_0 L, {nonzero root multiplicities of L})
-          =gcd(N, n ord_0(a)+n(n1-1)N, {mult_alpha(a)}). (7b)
+Consequently define the exact native gcd
 
+    delta(F)=gcd(N, n(ord_0(a)-2M),
+                    {mult_alpha(a): alpha!=0, a(alpha)=0}). (7b)
 
-HERE 
+Adding (n+1)N to the second entry does not change this gcd, so (7b) is
+precisely gcd(N, all multiplicities of roots of the actual polynomial L).
 
- Fix the typo in (7b): `n1` means the integer one, so the term is
- `n ord_0(a) + n (N-1) N`.
+THEOREM NLD. If delta(F)=1, then P has no polynomial Q in C[x,y] with
+J_xy(P,Q)=kappa in C*. Q is completely unrestricted and need not lie in
+the decoder field.
 
- Thus (7b) reads
+Proof. If deg_y Q=0, Q belongs to C[x], and the full identity becomes
+-P_y Q'(x)=kappa. Both factors must be polynomial units, impossible by
+(7a). Hence deg_y Q=D>=1. Writing its leading coefficient as B(x), the
+full coefficient of y^(N+D-1) gives
 
-    delta(F)=gcd(N, n ord_0(a) + n (n-1) N, {mult_alpha(a) : alpha!=0}).
+    D L' B-N L B'=0, B^N=c L^D.
 
-End typo fix.
+Valuations at all actual x-roots and (7b) force N|D. Write D=kN and
+B=lambda L^k, with lambda a nonzero scalar. Then
 
-The SEPARATE adjusted divisor delta(F) need not equal d(F); it is the direct
-ORIGINAL-PLANE criterion. If delta(F)=1 and an arbitrary ORIGINAL polynomial
-Q satisfies J(P,Q)=kappa!=0, write D=deg_y Q and B(x) for its highest-y
-coefficient. The actual leading Jacobian row gives
+    Q -> Q-lambda P^k
 
-    D L' B - N L B'=0, 
-    B^N=c G^D for c in C*.                           (7c)
+is a literal polynomial target shear with the inverse and four identities
+already written in section 3. It preserves the original full Jacobian and
+strictly decreases deg_y Q. P remains fixed. Repetition cannot terminate at
+degree zero by (7a), and cannot decrease positive integers forever. This
+proves NLD on the ORIGINAL polynomial source, not by taking a trace.
 
-Every valuation of C(x) now gives N v(B)=D v()
-Literally the same Valuation/Bezout argument used in section 2 gives
-N/delta(F) divides D. When delta(F)=1, D=kN and B=lambda L^k. The ORIGINAL
-target subtraction
+When gcd(N,n)=1, (6) and (7b) give delta(F)=d(F). Therefore every surface
+LD exclusion in this arithmetic sector also excludes arbitrary original
+polynomial mates. When gcd(N,n)>1, use (7b) itself: copying d(F)=1 without
+that additional calculation would be an invalid source adapter.
 
-    Q -> Q-lambda P^k                                 (7d)
-
-strictly lowers deg_y Q and preserves the FULL Jacobian. Repetition is impossible
-because deg_y Q cannot reach zero. Indeed if Q in C[x], then
-
-    -P_y Q'=kappa
-
-would force both Q' and P_y to be nonzero constants. But P_y has y-degree
-N-1>=0, and for the D0 decoder L(x) has a positive x-valuation at zero, so
-it cannot be a nonzero constant when N>=1. (For N=1 this is still direct from
-the displayed L(l).) This contradiction proves the NATIVE PROHIBITION without
-assuming that Q descends to R_n or that its field trace is polynomial.
-
-This direct native criterion is stronger than the surface d(F)=1 criterion when
-gcd(n,N)=1, the two are related by an additional factor n in (7a).
-When gcd(n,N)>1 they can differ. The stated native theorem uses delta(F)
-itself, not an undemonstrated transfer of the surface trace.
+For q-degree zero, F is in C[u] by (2), and its native P is in C[x^n].
+Its x-derivative vanishes along x=0 for n>=2, so it likewise has no arbitrary
+native polynomial mate. This separate elementary endpoint covers that case.
 
 ## 5. Combine legal descent with the actual leading-root exactness test
 
@@ -239,13 +234,13 @@ The companion local file
 `13-full-leading-coefficient-test-and-submersions.md` proves: a rational mate
 forces exactness of
 
-    du/zeta, zeta^N=u^(2N) AOXuZU(u)u^(2N-2M).             (8)
+    du/zeta, zeta^N=u^(2N)A=a(u)u^(2N-2M).             (8)
 
 The same derivation applies also when M=0: put chi^N=1/A and solve the
 FULL F=t^(-N) as q=t^(-1)chi(1+O(t)); coefficient t^(N-1) of the same
 rational mate gives (8). A polynomial primitive certificate is
 
-    N R T'-R'T=N R, R=u^(2N)O.                        (9)
+    N R T'-R'T=N R, R=u^(2N)A.                        (9)
 
 No new exactness-to-mate converse is inferred. The proof and controls in
 that file remain AUTHOR-PROOF, not a review of the present descent.
@@ -294,4 +289,90 @@ of R and satisfy
 Multiplicity N is impossible. Thus there is no RATIONAL mate in this
 case, exactly the resonance established in the companion file 13.
 The no-rational-mate conclusion for e=0 transfers to arbitrary native
-rational mates by the explicit degree-nRæ÷&ÖÆ—¦VB×G&6R&wVÖVçB–âF†P¦6ö×æ–öâf–ÆR"âF‡W2F†V÷&VÒ#"ÔeTÄÂ†öÆG2f÷"&&—G&'’÷&–v–æÀ§öÇ–æöÖ–ÂÖFW2–â&÷F‚66W2Âv—F‚F†R7G&öævW"&F–öæÂ66÷RöæÇ’f÷"SÓà ¤–â%ó"ÂWfW'’"ÖFVw&VR×¦W&ò6ö÷&F–æFR†2ÖFVw&VRBÖ÷7BöæRæB—2Ç&VG’W†6ÇVFVB'’6V7F–öâBâ6öç6WVVçFÇ’V6‚6ö÷&F–æFRöbç’&VÖ–æ–ær%ó"'&6¶WBÖöæR—"×W7B†fR÷6—F—fR"ÖFVw&VRæB—G2†–v†W7BÖ6öVff–6–VçB–âF†BF÷"×&÷rÕU5Bfæ—6‚BSÓâF†—2Ç6ò†öÆG2f÷"WfW'’æöç¦W&ò6öç7FçBÆ–æV"6öÖ&–æF–öâöbF†RGvò6ö÷&F–æFW2Â&V6W6R7V6‚6öÖ&–æF–öâ6â&R6ö×ÆWFVBFòâ–çfW'F–&ÆRÆ–æV"F&vWB6†ævRâF†R÷&FW"öbF†Bfæ—6†–ær×W7BFF—F–öæÆÇ’6F—6g’B„b“ãg&öÒƒb’à ¤gW'F†W"æV6W76'’6öæF—F–öâ†öÆG2f÷"—"v†÷6R$õD‚6ö÷&F–æFW2&VÆöærFò%ó"â–b÷&EóÓÂf÷&×VÆƒb’v—fW2B„b“Ó–âV—F†W"66S¢f÷"SÓÂv6Bƒ$ÒÃÓ$Ò“Ó²f÷"SÓÂv6Bƒ$Ò³ÃÓ$Ò“Öv6Bƒ$Ò³Ã"“Óâ7W&f6RÄBW†6ÇVFW2&÷F‚â6öÖ&–æ–ærF†—2v—F‚F†Rƒ’ÓW†6ÇW6–öâÂF†R†–v†W7B×6öVff–6–VçB–âF†RF÷"×&÷röbV6‚6ö×öæVçBÂæBöbWfW'’æöç¦W&ò6öç7FçBVæ6–Â6öÖ&–æF–öâÂ×W7BF†W&Vf÷&R&RF—f—6–&ÆR'’Uã"âF†—2FF—F–öâv2w&—GFVâgFW"F†RÆ—fR&R×w&—FR&VB#ƒ†c“#ƒ“–Cƒc#cf&CC“&FVS3“Sf#“CsƒS––C²F†R–çFW'fVæ–ær6ö×&—6öâ6öçF–æVBöæÇ’÷F†W"ÖÆæR&Wf–Ww2æB6†&VB7FGW2FF—F–öç2âf÷"&&—G&'’æF—fRÖFW2ÂF†RSÓÂ÷&EóÓ66R—2äõBW†6ÇVFVBÖW&VÇ’'’F†—27W&f6R&wVÖVçC²—G2æF—fRv6B6â&RGvòâ&W6W'fRF†B&÷VæF'’à ¥F†—2&VÖ÷fW2Có‚w2×VÇF—Æ–6—G’wV&G2F‡&÷Vv†÷WB—G2ƒ’Ó%ó"6V7F÷"f÷"F†R$$•E$%’äD•dRôÅ”äôÔ”ÂÖÖFRVW7F–öââ—BFöW2æ÷B&öÖ÷FRF†RSÓ6öæ6ÇW6–öâFò&F–öæÂÖFW2âæòæÆöv÷W2Væ—fW'6ÂÆÂÖƒ’Ó6Æ–Ò—2ÖFRf÷"ããÓ3²W6RF†RW†7B7&—FW&––ç7FVBà ¢22râFW7G2Â÷fW&ÆæBW†7B&VÖ–æ–ærv  ¥&F–öæÂ‡—÷F†W6—2ÖG&÷6öçG&öÃ  ¢c×ÂsÓ÷RÓ÷æã×"òƒ·W"’Â´bÄwÓÓà ¤†W&RB„b“ÓÂ'WBr—2vVçV–æVÇ’&F–öæÂæB†2æVvF—fR×÷vW'2â—G2ÖFVw&VRB–æf–æ—G’—2¦W&òÂ6òF†R$TuTÄ"VæGö–çBƒ"’—2–æÆ–6&ÆRâF†—2×W7BäõB&R66WFVB26÷VçFW&W†×ÆRFòÄB÷"2¶VÆÆW"—"à ¤ÖöæöÖ–Â6öçG&öÂf÷"ƒ“¢c×äâ†2ÓæBB„b“Ôââ—G2&F–öæÂÖFR—2sò„ââ„âÓ’’Âs×"òƒ·W"’âF†RÆVF–ærW†7FæW72FW7B76W2Â2—B×W7Bâæò&VwVÆ"ÖFR—27WÆ–VB'’F†—26öçG&öÂà ¤f÷"F†RæöæÆ–æV"fÖ–Ç’–â÷W"6ö×æ–öâf–ÆRBÀ ¢cÒƒ¶ÆÖ&FUç2—%æÒ¶×RÀ¢ãÖæÒ³ÂÖÆÖ&FUâ‡2Ó&Ò’À¢B„b“Öv6B†æÒ³Ç2Ó&Ò’à ¥6–æ6Rv6B†âÆæÒ³“ÓÂäÄBv—fW26–×ÆW"&&—G&'’ÖæF—fR×öÇ–æöÖ–ÂÖÖFRW†6ÇW6–öâv†VæWfW"F†—2v6B—2öæS²Fòæ÷B6÷VçBF†B÷fW&ÆGv–6RâF†R7&—F–6Â×ö–çBF†V÷&VÒF†W&RÇ6ò6÷fW'2WfW'’&VÖ–æ–ærv6B7G&GVÒÂæB—G26÷W&6R7&—F–6Âö–çBW†6ÇVFW2$$•E$%’æF—fRöÇ–æöÖ–ÂÖFW2âf÷"W†×ÆR3Ó&Ò†2B„b“ÔâÂ76W2&÷F‚F†RF—f—6÷"æBÆVF–ær×&ö÷BFW7G2ÂæB7F–ÆÂ†2F†RW†7B7&—F–6Â6W'F–f–6FRg&öÒF†Bf–ÆRâF†B—2F†R7V'7FçF—fR6ö×ÆVÖVçF'’'Bà ¥F†Rf—†VBFV6öFW"Öf–VÆB7–ÖÖWG'’æBF†R6öæ7W'&VçB7G&–v‡Bö7W'fVBæ÷&ÖÂ6öç7G'V7F–öâ6¶WG2&R&W6W'fVBÂ'WBæ÷BW6VB277V×F–öç2†W&RâæòF†V÷&VÒ76W'G2F†Bâ&&—G&'’öÇ–æöÖ–ÂÆæR6÷W&6Rf7F÷'2F‡&÷Vv‚%öâÂ÷"F†BWfW'’&VÖ–æ–ærÆVF–ær6öVff–6–VçB†2B„b“Óâv†VâÆB„b“ÄâÂƒB’vVæW&ÆÇ’FöW2æ÷B7WÇ’F†RF—f—6–&–Æ—G’âÄBæVVFVBf÷"ƒR’âv†Vâƒ’†öÆG2ÂF†R&F–öæÂ6öçG&öÂ6†÷w2F†BF†RÆVF–ærFW7B—26ö×F–&ÆRâF†÷6R&RW†7B7W'f—f–ær66W2Âæ÷BVæ—fW'6Â¤3"&ööbà ¢22‚âf–æ—FRg&W6‚ÔÇVæö&Æ–vF–öç2æBW†V7WF–öâ&V6÷&@ £âFW&—fRƒ"’W6–ærF†RRÖÆö6Æ—¦F–öâæBF†R7GVÂÆ–æRÂÂæB6†V6²F†BF†RFVw&VR×¦W&òVæGö–çB—2W†6ÇVFVBf÷"WfW'’&VwVÆ"rà£"â–æFWVæFVçFÇ’FW&—fRF†RgVÆÂÆVF–ær&÷rƒ2’ÂWfW'’fÇVF–öâ–âƒB’ÂæBF†R&W¦÷WB–×Æ–6F–öâg&öÒv6BöæRâ¶VWãÓæB6öç7FçBà£2â6†V6²F†RF&vWB7V'G&7F–öç2æBÆÂf÷W"–çfW'6R–FVçF—F–W2âfW&–g’F†Bæò6öVff–6–VçB&V6öÖW2æöçöÇ–æöÖ–ÂæBF†BÖFVw&VR&VÆÇ’G&÷2à£Bâ&V6öç7G'V7Bƒb’ÒÒƒr’Âv—F‚F†R6–vç2öbF†RöÆRB¦W&òæBÆÂæöç¦W&ò&ö÷G2âFW7B&÷F‚fÇVW2SÓÃöâ%ó"æB&–ÖRâv—F‚CÔâà£Râ&Wf–WrF†RÆVF–ær×&ö÷BFFW"æB&V6—&ö6ÂÆVÖÖ–æFWVæFVçFÇ’&Vf÷&RW6–ærƒ‚’ÒÒƒ’âFW7Bc×äâæBF†R&W6öæçB¦W&ò×&ö÷BW†6WF–öâà£bâ&V6öç7G'V7BF†RF—&V7BæF—fR†–v†W7B×’6öVff–6–VçBƒv’ÂF†R&Ö–f–VB¦W&òfÇVF–öâæBVç&Ö–f–VBæöç¦W&ò×&ö÷B×VÇF—Æ–6—F–W2–âƒv"’ÂæBF†RæF—fRF&vWBFW66VçBâ6ö×&RB„b’æBFVÇF„b’v†Vâv6B†âÄâ“ãâFòæ÷B&WÆ6RF†—2F—&V7BFFW"'’âVç&÷fVB&VwVÆ&—G’öbG&6W2à£râ6†V6²÷fW&Æv—F‚&–÷"ÆVvÂVæGö–çB7V'G&7F–öç2æBF†RÖöæ–2F†V÷&VÓ²æòæ÷fVÇG’÷"–æFWVæFVçB52föÆÆ÷w2ÖW&VÇ’g&öÒæWrf–ÆRà ¤W†V7WFVC¢w&—GFVâÆvV'&ÂÆ—fRv—D‡V"6ö×&—6öç2÷&VG2ÂæB&W÷6—F÷'’–çFVw&F–öâF‡&÷Vv‚F†RWF†÷&—¦VBv—D‡V"6öææV7F÷"âäõBW†V7WFVC¢ÖF†VÖF–6Â42Â&W÷6—F÷'’vFRÂÆVâÂ÷"–æFWVæFVçB&Wf–WrâÆÂæWr&W7VÇG2&VÖ–âUD„õ"Õ$ôôbà 
+rational mates by the explicit degree-n normalized-trace argument in the
+companion file 12. Thus Theorem R2-FULL holds for arbitrary original
+polynomial mates in both cases, with the stronger rational scope only for e=0.
+
+In R_2, every r-degree-zero coordinate has q-degree at most one and is
+already excluded by section 4. Consequently each coordinate of any
+remaining R_2 bracket-one pair must have positive r-degree and its highest
+q-coefficient in that top row MUST vanish at u=0. This also holds for
+every nonzero constant linear combination of the two coordinates, because
+such a combination can be completed to an invertible linear target change.
+The order of that vanishing must additionally satisfy d(F)>1 from (6).
+
+A further necessary condition holds for a pair whose BOTH coordinates
+belong to R_2. If ord_0 a=1, formula (6) gives d(F)=1 in either case:
+for e=0, gcd(2M,1-2M)=1; for e=1,
+gcd(2M+1,1-2M)=gcd(2M+1,2)=1. Surface LD excludes both. Combining this
+with the a(0)!=0 exclusion, the highest-q coefficient in the top r-row of
+each component, and of every nonzero constant pencil combination, must
+therefore be divisible by u^2. This addition was written after the live
+pre-write read `b88f912899d862616bd492dee3956b947859a9d1`; the intervening
+comparison contained only other-lane reviews and shared status additions.
+For arbitrary native mates, the e=0, ord_0 a=1 case is NOT excluded merely
+by this surface argument; its native gcd can be two. Preserve that boundary.
+
+This removes D0/08's multiplicity guards throughout its a(0)!=0 R_2
+sector for the ARBITRARY NATIVE POLYNOMIAL-mate question. It does not
+promote the e=1 conclusion to rational mates. No analogous universal
+all-a(0)!=0 claim is made for n>=3; use the exact criteria instead.
+
+## 7. Tests, overlap and exact remaining gap
+
+Rational hypothesis-drop control:
+
+    F=q, G=1/u-1/q^n=r/(1+ur), {F,G}=1.
+
+Here d(F)=1, but G is genuinely rational and has negative q-powers. Its
+q-degree at infinity is zero, so the REGULAR endpoint (2) is inapplicable.
+This must NOT be accepted as a counterexample to LD or as a Keller pair.
+
+A monomial control for (10): F=q^N has A=1 and d(F)=N. Its rational mate
+is G0/(N q^(N-1)), G0=r/(1+ur). The leading exactness test passes, as it
+must. No regular mate is supplied by this control.
+
+For the nonlinear family in our companion file 14,
+
+    F=(1+lambda u^s q)r^m+mu q,
+    N=nm+1, A=lambda u^(s-2m),
+    d(F)=gcd(nm+1,s-2m).
+
+Since gcd(n,nm+1)=1, NLD gives a simpler arbitrary-native-polynomial-mate
+exclusion whenever this gcd is one; do not count that overlap twice. The critical-point theorem there also covers
+every remaining gcd stratum, and its source critical point excludes
+ARBITRARY native polynomial mates. For example s=2m has d(F)=N, passes
+both the divisor and leading-root tests, and still has the exact critical
+certificate from that file. That is the substantive complementary part.
+
+The fixed decoder-field symmetry and the concurrent straight/curved normal
+construction packets are preserved, but not used as assumptions here.
+No theorem asserts that an arbitrary polynomial plane source factors through
+R_n, or that every remaining leading coefficient has d(F)=1. When 1<d(F)<N,
+(4) generally does not supply the divisibility N|D needed for (5). When
+(10) holds, the rational control shows that the leading test is compatible.
+Those are exact surviving cases, not a universal JC2 proof.
+
+## 8. Finite fresh-Luna obligations and execution record
+
+1. Derive (2) using the u-localization and the actual line L, and check that
+   the degree-zero endpoint is excluded for every regular G.
+2. Independently derive the full leading row (3), every valuation in (4),
+   and the Bezout implication from gcd one. Keep N=1 and constant A.
+3. Check the target subtractions and all four inverse identities. Verify
+   that no coefficient becomes nonpolynomial and that q-degree really drops.
+4. Reconstruct (6)--(7), with the signs of the pole at zero and all nonzero
+   roots. Test both values e=0,1 on R_2 and prime N with d=N.
+5. Review the leading-root adapter and reciprocal lemma independently before
+   using (8)--(11). Test F=q^N and the resonant zero-root exception.
+6. Reconstruct the direct native highest-y coefficient (7a), the ramified
+   zero valuation and unramified nonzero-root multiplicities in (7b), and
+   the native target descent. Compare d(F) and delta(F) when gcd(n,N)>1.
+   Do not replace this direct adapter by an unproved regularity of traces.
+7. Check overlap with prior legal endpoint subtractions and the monic
+   theorem; no novelty or independent PASS follows merely from a new file.
+
+Executed: written algebra, live GitHub comparisons/reads, and repository
+integration through the authorized GitHub connector. NOT executed: mathematical
+CAS, repository gate, Lean, or independent review. All new results remain
+AUTHOR-PROOF.
