@@ -22,7 +22,7 @@ import sympy as sp
 
 HERE = Path(__file__).resolve().parent
 RECORD = HERE / "sc3-cohomology-record.json"
-NOTE = HERE / "172-sc3-cohomology-record.md"
+NOTE = HERE / "173-sc3-cohomology-record.md"
 RECEIPT = HERE / "sc3-cohomology-record-receipt.json"
 
 INPUTS = {

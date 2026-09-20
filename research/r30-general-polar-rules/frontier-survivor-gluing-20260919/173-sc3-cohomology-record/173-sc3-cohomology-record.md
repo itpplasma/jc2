@@ -70,5 +70,5 @@ three displayed classes, the four ends, and the missing second-chart control.
 Run:
 
 ```text
-python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/check_sc3_cohomology_record.py
+python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/check_sc3_cohomology_record.py
 ```

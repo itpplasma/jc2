@@ -5579,7 +5579,7 @@ nodes:
 
 - id: R30_SOURCE_COHOMOLOGY_SC3_COMMON_RECORD
   status: INDEPENDENT-PASS-WITH-SCOPE
-  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record-review/172-sc3-cohomology-record-review.md
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record-review/173-sc3-cohomology-record-review.md
   lane: R27-C
   depends_on: [R30_SOURCE_COHOMOLOGY_GLOBAL_CONTROL, R30_SOURCE_COHOMOLOGY_SC3_FIELD_TRACE, R30_SOURCE_COHOMOLOGY_SC3_TARGET_RESIDUE, R30_SOURCE_COHOMOLOGY_SC3_TARGET_TUBE_PERIOD]
   statement: Assemble the reviewed SC-3 source-class, field-trace, normalized-residue, and target-tube-period controls into one exact record.
@@ -5596,16 +5596,16 @@ nodes:
     source-fiber chart over 4U+2V-1=0, a source-labelled transfer for an
     actual polynomial A2 Keller map, or any JC2 conclusion.
   files:
-  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/172-sc3-cohomology-record.md
-  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/check_sc3_cohomology_record.py
-  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/sc3-cohomology-record.json
-  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/sc3-cohomology-record-receipt.json
-  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record-review/172-sc3-cohomology-record-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/173-sc3-cohomology-record.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/check_sc3_cohomology_record.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/sc3-cohomology-record.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/sc3-cohomology-record-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record-review/173-sc3-cohomology-record-review.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/07-sc3-quadratic-net-replay/sc3-quadratic-net-replay.json
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/sc3-trace-replay.json
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/sc3-target-residue-audit.json
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/sc3-target-tube-period.json
-  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/check_sc3_cohomology_record.py
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/check_sc3_cohomology_record.py
 
 - id: R30_SOURCE_COHOMOLOGY_SC4_TRANSFER_SCREEN
   status: EXACT-COMPUTATION-SCOPED

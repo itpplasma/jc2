@@ -1,4 +1,4 @@
-# Luna Max review 172 — SC-3 common source/target cohomology record
+# Luna Max review 173 — SC-3 common source/target cohomology record
 
 **Verdict: PASS WITH SCOPE.**
 
@@ -29,10 +29,10 @@ The independent review verified:
 Hashes:
 
 ```text
-note:    cde5bb6bc6aecd09a732b80d3c9036357ddb3eb619bb0ac5f06d7b632b4ab079
-checker: d1876d0df694da10ab3eb304ecef3a970042fe9ef9534d761fcc13a51b2238a1
+note:    8635183f3c4d37cc380789792369efcf65c6ae15327a26e0e10b7c432eb921b9
+checker: 9011a3153d851006a48039dc5d63572663c6c95cf9dbd92066a7332704eb1c09
 record:  90664344033635c87a0c9dec4950fb5cfc533e23857419d48ea3092a566951b3
-receipt: a6fc184209f7442aae8f90ff3b960880e9206bcfef825492444bdf988ebd99ba
+receipt: 084c92287a0ee1536a2faa54ba2a4543a61095e64cf7467ff76d85f0d8213aa6
 ```
 
 The checker validates frozen packet-hash fields and exact formulas; the

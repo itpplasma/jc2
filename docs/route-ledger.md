@@ -2220,7 +2220,7 @@ source-labelled non-Keller integration control. The positive slice defect and
 mixed norm row are not Keller contradictions; the actual hypothetical-Keller
 adapter and a global incompatible condition remain open.
 
-### SC-3 common source/target cohomology record (Luna review 172)
+### SC-3 common source/target cohomology record (Luna review 173)
 
 The coordinator-owned packet 172 freezes one common exact record for the
 reviewed SC-3/Kulikov control. Its checker joins packets 07, 08, 09 and 10,
@@ -2244,7 +2244,7 @@ the residues \(-9t^jdt/E\), and the three nonzero tube-period coefficients
 classes \(b_1,b_2,b_3\) and target classes \(\omega_1,\omega_2,\omega_3\)
 are kept source/target labelled.
 
-Fresh Luna Max review 172 passes this integration with scope. The packet is
+Fresh Luna Max review 173 passes this integration with scope. The packet is
 not an actual \(\mathbb A^2\) Keller source: source A2 realization, the
 second source-fiber chart over \(4U+2V-1=0\), and the source-labelled
 trace/period transfer for a general Keller source remain OPEN. This packet is

@@ -3013,7 +3013,7 @@ R30_Y1_Y2_COMMON_RECORD_ASSEMBLY:
 R30_SOURCE_COHOMOLOGY_SC3_COMMON_RECORD:
   cap_seconds: 300
   command:
-  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/check_sc3_cohomology_record.py
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/check_sc3_cohomology_record.py
   cwd: .
   date: '2026-09-20'
   expect: PASS_EXACT_SC3_SOURCE_TARGET_COHOMOLOGY_RECORD_WITH_SCOPE
@@ -3023,11 +3023,11 @@ R30_SOURCE_COHOMOLOGY_SC3_COMMON_RECORD:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/09-sc3-target-residue-audit/sc3-target-residue-audit.json
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/sc3-target-tube-period.json
   files:
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/172-sc3-cohomology-record.md: cde5bb6bc6aecd09a732b80d3c9036357ddb3eb619bb0ac5f06d7b632b4ab079
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/check_sc3_cohomology_record.py: d1876d0df694da10ab3eb304ecef3a970042fe9ef9534d761fcc13a51b2238a1
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/sc3-cohomology-record-receipt.json: 2997109f0476407dca6720d475ef116c2d2440b34853cb636d40e16ee1aa6f0c
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record/sc3-cohomology-record.json: 90664344033635c87a0c9dec4950fb5cfc533e23857419d48ea3092a566951b3
-    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/172-sc3-cohomology-record-review/172-sc3-cohomology-record-review.md: d7572366727826129237483c9d51e2d3c55681e2a700e3411f308aa61048f96e
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/173-sc3-cohomology-record.md: 8635183f3c4d37cc380789792369efcf65c6ae15327a26e0e10b7c432eb921b9
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/check_sc3_cohomology_record.py: 9011a3153d851006a48039dc5d63572663c6c95cf9dbd92066a7332704eb1c09
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/sc3-cohomology-record-receipt.json: 59f159927aeaee1d12fe7573f40d1eea6dbe754d29f87f2cbc9eedb07478e8c5
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/sc3-cohomology-record.json: 90664344033635c87a0c9dec4950fb5cfc533e23857419d48ea3092a566951b3
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record-review/173-sc3-cohomology-record-review.md: aba52731a35df83855a9d19b61bc0ed05df72ffd47f6c6ddcf4ea3692a2f26bf
   provenance: gate-run
   result: PASS
   seconds: 0.24
