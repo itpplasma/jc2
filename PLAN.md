@@ -36,7 +36,7 @@ scope review is required before load-bearing use; cross-model review gates
 publication under the repository workflow.
 
 The formal mirror `../jc2-formal` now has a Current-C intake at
-`main@abcb2d3`: kernel-checked C1/C2 monodromy, C3P retained-orbit count,
+`main@ce10c2d`: kernel-checked C1/C2 monodromy, C3P retained-orbit count,
 C4 covering-subgroup generation, C5/PB rank, braid, source-Euler and
 filled-end consumers, plus coherent C2/C4 and local C5 package interfaces and
 conditional unrestricted assembly. Its source-to-record construction, actual
