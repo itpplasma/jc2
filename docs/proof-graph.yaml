@@ -6829,15 +6829,23 @@ blocked_inferences:
 
 critical_paths:
   current_primary:
-  - R16_U5_STRUCTURAL_REDUCTION
-  - RNS_RECTANGULAR_RESIDUAL
-  - R19_APPROXIMATE_ROOT_FRAME
-  - R17_RESIDUE_METHOD_BOUNDARY
-  - R19_NONPROPER_PRIMARY
-  - ORIGINAL_DEGREE_ONE
-  - DEGREE_ONE_FOUR_IDENTITIES
-  - INVERSE_THEOREM
-  current_primary_note: The three middle entries are parallel attacks on RNS-0, not a chain; none of these arrows is proved. This path records what PLAN.md calls primary, so the graph and the dashboard agree.
+  - R30_QUASI_FINITE_TRACE_DICHOTOMY_AUTHOR
+  - R30_POSITIVE_BRANCH_TRACE_KELLER_GAP
+  - R27_NATIVE_LEAKAGE_CHAIN_CLOSURE
+  - R30_HERMITE_ABSORPTION_GAP
+  - R30_Y2_PROPER_POWER_RESIDUAL_AUDIT
+  - R30_INTRINSIC_TIME_MODULE_CYCLIC_BRIDGE
+  - R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA
+  - R30_Y2_ABELIAN_MONODROMY_COMPLETION
+  - R30_Y1_Y3_GALOIS_INTERMEDIATE_NILPOTENT_EXCLUSION
+  - R30_Y4_INERTIA_SUPPORT_AFFINE_MONODROMY
+  - R30_Y4_CHARACTERISTIC_TWO_BOUNDARY_PROFILES
+  current_primary_note: >-
+    These are parallel viable frontier heads, not a proved implication chain.
+    PLAN.md groups them under red parents A0 (Keller trace/valuation), B0
+    (native RNS support or legal descent), and C0 (one-source global gluing).
+    The coordinator's approximately 25 percent programme-level success estimate
+    is planning metadata only and is not a node status or proof claim.
   primary_positive:
   - U1_QUADRATIC_KELLER
   - U2_CUBIC_KELLER
