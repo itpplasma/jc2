@@ -3052,3 +3052,44 @@ the d/k threshold. The maximal-squarefree (1,2) sector is thereby excluded.
 The remaining bridge is the original-support condition for sigma/(r h^r)
 plus the lower correction rows; repeated roots and unrestricted RNS remain
 open.
+
+## Y2 mixed-hyperbolic saturation classification (20 September 2026)
+
+The repaired fixed-seed packet has an independent Luna Max pass. Under the
+explicit independence condition J(H,S) != 0, the nonresonant saturation is a
+finite lattice semigroup, while the resonant saturation is controlled by the
+residue/contact data of W=S^q/H^p and has a finite Hilbert basis. The exact
+local Jacobian orders are recorded. A paired homogeneous seed can enter
+outside the current saturation fraction field while two successive negative
+layers cancel, so the finite classification does not justify an induction.
+The first unsupported bridge is the later full-chain compatibility after such
+a paired entry.
+
+## Y1/Y3 Galois intermediate and nilpotent monodromy exclusion (20 September 2026)
+
+For an actual polynomial Keller pair, an independent Luna review passes the
+retained index-one valuation over every target height-one divisor, the purity
+argument for a normal Galois intermediate, and the nilpotent/subnormal
+stabilizer deduction. Proper Galois intermediate fields are impossible; in
+the stated monodromy classes this forces degree one and polynomial
+invertibility. The remaining problem is arbitrary nonnilpotent monodromy and
+the complete source-labelled filling record, not another trace reformulation.
+
+## Y4 inertia support and affine monodromy (20 September 2026)
+
+Conditional on the same-source Euler/local-fiber budget and finite-cycle
+inputs, Luna independently passes the support formula and the
+min-s_i <= N/2 argument. Odd-characteristic affine actions are excluded. In
+characteristic two the only residual has one branch, N/2 ramified support and
+transvection inertia, with unramified missing components retained in the
+Euler record. Universal source coverage and the remaining non-affine/p=2
+cases are open.
+
+## Y2 M2 coordinate-residue section control (20 September 2026)
+
+The reviewed coordinate-pencil packet supplies a constant generic residue and
+the logarithmic/Rees identities on an open polynomial-plane source. Its
+degree-six control passes, while the proposed principality shortcut is
+correctly rejected: valuation-semigroup gaps mean that `(J_n)_E=S_E` is an
+extra hypothesis. A Keller-specific selector or section obstruction remains
+open.

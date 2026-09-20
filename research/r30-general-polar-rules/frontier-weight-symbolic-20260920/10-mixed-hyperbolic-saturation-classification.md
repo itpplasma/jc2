@@ -46,6 +46,18 @@ H\text{ is, up to scalar, }x\text{ or }y.
 \tag{NM}
 \]
 
+For Theorems 2.1, 3.1 and 4.1, the local order formulas in Section 7,
+and the saturation controls in Sections 9--10, we also impose the standing
+independence hypothesis
+\[
+J(H,S)\ne0.
+\tag{IND}
+\]
+In characteristic zero this is equivalent to algebraic independence of
+\(H\) and \(S\).  Statements that use the resonant quotient \(W=S^q/H^p\)
+or the normalized Laurent expansion are made only under (IND); the
+non-independent case is outside this fixed-seed classification.
+
 ---
 
 ## 1. Divisor data and the resonance invariant
@@ -911,7 +923,9 @@ Indeed
 \[
 H=x+yx^{b+1}
 \]
-defines a degree-\((b+1)\) extension
+is the rational function \(x(1+yx^b)\) over \(\mathbb C(y)\).  As a map
+of projective \(x\)-lines over \(\mathbb C(y)\), it has degree \(b+1\);
+therefore the induced function-field extension has degree \(b+1\):
 \[
 [\mathbb C(x,y):\mathbb C(H,y)]=b+1,
 \tag{9.5}

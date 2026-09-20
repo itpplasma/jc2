@@ -6140,17 +6140,60 @@ nodes:
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/09-rns-signed-endpoint-polynomiality.md
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/09-rns-signed-endpoint-polynomiality-luna-review.md
 
+- id: R30_Y2_MIXED_HYPERBOLIC_SATURATION_CLASSIFICATION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/10-mixed-hyperbolic-saturation-classification-luna-review.md
+  lane: R30-Y2
+  depends_on: [R30_Y2_MIXED_HYPERBOLIC_ASSEMBLY_AUDIT, R30_Y2_SATURATION_DICHOTOMY]
+  statement: "For an algebraically independent homogeneous seed pair, classify the fixed H-saturation in the nonresonant and resonant cases and record the exact local contact orders."
+  result: "The nonresonant semigroup, resonant residue/contact data, finite Hilbert basis and local Jacobian orders are explicit; a paired homogeneous seed can nevertheless enter outside the current saturation fraction field while two negative layers cancel."
+  boundary: "The later full-chain compatibility equations after paired seed entry remain OPEN; this is not unrestricted RNS or JC2 closure."
+  files:
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/10-mixed-hyperbolic-saturation-classification.md
+  - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/10-mixed-hyperbolic-saturation-classification-luna-review.md
+
+- id: R30_Y1_Y3_GALOIS_INTERMEDIATE_NILPOTENT_EXCLUSION
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-monodromy-global-20260920/01-no-galois-intermediate-and-nilpotent-exclusion-luna-review.md
+  lane: R30-Y1/Y3
+  depends_on: [R30_Y1_COMMON_SOURCE_RECORD_INTERFACE, R30_GLOBAL_RETAINED_MERIDIAN_FILLING]
+  statement: "For an actual polynomial Keller pair, every target height-one divisor has a retained index-one valuation; proper Galois intermediate fields are therefore impossible, and nilpotent monodromy or a subnormal source stabilizer forces degree one."
+  result: "The valuation tower, purity of the normal intermediate, simple connectedness of A2, and the nilpotent/subnormal group argument give N=1 in the stated monodromy classes and hence polynomial invertibility."
+  boundary: "Arbitrary nonnilpotent monodromy and a complete source-labelled filling record remain OPEN; solvable monodromy is not excluded."
+  files:
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/01-no-galois-intermediate-and-nilpotent-exclusion.md
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/01-no-galois-intermediate-and-nilpotent-exclusion-luna-review.md
+
+- id: R30_Y4_INERTIA_SUPPORT_AFFINE_MONODROMY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-monodromy-global-20260920/02-inertia-support-and-affine-monodromy-luna-review.md
+  lane: R30-Y4
+  depends_on: [R30_Y2_GLOBAL_MISSING_SHEET_EULER_IDENTITY, R30_Y2_RAMIFIED_ONLY_CYCLE_MONODROMY, R30_Y1_Y3_GALOIS_INTERMEDIATE_NILPOTENT_EXCLUSION]
+  statement: "Under the reviewed same-source Euler/local-fiber and branch-cycle inputs, an actual branch meridian moves at most half the sheets; odd-characteristic affine monodromy is excluded and characteristic two reduces to the transvection residual."
+  result: "The support formula and min-support argument are source-labelled and retain unramified missing terms; odd affine actions cannot occur, while the p=2 case has one branch, N/2 ramified support and e=2 transvections."
+  boundary: "The upstream inputs are not universal here, and non-affine and characteristic-two residual cases remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/02-inertia-support-and-affine-monodromy.md
+  - research/r30-general-polar-rules/frontier-monodromy-global-20260920/02-inertia-support-and-affine-monodromy-luna-review.md
+
 - id: R30_Y2_M2_COORDINATE_RESIDUE_SECTION_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/frontier-weight-symbolic-20260920/11-m2-coordinate-residue-and-section-control-luna-review.md
   lane: R30-Y2
   depends_on: [R30_Y2_M2_CROSS_BRANCH_SECTION_ALGEBRA]
   statement: >-
-    For an open polynomial-plane source with a missing height-one divisor, a source-coordinate pencil has constant generic residue; the Rees filtration and logarithmic two-form identity do not by themselves yield a branch selector.
+    For an open polynomial-plane source with a missing height-one divisor, a
+    source-coordinate pencil has constant generic residue; the Rees
+    filtration and logarithmic two-form identity do not by themselves yield
+    a branch selector.
   result: >-
-    The valuation/pencil lemma and the explicit degree-six polynomial-plane non-Keller control pass. The principality shortcut is corrected: valuation-semigroup gaps mean (J_n)_E=S_E is an additional hypothesis.
+    The valuation/pencil lemma and the explicit degree-six polynomial-plane
+    non-Keller control pass. The principality shortcut is corrected: valuation
+    semigroup gaps mean (J_n)_E=S_E is an additional hypothesis.
   boundary: >-
-    A Keller-specific selector or section obstruction, all missing components, target infinity, cusps and unibranch strata remain OPEN; this is not a JC2 conclusion.
+    A Keller-specific selector or section obstruction, all missing components,
+    target infinity, cusps and unibranch strata remain OPEN; this is not a
+    JC2 conclusion.
   files:
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/11-m2-coordinate-residue-and-section-control.md
   - research/r30-general-polar-rules/frontier-weight-symbolic-20260920/11-m2-coordinate-residue-and-section-control-luna-review.md
