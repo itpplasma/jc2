@@ -6383,6 +6383,20 @@ nodes:
   - research/r30-general-polar-rules/frontier-hermite-absorption-20260920/check_2211_constant_band_cokernel.py
   - research/r30-general-polar-rules/frontier-hermite-absorption-20260920/01-2211-constant-band-cokernel-review.md
 
+- id: R30_CONTACT_IDEAL_BEZOUT_FINITE_DETERMINACY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/contact-ideal-finite-determinacy-bezout-review-20260920.md
+  lane: R30-B1
+  depends_on: [R30_CONTACT_IDEAL_FINITE_DETERMINACY, R30_CONTACT_IDEAL_POST_RESONANCE_FALSIFIER]
+  statement: "For a characteristic-zero simple critical branch F=Psi_v=0 with F_v nonzero, if the Euler-polar contact ord_s(M Psi-s Psi_s) exceeds (d-1)max(d,M), then the projective homogenizations of F and Psi-c s^M share a component, with c the resonant branch coefficient."
+  result: "The exact Euler coefficient identity removes the sole resonant coefficient, converts the contact order to a local intersection multiplicity, and Bezout forces a common projective component. The checker replays two finite-contact examples and an identically resonant example."
+  boundary: "This is a degree-dependent simple-branch theorem only. The common component may lie at infinity; the actual native branch adapter, a source contact-order bound, ramified branches and conversion to an affine common polar component remain open. No q3 or JC2 conclusion follows."
+  files:
+  - research/r30-general-polar-rules/contact-ideal-finite-determinacy-bezout-20260920.md
+  - research/r30-general-polar-rules/check_contact_ideal_finite_determinacy_bezout.py
+  - research/r30-general-polar-rules/contact-ideal-finite-determinacy-bezout-review-20260920.md
+  checker: research/r30-general-polar-rules/check_contact_ideal_finite_determinacy_bezout.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL

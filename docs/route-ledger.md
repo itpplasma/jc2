@@ -3514,3 +3514,15 @@ to a polynomialized chart is not reviewed, and the surviving one-term/`n_s=1`
 jets remain. This is a conditional collision filter only; it does not connect
 the central curve to the retained ideal or close C0. See
 `research/r30-general-polar-rules/frontier-e4-boundary-collision-20260920/`.
+
+## Simple-branch contact finite determinacy by Bézout (20 September 2026)
+
+An independently reviewed scoped lemma repairs the overstrong contact-ideal
+shortcut on a different axis. For a characteristic-zero simple critical
+branch, the exact Euler coefficient relation removes the sole resonant jet;
+contact of `G=M*Psi-s*Psi_s` beyond `(d-1)*max(d,M)` forces a common
+projective component of the homogenizations of `Psi_v` and `Psi-c*s^M`.
+The exact checker replays two finite-contact examples and an identically
+resonant example. The conclusion is deliberately projective: a component at
+infinity, the native simple-branch/source adapter, the required contact-order
+bound and ramified branches remain open, so this is not a q3 or JC2 closure.
