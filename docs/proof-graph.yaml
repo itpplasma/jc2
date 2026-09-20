@@ -8968,6 +8968,45 @@ nodes:
   - research/unblock-round-20260920/torsion/05-luna-review-nodal-computation.md
   - research/unblock-round-20260920/torsion/sage/nodal_groups.sage
 
+- id: UNBLOCK_20260920_CUSPIDAL_MULTICOMPONENT_COMPLEMENT_COMPUTATION
+  status: EXACT-COMPUTATION-CALIBRATION
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_NORI_COPRIME_NODAL_EXCLUSION
+  - UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM
+  - UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS
+  statement: >-
+    Certified (Sage/SIROCCO) complement groups for 26 seeded irreducible m'=1
+    curves with c ordinary cusps and nodes in the cells (r,s,c) up to (6,7,5),
+    three m'=2 curves of type 2(2,3) and three two-component nodal cubic pairs
+    through O; bounded GAP decisions (low-index counts, finite quotients);
+    bounded (C1)-(C4) cover tests for every transitive monodromy of degree
+    at most 7.
+  result: >-
+    Eleven of fourteen sampled cells outside the Nori inequality 4c<r+s-1
+    still have complement Z; all m'=2 and two-component samples are abelian
+    (Z, Z^2), beyond the reviewed Nori scope. The first nonabelian complements
+    occur at (r,r+1) with r-1 cusps: (3,4) c=2 (four samples, one fingerprint,
+    quotients PSL(2,7), PSL(2,8), PSL(2,11)) and (4,5) c=3 (three samples,
+    quotient S5). For these, no transitive monodromy of degree at most 7
+    satisfies the necessary conditions (C1)-(C4): 9 resp. 1 candidates, 0
+    survivors, failing at (C3) or (C4). Every abelian row is an excluded
+    nonproper set by the abelian-complement theorem.
+  boundary: >-
+    Exact evidence for the listed inputs only; random integer coefficients
+    sample the generic stratum of each cell. The (5,6) c=4 and (6,7) c=5
+    groups are undecided within the recorded bounds. No universal statement
+    for cells beyond Nori, for m'>1, for several components, or for worse
+    singularities; the mu<=7 exclusion for the nonabelian curves is finite
+    and uses the crude form of (C3). Not Luna-reviewed.
+  files:
+  - research/unblock-round-20260920/torsion/06-cuspidal-multicomponent-nonprimitive-complements.md
+  - research/unblock-round-20260920/torsion/sage/cusp_curve.sage
+  - research/unblock-round-20260920/torsion/sage/one_F.sage
+  - research/unblock-round-20260920/torsion/sage/decide.g
+  - research/unblock-round-20260920/torsion/sage/test_c1_c4_v2.g
+
 - id: E_20260920_ALL_FIBRE_DIFFERENTIAL_INTERPOLATION_AUTHOR
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/14-astra-finite-order-source-realization-luna-review.md

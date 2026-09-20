@@ -9,10 +9,17 @@ def export(name, G):
 def analyse(name, p, q):
     r, s = p.degree(), q.degree(); F = implicit(p, q); C = Curve(F)
     J = R.ideal([F, F.derivative(u), F.derivative(v)]); length = J.vector_space_dimension() if J.dimension() == 0 else -1
-    sing = C.singular_points()   # rational singular points only
-    print(f"== {name} (r,s)=({r},{s}) affine singular length={length} (delta_aff={(r-1)*(s-1)//2}); rational singular points {sing}", flush=True)
-    G = C.fundamental_group(); Gg = G.gap()
-    print(f"   G: {G.ngens()} gens, {len(G.relations())} rels, AbelianInvariants {Gg.AbelianInvariants()}, abelian: {bool(Gg.IsAbelian()) if not (G.ngens()==1 and len(G.relations())==0) else True}", flush=True)
+    import time, signal
+    print(f"== {name} (r,s)=({r},{s}) affine singular length={length} (delta_aff={(r-1)*(s-1)//2})", flush=True)
+    t0 = time.time(); G = C.fundamental_group(); Gg = G.gap(); print(f"   fundamental_group: {time.time()-t0:.1f}s", flush=True)
+    def handler(sig, frm): raise TimeoutError("alarm")
+    signal.signal(signal.SIGALRM, handler); signal.alarm(120)
+    try:
+        abel = bool(Gg.IsAbelian()) if not (G.ngens()==1 and len(G.relations())==0) else True
+        signal.alarm(0)
+    except Exception as e:
+        signal.alarm(0); abel = "undecided in 120s"
+    print(f"   G: {G.ngens()} gens, {len(G.relations())} rels, AbelianInvariants {Gg.AbelianInvariants()}, abelian: {abel}", flush=True)
     print("   relations:", [str(r) for r in G.relations()][:6], flush=True)
     export(name, G)
 # cusp at xi=1 for p = xi^3 - 3xi: need q'(1) = 0.  (3,4): q' = (xi-1)(xi^2+4xi+3) -> q = xi^4/4 + xi^3 - xi^2/2 - 3xi ; scale by 4
