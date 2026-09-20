@@ -46,3 +46,7 @@ Fixed-point counts of subgroups are conjugation invariant, every cusp of a dual-
     T2:   mu nu = 1 + d (beta - 1) - (k-2) n_c - nu n_n,   nu = (k-2)(k-3)/2, beta = 2 nu + k - 2, n_c = #Fix < sigma_1, sigma_2 >, n_n = #Fix < sigma_1, sigma_3 >,
 
 a single equation in rho (`t2_general.g`; for k = 4 it is mu = 1 + 3d - 2 n_c - n_n, consistent with the earlier local counts). The degree-12 cover of B_4 with Z_can = S^3 has sigma acting as one 6-cycle with six fixed sheets, finite image of order 1944, strand image proper in S_4 and chi(X_H) = 0 (`b4_mu12_survivor2.log`): it fails T1 (C/22) and T2.
+
+## 7. Exact retained sets (`exact_R_scan.g`, `exact_R_scan_13.log`)
+
+With Gamma = C(sigma_1) explicit (note 20), the retained set R is a union of Gamma-orbits on Fix(sigma_1), exact C3 reads b_1(H) = number of Gamma-orbits contained in R (C3P), and T1, T2 are evaluated with that R. Over all 118 covers of B_4 to index 13 with a fixed sheet and every admissible R (up to 64 unions per cover): no (H, R) passes exact C3, T2 and the abelianization form of C4 together; in 81 of the 118 covers Gamma is transitive on Fix while b_1(H) >= 2, so exact C3 already fails. The degree-342 Burau cover passes exact C3 (b_1 = 1, Gamma transitive on Fix) and C4, and fails T2. So, with the actual retained labels, the joint unsatisfiability to index 13 stands and Luna's "use the actual labels" objection (C/58) is discharged for these ranges.
