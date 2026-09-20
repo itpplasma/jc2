@@ -4720,6 +4720,21 @@ nodes:
   - research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review-receipt.json
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_algebra.py
 
+- id: R30_Y2_NONMONIC_VALUATION_FULL_REPLAY
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-valuation-full-replay-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_NONMONIC_VALUATION_ALGEBRA]
+  statement: "Replay the all-h nonmonic valuation-algebra factorization rules, no-cancellation classes, and residue generators in an independent bounded exact checker."
+  result: "The checker passes 3,226 bounded factorizations and 3,226 valuation/K-exponent uniqueness classes, with residue and degree-one generators for 1<=h<=9; fresh Luna Max review passes Theorems 1--3 through h=12."
+  boundary: "Bounded replay and proof audit only. The valuation algebra remains a chart/localization control; source-to-chart coverage, retained-prime membership, and exclusion of a J=1 pair remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-survivor-valuation-algebra.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_full.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-valuation-full-replay-receipt.json
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-valuation-full-replay-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_full.py
+
 - id: R30_Y2_CONDUCTOR_PRIMITIVE_REPLAY
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/frontier-essential-jets-20260920/11-conductor-primitive-replay-luna-review.md

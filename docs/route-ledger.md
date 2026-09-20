@@ -2445,6 +2445,13 @@ all-degree finite-generator construction (including
 controls. The family is a localization/chart control; it does not realize a
 polynomial Keller source or exclude every pair in its algebra.
 
+The independent full replay now checks the written all-`h` factorization rules
+directly in the source presentation: 3,226 bounded nonnegative normal
+monomials and their valuation/K-exponent uniqueness classes pass, together
+with the residue and degree-one generators for `1<=h<=9`. Luna Max review
+passes the all-degree argument through `h=12`. This strengthens the exact
+replay only; it does not repair the first unsupported source/Keller bridge.
+
 **Heavy missing-prime refinement.** The repaired Euler statement and the
 Orevkov comparison pass conditionally: `e_j>N/2` gives `f_j=1`, another
 ramified component, a positive point defect, and `e_j<=N-r-1`. The first

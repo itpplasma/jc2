@@ -2680,6 +2680,21 @@ R30_Y2_NONMONIC_VALUATION_ALGEBRA:
   provenance: gate-run
   result: PASS
 
+R30_Y2_NONMONIC_VALUATION_FULL_REPLAY:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_full.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_NONMONIC_GENERATOR_REPLAY
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-survivor-valuation-algebra.md: e2f6fe1283ccd063e293c398d35ecf9419ee368eae206b234852d96ddc90554
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_nonmonic_valuation_full.py: 4742b4febfec51d284d36a2db4a054ea11ae8e5fd0c40374781e2847c2d34699
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-valuation-full-replay-receipt.json: f2890e6b3eab60419b52bf592b866ed1ef42fd883f60ed9d540639a779e612f5
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/nonmonic-valuation-full-replay-luna-review.md: a7673db17be96c83ae3405db6badb55e91a94e0d34cc4806c71bb48629246fe0
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_CONDUCTOR_PRIMITIVE_REPLAY:
   cap_seconds: 300
   command:
