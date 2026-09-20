@@ -238,8 +238,12 @@ Live C obligations:
   The source-end relative product identification and complete retained/missing
   attachment bookkeeping are still unproved.
 - the two-component common-slope target has a fresh Luna scope review and
-  remains OPEN: the generation bound is sharp, so the next artifact must be a
-  concrete marked peripheral presentation with retained-sheet filling.
+  remains OPEN in general. The all-degree torus-link subclass `D_k=(v-u^k)
+  (v+u^k)`, `k>=2`, is now excluded at every covering degree under its
+  source-labelled link adapter via the reviewed retained-meridian filling
+  theorem; see `boundary-torsion/15-luna-review-two-component-torus-link-all-k.md`.
+  The next artifact must address nonmonic or genuinely nonabelian marked
+  factorizations, not repeat the torus-link calculation.
 
 The universal statement “every admissible nonabelian marked factorization
 violates C1--C5” remains OPEN. What is no longer open conceptually is the

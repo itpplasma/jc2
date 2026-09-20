@@ -9850,6 +9850,30 @@ nodes:
   - research/unblock-round-20260920/boundary-torsion/13-luna-review-two-component-torus-link-subclass.md
   - research/unblock-round-20260920/boundary-torsion/14-sol-cross-review-two-component-torus-link-subclass.md
 
+- id: UNBLOCK_20260920_MONODROMY_TWO_COMPONENT_TORUS_LINK_ALL_K
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/boundary-torsion/15-luna-review-two-component-torus-link-all-k.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_MONODROMY_TWO_COMPONENT_COMMON_SLOPE
+  - UNBLOCK_20260920_MERIDIONAL_LINK_FILLING_OBSTRUCTION
+  statement: >-
+    For D_k:(v-u^k)(v+u^k), k>=2, every transitive marked cover of degree
+    mu>1 has a nontrivial quotient after killing fixed-sheet meridian lifts;
+    retained filling therefore fails whenever the complete divisor has the
+    source-labelled meridian-preserving torus-link adapter.
+  result: >-
+    The marked group is <a,b | (ab)^k=(ba)^k>, with central z=(ab)^k and
+    projective infinity relation sz=1. The reviewed link-filling theorem gives
+    H/N_fix nontrivial for every nontrivial transitive action, and
+    H/N_ret surjects onto it.
+  boundary: >-
+    This is a complete all-k subclass result, not a universal common-slope
+    theorem. Common slope does not imply the torus-link presentation or its
+    source-labelled peripheral adapter.
+  files:
+  - research/unblock-round-20260920/boundary-torsion/15-luna-review-two-component-torus-link-all-k.md
+
 - id: UNBLOCK_20260920_COVER_RANK_INTERSECTION_IDENTITY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
