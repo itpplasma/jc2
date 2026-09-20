@@ -2656,6 +2656,28 @@ locates the residual conductor at `H^2+1=0`, not at the HK collision. It does
 not produce the global `C[V]` adapter, infinity obstruction, or source-global
 boundary constancy.
 
+## Y2 residual conductor quotient (Luna review)
+
+The normalization defect of the residual `K=0` curve is the two-dimensional
+module `C[z]/A_C ~= C[H]/(1+H^2)`, with basis `[z],[zH]`. Multiplication by
+`H` has matrix `[[0,-1],[1,0]]`, while `V,L,U,W` act by zero. Thus this finite
+defect is supported over `V=0` in the boundary projection. The exact checker
+and independent Luna review are **PASS WITH SCOPE**. The quotient is not an
+actual retained ideal and supplies no global boundary-constancy obstruction.
+
+## Y3/Y4 source-faithful VK/Hurwitz controls (Luna review)
+
+Two literal polynomial-plane records now pass. The Keller automorphism
+`(x+y,y)` has `Gamma=H=<a>` and trivial filling. The finite non-Keller map
+`(x^2,y^2+x)` has branch pullback `-x^2 y^2(2x+y^2)`, target group
+`<a,b | (ab)^2=(ba)^2>`, a transitive degree-four sheet action, derived
+Schreier relators, `H_fill=1`, and corrected source/target infinity words.
+The exact checker and independent Luna review are **PASS WITH SCOPE**. The
+topological presentation, meridian labels and projective infinity adapter
+are literal inputs rather than a universal reconstruction algorithm. The
+first unsupported bridge remains an arbitrary Keller source to a complete
+source-labelled global record with transported retained words.
+
 The Y4 packet reconstructs the degree-three branch cycles of the literal Y1
 projection (f(y)=y(1-y)/(y^3-2)) from its four simple branch values and
 fixed projective sheets (0,1,infty). The tuple

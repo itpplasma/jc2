@@ -2492,6 +2492,21 @@ R30_Y4_SOURCE_FAITHFUL_BRANCH_CYCLE_CONTROL:
     research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md: c6fb6cd4c8062e3664cd89318ee24913b8bae5985015b329229b6ff9060f7631
   provenance: gate-run
   result: PASS
+
+R30_Y3_Y4_SOURCE_FAITHFUL_VK_HURWITZ_CONTROLS:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-controls/check_source_faithful_controls.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_SOURCE_FAITHFUL_VK_HURWITZ_CONTROLS
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-controls/167-y3-y4-source-faithful-controls.md: 8adc5673037566a7816283dcd7f700b1798ddf391e150c5dfb89eb1cd16bb335
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-controls/check_source_faithful_controls.py: f46d442238c23cfa0f31eff560a9a829df2199b6a67acf50b3e77b893c842928
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-controls/source-faithful-controls-receipt.json: f47c0753a773d634f619b0dc6cbf41db5c93d4736eec32d9d41c9ca5d7f3efed
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-review/167-y3-y4-source-faithful-review.md: 7be9f264ea35a9ea5b7ee1abd91d4cb853f14d267bf207f57671c8b36ba37705
+  provenance: gate-run
+  result: PASS
 R30_Y4_LITERAL_FINITE_ETALE_S3_CONTROL:
   cap_seconds: 300
   command:
@@ -2829,6 +2844,21 @@ R30_Y2_HK_RESIDUAL_CONDUCTORS:
     research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_residual_conductors.py: 77d495688e617195eb5af4d7589379015455bd1586bfa4ae6ed1294687448734
     research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors-receipt.json: 98140e3081444a93cf53b23d72ad13942f37599e363f8a86bd6ef24657459624
     research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors-luna-review.md: 44bdbed6c0c298ad1896064b1aae401454d3d0a9f02754662a4d68f8123c277b
+  provenance: gate-run
+  result: PASS
+
+R30_Y2_HK_CONDUCTOR_QUOTIENT_MODULE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_conductor_quotient.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_HK_CONDUCTOR_QUOTIENT_MODULE
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/19-hk-conductor-quotient-module.md: 55d3c1cacc2dc764f1026db6e84d4d63edf7741531fbc8cde0dc602cbf834194
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_conductor_quotient.py: 2a3ee4dd0855e4d657b7e7e821d2e38d8d772ffc10735b240d949cde835fcfee
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/19-hk-conductor-quotient-receipt.json: 912dd330bef629971dbcface5fb093d3761b919a88dd4e7065bf372f8e090391
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/19-hk-conductor-quotient-review.md: 1670f516550911ad83dad7dd25290d9432e03a3108288926d3a33fb3fe96ef5f
   provenance: gate-run
   result: PASS
 

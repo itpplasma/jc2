@@ -4872,6 +4872,21 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/18-hk-residual-conductors-luna-review.md
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_residual_conductors.py
 
+- id: R30_Y2_HK_CONDUCTOR_QUOTIENT_MODULE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/19-hk-conductor-quotient-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_HK_RESIDUAL_CONDUCTORS]
+  statement: "Compute the finite normalization-defect module of the residual K=0 HK curve and its source-generator actions."
+  result: "The defect is C[z]/A_C ~= C[H]/(1+H^2), with basis [z],[zH]. H acts by [[0,-1],[1,0]], while V,L,U,W act by zero; it is supported over V=0 in the boundary projection."
+  boundary: "Exact residual conductor quotient only. It does not identify the quotient with an actual retained ideal or produce a global C[V] functional, boundary-constancy theorem, source transfer, or JC2 conclusion."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/19-hk-conductor-quotient-module.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_conductor_quotient.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/19-hk-conductor-quotient-receipt.json
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/19-hk-conductor-quotient-review.md
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_conductor_quotient.py
+
 - id: R30_Y2_SIGNED_FACTOR_CONSTRAINTS
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/frontier-essential-jets-20260920/18-luna-signed-factor-constraints-luna-review.md
@@ -5608,6 +5623,21 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz-review/166-y4-source-hurwitz-review.md
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/06-projection-rigidity-and-discriminant-budget.md
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/166-y4-source-hurwitz/check_y4_source_hurwitz.py
+
+- id: R30_Y3_Y4_SOURCE_FAITHFUL_VK_HURWITZ_CONTROLS
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-review/167-y3-y4-source-faithful-review.md
+  lane: R27-F
+  depends_on: [R30_Y3_COORDINATE_HFILL_CONTROL, R30_Y4_SOURCE_FAITHFUL_BRANCH_CYCLE_CONTROL]
+  statement: "Replay source-faithful van Kampen, filling, sheet transport and infinity words for one Keller automorphism and one finite non-Keller polynomial-plane control."
+  result: "The automorphism record has Gamma=H=<a> and trivial filling. For F_N=(x^2,y^2+x), literal branch pullback, Gamma=<a,b | (ab)^2=(ba)^2>, degree-four sheet action, derived Schreier relators, H_fill=1 and corrected source/target infinity words all pass."
+  boundary: "Two explicit controls only. The van Kampen presentation, meridian labels and projective infinity adapter are supplied by their literal topological calculation; arbitrary Keller source coverage and globally transported retained words remain OPEN."
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-controls/167-y3-y4-source-faithful-controls.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-controls/check_source_faithful_controls.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-controls/source-faithful-controls-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-review/167-y3-y4-source-faithful-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/167-y3-y4-source-faithful-controls/check_source_faithful_controls.py
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

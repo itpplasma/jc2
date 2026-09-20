@@ -43,13 +43,13 @@ Author notes never promote themselves.
 | Ramified-only cycle; review 165 | INDEPENDENT-PASS WITH SCOPE: for the actual finite-map branch divisor B, the reviewed purity/classification/monodromy argument forces a finite identification cycle (and excludes the recorded acyclic/heavy distributions) under its explicit boundary, no-A1, Orevkov and source-Euler hypotheses. It does not close the surviving cycle or source-coverage bridge. |
 | Branchwise nonresonant Euler-band pivot; review 165 | INDEPENDENT-PASS WITH SCOPE: under an existing normalized branch lift, the first variation has coefficient (M-k)R(alpha), with the sole Euler resonance k=M and a separately recorded root-jet resonance when R(alpha)=0. It is not a global contact-capacity theorem. |
 | Y5 positive-essential/SC4 transfer packet; review 165 | INDEPENDENT-PASS WITH SCOPE: source-labelled transfer, odd nonmonic valuation/period family, and degree-12 control replay at stated compactification/non-Keller scopes. Source-labelled compactification/nonbounding data for an arbitrary Keller source remain open. |
-| Y3 source-record gap; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: fixed local data admit completions with different stabilizers and based words. Synthetic underdetermination only; source-faithful van Kampen/path adapter OPEN. |
+| Y3/Y4 source-faithful controls; review 167 | INDEPENDENT-PASS WITH SCOPE: literal automorphism and finite non-Keller records derive Gamma, H, H_fill, Hurwitz and infinity words; arbitrary Keller adapter OPEN. |
 | Y3 coordinate H_fill; review 166 | INDEPENDENT-PASS WITH SCOPE: Smith quotients and mod-3 killers for supplied non-Keller H=<a^3,b>; formal infinity only, actual Keller adapter remains OPEN. |
 | Y4 literal-source Hurwitz control; review 162 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: literal Y1 has four values but rank-two kernel witnesses. Source paths and independence remain OPEN. |
 | Y4 source-faithful branch cycles; review 166 | INDEPENDENT-PASS WITH SCOPE: source-derived degree-three tuple and rank-two root kernel for non-Keller Y1; retained-word/global transport adapter remains OPEN. |
 | Y4 literal finite-etale S3 control; review 165 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: non-Keller literal Y1 has rank-three finite-etale algebra off P h=0 and an S3 quotient; its branch divisor is not in the nonproper line, so no Keller common-record conclusion follows. |
 | Y5 source realization; review 161 | EXACT-COMPUTATION-SCOPED with PASS WITH SCOPE: finite normalization supplies source-labelled tube lifts; a non-Keller control does not force properness or a nonbounding class. SC4 transfer OPEN. |
-| Y2 conductor/conormal/HK | MIXED: H2,W,V W4; C1 saturation fails; target-pullback cofactors add only a zero-sum identity. Retained ideal, target realization, adapter, J=1 OPEN. |
+| Y2 conductor/conormal/HK | MIXED: H2,W,V W4; C1 saturation fails; HK residual d-quotient and signed partitions remain unconstrained; target-pullback cofactors are zero-sum. Retained ideal, realization, adapter, J=1 OPEN. |
 
 ## Red parents
 
