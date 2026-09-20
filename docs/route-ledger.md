@@ -4777,6 +4777,17 @@ superelliptic calculation passes. The claimed universal genus-one/two
 one-place exclusion is not proved and remains open. This is a necessary
 fibrewise condition, not B0 or JC2 closure.
 
+### Exact multi-place countercontrol — scoped pass
+
+The all-genus packet
+`research/frontier-parallel-20260920/C0/exact-multiplace-curves-20260920/01-all-genus-exact-plane-curves.md`
+has a `PASS-WITH-SCOPE` in its Luna review. For odd `m>=3`, it gives a smooth
+positive-genus, `m+3`-place affine plane curve with the exact polynomial
+primitive `x dy=dH_m`. It therefore kills any period/genus-only exclusion for
+arbitrary polynomial fibres. The curve has affine critical points and only a
+rational Jacobian mate, so it is not a Keller fibre or a JC2 counterexample;
+the actual Keller multi-place classification remains open.
+
 ## Strategy retarget after unblock round
 
 Current priority order after the executed round and Luna period review:

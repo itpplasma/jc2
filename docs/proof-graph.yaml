@@ -9126,6 +9126,27 @@ nodes:
   - research/unblock-round-20260920/packets/P-INV-B-fibres-5.md
   - research/unblock-round-20260920/verifier-reports/INV-B-5-luna-review.md
 
+- id: B0_20260920_PERIOD_MULTIPLACE_EXACT_COUNTERCONTROL
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/C0/exact-multiplace-curves-20260920/01-all-genus-exact-plane-curves-luna-review.md
+  lane: B0
+  depends_on: [B0_20260920_FIBRE_PERIOD_OBSTRUCTION_SCOPE]
+  statement: >-
+    For every odd m>=3 and c!=0, the smooth irreducible affine plane curve
+    x^(m+2)(x^2-1)^(m-1)y^m=c has positive genus, m+3 places at infinity,
+    and exact Liouville class [x dy]=0.
+  result: >-
+    The polynomial differential certificate, affine isomorphism, irreducibility,
+    genus/boundary count and rational-mate Jacobian replay pass. This is an
+    explicit all-genus countercontrol to period/genus-only exclusion.
+  boundary: >-
+    The curve is not asserted to be a fibre of a Keller map; F_m has affine
+    critical points and its Jacobian mate is rational with genuine poles. The
+    multi-place classification for actual Keller fibres remains open.
+  files:
+  - research/frontier-parallel-20260920/C0/exact-multiplace-curves-20260920/01-all-genus-exact-plane-curves.md
+  - research/frontier-parallel-20260920/C0/exact-multiplace-curves-20260920/01-all-genus-exact-plane-curves-luna-review.md
+
 - id: UNBLOCK_20260920_MONODROMY_TWO_COMPONENT_COMMON_SLOPE
   status: OPEN
   review: pending
