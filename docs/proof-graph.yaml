@@ -7548,7 +7548,7 @@ nodes:
   status: INDEPENDENT-PASS-WITH-SCOPED-REPAIR
   review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/11-bounded-representatives-of-source-cohomology-luna-review.md
   lane: R30-C0-E
-  depends_on: [R30_E_FINITE_BOUND_TRANSPORT, R30_E_BOUNDARY_MONODROMY_FLAT_CORE]
+  depends_on: [R30_E_FINITE_BOUND_TRANSPORT]
   statement: >-
     For a smooth geometrically integral genus-at-least-two generic source
     curve with complete finite-omission and q-pole boundary, the complete
