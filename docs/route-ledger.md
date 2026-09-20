@@ -4796,3 +4796,12 @@ packet identifies its fibre count with the escape identity and adds no new
 constraint. The K1 trace-residue identity is useful as an interface; only the
 two-sided P/Q-fibre comparison remains a potentially independent bounded test.
 
+### Post-retarget review correction — abelian complement
+
+`UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM` is now
+`INDEPENDENT-PASS-WITH-SCOPE` after Luna reconstruction. The live MONO
+frontier therefore starts strictly in the **nonabelian** complement class.
+Do not spend review capacity on the abelian corollary again; review the
+generation bound/C1--C5 inputs and attack group-level filling for an actual
+nonabelian common-slope divisor.
+
