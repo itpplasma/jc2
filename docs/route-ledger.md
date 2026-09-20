@@ -2071,13 +2071,16 @@ non-Keller controls and supplies two scoped proof-text repairs: the full
 `A^2+t^4A+t^9Z=0`, and H1 normalization makes the displayed face coefficient
 `gamma^2=1`. The passport-to-H1--H3 bridge remains open.
 
-The concurrent time-degree note adds a distinct author interface: on the
+The concurrent time-degree note adds a distinct independently reviewed
+interface: on the
 actual smooth generic P-fiber, any rational time has pole divisor equal to its
 map degree, while an original-plane Keller pair forces surjectivity and a
 strict grouped finite-end budget. The degree-one branch has a complete inverse
 consumer. Its explicit surjective-etale curve controls show why this does not
 collapse to a curve-only theorem; actual source boundary data and uniform
-nonvanishing remain the open implications.
+nonvanishing remain the open implications. Luna audit 110 independently passes
+the chain at its stated hypotheses, including the Chevalley/base-change and
+constant-field repairs.
 
 The concurrent follow-up `59da61ad` adds an executable companion for that
 interface. Its producer/verifier checks six supplied polynomial Keller pairs,

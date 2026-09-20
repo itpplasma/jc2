@@ -2278,6 +2278,7 @@ R30_TIME_DEGREE_MISSING_SHEET_BUDGET:
     research/r30-general-polar-rules/time-pole-degree-and-missing-sheet-budget-20260919.md: 884a8b3571f79983303e9787d056f6e5b3dc6fcd97d3e7e7f7a52bbf6961a8ac
     research/r30-general-polar-rules/time_boundary_budget.py: 17c74c4b1f0f87935c47914466f6f71746db85602df8a4f0226d943f1aded9db
     research/r30-general-polar-rules/verification_time_degree_and_pair_certificates.json: 87022f41efa628fce1d05037d51dc242a1cb351b338699fb926ea615aa0837de
+    research/r30-general-polar-rules/110-time-degree-budget-review/110-time-degree-budget-review.md: 567187f0af16cd1552af0c49628d3f44e7f384725aab96e19f3600ec188f4ca6
   provenance: gate-run
   result: PASS
 R30_POSITIVE_TRACE_CUTOFF_CONTROL:
