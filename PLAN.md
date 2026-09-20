@@ -197,13 +197,14 @@ components not covered by that theorem.
 
 The concurrent unblock packet now adds a more genuinely universal topological
 constraint. `UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM` is
-**AUTHOR-PROOF / Luna review pending**: if pi_1(A2 minus A_F) is abelian,
+independent Luna **PASS-WITH-SCOPE**: if pi_1(A2 minus A_F) is abelian,
 transfer forces each target meridian to have a retained fixed sheet; a
 transitive abelian permutation group acts freely, so every meridian has
-trivial monodromy and mu=1. This argument is short and should receive
-priority independent review. If it passes, the MONO search may immediately
-discard every passport with abelian complement. Its quasi-homogeneous sibling
-is only a rederivation of Chau 2003 and is not new progress.
+trivial monodromy and mu=1. The proof uses the actual finite etale complement
+cover and the polynomial-plane meridian basis. The MONO search may discard
+every passport with abelian complement, but nonabelian complements remain open.
+Its quasi-homogeneous sibling is only a rederivation of Chau 2003 and is not
+new progress.
 
 The same packet records finite necessary conditions C1--C5 for arbitrary
 monodromy: transitivity, retained meridian fixed points, the covering

@@ -4675,6 +4675,12 @@ Source: `research/unblock-round-20260920/` (author packets with Opus adversarial
 
 ## B0 cusp-component ramification (20 September 2026)
 
+Luna Max subsequently reviewed the standalone abelian-complement corollary and
+promoted `UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM` to
+`INDEPENDENT-PASS-WITH-SCOPE`. The transfer argument is source-specific and
+does not address nonabelian complements; the earlier author label above is
+historical provenance.
+
 `research/frontier-parallel-20260920/B0/29-cusp-component-normalization-and-nonproper-ramification.md`
 has an independent Luna `PASS-WITH-SCOPE` in
 `29-cusp-component-normalization-and-nonproper-ramification-luna-review.md`.

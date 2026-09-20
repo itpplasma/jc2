@@ -8651,8 +8651,8 @@ nodes:
   - research/critical-review-response-20260920/01-corrected-mathematics.md
 
 - id: UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-abelian-complement.md
   lane: UNBLOCK-TOPO
   statement: If the fundamental group of the complement of the complete nonproper
     set of a plane Keller map is abelian, the map is a polynomial automorphism. A
@@ -8660,17 +8660,23 @@ nodes:
     retained sheet (transfer for the finite etale complement cover plus the local
     isomorphism at a retained point); hence every meridian acts trivially and the
     cover is trivial.
+  result: Transfer on H_1 forces an affine source component over every target
+    component. Its normal meridian is a fixed sheet of the corresponding target
+    meridian. An abelian transitive permutation image turns every such meridian
+    into the identity; normal generation then gives a trivial cover and mu=1.
   boundary: Complement-group hypothesis only. Not implied by Chau 2003 (a nodal union
     of two conics has abelian complement and is not simply connected). Strengthens
     R30_Y2_CYCLIC_COMPLEMENT_RAMIFIED_SHEET_OBSTRUCTION by removing its ramified-sheet
     hypothesis and recovers R25_FORCE_SECOND_BRANCH_COMPONENT. Because all components
     share one point at infinity with a common slope, many admissible nonproper sets
     have nonabelian complement, so the statement applies case by case. Two Opus
-    adversarial referee reports are recorded; they are not Luna reviews.
+    adversarial referee reports are recorded as prior controls; the Luna review
+    promotes only this abelian-complement corollary.
   files:
   - research/unblock-round-20260920/01-quasihomogeneous-nonproper-set-and-abelian-complement.md
   - research/unblock-round-20260920/01-referee-mathematics-opus.md
   - research/unblock-round-20260920/01-referee-replication-opus.md
+  - research/unblock-round-20260920/02-luna-review-abelian-complement.md
 - id: UNBLOCK_20260920_QUASIHOMOGENEOUS_NONPROPER_REDERIVATION
   status: AUTHOR-PROOF
   review: pending
