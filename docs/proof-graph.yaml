@@ -1,5 +1,5 @@
 metadata:
-  version: r30-live-20260920
+  version: r31-live-20260921
   theorem: unrestricted two-dimensional Jacobian Conjecture
   repository_status: OPEN
   coordinator_base: 48cb1252ac74e35d2e6201add73664eaa7f137cb
@@ -9042,6 +9042,7 @@ nodes:
   - research/unblock-round-20260920/torsion/sage/test_c1_c4_v2.g
   - research/unblock-round-20260920/torsion/07-luna-review-cuspidal-multicomponent-computation.md
 
+
 - id: UNBLOCK_20260921_DUAL_OF_GRAPH_FAMILY_BRAID_GROUP
   status: AUTHOR-PROOF
   review: pending
@@ -9051,38 +9052,30 @@ nodes:
   - UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS
   - UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM
   statement: >-
-    (1) Exact: the certified complement presentation of the (3,4) two-cusp
-    one-node polynomial curve is the braid group B_4 with the meridian a
-    standard generator. (2) Author derivation: an irreducible polynomial curve
-    of type (r,r+1) with r-1 ordinary cusps is the affine dual of a polynomial
-    graph y=P_1(x), deg P_1=r+1, and its complement is the (a_1,a_0)-plane
-    section of the discriminant of monic degree r+1 polynomials; Conjecture G
-    says this group is B_(r+1) for all r (fingerprints match B_5 and B_6 for
-    the (4,5) three-cusp and (5,6) four-cusp samples). (3) Lemma A: a
-    transitive monodromy with cyclic image has no retained fixed sheet.
-    Lemma B: every representation through S_k with an intransitive point
-    stabilizer, in particular the standard one, fails C4, because the strand
-    linking number between stabilizer orbits is a homomorphism H->Z killing
-    all meridian lifts. (4) Import at abstract level (Artin 1947, Lin 2004):
-    for k>=7 every noncyclic transitive B_k->S_mu with mu<=2k is the standard
-    one or one of three imprimitive ones of degree 2k.
+    The canonical (3,4) two-cusp one-node graph-dual has marked complement
+    group B_4 with meridian a standard half twist.  For the degree-n ordinary
+    graph-dual family, C/68 gives an author proof on a Zariski-open generic
+    fixed-coefficient locus that the polynomial-root map identifies the marked
+    complement with B_n.  Artin/Lin and the reviewed braid consumers then
+    constrain finite transitive actions at their recorded scopes.
   result: >-
-    Conditional on Conjecture G and the imports, a Keller counterexample whose
-    nonproper set is a dual-of-graph curve of type (r,r+1), k=r+1>=7, has
-    covering degree 2k (three explicit representations to test) or at least
-    2k+1. The family is reduced to a representation problem of one explicit
-    group per k. Computation: B_4 to degree 8, B_5..B_7 to degree 7 have no
-    survivor of C1-C4.
+    The first genuinely nonabelian one-place family is reduced, on the generic
+    marked locus, to finite transitive B_n actions with explicit half-twist
+    meridians.  The quartic case is exact and independently replayed; the
+    general B_n support theorem is independently reviewed separately.
   boundary: >-
-    Conjecture G is proved only for r=3; the Dolgachev-Libgober and Zariski
-    statements were not read at theorem level; Lin's theorem was read at
-    abstract level only. Degrees mu>=2k+1 are open. Nothing about m'>1
-    relatives or reducible unions. Not Luna-reviewed.
+    C/68 does not extend the marked complement isomorphism from the generic
+    triviality open set to every simple-flex/simple-bitangent coefficient
+    vector.  The all-degree peripheral-centralizer theorem C/70 does not by
+    itself prove injectivity of the full complement root map.  Degenerate
+    flex/bitangent strata, m'>1 geometry, and arbitrary reducible divisors
+    remain outside this node.  Fresh review of the generic marked-slice proof
+    is pending.
   files:
   - research/unblock-round-20260920/torsion/07-dual-of-graph-family-braid-group-and-keller-covers.md
+  - research/unblock-round-20260920/torsion/14-conjecture-g-for-generic-slices.md
+  - research/frontier-global-20260920/C/68-generic-marked-braid-slice.md
   - research/unblock-round-20260920/torsion/sage/braid_fingerprint.g
-  - research/unblock-round-20260920/torsion/sage/braid_fingerprint.log
-  - research/unblock-round-20260920/torsion/sage/test2_B4.log
 
 - id: UNBLOCK_20260921_BRAID_COVERS_LIN_AND_B3_THEOREM
   status: AUTHOR-PROOF
@@ -10204,6 +10197,7 @@ nodes:
   - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
   - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
 
+
 - id: C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
   status: OPEN
   review: pending
@@ -10216,42 +10210,37 @@ nodes:
   statement: >-
     For every admissible Jelonek--Chau complete nonproper divisor with its full
     marked braid/plumbing data, exclude every transitive degree-mu>1 cover with
-    retained labels satisfying C2, C3P, C4 and the plane-boundary condition.
-    Proposed closing mechanisms are positive intersection-form rank or
-    failure of a necessary retained-filled source-end condition; neither
-    mechanism is asserted to be logically equivalent to all C filters.
+    retained labels satisfying the source-side C2/C3P/C4/PB constraints.
   result: >-
-    Reviewed sector exclusions now include the complete irreducible coprime
-    nodal m'=1 class and the all-k two-component torus-link class, in addition
-    to the abelian, quasi-homogeneous, cyclic/common-power, link-group and
-    other recorded scoped sectors.
+    Reviewed exclusions cover the abelian, quasi-homogeneous,
+    cyclic/common-power, quadratic/link-group, complete coprime nodal m'=1,
+    translated nodal and all-k two-component torus-link sectors.  The new
+    independently reviewed B_n support theorem and conditional Euler/support
+    adapter reduce the ordinary graph-dual family to explicit geometric
+    peripheral/marking bridges; C/70 supplies an author all-degree peripheral
+    saturation proof awaiting review.
   boundary: >-
-    Remaining geometry includes non-nodal singularities above the Nori
-    resolution-cost threshold, multiple components outside torus-link/common-
-    power sectors, m'>1/nonprimitive infinity data, and their combinations.
-    A canonical normalization-based source-end adapter now has an
-    INDEPENDENT-PASS-WITH-SCOPE review in C_20260920_NORMALIZATION_FILLED_END;
-    its universal nontrivial-cover obstruction remains open.
-    Previously chosen fillings still need an identification with it. No
-    universal C or JC2 closure follows yet.
-    C/28 supplies author target-curve controls against the proposed
-    Nori-defective-to-graph-dual classification; a replacement classification
-    would need genuinely additional actual-Keller hypotheses.
-    Fable's degree-342 Burau control reports a trivial half-twist quotient
-    and replays in GAP, while violating the source Euler bound. Thus the
-    proposed group-only half-twist theorem is suspended pending independent
-    review of this exact countercontrol; the combined source theorem stays open. C/36 records an author
-    correction to the newer Kaliman connectivity filter: irreducibility holds after a target-coordinate
-    reduction, not automatically in the fixed quartic pencils. Its use requires the missing pencil
-    transport or an independent irreducibility proof in those coordinates.
+    The root remains OPEN.  The ordinary graph-dual family is not promoted
+    until the marked complement/root-map applicability and C/70 peripheral
+    theorem are independently discharged at the needed scope.  Beyond that
+    family, remaining geometry includes non-nodal singularities above the Nori
+    resolution-cost threshold, m'>1/nonprimitive infinity, multicomponent
+    divisors outside the reviewed classes, and combinations thereof.  The
+    source-end route is also not closed: C/58 withdrew the old disc/framing
+    T3 inference, while C/65--69 retain only a slope-independent conditional
+    boundary-piece obstruction.  No universal C or JC2 closure follows.
   files:
   - research/frontier-global-20260920/C/01-nori-nodal-exclusion.md
   - research/frontier-global-20260920/C/02-luna-review-nori-nodal-exclusion.md
   - research/unblock-round-20260920/boundary-torsion/15-luna-review-two-component-torus-link-all-k.md
-  - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
-  - research/frontier-global-20260920/C/28-nori-failure-geometry.md
-  - research/unblock-round-20260920/torsion/09-burau-survivor-and-euler-bound.md
-  - research/frontier-global-20260920/C/36-kaliman-pencil-transfer.md
+  - research/frontier-global-20260920/C/60-general-braid-support-weight.md
+  - research/frontier-global-20260920/C/61-luna-review-general-braid-support.md
+  - research/frontier-global-20260920/C/64-general-euler-support-adapter.md
+  - research/frontier-global-20260920/C/66-luna-review-general-euler-support.md
+  - research/frontier-global-20260920/C/70-general-peripheral-saturation.md
+  - research/frontier-global-20260920/C/65-seifert-boundary-piece-repair.md
+  - research/frontier-global-20260920/C/69-luna-review-seifert-repair.md
+
 
 - id: C_20260921_RECONSTRUCTED_SOURCE_TRICHOTOMY
   status: AUTHOR-PROOF
@@ -10260,25 +10249,33 @@ nodes:
   depends_on:
   - C_20260920_UNIVERSAL_SOURCE_LABELLED_INCOMPATIBILITY
   statement: >-
-    For an admissible marked finite normalization cover, reconstruct the open
-    source X_(H,R).  A nontrivial cover cannot simultaneously satisfy retained
-    filling pi_1(X_(H,R))=1, H_2(X_(H,R))=0, and trivial fundamental group at
-    infinity; otherwise the reconstructed source is A2 and supplies a Keller
-    counterexample.
+    For an admissible marked finite-normalization record reconstruct the open
+    source X_(H,R).  A nontrivial actual Keller source supplies the three
+    source tests T1: pi_1(X)=1, T2: H_2(X)=0 / exact Euler, and T3: trivial
+    fundamental group at infinity; passing the valid Ramanujam/Fujita/purity
+    bridge identifies the source with A2.
   result: >-
-    Author reduction using the intended Fujita, Ramanujam and purity bridges.
-    It reframes C as a three-condition source-topology incompatibility and
-    places C4, source Euler, and canonical filled-end data on one object.
+    The author reconstruction checklist now records the actual-source,
+    purity, codimension-two and Fujita/Ramanujam ordering obligations
+    explicitly.  For fixed marked records, T1 and T2 are exact
+    group/Euler tests.  The T3 programme has been corrected after independent
+    review: the former disc/zero-framing filling model is not load-bearing,
+    while C/65--69 provide a weaker slope-independent boundary-piece
+    obstruction.
   boundary: >-
-    Not independently reviewed. The exact X_(H,R) reconstruction, smoothness
-    and etaleness, classical theorem hypotheses, and the universal exclusion
-    of simultaneous C4/Euler/end conditions are unproved here. This node does
-    not promote any finite Burau computation, fixed-pencil Kaliman condition,
-    or formal conditional consumer to a JC2 theorem.
+    The reconstruction and classical surface-theorem hypotheses are not yet
+    independently formalized as a complete source theorem.  C/58 invalidated
+    the old inference from one place at infinity to smooth disc caps and known
+    filling slopes.  The repaired T3 boundary-piece route still needs
+    connectedness/infinity-word applicability and does not prove universal
+    failure of T1/T2/T3 for mu>1.  This remains a candidate endgame, not a JC2
+    theorem.
   files:
   - research/unblock-round-20260920/torsion/11-ramanujam-equivalence.md
-  - research/unblock-round-20260920/torsion/10-kaliman-fibre-connectivity-condition.md
-  - research/frontier-global-20260920/C/36-kaliman-pencil-transfer.md
+  - research/unblock-round-20260920/torsion/19-universal-theorem-state.md
+  - research/frontier-global-20260920/C/58-luna-review-seifert-source.md
+  - research/frontier-global-20260920/C/65-seifert-boundary-piece-repair.md
+  - research/frontier-global-20260920/C/69-luna-review-seifert-repair.md
 
 - id: C_20260920_NORI_COPRIME_NODAL_EXCLUSION
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -10607,26 +10604,34 @@ nodes:
   - research/frontier-global-20260920/C/check_involution_equality.g
   - research/frontier-global-20260920/C/55-luna-review-equality.md
 
+
 - id: C_20260921_GENERAL_PERIPHERAL_SATURATION
   status: AUTHOR-PROOF
   review: pending fresh independent Luna review
   lane: UNBLOCK-TOPO
   depends_on: []
   statement: >-
-    For an ordinary graph-dual polynomial of degree n >= 4 with squarefree
-    H(t)=f''(t) discriminant(q_t), the actual normal peripheral image under
-    the literal polynomial-root map is the full half-twist centralizer in B_n.
+    For every ordinary degree-n graph-dual polynomial in the stated
+    simple-flex/simple-bitangent family, n>=4, the actual oriented normal
+    peripheral image under the literal polynomial-root map is the full
+    centralizer of the marked standard half twist in B_n.
   result: >-
-    A constant-degree puncture bundle makes its fibre image normal in the
-    universal smooth discriminant. Cusp and node meridians normally generate
-    the mixed braid group; restoring the normal circle supplies the centralizer.
+    C/70 constructs an explicit constant-degree puncture bundle over the
+    normalization parameter.  Its fibre image is normal in the universal
+    smooth discriminant; cusp and node meridians normally generate the mixed
+    braid group, and restoring the normal circle supplies the full half-twist
+    centralizer.  Bounded exact controls agree with the theorem.
   boundary: >-
-    The full complement root map is not proved injective here. Application to
-    arbitrary source monodromy still needs that isomorphism or factorization,
-    and the reviewed source-label Euler hypotheses. No unrestricted JC2 result.
+    Fresh independent review is pending.  The theorem is a statement about
+    the peripheral image under the root map; it does not prove injectivity of
+    the whole complement root map.  Application to an actual Keller source
+    therefore also needs the marked B_n complement identification or a
+    monodromy factorization through that root map, plus the reviewed source
+    Euler/local-label hypotheses.  No unrestricted JC2 conclusion follows.
   files:
   - research/frontier-global-20260920/C/70-general-peripheral-saturation.md
   - research/frontier-global-20260920/C/check_general_peripheral.py
+  - research/unblock-round-20260920/torsion/20-peripheral-subgroup-is-the-half-twist-centralizer.md
 
 - id: C_20260921_GENERAL_BRAID_SUPPORT_WEIGHT
   status: INDEPENDENT-PASS-WITH-SCOPE
@@ -10648,40 +10653,134 @@ nodes:
   - research/frontier-global-20260920/C/60-general-braid-support-weight.md
   - research/frontier-global-20260920/C/61-luna-review-general-braid-support.md
 
-- id: C_20260921_QUARTIC_RETAINED_SUPPORT_CANDIDATE
+
+
+- id: C_20260921_GENERAL_EULER_SUPPORT_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-global-20260920/C/66-luna-review-general-euler-support.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260921_GENERAL_BRAID_SUPPORT_WEIGHT
+  - C_20260920_LOCAL_RETENTION_EULER
+  - C_20260921_GENERAL_PERIPHERAL_SATURATION
+  statement: >-
+    For the ordinary graph-dual B_n family, assuming the marked B_n
+    identification, full half-twist-centralizer peripheral image, compatible
+    marked cusp/node pairs and actual cusp branch labels, the exact source
+    Euler identity implies support weight W<=1.  The independently reviewed
+    finite B_n support theorem gives W>=2 under transitive pure-braid image.
+  result: >-
+    C/66 independently passes the full conditional arithmetic and
+    retained-label algebra from C/31 through C/64.  Once the geometric
+    peripheral/marking hypotheses are supplied, the graph-dual source is
+    incompatible with the reviewed pure-braid transitivity condition.
+  boundary: >-
+    This is a reviewed conditional consumer, not the missing geometric
+    producer.  At integration time C/70 is only AUTHOR-PROOF, and the generic
+    marked complement theorem C/68 is also awaiting review and does not cover
+    all degenerate slices.  Therefore the all-degree graph-dual family is not
+    promoted to excluded status here.
+  files:
+  - research/frontier-global-20260920/C/64-general-euler-support-adapter.md
+  - research/frontier-global-20260920/C/66-luna-review-general-euler-support.md
+  - research/frontier-global-20260920/C/60-general-braid-support-weight.md
+  - research/frontier-global-20260920/C/61-luna-review-general-braid-support.md
+
+
+- id: C_20260921_GENERIC_MARKED_BRAID_SLICE
   status: AUTHOR-PROOF
   review: pending
   lane: UNBLOCK-TOPO
   depends_on:
+  - UNBLOCK_20260921_DUAL_OF_GRAPH_FAMILY_BRAID_GROUP
+  statement: >-
+    On a Zariski-open generic set of fixed higher coefficients, the
+    two-coefficient graph-dual discriminant slice has marked complement group
+    B_n under the polynomial-root map, with curve meridians mapped to
+    half twists.
+  result: >-
+    C/68 repairs the earlier generic-slice argument using generic topological
+    triviality for the nonproper algebraic family and normal generation by
+    discriminant meridians, avoiding an inapplicable general-plane citation.
+  boundary: >-
+    Extension from the generic open set to every simple-flex/simple-bitangent
+    coefficient vector is not proved.  Exact equisingular-family hypotheses,
+    including the infinity branch, still need theorem-level verification.
+    No peripheral saturation or Keller-source conclusion is contained in this
+    node.
+  files:
+  - research/frontier-global-20260920/C/68-generic-marked-braid-slice.md
+
+
+- id: C_20260921_SEIFERT_BOUNDARY_PIECE_REPAIR
+  status: AUTHOR-PROOF
+  review: research/frontier-global-20260920/C/69-luna-review-seifert-repair.md
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - C_20260920_NORMALIZATION_FILLED_END
+  statement: >-
+    Embed the actual covered link exterior as a boundary piece of the
+    canonical source end and kill all of its boundary-torus groups.  The
+    resulting quotient is the orbifold fundamental group of the capped
+    Seifert base, giving slope-independent necessary conditions for
+    Z_can=S3; an incidence-graph quotient also controls multiple infinity
+    places.
+  result: >-
+    C/69 independently passes the relative exterior embedding, arbitrary
+    gluing quotient and incidence-graph mechanism at the stated scope, and
+    supplies the exact repair of the missing-prime genus step.  The valid
+    obstruction no longer assumes disc caps, target zero framing, or that
+    incompressibility survives later fillings.
+  boundary: >-
+    C/69 returns REPAIR rather than an unconditional PASS.  Connectedness of
+    the actual restricted exterior and the exported infinity-word marking
+    remain separate applicability gaps; the old longitude/exceptional-order
+    formulas and exact filling-group exclusions withdrawn after C/58 are not
+    restored.  No universal T2+T3 contradiction is proved.
+  files:
+  - research/frontier-global-20260920/C/65-seifert-boundary-piece-repair.md
+  - research/frontier-global-20260920/C/69-luna-review-seifert-repair.md
+  - research/frontier-global-20260920/C/58-luna-review-seifert-source.md
+
+- id: C_20260921_QUARTIC_RETAINED_SUPPORT_CANDIDATE
+  status: AUTHOR-PROOF
+  review: pending final source-composition review
+  lane: UNBLOCK-TOPO
+  depends_on:
   - C_20260920_LOCAL_RETENTION_EULER
   - C_20260920_BRAID_STRAND_IMAGE_OBSTRUCTION
+  - C_20260921_GENERAL_BRAID_SUPPORT_WEIGHT
   statement: >-
-    Conditional canonical-quartic exclusion: with the actual full peripheral
-    centralizer and transported retained-label local counts, exact source
-    Euler leaves at most one sheet moved by all three meridians. Elementary
-    braid support arguments forbid this under transitive pure-braid image.
+    Conditional canonical-quartic exclusion: actual transported retained
+    labels plus the source Euler identity imply that at most one sheet is
+    moved by all three standard meridians, while transitive pure-braid image
+    forces support weight at least two.
   result: >-
-    A common-support singleton forces a three-sheet S3 orbit. Empty common
-    support forces four equal blocks with standard S4 action, even when
-    the original generators are not involutions. Equivariant retained sets
-    supply the opposing cardinality inequality without full retention.
+    The zero- and singleton-common-support permutation lemmas have independent
+    PASS reviews (C/56--57), and C/61 independently proves the stronger
+    all-B_n support-weight theorem.  C/67 passes the repaired local
+    source-Euler/cusp-retention formula at conditional source scope.  C/63
+    independently replays the quartic words and isolates the exact marked-path
+    compatibility needed for the retained sets.
   boundary: >-
-    The zero and singleton permutation lemmas have independent scoped PASS
-    reviews in C/56--57. C/59 requires the same-analytic-branch retained-test
-    lemma at each cusp. Source and composition reviews remain pending.
-    In particular Gamma must equal
-    the actual half-twist centralizer, and both node branches and cusp
-    connectors must carry the claimed retained sets. No universal geometry
-    coverage or unrestricted JC2 conclusion follows.
+    The final quartic composition still needs the exact global marked
+    peripheral input: Gamma must be identified with the full half-twist
+    centralizer and the C/30 connector paths must be the source-label paths
+    consumed by C/31.  The same-analytic-branch cusp repair is now explicit in
+    C/30/C/67, but the global centralizer/source-path composition remains to be
+    independently discharged.  No arbitrary-divisor coverage or unrestricted
+    JC2 conclusion follows.
   files:
   - research/frontier-global-20260920/C/51-single-common-moved-point.md
   - research/frontier-global-20260920/C/52-equivariant-retained-sets.md
   - research/frontier-global-20260920/C/53-zero-common-moved-blocks.md
   - research/frontier-global-20260920/C/54-half-twist-centralizer.md
-  - research/frontier-global-20260920/C/21-quartic-peripheral-words.md
-  - research/frontier-global-20260920/C/30-quartic-local-subgroups.md
   - research/frontier-global-20260920/C/56-luna-review-single-common-support.md
   - research/frontier-global-20260920/C/57-luna-review-zero-common-support.md
+  - research/frontier-global-20260920/C/63-luna-review-marked-transport.md
+  - research/frontier-global-20260920/C/67-luna-review-cusp-retention-repair.md
+  - research/frontier-global-20260920/C/21-quartic-peripheral-words.md
+  - research/frontier-global-20260920/C/30-quartic-local-subgroups.md
 
 - id: C_20260920_LOCAL_RETENTION_EULER
   status: INDEPENDENT-PASS-WITH-SCOPE
