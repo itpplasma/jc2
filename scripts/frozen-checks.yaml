@@ -2190,6 +2190,7 @@ R30_RESONANT_SEPARABLE_GLOBAL_CUTOFF:
   files:
     research/r30-general-polar-rules/check_resonant_global_boundary.py: 7d22140cc42cb47f5e422db2eb7b3745129a30f12c53cd5c367daab1ab510361
     research/r30-general-polar-rules/resonant-separable-and-global-cutoff-20260919.md: 63fa8f2ac4c9dedac14da23718090b920efbe531b9ba580ae0365253b084c514
+    research/r30-general-polar-rules/109-native-pencil-cutoff-review/review-20260920-luna-resonant-separable-global-cutoff.md: cb138b2c4c42509c4a290c5b271ba8617179f712051dd0eb675083c983d8b65a
   provenance: gate-run
   result: PASS
   seconds: 0.82
@@ -2245,6 +2246,7 @@ R30_SOURCE_LINKED_DUAL_TORSION_FAMILY:
     research/r30-general-polar-rules/superelliptic-dual-torsion-20260919.md: a3fbde5c8e2a427e11bf79c54bd518cd25944d296084dc9914eb5ecbd0f5a684
     research/r30-general-polar-rules/superelliptic_source_certificates.py: fd92e276095b970c7225a769f4399b1303ac773c8fb49c3cb7245a332e4ad2b7
     research/r30-general-polar-rules/verification_superelliptic_source_certificates.json: 9e2639bbf04b241dc347107ad6499eb097ce186e26818ff33cc1ff398e5ce3ee
+    research/r30-general-polar-rules/superelliptic-dual-torsion-20260919-luna-review.md: e7b767e38116a307b9e362ddae5decca520296ca33b9ecc9b3b5d971710a22d8
   provenance: gate-run
   result: PASS
   seconds: 8.35

@@ -4415,18 +4415,19 @@ nodes:
   checker: research/r30-general-polar-rules/106-quadratic-pencil-crosscheck/check_quadratic_pencil_crosscheck.py
 
 - id: R30_SOURCE_LINKED_DUAL_TORSION_FAMILY
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/superelliptic-dual-torsion-20260919-luna-review.md
   lane: R27-A
   depends_on: [R30_NATIVE_TARGET_ANNIHILATOR_CONTROLS]
   statement: Establish an all-parameter source-linked dual and finite-fiber torsion certificate for the displayed superelliptic family with arbitrary rank, prefix, and source degree.
   result: For P=y^(r*n)*(x*y^(b+1)+q(y))^r+r*d*(x*y^(b+1)+q(y)), exact cyclic field reduction gives a rational mate criterion, a canonical dual in nonexact sectors, and annihilator (p-c)^b in compatible sectors; controls cover prefixes, ranks, and exceptional factorization.
-  boundary: This is an explicit source-family theorem, not arbitrary RNS coverage. The field/Eisenstein, character projection, pole reduction, and annihilator proof require independent review; no unrestricted JC2 conclusion follows.
+  boundary: Independent Luna review passes the field/Eisenstein, character projection, pole reduction, rational-versus-polynomial descent, and annihilator proof at the displayed family scope. This is not arbitrary RNS coverage; transport to a general source or an analogous target functional remains open, and no unrestricted JC2 conclusion follows.
   files:
   - research/r30-general-polar-rules/superelliptic-dual-torsion-20260919.md
   - research/r30-general-polar-rules/superelliptic_source_certificates.py
   - research/r30-general-polar-rules/check_superelliptic_source_certificates.py
   - research/r30-general-polar-rules/verification_superelliptic_source_certificates.json
+  - research/r30-general-polar-rules/superelliptic-dual-torsion-20260919-luna-review.md
   checker: research/r30-general-polar-rules/check_superelliptic_source_certificates.py
 
 - id: R30_VANISHING_COEFFICIENT_SOURCE_BRIDGE
@@ -4445,16 +4446,17 @@ nodes:
   checker: research/r30-general-polar-rules/check_vanishing_coefficient_bridge.py
 
 - id: R30_RESONANT_SEPARABLE_GLOBAL_CUTOFF
-  status: AUTHOR-PROOF
-  review: research/r30-general-polar-rules/109-native-pencil-cutoff-review/109-native-pencil-cutoff-review.md
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/109-native-pencil-cutoff-review/review-20260920-luna-resonant-separable-global-cutoff.md
   lane: R27-A
   depends_on: [R30_TERMINAL_MATE_RESONANCE_OBSTRUCTION]
   statement: Classify the separable formal resonant rows and bound the pole divisor of the source time differential by the original source degree.
   result: The character recurrence gives the exact separable criterion A/phi' in C[[phi]], and the generic-fiber branch identity plus Bezout gives deg(E)<=D(D-1) for smooth geometrically integral fibers; finite controls cover mixed compensation, residue failure, and two-end branches.
-  boundary: Review 109 accepts the derivation with the constant-field repair at stated hypotheses. Normalization/basis construction, polynomial descent, arbitrary native-source transport, exceptional strata, and uniform target nonvanishing remain open.
+  boundary: Independent Luna review passes the formal criterion, finite controls, and source-degree pole cutoff at stated hypotheses. Normalization/basis construction, polynomial descent, arbitrary native-source transport, exceptional strata, and uniform target nonvanishing remain open.
   files:
   - research/r30-general-polar-rules/resonant-separable-and-global-cutoff-20260919.md
   - research/r30-general-polar-rules/check_resonant_global_boundary.py
+  - research/r30-general-polar-rules/109-native-pencil-cutoff-review/review-20260920-luna-resonant-separable-global-cutoff.md
   checker: research/r30-general-polar-rules/check_resonant_global_boundary.py
 
 - id: R30_TARGET_IDEAL_YELLOW_CONTROL
@@ -5260,13 +5262,13 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/164-monic-key-contraction-review/164-monic-key-contraction-review.md
 
 - id: R30_IRREDUCIBLE_FIBER_TIME_CONTROL
-  status: AUTHOR-PROOF
+  status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md
   lane: R27-D
   depends_on: [R30_TIME_DEGREE_MISSING_SHEET_BUDGET]
   statement: Test whether smooth irreducible finite fibers remove the generic time boundary after a target-shear normalization.
   result: "For the target-sheared automorphism P_h=y+psi_h(x+y^2), Q_h=-(x+y^2), every finite P_h-fiber is a smooth irreducible graph, while the generic fiber is K(t), eta=-dt, with one point at infinity and E=[infinity], nu=1. The actual inverse and complete boundary are explicit for every polynomial h."
-  boundary: "Luna review returns PASS WITH SCOPE. The family is an automorphism control outside RNS and shows irreducibility does not remove the infinity pole. The bridge from arbitrary irreducible fibers of a transformed Keller pair to one-place P^1 normalization and degree-one mate remains open; no RNS hypothesis or JC2 conclusion is claimed."
+  boundary: "Independent Luna review returns PASS WITH SCOPE. The family is an automorphism control outside RNS and shows irreducibility does not remove the infinity pole. The bridge from arbitrary irreducible fibers of a transformed Keller pair to one-place P^1 normalization and degree-one mate remains open; no RNS hypothesis or JC2 conclusion is claimed."
   files:
   - research/r30-general-polar-rules/114-irreducible-fiber-lane/irreducible-fiber-time-control.md
   - research/r30-general-polar-rules/115-irreducible-fiber-review/irreducible-fiber-time-control-review.md

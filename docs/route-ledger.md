@@ -1996,8 +1996,12 @@ family coverage remain open.
 The source-linked superelliptic family in the same wave has an explicit cyclic
 dual in nonexact sectors and finite-fiber annihilator `(p-c)^b` in compatible
 sectors, uniformly in its displayed integer parameters and arbitrary prefix
-`q(y)`. Its first unsupported implication is transport from an arbitrary
-minimal RNS source to that family or to an analogous target functional.
+`q(y)`. Independent Luna review now passes the field/Eisenstein, character,
+pole-reduction, rational-descent and annihilator arguments at the displayed
+family scope; the review record is
+`research/r30-general-polar-rules/superelliptic-dual-torsion-20260919-luna-review.md`.
+Its first unsupported implication remains transport from an arbitrary minimal
+RNS source to that family or to an analogous target functional.
 
 The accompanying all-coefficient bridge retains arbitrary `A(y)` and `q(y)`
 in the displayed ansatz. Its signed-weight argument excludes polynomial mates
@@ -2030,9 +2034,12 @@ recurrence classifies formal separable rows, while the actual generic-fiber
 differential satisfies the branch valuation formula and the source-degree
 bound `deg(E)<=D(D-1)`. The checker passes five compatible and nine
 incompatible separable rows, mixed compensation and formal-but-nonrational
-controls, and 19 projective branch controls. It remains AUTHOR-PROOF:
-normalization/basis construction and transport to arbitrary native sources are
-open, so the bound is not a uniform target obstruction.
+controls, and 19 projective branch controls. Independent Luna review now
+passes the formal criterion, finite controls and source-degree pole cutoff at
+their stated hypotheses. Normalization/basis construction and transport to
+arbitrary native sources are open, so the bound is not a uniform target
+obstruction; the review record is
+`research/r30-general-polar-rules/109-native-pencil-cutoff-review/review-20260920-luna-resonant-separable-global-cutoff.md`.
 
 The independent 108 target replay checks the target-specific PID ideal without
 importing the target-certificate implementation. Four synthetic matrices,
@@ -3395,3 +3402,14 @@ cancellation and canonical-source moment controls. The exact replay records
 1176 normal-form certificates and 324 image-annihilation controls. The source
 adapter to arbitrary minimal/RNS data, the `lambda=0` stratum and the
 `mu=0` continuation remain open.
+
+## R30 irreducible-fibre time control — 20 September 2026
+
+The target-sheared automorphism family in notes 114--115 now has an
+independent scoped pass. Its finite fibres are smooth irreducible graphs, while
+the generic relative time remains `-dt` with one boundary point and `nu=1`;
+the exact inverse and all valuation data are explicit. This is a deliberate
+negative control: irreducibility of affine fibres does not remove a time pole at
+infinity. The arbitrary transformed-Keller implication from irreducible fibres
+to one-place `P^1` normalization and degree-one mate is still open, so this
+lane supplies no RNS bridge or JC2 conclusion.
