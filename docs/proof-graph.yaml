@@ -9090,8 +9090,8 @@ nodes:
   files:
   - research/unblock-round-20260920/packets/P-INV-B-fibres-5.md
 - id: UNBLOCK_20260920_INTEGRAL_TORSION_FILTER
-  status: AUTHOR-PROOF
-  review: pending
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/unblock-round-20260920/02-luna-review-integral-torsion-filter.md
   lane: UNBLOCK-ROUND
   statement: >-
     Exact computation: the integral first homology of the finite etale complement cover, computed by
@@ -9099,10 +9099,18 @@ nodes:
     identity (E1); its torsion sees constraints invisible to Betti numbers, and its statement C subsumes
     the recorded nodal-cubic exclusion. One equality guess of the packet was refuted by the run.
   boundary: >-
-    Scripts in the packet; not frozen in the gate; not Luna reviewed. Complements condition (C5) of
-    UNBLOCK_20260920_MONODROMY_NECESSARY_CONDITIONS.
+    Promotion covers Theorem A, filters (N0)--(N2), Lemma C, and the finite candidate
+    computation D. The cycle-rank claim E and its consequence F remain CONJECTURE/OPEN;
+    (E2), the complement presentations, and the general meridian identifications retain
+    their recorded imported scope. No universal complement theorem or JC2 closure follows.
+  result: >-
+    Independent reconstruction gives H^ab=H_1(A^2 minus Sigma;Z)=Z^c with meridian basis,
+    support/rank/torsion filters, and the generated-meridian graph contradiction mu=1.
+    The Fox/SNF scripts pass the independent Alexander-resultant oracle and finite controls;
+    the enumeration is exact only for its listed presentations and degrees.
   files:
   - research/unblock-round-20260920/packets/P-INV-D-construction-3.md
+  - research/unblock-round-20260920/02-luna-review-integral-torsion-filter.md
 - id: UNBLOCK_20260920_B0_EQUILIBRIUM_ROUTE_CLOSED
   status: AUTHOR-PROOF
   review: pending
