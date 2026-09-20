@@ -9705,7 +9705,7 @@ nodes:
   - research/frontier-parallel-20260920/B0/50-independent-review-arbitrary-jet-sign-control.md
 
 - id: B0_20260920_CUSP_AGGREGATE_DEFICIT
-  status: REFUTED
+  status: OPEN
   review: research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
   lane: B0
   depends_on:
@@ -9717,11 +9717,14 @@ nodes:
   result: >-
     The reviewed generic translation floor gives
     d_alpha>=m'_alpha*r*(s-1) simultaneously and therefore
-    D>=(s-1)(mu-1)>=mu-1 for every nonbirational survivor. The proposed
-    upper target is incompatible with the same frame and is retired.
+    D>=(s-1)(mu-1)>=mu-1 for every hypothetical nonbirational survivor.
+    A proof of the upper target from the full Keller hypotheses would
+    contradict this floor and close that case. No such upper proof exists.
   boundary: >-
-    This refutes only the aggregate-contact closer. The live replacement is
-    the cross-factor adjunction sign forcing R_fin=0.
+    Parked, not refuted: the lower bound gives no example satisfying the
+    hypothetical noninvertible Keller assumptions. Additional modest
+    contact cancellation does not establish the target. The active route
+    remains the global cross-factor adjunction sign forcing R_fin=0.
   files:
   - research/frontier-parallel-20260920/B0/44-generic-translation-degree-floor.md
   - research/frontier-parallel-20260920/B0/47-independent-review-floor-genus-toric.md
@@ -9871,6 +9874,34 @@ nodes:
   files:
   - research/unblock-round-20260920/torsion/03-coordinator-synthesis.md
   - research/unblock-round-20260920/torsion/04-independent-review-rank-deficit-c6-scope.md
+
+- id: C_20260920_NORI_COPRIME_NODAL_EXCLUSION
+  status: AUTHOR-PROOF
+  review: pending
+  lane: UNBLOCK-TOPO
+  depends_on:
+  - UNBLOCK_20260920_ABELIAN_COMPLEMENT_AUTOMORPHISM
+  statement: >-
+    An irreducible affine curve parametrized by polynomials of coprime degrees
+    1<r<s with only ordinary affine nodes has complement group Z. It cannot
+    be the complete nonproper set of a noninvertible plane Keller map, at any
+    covering degree. More generally, a surviving complete irreducible m'=1
+    divisor has finite non-nodal resolution multiplicity sum at least r+s-1;
+    if its affine singularities are nodes and c ordinary cusps, 4c>=r+s-1.
+  result: >-
+    Nori Proposition 3.27 applies because the infinity-only strict transform
+    has self-intersection rs and twice its affine node count is (r-1)(s-1).
+    This subsumes the four nodal target families of the 11104-cover table.
+  boundary: >-
+    Author application of a classical imported theorem, independent review
+    pending. Requires the whole nonproper divisor to be this irreducible
+    curve. Multiple components, m'>1 and non-nodal singularities exceeding
+    the stated resolution budget are not excluded. No universal C closure.
+  imported_from:
+  - NORI83-P327
+  files:
+  - research/frontier-global-20260920/C/01-nori-nodal-exclusion.md
+  - research/frontier-global-20260920/C/check_nori_resolution.py
 
 - id: UNBLOCK_20260920_COVER_RANK_DEFICIT
   status: EXACT-COMPUTATION-SCOPED

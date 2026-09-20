@@ -283,6 +283,7 @@ Records resolved live through the Crossref or zbMATH Open APIs on 20 September 2
 | Nguyen Van Chau 2003 | Ann. Polon. Math. 82, 39-44; arXiv:math/0408048 (read in primary HTML by `research/frontier-parallel-20260920/C0/04-integration-and-review-contract.md`) | Corollary 3: for a plane Keller map the exceptional set equals the nonproper set and cannot be simply connected; no line component | Does not classify non-simply-connected nonproper sets; the topological rederivation in the unblock round is a special case |
 | Zaidenberg, Lin 1983 | Sov. Math. Dokl. 28, 200-204, zbMATH 0564.14014 (statement used at theorem level via `research/general-pq-carry-20260911/nonproper-curve-singularities-20260913.md`) | An irreducible simply connected affine plane curve is equivalent to `u^a = v^b`, coprime a, b | Not a no-cusp theorem; combined with Chau 2003 it is not needed for the exclusion |
 | Vitushkin 1971 / 1975 | Math. USSR-Izv. 5, 278-288, zbMATH 0248.32020; Manifolds-Tokyo 1973, 415-417, zbMATH 0309.14010 (bibliographic) | The covering-over-the-complement programme that the sheet packets re-enter | Theorem text not read; Orevkov and Domrina are the worked cases |
+| Nori 1983 | Ann. Sci. ENS (4) 16, 305-344, DOI `10.24033/asens.1450`, Proposition 3.27, p. 331; primary statement and proof read | Nodal divisor with component self-intersection greater than twice its node count has abelian complement kernel; `NORI83-P327` | Author application in `research/frontier-global-20260920/C/01-nori-nodal-exclusion.md` excludes complete irreducible nodal coprime-degree nonproper sets, all covering degrees; independent review pending |
 | Ax 1968 | Ann. of Math. 88, 239-271, `10.2307/1970573` (bibliographic) | Injective polynomial maps of affine space are surjective | Not needed where a direct algebraic consumer exists |
 | Razar 1979 | Israel J. Math. 32, 97-106, `10.1007/bf02764906` (bibliographic) | Earliest genus bound for fibres of constant-Jacobian maps, credited by Friedland | Exact statement not read |
 | Pinchuk 1994 | Math. Z. 217, 1-4, `10.1007/bf02571929` (bibliographic) | Real counterexample with nowhere-vanishing nonconstant Jacobian: every plane mechanism must use constancy, not only nonvanishing | Not a complex statement |
@@ -318,4 +319,3 @@ weaker genus-one/genus-two one-place period exclusion. The reviewed period
 condition should instead be tested on positive-genus fibres with at least two
 places at infinity, where its 2g projective-period coordinates may add
 information not already covered by the classical one-place theory.
-

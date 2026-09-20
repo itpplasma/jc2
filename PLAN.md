@@ -113,8 +113,11 @@ so
 
     D >= (s-1)(mu-1).
 
-Therefore the previous fallback target `D<=mu-2` is **refuted** in the very
-frame used to exclude the split branch and must not be pursued.
+The previous fallback target `D<=mu-2` would contradict this floor and would
+therefore close the hypothetical noninvertible case if proved from the full
+Keller equations. The floor alone does not refute that conditional target.
+The route remains parked: no upper bound is proved, and modest additional
+leading cancellation does not supply it.
 
 The ramification ledger is much stronger:
 
@@ -161,8 +164,9 @@ The reviewed suffix is:
 The new generic-translation/ramification/toric packets are independently
 reviewed as necessary conditions. In one simultaneous clean-centre frame they
 give `d_alpha >= m'_alpha*r*(s-1)`, `D >= (s-1)*(mu-1)`, and the corresponding
-genus/toric capacity inequalities. The aggregate target `D<=mu-2` is refuted
-in that frame and is retired. The only live B0 target is the source-global
+genus/toric capacity inequalities. The aggregate target `D<=mu-2` remains
+unproved and parked; the floor is not a counterexample to it under the
+hypothetical Keller assumptions. The live B0 target is the source-global
 adjunction/defect exclusion forcing `R_fin=0`; at clean transverse points its
 local defect is `e/g-1`, so the missing theorem must use all factors or the
 complete source boundary tree, not another local estimate.
@@ -218,8 +222,17 @@ Live C obligations:
   `b1=c`, the deficit
   `2c-chi(Sigma)-rank H1(partial W~)` is exactly the rank of the abstract
   cover's intersection form. A positive deficit therefore excludes a plane
-  source. The 11104-cover nodal table is computation-scoped pending independent
-  replay; sampled cells are not proofs;
+  source. The 11104-cover nodal table remains computation-scoped; its feasible
+  exhaustive cells have scoped replay, and sampled cells are not proofs.
+  A new author proof applies Nori's Proposition 3.27 to the entire irreducible
+  nodal `m'=1` class: resolving only infinity gives `C^2=rs`, while
+  `2*nodes=(r-1)(s-1)`, so the complement is cyclic for all coprime `r<s`.
+  This would exclude all four table families at every covering degree through
+  the reviewed abelian-complement theorem. The proof also forces finite
+  non-nodal resolution cost at least `r+s-1` for a surviving complete
+  irreducible `m'=1` divisor. Independent review is pending; see
+  `research/frontier-global-20260920/C/01-nori-nodal-exclusion.md`.
+  Further enumeration of those nodal families is unnecessary for this exclusion;
 - the filled-end `Z_rho=S3` condition remains only a conditional consumer.
   The source-end relative product identification and complete retained/missing
   attachment bookkeeping are still unproved.

@@ -827,3 +827,18 @@ statements:
     Do not confuse L/K with K/E or import a different pseudo-plane parametrization.
   uses: []
 
+- id: NORI83-P327
+  paper: nori-1983-zariski
+  cite: "Zariski's conjecture and related problems, Ann. Sci. ENS (4) 16 (1983), 305-344, Proposition 3.27, p. 331"
+  url: https://www.numdam.org/article/ASENS_1983_4_16_2_305_0.pdf
+  read: primary-statement-and-proof
+  status: QUOTED-CHECKED
+  hypotheses: Smooth projective surface X; nodal curve D transverse to a second curve E;
+    every irreducible component C of D has C^2 greater than twice its number of nodes.
+  statement: The kernel of pi_1(X minus (D union E)) to pi_1(X minus E) is abelian,
+    and its centralizer has finite index.
+  caveats: The application requires the actual intersection numbers after resolving infinity.
+    Coprime parametrization degrees and nodality give an explicit adapter; additional
+    components or Puiseux pairs change that calculation. No universal JC2 conclusion.
+  uses:
+  - C_20260920_NORI_COPRIME_NODAL_EXCLUSION
