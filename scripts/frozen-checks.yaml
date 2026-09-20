@@ -3031,3 +3031,22 @@ R30_SOURCE_COHOMOLOGY_SC3_COMMON_RECORD:
   provenance: gate-run
   result: PASS
   seconds: 0.24
+
+R30_SOURCE_COHOMOLOGY_SC3_SECOND_CHART_ADAPTER:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/check_sc3_second_chart.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_EXACT_SC3_SECOND_CHART_ADAPTER_WITH_SCOPE
+  extra_files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/sc3-trace-replay.json
+  files:
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/174-sc3-second-chart-adapter.md: d977f2bf1450b31126a956f67ff6a7aa23b177bf5f85051c603c4917cd182e35
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/174-sc3-second-chart-review.md: 84fb4a942728aa0db5abd904f2d9606e59d36acefa2354da35b45c46b29f2316
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/check_sc3_second_chart.py: fd4a9b41907c9313ed3ceec1b69d19b603c2aa86abd7b3abc36c82a7e62e93a4
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/sc3-second-chart-receipt.json: e6cd97f7a077ba184a813b14fd7f5411ddde138f1a8164e1daa6a799931e9817
+    research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/sc3-second-chart.json: fe6586b750322695a73c28453a7c3f86399cd3d9489506dcb7bac897a4e33378
+  provenance: gate-run
+  result: PASS
+  seconds: 0.04

@@ -2251,6 +2251,29 @@ trace/period transfer for a general Keller source remain OPEN. This packet is
 therefore a control and a frozen target for SC-4, not a same-source
 contradiction.
 
+### SC-3 second-chart adapter (Luna review 174)
+
+The coordinator-owned packet 174 closes the omitted chart for the displayed
+quadratic-net/Kulikov control.  With \(z=1/t\), the homogenized slope cubic
+has constant term \(L=4U+2V-1\).  On \(L=0\), it factors as
+
+\[
+\widehat C(z)=\frac32 z\bigl((6U-1)z^2-6Uz+6U\bigr),
+\]
+
+so \(z=0\) is precisely the omitted \(t=\infty\), \(a=0\) point.  Direct
+substitution with \(B=y-1\ne0\) gives
+
+\[
+U=-\frac1{3B},\qquad V=\frac{3B+4}{6B}=\frac12-2U,
+\]
+
+and the three regular sections limit to \(0,0,9B^2=U^{-2}\).  Fresh Luna
+Max review 174 passes the exact factorization, direct \(Q_1,Q_2\) chart
+reconstruction, section limits and mutation controls.  This removes the
+instance-level second-chart gap, but source A2 realization, source-uniform
+trace/cohomology transfer and the JC2 endgame remain OPEN.
+
 ### GF3 filling and Y4 transport
 
 The GF3 checker in note 154 derives the exact index-two Schreier data and

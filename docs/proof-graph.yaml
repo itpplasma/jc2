@@ -5619,6 +5619,33 @@ nodes:
   - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/10-sc3-target-tube-period/sc3-target-tube-period.json
   checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/173-sc3-cohomology-record/check_sc3_cohomology_record.py
 
+- id: R30_SOURCE_COHOMOLOGY_SC3_SECOND_CHART_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/174-sc3-second-chart-review.md
+  lane: R27-C
+  depends_on: [R30_SOURCE_COHOMOLOGY_SC3_FIELD_TRACE, R30_SOURCE_COHOMOLOGY_SC3_COMMON_RECORD]
+  statement: Complete the omitted SC-3 source-fiber chart over the leading-factor line 4U+2V-1=0.
+  result: >-
+    The exact homogenized slope cubic has C_hat(0)=4U+2V-1. On that line
+    it factors as (3/2)z*((6U-1)z^2-6Uz+6U), so z=0 is precisely the
+    t=infinity/a=0 point and the residual finite-slope fiber is quadratic.
+    Direct affine substitution gives U=-1/(3B), V=(3B+4)/(6B)=1/2-2U,
+    and section limits b_1=0, b_2=0, b_3=9B^2=U^{-2}. The checker derives
+    these identities and rejects line/section mutations.
+  boundary: >-
+    This is an instance-level chart adapter for the displayed
+    quadratic-net/Kulikov control. It does not prove source A2 realization,
+    source-uniform trace survival, a general residue-map theorem, or the
+    source-labelled transfer needed for JC2.
+  files:
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/174-sc3-second-chart-adapter.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/check_sc3_second_chart.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/sc3-second-chart.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/sc3-second-chart-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/174-sc3-second-chart-review.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/08-sc3-trace-replay/sc3-trace-replay.json
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/174-sc3-second-chart-adapter/check_sc3_second_chart.py
+
 - id: R30_SOURCE_COHOMOLOGY_SC4_TRANSFER_SCREEN
   status: EXACT-COMPUTATION-SCOPED
   review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/150-sc4-source-transfer-review/150-sc4-source-transfer-review.md

@@ -24,7 +24,7 @@ Author notes never promote themselves.
 | SG04/review134 | Finite target cycle/stabilizer and normalization graph pass. Target-cycle data are not a source gluing contradiction. |
 | SG05/review135 | Filling lemma and source-labelled adapter pass at stated scope. A universal surviving quotient is open. |
 | SG06/review136 | Discriminant/boundary degree and same-value compression pass. Different-value transport independence is open. |
-| SG07/reviews137,144,146,148,150,173 | INDEPENDENT-PASS WITH SCOPE: one exact SC-3 common record now joins the three source classes, field traces, normalized residues, and four-end target tube periods. Source A2 realization, the omitted second chart, and source-labelled transfer remain OPEN. |
+| SG07/reviews137,144,146,148,150,173,174 | INDEPENDENT-PASS WITH SCOPE: SC-3 joins source classes, traces, residues, and four-end periods; review 174 closes its omitted chart at instance scope. Source A2 realization and source-labelled transfer remain OPEN. |
 | q3 H1/H2/review141; native dual/review142 | Scoped bridges pass; chart/source adapters remain open. |
 | BD-3/reviews151--152 | Exact finite-Y_a screen only; no arbitrary-normalizer theorem. |
 | Boundary packet; review 163 | INDEPENDENT-PASS WITH SCOPE: generic DVR cancellation, formal normal form, c_m=0, and polynomial-shear exclusion pass; the localized all-order family is an exact negative control. Essential-jet realization remains OPEN. |
