@@ -2802,6 +2802,21 @@ R30_Y2_HK_SIX_GENERATOR_ELIMINATION:
   provenance: gate-run
   result: PASS
 
+R30_Y2_SIGNED_FACTOR_BALANCE:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-essential-jets-20260920/check_signed_factor_balance.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_SCOPED_SIGNED_FACTOR_BALANCE
+  files:
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/17-astra-signed-factor-balance.md: cf94f6b5dc42b98c2c3a56b26f43573eae26b1f17adb4df154d15186599a3eb8
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/check_signed_factor_balance.py: f038108303540414be730bf5aab90b7988dcd842037bf1736ff3f693a703d499
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/17-signed-factor-balance-receipt.json: 9ab73a8e5ae71eaa1adcf9d6791c5f6f0b58eef30cad160f049a5b064890ac08
+    research/r30-general-polar-rules/frontier-essential-jets-20260920/17-signed-factor-balance-luna-review.md: b9f2eac5a648de9cf3e80b62cae01c19d3c8f9ff8b8b728be9530207b969b4bf
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT:
   cap_seconds: 300
   command:

@@ -4842,6 +4842,21 @@ nodes:
   - research/r30-general-polar-rules/frontier-essential-jets-20260920/16-luna-six-generator-elimination-review.md
   checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_hk_elimination.py
 
+- id: R30_Y2_SIGNED_FACTOR_BALANCE
+  status: INDEPENDENT-PASS
+  review: research/r30-general-polar-rules/frontier-essential-jets-20260920/17-signed-factor-balance-luna-review.md
+  lane: R27-G
+  depends_on: [R30_Y2_HK_SIX_GENERATOR_ELIMINATION, R30_Y2_RETAINED_MISSING_ENDPOINT_PREMISE]
+  statement: "Audit the signed factor/divisor balance forced by a nonconstant image of the boundary divisor under a hypothetical polynomial Keller pair."
+  result: "At a generic smooth boundary point, the exact order calculation gives ord_E h(P,Q)=4 because ord_E(dx wedge dy)=3. Etale pullback preserves reducedness of the target divisor, so h(P,Q) is squarefree in C[x,y] and its distinct factors have signed E-orders summing to four. The divisor-class balance is valid with effective source closures and separately tracked signed boundary orders."
+  boundary: "Independent-pass only for the local order, squarefree pullback and divisor-balance identities. The signed partitions are not excluded; conductor, V=0, branch-switching, infinity and source-global realization remain open."
+  files:
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/17-astra-signed-factor-balance.md
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/check_signed_factor_balance.py
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/17-signed-factor-balance-receipt.json
+  - research/r30-general-polar-rules/frontier-essential-jets-20260920/17-signed-factor-balance-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-essential-jets-20260920/check_signed_factor_balance.py
+
 - id: R30_Y2_HEAVY_MISSING_PRIME_EULER_REFINEMENT
   status: INDEPENDENT-PASS
   review: research/r30-general-polar-rules/165-nonmonic-heavy-review/165-nonmonic-heavy-review.md
