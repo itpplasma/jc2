@@ -112,7 +112,16 @@ Finite type follows because R is a finitely generated C-algebra and contains Aca
 
 ## 4. Quasi-finiteness is proved, not assumed
 
-If a fiber of psi had positive dimension, it would contain an irreducible curve. Such a curve cannot meet T: psi|T is an open immersion, so its fiber there has dimension zero. By (2.4) that curve would have to be E_v. But E_v dominates the actual curve E, and is not contracted. This is a contradiction. The same argument applies to any geometric fiber; equivalently it can be made after an algebraic closure of a residue field. For this finite-type morphism of complex varieties all fibers are zero-dimensional, so psi is quasi-finite.
+If a fiber of psi had positive dimension, it would contain an irreducible
+curve C. If C is not contained in E_v, then C\cap T is a dense open subset.
+Since psi|T is an open immersion, a fiber over a point of X meets T in at
+most one point, which is incompatible with a dense positive-dimensional
+intersection. Hence C\subseteq E_v. But E_v dominates the actual curve E,
+and is not contracted, so it cannot itself be a fiber. This is a
+contradiction. The same argument applies to any geometric fiber;
+equivalently it can be made after an algebraic closure of a residue field.
+For this finite-type morphism of complex varieties all fibers are
+zero-dimensional, so psi is quasi-finite.
 
 Apply Zariski's Main Theorem to the quasi-finite separated morphism psi. Its normalization target in the source field is X itself, because X is normal and Frac(R)=Frac(Acal)=L. The theorem therefore makes psi an OPEN IMMERSION.
 
@@ -120,7 +129,11 @@ No claim that an affine quasi-finite morphism is finite was used. Finiteness bel
 
 ## 5. The image is the whole actual component, including finite points
 
-The image of E_v is an open subset of E. Every one of its points is missing: otherwise the open set psi^(-1)(U) would meet E_v and hence contain its generic point, contrary to the missing valuation.
+The image of E_v is an open subset of E. Since psi|T lands in the original
+source U and E\cap U=emptyset, one has psi^(-1)(E)=E_v; therefore
+psi(E_v)=E\cap psi(Y_v), which is open in E. Every one of its points is
+missing: otherwise the open set psi^(-1)(U) would meet E_v and hence contain
+its generic point, contrary to the missing valuation.
 
 We now show that this open A1 cannot leave behind extra singular finite points of E. Normalize the actual affine irreducible curve E. Its normalization E^nu is finite over E and is affine, and the smooth open A1 just constructed lifts isomorphically to an open subset of E^nu. Its function field is C(z), so its unique smooth projective completion is P1. The displayed open A1 already contains every point of that P1 except one. A smooth affine curve containing it can only be that A1 or all of P1; the latter is not affine. Therefore E^nu is exactly the lifted A1.
 

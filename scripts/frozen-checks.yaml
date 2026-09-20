@@ -3391,3 +3391,17 @@ R30_E_BOUNDARY_MONODROMY_FLAT_CORE:
     research/frontier-parallel-20260920/C0/e-residue-transport-20260920/check_finite_transport_and_monodromy.py: fde8ef4507b1084da61acd3954b3ef4fc85c7b765f73272bcbf44d3eec597ba3
   provenance: gate-run
   result: PASS
+
+R30_E_DISTINGUISHED_SINGULAR_ENDPOINT:
+  cap_seconds: 180
+  command:
+  - PYTHONDONTWRITEBYTECODE=1 python3 research/frontier-parallel-20260920/E-GENERIC/check_actual_toric_endpoint.py
+  cwd: .
+  date: '2026-09-20'
+  expect: 'PASS: independent visible-transverse toric endpoint controls'
+  files:
+    research/frontier-parallel-20260920/E-GENERIC/actual-toric-neighborhood-and-distinguished-endpoint.md: e28fbeeb0e54fa71d3a005b2362c3555b9e7923a9be91f1b1866f999fd6f6e50
+    research/frontier-parallel-20260920/E-GENERIC/17-luna-review-actual-toric-endpoint.md: 586e0a194c6d76c6cf82ff1a4ec951a5698778e34d2d0fab8f02d314caf30a63
+    research/frontier-parallel-20260920/E-GENERIC/check_actual_toric_endpoint.py: 2773fb1dfea53675dd034970c60f25a6c9d69d6ac0b8135aa12a43784f411c14
+  provenance: gate-run
+  result: PASS

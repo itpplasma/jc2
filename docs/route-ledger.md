@@ -4487,6 +4487,33 @@ under the existing A0-19 saturation/trace-descent hypotheses. The full
 missing-frame vector remains nonzero, so a source-global incompatibility is
 still required; no A0 or JC2 closure follows.
 
+## E actual toric boundary adapter and distinguished endpoint (20 September 2026)
+
+`E-GENERIC/actual-toric-neighborhood-and-distinguished-endpoint.md` now has
+an independent `PASS-WITH-SCOPE / SCOPED REPAIR` in
+`E-GENERIC/17-luna-review-actual-toric-endpoint.md`. The repair replaces the
+imprecise quasi-finite-fiber sentence by the dense-intersection argument for
+a curve not contained in the original source torus, and records explicitly
+that the torus preimage of the actual missing component is the displayed
+boundary curve.
+
+The reviewed first-visible-transverse packet uses the complete valuative-row
+source adapter to embed the invariant toric ring in the finite normalizer.
+Zariski's Main Theorem then gives an open immersion; the affine-curve
+completion argument covers the entire actual component and proves
+`E=Spec C[z_0]`, rather than inferring boundary normality from
+`E^nu=A^1`. The exact initial-symbol calculation forces the factor
+`c_0^(1+r-s)e_E z_0 A_0(z_0)` for `g>1` and hence a singular target endpoint;
+the `g=1` exception is retained.
+
+The independent checker
+`E-GENERIC/check_actual_toric_endpoint.py` passes the invariant semigroup,
+volume, Poisson-symbol, chain-rule, normal-index, and cusp normalization
+controls. The result remains scoped to one regular affine direction and the
+first nonconstant corrected-transverse layer. Constant/deeper residues,
+no-regular-direction and both-polar strata, intersections/infinity, and the
+global endpoint contradiction remain open.
+
 ## E visible linear-bracket boundary (20 September 2026)
 
 `E-GENERIC/sharp-linear-bracket-boundary.md` has a fresh

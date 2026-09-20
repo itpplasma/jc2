@@ -7279,6 +7279,54 @@ nodes:
   - research/frontier-parallel-20260920/E-GENERIC/15-luna-review-global-hamiltonian-connection.md
   - research/frontier-parallel-20260920/E-GENERIC/15-global-hamiltonian-receipt.json
 
+- id: R30_E_ACTUAL_TORIC_BOUNDARY_ADAPTER
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/17-luna-review-actual-toric-endpoint.md
+  lane: R30-E
+  depends_on: [R30_E_VALUATIVE_ROWS_FIRST_TRANSVERSE]
+  statement: >-
+    In the first-visible-transverse, nonconstant-corrected-residue sector, the
+    actual source coefficient rows embed the invariant toric chart into the
+    finite normalizer. The resulting quasi-finite birational map is an open
+    immersion and covers the entire actual missing component, proving
+    `E=Spec C[z_0]` and lifting `z_0` to an integral original-source
+    polynomial.
+  result: >-
+    The invariant semigroup, source-to-chart inclusion, repaired
+    quasi-finiteness argument, Zariski-Main step, and whole-component
+    normalization argument pass with the stated dependency and exact controls.
+  boundary: >-
+    This is not a theorem for constant corrected residue, no regular affine
+    direction, both-polar, intersection or complete-infinity strata. It does
+    not imply E or JC2 closure.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/actual-toric-neighborhood-and-distinguished-endpoint.md
+  - research/frontier-parallel-20260920/E-GENERIC/17-luna-review-actual-toric-endpoint.md
+  - research/frontier-parallel-20260920/E-GENERIC/check_actual_toric_endpoint.py
+  checker: research/frontier-parallel-20260920/E-GENERIC/check_actual_toric_endpoint.py
+
+- id: R30_E_DISTINGUISHED_SINGULAR_ENDPOINT
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/17-luna-review-actual-toric-endpoint.md
+  lane: R30-E
+  depends_on: [R30_E_ACTUAL_TORIC_BOUNDARY_ADAPTER]
+  statement: >-
+    For `g>1` in that actual toric chart, the least target-image layer has
+    delta exponent `1 mod g`; the lifted boundary coordinate gives the exact
+    residue factor `c_0^(1+r-s)e_E z_0 A_0(z_0)`, and the Keller chain rule
+    forces the distinguished endpoint to be singular on the target image.
+  result: >-
+    The Poisson initial-symbol, volume, higher-order replacement and gradient
+    factorization pass at scope, with the `g=1` exception retained.
+  boundary: >-
+    A singular target endpoint is not a contradiction. The result does not
+    cover the other E strata or supply the missing global endpoint consumer.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/actual-toric-neighborhood-and-distinguished-endpoint.md
+  - research/frontier-parallel-20260920/E-GENERIC/17-luna-review-actual-toric-endpoint.md
+  - research/frontier-parallel-20260920/E-GENERIC/check_actual_toric_endpoint.py
+  checker: research/frontier-parallel-20260920/E-GENERIC/check_actual_toric_endpoint.py
+
 - id: R30_B0_CONTENT_SENSITIVE_EULER_CONTROL
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/B0/21-luna-review-content-sensitive-euler-pencil.md
