@@ -36,11 +36,12 @@ scope review is required before load-bearing use; cross-model review gates
 publication under the repository workflow.
 
 The formal mirror `../jc2-formal` now has a Current-C intake at
-`main@cc19dc7`: a kernel-checked peripheral-saturation lemma, an explicit
-source-labelled marked-cover carrier, and a conditional degree-one assembly.
-Its source-to-cover producer and universal incompatibility remain explicit
-open hypotheses; this mirror is plumbing, not a JC2 proof. Keep research
-evidence and formal interfaces synchronized at reviewed checkpoints.
+`main@29e16f5`: kernel-checked finite-sheet, orbit, peripheral-image, C4/LF,
+plane-boundary rank, braid-kernel and degree-one consumers, plus conditional
+unrestricted assembly. Its source-to-cover producer, geometric braid inputs
+and universal incompatibility remain explicit open hypotheses; this mirror is
+plumbing, not a JC2 proof. Keep research evidence and formal interfaces
+synchronized at reviewed checkpoints.
 
 The finite `K=16` passport enumeration and the single-cusp filling test are
 independently replayed as exact scoped computations. They exclude no
