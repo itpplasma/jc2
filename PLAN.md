@@ -1,6 +1,6 @@
 # JC2 live plan
 
-Updated 20 September 2026 at `main@7558a58d`. **Unrestricted JC2 is OPEN.**
+Updated 20 September 2026 at `main@7ec5eae0`. **Unrestricted JC2 is OPEN.**
 This is the sole live strategy/task dashboard. `docs/proof-graph.yaml` records
 evidence and dependencies; `docs/route-ledger.md` records dead ends, controls
 and route history; `AGENTS.md` governs model routing. Fetch current `main`
@@ -67,15 +67,15 @@ planning metadata only. Move it sharply only when a red parent is removed.
    The R28 all-order native variational gauge now has an independent scoped
    pass; it rectifies finite jets after a mate is assumed but does not imply
    complete flow, polynomial inversion or a new source obstruction.
+   The same-source generic-fiber identity adds `rank Pic^0(C(r))=N+n_inf-nu_P-1>=0`
+   with Hurwitz data; it is accounting only, not a rank bound or an `N=0` theorem.
 
 6. **GREEN — important negative controls.** Finite-depth Keller jets,
    source-faithful non-Keller normalizers, anonymous cover data, local
-   power-sum cancellation, and fixed-`(P,B)` repair can imitate much of the
-   desired structure without proving JC2. The final step must therefore use a
-   genuinely Keller-specific and source-global invariant.
-
-   Recent both-polar/contact/RNS/embedded-row audits are scoped controls only;
-   none supplies an arbitrary-source adapter or removes a red parent.
+   power-sum cancellation, and fixed-`(P,B)` repair can imitate the desired
+   structure without proving JC2; the final step needs a Keller-specific
+   source-global invariant. Recent both-polar/contact/RNS/embedded-row audits
+   remain scoped controls and remove no red parent.
 ## Viable proof tracks
 ### A. Native Keller / trace endgame — YELLOW, red parent A0
 **Red parent A0:** prove that an actual Keller source cannot support the M1

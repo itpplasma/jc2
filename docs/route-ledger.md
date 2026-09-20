@@ -3592,3 +3592,28 @@ the chart, endpoint, retained-ideal and two-section data but
 arguments, not a Keller obstruction. See
 `research/r30-general-polar-rules/frontier-adapter-volume-20260920/` and
 proof-graph node `R30_C1_VOLUME_CENTER_ANTI_ADAPTER`.
+
+## Generic-fiber Picard boundary identity (20 September 2026)
+
+The same-source generic-fiber package is now independently reviewed at its
+stated scope. For a polynomial Keller source with the finite-normalization
+boundary record, localization of \(\mathbf C[x,y]\) at nonzero polynomials in
+\(P\), a rational pencil resolution of \(\mathbf A^2\), and the boundary
+divisor kernel give
+
+\[
+\operatorname{rank}\operatorname{Pic}^0(\overline X_\eta)(\mathbf C(r))
+ =N+n_\infty-\nu_P-1\ge0.
+\]
+
+The companion Hurwitz formula retains residue degrees and finite/infinite
+ramification. The notation is the \(\mathbf C(r)\)-rational degree-zero
+Picard group, not geometric Picard points. Exact controls cover \(P=x\),
+\(P=xy\), \(P=x^2y+x\), and the degree-one Hurwitz specialization.
+
+This is a source-global accounting input for Y1/Y2 trace, filling, and period
+arguments. It does not provide a rank bound, exclude reducible \(P\)-fibers,
+force \(N=0\), or close JC2. The first unsupported implication remains a
+source-uniform rank bound or an equivalent exclusion of the reducible-fiber
+term. See
+research/r30-general-polar-rules/frontier-survivor-gluing-20260919/186-generic-fiber-picard-record/.

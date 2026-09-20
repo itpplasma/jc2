@@ -6438,6 +6438,35 @@ nodes:
   - research/r30-general-polar-rules/contact-ideal-finite-determinacy-bezout-review-20260920.md
   checker: research/r30-general-polar-rules/check_contact_ideal_finite_determinacy_bezout.py
 
+- id: R30_GENERIC_FIBER_PICARD_BOUNDARY_IDENTITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/186-generic-fiber-picard-record/186-generic-fiber-picard-record-luna-review.md
+  lane: R30-Y1-Y2
+  depends_on: [R30_Y1_COMMON_SOURCE_RECORD_INTERFACE, R30_TIME_DEGREE_MISSING_SHEET_BUDGET]
+  statement: >-
+    For an actual polynomial Keller source with the reviewed finite-normalizer
+    boundary package, the degree-zero C(r)-rational Picard group of the smooth
+    projective generic P-fiber satisfies
+    rank Pic^0 = N + n_infinity - nu_P - 1 >= 0, with the companion Hurwitz
+    identity retaining residue degrees and finite/infinite ramification.
+  result: >-
+    The source note's algebraic-closure, localized-unit, rational-pencil
+    restriction and boundary-kernel steps are independently reviewed. The
+    exact checker passes the P=x, P=xy and P=x^2*y+x controls and the
+    degree-one Hurwitz specialization.
+  boundary: >-
+    Pic^0 means the C(r)-rational degree-zero Picard group, not geometric
+    Picard points. No source-uniform rank bound forces N=0, no theorem excludes
+    reducible P-fibers, and no properness or JC2 conclusion follows. This is
+    same-source accounting for Y1/Y2 filling, trace and period consumers.
+  files:
+  - docs/generic-fiber-mordell-weil.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/186-generic-fiber-picard-record/186-generic-fiber-picard-record.md
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/186-generic-fiber-picard-record/check_generic_fiber_picard_identity.py
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/186-generic-fiber-picard-record/generic-fiber-picard-receipt.json
+  - research/r30-general-polar-rules/frontier-survivor-gluing-20260919/186-generic-fiber-picard-record/186-generic-fiber-picard-record-luna-review.md
+  checker: research/r30-general-polar-rules/frontier-survivor-gluing-20260919/186-generic-fiber-picard-record/check_generic_fiber_picard_identity.py
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
