@@ -3085,6 +3085,40 @@ R30_Y2_LOW_INDEX_SOURCE_ADAPTER_NEGATIVE_CONTROL:
   provenance: gate-run
   result: PASS
 
+R30_SEMIGROUP_GAP_TARGET_ALGEBRA_NORMAL_FORM:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-semigroup-gap-20260920/check_maximal_gap_pencil_algebra.py --output /tmp/maximal-gap-algebra.json
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_SCOPED_ALGEBRA_ONLY
+  files:
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/maximal-gap-target-algebra-normal-form.md: bb9be10167333169db6602636de3d5b0375ee0bd35e4ac5dd482e87d7b816100
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/maximal-gap-target-algebra-normal-form-luna-review.md: f9d0e68965a756800d504f089166e4cb97221eadc53946c8d3f0f5c12dc1bba9
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/check_maximal_gap_pencil_algebra.py: ccd70a9cf3f3efb2fb9bdb9ee283ce582924595bee25407c20282d7e277c1462
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/replay-maximal-gap-algebra.md: c04a7f06693578f659e2926a69cd162b04c82a032cca2693f7c0de5a8acae348
+  provenance: gate-run
+  result: PASS
+
+R30_SEMIGROUP_GAP_PACKET_LUNA_REVIEW:
+  cap_seconds: 300
+  command:
+  - python3 research/r30-general-polar-rules/frontier-semigroup-gap-20260920/check_maximal_gap_pencil_algebra.py
+  cwd: .
+  date: '2026-09-20'
+  expect: PASS_SCOPED_ALGEBRA_ONLY
+  files:
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/01-target-multipliers-and-first-gap-cubic.md: 083eb4155f56642436bd79262000f91774321b1b2f0dabcf194dd12d408a9b48
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/02-source-line-and-two-critical-values.md: efde15d573ceaaa47f73399ec14c278d9410a5b978e6d3826ab0d8ffa21aa7f1
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/03-maximal-gap-and-two-nodal-fibres.md: e434c1495f5a5c6239dee69e47da224fa8e6ff6d518b075ce08ec95d670e964b6
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/04-two-value-monodromy-and-ade-restriction.md: 7a2f35f7f0d0514eb841c84928397cfe8c7778f4d22c3696f0088d9778835bf3
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/05-chebyshev-rigidity-of-the-surviving-a-series.md: 44e793d1c4532abe5cf96d34e8c648bc2a2977c20c7892ce71c587bd1ed55f29
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/semigroup-gap-packet-luna-review.md: 123ae4c9893ea9166ae50e9831b414ee03766257051be6ee82a670c66971dfe7
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/check_maximal_gap_pencil_algebra.py: ccd70a9cf3f3efb2fb9bdb9ee283ce582924595bee25407c20282d7e277c1462
+    research/r30-general-polar-rules/frontier-semigroup-gap-20260920/replay-maximal-gap-algebra.md: c04a7f06693578f659e2926a69cd162b04c82a032cca2693f7c0de5a8acae348
+  provenance: gate-run
+  result: PASS
+
 R30_Y2_RETAINED_IDEAL_ORDINARY_POWERS_CONTROL:
   cap_seconds: 300
   command:

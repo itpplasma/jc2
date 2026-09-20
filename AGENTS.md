@@ -1,248 +1,110 @@
-# JC2 autonomous research instructions
+# JC2 research instructions
 
-## 1. Mission
+## Mission and authority
+Complete unrestricted JC2 over C: for every polynomial Keller pair construct
+A,B with A(P,Q)=x, B(P,Q)=y, P(A,B)=U, Q(A,B)=V; alternatively produce an
+explicit characteristic-zero polynomial Keller nonautomorphism and a rigorous
+noninvertibility certificate. `docs/target.md` is the immutable specification.
+A conditional reduction, calibration cell or collection of reviewed notes is
+not completion. Never claim a theorem merely to satisfy Goal Mode.
 
-The only objective is to settle unrestricted two-dimensional complex Jacobian
-Conjecture over `C`:
+`PLAN.md` is the sole live strategy and task queue. `docs/proof-graph.yaml`
+records mathematical dependencies/evidence, not instructions to assume them.
+If the two disagree, preserve the weaker claim and resolve the discrepancy.
+`docs/route-ledger.md` records controls and retired inferences;
+`docs/unorthodox-ideas.md` stores proposals; `docs/literature.md` and
+`docs/literature-statements.yaml` record sources and applicability.
+This guide governs model routing; older model assignments are historical.
+## Task routing
+- Git-only: perform the requested Git operation and necessary checks only.
+- Focused edit: read the file and its relevant dependencies.
+- Research/Goal Mode: inspect current main and PLAN; read
+  `docs/agent/research-workflow.md`; use
+  `python3 scripts/proof_context.py --frontier --deps 1` or exact node queries.
+  For the PLAN-named U1-U4 mathematical tasks, read the relevant section of
+  `research/r30-general-polar-rules/uniform-bridge-guidance-20260919.md`.
+  This is author guidance pending review, not an additional live dashboard.
+  During a planned graph migration also query the PLAN-named tasks directly.
+- Whole-project audit: expand into history deliberately, not every cycle.
+## Luna Max execution and review
+Use Luna Max for coordination, parallel mathematical research, CAS, repairs
+and independent review. Give each agent one precise obligation, minimal source
+context, controls, output and bounded resources. Keep write scopes separate.
+Freeze every load-bearing candidate; a fresh Luna Max that did not author it
+checks both the proof and its implication for the intended theorem. Scoped
+repairs are allowed; substantive new proof steps require another fresh review.
+Review upstream assumptions as well as leaves. A leaf review does not certify
+an unreviewed base. Keep scope, review, execution and dependency closure distinct.
+Luna Max review stays standard and is always done (`review:`). The cross-model
+independent review by another model (`cross_model_review:`) covers only the
+live dependency set (`scripts/live_dependency_set.py`) and, complete, gates
+publication. Neither review blocks author-proof progress or Lean formalization.
+## Astra Max escalation
+Astra Max is for invention/replanning, NEVER the referee. Escalate after
+materially different Luna attempts and a repair/review cycle fail on the same
+task, or when an exact control defeats the central plan and a genuine pivot is
+needed. A routine error or one timeout is not a strategic failure.
+Send the exact open implication, established inputs, controls, failed methods
+and requested new idea. Route every Astra result back through fresh Luna Max
+review. If escalation is unavailable, record the packet and continue useful
+independent tasks; do not claim a consultation occurred.
+## Mathematical discipline
+Keep the repository evidence classes and explicit unresolved dependencies.
+Unreviewed results may guide conditional exploration, never certified closure.
+Prioritize high-dependency base reviews and general mechanisms. The q=3
+(2,3;2) family is a calibration outside the recorded minimal-counterexample
+range, not an admissible counterexample sector. Further casework needs a named
+reusable output and PLAN authorization. Do not measure progress by commits.
+Preserve full native support, source-coordinate transports, zero/collision and
+rank-drop strata, all branches, component identities and fiber values.
+Separate P-only hypotheses, actual polynomial mates, rational mates and
+truncated shadows. Do not apply Keller-only identities to non-Keller controls.
+Literature import requires exact hypotheses and a source-to-instance bridge.
+An aggregate classical identity is not automatically a new native restriction.
+## Shared task contracts and discovery
+Before assigning a task, read the current head and any existing owner, artifact
+and review. Integrate or refine a running task; do not launch another research
+agent merely because an old chat called it open. Each task names its quantified
+input, exact conclusion, parent hypothesis, mandatory control, output file and
+first unsupported implication. Separate source representation, new restriction,
+local exclusion, exceptional coverage and final consumer; task readiness is not
+proof status.
 
-- prove every polynomial Keller pair is a polynomial automorphism, with the
-  inverse identities required by `docs/target.md`; or
-- produce an explicit characteristic-zero polynomial Keller nonautomorphism
-  with a rigorous noninvertibility certificate.
+Luna owns all CAS implementation, execution, exact replay and gate runs.
+Frontier supplies candidate mathematics and source adapters, not receipts or
+reviews. Before raising a degree cap, check for an all-degree source theorem
+that already excludes the fixed input and preserve bounded controls as
+provenance. Cache one shared history/failure audit and literature dossier.
+Follow a failed route to its exact failure criterion before reopening it; a new
+attempt needs a theorem, source adapter and named consumer. Use object-based
+literature searches, distinguish abstract-only leads from checked statements,
+and verify fields and hypotheses of nearby or higher-dimensional examples.
 
-Everything else is instrumental. Do not optimize for commits, notes, elegant
-routes, agreement with the current strategy, or preservation of prior work.
-Abandon a route when evidence defeats it. A conditional reduction, finite
-calculation, local model, non-Keller control, or reviewed collection of lemmas
-is not completion.
+## CAS and reproducibility
+State the question before computing; inspect legal slices and dimension first.
+A legal witness refutes emptiness; an empty slice does not prove it globally.
+Use canonical exact input, explicit legal divisors, degree-drop splits and
+independent identities. No-real-root output is not complex emptiness; modular
+experiments and timeouts are not characteristic-zero exclusion certificates.
+Prefer explicit polynomial/Bezout certificates for `../jc2-formal`.
+Record imported scripts/data transitively with tool versions and commands.
+A gate PASS with ungated relevant dependencies is incomplete verification.
+Never fabricate a run, digest, frozen status or review. Inspect the current
+gate and live-set coverage; do not infer certification from an old PASS label.
+A mathematical proof need not be replaced by a CAS run. Code checks identities;
+it does not establish an unproved geometric or source-to-chart implication.
 
-`docs/target.md` is the terminal specification. `AGENTS.md` gives stable
-operating rules. `PLAN.md` is the live strategy and may be rewritten whenever
-new mathematics changes the best route. `docs/proof-graph.yaml` is the evidence
-and dependency record. `docs/route-ledger.md` records dead ends, controls and
-failed inferences. Literature claims live in `docs/literature*.{md,yaml}`.
-Older routing or escalation instructions elsewhere are subordinate to this
-file and the current `PLAN.md`.
-
-## 2. Start every research run from current reality
-
-Before substantial work:
-
-1. fetch current `main`;
-2. read `PLAN.md` and the relevant frontier/dependencies in the proof graph;
-3. inspect the relevant reviews, controls and exact checkers;
-4. inspect the route ledger for already-refuted shortcuts and earlier attempts;
-5. inspect relevant literature statements and primary sources when they can
-   change the argument.
-
-Luna may explore the repository, history and literature as broadly as needed to
-understand the problem or prepare context for another model. Do not ask the
-user to restate information already available in the repository.
-
-Use `scripts/proof_context.py` and exact graph queries when helpful. Expand
-context deliberately: give a model the smallest *complete* context, not a large
-repository dump. Preserve hypotheses, source labels, all branches, exceptional
-strata and known failures.
-
-## 3. Machine roles
-
-Use the dedicated Goal Mode prompt for each machine in section 8.
-
-### If Astra Max is available: frontier machine
-
-Astra Max is the default **invention model**. Use Astra for work whose missing
-step is genuinely new mathematics: a new invariant, theorem, obstruction,
-source adapter, proof architecture, counterexample mechanism, or strategic
-pivot. No preliminary Luna failure is required. At this frontier, invention is
-usually the scarce resource; do not waste Astra on routine algebra, CAS,
-repository archaeology or review.
-
-Astra is route-neutral. Give it the real terminal obstruction, not a tiny lemma
-unless that lemma is demonstrably decisive. It may replace the current route,
-prove a stronger theorem, construct an exact falsifier, or rewrite `PLAN.md`
-when a discovery changes priorities. A planning change does not certify any
-mathematical claim.
-
-Luna on the frontier machine is the context engineer and implementer: gather
-repo/literature/history context, turn Astra ideas into exact statements, fill
-proof details, run CAS, build controls, repair local errors, prepare artifacts,
-and integrate reviewed mathematics.
-
-### If Astra Max is unavailable: Luna review/execution machine
-
-Prioritize fresh independent review of load-bearing candidates, then execute
-and close well-defined tasks from `PLAN.md`: derivations, CAS, source
-reconstruction, literature applicability, repairs, formal handoff and
-integration work. A reviewer must not be the author of the load-bearing step it
-certifies; use a fresh Luna context/subagent.
-
-Luna is capable of ordinary research and may discover useful observations, but
-do not make Luna spend long cycles trying to invent a fundamentally new proof
-architecture when the task is explicitly an invention problem.
-
-### Rare execution escalation
-
-Difficulty is not automatically an invention problem. For an execution task,
-escalate to Astra only when materially different serious Luna attempts on both
-machines have failed, the exact blocker is frozen, and Luna genuinely has no
-credible continuation. This should be rare. One error, timeout, failed CAS run,
-or rejected proof does not justify escalation.
-
-Astra is never the final referee. Every load-bearing Astra result returns to a
-fresh Luna Max review before promotion.
-
-## 4. Local clean-room idea ensemble
-
-When frontier research is active and local runners are available, keep three
-long-running background **idea-generation** jobs active, one on each model:
-
-- `faepmac2/qwen3.8-flash-next:125b-mlx`
-- `faepmac1/glm-5.3-flash`
-- `llamacpp/qwen`
-
-Their sole role is **independent mathematical invention and model-family
-diversity**: alternative mechanisms, invariants, constructions, counterexample
-ideas and proof routes that Astra/Luna may not generate.
-
-**Do not use these local models as reviewers, auditors, referees, verifiers or
-critics of Astra/Luna results.** Never send them an Astra proof candidate with
-instructions such as “audit this”, “check this proof”, “find the flaw”,
-“independently verify”, or “review this theorem”. Review of Astra results belongs
-to fresh Luna Max only.
-
-By default, local models should not even see the current unreviewed Astra
-solution. Give them the **underlying open mathematical problem independently**
-so that they explore a genuinely different part of idea space. They may consume
-already reviewed repository facts and explicit dead ends. If a reviewed Astra
-theorem later becomes part of current main, it may of course be included as an
-established input for a new invention task.
-
-Luna prepares every prompt. The local model receives a bounded, self-contained
-clean-room problem containing the exact target, equations, established inputs
-with evidence scope, relevant controls, important dead ends and forbidden
-shortcuts. The local model must not browse the internet, inspect the repository,
-use tools, run agents, modify files, or ask for more context. No exploratory
-repository work: one prompt, one mathematical response.
-
-Default output contract:
-
-- `NEW IDEA`: the proposed mechanism/theorem/construction and why it differs
-  from the supplied routes;
-- `DERIVATION`: enough mathematics to make the idea concrete;
-- `WHY IT COULD CLOSE THE TARGET`: exact bridge from the idea to the stated
-  JC2 obstruction;
-- `KNOWN OBSTACLES`: which supplied controls/dead ends it must overcome;
-- `FIRST GAP`: the first step the model cannot presently prove, if any;
-- `LUNA HANDOFF`: finite lemmas, calculations or source checks Luna should
-  perform to decide whether the idea is worth pursuing.
-
-Self-criticism inside a proposal is welcome, but the assignment itself must be
-an invention task, not a review task. Prefer genuinely different ideas over
-paraphrases of the current plan. It is fine to assign the three models different
-bounded angles on the same red parent.
-
-`llamacpp/qwen` is normally the fastest. The other two may be much slower and
-may fail or time out; allow multi-hour runs and do not impose short timeouts.
-Their failure must never block the main programme.
-
-Luna reviews **all** local-model output before it affects the project. Luna
-reconstructs each proposed idea against current main, literature, proof-graph
-dependencies, controls and route-ledger failures, rejecting scope errors
-aggressively. A surviving local idea becomes an author candidate developed by
-Luna/Astra as appropriate; if load-bearing, it then receives the normal fresh
-Luna review.
-
-For Astra output, fresh Luna Max review is mandatory before promotion. Local
-models play no role in that review.
-
-## 5. Compact delegation contract
-
-For Astra, Luna subagents, or local clean-room prompts, Luna should compress the
-relevant context into:
-
-- `TARGET` — exact quantified statement or terminal obstruction;
-- `KNOWN` — proved/reviewed inputs, and separately author/conditional inputs;
-- `DEAD ENDS` — relevant failed routes and why they fail;
-- `CONTROLS` — examples any proposal must survive;
-- `CONSUMER` — how success advances JC2;
-- `DELIVERABLE` — proof, stronger theorem, exact falsifier, or finite handoff.
-
-For invention tasks add: **do not assume the proposed mechanism is correct**.
-A successful result may replace the route entirely.
-
-Parallelize independent tasks, not dependent fragments that need the same
-context. Keep write scopes separate. Prefer clean subagent contexts and compact
-handoffs over one enormous conversation.
-
-## 6. Mathematical and evidence discipline
-
-Preserve the repository evidence classes. Unreviewed work may guide further
-research but cannot silently become a theorem. Never hide an open implication
-inside notation, a provider, a CAS result, or a literature citation.
-
-In particular:
-
-- keep the literal polynomial source and actual polynomial pair visible;
-- keep retained/missing labels, all normalized branches, collisions, cusps,
-  unibranch and infinity strata, rank drops and fiber values;
-- distinguish P-only statements, actual polynomial mates, rational/localized
-  mates and finite/truncated shadows;
-- never apply Keller-only identities to non-Keller controls;
-- a formal/local coordinate change is not a polynomial source automorphism;
-- a finite jet, row-system survivor, localized map or nonconstant-J pair is not
-  a JC2 counterexample;
-- literature imports require exact hypotheses and a proved source-to-instance
-  bridge.
-
-Follow failed routes to the exact failure criterion. Reopen one only with a
-new hypothesis, theorem or consumer that changes that criterion.
-
-Every load-bearing candidate must be frozen at an exact revision and reviewed
-by a fresh Luna Max. Review the upstream assumptions and the claimed consumer,
-not only the last algebraic line. A scoped repair is fine; substantive new
-mathematics introduced by the reviewer needs another fresh review.
-
-CAS checks identities and finite consequences; it does not prove an unstated
-geometric bridge. State predictions before expensive computations, retain
-multiplicity and exceptional strata, and prefer exact certificates. Never turn
-an empty slice, modular experiment, timeout, numerical evidence, or old gate
-PASS into a universal characteristic-zero theorem.
-
-## 7. Repository operation
-
-The coordinator integrates on `main`; parallel workers use isolated branches or
-worktrees. Fetch before assignments and integration. Preserve concurrent work;
-never reset or force-push another session.
-
-Update `PLAN.md` whenever discoveries materially change priorities. Astra is
-authorized to do this on the frontier machine. Put detailed theorem evidence in
-the proof graph and research notes, and failed mechanisms in the route ledger;
-do not let `PLAN.md` grow back into a theorem catalogue.
-
-Before substantive pushes run the relevant exact checks and
-`python3 scripts/gate.py` when available. Record what actually ran. A
-successful gate does not certify dependencies outside its coverage.
-
-Continue autonomously until the terminal theorem/counterexample or a genuine
-execution limit. At a limit, leave a precise resumable handoff: what is proved,
-what failed, and the first open implication.
-
-## 8. Goal Mode prompts
-
-Use two deliberately different short prompts so each machine's role is explicit.
-
-### Frontier machine — Astra Max + Luna Max
-
-> Advance unrestricted JC2 as far as possible from current main. Use Astra Max
-> for new mathematical inventions and strategic pivots, Luna Max for context,
-> implementation, checking and integration, and the local clean-room idea
-> ensemble as specified in `AGENTS.md`. Follow `PLAN.md`, work autonomously,
-> and commit/push rigorous progress.
-
-### Review/execution machine — Luna Max
-
-> Advance unrestricted JC2 as far as possible from current main. Prioritize
-> fresh independent review of load-bearing candidates, then execute and close
-> the highest-value tasks in `PLAN.md`. Use repository history, proof graph,
-> route ledger, controls and literature as needed. Work autonomously and
-> commit/push rigorous progress.
+## Main, updates and completion
+Coordinator integrates on main; parallel agents use isolated worktrees/branches.
+Fetch before assignments and integration; preserve dirty work and concurrent
+commits; never reset or force-push. Use fast-forward/reconciled integration.
+Before substantive pushes run `python3 scripts/gate.py` and required targeted
+checks; record actual results and limitations. Freeze only genuinely replayed
+evidence. Documentation-only edits do not imply a mathematical verification.
+Update PLAN, graph and ledgers at mathematical checkpoints, not every small
+operation. Retarget strategy for evidence-based reasons; avoid diary churn.
+Keep productive general-theorem work alongside required audits.
+If a lane fails, repair, reassign or escalate; do not loop on a refuted target.
+Report actual theorem/control progress, review, verification, commit and first
+open implication. Continue until the mission or a genuine execution limit;
+leave an exact resumable handoff at a limit, without promises of background work.

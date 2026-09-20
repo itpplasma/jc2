@@ -7,7 +7,7 @@ evidence/dependency inventory; `docs/route-ledger.md` contains dead ends and
 controls. Fetch current `main` before acting. `AGENTS.md` governs model routing.
 Astra may rewrite this plan when new mathematics changes the best strategy.
 
-## Terminal objective
+## Full-scope objective
 
 Either prove every `P,Q in C[x,y]` with `J(P,Q) in C*` is a polynomial
 automorphism, including the inverse identities in `docs/target.md`, or exhibit
@@ -43,8 +43,16 @@ No intermediate milestone is the objective.
 5. **Conditional monic-key route.** A global Kummer/monic key excludes important
    coprime low-index positive-pole cases. Source/normalizer data alone do not
    force those hypotheses; an exact non-Keller control refutes that shortcut.
-   A successful use therefore needs a genuinely Keller-specific producer or a
-   replacement obstruction.
+   A separate reviewed target-algebra lemma proves that, once a monic
+   weight-zero pencil exists, no numerical-semigroup-gap multiplier remains.
+   A successful use therefore needs a genuinely Keller-specific construction
+   method or a replacement obstruction.
+   The independent Luna audit of semigroup-gap notes 01--05 passes only under
+   their primitive maximal-gap signed-face hypotheses: notes 01--03 construct
+   the conditional target pencil, note 04 gives the conditional
+   (1/r+1/s>1/2) screen, and note 05 gives the target-only Chebyshev form in
+   the (r=2), odd-(s) sector. The arbitrary-source-to-this-face and
+   same-source polynomial extension bridges remain open.
 
 6. **Global source constraints exist but do not yet close.** Reviewed class
    group/norm identities, Euler budgets, retained ideals, source-labelled
@@ -126,7 +134,7 @@ hypothesis or supplies a new global consumer.
 ## Operating priority
 
 1. **Astra frontier machine:** invent on A/B/C (or replace them), selecting the
-   highest-leverage terminal obstruction. It may rewrite this plan immediately
+   highest-leverage final obstruction. It may rewrite this plan immediately
    after a real discovery.
 2. **Frontier Luna:** build exact repo/literature/history context for Astra and
    the three local clean-room idea models; implement Astra ideas; run CAS and
@@ -138,7 +146,7 @@ hypothesis or supplies a new global consumer.
    reviews every output.
 
 If a well-defined execution task repeatedly defeats serious Luna attempts on
-both machines, freeze the exact blocker and escalate that execution task to
+   both machines, freeze the exact open dependency and escalate that execution task to
 Astra. This is exceptional; new proof architecture is Astra's normal job and
 needs no prior Luna failures.
 
@@ -146,12 +154,12 @@ needs no prior Luna failures.
 
 Prefer, in order:
 
-1. terminal proof or explicit Keller counterexample;
+1. full-scope proof or explicit Keller counterexample;
 2. a new universal theorem that removes a red parent;
 3. a decisive new mechanism with a finite path to verification;
-4. an exact falsifier that kills a major route and identifies the next viable
+4. an exact failure criterion that kills a major route and identifies the next viable
    mechanism;
 5. rigorous implementation/review that makes an existing candidate usable.
 
 More notes, larger degree searches, or additional compatible identities are not
-progress unless they change the terminal frontier.
+progress unless they change the final frontier.
