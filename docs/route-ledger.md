@@ -4595,3 +4595,38 @@ Packet 12 has a separate independent scoped pass: the flat residue subspace
 has a maximal finite-free original-source module with one fixed base
 multiplier and bounded corrected transport. This is a module connection, not
 a scalar derivation, and does not supply the missing E/C0/JC2 contradiction.
+
+<!-- JC2-CRITICAL-REVIEW-20260920:docs/route-ledger.md -->
+## Critical-review response — scoped disposition, 20 September 2026
+
+This addendum supersedes old scheduling/forecast prose above; PLAN is the only
+queue. The historical 25% figure has no fixed horizon or calibrated empirical
+basis and is not current proof evidence. The response dossier gives a separate
+explicitly subjective six-month judgement, not an evidence-field promotion.
+
+KEEP AS INTERFACES: A0 trace/residue criteria; B0 membership and finite-spectrum
+consumers; C0 equalizer and weighted identities; E complete obstruction and
+source consumers. CANCEL duplicate requests to derive their criteria again.
+REOPEN only with a concrete new source-forcing mechanism, not a renamed endpoint.
+
+CORRECT: non-Keller RH needs R_aff; first traces can miss all poles;
+finite divisor support does not bound derivative pole orders; the F_m control
+does not have a polynomial inverse Keller frame. D0/22 section 6 is false as
+written because Gal(L/K) fixes E subset K. Preserve its separate degree filter
+subject to review. C0 transport/07 needs the sheaf principal-parts target.
+
+IMPORT FIRST: Orevkov's general local-degree budget and Chau 1999 Theorem 1.1.
+The cusp complete nonproper locus is already excluded in every degree. It is
+a calibration, not a new admissible polynomial constructor. The dimension
+arrows JC_(2n)=>DC_n=>JC_n do not prohibit all Weyl/Hessian research.
+
+E finite lifting and E03's nonzero-raw-defect/zero-Lambda control narrow the
+next question, after independent review, to actual source-bounded repair on
+the nonzero-residue quotient. No generic/non-Keller model substitutes for it.
+D0 retains an exact constructor; no excluded ansatz supplies universal coverage.
+H3/K1 remain PARKED-UNREFUTED unless a precise applicable result changes them.
+
+See reviews/critical-review-response-20260920.md and the corrected-mathematics
+packet. Preserve the concurrent ed7c4 audit and repaired context helper. This
+integration changes no historical mathematical status without its own review.
+<!-- END JC2-CRITICAL-REVIEW-20260920 -->
