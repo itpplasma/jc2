@@ -8335,6 +8335,28 @@ nodes:
   - research/frontier-parallel-20260920/E-GENERIC/compact-inertia-20260920/02-polar-correspondence-and-hodge-exclusion.md
   - research/frontier-parallel-20260920/E-GENERIC/compact-inertia-20260920/03-luna-review-polar-correspondence.md
 
+- id: R30_C0_HORIZONTAL_LOG_KERNEL_GENERATION
+  status: SCOPE-REPAIR
+  review: research/frontier-parallel-20260920/C0/e-residue-transport-20260920/19-luna-review-horizontal-class.md
+  lane: R30-C0
+  depends_on: [R30_E_SOURCE_CAPACITY_TRACE_LATTICE]
+  statement: >-
+    Fibre-factor logarithmic classes Dp/p are polynomial for a Keller pair and
+    satisfy the per-fibre sum relations. The stronger claim that they generate
+    the entire horizontal kernel of the generic-fibre connection is not valid
+    without a horizontal de Rham vanishing hypothesis.
+  result: >-
+    Luna review identifies the exact omitted positive-genus holomorphic/de
+    Rham summand and the ambiguity between the literal polynomial ring and a
+    localized generic-fibre ring.
+  boundary: >-
+    Only the logarithmic submodule is established. No bounded-residue span,
+    trace regularity, or JC2 consequence follows; special fibres, ramification
+    and infinity require separate treatment.
+  files:
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/18-astra-horizontal-class-author.md
+  - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/19-luna-review-horizontal-class.md
+
 - id: R30_D0_UNIT_POWER_FIBRE_MONODROMY
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/D0/20-unit-power-degree-and-monodromy-luna-review.md

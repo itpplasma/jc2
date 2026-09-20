@@ -4864,3 +4864,14 @@ correspondence. Rationality kills invariant Hodge tensors, so dual-stable
 source Hodge support is excluded; the weighted finite-rational-fibre budget
 also passes. The first unsupported bridge is universal coverage: no theorem
 forces every polynomial Keller source into this compact-isotrivial branch.
+
+### C0 horizontal logarithmic kernel — scope repair
+
+The Astra candidate in `.../18-astra-horizontal-class-author.md` is not valid
+as a full kernel theorem. Luna review `.../19-luna-review-horizontal-class.md`
+confirms only (p_{c,i}\mid Dp_{c,i}) and the per-fibre logarithmic sum
+relations. Positive-genus generic fibres contribute residue-free holomorphic
+de Rham classes, so vertical partial fractions do not generate the whole
+kernel; literal polynomial and localized generic-fibre rings must also be
+separated. The bounded-residue span remains unproved and this route is not a
+TR-Keller shortcut.
