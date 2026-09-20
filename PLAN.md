@@ -67,7 +67,7 @@ C27 is now a reviewed consistency identity, not a new degree theorem. Use it onl
 
 **Read:** the external-candidates/01 packet; E-GENERIC/**08** with **09-luna-review-integral-direction-zero-weight.md**; author **09** corrected transverse generator, **10** normalization-surjection, **11** gradient factorization, and reviewed **12--13** conductor pullback.
 
-The reviewed integral-direction result requires a regular affine source direction and a genuinely polar complementary coordinate. It forces constant primitive zero-weight residue; it does NOT establish SV or eliminate every such missing divisor. E-GENERIC/12--15 and the valuative-row review pass with scope in the first-visible-transverse sector; undivided-connection preservation, constant-corrected residues, no regular direction and both-polar sectors remain open.
+The reviewed integral-direction result requires a regular affine source direction and a genuinely polar complementary coordinate. It forces constant primitive zero-weight residue; it does NOT establish SV or eliminate every such missing divisor. E-GENERIC/12--15 and the valuative-row review pass with scope in the first-visible-transverse sector; the sharp-bracket review now kills the all-bracket linear annihilator in the complementary visible class. Undivided-connection preservation, constant-corrected residues, no regular direction, both-polar sectors, and the single-bracket source coupling remain open.
 
 **Next theorem:** handle deeper constant-residue/key layers, derive a source-specific constraint on the actual restriction algebra and its tangential motion, or treat missing primes with NO regular affine direction. Componentwise regular directions do not imply one common direction across all components.
 

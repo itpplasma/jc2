@@ -4379,3 +4379,13 @@ matrix rank one, so its determinant has order at least `mu-1`; restoring trace
 duality contributes the reciprocal residue `d log det M`. This defeats the
 proposed source-contractibility-to-zero-curvature adapter but does not identify
 the parameter residue with the target A0 class. Fresh Luna review is required.
+
+## E visible linear-bracket boundary (20 September 2026)
+
+`E-GENERIC/sharp-linear-bracket-boundary.md` has a fresh
+`PASS-WITH-SCOPE` in `sharp-linear-bracket-boundary-luna-review.md`. In the
+reviewed visible source algebra, the equal-order/subcritical annihilator has a
+sharp boundary: when `a != b` and `e >= g`, an explicit three-bracket identity
+puts `1` in the C-linear span of source brackets. This is an exact failure of
+linear-annihilator routes, not a single Jacobian-one pair. The remaining bridge
+is a single-bracket or genuinely P,Q-coupled source-global obstruction.

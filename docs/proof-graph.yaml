@@ -7321,6 +7321,27 @@ nodes:
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/07-luna-review-filtered-de-rham-core.md
   - research/frontier-parallel-20260920/C0/e-residue-transport-20260920/07-filtered-de-rham-receipt.json
 
+- id: R30_E_VISIBLE_LINEAR_BRACKET_BOUNDARY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/sharp-linear-bracket-boundary-luna-review.md
+  lane: R30-E
+  depends_on: [R30_E_VALUATIVE_ROWS_FIRST_TRANSVERSE]
+  statement: >-
+    In the reviewed visible source algebra, the linear span of all source
+    brackets contains 1 exactly in the complementary case a != b and e >= g;
+    an explicit three-bracket identity realizes the positive case.
+  result: >-
+    The endpoint polynomials, valuation membership and exact bracket identity
+    replay, including the small certificate.
+  boundary: >-
+    This is not a single Jacobian-one pair. It kills only linear-annihilator
+    mechanisms in the visible algebra; P,Q-coupled data, multiple valuations
+    and nonlinear decomposability remain open.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/sharp-linear-bracket-boundary.md
+  - research/frontier-parallel-20260920/E-GENERIC/sharp-linear-bracket-boundary-luna-review.md
+  - research/frontier-parallel-20260920/E-GENERIC/sharp-linear-bracket-boundary-receipt.json
+
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE
   to: RNS_RECTANGULAR_RESIDUAL
