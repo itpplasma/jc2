@@ -18,6 +18,11 @@ work and never promote an author result without fresh Luna review.
 - **Trace dichotomy.** For `N>=2`, lower coordinate traces are regular at a
   target height-one divisor iff no normalization branch is missing there
   (M1/review 153). This is an equivalence, not an independent proof of JC2.
+- **Differential-hull residue.** The A0-04 differential saturation
+  `H=D_A Cbar` has a reviewed local completion: a missing branch contributes
+  an ordinary `F/O` normal sector, and an M1 pole yields a nonzero residue
+  class after multiplying by the pole denominator. This is conditional on the
+  A0-03 source/completion adapter; the global annihilation step remains open.
 - **Native/RNS filters.** Mixed-sign pruning, recurrence/resonance,
   approximate-root and deep-jet screens, the Hamiltonian image sieve and
   saturated-seed Poisson-content lemma pass at their stated scopes. R17's
@@ -44,9 +49,11 @@ work and never promote an author result without fresh Luna review.
 ### A0 — Keller trace/valuation incompatibility
 
 Prove that an actual polynomial Keller source cannot realize the M1 missing
-branch/trace pole. The reviewed dilation construction gives an intrinsic
-relative-de-Rham torsion tower, but boundedness and source-global annihilation
-are unproved. Do not reprove M1 or use local smooth-divisor exactness alone.
+branch/trace pole. The reviewed A0-04 differential hull now converts a pole
+into a nonzero normal residue class, conditional on the source/completion
+adapter. The remaining red implication is a source-global annihilation (or
+incompatibility) theorem for that class. Do not reprove M1 or use local
+smooth-divisor exactness alone.
 
 ### B0 — Native/RNS closure
 

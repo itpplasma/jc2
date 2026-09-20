@@ -3869,3 +3869,16 @@ source adapter. Third, a logarithmic pullback cokernel has a unit normal
 coefficient at a pole, but the tangential rank-two quotient and boundary
 intersections remain; target shears can change the marked fan arbitrarily.
 These are reviewed controls, not universal contradictions.
+
+### A0 differential-hull residue (Luna reviews, 20 September 2026)
+
+The A0-04 packet replaces the unreviewed `T/S` differential-module shortcut
+by the actual hull `H=D_A Cbar` inside the original polynomial source. Two
+fresh Luna reviews pass the local calculation with scope: after completion at
+a target divisor, a missing factor contributes `F/O` in the ordinary normal
+sector, ramified fractional sectors are absorbed, and an M1 pole of order
+`k` gives a nonzero residue class represented by `h^(k-1)b`. One review flags
+that the global open-localization adapter still needs its explicit
+quasi-finite/Zariski-Main proof. The result also does not prove that the class
+is globally annihilated or incompatible with a Keller source. It is therefore
+a reviewed conditional structural lemma, not an A0 closure.
