@@ -1,66 +1,92 @@
-# JC2 proof tree — post-audit integration
+# JC2 proof tree — post-unblock strategy
 
-20 September 2026. Human view of the canonical proof graph after the critical-review
-integration. It is not a second proof database and does not promote mathematical
-statuses. `PLAN.md` owns assignments.
+20 September 2026. Human view of the canonical proof graph. It does not promote
+mathematical statuses. `PLAN.md` is the live task queue.
 
-**Green** = classical or independently reviewed at its stated scope.
-**Yellow** = author/conditional/experimental source.
-**Red** = indispensable universal producer or exact counterexample still absent.
+**🟢** = classical or independently reviewed at its exact stated scope.  
+**🟡** = author/conditional/partially reviewed mechanism.  
+**🔴** = indispensable open theorem or exact counterexample still absent.
 
 ```text
-🔴 UNRESTRICTED JC2 — no complete proof / no certified counterexample
+🔴 UNRESTRICTED JC2
 │
-├── 🟢 CLASSICAL FOUNDATION / TERMINAL CONSUMERS
-│   ├── 🟢 Keller → étale/quasi-finite → open source in finite normalization
-│   ├── 🟢 actual field degree one → polynomial inverse
-│   ├── 🟢 Orevkov/Domrina: geometric degrees 2,3,4 excluded at published scope
-│   └── 🟢 Chau 1999: complete nonproper locus homeomorphic to C excluded
-│            (cusp included; use only as a calibration target)
+├── 🟢 STRUCTURAL / TERMINAL FOUNDATION
+│   ├── 🟢 Keller ⇒ étale, quasi-finite
+│   ├── 🟢 original A² open in finite normalization
+│   ├── 🟢 μ=1 ⇒ polynomial inverse
+│   ├── 🟢 geometric degrees 2,3,4 excluded at imported scope
+│   └── 🟢 simple/contractible complete nonproper loci excluded at imported scope
 │
-├── 🟡 E-INF — SOURCE-BOUNDED TRANSPORT                    PRIMARY
-│   ├── 🟢 reviewed finite transport / obstruction consumers at scope
-│   ├── 🟢 E03: full infinity defect ≠ scalar Lambda; trace-zero control
-│   ├── 🟢 bounded source-cohomology / transport modules at reviewed scope
-│   ├── 🟡 C0/14–15 interpolation + single-multiplier access (AUTHOR-PROOF)
-│   │        transported defect is exactly -h·Lambda(g), if review passes
-│   └── 🔴 independent whole-plane identity killing the NONZERO moment
-│            or a materially different source obstruction
-│            forcing bounded infinity repair / contradiction
+├── 🟡 ATTACK A — B0 SPECIAL-CANCELLATION CUSP               [PRIMARY]
+│   │
+│   ├── 🟢 translation-stable actual RNS / generic centre machinery at used scope
+│   ├── 🟢 B0/29 component normalization + genuine A_F ramification
+│   │      f_i>1 ⇒ R_fin,i ≥ f_i-1
+│   │      Σ f_i = μ
+│   │
+│   ├── 🔴 A1. local ramification → A_F/cusp contact comparison
+│   ├── 🔴 A2. finite contact capacity after subtracting common infinity contact
+│   │         target: I_fin(A_F,Cβ) < μ-#components(T), or exact survivor equality
+│   └── 🔴 A3. all-f_i=1 split branch
 │
-├── 🟡 B-NATIVE — FULL POLYNOMIAL KELLER EQUATIONS
-│   ├── 🟢 potential-membership / spectral inverse consumers
-│   ├── 🟢 scoped face/content restrictions; constant-content lemma reviewed
-│   ├── 🟡 B0/29 cusp normalization → actual A_F ramification bridge
-│   └── 🔴 finite intersection/contact bound, then all-f_i=1 split branch
+├── 🟡 ATTACK B — FIBRE PERIODS, MULTI-PLACE ONLY
+│   │
+│   ├── 🟢 [x dy]=0 on every smooth irreducible P- or Q-fibre
+│   ├── 🟢 residue/period split:
+│   │         R17 sees n-1 residues; periods add 2g coordinates
+│   ├── 🟢 squarefree superelliptic exclusion at reviewed scope
+│   ├── 🟡 one-place direction: likely classical Abhyankar-Moh/Moh collision
+│   │         exact primary theorem chain still to be imported
+│   └── 🔴 classify/exclude positive-genus MULTI-PLACE fibres with [x dy]=0
+│            first target: two places at infinity
 │
-├── 🟡 A0 / C0 — SHARED SOURCE INTERFACES
-│   ├── 🟢 trace dichotomy / reviewed kernel and weighted identities at scope
-│   ├── 🟡 full branch-residue primitive criterion / corrected principal parts
-│   └── 🔴 independent source-forced incompatibility
-│            (not recomputation of an equivalent detector)
+├── 🟡 ATTACK C — NONABELIAN COMPLEMENT MONODROMY
+│   │
+│   ├── 🟡 abelian complement ⇒ automorphism (author/refereed; Luna pending)
+│   ├── 🟡 C1–C5 actual-cover conditions (author)
+│   ├── 🟡 generation bound
+│   │         r Σ m'_i κ_i ≥ μ-1                  (Luna pending)
+│   ├── 🟡 integral torsion filter / van Kampen finite-generation refinements
+│   └── 🔴 actual two-component common-slope nonabelian theorem
+│            via Zariski–van Kampen + plumbing/filling, not enumeration alone
 │
-├── 🟡 COUPLE / MONODROMY — BOUNDED + UNIVERSAL TOPOLOGICAL TESTS
-│   ├── 🟢 Orevkov general local-degree budget imported at stated scope
-│   ├── 🟡 E1 + corrected RH with affine ramification + higher-trace controls
-│   ├── 🟡 abelian-complement ⇒ automorphism (AUTHOR-PROOF; review pending)
-│   ├── 🟡 C1–C5 actual-cover monodromy filters; nonabelian cases remain
-│   └── 🔴 new coefficient/source-filling theorem covering admissible
-│            nonabelian multi-component loci
+├── 🟡 FIBRE / ESCAPE INFRASTRUCTURE
+│   ├── 🟡 d_C = χ(C)+E_C and generic escape identity (author; review priority)
+│   ├── 🟡 line components carry no escape (two Opus checks; Luna pending)
+│   ├── 🟡 μ-degree inequality / escape arithmetic (author)
+│   └── 🟡 useful only after exact scopes are independently frozen
 │
-└── 🟡 D0 — EXACT COUNTEREXAMPLE CONSTRUCTION
-    ├── 🟢 reviewed decoder/collision and family filters at scope
-    ├── 🟡 later cubic/degree-six/pseudo-plane restrictions are constructor-scoped
-    ├── 🟢 Gal(L/K) fixes E⊂K; old symmetry-breaking condition removed
-    └── 🔴 actual polynomial bracket-one pair or materially different constructor
+├── 🟡 C0 TRACE-IMAGE ROUTE                             [SECONDARY]
+│   ├── 🟢 same-source trace image / kernel classes at reviewed scope
+│   ├── 🟢 residue degrees, e=1 missing factors, self-identifications retained
+│   ├── 🟡 analytic→algebraic Torrelli adapter remains named input
+│   └── 🔴 closed trace-zero polynomial lift OR multiplicative closure
+│
+├── 🟡 E WEIGHTED-MOMENT ROUTE                         [PARKED]
+│   ├── 🟢 finite all-strata source lifting
+│   ├── 🟢 bounded source cohomology / finite modules
+│   ├── 🟢 localized survivor kills broad all-fibre/Euler/interpolation adapters
+│   └── 🔴 only reopen with genuinely plane-specific input:
+│            constant units / retained sheets / class-group or intersection theorem
+│
+└── 🟡 D0 COUNTEREXAMPLE CONSTRUCTION
+    ├── 🟢 decoder/collision consumer and several family filters at scope
+    ├── 🟡 puncture/unit dictionary and newer constructor restrictions need exact review
+    └── 🔴 actual polynomial bracket-one pair or genuinely new constructor
 ```
 
-A0/C0/E share source objects and are not independent success events. Green
-conditional children do not make a red source-applicability parent green.
-Numerical passports do not replace maps, Laurent coefficients, residue fields,
-polynomial lattices or pole bounds.
+## Current interpretation
 
-The canonical graph's primary frontier is the explicit nonzero-residue
-source-producer node added by the audit. New concurrent packets should be
-attached only when their reviewed application actually advances that source
-gap or a different independently sufficient route.
+The primary frontier is no longer the abstract E moment. B0/29 supplies the
+cleanest reviewed source-forcing bridge and leaves a concrete intersection
+theorem. Fibre periods are the highest-upside new mechanism, but the reviewed
+packet supports only the exactness/residue-period decomposition and
+superelliptic family; its claimed universal low-genus one-place theorem was
+not proved. The useful unexplored period direction is therefore multi-place.
+
+The topological route is the most universal proof-shaped route, but its newest
+generation/abelian/torsion statements remain author-level until Luna review.
+
+Green scoped children do not close the red root. The five routes are correlated
+through the same normalization/nonproper set and must not be converted into
+independent success probabilities.
