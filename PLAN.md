@@ -40,7 +40,7 @@ The transport/flat-core packets are AUTHOR-PROOF until reviewed. Their finite va
 
 ### B-F — Forced negative faces, then full native continuation
 
-**Read:** B0/07--12 for the reviewed inverse consumer; `B0/13-forced-negative-potential-and-dominant-face-slice.md`, `B0/14-negative-face-resonance-budget-and-exact-time-test.md`; `B0/15-astra-finite-angular-module-classification.md` with its **16** review; the arriving **17** invariant-line packet.
+**Read:** B0/07--12 for the reviewed inverse consumer; B0/13--14 for the negative-face/time packets; B0/15--16 for the reviewed special family; B0/17--18 now pass with scope for the invariant-line and one-ray consumer, but do not supply an arbitrary-RNS adapter.
 
 After the recorded centering, use the SAME source potential `S`, Euler lift `X`, `D=max(deg P,deg Q)` and `e=deg S`. The reviewed endpoint is
 
@@ -49,7 +49,7 @@ After the recorded centering, use the SAME source potential `S`, Euler lift `X`,
 
 **Next theorem:** use the source-forced negative face and complete eigenpair equations to exclude a rational-time-compatible resonant continuation, or supply another mechanism forcing `O=0`. Packets 13--14 claim a source adapter plus a finite exact face ODE; first review those exact statements, then retain monomial faces, resonant poles, repeated roots, axes and every higher row.
 
-B0/16 passes the special angular-family classification but rejects its arbitrary-RNS application. Do not assume the actual potential has that form. B0/17 offers a different AUTHOR-PROOF invariant-source-line consumer and stronger family exclusions; no theorem produces such a line for every source. An identity for `X+ad_S` is not an identity for `X`.
+B0/16 passes the special angular-family classification but rejects its arbitrary-RNS application. B0/17--18 pass with scope for a different invariant-source-line consumer and one-ray family exclusion; no theorem produces such a line or form for every source. An identity for `X+ad_S` is not an identity for `X`.
 
 The old B19 degree-descent assignment is not automatic: confront the exact B0/06 orbit-barrier statement and its evidence before proposing the same descent again. A different lawful operation or invariant is welcome; name it and prove strict decrease rather than assuming it.
 
@@ -59,15 +59,15 @@ The old B19 degree-descent assignment is not automatic: confront the exact B0/06
 
 **Direction matters:** `[c_a]` is already proved nonzero in the stated `H^2_dR(Hsat_0)` under the packet's hypotheses. A polynomial `B`-valued primitive already exists. The missing contradiction would be an INDEPENDENT whole-plane theorem forcing an `Hsat_0`-valued primitive for this particular source-kernel class, or an incompatible realization theorem. Reproving absence of that restricted primitive merely repeats nonvanishing.
 
-A0/13 proposes an algebraic bypass of C0's analytic trace-image adapter; it does not automatically supply the intersection-complex interpretation or point multiplicities. A0/14 proposes exact stabilizer obstructions to radial/multiplier contractions; do not assume source multiplication or source derivatives preserve the hull. Both need their own review before use.
+A0/13--14 now have Luna `PASS-WITH-SCOPE`: the trace-image/cohomology bypass is valid after finite-flat repair, and multiplier rigidity is a valid no-go theorem. Neither supplies intersection-complex multiplicities, annihilation, or preservation of the hull by source multiplication/derivatives.
 
 C27 is now a reviewed consistency identity, not a new degree theorem. Use it only with a genuinely independent upper bound on the SAME weighted defect. Similarly, `r_a b_a=a^mu` does not force units and `[c_(a^n)]=n[c_a]` supplies no extra independent directions. Off-diagonal fiber-product cohomology is not source `H^2(A2)`.
 
 ### E-V — Complete or delimit the visible-transverse source branch
 
-**Read:** the external-candidates/01 packet; E-GENERIC/**08** with **09-luna-review-integral-direction-zero-weight.md**; author **09** corrected transverse generator, **10** normalization-surjection, **11** gradient factorization and **12** conductor pullback.
+**Read:** the external-candidates/01 packet; E-GENERIC/**08** with **09-luna-review-integral-direction-zero-weight.md**; author **09** corrected transverse generator, **10** normalization-surjection, **11** gradient factorization, and reviewed **12--13** conductor pullback.
 
-The reviewed integral-direction result requires a regular affine source direction and a genuinely polar complementary coordinate. It forces constant primitive zero-weight residue; it does NOT establish SV or eliminate every such missing divisor. Subsequent restriction/coordinate/conductor claims remain author proofs unless their specific review arrives.
+The reviewed integral-direction result requires a regular affine source direction and a genuinely polar complementary coordinate. It forces constant primitive zero-weight residue; it does NOT establish SV or eliminate every such missing divisor. E-GENERIC/12--13 now pass with scope for the conductor pullback/length identity; the remaining restriction/coordinate bridge is source-global.
 
 **Next theorem:** handle deeper constant-residue/key layers, derive a source-specific constraint on the actual restriction algebra and its tangential motion, or treat missing primes with NO regular affine direction. Componentwise regular directions do not imply one common direction across all components.
 
@@ -90,8 +90,8 @@ Astra may attack a different universal theorem, exploit a new source invariant, 
 Review only changed or newly load-bearing claims and their necessary ancestors. Reuse exact unchanged reviews; never certify a new application from a title or a leaf PASS.
 
 1. **E transport/control:** the new K_flat countercontrol; transport 01--02's full-space, projection and simultaneous-monodromy claims; source-surjectivity and bounded-pole adapters. Keep all three monodromies distinct.
-2. **Native B0:** 13--14 source-to-face and exact ODE; 17's invariant-line consumer when selected. The reviewed 15 special-family algebra needs no duplicate review, but every new RNS application does.
-3. **Source modules:** A0/13--14 if used to replace a dependency or build a primitive; E09--12's boundary-ring/normalization distinction before descendant promotion; D0's new intermediate-field exclusions before applying them to a constructor.
+2. **Native B0:** 13--14 source-to-face and exact ODE; B0/17--18's invariant-line consumer when selected. The reviewed 15 special-family algebra needs no duplicate review, but every new RNS application does.
+3. **Source modules:** E09--11's boundary-ring/normalization distinction and D0's new intermediate-field exclusions still need review before application. A0/13--15 and E12--13 are reviewed only at their recorded scopes.
 4. **One bounded evidence-index repair:** inspected graph entries after `blocked_inferences` are not indexed by `proof_context.py`, which reads only `nodes` and silently skips unknown dependencies. Reconcile record placement, aliases and missing IDs without changing mathematical statuses; add deliberate unknown-ID/duplicate/scope regressions. Until verified, exact file pointers here supplement the helper. This is a finite integration task, not permission for another orchestration project.
 
 The review queue does not halt conditional exploration or formalization. It does gate reliance on a claim as established. No new review/model execution is asserted by this plan.

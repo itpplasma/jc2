@@ -6956,6 +6956,29 @@ nodes:
   - research/frontier-parallel-20260920/E-GENERIC/08-integral-direction-zero-weight-rigidity.md
   - research/frontier-parallel-20260920/E-GENERIC/09-luna-review-integral-direction-zero-weight.md
 
+- id: R30_E_CONDUCTOR_PULLBACK_LENGTH
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/E-GENERIC/13-luna-review-conductor-pullback.md
+  lane: R30-E
+  depends_on: [R30_E_INTEGRAL_DIRECTION_ZERO_WEIGHT_RIGIDITY]
+  statement: >-
+    Under the visible-transverse E-GENERIC/11 hypotheses, if `D` has
+    normalization `A^1_t`, conductor generator `h_D`, and tangential map
+    `psi:E=A^1_z -> A^1_t` of degree `f_E`, then plane-curve duality gives
+    `H_V=lambda h_D p_D'`, `-H_U=lambda h_D q_D'`, `deg h_D=2 delta_D`, and
+    the source boundary factor satisfies `psi' c=Lambda h_D(psi)`.
+  result: >-
+    The finite divisor identity and degree formula
+    `deg c=f_E(2 delta_D-1)+1` pass, including nodal and cuspidal controls.
+    Conductor, tangential ramification, boundary correction and residue degree
+    remain distinct.
+  boundary: >-
+    No relation with the actual `b_E` correction or strict sheet-budget
+    contradiction is derived; E, trace regularity and JC2 remain open.
+  files:
+  - research/frontier-parallel-20260920/E-GENERIC/12-conductor-pullback-and-singularity-length.md
+  - research/frontier-parallel-20260920/E-GENERIC/13-luna-review-conductor-pullback.md
+
 - id: R30_A0_POLYNOMIAL_TRACE_FRAME_RAMIFICATION
   status: INDEPENDENT-PASS-WITH-SCOPE
   review: research/frontier-parallel-20260920/A0/10-luna-review-polynomial-trace-frame.md
@@ -7049,6 +7072,78 @@ nodes:
   - research/frontier-parallel-20260920/A0/check_source_kernel_matrix_factorization.py
   - research/frontier-parallel-20260920/A0/12-source-kernel-receipt.json
   checker: research/frontier-parallel-20260920/A0/check_source_kernel_matrix_factorization.py
+
+- id: R30_A0_TRACE_IMAGE_KERNEL_COHOMOLOGY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/14-luna-review-algebraic-trace-image.md
+  lane: R30-A0
+  depends_on: [R30_A0_SOURCE_KERNEL_MATRIX_FACTORIZATION]
+  statement: >-
+    For one actual polynomial Keller source, let `d` be the product of the
+    distinct missing target-image equations, `T=Tr(B)`, `Tlog=A+D_A(d_U/d,
+    d_V/d)`, and `K0=ker(Tr:B->T)`. After the finite-CM/miracle-flatness
+    repair for the divisorial trace frames, the algebraic identities
+    `T=Tlog`, `H^1_dR(T)=direct_sum C[dlog h_i]`, and
+    `H^2_dR(K0)=K0/(D_U K0+D_V K0) ~= C^r` hold at the stated scope.
+  result: >-
+    The finite-flat repair, polynomial trace-image equality, finite-point
+    D-module lemma, rational logarithmic-form calculation, and long-exact
+    sequence identifications pass independently. The classes have polynomial
+    representatives and are source-derived, not anonymous target classes.
+  boundary: >-
+    The result supplies no `Hsat_0`-valued primitive, annihilation, trace
+    regularity, IC identification, branch-count theorem, A0 closure, or JC2
+    proof. The finite-CM/miracle-flatness repair is part of the accepted scope.
+  files:
+  - research/frontier-parallel-20260920/A0/13-algebraic-trace-image-and-kernel-cohomology.md
+  - research/frontier-parallel-20260920/A0/14-luna-review-algebraic-trace-image.md
+  - research/frontier-parallel-20260920/A0/14-trace-image-receipt.json
+
+- id: R30_A0_MULTIPLIER_DIFFERENTIAL_RIGIDITY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/A0/15-luna-review-multiplier-rigidity.md
+  lane: R30-A0
+  depends_on: [R30_A0_TRACE_IMAGE_KERNEL_COHOMOLOGY]
+  statement: >-
+    For an additive module `W` in a finite separable target field with
+    `1 in W`, target-derivative stability and integral trace, its field
+    multiplier stabilizer is exactly `A`; the listed polynomial differential
+    stabilizers reduce to the target Weyl algebra under the stated module
+    preservation hypotheses.
+  result: >-
+    Newton-integrality, finite differential-algebra/Fitting rigidity, unit
+    discriminant, finite-etale triviality, source intersection and PBW
+    commutator calculations pass with scope.
+  boundary: >-
+    No source multiplication or radial contraction is shown to preserve the
+    A0 hulls. The result is a no-go theorem for proposed annihilators, not an
+    A0, trace-regularity or JC2 closure.
+  files:
+  - research/frontier-parallel-20260920/A0/14-multiplier-rigidity-and-differential-idealizers.md
+  - research/frontier-parallel-20260920/A0/15-luna-review-multiplier-rigidity.md
+
+- id: R30_B0_INVARIANT_LINE_NONLINEAR_RAY
+  status: INDEPENDENT-PASS-WITH-SCOPE
+  review: research/frontier-parallel-20260920/B0/18-luna-review-invariant-line-ray.md
+  lane: R30-B0
+  depends_on: [R30_B0_EULER_CONTINUATION_SPECTRAL_CONSUMER]
+  statement: >-
+    An actual invariant affine source line for the canonical Euler field
+    forces injectivity on that line and hence polynomial automorphy. In the
+    stated one-ray family `S=S_2+Phi(x^m y^n)`, the complete eigenpair,
+    fixed-point determinant and two partial-fraction identities force the
+    contradiction `2d=-1`.
+  result: >-
+    The invariant-line transport, rectangle no-automorphism check, and
+    nonlinear one-ray exclusion pass with scope, including repeated-root and
+    nonzero-coefficient strata.
+  boundary: >-
+    No invariant line or one-ray form is forced for an arbitrary RNS source;
+    independent nonlinear directions and resonant rows remain. B0 and JC2
+    are open.
+  files:
+  - research/frontier-parallel-20260920/B0/17-invariant-line-and-nonlinear-ray-exclusion.md
+  - research/frontier-parallel-20260920/B0/18-luna-review-invariant-line-ray.md
 
 candidate_bypass_edges:
 - from: R17_NATIVE_TO_ORIGINAL_SUPPORT_BRIDGE

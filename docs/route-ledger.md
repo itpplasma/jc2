@@ -4116,6 +4116,51 @@ Cohen--Macaulay/Auslander--Buchsbaum argument. The first gap remains a
  source-global restricted primitive or annihilation theorem for the resulting
  nonzero hull class; no A0 or JC2 closure is claimed.
 
+## A0 trace image and kernel cohomology (20 September 2026)
+
+`research/frontier-parallel-20260920/A0/13-algebraic-trace-image-and-kernel-cohomology.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/A0/14-luna-review-algebraic-trace-image.md`.
+After repairing the finite-flat step with normal-surface
+Cohen--Macaulayness, miracle flatness and Quillen--Suslin, the algebraic
+trace-image equality `T=Tlog` in `A[1/d]`, the finite-point D-module lemma,
+and the identifications `H^1_dR(T)=C^r` and `H^2_dR(K0)=C^r` are valid. The
+result gives polynomial representatives for the existing source-kernel
+classes but no `Hsat_0` primitive or source-global annihilation; A0 and JC2
+remain open. The codimension-two repair is part of the accepted scope.
+
+## A0 multiplier and differential-operator rigidity (20 September 2026)
+
+`research/frontier-parallel-20260920/A0/14-multiplier-rigidity-and-differential-idealizers.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/A0/15-luna-review-multiplier-rigidity.md`.
+The field multiplier stabilizer of a trace-regular derivative-stable module is
+exactly the target ring, and the listed finite-order polynomial differential
+stabilizers reduce to the target Weyl algebra under their preservation
+hypotheses. The missing premise is precisely preservation by source
+multiplication or radial contraction; no A0 annihilation or JC2 closure follows.
+
+## B0 invariant-line and one-ray exclusion (20 September 2026)
+
+`research/frontier-parallel-20260920/B0/17-invariant-line-and-nonlinear-ray-exclusion.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/B0/18-luna-review-invariant-line-ray.md`.
+An actual invariant affine source line forces automorphy, and the stated
+quadratic-plus-one-monomial family is excluded by the complete fixed-point
+determinant and residue contradiction `2d=-1`. No invariant line or one-ray
+normal form is forced for arbitrary RNS potentials; B0 remains open.
+
+## E conductor pullback length (20 September 2026)
+
+`research/frontier-parallel-20260920/E-GENERIC/12-conductor-pullback-and-singularity-length.md`
+has an independent `PASS-WITH-SCOPE` in
+`research/frontier-parallel-20260920/E-GENERIC/13-luna-review-conductor-pullback.md`.
+Under the visible-transverse hypotheses, plane-curve duality and conductor
+length give `psi'c=Lambda*h_D(psi)` and
+`deg c=f_E(2 delta_D-1)+1`; nodal and cuspidal controls pass. The first
+open bridge is a relation with the actual boundary correction `b_E` or a
+strict sheet-budget contradiction. No E or JC2 closure follows.
+
 ## C0/E quartic boundary-pole tradeoff (20 September 2026)
 
 `research/frontier-parallel-20260920/C0/E-continuation/04-quartic-boundary-pole-tradeoff.md`
