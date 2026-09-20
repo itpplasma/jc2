@@ -1,6 +1,6 @@
-# D-HG3: terminal consumer, special-value obstruction, and review handoff
+# E3: terminal consumer, special-value obstruction, and review handoff
 
-20 September 2026. **AUTHOR-PROOF for the conditional consumer; universal source implications OPEN.** Independent Luna review is pending. PLAN.md is the only live task dashboard. This file specifies mathematical contracts, not a second scheduler or a record of agents being launched.
+20 September 2026. **INDEPENDENT-PASS-WITH-SCOPE for the conditional consumer; universal source implications OPEN.** See `04-luna-review.md`. PLAN.md is the only live task dashboard. This file specifies mathematical contracts, not a second scheduler or a record of agents being launched.
 
 ## 1. The complete sufficient chain, with both missing arrows visible
 
@@ -11,9 +11,9 @@ Genus-zero and genus-one handling is imported/rederived upstream. Genus zero inc
 The proposed sufficient route is:
 
     actual Keller plane, all P-fibers irreducible
-      -> [OPEN DHG-GENERIC] the full jet class o_log vanishes
-      -> [D-HG1] unique generic boundary-preserving horizontal lift
-      -> [OPEN DHG-SPECIAL] lifts regular across EVERY finite base value
+      -> [OPEN E-GENERIC] the full jet class o_log vanishes
+      -> [E1] unique generic boundary-preserving horizontal lift
+      -> [OPEN E-SPECIAL] lifts regular across EVERY finite base value
            on a proper compactification of the SAME original source
       -> [consumer below] constant genus of all affine P-fibers
       -> [Chau, Theorem 3] P is a coordinate
@@ -56,24 +56,24 @@ The new finite system therefore narrows the construction problem but has not rem
 
 Use existing workers and inspect current owners before assigning anything.
 
-1. **DHG-REV1 (fresh Luna):** review note 01 independently from the local derivation equations. Check semilinear versus vertical derivations, finite separable base extension, coordinate independence of jets, e=1 omitted points, all residue-degree factors, infinity orders, and uniqueness. Check that the source application does not assume the desired compactification extension.
-2. **DHG-REV2 (fresh Luna, may run concurrently):** review note 02 and independently rerun dhg_exact.py. Rebuild the hyperelliptic Riemann--Roch basis and complete two-jet algebra from the equations, rather than accept the author's matrix. Verify both all-n arguments and the special-fiber pole. A computer replay is not the geometric review.
-3. **DHG-REV3 (fresh Luna):** review the conditional terminal consumer and exact Chau/Kaliman hypotheses, including preservation of the original source and every finite value. Resolve the pre-existing ambiguous Friedland genus wording using the primary theorem; no statement here asserts that genus zero is impossible for an automorphism.
-4. **Integration (coordinator/Luna):** import the package graph fragment at its actual AUTHOR-PROOF / OPEN statuses, register the scoped checker without invented frozen fields, run the normal gate and evidence consistency checks, and attach actual review files. A review PASS of notes 01--03 never closes DHG-GENERIC or DHG-SPECIAL.
+1. **E-REV1 (fresh Luna):** review note 01 independently from the local derivation equations. Check semilinear versus vertical derivations, finite separable base extension, coordinate independence of jets, e=1 omitted points, all residue-degree factors, infinity orders, and uniqueness. Check that the source application does not assume the desired compactification extension.
+2. **E-REV2 (fresh Luna, may run concurrently):** review note 02 and independently rerun e_exact.py. Rebuild the hyperelliptic Riemann--Roch basis and complete two-jet algebra from the equations, rather than accept the author's matrix. Verify both all-n arguments and the special-fiber pole. A computer replay is not the geometric review.
+3. **E-REV3 (fresh Luna):** review the conditional terminal consumer and exact Chau/Kaliman hypotheses, including preservation of the original source and every finite value. Resolve the pre-existing ambiguous Friedland genus wording using the primary theorem; no statement here asserts that genus zero is impossible for an automorphism.
+4. **Integration (coordinator/Luna):** import the package graph fragment at its actual AUTHOR-PROOF / OPEN statuses, register the scoped checker without invented frozen fields, run the normal gate and evidence consistency checks, and attach actual review files. A review PASS of notes 01--03 never closes E-GENERIC or E-SPECIAL.
 
 Discovery does NOT wait for every review to finish. Conditional work must identify which new author lemmas it assumes. A failed base review triggers dependency repair, not deletion of valid conditional calculations.
 
 ## 5. Parallel discovery contracts
 
-**DHG-GENERIC — frontier invention.** Given the actual polynomial pair after legal target reduction, produce the FULL boundary divisor and a source-derived reason that the distinguished vector j belongs to ev L(E), or find a different universal contradiction. The specific new object is the finite cokernel class of note 01. Do not substitute a dimension count, a polynomial-in-q test without a basis theorem, or the assertion that commuting affine fields extend. The two localized controls are mandatory.
+**E-GENERIC — frontier invention.** Given the actual polynomial pair after legal target reduction, produce the FULL boundary divisor and a source-derived reason that the distinguished vector j belongs to ev L(E), or find a different universal contradiction. The specific new object is the finite cokernel class of note 01. Do not substitute a dimension count, a polynomial-in-q test without a basis theorem, or the assertion that commuting affine fields extend. The two localized controls are mandatory.
 
-**DHG-SPECIAL — frontier invention / geometry.** Conditional on the generic solution, prove that its poles in the parameter and on a chosen compactification can be removed using original-plane polynomiality, or identify an obstruction that gives a different Keller contradiction. Retain all finite exceptional values and ramified base changes. The family r=y^2-x^n with its unavoidable 1/r pole is the mandatory negative control.
+**E-SPECIAL — frontier invention / geometry.** Conditional on the generic solution, prove that its poles in the parameter and on a chosen compactification can be removed using original-plane polynomiality, or identify an obstruction that gives a different Keller contradiction. Retain all finite exceptional values and ramified base changes. The family r=y^2-x^n with its unavoidable 1/r pole is the mandatory negative control.
 
-**DHG-SOURCE — Luna execution and independent derivations.** Construct a complete source-to-curve/Riemann--Roch/jet record for a newly supplied actual polynomial family. Separate certification of the basis, boundary and field descent from matrix solving. The current executable is a QQ(r) certificate consumer plus explicit hyperelliptic controls; it is NOT a general plane-curve normalization or Riemann--Roch engine. Reuse existing source/normalization tools instead of increasing arbitrary degree caps.
+**E-SOURCE — Luna execution and independent derivations.** Construct a complete source-to-curve/Riemann--Roch/jet record for a newly supplied actual polynomial family. Separate certification of the basis, boundary and field descent from matrix solving. The current executable is a QQ(r) certificate consumer plus explicit hyperelliptic controls; it is NOT a general plane-curve normalization or Riemann--Roch engine. Reuse existing source/normalization tools instead of increasing arbitrary degree caps.
 
-**DHG-MON — optional alternate invention.** Work with the actual fibration monodromy on compact/affine H1, its weight filtration and the based monodromy at parameter infinity. This is NOT the finite-sheet monodromy of F around its nonproper curve. The transvection control shows that local vanishing cycles alone do not force a common fixed vector. A new source-derived class or relation is required; do not revive the old fixed-vector assertion unchanged.
+**E-MON — optional alternate invention.** Work with the actual fibration monodromy on compact/affine H1, its weight filtration and the based monodromy at parameter infinity. This is NOT the finite-sheet monodromy of F around its nonproper curve. The transvection control shows that local vanishing cycles alone do not force a common fixed vector. A new source-derived class or relation is required; do not revive the old fixed-vector assertion unchanged.
 
-Keep A/B/C discovery and the genuine counterexample lane active. D-HG is an additional scoped experiment, not a reason to halt other endgames or route all resources into topology.
+Keep A/B/C discovery and the genuine counterexample lane active. E is an additional scoped experiment, not a reason to halt other endgames or route all resources into topology.
 
 ## 6. Model routing and stopping rules
 
@@ -87,7 +87,7 @@ A source-uniform proof removes a red parent. A nonzero test-class in a localized
 
 Author's local command actually run:
 
-    python3 /mnt/data/jc2-dhg-work/dhg_exact.py --self-test --receipt /mnt/data/jc2-dhg-work/author-controls.json
+    python3 /mnt/data/jc2-dhg-work/e_exact.py --self-test --receipt /mnt/data/jc2-dhg-work/e-author-controls.json
 
 The committed script is intended to be byte-identical to that executed file. The receipt records Python 3.13.5, SymPy 1.14.0 and script SHA-256
 
@@ -97,7 +97,7 @@ The genus-2 and genus-3 controls produced exact left witnesses in the non-affine
 
 Repository replay command (for the normal Luna execution/review workflow):
 
-    python3 research/r30-general-polar-rules/path-d-high-genus-20260920/dhg_exact.py --self-test
+    python3 research/r30-general-polar-rules/path-e-high-genus-20260920/e_exact.py --self-test
 
 The local environment has no checkout of the full private repository, and a direct git connection failed DNS resolution. Reads and commits used the authorized GitHub connector. Thus remote main was refreshed and preserved, but no local git pull, full repository gate, frozen-check promotion, independent Luna review or Lean verification is claimed. The publication/review gates remain outstanding and must not be inferred from the author receipt.
 
@@ -110,4 +110,4 @@ The local environment has no checkout of the full private repository, and a dire
   https://stacks.math.columbia.edu/tag/0B5B
 - Siersma--Tibar: existing bibliography entry, general infinity-monodromy background; no new specialized theorem imported here.
 
-No claim of a new JC2 case, historical priority, or completed path-D proof is made. The substantive addition is the explicit finite lift obstruction, its full scope, and controls separating generic extension from special-fiber completion.
+No claim of a new JC2 case, historical priority, or completed path-E proof is made. The substantive addition is the explicit finite lift obstruction, its full scope, and controls separating generic extension from special-fiber completion.
